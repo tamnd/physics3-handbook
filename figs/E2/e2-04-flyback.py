@@ -78,5 +78,6 @@ def flyback(a, b):
     f.curve(([0.0, 1e3 * T_NONE], [1e3 * I0, 0.0]), color="ink", width=style.VECTOR, dash="dashed")
     b.text(f(1.4, 60), "with the diode:", pos="right", size="scriptsize", color="accent", halo=True)
     b.label(f(1.45, 50), r"V_\mathrm{C} < 5.9\ \mathrm{V}", pos="right", size="scriptsize", color="accent", halo=True)
-    b.text(f(0.3, 5), "no diode: breakdown", pos="right", size="scriptsize", halo=True)
-    b.caption = "the coil current after t = 0"
+    b.text(f(0.22, 23), "no diode:", pos="right", size="scriptsize")
+    b.text(f(0.22, 13), "breakdown", pos="right", size="scriptsize")
+    b.caption = "the coil current after the turn-off"

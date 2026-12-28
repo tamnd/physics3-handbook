@@ -30,7 +30,7 @@ def switch(c):
     ph.resistor(c, (0.3, 0.8), (1.0, 0.8), r"470\ \Omega", size=0.5)
     t = npn(c, (1.45, 0.8), s=0.6)
     ph.wire(c, [(1.0, 0.8), t["B"]])
-    ph.current(c, (0.3, 0.8), (1.0, 0.8), label=r"I_\mathrm{B}", side=-1, length=0.2)
+    ph.current(c, (0.3, 0.8), (1.0, 0.8), label=r"I_\mathrm{B}", side=-1, length=0.2, off=0.24)
     x = t["C"][0]
     ph.wire(c, [t["E"], (x, 0.15)])
     ground(c, (x, 0.15))

@@ -60,12 +60,12 @@ def esp32(c):
     t = nmos(c, (1.55, 0.95), s=0.6)
     gy = t["G"][1]
     black_box(c, -0.75, 0.45, -0.05, 1.25, "ESP32")
-    c.label((0.05, gy), r"3.3\ \mathrm{V}", pos="above", size="scriptsize")
+    c.label((0.15, gy), r"3.3\ \mathrm{V}", pos="above", size="scriptsize")
     ph.wire(c, [(-0.05, gy), (0.25, gy)])
     ph.resistor(c, (0.25, gy), (0.8, gy), r"220\ \Omega", size=0.45)
     ph.wire(c, [(0.8, gy), t["G"]])
     ph.junction(c, (1.0, gy))
-    ph.resistor(c, (1.0, gy), (1.0, 0.2), r"100\ \mathrm{k\Omega}", size=0.45, side=-1)
+    ph.resistor(c, (1.0, gy), (1.0, 0.2), r"100\ \mathrm{k}\Omega", size=0.45, side=-1)
     ground(c, (1.0, 0.2))
     x = t["D"][0]
     ph.wire(c, [t["S"], (x, 0.2)])

@@ -25,7 +25,7 @@ def predict(c):
     xb, xc = t["B"][0], t["C"][0]
     ph.wire(c, [t["B"], (0.6, 0.9), (0.6, 0.75)])
     ph.battery(c, (0.6, 0.25), (0.6, 0.75), r"V_\mathrm{BE}", size=0.12, plate=0.22, side=1)
-    c.arrow((0.35, 0.3), (0.85, 0.7), width=0.6)
+    c.arrow((0.38, 0.22), (0.72, 0.72), width=0.6)
     ph.wire(c, [(0.6, 0.25), (0.6, 0.0), (3.2, 0.0)])
     ph.wire(c, [t["E"], (xc, 0.0)])
     ph.junction(c, (xc, 0.0))

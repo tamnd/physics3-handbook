@@ -26,11 +26,12 @@ ALT = ("A circuit in two loops. On the left, a grey box marked Arduino has a pin
 
 @figure("e2-04-opening", size=(FULL, 2.2), alt=ALT)
 def opening(c):
-    black_box(c, 0.0, 0.35, 0.8, 1.25, "Arduino")
+    black_box(c, 0.0, 0.35, 0.8, 1.25)
+    c.text((0.4, 0.95), "Arduino", pos="center", size="footnotesize")
     ph.wire(c, [(0.8, 0.8), (1.0, 0.8)])
     c.text((0.78, 0.8), "D7", pos="left", size="scriptsize")
     ph.resistor(c, (1.0, 0.8), (1.7, 0.8), r"470\ \Omega", size=0.5)
-    ph.current(c, (1.0, 0.8), (1.7, 0.8), label=r"7\ \mathrm{mA}", side=-1, length=0.22)
+    ph.current(c, (1.0, 0.8), (1.7, 0.8), label=r"7\ \mathrm{mA}", side=-1, length=0.22, off=0.24)
     t = npn(c, (2.15, 0.8), s=0.6)
     ph.wire(c, [(1.7, 0.8), t["B"]])
     ph.wire(c, [t["E"], (t["E"][0], 0.0)])

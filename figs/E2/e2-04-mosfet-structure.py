@@ -41,12 +41,13 @@ def mosfet_structure(a, b):
     a.text((0.42, 0.75), "n", pos="center", size="footnotesize")
     a.text((1.97, 0.75), "n", pos="center", size="footnotesize")
     a.text((1.2, 0.3), "body, p", pos="center", size="footnotesize")
-    a.text((1.75, 1.05), "oxide", pos="right", size="scriptsize", color="muted")
+    a.text((1.48, 1.3), "oxide", pos="right", size="scriptsize", color="muted")
+    a.path([(1.76, 1.24), (1.75, 0.99)], color="muted", width=0.5, arrow="->")
     for x, y, name in ((0.42, 0.9, "S"), (1.2, 1.13, "G"), (1.97, 0.9, "D")):
         a.path([(x, y), (x, 1.45)], color="ink", width=0.9)
         a.text((x, 1.45), name, pos="above", size="footnotesize")
-    a.text((0.42, 0.1), "source", pos="below", size="scriptsize", color="muted")
-    a.text((1.97, 0.1), "drain", pos="below", size="scriptsize", color="muted")
+    a.text((0.42, 0.47), "source", pos="center", size="scriptsize", color="muted")
+    a.text((1.97, 0.47), "drain", pos="center", size="scriptsize", color="muted")
     a.caption = "a cut through the part"
 
     t = nmos(b, (0.75, 0.8), s=0.8, names=False)

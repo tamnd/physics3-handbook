@@ -1,6 +1,7 @@
 # The labels of figs/E2/e2-04-flyback.py in Vietnamese.
 'Two panels. The first is a circuit: a coil of 70 ohms and 0.10 henries hangs from plus 5 volts to the collector of an npn transistor, whose emitter is grounded and whose base is fed through 470 ohms. A diode sits across the coil, pointing up towards plus 5 volts. The second is a graph of the coil current, from 0 to 70 milliamperes, against time, from minus 0.5 to 4 milliseconds. Before time zero the current is steady at 69 milliamperes. With the diode it then falls along a smooth curve and reaches zero near 2.9 milliseconds, while the collector stays near 5.8 volts. With no diode, a dashed line drops almost straight down to zero in about 0.1 milliseconds, while the collector jumps to the breakdown of the transistor.': 'Hai hình. Hình thứ nhất là một mạch điện: một cuộn dây 70 ôm và 0,10 henry nối từ cộng 5 vôn xuống cực góp của một tranzito npn; cực phát của tranzito nối đất, cực gốc được cấp qua 470 ôm. Một điốt mắc song song với cuộn dây, chỉ lên phía cộng 5 vôn. Hình thứ hai là đồ thị dòng điện qua cuộn dây, từ 0 đến 70 miliampe, theo thời gian, từ âm 0,5 đến 4 mili giây. Trước thời điểm không, dòng điện đứng yên ở 69 miliampe. Khi có điốt, dòng điện sau đó giảm theo một đường cong trơn và về không ở gần 2,9 mili giây, trong khi cực góp giữ ở gần 5,8 vôn. Khi không có điốt, một đường nét đứt đổ gần như thẳng đứng về không trong khoảng 0,1 mili giây, trong khi hiệu điện thế cực góp vọt lên tới mức đánh thủng của tranzito.'
 '(a)~the coil and its diode': '(a)~cuộn dây và điốt của nó'
-'(b)~the coil current after t = 0': '(b)~dòng điện qua cuộn dây sau t = 0'
+'(b)~the coil current after the turn-off': '(b)~dòng điện qua cuộn dây sau khi ngắt'
 'with the diode:': 'có điốt:'
-'no diode: breakdown': 'không có điốt: đánh thủng'
+'no diode:': 'không có điốt:'
+'breakdown': 'đánh thủng'
