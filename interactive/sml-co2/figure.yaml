@@ -1,0 +1,66 @@
+# M3, chapter 6, fig:sml-dipole. The three vibrations of CO2 in the plane of the page, with a charge -e on each oxygen
+# atom and +2e on the carbon. The reader picks the mode, carbon-12 or carbon-13 in the middle, and the time in
+# periods, and sees the atoms, the dipole and the wave numbers of the three modes (measured: 1333, 2349 and 667 cm^-1
+# for carbon-12; the last two times 0.9715 for carbon-13). At the start values the picture is the antisymmetric
+# stretch at its largest step, as in panel (b) of the still picture, figs/M3/m3-06-dipole.py.
+inputs:
+  - key: mode
+    label:
+      en: "Mode: 1 symmetric stretch, 2 antisymmetric stretch, 3 bend"
+      vi: "Mode: 1 co giãn đối xứng, 2 co giãn phản đối xứng, 3 uốn"
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: carbon
+    label:
+      en: "Carbon in the middle, 12 or 13"
+      vi: "Cacbon ở giữa, 12 hoặc 13"
+    min: 12
+    max: 13
+    step: 1
+    start: 12
+  - key: t
+    label:
+      en: "Time, in periods"
+      vi: "Thời gian, tính bằng chu kì"
+    min: 0
+    max: 2
+    step: 0.02
+    start: 0
+readout:
+  - key: nu
+    label: "<var>ν̃</var>"
+    unit: "cm<sup>−1</sup>"
+    digits: 0
+  - key: c
+    label:
+      en: "carbon step over oxygen step"
+      vi: "bước cacbon trên bước ôxi"
+    unit: ""
+    digits: 3
+  - key: pmax
+    label:
+      en: "largest dipole"
+      vi: "lưỡng cực lớn nhất"
+    unit: "<var>ε</var><var>a</var>"
+    digits: 2
+say:
+  sym:
+    en: "The two oxygen atoms move apart and together while the carbon stays still. The dipole stays zero, so light at {nu} cm⁻¹ passes by."
+    vi: "Hai nguyên tử ôxi giãn ra và co vào trong khi cacbon đứng yên. Lưỡng cực luôn bằng không, nên ánh sáng ở {nu} cm⁻¹ đi qua."
+  anti:
+    en: "The carbon moves {c} times as far as each oxygen atom, the other way, along the line. The dipole swings along the line, so light at {nu} cm⁻¹ can drive this mode."
+    vi: "Cacbon đi xa gấp {c} lần mỗi nguyên tử ôxi, theo chiều ngược lại, dọc theo đường thẳng. Lưỡng cực dao động dọc đường thẳng, nên ánh sáng ở {nu} cm⁻¹ có thể kích thích mode này."
+  bend:
+    en: "The carbon moves off the line {c} times as far as each oxygen atom, the other way. The dipole swings across the line, so light at {nu} cm⁻¹ can drive this mode."
+    vi: "Cacbon lệch khỏi đường thẳng xa gấp {c} lần mỗi nguyên tử ôxi, theo chiều ngược lại. Lưỡng cực dao động vuông góc với đường thẳng, nên ánh sáng ở {nu} cm⁻¹ có thể kích thích mode này."
+checks:
+  - in: {mode: 2, carbon: 12, t: 0}
+    out: {nu: 2349, c: 2.665833333333333, pmax: 7.331666666666666, say: anti}
+  - in: {mode: 2, carbon: 13, t: 0}
+    out: {nu: 2282.1666433684854, c: 2.4602014919633928, pmax: 6.9204029839267855}
+  - in: {mode: 3, carbon: 13, t: 0.5}
+    out: {nu: 648.0226271293229, p: 6.9204029839267855, say: bend}
+  - in: {mode: 1, carbon: 13, t: 0}
+    out: {nu: 1333, c: 0, pmax: 0, p: 0, say: sym}

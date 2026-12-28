@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.72pt" height="179.57pt" viewBox="0 0 374.72 179.57">
 <!-- figure f6-04-grid2 from figs/F6/f6-04-grid2.py, function grid2; fig:bay-grid2 -->
-<metadata id="m3-figure">{"name": "f6-04-grid2", "source": "figs/F6/f6-04-grid2.py", "function": "grid2", "labels": ["fig:bay-grid2"], "sha256": "a620911d0bb8cc990df779cdd116db1bf34bd812b9afe9bbbaeef71bd821a398", "alt": "A map of q0, from -0.54 to -0.36, up, against delta, from 0.008 to 0.056, across. Two nested tilted ovals run from lower left to upper right around a dot at delta = 0.032, q0 = -0.45; the inner one spans about 0.02 to 0.04 in delta, the outer one about 0.016 to 0.048. Above the map a bell curve peaks over 0.032; to its right a bell curve on its side peaks at -0.45."}</metadata>
+<metadata id="m3-figure">{"name": "f6-04-grid2", "source": "figs/F6/f6-04-grid2.py", "function": "grid2", "labels": ["fig:bay-grid2"], "sha256": "53dedda525a8f728d9a38fc4997ca9a35090e3e2ca99441d67340752d655af57", "alt": "A map of q0, from -0.54 to -0.36, up, against delta, from 0.008 to 0.056, across. Two nested tilted ovals run from lower left to upper right around a dot at delta = 0.032, q0 = -0.45; the inner one spans about 0.02 to 0.04 in delta, the outer one about 0.016 to 0.048. Above the map a bell curve peaks over 0.032; to its right a bell curve on its side peaks at -0.45."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

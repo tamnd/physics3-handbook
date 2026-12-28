@@ -1,7 +1,7 @@
 ---
 title: Lực đặt xiên góc
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/02-trq-angle.md
-source_hash: "46d0d7da"
+source_hash: "9166266d"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Lực đẩy hợp với cán cờ lê góc 60°. (a) Cánh tay đòn là khoả
 Mômen của lực đẩy 40 N, cách trục 0,25 m, theo góc giữa lực và cán. Hãy nhìn đỉnh phẳng gần 90° và các chấm ở 60° và 90°.
 :::
 
-Mômen lực tổng tác dụng lên vật làm vật quay nhanh dần hoặc chậm dần, như Chương 10 sẽ trình bày. Vật đứng yên cần các mômen lực triệt tiêu nhau, và @sec:trq-balance biến ý này thành các điều kiện cân bằng. Ở trình độ đại học, mômen lực trở thành một vectơ dọc theo trục quay, như ở Chương 8 và Chương 10 của Tập M1.
+Mômen lực tổng tác dụng lên vật làm vật quay nhanh dần hoặc chậm dần, như Chương 11 sẽ trình bày. Vật đứng yên cần các mômen lực triệt tiêu nhau, và @sec:trq-balance biến ý này thành các điều kiện cân bằng. Ở trình độ đại học, mômen lực trở thành một vectơ dọc theo trục quay, như ở Chương 8 và Chương 10 của Tập M1.
 
 ::: check chk:trq-angle
 1. Lực \qty{50}{N} tác dụng cách trục quay \qty{0.40}{m}, hợp góc \qty{30}{°} với đường thẳng nối từ trục quay. Tìm mômen lực.
