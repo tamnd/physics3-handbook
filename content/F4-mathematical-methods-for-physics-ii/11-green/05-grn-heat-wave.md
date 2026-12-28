@@ -67,7 +67,7 @@ The arrivals are \qty{8.75}{ms} apart. The far pulse has the same shape and $2.0
 :::
 
 ::: figure fig:grn-pop {fig=f4-11-pop width=1 interactive=grn-retard}
-The pop of @ex:grn-pop. (a) The plane of the distance $r$ and the time $t$. The sound of the pop lies on the line $r = ct$, the edge of its light cone. It meets the phones at \qty{2.0}{m} and \qty{5.0}{m} at \qty{5.83}{ms} and \qty{14.58}{ms} (dots). (b) The pressure at the two phones against the time, in units of the near one. The same short pulse arrives \qty{8.75}{ms} later at the far phone, with $0.40$ of the height. In the moving figure, the slider sets the time from \qty{0}{ms} to \qty{20}{ms}, and the sound is a thin shell at $r = ct$ whose height falls as $1/r$.
+The pop of @ex:grn-pop. (a) The plane of the distance $r$ and the time $t$. The sound of the pop lies on the line $r = ct$, the edge of its light cone. It meets the phones at \qty{2.0}{m} and \qty{5.0}{m} at \qty{5.83}{ms} and \qty{14.58}{ms} (dots). (b) The pressure at the two phones against the time, in units of the near one. The same short pulse arrives \qty{8.75}{ms} later at the far phone, with $0.40$ of the height. In the moving figure, the slider sets the time from \qty{1}{ms} to \qty{20}{ms}, and the sound is a thin shell at $r = ct$ whose height falls as $1/r$.
 :::
 
 ## Inside and outside the cone

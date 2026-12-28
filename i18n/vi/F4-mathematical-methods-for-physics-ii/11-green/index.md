@@ -1,7 +1,7 @@
 ---
 title: Hàm Green
 source: content/F4-mathematical-methods-for-physics-ii/11-green/index.md
-source_hash: "9922271c"
+source_hash: "7445334a"
 translator: agent
 reviewed_by: ""
 ---
