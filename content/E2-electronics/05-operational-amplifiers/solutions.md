@@ -147,7 +147,7 @@ It is zero when $R_4/R_3 = R_2/R_1$: the two pairs must have the same ratio. The
 :::
 
 ::: solution exr:opa-psrr
-(a) $10^{66/20} = 2000$. The ripple acts like $\qty{50}{mV}/2000 = \qty{25}{\mu V}$ at the input, and the gain of 11 makes $\qty{0.28}{mV}$ at the output. That is well below a step of the converter: the chip itself rejects the ripple well. At $\qty{100}{Hz}$ and below, with 86 dB, it would let through ten times less.
+(a) With the 66 dB read off the plot, $10^{66/20} \approx 2000$. The ripple acts like $\qty{50}{mV}/2000 = \qty{25}{\mu V}$ at the input, and the gain of 11 makes $\qty{0.28}{mV}$ at the output. That is well below a step of the converter: the chip itself rejects the ripple well. At $\qty{100}{Hz}$ and below, with 86 dB, it would let through ten times less.
 
 (b) The divider of two equal resistors passes half the ripple, $\qty{25}{mV}$, to $V_\mathrm{ref}$. For the reference the circuit is a non-inverting amplifier: the input capacitor joins $R_\mathrm{in}$ to the source, which is at the ground for the ripple. So the gain is $1 + R_\mathrm{f}/R_\mathrm{in} = 11$, and the output carries $\qty{0.28}{V}$ of ripple, 56 steps of the converter. The $\qty{0.28}{mV}$ from the chip is a thousand times smaller.
 

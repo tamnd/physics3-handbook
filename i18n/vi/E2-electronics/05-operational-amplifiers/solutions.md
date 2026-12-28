@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/05-operational-amplifiers/solutions.md
-source_hash: "7f6bef51"
+source_hash: "2aa5d444"
 translator: agent
 reviewed_by: ""
 ---
@@ -151,7 +151,7 @@ Nó bằng không khi $R_4/R_3 = R_2/R_1$: hai cặp phải có cùng tỉ số.
 :::
 
 ::: solution exr:opa-psrr
-(a) $10^{66/20} = 2000$. Gợn sóng tác dụng như $\qty{50}{mV}/2000 = \qty{25}{\mu V}$ ở đầu vào, và hệ số khuếch đại 11 biến nó thành $\qty{0.28}{mV}$ ở đầu ra. Mức này thấp hơn nhiều so với một bước của bộ chuyển đổi: bản thân vi mạch nén gợn sóng tốt. Ở $\qty{100}{Hz}$ trở xuống, với 86 dB, nó còn để lọt ít hơn mười lần.
+(a) Lấy 66 dB đọc trên đồ thị, $10^{66/20} \approx 2000$. Gợn sóng tác dụng như $\qty{50}{mV}/2000 = \qty{25}{\mu V}$ ở đầu vào, và hệ số khuếch đại 11 biến nó thành $\qty{0.28}{mV}$ ở đầu ra. Mức này thấp hơn nhiều so với một bước của bộ chuyển đổi: bản thân vi mạch nén gợn sóng tốt. Ở $\qty{100}{Hz}$ trở xuống, với 86 dB, nó còn để lọt ít hơn mười lần.
 
 (b) Cầu chia áp gồm hai điện trở bằng nhau đưa một nửa gợn sóng, $\qty{25}{mV}$, tới $V_\mathrm{ref}$. Đối với mức chuẩn, mạch là một bộ khuếch đại không đảo: tụ ở đầu vào nối $R_\mathrm{in}$ với nguồn tín hiệu, vốn ở mức đất đối với gợn sóng. Vậy hệ số khuếch đại là $1 + R_\mathrm{f}/R_\mathrm{in} = 11$, và đầu ra mang $\qty{0.28}{V}$ gợn sóng, bằng 56 bước của bộ chuyển đổi. Phần $\qty{0.28}{mV}$ từ vi mạch nhỏ hơn một nghìn lần.
 

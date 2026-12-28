@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/05-operational-amplifiers/exercises.md
-source_hash: "c59af7f0"
+source_hash: "4c00356a"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ v_\mathrm{out} = \frac{R_4}{R_3 + R_4}\left(1 + \frac{R_2}{R_1}\right)v_2 - \
 :::
 
 ::: exercise exr:opa-psrr {level=2 kind=data}
-Nguồn $\qty{5.0}{V}$ từ USB mang một gợn sóng biên độ $\qty{50}{mV}$ ở $\qty{1}{kHz}$. Bảng thông số cho MCP6002 hệ số nén nguồn nuôi 86 dB ở tần số thấp, và đồ thị theo tần số của nó giảm xuống khoảng 66 dB ở $\qty{1}{kHz}$ [@microchip2020mcp6002]. Ở $\qty{1}{kHz}$, một thay đổi của nguồn nuôi khi đó tác dụng như một thay đổi ở đầu vào nhỏ hơn $10^{66/20}$ lần. (a) Tìm gợn sóng ở đầu vào, và ở đầu ra của bộ khuếch đại trong @ex:opa-sixteen, có hệ số khuếch đại 11. (b) Trong @fig:opa-single-supply, bỏ tụ mắc song song với điện trở dưới của cầu chia áp tạo mức chuẩn. Gợn sóng nào tới $V_\mathrm{ref}$, và gợn sóng nào tới đầu ra, với hệ số khuếch đại $1 + R_\mathrm{f}/R_\mathrm{in}$ mà mức chuẩn thấy? (c) Tìm gợn sóng ở đầu ra khi có tụ $\qty{10}{\mu F}$. So sánh mỗi đáp số với một bước của bộ chuyển đổi trên bo Arduino, $\qty{4.9}{mV}$.
+Nguồn $\qty{5.0}{V}$ từ USB mang một gợn sóng biên độ $\qty{50}{mV}$ ở $\qty{1}{kHz}$. Bảng thông số cho MCP6002 hệ số nén nguồn nuôi 86 dB ở tần số thấp [@microchip2020mcp6002]. Đọc trên đồ thị theo tần số của bảng thông số, hệ số này giảm xuống khoảng 66 dB ở $\qty{1}{kHz}$. Ở $\qty{1}{kHz}$, một thay đổi của nguồn nuôi khi đó tác dụng như một thay đổi ở đầu vào nhỏ hơn $10^{66/20}$ lần. (a) Tìm gợn sóng ở đầu vào, và ở đầu ra của bộ khuếch đại trong @ex:opa-sixteen, có hệ số khuếch đại 11. (b) Trong @fig:opa-single-supply, bỏ tụ mắc song song với điện trở dưới của cầu chia áp tạo mức chuẩn. Gợn sóng nào tới $V_\mathrm{ref}$, và gợn sóng nào tới đầu ra, với hệ số khuếch đại $1 + R_\mathrm{f}/R_\mathrm{in}$ mà mức chuẩn thấy? (c) Tìm gợn sóng ở đầu ra khi có tụ $\qty{10}{\mu F}$. So sánh mỗi đáp số với một bước của bộ chuyển đổi trên bo Arduino, $\qty{4.9}{mV}$.
 :::
 
 ## Từ dòng điện sang hiệu điện thế
