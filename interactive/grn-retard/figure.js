@@ -3,7 +3,8 @@
    time t after the pop, 1 to 20 ms. The picture: the pop at the left end of a line of distance, 0 to 7 m, the shell
    as a thin quarter circle around it, its height at the line as a spike in the accent, 2.0/r in units of the
    height at the near phone, riding down the thin curve 2.0/r, and the phones at 2.0 m and 5.0 m, filled once the
-   shell has passed them. The readout gives r and the height. At the start, 10 ms, the shell is 3.43 m out, between the phones, with the height 0.58. */
+   shell has passed them. The readout gives r and the height. At the start, 10 ms, the shell is 3.43 m out,
+   between the phones, with the height 0.58. */
 phbFigure("grn-retard", (function () {
   var W = 400, H = 260, X0 = 34, X1 = 370, Y0 = 200, RMAX = 7, C = 0.343, K = 60, CAP = 150;
   var PHONES = [2.0, 5.0];
