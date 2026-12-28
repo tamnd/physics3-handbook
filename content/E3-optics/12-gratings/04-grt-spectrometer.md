@@ -21,7 +21,7 @@ Now take two rays from one point of the slit, which meet the grating a small dis
 $$ L' = L\,\frac{\cos^2\theta_m}{\cos^2\theta_\mathrm{i}} . $$ {#eq:grt-virtual-source}
 :::
 
-So the camera sees each colour come from its own distance. Take a DVD lit square on and a slit at $L = \qty{297}{mm}$. The D lines, at $52.8^\circ$, then seem to come from \qty{109}{mm}. The blue line of mercury at \qty{436}{nm} seems to come from \qty{194}{mm}, and red light of \qty{700}{nm} from \qty{31}{mm}. A camera focuses on one distance at a time. For the phone of Chapter 4, an error of one dioptre in the focus blurs a line over $\qty{2.36}{mm} \times \qty{1}{m^{-1}} = \qty{2.36e-3}{rad}$, or 7 pixels. Focused on the D lines, it blurs the line at \qty{436}{nm} over 25 pixels and H$\alpha$ at \qty{656}{nm} over 37.
+So the camera sees each colour come from its own distance. Take a DVD lit square on and a slit at $L = \qty{297}{mm}$. The D lines, at $52.8^\circ$, then seem to come from \qty{109}{mm}. The blue line of mercury at \qty{436}{nm} seems to come from \qty{194}{mm}, and red light of \qty{700}{nm} from \qty{31}{mm}. A camera focuses on one distance at a time. For the phone of Chapter 4, an error of one dioptre in the focus blurs a line over $\qty{2.36}{mm} \times \qty{1}{m^{-1}} = \qty{2.36e-3}{rad}$, or 7 pixels. Set its lens \qty{1}{cm} from the DVD and focus it on the D lines. It then blurs the line at \qty{436}{nm} over 25 pixels and H$\alpha$ at \qty{656}{nm} over 37.
 
 The collimator cures this. With the slit in its focal plane, $L$ is infinite, and by @eq:grt-virtual-source so is $L'$ for every colour. A camera focused at infinity then draws every line sharp.
 

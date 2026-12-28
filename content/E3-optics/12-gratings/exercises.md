@@ -79,11 +79,11 @@ A spectrometer has a collimator of \qty{100}{mm}, a grating of 600 lines per mil
 :::
 
 ::: exercise exr:grt-pupil-limit {level=2 kind=computation}
-A phone camera with $f = \qty{4.25}{mm}$ at f/1.8 and pixels \qty{1.41}{\micro m} apart looks at the first order of a transmission grating of 1000 lines per millimetre, lit square on, near the D lines. (a) Find the angle of the order, and the resolving power that the pupil allows. (b) Find the step in wavelength from one pixel to the next, and the distance of the D lines in pixels. (c) Which limit is the worst here: the pupil, the pixels or a slit \qty{0.1}{mm} wide behind a collimator of \qty{333}{mm}? (d) Is this grating or a DVD the better choice for a phone?
+A phone camera with $f = \qty{4.25}{mm}$ at f/1.8 and pixels \qty{1.41}{\micro m} apart looks at a transmission grating of 1000 lines per millimetre. The grating is lit square on, and the camera takes the first order near the D lines. (a) Find the angle of the order, and the resolving power that the pupil allows. (b) Find the step in wavelength from one pixel to the next, and the distance of the D lines in pixels. (c) Which limit is the worst here: the pupil, the pixels or a slit \qty{0.1}{mm} wide behind a collimator of \qty{333}{mm}? (d) Is this grating or a DVD the better choice for a phone?
 :::
 
 ::: exercise exr:grt-two-lines {level=2 kind=computation}
-Calibrate the sample record of @sec:grt-dvd-lab on two lines only: the blue line of mercury at \qty{435.8335}{nm}, at pixel 1290.2, and the green line at \qty{546.0750}{nm}, at pixel 1913.0. Take $f = 3014$ and $x_0 = 2016$. (a) Solve @eq:grt-calibration for its two coefficients, and find $d$ and $\theta_\mathrm{c}$. (b) Read the D lines at pixels 2190.0 and 2194.2. (c) Read the violet line at pixel 1123.7 and the yellow line at pixel 2122.8, and compare them with NIST. What do five lines give that two lines cannot?
+Calibrate the sample record of @sec:grt-dvd-lab on two lines only. The blue line of mercury, at \qty{435.8335}{nm}, lies at pixel 1290.2, and the green line, at \qty{546.0750}{nm}, at pixel 1913.0. Take $f = 3014$ and $x_0 = 2016$. (a) Solve @eq:grt-calibration for its two coefficients, and find $d$ and $\theta_\mathrm{c}$. (b) Read the D lines at pixels 2190.0 and 2194.2. (c) Read the violet line at pixel 1123.7 and the yellow line at pixel 2122.8, and compare them with NIST. What do five lines give that two lines cannot?
 :::
 
 ::: exercise exr:grt-step-pixel {level=3 kind=derivation}
@@ -118,12 +118,12 @@ Model a dark line as a rectangle: the flux drops to 0.05 of the continuum over a
 The two razor blades of a slit are not exactly parallel. Along the slit its width grows from \qty{0.08}{mm} at the top to \qty{0.14}{mm} at the bottom (@fig:grt-exr-wedge). The slit stands in the focal plane of a collimator of \qty{333}{mm}, in front of a DVD lit square on. One pixel covers \qty{0.146}{nm} near the D lines. (a) Find the width of the image of the slit at the top and the bottom, in nanometres and in pixels. (b) At which width of the slit would its image be as wide as the distance of the D lines? (c) On which row of the photo are the D lines split best, and why must all the lines be read on one row?
 
 ::: figure fig:grt-exr-wedge {fig=e3-12-exr-wedge width=0.8}
-A slit whose edges are not parallel, \qty{0.08}{mm} wide at the top and \qty{0.14}{mm} at the bottom, and the D lines in the photo, narrow at the top and wide at the bottom. Not to scale.
+A slit whose edges are not parallel, \qty{0.08}{mm} wide at the top and \qty{0.14}{mm} at the bottom. The D lines in the photo are narrow at the top and wide at the bottom. Not to scale.
 :::
 :::
 
 ::: exercise exr:grt-dvd-littrow {level=3 kind=context}
-A piece of a DVD with its metal left on is a reflection grating. Light from the slit falls on it near the Littrow arrangement, and the phone looks back along the light (@fig:grt-exr-littrow). (a) Show that a DVD lit square on gives no second order of the D lines. (b) At which angle does the second order of \qty{589.29}{nm} go back along the light? (c) Find the angular dispersion there, the step in wavelength from one pixel to the next with $f = 3014$ pixels, and the distance of the D lines in pixels. (d) A slit \qty{0.1}{mm} wide stands \qty{297}{mm} from the DVD, with no collimator. Show that the D lines still come to a sharp focus, and find the width of the image of the slit in nanometres by @eq:grt-slit-width. (e) Which wavelength of the first order comes back at the same angle, and does it spoil the photo?
+A piece of a DVD with its metal left on is a reflection grating. Light from the slit falls on it near the Littrow arrangement, and the phone looks back along the light (@fig:grt-exr-littrow). (a) Show that a DVD lit square on gives no second order of the D lines. (b) At which angle does the second order of \qty{589.29}{nm} go back along the light? (c) Find the angular dispersion there. With $f = 3014$ pixels, find the step in wavelength from one pixel to the next, and the distance of the D lines in pixels. (d) A slit \qty{0.1}{mm} wide stands \qty{297}{mm} from the DVD, with no collimator. Show that the D lines still come to a sharp focus, and find the width of the image of the slit in nanometres by @eq:grt-slit-width. (e) Which wavelength of the first order comes back at the same angle, and does it spoil the photo?
 
 ::: figure fig:grt-exr-littrow {fig=e3-12-exr-littrow width=0.8}
 A DVD used as a reflection grating near the Littrow arrangement, seen from above. The tube with the slit and the phone lie side by side, and both point at the DVD at the angle $\theta_\mathrm{L}$ from its normal. The second order goes back along the light.
