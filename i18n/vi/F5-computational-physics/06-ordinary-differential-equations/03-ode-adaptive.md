@@ -1,7 +1,7 @@
 ---
 title: Bước thích nghi
 source: content/F5-computational-physics/06-ordinary-differential-equations/03-ode-adaptive.md
-source_hash: "6c53223c"
+source_hash: "50f67a3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -175,7 +175,7 @@ Mỗi lần giảm dung sai mười lần, số bước tăng khoảng 1,58 lầ
 
 Dung sai không phải là sai số ở cuối. Với $\mathrm{Tol} = 10^{-10}$, sai số sau một vòng quỹ đạo là $1{,}71 \times 10^{-7}$ au. Con số đó bằng $7{,}7 \times 10^{-8}$ của $a$, gần gấp 800 lần dung sai. Có hai nguyên nhân cộng lại. Thứ nhất, mỗi bước trong 250 bước đều mắc một sai số, và các sai số này cộng dồn. Thứ hai, sai số về tốc độ làm thay đổi năng lượng của quỹ đạo, kéo theo thay đổi chu kì. Sao chổi tính được vì thế chạy trước hoặc tụt lại sau, mỗi ngày thêm một chút. Sai số dọc theo quỹ đạo của nó tiếp tục lớn dần theo thời gian, kể cả khi bước gây ra nó đã qua từ lâu.
 
-Bảng cho thấy sai số ở cuối tỉ lệ với dung sai: mỗi lần giảm dung sai mười lần, sai số giảm từ 9,0 đến 9,8 lần. Vì vậy có thể kiểm tra một lượt chạy bằng cách chạy lại với dung sai nhỏ hơn mười lần. Nếu hai kết quả chênh nhau $\delta$, thì kết quả đầu sai khoảng $\delta$, còn kết quả sau sai khoảng một phần mười của $\delta$. Phép kiểm tra này tốn thêm một lượt chạy, và đó là cách trung thực duy nhất để biết sai số ở cuối.
+Bảng cho thấy sai số ở cuối tỉ lệ với dung sai: mỗi lần giảm dung sai mười lần, sai số giảm từ 9,0 đến 9,8 lần. Vì vậy có thể kiểm tra một lượt chạy bằng cách chạy lại với dung sai nhỏ hơn mười lần. Nếu hai kết quả chênh nhau $\delta$, thì kết quả đầu sai khoảng $\delta$, còn kết quả sau sai khoảng một phần mười của $\delta$. Phép kiểm tra này tốn thêm một lượt chạy, và đó là một cách đơn giản và đáng tin để biết sai số ở cuối.
 
 ## Một cặp công thức hai bậc
 

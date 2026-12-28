@@ -1,12 +1,12 @@
 ---
 title: Các phương pháp Runge-Kutta
 source: content/F5-computational-physics/06-ordinary-differential-equations/02-ode-runge-kutta.md
-source_hash: "511a5366"
+source_hash: "b7ec107f"
 translator: agent
 reviewed_by: ""
 ---
 
-Sai số của phương pháp Euler chỉ giảm tỉ lệ thuận với độ dài bước. Trên quỹ đạo của sao chổi Encke, sau 77 248 bước nó vẫn còn lệch 0,45 au. Muốn sai số chỉ còn $2 \times 10^{-8}$ au thì cần cỡ $1{,}6 \times 10^{12}$ bước, và sai số làm tròn của ngần ấy phép cộng (Chương 2) sẽ làm hỏng kết quả trước đã. Cách chữa là dùng một độ dốc tốt hơn. Năm 1895, Carl Runge đề xuất lấy độ dốc tại điểm giữa của bước [@runge1895]. Năm 1901, Wilhelm Kutta phát triển ý tưởng đó thành bốn độ dốc [@kutta1901].
+Sai số của phương pháp Euler chỉ giảm tỉ lệ thuận với độ dài bước. Trên quỹ đạo của sao chổi Encke, sau 77 248 bước nó vẫn còn lệch 0,45 au. Muốn sai số chỉ còn $2{,}2 \times 10^{-8}$ au thì cần cỡ $1{,}6 \times 10^{12}$ bước, và sai số làm tròn của ngần ấy phép cộng (Chương 2) sẽ làm hỏng kết quả trước đã. Cách chữa là dùng một độ dốc tốt hơn. Năm 1895, Carl Runge đề xuất lấy độ dốc tại điểm giữa của bước [@runge1895]. Năm 1901, Wilhelm Kutta phát triển ý tưởng đó thành bốn độ dốc [@kutta1901].
 
 ## Phương pháp điểm giữa
 
@@ -22,7 +22,7 @@ Vì sao cách này tốt hơn? Ta xét một phương trình; với một hệ, 
 - Khai triển $k_2$ đến bậc nhất theo $h$. Ta được $f + \tfrac12 h f_t + \tfrac12 h k_1 f_y + O(h^2)$, với $k_1 = f$.
 - Do đó bước tính cho $y_n + h k_2 = y_n + h f + \tfrac12 h^2 (f_t + f_y f) + O(h^3)$.
 
-Hai biểu thức trùng nhau đến số hạng chứa $h^2$. Sai số của một bước có bậc $h^3$, còn sai số tích luỹ có bậc $h^2$. Phương pháp điểm giữa có *bậc 2*, với giá phải trả là hai lần tính độ dốc cho mỗi bước.
+Hai biểu thức trùng nhau đến số hạng chứa $h^2$. Sai số của một bước có bậc $h^3$, còn sai số toàn cục có bậc $h^2$. Phương pháp điểm giữa có *bậc 2*, với giá phải trả là hai lần tính độ dốc cho mỗi bước.
 
 ## Phương pháp bậc 4
 

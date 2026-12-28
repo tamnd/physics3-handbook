@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/06-ordinary-differential-equations/solutions.md
-source_hash: "831ea112"
+source_hash: "1dab51ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ode-euler-energy
-(a) Theo @eq:ode-euler-growth, bình phương biên độ tăng $1 + h^2$ lần sau mỗi bước, nên biên độ tăng $(1 + h^2)^{1/2}$ lần. Sau $T/h$ bước, hệ số là $(1 + h^2)^{T/(2h)}$. Lôgarit của nó là $\tfrac{T}{2h}\ln(1 + h^2)$. Với bước ngắn, $\ln(1 + h^2) \approx h^2$, nên lôgarit gần bằng $hT/2$, và hệ số gần bằng $e^{hT/2}$.
+(a) Theo @eq:ode-euler-growth, bình phương biên độ tăng $1 + h^2$ lần sau mỗi bước, nên biên độ tăng $(1 + h^2)^{1/2}$ lần. Sau $T/h$ bước, hệ số là $(1 + h^2)^{T/(2h)}$. Logarit của nó là $\tfrac{T}{2h}\ln(1 + h^2)$. Với bước ngắn, $\ln(1 + h^2) \approx h^2$, nên logarit gần bằng $hT/2$, và hệ số gần bằng $e^{hT/2}$.
 
 (b) Biên độ tăng không quá 1 phần trăm nếu $hT/2 \le \ln 1{,}01 = 0{,}0099503$. Với $T = 20\pi = 62{,}832$, điều này đòi hỏi $h \le 2 \times 0{,}0099503/62{,}832 = 3{,}167 \times 10^{-4}$. Tức là $62{,}832/(3{,}167 \times 10^{-4})$, khoảng 198 000 bước.
 
@@ -156,7 +156,7 @@ Nghiệm đúng có $y'' = \partial f/\partial t + f\,\partial f/\partial y$, n�
 :::
 
 ::: hint exr:ode-energy-check
-Ở câu (a), lấy đạo hàm của $E$ và $L$ rồi thay các phương trình chuyển động vào. Ở câu (b), lấy lôgarit: $\mathrm{d}P/P = -\tfrac32\,\mathrm{d}E/E$. Ở câu (c), sao chổi đi trước một khoảng thời gian $\delta t$ sẽ cách sao chổi thật một đoạn $v_\mathrm{p}\,\delta t$ dọc theo quỹ đạo.
+Ở câu (a), lấy đạo hàm của $E$ và $L$ rồi thay các phương trình chuyển động vào. Ở câu (b), lấy logarit: $\mathrm{d}P/P = -\tfrac32\,\mathrm{d}E/E$. Ở câu (c), sao chổi đi trước một khoảng thời gian $\delta t$ sẽ cách sao chổi thật một đoạn $v_\mathrm{p}\,\delta t$ dọc theo quỹ đạo.
 :::
 
 ::: solution exr:ode-energy-check
@@ -166,7 +166,7 @@ Nghiệm đúng có $y'' = \partial f/\partial t + f\,\partial f/\partial y$, n�
 
 (c) Sau mười ngày đầu, sao chổi tính được chuyển động trên một quỹ đạo hơi nhỏ hơn, với chu kì ngắn hơn. Nó trở về điểm cận nhật sớm 0,0134 ngày. Đến cuối lượt chạy, nó đã vượt qua điểm cận nhật một đoạn $0{,}0401 \times 0{,}0134 = 5{,}4 \times 10^{-4}$ au. Tại điểm cận nhật, quỹ đạo hướng theo chiều $+y$, nên sai số nằm dọc theo quỹ đạo, về phía trước. Sự thay đổi của $L$ hầu như không làm đổi hình dạng quỹ đạo, vì vậy gần như toàn bộ sai số là sai số về thời gian.
 
-(d) Ở cuối lượt chạy, $E$ chỉ lệch $+3{,}6 \times 10^{-6}$. Chu kì tính từ giá trị này chỉ ngắn đi 0,0065 ngày, bằng một nửa độ trễ thật. Độ trễ tích luỹ dần trong suốt vòng quỹ đạo, theo năng lượng mà quỹ đạo có vào từng lúc. Phép kiểm tra ở cuối chỉ thấy năng lượng ở cuối, chứ không thấy năng lượng mà sao chổi đã có trên đường đi.
+(d) Ở cuối lượt chạy, $E$ chỉ lệch $+3{,}6 \times 10^{-6}$. Chu kì tính từ giá trị này chỉ ngắn đi 0,0065 ngày, bằng một nửa khoảng đến sớm thật. Khoảng ấy tích luỹ dần trong suốt vòng quỹ đạo, theo năng lượng mà quỹ đạo có vào từng lúc. Phép kiểm tra ở cuối chỉ thấy năng lượng ở cuối, chứ không thấy năng lượng mà sao chổi đã có trên đường đi.
 
 (e) Không. Các phương trình bảo toàn $E$ và $L$ với mọi giá trị của $\mu$. Một chương trình dùng $\mu$ sai vẫn bảo toàn $E$ và $L$ của chính nó đến từng chữ số, nhưng chu kì vẫn sai. Một mô hình chỉ có riêng Mặt Trời bảo toàn $E$ chính xác, trong khi sao chổi thật, bị Sao Mộc kéo, thì không. Sự bảo toàn kiểm tra phương pháp, chứ không kiểm tra mô hình.
 :::

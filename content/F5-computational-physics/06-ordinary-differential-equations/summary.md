@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- In 1759 Clairaut, Lalande and Lepaute predicted the return of Halley's comet by hand, with the pull of Jupiter and Saturn. Comet 2P/Encke, followed for ten years against the ephemeris of JPL Horizons, is the test of the code of this chapter.
+- In 1758 Clairaut, Lalande and Lepaute predicted the return of Halley's comet by hand, with the pull of Jupiter and Saturn. Comet 2P/Encke, followed for ten years against the ephemeris of JPL Horizons, is the test of the code of this chapter.
 - An equation of motion of order $n$ becomes a system of first order, @eq:ode-system, whose state holds the unknown and its first $n - 1$ derivatives. The pendulum @eq:ode-pendulum has a state of 2 numbers, and the comet with the Sun and the eight planets one of 60.
 - If $\mathbf{f}$ is continuous and satisfies a Lipschitz condition @eq:ode-lipschitz near the start, the initial value problem has exactly one solution on some interval. Without the condition, $y' = 3y^{2/3}$ has two solutions from 0. With it, the interval may still end, as for $y' = y^2$.
 - Euler's method @eq:ode-euler follows the slope at the start of each step. Its local error is $h^2\mathbf{y}''/2$. If $\mathbf{f}$ satisfies @eq:ode-lipschitz and $|\mathbf{y}''|$ is bounded, its global error obeys @eq:ode-euler-bound, of order 1.

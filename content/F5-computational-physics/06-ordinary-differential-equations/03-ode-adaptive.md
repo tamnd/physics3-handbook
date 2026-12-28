@@ -171,7 +171,7 @@ Each tenfold cut of the tolerance makes the number of steps grow by about 1.58, 
 
 The tolerance is not the error at the end. With $\mathrm{Tol} = 10^{-10}$, the error after one orbit is $1.71 \times 10^{-7}$ au. That is $7.7 \times 10^{-8}$ of $a$, almost 800 times the tolerance. Two causes add up. First, the 250 steps each make an error, and these errors add. Second, an error in the speed changes the energy of the orbit, and with it the period. The computed comet then runs ahead or falls behind, a little more each day. Its error along the orbit grows with time even after the step that caused it.
 
-The table shows that the error at the end scales with the tolerance: each tenfold cut divides it by 9.0 to 9.8. So a run can be checked by repeating it with a tenfold smaller tolerance. If the two results differ by $\delta$, the first is off by about $\delta$, and the second by about a tenth of that. That check costs one more run, and it is the only honest way to learn the error at the end.
+The table shows that the error at the end scales with the tolerance: each tenfold cut divides it by 9.0 to 9.8. So a run can be checked by repeating it with a tenfold smaller tolerance. If the two results differ by $\delta$, the first is off by about $\delta$, and the second by about a tenth of that. That check costs one more run, and it is a simple and honest way to learn the error at the end.
 
 ## A pair of orders
 

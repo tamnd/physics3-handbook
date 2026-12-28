@@ -1065,3 +1065,19 @@
     en: [anharmonicities]
   home: Q2/04-the-harmonic-oscillator/08-qho-molecules
   prerequisites: [quantum-harmonic-oscillator]
+- id: state-vector
+  term:
+    en: state vector
+    vi: vectơ trạng thái
+  forms:
+    en: [state vectors]
+  home: Q2/05-the-formalism/02-brk-kets
+  prerequisites: [superposition-of-states, probability-amplitude]
+- id: observable
+  term:
+    en: observable
+    vi: đại lượng quan sát được
+  forms:
+    en: [observables]
+  home: Q2/05-the-formalism/04-brk-observables
+  prerequisites: [state-vector, born-rule]

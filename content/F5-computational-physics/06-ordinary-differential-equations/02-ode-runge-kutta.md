@@ -2,7 +2,7 @@
 title: Runge-Kutta methods
 ---
 
-Euler's error falls only in proportion to the step. On the orbit of Encke it leaves 0.45 au after 77,248 steps. An error of $2 \times 10^{-8}$ au would take some $1.6 \times 10^{12}$ steps, and the round-off of that many additions (Chapter 2) would spoil the result first. The cure is a better slope. Carl Runge proposed in 1895 to take the slope at the middle of the step [@runge1895]. Wilhelm Kutta carried the idea to four slopes in 1901 [@kutta1901].
+Euler's error falls only in proportion to the step. On the orbit of Encke it leaves 0.45 au after 77,248 steps. An error of $2.2 \times 10^{-8}$ au would take some $1.6 \times 10^{12}$ steps, and the round-off of that many additions (Chapter 2) would spoil the result first. The cure is a better slope. Carl Runge proposed in 1895 to take the slope at the middle of the step [@runge1895]. Wilhelm Kutta carried the idea to four slopes in 1901 [@kutta1901].
 
 ## The midpoint method
 

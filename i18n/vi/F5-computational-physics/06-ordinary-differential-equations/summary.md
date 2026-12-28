@@ -1,15 +1,15 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/06-ordinary-differential-equations/summary.md
-source_hash: "0bd9df9a"
+source_hash: "62082386"
 translator: agent
 reviewed_by: ""
 ---
 
-- Năm 1759, Clairaut, Lalande và Lepaute tính tay ngày trở lại của sao chổi Halley, có kể đến lực hút của Sao Mộc và Sao Thổ. Sao chổi 2P/Encke, được theo dõi trong mười năm và so với lịch thiên văn của JPL Horizons, là phép thử cho chương trình của chương này.
+- Năm 1758, Clairaut, Lalande và Lepaute tính tay ngày trở lại của sao chổi Halley, có kể đến lực hút của Sao Mộc và Sao Thổ. Sao chổi 2P/Encke, được theo dõi trong mười năm và so với lịch thiên văn của JPL Horizons, là phép thử cho chương trình của chương này.
 - Một phương trình chuyển động cấp $n$ trở thành một hệ cấp một, @eq:ode-system, với trạng thái gồm ẩn và $n - 1$ đạo hàm đầu tiên của nó. Con lắc @eq:ode-pendulum có trạng thái gồm 2 số, còn sao chổi cùng Mặt Trời và tám hành tinh có trạng thái gồm 60 số.
 - Nếu $\mathbf{f}$ liên tục và thoả mãn điều kiện Lipschitz @eq:ode-lipschitz gần điểm đầu, thì bài toán giá trị ban đầu có đúng một nghiệm trên một khoảng nào đó. Thiếu điều kiện này, $y' = 3y^{2/3}$ có hai nghiệm xuất phát từ 0. Có điều kiện này, khoảng ấy vẫn có thể kết thúc, như với $y' = y^2$.
-- Phương pháp Euler @eq:ode-euler đi theo độ dốc ở đầu mỗi bước. Sai số của một bước là $h^2\mathbf{y}''/2$. Nếu $\mathbf{f}$ thoả mãn @eq:ode-lipschitz và $|\mathbf{y}''|$ bị chặn, thì sai số tích luỹ tuân theo @eq:ode-euler-bound, có bậc 1.
+- Phương pháp Euler @eq:ode-euler đi theo độ dốc ở đầu mỗi bước. Sai số của một bước là $h^2\mathbf{y}''/2$. Nếu $\mathbf{f}$ thoả mãn @eq:ode-lipschitz và $|\mathbf{y}''|$ bị chặn, thì sai số toàn cục tuân theo @eq:ode-euler-bound, có bậc 1.
 - Với dao động tử, phương pháp Euler nhân năng lượng với $1 + h^2$ sau mỗi bước, @eq:ode-euler-growth. Với bước một ngày, sau một chu kì nó đưa sao chổi Encke từ điểm cận nhật ra cách Mặt Trời 12,09 au. Ngay cả 77 248 bước vẫn để sao chổi cách Mặt Trời 0,79 au.
 - Phương pháp điểm giữa @eq:ode-midpoint lấy độ dốc tại nửa bước. Kết quả của nó khớp với chuỗi Taylor đến số hạng $h^2$, nên nó có bậc 2 với hai lần tính độ dốc mỗi bước.
 - RK4, @eq:ode-rk4, lấy bốn độ dốc với các trọng số 1, 2, 2 và 1 chia cho 6. Khi $\mathbf{f}$ chỉ phụ thuộc vào $t$, nó chính là quy tắc Simpson. Với $y' = \lambda y$, nó nhân $y_n$ với chuỗi Taylor của $e^{h\lambda}$ cắt sau luỹ thừa bậc bốn, @eq:ode-rk4-linear.

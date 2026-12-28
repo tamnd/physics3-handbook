@@ -162,7 +162,7 @@ In (a), differentiate $E$ and $L$ and put in the equations of motion. In (b), ta
 
 (c) After the first ten days the computed comet moves on a slightly smaller orbit, with the shorter period. It comes back to perihelion 0.0134 days early. At the end it has passed perihelion by $0.0401 \times 0.0134 = 5.4 \times 10^{-4}$ au. At perihelion the orbit runs in the direction of $+y$, so the error lies along the orbit and ahead. The change of $L$ hardly moves the shape, and so nearly the whole error is in time.
 
-(d) At the end, $E$ is off by only $+3.6 \times 10^{-6}$. The period from that value is 0.0065 days short, half the true lag. The lag builds up during the orbit, with the energy of the orbit as it was then. A check at the end sees only the energy at the end, not the energy the comet had on the way.
+(d) At the end, $E$ is off by only $+3.6 \times 10^{-6}$. The period from that value is 0.0065 days short, half the true lead. The lead builds up during the orbit, with the energy of the orbit as it was then. A check at the end sees only the energy at the end, not the energy the comet had on the way.
 
 (e) No. The equations conserve $E$ and $L$ for every value of $\mu$. A program with a wrong $\mu$ conserves its own $E$ and $L$ to every digit, and still has the wrong period. A model of the Sun by itself conserves $E$ exactly, while the real comet, pulled by Jupiter, does not. Conservation checks the method, not the model.
 :::
