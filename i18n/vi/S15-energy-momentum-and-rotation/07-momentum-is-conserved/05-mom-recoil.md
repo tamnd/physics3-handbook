@@ -1,7 +1,7 @@
 ---
 title: Sự giật lùi và vụ nổ
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/05-mom-recoil.md
-source_hash: "3ec50da8"
+source_hash: "380827c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ \Delta v = \frac{\qty{3.45e6}{kg m/s}}{\qty{4.5e9}{kg} + \qty{579.4}{kg}} = \
 DART và Dimorphos, không theo tỉ lệ. (a) DART đâm gần như trực diện vào Dimorphos. (b) Vật chất bắn ra mang động lượng về phía sau, nên Dimorphos nhận động lượng lớn hơn động lượng DART mang tới.
 :::
 
-Chu kì quỹ đạo của Dimorphos giảm từ \qty{11.92}{h} xuống \qty{11.37}{h}, tức ngắn đi 33 phút [@thomas2023]. Từ đó, @cheng2023 tìm được độ biến thiên vận tốc dọc theo quỹ đạo là \qty{2.70}{mm/s}, khoảng 3,5 lần giá trị ước lượng. Phần thêm này đến từ sự giật lùi. Cú va chạm hất đất đá và bụi, tức vật chất bắn ra, ngược lại theo đường đi của DART. Vì vậy Dimorphos nhận thêm động lượng về phía trước. Theo hình dung đơn giản này, vật chất bắn ra mang động lượng khoảng 2,5 lần động lượng của DART. Hệ số này phụ thuộc vào khối lượng riêng giả định. Với khối lượng riêng từ 1500 đến \qty{3300}{kg/m^3}, @cheng2023 cho hệ số từ 2,2 đến 4,9.
+Chu kì quỹ đạo của Dimorphos giảm từ \qty{11.92}{h} xuống \qty{11.37}{h}, tức ngắn đi 33 phút [@thomas2023]. Từ đó, @cheng2023 tìm được độ biến thiên vận tốc dọc theo quỹ đạo là \qty{2.70}{mm/s}, khoảng 3,5 lần giá trị ước lượng. Phần thêm này đến từ sự giật lùi. Cú va chạm hất đất đá và bụi, tức vật chất bắn ra, ngược lại theo đường đi của DART. Vì vậy Dimorphos nhận thêm động lượng về phía trước. Theo hình dung đơn giản này, vật chất bắn ra mang động lượng khoảng 2,5 lần động lượng của DART. Một phép tính đầy đủ hơn của @cheng2023 cho 3,61 thay cho 3,5. Giá trị này phụ thuộc vào khối lượng riêng giả định của Dimorphos: từ 2,2 đến 4,9 với khối lượng riêng từ 1500 đến \qty{3300}{kg/m^3}.
 
 ::: check chk:mom-recoil
 1. Khẩu súng trường \qty{4.0}{kg} bắn viên đạn \qty{0.010}{kg} với tốc độ \qty{400}{m/s}. Tìm vận tốc giật lùi của súng.

@@ -26,7 +26,7 @@ reviewed_by: ""
 
 ::: answer chk:mom-sticky
 1. Theo @eq:mom-sticky, $v' = \qty{2.0}{kg m/s} / \qty{2.0}{kg} = \qty{1.0}{m/s}$. Khi đó $K = \tfrac12 \times \qty{1.0}{kg} \times (\qty{2.0}{m/s})^2 = \qty{2.0}{J}$ và $K' = \tfrac12 \times \qty{2.0}{kg} \times (\qty{1.0}{m/s})^2 = \qty{1.0}{J}$, nên một nửa động năng bị mất.
-2. Động lượng tổng là $\qty{1.0}{kg m/s} - \qty{1.0}{kg m/s} = 0$, nên $v' = 0$ và cả hai xe đều dừng. Toàn bộ \qty{1.0}{J} bị mất. Phần này thành nội năng của miếng Velcro hay đất nặn bị ép, và một ít thoát ra thành âm thanh.
+2. Động lượng tổng là $\qty{1.0}{kg m/s} - \qty{1.0}{kg m/s} = 0$, nên $v' = 0$ và cả hai xe đều dừng. Toàn bộ \qty{1.0}{J} bị mất. Phần này thành nội năng của miếng dán Velcro hay đất nặn bị ép, và một ít thoát ra thành âm thanh.
 3. $v' = \qty{0.020}{kg} \times \qty{5.0}{m/s} / \qty{0.50}{kg} = \qty{0.20}{m/s}$. Phần còn lại là $0{,}020 / 0{,}50 = 0{,}040$, nên chỉ 4 phần trăm động năng còn lại.
 4. Sai. Động lượng của hệ kín luôn được bảo toàn. Chính động năng mới chuyển thành nội năng và âm thanh. Động lượng là vectơ, nên không thể biến thành nhiệt.
 5. Động lượng tổng là $\qty{0.60}{kg m/s} + \qty{0.10}{kg m/s} = \qty{0.70}{kg m/s}$, nên $v' = \qty{0.70}{kg m/s} / \qty{2.0}{kg} = \qty{0.35}{m/s}$.
