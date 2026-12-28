@@ -56,7 +56,7 @@ With 112 events all is as promised, but with 28 events two things go wrong. One 
 Toy experiments with a peak of a quarter of the events at 125 GeV on a flat background from 110 to 150 GeV. (a) The fitted $\hat M$ of 10 000 toys of 28 events, on a logarithmic axis. Most lie near 125 GeV, but a floor of fits that lost the peak covers the whole range. (b) The pulls of 2000 toys of 112 events, in bins of $1/2$, with the standard Gaussian.
 :::
 
-Leave out the lost peaks, and the middle of the pulls of 28 events is close to the promise. Their median is 0.05, and two thirds of them lie between $-1.17$ and 1.34, against $-1$ and 1 for a Gaussian. So even there the intervals are a little short. In all, the interval holds the truth in 58 percent of the toys, not 68. With 112 events the pulls follow the Gaussian of panel (b).
+The few far pulls hardly touch the middle ones, and the middle of the pulls of 28 events is close to the promise. The median of all 10 000 is 0.05, and two thirds of them lie between $-1.17$ and 1.34, against $-1$ and 1 for a Gaussian. So even there the intervals are a little short. In all, the interval holds the truth in 58 percent of the toys, not 68. With 112 events the pulls follow the Gaussian of panel (b).
 
 What does this say about the CMS fit? Its interval, 123.31 to 126.05 GeV, comes from 28 events too. So it holds the true mass with a chance closer to 60 percent than to 68, and a careful result says so.
 
@@ -88,10 +88,10 @@ func Coverage(mu float64) float64 {
 ```
 
 ::: figure fig:lik-coverage {fig=f6-02-coverage width=1}
-The probability that the likelihood interval of one Poisson count holds the true mean $\mu$. The curve jumps wherever an end of the interval of some count crosses $\mu$. The dashed line is 0.683. For means below 5 the coverage swings from 0.31 to 0.98; from 10 to 20 it stays between 0.62 and 0.75.
+The probability that the likelihood interval of one Poisson count holds the true mean $\mu$. The curve jumps wherever an end of the interval of some count crosses $\mu$. The dashed line is 0.683. For means below 5 the coverage swings from 0.30 to nearly 1; from 10 to 20 it stays between 0.62 and 0.75.
 :::
 
-@fig:lik-coverage draws the result. Take $\mu = 1$: the count 0 has the interval from 0 to 0.5, which misses 1. The counts 1 and 2 have intervals that hold 1, and the count 3 has one that does not. So the coverage is $P(1 \mid 1) + P(2 \mid 1) = e^{-1}(1 + \tfrac{1}{2}) = 0.552$. Slightly above $\mu = 0.5$ the count 0 stops covering, and the coverage falls to 0.31. At $\mu = 10$ it is 0.644, and for a mean of 2000 it is 0.683. The rule of the fall by $1/2$ keeps its promise only for large counts.
+@fig:lik-coverage draws the result. Take $\mu = 1$: the count 0 has the interval from 0 to 0.5, which misses 1. The counts 1 and 2 have intervals that hold 1, and the count 3 has one that does not. So the coverage is $P(1 \mid 1) + P(2 \mid 1) = e^{-1}(1 + \tfrac{1}{2}) = 0.552$. Slightly above $\mu = 0.5$ the count 0 stops covering, and the coverage falls to 0.30. At $\mu = 10$ it is 0.644, and for a mean of 2000 it is 0.683. The rule of the fall by $1/2$ keeps its promise only for large counts.
 
 ## Where it fails
 

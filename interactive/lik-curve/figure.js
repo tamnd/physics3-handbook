@@ -73,7 +73,7 @@ phbFigure("lik-curve", (function () {
       }
       for (x = 0; x <= 12; x += 2) out.push(ln("tick", R(x), RY, R(x), RY + 4), tx("num", R(x), RY + 15, t.num(x, 0)));
       out.push(tx("lab", XR, RY + 28, it("t") + " (µs)", "end"));
-      out.push(tx("lab", 8, 40, t.num(m.n, 0) + (vi ? " thời gian phân rã" : " decay times"), "start"));
+      out.push(tx("lab", 8, 40, t.num(m.n, 0) + (vi ? " thời gian phân rã" : (m.n === 1 ? " decay time" : " decay times")), "start"));
       // the fall of ln L, with the interval where it lies above -1/2
       out.push(rect("fill-soft", X(m.lo), YT, X(Math.min(m.hi, X1)) - X(m.lo), YB - YT));
       out.push(ln("ref", XL, Y(-0.5), XR, Y(-0.5)), ln("alt", X(TRUE), YT, X(TRUE), YB));
@@ -87,9 +87,9 @@ phbFigure("lik-curve", (function () {
       out.push(ln("axis", XL, YB, XR, YB), ln("axis", XL, YB, XL, YT));
       for (x = 0; x <= 8; x += 1) out.push(ln("tick", X(x), YB, X(x), YB + 4), tx("num", X(x), YB + 15, t.num(x, 0)));
       for (y = -3; y <= 0; y += 1) {
-        out.push(ln("tick", XL - 4, Y(y), XL, Y(y)), tx("num", XL - 6, Y(y) + 4, t.num(y, 0), "end"));
+        out.push(ln("tick", XL - 4, Y(y), XL, Y(y)), tx("num", XL - 6, Y(y) + 4, t.num(y, 0).replace("-", "\u2212"), "end"));
       }
-      out.push(tx("num", XL - 6, Y(-0.5) + 4, t.num(-0.5, 1), "end"));
+      out.push(tx("num", XL - 6, Y(-0.5) + 4, t.num(-0.5, 1).replace("-", "\u2212"), "end"));
       out.push(tx("lab", XR, YB + 28, it("τ") + " (µs)", "end"));
       out.push(tx("lab", XL + 6, YT - 6, "ln " + it("L") + "(" + it("τ") + ") − ln " + it("L") + "(" + it("τ̂") + ")",
         "start"));

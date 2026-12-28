@@ -1,7 +1,7 @@
 ---
 title: Khoảng từ hàm hợp lí
 source: content/F6-data-analysis-for-physicists/02-likelihood/05-lik-intervals.md
-source_hash: "28018203"
+source_hash: "98a1b22f"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ func Interval(l func(float64) float64, top, step, lo, hi float64) (a, b float64)
 }
 ```
 
-Hai mươi thời gian phân rã của @ex:lik-muon cho $\hat\tau = 2.25$ μs và khoảng từ 1,81 đến 2,84 μs. Khoảng vươn 0,59 μs lên trên ước lượng và 0,44 μs xuống dưới, so với $\pm 0.50$ từ độ cong. @fig:lik-curve vẽ đường cong và khoảng của nó, và trong hình động, các thanh trượt chọn số thời gian và mẫu. Với một thời gian, khoảng chạy từ 1,32 đến 10,31 μs. Với 200 thời gian, nó co lại còn 0,31 μs và trông đối xứng.
+Hai mươi thời gian phân rã của @ex:lik-muon cho $\hat\tau = 2.25$ μs và khoảng từ 1,81 đến 2,84 μs. Khoảng vươn 0,59 μs lên trên ước lượng và 0,44 μs xuống dưới, so với $\pm 0.50$ từ độ cong. @fig:lik-curve vẽ đường cong và khoảng của nó, và trong hình động, các thanh trượt chọn số thời gian và mẫu. Với một thời gian, khoảng chạy từ 1,32 đến 10,31 μs. Với 200 thời gian, độ dài của nó chỉ còn 0,31 μs, và nó trông đối xứng.
 
 ::: figure fig:lik-curve {fig=f6-02-lik-curve width=1 interactive=lik-curve}
 Độ giảm của $\ln L$ theo thời gian sống, với khoảng hợp lí được tô và thời gian sống thật, 2,197 μs, vẽ nét đứt. (a) 20 thời gian của @ex:lik-muon: $\hat\tau = 2.25$ μs, và khoảng từ 1,81 đến 2,84 μs chứa giá trị thật. (b) Năm thời gian đầu trong số đó: $\hat\tau = 3.43$ μs, và khoảng từ 2,26 đến 5,56 μs bỏ lỡ nó.

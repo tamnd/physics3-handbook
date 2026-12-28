@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra một ước lượng bằng dữ liệu mô phỏng
 source: content/F6-data-analysis-for-physicists/02-likelihood/06-lik-toys.md
-source_hash: "b028f51c"
+source_hash: "ccf0d5fa"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Với 112 sự kiện, mọi thứ đúng như lời hứa, nhưng với 28 sự
 Các thí nghiệm mô phỏng với một đỉnh chiếm một phần tư số sự kiện ở 125 GeV trên phông phẳng từ 110 đến 150 GeV. (a) Giá trị $\hat M$ khớp được của 10 000 bộ 28 sự kiện, trên trục logarit. Phần lớn nằm gần 125 GeV, nhưng một nền các phép khớp đã mất đỉnh phủ cả miền. (b) Độ lệch chuẩn hoá của 2000 bộ 112 sự kiện, trong các khoảng rộng $1/2$, cùng hàm Gauss chuẩn.
 :::
 
-Bỏ các đỉnh bị mất đi, phần giữa của các độ lệch chuẩn hoá với 28 sự kiện gần với lời hứa. Trung vị của chúng là 0,05, và hai phần ba số đó nằm giữa $-1,17$ và 1,34, so với $-1$ và 1 của hàm Gauss. Vậy ngay cả ở đây các khoảng cũng hơi ngắn. Tính chung, khoảng chứa giá trị thật trong 58 phần trăm số bộ dữ liệu mô phỏng, chứ không phải 68. Với 112 sự kiện, các độ lệch chuẩn hoá theo đúng hàm Gauss ở hình (b).
+Những độ lệch rất lớn ấy hầu như không ảnh hưởng đến phần giữa, và phần giữa của các độ lệch chuẩn hoá với 28 sự kiện gần với lời hứa. Trung vị của cả 10 000 giá trị là 0,05, và hai phần ba số đó nằm giữa $-1,17$ và 1,34, so với $-1$ và 1 của hàm Gauss. Vậy ngay cả ở đây các khoảng cũng hơi ngắn. Tính chung, khoảng chứa giá trị thật trong 58 phần trăm số bộ dữ liệu mô phỏng, chứ không phải 68. Với 112 sự kiện, các độ lệch chuẩn hoá theo đúng hàm Gauss ở hình (b).
 
 Điều này nói gì về phép khớp CMS? Khoảng của nó, 123,31 đến 126,05 GeV, cũng đến từ 28 sự kiện. Vậy nó chứa khối lượng thật với cơ hội gần 60 phần trăm hơn là 68, và một kết quả cẩn thận phải nói rõ điều đó.
 
@@ -92,10 +92,10 @@ func Coverage(mu float64) float64 {
 ```
 
 ::: figure fig:lik-coverage {fig=f6-02-coverage width=1}
-Xác suất để khoảng hợp lí của một số đếm Poisson chứa giá trị trung bình thật $\mu$. Đường cong nhảy bậc mỗi khi một đầu mút khoảng của một số đếm nào đó vượt qua $\mu$. Đường nét đứt là 0,683. Với giá trị trung bình dưới 5, độ phủ dao động từ 0,31 đến 0,98; từ 10 đến 20, nó nằm giữa 0,62 và 0,75.
+Xác suất để khoảng hợp lí của một số đếm Poisson chứa giá trị trung bình thật $\mu$. Đường cong nhảy bậc mỗi khi một đầu mút khoảng của một số đếm nào đó vượt qua $\mu$. Đường nét đứt là 0,683. Với giá trị trung bình dưới 5, độ phủ dao động từ 0,30 đến gần 1; từ 10 đến 20, nó nằm giữa 0,62 và 0,75.
 :::
 
-@fig:lik-coverage vẽ kết quả. Lấy $\mu = 1$: số đếm 0 có khoảng từ 0 đến 0,5, không chứa 1. Các số đếm 1 và 2 có khoảng chứa 1, còn số đếm 3 thì không. Vậy độ phủ là $P(1 \mid 1) + P(2 \mid 1) = e^{-1}(1 + \tfrac{1}{2}) = 0.552$. Ngay trên $\mu = 0.5$, số đếm 0 thôi phủ, và độ phủ rơi xuống 0,31. Tại $\mu = 10$ nó là 0,644, và với giá trị trung bình 2000 nó là 0,683. Quy tắc giảm $1/2$ chỉ giữ lời hứa với các số đếm lớn.
+@fig:lik-coverage vẽ kết quả. Lấy $\mu = 1$: số đếm 0 có khoảng từ 0 đến 0,5, không chứa 1. Các số đếm 1 và 2 có khoảng chứa 1, còn số đếm 3 thì không. Vậy độ phủ là $P(1 \mid 1) + P(2 \mid 1) = e^{-1}(1 + \tfrac{1}{2}) = 0.552$. Ngay trên $\mu = 0.5$, số đếm 0 thôi phủ, và độ phủ rơi xuống 0,30. Tại $\mu = 10$ nó là 0,644, và với giá trị trung bình 2000 nó là 0,683. Quy tắc giảm $1/2$ chỉ giữ lời hứa với các số đếm lớn.
 
 ## Khi nào nó thất bại
 

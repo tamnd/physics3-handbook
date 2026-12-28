@@ -72,7 +72,7 @@ func Interval(l func(float64) float64, top, step, lo, hi float64) (a, b float64)
 }
 ```
 
-The 20 decay times of @ex:lik-muon give $\hat\tau = 2.25$ μs and the interval from 1.81 to 2.84 μs. It reaches 0.59 μs above the estimate and 0.44 μs below, against $\pm 0.50$ from the curvature. @fig:lik-curve draws the curve and its interval, and in the moving figure sliders set the number of times and the sample. With one time, the interval runs from 1.32 to 10.31 μs. With 200 it shrinks to 0.31 μs and looks symmetric.
+The 20 decay times of @ex:lik-muon give $\hat\tau = 2.25$ μs and the interval from 1.81 to 2.84 μs. It reaches 0.59 μs above the estimate and 0.44 μs below, against $\pm 0.50$ from the curvature. @fig:lik-curve draws the curve and its interval, and in the moving figure sliders set the number of times and the sample. With one time, the interval runs from 1.32 to 10.31 μs. With 200 its length is only 0.31 μs, and it looks symmetric.
 
 ::: figure fig:lik-curve {fig=f6-02-lik-curve width=1 interactive=lik-curve}
 The fall of $\ln L$ for the lifetime, with the likelihood interval shaded and the true lifetime, 2.197 μs, dashed. (a) The 20 times of @ex:lik-muon: $\hat\tau = 2.25$ μs, and the interval from 1.81 to 2.84 μs holds the true value. (b) The first five of those times: $\hat\tau = 3.43$ μs, and the interval from 2.26 to 5.56 μs misses it.

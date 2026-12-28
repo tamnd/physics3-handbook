@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-04-weights.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.1$': '$0{,}1$'
+'$0.05$': '$0{,}05$'
+'Three panels with upright bars for the levels n. Panel a, moved by 1: the bar at 0 is 0.61 high, the next ones 0.30 and 0.08. Panel b, moved by 3: a hill of bars from 0 to 12, highest at 4 with 0.19. Panel c, moved by 6: a wide hill of bars between 6 and 32, highest at 17 and 18 with 0.09.': 'Ba hình với các cột đứng cho các mức n. Hình a, dời đi 1: cột ở 0 cao 0,61, hai cột tiếp theo cao 0,30 và 0,08. Hình b, dời đi 3: các cột làm thành một ngọn đồi từ 0 đến 12, cao nhất tại 4 với 0,19. Hình c, dời đi 6: một ngọn đồi rộng gồm các cột từ 6 đến 32, cao nhất tại 17 và 18 với 0,09.'

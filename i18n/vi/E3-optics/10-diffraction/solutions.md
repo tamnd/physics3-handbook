@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/10-diffraction/solutions.md
-source_hash: "c98f1a33"
+source_hash: "8875baa7"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,19 @@ reviewed_by: ""
 2. Các dải của lỗ gần mép thì ngắn, nên phần giữa của lỗ có trọng số lớn hơn. Lỗ đóng vai trò một khe hẹp hơn $D$ một chút, và khe hẹp hơn làm ánh sáng loe ra nhiều hơn.
 3. Góc giảm còn một phần ba. Công suất thu được tăng theo diện tích, gấp 9 lần.
 4. $0{,}61 \times \qty{500}{nm}/1{,}40 = \qty{0.22}{\micro m}$.
+:::
+
+::: answer chk:dif-babinet
+1. Chỉ ở giữa, bên trong vết sáng của chùm sáng đi thẳng. Ngoài vết sáng đó, hai ảnh nhiễu xạ giống nhau.
+2. Các khoảng tối cách nhau $\lambda L/a$, nên $a = 650 \times 10^{-9} \times 2{,}0/(6{,}5 \times 10^{-3}) = \qty{0.20}{mm}$.
+3. Chùm sáng đi thẳng che mất tâm, nên khó đánh dấu vị trí của tâm. Khoảng cách giữa hai khoảng tối không cần đến tâm. Khoảng cách này cũng dài gấp đôi, nên cùng một sai số khi đánh dấu chỉ ảnh hưởng bằng một nửa.
+:::
+
+::: answer chk:dif-fresnel
+1. $\rho_1 = \sqrt{500 \times 10^{-9} \times 0{,}50} = \qty{0.50}{mm}$.
+2. Điểm đó tối. Các phasor của hai đới tạo thành một đường tròn trọn vẹn, nên tổng của chúng bằng không.
+3. Xa bản hơn. Theo @eq:dif-zone-plate, $f = \rho_1^2/\lambda$, và ánh sáng lục có bước sóng ngắn hơn.
+4. Một phần tư chùm sáng không bị chắn.
 :::
 
 ## Huygens và Fresnel
@@ -162,7 +175,7 @@ Góc là $0{,}80'' = 0{,}80/206\,265 = 3{,}88 \times 10^{-6}$ rad. @eq:dif-rayle
 ::: solution exr:dif-moon-laser
 (a) Vân tối thứ nhất nằm ở $1{,}22\lambda/D = 1{,}22 \times 532 \times 10^{-9}/3{,}5 = 1{,}85 \times 10^{-7}$ rad so với trục. Ở $\qty{3.844e8}{m}$, bán kính của vân là \qty{71}{m}, nên đường kính là \qty{143}{m}.
 
-(b) $1'' = 4{,}85 \times 10^{-6}$ rad, nên vệt sáng rộng $4{,}85 \times 10^{-6} \times \qty{3.844e8}{m} = \qty{1.9}{km}$. Con số này gấp 13 lần độ loe do nhiễu xạ. Không khí quyết định kích thước của vệt sáng, chứ không phải kính thiên văn.
+(b) Một giây cung bằng $4{,}85 \times 10^{-6}$ rad, nên vệt sáng rộng $4{,}85 \times 10^{-6} \times \qty{3.844e8}{m} = \qty{1.9}{km}$. Con số này gấp 13 lần độ loe do nhiễu xạ. Không khí quyết định kích thước của vệt sáng, chứ không phải kính thiên văn.
 
 (c) Giờ gương phản xạ góc là lỗ. Vân tối thứ nhất của gương có đường kính $2 \times 1{,}22 \times 532 \times 10^{-9} \times \qty{3.844e8}{m}/0{,}038 = \qty{13}{km}$. Trên đường đi, vệt sáng rộng \qty{1.9}{km}. Chỉ phần gặp bộ phản xạ, cỡ một mét, được gửi trở lại. Trên đường về, kính thiên văn đường kính \qty{3.5}{m} chỉ hứng được một phần cỡ $(3{,}5/13\,000)^2 = 7 \times 10^{-8}$ của ánh sáng quay về. Cùng với hao hụt trong không khí và trong đầu thu, chỉ vài photon của mỗi xung quay về, hoặc ít hơn.
 :::
@@ -195,4 +208,120 @@ Với (a), tìm góc của vân tối từ @eq:dif-airy-zero rồi đổi nó th
 (b) Hai tế bào nón tạo thành chu kì $\qty{4.8}{\micro m}$. Bán kính $1{,}22\lambda f/D$ bằng giá trị này khi $D = 1{,}22 \times 550 \times 10^{-9} \times 0{,}0167/(4{,}8 \times 10^{-6}) = \qty{2.3}{mm}$.
 
 (c) Với đồng tử rộng hơn, đĩa Airy nhỏ hơn chu kì của hai tế bào nón. Khi đó các tế bào nón không thể báo về chi tiết mảnh hơn mà quang học mang tới. Đồng tử rộng còn cho các tia gần mép thủy tinh thể và giác mạc đi vào, và các tia này làm nhòe ảnh. Nên mắt nhìn rõ nhất với đồng tử cỡ vài milimét.
+:::
+
+## Sợi tóc và lỗ
+
+::: answer exr:dif-wire
+\qty{0.160}{mm}, đúng như ghi trên cuộn dây.
+:::
+
+::: solution exr:dif-wire
+Hai khoảng tối thứ tư nằm ở $\pm y_4$, nên theo @eq:dif-hair-zeros chúng cách nhau $2y_4 = 8\lambda L/a$. Giải ra độ dày: $a = 8 \times 650 \times 10^{-9} \times 3{,}00/0{,}0975 = 1{,}60 \times 10^{-4}$ m, tức \qty{0.160}{mm}. Kết quả khớp với cuộn dây.
+:::
+
+::: answer exr:dif-corona
+(a) \qty{22.7}{\micro m}. (b) $1{,}39^\circ$.
+:::
+
+::: solution exr:dif-corona
+(a) Theo @eq:dif-airy-zero, vân tối thứ nhất của lỗ tròn nằm ở $\sin\theta_1 = 1{,}22\lambda/d$. Nên $d = 1{,}22 \times 650 \times 10^{-9}/\sin 2{,}0^\circ = 1{,}22 \times 650 \times 10^{-9}/0{,}0349 = \qty{22.7}{\micro m}$.
+
+(b) $\sin\theta_1 = 1{,}22 \times 450 \times 10^{-9}/(22{,}7 \times 10^{-6}) = 0{,}0242$, nên $\theta_1 = 1{,}39^\circ$.
+
+(c) Góc của vân tối tăng theo bước sóng. Ánh sáng xanh lam tối trước tiên, ở $1{,}39^\circ$, rồi tới ánh sáng lục ở khoảng $1{,}7^\circ$. Từ đó tới $2{,}0^\circ$, ánh sáng đỏ vẫn còn sáng, nên mép đĩa có màu đỏ.
+
+(d) Mỗi cỡ giọt nước đặt các vành ở những góc riêng. Khi có nhiều cỡ, vân tối của cỡ này rơi vào vân sáng của cỡ khác, và tổng là một vầng sáng đều.
+:::
+
+## Nhiễu xạ Fresnel
+
+::: answer exr:dif-zone-count
+3,64; 1,82 và 0,91 đới. $1{,}17I_A$, $0{,}32I_A$ và $3{,}92I_A$.
+:::
+
+::: solution exr:dif-zone-count
+Lỗ có bán kính $b = \qty{1.0}{mm}$, nên $N_\mathrm{F} = (1{,}0 \times 10^{-3})^2/(550 \times 10^{-9}L)$. Số này bằng 3,64 ở \qty{0.50}{m}, 1,82 ở \qty{1.0}{m} và 0,91 ở \qty{2.0}{m}. Theo @eq:dif-axis, $I_P = 4I_A\sin^2(\pi N_\mathrm{F}/2)$. Biểu thức này cho $4\sin^2(5{,}71)I_A = 1{,}17I_A$, $4\sin^2(2{,}86)I_A = 0{,}32I_A$ và $4\sin^2(1{,}43)I_A = 3{,}92I_A$. Ở \qty{2.0}{m}, lỗ chứa gần một đới, và trục sáng gần gấp bốn lần chùm sáng không bị chắn.
+:::
+
+::: answer exr:dif-pinhole-camera
+(a) $2b$. (b) $1{,}22\lambda L/b$. (c) Lỗ đường kính \qty{0.52}{mm}, có bán kính bằng 0,78 lần bán kính của đới thứ nhất.
+:::
+
+::: solution exr:dif-pinhole-camera
+(a) Các tia từ một điểm ở xa song song với nhau. Chúng đi qua toàn bộ lỗ và tạo một vệt sáng rộng bằng lỗ, tức $2b$.
+
+(b) Theo @eq:dif-airy-zero, vân tối thứ nhất nằm ở góc $1{,}22\lambda/(2b)$. Trên phim, ở khoảng cách $L = \qty{0.20}{m}$, đĩa có đường kính $2L \times 1{,}22\lambda/(2b) = 1{,}22\lambda L/b$.
+
+(c) Hai bề rộng bằng nhau khi $2b = 1{,}22\lambda L/b$, nên $b^2 = 0{,}61\lambda L = 0{,}61 \times 550 \times 10^{-9} \times 0{,}20 = 6{,}7 \times 10^{-8}$ m². Khi đó $b = \qty{0.26}{mm}$, và lỗ có đường kính \qty{0.52}{mm}. Đới thứ nhất có bán kính $\sqrt{\lambda L} = \qty{0.33}{mm}$, nên $b$ bằng 0,78 lần bán kính đó. Lỗ kim tốt nhất chứa hơn một nửa đới thứ nhất một chút.
+
+(d) Lỗ lớn hơn làm vệt sáng của các tia rộng hơn. Lỗ nhỏ hơn làm đĩa Airy rộng hơn. Độ nhòe nhỏ nhất ở gần lỗ của câu (c), nơi hai bề rộng bằng nhau.
+:::
+
+::: answer exr:dif-zone-areas
+(c) Diện tích chia cho khoảng cách trung bình bằng $\pi\lambda$ với mọi đới.
+:::
+
+::: solution exr:dif-zone-areas
+(a) Khoảng cách từ vành bán kính $\rho_n$ tới $P$ là $\sqrt{L^2 + \rho_n^2}$. Cho khoảng cách này bằng $L + n\lambda/2$ rồi bình phương: $L^2 + \rho_n^2 = L^2 + n\lambda L + n^2\lambda^2/4$. Nên $\rho_n^2 = n\lambda L + n^2\lambda^2/4$.
+
+(b) Diện tích của đới thứ $n$ là $\pi(\rho_n^2 - \rho_{n-1}^2)$. Các số hạng đầu cho $\pi\lambda L$. Các số hạng thứ hai cho $\pi\lambda^2[n^2 - (n - 1)^2]/4 = \pi\lambda^2(2n - 1)/4$.
+
+(c) Đưa $\pi\lambda$ ra ngoài diện tích: diện tích bằng $\pi\lambda[L + (2n - 1)\lambda/4]$. Ngoặc vuông là khoảng cách trung bình từ đới tới $P$, nên tỉ số bằng $\pi\lambda$.
+
+(d) Mỗi đới góp một phasor có độ lớn bằng diện tích chia cho khoảng cách, nhân với $K$. Các đới ngoài lớn hơn một chút, và ở xa hơn một chút, theo cùng một thừa số. Nên nếu không có $K$, mọi đới sẽ góp các phasor dài bằng nhau, và đường xoắn sẽ là một đường tròn. Hệ số nghiêng $K$ giảm chậm khi các đới nằm xa hơn. Chỉ riêng thừa số này làm đường xoắn cuộn vào trong.
+:::
+
+::: hint exr:dif-zone-areas
+Với câu (a), hãy bình phương $L + n\lambda/2$. Với câu (c), hãy viết diện tích dưới dạng $\pi\lambda$ nhân với một ngoặc vuông. Rồi so sánh ngoặc vuông với khoảng cách từ giữa đới tới $P$.
+:::
+
+::: answer exr:dif-poisson-ball
+(a) 7,8 đới. (b) \qty{0.12}{mm}. (c) \qty{0.16}{mm}. Có.
+:::
+
+::: solution exr:dif-poisson-ball
+(a) Viên bi có bán kính $b = \qty{2.5}{mm}$, nên $N_\mathrm{F} = (2{,}5 \times 10^{-3})^2/(532 \times 10^{-9} \times 1{,}5) = 7{,}8$.
+
+(b) Vòng tối thứ nhất nằm ở $0{,}38\lambda L/b = 0{,}38 \times 532 \times 10^{-9} \times 1{,}5/(2{,}5 \times 10^{-3}) = 1{,}2 \times 10^{-4}$ m, tức \qty{0.12}{mm}.
+
+(c) Đới ở vành có bề rộng $\lambda L/(2b) = 532 \times 10^{-9} \times 1{,}5/(5{,}0 \times 10^{-3}) = 1{,}6 \times 10^{-4}$ m, tức \qty{0.16}{mm}. Viên bi của ổ bi tròn tới khoảng một micrômét, tốt hơn mức này cả trăm lần.
+:::
+
+::: answer exr:dif-edge-distance
+(a) \qty{0.49}{mm}. (b) \qty{8.3}{m}.
+:::
+
+::: solution exr:dif-edge-distance
+(a) Vân thứ nhất nằm ở $w_0 = -1{,}22$, tức ở $X = 1{,}22\sqrt{\lambda L/2}$. Ở \qty{0.50}{m}, $\sqrt{650 \times 10^{-9} \times 0{,}25} = \qty{0.403}{mm}$, và $X = \qty{0.49}{mm}$.
+
+(b) Giải $X = 1{,}22\sqrt{\lambda L/2}$ theo $L$: $L = 2(X/1{,}22)^2/\lambda = 2 \times (1{,}64 \times 10^{-3})^2/(650 \times 10^{-9}) = \qty{8.3}{m}$. Khoảng cách gấp bốn thì bề rộng gấp đôi, nên muốn bề rộng lớn thì cần một căn phòng dài.
+:::
+
+## Bài thực hành
+
+::: answer exr:dif-lab-slit
+(a) \qty{13.0}{mm}. (b) \qty{7.7}{m}.
+:::
+
+::: solution exr:dif-lab-slit
+(a) Hệ số góc là $s = 2\lambda L/a = 2 \times 650 \times 10^{-9} \times 2{,}00/(0{,}20 \times 10^{-3}) = 1{,}30 \times 10^{-2}$ m, tức \qty{13.0}{mm}. Hệ số góc này bằng một nửa hệ số góc của khe dùng một tờ giấy.
+
+(b) Hai khoảng tối thứ mười cách nhau $D_{10} = 20\lambda L/a$. Giải theo $L$: $L = 0{,}50 \times 0{,}20 \times 10^{-3}/(20 \times 650 \times 10^{-9}) = \qty{7.7}{m}$.
+:::
+
+::: answer exr:dif-lab-tan
+(b) Bậc 6,5 cho sợi vải và bậc 16 cho sợi tóc.
+:::
+
+::: solution exr:dif-lab-tan
+(a) Đặt $s = \sin\theta = m\lambda/a$. Khi đó $\tan\theta = s/\sqrt{1 - s^2}$. Với $s$ nhỏ, $1/\sqrt{1 - s^2} \approx 1 + s^2/2$, nên $y_m = L\tan\theta \approx L s(1 + s^2/2)$. Khoảng cách giữa hai bên là $D_m = 2y_m \approx (2\lambda L/a)\,m\,[1 + (m\lambda/a)^2/2]$.
+
+(b) Số hạng hiệu chỉnh đạt 1 phần trăm khi $(m\lambda/a)^2/2 = 0{,}01$, nên $m\lambda/a = 0{,}141$ và $m = 0{,}141a/\lambda$. Với sợi vải, $m = 0{,}141 \times 30 \times 10^{-6}/(650 \times 10^{-9}) = 6{,}5$. Với sợi tóc, $m = 16$.
+
+(c) Các điểm ngoài xa nằm hơi cao hơn đường thẳng của mô hình. Khi đó đường thẳng khớp với cả mười điểm có hệ số góc quá lớn, và @eq:dif-lab-width cho độ rộng quá nhỏ. Với sợi tóc của bài thực hành, sai số vào khoảng 0,4 phần trăm. Với sợi vải mảnh, sai số vào khoảng 2,6 phần trăm. Vậy chỉ nên khớp các bậc bên trong, hoặc dùng $\tan\theta$ trong mô hình.
+:::
+
+::: hint exr:dif-lab-tan
+Viết $\tan\theta = \sin\theta/\cos\theta$, với $\cos\theta = \sqrt{1 - \sin^2\theta}$, rồi khai triển khi $\sin\theta$ nhỏ, như ở @sec:dif-huygens-fresnel.
 :::

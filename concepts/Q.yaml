@@ -1041,3 +1041,27 @@
     en: [quantum harmonic oscillators]
   home: Q2/04-the-harmonic-oscillator/02-qho-equation
   prerequisites: [stationary-state, bound-state, zero-point-energy]
+- id: ladder-operators
+  term:
+    en: ladder operators
+    vi: toán tử bậc thang
+  forms:
+    en: [ladder operator]
+  home: Q2/04-the-harmonic-oscillator/05-qho-ladder
+  prerequisites: [quantum-harmonic-oscillator]
+- id: coherent-state
+  term:
+    en: coherent state
+    vi: trạng thái kết hợp
+  forms:
+    en: [coherent states]
+  home: Q2/04-the-harmonic-oscillator/07-qho-coherent
+  prerequisites: [quantum-harmonic-oscillator, superposition-of-states]
+- id: anharmonicity
+  term:
+    en: anharmonicity
+    vi: độ phi điều hoà
+  forms:
+    en: [anharmonicities]
+  home: Q2/04-the-harmonic-oscillator/08-qho-molecules
+  prerequisites: [quantum-harmonic-oscillator]

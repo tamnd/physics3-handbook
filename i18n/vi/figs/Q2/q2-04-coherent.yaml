@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-04-coherent.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'(a)~five moments': '(a)~năm thời điểm'
+'(b)~a whole period': '(b)~cả một chu kì'
+'Panel a: five lines, one below the other, for the times 0, T/8, T/4, 3T/8 and T/2. On each stands the same hill, with its top at 3, 2.1, 0, minus 2.1 and minus 3 lengths x 0. A dot on the line marks the ball, always under the top. Panel b: time runs from 0 to T, the place upwards from minus 5 to 5. A band, dark in its middle, follows a cosine from 3 down to minus 3 and back to 3, and is equally wide everywhere.': 'Hình a: năm vạch, vạch nọ dưới vạch kia, cho các thời điểm 0, T/8, T/4, 3T/8 và T/2. Trên mỗi vạch là cùng một ngọn đồi, với đỉnh tại 3; 2,1; 0; trừ 2,1 và trừ 3 lần độ dài x 0. Một chấm trên vạch đánh dấu quả bóng, lúc nào cũng nằm dưới đỉnh. Hình b: thời gian chạy từ 0 đến T, vị trí theo chiều đứng từ trừ 5 đến 5. Một dải, đậm ở giữa, đi theo một đường cosin từ 3 xuống trừ 3 rồi trở lại 3, và chỗ nào cũng rộng như nhau.'

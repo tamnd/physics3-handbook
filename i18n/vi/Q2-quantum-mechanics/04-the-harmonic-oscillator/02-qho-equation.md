@@ -1,7 +1,7 @@
 ---
 title: Phương trình không còn đơn vị
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/02-qho-equation.md
-source_hash: "11419629"
+source_hash: "ce7be2bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Năng lượng của một sóng có bề rộng $s$ trên lò xo: phần ít nh
 Có nhìn thấy được năng lượng điểm không không? Ánh sáng chỉ cho thấy hiệu của các mức, mà trong một hiệu thì nó triệt tiêu. Nhưng hiđrô giúp được ta. Hai phân tử $\mathrm{H_2}$ và $\mathrm{D_2}$ có các electron như nhau và cùng một giếng. D là hiđrô nặng, có thêm một neutron trong hạt nhân. Khối lượng rút gọn của nó lớn gấp đôi, nên $\omega$ của nó nhỏ hơn khoảng $\sqrt2$ lần, và mức thấp nhất nằm sâu hơn trong giếng, @fig:qho-bonds.
 
 ::: figure fig:qho-bonds {fig=q2-04-bonds width=1}
-Một giếng cho hai phân tử [@huber1979]. (a) Các mũi tên chỉ năng lượng để phá vỡ phân tử, tính từ mức thấp nhất của nó: $\qty{4.48}{eV}$ với $\mathrm{H_2}$ và $\qty{4.56}{eV}$ với $\mathrm{D_2}$. (b) Đáy giếng với hai mức thấp nhất.
+Một giếng cho hai phân tử [@huber1979]. Đường cong là một mô hình có độ cứng và độ sâu đo được (@eq:qho-morse). (a) Các mũi tên chỉ năng lượng để phá vỡ phân tử, tính từ mức thấp nhất của nó: $\qty{4.48}{eV}$ với $\mathrm{H_2}$ và $\qty{4.56}{eV}$ với $\mathrm{D_2}$. (b) Đáy giếng với hai mức thấp nhất.
 :::
 
 Nếu các nguyên tử nằm yên được ở đáy, muốn phá vỡ hai phân tử sẽ cần cùng một năng lượng. Phép đo cho $\qty{4.478}{eV}$ với $\mathrm{H_2}$ và $\qty{4.556}{eV}$ với $\mathrm{D_2}$, chênh nhau $\qty{0.078}{eV}$ [@huber1979]. Bây giờ hãy tính. Các dao động nhỏ có $\hbar\omega = \qty{0.546}{eV}$ và $\qty{0.386}{eV}$. Một nửa hiệu của chúng là $\qty{0.080}{eV}$. Hai con số khớp nhau trong phạm vi 2 %, và phần còn lại vẫn là lỗi của parabol.

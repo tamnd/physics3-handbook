@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/F6-data-analysis-for-physicists/02-likelihood/08-lik-misconceptions.md
-source_hash: "2c221e8c"
+source_hash: "206b6abb"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ Khi bình phương là $-2\ln L$ với sai số Gauss (@eq:lik-chi2 của @sec:l
 :::
 
 ::: misconception mis:lik-narrow (Khoảng hẹp hơn bao giờ cũng tốt hơn)
-Một khoảng là tốt khi nó chứa giá trị thật thường đúng như nó hứa. Ngay trên $\mu = 0.5$, khoảng của một số đếm chỉ chứa giá trị trung bình thật 31 phần trăm số lần (@fig:lik-coverage của @sec:lik-toys). Giữ cố định phần của đỉnh ở giá trị tốt nhất sẽ làm đỉnh của $\ln L$ nhọn hơn và khoảng của $M$ ngắn đi, nhưng chỉ bằng cách bỏ qua điều ta chưa biết về $s$ (@sec:lik-intervals). Một khoảng ngắn mà hụt quá thường còn tệ hơn một khoảng dài hơn nhưng trung thực.
+Một khoảng là tốt khi nó chứa giá trị thật thường đúng như nó hứa. Ngay trên $\mu = 0.5$, khoảng của một số đếm chỉ chứa giá trị trung bình thật 30 phần trăm số lần (@fig:lik-coverage của @sec:lik-toys). Giữ cố định phần của đỉnh ở giá trị tốt nhất sẽ làm đỉnh của $\ln L$ nhọn hơn và khoảng của $M$ ngắn đi, nhưng chỉ bằng cách bỏ qua điều ta chưa biết về $s$ (@sec:lik-intervals). Một khoảng ngắn mà hụt quá thường còn tệ hơn một khoảng dài hơn nhưng trung thực.
 :::
