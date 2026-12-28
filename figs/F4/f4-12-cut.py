@@ -54,7 +54,7 @@ def cut(a, b, c):
     t = np.array([K * math.cos(_t), 0.0])
     b.arrow((0, 0), t, color="accent", width=style.CURVE)
     b.label(t, "\\mathbf{t}", pos="right", gap=3)
-    ph.components(b, (0, 0), t, labels=("\\sigma_\\mathrm{n}", "\\tau"), axis=TH, pos=("above left", "below"))
+    ph.components(b, (0, 0), t, labels=("\\sigma_\\mathrm{n}", "\\tau"), axis=TH, pos=("above right", "below"))
     b.caption = "at a slant"
 
     f = ph.Frame(c, (0, 90), (0, 1), box=(0, -0.7, 1.9, 0.6))

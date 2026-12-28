@@ -1,9 +1,9 @@
 """F4, Chapter 12, fig:tns-mohr. The stress at the surface of the bolt of ex:tns-bolt and its Mohr's circle.
 
-(a) A square of the surface, x1 along the axis of the bolt (across the page), 1 unit on a side: sigma_11 = 400 MPa
-drawn to 0.0007 units per MPa, and the shear 150 MPa as short arrows of one length along the four faces. A cut
+(a) A square of the surface, x1 along the axis of the bolt (across the page), 2 units on a side: sigma_11 = 400 MPa
+drawn to 0.0014 units per MPa, and the shear 150 MPa as short arrows of one length along the four faces. A cut
 through the middle with its normal n at theta = 30 degrees from x1; its traction t = (421.4, 129.9) MPa, drawn to
-0.0007 units per MPa, splits into sigma_n = 429.9 MPa along n and tau = -98.2 MPa along the cut. (b) Mohr's circle
+0.0014 units per MPa, splits into sigma_n = 429.9 MPa along n and tau = -98.2 MPa along the cut. (b) Mohr's circle
 in a frame of one scale for both axes: the centre 200 MPa, the radius 250 MPa; the cut at theta = 0 is the point
 (400, 150), marked theta = 0, and the cut of (a) the point (429.9, -98.2), marked theta = 30 degrees, 2 theta = 60
 degrees round the circle from it; the circle crosses the axis at 450 and -50 MPa. The moving figure
@@ -19,7 +19,7 @@ from _f4_12 import BOLT, mohr
 from phb.figlib import FULL, figure, style, tint
 from phb.figlib import physics as ph
 
-TH, K, KT = 30.0, 0.0007, 0.0007
+TH, K, KT = 30.0, 0.0014, 0.0014
 S11, S22, S12 = BOLT
 _t = math.radians(TH)
 N = np.array([math.cos(_t), math.sin(_t)])
@@ -41,23 +41,23 @@ ALT = ("(a) A square of the surface of the bolt. Long arrows labelled 400 pull l
 
 @figure("f4-12-mohr", size=(FULL, 2.6), panels=2, ratios=(1.15, 1.0), alt=ALT)
 def mohrs(a, b):
-    c = 0.5
+    c = 1.0
     a.path([(-c, -c), (c, -c), (c, c), (-c, c)], color="ink", width=style.CTRL, closed=True, fill=tint("ink", 0.92))
     for k in (1, -1):
-        a.arrow((k * (c + 0.12), 0), (k * (c + 0.12 + K * S11), 0), color="ink", width=style.VECTOR)
-        a.arrow((k * (c + 0.06), -k * 0.15), (k * (c + 0.06), k * 0.15), color="ink", width=style.CTRL)
-        a.arrow((-k * 0.15, k * (c + 0.06)), (k * 0.15, k * (c + 0.06)), color="ink", width=style.CTRL)
-    a.label((c + 0.12 + K * S11, 0), "400", pos="above", gap=3)
-    a.label((0.15, c + 0.06), "150", pos="right", size="small", gap=2)
+        a.arrow((k * (c + 0.2), 0), (k * (c + 0.2 + K * S11), 0), color="ink", width=style.VECTOR)
+        a.arrow((k * (c + 0.1), -k * 0.3), (k * (c + 0.1), k * 0.3), color="ink", width=style.CTRL)
+        a.arrow((-k * 0.3, k * (c + 0.1)), (k * 0.3, k * (c + 0.1)), color="ink", width=style.CTRL)
+    a.label((c + 0.2 + K * S11, 0), "400", pos="above", gap=3)
+    a.label((0.3, c + 0.1), "150", pos="right", size="small", gap=2)
     e = np.array([-N[1], N[0]])
     h = c / N[0]
     a.path([-h * e, h * e], color="ink", width=style.CURVE)
-    q = 0.26 * e
-    a.path([q, q + (0.24, 0)], color="muted", width=style.CONSTR, dash="dashed")
-    a.arrow(q, q + 0.2 * N, color="muted", width=style.CTRL, dash="dashed")
-    a.label(q + 0.2 * N, "\\hat{\\mathbf{n}}", pos="above", gap=2)
-    a.arc(q, 0.13, 0, TH, color="ink", width=style.CTRL)
-    a.label(q + 0.13 * np.array([math.cos(_t / 2), math.sin(_t / 2)]), "\\theta", pos=TH / 2, size="small", gap=2)
+    q = 0.52 * e
+    a.path([q, q + (0.48, 0)], color="muted", width=style.CONSTR, dash="dashed")
+    a.arrow(q, q + 0.4 * N, color="muted", width=style.CTRL, dash="dashed")
+    a.label(q + 0.4 * N, "\\hat{\\mathbf{n}}", pos="above", gap=2)
+    a.arc(q, 0.26, 0, TH, color="ink", width=style.CTRL)
+    a.label(q + 0.26 * np.array([math.cos(_t / 2), math.sin(_t / 2)]), "\\theta", pos=TH / 2, size="small", gap=2)
     a.arrow((0, 0), KT * T, color="accent", width=style.CURVE)
     a.label(KT * T, "\\mathbf{t}", pos="right", gap=3)
     ph.components(a, (0, 0), KT * T, labels=("\\sigma_\\mathrm{n}", "\\tau"), axis=TH, pos=("above", "below"))
