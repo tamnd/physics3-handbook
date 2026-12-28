@@ -49,11 +49,11 @@ The result says that the gain is set by the divider, not by the chip. The produc
 Why does the output settle? Suppose the output is too high. Then the divider raises $v_-$ above $v_+$, the difference turns negative, and the output falls. If it is too low, the same argument raises it. The output comes to rest only where $v_-$ almost equals $v_+$. A thermostat works the same way: it turns the heater on below the set temperature and off above it. This is negative feedback, because the fed-back voltage goes to the inverting input and opposes the change. The same divider on the non-inverting input would push the output further the way it went, to a supply.
 
 ::: example ex:opa-sixteen (Sixteen times less gain)
-*Problem.* The amplifier of @fig:opa-predict has $R_\mathrm{f} = \qty{100}{kΩ}$ and $R_\mathrm{g} = \qty{10}{kΩ}$, with $\qty{0.20}{V}$ at its input. Find the output with the typical MCP6002 and with a chip of the least open-loop gain. Find the difference of the inputs in each case.
+*Problem.* The amplifier of @fig:opa-predict has $R_\mathrm{f} = \qty{100}{kΩ}$ and $R_\mathrm{g} = \qty{10}{kΩ}$, with $\qty{0.20}{V}$ at its input. Find the output with the typical MCP6002 and with a chip of the least open-loop gain. Find the difference of the inputs in each case. How much can the offset of the chip move the output?
 
-*Solution.* The divider gives $\beta_\mathrm{f} = \qty{10}{kΩ}/\qty{110}{kΩ} = 1/11$. For the typical chip, $A_0\beta_\mathrm{f} = 398\,000/11 = 36\,200$. By @eq:opa-loop, $G = 11/(1 + 1/36\,200) = 10.9997$, and the output is $\qty{2.19994}{V}$. For the chip with the least gain, $A_0\beta_\mathrm{f} = 25\,100/11 = 2280$, and $G = 11/(1 + 1/2280) = 10.9952$. Its output is $\qty{2.1990}{V}$. A factor of 16 in $A_0$ changes the output by $\qty{0.9}{mV}$, or 0.04 %. The difference of the inputs is $v_\mathrm{out}/A_0$: $\qty{5.5}{\mu V}$ for the typical chip and $\qty{88}{\mu V}$ for the other.
+*Solution.* The divider gives $\beta_\mathrm{f} = \qty{10}{kΩ}/\qty{110}{kΩ} = 1/11$. For the typical chip, $A_0\beta_\mathrm{f} = 398\,000/11 = 36\,200$. By @eq:opa-loop, $G = 11/(1 + 1/36\,200) = 10.9997$, and the output is $\qty{2.19994}{V}$. For the chip with the least gain, $A_0\beta_\mathrm{f} = 25\,100/11 = 2280$, and $G = 11/(1 + 1/2280) = 10.9952$. Its output is $\qty{2.1990}{V}$. A factor of 16 in $A_0$ changes the output by $\qty{0.9}{mV}$, or 0.04 %. The difference of the inputs is $v_\mathrm{out}/A_0$: $\qty{5.5}{\mu V}$ for the typical chip and $\qty{88}{\mu V}$ for the other. These numbers compare the gains only. The offset of up to $\qty{4.5}{mV}$ acts like a small source in series with the input. The gain of 11 makes it up to $11 \times \qty{4.5}{mV} = \qty{50}{mV}$ at the output. It is the same for every input, so it shifts the output and does not change the gain.
 
-*Check.* A voltmeter that shows $\qty{2.20}{V}$ with two decimals cannot tell the two chips apart. The resistors matter far more: two resistors of 1 % can change $1 + R_\mathrm{f}/R_\mathrm{g}$ by up to 1.8 %, forty times more than the chip.
+*Check.* A voltmeter that shows $\qty{2.20}{V}$ with two decimals cannot tell the two gains apart, since $\qty{0.9}{mV}$ is below its last digit. It can tell the two offsets apart, which may move the output by up to $\qty{50}{mV}$. Read the output at two known inputs, such as $\qty{0.10}{V}$ and $\qty{0.30}{V}$. The slope of the line is the gain, and the offset hides in its intercept. The resistors matter far more than the gain of the chip. Two resistors of 1 % can change $1 + R_\mathrm{f}/R_\mathrm{g}$ by up to 1.8 %, forty times more.
 :::
 
 ::: figure fig:opa-gain-vs-a {fig=e2-05-gain-vs-a width=0.9 interactive=opa-golden-rules}
@@ -65,13 +65,13 @@ The closed-loop gain of the amplifier of @fig:opa-loop, with $\beta_\mathrm{f} =
 ## The golden rules
 
 ::: figure fig:opa-rules {fig=e2-05-rules width=0.8}
-The golden rules at work in the amplifier of @fig:opa-predict, with the typical chip. The inverting input sits $\qty{5.5}{\mu V}$ below the non-inverting input, far less than a voltmeter can read. The inputs take about $\qty{1}{pA}$, so all of the current of the divider, $\qty{20}{\mu A}$, flows through both resistors.
+The golden rules at work in the amplifier of @fig:opa-predict, with the typical chip and no offset. The inverting input sits $\qty{5.5}{\mu V}$ below the non-inverting input, far less than a voltmeter can read. A real chip adds its offset, up to $\qty{4.5}{mV}$, so the two inputs are equal to within the offset. The inputs take about $\qty{1}{pA}$, so all of the current of the divider, $\qty{20}{\mu A}$, flows through both resistors.
 :::
 
-@ex:opa-sixteen found a difference of a few microvolts between the inputs. The output stays inside its range of a few volts. So, with feedback, the difference of the inputs is at most the swing of the output divided by $A_0$, a few microvolts. A voltmeter cannot even see it. And the inputs of the MCP6002 take about $\qty{1}{pA}$, a millionth of the current in a resistor of $\qty{100}{kΩ}$. These two facts, shown in @fig:opa-rules, are all that most designs need.
+@ex:opa-sixteen found that the finite gain leaves a small difference between the inputs. The output stays inside its range of a few volts. So, with feedback, the gain leaves a difference of at most the swing of the output divided by $A_0$. That is a few microvolts for the typical chip and up to $\qty{0.2}{mV}$ for the worst. The offset adds up to $\qty{4.5}{mV}$, so the inputs agree to within the offset, a few millivolts. Most signals are far larger. And the inputs of the MCP6002 take about $\qty{1}{pA}$, a twenty-millionth of the $\qty{20}{\mu A}$ in the divider. These two facts, shown in @fig:opa-rules, are all that most designs need.
 
 ::: definition def:opa-rules (Golden rules of an op-amp)
-The **golden rules of op-amps** hold for an op-amp with negative feedback whose output is inside its range. (1) The output does whatever it takes to make the voltages of the two inputs equal. (2) The inputs draw no current.
+The **golden rules of op-amps** hold for an op-amp with negative feedback whose output is inside its range. (1) The output does whatever it takes to make the voltages of the two inputs equal, to within the offset. (2) The inputs draw no current.
 :::
 
 The first rule says what the output does, not what joins the inputs. Nothing joins them. No current flows from one input to the other, and they are two separate pins. If you cut the feedback, the rule is gone, and the two inputs can differ by volts. The rule holds only while the loop works.
@@ -80,7 +80,7 @@ When does the loop work? Three conditions must hold. The feedback must go to the
 
 ## The virtual ground
 
-Join the non-inverting input to the ground and put a resistor from the output to the inverting input. The first golden rule now holds the inverting input at the ground as well, within microvolts. Yet no wire joins it to the ground. The inverting input is then a virtual ground.
+Join the non-inverting input to the ground and put a resistor from the output to the inverting input. The first golden rule now holds the inverting input at the ground as well, to within the offset. Yet no wire joins it to the ground. The inverting input is then a virtual ground.
 
 ::: definition def:opa-virtual-ground (Virtual ground)
 A **virtual ground** is an input of an op-amp that feedback holds at the potential of the ground with no connection to it. The voltage of the node is zero, but a current that flows into it cannot go to the ground. It goes on through the feedback path.
