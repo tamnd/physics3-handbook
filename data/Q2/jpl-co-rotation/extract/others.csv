@@ -1,0 +1,14 @@
+# JPL Molecular Spectroscopy Catalog, read on 2026-12-28: HCN and CS
+molecule,l_upper,frequency_MHz
+HCN,1,88631.6
+HCN,2,177261.1
+HCN,3,265886.2
+HCN,4,354505.5
+HCN,5,443116.2
+CS,1,48991.0
+CS,2,97980.9
+CS,3,146969.0
+CS,4,195954.2
+CS,5,244935.6
+CS,6,293912.2
+CS,7,342883.0

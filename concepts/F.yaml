@@ -929,6 +929,7 @@
 - id: zero-mode
   term:
     en: zero mode
+    vi: mode không
   forms:
     en: [zero modes]
   home: F3/11-eigenvalues/05-eig-molecules
@@ -1306,6 +1307,18 @@
     vi: đơn vị rút gọn
   home: F5/02-numbers-in-a-computer/05-flt-units
   prerequisites: []
+- id: energy-drift
+  term:
+    en: energy drift
+    vi: sự trôi năng lượng
+  home: F5/07-hamiltonian-integrators/03-ham-energy
+  prerequisites: [mechanical-energy]
+- id: shadow-hamiltonian
+  term:
+    en: shadow Hamiltonian
+    vi: hàm Hamilton bóng
+  home: F5/07-hamiltonian-integrators/03-ham-energy
+  prerequisites: [energy-drift]
 - id: bayes-theorem
   term:
     en: Bayes' theorem
@@ -1406,3 +1419,25 @@
     vi: hiệp phương sai từ độ cong
   home: F6/03-fitting-nonlinear-models/03-nlf-covariance
   prerequisites: [nonlinear-fit, likelihood-interval, covariance-matrix-of-estimates]
+- id: bayesian-inference
+  term:
+    en: Bayesian inference
+    vi: suy luận Bayes
+  home: F6/04-bayesian-inference/01-bay-theorem
+  prerequisites: [bayes-theorem, likelihood-function]
+- id: posterior-distribution
+  term:
+    en: posterior distribution
+    vi: phân bố hậu nghiệm
+  forms:
+    en: [posterior distributions]
+  home: F6/04-bayesian-inference/01-bay-theorem
+  prerequisites: [bayes-theorem, likelihood-function]
+- id: prior-distribution
+  term:
+    en: prior distribution
+    vi: phân bố tiên nghiệm
+  forms:
+    en: [prior distributions]
+  home: F6/04-bayesian-inference/02-bay-priors
+  prerequisites: [posterior-distribution]

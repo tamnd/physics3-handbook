@@ -100,7 +100,7 @@ $$
 $$ {#eq:sch-two-mean}
 which swings between $0.32\,L$ and $0.68\,L$.
 
-::: figure fig:sch-box-sloshing {fig=q1-13-box-sloshing width=1 alt="Five panels side by side, labelled t equals 0, T over 4, T over 2, 3 T over 4 and T. Each is a graph of a density against x from 0 to L, with a dot on the axis at the mean position. At 0 the density has a large hump on the left and a small one on the right, and the dot is at 0.32 L. At T over 4 and 3 T over 4 the density is symmetric with a dip in the middle, and the dot is at one half. At T over 2 the large hump is on the right and the dot is at 0.68 L. At T the picture is the same as at 0."}
+::: figure fig:sch-box-sloshing {fig=q1-13-box-sloshing width=1 interactive=sch-states alt="Five panels side by side, labelled t equals 0, T over 4, T over 2, 3 T over 4 and T. Each is a graph of a density against x from 0 to L, with a dot on the axis at the mean position. At 0 the density has a large hump on the left and a small one on the right, and the dot is at 0.32 L. At T over 4 and 3 T over 4 the density is symmetric with a dip in the middle, and the dot is at one half. At T over 2 the large hump is on the right and the dot is at 0.68 L. At T the picture is the same as at 0."}
 The density of the sum @eq:sch-two-states of the two lowest states at five times in one period $T = h/(E_2 - E_1)$. The dot marks the mean position @eq:sch-two-mean. The density swings from left to right and back, and after one period it repeats.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Quang học Fourier
 source: content/E3-optics/11-fourier-optics/index.md
-source_hash: "2aef04f3"
+source_hash: "9b2e8157"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một lưới gồm các vạch đan chéo cách nhau \qty{0.10}{mm} trong ánh 
 
 Chương 10 đã tìm ảnh nhiễu xạ ở xa của một khe bằng một tích phân ngắn. Chương đó cũng ghi nhận rằng tích phân này là một biến đổi Fourier (@sec:dif-slit). Chương đó còn cho thấy ảnh nhiễu xạ ở xa nằm trong mặt phẳng tiêu của một thấu kính (@sec:dif-huygens-fresnel). Vậy thấu kính tính ra cái gì, và làm sao một tấm bìa trong mặt phẳng tiêu lại đổi được một ảnh trước khi ảnh hình thành? Chương này trả lời bằng một ý duy nhất. Ánh sáng trong mặt phẳng tiêu của thấu kính là biến đổi Fourier của ánh sáng đi vào thấu kính.
 
-Trước hết, chương viết trường xa của mọi mặt nạ dưới dạng một biến đổi Fourier. Biến đổi này phân loại các chi tiết của mặt nạ theo tần số không gian, và mỗi tần số đi ra theo góc riêng (@sec:fop-transform). Sau đó chương theo ánh sáng đi qua một thấu kính mỏng. Chương tìm thấy biến đổi Fourier trong mặt phẳng tiêu, với thang $\lambda f$ (@sec:fop-lens). Tiếp theo, định lí tích chập cho ảnh nhiễu xạ của hai khe, của cách tử, của chùm tia có độ rộng hữu hạn và của lưới (@sec:fop-convolution). Sau đó một thấu kính thứ hai được đặt sau thấu kính thứ nhất. Trong **hệ 4f** này, mặt phẳng tiêu giữa hai thấu kính là **mặt phẳng Fourier**. Ở đó một tấm bìa có thể chặn một số tần số không gian và cho các tần số khác đi qua. Đây là **lọc không gian**. Ý này dẫn tới **lí thuyết tạo ảnh Abbe**, theo đó kính hiển vi dựng ảnh từ ánh sáng mà vật kính thu vào. Ý này cũng dẫn tới **hàm truyền quang học**, cho biết máy ảnh truyền mỗi tần số không gian tốt tới đâu. Một bài thực hành so sánh ảnh nhiễu xạ đo được của một khe, một sợi tóc và một cách tử với biến đổi Fourier của chúng.
+Trước hết, chương viết trường xa của mọi mặt nạ dưới dạng một biến đổi Fourier. Biến đổi này phân loại các chi tiết của mặt nạ theo tần số không gian, và mỗi tần số đi ra theo góc riêng (@sec:fop-transform). Sau đó chương theo ánh sáng đi qua một thấu kính mỏng. Chương tìm thấy biến đổi Fourier trong mặt phẳng tiêu, với thang $\lambda f$ (@sec:fop-lens). Tiếp theo, định lí tích chập cho ảnh nhiễu xạ của hai khe, của cách tử, của chùm tia có độ rộng hữu hạn và của lưới (@sec:fop-convolution). Sau đó một thấu kính thứ hai được đặt sau thấu kính thứ nhất. Trong hệ 4f này, mặt phẳng tiêu giữa hai thấu kính là mặt phẳng Fourier. Ở đó một tấm bìa có thể chặn một số tần số không gian và cho các tần số khác đi qua (@sec:fop-4f). Đây là lọc không gian. Ý này dẫn tới lí thuyết của Abbe về kính hiển vi, theo đó kính dựng ảnh từ ánh sáng mà vật kính thu vào. Ý này cũng dẫn tới hàm truyền, cho biết máy ảnh truyền mỗi tần số không gian tốt tới đâu (@sec:fop-imaging). Một bài thực hành so sánh ảnh nhiễu xạ đo được của một khe, một cách tử và một lưới với biến đổi Fourier của chúng (@sec:fop-milestone-lab).
 
 ## Mục tiêu
 
@@ -25,7 +25,7 @@ Sau chương này bạn có thể:
 - dùng định lí tích chập cho hai khe, cách tử, chùm tia có độ rộng hữu hạn và lưới;
 - mô tả hệ 4f và lọc không gian, cùng lỗ kim làm sạch chùm tia laser;
 - giải thích lí thuyết của Abbe về kính hiển vi và hàm truyền của máy ảnh;
-- so sánh ảnh nhiễu xạ đo được của khe, sợi tóc và cách tử với biến đổi Fourier của chúng.
+- so sánh ảnh nhiễu xạ đo được của khe, cách tử và lưới với biến đổi Fourier của chúng.
 
 ## Bạn đã sẵn sàng chưa?
 

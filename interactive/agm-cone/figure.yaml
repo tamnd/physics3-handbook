@@ -1,0 +1,73 @@
+# Q2, chapter 7, fig:agm-tilt. A state with the numbers l and m: its arrow, and n measurements of the component along x,
+# each in a new system in this state. A number m beyond the end of the ladder is taken as the end. The bars are the shares
+# of the results, the red lines the chances.
+inputs:
+  - key: l
+    label:
+      en: "l, the number of the length"
+      vi: "l, số lượng tử của độ dài"
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+  - key: m
+    label:
+      en: "m, the component along z in units of ħ"
+      vi: "m, thành phần theo z tính bằng ħ"
+    min: -6
+    max: 6
+    step: 1
+    start: 2
+  - key: n
+    label:
+      en: "Number of measurements of the component along x"
+      vi: "Số lần đo thành phần theo x"
+    min: 20
+    max: 1000
+    step: 20
+    start: 200
+readout:
+  - key: length
+    label:
+      en: "Length of the arrow, in units of ħ"
+      vi: "Độ dài của mũi tên, tính bằng ħ"
+    digits: 3
+  - key: mean
+    label:
+      en: "Mean of the results along x, in units of ħ"
+      vi: "Trung bình các kết quả theo x, tính bằng ħ"
+    digits: 2
+  - key: spread
+    label:
+      en: "Spread of the results along x, in units of ħ"
+      vi: "Độ tản của các kết quả theo x, tính bằng ħ"
+    digits: 2
+say:
+  none:
+    en: "There is no angular momentum. All three components are zero for sure."
+    vi: "Không có mômen động lượng. Cả ba thành phần chắc chắn bằng không."
+  outside:
+    en: "The ladder ends at l. The figure shows the last rung."
+    vi: "Cái thang dừng ở l. Hình vẽ bậc cuối cùng."
+  top:
+    en: "This is an end of the ladder. The spread along x is as small as it can be for this l."
+    vi: "Đây là một đầu của cái thang. Độ tản theo x nhỏ nhất có thể với l này."
+  flat:
+    en: "The component along z is zero for sure, and the arrow lies flat. The spread along x is the largest for this l."
+    vi: "Thành phần theo z chắc chắn bằng không, mũi tên nằm ngang. Độ tản theo x lớn nhất với l này."
+  middle:
+    en: "A rung between the middle and the end. Large components along x are more frequent than at the end."
+    vi: "Một bậc nằm giữa bậc không và bậc cuối. Các giá trị lớn theo x xuất hiện nhiều hơn so với ở đầu thang."
+checks:
+  - in: {}
+    out: {length: 2.449489742783178, mean: 0.10499999999999998, spread: 0.9715837586127097, say: top}
+  - in: {l: 0}
+    out: {length: 0, mean: 0, spread: 0, say: none}
+  - in: {l: 1, m: 1, n: 1000}
+    out: {length: 1.4142135623730951, mean: 0.032, spread: 0.7049652473703935, say: top}
+  - in: {l: 3, m: -5}
+    out: {length: 3.4641016151377544, mean: 0.06000000000000004, spread: 1.2395160345876934, say: outside}
+  - in: {l: 6, m: 0, n: 1000}
+    out: {length: 6.48074069840786, mean: -0.06400000000000028, spread: 4.492204803879717, say: flat}
+  - in: {l: 4, m: 1}
+    out: {length: 4.47213595499958, mean: 0.0950000000000002, spread: 3.1993710319373716, say: middle}

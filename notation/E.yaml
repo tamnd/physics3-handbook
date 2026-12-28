@@ -766,3 +766,63 @@ symbols:
     concept: threshold-voltage
     volume: E2/04-transistors
     local: true
+  - latex: 'g_\mathrm{m}'
+    macro: ""
+    meaning: transconductance of a transistor
+    concept: transconductance
+    volume: E2/04-transistors
+    local: true
+  - latex: 'r_\pi'
+    macro: ""
+    meaning: small-signal resistance of the base of a bipolar transistor
+    concept: transconductance
+    volume: E2/04-transistors
+    local: true
+  - latex: 'r_\mathrm{o}'
+    macro: ""
+    meaning: small-signal output resistance of a transistor
+    concept: transconductance
+    volume: E2/04-transistors
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: voltage gain of a stage
+    concept: transconductance
+    volume: E2/04-transistors
+    local: true
+  - latex: '\mathrm{HD}_2'
+    macro: ""
+    meaning: second-harmonic distortion
+    concept: harmonic-distortion
+    volume: E2/04-transistors
+    local: true
+  - latex: 'A_0'
+    macro: ""
+    meaning: open-loop gain of an op-amp
+    concept: operational-amplifier
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: '\beta_\mathrm{f}'
+    macro: ""
+    meaning: feedback fraction of a loop
+    concept: golden-rules-of-op-amps
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: 'G'
+    macro: ""
+    meaning: closed-loop gain of an amplifier
+    concept: golden-rules-of-op-amps
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: 'R_\mathrm{f}'
+    macro: ""
+    meaning: feedback resistor of an op-amp circuit
+    concept: inverting-amplifier
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: 'V_\mathrm{OS}'
+    macro: ""
+    meaning: input offset voltage of an op-amp
+    concept: operational-amplifier
+    volume: E2/05-operational-amplifiers
+    local: true

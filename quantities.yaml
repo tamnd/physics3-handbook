@@ -4707,6 +4707,76 @@
   dim: L
   unit: m
   home: E3/11-fourier-optics
+- symbol: 'x'
+  name: place on the screen of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f_1'
+  name: focal length of the first lens of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f_2'
+  name: focal length of the second lens of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 't_\mathrm{F}'
+  name: transmission of a card in the Fourier plane
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'f_\mathrm{c}'
+  name: cut-off spatial frequency
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: '\mathrm{NA}'
+  name: numerical aperture of an objective
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: '\alpha'
+  name: half-angle of the cone of an objective
+  dim: 1
+  unit: rad
+  home: E3/11-fourier-optics
+- symbol: 'd_\mathrm{min}'
+  name: finest period that an objective shows
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\mathcal{V}'
+  name: contrast of a pattern of bars
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'I_\mathrm{max}'
+  name: largest irradiance of a pattern of bars
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'I_\mathrm{min}'
+  name: smallest irradiance of a pattern of bars
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'M'
+  name: modulation transfer function
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: '\Delta\rho'
+  name: distance between two points of the pupil of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'p'
+  name: value of a pixel
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
 
 # A1 Astronomy
 
@@ -8504,6 +8574,56 @@
   dim: I
   unit: A
   home: E2/04-transistors
+- symbol: 'g_\mathrm{m}'
+  name: transconductance of a transistor
+  dim: M^-1 L^-2 T^3 I^2
+  unit: S
+  home: E2/04-transistors
+- symbol: 'r_\pi'
+  name: small-signal resistance of the base of a bipolar transistor
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/04-transistors
+- symbol: 'r_\mathrm{o}'
+  name: small-signal output resistance of a transistor
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/04-transistors
+- symbol: 'A'
+  name: voltage gain of a stage
+  dim: 1
+  unit: 1
+  home: E2/04-transistors
+- symbol: '\mathrm{HD}_2'
+  name: second-harmonic distortion
+  dim: 1
+  unit: 1
+  home: E2/04-transistors
+- symbol: 'A_0'
+  name: open-loop gain of an op-amp
+  dim: 1
+  unit: 1
+  home: E2/05-operational-amplifiers
+- symbol: '\beta_\mathrm{f}'
+  name: feedback fraction of a loop
+  dim: 1
+  unit: 1
+  home: E2/05-operational-amplifiers
+- symbol: 'G'
+  name: closed-loop gain of an amplifier
+  dim: 1
+  unit: 1
+  home: E2/05-operational-amplifiers
+- symbol: 'R_\mathrm{f}'
+  name: feedback resistor of an op-amp circuit
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/05-operational-amplifiers
+- symbol: 'V_\mathrm{OS}'
+  name: input offset voltage of an op-amp
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/05-operational-amplifiers
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T

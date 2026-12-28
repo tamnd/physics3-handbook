@@ -9,4 +9,4 @@ number: 7810D-AVR-01/15
 url: "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf"
 accessed: 2026-12-28
 open: true
-note: "The data sheet of the microcontroller of the Arduino Uno. Its absolute maximum ratings allow 40 mA from one pin and 200 mA through the supply pins; at a supply of 5 V a pin gives at least 4.1 V at 20 mA out and at most 0.8 V at 20 mA in, and the pull-up resistors are 20 to 50 kilohms."
+note: "The data sheet of the microcontroller of the Arduino Uno. Its absolute maximum ratings allow 40 mA from one pin and 200 mA through the supply pins; at a supply of 5 V a pin gives at least 4.1 V at 20 mA out and at most 0.8 V at 20 mA in, and the pull-up resistors are 20 to 50 kilohms. Section 23.6.1 says the ADC is made for sources with an output impedance of about 10 kilohms or less."

@@ -663,6 +663,18 @@ Fourier transform of the transmission of a mask: biến đổi Fourier của h�
 variable of integration across a mask: biến tích phân theo bề ngang của mặt nạ
 second variable of integration across a mask: biến tích phân thứ hai theo bề ngang của mặt nạ
 radius of the spot of a Gaussian beam: bán kính của vết sáng của chùm tia Gauss
+place on the screen of a 4f system: vị trí trên màn của hệ 4f
+focal length of the first lens of a 4f system: tiêu cự của thấu kính thứ nhất trong hệ 4f
+focal length of the second lens of a 4f system: tiêu cự của thấu kính thứ hai trong hệ 4f
+transmission of a card in the Fourier plane: hệ số truyền qua của tấm bìa đặt ở mặt phẳng Fourier
+cut-off spatial frequency: tần số không gian cắt
+finest period that an objective shows: chu kì nhỏ nhất mà vật kính còn cho thấy
+contrast of a pattern of bars: độ tương phản của các vạch
+largest irradiance of a pattern of bars: độ rọi năng lượng lớn nhất của các vạch
+smallest irradiance of a pattern of bars: độ rọi năng lượng nhỏ nhất của các vạch
+modulation transfer function: hàm truyền điều biến
+distance between two points of the pupil of a lens: khoảng cách giữa hai điểm trên đồng tử của thấu kính
+value of a pixel: giá trị của một điểm ảnh
 
 # A1 Astronomy
 
@@ -1455,6 +1467,16 @@ threshold voltage of a MOSFET: điện áp ngưỡng của MOSFET
 current gain of a bipolar transistor: hệ số khuếch đại dòng điện của tranzito lưỡng cực
 drain current of a MOSFET: dòng điện cực máng của MOSFET
 saturation current of a transistor: dòng điện bão hoà của tranzito
+transconductance of a transistor: hỗ dẫn của tranzito
+small-signal resistance of the base of a bipolar transistor: điện trở tín hiệu nhỏ của cực gốc của tranzito lưỡng cực
+small-signal output resistance of a transistor: điện trở ra tín hiệu nhỏ của tranzito
+voltage gain of a stage: hệ số khuếch đại điện áp của một tầng
+second-harmonic distortion: độ méo hoạ âm bậc hai
+open-loop gain of an op-amp: hệ số khuếch đại vòng hở của bộ khuếch đại thuật toán
+feedback fraction of a loop: hệ số hồi tiếp của một vòng
+closed-loop gain of an amplifier: hệ số khuếch đại vòng kín của một bộ khuếch đại
+feedback resistor of an op-amp circuit: điện trở hồi tiếp của mạch khuếch đại thuật toán
+input offset voltage of an op-amp: điện áp lệch đầu vào của bộ khuếch đại thuật toán
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

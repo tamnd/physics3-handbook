@@ -1260,6 +1260,66 @@
     vi: điện áp ngưỡng
   home: E2/04-transistors/03-trn-mosfet
   prerequisites: [mosfet]
+- id: transconductance
+  term:
+    en: transconductance
+    vi: hỗ dẫn
+  home: E2/04-transistors/05-trn-small-signal
+  prerequisites: [bipolar-junction-transistor]
+- id: emitter-degeneration
+  term:
+    en: emitter degeneration
+    vi: hồi tiếp âm ở cực phát
+  home: E2/04-transistors/05-trn-small-signal
+  prerequisites: [transconductance]
+- id: harmonic-distortion
+  term:
+    en: harmonic distortion
+    vi: méo hài
+  home: E2/04-transistors/06-trn-limits
+  prerequisites: [harmonic, transconductance]
+- id: operational-amplifier
+  term:
+    en: operational amplifier
+    vi: bộ khuếch đại thuật toán
+  home: E2/05-operational-amplifiers/01-opa-ideal
+  prerequisites: [bipolar-junction-transistor, voltage-divider]
+- id: golden-rules-of-op-amps
+  term:
+    en: golden rules of op-amps
+    vi: hai quy tắc vàng của bộ khuếch đại thuật toán
+  home: E2/05-operational-amplifiers/01-opa-ideal
+  prerequisites: [operational-amplifier]
+- id: virtual-ground
+  term:
+    en: virtual ground
+    vi: đất ảo
+  home: E2/05-operational-amplifiers/01-opa-ideal
+  prerequisites: [golden-rules-of-op-amps, reference-node]
+- id: inverting-amplifier
+  term:
+    en: inverting amplifier
+    vi: bộ khuếch đại đảo
+  home: E2/05-operational-amplifiers/02-opa-amplifiers
+  prerequisites: [virtual-ground, input-resistance]
+- id: non-inverting-amplifier
+  term:
+    en: non-inverting amplifier
+    vi: bộ khuếch đại không đảo
+  home: E2/05-operational-amplifiers/02-opa-amplifiers
+  prerequisites: [golden-rules-of-op-amps, voltage-divider]
+- id: voltage-follower
+  term:
+    en: voltage follower
+    vi: bộ lặp điện áp
+  home: E2/05-operational-amplifiers/02-opa-amplifiers
+  prerequisites: [non-inverting-amplifier, loading-error]
+- id: transimpedance-amplifier
+  term:
+    en: transimpedance amplifier
+    vi: bộ khuếch đại xuyên trở
+  home: E2/05-operational-amplifiers/03-opa-transimpedance
+  prerequisites: [virtual-ground, photodiode]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -1916,7 +1976,7 @@
   term:
     en: Fourier plane
     vi: mặt phẳng Fourier
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/04-fop-4f
   prerequisites: [fourier-transform-by-a-lens]
 - id: four-f-system
   term:
@@ -1924,19 +1984,19 @@
     vi: hệ 4f
   forms:
     en: [4f systems]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/04-fop-4f
   prerequisites: [fourier-plane]
 - id: spatial-filtering
   term:
     en: spatial filtering
     vi: lọc không gian
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/04-fop-4f
   prerequisites: [four-f-system, spatial-frequency]
 - id: abbe-imaging-theory
   term:
     en: Abbe theory of imaging
     vi: lí thuyết tạo ảnh Abbe
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/05-fop-imaging
   prerequisites: [spatial-frequency, fourier-plane]
 - id: optical-transfer-function
   term:
@@ -1944,7 +2004,7 @@
     vi: hàm truyền quang học
   forms:
     en: [optical transfer functions]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/05-fop-imaging
   prerequisites: [spatial-frequency, transfer-function]
 - id: diffraction-grating
   term:

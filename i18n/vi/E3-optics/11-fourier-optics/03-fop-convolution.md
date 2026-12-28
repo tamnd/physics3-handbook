@@ -1,7 +1,7 @@
 ---
 title: Dãy lỗ và cách tử
 source: content/E3-optics/11-fourier-optics/03-fop-convolution.md
-source_hash: "3896ea12"
+source_hash: "2c699eb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Lưới là một cách tử theo hai hướng. Các ô vuông hở cạnh $a$ l
 Lưới dưới dạng tích chập, tính toán. (a) Một lỗ vuông rộng \qty{0.07}{mm}. (b) Một mạng vuông gồm các xung hẹp cách nhau \qty{0.10}{mm}. (c) Lưới, là tích chập của hai thứ trên. Bên dưới mỗi hình là ảnh nhiễu xạ trong mặt phẳng tiêu của một thấu kính \qty{200}{mm} trong ánh sáng đỏ \qty{650}{nm}, tô bóng theo thang logarit. (d) Ảnh nhiễu xạ của một lỗ, với các điểm không đầu tiên cách tâm \qty{1.86}{mm}. (e) Một mạng chấm sáng cách nhau \qty{1.3}{mm}. (f) Tích của chúng, là ảnh nhiễu xạ của lưới.
 :::
 
-Giờ khe hở của @fig:fop-opening đã có ý nghĩa. Hàng chấm giữa có $f_y = 0$. Hàng này mang các tần số không gian dọc theo $x'$, nhưng không mang tần số nào dọc theo $y'$. Khi chỉ hàng đó đi qua, ảnh chỉ có thể thay đổi dọc theo $x'$. Ảnh đó là một tập các vạch dọc. Phần còn lại của chương xây dựng trên ý này.
+Giờ khe hở của @fig:fop-opening đã có ý nghĩa. Hàng chấm giữa có $f_y = 0$. Hàng này mang các tần số không gian dọc theo $x'$, nhưng không mang tần số nào dọc theo $y'$. Khi chỉ hàng đó đi qua, ảnh chỉ có thể thay đổi dọc theo $x'$. Ảnh đó là một tập các vạch dọc. @sec:fop-4f dựng ảnh từ một tập chấm được chọn theo cách này.
 
 ::: check chk:fop-convolution
 1. Hai khe, mỗi khe rộng \qty{0.10}{mm}, có tâm cách nhau \qty{0.30}{mm}. Những bậc nào vắng mặt trong ảnh nhiễu xạ của chúng?

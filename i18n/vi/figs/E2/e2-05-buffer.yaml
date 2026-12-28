@@ -1,0 +1,8 @@
+# The labels of figs/E2/e2-05-buffer.py in Vietnamese.
+'Two circuits. In the first, two resistors of 100 kilohms in series run from plus 5.0 volts down to the ground. Their middle is marked 2.50 volts, then 0.42 volts: a load of 10 kilohms hangs from the middle to the ground. In the second, the middle of the same divider goes to the plus input of an op-amp wired as a follower, and the load of 10 kilohms hangs from the output instead. Both the middle and the output are marked 2.50 volts, and an arrow of 0.25 milliamperes runs down through the load.': 'Hai mạch điện. Trong mạch thứ nhất, hai điện trở 100 kilôôm mắc nối tiếp chạy từ cộng 5,0 vôn xuống đất. Điểm giữa của chúng ghi 2,50 vôn, rồi 0,42 vôn: một tải 10 kilôôm treo từ điểm giữa xuống đất. Trong mạch thứ hai, điểm giữa của cùng cầu chia áp ấy đi tới đầu vào không đảo của một bộ khuếch đại thuật toán mắc thành bộ lặp điện áp, và tải 10 kilôôm treo ở đầu ra. Cả điểm giữa lẫn đầu ra đều ghi 2,50 vôn, và một mũi tên 0,25 miliampe chạy xuống qua tải.'
+'(a)~a divider': '(a)~một cầu chia áp'
+'(b)~with a follower': '(b)~có bộ lặp điện áp'
+'$+5.0\ \mathrm{V}$': '$+5{,}0\ \mathrm{V}$'
+'$0.25\ \mathrm{mA}$': '$0{,}25\ \mathrm{mA}$'
+'$2.50 \to 0.42\ \mathrm{V}$': '$2{,}50 \to 0{,}42\ \mathrm{V}$'
+'$2.50\ \mathrm{V}$': '$2{,}50\ \mathrm{V}$'

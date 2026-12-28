@@ -182,10 +182,23 @@
 - id: four-momentum
   term:
     en: four-momentum
+    vi: động lượng bốn chiều
   forms:
     en: [four-momenta]
   home: R1/07-four-vectors/04-fvc-four-momentum
   prerequisites: [lorentz-transformation, momentum, energy]
+- id: invariant-mass-of-a-particle
+  term:
+    en: invariant mass of a particle
+    vi: khối lượng bất biến của hạt
+  home: R1/08-energy-and-momentum/02-emc-energy
+  prerequisites: [four-momentum, rest-energy]
+- id: mass-energy-equivalence
+  term:
+    en: mass-energy equivalence
+    vi: sự tương đương giữa khối lượng và năng lượng
+  home: R1/08-energy-and-momentum/02-emc-energy
+  prerequisites: [rest-energy, relativistic-energy]
 - id: lorentz-factor
   term:
     en: Lorentz factor

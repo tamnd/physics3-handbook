@@ -1,7 +1,7 @@
 ---
 title: Mômen lực và cân bằng
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/index.md
-source_hash: "48fa7fdc"
+source_hash: "59856d43"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Người thợ sơn đứng ở khoảng giữa một cái thang nhẹ dựa và
 
 Một người thợ sơn đứng ở khoảng giữa cái thang dựa vào tường, @fig:trq-opening. Mặt đất đẩy chân thang lên, và lực ma sát của mặt đất giữ cho chân thang không trượt ra. Tường đẩy vào đầu trên của thang, còn hai bàn chân người thợ sơn đè xuống một bậc thang. Mỗi lực này có thể gây ra hai tác dụng: làm thang dịch chuyển, và làm thang quay quanh một đầu. Nếu chân thang trượt ra, đầu trên trượt xuống dọc theo tường, thang quay và đổ sập xuống đất. Khi nào thì thang bị trượt?
 
-Chương này nghiên cứu tác dụng làm quay của lực, gọi là mômen lực. @sec:trq-turning-effect định nghĩa mômen lực đối với một trục quay, và @sec:trq-angle tìm mômen của lực đặt xiên. @sec:trq-balance nêu hai điều kiện để vật đứng yên. @sec:trq-beams dùng hai điều kiện đó cho bập bênh, thanh dầm và chính cẳng tay của bạn. Với hai điều kiện này, cuối chương quay lại với cái thang.
+Chương này nghiên cứu tác dụng làm quay của lực, gọi là mômen lực. @sec:trq-turning-effect định nghĩa mômen lực đối với một trục quay, và @sec:trq-angle tìm mômen của lực đặt xiên. @sec:trq-balance nêu hai điều kiện để vật đứng yên. @sec:trq-beams dùng hai điều kiện đó cho bập bênh, thanh dầm và chính cẳng tay của bạn. Với hai điều kiện này, @sec:trq-ladder quay lại với cái thang và tìm xem khi nào thang bị trượt, còn @sec:trq-stability tìm xem khi nào vật bị lật. Trong bài thực hành ở @sec:trq-ladder-lab, bạn đo ma sát của một cây thước kẻ dựa vào hộp. @sec:trq-misconceptions bàn về bốn quan niệm sai về mômen lực và cân bằng.
 
 ::: note {for=teachers}
 Mục tiêu: không chỉ độ lớn mà cả điểm đặt và hướng của lực quyết định tác dụng làm quay của lực. Nhiều học sinh nghĩ rằng chỉ độ lớn của lực là quan trọng, và mỗi vật có một trục quay cố định. Nhiều học sinh cũng nghĩ rằng vật cân bằng tại điểm mà khối lượng ở hai bên bằng nhau [@ortiz2005]. Cách giúp: cho một học sinh đẩy mở cửa ở gần bản lề, rồi ở tay nắm cửa. Đặt thăng bằng một thước mét có treo quả nặng ở nhiều chỗ. Để học sinh tự chọn trục quay sao cho một lực chưa biết bị loại ra. Theo trình tự của AP Physics 1: mômen lực trước, cân bằng sau. Hãy yêu cầu học sinh giải thích vì sao chọn trục quay hay cách giải đó, không chỉ nêu con số. Tiến hành phần Dự đoán dưới đây như một thí nghiệm biểu diễn tương tác [@sokoloff1997].
