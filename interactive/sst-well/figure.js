@@ -53,7 +53,7 @@ phbFigure("sst-well", (function () {
       function sx(x) { return X0 + (X1 - X0) * (x + 0.8) / 1.6; }
       function sy(w) { return Y0 - (Y0 - Y1) * w / 16; }
       out.push(ln("axis", OX, OY, px(TOP) + 4, OY), ln("axis", OX, OY, OX, py(TOP) - 2));
-      out.push(tx("lab", OX, 16, vi ? "vòng tròn" : "the circle", "start"));
+      out.push(tx("lab", OX, 16, vi ? "đường tròn" : "the circle", "start"));
       out.push(tx("lab", X0, 16, vi ? "giếng và các mức" : "the well and its levels", "start"));
       for (q = 0; q <= 8; q += 2) {
         out.push(ln("tick", px(q), OY, px(q), OY + 4), tx("num", px(q), OY + 16, t.num(q, 0)));
