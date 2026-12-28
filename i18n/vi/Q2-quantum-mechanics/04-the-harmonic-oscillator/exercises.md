@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/exercises.md
-source_hash: "fa78e43f"
+source_hash: "014aa5b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,4 +90,52 @@ Một hạt bắt đầu ở $\Psi = (\psi_0 + \psi_1)/\sqrt2$. (a) Chứng minh
 
 ::: exercise exr:qho-warm (Khí ấm) {level=1 kind=computation}
 Trong một chất khí ấm, từ một mức lên mức tiếp theo, số phân tử giảm theo thừa số $e^{-\Delta E/(k_\mathrm{B}T)}$. (a) Tìm thừa số này ở $\qty{300}{K}$ cho cacbon monoxit, có bậc $\qty{2143}{cm^{-1}}$. (b) Ở nhiệt độ nào nó lên đến 1 %? (c) Iot có bậc $\qty{214}{cm^{-1}}$. Tìm thừa số của nó ở $\qty{300}{K}$, và phần số phân tử ở trạng thái thấp nhất. (d) Trong hai chất khí, chất nào có nhiều hơn một dải kiểu như @fig:qho-opening?
+:::
+
+## Chiếc thang
+
+::: exercise exr:qho-rungs (Tự tay bước lên bước xuống) {level=1 kind=computation}
+Chỉ dùng @eq:qho-roots. (a) $\hat{a}\,\psi_9$ và $\hat{a}^\dagger\psi_{15}$ là gì? (b) $\hat{a}\,\hat{a}\,\psi_3$ và $\hat{a}\,\hat{a}\,\hat{a}\,\psi_2$ là gì? (c) $\hat{a}^\dagger\hat{a}\,\psi_4$ và $\hat{a}\,\hat{a}^\dagger\,\psi_4$ là gì? Hiệu của chúng có khớp với @eq:qho-order không? (d) Một hạt trên lò xo có năng lượng $\frac{27}{2}\hbar\omega$. Nó ở trên mức thấp nhất bao nhiêu bậc, và $\hat{a}$ nhân trạng thái của nó với thừa số nào?
+:::
+
+::: exercise exr:qho-order (Thứ tự có ý nghĩa) {level=2 kind=derivation}
+(a) Chứng tỏ rằng $\hat{H} = \hbar\omega\,(\hat{a}\,\hat{a}^\dagger - \frac12)$. Vì sao bây giờ trước $\frac12$ lại là dấu trừ? Hãy thử công thức này với $\psi_0$. (b) Nhân $(\hat{a} + \hat{a}^\dagger)(\hat{a} + \hat{a}^\dagger)$ ra, và để ý đến thứ tự. (c) Những số hạng nào của (b) cho một giá trị kì vọng khác không trong $\psi_n$? Hãy tìm lại $\langle x^2\rangle$. (d) Chứng tỏ rằng $\hat{a}\,(\hat{a}^\dagger)^2 - (\hat{a}^\dagger)^2\,\hat{a} = 2\hat{a}^\dagger$.
+:::
+
+## Giá trị kì vọng và ánh sáng
+
+::: exercise exr:qho-shake (Liên kết rung mạnh đến đâu) {level=1 kind=computation}
+Hiđrô, $\mathrm{H_2}$, có khối lượng rút gọn $\qty{0.504}{u}$, và dao động nhỏ của nó có số sóng $\qty{4401}{cm^{-1}}$. Liên kết của nó dài $\qty{74.1}{pm}$. (a) Tìm $x_0$. (b) Tìm độ tản mạn của độ dài liên kết ở trạng thái thấp nhất và ở trạng thái $n = 1$. Đó là bao nhiêu phần của liên kết? (c) Tìm độ tản mạn của tốc độ tương đối giữa hai nguyên tử ở trạng thái thấp nhất. (d) So sánh với cacbon monoxit. Sự khác biệt chủ yếu do lò xo mềm hơn hay do khối lượng nhỏ hơn?
+:::
+
+::: exercise exr:qho-crooked (Một lực đẩy không thẳng) {level=2 kind=derivation}
+Ở một phân tử thật, điện tích ở hai đầu không tăng đều theo $x$. Khi đó ánh sáng đẩy theo $x + cx^2$, với $c$ nhỏ. (a) Viết $x^2\,\psi_0$ thành một tổng các trạng thái. (b) Từ trạng thái thấp nhất, điều này cho phép thêm bước nào? (c) Độ mạnh của một bước tỉ lệ với bình phương thừa số của nó. Chứng tỏ rằng bước mới yếu hơn bước từ 0 lên 1, và tỉ số của hai độ mạnh vào khoảng $c^2x_0^2$. (d) $cx_0$ phải lớn bao nhiêu thì bước mới yếu hơn 130 lần? Với cacbon monoxit thật, câu chuyện chưa hết ở đó. Còn điều gì nữa làm cho dải từ 0 lên 2 xuất hiện được?
+:::
+
+## Trạng thái biết dao động
+
+::: exercise exr:qho-weights (Đọc dao động từ các bậc) {level=2 kind=data}
+Một ion canxi có $x_0 = \qty{15.9}{nm}$ đang ở trạng thái thấp nhất. Rồi cái bẫy của nó bất chợt bị dời sang bên một đoạn $d$, nhanh đến mức ion chưa kịp làm gì. @fig:qho-ex-weights cho thấy một phép đo tìm thấy mỗi mức thường xuyên đến đâu. (a) So sánh cột $n = 0$ với cột $n = 1$, và tìm $\bar{n}$ từ @eq:qho-poisson. (b) Kiểm tra giá trị ấy bằng các cột 2 và 3. (c) Cái bẫy đã bị dời đi bao xa? (d) Các cột thay đổi thế nào nếu nó bị dời xa gấp đôi?
+:::
+
+::: figure fig:qho-ex-weights {fig=q2-04-ex-weights width=0.85}
+Xác suất của các mức của một ion, dùng cho @exr:qho-weights.
+:::
+
+::: exercise exr:qho-breathing (Bó sóng biết thở) {level=3 kind=derivation}
+Trên một lò xo, một bó sóng xuất phát từ trạng thái nghỉ, với tâm ở $x = 0$. Hàm sóng của nó là một hàm Gauss thực có độ tản mạn $s$. (a) Viết nó thành một tổng các trạng thái. Chứng tỏ rằng $\langle x^2\rangle$ chỉ có thể gồm một hằng số và các số hạng dao động với $2\omega$. (b) Lúc đầu hàm sóng là thực. Chứng tỏ rằng khi đó $\langle x^2\rangle = A + B\cos2\omega t$. (c) Tìm $A$ từ năng lượng và $B$ từ lúc đầu, rồi suy ra @eq:qho-breathing. (d) Công thức trở thành gì nếu lò xo bị bỏ đi, tức là $\omega$ tiến đến không? (e) Một ion có $x_0 = \qty{15.9}{nm}$ xuất phát với một nửa độ tản mạn của trạng thái thấp nhất. Nó rộng nhất là bao nhiêu, và vào lúc nào?
+:::
+
+## Phân tử thật
+
+::: exercise exr:qho-oxygen (Phân tử nặng còn lại) {level=1 kind=computation}
+Cứ 500 phân tử cacbon monoxit thì có một phân tử mà nguyên tử oxi có khối lượng $\qty{17.999}{u}$ chứ không phải $\qty{15.995}{u}$. (a) Tìm khối lượng rút gọn và thừa số $\rho$ của tần số. (b) Đoán bậc thứ nhất như trong @ex:qho-isotope. (c) Trong hai thay đổi, cái nào làm dải lệch nhiều hơn: thêm một neutron vào cacbon, hay thêm hai neutron vào oxi? Nêu lí do.
+:::
+
+::: exercise exr:qho-chloride (Hai dải của hiđrô clorua) {level=2 kind=computation}
+Hiđrô clorua nhận ánh sáng hồng ngoại ở $\qty{2886}{cm^{-1}}$ và, yếu hơn nhiều, ở $\qty{5668}{cm^{-1}}$. Đó là các bước từ 0 lên 1 và từ 0 lên 2 [@huber1979]. (a) Từ hai con số này, tìm $\chi\,\hbar\omega$ viết theo số sóng. (b) Tìm $\hbar\omega$ và $\chi$. (c) Đoán độ sâu của giếng bằng @eq:qho-depth. (d) Giá trị đo được là $\qty{4.62}{eV}$. Với cacbon monoxit, mô hình tốt hơn nhiều. Ở mỗi trường hợp, số liệu trải ra trên phần nào của chiếc thang?
+:::
+
+::: exercise exr:qho-area (Diện tích dưới các bậc) {level=3 kind=derivation}
+Hãy vẽ các bậc của một phân tử theo $n + 1$, như trong @fig:qho-morse. (a) Vì sao tổng của mọi bậc là năng lượng đưa phân tử từ trạng thái thấp nhất đến chỗ hết của chiếc thang? (b) Lấy đường thẳng của @eq:qho-shrink. Chứng tỏ rằng tam giác ở dưới nó có diện tích $\hbar\omega/(4\chi)$. (c) Tổng của các bậc nhỏ hơn tam giác một chút. Ở bên trái thiếu dải nào, và năng lượng của dải ấy có nghĩa gì? (d) Với hiđrô, công thức cho $\qty{4.95}{eV}$, còn độ sâu đo được là $\qty{4.75}{eV}$. Điều này cho bạn biết gì về các bậc trên cao của phân tử thật?
 :::

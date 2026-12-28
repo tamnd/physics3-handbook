@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.4pt" height="164.2pt" viewBox="0 0 377.4 164.2">
 <!-- figure f6-02-opening from figs/F6/f6-02-opening.py, function opening; fig:lik-opening -->
-<metadata id="m3-figure">{"name": "f6-02-opening", "source": "figs/F6/f6-02-opening.py", "function": "opening", "labels": ["fig:lik-opening"], "sha256": "113cb9e2887d472af3ba17a298025bf0d22a71a716c7896fbd8540c438afc494", "alt": "A histogram of events in bins of 2 GeV against the mass of four leptons, from 110 to 150 GeV, with a row of short vertical lines under the bars, one line for each of the 28 events. The bars from 120 to 130 GeV are drawn in a different colour; the tallest, from 124 to 126 GeV, holds 5 events, and its lines crowd together. Beyond 130 GeV the bars are low until a second bar of 5 events from 144 to 146 GeV."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-opening", "source": "figs/F6/f6-02-opening.py", "function": "opening", "labels": ["fig:lik-opening"], "sha256": "1e036b7d9d1e4f01064e5247a8069af020f8390a7c78c091f257b872dc453e2f", "alt": "A histogram of events in bins of 2 GeV against the mass of four leptons, from 110 to 150 GeV, with a row of short vertical lines under the bars, one line for each of the 28 events. The bars from 120 to 130 GeV are drawn in a different colour; the tallest, from 124 to 126 GeV, holds 5 events, and its lines crowd together. Beyond 130 GeV the bars are low until a second bar of 5 events from 144 to 146 GeV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

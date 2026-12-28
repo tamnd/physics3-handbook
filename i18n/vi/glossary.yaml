@@ -3541,6 +3541,40 @@ entries:
     vi: hiệu ứng nhà kính
     home: B2
     source: GDPT 2018
+  - en: tonne of oil equivalent
+    vi: tấn dầu tương đương
+    home: B2
+    source: common use
+    note: the term of the Vietnamese decrees on the use of energy, as Nghị định 21/2011/NĐ-CP, with the symbol TOE; 1 TOE = 41.868 GJ
+  - en: energy per person
+    vi: năng lượng bình quân đầu người
+    home: B2
+    source: common use
+    note: the energy of a country in a year divided by its population, as in the statistics of energy
+  - en: primary energy
+    vi: năng lượng sơ cấp
+    home: B2
+    source: common use
+    note: the term of the Vietnamese statistics and plans of energy, as the Quy hoạch điện VIII
+  - en: final energy
+    vi: năng lượng cuối cùng
+    home: B2
+    source: common use
+    note: the energy that reaches the user, as in tiêu thụ năng lượng cuối cùng of the Vietnamese statistics
+  - en: useful energy
+    vi: năng lượng hữu ích
+    home: B2
+    source: university textbooks
+  - en: substitution method
+    vi: phương pháp thay thế
+    home: B2
+    source: common use
+    note: the method that counts the electricity of wind, sun, water and nuclear as the fuel a thermal power station would burn
+  - en: physical energy content method
+    vi: phương pháp hàm lượng năng lượng vật lí
+    home: B2
+    source: common use
+    note: the method of the IEA and, since 2026, of the Energy Institute; a word for word term, as there is no standard one
   # F3, chapter 1
   - en: vector quantity
     vi: đại lượng vectơ
@@ -6385,6 +6419,18 @@ entries:
     vi: hàm hợp lí Poisson
     home: F6
     source: translation of the English term
+  - en: unbinned likelihood
+    vi: hàm hợp lí không chia khoảng
+    home: F6
+    source: translation of the English term
+  - en: likelihood interval
+    vi: khoảng hợp lí
+    home: F6
+    source: translation of the English term
+  - en: pull distribution
+    vi: phân bố độ lệch chuẩn hoá
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6445,6 +6491,21 @@ entries:
     home: Q2
     source: university textbooks
     note: a particle in a parabolic potential energy; dao động tử is short for it in the running text
+  - en: ladder operators
+    vi: toán tử bậc thang
+    home: Q2
+    source: university textbooks
+    note: two operators that lead a state of the oscillator one step up or one step down; books also say toán tử sinh and toán tử huỷ
+  - en: coherent state
+    vi: trạng thái kết hợp
+    home: Q2
+    source: university textbooks
+    note: the wave of an oscillator that swings like a ball and keeps its shape
+  - en: anharmonicity
+    vi: độ phi điều hoà
+    home: Q2
+    source: university textbooks
+    note: the departure of a real well from the parabola, and the number that measures it
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

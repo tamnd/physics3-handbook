@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Einstein đã gặp hiệu ứng này trong bài báo năm 1905 của ông [@einstein1905d]. Ở mục thứ tư, ông mang một đồng hồ từ một điểm $A$ đi theo một đường cong kín rồi trở về $A$. Ông chỉ ra rằng nó chậm hơn một đồng hồ ở yên tại $A$ một lượng $\tfrac{1}{2}t\,v^2/c^2$, với một chuyến đi chậm kéo dài thời gian $t$. Từ đó ông kết luận rằng một đồng hồ ở xích đạo chạy chậm hơn một đồng hồ ở địa cực. Kết luận ấy hóa ra sai, vì trọng trường cũng làm thay đổi nhịp của đồng hồ, và trên mặt nước biển hai hiệu ứng triệt tiêu nhau. Độ chậm của đồng hồ đi trên đường cong kín thì vẫn đúng, và @der:twn-longest là dạng tổng quát của nó.
+Einstein đã gặp hiệu ứng này trong bài báo năm 1905 của ông [@einstein1905d]. Ở mục thứ tư, ông mang một đồng hồ từ một điểm $A$ đi theo một đường cong kín rồi trở về $A$. Ông chỉ ra rằng nó chậm hơn một đồng hồ ở yên tại $A$ một lượng $\tfrac{1}{2}t\,v^2/c^2$, với một chuyến đi chậm kéo dài thời gian $t$. Từ đó ông kết luận rằng một đồng hồ ở xích đạo chạy chậm hơn một đồng hồ ở địa cực. Kết luận ấy hóa ra sai, vì trọng trường cũng làm thay đổi nhịp của đồng hồ, và ở mực nước biển hai hiệu ứng triệt tiêu nhau. Độ chậm của đồng hồ đi trên đường cong kín thì vẫn đúng, và @der:twn-longest là dạng tổng quát của nó.
 :::
 
 ::: note {for=history}

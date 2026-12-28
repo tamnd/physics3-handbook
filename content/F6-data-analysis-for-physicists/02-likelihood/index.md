@@ -12,7 +12,7 @@ Chapter 1 asked whether the 12 events near 125 GeV could be chance. A flat backg
 
 The tool is the likelihood, which you met once in @sec:pwl-likelihood, where it gave the exponent of a power law. Here it becomes the main tool of the volume, and its idea fits in one line. Write the probability of the data you have as a function of the unknown, then find the value of the unknown that makes it largest.
 
-The first three sections build the idea on small cases with known answers. They read a Poisson count backwards and find the lifetime of a muon from 20 decay times. They find the centre of the Z peak by Newton's method. They show where least squares comes from, and why it fails for sparse bins. Later sections fit a peak on a background without bins and give an interval from the shape of the likelihood. They also test the method on simulated experiments, and a lab fits the mass of the new particle from the CMS events. The code is the Go package `examples/F6/likelihood`, tested on simulated data with a known answer first.
+The first three sections build the idea on small cases with known answers. They read a Poisson count backwards and find the lifetime of a muon from 20 decay times. They find the centre of the Z peak by Newton's method. They show where least squares comes from, and why it fails for sparse bins. Later sections fit a peak on a background without bins and give an interval from the shape of the likelihood. They also test the method on simulated experiments, and a lab fits the mass of the new particle from the CMS events. The code is the Go package `examples/F6/likelihood`, with the fit of the peak in `examples/F6/higgs4l`. Both are tested on simulated data with a known answer first.
 
 ## Goals
 

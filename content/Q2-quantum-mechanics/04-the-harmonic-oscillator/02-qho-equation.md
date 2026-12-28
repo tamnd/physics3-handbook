@@ -84,7 +84,7 @@ The energy of a wave of the width $s$ on a spring: the least cost of its motion 
 Can one see the zero-point energy? Light shows only the differences of levels, and in a difference it drops out. But hydrogen helps. The molecules $\mathrm{H_2}$ and $\mathrm{D_2}$ have the same electrons, and the same well. D is the heavy hydrogen, with a neutron in its nucleus. Its reduced mass is twice as large, so its $\omega$ is smaller by about $\sqrt2$, and its lowest level lies deeper in the well, @fig:qho-bonds.
 
 ::: figure fig:qho-bonds {fig=q2-04-bonds width=1}
-One well for two molecules [@huber1979]. (a) The arrows show the energy that breaks the molecule, starting from its lowest level: $\qty{4.48}{eV}$ for $\mathrm{H_2}$ and $\qty{4.56}{eV}$ for $\mathrm{D_2}$. (b) The bottom of the well with the two lowest levels.
+One well for two molecules [@huber1979]. The curve is a model with the measured stiffness and depth (@eq:qho-morse). (a) The arrows show the energy that breaks the molecule, starting from its lowest level: $\qty{4.48}{eV}$ for $\mathrm{H_2}$ and $\qty{4.56}{eV}$ for $\mathrm{D_2}$. (b) The bottom of the well with the two lowest levels.
 :::
 
 If the atoms could rest at the bottom, both molecules would need the same energy to break. Measured are $\qty{4.478}{eV}$ for $\mathrm{H_2}$ and $\qty{4.556}{eV}$ for $\mathrm{D_2}$, a difference of $\qty{0.078}{eV}$ [@huber1979]. Now compute it. The small swings have $\hbar\omega = \qty{0.546}{eV}$ and $\qty{0.386}{eV}$. Half of the difference is $\qty{0.080}{eV}$. The agreement is good to 2 %, and the rest is again the fault of the parabola.

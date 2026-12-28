@@ -53,5 +53,5 @@ Hãy tính chuyến đi của @fig:twn-trip trong hệ quy chiếu $S''$ của c
 :::
 
 ::: exercise exr:twn-circle {level=3 kind=derivation}
-Một người du hành bay quanh một đường tròn bán kính $R$ với tốc độ không đổi $v$ trong một hệ quy chiếu quán tính $S$, rồi trở về với người anh em song sinh đứng yên tại điểm xuất phát. (a) Chứng tỏ rằng một vòng mất $2\pi R/v$ ở nhà và $(2\pi R/v)\sqrt{1 - v^2/c^2}$ trên đồng hồ của người du hành. (b) Tìm cả hai thời gian với $R = 1$ năm ánh sáng và $v = 0{,}6c$. (c) Ở mỗi thời điểm, người du hành thấy người ở nhà chuyển động với tốc độ $0{,}6c$, nên người du hành chờ đợi đồng hồ ở nhà chạy chậm. Thế nhưng lúc gặp lại nó lại chỉ nhiều hơn. Bước nào trong lập luận của người du hành sai?
+Một người du hành bay quanh một đường tròn bán kính $R$ với tốc độ không đổi $v$ trong một hệ quy chiếu quán tính $S$, rồi trở về với người còn lại của cặp song sinh, đang đứng yên tại điểm xuất phát. (a) Chứng tỏ rằng một vòng mất $2\pi R/v$ ở nhà và $(2\pi R/v)\sqrt{1 - v^2/c^2}$ trên đồng hồ của người du hành. (b) Tìm cả hai thời gian với $R = 1$ năm ánh sáng và $v = 0{,}6c$. (c) Ở mỗi thời điểm, người du hành thấy người ở nhà chuyển động với tốc độ $0{,}6c$, nên người du hành chờ đợi đồng hồ ở nhà chạy chậm. Thế nhưng lúc gặp lại nó lại chỉ nhiều hơn. Bước nào trong lập luận của người du hành sai?
 :::

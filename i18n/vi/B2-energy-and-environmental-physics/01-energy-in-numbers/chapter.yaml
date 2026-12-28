@@ -1,0 +1,11 @@
+title: Năng lượng qua những con số
+budget: 36
+concepts: [tonne-of-oil-equivalent, energy-per-person, primary-energy, final-energy, useful-energy, substitution-method, physical-energy-content-method]
+figures: [b2-01-opening, b2-01-scale, b2-01-per-person, b2-01-electricity, b2-01-population, b2-01-chain, b2-01-methods, b2-01-shares]
+sims: []
+data: [owid-energy]
+sources: [mackay2009, andrews2017, owid2026energy, owid2026method, ei2025, ei2026]
+source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/chapter.yaml
+source_hash: "50c18bde"
+translator: agent
+reviewed_by: ""

@@ -16,6 +16,8 @@ In Chapter 2 a computer found the levels of a spring, and they stood at equal di
 
 Section 1 explains this claim, and finds the spring of carbon monoxide (@sec:qho-everywhere). Section 2 writes the Schrödinger equation without a single unit in it. The lowest state then comes out in two lines (@sec:qho-equation). Section 3 finds all other levels with a power series that has to end (@sec:qho-series). Section 4 looks at the states one by one and compares them with a ball on a spring (@sec:qho-states).
 
+Then we look at the same spring from another side. Section 5 finds the levels a second time, with two operators that lead up and down a ladder (@sec:qho-ladder). Section 6 takes mean values from the ladder, and the rule for the light that a molecule can take (@sec:qho-means). Section 7 makes a wave that swings like a ball (@sec:qho-coherent). Section 8 returns to the real molecule. There the steps shrink, and the ladder has an end (@sec:qho-molecules). In the lab you find the spring of carbon monoxide from its levels, and you build a molecule from two bottles (@sec:qho-molecule-lab).
+
 ## Goals
 
 After this chapter you can:
@@ -24,11 +26,15 @@ After this chapter you can:
 - say which length and which energy belong to a spring, before you solve anything;
 - explain why nothing on a spring can be at rest, and what measurements show it;
 - solve the oscillator with a power series, and say why only some energies give a state;
-- sketch the first states and compare a high state with a ball on a spring.
+- sketch the first states and compare a high state with a ball on a spring;
+- climb up and down the levels with the ladder operators, and take mean values from them without an integral;
+- say what a coherent state is, and why a gram on a spring swings although it is a wave;
+- find the frequency, the anharmonicity and the depth of the well of a molecule from its lowest steps;
+- predict the band of a heavier isotope.
 
 ## Prerequisites
 
-From Chapter 2 you need the stationary states (@sec:sst-one-energy), the rules of shape (@sec:sst-shape) and the tails of the finite well (@sec:sst-finite-well). From M1 you need small swings about a minimum (@eq:small-oscillation) and the reduced mass (@def:reduced-mass), and from M2 the block on a spring (@eq:sho). The mathematics is the Taylor series (math3:N1) and patience with a power series, which we build step by step.
+From Chapter 2 you need the stationary states (@sec:sst-one-energy), the rules of shape (@sec:sst-shape) and the tails of the finite well (@sec:sst-finite-well). The second half of the chapter uses the operator of the momentum (@eq:wfn-p-operator) and sums of states (@eq:sst-sum). From M1 you need small swings about a minimum (@eq:small-oscillation) and the reduced mass (@def:reduced-mass), and from M2 the block on a spring (@eq:sho). The mathematics is the Taylor series (math3:N1) and patience with a power series, which we build step by step.
 
 ## Predict
 
@@ -40,3 +46,5 @@ Before you read on, write down your answers. You check them in the chapter.
 4. Can the two atoms of a molecule be at rest if the gas is cold enough?
 5. A ball on a spring is most often found near the ends of its swing. Where is a quantum particle in its lowest state most often found?
 6. A ball with a given energy never gets farther out than a certain point. Do you ever find a quantum particle with the same energy beyond it?
+7. A gram on a spring swings to and fro. Is there a wave that does the same and keeps its shape?
+8. You know the two lowest steps of a molecule. Can you say how much energy breaks it?

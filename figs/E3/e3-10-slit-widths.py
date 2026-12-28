@@ -43,7 +43,7 @@ def irr(k, y):
 def slit_widths(c):
     f = ph.Frame(c, (-YR, YR), (0, 1.05), box=BOX)
     f.axes("y", r"I", "mm", xticks=[-60, -40, -20, 0, 20, 40, 60], yticks=[0, 0.25, 0.5, 0.75, 1],
-           yticklabels=["0", "0.25", "", "", "1"], grid=False, over=(0.25, 0.12))
+           yticklabels=["0", "0.25", "0.5", "0.75", "1"], grid=False, over=(0.25, 0.12))
     ys = np.linspace(-YR, YR, 2401)
     for k in (2, 1, 0):
         col, wid, dash = STYLE[k]

@@ -1,0 +1,12 @@
+# The labels of figs/B2/b2-01-population.py in Vietnamese.
+'Nigeria': 'Nigeria'
+'Pakistan': 'Pakistan'
+'India': 'Ấn Độ'
+'Indonesia': 'Indonesia'
+'Vietnam': 'Việt Nam'
+'Brazil': 'Brazil'
+'China': 'Trung Quốc'
+'United States': 'Hoa Kỳ'
+'world mean': 'trung bình thế giới'
+? 'Bars side by side across the width, one for each country, sorted from the lowest power per person on the left to the highest on the right. The horizontal axis is the population, 0 to 8 billion; the vertical axis is the power per person in kilowatts, 0 to 12. The bars stay below 1 kW for the first 3.5 billion people, among them Nigeria, Pakistan and the wide bar of India, then rise through Indonesia, Vietnam and Brazil, between 1.2 and 1.7 kW. The wide bar of China stands at about 3.5 kW, and the United States at about 8.4 kW near the right end. A dashed level line at 2.29 kW is labelled world mean. The bar of Vietnam is in a second colour.'
+: 'Các cột đứng sát nhau trên cả bề ngang, mỗi cột một nước, xếp từ công suất bình quân đầu người thấp nhất ở bên trái tới cao nhất ở bên phải. Trục ngang là dân số, từ 0 tới 8 tỉ người; trục đứng là công suất bình quân đầu người tính bằng kilôoát, từ 0 tới 12. Các cột ở dưới 1 kW trong 3,5 tỉ người đầu tiên, trong đó có Nigeria, Pakistan và cột rộng của Ấn Độ, rồi cao dần qua Indonesia, Việt Nam và Brazil, trong khoảng từ 1,2 tới 1,7 kW. Cột rộng của Trung Quốc cao khoảng 3,5 kW, và Hoa Kỳ khoảng 8,4 kW ở gần đầu bên phải. Một đường ngang nét đứt ở 2,29 kW có nhãn trung bình thế giới. Cột của Việt Nam màu thứ hai.'
