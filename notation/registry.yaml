@@ -249,6 +249,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the modulus $\sin(\theta_0/2)$'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the wavenumber, $2\pi/\lambda$'
@@ -1042,6 +1045,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the exact integral'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the current through a gap'
@@ -1422,6 +1428,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the number of panels, or of the points of a Gauss rule'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the refractive index of water'
@@ -1990,6 +1999,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the standard deviation of the random error'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the standard deviation of the noise of a reading'
@@ -2725,6 +2737,9 @@ symbols:
     concept: impedance
     volume: E1
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the integral of the Boltzmann factor of a dipole over a turn'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the part of the motion of the Sun along the axis to the north pole of the sky, in the fit of Hubble'
@@ -2919,6 +2934,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the period of a pendulum'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the probability to find the particle between two marks'
@@ -3747,6 +3765,9 @@ symbols:
     concept: phase-constant
     volume: M2
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the new variable with $\sin(\theta/2) = k\sin\varphi$'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the golden ratio, $(1 + \sqrt5)/2$'
@@ -4645,6 +4666,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'a point of the interval in an error formula'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'a point between the nodes in a Taylor remainder'
@@ -4678,6 +4702,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the width of a panel'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the energy function'
@@ -4865,6 +4892,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the offset of an accelerometer'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'half of the width of a hill at its foot'
@@ -5648,6 +5678,9 @@ symbols:
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the time between readings'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the step of a grid in time'
@@ -6562,6 +6595,9 @@ symbols:
     meaning: 'the sum of squared deviations from a trial value $c$'
     volume: F2
     local:
+      # F5 Computational Physics, chapter 5
+      - scope: F5/05-integration
+        meaning: 'Simpson''s rule with the step $h$'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the score, the derivative of $\ln L$ with respect to $\theta$'
@@ -8307,6 +8343,10 @@ symbols:
     macro: 'P_n'
     meaning: 'the probability of seeing a flash with at least $n$ absorbed photons'
     volume: Q1
+    local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the Legendre polynomial of degree $n$'
   - latex: 'V_\mathrm{on}'
     macro: 'V_\mathrm{on}'
     meaning: the turn-on voltage of an LED
@@ -9047,6 +9087,9 @@ symbols:
     meaning: the reading error of the pixel of a line
     volume: A1
     local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the standard deviation of the position error'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the width of a packet'
@@ -9885,6 +9928,10 @@ symbols:
     macro: 'T_\mathrm{r}'
     meaning: 'the reduced temperature, $T/T_\mathrm{c}$'
     volume: T1
+    local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the time of the readings at rest'
   - latex: 'p_\mathrm{r}'
     macro: 'p_\mathrm{r}'
     meaning: 'the reduced pressure, $p/p_\mathrm{c}$'
@@ -10243,6 +10290,10 @@ symbols:
     macro: 'P_0'
     meaning: the power of a beam before it crosses the air
     volume: B1
+    local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the small-swing period of a pendulum'
   # B1 chapter 11, Weather at home
   - latex: 'p_\mathrm{v}'
     macro: 'p_\mathrm{v}'
@@ -10907,10 +10958,18 @@ symbols:
     macro: 'c_j'
     meaning: 'the constant of the term in $h^{2j}$ of the central error'
     volume: F5
+    local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the constant of the term in $h^{2j}$ of the trapezoid error'
   - latex: 'T_{i,j}'
     macro: 'T_{i,j}'
     meaning: 'the entry in row $i$ and column $j$ of Richardson''s table'
     volume: F5
+    local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the entry in row $i$ and column $j$ of Romberg''s table'
   - latex: 'L_j'
     macro: 'L_j'
     meaning: 'the Lagrange polynomial of node $j$'
@@ -10927,9 +10986,38 @@ symbols:
     macro: '\hat b'
     meaning: 'the slope of the least-squares line through a window'
     volume: F5
+    local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the estimate of the offset of an accelerometer'
   - latex: 'a_\mathrm{f}'
     macro: 'a_\mathrm{f}'
     meaning: 'the deceleration of the phone by friction'
+    volume: F5
+  # F5 chapter 5, Integration
+  - latex: 'T(h)'
+    macro: 'T(h)'
+    meaning: 'the trapezoid rule with the step $h$'
+    volume: F5
+  - latex: 't_k'
+    macro: 't_k'
+    meaning: 'the node $k$ of a rule on $[-1, 1]$'
+    volume: F5
+  - latex: 'w_k'
+    macro: 'w_k'
+    meaning: 'the weight of the node $k$ of a rule on $[-1, 1]$'
+    volume: F5
+  - latex: 'G_n'
+    macro: 'G_n'
+    meaning: 'the Gauss-Legendre rule with $n$ points'
+    volume: F5
+  - latex: 'e_i'
+    macro: 'e_i'
+    meaning: 'the random error of reading $i$'
+    volume: F5
+  - latex: '\sigma_v'
+    macro: '\sigma_v'
+    meaning: 'the standard deviation of the velocity error'
     volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'
@@ -11017,6 +11105,10 @@ symbols:
     macro: 'N_\mathrm{r}'
     meaning: 'the number of muons counted on the roof'
     volume: R1
+    local:
+      # F5 chapter 5, Integration
+      - scope: F5/05-integration
+        meaning: 'the number of readings at rest'
   - latex: 'N_\mathrm{f}'
     macro: 'N_\mathrm{f}'
     meaning: 'the number of muons counted at the foot of the building'
