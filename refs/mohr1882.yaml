@@ -1,0 +1,10 @@
+key: mohr1882
+type: article
+authors: [Otto Mohr]
+title: "Über die Darstellung des Spannungszustandes und des Deformationszustandes eines Körperelementes"
+journal: Der Civilingenieur
+volume: 28
+year: 1882
+pages: "113-156"
+open: true
+note: Mohr's paper, in German, that draws the normal stress and the shear on every plane through a point as a circle, now Mohr's circle. F4 Chapter 12 cites it for the history of the circle.
