@@ -50,8 +50,8 @@ def cone(a, b):
     a.label((-0.95, -0.63), "y", pos="below left", gap=2)
     a.point((0.0, 0.0), color="ink", r=2.0)
     a.label((0.24, -0.115), "O", pos="right", gap=0)
-    a.text((0.6, H), "future", pos="center")
-    a.text((0.6, -H), "past", pos="center")
+    a.text((0.72, H), "future", pos="center")
+    a.text((0.72, -H), "past", pos="center")
     a.text((1.0, 0.45), "elsewhere", pos="right", gap=2)
     a.caption = "two directions of space"
     R = 2.3

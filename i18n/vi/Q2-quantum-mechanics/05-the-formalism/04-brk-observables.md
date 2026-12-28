@@ -1,7 +1,7 @@
 ---
 title: Một đại lượng là một ma trận
 source: content/Q2-quantum-mechanics/05-the-formalism/04-brk-observables.md
-source_hash: "e2a9760f"
+source_hash: "44740d64"
 translator: agent
 reviewed_by: ""
 ---

@@ -86,7 +86,7 @@ An instrument for photons has the matrix with the rows $(0.6, 0.8)$ and $(0.8, -
 The instrument is our crystal. The state $(0.894, 0.447)$ has the direction $26.6°$. With this $\theta$, @eq:brk-crystal gives $\cos 2\theta = 0.6$.
 :::
 
-You have solved @eq:brk-eigen many times already. The Schrödinger equation of a stationary state is $\hat{H}\psi = E\psi$. The levels of the box and of the spring are the eigenvalues of the energy, and the stationary states are its eigenvectors. In @sec:sst-matrix a computer found them from a matrix, now you know why this is allowed.
+You have solved @eq:brk-eigen many times already. The Schrödinger equation of a stationary state is $\hat{H}\psi = E\psi$. The levels of the box and of the spring are the eigenvalues of the energy, and the stationary states are its eigenvectors. In @sec:sst-matrix a computer found them from a matrix. Now you know why this is allowed.
 
 Here is the rule in general. A measurement of $A$ gives one of the eigenvalues $a_n$ of $\hat{A}$. For a state $\lvert\psi\rangle$, and with $\lvert a_n\rangle$ for the eigenvector that belongs to $a_n$, the probability of $a_n$ is
 $$ P(a_n) = \bigl|\langle a_n\vert\psi\rangle\bigr|^2 . $$ {#eq:brk-prob}

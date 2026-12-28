@@ -1,0 +1,31 @@
+source: content/B2-energy-and-environmental-physics/volume.yaml
+source_hash: "c17ec886"
+translator: agent
+reviewed_by: ""
+code: B2
+title: Vật lí năng lượng và môi trường
+description: >-
+  Cuốn sách này hỏi một người dùng bao nhiêu năng lượng và năng lượng ấy đến từ đâu, rồi trả lời bằng những con số mà bạn tự kiểm tra được. Bạn đổi năng lượng của cả một nước ra số oát cho mỗi người và so sánh Việt Nam với thế giới. Bạn cân bằng ánh sáng Mặt Trời mà Trái Đất nhận vào với bức xạ hồng ngoại mà nó phát ra, tìm hiểu vì sao hành tinh của chúng ta không đóng băng, và thấy một chất khí chỉ chiếm bốn phân tử trong mười nghìn phân tử không khí làm thay đổi sự cân bằng ấy như thế nào. Sau đó bạn gặp giới hạn của từng cách chính để sản xuất điện: giới hạn Carnot cho nhà máy nhiệt điện, giới hạn Betz cho tuabin gió, giới hạn Shockley-Queisser cho pin mặt trời. Bạn tìm hiểu vì sao một bơm nhiệt chuyển được nhiều nhiệt hơn lượng điện mà nó dùng, một bộ pin hay một hồ nước trên đồi giữ năng lượng cho ban đêm ra sao, vì sao lưới điện phải cân bằng cung và cầu trong từng giây, một chiếc ô tô, một đoàn tàu và một chiếc máy bay cần bao nhiêu năng lượng, và khói của một thành phố đi về đâu. Cuối sách, bạn lập bảng cân đối năng lượng cho ngôi nhà của mình và cho đất nước mình, mỗi dòng có nguồn số liệu và giới hạn vật lí của nó. Phần nhiệt học lấy từ T1 và phần mạch điện lấy từ E1, được dùng ở đây chứ không dạy lại. Mỗi bài thực hành có một khung với các quy tắc an toàn, và không bài nào đụng đến điện lưới.
+slug: energy-and-environmental-physics
+level: undergraduate
+year: 2
+budget: 580
+# The budget of the plan, docs/plan/volumes/B2.md: chapters of 480 pages and an apparatus of 100 pages, against the 380 pages of the roadmap. B1 measured 636 pages against a roadmap of 300, so the plan starts from the measured density of the shelf. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [T1, E1]
+math3: []
+units: SI
+status: draft
+chapters:
+  - 01-energy-in-numbers
+  - 02-the-earths-energy-balance
+  - 03-the-greenhouse-effect
+  - 04-heat-engines-and-power-plants
+  - 05-heat-pumps-and-buildings
+  - 06-solar-energy
+  - 07-wind-and-water
+  - 08-storage
+  - 09-nuclear-energy-first-look
+  - 10-the-electric-grid
+  - 11-transport
+  - 12-pollution-and-its-spread
+  - 13-scenarios

@@ -12,7 +12,7 @@ Ai có kính râm phân cực cũng có thể đặt hai tấm phim bắt chéo 
 
 Tấm phim có một trục. Ánh sáng có trường dao động dọc theo trục thì đi qua, còn ánh sáng có trường dao động vuông góc với trục thì bị lấy mất. Với hướng ở giữa, @eq:emw-malus cho biết điều gì xảy ra. Khi trường hợp với trục góc $\theta$, tấm phim cho qua phần $\cos^2\theta$ của cường độ. Phim thật còn lấy bớt thêm một chút. Phim trong chương này là phim lí tưởng, trừ khi ta nói khác.
 
-Hãy lấy một bút laze $\qty{1}{mW}$ có bước sóng $\qty{650}{nm}$. Nó phát ra $\qty{3.3e15}{s^{-1}}$ photon. Hãy đặt kính tối trên đường đi của nó, cho đến khi mỗi giây chỉ còn một nghìn photon. Khi đó photon kế tiếp ở cách photon trước $\qty{300}{km}$, nên trong thiết bị không bao giờ có quá một photon. Một máy dò photon đơn báo mỗi photon bằng một tiếng tách. Đây không phải là thí nghiệm tưởng tượng. Sinh viên làm nó trong phòng thực hành [@thorn2004].
+Hãy lấy một bút laser $\qty{1}{mW}$ có bước sóng $\qty{650}{nm}$. Nó phát ra $\qty{3.3e15}{s^{-1}}$ photon. Hãy đặt kính tối trên đường đi của nó, cho đến khi mỗi giây chỉ còn một nghìn photon. Khi đó photon kế tiếp ở cách photon trước $\qty{300}{km}$, nên trong thiết bị không bao giờ có quá một photon. Một máy dò photon đơn báo mỗi photon bằng một tiếng tách. Đây không phải là thí nghiệm tưởng tượng. Sinh viên làm nó trong phòng thực hành [@thorn2004].
 
 Trước hết, các photon đi qua một tấm phim đứng ở $0°$. Tấm này chuẩn bị chúng: phía sau nó, mọi photon có cùng một hướng. Rồi đến tấm phim thứ hai ở góc $\theta$, và sau nó là máy dò. Với $\theta = 45°$, định luật Malus hứa cho qua một nửa ánh sáng. Bạn nghe thấy gì?
 
@@ -33,7 +33,7 @@ Một nghìn photon có hướng $0°$ gặp một tấm phim ở $30°$. Bạn 
 
 Xác suất là $\cos^2 30° = 0{,}75$, nên bạn chờ đợi 750. Nhưng mỗi photon tự quyết định, như một đồng xu. Độ tản mạn của một số đếm như thế là $\sqrt{NP(1 - P)} = \sqrt{1000 \times 0{,}75 \times 0{,}25} = 13{,}7$. Vậy những số đếm từ 736 đến 764 là bình thường. Một số đếm duy nhất bằng 748 nói rằng $P$ vào khoảng 0,75, và nó không nói gì hơn thế.
 
-Với chính chiếc bút laze, $N$ vào khoảng $10^{15}$ mỗi giây. Khi đó độ tản mạn chừng $10^7$ photon, tức là chỉ bằng $10^{-8}$ số đếm. Vì thế suốt hơn một trăm năm, không ai nhận ra sự ngẫu nhiên trong định luật Malus.
+Với chính chiếc bút laser, $N$ vào khoảng $10^{15}$ mỗi giây. Khi đó độ tản mạn chừng $10^7$ photon, tức là chỉ bằng $10^{-8}$ số đếm. Vì thế suốt hơn một trăm năm, không ai nhận ra sự ngẫu nhiên trong định luật Malus.
 :::
 
 ## Hai biên độ
