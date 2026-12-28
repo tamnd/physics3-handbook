@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-01-ligo-noise.py in Vietnamese.
+'$\text{samples per bin}$': '$\text{số mẫu mỗi khoảng}$'
+'glitch': 'nhiễu đột biến'
+'Gaussian': 'Gauss'
+'GW150914': 'GW150914'
+'Two graphs. (a) The number of samples, on a logarithmic axis from 1 to 10 million, against z, the noise in standard deviations, from -12 to 12. Dots of the data lie on a Gaussian curve from about 1.6 million samples at the centre down to a few samples near plus and minus 5. Three more dots, at about -8, -10 and -12, stand alone at one sample each, labelled glitch. (b) The largest size of z in each 8 seconds, from 0 to 12, against the time from 0 to 4096 seconds. The line wavers between about 4 and 5.5. It rises once to 11.7, labelled glitch, a little after a dot at 5.3 labelled GW150914.': 'Hai đồ thị. (a) Số mẫu, trên trục logarit từ 1 đến 10 triệu, theo z, tức nhiễu tính bằng số độ lệch chuẩn, từ -12 đến 12. Các chấm dữ liệu nằm trên một đường Gauss, từ khoảng 1,6 triệu mẫu ở giữa xuống còn vài mẫu gần cộng trừ 5. Ba chấm nữa, ở khoảng -8, -10 và -12, đứng riêng, mỗi chấm một mẫu, có nhãn nhiễu đột biến. (b) Độ lớn cực đại của z trong mỗi 8 giây, từ 0 đến 12, theo thời gian từ 0 đến 4096 giây. Đường dao động trong khoảng 4 đến 5,5. Nó vọt lên 11,7 một lần, có nhãn nhiễu đột biến, ngay sau một chấm ở 5,3 có nhãn GW150914.'

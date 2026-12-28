@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-02-predict.py in Vietnamese.
+'On the left, a small graph of the input: a square wave from 0 to 1 volt, two periods of 1 millisecond. In the middle, the circuit: a source of a square wave of 1 kilohertz, a resistor R in series, and a capacitor C to ground, with the corner frequency 1 kilohertz. The output is taken across the capacitor. On the right, an empty graph with a question mark, where the reader sketches the output.': 'Bên trái là một đồ thị nhỏ của tín hiệu vào: một sóng vuông từ 0 đến 1 vôn, hai chu kì, mỗi chu kì 1 mili giây. Ở giữa là mạch điện: một nguồn sóng vuông 1 kilôhéc, một điện trở R mắc nối tiếp và một tụ điện C nối xuống đất, tần số gãy là 1 kilôhéc. Tín hiệu ra lấy trên hai bản tụ. Bên phải là một đồ thị trống có dấu chấm hỏi, để người đọc tự phác tín hiệu ra.'
+'in': 'vào'
+'out': 'ra'

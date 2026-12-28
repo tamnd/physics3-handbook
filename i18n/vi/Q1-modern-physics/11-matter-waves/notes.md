@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/11-matter-waves/notes.md
-source_hash: "07d876cd"
+source_hash: "eba0f0f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,10 @@ Davisson và G. P. Thomson cùng nhận giải Nobel Vật lí năm 1937. Cha c�
 
 Merli, Missiroli và Pozzi quay phim quá trình hình thành vân từ từng electron và công bố năm 1976 [@merli1976]. Bài báo năm 1989 của Tonomura và các cộng sự được biết đến rộng rãi hơn [@tonomura1989]. Năm 2002, độc giả tạp chí Physics World chọn thí nghiệm với từng electron là thí nghiệm đẹp nhất của vật lí.
 
+Ở Hamburg, Immanuel Estermann và Otto Stern chiếu các chùm nguyên tử heli vào một tinh thể liti florua và thấy các chùm nhiễu xạ [@estermann1930]. Stern nhận giải Nobel Vật lí năm 1943 cho phương pháp chùm phân tử của ông. Sau chiến tranh, Ernest Wollan và Clifford Shull khởi đầu nhiễu xạ neutron tại lò phản ứng Oak Ridge [@wollan1948]. Shull cùng nhận giải Nobel Vật lí năm 1994 với Bertram Brockhouse, gần năm mươi năm sau công trình ấy [@shull1995].
+
+Max Knoll và Ernst Ruska chế tạo kính hiển vi điện tử đầu tiên dùng thấu kính từ ở Berlin năm 1931 [@knoll1932]. Hơn năm mươi năm sau, Ruska nhận giải Nobel Vật lí năm 1986. Ông chia giải với hai người phát minh ra kính hiển vi quét xuyên hầm.
+
 ## Ứng dụng ngày nay
 
 Nhiễu xạ electron chậm trên bề mặt, như trong thí nghiệm của Davisson và Germer, nay là một công cụ tiêu chuẩn gọi là nhiễu xạ electron năng lượng thấp. Nó cho thấy các nguyên tử trên một mặt sạch của tinh thể sắp xếp ra sao. Electron nhanh đi sát bề mặt cho biết tinh thể có lớn lên từng lớp nguyên tử một hay không, và chúng giúp điều khiển sự tăng trưởng các lớp của chip bán dẫn.
@@ -25,6 +29,8 @@ Nhiễu xạ electron chậm trên bề mặt, như trong thí nghiệm của Da
 Kính hiển vi điện tử truyền qua tăng tốc electron qua hiệu điện thế từ 100 đến $\qty{300}{kV}$. Bước sóng vài picômét cho phép chúng phân giải từng cột nguyên tử. Kính hiển vi điện tử nhiệt độ thấp làm đông protein trong lớp băng mỏng và tìm hình dạng của chúng từ nhiều ảnh; phương pháp này nhận giải Nobel Hoá học năm 2017. Mục 7 sẽ trở lại với các kính hiển vi.
 
 Các vòng của Thomson là nền tảng của nhiễu xạ electron trong kính hiển vi. Một vùng nhỏ của mẫu cho các vòng hoặc các vết, và đường kính của chúng cho khoảng cách giữa các mặt mạng, đúng như cách dùng @eq:dbw-ring ở @sec:dbw-thomson.
+
+Các lò phản ứng nghiên cứu và các nguồn neutron phá vỡ hạt nhân đưa chùm neutron tới nhiều thiết bị nhiễu xạ. Neutron thấy được nguyên tử nhẹ như hiđrô nằm cạnh nguyên tử nặng, và mômen từ của nó cho biết các spin trong một nam châm sắp xếp ra sao. Giao thoa của những phân tử ngày càng lớn kiểm tra xem cơ học lượng tử có còn đúng ở khối lượng lớn hơn không [@fein2019].
 
 ## Sách khác
 
@@ -37,7 +43,10 @@ Krane trình bày sóng vật chất và các thí nghiệm của chương này 
 - Trong thí nghiệm của Tonomura, không có electron nào khác ở gần electron đang bay, thế mà nó rơi đúng vào chỗ có vân. Nếu có thứ gì đó đi qua cả hai bên của lưỡng lăng kính, thì đó là gì?
 - Một máy dò đường đi làm mất các vân. Điều đó có nghĩa là electron "biết" mình bị quan sát, hay có một lí do vật lí đơn giản? Hãy dùng cú hích của photon trong câu trả lời.
 - Ánh sáng và electron đều cho vân và đều đến thành từng phần. Electron vẫn khác photon ở những điểm nào?
+- Một phân tử C60 nóng phát ra các photon nhiệt khi đang bay. Vì sao vài photon như thế có thể chưa cho biết nó đi qua khe nào, và điều gì sẽ thay đổi nếu nó nóng hơn nhiều?
+- Một số nguyên lần bước sóng trên một vòng tròn cho điều kiện Bohr, thế nhưng lí thuyết về sau không có quỹ đạo. Khi bạn học hoá học, hình ảnh ở Mục 6 giúp ích hay là một cái bẫy?
+- Một kính hiển vi ở $\qty{300}{kV}$ có bước sóng khoảng 2 pm nhưng chỉ phân giải được khoảng 50 pm. Điều gì giữ nó cách xa giới hạn do bước sóng đặt ra?
 
 ## Đi tiếp đến đâu
 
-De Broglie gán cho mọi hạt bước sóng $h/p$. Davisson và Germer thấy nó qua góc của một chùm tán xạ trên các hàng nguyên tử niken, còn Thomson thấy nó qua những vòng co lại theo $1/\sqrt{V}$. Rồi các electron đơn lẻ cho thấy sóng thuộc về từng electron và cho xác suất của chỗ tìm thấy nó, qua quy tắc Born. Phần còn lại của chương đưa các sóng này tới neutron, nguyên tử và phân tử, quấn chúng quanh các quỹ đạo của Bohr, và dùng chúng trong kính hiển vi điện tử. Chương 12 dựng một hạt từ một bó sóng như vậy và tìm ra hệ thức bất định. Chương 13 viết phương trình mà biên độ $\psi$ tuân theo.
+De Broglie gán cho mọi hạt bước sóng $h/p$. Davisson và Germer thấy nó qua góc của một chùm tán xạ trên các hàng nguyên tử niken, còn Thomson thấy nó qua những vòng co lại theo $1/\sqrt{V}$. Rồi các electron đơn lẻ cho thấy sóng thuộc về từng electron và cho xác suất của chỗ tìm thấy nó, qua quy tắc Born. Neutron, nguyên tử và phân tử C60 cũng tuân theo quy tắc ấy. Một số nguyên lần bước sóng quanh một vòng tròn cho điều kiện Bohr, dù không cho nguyên tử thật. Kính hiển vi điện tử dùng bước sóng ngắn để thấy nguyên tử, và một sợi tóc trong ánh sáng laser cho thấy cùng hiện tượng nhiễu xạ ấy ngay tại nhà. Chương 12 dựng một hạt từ một bó sóng như vậy và tìm ra hệ thức bất định. Chương 13 viết phương trình mà biên độ $\psi$ tuân theo.

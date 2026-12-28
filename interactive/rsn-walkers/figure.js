@@ -31,11 +31,16 @@ phbFigure("rsn-walkers", (function () {
       s + "</text>";
   }
   function dot(c, x, y, r) { return '<circle class="' + c + '" cx="' + f(x) + '" cy="' + f(y) + '" r="' + r + '"/>'; }
+  // the class of an arrow head: the classes of thin lines have no fill, so their heads take the ink or the accent
+  function headClass(c) {
+    if (/vel|force|fill/.test(c)) return c + " head";
+    return (/path/.test(c) ? "fill-a" : "fill-ink") + " head";
+  }
   function arrow(c, x1, y1, x2, y2) {
     var L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, h = 6;
     if (L < h + 1) return dot(c === "force" ? "dot-a" : "muted", x2, y2, 1.6);
     var bx = x2 - h * ux, by = y2 - h * uy;
-    return ln(c, x1, y1, bx, by) + '<polygon class="' + c + ' head" points="' + f(x2) + "," + f(y2) + " " +
+    return ln(c, x1, y1, bx, by) + '<polygon class="' + headClass(c) + '" points="' + f(x2) + "," + f(y2) + " " +
       f(bx - 2.8 * uy) + "," + f(by + 2.8 * ux) + " " + f(bx + 2.8 * uy) + "," + f(by - 2.8 * ux) + '"/>';
   }
   // the phases of the 40 walkers in a crowd of n, and which of them are pulled into step

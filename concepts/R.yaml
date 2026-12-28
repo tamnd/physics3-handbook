@@ -80,10 +80,31 @@
 - id: lorentz-transformation
   term:
     en: Lorentz transformation
+    vi: phép biến đổi Lorentz
   forms:
     en: [Lorentz transformations]
-  home: R1/04-the-lorentz-transformation
+  home: R1/04-the-lorentz-transformation/01-lrt-derivation
   prerequisites: [time-dilation, length-contraction]
+- id: velocity-addition
+  term:
+    en: relativistic velocity addition
+    vi: công thức cộng vận tốc tương đối tính
+  home: R1/04-the-lorentz-transformation/04-lrt-velocities
+  prerequisites: [lorentz-transformation]
+- id: rapidity
+  term:
+    en: rapidity
+    vi: độ nhanh
+  forms:
+    en: [rapidities]
+  home: R1/04-the-lorentz-transformation/05-lrt-rapidity
+  prerequisites: [velocity-addition]
+- id: fresnel-drag
+  term:
+    en: Fresnel drag
+    vi: sự kéo theo ánh sáng
+  home: R1/04-the-lorentz-transformation/06-lrt-fizeau-lab
+  prerequisites: [velocity-addition, refractive-index]
 - id: proper-time
   term:
     en: proper time

@@ -44,11 +44,16 @@ phbFigure("millikan-drop", (function () {
     var dx = q[0] - p[0], dy = q[1] - p[1], L = Math.hypot(dx, dy), nx = -dy / L * w / 2, ny = dx / L * w / 2;
     return poly(c, [[p[0] + nx, p[1] + ny], [q[0] + nx, q[1] + ny], [q[0] - nx, q[1] - ny], [p[0] - nx, p[1] - ny]]);
   }
+  // the class of an arrow head: the classes of thin lines have no fill, so their heads take the ink or the accent
+  function headClass(c) {
+    if (/vel|force|fill/.test(c)) return c + " head";
+    return (/path/.test(c) ? "fill-a" : "fill-ink") + " head";
+  }
   function arrow(c, x1, y1, x2, y2, both) {   // in px
     var n = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / n, uy = (y2 - y1) / n, h = Math.min(5, 0.6 * n), w = 2.4;
     function head(xa, ya, sx, sy) {
       var bx = xa - sx * h, by = ya - sy * h;
-      return '<polygon class="' + c + ' head" points="' + f(xa) + "," + f(ya) + " " + f(bx - sy * w) + "," +
+      return '<polygon class="' + headClass(c) + '" points="' + f(xa) + "," + f(ya) + " " + f(bx - sy * w) + "," +
         f(by + sx * w) + " " + f(bx + sy * w) + "," + f(by - sx * w) + '"/>';
     }
     if (n < 0.5) return "";

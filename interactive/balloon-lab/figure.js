@@ -16,12 +16,17 @@ phbFigure("balloon-lab", (function () {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
       s + "</text>";
   }
+  // the class of an arrow head: the classes of thin lines have no fill, so their heads take the ink or the accent
+  function headClass(c) {
+    if (/vel|force|fill/.test(c)) return c + " head";
+    return (/path/.test(c) ? "fill-a" : "fill-ink") + " head";
+  }
   function arrow(c, x1, y1, x2, y2, both) {
     var n = Math.sqrt((x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1)), ux = (x2 - x1) / n, uy = (y2 - y1) / n;
     var h = 6, w = 3, out = [];
     function head(xa, ya, sx, sy) {
       var bx = xa - sx * h, by = ya - sy * h;
-      return '<polygon class="' + c + ' head" points="' + f(xa) + "," + f(ya) + " " + f(bx - sy * w) + "," +
+      return '<polygon class="' + headClass(c) + '" points="' + f(xa) + "," + f(ya) + " " + f(bx - sy * w) + "," +
         f(by + sx * w) + " " + f(bx + sy * w) + "," + f(by - sx * w) + '"/>';
     }
     out.push(ln(c, both ? x1 + ux * h : x1, both ? y1 + uy * h : y1, x2 - ux * h, y2 - uy * h), head(x2, y2, ux, uy));

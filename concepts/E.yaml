@@ -1128,6 +1128,42 @@
     vi: sụt áp trên đồng hồ
   home: E2/01-circuits-as-models/05-ckt-multimeter
   prerequisites: [ammeter, input-resistance]
+- id: frequency-response
+  term:
+    en: frequency response
+    vi: đáp ứng tần số
+  home: E2/02-signals-in-time-and-frequency/02-sig-frequency-response
+  prerequisites: [phasor, impedance]
+- id: corner-frequency
+  term:
+    en: corner frequency
+    vi: tần số gãy
+  home: E2/02-signals-in-time-and-frequency/02-sig-frequency-response
+  prerequisites: [frequency-response, low-pass-filter, time-constant]
+- id: high-pass-filter
+  term:
+    en: high-pass filter
+    vi: bộ lọc thông cao
+  home: E2/02-signals-in-time-and-frequency/02-sig-frequency-response
+  prerequisites: [frequency-response, corner-frequency]
+- id: decibel-gain
+  term:
+    en: gain in decibels
+    vi: hệ số khuếch đại tính theo đêxiben
+  home: E2/02-signals-in-time-and-frequency/03-sig-bode
+  prerequisites: [frequency-response]
+- id: bode-plot
+  term:
+    en: Bode plot
+    vi: đồ thị Bode
+  home: E2/02-signals-in-time-and-frequency/03-sig-bode
+  prerequisites: [decibel-gain, corner-frequency]
+- id: band-pass-filter
+  term:
+    en: band-pass filter
+    vi: bộ lọc thông dải
+  home: E2/02-signals-in-time-and-frequency/04-sig-second-order
+  prerequisites: [frequency-response, resonance-electric]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
