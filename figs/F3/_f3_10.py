@@ -1,20 +1,15 @@
-"""The shared numbers of the F3 Chapter 10 figures: the circuits, their matrices and loop currents, the CO2 data, and
-the mark of a loop current.
+"""The shared numbers of the F3 Chapter 10 figures: the circuits, their matrices and loop currents, and the mark of a
+loop current. The CO2 data is in _f3_10_co2.py.
 
 Each circuit is in kOhm, mA and V. The loop currents go clockwise, and each matrix follows the rule of the text: the
 sum of the resistances round loop k on the diagonal, minus the shared resistance off it.
 """
 
-import csv
 import math
-import os
 
 import numpy as np
 
 from phb.figlib import style
-
-HERE = os.path.dirname(os.path.abspath(__file__))
-CO2_CSV = os.path.join(HERE, "..", "..", "data", "F3", "mauna-loa-co2", "extract", "co2-annual.csv")
 
 # ---------------------------------------------------------------------------------------------- the opening network
 # A square of resistors (the rim R1 to R4) with spokes R5 to R8 from its corners to the centre O, and a battery on a
@@ -48,26 +43,6 @@ THREE_A = np.array([[4.0, -2.0, 0.0], [-2.0, 5.0, -2.0], [0.0, -2.0, 6.0]])
 THREE_B = np.array([9.0, 0.0, 0.0])
 THREE_I = np.linalg.solve(THREE_A, THREE_B)
 assert np.allclose(THREE_I, (2.925, 1.35, 0.45)) and abs(np.linalg.det(THREE_A) - 80) < 1e-9
-
-
-# ---------------------------------------------------------------------------------------------- the CO2 data
-def co2(first: int = 1959, last: int = 2025):
-    """The yearly means of data/F3/mauna-loa-co2 (umol/mol) from first to last: years, means, uncertainties."""
-    ys, cs, us = [], [], []
-    with open(CO2_CSV, newline="") as f:
-        for row in csv.DictReader(f):
-            y = int(row["year"])
-            if first <= y <= last:
-                ys.append(y)
-                cs.append(float(row["co2_umol_mol"]))
-                us.append(float(row["unc_umol_mol"]))
-    return np.array(ys), np.array(cs), np.array(us)
-
-
-def line_fit(x, y):
-    """The straight line of least squares a + b x, from the 2 by 2 normal equations."""
-    N = np.array([[len(x), x.sum()], [x.sum(), (x * x).sum()]])
-    return np.linalg.solve(N, np.array([y.sum(), (x * y).sum()]))
 
 
 # ---------------------------------------------------------------------------------------------- drawing
