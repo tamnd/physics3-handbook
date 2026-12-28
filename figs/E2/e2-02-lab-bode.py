@@ -55,7 +55,9 @@ ALT = ("Two graphs against the frequency on a logarithmic axis from 50 hertz to 
 def frame(c, y0, y1, ticks, labels, ylab):
     f = ph.Frame(c, (LO, HI), (y0, y1), box=(0, 0, 2.1, 1.5))
     f.axes("", ylab, "", "", xticks=[], yticks=ticks, yticklabels=labels, xat=y0)
-    log_ticks(c, f, 1, 4, y0, NAMES)
+    log_ticks(c, f, 2, 4, y0, NAMES)
+    for hz in (50, 60, 70, 80, 90, 2e4):
+        c.tick(f(math.log10(hz), y0), (0, 1), length=1.6)
     for lg in range(2, 5):
         c.path([f(lg, y0), f(lg, y1)], color="light", width=style.GRID)
     return f

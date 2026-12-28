@@ -27,13 +27,15 @@ N, W = 4, 0.95                               # pieces, the width of a piece
 @figure("e2-02-cable-ladder", size=(WIDE, 1.5), alt=ALT)
 def cable_ladder(c):
     top, bot = 1.0, 0.0
-    ac_source(c, (0, bot), (0, top), r"\hat{V}_\mathrm{s}", side=1)
+    ac_source(c, (-0.6, bot), (-0.6, top), r"\hat{V}_\mathrm{s}", side=1)
+    ph.wire(c, [(-0.6, top), (0, top)])
+    ph.wire(c, [(-0.6, bot), (0, bot)])
     x = 0.0
     for k in range(N):
         ph.wire(c, [(x, top), (x + 0.1, top)])
         ph.inductor(c, (x + 0.1, top), (x + 0.7, top), r"L'\Delta x" if k == 0 else None, size=0.45, loops=4)
         ph.wire(c, [(x + 0.7, top), (x + W, top)])
-        ph.capacitor(c, (x + 0.8, top), (x + 0.8, bot), r"C'\Delta x" if k == 0 else None, side=1)
+        ph.capacitor(c, (x + 0.8, top), (x + 0.8, bot), r"C'\Delta x" if k == 0 else None, side=-1)
         ph.junction(c, (x + 0.8, top))
         ph.junction(c, (x + 0.8, bot))
         x += W
@@ -43,7 +45,7 @@ def cable_ladder(c):
     ph.wire(c, [(x2, top), (x2 + 0.4, top)])
     ph.wire(c, [(x2, bot), (x2 + 0.4, bot)])
     ph.resistor(c, (x2 + 0.4, top), (x2 + 0.4, bot), r"R_\mathrm{L}", size=0.5, side=-1)
-    ground(c, (0.5, bot))
+    ground(c, (-0.3, bot))
     # the length of one piece
     c.path([(W, -0.32), (2 * W, -0.32)], color="ink", width=0.5, arrow="<->")
     c.label((1.5 * W, -0.32), r"\Delta x", pos="below", size="footnotesize")

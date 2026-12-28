@@ -8,7 +8,7 @@ resistance R_L), the capacitor of 100 nF and the resistor of 100 ohm to ground; 
 from _e2_01 import ground, terminal
 from _e2_02 import ac_source
 
-from phb.figlib import WIDE, figure
+from phb.figlib import FULL, figure
 from phb.figlib import physics as ph
 
 ALT = ("Two circuits on the sound card. In the first, the output of the card, drawn as a source of a sine, drives a "
@@ -22,37 +22,37 @@ ALT = ("Two circuits on the sound card. In the first, the output of the card, dr
 def card_out(c, top):
     ac_source(c, (0, 0), (0, top), None, side=1)
     c.text((-0.3, top / 2), "output", pos="left", size="footnotesize")
-    ph.wire(c, [(0, top), (0.45, top)])
-    ph.junction(c, (0.3, top))
-    ph.wire(c, [(0.3, top), (0.3, top + 0.35)])
-    terminal(c, (0.3, top + 0.35))
-    c.text((0.3, top + 0.35), "left input", pos="above", size="footnotesize")
+    ph.wire(c, [(0, top), (0.6, top)])
+    ph.junction(c, (0.35, top))
+    ph.wire(c, [(0.35, top), (0.35, top + 0.4)])
+    terminal(c, (0.35, top + 0.4))
+    c.text((0.35, top + 0.4), "left input", pos="above", size="footnotesize")
 
 
-@figure("e2-02-lab-setup", size=(WIDE, 2.0), panels=2, alt=ALT)
+@figure("e2-02-lab-setup", size=(FULL, 2.1), panels=2, alt=ALT)
 def lab_setup(a, b):
-    top = 1.1
+    top = 1.2
     card_out(a, top)
-    ph.resistor(a, (0.45, top), (1.25, top), r"1.0\ \mathrm{k\Omega}", size=0.5)
-    ph.wire(a, [(1.25, top), (1.9, top)])
-    ph.junction(a, (1.6, top))
-    ph.capacitor(a, (1.6, top), (1.6, 0), r"100\ \mathrm{nF}", side=-1)
-    ph.junction(a, (1.6, 0))
-    ph.wire(a, [(0, 0), (1.9, 0)])
-    terminal(a, (1.9, top))
-    a.text((1.9, top), "right input", pos="right", size="footnotesize")
-    ground(a, (0.8, 0))
+    ph.resistor(a, (0.6, top), (1.7, top), r"1.0\ \mathrm{k}\Omega", size=0.5)
+    ph.wire(a, [(1.7, top), (2.6, top)])
+    ph.junction(a, (2.2, top))
+    ph.capacitor(a, (2.2, top), (2.2, 0), r"100\ \mathrm{nF}", side=1)
+    ph.junction(a, (2.2, 0))
+    ph.wire(a, [(0, 0), (2.6, 0)])
+    terminal(a, (2.6, top))
+    a.text((2.6, top), "right input", pos="right", size="footnotesize")
+    ground(a, (1.1, 0))
     a.caption = "low-pass"
     card_out(b, top)
-    ph.inductor(b, (0.45, top), (1.05, top), r"10\ \mathrm{mH},\ R_L", size=0.45, loops=4)
-    ph.wire(b, [(1.05, top), (1.15, top)])
-    ph.capacitor(b, (1.15, top), (1.55, top), r"100\ \mathrm{nF}")
-    ph.wire(b, [(1.55, top), (2.1, top)])
-    ph.junction(b, (1.8, top))
-    ph.resistor(b, (1.8, top), (1.8, 0), r"100\ \Omega", size=0.5, side=-1)
-    ph.junction(b, (1.8, 0))
-    ph.wire(b, [(0, 0), (2.1, 0)])
-    terminal(b, (2.1, top))
-    b.text((2.1, top), "right input", pos="right", size="footnotesize")
-    ground(b, (0.8, 0))
+    ph.inductor(b, (0.6, top), (1.4, top), r"10\ \mathrm{mH},\ R_L", size=0.45, loops=4)
+    ph.wire(b, [(1.4, top), (1.7, top)])
+    ph.capacitor(b, (1.7, top), (2.1, top), r"100\ \mathrm{nF}", side=-1)
+    ph.wire(b, [(2.1, top), (3.0, top)])
+    ph.junction(b, (2.6, top))
+    ph.resistor(b, (2.6, top), (2.6, 0), r"100\ \Omega", size=0.5, side=1)
+    ph.junction(b, (2.6, 0))
+    ph.wire(b, [(0, 0), (3.0, 0)])
+    terminal(b, (3.0, top))
+    b.text((3.0, top), "right input", pos="right", size="footnotesize")
+    ground(b, (1.1, 0))
     b.caption = "band-pass"

@@ -8,7 +8,7 @@ A filter can be described in two ways. Its frequency response says what it does 
 
 Let the input of the RC low-pass of @fig:sig-rc-filters(a) jump from $0$ to $V_0$ at $t = 0$, with the capacitor empty. The output is the voltage of the capacitor as it charges through $R$, which E1 found in @eq:cur-rc-charge:
 $$ V_\mathrm{out}(t) = V_0\left(1 - \mathrm{e}^{-t/RC}\right) . $$
-It starts at once, with the slope $V_0/RC$, and it never quite arrives. The time constant $RC$ is the time to reach $1 - \mathrm{e}^{-1} = 63$ percent of the step. An oscilloscope gives a number that does not need the end of the curve, and that works for any shape of edge.
+It starts at once, with the slope $V_0/RC$, and it never reaches $V_0$ in a finite time. The time constant $RC$ is the time to reach $1 - \mathrm{e}^{-1} = 63$ percent of the step. An oscilloscope gives a number that does not need the end of the curve, and that works for any shape of edge.
 
 ::: definition def:sig-rise-time (Rise time)
 The **rise time** $t_\mathrm{r}$ of a step response is the time that the output takes to go from 10 percent to 90 percent of its final change.

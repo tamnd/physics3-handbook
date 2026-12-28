@@ -40,6 +40,27 @@ title: Solutions
 4. The period of $\qty{0.10}{ms}$ gives $f_0 \approx \qty{10}{kHz}$. The ringing falls to a few percent in about $Q$ periods, so $Q \approx 10$.
 :::
 
+::: answer chk:sig-time-frequency
+1. The upper corner is $\qty{20}{kHz}$, so $t_\mathrm{r} \approx 0.35/\qty{20}{kHz} = \qty{17.5}{\mu s}$. The lower corner does not matter for the edge.
+2. $f_\mathrm{c} \approx 0.35/\qty{2.0}{\mu s} = \qty{175}{kHz}$.
+3. The half period is $\qty{0.25}{ms} = RC$, so $a = \mathrm{e}^{-1} = 0.368$, and by @eq:sig-square-levels the output swings between $1/1.368 = \qty{0.731}{V}$ and $0.368/1.368 = \qty{0.269}{V}$.
+4. By @eq:sig-tilt, $\pi f_\mathrm{L}/\qty{50}{Hz} < 0.02$, so $f_\mathrm{L} < \qty{0.318}{Hz}$.
+:::
+
+::: answer chk:sig-lumped
+1. $\ell < v/(10f)$ gives $f < v/(10\ell) = \qty{2.0e8}{m/s}/\qty{10}{m} = \qty{20}{MHz}$.
+2. Only just not. The delay of $\qty{30}{cm}$ is $\qty{1.5}{ns}$, more than $t_\mathrm{r}/3.5 = \qty{1.43}{ns}$; in the same way $0.35/\qty{5}{ns} = \qty{70}{MHz}$ has $\lambda/10 = \qty{0.286}{m}$, a little less than the cable. The cable is on the border, and its edges will show small waves.
+3. $Z_0 = \sqrt{L'/C'} = \sqrt{2500}\,\unit{Ω} = \qty{50}{Ω}$, and $v = 1/\sqrt{L'C'} = \qty{2.0e8}{m/s}$.
+4. The loop has $\qty{20}{m}$ of copper, so $R = 1.68 \times 10^{-8} \times 20/(1.5 \times 10^{-6}) = \qty{0.224}{Ω}$. The speaker gets $4/4.224 = 0.947$ of the voltage, a loss of $0.47$ dB.
+:::
+
+::: answer chk:sig-sound-card
+1. $f_\mathrm{L} = 1/(2\pi \times 47000 \times 2.2 \times 10^{-6}) = \qty{1.54}{Hz}$, and by @eq:sig-tilt the sag is $\pi \times 1.54/50 = 0.097$ of the amplitude, about 10 percent.
+2. Up to half the rate of samples, $\qty{22.05}{kHz}$, as Chapter 9 shows.
+3. The amplitude may be $\qty{0.90}{V}$, so the rms value is $0.90/\sqrt{2} = \qty{0.636}{V}$.
+4. One end of every input of the card is its ground, and it is joined to the ground of the output. In the band-pass neither end of the coil is at ground: it sits between the source and the capacitor. A channel across it would join one of its ends to ground and short out part of the circuit.
+:::
+
 ## Exercises
 
 ::: answer exr:sig-rms-sum
@@ -149,4 +170,92 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 (b) By @eq:sig-peak the peak is $15.8/\sqrt{1 - 0.001} = 15.8$, or $+24.0$ dB, at nearly $f_0$.
 
 (c) $\gamma = R/(2L) = \qty{1000}{s^{-1}}$ and $\omega_\mathrm{d} = \qty{31607}{rad/s}$, so the overshoot is $\mathrm{e}^{-\pi \times 1000/31607} = \mathrm{e}^{-0.0994} = 0.905$, and the first top is $\qty{1.91}{V}$. The ringing falls to about 4 percent in $Q \approx 16$ periods, about $\qty{3}{ms}$. A coil with no added resistor makes a poor low-pass: it rings, and it boosts the band near $f_0$ sixteen times.
+:::
+
+::: answer exr:sig-scope-rise
+(a) $\qty{17.5}{ns}$. (b) $\qty{20.2}{ns}$. (c) At least $\qty{109}{MHz}$.
+:::
+
+::: solution exr:sig-scope-rise
+(a) $t_\mathrm{r} = 0.35/\qty{20}{MHz} = \qty{17.5}{ns}$.
+
+(b) The squares add: $\sqrt{10^2 + 17.5^2}\ \mathrm{ns} = \qty{20.2}{ns}$. The screen shows twice the true rise time, and most of what it shows is the oscilloscope.
+
+(c) $\sqrt{1 + (t_\mathrm{s}/\qty{10}{ns})^2} \le 1.05$ gives $t_\mathrm{s} \le 0.320 \times \qty{10}{ns} = \qty{3.20}{ns}$, so the bandwidth must be at least $0.35/\qty{3.20}{ns} = \qty{109}{MHz}$. The rule of thumb that follows: the oscilloscope should be about three times faster than the edge.
+:::
+
+::: answer exr:sig-square-design
+(a) $RC \le \qty{109}{\mu s}$ and $f_\mathrm{c} \ge \qty{1.46}{kHz}$. (b) $\qty{239}{\mu s}$. (c) $1.46$ times.
+:::
+
+::: solution exr:sig-square-design
+(a) The output reaches $V_\text{max} = 1/(1 + a)$, and $V_\text{max} \ge 0.99$ needs $a \le 0.0101$. So $T/(2RC) = \pi f_\mathrm{c}/f \ge -\ln 0.0101 = 4.60$. With $T/2 = \qty{0.50}{ms}$ this gives $RC \le \qty{109}{\mu s}$ and $f_\mathrm{c} \ge 4.60 \times \qty{1.0}{kHz}/\pi = \qty{1.46}{kHz}$. The lowest level is $a/(1 + a) \le 0.01$ by the same number.
+
+(b) $t_\mathrm{r} = RC\ln 9 = 2.20 \times \qty{109}{\mu s} = \qty{239}{\mu s}$, about half of the half period.
+
+(c) The corner is only $1.46$ times the frequency of the wave: the third harmonic is above it and is cut to $0.44$ of its size. Yet each top reaches 99 percent of the step. The wave is not square at its edges, which take a quarter of a millisecond, but it reaches its levels. How square a wave must stay depends on what is asked of it, and a filter that keeps only the fundamental and a weakened third harmonic is enough for a digital signal that is read only in the middle of each bit.
+:::
+
+::: answer exr:sig-card-square
+(a) $1.26$ of the amplitude. (b) $\qty{1.09}{V}$ at the start and $\qty{0.31}{V}$ at the end. (c) Yes, for about $\qty{1.7}{ms}$ at the start of each top. (d) $\qty{251}{Hz}$.
+:::
+
+::: solution exr:sig-card-square
+(a) $\pi f_\mathrm{L}/f = \pi \times 8/20 = 1.26$: a sag larger than the whole amplitude, which cannot be. The formula assumes that the output decays only a little in each half period, $f_\mathrm{L} \ll f$, and here it decays to less than a third.
+
+(b) The time constant is $RC = 1/(2\pi \times \qty{8.0}{Hz}) = \qty{19.9}{ms}$, and in the half period of $\qty{25}{ms}$ the output decays by $a = \mathrm{e}^{-\pi f_\mathrm{L}/f} = \mathrm{e}^{-1.257} = 0.285$. If a top starts at $V_1$, it ends at $aV_1$; the edge takes it down by $\qty{1.40}{V}$, to $aV_1 - \qty{1.40}{V}$, and by symmetry that is $-V_1$. So $V_1 = \qty{1.40}{V}/(1 + a) = \qty{1.09}{V}$, and the top ends at $\qty{0.31}{V}$.
+
+(c) Each top starts at $\qty{1.09}{V}$, above the full scale of $\qty{1.0}{V}$, so it clips until it has decayed to $\qty{1.0}{V}$, after $RC\ln 1.09 = \qty{1.7}{ms}$. The wave at the jack never goes beyond $\qty{0.70}{V}$: the high-pass made it larger, by moving each top so that its mean is zero. This is one more step of the lab in thought: a square wave of low frequency needs more room below the full scale than a sine of the same amplitude.
+
+(d) $\pi \times 8/f \le 0.10$ gives $f \ge \qty{251}{Hz}$. There the decay in each half period is small, and the formula holds: the exact sag, $2(1 - a)/(1 + a)$, is $0.0999$.
+:::
+
+::: answer exr:sig-guitar-cable
+(a) Yes, by a factor of about 170. (b) $\qty{5.3}{kHz}$; a duller sound. (c) $\qty{159}{kHz}$.
+:::
+
+::: solution exr:sig-guitar-cable
+(a) At $\qty{20}{kHz}$, $\lambda = \qty{2.0e8}{m/s}/\qty{2.0e4}{Hz} = \qty{10}{km}$, and $\lambda/10 = \qty{1}{km}$, about 170 times the length of the cable.
+
+(b) The cable is $C = 6.0 \times \qty{100}{pF} = \qty{600}{pF}$, across the input of the amplifier, and with the pickup it makes an RC low-pass with $f_\mathrm{c} = 1/(2\pi \times 50000 \times 6.0 \times 10^{-10}) = \qty{5.3}{kHz}$. The harmonics above it are cut, and the guitar sounds duller with a long cable than with a short one, though the cable is lumped and its resistance is tiny.
+
+(c) $C = \qty{5.0}{nF}$ and $f_\mathrm{c} = 1/(2\pi \times 200 \times 5.0 \times 10^{-9}) = \qty{159}{kHz}$, far above the band. The capacitance of a cable matters in proportion to the resistance of the source that charges it: $\qty{50}{kΩ}$ notices $\qty{600}{pF}$ in the band of sound, and $\qty{200}{Ω}$ does not notice $\qty{5}{nF}$.
+:::
+
+::: answer exr:sig-twin-lead
+(a) $Z_0 = \qty{301}{Ω}$, $v = \qty{2.46e8}{m/s} = 0.82c$. (b) $\qty{0.25}{m}$. (c) $438^\circ$.
+:::
+
+::: solution exr:sig-twin-lead
+(a) $Z_0 = \sqrt{L'/C'} = \sqrt{1.22 \times 10^{-6}/1.35 \times 10^{-11}}\,\unit{Ω} = \qty{301}{Ω}$, the "$\qty{300}{Ω}$" printed on the lead. $v = 1/\sqrt{L'C'} = 1/\sqrt{1.647 \times 10^{-17}}\,\unit{m/s} = \qty{2.46e8}{m/s}$, which is $0.82c$.
+
+(b) $\lambda = v/f = \qty{2.46}{m}$, so $\ell < \lambda/10 = \qty{0.25}{m}$.
+
+(c) $\qty{3.0}{m}$ holds $3.0/2.46 = 1.22$ wavelengths, so the lag is $1.22 \times 360^\circ = 438^\circ$. The lead from an antenna on a roof is a path for waves, not a pair of nodes.
+:::
+
+::: answer exr:sig-lab-loading
+(a) $-0.42$ dB and $\qty{1.67}{kHz}$. (b) At least $\qty{86}{kΩ}$. (c) $-15.6$ dB and $\qty{9.5}{kHz}$.
+:::
+
+::: solution exr:sig-lab-loading
+(a) At low frequency $H = 1/(1 + 1/20) = 0.952$, or $-0.42$ dB. The size of $H$ is $1/\sqrt2$ of this where $\omega RC = 1 + R/R_\text{in} = 1.05$, at $f = 1.05/(2\pi \times \qty{100}{\mu s}) = \qty{1.67}{kHz}$.
+
+(b) $20\log_{10}(1 + R/R_\text{in}) < 0.1$ needs $R/R_\text{in} < 10^{0.005} - 1 = 0.0116$, so $R_\text{in} > \qty{86}{kΩ}$. A sound card does not have it, and that is why the lab puts the load into its model.
+
+(c) Now $R/R_\text{in} = 5$, so the gain at low frequency is $1/6 = 0.167$, or $-15.6$ dB, and the corner is at $\omega RC = 6$, six times higher, $\qty{9.5}{kHz}$. The card records a different filter. The resistor of a filter that a sound card reads must be small against $\qty{20}{kΩ}$, and the capacitor large to match, which is why the lab uses $\qty{1.0}{kΩ}$ and $\qty{100}{nF}$.
+:::
+
+::: answer exr:sig-lab-q
+(a) $\qty{5.04}{kHz}$. (b) $\qty{4.11}{kHz}$ and $\qty{6.18}{kHz}$; $\Delta f = \qty{2.07}{kHz}$, $Q = 2.43$. (c) $2.43$. (d) $+44^\circ$ and $-44^\circ$; the model says $\pm45^\circ$.
+:::
+
+::: solution exr:sig-lab-q
+(a) The phase falls from $2^\circ$ at $\qty{5.0}{kHz}$ to $-24^\circ$ at $\qty{5.5}{kHz}$, and passes zero a fraction $2/26$ of the way: $f_0 = \qty{5.04}{kHz}$.
+
+(b) The level $3$ dB below the top is $-5.3$ dB. On the low side it lies between $-5.8$ dB at $\qty{4}{kHz}$ and $-3.5$ dB at $\qty{4.5}{kHz}$, a fraction $0.5/2.3 = 0.22$ of the way, at $\qty{4.11}{kHz}$. On the high side it lies between $-4.7$ dB at $\qty{6}{kHz}$ and $-8.0$ dB at $\qty{7}{kHz}$, a fraction $0.6/3.3 = 0.18$ of the way, at $\qty{6.18}{kHz}$. So $\Delta f = \qty{2.07}{kHz}$ and $Q = f_0/\Delta f = 5.04/2.07 = 2.43$.
+
+(c) $\omega_0L = 2\pi \times 5030 \times 0.010 = \qty{316}{Ω}$, and $Q = 316/130 = 2.43$, the value read from the record. The ideal model, with $R = \qty{100}{Ω}$ and no coil resistance, would give $3.16$ and a bandwidth of $\qty{1.59}{kHz}$.
+
+(d) Interpolated in the same way, the phase is $48^\circ - 0.22 \times 19^\circ = 44^\circ$ at $\qty{4.11}{kHz}$, and $-41^\circ - 0.18 \times 18^\circ = -44^\circ$ at $\qty{6.18}{kHz}$. At the half-power points the phase of the band-pass is $\pm45^\circ$, where $Q(x - 1/x) = \pm1$, so the gain and the phase tell the same story. The two frequencies also have the product $4.11 \times 6.18 = 25.4$, close to $f_0^2 = 25.3$, as the two half-power points of a series RLC should.
 :::
