@@ -1,0 +1,11 @@
+source: content/Q2-quantum-mechanics/07-angular-momentum/chapter.yaml
+source_hash: "fd8f3b8f"
+translator: agent
+reviewed_by: ""
+title: Ba chiều và mômen động lượng
+budget: 44
+concepts: [degeneracy, orbital-quantum-number]
+figures: [q2-07-opening, q2-07-two-ladders, q2-07-cube-states, q2-07-cube-levels, q2-07-dots, q2-07-arrow, q2-07-turns, q2-07-compatible, q2-07-ladder, q2-07-tilt, q2-07-sideways, q2-07-angles, q2-07-ring, q2-07-benzene, q2-07-poles, q2-07-ex-boxes, q2-07-ex-lines, q2-07-ex-ring]
+sims: []
+data: [jpl-co-rotation]
+sources: [pickett1998, wilson1970, born1926b, feng2002, platt1949, lungerich2016, griffiths2018, shankar1994, landau1977, feynman1965, dirac1930]
