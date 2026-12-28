@@ -159,7 +159,7 @@ $u = 0{,}17670c$ và $t = \qty{1.586e-7}{s}$, gấp hơn năm lần \qty{2.803e-
 :::
 
 ::: solution exr:emc-proton-race
-Theo @eq:emc-beta-k, $u/c = \sqrt{15 \times (15 + 2 \times 938{,}272)}/(15 + 938{,}272) = \sqrt{28373{,}16}/953{,}272 = 168{,}443/953{,}272 = 0{,}17670$. Thời gian là $\qty{8.4}{m}/(0{,}17670 \times \qty{2.99792e8}{m/s}) = \qty{1.586e-7}{s}$. Electron \qty{15}{MeV} chuyển động với tốc độ $0{,}99946c$ và mất \qty{2.803e-8}{s}. Newton cho proton $u/c = \sqrt{2 \times 15/938{,}272} = 0{,}17881$, lớn hơn $0{,}17670$ 1,2 phần trăm. Một proton \qty{15}{MeV} là chậm: động năng của nó bằng $1{,}6$ phần trăm năng lượng nghỉ.
+Theo @eq:emc-beta-k, $u/c = \sqrt{15 \times (15 + 2 \times 938{,}272)}/(15 + 938{,}272) = \sqrt{28373{,}16}/953{,}272 = 168{,}443/953{,}272 = 0{,}17670$. Thời gian là $\qty{8.4}{m}/(0{,}17670 \times \qty{2.99792e8}{m/s}) = \qty{1.586e-7}{s}$. Electron \qty{15}{MeV} chuyển động với tốc độ $0{,}99946c$ và mất \qty{2.803e-8}{s}. Newton cho proton $u/c = \sqrt{2 \times 15/938{,}272} = 0{,}17881$, lớn hơn 1,2 phần trăm so với $0{,}17670$. Một proton \qty{15}{MeV} là chậm: động năng của nó bằng $1{,}6$ phần trăm năng lượng nghỉ.
 :::
 
 ::: answer exr:emc-weigh-electron
