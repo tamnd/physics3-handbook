@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the perihelion distance $a(1 - e)$'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the excess of the order at the centre of the rings'
@@ -1699,6 +1702,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the rate of $y'' = \lambda y$'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the wavelength'
@@ -2091,6 +2097,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the Lipschitz constant'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the distance from the opening to the screen'
@@ -4054,6 +4063,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: '$GM$ of the Sun'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the coefficient of friction between the bead and the wire'
@@ -4702,6 +4714,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the step in time'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the width of a panel'
@@ -5363,6 +5378,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the product $h\lambda$'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'a deviation in units of the standard deviation'
@@ -9617,6 +9635,10 @@ symbols:
     macro: 't_0'
     meaning: 'a delay'
     volume: F4
+    local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the initial time'
   - latex: 'f * g'
     macro: 'f * g'
     meaning: 'the convolution of $f$ and $g$'
@@ -11192,6 +11214,47 @@ symbols:
   - latex: 's_n'
     macro: 's_n'
     meaning: 'the slope of the secant through the last two points'
+    volume: F5
+  # F5 chapter 6, Ordinary differential equations
+  - latex: '\mathbf{y}'
+    macro: '\mathbf{y}'
+    meaning: 'the state, the vector of the unknowns'
+    volume: F5
+  - latex: '\mathbf{f}'
+    macro: '\mathbf{f}'
+    meaning: 'the slope, the right side of the system'
+    volume: F5
+  - latex: '\mathbf{y}_0'
+    macro: '\mathbf{y}_0'
+    meaning: 'the initial state'
+    volume: F5
+  - latex: '\mathbf{y}_n'
+    macro: '\mathbf{y}_n'
+    meaning: 'the computed state after $n$ steps'
+    volume: F5
+  - latex: '\mathbf{k}_i'
+    macro: '\mathbf{k}_i'
+    meaning: 'the slopes of one step of a Runge-Kutta method'
+    volume: F5
+  - latex: '\mathbf{y}_\mathrm{one}'
+    macro: '\mathbf{y}_\mathrm{one}'
+    meaning: 'the result of one step'
+    volume: F5
+  - latex: '\mathbf{y}_\mathrm{two}'
+    macro: '\mathbf{y}_\mathrm{two}'
+    meaning: 'the result of two half steps'
+    volume: F5
+  - latex: '\mathbf{C}'
+    macro: '\mathbf{C}'
+    meaning: 'the constant of the leading term of a local error'
+    volume: F5
+  - latex: '\mathrm{Tol}'
+    macro: '\mathrm{Tol}'
+    meaning: 'the tolerance for the error of one step'
+    volume: F5
+  - latex: '\mathrm{err}'
+    macro: '\mathrm{err}'
+    meaning: 'the estimated error of a step, relative to the state'
     volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'

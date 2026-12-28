@@ -179,7 +179,7 @@ Bảng cho thấy sai số ở cuối tỉ lệ với dung sai: mỗi lần gi�
 
 ## Một cặp công thức hai bậc
 
-Phép chia đôi bước dễ viết, nhưng 12 lần tính độ dốc của nó chỉ mua được một bước. Phần lớn các thư viện dùng một *cặp lồng nhau* (embedded pair). Hai công thức Runge–Kutta, bậc 4 và bậc 5, dùng chung các độ dốc, và hiệu hai kết quả của chúng cho ước lượng sai số. Năm 1980, John Dormand và Peter Prince tìm ra một cặp với 7 độ dốc [@dormand1980]. Độ dốc cuối cùng của nó cũng là độ dốc đầu tiên của bước sau, nên mỗi bước chỉ tốn 6 độ dốc mới. Kết quả được giữ lại là kết quả bậc cao hơn, giống như `Double` giữ trạng thái đã hiệu chỉnh. Hairer, Nørsett và Wanner cho các hệ số và một chương trình mẫu [@hairer1993].
+Phép chia đôi bước dễ viết, nhưng 12 lần tính độ dốc của nó chỉ mua được một bước. Phần lớn các thư viện dùng một *cặp lồng nhau* (embedded pair). Hai công thức Runge-Kutta, bậc 4 và bậc 5, dùng chung các độ dốc, và hiệu hai kết quả của chúng cho ước lượng sai số. Năm 1980, John Dormand và Peter Prince tìm ra một cặp với 7 độ dốc [@dormand1980]. Độ dốc cuối cùng của nó cũng là độ dốc đầu tiên của bước sau, nên mỗi bước chỉ tốn 6 độ dốc mới. Kết quả được giữ lại là kết quả bậc cao hơn, giống như `Double` giữ trạng thái đã hiệu chỉnh. Hairer, Nørsett và Wanner cho các hệ số và một chương trình mẫu [@hairer1993].
 
 ## Những lần đi sát hành tinh
 

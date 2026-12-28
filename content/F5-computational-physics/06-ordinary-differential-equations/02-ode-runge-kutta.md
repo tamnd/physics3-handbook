@@ -24,15 +24,7 @@ The two agree up to the term in $h^2$. The local error is of the order $h^3$, an
 
 Kutta's method takes four slopes: one at the start, two at the middle and one at the end. Each slope is used to reach the point of the next:
 
-$$
-\begin{aligned}
-\mathbf{k}_1 &= \mathbf{f}(t_n, \mathbf{y}_n), &
-\mathbf{k}_2 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_1\bigr), \\
-\mathbf{k}_3 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_2\bigr), &
-\mathbf{k}_4 &= \mathbf{f}(t_n + h, \mathbf{y}_n + h\,\mathbf{k}_3), \\
-\mathbf{y}_{n+1} &= \mathbf{y}_n + \tfrac{h}{6}\bigl(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4\bigr). & &
-\end{aligned}
-$$ {#eq:ode-rk4}
+$$ \begin{aligned} \mathbf{k}_1 &= \mathbf{f}(t_n, \mathbf{y}_n), & \mathbf{k}_2 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_1\bigr), \\ \mathbf{k}_3 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_2\bigr), & \mathbf{k}_4 &= \mathbf{f}(t_n + h, \mathbf{y}_n + h\,\mathbf{k}_3), \\ \mathbf{y}_{n+1} &= \mathbf{y}_n + \tfrac{h}{6}\bigl(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4\bigr). & & \end{aligned} $$ {#eq:ode-rk4}
 
 @fig:ode-rk4 (a) draws the four slopes of one step. The weights 1, 2, 2 and 1 over 6 come from Simpson's rule. When $\mathbf{f}$ does not depend on $\mathbf{y}$, the two middle slopes are equal. @eq:ode-rk4 then becomes Simpson's rule @eq:qdr-simpson for $\int \mathbf{f}\,\mathrm{d}t$ over one pair of panels.
 

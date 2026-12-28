@@ -30,4 +30,4 @@ Các mục sau của chương này bàn về những phương trình có hai tha
 
 ## Các sách khác
 
-Cuốn sách của Hairer, Nørsett và Wanner [@hairer1993] là tài liệu chuẩn về các phương pháp Runge–Kutta, với điều kiện bậc, cách ước lượng sai số và các chương trình. Press và các đồng tác giả [@press2007] đưa ra các chương trình thực dụng ở Chương 17 của họ, với bước thích nghi và cặp công thức của Dormand và Prince. Newman [@newman2013] trình bày phương trình vi phân ở Chương 8 của ông, với các chương trình Python ngắn và bước thích nghi theo phép chia đôi bước.
+Cuốn sách của Hairer, Nørsett và Wanner [@hairer1993] là tài liệu chuẩn về các phương pháp Runge-Kutta, với điều kiện bậc, cách ước lượng sai số và các chương trình. Press và các đồng tác giả [@press2007] đưa ra các chương trình thực dụng ở Chương 17 của họ, với bước thích nghi và cặp công thức của Dormand và Prince. Newman [@newman2013] trình bày phương trình vi phân ở Chương 8 của ông, với các chương trình Python ngắn và bước thích nghi theo phép chia đôi bước.

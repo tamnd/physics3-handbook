@@ -24,7 +24,7 @@ Xét $y' = y^2$ với $y(0) = 1$. (a) Tách biến và tìm $y(t)$. Nghiệm tr�
 (a) Dùng @eq:ode-euler-growth để chứng tỏ rằng sau thời gian $T$, phương pháp Euler nhân biên độ của dao động tử với $(1 + h^2)^{T/(2h)}$. Chứng tỏ rằng với bước ngắn, thừa số này gần bằng $e^{hT/2}$. (b) Bước nào giữ cho biên độ tăng dưới 1 phần trăm sau mười chu kì, $T = 20\pi$? Khi đó cần bao nhiêu bước? (c) Mỗi bước, RK4 làm biên độ giảm khoảng $h^6/144$. Bước nào giữ phần hao hụt ấy dưới 1 phần trăm trong cùng khoảng thời gian, và khi đó cần bao nhiêu bước?
 :::
 
-## Các phương pháp Runge–Kutta
+## Các phương pháp Runge-Kutta
 
 ::: exercise exr:ode-heun {level=2 kind=derivation}
 Phương pháp Heun lấy $k_1 = f(t_n, y_n)$, $k_2 = f(t_n + h, y_n + h k_1)$ và $y_{n+1} = y_n + h(k_1 + k_2)/2$. (a) Dùng phép khai triển ở @sec:ode-runge-kutta, chứng tỏ rằng phương pháp này có bậc 2. (b) Nó trở thành gì khi $f$ chỉ phụ thuộc vào $t$? (c) Chứng tỏ rằng với $y' = \lambda y$, nó nhân $y_n$ với $1 + z + z^2/2$, giống như phương pháp điểm giữa.

@@ -22,7 +22,7 @@ Vậy chương này đặt câu hỏi: liệu vài dòng mã có theo được m
 
 @fig:ode-opening (b) cho câu trả lời. Với riêng Mặt Trời, sao chổi tính được lệch 42 triệu km sau mười năm, hơn một phần tư khoảng cách từ Trái Đất đến Mặt Trời. Thêm Sao Mộc và Sao Thổ, sai số giảm xuống còn 1,4 triệu km. Với cả tám hành tinh, các luồng khí phụt và một số hạng nhỏ của thuyết tương đối, chương trình bám sát Horizons trong phạm vi 114 km. Bản thân vị trí của sao chổi cũng có độ bất định từ 100 đến 500 km.
 
-Chương này xây dựng chương trình theo từng bước. @sec:ode-first-order viết mọi phương trình chuyển động thành một hệ cấp một, và nhắc lại phương pháp Euler. @sec:ode-runge-kutta xây dựng phương pháp điểm giữa và phương pháp Runge–Kutta bậc 4, thường gọi là RK4. @sec:ode-adaptive cho bước thu ngắn lại gần Mặt Trời và giãn dài khi ở xa. Các mục sau bàn về phương trình cứng, rồi theo dõi sao chổi và so với dữ liệu.
+Chương này xây dựng chương trình theo từng bước. @sec:ode-first-order viết mọi phương trình chuyển động thành một hệ cấp một, và nhắc lại phương pháp Euler. @sec:ode-runge-kutta xây dựng phương pháp điểm giữa và phương pháp Runge-Kutta bậc 4, thường gọi là RK4. @sec:ode-adaptive cho bước thu ngắn lại gần Mặt Trời và giãn dài khi ở xa. Các mục sau bàn về phương trình cứng, rồi theo dõi sao chổi và so với dữ liệu.
 
 ## Mục tiêu
 

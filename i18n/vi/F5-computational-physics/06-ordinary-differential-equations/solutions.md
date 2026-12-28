@@ -83,7 +83,7 @@ reviewed_by: ""
 (c) Phần hao hụt sau $T/h$ bước vào khoảng $(T/h)\,h^6/144 = T h^5/144$. Nó nhỏ hơn 0,01 nếu $h^5 \le 1{,}44/62{,}832 = 0{,}022918$, tức là $h \le 0{,}470$. Như vậy cần khoảng $62{,}832/0{,}470 = 134$ bước. Một lượt chạy 134 bước kết thúc với biên độ 0,99043, hao hụt 0,96 phần trăm. RK4 cần ít bước hơn phương pháp Euler khoảng 1500 lần, dù mỗi bước tốn bốn lần tính độ dốc.
 :::
 
-## Các phương pháp Runge–Kutta
+## Các phương pháp Runge-Kutta
 
 ::: answer exr:ode-heun
 (a) Kết quả của nó khớp với chuỗi Taylor đến số hạng $h^2$. (b) $y_{n+1} = y_n + \tfrac{h}{2}\bigl(f(t_n) + f(t_n + h)\bigr)$, tức là quy tắc hình thang. (c) $k_2 = \lambda y_n(1 + z)$ cho hệ số $1 + z + z^2/2$.

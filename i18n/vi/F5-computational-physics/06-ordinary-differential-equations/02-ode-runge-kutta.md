@@ -1,7 +1,7 @@
 ---
-title: Các phương pháp Runge–Kutta
+title: Các phương pháp Runge-Kutta
 source: content/F5-computational-physics/06-ordinary-differential-equations/02-ode-runge-kutta.md
-source_hash: "175a342a"
+source_hash: "511a5366"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,20 +28,12 @@ Hai biểu thức trùng nhau đến số hạng chứa $h^2$. Sai số của m�
 
 Phương pháp của Kutta lấy bốn độ dốc: một ở đầu bước, hai ở điểm giữa và một ở cuối bước. Mỗi độ dốc được dùng để đi tới điểm lấy độ dốc tiếp theo:
 
-$$
-\begin{aligned}
-\mathbf{k}_1 &= \mathbf{f}(t_n, \mathbf{y}_n), &
-\mathbf{k}_2 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_1\bigr), \\
-\mathbf{k}_3 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_2\bigr), &
-\mathbf{k}_4 &= \mathbf{f}(t_n + h, \mathbf{y}_n + h\,\mathbf{k}_3), \\
-\mathbf{y}_{n+1} &= \mathbf{y}_n + \tfrac{h}{6}\bigl(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4\bigr). & &
-\end{aligned}
-$$ {#eq:ode-rk4}
+$$ \begin{aligned} \mathbf{k}_1 &= \mathbf{f}(t_n, \mathbf{y}_n), & \mathbf{k}_2 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_1\bigr), \\ \mathbf{k}_3 &= \mathbf{f}\bigl(t_n + \tfrac{h}{2}, \mathbf{y}_n + \tfrac{h}{2}\mathbf{k}_2\bigr), & \mathbf{k}_4 &= \mathbf{f}(t_n + h, \mathbf{y}_n + h\,\mathbf{k}_3), \\ \mathbf{y}_{n+1} &= \mathbf{y}_n + \tfrac{h}{6}\bigl(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4\bigr). & & \end{aligned} $$ {#eq:ode-rk4}
 
 @fig:ode-rk4 (a) vẽ bốn độ dốc của một bước. Các trọng số 1, 2, 2 và 1 chia cho 6 lấy từ quy tắc Simpson. Khi $\mathbf{f}$ không phụ thuộc $\mathbf{y}$, hai độ dốc ở giữa bằng nhau. Khi đó @eq:ode-rk4 trở thành quy tắc Simpson @eq:qdr-simpson cho $\int \mathbf{f}\,\mathrm{d}t$ trên một cặp khoảng.
 
 ::: figure fig:ode-rk4 {fig=f5-06-rk4 width=1}
-Phương pháp Runge–Kutta cổ điển. (a) Một bước của $y' = y$ từ $y(0) = 1$ với $h = 1$. Đường cong là nghiệm đúng $e^t$. Các đoạn ngắn chỉ bốn độ dốc tại nơi chúng được lấy. $k_1 = 1$ ở đầu bước, $k_2 = 1{,}5$ và $k_3 = 1{,}75$ ở điểm giữa, $k_4 = 2{,}75$ ở cuối bước. Bước tính dừng tại 2,7083, so với $e = 2{,}7183$. (b) Sai số tại $t = 10$ của dao động tử điều hoà theo độ dài bước, với phương pháp Euler, phương pháp điểm giữa và RK4, trên các thang logarit. Các đường dẫn có độ dốc 1, 2 và 4.
+Phương pháp Runge-Kutta cổ điển. (a) Một bước của $y' = y$ từ $y(0) = 1$ với $h = 1$. Đường cong là nghiệm đúng $e^t$. Các đoạn ngắn chỉ bốn độ dốc tại nơi chúng được lấy. $k_1 = 1$ ở đầu bước, $k_2 = 1{,}5$ và $k_3 = 1{,}75$ ở điểm giữa, $k_4 = 2{,}75$ ở cuối bước. Bước tính dừng tại 2,7083, so với $e = 2{,}7183$. (b) Sai số tại $t = 10$ của dao động tử điều hoà theo độ dài bước, với phương pháp Euler, phương pháp điểm giữa và RK4, trên các thang logarit. Các đường dẫn có độ dốc 1, 2 và 4.
 :::
 
 Với $\mathbf{f}$ tổng quát, đòi hỏi khớp chuỗi Taylor đến $h^4$ cho tám điều kiện lên các hệ số của phương pháp. @eq:ode-rk4 thoả mãn cả tám [@hairer1993]. Kết quả này chỉ đúng khi có điều kiện. Giả sử $\mathbf{f}$ có các đạo hàm riêng liên tục đến cấp 4 và thoả mãn điều kiện Lipschitz với hằng số $L$. Khi đó sai số tại một thời điểm cố định $T$ không vượt quá $C h^4$, trong đó $C$ tăng theo $T$ như $e^{L(T - t_0)}$. RK4 có *bậc 4*, với giá là bốn lần tính độ dốc cho mỗi bước.

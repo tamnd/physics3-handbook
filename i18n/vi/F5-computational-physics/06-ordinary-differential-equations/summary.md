@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/06-ordinary-differential-equations/summary.md
-source_hash: "5291cebb"
+source_hash: "0bd9df9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ reviewed_by: ""
 | $t_n$, $\mathbf{y}_n$ | thời điểm và trạng thái tính được sau $n$ bước | @sec:ode-first-order |
 | $\mu$ | $GM$ của Mặt Trời | @sec:ode-first-order |
 | $q$ | khoảng cách cận nhật $a(1 - e)$ | @sec:ode-first-order |
-| $\mathbf{k}_1, \dots, \mathbf{k}_4$ | các độ dốc trong một bước của một phương pháp Runge–Kutta | @sec:ode-runge-kutta |
+| $\mathbf{k}_i$ | các độ dốc trong một bước của một phương pháp Runge-Kutta, $i = 1$ đến 4 | @sec:ode-runge-kutta |
 | $\lambda$, $z$ | hệ số của $y' = \lambda y$, và $z = h\lambda$ | @sec:ode-runge-kutta |
 | $\mathbf{y}_\mathrm{one}$, $\mathbf{y}_\mathrm{two}$ | kết quả của một bước và của hai nửa bước | @sec:ode-adaptive |
 | $\mathbf{C}$ | hằng số của số hạng chính trong sai số của một bước | @sec:ode-adaptive |

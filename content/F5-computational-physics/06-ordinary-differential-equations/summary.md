@@ -29,7 +29,7 @@ title: Summary
 | $t_n$, $\mathbf{y}_n$ | the time and the computed state after $n$ steps | @sec:ode-first-order |
 | $\mu$ | $GM$ of the Sun | @sec:ode-first-order |
 | $q$ | the perihelion distance $a(1 - e)$ | @sec:ode-first-order |
-| $\mathbf{k}_1, \dots, \mathbf{k}_4$ | the slopes of one step of a Runge-Kutta method | @sec:ode-runge-kutta |
+| $\mathbf{k}_i$ | the slopes of one step of a Runge-Kutta method, $i = 1$ to 4 | @sec:ode-runge-kutta |
 | $\lambda$, $z$ | the rate of $y' = \lambda y$, and $z = h\lambda$ | @sec:ode-runge-kutta |
 | $\mathbf{y}_\mathrm{one}$, $\mathbf{y}_\mathrm{two}$ | the results of one step and of two half steps | @sec:ode-adaptive |
 | $\mathbf{C}$ | the constant of the leading term of a local error | @sec:ode-adaptive |
