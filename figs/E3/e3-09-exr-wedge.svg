@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.75pt" height="140.81pt" viewBox="0 0 221.75 140.81">
-<!-- figure e3-09-exr-wedge from figs/E3/e3-09-exr-wedge.py, function exr_wedge; no label -->
-<metadata id="m3-figure">{"name": "e3-09-exr-wedge", "source": "figs/E3/e3-09-exr-wedge.py", "function": "exr_wedge", "labels": [], "sha256": "dcd3a333d5dbd192545649e8cea31a1697a7d05b3e08147405bf4ce841c0615a", "alt": "A sketch from the side. A cone of light from a focus on the left meets an upright glass plate whose faces are not parallel, with the angle drawn far too large: the plate is thicker at the top and thinner at the bottom. The thickness d is marked where the light meets it. A double arrow beside the plate shows the plate sliding up and down in its own plane."}</metadata>
+<!-- figure e3-09-exr-wedge from figs/E3/e3-09-exr-wedge.py, function exr_wedge; fig:fpi-exr-wedge -->
+<metadata id="m3-figure">{"name": "e3-09-exr-wedge", "source": "figs/E3/e3-09-exr-wedge.py", "function": "exr_wedge", "labels": ["fig:fpi-exr-wedge"], "sha256": "dcd3a333d5dbd192545649e8cea31a1697a7d05b3e08147405bf4ce841c0615a", "alt": "A sketch from the side. A cone of light from a focus on the left meets an upright glass plate whose faces are not parallel, with the angle drawn far too large: the plate is thicker at the top and thinner at the bottom. The thickness d is marked where the light meets it. A double arrow beside the plate shows the plate sliding up and down in its own plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

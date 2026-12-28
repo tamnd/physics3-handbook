@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.45pt" height="129.01pt" viewBox="0 0 267.45 129.01">
-<!-- figure e3-09-exr-slide from figs/E3/e3-09-exr-slide.py, function exr_slide; no label -->
-<metadata id="m3-figure">{"name": "e3-09-exr-slide", "source": "figs/E3/e3-09-exr-slide.py", "function": "exr_slide", "labels": [], "sha256": "771250c7e403c2b7dc851887a899813d173c1a6c37396f14423fb84e92f7dcf5", "sidecar": "bc9cd7bd82b36fb9ad76322d4897a226b22e5b80120f68ccd27da44db8d62cf2", "alt": "A sketch from the side, not to scale. An upright card on the left has the focus of the laser in its hole. A cone of light spreads to the right, to a narrow microscope slide a distance L away. The rays that meet the slide come back to the card on both sides of the hole. The outer rays of the cone, drawn dashed, pass above and below the slide and do not come back."}</metadata>
+<!-- figure e3-09-exr-slide from figs/E3/e3-09-exr-slide.py, function exr_slide; fig:fpi-exr-slide -->
+<metadata id="m3-figure">{"name": "e3-09-exr-slide", "source": "figs/E3/e3-09-exr-slide.py", "function": "exr_slide", "labels": ["fig:fpi-exr-slide"], "sha256": "771250c7e403c2b7dc851887a899813d173c1a6c37396f14423fb84e92f7dcf5", "sidecar": "bc9cd7bd82b36fb9ad76322d4897a226b22e5b80120f68ccd27da44db8d62cf2", "alt": "A sketch from the side, not to scale. An upright card on the left has the focus of the laser in its hole. A cone of light spreads to the right, to a narrow microscope slide a distance L away. The rays that meet the slide come back to the card on both sides of the hole. The outer rays of the cone, drawn dashed, pass above and below the slide and do not come back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

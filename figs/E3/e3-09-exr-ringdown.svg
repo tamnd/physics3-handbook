@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.73pt" height="128.44pt" viewBox="0 0 267.73 128.44">
-<!-- figure e3-09-exr-ringdown from figs/E3/e3-09-exr-ringdown.py, function exr_ringdown; no label -->
-<metadata id="m3-figure">{"name": "e3-09-exr-ringdown", "source": "figs/E3/e3-09-exr-ringdown.py", "function": "exr_ringdown", "labels": [], "sha256": "923728d945d5f254a1b23bf0063ba96f2d907870a16fedbd837f2d0d4f5a55e4", "alt": "A graph of the power that leaks out of a cavity after a short pulse, against the time from 0 to 60 microseconds, on a logarithmic scale from 1 down to 0.005. Two straight lines fall from 1 at the start. The upper, less steep line is the empty cavity, with the storage time tau 0. The lower, steeper line is the cavity filled with a gas that absorbs, with the storage time tau = 12.0 microseconds."}</metadata>
+<!-- figure e3-09-exr-ringdown from figs/E3/e3-09-exr-ringdown.py, function exr_ringdown; fig:fpi-exr-ringdown -->
+<metadata id="m3-figure">{"name": "e3-09-exr-ringdown", "source": "figs/E3/e3-09-exr-ringdown.py", "function": "exr_ringdown", "labels": ["fig:fpi-exr-ringdown"], "sha256": "923728d945d5f254a1b23bf0063ba96f2d907870a16fedbd837f2d0d4f5a55e4", "alt": "A graph of the power that leaks out of a cavity after a short pulse, against the time from 0 to 60 microseconds, on a logarithmic scale from 1 down to 0.005. Two straight lines fall from 1 at the start. The upper, less steep line is the empty cavity, with the storage time tau 0. The lower, steeper line is the cavity filled with a gas that absorbs, with the storage time tau = 12.0 microseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
