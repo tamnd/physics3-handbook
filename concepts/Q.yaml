@@ -1137,3 +1137,19 @@
     en: [orbital quantum numbers]
   home: Q2/07-three-dimensions-and-angular-momentum/03-agm-ladder
   prerequisites: [magnetic-quantum-number, angular-momentum, commutator-of-operators]
+- id: centrifugal-barrier
+  term:
+    en: centrifugal barrier
+    vi: hàng rào li tâm
+  forms:
+    en: [centrifugal barriers]
+  home: Q2/07-three-dimensions-and-angular-momentum/06-agm-radial
+  prerequisites: [effective-potential, orbital-quantum-number]
+- id: rigid-rotor
+  term:
+    en: rigid rotor
+    vi: quay tử cứng
+  forms:
+    en: [rigid rotors]
+  home: Q2/07-three-dimensions-and-angular-momentum/07-agm-molecule
+  prerequisites: [orbital-quantum-number, moment-of-inertia, reduced-mass]
