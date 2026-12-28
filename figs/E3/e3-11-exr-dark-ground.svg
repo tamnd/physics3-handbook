@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.55pt" height="122.01pt" viewBox="0 0 271.55 122.01">
-<!-- figure e3-11-exr-dark-ground from figs/E3/e3-11-exr-dark-ground.py, function exr_dark_ground; no label -->
-<metadata id="m3-figure">{"name": "e3-11-exr-dark-ground", "source": "figs/E3/e3-11-exr-dark-ground.py", "function": "exr_dark_ground", "labels": [], "sha256": "e548a595fc6dabb8b38c2c68c84a0b50a2668df6c410bb89c56f86b91da969d9", "alt": "Two panels. (a) The transmission of a grating over three periods, a smooth cosine between 0 and 1, against x' over d from 0 to 3. (b) Its dots in the Fourier plane as stems against f x times d: a stem of height 1 at 0 and stems of height 0.25 at minus 1 and 1. A small black square sits on the middle stem, marked stop."}</metadata>
+<!-- figure e3-11-exr-dark-ground from figs/E3/e3-11-exr-dark-ground.py, function exr_dark_ground; fig:fop-exr-dark-ground -->
+<metadata id="m3-figure">{"name": "e3-11-exr-dark-ground", "source": "figs/E3/e3-11-exr-dark-ground.py", "function": "exr_dark_ground", "labels": ["fig:fop-exr-dark-ground"], "sha256": "e548a595fc6dabb8b38c2c68c84a0b50a2668df6c410bb89c56f86b91da969d9", "alt": "Two panels. (a) The transmission of a grating over three periods, a smooth cosine between 0 and 1, against x' over d from 0 to 3. (b) Its dots in the Fourier plane as stems against f x times d: a stem of height 1 at 0 and stems of height 0.25 at minus 1 and 1. A small black square sits on the middle stem, marked stop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

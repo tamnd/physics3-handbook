@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.56pt" height="167.7pt" viewBox="0 0 252.56 167.7">
-<!-- figure e3-11-exr-mtf from figs/E3/e3-11-exr-mtf.py, function exr_mtf; no label -->
-<metadata id="m3-figure">{"name": "e3-11-exr-mtf", "source": "figs/E3/e3-11-exr-mtf.py", "function": "exr_mtf", "labels": [], "sha256": "c42bc47ceb6ecc874939206901be700ffeb1d55b1c0f7c143bbd35701efe1bb8", "sidecar": "19363117062b90ac602a235edac592a4d87610064757f7bf41d2e74ef13e2dea", "alt": "A graph of the contrast M against f x over f c, from 0 to 1 on both axes, with a fine grid every 0.1. The curve starts at 1 on the left and falls smoothly, almost straight in the middle, to 0 at f x over f c = 1."}</metadata>
+<!-- figure e3-11-exr-mtf from figs/E3/e3-11-exr-mtf.py, function exr_mtf; fig:fop-exr-mtf -->
+<metadata id="m3-figure">{"name": "e3-11-exr-mtf", "source": "figs/E3/e3-11-exr-mtf.py", "function": "exr_mtf", "labels": ["fig:fop-exr-mtf"], "sha256": "c42bc47ceb6ecc874939206901be700ffeb1d55b1c0f7c143bbd35701efe1bb8", "sidecar": "19363117062b90ac602a235edac592a4d87610064757f7bf41d2e74ef13e2dea", "alt": "A graph of the contrast M against f x over f c, from 0 to 1 on both axes, with a fine grid every 0.1. The curve starts at 1 on the left and falls smoothly, almost straight in the middle, to 0 at f x over f c = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
