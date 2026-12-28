@@ -39,3 +39,23 @@ This exercise derives the error law @eq:rts-secant-error of the secant method. W
 ::: exercise exr:rts-beam {level=2 kind=computation}
 A ruler clamped at one end and free at the other vibrates in modes. For a ruler of length $L$, the mode $n$ has $kL = x_n$, where $x_n$ is the root $n$ of $\cos x \cosh x + 1 = 0$. The frequency grows as $x_n^2$. (a) Write a function that steps along $[0, 12]$ with the step 0.5, finds the intervals where $f$ changes sign, and calls `Safe` on each. Give the first four roots. (b) Show that for large $x$ the roots approach $(2n - 1)\pi/2$, and compare. (c) What is the ratio of the second frequency to the first? (d) A step of 2 still finds all four roots here. Why can a step that is too large miss two roots of a function, and how would you choose the step?
 :::
+
+## Minima
+
+::: exercise exr:rts-golden-ratio {level=2 kind=derivation}
+(a) A bracket $[0, 1]$ has its inner points at $1 - r$ and $r$, with $\tfrac12 < r < 1$. The part $[r, 1]$ is dropped. Show that the old point $1 - r$ is at a place that the same rule picks in the new bracket only if $r^2 = 1 - r$. (b) How many steps of the golden section take a bracket of length 1 down to $10^{-8}$? How many evaluations is that, and how many would bisection of a root need? Compare with the run of `Golden` in @sec:rts-minima. (c) Why is a tolerance of $10^{-12}$ no better than $10^{-8}$ for the minimum of the Lennard-Jones potential?
+:::
+
+## Roots in physics
+
+::: exercise exr:rts-wien-frequency {level=2 kind=computation}
+Per unit of frequency, Planck's law reads $u_\nu = (8\pi h\nu^3/c^3)/(e^{h\nu/(kT)} - 1)$. (a) With $x = h\nu/(kT)$, show that the peak of $u_\nu$ satisfies $x = 3(1 - e^{-x})$. (b) Find the root other than 0 with `Bisect` or `Newton`, and give $\nu_\mathrm{max}/T$ in Hz/K. (c) Show that $\lambda_\mathrm{max}\nu_\mathrm{max} = 0.568\,c$ at the same temperature, where $\lambda_\mathrm{max}$ is the peak of @eq:rts-wien. Why is it not $c$?
+:::
+
+::: exercise exr:rts-l2 {level=2 kind=computation}
+The point L2 lies on the line from the Sun through the Earth, beyond the Earth, at a distance $r$ from it. The James Webb Space Telescope orbits near it. (a) In the units of @sec:rts-physics, show that the balance there is $(1 - \mu)/(1 + r)^2 + \mu/r^2 - (1 - \mu + r) = 0$. (b) Show that Hill's estimate @eq:rts-hill holds for L2 as well. (c) Solve the balance with `Safe` on $[r_\mathrm{H}/2, 2r_\mathrm{H}]$ for $\mu = 3.040423 \times 10^{-6}$, and give the distance in km. Is L2 nearer or farther than Hill's estimate, and L1?
+:::
+
+::: exercise exr:rts-well-count {level=2 kind=derivation}
+(a) Show from @eq:rts-well-smooth that a finite well has at least one even level, however small $z_0$ is. (b) Show that the well has $\lceil 2z_0/\pi \rceil$ levels. (c) For $z_0 = 0.5$, find the level and say how far below the rim it lies, as a fraction of $V_0$. (d) How deep must the well of @sec:rts-physics, 1.00 nm wide, be to hold a second level? Compare with the lowest level of the infinite well of the same width.
+:::

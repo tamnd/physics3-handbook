@@ -20,6 +20,10 @@ Frisch and Smith made their measurement for a film of the Physical Science Study
 The ring of CERN was the third of a series of experiments at CERN on the magnetic moment of the muon [@bailey1977]. Its value of $\gamma = 29.3$ was chosen so that the electric fields that focus the beam do not disturb the turning of the spin. The decay times came with the main measurement. The full report of the experiment appeared in 1979.
 :::
 
+::: note {for=history}
+Terrell and Penrose found the rotation independently, and both papers appeared in 1959 [@terrell1959; @penrose1959]. Penrose treated the sphere. Terrell treated bodies of any shape that fill a small angle of view. Until then, books said that a fast body would look flattened. They took the measured length for the picture, as @sec:tdl-pictures explains.
+:::
+
 ## Where it goes
 
 Time dilation and length contraction are two results about clocks and rods. With the lag of @eq:pst-lag they make three. Chapter 4 puts the three into one transformation of the coordinates of an event, the Lorentz transformation, and recovers each of them from it. Chapter 5 draws the train and the muon on a spacetime diagram, where the symmetry of @sec:tdl-time-dilation becomes a matter of geometry. Chapter 6 adds up the time of a clock along any path, as the clock hypothesis allows, and settles the twin paradox. Chapter 12 returns to clocks that accelerate and to clocks at different heights.

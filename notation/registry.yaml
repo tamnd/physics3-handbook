@@ -111,6 +111,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the observed count in the window'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the number of bound states of a well'
@@ -203,6 +206,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: '$\kappa a$ in a finite well'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the bend of a path, zero at both ends'
@@ -234,6 +240,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the number of passes, or a count'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the wave number inside a well'
@@ -476,6 +485,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the potential energy of a pair of atoms'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the accelerating voltage; in $\mathrm{d}V$, a small volume'
@@ -565,6 +577,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the angle of the string from the vertical'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the angle of a place on the screen, seen from the slits'
@@ -830,6 +845,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the distance over which a body stops, the give, in metres (m)'
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the distance from the hanging point to the pulley'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the gap between the mirrors'
@@ -1318,6 +1336,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the number of trials'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the number of a state, counted from the lowest one'
@@ -1661,6 +1682,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'a standard uncertainty'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the variable $\pi d\theta_\mathrm{s}/\lambda$ of the visibility of a wide source'
@@ -1844,6 +1868,12 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the size of the Lennard-Jones potential'
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the standard deviation of $k$'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the wavenumber $1/\lambda$'
@@ -2352,6 +2382,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the expected signal in a window'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the standard deviation of a Gaussian density, or the power in the rule of the count'
@@ -3526,6 +3559,9 @@ symbols:
     concept: phase-constant
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the golden ratio, $(1 + \sqrt5)/2$'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the extra phase of one way'
@@ -3794,6 +3830,12 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the mass of the smaller body over the total mass'
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the mean of a Poisson count'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the value of the measurand'
@@ -4015,6 +4057,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the bound on $\lvert f'''' \rvert/(2\lvert f'' \rvert)$ near the root'
@@ -4355,6 +4400,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: '$ka$ in a finite well'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the place in units of the width of a box'
@@ -4557,6 +4605,12 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'Wien''s constant, $\lambda_\mathrm{max}T$'
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the expected background in a window'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the length over which the two-sided exponential falls'
@@ -4734,6 +4788,12 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the depth of the Lennard-Jones potential'
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the selection efficiency'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the size of a bend of a path'
@@ -5463,6 +5523,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the ratio of the rate at the foot to the rate on the roof'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the reflectance of each mirror'
@@ -5642,6 +5705,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the angle by which a moving cube seems turned in a photograph'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the phase of the wave at one place'
@@ -6299,10 +6365,18 @@ symbols:
     macro: "v'"
     meaning: the speed of the ball at the end of the bounce
     volume: B1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the common velocity of the bodies after a sticky collision, in m/s'
   - latex: 'x_\mathrm{m}'
     macro: 'x_\mathrm{m}'
     meaning: the largest squash
     volume: B1
+    local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the place of a minimum'
   - latex: 'J_x'
     macro: 'J_x'
     meaning: the friction impulse of the floor
@@ -7358,6 +7432,9 @@ symbols:
     meaning: 'the kinetic energy given to the atom'
     volume: Q1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the change of kinetic energy, $K'' - K$, in J'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the change of the kinetic energy, final minus initial'
@@ -8289,6 +8366,9 @@ symbols:
     meaning: 'the first of two masses'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the first star of a binary'
@@ -8303,6 +8383,9 @@ symbols:
     meaning: 'the second of two masses'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the second star of a binary'
@@ -8617,10 +8700,18 @@ symbols:
     macro: 'v_1'
     meaning: 'the speed of light on the side of the incident ray'
     volume: E3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
   - latex: 'v_2'
     macro: 'v_2'
     meaning: 'the speed of light on the side of the refracted ray'
     volume: E3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
   - latex: '\theta_3'
     macro: '\theta_3'
     meaning: 'the angle of the ray inside a prism from the normal of the second face'
@@ -8858,6 +8949,9 @@ symbols:
     meaning: 'a point inside a closed path'
     volume: F4
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the strength $a\sqrt{2mV_0}/\hbar$ of a finite well'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the depth of a well as a pure number'
@@ -9412,6 +9506,9 @@ symbols:
     meaning: the pressure of a first point on the saturation curve
     volume: B1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the momenta of the two bodies, in kilogram metres per second (kg m/s)'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the part of the electrons in the dark strip if the amplitudes add'
@@ -9421,6 +9518,9 @@ symbols:
     volume: B1
 
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the momenta of the two bodies, in kilogram metres per second (kg m/s)'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the pressure right behind the front'
@@ -10185,6 +10285,22 @@ symbols:
     macro: '\tau_\mu'
     meaning: 'the mean life of the muon at rest, \qty{2.197}{\micro s}'
     volume: R1
+  - latex: 'w_\mathrm{near}'
+    macro: 'w_\mathrm{near}'
+    meaning: 'the width of the near face of a moving cube in a photograph'
+    volume: R1
+  - latex: 'w_\mathrm{rear}'
+    macro: 'w_\mathrm{rear}'
+    meaning: 'the width of the rear face of a moving cube in a photograph'
+    volume: R1
+  - latex: 'N_\mathrm{r}'
+    macro: 'N_\mathrm{r}'
+    meaning: 'the number of muons counted on the roof'
+    volume: R1
+  - latex: 'N_\mathrm{f}'
+    macro: 'N_\mathrm{f}'
+    meaning: 'the number of muons counted at the foot of the building'
+    volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
     macro: 'E_\text{th}'
@@ -10363,6 +10479,73 @@ symbols:
     meaning: 'the resistance of a Thévenin equivalent'
     concept: thevenins-theorem
     volume: E2
+  # S15 Energy, Momentum and Rotation, chapter 7
+  - latex: "v_1'"
+    macro: "v_1'"
+    meaning: 'the velocities of the two bodies after a hit, in m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: "v_2'"
+    macro: "v_2'"
+    meaning: 'the velocities of the two bodies after a hit, in m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'F_{12}'
+    macro: 'F_{12}'
+    meaning: 'the push of body 1 on body 2, and the push of body 2 on body 1, in newtons (N)'
+    concept: newtons-third-law-s14
+    volume: S15
+  - latex: 'F_{21}'
+    macro: 'F_{21}'
+    meaning: 'the push of body 1 on body 2, and the push of body 2 on body 1, in newtons (N)'
+    concept: newtons-third-law-s14
+    volume: S15
+  - latex: '\Delta p_1'
+    macro: '\Delta p_1'
+    meaning: 'the changes of momentum of the two bodies in the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: '\Delta p_2'
+    macro: '\Delta p_2'
+    meaning: 'the changes of momentum of the two bodies in the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'p_\text{total}'
+    macro: 'p_\text{total}'
+    meaning: 'the total momentum of the system before and after the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'p_\text{total}'''
+    macro: 'p_\text{total}'''
+    meaning: 'the total momentum of the system before and after the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: "K'"
+    macro: "K'"
+    meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
+    concept: inelastic-collision-s15
+    volume: S15
+  # F6 Data Analysis for Physicists, chapter 1
+  - latex: '\bar{A}'
+    macro: '\bar{A}'
+    meaning: 'the negation of $A$'
+    volume: F6
+  - latex: '\varepsilon_{4\ell}'
+    macro: '\varepsilon_{4\ell}'
+    meaning: 'the efficiency of a whole event of four leptons'
+    volume: F6
+  - latex: '\hat\varepsilon'
+    macro: '\hat\varepsilon'
+    meaning: 'the estimate $k/n$ of an efficiency'
+    volume: F6
+  - latex: 'N_\mathrm{sb}'
+    macro: 'N_\mathrm{sb}'
+    meaning: 'the number of events in the sidebands'
+    volume: F6
+  - latex: 'w_\mathrm{sb}'
+    macro: 'w_\mathrm{sb}'
+    meaning: 'the total width of the sidebands'
+    volume: F6
   # Q2 chapter 2, The time-independent Schrödinger equation
   - latex: '\psi_n'
     macro: '\psi_n'

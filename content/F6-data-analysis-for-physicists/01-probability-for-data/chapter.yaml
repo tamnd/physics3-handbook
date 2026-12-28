@@ -1,0 +1,9 @@
+title: Probability for data
+budget: 26  # the plan; the last PR of the chapter sets the draft count, rounded up to even (#390)
+concepts: [bayes-theorem, selection-efficiency, sideband-estimate, tail-probability]
+figures: [f6-01-opening, f6-01-frequency, f6-01-tree, f6-01-four-leptons, f6-01-binomial, f6-01-all-pass,
+  f6-01-poisson-limit, f6-01-channels, f6-01-sidebands, f6-01-tail, f6-01-tail-vs-b]
+sims: [prb-poisson-tail]
+data: [cms-higgs4l]
+sources: [chatrchyan2012, aad2012, mccauley2019, jomhari2017, sivia2006, gregory2005, cowan1998, behnke2013,
+  stigler1986, navas2024]
