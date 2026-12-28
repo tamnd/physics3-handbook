@@ -4,10 +4,11 @@ translator: agent:m1ch08
 reviewed_by: ""
 title: Xác suất cho dữ liệu
 budget: 26  # the plan; the last PR of the chapter sets the draft count, rounded up to even (#390)
-concepts: [bayes-theorem, selection-efficiency, sideband-estimate, tail-probability]
+concepts: [bayes-theorem, selection-efficiency, sideband-estimate, tail-probability, detector-resolution]
 figures: [f6-01-opening, f6-01-frequency, f6-01-tree, f6-01-four-leptons, f6-01-binomial, f6-01-all-pass,
-  f6-01-poisson-limit, f6-01-channels, f6-01-sidebands, f6-01-tail, f6-01-tail-vs-b]
-sims: [prb-poisson-tail]
-data: [cms-higgs4l]
+  f6-01-poisson-limit, f6-01-channels, f6-01-sidebands, f6-01-tail, f6-01-tail-vs-b, f6-01-gauss-tail,
+  f6-01-ligo-noise, f6-01-four-momenta, f6-01-z-peak, f6-01-lab-spectrum]
+sims: [prb-poisson-tail, prb-sidebands]
+data: [cms-higgs4l, gwosc-gw150914]
 sources: [chatrchyan2012, aad2012, mccauley2019, jomhari2017, sivia2006, gregory2005, cowan1998, behnke2013,
-  stigler1986, navas2024]
+  stigler1986, navas2024, abbott2016, abbott2021]

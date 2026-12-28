@@ -6234,6 +6234,10 @@ entries:
     vi: xác suất đuôi
     home: F6
     source: translation of the English term
+  - en: detector resolution
+    vi: độ phân giải của máy dò
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
