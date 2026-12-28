@@ -49,5 +49,5 @@ def centrifugal(a, b, c):
         a.segment(g(1, y), g(1.07, y + 3), color="muted", width=style.CTRL)
     a.label(g(1, 0), "R", pos="below", size="footnotesize", gap=3)
     draw(b, (0, 3.6), (0, 13), lambda x, l: x * x + l * (l + 1) / x ** 2, mark=((0, 2.1, 1.6, "right"), (1, 0.6, 5.6, "below left"), (2, 1.2, 6.0, "above right")))
-    draw(c, (0, 13), (-1.3, 1.0), lambda x, l: -2 / x + l * (l + 1) / x ** 2, mark=((0, 1.9, -1.12, "right"), (1, 3.4, -0.52, "below right"), (2, 3.0, 0.2, "above right")))
+    draw(c, (0, 13), (-1.3, 1.0), lambda x, l: -2 / x + l * (l + 1) / x ** 2, mark=((0, 1.9, -1.12, "right"), (1, 1.75, -0.56, "below"), (2, 3.0, 0.2, "above right")))
     a.caption, b.caption, c.caption = "a round well", "a spring", "an attraction as $1/r$"
