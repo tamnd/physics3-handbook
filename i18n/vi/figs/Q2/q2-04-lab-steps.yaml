@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-04-lab-steps.py in Vietnamese.
+'$-0.4$': '$-0{,}4$'
+'$-0.2$': '$-0{,}2$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'(a)~the steps': '(a)~các bậc'
+'(b)~the rest': '(b)~phần còn lại'
+'Panel a: ten dots, the steps against n plus 1. They fall from 2143 at 1 to 1907 at 10 per centimetre and lie on a straight line. The line meets the axis on the left at 2169, marked with a circle. Panel b: the rest, from minus 0.5 to 0.5 per centimetre. The dots lie on a smooth bow: 0.4 at 1, about minus 0.3 in the middle and 0.4 at 10.': 'Hình a: mười chấm, là độ lớn của các bậc theo n cộng 1. Chúng giảm từ 2143 tại 1 xuống 1907 tại 10 trên xentimét và nằm trên một đường thẳng. Đường này gặp trục bên trái tại 2169, chỗ có vòng tròn. Hình b: phần còn lại, từ trừ 0,5 đến 0,5 trên xentimét. Các chấm nằm trên một đường cong trơn như cánh cung: 0,4 tại 1, khoảng trừ 0,3 ở giữa và 0,4 tại 10.'

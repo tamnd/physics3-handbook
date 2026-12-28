@@ -4394,6 +4394,86 @@
   dim: L
   unit: m
   home: E3/10-diffraction
+- symbol: 'E_1'
+  name: field behind a screen
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'E_2'
+  name: field behind the complementary screen
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'E_\mathrm{f}'
+  name: field with no screen
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'y_m'
+  name: height of a zero on a wall
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\rho'
+  name: radius of a ring of a round hole
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\rho_n'
+  name: radius of a cut between Fresnel zones
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\rho_1'
+  name: radius of the first Fresnel zone
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'R'
+  name: distance from the rim of a round hole to a point on its axis
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'I_A'
+  name: irradiance of the open beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/10-diffraction
+- symbol: 'I_P'
+  name: irradiance at a point on the axis
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/10-diffraction
+- symbol: 'N'
+  name: number of open zones of a zone plate
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'C'
+  name: Fresnel integral of the cosine
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'S'
+  name: Fresnel integral of the sine
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'w'
+  name: distance across the strips at an edge
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'w_0'
+  name: value of w at the edge of a screen
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'D_m'
+  name: distance between the gaps of the same order on the two sides
+  dim: L
+  unit: m
+  home: E3/10-diffraction
 
 # A1 Astronomy
 
@@ -8598,6 +8678,41 @@
   home: Q2/04-the-harmonic-oscillator
 - symbol: 'P_\mathrm{out}'
   name: chance to be beyond the turning points
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'd'
+  name: distance by which a state is moved
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\alpha'
+  name: number that belongs to a coherent state
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\bar{n}'
+  name: mean number of steps of an oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\chi'
+  name: anharmonicity of a molecule
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'D'
+  name: depth of the well of a molecule
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'b'
+  name: constant in the exponent of the Morse well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\rho'
+  name: factor of the frequency for a heavier isotope
   dim: 1
   unit: 1
   home: Q2/04-the-harmonic-oscillator

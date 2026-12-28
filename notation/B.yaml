@@ -13,6 +13,9 @@
 # deviation in Chapter 10; n is the mode number in Chapter 9 and the refractive index in Chapter 10; tau is a time
 # constant in Chapter 6 and the optical depth in Chapter 10. The microwave lab of Chapter 6 uses c for the speed of
 # light; the trail does not appear in that chapter.
+#
+# The source of the B2 entries is the notation table of docs/plan/volumes/B2.md, section 1. Each chapter adds the
+# symbols of its table in its own pull request. The conventions above are those of B1; B2 keeps its own in the plan.
 
 conventions:
   - Temperatures are in kelvin in the formulas and in degrees Celsius in the kitchen and the weather, with the change at first use.
@@ -396,4 +399,35 @@ symbols:
     meaning: head injury criterion
     concept: head-injury-criterion
     volume: B1/12-safety
+    local: false
+  # B2 Energy and Environmental Physics
+  - latex: 'E'
+    macro: ""
+    meaning: energy, of a year or of one use, in J and kWh
+    concept: energy
+    volume: B2/01-energy-in-numbers
+    local: false
+  - latex: 'P'
+    macro: ""
+    meaning: power, in W
+    concept: power
+    volume: B2/01-energy-in-numbers
+    local: false
+  - latex: 'p'
+    macro: ""
+    meaning: power of one person, averaged over a year, in W and kWh/d
+    concept: energy-per-person
+    volume: B2/01-energy-in-numbers
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: number of people
+    concept: ""
+    volume: B2/01-energy-in-numbers
+    local: false
+  - latex: '\eta'
+    macro: ""
+    meaning: efficiency of a conversion; an index names the machine or the step
+    concept: efficiency-s15
+    volume: B2/01-energy-in-numbers
     local: false

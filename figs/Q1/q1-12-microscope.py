@@ -44,4 +44,4 @@ def microscope(c):
     c.path([(0, 0), (0.42, -0.5)], color="ink", width=style.VECTOR, arrow="->")
     c.text((0.42, -0.5), "recoil", pos="right", size="footnotesize", gap=3)
     c.point((0, 0), color="ink", r=2.6)
-    c.text((0, 0), "electron", pos="below left", size="footnotesize", gap=4)
+    c.text((-0.06, -0.12), "electron", pos="below left", size="footnotesize", gap=2)

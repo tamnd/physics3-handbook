@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.57pt" height="151.74pt" viewBox="0 0 222.57 151.74">
 <!-- figure e3-10-exr-side-maxima from figs/E3/e3-10-exr-side-maxima.py, function side_maxima; fig:dif-exr-side-maxima -->
-<metadata id="m3-figure">{"name": "e3-10-exr-side-maxima", "source": "figs/E3/e3-10-exr-side-maxima.py", "function": "side_maxima", "labels": ["fig:dif-exr-side-maxima"], "sha256": "d3843224e8754d77d8edcbdde449d91b5b3e2e19985a9b8237aa5ba1a26f245d", "sidecar": "9c1231fee45793cb1ae60c0d1becc654dde7b06b317821fb4b151e631928c694", "alt": "A graph against beta over pi from 0 to 3, the vertical axis from minus 2 to 12. The curve tan beta rises in steep branches between dotted asymptotes at 0.5, 1.5 and 2.5. The straight line beta rises from 0 to about 9.4. Apart from the origin, the line meets the branches at two marked points, a little before 1.5 and a little before 2.5."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-exr-side-maxima", "source": "figs/E3/e3-10-exr-side-maxima.py", "function": "side_maxima", "labels": ["fig:dif-exr-side-maxima"], "sha256": "a1d83f3fb7151e823fe2e93c647df6f4d78326a915c6cfe991dfdd2589d36105", "sidecar": "9c1231fee45793cb1ae60c0d1becc654dde7b06b317821fb4b151e631928c694", "alt": "A graph against beta over pi from 0 to 3, the vertical axis from minus 2 to 12. The curve tan beta rises in steep branches between dotted asymptotes at 0.5, 1.5 and 2.5. The straight line beta rises from 0 to about 9.4. Apart from the origin, the line meets the branches at two marked points, a little before 1.5 and a little before 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

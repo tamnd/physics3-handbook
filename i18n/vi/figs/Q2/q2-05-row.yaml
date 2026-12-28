@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-05-row.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'A graph with dots against the number of steps, from 1 to 20. The first dot is at zero. The dots then rise: 0.25 for two steps, 0.42 for three, 0.76 for nine and 0.88 for twenty. They come closer and closer to a dashed line at 1.': 'Đồ thị gồm các chấm theo số bước, từ 1 đến 20. Chấm đầu tiên ở không. Sau đó các chấm đi lên: 0,25 với hai bước, 0,42 với ba bước, 0,76 với chín bước và 0,88 với hai mươi bước. Chúng tới mỗi lúc một gần một đường đứt nét ở 1.'

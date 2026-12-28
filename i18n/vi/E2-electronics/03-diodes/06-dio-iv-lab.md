@@ -11,7 +11,7 @@ Các đường đặc trưng của chương này đều lấy từ bảng thông
 ::: lab lab:dio-iv (Đường đặc trưng của một 1N4148 và của một LED đỏ) {kind=home kit=maker}
 *Mục tiêu.* Đo đường đặc trưng thuận của một 1N4148 và của một LED đỏ từ khoảng $\qty{3}{\mu A}$ đến $\qty{2}{mA}$. Vẽ chúng với dòng điện trên thang logarit, khớp định luật @eq:dio-shockley cho từng điốt, rồi tìm $n$ và $I_\mathrm{S}$ cùng độ bất định của chúng.
 
-*Dụng cụ.* Bo mạch vi điều khiển trong bộ dụng cụ (một Arduino Uno hoặc một bo mạch tương thích), kèm cáp USB và một máy tính. Một bảng cắm và dây nối. Hai điện trở $\qty{1.0}{kΩ}$ và một điện trở $\qty{10}{kΩ}$. Một tụ điện hóa $\qty{100}{\mu F}$ chịu được từ $\qty{10}{V}$ trở lên. Một 1N4148 và một LED đỏ, chẳng hạn TLDR5800. Đồng hồ vạn năng trong bộ dụng cụ. Bạn tự viết chương trình ngắn cho bo mạch: phần cách làm liệt kê các bước của nó.
+*Dụng cụ.* Bo mạch vi điều khiển trong bộ dụng cụ (một Arduino Uno hoặc một bo mạch tương thích), kèm cáp USB và một máy tính. Một bảng cắm và dây nối. Hai điện trở $\qty{1.0}{kΩ}$ và một điện trở $\qty{10}{kΩ}$. Một tụ điện hoá $\qty{100}{\mu F}$ chịu được từ $\qty{10}{V}$ trở lên. Một 1N4148 và một LED đỏ, chẳng hạn TLDR5800. Đồng hồ vạn năng trong bộ dụng cụ. Bạn tự viết chương trình ngắn cho bo mạch: phần cách làm liệt kê các bước của nó.
 
 *Trước khi lắp: làm thử bài thực hành trong đầu.* Đi qua từng bước với các con số thật.
 
@@ -72,6 +72,6 @@ LED đỏ cho $n = 1{,}89 \pm 0{,}02$ và $I_\mathrm{S} = \qty{1.7e-18}{A}$. Đ�
 *Bản ghi của bạn.* Lập các bảng và vẽ đồ thị cho hai điốt của bạn. Cho $n$ và $I_\mathrm{S}$ của từng điốt, kèm độ bất định của $n$. Dùng phép khớp để tìm hiệu điện thế trên mỗi điốt ở $\qty{10}{mA}$ và ở $\qty{20}{mA}$, rồi so sánh với các bảng thông số [@vishay2024diode; @vishay2015redled]. Cuối cùng, kẹp 1N4148 giữa hai ngón tay cho ấm lên, rồi đo lại với $\qty{1.0}{kΩ}$ và $d = 255$. Hiệu điện thế trên nó giảm bao nhiêu, và theo @fig:dio-temperature thì điều đó ứng với nhiệt độ nào?
 
 ::: safety
-Chỉ dùng điện một chiều từ $\qty{9}{V}$ trở xuống, lấy từ pin hoặc từ cổng USB, không bao giờ dùng điện lưới: đây là quy tắc cho mọi bài thực hành của tập này. Trong bài này, nguồn duy nhất là $\qty{5}{V}$ mà bo mạch lấy từ cổng USB của máy tính. Không bao giờ nối thẳng một LED hay một điốt từ một chân, hay từ chân 5V, xuống GND mà không có điện trở. Mắc thẳng vào $\qty{5}{V}$, một LED nhận dòng vượt xa giới hạn của nó (@sec:dio-zener-led), và có thể làm hỏng cả chân bo mạch. Lắp tụ điện hóa với chân âm nối về GND. Rút bo mạch ra trước khi thay đổi mạch.
+Chỉ dùng điện một chiều từ $\qty{9}{V}$ trở xuống, lấy từ pin hoặc từ cổng USB, không bao giờ dùng điện lưới: đây là quy tắc cho mọi bài thực hành của tập này. Trong bài này, nguồn duy nhất là $\qty{5}{V}$ mà bo mạch lấy từ cổng USB của máy tính. Không bao giờ nối thẳng một LED hay một điốt từ một chân, hay từ chân 5V, xuống GND mà không có điện trở. Mắc thẳng vào $\qty{5}{V}$, một LED nhận dòng vượt xa giới hạn của nó (@sec:dio-zener-led), và có thể làm hỏng cả chân bo mạch. Lắp tụ điện hoá với chân âm nối về GND. Rút bo mạch ra trước khi thay đổi mạch.
 :::
 :::

@@ -1,4 +1,4 @@
-// The tests of F6 Chapter 2, part 1. Each method is first tested on simulated data whose answer is known, then on
+// The tests of F6 Chapter 2. Each method is first tested on simulated data whose answer is known, then on
 // the numbers that the text prints, and last on the CMS events of the extract.
 package likelihood
 
@@ -209,4 +209,56 @@ func TestCMS(t *testing.T) {
 	near(t, "Neyman", LevelNeyman(sb), 1.24, 0.005)
 	near(t, "Pearson", LevelPearson(sb), 1.00, 0.005)
 	near(t, "Poisson", LevelPoisson(sb), 0.467, 0.0005)
+}
+
+// region interval
+// The interval where ln L has fallen by 1/2: for a Gaussian peak it is the
+// mean plus or minus sigma/sqrt(n), and for 12 counts and for the 20 decay
+// times of the worked example it is longer above the top than below.
+func TestInterval(t *testing.T) {
+	m := []float64{124.1, 125.9, 123.4, 126.6}
+	lg := func(M float64) float64 { return LogGauss(m, M, 2) }
+	lo, hi := Interval(lg, 125, 0.1, 100, 150)
+	near(t, "Gaussian, below", lo, 124, 1e-9)
+	near(t, "Gaussian, above", hi, 126, 1e-9)
+	lp := func(mu float64) float64 { return LogPoisson(12, mu) }
+	lo, hi = Interval(lp, 12, 0.1, 0, 100)
+	near(t, "12 counts, below", lo, 8.861, 0.0005)
+	near(t, "12 counts, above", hi, 15.805, 0.0005)
+	l0 := func(mu float64) float64 { return LogPoisson(0, mu) }
+	lo, hi = Interval(l0, 0, 0.1, 0, 100)
+	near(t, "0 counts, below", lo, 0, 0)
+	near(t, "0 counts, above", hi, 0.5, 1e-9)
+	times := Times(20, 2.197, rand.New(rand.NewPCG(1, 2197)))
+	tau := Lifetime(times)
+	le := func(x float64) float64 { return LogExp(times, x) }
+	lo, hi = Interval(le, tau, 0.01, 0.01, 50)
+	near(t, "lifetime, below", lo, 1.814, 0.0005)
+	near(t, "lifetime, above", hi, 2.839, 0.0005)
+}
+
+// endregion
+
+// The interval of one count holds the true mean with a probability that
+// jumps up and down at small means and settles near 0.683 at large ones.
+func TestCoverage(t *testing.T) {
+	for _, c := range [][2]float64{{0.5, 0.9098}, {1, 0.5518}, {2, 0.7218}, {3, 0.6161}, {10, 0.6442}} {
+		near(t, "coverage", Coverage(c[0]), c[1], 0.00005)
+	}
+	near(t, "coverage at a large mean", Coverage(2000), 0.683, 0.01)
+}
+
+// The lifetime from 5 decay times is right on average, but the rate 1/tau
+// from the same times is too high by the factor 5/4.
+func TestRateBias(t *testing.T) {
+	r := rand.New(rand.NewPCG(3, 3))
+	const tau, toys = 2.197, 100000
+	var st, sr float64
+	for i := 0; i < toys; i++ {
+		e := Lifetime(Times(5, tau, r))
+		st += e / toys
+		sr += 1 / e / toys
+	}
+	near(t, "mean lifetime", st, tau, 0.01)
+	near(t, "mean rate", sr, 1.25/tau, 0.005)
 }

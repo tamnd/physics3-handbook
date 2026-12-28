@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.44pt" height="137.8pt" viewBox="0 0 382.44 137.8">
 <!-- figure f6-02-newton from figs/F6/f6-02-newton.py, function newt; fig:lik-newton -->
-<metadata id="m3-figure">{"name": "f6-02-newton", "source": "figs/F6/f6-02-newton.py", "function": "newt", "labels": ["fig:lik-newton"], "sha256": "807d43e515804f6c2dddd8c519680ca505466906438a19154cf6babb17265f16", "alt": "Two graphs of the score against the peak position M. (a) From 84 to 98 GeV the score wiggles: positive and high on the left, crossing zero near 90.5 GeV, and negative on the right. Two straight tangent lines start on the curve at 96 GeV and at 92.96 GeV and run down to zero at 92.96 and at 85.27 GeV, where the curve is almost flat. (b) A close view from 90.3 to 90.8 GeV: the curve is almost straight, and a tangent from 90.68 GeV meets zero at 90.46 GeV, beside the crossing at 90.48 GeV."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-newton", "source": "figs/F6/f6-02-newton.py", "function": "newt", "labels": ["fig:lik-newton"], "sha256": "0893e006f3360419dc3f04424d106628220c9532eb9b8579e8418fb6fa9ec138", "alt": "Two graphs of the score against the peak position M. (a) From 84 to 98 GeV the score wiggles: positive and high on the left, crossing zero near 90.5 GeV, and negative on the right. Two straight tangent lines start on the curve at 96 GeV and at 92.96 GeV and run down to zero at 92.96 and at 85.27 GeV, where the curve is almost flat. (b) A close view from 90.3 to 90.8 GeV: the curve is almost straight, and a tangent from 90.68 GeV meets zero at 90.46 GeV, beside the crossing at 90.48 GeV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

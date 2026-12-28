@@ -1,7 +1,7 @@
 ---
 title: Dựng một bó sóng từ các sóng
 source: content/Q1-modern-physics/12-wave-packets/01-wpk-packets.md
-source_hash: "e2c81fa6"
+source_hash: "c0aa7b08"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ e^{ik_1x} + e^{ik_2x} = 2\cos\!\left(\frac{\delta k\,x}{2}\right)e^{i\bar{k}x}, 
 $$ {#eq:wpk-two-waves}
 Sóng nhanh $e^{i\bar{k}x}$ nằm trong một đường bao biến đổi chậm. Mật độ có các đỉnh cách nhau $2\pi/\delta k$, đó là hiện tượng phách của M2 nhưng xảy ra trong không gian (@eq:dsp-two-wave-sum). Hai sóng có số sóng gần nhau cho các phách dài, @fig:wpk-sum-waves (a).
 
-::: figure fig:wpk-sum-waves {fig=q1-12-sum-waves width=1}
+::: figure fig:wpk-sum-waves {fig=q1-12-sum-waves width=1 interactive=wpk-sum}
 Tổng của các sóng phẳng tại $t = 0$; hình vẽ phần thực. (a) Hai sóng cùng biên độ có số sóng chênh nhau $\delta k$. Đường bao (nét đứt) lặp lại sau mỗi khoảng $2\pi/\delta k$. (b) Năm sóng cách nhau $\delta k$, biên độ giảm dần từ sóng ở giữa ra hai bên. Các chớp sóng hẹp hơn, và chúng vẫn lặp lại sau mỗi khoảng $2\pi/\delta k$. Vị trí tính theo đơn vị $2\pi/\delta k$.
 :::
 

@@ -1,0 +1,69 @@
+# Q2, chapter 4, fig:qho-coherent. A Gaussian packet on a spring, let go at the distance d, with the spread s at the
+# start (1: the spread of the lowest state). x is its centre, dx its spread and n the mean number of steps.
+inputs:
+  - key: t
+    label:
+      en: "Time, in periods"
+      vi: "Thời gian, tính bằng chu kì"
+    min: 0
+    max: 1
+    step: 0.025
+    start: 0
+  - key: d
+    label:
+      en: "Start of the centre, in x₀"
+      vi: "Vị trí đầu của tâm, tính bằng x₀"
+    min: 0
+    max: 4
+    step: 0.25
+    start: 3
+  - key: s
+    label:
+      en: "Spread at the start (1: lowest state)"
+      vi: "Độ tản mạn lúc đầu (1: trạng thái thấp nhất)"
+    min: 0.5
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: x
+    label:
+      en: "Centre, in x₀"
+      vi: "Tâm, tính bằng x₀"
+    digits: 2
+  - key: dx
+    label:
+      en: "Spread, in x₀"
+      vi: "Độ tản mạn, tính bằng x₀"
+    digits: 2
+  - key: n
+    label:
+      en: "Mean number of steps"
+      vi: "Số bậc trung bình"
+    digits: 2
+say:
+  rest:
+    en: "This is the lowest state. It has one energy, and nothing moves."
+    vi: "Đây là trạng thái thấp nhất. Nó có một năng lượng duy nhất, và không có gì chuyển động."
+  swings:
+    en: "The hill swings like the ball and keeps its shape. This is a coherent state."
+    vi: "Ngọn đồi dao động như quả bóng và giữ nguyên hình dạng. Đây là một trạng thái kết hợp."
+  breathes:
+    en: "The centre stays, and the packet gets wider and narrower, two times in a period."
+    vi: "Tâm đứng yên, còn bó sóng lúc rộng ra lúc hẹp lại, hai lần trong một chu kì."
+  both:
+    en: "The centre swings like the ball, and the width changes, two times in a period."
+    vi: "Tâm dao động như quả bóng, còn bề rộng thay đổi, hai lần trong một chu kì."
+checks:
+  - in: {}
+    out: {x: 3, dx: 0.7071067811865475, n: 4.5, say: swings}
+  - in: {t: 0.25}
+    out: {x: 0, dx: 0.7071067811865475, n: 4.5, say: swings}
+  - in: {t: 0.5, d: 2}
+    out: {x: -2, dx: 0.7071067811865475, n: 2, say: swings}
+  - in: {d: 0}
+    out: {x: 0, dx: 0.7071067811865475, n: 0, say: rest}
+  - in: {t: 0.25, d: 0, s: 0.5}
+    out: {x: 0, dx: 1.414213562373095, n: 0.5625, say: breathes}
+  - in: {t: 0.125, d: 4, s: 2}
+    out: {x: 2.828427124746, dx: 1.0307764064044151, n: 8.5625, say: both}

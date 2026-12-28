@@ -1,7 +1,7 @@
 ---
 title: Hệ thức Heisenberg
 source: content/Q1-modern-physics/12-wave-packets/03-wpk-heisenberg.md
-source_hash: "0bf7e345"
+source_hash: "14d629d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ p_y \approx p\sin\theta_1 = \frac{h}{\lambda}\,\frac{\lambda}{a} = \frac{h}{a}, 
 $$ {#eq:wpk-slit}
 Khe hẹp hơn xác định $y$ tốt hơn nhưng làm động lượng trải rộng hơn. Bước sóng bị triệt tiêu, nên cùng một quy tắc đúng cho electron, neutron và photon.
 
-::: figure fig:wpk-single-slit {fig=q1-12-single-slit width=1}
+::: figure fig:wpk-single-slit {fig=q1-12-single-slit width=1 interactive=wpk-slit}
 Một khe hẹp có độ rộng $a$. (a) Một sóng phẳng của các hạt có động lượng $p$ đi qua khe và toả ra. Hình nhiễu xạ trên màn có các chỗ tối đầu tiên ở góc $\theta_1$, với $\sin\theta_1 = \lambda/a$. (b) Một hạt đi tới mép của đỉnh trung tâm có động lượng $p_y = p\sin\theta_1 = h/a$ theo bề rộng của khe.
 :::
 

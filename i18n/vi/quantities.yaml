@@ -608,6 +608,22 @@ Rayleigh angle of an opening: góc Rayleigh của một lỗ mở
 half-angle of the cone of an objective: nửa góc mở của nón ánh sáng vào vật kính
 refractive index between the object and the objective: chiết suất giữa vật và vật kính
 distance between two lights: khoảng cách giữa hai ngọn đèn
+field behind a screen: trường phía sau một màn chắn
+field behind the complementary screen: trường phía sau màn chắn bù
+field with no screen: trường khi không có màn chắn
+height of a zero on a wall: độ cao của một điểm không trên tường
+radius of a ring of a round hole: bán kính của một vành trong lỗ tròn
+radius of a cut between Fresnel zones: bán kính của đường ranh giới giữa các đới Fresnel
+radius of the first Fresnel zone: bán kính của đới Fresnel thứ nhất
+distance from the rim of a round hole to a point on its axis: khoảng cách từ mép lỗ tròn đến một điểm trên trục của nó
+irradiance of the open beam: độ rọi năng lượng của chùm sáng khi không bị chắn
+irradiance at a point on the axis: độ rọi năng lượng tại một điểm trên trục
+number of open zones of a zone plate: số đới để hở của bản đới Fresnel
+Fresnel integral of the cosine: tích phân Fresnel của hàm cosin
+Fresnel integral of the sine: tích phân Fresnel của hàm sin
+distance across the strips at an edge: khoảng cách theo phương vuông góc với các dải ở một mép
+value of w at the edge of a screen: giá trị của w tại mép màn chắn
+distance between the gaps of the same order on the two sides: khoảng cách giữa hai vân tối cùng bậc ở hai bên
 
 # A1 Astronomy
 
@@ -1467,3 +1483,10 @@ energy in steps of the oscillator: năng lượng tính theo bậc của dao đ�
 levels of the oscillator: các mức của dao động tử
 turning distance of a ball on a spring: khoảng cách quay lui của quả bóng trên lò xo
 chance to be beyond the turning points: xác suất ở ngoài các điểm quay lui
+distance by which a state is moved: khoảng cách mà trạng thái được dời đi
+number that belongs to a coherent state: số đặc trưng cho một trạng thái kết hợp
+mean number of steps of an oscillator: số bậc trung bình của dao động tử
+anharmonicity of a molecule: độ phi điều hoà của phân tử
+depth of the well of a molecule: độ sâu của giếng thế của phân tử
+constant in the exponent of the Morse well: hằng số ở số mũ của giếng Morse
+factor of the frequency for a heavier isotope: thừa số của tần số đối với đồng vị nặng hơn

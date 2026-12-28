@@ -1,0 +1,9 @@
+# The labels of figs/M3/m3-05-opening.py in Vietnamese.
+'source': 'nguồn'
+'gold foil': 'lá vàng'
+'microscope': 'kính hiển vi'
+'screen': 'màn'
+'(a)~the apparatus': '(a)~thiết bị'
+'nucleus': 'hạt nhân'
+'(b)~paths past one nucleus': '(b)~các đường đi qua gần một hạt nhân'
+'Two panels. (a) A sketch from above: a lead block on the left sends a straight beam to a thin foil in the middle. A dashed circle round the foil is the track of a microscope with a screen in front of it, set at an angle Theta from the beam. (b) Straight lines come in from the left at different heights and bend away from a dot, the nucleus. The line that comes in closest turns back almost the way it came; lines far away hardly bend.': 'Hai ô. (a) Hình vẽ nhìn từ trên: một khối chì bên trái phát một chùm thẳng đến một lá mỏng ở giữa. Một đường tròn nét đứt quanh lá là đường đi của một kính hiển vi có màn ở phía trước, đặt ở góc Theta so với chùm. (b) Các đường thẳng đi vào từ bên trái ở các độ cao khác nhau và cong ra xa một chấm, hạt nhân. Đường đi vào gần nhất quay ngược lại gần như theo đường cũ; các đường ở xa hầu như không cong.'
