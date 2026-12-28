@@ -1,0 +1,71 @@
+# Chapter 7, fig:ham-maps. A square of states of the oscillator H = (p^2 + q^2)/2, side 0.4 about q = 1, p = 0,
+# carried by n steps of the length h (sec:ham-leapfrog). The slider m picks the method: 0 Euler's method, 1 symplectic
+# Euler, 2 the leapfrog. The readout gives the area of the square and the energy of its centre over the energy at the
+# start, q^2 + p^2, both to three decimals. Euler's method multiplies both by 1 + h^2 a step, 6.11 after 21 steps of
+# 0.3 as in fig:ham-maps; symplectic Euler keeps q^2 + p^2 - h q p = 1 for the centre; the leapfrog keeps
+# q^2 + p^2/(1 - h^2/4) = 1, so its energy lies between 1 - h^2/4 and 1. The say is coarse for Euler's method, mid
+# for symplectic Euler and fine for the leapfrog. The check values come from the same steps in Python.
+inputs:
+  - key: m
+    label:
+      en: "Method: 0 Euler, 1 symplectic Euler, 2 leapfrog"
+      vi: "Phương pháp: 0 Euler, 1 Euler symplectic, 2 nhảy cóc"
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: h
+    label:
+      en: "Step <var>h</var>"
+      vi: "Bước <var>h</var>"
+    min: 0.1
+    max: 1
+    step: 0.1
+    start: 0.3
+  - key: n
+    label:
+      en: "Number of steps <var>n</var>"
+      vi: "Số bước <var>n</var>"
+    min: 0
+    max: 30
+    step: 1
+    start: 21
+readout:
+  - key: area
+    label:
+      en: "area of the square"
+      vi: "diện tích hình vuông"
+    digits: 3
+  - key: energy
+    label:
+      en: "energy of the centre, E/E<sub>0</sub>"
+      vi: "năng lượng của tâm, E/E<sub>0</sub>"
+    digits: 3
+say:
+  coarse:
+    en: "Euler's method multiplies the area by 1 + h² at each step, and the energy of the centre by the same factor. The square spirals outwards and grows, and with long steps or many of them it leaves the plot."
+    vi: "Mỗi bước, phương pháp Euler nhân diện tích lên 1 + h² lần, và năng lượng của tâm cũng tăng đúng chừng ấy lần. Hình vuông vừa lớn dần vừa xoắn ốc ra xa, và với bước dài hay nhiều bước, nó ra khỏi hình vẽ."
+  mid:
+    en: "Symplectic Euler keeps the area 0.16 at every step. The centre goes round the tilted ellipse q² + p² − hqp = 1, so its energy swings but does not grow."
+    vi: "Euler symplectic giữ diện tích bằng 0,16 ở mọi bước. Tâm đi vòng quanh elip nghiêng q² + p² − hqp = 1, nên năng lượng của nó dao động lên xuống nhưng không tăng dần."
+  fine:
+    en: "The leapfrog keeps the area 0.16 too. The centre stays on an ellipse as wide as the circle but flatter, so its energy stays between 1 − h²/4 and 1."
+    vi: "Phương pháp nhảy cóc cũng giữ diện tích bằng 0,16. Tâm nằm trên một elip rộng bằng đường tròn nhưng dẹt hơn, nên năng lượng của nó luôn ở giữa 1 − h²/4 và 1."
+checks:
+  # the start, Euler's method with 21 steps of 0.3, as in fig:ham-maps (a)
+  - in: {}
+    out: {area: 0.977, energy: 6.109, say: coarse}
+  - in: {m: 1}
+    out: {area: 0.16, energy: 0.988, say: mid}
+  - in: {m: 2}
+    out: {area: 0.16, energy: 1, say: fine}
+  - in: {m: 0, h: 0.1, n: 10}
+    out: {area: 0.177, energy: 1.105, say: coarse}
+  - in: {m: 1, h: 0.5, n: 3}
+    out: {area: 0.16, energy: 1.105, say: mid}
+  - in: {m: 2, h: 1, n: 1}
+    out: {area: 0.16, energy: 0.813, say: fine}
+  - in: {m: 2, h: 1, n: 6}
+    out: {area: 0.16, energy: 1, say: fine}
+  - in: {m: 0, h: 1, n: 30}
+    out: {area: 171798691.84, energy: 1073741824, say: coarse}

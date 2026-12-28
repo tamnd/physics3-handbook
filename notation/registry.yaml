@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the position, or the angle of the pendulum'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the width that is left when the shadow is taken away'
@@ -670,6 +673,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the angle by which one leapfrog step turns the state of the oscillator'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the angle from the axis $z$'
@@ -756,6 +762,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the order of a symplectic method'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance from the axis to the point where the force acts, in m'
@@ -1365,6 +1374,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the Hamiltonian, the energy as a function of $q$ and $p$'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the height of a resonance'
@@ -1772,6 +1784,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the angular frequency of the oscillator'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the angular frequency'
@@ -1802,6 +1817,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: '$1 - h^2/4$, the factor of $q^2$ in the shadow of the oscillator'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a side of a box; elsewhere the speed of light'
@@ -2520,6 +2538,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the matrix of one leapfrog step on the oscillator'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the total mass of a system, in kg'
@@ -2754,6 +2775,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the damping rate of the oscillator with friction'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the factor between the two parts across the state, at the limit'
@@ -3165,6 +3189,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the momentum, equal to the velocity for a unit mass'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the momentum of the particle'
@@ -4027,6 +4054,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: '$1 - h^2/2$, the diagonal of $M$'
       # E2 chapter 4, Transistors
       - scope: E2/04-transistors
         meaning: 'the voltage gain of a stage, $v_\mathrm{out}/v_\mathrm{in}$'
@@ -5184,6 +5214,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the step in time'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
@@ -5791,6 +5824,10 @@ symbols:
     meaning: the normal coordinate of mode n
     concept: mode-superposition
     volume: M2
+    local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the computed position after $n$ steps'
   - latex: 'E_n'
     macro: 'E_n'
     meaning: the energy of mode n
@@ -6498,6 +6535,9 @@ symbols:
     meaning: the Jacobian determinant of a change of coordinates
     volume: F3
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the matrix of the derivatives of a map of the phase plane'
       - scope: B1/02-running-and-jumping
         meaning: the impulse of the ground force over the push
       # F4 chapter 2, Contour integration
@@ -10012,6 +10052,9 @@ symbols:
     meaning: 'the luminous efficiency function of the eye'
     volume: E3
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the potential energy'
       # F4 chapter 5, The Laplace transform
       - scope: F4/05-laplace
         meaning: 'the transform of a voltage $v(t)$'
@@ -10513,6 +10556,10 @@ symbols:
     macro: 'a(x)'
     meaning: 'the amplitude that a screen lets through at the height $x$'
     volume: F4
+    local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the acceleration, $-V''(q)$'
   - latex: '\omega_\mathrm{s}'
     macro: '\omega_\mathrm{s}'
     meaning: 'the angular sampling rate $2\pi/T_\mathrm{s}$'
@@ -12373,6 +12420,19 @@ symbols:
   - latex: '\mathbf{a}_\mathrm{GR}'
     macro: '\mathbf{a}_\mathrm{GR}'
     meaning: 'the acceleration from relativity'
+    volume: F5
+  # F5 chapter 7, Hamiltonian integrators
+  - latex: 'p_n'
+    macro: 'p_n'
+    meaning: 'the computed momentum after $n$ steps'
+    volume: F5
+  - latex: 'p_{n+1/2}'
+    macro: 'p_{n+1/2}'
+    meaning: 'the momentum after the first half kick of a leapfrog step'
+    volume: F5
+  - latex: '\tilde H'
+    macro: '\tilde H'
+    meaning: 'the shadow Hamiltonian'
     volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'

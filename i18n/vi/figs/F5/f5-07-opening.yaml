@@ -1,0 +1,8 @@
+# The labels of figs/F5/f5-07-opening.py in Vietnamese.
+'$a\;(\mathrm{au})$': '$a\;(\mathrm{au})$'
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
+'leapfrog': 'nhảy cóc'
+'RK4': 'RK4'
+'(a)~the size of the orbit': '(a)~kích thước quỹ đạo'
+'(b)~the error of the energy': '(b)~sai số của năng lượng'
+'Two panels, both with the years across on a logarithmic scale from 1 to 10 thousand. Left: the semi-major axis a in au, from 0.3 to 1.1. An accent line labelled leapfrog runs flat at 1 across the whole width. A black line labelled RK4 starts on it, bends down slowly after about a hundred years, falls to about 0.93 at a thousand years and 0.74 at two thousand, then drops steeply and ends near 0.42 at a little over two thousand. Right: the largest error of the energy in each year, from 10 to the -5 to 10, on a logarithmic scale. A black line labelled RK4 rises straight from about 5 times 10 to the -5 at one year to about 1 near two thousand years and ends there. An accent line labelled leapfrog runs flat just below 10 to the -3 across the whole width.': 'Hai hình, cả hai có trục ngang là số năm trên thang logarit từ 1 đến 10 nghìn. Bên trái: bán trục lớn a tính bằng au, từ 0,3 đến 1,1. Một đường màu nhấn có nhãn nhảy cóc nằm ngang ở mức 1 suốt chiều rộng. Một đường đen có nhãn RK4 lúc đầu trùng với nó, cong xuống chậm sau khoảng một trăm năm, còn khoảng 0,93 ở một nghìn năm và 0,74 ở hai nghìn năm, rồi lao dốc và dừng lại gần 0,42 ở hơn hai nghìn năm một chút. Bên phải: sai số lớn nhất của năng lượng trong mỗi năm, từ 10 mũ −5 đến 10, trên thang logarit. Một đường đen có nhãn RK4 đi lên thẳng từ khoảng 5 nhân 10 mũ −5 ở năm đầu tiên tới khoảng 1 gần hai nghìn năm và dừng ở đó. Một đường màu nhấn có nhãn nhảy cóc nằm ngang ngay dưới 10 mũ −3 suốt chiều rộng.'
