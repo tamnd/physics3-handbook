@@ -11898,6 +11898,50 @@ symbols:
     macro: 's^2'
     meaning: 'the spacetime interval between two events, $c^2\Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2$'
     volume: R1
+  # R1 Special Relativity, chapter 7
+  - latex: 'x^\mu'
+    macro: 'x^\mu'
+    meaning: 'the coordinates of an event, $(ct, x, y, z)$, with $\mu = 0, 1, 2, 3$'
+    volume: R1
+  - latex: '\Lambda^\mu{}_\nu'
+    macro: '\Lambda^\mu{}_\nu'
+    meaning: 'the matrix of a Lorentz transformation, acting on four-vectors'
+    volume: R1
+  - latex: 'A^\mu'
+    macro: 'A^\mu'
+    meaning: 'the components of a four-vector $A$'
+    concept: four-vector
+    volume: R1
+  - latex: '\eta_{\mu\nu}'
+    macro: '\eta_{\mu\nu}'
+    meaning: 'the Minkowski metric, $\mathrm{diag}(1, -1, -1, -1)$'
+    concept: minkowski-metric
+    volume: R1
+  - latex: 'A \cdot B'
+    macro: 'A \cdot B'
+    meaning: 'the scalar product of two four-vectors, $\eta_{\mu\nu} A^\mu B^\nu$'
+    volume: R1
+  - latex: 'A_\mu'
+    macro: 'A_\mu'
+    meaning: 'the components of a four-vector with the index lowered, $\eta_{\mu\nu} A^\nu$'
+    volume: R1
+  - latex: "e'_0"
+    macro: "e'_0"
+    meaning: "the four-vector from the origin to the first mark on the $ct'$ axis of the frame $S'$, of norm 1"
+    volume: R1
+  - latex: "e'_1"
+    macro: "e'_1"
+    meaning: "the four-vector from the origin to the first mark on the $x'$ axis of the frame $S'$, of norm $-1$"
+    volume: R1
+  - latex: 'U^\mu'
+    macro: 'U^\mu'
+    meaning: 'the four-velocity of a body, $dx^\mu/d\tau$'
+    concept: four-velocity
+    volume: R1
+  - latex: '\gamma_u'
+    macro: '\gamma_u'
+    meaning: 'the Lorentz factor of a body that moves at the speed $u$'
+    volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
     macro: 'E_\text{th}'
