@@ -12,10 +12,10 @@ import numpy as np
 from phb.figlib import figure
 from phb.figlib import style
 
-H = 1.0
+H = 1.25
 TIP = 0.95
 TOP_Y = 0.7
-XT, YT = 2.0, 1.85
+XT, YT = 2.15, 2.1
 
 ALT = ("A diver stands on the end of a diving board with her arms up, ready to leave it. The sign of her centre of "
        "mass, a circle in four quarters, has an open arrow from it that points up and to the right, marked v. A "
@@ -41,4 +41,4 @@ def predict(c):
     open_arrow(c, tuple(p), tuple(q))
     c.label(tuple((p + q) / 2 + 0.1 * np.array([u[1], -u[0]])), "v", pos="right", gap=3)
     body(c, (XT + 0.05, YT + 0.02), H, *TUCK, mark=False)
-    c.label((XT + 0.3, YT + 0.05), "?", pos="right")
+    c.label((XT + 0.4, YT + 0.1), "?", pos="right")

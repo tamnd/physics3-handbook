@@ -45,7 +45,7 @@ assert f"{SS_X:.1f}" == "2.0" and f"{SS_D - SS_X:.1f}" == "1.5"
 assert f"{SS_M2 * SS_D:.0f}" == "140" and f"{SS_M1 + SS_M2:.0f}" == "70"
 assert abs(SS_M1 * SS_X - SS_M2 * (SS_D - SS_X)) < 1e-9 and f"{SS_M1 * SS_X:.0f}" == "60"
 assert f"{cm((1.0, 1.0), (0.0, SS_D)):.2f}" == "1.75"                         # equal masses: the middle
-SS_MB = 10.0                                                                   # a board of 10 kg, its centre in the middle
+SS_MB = 10.0                                                                   # a board of 10 kg, at its middle
 SS_XB = cm((SS_M1, SS_M2, SS_MB), (0.0, SS_D, SS_D / 2))
 assert f"{SS_MB * SS_D / 2:.1f}" == "17.5" and f"{SS_M1 + SS_M2 + SS_MB:.0f}" == "80"
 assert f"{SS_XB:.2f}" == "1.97" and f"{100 * (SS_X - SS_XB):.0f}" == "3"
@@ -112,27 +112,28 @@ def _u(a):
     return np.array([math.cos(math.radians(a)), math.sin(math.radians(a))])
 
 
-def pose(h, trunk, thigh, shin, arm):
+def pose(h, trunk, thigh, shin, arm, reach=0.32):
     """The joints of a stick person of height h with the hip at (0, 0). Each angle (degrees, 0 to the right, 90
     up) is the direction of a segment: trunk from the hip to the neck, thigh from the hip to the knee, shin from the
-    knee to the foot, arm from the shoulder to the hand. Gives back (joints, centre of mass)."""
+    knee to the foot, arm from the shoulder to the hand; reach is the length of the arm as a part of h (shorter in
+    a tuck, where the elbows bend). Gives back (joints, centre of mass)."""
     hip = np.zeros(2)
     neck = hip + 0.30 * h * _u(trunk)
     head = neck + 0.08 * h * _u(trunk)
     knee = hip + 0.25 * h * _u(thigh)
     foot = knee + 0.25 * h * _u(shin)
     sh = hip + 0.26 * h * _u(trunk)
-    hand = sh + 0.32 * h * _u(arm)
+    hand = sh + reach * h * _u(arm)
     j = {"hip": hip, "neck": neck, "head": head, "knee": knee, "foot": foot, "shoulder": sh, "hand": hand}
     mid = {"head": head, "trunk": (hip + neck) / 2, "thigh": (hip + knee) / 2, "shin": (knee + foot) / 2,
            "arm": (sh + hand) / 2}
     return j, sum(SEG[k] * mid[k] for k in SEG)
 
 
-def body(c, at, h, trunk, thigh, shin, arm, mark=True, color="ink"):
+def body(c, at, h, trunk, thigh, shin, arm, reach=0.32, mark=True, color="ink"):
     """Draw the stick person of pose(...) placed so that its centre of mass is at `at`, with the sign of the centre
     of mass there (mark=True). Gives back the joints, moved."""
-    j, g = pose(h, trunk, thigh, shin, arm)
+    j, g = pose(h, trunk, thigh, shin, arm, reach)
     d = np.asarray(at, float) - g
     j = {k: v + d for k, v in j.items()}
     hr = 0.065 * h
@@ -144,11 +145,11 @@ def body(c, at, h, trunk, thigh, shin, arm, mark=True, color="ink"):
     return j
 
 
-# the poses of a forward dive, (trunk, thigh, shin, arm) in degrees: each is a standing pose (front to the right)
-# turned clockwise, by 0, 80, 150 and 168 degrees
+# the poses of a forward dive, (trunk, thigh, shin, arm) in degrees, and the reach of the arm in the tuck:
+# each is a standing pose (front to the right) turned clockwise, by 0, 80, 100 and 168 degrees
 TAKEOFF = (90, 268, 270, 55)
 PIKE = (10, -50, -50, -35)
-TUCK = (-60, -90, 100, 150)
+TUCK = (-10, -50, 170, -143, 0.22)   # the hands hold the shins
 ENTRY = (-78, 102, 102, -78)
 
 

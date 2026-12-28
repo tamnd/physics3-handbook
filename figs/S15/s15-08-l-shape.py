@@ -17,12 +17,13 @@ from phb.figlib import style
 
 OUT = [(0, 0), (L_L, 0), (L_L, L_W), (L_W, L_W), (L_W, L_L), (0, L_L)]
 
-ALT = ("Two panels. (a) An L shape of card on x and y axes from O, the outer corner. A dashed line cuts it into an "
-       "upright, marked A, and the rest of the foot, marked B. Each part has a dot at its centre, and a thin dashed "
-       "line joins the dots. The sign of a centre of mass, a circle in four quarters, sits on this line in the gap "
-       "between the arms, outside the card. The upright is marked 20 cm long, and the end of the foot 4 cm "
-       "wide. (b) The same card hangs from a pin at the top of its upright, turned so that its foot is low on the right. A thread with a small "
-       "weight hangs straight down from the pin, past the card, and passes through the sign of the centre of mass.")
+ALT = ("Two panels. (a) An L shape of card on x and y axes from O, the outer corner. A dashed line cuts it into "
+       "an upright, marked A, and the rest of the foot, marked B. Each part has a dot at its centre, and a thin "
+       "dashed line joins the dots. The sign of a centre of mass, a circle in four quarters, sits on this line "
+       "in the gap between the arms, outside the card. The upright is marked 20 cm long, and the end of the foot "
+       "4 cm wide. (b) The same card hangs from a pin at the top of its upright, turned so that its foot is low "
+       "on the right. A thread with a small weight hangs straight down from the pin, past the card, and passes "
+       "through the sign of the centre of mass.")
 
 
 @figure("s15-08-l-shape", size=(4.7, 2.6), panels=2, ratios=(1.0, 1.0), alt=ALT)

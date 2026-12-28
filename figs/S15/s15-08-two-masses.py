@@ -15,10 +15,11 @@ L = 1.2                        # the length of the rod, m
 YA = -0.72                     # the height of the x axis
 
 ALT = ("A horizontal rod with a small block near its left end, marked 1.0 kg below it, and a larger block near "
-       "its right end, marked 3.0 kg below it. A small triangle under the rod holds it up, and the sign of a centre of mass, a "
-       "circle in four quarters, sits on the rod above the triangle, marked x cm. Above the rod, the distance from "
-       "the small block to the sign is marked 0.60 m, and from the sign to the large block 0.20 m. Below, an x "
-       "axis starts at O, the left end of the rod, with ticks every 0.20 m up to 1.20 m.")
+       "its right end, marked 3.0 kg below it. A small triangle under the rod holds it up, and the sign of a "
+       "centre of mass, a circle in four quarters, sits on the rod above the triangle, marked x cm. Above the "
+       "rod, the distance from the small block to the sign is marked 0.60 m, and from the sign to the large "
+       "block 0.20 m. Below, an x axis starts at O, the left end of the rod, with ticks every 0.20 m up to 1.20 "
+       "m.")
 
 
 @figure("s15-08-two-masses", size=(4.2, 1.75), alt=ALT)

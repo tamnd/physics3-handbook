@@ -13,14 +13,14 @@ from phb.figlib import style
 H = 1.25                       # the height of the diver
 TIP = 0.95                     # the end of the board
 TOP_Y = 0.7                    # the top of the board
-XT, YT = 1.95, 2.1            # the top of the parabola
-X_PIKE, X_ENTRY = 1.38, 3.5
+XT, YT = 2.15, 2.1            # the top of the parabola
+X_PIKE, X_ENTRY = 1.45, 3.8
 
 ALT = ("A diver on a parabola over water. On the left she stands on the end of a diving board with her arms up. "
-       "Then she bends at the hips with straight legs, then she is folded into a tuck at the top of the curve, and "
-       "near the water she is straight and head down, with her arms over her head. Each pose has the sign of a "
-       "centre of mass, a circle in four quarters, and all the signs lie on one dashed curve. The first sign is "
-       "marked centre of mass.")
+       "Then she bends at the hips with straight legs, then she is folded into a tuck at the top of the curve, "
+       "and near the water she is straight and head down, with her arms over her head. Each pose has the sign of "
+       "a centre of mass, a circle in four quarters, and all the signs lie on one dashed curve. The first sign "
+       "is marked centre of mass.")
 
 
 @figure("s15-08-opening", size=(5.0, 2.5), alt=ALT)
