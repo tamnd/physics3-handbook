@@ -1597,6 +1597,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the multiplier of a constraint'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the local wavelength in a potential'
@@ -4637,6 +4640,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the scale of a catenary'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the width of a barrier'
@@ -5356,6 +5362,9 @@ symbols:
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the step of a grid in time'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the time between the same events on two clocks of a frame in which that clock moves'
@@ -6217,6 +6226,10 @@ symbols:
   - latex: 'q_k'
     meaning: 'the $k$th of $n$ repeated readings'
     volume: F2
+    local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the place at step $k$ of a grid path'
   - latex: '\bar{q}'
     meaning: 'the mean of repeated readings'
     volume: F2
@@ -6823,6 +6836,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the function whose time derivative is added to $\mathcal{L}$'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the coefficient of finesse, $4R/(1 - R)^2$'
@@ -8683,6 +8699,10 @@ symbols:
     macro: 'E_\mathrm{d}'
     meaning: 'the dark level of a fit to the readings of a light sensor'
     volume: E3
+    local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the quantity that the leapfrog keeps for an oscillator'
   - latex: 'E_\mathrm{r}'
     macro: 'E_\mathrm{r}'
     meaning: 'the illuminance of the room light'
@@ -10256,6 +10276,10 @@ symbols:
   - latex: '\varepsilon_\hbar'
     macro: '\varepsilon_\hbar'
     meaning: 'the bend that changes the action by $\hbar$'
+    volume: M3
+  - latex: 'S_\mathrm{d}'
+    macro: 'S_\mathrm{d}'
+    meaning: 'the discrete action of a grid path'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
