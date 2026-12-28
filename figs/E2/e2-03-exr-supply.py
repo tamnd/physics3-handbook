@@ -6,7 +6,7 @@ regulator that gives 5.0 V at 200 mA to its load as long as its input stays abov
 
 import math
 
-from _e2_01 import black_box
+from _e2_01 import black_box, diode
 from _e2_02 import ac_source
 from _e2_03 import bridge_block
 
@@ -41,7 +41,7 @@ def supply(c):
         c.path([(x, 0.3), (x, 1.1)], color="ink", width=0.9)
     coil(c, 0.9, 0.38, 1.02, right=False)
     c.label((0.95, 1.3), r"9.0\ \mathrm{V}", pos="above", size="footnotesize")
-    top, bot, plus, minus = bridge_block(c, 1.4, 0.35, s=0.7)
+    top, bot, plus, minus = bridge_block(c, diode, 1.4, 0.35, s=0.7)
     ph.wire(c, [(0.9, 1.02), (0.9, 1.3), (1.2, 1.3), (1.2, top[1]), top])
     ph.wire(c, [(0.9, 0.38), (0.9, 0.1), (1.2, 0.1), (1.2, bot[1]), bot])
     ph.wire(c, [plus, (2.3, plus[1]), (2.3, 1.3), (3.2, 1.3)])

@@ -23,11 +23,11 @@ ALT = ("A graph of the forward voltage of a small diode, from 0.2 to 1.0 volt, a
 
 @figure("e2-03-temperature", size=(4.8, 2.3), alt=ALT)
 def temperature(c):
-    f = ph.Frame(c, (-40, 150), (0.2, 1.0), box=(0, 0, 3.4, 1.9))
+    f = ph.Frame(c, (-40, 150), (0.1, 1.0), box=(0, 0, 3.4, 1.9))
     f.axes("T", r"V_\mathrm{D}", r"{}^\circ C", "V", xticks=[-40, 0, 25, 50, 100, 150],
            xticklabels=["-40", "0", "25", "50", "100", "150"], yticks=[0.2, 0.4, 0.6, 0.8, 1.0],
            yticklabels=["0.2", "0.4", "0.6", "0.8", "1.0"])
-    c.path([f(25, 0.2), f(25, 1.0)], color="muted", width=style.CTRL, dash="dotted")
+    c.path([f(25, 0.1), f(25, 1.0)], color="muted", width=style.CTRL, dash="dotted")
     for k in range(4):
         f.curve(lambda t, k=k: temp_line(k, t), -40, 150, color="accent" if k == 1 else "ink",
                 width=style.CURVE if k == 1 else style.VECTOR, n=2)

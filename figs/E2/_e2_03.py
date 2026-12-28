@@ -137,11 +137,11 @@ def sketch(c, x0: float, y0: float, w: float, h: float, f, lo: float, hi: float,
     c.path([at(k / n, f(k / n)) for k in range(n + 1)], color=color, width=style.VECTOR)
 
 
-def bridge_block(c, x0: float, y0: float, s: float = 0.7, color: str = "ink"):
+def bridge_block(c, diode, x0: float, y0: float, s: float = 0.7, color: str = "ink"):
     """The block of a bridge rectifier: a square of side s with its lower left corner at (x0, y0) and a small diode
     inside that points up, the two terminals of the AC on its left side and the + and - terminals on its right side.
-    Gives back the points (ac_top, ac_bottom, plus, minus) of the four terminals."""
-    from _e2_01 import diode
+    diode is the drawer of _e2_01, passed in by the figure. Gives back the points (ac_top, ac_bottom, plus, minus)
+    of the four terminals."""
 
     c.path([(x0, y0), (x0 + s, y0), (x0 + s, y0 + s), (x0, y0 + s)], color=color, width=0.9, closed=True)
     m = x0 + s / 2

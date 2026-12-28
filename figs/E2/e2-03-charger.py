@@ -41,11 +41,9 @@ def coil(c, x: float, y0: float, y1: float, n: int = 4, right: bool = True):
 
 @figure("e2-03-charger", size=(FULL, 2.1), alt=ALT)
 def charger(c):
-    ac_source(c, (0, Y - 0.4), (0, Y + 0.4), None)
-    c.label((0, Y - 0.4), r"230\ \mathrm{V}", pos="below", size="footnotesize")
-    ph.wire(c, [(0, Y + 0.4), (0, Y + 0.55), (0.25, Y + 0.55), (0.25, Y)])
-    ph.wire(c, [(0, Y - 0.4), (0, Y - 0.55), (0.25, Y - 0.55), (0.25, Y)])
-    ph.wire(c, [(0.25, Y), (0.45, Y)])
+    # one line for each pair of wires, as in any block diagram: the mains come in at the plug on the left
+    ac_source(c, (-0.25, Y), (0.45, Y), r"230\ \mathrm{V}", side=-1)
+    c.point((-0.25, Y), hollow=True, r=2.0)
     black_box(c, 0.45, Y - 0.3, 1.45, Y + 0.3, "bridge, C")
     ph.wire(c, [(1.45, Y), (1.8, Y)])
     black_box(c, 1.8, Y - 0.3, 2.6, Y + 0.3, "switch")

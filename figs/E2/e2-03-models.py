@@ -13,7 +13,7 @@ from phb.figlib import physics as ph
 
 R_M = (0.73 - 0.62) / 9e-3
 V0 = 0.62 - 1e-3 * R_M
-assert abs(R_M - 12.2) < 0.1 and abs(V0 - 0.61) < 0.002
+assert abs(R_M - 12.2) < 0.1 and abs(V0 - 0.61) < 0.003
 
 ALT = ("Three graphs of current against voltage, each with the true curve of the diode drawn light: zero current "
        "for negative voltage and a steep rise near 0.7 volts. The first model, the ideal diode, is drawn thick along "

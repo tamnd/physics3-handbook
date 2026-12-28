@@ -57,8 +57,9 @@ def bar(c, w: float, h: float, ends: tuple[str, str] | None, crossing: bool, fie
         c.arrow((b - 0.03, Y1 + 0.14), (a + 0.03, Y1 + 0.14), color="ink", width=style.VECTOR)
         c.label((m, Y1 + 0.14), r"\mathbf{E}", pos="above", size="footnotesize")
     if crossing:
-        c.arrow((m + 0.3, Y0 + 0.2), (m - 0.3, Y0 + 0.2), color="accent", width=style.VECTOR)
-        c.arrow((m - 0.3, Y1 - 0.2), (m + 0.3, Y1 - 0.2), color="ink", width=style.VECTOR)
+        # between the rows of signs: electrons to the left, holes to the right
+        c.arrow((m + 0.3, Y0 + 0.26), (m - 0.3, Y0 + 0.26), color="accent", width=style.VECTOR)
+        c.arrow((m - 0.3, Y0 + 0.44), (m + 0.3, Y0 + 0.44), color="ink", width=style.VECTOR)
     # the barrier for an electron, a smooth step down from the p side to the n side
     base, s = 0.05, w / 5
     pts = [(x, base + h / (1 + math.exp((x - m) / s))) for x in [X0 + k * (X1 - X0) / 200 for k in range(201)]]

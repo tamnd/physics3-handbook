@@ -20,8 +20,9 @@ ALT = ("Two panels. The first shows a small glass diode drawn large: a rounded b
 
 
 def loop(c, x0: float, forward: bool):
-    """A loop of a battery (on the left, + at the top), a diode along the top and a lamp on the right."""
-    ph.battery(c, (x0, 0.3), (x0, 0.9), r"4.5\ \mathrm{V}", size=0.12, plate=0.22, side=1)
+    """A loop of a battery (on the left, + at the top, its label inside the loop), a diode along the top and a lamp
+    on the right."""
+    ph.battery(c, (x0, 0.3), (x0, 0.9), r"4.5\ \mathrm{V}", size=0.12, plate=0.22, side=-1)
     ph.wire(c, [(x0, 0.9), (x0, 1.3), (x0 + 0.25, 1.3)])
     if forward:
         diode(c, (x0 + 0.25, 1.3), (x0 + 0.95, 1.3))
@@ -51,12 +52,12 @@ def valve(a, b):
     a.rounded_rect(x0, 1.2 - h, x1, 1.2 + h, 0.12, color="ink", width=0.9)
     a.path([(1.12, 1.2 - h), (1.25, 1.2 - h), (1.25, 1.2 + h), (1.12, 1.2 + h)], color=None, closed=True,
            fill="ink", layer=FILL)
-    a.text((0.0, 1.2), "anode", pos="above right", size="footnotesize")
-    a.text((1.8, 1.2), "cathode", pos="above left", size="footnotesize")
+    a.text((0.2, 1.2), "anode", pos="below", size="footnotesize")
+    a.text((1.62, 1.2), "cathode", pos="below", size="footnotesize")
     a.text((1.19, 1.2 - h), "band", pos="below", size="footnotesize")
     a.label((0.9, 1.2 + h), r"3.4\ \mathrm{mm}", pos="above", size="footnotesize")
     diode(a, (0.2, 0.35), (1.6, 0.35), size=0.34)
     a.caption = "the part and its symbol"
     loop(b, 0.0, True)
-    loop(b, 1.75, False)
+    loop(b, 1.95, False)
     b.caption = "two ways round"

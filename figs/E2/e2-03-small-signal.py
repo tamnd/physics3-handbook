@@ -32,7 +32,7 @@ def small_signal(c):
     f.curve(lambda v: 1e3 * (IQ + (v - VQ) / RD), max(lo, 0.55), hi, color="ink", width=style.VECTOR)
     c.path([f(VQ, 0), f(VQ, 1e3 * IQ)], color="muted", width=style.CONSTR, dash="dotted")
     f.point(VQ, 1e3 * IQ)
-    c.label(f(VQ, 1e3 * IQ), r"(0.613\ \mathrm{V},\ 1.02\ \mathrm{mA})", pos="left", size="footnotesize")
+    c.label(f(VQ, 1e3 * IQ), r"(0.613\ \mathrm{V},\ 1.02\ \mathrm{mA})", pos="above left", size="footnotesize")
     c.label(f(0.645, 1e3 * (IQ + 0.032 / RD)), r"\text{slope } 1/r_\mathrm{d}", pos="below right",
             size="footnotesize")
-    c.text(f(0.645, 1.75), "curve", pos="left", size="footnotesize", color="accent")
+    c.text(f(0.636, 1.8), "curve", pos="left", size="footnotesize", color="accent")
