@@ -15,6 +15,14 @@ title: Summary
 - A ball with the energy $E_n$ turns back at $\sqrt{2n + 1}\,x_0$ (@eq:qho-turning). A wave goes farther. The chance to find the particle outside is 0.157 for $n = 0$ and 0.048 for $n = 20$.
 - For a high $n$ the density swings about the density of a ball, $1/(\pi\sqrt{A^2 - x^2})$ (@eq:qho-classical, @fig:qho-high).
 - A single state does not swing. Sums of states do. After one period of the ball every density on a spring is back (@eq:qho-return), and after half a period it is its own mirror image.
+- The energy of a spring is almost a difference of squares. Split it, and you get the ladder operators $\hat a$ and $\hat a^\dagger$ (@eq:qho-ladder). Their order counts: $\hat a\,\hat a^\dagger - \hat a^\dagger\,\hat a = 1$ (@eq:qho-order).
+- $\hat a^\dagger$ leads one step up with the factor $\sqrt{n + 1}$, and $\hat a$ one step down with the factor $\sqrt n$ (@eq:qho-roots). From $\hat a\,\psi_0 = 0$ follow the lowest state and then all others (@eq:qho-all).
+- In the state $n$ the spreads are $\Delta x = \sqrt{n + \frac12}\,x_0$ and $\Delta p = \sqrt{n + \frac12}\,\hbar/x_0$. Their product is $(n + \frac12)\hbar$ (@eq:qho-product). Motion and spring have half of the energy each (@eq:qho-half).
+- $x$ joins only neighbours, so light moves a molecule by one step (@eq:qho-rule). From one state to the next the area in the plane of place and momentum grows by $h$ (@fig:qho-phase).
+- The lowest state, moved aside and let go, swings like a ball and keeps its shape (@eq:qho-coherent). This coherent state is a sum of levels with the weights of the Poisson distribution and the mean $d^2/(2x_0^2)$ (@eq:qho-poisson, @eq:qho-mean-n). Packets of other widths breathe (@eq:qho-breathing).
+- In a real molecule the steps shrink by $2\chi\,\hbar\omega$ each time (@eq:qho-shrink). For carbon monoxide $\chi = 0.0061$, and the ladder ends after about 80 rungs.
+- The lowest steps foretell the depth of the well, $D = \hbar\omega/(4\chi)$ (@eq:qho-depth). For carbon monoxide this gives $\qty{11.0}{eV}$, and measured is $\qty{11.2}{eV}$.
+- A heavier isotope has the same well. $\hbar\omega$ falls by the factor $\rho$ and the correction by $\rho^2$. This gives $\qty{2096.04}{cm^{-1}}$ for $\mathrm{^{13}CO}$, and measured is 2096.07.
 
 ## Symbols
 
@@ -39,3 +47,15 @@ title: Summary
 | $A$, $A_n$ | turning distance of a ball | @sec:qho-states |
 | $P_\mathrm{out}$ | chance to find the particle beyond its turning points | @sec:qho-states |
 | $T$ | period of the swing | @sec:qho-states |
+| $\hat a$, $\hat a^\dagger$ | ladder operators, one step down and one step up | @sec:qho-ladder |
+| $\hat H$ | operator of the energy | @sec:qho-ladder |
+| $\hat p$ | operator of the momentum | @sec:qho-means |
+| $\Delta p$ | spread of the momentum | @sec:qho-means |
+| $d$ | distance by which a state is moved | @sec:qho-coherent |
+| $\alpha$ | number that belongs to a coherent state | @sec:qho-coherent |
+| $c_n$ | amplitude of the state $n$ in a sum | @sec:qho-coherent |
+| $\bar n$ | mean number of steps | @sec:qho-coherent |
+| $\chi$ | anharmonicity of a molecule | @sec:qho-molecules |
+| $D$ | depth of the well of a molecule | @sec:qho-molecules |
+| $b$ | constant in the exponent of the Morse well | @sec:qho-molecules |
+| $\rho$ | factor of the frequency for a heavier isotope | @sec:qho-molecules |

@@ -41,10 +41,10 @@ $$ |\Psi(x, t)|^2 = \psi_0^2(x - d\cos\omega t) , \qquad \langle p\rangle = -m\o
 The hill swings to and fro between $d$ and $-d$, and it keeps its shape for ever, @fig:qho-coherent. Its top is where the ball is, and its momentum is that of the ball. This is as close as a quantum particle can come to a ball on a spring. The product of its spreads is $\hbar/2$ at each moment.
 
 ::: figure fig:qho-coherent {fig=q2-04-coherent width=1 interactive=qho-coherent}
-(a) The density of a moved lowest state, for $d = 3\,x_0$, at the start and after each eighth of a period up to one half. The dots are a ball that was let go at the same place and the same time. (b) The same for a full period, seen from above: time runs to the right, and the dark band is where the particle is likely to be.
+(a) The density of a moved lowest state, for $d = 3\,x_0$, at the start and after each eighth of a period up to one half. The dots are a ball that was let go at the same place and the same time. (b) The same for a full period, seen from above: time runs to the right, and the dark band is where the particle is likely to be. In the moving figure, let the packet go at another place or with another spread.
 :::
 
-Why does it keep its shape here, while a free packet spreads? The fast parts of a free packet run away from the slow ones. On a spring the fast parts swing farther out, but all parts need the same time to come back. And the lowest state has just the width at which the push of the spring and the spreading of the wave balance.
+Why does it keep its shape here, while a free packet spreads? The fast parts of a free packet run away from the slow ones. On a spring the fast parts swing farther out, but all parts need the same time to come back. And the lowest state has exactly the width at which the push of the spring and the spreading of the wave balance.
 
 ::: example ex:qho-gram (How many steps in a gram?)
 A gram on a soft spring swings with $\qty{1.0}{Hz}$ and $\qty{1.0}{cm}$ to each side. From @tbl:qho-scales $x_0 = \qty{1.3e-16}{m}$. So

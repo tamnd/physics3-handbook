@@ -28,7 +28,7 @@ def phase(a, b):
     def ring(r, k):
         return [g(r * math.cos(k * i * math.pi / 60), r * math.sin(k * i * math.pi / 60)) for i in range(121)]
 
-    a.region(ring(R[2], 1) + ring(R[1], -1), color="accent", k=0.25)
+    a.region(ring(R[2], 1) + ring(R[1], -1), color="accent", k=0.7)
     g.axes("x/x_0", r"p\,x_0/\hbar", "", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[-3, -2, -1, 0, 1, 2, 3],
            over=(0.12, 0.1))
     for r in R:
@@ -37,5 +37,5 @@ def phase(a, b):
     h.axes("n", r"\Delta x/x_0", "", "", xticks=[0, 2, 4, 6, 8, 10, 12], yticks=[0, 1, 2, 3, 4], over=(0.12, 0.1))
     h.curve(lambda n: math.sqrt(n), n=400, color="muted", dash="dashed")
     for n in range(13):
-        b.point(h(n, math.sqrt(n + 0.5)), color="accent", r=0.06)
+        b.point(h(n, math.sqrt(n + 0.5)), color="accent", r=2.2)
     a.caption, b.caption = "balls", "states"

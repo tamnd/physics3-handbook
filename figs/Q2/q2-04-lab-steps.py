@@ -23,15 +23,15 @@ ALT = ("Panel a: ten dots, the steps against n plus 1. They fall from 2143 at 1 
 @figure("q2-04-lab-steps", size=(FULL, 2.8), panels=2, alt=ALT)
 def lab_steps(a, b):
     g = ph.Frame(a, (0, 11), (1850, 2200), box=(0, 0, 4.4, 4.0))
-    g.axes("n + 1", "", "", r"\mathrm{cm}^{-1}", xticks=[0, 2, 4, 6, 8, 10], yticks=[1900, 2000, 2100, 2200],
+    g.axes("n + 1", r"\mathrm{cm}^{-1}", "", "", xticks=[0, 2, 4, 6, 8, 10], yticks=[1900, 2000, 2100, 2200],
            over=(0.12, 0.1))
     a.segment(g(0, FIT[0]), g(11, FIT[0] + 11 * FIT[1]), color="ink", width=style.VECTOR)
     a.circle(g(0, FIT[0]), 0.1, color="ink", width=style.VECTOR)
     h = ph.Frame(b, (0, 11), (-0.5, 0.5), box=(0, 0, 4.4, 4.0))
-    h.axes("n + 1", "", "", r"\mathrm{cm}^{-1}", xticks=[0, 2, 4, 6, 8, 10], yticks=[-0.4, -0.2, 0, 0.2, 0.4],
+    h.axes("n + 1", r"\mathrm{cm}^{-1}", "", "", xticks=[0, 2, 4, 6, 8, 10], yticks=[-0.4, -0.2, 0, 0.2, 0.4],
            over=(0.12, 0.1))
     b.segment(h(0, 0), h(11, 0), color="ink", width=style.CTRL)
     for n in range(10):
-        a.point(g(n + 1, STEPS[n]), color="accent", r=0.06)
-        b.point(h(n + 1, REST[n]), color="accent", r=0.06)
+        a.point(g(n + 1, STEPS[n]), color="accent", r=2.2)
+        b.point(h(n + 1, REST[n]), color="accent", r=2.2)
     a.caption, b.caption = "the steps", "the rest"

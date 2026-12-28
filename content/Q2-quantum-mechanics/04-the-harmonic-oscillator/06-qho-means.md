@@ -40,7 +40,7 @@ In every state each of them has half of the energy. The ball on a spring has the
 :::
 
 ::: example ex:qho-x4 (The mean of the fourth power)
-Later you will need the mean of $x^4$, for a spring that is not quite a parabola. It is the integral of $(x^2\psi_n)^2$. So let $x$ act twice, and write only the factors:
+Later you will need the mean of $x^4$, for a spring that is not exactly a parabola. It is the integral of $(x^2\psi_n)^2$. So let $x$ act twice, and write only the factors:
 $$ x^2\,\psi_n = \tfrac12x_0^2\,\Bigl(\sqrt{n(n - 1)}\;\psi_{n-2} + (2n + 1)\,\psi_n + \sqrt{(n + 1)(n + 2)}\;\psi_{n+2}\Bigr) . $$
 The term with $\psi_n$ has two sources: up and then down, with the factor $n + 1$, and down and then up, with the factor $n$. Now square the three factors and add them:
 $$ \langle x^4\rangle = \tfrac14x_0^4\,\bigl(n(n - 1) + (2n + 1)^2 + (n + 1)(n + 2)\bigr) = \tfrac34x_0^4\,\bigl(2n^2 + 2n + 1\bigr) . $$ {#eq:qho-x4}
@@ -49,7 +49,7 @@ For $n = 0$ it is $\frac34x_0^4$. With $s = x_0/\sqrt2$ this is $3s^4$, as it mu
 
 ## Which steps light can take
 
-In the opening of the chapter the molecule took one step of $\qty{0.27}{eV}$. Why did it not take two at a time, with a photon of $\qty{0.53}{eV}$? The levels alone do not forbid it.
+In the opening of the chapter the molecule took one step of $\qty{0.27}{eV}$. Why did it not take two at a time, with a photon of $\qty{0.53}{eV}$? The levels by themselves do not forbid it.
 
 The electric field of the light pulls at the two charged ends. Its push on the wave function is proportional to $x$. A wave $\psi_n$ that is pushed in this way becomes a little of $x\,\psi_n$. Then @eq:qho-neighbours says what comes in: $\psi_{n-1}$ and $\psi_{n+1}$, and nothing else. So light moves a particle on a spring by one step up or one step down:
 $$ n \to n \pm 1 . $$ {#eq:qho-rule}
@@ -61,7 +61,7 @@ In Chapter 2 the number $n$ did not change when light lifted an electron in a th
 Two tables for the states from 0 to 5. The entry in the row $m$ and the column $n$ is (a) the integral of $\psi_m\,x\,\psi_n$ in units of $x_0$, (b) the integral of $\psi_m\,x^2\,\psi_n$ in units of $x_0^2$. Empty places are exactly zero.
 :::
 
-Is this true for the real molecule? Nearly. Carbon monoxide has a weak band near $\qty{4260}{cm^{-1}}$, where molecules go from 0 to 2 in one step. It is 130 times weaker than the first band [@maki1992]. A perfect spring that is pushed exactly in proportion to $x$ would not have it at all. So the weak band tells us two things. The well is not quite a parabola, and the charges at the two ends do not grow quite evenly with $x$. How light pushes a wave, and how fast, is the subject of Chapter 13. The rule stays.
+Is this true for the real molecule? Nearly. Carbon monoxide has a weak band near $\qty{4260}{cm^{-1}}$, where molecules go from 0 to 2 in one step. It is 130 times weaker than the first band [@maki1992]. A perfect spring that is pushed exactly in proportion to $x$ would not have it at all. So the weak band tells us two things. The well is not exactly a parabola, and the charges at the two ends do not grow evenly with $x$. How light pushes a wave, and how fast, is the subject of Chapter 13. The rule stays.
 
 ::: check chk:qho-means
 1. A particle on a spring has $\Delta x = 1.58\,x_0$ in one of the states. Which state is it, and what is $\Delta p$?

@@ -29,11 +29,11 @@ def coherent(a, b):
         y, at = 4.2 - i, D * math.cos(k * math.pi / 4)
         a.segment(g(-5, y), g(5, y), color="muted", width=style.CTRL)
         a.curve([g(x, y + 1.35 * hill(x, at)) for x in (-5 + i / 20 for i in range(201))], color="accent")
-        a.point(g(at, y), color="ink", r=0.07)
+        a.point(g(at, y), color="ink", r=2.2)
         a.label(g(-5, y), name, pos="left", size="footnotesize")
     h = ph.Frame(b, (0, 1), (-5, 5), box=(0, 0, 4.4, 4.6))
     ts = [i / 80 for i in range(81)]
-    for part, k in ((0.05, 0.12), (0.25, 0.3), (0.5, 0.5), (0.8, 0.75)):
+    for part, k in ((0.05, 0.88), (0.25, 0.7), (0.5, 0.5), (0.8, 0.25)):
         w = math.sqrt(-math.log(part))
         mid = [D * math.cos(2 * math.pi * t) for t in ts]
         b.region([h(t, m + w) for t, m in zip(ts, mid)] + [h(t, m - w) for t, m in zip(ts[::-1], mid[::-1])],

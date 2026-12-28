@@ -26,5 +26,5 @@ def weights(*panels):
         g.axes("n", "", "", "", xticks=xt, yticks=yt, over=(0.12, 0.1))
         for n in range(last + 1):
             p, w = poisson(d * d / 2, n), 0.38
-            c.region([g(n - w, 0), g(n + w, 0), g(n + w, p), g(n - w, p)], color="accent", k=0.8)
+            c.region([g(n - w, 0), g(n + w, 0), g(n + w, p), g(n - w, p)], color="accent", k=0.4)
         c.caption = rf"$d = {d if d > 1 else ''}x_0$"

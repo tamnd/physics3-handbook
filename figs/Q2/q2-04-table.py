@@ -44,7 +44,7 @@ def table(a, b):
                 if v:
                     x = n * W
                     c.region([(x, y - H / 2), (x + W, y - H / 2), (x + W, y + H / 2), (x, y + H / 2)],
-                             color="accent", k=0.15)
+                             color="accent", k=0.85)
                     c.label((x + W / 2, y), f"{v:.1f}" if m == n else f"{v:.2f}", pos="center", size="footnotesize")
         for i in range(N + 1):
             c.segment((0, -i * H), (N * W, -i * H), color="muted", width=style.CTRL)

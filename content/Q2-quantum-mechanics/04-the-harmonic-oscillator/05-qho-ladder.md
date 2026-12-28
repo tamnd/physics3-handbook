@@ -41,7 +41,7 @@ $$ \hat H\,\bigl(\hat a^\dagger\psi\bigr) = (E + \hbar\omega)\,\hat a^\dagger\ps
 If $\psi$ solves the Schrödinger equation, $\hat a^\dagger\psi$ solves it too, one step higher. $\hat a\psi$ solves it one step lower. The states stand on a ladder, @fig:qho-ladder. The distance of the rungs is $\hbar\omega$ everywhere, because nothing in the calculation asks on which rung you stand.
 
 ::: figure fig:qho-ladder {fig=q2-04-ladder width=1 interactive=qho-ladder}
-The ladder. (a) $\hat a^\dagger$ makes each state into the next higher one, and $\hat a$ makes it into the next lower one. The numbers are the factors of @eq:qho-roots. Below the lowest state there is nothing. (b) How the step works for $n = 1$: the function $\xi\psi_1$ (dashed), the derivative $\psi_1'$ (dotted) and their difference (solid), which is $\sqrt2$ times $\hat a^\dagger\psi_1$. It has two nodes, one more than $\psi_1$.
+The ladder. (a) $\hat a^\dagger$ makes each state into the next higher one, and $\hat a$ makes it into the next lower one. The numbers are the factors of @eq:qho-roots. Below the lowest state there is nothing. (b) How the step works for $n = 1$: the function $\xi\psi_1$ (dashed), the derivative $\psi_1'$ (dotted) and their difference (solid), which is $\sqrt2$ times $\hat a^\dagger\psi_1$. It has two nodes, one more than $\psi_1$. In the moving figure, choose another state, and turn the step up slowly into a step down.
 :::
 
 ## The lowest rung
