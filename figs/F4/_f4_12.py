@@ -203,16 +203,19 @@ def hung(c, side, up):
     c.path([(0, 0.0), (0, -2 * r - 0.15)], color="muted", width=style.CONSTR, dash="dashed")
     t = math.radians(deg)
     ex, ey = np.array([math.cos(t), math.sin(t)]), np.array([-math.sin(t), math.cos(t)])
-    for e, name, turn in ((ex, "x", -side * 90), (ey, "y", 0)):
+    for e, name, turn in ((ex, "x", side * 90), (ey, "y", 0)):
         c.arrow(centre, centre + 0.26 * e, color="ink", width=style.VECTOR)
         c.label(centre + 0.26 * e, name, pos=math.degrees(math.atan2(e[1], e[0])) + turn, gap=2)
     return centre
 
 
-def tilt(c, centre, side, text):
-    """The angle between the axis y of the hung phone and the upright line, marked at its centre with `text`."""
-    a0, a1 = sorted((90.0, 90.0 + side * DIAG))
-    c.arc(centre, 0.45, a0, a1, color="ink", width=style.CTRL)
-    end = math.radians(90.0 + side * DIAG)
-    c.label(centre + 0.45 * np.array([math.cos(end), math.sin(end)]), text, pos="left" if side > 0 else "right",
-            size="small", gap=2)
+def tilt(c, centre, side, text, off):
+    """The angle between the axis y of the hung phone and the upright line, marked below its centre: the axis y is
+    carried on down as a thin line, the arc joins it to the dashed upright, and `text` sits between that line and the
+    long edge, `off` to the side of the line."""
+    t = math.radians(side * DIAG)
+    down = np.array([math.sin(t), -math.cos(t)])
+    c.path([centre, centre + 0.7 * down], color="ink", width=style.CONSTR)
+    a0, a1 = sorted((-90.0, -90.0 + side * DIAG))
+    c.arc(centre, 0.42, a0, a1, color="ink", width=style.CTRL)
+    c.label(centre + 0.6 * down + np.array([side * off, 0.0]), text, pos="center", size="small")

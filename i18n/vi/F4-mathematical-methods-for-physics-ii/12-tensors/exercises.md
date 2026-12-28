@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/exercises.md
-source_hash: "dec78225"
+source_hash: "bbe7c799"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,50 @@ Một ống nước bằng đồng có đường kính ngoài \qty{15}{mm} và t
 
 ::: exercise exr:tns-mohr-circle {level=2 kind=derivation}
 (a) Dùng @eq:tns-cauchy với $\hat{\mathbf{n}} = (\cos\theta, \sin\theta)$ để suy ra @eq:tns-mohr. (b) Chứng minh rằng $(\sigma_\mathrm{n} - \sigma_\mathrm{c})^2 + \tau^2$ không phụ thuộc vào $\theta$. (c) Với cái lon trong @ex:tns-can, hãy vẽ vòng tròn Mohr, rồi đánh dấu trên đó vết xước nghiêng $30^\circ$ và vết xước dọc theo trục.
+:::
+
+## Tenxơ của môi trường
+
+::: exercise exr:tns-wax {level=1 kind=computation}
+Dùng độ dẫn nhiệt của thạch anh ở @sec:tns-media: \qty{10.4}{W/(m K)} dọc theo trục và \qty{6.21}{W/(m K)} theo phương vuông góc với trục. (a) Trên một tấm cắt dọc theo trục, sáp của Sénarmont chảy thành một elip dài \qty{12.0}{mm} theo trục. Elip ấy rộng bao nhiêu? (b) Trên một tấm cắt vuông góc với trục, sáp chảy thành hình gì? (c) Trên một tấm của một tinh thể khác, cũng cắt dọc theo trục, elip theo trục dài hơn theo phương vuông góc \qty{10}{\%}. Tìm $k_\parallel/k_\perp$ của tinh thể ấy.
+:::
+
+::: exercise exr:tns-heat-angle {level=2 kind=derivation}
+Trong một tấm thạch anh cắt dọc theo trục, chiều giảm nhiệt độ $-\nabla T$ hợp với trục một góc $\beta$. (a) Dùng @eq:tns-conduction để chứng minh rằng dòng nhiệt hợp với trục một góc $\gamma$ thỏa mãn $\tan\gamma = (k_\perp/k_\parallel)\tan\beta$. (b) Chứng minh rằng góc $\beta - \gamma$ giữa chiều giảm nhiệt độ và dòng nhiệt lớn nhất khi $\tan\beta = \sqrt{k_\parallel/k_\perp}$, rồi tìm $\beta$ và góc lớn nhất ấy đối với thạch anh. (c) Chứng minh rằng $\mathbf{q}\cdot(-\nabla T) > 0$ với mọi hướng của $-\nabla T$. Vì sao mọi tenxơ độ dẫn nhiệt đều phải có tính chất này?
+:::
+
+::: exercise exr:tns-gas-average {level=2 kind=derivation}
+(a) Chứng minh rằng trung bình của $n_in_j$ trên mọi hướng $\hat{\mathbf{n}}$ bằng $\delta_{ij}/3$. Với các thành phần ngoài đường chéo, hãy dùng phép đổi $n_1 \to -n_1$; với các thành phần trên đường chéo, dùng $n_in_i = 1$. (b) Một phân tử có độ phân cực $\alpha_\parallel$ dọc theo trục của nó và $\alpha_\perp$ theo phương vuông góc. Viết bảng của nó dưới dạng $\alpha_{ij} = \alpha_\perp\delta_{ij} + (\alpha_\parallel - \alpha_\perp)\,n_in_j$, với $\hat{\mathbf{n}}$ dọc theo trục phân tử, rồi tìm bảng trung bình của các phân tử hướng theo đủ mọi phía. (c) Theo cách tương tự, tìm trung bình của $n_ik_{ij}n_j$ trên mọi hướng đối với thạch anh.
+:::
+
+## Các bất biến
+
+::: exercise exr:tns-invariants-phone {level=1 kind=computation}
+Trong hệ trục quay đi $25{,}9^\circ$ trong mặt phẳng của mặt máy, sao cho $x'_1$ nằm dọc theo đường chéo, khối ứng với mặt máy của tenxơ quán tính của điện thoại có $I'_{11} = \qty{1.191e-4}{kg m^2}$, $I'_{22} = \qty{2.661e-4}{kg m^2}$ và $I'_{12} = \qty{9.322e-5}{kg m^2}$. (a) Tìm vết và định thức của khối ấy. (b) Chỉ từ hai số đó, tìm các mômen quán tính chính, rồi so sánh với $I_1$ và $I_2$ của @ex:tns-phone. (c) Tìm vết của cả tenxơ, biết $I_3 = \qty{3.84e-4}{kg m^2}$.
+:::
+
+::: exercise exr:tns-cubic {level=2 kind=derivation}
+Tinh thể muối ăn có đối xứng lập phương: nó trông y như cũ sau một phần tư vòng quay quanh mỗi trục trong ba trục của hình lập phương (@fig:tns-exr-salt). (a) Với các trục mới $\hat{\mathbf{e}}'_1 = \hat{\mathbf{e}}_2$, $\hat{\mathbf{e}}'_2 = -\hat{\mathbf{e}}_1$, $\hat{\mathbf{e}}'_3 = \hat{\mathbf{e}}_3$, hãy viết $\mathsf{R}$, rồi tìm $T'_{11}$, $T'_{12}$, $T'_{13}$ và $T'_{23}$ từ @eq:tns-tensor-rule. (b) Đòi hỏi $\mathsf{T}' = \mathsf{T}$ với $\mathsf{T}$ đối xứng, thêm phép quay một phần tư vòng quanh $x_1$, và chứng minh rằng $T_{ij} = T\delta_{ij}$. (c) Thạch anh trông y như cũ sau một phần ba vòng quay quanh trục của nó. Dùng @eq:tns-mohr, thay $\sigma$ bằng $k$, để chứng minh rằng khi đó khối của $k_{ij}$ ứng với mặt phẳng vuông góc với trục phải bằng $k_\perp\delta_{ij}$. (d) Vì sao phép quay nửa vòng quanh một trục không cho biết gì về khối ứng với mặt phẳng vuông góc với trục ấy?
+:::
+
+::: figure fig:tns-exr-salt {fig=f4-12-exr-salt width=0.6}
+Một khối muối ăn hình lập phương với các trục $x_1$, $x_2$ và $x_3$ dọc theo các cạnh, và một phép quay một phần tư vòng quanh $x_3$ giữ nguyên cách sắp xếp các nguyên tử của nó.
+:::
+
+::: exercise exr:tns-pseudo {level=2 kind=derivation}
+Lấy phép phản xạ gương $\mathsf{R} = \mathrm{diag}(-1, 1, 1)$. (a) Với $\mathbf{a} = (1, 2, 0)$ và $\mathbf{b} = (0, 1, 3)$, tìm $\mathbf{a}\times\mathbf{b}$, và tích có hướng của hai ảnh $\mathsf{R}\mathbf{a}$ và $\mathsf{R}\mathbf{b}$. Kiểm tra lại @eq:tns-pseudo. (b) Chứng minh rằng $\mathbf{a}\cdot(\mathbf{b}\times\mathbf{c})$, thể tích của hình hộp dựng trên ba cạnh ấy, đổi dấu qua gương. Một số như vậy gọi là giả vô hướng. (c) Từ trường của một dây dẫn là $\mathrm{d}\mathbf{B} = (\mu_0 I/4\pi)\,\mathrm{d}\boldsymbol{\ell}\times\hat{\mathbf{r}}/r^2$, và lực tác dụng lên một dây dẫn thứ hai là $I_2\,\mathrm{d}\boldsymbol{\ell}_2\times\mathbf{B}$. Trong $\mathrm{d}\boldsymbol{\ell}$, $\mathbf{B}$ và lực, đại lượng nào là vectơ, đại lượng nào là giả vectơ?
+:::
+
+## Thí nghiệm
+
+::: exercise exr:tns-amplitude {level=2 kind=derivation}
+Vặn chiếc điện thoại trên hai sợi chỉ đi một góc $\phi$ không nhất thiết nhỏ. (a) Đầu dưới của mỗi sợi chỉ dịch đi theo một dây cung dài $d\sin(\phi/2)$. Khi $\ell$ dài hơn $d$ rất nhiều, nó được nâng lên một đoạn bằng bình phương dây cung chia cho $2\ell$. Chứng minh rằng thế năng là $U = mgd^2(1 - \cos\phi)/(4\ell)$. (b) Chứng minh rằng với $\phi$ nhỏ, mômen lực $-\mathrm{d}U/\mathrm{d}\phi$ chính là mômen lực ở @sec:tns-phone-lab. (c) Thế năng này có cùng dạng với thế năng của con lắc, mà chu kì tăng theo $T_0(1 + \phi_0^2/16)$, với $\phi_0$ là góc lệch lớn nhất tính bằng radian. Vặn $10^\circ$ thì chu kì dài thêm bao nhiêu, và vặn $20^\circ$ thì sao? (d) Vặn $10^\circ$ đã đủ nhỏ cho bài thí nghiệm chưa?
+:::
+
+::: exercise exr:tns-other-corner {level=3 kind=computation}
+Một chiếc điện thoại thật nặng \qty{171}{g}, treo trên hai sợi chỉ của bài thí nghiệm, cách nhau \qty{6.0}{cm} và dài \qty{50}{cm}, cho $T_1 = \qty{0.990}{s}$ và $T_2 = \qty{2.010}{s}$. Khi treo ở góc A, đường thẳng đứng lệch $25{,}9^\circ$ khỏi cạnh dài về phía $+x$, nó cho $T_\mathrm{A} = \qty{1.262}{s}$. Khi treo ở góc B, lệch $25{,}9^\circ$ về phía $-x$, nó cho $T_\mathrm{B} = \qty{1.238}{s}$ (@fig:tns-exr-corners). (a) Trong hệ trục theo các cạnh, với $x_1$ dọc theo cạnh dài và $x_2$ dọc theo cạnh ngắn về phía $+x$, hãy viết mômen quán tính đối với hai đường thẳng đứng theo $I_{11}$, $I_{22}$ và $I_{12}$. (b) Tìm $I_{12}$ theo đơn vị $\unit{s^2}$, đơn vị mà trong đó mỗi mômen quán tính bằng $T^2$. (c) Các trục chính của mặt máy lệch khỏi các cạnh một góc bao nhiêu? (d) Dùng @eq:tns-bifilar để tìm $I_{11}$, $I_{22}$ và $I_{12}$ theo \unit{kg m^2}.
+:::
+
+::: figure fig:tns-exr-corners {fig=f4-12-exr-corners width=0.8}
+Chiếc điện thoại của @exr:tns-other-corner lần lượt treo ở hai góc, với các trục $x$ và $y$ của con quay hồi chuyển. (a) Treo ở góc A: đường thẳng đứng lệch $25{,}9^\circ$ khỏi cạnh dài về phía $+x$. (b) Treo ở góc B: lệch $25{,}9^\circ$ về phía $-x$. Nếu các trục chính của điện thoại nằm dọc theo các cạnh thì hai chu kì bằng nhau.
 :::

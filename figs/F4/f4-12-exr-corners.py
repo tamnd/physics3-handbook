@@ -18,7 +18,7 @@ ALT = ("Two drawings of the phone hanging from a short straw by two threads. (a)
 def corner(c, side, name):
     o = hung(c, side, 0.45)
     c.label((0, 0), name, pos="above", gap=3)
-    tilt(c, o, side, f"{DIAG:.1f}^\\circ")
+    tilt(c, o, side, f"{DIAG:.1f}^\\circ", 0.2)
 
 
 @figure("f4-12-exr-corners", size=(WIDE, 2.5), panels=2, alt=ALT)
