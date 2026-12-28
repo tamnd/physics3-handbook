@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.98pt" height="114.94pt" viewBox="0 0 276.98 114.94">
 <!-- figure e2-01-predict from figs/E2/e2-01-predict.py, function predict; fig:ckt-predict -->
-<metadata id="m3-figure">{"name": "e2-01-predict", "source": "figs/E2/e2-01-predict.py", "function": "predict", "labels": ["fig:ckt-predict"], "sha256": "87723a816f28d92186d8971807d1744ee25b8cec2c367814d45284d3cedc3172", "sidecar": "7306767684bfe5f82ab85d049397431125ebd2d870a41c91c89dd32666b3b1a7", "alt": "Two panels. In each, a closed grey box marked with a question mark has two terminals on its right side. In the first, a voltmeter alone across the terminals reads 6.0 volts. In the second, a resistor of 1.0 kilohm is also joined across the terminals, and the voltmeter reads 4.0 volts."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-predict", "source": "figs/E2/e2-01-predict.py", "function": "predict", "labels": ["fig:ckt-predict"], "sha256": "566574cd51431e606d9663c1a126db60b5436f4aa361e41a78e8f07f56a41379", "sidecar": "7306767684bfe5f82ab85d049397431125ebd2d870a41c91c89dd32666b3b1a7", "alt": "Two panels. In each, a closed grey box marked with a question mark has two terminals on its right side. In the first, a voltmeter alone across the terminals reads 6.0 volts. In the second, a resistor of 1.0 kilohm is also joined across the terminals, and the voltmeter reads 4.0 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

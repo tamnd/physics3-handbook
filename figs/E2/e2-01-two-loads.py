@@ -36,6 +36,6 @@ def two_loads(c):
     f.point(I2, 2.0 * I2, color="accent")
     c.label(f(0, BOX_V), r"6.0\ \mathrm{V}", pos="above right", size="footnotesize")
     c.label(f(5.0, 4.2), r"(4.0\ \mathrm{mA},\ 4.0\ \mathrm{V})", pos="right", size="footnotesize")
-    c.label(f(I2, 2 * I2), r"4.8\ \mathrm{V}", pos="left", size="footnotesize", color="accent")
+    c.label(f(I2 - 0.5, 2 * I2 - 0.4), r"4.8\ \mathrm{V}", pos="left", size="footnotesize", color="accent")
     c.label(f(9.0, BOX_V - BOX_R * 9.0), r"V = V_\mathrm{Th} - R_\mathrm{Th}I", pos="above right",
             size="footnotesize")

@@ -1,0 +1,10 @@
+key: behnke2013
+type: book
+authors: [Olaf Behnke, Kevin Kröninger, Grégory Schott, Thomas Schörner-Sadenius]
+title: "Data Analysis in High Energy Physics: A Practical Guide to Statistical Methods"
+publisher: Wiley-VCH
+address: Weinheim
+year: 2013
+isbn: 978-3-527-41058-3
+open: false
+note: A guide to the statistical methods of particle physics, written by people who use them, with chapters on estimation, tests, upper limits, classification, unfolding and systematic uncertainties. Its four editors are named as authors here. F6 cites it for the efficiency of a selection, tag and probe, and the methods of discovery.

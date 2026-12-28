@@ -1,0 +1,11 @@
+key: sivia2006
+type: book
+authors: [D. S. Sivia, J. Skilling]
+title: "Data Analysis: A Bayesian Tutorial"
+edition: 2nd
+publisher: Oxford University Press
+address: Oxford
+year: 2006
+isbn: 978-0-19-856832-2
+open: false
+note: A short text that builds data analysis on the rules of probability, from the sum and product rules and Bayes' theorem to parameter estimation, model selection and the assignment of probabilities. F6 cites it from Chapter 1 on, for the reading of a probability as a degree of belief and for Bayesian inference.

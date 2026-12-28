@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-01-four-leptons.py in Vietnamese.
+'$\text{efficiency of the event}$': '$\text{hiệu suất của sự kiện}$'
+'one lepton': 'một lepton'
+'four leptons': 'bốn lepton'
+'A graph of the efficiency for the whole event, from 0.4 to 1, against the efficiency for one lepton, from 0.8 to 1. A dashed straight line, labelled one lepton, runs from 0.8 to 1. A curve, labelled four leptons, lies below it, from 0.41 at 0.8 up to 1 at 1. A dot on the curve at 0.95 reads 0.81.': 'Một đồ thị của hiệu suất cho cả sự kiện, từ 0,4 đến 1, theo hiệu suất cho một lepton, từ 0,8 đến 1. Một đường thẳng nét đứt, ghi một lepton, chạy từ 0,8 đến 1. Một đường cong, ghi bốn lepton, nằm dưới nó, từ 0,41 ở 0,8 lên đến 1 ở 1. Một chấm trên đường cong ở 0,95 chỉ 0,81.'

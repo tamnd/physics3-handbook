@@ -1709,3 +1709,21 @@
     vi: hàm tiêu tán
   home: M3/02-the-lagrangian/06-lag-other-forces
   prerequisites: [lagranges-equations, drag-force, damping]
+- id: action
+  term:
+    en: action
+    vi: tác dụng
+  home: M3/03-hamiltons-principle/01-act-action
+  prerequisites: [lagrangian]
+- id: hamiltons-principle
+  term:
+    en: Hamilton's principle
+    vi: nguyên lí Hamilton
+  home: M3/03-hamiltons-principle/02-act-principle
+  prerequisites: [action, stationary-path, lagranges-equations]
+- id: kinetic-focus
+  term:
+    en: kinetic focus
+    vi: tiêu điểm động học
+  home: M3/03-hamiltons-principle/03-act-minimum
+  prerequisites: [hamiltons-principle, simple-harmonic-motion]

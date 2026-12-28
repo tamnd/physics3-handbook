@@ -1,0 +1,74 @@
+# Chapter 1, fig:prb-tail. The Poisson distribution of mean b and its tail from k (sec:prb-poisson). The sliders set
+# the expected background b in the window and the observed count k. At the start, b = 4.2 from the sidebands and
+# k = 12 events in the window 121 to 130 GeV, as in the still picture: P(12 or more | 4.2) = 0.00137, about one in
+# 728. The check values come from Tail and Poisson of examples/F6/counts/counts.go, whose tests give Tail(12, 4.2) =
+# 0.0013739, Tail(12, 2.25) = 4.466e-6, Tail(12, 4.5) = 0.0024043 and Tail(7, 1.4) = 0.00062231.
+inputs:
+  - key: b
+    label:
+      en: "Expected background, <var>b</var>"
+      vi: "Phông kì vọng, <var>b</var>"
+    min: 1
+    max: 10
+    step: 0.1
+    start: 4.2
+  - key: k
+    label:
+      en: "Observed count, <var>k</var>"
+      vi: "Số đếm quan sát được, <var>k</var>"
+    min: 1
+    max: 20
+    step: 1
+    start: 12
+readout:
+  - key: p
+    label:
+      en: "probability of <var>k</var> or more counts"
+      vi: "xác suất để số đếm từ <var>k</var> trở lên"
+    digits: 6
+  - key: one
+    label:
+      en: "about one time in"
+      vi: "khoảng một lần trong"
+    digits: 0
+  - key: pk
+    label:
+      en: "probability of exactly <var>k</var> counts"
+      vi: "xác suất để số đếm đúng bằng <var>k</var>"
+    digits: 6
+say:
+  common:
+    en: "More than one time in 20: background by itself does this often."
+    vi: "Hơn một lần trong 20: riêng phông cũng thường cho kết quả này."
+  rare:
+    en: "Between one in 20 and one in 1000: rare, but a search that looks in many places will meet it."
+    vi: "Từ một lần trong 20 đến một lần trong 1000: hiếm, nhưng tìm ở nhiều chỗ thì sẽ gặp."
+  very:
+    en: "Less than one time in 1000: background by itself seldom does this."
+    vi: "Ít hơn một lần trong 1000: riêng phông hiếm khi cho kết quả này."
+checks:
+  # the start: the still picture, the window of the CMS events
+  - in: {}
+    out: {p: 0.001373859615900866, one: 727.87640631265, pk: 0.0009432301984944183, say: rare}
+  # the narrow sidebands of exr:prb-sideband-choice, and the wide ones
+  - in: {b: 2.25}
+    out: {p: 0.000004466265856978741, pk: 0.000003704167943590993, say: very}
+  - in: {b: 4.5}
+    out: {p: 0.0024042835731014913, one: 415.92431574534044, say: rare}
+  # the single bin of 3 GeV with 7 events
+  - in: {b: 1.4, k: 7}
+    out: {p: 0.0006223148820655159, say: very}
+  # fewer counts than the tail needs to be rare
+  - in: {k: 5}
+    out: {p: 0.4101729786894225, say: common}
+  - in: {k: 8}
+    out: {p: 0.06394333972742107, say: common}
+  # the ends of the sliders
+  - in: {b: 1, k: 1}
+    out: {p: 0.6321205588285577, pk: 0.36787944117144233, say: common}
+  - in: {b: 1, k: 20}
+    out: {p: 1.5875276010732633e-19, say: very}
+  - in: {b: 10, k: 1}
+    out: {p: 0.9999546000702375, say: common}
+  - in: {b: 10, k: 20}
+    out: {p: 0.003454341975856835, say: rare}

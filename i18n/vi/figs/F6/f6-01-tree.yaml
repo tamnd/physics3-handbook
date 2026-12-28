@@ -1,0 +1,7 @@
+# The labels of figs/F6/f6-01-tree.py in Vietnamese.
+'candidate': 'ứng viên'
+'real': 'thật'
+'fake': 'giả'
+'passes': 'đạt'
+'fails': 'trượt'
+'A tree that grows from left to right. The root, a candidate, splits into two branches: real, with the probability 0.1, and fake, with 0.9. Each splits again into passes and fails: real passes 0.95 and fails 0.05, fake passes 0.01 and fails 0.99. The four leaves read 0.095, 0.005, 0.009 and 0.891. The two leaves where the candidate passes are in a different colour.': 'Một cây mọc từ trái sang phải. Gốc, một ứng viên, tách thành hai nhánh: thật, với xác suất 0,1, và giả, với 0,9. Mỗi nhánh lại tách thành đạt và trượt: thật đạt 0,95 và trượt 0,05, giả đạt 0,01 và trượt 0,99. Bốn lá ghi 0,095, 0,005, 0,009 và 0,891. Hai lá nơi ứng viên đạt có màu khác.'
