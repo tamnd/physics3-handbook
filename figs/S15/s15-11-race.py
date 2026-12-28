@@ -35,7 +35,7 @@ def race(c):
         c.text((-0.2, y + RB), name, pos="left")
         body(c, name, (K * d, y + RB), RB)
         if d < BRD_L - 1e-9:
-            c.label((K * d, y + 2 * RB), rf"{d:.2f}\,\mathrm{{m}}", pos="above right", gap=1)
+            c.label((K * d + RB, y + RB), rf"{d:.2f}\,\mathrm{{m}}", pos="right", gap=3)
     ytop = LANES[0] + 2 * RB + 0.1
     c.path([(0.0, -0.1), (0.0, ytop)], color="muted", width=style.CONSTR, dash="dashed")
     c.path([(x1, -0.1), (x1, ytop)], color="ink", width=style.CTRL)
@@ -52,7 +52,9 @@ def race(c):
     t = np.tan(np.radians(BRD_TH))
     c.polygon([tuple(f), tuple(f + (-b, 0.0)), tuple(f + (-b, b * t))], fill="light", color="ink",
               width=style.CTRL)
-    c.arc(tuple(f), 0.42, 180.0 - BRD_TH, 180.0, color="ink", width=style.CONSTR)
-    c.label(tuple(f + 0.42 * np.array([-1.0, 0.0])), r"10^\circ", pos="above left", gap=3)
-    body(c, "full can", f + (-b, b * t) + (0.11, 0.07 / 0.99), 0.07)
+    c.arc(tuple(f), 0.5, 180.0 - BRD_TH, 180.0, color="ink", width=style.CONSTR)
+    c.label(tuple(f + (-0.38, 0.0)), r"10^\circ", pos="below", gap=2)
+    th = np.radians(BRD_TH)
+    down, normal = np.array([np.cos(th), -np.sin(th)]), np.array([np.sin(th), np.cos(th)])
+    body(c, "full can", f + (-b, b * t) + 0.15 * down + 0.07 * normal, 0.07)  # resting on the slope
     c.view(-1.25, 4.3, -0.55, 2.05)

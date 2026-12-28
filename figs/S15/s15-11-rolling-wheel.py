@@ -15,7 +15,7 @@ from phb.figlib import figure
 from phb.figlib import physics as ph
 
 R = 0.5                       # the radius of the wheel in the drawing
-L = 0.42                      # the length of an arrow for the speed v
+L = 0.64                      # the length of an arrow for the speed v, a little more than R
 
 ALT = ("Three panels of the same wheel with spokes, each with dots at the top, the centre and the bottom. (a) "
        "Moving along: the wheel stands on a hatched floor, and an arrow of the same length points right from each "
@@ -38,11 +38,12 @@ def scene(c, top, mid, bottom, floor=True):
         if k:
             q = p + (k, 0.0)
             c.arrow(tuple(p), tuple(q), color="accent")
-            c.label(tuple(q), lab, pos="right" if k > 0 else "left", gap=2)
+            side = "right" if k > 0 else "left"
+            c.label(tuple(q), lab, pos=("above " + side) if (floor and y == 0.0) else side, gap=2)
         elif lab:
-            c.label(tuple(p), lab, pos="below right", gap=2)
+            c.label(tuple(p), lab, pos="below", gap=9)
         c.point(tuple(p), r=1.6)
-    c.view(-1.05, 1.15, -0.25, 1.15)
+    c.view(-1.1, 1.65, -0.42, 1.12)
 
 
 @figure("s15-11-rolling-wheel", size=(4.8, 1.75), panels=3, share=False, alt=ALT)
@@ -51,7 +52,7 @@ def rolling_wheel(a, b, c):
     scene(a, (L, "v"), (L, "v"), (L, "v"))
     b.caption = "turning"
     scene(b, (L, r"\omega r"), (0.0, None), (-L, r"\omega r"), floor=False)
-    turn_arrow(b, (0.0, R), R + 0.13, 20.0, 70.0, ccw=False)
-    b.label(tuple(np.array([0.0, R]) + (R + 0.13) * np.array([0.7071, 0.7071])), r"\omega", pos="above right", gap=2)
+    turn_arrow(b, (0.0, R), R + 0.13, -70.0, -20.0, ccw=False)
+    b.label(tuple(np.array([0.0, R]) + (R + 0.13) * np.array([0.7071, -0.7071])), r"\omega", pos="below right", gap=2)
     c.caption = "rolling"
     scene(c, (2 * L, "2v"), (L, "v"), (0.0, "0"))

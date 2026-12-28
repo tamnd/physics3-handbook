@@ -15,7 +15,7 @@ Bánh xe lăn trên mặt đất có đồng thời hai chuyển động. Tâm b
 Nhìn từ tâm, chuyển động quay làm mỗi điểm trên vành chuyển động dọc theo vành với tốc độ $\omega r$, theo @eq:rot-speed. Tại điểm ở đáy, chuyển động quay đưa vành lùi về phía sau, trong khi tâm tiến về phía trước. Điểm này chỉ đứng yên khi hai tốc độ bằng nhau:
 $$ v = \omega r . $$ {#eq:moi-rolling}
 
-Tại đỉnh, cả hai chuyển động đều hướng về phía trước, nên điểm ở đỉnh chuyển động với tốc độ $v + \omega r = 2v$, @fig:moi-rolling-wheel. Sau một vòng quay, bánh xe tiến về phía trước một đoạn bằng chu vi $2\pi r$. Ở đây $v$ là tốc độ của tâm so với mặt đất. Như ở Chương 10, $\omega$ tính bằng rad/s (math3:S19, Chương 6).
+Tại đỉnh, cả hai chuyển động đều hướng về phía trước, nên điểm ở đỉnh chuyển động với tốc độ $v + \omega r = 2v$, @fig:moi-rolling-wheel. Sau một vòng quay, bánh xe tiến về phía trước một đoạn bằng chu vi $2\pi r$. Như ở Chương 10, $\omega$ tính bằng rad/s (math3:S19, Chương 6).
 
 ::: figure fig:moi-rolling-wheel {fig=s15-11-rolling-wheel width=0.9}
 Bánh xe lăn không trượt sang phải, nhìn từ mặt đất. (a) Chuyển động tịnh tiến theo tâm làm mọi điểm chuyển động với tốc độ $v$. (b) Chuyển động quay quanh tâm làm điểm ở đỉnh tiến về phía trước, điểm ở đáy lùi về phía sau, cùng tốc độ $\omega r$. (c) Tổng của hai chuyển động, với $v = \omega r$: điểm ở đỉnh chuyển động với tốc độ $2v$, còn điểm ở đáy đứng yên tức thời.
@@ -25,7 +25,7 @@ Trên mặt dốc, lực ma sát nghỉ tại điểm ở đáy giữ cho bánh 
 
 ## Năng lượng của vật quay
 
-Vật quay có động năng, ngay cả khi tâm của vật đứng yên. Mỗi mẩu nhỏ khối lượng $m$, cách trục quay một khoảng $r$, chuyển động với tốc độ $\omega r$, theo @eq:rot-speed. Theo @eq:kpe-kinetic, động năng của mẩu đó là $\frac{1}{2} m (\omega r)^2 = \frac{1}{2} m r^2 \omega^2$. Mọi mẩu có chung một $\omega$, nên tổng theo các mẩu bằng $\frac{1}{2}\omega^2$ nhân với tổng các $m r^2$ của chúng. Tổng đó là $I$, theo @eq:moi-sum. Vậy vật quay quanh một trục cố định có **động năng quay** [@urone2022, Section 10.4]
+Bánh xe quay tại chỗ có động năng không? Có, dù tâm của bánh xe đứng yên. Mỗi mẩu nhỏ khối lượng $m$, cách trục quay một khoảng $r$, chuyển động với tốc độ $\omega r$, theo @eq:rot-speed. Theo @eq:kpe-kinetic, động năng của mẩu đó là $\frac{1}{2} m (\omega r)^2 = \frac{1}{2} m r^2 \omega^2$. Mọi mẩu có chung một $\omega$, nên tổng theo các mẩu bằng $\frac{1}{2}\omega^2$ nhân với tổng các $m r^2$ của chúng. Tổng đó là $I$, theo @eq:moi-sum. Vậy vật quay quanh một trục cố định có **động năng quay** [@urone2022, Section 10.4]
 $$ K_\text{rot} = \frac{1}{2} I\omega^2 . $$ {#eq:moi-krot}
 
 Biểu thức này có dạng của $\frac{1}{2} m v^2$, với $I$ thay cho $m$ và $\omega$ thay cho $v$, như ở @tbl:moi-twins. Đĩa ở @ex:moi-pulley, với $I = \qty{0.0050}{kg m^2}$, có động năng quay \qty{4.0}{J} khi quay với tốc độ góc \qty{40}{rad/s}.
@@ -49,7 +49,7 @@ Tốc độ là căn bậc hai dương (math3:S15, Chương 2):
 $$ v = \sqrt{\frac{2 g h}{1 + I/(m r^2)}} . $$ {#eq:moi-rolling-speed}
 :::
 
-Khối lượng và bán kính không xuất hiện riêng lẻ; chỉ có số $I/(m r^2)$. Vậy mọi vật có cùng cách khối lượng phân bố đều đạt cùng một tốc độ, dù nặng hay nhẹ, to hay nhỏ. Khối trượt không ma sát thì không quay, và $I = 0$ cho $v = \sqrt{2 g h}$, như ở Chương 4. Số $I/(m r^2)$ càng lớn thì tốc độ càng nhỏ, vì phần năng lượng dành cho chuyển động quay càng nhiều.
+Khối lượng và bán kính không xuất hiện riêng lẻ; chỉ có số $I/(m r^2)$. Vậy mọi vật có cùng cách khối lượng phân bố đều đạt cùng một tốc độ. Khối trượt không ma sát thì không quay, và $I = 0$ cho $v = \sqrt{2 g h}$, như ở Chương 4. Số $I/(m r^2)$ càng lớn thì tốc độ càng nhỏ, vì phần năng lượng dành cho chuyển động quay càng nhiều.
 
 Trên tấm ván dài $L$ nghiêng góc $\theta$, vật đã lăn được quãng đường $d$ dọc theo ván thì đã mất độ cao $d\sin\theta$. Theo @eq:moi-rolling-speed, khi đó $v^2$ tăng tỉ lệ thuận với $d$. Theo @eq:acc-v2 của Tập S14, $v^2 = 2 a d$ khi xuất phát từ trạng thái đứng yên, nên gia tốc không đổi [@ling2016, Section 11.1]:
 $$ a = \frac{g\sin\theta}{1 + I/(m r^2)} . $$ {#eq:moi-slope-a}
@@ -115,7 +115,7 @@ Kiểm tra: lon nặng có năng lượng gấp đôi để chia cho khối lư�
 
 ## Cuộc đua của bốn vật
 
-Phần mở đầu cho bốn vật đua với nhau: một lon đầy đồ uống loãng, một quả cầu đặc, một lon rỗng và một vòng. @eq:moi-slope-a xếp thứ tự các vật chỉ theo $I/(m r^2)$. Lon rỗng là một thành mỏng có hai đáy. Hai đáy chiếm khoảng một phần năm lượng kim loại của lon và là các đĩa. Vì vậy $I/(m r^2)$ của lon nhỏ hơn 1 một chút, khoảng 0,9. Trong lon đầy, đồ uống loãng hầu như không quay trên quãng đường ngắn. Vì vậy @sec:moi-shapes đã cho lon đầy giá trị gần đúng khoảng 0,04. Quả cầu đặc có 0,4, còn vòng có 1.
+Vật nào tới chân ván trước? Phần mở đầu cho bốn vật đua với nhau: một lon đầy đồ uống loãng, một quả cầu đặc, một lon rỗng và một vòng. @eq:moi-slope-a xếp thứ tự các vật chỉ theo $I/(m r^2)$. Lon rỗng là một thành mỏng có hai đáy. Hai đáy chiếm khoảng một phần năm lượng kim loại của lon và là các đĩa. Vì vậy $I/(m r^2)$ của lon nhỏ hơn 1 một chút, khoảng 0,9. Trong lon đầy, đồ uống loãng hầu như không quay trên quãng đường ngắn. Vì vậy @sec:moi-shapes đã cho lon đầy giá trị gần đúng khoảng 0,04. Quả cầu đặc có 0,4, còn vòng có 1.
 
 @fig:moi-energy-bars cho thấy năng lượng đi đâu ở chân ván. Mỗi vật bắt đầu với cùng một giá trị $m g h$ cho mỗi kilôgam. Lon đầy dành khoảng 4 phần trăm cho chuyển động quay, quả cầu đặc 29 phần trăm. Lon rỗng dành 47 phần trăm và vòng 50 phần trăm. Phần còn lại làm tâm chuyển động xuống dọc theo tấm ván.
 

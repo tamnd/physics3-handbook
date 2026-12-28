@@ -33,7 +33,7 @@ Xét bánh xe là một đĩa đặc khối lượng $M$, bán kính $R$, quay q
 Vật treo chịu hai lực: trọng lượng $m g$ hướng xuống và lực căng $F_T$ của dây hướng lên, như ở @sec:spr-tension. Vật nhanh dần theo chiều đi xuống, nên chọn chiều dương hướng xuống. Theo @eq:snd-second-law,
 $$ m g - F_T = m a . $$
 
-Bánh xe chịu ba lực. Lực căng $F_T$ kéo xuống tại vành. Trọng lượng $M g$ của bánh xe hướng xuống tại tâm, và trục đẩy lên tại tâm với lực $F_A$. Trọng lượng và lực đẩy của trục tác dụng tại trục quay, nên mômen của chúng bằng không. Dây rời vành theo phương tiếp tuyến, nên lực căng có cánh tay đòn $R$, theo @eq:trq-torque. Theo @eq:moi-second-law,
+Sợi dây tác dụng gì lên bánh xe? Bánh xe chịu ba lực. Lực căng $F_T$ kéo xuống tại vành. Trọng lượng $M g$ của bánh xe hướng xuống tại tâm, và trục đẩy lên tại tâm với lực $F_A$. Trọng lượng và lực đẩy của trục tác dụng tại trục quay, nên mômen của chúng bằng không. Dây rời vành theo phương tiếp tuyến, nên lực căng có cánh tay đòn $R$, theo @eq:trq-torque. Theo @eq:moi-second-law,
 $$ F_T R = I\alpha . $$
 
 Dây không trượt và không giãn. Vậy vật treo đi được quãng đường bằng quãng đường của một điểm trên vành. Gia tốc của vật là gia tốc tiếp tuyến của vành, $a = \alpha R$, theo @eq:rot-tangential. Thay $\alpha = a/R$ vào phương trình của bánh xe, ta được $F_T = (I/R^2)\,a$. Cộng phương trình này với phương trình của vật treo, ta được $m g = (m + I/R^2)\,a$, nên
