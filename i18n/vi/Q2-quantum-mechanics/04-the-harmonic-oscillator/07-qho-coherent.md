@@ -48,7 +48,7 @@ Ngọn đồi chạy qua chạy lại giữa $d$ và $-d$, và nó giữ nguyên
 (a) Mật độ của trạng thái thấp nhất đã được dời đi $d = 3\,x_0$, vào lúc đầu và sau mỗi một phần tám chu kì, cho đến nửa chu kì. Các chấm là một quả bóng được thả ở cùng chỗ vào cùng lúc. (b) Cũng điều ấy trong cả một chu kì, nhìn từ trên xuống: thời gian chạy sang phải, và dải đậm là nơi dễ tìm thấy hạt. Trong hình động, hãy thả bó sóng ở một chỗ khác hoặc với một độ tản mạn khác.
 :::
 
-Vì sao ở đây nó giữ được hình dạng, còn bó sóng tự do thì loe ra? Trong bó sóng tự do, các phần nhanh bỏ xa các phần chậm. Trên lò xo, các phần nhanh đi ra xa hơn, nhưng mọi phần cần cùng một thời gian để trở lại. Và trạng thái thấp nhất có đúng cái bề rộng mà ở đó sức ép của lò xo và sự loe ra của sóng cân bằng nhau.
+Vì sao ở đây nó giữ được hình dạng, còn bó sóng tự do thì loe ra? Trong bó sóng tự do, các phần nhanh bỏ xa các phần chậm. Trên lò xo, các phần nhanh đi ra xa hơn, nhưng mọi phần cần cùng một thời gian để trở lại. Và trạng thái thấp nhất có đúng cái bề rộng mà ở đó lực kéo về của lò xo và sự loe ra của sóng cân bằng nhau.
 
 ::: example ex:qho-gram (Một gam có bao nhiêu bậc?)
 Một vật một gam trên một lò xo mềm dao động với $\qty{1.0}{Hz}$ và $\qty{1.0}{cm}$ về mỗi phía. Từ @tbl:qho-scales, $x_0 = \qty{1.3e-16}{m}$. Vậy

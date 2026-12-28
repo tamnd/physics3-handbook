@@ -1,7 +1,7 @@
 ---
 title: Lên và xuống một chiếc thang
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/05-qho-ladder.md
-source_hash: "4fbbb30d"
+source_hash: "608a2f50"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ \hat{H}\,\bigl(\hat{a}^\dagger\psi\bigr) = (E + \hbar\omega)\,\hat{a}^\dagger
 Nếu $\psi$ là nghiệm của phương trình Schrödinger thì $\hat{a}^\dagger\psi$ cũng là nghiệm, cao hơn một bậc. Còn $\hat{a}\psi$ là nghiệm thấp hơn một bậc. Các trạng thái đứng trên một chiếc thang, @fig:qho-ladder. Các bậc cách nhau $\hbar\omega$ ở mọi chỗ, vì trong phép tính không có gì hỏi bạn đang đứng ở bậc nào.
 
 ::: figure fig:qho-ladder {fig=q2-04-ladder width=1 interactive=qho-ladder}
-Chiếc thang. (a) $\hat{a}^\dagger$ biến mỗi trạng thái thành trạng thái cao hơn kế tiếp, còn $\hat{a}$ biến nó thành trạng thái thấp hơn kế tiếp. Các con số là thừa số trong @eq:qho-roots. Dưới trạng thái thấp nhất không có gì. (b) Bước lên với $n = 1$ diễn ra thế nào: hàm $\xi\psi_1$ (đường đứt nét), đạo hàm $\psi_1'$ (đường chấm chấm) và hiệu của chúng (đường liền), bằng $\sqrt2$ nhân với $\hat{a}^\dagger\psi_1$. Nó có hai nút, nhiều hơn $\psi_1$ một nút. Trong hình động, hãy chọn một trạng thái khác, rồi chuyển từ từ từ bước lên sang bước xuống.
+Chiếc thang. (a) $\hat{a}^\dagger$ biến mỗi trạng thái thành trạng thái cao hơn kế tiếp, còn $\hat{a}$ biến nó thành trạng thái thấp hơn kế tiếp. Các con số là thừa số trong @eq:qho-roots. Dưới trạng thái thấp nhất không có gì. (b) Bước lên với $n = 1$ diễn ra thế nào: hàm $\xi\psi_1$ (đường đứt nét), đạo hàm $\psi_1'$ (đường chấm chấm) và hiệu của chúng (đường liền), bằng $\sqrt2$ nhân với $\hat{a}^\dagger\psi_1$. Nó có hai nút, nhiều hơn $\psi_1$ một nút. Trong hình động, hãy chọn một trạng thái khác, rồi chuyển dần từ bước lên sang bước xuống.
 :::
 
 ## Bậc thấp nhất

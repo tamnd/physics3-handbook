@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-10-babinet.py in Vietnamese.
+'(a)~complementary screens': '(a)~màn chắn bù'
+'(b)~slit and hair': '(b)~khe và sợi tóc'
+'slit, $70\ \text{µm}$': 'khe, $70\ \text{µm}$'
+'hair, $70\ \text{µm}$': 'sợi tóc, $70\ \text{µm}$'
+'whole screen': 'màn chắn kín'
+'beam, $1.5\ \mathrm{mm}$': 'chùm sáng, $1.5\ \mathrm{mm}$'
+'$y\;(\mathrm{mm})$': '$y\;(\mathrm{mm})$'
+'hair': 'sợi tóc'
+'Two panels. (a) A sketch: a card with a narrow upright slit, 70 micrometres wide, plus a lone upright strip of the same width, the hair, each under a dashed circle for the beam 1.5 millimetres across, together make a whole dark screen that blocks the beam. (b) The irradiance on a wall 2.0 metres away, relative to the centre of the open beam, against the height y from minus 60 to 60 millimetres, on a logarithmic scale from 10 to the minus 6 to 1. The slit, solid, has a central band and side bands with zeros every 18.6 millimetres. The hair, dashed, lies on the same curve with the same zeros, except in the middle, where it rises to a narrow peak near 1, the direct beam.': 'Hai hình. (a) Hình phác: tấm bìa có khe hẹp thẳng đứng, rộng 70 micrômét, cộng với dải thẳng đứng riêng lẻ cùng bề rộng, là sợi tóc, mỗi cái dưới vòng tròn nét đứt chỉ chùm sáng rộng 1,5 milimét, ghép lại thành màn chắn tối kín chắn cả chùm sáng. (b) Độ rọi năng lượng trên tường cách 2,0 mét, so với tâm của chùm sáng không bị chắn, theo độ cao y từ âm 60 đến 60 milimét, trên thang logarit từ 10 mũ âm 6 đến 1. Khe, đường liền, có vân sáng giữa và các vân sáng bên với các điểm không cách nhau 18,6 milimét. Sợi tóc, đường nét đứt, nằm trên cùng đường cong với cùng các điểm không, trừ ở giữa, nơi nó vọt lên thành đỉnh hẹp gần 1, là chùm sáng trực tiếp.'

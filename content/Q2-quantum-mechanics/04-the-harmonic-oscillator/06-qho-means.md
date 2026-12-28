@@ -66,5 +66,5 @@ Is this true for the real molecule? Nearly. Carbon monoxide has a weak band near
 ::: check chk:qho-means
 1. A particle on a spring has $\Delta x = 1.58\,x_0$ in one of the states. Which state is it, and what is $\Delta p$?
 2. Find the integral of $\psi_4\,x\,\psi_3$, and the integral of $\psi_5\,x\,\psi_3$.
-3. A friend says: "In the lowest state the atoms have only potential energy, because they are at rest." Correct him with numbers for carbon monoxide.
+3. A friend says: "In the lowest state the atoms have only potential energy, because they are at rest." Answer with numbers for carbon monoxide.
 :::

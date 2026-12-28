@@ -1,7 +1,7 @@
 ---
 title: Một phân tử thật
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/08-qho-molecules.md
-source_hash: "4c319b68"
+source_hash: "081e7898"
 translator: agent
 reviewed_by: ""
 ---

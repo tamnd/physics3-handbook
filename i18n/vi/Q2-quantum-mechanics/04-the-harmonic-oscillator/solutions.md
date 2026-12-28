@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:qho-molecules
 1. Mỗi bậc thấp hơn bậc trước $\qty{20}{cm^{-1}}$, nên $2\chi\,\hbar\omega = 20$. Bậc thứ nhất là $\hbar\omega$ bớt đi 20, nên $\hbar\omega = \qty{1020}{cm^{-1}}$ và $\chi = 20/2040 = 0{,}0098$. Các bậc xuống đến không ở gần $n + 1 = 1/(2\chi) = 51$, vậy có khoảng 50 bậc.
-2. Độ sâu do điện tích của các electron và của hai hạt nhân quyết định, mà nơtron thì không có điện tích. Nhưng phân tử xuất phát từ mức thấp nhất của nó. Ở phân tử nặng, mức này nằm thấp hơn, nên cần nhiều năng lượng hơn để phá vỡ nó.
+2. Độ sâu do điện tích của các electron và của hai hạt nhân quyết định, mà neutron thì không có điện tích. Nhưng phân tử xuất phát từ mức thấp nhất của nó. Ở phân tử nặng, mức này nằm thấp hơn, nên cần nhiều năng lượng hơn để phá vỡ nó.
 3. Một cái giếng như thế có $b$ âm. Vậy $\langle x\rangle$ âm, và $n$ càng lớn thì nó càng âm. Vị trí trung bình lại dời về phía thoải.
 :::
 
@@ -269,7 +269,7 @@ Lúc đầu, $A + B = s^2$. Với $\cos2\omega t = \cos^2\omega t - \sin^2\omega
 :::
 
 ::: solution exr:qho-oxygen
-(a) $12 \times 17{,}999/29{,}999 = 7{,}200$, và $\sqrt{6{,}856/7{,}200} = 0{,}9758$. (b) $2169{,}81 \times 0{,}97584 = 2117{,}39$, và $13{,}288 \times 0{,}97584^2 = 12{,}654$. Bậc là $2117{,}39 - 2 \times 12{,}654$. (c) Nguyên tử nhẹ chuyển động nhiều hơn, nên ở đó một nơtron có ảnh hưởng lớn hơn. $1/\mu$ là tổng của $1/m$ của hai nguyên tử. Một nơtron lấy đi 0,0064 từ $1/12$, còn hai nơtron lấy đi 0,0070 từ $1/16$.
+(a) $12 \times 17{,}999/29{,}999 = 7{,}200$, và $\sqrt{6{,}856/7{,}200} = 0{,}9758$. (b) $2169{,}81 \times 0{,}97584 = 2117{,}39$, và $13{,}288 \times 0{,}97584^2 = 12{,}654$. Bậc là $2117{,}39 - 2 \times 12{,}654$. (c) Nguyên tử nhẹ chuyển động nhiều hơn, nên ở đó một neutron có ảnh hưởng lớn hơn. $1/\mu$ là tổng của $1/m$ của hai nguyên tử. Một neutron lấy đi 0,0064 từ $1/12$, còn hai neutron lấy đi 0,0070 từ $1/16$.
 :::
 
 ::: answer exr:qho-chloride
