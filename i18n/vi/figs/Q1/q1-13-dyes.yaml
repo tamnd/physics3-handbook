@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-13-dyes.py in Vietnamese.
+'(a)~cyanines': '(a)~các xianin'
+'(b)~polyenes': '(b)~các polyen'
+'Two graphs. Graph a: the box length in nanometres, from 0.6 to 1.8, against the number k of extra units, from 0 to 3. Four dots lie on a straight line that rises from 0.81 to 1.57. Graph b: the wavelength in nanometres, from 0 to 2000, against the number of double bonds, from 2 to 15. Eight dots for the measured polyenes rise slowly from 217 to 504 and level off. A dashed line for the box model rises steeply from 325 to about 2000.': 'Hai đồ thị. Đồ thị a: chiều dài hộp tính bằng nanômét, từ 0,6 đến 1,8, theo số k đơn vị thêm vào, từ 0 đến 3. Bốn chấm nằm trên một đường thẳng đi lên từ 0,81 đến 1,57. Đồ thị b: bước sóng tính bằng nanômét, từ 0 đến 2000, theo số liên kết đôi, từ 2 đến 15. Tám chấm ứng với các polyen đã đo đi lên chậm từ 217 đến 504 rồi chững lại. Một đường nét đứt của mô hình hộp đi lên rất dốc từ 325 đến khoảng 2000.'
+'box': 'hộp'
+'double bonds': 'liên kết đôi'

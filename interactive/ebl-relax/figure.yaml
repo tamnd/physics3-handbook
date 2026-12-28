@@ -1,0 +1,54 @@
+# B2, chapter 2, fig:ebl-step. The warming of a model planet after the absorbed sunlight rises by a step dF, as in
+# figs/B2/b2-02-step.py, by eq:ebl-relax. The reader sets the depth H of the mixed layer and the step dF. The
+# climate heat capacity is c_a = rho c H with rho = 1000 kg/m^3 and c = 4180 J/(kg K), rounded to three figures as in
+# the text, and lambda_c = 3.78 W/(m^2 K). The readout gives the relaxation time tau = c_a/lambda_c and the end
+# dF/lambda_c. At the start, 70 m and 1 W/m^2, it is the still picture.
+inputs:
+  - key: h
+    label:
+      en: "Depth of the mixed layer, <var>H</var> (m)"
+      vi: "Độ sâu của lớp xáo trộn, <var>H</var> (m)"
+    min: 2
+    max: 200
+    step: 1
+    start: 70
+  - key: df
+    label:
+      en: "Step in the absorbed sunlight, Δ<var>F</var> (W/m²)"
+      vi: "Bước tăng của ánh nắng được hấp thụ, Δ<var>F</var> (W/m²)"
+    min: 0.5
+    max: 4
+    step: 0.1
+    start: 1
+readout:
+  - key: tau
+    label:
+      en: "relaxation time"
+      vi: "thời gian hồi phục"
+    unit: "yr"
+    digits: 2
+  - key: end
+    label:
+      en: "final warming"
+      vi: "độ nóng lên cuối cùng"
+    unit: "K"
+    digits: 3
+say:
+  fast:
+    en: "A shallow layer settles within months: there is little water to warm."
+    vi: "Một lớp nông ổn định trong vài tháng: chỉ có ít nước phải làm nóng."
+  years:
+    en: "A layer of some tens of metres takes a few years to close most of the gap."
+    vi: "Một lớp sâu vài chục mét cần vài năm để lấp gần hết khoảng chênh."
+  slow:
+    en: "A thick layer holds so much water that it takes more than five years to close 63 percent of the way."
+    vi: "Một lớp dày chứa nhiều nước đến mức cần hơn năm năm để đi được 63 phần trăm quãng đường."
+# Section 5: c_a = 2.93e8 J/(m^2 K) for 70 m, tau = 2.93e8/3.78 s = 2.46 yr, end 1/3.78 = 0.265 K. A pond of 2 m has
+# c_a = 8.36e6 J/(m^2 K) and settles in weeks; a layer of 200 m has tau = 7.0 yr.
+checks:
+  - in: {h: 70, df: 1}
+    out: {ca: 293000000, tau: 2.456059173422925, end: 0.2645502645502646, say: years}
+  - in: {h: 2, df: 1}
+    out: {ca: 8360000, tau: 0.07007731976046298, say: fast}
+  - in: {h: 200, df: 4}
+    out: {ca: 836000000, tau: 7.007731976046298, end: 1.0582010582010584, say: slow}

@@ -58,8 +58,8 @@ with $h_0$ in radians. Where $\tan\varphi\tan\delta > 1$ the Sun never sets, and
 
 At an equinox, $\delta = 0$, the equator gets $\bar Q = S/\pi$. For $S = S_0$ this is $\qty{433}{W/m^2}$. @fig:ebl-insolation draws @eq:ebl-daily for every latitude and day of the year.
 
-::: figure fig:ebl-insolation {fig=b2-02-insolation width=1}
-The daily insolation at the top of the air against the latitude and the month, from @eq:ebl-daily with $S_0 = \qty{1361}{W/m^2}$ and the distance of each day. Lines of equal insolation every $\qty{50}{W/m^2}$, thicker every $\qty{100}{W/m^2}$. The shaded areas get no sunlight, the polar night. The dashed line is the latitude where the Sun is overhead at noon. A model value from the geometry, not a measurement.
+::: figure fig:ebl-insolation {fig=b2-02-insolation width=1 interactive=ebl-latitude}
+The daily insolation at the top of the air against the latitude and the month, from @eq:ebl-daily with $S_0 = \qty{1361}{W/m^2}$ and the distance of each day. Lines of equal insolation every $\qty{50}{W/m^2}$, thicker every $\qty{100}{W/m^2}$. The shaded areas get no sunlight, the polar night. The dashed line is the latitude where the Sun is overhead at noon. A model value from the geometry, not a measurement. In the moving figure a slider sets the day of the year, and the graph gives the insolation of that day against the latitude.
 :::
 
 ::: example ex:ebl-solstice (The pole and the equator on 21 June)

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/exercises.md
-source_hash: "30e73660"
+source_hash: "e37db515"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,4 +58,63 @@ Một người cúi về phía trước, lưng nằm ngang, để nâng một c�
 
 ::: figure fig:trq-exr-back {fig=s15-09-exr-back width=0.8}
 Mô hình lưng trong @exr:trq-back: một thanh nằm ngang quay quanh chân cột sống, cùng các lực làm thanh quay.
+:::
+
+## Thang
+
+::: exercise exr:trq-ladder-angle (Góc nhỏ nhất của cái thang) {level=1 kind=computation}
+Cái thang đồng chất dựa vào bức tường nhẵn, chân thang đặt trên sàn có $\mu_s = 0{,}30$. Vật được xét là cái thang, và $\theta$ là góc giữa thang và sàn. (a) Tìm góc nhỏ nhất mà thang còn đứng yên. (b) Tìm hệ số ma sát nghỉ nhỏ nhất cho thang ở \qty{65}{°}, và cho biết thang có đứng được trên sàn này không. (c) Nước trên sàn làm hệ số giảm một nửa, còn 0,15. Tìm góc nhỏ nhất mới.
+:::
+
+::: exercise exr:trq-ladder-painter (Người thợ sơn ở lưng chừng thang) {level=2 kind=computation}
+Cái thang đồng chất dài \qty{5.0}{m}, khối lượng \qty{20}{kg}, dựa vào bức tường nhẵn và hợp với sàn góc \qty{70}{°}, @fig:trq-exr-ladder-painter. Người thợ sơn \qty{60}{kg} đứng yên trên thang, cách chân thang \qty{3.5}{m}, đo dọc theo thang. Vật được xét là cái thang, nhìn từ bên cạnh với bức tường ở bên phải, và trục quay ở chân thang. (a) Tìm phản lực pháp tuyến của sàn, lực đẩy của tường và lực ma sát của sàn. (b) Tìm hệ số ma sát nghỉ nhỏ nhất ở chân thang. (c) Sàn cho $\mu_s = 0{,}25$. Tìm quãng đường dọc theo thang mà người thợ sơn có thể trèo trước khi thang trượt.
+:::
+
+::: figure fig:trq-exr-ladder-painter {fig=s15-09-exr-ladder-painter width=0.6}
+Cái thang của @exr:trq-ladder-painter dựa vào bức tường nhẵn, với người thợ sơn đứng cách chân thang \qty{3.5}{m}. Hình không vẽ lực nào.
+:::
+
+::: exercise exr:trq-ladder-rough-wall (Ma sát cả ở tường) {level=3 kind=derivation}
+Cái thang đồng chất dài $L$, trọng lượng $F_g$, đứng trên sàn có hệ số $\mu_s$ và hợp với sàn góc $\theta$. Đầu trên của thang dựa vào bức tường không nhẵn, với hệ số $\mu_w$ giữa tường và thang. Vật được xét là cái thang, nhìn từ bên cạnh với bức tường ở bên phải, và trục quay ở chân thang. (a) Thang sắp trượt. Vẽ năm lực tác dụng lên thang, và chứng tỏ rằng ở góc này $\tan\theta = (1 - \mu_s\mu_w)/(2\mu_s)$. (b) Chứng tỏ rằng kết quả không phụ thuộc vào $L$ hay $F_g$, và nó cho @eq:trq-ladder khi tường nhẵn. (c) Tìm góc nhỏ nhất với $\mu_s = 0{,}40$ và $\mu_w = 0{,}30$, và so sánh với trường hợp tường nhẵn. (d) Giải thích vì sao quy tắc an toàn vẫn có thể coi tường là nhẵn.
+:::
+
+## Vật bị lật
+
+::: exercise exr:trq-stance (Chụm chân, dang chân) {level=1 kind=estimation}
+Coi người đứng là vật rắn có trọng tâm cao khoảng \qty{1.0}{m} so với sàn. Khi chụm chân, mép của mặt chân đế cách giá của trọng lượng khoảng \qty{0.12}{m} về mỗi bên. Khi dang chân, mép đó cách khoảng \qty{0.30}{m} về mỗi bên. Vật được xét là người đó, và trục quay dọc theo mép ngoài của một bàn chân. (a) Ước lượng góc lật sang bên khi chụm chân và khi dang chân. (b) Khi khuỵu gối, trọng tâm hạ xuống còn khoảng \qty{0.80}{m}. Ước lượng góc lật khi dang chân. (c) Người thật không phải là vật rắn. Hãy nói người đứng trên xe buýt đang rẽ làm được gì mà vật rắn không làm được.
+:::
+
+::: exercise exr:trq-cabinet-drawer (Tủ hồ sơ có ngăn kéo mở) {level=2 kind=context}
+Tủ hồ sơ đứng trên sàn nằm ngang, sâu \qty{0.50}{m} từ mặt trước tới mặt sau. Không kể ngăn kéo trên cùng, tủ có khối lượng \qty{30}{kg}, với trọng tâm nằm giữa mặt trước và mặt sau. Ngăn kéo trên cùng chứa đầy đồ có khối lượng \qty{15}{kg}. Khi ngăn kéo được kéo ra, trọng tâm của nó nằm phía trước tủ, cách mặt trước \qty{0.30}{m}. Vật được xét là tủ cùng ngăn kéo, nhìn từ bên cạnh với mặt trước ở bên phải. Trục quay là cạnh đáy phía trước. (a) Tìm mômen của mỗi trọng lượng đối với trục này, kèm theo dấu, và cho biết tủ có bị lật không. (b) Tìm vị trí trọng tâm của tủ và ngăn kéo. (c) Một em bé ấn thẳng xuống ngăn kéo đang mở, ở chỗ phía trước tủ, cách mặt trước \qty{0.45}{m}. Tìm lực ấn nhỏ nhất làm tủ bị lật. (d) Nhiều tủ chỉ cho mở mỗi lần một ngăn kéo. Giải thích vì sao.
+:::
+
+::: exercise exr:trq-tip-or-slide (Lật hay trượt?) {level=2 kind=computation}
+Thùng hàng đồng chất rộng \qty{0.60}{m}, cao \qty{0.90}{m}, khối lượng \qty{50}{kg}, đứng trên sàn có $\mu_s = 0{,}50$. Người công nhân đẩy thùng theo phương ngang, ở độ cao $h$ so với sàn, vuông góc với một mặt thùng. Vật được xét là thùng hàng, nhìn từ bên cạnh với lực đẩy hướng sang phải. Trục quay là cạnh đáy ở phía thùng bị đẩy tới. (a) Tìm lực đẩy làm thùng trượt, nếu thùng không bị lật. (b) Tìm lực đẩy ở cạnh trên làm thùng bị lật, nếu thùng không trượt. Khi người công nhân đẩy ở cạnh trên, điều gì xảy ra trước? (c) Chứng tỏ rằng lực đẩy làm thùng lật ở độ cao $h$ là $F_g w/(2h)$, với $w$ là bề rộng. Tìm điểm cao nhất mà lực đẩy ở đó làm thùng trượt mà không lật. (d) Trên sàn ướt, $\mu_s = 0{,}20$. Giải thích vì sao khi đó thùng trượt dù người công nhân đẩy ở đâu.
+:::
+
+::: exercise exr:trq-coach-tilt (Xe khách trên bệ nghiêng) {level=2 kind=context}
+Ở Anh, xe buýt hay xe khách một tầng chở đầy tải không được lật trên bệ nghiêng \qty{35}{°} về cả hai phía [@ukpsv1981]. Một xe khách có bánh xe bên trái và bên phải cách nhau \qty{2.1}{m}. Khi chở đầy tải, trọng tâm của xe nằm chính giữa hai bên bánh xe, cao \qty{1.25}{m} so với bệ. Vật được xét là xe khách cùng tải, nhìn từ phía sau, và trục quay dọc theo các bánh xe ở phía thấp. Coi xe khách là vật rắn. (a) Tìm góc nghiêng mà tại đó xe sẽ lật, và cho biết xe có qua phép thử không. (b) Tìm độ cao lớn nhất của trọng tâm để xe vẫn qua phép thử. (c) Các thùng hành lý đầy trên nóc xe nâng trọng tâm lên \qty{1.55}{m}. Xe còn qua phép thử không? (d) Hãy nói vì sao lò xo và lốp xe làm xe khách thật bị lật ở góc nghiêng nhỏ hơn mô hình vật rắn.
+:::
+
+## Bài thực hành
+
+::: exercise exr:trq-ruler-data (Cái thang bằng thước kẻ trên tấm bìa) {level=2 kind=data}
+Một học sinh làm bài thực hành của @sec:trq-ladder-lab với thước không có đồng xu dài \qty{32.0}{cm}, nên $f = 0{,}500$. Bạn học sinh đó dán một tấm bìa lên bàn dưới chân thước, và dán tấm nhựa lên mặt hộp. Bảng cho $d$ và $h$ ở vị trí cuối cùng mà thước còn đứng được, trong năm lần đo. Đây là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy kết quả của bài thực hành như vậy.
+
+| Lần đo | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| $d$ (cm) | 16,2 | 16,6 | 16,4 | 16,0 | 16,8 |
+| $h$ (cm) | 27,6 | 27,4 | 27,5 | 27,7 | 27,2 |
+
+(a) Kiểm tra rằng $h^2 + d^2$ gần bằng $L^2$ ở lần đo 5. (b) Dùng @eq:trq-ruler tìm $\mu_s$ cho mỗi lần đo, rồi tìm giá trị trung bình và nửa khoảng biến thiên. (c) Sau đó học sinh đó dán đồng xu lên thước, để $f = 0{,}650$. Dự đoán góc mà tại đó thước trượt, và khoảng cách $d$ của chân thước khi đó. (d) Một người bạn không dán tấm nhựa lên mặt hộp. Giá trị $\mu_s$ của người bạn đó ra lớn hơn hay nhỏ hơn? Giải thích.
+:::
+
+## Quan niệm sai
+
+::: exercise exr:trq-mis-shallow (Xa tường) {level=1 kind=context}
+Một người bạn đặt cái thang đồng chất ở xa bức tường nhẵn, hợp với sàn góc \qty{62}{°}. Người bạn nói rằng ở đó thang không thể ngã ngửa ra khỏi tường. Bạn thì sẽ đặt thang ở \qty{78}{°}. Sàn cho $\mu_s = 0{,}25$, và vật được xét là cái thang. (a) Tìm hệ số ma sát nghỉ nhỏ nhất ở mỗi góc, và cho biết thang nào đứng yên. (b) Tìm góc nhỏ nhất mà thang đứng được trên sàn này. (c) Hãy nói điều đúng trong nỗi lo của người bạn về cái thang dốc.
+:::
+
+::: exercise exr:trq-mis-spanner (Đẩy mạnh hơn?) {level=2 kind=context}
+Con ốc bánh xe cần mômen lực \qty{90}{N m} để bắt đầu quay. Bạn đẩy vuông góc ở đầu cần vặn bánh xe, cách trục con ốc \qty{0.30}{m}, với lực \qty{250}{N}, là lực đẩy mạnh nhất của bạn. Vật được xét là cần vặn, và trục quay là trục của con ốc. (a) Tìm mômen lực của bạn, và cho biết con ốc có quay không. (b) Một người bạn nói rằng bạn chỉ cần đẩy mạnh hơn. Tìm lực đẩy cần có ở cùng chỗ đó. (c) Bạn lồng một ống chắc lên tay cầm và đẩy vuông góc ở chỗ cách trục \qty{0.50}{m}. Tìm lực đẩy nhỏ nhất làm con ốc quay lúc này. Hãy nói người bạn có quan niệm sai nào.
 :::
