@@ -837,6 +837,19 @@ spin quantum number: số lượng tử spin
 spin magnetic quantum number: số lượng tử từ spin
 g-factor of a magnetic moment: thừa số g của một mômen từ
 spin angular momentum of the electron: mômen động lượng spin của electron
+fraction of the atoms that leave a filter in its plus beam: phần nguyên tử ra khỏi bộ lọc theo chùm cộng
+fraction of the atoms that leave a filter in its minus beam: phần nguyên tử ra khỏi bộ lọc theo chùm trừ
+mean component of the spin along a tilted axis: thành phần trung bình của spin dọc theo một trục nghiêng
+energy of a Zeeman sublevel: năng lượng của một mức con Zeeman
+energy of a level without a field: năng lượng của một mức khi không có từ trường
+spacing of the Zeeman lines in frequency: khoảng cách tần số giữa các vạch Zeeman
+wavelength of a spectral line: bước sóng của một vạch phổ
+spacing of the Zeeman lines in wavelength: khoảng cách bước sóng giữa các vạch Zeeman
+effective g-factor of a spectral line: thừa số g hiệu dụng của một vạch phổ
+distance from a magnet along its axis: khoảng cách tới nam châm dọc theo trục
+magnetic moment of the second magnet: mômen từ của nam châm thứ hai
+product of the field and the cube of the distance on the axis of a magnet: tích của từ trường với lập phương khoảng cách trên trục nam châm
+change of the reading of a kitchen scale: độ thay đổi số chỉ của cân nhà bếp
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
@@ -1204,6 +1217,16 @@ ratio of the three-slit term to the sum of the pair terms: tỉ số giữa ph�
 length of a wave train: chiều dài của một đoàn sóng
 time for which a counter is blind after a count: khoảng thời gian máy đếm bị mù sau mỗi lần đếm
 standard deviation of a result: độ lệch chuẩn của một kết quả
+probability current in one dimension: dòng xác suất trong một chiều
+wave function in momentum space, in one dimension: hàm sóng trong không gian động lượng, trong một chiều
+momentum operator: toán tử động lượng
+standard deviation of the position of a particle: độ lệch chuẩn của vị trí một hạt
+standard deviation of the momentum of a particle: độ lệch chuẩn của động lượng một hạt
+width of a Gaussian packet at a later time: bề rộng của một bó sóng Gauss ở thời điểm sau
+density of the probability to find a particle: mật độ của xác suất tìm thấy hạt
+wave number that sets a wave function in motion: số sóng làm cho một hàm sóng chuyển động
+mean position of a packet: vị trí trung bình của một bó sóng
+time in which a packet doubles its width: thời gian để bề rộng của bó sóng tăng gấp đôi
 
 # E2 Electronics
 conductance: điện dẫn

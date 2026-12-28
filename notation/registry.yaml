@@ -86,6 +86,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the eccentricity of the orbit'
       # F5 chapter 2, Numbers in a computer
       - scope: F5/02-numbers-in-a-computer
         meaning: 'the biased exponent field of a float'
@@ -222,6 +225,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the product $Bz^3$, the same at every distance on the axis'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the wave number of a plane wave'
@@ -599,6 +605,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'a root of $f$'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the radius of the orbit'
@@ -1477,6 +1486,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the energy of the level without a field'
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the rest energy mc^2 of a body
@@ -1501,6 +1513,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the wavelength of a line'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the wavelength of the electrons'
@@ -1695,6 +1710,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the constant $f''''(r)/(2f''(r))$ of the error law'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the coefficient of the leading error, $e \approx C\,\Delta t^p$'
@@ -2004,6 +2022,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the mean anomaly, $2\pi(t - t_\mathrm{p})/P$'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the mass of the atom'
@@ -2541,6 +2562,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the order of convergence'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the probability that an electron lands in one strip, or the momentum of a particle'
@@ -2622,6 +2646,12 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the probability to find the particle between two marks'
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the period of the orbit'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the fraction of the moments'
@@ -3092,6 +3122,9 @@ symbols:
     meaning: the pressure difference across a pump
     volume: B1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of the momentum'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the change of momentum, $p_\text{final} - p_\text{initial}$, in kg m/s'
@@ -3554,6 +3587,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the eccentric anomaly'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the mechanical energy of a system, $K + U_g + U_s$'
@@ -3888,6 +3924,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the bound on $\lvert f'''' \rvert/(2\lvert f'' \rvert)$ near the root'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the kinetic energy of a body'
@@ -4807,6 +4846,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the distance from the centre of a magnet along its axis'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the distance from the spot to the screen or the eye'
@@ -4924,6 +4966,9 @@ symbols:
     meaning: the width of a strip
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of the position'
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: displacement, x_\text{final} - x_\text{initial}
@@ -5463,6 +5508,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the phase of the wave at one place'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the angle of one point of a source from the axis'
@@ -5726,6 +5774,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the momentum-space wave function'
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'a relation between groups'
@@ -6459,6 +6510,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the amplitude of the wave that comes back'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the bulk modulus'
@@ -7255,6 +7309,26 @@ symbols:
   - latex: '\boldsymbol{\mu}_s'
     macro: '\boldsymbol{\mu}_s'
     meaning: 'the magnetic moment of the spin of the electron'
+    volume: Q1
+  - latex: 'P_+'
+    macro: 'P_+'
+    meaning: 'the fraction that passes into the beam $+\theta$'
+    volume: Q1
+  - latex: 'P_-'
+    macro: 'P_-'
+    meaning: 'the fraction that passes into the beam $-\theta$'
+    volume: Q1
+  - latex: '\langle S_\theta \rangle'
+    macro: '\langle S_\theta \rangle'
+    meaning: 'the mean component of the spin along the axis at the angle $\theta$'
+    volume: Q1
+  - latex: 'g_\mathrm{eff}'
+    macro: 'g_\mathrm{eff}'
+    meaning: 'the effective g-factor of a spectral line'
+    volume: Q1
+  - latex: '\mu'''
+    macro: '\mu'''
+    meaning: 'the moment of the second magnet in the lab'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
@@ -8502,6 +8576,10 @@ symbols:
     macro: '\Delta f'
     meaning: 'the distance between the blue and the red focus'
     volume: E3
+    local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the spacing of the Zeeman lines in frequency'
   - latex: 'P_1'
     macro: 'P_1'
     meaning: 'the power of the crown lens of an achromat'
@@ -9468,6 +9546,10 @@ symbols:
     macro: '\Delta M'
     meaning: 'the shift of the zero point of the Cepheids, in magnitudes'
     volume: A1
+    local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the change of the scale reading'
   - latex: "H_0'"
     macro: "H_0'"
     meaning: 'the Hubble constant after a shift of the zero point of the Cepheids'
@@ -9875,6 +9957,23 @@ symbols:
     macro: 'U_2'
     meaning: 'the potential energy of a system at moment 2'
     volume: S15
+  # F5 Computational physics, chapter 3
+  - latex: '\mathrm{tol}'
+    macro: '\mathrm{tol}'
+    meaning: 'the tolerance at which a method stops'
+    volume: F5
+  - latex: 'x_n'
+    macro: 'x_n'
+    meaning: 'the guess after $n$ steps'
+    volume: F5
+  - latex: 'e_n'
+    macro: 'e_n'
+    meaning: 'the error $x_n - r$ of the guess'
+    volume: F5
+  - latex: 's_n'
+    macro: 's_n'
+    meaning: 'the slope of the secant through the last two points'
+    volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'
     macro: '\Psi'
@@ -9896,6 +9995,34 @@ symbols:
   - latex: '\delta_2'
     macro: '\delta_2'
     meaning: 'the sum of the absolute values of the three pair terms'
+    volume: Q2
+  - latex: '\hat{p}'
+    macro: '\hat{p}'
+    meaning: 'the momentum operator'
+    concept: momentum-operator
+    volume: Q2
+  - latex: '\langle p \rangle'
+    macro: '\langle p \rangle'
+    meaning: 'the mean of the momentum'
+    volume: Q2
+  - latex: '\langle K \rangle'
+    macro: '\langle K \rangle'
+    meaning: 'the mean kinetic energy'
+    volume: Q2
+  - latex: '\langle x \rangle'
+    macro: '\langle x \rangle'
+    meaning: 'the expectation value of the position'
+    concept: expectation-value
+    volume: Q2
+  - latex: 'U(x)'
+    macro: 'U(x)'
+    meaning: 'the potential energy of a particle at the place x'
+    concept: potential-energy
+    volume: Q2
+  - latex: 'j(x,t)'
+    macro: 'j(x,t)'
+    meaning: 'the probability current'
+    concept: probability-current
     volume: Q2
   # S15 Energy, Momentum and Rotation, chapter 5
   - latex: 'E_\text{in}'

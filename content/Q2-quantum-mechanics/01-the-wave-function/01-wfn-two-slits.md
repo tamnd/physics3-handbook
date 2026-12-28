@@ -51,7 +51,7 @@ The third term is the one that the sand lacks. It is positive where the two wave
 
 A complex number is an arrow in a plane. Its length is the absolute value, and its angle is the phase. To add two complex numbers, put the tail of the second arrow at the tip of the first. The sum is the arrow from start to end. @fig:wfn-arrows does this at the three places of the table.
 
-::: figure fig:wfn-arrows {fig=q2-01-arrows width=1}
+::: figure fig:wfn-arrows {fig=q2-01-arrows width=1 interactive=wfn-arrows}
 The amplitudes of the two slits as arrows of equal length, and their sum (thick). (a) At the centre the arrows point the same way, and the sum has twice the length of one. (b) At half the way to the dark place they stand at a right angle. (c) At the dark place they are opposite, and the sum has no length. The count is the square of the length of the sum.
 :::
 

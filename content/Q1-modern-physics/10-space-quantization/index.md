@@ -12,7 +12,7 @@ This chapter asks why a beam of silver atoms splits into exactly two beams in a 
 
 Each silver atom is a small magnet, and a magnet in a field that changes from place to place feels a force. If the atoms pointed every which way, the force would spread the beam into one wide band. Instead each atom went one of two ways. The direction of an atom's magnet is quantized, as its energy is in Chapter 8. Gerlach and Stern read their result through the orbits of Bohr. Three years later it turned out to show something else: the electron carries an angular momentum and a magnet of its own, its spin.
 
-Section 1 shows why an electron that circles a nucleus is a magnet, and finds the natural unit of atomic magnets (@sec:stg-atomic-magnets). Section 2 finds the force on a small magnet in a field that is not uniform, and what a classical beam should look like (@sec:stg-gradient). Section 3 rebuilds the experiment of 1922 from its numbers and checks the size of the splitting (@sec:stg-experiment). Section 4 explains why silver gives two spots and not an odd number (@sec:stg-spin).
+Section 1 shows why an electron that circles a nucleus is a magnet, and finds the natural unit of atomic magnets (@sec:stg-atomic-magnets). Section 2 finds the force on a small magnet in a field that is not uniform, and what a classical beam should look like (@sec:stg-gradient). Section 3 rebuilds the experiment of 1922 from its numbers and checks the size of the splitting (@sec:stg-experiment). Section 4 explains why silver gives two spots and not an odd number (@sec:stg-spin). Section 5 puts filters in a row and finds the fractions that pass (@sec:stg-filters). Section 6 reads the same quantization from the splitting of spectral lines and measures fields on the Sun (@sec:stg-zeeman). In the lab of Section 7 a kitchen scale weighs the force of a gradient on a magnet (@lab:stg-magnet-gradient). Section 8 collects six wrong ideas (@sec:stg-misconceptions).
 
 ## Goals
 
@@ -26,6 +26,9 @@ Section 1 shows why an electron that circles a nucleus is a magnet, and finds th
 - Find the moment of silver from the 1922 trace, and say which unknowns limit the result.
 - Explain space quantization with the magnetic quantum number, and why it predicts an odd number of spots for an orbital moment.
 - Explain the two spots of silver with the spin of the electron and its g-factor.
+- Use Stern-Gerlach filters in a row to predict the fractions that pass, as a first look at quantum states.
+- Compute the normal Zeeman splitting, and use it to find $e/m$ and the field of a sunspot.
+- Measure the moment of a magnet from the force in a field gradient, and find the moment of one of its atoms.
 
 ## Prerequisites
 
