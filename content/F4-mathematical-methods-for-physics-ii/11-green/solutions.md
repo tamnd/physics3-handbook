@@ -26,7 +26,7 @@ title: Solutions
 
 ::: answer chk:grn-causal
 1. Before $t'$ the force is zero and the mass is at rest, and the only free motion that starts at rest is no motion. The condition is that the oscillator is at rest at the start.
-2. The oscillator is the same at every moment, so moving the kick in time moves the ring by as much. The cord has its nails at fixed places, so moving the bag changes the tent.
+2. The oscillator is the same at every moment, so moving the kick in time moves the ring by as much. The cord has its posts at fixed places, so moving the bag changes the tent.
 3. Twice the end sag, $2\times\qty{500}{N}/\qty{2.0e4}{N/m} = \qty{5.0}{cm}$.
 :::
 
@@ -53,7 +53,7 @@ The weight is $F = \qty{0.4905}{N}$, and $F/F_\mathrm{T} = 0.08175$. (a) B at \q
 :::
 
 ::: solution exr:grn-two-bags
-(a) The weights are \qty{0.4905}{N} and \qty{0.981}{N}. At \qty{30}{cm}: the first bag gives $0.4905\times 0.225/6.0 = \qty{18.4}{mm}$, and the second, with $G(0.30, 0.90) = 0.30\times 0.30/1.20 = \qty{0.075}{m}$, gives $0.981\times 0.075/6.0 = \qty{12.3}{mm}$; together \qty{30.7}{mm}. At the middle: $0.4905\times 0.15/6.0 + 0.981\times 0.15/6.0 = \qty{36.8}{mm}$. At \qty{90}{cm}: $0.4905\times 0.075/6.0 + 0.981\times 0.225/6.0 = \qty{42.9}{mm}$. (b) The pieces are straight, so the slopes are $30.7/300 = 0.102$, $(42.9 - 30.7)/600 = 0.020$ and $-42.9/300 = -0.143$. (c) At the left nail the cord pulls up with $6.0\times 0.102 = \qty{0.613}{N}$, at the right nail with $6.0\times 0.143 = \qty{0.858}{N}$. Their sum is $0.150\times 9.81 = \qty{1.472}{N}$. (d) The model takes the slope in place of the sine of the angle. For a slope of $0.143$ the two differ by about $0.143^2/2$, one per cent.
+(a) The weights are \qty{0.4905}{N} and \qty{0.981}{N}. At \qty{30}{cm}: the first bag gives $0.4905\times 0.225/6.0 = \qty{18.4}{mm}$, and the second, with $G(0.30, 0.90) = 0.30\times 0.30/1.20 = \qty{0.075}{m}$, gives $0.981\times 0.075/6.0 = \qty{12.3}{mm}$; together \qty{30.7}{mm}. At the middle: $0.4905\times 0.15/6.0 + 0.981\times 0.15/6.0 = \qty{36.8}{mm}$. At \qty{90}{cm}: $0.4905\times 0.075/6.0 + 0.981\times 0.225/6.0 = \qty{42.9}{mm}$. (b) The pieces are straight, so the slopes are $30.7/300 = 0.102$, $(42.9 - 30.7)/600 = 0.020$ and $-42.9/300 = -0.143$. (c) At the left post the cord pulls up with $6.0\times 0.102 = \qty{0.613}{N}$, at the right post with $6.0\times 0.143 = \qty{0.858}{N}$. Their sum is $0.150\times 9.81 = \qty{1.472}{N}$. (d) The model takes the slope in place of the sine of the angle. For a slope of $0.143$ the two differ by about $0.143^2/2$, one per cent.
 :::
 
 ::: answer exr:grn-slackline
@@ -103,7 +103,7 @@ The weight is $F = \qty{0.4905}{N}$, and $F/F_\mathrm{T} = 0.08175$. (a) B at \q
 :::
 
 ::: solution exr:grn-free-end
-(a) The ring feels the pull of the cord and the push of the pole, and nothing else that counts. The pole is smooth, so its push is level. The two forces balance only if the pull is level too, so $u'(L) = 0$. (b) $u_1 = x$ is zero at the nail, and $u_2 = 1$ has $u_2' = 0$ at the ring. Then $C = F_\mathrm{T}(1\cdot 1 - x\cdot 0) = F_\mathrm{T}$, and $G = x_<\cdot 1/F_\mathrm{T}$. The cord runs straight down to the bag with the slope $F/F_\mathrm{T}$, and then level to the ring: the nail carries all of the weight. (c) With $F/F_\mathrm{T} = 0.08175$, the dip under the bag at \qty{30}{cm} is $0.08175\times\qty{0.30}{m} = \qty{24.5}{mm}$, and the cord stays at that depth to the ring. At \qty{90}{cm} it is \qty{73.6}{mm}, three times as much: now the slope $0.082$ runs for three times the length. (d) The response at $x$ to a bag at $x'$ is $\min(x, x')/F_\mathrm{T}$, which is symmetric, as it must be: both functions in Green's identity meet $u = 0$ at the nail and $u' = 0$ at the ring.
+(a) The ring feels the pull of the cord and the push of the pole, and nothing else that counts. The pole is smooth, so its push is level. The two forces balance only if the pull is level too, so $u'(L) = 0$. (b) $u_1 = x$ is zero at the post, and $u_2 = 1$ has $u_2' = 0$ at the ring. Then $C = F_\mathrm{T}(1\cdot 1 - x\cdot 0) = F_\mathrm{T}$, and $G = x_<\cdot 1/F_\mathrm{T}$. The cord runs straight down to the bag with the slope $F/F_\mathrm{T}$, and then level to the ring: the post carries all of the weight. (c) With $F/F_\mathrm{T} = 0.08175$, the dip under the bag at \qty{30}{cm} is $0.08175\times\qty{0.30}{m} = \qty{24.5}{mm}$, and the cord stays at that depth to the ring. At \qty{90}{cm} it is \qty{73.6}{mm}, three times as much: now the slope $0.082$ runs for three times the length. (d) The response at $x$ to a bag at $x'$ is $\min(x, x')/F_\mathrm{T}$, which is symmetric, as it must be: both functions in Green's identity meet $u = 0$ at the post and $u' = 0$ at the ring.
 :::
 
 ## A response that waits

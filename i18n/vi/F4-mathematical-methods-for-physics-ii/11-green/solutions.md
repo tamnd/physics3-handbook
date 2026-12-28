@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/11-green/solutions.md
-source_hash: "7b9ddb0b"
+source_hash: "e78d202a"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ reviewed_by: ""
 
 ::: answer chk:grn-causal
 1. Trước $t'$ lực bằng không và vật đứng yên, mà chuyển động tự do duy nhất bắt đầu từ trạng thái đứng yên là không chuyển động gì cả. Điều kiện cần là dao động tử đứng yên lúc ban đầu.
-2. Dao động tử ở mọi thời điểm đều như nhau, nên dời cú hích đi bao nhiêu theo thời gian thì dao động cũng dời đi bấy nhiêu. Sợi dây thì có hai cái đinh ở những chỗ cố định, nên dời túi đi là làm hình lều thay đổi.
+2. Dao động tử ở mọi thời điểm đều như nhau, nên dời cú hích đi bao nhiêu theo thời gian thì dao động cũng dời đi bấy nhiêu. Sợi dây thì có hai cái cột ở những chỗ cố định, nên dời túi đi là làm hình lều thay đổi.
 3. Gấp đôi độ lún cuối cùng, $2\times\qty{500}{N}/\qty{2.0e4}{N/m} = \qty{5.0}{cm}$.
 :::
 
@@ -57,7 +57,7 @@ Trọng lượng là $F = \qty{0.4905}{N}$, và $F/F_\mathrm{T} = 0{,}08175$. (a
 :::
 
 ::: solution exr:grn-two-bags
-(a) Hai trọng lượng là \qty{0.4905}{N} và \qty{0.981}{N}. Ở \qty{30}{cm}: túi thứ nhất cho $0{,}4905\times 0{,}225/6{,}0 = \qty{18.4}{mm}$, còn túi thứ hai, với $G(0{,}30; 0{,}90) = 0{,}30\times 0{,}30/1{,}20 = \qty{0.075}{m}$, cho $0{,}981\times 0{,}075/6{,}0 = \qty{12.3}{mm}$; cộng lại \qty{30.7}{mm}. Ở chính giữa: $0{,}4905\times 0{,}15/6{,}0 + 0{,}981\times 0{,}15/6{,}0 = \qty{36.8}{mm}$. Ở \qty{90}{cm}: $0{,}4905\times 0{,}075/6{,}0 + 0{,}981\times 0{,}225/6{,}0 = \qty{42.9}{mm}$. (b) Các đoạn đều thẳng, nên độ dốc của chúng là $30{,}7/300 = 0{,}102$, $(42{,}9 - 30{,}7)/600 = 0{,}020$ và $-42{,}9/300 = -0{,}143$. (c) Ở cái đinh bên trái sợi dây kéo lên với lực $6{,}0\times 0{,}102 = \qty{0.613}{N}$, ở cái đinh bên phải với lực $6{,}0\times 0{,}143 = \qty{0.858}{N}$. Tổng của chúng là $0{,}150\times 9{,}81 = \qty{1.472}{N}$. (d) Mô hình dùng độ dốc thay cho sin của góc nghiêng. Với độ dốc $0{,}143$, hai đại lượng này lệch nhau khoảng $0{,}143^2/2$, tức một phần trăm.
+(a) Hai trọng lượng là \qty{0.4905}{N} và \qty{0.981}{N}. Ở \qty{30}{cm}: túi thứ nhất cho $0{,}4905\times 0{,}225/6{,}0 = \qty{18.4}{mm}$, còn túi thứ hai, với $G(0{,}30; 0{,}90) = 0{,}30\times 0{,}30/1{,}20 = \qty{0.075}{m}$, cho $0{,}981\times 0{,}075/6{,}0 = \qty{12.3}{mm}$; cộng lại \qty{30.7}{mm}. Ở chính giữa: $0{,}4905\times 0{,}15/6{,}0 + 0{,}981\times 0{,}15/6{,}0 = \qty{36.8}{mm}$. Ở \qty{90}{cm}: $0{,}4905\times 0{,}075/6{,}0 + 0{,}981\times 0{,}225/6{,}0 = \qty{42.9}{mm}$. (b) Các đoạn đều thẳng, nên độ dốc của chúng là $30{,}7/300 = 0{,}102$, $(42{,}9 - 30{,}7)/600 = 0{,}020$ và $-42{,}9/300 = -0{,}143$. (c) Ở cái cột bên trái sợi dây kéo lên với lực $6{,}0\times 0{,}102 = \qty{0.613}{N}$, ở cái cột bên phải với lực $6{,}0\times 0{,}143 = \qty{0.858}{N}$. Tổng của chúng là $0{,}150\times 9{,}81 = \qty{1.472}{N}$. (d) Mô hình dùng độ dốc thay cho sin của góc nghiêng. Với độ dốc $0{,}143$, hai đại lượng này lệch nhau khoảng $0{,}143^2/2$, tức một phần trăm.
 :::
 
 ::: answer exr:grn-slackline
@@ -107,7 +107,7 @@ Trọng lượng là $F = \qty{0.4905}{N}$, và $F/F_\mathrm{T} = 0{,}08175$. (a
 :::
 
 ::: solution exr:grn-free-end
-(a) Vòng chịu lực kéo của dây và lực đẩy của cột, ngoài ra không còn lực nào đáng kể. Cột nhẵn, nên lực đẩy của nó nằm ngang. Hai lực chỉ cân bằng khi lực kéo cũng nằm ngang, nên $u'(L) = 0$. (b) $u_1 = x$ bằng không ở đinh, và $u_2 = 1$ có $u_2' = 0$ ở vòng. Khi đó $C = F_\mathrm{T}(1\cdot 1 - x\cdot 0) = F_\mathrm{T}$, và $G = x_<\cdot 1/F_\mathrm{T}$. Sợi dây chạy thẳng xuống tới túi với độ dốc $F/F_\mathrm{T}$, rồi nằm ngang đến vòng: cái đinh gánh toàn bộ trọng lượng. (c) Với $F/F_\mathrm{T} = 0{,}08175$, độ võng dưới túi ở \qty{30}{cm} là $0{,}08175\times\qty{0.30}{m} = \qty{24.5}{mm}$, và sợi dây giữ nguyên độ sâu ấy đến tận vòng. Khi túi ở \qty{90}{cm} độ võng là \qty{73.6}{mm}, gấp ba lần: bây giờ độ dốc $0{,}082$ kéo dài trên một đoạn dài gấp ba. (d) Đáp ứng ở $x$ đối với một túi ở $x'$ là $\min(x, x')/F_\mathrm{T}$, một hàm đối xứng, đúng như phải thế: cả hai hàm trong đồng nhất thức Green đều thỏa mãn $u = 0$ ở đinh và $u' = 0$ ở vòng.
+(a) Vòng chịu lực kéo của dây và lực đẩy của cột, ngoài ra không còn lực nào đáng kể. Cột nhẵn, nên lực đẩy của nó nằm ngang. Hai lực chỉ cân bằng khi lực kéo cũng nằm ngang, nên $u'(L) = 0$. (b) $u_1 = x$ bằng không ở cột, và $u_2 = 1$ có $u_2' = 0$ ở vòng. Khi đó $C = F_\mathrm{T}(1\cdot 1 - x\cdot 0) = F_\mathrm{T}$, và $G = x_<\cdot 1/F_\mathrm{T}$. Sợi dây chạy thẳng xuống tới túi với độ dốc $F/F_\mathrm{T}$, rồi nằm ngang đến vòng: cái cột gánh toàn bộ trọng lượng. (c) Với $F/F_\mathrm{T} = 0{,}08175$, độ võng dưới túi ở \qty{30}{cm} là $0{,}08175\times\qty{0.30}{m} = \qty{24.5}{mm}$, và sợi dây giữ nguyên độ sâu ấy đến tận vòng. Khi túi ở \qty{90}{cm} độ võng là \qty{73.6}{mm}, gấp ba lần: bây giờ độ dốc $0{,}082$ kéo dài trên một đoạn dài gấp ba. (d) Đáp ứng ở $x$ đối với một túi ở $x'$ là $\min(x, x')/F_\mathrm{T}$, một hàm đối xứng, đúng như phải thế: cả hai hàm trong đồng nhất thức Green đều thỏa mãn $u = 0$ ở cột và $u' = 0$ ở vòng.
 :::
 
 ## Một đáp ứng biết chờ

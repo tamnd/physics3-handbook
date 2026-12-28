@@ -1,12 +1,12 @@
 ---
 title: Hàm Green
 source: content/F4-mathematical-methods-for-physics-ii/11-green/index.md
-source_hash: "27c01faf"
+source_hash: "9922271c"
 translator: agent
 reviewed_by: ""
 ---
 
-Căng một sợi dây đàn hồi giữa hai cái đinh rồi treo lên đó một túi xu nhỏ. Sợi dây không cong thành một đường cong. Nó gập thành hai đoạn thẳng gặp nhau tại túi, như một hình lều lộn ngược. Treo thêm túi thứ hai, sợi dây có một dáng mới, gãy góc dưới mỗi túi. Dáng ấy là tổng của hai hình lều, mỗi hình vẽ như thể túi của nó là túi duy nhất (@fig:grn-opening). Vì sao chỉ một dáng, hình lều, lại chứa lời giải cho hai túi, mười túi, hay cho một tải trải dọc cả sợi dây?
+Căng một sợi dây đàn hồi giữa hai cái cột rồi treo lên đó một túi xu nhỏ. Sợi dây không cong thành một đường cong. Nó gập thành hai đoạn thẳng gặp nhau tại túi, như một hình lều lộn ngược. Treo thêm túi thứ hai, sợi dây có một dáng mới, gãy góc dưới mỗi túi. Dáng ấy là tổng của hai hình lều, mỗi hình vẽ như thể túi của nó là túi duy nhất (@fig:grn-opening). Vì sao chỉ một dáng, hình lều, lại chứa lời giải cho hai túi, mười túi, hay cho một tải trải dọc cả sợi dây?
 
 ::: figure fig:grn-opening {fig=f4-11-opening width=1}
 Một sợi dây đàn hồi dài \qty{1.20}{m}, căng với lực \qty{6.0}{N}, dưới các túi \qty{50}{g}; độ võng được vẽ sâu gấp mười lần thực tế. (a) Một túi ở \qty{30}{cm}, tức một phần tư chiều dài: hai đoạn thẳng gặp nhau tại túi, thấp xuống \qty{18.4}{mm}. (b) Hai túi ở \qty{30}{cm} và \qty{80}{cm} (màu nhấn): thấp xuống \qty{26.6}{mm} và \qty{30.0}{mm}. Hình lều của riêng từng túi (nét đứt) cộng lại đúng bằng dáng ấy tại mọi điểm.
