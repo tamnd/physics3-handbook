@@ -51,7 +51,7 @@ A double-deck bus seen from behind on a tilted platform, with its centre of grav
 
 ## A wide stance
 
-On a bus that brakes or turns, your base is the patch of floor under and between your feet. Set your feet apart in the direction of the jolt, and the line of your weight must travel further before it leaves the base. Bend your knees, and your centre of gravity drops, which raises the tipping angle again. A judo player stands wide and low for the same reason. To throw an opponent, she first pulls the line of his weight beyond his toes, and his own weight then turns him over.
+On a bus that brakes or turns, your base is the patch of floor under and between your feet. Set your feet apart in the direction of the jolt, and the line of your weight must travel further before it leaves the base. Bend your knees, and your centre of gravity drops, which raises the tipping angle again. A judo player stands wide and low for the same reason. To throw an opponent, a judo player first pulls the line of the opponent's weight beyond the toes, and then the opponent's own weight turns the body over.
 
 ::: check chk:trq-stability
 1. A uniform crate is \qty{0.60}{m} wide and \qty{1.2}{m} high. Find its tipping angle.
