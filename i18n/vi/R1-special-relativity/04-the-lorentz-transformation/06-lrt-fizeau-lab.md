@@ -116,7 +116,7 @@ Bước 6 cho thấy tốc độ thay đổi ra sao. Với $w = \qty{7.059}{m/s}
 Fizeau kết thúc bài báo bằng việc ủng hộ định luật của Fresnel. Michelson và Morley lặp lại thí nghiệm với các ống có đường kính \qty{28}{mm} và dài tới \qty{6}{m}. Lấy tốc độ trên trục, họ tìm được $f = 0{,}434$, với sai số có thể tới 0,02, so với $1 - 1/n^2 = 0{,}437$ [@michelson1886]. Lớp ête đằng sau hình ảnh của Fresnel không đứng vững, nhưng định luật thì còn, như một trường hợp của phép cộng vận tốc.
 
 ::: figure fig:lrt-fizeau-shift {fig=r1-04-fizeau-shift width=1 interactive=lrt-fizeau}
-Độ dịch kép của các vân theo tốc độ của nước. Mỗi dự đoán tăng tỉ lệ với tốc độ. Tại \qty{7.059}{m/s}, nó có giá trị trong bài báo của Fizeau: bằng không với ête đứng yên, 0,40 với sự kéo theo của Fresnel và của thuyết tương đối, và 0,92 với sự kéo theo hoàn toàn. Quan sát, 0,46, là trung bình của mười chín số đọc. Khoảng do chữ số in cuối cùng, từ 0,45 tới 0,47, nhỏ hơn chấm vẽ trên hình.
+Độ dịch kép của các vân theo tốc độ của nước. Mỗi dự đoán tăng tỉ lệ với tốc độ, và đường của nó kéo dài tới \qty{8}{m/s}. Tại \qty{7.059}{m/s}, nó có giá trị trong bài báo của Fizeau: bằng không với ête đứng yên, 0,40 với sự kéo theo của Fresnel và của thuyết tương đối, và 0,92 với sự kéo theo hoàn toàn. Quan sát, 0,46, là trung bình của mười chín số đọc. Nó được vẽ thành một chấm rỗng nhỏ giữa hai vạch chặn rộng, ở 0,45 và 0,47, là khoảng do chữ số in cuối cùng.
 :::
 
 ::: check chk:lrt-fizeau

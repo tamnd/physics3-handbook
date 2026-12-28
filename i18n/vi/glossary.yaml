@@ -3689,6 +3689,16 @@ entries:
     home: R1
     source: university textbooks
     note: a Lorentz transformation between two frames in relative motion without rotation
+  - en: spacetime diagram
+    vi: giản đồ không thời gian
+    home: R1
+    source: university textbooks
+    note: a graph with the place of an event across and its time ct up, Minkowski 1908
+  - en: world line
+    vi: đường vũ trụ
+    home: R1
+    source: university textbooks
+    note: the line of all the events at which a body is present
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
