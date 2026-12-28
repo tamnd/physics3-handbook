@@ -111,6 +111,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the observed count in the window'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the number of bound states of a well'
@@ -234,6 +237,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the number of passes, or a count'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the wave number inside a well'
@@ -1315,6 +1321,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the number of trials'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the number of a state, counted from the lowest one'
@@ -1658,6 +1667,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'a standard uncertainty'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the variable $\pi d\theta_\mathrm{s}/\lambda$ of the visibility of a wide source'
@@ -1841,6 +1853,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the standard deviation of $k$'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the wavenumber $1/\lambda$'
@@ -2349,6 +2364,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the expected signal in a window'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the standard deviation of a Gaussian density, or the power in the rule of the count'
@@ -3791,6 +3809,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the mean of a Poisson count'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the value of the measurand'
@@ -4554,6 +4575,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the expected background in a window'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the length over which the two-sided exponential falls'
@@ -4731,6 +4755,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the selection efficiency'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the size of a bend of a path'
@@ -5460,6 +5487,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the ratio of the rate at the foot to the rate on the roof'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the reflectance of each mirror'
@@ -5639,6 +5669,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the angle by which a moving cube seems turned in a photograph'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the phase of the wave at one place'
@@ -10209,6 +10242,22 @@ symbols:
     macro: '\tau_\mu'
     meaning: 'the mean life of the muon at rest, \qty{2.197}{\micro s}'
     volume: R1
+  - latex: 'w_\mathrm{near}'
+    macro: 'w_\mathrm{near}'
+    meaning: 'the width of the near face of a moving cube in a photograph'
+    volume: R1
+  - latex: 'w_\mathrm{rear}'
+    macro: 'w_\mathrm{rear}'
+    meaning: 'the width of the rear face of a moving cube in a photograph'
+    volume: R1
+  - latex: 'N_\mathrm{r}'
+    macro: 'N_\mathrm{r}'
+    meaning: 'the number of muons counted on the roof'
+    volume: R1
+  - latex: 'N_\mathrm{f}'
+    macro: 'N_\mathrm{f}'
+    meaning: 'the number of muons counted at the foot of the building'
+    volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
     macro: 'E_\text{th}'
@@ -10433,6 +10482,27 @@ symbols:
     meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
     concept: inelastic-collision-s15
     volume: S15
+  # F6 Data Analysis for Physicists, chapter 1
+  - latex: '\bar{A}'
+    macro: '\bar{A}'
+    meaning: 'the negation of $A$'
+    volume: F6
+  - latex: '\varepsilon_{4\ell}'
+    macro: '\varepsilon_{4\ell}'
+    meaning: 'the efficiency of a whole event of four leptons'
+    volume: F6
+  - latex: '\hat\varepsilon'
+    macro: '\hat\varepsilon'
+    meaning: 'the estimate $k/n$ of an efficiency'
+    volume: F6
+  - latex: 'N_\mathrm{sb}'
+    macro: 'N_\mathrm{sb}'
+    meaning: 'the number of events in the sidebands'
+    volume: F6
+  - latex: 'w_\mathrm{sb}'
+    macro: 'w_\mathrm{sb}'
+    meaning: 'the total width of the sidebands'
+    volume: F6
   # Q2 chapter 2, The time-independent Schrödinger equation
   - latex: '\psi_n'
     macro: '\psi_n'

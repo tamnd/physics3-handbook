@@ -1521,3 +1521,90 @@ symbols:
     concept: ""
     volume: F1/12-checking-answers
     local: true
+  # F6 Data Analysis for Physicists
+  # The source is the notation table of docs/plan/volumes/F6.md. The meanings of chapter 1 are local to the chapter,
+  # so that n, k, s, b and N keep their meanings in the other volumes of the shelf.
+  - latex: 'P(A)'
+    macro: ""
+    meaning: 'the probability of the statement $A$'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\bar{A}'
+    macro: ""
+    meaning: 'the negation of $A$'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'P(A \mid B)'
+    macro: ""
+    meaning: 'the probability of $A$ when $B$ is known to be true'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: 'the selection efficiency'
+    concept: selection-efficiency
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\varepsilon_{4\ell}'
+    macro: ""
+    meaning: 'the efficiency of a whole event of four leptons'
+    concept: selection-efficiency
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: 'the number of trials'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: 'the number of passes, or a count'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\hat\varepsilon'
+    macro: ""
+    meaning: 'the estimate $k/n$ of an efficiency'
+    concept: selection-efficiency
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: 'the mean of a Poisson count'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: 'the expected signal in a window'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: 'the expected background in a window'
+    concept: sideband-estimate
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'N_\mathrm{sb}'
+    macro: ""
+    meaning: 'the number of events in the sidebands'
+    concept: sideband-estimate
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'w_\mathrm{sb}'
+    macro: ""
+    meaning: 'the total width of the sidebands'
+    concept: sideband-estimate
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: 'the observed count in the window'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true

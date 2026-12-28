@@ -57,3 +57,33 @@ A muon of energy \qty{1}{GeV} is made \qty{15}{km} above the ground and falls st
 ::: exercise exr:tdl-earth {level=2 kind=estimation}
 (a) Show that for $v \ll c$ a rod of length $L_0$ is shorter by about $L_0\beta^2/2$. (b) The Earth moves round the Sun at \qty{29.8}{km/s}. By how much is its diameter of \qty{12742}{km} shorter in the frame of the Sun, along the motion? (c) What fraction of the diameter is that?
 :::
+
+## What a camera sees
+
+::: exercise exr:tdl-terrell-cube {level=1 kind=computation}
+A cube of side \qty{2.0}{m} passes a distant camera at $0.9c$, across the line of sight. (a) How wide do its near face and its rear face look in the photograph? (b) By what angle does the cube seem turned? (c) Show that the two widths fit a cube of side \qty{2.0}{m} at rest.
+:::
+
+::: exercise exr:tdl-terrell-car {level=2 kind=estimation}
+A car \qty{4}{m} long passes a distant camera at \qty{30}{m/s}. (a) How wide does its rear face look in the photograph, by @eq:tdl-terrell-widths? (b) By what angle does the car seem turned? Give it in degrees. (c) By how much is the near side of the car shorter than \qty{4}{m}? Why did no one notice the Terrell rotation before 1959?
+:::
+
+## The lab
+
+::: exercise exr:tdl-lab-time {level=2 kind=computation}
+Two detectors count 0.28 muons each second on the roof of @sec:tdl-muon-lab. The ratio of the rates has the error $\sigma_R \approx R\sqrt{2/N}$ when each place counts about $N$ muons. (a) How many muons must each place count so that the predictions 0.989 and 0.818 lie five errors apart? How many hours is that at each place? (b) Dilation still leaves a drop of 0.011 from 1. How many muons, and how many days at each place, would show it at three errors?
+:::
+
+::: exercise exr:tdl-lab-mountain {level=2 kind=computation sim=muons}
+Put one detector on the summit of Mount Washington and one at sea level, \qty{1907}{m} lower. The program `sims/R1/muons` gives the ratio 0.771 with time dilation and 0.028 without it. It takes \qty{1.2}{kg/m^3} for the air all the way down. (a) The summit counts 0.28 muons each second. How many does sea level count in one hour, in each case? (b) Frisch and Smith found 0.722 for their narrow band of speeds near $0.995c$. Why is the ratio for all speeds higher? (c) The program uses the spectrum of sea level on the summit too. The true spectrum on the summit has more slow muons, since fewer have decayed or stopped. Which way does that move the ratio with dilation?
+:::
+
+::: exercise exr:tdl-lab-floors {level=2 kind=estimation}
+A student does the lab inside a tower, on the top floor and on the ground floor. Between them lie 30 floors of concrete, each \qty{20}{cm} thick and about \qty{46}{g/cm^2}. (a) How many metres of air at \qty{1.2}{kg/m^3} weigh as much? (b) A muon loses about \qty{2}{MeV} in each \qty{1}{g/cm^2}. What energy does it need to cross the floors? (c) The program gives the ratio 0.40 even with dilation. What would the student conclude if she compared it with the predictions for \qty{100}{m} of air?
+:::
+
+## Light delay and dilation
+
+::: exercise exr:tdl-ticks {level=2 kind=computation}
+A clock flies straight toward you at $0.6c$ and then, after it passes, straight away from you. It sends a flash at each tick, once each second of its own time. (a) How long is the time between two flashes in your frame, where they are sent? (b) In that time the clock comes nearer by $v$ times it. How long apart do the flashes reach you as it comes nearer? (c) How long apart as it goes away? (d) Take out the time that the light travels. What interval is left, both ways?
+:::

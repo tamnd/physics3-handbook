@@ -47,12 +47,12 @@ Vậy hai định luật này khác nhau. Trong va chạm của hệ kín, độ
 
 ## Phần động năng còn lại
 
-Bao nhiêu động năng còn lại sau va chạm? Xét vật bị va đứng yên, $v_2 = 0$. Thay $v' = m_1 v_1/(m_1 + m_2)$ vào $K' = \tfrac12 (m_1 + m_2)\,v'^2$, rồi chia cho $K = \tfrac12 m_1 v_1^2$:
+Bao nhiêu động năng còn lại sau va chạm? Xét trường hợp vật bị đâm đang đứng yên, $v_2 = 0$. Thay $v' = m_1 v_1/(m_1 + m_2)$ vào $K' = \tfrac12 (m_1 + m_2)\,v'^2$, rồi chia cho $K = \tfrac12 m_1 v_1^2$:
 $$ \frac{K'}{K} = \frac{m_1}{m_1 + m_2} = \frac{1}{1 + m_2/m_1} . $$
 Kết quả chỉ phụ thuộc vào tỉ số khối lượng, không phụ thuộc vào tốc độ. Với hai xe lăn của @ex:mom-sticky, $m_2/m_1 = 0{,}5$ cho $K'/K = \frac{2}{3}$, đúng như ta đã tìm được. Hai xe bằng nhau giữ lại một nửa, còn xe nhẹ dính vào xe nặng chỉ giữ lại rất ít, @fig:mom-k-lost. Quy tắc này chỉ đúng khi vật thứ hai đứng yên trước va chạm.
 
 ::: figure fig:mom-k-lost {fig=s15-07-k-lost width=0.6}
-Phần động năng còn lại sau va chạm mềm với vật đứng yên, theo tỉ số khối lượng. Hãy nhìn phần này giảm thế nào khi vật bị va nặng dần lên.
+Phần động năng còn lại sau va chạm mềm với vật đứng yên, theo tỉ số khối lượng. Hãy nhìn phần này giảm thế nào khi vật bị đâm nặng dần lên.
 :::
 
 ## Ô tô đâm vào ô tô đang đỗ
@@ -74,7 +74,7 @@ tức khoảng \qty{8.3}{m/s}, hay \qty{30}{km/h}.
 $$ K = \tfrac12 \times \qty{1500}{kg} \times (\qty{13.9}{m/s})^2 = \qty{145}{kJ} , $$
 và sau va chạm
 $$ K' = \tfrac12 \times \qty{2500}{kg} \times (\qty{8.34}{m/s})^2 = \qty{87}{kJ} . $$
-Vụ va chạm lấy đi \qty{58}{kJ}, tức 40 phần trăm động năng. Phần còn lại, 0,60, bằng $m_1/(m_1 + m_2)$, đúng như quy tắc cho vật bị va đứng yên.
+Vụ va chạm lấy đi \qty{58}{kJ}, tức 40 phần trăm động năng. Phần còn lại, 0,60, bằng $m_1/(m_1 + m_2)$, đúng như quy tắc cho trường hợp vật bị đâm đứng yên.
 
 Đơn vị: $\mathrm{kg} \times (\mathrm{m/s})^2 = \mathrm{J}$, và \qty{1}{kJ} là \qty{1000}{J}.
 

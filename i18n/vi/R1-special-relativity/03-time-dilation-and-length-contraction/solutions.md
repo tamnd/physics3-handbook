@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/solutions.md
-source_hash: "7fb6e9e2"
+source_hash: "d28cb04f"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,18 @@ reviewed_by: ""
 2. $100 \times 0{,}8 = \qty{80}{m}$, và nó đi qua một điểm trong $80/(0{,}6c) = \qty{0.44}{\micro s}$.
 3. Chỉ cạnh dọc theo phương chuyển động bị co lại, nên thể tích là $1{,}0 \times 1{,}0 \times 0{,}8 = \qty{0.80}{m^3}$.
 4. $\gamma = 1000/105{,}7 = 9{,}46$, nên lớp không khí dày $15\,000/9{,}46 = \qty{1.59}{km}$.
+:::
+
+::: answer chk:tdl-pictures
+1. Mặt gần nằm vuông góc với hướng nhìn, và máy ảnh ở rất xa. Vì vậy mọi điểm của mặt ấy cách máy ảnh như nhau, và ánh sáng cùng tới nơi thì đã đi cùng một quãng đường. Nó rời mặt ấy cùng một lúc.
+2. Theo @eq:tdl-terrell-widths, $\beta L_0 = 0{,}8 \times 2{,}0 = \qty{1.6}{m}$.
+3. Theo @eq:tdl-terrell, $\beta = \sin 30^\circ = 0{,}5$, tức là với tốc độ $0{,}5c$.
+:::
+
+::: answer chk:tdl-lab
+1. Nhiễu của cảm biến ánh sáng và phần lớn tia gamma chỉ chạm vào một tấm. Một muon đi qua cả hai tấm trong chưa tới một phần micrô giây. Vì vậy một lần đếm ở cả hai tấm cùng lúc là một muon.
+2. Áp suất không khí và tốc độ đếm muon thay đổi chậm theo thời tiết. Đo luân phiên khiến những thay đổi ấy rơi đều vào cả hai chỗ, nên chúng triệt tiêu trong tỉ số.
+3. $R = 820/1000 = 0{,}820$ và $\sigma_R = 0{,}820\sqrt{1/820 + 1/1000} = 0{,}039$. Tỉ số ủng hộ 0,818, dự đoán không có sự giãn thời gian, và lệch khỏi 0,989 tới $(0{,}989 - 0{,}820)/0{,}039 = 4{,}4$ lần sai số. Một kết quả như thế nghĩa là có thứ khác đã chặn muon lại, chẳng hạn các sàn bê tông bên trên máy dò dưới chân.
 :::
 
 ## Bài tập
@@ -143,4 +155,52 @@ Với (a), trước hết hãy tìm thời gian sống trung bình trong phòng 
 
 ::: solution exr:tdl-earth
 (a) Khi $\beta \ll 1$ thì $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$, nên $L_0 - L \approx L_0\beta^2/2$. (b) $\beta = 29{,}8/299\,792 = 9{,}94 \times 10^{-5}$, và $\beta^2/2 = 4{,}9 \times 10^{-9}$. Vậy đường kính ngắn đi $1{,}2742 \times 10^{7} \times 4{,}9 \times 10^{-9} = \qty{0.063}{m}$. (c) Bằng $4{,}9 \times 10^{-9}$ của đường kính.
+:::
+
+::: answer exr:tdl-terrell-cube
+(a) \qty{0.87}{m} và \qty{1.80}{m}. (b) $64{,}2^\circ$. (c) $0{,}87^2 + 1{,}80^2 = 4{,}0 = 2{,}0^2$.
+:::
+
+::: solution exr:tdl-terrell-cube
+(a) Với $\beta = 0{,}9$ thì $\gamma = 1/\sqrt{1 - 0{,}81} = 2{,}294$. Theo @eq:tdl-terrell-widths, mặt gần trông rộng $2{,}0/2{,}294 = \qty{0.87}{m}$, còn mặt sau rộng $0{,}9 \times 2{,}0 = \qty{1.80}{m}$. (b) Theo @eq:tdl-terrell, $\alpha = \arcsin 0{,}9 = 64{,}2^\circ$. (c) Một khối lập phương cạnh $L_0$ đứng yên, bị xoay đi góc $\alpha$, cho hai bề rộng $L_0\cos\alpha$ và $L_0\sin\alpha$, và bình phương của chúng cộng lại bằng $L_0^2$. Ở đây $0{,}87^2 + 1{,}80^2 = 0{,}76 + 3{,}24 = 4{,}0$, đúng bằng $2{,}0^2$.
+:::
+
+::: answer exr:tdl-terrell-car
+(a) Chừng \qty{0.4}{\micro m}. (b) Chừng $6 \times 10^{-6}$ độ. (c) Chừng $2 \times 10^{-14}$ m. Ở tốc độ của ô tô, cả hai hiệu ứng đều quá nhỏ để thấy được.
+:::
+
+::: solution exr:tdl-terrell-car
+(a) $\beta = 30/(2{,}998 \times 10^8) = 1{,}0 \times 10^{-7}$, nên mặt sau trông rộng $\beta L_0 = 4 \times 10^{-7}$ m, tức \qty{0.4}{\micro m}. (b) Với góc nhỏ như vậy, $\sin\alpha \approx \alpha$ tính theo radian, nên $\alpha = 1{,}0 \times 10^{-7}$ rad, hay $5{,}7 \times 10^{-6}$ độ. (c) Khi $\beta \ll 1$, thành xe ngắn đi chừng $L_0\beta^2/2 = 4 \times (1{,}0 \times 10^{-7})^2/2 = 2 \times 10^{-14}$ m (@exr:tdl-earth). Cả phép xoay lẫn sự co độ dài đều cần tốc độ gần $c$, và chưa máy ảnh nào chụp được một vật nhanh như thế. Các nhà vật lí chỉ suy nghĩ về bức ảnh, và họ cho rằng nó sẽ cho thấy độ dài đo được.
+:::
+
+::: answer exr:tdl-lab-time
+(a) Chừng 1700 muon, tức chừng 1,7 giờ ở mỗi chỗ. (b) Chừng $1{,}5 \times 10^5$ muon, tức chừng 6 ngày ở mỗi chỗ.
+:::
+
+::: solution exr:tdl-lab-time
+(a) Năm lần sai số phải phủ hết $0{,}989 - 0{,}818 = 0{,}171$, nên $\sigma_R = 0{,}0342$. Với $R \approx 0{,}989$ thì $\sqrt{2/N} = 0{,}0342/0{,}989$, nên $N = 2 \times (0{,}989/0{,}0342)^2 = 1670$. Với 0,28 muon mỗi giây, việc đó mất $1670/0{,}28 = \qty{5960}{s}$, chừng 1,7 giờ. Sáu lần đo 30 phút của bài thí nghiệm cho 3 giờ ở mỗi chỗ, như vậy là đủ. (b) Lúc này $\sigma_R = 0{,}011/3 = 0{,}0037$, và $N = 2 \times (0{,}989/0{,}0037)^2 = 1{,}5 \times 10^5$. Việc đó mất $1{,}5 \times 10^5/0{,}28 = 5{,}2 \times 10^5$ s, chừng 144 giờ, tức 6 ngày ở mỗi chỗ.
+:::
+
+::: answer exr:tdl-lab-mountain
+(a) 777 nếu có sự giãn thời gian và 28 nếu không có, so với 1008 trên đỉnh núi. (b) Phần lớn muon nhanh hơn dải tốc độ của Frisch và Smith, nên trong hệ quy chiếu của mặt đất chúng sống lâu hơn. (c) Xuống thấp hơn: sẽ có thêm nhiều muon chậm phân rã hay dừng lại trên đường.
+:::
+
+::: solution exr:tdl-lab-mountain
+(a) Trong một giờ, đỉnh núi đếm được $0{,}28 \times 3600 = 1008$ muon. Mực nước biển đếm được $0{,}771 \times 1008 = 777$ muon nếu có sự giãn thời gian, và $0{,}028 \times 1008 = 28$ muon nếu không có. (b) Dải tốc độ của Frisch và Smith có $\gamma \approx 10$, ứng với động lượng gần $\qty{1}{GeV}/c$. Động lượng trung bình của mọi muon là chừng $\qty{6.4}{GeV}/c$ (@sec:tdl-muon-lab). Khi có sự giãn thời gian, trung bình một muon đi được $\gamma\beta c\tau_\mu$, đại lượng này tăng theo động lượng, nên các muon nhanh hơn dễ sống sót qua cú rơi hơn. (c) Muon chậm khó sống sót qua cú rơi nhất, vì phân rã và vì mất năng lượng. Một phổ có nhiều muon chậm hơn thì mất một phần lớn hơn, nên tỉ số thật khi có sự giãn thời gian thấp hơn 0,771.
+:::
+
+::: answer exr:tdl-lab-floors
+(a) Chừng \qty{11.5}{km} không khí. (b) Chừng \qty{2.8}{GeV}. (c) Tỉ số nằm thấp hơn hẳn cả hai dự đoán, nên bạn ấy sẽ bác bỏ nhầm sự giãn thời gian.
+:::
+
+::: solution exr:tdl-lab-floors
+(a) Các sàn nặng $30 \times 46 = \qty{1380}{g/cm^2}$. Không khí có khối lượng riêng \qty{1.2}{kg/m^3}, tức \qty{1.2e-3}{g/cm^3}, nên mỗi mét không khí nặng \qty{0.12}{g/cm^2}. Các sàn nặng bằng $1380/0{,}12 = \qty{11500}{m}$ không khí. (b) $2 \times 1380 = \qty{2760}{MeV}$, chừng \qty{2.8}{GeV}. Một muon có năng lượng thấp hơn sẽ dừng lại trong bê tông. (c) Với \qty{100}{m} không khí, các dự đoán là 0,989 nếu có sự giãn thời gian và 0,818 nếu không có. Tỉ số 0,40 nằm thấp hơn hẳn cả hai. Bạn ấy có thể kết luận rằng đồng hồ chuyển động không chạy chậm hơn, nhưng các muon không mất đi vì phân rã. Bê tông đã chặn chúng lại. Chính vì thế bài thí nghiệm so sánh hai chỗ mà giữa chúng chỉ có không khí.
+:::
+
+::: answer exr:tdl-ticks
+(a) \qty{1.25}{s}. (b) \qty{0.50}{s}. (c) \qty{2.0}{s}. (d) \qty{1.25}{s} theo cả hai chiều.
+:::
+
+::: solution exr:tdl-ticks
+(a) Ở $0{,}6c$ thì $\gamma = 1{,}25$, nên theo @eq:tdl-dilation các chớp rời đồng hồ cách nhau \qty{1.25}{s} trong hệ quy chiếu của bạn. (b) Trong \qty{1.25}{s}, đồng hồ lại gần thêm $0{,}6c \times 1{,}25 = 0{,}75$ giây ánh sáng. Vì vậy mỗi chớp phải đi ít hơn chớp trước \qty{0.75}{s}, và các chớp tới nơi cách nhau $1{,}25 - 0{,}75 = \qty{0.50}{s}$. Đồng hồ trông như chạy nhanh hơn. (c) Khi ra xa, mỗi chớp phải đi thêm \qty{0.75}{s}, nên chúng tới nơi cách nhau $1{,}25 + 0{,}75 = \qty{2.0}{s}$. Đồng hồ trông như chạy chậm hơn. (d) Bỏ đi thời gian đi đường thì còn lại các thời điểm các chớp rời đồng hồ, cách nhau \qty{1.25}{s} theo cả hai chiều. Khoảng thời gian ấy là sự giãn thời gian. Độ trễ của ánh sáng làm thay đổi cách đồng hồ trông thấy, và Chương 10 xét nó như hiệu ứng Doppler.
 :::
