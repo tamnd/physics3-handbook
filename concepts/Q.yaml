@@ -985,3 +985,17 @@
     vi: tính chẵn lẻ
   home: Q2/02-stationary-states/05-sst-shape
   prerequisites: [wave-function, time-independent-schrodinger-equation]
+- id: tunnel-splitting
+  term:
+    en: tunnel splitting
+    vi: độ tách đường hầm
+  home: Q2/02-stationary-states/07-sst-double-well
+  prerequisites: [bound-state, parity, quantum-tunnelling]
+- id: quantum-well
+  term:
+    en: quantum well
+    vi: giếng lượng tử
+  forms:
+    en: [quantum wells]
+  home: Q2/02-stationary-states/08-sst-quantum-wells
+  prerequisites: [bound-state]

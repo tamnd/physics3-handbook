@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: thả rơi điện thoại có lót"
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/05-imp-drop-lab.md
-source_hash: "f5000b33"
+source_hash: "59433b0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vậy số đọc là lực đẩy của các vật đỡ lên điện thoại, 
 $$ a = \text{số đọc} - g . $$ {#eq:imp-reading}
 Độ thay đổi vận tốc trong lần dừng là diện tích dưới đồ thị của $a$, như ở @sec:imp-crashes. Mỗi dải cho $(\text{số đọc} - g)$ nhân với thời gian của dải. Hộp rơi \qty{0.50}{m}, nên chạm đệm với tốc độ $\sqrt{2 g h} = \qty{3.13}{m/s}$ (@eq:cen-conservation). Diện tích phải bằng tốc độ này, cộng với tốc độ nảy lại nếu có.
 
-Hai giới hạn của điện thoại rất quan trọng. Điện thoại lấy mẫu cảm biến khoảng từ 100 đến 500 lần mỗi giây, đó là tần số lấy mẫu điển hình. Với 200 mẫu mỗi giây, lần dừng \qty{50}{ms} chứa 10 mẫu. Nhiều điện thoại cũng chỉ đọc được tới khoảng $8g$ hoặc $16g$, đó là thang đo điển hình. Đỉnh vượt thang đo bị cắt phẳng, nên diện tích của nó ra quá nhỏ. Tấm đệm giữ các đỉnh ở dưới những giới hạn này.
+Hai giới hạn của điện thoại rất quan trọng. Điện thoại lấy mẫu cảm biến khoảng từ 100 đến 500 lần mỗi giây, đó là tần số lấy mẫu điển hình. Với 200 mẫu mỗi giây, lần dừng \qty{50}{ms} chứa 10 mẫu. Nhiều điện thoại cũng chỉ đọc được tới khoảng $8g$ hoặc $16g$, đó là thang đo điển hình. Đỉnh vượt thang đo bị cắt phẳng, nên diện tích của nó ra quá nhỏ. Trong bài này, tấm đệm giữ các đỉnh ở dưới $16g$. Nhưng khi không lót, đỉnh có thể vượt $8g$.
 
 ## Bài thực hành
 

@@ -12,7 +12,7 @@ So the reading is the push of the supports on the phone for each kilogram. Lay t
 $$ a = \text{reading} - g . $$ {#eq:imp-reading}
 The change of velocity in the stop is the area under the graph of $a$, as in @sec:imp-crashes. Each strip gives $(\text{reading} - g)$ times the time of the strip. The box falls \qty{0.50}{m}, so it hits the cushion at $\sqrt{2 g h} = \qty{3.13}{m/s}$ (@eq:cen-conservation). The area should be this speed, plus the speed of any rebound.
 
-Two limits of the phone matter. A phone samples its sensor between about 100 and 500 times a second, a typical rate. At 200 samples a second, a stop of \qty{50}{ms} holds 10 samples. Many phones also read only up to about $8g$ or $16g$, a typical range. A peak above the range is cut flat, so its area comes out too small. The cushion keeps the peaks below these limits.
+Two limits of the phone matter. A phone samples its sensor between about 100 and 500 times a second, a typical rate. At 200 samples a second, a stop of \qty{50}{ms} holds 10 samples. Many phones also read only up to about $8g$ or $16g$, a typical range. A peak above the range is cut flat, so its area comes out too small. In this lab the cushion keeps the peaks below $16g$. Without padding, though, they can go above $8g$.
 
 ## The lab
 
