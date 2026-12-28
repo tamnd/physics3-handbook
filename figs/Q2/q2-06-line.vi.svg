@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.2pt" height="141.07pt" viewBox="0 0 378.2 141.07">
 <!-- figure q2-06-line from figs/Q2/q2-06-line.py, function line; fig:cmt-line -->
-<metadata id="m3-figure">{"name": "q2-06-line", "source": "figs/Q2/q2-06-line.py", "function": "line", "labels": ["fig:cmt-line"], "sha256": "de14782d77e2bc13619f100eea2c290fe82dc221cd0ed1b32cf344535e329e5e", "sidecar": "f1e90d658e2bdeae4ac451ab45504d4a0550c67a785ba5d8fad22843a36dc6b6", "alt": "Panel a: two curves against the time from 0 to 5 nanoseconds. Both start at 1 and die away, the dashed one twice as fast. Panel b: two peaks against the frequency from minus 400 to 400 megahertz, with long sides. The solid one is 99 megahertz wide at half its height, the dashed one 199 megahertz."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-line", "source": "figs/Q2/q2-06-line.py", "function": "line", "labels": ["fig:cmt-line"], "sha256": "de14782d77e2bc13619f100eea2c290fe82dc221cd0ed1b32cf344535e329e5e", "sidecar": "3722cb076ecc2c05f4fa8991478241c66cdc6c6c74db24182eb109768f01a63d", "alt": "Panel a: two curves against the time from 0 to 5 nanoseconds. Both start at 1 and die away, the dashed one twice as fast. Panel b: two peaks against the frequency from minus 400 to 400 megahertz, with long sides. The solid one is 99 megahertz wide at half its height, the dashed one 199 megahertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

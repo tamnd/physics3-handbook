@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.13pt" height="158.77pt" viewBox="0 0 378.13 158.77">
 <!-- figure q2-06-ex-line from figs/Q2/q2-06-ex-line.py, function ex_line; fig:cmt-ex-line -->
-<metadata id="m3-figure">{"name": "q2-06-ex-line", "source": "figs/Q2/q2-06-ex-line.py", "function": "ex_line", "labels": ["fig:cmt-ex-line"], "sha256": "69945e6f2946f10a5c5037f9221bed8702cd4d447de3e668a490333c85d2f790", "sidecar": "8a428dcff24bac55ada41c64dc5e4b58667ceb250863f01191fdf75e12ff9db2", "alt": "Two peaks with equal height on squared paper, against the frequency from minus 5 to 5 megahertz. Both have half their height at minus 1 and plus 1. The dashed peak is zero beyond 3 megahertz. The solid one still has one tenth at 3 and falls off slowly."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-ex-line", "source": "figs/Q2/q2-06-ex-line.py", "function": "ex_line", "labels": ["fig:cmt-ex-line"], "sha256": "69945e6f2946f10a5c5037f9221bed8702cd4d447de3e668a490333c85d2f790", "sidecar": "64393f86f0320f0188e6ef0189357874ac842eddfb069a03dd41a5bf60982011", "alt": "Two peaks with equal height on squared paper, against the frequency from minus 5 to 5 megahertz. Both have half their height at minus 1 and plus 1. The dashed peak is zero beyond 3 megahertz. The solid one still has one tenth at 3 and falls off slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
