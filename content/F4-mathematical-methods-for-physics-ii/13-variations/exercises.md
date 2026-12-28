@@ -15,7 +15,7 @@ Galileo let balls run down straight chords of a vertical circle, all from its to
 :::
 
 ::: figure fig:var-exr-chords {fig=f4-13-exr-chords width=0.6}
-Chords of a vertical circle of diameter $D$, all from its top point, at the angles $0^\circ$, $30^\circ$, $50^\circ$ and $70^\circ$ to the vertical. Beads let go together at the top reach the circle together.
+Chords of a vertical circle of diameter $D$, all from its top point, at the angles $0^\circ$, $30^\circ$, $50^\circ$ and $70^\circ$ to the vertical. Beads let go together at the top reach the circle together. On the way they lie on a smaller circle through the top (dashed).
 :::
 
 ::: exercise exr:var-length-values {level=1 kind=computation}

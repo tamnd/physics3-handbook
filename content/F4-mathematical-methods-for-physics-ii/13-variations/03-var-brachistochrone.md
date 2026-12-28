@@ -85,7 +85,7 @@ The start has dropped out. From any point of the cycloid the bead reaches the bo
 @fig:var-tautochrone shows the three beads. Measured along the track from the lowest point, each moves exactly as a mass on a spring, and the three arrive together.
 
 ::: figure fig:var-tautochrone {fig=f4-13-tautochrone width=1}
-The tautochrone. (a) The cycloid of @ex:var-cycloid with beads let go together from the start and from the depths \qty{0.52}{m} and \qty{0.78}{m}, drawn at $0$, \qty{0.24}{s} and \qty{0.48}{s}. (b) The distance of each bead from the lowest point, measured along the track, against the time. All three are cosines of one period, and they reach zero together at \qty{0.721}{s}.
+The tautochrone. (a) The cycloid of @ex:var-cycloid with beads let go together from the start and from the depths \qty{0.52}{m} and \qty{0.78}{m}, drawn when they are let go (hollow dots) and \qty{0.30}{s} later (filled dots). (b) The distance $s$ of each bead from the lowest point, measured along the track, against the time. All three are cosines of one period, and they reach zero together at \qty{0.721}{s}.
 :::
 
 ::: check chk:var-brachistochrone
