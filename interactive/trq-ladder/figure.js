@@ -126,6 +126,7 @@ phbFigure("trq-ladder", (function () {
         var b = head ? [x0, y0] : [x0 + L * ux, y0 + L * uy];
         out.push(arrow(c, hc, a[0], a[1], b[0], b[1], w || 2, 9));
         seg(a[0], a[1], b[0], b[1]);
+        boxes.push([b[0] - 3, b[1] - 3, b[0] + 3, b[1] + 3]);
         return { a: a, b: b, L: L };
       }
       var dash = ' style="stroke-dasharray:4 3;stroke-width:0.8"';
@@ -178,13 +179,13 @@ phbFigure("trq-ladder", (function () {
       out.push(tx(A, 14, 42, sym(A, "\u03b8", "min") + rm(A, " = " + t.num(m.thmin, 1) + "\u00b0"), "start"));
       out.push(tx(A, 14, 58, sym(A, "\u03bc", "s") + rm(A, " = " + t.num(v.mu, 2)), "start"));
       boxes.push([10, 10, 20 + Math.max(7 * word.length, 70), 62]);
-      // the labels: theta in the corner at the foot, as far in as it fits
+      // the labels: theta in the corner at the foot, as far in as it fits, and never past the wall
       var cands = [], i;
-      for (i = 0; i < 9; i++) [0, 0.25, -0.25].forEach(function (g) {
-        var p = on(foot[0], foot[1], ra + 7 + 5 * i, v.th * (0.5 + g));
-        cands.push([p[0], p[1] + 4, "middle"]);
+      for (i = 0; i < 12; i++) [0, 0.25, -0.25, 0.4, -0.4].forEach(function (g) {
+        var p = on(foot[0], foot[1], ra + 7 + 4 * i, v.th * (0.5 + g));
+        cands.push([Math.min(p[0], WX - 5), p[1] + 4, "middle"]);
       });
-      place(cands, 8, it("lab", "\u03b8"), "lab");
+      place(cands, 6, it("lab", "\u03b8"), "lab");
       // F_N beside its arrow on the left, then on the right
       cands = [];
       [0.7, 0.45, 0.9].forEach(function (q) {
