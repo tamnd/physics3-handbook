@@ -43,7 +43,7 @@ A push at 60° to the handle of a spanner. (a) The lever arm is the distance fro
 
 @fig:trq-sine plots the torque of this push against its angle. The curve is a sine curve, with its top at $rF = \qty{10}{N m}$. It rises fast from \qty{0}{°}, flattens near \qty{90}{°} and falls back to zero at \qty{180}{°}. Near the top the curve is flat, so a push a little off the right angle loses little torque. A push at a small angle to the handle wastes most of its force. The same holds for a door. Pull the handle at \qty{30}{°} to the door, and you get half the torque of a pull at right angles.
 
-::: figure fig:trq-sine {fig=s15-09-sine width=0.65}
+::: figure fig:trq-sine {fig=s15-09-sine width=0.6}
 The torque of a push of 40 N, 0.25 m from the axis, against its angle to the handle. Look at the flat top near 90° and at the dots for 60° and 90°.
 :::
 

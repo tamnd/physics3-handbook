@@ -44,7 +44,7 @@ def crank_fig(a, b):
             pos="right")
     a.path([(0.012, 0.0), (p[0], 0.0)], color="ink", width=style.VECTOR)
     a.right_angle((p[0], 0.0), (0.0, 0.0), (p[0], p[1]))
-    a.label((p[0] / 2, 0.0), r"r_\perp", pos="below", gap=3)
+    a.label((0.115, 0.0), r"r_\perp", pos="below", gap=3)
     turn_arrow(a, (0.0, 0.0), 0.115, 120, 200, ccw=False)
     q = crank(b, -90.0)
     b.helper((0.0, 0.11), (0.0, q[1] - 0.008 - L - 0.04))

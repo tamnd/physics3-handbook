@@ -54,7 +54,7 @@ At the bottom of the turn, the crank points straight down. The line of the push 
 
 To find a lever arm, draw the line of the force long enough to pass the axis. Then draw the shortest line from the axis to it, which meets it at right angles. Its length is the lever arm, so a force that slides along its own line keeps its torque. The axis need not be a hinge, either. For a body at rest, you may choose any line as the axis, and the next sections use this freedom.
 
-::: figure fig:trq-crank {fig=s15-09-crank width=0.85}
+::: figure fig:trq-crank {fig=s15-09-crank width=0.7}
 A pedal crank pushed straight down. (a) The line of the push passes beside the axis, and the lever arm is the distance from the axis to this line. (b) The line of the push passes through the axis, so the push has no torque.
 :::
 

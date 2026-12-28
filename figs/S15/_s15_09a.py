@@ -148,13 +148,12 @@ def painter(c, feet, h, hands, brush=None):
     """A stick painter of height h, standing with the feet at `feet` (on a rung), facing right. hands are the two
     points that the hands hold; brush, if given, is the hand that holds a brush against the wall."""
     feet = np.asarray(feet, float)
-    hip = feet + np.array([0.02 * h, 0.46 * h])
-    neck = hip + np.array([0.03 * h, 0.30 * h])
-    c.circle(tuple(neck + (0.01 * h, 0.12 * h)), 0.1 * h, color="ink", width=style.VECTOR, fill="white")
+    hip = feet + np.array([-0.06 * h, 0.46 * h])
+    neck = hip + np.array([0.02 * h, 0.30 * h])
+    c.circle(tuple(neck + (0.0, 0.11 * h)), 0.085 * h, color="ink", width=style.VECTOR, fill="white")
     c.path([tuple(neck), tuple(hip)], color="ink", width=style.CURVE)
-    for dx in (-0.05 * h, 0.05 * h):
-        knee = hip + np.array([0.08 * h + dx / 2, -0.23 * h])
-        c.path([tuple(hip), tuple(knee), tuple(feet + (dx, 0.0))], color="ink", width=style.CURVE)
+    for dx in (-0.03 * h, 0.0):
+        c.path([tuple(hip), tuple(feet + (dx, 0.0))], color="ink", width=style.CURVE)
     sh = neck - np.array([0.0, 0.04 * h])
     for q in hands:
         c.path([tuple(sh), tuple(q)], color="ink", width=style.CURVE)
@@ -164,13 +163,13 @@ def painter(c, feet, h, hands, brush=None):
                    tuple(q + (-0.02, 0.05))], fill="light", color="ink", width=style.VECTOR)
 
 
-def ladder_scene(c, angle, length=LAD_L, h=PAINTER_H, brush=False, at=0.5):
+def ladder_scene(c, angle, length=LAD_L, h=PAINTER_H, brush=False, at=0.5, ground=0.45):
     """A wall at x = 0 (solid on the right), the ground, a ladder leaning on the wall at `angle`, and a painter with
     the feet a fraction `at` of the way up. Gives back (foot, top, feet): the three points where forces act."""
     foot = np.array([-length * math.cos(math.radians(angle)), 0.0])
     top_y = length * math.sin(math.radians(angle))
     ph.wall(c, 0.0, 0.0, top_y + 0.35, side="right")
-    ph.ground(c, foot[0] - 0.45, 0.0, 0.0)
+    ph.ground(c, foot[0] - ground, 0.0, 0.0)
     top, u = ladder(c, foot, angle, length)
     feet = foot + at * length * u
     ysh = feet[1] + 0.72 * h

@@ -2,7 +2,7 @@
 title: Torque and equilibrium
 ---
 
-::: figure fig:trq-opening {fig=s15-09-opening width=1}
+::: figure fig:trq-opening {fig=s15-09-opening width=0.9}
 A painter halfway up a light ladder that leans on a wall. Look at the right half: the ladder by itself, with the four forces on it, each drawn at the point where it acts.
 :::
 
@@ -39,6 +39,6 @@ Each question names the place where you met its idea.
 
 Two painters use the same ladder, @fig:trq-predict. One sets it steep, at \qty{75}{°} to the ground, and the other sets it shallow, at \qty{55}{°}, and each painter stands halfway up. Which ladder is more likely to slip at its foot? Write down your answer and your reason; @sec:trq-ladder gives the answer.
 
-::: figure fig:trq-predict {fig=s15-09-predict width=0.8}
+::: figure fig:trq-predict {fig=s15-09-predict width=0.7}
 The same ladder, set steep and set shallow, with a painter halfway up each. Predict which ladder slips first.
 :::

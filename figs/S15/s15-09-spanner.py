@@ -15,7 +15,8 @@ ALT = ("Two panels, each with a spanner seen from the front: a ring round a six-
        "as the axis by a small circle with a dot, and a handle that points to the left. (a) An arrow marked F "
        "equals 40 N pushes down on the end of the handle. Below the handle, the distance from the axis to the end "
        "is marked 0.25 m. A curved arrow beside the nut turns counterclockwise, marked tau equals plus 10 N m. (b) "
-       "The same arrow pushes up on the end of the handle. A curved arrow beside the nut turns clockwise, marked "
+       "The same arrow pushes up on the end of the handle, and the same distance is marked above the handle. "
+       "A curved arrow beside the nut turns clockwise, marked "
        "tau equals minus 10 N m.")
 
 
