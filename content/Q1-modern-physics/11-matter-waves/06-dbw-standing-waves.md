@@ -47,7 +47,7 @@ On large orbits the wave is short compared with the orbit, and the electron move
 
 The wave on a circle gives the right levels, but it is not how the electron is. Four facts tell against it.
 
-First, the ground state of hydrogen has no orbital angular momentum, $L = 0$, not $\hbar$. In Chapter 10 a beam of hydrogen atoms in the ground state split into two in a field gradient, by the spin alone [@phipps1927]. An orbit with $L = \hbar$ would have split it into three, even without the spin (@sec:stg-spin).
+First, the ground state of hydrogen has no orbital angular momentum, $L = 0$, not $\hbar$. In Chapter 10 a beam of hydrogen atoms in the ground state split into two in a field gradient, by the spin and nothing else [@phipps1927]. An orbit with $L = \hbar$ would have split it into three, even without the spin (@sec:stg-spin).
 
 Second, quantum mechanics gives the size of the angular momentum as $\sqrt{l(l+1)}\,\hbar$, with $l = 0, 1, \ldots, n - 1$, not $n\hbar$. Chapter 13 derives it.
 

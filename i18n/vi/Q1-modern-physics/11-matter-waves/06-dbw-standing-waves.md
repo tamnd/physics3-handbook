@@ -1,7 +1,7 @@
 ---
 title: Sóng dừng trên quỹ đạo
 source: content/Q1-modern-physics/11-matter-waves/06-dbw-standing-waves.md
-source_hash: "9a0f8c67"
+source_hash: "38c69e6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Trên các quỹ đạo lớn, sóng ngắn so với quỹ đạo, và electron 
 
 Sóng trên vòng tròn cho đúng các mức năng lượng, nhưng electron không thực sự như vậy. Có bốn sự kiện chống lại bức tranh này.
 
-Thứ nhất, trạng thái cơ bản của hiđrô không có mômen động lượng quỹ đạo, $L = 0$, chứ không phải $\hbar$. Ở Chương 10, một chùm nguyên tử hiđrô ở trạng thái cơ bản bị tách làm hai trong một từ trường không đều, chỉ do spin [@phipps1927]. Một quỹ đạo với $L = \hbar$ sẽ tách chùm làm ba, kể cả khi không có spin (@sec:stg-spin).
+Thứ nhất, trạng thái cơ bản của hiđrô không có mômen động lượng quỹ đạo, $L = 0$, chứ không phải $\hbar$. Ở Chương 10, một chùm nguyên tử hiđrô ở trạng thái cơ bản bị tách làm hai trong một từ trường không đều, chỉ do spin chứ không do gì khác [@phipps1927]. Một quỹ đạo với $L = \hbar$ sẽ tách chùm làm ba, kể cả khi không có spin (@sec:stg-spin).
 
 Thứ hai, cơ học lượng tử cho độ lớn của mômen động lượng là $\sqrt{l(l+1)}\,\hbar$, với $l = 0, 1, \ldots, n - 1$, chứ không phải $n\hbar$. Chương 13 sẽ suy ra kết quả này.
 

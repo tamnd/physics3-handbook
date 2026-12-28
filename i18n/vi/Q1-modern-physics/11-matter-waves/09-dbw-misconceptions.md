@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/11-matter-waves/09-dbw-misconceptions.md
-source_hash: "6579cf6b"
+source_hash: "f2c5063e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,15 +13,15 @@ Một viên bi chạy trên đường lượn sóng vẫn đi qua khe này hoặ
 :::
 
 ::: misconception mis:dbw-charge-cloud (Sóng là điện tích của electron bị trải ra)
-Nếu điện tích của một electron trải ra như sóng, đầu dò sẽ thấy một vầng sáng mờ phủ toàn bộ hình nhiễu xạ cùng lúc. Thay vào đó, đầu dò của Tonomura thấy từng chấm riêng lẻ, mỗi chấm là cả một electron tại một điểm (@xp:dbw-tonomura). Chưa ai từng tìm thấy một phần điện tích của electron. Quy tắc Born hiểu sóng là xác suất tìm thấy cả electron tại một chỗ (@eq:dbw-born). Chỉ hình tạo bởi nhiều electron mới tuân theo $|\psi|^2$.
+Nếu điện tích của một electron trải ra như sóng, đầu dò sẽ thấy một vầng sáng mờ phủ toàn bộ hình nhiễu xạ cùng lúc. Thay vào đó, đầu dò của Tonomura thấy từng chấm riêng lẻ, mỗi chấm là cả một electron tại một điểm (@xp:dbw-tonomura). Chưa ai từng tìm thấy một phần điện tích của electron. Quy tắc Born hiểu sóng là xác suất tìm thấy cả electron tại một chỗ (@eq:dbw-born). Chỉ hình tạo bởi nhiều electron mới tuân theo $|\psi|^2$ (@sec:dbw-one-at-a-time).
 :::
 
 ::: misconception mis:dbw-crowd (Vân chỉ hình thành khi nhiều electron cùng đi qua)
-Trong thí nghiệm của Tonomura, mỗi giây có 1000 electron tới nơi. Khi đó các electron liền nhau cách nhau $\qty{124}{km}$ trên đường đi, trong khi thiết bị chỉ dài $\qty{1.5}{m}$ (@ex:dbw-electron-gap). Hầu như lúc nào bên trong cũng chỉ có một electron, hoặc không có electron nào. Bach và các cộng sự cho chừng một electron mỗi giây đi qua một khe đôi thật, và các vân vẫn hình thành [@bach2013]. Mỗi electron giao thoa với chính nó, qua cả hai khe, và không electron nào cần đến electron khác.
+Trong thí nghiệm của Tonomura, mỗi giây có 1000 electron tới nơi. Khi đó các electron liền nhau cách nhau $\qty{124}{km}$ trên đường đi, trong khi thiết bị chỉ dài $\qty{1.5}{m}$ (@ex:dbw-electron-gap). Hầu như lúc nào bên trong cũng chỉ có một electron, hoặc không có electron nào. Bach và các cộng sự cho chừng một electron mỗi giây đi qua một khe đôi thật, và các vân vẫn hình thành [@bach2013]. Mỗi electron giao thoa với chính nó, qua cả hai khe, và không electron nào cần đến electron khác (@sec:dbw-one-at-a-time).
 :::
 
 ::: misconception mis:dbw-size (Bước sóng là kích thước của hạt)
-Bước sóng $h/p$ phụ thuộc vào động lượng, không phụ thuộc vào kích thước. Cùng một hạt có bước sóng dài khi chuyển động chậm và bước sóng ngắn khi chuyển động nhanh. Electron $\qty{54}{eV}$ có $\lambda = \qty{0.167}{nm}$, nhưng chưa thí nghiệm nào tìm ra electron có kích thước nào cả. Phân tử C60 rộng chừng một nanômét. Trong chùm của Arndt và các cộng sự, bước sóng của nó là $\qty{2.5}{pm}$, nhỏ hơn chừng 400 lần (@ex:dbw-c60-peaks).
+Bước sóng $h/p$ phụ thuộc vào động lượng, không phụ thuộc vào kích thước. Cùng một hạt có bước sóng dài khi chuyển động chậm và bước sóng ngắn khi chuyển động nhanh. Electron $\qty{54}{eV}$ có $\lambda = \qty{0.167}{nm}$, nhưng chưa thí nghiệm nào tìm ra electron có kích thước nào cả. Phân tử C60 rộng chừng một nanômét (@sec:dbw-neutrons-molecules). Trong chùm của Arndt và các cộng sự, bước sóng của nó là $\qty{2.5}{pm}$, nhỏ hơn chừng 400 lần (@ex:dbw-c60-peaks).
 :::
 
 ::: misconception mis:dbw-big-things (Vật lớn không có bước sóng)

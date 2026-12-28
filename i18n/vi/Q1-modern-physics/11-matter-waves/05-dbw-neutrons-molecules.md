@@ -1,7 +1,7 @@
 ---
 title: Neutron, nguyên tử và phân tử
 source: content/Q1-modern-physics/11-matter-waves/05-dbw-neutrons-molecules.md
-source_hash: "6f47197b"
+source_hash: "a0048f5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một nguyên tử heli gồm hai proton, hai neutron và hai electron. Nếu đ
 Phân tử C60 là một lồng kín gồm 60 nguyên tử cacbon, có hình quả bóng đá và rộng chừng $\qty{1}{nm}$. Năm 1999, Markus Arndt, Anton Zeilinger và các cộng sự ở Vienna cho một chùm phân tử này đi qua một cách tử [@arndt1999].
 
 ::: experiment xp:dbw-arndt (Arndt và các cộng sự, 1999)
-Một lò ở 900 đến $\qty{1000}{K}$ tạo ra hơi C60. Hai khe rộng $\qty{10}{\micro m}$, cách nhau $\qty{1.04}{m}$, cắt ra một chùm hẹp. Một cách tử silic nitrua, có các khe rộng danh định $\qty{50}{nm}$ và chu kì $d = \qty{100}{nm}$, đặt sau khe thứ hai $\qty{0.1}{m}$. Cách cách tử $L = \qty{1.25}{m}$, một chùm laser hội tụ còn $\qty{8}{\micro m}$ đốt nóng các phân tử cho tới khi chúng mất một electron, và các ion được đếm. Chùm laser được dịch ngang qua chùm phân tử theo từng bước $\qty{2}{\micro m}$. Tốc độ của các phân tử trải rộng 60 phần trăm quanh tốc độ có xác suất lớn nhất là $\qty{220}{m/s}$.
+Một lò ở 900 đến $\qty{1000}{K}$ tạo ra hơi C60 [@arndt1999]. Hai khe rộng $\qty{10}{\micro m}$, cách nhau $\qty{1.04}{m}$, cắt ra một chùm hẹp. Một cách tử silic nitrua, có các khe rộng danh định $\qty{50}{nm}$ và chu kì $d = \qty{100}{nm}$, đặt sau khe thứ hai $\qty{0.1}{m}$. Cách cách tử $L = \qty{1.25}{m}$, một chùm laser hội tụ còn $\qty{8}{\micro m}$ đốt nóng các phân tử cho tới khi chúng mất một electron, và các ion được đếm. Chùm laser được dịch ngang qua chùm phân tử theo từng bước $\qty{2}{\micro m}$. Tốc độ của các phân tử trải rộng 60 phần trăm quanh tốc độ có xác suất lớn nhất là $\qty{220}{m/s}$.
 :::
 
 Số đếm cho một cực đại giữa và một cực đại phụ ở mỗi bên, @fig:dbw-c60-pattern (a). Khi không có cách tử, chùm chỉ có một cực đại hẹp, @fig:dbw-c60-pattern (b). Chùm mảnh đến mức các phân tử đi qua cách tử cách nhau rất xa. Cũng như electron của Tonomura, mỗi phân tử chỉ giao thoa với chính nó (@sec:dbw-one-at-a-time).

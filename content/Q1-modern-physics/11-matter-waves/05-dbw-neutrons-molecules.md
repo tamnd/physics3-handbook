@@ -36,14 +36,14 @@ $$
 By @eq:dbw-grating, $\sin\theta = \lambda/d = 0.0901/0.285 = 0.316$, so $\theta = 18.4^\circ$. Hydrogen molecules at the same temperature have half the mass and $\sqrt2$ times the speed. Their wavelength is $\sqrt2$ times longer, $\qty{0.127}{nm}$.
 :::
 
-A helium atom holds two protons, two neutrons and two electrons. Each of them alone would have a longer wavelength. The angles of the beams show that the atom diffracts as one particle with the mass of the whole.
+A helium atom holds two protons, two neutrons and two electrons. Each of them on its own would have a longer wavelength. The angles of the beams show that the atom diffracts as one particle with the mass of the whole.
 
 ## Molecules of carbon
 
 The molecule C60 is a closed cage of 60 carbon atoms, shaped like a football and about $\qty{1}{nm}$ across. In 1999 Markus Arndt, Anton Zeilinger and co-workers in Vienna sent a beam of these molecules through a grating [@arndt1999].
 
 ::: experiment xp:dbw-arndt (Arndt and co-workers, 1999)
-An oven at 900 to $\qty{1000}{K}$ makes a vapour of C60. Two slits $\qty{10}{\micro m}$ wide and $\qty{1.04}{m}$ apart cut out a narrow beam. A grating of silicon nitride, with slits of nominal width $\qty{50}{nm}$ and the period $d = \qty{100}{nm}$, stands $\qty{0.1}{m}$ after the second slit. At $L = \qty{1.25}{m}$ behind the grating, a laser beam focused to $\qty{8}{\micro m}$ heats the molecules until they lose an electron, and the ions are counted. The laser is moved across the beam in steps of $\qty{2}{\micro m}$. The speeds of the molecules spread by 60 percent around the most probable speed of $\qty{220}{m/s}$.
+An oven at 900 to $\qty{1000}{K}$ makes a vapour of C60 [@arndt1999]. Two slits $\qty{10}{\micro m}$ wide and $\qty{1.04}{m}$ apart cut out a narrow beam. A grating of silicon nitride, with slits of nominal width $\qty{50}{nm}$ and the period $d = \qty{100}{nm}$, stands $\qty{0.1}{m}$ after the second slit. At $L = \qty{1.25}{m}$ behind the grating, a laser beam focused to $\qty{8}{\micro m}$ heats the molecules until they lose an electron, and the ions are counted. The laser is moved across the beam in steps of $\qty{2}{\micro m}$. The speeds of the molecules spread by 60 percent around the most probable speed of $\qty{220}{m/s}$.
 :::
 
 The counts show a central peak and one side peak on each side, @fig:dbw-c60-pattern (a). Without the grating the beam has one narrow peak, @fig:dbw-c60-pattern (b). The beam is so thin that the molecules pass the grating far apart. As with Tonomura's electrons, each molecule interferes only with itself (@sec:dbw-one-at-a-time).

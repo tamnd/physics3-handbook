@@ -9,15 +9,15 @@ A ball on a wavy path still passes through one slit or the other. Behind two sli
 :::
 
 ::: misconception mis:dbw-charge-cloud (The wave is the charge of the electron spread out)
-If the charge of one electron were spread like the wave, a detector would see a faint glow over the whole pattern at once. Tonomura's detector saw single dots instead, each one a whole electron at one point (@xp:dbw-tonomura). Nobody has ever found a part of an electron's charge. Born's rule reads the wave as the chance of finding the whole electron at a place (@eq:dbw-born). Only the pattern of many electrons follows $|\psi|^2$.
+If the charge of one electron were spread like the wave, a detector would see a faint glow over the whole pattern at once. Tonomura's detector saw single dots instead, each one a whole electron at one point (@xp:dbw-tonomura). Nobody has ever found a part of an electron's charge. Born's rule reads the wave as the chance of finding the whole electron at a place (@eq:dbw-born). Only the pattern of many electrons follows $|\psi|^2$ (@sec:dbw-one-at-a-time).
 :::
 
 ::: misconception mis:dbw-crowd (The fringes form only when many electrons pass together)
-In the experiment of Tonomura, 1000 electrons arrived each second. Neighbours were then $\qty{124}{km}$ apart on the way, while the apparatus was $\qty{1.5}{m}$ long (@ex:dbw-electron-gap). Almost always one electron was inside, or none. Bach and co-workers sent about one electron per second through a real double slit, and the fringes still formed [@bach2013]. Each electron interferes with itself, through both slits, and no electron needs another one.
+In the experiment of Tonomura, 1000 electrons arrived each second. Neighbours were then $\qty{124}{km}$ apart on the way, while the apparatus was $\qty{1.5}{m}$ long (@ex:dbw-electron-gap). Almost always one electron was inside, or none. Bach and co-workers sent about one electron per second through a real double slit, and the fringes still formed [@bach2013]. Each electron interferes with itself, through both slits, and no electron needs another one (@sec:dbw-one-at-a-time).
 :::
 
 ::: misconception mis:dbw-size (The wavelength is the size of the particle)
-The wavelength $h/p$ depends on the momentum, not on the size. One particle has a long wavelength when it moves slowly and a short one when it moves fast. An electron at $\qty{54}{eV}$ has $\lambda = \qty{0.167}{nm}$, but no experiment has found any size of the electron at all. A molecule of C60 is about a nanometre across. In the beam of Arndt and co-workers its wavelength was $\qty{2.5}{pm}$, about 400 times smaller (@ex:dbw-c60-peaks).
+The wavelength $h/p$ depends on the momentum, not on the size. One particle has a long wavelength when it moves slowly and a short one when it moves fast. An electron at $\qty{54}{eV}$ has $\lambda = \qty{0.167}{nm}$, but no experiment has found any size of the electron at all. A molecule of C60 is about a nanometre across (@sec:dbw-neutrons-molecules). In the beam of Arndt and co-workers its wavelength was $\qty{2.5}{pm}$, about 400 times smaller (@ex:dbw-c60-peaks).
 :::
 
 ::: misconception mis:dbw-big-things (Large objects have no wavelength)
