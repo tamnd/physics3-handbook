@@ -27,6 +27,17 @@ reviewed_by: ""
 - Trên một cái vòng, các năng lượng tỉ lệ với $m_l^2$, và mỗi mức ở trên mức thấp nhất có hai trạng thái (@eq:agm-ring-levels).
 - Hàm trên cùng của mỗi cột là $\sin^l\theta\,e^{il\phi}$ (@eq:agm-top-function). Mọi hàm khác đến từ nó nhờ $\hat{L}_-$.
 - Với $l = \frac12$, cái thang của các hàm bị gãy (@eq:agm-half-step). Các số nửa nguyên thuộc về spin chứ không thuộc về một chuyển động trong không gian.
+- Các hàm điều hoà cầu $Y_l^{m_l}$ là các hàm của hướng có $L^2$ và $L_z$ xác định (@tbl:agm-harmonics). Bình phương của chúng là xác suất cho mỗi đơn vị góc khối, và nó không phụ thuộc vào $\phi$.
+- Phần thực của $Y_l^{m_l}$ có $l$ vòng tròn không. Trong đó $|m_l|$ vòng đi qua hai cực (@fig:agm-nodes). Sang phía đối diện, dấu là $(-1)^l$ (@eq:agm-parity).
+- Trong trường của một tâm, $\psi = \frac{u(r)}{r}\,Y_l^{m_l}$. Hàm $u$ tuân theo phương trình của một hạt trên đường thẳng, với $u = 0$ ở tâm và cộng thêm hàng rào li tâm $\hbar^2l(l + 1)/2mr^2$ (@eq:agm-radial).
+- Năng lượng không phụ thuộc vào $m_l$. Ở gần tâm, $\psi$ tỉ lệ với $r^l$, nên chỉ những trạng thái có $l = 0$ mới có mặt ở đó (@eq:agm-near-centre).
+- Trong chất khí lạnh, phân tử là một quay tử cứng. Các vạch của nó nằm ở $h\nu = \hbar^2l/I$, cách đều nhau (@eq:agm-rotor-line). Một vạch cho biết độ dài của liên kết (@ex:agm-co-size).
+- Ánh sáng làm $l$ thay đổi một đơn vị, vì chỉ những cặp trạng thái như thế mới làm điện tích đung đưa (@der:agm-one-step). Một phân tử có hai đầu giống nhau thì không có vạch nào thuộc loại này.
+- Phần phân tử ở một mức tỉ lệ với $(2l + 1)$ nhân thừa số Boltzmann (@eq:agm-population). Hai vạch cho biết nhiệt độ.
+- Tổng của các trạng thái có $l = 1$ cho những quả tạ dọc theo $x$, $y$, $z$ hay bất kì trục nào khác (@eq:agm-any-axis).
+- Các mật độ của một cột đầy cộng lại thành một quả cầu, $(2l + 1)/4\pi$ (@eq:agm-full).
+- Phía sau một nam châm nghiêng góc $\beta$, một chùm có $m_l = 1$ tách ra theo các xác suất của @eq:agm-tilted.
+- Một phân tử quay nhanh hơn thì dài ra một chút. Từ hiệu ứng nhỏ này trong các vạch vô tuyến, bạn tìm được tần số dao động của nó (@eq:agm-lab-line).
 
 ## Kí hiệu
 
@@ -35,7 +46,7 @@ reviewed_by: ""
 | $n_1$, $n_2$, $n_3$ | số thứ tự của các sóng theo $x$, $y$ và $z$ | @sec:agm-box |
 | $\hat{p}_x$, $\hat{p}_y$, $\hat{p}_z$ | toán tử của ba thành phần động lượng | @sec:agm-box |
 | $\varepsilon_0$ | đơn vị năng lượng của hình lập phương | @sec:agm-box |
-| $R$ | bán kính quả cầu trong không gian của ba số | @sec:agm-box |
+| $R$ | bán kính của quả cầu trong không gian của ba số, của một cái vòng, hoặc của một giếng tròn | @sec:agm-box |
 | $N$ | số trạng thái dưới một năng lượng | @sec:agm-box |
 | $\hat{L}_x$, $\hat{L}_y$, $\hat{L}_z$ | toán tử của ba thành phần mômen động lượng | @sec:agm-operators |
 | $\varepsilon$ | góc của một phép quay nhỏ | @sec:agm-operators |
@@ -49,3 +60,15 @@ reviewed_by: ""
 | $E_l$ | năng lượng của một phân tử đang quay | @sec:agm-ladder |
 | $\theta$, $\phi$ | góc tính từ trục $z$, và góc quanh trục ấy | @sec:agm-angles |
 | $\Theta$ | phần của hàm sóng phụ thuộc vào $\theta$ | @sec:agm-angles |
+| $Y_l^{m_l}$ | hàm điều hoà cầu có các số $l$ và $m_l$ | @sec:agm-harmonics |
+| $u$ | khoảng cách $r$ nhân với phần của hàm sóng phụ thuộc vào nó | @sec:agm-radial |
+| $k$ | số sóng trong giếng tròn; trong bài thực hành là độ cứng của liên kết | @sec:agm-radial |
+| $\mu$ | khối lượng rút gọn | @sec:agm-molecule |
+| $r_0$ | độ dài của liên kết | @sec:agm-molecule |
+| $p_l$ | phần phân tử ở mức $l$ | @sec:agm-molecule |
+| $T$ | nhiệt độ của chất khí | @sec:agm-molecule |
+| $p_x$, $p_y$, $p_z$ | trạng thái có $l = 1$ và quả tạ dọc theo $x$, $y$ hoặc $z$ | @sec:agm-sum |
+| $p_{\mathbf{n}}$ | trạng thái có $l = 1$ và quả tạ dọc theo $\mathbf{n}$ | @sec:agm-sum |
+| $\beta$ | góc nghiêng của nam châm thứ hai | @sec:agm-sum |
+| $P_+$, $P_0$, $P_-$ | xác suất của ba chùm phía sau một nam châm nghiêng | @sec:agm-sum |
+| $a$, $b$ | cạnh của chiếc hộp; trong bài thực hành là giá trị của $\nu/l$ tại $l = 0$ và độ giảm của nó cho mỗi đơn vị của $l^2$ | @sec:agm-carbon-monoxide-lab |

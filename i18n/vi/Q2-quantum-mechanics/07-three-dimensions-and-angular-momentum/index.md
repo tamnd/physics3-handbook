@@ -26,6 +26,8 @@ Bây giờ hãy đi ngược lại. Các bậc có tỉ số 1, 2, 3, 4 ứng v�
 
 Trước hết ta cần chỗ rộng hơn. Phân tử quay trong không gian, mà mọi hàm sóng của ta cho đến giờ đều sống trên một đường thẳng. Mục 1 đặt một hạt vào chiếc hộp có ba cạnh (@sec:agm-box). Ở đó bạn gặp những trạng thái khác nhau có cùng năng lượng, và học cách đếm trạng thái lên đến hàng tỉ. Mục 2 biến ba thành phần của mômen động lượng thành toán tử, và thấy rằng chúng không giao hoán (@sec:agm-operators). Mục 3 leo từ trạng thái này sang trạng thái kế tiếp cho đến khi hết thang, rồi đọc ra $l(l+1)$ từ bậc cuối (@sec:agm-ladder). Mục 4 trở về với hàm sóng, lần này theo các góc, và cho thấy vì sao một phân tử không dùng các số nửa nguyên (@sec:agm-angles).
 
+Sau đó là những bức hình. Mục 5 vẽ các hàm cho từng hướng, tức là các hàm điều hoà cầu (@sec:agm-harmonics). Mục 6 hỏi về khoảng cách, và biến một bài toán trong không gian thành một bài toán trên đường thẳng (@sec:agm-radial). Mục 7 trở lại với kính thiên văn, dùng nó để đo một liên kết và lấy nhiệt độ của một đám mây (@sec:agm-molecule). Mục 8 cộng các trạng thái, làm nghiêng trục, và cho một chùm đi qua hai nam châm (@sec:agm-sum). Trong bài thực hành, bạn tìm ra độ cứng của một phân tử từ mười bốn vạch vô tuyến (@sec:agm-carbon-monoxide-lab).
+
 ## Mục tiêu
 
 Học xong chương này, bạn có thể:
@@ -38,11 +40,16 @@ Học xong chương này, bạn có thể:
 - nói được những phần nào của mômen động lượng có thể cùng xác định;
 - dùng một cái thang để tìm ra các giá trị $l(l+1)\hbar^2$ và $m_l\hbar$;
 - tìm các xác suất cho một thành phần không xác định;
-- dùng hai góc $\theta$ và $\phi$, và nói được vì sao $m_l$ là số nguyên đối với một hạt trong không gian.
+- dùng hai góc $\theta$ và $\phi$, và nói được vì sao $m_l$ là số nguyên đối với một hạt trong không gian;
+- phác hoạ các hàm điều hoà cầu đến $l = 2$, và nhìn các nút của chúng mà tìm ra $l$, $|m_l|$ và tính chẵn lẻ;
+- viết phương trình cho khoảng cách, và giải thích hàng rào li tâm;
+- tìm độ dài của một liên kết từ một vạch vô tuyến, và nhiệt độ của một chất khí từ hai vạch;
+- nói được ánh sáng có thể gây ra những bước nhảy nào trong một phân tử đang quay, và vì sao;
+- tìm các xác suất phía sau một nam châm nghiêng khi $l = 1$.
 
 ## Kiến thức cần có
 
-Từ Chương 2, bạn cần chiếc hộp (@eq:sst-box), và từ Chương 4 là cái thang với hai toán tử của nó (@eq:qho-step). Chương 6 là chương cần nhất: các quy tắc cho giao hoán tử (@eq:cmt-rules, @eq:cmt-product), các trạng thái chung (@thm:cmt-common) và giới hạn cho hai độ tản (@thm:cmt-robertson). Từ cơ học, bạn cần mômen động lượng của một hạt (@eq:angular-momentum). Đạo hàm riêng và các góc trên mặt cầu có trong math3:N2.
+Từ Chương 2, bạn cần chiếc hộp (@eq:sst-box), và từ Chương 4 là cái thang với hai toán tử của nó (@eq:qho-step). Từ M1, bạn cần khối lượng rút gọn (@eq:reduced-mass) và thế năng hiệu dụng (@eq:effective-potential). Chương 6 là chương cần nhất: các quy tắc cho giao hoán tử (@eq:cmt-rules, @eq:cmt-product), các trạng thái chung (@thm:cmt-common) và giới hạn cho hai độ tản (@thm:cmt-robertson). Từ cơ học, bạn cần mômen động lượng của một hạt (@eq:angular-momentum). Đạo hàm riêng và các góc trên mặt cầu có trong math3:N2.
 
 ## Dự đoán
 
@@ -56,3 +63,5 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn s
 6. Một phân tử có $l = 1$, một phân tử khác cùng loại có $l = 2$. Năng lượng quay của phân tử thứ hai lớn gấp mấy lần: hai, ba hay bốn?
 7. Thành phần theo $z$ chắc chắn bằng $\hbar$, và $l = 1$. Có người đo thành phần theo $x$. Những kết quả nào có thể hiện ra?
 8. Một electron chạy quanh một vòng tròn. Vì sao trên đó chỉ vừa một số nguyên lần sóng?
+9. Một hạt chắc chắn có mômen động lượng bằng không dọc theo $z$, và $l = 1$. Bạn hay gặp nó nhất ở hướng nào: dọc theo $z$, hay vuông góc với $z$?
+10. Một phân tử quay nhanh hơn. Liên kết của nó có dài ra không, và bạn có nhận ra được điều đó không?

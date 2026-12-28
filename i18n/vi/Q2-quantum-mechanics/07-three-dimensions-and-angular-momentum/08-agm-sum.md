@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mở một cuốn sách hoá học, bạn sẽ gặp ba quả tạ nằm dọc theo $x$, $y$ và $z$. Người ta gọi chúng là các obitan p. Còn trong @tbl:agm-harmonics thì dưới $l = 1$ chỉ có một quả tạ, và bên cạnh nó là hai vành đai. Sách nào đúng? Cả hai. Mỗi bộ được làm bằng những tổng của bộ kia. Phần này cho thấy cách đi từ bộ này sang bộ kia, và việc ấy có ích gì.
+Mở một cuốn sách hoá học, bạn sẽ gặp ba quả tạ nằm dọc theo $x$, $y$ và $z$. Người ta gọi chúng là các obitan p. Còn trong @tbl:agm-harmonics thì dưới $l = 1$ chỉ có một quả tạ, và bên cạnh nó là hai vành đai. Sách nào đúng? Cả hai. Mỗi bộ được làm bằng những tổng của bộ kia. Mục này cho thấy cách đi từ bộ này sang bộ kia, và việc ấy có ích gì.
 
 ## Ba quả tạ
 

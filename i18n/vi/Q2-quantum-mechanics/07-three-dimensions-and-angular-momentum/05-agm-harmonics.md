@@ -56,7 +56,7 @@ $$ P = 1 - \tfrac32\cos 45° + \tfrac12\cos^3 45° = 0.116 . $$
 
 *Mọi hướng như nhau.* Hai hình nón chiếm phần $1 - \cos 45° = 0{,}293$ của tất cả các hướng.
 
-*So sánh.* Ở trạng thái $\lvert 1, 0\rangle$, ta gặp hạt ở đó nhiều gấp hơn hai lần so với khi mọi hướng như nhau, còn ở hai trạng thái kia thì ít hơn hẳn. Hãy cộng cả ba trạng thái: $0{,}646 + 2 \times 0{,}116 = 0{,}878$, tức là $3 \times 0{,}293$. Lấy trung bình trên cả ba thì không có hướng nào được ưu tiên. Phần 8 sẽ cho thấy đây không phải là chuyện tình cờ.
+*So sánh.* Ở trạng thái $\lvert 1, 0\rangle$, ta gặp hạt ở đó nhiều gấp hơn hai lần so với khi mọi hướng như nhau, còn ở hai trạng thái kia thì ít hơn hẳn. Hãy cộng cả ba trạng thái: $0{,}646 + 2 \times 0{,}116 = 0{,}878$, tức là $3 \times 0{,}293$. Lấy trung bình trên cả ba thì không có hướng nào được ưu tiên. Mục 8 sẽ cho thấy đây không phải là chuyện tình cờ.
 :::
 
 ## Hình vẽ có khớp với mũi tên không?

@@ -10,7 +10,7 @@ Sao chổi Halley rơi về phía Mặt Trời hàng chục năm mà không bao 
 
 ## Cách bao xa, và theo hướng nào
 
-Giả sử thế năng chỉ phụ thuộc vào khoảng cách $r$. Lực hấp dẫn là như thế, và lực mà hạt nhân kéo electron cũng vậy. Theo Phần 2, năng lượng, $L^2$ và $L_z$ có thể cùng xác định. Vậy ta tìm những trạng thái có dạng "hàm của khoảng cách nhân với hàm điều hoà cầu". Động năng làm gì với một tích như thế?
+Giả sử thế năng chỉ phụ thuộc vào khoảng cách $r$. Lực hấp dẫn là như thế, và lực mà hạt nhân kéo electron cũng vậy. Theo Mục 2, năng lượng, $L^2$ và $L_z$ có thể cùng xác định. Vậy ta tìm những trạng thái có dạng "hàm của khoảng cách nhân với hàm điều hoà cầu". Động năng làm gì với một tích như thế?
 
 ::: derivation der:agm-side-step (Động năng tại một điểm)
 Hãy chọn trục $z$ sao cho nó đi qua điểm mà ta đang xét, ở khoảng cách $r$ kể từ tâm. Ta được tùy ý chọn các trục, nên không mất gì cả. Ta cần các đạo hàm bậc hai theo $x$, $y$ và $z$.
@@ -39,7 +39,7 @@ $$ \psi = \frac{u(r)}{r}\;Y_l^{m_l}(\theta, \phi) , \qquad \left(\frac{\partial^
 Hãy đặt vào $\hat{H}\psi = E\psi$. Hàm điều hoà cầu không bị động đến, và nó bị giản ước cùng với thừa số $1/r$:
 $$ -\frac{\hbar^2}{2m}\,u'' + \left(U(r) + \frac{\hbar^2\,l(l + 1)}{2mr^2}\right)u = E\,u . $$ {#eq:agm-radial}
 
-Đây đúng là phương trình của Chương 2 cho một hạt trên đường thẳng, không khác một chữ (@eq:sst-tise). Dấu ngoặc là thế năng hiệu dụng. So với một đường thẳng thật thì có hai điểm khác. Khoảng cách không bao giờ âm, nên đường thẳng bắt đầu tại $r = 0$. Và ở đó $u$ phải bằng không, vì $u/r$ phải giữ giá trị hữu hạn. Cứ như là có một bức tường cứng dựng ở tâm. Bạn đã dùng bức tường này cho đơteri trong @exr:sst-deuteron.
+Đây đúng là phương trình của Chương 2 cho một hạt trên đường thẳng, không khác một chữ (@eq:sst-tise). Dấu ngoặc là thế năng hiệu dụng. So với một đường thẳng thật thì có hai điểm khác. Khoảng cách không bao giờ âm, nên đường thẳng bắt đầu tại $r = 0$. Và ở đó $u$ phải bằng không, vì $u/r$ phải giữ giá trị hữu hạn. Cứ như là có một bức tường cứng dựng ở tâm. Bạn đã dùng bức tường này cho deuteron trong @exr:sst-deuteron.
 
 Ý nghĩa của $u$ cũng đơn giản. Xác suất gặp hạt ở khoảng cách từ $r$ đến $r + \mathrm{d}r$, theo hướng nào cũng được, là
 $$ \mathrm{d}P = |u(r)|^2\,\mathrm{d}r . $$ {#eq:agm-shell}
@@ -74,7 +74,7 @@ Thừa số $u/r$ của hàm sóng ở các trạng thái thấp nhất có $l =
 
 ## Một giếng tròn
 
-Bây giờ là một ví dụ trọn vẹn. Một hạt chuyển động tự do bên trong một quả cầu bán kính $R$ và không ra ngoài được. Đây là chiếc hộp của Phần 1 với hình dạng khác, và là một mô hình khá tốt cho một tinh thể tròn tí hon.
+Bây giờ là một ví dụ trọn vẹn. Một hạt chuyển động tự do bên trong một quả cầu bán kính $R$ và không ra ngoài được. Đây là chiếc hộp của Mục 1 với hình dạng khác, và là một mô hình khá tốt cho một tinh thể tròn tí hon.
 
 *Không có mômen động lượng.* Với $l = 0$, dấu ngoặc trong @eq:agm-radial bằng không ở bên trong. Vậy $-\frac{\hbar^2}{2m}u'' = Eu$ với $u = 0$ tại $r = 0$ và tại $r = R$. Đó là chiếc hộp trên đường thẳng, có độ dài $R$. Ta chép lại kết quả:
 $$ u = \sqrt{\frac2R}\,\sin\frac{n\pi r}{R} , \qquad E = \frac{h^2n^2}{8mR^2} . $$ {#eq:agm-round-zero}
