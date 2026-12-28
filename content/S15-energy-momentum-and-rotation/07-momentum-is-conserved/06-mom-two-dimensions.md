@@ -47,7 +47,7 @@ The momenta after the hit of @ex:mom-pool, divided by $m$, with their components
 
 ## Equal masses at right angles
 
-Why do the two paths in @ex:mom-pool make a right angle? Divide each term of the vector law by the common mass $m$. Then $\mathbf{v}_1 = \mathbf{v}_1' + \mathbf{v}_2'$, so the three velocities form a triangle, @fig:mom-triangle. If the collision is also elastic, the kinetic energy gives
+Why do the two paths in @ex:mom-pool make a right angle? With ball 2 at rest, the law reads $m\mathbf{v}_1 = m\mathbf{v}_1' + m\mathbf{v}_2'$. Divide it by $m$: then $\mathbf{v}_1 = \mathbf{v}_1' + \mathbf{v}_2'$, so the three velocities form a triangle, @fig:mom-triangle. If the collision is also elastic, the kinetic energy gives
 $$ v_1^2 = v_1'^2 + v_2'^2 . $$
 This is the theorem of Pythagoras for the triangle, which holds only if the angle between the sides $\mathbf{v}_1'$ and $\mathbf{v}_2'$ is a right angle.
 

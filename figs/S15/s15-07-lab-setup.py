@@ -12,9 +12,9 @@ from _s15_06a import crash_car, positive
 from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
-S = 0.6                                  # (a): the length of a car
-R1, R2 = 0.32, 1.32                      # (a): the rears of the cars
-YP = -0.5                                # (b): the phone
+S = 0.7                                  # (a): the length of a car
+R1, R2 = 0.2, 1.15                      # (a): the rears of the cars
+YP = 0.15                               # (b): the phone
 YT = 1.0                                 # (b): the path
 
 ALT = ("Two parts, not to scale. (a) What the phone sees: a table with an upright book at each end, each marked "
@@ -34,39 +34,39 @@ def box(c, x0, y0, x1, y1, fill, color="ink"):
 @figure("s15-07-lab-setup", size=(5.0, 1.8), panels=2, ratios=(1.35, 1), alt=ALT)
 def lab_setup(a, b):
     a.caption = "what the phone sees"
-    x0, x1 = 0.0, 2.9
+    x0, x1 = 0.0, 3.0
     ph.ground(a, x0 - 0.05, x1 + 0.05, 0.0)
     for xs in (x0, x1 - 0.1):
         box(a, xs, 0.0, xs + 0.1, 0.5, "muted!30")
         a.text((xs + 0.05, 0.52), "stop", pos="above")
     f1 = crash_car(a, R1, 0.0, s=S, zone=None)
     crash_car(a, R2, 0.0, s=S, zone=None)
-    box(a, f1, 0.07, f1 + 0.025, 0.14, "accent", color="accent")
-    box(a, R2 - 0.025, 0.07, R2, 0.14, "accent", color="accent")
+    box(a, f1, 0.12 * S, f1 + 0.025, 0.23 * S, "accent", color="accent")
+    box(a, R2 - 0.025, 0.12 * S, R2, 0.23 * S, "accent", color="accent")
     for r in (R1, R2):
-        a.circle((r + 0.32 * S, 0.12), 0.022, color="ink", width=style.CTRL, fill="ink")
-    xs0, xs1 = 0.2, 2.7                      # the metre stick, in front of the cars
+        a.circle((r + 0.32 * S, 0.2 * S), 0.022, color="ink", width=style.CTRL, fill="ink")
+    xs0, xs1 = 0.15, 2.8                      # the metre stick, in front of the cars
     box(a, xs0, 0.0, xs1, 0.045, "white")
     for i in range(26):
         x = xs0 + i * (xs1 - xs0) / 25
         a.path([(x, 0.045), (x, 0.045 - (0.03 if i % 5 == 0 else 0.015))], color="ink", width=style.CONSTR)
-    a.text((2.3, 0.06), "metre stick", pos="above")
-    open_arrow(a, (R1 + 0.15, 0.42), (f1 + 0.05, 0.42))
-    a.label((R1 + 0.4, 0.46), "v_1", pos="above", gap=2)
-    a.text((R2 + S / 2, 0.33), "at rest", pos="above")
-    positive(a, (1.95, 0.62), 0.45)
+    a.text((2.42, 0.06), "metre stick", pos="above")
+    open_arrow(a, (R1 + 0.15, 0.47), (f1 + 0.05, 0.47))
+    a.label((R1 + 0.45, 0.51), "v_1", pos="above", gap=2)
+    a.text((R2 + S / 2, 0.38), "at rest", pos="above")
+    positive(a, (1.9, 0.72), 0.4)
     b.caption = "seen from above"
-    box(b, -1.0, 0.72, 1.0, 1.25, None)
-    for xs in (-0.96, 0.9):
+    box(b, -0.9, 0.72, 0.9, 1.25, None)
+    for xs in (-0.86, 0.8):
         box(b, xs, 0.8, xs + 0.06, 1.18, "muted!30")
     box(b, -0.62, 0.94, -0.32, 1.08, "white")
     box(b, -0.06, 0.94, 0.22, 1.08, "white")
     b.text((-0.47, 1.27), "car 1", pos="above")
     b.text((0.08, 1.27), "car 2", pos="above")
-    box(b, -0.8, 0.8, 0.8, 0.86, "white")
-    for xe in (-0.93, 0.93):
+    box(b, -0.72, 0.8, 0.72, 0.86, "white")
+    for xe in (-0.83, 0.83):
         b.path([(0.0, YP + 0.05), (xe, 0.79)], color="muted", width=style.CONSTR, dash="dashed")
     box(b, -0.15, YP - 0.03, 0.15, YP + 0.03, "ink")
     b.text((0.0, YP - 0.08), "phone", pos="below")
-    ph.dimension(b, (1.15, YP), (1.15, YT), None, ext=False)
-    b.text((1.2, (YP + YT) / 2), "about 1 m", pos="right")
+    ph.dimension(b, (1.05, YP), (1.05, YT), None, ext=False)
+    b.text((1.1, (YP + YT) / 2), "about 1 m", pos="right")
