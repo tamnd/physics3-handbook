@@ -1,0 +1,12 @@
+key: laskar2009
+type: article
+authors: [Jacques Laskar, Mickaël Gastineau]
+title: "Existence of collisional trajectories of Mercury, Mars and Venus with the Earth"
+journal: Nature
+volume: 459
+number: 7248
+year: 2009
+pages: "817-819"
+doi: 10.1038/nature08096
+open: false
+note: Follows 2501 Solar Systems for 5 billion years with a symplectic integrator, the Moon and general relativity, from starting orbits of Mercury that differ by 0.38 mm. About 1 percent of them let Mercury's orbit grow eccentric enough to collide with Venus or the Sun. F5 Chapter 7 cites it in its opening.
