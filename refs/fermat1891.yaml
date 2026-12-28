@@ -1,0 +1,11 @@
+key: fermat1891
+type: chapter
+authors: [Pierre de Fermat]
+title: Synthesis ad refractiones
+booktitle: "Œuvres de Fermat, tome premier"
+publisher: Gauthier-Villars
+address: Paris
+year: 1891
+pages: 173-179
+open: true
+note: The book is edited by Paul Tannery and Charles Henry. The Latin piece, written about 1662, finds the path of light from one medium into another on the rule that nature acts by the easiest and quickest ways, and gets the law of the sines with the speed slower in the denser medium. F4 Chapter 13 cites it in sec:var-fermat for Fermat's principle.

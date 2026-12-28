@@ -1,6 +1,6 @@
 title: The calculus of variations
 budget: 35
-concepts: [stationary-path, brachistochrone-curve]
-figures: [f4-13-opening, f4-13-predict, f4-13-element, f4-13-trials, f4-13-variation, f4-13-bend, f4-13-cycloid, f4-13-times, f4-13-tautochrone, f4-13-multiplier, f4-13-chain, f4-13-loop, f4-13-exr-chords, f4-13-exr-can, f4-13-exr-soap, f4-13-exr-clock]
+concepts: [stationary-path, brachistochrone-curve, fermat-principle]
+figures: [f4-13-opening, f4-13-predict, f4-13-element, f4-13-trials, f4-13-variation, f4-13-bend, f4-13-cycloid, f4-13-times, f4-13-tautochrone, f4-13-multiplier, f4-13-chain, f4-13-loop, f4-13-snell, f4-13-layers, f4-13-mirage, f4-13-action, f4-13-lab-setup, f4-13-lab-expect, f4-13-exr-chords, f4-13-exr-can, f4-13-exr-soap, f4-13-exr-clock, f4-13-exr-mirror, f4-13-exr-groove]
 sims: []
-sources: [bernoulli1696, galileo1638, huygens1986, euler1744, lagrange1762, legendre1788, gelfand1963, boas2006, riley2006, arfken2013, stone2009, deshmukh2017]
+sources: [bernoulli1696, galileo1638, huygens1986, euler1744, lagrange1762, legendre1788, gelfand1963, boas2006, riley2006, arfken2013, stone2009, deshmukh2017, fermat1891, bernoulli1697, hamilton1834, staacks2018, phyphox-acoustic-stopwatch]
