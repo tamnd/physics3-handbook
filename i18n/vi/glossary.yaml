@@ -6203,3 +6203,57 @@ entries:
     home: E2
     source: university textbooks
     note: dòng ngắn mạch is also in use
+  - en: "Norton's theorem"
+    vi: định lí Norton
+    home: E2
+    source: university textbooks
+  - en: Norton equivalent
+    vi: mạch tương đương Norton
+    home: E2
+    source: university textbooks
+  - en: source transformation
+    vi: phép biến đổi nguồn
+    home: E2
+    source: university textbooks
+    note: replacing a voltage source in series with a resistor by a current source in parallel with it, or back
+  - en: output resistance
+    vi: điện trở ra
+    home: E2
+    source: university textbooks
+  - en: input resistance
+    vi: điện trở vào
+    home: E2
+    source: university textbooks
+  - en: loading error
+    vi: sai số do tải
+    home: E2
+    source: translation of the English term
+    note: the change of a quantity caused by the meter that reads it
+  - en: burden voltage
+    vi: sụt áp trên đồng hồ
+    home: E2
+    source: translation of the English term
+    note: the voltage across an ammeter; điện áp rơi trên ampe kế is also in use
+  - en: shunt
+    vi: điện trở sun
+    home: E2
+    source: university textbooks
+  - en: four-wire method
+    vi: phương pháp bốn dây
+    home: E2
+    source: translation of the English term
+    note: also called the Kelvin method, phương pháp Kelvin
+  - en: true rms
+    vi: giá trị hiệu dụng thực
+    home: E2
+    source: translation of the English term
+    note: a meter that reads the rms of any wave, not only of a sine
+  - en: count
+    vi: đơn vị đếm
+    home: E2
+    source: translation of the English term
+    note: one step of the last digit of a digital meter
+  - en: photodiode
+    vi: điốt quang
+    home: E2
+    source: university textbooks

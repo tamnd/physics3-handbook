@@ -9757,6 +9757,10 @@ symbols:
     macro: 'V_\mathrm{m}'
     meaning: 'the volume of a mole'
     volume: T1
+    local:
+      # E2 Electronics, chapter 1
+      - scope: E2/01-circuits-as-models
+        meaning: 'the reading of a voltmeter'
   - latex: 's_\mathrm{l}'
     macro: 's_\mathrm{l}'
     meaning: 'the entropy per kilogram of the liquid'
@@ -10182,4 +10186,23 @@ symbols:
     macro: 'R_\mathrm{Th}'
     meaning: 'the resistance of a Thévenin equivalent'
     concept: thevenins-theorem
+    volume: E2
+  - latex: 'I_\mathrm{N}'
+    macro: 'I_\mathrm{N}'
+    meaning: 'the current of a Norton equivalent'
+    concept: nortons-theorem
+    volume: E2
+  - latex: 'R_\mathrm{N}'
+    macro: 'R_\mathrm{N}'
+    meaning: 'the resistance of a Norton equivalent'
+    concept: nortons-theorem
+    volume: E2
+  - latex: 'R_\mathrm{out}'
+    macro: 'R_\mathrm{out}'
+    meaning: 'the output resistance of a stage'
+    volume: E2
+  - latex: 'R_\mathrm{in}'
+    macro: 'R_\mathrm{in}'
+    meaning: 'the input resistance of a meter or a stage'
+    concept: input-resistance
     volume: E2

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.81pt" height="155.78pt" viewBox="0 0 382.81 155.78">
 <!-- figure e2-01-opening from figs/E2/e2-01-opening.py, function opening; fig:ckt-opening -->
-<metadata id="m3-figure">{"name": "e2-01-opening", "source": "figs/E2/e2-01-opening.py", "function": "opening", "labels": ["fig:ckt-opening"], "sha256": "2e77c0cdbb12335445a0bb8691ac8a2d656d74777d8f4e7086b488a18ccd2b8b", "alt": "Two panels. The first is a circuit: a 9 volt battery, a voltmeter across its two terminals, and a load resistor R joined across them through a switch. The second is a graph of the voltmeter reading against the current, marked simulated. Six points: 9.40 volts with no load, then 9.36, 9.32, 9.23, 9.04 and 8.66 volts for loads of 1000, 470, 220, 100 and 47 ohms, at currents from 9 to 184 milliamperes. The points lie on a straight line that falls with the current."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-opening", "source": "figs/E2/e2-01-opening.py", "function": "opening", "labels": ["fig:ckt-opening"], "sha256": "e97fe4f7ae738fd57b6cf6e93cfed74e5e619972845f075e4182229dee5b06ff", "alt": "Two panels. The first is a circuit: a 9 volt battery, a voltmeter across its two terminals, and a load resistor R joined across them through a switch. The second is a graph of the voltmeter reading against the current, marked simulated. Six points: 9.40 volts with no load, then 9.36, 9.32, 9.23, 9.04 and 8.66 volts for loads of 1000, 470, 220, 100 and 47 ohms, at currents from 9 to 184 milliamperes. The points lie on a straight line that falls with the current."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
