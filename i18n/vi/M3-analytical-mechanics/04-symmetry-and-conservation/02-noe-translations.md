@@ -1,7 +1,7 @@
 ---
 title: Không gian ở đâu cũng như nhau
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/02-noe-translations.md
-source_hash: "f74793df"
+source_hash: "033e8424"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

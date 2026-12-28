@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-07-lab-plot.py in Vietnamese.
+'(a)~the total momentum': '(a)~động lượng tổng'
+'(b)~the kinetic energy': '(b)~động năng'
+'$\text{before}$': '$\text{trước}$'
+'$\text{after}$': '$\text{sau}$'
+'bouncy': 'nảy lại'
+'sticky': 'va chạm mềm'
+'$p\;(\mathrm{kg\,m/s})$': '$p\;(\mathrm{kg\,m/s})$'
+'$K\;(\mathrm{mJ})$': '$K\;(\mathrm{mJ})$'
+'Two graphs, each with four dots with error bars: before and after for the bouncy run, then before and after for the sticky run. (a) The total momentum p in kilogram metres per second, from 0.12 to 0.19: about 0.175 and 0.172 for the bouncy run, and 0.135 and 0.137 for the sticky run. In each run the error bars before and after overlap. (b) The kinetic energy K in millijoules, from 20 to 100: about 84 and 64 for the bouncy run, and 50 and 33 for the sticky run. In each run the error bar after lies below the error bar before.': 'Hai đồ thị, mỗi đồ thị có bốn chấm với thanh sai số: trước va chạm và sau va chạm của lần nảy lại, rồi trước va chạm và sau va chạm của lần va chạm mềm. (a) Động lượng tổng p tính bằng kilôgam mét trên giây, từ 0,12 đến 0,19: khoảng 0,175 và 0,172 cho lần nảy lại, và 0,135 và 0,137 cho lần va chạm mềm. Trong mỗi lần, thanh sai số trước và sau va chạm chồng lên nhau. (b) Động năng K tính bằng milijun, từ 20 đến 100: khoảng 84 và 64 cho lần nảy lại, và 50 và 33 cho lần va chạm mềm. Trong mỗi lần, thanh sai số sau va chạm nằm dưới thanh sai số trước va chạm.'

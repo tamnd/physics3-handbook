@@ -1,7 +1,7 @@
 ---
 title: Thời gian lúc nào cũng như nhau
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/04-noe-energy.md
-source_hash: "38669c96"
+source_hash: "e54bebf9"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Quy tắc của @sec:noe-cyclic và quy tắc này trông khác nhau, nhưng ch�
 
 Thời gian có mặt trong $\mathcal{L}$ hay không phụ thuộc vào tọa độ, như với tọa độ cyclic. Một hạt tự do nhìn từ một hệ chuyển động với vận tốc không đổi $\mathbf{u}$ có $\mathbf{r} = \mathbf{r}' + \mathbf{u}t$. Trong tọa độ chuyển động, $\mathcal{L} = \tfrac12 m(\dot{\mathbf{r}}' + \mathbf{u})^2$, không chứa $t$, nên $h' = \tfrac12 m\dot{\mathbf{r}}'^2 - \tfrac12 mu^2$ được giữ. Năng lượng trong hệ mặt đất, $\tfrac12 m\dot{\mathbf{r}}^2$, cũng được giữ. Hai hằng số này khác nhau, và không cái nào sai: mỗi cái là hàm năng lượng của hệ tọa độ của nó.
 
-Khi $t$ có mặt, $h$ thay đổi với tốc độ @eq:noe-energy-rate. Một con lắc có điểm treo do động cơ đẩy lên đẩy xuống có $t$ trong hàm Lagrange, và dao động của nó có thể lớn dần, như một đứa trẻ nhún xích đu. Khi đó công của động cơ không có hằng số nào để ẩn vào.
+Khi $t$ có mặt, $h$ thay đổi với tốc độ @eq:noe-energy-rate. Một con lắc có điểm treo do động cơ đẩy lên đẩy xuống có $t$ trong hàm Lagrange, và dao động của nó có thể lớn dần, như khi một đứa trẻ nhún xích đu. Khi đó cả $h$ lẫn năng lượng đều không được giữ.
 
 ::: check chk:noe-energy
 1. Tìm $h$ với $\mathcal{L} = \tfrac12 ml^2\dot\theta^2 + mgl\cos\theta$. Nó có phải là năng lượng không?

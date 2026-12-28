@@ -58,7 +58,7 @@ With $p_\phi$ known, the motion in $\theta$ can be found on its own. Lagrange's 
 
 $$ U_\mathrm{eff}(\theta) = \frac{p_\phi^2}{2mR^2\sin^2\theta} - mgR\cos\theta . $$ {#eq:noe-bowl-ueff}
 
-The first term is the kinetic energy of the motion round the bowl, written with the constant $p_\phi$. It grows without bound near the axis, so a marble with any $p_\phi$ never reaches the bottom. Put $\dot\phi$ into the equation, not into $\mathcal{L}$. Put into $\mathcal{L}$, the first term would enter with the wrong sign, as @exr:noe-wrong-sign shows.
+The first term is the kinetic energy of the motion round the bowl, written with the constant $p_\phi$. It grows without bound near the axis, so a marble with any $p_\phi$ other than zero never reaches the bottom. Put $\dot\phi$ into the equation, not into $\mathcal{L}$. Put into $\mathcal{L}$, the first term would enter with the wrong sign, as @exr:noe-wrong-sign shows.
 
 The bowl does no work, so $\tfrac12 mR^2\dot\theta^2 + U_\mathrm{eff}(\theta)$ is the energy, and it stays fixed. The marble moves between the two angles where $U_\mathrm{eff}$ equals the energy, as in the energy diagrams of M1 (@fig:noe-bowl-ueff). For the marble of @ex:noe-bowl these are $60^\circ$, where it started, and $24.5^\circ$, which is \qty{0.0135}{m} above the bottom. There it moves level round the bowl at \qty{1.25}{m/s}. It swings from the top to the bottom and back in \qty{0.42}{s}, while it goes $215^\circ$ round the axis. So its path does not close.
 

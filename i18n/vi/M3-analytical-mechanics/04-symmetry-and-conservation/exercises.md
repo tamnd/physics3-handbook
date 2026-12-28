@@ -17,7 +17,7 @@ Một sinh viên thế $\dot\phi = p_\phi/(mR^2\sin^2\theta)$ vào hàm Lagrange
 :::
 
 ::: exercise exr:noe-hole {level=2 kind=computation}
-Một đĩa trượt \qty{0.10}{kg} trượt trên một mặt bàn nằm ngang nhẵn. Một sợi dây buộc vào nó đi qua một lỗ nhỏ trên bàn và giữ một vật \qty{0.20}{kg} treo bên dưới (@fig:noe-exr-hole). Dây luôn căng. (a) Viết hàm Lagrange theo khoảng cách $r$ từ đĩa trượt đến lỗ và góc $\phi$ của nó, rồi tìm tọa độ cyclic. (b) Đĩa trượt phải có tốc độ bao nhiêu để chạy theo một đường tròn \qty{0.30}{m}? (c) Thay vào đó, ở \qty{0.30}{m} nó chuyển động với \qty{1.5}{m/s} vuông góc với dây. Nó đến gần lỗ nhất bao nhiêu, và ở đó nó đi nhanh bao nhiêu?
+Một đĩa trượt \qty{0.10}{kg} trượt trên một mặt bàn nằm ngang nhẵn. Một sợi dây buộc vào nó đi qua một lỗ nhỏ trên bàn và giữ một vật \qty{0.20}{kg} treo bên dưới (@fig:noe-exr-hole). Dây luôn căng. (a) Viết hàm Lagrange theo khoảng cách $r$ từ đĩa trượt đến lỗ và góc $\phi$ của nó, rồi tìm tọa độ cyclic. (b) Đĩa trượt phải có tốc độ bao nhiêu để chạy theo một đường tròn bán kính \qty{0.30}{m}? (c) Thay vào đó, ở \qty{0.30}{m} nó chuyển động với \qty{1.5}{m/s} vuông góc với dây. Nó đến gần lỗ nhất bao nhiêu, và ở đó nó đi nhanh bao nhiêu?
 :::
 
 ::: figure fig:noe-exr-hole {fig=m3-04-exr-hole width=0.6}
@@ -43,7 +43,7 @@ Sao chổi Halley đến gần Mặt Trời nhất \qty{0.586}{au} và đi ra xa
 :::
 
 ::: exercise exr:noe-cone-circle {level=1 kind=computation}
-Một hạt cườm chạy vòng bên trong mặt nón của @ex:noe-cone với \qty{1.2}{m/s}, ở một độ cao không đổi. (a) Nó ở độ cao bao nhiêu so với đỉnh? (b) Nó bị đẩy nhẹ xuống phía đỉnh. Dùng $L_z$ và năng lượng để giải thích vì sao nó quay lên lại.
+Một hạt cườm chạy vòng bên trong mặt nón của @ex:noe-cone với \qty{1.2}{m/s}, ở một độ cao không đổi. (a) Nó ở độ cao bao nhiêu so với mũi nón? (b) Nó bị đẩy nhẹ xuống phía mũi nón. Dùng $L_z$ và năng lượng để giải thích vì sao nó quay lên lại.
 :::
 
 ## Thời gian và hàm năng lượng

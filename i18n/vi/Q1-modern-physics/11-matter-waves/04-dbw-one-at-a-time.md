@@ -1,7 +1,7 @@
 ---
 title: Từng electron một
 source: content/Q1-modern-physics/11-matter-waves/04-dbw-one-at-a-time.md
-source_hash: "5b884b61"
+source_hash: "f2fcd979"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $$
 $$ {#eq:dbw-two-slit}
 Số hạng cuối là số hạng giao thoa. Ở chỗ hai sóng đến cùng pha, nó dương, và ở chỗ chúng lệch nhau nửa bước sóng, nó âm. Vì vậy mật độ khi mở cả hai khe không bằng tổng hai mật độ khi mở từng khe, @fig:dbw-two-slit. Ở các vân tối, mở thêm khe thứ hai lại làm giảm số electron đến đó.
 
-::: figure fig:dbw-two-slit {fig=q1-11-two-slit width=1}
+::: figure fig:dbw-two-slit {fig=q1-11-two-slit width=1 interactive=electron-buildup}
 Mật độ electron trên màn sau hai khe. (a) Khi mỗi lần chỉ mở một khe: $|\psi_1|^2$ và $|\psi_2|^2$. (b) Khi mở cả hai: $|\psi_1 + \psi_2|^2$, với các vân cách nhau $\lambda L/d$. (c) Với một máy dò ghi lại mỗi electron đi qua khe nào: $|\psi_1|^2 + |\psi_2|^2$, không có vân.
 :::
 

@@ -1,0 +1,5 @@
+series,tube_length_m,axis_speed_m_s,double_shift_10m_1ms
+1,3.022,8.72,0.1858
+2,6.151,7.65,0.1838
+3,6.151,5.67,0.18
+weighted_mean,,,0.184

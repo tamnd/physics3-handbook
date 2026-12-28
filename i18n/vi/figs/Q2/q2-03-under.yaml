@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-03-under.py in Vietnamese.
+'$-1.5$': '$-1{,}5$'
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'The density over x from minus 1.5 to 0.6 nanometres. On the left it swings between 0 and 4. At the step, x = 0, it has just started down and is at 2. To the right, on a grey ground, it falls towards zero within about 0.3 nanometres. A dotted line marks the place where it has fallen by the factor e, at 0.098.': 'Mật độ theo x từ trừ 1,5 đến 0,6 nanômét. Ở bên trái, nó dao động giữa 0 và 4. Tại bậc, x = 0, nó đã bắt đầu đi xuống và bằng 2. Ở bên phải, trên nền xám, nó giảm về không trong khoảng 0,3 nanômét. Một đường chấm chấm đánh dấu chỗ nó đã giảm e lần, tại 0,098.'

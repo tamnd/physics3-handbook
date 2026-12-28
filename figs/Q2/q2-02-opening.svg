@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.63pt" height="131.19pt" viewBox="0 0 380.63 131.19">
 <!-- figure q2-02-opening from figs/Q2/q2-02-opening.py, function opening; fig:sst-opening -->
-<metadata id="m3-figure">{"name": "q2-02-opening", "source": "figs/Q2/q2-02-opening.py", "function": "opening", "labels": ["fig:sst-opening"], "sha256": "675903f23cb5c72efeb8d88cc211f24455f929d84b2cfd79c47a3b2b48313a03", "alt": "Three rows over an axis of the photon energy from 1.50 to 1.70 electronvolts. The row of the layer of 400 nanometres has one line at 1.513, and everything to the right of it is grey. The row of 21 nanometres has four lines, at 1.517, 1.546, 1.592 and 1.651. The row of 14 nanometres has three lines, at 1.529, 1.588 and 1.679, farther apart."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-opening", "source": "figs/Q2/q2-02-opening.py", "function": "opening", "labels": ["fig:sst-opening"], "sha256": "e3ec213fda2620cdf395bdb1ac5eab981221708b21dc5c98cdea556a2b201f8b", "alt": "Three rows over an axis of the photon energy from 1.50 to 1.70 electronvolts. The row of the layer of 400 nanometres has one line at 1.513, and everything to the right of it is grey. The row of 21 nanometres has four lines, at 1.517, 1.546, 1.592 and 1.651. The row of 14 nanometres has three lines, at 1.529, 1.588 and 1.679, farther apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

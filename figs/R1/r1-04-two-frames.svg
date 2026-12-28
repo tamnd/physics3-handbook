@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.74pt" height="147.67pt" viewBox="0 0 351.74 147.67">
 <!-- figure r1-04-two-frames from figs/R1/r1-04-two-frames.py, function two_frames; fig:lrt-two-frames -->
-<metadata id="m3-figure">{"name": "r1-04-two-frames", "source": "figs/R1/r1-04-two-frames.py", "function": "two_frames", "labels": ["fig:lrt-two-frames"], "sha256": "6ecacd320fb4d8a3e2bd0c9b64f0fadf29f24ea7f94a65725aefaa35bfb6d126", "alt": "Two horizontal axes, x below for the frame S and x prime above for the frame S prime, which moves to the right at v equal to 0.6 c. The origin O of S is at the left. The origin O prime of S prime is further right, a distance v t from O, where t is the time of S. A lamp flashes between the two axes, at the distance x from O on the axis of S and at the distance x prime from O prime on the axis of S prime. The clocks of S read t and the clocks of S prime read t prime at the flash."}</metadata>
+<metadata id="m3-figure">{"name": "r1-04-two-frames", "source": "figs/R1/r1-04-two-frames.py", "function": "two_frames", "labels": ["fig:lrt-two-frames"], "sha256": "a12a33be72216aa795b162cc8ee9f087f08fba15a65cc4bb1f043338d98d7aa8", "alt": "Two horizontal axes, x below for the frame S and x prime above for the frame S prime, which moves to the right at v equal to 0.6 c. The origin O of S is at the left. The origin O prime of S prime is further right, a distance v t from O, where t is the time of S. A lamp flashes between the two axes, at the distance x from O on the axis of S and at the distance x prime from O prime on the axis of S prime. The clocks of S read t and the clocks of S prime read t prime at the flash."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,7 +89,7 @@
 <use xlink:href="#glyph-1-0" x="124.27" y="38.379"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="50.072" y="114.494"/>
+<use xlink:href="#glyph-0-2" x="43.341" y="99.057"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-2" x="146.545" y="34.909"/>
