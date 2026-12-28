@@ -49,7 +49,7 @@ title: Solutions
 2. Both forces act at the foot, on the axis. Their lever arms are zero, so they have no torque about the foot.
 3. The ladder stays when $\tan\theta \ge 1/(2\mu_s) = 1/(2 \times 0.40) = 1.25$. So the smallest angle is \qty{51.3}{°}, about \qty{51}{°}.
 4. It does not change. The length and the weight cancel out of @eq:trq-ladder, so only the angle matters.
-5. As the person climbs, the lever arm $d\cos\theta$ of the weight of the person about the foot grows. So the push of the wall and the friction that the floor must give grow, while $F_N$ stays the total weight. In @ex:trq-ladder-climber the least coefficient grows from 0.078 at \qty{1.0}{m} to 0.246 at the top, so near the top it can pass the $\mu_s$ of the floor.
+5. As the person climbs, the lever arm $d\cos\theta$ of the weight of the person about the foot grows. So the push of the wall and the friction that the floor must give grow, while $F_N$ stays the total weight. In @ex:trq-ladder-climber the least coefficient grows from 0.078 at \qty{1.0}{m} to 0.246 at the top. Near the top it can pass the $\mu_s$ of the floor.
 :::
 
 ::: answer chk:trq-stability
@@ -64,7 +64,7 @@ title: Solutions
 1. By @eq:trq-ruler with $f = 0.500$, $\mu_s = \qty{18.0}{cm} / (2 \times \qty{25.0}{cm}) = 0.36$.
 2. A hand that pushes the foot along the table adds a force of its own, so the foot may slide because of the hand. Set down at each new place, the ruler stands or slips under its own four forces only.
 3. At the slip $\tan\theta = f/\mu_s = 0.62/0.40 = 1.55$, so the ruler slips at \qty{57}{°} to the table.
-4. Too large. Friction at the top helps to hold the ruler up, so it stands at a lower angle, and $f d/h$ comes out larger than $\mu_s$. Coins low show it most: the ruler then stands at its shallowest, where the friction at the top has its longest lever arm about the foot.
+4. Too large. Friction at the top helps to hold the ruler up, so it stands at a lower angle, and $f d/h$ comes out larger than $\mu_s$. Coins low show it most. The ruler then stands at its shallowest, and the friction at the top has its longest lever arm about the foot.
 5. The mean is $2.00/5 = 0.400$, and half the range is $(0.43 - 0.37)/2 = 0.03$. So $\mu_s = 0.40 \pm 0.03$.
 :::
 
@@ -223,7 +223,7 @@ At the slip the foot slides out and the top slides down together, so both fricti
 :::
 
 ::: solution exr:trq-ladder-rough-wall
-(a) The five forces are the weight $F_g$ at the middle, $F_N$ up and $\mu_s F_N$ toward the wall at the foot, and $F_W$ out from the wall and $\mu_w F_W$ up at the top. Along the floor, $F_W = \mu_s F_N$. Up and down, $F_N + \mu_w F_W = F_g$, so $F_g = (1 + \mu_s\mu_w) F_N$. About the foot, the push of the wall turns the ladder counterclockwise with $F_W L\sin\theta$. The friction of the wall acts on a vertical line at the level distance $L\cos\theta$, and it also turns the ladder counterclockwise. The weight turns it clockwise. By @eq:trq-torque-balance,
+(a) The weight $F_g$ acts at the middle. At the foot, $F_N$ acts up and $\mu_s F_N$ toward the wall. At the top, $F_W$ acts out from the wall and $\mu_w F_W$ acts up. Along the floor, $F_W = \mu_s F_N$. Up and down, $F_N + \mu_w F_W = F_g$, so $F_g = (1 + \mu_s\mu_w) F_N$. About the foot, the push of the wall turns the ladder counterclockwise with $F_W L\sin\theta$. The friction of the wall acts on a vertical line at the level distance $L\cos\theta$, and it also turns the ladder counterclockwise. The weight turns it clockwise. By @eq:trq-torque-balance,
 $$ F_W L\sin\theta + \mu_w F_W L\cos\theta = F_g \frac{L}{2}\cos\theta . $$
 Divide by $L\cos\theta$, and put in $F_W = \mu_s F_N$ and $F_g = (1 + \mu_s\mu_w) F_N$. Then $\mu_s\tan\theta + \mu_s\mu_w = (1 + \mu_s\mu_w)/2$, so
 $$ \tan\theta = \frac{1 - \mu_s\mu_w}{2\mu_s} . $$
@@ -240,13 +240,13 @@ $$ \tan\theta = \frac{1 - \mu_s\mu_w}{2\mu_s} . $$
 :::
 
 ::: solution exr:trq-stance
-As for the box of @sec:trq-stability, the tangent of the tipping angle is the distance from the line of the weight to the edge of the base, divided by the height of the centre of gravity.
+As for the box of @sec:trq-stability, take the distance from the line of the weight to the edge of the base. The tangent of the tipping angle is this distance divided by the height of the centre of gravity.
 
 (a) With the feet together, $\tan\theta = \qty{0.12}{m} / \qty{1.0}{m} = 0.12$, so $\theta$ is about \qty{7}{°}. With the feet apart, $\tan\theta = 0.30$, and $\theta$ is about \qty{17}{°}.
 
 (b) Now $\tan\theta = \qty{0.30}{m} / \qty{0.80}{m} = 0.375$, so $\theta$ is about \qty{21}{°}. The wide, low stance triples the tipping angle of the feet together.
 
-(c) A person moves. On a bus that turns, a person leans into the turn and keeps the line of the weight inside the base, or steps out with one foot to widen it. A rigid body can do neither. The numbers are rough, since the base depends on the shoes and on the way a person stands.
+(c) A person moves. On a bus that turns, a person leans into the turn to keep the line of the weight inside the base. A person can also step out with one foot to widen the base. A rigid body can do neither. The numbers are rough, since the base depends on the shoes and on the way a person stands.
 :::
 
 ::: answer exr:trq-cabinet-drawer
@@ -290,7 +290,7 @@ As for the bus of @sec:trq-stability, the coach tips when the line of its weight
 
 (b) The highest centre of gravity is $\qty{1.05}{m} / \tan\qty{35}{°} = \qty{1.05}{m} / 0.700 = \qty{1.50}{m}$.
 
-(c) Now $\tan\theta = \qty{1.05}{m} / \qty{1.55}{m} = 0.677$, so $\theta = \qty{34.1}{°}$. The coach fails, though only just. A load on the roof is the worst place for a heavy load.
+(c) Now $\tan\theta = \qty{1.05}{m} / \qty{1.55}{m} = 0.677$, so $\theta = \qty{34.1}{°}$. The coach fails, but by less than one degree. A load on the roof is the worst place for a heavy load.
 
 (d) On the low side the springs and the tyres squeeze, so the body of the coach leans further than the platform. Its centre of gravity moves toward the lower wheels, and the line of the weight reaches them at a smaller tilt.
 :::
@@ -306,7 +306,7 @@ As for the bus of @sec:trq-stability, the coach tips when the line of its weight
 
 (c) At the slip $\tan\theta = f/\mu_s = 0.650/0.298 = 2.18$, so $\theta = \qty{65}{°}$. Then $d = \qty{32.0}{cm} \times \cos\qty{65.3}{°} = \qty{13.4}{cm}$. The coins move the weight up the ruler, so it slips at a steeper angle than the bare ruler, closer to the box.
 
-(d) Larger. Without the plastic sheet, friction at the top helps to hold the ruler up, so it stands at a lower angle, with a larger $d$ and a smaller $h$. The formula $f d/h$ leaves this friction out, so it gives a value above the true $\mu_s$ (@exr:trq-ladder-rough-wall).
+(d) Larger. Without the plastic sheet, friction at the top helps to hold the ruler up. So it stands at a lower angle, with a larger $d$ and a smaller $h$. The formula $f d/h$ leaves this friction out, so it gives a value above the true $\mu_s$ (@exr:trq-ladder-rough-wall).
 :::
 
 ::: answer exr:trq-mis-shallow
@@ -314,11 +314,11 @@ As for the bus of @sec:trq-stability, the coach tips when the line of its weight
 :::
 
 ::: solution exr:trq-mis-shallow
-(a) By @eq:trq-ladder, at \qty{62}{°} the ladder needs $\mu_s \ge 1/(2 \times 1.881) = 0.266$, more than the 0.25 of the floor, so its foot slides out. At \qty{78}{°} it needs $1/(2 \times 4.705) = 0.106$, well under 0.25, so it stays. The shallow ladder is the one that falls.
+(a) By @eq:trq-ladder, at \qty{62}{°} the ladder needs $\mu_s \ge 1/(2 \times 1.881) = 0.266$. This is more than the 0.25 of the floor, so its foot slides out. At \qty{78}{°} it needs $1/(2 \times 4.705) = 0.106$, well under 0.25, so it stays. The shallow ladder is the one that falls.
 
 (b) The ladder stays when $\tan\theta \ge 1/(2 \times 0.25) = 2.0$, so at \qty{63.4}{°} or steeper.
 
-(c) A ladder that stands almost upright can tip back from the wall when the climber leans out, because the line of the weight can then pass behind the foot. The 75 degree rule of @sec:trq-ladder keeps clear of both dangers.
+(c) A ladder that stands almost upright can tip back from the wall when the climber leans out. The line of the weight can then pass behind the foot. The 75 degree rule of @sec:trq-ladder keeps clear of both dangers.
 :::
 
 ::: answer exr:trq-mis-spanner

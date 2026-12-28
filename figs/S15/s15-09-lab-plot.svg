@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.29pt" height="158.41pt" viewBox="0 0 323.29 158.41">
 <!-- figure s15-09-lab-plot from figs/S15/s15-09-lab-plot.py, function lab_plot; fig:trq-lab-plot -->
-<metadata id="m3-figure">{"name": "s15-09-lab-plot", "source": "figs/S15/s15-09-lab-plot.py", "function": "lab_plot", "labels": ["fig:trq-lab-plot"], "sha256": "f124214c810c167967cf03e09c34901c965be615f64b933495ec1cf5c6454800", "alt": "A graph of mu sub s from 0.34 to 0.44 for three sets side by side: no coins, coins low and coins high. Each set has five small dots in a row, between about 0.36 and 0.42. Beside each row, a larger dot at 0.39 has an error bar: from 0.37 to 0.41 for no coins, from 0.36 to 0.42 for coins low, and from 0.37 to 0.41 for coins high. A dashed line runs across the graph at 0.40. Above the three sets the angles theta are marked 52, 44 and 58 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s15-09-lab-plot", "source": "figs/S15/s15-09-lab-plot.py", "function": "lab_plot", "labels": ["fig:trq-lab-plot"], "sha256": "614993e1741c83b2bcf2516d4f3baa22fa73b33b39ab6fd58f870458fc9ae76b", "alt": "A graph of mu sub s from 0.34 to 0.44 for three sets side by side: no coins, coins low and coins high. Each set has five small dots next to each other, between about 0.36 and 0.42. Beside the dots of each set, a larger dot at 0.39 has an error bar: from 0.37 to 0.41 for no coins, from 0.36 to 0.42 for coins low, and from 0.37 to 0.41 for coins high. A dashed line runs across the graph at 0.40. Above the three sets the angles theta are marked 52, 44 and 58 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

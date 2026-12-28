@@ -48,7 +48,7 @@ def lab_setup(a, b):
     for i, (x, w, top) in enumerate(((0.14, 0.24, 1.5), (0.44, 0.32, 1.7), (0.82, 0.20, 1.35), (1.08, 0.30, 1.6))):
         a.polygon([(D + x, 0.0), (D + x + w, 0.0), (D + x + w, top), (D + x, top)], fill="muted!25", color="ink",
                   width=style.CTRL)
-    a.text((D + BW / 2 + 0.03, 2.4), "box of books")
+    a.text((D + BW / 2, BH + 0.04), "box of books", pos="above")
     a.segment((D - 0.03, 0.9), (D - 0.03, BH - 0.15), color="series3", width=2.2)
     a.arrow((0.55, 3.25), (D - 0.08, 3.0), color="muted", width=style.CTRL)
     a.text((0.55, 3.25), "plastic sheet", pos="left")
@@ -56,7 +56,7 @@ def lab_setup(a, b):
     a.text((-1.08, 0.05), "tape measure", pos="above")
     ph.ground(a, -1.8, D + BW + 0.2, 0.0, depth=0.08, gap=0.09)
     u, n = ruler(a, (0.0, 0.03), TH)
-    a.text(tuple(0.55 * LD * u + (0.0, 0.03) + 0.22 * n), "ruler", pos="left")
+    a.text(tuple(0.82 * LD * u + (0.0, 0.03) + 0.22 * n), "ruler", pos="left")
     a.angle((0.0, 0.03), (1.0, 0.03), tuple(u + (0.0, 0.03)), r"\theta", r=16)
     ph.dimension(a, (0.0, -0.3), (D, -0.3), "d", offset=-0.001, ext=False)
     a.segment((0.0, 0.0), (0.0, -0.38), color="muted", width=style.CONSTR, dash="dashed")
