@@ -1,0 +1,12 @@
+key: verlet1967
+type: article
+authors: [Loup Verlet]
+title: "Computer \"Experiments\" on Classical Fluids. I. Thermodynamical Properties of Lennard-Jones Molecules"
+journal: Physical Review
+volume: 159
+number: 1
+year: 1967
+pages: "98-103"
+doi: 10.1103/PhysRev.159.98
+open: false
+note: The paper that followed 864 atoms of a model of liquid argon with the leapfrog rule. M3 Chapter 3 cites it for the rule that marches a grid path forward.

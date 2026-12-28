@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-03-step-energy.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'The reflection probability R from 0 to 1 against E over U 0 from 0 to 3. The solid curve, for a step up, is 1 up to E over U 0 = 1. Then it falls steeply, to 0.07 at 1.5 and to 0.01 at 3. The dashed curve, for a step down, starts at 1 at zero energy and falls in the same way, one unit farther to the left.': 'Xác suất phản xạ R từ 0 đến 1 theo E chia U 0 từ 0 đến 3. Đường liền nét, cho bậc lên, bằng 1 cho đến khi E chia U 0 bằng 1. Sau đó nó giảm nhanh, xuống 0,07 ở 1,5 và 0,01 ở 3. Đường đứt nét, cho bậc xuống, bắt đầu từ 1 khi năng lượng bằng không và giảm giống như thế, lệch sang trái một đơn vị.'

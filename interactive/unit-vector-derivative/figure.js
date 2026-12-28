@@ -15,6 +15,11 @@ phbFigure("unit-vector-derivative", (function () {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
       s + "</text>";
   }
+  // the class of an arrow head: the classes of thin lines have no fill, so their heads take the ink or the accent
+  function headClass(c) {
+    if (/vel|force|fill/.test(c)) return c + " head";
+    return (/path/.test(c) ? "fill-a" : "fill-ink") + " head";
+  }
   // an arrow in units of the drawing from p along d; an open head for the grey arrows
   function arrow(c, p, d, open) {
     var x1 = CX + U * p[0], y1 = CY - U * p[1], x2 = x1 + U * d[0], y2 = y1 - U * d[1];
@@ -23,7 +28,7 @@ phbFigure("unit-vector-derivative", (function () {
     if (open) {
       return ln(c, x1, y1, x2, y2) + ln(c, x2, y2, bx - uy * w, by + ux * w) + ln(c, x2, y2, bx + uy * w, by - ux * w);
     }
-    return ln(c, x1, y1, bx, by) + '<polygon class="' + c + ' head" points="' + f(x2) + "," + f(y2) + " " +
+    return ln(c, x1, y1, bx, by) + '<polygon class="' + headClass(c) + '" points="' + f(x2) + "," + f(y2) + " " +
       f(bx - uy * w) + "," + f(by + ux * w) + " " + f(bx + uy * w) + "," + f(by - ux * w) + '"/>';
   }
   function basis(deg) {

@@ -52,5 +52,5 @@ def dg_grating_data(c):
             g.point(x, y, color="accent", hollow=hollow, r=2.0)
     for x, y in PTS["110"]:
         g.point(x, y, color="ink", r=2.0)
-    c.text(g(0.168, 0.995), r"\{100\} and \{111\}", pos="above", size="footnotesize", gap=4)
+    c.text(g(0.155, 0.995), r"\{100\} and \{111\}", pos="above", size="footnotesize", gap=4)
     c.text(g(0.101, 0.9), r"\{110\}", pos="right", size="footnotesize", gap=4)

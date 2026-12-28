@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-02-square-sum.py in Vietnamese.
+'Three graphs, each of one and a half periods of a square wave between minus A and plus A, drawn as a thin grey line, with a sum of sines over it. In the first the sum is one sine, which rises to 1.27 A. In the second it is three sines, which follow the flat tops with ripples. In the third it is twenty sines, which follow the square wave closely, with a small overshoot beside each jump.': 'Ba đồ thị, mỗi đồ thị gồm một chu kì rưỡi của một sóng vuông giữa trừ A và cộng A, vẽ bằng nét mảnh màu xám, và một tổng các hàm sin vẽ chồng lên. Ở đồ thị thứ nhất, tổng chỉ có một hàm sin, lên tới 1,27 A. Ở đồ thị thứ hai là ba hàm sin, bám theo các đoạn đỉnh phẳng nhưng còn gợn. Ở đồ thị thứ ba là hai mươi hàm sin, bám sát sóng vuông, chỉ còn một chỗ vọt lố nhỏ cạnh mỗi bước nhảy.'
+'(a)~one term': '(a)~một số hạng'
+'(b)~three terms': '(b)~ba số hạng'
+'(c)~twenty terms': '(c)~hai mươi số hạng'

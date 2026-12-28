@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-03-step-density.py in Vietnamese.
+'$-1.5$': '$-1{,}5$'
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'The density over x from minus 2 to 1.5 nanometres. On the left it swings between 0.54 and 1.61, once in half a nanometre. At the step, x = 0, it is at its highest value. To the right of the step, on a grey ground, it keeps this value as a level line.': 'Mật độ theo x từ trừ 2 đến 1,5 nanômét. Ở bên trái, nó dao động giữa 0,54 và 1,61, mỗi nửa nanômét một lần. Tại bậc, x = 0, nó có giá trị lớn nhất. Ở bên phải bậc, trên nền xám, nó giữ nguyên giá trị ấy thành một đường nằm ngang.'

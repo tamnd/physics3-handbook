@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-11-mass-year.py in Vietnamese.
+'$t\;(\mathrm{year})$': '$t\;(\mathrm{năm})$'
+'electron': 'electron'
+'neutron': 'neutron'
+'He': 'He'
+'A graph of the mass of a particle in atomic mass units, on a logarithmic axis from 10 to the minus 4 to 10 to the 5, against the year from 1920 to 2030. Six dots are labelled: electron in 1927, near 5 times 10 to the minus 4; helium atom and hydrogen molecule in 1930, at 4 and 2; neutron in 1948, at 1; C60 in 1999, at 720; and a molecule of 25 000 u in 2019. The dots climb by almost eight powers of ten.': 'Đồ thị khối lượng của một hạt tính bằng đơn vị khối lượng nguyên tử, trên trục logarit từ 10 mũ âm 4 đến 10 mũ 5, theo năm từ 1920 đến 2030. Sáu chấm có ghi tên: electron năm 1927, gần 5 nhân 10 mũ âm 4; nguyên tử heli và phân tử hiđrô năm 1930, ở 4 và 2; neutron năm 1948, ở 1; C60 năm 1999, ở 720; và một phân tử 25 000 u năm 2019. Các chấm leo lên gần tám bậc độ lớn.'

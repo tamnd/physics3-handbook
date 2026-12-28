@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="157.33pt" viewBox="0 0 372.91 157.33">
 <!-- figure f6-01-all-pass from figs/F6/f6-01-all-pass.py, function allpass; fig:prb-all-pass -->
-<metadata id="m3-figure">{"name": "f6-01-all-pass", "source": "figs/F6/f6-01-all-pass.py", "function": "allpass", "labels": ["fig:prb-all-pass"], "sha256": "2a437487eede99d3f4342e79f6730d032cf80bb94d947c084c63b3aea49dc568", "alt": "A graph of the probability that all 20 trials pass, from 0 to 1, against the inefficiency, from 0 to 0.3. The curve starts at 1 and falls, steeply at first, to near 0 at 0.3. A dashed horizontal line at 0.05 meets it at 0.139, marked by a dot and a dotted line down to the axis. A tick at 0.15 is labelled 3 over n."}</metadata>
+<metadata id="m3-figure">{"name": "f6-01-all-pass", "source": "figs/F6/f6-01-all-pass.py", "function": "allpass", "labels": ["fig:prb-all-pass"], "sha256": "b53a203917e0bc35af4f28574e77357a025950ab32f33d9d97d8c7a28a1889c7", "alt": "A graph of the probability that all 20 trials pass, from 0 to 1, against the inefficiency, from 0 to 0.3. The curve starts at 1 and falls, steeply at first, to near 0 at 0.3. A dashed horizontal line at 0.05 meets it at 0.139, marked by a dot and a dotted line down to the axis. A tick at 0.15 is labelled 3 over n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -111,6 +111,7 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 26.47 -136.52 L 345.86 -136.52 " transform="matrix(0.996, 0, 0, -0.996, -5.073, 1.598)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 174.59 -143.01 L 174.59 -136.52 " transform="matrix(0.996, 0, 0, -0.996, -5.073, 1.598)"/>
+<path fill="none" stroke-width="0.399" stroke="#a1381b" stroke-miterlimit="10" d="M 173.85 -133.66 L 170.96 -116.36 " transform="matrix(0.996, 0, 0, -0.996, -5.073, 1.598)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 186.18 -139.41 L 186.18 -112.76 " transform="matrix(0.996, 0, 0, -0.996, -5.073, 1.598)"/>
 <path fill="#a1381b" d="M 170.76 137.54 C 170.76 136.44 169.87 135.55 168.77 135.55 C 167.68 135.55 166.79 136.44 166.79 137.54 C 166.79 138.63 167.68 139.52 168.77 139.52 C 169.87 139.52 170.76 138.63 170.76 137.54 Z M 170.76 137.54 "/>
 <g fill="#1f2328">
@@ -212,11 +213,11 @@
 <use xlink:href="#glyph-2-7" x="331.929" y="134.229"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="171.985" y="134.22"/>
-<use xlink:href="#glyph-1-7" x="176.137" y="134.22"/>
-<use xlink:href="#glyph-1-0" x="178.101" y="134.22"/>
-<use xlink:href="#glyph-1-8" x="182.253" y="134.22"/>
-<use xlink:href="#glyph-1-9" x="186.404" y="134.22"/>
+<use xlink:href="#glyph-1-6" x="143.351" y="114.122"/>
+<use xlink:href="#glyph-1-7" x="147.503" y="114.122"/>
+<use xlink:href="#glyph-1-0" x="149.467" y="114.122"/>
+<use xlink:href="#glyph-1-8" x="153.619" y="114.122"/>
+<use xlink:href="#glyph-1-9" x="157.771" y="114.122"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="173.797" y="108.157"/>

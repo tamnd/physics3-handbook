@@ -1,0 +1,13 @@
+# The labels of figs/Q2/q2-03-ex-width.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$0.6$': '$0{,}6$'
+'$0.7$': '$0{,}7$'
+'$0.8$': '$0{,}8$'
+'$0.9$': '$0{,}9$'
+'$0.001$': '$0{,}001$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'T on a logarithmic scale from ten to the minus 6 to 0.1 against the width from 0.2 to 0.9 nanometres. Six dots lie on a straight line, from 0.025 at 0.3 nanometres to 8 times ten to the minus 6 at 0.8.': 'T trên thang logarit từ mười mũ trừ 6 đến 0,1, theo bề dày từ 0,2 đến 0,9 nanômét. Sáu chấm nằm trên một đường thẳng, từ 0,025 ở 0,3 nanômét đến 8 nhân mười mũ trừ 6 ở 0,8.'

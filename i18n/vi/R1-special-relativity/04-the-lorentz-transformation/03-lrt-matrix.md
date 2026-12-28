@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi dưới dạng ma trận
 source: content/R1-special-relativity/04-the-lorentz-transformation/03-lrt-matrix.md
-source_hash: "6cc1f9ff"
+source_hash: "e4cda627"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Công thức đối xứng theo $\beta_1$ và $\beta_2$, nên hai phép chuyển
 Hai phép chuyển hệ $0{,}5c$ nối tiếp nhau. Hệ quy chiếu $S'$ chuyển động với tốc độ $0{,}5c$ dọc theo $S$, và $S''$ chuyển động với tốc độ $0{,}5c$ dọc theo $S'$. Tích của hai ma trận là phép chuyển hệ $0{,}8c$, nên $S''$ chuyển động với tốc độ $0{,}8c$ dọc theo $S$. Quy tắc Galilei sẽ cho $1{,}0c$.
 :::
 
-Tàu thăm dò của @fig:lrt-opening đứng yên trong một hệ quy chiếu cách Trái Đất hai phép chuyển hệ $0{,}6c$. Theo @eq:lrt-two-boosts, đối với Trái Đất nó chuyển động với tốc độ $1{,}2/1{,}36 = 0{,}88c$, nhỏ hơn $c$. Mục thứ tư của chương suy ra cùng quy tắc ấy cho một vật có vận tốc bất kì, mà không cần gắn hệ quy chiếu nào vào vật.
+Tàu thăm dò của @fig:lrt-opening đứng yên trong một hệ quy chiếu cách Trái Đất hai phép chuyển hệ $0{,}6c$. Theo @eq:lrt-two-boosts, đối với Trái Đất nó chuyển động với tốc độ $1{,}2/1{,}36 = 0{,}88c$, nhỏ hơn $c$. @sec:lrt-velocities suy ra cùng quy tắc ấy cho một vật có vận tốc bất kì, mà không cần gắn hệ quy chiếu nào vào vật.
 
 ::: check chk:lrt-matrix
 1. Viết $\Lambda(0{,}8)$ bằng phân số, rồi tìm định thức của nó.

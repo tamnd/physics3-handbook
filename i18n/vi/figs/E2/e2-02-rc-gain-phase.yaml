@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-02-rc-gain-phase.py in Vietnamese.
+'Two graphs against the frequency in units of the corner frequency, from 0 to 5. The first is the gain, from 0 to 1: the low-pass curve, solid, falls from 1 and passes 0.707 at the corner; the high-pass curve, dashed, rises from 0 and passes 0.707 at the corner, where the two cross. The second is the phase, from minus 90 to plus 90 degrees: the low-pass falls from 0 through minus 45 degrees at the corner towards minus 90; the high-pass falls from plus 90 through plus 45 degrees towards 0.': 'Hai đồ thị theo tần số tính bằng đơn vị tần số gãy, từ 0 đến 5. Đồ thị thứ nhất là hệ số khuếch đại, từ 0 đến 1: đường của bộ lọc thông thấp, nét liền, giảm từ 1 và đi qua 0,707 tại tần số gãy; đường của bộ lọc thông cao, nét đứt, tăng từ 0 và đi qua 0,707 tại tần số gãy, nơi hai đường cắt nhau. Đồ thị thứ hai là độ lệch pha, từ trừ 90 đến cộng 90 độ: đường thông thấp giảm từ 0, qua trừ 45 độ tại tần số gãy, tiến về trừ 90; đường thông cao giảm từ cộng 90, qua cộng 45 độ, tiến về 0.'
+'(a)~gain': '(a)~hệ số khuếch đại'
+'(b)~phase': '(b)~độ lệch pha'
+'low-pass': 'thông thấp'
+'high-pass': 'thông cao'

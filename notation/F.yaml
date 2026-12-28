@@ -1608,3 +1608,63 @@ symbols:
     concept: ""
     volume: F6/01-probability-for-data
     local: true
+  - latex: 'z'
+    macro: ""
+    meaning: 'a deviation in units of the standard deviation'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\Phi(z)'
+    macro: ""
+    meaning: 'the probability that a Gaussian variable of mean 0 and standard deviation 1 lies below $z$'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'h(t)'
+    macro: ""
+    meaning: 'the strain of a gravitational-wave detector'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'm_{4\ell}'
+    macro: ""
+    meaning: 'the mass of four leptons, as its rest energy'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: false
+  - latex: 'E_i'
+    macro: ""
+    meaning: 'the energy of lepton $i$'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\mathbf{p}_i'
+    macro: ""
+    meaning: 'the momentum of lepton $i$, as $pc$'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: 'M'
+    macro: ""
+    meaning: 'the mass at the peak of a resonance'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\Gamma'
+    macro: ""
+    meaning: 'the full width at half maximum of a resonance'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true
+  - latex: '\sigma_\mathrm{det}'
+    macro: ""
+    meaning: 'the detector resolution'
+    concept: detector-resolution
+    volume: F6/01-probability-for-data
+    local: false
+  - latex: '\sigma_\mathrm{r}'
+    macro: ""
+    meaning: 'the robust standard deviation'
+    concept: ""
+    volume: F6/01-probability-for-data
+    local: true

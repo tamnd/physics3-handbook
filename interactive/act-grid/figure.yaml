@@ -1,0 +1,68 @@
+# M3, chapter 3, fig:act-grid. The throw of ex:act-grid-throw (0.15 kg, up and down in T = 1.0 s) on a grid of ten
+# steps of 0.1 s. The reader lifts the inner point k by delta and relaxes the path for a number of sweeps; the figure
+# gives the discrete action S_d, its rise above the stationary value -0.5955 J s and the largest distance of the
+# grid path from the parabola. At the start values, k = 7, delta = 0.25 m and no sweep, it is the lifted point of
+# panel (a) of the still picture, figs/M3/m3-03-grid.py, with the rise m delta^2/Dt = 0.0938 J s.
+inputs:
+  - key: k
+    label:
+      en: "Point lifted, <var>k</var>"
+      vi: "Điểm được nâng, <var>k</var>"
+    min: 1
+    max: 9
+    step: 1
+    start: 7
+  - key: d
+    label:
+      en: "Lift of the point, <var>δ</var> (m)"
+      vi: "Độ nâng của điểm, <var>δ</var> (m)"
+    min: -0.5
+    max: 0.5
+    step: 0.05
+    start: 0.25
+  - key: n
+    label:
+      en: "Sweeps of relaxation"
+      vi: "Số lượt quét hồi phục"
+    min: 0
+    max: 50
+    step: 1
+    start: 0
+readout:
+  - key: S
+    label: "<var>S</var><sub>d</sub>"
+    unit: "J s"
+    digits: 4
+  - key: rise
+    label: "<var>S</var><sub>d</sub> − <var>S</var><sub>stat</sub>"
+    unit: "J s"
+    digits: 4
+  - key: err
+    label:
+      en: "Largest distance from the parabola"
+      vi: "Khoảng cách lớn nhất tới parabol"
+    unit: "m"
+    digits: 3
+say:
+  lifted:
+    en: "The lift raises the discrete action by {rise} J s, which is m δ²/Δt. The first-order changes cancel, because the grid path is stationary."
+    vi: "Việc nâng làm tác dụng rời rạc tăng thêm {rise} J s, bằng m δ²/Δt. Các biến thiên bậc nhất triệt tiêu nhau, vì đường đi lưới là dừng."
+  relaxing:
+    en: "After these sweeps the path is at most {err} m from the parabola, and the discrete action is {rise} J s above its stationary value. Each move lowers it."
+    vi: "Sau các lượt quét này đường đi cách parabol nhiều nhất {err} m, và tác dụng rời rạc cao hơn giá trị dừng của nó {rise} J s. Mỗi bước dời đều làm nó giảm."
+  stationary:
+    en: "The grid path lies on the parabola, within a twentieth of a millimetre. No move of one point can lower the discrete action."
+    vi: "Đường đi lưới nằm trên parabol, sai lệch dưới một phần hai mươi milimét. Không bước dời một điểm nào làm tác dụng rời rạc giảm được."
+# One point lifted by 0.25 m raises S_d by 0.15 x 0.0625/0.1 = 0.0938 J s. Five sweeps bring the point back to
+# within 34 mm, twenty to within 6 mm, fifty to within 0.7 mm.
+checks:
+  - in: {k: 7, d: 0.25, n: 0}
+    out: {S: -0.5017108687500003, rise: 0.09374999999999978, err: 0.25, say: lifted}
+  - in: {k: 7, d: 0.25, n: 5}
+    out: {S: -0.5949974556753878, rise: 0.0004634130746122844, err: 0.0341796875, say: relaxing}
+  - in: {k: 3, d: -0.4, n: 20}
+    out: {rise: 0.00001384926491276861, err: 0.006017834246449194, say: relaxing}
+  - in: {k: 5, d: 0.5, n: 50}
+    out: {err: 0.0006616564891241961, say: relaxing}
+  - in: {k: 7, d: 0, n: 0}
+    out: {S: -0.59546086875, rise: 0, err: 0, say: stationary}

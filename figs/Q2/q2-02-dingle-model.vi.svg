@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.58pt" height="93.08pt" viewBox="0 0 381.58 93.08">
 <!-- figure q2-02-dingle-model from figs/Q2/q2-02-dingle-model.py, function dingle_model; fig:sst-dingle-model -->
-<metadata id="m3-figure">{"name": "q2-02-dingle-model", "source": "figs/Q2/q2-02-dingle-model.py", "function": "dingle_model", "labels": ["fig:sst-dingle-model"], "sha256": "7051339069859bf5ae8d60d5a918f89cc6dcf77ecd6a210f2dc549a2665638bf", "sidecar": "a35dbe74022230eb20b6e8d529d73df3953fd080b56d017a34e031a9fd0278ef", "alt": "Two rows over an axis from 0 to 160 millielectronvolts. In the row of 14 nanometres three dots at 0, 59 and 150 lie close to three bars at 0, 62 and 152. In the row of 21 nanometres four dots lie at 0, 29, 75 and 134, and the bars at 0, 32, 85 and 152. The gap between dot and bar grows from line to line."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-dingle-model", "source": "figs/Q2/q2-02-dingle-model.py", "function": "dingle_model", "labels": ["fig:sst-dingle-model"], "sha256": "e9d25e044e064a28059b410e43fb672a8e20785cf8ac9456e345712cac36b78f", "sidecar": "a35dbe74022230eb20b6e8d529d73df3953fd080b56d017a34e031a9fd0278ef", "alt": "Two rows over an axis from 0 to 160 millielectronvolts. In the row of 14 nanometres three dots at 0, 59 and 150 lie close to three bars at 0, 62 and 152. In the row of 21 nanometres four dots lie at 0, 29, 75 and 134, and the bars at 0, 32, 85 and 152. The gap between dot and bar grows from line to line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

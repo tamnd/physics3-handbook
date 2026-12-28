@@ -1,0 +1,52 @@
+# M3, chapter 3, fig:act-second-variation. The oscillator of ex:act-oscillator (1.0 kg, omega_0 = pi rad/s, a period
+# of 2.0 s). The reader sets the time T of the true path; the figure gives Delta S_n/eps^2 = (m T/4)(n^2 pi^2/T^2 -
+# omega_0^2) of eq:act-osc-bend for the bends n = 1, 2 and 3, and the number of these bends that lower the action.
+# At the start value, T = 0.8 s, it is the minimum of the example and of the still picture,
+# figs/M3/m3-03-second-variation.py, with 1.11 and 10.4 J s/m^2.
+inputs:
+  - key: T
+    label:
+      en: "Time of the path, <var>T</var> (s)"
+      vi: "Thời gian của đường đi, <var>T</var> (s)"
+    min: 0.2
+    max: 3.5
+    step: 0.05
+    start: 0.8
+readout:
+  - key: D1
+    label: "Δ<var>S</var><sub>1</sub>/<var>ε</var><sup>2</sup>"
+    unit: "J s/m²"
+    digits: 3
+  - key: D2
+    label: "Δ<var>S</var><sub>2</sub>/<var>ε</var><sup>2</sup>"
+    unit: "J s/m²"
+    digits: 2
+  - key: D3
+    label: "Δ<var>S</var><sub>3</sub>/<var>ε</var><sup>2</sup>"
+    unit: "J s/m²"
+    digits: 2
+say:
+  minimum:
+    en: "Every bend raises the action. The path lasts less than half a period, so the true path is a minimum of the action."
+    vi: "Mọi độ uốn đều làm tác dụng tăng. Đường đi kéo dài chưa tới nửa chu kì, nên đường đi thật là một cực tiểu của tác dụng."
+  focus:
+    en: "At this T the bend n = {nf} leaves the action unchanged at second order. The end of the path is a kinetic focus of its start."
+    vi: "Tại T này độ uốn n = {nf} không làm tác dụng đổi ở bậc hai. Điểm cuối của đường đi là một tiêu điểm động học của điểm đầu."
+  saddle:
+    en: "The number of these bends that lower the action is {neg}, the ones with nπ/ω₀ shorter than T. The true path is a saddle, and it is still stationary."
+    vi: "Số độ uốn trong các độ uốn này làm tác dụng giảm là {neg}, đó là các độ uốn có nπ/ω₀ ngắn hơn T. Đường đi thật là một điểm yên ngựa, và nó vẫn dừng."
+# The bend n turns at T = n pi/omega_0 = n seconds. At 0.8 s all three raise the action; at 1.2 s the first lowers it
+# (-0.905) and the second raises it (5.26), as in the example; at 2.5 s two of the three lower it.
+checks:
+  - in: {T: 0.8}
+    out: {D1: 1.110330495122552, D2: 10.363084621143825, D3: 25.784341497845944, neg: 0, say: minimum}
+  - in: {T: 1.2}
+    out: {D1: -0.9047137367665243, D2: 5.263789013914324, neg: 1, say: saddle}
+  - in: {T: 2.5}
+    out: {D1: -5.1815423105719125, D2: -2.220660990245106, D3: 2.7141412102995743, neg: 2, say: saddle}
+  - in: {T: 1}
+    out: {D1: 0, nf: 1, say: focus}
+  - in: {T: 2}
+    out: {D2: 0, nf: 2, say: focus}
+  - in: {T: 0.2}
+    out: {D1: 11.843525281307228, say: minimum}

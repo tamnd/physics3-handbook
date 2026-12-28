@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-07-swap.py in Vietnamese.
+'(a)~before': '(a)~trước va chạm'
+'(b)~after': '(b)~sau va chạm'
+'$m$': '$m$'
+'$v_1$': '$v_1$'
+'$v_2 = 0$': '$v_2 = 0$'
+'$v_1'' = 0$': '$v_1'' = 0$'
+'$v_2'' = v_1$': '$v_2'' = v_1$'
+'positive': 'chiều dương'
+'Two panels, each with two carts of the same size on a level track. A thin arrow, marked positive, points to the right. (a) Before: cart 1, marked m, moves to the right with an open arrow v 1 toward cart 2, marked m, which is at rest, v 2 = 0. (b) After: cart 1 is at rest, v 1 prime = 0, and cart 2 moves to the right with an open arrow v 2 prime = v 1 of the same length as the arrow in (a).': 'Hai hình, mỗi hình có hai xe lăn cùng cỡ trên một đường ray nằm ngang. Một mũi tên mảnh, ghi chiều dương, hướng sang phải. (a) Trước va chạm: xe lăn 1, ghi m, chuyển động sang phải với một mũi tên rỗng v 1 về phía xe lăn 2, ghi m, đang đứng yên, v 2 = 0. (b) Sau va chạm: xe lăn 1 đứng yên, v 1 phẩy = 0, và xe lăn 2 chuyển động sang phải với một mũi tên rỗng v 2 phẩy = v 1, dài bằng mũi tên ở (a).'

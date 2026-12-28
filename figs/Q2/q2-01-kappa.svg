@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.31pt" height="103.81pt" viewBox="0 0 292.31 103.81">
 <!-- figure q2-01-kappa from figs/Q2/q2-01-kappa.py, function kappa; fig:wfn-kappa -->
-<metadata id="m3-figure">{"name": "q2-01-kappa", "source": "figs/Q2/q2-01-kappa.py", "function": "kappa", "labels": ["fig:wfn-kappa"], "sha256": "85d0103ca3af7341f5b129c10a03211f428ff7410ee629968feba9f7e209173d", "alt": "Three measured values of kappa with horizontal error bars, one below the other, on an axis from minus 0.02 to 0.02. Laser: 0.0073, with a short bar that does not reach zero. Weak laser: 0.0034, with a bar that reaches just below zero. Single photons: 0.0064, with a long bar from minus 0.006 to 0.018. A grey band covers minus 0.01 to 0.01, and all three dots lie in it. A dotted line marks zero."}</metadata>
+<metadata id="m3-figure">{"name": "q2-01-kappa", "source": "figs/Q2/q2-01-kappa.py", "function": "kappa", "labels": ["fig:wfn-kappa"], "sha256": "cc7fef4a73a3b406b419c0c88607b156643ca6193b45902c064544ec895aeb22", "alt": "Three measured values of kappa with horizontal error bars, one below the other, on an axis from minus 0.02 to 0.02. Laser: 0.0073, with a short bar that does not reach zero. Weak laser: 0.0034, with a bar that reaches just below zero. Single photons: 0.0064, with a long bar from minus 0.006 to 0.018. A grey band covers minus 0.01 to 0.01, and all three dots lie in it. A dotted line marks zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
