@@ -1,7 +1,7 @@
 ---
 title: Đường trượt nhanh nhất
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/03-var-brachistochrone.md
-source_hash: "22354a6a"
+source_hash: "fbb589b0"
 translator: agent
 reviewed_by: ""
 ---

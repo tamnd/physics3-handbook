@@ -30,7 +30,7 @@ The cycloid as the track of a point on a wheel of radius $R$ that rolls along th
 
 One cycloid passes through any end point. All cycloids from the start have the same shape and differ only in size, so the end fixes $R$ and the angle $\phi$ at which the bead arrives. Dividing the two parts of @eq:var-cycloid, $\phi$ must solve
 
-$$ \frac{\phi - \sin\phi}{1 - \cos\phi} = \frac{x_\mathrm{end}}{y_\mathrm{end}} . $$ {#eq:var-cycloid-end}
+$$ \frac{\phi - \sin\phi}{1 - \cos\phi} = \frac{x_\text{end}}{y_\text{end}} . $$ {#eq:var-cycloid-end}
 
 The left side grows from $0$ to $\pi/2$ as $\phi$ goes from $0$ to $\pi$. An end farther along than $\pi/2$ times its depth lies beyond the lowest point, and the track must dip below the end and climb back to it.
 
