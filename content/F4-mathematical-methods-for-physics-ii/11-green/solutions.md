@@ -200,11 +200,11 @@ $T(0, t) = \frac{P}{\rho c_pA}\int_0^t\frac{\mathrm{d}t'}{\sqrt{4\pi D(t - t')}}
 :::
 
 ::: answer exr:grn-thunder
-(a) \qty{1.0}{km}, and \qty{3.4}{\micro s} for the light. (b) It is good to \qty{3}{\%}. (c) \qty{9.5}{dB}.
+(a) \qty{1.0}{km}, and \qty{3.4}{\micro s} for the light. (b) It is good to \qty{3}{\%}. (c) $9.5$ decibels.
 :::
 
 ::: solution exr:grn-thunder
-(a) The light arrives at once, for all practical purposes, so the strike was $\qty{343}{m/s}\times\qty{3.0}{s} = \qty{1029}{m}$ away. The light took $\qty{1029}{m}/(\qty{3.00e8}{m/s}) = \qty{3.4}{\micro s}$. (b) Sound takes $\qty{1000}{m}/(\qty{343}{m/s}) = \qty{2.92}{s}$ for a kilometre, so three seconds a kilometre is \qty{3}{\%} too slow, close enough for a storm. (c) By @eq:grn-retarded the pressure falls as $1/R$, so at three times the distance it is a third, and $20\log_{10}3 = \qty{9.5}{dB}$. The air also takes out the high notes over kilometres, which is why far thunder rumbles and near thunder cracks.
+(a) The light arrives at once, for all practical purposes, so the strike was $\qty{343}{m/s}\times\qty{3.0}{s} = \qty{1029}{m}$ away. The light took $\qty{1029}{m}/(\qty{3.00e8}{m/s}) = \qty{3.4}{\micro s}$. (b) Sound takes $\qty{1000}{m}/(\qty{343}{m/s}) = \qty{2.92}{s}$ for a kilometre, so three seconds a kilometre is \qty{3}{\%} too slow, close enough for a storm. (c) By @eq:grn-retarded the pressure falls as $1/R$, so at three times the distance it is a third, and $20\log_{10}3 = 9.5$ decibels. The air also takes out the high notes over kilometres, which is why far thunder rumbles and near thunder cracks.
 :::
 
 ::: answer exr:grn-flick
@@ -220,7 +220,7 @@ $T(0, t) = \frac{P}{\rho c_pA}\int_0^t\frac{\mathrm{d}t'}{\sqrt{4\pi D(t - t')}}
 :::
 
 ::: solution exr:grn-pop-wall
-(a) A source and its mirror image of the same sign push the air at the wall equally from both sides, so the air there moves only along the wall. The image sits \qty{1.0}{m} behind the wall, straight across from the balloon, \qty{2.0}{m} from it. (b) The phone is \qty{2.0}{m} from the balloon along the wall and \qty{2.0}{m} across from the image, so the echo travels $\sqrt{2.0^2 + 2.0^2} = \qty{2.83}{m}$ and arrives at $\qty{2.83}{m}/(\qty{343}{m/s}) = \qty{8.25}{ms}$. The direct pop came at \qty{5.83}{ms}, so the echo follows \qty{2.42}{ms} later. (c) By @eq:grn-retarded the height goes as $1/R$, so the echo has $2.0/2.83 = 0.71$ of the height of the pop, \qty{3.0}{dB} less. (d) The grounded sheet holds the potential at zero, which a pair of opposite signs gives on the plane between them. The hard wall holds the flow through it at zero, which a pair of the same sign gives. A soft boundary that held the pressure at zero, such as the surface of water seen from below, would need an image of the opposite sign.
+(a) A source and its mirror image of the same sign push the air at the wall equally from both sides, so the air there moves only along the wall. The image sits \qty{1.0}{m} behind the wall, straight across from the balloon, \qty{2.0}{m} from it. (b) The phone is \qty{2.0}{m} from the balloon along the wall and \qty{2.0}{m} across from the image, so the echo travels $\sqrt{2.0^2 + 2.0^2} = \qty{2.83}{m}$ and arrives at $\qty{2.83}{m}/(\qty{343}{m/s}) = \qty{8.25}{ms}$. The direct pop came at \qty{5.83}{ms}, so the echo follows \qty{2.42}{ms} later. (c) By @eq:grn-retarded the height goes as $1/R$, so the echo has $2.0/2.83 = 0.71$ of the height of the pop, $3.0$ decibels less. (d) The grounded sheet holds the potential at zero, which a pair of opposite signs gives on the plane between them. The hard wall holds the flow through it at zero, which a pair of the same sign gives. A soft boundary that held the pressure at zero, such as the surface of water seen from below, would need an image of the opposite sign.
 :::
 
 ## Green's functions from modes

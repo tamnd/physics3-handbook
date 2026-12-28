@@ -1,7 +1,7 @@
 ---
 title: Lan ra và truyền đi
 source: content/F4-mathematical-methods-for-physics-ii/11-green/05-grn-heat-wave.md
-source_hash: "d95832a3"
+source_hash: "17c25f13"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một mỏ hàn chạm thoáng qua vào giữa một thanh đồng đường kí
 $$ t_\mathrm{p} = \frac{x^2}{2D} , \qquad T_\mathrm{p} = \frac{Q}{\rho c_pA\;x\,\sqrt{2\pi e}} . $$ {#eq:grn-heat-peak}
 Ở \qty{3}{cm}, $t_\mathrm{p} = \qty{3.87}{s}$ và $T_\mathrm{p} = \qty{1.86}{K}$. Ở \qty{6}{cm}, $t_\mathrm{p} = \qty{15.5}{s}$ và $T_\mathrm{p} = \qty{0.93}{K}$. Xa gấp đôi thì phải chờ lâu gấp bốn, và chỉ nóng thêm được một nửa.
 
-*Kiểm tra.* Nhiệt không thoát khỏi thanh: diện tích dưới đường $\rho c_pA\,T$ dọc thanh luôn bằng $Q$, vì nhân có diện tích bằng $1$. Đơn vị của $T_\mathrm{p}$ là \unit{J} chia cho $\unit{J/(K.m)}\times\unit{m}$, tức là kenvin. Thanh còn mất nhiệt qua bề mặt, điều mà mô hình bỏ qua. Với $h = \qty{10}{W/(m^2.K)}$ cho không khí lặng, phần mất đi là $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ của độ tăng, cỡ \qty{3}{\%} trong mười giây. Điều đó làm đỉnh thứ hai thấp đi vài phần trăm và không làm dời đỉnh thứ nhất.
+*Kiểm tra.* Nhiệt không thoát khỏi thanh: diện tích dưới đường $\rho c_pA\,T$ dọc thanh luôn bằng $Q$, vì nhân có diện tích bằng $1$. Đơn vị của $T_\mathrm{p}$ là \unit{J} chia cho $\unit{J/(K.m)}\times\unit{m}$, tức là kenvin. Thanh còn mất nhiệt qua bề mặt, điều mà mô hình bỏ qua. Với $h = \qty{10}{W/(m^2 K)}$ cho không khí lặng, phần mất đi là $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ của độ tăng, cỡ \qty{3}{\%} trong mười giây. Điều đó làm đỉnh thứ hai thấp đi vài phần trăm và không làm dời đỉnh thứ nhất.
 :::
 
 ::: figure fig:grn-iron {fig=f4-11-iron width=1}
@@ -65,7 +65,7 @@ Một quả bóng bay nổ trong một hội trường. Một điện thoại n�
 
 *Lời giải.* So với các khoảng thời gian ở đây, tiếng nổ là một nguồn rất ngắn, đặt tại $\mathbf{r}' = 0$ ở $t' = 0$, nên áp suất bằng cường độ của nó nhân với $G$ của @eq:grn-retarded. Hàm delta bật lên lúc $t = R/c$:
 $$ t_1 = \frac{\qty{2.0}{m}}{\qty{343}{m/s}} = \qty{5.83}{ms} , \qquad t_2 = \frac{\qty{5.0}{m}}{\qty{343}{m/s}} = \qty{14.58}{ms} . $$
-Hai lần tới cách nhau \qty{8.75}{ms}. Xung ở xa có cùng hình dạng và cao bằng $2{,}0/5{,}0 = 0{,}40$ lần, nên yếu hơn $20\log_{10}2{,}5 = \qty{7.96}{dB}$, tức khoảng \qty{8}{dB}.
+Hai lần tới cách nhau \qty{8.75}{ms}. Xung ở xa có cùng hình dạng và cao bằng $2{,}0/5{,}0 = 0{,}40$ lần, nên yếu hơn $20\log_{10}2{,}5 = 7{,}96$ đêxiben, tức khoảng $8$ đêxiben.
 
 *Kiểm tra.* Khoảng cách giữa hai lần không cần biết lúc bóng nổ, điều mà không điện thoại nào biết: $\qty{3.0}{m}/\qty{343}{m/s} = \qty{8.75}{ms}$. Điện thoại ghi \num{48000} mẫu mỗi giây, nên khoảng cách ấy đọc được tới cỡ \qty{0.02}{ms}, và nếu biết các khoảng cách tới từng xentimét thì $c$ đo được tới một phần nhỏ của một phần trăm. Tường và sàn gửi lại tiếng vọng, tới muộn hơn theo những đường dài hơn. Mỗi tiếng vọng là tiếng tách của một ảnh của quả bóng nằm sau tường (@exr:grn-pop-wall).
 :::

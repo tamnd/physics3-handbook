@@ -23,7 +23,7 @@ A soldering iron touches a copper rod \qty{4.0}{mm} across, for a moment, at its
 $$ t_\mathrm{p} = \frac{x^2}{2D} , \qquad T_\mathrm{p} = \frac{Q}{\rho c_pA\;x\,\sqrt{2\pi e}} . $$ {#eq:grn-heat-peak}
 At \qty{3}{cm} this is $t_\mathrm{p} = \qty{3.87}{s}$ and $T_\mathrm{p} = \qty{1.86}{K}$. At \qty{6}{cm} it is $t_\mathrm{p} = \qty{15.5}{s}$ and $T_\mathrm{p} = \qty{0.93}{K}$. Twice the distance means four times the wait and half the rise.
 
-*Check.* The heat stays in the rod: the area under $\rho c_pA\,T$ along the rod is $Q$ at every moment, since the kernel has the area $1$. The units of $T_\mathrm{p}$ are \unit{J} over $\unit{J/(K.m)}\times\unit{m}$, a kelvin. The rod also loses heat from its surface, which the model leaves out. With $h = \qty{10}{W/(m^2.K)}$ for still air, the loss is $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ of the rise, about \qty{3}{\%} in ten seconds. That lowers the second peak by a few per cent and does not move the first.
+*Check.* The heat stays in the rod: the area under $\rho c_pA\,T$ along the rod is $Q$ at every moment, since the kernel has the area $1$. The units of $T_\mathrm{p}$ are \unit{J} over $\unit{J/(K.m)}\times\unit{m}$, a kelvin. The rod also loses heat from its surface, which the model leaves out. With $h = \qty{10}{W/(m^2 K)}$ for still air, the loss is $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ of the rise, about \qty{3}{\%} in ten seconds. That lowers the second peak by a few per cent and does not move the first.
 :::
 
 ::: figure fig:grn-iron {fig=f4-11-iron width=1}
@@ -61,7 +61,7 @@ A balloon pops in a hall. One phone lies \qty{2.0}{m} from it and another \qty{5
 
 *Solution.* A pop is a source short beside the times here, at $\mathbf{r}' = 0$ and $t' = 0$, so the pressure is its strength times $G$ of @eq:grn-retarded. The delta fires at $t = R/c$:
 $$ t_1 = \frac{\qty{2.0}{m}}{\qty{343}{m/s}} = \qty{5.83}{ms} , \qquad t_2 = \frac{\qty{5.0}{m}}{\qty{343}{m/s}} = \qty{14.58}{ms} . $$
-The arrivals are \qty{8.75}{ms} apart. The far pulse has the same shape and $2.0/5.0 = 0.40$ of the height, so it is weaker by $20\log_{10}2.5 = \qty{7.96}{dB}$, or about \qty{8}{dB}.
+The arrivals are \qty{8.75}{ms} apart. The far pulse has the same shape and $2.0/5.0 = 0.40$ of the height, so it is weaker by $20\log_{10}2.5 = 7.96$ decibels, or about $8$ decibels.
 
 *Check.* The gap does not need the moment of the pop, which neither phone knows: $\qty{3.0}{m}/\qty{343}{m/s} = \qty{8.75}{ms}$. A phone records \num{48000} samples a second, so the gap is read to about \qty{0.02}{ms}, and $c$ to a fraction of a per cent if the distances are known to a centimetre. The walls and the floor send echoes, which come later, along longer paths. Each echo is the click of an image of the balloon behind the wall (@exr:grn-pop-wall).
 :::
