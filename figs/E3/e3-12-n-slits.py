@@ -10,9 +10,9 @@ Asserted: the orders lie at whole u, where the factor of the array is 1 and the 
 has 4 zeros between the orders 0 and 1 (at u = 0.2, 0.4, 0.6, 0.8) and 3 weak tops between them; the highest side top
 of N = 20 has 0.048 of the order next to it before the envelope (the factor of the array by itself); the orders 1, 2, 3
 carry 0.81, 0.41 and 0.090 of the order 0, and the orders +-4 fall on the first zero of the envelope (missing).
-(b) The weak tops of N = 5 are a few hundredths high, so a small inset at the upper right draws u from 0 to 1 with the
-vertical scale ten times larger (0 to 0.1), and the words "weak tops, x 10" above it. (c) An open circle and the
-word "missing" mark the orders +-4.
+(b) The weak tops of N = 5 are a few hundredths high, so a small inset at the upper right draws u from 0 to 1 (the
+orders 0 and 1 rise out of its top at its two ends) with the vertical scale ten times larger (0 to 0.1), and the words
+"weak tops, x 10" above it. (c) An open circle and the word "missing" mark the orders +-4.
 The value of N stands in the upper left part of each frame, left of the order -2. This figure has a moving version
 (interactive=grt-slits).
 """
@@ -46,7 +46,7 @@ assert [round(order_share(m, A_D), 2) for m in (1, 2)] == [0.81, 0.41] and round
 assert order_share(4, A_D) < 1e-30 and pattern(4, 20, A_D) < 1e-30
 XT = list(range(-5, 6))
 # the inset of (b): u from 0 to 1 and I from 0 to 0.1, in the box IN of the frame (data units of the main frame)
-IN = (3.0, 0.45, 4.7, 0.85)
+IN = (3.0, 0.3, 4.7, 0.7)
 IN_Y = 0.1
 assert all(_y5[i] < IN_Y for i in _top)
 
@@ -86,9 +86,6 @@ def n_slits(*panels):
                     run = []
             if len(run) > 1:
                 c.path(run, color="accent", width=style.CURVE)
-            for t in (0.0, 1.0):
-                c.tick(g(t, 0), (0, 1))
-                c.label(g(t, 0), f"{t:.0f}", pos="below", size="footnotesize", gap=2.2, tick=True)
             c.text(g(0.5, IN_Y), r"weak tops, $\times 10$", pos="above", gap=2)
         if n == 20:
             for m in (-4, 4):
