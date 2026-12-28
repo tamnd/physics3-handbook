@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/exercises.md
-source_hash: "94e0328d"
+source_hash: "a9fc4931"
 translator: agent
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ Một vật chuyển động trong mặt phẳng, chịu lực hướng về m�
 Trong rãnh hẹp hơn viên bi, viên bi chạm hai thành rãnh và lăn quanh đường thẳng qua hai điểm tiếp xúc (@fig:var-exr-groove). (a) Viên bi có bán kính $r$, và đường thẳng ấy nằm dưới tâm viên bi một khoảng $r_\text{c}$. Chứng minh rằng động năng là $\tfrac12 mv^2\bigl(1 + \tfrac25 r^2/r_\text{c}^2\bigr)$. (b) Tìm $r_\text{c}$ với rãnh có hai thành phẳng hợp với nhau góc $90^\circ$. (c) Tìm thời gian trên hai máng của bài thí nghiệm khi dùng rãnh như vậy, và tỉ số của chúng.
 :::
 
-::: figure fig:var-exr-groove {fig=f4-13-exr-groove width=0.7}
+::: figure fig:var-exr-groove {fig=f4-13-exr-groove width=0.79}
 Mặt cắt ngang của viên bi bán kính $r$ trong hai loại rãnh. (a) Trong rãnh tròn rộng hơn mình, viên bi chạm đáy rãnh và lăn trên cả bán kính. (b) Trong rãnh có hai thành phẳng hợp với nhau góc $90^\circ$, viên bi chạm cả hai thành. Nó lăn quanh đường thẳng qua hai điểm tiếp xúc, nằm dưới tâm $r_\text{c} = r/\sqrt 2$ (màu nhấn).
 :::
 

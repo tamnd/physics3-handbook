@@ -134,7 +134,7 @@ A body moves in a plane under a force toward a fixed centre, with the Lagrangian
 In a channel narrower than itself, a marble touches the two walls and rolls about the line through the two points of contact (@fig:var-exr-groove). (a) The line is the distance $r_\text{c}$ below the centre of a marble of radius $r$. Show that the kinetic energy is $\tfrac12 mv^2\bigl(1 + \tfrac25 r^2/r_\text{c}^2\bigr)$. (b) Find $r_\text{c}$ for a channel with flat walls at $90^\circ$ to each other. (c) Find the times on the two tracks of the lab in such a channel, and their ratio.
 :::
 
-::: figure fig:var-exr-groove {fig=f4-13-exr-groove width=0.7}
+::: figure fig:var-exr-groove {fig=f4-13-exr-groove width=0.79}
 A marble of radius $r$ in two channels, cut across. (a) In a round channel wider than itself it touches at the bottom and rolls on its full radius. (b) In a channel with flat walls at $90^\circ$ it touches both walls and rolls about the line through the two contacts, $r_\text{c} = r/\sqrt 2$ below its centre (accent).
 :::
 

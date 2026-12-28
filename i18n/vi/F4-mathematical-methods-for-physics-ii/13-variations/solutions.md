@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/solutions.md
-source_hash: "b1b91acd"
+source_hash: "1fd61b40"
 translator: agent
 reviewed_by: ""
 ---
@@ -356,6 +356,10 @@ Trong lớp thứ $i$, dày $h = 2R/N$, lấy $v_i = \sqrt{2g(i - \tfrac12)h}$. 
 
 ::: answer exr:var-horizon
 (a) $\mathrm{d}n/\mathrm{d}y = \qty{-2.67e-8}{m^{-1}}$. (b) \qty{37500}{km}, khoảng $5{,}9$ lần bán kính Trái Đất. (c) \qty{4.65}{km} khi bỏ qua sự uốn cong và \qty{5.11}{km} khi tính đến nó.
+:::
+
+::: hint exr:var-horizon
+Vì $n - 1$ tỉ lệ với $p/T$, đạo hàm logarit của nó là $p'/p - T'/T$. Ở câu (c), khi so với tia sáng đã cong, mặt đất có độ cong $1/R_\text{E} - 1/R$, với $R$ là bán kính tìm được ở câu (b).
 :::
 
 ::: solution exr:var-horizon

@@ -354,6 +354,10 @@ In layer $i$, of thickness $h = 2R/N$, take $v_i = \sqrt{2g(i - \tfrac12)h}$. Wi
 (a) $\mathrm{d}n/\mathrm{d}y = \qty{-2.67e-8}{m^{-1}}$. (b) \qty{37500}{km}, about $5.9$ times the radius of the Earth. (c) \qty{4.65}{km} without the bending and \qty{5.11}{km} with it.
 :::
 
+::: hint exr:var-horizon
+Because $n - 1$ goes as $p/T$, its logarithmic derivative is $p'/p - T'/T$. For (c), measured against the bent ray, the ground has the curvature $1/R_\text{E} - 1/R$, with $R$ the radius of (b).
+:::
+
 ::: solution exr:var-horizon
 (a) At the ground $n - 1 = 2.93\times 10^{-4}\times 273/288 = 2.777\times 10^{-4}$. Since $n - 1$ goes as $p/T$,
 $$ \frac{\mathrm{d}n}{\mathrm{d}y} = (n - 1)\left(\frac{1}{p}\frac{\mathrm{d}p}{\mathrm{d}y} - \frac{1}{T}\frac{\mathrm{d}T}{\mathrm{d}y}\right) . $$
