@@ -16,14 +16,14 @@ Cặp gương song song dùng theo cách này là **giao thoa kế Fabry-Pérot*
 $$ 2nd\cos\theta = m\lambda , $$ {#eq:fpi-peaks}
 trong đó số nguyên $m$ là bậc giao thoa của đỉnh. Xét ánh sáng tới vuông góc, với $\theta = 0$, và viết điều kiện theo tần số $\nu = c/\lambda$. Khi đó các đỉnh nằm ở $\nu_m = mc/(2nd)$, cách đều nhau theo tần số. Khoảng cách giữa hai đỉnh liền nhau là **khoảng phổ tự do**,
 $$ \Delta\nu_\mathrm{FSR} = \frac{c}{2nd} . $$ {#eq:fpi-fsr}
-Nó là nghịch đảo của thời gian ánh sáng đi một lượt đi về trong khe. Theo bước sóng, các đỉnh cách nhau $\Delta\lambda_\mathrm{FSR} = \lambda^2/(2nd)$, từ $\Delta\lambda = \lambda^2\,\Delta\nu/c$.
+Nó là nghịch đảo của thời gian ánh sáng đi một vòng đi về trong khe. Theo bước sóng, các đỉnh cách nhau $\Delta\lambda_\mathrm{FSR} = \lambda^2/(2nd)$, từ $\Delta\lambda = \lambda^2\,\Delta\nu/c$.
 
 Vì sao khoảng này gọi là tự do? Hai vạch có tần số chênh nhau đúng $\Delta\nu_\mathrm{FSR}$ cho đỉnh ở cùng các vị trí, lệch nhau một bậc. Etalon không phân biệt được chúng. Vì vậy nó chỉ đo phổ mà không nhầm lẫn trong phạm vi một khoảng phổ tự do.
 
 ::: example ex:fpi-etalon-5mm (Etalon 5 mm)
 Hai gương đặt cách nhau \qty{5.00}{mm} trong không khí. Tìm khoảng phổ tự do theo tần số, và theo bước sóng gần vạch vàng của natri ở \qty{589.0}{nm}. Tìm cả bậc giao thoa của đỉnh theo phương pháp tuyến.
 
-*Ước lượng.* Một lượt đi về dài \qty{1}{cm} mất khoảng \qty{33}{ps}, và nghịch đảo của thời gian này vào khoảng \qty{30}{GHz}.
+*Ước lượng.* Một vòng đi về dài \qty{1}{cm} mất khoảng \qty{33}{ps}, và nghịch đảo của thời gian này vào khoảng \qty{30}{GHz}.
 
 *Lời giải.* @eq:fpi-fsr với $n = 1$ cho
 $$ \Delta\nu_\mathrm{FSR} = \frac{\qty{2.998e8}{m/s}}{2 \times \qty{5.00e-3}{m}} = \qty{30.0}{GHz} . $$
@@ -43,7 +43,7 @@ $$ \delta\nu = \frac{\Delta\nu_\mathrm{FSR}}{\mathcal{F}} . $$ {#eq:fpi-peak-wid
 ::: example ex:fpi-finesse-95 (Gương 95 phần trăm)
 Các gương của etalon ở @ex:fpi-etalon-5mm phản xạ 95 phần trăm và không hấp thụ gì. Tìm hệ số độ mịn, độ mịn, và độ rộng của đỉnh theo tần số.
 
-*Ước lượng.* Mỗi lượt đi về mất một phần hai mươi ánh sáng, nên khoảng hai mươi chùm có đóng góp, và độ mịn vào khoảng $20\pi \approx 60$.
+*Ước lượng.* Mỗi vòng đi về mất một phần hai mươi ánh sáng, nên khoảng hai mươi chùm có đóng góp, và độ mịn vào khoảng $20\pi \approx 60$.
 
 *Lời giải.* @eq:fpi-airy cho $F = 4 \times 0{,}95/0{,}05^2 = 1520$. @eq:fpi-finesse cho
 $$ \mathcal{F} = \frac{\pi\sqrt{0.95}}{1 - 0.95} = 61.2 . $$
@@ -103,7 +103,7 @@ $$ r_p^2 = \frac{f^2\lambda}{d}\,(p - 1 + q) , \qquad p = 1, 2, 3, \ldots $$ {#e
 
 Bình phương bán kính tăng cùng một bước $f^2\lambda/d$ từ vân này sang vân kế tiếp. Vì vậy càng ra xa, các vân càng sít nhau, như vân tròn Newton (@eq:ifr-newton-rings). Đồ thị $r_p^2$ theo $p$ là đường thẳng. Hệ số góc của đường này cho $\lambda/d$, và giá trị ở $p = 1$ cho phần lẻ $q$ ở tâm. Giao thoa kế Michelson cũng tạo ra vân tròn (@sec:ifr-michelson). Vân của Michelson là vân hai chùm, rộng và mờ. Còn vân của etalon tốt là những đường mảnh trên nền tối.
 
-Bước là $(\qty{0.200}{m})^2 \times \qty{589.0e-9}{m}/\qty{5.00e-3}{m} = \qty{4.71}{mm^2}$. Với $q = 0{,}30$, ba vân tròn đầu tiên có bán kính 1,19, 2,47 và \qty{3.29}{mm}. Vạch thứ hai có bước sóng hơi khác thì có phần lẻ khác, nên các vân tròn của vạch đó nằm xen giữa các vân này. Fabry và Pérot đo tỉ số của hai bước sóng bằng cách so sánh hai hệ vân tròn như vậy.
+Bước là $(\qty{0.200}{m})^2 \times \qty{589.0e-9}{m}/\qty{5.00e-3}{m} = \qty{4.71}{mm^2}$. Với $q = 0{,}30$, ba vân tròn đầu tiên có bán kính 1,19; 2,47 và \qty{3.29}{mm}. Vạch thứ hai có bước sóng hơi khác thì có phần lẻ khác, nên các vân tròn của vạch đó nằm xen giữa các vân này. Fabry và Pérot đo tỉ số của hai bước sóng bằng cách so sánh hai hệ vân tròn như vậy.
 
 ::: check chk:fpi-etalon
 1. Tìm khoảng phổ tự do theo tần số của etalon đặc bằng thủy tinh, dày \qty{2.0}{mm} với $n = 1{,}52$.

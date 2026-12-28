@@ -1,0 +1,11 @@
+key: poincare1906
+type: article
+authors: [Henri Poincaré]
+title: "Sur la dynamique de l'électron"
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 21
+year: 1906
+pages: 129-176
+doi: 10.1007/BF03013466
+open: true
+note: Written in July 1905. Poincaré names the Lorentz transformations, shows that they form a group, and finds that x^2 + y^2 + z^2 - c^2 t^2 keeps its value under them. Public domain.
