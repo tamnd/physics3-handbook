@@ -1,5 +1,5 @@
 """R1, Chapter 6, fig:twn-signals, ex:twn-signals and interactive/twn-signals. The signals of each year on the diagram
-of the Earth, in years and light years.
+of the Earth, in years and light years on equal scales.
 
 (a) The twin at home sends a signal at each year n of the clock at home. It runs along x = ct - n and reaches the
 traveller (traveller of _r1_06) on the outbound leg if 5n <= 5, at the turn for n = 1, and on the inbound leg x = 8 -

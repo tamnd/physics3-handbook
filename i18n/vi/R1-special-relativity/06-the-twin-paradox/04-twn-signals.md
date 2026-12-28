@@ -16,7 +16,7 @@ Xét một nguồn và một máy thu, mỗi cái đứng yên trong một hệ 
 Trong khoảng thời gian ấy, nguồn đi xa thêm $\beta c \cdot \gamma T$. Tín hiệu sau phải đi xa hơn chừng ấy, nên nó cần thêm thời gian $\beta\gamma T$. Vì vậy các tín hiệu tới nơi cách nhau
 
 $$
-T_{\text{nhận}} = \gamma T + \beta\gamma T = \gamma\,(1 + \beta)\,T .
+T_{\text{nhận}} = \gamma T + \beta\gamma T = \gamma\,(1 + \beta)\,T
 $$
 
 Với $\gamma = 1/\sqrt{(1 - \beta)(1 + \beta)}$, thừa số này bằng

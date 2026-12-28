@@ -1,9 +1,9 @@
 source: content/R1-special-relativity/06-the-twin-paradox/chapter.yaml
-source_hash: "f616282a"
+source_hash: "0fd4028a"
 translator: agent
 reviewed_by: ""
 title: Nghịch lí cặp song sinh
-budget: 26
+budget: 32
 concepts: [proper-time]
 figures: [r1-06-opening, r1-06-proper-area, r1-06-length, r1-06-trip, r1-06-ages, r1-06-jump, r1-06-outbound, r1-06-signals, r1-06-flights, r1-06-lab, r1-06-exr-pieces]
 sources: [einstein1905d, langevin1911, hafele1972a, hafele1972b, bailey1977, ashby2003, chou2010, taylor1992, morin2017, rindler1991, french1968]

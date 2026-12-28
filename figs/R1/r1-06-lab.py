@@ -1,5 +1,5 @@
 """R1, Chapter 6, fig:twn-lab, lab:twn-trip and ex:twn-lab. Simulated readings of a walk round a loop, not a
-measurement.
+measurement, drawn from a fixed seed.
 
 The walker goes 480 s on the flat at 1.45 m/s, climbs a hill of 24 m in 360 s at 1.10 m/s, rests 120 s at the top,
 goes down in 300 s at 1.30 m/s and walks home on the flat for 540 s at 1.50 m/s: 1800 s and 2292 m in all. The log has

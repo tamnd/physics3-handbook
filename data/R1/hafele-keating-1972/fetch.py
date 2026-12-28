@@ -57,7 +57,7 @@ def fetch(doi):
     path = os.path.join(RAW, doi.split("/")[-1] + ".json")
     if not os.path.exists(path):
         req = urllib.request.Request("https://api.crossref.org/works/" + doi,
-                                     headers={"User-Agent": "physics3-data-check", "Accept": "application/json"})
+                                     headers={"User-Agent": "Mozilla/5.0 (data check)", "Accept": "application/json"})
         with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
             f.write(r.read())
     print(doi, "record sha256", hashlib.sha256(open(path, "rb").read()).hexdigest())

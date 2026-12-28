@@ -39,8 +39,9 @@ ALT = ("A plot of the time gained by the flown clocks, in nanoseconds, from minu
 @figure("r1-06-flights", size=(4.0, 2.6), aspect="auto", alt=ALT)
 def flights(c):
     f = ph.Frame(c, (0, 4.4), (-150, 350), box=(0, 0, 3.3, 2.2))
-    f.axes("", "", xticks=list(X0), xticklabels=["flown east", "flown west"],
-           yticks=[-100, 0, 100, 200, 300], grid=False)
+    f.axes("", "", xticks=list(X0), xticklabels=["", ""], yticks=[-100, 0, 100, 200, 300], grid=False)
+    for x, name in zip(X0, ("flown east", "flown west")):
+        c.text(f(x, -150), name, pos="below", gap=5)
     c.text(f(0, 350) + (0, 0.25), "time gained (ns)", pos="right", gap=4)
     for i, x in enumerate(X0):
         c.path([f(x - 0.65, GRAV[i]), f(x + 0.65, GRAV[i])], color="ink", width=style.CTRL, dash="dashed")

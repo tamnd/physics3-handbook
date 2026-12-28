@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.07pt" height="161.58pt" viewBox="0 0 372.07 161.58">
-<!-- figure r1-06-lab from figs/R1/r1-06-lab.py, function lab; no label -->
-<metadata id="m3-figure">{"name": "r1-06-lab", "source": "figs/R1/r1-06-lab.py", "function": "lab", "labels": [], "sha256": "45899d8b5d7c8281d1e6964dfa957681c702e712b55e74da719ca8ee2958cce2", "alt": "Simulated readings, two graphs side by side against the time in minutes from 0 to 30. The first shows the speed in metres per second, from 0 to 2: dots near 1.45 for 8 minutes, near 1.10 for 6 minutes, near 0 for 2 minutes, near 1.30 for 5 minutes and near 1.50 for the last 9 minutes. The second shows the height above the door in metres, from minus 10 to 35: dots scattered by a few metres about 0, rising to about 24 during the climb, staying there for the rest, falling back during the descent and lying about 0 to the end."}</metadata>
+<!-- figure r1-06-lab from figs/R1/r1-06-lab.py, function lab; fig:twn-lab -->
+<metadata id="m3-figure">{"name": "r1-06-lab", "source": "figs/R1/r1-06-lab.py", "function": "lab", "labels": ["fig:twn-lab"], "sha256": "6946f46135c647722d4ba56c16b1188c60500257bf715f9e97b94254a2bf4bfd", "alt": "Simulated readings, two graphs side by side against the time in minutes from 0 to 30. The first shows the speed in metres per second, from 0 to 2: dots near 1.45 for 8 minutes, near 1.10 for 6 minutes, near 0 for 2 minutes, near 1.30 for 5 minutes and near 1.50 for the last 9 minutes. The second shows the height above the door in metres, from minus 10 to 35: dots scattered by a few metres about 0, rising to about 24 during the climb, staying there for the rest, falling back during the descent and lying about 0 to the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
