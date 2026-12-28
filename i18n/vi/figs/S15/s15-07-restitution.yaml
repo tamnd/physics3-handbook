@@ -1,0 +1,11 @@
+# The labels of figs/S15/s15-07-restitution.py in Vietnamese.
+'(a)~two carts': '(a)~hai xe lăn'
+'(b)~a ball on the floor': '(b)~quả bóng trên sàn'
+'$m_1$': '$m_1$'
+'$m_2$': '$m_2$'
+'$v_1$': '$v_1$'
+'$v_2$': '$v_2$'
+'$v_1''$': '$v_1''$'
+'$v_2''$': '$v_2''$'
+'positive': 'chiều dương'
+'Two panels. (a) Two carts on a track, drawn twice. In the top row, before the collision, cart m 1 moves to the right with a long open arrow v 1, toward cart m 2, which moves to the right with a short open arrow v 2. A thin arrow, marked positive, points to the right. In the bottom row, after the collision, cart m 1 moves to the right with an open arrow v 1 prime, and cart m 2 moves to the right with a longer open arrow v 2 prime. (b) A ball above a hatched floor, drawn twice. A thin arrow, marked positive, points up. On the left, the ball moves down with an open arrow v 1. On the right, the ball moves up with a shorter open arrow v 1 prime.': 'Hai hình. (a) Hai xe lăn trên một đường ray, vẽ hai lần. Ở hàng trên, trước va chạm, xe lăn m 1 chuyển động sang phải với một mũi tên rỗng dài v 1, về phía xe lăn m 2, xe này chuyển động sang phải với một mũi tên rỗng ngắn v 2. Một mũi tên mảnh, ghi chiều dương, hướng sang phải. Ở hàng dưới, sau va chạm, xe lăn m 1 chuyển động sang phải với một mũi tên rỗng v 1 phẩy, và xe lăn m 2 chuyển động sang phải với một mũi tên rỗng dài hơn v 2 phẩy. (b) Một quả bóng phía trên một mặt sàn có gạch chéo, vẽ hai lần. Một mũi tên mảnh, ghi chiều dương, hướng lên trên. Bên trái, quả bóng chuyển động xuống với một mũi tên rỗng v 1. Bên phải, quả bóng chuyển động lên với một mũi tên rỗng ngắn hơn v 1 phẩy.'

@@ -1,7 +1,7 @@
 ---
 title: Ý tưởng của de Broglie
 source: content/Q1-modern-physics/11-matter-waves/01-dbw-de-broglie.md
-source_hash: "d5aa9efd"
+source_hash: "bd1f901f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Sóng như vậy gọi là **sóng vật chất**, và $\lambda$ là **bước s
 
 Hằng số Planck rất nhỏ, nên bước sóng chỉ lớn khi động lượng cực nhỏ. Một quả bóng chày $\qty{0.145}{kg}$ bay với tốc độ $\qty{40}{m/s}$ có $p = \qty{5.8}{kg.m/s}$ và $\lambda = \qty{1.1e-34}{m}$. Con số ấy bằng $10^{-19}$ lần kích thước của proton. Không ai làm được khe hay tinh thể có khoảng cách nhỏ như thế, nên sóng của quả bóng không bao giờ lộ ra. Electron có khối lượng nhỏ hơn $10^{29}$ lần, và bước sóng của nó có thể lớn bằng khoảng cách giữa các nguyên tử. @fig:dbw-wavelength-momentum đặt electron, neutron, một phân tử và quả bóng trên cùng một đường thẳng.
 
-::: figure fig:dbw-wavelength-momentum {fig=q1-11-wavelength-momentum width=1}
+::: figure fig:dbw-wavelength-momentum {fig=q1-11-wavelength-momentum width=1 interactive=wavelength-ruler}
 Hệ thức de Broglie, @eq:dbw-de-broglie, trên các trục logarit: mọi hạt nằm trên một đường thẳng. Electron của Davisson và Germer và một neutron ở nhiệt độ phòng có bước sóng cỡ khoảng cách giữa các nguyên tử trong tinh thể (dải xám), nên tinh thể có thể làm chúng nhiễu xạ. Bước sóng của quả bóng nhỏ hơn rất xa mọi thứ đo được.
 :::
 

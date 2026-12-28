@@ -1,0 +1,9 @@
+key: phyphox-inelastic-collision
+type: web
+authors: [phyphox team, RWTH Aachen University]
+title: "Experiment: Inelastic Collision"
+url: https://phyphox.org/wiki/index.php?title=Experiment:_Inelastic_Collision
+year: 2018
+accessed: 2026-12-27
+open: true
+note: The page of the phyphox wiki on the inelastic collision, last edited 24 March 2018. A ball bounces on a hard floor, and the microphone of the phone records the sound of each bounce; a new trigger counts only after 100 ms. From the time between two bounces the app finds the height of the bounce, h = (1/8) g t^2 with g = 9.81 m/s^2, and from the squares of two such times the share of the energy that the ball keeps. It assumes that the loss at the first bounce is about the same as at the second. It does not name the coefficient of restitution. Used in S15 Chapter 7, section 04.

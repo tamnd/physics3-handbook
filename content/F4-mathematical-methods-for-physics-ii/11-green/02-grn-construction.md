@@ -2,7 +2,7 @@
 title: Building a Green's function
 ---
 
-The tent came from two straight lines, each zero at one nail, joined under the bag with a corner. Nothing in that argument needs the lines to be straight. Any linear equation of second order with a condition at each end has two solutions with no load, one that meets the left condition and one that meets the right. Join them at the load with the right corner, and you have its Green's function. This section turns that into a recipe, uses it for a heated wire that loses heat to the air, and finds that the response does not change when the load and the place you look swap over.
+The tent came from two straight lines, each zero at one post, joined under the bag with a corner. Nothing in that argument needs the lines to be straight. Any linear equation of second order with a condition at each end has two solutions with no load, one that meets the left condition and one that meets the right. Join them at the load with the right corner, and you have its Green's function. This section turns that into a recipe, uses it for a heated wire that loses heat to the air, and finds that the response does not change when the load and the place you look swap over.
 
 ## The recipe
 

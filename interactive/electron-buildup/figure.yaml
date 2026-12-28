@@ -1,0 +1,54 @@
+# Q1, chapter 11, fig:dbw-two-slit. Simulated electrons, not measured ones. You set the number N of electrons and
+# switch a which-path detector on or off. The model is that of the still picture, eq:dbw-two-slit with the humps
+# exp(-(x -+ 0.5)^2) and fringes 0.35 apart; with the detector the density is the sum of the two humps. A seeded
+# generator in figure.js draws the places, so the dots are the same on every page. The readout is the fraction of the
+# dots in the dark bands, where cos(2 pi x/0.35) < 0: in theory 0.252 with fringes and 0.500 with the detector. Below
+# 300 electrons the say text notes that no pattern shows yet.
+inputs:
+  - key: N
+    label:
+      en: "Number of electrons, <var>N</var>"
+      vi: "Số electron, <var>N</var>"
+    min: 10
+    max: 5000
+    step: 10
+    start: 1000
+  - key: det
+    label:
+      en: "Which-path detector: 0 off, 1 on"
+      vi: "Máy dò khe: 0 tắt, 1 bật"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: N
+    label: "<var>N</var>"
+    digits: 0
+  - key: dark
+    label:
+      en: "fraction of the dots in the dark bands (no pattern: 0.5)"
+      vi: "tỉ lệ chấm trong các vân tối (khi không có vân: 0,5)"
+    digits: 3
+say:
+  few:
+    en: "Simulated, not measured: {N} electrons, each one a single dot at a random place. With so few dots no pattern shows yet."
+    vi: "Mô phỏng, không phải số đo: {N} electron, mỗi electron là một chấm ở một chỗ ngẫu nhiên. Với ít chấm như vậy, chưa thấy vân nào."
+  fringes:
+    en: "Simulated, not measured: {N} electrons, sent one at a time. The dots avoid the dark bands: the fraction that lands there is only {dark}. Each electron still lands at one point."
+    vi: "Mô phỏng, không phải số đo: {N} electron, gửi lần lượt từng hạt. Các chấm tránh các vân tối: tỉ lệ chấm rơi vào đó chỉ là {dark}. Mỗi electron vẫn chỉ rơi vào một điểm."
+  mixed:
+    en: "Simulated, not measured: the detector records the slit of each of {N} electrons. The fringes are gone: the fraction of the dots where the dark bands were is {dark}, about half."
+    vi: "Mô phỏng, không phải số đo: máy dò ghi lại khe mà từng electron trong {N} electron đi qua. Các vân biến mất: tỉ lệ chấm rơi vào chỗ các vân tối trước đây là {dark}, khoảng một nửa."
+checks:
+  # the start: 1000 electrons with fringes
+  - in: {}
+    out: {N: 1000, dark: 0.262, say: fringes}
+  - in: {N: 5000}
+    out: {dark: 0.2412, say: fringes}
+  - in: {N: 5000, det: 1}
+    out: {dark: 0.4844, say: mixed}
+  - in: {N: 1000, det: 1}
+    out: {dark: 0.495, say: mixed}
+  - in: {N: 10}
+    out: {dark: 0.2, say: few}

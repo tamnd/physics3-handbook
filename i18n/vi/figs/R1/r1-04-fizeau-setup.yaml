@@ -1,0 +1,9 @@
+# The labels of figs/R1/r1-04-fizeau-setup.py in Vietnamese.
+'water': 'nước'
+'lens': 'thấu kính'
+'mirror': 'gương'
+'slits': 'khe'
+'glass plate': 'tấm kính'
+'source': 'nguồn sáng'
+'eyepiece': 'thị kính'
+'A plan of Fizeau''s apparatus. Two long tubes of water lie side by side, the water flowing to the right in the upper tube and to the left in the lower one. At the left, light from a source below the axis falls on an inclined glass plate and goes on to a lens, which makes it parallel; two slits let one beam into each tube. At the right, a second lens brings the beams to its focus, where a small mirror sends each beam back through the other tube. The beam drawn solid goes out through the upper tube and back through the lower one, with the flow both times. The beam drawn dashed goes out through the lower tube and back through the upper one, against the flow both times. Both return through the plate to an eyepiece on the axis at the left. A dimension line marks the length of a tube, 1.487 metres.': 'Sơ đồ nhìn từ trên xuống của dụng cụ Fizeau. Hai ống nước dài đặt song song, nước chảy sang phải trong ống trên và sang trái trong ống dưới. Ở bên trái, ánh sáng từ một nguồn nằm dưới trục rọi vào một tấm kính đặt nghiêng rồi đi tới một thấu kính, thấu kính này làm cho chùm sáng song song; hai khe cho mỗi ống một chùm sáng. Ở bên phải, thấu kính thứ hai hội tụ các chùm sáng tại tiêu điểm của nó, nơi một gương nhỏ gửi mỗi chùm trở lại qua ống kia. Chùm vẽ liền đi qua ống trên rồi trở về qua ống dưới, cả hai lần đều xuôi dòng nước. Chùm vẽ đứt nét đi qua ống dưới rồi trở về qua ống trên, cả hai lần đều ngược dòng nước. Cả hai chùm trở lại qua tấm kính tới một thị kính nằm trên trục ở bên trái. Một đường ghi kích thước cho chiều dài một ống, 1,487 mét.'

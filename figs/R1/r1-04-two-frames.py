@@ -31,7 +31,7 @@ def two_frames(c):
     c.label((-0.4, YS), "S", pos="left", gap=8)
     c.label((XV - 0.4, YP), "S'", pos="left", color="accent", gap=8)
     c.point((XO, YS), color="ink", r=2.4)
-    c.label((XO, YS), "O", pos="below", gap=4)
+    c.label((XO, YS), "O", pos="above left", gap=3)
     c.point((XV, YP), color="accent", r=2.4)
     c.label((XV, YP), "O'", pos="above left", color="accent", gap=3)
     c.arrow((XV, YP + 0.3), (XV + 0.7, YP + 0.3), color="accent", width=style.VECTOR, label=r"v = 0.6c",
