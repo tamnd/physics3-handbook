@@ -1,5 +1,5 @@
 title: Integration
-budget: 26  # docs/plan/volumes/F5.md, until the draft sets it (#390)
+budget: 34  # the draft of 33 pages, rounded up to even (#390)
 concepts: []
 figures: [f5-05-opening, f5-05-rules, f5-05-gauss, f5-05-errors, f5-05-pendulum, f5-05-lab]
 sims: [qdr-rules]

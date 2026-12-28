@@ -1,9 +1,9 @@
 source: content/F5-computational-physics/05-integration/chapter.yaml
-source_hash: "9bcb62f4"
+source_hash: "62557855"
 translator: agent
 reviewed_by: ""
 title: Tích phân
-budget: 26  # docs/plan/volumes/F5.md, until the draft sets it (#390)
+budget: 34  # the draft of 33 pages, rounded up to even (#390)
 concepts: []
 figures: [f5-05-opening, f5-05-rules, f5-05-gauss, f5-05-errors, f5-05-pendulum, f5-05-lab]
 sims: [qdr-rules]
