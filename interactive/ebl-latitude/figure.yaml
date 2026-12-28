@@ -1,0 +1,58 @@
+# B2, chapter 2, fig:ebl-insolation. The daily insolation at the top of the air against the latitude, on a day of the
+# year set by the reader, by eq:ebl-daily and the orbit model of figs/B2/_b2_02.py (obliquity 23.44 deg, eccentricity
+# 0.0167, S0 = 1361 W/m^2). The still picture maps every latitude and month; this figure shows one day at a time. The
+# readout gives the declination of the Sun and the insolation at the equator, at Hanoi and at the North Pole.
+inputs:
+  - key: day
+    label:
+      en: "Day of the year"
+      vi: "Ngày trong năm"
+    min: 1
+    max: 365
+    step: 1
+    start: 172
+readout:
+  - key: dec
+    label:
+      en: "declination of the Sun"
+      vi: "độ xích vĩ của Mặt Trời"
+    unit: "°"
+    digits: 1
+  - key: equator
+    label:
+      en: "equator"
+      vi: "xích đạo"
+    unit: "W/m²"
+    digits: 0
+  - key: hanoi
+    label:
+      en: "Hanoi, 21.03° N"
+      vi: "Hà Nội, 21,03° B"
+    unit: "W/m²"
+    digits: 0
+  - key: pole
+    label:
+      en: "North Pole"
+      vi: "Bắc Cực"
+    unit: "W/m²"
+    digits: 0
+say:
+  equinox:
+    en: "Near an equinox the Sun is over the equator, and the equator gets the most."
+    vi: "Gần điểm phân, Mặt Trời ở trên xích đạo, và xích đạo nhận nhiều nhất."
+  north:
+    en: "The Sun is north of the equator: the North Pole has sunlight all day, and the South Pole has the polar night."
+    vi: "Mặt Trời ở phía bắc xích đạo: Bắc Cực có nắng suốt ngày đêm, còn Nam Cực chìm trong đêm địa cực."
+  south:
+    en: "The Sun is south of the equator: the South Pole has sunlight all day, and the North Pole has the polar night."
+    vi: "Mặt Trời ở phía nam xích đạo: Nam Cực có nắng suốt ngày đêm, còn Bắc Cực chìm trong đêm địa cực."
+# Section 1: on day 172 the equator gets 385 W/m^2, Hanoi 458 W/m^2 and the North Pole 524 W/m^2; on day 355 Hanoi
+# gets 288 W/m^2 and the North Pole none. At an equinox the equator gets S/pi = 433 W/m^2.
+checks:
+  - in: {day: 172}
+    out: {dec: 23.438262733713064, equator: 384.8697255719512, hanoi: 458.28989852522665,
+      pole: 524.1849166100061, say: north}
+  - in: {day: 355}
+    out: {hanoi: 288.35191190995306, pole: 0, say: south}
+  - in: {day: 80}
+    out: {dec: 0, say: equinox}

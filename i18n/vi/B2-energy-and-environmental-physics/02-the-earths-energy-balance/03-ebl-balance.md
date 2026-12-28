@@ -19,8 +19,8 @@ $$ \frac{S_0}{4}(1-\alpha) = F_\text{out} . $$ {#eq:ebl-balance}
 
 Vế trái dùng thừa số 4 của @eq:ebl-quarter và phần $1-\alpha$ của @eq:ebl-albedo. Vế phải là thông lượng hồng ngoại trung bình rời đỉnh khí quyển. Một hành tinh mất cân bằng sẽ nóng lên hay nguội đi cho tới khi hai vế bằng nhau. @fig:ebl-balance vẽ hai vế theo nhiệt độ của một vật phát hồng ngoại như vật đen, với $\varepsilon = 1$.
 
-::: figure fig:ebl-balance {fig=b2-02-balance width=0.85}
-Hai vế của cân bằng năng lượng theo nhiệt độ. Đường nằm ngang là lượng ánh nắng Trái Đất hấp thụ, $\qty{241.2}{W/m^2}$, từ $S_0 = \qty{1361}{W/m^2}$ và $\alpha = 0{,}291$. Đường cong là hồng ngoại $\sigma T^4$ của vật đen. Chúng cắt nhau ở $\qty{255}{K}$. Dưới nhiệt độ đó, ánh nắng hấp thụ lớn hơn và vật nóng lên; trên nhiệt độ đó, vật nguội đi.
+::: figure fig:ebl-balance {fig=b2-02-balance width=0.85 interactive=ebl-balance}
+Hai vế của cân bằng năng lượng theo nhiệt độ. Đường nằm ngang là lượng ánh nắng Trái Đất hấp thụ, $\qty{241.2}{W/m^2}$, từ $S_0 = \qty{1361}{W/m^2}$ và $\alpha = 0{,}291$. Đường cong là hồng ngoại $\sigma T^4$ của vật đen. Chúng cắt nhau ở $\qty{255}{K}$. Dưới nhiệt độ đó, ánh nắng hấp thụ lớn hơn và vật nóng lên; trên nhiệt độ đó, vật nguội đi. Trong hình động, các thanh trượt chọn $S_0$ và $\alpha$, và hai đường cắt nhau ở $T_\mathrm{e}$.
 :::
 
 Điểm cắt là bền. Một vật lạnh hơn điểm cắt nhận vào nhiều hơn phát ra, nên nó nóng lên. Một vật nóng hơn điểm cắt phát ra nhiều hơn, nên nó nguội đi. Dù theo hướng nào, nó cũng trở về điểm cắt.

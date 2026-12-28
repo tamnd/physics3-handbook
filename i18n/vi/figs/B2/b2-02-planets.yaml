@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-02-planets.py in Vietnamese.
+'Mercury': 'Sao Thuỷ'
+'Venus': 'Sao Kim'
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hoả'
+'surface': 'bề mặt'
+'0.5 K': '0,5 K'
+? 'A bar chart of temperature in kelvin, from 0 to 800, with a pair of bars for each of Mercury, Venus, Earth and Mars. The left bar of each pair is the emission temperature and the right bar the mean temperature of the surface. Mercury has 440 and 440, with 0.5 K above the pair. Venus has 227 and 737, with 510 K above. Earth has 255 and 288, with 33 K above. Mars has 210 and 214, with 4 K above.'
+: 'Một biểu đồ cột nhiệt độ theo kelvin, từ 0 đến 800, với một cặp cột cho mỗi hành tinh Sao Thuỷ, Sao Kim, Trái Đất và Sao Hoả. Cột trái của mỗi cặp là nhiệt độ phát xạ, cột phải là nhiệt độ trung bình của bề mặt. Sao Thuỷ có 440 và 440, với 0,5 K ở trên cặp cột. Sao Kim có 227 và 737, với 510 K ở trên. Trái Đất có 255 và 288, với 33 K ở trên. Sao Hoả có 210 và 214, với 4 K ở trên.'

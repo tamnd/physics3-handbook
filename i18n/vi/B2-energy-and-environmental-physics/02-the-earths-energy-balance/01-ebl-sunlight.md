@@ -62,8 +62,8 @@ với $h_0$ tính bằng radian. Nơi $\tan\varphi\tan\delta > 1$, Mặt Trời 
 
 Vào ngày phân, $\delta = 0$, xích đạo nhận $\bar Q = S/\pi$. Với $S = S_0$, giá trị này là $\qty{433}{W/m^2}$. @fig:ebl-insolation vẽ @eq:ebl-daily cho mọi vĩ độ và mọi ngày trong năm.
 
-::: figure fig:ebl-insolation {fig=b2-02-insolation width=1}
-Bức xạ mặt trời tới theo ngày ở đỉnh khí quyển, theo vĩ độ và tháng, tính từ @eq:ebl-daily với $S_0 = \qty{1361}{W/m^2}$ và khoảng cách của từng ngày. Các đường đồng mức cách nhau $\qty{50}{W/m^2}$, đậm hơn sau mỗi $\qty{100}{W/m^2}$. Các vùng tô xám không nhận ánh nắng, đó là đêm địa cực. Đường nét đứt là vĩ độ nơi Mặt Trời ở thiên đỉnh lúc giữa trưa. Đây là giá trị mô hình tính từ hình học, không phải số đo.
+::: figure fig:ebl-insolation {fig=b2-02-insolation width=1 interactive=ebl-latitude}
+Bức xạ mặt trời tới theo ngày ở đỉnh khí quyển, theo vĩ độ và tháng, tính từ @eq:ebl-daily với $S_0 = \qty{1361}{W/m^2}$ và khoảng cách của từng ngày. Các đường đồng mức cách nhau $\qty{50}{W/m^2}$, đậm hơn sau mỗi $\qty{100}{W/m^2}$. Các vùng tô xám không nhận ánh nắng, đó là đêm địa cực. Đường nét đứt là vĩ độ nơi Mặt Trời ở thiên đỉnh lúc giữa trưa. Đây là giá trị mô hình tính từ hình học, không phải số đo. Trong hình động, một thanh trượt chọn ngày trong năm, và đồ thị cho bức xạ mặt trời tới của ngày đó theo vĩ độ.
 :::
 
 ::: example ex:ebl-solstice (Cực và xích đạo ngày 21 tháng 6)

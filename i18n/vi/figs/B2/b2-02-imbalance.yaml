@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-02-imbalance.py in Vietnamese.
+'each month': 'từng tháng'
+'mean over 12 months': 'trung bình 12 tháng'
+'1.05': '1,05'
+? 'Two graphs of the net flux into the Earth in watts per square metre against the year, from 2000 to 2024. The upper graph, from -12 to 12, shows a line for each month that swings up and down each year by about 10 either way. The lower graph, from 0 to 2.5, shows the mean over 12 months. It stays between about 0.2 and 1.3 until 2019 and rises to about 2.2 in 2023. A dashed line at 1.05 crosses each graph.'
+: 'Hai đồ thị thông lượng ròng đi vào Trái Đất theo oát trên mét vuông theo năm, từ 2000 đến 2024. Đồ thị trên, từ −12 đến 12, có một đường cho từng tháng, mỗi năm dao động lên xuống khoảng 10 về mỗi phía. Đồ thị dưới, từ 0 đến 2,5, cho giá trị trung bình 12 tháng. Nó nằm trong khoảng 0,2 đến 1,3 cho tới năm 2019 và tăng lên khoảng 2,2 vào năm 2023. Một đường nét đứt ở 1,05 cắt ngang mỗi đồ thị.'
