@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.72pt" height="198.3pt" viewBox="0 0 360.72 198.3">
 <!-- figure m3-04-lab-setup from figs/M3/m3-04-lab-setup.py, function lab_setup; fig:noe-lab-setup -->
-<metadata id="m3-figure">{"name": "m3-04-lab-setup", "source": "figs/M3/m3-04-lab-setup.py", "function": "lab_setup", "labels": ["fig:noe-lab-setup"], "sha256": "e1d9093c03e905e7dde8e3d239db78ce3af0c45982b3055e048f9404c464b0c0", "alt": "Two sketches. (a) A drill at the top holds a straight shank with a tape flag; the shank ends in a wire circle inside a clear box. A dashed vertical axis runs through the circle. A bead sits on the right of the circle, below the centre, at the angle theta from the bottom. (b) Seen from above, a phone at the bottom looks up at the axis a distance D away. The hoop is a line through the axis, turned 30 degrees; the bead runs round a dashed circle about the axis; a dotted line through the axis, square to the phone, is the plane where the bead must be when a frame is read."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-lab-setup", "source": "figs/M3/m3-04-lab-setup.py", "function": "lab_setup", "labels": ["fig:noe-lab-setup"], "sha256": "27047f95146d7d49976fc9bb4598f7f2cbe97e528a7e27ea2cb1b8eaf1e11392", "alt": "Two sketches. (a) A drill at the top holds a straight shank with a tape flag; the shank ends in a wire circle inside a clear box. A dashed vertical axis runs through the circle. A bead sits on the right of the circle, below the centre, at the angle theta from the bottom. (b) Seen from above, a phone at the bottom looks up at the axis a distance D away. The hoop is a line through the axis, turned 30 degrees; the bead runs round a dashed circle about the axis; a dotted line through the axis, square to the phone, is the plane where the bead must be when a frame is read."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -101,7 +101,7 @@
 <use xlink:href="#glyph-0-0" x="79.671" y="135.52"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="86.25" y="121.186"/>
+<use xlink:href="#glyph-0-1" x="97.773" y="121.186"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-0" x="121.755" y="142.407"/>
@@ -126,20 +126,20 @@
 <use xlink:href="#glyph-1-8" x="95.269" y="54.994"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-9" x="7.382" y="164.699"/>
-<use xlink:href="#glyph-1-6" x="11.207" y="164.699"/>
-<use xlink:href="#glyph-1-1" x="13.565" y="164.699"/>
-<use xlink:href="#glyph-1-2" x="17.559" y="164.699"/>
-<use xlink:href="#glyph-1-4" x="21.642" y="164.699"/>
+<use xlink:href="#glyph-1-9" x="6.535" y="173.397"/>
+<use xlink:href="#glyph-1-6" x="10.359" y="173.397"/>
+<use xlink:href="#glyph-1-1" x="12.718" y="173.397"/>
+<use xlink:href="#glyph-1-2" x="16.712" y="173.397"/>
+<use xlink:href="#glyph-1-4" x="20.795" y="173.397"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="27.2" y="164.699"/>
+<use xlink:href="#glyph-1-0" x="26.353" y="173.397"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-10" x="31.694" y="164.699"/>
+<use xlink:href="#glyph-1-10" x="30.847" y="173.397"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-11" x="36.144" y="164.699"/>
+<use xlink:href="#glyph-1-11" x="35.296" y="173.397"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-12" x="31.907" y="190.22"/>

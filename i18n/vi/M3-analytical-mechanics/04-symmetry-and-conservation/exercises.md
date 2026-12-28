@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/exercises.md
-source_hash: "3596a69a"
+source_hash: "37a3a0aa"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

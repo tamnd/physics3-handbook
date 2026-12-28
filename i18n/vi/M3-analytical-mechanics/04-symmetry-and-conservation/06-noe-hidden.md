@@ -1,7 +1,7 @@
 ---
 title: Những đối xứng không phải là chuyển động
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/06-noe-hidden.md
-source_hash: "92f1bc88"
+source_hash: "f39e21a6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

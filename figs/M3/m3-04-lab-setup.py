@@ -38,11 +38,11 @@ def lab_setup(a, b):
     ph.particle(a, B, color="series1", r=3.0)
     a.arc((0, 0), 0.35, 270, 270 + math.degrees(TH), color="series2", width=style.CTRL)
     a.label(0.35 * np.array([math.sin(TH / 2), -math.cos(TH / 2)]), r"\theta", pos="below", gap=2, color="series2")
-    a.label(0.5 * B, "R", pos="above left", gap=2)
+    a.label(0.5 * B, "R", pos="above right", gap=2)
     a.text(B, "bead", pos="right", gap=4, color="series1")
     a.text((0.3, 1.75), "drill", pos="right", gap=3)
     a.text((0.18, 1.08), "flag", pos="right", gap=2, color="series2")
-    a.text((-1.35, -1.0), "clear box", pos="right", gap=3, color="mutedtext")
+    a.text((-1.35, -1.3), "clear box", pos="above right", gap=3, color="mutedtext")
     a.caption = "as the phone sees it"
     # (b) from above
     u = np.array([math.cos(PHI), math.sin(PHI)])

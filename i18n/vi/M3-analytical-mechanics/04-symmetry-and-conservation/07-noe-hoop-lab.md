@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hạt cườm trên vòng quay"
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/07-noe-hoop-lab.md
-source_hash: "b5a5a40d"
+source_hash: "48689ee2"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

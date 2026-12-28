@@ -1,7 +1,7 @@
 ---
 title: Định lí Noether
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/05-noe-theorem.md
-source_hash: "abfbd86e"
+source_hash: "2119f808"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

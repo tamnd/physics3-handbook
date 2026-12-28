@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/08-noe-misconceptions.md
-source_hash: "c6ec2729"
+source_hash: "8ee9e563"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

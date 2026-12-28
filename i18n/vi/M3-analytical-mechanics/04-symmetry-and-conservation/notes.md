@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/notes.md
-source_hash: "d8761473"
+source_hash: "7c00519a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
