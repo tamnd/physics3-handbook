@@ -27,7 +27,7 @@ When you finish the book, you can:
 - find the dew point and the height of the cloud base from a weather station that you build at home;
 - explain how a crumple zone and a helmet decrease the force on a body, and estimate the stopping distance of a car.
 
-The twelve measurements together are the milestone of the book. The back matter will put them on one page, each with its lab, its model and its result with the error bar.
+The twelve measurements together are the milestone of the book. The milestone check at the end of the book puts them on one page, each with its lab, its model and its result with the error bar (@sec:b1-milestone-check).
 
 ## Who this book is for
 
@@ -142,6 +142,8 @@ The book uses SI units, and three units of daily life beside them.
 - The speeds of cars are in km/h beside m/s, and $1\ \mathrm{m/s} = 3.6\ \mathrm{km/h}$.
 
 The acceleration of free fall is $g = \const{g}$ unless a section needs the value of a place. The constants come from the CODATA 2022 adjustment of the fundamental constants [@mohr2025], and the properties of water from the releases of the International Association for the Properties of Water and Steam. Each number from a measurement has an uncertainty, with the way in which it was found. A value from a model that the text has not checked against data is called a model value. The worked examples keep two or three significant figures, and the labs give each result with its uncertainty and compare it with the model.
+
+The back matter gives the other units of daily life and the constants with all their digits (@sec:b1-units-and-constants), and the properties of water and air with their sources (@sec:b1-water-and-air).
 
 ## Notation
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/02-likelihood/solutions.md
-source_hash: "db7f0f71"
+source_hash: "4fc3dd5f"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lik-lifetime-hand
-(a) Bốn thời gian cộng lại được 5,0 μs, và trung bình của chúng là $\hat\tau = 1.25$ μs. (b) $\ln L(\tau) = -4\ln\tau - 5.0/\tau$. Tại 1,25 μs nó bằng $-0.893 - 4.000 = -4.893$. Tại 1 μs nó bằng $0 - 5.000 = -5.000$. Tại 2 μs nó bằng $-2.773 - 2.500 = -5.273$. (c) Tỉ số của hai hàm hợp lí bằng $e$ mũ hiệu các logarit của chúng. $e^{0.107} = 1.11$ và $e^{0.380} = 1.46$. Bốn thời gian không phân biệt tốt các thời gian sống này; ngay cả 2 μs, cao hơn $\hat\tau$ 60 phần trăm, cũng chưa kém khả dĩ tới hai lần.
+(a) Bốn thời gian cộng lại được 5,0 μs, và trung bình của chúng là $\hat\tau = 1.25$ μs. (b) $\ln L(\tau) = -4\ln\tau - 5.0/\tau$. Tại 1,25 μs nó bằng $-0.893 - 4.000 = -4.893$. Tại 1 μs nó bằng $0 - 5.000 = -5.000$. Tại 2 μs nó bằng $-2.773 - 2.500 = -5.273$. (c) Tỉ số của hai hàm hợp lí bằng $e$ mũ hiệu các logarit của chúng. $e^{0.107} = 1.11$ và $e^{0.380} = 1.46$. Bốn thời gian không phân biệt tốt các thời gian sống này; ngay cả với 2 μs, cao hơn $\hat\tau$ 60 phần trăm, xác suất của dữ liệu cũng chỉ nhỏ hơn 1,46 lần.
 :::
 
 ::: answer exr:lik-score-mean

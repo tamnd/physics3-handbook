@@ -22,7 +22,7 @@ Ba mục đầu xây dựng ý tưởng trên những trường hợp nhỏ đã
 
 Sau chương này bạn có thể:
 
-- viết hàm hợp lí của một tập dữ liệu như một hàm của tham số, và nói được vì sao nó không phải là xác suất của tham số;
+- viết hàm hợp lí của một bộ dữ liệu như một hàm của tham số, và nói được vì sao nó không phải là xác suất của tham số;
 - tìm cực đại của hàm hợp lí bằng tay khi đạo hàm cho được nó, và bằng phương pháp Newton khi không cho được;
 - suy ra bình phương tối thiểu từ sai số Gauss, và thay vào đó khớp các số đếm ít sự kiện mỗi khoảng bằng hàm hợp lí Poisson;
 - khớp một đỉnh trên nền phông từ chính các sự kiện, không chia khoảng;

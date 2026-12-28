@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-data-analysis-for-physicists/02-likelihood/notes.md
-source_hash: "2532f322"
+source_hash: "e8de50cd"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bình phương tối thiểu ra đời trước hàm hợp lí. Adrien-Marie Leg
 :::
 
 ::: note {for=history}
-Ronald Fisher đề xuất phương pháp của chương này khi còn là sinh viên, trong một bài báo năm 1912 về việc khớp đường cong với các tần số [@aldrich1997]. Khi ấy ông nói về các giá trị có xác suất lớn nhất của tham số. Trong mười năm sau đó, ông dần thấy cách nói ấy sai, vì lí do nêu ở @sec:lik-function. Năm 1922 ông đặt ra từ likelihood, tức hàm hợp lí, cho một đại lượng không phải là xác suất [@fisher1922foundations]. Cũng bài báo ấy nêu các tính chất làm cho một ước lượng tốt, mà Chương 3 sẽ gặp.
+Ronald Fisher đề xuất phương pháp của chương này khi còn là sinh viên, trong một bài báo năm 1912 về việc khớp đường cong với các tần số [@aldrich1997]. Khi ấy ông nói về các giá trị có xác suất lớn nhất của tham số. Trong mười năm sau đó, ông dần thấy cách nói ấy sai, vì lí do nêu ở @sec:lik-function. Năm 1921 ông đặt cho đại lượng ấy một tên riêng, likelihood, tức hàm hợp lí, vì nó không phải là xác suất. Bài báo năm 1922 của ông xây dựng trên nó một phương pháp tổng quát [@fisher1922foundations]. Bài báo ấy cũng nêu các tính chất làm cho một ước lượng tốt, mà Chương 3 sẽ gặp.
 :::
 
 ::: note {for=history}

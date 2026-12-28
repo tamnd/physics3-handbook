@@ -1,12 +1,12 @@
 ---
 title: Cực đại của hàm hợp lí
 source: content/F6-data-analysis-for-physicists/02-likelihood/02-lik-maximum.md
-source_hash: "51eeea62"
+source_hash: "a29493c6"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Hai mươi muon dừng lại trong một khối kim loại rồi phân rã, và một đồng hồ ghi lại mỗi hạt sống được bao lâu. Hai mươi thời gian ấy cho thời gian sống bằng bao nhiêu, và đó có phải một ước lượng tốt không?
+Hai mươi muon dừng lại trong một khối nhựa rồi phân rã, và một đồng hồ ghi lại mỗi hạt sống được bao lâu. Hai mươi thời gian ấy cho thời gian sống bằng bao nhiêu, và đó có phải một ước lượng tốt không?
 
 ## Số đếm tốt nhất chính là số đếm
 
@@ -73,7 +73,7 @@ Trung bình các ước lượng bằng 2,197 μs, giá trị thật, trong ph�
 $$ S(\theta) = \frac{\mathrm{d} \ln L}{\mathrm{d}\theta} . $$ {#eq:lik-score}
 Tại cực đại, hàm điểm bằng không. Với máy đếm, $S(\mu) = k/\mu - 1$, còn với thời gian sống, $S(\tau) = -n/\tau + \sum t_i/\tau^2$. Vì $\ln L$ là tổng theo các sự kiện, mỗi sự kiện góp một số hạng riêng vào hàm điểm.
 
-Hàm điểm còn một tính chất mà các chương sau sẽ dùng: lấy trung bình trên nhiều tập dữ liệu rút tại $\theta$ thật, nó bằng không. Với máy đếm, trung bình của $k$ là $\mu$, nên trung bình của $k/\mu - 1$ bằng 0. @exr:lik-score-mean chứng tỏ điều này đúng với mọi mật độ có miền xác định không phụ thuộc $\theta$.
+Hàm điểm còn một tính chất mà các chương sau sẽ dùng: lấy trung bình trên nhiều bộ dữ liệu rút tại $\theta$ thật, nó bằng không. Với máy đếm, trung bình của $k$ là $\mu$, nên trung bình của $k/\mu - 1$ bằng 0. @exr:lik-score-mean chứng tỏ điều này đúng với mọi mật độ có miền xác định không phụ thuộc $\theta$.
 
 ## Khi không công thức nào cho ra đỉnh
 

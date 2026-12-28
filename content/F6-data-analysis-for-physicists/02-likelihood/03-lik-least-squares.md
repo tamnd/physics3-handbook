@@ -87,7 +87,7 @@ On the sidebands the three rules disagree by a factor of nearly three:
 | Pearson's chi-square | $b$ | 1.00 | 30 |
 | Poisson likelihood | none needed | 0.467 | 14 |
 
-The last column multiplies $\hat b$ by the 30 bins, and only the Poisson fit puts back the 14 events that are there. Neyman's leaves out the 21 empty bins, so it fits only the bins that happened to catch an event. Pearson's is pulled up by the bin of four, whose square counts 16 times.
+The last column multiplies $\hat b$ by the 30 bins, and only the Poisson fit puts back the 14 events that are there. Neyman's leaves out the 21 empty bins, so it fits only the bins that happened to catch an event. Pearson's is pulled up by the bin of four, because the square of 4 is 16.
 
 ## Testing the rules on toys
 

@@ -2,7 +2,7 @@
 title: The maximum of the likelihood
 ---
 
-Twenty muons stop in a block of metal and decay, and a clock records how long each one lived. What lifetime do the 20 times give, and is it a good estimate?
+Twenty muons stop in a block of plastic and decay, and a clock records how long each one lived. What lifetime do the 20 times give, and is it a good estimate?
 
 ## The best count is the count
 

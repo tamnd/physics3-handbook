@@ -70,7 +70,7 @@ title: Solutions
 :::
 
 ::: solution exr:lik-lifetime-hand
-(a) The four times add up to 5.0 μs, and their mean is $\hat\tau = 1.25$ μs. (b) $\ln L(\tau) = -4\ln\tau - 5.0/\tau$. At 1.25 μs it is $-0.893 - 4.000 = -4.893$. At 1 μs it is $0 - 5.000 = -5.000$. At 2 μs it is $-2.773 - 2.500 = -5.273$. (c) The ratio of two likelihoods is $e$ to the difference of their logarithms. $e^{0.107} = 1.11$ and $e^{0.380} = 1.46$. Four times do not tell these lifetimes apart well; even 2 μs, 60 percent above $\hat\tau$, is less than twice as unlikely.
+(a) The four times add up to 5.0 μs, and their mean is $\hat\tau = 1.25$ μs. (b) $\ln L(\tau) = -4\ln\tau - 5.0/\tau$. At 1.25 μs it is $-0.893 - 4.000 = -4.893$. At 1 μs it is $0 - 5.000 = -5.000$. At 2 μs it is $-2.773 - 2.500 = -5.273$. (c) The ratio of two likelihoods is $e$ to the difference of their logarithms. $e^{0.107} = 1.11$ and $e^{0.380} = 1.46$. Four times do not tell these lifetimes apart well; even under 2 μs, 60 percent above $\hat\tau$, the data are only 1.46 times less probable.
 :::
 
 ::: answer exr:lik-score-mean

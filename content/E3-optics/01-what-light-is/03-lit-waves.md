@@ -38,7 +38,7 @@ The light of a \qty{650}{nm} beam \qty{2.0}{m} behind slits of three widths, acr
 
 The rule behind the three pictures is the one from M2 for sound: a wave that goes through an opening of width $a$ spreads by an angle of about
 $$ \theta \approx \frac{\lambda}{a} . $$ {#eq:lit-spread}
-At the distance $L$ the spread adds about $\lambda L/a$ to the width of the patch. The rays are enough when this is small compared with the opening itself, $\lambda L/a \ll a$, or $a^2 \gg \lambda L$. For the slits of @fig:lit-rays-or-waves, $a^2/(\lambda L)$ is 19, 0.19 and 0.0019. Chapter 10 calls this ratio the Fresnel number.
+At the distance $L$ the spread adds about $\lambda L/a$ to the width of the patch. The rays are enough when this is small compared with the opening itself, $\lambda L/a \ll a$, or $a^2 \gg \lambda L$. For the slits of @fig:lit-rays-or-waves, $a^2/(\lambda L)$ is 19, 0.19 and 0.0019. Chapter 10 uses the half-width $b = a/2$, and calls $b^2/(\lambda L)$, a quarter of this ratio, the Fresnel number.
 
 The angle $\lambda/a$ tells you at once which picture to use. For green light, \qty{550}{nm}, a door \qty{0.8}{m} wide spreads the light by $7 \times 10^{-7}$ of a radian, and nobody can see that. The pupil of your eye, \qty{3}{mm}, gives $2 \times 10^{-4}$ of a radian, about the finest detail that your eye can see. A hair \qty{60}{\micro m} thick gives $9 \times 10^{-3}$ of a radian, and at \qty{2}{m} its pattern is centimetres wide. Sound has wavelengths of a metre, so it goes round doors and corners. Light has wavelengths of half a micrometre, so it goes round hairs and slits but casts sharp shadows of doors.
 

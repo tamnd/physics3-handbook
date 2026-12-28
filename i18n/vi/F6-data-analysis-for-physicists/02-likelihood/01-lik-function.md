@@ -34,7 +34,7 @@ Giá trị trung bình 8 cho dữ liệu xác suất 0,048, so với 0,114 tại
 
 ## Nhiều sự kiện: một tích
 
-Phần lớn các tập dữ liệu chứa nhiều giá trị, không phải một số đếm. Lấy các giá trị độc lập $x_1$ đến $x_n$, mỗi giá trị có mật độ $f(x \mid \theta)$. Theo quy tắc nhân của @sec:prb-rules, xác suất của cả tập là tích các xác suất riêng lẻ. Với $x$ liên tục, mỗi thừa số là một mật độ:
+Phần lớn các bộ dữ liệu chứa nhiều giá trị, không phải một số đếm. Lấy các giá trị độc lập $x_1$ đến $x_n$, mỗi giá trị có mật độ $f(x \mid \theta)$. Theo quy tắc nhân của @sec:prb-rules, xác suất của cả tập là tích các xác suất riêng lẻ. Với $x$ liên tục, mỗi thừa số là một mật độ:
 $$ L(\theta) = \prod_{i=1}^{n} f(x_i \mid \theta) . $$ {#eq:lik-product}
 Các thừa số $\mathrm{d}x_i$ biến mật độ thành xác suất không phụ thuộc $\theta$, nên ta bỏ chúng đi.
 

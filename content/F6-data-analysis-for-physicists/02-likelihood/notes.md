@@ -9,7 +9,7 @@ Least squares is older than the likelihood. Adrien-Marie Legendre published it i
 :::
 
 ::: note {for=history}
-Ronald Fisher proposed the method of this chapter as a student, in a paper of 1912 on fitting curves to frequencies [@aldrich1997]. He then spoke of the most probable values of the parameters. Over ten years he came to see that this was wrong, for the reason of @sec:lik-function. In 1922 he coined the word likelihood for a quantity that is not a probability [@fisher1922foundations]. The same paper set out the properties that make an estimate good, which Chapter 3 meets.
+Ronald Fisher proposed the method of this chapter as a student, in a paper of 1912 on fitting curves to frequencies [@aldrich1997]. He then spoke of the most probable values of the parameters. Over ten years he came to see that this was wrong, for the reason of @sec:lik-function. In 1921 he gave the quantity a name of its own, likelihood, because it is not a probability. His paper of 1922 built a general method on it [@fisher1922foundations]. That paper also set out the properties that make an estimate good, which Chapter 3 meets.
 :::
 
 ::: note {for=history}

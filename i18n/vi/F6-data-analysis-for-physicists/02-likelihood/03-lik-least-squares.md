@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu từ hàm hợp lí
 source: content/F6-data-analysis-for-physicists/02-likelihood/03-lik-least-squares.md
-source_hash: "7fe000ef"
+source_hash: "1eb4e44e"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -91,11 +91,11 @@ Trên các dải biên, ba quy tắc chênh nhau gần ba lần:
 | Khi bình phương Pearson | $b$ | 1,00 | 30 |
 | Hàm hợp lí Poisson | không cần | 0,467 | 14 |
 
-Cột cuối nhân $\hat b$ với 30 khoảng, và chỉ phép khớp Poisson trả lại đúng 14 sự kiện có thật. Khi bình phương Neyman bỏ 21 khoảng trống, nên nó chỉ khớp những khoảng tình cờ bắt được sự kiện. Khi bình phương Pearson bị khoảng có bốn sự kiện kéo lên, vì bình phương của nó được tính 16 lần.
+Cột cuối nhân $\hat b$ với 30 khoảng, và chỉ phép khớp Poisson trả lại đúng 14 sự kiện có thật. Khi bình phương Neyman bỏ 21 khoảng trống, nên nó chỉ khớp những khoảng tình cờ bắt được sự kiện. Khi bình phương Pearson bị khoảng có bốn sự kiện kéo lên, vì bình phương của 4 là 16.
 
 ## Thử các quy tắc trên dữ liệu mô phỏng
 
-Một tập dữ liệu có thể chỉ là tình cờ. Vì vậy phép kiểm thử rút 10 000 biểu đồ tần số 20 khoảng ở mỗi mức thật $b$ trong sáu mức. Nó khớp mỗi biểu đồ bằng ba quy tắc và lấy trung bình của $\hat b/b$:
+Một bộ dữ liệu có thể chỉ là tình cờ. Vì vậy phép kiểm thử rút 10 000 biểu đồ tần số 20 khoảng ở mỗi mức thật $b$ trong sáu mức. Nó khớp mỗi biểu đồ bằng ba quy tắc và lấy trung bình của $\hat b/b$:
 
 | $b$ thật | Neyman | Pearson | Poisson |
 | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ Vậy hãy khớp số đếm bằng hàm hợp lí Poisson, và chỉ tin một
 
 Hàm hợp lí Poisson cho giá trị tốt nhất của $b$, nhưng không cho biết một mức phẳng có khớp được hay không. Khi bình phương của @sec:gof-chi-square chỉ có phân bố đã biết khi mọi khoảng chứa nhiều số đếm. Với ít số đếm, việc kiểm định một phép khớp cần những công cụ khác, mà Chương 7 sẽ xây dựng.
 
-Bản thân mô hình Poisson cũng có thể thất bại. Nếu tốc độ trôi dần trong một lần chạy, các số đếm phân tán nhiều hơn mức phân bố Poisson cho phép. Ước lượng giá trị trung bình vẫn công bằng, nhưng độ bất định của nó ra quá nhỏ. Vẽ số đếm theo thời gian sẽ cho thấy sự trôi như vậy trước khi khớp.
+Bản thân mô hình Poisson cũng có thể thất bại. Nếu tốc độ trôi dần trong một lần chạy, các số đếm phân tán nhiều hơn mức phân bố Poisson cho phép. Ước lượng giá trị trung bình vẫn đúng về trung bình, nhưng độ bất định của nó ra quá nhỏ. Vẽ số đếm theo thời gian sẽ cho thấy sự trôi như vậy trước khi khớp.
 
 ::: check chk:lik-least-squares
 1. Các số đọc đều có độ bất định chuẩn 0,5. $-2\ln L$ liên hệ thế nào với tổng $S$ của @eq:lsq-sum?
