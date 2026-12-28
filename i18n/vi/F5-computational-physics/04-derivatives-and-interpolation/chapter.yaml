@@ -1,11 +1,11 @@
 source: content/F5-computational-physics/04-derivatives-and-interpolation/chapter.yaml
-source_hash: "3f39e56a"
+source_hash: "e00d5505"
 translator: agent
 reviewed_by: ""
 title: Đạo hàm và nội suy
 budget: 26  # the plan; set from the draft at the last part of the chapter (#390)
 concepts: []
-figures: [f5-04-opening, f5-04-secants, f5-04-vee, f5-04-richardson]
+figures: [f5-04-opening, f5-04-secants, f5-04-vee, f5-04-richardson, f5-04-runge, f5-04-sprint, f5-04-noise, f5-04-lab]
 sims: [drv-best-step]
-data: [berlin-2009-100m]
-sources: [graubner2011, taylor1715, richardson1911, higham2002, press2007, newman2013]
+data: [berlin-2009-100m, phone-push]
+sources: [graubner2011, taylor1715, richardson1911, higham2002, press2007, newman2013, runge1901, trefethen2019, schoenberg1946, savitzky1964]

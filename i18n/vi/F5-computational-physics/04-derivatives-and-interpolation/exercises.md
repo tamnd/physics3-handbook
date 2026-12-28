@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/04-derivatives-and-interpolation/exercises.md
-source_hash: "7e1929f3"
+source_hash: "22e60bd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,4 +40,28 @@ $$ \frac{f(x - 2k) - 8f(x - k) + 8f(x + k) - f(x + 2k)}{12k}. $$
 
 ::: exercise exr:drv-order-exp {level=2 kind=computation}
 (a) Sai phân trung tâm của $e^x$ tại 1 cho 2,722815; 2,719415 và 2,718565 ở các bước 0,1; 0,05 và 0,025. Tìm bậc từ @eq:drv-order. (b) Ước lượng sai số của giá trị cuối, và cho giá trị đã cải thiện. Nó cách $e$ bao xa? (c) Một chương trình lẽ ra tính sai phân trung tâm lại cho 2,858842; 2,787386 và 2,752545 ở cùng các bước. Bậc của nó là bao nhiêu, và lỗi có khả năng nằm ở đâu?
+:::
+
+## Nội suy
+
+::: exercise exr:drv-lagrange-three {level=1 kind=derivation}
+(a) Viết đa thức @eq:drv-lagrange đi qua ba điểm $(x - h, f(x - h))$, $(x, f(x))$ và $(x + h, f(x + h))$. Chứng minh rằng hệ số góc của nó tại $x$ là sai phân trung tâm @eq:drv-central, và đạo hàm cấp hai của nó là sai phân cấp hai @eq:drv-second. (b) Chứng minh rằng hệ số góc của đường thẳng qua hai điểm tại $x$ và $x + h$ là sai phân tiến. Như vậy mỗi sai phân của @sec:drv-differences là đạo hàm của một đa thức nội suy.
+:::
+
+::: exercise exr:drv-chebyshev-sine {level=2 kind=computation}
+(a) Chuyển các nút Chebyshev sang $[a; b]$ như trong @sec:drv-interpolation. Chứng minh rằng khi đó tích nút thỏa mãn $\lvert w(x) \rvert \le 2\big((b - a)/4\big)^{n+1}$. (b) Dùng @eq:drv-interp-error để chặn sai số của đa thức đi qua 11 nút Chebyshev của $\sin x$ trên $[0; \pi]$. (c) Cần bao nhiêu nút Chebyshev để cận này nhỏ hơn $10^{-12}$?
+:::
+
+::: exercise exr:drv-spline-decay {level=2 kind=derivation}
+Xét các nút cách đều và spline tự nhiên bằng 1 tại nút $j$ và bằng 0 tại mọi nút khác. (a) Chứng minh rằng @eq:drv-spline-system trở thành $m_{i-1} + 4m_i + m_{i+1} = 0$ tại mọi nút bên trong $i$ khác $j$ và hai nút kề nó. (b) Chứng minh rằng $m_i = C r^{\lvert i - j \rvert}$ là một nghiệm, với $r = -2 + \sqrt3$. Vì sao nghiệm kia của phương trình bậc hai theo $r$ không dùng được ở xa hai đầu? (c) Với hệ số góc tại 50 m, `ExampleSlopeWeights` cho các trọng số của các thời điểm tại 60, 70, 80 và 90 m. Chúng bằng 0,0804; $-0{,}0215$; 0,0057 và $-0{,}0014$ trên mét. So sánh tỉ số của các trọng số liên tiếp với $r$.
+:::
+
+## Đạo hàm của số liệu đo
+
+::: exercise exr:drv-line-window {level=2 kind=computation}
+Xét lò xo mô phỏng của @sec:drv-noisy-data, với $A = 0{,}1$ m, $\omega = 2\pi$ rad/s, $\sigma = 1$ mm và $h = 0{,}01$ s. (a) Với đường thẳng qua $2m + 1$ số đọc, nhiễu và sai số cắt cụt là độc lập. Hãy dự đoán sai số quân phương với $m = 2$, 4, 6 và 8 từ nhiễu của $\hat b$ và @eq:drv-line-bias. So sánh với kết quả của `ExampleLineSlope`. (b) Giá trị $m$ nào cho sai số dự đoán nhỏ nhất? (c) Nếu $\sigma$ bằng 0,5 mm thì cửa sổ tốt nhất rộng hơn hay hẹp hơn? Hãy tìm nó.
+:::
+
+::: exercise exr:drv-phone-sum {level=2 kind=data}
+Dùng các số đọc mô phỏng của bộ dữ liệu `phone-push`, hoặc bản ghi của chính bạn từ @sec:drv-phone-lab. (a) Từ gia tốc hãm $a_\mathrm{f} = 2{,}451$ m/s² của đoạn trượt, hãy tìm hệ số ma sát trượt, với độ bất định do nhiễu của các số đọc. (b) Trừ độ lệch không 0,0163 m/s² khỏi mười sáu số đọc tại 1,00 s; 1,01 s; ...; 1,15 s. Cộng các kết quả, mỗi kết quả nhân với 0,01 s. Tổng bằng 1,154 m/s. Giải thích vì sao nó ước lượng tốc độ tại 1,155 s. Từ đó tìm tốc độ tại 1,16 s, và so sánh với $v_\mathrm{p}$. (c) Tìm độ lệch chuẩn của tổng từ nhiễu $\sigma = 0{,}0314$ m/s². Vì sao một tổng các số đọc ít nhiễu hơn nhiều so với một hiệu của chúng?
 :::
