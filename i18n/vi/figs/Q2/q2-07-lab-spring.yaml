@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-07-lab-spring.py in Vietnamese.
+'$0.02$': '$0{,}02$'
+'$0.04$': '$0{,}04$'
+'$0.06$': '$0{,}06$'
+'$0.08$': '$0{,}08$'
+'The extension of the bond in picometres from 0 to 0.08 against l from 0 to 14. Fifteen dots rise faster and faster, from 0 at 0 and 0.0007 at 1 to 0.020 at 7 and 0.076 at 14.': 'Độ dãn của liên kết, tính bằng picômét từ 0 đến 0,08, theo l từ 0 đến 14. Mười lăm chấm đi lên càng lúc càng nhanh: từ 0 tại 0 và 0,0007 tại 1 đến 0,020 tại 7 và 0,076 tại 14.'

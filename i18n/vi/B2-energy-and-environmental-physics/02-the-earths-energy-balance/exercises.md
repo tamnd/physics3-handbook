@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B2-energy-and-environmental-physics/02-the-earths-energy-balance/exercises.md
-source_hash: "98e84af3"
+source_hash: "fff60040"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,34 @@ Một hành tinh có nửa ngày ở $\qty{300}{K}$ và nửa đêm ở $\qty{20
 
 ::: exercise exr:ebl-snowball (Trái Đất trắng) {level=3 kind=estimation}
 Giả sử băng phủ kín Trái Đất, làm suất phản chiếu của nó tăng lên 0,6, một giá trị mô hình. (a) Ước lượng nhiệt độ phát xạ của nó dưới Mặt Trời hiện nay. (b) Ước lượng Mặt Trời phải sáng lên bao nhiêu lần để đưa $T_\mathrm{e}$ về giá trị hiện nay. (c) Giải thích vì sao, một khi Trái Đất đã trắng, nó có thể vẫn trắng ngay cả khi Mặt Trời sáng lên một chút.
+:::
+
+## Các hành tinh, nhiệt dung và thí nghiệm
+
+::: exercise exr:ebl-depth (Ao, đất và biển) {level=1 kind=computation}
+Lấy $\lambda_\mathrm{c} = \qty{3.78}{W/(m^2 K)}$ và, với nước, $\rho c = \qty{4.18e6}{J/(m^3 K)}$. (a) Tìm nhiệt dung của khí hậu và thời gian hồi phục của một cái ao sâu $\qty{2}{m}$, tính bằng ngày. (b) Làm lại như vậy cho một lớp đại dương sâu $\qty{200}{m}$, tính bằng năm. (c) Trong một mùa, nhiệt đi vào đất ẩm sâu khoảng $\qty{1}{m}$. Lấy $\rho c = \qty{2.5e6}{J/(m^3 K)}$ cho đất, một giá trị mô hình, và tìm thời gian hồi phục của nó, tính bằng ngày. (d) Giải thích vì sao trong năm, đất liền nóng lên và nguội đi nhanh hơn biển.
+:::
+
+::: exercise exr:ebl-step-read (Đọc đáp ứng với một bước tăng) {level=2 kind=data}
+@fig:ebl-ex-step cho thấy một hành tinh mô hình nóng lên thế nào sau khi ánh nắng được hấp thụ tăng một bước $\Delta F = \qty{2.0}{W/m^2}$. Lớp xáo trộn của nó là nước, với $\rho c = \qty{4.18e6}{J/(m^3 K)}$. (a) Đọc từ hình độ nóng lên cuối cùng $\Delta T_\infty$ và thời gian hồi phục $\tau$. (b) Tìm $\lambda_\mathrm{c}$ của hành tinh. (c) Tìm nhiệt dung của khí hậu $c_\mathrm{a}$ của nó, và độ sâu của lớp xáo trộn. (d) So sánh $\lambda_\mathrm{c}$ với $\qty{3.78}{W/(m^2 K)}$ của vật đen ở $\qty{255.4}{K}$, và cho biết sự khác nhau đó có ý nghĩa gì với sự nóng lên.
+:::
+
+::: figure fig:ebl-ex-step {fig=b2-02-ex-step width=0.9}
+Sự nóng lên của một hành tinh mô hình sau khi ánh nắng được hấp thụ tăng $\qty{2.0}{W/m^2}$ tại $t = 0$. Đường cong tuân theo @eq:ebl-relax.
+:::
+
+::: exercise exr:ebl-relax-proof (Nghiệm của phương trình nóng lên) {level=2 kind=derivation}
+(a) Chứng minh rằng $\Delta T(t) = (\Delta F/\lambda_\mathrm{c})(1 - e^{-t/\tau})$ với $\tau = c_\mathrm{a}/\lambda_\mathrm{c}$ là nghiệm của $c_\mathrm{a}\,\mathrm{d}\Delta T/\mathrm{d}t = \Delta F - \lambda_\mathrm{c}\Delta T$ với $\Delta T(0) = 0$. (b) Chứng minh rằng độ dốc tại $t = 0$ là $\Delta F/c_\mathrm{a}$, nên không phụ thuộc vào $\lambda_\mathrm{c}$. (c) Chứng minh rằng một nửa độ nóng lên cuối cùng đạt được tại $t = \tau \ln 2$, và tìm thời gian này cho lớp xáo trộn $\qty{70}{m}$, với $\tau = \qty{2.46}{yr}$.
+:::
+
+::: exercise exr:ebl-ice (Lượng băng mà nhiệt đã làm tan) {level=2 kind=context}
+Từ 1971 tới 2020, Trái Đất nhận thêm $\qty{381}{ZJ}$, và khoảng 4 phần trăm trong số đó làm tan băng [@vonschuckmann2023]. (a) Tìm năng lượng đã làm tan băng. (b) Lấy nhiệt nóng chảy là $\qty{3.34e5}{J/kg}$, và tìm khối lượng băng ở $\qty{0}{°C}$ mà năng lượng này làm tan. (c) Tìm khối lượng trung bình tan ra mỗi năm. (d) Giả sử toàn bộ lượng băng này nằm trên đất liền. Lấy diện tích đại dương là $\qty{3.61e14}{m^2}$, một giá trị mô hình, và tìm mực nước biển dâng thêm bao nhiêu.
+:::
+
+::: exercise exr:ebl-hazy (Một buổi trưa có sương mù) {level=2 kind=data}
+Thí nghiệm của @sec:ebl-can-lab được làm lại vào giữa trưa một ngày có sương mù, với Mặt Trời ở cùng độ cao, $\qty{78.5}{°}$. Lon ngoài nắng nóng lên $\qty{0.260}{K/min}$ và lon trong bóng râm $\qty{0.045}{K/min}$. (a) Dùng @eq:ebl-can với các giá trị của thí nghiệm để tìm ánh nắng trực tiếp. (b) Lấy $S_\text{top} = \qty{1361}{W/m^2}$, và tìm tỉ phần $k$ mà một khối lượng không khí cho đi qua vào ngày này. (c) So sánh nó với $k = 0{,}72$ của ngày quang đãng trong bộ số liệu mẫu, và giải thích vì sao lon trong bóng râm nóng lên nhanh hơn vào ngày có sương mù.
+:::
+
+::: exercise exr:ebl-deep-ocean (Một kho chứa sâu hơn) {level=3 kind=estimation}
+Trái Đất nhận thêm khoảng $\qty{1}{W/m^2}$. (a) Ước lượng độ nóng lên trong mười năm nếu toàn bộ nhiệt này ở lại trong một lớp xáo trộn $\qty{70}{m}$ phủ khắp Trái Đất. (b) Ước lượng lại nếu nhiệt lan khắp $\qty{700}{m}$ trên cùng của đại dương. (c) Trong những năm này, bề mặt Trái Đất nóng lên khoảng $\qty{0.2}{K}$ mỗi thập kỉ, một giá trị làm tròn. Cho biết ước lượng nào gần hơn, và điều đó nói gì về nơi nhiệt đi tới.
 :::

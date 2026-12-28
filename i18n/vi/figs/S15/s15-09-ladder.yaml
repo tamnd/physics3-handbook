@@ -1,0 +1,9 @@
+# The labels of figs/S15/s15-09-ladder.py in Vietnamese.
+'$(L/2)\cos\theta$': '$(L/2)\cos\theta$'
+'$L\sin\theta$': '$L\sin\theta$'
+'$\theta$': '$\theta$'
+'$F_g$': '$F_g$'
+'$F_N$': '$F_N$'
+'$F_{f,s}$': '$F_{f,s}$'
+'$F_W$': '$F_W$'
+'A ladder by itself, leaning to the right at 70 degrees to the level, with a small circle and a dot at its foot that marks the axis. The angle between the ladder and a dashed level line from the foot is marked theta. Four arrows: from the middle of the ladder a long arrow points down, marked F g; from the foot a long arrow points up, marked F N; a short arrow along the level starts at the foot and points to the right, toward the wall, marked F f s; from the top a short arrow points to the left, away from the wall, marked F W. Below the foot, a double arrow from the foot to the dashed line of the weight is marked L over 2 times cos theta. On the right, an upright double arrow from the level of the foot to the dashed line of the wall push is marked L sin theta.': 'Riêng một cái thang, nghiêng sang phải một góc 70 độ so với phương ngang, có một vòng tròn nhỏ với dấu chấm ở chân thang đánh dấu trục quay. Góc giữa thang và một đường ngang nét đứt đi từ chân thang ghi theta. Bốn mũi tên: từ giữa thang, một mũi tên dài chỉ xuống, ghi F g; từ chân thang, một mũi tên dài chỉ lên, ghi F N; một mũi tên ngắn nằm ngang đi ra từ chân thang và chỉ sang phải, về phía tường, ghi F f s; từ đầu trên, một mũi tên ngắn chỉ sang trái, ra xa tường, ghi F W. Bên dưới chân thang, một mũi tên hai đầu từ chân thang tới đường nét đứt của trọng lượng ghi L chia 2 nhân cos theta. Bên phải, một mũi tên hai đầu thẳng đứng từ độ cao của chân thang tới đường nét đứt của lực đẩy của tường ghi L sin theta.'

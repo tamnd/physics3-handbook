@@ -1,0 +1,52 @@
+# Q1, chapter 13, fig:sch-shooting. The shooting method of eq:sch-shoot for an electron in a well 1 nm wide with
+# walls of 5 eV, stepped with h = 0.001 nm from x = -1 nm to x = 1.5 nm. The model gives end = psi(1.5 nm) in units
+# of the largest |psi| inside the well and the number of nodes inside the well. Checks: below and above the lowest
+# level (0.262 and 0.282 eV, as in the figure) the end shoots up and down; at 0.272 eV it dies away, and so near the
+# next levels of the same grid, 1.079, 2.383 and 4.068 eV, with 1, 2 and 3 nodes.
+inputs:
+  - key: E
+    label:
+      en: "Energy, <var>E</var> in eV"
+      vi: "Năng lượng, <var>E</var> tính bằng eV"
+    min: 0.05
+    max: 4.95
+    step: 0.001
+    start: 0.262
+readout:
+  - key: end
+    label:
+      en: "<var>ψ</var>(1.5 nm)/<var>ψ</var><sub>max</sub>"
+      vi: "<var>ψ</var>(1,5 nm)/<var>ψ</var><sub>max</sub>"
+    digits: 2
+  - key: nodes
+    label:
+      en: "nodes in the well"
+      vi: "số nút trong giếng"
+    digits: 0
+say:
+  up:
+    en: "The end shoots upwards, so the wave cannot be normalized and E is not a level. A level lies where the end turns over as E changes."
+    vi: "Đầu cuối của sóng vọt lên, nên sóng không chuẩn hoá được và E không phải là một mức. Mức nằm ở chỗ đầu cuối đổi chiều khi E thay đổi."
+  down:
+    en: "The end shoots downwards, so the wave cannot be normalized and E is not a level. A level lies where the end turns over as E changes."
+    vi: "Đầu cuối của sóng cắm xuống, nên sóng không chuẩn hoá được và E không phải là một mức. Mức nằm ở chỗ đầu cuối đổi chiều khi E thay đổi."
+  near:
+    en: "The wave dies away inside the right wall. E lies close to a level, and the number of nodes in the well is {nodes}."
+    vi: "Sóng tắt dần trong thành bên phải. E nằm gần một mức, và số nút trong giếng là {nodes}."
+checks:
+  - in: {}
+    out: {end: 8.150275566054887, nodes: 0, say: up}
+  - in: {E: 0.05}
+    out: {end: 155.3440578664966, nodes: 0, say: up}
+  - in: {E: 4.95}
+    out: {end: 6.1167728793945155, nodes: 4, say: up}
+  - in: {E: 0.272}
+    out: {end: 0.18629043025173242, nodes: 0, say: near}
+  - in: {E: 0.282}
+    out: {end: -7.5593310764048525, nodes: 0, say: down}
+  - in: {E: 1.079}
+    out: {end: -0.025073041321218563, nodes: 1, say: near}
+  - in: {E: 2.383}
+    out: {end: -0.007565758334795871, nodes: 2, say: near}
+  - in: {E: 4.068}
+    out: {end: 0.0029094543286196446, nodes: 3, say: near}

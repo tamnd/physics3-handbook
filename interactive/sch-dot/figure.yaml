@@ -1,0 +1,50 @@
+# Q1, chapter 13, fig:sch-dot-fit. A dot of cadmium selenide of diameter D. The model gives lyu, the first absorption
+# peak from the fit of Yu and co-workers, eq:sch-yu, solved for lambda; lbr, the peak of the sphere model of Brus; and
+# dE, the energy of the peak above the gap of 1.74 eV. Checks: ex:sch-dot-550 (3.04 nm, 550 nm, 0.514 eV above the
+# gap), the dots of 2.1 and 6.2 nm of the text (Brus 254 and 605 nm), and both ends of the slider.
+inputs:
+  - key: D
+    label:
+      en: "Diameter of the dot, <var>D</var> in nm"
+      vi: "Đường kính của chấm, <var>D</var> tính bằng nm"
+    min: 2.1
+    max: 6.9
+    step: 0.01
+    start: 3.04
+readout:
+  - key: lyu
+    label:
+      en: "<var>λ</var>, fit of Yu"
+      vi: "<var>λ</var>, đường khớp của Yu"
+    unit: "nm"
+    digits: 0
+  - key: lbr
+    label:
+      en: "<var>λ</var>, model of Brus"
+      vi: "<var>λ</var>, mô hình của Brus"
+    unit: "nm"
+    digits: 0
+  - key: dE
+    label:
+      en: "above the gap"
+      vi: "trên vùng cấm"
+    unit: "eV"
+    digits: 3
+say:
+  close:
+    en: "The sphere model gives {lbr} nm, within 5 percent of the fit to the measured dots, {lyu} nm."
+    vi: "Mô hình quả cầu cho {lbr} nm, lệch không quá 5 phần trăm so với đường khớp các chấm đo được, {lyu} nm."
+  miss:
+    en: "The sphere model gives {lbr} nm, more than 5 percent below the fit to the measured dots, {lyu} nm. The smaller the dot, the more the model overstates the confinement."
+    vi: "Mô hình quả cầu cho {lbr} nm, thấp hơn quá 5 phần trăm so với đường khớp các chấm đo được, {lyu} nm. Chấm càng nhỏ, mô hình càng phóng đại sự giam giữ."
+checks:
+  - in: {}
+    out: {lyu: 549.9844333551007, lbr: 388.1754235122815, dE: 0.5143219573843669, say: miss}
+  - in: {D: 2.1}
+    out: {lyu: 470.35186375550313, lbr: 253.52122066736416, dE: 0.8959882459751312, say: miss}
+  - in: {D: 6.9}
+    out: {lyu: 639.3558817194119, lbr: 625.2669054311093, say: close}
+  - in: {D: 6.2}
+    out: {lyu: 629.5012039973583, lbr: 604.8949568424105, say: close}
+  - in: {D: 5.5}
+    out: {lyu: 618.1702561596935, lbr: 578.0810675327366, say: miss}
