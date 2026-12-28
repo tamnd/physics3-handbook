@@ -23,7 +23,7 @@ readout:
   - key: time
     label:
       en: "time on your track"
-      vi: "thời gian trên đường ray của bạn"
+      vi: "thời gian trên máng của bạn"
     unit: "s"
     digits: 3
   - key: lag
@@ -35,10 +35,10 @@ readout:
 say:
   behind:
     en: "Computed by adding ds/v along the track. Your bead arrives after {time} s, {lag} ms after the bead on the cycloid, which takes 0.806 s."
-    vi: "Tính bằng cách cộng ds/v dọc theo đường ray. Hạt của bạn đến nơi sau {time} s, chậm {lag} ms so với hạt trên đường cycloid, vốn mất 0,806 s."
+    vi: "Tính bằng cách cộng ds/v dọc theo máng. Hạt của bạn đến nơi sau {time} s, chậm {lag} ms so với hạt trên đường cycloid, vốn mất 0,806 s."
   close:
     en: "Computed by adding ds/v along the track. Your track is only {lag} ms slower than the cycloid. No track of this family beats it: the best, p = 0.50 and a = 0.23, is 0.4 ms behind."
-    vi: "Tính bằng cách cộng ds/v dọc theo đường ray. Đường ray của bạn chỉ chậm hơn đường cycloid {lag} ms. Không đường nào trong họ này thắng được nó: đường tốt nhất, p = 0,50 và a = 0,23, vẫn chậm 0,4 ms."
+    vi: "Tính bằng cách cộng ds/v dọc theo máng. Máng của bạn chỉ chậm hơn đường cycloid {lag} ms. Không máng nào trong họ này thắng được nó: máng tốt nhất, p = 0,50 và a = 0,23, vẫn chậm 0,4 ms."
 # p = 1 is the parabola of fig:var-trials: a = 0, 0.25, 0.5 and 1 give 1.0096, 0.8625, 0.8302 and 0.8808 s, as in
 # section 1. The best of the family on the steps of the sliders is p = 0.50, a = 0.23; p = 0.4 starts nearly
 # straight down.

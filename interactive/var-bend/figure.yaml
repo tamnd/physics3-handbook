@@ -15,7 +15,7 @@ readout:
   - key: len
     label:
       en: "length of the track"
-      vi: "chiều dài đường ray"
+      vi: "chiều dài máng"
     unit: "m"
     digits: 4
   - key: dl
@@ -33,10 +33,10 @@ readout:
 say:
   straight:
     en: "Computed from the length integral. With no bend the track is the ramp, √5 = 2.2361 m, the shortest of all."
-    vi: "Tính từ tích phân độ dài. Khi không uốn, đường ray chính là mặt dốc, dài √5 = 2,2361 m, ngắn nhất trong mọi đường."
+    vi: "Tính từ tích phân độ dài. Khi không uốn, máng vẫn là máng thẳng, dài √5 = 2,2361 m, ngắn nhất trong mọi đường."
   bent:
     en: "Computed from the length integral. The bend adds {dl} mm, and the second variation gives {est} mm. Bend it twice as far and the extra length grows four times."
-    vi: "Tính từ tích phân độ dài. Chỗ uốn làm đường dài thêm {dl} mm, còn biến phân thứ hai cho {est} mm. Uốn gấp đôi thì phần dài thêm tăng gấp bốn."
+    vi: "Tính từ tích phân độ dài. Chỗ uốn làm máng dài thêm {dl} mm, còn biến phân thứ hai cho {est} mm. Uốn gấp đôi thì phần dài thêm tăng gấp bốn."
 # eps = 0.10 is the example; 0.20 its check, 35.3 mm both ways; -0.20 the same length as 0.20; 0.30 the largest
 # bend, where the estimate is 0.17 mm above the exact value.
 checks:
