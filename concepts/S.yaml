@@ -763,3 +763,33 @@
     en: [crumple zones]
   home: S15/06-impulse-and-crashes/03-imp-crashes
   prerequisites: [impulse-momentum-theorem]
+- id: closed-system
+  term:
+    en: closed system
+    vi: hệ kín
+  forms:
+    en: [closed systems]
+  home: S15/07-momentum-is-conserved/01-mom-two-carts
+  prerequisites: [system-and-surroundings, external-force-s14, net-force-s14]
+- id: conservation-of-momentum-s15
+  term:
+    en: conservation of momentum
+    vi: bảo toàn động lượng
+  home: S15/07-momentum-is-conserved/01-mom-two-carts
+  prerequisites: [momentum-s15, impulse-momentum-theorem, newtons-third-law-s14, closed-system]
+- id: inelastic-collision-s15
+  term:
+    en: inelastic collision
+    vi: va chạm không đàn hồi
+  forms:
+    en: [inelastic collisions]
+  home: S15/07-momentum-is-conserved/02-mom-sticky
+  prerequisites: [conservation-of-momentum-s15, kinetic-energy-s15]
+- id: perfectly-inelastic-collision-s15
+  term:
+    en: perfectly inelastic collision
+    vi: va chạm mềm
+  forms:
+    en: [perfectly inelastic collisions]
+  home: S15/07-momentum-is-conserved/02-mom-sticky
+  prerequisites: [inelastic-collision-s15]

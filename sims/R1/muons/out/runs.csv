@@ -1,0 +1,14 @@
+# muons -height 100 -rho 1.2 -above 0 -threshold 5 -rate 0.28 -runs 6 -minutes 30 -seed 3
+run,place,counts
+1,roof,532
+2,foot,504
+3,roof,503
+4,foot,540
+5,roof,488
+6,foot,534
+7,roof,535
+8,foot,486
+9,roof,491
+10,foot,515
+11,roof,501
+12,foot,520

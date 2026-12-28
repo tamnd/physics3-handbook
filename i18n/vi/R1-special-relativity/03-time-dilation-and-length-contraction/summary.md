@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/summary.md
-source_hash: "5c7777af"
+source_hash: "18a6c8c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,10 @@ reviewed_by: ""
 - Với toa tàu ngắn lại và các đồng hồ chạy chậm hơn của nó, độ trễ của các đồng hồ chuyển động đúng bằng $Lv/c^2$. Ở đây $L$ là độ dài của toa trong hệ quy chiếu của chính nó.
 - Với muon có $\gamma = 9$, độ cao \qty{1907}{m} của ngọn núi chỉ còn \qty{212}{m}, và muon đi qua nó trong \qty{0.711}{\micro s} theo thời gian của chính nó. Với muon năng lượng \qty{10}{GeV}, lớp không khí \qty{15}{km} chỉ dày \qty{158.5}{m}. Hệ quy chiếu của mặt đất và hệ quy chiếu của muon kể hai câu chuyện khác nhau nhưng cho cùng một số đếm.
 - Độ dài vuông góc với phương chuyển động không đổi. Một vật chuyển động bị dẹt lại theo phương chuyển động, và sự co độ dài không ép các nguyên tử lại gần nhau.
+- Một bức ảnh không phải là một phép đo. Nó được tạo bởi ánh sáng tới máy ảnh cùng một lúc, và ánh sáng từ những phần ở xa đã rời vật sớm hơn.
+- Một khối lập phương cạnh $L_0$ đi qua xa máy ảnh với tốc độ $\beta c$. Mặt gần của nó trông rộng $w_\mathrm{near} = L_0/\gamma$, còn mặt sau rộng $w_\mathrm{rear} = \beta L_0$. Đó là ảnh của một khối lập phương đứng yên bị xoay một góc $\alpha$, với $\sin\alpha = \beta$: phép xoay Terrell, tìm ra năm 1959. Đường viền của một quả cầu chuyển động vẫn là một đường tròn.
+- Hai máy dò chồng lên nhau chỉ đếm một muon khi cả hai cùng nháy. Chúng đếm luân phiên trên mái và dưới chân một tòa nhà cao \qty{100}{m}, và nhờ đó kiểm tra được sự giãn thời gian. Chương trình `sims/R1/muons` dự đoán tỉ số $R$ giữa tốc độ đếm dưới chân và tốc độ đếm trên mái. Nó cho 0,989 nếu có sự giãn thời gian và 0,818 nếu không có.
+- Sáu lần đo, mỗi lần 30 phút, ở mỗi chỗ cho $R = N_\mathrm{f}/N_\mathrm{r} = 3099/3050 = 1{,}016 \pm 0{,}026$. Kết quả này cách dự đoán có sự giãn thời gian 1,0 sai số và cách dự đoán không có sự giãn thời gian 7,6 sai số.
 
 ## Kí hiệu
 
@@ -29,3 +33,7 @@ reviewed_by: ""
 | $\tau_\mu$ | thời gian sống trung bình của muon đứng yên, \qty{2.197}{\micro s} | @sec:tdl-muons-cosmic |
 | $L_0$ | độ dài của thanh trong hệ quy chiếu mà nó đứng yên | @sec:tdl-length-contraction |
 | $L$ | độ dài của thanh trong một hệ quy chiếu mà nó chuyển động dọc theo chiều dài của nó | @sec:tdl-length-contraction |
+| $w_\mathrm{near}$, $w_\mathrm{rear}$ | bề rộng của mặt gần và mặt sau của một khối lập phương chuyển động trong ảnh | @sec:tdl-pictures |
+| $\alpha$ | góc mà một khối lập phương chuyển động trông như bị xoay đi | @sec:tdl-pictures |
+| $N_\mathrm{r}$, $N_\mathrm{f}$ | số muon đếm được trên mái và dưới chân tòa nhà | @sec:tdl-muon-lab |
+| $R$ | tỉ số giữa tốc độ đếm dưới chân và tốc độ đếm trên mái | @sec:tdl-muon-lab |

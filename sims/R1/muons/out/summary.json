@@ -1,0 +1,21 @@
+{
+  "height_m": 100,
+  "air_density_kg_m3": 1.2,
+  "air_column_g_cm2": 12,
+  "matter_above_the_foot_g_cm2": 0,
+  "threshold_MeV": 5,
+  "rate_on_the_roof_per_cm2_s": 0.013830894156063294,
+  "ratio_with_dilation": 0.9886604161568563,
+  "ratio_without_dilation": 0.8176926501421463,
+  "ratio_with_dilation_and_no_loss": 0.989141914418082,
+  "fraction_that_stops": 0.0003137385639529584,
+  "simulated_rate_on_the_roof_per_s": 0.28,
+  "minutes_per_run": 30,
+  "seed": 3,
+  "simulated_counts_on_the_roof": 3050,
+  "simulated_counts_at_the_foot": 3099,
+  "simulated_ratio": 1.0160655737704918,
+  "simulated_ratio_error": 0.025915719794168412,
+  "sigmas_from_dilation": 1.0574723693301482,
+  "sigmas_from_no_dilation": 7.654540379502929
+}

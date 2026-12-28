@@ -36,7 +36,7 @@ They sorted the muons by their range in lead, which measures their momentum. The
 
 ## Frisch and Smith on Mount Washington
 
-In 1963 David Frisch and James Smith of MIT made the test so plain that they filmed it for students [@frisch1963]. They carried one detector to the summit of Mount Washington in New Hampshire, then to the coast at Cambridge, Massachusetts. The vertical path between the two places was \qty{1907}{m}.
+In 1963 David Frisch and James Smith of MIT made the test so plain that they filmed it for students [@frisch1963]. They carried one detector (@fig:tdl-fs-setup) to the summit of Mount Washington in New Hampshire, then to the coast at Cambridge, Massachusetts. The vertical path between the two places was \qty{1907}{m}.
 
 ::: figure fig:tdl-fs-setup {fig=r1-03-fs-setup width=1}
 The detector of Frisch and Smith [@frisch1963]. (a) A block of plastic scintillator lies under a layer of iron. A muon that passes the iron with little energy left stops in the plastic and makes a flash. When it decays, the electron makes a second flash. (b) The time between the two flashes, on an oscilloscope. Only events with both flashes, a few microseconds apart, count as muons. On the summit the iron was \qty{2.5}{ft} thick, and at sea level \qty{1.5}{ft}.
@@ -80,7 +80,7 @@ The fraction of muons left after a fall from \qty{1907}{m}, against the height a
 
 ## A spread of energies
 
-Frisch and Smith chose one narrow band of speeds with the iron and the plastic. Real muons arrive with a wide spread of energies, from below \qty{1}{GeV} to far above \qty{100}{GeV}. A detector without the iron counts them all. The slow ones decay soon, and the fast ones survive a fall of many kilometres. So a simple counter on a mountain and one at its foot differ by far less than a factor of 13. They also differ because the air stops the slowest muons. To predict their ratio, add up @eq:tdl-decay-moving over the spectrum of energies, with the loss of energy in the air. The lab of this chapter does that, with a detector on two floors of a building.
+Frisch and Smith chose one narrow band of speeds with the iron and the plastic. Real muons arrive with a wide spread of energies, from below \qty{1}{GeV} to far above \qty{100}{GeV}. A detector without the iron counts them all. The slow ones decay soon, and the fast ones survive a fall of many kilometres. So a simple counter on a mountain and one at its foot differ by far less than a factor of 13. They also differ because the air stops the slowest muons. To predict their ratio, add up @eq:tdl-decay-moving over the spectrum of energies, with the loss of energy in the air. The lab of this chapter does that, with a detector on the roof of a tall building and on open ground at its foot (@sec:tdl-muon-lab).
 
 ::: check chk:tdl-muons
 1. What fraction of muons at rest is left after \qty{4.4}{\micro s}?
