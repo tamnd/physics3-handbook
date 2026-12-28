@@ -68,7 +68,7 @@ $$
 The components 2 and 3 do not change in this boost, so neither do the last two terms of @eq:fvc-scalar. Hence $A' \cdot B' = A \cdot B$. A turn of the space axes leaves $A^0$ and $B^0$ as they are and keeps the dot product of the space parts, as for any two arrows in space. Every Lorentz transformation is made of boosts and turns, so none of them changes the scalar product.
 :::
 
-For $A = B$ the derivation is the invariance of the interval, @der:std-interval, once more. The result also works the other way. The matrices that keep the scalar product of every pair of four-vectors are exactly the Lorentz transformations, and many books take this as their definition.
+For $A = B$ the derivation is the invariance of the interval, @der:std-interval, once more. The result also works the other way. The matrices that keep the scalar product of every pair of four-vectors are exactly the Lorentz transformations, once those that mirror space or reverse time are left out. Many books take this as their definition.
 
 Quantities that every frame agrees on have a name.
 

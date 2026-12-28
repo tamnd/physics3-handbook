@@ -1,7 +1,7 @@
 ---
 title: Mêtric Minkowski và tích vô hướng
 source: content/R1-special-relativity/07-four-vectors/02-fvc-scalar-product.md
-source_hash: "9e236cd7"
+source_hash: "7701930c"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$
 Các thành phần 2 và 3 không đổi trong phép chuyển hệ này, nên hai số hạng cuối của @eq:fvc-scalar cũng không đổi. Do đó $A' \cdot B' = A \cdot B$. Một phép quay các trục không gian giữ nguyên $A^0$ và $B^0$, và giữ nguyên tích vô hướng của các phần không gian, như với hai mũi tên bất kì trong không gian. Mọi phép biến đổi Lorentz đều tạo thành từ các phép chuyển hệ và các phép quay, nên không phép nào trong số đó làm thay đổi tích vô hướng.
 :::
 
-Với $A = B$, phép suy luận này lại cho ta tính bất biến của khoảng không thời gian, @der:std-interval. Kết quả này cũng đúng theo chiều ngược lại. Các ma trận giữ nguyên tích vô hướng của mọi cặp vectơ bốn chiều chính là các phép biến đổi Lorentz, và nhiều sách lấy điều này làm định nghĩa.
+Với $A = B$, phép suy luận này lại cho ta tính bất biến của khoảng không thời gian, @der:std-interval. Kết quả này cũng đúng theo chiều ngược lại. Các ma trận giữ nguyên tích vô hướng của mọi cặp vectơ bốn chiều chính là các phép biến đổi Lorentz, khi đã bỏ ra những ma trận lật gương không gian hoặc đảo chiều thời gian. Nhiều sách lấy điều này làm định nghĩa.
 
 Những đại lượng mà mọi hệ quy chiếu đều đồng ý có một cái tên.
 

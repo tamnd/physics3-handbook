@@ -4,6 +4,7 @@ e_0 = (0, 1) and e_1 = (1, 0) along the axes of S (ink); e'_0 to (0.75, 1.25) an
 of a frame at 0.6c (accent), mirror images of each other in the dashed ray of light. The upper hyperbola
 c^2t^2 - x^2 = 1 holds the tips of norm 1, the side hyperbola x^2 - c^2t^2 = 1 the tips of norm -1. A short dotted
 line touches the upper hyperbola at the tip of e'_0, parallel to e'_1 (Minkowski's radius normal to the tangent).
+The label of e'_0 sits above and left of its tip, clear of the hyperbola and of the dotted line.
 """
 
 from _r1_05 import axes_st, hyperbola_side, hyperbola_up, light, unboost
@@ -45,6 +46,6 @@ def orthogonal(c):
         c.path([(0.0, 0.0), q], color="accent", width=style.VECTOR, arrow="->")
     c.text((0.0, 0.5), "$e_0$", pos="left", gap=3)
     c.text((0.5, 0.0), "$e_1$", pos="below", gap=3)
-    c.text(E0P, "$e'_0$", pos="left", color="accent", gap=5)
+    c.text(E0P, "$e'_0$", pos="above left", color="accent", gap=3)
     c.text(E1P, "$e'_1$", pos="below right", color="accent", gap=3)
     c.point((0.0, 0.0), color="ink", r=2.2)

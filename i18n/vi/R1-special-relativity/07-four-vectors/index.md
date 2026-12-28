@@ -14,7 +14,7 @@ Một con tàu rời Trái Đất với tốc độ $0{,}8c$ và tới một hà
 
 Một hệ quy chiếu chuyển động với tốc độ $0{,}6c$ cho mỗi mũi tên các thành phần mới. Con tàu tới nơi sau 3,25 năm, ở cách 1,25 năm ánh sáng. Ánh sáng tới nơi sau 2 năm. Đèn hiệu lóe sáng nửa năm trước lúc khởi hành. Thời điểm, vị trí và cả thứ tự của các sự kiện đều đổi từ hệ quy chiếu này sang hệ quy chiếu khác. Thế nhưng với mỗi cặp, số $c^2\Delta t^2 - \Delta x^2$ vẫn như nhau trong cả hai hệ: 9, 0 và $-12$ năm bình phương.
 
-Một tấm bản đồ gợi ý cho ta điều đang diễn ra. Xoay tấm bản đồ thì thành phần hướng đông và thành phần hướng bắc của con đường nối hai thị trấn thay đổi. Con đường không đổi, và chiều dài của nó cũng không đổi. Một định luật viết cho con đường vẫn đúng dù tấm bản đồ xoay thế nào. Chương này làm điều tương tự cho không thời gian. Chương coi mũi tên nối hai sự kiện là một đối tượng duy nhất, một vectơ bốn chiều, mà các thành phần đổi từ hệ quy chiếu này sang hệ quy chiếu khác theo ma trận Lorentz. Chương tìm tích của hai vectơ bốn chiều mà mọi hệ quy chiếu đều đồng ý, và dựng vận tốc bốn chiều của một vật. Sau đó chương dựng xung lượng bốn chiều của một hạt, dùng sự bảo toàn của nó trong các phân rã và va chạm, và đo xung lượng từ vết của các hạt trong từ trường.
+Một tấm bản đồ gợi ý cho ta điều đang diễn ra. Xoay tấm bản đồ thì thành phần hướng đông và thành phần hướng bắc của con đường nối hai thị trấn thay đổi. Con đường không đổi, và chiều dài của nó cũng không đổi. Một định luật viết cho con đường vẫn đúng dù tấm bản đồ xoay thế nào. Chương này làm điều tương tự cho không thời gian. Chương coi mũi tên nối hai sự kiện là một đối tượng duy nhất, một vectơ bốn chiều, mà các thành phần đổi từ hệ quy chiếu này sang hệ quy chiếu khác theo ma trận Lorentz. Chương tìm tích của hai vectơ bốn chiều mà mọi hệ quy chiếu đều đồng ý, và dựng vận tốc bốn chiều của một vật. Sau đó chương dựng động lượng bốn chiều của một hạt, dùng sự bảo toàn của nó trong các phân rã và va chạm, và đo động lượng từ vết của các hạt trong từ trường.
 
 Chương dùng phép biến đổi Lorentz (@eq:lrt-boost) và ma trận của nó (@eq:lrt-matrix), phép cộng vận tốc (@eq:lrt-add-across), khoảng không thời gian (@eq:std-interval) và thời gian riêng dọc theo một đường vũ trụ (@eq:twn-proper-time).
 
@@ -22,13 +22,13 @@ Chương dùng phép biến đổi Lorentz (@eq:lrt-boost) và ma trận của n
 
 Học xong chương này, bạn có thể:
 
-- viết tọa độ của một sự kiện và độ dời giữa hai sự kiện dưới dạng vectơ bốn chiều, và tìm các thành phần của chúng trong một hệ quy chiếu khác bằng ma trận Lorentz;
+- viết tọa độ của một sự kiện và độ dịch chuyển giữa hai sự kiện dưới dạng vectơ bốn chiều, và tìm các thành phần của chúng trong một hệ quy chiếu khác bằng ma trận Lorentz;
 - tính tích vô hướng của hai vectơ bốn chiều bằng mêtric Minkowski, và phân loại các vectơ bốn chiều theo dấu của chuẩn;
 - phân biệt một đại lượng như nhau trong mọi hệ quy chiếu với một đại lượng được bảo toàn;
 - tìm vận tốc bốn chiều của một vật, chứng tỏ rằng chuẩn của nó bằng $c^2$ trong mọi hệ quy chiếu, và dùng nó để cộng vận tốc;
-- dựng xung lượng bốn chiều của một hạt, và dùng sự bảo toàn của nó trong các phân rã và va chạm;
+- dựng động lượng bốn chiều của một hạt, và dùng sự bảo toàn của nó trong các phân rã và va chạm;
 - dùng các bất biến của một cặp hạt để so sánh các hệ quy chiếu;
-- tìm xung lượng của một hạt mang điện từ bán kính vết của nó trong từ trường.
+- tìm động lượng của một hạt mang điện từ bán kính vết của nó trong từ trường.
 
 ## Bạn đã sẵn sàng chưa?
 
