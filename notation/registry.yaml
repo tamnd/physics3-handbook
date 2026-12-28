@@ -9238,6 +9238,9 @@ symbols:
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the constant term of the parabola through the dips'
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the height of the amplitude spectrum of a ring'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -12068,6 +12071,11 @@ symbols:
   - latex: '\gamma_u'
     macro: '\gamma_u'
     meaning: 'the Lorentz factor of a body that moves at the speed $u$'
+    volume: R1
+  - latex: 'P^\mu'
+    macro: 'P^\mu'
+    meaning: 'the four-momentum of a particle, $mU^\mu = (E/c, \mathbf{p})$'
+    concept: four-momentum
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'

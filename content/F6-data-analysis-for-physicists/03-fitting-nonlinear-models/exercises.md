@@ -59,3 +59,43 @@ Someone fits Eckerle4 with the uncertainty $u = 0.001$ on every reading. The sum
 ::: exercise exr:nlf-runs {level=3 kind=computation}
 Of the 35 residuals of Eckerle4, 28 are positive and 7 negative, and they form 7 runs. (a) Find the expected number of runs with @eq:gof-runs. (b) For signs in random order the variance of the number of runs is $2n_+n_-(2n_+n_- - n)/[n^2(n-1)]$, with $n = n_+ + n_-$. How many standard deviations below its expected value is the number of runs? (c) The first 14 residuals, from 400 to 444 nm, are all positive. What does that say about the shape of the line, compared with a Gaussian?
 :::
+
+## Local minima and flat valleys
+
+::: exercise exr:nlf-profile {level=2 kind=derivation}
+Hold $f$ fixed in the damped sine of @eq:nlf-ring and write $g_i = e^{-t_i}\cos(2\pi f t_i)$, so that the model is $A g_i$. All readings have the same $u$. (a) Show that the best $A$ is $\hat A(f) = \sum_i y_i g_i / \sum_i g_i^2$. (b) Show that the profile is
+$$ \chi^2(f) = \frac{1}{u^2} \left[ \sum_i y_i^2 - \frac{\left( \sum_i y_i g_i \right)^2}{\sum_i g_i^2} \right] . $$
+(c) The first term is $\chi^2$ with $A = 0$, 2455.2 for the simulated ring. Explain why the profile stays a little below that value far from 2 Hz, and why its dips there cannot fall much lower.
+:::
+
+::: exercise exr:nlf-sign-count {level=1 kind=computation}
+The readings of the simulated ring change sign 8 times in the first 2 s, and 16 times in all 3 s. (a) What frequency does each count give, if a cosine at $f$ changes sign $2f$ times each second? (b) The true wave changes sign 12 times in 3 s. Where do the 4 extra changes come from? Compare $e^{-t}$ with $u = 0.05$ near $t = 3$ s. (c) Into which valley of @sec:nlf-traps does each estimate lead LM?
+:::
+
+::: exercise exr:nlf-mgh09-pole {level=2 kind=computation}
+The false minimum of MGH09 is $\mathbf{b} = (0.2254, -0.4148, -0.0245, -0.1780)$, and the readings at $x = 0.25$ and 0.5 are 0.0844 and 0.1600. (a) Find where the curve of @eq:nlf-mgh09 is zero and where it has a pole, for $x > 0$. (b) Evaluate the false curve at $x = 0.25$, 0.43 and 0.5. Compare with the readings and with the certified curve, which gives 0.0928 and 0.1489 at 0.25 and 0.5. (c) Which of the rules of @sec:nlf-traps would have caught this fit?
+:::
+
+## Certified answers
+
+::: exercise exr:nlf-misra-start {level=1 kind=context}
+Choose a start for Misra1a from the readings, as in @ex:nlf-misra. (a) The first reading is $y = 10.07$ at $x = 77.6$. Use $1 - e^{-b_2 x} \approx b_2 x$ to estimate $b_1 b_2$. (b) The readings still rise at $x = 760$, where $y = 81.78$. Take $b_1 = 250$ and find $b_2$ from (a). Compare with the second start of NIST, $(250, 5 \times 10^{-4})$. (c) LM needs 5 steps from the second start and 37 from the first. What does that say about a start taken from the readings?
+:::
+
+::: exercise exr:nlf-half-digits {level=3 kind=derivation}
+Near its minimum, the sum of squares of Misra1a, with $b_2$ at its best for each $b_1$, is $S(b_1) = S_\mathrm{min} + (b_1 - \hat b_1)^2/\sigma_1^2$, where $\sigma_1$ is the standard deviation of $b_1$ for $u = 1$. Here $S_\mathrm{min} = 0.12455$. (a) The certified standard deviation of $b_1$, 2.707, is scaled by $s = 0.1019$. Find $\sigma_1$. (b) The computer rounds $S$ to about $10^{-16}$ of its size. How far can $b_1$ move before $S$ changes by more than that? How many digits of $b_1 = 238.94$ is that? (c) Compare with the 9.6 digits of LM, and explain why Gauss-Newton, which solves $\mathsf{J}^\mathsf{T}\mathsf{J}\,\delta = \mathsf{J}^\mathsf{T}\mathbf{r}$ without comparing sums, can do better.
+:::
+
+## Lab: the ring of a glass
+
+::: exercise exr:nlf-glass-q {level=1 kind=computation}
+The fit of the held glass gives $f_0 = 783.85 \pm 0.049$ Hz and $\Gamma = 12.20 \pm 0.105$ Hz, with a correlation close to 0. (a) Find $Q$ and $u(Q)$ with @eq:cov-law. (b) Find $\tau = 1/(\pi\Gamma)$ and $u(\tau)$. (c) The simulation used $Q = 65.3$ and $\tau = 26.5$ ms. How many standard uncertainties away are the fitted values?
+:::
+
+::: exercise exr:nlf-block {level=2 kind=context}
+A phone takes a block of $N$ samples at 48 000 samples per second. The block lasts $N/48\,000$ s, and its bins lie $48\,000/N$ Hz apart. (a) The glass on its stem has $\Gamma = 0.80$ Hz. How long a block puts five bins within $\Gamma$, and how many samples is that? (b) The ring of that glass has $\tau = 0.398$ s. By what factor has its amplitude fallen at the end of such a block, and what fills most of the block? (c) Explain why a fit of the ring in time suits this glass better than a fit of its spectrum.
+:::
+
+::: exercise exr:nlf-exact-line {level=3 kind=derivation}
+The spectrum of the whole ring is $a(f) = a_0\Gamma f_0/\sqrt{D}$ with $D = (f_0^2 + \Gamma^2/4 - f^2)^2 + \Gamma^2 f^2$ (@sec:nlf-resonance-lab). (a) For $f$ close to $f_0$ and $\Gamma \ll f_0$, write $f_0^2 - f^2 \approx 2f_0(f_0 - f)$ and $\Gamma^2 f^2 \approx \Gamma^2 f_0^2$. Show that $a(f)$ becomes @eq:nlf-line. (b) Show that the top of the exact form lies at $f = \sqrt{f_0^2 - \Gamma^2/4}$. How far below $f_0$ is that for the held glass, $f_0 = 784$ Hz and $\Gamma = 12$ Hz? (c) The fit of @eq:nlf-line to the noiseless spectrum puts the centre 0.08 Hz low. Is the shift of the top enough to explain that?
+:::

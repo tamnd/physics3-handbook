@@ -5,9 +5,12 @@
 package nlfit
 
 import (
+	"encoding/csv"
 	"errors"
 	"math"
 	"math/rand/v2"
+	"os"
+	"strconv"
 )
 
 // region model
@@ -304,6 +307,89 @@ func Eckerle4(x float64, b []float64) float64 {
 }
 
 // endregion
+
+// region nist
+// Misra1a is the model of the NIST problem Misra1a, a rise to the level
+// b1 at the rate b2: b1 (1 - exp(-b2 x)).
+func Misra1a(x float64, b []float64) float64 { return b[0] * (1 - math.Exp(-b[1]*x)) }
+
+// Thurber is the model of the NIST problem Thurber, a ratio of two
+// cubics: (b1 + b2 x + b3 x^2 + b4 x^3) / (1 + b5 x + b6 x^2 + b7 x^3).
+func Thurber(x float64, b []float64) float64 {
+	return (b[0] + b[1]*x + b[2]*x*x + b[3]*x*x*x) / (1 + b[4]*x + b[5]*x*x + b[6]*x*x*x)
+}
+
+// MGH09 is the model of the NIST problem MGH09, a ratio of two
+// quadratics: b1 (x^2 + b2 x) / (x^2 + b3 x + b4).
+func MGH09(x float64, b []float64) float64 {
+	return b[0] * (x*x + x*b[1]) / (x*x + x*b[2] + b[3])
+}
+
+// endregion
+
+// region digits
+// Digits returns the number of significant digits that v shares with the
+// certified value c: the log relative error -log10(|v - c| / |c|) that
+// NIST uses, between 0 and 11, the digits that NIST prints.
+func Digits(v, c float64) float64 {
+	if v == c {
+		return 11
+	}
+	return math.Max(0, math.Min(11, -math.Log10(math.Abs(v-c)/math.Abs(c))))
+}
+
+// endregion
+
+// region ring
+// Ring is A exp(-t) cos(2 pi f t) with p = (A, f): a damped sine whose
+// decay time, 1 s, and phase, 0, are known. With two parameters its
+// chi-square is a map that can be drawn.
+func Ring(t float64, p []float64) float64 {
+	return p[0] * math.Exp(-t) * math.Cos(2*math.Pi*p[1]*t)
+}
+
+// endregion
+
+// region line
+// Line is the amplitude spectrum of a ring near its peak,
+// a0 / sqrt(1 + (2(f - f0)/Gamma)^2) with p = (a0, f0, Gamma): the square
+// root of the resonance curve Lorentz with the height H = a0^2.
+func Line(f float64, p []float64) float64 {
+	z := 2 * (f - p[1]) / p[2]
+	return p[0] / math.Sqrt(1+z*z)
+}
+
+// endregion
+
+// ReadCSV reads the first two columns of a CSV file with one line of
+// header, as x and y, and keeps the rows with lo <= x <= hi. The readings
+// have no stated uncertainty, so U is nil.
+func ReadCSV(path string, lo, hi float64) (Data, error) {
+	f, err := os.Open(path)
+	if err != nil {
+		return Data{}, err
+	}
+	defer f.Close()
+	rows, err := csv.NewReader(f).ReadAll()
+	if err != nil {
+		return Data{}, err
+	}
+	var d Data
+	for _, r := range rows[1:] {
+		x, err := strconv.ParseFloat(r[0], 64)
+		if err != nil {
+			return Data{}, err
+		}
+		y, err := strconv.ParseFloat(r[1], 64)
+		if err != nil {
+			return Data{}, err
+		}
+		if x >= lo && x <= hi {
+			d.X, d.Y = append(d.X, x), append(d.Y, y)
+		}
+	}
+	return d, nil
+}
 
 // Simulate returns readings of the model f at the points x with the
 // parameters p, each with a Gaussian error of standard deviation u.

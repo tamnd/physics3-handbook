@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.35pt" height="147.24pt" viewBox="0 0 362.35 147.24">
 <!-- figure f6-03-residuals from figs/F6/f6-03-residuals.py, function residuals; fig:nlf-residuals -->
-<metadata id="m3-figure">{"name": "f6-03-residuals", "source": "figs/F6/f6-03-residuals.py", "function": "residuals", "labels": ["fig:nlf-residuals"], "sha256": "1125e9289ed457f8187e8137742e9b74168200f55930580db7751037abbdbad8", "alt": "Two graphs of residuals. (a) Against frequency from 860 to 900 Hz, 41 dots scatter on both sides of zero, mostly between -1 and 1, without any pattern. (b) Against wavelength from 400 to 500 nm, 35 dots in thousandths, with a light band from -6.8 to 6.8: the dots on the left rise from zero to 10 and stay above zero up to 444 nm, then swing between -15 and 18 near the peak, then come back to small positive values on the right."}</metadata>
+<metadata id="m3-figure">{"name": "f6-03-residuals", "source": "figs/F6/f6-03-residuals.py", "function": "residuals", "labels": ["fig:nlf-residuals"], "sha256": "df327c828230da50550d6957396c4b04b31fc75abc652dd79334ef5474cabf16", "alt": "Two graphs of residuals. (a) Against frequency from 860 to 900 Hz, 41 dots scatter on both sides of zero, mostly between -1 and 1, without any pattern. (b) Against wavelength from 400 to 500 nm, 35 dots in thousandths, with a light band from -6.8 to 6.8: the dots on the left rise from zero to 10 and stay above zero up to 444 nm, then swing between -15 and 18 near the peak, then come back to small positive values on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -51,6 +51,9 @@
 </g>
 <g id="glyph-1-5">
 <path d="M 0.53 -2.55 C 0.42 -2.44 0.42 -2.2 0.53 -2.09 L 5.25 -2.09 C 5.36 -2.2 5.36 -2.44 5.25 -2.55 Z M 0.53 -2.55 "/>
+</g>
+<g id="glyph-1-6">
+<path d="M 3.81 -2.59 C 3.81 -2.84 3.77 -3.16 3.64 -3.34 C 3.78 -3.47 4 -3.56 4.06 -3.56 C 4.14 -3.56 4.17 -3.52 4.19 -3.47 C 4.23 -3.41 4.3 -3.31 4.44 -3.31 C 4.61 -3.31 4.72 -3.44 4.72 -3.61 C 4.72 -3.78 4.58 -3.92 4.38 -3.92 C 4.14 -3.92 3.8 -3.83 3.48 -3.55 C 3.3 -3.78 3 -3.92 2.61 -3.92 C 1.61 -3.92 1.22 -3.23 1.22 -2.53 C 1.22 -2.12 1.39 -1.75 1.62 -1.47 C 1.41 -1.23 1.16 -0.81 1.16 -0.5 C 1.16 -0.41 1.16 -0.2 1.39 -0.08 C 0.91 0.19 0.17 0.67 0.17 1.22 C 0.17 1.94 1.17 2.12 1.89 2.12 C 3.11 2.12 3.92 1.78 3.92 0.89 C 3.92 0.31 3.5 0.02 3.02 -0.12 C 2.3 -0.34 1.66 -0.36 1.66 -0.78 C 1.66 -0.97 1.78 -1.17 1.86 -1.33 C 2 -1.23 2.22 -1.17 2.47 -1.17 C 3.23 -1.17 3.81 -1.72 3.81 -2.59 Z M 1.55 0.03 C 1.72 0.06 2.34 0.27 2.62 0.39 C 3.12 0.62 3.34 0.83 3.34 1.14 C 3.34 1.47 3.05 1.83 2.25 1.83 C 1.27 1.83 0.78 1.5 0.78 1.02 C 0.78 0.58 1.33 0.19 1.55 0.03 Z M 3.16 -2.59 C 3.16 -2.05 3.05 -1.45 2.5 -1.45 C 1.97 -1.45 1.88 -2.09 1.88 -2.52 C 1.88 -3.16 1.98 -3.66 2.58 -3.66 C 2.97 -3.66 3.16 -3.2 3.16 -2.59 Z M 3.16 -2.59 "/>
 </g>
 <g id="glyph-2-0">
 <path d="M 5.52 -1.09 L 5.52 -4.67 C 5.52 -5.41 5.67 -5.45 6.3 -5.48 C 6.34 -5.53 6.34 -5.72 6.3 -5.77 C 5.92 -5.77 5.47 -5.75 5.12 -5.75 C 4.8 -5.75 4.38 -5.77 3.98 -5.77 C 3.92 -5.72 3.92 -5.53 3.98 -5.48 C 4.61 -5.45 4.75 -5.41 4.75 -4.67 L 4.75 -3.23 L 1.7 -3.23 L 1.7 -4.67 C 1.7 -5.41 1.86 -5.45 2.48 -5.48 C 2.53 -5.53 2.53 -5.72 2.48 -5.77 C 2.14 -5.77 1.78 -5.75 1.33 -5.75 C 0.88 -5.75 0.52 -5.77 0.17 -5.77 C 0.11 -5.72 0.11 -5.53 0.17 -5.48 C 0.8 -5.45 0.95 -5.41 0.95 -4.67 L 0.95 -1.09 C 0.95 -0.34 0.8 -0.3 0.17 -0.28 C 0.11 -0.22 0.11 -0.03 0.17 0.02 C 0.56 0.02 0.98 0 1.33 0 C 1.66 0 2.09 0.02 2.48 0.02 C 2.53 -0.03 2.53 -0.22 2.48 -0.28 C 1.86 -0.3 1.7 -0.34 1.7 -1.09 L 1.7 -2.86 L 4.75 -2.86 L 4.75 -1.09 C 4.75 -0.34 4.61 -0.3 3.98 -0.28 C 3.92 -0.22 3.92 -0.03 3.98 0.02 C 4.38 0.02 4.81 0 5.14 0 C 5.47 0 5.89 0.02 6.3 0.02 C 6.34 -0.03 6.34 -0.22 6.3 -0.28 C 5.67 -0.3 5.52 -0.34 5.52 -1.09 Z M 5.52 -1.09 "/>
@@ -366,23 +369,23 @@
 <use xlink:href="#glyph-1-5" x="245.379" y="10.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="253.14" y="10.444"/>
+<use xlink:href="#glyph-1-6" x="253.14" y="10.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="260.874" y="10.444"/>
+<use xlink:href="#glyph-1-1" x="260.517" y="10.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="264.052" y="10.444"/>
-<use xlink:href="#glyph-2-14" x="268.2" y="10.444"/>
+<use xlink:href="#glyph-2-13" x="263.695" y="10.444"/>
+<use xlink:href="#glyph-2-14" x="267.843" y="10.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="272.348" y="7.098"/>
+<use xlink:href="#glyph-3-0" x="271.991" y="7.098"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="276.201" y="7.098"/>
+<use xlink:href="#glyph-4-0" x="275.844" y="7.098"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="279.462" y="10.444"/>
+<use xlink:href="#glyph-1-2" x="279.105" y="10.444"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-15" x="261.622" y="122.141"/>
