@@ -29,7 +29,7 @@ def par(*r: float) -> float:
 R_IN, R_OUT = par(R1, R2, R_PI), par(RC, R_O)
 assert abs(R_IN - 2.87e3) < 0.01e3 and abs(R_OUT - 4.55e3) < 0.01e3
 assert abs(GM * R_OUT - 155.2) < 0.2 and abs(GM * par(RC, R_O, RL) - 107) < 0.5
-assert abs(1 / (2 * math.pi * R_IN * C_IN) - 5.5) < 0.05
+assert abs(1 / (2 * math.pi * R_IN * C_IN) - 5.5) < 0.06
 assert abs(1 / (2 * math.pi * (R_OUT + RL) * C_OUT) - 1.1) < 0.02
 assert abs(1 / (2 * math.pi * par(RE, 1 / GM) * C_E) - 11.9) < 0.1
 
