@@ -103,7 +103,7 @@ A round mirror of radius $R = \qty{1.0}{m}$ has two points $A$ and $B$ on a diam
 :::
 
 ::: figure fig:var-exr-mirror {fig=f4-13-exr-mirror width=0.6}
-A round mirror of radius \qty{1.0}{m} with $A$ and $B$ on a diameter, \qty{0.50}{m} from the centre on either side. The path through the top point $P$ (accent), at $\varphi = 90^\circ$, is \qty{2.236}{m} long and obeys the law of reflection. A neighbouring path through a point at $\varphi = 60^\circ$ (ink) is shorter, \qty{2.189}{m}.
+A round mirror of radius \qty{1.0}{m} with $A$ and $B$ on a diameter, \qty{0.50}{m} from the centre on either side. The path through the top point $P$ (accent), at $\varphi = 90^\circ$, is \qty{2.236}{m} long and obeys the law of reflection. A neighbouring path through a point at $\varphi = 60^\circ$ (ink) is shorter, \qty{2.189}{m}. The dashed ellipse with foci $A$ and $B$ through $P$ lies outside the mirror on either side of $P$.
 :::
 
 ::: exercise exr:var-bernoulli-layers {level=2 kind=computation}
@@ -111,7 +111,7 @@ A round mirror of radius \qty{1.0}{m} with $A$ and $B$ on a diameter, \qty{0.50}
 :::
 
 ::: exercise exr:var-crouch {level=1 kind=computation}
-In the mirage of @fig:var-mirage, (a) show that the angle of the ray that just touches the road, $\sqrt{2\Delta n}$, does not depend on the thickness of the hot layer. (b) A child whose eyes are \qty{0.50}{m} up looks along the same road. Where does the wet patch begin for the child? (c) Why does the patch come nearer when you crouch?
+In the mirage of @fig:var-mirage, (a) show that the angle of the ray that grazes the road, $\sqrt{2\Delta n}$, does not depend on the thickness of the hot layer. (b) A child whose eyes are \qty{0.50}{m} up looks along the same road. Where does the wet patch begin for the child? (c) Why does the patch come nearer when you crouch?
 :::
 
 ::: exercise exr:var-horizon {level=3 kind=computation}

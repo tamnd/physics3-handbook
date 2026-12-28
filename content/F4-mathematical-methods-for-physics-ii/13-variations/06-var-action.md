@@ -36,6 +36,6 @@ Hamilton came to mechanics from the optics of rays, and the two fit closely. In 
 
 ::: check chk:var-action
 1. A body of mass $m$ on a spring of stiffness $k$ has $L = \tfrac12 m\dot x^2 - \tfrac12 kx^2$. Find its Euler-Lagrange equation and its first integral.
-2. Why does the steady turning $\theta = 0.50\,t/t_1$ give a larger action than the true motion?
-3. For what time $t_1$ does the action of the small swings of a pendulum of \qty{0.25}{m} stop being a minimum?
+2. Explain why the steady turning $\theta = 0.50\,t/t_1$ gives a larger action than the true motion.
+3. Find the time $t_1$ at which the action of the small swings of a pendulum of \qty{0.25}{m} stops being a minimum.
 :::

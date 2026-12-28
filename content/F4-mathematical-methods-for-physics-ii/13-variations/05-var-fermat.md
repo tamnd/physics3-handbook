@@ -28,10 +28,10 @@ with $\theta_1$ and $\theta_2$ the angles of the two pieces from the upright lin
 *Estimate.* The straight line from the lamp to the pebble meets the surface at $x = Da/(a + b) = \qty{0.90}{m}$. Light is slower in the water, so the ray should enter farther along, to make its path in the water shorter.
 
 *Solution.* Halving the interval from $x = 0$ to $x = D$ on the sign of $\mathrm{d}T/\mathrm{d}x$ gives $x = \qty{1.047}{m}$. The piece in the air is \qty{1.592}{m} long and makes $\theta_1 = 41.1^\circ$ with the upright line. The piece in the water is \qty{0.920}{m} long and makes $\theta_2 = 29.5^\circ$. The time is
-$$ T = \frac{1.592\ \unit{m} + 1.333\times 0.920\ \unit{m}}{\qty{3.00e8}{m/s}} = \qty{9.400}{ns} . $$
+$$ T = \frac{1.592\ \unit{m} + 1.333\times 0.920\ \unit{m}}{\qty{2.998e8}{m/s}} = \qty{9.400}{ns} . $$
 The straight line takes \qty{9.450}{ns}, \qty{50}{ps} longer.
 
-*Check.* $n_1\sin\theta_1 = 0.657$ and $n_2\sin\theta_2 = 1.333\times 0.493 = 0.657$, so Snell's law holds. The ray enters \qty{15}{cm} beyond the straight line, as the estimate said. Moving the entry point by \qty{5}{cm} from the best place changes the time by only \qty{6}{fs}: a change of the first order in the path gives a change of the second order in the time.
+*Check.* $n_1\sin\theta_1 = 0.657$ and $n_2\sin\theta_2 = 1.333\times 0.493 = 0.657$, so Snell's law holds. The ray enters \qty{15}{cm} beyond the straight line, as the estimate said. Moving the entry point by \qty{5}{cm} from the best place changes the time by only \qty{6}{ps}. A change of the first order in the path gives a change of the second order in the time.
 :::
 
 ::: figure fig:var-snell {fig=f4-13-snell width=1}
@@ -54,20 +54,20 @@ Johann Bernoulli's way to the brachistochrone. The fall is cut into eight layers
 
 ## A mirage over a hot road
 
-On a sunny day the road ahead looks wet, and the wet patch moves away as you drive. The air just above the asphalt is hot, so its density and its index are lower than in the air above. Take the air touching the road at \qty{45}{°C} and the air above a layer \qty{20}{cm} thick at \qty{25}{°C}. The index of air is $1 + 2.93\times 10^{-4}$ at \qty{0}{°C}, and $n - 1$ goes as the density, as $1/T$ at a fixed pressure. That gives $n - 1 = 2.684\times 10^{-4}$ above the layer and $2.516\times 10^{-4}$ at the road, a difference of only $\Delta n = 1.69\times 10^{-5}$.
+On a sunny day the road ahead looks wet, and the wet patch moves away as you drive. The air right above the asphalt is hot, so its density and its index are lower than in the air above. Take the air touching the road at \qty{45}{°C} and the air above a layer \qty{20}{cm} thick at \qty{25}{°C}. The index of air is $1 + 2.93\times 10^{-4}$ at \qty{0}{°C}, and $n - 1$ goes as the density, as $1/T$ at a fixed pressure. That gives $n - 1 = 2.684\times 10^{-4}$ above the layer and $2.516\times 10^{-4}$ at the road, a difference of only $\Delta n = 1.69\times 10^{-5}$.
 
 Let $n^2$ grow in proportion to the height across the layer, from $n_\text{road}^2$ at the road to $n_\text{top}^2$ at its top. Square @eq:var-ray-layers as $n^2 = C^2(1 + y'^2)$ and take $\mathrm{d}/\mathrm{d}x$ of both sides:
 $$ \frac{\mathrm{d}(n^2)}{\mathrm{d}y}\,y' = 2C^2y'y'' , \qquad y'' = \frac{n_\text{top}^2 - n_\text{road}^2}{2hC^2} \approx \frac{\Delta n}{h} . $$ {#eq:var-mirage-parabola}
 The bend is the same everywhere in the layer, so every ray in it is a parabola, like the path of a ball thrown in the air. For the road $y'' = \qty{8.4e-5}{m^{-1}}$, a curve of radius \qty{11.9}{km}.
 
-A ray that turns back up just as it touches the road meets the top of the layer \qty{68.9}{m} from its lowest point, at the slope $\sqrt{2\Delta n} = \qty{5.81e-3}{rad}$, or $0.333^\circ$. Any ray that comes down more gently turns above the road and goes back up to the sky. From an eye \qty{1.5}{m} up, a ray at $0.333^\circ$ below the level reaches the layer after \qty{224}{m}, so the wet patch begins about \qty{290}{m} ahead (@fig:var-mirage). What looks like water is the sky, seen along rays that turned in the layer. E3, Chapter 2, meets the same mirage by cutting the air into thin flat layers.
+A ray that grazes the road and turns back up there meets the top of the layer \qty{68.9}{m} from its lowest point, at the slope $\sqrt{2\Delta n} = \qty{5.81e-3}{rad}$, or $0.333^\circ$. Any ray that comes down more gently turns above the road and goes back up to the sky. From an eye \qty{1.5}{m} up, a ray at $0.333^\circ$ below the level reaches the layer after \qty{224}{m}, so the wet patch begins about \qty{290}{m} ahead (@fig:var-mirage). What looks like water is the sky, seen along rays that turned in the layer. E3, Chapter 2, meets the same mirage by cutting the air into thin flat layers.
 
 ::: figure fig:var-mirage {fig=f4-13-mirage width=1}
 A mirage over a road at \qty{45}{°C}, under air at \qty{25}{°C}. (a) The index $n - 1$ against the height: smaller in the hot layer, \qty{20}{cm} thick (shaded), than above it. (b) Rays from an eye \qty{1.5}{m} up, at $0.20^\circ$, $0.25^\circ$, $0.30^\circ$ and $0.40^\circ$ below the level. In the layer each is a parabola. The first three turn at heights of \qty{13}{cm}, \qty{9}{cm} and \qty{4}{cm} and go back up; the last reaches the road. The heights are stretched about 100 times against the lengths.
 :::
 
 ::: check chk:var-fermat
-1. A ray in water meets the surface at $40^\circ$ from the upright line. At what angle does it leave into the air?
+1. A ray in water meets the surface at $40^\circ$ from the upright line. Find the angle at which it leaves into the air.
 2. Use @eq:var-ray-layers to show that a ray in water cannot leave into the air if it meets the surface at more than $48.6^\circ$ from the upright line.
-3. In @ex:var-pebble the time changes by \qty{6}{fs} for \qty{5}{cm}. Estimate the change for \qty{10}{cm} without a program.
+3. In @ex:var-pebble the time changes by \qty{6}{ps} for \qty{5}{cm}. Estimate the change for \qty{10}{cm} without a program.
 :::

@@ -2,7 +2,7 @@
 title: "Lab: the marble race"
 ---
 
-The race of the opening can be run on a table at half its size, with two marbles and a tube of foam pipe insulation. The lab tests two claims of this chapter. The cycloid of @sec:var-brachistochrone beats the straight ramp by the ratio of times that the computation gives. A rolling marble is slower than the sliding bead by the factor $\sqrt{7/5}$ of the opening, on both tracks alike.
+The race of the opening can be run on a table at less than half its size, with two marbles and a tube of foam pipe insulation. The lab tests two claims of this chapter. The cycloid of @sec:var-brachistochrone beats the straight ramp by the ratio of times that the computation gives. A rolling marble is slower than the sliding bead by the factor $\sqrt{7/5}$ of the opening, on both tracks alike.
 
 ## Why a ratio is a fair test
 
@@ -10,7 +10,7 @@ Make the drop $H = \qty{0.40}{m}$ and the run $D = \qty{0.80}{m}$, the shape of 
 
 A marble that rolls without slipping carries $\tfrac75$ of the sliding kinetic energy at each speed, so its speed at each depth is $\sqrt{5/7}$ of the bead's. Every time grows by $\sqrt{7/5} = 1.183$, to \qty{0.603}{s} on the cycloid and \qty{0.756}{s} on the ramp. The cycloid wins by \qty{0.153}{s}.
 
-The ratio of the two times is $1.253$ for the bead and for the marble alike. It does not depend on $g$, on the size of the tracks or on how the marble turns, as long as it turns the same way on both tracks. A loss that slows both marbles by the same share leaves it as it is. So the ratio tests the shape of the cycloid alone, and the times themselves test the factor $\sqrt{7/5}$.
+The ratio of the two times is $1.253$ for the bead and for the marble alike. It does not depend on $g$, on the size of the tracks or on how the marble turns, as long as it turns the same way on both tracks. A loss that slows both marbles by the same share leaves it as it is. So the ratio tests only the shape of the cycloid, and the times themselves test the factor $\sqrt{7/5}$.
 
 ## Building the tracks
 
@@ -28,7 +28,7 @@ Join the points with a smooth curve, bending a thin strip of wood or plastic thr
 The top of the cycloid runs straight down. A marble cannot sit there, so it rests on a ruler laid across the mouth of the channel. Knock the ruler away from the side, and the marble drops into the channel. The knock also starts the acoustic stopwatch of phyphox, which starts or stops on any loud sound [@phyphox-acoustic-stopwatch]. At the end, tape a metal spoon across the channel: the marble hits it, and the clink stops the clock. Lay the phone at the same distance from the start and from the end, so that the sound takes the same time from both.
 
 ::: figure fig:var-lab-setup {fig=f4-13-lab-setup width=1}
-The set-up of the lab. (a) Two profiles of cardboard standing side by side, seen from the front: the cycloid, \qty{40}{cm} down and \qty{80}{cm} along with a dip of \qty{1.4}{cm} (accent), and the straight ramp (ink), each with a channel of foam along its top edge. A ruler across the start holds the marble; a spoon across the end stops it. The phone lies at the same distance from both. (b) A cut through a channel: a marble \qty{16}{mm} across lies in a channel about \qty{22}{mm} across and touches it along its bottom.
+The set-up of the lab. (a) Two profiles of cardboard standing side by side, seen from the front. The cycloid (accent) goes \qty{40}{cm} down and \qty{80}{cm} along, with a dip of \qty{1.4}{cm}; the straight ramp is in ink. Each has a channel of foam along its top edge. A ruler across the start holds the marble; a spoon across the end stops it. The phone lies at the same distance from both. (b) A cut through a channel: a marble \qty{16}{mm} across lies in a channel about \qty{22}{mm} across and touches it along its bottom.
 :::
 
 ## The lab
@@ -59,7 +59,7 @@ Cut the foam and the cardboard on a board, with the blade moving away from your 
 
 The readings in this section are simulated: a computer made them to show what a lab of this kind gives. It used the rolling times of the section, made \qty{3}{\%} longer by the soft foam, and gave each time a scatter of \qty{8}{ms}. Five runs on the cycloid gave \qty{0.620}{s}, \qty{0.633}{s}, \qty{0.615}{s}, \qty{0.607}{s} and \qty{0.623}{s}, a mean of \qty{0.620}{s}. Five runs on the ramp gave \qty{0.784}{s}, \qty{0.782}{s}, \qty{0.783}{s}, \qty{0.778}{s} and \qty{0.774}{s}, a mean of \qty{0.780}{s} (@fig:var-lab-expect).
 
-The ratio of the means is $0.780/0.620 = 1.259$, against the computed $1.253$. The spread of each mean is at most \qty{4}{ms}, so the ratio is good to about $0.01$, and it agrees. The means are \qty{2.8}{\%} and \qty{3.3}{\%} longer than the rolling times, the same share within the scatter, and \qty{22}{\%} longer than the sliding times. Your times will differ with your foam and your marbles. What should hold is the ratio, and a share of extra time that is the same on both tracks.
+The ratio of the means is $0.780/0.620 = 1.259$, against the computed $1.253$. The spread of the mean is \qty{4}{ms} on the cycloid and \qty{2}{ms} on the ramp, so the ratio is good to about $0.01$, and it agrees. The means are \qty{2.8}{\%} and \qty{3.3}{\%} longer than the rolling times, the same share within the scatter, and \qty{22}{\%} longer than the sliding times. Your times will differ with your foam and your marbles. What should hold is the ratio, and a share of extra time that is the same on both tracks.
 
 ::: figure fig:var-lab-expect {fig=f4-13-lab-expect width=1}
 What the lab should give. (a) The distance along against the time for a rolling marble on the cycloid (accent) and on the ramp (ink), computed. The cycloid arrives at \qty{0.603}{s}, \qty{0.153}{s} ahead. (b) Five simulated times on each track (dots), against the computed times for a rolling marble (solid) and a sliding bead (dashed). The simulated times lie about \qty{3}{\%} above the rolling ones on both tracks, and far above the sliding ones.
@@ -70,7 +70,7 @@ What the lab should give. (a) The distance along against the time for a rolling 
 The race of step 2 answers the question of the opening. The longer track wins. The film shows the ramp marble ahead along the table for the first \qty{0.22}{s}, while the cycloid marble drops. Then the cycloid marble, lower and faster, passes it \qty{7}{cm} from the start. Steps 3 to 5 make it a number: the ratio of the times is that of @sec:var-brachistochrone, whatever the size, the gravity or the turning of the marble. Step 6 shows that the sliding times are wrong for a marble by about a fifth: the energy that goes into turning is not lost, but it is not speed either. A share of extra time that is the same on both tracks points to a loss in the foam. A share that is larger on one track points to a fault in that track, such as a lump or a wrong end height.
 
 ::: check chk:var-race-lab
-1. A table-tennis ball has the factor $\tfrac53$ in place of $\tfrac75$. What are its times on the two tracks, and their ratio?
-2. Why does the ratio of the times not depend on $g$?
-3. The end of the ramp is \qty{1.0}{cm} too high. By about how much does its time change?
+1. A table-tennis ball has the factor $\tfrac53$ in place of $\tfrac75$. Find its times on the two tracks, and their ratio.
+2. Explain why the ratio of the times does not depend on $g$.
+3. The end of the ramp is \qty{1.0}{cm} too high. Estimate how much its time changes.
 :::

@@ -39,7 +39,7 @@ title: Solutions
 ::: answer chk:var-fermat
 1. $\sin\theta_\text{air} = 1.333\times\sin 40^\circ = 0.857$, so the ray leaves at $59.0^\circ$ from the upright line.
 2. At the surface the angle from the upright line is $90^\circ - \alpha$, so @eq:var-ray-layers reads $n\sin\theta = C$ on both sides. In the air $n = 1$ and $\sin\theta$ is at most $1$, so $C \le 1$. In the water this needs $\sin\theta \le 1/1.333 = 0.750$, that is $\theta \le 48.6^\circ$.
-3. The time is stationary at the true point, so near it the change grows as the square of the shift. Twice the shift gives four times the change, about \qty{24}{fs}. The program gives \qty{25}{fs}.
+3. The time is stationary at the true point, so near it the change grows as the square of the shift. Twice the shift gives four times the change, about \qty{24}{ps}. The program gives \qty{25}{ps}.
 :::
 
 ::: answer chk:var-action
