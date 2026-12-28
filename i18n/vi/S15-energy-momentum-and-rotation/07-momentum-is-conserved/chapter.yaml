@@ -6,6 +6,6 @@ sims: []
 data: []
 sources: [urone2022, sokoloff1997, wallis1669, ling2016, itf2024, cheng2023, thomas2023, phyphox-inelastic-collision, staacks2018]
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/chapter.yaml
-source_hash: "3973f62a"
+source_hash: "358c02ba"
 translator: agent
 reviewed_by: ""

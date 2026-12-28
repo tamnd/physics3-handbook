@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: va chạm của ô tô đồ chơi"
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/08-mom-cars-lab.md
-source_hash: "00000000"
+source_hash: "92bebb71"
 translator: agent
 reviewed_by: ""
 ---

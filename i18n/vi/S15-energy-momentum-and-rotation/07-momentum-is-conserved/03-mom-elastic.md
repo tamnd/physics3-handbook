@@ -1,7 +1,7 @@
 ---
 title: Va chạm đàn hồi
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/03-mom-elastic.md
-source_hash: "1079bffa"
+source_hash: "c10336f1"
 translator: agent
 reviewed_by: ""
 ---

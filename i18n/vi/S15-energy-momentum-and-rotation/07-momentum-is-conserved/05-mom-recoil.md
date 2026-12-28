@@ -1,7 +1,7 @@
 ---
 title: Sự giật lùi và vụ nổ
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/05-mom-recoil.md
-source_hash: "00000000"
+source_hash: "7290560a"
 translator: agent
 reviewed_by: ""
 ---

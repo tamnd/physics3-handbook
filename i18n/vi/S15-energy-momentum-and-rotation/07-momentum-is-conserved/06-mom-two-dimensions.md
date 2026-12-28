@@ -1,7 +1,7 @@
 ---
 title: Va chạm trong mặt phẳng
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/06-mom-two-dimensions.md
-source_hash: "00000000"
+source_hash: "b57ca366"
 translator: agent
 reviewed_by: ""
 ---
