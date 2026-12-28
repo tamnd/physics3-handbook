@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/11-fourier-optics/solutions.md
-source_hash: "b7494919"
+source_hash: "3bd98807"
 translator: agent
 reviewed_by: ""
 ---
@@ -236,7 +236,7 @@ Viết $|H|^2$ thành $H$ nhân với liên hợp phức $H^*$. Rồi chia các 
 ::: solution exr:fop-slot-rotate
 (a) Chấm $(m, n)$ nằm tại $f_x = m/d$, $f_y = n/d$. Khe hở cho qua các chấm có $n = m$, nên $f_x = f_y = m/d$.
 
-(b) Theo @eq:fop-filter, mỗi chấm được cho qua thêm một số hạng chứa $e^{i2\pi(f_x x + f_y y)f_1/f_2}$. Với $f_x = f_y = m/d$ và hai thấu kính bằng nhau, số hạng này là $e^{i2\pi m(x + y)/d}$. Mọi số hạng chỉ phụ thuộc vào $x$ và $y$ qua $x + y$. Vậy ảnh như nhau dọc theo mỗi đường $x + y = $ hằng số. Các đường này vuông góc với đường chéo của khe hở.
+(b) Theo @eq:fop-filter, mỗi chấm được cho qua thêm một số hạng chứa $e^{i2\pi(f_x x + f_y y)f_1/f_2}$. Với $f_x = f_y = m/d$ và hai thấu kính bằng nhau, số hạng này là $e^{i2\pi m(x + y)/d}$. Mọi số hạng chỉ phụ thuộc vào $x$ và $y$ qua $x + y$. Vậy ảnh như nhau dọc theo mỗi đường trên đó $x + y$ không đổi. Các đường này vuông góc với đường chéo của khe hở.
 
 (c) Gọi $u = (x + y)/\sqrt{2}$ là khoảng cách theo phương ngang qua các vạch, dọc theo đường chéo. Số hạng $m = 1$ là $e^{i2\pi\sqrt{2}\,u/d}$, lặp lại khi $u$ tăng thêm $d/\sqrt{2}$. Vậy các vạch cách nhau $\qty{0.10}{mm}/\sqrt{2} = \qty{0.071}{mm}$.
 :::
@@ -267,6 +267,10 @@ Viết $|H|^2$ thành $H$ nhân với liên hợp phức $H^*$. Rồi chia các 
 (b) Độ rọi năng lượng là bình phương, $\frac{1}{4}\cos^2(2\pi x/d) = \frac{1}{8}[1 + \cos(4\pi x/d)]$. Hàm cosin của $4\pi x/d$ lặp lại khi $x$ tăng thêm $d/2$. Vậy ảnh có số vạch sáng gấp đôi cách tử.
 
 (c) Ở chỗ cách tử trong suốt, $t = 1$ và trường là $\frac{1}{2}$. Ở chỗ cách tử không cho ánh sáng qua, $t = 0$ và trường là $-\frac{1}{2}$. Cả hai cho độ rọi năng lượng $\frac{1}{4}$, nên cả hai đều sáng. Ảnh tối ở chỗ $t = \frac{1}{2}$, nằm giữa hai chỗ ấy.
+:::
+
+::: hint exr:fop-dark-ground
+Viết hàm cosin thành tổng của hai hàm mũ. Khi đó mỗi số hạng của $t$ ứng với một chấm, và vật chặn bỏ đi số hạng $\frac{1}{2}$.
 :::
 
 ::: answer exr:fop-phase-contrast

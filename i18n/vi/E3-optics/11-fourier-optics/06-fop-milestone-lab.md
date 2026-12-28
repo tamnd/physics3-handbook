@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ảnh nhiễu xạ và biến đổi Fourier"
 source: content/E3-optics/11-fourier-optics/06-fop-milestone-lab.md
-source_hash: "622847ef"
+source_hash: "7eac15a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Cách tử gửi các chấm sáng tới các góc $\sin\theta = m\lambda/d$. Tr
 ::: lab lab:fop-patterns (Ảnh nhiễu xạ và biến đổi Fourier) {kind=home kit=optics}
 *Mục tiêu.* Chụp ảnh nhiễu xạ của khe, và so sánh độ cao các vân với $|T|^2$. Đo các chấm sáng của cách tử, và tìm chu kì của cách tử. Tìm chu kì của lưới dây từ các chấm sáng trong mặt phẳng tiêu của thấu kính.
 
-*Dụng cụ.* Bút laser đỏ loại 2, công suất dưới 1 mW, bước sóng \qty{650}{nm} ghi trên nhãn. Hai lưỡi dao cạo và một tờ giấy in, để làm khe như ở @sec:dif-hair-lab. Tấm bìa có lỗ rộng khoảng \qty{10}{mm}, và băng dính. Tấm cách tử 100 vạch trên milimét. Kính đọc sách $+2{,}0$ điôp. Cái rây lọc trà có lưới dây mịn. Điện thoại khóa được độ phơi sáng, và một chương trình xử lý ảnh miễn phí, chẳng hạn ImageJ. Thước dây, thước kẻ chia milimét, vài tờ giấy A4 và vài cuốn sách làm giá đỡ.
+*Dụng cụ.* Bút laser đỏ loại 2, công suất dưới 1 mW, bước sóng \qty{650}{nm} ghi trên nhãn. Hai lưỡi dao cạo và một tờ giấy in, để làm khe như ở @sec:dif-hair-lab. Tấm bìa có lỗ rộng khoảng \qty{10}{mm}, và băng dính. Tấm cách tử 100 vạch trên milimét. Kính lão $+2{,}0$ điôp. Cái rây lọc trà có lưới dây mịn. Điện thoại khóa được độ phơi sáng, và một chương trình xử lý ảnh miễn phí, chẳng hạn ImageJ. Thước dây, thước kẻ chia milimét, vài tờ giấy A4 và vài cuốn sách làm giá đỡ.
 
 *Các bước.*
 

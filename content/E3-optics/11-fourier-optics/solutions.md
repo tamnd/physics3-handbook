@@ -232,7 +232,7 @@ Write $|H|^2$ as $H$ times its complex conjugate, and sort the terms of the doub
 ::: solution exr:fop-slot-rotate
 (a) The dot $(m, n)$ lies at $f_x = m/d$, $f_y = n/d$. The slot passes the dots with $n = m$, so $f_x = f_y = m/d$.
 
-(b) By @eq:fop-filter, each passed dot adds a term with $e^{i2\pi(f_x x + f_y y)f_1/f_2}$. With $f_x = f_y = m/d$ and equal lenses, this is $e^{i2\pi m(x + y)/d}$. Every term depends on $x$ and $y$ only through $x + y$. So the image is the same along each line $x + y = $ constant. These lines run at right angles to the diagonal of the slot.
+(b) By @eq:fop-filter, each passed dot adds a term with $e^{i2\pi(f_x x + f_y y)f_1/f_2}$. With $f_x = f_y = m/d$ and equal lenses, this is $e^{i2\pi m(x + y)/d}$. Every term depends on $x$ and $y$ only through $x + y$. So the image is the same along each line on which $x + y$ is constant. These lines run at right angles to the diagonal of the slot.
 
 (c) Across the lines, along the diagonal, let $u = (x + y)/\sqrt{2}$ be the distance. The term $m = 1$ is $e^{i2\pi\sqrt{2}\,u/d}$, which repeats when $u$ grows by $d/\sqrt{2}$. So the lines lie $\qty{0.10}{mm}/\sqrt{2} = \qty{0.071}{mm}$ apart.
 :::
@@ -263,6 +263,10 @@ In (c), write $x + y$ as $\sqrt{2}$ times the distance along the diagonal.
 (b) The irradiance is the square, $\frac{1}{4}\cos^2(2\pi x/d) = \frac{1}{8}[1 + \cos(4\pi x/d)]$. The cosine of $4\pi x/d$ repeats when $x$ grows by $d/2$. So the image has twice as many bright lines as the grating.
 
 (c) Where the grating is clear, $t = 1$ and the field is $\frac{1}{2}$. Where it is opaque, $t = 0$ and the field is $-\frac{1}{2}$. Both give the irradiance $\frac{1}{4}$, so both are bright. The image is dark where $t = \frac{1}{2}$, halfway between.
+:::
+
+::: hint exr:fop-dark-ground
+Write the cosine as two exponentials. Each term of $t$ then belongs to one dot, and the stop removes the term $\frac{1}{2}$.
 :::
 
 ::: answer exr:fop-phase-contrast

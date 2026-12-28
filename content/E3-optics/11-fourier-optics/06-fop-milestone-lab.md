@@ -31,7 +31,7 @@ The grating sends its dots to the angles $\sin\theta = m\lambda/d$. On the wall 
 4. Take the photo. Take a second photo with the laser off, for the dark value.
 5. In the image program, draw a line along the middle of the pattern and read the pixel values along it. Use the ruler in the photo to turn pixels into millimetres.
 6. Convert each value with $(p/255)^{2.2}$, subtract the dark value, and divide by the centre. Compare the tops of the bands with the model.
-7. Put the grating in the beam, \qty{1.00}{m} from the wall. Tape two A4 sheets side by side in landscape, which gives \qty{594}{mm}. Mark the dots, and measure $2X$ for each order.
+7. Put the grating in the beam, \qty{1.00}{m} from the wall. Tape two A4 sheets side by side, each with its long side level, which gives \qty{594}{mm}. Mark the dots, and measure $2X$ for each order.
 8. Hold the reading glasses in the beam, with the gauze flat against one lens. Find the distance where a sheet of paper shows the smallest dots. Measure that distance, and the width of ten gaps between the dots.
 9. Point the glasses at a window across the room, and move the paper until it shows a sharp image of the window. That distance is $f$. Count the openings of the gauze over \qty{10}{mm} with a magnifier.
 

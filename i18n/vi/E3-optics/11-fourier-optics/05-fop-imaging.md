@@ -1,7 +1,7 @@
 ---
 title: Tạo ảnh như một phép lọc
 source: content/E3-optics/11-fourier-optics/05-fop-imaging.md
-source_hash: "c224b63a"
+source_hash: "393ac9c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ như với độ rõ của các vân ở Chương 7. Thấu kính không có khu
 
 Giao thoa quyết định độ lớn của $M$. Các vạch trong ảnh sinh ra từ những cặp sóng gặp nhau ở đó. Hai sóng của một cặp đi qua đồng tử của thấu kính tại hai điểm. Theo @eq:fop-scale, hai điểm cách nhau $\Delta\rho = \lambda f f_x$. Cả hai điểm phải nằm trong đồng tử. Vậy các vạch giữ lại phần đồng tử nơi đồng tử chồng lên bản sao của đồng tử dịch đi $\Delta\rho$ [@goodman2017]. Với đồng tử tròn đường kính $D$, phần chồng lên bằng không khi $\Delta\rho$ đạt tới $D$. Điều này cho tần số cắt
 $$ f_\mathrm{c} = \frac{D}{\lambda f} = \frac{1}{\lambda N} , $$ {#eq:fop-mtf-cutoff}
-trong đó $N = f/D$ là số f của @eq:opi-f-number. Trong mục này $N$ là số f, không phải số khe. Hai hình tròn đường kính $D$, có tâm cách nhau $\Delta\rho$, chồng lên nhau trên diện tích $(D^2/2)[\arccos(\Delta\rho/D) - (\Delta\rho/D)\sqrt{1 - \Delta\rho^2/D^2}\,]$. Chia diện tích này cho diện tích $\pi D^2/4$ của một hình tròn, và đặt $\Delta\rho/D = f_x/f_\mathrm{c}$:
+trong đó $N = f/D$ là số f của @eq:opi-f-number. Trong mục này $N$ là số f, không phải số khe của cách tử. Hai hình tròn đường kính $D$, có tâm cách nhau $\Delta\rho$, chồng lên nhau trên diện tích $(D^2/2)[\arccos(\Delta\rho/D) - (\Delta\rho/D)\sqrt{1 - \Delta\rho^2/D^2}\,]$. Chia diện tích này cho diện tích $\pi D^2/4$ của một hình tròn, và đặt $\Delta\rho/D = f_x/f_\mathrm{c}$:
 $$ M = \frac{2}{\pi}\left[\arccos\frac{f_x}{f_\mathrm{c}} - \frac{f_x}{f_\mathrm{c}}\sqrt{1 - \frac{f_x^2}{f_\mathrm{c}^2}}\,\right] $$ {#eq:fop-mtf}
 với $f_x < f_\mathrm{c}$, và $M = 0$ khi lớn hơn. Độ tương phản giảm trơn từ 1 tại $f_x = 0$ tới 0 tại tần số cắt (@fig:fop-mtf). Tần số cắt này gấp đôi tần số cắt của laser qua cùng lỗ. Với laser, một tần số chỉ tới được ảnh nếu chính sóng ứng với tần số ấy qua được lỗ. Khi đó @eq:fop-lowpass cho $D/(2\lambda f)$ (@exr:fop-coherent-cutoff).
 
