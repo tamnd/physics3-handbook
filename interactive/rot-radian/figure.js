@@ -10,7 +10,7 @@
    RAD_R of _s15_10a.py) it shows the still: the arc is as long as the radius. */
 phbFigure("rot-radian", (function () {
   var TOL = 1e-9, SNAP = 0.005, PI = Math.PI;
-  var SW = 560, SH = 300, CX = 160, CY = 150, K = 84, PX = 345;
+  var SW = 560, SH = 300, CX = 180, CY = 150, K = 84, PX = 352;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2, extra) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"' +
@@ -124,11 +124,13 @@ phbFigure("rot-radian", (function () {
         sp(A, " = " + t.num(m.th, 3) + " rad"), "start", big));
       out.push(tx(A, PX, y0 + 3 * dy, it(A, "\u03b8") + sp(A, " = " + t.num(m.deg, 1) + "\u00b0"), "start", big));
       boxes.push([PX - 4, y0 - 14, SW, y0 + 3 * dy + 5]);
-      // the numbers of the marks, just outside the circle (the mark under the turned radius gives way to its end)
+      // the numbers of the marks, just outside the circle, or inside it near the edge of the picture (the mark under the
+      // turned radius gives way to its end)
       for (k = 1; k <= 6; k++) {
         var p = on(R + 13, k), a = anchor(k), w = 30;
-        var p2 = on(R + 20, k);
-        place([[p[0], p[1] + 4 - 5 * Math.sin(k), a], [p2[0], p2[1] + 4 - 5 * Math.sin(k), a]], w, k + " rad", "num");
+        var p2 = on(R + 20, k), p3 = on(R - 12, k), ai = a === "start" ? "end" : a === "end" ? "start" : a;
+        place([[p[0], p[1] + 4 - 5 * Math.sin(k), a], [p2[0], p2[1] + 4 - 5 * Math.sin(k), a],
+          [p3[0], p3[1] + 4 + 5 * Math.sin(k), ai]], w, k + " rad", "num");
       }
       // theta on the line that halves its angle, moving out until it is free
       if (th > TOL) {
@@ -164,7 +166,9 @@ phbFigure("rot-radian", (function () {
         place(cands, 8, it("lab", "r"), "lab");
       }
       // O below and to the left of the centre
-      place([[CX - 6, CY + 15, "end"], [CX - 6, CY - 6, "end"], [CX + 6, CY + 15, "start"]], 9, it("lab", "O"), "lab");
+      place([[CX - 6, CY + 15, "end"], [CX - 6, CY - 6, "end"], [CX + 6, CY + 15, "start"], [CX - 4, CY + 13, "end"],
+        [CX - RA - 4, CY + 15, "end"], [CX - RA - 4, CY - 5, "end"], [CX + 5, CY - RA - 4, "start"]], 9, it("lab", "O"),
+        "lab");
       return out.join("");
     }
   };
