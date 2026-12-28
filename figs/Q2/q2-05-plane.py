@@ -35,5 +35,5 @@ def plane(c):
     c.segment(at(S), at(PART), color="muted", width=style.CTRL, dash="dashed")
     c.arrow((0, 0), at(S), color="ink", width=style.CURVE)
     c.label(at(S), r"\lvert\psi\rangle", pos="above", size="footnotesize")
-    c.label(at(NEW), r"\lvert\psi'\rangle", pos="right", size="footnotesize")
+    c.label(at(NEW), r"\lvert\psi'\rangle", pos="above right", size="footnotesize")
     c.view(-0.4, 2.0, -0.35, 1.35)

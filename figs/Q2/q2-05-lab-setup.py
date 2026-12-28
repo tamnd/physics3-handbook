@@ -36,9 +36,10 @@ def lab_setup(a, b):
     a.text((2.95, 3.4), "lamp", pos="right", size="footnotesize", gap=4)
     a.text((3.95, 1.26), "disc with film 2", pos="right", size="footnotesize", gap=4)
     a.text((3.25, 1.6), "film 1", pos="above right", size="footnotesize", gap=2)
-    a.text((2.15, 1.06), "film 3", pos="left", size="footnotesize", gap=4)
-    a.text((2.7, 0.22), "phone", pos="above right", size="footnotesize", gap=3)
-    a.view(-0.3, 6.7, -0.3, 3.8)
+    a.segment((1.15, 1.2), (2.12, 1.05), color="ink", width=style.CTRL)
+    a.text((1.15, 1.26), "film 3", pos="left", size="footnotesize", gap=3)
+    a.text((2.7, 0), "phone", pos="below", size="footnotesize", gap=4)
+    a.view(-0.3, 6.7, -0.6, 3.8)
     t, (u, v) = 40, ket(40)
     b.circle((0, 0), 1.0, color="ink", width=style.AXIS)
     b.region([(0.42 * (p * u - q * v), 0.42 * (p * v + q * u)) for p, q in ((-1, -1), (1, -1), (1, 1), (-1, 1))],

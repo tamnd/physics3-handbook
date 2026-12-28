@@ -34,6 +34,6 @@ def projection(a, b):
     a.label((P / 2, 0), r"\hat{P}_1\lvert\psi\rangle", pos="below", size="footnotesize", gap=5)
     b.arrow((0, 0), (1, 0), color="ink", width=style.CURVE)
     b.arrow((0, 0), (P, 0), color="accent", width=2.0)
-    b.label((0.86, 0), r"\lvert\psi'\rangle", pos="below", size="footnotesize", gap=5)
+    b.label((0.78, 0), r"\lvert\psi'\rangle", pos="below", size="footnotesize", gap=5)
     b.label((P / 2, 0), r"\hat{P}_1\lvert\psi\rangle", pos="above", size="footnotesize", gap=5)
     a.caption, b.caption = "the part", "the new state"
