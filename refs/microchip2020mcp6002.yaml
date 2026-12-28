@@ -1,0 +1,12 @@
+key: microchip2020mcp6002
+type: report
+authors: [Microchip Technology]
+last_names: [Microchip]
+title: "MCP6001/1R/1U/2/4: 1 MHz, low-power op amp, data sheet"
+publisher: Microchip Technology Inc.
+year: 2020
+number: DS20001733L
+url: "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf"
+accessed: 2026-12-29
+open: true
+note: "The data sheet of the MCP6002, two CMOS operational amplifiers in one case of eight pins, for a supply from 1.8 V to 6.0 V. At 25 °C: an input offset voltage of at most ±4.5 mV, an input bias current of ±1 pA (typical), a common-mode input range from 0.3 V below the negative supply to 0.3 V above the positive one, a common-mode rejection of 76 dB and a supply rejection of 86 dB (typical), a DC open-loop gain of 112 dB (typical, 88 dB at least), an output that swings to within 25 mV of each supply with a load of 10 kilohms, a short-circuit current of ±23 mA at 5.5 V, a quiescent current of 100 microamperes for each amplifier, a gain-bandwidth product of 1.0 MHz, a phase margin of 90° and a slew rate of 0.6 V/μs. It names the photodiode amplifier among its uses and asks for a bypass capacitor of 0.01 to 0.1 μF at the supply pin. E2 Chapter 5 uses its numbers."
