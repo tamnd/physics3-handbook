@@ -170,9 +170,13 @@ phbFigure("trq-ladder", (function () {
       out.push(circ("dot", mid[0], mid[1], 2));
       var fg = force("force", "force head", mid[0], mid[1], 0, 1, m.FN, false);
       var fn = force("force", "force head", foot[0], foot[1], 0, -1, m.FN, false);
+      var fw = force("force", "force head", top[0], top[1], -1, 0, m.FW, false);
+      // the friction last, on a patch of paper a little larger than its head, so that the head shows clear of the
+      // rails and of the head of the weight when they come near
+      var fl = Math.max(KF * (slips ? m.most : m.need), AMIN), fb = foot[0] + 5 + fl;
+      out.push(pg("bg", [[fb + 2.5, GY], [fb - 11.5, GY - 6.1], [fb - 11.5, GY + 6.1]], ' style="stroke:none"'));
       var ff = slips ? force("vel", "fill-ink head", foot[0] + 5, foot[1], 1, 0, m.most, false, 2.6)
         : force("force", "force head", foot[0] + 5, foot[1], 1, 0, m.need, false);
-      var fw = force("force", "force head", top[0], top[1], -1, 0, m.FW, false);
       out.push(circ("body", foot[0], foot[1], 4.6, ' style="stroke-width:1.2"'), circ("dot", foot[0], foot[1], 1.3));
       boxes.push([foot[0] - 6, foot[1] - 6, foot[0] + 6, foot[1] + 6]);
       // the state, the least angle and mu_s at the top left
