@@ -8,7 +8,7 @@ Why look for one transformation when Chapters 2 and 3 already give three rules? 
 
 Take the two frames of @fig:gal-frames. The frame $S$ is the ground. The frame $S'$ is a train or a rocket that moves along the $x$ axis of $S$ at the constant speed $v$. The axes are parallel, and the two origins pass each other when the clocks at both read zero. Each frame has its own lattice of rulers and clocks, set by Einstein's rule of @sec:pst-synchronising. An event, such as a flash of a lamp, has the coordinates $(x, y, z, t)$ in $S$ and $(x', y', z', t')$ in $S'$ (@fig:lrt-two-frames). We want the rule that gives the second set from the first.
 
-::: figure fig:lrt-two-frames {fig=r1-04-two-frames interactive=lrt-boost}
+::: figure fig:lrt-two-frames {fig=r1-04-two-frames width=1 interactive=lrt-boost}
 One event in two frames. The frame $S'$ moves along the $x$ axis of $S$ at $v = 0.6c$, and the origins met at the time zero. A lamp flashes at the place $x$ and the time $t$ of the rulers and clocks of $S$. The rulers and clocks of $S'$ give it the place $x'$ and the time $t'$. The two sets of numbers are linked by the Lorentz transformation.
 :::
 
