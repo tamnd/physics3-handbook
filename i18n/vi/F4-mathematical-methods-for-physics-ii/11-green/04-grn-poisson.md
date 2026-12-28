@@ -1,12 +1,12 @@
 ---
 title: Thế của một điện tích bất kì
 source: content/F4-mathematical-methods-for-physics-ii/11-green/04-grn-poisson.md
-source_hash: "24247234"
+source_hash: "b64135d1"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong không gian, tải điểm là một điện tích điểm, và hình lều của nó là thế $1/r$. Chương 4 đã chỉ ra rằng $1/r$ là đáp ứng với một hàm delta, và ví dụ về vòng dây ở đó đã cộng các điện tích điểm lại thành thế của vòng. Mục này đọc tổng ấy như một hàm Green, rồi hỏi điều gì thay đổi khi có một tấm kim loại ở gần. Tấm kim loại thêm vào một điều kiện trên biên, như hai cái đinh đối với sợi dây, và hàm Green phải thỏa mãn điều kiện đó. Với một tấm phẳng, chỉ cần thêm một điện tích đặt ở phía sau tấm là đủ. Từ đó ta tìm được lực giữ một hạt mực bám trên trống của máy in laser.
+Trong không gian, tải điểm là một điện tích điểm, và hình lều của nó là thế $1/r$. Chương 4 đã chỉ ra rằng $1/r$ là đáp ứng với một hàm delta, và ví dụ về vòng dây ở đó đã cộng các điện tích điểm lại thành thế của vòng. Mục này đọc tổng ấy như một hàm Green, rồi hỏi điều gì thay đổi khi có một tấm kim loại ở gần. Tấm kim loại thêm vào một điều kiện trên biên, như hai cái cột đối với sợi dây, và hàm Green phải thỏa mãn điều kiện đó. Với một tấm phẳng, chỉ cần thêm một điện tích đặt ở phía sau tấm là đủ. Từ đó ta tìm được lực giữ một hạt mực bám trên trống của máy in laser.
 
 ## Điện tích điểm là một hàm Green
 
@@ -28,7 +28,7 @@ Phần thêm vào không được có điện tích trong miền phía trên t�
 $$ \phi(\mathbf{r}) = \frac{q}{4\pi\varepsilon_0}\left(\frac{1}{\lvert\mathbf{r} - \mathbf{r}_0\rvert} - \frac{1}{\lvert\mathbf{r} - \mathbf{r}_0^*\rvert}\right) , \qquad \mathbf{r}_0 = (0, 0, z_0) , \quad \mathbf{r}_0^* = (0, 0, -z_0) . $$ {#eq:grn-image}
 Phía trên tấm, thế này có đúng điện tích cần có, nó bằng không trên tấm và tiến về không ở xa. Liệu có thế nào khác cũng làm được như vậy không? Hiệu của hai thế như thế sẽ không có điện tích phía trên tấm, và bằng không trên tấm cũng như ở xa. Một thế không có điện tích thì không có điểm cao nhất hay thấp nhất bên trong miền của nó (@sec:pde-laplace), nên hiệu ấy nằm giữa các giá trị của nó trên biên, mà các giá trị đó đều bằng không. Vậy @eq:grn-image là lời giải. Điện tích $-q$ là ảnh của $q$. Nó không có thật; trường phía trên tấm chỉ giống hệt như khi có nó. Phía dưới tấm, kim loại che chắn không gian, và thế thật ở đó bằng không.
 
-Bỏ điện tích đơn vị và $\varepsilon_0$ đi, @eq:grn-image là hàm Green của miền phía trên một tấm nối đất, $G(\mathbf{r}, \mathbf{r}') = \bigl(1/\lvert\mathbf{r} - \mathbf{r}'\rvert - 1/\lvert\mathbf{r} - \mathbf{r}'^*\rvert\bigr)/4\pi$, trong đó $\mathbf{r}'^*$ là điểm đối xứng gương của $\mathbf{r}'$. Nó là một hàm Green tự do cộng với một thế không có điện tích trong miền, được chọn để thỏa mãn điều kiện biên, như hình lều là một đường thẳng được chọn để đi qua từng cái đinh. Nó cũng đối xứng, vì khoảng cách từ $\mathbf{r}$ tới ảnh của $\mathbf{r}'$ bằng khoảng cách từ $\mathbf{r}'$ tới ảnh của $\mathbf{r}$.
+Bỏ điện tích đơn vị và $\varepsilon_0$ đi, @eq:grn-image là hàm Green của miền phía trên một tấm nối đất, $G(\mathbf{r}, \mathbf{r}') = \bigl(1/\lvert\mathbf{r} - \mathbf{r}'\rvert - 1/\lvert\mathbf{r} - \mathbf{r}'^*\rvert\bigr)/4\pi$, trong đó $\mathbf{r}'^*$ là điểm đối xứng gương của $\mathbf{r}'$. Nó là một hàm Green tự do cộng với một thế không có điện tích trong miền, được chọn để thỏa mãn điều kiện biên, như hình lều là một đường thẳng được chọn để đi qua từng cái cột. Nó cũng đối xứng, vì khoảng cách từ $\mathbf{r}$ tới ảnh của $\mathbf{r}'$ bằng khoảng cách từ $\mathbf{r}'$ tới ảnh của $\mathbf{r}$.
 
 Trường ngay phía trên kim loại là $E_z = -\partial\phi/\partial z$, và định luật Gauss đặt điện tích $\sigma = \varepsilon_0E_z$ lên mỗi mét vuông của kim loại. Lấy đạo hàm của @eq:grn-image tại $z = 0$, ở khoảng cách $s$ tính từ chân của điện tích,
 $$ \sigma(s) = -\frac{q\,z_0}{2\pi\,(s^2 + z_0^2)^{3/2}} . $$ {#eq:grn-surface-charge}

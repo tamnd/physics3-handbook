@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/11-matter-waves/solutions.md
-source_hash: "685d3629"
+source_hash: "a17d2ede"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,30 @@ reviewed_by: ""
 1. Nó cho biết một electron được tìm thấy ở đâu, tại một thời điểm. Nó không cho biết đường đi của electron, cũng không cho biết hình vân. Một chấm đơn lẻ phù hợp với mọi hình vân khác không tại chỗ đó.
 2. Không có electron nào. Khi mở cả hai khe, biên độ tại đó là $\psi_1 + \psi_2 = 0$, nên theo @eq:dbw-two-slit mật độ bằng không.
 3. Các electron đến cách nhau trung bình khoảng $\qty{124}{km}$, @ex:dbw-electron-gap, nên hầu như lúc nào trong kính hiển vi cũng chỉ có một electron. Hình vân được dựng nên bởi những electron chưa bao giờ gặp nhau.
+:::
+
+::: answer chk:dbw-neutrons-molecules
+1. Tia X bị tán xạ bởi các electron của nguyên tử, mà hiđrô chỉ có một electron. Neutron bị tán xạ bởi hạt nhân, và hạt nhân hiđrô tán xạ chúng mạnh xấp xỉ một hạt nhân nặng.
+2. Ở cùng một nhiệt độ, $\lambda = h/\sqrt{2Mk_\mathrm{B}T}$ tỉ lệ với $1/\sqrt{M}$. Phân tử hiđrô nhẹ hơn nên bước sóng dài hơn, gấp $\sqrt{4{,}0026/2{,}016} = 1{,}41$ lần.
+3. Tốc độ của các phân tử trải rộng 60 phần trăm ở nửa chiều cao. Mỗi tốc độ đặt bậc một của nó ở một chỗ riêng, $x \propto 1/v$, nên cực đại bên là tổng của nhiều cực đại hẹp ở những chỗ khác nhau.
+:::
+
+::: answer chk:dbw-standing-waves
+1. Ba bước sóng. Quỹ đạo có bán kính $9a_0 = \qty{0.476}{nm}$, nên mỗi bước sóng dài $2\pi \times \qty{0.476}{nm}/3 = \qty{0.997}{nm}$.
+2. Theo @eq:dbw-orbit-count, quỹ đạo chứa $N = \sqrt{2} = 1{,}41$ bước sóng, không phải một số nguyên. Sau một vòng, sóng gặp lại chính nó nhưng lệch pha, và sau nhiều vòng thì nó tự triệt tiêu.
+3. Các bậc $\hbar$ của mômen động lượng quanh một trục vẫn đúng, $L_z = m_l\hbar$, vì sóng phải nối liền với chính nó khi đi quanh trục. Phần còn lại sai: trạng thái cơ bản có $L = 0$ chứ không phải $\hbar$, độ lớn của $\mathbf{L}$ là $\sqrt{l(l+1)}\,\hbar$, electron không có quỹ đạo với một bán kính xác định, và sóng lấp đầy ba chiều.
+:::
+
+::: answer chk:dbw-microscopes
+1. Theo @eq:opi-microscope-limit, với ánh sáng nhìn thấy ngắn nhất và khẩu độ lớn nhất, giới hạn ít nhất cũng vào khoảng $0{,}61 \times \qty{400}{nm}/1{,}4 = \qty{0.17}{\micro m}$. Các nguyên tử của một tinh thể cách nhau từ 0,1 đến $\qty{0.3}{nm}$, tức gần hơn chừng một nghìn lần.
+2. $\qty{550}{nm}/\qty{1.969}{pm} = 279\,000$ lần.
+3. Các phân tử không khí sẽ làm tán xạ electron trên đường đi dọc theo cột kính. Trong một mẫu dày, mỗi electron bị tán xạ nhiều lần hoặc bị chặn lại, và ảnh bị nhoè. Mẫu mỏng để phần lớn electron đi qua, mỗi electron bị tán xạ nhiều nhất một lần.
+:::
+
+::: answer chk:dbw-hair-mesh
+1. Lại gần nhau hơn. Theo @eq:dbw-hair-minima, khoảng cách $\lambda L/w$ giảm khi $w$ tăng.
+2. Vệt sáng của chùm che mất chính giữa hình nhiễu xạ, nên vị trí của nó trên thước không được biết rõ. Hiệu $\text{PHẢI} - \text{TRÁI}$ không cần đến chính giữa, và độ lệch của thước triệt tiêu trong hiệu ấy.
+3. Nguyên lí Babinet cho sợi tóc hình nhiễu xạ của một khe, ở ngoài chùm thẳng. Muốn vậy, ánh sáng không chạm sợi tóc chỉ được tạo thành một vệt hẹp ở chính giữa. Một chùm hẹp tự nó cũng loe ra do nhiễu xạ và phủ lên các chỗ tối.
 :::
 
 ## Bài tập
@@ -140,4 +164,80 @@ Một sóng không định vị được một vật chính xác hơn cỡ bư�
 
 ::: solution exr:dbw-which-path
 (a) Ánh sáng không định vị được một vật chính xác hơn cỡ bước sóng của nó. Để phân biệt hai khe cách nhau $\qty{272}{nm}$, bước sóng phải ngắn hơn cỡ $\qty{272}{nm}$, tức là thuộc vùng tử ngoại. (b) Một photon của ánh sáng ấy có $p = h/\lambda = \qty{2.4e-27}{kg.m/s}$ hoặc lớn hơn. Electron có $p = h/\qty{50.07}{pm} = \qty{1.32e-23}{kg.m/s}$. (c) Một photon tán xạ có thể truyền cho electron một động lượng ngang cỡ động lượng của chính nó. Điều đó làm electron lệch tới $\qty{2.4e-27}{}/\qty{1.32e-23}{} = \qty{1.8e-4}{rad}$. Đây là góc $\lambda/d$ giữa hai vân liền nhau ở @ex:dbw-bach, và cả hai đều bằng $\lambda_\mathrm{e}/d$. Mỗi electron bị dịch đi một phần ngẫu nhiên của khoảng vân, nên các vân sáng và tối bị lấp đầy, và hình vân trở thành $|\psi_1|^2 + |\psi_2|^2$. Ánh sáng có bước sóng dài hơn đẩy yếu hơn nhưng không còn phân biệt được hai khe.
+:::
+
+::: answer exr:dbw-neutron-nickel
+(a) $\theta_\mathrm{B} = 21{,}6^\circ$, nên $2\theta = 43{,}3^\circ$. (b) $\qty{2640}{m/s}$ và $\qty{36.4}{meV}$.
+:::
+
+::: solution exr:dbw-neutron-nickel
+(a) Theo @eq:xry-bragg, $\sin\theta_\mathrm{B} = \lambda/(2d) = 0{,}150/0{,}4068 = 0{,}3687$, nên $\theta_\mathrm{B} = 21{,}64^\circ$. Đầu dò đặt ở góc $2\theta_\mathrm{B} = 43{,}27^\circ$ so với chùm. (b) Tốc độ là $v = h/(m_\mathrm{n}\lambda) = \qty{6.626e-34}{J.s}/(\qty{1.6749e-27}{kg} \times \qty{1.50e-10}{m}) = \qty{2637}{m/s}$. Động năng là $\tfrac12 m_\mathrm{n}v^2 = \qty{5.825e-21}{J} = \qty{36.4}{meV}$, lớn hơn một chút so với $k_\mathrm{B}T = \qty{25.2}{meV}$ ở $\qty{293}{K}$.
+:::
+
+::: answer exr:dbw-helium-cold
+(a) $\qty{0.155}{nm}$ và $32{,}9^\circ$. (b) $\qty{0.218}{nm}$ và $49{,}9^\circ$. (c) Dài hơn $\sqrt{295/100} = 1{,}72$ lần.
+:::
+
+::: solution exr:dbw-helium-cold
+(a) Khối lượng là $M = 4{,}0026 \times \qty{1.6605e-27}{kg} = \qty{6.646e-27}{kg}$, nên $v = \sqrt{2k_\mathrm{B}T/M} = \qty{644.6}{m/s}$. Khi đó $\lambda = h/(Mv) = \qty{0.1547}{nm}$, và $\sin\theta = 0{,}1547/0{,}285 = 0{,}5427$, nên $\theta = 32{,}9^\circ$. (b) Ở cùng một nhiệt độ $\lambda \propto 1/\sqrt{M}$, nên bước sóng tăng $\sqrt{4{,}0026/2{,}016} = 1{,}409$ lần, thành $\qty{0.2179}{nm}$. Khi đó $\sin\theta = 0{,}7647$ và $\theta = 49{,}9^\circ$. (c) Vì $\lambda = h/\sqrt{2Mk_\mathrm{B}T}$ tỉ lệ với $1/\sqrt{T}$, bước sóng tăng $\sqrt{2{,}95} = 1{,}718$ lần. Các bậc dịch xa chùm phản xạ gương hơn, nên dễ tách khỏi nhau hơn.
+:::
+
+::: answer exr:dbw-c60-data
+(a) $-28$ và $+\qty{30}{\micro m}$, trung bình $\qty{29}{\micro m}$. (b) $\qty{2.32}{pm}$ và $\qty{239}{m/s}$. (c) $\qty{250}{m/s}$, tại $x = \qty{27.6}{\micro m}$. (d) Cả hai đều nhanh hơn $\qty{220}{m/s}$.
+:::
+
+::: hint exr:dbw-c60-data
+Ở (c), các phân tử có tốc độ trong một khoảng nhỏ $\mathrm{d}v$ rơi vào một khoảng $\mathrm{d}x$ với $|\mathrm{d}v| = (v^2/K)\,\mathrm{d}x$. Tìm cực đại của $\ln f + 2\ln v$ bằng cách cho đạo hàm của nó bằng không.
+:::
+
+::: solution exr:dbw-c60-data
+(a) Các điểm cao nhất là 636,5 số đếm tại $-\qty{28}{\micro m}$ và 619,4 số đếm tại $+\qty{30}{\micro m}$. Khoảng cách trung bình của chúng tới tâm là $\qty{29}{\micro m}$. (b) Bậc một rơi vào $x = L\lambda/d$, nên $\lambda = xd/L = \qty{29e-6}{m} \times \qty{100e-9}{m}/\qty{1.25}{m} = \qty{2.32}{pm}$. Với $M = \qty{1.1967e-24}{kg}$, ta có $v = h/(M\lambda) = \qty{239}{m/s}$. (c) Từ $x = K/v$ suy ra $\mathrm{d}x = -(K/v^2)\,\mathrm{d}v$. Các phân tử trong $\mathrm{d}v$ rơi vào $\mathrm{d}x$, nên mật độ theo $x$ là $f(v)\,|\mathrm{d}v/\mathrm{d}x| = f(v)v^2/K$, tỉ lệ với $v^5 e^{-((v - v_0)/v_\mathrm{m})^2}$. Cho đạo hàm của logarit của nó bằng không, ta được $5/v = 2(v - v_0)/v_\mathrm{m}^2$, hay $v^2 - v_0v - \tfrac52 v_\mathrm{m}^2 = 0$. Với $v_0 = \qty{166}{m/s}$ và $v_\mathrm{m} = \qty{92}{m/s}$, ta có $v = \tfrac12\bigl(v_0 + \sqrt{v_0^2 + 10v_\mathrm{m}^2}\bigr) = \qty{250.5}{m/s}$. Tốc độ ấy rơi vào $x = Lh/(Mdv) = \qty{27.6}{\micro m}$. (d) Tốc độ có xác suất lớn nhất của $f$ là $\qty{220}{m/s}$, rơi vào $\qty{31}{\micro m}$. Các phân tử chậm trải ra trên một khoảng $x$ rộng hơn, nên dồn lại ít hơn, và đỉnh theo $x$ thuộc về các phân tử nhanh hơn. Các điểm số liệu cách nhau $\qty{2}{\micro m}$ và tản mát vài phần trăm, nên kết quả đo $\qty{29}{\micro m}$ phù hợp với giá trị này trong phạm vi vài micrômét.
+:::
+
+::: answer exr:dbw-orbit-five
+(a) $\qty{1.662}{nm}$. (b) $2\pi r = \qty{8.312}{nm} = 5 \times \qty{1.662}{nm}$.
+:::
+
+::: solution exr:dbw-orbit-five
+(a) Tốc độ là $v = \qty{2.188e6}{m/s}/5 = \qty{4.375e5}{m/s}$, nên $\lambda = h/(m_\mathrm{e}v) = \qty{6.626e-34}{J.s}/(\qty{9.109e-31}{kg} \times \qty{4.375e5}{m/s}) = \qty{1.662}{nm}$. (b) Bán kính là $25 \times \qty{0.05292}{nm} = \qty{1.323}{nm}$, và chu vi là $2\pi r = \qty{8.312}{nm}$. Đó là $5 \times \qty{1.662}{nm}$, đúng như @eq:dbw-orbit-fit đòi hỏi với $n = 5$.
+:::
+
+::: answer exr:dbw-muonic
+(a) $\mu = 185{,}84\,m_\mathrm{e}$ và $a = \qty{284.7}{fm}$. (b) $\qty{1.789}{pm}$. (c) Khoảng 340 lần bán kính của proton.
+:::
+
+::: solution exr:dbw-muonic
+(a) $\mu = 206{,}77 \times 1836{,}15/(206{,}77 + 1836{,}15)\,m_\mathrm{e} = 185{,}84\,m_\mathrm{e}$. Bán kính bằng $a_0$ nhân với $m_\mathrm{e}/\mu$, nên $a = \qty{52.918}{pm}/185{,}84 = \qty{0.2847}{pm} = \qty{284.7}{fm}$. (b) Trên quỹ đạo $n = 1$ có đúng một bước sóng, nên $\lambda = 2\pi a = \qty{1.789}{pm}$. (c) $\qty{284.7}{fm}/\qty{0.84}{fm} = 339$. Muon ở rất xa bên ngoài proton, nhưng nó lại gần proton hơn electron 186 lần.
+:::
+
+::: answer exr:dbw-tem-voltages
+(a) $\qty{3.701}{pm}$ ở $\qty{100}{kV}$ và $\qty{2.508}{pm}$ ở $\qty{200}{kV}$. (b) 4,8 phần trăm và 9,3 phần trăm.
+:::
+
+::: solution exr:dbw-tem-voltages
+(a) Không tính tương đối tính, $\lambda = \qty{1.2264}{nm}/\sqrt{V}$ cho $\qty{3.878}{pm}$ ở $\qty{100}{kV}$ và $\qty{2.742}{pm}$ ở $\qty{200}{kV}$. Theo @eq:dbw-relativistic, các giá trị này phải chia cho $\sqrt{1 + eV/(2m_\mathrm{e}c^2)}$. Với $m_\mathrm{e}c^2 = \qty{511.0}{keV}$, thừa số này là $\sqrt{1{,}0978} = 1{,}0478$ ở $\qty{100}{kV}$ và $\sqrt{1{,}1957} = 1{,}0935$ ở $\qty{200}{kV}$. Vậy $\lambda = \qty{3.701}{pm}$ và $\qty{2.508}{pm}$. (b) Quy tắc không hiệu chỉnh cho bước sóng dài quá một lượng bằng các thừa số này trừ đi một: 4,8 phần trăm và 9,3 phần trăm.
+:::
+
+::: answer exr:dbw-tem-compare
+(a) $\qty{0.191}{nm}$. (b) Khoảng 1250 lần. (c) $\qty{117}{nm}$: nhỏ hơn khoảng 2 lần so với ánh sáng lục, và lớn hơn 610 lần so với electron.
+:::
+
+::: solution exr:dbw-tem-compare
+(a) Trong chân không $n = 1$ và $\sin\alpha \approx \alpha$, nên $\mathrm{NA} = 0{,}0080$. Với $\lambda = \qty{2.508}{pm}$ lấy từ @exr:dbw-tem-voltages, $d_\mathrm{min} = 0{,}61 \times \qty{2.508}{pm}/0{,}0080 = \qty{0.191}{nm}$. (b) Vật kính dầu cho $0{,}61 \times \qty{550}{nm}/1{,}4 = \qty{0.2396}{\micro m}$, và $\qty{239.6}{nm}/\qty{0.1912}{nm} = 1253$. (c) $d_\mathrm{min} = 0{,}61 \times \qty{250}{nm}/1{,}3 = \qty{117.3}{nm}$. Giới hạn này nhỏ hơn 2,04 lần so với ánh sáng lục, và lớn hơn 613 lần so với electron. Electron thắng nhờ bước sóng ngắn, dù khẩu độ của chúng nhỏ hơn khoảng 160 lần.
+:::
+
+::: answer exr:dbw-green-hair
+(a) $\qty{14.4}{mm}$. (b) $\qty{144}{mm}$.
+:::
+
+::: solution exr:dbw-green-hair
+(a) Theo @eq:dbw-hair-minima, khoảng cách là $\lambda L/w = \qty{532e-9}{m} \times \qty{2.00}{m}/\qty{74e-6}{m} = \qty{14.38}{mm}$. (b) Hai chỗ tối bậc 5 nằm cách chính giữa $5\lambda L/w$ về mỗi bên, nên $D = 10\lambda L/w = \qty{143.8}{mm}$. Trong ánh sáng đỏ, cùng sợi tóc ấy cho $\qty{175.7}{mm}$.
+:::
+
+::: answer exr:dbw-hair-limits
+(a) Khoảng $\qty{260}{\micro m}$; khi đó chùm chỉ rộng hơn khoảng 6 lần. (b) $\qty{433}{mm}$ và $\qty{444}{mm}$; quy tắc góc nhỏ hụt 2,4 phần trăm. (c) Bốn.
+:::
+
+::: solution exr:dbw-hair-limits
+(a) Khoảng cách $\lambda L/w$ đạt $\qty{5}{mm}$ khi $w = \qty{650e-9}{m} \times \qty{2.00}{m}/\qty{5e-3}{m} = \qty{260}{\micro m}$. Khi đó chùm $\qty{1.5}{mm}$ chỉ rộng gấp $1{,}5/0{,}26 = 5{,}8$ lần, nên sợi tóc chỉ thay được một khe một cách gần đúng. (b) Quy tắc góc nhỏ cho $\lambda L/w = \qty{433}{mm}$. Thực ra $\sin\theta = 0{,}650/3 = 0{,}2167$, nên $\theta = 12{,}5^\circ$ và $y = L\tan\theta = \qty{444}{mm}$. Quy tắc hụt 2,4 phần trăm. (c) Bậc $n$ cần $\sin\theta_n = n \times 0{,}2167 \le 1$, nên $n \le 4{,}6$. Sợi tơ cho bốn chỗ tối ở mỗi bên.
 :::

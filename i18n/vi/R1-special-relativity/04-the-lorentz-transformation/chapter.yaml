@@ -1,9 +1,10 @@
 source: content/R1-special-relativity/04-the-lorentz-transformation/chapter.yaml
-source_hash: "b4861c28"
+source_hash: "99e901c0"
 translator: agent
 reviewed_by: ""
 title: Phép biến đổi Lorentz
-budget: 28
-concepts: [lorentz-transformation]
-figures: [r1-04-opening, r1-04-two-frames, r1-04-steps, r1-04-flash, r1-04-three, r1-04-beta-gamma, r1-04-light-rays, r1-04-two-boosts, r1-04-exr-lamps]
-sources: [einstein1905d, lorentz1904, poincare1906, ignatowsky1910, taylor1992, french1968, morin2017, rindler1991]
+budget: 34
+concepts: [lorentz-transformation, velocity-addition, rapidity, fresnel-drag]
+figures: [r1-04-opening, r1-04-two-frames, r1-04-steps, r1-04-flash, r1-04-three, r1-04-beta-gamma, r1-04-light-rays, r1-04-two-boosts, r1-04-exr-lamps, r1-04-add, r1-04-across, r1-04-rapidity, r1-04-rocket, r1-04-fizeau-setup, r1-04-fizeau-shift]
+data: [fizeau-1851]
+sources: [einstein1905d, lorentz1904, poincare1906, ignatowsky1910, taylor1992, french1968, morin2017, rindler1991, fresnel1818, fizeau1851, michelson1886, laue1907]

@@ -14,7 +14,7 @@ Giả sử một cảm biến đọc các giá trị $y_j = f(t_j) + e_j$ tại 
 
 $$ \sigma_{D_0} = \frac{\sigma}{\sqrt2\,h}, \qquad \sigma_{D^2} = \frac{\sqrt6\,\sigma}{h^2}. $$ {#eq:drv-noise}
 
-Các biểu thức này có cùng dạng với các số hạng làm tròn của @sec:drv-best-step, với $\sigma$ thay cho sai số làm tròn. Giảm bước đi một nửa thì nhiễu của hệ số góc tăng gấp đôi, còn nhiễu của sai phân cấp hai tăng gấp bốn. Cuộc chạy của @sec:drv-differences đã cho thấy quy tắc thứ nhất. Tốc độ trung tâm với $h = 10$ m có độ bất định chỉ bằng một nửa so với tốc độ trên 10 m.
+Các biểu thức này có cùng dạng với các số hạng làm tròn của @sec:drv-best-step, với $\sigma$ thay cho sai số làm tròn. Giảm bước đi một nửa thì nhiễu của hệ số góc tăng gấp đôi, còn nhiễu của sai phân cấp hai tăng gấp bốn. Cuộc chạy của @sec:drv-differences đã cho thấy quy tắc thứ nhất. Tốc độ tính bằng sai phân trung tâm với $h = 10$ m có độ bất định chỉ bằng một nửa so với tốc độ trên 10 m.
 
 Cộng độ lớn của sai số cắt cụt với độ lệch chuẩn của nhiễu, như @sec:drv-best-step đã cộng hai cận. Tổng $h^2 \lvert f''' \rvert/6 + \sigma/(\sqrt2\,h)$ nhỏ nhất tại
 

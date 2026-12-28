@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.51pt" height="132.78pt" viewBox="0 0 369.51 132.78">
 <!-- figure f4-11-causal from figs/F4/f4-11-causal.py, function causal; fig:grn-causal -->
-<metadata id="m3-figure">{"name": "f4-11-causal", "source": "figs/F4/f4-11-causal.py", "function": "causal", "labels": ["fig:grn-causal"], "sha256": "136320bcfb80ad355c5a38580f1a39ea12d102cc2a5913258c19b6a29cb27ab7", "alt": "(a) The Green's function of the car corner against the time t, for a kick at 0.2 seconds: zero up to the kick, then a jump of slope into a ring that swings about zero with a period of 0.87 seconds and dies away. (b) The same function against the time t prime of the force, for the moment 1.5 seconds, marked by a dashed line: zero to the right of the line, largest less than a fifth of a second before it, below zero about 0.6 seconds before it, and small for forces long before."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-causal", "source": "figs/F4/f4-11-causal.py", "function": "causal", "labels": ["fig:grn-causal"], "sha256": "baf30d64f4c7832c4fe209b654dfbc7361e3b7e179275d3a626ca81e66c36949", "alt": "(a) The Green's function of the car corner against the time t, for a kick at 0.2 seconds: zero up to the kick, then a jump of slope into a ring that swings about zero with a period of 0.87 seconds and dies away. (b) The same function against the time t prime of the force, for the moment 1.5 seconds, marked by a dashed line: zero to the right of the line, largest less than a fifth of a second before it, below zero about 0.6 seconds before it, and small for forces long before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

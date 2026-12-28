@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các sai phân trung tâm của @sec:drv-differences cho tốc độ của Bolt tại các vạch 10, 20, ..., 90 m. Thiết bị laser đặt tốc độ cao nhất của anh tại 67,9 m, giữa hai vạch. Muốn hỏi tốc độ lớn nhất ở đâu, bạn cần thời gian tại mọi quãng đường, không chỉ tại các vạch. Một đường cong đi qua các điểm trong bảng cho ta điều đó, và hệ số góc của nó cho tốc độ ở mọi chỗ. Việc vẽ một đường cong như thế gọi là *nội suy*. Mục này dựng hai loại đường cong: một đa thức đi qua tất cả các điểm, và một chuỗi các đa thức bậc ba nối với nhau.
+Các sai phân trung tâm của @sec:drv-differences cho tốc độ của Bolt tại các vạch 10, 20, ..., 90 m. Theo thiết bị laser, anh đạt tốc độ cao nhất tại 67,9 m, giữa hai vạch. Muốn hỏi tốc độ lớn nhất ở đâu, bạn cần thời gian tại mọi quãng đường, không chỉ tại các vạch. Một đường cong đi qua các điểm trong bảng cho ta điều đó, và hệ số góc của nó cho tốc độ ở mọi chỗ. Việc vẽ một đường cong như thế gọi là *nội suy*. Mục này dựng hai loại đường cong: một đa thức đi qua tất cả các điểm, và một chuỗi các đa thức bậc ba nối với nhau.
 
 ## Đa thức đi qua các điểm
 
@@ -200,7 +200,7 @@ Spline tốt đến mức nào? Giả sử $f$ có các đạo hàm liên tục 
 
 Với hàm Runge, spline cho kết quả tốt; xem cột cuối của bảng. Sai số của nó nhỏ hơn sai số với nút Chebyshev ở mọi dòng, dù dùng các nút cách đều.
 
-## Cuộc chạy qua một spline
+## Tốc độ của Bolt tính bằng spline
 
 Bây giờ hãy trở lại với vận động viên. Cho một spline tự nhiên đi qua mười một điểm (quãng đường, thời gian) của cuộc chạy của Bolt, kể cả thời gian phản xạ tại 0 m. Hệ số góc của nó là $\mathrm{d}t/\mathrm{d}x$, nghịch đảo của tốc độ, và nó tồn tại tại mọi quãng đường. Đoạn kiểm thử in ra tốc độ tại mỗi vạch và dò từng 0,1 m để tìm tốc độ lớn nhất:
 

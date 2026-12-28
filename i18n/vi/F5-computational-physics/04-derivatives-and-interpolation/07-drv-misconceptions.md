@@ -17,5 +17,5 @@ Qua các điểm cách đều của hàm Runge, đa thức tệ hơn sau mỗi d
 :::
 
 ::: misconception mis:drv-data-derivative (Đạo hàm của số liệu cũng tốt như chính số liệu)
-Mỗi sai phân đều chia các sai số của số liệu cho một bước nhỏ. Lấy các vị trí có sai số 1 mm, đọc sau mỗi 0,01 s. Chúng cho vận tốc với nhiễu 0,071 m/s, và gia tốc với nhiễu 24,5 m/s² (@sec:drv-noisy-data). Nhiễu thứ hai gấp sáu lần biên độ của gia tốc thật. Các mốc thời gian của Bolt có độ bất định 0,02 s, bằng 1 phần trăm thời gian tại 10 m và 0,2 phần trăm tại 100 m. Thế nhưng tốc độ trung tâm tại 50 m có độ bất định 1,7 phần trăm (@sec:drv-differences). Đạo hàm của số liệu cần có độ bất định riêng, tính từ các trọng số mà phương pháp gán cho các số đọc.
+Mỗi sai phân đều chia các sai số của số liệu cho một bước nhỏ. Lấy các vị trí có sai số 1 mm, đọc sau mỗi 0,01 s. Chúng cho vận tốc với nhiễu 0,071 m/s, và gia tốc với nhiễu 24,5 m/s² (@sec:drv-noisy-data). Nhiễu thứ hai gấp sáu lần biên độ của gia tốc thật. Các mốc thời gian của Bolt có độ bất định 0,02 s, bằng 1 phần trăm thời gian tại 10 m và 0,2 phần trăm tại 100 m. Thế nhưng tốc độ tính bằng sai phân trung tâm tại 50 m có độ bất định 1,7 phần trăm (@sec:drv-differences). Đạo hàm của số liệu cần có độ bất định riêng, tính từ các trọng số mà phương pháp gán cho các số đọc.
 :::

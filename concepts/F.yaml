@@ -1328,3 +1328,9 @@
     en: [tail probabilities]
   home: F6/01-probability-for-data/03-prb-poisson
   prerequisites: [sideband-estimate]
+- id: detector-resolution
+  term:
+    en: detector resolution
+    vi: độ phân giải của máy dò
+  home: F6/01-probability-for-data/05-prb-transform
+  prerequisites: [instrument-resolution, experimental-standard-deviation]

@@ -31,9 +31,9 @@ reviewed_by: ""
 
 *Số đọc mô phỏng.* Các con số trong mục này là số đọc mô phỏng, không phải kết quả đo. Chúng được tính từ một mô hình của cú đẩy, có thêm sai số ngẫu nhiên, bằng chương trình của bộ dữ liệu `phone-push`. Hãy tự làm thí nghiệm và dùng các con số của chính bạn.
 
-Mô hình đẩy điện thoại trong 0,15 s với một gia tốc tăng lên tới 20 m/s² rồi giảm về 0. Ma sát trượt làm nó chậm dần với gia tốc $\mu g$, với $\mu = 0{,}25$. Gia tốc kế đọc sau mỗi 0,01 s trong 4 s. Mỗi số đọc có độ lệch không 0,018 m/s² và sai số ngẫu nhiên 0,030 m/s². Thước mô phỏng cho khoảng cách $0{,}363 \pm 0{,}002$ m từ vạch xuất phát tới chỗ dừng.
+Mô hình đẩy điện thoại trong 0,15 s với một gia tốc tăng lên tới 20 m/s² rồi giảm về 0. Ma sát trượt làm nó chậm dần với gia tốc $\mu g$, với $\mu = 0{,}25$. Gia tốc kế đọc sau mỗi 0,01 s trong 4 s. Mỗi số đọc có độ lệch nền 0,018 m/s² và sai số ngẫu nhiên 0,030 m/s². Thước mô phỏng cho khoảng cách $0{,}363 \pm 0{,}002$ m từ vạch xuất phát tới chỗ dừng.
 
-@fig:drv-lab (a) cho thấy phần giữa của bản ghi. Cho tới 1,02 s, các số đọc tản ra quanh một độ lệch không nhỏ. Trong lúc đẩy, chúng tăng lên tới 17,5 m/s² gần 1,08 s rồi giảm xuống. Từ 1,16 s, chúng ở quanh $-2{,}45$ m/s², tức gia tốc hãm của đoạn trượt. Giữa 1,62 s và 1,63 s, chúng nhảy trở lại độ lệch không: điện thoại đã dừng. Đoạn kiểm thử dưới đây đọc bản ghi và làm các phép phân tích của mục này:
+@fig:drv-lab (a) cho thấy phần giữa của bản ghi. Cho tới 1,02 s, các số đọc tản ra quanh một độ lệch nền nhỏ. Trong lúc đẩy, chúng tăng lên tới 17,5 m/s² gần 1,08 s rồi giảm xuống. Từ 1,16 s, chúng ở quanh $-2{,}45$ m/s², tức gia tốc hãm của đoạn trượt. Giữa 1,62 s và 1,63 s, chúng nhảy trở lại độ lệch nền: điện thoại đã dừng. Đoạn kiểm thử dưới đây đọc bản ghi và làm các phép phân tích của mục này:
 
 ```go file=examples/F5/diff/phone_test.go region=phoneexample
 func Example_phonePush() {
@@ -87,7 +87,7 @@ func Example_phonePush() {
 }
 ```
 
-Các số đọc khi điện thoại đứng yên cho độ lệch không 0,0163 m/s² và nhiễu $\sigma = 0{,}0314$ m/s². Độ lệch không được trừ khỏi mọi số đọc.
+Các số đọc khi điện thoại đứng yên cho độ lệch nền 0,0163 m/s² và nhiễu $\sigma = 0{,}0314$ m/s². Độ lệch nền được trừ khỏi mọi số đọc.
 
 ## Độ giật ở ba bước
 
@@ -98,7 +98,7 @@ Trong lúc đẩy, bước có tác dụng theo chiều ngược lại. Với $h
 Lúc dừng, gia tốc nhảy từ $-2{,}45$ m/s² về 0 giữa hai số đọc. Một bước nhảy không có đạo hàm. Sai phân qua bước nhảy bằng độ lớn bước nhảy chia cho $2h$, khoảng $2{,}45/(2h)$. Đoạn kiểm thử tìm được 124,9; 31,5 và 7,9 m/s³. Các giá trị này tăng khi bước giảm, gần với $2{,}45/(2h) = 122{,}5$; 30,6 và 7,7 m/s³. Bước nhỏ hơn làm đỉnh cao hơn và hẹp hơn, và nó không bao giờ hội tụ. Điều độ giật cho ta là thời điểm dừng: đỉnh với $h = 0{,}01$ s đánh dấu bước nhảy giữa 1,62 s và 1,63 s.
 
 ::: figure fig:drv-lab {fig=f5-04-lab width=1}
-Số đọc mô phỏng của một chiếc điện thoại bị đẩy trên mặt bàn, lấy từ bộ dữ liệu phone-push. (a) Gia tốc dọc trục dài, sau mỗi 0,01 s, sau khi đã trừ độ lệch không. Hình đánh dấu cú đẩy, đoạn trượt với gia tốc khoảng $-2{,}45$ m/s², và lúc dừng giữa 1,62 s và 1,63 s. (b) Độ giật tính bằng sai phân trung tâm với các bước $h = 0{,}01$ s (chấm rỗng), 0,04 s (đường cong màu đen) và 0,16 s (đường cong màu nhấn).
+Số đọc mô phỏng của một chiếc điện thoại bị đẩy trên mặt bàn, lấy từ bộ dữ liệu phone-push. (a) Gia tốc dọc trục dài, sau mỗi 0,01 s, sau khi đã trừ độ lệch nền. Hình đánh dấu cú đẩy, đoạn trượt với gia tốc khoảng $-2{,}45$ m/s², và lúc dừng giữa 1,62 s và 1,63 s. (b) Độ giật tính bằng sai phân trung tâm với các bước $h = 0{,}01$ s (chấm rỗng), 0,04 s (đường cong màu đen) và 0,16 s (đường cong màu nhấn).
 :::
 
 ## Tốc độ khi bắt đầu trượt
@@ -113,4 +113,4 @@ Mỗi thời điểm ấy chỉ được biết trong phạm vi nửa khoảng l
 
 Trong đoạn trượt, điện thoại đi được quãng đường $v_\mathrm{p}(t_\mathrm{s} - t_\mathrm{p})/2 = 0{,}265$ m. Độ bất định tương đối của quãng đường đó là $\sqrt{(2 \times 0{,}0088)^2 + 0{,}0019^2} = 1{,}8$ phần trăm, nên nó bằng $0{,}265 \pm 0{,}005$ m. Thước cho $0{,}363 \pm 0{,}002$ m tính từ vạch xuất phát. Hiệu số, $0{,}098 \pm 0{,}005$ m, là quãng đường đi được trước 1,16 s. Con số đó có hợp lí không? Điện thoại rời chỗ gần 1,02 s và đạt 1,14 m/s lúc 1,16 s. Trong 0,14 s đó, tốc độ trung bình của nó nằm giữa 0 và 1,14 m/s. Vậy trong lúc đẩy, điện thoại đi được từ 0 đến 0,16 m, và 0,098 m nằm trong khoảng đó. Muốn kiểm tra chặt hơn, cần toàn bộ bản ghi tốc độ trong lúc đẩy, và việc đó cần một tích phân, chủ đề của chương sau.
 
-Bản ghi của chính bạn sẽ khác. Một gia tốc kế thật thường lọc các số đọc, nên bước nhảy lúc dừng bị trải ra trên vài số đọc. Độ lệch không có thể trôi, và mặt bàn có thể không nằm ngang. Một độ nghiêng 1° cộng thêm $g \sin 1° = 0{,}17$ m/s² vào mọi số đọc dọc theo mặt nghiêng, nên hãy đo độ lệch không cả trước và sau thí nghiệm.
+Bản ghi của chính bạn sẽ khác. Một gia tốc kế thật thường lọc các số đọc, nên bước nhảy lúc dừng bị trải ra trên vài số đọc. Độ lệch nền có thể trôi, và mặt bàn có thể không nằm ngang. Một độ nghiêng 1° cộng thêm $g \sin 1° = 0{,}17$ m/s² vào mọi số đọc dọc theo mặt nghiêng, nên hãy đo độ lệch nền cả trước và sau thí nghiệm.

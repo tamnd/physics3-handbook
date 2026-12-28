@@ -1,0 +1,69 @@
+{
+ "source": "LIGO Scientific Collaboration and Virgo Collaboration, Gravitational Wave Open Science Center, GW150914 (GWTC-1-confident, v3), strain of H1",
+ "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/H-H1_GWOSC_4KHZ_R1-1126257415-4096.txt.gz",
+ "licence": "CC-BY-4.0",
+ "read_on": "2026-12-28",
+ "source_sha256_as_read": "5097fe337fbf7fb2ce4873689981b34e4e6c5bdd91dfa728f9a6c3b858396a6b",
+ "source_bytes": 164479356,
+ "sample_rate_hz": 4096,
+ "gps_start": 1126257415,
+ "gps_event": 1126259462.4,
+ "seconds_dropped_at_each_end": 8,
+ "psd": "Welch, 4 s Hann segments, half overlap, 2047 segments",
+ "band_hz": {
+  "taper_from": 15.0,
+  "pass_from": 20.0,
+  "pass_to": 1000.0,
+  "taper_to": 1100.0
+ },
+ "sigma": "1.4826 times the median absolute deviation of the whitened series",
+ "samples": 16711680,
+ "std_of_z": 0.99995,
+ "kurtosis_of_z": 3.0051,
+ "largest_abs_z": 11.694,
+ "largest_abs_z_gps": 1126259723.4412,
+ "largest_abs_z_within_half_second_of_event": 5.321,
+ "abs_z_at_least": {
+  "1": {
+   "observed": 5301151,
+   "gaussian": 5302791.668043
+  },
+  "2": {
+   "observed": 760227,
+   "gaussian": 760385.850151
+  },
+  "3": {
+   "observed": 45409,
+   "gaussian": 45118.127874
+  },
+  "4": {
+   "observed": 1145,
+   "gaussian": 1058.559317
+  },
+  "5": {
+   "observed": 9,
+   "gaussian": 9.580859
+  },
+  "6": {
+   "observed": 3,
+   "gaussian": 0.032975
+  },
+  "7": {
+   "observed": 3,
+   "gaussian": 4.3e-05
+  },
+  "8": {
+   "observed": 3,
+   "gaussian": 0.0
+  }
+ },
+ "numpy": "2.5.5",
+ "columns": {
+  "hist.csv": "lo, hi: the edges of a bin of z; count: the samples with lo <= z < hi",
+  "seconds.csv": "second: from the start of the file; gps: its GPS time; max_abs_z: the largest |z| in it"
+ },
+ "notes": [
+  "Neighbouring samples are correlated by the band limit, so the counts are not independent draws.",
+  "GWOSC asks users to acknowledge the data as CITATION.md gives."
+ ]
+}

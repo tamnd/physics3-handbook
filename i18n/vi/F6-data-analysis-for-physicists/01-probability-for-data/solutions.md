@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/01-probability-for-data/solutions.md
-source_hash: "69264fbe"
+source_hash: "fef009d8"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -31,6 +31,24 @@ reviewed_by: ""
 1. Phân bố Poisson với giá trị trung bình $1.5 + 2.5 = 4$, theo @eq:prb-poisson-sum.
 2. $b = 20 \times 10/40 = 5.0$ và $u(b) = \sqrt{20} \times 0.25 = 1.1$, nên $b = 5.0 \pm 1.1$.
 3. $1 - P(0) = 1 - e^{-1} = 0.632$.
+:::
+
+::: answer chk:prb-gaussian
+1. $z = (34.5 - 25)/5 = 1.9$, nên đuôi vào khoảng 0,029. Đuôi Poisson là 0,034.
+2. Phân bố Poisson có giá trị trung bình nhỏ thì lệch về bên phải và có đuôi dài hơn ở phía ấy. Phân bố Gauss đối xứng giảm như $e^{-z^2/2}$, nhanh hơn đuôi Poisson.
+3. Khoảng $10^8 \times 5.7 \times 10^{-7} = 57$.
+:::
+
+::: answer chk:prb-transform
+1. Tổng năng lượng là 125 GeV và tổng động lượng là $(-5, 0, 0)$ GeV, nên $m = \sqrt{125^2 - 5^2} = 124.9$ GeV.
+2. $x = \sqrt{y}$ và $\mathrm{d}y/\mathrm{d}x = 2x$, nên $f_y(y) = 1/(2\sqrt{y}) = 1$ tại $y = 0.25$.
+3. Phân bố Breit-Wigner có đuôi dày, và vài sự kiện ở xa kéo độ lệch chuẩn lên. Thước đo bền vững không bị chúng làm xê dịch.
+:::
+
+::: answer chk:prb-lab
+1. Thứ tự các cột có thể khác nhau giữa các tệp, như giữa các tệp thô và bản trích. Tên cột tìm đúng cột trong cả hai, và một tên bị thiếu sẽ báo lỗi.
+2. Có với 121,00 GeV, vì `Count` tính cả biên dưới. Không với 130,00 GeV, vì nó bỏ biên trên.
+3. $b = 18 \times 9/36 = 4.5$.
 :::
 
 ## Xác suất là gì
@@ -147,4 +165,44 @@ Câu hỏi mở. Một câu trả lời tốt chọn cách chọn chính, đối
 
 ::: hint exr:prb-sideband-choice
 Hãy xem mỗi cách chọn đặt gì vào các dải biên của nó: bao nhiêu sự kiện, và có sự kiện nào thuộc đỉnh Z dưới 100 GeV không.
+:::
+
+## Nhiễu Gauss và đuôi dày
+
+::: answer exr:prb-gauss-nine
+(a) 0,0023 khi có nửa số đếm và 0,0013 khi không có. (b) Nhỏ đi 2,3 và 3,9 lần. (c) Giá trị trung bình lớn hơn làm phân bố Poisson gần đối xứng hơn.
+:::
+
+::: solution exr:prb-gauss-nine
+(a) Độ lệch chuẩn là $\sqrt{9} = 3$. Khi có nửa số đếm, $z = (17.5 - 9)/3 = 2.83$, và $1 - \Phi(2.83) = 0.0023$. Khi không có, $z = (18 - 9)/3 = 3$, và đuôi là 0,00135. (b) $0.0053/0.0023 = 2.3$ và $0.0053/0.00135 = 3.9$. (c) Ở đây số đếm cách 3 độ lệch chuẩn, so với 3,8 của 12 trên 4,2, và giá trị trung bình lớn hơn. Độ lệch của phân bố Poisson giảm như $1/\sqrt{\mu}$, nên tại $\mu = 9$ nó nhỏ hơn tại 4,2, và phân bố Gauss gần đúng hơn.
+:::
+
+::: answer exr:prb-largest-sample
+(a) Khoảng 5,4. (b) Chúng khớp nhau: 5,47 đúng là chỗ mẫu lớn nhất trong ngần ấy mẫu Gauss phải nằm. (c) Giảm: với số mẫu độc lập bằng một phần tư, nó vào khoảng 5,2.
+:::
+
+::: solution exr:prb-largest-sample
+(a) Đặt số mẫu kì vọng nằm ngoài $\pm z$ bằng 1: $16\,711\,680 \times 2[1 - \Phi(z)] = 1$, nên $1 - \Phi(z) = 3.0 \times 10^{-8}$. Đuôi của @sec:dis-gaussian là $2.9 \times 10^{-7}$ tại 5 và giảm nhanh sau đó. Thử dần các giá trị cho $z = 5.42$. (b) Mẫu lớn nhất trong $N$ mẫu Gauss nằm gần giá trị $z$ này; trung vị của nó là 5,48. Vậy 5,47 là điều nhiễu Gauss vẫn cho, và mẫu 5,32 vào lúc GW150914 không có gì đáng chú ý. Chỉ nhiễu đột biến ở 11,7 là vượt xa. (c) Ít mẫu độc lập hơn thì ít cơ hội đạt một giá trị lớn hơn, nên mẫu lớn nhất kì vọng thấp hơn. Với một phần tư số mẫu, $z = 5.17$. Đáp số chỉ xê dịch vài phần mười, vì đuôi giảm rất dốc.
+:::
+
+::: hint exr:prb-largest-sample
+Ở câu (a), bạn cần giá trị $z$ mà số mẫu kì vọng nằm ngoài nó, $N \times 2[1 - \Phi(z)]$, bằng 1. Hãy thử $z = 5$, tại đó $2[1 - \Phi] = 5.7 \times 10^{-7}$, rồi lớn hơn một chút.
+:::
+
+## Những đại lượng tính từ dữ liệu
+
+::: answer exr:prb-two-photons
+(a) Xem lời giải. (b) $\theta = 124^\circ$. (c) $180^\circ$: hai photon phải bay ngược chiều nhau.
+:::
+
+::: solution exr:prb-two-photons
+(a) Với hai hạt, $m^2 = (E_1 + E_2)^2 - |\mathbf{p}_1 + \mathbf{p}_2|^2 = E_1^2 + E_2^2 + 2E_1E_2 - p_1^2 - p_2^2 - 2\,\mathbf{p}_1 \cdot \mathbf{p}_2$. Với photon, $p_1 = E_1$ và $p_2 = E_2$, còn $\mathbf{p}_1 \cdot \mathbf{p}_2 = E_1E_2\cos\theta$. Vậy $m^2 = 2E_1E_2(1 - \cos\theta)$. (b) $1 - \cos\theta = 125^2/(2 \times 100 \times 50) = 1.5625$, nên $\cos\theta = -0.5625$ và $\theta = 124^\circ$. (c) $1 - \cos\theta = 125^2/(2 \times 62.5^2) = 2$, nên $\cos\theta = -1$. Khi hai năng lượng bằng nhau, góc không thể nhỏ hơn $180^\circ$. Đó là phân rã của hạt đứng yên.
+:::
+
+::: answer exr:prb-z-width
+(a) 3,35 GeV và 2,49 GeV. (b) 3,13 GeV và 2,46 GeV. (c) Độ lệch chuẩn, giảm 6 phần trăm so với 1 phần trăm.
+:::
+
+::: solution exr:prb-z-width
+(a) 47 sự kiện có giá trị trung bình 90,85 GeV, độ lệch chuẩn 3,35 GeV và độ lệch chuẩn bền vững 2,49 GeV. (b) Hai sự kiện xa trung vị nhất nằm ở 97,49 và 84,64 GeV. Bỏ chúng đi, độ lệch chuẩn là 3,13 GeV và độ lệch chuẩn bền vững là 2,46 GeV. (c) Độ lệch chuẩn giảm 6 phần trăm, thước đo bền vững giảm 1 phần trăm. Chỉ hai trong 47 sự kiện đã làm độ lệch chuẩn xê dịch chừng ấy. Một đỉnh Breit-Wigner luôn có những sự kiện ở xa như thế, nên độ lệch chuẩn của nó phụ thuộc vào sự may rủi của vài sự kiện, và vào chỗ cắt cửa sổ.
 :::

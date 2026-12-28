@@ -1,0 +1,69 @@
+# R1, chapter 4, fig:lrt-fizeau-shift. Fizeau's double shift of the fringes, as figs/R1/r1-04-fizeau-shift.py,
+# eq:lrt-drag and eq:lrt-fizeau-shift. Tubes of 1.487 m and light of 530 nm, the choice of sec:lrt-fizeau-lab. The
+# drag coefficient is f = 1 - 1/n^2, light in the water gains f w, and the double shift is 8 L n^2 f w/(lambda c).
+# The start values are Fizeau's speed, 7.059 m/s, and n = 1.333: f = 0.4372, a shift of 0.4106 fringe, and 0.939
+# fringe for the full drag (sec:lrt-fizeau-lab). Fizeau's observation, 0.46 fringe, is fixed in the drawing.
+inputs:
+  - key: w
+    label:
+      en: "Speed of the water, <var>w</var> (m/s)"
+      vi: "Tốc độ của nước, <var>w</var> (m/s)"
+    min: 0
+    max: 10
+    step: 0.001
+    start: 7.059
+  - key: n
+    label:
+      en: "Refractive index of the liquid, <var>n</var>"
+      vi: "Chiết suất của chất lỏng, <var>n</var>"
+    min: 1
+    max: 1.6
+    step: 0.001
+    start: 1.333
+readout:
+  - key: f
+    label:
+      en: "Drag coefficient of Fresnel, <var>f</var> = 1 − 1/<var>n</var>²"
+      vi: "Hệ số kéo theo Fresnel, <var>f</var> = 1 − 1/<var>n</var>²"
+    unit: ""
+    digits: 4
+  - key: gain
+    label:
+      en: "Speed that light gains from the water, <var>f</var><var>w</var>"
+      vi: "Tốc độ ánh sáng nhận thêm từ nước, <var>f</var><var>w</var>"
+    unit: "m/s"
+    digits: 2
+  - key: shift
+    label:
+      en: "Double shift of the fringes, Δ<var>N</var>"
+      vi: "Độ dịch kép của vân, Δ<var>N</var>"
+    unit: ""
+    digits: 3
+  - key: full
+    label:
+      en: "Double shift for the full drag"
+      vi: "Độ dịch kép khi kéo theo hoàn toàn"
+    unit: ""
+    digits: 3
+say:
+  flow:
+    en: "Light in the water gains {gain} m/s, and the fringes move by {shift} fringe between the two directions of the flow. The full drag would give {full} fringe."
+    vi: "Ánh sáng trong nước nhận thêm {gain} m/s, và vân dịch đi {shift} vân giữa hai chiều chảy. Nếu kéo theo hoàn toàn thì độ dịch là {full} vân."
+  still:
+    en: "The water is at rest, so the two beams take the same time and the fringes do not move."
+    vi: "Nước đứng yên, nên hai chùm sáng đi hết cùng một thời gian và vân không dịch chuyển."
+checks:
+  # sec:lrt-fizeau-lab: 7.059 m/s and n = 1.333 give f = 0.4372, 0.4106 fringe and 0.939 for the full drag
+  - in: {}
+    out: {f: 0.4372186444960827, shift: 0.4105882692685766, full: 0.939091400692212, gain: 3.086326411497848, say: flow}
+  # the low end of the speed: still water
+  - in: {w: 0}
+    out: {f: 0.4372186444960827, shift: 0, full: 0, gain: 0, say: still}
+  # the high end of the speed
+  - in: {w: 10}
+    out: {f: 0.4372186444960827, shift: 0.581652173492813, full: 1.3303462256583256, gain: 4.372186444960827, say: flow}
+  # the ends of the index: no drag at n = 1, more at n = 1.6
+  - in: {n: 1}
+    out: {f: 0, shift: 0, full: 0.5285031314236354, gain: 0, say: flow}
+  - in: {n: 1.6}
+    out: {f: 0.609375, shift: 0.8244648850208715, full: 1.352968016444507, gain: 4.301578125, say: flow}

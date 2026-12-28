@@ -12,7 +12,7 @@ CMS has since made part of its data open to anyone [@mccauley2019]. The files ho
 
 Is that bin a particle, or is it chance? Counts scatter. A bin that expects one or two events will now and then get five, or seven. The question of this chapter is how often chance by itself would do what the data did. To answer it we need four things. We need to say what a probability means for a measurement. We need the efficiency of the selection, since a detector misses some leptons. We need the distribution of a count on a background, and an estimate of that background from the data. With these, the first half of the chapter gives a number for the bin of 7.
 
-The second half compares the Poisson tail with the Gaussian one and looks at the noise of a real detector. It builds the mass of four leptons from their momenta and reads the CMS files in a lab. The numbers come from a short Go package, `examples/F6/counts`, tested on simulated counts with a known answer before it touches the real events.
+The second half compares the Poisson tail with the Gaussian one and looks at the noise of a real detector. It builds the mass of four leptons from their momenta and reads the CMS files in a lab. The numbers come from two short Go packages, `examples/F6/counts` and `examples/F6/fourlep`. Each is tested on simulated data with a known answer before it touches the real events.
 
 ## Goals
 
