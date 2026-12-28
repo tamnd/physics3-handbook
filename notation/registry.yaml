@@ -2613,6 +2613,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the invariant mass of a system of particles'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the mass of the whole atom'
@@ -7488,6 +7491,10 @@ symbols:
     macro: '\theta^*'
     meaning: the best angle of a throw
     volume: B1
+    local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the angle of a product to the motion of the parent, in the rest frame of the parent'
   # B1 Physics of Everyday Things, chapter 2
   - latex: 't_\mathrm{f}'
     macro: 't_\mathrm{f}'
@@ -8937,6 +8944,10 @@ symbols:
     macro: 'K_\mathrm{th}'
     meaning: 'the threshold of an inelastic collision'
     volume: Q1
+    local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the threshold energy of a reaction on a target at rest'
   - latex: 'V_\mathrm{a}'
     macro: 'V_\mathrm{a}'
     meaning: 'the accelerating voltage'
@@ -12620,6 +12631,23 @@ symbols:
     macro: 'P^\mu'
     meaning: 'the four-momentum of a particle, $mU^\mu = (E/c, \mathbf{p})$'
     concept: four-momentum
+    volume: R1
+  # R1 Special Relativity, chapter 9
+  - latex: 'p^*'
+    macro: 'p^*'
+    meaning: 'the momentum of each product of a two-body decay in the rest frame of the parent'
+    volume: R1
+  - latex: 'E_\mathrm{cm}'
+    macro: 'E_\mathrm{cm}'
+    meaning: 'the energy of two colliding particles in their centre-of-momentum frame, their invariant mass times $c^2$'
+    volume: R1
+  - latex: 'E^*'
+    macro: 'E^*'
+    meaning: 'the energy of one particle in the centre-of-momentum frame, or of one product in the rest frame of the parent'
+    volume: R1
+  - latex: '\mathbf{v}_\mathrm{cm}'
+    macro: '\mathbf{v}_\mathrm{cm}'
+    meaning: 'the velocity of the centre-of-momentum frame of a group of particles'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
