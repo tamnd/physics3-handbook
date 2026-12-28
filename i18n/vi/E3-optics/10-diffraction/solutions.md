@@ -285,7 +285,7 @@ Với câu (a), hãy bình phương $L + n\lambda/2$. Với câu (c), hãy viế
 
 (b) Vòng tối thứ nhất nằm ở $0{,}38\lambda L/b = 0{,}38 \times 532 \times 10^{-9} \times 1{,}5/(2{,}5 \times 10^{-3}) = 1{,}2 \times 10^{-4}$ m, tức \qty{0.12}{mm}.
 
-(c) Đới ở vành có bề rộng $\lambda L/(2b) = 532 \times 10^{-9} \times 1{,}5/(5{,}0 \times 10^{-3}) = 1{,}6 \times 10^{-4}$ m, tức \qty{0.16}{mm}. Viên bi của ổ bi tròn tới khoảng một micromét, tốt hơn mức này cả trăm lần.
+(c) Đới ở vành có bề rộng $\lambda L/(2b) = 532 \times 10^{-9} \times 1{,}5/(5{,}0 \times 10^{-3}) = 1{,}6 \times 10^{-4}$ m, tức \qty{0.16}{mm}. Viên bi của ổ bi tròn tới khoảng một micrômét, tốt hơn mức này cả trăm lần.
 :::
 
 ::: answer exr:dif-edge-distance

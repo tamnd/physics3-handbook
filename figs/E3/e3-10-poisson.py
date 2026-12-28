@@ -93,7 +93,7 @@ def poisson(a, b):
     ys = np.concatenate([I[::-1], I[1:]])
     keep = np.abs(xs) <= 3.0
     g = ph.Frame(b, (-3.0, 3.0), (0.0, 1.6), box=(0, 0, 3.4, 2.3))
-    g.axes("X", r"I/I_\mathrm{A}", xunit="mm", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1, 1.5], grid=False,
+    g.axes("X", r"I/I_A", xunit="mm", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1, 1.5], grid=False,
            over=0.12)
     for s in (-1, 1):
         b.segment(g(s * B, 0.0), g(s * B, 1.6), color="ink", width=style.CONSTR, dash="dashed")
