@@ -14,8 +14,9 @@ A1_K. The continuum, 1, is a thin dashed line, and the area between it and the c
 Asserted: (b) D2 falls to 0.71 near 589.00 nm and D1 to 0.76 near 589.60 nm, and the top between them is 0.92 (0.709,
 0.764, 0.918); (c) has one minimum, 0.84 (0.839); the equivalent width over 588.0 to 590.6 nm (eq_width, trapezoids)
 is 0.236 nm in the atlas, 0.233 nm in (b) and 0.231 nm in (c). The depths of (b) and (c) and the three widths are
-printed in the panels, the depths under the dips and the widths at the right, halfway up. The curves are drawn with
-every second point of the grid (3401 and 1701 points), the atlas with all of them.
+printed in the panels, the depths below the dips (those of (b) below and to the left, clear of the ticks) and the
+widths at the lower right. The curves are drawn with every second point of the grid (3401 and 1701 points), the atlas
+with all of them.
 """
 
 import numpy as np
@@ -63,7 +64,7 @@ def solar_d(a, b, c):
     xt = [588.5, 589.0, 589.5, 590.0]
     for k, (cv, f, step) in enumerate(((a, F0, 1), (b, F_LAB, 2), (c, F_A1, 2))):
         fr = ph.Frame(cv, XR, YR, box=BOX)
-        fr.axes(r"\lambda", r"\text{flux}", "nm", xticks=xt, yticks=[0, 0.5, 1], grid=False, over=(0.2, 0.1))
+        fr.axes(r"\lambda", r"\text{flux}", "nm", xticks=xt, yticks=[0, 0.5, 1], grid=False, over=(0.2, 0.25))
         lam, y = LAM[WIN][::step], f[WIN][::step]
         if lam[-1] < XR[1] - 1e-9:
             lam, y = np.append(lam, LAM[WIN][-1]), np.append(y, f[WIN][-1])
@@ -71,12 +72,12 @@ def solar_d(a, b, c):
                    opacity=0.22, layer=FILL)
         fr.curve((lam, y), color="accent", width=style.CURVE if k else style.VECTOR)
         cv.path([fr(XR[0], 1.0), fr(XR[1], 1.0)], color="ink", width=style.CONSTR, dash="dashed")
-        cv.text(fr(590.24, 0.5), f"{EW[k]:.3f} nm", pos="left", gap=2)
+        cv.text(fr(590.28, 0.38), f"{EW[k]:.3f} nm", pos="left", gap=0)
         if k == 0:
             for lam0, name in ((D2, r"\mathrm{D}_2"), (D1, r"\mathrm{D}_1")):
                 cv.path([fr(lam0, 0.0), fr(lam0, 1.05)], color="ink", width=style.CONSTR, dash="dotted")
                 # low down, where the cores are narrow, so that (a) is no taller than (b) and (c)
-                cv.label(fr(lam0, 0.22), name, pos="left", gap=4)
-    b.label(ph.Frame(b, XR, YR, box=BOX)(_d2[1], _d2[0]), "0.71", pos="below", gap=3)
+                cv.label(fr(lam0, 0.3), name, pos="left", gap=6)
+    b.label(ph.Frame(b, XR, YR, box=BOX)(_d2[1], _d2[0]), "0.71", pos="below left", gap=3)
     b.label(ph.Frame(b, XR, YR, box=BOX)(_d1[1], _d1[0]), "0.76", pos="below left", gap=3)
     c.label(ph.Frame(c, XR, YR, box=BOX)(_a1[1], _a1[0]), "0.84", pos="below", gap=3)
