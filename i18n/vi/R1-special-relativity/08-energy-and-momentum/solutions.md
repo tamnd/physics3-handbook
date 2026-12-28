@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:emc-field
-(a) Tích $pc$ tăng \qty{0.29979}{MeV} mỗi nano giây, nên nó đạt \qty{0.511}{MeV} sau $0{,}511/0{,}29979 = \qty{1.7045}{ns}$. Khi đó $E = \sqrt{2} \times 0{,}511 = \qty{0.72266}{MeV}$ theo @eq:emc-relation, và $u/c = pc/E = 1/\sqrt{2} = 0{,}70711$ theo @eq:emc-velocity. (b) $K = 0{,}72266 - 0{,}51100 = \qty{0.21166}{MeV}$. Lực thực hiện công \qty{1}{MeV} trên mỗi mét, nên electron đã đi được \qty{0.21166}{m}, tức \qty{21.2}{cm}. (c) Cả hai lí thuyết đều viết định luật dưới dạng $dp/dt = F$, nên cả hai đều cho $p = Ft$. Động lượng $mu$ của Newton bằng $mc$ khi $p = mc$, đó chính là thời điểm ở (a).
+(a) Tích $pc$ tăng \qty{0.29979}{MeV} mỗi nanô giây, nên nó đạt \qty{0.511}{MeV} sau $0{,}511/0{,}29979 = \qty{1.7045}{ns}$. Khi đó $E = \sqrt{2} \times 0{,}511 = \qty{0.72266}{MeV}$ theo @eq:emc-relation, và $u/c = pc/E = 1/\sqrt{2} = 0{,}70711$ theo @eq:emc-velocity. (b) $K = 0{,}72266 - 0{,}51100 = \qty{0.21166}{MeV}$. Lực thực hiện công \qty{1}{MeV} trên mỗi mét, nên electron đã đi được \qty{0.21166}{m}, tức \qty{21.2}{cm}. (c) Cả hai lí thuyết đều viết định luật dưới dạng $dp/dt = F$, nên cả hai đều cho $p = Ft$. Động lượng $mu$ của Newton bằng $mc$ khi $p = mc$, đó chính là thời điểm ở (a).
 :::
 
 ::: answer exr:emc-k-electron
@@ -91,7 +91,7 @@ Theo @eq:emc-kinetic, $K = (\gamma_u - 1) \times \qty{0.511}{MeV}$. Ở $0{,}5c$
 :::
 
 ::: solution exr:emc-kettle
-Nhiệt lượng là $1{,}5 \times 4186 \times 80 = \qty{502320}{J}$. Chia cho $c^2 = \qty{8.988e16}{m^2/s^2}$, ta được \qty{5.59e-12}{kg}, vài nanogam. So với \qty{1.5}{kg}, lượng này bằng $3{,}7 \times 10^{-12}$.
+Nhiệt lượng là $1{,}5 \times 4186 \times 80 = \qty{502320}{J}$. Chia cho $c^2 = \qty{8.988e16}{m^2/s^2}$, ta được \qty{5.59e-12}{kg}, vài nanôgam. So với \qty{1.5}{kg}, lượng này bằng $3{,}7 \times 10^{-12}$.
 :::
 
 ::: answer exr:emc-stick-rest

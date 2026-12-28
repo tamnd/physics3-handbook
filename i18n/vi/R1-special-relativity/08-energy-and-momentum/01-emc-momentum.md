@@ -79,7 +79,7 @@ Một điện trường \qty{1}{MV/m} đẩy một electron dọc $x$ từ trạ
 
 *Lời giải.* Lực là $eE$, lực này làm năng lượng của electron tăng \qty{1}{MeV} trên mỗi mét. Trong thời gian $t$, tích $pc$ tăng một lượng $Fct = \qty{1}{MeV/m} \times \qty{0.29979}{m/ns} \times t$. Sau \qty{1}{ns}, $pc = \qty{0.29979}{MeV}$. Electron có $mc^2 = \qty{0.51100}{MeV}$, nên theo @eq:emc-constant-force, $u/c = 0{,}29979/\sqrt{0{,}29979^2 + 0{,}51100^2} = 0{,}29979/0{,}59245 = 0{,}50602$. Newton cho $u/c = p/mc = 0{,}29979/0{,}51100 = 0{,}58668$. Sau \qty{10}{ns}, $pc = \qty{2.9979}{MeV}$ và $u/c = 2{,}9979/3{,}0412 = 0{,}98578$, trong khi Newton cho $5{,}8668$.
 
-*Kiểm tra.* Lúc đầu hai tốc độ trùng nhau. Sau một nano giây, Newton đã nhanh quá 16%, và sau mười nano giây thì tốc độ của Newton vượt cả ánh sáng. Động lượng như nhau trong cả hai lí thuyết, $Ft$; tốc độ đi kèm với nó thì khác.
+*Kiểm tra.* Lúc đầu hai tốc độ trùng nhau. Sau một nanô giây, Newton đã nhanh quá 16%, và sau mười nanô giây thì tốc độ của Newton vượt cả ánh sáng. Động lượng như nhau trong cả hai lí thuyết, $Ft$; tốc độ đi kèm với nó thì khác.
 :::
 
 ::: check chk:emc-momentum
