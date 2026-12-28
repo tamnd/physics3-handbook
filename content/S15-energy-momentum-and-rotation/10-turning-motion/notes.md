@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The MacTutor biography of Roger Cotes (1682 to 1716), a mathematician at Cambridge, says that he invented radian measure [@oconnor2005]. The word radian is usually credited to James Thomson, the elder brother of Lord Kelvin. It first appeared in print on 5 June 1873, in examination questions that he set at Queen's College, Belfast. The mathematician Thomas Muir had weighed the names rad, radial and radian in 1869, and he took radian in 1874 [@mactutor-words-r]. Today the SI lists the radian as the coherent unit of plane angle, and its definition is the one in @eq:rot-radian [@bipm2019].
+The MacTutor biography of Roger Cotes (1682 to 1716), a mathematician at Cambridge, says that he invented radian measure [@oconnor2005]. The word radian is usually credited to James Thomson, the elder brother of Lord Kelvin. It first appeared in print on 5 June 1873, in examination questions that he set at Queen's College, Belfast. The mathematician Thomas Muir had weighed the names rad, radial and radian in 1869, and took radian in 1874 [@mactutor-words-r]. Today the SI lists the radian as the coherent unit of plane angle, and its definition is the one in @eq:rot-radian [@bipm2019].
 
 ## Uses today
 
