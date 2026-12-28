@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-08-relatives.py in Vietnamese.
+'hydrogen with a muon': 'hiđrô có muon'
+'hydrogen': 'hiđrô'
+'positronium': 'positroni'
+'hydrogen, $n = 110$': 'hiđrô, $n = 110$'
+'in copper oxide, $n = 2$ to 25': 'trong đồng oxit, $n = 2$ đến 25'
+'Both axes go up in factors of ten: size from a ten-thousandth of a nanometre to a thousand nanometres, energy from a ten-thousandth to ten thousand electronvolts. One straight line falls from the upper left to the lower right. On it lie, from the top, hydrogen with a muon, hydrogen, positronium close below it, and at the other end hydrogen with n = 110. The point of the helium ion lies a little above the line. A row of points for copper oxide runs along below the line down to n = 25.': 'Hai trục tăng theo từng bậc mười lần: kích thước từ một phần vạn nanômét đến một nghìn nanômét, năng lượng từ một phần vạn đến mười nghìn electronvôn. Một đường thẳng hạ từ phía trên bên trái xuống phía dưới bên phải. Nằm trên đường này, kể từ trên xuống, là hiđrô có muon, hiđrô, positroni ở ngay dưới nó, và ở đầu kia là hiđrô với n = 110. Điểm của ion heli nằm cao hơn đường này một chút. Một dãy điểm của đồng oxit chạy dọc phía dưới đường này cho đến n = 25.'

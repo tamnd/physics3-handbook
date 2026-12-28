@@ -61,7 +61,7 @@ Now look at the levels. For $m = 2$ the four lines give 27419.60, 27419.65, 2741
 With all the lines of the tables the gaps are $0.215 \pm 0.010$ for $n = 2$ and $0.060 \pm 0.004$ for $n = 3$, @fig:hyd-lab-gaps. So the gaps are real. The theory is right to one part in $10^5$, and at the next digit it fails.
 
 ::: figure fig:hyd-lab-gaps {fig=q2-08-lab-gaps width=1}
-The gap between the measured and the calculated depth of the levels $n = 2$ and $n = 3$. Each point is one line, and the bar is its error. The bands show the means. Without a fault in the theory all points would scatter about zero.
+The gap between the measured and the calculated depth of the levels $n = 2$ and $n = 3$. Each point is one line with an error below $\qty{0.1}{cm^{-1}}$, and the bar is this error. The bands show the means of all lines. Without a fault in the theory all points would scatter about zero.
 :::
 
 ## Searching for the cause

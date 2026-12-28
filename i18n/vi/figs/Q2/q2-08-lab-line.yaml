@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-08-lab-line.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'The wave number in units of a hundred thousand per centimetre against one over m squared minus one over n squared, both axes from 0 to 1. A thin straight line goes from the origin to 1.1 at the upper right. The points of all measured lines lie on it in three groups: for the lower level 3 close to the origin, for 2 between 0.14 and 0.25, and for 1 between 0.75 and 1.': 'Số sóng, tính theo đơn vị một trăm nghìn trên centimét, theo hiệu của một trên m bình phương và một trên n bình phương, từ 0 đến 1. Một đường thẳng mảnh đi từ gốc đến 1,1 ở phía trên bên phải. Các điểm của mọi vạch đo được nằm trên nó thành ba nhóm: nhóm có mức dưới 3 ở gần gốc, nhóm có mức dưới 2 từ 0,14 đến 0,25, và nhóm có mức dưới 1 từ 0,75 đến 1.'

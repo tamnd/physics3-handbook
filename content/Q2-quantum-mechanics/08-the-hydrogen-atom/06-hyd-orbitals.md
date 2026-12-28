@@ -42,7 +42,7 @@ A picture of an orbital shows two circles and one straight line. Which state is 
 A cut shows $\psi$. An experiment does not find $\psi$, it finds electrons at places. The second picture imitates this. Take many atoms in the same state, measure in each one where the electron is, and put a dot there. All dots in one drawing make a cloud, as in @fig:hyd-opening.
 
 ::: figure fig:hyd-three-pictures {fig=q2-08-three-pictures width=1 interactive=hyd-dots}
-The state $2\mathrm{p}_z$ in three pictures of the same scale. (a) A cut with the sign of $\psi$. (b) The results of 900 measurements, seen from the side. (c) A surface that holds the electron in 90 of 100 measurements. In the moving figure the dots come one after the other, for a state of your choice.
+The state $2\mathrm{p}_z$ in three pictures of the same scale. (a) A cut with the sign of $\psi$. (b) The results of 900 measurements, seen from the side. (c) A surface that holds the electron in 90 of 100 measurements. In the moving figure you choose a state and let the dots come one after the other. You can also look down on the cloud from above.
 :::
 
 The cloud shows the density, and with it all balls and planes that stay empty. It does not show the sign of $\psi$. And it is easy to misread. The dots are many results, but there is one electron in the atom. It is not spread out like fog, and it is not running from dot to dot. Each dot belongs to a new atom that was prepared in the same way.
