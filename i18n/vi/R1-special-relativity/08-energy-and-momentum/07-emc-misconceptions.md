@@ -25,7 +25,7 @@ Với photon $E = pc$, và theo @eq:emc-relation khối lượng của nó bằn
 :::
 
 ::: misconception mis:emc-chemistry (Các phản ứng hoá học không làm thay đổi khối lượng)
-Chúng có làm thay đổi, theo cùng quy tắc như các phản ứng hạt nhân. Với sự cháy của hiđrô, độ thay đổi bằng $1{,}8 \times 10^{-10}$ khối lượng, nhỏ hơn khoảng 300 lần so với mức mà một cái cân đọc tới microgam phát hiện được trên \qty{18}{g} (@sec:emc-nuclear). Các nhà hoá học bỏ qua nó là đúng, nhưng nó vẫn có thật.
+Chúng có làm thay đổi, theo cùng quy tắc như các phản ứng hạt nhân. Với sự cháy của hiđrô, độ thay đổi bằng $1{,}8 \times 10^{-10}$ khối lượng, nhỏ hơn khoảng 300 lần so với mức mà một cái cân đọc tới micrôgam phát hiện được trên \qty{18}{g} (@sec:emc-nuclear). Các nhà hoá học bỏ qua nó là đúng, nhưng nó vẫn có thật.
 :::
 
 ::: misconception mis:emc-momentum-lost (Ở tốc độ cao năng lượng được bảo toàn nhưng động lượng thì không)

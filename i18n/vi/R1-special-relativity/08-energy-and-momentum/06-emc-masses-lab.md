@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: lab lab:emc-binding (Đường cong năng lượng liên kết từ các khối lượng) {kind=data data=ame2020}
 *Dụng cụ.* Một máy tính có Python hoặc một bảng tính.
 
-*Dữ liệu.* Bộ dữ liệu `ame2020` chứa các khối lượng đo được trong bảng khối lượng nguyên tử năm 2020 [@wang2021; @huang2021], mỗi hàng cho một trong 2550 hạt nhân. Mỗi hàng cho $Z$, $N$, $A$, kí hiệu của nguyên tố, khối lượng của nguyên tử trung hoà tính bằng micro-u kèm độ bất định, và năng lượng liên kết riêng do chính bảng đó tính. Hai hàng đầu tiên là neutron và nguyên tử hiđrô 1.
+*Dữ liệu.* Bộ dữ liệu `ame2020` chứa các khối lượng đo được trong bảng khối lượng nguyên tử năm 2020 [@wang2021; @huang2021], mỗi hàng cho một trong 2550 hạt nhân. Mỗi hàng cho $Z$, $N$, $A$, kí hiệu của nguyên tố, khối lượng của nguyên tử trung hoà tính bằng micrô-u kèm độ bất định, và năng lượng liên kết riêng do chính bảng đó tính. Hai hàng đầu tiên là neutron và nguyên tử hiđrô 1.
 
 *Các bước.*
 
@@ -53,5 +53,5 @@ Bài thực hành không đo gì mới; nó chỉ đọc một cái bảng. Như
 ::: check chk:emc-masses-lab
 1. Vì sao hiđrô 1 không có điểm nào trên đường cong?
 2. Một phản ứng phải đi theo hướng nào dọc đường cong thì mới tỏa năng lượng?
-3. Độ bất định của khối lượng một hạt nhân là 1 micro-u. Độ bất định của năng lượng liên kết của nó là bao nhiêu?
+3. Độ bất định của khối lượng một hạt nhân là 1 micrô-u. Độ bất định của năng lượng liên kết của nó là bao nhiêu?
 :::

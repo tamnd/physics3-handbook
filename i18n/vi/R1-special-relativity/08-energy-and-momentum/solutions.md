@@ -175,7 +175,7 @@ Theo @eq:emc-beta-k, $u/c = \sqrt{15 \times (15 + 2 \times 938{,}272)}/(15 + 938
 :::
 
 ::: solution exr:emc-field-track
-(a) Điện trường làm năng lượng tăng \qty{1}{MeV} trên mỗi mét, nên electron cần \qty{15}{m}. (b) Ở \qty{15}{MeV}, $E = \qty{15.511}{MeV}$ và $pc = \sqrt{15{,}511^2 - 0{,}511^2} = \qty{15.5026}{MeV}$. Tích $pc$ tăng \qty{0.29979}{MeV} mỗi nano giây, nên thời gian là $15{,}5026/0{,}29979 = \qty{51.71}{ns}$. (c) Tốc độ trung bình là $\qty{15}{m}/\qty{51.71}{ns} = \qty{0.29007}{m/ns}$, tức $0{,}9676c$. Trên phần lớn quãng đường, electron chuyển động gần với tốc độ $c$.
+(a) Điện trường làm năng lượng tăng \qty{1}{MeV} trên mỗi mét, nên electron cần \qty{15}{m}. (b) Ở \qty{15}{MeV}, $E = \qty{15.511}{MeV}$ và $pc = \sqrt{15{,}511^2 - 0{,}511^2} = \qty{15.5026}{MeV}$. Tích $pc$ tăng \qty{0.29979}{MeV} mỗi nanô giây, nên thời gian là $15{,}5026/0{,}29979 = \qty{51.71}{ns}$. (c) Tốc độ trung bình là $\qty{15}{m}/\qty{51.71}{ns} = \qty{0.29007}{m/ns}$, tức $0{,}9676c$. Trên phần lớn quãng đường, electron chuyển động gần với tốc độ $c$.
 :::
 
 ::: answer exr:emc-dd

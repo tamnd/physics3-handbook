@@ -84,7 +84,7 @@ Các neutrino mang một phần nhỏ của năng lượng đó ra khỏi Mặt 
 
 ## Hoá học
 
-Một phản ứng hoá học cũng làm thay đổi khối lượng theo cùng quy tắc, nhưng ít hơn rất nhiều. Khi hiđrô cháy tạo thành một mol nước lỏng, \qty{18.015}{g}, nó tỏa ra $\qty{285.8}{kJ}$ [@cox1989]. Khối lượng mất đi là $\qty{285.8e3}{J}/c^2 = \qty{3.180e-12}{kg}$, bằng $1{,}77 \times 10^{-10}$ khối lượng. Một cái cân đo \qty{18}{g} chính xác tới một microgam đọc được một phần $1{,}8 \times 10^{7}$, nên độ thay đổi này nhỏ hơn khoảng 300 lần so với mức cân phát hiện được. @fig:emc-fractions so sánh phần khối lượng mà mỗi loại phản ứng giải phóng.
+Một phản ứng hoá học cũng làm thay đổi khối lượng theo cùng quy tắc, nhưng ít hơn rất nhiều. Khi hiđrô cháy tạo thành một mol nước lỏng, \qty{18.015}{g}, nó tỏa ra $\qty{285.8}{kJ}$ [@cox1989]. Khối lượng mất đi là $\qty{285.8e3}{J}/c^2 = \qty{3.180e-12}{kg}$, bằng $1{,}77 \times 10^{-10}$ khối lượng. Một cái cân đo \qty{18}{g} chính xác tới một micrôgam đọc được một phần $1{,}8 \times 10^{7}$, nên độ thay đổi này nhỏ hơn khoảng 300 lần so với mức cân phát hiện được. @fig:emc-fractions so sánh phần khối lượng mà mỗi loại phản ứng giải phóng.
 
 ::: figure fig:emc-fractions {fig=r1-08-fractions width=0.9}
 Phần khối lượng mà một phản ứng tỏa ra dưới dạng năng lượng, trên thang lũy thừa của mười. Hiđrô cháy thành nước cho $1{,}8 \times 10^{-10}$; sự phân hạch của urani 235 cho $7{,}9 \times 10^{-4}$; phản ứng nhiệt hạch đơteri và triti cho $3{,}8 \times 10^{-3}$; sự đốt hiđrô thành heli trong Mặt Trời cho $7{,}1 \times 10^{-3}$. Một electron và một positron huỷ nhau cho toàn bộ khối lượng của chúng, tức 1.
