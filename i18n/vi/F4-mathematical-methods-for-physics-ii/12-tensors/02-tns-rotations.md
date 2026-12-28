@@ -19,7 +19,7 @@ $$ \mathsf{R} = \begin{pmatrix} \cos\phi & \sin\phi \\ -\sin\phi & \cos\phi \end
 Đây là chuyển vị của ma trận ở F3, Chương 10, dùng để quay một vectơ một góc $\phi$. Quay các trục theo một chiều thì, nhìn từ các trục, giống như quay vectơ theo chiều ngược lại. Trong không gian, phép quay các trục quanh $x_3$ có khối này ở hai hàng và hai cột đầu, số 1 ở góc, và các số 0 ở những chỗ còn lại.
 
 ::: figure fig:tns-axes {fig=f4-12-axes width=1 interactive=tns-turn}
-Một cơn gió và hai hệ trục. (a) Cơn gió \qty{10.0}{m/s} từ hướng bắc, với các trục hướng đông và hướng bắc. Các thành phần của nó là $0$ và $-10{,}0$ tính bằng mét trên giây. (b) Cũng cơn gió ấy với các trục của một đường băng chạy theo hướng $30^\circ$ lệch đông so với hướng bắc, tức là quay $\phi = 60^\circ$ so với hướng đông. Các thành phần của nó, là các hình chiếu nét đứt, bằng $-8{,}66$ dọc đường băng và $-5{,}00$ ngang đường băng. Trong hình động, hãy quay các trục: các thành phần thay đổi, còn độ dài của cơn gió và vết của bảng $\rho v_iv_j$ giữ nguyên.
+Một cơn gió và hai hệ trục. (a) Cơn gió \qty{10.0}{m/s} từ hướng bắc, với các trục hướng đông và hướng bắc. Các thành phần của nó là $0$ và $-10{,}0$ tính bằng mét trên giây. (b) Cũng cơn gió ấy với các trục của một đường băng chạy theo hướng $30^\circ$ lệch đông so với hướng bắc, tức là quay $\phi = 60^\circ$ so với hướng đông. Các thành phần của nó, là các hình chiếu nét đứt, bằng $-8{,}66$ dọc đường băng và $-5{,}00$ ngang đường băng. Trong hình động, hãy quay các trục: các thành phần thay đổi, còn tốc độ gió và vết của bảng $\rho v_iv_j$ giữ nguyên.
 :::
 
 ::: example ex:tns-runway (Gió ngang)

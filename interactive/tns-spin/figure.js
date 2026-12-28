@@ -32,7 +32,7 @@ phbFigure("tns-spin", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var a = Math.max(0, Math.min(90, Number(v.a))), L = spin(a), d = Math.atan2(L[1], L[0]) * 180 / Math.PI;
-      return { dir: d, off: d - a, say: a === 0 || a === 90 ? "edge" : "between" };
+      return { dir: d, gap: d - a, say: a === 0 || a === 90 ? "edge" : "between" };
     },
     draw: function (v, m, tr) {
       var vi = tr.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
@@ -50,7 +50,7 @@ phbFigure("tns-spin", (function () {
       out.push(arrow("force", "fill-a head", OX, OY, lx, ly));
       out.push(tx("lab vel", wx + 13 * Math.sin(t), wy + 13 * Math.cos(t) + 4, "ω"));
       out.push(tx("lab vel", lx - 12 * Math.sin(d), ly - 12 * Math.cos(d) + 4, "L"));
-      if (m.off > 0.5) {
+      if (m.gap > 0.5) {
         var r = 34, pts = [], k, u;
         for (k = 0; k <= 24; k++) {
           u = t + (d - t) * k / 24;
@@ -62,7 +62,7 @@ phbFigure("tns-spin", (function () {
         var rl = [56, 46, 68, 78].filter(function (q) {
           return Math.abs(q * Math.sin(u) - ph / 2) >= 10;
         })[0];
-        out.push(tx("lab", OX + rl * Math.cos(u), OY - rl * Math.sin(u) + 4, tr.num(m.off, 1) + "°"));
+        out.push(tx("lab", OX + rl * Math.cos(u), OY - rl * Math.sin(u) + 4, tr.num(m.gap, 1) + "°"));
       }
       out.push(tx("lab", 10, 18, (vi ? "độ lớn của L: " : "size of L: ") + tr.num(1000 * Ln, 2) +
         " × 10⁻³ kg m²/s", "start"));

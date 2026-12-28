@@ -19,7 +19,7 @@ readout:
       vi: "góc của L so với cạnh dài"
     unit: "°"
     digits: 1
-  - key: off
+  - key: gap
     label:
       en: "angle between L and ω"
       vi: "góc giữa L và ω"
@@ -30,18 +30,18 @@ say:
     en: "Computed from L = Iω. The spin is along an edge of the phone, a principal axis, and L lies along it."
     vi: "Tính từ L = Iω. Vectơ quay nằm dọc theo một cạnh của điện thoại, một trục chính, và L nằm dọc theo nó."
   between:
-    en: "Computed from L = Iω. L points {dir}° from the long edge, {off}° off the spin, pulled toward the short edge, which has the larger moment."
-    vi: "Tính từ L = Iω. L chỉ theo góc {dir}° so với cạnh dài, lệch {off}° khỏi vectơ quay, bị kéo về phía cạnh ngắn, nơi có mômen lớn hơn."
+    en: "Computed from L = Iω. L points {dir}° from the long edge, {gap}° off the spin, pulled toward the short edge, which has the larger moment."
+    vi: "Tính từ L = Iω. L chỉ theo góc {dir}° so với cạnh dài, lệch {gap}° khỏi vectơ quay, bị kéo về phía cạnh ngắn, nơi có mômen lớn hơn."
 # a = 25.9 is the diagonal of the face, as in section 3; at 45 degrees L is at 76.6 degrees, nearer the short edge, as
 # in chk:tns-inertia.
 checks:
   - in: {a: 25.9}
-    out: {dir: 63.941279470169185, off: 38.04127947016919, say: between}
+    out: {dir: 63.941279470169185, gap: 38.04127947016919, say: between}
   - in: {a: 0}
-    out: {dir: 0.0, off: 0.0, say: edge}
+    out: {dir: 0.0, gap: 0.0, say: edge}
   - in: {a: 90}
-    out: {dir: 90.0, off: 0.0, say: edge}
+    out: {dir: 90.0, gap: 0.0, say: edge}
   - in: {a: 45}
-    out: {dir: 76.64268003264688, off: 31.64268003264688, say: between}
+    out: {dir: 76.64268003264688, gap: 31.64268003264688, say: between}
   - in: {a: 10}
-    out: {dir: 36.59744986764977, off: 26.59744986764977, say: between}
+    out: {dir: 36.59744986764977, gap: 26.59744986764977, say: between}

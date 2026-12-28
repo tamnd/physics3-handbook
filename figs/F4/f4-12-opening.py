@@ -37,7 +37,7 @@ def time(c, t, y):
     c.label((0, y), f"T = {t:.2f}\\,\\mathrm{{s}}", pos="below", size="small", gap=2)
 
 
-@figure("f4-12-opening", size=(FULL, 2.5), panels=4, ratios=(1.0, 1.55, 1.6, 1.4), alt=ALT)
+@figure("f4-12-opening", size=(FULL, 2.5), panels=4, ratios=(1.25, 1.45, 1.45, 1.4), alt=ALT)
 def opening(a, b, c, d):
     phone(a, B, A, centre=(0, A / 2))
     threads(a, [(-D / 2, A), (D / 2, A)], H, w=0.2)
