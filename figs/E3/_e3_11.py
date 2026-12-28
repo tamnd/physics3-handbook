@@ -199,3 +199,69 @@ assert abs(np.sum(gauss(_xg, 0.5) * np.cos(2 * np.pi * 0.7 * _xg)) * 5e-4 - gaus
 assert [round(float(bars_I(m)), 3) for m in (1, 3, 5)] == [0.405, 0.045, 0.016]
 assert all(abs(float(bars_I(m)) - (2 / (m * math.pi)) ** 2) < 1e-15 for m in (1, 3, 5))
 assert all(float(bars_I(m)) < 1e-30 for m in (2, 4)) and bars_I(0.0) == 1.0
+
+
+# Part 2 of the chapter (the 4f system and spatial filtering). Added after part 1; nothing above is changed.
+#
+# - MESH_D = 0.10 mm and MESH_A = 0.07 mm: the mesh of the opening, open squares 0.07 mm wide with the period 0.10 mm.
+# - mesh_env(m): the irradiance of the dot of the order m along one axis, in units of the middle dot,
+#   sinc^2(pi a m/d); the dot (m, n) has mesh_env(m) mesh_env(n).
+# - mesh_dots(f, xm, spacing, sig, keep): the dots of the mesh in the focal plane, on black, in the window -xm..xm of
+#   the frame f: soft_dot at (m, n) spacing with the peak mesh_env(m) mesh_env(n). keep(X, Y) can leave dots out.
+# - mesh_t(n, per): the mesh sampled on n x n periods with per samples a period, at x = k/per in units of the
+#   period, and its transmission 0 or 1 (open where the place in the period lies between 0.15 and 0.85, so that
+#   0.70 of the samples of a period are open and t(-x) = t(x) on the samples).
+# - filtered(t, step, keep): the field behind a 4f system with f_1 = f_2 (no turn-over of the axes drawn): the 2D FFT
+#   of the samples t (step in mm), times keep(f_x, f_y) at the frequencies of the FFT in mm^-1, and the inverse FFT.
+# - linshade(v): a grey for v from 0 (black) to 1 (white) on a linear scale, in 16 equal steps.
+# - CARD and CARD_OPACITY: the fill of a card in a Fourier plane, drawn over the dots so that they show through dimly.
+
+MESH_D, MESH_A = 0.10, 0.07
+CARD, CARD_OPACITY = "muted", 0.8
+
+
+def mesh_env(m):
+    return sinc2(np.pi * MESH_A * np.asarray(m, float) / MESH_D)
+
+
+def mesh_dots(f, xm, spacing, sig, keep=None):
+    """Black ground over -xm..xm of the frame f, and the dots of the mesh that lie inside it. Gives the list of the
+    orders (m, n) drawn."""
+    f.c.polygon([f(-xm, -xm), f(xm, -xm), f(xm, xm), f(-xm, xm)], fill="#000000", color=None)
+    top = int(xm / spacing)
+    drawn = []
+    for m in range(-top, top + 1):
+        for n in range(-top, top + 1):
+            x, y = m * spacing, n * spacing
+            if max(abs(x), abs(y)) + 3 * sig > xm or (keep is not None and not keep(x, y)):
+                continue
+            soft_dot(f, x, y, float(mesh_env(m) * mesh_env(n)), sig)
+            drawn.append((m, n))
+    return drawn
+
+
+def mesh_t(n, per):
+    x = np.arange(n * per) / per
+    fr = x - np.floor(x)
+    t1 = (np.abs(fr - 0.5) < 0.35).astype(float)
+    return x, np.outer(t1, t1)
+
+
+def filtered(t, step, keep):
+    fx = np.fft.fftfreq(t.shape[1], step)
+    fy = np.fft.fftfreq(t.shape[0], step)
+    FX, FY = np.meshgrid(fx, fy)
+    return np.fft.ifft2(np.fft.fft2(t) * keep(FX, FY))
+
+
+def linshade(v):
+    g = min(15, max(0, int(round(15 * float(v))))) / 15
+    return hexcol((g, g, g))
+
+
+assert [round(float(mesh_env(m)), 4) for m in range(3)] == [1.0, 0.1353, 0.0468]
+_x, _t = mesh_t(2, 50)
+assert abs(_t.mean() - 0.49) < 1e-12 and _t.shape == (100, 100) and np.array_equal(_t, np.roll(_t[::-1], 1, 0))
+assert np.max(np.abs(filtered(_t, 0.002, lambda fx, fy: np.ones_like(fx)) - _t)) < 1e-12
+assert abs(np.max(np.abs(filtered(_t, 0.002, lambda fx, fy: (np.hypot(fx, fy) < 1.0).astype(float)))) - 0.49) < 1e-12
+assert linshade(0.0) == "#000000" and linshade(1.0) == hexcol((1.0, 1.0, 1.0))

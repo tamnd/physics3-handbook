@@ -16,7 +16,8 @@
    the moved grid differs only by a phase). The reader also draws on the grid with the mouse, a pen or a finger:
    a press on a closed cell opens the cells it passes over, a press on an open cell closes them. The drawing is kept
    in this file (the runtime has inputs only), it starts from the cells on the screen, and it is dropped when p
-   moves or the reset button is pressed.
+   moves or the reset button is pressed. Only the grid takes a finger for drawing (touch-action: none on a clear
+   cover over it, and a touchstart there is stopped); a finger anywhere else on the figure scrolls the page.
    Readouts: the open area n a^2 in mm^2 (the value T(0, 0) of the text), the first zero along f_x and the number of
    open cells n. For an opening as chosen, the first zero comes from the formula of the text for the true shape:
    1/a = 10 mm^-1 for the square, 1.2197/D = 12.2 mm^-1 for the round hole (the first zero of J_1 over pi), 2/a =
@@ -183,10 +184,6 @@ phbFigure("fop-transform", (function () {
     if (typeof document === "undefined" || hook.done) return;
     hook.done = true;
     var drag = null, queued = null;
-    function prep() {
-      var all = document.querySelectorAll("svg.fig-fop-transform");
-      for (var q = 0; q < all.length; q++) all[q].style.touchAction = "none";
-    }
     function redraw(svg) {
       var fig = svg.closest("figure");
       var el = fig ? fig.querySelector('.fig-controls input[data-key="p"]') : null;
@@ -207,6 +204,7 @@ phbFigure("fop-transform", (function () {
       var q = pt.matrixTransform(svg.getScreenCTM().inverse());
       return [Math.floor((q.x - GX) / CS), Math.floor((q.y - GY) / CS)];
     }
+    function inGrid(c) { return c[0] >= 0 && c[0] < N && c[1] >= 0 && c[1] < N; }
     function paint(c) {
       if (c[0] >= 0 && c[0] < N && c[1] >= 0 && c[1] < N) live.grid[c[1] * N + c[0]] = drag.on;
     }
@@ -214,9 +212,8 @@ phbFigure("fop-transform", (function () {
       var svg = e.target && e.target.closest ? e.target.closest("svg.fig-fop-transform") : null;
       if (!svg || !live.shown) return;
       var c = cellAt(svg, e);
-      if (c[0] < 0 || c[0] >= N || c[1] < 0 || c[1] >= N) return;
+      if (!inGrid(c)) return;
       e.preventDefault();
-      svg.style.touchAction = "none";
       var fig = svg.closest("figure");
       var pin = fig.querySelector('.fig-controls input[data-key="p"]');
       var sin = fig.querySelector('.fig-controls input[data-key="s"]');
@@ -249,10 +246,14 @@ phbFigure("fop-transform", (function () {
       var svg = fig.querySelector("svg.fig-fop-transform");
       if (svg) redraw(svg);
     });
-    // the runtime makes the picture when the page is ready; this runs after it
-    if (document.readyState !== "complete") document.addEventListener("DOMContentLoaded", prep);
-    setTimeout(prep, 0);
-    window.addEventListener("load", prep);
+    // a finger that lands on the grid draws and does not scroll the page; anywhere else it scrolls as usual. The
+    // grid carries touch-action: none in the markup (see draw), and since browsers differ on touch-action inside an
+    // svg, a touch that starts on the grid is also stopped here
+    document.addEventListener("touchstart", function (e) {
+      var svg = e.target && e.target.closest ? e.target.closest("svg.fig-fop-transform") : null;
+      var tc = e.changedTouches && e.changedTouches[0];
+      if (svg && tc && e.cancelable && inGrid(cellAt(svg, tc))) e.preventDefault();
+    }, { passive: false });
   }
   hook();
 
@@ -308,6 +309,9 @@ phbFigure("fop-transform", (function () {
       out.push(ln("axis", gx, GY + N * CS, gx, GY + N * CS + 3), tx("num", gx, GY + N * CS + 13, num(k * 0.1, 1), "middle"));
       out.push(ln("axis", GX - 3, gy, GX, gy), tx("num", GX - 5, gy + 3.5, num(k * 0.1, 1), "end"));
     }
+    // a clear cover over the grid, on top, where a press draws: only here does a finger not scroll the page
+    out.push('<rect class="fop-grab" x="' + GX + '" y="' + GY + '" width="' + N * CS + '" height="' + N * CS +
+      '" fill="#000000" fill-opacity="0" style="touch-action:none;cursor:crosshair"/>');
     out.push(tx("num", GX + N * CS / 2, GY + N * CS + 27, it("x\u2032") + " (mm)", "middle"));
     out.push(tx("num", GX - 5, GY - 4, it("y\u2032"), "end"));
     var name = m.mine ? w.mine : w.names[v.p].replace(/0\.(\d+)/g, function (all, dd) { return num(Number("0." + dd), dd.length); });

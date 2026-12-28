@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-02-zonal.py in Vietnamese.
+'absorbed sunlight': 'ánh nắng được hấp thụ'
+'outgoing infrared': 'hồng ngoại đi ra'
+'carried by air and ocean': 'khí quyển và đại dương mang đi'
+? 'A graph of the flux in watts per square metre, from 0 to 400, against the latitude from 90 degrees south to 90 degrees north, spaced closer towards the poles. The absorbed sunlight rises from under 100 near the poles to about 320 near the equator. The outgoing infrared changes less, from about 150 to 260. The curves cross near 37 degrees south and 36 degrees north. The surplus between them in the tropics is shaded, and two arrows point from the tropics towards the poles, labelled carried by air and ocean.'
+: 'Một đồ thị thông lượng theo oát trên mét vuông, từ 0 đến 400, theo vĩ độ từ 90 độ nam đến 90 độ bắc, xếp sít dần về phía hai cực. Ánh nắng được hấp thụ tăng từ dưới 100 gần hai cực lên khoảng 320 gần xích đạo. Hồng ngoại đi ra thay đổi ít hơn, từ khoảng 150 đến 260. Hai đường cắt nhau gần 37 độ nam và 36 độ bắc. Phần dư giữa chúng ở vùng nhiệt đới được tô bóng, và hai mũi tên chỉ từ vùng nhiệt đới về phía hai cực, ghi không khí và đại dương mang đi.'

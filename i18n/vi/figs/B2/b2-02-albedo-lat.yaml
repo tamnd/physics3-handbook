@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-02-albedo-lat.py in Vietnamese; the numbers get a decimal comma.
+'all skies': 'kể cả mây'
+'clear skies': 'trời quang'
+? 'A graph of the albedo, with an axis from 0 to 0.8, against the latitude from 90 degrees south to 90 degrees north, with the latitudes spaced closer together towards the poles. The line for all skies stays near 0.22 between 30 degrees south and 20 degrees north, with a bump to 0.27 just north of the equator, and rises past 0.6 near both poles. The line for clear skies lies below it, near 0.12 close to the equator, and rises to meet it over the ice near the poles. A dashed level line marks 0.291.'
+: 'Một đồ thị suất phản chiếu, trục từ 0 đến 0,8, theo vĩ độ từ 90 độ nam đến 90 độ bắc, các vĩ độ xếp sít dần về phía hai cực. Đường của mọi loại trời nằm gần 0,22 giữa 30 độ nam và 20 độ bắc, có một chỗ nhô lên 0,27 ngay phía bắc xích đạo, và vượt quá 0,6 gần cả hai cực. Đường của trời quang nằm dưới nó, gần 0,12 quanh xích đạo, rồi đi lên gặp nó trên vùng băng gần hai cực. Một đường nằm ngang đứt nét đánh dấu 0,291.'
