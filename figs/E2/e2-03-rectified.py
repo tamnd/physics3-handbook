@@ -14,7 +14,7 @@ from phb.figlib import physics as ph
 assert abs(V_P - 2 * V_F - 10.73) < 0.01
 
 ALT = ("Two graphs of voltage against time over 40 milliseconds. The first is the source, a sine between plus and "
-       "minus 12.7 volts. The second is the load voltage: a row of eight bumps, all above zero, one every 10 "
+       "minus 12.7 volts. The second is the load voltage: a row of four bumps, all above zero, one every 10 "
        "milliseconds, each with its peak at 10.7 volts and a short flat gap at zero near each crossing of the "
        "source. A thin dashed line shows the size of the source voltage above them.")
 

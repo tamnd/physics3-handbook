@@ -14,7 +14,7 @@ VP = math.sqrt(2) * 230
 assert abs(VP - 325.27) < 0.01
 
 ALT = ("Two graphs of voltage against time, each over 40 milliseconds. The first, the wall socket, is a sine that "
-       "swings between plus and minus 325 volts and passes through zero every 10 milliseconds, four periods in all. "
+       "swings between plus and minus 325 volts and passes through zero every 10 milliseconds, two periods in all. "
        "The second, the USB plug of the charger, is a flat line at 5.0 volts on a scale from 0 to 6 volts.")
 
 
