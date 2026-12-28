@@ -1,0 +1,9 @@
+# The labels of figs/E2/e2-04-mosfet-structure.py in Vietnamese.
+'Two panels. The first is a cut through a MOSFET: a wide block of p type at the bottom, with two shaded islands of n type set into its top surface, the source on the left and the drain on the right. Between them, on the surface, lies a thin grey layer of oxide, and on it a dark plate, the gate. A thin strip just under the oxide, from source to drain, is marked channel, with an arrow of electrons along it. Leads S, G and D rise from the source, the gate and the drain. The second panel shows the symbol of an n-channel MOSFET, with the gate on the left, the drain at the top, the source at the bottom, and a small diode drawn from the source up to the drain. Beside it, a small case with a flat face, marked 2N7000, and three legs, marked S, G and D from left to right.': 'Hai hình. Hình thứ nhất là mặt cắt của một MOSFET: một khối loại p rộng ở dưới, trên mặt khối có hai vùng loại n tô đậm, cực nguồn ở bên trái và cực máng ở bên phải. Giữa chúng, trên mặt khối, là một lớp ôxit mỏng màu xám, và trên lớp ấy là một bản sẫm màu, cực cổng. Một dải mỏng ngay dưới lớp ôxit, từ cực nguồn sang cực máng, ghi kênh dẫn, có một mũi tên chỉ electron chạy dọc theo nó. Các chân S, G và D đi lên từ cực nguồn, cực cổng và cực máng. Hình thứ hai là kí hiệu của một MOSFET kênh n: cực cổng ở bên trái, cực máng ở trên, cực nguồn ở dưới, và một điốt nhỏ vẽ từ cực nguồn lên cực máng. Bên cạnh là một vỏ nhỏ có một mặt phẳng, ghi 2N7000, và ba chân, ghi S, G và D từ trái sang phải.'
+'(a)~a cut through the part': '(a)~mặt cắt của linh kiện'
+'(b)~the symbol and the legs': '(b)~kí hiệu và các chân'
+'channel': 'kênh dẫn'
+'body, p': 'đế, p'
+'oxide': 'ôxit'
+'source': 'cực nguồn'
+'drain': 'cực máng'
