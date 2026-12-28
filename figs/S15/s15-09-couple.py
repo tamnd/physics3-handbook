@@ -26,7 +26,7 @@ def couple(c):
     ph.force(c, (0.0, YB), (0.0, -FL), "F", kind="push", pos="left")
     ph.force(c, (L, YB), (0.0, FL), "F", kind="push", pos="right")
     axis_mark(c, (L / 2, YB), r=0.05)
-    turn(c, (L / 2, YB), 0.3, -40, 220)
+    turn(c, (L / 2, YB), 0.32, 15, 165)
     for x in (0.0, L):
         c.segment((x, -FL - 0.05 if x == 0.0 else YB - T / 2 - 0.05), (x, -FL - 0.28), color="muted", width=0.4)
     ph.dimension(c, (0.0, -FL - 0.2), (L, -FL - 0.2), "d", offset=-0.001, ext=False)

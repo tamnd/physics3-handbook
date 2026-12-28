@@ -40,6 +40,8 @@ Check: take the axis at the right support instead. Then $F_\text{L} \times \qty{
 (a) The painter on the plank. (b) The free-body diagram of the plank, with the axis at the left support.
 :::
 
+The same steps work for a bridge on two piers or a table on its legs. A heavy lorry near one end of a bridge loads the nearer pier the most, as the painter loads the nearer support.
+
 ## A shelf on a bracket
 
 A shelf on a wall rests on brackets shaped like an L. Each bracket is screwed to the wall at the top, and its lower end presses on the wall, @fig:trq-shelf. The load on the shelf tries to turn the bracket about its lower end, away from the wall. So the top screw must pull the bracket toward the wall, while the wall pushes out on the lower end.
@@ -75,11 +77,11 @@ Units: $\mathrm{kg\,m} \times \mathrm{m/s^2} \div \mathrm{m} = \mathrm{N}$.
 Check: the biceps pulls with about 10 times the weight of the bag. With an empty hand it would pull only \qty{55}{N}. A biceps that joined the forearm further from the elbow would need less force.
 :::
 
-::: figure fig:trq-forearm {fig=s15-09-forearm width=0.8}
+::: figure fig:trq-forearm {fig=s15-09-forearm width=0.6}
 The forearm held level, seen from the side, with the elbow as the axis. The arrows are not drawn to scale.
 :::
 
-The forearm looks like a poor lever, but it buys speed. The hand is about 9 times as far from the elbow as the biceps. So when the biceps shortens by \qty{1}{cm}, the hand rises by about \qty{9}{cm} in the same time. A short pull of a strong muscle gives a fast, wide swing of the hand.
+The forearm looks like a poor lever, but it buys speed. The hand is about 9 times as far from the elbow as the biceps. So when the biceps shortens by \qty{1}{cm}, the hand rises by about \qty{9}{cm} in the same time. A short pull of a strong muscle gives a fast, wide swing of the hand. Your jaw and a fishing rod held in two hands are levers of the same kind, and they trade force for speed too.
 
 Every body in this section stays at rest, because the net force and the net torque on it are zero. When the net torque is not zero, a body starts to turn faster or slower. Chapter 10 of this volume takes up this turning motion. At university level, M1 Mechanics treats torque in Chapter 8 and statics in Chapter 10, with vectors.
 

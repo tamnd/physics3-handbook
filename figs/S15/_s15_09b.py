@@ -70,6 +70,8 @@ PL_FL = PL_FG + PL_FGP - PL_FR
 assert f"{PL_FG:.0f}" == "196" and f"{PL_FGP:.0f}" == "687" and f"{PL_FG + PL_FGP:.0f}" == "883"
 assert f"{PL_TAU:.0f}" == "1079" and f"{PL_FR:.0f}" == "270" and f"{PL_FL:.0f}" == "613"
 assert f"{196 + 687 - 270:.0f}" == "613"                                      # from the printed numbers
+assert f"{(687 * 3.0 + 196 * 2.0) / 4.0:.0f}" == "613"                         # the check about the right support
+assert f"{(PL_FG + PL_FGP) / 2:.0f}" == "441"                                 # the painter at the middle
 PL_FL_CHECK = (PL_FG * PL_L / 2 + PL_FGP * (PL_L - PL_X)) / PL_L             # the axis at the right support
 assert abs(PL_FL_CHECK - PL_FL) < 1e-9
 PL_EST_L = PL_FG / 2 + 0.75 * PL_FGP                                           # half the plank, 3/4 of the painter
@@ -92,6 +94,8 @@ assert f"{BI_M * G:.1f}" == "49.1" and f"{BI_MA * G:.1f}" == "14.7"
 assert f"{BI_M * G * BI_R:.1f}" == "17.2" and f"{BI_MA * G * BI_RA:.2f}" == "2.21"
 assert f"{BI_TAU:.1f}" == "19.4" and f"{BI_FB:.0f}" == "484" and f"{BI_FE:.0f}" == "421"
 assert f"{(BI_M + BI_MA) * G:.1f}" == "63.8" and f"{484 - 63.8:.0f}" == "420"
+assert f"{BI_FE:.2g}" == "4.2e+02"                                              # printed as 420 N (two figures)
+assert f"{BI_R / BI_RB * 1:.0f}" == "9"                                           # the hand moves 9 cm for 1 cm
 assert f"{19.4 / 0.040:.0f}" == "485"                                         # the printed torque, rounded
 assert f"{BI_R / BI_RB:.2f}" == "8.75" and f"{BI_FB / (BI_M * G):.1f}" == "9.9"
 BI_EST = 9 * 50.0                                                              # nine times about 50 N

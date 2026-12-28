@@ -41,7 +41,7 @@ def arrow(c, x, length, kind, word):
     c.text((x, top), word, pos="above", gap=3)
 
 
-@figure("s15-09-levers", size=(5.2, 1.75), alt=ALT)
+@figure("s15-09-levers", size=(5.0, 1.7), alt=ALT)
 def levers(c):
     for k, (title, xp, load, effort) in enumerate(PANELS):
         x0 = k * DX
