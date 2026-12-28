@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-10-airy.py in Vietnamese.
+'(a)~face on': '(a)~nhìn chính diện'
+'(b)~a section, log scale': '(b)~mặt cắt, thang logarit'
+'hole': 'lỗ'
+'slit': 'khe'
+'Two panels. (a) The Airy pattern face on, shaded on a logarithmic scale, from minus 4 to 4 in units of lambda over D both ways: a bright central disc with faint rings around it, about five rings in view. (b) A section through the centre against D sin theta over lambda from 0 to 4, on a logarithmic scale from 10 to the minus 4 to 1. The solid curve of the round hole falls to zeros at 1.22, 2.23 and 3.24; between them the rings reach 0.0175 and 0.0042. The dashed curve of a slit of width D has its zeros at 1, 2 and 3 and higher side bands.': 'Hai hình. (a) Ảnh nhiễu xạ Airy nhìn chính diện, tô theo thang logarit, từ âm 4 đến 4 theo đơn vị lambda chia D theo cả hai chiều: đĩa sáng ở giữa với các vân tròn mờ bao quanh, thấy khoảng năm vân. (b) Mặt cắt qua tâm theo D sin theta chia lambda từ 0 đến 4, trên thang logarit từ 10 mũ âm 4 đến 1. Đường liền của lỗ tròn xuống tới điểm không tại 1,22, 2,23 và 3,24; giữa các điểm không đó các vân tròn đạt 0,0175 và 0,0042. Đường nét đứt của khe có bề rộng D có các điểm không tại 1, 2 và 3 và các vân sáng phụ cao hơn.'
