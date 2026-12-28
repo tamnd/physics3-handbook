@@ -1,0 +1,8 @@
+# The labels of figs/R1/r1-06-flights.py in Vietnamese.
+'flown east': 'bay về phía đông'
+'flown west': 'bay về phía tây'
+'time gained (ns)': 'thời gian nhanh thêm (ns)'
+'observed': 'đo được'
+'predicted': 'dự đoán'
+'gravity only': 'chỉ do hấp dẫn'
+'A plot of the time gained by the flown clocks, in nanoseconds, from minus 150 to 350, for the trip east and the trip west. For the trip east four small dots lie between minus 74 and minus 51, the observed mean is minus 59 with a short bar, and the predicted value is minus 40 with a longer bar; a dashed line at 144 marks the effect of gravity only. For the trip west four small dots lie between 266 and 284, the observed mean is 273 and the predicted value 275, both above a dashed line at 179 for gravity only.': 'Đồ thị thời gian mà các đồng hồ được mang bay nhanh thêm, tính bằng nanô giây, từ âm 150 tới 350, cho chuyến bay về phía đông và chuyến bay về phía tây. Với chuyến về phía đông, bốn chấm nhỏ nằm giữa âm 74 và âm 51, giá trị trung bình đo được là âm 59 với một vạch ngắn, còn giá trị dự đoán là âm 40 với một vạch dài hơn; một đường đứt nét tại 144 chỉ tác dụng của riêng hấp dẫn. Với chuyến về phía tây, bốn chấm nhỏ nằm giữa 266 và 284, giá trị trung bình đo được là 273 và giá trị dự đoán là 275, cả hai đều nằm phía trên một đường đứt nét tại 179 ứng với tác dụng của riêng hấp dẫn.'

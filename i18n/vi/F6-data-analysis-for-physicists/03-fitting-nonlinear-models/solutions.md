@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/solutions.md
-source_hash: "9f56a863"
+source_hash: "5f00de55"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:nlf-predict-check
-(a) Trong 2000 bộ mô phỏng, đường thẳng qua $(t, \ln y)$ cho trung bình 0,776 s và độ tản mát 0,059 s. Phép khớp đường cong cho 0,8001 s và 0,0152 s. Đường thẳng lệch xuống thấp và tản mát gấp bốn lần. (b) Theo @sec:nlf-gauss-newton, hội tụ nghĩa là các bước đã trở nên nhỏ, không hơn. Từ điểm xuất phát thứ nhất của NIST, các bước của Eckerle4 không bao giờ nhỏ đi; từ những điểm xuất phát khác, một phép khớp có thể dừng ở một cực tiểu giả. (c) $r(H, \Gamma) = -0.71$. Các số đọc xác định diện tích $\tfrac{\pi}{2}H\Gamma$ tốt nhất, nên một chiều cao ra quá lớn đi với một độ rộng ra quá nhỏ.
+(a) Trong 2000 bộ mô phỏng, đường thẳng qua $(t, \ln y)$ cho trung bình 0,776 s và độ tản mát 0,059 s. Phép khớp đường cong cho 0,8001 s và 0,0152 s. Đường thẳng lệch xuống thấp và tản mát gấp bốn lần. (b) Theo @sec:nlf-gauss-newton, hội tụ nghĩa là các bước đã trở nên nhỏ, không hơn. Từ điểm xuất phát thứ nhất của NIST, các bước của Eckerle4 không bao giờ nhỏ đi; từ những điểm xuất phát khác, một phép khớp có thể dừng ở một cực tiểu giả. (c) $r(H, \Gamma) = -0.71$. Các số đọc xác định tốt diện tích $\tfrac{\pi}{2}H\Gamma$, nên một chiều cao ra quá lớn đi với một độ rộng ra quá nhỏ.
 :::
 
 ::: answer exr:nlf-linear-or-not

@@ -8,7 +8,7 @@ title: Summary
 - Levenberg-Marquardt adds $\lambda$ times the diagonal of $\mathsf{J}^\mathsf{T}\mathsf{J}$. A step that raises $\chi^2$ is refused and $\lambda$ grows tenfold; a step that lowers it is taken and $\lambda$ falls tenfold. A large $\lambda$ gives a short step downhill.
 - A fit stops when its steps fall below about $10^{-8}$ of each parameter, the square root of the rounding error. Converged means only that the steps became small. From a poor start, such as the first start of NIST for Eckerle4, a fit can end on a nearly flat line. Starting values come from the physics and from a look at the data.
 - The uncertainty matrix of the fitted parameters is the inverse of the curvature of $-\ln L$ at the minimum, $\mathsf{V} \approx \mathsf{H}^{-1} \approx (\mathsf{J}^\mathsf{T}\mathsf{J})^{-1}$. It is exact for a line, and toys confirm it for the decay and the resonance.
-- Fitted parameters are correlated. The height and the width of a peak have $r = -0.71$, because the readings fix the area best. Any result that uses two parameters needs the covariance.
+- Fitted parameters are correlated. The height and the width of a peak have $r = -0.71$, because the readings fix the area well. Any result that uses two parameters needs the covariance.
 - When the readings have no stated uncertainty, scale $\mathsf{V}$ by $\chi^2/(n - m)$. That assumes the model is right. When the uncertainties are known, do not scale. The residuals of Eckerle4 run in long stretches of one sign, so its scaled uncertainties measure the misfit of the model.
 
 ## Symbols

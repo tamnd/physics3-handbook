@@ -36,7 +36,7 @@ title: Solutions
 :::
 
 ::: solution exr:nlf-predict-check
-(a) In 2000 toys the line through $(t, \ln y)$ gives the mean 0.776 s and the spread 0.059 s. The fit of the curve gives 0.8001 s and 0.0152 s. The line is biased low and scatters four times as much. (b) By @sec:nlf-gauss-newton, converged means that the steps became small, nothing more. From the first start of NIST the steps of Eckerle4 never became small; from other starts a fit could stop on a false minimum. (c) $r(H, \Gamma) = -0.71$. The readings fix the area $\tfrac{\pi}{2}H\Gamma$ best, so a height that comes out too large goes with a width that comes out too small.
+(a) In 2000 toys the line through $(t, \ln y)$ gives the mean 0.776 s and the spread 0.059 s. The fit of the curve gives 0.8001 s and 0.0152 s. The line is biased low and scatters four times as much. (b) By @sec:nlf-gauss-newton, converged means that the steps became small, nothing more. From the first start of NIST the steps of Eckerle4 never became small; from other starts a fit could stop on a false minimum. (c) $r(H, \Gamma) = -0.71$. The readings fix the area $\tfrac{\pi}{2}H\Gamma$ well, so a height that comes out too large goes with a width that comes out too small.
 :::
 
 ::: answer exr:nlf-linear-or-not

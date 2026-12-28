@@ -6538,6 +6538,16 @@ entries:
     home: Q2
     source: university textbooks
     note: a quantity that can be measured, given by a Hermitian operator; some books write quan sát được or only đại lượng vật lí
+  - en: quantum measurement
+    vi: phép đo lượng tử
+    home: Q2
+    source: university textbooks
+    note: it gives one eigenvalue by chance and leaves the state that belongs to it
+  - en: Hamiltonian operator
+    vi: toán tử Hamilton
+    home: Q2
+    source: university textbooks
+    note: the operator of the energy; it moves every state in time
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

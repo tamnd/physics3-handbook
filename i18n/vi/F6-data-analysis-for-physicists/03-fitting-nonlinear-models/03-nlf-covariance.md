@@ -1,7 +1,7 @@
 ---
 title: Hiệp phương sai từ độ cong
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/03-nlf-covariance.md
-source_hash: "00b0a457"
+source_hash: "a5169f0b"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Với sự tắt dần, phép kiểm thử còn tính độ lệch chuẩn hoá 
 
 ## Chiều cao và độ rộng đi cùng nhau
 
-Hàng cuối của bảng là một hệ số tương quan, $r(H, \Gamma) = \mathsf{V}_{H\Gamma}/[u(H)\,u(\Gamma)]$, như trong @eq:cov-r. Nó bằng $-0.71$. Một đỉnh vẽ hơi cao quá sẽ khớp các số đọc tốt nhất khi nó cũng hơi hẹp quá. Các số đọc xác định diện tích dưới đỉnh tốt hơn chiều cao hay độ rộng của nó. Diện tích ấy là $\tfrac{\pi}{2} H\Gamma$, nên $H$ lớn hơn phải đi với $\Gamma$ nhỏ hơn.
+Hàng cuối của bảng là một hệ số tương quan, $r(H, \Gamma) = \mathsf{V}_{H\Gamma}/[u(H)\,u(\Gamma)]$, như trong @eq:cov-r. Nó bằng $-0.71$. Một đỉnh vẽ hơi cao quá sẽ khớp các số đọc tốt nhất khi nó cũng hơi hẹp quá. Các số đọc xác định diện tích dưới đỉnh tốt hơn độ rộng của nó, và tốt ngang với chiều cao. Diện tích ấy là $\tfrac{\pi}{2} H\Gamma$, nên $H$ lớn hơn phải đi với $\Gamma$ nhỏ hơn.
 
 @fig:nlf-ellipse cho thấy điều này. Elip là tập các điểm thoả $(\theta - \hat\theta)^\mathsf{T} \mathsf{V}^{-1} (\theta - \hat\theta) = 1$, trong mặt phẳng của $\Gamma$ và $H$. Bóng của nó trên các trục là các dải một độ bất định chuẩn. Kết quả khớp của 400 bộ mô phỏng nằm dọc theo độ nghiêng của nó.
 

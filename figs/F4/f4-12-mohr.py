@@ -76,7 +76,7 @@ def mohrs(a, b):
     assert round(a0 - a1, 6) == 2 * TH
     rr = 0.3
     b.arc(o, rr, a1, a0, color="ink", width=style.CTRL)
-    m = math.radians((a0 + a1) / 2)
+    m = math.radians(a0 / 2)
     b.label(o + rr * np.array([math.cos(m), math.sin(m)]), "2\\theta", pos=math.degrees(m), size="small", gap=2)
     b.point(o, r=1.4)
     b.point(p0, "\\theta = 0", pos="above right")

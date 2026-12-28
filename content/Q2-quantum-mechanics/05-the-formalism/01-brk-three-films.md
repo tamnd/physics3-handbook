@@ -67,7 +67,7 @@ A photon that has left the first film passes the other two with the probability
 $$ P = \tfrac14\sin^2 2\theta . $$ {#eq:brk-third}
 @fig:brk-third shows it. At $45°$ this is $\frac14$. At $20°$ it is 0.10, so less light comes through. At $0°$ nothing comes through. The middle film then copies the first one, and the photons keep the direction that the last film stops. Of the light from the window the first film passes a half. So the bright square in @fig:brk-opening (b) has one eighth of the light of the window.
 
-::: figure fig:brk-third {fig=q2-05-third width=1}
+::: figure fig:brk-third {fig=q2-05-third width=1 interactive=brk-films}
 Three films. (a) The two steps for $\theta = 30°$: from the direction $0°$ to the middle film, and from there to the last one. The dashed pieces are stopped at the films. (b) The probability to pass the middle film and the last one, against the angle of the middle film.
 :::
 

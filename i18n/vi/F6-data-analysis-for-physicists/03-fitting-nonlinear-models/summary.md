@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/summary.md
-source_hash: "0689cd80"
+source_hash: "8d6777bc"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Levenberg-Marquardt cộng thêm $\lambda$ nhân đường chéo của $\mathsf{J}^\mathsf{T}\mathsf{J}$. Một bước làm $\chi^2$ tăng thì bị từ chối và $\lambda$ tăng mười lần; một bước làm nó giảm thì được nhận và $\lambda$ giảm mười lần. Với $\lambda$ lớn, bước ngắn và đi xuống dốc.
 - Một phép khớp dừng khi các bước nhỏ hơn khoảng $10^{-8}$ của mỗi tham số, tức căn bậc hai của sai số làm tròn. Hội tụ chỉ có nghĩa là các bước đã trở nên nhỏ. Từ một điểm xuất phát kém, như điểm xuất phát thứ nhất của NIST cho Eckerle4, phép khớp có thể kết thúc ở một vạch gần như phẳng. Giá trị xuất phát đến từ vật lí và từ một cái nhìn vào dữ liệu.
 - Ma trận độ bất định của các tham số khớp được là nghịch đảo của độ cong của $-\ln L$ tại cực tiểu, $\mathsf{V} \approx \mathsf{H}^{-1} \approx (\mathsf{J}^\mathsf{T}\mathsf{J})^{-1}$. Với một đường thẳng, nó đúng chính xác, và các bộ mô phỏng xác nhận nó cho sự tắt dần và đường cộng hưởng.
-- Các tham số khớp được tương quan với nhau. Chiều cao và độ rộng của một đỉnh có $r = -0.71$, vì các số đọc xác định diện tích tốt nhất. Mọi kết quả dùng hai tham số đều cần đến hiệp phương sai.
+- Các tham số khớp được tương quan với nhau. Chiều cao và độ rộng của một đỉnh có $r = -0.71$, vì các số đọc xác định tốt diện tích. Mọi kết quả dùng hai tham số đều cần đến hiệp phương sai.
 - Khi các số đọc không có độ bất định cho sẵn, hãy nhân $\mathsf{V}$ với $\chi^2/(n - m)$. Làm vậy là giả định mô hình đúng. Khi độ bất định đã biết, đừng nhân. Phần dư của Eckerle4 chạy thành những đoạn dài cùng dấu, nên các độ bất định đã nhân của nó đo chỗ khớp sai của mô hình.
 
 ## Kí hiệu

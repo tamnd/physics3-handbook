@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/05-the-formalism/summary.md
-source_hash: "f205456f"
+source_hash: "5ee5a97c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,16 @@ reviewed_by: ""
 - Đại lượng quan sát được là một đại lượng đo được. Toán tử của nó là một ma trận. Các giá trị riêng là các kết quả có thể có, còn các vectơ riêng là những trạng thái chắc chắn cho các kết quả ấy (@eq:brk-eigen, @eq:brk-prob).
 - Trung bình của nhiều kết quả là $\langle\psi\rvert\,\hat{A}\,\lvert\psi\rangle$ (@eq:brk-mean).
 - Ma trận của một đại lượng quan sát được là Hermite, $A_{jk} = A_{kj}^*$ (@eq:brk-hermitian). Vì thế các giá trị riêng của nó là số thực, và các vectơ riêng có giá trị riêng khác nhau thì trực giao.
+- Sau kết quả $a_n$, trạng thái là $\hat{P}_n\lvert\psi\rangle$, kéo dài đến độ dài 1 (@eq:brk-after). Nếu hỏi lại ngay, bạn được cùng một câu trả lời. Một câu hỏi khác chen vào giữa xoá nó đi (@fig:brk-tree).
+- Nếu hai trạng thái có chung một giá trị, phép đo giữ nguyên tỉ số các biên độ của chúng (@fig:brk-plane). Một máy dò im lặng cũng làm thay đổi trạng thái.
+- Sáu quy tắc đúng cho mọi hệ: trạng thái, đại lượng, kết quả, xác suất, sau phép đo, thời gian (@law:brk-rules).
+- Một toán tử là tổng các phép chiếu của nó, mỗi phép chiếu nhân với giá trị của mình (@eq:brk-spectral). Hàm của toán tử lấy hàm của từng giá trị (@eq:brk-function).
+- Đổi cơ sở là một ma trận unita, $\hat{U}^\dagger\hat{U} = 1$. Nó thay đổi các phần tử của một bảng, nhưng không thay đổi các giá trị riêng (@eq:brk-new-table).
+- Amoniac trong điện trường có các mức $E_0 \pm \sqrt{(\Delta/2)^2 + (d\mathcal{E})^2}$ (@eq:brk-ammonia-field). Điện trường mạnh biến các trạng thái của năng lượng thành các trạng thái của vị trí.
+- $\psi(x)$ là thành phần $\langle x\vert\psi\rangle$, còn $\Phi(p)$ là $\langle p\vert\psi\rangle$. Biến đổi Fourier là phép đổi giữa hai cơ sở (@eq:brk-to-momentum).
+- $\delta(x)$ là giới hạn của một chiếc hộp hẹp có diện tích 1. Nó chọn ra giá trị của một hàm tại một điểm (@eq:brk-sift).
+- Giữa hai phép đo, toán tử Hamilton làm trạng thái biến đổi, $i\hbar\,\mathrm{d}\lvert\psi\rangle/\mathrm{d}t = \hat{H}\lvert\psi\rangle$ (@eq:brk-time). Trong cơ sở của các năng lượng, mỗi thành phần xoay theo $e^{-iE_nt/\hbar}$ (@eq:brk-evolution).
+- Tích trong của các trạng thái đang biến đổi giữ nguyên (@eq:brk-keep). Vì thế không cỗ máy nào sao chép được một trạng thái chưa biết.
 
 ## Kí hiệu
 
@@ -44,3 +54,17 @@ reviewed_by: ""
 | $A_{jk}$ | phần tử ma trận | @sec:brk-observables |
 | $\lambda$ | giá trị riêng | @sec:brk-observables |
 | $a_n$, $\lvert a_n\rangle$ | giá trị thứ $n$ của $A$, và vectơ riêng của nó | @sec:brk-observables |
+| $\hat{P}_n$ | phép chiếu lên các trạng thái có giá trị $a_n$ | @sec:brk-measurement |
+| $\hat{U}$, $\hat{U}^\dagger$ | toán tử unita, và toán tử làm ngược lại nó | @sec:brk-basis |
+| $\lvert\mathrm{a}\rangle$, $\lvert\mathrm{b}\rangle$ | nguyên tử nitơ ở trên hoặc ở dưới mặt phẳng | @sec:brk-basis |
+| $\lvert\mathrm{e}\rangle$, $\lvert\mathrm{o}\rangle$ | trạng thái chẵn và trạng thái lẻ của amoniac | @sec:brk-basis |
+| $E_0$ | năng lượng của amoniac khi không có hiệu ứng đường hầm | @sec:brk-basis |
+| $\Delta$ | độ tách đường hầm | @sec:brk-basis |
+| $d$ | mômen lưỡng cực điện | @sec:brk-basis |
+| $\mathcal{E}$ | điện trường | @sec:brk-basis |
+| $\lvert x\rangle$, $\lvert p\rangle$ | trạng thái có một vị trí chính xác, có một động lượng chính xác | @sec:brk-continuous |
+| $\delta(x)$ | delta Dirac | @sec:brk-continuous |
+| $\Phi(p)$ | hàm sóng trong không gian động lượng | @sec:brk-continuous |
+| $\hat{H}$ | toán tử Hamilton | @sec:brk-time |
+| $\hat{U}(t)$ | toán tử đưa trạng thái đi tới sau thời gian $t$ | @sec:brk-time |
+| $t_\mathrm{over}$ | thời gian để chui qua rào | @sec:brk-time |

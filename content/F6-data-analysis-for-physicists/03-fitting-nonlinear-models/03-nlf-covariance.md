@@ -87,7 +87,7 @@ For the decay the test also forms the pull $(\hat\tau - 0.8)/u(\hat\tau)$ of eac
 
 ## The height and the width move together
 
-The last row of the table is a correlation coefficient, $r(H, \Gamma) = \mathsf{V}_{H\Gamma}/[u(H)\,u(\Gamma)]$, as in @eq:cov-r. It is $-0.71$. A peak drawn a little too tall fits the readings best when it is also a little too narrow. The readings fix the area under the peak better than either its height or its width. That area is $\tfrac{\pi}{2} H\Gamma$, so a larger $H$ must go with a smaller $\Gamma$.
+The last row of the table is a correlation coefficient, $r(H, \Gamma) = \mathsf{V}_{H\Gamma}/[u(H)\,u(\Gamma)]$, as in @eq:cov-r. It is $-0.71$. A peak drawn a little too tall fits the readings best when it is also a little too narrow. The readings fix the area under the peak better than its width, and about as well as its height. That area is $\tfrac{\pi}{2} H\Gamma$, so a larger $H$ must go with a smaller $\Gamma$.
 
 @fig:nlf-ellipse shows this. The ellipse is the set of points where $(\theta - \hat\theta)^\mathsf{T} \mathsf{V}^{-1} (\theta - \hat\theta) = 1$, in the plane of $\Gamma$ and $H$. Its shadows on the axes are the bands of one standard uncertainty. The fits to 400 simulated sets fall along its tilt.
 
