@@ -36,6 +36,14 @@ title: Solutions
 5. Both are negative: the clockwise turn has $\omega < 0$, and a turn that speeds up has $\alpha$ with the same sign as $\omega$.
 :::
 
+::: answer chk:rot-gyroscope-lab
+1. A clockwise turn seen from above is negative for a phone face up. By @eq:rot-period, 45 rpm is $2\pi \times 45/\qty{60}{s} = \qty{4.71}{rad/s}$, so $\omega_z = \qty{-4.71}{rad/s}$.
+2. Twenty turns are $2\pi \times 20$ rad, so $\omega = 2\pi \times 20/\qty{27.0}{s} = \qty{4.65}{rad/s}$.
+3. A phone away from the axis needs an acceleration toward the centre, and friction may not give enough, so it may slide. At the centre it needs almost none. The gyroscope reads the same $\omega$ anywhere on the turntable, so nothing is lost.
+4. By @eq:rot-alpha, $\alpha = (0 - \qty{3.6}{rad/s})/\qty{18}{s} = \qty{-0.20}{rad/s^2}$. By @eq:rot-theta-mean, $\Delta\theta = \frac{1}{2} \times \qty{3.6}{rad/s} \times \qty{18}{s} = \qty{32.4}{rad}$, which is $32.4/2\pi = 5.2$ turns.
+5. It is the offset of the gyroscope. Take the mean of the readings at rest, and take it away from every reading of the run.
+:::
+
 ## Problems
 
 ::: answer exr:rot-both-ways
@@ -152,4 +160,86 @@ At half the time, the angular velocity is $\omega_0/2$, so use @eq:rot-theta-mea
 (c) In the last quarter of the time, $\omega$ falls from $\omega_0/4$ to zero in the time $t/4$. The angle is $\frac{1}{2} \times \omega_0/4 \times t/4 = \omega_0 t/32$. The whole angle is $\omega_0 t/2$, so the last quarter holds $(\omega_0 t/32)/(\omega_0 t/2) = 1/16$ of it. For the fan this is $80/16 = 5.0$ turns in the last \qty{2.0}{s}. Check: at \qty{6.0}{s} the fan turns at \qty{31.4}{rad/s}, and $\frac{1}{2} \times \qty{31.4}{rad/s} \times \qty{2.0}{s} = \qty{31.4}{rad}$, which is 5.0 turns.
 
 (d) A car that brakes steadily follows the same rules, with $x$ for $\theta$ and $v$ for $\omega$, @tbl:rot-twins. So it covers three quarters of its braking distance in the first half of the braking time. In the second half it moves slowly, and covers only a quarter.
+:::
+
+::: answer exr:rot-chair-data
+(a) $\alpha = \qty{-0.500}{rad/s^2}$, so the chair slows. (b) At about \qty{6.0}{s}. (c) About 1.44 turns. (d) The drops in each second are all close to \qty{0.5}{rad/s}.
+:::
+
+::: solution exr:rot-chair-data
+(a) By @eq:rot-alpha, $\alpha = (\qty{0.51}{rad/s} - \qty{3.01}{rad/s})/\qty{5.0}{s} = \qty{-0.500}{rad/s^2}$. Its sign differs from the sign of $\omega$, so the chair slows (@sec:rot-angular-acceleration).
+
+(b) By @eq:rot-omega-t with $\omega = 0$, the stop comes at $t = \qty{3.01}{rad/s}/\qty{0.500}{rad/s^2} = \qty{6.02}{s}$, about \qty{6.0}{s}.
+
+(c) By @eq:rot-theta-mean, $\Delta\theta = \frac{1}{2} \times \qty{3.01}{rad/s} \times \qty{6.02}{s} = \qty{9.06}{rad}$. Divide by $2\pi$ to get 1.44 turns.
+
+(d) In each second, $\omega$ falls by 0.55, 0.41, 0.54, 0.48 and \qty{0.52}{rad/s}. These drops scatter about one value, so the points lie near a straight line. A line fitted to all six points gives \qty{-0.495}{rad/s^2}, \qty{3.00}{rad/s}, a stop at \qty{6.06}{s} and 1.45 turns. Both methods agree within the scatter.
+:::
+
+::: answer exr:rot-phone-grip
+(a) Yes: it needs \qty{3.33}{m/s^2}, more than \qty{2.94}{m/s^2}. (b) About \qty{0.13}{m}. (c) About \qty{0.24}{m}, beyond the edge. (d) \qty{1.33}{m/s^2}, but $\mu_s$ is not sure and the platter jerks.
+:::
+
+::: solution exr:rot-phone-grip
+(a) By @eq:rot-period, 45 rpm is \qty{4.71}{rad/s}, and $\omega^2 = \qty{22.2}{s^{-2}}$. At \qty{0.15}{m} the phone needs $\qty{22.2}{s^{-2}} \times \qty{0.15}{m} = \qty{3.33}{m/s^2}$. Friction gives at most $0.30 \times \qty{9.81}{m/s^2} = \qty{2.94}{m/s^2}$. So the phone slides.
+
+(b) The phone stays while $\omega^2 d \le \mu_s \const{g}$. So $d \le \qty{2.94}{m/s^2}/\qty{22.2}{s^{-2}} = \qty{0.13}{m}$.
+
+(c) At $33\frac13$ rpm, $\omega = \qty{3.49}{rad/s}$ and $\omega^2 = \qty{12.2}{s^{-2}}$. Then $d \le \qty{2.94}{m/s^2}/\qty{12.2}{s^{-2}} = \qty{0.24}{m}$. This is more than \qty{0.15}{m}, so the phone holds anywhere on the platter.
+
+(d) At \qty{0.06}{m}, the phone needs $\qty{22.2}{s^{-2}} \times \qty{0.06}{m} = \qty{1.33}{m/s^2}$, well below \qty{2.94}{m/s^2}. Tape it all the same. The value of $\mu_s$ is not sure, since dust or a smooth case can make it smaller, and the platter jerks as it starts. A phone that slides gives wrong readings.
+:::
+
+::: answer exr:rot-slow-record
+(a) 43.9 rpm. (b) 2.4 per cent. (c) \qty{27.3}{s} and \qty{26.7}{s}. Yes, the difference of \qty{0.6}{s} is larger than the error of about \qty{0.2}{s}.
+:::
+
+::: solution exr:rot-slow-record
+(a) The reading is negative because the turn is clockwise seen from above. The rate is $\qty{4.60}{rad/s} \times \qty{60}{s}/2\pi = 43.9$ turns in a minute, so 43.9 rpm.
+
+(b) The player is slow by $(45 - 43.9)/45$, which is 2.4 per cent.
+
+(c) Twenty turns are $2\pi \times 20$ rad. At \qty{4.60}{rad/s} they take $2\pi \times 20/\qty{4.60}{rad/s} = \qty{27.3}{s}$. At 45 rpm they take $20 \times \qty{60}{s}/45 = \qty{26.7}{s}$. The difference is \qty{0.6}{s}. A late start and an early stop of about \qty{0.1}{s} each make the interval wrong by about \qty{0.2}{s}. The difference is three times larger, so the stopwatch shows it.
+:::
+
+::: answer exr:rot-offset
+(a) Every reading rises by the same amount, so the slope stays. (b) \qty{0.25}{s} later, at \qty{21.25}{s}. (c) 7.19 turns, about 2.5 per cent too many. (d) They level out at \qty{0.05}{rad/s}, not at zero.
+:::
+
+::: hint exr:rot-offset
+Write each raw reading as the true reading plus \qty{0.05}{rad/s}, and put this into @eq:rot-omega-t.
+:::
+
+::: solution exr:rot-offset
+(a) The true readings follow $\omega = \omega_0 + \alpha t$. Each raw reading is $\omega_0 + \alpha t + \qty{0.05}{rad/s}$. This is a line with the same slope $\alpha$ and the start value $\omega_0 + \qty{0.05}{rad/s}$. So a fit gives the same $\alpha = \qty{-0.200}{rad/s^2}$.
+
+(b) The new line starts at \qty{4.25}{rad/s}. It reaches zero at $t = \qty{4.25}{rad/s}/\qty{0.200}{rad/s^2} = \qty{21.25}{s}$. The true line reaches zero at \qty{21.0}{s}. The difference is $\qty{0.05}{rad/s}/\qty{0.200}{rad/s^2} = \qty{0.25}{s}$, the offset divided by the size of $\alpha$.
+
+(c) By @eq:rot-theta-mean, the new angle is $\frac{1}{2} \times \qty{4.25}{rad/s} \times \qty{21.25}{s} = \qty{45.2}{rad}$, or 7.19 turns. The true angle is \qty{44.1}{rad}, or 7.02 turns. The offset adds about 2.5 per cent.
+
+(d) After the true stop, the raw readings stay at \qty{0.05}{rad/s}. The graph levels out above zero and never reaches it. This flat part shows the offset, and it gives a second way to find it.
+:::
+
+::: answer exr:rot-mis-speeds
+(a) Both \qty{3.0}{rad/s}. (b) \qty{0.30}{m/s} and \qty{0.60}{m/s}. (c) \qty{2.09}{s}, with \qty{0.628}{m} and \qty{1.26}{m}.
+:::
+
+::: solution exr:rot-mis-speeds
+(a) The lazy Susan turns as one body, so both cups have its angular velocity, \qty{3.0}{rad/s} (@sec:rot-angular-velocity).
+
+(b) By @eq:rot-speed, the near cup moves at $\qty{3.0}{rad/s} \times \qty{0.10}{m} = \qty{0.30}{m/s}$. The far cup moves at $\qty{3.0}{rad/s} \times \qty{0.20}{m} = \qty{0.60}{m/s}$.
+
+(c) By @eq:rot-period, one turn takes $T = 2\pi/\qty{3.0}{rad/s} = \qty{2.09}{s}$. In it the near cup moves $2\pi \times \qty{0.10}{m} = \qty{0.628}{m}$, and the far cup \qty{1.26}{m}. Your friend is right that the cups go round together, with one angular velocity and one period. But the far cup covers twice the distance in the same time, so it moves twice as fast.
+:::
+
+::: answer exr:rot-mis-radian
+(a) Both are \qty{1.5}{rad}, or \qty{85.9}{°}. (b) Again \qty{1.5}{rad}. (c) \qty{3.5}{m}, or \qty{350}{cm}.
+:::
+
+::: solution exr:rot-mis-radian
+(a) By @eq:rot-radian, the hoop gives $\theta = \qty{1.5}{m}/\qty{1.0}{m} = \qty{1.5}{rad}$. The big circle gives $\qty{1.5}{km}/\qty{1.0}{km} = \qty{1.5}{rad}$. In degrees, by @eq:rot-turn, each is $1.5 \times \qty{180}{°}/\pi = \qty{85.9}{°}$.
+
+(b) The hoop has the arc \qty{0.0015}{km} and the radius \qty{0.0010}{km}. Their ratio is again 1.5, so the angle is \qty{1.5}{rad}. The radian is a length divided by a length, so the unit of length drops out.
+
+(c) By @eq:rot-arc, $s = \qty{0.35}{m} \times 10 = \qty{3.5}{m}$. In centimetres, $s = \qty{35}{cm} \times 10 = \qty{350}{cm}$. The radian is a ratio, so the arc takes the unit of the radius. Your friend's bigger arc comes from the bigger radius, not from a bigger radian.
 :::

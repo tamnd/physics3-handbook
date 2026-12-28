@@ -49,3 +49,37 @@ The simulated readings of @exr:rot-spin-data: the angular velocity of a bicycle 
 ::: exercise exr:rot-half-stop (The two halves of a stop) {level=3 kind=derivation}
 A wheel slows steadily from the angular velocity $\omega_0$ to rest in the time $t$. (a) Show that in the first half of the time, the wheel turns three times as far as in the second half. (b) Check this result with the areas under the graph of $\omega$ against time, and with the fan of @ex:rot-fan. (c) Show that the last quarter of the time holds only 1/16 of the whole angle. (d) A driver brakes a car steadily to rest. Say what (a) tells about the distances in the two halves of the braking time.
 :::
+
+## The lab
+
+::: exercise exr:rot-chair-data (An office chair runs down) {level=2 kind=data}
+A student tapes a phone face up at the centre of the seat of an empty office chair. The student pushes the seat by hand, counterclockwise seen from above, and lets go at $t = 0$. The table gives $\omega_z$ once a second, with the offset taken away. The readings are simulated: a computer made them to show what such a run gives.
+
+| $t$ (s) | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $\omega_z$ (rad/s) | 3.01 | 2.46 | 2.05 | 1.51 | 1.03 | 0.51 |
+
+(a) Find $\alpha$ from the first and the last readings, and say what its sign means. (b) Find when the chair stops, if $\alpha$ stays constant. (c) Find the number of turns from the let-go to the stop. (d) Say what in the readings shows that $\alpha$ stays nearly constant.
+:::
+
+::: exercise exr:rot-phone-grip (Why tape the phone?) {level=2 kind=estimation}
+A student lays a phone on the platter of a record player without tape, at the distance $d$ from the axis. The coefficient of static friction between the phone and the mat is $\mu_s = 0.30$. To stay on its circle, the phone needs an acceleration toward the centre of $\omega^2 d$, and S17 shows why. Friction can give at most $\mu_s \const{g}$. (a) At 45 rpm, does the phone slide at $d = \qty{0.15}{m}$, the edge of a record? (b) Find the largest $d$ at which it stays at 45 rpm. (c) Find this distance at $33\frac13$ rpm, and compare it with \qty{0.15}{m}. (d) The spindle keeps the middle of the phone about \qty{6}{cm} from the axis. Find the acceleration it needs there at 45 rpm, and say why you tape it all the same.
+:::
+
+::: exercise exr:rot-slow-record (A slow record player) {level=2 kind=computation}
+A record player is set to 45 rpm, and it turns clockwise seen from above. A phone face up at its centre reads a mean of \qty{-4.60}{rad/s}. (a) Find the true rate in rpm. (b) Find by what per cent the player runs slow. (c) Find the time of 20 turns at this rate and at 45 rpm. A late start and an early stop can make the interval of the stopwatch wrong by about \qty{0.2}{s}. Can the stopwatch show the difference?
+:::
+
+::: exercise exr:rot-offset (An offset left in) {level=3 kind=derivation}
+A student does the lab of @sec:rot-gyroscope-lab with a phone whose offset is \qty{0.05}{rad/s}, and forgets to take it away. Use the line of the section, with $\omega_0 = \qty{4.20}{rad/s}$ and $\alpha = \qty{-0.200}{rad/s^2}$. (a) Show that the slope of the line, and so $\alpha$, does not change. (b) Show that the line now reaches zero later, by the offset divided by the size of $\alpha$. Find the new stop time. (c) Find the angle from the area under the new line, in turns, and compare it with the 7.02 turns of the section. (d) Say what the raw readings show after the true stop.
+:::
+
+## Misconceptions
+
+::: exercise exr:rot-mis-speeds (Two cups on a lazy Susan) {level=1 kind=context}
+Two cups stand on a lazy Susan that turns at \qty{3.0}{rad/s}. One cup is \qty{0.10}{m} from the axis, and the other is \qty{0.20}{m} from it. A friend says that the cups move at the same speed, because they go round together. (a) Find the angular velocity of each cup. (b) Find the speed of each cup. (c) Find the time for one turn, and the distance that each cup moves in it. Say what is true in your friend's idea.
+:::
+
+::: exercise exr:rot-mis-radian (A big radian?) {level=2 kind=context}
+A friend thinks that a radian on a big circle is bigger than a radian on a small one. (a) An arc of \qty{1.5}{m} lies on a hoop of radius \qty{1.0}{m}. An arc of \qty{1.5}{km} lies on a circle of radius \qty{1.0}{km}. Find each angle in radians and in degrees. (b) Write the arc and the radius of the hoop in kilometres, and find its angle again. (c) A wheel of radius \qty{0.35}{m} turns through \qty{10}{rad}. Find the arc of a point on its rim, in metres and in centimetres. Say why the unit rad does not appear in the arc.
+:::
