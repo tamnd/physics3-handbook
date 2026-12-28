@@ -65,7 +65,7 @@ def mohrs(a, b):
 
     f = ph.Frame(b, (-100, 500), (-300, 300), box=(0, -1.2, 2.4, 1.2))
     f.axes("\\sigma_\\mathrm{n}", "\\tau", "MPa", "MPa", xticks=(-50, 200, 450), yticks=(-250, 250),
-           xticklabels=("-50", "200", "450"), grid=False, xat=0, yat=0)
+           xticklabels=("", "200", ""), grid=False, xat=0, yat=0)
     u = np.radians(np.linspace(0, 360, 181))
     b.path(f.pts(CEN + RAD * np.cos(u), RAD * np.sin(u)), color="accent", width=style.CURVE, closed=True)
     p0, p1, o = f(S11, S12), f(SN, TAU), f(CEN, 0)
@@ -83,6 +83,8 @@ def mohrs(a, b):
     b.point(p1, "\\theta = 30^\\circ", pos="below right")
     for x in (CEN + RAD, CEN - RAD):
         b.point(f(x, 0), r=1.4)
+        b.label(f(x, 0), f"{x:.0f}", pos="below right" if x > CEN else "below left", size="footnotesize", gap=2.6,
+                tick=True)
     for y in (RAD, -RAD):
         b.point(f(CEN, y), r=1.4)
     b.caption = "Mohr's circle"
