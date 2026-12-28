@@ -32,12 +32,12 @@ The roundabout of @exr:cmo-roundabout from above, with the origin O at the middl
 A person of \qty{60}{kg} stands at one end of a boat of \qty{140}{kg} and \qty{4.0}{m} long. The boat is at rest on still water. She walks to the other end and stops. Leave out the drag of the water, and take the direction of her walk as positive. (a) Explain why the centre of mass of the person and the boat does not move. (b) Find how far the boat moves, and which way. (c) Find how far the person moves relative to the shore.
 :::
 
-::: exercise exr:cmo-shell-parts (A shell that bursts into unequal parts) {level=3 kind=derivation}
-A shell would land at the range $R$ from its launch point on flat ground. At the top it bursts into a part of mass $m_1$ that stops and falls straight down, and a part of mass $m_2$ that flies on. Leave out the air. (a) Show that the second part lands at $x_2 = R + m_1 R/(2 m_2)$. (b) Find $x_2$ when $R = \qty{60}{m}$ and the part that stops has twice the mass of the other part. Check your answer with the momentum of the second part. (c) Explain why the method of (a) fails when the burst throws the first part straight up.
-:::
-
 ::: exercise exr:cmo-rope-pull (A pull on a rope across the ice) {level=2 kind=context}
 Two skaters stand at rest \qty{10.0}{m} apart on smooth ice and hold the ends of a light rope. Skater P has a mass of \qty{60}{kg}, and skater Q has a mass of \qty{40}{kg}. P pulls the rope in hand over hand, and they meet \qty{8.0}{s} later. The system is the two skaters and the rope. Put the origin where P starts, with the positive direction toward Q, and leave out friction. (a) Find where they meet, and how far each skater moves. (b) On another day, a steady wind pushes on the pair with \qty{10}{N} in all, in the positive direction. It starts when P starts to pull, and they again meet after \qty{8.0}{s}. Find where they meet now. (c) Explain why the answer to (b) does not depend on how the push of the wind is shared between the two skaters.
+:::
+
+::: exercise exr:cmo-shell-parts (A shell that bursts into unequal parts) {level=3 kind=derivation}
+A shell would land at the range $R$ from its launch point on flat ground. At the top it bursts into a part of mass $m_1$ that stops and falls straight down, and a part of mass $m_2$ that flies on. Leave out the air. (a) Show that the second part lands at $x_2 = R + m_1 R/(2 m_2)$. (b) Find $x_2$ when $R = \qty{60}{m}$ and the part that stops has twice the mass of the other part. Check your answer with the momentum of the second part. (c) Explain why the method of (a) fails when the burst throws the first part straight up.
 :::
 
 ## Balance and the high jump
@@ -55,6 +55,19 @@ Take a jumper of \qty{60}{kg}. Each of her arms holds about 5 percent of her mas
 :::
 
 ## The lab
+
+::: exercise exr:cmo-plumb-data (Four plumb lines on a card T) {level=2 kind=data}
+A student does the lab of @sec:cmo-plumb-lab with the card T of @exr:cmo-t-shape. The origin is at the middle of the foot of the stem, with the y axis up along the stem. She hangs the card from four holes, at $(-5.5, 11.5)$, $(5.5, 11.5)$, $(1.0, 0.5)$ and $(-3.5, 11.5)$ cm. Call them holes 1 to 4. The table gives the crossing points of four pairs of her lines. The readings are simulated: a computer made them to show what such a lab gives.
+
+| Lines | $x$ (cm) | $y$ (cm) |
+| --- | --- | --- |
+| 1 and 2 | 0.0 | 7.9 |
+| 1 and 3 | -0.1 | 8.0 |
+| 2 and 3 | 0.1 | 7.9 |
+| 1 and 4 | -0.4 | 8.2 |
+
+(a) Which crossing do you trust least? Give a reason without a calculation. (b) Leave out that crossing. Find the mean and the uncertainty of $x$ and of $y$ from the other three, as in @sec:cmo-plumb-lab. Compare them with the centre of mass that you found in @exr:cmo-t-shape. (c) Do the same with all four crossings, and say what the poor crossing does to the result.
+:::
 
 ::: exercise exr:cmo-cut-corner (A card with a corner cut off) {level=3 kind=derivation}
 A uniform rectangle of card is \qty{30}{cm} wide and \qty{20}{cm} tall, @fig:cmo-exr-corner. Put the origin at its lower left corner, with the x axis along the bottom edge and the y axis up the left edge. A square of side $s$ is cut from the upper right corner. Give all lengths in centimetres. (a) Treat the card as the whole rectangle less the square, so that the square counts as a missing area at its centre. Show that the centre of mass moves away from the middle of the whole rectangle as follows. It moves by $-s^2(15 - s/2)/(600 - s^2)$ along x, and by $-s^2(10 - s/2)/(600 - s^2)$ along y. (b) Find the centre of mass for $s = \qty{10}{cm}$, and check it by cutting the card into two rectangles. (c) Show that the centre of mass moves along the line from the centre of the square through the middle of the rectangle. Find how far it moves for $s = \qty{10}{cm}$. (d) Check the result of (a) for $s = \qty{20}{cm}$, when the cut takes the whole right end of the card.

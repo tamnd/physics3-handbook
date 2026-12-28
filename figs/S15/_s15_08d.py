@@ -179,7 +179,7 @@ if __name__ == "__main__":
 # exr:cmo-plumb-data: the card T of exr:cmo-t-shape (origin at the middle of the foot of the stem) hung from four
 # holes; the crossing points are simulated readings, read to 1 mm. Hole 4 lies 2.0 cm from hole 1.
 PD_CM = (0.0, (27 * 4.5 + 36 * 10.5) / 63)
-PD_HOLES = {1: (-6.0, 12.0), 2: (6.0, 12.0), 3: (1.5, 0.0), 4: (-4.0, 12.0)}
+PD_HOLES = {1: (-5.5, 11.5), 2: (5.5, 11.5), 3: (1.0, 0.5), 4: (-3.5, 11.5)}
 PD_READ = {(1, 2): (0.0, 7.9), (1, 3): (-0.1, 8.0), (2, 3): (0.1, 7.9), (1, 4): (-0.4, 8.2)}
 
 
@@ -218,5 +218,37 @@ if __name__ == "__main__":
     print("  three: x %.3f +- %.2f, y %.4f +- %.3f; four: x %.3f +- %.2f, y %.3f +- %.2f" %
           (PD_MX, PD_HX, PD_MY, PD_HY, PD_AX, PD_AHX, PD_AY, PD_AHY))
     print("  shift of a crossing for 0.5 mm:", {k: round(v, 2) for k, v in PD_SHIFT.items()}, "(1,4) off by %.2f cm" % _d14)
-assert [round(PD_ANG[k]) for k in [(1, 2), (1, 3), (2, 3), (1, 4)]] == [68, 45, 67, 11]
+assert [round(PD_ANG[k]) for k in [(1, 2), (1, 3), (2, 3), (1, 4)]] == [66, 49, 65, 13]
 assert abs(_d14 - 0.48) < 0.01
+
+# the reading of lines 1 and 4 lies on line 1, 0.4 cm left of the true point
+_s1 = (PD_CM[1] - PD_HOLES[1][1]) / (PD_CM[0] - PD_HOLES[1][0])
+assert f"{PD_CM[1] - 0.4 * _s1:.1f}" == "8.2"
+
+# chk:cmo-plumb-lab (W3 lab 04): the card L, arms 20 cm by 4 cm, origin at the outer corner
+_L = (80 * 2 + 64 * 12) / 144
+assert f"{_L:.3f}" == "6.444"
+_lx, _ly = [6.4, 6.4, 6.5], [6.5, 6.4, 6.5]
+assert f"{sum(_lx) / 3:.2f} {sum(_ly) / 3:.2f}" == "6.43 6.47"
+# 1) holes 2 cm apart at the top of the upright, (1, 19) and (3, 19): crossing angle and the slide for 0.5 mm
+_a = lambda h: math.degrees(math.atan2(_L - h[1], _L - h[0]))
+CK_ANG = abs(_a((1.0, 19.0)) - _a((3.0, 19.0)))
+assert round(CK_ANG) == 8 and abs(0.5 / math.sin(math.radians(CK_ANG)) - 3.5) < 0.1
+# 3) the paper square: 0.39 g with its centre 5 cm from the centre of mass of the 3.6 g card
+CK_SQ = 0.39 * 5 / (3.6 + 0.39)
+assert f"{CK_SQ:.2f}" == "0.49"
+# 4) three simulated crossings
+_cx, _cy = [6.6, 6.4, 6.5], [6.3, 6.5, 6.4]
+CK_MX, CK_MY = sum(_cx) / 3, sum(_cy) / 3
+CK_HX, CK_HY = (max(_cx) - min(_cx)) / 2, (max(_cy) - min(_cy)) / 2
+assert f"{CK_MX:.2f} {CK_HX:.2f} {CK_MY:.2f} {CK_HY:.2f}" == "6.50 0.10 6.40 0.10"
+assert abs(CK_MX - _L) <= CK_HX and abs(CK_MY - _L) <= CK_HY
+# 5) a 4 cm square cut off the end of the upright: upright 64 cm2 at (2, 8), foot 80 cm2 at (10, 2)
+_x5 = (64 * 2 + 64 * 12) / 128
+_y5 = (64 * 8 + 64 * 2) / 128
+assert (_x5, _y5) == (7.0, 5.0)
+
+if __name__ == "__main__":
+    print("plumb data: holes", PD_HOLES, "angles", {k: round(v, 1) for k, v in PD_ANG.items()})
+    print("chk:cmo-plumb-lab: L at %.3f; 1) %.1f deg, %.2f mm; 3) %.3f cm; 4) (%.2f +- %.2f, %.2f +- %.2f); 5) (%.1f, %.1f)" %
+          (_L, CK_ANG, 0.5 / math.sin(math.radians(CK_ANG)), CK_SQ, CK_MX, CK_HX, CK_MY, CK_HY, _x5, _y5))

@@ -9,7 +9,7 @@ We cannot see or touch the centre of mass, so we picture it from the shape of a 
 :::
 
 ::: misconception mis:cmo-most-mass (The centre of mass is where the most mass is)
-"A hammer balances near its head, so its centre of mass is in the head." The balance point does move toward the heavy end. But @eq:cmo-line weights every position by the mass that sits there, so the light handle pulls the mean back toward itself. On the rod of @fig:cmo-two-masses, the centre lies \qty{0.20}{m} from the large mass, not at it. In the same way, the centre of mass of a hammer lies on the handle, close to the head but outside it (@sec:cmo-finding).
+"A hammer balances near its head, so its centre of mass is in the head." The balance point does move toward the heavy end. But @eq:cmo-line weights every position by the mass that sits there, so the light handle pulls the mean back toward itself. On the rod of @fig:cmo-two-masses, the centre lies \qty{0.20}{m} from the large mass, not at it. In the same way, the centre of mass of a hammer lies on the handle, close to the head but outside it, as @exr:cmo-hammer works out.
 :::
 
 ::: misconception mis:cmo-explosion (An explosion moves the centre of mass)

@@ -36,6 +36,14 @@ title: Solutions
 5. The takeoff fixes the peak of her centre of mass, but not the shape of her body around it. In one jump she can arch over the bar, so that her parts cross it in turn while her centre of mass passes close to the bar or below it, as in the flop. Then the bar can sit higher for the same peak.
 :::
 
+::: answer chk:cmo-plumb-lab
+1. A wide hole lets the card turn freely, with little friction at the pin. So the card settles with its centre of gravity straight under the pin, and the thread marks a line through that point.
+2. Their lines meet at a small angle, about \qty{8}{°} for two holes \qty{2}{cm} apart at the top of the upright. A line drawn \qty{0.5}{mm} off then moves the crossing about \qty{3.5}{mm} along the other line.
+3. By @eq:cmo-line it moves $\qty{0.39}{g} \times \qty{5}{cm} / (\qty{3.6}{g} + \qty{0.39}{g}) = \qty{0.49}{cm}$, about \qty{5}{mm} toward the square. That is five to ten times the width of a pencil line, so a square taped off centre would spoil the lab.
+4. The mean of $x$ is $(6.6 + 6.4 + 6.5)/3 = \qty{6.50}{cm}$, and half the range is \qty{0.1}{cm}. The mean of $y$ is \qty{6.40}{cm}, with the same half range. So $x = \qty{6.5}{cm} \pm \qty{0.1}{cm}$ and $y = \qty{6.4}{cm} \pm \qty{0.1}{cm}$. The computed point, (6.44, 6.44) cm, lies inside both ranges, so they agree.
+5. At (7.0, 5.0) cm. The L is the same on both sides of the line $y = x$, so cutting the upright instead of the foot swaps $x$ and $y$ in the answer (5.0, 7.0) cm of @sec:cmo-plumb-lab.
+:::
+
 ## Problems
 
 ::: answer exr:cmo-dumbbell
@@ -170,9 +178,21 @@ so $m_2 x_2 = (m_1 + m_2) R - m_1 R/2 = m_2 R + m_1 R/2$, and $x_2 = R + m_1 R/(
 $$ \frac{\qty{6.0}{kg} \times \qty{0.60}{m}}{\qty{60}{kg}} = \qty{0.060}{m} , $$
 about \qty{6}{cm}.
 
-(b) In the air her weight is the only external force, so the swing cannot move her centre of mass off its parabola. The arms move \qty{0.60}{m} down compared with the shoulders. Let the rest of the body, of \qty{54}{kg}, rise a distance $d$ compared with the centre of mass. The arms then fall $\qty{0.60}{m} - d$ compared with it, and the two shares of mass times distance must be equal. So $\qty{54}{kg} \times d = \qty{6.0}{kg} \times (\qty{0.60}{m} - d)$, which gives $\qty{60}{kg} \times d = \qty{3.6}{kg.m}$ and $d = \qty{0.060}{m}$. The rest of the body rises about \qty{6}{cm} compared with the centre of mass. Check: $\qty{54}{kg} \times \qty{0.060}{m} = \qty{6.0}{kg} \times \qty{0.54}{m} = \qty{3.24}{kg.m}$.
+(b) In the air her weight is the only external force, so the swing cannot move her centre of mass off its parabola. The arms move \qty{0.60}{m} down compared with the shoulders. Compared with the centre of mass, the rest of the body, of \qty{54}{kg}, moves up while the arms move down. The two moves add up to \qty{0.60}{m}, and each times its mass gives the same amount, as in @eq:cmo-line. So the rest of the body takes the share of the arms, $\qty{6.0}{kg} / \qty{60}{kg} = 0.10$, of the \qty{0.60}{m}. It rises about \qty{0.060}{m}, or \qty{6}{cm}, compared with the centre of mass, and the arms fall \qty{0.54}{m}. Check: $\qty{54}{kg} \times \qty{0.060}{m} = \qty{6.0}{kg} \times \qty{0.54}{m} = \qty{3.24}{kg.m}$.
 
 (c) The head and the legs hang below the hips, on both sides of the bar. As in (b), when some parts go down compared with the centre of mass, the rest goes up. So the hips ride above the centre of mass. The centre of mass can then pass close to the bar, or a little below it, while the hips clear it, as in @sec:cmo-balance.
+:::
+
+::: answer exr:cmo-plumb-data
+(a) the crossing of lines 1 and 4; (b) $x = \qty{0.0}{cm} \pm \qty{0.1}{cm}$, $y = \qty{7.93}{cm} \pm \qty{0.05}{cm}$, which agrees with (0, 7.93) cm; (c) $y = \qty{8.00}{cm} \pm \qty{0.15}{cm}$, a range three times as wide.
+:::
+
+::: solution exr:cmo-plumb-data
+(a) Holes 1 and 4 lie only \qty{2.0}{cm} apart, at the same height. So their lines cross at a small angle, about \qty{13}{°}. A line drawn a little off then moves the crossing a long way along the other line, as in @sec:cmo-plumb-lab. The other pairs of lines cross at \qty{49}{°} to \qty{66}{°}. Indeed the crossing of lines 1 and 4 lies apart from the other three, up and to the left along line 1.
+
+(b) From the other three, the mean of $x$ is $(0.0 - 0.1 + 0.1)/3 = \qty{0.0}{cm}$, and half the range is $(0.1 + 0.1)/2 = \qty{0.1}{cm}$. The mean of $y$ is $(7.9 + 8.0 + 7.9)/3 = \qty{7.93}{cm}$, and half the range is \qty{0.05}{cm}. So $x = \qty{0.0}{cm} \pm \qty{0.1}{cm}$ and $y = \qty{7.93}{cm} \pm \qty{0.05}{cm}$. In @exr:cmo-t-shape the centre of mass is on the y axis, at $y = \qty{499.5}{cm^3} / \qty{63}{cm^2} = \qty{7.93}{cm}$. It lies inside both ranges, so the lab agrees with the computed point. Three readings are few, so take the uncertainty as a rough one.
+
+(c) With all four crossings, the mean of $x$ is $(0.0 - 0.1 + 0.1 - 0.4)/4 = \qty{-0.1}{cm}$, and half the range is $(0.1 + 0.4)/2 = \qty{0.25}{cm}$. The mean of $y$ is $(7.9 + 8.0 + 7.9 + 8.2)/4 = \qty{8.00}{cm}$, and half the range is \qty{0.15}{cm}. The computed point still lies inside both ranges, but each range is two and a half to three times as wide. One poor crossing spoils the result. It is better to make a new hole far from the others than to keep it.
 :::
 
 ::: answer exr:cmo-cut-corner
@@ -219,8 +239,8 @@ Multiply out: $\qty{3.75}{kg.cm} + m_2 \times \qty{30}{cm} = \qty{7.125}{kg.cm} 
 ::: solution exr:cmo-diver
 (a) In the air her weight is the only external force, so by @eq:cmo-motion her centre of mass moves like a thrown ball. By @eq:ffa-max-height it rises a further $v_0^2/(2g) = (\qty{3.0}{m/s})^2 / (2 \times \const{g}) = \qty{0.459}{m}$. So its top is $\qty{11.0}{m} + \qty{0.459}{m} = \qty{11.459}{m}$, about \qty{11.46}{m} above the water.
 
-(b) The centre of mass stops rising after $\qty{3.0}{m/s} / \const{g} = \qty{0.306}{s}$. It then falls \qty{11.459}{m} from rest. By @eq:acc-x, $\qty{11.459}{m} = \frac{1}{2} g t^2$, so the fall takes
-$$ t = \sqrt{\frac{2 \times \qty{11.459}{m}}{\qty{9.81}{m/s^2}}} = \qty{1.528}{s} . $$
+(b) The centre of mass stops rising after $\qty{3.0}{m/s} / \const{g} = \qty{0.306}{s}$. It then falls \qty{11.459}{m} from rest. By @eq:acc-x, with $v_0 = 0$, the fall takes
+$$ \sqrt{\frac{2 \times \qty{11.459}{m}}{\const{g}}} = \qty{1.528}{s} . $$
 The whole time is $\qty{0.306}{s} + \qty{1.528}{s} = \qty{1.834}{s}$, about \qty{1.83}{s}. Along the water the velocity stays \qty{1.2}{m/s}. So the centre of mass is then $\qty{1.2}{m/s} \times \qty{1.834}{s} = \qty{2.20}{m}$ from the edge.
 
 (c) The tuck is made by her own muscles, so its forces are internal. Her weight is still the only external force, so her centre of mass follows the same parabola. The answers to (a) and (b) do not change. What changes is how fast she turns. In the tuck she spins faster, and Chapter 12 explains why.

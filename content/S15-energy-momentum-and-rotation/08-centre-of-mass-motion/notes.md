@@ -10,7 +10,7 @@ Newton states the idea of @sec:cmo-motion near the start of the *Principia* of 1
 
 ## Uses today
 
-Builders of cranes and lorries keep the centre of gravity low and over a wide base. A crane carries a counterweight, so that the centre of gravity of the crane and its load stays over its base. Tall furniture is fixed to the wall, because a child who climbs it moves the centre of gravity forward. Builders hang a plumb line, a small weight on a thread, to check that a wall or a door frame stands vertical. Astronomers find some planets of other stars by the small wobble of the star about the centre of mass of the star and its planets. Coaches of divers, gymnasts and high jumpers plan each move around the fixed parabola of the centre of mass.
+Builders of cranes and lorries keep the centre of gravity low and over a wide base. A crane carries a counterweight, so that the centre of gravity of the crane and its load stays over its base. Tall furniture is fixed to the wall, because a child who climbs it moves the centre of gravity forward. Builders hang a plumb line, as in @sec:cmo-plumb-lab, to check that a wall or a door frame stands vertical. Astronomers find some planets of other stars by the small wobble of the star about the centre of mass of the star and its planets. Coaches of divers, gymnasts and high jumpers plan each move around the fixed parabola of the centre of mass.
 
 ## Other books
 
