@@ -43,7 +43,7 @@ def high(t: float) -> float:
 
 assert [round(low(0.49999, fc), 3) for fc in CORNERS] == [0.720, 0.959, 1.0]
 assert [round(low(0.99999, fc), 3) for fc in CORNERS[:2]] == [0.280, 0.041]
-assert abs(TOP - high(4.99999) - 0.250) < 0.001 and abs(TOP + high(9.99999) - 2.0) < 1e-6
+assert abs(TOP - high(4.99999) - 0.250) < 0.001 and abs(TOP - high(9.99999) - 2.0) < 1e-6
 
 ALT = ("Two graphs of voltage against time. The first, over 3 milliseconds, has a thin grey square wave of 1 "
        "kilohertz between 0 and 1 volt and three outputs of low-pass filters. With the corner at 10 kilohertz the "
