@@ -42,7 +42,7 @@ $$ \zeta = z\tan z \quad \text{(even)} , \qquad \zeta = -z\cot z \quad \text{(od
 
 The mass, the depth and the width enter only through the radius $z_0$. It is the depth in natural units: with the $\varepsilon_0$ of @eq:sst-units, $z_0 = \tfrac12\sqrt{U_0/\varepsilon_0}$. The branches are the same for every well in the world. You draw them once, and each new well is one new circle, as in @fig:sst-circle.
 
-::: figure fig:sst-circle {fig=q2-02-circle width=0.8}
+::: figure fig:sst-circle {fig=q2-02-circle width=0.8 interactive=sst-well}
 The circle construction. The solid branches belong to even states, the dashed ones to odd states. The three circles are wells of the width $\qty{0.5}{nm}$ with the depths 1, 10 and $\qty{20}{eV}$ for an electron. Each crossing (dot) is one bound state.
 :::
 

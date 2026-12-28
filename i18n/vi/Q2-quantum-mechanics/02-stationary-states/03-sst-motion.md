@@ -44,7 +44,7 @@ $$ T = \frac{h}{E_2 - E_1} . $$ {#eq:sst-period}
 
 Dao động ấy trông thế nào? Tích $\psi_1\psi_2$ dương ở nửa trái của hộp và âm ở nửa phải (@fig:sst-products). Lúc $t = 0$, cosin bằng 1. Khi đó mật độ cao ở bên trái và thấp ở bên phải. Nửa chu kì sau, cosin bằng $-1$, và electron phần lớn ở bên phải. Sau trọn một chu kì, nó trở lại. @fig:sst-slosh vẽ nửa nhịp dao động.
 
-::: figure fig:sst-slosh {fig=q2-02-slosh width=1}
+::: figure fig:sst-slosh {fig=q2-02-slosh width=1 interactive=sst-sum}
 Mật độ của tổng hai phần bằng nhau của hai trạng thái thấp nhất trong hộp, qua nửa chu kì. Nó chuyển từ bên trái sang bên phải của hộp. Trong nửa sau của chu kì, nó trở về theo đúng đường ấy.
 :::
 

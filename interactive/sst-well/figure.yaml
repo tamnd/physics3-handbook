@@ -1,0 +1,64 @@
+# Q2, chapter 2, fig:sst-circle. An electron in a square well of the depth u and the width a. z0 is the radius of the
+# circle, n the number of bound states, e1 and en the energies of the lowest and of the highest one, from the floor.
+inputs:
+  - key: u
+    label:
+      en: "Depth of the well, in eV"
+      vi: "Độ sâu của giếng, tính bằng eV"
+    min: 0.5
+    max: 15
+    step: 0.1
+    start: 10
+  - key: a
+    label:
+      en: "Width of the well, in nm"
+      vi: "Bề rộng của giếng, tính bằng nm"
+    min: 0.1
+    max: 0.8
+    step: 0.01
+    start: 0.5
+readout:
+  - key: z0
+    label:
+      en: "Radius of the circle"
+      vi: "Bán kính của đường tròn"
+    digits: 2
+  - key: n
+    label:
+      en: "Number of bound states"
+      vi: "Số trạng thái liên kết"
+    digits: 0
+  - key: e1
+    label:
+      en: "Lowest level, in eV"
+      vi: "Mức thấp nhất, tính bằng eV"
+    digits: 3
+  - key: en
+    label:
+      en: "Highest level, in eV"
+      vi: "Mức cao nhất, tính bằng eV"
+    digits: 3
+say:
+  shallow:
+    en: "The well is shallow and narrow. It still keeps one state, with long tails on both sides."
+    vi: "Giếng vừa nông vừa hẹp. Nó vẫn giữ một trạng thái, với hai cái đuôi dài ở hai bên."
+  one:
+    en: "The radius is below π/2, so the circle meets only the first branch. There is one state."
+    vi: "Bán kính nhỏ hơn π/2, nên đường tròn chỉ gặp nhánh đầu tiên. Có một trạng thái."
+  many:
+    en: "Each crossing of the circle with a branch is one level of the well."
+    vi: "Mỗi chỗ đường tròn cắt một nhánh là một mức của giếng."
+  rim:
+    en: "The highest state lies close to the rim, and its tails are long. A little less depth, and it is gone."
+    vi: "Trạng thái cao nhất nằm sát miệng giếng, và đuôi của nó rất dài. Giếng nông đi một chút là nó biến mất."
+checks:
+  - in: {}
+    out: {z0: 4.05021931725954, n: 3, e1: 0.9610429043696324, en: 7.950494502640696, say: many}
+  - in: {a: 0.1, u: 1}
+    out: {z0: 0.2561583613150454, n: 1, e1: 0.9396026924924495, en: 0.9396026924924495, say: shallow}
+  - in: {a: 0.3}
+    out: {z0: 2.4301315903557237, n: 2, e1: 2.051628756429291, en: 7.460257010594978, say: many}
+  - in: {u: 3.4}
+    out: {z0: 2.3616634002513552, n: 2, e1: 0.7252224471246204, en: 2.616154377029282, say: many}
+  - in: {a: 0.8, u: 15}
+    out: {z0: 7.936776538919624, n: 6, e1: 0.46287361594712106, en: 14.935382503310192, say: rim}

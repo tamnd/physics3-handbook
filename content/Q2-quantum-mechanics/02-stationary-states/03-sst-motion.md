@@ -40,7 +40,7 @@ $$ T = \frac{h}{E_2 - E_1} . $$ {#eq:sst-period}
 
 What does the swing look like? The product $\psi_1\psi_2$ is positive in the left half of the box and negative in the right half (@fig:sst-products). At $t = 0$ the cosine is 1. The density is then high on the left and low on the right. Half a period later the cosine is $-1$, and the electron is mostly on the right. After a whole period it is back. @fig:sst-slosh shows half a swing.
 
-::: figure fig:sst-slosh {fig=q2-02-slosh width=1}
+::: figure fig:sst-slosh {fig=q2-02-slosh width=1 interactive=sst-sum}
 The density of an equal sum of the two lowest box states over half a period. It moves from the left side of the box to the right side. In the second half of the period it goes back the same way.
 :::
 

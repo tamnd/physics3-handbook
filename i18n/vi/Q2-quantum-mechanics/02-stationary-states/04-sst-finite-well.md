@@ -46,7 +46,7 @@ $$ \zeta = z\tan z \quad \text{(chẵn)} , \qquad \zeta = -z\cot z \quad \text{(
 
 Khối lượng, độ sâu và bề rộng chỉ có mặt trong bán kính $z_0$. Nó là độ sâu tính theo đơn vị tự nhiên: với $\varepsilon_0$ của @eq:sst-units, $z_0 = \tfrac12\sqrt{U_0/\varepsilon_0}$. Các nhánh thì như nhau cho mọi giếng trên đời. Bạn vẽ chúng một lần, và mỗi giếng mới là một đường tròn mới, như trong @fig:sst-circle.
 
-::: figure fig:sst-circle {fig=q2-02-circle width=0.8}
+::: figure fig:sst-circle {fig=q2-02-circle width=0.8 interactive=sst-well}
 Cách dựng bằng đường tròn. Các nhánh liền nét thuộc về các trạng thái chẵn, các nhánh đứt nét thuộc về các trạng thái lẻ. Ba đường tròn là ba giếng rộng $\qty{0.5}{nm}$ của một electron, sâu 1, 10 và $\qty{20}{eV}$. Mỗi giao điểm (chấm) là một trạng thái liên kết.
 :::
 
