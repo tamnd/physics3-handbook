@@ -1,7 +1,7 @@
 ---
 title: Phân rã khi đứng yên và khi đang bay
 source: content/R1-special-relativity/09-collisions-and-decays/02-cld-decays.md
-source_hash: "0385a68d"
+source_hash: "1ddff833"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $$ {#eq:cld-flight}
 
 Một sản phẩm bay về phía trước trong hệ quy chiếu nghỉ, $\theta^* = 0$, được thêm năng lượng. Một sản phẩm bay về phía sau thì mất năng lượng. Năng lượng trong phòng thí nghiệm nằm trong khoảng từ $\gamma(E^* - \beta p^* c)$ tới $\gamma(E^* + \beta p^* c)$.
 
-Một hạt mẹ không có spin gửi các sản phẩm đi theo mọi hướng với cùng một xác suất. Khi đó những diện tích bằng nhau trên một mặt cầu nhận số sản phẩm bằng nhau. Dải của mặt cầu giữa $\theta^*$ và $\theta^* + d\theta^*$ có diện tích $2\pi \sin\theta^*\,d\theta^* = -2\pi\,d(\cos\theta^*)$. Vậy $\cos\theta^*$ phân bố đều từ $-1$ tới 1. Theo @eq:cld-flight, năng lượng $E$ là một hàm bậc nhất của $\cos\theta^*$, nên nó cũng phân bố đều giữa hai giới hạn của nó. Một chùm pion trung hòa cho các photon có năng lượng tạo thành một hình hộp phẳng.
+Một hạt mẹ không có spin gửi các sản phẩm đi theo mọi hướng với cùng một xác suất. Khi đó những diện tích bằng nhau trên một mặt cầu nhận số sản phẩm bằng nhau. Dải của mặt cầu giữa $\theta^*$ và $\theta^* + d\theta^*$ có diện tích $2\pi \sin\theta^*\,d\theta^* = -2\pi\,d(\cos\theta^*)$. Vậy $\cos\theta^*$ phân bố đều từ $-1$ tới 1. Theo @eq:cld-flight, năng lượng $E$ là một hàm bậc nhất của $\cos\theta^*$, nên nó cũng phân bố đều giữa hai giới hạn của nó. Một chùm pion trung hòa có cùng một năng lượng cho các photon có năng lượng tạo thành một hình hộp phẳng.
 
 Khi $\theta^*$ quay, các động lượng của @eq:cld-flight vạch ra một đường cong. Thay $\cos\theta^* = (p_x - \gamma\beta E^*/c)/\gamma p^*$ và $\sin\theta^* = p_y/p^*$ vào $\cos^2\theta^* + \sin^2\theta^* = 1$:
 
@@ -108,7 +108,7 @@ Khi hai photon chia đều năng lượng, mỗi photon có \qty{500}{MeV}. Theo
 *Kiểm tra.* Với $E_1 = E_2 = E/2$, @eq:cld-two-photons trở thành $(Mc^2)^2 = E^2 \sin^2(\theta/2)$, vì $1 - \cos\theta = 2\sin^2(\theta/2)$. Vậy $\sin(\theta/2) = 134{,}977/1000 = 0{,}13498$, $\theta/2 = 7{,}757°$ và $\theta = 15{,}51°$.
 :::
 
-Pion càng nhanh, góc giữa hai photon của nó càng hẹp. Ở \qty{100}{GeV}, hai photon chỉ cách nhau $0{,}15°$, và máy dò có thể thấy chúng như một photon.
+Khi hai photon có năng lượng bằng nhau, góc giữa chúng là nhỏ nhất. Mọi cách chia khác của $E_1 + E_2 = E$ đều làm $E_1E_2$ nhỏ đi, nên theo @eq:cld-two-photons, $1 - \cos\theta$ phải lớn hơn. Pion càng nhanh, góc nhỏ nhất này càng hẹp. Ở \qty{100}{GeV}, $\sin(\theta/2) = 134{,}977/100000$ và góc nhỏ nhất là $0{,}15°$, nên máy dò có thể thấy hai photon như một photon.
 
 ::: check chk:cld-decays
 1. Một hạt có năng lượng nghỉ \qty{548}{MeV} phân rã khi đứng yên thành hai photon. Tìm năng lượng của mỗi photon.

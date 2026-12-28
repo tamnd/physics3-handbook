@@ -28,7 +28,7 @@ $$ {#eq:cld-v-cm}
 
 Turn the axes so that $\mathbf{v}_\mathrm{cm}$ points along $x$, and boost to the frame that moves at $\mathbf{v}_\mathrm{cm}$. By @eq:fvc-boost the total momentum there is $p'_x = \gamma(p_x - v_\mathrm{cm} E/c^2)$, and by @eq:cld-v-cm the bracket is zero. The other components of $\mathbf{p}$ were zero already. This frame is the centre-of-momentum frame of the group. Quantities measured in it carry a star.
 
-In this frame the second term of @eq:cld-invariant-mass vanishes, and the total energy is $E^* = Mc^2$. So the invariant mass is the total energy of the group in the frame in which it has no momentum, divided by $c^2$. For one particle that frame is its rest frame, and $E^* = mc^2$ is its rest energy.
+In this frame the second term of @eq:cld-invariant-mass vanishes, and the total energy there is $Mc^2$. So the invariant mass is the total energy of the group in the frame in which it has no momentum, divided by $c^2$. For one particle that frame is its rest frame, and its energy there is its rest energy $mc^2$.
 
 ## Not the sum of the masses
 
@@ -58,7 +58,7 @@ $$
 (Mc^2)^2 = 2 E_1 E_2 (1 - \cos\theta) .
 $$ {#eq:cld-two-photons}
 
-Two photons that fly in one direction have $\theta = 0$ and $M = 0$. Any other angle gives $M > 0$: a pair of massless particles can have a mass. Two photons of \qty{1}{MeV} each that fly apart have $\cos\theta = -1$, so $Mc^2 = \sqrt{2 \times 1 \times 1 \times 2} = \qty{2}{MeV}$. In the frame of the photons the total momentum is already zero, and $Mc^2$ is their total energy, as it should be.
+Two photons that fly in one direction have $\theta = 0$ and $M = 0$. Any other angle gives $M > 0$: a pair of massless particles can have a mass. Two photons of \qty{1}{MeV} each that fly apart have $\cos\theta = -1$, so $Mc^2 = \sqrt{2 \times 1 \times 1 \times 2} = \qty{2}{MeV}$. In this frame the total momentum is already zero, and $Mc^2$ is their total energy, as it should be.
 
 The formula also holds, to a good approximation, for any pair of particles whose energies are much larger than their rest energies. A muon has the rest energy \qty{105.66}{MeV} [@navas2024], which is small against the tens of GeV of the muons in a Z decay.
 

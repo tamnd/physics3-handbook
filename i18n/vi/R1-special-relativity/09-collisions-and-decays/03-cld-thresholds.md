@@ -1,7 +1,7 @@
 ---
 title: "Ngưỡng phản ứng: phản proton, bia cố định và máy va chạm"
 source: content/R1-special-relativity/09-collisions-and-decays/03-cld-thresholds.md
-source_hash: "dc52a25d"
+source_hash: "8ed6ed1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Câu trả lời cho phần Dự đoán là phương án thứ ba: sáu lần n�
 
 Đại học California xây một máy gia tốc proton ở Berkeley với mục tiêu vượt qua ngưỡng này. Máy Bevatron tăng tốc proton tới \qty{6.2}{GeV} [@chamberlain1955]. Trên một bia đứng yên, năng lượng đó cho $Mc^2 = \qty{3.893}{GeV}$, lớn hơn một chút so với $4 m_\mathrm{p} c^2 = \qty{3.753}{GeV}$ mà phản ứng cần.
 
-Năm 1955, Owen Chamberlain, Emilio Segrè, Clyde Wiegand và Thomas Ypsilantis cho chùm tia đập vào một bia đồng [@chamberlain1955]. Các nam châm lọc ra những hạt mang điện âm có cùng một động lượng, \qty{1.19}{GeV}/$c$. Gần như tất cả chúng là pion âm. Ở cùng một động lượng, các hạt có khối lượng khác nhau có tốc độ khác nhau. Theo @eq:emc-velocity, một pion có động lượng đó chuyển động với tốc độ $0{,}9932c$, còn một phản proton với tốc độ $0{,}7853c$. Trên quãng đường 12 m, pion mất 40,3 ns, còn phản proton mất 51,0 ns. Các ống đếm đo thời gian bay của mỗi hạt trên một quãng đường đã biết, và một ống đếm Cherenkov chỉ đáp ứng với một dải tốc độ hẹp đã xác nhận kết quả ấy. Những hạt vượt qua mọi phép thử đều có khối lượng của proton, trong phạm vi sai số của phép đo.
+Năm 1955, Owen Chamberlain, Emilio Segrè, Clyde Wiegand và Thomas Ypsilantis cho chùm tia đập vào một bia đồng [@chamberlain1955]. Các nucleon của đồng chuyển động bên trong hạt nhân, và một nucleon chuyển động ngược chiều chùm tia làm ngưỡng thấp hơn \qty{5.63}{GeV} một chút. Các nam châm lọc ra những hạt mang điện âm có cùng một động lượng, \qty{1.19}{GeV}/$c$. Gần như tất cả chúng là pion âm. Ở cùng một động lượng, các hạt có khối lượng khác nhau có tốc độ khác nhau. Theo @eq:emc-velocity, một pion có động lượng đó chuyển động với tốc độ $0{,}9932c$, còn một phản proton với tốc độ $0{,}7853c$. Trên quãng đường 12 m, pion mất 40,3 ns, còn phản proton mất 51,0 ns. Các ống đếm đo thời gian bay của mỗi hạt trên một quãng đường đã biết, và một ống đếm Cherenkov chỉ đáp ứng với một dải tốc độ hẹp đã xác nhận kết quả ấy. Những hạt vượt qua mọi phép thử đều có khối lượng của proton, trong phạm vi sai số của phép đo.
 
 ## Máy va chạm
 

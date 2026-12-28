@@ -74,7 +74,7 @@ $$ {#eq:cld-flight}
 
 A product that flies forward in the rest frame, $\theta^* = 0$, gains energy. A product that flies backward loses it. The energy in the laboratory ranges from $\gamma(E^* - \beta p^* c)$ to $\gamma(E^* + \beta p^* c)$.
 
-A parent without spin sends its products into every direction with the same chance. Equal areas on a sphere then get equal numbers of products. The band of the sphere between $\theta^*$ and $\theta^* + d\theta^*$ has the area $2\pi \sin\theta^*\,d\theta^* = -2\pi\,d(\cos\theta^*)$. So $\cos\theta^*$ is spread evenly from $-1$ to 1. By @eq:cld-flight the energy $E$ is a linear function of $\cos\theta^*$, and so it too is spread evenly between its two limits. A beam of neutral pions gives photons whose energies form a flat box.
+A parent without spin sends its products into every direction with the same chance. Equal areas on a sphere then get equal numbers of products. The band of the sphere between $\theta^*$ and $\theta^* + d\theta^*$ has the area $2\pi \sin\theta^*\,d\theta^* = -2\pi\,d(\cos\theta^*)$. So $\cos\theta^*$ is spread evenly from $-1$ to 1. By @eq:cld-flight the energy $E$ is a linear function of $\cos\theta^*$, and so it too is spread evenly between its two limits. A beam of neutral pions of one energy gives photons whose energies form a flat box.
 
 The momenta of @eq:cld-flight trace a curve as $\theta^*$ turns. Put $\cos\theta^* = (p_x - \gamma\beta E^*/c)/\gamma p^*$ and $\sin\theta^* = p_y/p^*$ into $\cos^2\theta^* + \sin^2\theta^* = 1$:
 
@@ -104,7 +104,7 @@ When the photons share the energy equally, each has \qty{500}{MeV}. By @eq:cld-t
 *Check.* With $E_1 = E_2 = E/2$, @eq:cld-two-photons becomes $(Mc^2)^2 = E^2 \sin^2(\theta/2)$, since $1 - \cos\theta = 2\sin^2(\theta/2)$. So $\sin(\theta/2) = 134.977/1000 = 0.13498$, $\theta/2 = 7.757°$ and $\theta = 15.51°$.
 :::
 
-The faster the pion, the narrower the angle between its photons. At \qty{100}{GeV} they are $0.15°$ apart, and a detector may see them as one photon.
+Equal energies give the smallest angle between the two photons. Any other split of $E_1 + E_2 = E$ makes $E_1E_2$ smaller, so by @eq:cld-two-photons $1 - \cos\theta$ must be larger. The faster the pion, the narrower this smallest angle. At \qty{100}{GeV}, $\sin(\theta/2) = 134.977/100000$ and the smallest angle is $0.15°$, so a detector may see the two photons as one.
 
 ::: check chk:cld-decays
 1. A particle of rest energy \qty{548}{MeV} decays at rest into two photons. Find the energy of each photon.

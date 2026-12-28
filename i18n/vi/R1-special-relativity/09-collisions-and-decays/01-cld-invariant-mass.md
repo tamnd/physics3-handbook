@@ -1,7 +1,7 @@
 ---
 title: Khối lượng bất biến của một hệ
 source: content/R1-special-relativity/09-collisions-and-decays/01-cld-invariant-mass.md
-source_hash: "19af5b16"
+source_hash: "cda42863"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ {#eq:cld-v-cm}
 
 Xoay các trục sao cho $\mathbf{v}_\mathrm{cm}$ hướng theo $x$, rồi chuyển sang hệ quy chiếu chuyển động với vận tốc $\mathbf{v}_\mathrm{cm}$. Theo @eq:fvc-boost, động lượng toàn phần trong hệ đó là $p'_x = \gamma(p_x - v_\mathrm{cm} E/c^2)$, và theo @eq:cld-v-cm biểu thức trong ngoặc bằng không. Các thành phần khác của $\mathbf{p}$ vốn đã bằng không. Hệ quy chiếu này là hệ quy chiếu khối tâm của nhóm. Các đại lượng đo trong hệ này mang dấu sao.
 
-Trong hệ quy chiếu này, số hạng thứ hai của @eq:cld-invariant-mass bằng không, và năng lượng toàn phần là $E^* = Mc^2$. Vậy khối lượng bất biến là năng lượng toàn phần của nhóm trong hệ quy chiếu mà nhóm không có động lượng, chia cho $c^2$. Với một hạt, hệ quy chiếu đó là hệ quy chiếu nghỉ của nó, và $E^* = mc^2$ là năng lượng nghỉ của nó.
+Trong hệ quy chiếu này, số hạng thứ hai của @eq:cld-invariant-mass bằng không, và năng lượng toàn phần ở đó là $Mc^2$. Vậy khối lượng bất biến là năng lượng toàn phần của nhóm trong hệ quy chiếu mà nhóm không có động lượng, chia cho $c^2$. Với một hạt, hệ quy chiếu đó là hệ quy chiếu nghỉ của nó, và năng lượng của hạt ở đó là năng lượng nghỉ $mc^2$.
 
 ## Không phải tổng các khối lượng
 
@@ -62,7 +62,7 @@ $$
 (Mc^2)^2 = 2 E_1 E_2 (1 - \cos\theta) .
 $$ {#eq:cld-two-photons}
 
-Hai photon bay cùng một hướng có $\theta = 0$ và $M = 0$. Mọi góc khác đều cho $M > 0$: một cặp hạt không có khối lượng vẫn có thể có khối lượng. Hai photon, mỗi photon \qty{1}{MeV}, bay ra xa nhau theo hai chiều ngược nhau có $\cos\theta = -1$, nên $Mc^2 = \sqrt{2 \times 1 \times 1 \times 2} = \qty{2}{MeV}$. Trong hệ quy chiếu của hai photon, động lượng toàn phần vốn đã bằng không, và $Mc^2$ là tổng năng lượng của chúng, đúng như phải thế.
+Hai photon bay cùng một hướng có $\theta = 0$ và $M = 0$. Mọi góc khác đều cho $M > 0$: một cặp hạt không có khối lượng vẫn có thể có khối lượng. Hai photon, mỗi photon \qty{1}{MeV}, bay ra xa nhau theo hai chiều ngược nhau có $\cos\theta = -1$, nên $Mc^2 = \sqrt{2 \times 1 \times 1 \times 2} = \qty{2}{MeV}$. Trong hệ quy chiếu này, động lượng toàn phần vốn đã bằng không, và $Mc^2$ là tổng năng lượng của chúng, đúng như phải thế.
 
 Công thức này cũng đúng, với độ gần đúng tốt, cho mọi cặp hạt có năng lượng lớn hơn nhiều so với năng lượng nghỉ của chúng. Muon có năng lượng nghỉ \qty{105.66}{MeV} [@navas2024], nhỏ so với hàng chục GeV của các muon trong một phân rã của hạt Z.
 

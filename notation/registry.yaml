@@ -12383,6 +12383,14 @@ symbols:
     macro: 'E_\mathrm{cm}'
     meaning: 'the energy of two colliding particles in their centre-of-momentum frame, their invariant mass times $c^2$'
     volume: R1
+  - latex: 'E^*'
+    macro: 'E^*'
+    meaning: 'the energy of one particle in the centre-of-momentum frame, or of one product in the rest frame of the parent'
+    volume: R1
+  - latex: '\mathbf{v}_\mathrm{cm}'
+    macro: '\mathbf{v}_\mathrm{cm}'
+    meaning: 'the velocity of the centre-of-momentum frame of a group of particles'
+    volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
     macro: 'E_\text{th}'

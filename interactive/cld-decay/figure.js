@@ -83,7 +83,7 @@ phbFigure("cld-decay", (function () {
       // the numbers at the top right
       var xr = 196, y = 22;
       var rows = [
-        ["lab", (vi ? "pion ở " : "pion at ") + n(v.beta, 2) + it("c") + ",  " + it("θ") + sup("*") + " = " + n(v.theta, 0) + "°"],
+        ["lab", (v.beta < 0.005 ? (vi ? "pion đứng yên" : "pion at rest") : (vi ? "pion có tốc độ " : "pion at ") + n(v.beta, 2) + it("c")) + ",  " + it("θ") + sup("*") + " = " + n(v.theta, 0) + "°"],
         ["lab a", it("E") + sub("1") + " = " + n(m.E1, 2) + " MeV"],
         ["lab", it("E") + sub("2") + " = " + n(m.E2, 2) + " MeV"],
         ["lab", it("E") + sub("1") + " + " + it("E") + sub("2") + " = " + it("γmc") + sup("2") + " = " + n(m.Etot, 2) + " MeV"],
