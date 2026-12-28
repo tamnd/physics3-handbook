@@ -49,9 +49,9 @@ def cone(a, b):
     a.label((2.0, 0.0), "x", pos="right", gap=3)
     a.label((-0.95, -0.63), "y", pos="below left", gap=2)
     a.point((0.0, 0.0), color="ink", r=2.0)
-    a.label((0.0, 0.0), "O", pos="right", gap=5)
-    a.text((0.0, 1.05), "future", pos="right", gap=4)
-    a.text((0.0, -1.05), "past", pos="right", gap=4)
+    a.label((0.24, -0.115), "O", pos="right", gap=0)
+    a.text((0.6, H), "future", pos="center")
+    a.text((0.6, -H), "past", pos="center")
     a.text((1.0, 0.45), "elsewhere", pos="right", gap=2)
     a.caption = "two directions of space"
     R = 2.3
@@ -67,12 +67,12 @@ def cone(a, b):
     b.label((1.0, 0.0), "1", pos="below", size="footnotesize", gap=2.6, tick=True)
     b.label((2.0, 0.0), "2", pos="below", size="footnotesize", gap=2.6, tick=True)
     b.point((0.0, 0.0), color="ink", r=2.0)
-    b.label((0.0, 0.0), "O", pos="below left", gap=4)
+    b.label((0.33, -0.16), "O", pos="right", gap=0)
     b.point(A, color="ink", r=2.2)
     b.label(A, "A", pos="right", gap=4)
     b.point(B, color="ink", r=2.2)
     b.label(B, "B", pos="right", gap=4)
-    b.text((-0.6, 1.75), "future", pos="left", gap=0)
-    b.text((-0.6, -1.75), "past", pos="left", gap=0)
+    b.text((-0.25, 1.95), "future", pos="left", gap=0)
+    b.text((-0.25, -1.95), "past", pos="left", gap=0)
     b.text((-2.0, 0.55), "elsewhere", pos="above", gap=2)
     b.caption = "one direction of space"

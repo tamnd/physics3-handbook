@@ -31,7 +31,7 @@ def order(c):
     axes_st(c, -0.8, R, -0.7, 6.3)
     ticks_st(c, xs=(1, 2, 3, 4, 5, 6), ys=(1, 2, 3, 4, 5, 6))
     for b in BETAS:
-        c.path([(-0.8, -0.8 * b), (R, R * b)], color="accent", width=style.CURVE)
+        c.path([(0.0, 0.0), (R, R * b)], color="accent", width=style.CURVE)
         c.label((R, R * b), f"{b:g}c", pos="right", color="accent", gap=3)
     light(c, (0.0, 0.0), (6.2, 6.2))
     c.point((0.0, 0.0), color="ink", r=2.2)

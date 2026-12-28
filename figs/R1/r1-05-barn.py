@@ -45,7 +45,7 @@ def barn(a, b):
     a.tick((LB, 0.0), (0, 1))
     a.label((LB, 0.0), "6", pos="below right", size="footnotesize", gap=2.6)
     a.point((0.0, 0.0), color="ink", r=2.2)
-    a.label((0.0, 0.0), "F", pos="left", gap=4)
+    a.label((0.0, 0.0), "F", pos="below left", gap=4)
     a.point((LB, 0.0), color="ink", r=2.2)
     a.label((LB, 0.0), "B", pos="above right", gap=3)
     a.text((LB + BETA * T1, T1), "pole", pos="right", color="accent", gap=3)

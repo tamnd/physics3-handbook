@@ -85,8 +85,8 @@ def walk(a, b):
         f.point(x, t, color="ink", r=1.3, hollow=True)
     for s, i, t0, t1 in ((S_OUT, I_OUT, T_A, T_B), (S_BACK, I_BACK, T_C, T_D)):
         a.path([f(s * t0 + i, t0), f(s * t1 + i, t1)], color="accent", width=style.VECTOR)
-    a.label(f(V_OUT * 100, T_A + 100), r"1.40\ \mathrm{m/s}", pos="right", color="accent", gap=6)
-    a.label(f(D - V_BACK * 90, T_C + 90), r"1.60\ \mathrm{m/s}", pos="left", color="accent", gap=6)
+    a.label(f(193.0, T_A + 193.0 / V_OUT), r"1.40\ \mathrm{m/s}", pos="right", color="accent", gap=6)
+    a.label(f(212.0, T_C + (D - 212.0) / V_BACK), r"1.60\ \mathrm{m/s}", pos="left", color="accent", gap=6)
     a.caption = "the world line in metres and seconds"
     g = ph.Frame(b, (0, 500), (-7, 7), box=(0, 0, 2.0, 1.9))
     g.axes("t", r"\theta", "s", "nrad", xticks=[0, 100, 200, 300, 400, 500], yticks=[-6, -4, -2, 0, 2, 4, 6])
@@ -94,6 +94,6 @@ def walk(a, b):
         b.path([g(t0, th), g(t1, th)], color="accent", width=style.CONSTR, dash="dashed")
     for t, _, v in FIXES[::EVERY]:
         g.point(t, v / C * 1e9, color="ink", r=1.3, hollow=True)
-    b.label(g(130, TH_OUT), "4.7", pos="above", color="accent", gap=5)
-    b.label(g(380, TH_BACK), "-5.3", pos="below", color="accent", gap=5)
+    b.label(g(T_B, TH_OUT), "4.7", pos="right", color="accent", gap=4)
+    b.label(g(T_C, TH_BACK), "-5.3", pos="left", color="accent", gap=4)
     b.caption = "the lean on a diagram in metres"
