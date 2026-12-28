@@ -753,6 +753,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the radius of a circle, or the distance of a point from the axis, in m'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance from the axis to the point where the force acts, in m'
@@ -1760,6 +1763,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular velocity of a turning body, in rad/s'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the angular frequency'
@@ -2725,6 +2731,9 @@ symbols:
     concept: lc-circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular velocity at the start, in rad/s'
       - scope: M2
         meaning: the natural angular frequency
       # F4 chapter 4, The Dirac delta
@@ -2822,6 +2831,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the length of an arc, in m'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the side of the square cut from a card, in centimetres (cm)'
@@ -5001,6 +5013,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the speed of a point of a turning body, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the velocity of the ball before it hits the block, in m/s'
@@ -6684,6 +6699,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular acceleration, in rad/s²'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'a phase angle'
@@ -6906,6 +6924,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the frequency, the number of turns in each second, in Hz'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the fraction of the length from the foot to the centre of gravity, with no unit'
@@ -8766,6 +8787,10 @@ symbols:
     macro: '\Delta\theta'
     meaning: 'the full width of the pattern of a slit at half height'
     volume: Q1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular displacement of a body, in radians (rad)'
   - latex: '\Delta p_y'
     macro: '\Delta p_y'
     meaning: 'the full width of the distribution of $p_y$ at half height'
@@ -13211,6 +13236,11 @@ symbols:
     macro: 'F_W'
     meaning: 'the push of the wall on the top of a ladder, in N'
     concept: static-equilibrium-s15
+    volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 10
+  - latex: 'a_t'
+    macro: 'a_t'
+    meaning: 'the tangential acceleration of a point of a turning body, in m/s²'
     volume: S15
   # M3 Analytical Mechanics, chapter 6
   - latex: 'q^0'
