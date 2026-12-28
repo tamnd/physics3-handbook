@@ -33,6 +33,26 @@ title: Solutions
 4. $\sin\theta = 530/740 = 0.716$, so $\theta = 45.74^\circ$.
 :::
 
+::: answer chk:grt-spectrometer
+1. By @eq:grt-slit-width with $\cos\theta_\mathrm{i} = 1$ and $m = 1$, the width is $\qty{740}{nm} \times 0.2/200 = \qty{0.74}{nm}$.
+2. A change of the angle in turns into a change of the angle out, and the dispersion turns that back into nanometres. The factor $\cos\theta_m$ cancels from the two steps, so the width in nanometres does not depend on $\theta_m$. The pixels follow the angle out, which does depend on it.
+3. The pupil has $D = \qty{4.0}{mm}/2.2 = \qty{1.82}{mm}$. It sees a strip $W = D/\cos 52.8^\circ = \qty{3.01}{mm}$ of the DVD, which holds $\qty{3.01}{mm}/\qty{740}{nm} = 4060$ lines.
+4. @eq:grt-calibration has two unknown coefficients, $d\sin\theta_\mathrm{c}$ and $d\cos\theta_\mathrm{c}$, so it needs two equations at least. Five lines give three more equations than unknowns. They average the errors of the readings, and their residuals show how well the model holds.
+:::
+
+::: answer chk:grt-lines
+1. Each line in the photo is the image of the slit, blurred by the pupil and cut into pixels. These widths, about \qty{0.25}{nm} together, are far larger than the true width of the line. So the photo shows the spectrometer, not the line.
+2. The two lines lie $588.995 - 587.562 = \qty{1.43}{nm}$ apart. Lines \qty{1}{nm} wide show them as two when both are present, though their images nearly touch. One line read alone, to about \qty{0.4}{nm} as in A1, is still closer to one of the two values. Lines \qty{0.25}{nm} wide split them by six widths.
+3. The pressure widens the D lines over many nanometres, so they merge into one band. The cooler sodium near the wall absorbs the middle of that band.
+4. The area of the dip, its equivalent width. The spectrometer smooths the dip with a shape of area 1, which spreads the missing light but keeps its total.
+:::
+
+::: answer chk:grt-dvd-lab
+1. With the light square on, the first order of the DVD leaves between $32.7^\circ$ and $71.1^\circ$. So the phone must turn to catch it. The steep order gives a large dispersion, $1/(d\cos\theta)$, and the D lines 4 pixels apart. A1 tilts the light to $45^\circ$ instead, so that the order leaves near the normal, where the dispersion is smaller.
+2. Here $\tan\psi = (1564.7 - 2016)/3014$, so $\psi = -8.52^\circ$. Then $\lambda = 562.59\cos\psi + 474.75\sin\psi = \qty{486.08}{nm}$. It is H$\beta$, the line F of Fraunhofer, at \qty{486.135}{nm} [@kramida2026].
+3. No. By @eq:grt-slit-width the lines become $\qty{740}{nm} \times 0.3/297 = \qty{0.75}{nm}$ wide, more than the \qty{0.597}{nm} between them. The two images overlap and merge into one line.
+:::
+
 ## The grating equation
 
 ::: answer exr:grt-wall
@@ -219,4 +239,138 @@ In quadrature they add to 0.92 percent, so $d = \qty{741}{nm} \pm \qty{7}{nm}$.
 
 ::: hint exr:grt-green-pitch
 In (b), the hole lies in the middle of the card, so each spot can be at most $297/2 - 3$ millimetres from it.
+:::
+
+## The spectrometer
+
+::: answer exr:grt-slit-choice
+(a) \qty{12}{\micro m}. (b) \qty{0.078}{nm}. (c) 2.6 pixels, enough.
+:::
+
+::: solution exr:grt-slit-choice
+(a) The grating has $d = \qty{1666.7}{nm}$, and with the light square on $\cos\theta_\mathrm{i} = 1$. The slit lies in the focal plane of the collimator, so seen from the grating it spans the angle $w/\qty{100}{mm}$. So @eq:grt-slit-width holds with $L = \qty{100}{mm}$, and $w = \Delta\lambda_\mathrm{s} L/d = \qty{0.20}{nm} \times \qty{100}{mm}/\qty{1666.7}{nm} = \qty{0.012}{mm}$, or \qty{12}{\micro m}.
+
+(b) The order leaves at $20.71^\circ$, where $\cos\theta_1 = 0.9354$ (@ex:grt-dispersion-na). By @eq:grt-pixel, $\delta\lambda_\mathrm{px} = \qty{1666.7}{nm} \times 0.9354 \times \qty{5.0}{\micro m}/\qty{100}{mm} = \qty{0.078}{nm}$.
+
+(c) The image covers $0.20/0.078 = 2.6$ pixels. The rule of sampling asks for at least two pixels across the finest detail, so the pixels do not spoil the line. The slit sets its width.
+:::
+
+::: answer exr:grt-pupil-limit
+(a) $36.11^\circ$ and $\mathcal{R} = 2920$. (b) \qty{0.268}{nm} per pixel, and the D lines lie 2.2 pixels apart. (c) The pixels. (d) The DVD.
+:::
+
+::: solution exr:grt-pupil-limit
+(a) With $d = \qty{1000}{nm}$, $\sin\theta_1 = 0.58929$, so $\theta_1 = 36.11^\circ$ and $\cos\theta_1 = 0.8079$. The pupil has $D = \qty{4.25}{mm}/1.8 = \qty{2.36}{mm}$. By @eq:grt-pupil-r, $\mathcal{R} = \qty{2.36}{mm}/(\qty{1000}{nm} \times 0.8079) = 2920$, so $\delta\lambda = \qty{0.202}{nm}$.
+
+(b) By @eq:grt-pixel, $\delta\lambda_\mathrm{px} = \qty{1000}{nm} \times 0.8079/3014 = \qty{0.268}{nm}$. The D lines lie $0.597/0.268 = 2.2$ pixels apart.
+
+(c) The slit gives $\qty{1000}{nm} \times 0.1/297 = \qty{0.34}{nm}$ by @eq:grt-slit-width, which is 1.3 pixels. The pupil gives \qty{0.20}{nm}, under one pixel. The worst limit is the pixels: two lines 2.2 pixels apart, each at least two pixels wide, barely show a dip.
+
+(d) The DVD. Its finer tracks send the D lines to $52.8^\circ$, where they lie 4.0 pixels apart (@ex:grt-phone-dispersion). The coarser grating spreads the colours less.
+:::
+
+::: answer exr:grt-two-lines
+(a) \qty{562.57}{nm} and \qty{474.45}{nm}, so $d = \qty{735.9}{nm}$ and $\theta_\mathrm{c} = 49.86^\circ$. (b) \qty{589.00}{nm} and \qty{589.52}{nm}. (c) \qty{404.78}{nm}, \qty{0.12}{nm} high, and \qty{579.08}{nm}, \qty{0.01}{nm} high.
+:::
+
+::: solution exr:grt-two-lines
+(a) From $\tan\psi = (x - 2016)/3014$ the blue line has $\psi_1 = -13.542^\circ$, with $\cos\psi_1 = 0.972197$ and $\sin\psi_1 = -0.234165$. The green line has $\psi_2 = -1.953^\circ$, with $\cos\psi_2 = 0.999419$ and $\sin\psi_2 = -0.034086$. Write $a = d\sin\theta_\mathrm{c}$ and $b = d\cos\theta_\mathrm{c}$. @eq:grt-calibration gives two equations:
+$$ 0.972197\,a - 0.234165\,b = \qty{435.8335}{nm} , \qquad 0.999419\,a - 0.034086\,b = \qty{546.0750}{nm} . $$
+Solving them gives $a = \qty{562.57}{nm}$ and $b = \qty{474.45}{nm}$. Then $d = \sqrt{a^2 + b^2} = \qty{735.9}{nm}$ and $\tan\theta_\mathrm{c} = a/b$, so $\theta_\mathrm{c} = 49.86^\circ$.
+
+(b) The same steps for the pixels 2190.1 and 2193.7 give \qty{589.00}{nm} and \qty{589.52}{nm}.
+
+(c) The violet line reads \qty{404.78}{nm}, \qty{0.12}{nm} above \qty{404.66}{nm}. The yellow line reads \qty{579.08}{nm}, \qty{0.01}{nm} above \qty{579.07}{nm}. Two lines fix the two coefficients exactly, so they leave no residuals and no test of the fit. Five lines give three more equations than unknowns. Their residuals measure how well the model and the readings hold, which is $s$, and they average the errors of the readings.
+:::
+
+::: answer exr:grt-step-pixel
+(b) \qty{0.188}{nm}, \qty{0.158}{nm}, \qty{0.146}{nm} and \qty{0.104}{nm} per pixel. (c) The step changes by a factor 1.8 across the spectrum.
+:::
+
+::: solution exr:grt-step-pixel
+(a) With $\theta_\mathrm{c}$ fixed, @eq:grt-calibration is $\lambda = d\sin(\theta_\mathrm{c} + \psi)$, so $\mathrm{d}\lambda/\mathrm{d}\psi = d\cos(\theta_\mathrm{c} + \psi)$. From $\tan\psi = (x - x_0)/f$, $\mathrm{d}\psi/\mathrm{d}x = \cos^2\psi/f$. The product of the two is the step per pixel, $(d/f)\cos(\theta_\mathrm{c} + \psi)\cos^2\psi$.
+
+(b) Here $d/f = \qty{0.2455}{nm}$. At $\psi = -16.5^\circ$, near the violet line, the step is $0.2455 \times \cos 33.5^\circ \times \cos^2 16.5^\circ = \qty{0.188}{nm}$. At $\psi = 0$ it is $0.2455 \times \cos 50^\circ = \qty{0.158}{nm}$. At $3.3^\circ$, near the D lines, it is \qty{0.146}{nm}. At $13.3^\circ$, near H$\alpha$, it is \qty{0.104}{nm}.
+
+(c) A straight line assumes one step for the whole photo. Here the step shrinks by a factor $0.188/0.104 = 1.8$ from the violet to the red, mostly through $\cos(\theta_\mathrm{c} + \psi)$. The camera of A1 looks along the normal, and its lines leave between $-9.2^\circ$ and $13.8^\circ$ (@sec:spc-dvd-lab). There the step goes as $\cos^3\theta$ and changes by less than 9 percent.
+:::
+
+## Reading lines
+
+::: answer exr:grt-doppler-hg
+(a) \qty{113}{m/s}. (b) \qty{2.1e-4}{nm}. (c) About 1200 times.
+:::
+
+::: solution exr:grt-doppler-hg
+(a) The mass is $200.59 \times \qty{1.6605e-27}{kg} = \qty{3.331e-25}{kg}$. So $\sqrt{k_\mathrm{B}T/m} = \sqrt{\qty{1.3806e-23}{J/K} \times \qty{310}{K}/\qty{3.331e-25}{kg}} = \qty{113}{m/s}$.
+
+(b) The shift is the fraction $v/c = 113/(3.00 \times 10^8) = 3.8 \times 10^{-7}$ of the wavelength, $\qty{546.075}{nm} \times 3.8 \times 10^{-7} = \qty{2.1e-4}{nm}$.
+
+(c) $\qty{0.25}{nm}/\qty{2.1e-4}{nm} = 1200$. So the line in the photo shows only the spectrometer, as @sec:grt-lines says.
+:::
+
+::: answer exr:grt-unknown-lamp
+(a) \qty{447.15}{nm}, \qty{501.56}{nm}, \qty{587.56}{nm} and \qty{667.99}{nm}. (b) Helium. (c) The red line, which lies beyond the last line of mercury.
+:::
+
+::: solution exr:grt-unknown-lamp
+(a) For pixel 1351.3, $\tan\psi = (1351.3 - 2016)/3014$, so $\psi = -12.437^\circ$. @eq:grt-calibration gives $\lambda = 562.59 \cos\psi + 474.75 \sin\psi = \qty{447.15}{nm}$. The same steps give \qty{501.56}{nm}, \qty{587.56}{nm} and \qty{667.99}{nm} for the other three pixels.
+
+(b) NIST lists helium lines at \qty{447.148}{nm}, \qty{501.568}{nm}, \qty{587.562}{nm} and \qty{667.815}{nm} [@kramida2026]. All four match. The yellow line is not D2 of sodium: it lies \qty{1.43}{nm} below it, about ten pixels away.
+
+(c) The red line reads \qty{0.17}{nm} high. It lies far beyond the last line of mercury at \qty{579.07}{nm}, so the fit is an extrapolation there. The sample record holds a small tilt of the light and a shift of the axis, which the fit can take up only near its own lines (@sec:grt-spectrometer).
+:::
+
+::: answer exr:grt-equivalent-width
+(a) \qty{0.076}{nm}. (b) A trapezoid, flat over \qty{0.22}{nm} in the middle, with the flux 0.747 there. (c) The area is $0.253 \times \qty{0.30}{nm} = \qty{0.076}{nm}$.
+:::
+
+::: solution exr:grt-equivalent-width
+(a) The line takes out $1 - 0.05 = 0.95$ of the continuum over \qty{0.08}{nm}. The equivalent width is $0.95 \times \qty{0.08}{nm} = \qty{0.076}{nm}$.
+
+(b) The recorded flux at each wavelength is the mean of the true flux over a window \qty{0.30}{nm} wide. While the window holds the whole line, the mean drop is $0.076/0.30 = 0.253$, so the flux is 0.747. This holds while the line lies inside the window, over $0.30 - 0.08 = \qty{0.22}{nm}$. On each side the drop falls in a straight line to zero over \qty{0.08}{nm}, as the line slides out of the window. The dip is a trapezoid \qty{0.38}{nm} wide at its base.
+
+(c) The trapezoid has the depth 0.253, a flat top \qty{0.22}{nm} wide and two ramps \qty{0.08}{nm} wide. Its area is $0.253 \times (0.22 + 0.08)\ \mathrm{nm} = \qty{0.076}{nm}$, the equivalent width. In general, each wavelength of the true dip is spread over the window with a total weight of 1, so no light is lost or gained.
+:::
+
+::: answer exr:grt-d-vacuum
+(a) \qty{589.1582}{nm} and \qty{589.7558}{nm}. (b) \qty{17.198}{cm^{-1}} and \qty{2.13e-3}{eV}. (c) About 0.03 percent.
+:::
+
+::: solution exr:grt-d-vacuum
+(a) Near \qty{589}{nm}, @eq:bhr-edlen gives $n_\mathrm{air} - 1 = 2.7714 \times 10^{-4}$. So D2 is at $\qty{588.9950}{nm} \times 1.00027714 = \qty{589.1582}{nm}$ in vacuum. D1 is at $\qty{589.5924}{nm} \times 1.00027713 = \qty{589.7558}{nm}$.
+
+(b) The difference of $1/\lambda$ is $1/\qty{589.1582}{nm} - 1/\qty{589.7558}{nm} = \qty{1.7198e-6}{nm^{-1}}$, or \qty{17.198}{cm^{-1}}. Times $hc = \qty{1239.84}{eV nm}$ it gives \qty{2.13e-3}{eV}.
+
+(c) With the wavelengths in air the difference is \qty{17.203}{cm^{-1}}. Both wavelengths are shorter in air by nearly the same factor $n_\mathrm{air}$. So the difference of $1/\lambda$ grows by that factor, 0.03 percent.
+:::
+
+## A DVD spectrometer
+
+::: answer exr:grt-wedge
+(a) \qty{0.20}{nm}, 1.4 pixels, at the top. \qty{0.35}{nm}, 2.4 pixels, at the bottom. (b) \qty{0.24}{mm}. (c) At the top.
+:::
+
+::: solution exr:grt-wedge
+(a) By @eq:grt-slit-width with $\cos\theta_\mathrm{i} = 1$, the top gives $\qty{740}{nm} \times 0.08/297 = \qty{0.20}{nm}$, or $0.20/0.146 = 1.4$ pixels. The bottom gives \qty{0.35}{nm}, or 2.4 pixels.
+
+(b) The image is \qty{0.597}{nm} wide when $w = \qty{0.597}{nm} \times \qty{297}{mm}/\qty{740}{nm} = \qty{0.24}{mm}$.
+
+(c) At the top, where the slit is narrowest and the lines are narrowest, so the dip between the D lines is deepest. A wedge also tilts each line a little, if one edge of the slit is straight along the rows and the other is slanted. So the centre of a line moves from row to row. A calibration read on one row holds only on that row.
+:::
+
+::: answer exr:grt-dvd-littrow
+(b) $52.78^\circ$. (c) \qty{4.47e-3}{rad/nm}, \qty{0.074}{nm} per pixel, 8.0 pixels. (d) \qty{0.075}{nm}. (e) \qty{1179}{nm}, which the phone does not record.
+:::
+
+::: solution exr:grt-dvd-littrow
+(a) Square on, the second order needs $\sin\theta = 2 \times 589.29/740 = 1.59$, which no angle has.
+
+(b) By @eq:grt-littrow, $\sin\theta_\mathrm{L} = 2 \times \qty{589.29}{nm}/(2 \times \qty{740}{nm}) = 0.79634$, so $\theta_\mathrm{L} = 52.78^\circ$.
+
+(c) By @eq:grt-dispersion, $\mathrm{d}\theta/\mathrm{d}\lambda = 2/(\qty{740}{nm} \times 0.6048) = \qty{4.47e-3}{rad/nm}$, twice the value of the first order lit square on. One pixel spans $1/3014$ rad, so it covers $1/(3014 \times \qty{4.47e-3}{rad/nm}) = \qty{0.074}{nm}$. The D lines lie $0.597/0.074 = 8.0$ pixels apart.
+
+(d) Here $\theta_\mathrm{i} = \theta_\mathrm{L}$ and $m = 2$. @eq:grt-slit-width gives $\qty{740}{nm} \times 0.6048 \times 0.1/(2 \times 297) = \qty{0.075}{nm}$, a third of the width for the light square on in the first order. The slant and the order both help.
+
+(e) The angles depend on $m\lambda$ only, so the first order of $2 \times \qty{589.29}{nm} = \qty{1179}{nm}$ comes back at the same angle. That light is infrared. A phone camera records little light beyond about \qty{700}{nm}, so it does not spoil the photo (@sec:grt-resolving).
 :::
