@@ -89,3 +89,67 @@ Hãy mô tả một nguyên tử argon bằng một giếng vuông rộng $\qty{
 ::: figure fig:tnl-ex-peaks {fig=q2-03-ex-peaks width=0.8}
 Xác suất truyền qua hai rào theo năng lượng, dùng cho @exr:tnl-peaks.
 :::
+
+## Rào có hình dạng bất kì
+
+::: exercise exr:tnl-tent (Chiếc lều) {level=2 kind=derivation}
+Một ngọn đồi có hình chiếc lều: $U = U_0(1 - |x|/b)$ ở giữa $-b$ và $b$. (a) Ở độ cao $E$, lều có nửa bề rộng $c$. Chứng minh rằng $G = \frac83\kappa_\mathrm{m}c$, trong đó $\kappa_\mathrm{m}$ ứng với đỉnh lều. (b) Xếp thứ tự chiếc hộp, ngọn đồi tròn và chiếc lều, khi chúng có cùng $\kappa_\mathrm{m}$ và cùng $c$. (c) Tìm $e^{-G}$ cho các electron $\qty{1.0}{eV}$ với $U_0 = \qty{2.0}{eV}$ và $b = \qty{1.0}{nm}$. (d) Máy tính tìm được $T = 9{,}5 \times 10^{-4}$. Quy tắc sai bao nhiêu?
+:::
+
+::: exercise exr:tnl-skew (Ngọn đồi trên giấy kẻ ô) {level=2 kind=data}
+@fig:tnl-ex-hill vẽ thế năng của một electron trên đường đi từ chỗ này sang chỗ kia. Electron có $\qty{1.0}{eV}$. (a) Đọc hai điểm quay lui. (b) Cắt đồi thành các lát $\qty{0.2}{nm}$, bắt đầu từ $x = 0$. Đọc $U$ ở giữa mỗi lát, rồi tìm $\kappa$ ở đó. (c) Cộng các lát để được $G$, và ước lượng $T$. (d) Làm lại với $\qty{1.5}{eV}$. $T$ tăng bao nhiêu lần?
+:::
+
+::: figure fig:tnl-ex-hill {fig=q2-03-ex-hill width=0.8}
+Một ngọn đồi không đối xứng, dùng cho @exr:tnl-skew.
+:::
+
+## Phân rã alpha
+
+::: exercise exr:tnl-radon (Radon dưới tầng hầm) {level=1 kind=computation}
+Radon 222 rỉ ra từ lòng đất và tụ lại dưới các tầng hầm. Nó phân rã thành poloni 218, với $Q = \qty{5.590}{MeV}$. Lấy $r_1 = \qty{8.79}{fm}$ và $\mu c^2 = \qty{3661}{MeV}$. (a) Tìm điểm quay lui phía ngoài. (b) Tìm $G$. (c) Mỗi giây hạt alpha gõ cửa bao nhiêu lần? (d) Tìm chu kì bán rã, và so với giá trị đo được là 3,82 ngày.
+:::
+
+::: exercise exr:tnl-uranium (Một urani số lẻ) {level=2 kind=data}
+@fig:tnl-ex-uranium vẽ chu kì bán rã của năm đồng vị urani có số neutron chẵn. (a) Kẻ một đường thẳng qua các chấm, và tìm độ dốc của nó. (b) Số hạng thứ nhất của @eq:tnl-gamow-short cho độ dốc bao nhiêu, tính theo bậc độ lớn? (c) Urani 235 có $Q = \qty{4.678}{MeV}$. Theo đường thẳng của bạn, chu kì bán rã của nó là bao nhiêu? (d) Giá trị đo được là $7{,}04 \times 10^8$ năm. Sự khác biệt này có lợi cho chúng ta thế nào?
+:::
+
+::: figure fig:tnl-ex-uranium {fig=q2-03-ex-uranium width=0.8}
+Chu kì bán rã của các đồng vị urani 230, 232, 234, 236 và 238, dùng cho @exr:tnl-uranium. $Q$ tính bằng MeV.
+:::
+
+::: exercise exr:tnl-sun (Hai proton trong Mặt Trời) {level=2 kind=derivation}
+Hai proton gặp nhau với tổng động năng $E$. (a) Proton nhỏ hơn điểm quay lui phía ngoài rất nhiều. Cho $r_1$ tiến đến không trong @eq:tnl-gamow-hill, và chứng minh rằng
+$$ G = \frac{2\pi}{\hbar v}\,\frac{e^2}{4\pi\varepsilon_0} , $$
+trong đó $v$ là tốc độ của hạt này so với hạt kia. (b) Tìm $G$ và $e^{-G}$ khi $E = \qty{6.0}{keV}$. Khối lượng rút gọn bằng một nửa khối lượng proton, $\mu c^2 = \qty{469}{MeV}$. (c) Ở tâm Mặt Trời, $k_\mathrm{B}T$ bằng $\qty{1.35}{keV}$. Tìm $e^{-G}$ với năng lượng này. (d) Vì sao số ít proton nhanh lại làm phần lớn công việc?
+:::
+
+## Những electron rời kim loại
+
+::: exercise exr:tnl-scan (Đọc một đường quét) {level=2 kind=data}
+Một đầu dò đi trên một kim loại ở độ cao không đổi, và người ta ghi lại dòng điện, @fig:tnl-ex-scan. Công thoát là $\qty{4.5}{eV}$. (a) Các nguyên tử cách nhau bao xa? (b) Ở ngay trên một nguyên tử, bề mặt cao hơn ở giữa hai nguyên tử bao nhiêu? (c) Ở giữa đường quét, đầu dò đi qua mép của một lớp nguyên tử. Bên nào cao hơn, và cao hơn bao nhiêu? (d) Vì sao người ta vẽ dòng điện theo thang lôgarit?
+:::
+
+::: figure fig:tnl-ex-scan {fig=q2-03-ex-scan width=1}
+Dòng điện dọc theo một đường dài $\qty{4}{nm}$, dùng cho @exr:tnl-scan.
+:::
+
+::: exercise exr:tnl-cold-tip (Mũi kim nguội) {level=2 kind=computation}
+Ở đầu một mũi kim có bán kính $r$, cường độ điện trường vào khoảng $\mathcal{E} = V/(5r)$. Một mũi kim vonfam có $r = \qty{100}{nm}$ và $\phi = \qty{4.5}{eV}$. (a) Điện áp nào cho $\qty{4.0}{V/nm}$? (b) Khi đó rào rộng bao nhiêu? (c) Giảm điện áp đi 10 %. $e^{-G}$ giảm bao nhiêu lần? (d) Dòng điện của mũi kim như thế không ổn định: nó thay đổi khi từng nguyên tử khí bám lên mũi kim. Hãy giải thích điều này bằng $G$.
+:::
+
+## Bó sóng gặp rào
+
+::: exercise exr:tnl-two-energies (Trộn hai năng lượng) {level=1 kind=computation}
+Một bó sóng chứa hai năng lượng với phần bằng nhau, 0,90 và $\qty{1.10}{eV}$. Nó gặp rào $\qty{2.0}{eV}$ và $\qty{1.0}{nm}$. Với hai năng lượng ấy, $T$ bằng $8{,}5 \times 10^{-5}$ và $2{,}4 \times 10^{-4}$. (a) Tìm $T$ của bó sóng. (b) Tìm năng lượng trung bình ở sau rào. (c) Có electron nào nhận thêm năng lượng không? (d) Bạn phải gửi đi bao nhiêu electron để có khoảng mười hạt ở sau rào?
+:::
+
+::: exercise exr:tnl-peak-time (Đỉnh sóng ở sau rào) {level=3 kind=derivation}
+Một bó sóng dài gặp rào, với các năng lượng gần một giá trị $E$ ở dưới đỉnh rào. (a) Ở sau rào, các sóng là $\psi_ae^{ik_1(x - a) - iEt/\hbar}$. Như trong @exr:tnl-delay, đỉnh ở nơi các pha trùng nhau. Chứng minh rằng nó rời mép sau vào thời điểm $t = \hbar\,\mathrm{d}\alpha/\mathrm{d}E$, trong đó $\alpha$ là pha của $\psi_a/A$. Đỉnh của bó sóng tự do thì đến mép trước vào lúc $t = 0$. (b) Lấy một rào dày và công thức của $A$ trong @der:tnl-barrier. Chứng minh rằng $\alpha = \pi/2 - 2\theta$ với $\tan\theta = \kappa/k_1$, như ở @sec:tnl-under-the-step. Vậy thời gian này là $\tau$ của @eq:tnl-delay, và trong đó không có bề rộng của rào. (c) Tìm $\tau$ khi $E = \qty{1.0}{eV}$ và $U_0 = \qty{2.0}{eV}$. Rào phải rộng hơn bao nhiêu thì đỉnh sóng nhanh hơn ánh sáng? (d) Ước lượng $T$ với bề rộng ấy. Vì sao không ai gửi được tin nhắn bằng cách này?
+:::
+
+## Ánh sáng chui hầm qua một khe hở
+
+::: exercise exr:tnl-wax (Chui hầm từng xentimét) {level=1 kind=computation}
+Sóng vô tuyến có $\lambda = \qty{3.0}{cm}$ đi qua hai lăng kính lớn bằng sáp, có $n = 1{,}50$. Sóng tới khe giữa hai lăng kính với góc $45^\circ$. (a) Tìm $\delta$ từ @eq:tnl-lab-depth. (b) Với sóng có điện trường song song với các mặt, @eq:tnl-barrier trở thành $T = 1/(1 + 2{,}78\sinh^2\kappa d)$. Tìm $T$ cho các khe 1,0; 2,0 và $\qty{3.0}{cm}$. (c) Vì sao làm thí nghiệm này bằng tay dễ hơn làm với ánh sáng? (d) Nêu hai cách thay đổi, sao cho với mỗi cách, hầu như không còn gì qua được.
+:::

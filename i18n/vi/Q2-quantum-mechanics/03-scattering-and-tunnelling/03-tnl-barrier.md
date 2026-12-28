@@ -12,8 +12,8 @@ Cái đuôi dưới một bậc cao tắt dần, và mọi electron trở về. 
 
 Rào có độ cao $U_0$ và kéo dài từ $x = 0$ đến $x = a$, @fig:tnl-barrier. Năng lượng $E$ thấp hơn đỉnh rào. Phía trước lại có sóng tới $A$ và sóng phản xạ $B$. Phía sau chỉ có một sóng đi sang phải, $\psi = Fe^{ik_1x}$, với cùng số sóng như ở phía trước. Electron đã có lại động năng cũ của mình.
 
-::: figure fig:tnl-barrier {fig=q2-03-barrier width=1}
-Phía trên: một rào $U_0 = \qty{2.0}{eV}$ và $a = \qty{0.30}{nm}$, các electron $E = \qty{1.0}{eV}$, và ba sóng ở ngoài rào. Phía dưới: mật độ, với $|A|^2 = 1$. Sau rào, nó bằng $T = 0{,}169$.
+::: figure fig:tnl-barrier {fig=q2-03-barrier width=1 interactive=tnl-barrier}
+Phía trên: một rào $U_0 = \qty{2.0}{eV}$ và $a = \qty{0.30}{nm}$, các electron $E = \qty{1.0}{eV}$, và ba sóng ở ngoài rào. Phía dưới: mật độ, với $|A|^2 = 1$. Sau rào, nó bằng $T = 0{,}169$. Trong hình động, hãy thay đổi năng lượng, độ cao và bề rộng, rồi xem $T$ thay đổi thế nào.
 :::
 
 Trong rào, các nghiệm là $e^{-\kappa x}$ và $e^{\kappa x}$, với $\kappa$ của @eq:tnl-kappa. Lần này nghiệm tăng được phép ở lại, vì rào kết thúc trước khi nó kịp lớn. Vậy có bốn biên độ chưa biết, và mỗi mép cho hai điều kiện.
