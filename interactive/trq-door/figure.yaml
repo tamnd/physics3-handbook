@@ -81,3 +81,59 @@ say:
   slant:
     en: "The push is at {th}° to the door, so its lever arm, r sin θ = {rp} m, is shorter than r = {r} m. The torque is {tau} N m, counterclockwise seen from above. A push at 90° would give more."
     vi: "Lực đẩy hợp với cánh cửa góc {th}°, nên cánh tay đòn r sin θ = {rp} m ngắn hơn r = {r} m. Mômen lực bằng {tau} N m, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Lực đẩy vuông góc sẽ cho mômen lớn hơn."
+# The values, from python3 with the same steps as the model (mb16 door_vals.py), from the unrounded inputs.
+checks:
+  # the start, the still and the text: 20 N at right angles at the handle, 0.75 m from the hinge, 15 N m
+  - in: {}
+    out: {r: 0.75, th: 90, F: 20, rp: 0.75, tau: 15.0, say: right}
+  # the still: the same push at the middle, 0.40 m, gives 8.0 N m
+  - in: {r: 0.4}
+    out: {r: 0.4, th: 90, F: 20, rp: 0.4, tau: 8.0, say: right}
+  # the still: the push at the hinge has no lever arm and no torque
+  - in: {r: 0}
+    out: {r: 0, th: 90, F: 20, rp: 0.0, tau: 0.0, say: hinge}
+  - in: {r: 0, th: 0, F: 40}
+    out: {r: 0, th: 0, F: 40, rp: 0, tau: 0, say: hinge}
+  # at right angles at the far edge: the largest torque of a push of 20 N
+  - in: {r: 0.8}
+    out: {r: 0.8, th: 90, F: 20, rp: 0.8, tau: 16.0, say: max}
+  # chk:trq-angle 5: 20 N on the handle, 0.75 m out, at 60 degrees to the door, 12.99 N m (13 N m)
+  - in: {th: 60}
+    out: {r: 0.75, th: 60, F: 20, rp: 0.649519052838329, tau: 12.99038105676658, say: slant}
+  # 02-trq-angle: a pull on the handle at 30 degrees to the door gives half the torque at right angles, 7.5 N m
+  - in: {th: 30}
+    out: {r: 0.75, th: 30, F: 20, rp: 0.37499999999999994, tau: 7.499999999999999, say: slant}
+  # the same rule with the numbers of ex:trq-spanner-angle: 40 N at 0.25 m and 60 degrees, 0.217 m and 8.66 N m
+  - in: {r: 0.25, F: 40, th: 60}
+    out: {r: 0.25, th: 60, F: 40, rp: 0.21650635094610965, tau: 8.660254037844386, say: slant}
+  # chk:trq-turning-effect 1: 30 N at right angles, 0.20 m out, 6.0 N m
+  - in: {r: 0.2, F: 30}
+    out: {r: 0.2, th: 90, F: 30, rp: 0.2, tau: 6.0, say: right}
+  # chk:trq-angle 4: 30 and 150 degrees give the same torque; so do 60 and 120 degrees
+  - in: {r: 0.75, th: 150}
+    out: {r: 0.75, th: 150, F: 20, rp: 0.37499999999999994, tau: 7.499999999999999, say: slant}
+  - in: {r: 0.75, th: 120}
+    out: {r: 0.75, th: 120, F: 20, rp: 0.649519052838329, tau: 12.99038105676658, say: slant}
+  # along the door, both ways: no torque
+  - in: {th: 0}
+    out: {r: 0.75, th: 0, F: 20, rp: 0.0, tau: 0.0, say: along}
+  - in: {th: 180}
+    out: {r: 0.75, th: 180, F: 20, rp: 0.0, tau: 0.0, say: along}
+  - in: {r: 0.8, th: 180, F: 40}
+    out: {r: 0.8, th: 180, F: 40, rp: 0.0, tau: 0.0, say: along}
+  # the switches of the says next to 0, 90 and 180 degrees, and next to the hinge
+  - in: {th: 5}
+    out: {r: 0.75, th: 5, F: 20, rp: 0.06536680706074363, tau: 1.3073361412148725, say: slant}
+  - in: {th: 175}
+    out: {r: 0.75, th: 175, F: 20, rp: 0.06536680706074398, tau: 1.3073361412148796, say: slant}
+  - in: {th: 85}
+    out: {r: 0.75, th: 85, F: 20, rp: 0.7471460235688092, tau: 14.942920471376183, say: slant}
+  - in: {th: 95}
+    out: {r: 0.75, th: 95, F: 20, rp: 0.7471460235688092, tau: 14.942920471376183, say: slant}
+  - in: {r: 0.05}
+    out: {r: 0.05, th: 90, F: 20, rp: 0.05, tau: 1.0, say: right}
+  # the ends of the slider of the push at the far edge
+  - in: {r: 0.8, F: 40}
+    out: {r: 0.8, th: 90, F: 40, rp: 0.8, tau: 32.0, say: max}
+  - in: {r: 0.8, F: 5}
+    out: {r: 0.8, th: 90, F: 5, rp: 0.8, tau: 4.0, say: max}
