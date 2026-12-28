@@ -4,8 +4,10 @@ Two bodies: the Sun and Jupiter (mass ratio 1047.348644, a = 5.20288700 au), and
 0.012300). One body: a body let go at rest at 1 au falls into the Sun. Orbits under a force -k r^n are found from the
 orbit equation u'' + u = u^(-n-2) / l^2 (units with mu = k = 1), and the angle from a near point to the next far
 point from its integral. A satellite on the equator at about 7000 km feels the J2 term of the Earth. The planets
-pull on Mercury as rings of matter. The motions are found with a fourth-order Runge-Kutta rule, in numpy only. The
-asserts check the numbers of the text.
+pull on Mercury as rings of matter. The motions are found with a fourth-order Runge-Kutta rule, in numpy only.
+Scattering: alphas of 7.7 MeV on gold, the push between two charges, bare and screened, the angles in the lab, and the
+counts of Geiger and Marsden (1913) from the data set data/Q1/geiger-marsden1913. The asserts check the numbers of
+the text.
 """
 
 from __future__ import annotations
@@ -222,3 +224,137 @@ def mercury_table():
     head, body = rows[0], rows[1:]
     i, j, k = head.index("part"), head.index("arcsec_per_century"), head.index("uncertainty")
     return {r[i]: (float(r[j]), float(r[k]) if r[k] else 0.0) for r in body}
+
+
+# ---------------------------------------------------------------- scattering: alphas of radium C on gold
+# Masses in u (atomic masses, as the text uses them); e^2 / (4 pi eps0) in MeV fm.
+M_ALPHA, M_AU, M_AG, M_H = 4.0026, 196.97, 107.87, 1.00794
+Z_AU, Z_AG = 79, 47
+E2 = 1.439964                      # MeV fm
+K_ALPHA = 7.7                      # MeV, the kinetic energy of the alphas in the lab
+E_CM = M_AU / (M_AU + M_ALPHA) * K_ALPHA
+D_AU = 2 * Z_AU * E2 / E_CM        # fm, the distance of closest approach head on, frame of the centre of mass
+D_FIX = 2 * Z_AU * E2 / K_ALPHA    # fm, the same for a fixed nucleus
+A_SCR = 0.88534 * 52917.721 / Z_AU ** (1 / 3)   # fm, the screening radius 0.88534 a_0 / Z^(1/3)
+assert round(E_CM, 3) == 7.547 and round(D_AU, 2) == 30.15 and round(D_AU / 2, 2) == 15.07
+assert round(D_FIX, 2) == 29.55 and round(A_SCR / 1e6, 3) == 0.011 and round(A_SCR / D_AU) == 362
+
+
+def coulomb_path(b, d, n=600, eps=1e-3):
+    """The path past a repelling centre at the origin, coming in from the left at the height b > 0, for the distance
+    d of closest approach head on: 1/r = sin(psi)/b + d (cos(psi) - 1)/(2 b^2), where psi = pi - phi is the angle
+    turned by the radius since far away. Gives the points (x, y) as an array n x 2."""
+    psi_end = 2 * math.atan(2 * b / d)
+    psi = np.linspace(eps, psi_end - eps, n)
+    u = np.sin(psi) / b + d * (np.cos(psi) - 1) / (2 * b * b)
+    r = 1 / u
+    return np.stack([-r * np.cos(psi), r * np.sin(psi)], axis=1)
+
+
+def coulomb_angle(b, d):
+    """The scattering angle (radians) of the push between two charges: tan(Theta/2) = d / (2 b)."""
+    return 2 * math.atan(d / (2 * b))
+
+
+def rmin_coulomb(b, d):
+    """The nearest distance of the push between two charges: (d/2)(1 + 1/sin(Theta/2))."""
+    return 0.5 * d * (1 + 1 / math.sin(coulomb_angle(b, d) / 2))
+
+
+assert round(rmin_coulomb(D_AU / 2, D_AU), 1) == 36.4
+_P = coulomb_path(15.0, D_AU, 4000)
+assert abs(np.min(np.hypot(_P[:, 0], _P[:, 1])) - rmin_coulomb(15.0, D_AU)) < 0.01
+
+
+def clip_box(pts, x0, x1, y0, y1):
+    """The part of a path inside the box (the path is assumed to cross the box once)."""
+    pts = np.asarray(pts)
+    m = (pts[:, 0] >= x0) & (pts[:, 0] <= x1) & (pts[:, 1] >= y0) & (pts[:, 1] <= y1)
+    idx = np.where(m)[0]
+    return pts[idx[0]:idx[-1] + 1] if len(idx) else pts[:0]
+
+
+_GL_N = 2000
+_GL_S = (np.arange(_GL_N) + 0.5) / _GL_N    # the midpoint rule in s; the integrand is smooth on [0, 1]
+
+
+def screened_angle(b, d=D_AU, a=A_SCR):
+    """The scattering angle (radians) for U/E = (d/r) exp(-r/a) at the impact parameter b, from the integral for the
+    angle with r = r_min / (1 - s^2), which takes away the root at the near point. a = None gives the bare push."""
+    def g(r):
+        return d / r if a is None else d / r * np.exp(-r / a)
+    lo, hi = 1e-9, b + d + 10.0
+    for _ in range(200):
+        m = 0.5 * (lo + hi)
+        if 1 - b * b / (m * m) - g(m) > 0:
+            hi = m
+        else:
+            lo = m
+    rm = hi
+    x = 1 - _GL_S**2
+    f = 1 - (b / rm) ** 2 * x**2 - g(rm / x)
+    return math.pi - 2 * float(np.sum(2 * _GL_S * (b / rm) / np.sqrt(f))) / _GL_N
+
+
+assert abs(screened_angle(15.0, a=None) - coulomb_angle(15.0, D_AU)) < 1e-6
+
+
+def rutherford(theta, d=D_AU):
+    """The Rutherford cross section (d/4)^2 / sin^4(Theta/2), in barns per steradian for d in fm."""
+    return (d / 4) ** 2 / np.sin(np.asarray(theta) / 2) ** 4 / 100
+
+
+def screened_table(bmin=5.0, bmax=2.0e5, n=700):
+    """Impact parameters (fm), angles (radians) and the cross section (b/sr) of the screened push for gold."""
+    bs = np.geomspace(bmin, bmax, n)
+    th = np.array([screened_angle(b) for b in bs])
+    ds = bs / np.sin(th) * np.abs(np.gradient(bs, th)) / 100
+    return bs, th, ds
+
+
+assert round(float(rutherford(math.radians(90))), 2) == 2.27 and round(float(rutherford(math.radians(10))), -1) == 9840
+assert round((D_AU / 4) ** 2 / 100, 3) == 0.568
+
+
+def lab_angle(theta, ratio):
+    """The angle of the beam particle in the lab for the angle Theta of the relative motion and m1/m2 = ratio."""
+    return np.arctan2(np.sin(theta), np.cos(theta) + ratio)
+
+
+assert round(math.degrees(lab_angle(math.radians(150), M_ALPHA / M_AU)), 1) == 149.4
+assert round(math.degrees(lab_angle(math.radians(90), M_ALPHA / M_AU)), 1) == 88.8
+assert round(math.degrees(math.asin(M_H / M_ALPHA)), 1) == 14.6
+
+
+# ---------------------------------------------------------------- the counts of Geiger and Marsden (1913)
+GM_CSV = os.path.join(ROOT, "data", "Q1", "geiger-marsden1913", "extract", "table2-angle.csv")
+
+
+def gm_series1():
+    """Table II of Geiger and Marsden (1913), first series: the angles (degrees) and the counts per minute of gold
+    and silver, from the data set data/Q1/geiger-marsden1913."""
+    with open(GM_CSV, newline="") as fh:
+        rows = [r for r in csv.DictReader(line for line in fh if not line.startswith("#")) if r["series"] == "1"]
+    th = np.array([float(r["phi_deg"]) for r in rows])
+    return th, np.array([float(r["Au_N"]) for r in rows]), np.array([float(r["Ag_N"]) for r in rows])
+
+
+def gm_fit(th, n, lo=45.0):
+    """The fit of N = A / sin^4(Theta/2) in the logarithm to the points at lo degrees and more: A, its standard error,
+    the scatter s of the residuals and the residuals of all the points (natural logarithms)."""
+    y = np.log(n * np.sin(np.radians(th) / 2) ** 4)
+    m = th >= lo
+    la = float(np.mean(y[m]))
+    s = float(np.std(y[m], ddof=1))
+    a = math.exp(la)
+    return a, a * s / math.sqrt(int(m.sum())), s, y - la
+
+
+_TH, _AU, _AG = gm_series1()
+_A1, _E1, _S1, _R1 = gm_fit(_TH, _AU)
+_A2, _E2, _S2, _R2 = gm_fit(_TH, _AG)
+assert len(_TH) == 11 and round(_A1, 1) == 29.5 and round(_E1, 1) == 0.5 and round(_S1, 3) == 0.043
+assert round(_A2, 1) == 19.5 and round(_E2, 1) == 0.4 and round(_S2, 3) == 0.049
+assert [round(100 * (math.exp(r) - 1)) for r in _R1[_TH < 45]] == [20, 19, 34, 30]
+assert round(100 * (math.exp(min(_R1[_TH >= 45])) - 1), 1) == -6.6
+assert round(100 * (math.exp(max(_R1[_TH >= 45])) - 1), 1) == 6.3

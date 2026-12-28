@@ -1,7 +1,7 @@
 """B2, Chapter 1, fig:enu-per-person, Section 2 (one person). The primary power per person of the world, Vietnam, the
 United States, the United Kingdom, China and India from 1965 to 2025, on a logarithmic axis in watts: the total energy
-supply per person of data/B2/owid-energy (method of 2026) times 1000/8760. A dashed line marks 96.9 W, the power of
-2000 kcal of food a day. The asserts check the numbers of the text."""
+supply per person of data/B2/owid-energy (physical energy content) times 1000/8760. A dashed line marks 96.9 W, the
+power of 2000 kcal of food a day. The asserts check the numbers of the text."""
 
 import math
 import os

@@ -1,0 +1,83 @@
+# S15, chapter 8, fig:cmo-shape (04-cmo-plumb-lab.md, "A cut corner"). The uniform card L of ex:cmo-l-shape, arms
+# 20 cm long and 4 cm wide, the origin O at the outer corner, x along the foot and y up the upright. The reader sets
+# the side s of a square cut off the outer corner of the end of the foot, from 0 (the whole L) to 4 cm (the whole
+# width of the foot, step 11 of the lab). The start is the still figs/S15/s15-08-shape.py (CUT, G_CUT and HOLES_CUT of
+# _s15_08c.py): s = 4 cm and the centre of mass at (5.0, 7.0) cm. The model is eq:cmo-plane with the areas as masses,
+# the cut square taken as a missing mass: the whole L (144 cm2 at (6.44, 6.44) cm) minus the square (s^2 at
+# (20 - s/2, s/2) cm). So the centre moves straight away from the centre of the cut square. The plumb lines from
+# hole 1 at (2, 19) cm and hole 4 at (15, 2) cm pass through it; hole 4 stays on the card at every cut.
+inputs:
+  - key: s
+    label:
+      en: "Side of the cut square, <var>s</var> (cm)"
+      vi: "Cạnh của hình vuông bị cắt, <var>s</var> (cm)"
+    min: 0
+    max: 4
+    step: 0.5
+    start: 4
+readout:
+  - key: s
+    label:
+      en: "Side of the cut square, <var>s</var>"
+      vi: "Cạnh của hình vuông bị cắt, <var>s</var>"
+    unit: "cm"
+    digits: 1
+  - key: A
+    label:
+      en: "Area left, <var>A</var>"
+      vi: "Diện tích còn lại, <var>A</var>"
+    unit: "cm²"
+    digits: 2
+  - key: xe
+    label:
+      en: "Length of the bottom edge of the foot"
+      vi: "Chiều dài cạnh dưới của chân"
+    unit: "cm"
+    digits: 1
+  - key: xcm
+    label:
+      en: "Centre of mass, <var>x</var><sub>cm</sub>"
+      vi: "Khối tâm, <var>x</var><sub>cm</sub>"
+    unit: "cm"
+    digits: 2
+  - key: ycm
+    label:
+      en: "Centre of mass, <var>y</var><sub>cm</sub>"
+      vi: "Khối tâm, <var>y</var><sub>cm</sub>"
+    unit: "cm"
+    digits: 2
+  - key: d
+    label:
+      en: "Shift from the centre of the whole L, <var>d</var>"
+      vi: "Độ dời so với khối tâm của cả chữ L, <var>d</var>"
+    unit: "cm"
+    digits: 2
+# The say tells three cases apart: no cut (the centre of the whole L, on its line of symmetry), a cut narrower than
+# the foot, and a cut as wide as the foot (the cut of the lab). The centre stays in the gap at every cut, off the
+# card, so there is no case with the centre in a hole. Every number in a say is a readout of the model.
+say:
+  none:
+    en: "Nothing is cut, so the centre of mass is that of the whole L, at ({xcm}, {ycm}) cm. It lies on the line y = x, the line of symmetry of the L. It is in the gap between the arms, off the card. The plumb lines from holes 1 and 4 cross there."
+    vi: "Chưa cắt gì, nên khối tâm là khối tâm của cả chữ L, ở ({xcm}; {ycm}) cm. Khối tâm nằm trên đường thẳng y = x, trục đối xứng của chữ L. Khối tâm ở trong khoảng trống giữa hai cánh, ngoài tấm bìa. Các đường dây dọi từ lỗ 1 và lỗ 4 cắt nhau tại đó."
+  cut:
+    en: "A square {s} cm on a side is cut off the end of the foot. The centre of mass moves {d} cm, straight away from the cut square, to ({xcm}, {ycm}) cm. Taking card away always moves the centre away from the missing piece. The plumb lines from holes 1 and 4 cross at the new centre."
+    vi: "Một hình vuông cạnh {s} cm bị cắt khỏi đầu chân. Khối tâm dời đi {d} cm, thẳng ra xa hình vuông bị cắt, tới ({xcm}; {ycm}) cm. Bớt bìa đi luôn làm khối tâm dời ra xa phần bị mất. Các đường dây dọi từ lỗ 1 và lỗ 4 cắt nhau tại khối tâm mới."
+  full:
+    en: "The cut square is as wide as the foot, so the foot now ends at {xe} cm, as in the lab. The centre of mass has moved {d} cm, straight away from the cut square, to ({xcm}, {ycm}) cm. It is still in the gap, where the plumb lines from holes 1 and 4 cross."
+    vi: "Hình vuông bị cắt rộng bằng chân, nên chân giờ chỉ dài tới {xe} cm, như trong thí nghiệm. Khối tâm đã dời đi {d} cm, thẳng ra xa hình vuông bị cắt, tới ({xcm}; {ycm}) cm. Khối tâm vẫn ở trong khoảng trống, nơi các đường dây dọi từ lỗ 1 và lỗ 4 cắt nhau."
+# The values, from python3 with the same steps as the model (mb15 vals.py), from the unrounded inputs.
+checks:
+  # the start, the still and the lab: s = 4 cm, 128 cm2 left, the centre at (5.0, 7.0) cm, 1.5 cm from the old one
+  - in: {}
+    out: {s: 4, A: 128.0, xe: 16.0, xcm: 5.0, ycm: 7.0, d: 1.5475986974649023, say: full}
+  # no cut: the centre of the whole L of ex:cmo-l-shape, (6.44, 6.44) cm
+  - in: {s: 0}
+    out: {s: 0, A: 144.0, xe: 20.0, xcm: 6.444444444444445, ycm: 6.444444444444445, d: 0.0, say: none}
+  # the switch next to no cut, and next to the whole width of the foot
+  - in: {s: 0.5}
+    out: {A: 143.75, xe: 19.5, xcm: 6.421304347826087, ycm: 6.455217391304348, d: 0.02552489873737457, say: cut}
+  - in: {s: 3.5}
+    out: {A: 131.75, xe: 16.5, xcm: 5.346774193548387, ycm: 6.880929791271347, d: 1.1812702644597532, say: cut}
+  # a cut of 2 cm
+  - in: {s: 2}
+    out: {A: 140.0, xe: 18.0, xcm: 6.085714285714285, ycm: 6.6, d: 0.39100493302100753, say: cut}

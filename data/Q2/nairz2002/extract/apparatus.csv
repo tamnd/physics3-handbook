@@ -1,0 +1,12 @@
+# Nairz et al. (2002), Phys. Rev. A 65, 032109: apparatus as printed
+quantity,value,unit,place
+molecule_mass,840,u,page 1
+oven_temperature,900,K,page 1
+relative_spread_of_velocity,0.6,,page 2
+first_slit_width,10,um,page 2
+first_slit_to_second_slit,1.13,m,page 2
+second_slit_to_detector,1.33,m,page 2
+detector_width,10,um,page 2
+detector_extra_width,3.5,um,page 3
+slit_zero_error,0.03,um,page 3
+slit_scale_error,0.03,,page 3

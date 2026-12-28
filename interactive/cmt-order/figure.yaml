@@ -1,0 +1,54 @@
+# Q2, chapter 6, fig:cmt-book. A turn T on the table by the angle t and a tip K towards the reader by the angle k. delta
+# is the angle of the one turn between the two results, small is the product of the two angles, for small turns.
+inputs:
+  - key: t
+    label:
+      en: "Turn on the table, in degrees"
+      vi: "Góc xoay trên mặt bàn, tính bằng độ"
+    min: 0
+    max: 180
+    step: 5
+    start: 90
+  - key: k
+    label:
+      en: "Tip towards you, in degrees"
+      vi: "Góc lật về phía bạn, tính bằng độ"
+    min: 0
+    max: 180
+    step: 5
+    start: 90
+readout:
+  - key: delta
+    label:
+      en: "Turn between the two results, in degrees"
+      vi: "Góc xoay giữa hai kết quả, tính bằng độ"
+    digits: 2
+  - key: small
+    label:
+      en: "Rule for small turns, in degrees"
+      vi: "Quy tắc cho góc nhỏ, tính bằng độ"
+    digits: 2
+say:
+  none:
+    en: "One of the two turns is missing. The order does not matter."
+    vi: "Thiếu một trong hai phép quay. Thứ tự không quan trọng."
+  half:
+    en: "Two half turns about axes at a right angle. The results agree."
+    vi: "Hai phép quay nửa vòng quanh hai trục vuông góc. Hai kết quả trùng nhau."
+  small:
+    en: "Both turns are small. The difference is close to the product of the two angles in radians."
+    vi: "Cả hai góc đều nhỏ. Chỗ khác nhau gần bằng tích của hai góc tính bằng radian."
+  large:
+    en: "The two orders lead to two different positions."
+    vi: "Hai thứ tự dẫn đến hai vị trí khác nhau."
+checks:
+  - in: {}
+    out: {delta: 119.99999999999999, small: 141.3716694115407, say: large}
+  - in: {t: 10, k: 10}
+    out: {delta: 1.7409200098796667, small: 1.7453292519943295, say: small}
+  - in: {t: 180, k: 180}
+    out: {delta: 0, small: 565.4866776461628, say: half}
+  - in: {t: 0}
+    out: {delta: 0, small: 0, say: none}
+  - in: {t: 45}
+    out: {delta: 62.79942961983808, small: 70.68583470577035, say: large}

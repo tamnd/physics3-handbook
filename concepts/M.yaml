@@ -1773,3 +1773,11 @@
     vi: định lí Bertrand
   home: M3/05-central-forces-and-scattering/03-orb-orbit-equation
   prerequisites: [apsidal-angle, keplers-laws]
+- id: classical-cross-section
+  term:
+    en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+  forms:
+    en: [classical cross sections]
+  home: M3/05-central-forces-and-scattering/06-orb-cross-section
+  prerequisites: [impact-parameter, scattering-angle]

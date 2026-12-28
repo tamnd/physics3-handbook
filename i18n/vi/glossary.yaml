@@ -3758,6 +3758,26 @@ entries:
     home: R1
     source: university textbooks
     note: the time read by a clock that follows a world line between two events on it
+  - en: four-vector
+    vi: vectơ bốn chiều
+    home: R1
+    source: university textbooks
+    note: four components that change from one inertial frame to another by the Lorentz matrix, as (c dt, dx, dy, dz) does
+  - en: Minkowski metric
+    vi: mêtric Minkowski
+    home: R1
+    source: university textbooks
+    note: the table eta_{mu nu} = diag(1, -1, -1, -1) that gives the interval and the scalar product of four-vectors
+  - en: Lorentz invariant
+    vi: bất biến Lorentz
+    home: R1
+    source: university textbooks
+    note: a quantity that has the same value in every inertial frame
+  - en: four-velocity
+    vi: vận tốc bốn chiều
+    home: R1
+    source: university textbooks
+    note: the rate of change of the position four-vector of a body with its proper time, dx^mu/dtau
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
@@ -5571,7 +5591,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
     home: E3
     source: university textbooks
   - en: optical transfer function
@@ -6197,6 +6217,11 @@ entries:
     home: M3
     source: university textbooks
     note: only the inverse-square pull and the spring close every bound orbit
+  - en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+    home: M3
+    source: university textbooks
+    note: the area across a beam whose particles a centre of force sends into a given set of directions
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6441,6 +6466,18 @@ entries:
     vi: phân bố độ lệch chuẩn hoá
     home: F6
     source: translation of the English term
+  - en: nonlinear fit
+    vi: phép khớp phi tuyến
+    home: F6
+    source: translation of the English term
+  - en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+    home: F6
+    source: translation of the English term
+  - en: covariance from the curvature
+    vi: hiệp phương sai từ độ cong
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6526,6 +6563,26 @@ entries:
     home: Q2
     source: university textbooks
     note: a quantity that can be measured, given by a Hermitian operator; some books write quan sát được or only đại lượng vật lí
+  - en: quantum measurement
+    vi: phép đo lượng tử
+    home: Q2
+    source: university textbooks
+    note: it gives one eigenvalue by chance and leaves the state that belongs to it
+  - en: Hamiltonian operator
+    vi: toán tử Hamilton
+    home: Q2
+    source: university textbooks
+    note: the operator of the energy; it moves every state in time
+  - en: commutator of two operators
+    vi: giao hoán tử của hai toán tử
+    home: Q2
+    source: university textbooks
+    note: AB - BA; the running text says giao hoán tử after the first use
+  - en: compatible observables
+    vi: các đại lượng quan sát được tương thích
+    home: Q2
+    source: university textbooks
+    note: observables with a common basis; their operators commute
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

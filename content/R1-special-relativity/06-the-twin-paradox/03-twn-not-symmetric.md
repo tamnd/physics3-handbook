@@ -56,7 +56,7 @@ $$
 which is the time at home of @eq:twn-trip. For $D = 4$ and $\beta = 0.8$ the slow readings give 3.6 years and the jump gives 6.4 years, 10 years in all.
 :::
 
-Nothing happens to the clock at home during the turn. It ticks at its steady rate, as the twin at home sees. What jumps is the set of events at home that the traveller calls "now". A line of simultaneity is a choice of which distant events to pair with the traveller's present, and that choice changes when the traveller changes frame. A diagram shows the jump, but no instrument on the ship does. A clock at home that sends its reading by radio shows no jump at all, as the signals later in this chapter show.
+Nothing happens to the clock at home during the turn. It ticks at its steady rate, as the twin at home sees. What jumps is the set of events at home that the traveller calls "now". A line of simultaneity is a choice of which distant events to pair with the traveller's present, and that choice changes when the traveller changes frame. A diagram shows the jump, but no instrument on the ship does. A clock at home that sends its reading by radio shows no jump at all, as @sec:twn-signals finds.
 
 ## The whole trip in one frame
 

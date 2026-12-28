@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.26pt" height="182.19pt" viewBox="0 0 300.26 182.19">
 <!-- figure m3-05-ring from figs/M3/m3-05-ring.py, function ring; fig:orb-ring -->
-<metadata id="m3-figure">{"name": "m3-05-ring", "source": "figs/M3/m3-05-ring.py", "function": "ring", "labels": ["fig:orb-ring"], "sha256": "1f5670c0151f3e9117d2cb89d63b7f1aa129af34424b9d404aac943ffd136449", "sidecar": "24aaa3dd77292b5b1dd94b79cd57a195da9e237c7cf8e51dae3ae0e3403c3040", "alt": "A bar chart with three bars for each of Venus, Earth, Mars, Jupiter and Saturn, in arcseconds a century from 0 to 300, and a key on the right for the three kinds of bar. For Venus the leading term gives 151, the whole ring 293 and Clemence 278. For Earth 71, 96 and 90. For Mars about 2 each. For Jupiter 159, 157 and 154. For Saturn about 7 or 8 each."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-ring", "source": "figs/M3/m3-05-ring.py", "function": "ring", "labels": ["fig:orb-ring"], "sha256": "2fc71d0e2b1e69fcfa1d5165372d9252b4c38788349daaea2588a47251e8339d", "sidecar": "24aaa3dd77292b5b1dd94b79cd57a195da9e237c7cf8e51dae3ae0e3403c3040", "alt": "A bar chart with three bars for each of Venus, Earth, Mars, Jupiter and Saturn, in arcseconds a century from 0 to 300, and a key on the right for the three kinds of bar. For Venus the leading term gives 151, the whole ring 293 and Clemence 278. For Earth 71, 96 and 90. For Mars about 2 each. For Jupiter 159, 157 and 154. For Saturn about 7 or 8 each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

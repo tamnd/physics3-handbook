@@ -1,6 +1,6 @@
 """B2, Chapter 1, fig:enu-methods, Section 3 (primary, final, useful). The primary energy that 1 TW h of electricity
-counts for, by the substitution method (the Statistical Review of 2025, with the factor 0.410 of 2024) and by the
-method of physical energy content (the Review of 2026), for a wind farm, a coal power station of 38 percent and a
+counts for, by the substitution method (the last substitution count of Our World in Data, with the factor 0.410 of
+2024) and by physical energy content, for a wind farm, a coal power station of 38 percent and a
 nuclear power station. Wind: 1/0.410 = 2.44 and 1.00. Coal: its fuel in both methods, 1/0.38 = 2.63. Nuclear: 2.44
 and the heat of the reactor, 8531/2777 = 3.07 for the world in 2024, from data/B2/owid-energy."""
 
