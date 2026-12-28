@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-05-inverting-wave.py in Vietnamese.
+'Two graphs of the output voltage, from 0 to 5 volts, against the time, from 0 to 2 milliseconds. A dashed line runs across each at 2.5 volts, V ref. In the first, for 0.20 volts in, the output is a sine that starts downwards and swings between 0.5 and 4.5 volts. In the second, for 0.30 volts in, a thin grey sine asks for minus 0.5 to 5.5 volts, but the output stops at 4.975 and 0.025 volts, so its tops and bottoms are flat.': 'Hai đồ thị của hiệu điện thế ra, từ 0 đến 5 vôn, theo thời gian, từ 0 đến 2 mili giây. Một đường nét đứt chạy ngang mỗi đồ thị ở 2,5 vôn, V ref. Trong đồ thị thứ nhất, với đầu vào 0,20 vôn, đầu ra là một hình sin bắt đầu đi xuống và dao động giữa 0,5 và 4,5 vôn. Trong đồ thị thứ hai, với đầu vào 0,30 vôn, một hình sin mảnh màu xám đòi từ trừ 0,5 đến 5,5 vôn, nhưng đầu ra dừng ở 4,975 và 0,025 vôn, nên đỉnh và đáy của nó bằng phẳng.'
+'(a)~an input of 0.20 V': '(a)~đầu vào 0,20 V'
+'(b)~an input of 0.30 V': '(b)~đầu vào 0,30 V'
+'$4.975\ \mathrm{V}$': '$4{,}975\ \mathrm{V}$'
