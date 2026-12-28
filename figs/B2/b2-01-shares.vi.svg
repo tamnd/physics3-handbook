@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.57pt" height="201.17pt" viewBox="0 0 342.57 201.17">
 <!-- figure b2-01-shares from figs/B2/b2-01-shares.py, function shares; fig:enu-shares -->
-<metadata id="m3-figure">{"name": "b2-01-shares", "source": "figs/B2/b2-01-shares.py", "function": "shares", "labels": ["fig:enu-shares"], "sha256": "6a7c8480e8a7013466d5cd6ad7f0fe29dea7a577539be72997f9232b03162f1e", "sidecar": "7c2426986cddc39eb69248c27cb7c74eaf5fa8c85246742087285c62d87c81b9", "alt": "A horizontal bar chart of the share of each source in the primary energy of Vietnam in 2024, in percent from 0 to 60, with two bars for each source: substitution and physical energy content. Coal 47.0 and 55.1; oil 26.3 and 29.1; gas 4.1 and 4.9; hydro 14.7 and 7.0; solar 4.3 and 2.6; wind 2.1 and 1.0."}</metadata>
+<metadata id="m3-figure">{"name": "b2-01-shares", "source": "figs/B2/b2-01-shares.py", "function": "shares", "labels": ["fig:enu-shares"], "sha256": "3ebb86fd092f3e25a1f1088cc5c3ac872053089a7bd23cdfb99b72e501a17eae", "sidecar": "7c2426986cddc39eb69248c27cb7c74eaf5fa8c85246742087285c62d87c81b9", "alt": "A horizontal bar chart of the share of each source in the primary energy of Vietnam in 2024, in percent from 0 to 60, with two bars for each source: substitution and physical energy content. Coal 47.0 and 55.1; oil 26.3 and 29.1; gas 4.1 and 4.9; hydro 14.7 and 7.0; solar 4.3 and 2.6; wind 2.1 and 1.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

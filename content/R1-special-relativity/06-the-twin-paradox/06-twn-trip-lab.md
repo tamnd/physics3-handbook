@@ -63,7 +63,7 @@ a gain of \qty{1178.8}{fs}. At the door the walker's clock is ahead by $1178.8 -
 
 The hill wins by a factor of 67. At the speeds of walking, $v^2/2c^2$ is about $10^{-17}$, while every metre of height gives $1.1 \times 10^{-16}$. The heights from the satellites scatter by several metres, and an error of \qty{6}{m} in the mean height would double the result or cancel it. So the part of the height is only as good as the heights, and the pressure gives them better.
 
-No clock you own can check the result. The phone stamps its readings to a millisecond, $10^9$ times coarser than \qty{1}{ps}. Even a caesium clock, which keeps time to a few nanoseconds a day, wanders by tens of picoseconds in half an hour. Optical clocks can. In 2010 a pair of them in a laboratory showed the slowing of a clock moved at less than \qty{10}{m/s}, and the speeding up of a clock raised by less than \qty{1}{m} [@chou2010]. So the lab measures the walk, and calculates the proper time from it. The calculation is the one that the clocks of 1971 tested.
+No clock you own can check the result. The phone stamps its readings to a millisecond, $10^9$ times coarser than \qty{1}{ps}. Even a caesium clock, which keeps time to a few nanoseconds a day, wanders by a tenth of a nanosecond or more in half an hour. Optical clocks can. In 2010 a pair of them in a laboratory showed the slowing of a clock moved at less than \qty{10}{m/s}, and the speeding up of a clock raised by less than \qty{1}{m} [@chou2010]. So the lab measures the walk, and calculates the proper time from it. The calculation is the one that the clocks of 1971 tested.
 
 ::: check chk:twn-trip-lab
 1. In @ex:twn-lab, which piece of the walk adds most to the lag from the speed?

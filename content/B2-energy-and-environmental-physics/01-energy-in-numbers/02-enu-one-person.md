@@ -42,8 +42,8 @@ The same division for the world in 2025 gives $\qty{166754}{TW h}$ over 8.232 bi
 
 @fig:enu-per-person follows the energy per person since 1965. The axis is logarithmic, so equal steps up are equal factors, and a straight rise is a steady rate of growth.
 
-::: figure fig:enu-per-person {fig=b2-01-per-person width=0.92}
-Primary energy per person as a mean power, from 1965 to 2025, on a logarithmic axis [@owid2026energy]. The dashed line is the power of food, $\qty{96.9}{W}$. The data count commercial fuels and electricity, not firewood that people gather.
+::: figure fig:enu-per-person {fig=b2-01-per-person width=0.92 interactive=enu-per-person}
+Primary energy per person as a mean power, from 1965 to 2025, on a logarithmic axis [@owid2026energy]. The dashed line is the power of food, $\qty{96.9}{W}$. The data count commercial fuels and electricity, not firewood that people gather. In the moving figure a slider sets the last year drawn, and the readout gives the power per person in that year.
 :::
 
 Three kinds of history show in the graph. The United States and the United Kingdom were rich in 1965 and have used less per person since about 2000. The United States fell from $\qty{10.6}{kW}$ in 2000 to $\qty{8.57}{kW}$, and the United Kingdom from $\qty{5.16}{kW}$ in 2000 to $\qty{2.87}{kW}$, near half. Its peak was $\qty{5.41}{kW}$ in 1973. Both use energy with less waste, and both bring in goods that are made elsewhere. China rose from $\qty{236}{W}$ in 1965 to $\qty{761}{W}$ in 1990 and $\qty{3.63}{kW}$ in 2025. It passed the United Kingdom in 2021.

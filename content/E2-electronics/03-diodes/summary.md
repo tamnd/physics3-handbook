@@ -14,6 +14,12 @@ title: Summary
 - The diodes of a smoothed rectifier conduct in short pulses near each peak, several times the load current. The pulses heat the transformer and put harmonics on the mains.
 - A phone charger rectifies the mains straight into a bulk capacitor at about $\qty{300}{V}$. It chops that at about $\qty{100}{kHz}$ through a small transformer of ferrite, and rectifies again with a fast diode. Feedback through an optocoupler holds the output at $\qty{5}{V}$.
 - The charger is small because a transformer needs turns times area in proportion to $1/(fB_0)$, about 330 times less at $\qty{100}{kHz}$ than at $\qty{50}{Hz}$. It is never opened, because its bulk capacitor can hold half a joule at more than $\qty{300}{V}$ after it is unplugged.
+- A Zener diode is made to break down at a low, chosen voltage, and it works there on purpose. In breakdown its dynamic resistance is a few tens of ohms. With a resistor in series it makes a simple reference. A BZX55C5V1 fed from $\qty{9.0}{V}$ through $\qty{680}{Ω}$ moves by about $\qty{50}{mV}$ when the battery falls by $\qty{1}{V}$.
+- Below about $\qty{5}{V}$ a junction breaks down by tunnelling, and above about $\qty{6}{V}$ by avalanche. The two change with the temperature in opposite ways, and near $\qty{5}{V}$ they nearly cancel.
+- An LED gives out light where electrons fill holes in its junction. Its curve is as steep as that of any diode, so it is fed with a current, most often through a resistor in series. On $\qty{5.0}{V}$, $\qty{330}{Ω}$ gives a red LED about $\qty{10}{mA}$, and the spread of its forward voltage then moves the current by only an eighth.
+- The forward voltage of an LED follows its colour, $eV_\mathrm{F} \approx hc/\lambda$ with $hc = \qty{1240}{eV nm}$, to within a few tenths of a volt. A red LED needs about $\qty{1.8}{V}$, a green one $\qty{2.4}{V}$ and a blue one at least $\qty{2.6}{V}$.
+- A photodiode held in reverse is a current source, with a current in proportion to the light: the BPW34 gives $\qty{75}{\mu A}$ in $\qty{1}{klx}$. A resistor turns the current into a voltage. Left open, the diode gives a voltage that grows only with the logarithm of the light.
+- In the lab a microcontroller sets the current through a diode and reads its voltage, from a few microamperes to $\qty{2}{mA}$. A straight line fitted to $\ln I_\mathrm{D}$ against $V_\mathrm{D}$ gives $n$ and $I_\mathrm{S}$. The simulated record gives $n = 2.04$ for the 1N4148 and $1.89$ for a red LED.
 
 ## Symbols
 
@@ -28,3 +34,7 @@ title: Summary
 | $r_\mathrm{d}$ | the dynamic resistance of a diode, $nV_\mathrm{T}/I_\mathrm{D}$ | @sec:dio-shockley |
 | $V_\mathrm{p}$ | the peak of the AC voltage that feeds a rectifier | @sec:dio-rectifiers |
 | $f_\mathrm{r}$ | the frequency of the peaks at the output of a rectifier | @sec:dio-rectifiers |
+| $V_\mathrm{Z}$ | the Zener voltage, the voltage of a Zener diode in breakdown | @sec:dio-zener-led |
+| $r_\mathrm{z}$ | the dynamic resistance of a Zener diode in breakdown | @sec:dio-zener-led |
+| $I_\mathrm{Z}$ | the reverse current through a Zener diode in breakdown | @sec:dio-zener-led |
+| $I_\mathrm{ph}$ | the current that light frees in a photodiode | @sec:dio-zener-led |

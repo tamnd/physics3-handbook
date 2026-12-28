@@ -86,9 +86,14 @@ phbFigure("tns-cut", (function () {
         out.push(arrow("line", "fill-ink head", qx, qy, px, py));
         if (Math.abs(p[0]) * KT >= 12) {
           // the name of sigma_n on the side towards the middle, that of tau on the side away from the traction
+          // unless that puts sigma_n on the normal and the angle at the middle: then by the head of its arrow, away from the traction
           var o = j === 0 ? e : n, sd = j === 0 ? -10 * sg : (m.sn > 0 ? -10 : 10);
-          out.push(tx("lab", qx + KT * p[0] * p[1][0] / 2 + sd * o[0], qy - KT * p[0] * p[1][1] / 2 - sd * o[1] + 4,
-            p[2]));
+          var lx = qx + KT * p[0] * p[1][0] / 2 + sd * o[0], ly = qy - KT * p[0] * p[1][1] / 2 - sd * o[1];
+          if (j === 0 && Math.hypot(lx - CX, ly - CY) < 32) {
+            var ps = p[0] > 0 ? 1 : -1;
+            lx = px + 7 * ps * n[0] - 8 * sg * e[0]; ly = py - 7 * ps * n[1] + 8 * sg * e[1];
+          }
+          out.push(tx("lab", lx, ly + 4, p[2]));
         }
       });
       out.push(arrow("force", "fill-a head", qx, qy, tx2, ty2));

@@ -1,0 +1,142 @@
+{
+  "runs": [
+    {
+      "Problem": "Misra1a",
+      "Method": "LM",
+      "Start": 1,
+      "Converged": true,
+      "Steps": 37,
+      "Refused": 32,
+      "Digits": 9.628264307335101,
+      "RSSDigits": 10.45075966293911,
+      "SdDigits": 9.517376383408394
+    },
+    {
+      "Problem": "Misra1a",
+      "Method": "GN",
+      "Start": 1,
+      "Converged": true,
+      "Steps": 8,
+      "Refused": 0,
+      "Digits": 10.48439641432108,
+      "RSSDigits": 10.451348896528255,
+      "SdDigits": 0
+    },
+    {
+      "Problem": "Misra1a",
+      "Method": "LM",
+      "Start": 2,
+      "Converged": true,
+      "Steps": 5,
+      "Refused": 0,
+      "Digits": 9.591674505126718,
+      "RSSDigits": 10.45151856900303,
+      "SdDigits": 9.269685556560207
+    },
+    {
+      "Problem": "Misra1a",
+      "Method": "GN",
+      "Start": 2,
+      "Converged": true,
+      "Steps": 5,
+      "Refused": 0,
+      "Digits": 11,
+      "RSSDigits": 10.45215954364604,
+      "SdDigits": 0
+    },
+    {
+      "Problem": "Thurber",
+      "Method": "LM",
+      "Start": 1,
+      "Converged": true,
+      "Steps": 40,
+      "Refused": 42,
+      "Digits": 7.424735987042775,
+      "RSSDigits": 11,
+      "SdDigits": 6.775905283601901
+    },
+    {
+      "Problem": "Thurber",
+      "Method": "GN",
+      "Start": 1,
+      "Converged": false,
+      "Steps": 1000,
+      "Refused": 0,
+      "Digits": 0,
+      "RSSDigits": 0,
+      "SdDigits": 0
+    },
+    {
+      "Problem": "Thurber",
+      "Method": "LM",
+      "Start": 2,
+      "Converged": true,
+      "Steps": 30,
+      "Refused": 31,
+      "Digits": 7.555696046345782,
+      "RSSDigits": 11,
+      "SdDigits": 6.90705256427103
+    },
+    {
+      "Problem": "Thurber",
+      "Method": "GN",
+      "Start": 2,
+      "Converged": true,
+      "Steps": 40,
+      "Refused": 0,
+      "Digits": 8.47092543913432,
+      "RSSDigits": 11,
+      "SdDigits": 0
+    },
+    {
+      "Problem": "MGH09",
+      "Method": "LM",
+      "Start": 1,
+      "Converged": true,
+      "Steps": 192,
+      "Refused": 193,
+      "Digits": 8.080531142600226,
+      "RSSDigits": 11,
+      "SdDigits": 8.175024953708036
+    },
+    {
+      "Problem": "MGH09",
+      "Method": "GN",
+      "Start": 1,
+      "Converged": false,
+      "Steps": 50,
+      "Refused": 0,
+      "Digits": 0,
+      "RSSDigits": 0,
+      "SdDigits": 0
+    },
+    {
+      "Problem": "MGH09",
+      "Method": "LM",
+      "Start": 2,
+      "Converged": true,
+      "Steps": 33,
+      "Refused": 35,
+      "Digits": 7.300516379353605,
+      "RSSDigits": 11,
+      "SdDigits": 7.412228663038268
+    },
+    {
+      "Problem": "MGH09",
+      "Method": "GN",
+      "Start": 2,
+      "Converged": true,
+      "Steps": 97,
+      "Refused": 0,
+      "Digits": 0,
+      "RSSDigits": 0.42276269911413034,
+      "SdDigits": 0
+    }
+  ],
+  "toys": 10000,
+  "events": 100,
+  "ml_pull_mean": 0.0242,
+  "ml_pull_sd": 1.0103,
+  "lm_pull_mean": -0.0039,
+  "lm_pull_sd": 1.0042
+}

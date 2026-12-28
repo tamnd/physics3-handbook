@@ -1,7 +1,7 @@
 ---
 title: Tenxơ Descartes
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/index.md
-source_hash: "15b8b4d2"
+source_hash: "366f674f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một chiếc điện thoại \qty{171}{g}, kích thước \qty{147.6}{mm} nhân
 
 Trên hai sợi chỉ, chu kì tỉ lệ với căn bậc hai của mômen quán tính $I$ quanh đường thẳng đứng. Với hai sợi chỉ dài $\ell$ cách nhau $d$, chu kì là $T = (4\pi/d)\sqrt{I\ell/(mg)}$, và bài thực hành của chương sẽ cho thấy vì sao. Như vậy bốn chu kì là bốn mômen quán tính. Coi điện thoại là một hộp đồng chất. Quanh cạnh dài, cạnh ngắn và bề dày của nó, các mômen quán tính là \qty{7.39e-5}{kg m^2}, \qty{3.11e-4}{kg m^2} và \qty{3.84e-4}{kg m^2}. Quanh đường chéo, mômen quán tính không phải trung bình của hai giá trị đầu, \qty{1.93e-4}{kg m^2}, mà là \qty{1.19e-4}{kg m^2}. Nó được tính từ một bảng chín số, tenxơ quán tính, theo một quy tắc dùng được cho mọi trục. Trong hệ trục dọc theo các cạnh của điện thoại, sáu trong chín số bằng không. Trong hệ trục đi theo đường chéo thì không như vậy, và chương này nói về việc một bảng như thế thay đổi ra sao khi các trục quay.
 
-Trước hết chương viết các vectơ và các tích của chúng bằng chỉ số, nhờ đó những đồng nhất thức dài trở nên ngắn gọn (@sec:tns-index). Sau đó chương quay các trục, tìm xem các thành phần của một vectơ và của một bảng thay đổi thế nào, và lấy quy tắc của bảng làm phép thử để nhận ra một tenxơ (@sec:tns-rotations). Tenxơ quán tính nối mômen động lượng với chuyển động quay, và cho thấy vì sao hai vectơ này không nhất thiết cùng hướng (@sec:tns-inertia). Tenxơ ứng suất cho lực trên một mặt cắt bất kì qua một vật chịu tải, từ vỏ lon nước ngọt đến con bu lông (@sec:tns-stress). Các tenxơ của tinh thể, những đại lượng không đổi khi các trục quay, và bài thực hành với chiếc điện thoại nằm ở nửa sau của chương.
+Trước hết chương viết các vectơ và các tích của chúng bằng chỉ số, nhờ đó những đồng nhất thức dài trở nên ngắn gọn (@sec:tns-index). Sau đó chương quay các trục, tìm xem các thành phần của một vectơ và của một bảng thay đổi thế nào, và lấy quy tắc của bảng làm phép thử để nhận ra một tenxơ (@sec:tns-rotations). Tenxơ quán tính nối mômen động lượng với chuyển động quay, và cho thấy vì sao hai vectơ này không nhất thiết cùng hướng (@sec:tns-inertia). Tenxơ ứng suất cho lực trên một mặt cắt bất kì qua một vật chịu tải, từ vỏ lon nước ngọt đến con bu lông (@sec:tns-stress). Trong một tinh thể, dòng nhiệt và điện trường không nhất thiết đi theo tác nhân đẩy chúng, và các bảng nối chúng cũng là tenxơ (@sec:tns-media). Ba con số dựng từ một tenxơ giữ nguyên trong mọi hệ trục, và chúng cho các giá trị chính mà không cần tìm góc trước (@sec:tns-invariants). Bài thực hành treo một chiếc điện thoại trên hai sợi chỉ và kiểm tra quy tắc biến đổi khi quay trục bằng bốn chu kì (@sec:tns-phone-lab). Chương kết thúc bằng những nhầm lẫn thường gặp khi làm việc với tenxơ.
 
 Math 3.0 cho các chứng minh. Tenxơ và đại số đứng sau nó có trong math3:A2, còn định lí nói rằng một bảng đối xứng có ba trục vuông góc với nhau có trong math3:A1. Ở đây mỗi tenxơ kết thúc bằng một chu kì, một lực hay một ứng suất mà bạn đo được.
 

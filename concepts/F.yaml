@@ -1254,19 +1254,21 @@
 - id: stationary-path
   term:
     en: stationary path
+    vi: đường đi dừng
   forms:
     en: [stationary paths]
-  home: F4/13-variations
+  home: F4/13-variations/01-var-functionals
   prerequisites: []
 - id: brachistochrone-curve
   term:
     en: brachistochrone
-  home: F4/13-variations
+    vi: đường đoản thời
+  home: F4/13-variations/03-var-brachistochrone
   prerequisites: [stationary-path]
 - id: fermat-principle
   term:
     en: Fermat's principle
-  home: F4/13-variations
+  home: F4/13-variations/05-var-fermat
   prerequisites: [stationary-path]
 
 # F5 Computational Physics
@@ -1383,3 +1385,23 @@
     en: [pull distributions]
   home: F6/02-likelihood/06-lik-toys
   prerequisites: [likelihood-interval, coverage-probability]
+- id: nonlinear-fit
+  term:
+    en: nonlinear fit
+    vi: phép khớp phi tuyến
+  forms:
+    en: [nonlinear fits]
+  home: F6/03-fitting-nonlinear-models/01-nlf-models
+  prerequisites: [weighted-least-squares-fit, maximum-likelihood-estimate]
+- id: levenberg-marquardt-method
+  term:
+    en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+  home: F6/03-fitting-nonlinear-models/02-nlf-gauss-newton
+  prerequisites: [nonlinear-fit]
+- id: curvature-covariance
+  term:
+    en: covariance from the curvature
+    vi: hiệp phương sai từ độ cong
+  home: F6/03-fitting-nonlinear-models/03-nlf-covariance
+  prerequisites: [nonlinear-fit, likelihood-interval, covariance-matrix-of-estimates]

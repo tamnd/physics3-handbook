@@ -1,0 +1,68 @@
+# F4, chapter 13, fig:var-chain. A chain hangs from two nails as a catenary (eq:var-catenary). The reader sets its
+# length, the distance between the nails and the height of the right nail above the left one; the model finds a, the
+# sag below the lower nail, and the sag of a parabola of the same length through both nails. At the start, 2.0 m
+# between nails 1.5 m apart at one height, it is ex:var-chain: a = 0.555 m, the sag 0.589 m, the parabola 0.600 m.
+inputs:
+  - key: len
+    label:
+      en: "Length of the chain (m)"
+      vi: "Chiều dài dây xích (m)"
+    min: 1.6
+    max: 2.6
+    step: 0.01
+    start: 2
+  - key: span
+    label:
+      en: "Distance between the nails (m)"
+      vi: "Khoảng cách giữa hai cái đinh (m)"
+    min: 0.6
+    max: 1.5
+    step: 0.01
+    start: 1.5
+  - key: h
+    label:
+      en: "Height of the right nail above the left (m)"
+      vi: "Độ cao của đinh bên phải so với đinh bên trái (m)"
+    min: -0.4
+    max: 0.4
+    step: 0.01
+    start: 0
+readout:
+  - key: a
+    label:
+      en: "<var>a</var>"
+      vi: "<var>a</var>"
+    unit: "m"
+    digits: 3
+  - key: sag
+    label:
+      en: "sag of the chain"
+      vi: "độ võng của dây xích"
+    unit: "m"
+    digits: 3
+  - key: psag
+    label:
+      en: "sag of the parabola"
+      vi: "độ võng của parabol"
+    unit: "m"
+    digits: 3
+say:
+  level:
+    en: "Computed from the catenary a cosh(x/a). The chain sags {sag} m below the nails. A parabola of the same length sags {psag} m: it is flatter near the nails and hangs lower in the middle."
+    vi: "Tính từ đường dây xích a cosh(x/a). Dây xích võng {sag} m dưới hai cái đinh. Một parabol cùng chiều dài võng {psag} m: nó thoải hơn ở gần đinh và chùng xuống thấp hơn ở giữa."
+  uneven:
+    en: "Computed from the catenary through both nails. The lowest point is {sag} m below the lower nail and moves toward it. A parabola of the same length gives {psag} m."
+    vi: "Tính từ đường dây xích đi qua hai cái đinh. Điểm thấp nhất nằm dưới đinh thấp hơn {sag} m và dịch về phía đinh ấy. Một parabol cùng chiều dài cho {psag} m."
+# The start is ex:var-chain. A longer chain on nails 0.6 m apart, with the right nail 0.4 m lower or higher, gives
+# the same curve turned round; a chain 1.6 m long on nails 1.5 m apart, 0.4 m different in height, is nearly tight.
+checks:
+  - in: {}
+    out: {a: 0.5550417923081505, sag: 0.5886676949344116, psag: 0.5995963123695862, say: level}
+  - in: {len: 2.6, span: 0.6, h: -0.4}
+    out: {a: 0.08926099409303263, sag: 1.013873947956062, psag: 1.0397660839244312, say: uneven}
+  - in: {len: 2.6, span: 0.6, h: 0.4}
+    out: {a: 0.08926099409303263, sag: 1.0138739479560628, psag: 1.0397660839244305, say: uneven}
+  - in: {len: 1.6, span: 1.5, h: 0.4}
+    out: {a: 1.6989999101025017, sag: 0.029481549707313537, psag: 0.031454245867791004, say: uneven}
+  - in: {len: 2.6, span: 1.5, h: 0}
+    out: {a: 0.39169979787599335, sag: 0.966029457777023, psag: 0.990197210627051, say: level}

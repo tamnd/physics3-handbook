@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-The exercises follow the sections of the chapter, from the curve of one diode to the inside of a charger. Where a problem needs the 1N4148, use the readings of @fig:dio-curve or the fitted law of @fig:dio-log-curve.
+The exercises follow the sections of the chapter, from the curve of one diode to the inside of a charger, the LED and the lab. Where a problem needs the 1N4148, use the readings of @fig:dio-curve or the fitted law of @fig:dio-log-curve.
 
 ## A valve for current
 
@@ -63,3 +63,32 @@ The bulk capacitor of the charger of @sec:dio-charger, $\qty{10}{\mu F}$, also c
 ::: exercise exr:dio-charger-losses {level=1 kind=computation}
 A charger gives $\qty{10}{W}$ and turns 88 percent of its input into output. (a) Find its input and the power it loses. (b) Its output diode is a Schottky diode that takes $\qty{0.80}{W}$. A transistor that takes $\qty{0.04}{W}$ replaces it. Find the new efficiency, if nothing else changes. (c) Where does the lost power go, and why does it matter for a charger in a closed box of plastic?
 :::
+
+## Zeners, LEDs and photodiodes
+
+::: exercise exr:dio-led-battery {level=1 kind=computation}
+A red TLDR5800 is to glow at $\qty{10}{mA}$ on two AA cells in series, $\qty{3.0}{V}$. (a) Find the series resistor, taking $\qty{1.8}{V}$ for the LED. (b) The cells run down to $\qty{2.4}{V}$. Find the current then. (c) Find the current on $\qty{3.0}{V}$ for an LED at the top of its spread, $\qty{2.2}{V}$. Compare with @ex:dio-led-resistor on $\qty{5.0}{V}$, and say why a larger supply keeps the current steadier.
+:::
+
+::: exercise exr:dio-zener-design {level=2 kind=context}
+A sensor needs $\qty{5.1}{V}$ at up to $\qty{2.0}{mA}$. A BZX55C5V1 gives it from a $\qty{9}{V}$ battery, which falls from $\qty{9.6}{V}$ when fresh to $\qty{7.0}{V}$ when nearly flat. The diode should keep at least $\qty{3.0}{mA}$, well past its bend. (a) Find the largest series resistor that does so at $\qty{7.0}{V}$ and full load, and choose a common value. (b) With that resistor, find the largest power in the diode, and the current that the battery gives. (c) By how much does the output change between no load and full load, with $r_\mathrm{z} = \qty{35}{Ω}$? (d) The battery gives about $\qty{600}{mA h}$ at such currents (@fig:ckt-capacity). How long does it last? Why is a Zener reference a poor choice for a sensor that sleeps most of the time?
+:::
+
+::: exercise exr:dio-led-colour {level=2 kind=data}
+Three LEDs from the data sheets of this chapter [@vishay2015redled; @vishay2023greenled]: the red TLDR5800 at $\qty{648}{nm}$ with $\qty{1.8}{V}$, the red TLHR4400 near $\qty{620}{nm}$ with $\qty{2.0}{V}$, and the green TLHG4400 at $\qty{565}{nm}$ with $\qty{2.4}{V}$, each at $\qty{20}{mA}$. (a) For each, find $hc/(e\lambda)$ and the difference $V_\mathrm{F} - hc/(e\lambda)$. (b) Within how much does @eq:dio-colour hold for these three? (c) A yellow LED gives light near $\qty{590}{nm}$. Estimate its forward voltage.
+:::
+
+::: exercise exr:dio-photodiode-voc {level=3 kind=derivation}
+(a) A photodiode in light that frees the current $I_\mathrm{ph}$ has nothing joined to it. Use @eq:dio-shockley with $n = 1$ to show that its voltage is $V_\mathrm{oc} = V_\mathrm{T}\ln(I_\mathrm{ph}/I_\mathrm{S} + 1)$. Show that each factor of ten in the light adds $\qty{59}{mV}$ once $I_\mathrm{ph} \gg I_\mathrm{S}$. (b) The BPW34 gives $\qty{350}{mV}$ at $\qty{47}{\mu A}$ [@vishay2011bpw34]. Find $I_\mathrm{S}$, and $V_\mathrm{oc}$ at $\qty{10}{lx}$ and at $\qty{10}{klx}$ of lamp light, with $\qty{75}{\mu A}$ for each klx. (c) The same $\qty{47}{\mu A}$ is given for $\qty{1}{mW}$ on each square centimetre at $\qty{950}{nm}$, on the window of $\qty{7.5}{mm^2}$. Find the current for each watt of light, and the fraction of the photons that give an electron.
+:::
+
+## Lab: the curve of a diode
+
+::: exercise exr:dio-lab-resolution {level=2 kind=estimation}
+In @lab:dio-iv one step of an input is $\qty{4.83}{mV}$. (a) A single pair of readings gives $V_\mathrm{A} - V_\mathrm{D} = \qty{33}{mV}$ with $R = \qty{10}{kΩ}$. Find the current, and its relative error if each reading may be off by half a step. (b) What error in voltage along the curve does that error of the current stand for, with $n = 2.0$? (c) The mean of 100 readings is good to about $\qty{1.5}{mV}$. Do (a) and (b) again. (d) Why does the lab drop the lines with $V_\mathrm{A} - V_\mathrm{D}$ below $\qty{20}{mV}$?
+:::
+
+::: exercise exr:dio-lab-fit {level=2 kind=data}
+Four lines of the sample record of the 1N4148 in @lab:dio-iv give $(V_\mathrm{D}, I)$ = $(\qty{0.311}{V}, \qty{3.3}{\mu A})$, $(\qty{0.429}{V}, \qty{30.2}{\mu A})$, $(\qty{0.548}{V}, \qty{300}{\mu A})$ and $(\qty{0.650}{V}, \qty{1999}{\mu A})$. (a) Find $n$ from the first and the third line, and from the second and the fourth, at $\qty{25}{°C}$. (b) Find $I_\mathrm{S}$ from the third line. (c) The room was at $\qty{30}{°C}$, not $\qty{25}{°C}$. Find $n$ again. (d) The supply was $\qty{5.00}{V}$, not the $\qty{4.95}{V}$ used to turn the readings into volts. What does that do to $n$, and to the currents?
+:::
+
