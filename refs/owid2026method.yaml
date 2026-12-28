@@ -1,0 +1,10 @@
+key: owid2026method
+type: web
+authors: [Hannah Ritchie, Pablo Rosado]
+title: How primary energy is measured has changed across our charts
+publisher: Our World in Data
+year: 2026
+url: https://ourworldindata.org/primary-energy-measurement-change
+accessed: 2026-12-28
+open: true
+note: The note of 7 August 2026 on the move from the substitution method to the physical energy content method. Wind, solar and hydro now count by the electricity they make; nuclear counts by the heat of the reactor, at an efficiency near 33 percent. B2 Chapter 1, Section 3, follows it.

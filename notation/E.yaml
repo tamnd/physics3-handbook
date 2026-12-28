@@ -682,3 +682,27 @@ symbols:
     concept: ripple-voltage
     volume: E2/03-diodes
     local: true
+  - latex: 'V_\mathrm{Z}'
+    macro: ""
+    meaning: Zener voltage
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'r_\mathrm{z}'
+    macro: ""
+    meaning: dynamic resistance of a Zener diode
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'I_\mathrm{Z}'
+    macro: ""
+    meaning: current through a Zener diode
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'I_\mathrm{ph}'
+    macro: ""
+    meaning: current that light frees in a photodiode
+    concept: photodiode
+    volume: E2/03-diodes
+    local: true

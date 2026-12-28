@@ -1,0 +1,43 @@
+# Q1, chapter 12, fig:wpk-sum-waves. You set the number n of plane waves, 1 to 15, at the wave numbers kbar + (j - (n - 1)/2) dk
+# with kbar = 10 dk and the sizes min(j + 1, n - j), which fall off from the middle as in the still (1, 1 for two
+# waves, 1, 2, 3, 2, 1 for five). The model gives w, the full width at half height of the central burst of the
+# envelope, in units of L = 2 pi/dk (null for one wave). Checks: two waves have the envelope |cos(pi x/L)|, half at
+# x/L = 1/3, so w = 2/3; three waves have the envelope (1 + cos(2 pi x/L))/2, half at x/L = 1/4, so w = 1/2.
+inputs:
+  - key: n
+    label:
+      en: "Number of waves, <var>n</var>"
+      vi: "Số sóng, <var>n</var>"
+    min: 1
+    max: 15
+    step: 1
+    start: 5
+readout:
+  - key: w
+    label:
+      en: "Width of a burst at half height"
+      vi: "Bề rộng của một bó sóng ở nửa chiều cao"
+    unit: "2π/δk"
+    digits: 3
+say:
+  plane:
+    en: "One wave has the same size everywhere. Its density is flat, so it says nothing about where the particle is."
+    vi: "Một sóng có cùng độ lớn ở mọi nơi. Mật độ của nó phẳng, nên nó không cho biết hạt ở đâu."
+  beats:
+    en: "Two waves make beats. Each swelling is {w} × 2π/δk wide at half height, and the swellings repeat every 2π/δk."
+    vi: "Hai sóng tạo ra phách. Mỗi chỗ phình rộng {w} × 2π/δk ở nửa chiều cao, và các chỗ phình lặp lại sau mỗi 2π/δk."
+  bursts:
+    en: "More waves make narrower bursts, now {w} × 2π/δk wide at half height. They still repeat every 2π/δk, where all the waves come back in step."
+    vi: "Càng thêm sóng, các bó sóng càng hẹp, nay rộng {w} × 2π/δk ở nửa chiều cao. Chúng vẫn lặp lại sau mỗi 2π/δk, nơi mọi sóng lại cùng pha."
+checks:
+  # the start: five waves of the still
+  - in: {}
+    out: {n: 5, w: 0.3105474148736762, say: bursts}
+  - in: {n: 1}
+    out: {w: null, say: plane}
+  - in: {n: 2}
+    out: {w: 0.6666666666666667, say: beats}
+  - in: {n: 3}
+    out: {w: 0.5, say: bursts}
+  - in: {n: 15}
+    out: {w: 0.1114908365502465, say: bursts}

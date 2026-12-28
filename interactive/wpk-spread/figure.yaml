@@ -1,0 +1,66 @@
+# Q1, chapter 12, fig:wpk-spreading. You pick a body (1 an electron, 2 a neutron, 3 a grain of dust of 1e-15 kg), the
+# starting width sigma0 as log10 of sigma0 in metres, and the time t in units of tau. The model uses
+# eq:wpk-spreading: tau = 2 m sigma0^2/hbar, lgtau = log10 of tau in seconds, wr = sigma/sigma0 = sqrt(1 + (t/tau)^2),
+# and t2 = sqrt(3) tau, eq:wpk-doubling. Checks: ex:wpk-doubling, an electron with 0.10 nm (tau = 1.73e-16 s,
+# t2 = 3.0e-16 s) and a grain with 1.0 micrometre (tau = 1.90e7 s, t2 = 3.28e7 s); at 3 tau the width is sqrt(10).
+inputs:
+  - key: kind
+    label:
+      en: "Body: 1 electron, 2 neutron, 3 grain of 10<sup>−15</sup> kg"
+      vi: "Vật: 1 electron, 2 neutron, 3 hạt bụi 10<sup>−15</sup> kg"
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: lgs
+    label:
+      en: "Starting width, log<sub>10</sub> of <var>σ</var><sub>0</sub> in metres"
+      vi: "Bề rộng lúc đầu, log<sub>10</sub> của <var>σ</var><sub>0</sub> tính bằng mét"
+    min: -11
+    max: -5
+    step: 0.1
+    start: -10
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>τ</var>"
+      vi: "Thời gian, <var>t</var>/<var>τ</var>"
+    min: 0
+    max: 4
+    step: 0.05
+    start: 1
+readout:
+  - key: lgtau
+    label:
+      en: "log<sub>10</sub> of <var>τ</var> in seconds"
+      vi: "log<sub>10</sub> của <var>τ</var> tính bằng giây"
+    digits: 2
+  - key: wr
+    label: "<var>σ</var>/<var>σ</var><sub>0</sub>"
+    digits: 3
+say:
+  start:
+    en: "At t = 0 the packet has its least width, and Δx Δp = ħ/2."
+    vi: "Tại t = 0 bó sóng hẹp nhất, và Δx Δp = ħ/2."
+  early:
+    en: "The packet is {wr} times as wide as at the start. It doubles at t = 1.73 τ."
+    vi: "Bó sóng rộng gấp {wr} lần lúc đầu. Nó rộng gấp đôi khi t = 1,73 τ."
+  doubled:
+    en: "The packet is {wr} times as wide as at the start. Late on, its width grows in proportion to t, as Δp t/m."
+    vi: "Bó sóng rộng gấp {wr} lần lúc đầu. Về sau, bề rộng tăng tỉ lệ với t, bằng Δp t/m."
+checks:
+  # the start: the electron of ex:wpk-doubling at t = tau
+  - in: {}
+    out: {tau: 1.727598550815435e-16, lgtau: -15.762557168929426, wr: 1.4142135623730951, t2: 2.992288465094696e-16, say: early}
+  - in: {t: 0}
+    out: {wr: 1, say: start}
+  # the grain of ex:wpk-doubling, at 3 tau: sqrt(10) = 3.16
+  - in: {kind: 3, lgs: -6, t: 3}
+    out: {tau: 18965043.136554826, t2: 32848418.280248377, wr: 3.1622776601683795, say: doubled}
+  - in: {kind: 2, lgs: -11, t: 4}
+    out: {tau: 3.176507229872235e-15, wr: 4.123105625617661, say: doubled}
+  - in: {kind: 3, lgs: -5, t: 0.5}
+    out: {lgtau: 9.277953834855651, wr: 1.118033988749895, say: early}
+  - in: {t: 1.7}
+    out: {wr: 1.972308292331602, say: early}
+  - in: {t: 1.75}
+    out: {wr: 2.0155644370746373, say: doubled}

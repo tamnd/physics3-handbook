@@ -1,0 +1,28 @@
+code: B2
+title: Energy and Environmental Physics
+description: >-
+  This volume asks how much energy one person uses and where it comes from, and it answers with numbers that you can check. You turn the energy of a country into watts per person and compare Vietnam with the world. You balance the sunlight that the Earth takes in against the infrared that it sends out, find why the planet is not frozen, and see how a gas that is four molecules in ten thousand of the air changes the balance. Then you meet the limit of each main way of making electricity: Carnot for a power station, Betz for a wind turbine, Shockley and Queisser for a solar cell. You find why a heat pump moves more heat than the electricity it uses, how a battery or a lake on a hill keeps energy for the night, why the grid must match supply and demand every second, how much energy a car, a train and a plane need, and where the smoke of a city goes. At the end you build an energy budget for your home and for your country, each line with its source and its physical limit. The heat comes from T1 and the circuits from E1, and both are used here, not taught again. Every lab has a box with its safety rules, and no lab touches the mains.
+slug: energy-and-environmental-physics
+level: undergraduate
+year: 2
+budget: 580
+# The budget of the plan, docs/plan/volumes/B2.md: chapters of 480 pages and an apparatus of 100 pages, against the 380 pages of the roadmap. B1 measured 636 pages against a roadmap of 300, so the plan starts from the measured density of the shelf. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [T1, E1]
+math3: []
+units: SI
+status: draft
+# lean_lib: B2 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-energy-in-numbers
+  - 02-the-earths-energy-balance
+  - 03-the-greenhouse-effect
+  - 04-heat-engines-and-power-plants
+  - 05-heat-pumps-and-buildings
+  - 06-solar-energy
+  - 07-wind-and-water
+  - 08-storage
+  - 09-nuclear-energy-first-look
+  - 10-the-electric-grid
+  - 11-transport
+  - 12-pollution-and-its-spread
+  - 13-scenarios
