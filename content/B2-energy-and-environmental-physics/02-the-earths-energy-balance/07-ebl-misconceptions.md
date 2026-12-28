@@ -21,7 +21,7 @@ The energy balance of the Earth looks simple, and a few wrong ideas about it are
 :::
 
 ::: misconception mis:ebl-nearer-hotter (A planet nearer the Sun is always hotter at its surface)
-"Mercury is nearest the Sun, so it must be the hottest planet." The surface of Venus is at $\qty{737}{K}$, while the mean of Mercury is near $\qty{440}{K}$. Venus even has a lower emission temperature than the Earth, $\qty{226.6}{K}$ against $\qty{255.4}{K}$, because its clouds send back most of the sunlight. Its thick air of carbon dioxide then holds the surface $\qty{510}{K}$ above that (@sec:ebl-planets).
+"Mercury is nearest the Sun, so it must be the hottest planet." The surface of Venus is at $\qty{737}{K}$, by day and by night. Even the hottest side of Mercury, at its nearest to the Sun, reaches only $\qty{725}{K}$. Venus even has a lower emission temperature than the Earth, $\qty{226.6}{K}$ against $\qty{255.4}{K}$, because its clouds send back most of the sunlight. Its thick air of carbon dioxide then holds the surface $\qty{510}{K}$ above that (@sec:ebl-planets).
 :::
 
 ::: misconception mis:ebl-in-balance (The energy of the Earth is in balance today)

@@ -1,7 +1,7 @@
 ---
 title: Ánh nắng tới Trái Đất
 source: content/B2-energy-and-environmental-physics/02-the-earths-energy-balance/01-ebl-sunlight.md
-source_hash: "badfc067"
+source_hash: "8f87135d"
 translator: agent
 reviewed_by: ""
 ---

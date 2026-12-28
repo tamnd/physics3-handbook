@@ -7,7 +7,7 @@ The sunlight of this chapter so far comes from radiometers in space. In this lab
 ::: lab lab:ebl-black-can (Sunlight on a black can) {kind=home kit=maker}
 *Goal.* Find the flux of direct sunlight at the ground from the warming of a black can of water in the sun. Repeat it at five heights of the Sun, and extrapolate the flux to a path with no air.
 
-*Kit.* Two empty drink cans of $\qty{330}{mL}$, painted matt black. A measuring jug, and water from the tap. Two waterproof DS18B20 probes on an Arduino or an ESP32, as in the labs of T1, with a laptop or a phone to log. Tape and a lump of putty. Two blocks of foam plastic about $\qty{10}{cm}$ wide. A sheet of card to make shade, a ruler of $\qty{30}{cm}$ and a set square.
+*Kit.* Two empty drink cans of $\qty{330}{mL}$, painted matt black. A measuring jug, and water from the tap. Two waterproof DS18B20 probes on an Arduino or an ESP32, as in the labs of T1, with a laptop or a phone to log. Tape and a lump of putty. Two blocks of foam plastic about $\qty{10}{cm}$ wide. A sheet of card to make shade, a ruler of $\qty{30}{cm}$, a set square and a tape measure of at least $\qty{1}{m}$.
 
 ::: safety
 Never look at the Sun, not even through a phone or a camera; read its height from a shadow. Paint the cans outdoors, with an adult, and let them dry for a day. Work in a hat, drink water, and wait in the shade between runs. The noon sun burns skin fast. Keep the board, the cable and the laptop dry and out of the sun, and power the board from a battery pack or a laptop, never from the mains outdoors.
@@ -15,12 +15,12 @@ Never look at the Sun, not even through a phone or a camera; read its height fro
 
 *Method.* @fig:ebl-lab-kit shows the set-up.
 
-1. *The cans.* Put $\qty{330}{mL}$ of water in each can, so that each holds $\qty{0.330}{kg}$. Push a probe through the opening until its tip is in the middle of the water. Seal the opening around the cable with putty and tape.
-2. *The place.* Lay each can on its side on a block of foam, with the opening up, on open ground away from walls. Stand the card so that its shadow covers the second can and its block. Leave both cans in the shade for 10 minutes, so that they start at the same temperature.
-3. *The angle.* Stand the ruler upright on level ground with the set square, and measure its shadow. The height $e$ of the Sun above the horizon follows from $\tan e = \qty{30}{cm}/\text{shadow}$.
+1. *The cans.* Keep one jug of water in the shade. Before each run, fill both cans from it with $\qty{330}{mL}$ each, so that each holds $\qty{0.330}{kg}$ and both start at the same temperature. Push a probe through the opening until its tip is in the middle of the water. Seal the opening around the cable with putty and tape. Before you go out, hold each can on its side over a sink for a minute to test the seal for leaks.
+2. *The place.* Lay each can on its side on a block of foam, on open ground away from walls. Turn the can so that the opening is at the top of the lid. Stand the card so that its shadow covers the second can and its block.
+3. *The angle.* Stand the ruler upright on level ground with the set square, and measure its shadow with the tape measure. At 7:00 the shadow is almost a metre long. The height $e$ of the Sun above the horizon follows from $\tan e = \qty{30}{cm}/\text{shadow}$.
 4. *The aim.* Turn the can in the sun so that its axis lies square to the shadow of the ruler. The Sun then sees the can as a rectangle of the diameter times the length, $d \times h$, at any height.
 5. *The run.* Log both probes every 10 s for 15 minutes. Rock each can gently once a minute to stir the water. Measure the shadow of the ruler again at the end, and take the mean of the two heights.
-6. *The day.* Repeat steps 2 to 5 at five times of one clear day, for example at 7:00, 8:00, 9:00, 10:00 and 12:00 by the Sun.
+6. *The day.* After a run the can in the sun is about $\qty{4.5}{K}$ warmer than at the start, and the shade cools it only over more than an hour. So empty both cans and refill them from the jug before each run. Repeat steps 1 to 5 at five times of one clear day, for example at 7:00, 8:00, 9:00, 10:00 and 12:00 by the Sun.
 
 ::: figure fig:ebl-lab-kit {fig=b2-02-lab-kit width=0.95}
 The set-up of @lab:ebl-black-can, to scale. Two black cans of $\qty{330}{mL}$, $\qty{66}{mm}$ across and $\qty{115}{mm}$ long, lie on blocks of foam with a probe in each. They are seen end on, with their axes square to the page. The card shades the right can. A ruler of $\qty{30}{cm}$ casts the shadow that gives the height $e$ of the Sun. The rays are drawn for $e = \qty{45}{°}$.

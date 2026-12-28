@@ -1,7 +1,7 @@
 ---
 title: Cân bằng bức xạ
 source: content/B2-energy-and-environmental-physics/02-the-earths-energy-balance/03-ebl-balance.md
-source_hash: "62521a9a"
+source_hash: "e34a4c4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ $$ T_\text{ss} = \left( \frac{\qty{1361}{W/m^2} \times 0.89}{\qty{5.670e-8}{W/(m
 
 Mô hình sai đối với trung bình của $T$. Với ban đêm ở độ không tuyệt đối, nó cho trung bình $\qty{164.3}{K}$ ở xích đạo, trong khi số đo là $\qty{217.0}{K}$. Mặt đất thật tích nhiệt vào ban ngày và toả ra vào ban đêm, nhờ đó đêm giữ ở gần $\qty{100}{K}$. Nhiệt dung làm trung bình của $T$ thay đổi nhiều, còn trung bình của $T^4$ thì ít. Với cả Mặt Trăng, @eq:ebl-te với $\alpha = 0{,}11$ cho $T_\mathrm{e} = \qty{270.3}{K}$. Thế nhưng nhiệt độ trung bình ở xích đạo của nó chỉ là $\qty{217.0}{K}$, và hai cực còn lạnh hơn nữa. Một hành tinh có đại dương và khí quyển mang nhiệt sang phía đêm sẽ có nhiệt độ trung bình gần với $T_\mathrm{e}$ của nó hơn.
 
-Đến đây có thể trả lời câu hỏi ở phần mở đầu chương. Một Trái Đất không có khí quyển cũng sẽ không có mây, nên suất phản chiếu của nó gần bằng của mặt đất, 0,125. Khi đó @eq:ebl-te cho $T_\mathrm{e} = \qty{269.2}{K}$, tức $-\qty{4.0}{°C}$. Với ngày nóng và đêm lạnh như Mặt Trăng, nhiệt độ trung bình của nó còn thấp hơn nữa. Trái Đất thật, có khí quyển, có nhiệt độ bề mặt trung bình gần $\qty{288}{K}$. Chương 3 giải thích khoảng chênh lệch đó.
+Đến đây có thể trả lời câu hỏi ở phần mở đầu chương. Một Trái Đất không có khí quyển cũng sẽ không có mây, nên suất phản chiếu của nó gần bằng của mặt đất, 0,125. Khi đó @eq:ebl-te cho $T_\mathrm{e} = \qty{269.2}{K}$, tức $-\qty{4.0}{°C}$. Với ngày nóng và đêm lạnh như Mặt Trăng, nhiệt độ trung bình của nó còn thấp hơn nữa. Trái Đất thật, có khí quyển, có nhiệt độ bề mặt trung bình gần $\qty{288}{K}$ [@williams2024earth]. @sec:ebl-planets so sánh nó với các hành tinh khác, và Chương 3 giải thích khoảng chênh lệch đó.
 
 ## Cân bằng cho cả Trái Đất, không cho từng nơi
 

@@ -34,6 +34,7 @@ Let the absorbed sunlight rise by a step $\Delta F$, and write $\Delta T = T - T
 $$ T(t) = T_\infty + (T_0 - T_\infty)\,e^{-t/\tau} , \qquad \tau = \frac{c_\mathrm{a}}{\lambda_\mathrm{c}} . $$ {#eq:ebl-relax}
 The relaxation time $\tau$ is the time to close 63 percent of the way, since $1 - e^{-1} = 0.63$. For the mixed layer of $\qty{70}{m}$,
 $$ \tau = \frac{\qty{2.93e8}{J/(m^2 K)}}{\qty{3.78}{W/(m^2 K)}} = \qty{7.75e7}{s} = \qty{2.46}{yr} . $$
+@fig:ebl-step shows how the planet closes the gap after a step of $\qty{1}{W/m^2}$.
 
 ::: figure fig:ebl-step {fig=b2-02-step width=0.9 interactive=ebl-relax}
 The warming of a model planet after the absorbed sunlight rises by a step of $\qty{1}{W/m^2}$ at $t = 0$, by @eq:ebl-relax. The mixed layer is $\qty{70}{m}$ deep and $\lambda_\mathrm{c} = \qty{3.78}{W/(m^2 K)}$, so $\tau = \qty{2.46}{yr}$. The dashed line is the end, $\qty{0.265}{K}$ above the start. The dotted lines mark 63 percent of the way at $t = \tau$. The thin line from the origin has the first slope, $\Delta F/c_\mathrm{a}$. In the moving figure sliders set the depth of the mixed layer and the step $\Delta F$.
@@ -65,14 +66,14 @@ Over 2001 to 2022 the mean was $\qty{1.05}{W/m^2}$, and every year was above zer
 The net flux into the Earth at the top of the air, sunlight in less sunlight and infrared out, from CERES for March 2000 to October 2023 [@loeb2018]. The upper graph gives each month. The lower graph gives the mean over the 12 months that end with each month, on a larger scale. The dashed lines mark the mean of 2001 to 2022, $\qty{1.05}{W/m^2}$.
 :::
 
-The radiometers of CERES see the changes of $F_\text{net}$ well, but not its size. The record ties its mean to the heat stored by the ocean, which floats measure as they dive and rise [@ceres2026dqs]. Two methods, one in space and one in the sea, thus agree on a gap of about $\qty{1}{W/m^2}$.
+The radiometers of CERES see the changes of $F_\text{net}$ well, but not its size. The record ties its mean to the heat stored by the ocean, which floats measure as they dive and rise [@ceres2026dqs]. So the size of the gap, about $\qty{1}{W/m^2}$, comes from the ocean, and its changes from month to month come from CERES.
 
 ## Where the heat goes
 
-Von Schuckmann and her colleagues added up the heat stored by the ocean, the land, the ice and the air [@vonschuckmann2023]. From 1971 to 2020 the Earth gained $\qty{381}{ZJ}$, with an error of $\qty{61}{ZJ}$. A zettajoule is $\qty{1e21}{J}$. Spread over the surface of $\qty{5.10e14}{m^2}$ and the 50 years, that is an imbalance of $\qty{0.47}{W/m^2}$. The paper gives $\qty{0.48}{W/m^2}$, with an error of $\qty{0.1}{W/m^2}$. For 2006 to 2020 they found $\qty{0.76}{W/m^2}$, closer to the CERES record. @fig:ebl-heat-store shows where the heat went.
+Von Schuckmann and colleagues added up the heat stored by the ocean, the land, the ice and the air [@vonschuckmann2023]. From 1971 to 2020 the Earth gained $\qty{381}{ZJ}$, with an error of $\qty{61}{ZJ}$. A zettajoule is $\qty{1e21}{J}$. Spread over the surface of $\qty{5.10e14}{m^2}$ and the 50 years, that is an imbalance of $\qty{0.47}{W/m^2}$. The paper gives $\qty{0.48}{W/m^2}$, with an error of $\qty{0.1}{W/m^2}$. For 2006 to 2020 they found $\qty{0.76}{W/m^2}$, closer to the CERES record. @fig:ebl-heat-store shows where the heat went.
 
 ::: figure fig:ebl-heat-store {fig=b2-02-heat-store width=0.85}
-Where the energy gained by the Earth from 1971 to 2020 went, $\qty{381}{ZJ}$ in all, from the shares of von Schuckmann and others [@vonschuckmann2023]. The ocean took 89 percent, the land 6 percent, the melting of ice 4 percent and the air 1 percent.
+Where the energy gained by the Earth from 1971 to 2020 went, $\qty{381}{ZJ}$ in all, from the shares of von Schuckmann and colleagues [@vonschuckmann2023]. The ocean took 89 percent, the land 6 percent, the melting of ice 4 percent and the air 1 percent.
 :::
 
 The ocean took $0.89 \times \qty{381}{ZJ} = \qty{339}{ZJ}$. The air took only 1 percent, $\qty{3.8}{ZJ}$. Yet that small share warms the whole air by $\qty{3.8e21}{J}/(\qty{5.1e18}{kg} \times \qty{1004}{J/(kg K)}) = \qty{0.74}{K}$. The ocean, with $\qty{1.4e21}{kg}$ of water [@williams2024earth], warms far less for each joule. So the thermometers in the air show the warming first, while the ocean stores almost all of it.

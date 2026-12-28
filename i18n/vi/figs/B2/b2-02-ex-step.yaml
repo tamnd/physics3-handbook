@@ -1,4 +1,4 @@
 # The labels of figs/B2/b2-02-ex-step.py in Vietnamese.
-'$t\;(\mathrm{\mathrm{yr}})$': '$t\;(\text{năm})$'
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
 ? 'A graph of the warming in kelvin, from 0 to 1.5, against the time in years from 0 to 35, on a fine grid of 1 year by 0.05 K. A curve rises from the origin, fast at first and then more slowly, and levels off near 1.25 K by the end.'
 : 'Một đồ thị độ tăng nhiệt độ theo kelvin, từ 0 đến 1,5, theo thời gian tính bằng năm từ 0 đến 35, trên một lưới mịn 1 năm nhân 0,05 K. Một đường cong đi lên từ gốc toạ độ, lúc đầu nhanh rồi chậm dần, và gần như nằm ngang quanh 1,25 K ở cuối.'

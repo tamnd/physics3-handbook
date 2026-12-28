@@ -14,11 +14,11 @@ title: Notes
 
 - **The physics of the balance.** Pierrehumbert treats the energy balance of the Earth and the other planets, the emission temperature and the insolation by latitude and season [@pierrehumbert2010]. It needs more mathematics than this chapter.
 - **The Sun.** Kopp keeps the composite record of the total solar irradiance on a web page, with notes on each radiometer [@kopp2025tsi]. The paper of Kopp and Lean explains why the value fell [@kopp2011].
-- **The CERES record.** Loeb and his colleagues describe how CERES turns the light measured by its radiometers into monthly fluxes at the top of the air [@loeb2018]. Kato and his colleagues describe the fluxes at the surface [@kato2018]. The data set data/B2/ceres-ebaf of this book holds the means by latitude and by year that the figures use.
-- **The Moon.** Williams and his colleagues map the temperature of the whole Moon from Diviner [@williams2017moon]. The data set data/B2/diviner-equator keeps the curve of the equator.
+- **The CERES record.** Loeb and colleagues describe how CERES turns the light measured by its radiometers into monthly fluxes at the top of the air [@loeb2018]. Kato and colleagues describe the fluxes at the surface [@kato2018]. The data set data/B2/ceres-ebaf of this book holds the means by latitude and by year that the figures use.
+- **The Moon.** Williams and colleagues map the temperature of the whole Moon from Diviner [@williams2017moon]. The data set data/B2/diviner-equator keeps the curve of the equator.
 - **The heat from inside.** Davies and Davies collect the measured flow of heat out of the ground over the whole Earth [@davies2010].
 - **The planets.** The NASA fact sheets give the orbit, the sunlight, the albedo, the air and the temperature of each planet on one page [@williams2024mercury; @williams2024venus; @williams2024earth; @williams2025mars].
-- **Where the heat goes.** Von Schuckmann and her colleagues add up the heat stored by the ocean, the land, the ice and the air from 1960 to 2020, with the errors of each [@vonschuckmann2023]. The paper and its data are open.
+- **Where the heat goes.** Von Schuckmann and colleagues add up the heat stored by the ocean, the land, the ice and the air from 1960 to 2020, with the errors of each [@vonschuckmann2023]. The paper and its data are open.
 
 ## Model limits
 

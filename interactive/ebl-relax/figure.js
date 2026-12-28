@@ -7,7 +7,8 @@
    picture: tau = 2.46 yr and an end of 0.265 K. */
 phbFigure("ebl-relax", (function () {
   var LAM = 3.78, YEAR = 3.156e7, RHOC = 1000 * 4180;
-  var XS = [0.5, 1, 2, 4, 6, 12, 24, 36], YS = [0.15, 0.3, 0.6, 0.9, 1.2];
+  var XS = [[0.3, 0.1], [0.5, 0.1], [1, 0.2], [2, 0.5], [4, 1], [6, 1], [12, 2], [24, 4], [36, 6]];
+  var YS = [0.15, 0.3, 0.6, 0.9, 1.2];
   var W = 360, H = 230, X0 = 50, X1 = 340, YB = 195, YT = 30;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
@@ -22,7 +23,7 @@ phbFigure("ebl-relax", (function () {
     return '<polyline class="' + c + '" points="' + s + '"/>';
   }
   function pick(list, x) {
-    for (var i = 0; i < list.length; i++) if (list[i] >= x) return list[i];
+    for (var i = 0; i < list.length; i++) if ((list[i][0] || list[i]) >= x) return list[i];
     return list[list.length - 1];
   }
 
@@ -35,15 +36,16 @@ phbFigure("ebl-relax", (function () {
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, pts = [];
-      var xmax = pick(XS, 4 * m.tau), ymax = pick(YS, 1.05 * m.end), dx = xmax / 6, dy = ymax / 3;
+      var xs = pick(XS, 4 * m.tau), xmax = xs[0], dx = xs[1], nx = Math.round(xmax / dx);
+      var ymax = pick(YS, 1.05 * m.end), dy = ymax / 3;
       function PX(x) { return X0 + (X1 - X0) * x / xmax; }
       function PY(y) { return YB - (YB - YT) * y / (1.07 * ymax); }
-      var xd = xmax < 1 ? 2 : xmax < 6 ? 1 : 0, yd = ymax < 0.3 ? 2 : 1;
+      var xd = dx < 1 ? 1 : 0, yd = ymax < 0.3 ? 2 : 1;
       for (k = 0; k <= 3; k++) {
         out.push(ln("tick", X0 - 3, PY(k * dy), X0, PY(k * dy)));
         out.push(tx("num", X0 - 6, PY(k * dy) + 3.5, t.num(k * dy, k ? yd : 0), "end"));
       }
-      for (k = 0; k <= 6; k++) {
+      for (k = 0; k <= nx; k++) {
         out.push(ln("tick", PX(k * dx), YB, PX(k * dx), YB + 3));
         out.push(tx("num", PX(k * dx), YB + 14, t.num(k * dx, k ? xd : 0)));
       }
