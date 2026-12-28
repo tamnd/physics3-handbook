@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.61pt" height="164.53pt" viewBox="0 0 267.61 164.53">
 <!-- figure m3-05-apsidal from figs/M3/m3-05-apsidal.py, function apsidal; fig:orb-apsidal -->
-<metadata id="m3-figure">{"name": "m3-05-apsidal", "source": "figs/M3/m3-05-apsidal.py", "function": "apsidal", "labels": ["fig:orb-apsidal"], "sha256": "dd37a8e2765f3f5d2bf73b55f556ff85090868f48cd94cc0b793880fa3aa2b05", "sidecar": "317922453844623d4820a687a3dec188db1f3b729c731bbbf39d212e18ac1936", "alt": "A graph of the apsidal angle in degrees, from 0 to 360, against the power n from minus 3 to 1.5. A curve falls from high on the left, through 180 degrees at n = minus 2 and 90 degrees at n = 1. Dots for wide orbits lie close to the curve, below it to the right of n = minus 2 and above it to the left, and on it at n = minus 2 and n = 1."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-apsidal", "source": "figs/M3/m3-05-apsidal.py", "function": "apsidal", "labels": ["fig:orb-apsidal"], "sha256": "04f3d50c41b5e536fcb8e706e0d47e09580817dc241df4cf9b73591c8524d230", "sidecar": "317922453844623d4820a687a3dec188db1f3b729c731bbbf39d212e18ac1936", "alt": "A graph of the apsidal angle in degrees, from 0 to 360, against the power n from minus 3 to 1.5. A curve falls from high on the left, through 180 degrees at n = minus 2 and 90 degrees at n = 1. Dots for wide orbits lie close to the curve, below it to the right of n = minus 2 and above it to the left, and on it at n = minus 2 and n = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

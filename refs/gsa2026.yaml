@@ -1,0 +1,12 @@
+key: gsa2026
+type: web
+authors: [World Bank Group, Solargis]
+last_names: [World Bank Group, Solargis]
+title: Global Solar Atlas 2.0
+publisher: World Bank Group, ESMAP and Solargis
+year: 2026
+version: data 1.7
+url: https://globalsolaratlas.info/map?c=16.0,107.0,6
+accessed: 2026-12-28
+open: true
+note: "A free map of the sunlight on the ground, a long-term mean from satellite data. The yearly global horizontal irradiation it gives is about 1330 kWh per square metre in Hanoi, 1750 in Da Nang, 1850 in Buon Ma Thuot and 1800 in Ho Chi Minh City. B2 Chapter 1, Section 5, takes 1600 kWh per square metre a year as a model value for Vietnam."

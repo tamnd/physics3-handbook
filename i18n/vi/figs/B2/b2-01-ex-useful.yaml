@@ -1,0 +1,7 @@
+# The labels of figs/B2/b2-01-ex-useful.py in Vietnamese.
+'industry': 'công nghiệp'
+'transport': 'giao thông'
+'homes': 'hộ gia đình'
+'other': 'khác'
+? 'A bar chart of final energy in terawatt-hours, with an axis from 0 to 500. Four bars: industry 444.5, transport 178.2, homes 123.5 and other 80.5. Above each bar is the efficiency of its users: 0.49, 0.21, 0.65 and 0.65.'
+: 'Biểu đồ cột của năng lượng cuối cùng, đơn vị teraoát giờ, với trục từ 0 tới 500. Bốn cột: công nghiệp 444,5; giao thông 178,2; hộ gia đình 123,5 và khác 80,5. Phía trên mỗi cột là hiệu suất của người dùng: 0,49; 0,21; 0,65 và 0,65.'

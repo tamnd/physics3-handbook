@@ -1,7 +1,7 @@
 ---
 title: Sóng dừng trên quỹ đạo
 source: content/Q1-modern-physics/11-matter-waves/06-dbw-standing-waves.md
-source_hash: "38c69e6f"
+source_hash: "34088d75"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Sóng trên vòng tròn cho đúng các mức năng lượng, nhưng electron kh
 
 Thứ nhất, trạng thái cơ bản của hiđrô không có mômen động lượng quỹ đạo, $L = 0$, chứ không phải $\hbar$. Ở Chương 10, một chùm nguyên tử hiđrô ở trạng thái cơ bản bị tách làm hai trong một từ trường không đều, chỉ do spin chứ không do gì khác [@phipps1927]. Một quỹ đạo với $L = \hbar$ sẽ tách chùm làm ba, kể cả khi không có spin (@sec:stg-spin).
 
-Thứ hai, cơ học lượng tử cho độ lớn của mômen động lượng là $\sqrt{l(l+1)}\,\hbar$, với $l = 0, 1, \ldots, n - 1$, chứ không phải $n\hbar$. Chương 13 sẽ suy ra kết quả này.
+Thứ hai, cơ học lượng tử cho độ lớn của mômen động lượng là $\sqrt{l(l+1)}\,\hbar$, với $l = 0, 1, \ldots, n - 1$, chứ không phải $n\hbar$. Q2 sẽ suy ra kết quả này.
 
 Thứ ba, electron không có quỹ đạo. Sóng của nó lấp đầy một thể tích quanh hạt nhân, và quy tắc Born cho xác suất tìm thấy nó ở mỗi chỗ (@eq:dbw-born). @fig:dbw-radial vẽ xác suất tìm thấy electron ở khoảng cách $r$, cho các trạng thái có $l = n - 1$. Mỗi đường cong đạt cực đại tại $r = n^2a_0$, đúng bán kính quỹ đạo Bohr, nhưng trải ra trên một khoảng bán kính rộng.
 
@@ -61,7 +61,7 @@ Thứ ba, electron không có quỹ đạo. Sóng của nó lấp đầy một t
 Mật độ xác suất theo $r$ của các trạng thái 1s, 2p và 3d của hiđrô, với $\mathrm{d}P/\mathrm{d}r \propto r^{2n}e^{-2r/(na_0)}$. Mỗi đường đạt cực đại tại bán kính $n^2a_0$ của quỹ đạo Bohr (nét đứt), nhưng electron được tìm thấy trên một khoảng cách rất rộng.
 :::
 
-Thứ tư, sóng ấy không phải là một sóng trên dây bị uốn thành vòng tròn. Nó là một sóng dừng ba chiều, theo khoảng cách tới hạt nhân và theo hai góc. Chương 13 tìm các sóng này từ phương trình Schrödinger.
+Thứ tư, sóng ấy không phải là một sóng trên dây bị uốn thành vòng tròn. Nó là một sóng dừng ba chiều, theo khoảng cách tới hạt nhân và theo hai góc. Chương 13 kiểm tra sóng đơn giản nhất trong số đó bằng phương trình Schrödinger, còn Q2 tìm ra tất cả.
 
 Một phần ý tưởng của de Broglie vẫn đứng vững. Quanh trục của nguyên tử, sóng phải trở về chính nó sau một vòng. Điều đó làm cho thành phần mômen động lượng dọc theo trục bằng một số nguyên lần $\hbar$, tức $L_z = m_l\hbar$ của Chương 10. Điều kiện vừa khít một số nguyên sóng áp dụng cho góc, chứ không cho quỹ đạo.
 

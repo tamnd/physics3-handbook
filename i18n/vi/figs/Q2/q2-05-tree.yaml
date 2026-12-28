@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-05-tree.py in Vietnamese.
+'$0.75$': '$0{,}75$'
+'$0.25$': '$0{,}25$'
+'$0.50$': '$0{,}50$'
+'A tree of beams from left to right. A photon with a short arrow at 30 degrees meets the first crystal, marked 0 degrees. The branch up has the number 0.75, the one down 0.25. The arrows are now level or upright. In each branch stands a crystal marked 45 degrees, and both of its exits have one half. The arrows lean to the right or to the left. Each of the four beams meets a crystal marked 0 degrees, and all eight exits at the end have one half.': 'Một cây các chùm sáng đi từ trái sang phải. Một photon có mũi tên ngắn nghiêng 30 độ gặp tinh thể thứ nhất, ghi 0 độ. Nhánh trên có số 0,75, nhánh dưới 0,25. Bây giờ các mũi tên nằm ngang hoặc thẳng đứng. Trên mỗi nhánh có một tinh thể ghi 45 độ, và cả hai lối ra của nó đều có một nửa. Các mũi tên nghiêng sang phải hoặc sang trái. Mỗi chùm trong bốn chùm gặp một tinh thể ghi 0 độ, và cả tám lối ra ở cuối đều có một nửa.'

@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-11-exr-phase-grating.py in Vietnamese.
+'(a)~the phase': '(a)~pha'
+'(b)~the dots': '(b)~các chấm sáng'
+'$\phi\;(\mathrm{rad})$': '$\phi\;(\mathrm{rad})$'
+'$\phi_0 = 0.20\ \mathrm{rad}$': '$\phi_0 = 0{,}20\ \mathrm{rad}$'
+'Two panels. (a) The phase delay of a clear sheet with ridges against x prime in units of the period d, from 0 to 3: a cosine of three periods between minus phi zero and phi zero, with phi zero = 0.20 radians marked by a dotted line. (b) Its dots in the far field, as bars at the orders minus 2 to 2: a tall middle bar, and two short bars at the orders 1 and minus 1 drawn on a scale ten times taller, marked times 10. At the orders 2 and minus 2 nothing shows.': 'Hai hình. (a) Độ trễ pha của tấm trong suốt có gờ theo x phẩy tính theo đơn vị chu kì d, từ 0 đến 3: đường cosin ba chu kì giữa âm phi không và phi không, với phi không = 0,20 radian được đánh dấu bằng đường chấm. (b) Các chấm sáng của tấm ở trường xa, vẽ thành các cột tại các bậc từ âm 2 đến 2: cột giữa cao, và hai cột thấp tại các bậc 1 và âm 1 vẽ trên thang cao gấp mười, ghi nhân 10. Tại các bậc 2 và âm 2 không thấy gì.'

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/exercises.md
-source_hash: "93fa19aa"
+source_hash: "ebccc003"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -67,9 +67,59 @@ Một hành tinh khối lượng $m_\mathrm{p}$ được trải thành một và
 :::
 
 ::: exercise exr:orb-moon {level=3 kind=context}
-Mặt Trời kéo Trái Đất và Mặt Trăng. Qua một năm, lực kéo của nó lên Mặt Trăng, so với Trái Đất, tính trung bình bằng lực kéo của một vành mang khối lượng Mặt Trời quanh Trái Đất ở khoảng cách \qty{1}{au}. (a) Dùng @eq:orb-ring với Trái Đất thay cho Mặt Trời để chứng tỏ rằng điểm cận địa của Mặt Trăng quay $(3\pi/2)(T_\mathrm{m}/T_\mathrm{y})^2$ trong mỗi tháng, trong đó $T_\mathrm{m}$ là tháng và $T_\mathrm{y}$ là năm. (b) Với $T_\mathrm{m} = \qty{27.321662}{d}$ và $T_\mathrm{y} = \qty{365.25636}{d}$, tìm sự quay tính bằng độ. (c) Điểm cận địa trở lại sau \qty{27.554550}{d}, tức tháng cận điểm [@espenak2026]. Tìm sự quay quan sát được trong mỗi tháng, và thời gian để điểm cận địa quay trọn một vòng. (d) Năm 1747, Clairaut tìm ra kết quả của (a) và cho rằng định luật hấp dẫn của Newton sai. Hai năm sau ông tìm ra chỗ sai. Theo bạn đó là chỗ sai nào?
+Mặt Trời kéo Trái Đất và Mặt Trăng. Qua một năm, lực kéo của nó lên Mặt Trăng, so với Trái Đất, tính trung bình bằng lực kéo của một vành mang khối lượng Mặt Trời quanh Trái Đất ở khoảng cách \qty{1}{au}. (a) Dùng @eq:orb-ring với Trái Đất thay cho Mặt Trời để chứng tỏ rằng điểm gần địa của Mặt Trăng quay $(3\pi/2)(T_\mathrm{m}/T_\mathrm{y})^2$ trong mỗi tháng, trong đó $T_\mathrm{m}$ là tháng và $T_\mathrm{y}$ là năm. (b) Với $T_\mathrm{m} = \qty{27.321662}{d}$ và $T_\mathrm{y} = \qty{365.25636}{d}$, tìm sự quay tính bằng độ. (c) Điểm cận địa trở lại sau \qty{27.554550}{d}, tức tháng cận điểm [@espenak2026]. Tìm sự quay quan sát được trong mỗi tháng, và thời gian để điểm gần địa quay trọn một vòng. (d) Năm 1747, Clairaut tìm ra kết quả của (a) và cho rằng định luật hấp dẫn của Newton sai. Hai năm sau ông tìm ra chỗ sai. Theo bạn đó là chỗ sai nào?
 :::
 
 ::: exercise exr:orb-mercury-data {level=2 kind=data}
 Dùng bản trích `clemence1947.csv` của bộ dữ liệu `mercury-perihelion` [@clemence1947; @berche2024]. (a) Cộng các phần của các hành tinh, của Mặt Trời và của tuế sai chung, và so sánh tổng với tổng in trong bảng 5557,18. (b) Phần còn lại là sự quay quan sát được trừ đi tổng. Độ bất định của nó đến từ độ bất định 0,41 của phép quan sát và 0,85 của tổng, hai độ bất định độc lập với nhau. Tìm nó. (c) Phần còn lại cách giá trị 43,03 của Clemence và giá trị 42,98 của Nobili và Will [@nobili1986] bao nhiêu lần độ bất định? (d) Nếu khối lượng Sao Kim lớn hơn một phần trăm so với giá trị Clemence đã dùng, phần còn lại thay đổi bao nhiêu? So sánh nó với độ bất định của (b).
+:::
+
+## Góc lệch
+
+::: exercise exr:orb-coulomb-integral {level=2 kind=derivation}
+Với $U = k/r$, $k > 0$, tích phân @eq:orb-deflection là $\phi_0 = \int_0^{u_\mathrm{max}} b\,\mathrm{d}u/\sqrt{1 - du - b^2u^2}$, với $u = 1/r$ và $d = k/E$. (a) Đưa về bình phương đủ: viết $1 - du - b^2u^2 = A^2 - w^2$ với $w = b\,(u + d/(2b^2))$, và tìm $A$. (b) Chứng tỏ rằng $\phi_0 = \pi/2 - \arcsin(d/(2bA))$. (c) Chứng tỏ rằng $\Theta = \pi - 2\phi_0$ cho $\tan(\Theta/2) = d/(2b)$, @eq:orb-coulomb-angle.
+:::
+
+::: exercise exr:orb-hyperbola {level=2 kind=derivation}
+Với lực đẩy $U = k/r$, phương trình quỹ đạo @eq:orb-binet là $u'' + u = -\mu k/\ell^2$. (a) Dùng @eq:orb-far-constants, chứng tỏ rằng $\mu k/\ell^2 = d/(2b^2)$. (b) Chứng tỏ rằng quỹ đạo là $u = (d/2b^2)\,(e\cos(\phi - \phi_\mathrm{m}) - 1)$, trong đó $\phi_\mathrm{m}$ là hướng của điểm gần. Chứng tỏ rằng điều kiện $u \to 0$ ở rất xa cho $e = \sqrt{1 + 4b^2/d^2}$. (c) Chứng tỏ rằng $e = 1/\sin(\Theta/2)$, nên đường đi là một hypebol. Tâm nằm ở tiêu điểm nào? (d) Với đường đi bị lệch $90^\circ$ trong @ex:orb-closest, tìm $e$.
+:::
+
+::: exercise exr:orb-inverse-cube {level=2 kind=derivation}
+Một vật bị đẩy ra xa một tâm bởi lực $2C/r^3$, nên $U = C/r^2$ với $C > 0$. (a) Chứng tỏ rằng tích phân @eq:orb-deflection tính được chính xác, và $\Theta = \pi\left(1 - b/\sqrt{b^2 + C/E}\right)$. (b) Tìm $\Theta$ khi $b \to 0$ và khi $b^2 \gg C/E$. (c) Chứng tỏ rằng ở các góc nhỏ $\mathrm{d}\sigma/\mathrm{d}\Omega \approx \pi C/(4E\,\Theta^2\sin\Theta)$. Đại lượng này tăng theo $\Theta^{-3}$, chậm hơn $\Theta^{-4}$ của @eq:orb-rutherford. Vì sao một lực giảm nhanh hơn lại cho ít hạt hơn ở các góc nhỏ?
+:::
+
+::: exercise exr:orb-well {level=2 kind=derivation}
+Một quả cầu bán kính $a$ chỉ kéo hạt vào ở bề mặt của nó: $U = -U_0$ bên trong và $U = 0$ bên ngoài, với $U_0 > 0$ (@fig:orb-exr-well). (a) Ở bề mặt, lực hướng dọc theo bán kính. Dùng mômen động lượng để chứng tỏ rằng hạt bị bẻ cong như một tia sáng, với $\sin\alpha = n\sin\beta$ và $n = \sqrt{1 + U_0/E}$. Ở đây $\alpha$ và $\beta$ là các góc so với bán kính ở bên ngoài và bên trong. (b) Chứng tỏ rằng $\sin\alpha = b/a$ và $\Theta = 2(\alpha - \beta)$. (c) Với $U_0 = 3E$, tìm $\Theta$ khi $b = a/2$, và góc lớn nhất trong mọi trường hợp. (d) Vì sao không có hạt nào ở ngoài góc đó?
+:::
+
+::: figure fig:orb-exr-well {fig=m3-05-exr-well width=0.6}
+Các đường đi qua một quả cầu kéo hạt vào ở bề mặt của nó, $U_0 = 3E$, với các tham số va chạm $0{,}2a$, $0{,}4a$, $0{,}6a$, $0{,}8a$ và $0{,}95a$. Mỗi đường bị bẻ cong về phía bán kính khi đi vào và ra xa bán kính khi đi ra, như một tia sáng qua một quả cầu thủy tinh.
+:::
+
+## Tiết diện tán xạ
+
+::: exercise exr:orb-sigma-integral {level=2 kind=derivation}
+(a) Lấy tích phân @eq:orb-rutherford trên góc khối của mọi hướng có $\Theta > \Theta_0$, và chứng tỏ rằng kết quả là @eq:orb-sigma-beyond. Dùng $\sin\Theta = 2\sin(\Theta/2)\cos(\Theta/2)$ và $x = \sin(\Theta/2)$. (b) Làm tương tự với quả cầu cứng, và kiểm tra câu trả lời của bạn cho @chk:orb-cross-section.
+:::
+
+::: exercise exr:orb-silver-bound {level=1 kind=computation}
+Các hạt alpha \qty{7.69}{MeV} đập vào bạc, có $Z = 47$ và khối lượng \qty{107.87}{u}. (a) Tìm năng lượng của chuyển động tương đối và $d$. (b) Tìm khoảng cách gần nhất của một hạt alpha bị lệch $150^\circ$. (c) Bán kính hạt nhân gần bằng $(\qty{1.2}{fm})A^{1/3}$, với $A$ là số khối. So sánh cận trên này với bán kính của bạc, $A = 108$, và cận trên của @sec:orb-geiger-marsden với bán kính của vàng, $A = 197$.
+:::
+
+## Các số đếm năm 1913
+
+::: exercise exr:orb-gm-series2 {level=2 kind=data}
+Loạt đo thứ hai trong Bảng II của Geiger và Marsden dùng một lá vàng mỏng hơn, \qty{0.1}{cm} không khí, và một chùm hẹp hơn, và đo xuống tới $5^\circ$ [@geiger1913]. Các số đếm của nó với vàng, theo đơn vị khác với loạt thứ nhất, là 3,1; 8,4; 48,2; 200; 607 và 3320 ở $30^\circ$, $22{,}5^\circ$, $15^\circ$, $10^\circ$, $7{,}5^\circ$ và $5^\circ$. Chúng nằm trong tệp `data/Q1/geiger-marsden1913/extract/table2-angle.csv`. (a) Khớp $A$ trong $N = A/\sin^4(\Theta/2)$ với cả sáu điểm bằng @eq:orb-fit. (b) Tìm các phần dư theo phần trăm và độ tản $s$. (c) Các phần dư có tăng dần về phía các góc nhỏ không, như các phần dư của loạt thứ nhất dưới $45^\circ$? Điều đó nói gì về sự tăng trong @fig:orb-gm-fit?
+:::
+
+## Tán xạ nhìn từ phòng thí nghiệm
+
+::: exercise exr:orb-recoil {level=2 kind=derivation}
+(a) Trong hệ quy chiếu khối tâm, bia chuyển động với tốc độ $(m_1/M)\,v$ trước và sau va chạm, và hướng của nó quay một góc $\Theta$. Cộng thêm vận tốc của khối tâm và chứng tỏ rằng trong hệ phòng thí nghiệm bia bay đi theo góc $(180^\circ - \Theta)/2$ so với chùm, với năng lượng @eq:orb-recoil. (b) Một hạt alpha \qty{7.7}{MeV} bị một hạt nhân đứng yên làm bật thẳng trở lại. Tìm năng lượng của nó sau va chạm nếu hạt nhân là vàng, \qty{196.97}{u}, và nếu là nhôm, \qty{26.98}{u}. (c) Vì sao một người quan sát năm 1913 có thể phân biệt một lá nhẹ với một lá nặng nhờ độ sáng của các chớp sáng ở góc lớn?
+:::
+
+::: exercise exr:orb-lab-cross-section {level=3 kind=derivation}
+Một máy đếm trong phòng thí nghiệm thấy góc khối $\mathrm{d}\Omega_1$ quanh góc $\theta_1$. Góc khối này ứng với góc khối $\mathrm{d}\Omega$ quanh $\Theta$ trong hệ quy chiếu khối tâm. Cùng những hạt đó đi qua cả hai, nên $(\mathrm{d}\sigma/\mathrm{d}\Omega_1)\,\mathrm{d}\Omega_1 = (\mathrm{d}\sigma/\mathrm{d}\Omega)\,\mathrm{d}\Omega$. (a) Với $\gamma = m_1/m_2$ và @eq:orb-lab-angle, chứng tỏ rằng
+$$ \frac{\mathrm{d}\Omega}{\mathrm{d}\Omega_1} = \frac{(1 + 2\gamma\cos\Theta + \gamma^2)^{3/2}}{|1 + \gamma\cos\Theta|} . $$
+(b) Với hai khối lượng bằng nhau, chứng tỏ rằng thừa số này bằng $4\cos\theta_1$. (c) Với các hạt alpha tới vàng, tìm thừa số đó ở $\Theta = 30^\circ$, $90^\circ$ và $150^\circ$. (d) Ở mỗi góc đó, so sánh $\mathrm{d}\sigma/\mathrm{d}\Omega_1$ với @eq:orb-rutherford lấy tại góc $\theta_1$ trong hệ phòng thí nghiệm và với $d = k/K$ của một hạt nhân cố định. Bạn tìm thấy gì?
 :::
