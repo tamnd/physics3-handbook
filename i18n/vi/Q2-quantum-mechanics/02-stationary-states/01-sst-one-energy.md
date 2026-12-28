@@ -1,7 +1,7 @@
 ---
 title: Trạng thái có một năng lượng
 source: content/Q2-quantum-mechanics/02-stationary-states/01-sst-one-energy.md
-source_hash: "00000000"
+source_hash: "8178c245"
 translator: agent
 reviewed_by: ""
 ---

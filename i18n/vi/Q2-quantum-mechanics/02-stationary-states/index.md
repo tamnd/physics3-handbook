@@ -1,7 +1,7 @@
 ---
 title: Phương trình Schrödinger dừng
 source: content/Q2-quantum-mechanics/02-stationary-states/index.md
-source_hash: "00000000"
+source_hash: "f7a1a945"
 translator: agent
 reviewed_by: ""
 ---
