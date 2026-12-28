@@ -15,7 +15,7 @@ title: Summary
 - A round hole of diameter $D$ gives the Airy pattern $I = I_0[2J_1(u)/u]^2$, with $u = \pi D\sin\theta/\lambda$. Its first dark ring lies at $\sin\theta_1 = 1.22\lambda/D$. The rings reach 1.75 and 0.42 percent, and the central disc holds 84 percent of the light.
 - By the Rayleigh criterion, two points are barely seen apart when the centre of one pattern falls on the other's first dark ring. Their separation is then $\theta_\mathrm{R} = 1.22\lambda/D$. The sum then dips to 0.735 between them. The Hubble Space Telescope reaches $0.058''$, and a pupil of \qty{5}{mm} splits two headlights out to \qty{10}{km}.
 - Run backwards, a microscope objective focuses a cone of half-angle $\alpha$ onto the object plane. The radius of the spot gives the limit $d_\mathrm{min} = 0.61\lambda/\mathrm{NA}$, with $\mathrm{NA} = n\sin\alpha$.
-- Two screens that fit together into one whole screen are complementary. By Babinet's principle their fields add up to the field with no screen, $E_1 + E_2 = E_\mathrm{free}$.
+- Two screens that fit together into one whole screen are complementary. By Babinet's principle their fields add up to the field with no screen, $E_1 + E_2 = E_\mathrm{f}$.
 - Outside the direct beam a hair therefore gives the pattern of a slit of the same width. Its gaps lie at $y_m = m\lambda L/a$, the same distance $\lambda L/a$ apart. The direct beam hides the centre, and a beam stop keeps it off the wall.
 - Close to an opening, where $N_\mathrm{F}$ is about 1 or more, the pattern is Fresnel diffraction. Fresnel cut a round hole into zones at the radii $\rho_n = \sqrt{n\lambda L}$. The zones have equal areas $\pi\lambda L$, and two neighbouring zones send light in opposite phase. A hole of radius $b$ holds $N_\mathrm{F}$ zones.
 - On the axis of a round hole $I_P = 4I_A\sin^2(\pi N_\mathrm{F}/2)$. An odd number of open zones gives four times the open beam, and an even number gives darkness. A pinhole \qty{1.0}{mm} across in red light is brightest in the middle at \qty{0.385}{m} and dark at \qty{0.192}{m}.
@@ -66,7 +66,7 @@ title: Summary
 | $d_\mathrm{min}$ | the smallest distance that a microscope resolves | @sec:dif-circle |
 | $E_1$ | the field behind a screen, such as a slit | @sec:dif-babinet |
 | $E_2$ | the field behind the complementary screen | @sec:dif-babinet |
-| $E_\mathrm{free}$ | the field of the light with no screen | @sec:dif-babinet |
+| $E_\mathrm{f}$ | the field of the light with no screen | @sec:dif-babinet |
 | $y_m$ | the height of the zero of order $m$ on a wall | @sec:dif-babinet |
 | $\rho$ | the radius of a ring of a round hole | @sec:dif-fresnel |
 | $\rho_n$ | the radius of the $n$-th cut between Fresnel zones | @sec:dif-fresnel |

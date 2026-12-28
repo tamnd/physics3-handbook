@@ -8,13 +8,13 @@ The opening of this chapter put a hair in a laser beam. A hair is not a hole. It
 
 Cut a slit of width $a$ in a large card. Now take a strip of card of the same width, and hold it in the beam with no card around it. The strip blocks the light where the slit lets it through, and lets it through everywhere else. Two screens like these fit together into one whole screen with no gap. They are called complementary screens (@fig:dif-babinet (a)).
 
-The sum of @eq:dif-huygens-fresnel runs over the open part of a screen. Call the field at a point $P$ behind the slit $E_1$, and the field behind the strip $E_2$. The open parts of the two screens together make the whole plane. So the two sums together make the sum over the whole plane, which is the field $E_\mathrm{free}$ of the light with no screen at all:
-$$ E_1 + E_2 = E_\mathrm{free} . $$ {#eq:dif-babinet}
+The sum of @eq:dif-huygens-fresnel runs over the open part of a screen. Call the field at a point $P$ behind the slit $E_1$, and the field behind the strip $E_2$. The open parts of the two screens together make the whole plane. So the two sums together make the sum over the whole plane, which is the field $E_\mathrm{f}$ of the light with no screen at all:
+$$ E_1 + E_2 = E_\mathrm{f} . $$ {#eq:dif-babinet}
 An obstacle and a hole of the same shape give two patterns. Field by field, they add up to the light with no screen. This rule is **Babinet's principle**. It follows from Fresnel's choice of the field in the opening, and it holds wherever that choice holds.
 
 ## The hair as a slit
 
-The light of a laser pointer with no screen is a narrow beam. On a wall \qty{2.0}{m} away it makes a spot a few millimetres across. Everywhere outside this spot $E_\mathrm{free}$ is close to zero. There @eq:dif-babinet gives $E_2 = -E_1$. The two fields point opposite ways, but their squares are equal. So outside the spot of the direct beam, a hair makes the same pattern as a slit of the same width (@fig:dif-babinet (b)).
+The light of a laser pointer with no screen is a narrow beam. On a wall \qty{2.0}{m} away it makes a spot a few millimetres across. Everywhere outside this spot $E_\mathrm{f}$ is close to zero. There @eq:dif-babinet gives $E_2 = -E_1$. The two fields point opposite ways, but their squares are equal. So outside the spot of the direct beam, a hair makes the same pattern as a slit of the same width (@fig:dif-babinet (b)).
 
 The zeros of a hair therefore lie where @eq:dif-slit-zeros puts the zeros of a slit, at $a\sin\theta = m\lambda$ with $m = \pm 1, \pm 2, \ldots$. On a wall at the distance $L$ the angles are small, and the zero of order $m$ lies at the height
 $$ y_m = \frac{m\lambda L}{a} $$ {#eq:dif-hair-zeros}

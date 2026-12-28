@@ -10546,8 +10546,8 @@ symbols:
     macro: '\beta_y'
     meaning: '$\pi a_y\sin\theta_y/\lambda$'
     volume: E3
-  - latex: 'E_\mathrm{free}'
-    macro: 'E_\mathrm{free}'
+  - latex: 'E_\mathrm{f}'
+    macro: 'E_\mathrm{f}'
     meaning: 'the field of the light with no screen'
     volume: E3
   - latex: 'y_m'
