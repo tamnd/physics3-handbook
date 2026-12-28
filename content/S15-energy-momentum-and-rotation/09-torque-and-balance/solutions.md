@@ -115,7 +115,7 @@ The bracket is \qty{810}{kg m}, so the right side is \qty{7946}{N m} and $F_\tex
 
 (b) With the axis at the right support, the distances from it are \qty{3.0}{m}, \qty{4.5}{m} and \qty{2.0}{m}. Then $F_\text{L} \times \qty{6.0}{m} = (\qty{450}{kg m} + \qty{360}{kg m} + \qty{120}{kg m}) \times \const{g} = \qty{9123}{N m}$. So $F_\text{L} = \qty{1521}{N}$, as in (a).
 
-(c) Equal pushes have no net torque about the middle, so the torques of the two people about the middle cancel. The person of \qty{80}{kg} stands \qty{1.5}{m} left of the middle. So $\qty{80}{kg} \times \qty{1.5}{m} = \qty{60}{kg} \times d$, and $d = \qty{2.0}{m}$ right of the middle. She stands \qty{5.0}{m} from the left end, and each support then pushes with \qty{1422}{N}.
+(c) Equal pushes have no net torque about the middle, so the torques of the two people about the middle cancel. The person of \qty{80}{kg} stands \qty{1.5}{m} left of the middle. So $\qty{80}{kg} \times \qty{1.5}{m} = \qty{60}{kg} \times d$, and $d = \qty{2.0}{m}$ right of the middle. The lighter person stands \qty{5.0}{m} from the left end, and each support then pushes with \qty{1422}{N}.
 :::
 
 ::: answer exr:trq-diving-board

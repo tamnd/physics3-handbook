@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/solutions.md
-source_hash: "01faaf78"
+source_hash: "8e15a56f"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ Biểu thức trong ngoặc bằng \qty{810}{kg m}, nên vế phải bằng \qty
 
 (b) Với trục quay tại giá đỡ bên phải, các khoảng cách tới trục là \qty{3.0}{m}, \qty{4.5}{m} và \qty{2.0}{m}. Khi đó $F_\text{L} \times \qty{6.0}{m} = (\qty{450}{kg m} + \qty{360}{kg m} + \qty{120}{kg m}) \times \const{g} = \qty{9123}{N m}$. Vậy $F_\text{L} = \qty{1521}{N}$, như ở (a).
 
-(c) Đối với điểm giữa, hai lực đẩy bằng nhau không có mômen lực tổng. Vậy mômen của hai người đối với điểm giữa triệt tiêu nhau. Người \qty{80}{kg} đứng cách điểm giữa \qty{1.5}{m} về bên trái. Vậy $\qty{80}{kg} \times \qty{1.5}{m} = \qty{60}{kg} \times d$, và $d = \qty{2.0}{m}$ về bên phải điểm giữa. Người đó đứng cách đầu trái \qty{5.0}{m}, và khi đó mỗi giá đỡ đẩy với lực \qty{1422}{N}.
+(c) Đối với điểm giữa, hai lực đẩy bằng nhau không có mômen lực tổng. Vậy mômen của hai người đối với điểm giữa triệt tiêu nhau. Người \qty{80}{kg} đứng cách điểm giữa \qty{1.5}{m} về bên trái. Vậy $\qty{80}{kg} \times \qty{1.5}{m} = \qty{60}{kg} \times d$, và $d = \qty{2.0}{m}$ về bên phải điểm giữa. Người nhẹ hơn đứng cách đầu trái \qty{5.0}{m}, và khi đó mỗi giá đỡ đẩy với lực \qty{1422}{N}.
 :::
 
 ::: answer exr:trq-diving-board
