@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và năng lượng nghỉ
 source: content/R1-special-relativity/08-energy-and-momentum/02-emc-energy.md
-source_hash: "ae5afb40"
+source_hash: "63a812e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Mặt Trời phát ra $\qty{3.828e26}{W}$. Mỗi giây và mỗi năm nó mất 
 
 *Lời giải.* Mỗi giây Mặt Trời mất khối lượng $\qty{3.828e26}{J}/c^2 = \qty{3.828e26}{J}/(\qty{8.988e16}{m^2/s^2}) = \qty{4.259e9}{kg}$. Một năm có $\qty{3.156e7}{s}$, nên trong một năm nó mất $\qty{1.344e17}{kg}$. Trong 4,57 tỉ năm, con số này là $\qty{6.14e26}{kg}$. Trái Đất có khối lượng $\qty{5.97e24}{kg}$, nên Mặt Trời đã mất 103 lần khối lượng Trái Đất. Đó là $3{,}1 \times 10^{-4}$ khối lượng của Mặt Trời, $\qty{1.99e30}{kg}$.
 
-*Kiểm tra.* Mặt Trời thuở trẻ mờ hơn ngày nay, nên lượng mất thật sự ít hơn một chút. Gió Mặt Trời mang đi thêm một lượng khối lượng cỡ một phần ba chừng ấy. Không điều nào làm thay đổi kết luận: Mặt Trời đã đốt chưa tới một phần nghìn khối lượng của nó.
+*Kiểm tra.* Mặt Trời thuở trẻ mờ hơn ngày nay, nên lượng mất thật sự ít hơn một chút. Điều này không làm thay đổi kết luận: Mặt Trời đã đốt chưa tới một phần nghìn khối lượng của nó.
 :::
 
 ::: example ex:emc-battery (Một chiếc điện thoại được sạc)

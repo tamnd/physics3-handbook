@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/08-energy-and-momentum/solutions.md
-source_hash: "879f4bb6"
+source_hash: "5a99266a"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,5 +131,5 @@ Dùng @eq:emc-gap, $1 - \beta_u \approx \tfrac{1}{2}(mc^2/E)^2$. Ánh sáng đi 
 :::
 
 ::: solution exr:emc-sn1987a
-(a) Với $mc^2 = \qty{1e-6}{MeV}$ và $E = \qty{10}{MeV}$, $1 - \beta_u = \tfrac{1}{2}(10^{-7})^2 = 5 \times 10^{-15}$. Độ trễ là $\qty{5.30e12}{s} \times 5 \times 10^{-15} = \qty{0.0265}{s}$. (b) Neutrino có năng lượng $E$ đến muộn một khoảng $t\,(mc^2)^2/(2E^2)$. Với $E$ tính bằng MeV, hai độ trễ chênh nhau $\tfrac{1}{2}\,t\,(mc^2)^2\,(1/100 - 1/400) = \tfrac{1}{2}\,t\,(mc^2)^2 \times 0{,}0075$. Đặt hiệu này bằng \qty{13}{s}, ta được $(mc^2)^2 = 2 \times 13/(5{,}30 \times 10^{12} \times 0{,}0075) = 6{,}54 \times 10^{-10}$, nên $mc^2 = \qty{2.56e-5}{MeV}$, khoảng \qty{26}{eV}. (c) Bản thân loạt neutrino kéo dài vài giây, nên khoảng trải 13 s không hoàn toàn do khối lượng. Một khối lượng lớn hơn hẳn 30 eV sẽ làm thời điểm đến trải ra hơn 13 s, với các neutrino chậm đến sau cùng, và người ta không thấy điều đó. Ngày nay, các phép đo sự phân rã của triti cho thấy khối lượng ấy nhỏ hơn một electronvôn.
+(a) Với $mc^2 = \qty{1e-6}{MeV}$ và $E = \qty{10}{MeV}$, $1 - \beta_u = \tfrac{1}{2}(10^{-7})^2 = 5 \times 10^{-15}$. Độ trễ là $\qty{5.30e12}{s} \times 5 \times 10^{-15} = \qty{0.0265}{s}$. (b) Neutrino có năng lượng $E$ đến muộn một khoảng $t\,(mc^2)^2/(2E^2)$. Với $E$ tính bằng MeV, hai độ trễ chênh nhau $\tfrac{1}{2}\,t\,(mc^2)^2\,(1/100 - 1/400) = \tfrac{1}{2}\,t\,(mc^2)^2 \times 0{,}0075$. Đặt hiệu này bằng \qty{13}{s}, ta được $(mc^2)^2 = 2 \times 13/(5{,}30 \times 10^{12} \times 0{,}0075) = 6{,}54 \times 10^{-10}$, nên $mc^2 = \qty{2.56e-5}{MeV}$, khoảng \qty{26}{eV}. (c) Bản thân loạt neutrino kéo dài vài giây, nên khoảng trải 13 s không hoàn toàn do khối lượng. Một khối lượng lớn hơn hẳn 30 eV sẽ làm thời điểm đến trải ra hơn 13 s, với các neutrino chậm đến sau cùng, và người ta không thấy điều đó. Ngày nay, các phép đo sự phân rã của triti cho thấy khối lượng ấy nhỏ hơn một electronvôn [@aker2022].
 :::

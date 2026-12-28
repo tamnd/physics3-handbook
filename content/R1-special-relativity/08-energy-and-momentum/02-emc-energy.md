@@ -87,7 +87,7 @@ The Sun sends out $\qty{3.828e26}{W}$. How much mass does it lose each second an
 
 *Solution.* Each second the Sun loses the mass $\qty{3.828e26}{J}/c^2 = \qty{3.828e26}{J}/(\qty{8.988e16}{m^2/s^2}) = \qty{4.259e9}{kg}$. A year has $\qty{3.156e7}{s}$, so in a year it loses $\qty{1.344e17}{kg}$. Over 4.57 billion years this comes to $\qty{6.14e26}{kg}$. The Earth has $\qty{5.97e24}{kg}$, so the Sun has lost 103 masses of the Earth. That is $3.1 \times 10^{-4}$ of the mass of the Sun, $\qty{1.99e30}{kg}$.
 
-*Check.* The young Sun was fainter than it is today, so the true loss is somewhat less. The wind of the Sun carries off about a third as much mass again. Neither changes the conclusion: the Sun has burnt less than one part in a thousand of its mass.
+*Check.* The young Sun was fainter than it is today, so the true loss is somewhat less. This does not change the conclusion: the Sun has burnt less than one part in a thousand of its mass.
 :::
 
 ::: example ex:emc-battery (A charged phone)

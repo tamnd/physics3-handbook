@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/08-energy-and-momentum/exercises.md
-source_hash: "7e4c4fdf"
+source_hash: "4dc9abe8"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,5 +53,5 @@ Một proton \qty{6.8}{TeV} chạy quanh vòng của Máy va chạm Hadron Lớn
 :::
 
 ::: exercise exr:emc-sn1987a {level=3 kind=estimation}
-Siêu tân tinh SN 1987A, cách 168 000 năm ánh sáng, đã phát ra một loạt neutrino. Khoảng hai chục hạt trong số đó được bắt trên Trái Đất trong vòng 13 giây, với năng lượng từ 7,5 đến 40 MeV. (a) Một neutrino khối lượng $m$ và năng lượng $E \gg mc^2$ đến muộn hơn ánh sáng một khoảng thời gian $t\,(1 - \beta_u)$, trong đó $t$ là thời gian ánh sáng đi hết quãng đường. Tìm độ trễ với $mc^2 = \qty{1}{eV}$ và $E = \qty{10}{MeV}$. (b) Nếu các neutrino xuất phát cùng một lúc, thì khối lượng bằng bao nhiêu sẽ làm thời điểm đến của các neutrino 10 và 20 MeV trải ra trong 13 giây? (c) Điều này cho biết gì về khối lượng của neutrino?
+Siêu tân tinh SN 1987A, cách 168 000 năm ánh sáng, đã phát ra một loạt neutrino. Hai máy dò Kamiokande II và IMB đã bắt được 19 hạt trong số đó trong vòng 13 giây, với năng lượng từ 7,5 đến 40 MeV [@hirata1987; @bionta1987]. (a) Một neutrino khối lượng $m$ và năng lượng $E \gg mc^2$ đến muộn hơn ánh sáng một khoảng thời gian $t\,(1 - \beta_u)$, trong đó $t$ là thời gian ánh sáng đi hết quãng đường. Tìm độ trễ với $mc^2 = \qty{1}{eV}$ và $E = \qty{10}{MeV}$. (b) Nếu các neutrino xuất phát cùng một lúc, thì khối lượng bằng bao nhiêu sẽ làm thời điểm đến của các neutrino 10 và 20 MeV trải ra trong 13 giây? (c) Điều này cho biết gì về khối lượng của neutrino?
 :::

@@ -49,5 +49,5 @@ A proton of \qty{6.8}{TeV} goes round the ring of the Large Hadron Collider, \qt
 :::
 
 ::: exercise exr:emc-sn1987a {level=3 kind=estimation}
-The supernova SN 1987A, 168 000 light years away, sent out a burst of neutrinos. About two dozen of them were caught on the Earth within 13 seconds, with energies between 7.5 and 40 MeV. (a) A neutrino of mass $m$ and energy $E \gg mc^2$ arrives later than light by the time $t\,(1 - \beta_u)$, where $t$ is the time light takes. Find the delay for $mc^2 = \qty{1}{eV}$ and $E = \qty{10}{MeV}$. (b) If the neutrinos left at one moment, what mass would spread the arrivals of neutrinos of 10 and 20 MeV over 13 seconds? (c) What does this say about the mass of the neutrino?
+The supernova SN 1987A, 168 000 light years away, sent out a burst of neutrinos. The detectors Kamiokande II and IMB caught 19 of them within 13 seconds, with energies between 7.5 and 40 MeV [@hirata1987; @bionta1987]. (a) A neutrino of mass $m$ and energy $E \gg mc^2$ arrives later than light by the time $t\,(1 - \beta_u)$, where $t$ is the time light takes. Find the delay for $mc^2 = \qty{1}{eV}$ and $E = \qty{10}{MeV}$. (b) If the neutrinos left at one moment, what mass would spread the arrivals of neutrinos of 10 and 20 MeV over 13 seconds? (c) What does this say about the mass of the neutrino?
 :::
