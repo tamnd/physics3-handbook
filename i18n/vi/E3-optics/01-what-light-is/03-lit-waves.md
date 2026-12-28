@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng là sóng
 source: content/E3-optics/01-what-light-is/03-lit-waves.md
-source_hash: "69071266"
+source_hash: "72ec82a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Một lỗ mở phải lớn đến đâu thì tia sáng mới là đủ? @fig:l
 
 Quy tắc đằng sau ba bức tranh này là quy tắc từ M2 cho âm thanh: một sóng đi qua một lỗ mở có bề rộng $a$ loe ra một góc khoảng
 $$ \theta \approx \frac{\lambda}{a} . $$ {#eq:lit-spread}
-Ở khoảng cách $L$, sự loe ra này cộng thêm khoảng $\lambda L/a$ vào bề rộng của vệt sáng. Tia sáng là đủ khi lượng này nhỏ so với chính lỗ mở, $\lambda L/a \ll a$, hay $a^2 \gg \lambda L$. Với các khe của @fig:lit-rays-or-waves, $a^2/(\lambda L)$ bằng 19; 0,19 và 0,0019. Chương 10 gọi tỉ số này là số Fresnel.
+Ở khoảng cách $L$, sự loe ra này cộng thêm khoảng $\lambda L/a$ vào bề rộng của vệt sáng. Tia sáng là đủ khi lượng này nhỏ so với chính lỗ mở, $\lambda L/a \ll a$, hay $a^2 \gg \lambda L$. Với các khe của @fig:lit-rays-or-waves, $a^2/(\lambda L)$ bằng 19; 0,19 và 0,0019. Chương 10 dùng nửa bề rộng $b = a/2$, và gọi $b^2/(\lambda L)$, một phần tư tỉ số này, là số Fresnel.
 
 Góc $\lambda/a$ cho bạn biết ngay nên dùng bức tranh nào. Với ánh sáng lục, \qty{550}{nm}, một ô cửa rộng \qty{0.8}{m} làm ánh sáng loe ra $7 \times 10^{-7}$ radian, và không ai có thể thấy điều đó. Con ngươi của mắt bạn, \qty{3}{mm}, cho $2 \times 10^{-4}$ radian, cỡ chi tiết nhỏ nhất mà mắt bạn có thể thấy. Một sợi tóc dày \qty{60}{\micro m} cho $9 \times 10^{-3}$ radian, và ở \qty{2}{m} hình ảnh của nó rộng cỡ xentimét. Âm thanh có bước sóng cỡ một mét, nên nó đi vòng qua các ô cửa và góc tường. Ánh sáng có bước sóng cỡ nửa micrômét, nên nó đi vòng qua sợi tóc và khe hẹp nhưng tạo ra bóng sắc nét của ô cửa.
 

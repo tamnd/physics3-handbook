@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="97.85pt" viewBox="0 0 377.37 97.85">
 <!-- figure f4-11-tents from figs/F4/f4-11-tents.py, function tents; fig:grn-tents -->
-<metadata id="m3-figure">{"name": "f4-11-tents", "source": "figs/F4/f4-11-tents.py", "function": "tents", "labels": ["fig:grn-tents"], "sha256": "5a3fdae7fa9758e4afbc38da353d1ab205f13aeb850435f9883ce0c54b67e2ba", "alt": "(a) Three tents hanging below a level line of length L, each two straight pieces that meet at a corner: under a load at a quarter, at the middle and at three quarters of the way. The corners lie on a dotted parabola, deepest at the middle. (b) Two bags at a quarter and two thirds of the way: the tent of each bag dashed, and the cord, highlighted, three straight pieces that are the sum of the two tents."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-tents", "source": "figs/F4/f4-11-tents.py", "function": "tents", "labels": ["fig:grn-tents"], "sha256": "ec131c35cbe301a45fa21c139d9fd30f5eb180492e10db43c9dc5d16fce376ed", "alt": "(a) Three tents hanging below a level line of length L, each two straight pieces that meet at a corner: under a load at a quarter, at the middle and at three quarters of the way. The corners lie on a dotted parabola, deepest at the middle. (b) Two bags at a quarter and two thirds of the way: the tent of each bag dashed, and the cord, highlighted, three straight pieces that are the sum of the two tents."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ Mỗi trục của một hệ quy chiếu là một đường sự kiện. Trụ
 *Các góc.* Đường $x = \beta\,ct$ nghiêng khỏi trục $ct$ một góc $\theta$ với $\tan\theta = \beta$. Đường $ct = \beta x$ nâng lên khỏi trục $x$ đúng một góc như vậy. Vậy trên giản đồ của $S$, các trục của $S'$ là
 
 $$
-ct' \text{ axis:}\ x = \beta\,ct , \qquad x' \text{ axis:}\ ct = \beta x , \qquad \tan\theta = \beta .
+ct' \text{ (trục):}\ x = \beta\,ct , \qquad x' \text{ (trục):}\ ct = \beta x , \qquad \tan\theta = \beta .
 $$ {#eq:std-axes}
 :::
 

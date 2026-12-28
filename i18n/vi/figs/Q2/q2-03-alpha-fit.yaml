@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-03-alpha-fit.py in Vietnamese.
+'measured, in seconds': 'đo được, tính bằng giây'
+'computed, in seconds': 'tính được, tính bằng giây'
+'(a)~the measured values': '(a)~các giá trị đo được'
+'(b)~the model': '(b)~mô hình'
+'Two panels of dots with half-lives on logarithmic scales from ten to the minus 8 to ten to the 20 seconds. Panel a: against Z d over the root of Q, from 26 to 46, the measured values rise in a narrow band that is nearly straight. Panel b: the computed values against the measured ones follow the line of equal values over the whole range. The dot Po lies a little below the line. The dot Hs lies far below it, at 1 second measured and 0.0002 seconds computed.': 'Hai hình gồm các chấm, có chu kì bán rã trên thang logarit từ mười mũ trừ 8 đến mười mũ 20 giây. Hình a: theo Z d chia cho căn bậc hai của Q, từ 26 đến 46, các giá trị đo được đi lên thành một dải hẹp gần như thẳng. Hình b: các giá trị tính được nằm dọc theo đường của các giá trị bằng nhau, trên cả khoảng ấy. Chấm Po nằm dưới đường này một chút. Chấm Hs nằm thấp hơn nhiều, tại 1 giây đo được và 0,0002 giây tính được.'

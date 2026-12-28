@@ -1,6 +1,6 @@
 """F4, Chapter 11, fig:grn-exr-free-end. The cord of exr:grn-free-end with a ring on a smooth pole at its end.
 
-L = 1.20 m, FT = 6.0 N, a bag of 50 g at x' = 30 cm. G = x_</FT: the cord falls straight from the nail to the bag,
+L = 1.20 m, FT = 6.0 N, a bag of 50 g at x' = 30 cm. G = x_</FT: the cord falls straight from the post to the bag,
 24.5 mm down (asserted), and runs level from the bag to the ring. Drawn ten times deeper; the pole is upright at
 x = L, the ring a small circle on it.
 """

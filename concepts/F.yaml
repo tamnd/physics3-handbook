@@ -1334,3 +1334,25 @@
     vi: độ phân giải của máy dò
   home: F6/01-probability-for-data/05-prb-transform
   prerequisites: [instrument-resolution, experimental-standard-deviation]
+- id: likelihood-function
+  term:
+    en: likelihood function
+    vi: hàm hợp lí
+  forms:
+    en: [likelihood functions]
+  home: F6/02-likelihood/01-lik-function
+  prerequisites: [tail-probability]
+- id: maximum-likelihood-estimate
+  term:
+    en: maximum-likelihood estimate
+    vi: ước lượng hợp lí cực đại
+  forms:
+    en: [maximum-likelihood estimates]
+  home: F6/02-likelihood/02-lik-maximum
+  prerequisites: [likelihood-function]
+- id: score
+  term:
+    en: score
+    vi: hàm điểm
+  home: F6/02-likelihood/02-lik-maximum
+  prerequisites: [maximum-likelihood-estimate]

@@ -1164,6 +1164,18 @@
     vi: bộ lọc thông dải
   home: E2/02-signals-in-time-and-frequency/04-sig-second-order
   prerequisites: [frequency-response, resonance-electric]
+- id: rise-time
+  term:
+    en: rise time
+    vi: thời gian tăng
+  home: E2/02-signals-in-time-and-frequency/05-sig-time-and-frequency
+  prerequisites: [time-constant, corner-frequency]
+- id: lumped-circuit-model
+  term:
+    en: lumped circuit model
+    vi: mô hình mạch thông số tập trung
+  home: E2/02-signals-in-time-and-frequency/06-sig-lumped
+  prerequisites: [electromagnetic-wave, frequency-response]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -1742,7 +1754,7 @@
   term:
     en: Huygens-Fresnel principle
     vi: nguyên lí Huygens-Fresnel
-  home: E3/10-diffraction
+  home: E3/10-diffraction/01-dif-huygens-fresnel
   prerequisites: [huygens-principle, interference]
 - id: fresnel-number
   term:
@@ -1750,13 +1762,13 @@
     vi: số Fresnel
   forms:
     en: [Fresnel numbers]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/01-dif-huygens-fresnel
   prerequisites: [huygens-fresnel-principle]
 - id: fraunhofer-diffraction
   term:
     en: Fraunhofer diffraction
     vi: nhiễu xạ Fraunhofer
-  home: E3/10-diffraction
+  home: E3/10-diffraction/01-dif-huygens-fresnel
   prerequisites: [fresnel-number]
 - id: single-slit-pattern
   term:
@@ -1764,7 +1776,7 @@
     vi: ảnh nhiễu xạ qua một khe
   forms:
     en: [single-slit patterns]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/02-dif-slit
   prerequisites: [fraunhofer-diffraction]
 - id: airy-pattern
   term:
@@ -1772,7 +1784,7 @@
     vi: ảnh nhiễu xạ Airy
   forms:
     en: [Airy patterns]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/03-dif-circle
   prerequisites: [fraunhofer-diffraction]
 - id: babinet-principle
   term:

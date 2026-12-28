@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.52pt" height="133.82pt" viewBox="0 0 370.52 133.82">
 <!-- figure m3-03-grid from figs/M3/m3-03-grid.py, function grid; fig:act-grid -->
-<metadata id="m3-figure">{"name": "m3-03-grid", "source": "figs/M3/m3-03-grid.py", "function": "grid", "labels": ["fig:act-grid"], "sha256": "88d8d171f333c00c30026d3887b4b5a4a2db3ee3df2e54e9e8350aa643093b62", "alt": "Two panels. (a) A graph of the height in metres, from 0 to 1.6, against the time from 0 to 1 second. Eleven dots joined by straight segments lie on a grey parabola that rises to about 1.2 metres. One dot near the right is lifted above the others as an open dot, with dashed segments to its neighbours, marked delta. (b) The same axes. Three broken lines start low and flat and rise toward a dashed parabola: after 5 sweeps a low arch, after 20 sweeps a higher one, and after 50 sweeps almost on the parabola."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-grid", "source": "figs/M3/m3-03-grid.py", "function": "grid", "labels": ["fig:act-grid"], "sha256": "8e40fbdb18f4f86797e9ddec19d24116f9b44cc57599743f777be27d9d5b288d", "alt": "Two panels. (a) A graph of the height in metres, from 0 to 1.6, against the time from 0 to 1 second. Eleven dots joined by straight segments lie on a grey parabola that rises to about 1.2 metres. One dot near the right is lifted above the others as an open dot, with dashed segments to its neighbours, marked delta. (b) The same axes. Three broken lines start low and flat and rise toward a dashed parabola: after 5 sweeps a low arch, after 20 sweeps a higher one, and after 50 sweeps almost on the parabola."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,7 +218,7 @@
 <use xlink:href="#glyph-1-2" x="39.517" y="10.021"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="94.106" y="43.671"/>
+<use xlink:href="#glyph-1-4" x="100.148" y="28.468"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="28.367" y="126.205"/>
