@@ -100,7 +100,7 @@ $$ {#eq:lrt-inverse}
 
 Đó chính là @eq:lrt-boost với $v$ được thay bằng $-v$, đúng như nguyên lí tương đối đòi hỏi. @sec:lrt-matrix kiểm tra điều này bằng ma trận.
 
-Ở các tốc độ thường ngày, phép biến đổi phải trở lại phép biến đổi Galilei, vì quy tắc ấy đã đúng suốt ba thế kỉ. Khi $v$ nhỏ so với $c$, $\gamma$ bằng 1 với sai khác cỡ $v^2/2c^2$ (@eq:pst-gamma-small), và dòng thứ nhất là $x' = x - vt$. Dòng thời gian là $t' = t - vx/c^2$. Với một ô tô chạy \qty{30}{m/s} và một sự kiện ở cách \qty{1000}{km}, số hạng cuối bằng $30 \times 10^6/(2.998 \times 10^8)^2 = \qty{3.3e-10}{s}$. Không đồng hồ nào thời Galilei hay Newton có thể nhận ra một phần ba nano giây, nên $t' = t$ trông như đúng tuyệt đối.
+Ở các tốc độ thường ngày, phép biến đổi phải trở lại phép biến đổi Galilei, vì quy tắc ấy đã đúng suốt ba thế kỉ. Khi $v$ nhỏ so với $c$, $\gamma$ bằng 1 với sai khác cỡ $v^2/2c^2$ (@eq:pst-gamma-small), và dòng thứ nhất là $x' = x - vt$. Dòng thời gian là $t' = t - vx/c^2$. Với một ô tô chạy \qty{30}{m/s} và một sự kiện ở cách \qty{1000}{km}, số hạng cuối bằng $30 \times 10^6/(2.998 \times 10^8)^2 = \qty{3.3e-10}{s}$. Không đồng hồ nào thời Galilei hay Newton có thể nhận ra một phần ba nanô giây, nên $t' = t$ trông như đúng tuyệt đối.
 
 ## Tọa độ của một chớp sáng
 

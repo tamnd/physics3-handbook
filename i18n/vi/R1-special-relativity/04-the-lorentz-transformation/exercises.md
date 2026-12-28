@@ -17,7 +17,7 @@ Giải hai dòng của @eq:lrt-boost để tìm $x$ và $t$. Chứng tỏ rằng
 :::
 
 ::: exercise exr:lrt-slow {level=2 kind=estimation}
-Một máy bay chở khách bay với tốc độ \qty{250}{m/s}. Gọi $S'$ là hệ quy chiếu của nó, với hai gốc tọa độ trùng nhau ở thời điểm không. Một sự kiện xảy ra lúc $t = 0$, ở phía trước \qty{5000}{km} dọc theo đường bay. (a) Tìm số hạng $vx/c^2$ trong thời điểm $t'$ của nó. (b) Hệ số $\gamma$ làm $x'$ thay đổi chừng $x(\gamma - 1)$. Hãy tìm lượng ấy. (c) Một đồng hồ chính xác tới một nano giây có thể phát hiện được lượng nào trong hai lượng trên?
+Một máy bay chở khách bay với tốc độ \qty{250}{m/s}. Gọi $S'$ là hệ quy chiếu của nó, với hai gốc tọa độ trùng nhau ở thời điểm không. Một sự kiện xảy ra lúc $t = 0$, ở phía trước \qty{5000}{km} dọc theo đường bay. (a) Tìm số hạng $vx/c^2$ trong thời điểm $t'$ của nó. (b) Hệ số $\gamma$ làm $x'$ thay đổi chừng $x(\gamma - 1)$. Hãy tìm lượng ấy. (c) Một đồng hồ chính xác tới một nanô giây có thể phát hiện được lượng nào trong hai lượng trên?
 :::
 
 ::: exercise exr:lrt-sideways-light {level=2 kind=derivation}
