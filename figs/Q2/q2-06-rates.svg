@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.79pt" height="158.37pt" viewBox="0 0 367.79 158.37">
 <!-- figure q2-06-rates from figs/Q2/q2-06-rates.py, function rates; fig:cmt-rates -->
-<metadata id="m3-figure">{"name": "q2-06-rates", "source": "figs/Q2/q2-06-rates.py", "function": "rates", "labels": ["fig:cmt-rates"], "sha256": "fb380ec6f5f48cdeb1a1e77bcca2a8b4b0840f89e870f1509d9b1b6484d2d7dd", "alt": "Panel a: three rows. In the first a filled hill stands at plus 1 and the line of its mirror image at minus 1. An eighth of a period later they are closer, and after a quarter they lie on top of each other. Panel b: the time from 0 to one period. The mean place is a cosine from 1 to minus 1 and back. The mean momentum follows a quarter period behind it. The energy is a level line at 1.0, and the parity is a level line at 0.37."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-rates", "source": "figs/Q2/q2-06-rates.py", "function": "rates", "labels": ["fig:cmt-rates"], "sha256": "601a245e8bac3bf97c684d64878d4f06a976a18f2bf38d072dbb9d17dcd6c1f9", "alt": "Panel a: three rows. In the first a filled hill stands at plus 1 and the line of its mirror image at minus 1. An eighth of a period later they are closer, and after a quarter they lie on top of each other. Panel b: the time from 0 to one period. The mean place is a cosine from 1 to minus 1 and back. The mean momentum is a quarter period ahead of it: it first goes down to minus 1. The energy is a level line at 1.0, and the parity is a level line at 0.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
