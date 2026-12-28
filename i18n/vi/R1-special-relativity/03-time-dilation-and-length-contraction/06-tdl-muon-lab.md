@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: muon trên mái nhà và dưới chân tòa nhà"
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/06-tdl-muon-lab.md
-source_hash: "40f45356"
+source_hash: "ea0be04a"
 translator: agent
 reviewed_by: ""
 ---
 
-Frisch và Smith cần một ngọn núi, một tấn sắt và một máy dò lớn (@sec:tdl-muons-cosmic). Một phép thử nhỏ hơn thì vừa một chiếc ba lô. Hãy đếm muon trên mái một tòa nhà cao, rồi trên bãi đất trống dưới chân nó. Giữa hai chỗ, mỗi muon đi qua lớp không khí dày bằng chiều cao của tòa nhà. Nếu đồng hồ của nó không chạy chậm, sẽ có nhiều muon hơn hẳn phân rã dọc đường.
+Frisch và Smith cần một ngọn núi, một tấn sắt và một máy dò lớn (@sec:tdl-muons-cosmic). Một phép thử nhỏ hơn thì vừa một chiếc ba lô. Hãy đếm muon trên mái một tòa nhà cao, rồi trên bãi đất trống dưới chân nó (@fig:tdl-lab-setup). Giữa hai chỗ, mỗi muon đi qua lớp không khí dày bằng chiều cao của tòa nhà. Nếu đồng hồ của nó không chạy chậm, sẽ có nhiều muon hơn hẳn phân rã dọc đường.
 
 ::: figure fig:tdl-lab-setup {fig=r1-03-lab-setup width=1}
 Dụng cụ và hai chỗ đo. (a) Hai máy dò CosmicWatch đặt chồng lên nhau. Mỗi máy chứa một tấm chất nhấp nháy bằng nhựa $5 \times 5 \times 1$ cm trong vỏ của nó. Một dây ngắn nối hai máy, để chúng chỉ đếm muon đi qua cả hai tấm, và một sạc dự phòng cấp điện cho chúng. (b) Mái của một tòa nhà cao \qty{100}{m}, cách xa mép mái, và bãi đất trống dưới chân tòa nhà, cách xa các bức tường. Giữa hai chỗ, một muon đi qua \qty{100}{m} không khí.

@@ -2,7 +2,7 @@
 title: "Lab: muons on a roof and at its foot"
 ---
 
-Frisch and Smith needed a mountain, a tonne of iron and a large detector (@sec:tdl-muons-cosmic). A smaller test fits in a backpack. Count the muons on the roof of a tall building, then on open ground at its foot. Between the two places each muon crosses the air of the height of the building. If its clock did not run slow, many more would decay on the way.
+Frisch and Smith needed a mountain, a tonne of iron and a large detector (@sec:tdl-muons-cosmic). A smaller test fits in a backpack. Count the muons on the roof of a tall building, then on open ground at its foot (@fig:tdl-lab-setup). Between the two places each muon crosses the air of the height of the building. If its clock did not run slow, many more would decay on the way.
 
 ::: figure fig:tdl-lab-setup {fig=r1-03-lab-setup width=1}
 The kit and the two places. (a) Two CosmicWatch detectors, one on the other. Each holds a slab of plastic scintillator $5 \times 5 \times 1$ cm in its case. A short cable joins them, so that they count only a muon that crosses both, and a power bank runs them. (b) The roof of a building \qty{100}{m} tall, away from the edge, and open ground at its foot, away from the walls. Between the two places a muon crosses \qty{100}{m} of air.
