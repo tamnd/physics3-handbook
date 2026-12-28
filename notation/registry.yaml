@@ -583,6 +583,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the angle with the tangent $\kappa/k_1$'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the angle of the string from the vertical'
@@ -651,6 +654,9 @@ symbols:
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the radius of an orbit, or the distance from the nucleus'
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the part of the amplitude that the front edge reflects'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'a root of $f$'
@@ -750,6 +756,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the transmission probability'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the period of the density of two states'
@@ -1065,6 +1074,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the length over which a smooth step rises from 10 % to 90 %'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the size of a speckle grain'
@@ -1342,6 +1354,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the full width at half maximum of a resonance'
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the phase difference of a plate'
@@ -1356,6 +1371,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the number of half waves in a barrier'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the number of trials'
@@ -1576,6 +1594,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the bound on the error of the central difference'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the incident field'
@@ -1815,6 +1836,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the amplitude of the wave behind a step'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the constant $f''''(r)/(2f''(r))$ of the error law'
@@ -2142,6 +2166,9 @@ symbols:
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the mass of an atom or a molecule'
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the mass at the peak of a resonance'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the mean anomaly, $2\pi(t - t_\mathrm{p})/P$'
@@ -2248,6 +2275,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the delay of a reflected packet'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the mean life of a particle at rest'
@@ -2691,6 +2721,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the order of a method'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the order of convergence'
@@ -3027,6 +3060,9 @@ symbols:
     meaning: 'the period of the pendulum of 1 m in a fit'
     volume: F1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the transmission probability of one of two equal barriers'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the temperature of the lower face of a wall
@@ -3489,6 +3525,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the amplitude of the incoming wave'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the part of the light that a mirror absorbs'
@@ -3654,6 +3693,9 @@ symbols:
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the slope of $D$ against $n$'
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the height of a thin barrier times its width'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3
         meaning: 'the action of a path, $\int\mathcal{L}\,\mathrm{d}t$'
@@ -3709,6 +3751,9 @@ symbols:
     meaning: the position at t = 0
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the place of the hard wall that reflects like a step'
       - scope: F3/02-series
         meaning: the position of a stable equilibrium
       # F2 chapter 9, Fitting a straight line
@@ -3749,6 +3794,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the energy of the particles of a beam'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the energy of a stationary state'
@@ -3961,6 +4009,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the constant of the tail in a step or a barrier'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the constant of the tail outside a well'
@@ -4025,6 +4076,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the depth of the tail under a step'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the relative phase of the waves of two slits'
@@ -4175,6 +4229,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the width of a barrier or a well'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the width of a box or of a well'
@@ -4352,6 +4409,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the speed of the sprinter'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the speed of a ball with the same energy at the same place'
@@ -4447,6 +4507,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'a point between the nodes in a Taylor remainder'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: '$ka$ in a finite well'
@@ -4477,6 +4540,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the step of a difference'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the height of a fall, in metres'
@@ -4988,6 +5054,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the clear energies of a barrier'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the energy of the state number $n$'
@@ -5092,6 +5161,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'a deviation in units of the standard deviation'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'half of the phase of the wave across a well'
@@ -5206,6 +5278,9 @@ symbols:
     meaning: the depth of the Lennard-Jones well
     volume: F3
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the height of a step or a barrier, or the depth of a well'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the depth of a finite well'
@@ -5588,6 +5663,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the reflection probability'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the ratio of the rate at the foot to the rate on the roof'
@@ -6054,6 +6132,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the probability that a Gaussian variable of mean 0 and standard deviation 1 lies below $z$'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the momentum-space wave function'
@@ -6802,6 +6883,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the amplitude of the reflected wave'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the binding energy of a particle in a well'
@@ -6860,6 +6944,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the amplitude of the wave behind a barrier'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the function whose time derivative is added to $\mathcal{L}$'
@@ -7396,6 +7483,10 @@ symbols:
     macro: 'E_i'
     meaning: 'the energy of the first state of a jump'
     volume: Q1
+    local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the energy of lepton $i$'
   - latex: 'E_f'
     macro: 'E_f'
     meaning: 'the energy of the last state of a jump'
@@ -8384,6 +8475,9 @@ symbols:
     concept: measurement-uncertainty-f2
     volume: F2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the standard uncertainty of a split time'
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the covariance of the intercept and the slope'
@@ -8904,6 +8998,9 @@ symbols:
     meaning: 'the radius of the first face of a lens'
     volume: E3
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the reflection probability of one of two equal barriers'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the reflectance of the first mirror of a cavity'
@@ -9199,6 +9296,10 @@ symbols:
     meaning: 'the impulse response'
     concept: impulse-response
     volume: F4
+    local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the strain of a gravitational-wave detector'
   - latex: '\tilde{h}(\omega)'
     macro: '\tilde{h}(\omega)'
     meaning: 'the transfer function, the transform of $h$'
@@ -9514,10 +9615,18 @@ symbols:
     macro: 'k_1'
     meaning: the spring constant of the first of two springs that are joined
     volume: S14
+    local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the wave number in front of an edge'
   - latex: 'k_2'
     macro: 'k_2'
     meaning: the spring constant of the second of two springs that are joined
     volume: S14
+    local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the wave number behind an edge or inside a barrier'
   - latex: 'x_\text{min}'
     macro: 'x_\text{min}'
     meaning: 'the lower limit of a power-law tail'
@@ -10353,6 +10462,43 @@ symbols:
     macro: '\hat S_k'
     meaning: 'the partial sum held after $k$ terms'
     volume: F5
+  # F5 chapter 4, Derivatives and interpolation
+  - latex: 'D_+'
+    macro: 'D_+'
+    meaning: 'the forward difference'
+    volume: F5
+  - latex: 'D_-'
+    macro: 'D_-'
+    meaning: 'the backward difference'
+    volume: F5
+  - latex: 'D_0'
+    macro: 'D_0'
+    meaning: 'the central difference'
+    volume: F5
+  - latex: 'D^2'
+    macro: 'D^2'
+    meaning: 'the central second difference'
+    volume: F5
+  - latex: 'E_+'
+    macro: 'E_+'
+    meaning: 'the bound on the error of the forward difference'
+    volume: F5
+  - latex: 'h_+'
+    macro: 'h_+'
+    meaning: 'the best step of the forward difference'
+    volume: F5
+  - latex: 'h_0'
+    macro: 'h_0'
+    meaning: 'the best step of the central difference'
+    volume: F5
+  - latex: 'c_j'
+    macro: 'c_j'
+    meaning: 'the constant of the term in $h^{2j}$ of the central error'
+    volume: F5
+  - latex: 'T_{i,j}'
+    macro: 'T_{i,j}'
+    meaning: 'the entry in row $i$ and column $j$ of Richardson''s table'
+    volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'
     macro: 'U_g'
@@ -10705,6 +10851,23 @@ symbols:
     macro: 'w_\mathrm{sb}'
     meaning: 'the total width of the sidebands'
     volume: F6
+  - latex: 'm_{4\ell}'
+    macro: 'm_{4\ell}'
+    meaning: 'the mass of four leptons, as its rest energy'
+    volume: F6
+  - latex: '\mathbf{p}_i'
+    macro: '\mathbf{p}_i'
+    meaning: 'the momentum of lepton $i$, as $pc$'
+    volume: F6
+  - latex: '\sigma_\mathrm{det}'
+    macro: '\sigma_\mathrm{det}'
+    meaning: 'the detector resolution'
+    concept: detector-resolution
+    volume: F6
+  - latex: '\sigma_\mathrm{r}'
+    macro: '\sigma_\mathrm{r}'
+    meaning: 'the robust standard deviation'
+    volume: F6
   # Q2 chapter 2, The time-independent Schrödinger equation
   - latex: '\psi_n'
     macro: '\psi_n'
@@ -10781,6 +10944,12 @@ symbols:
     meaning: 'the input resistance of a meter or a stage'
     concept: input-resistance
     volume: E2
+  # Q2 chapter 3, Scattering and tunnelling in one dimension
+  - latex: '\psi_a'
+    macro: '\psi_a'
+    meaning: 'the value of the wave function at the back edge of a barrier'
+    concept: transmission-probability
+    volume: Q2
   # E2 Electronics, chapter 2
   - latex: 'G_\mathrm{dB}'
     macro: 'G_\mathrm{dB}'

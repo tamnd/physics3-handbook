@@ -8115,3 +8115,83 @@
   dim: T
   unit: s
   home: Q2/02-stationary-states
+- symbol: 'E'
+  name: energy of the particles of a beam
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'U_0'
+  name: height of a step or a barrier
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'k_1'
+  name: wave number in front of an edge
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'k_2'
+  name: wave number behind an edge
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'R'
+  name: reflection probability of a step or a barrier
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'T'
+  name: transmission probability of a step or a barrier
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'w'
+  name: width of a smooth step from 10 % to 90 %
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\kappa'
+  name: constant of the tail in a barrier
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\delta'
+  name: depth of the tail under a step
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\theta'
+  name: angle with the tangent kappa over k_1
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_0'
+  name: place of the hard wall that reflects like a step
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\tau'
+  name: delay of a packet reflected by a step
+  dim: T
+  unit: s
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'a'
+  name: width of a barrier or a well
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'E_n'
+  name: clear energies of a barrier
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'T_1'
+  name: transmission probability of one of two equal barriers
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'S'
+  name: height of a thin barrier times its width
+  dim: L^3 M T^-2
+  unit: J m
+  home: Q2/03-scattering-and-tunnelling

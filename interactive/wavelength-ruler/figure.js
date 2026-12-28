@@ -40,14 +40,14 @@ phbFigure("wavelength-ruler", (function () {
         if (e % 10 === 0) out.push(tx("num", X(e), Y + 22, "10" + sup(t.num(e, 0))));
       }
       out.push(tx("num", X1, Y + 40, vi ? "bước sóng (m)" : "wavelength (m)", "end"));
-      // the sizes to compare with
-      [[-14, vi ? "hạt nhân" : "nucleus", 74], [-10, vi ? "nguyên tử" : "atoms", 92], [Math.log10(5e-7),
-        vi ? "ánh sáng lục" : "green light", 74]].forEach(function (s) {
-        out.push(ln("line", X(s[0]), s[2] + 4, X(s[0]), Y), tx("num", X(s[0]), s[2], s[1]));
-      });
       // the wavelength of the body
       out.push(ln("path", xl, 40, xl, Y - 7) + '<polygon class="fill-a head" points="' + f(xl) + "," + f(Y - 1) +
         " " + f(xl - 3) + "," + f(Y - 8) + " " + f(xl + 3) + "," + f(Y - 8) + '"/>');
+      // the sizes to compare with, over the arrow: the white edge of the letters keeps the names clear of it
+      [[-14, vi ? "hạt nhân" : "nucleus", 74], [-10, vi ? "nguyên tử" : "atoms", 92], [Math.log10(5e-7),
+        vi ? "ánh sáng lục" : "green light", 74]].forEach(function (s) {
+        out.push(ln("line", X(s[0]), s[2] + 4, X(s[0]), Y), tx("lab", X(s[0]), s[2], s[1]));
+      });
       out.push(tx("lab a", Math.min(Math.max(xl, 110), 310), 32, NAME[vi ? "vi" : "en"][v.kind] + ": " + it("λ") +
         " = " + t.num(man, 2) + " × 10" + sup(t.num(ex, 0)) + " m"));
       out.push(tx("lab", X0, 180, it("v") + " = " + t.num(m.v, m.v < 10 ? 2 : 0) + " m/s", "start"));

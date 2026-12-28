@@ -36,8 +36,8 @@ say:
     en: "This wavelength is long enough to be measured: crystals, gratings or slits have shown wavelengths down to about 0.05 pm."
     vi: "Bước sóng này đủ dài để đo được: tinh thể, cách tử hay khe hẹp đã cho thấy những bước sóng nhỏ tới khoảng 0,05 pm."
   hidden:
-    en: "This wavelength is far below anything that has been measured. The body behaves as a particle on every scale we can test."
-    vi: "Bước sóng này nhỏ hơn rất nhiều so với mọi bước sóng từng đo được. Ở mọi thang đo mà ta kiểm tra được, vật này xử sự như một hạt."
+    en: "This wavelength is shorter than any that has been measured. In every experiment so far, such a body behaves as a particle."
+    vi: "Bước sóng này ngắn hơn mọi bước sóng từng đo được. Trong mọi thí nghiệm cho tới nay, một vật như vậy xử sự như một hạt."
 checks:
   # the start: a neutron at 2240 m/s, 0.177 nm
   - in: {}

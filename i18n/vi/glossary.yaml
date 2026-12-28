@@ -6283,6 +6283,10 @@ entries:
     vi: xác suất đuôi
     home: F6
     source: translation of the English term
+  - en: detector resolution
+    vi: độ phân giải của máy dò
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6313,6 +6317,21 @@ entries:
     home: Q2
     source: university textbooks
     note: a crystal layer so thin that the electrons in it have separate energies across the layer
+  - en: transmission probability
+    vi: xác suất truyền qua
+    home: Q2
+    source: university textbooks
+    note: the part of a steady beam that goes on at a step or a barrier, as a ratio of currents
+  - en: resonant tunnelling
+    vi: hiệu ứng đường hầm cộng hưởng
+    home: Q2
+    source: university textbooks
+    note: tunnelling through two barriers at the energy of a level between them, where all particles can pass
+  - en: Ramsauer-Townsend effect
+    vi: hiệu ứng Ramsauer-Townsend
+    home: Q2
+    source: university textbooks
+    note: slow electrons of certain energies pass atoms of argon or xenon almost without scattering
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

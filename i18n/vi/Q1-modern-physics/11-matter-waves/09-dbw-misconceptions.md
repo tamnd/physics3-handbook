@@ -13,7 +13,7 @@ Một viên bi chạy trên đường lượn sóng vẫn đi qua khe này hoặ
 :::
 
 ::: misconception mis:dbw-charge-cloud (Sóng là điện tích của electron bị trải ra)
-Nếu điện tích của một electron trải ra như sóng, đầu dò sẽ thấy một vầng sáng mờ phủ toàn bộ hình nhiễu xạ cùng lúc. Thay vào đó, đầu dò của Tonomura thấy từng chấm riêng lẻ, mỗi chấm là cả một electron tại một điểm (@xp:dbw-tonomura). Chưa ai từng tìm thấy một phần điện tích của electron. Quy tắc Born hiểu sóng là xác suất tìm thấy cả electron tại một chỗ (@eq:dbw-born). Chỉ hình tạo bởi nhiều electron mới tuân theo $|\psi|^2$ (@sec:dbw-one-at-a-time).
+Nếu điện tích của một electron trải ra như sóng, máy dò sẽ thấy một vầng sáng mờ phủ toàn bộ hình nhiễu xạ cùng lúc. Thay vào đó, máy dò của Tonomura thấy từng chấm riêng lẻ, mỗi chấm là cả một electron tại một điểm (@xp:dbw-tonomura). Chưa ai từng tìm thấy một phần điện tích của electron. Quy tắc Born hiểu sóng là xác suất tìm thấy cả electron tại một chỗ (@eq:dbw-born). Chỉ hình tạo bởi nhiều electron mới tuân theo $|\psi|^2$ (@sec:dbw-one-at-a-time).
 :::
 
 ::: misconception mis:dbw-crowd (Vân chỉ hình thành khi nhiều electron cùng đi qua)
@@ -29,5 +29,5 @@ Hệ thức de Broglie đúng cho mọi vật, nhưng với một quả bóng th
 :::
 
 ::: misconception mis:dbw-gentle-look (Có thể biết khe mà không động chạm tới các vân)
-Bất kì đầu dò nào cho biết electron đi qua khe nào cũng phải tương tác với electron. Ánh sáng phân biệt được hai khe phải có bước sóng ngắn hơn khoảng cách $d$ giữa chúng. Khi đó photon của nó mang động lượng lớn hơn $h/d$, và cú hích làm nhoè các vân (@sec:dbw-one-at-a-time). Mật độ trở thành $|\psi_1|^2 + |\psi_2|^2$, không có vân, @fig:dbw-two-slit (c). Quy tắc này đúng với mọi loại đầu dò. Khi đường đi có thể biết được, các biên độ không còn cộng với nhau nữa.
+Bất kì máy dò nào cho biết electron đi qua khe nào cũng phải tương tác với electron. Ánh sáng phân biệt được hai khe phải có bước sóng ngắn hơn khoảng cách $d$ giữa chúng. Khi đó photon của nó mang động lượng lớn hơn $h/d$, và cú hích làm nhoè các vân (@sec:dbw-one-at-a-time). Mật độ trở thành $|\psi_1|^2 + |\psi_2|^2$, không có vân, @fig:dbw-two-slit (c). Quy tắc này đúng với mọi loại máy dò. Khi đường đi có thể biết được, các biên độ không còn cộng với nhau nữa.
 :::

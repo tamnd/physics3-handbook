@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-04-richardson.py in Vietnamese.
+'$|\text{error}|$': '$|\text{sai số}|$'
+'central': 'trung tâm'
+'one step': 'một bước'
+'two steps': 'hai bước'
+'three steps': 'ba bước'
+'A graph of the size of the error on a logarithmic scale, from 10 to the -16 to 0.1, against the step h on a logarithmic scale, from about 0.001 to 1. Four sets of dots fall along straight lines as h shrinks, each steeper than the one before. Hollow black dots, labelled central, fall from about 0.06 to about 10 to the -7. Filled black dots, labelled one step, fall from about 5 times 10 to the -4 to below 10 to the -13. Filled accent dots, labelled two steps, and hollow accent dots, labelled three steps, fall faster still and stop near 10 to the -15.': 'Một đồ thị của độ lớn của sai số trên thang lôgarit, từ 10 mũ −16 đến 0,1, theo bước h trên thang lôgarit, từ khoảng 0,001 đến 1. Bốn nhóm chấm nằm dọc theo các đường thẳng khi h nhỏ dần, nhóm sau dốc hơn nhóm trước. Các chấm rỗng màu đen, có nhãn trung tâm, đi xuống từ khoảng 0,06 tới khoảng 10 mũ −7. Các chấm đặc màu đen, có nhãn một bước, đi xuống từ khoảng 5 lần 10 mũ −4 tới dưới 10 mũ −13. Các chấm đặc màu nhấn, có nhãn hai bước, và các chấm rỗng màu nhấn, có nhãn ba bước, đi xuống còn nhanh hơn và dừng lại gần 10 mũ −15.'
