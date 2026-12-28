@@ -1,0 +1,89 @@
+# E3, chapter 11, fig:fop-apertures. An opening on a grid of 40 x 40 cells of 6.25 um (a box 0.25 mm across) and
+# its far pattern |T(f_x, f_y)|^2 / |T(0, 0)|^2 (eq:fop-transform), from a 2D DFT of the grid zero-padded to
+# 256 x 256, so that one bin is 0.625 mm^-1 and the bins -64 to 64 give -40 to 40 mm^-1; shaded on a log scale from
+# 1e-4 to 1. Computed, not simulated. The input p chooses an opening (the four of the still figure, a slit and a
+# clear mask); the reader also draws on the grid, and that drawing lives in figure.js. The input s moves the mask
+# sideways by whole cells, held so that the opening stays in the box: the pattern does not change (eq:fop-shift).
+# The first zero along f_x of a chosen opening comes from the formula of the text for the true shape (1/a, 1.2197/D,
+# 2/a for the triangle, 1/(2d) for the two holes, 1/w for the slit), so the checks are the formulas of the text, not
+# the DFT. The cells of each shape are the cells whose centres lie inside it: the square is exactly 16 x 16 cells
+# (0.0100 mm^2), the round hole 208 cells (0.00813 mm^2, against 0.00785 for the true circle). At the start values,
+# p = 0 and s = 0: the square, first zero at 10.0 mm^-1, as panel (a) of the still figure.
+inputs:
+  - key: p
+    label:
+      en: "Opening: 0 square, 1 round hole, 2 triangle, 3 two round holes, 4 slit, 5 clear"
+      vi: "Lỗ mở: 0 lỗ vuông, 1 lỗ tròn, 2 tam giác, 3 hai lỗ tròn, 4 khe, 5 xóa hết"
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+  - key: s
+    label:
+      en: "Move the mask sideways: <var>x</var><sub>0</sub> in cells of 6.25 µm"
+      vi: "Dịch mặt nạ sang ngang: <var>x</var><sub>0</sub> tính bằng ô 6,25 micrômét"
+    min: -12
+    max: 12
+    step: 1
+    start: 0
+readout:
+  - key: A
+    label:
+      en: "open area <var>T</var>(0, 0)"
+      vi: "diện tích lỗ mở <var>T</var>(0, 0)"
+    unit: "mm<sup>2</sup>"
+    digits: 4
+  - key: fz
+    label:
+      en: "first zero along <var>f</var><sub>x</sub>"
+      vi: "điểm không đầu tiên theo <var>f</var><sub>x</sub>"
+    unit: "mm<sup>−1</sup>"
+    digits: 1
+  - key: n
+    label:
+      en: "open cells"
+      vi: "số ô mở"
+    unit: ""
+    digits: 0
+say:
+  square:
+    en: "The square has four straight edges. Each edge throws a streak at right angles to itself, along both axes of the pattern. The first zero lies at 1/a = {fz} mm⁻¹."
+    vi: "Lỗ vuông có bốn cạnh thẳng. Mỗi cạnh tạo một vạch sáng vuông góc với chính nó, dọc theo hai trục của ảnh nhiễu xạ. Điểm không đầu tiên nằm ở 1/a = {fz} mm⁻¹."
+  round:
+    en: "A round hole has no straight edge, so its pattern is a set of rings. The first dark ring lies at 1.22/D = {fz} mm⁻¹."
+    vi: "Lỗ tròn không có cạnh thẳng nào, nên ảnh nhiễu xạ là các vòng tròn đồng tâm. Vòng tối đầu tiên nằm ở 1,22/D = {fz} mm⁻¹."
+  triangle:
+    en: "Each of the three sides throws a streak at right angles to itself, so the pattern has six arms. The triangle has no half-turn symmetry, but its pattern has it, since the mask is real."
+    vi: "Mỗi cạnh trong ba cạnh tạo một vạch sáng vuông góc với chính nó, nên ảnh nhiễu xạ có sáu nhánh. Tam giác không đối xứng khi quay nửa vòng, nhưng ảnh nhiễu xạ thì có, vì mặt nạ là thực."
+  holes:
+    en: "Two holes give the rings of one hole 0.05 mm across, crossed by fringes {ff} mm⁻¹ apart. That is 1/d, with the centres d = 0.15 mm apart."
+    vi: "Hai lỗ cho các vòng tròn của một lỗ đường kính 0,05 mm, bị cắt ngang bởi các vân cách nhau {ff} mm⁻¹. Đó là 1/d, với hai tâm cách nhau d = 0,15 mm."
+  slit:
+    en: "The slit is 0.05 mm wide and 0.25 mm tall. Its pattern is wide sideways and narrow upward, since a narrower opening spreads its pattern wider."
+    vi: "Khe rộng 0,05 mm và cao 0,25 mm. Ảnh nhiễu xạ trải rộng theo phương ngang và hẹp theo phương đứng, vì lỗ mở càng hẹp thì ảnh nhiễu xạ càng trải rộng."
+  moved:
+    en: "The mask moved {dx} µm sideways, and the pattern stayed the same. The shift multiplies T by a phasor of length 1."
+    vi: "Mặt nạ đã dịch sang ngang {dx} micrômét, và ảnh nhiễu xạ vẫn như cũ. Phép dịch nhân T với một phasor có độ dài 1."
+  drawn:
+    en: "Your opening lets through {A} mm². Its pattern looks the same after a half turn, as for any real mask. Each straight edge throws a streak at right angles to itself."
+    vi: "Lỗ mở bạn vẽ có diện tích {A} mm². Ảnh nhiễu xạ trông như cũ sau nửa vòng quay, như với mọi mặt nạ thực. Mỗi cạnh thẳng tạo một vạch sáng vuông góc với chính nó."
+  clear:
+    en: "The mask is closed, so no light passes. Press on the grid and drag to open cells."
+    vi: "Mặt nạ đóng kín, nên không có ánh sáng đi qua. Nhấn lên lưới rồi kéo để mở các ô."
+checks:
+  - in: {p: 0}
+    out: {A: 0.01, fz: 10, n: 256, sh: 0, say: square}
+  - in: {p: 1}
+    out: {fz: 12.196698912665044, n: 208, say: round}
+  - in: {p: 3}
+    out: {ff: 6.666666666666667, fz: 3.3333333333333335, say: holes}
+  - in: {p: 2}
+    out: {fz: 20, n: 112, say: triangle}
+  - in: {p: 4}
+    out: {fz: 20, A: 0.0125, n: 320, say: slit}
+  - in: {p: 5}
+    out: {n: 0, A: 0, fz: null, say: clear}
+  - in: {p: 0, s: 5}
+    out: {sh: 5, x0: 31.25, fz: 10, A: 0.01, say: moved}
+  - in: {p: 3, s: -12}
+    out: {sh: -4, x0: -25, say: moved}

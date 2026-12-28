@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-05-box-momentum.py in Vietnamese.
+'$0.05$': '$0{,}05$'
+'$0.1$': '$0{,}1$'
+'One smooth hump over the momentum, highest at zero with 0.129. Two dashed lines stand at plus and minus 1, where the curve still has the height 0.08. At plus and minus 3 the curve reaches zero. Beyond, two tiny bumps can hardly be seen.': 'Một cái bướu trơn theo động lượng, cao nhất tại không với 0,129. Hai đường đứt nét đứng ở cộng và trừ 1, nơi đường cong còn cao 0,08. Tại cộng và trừ 3, đường cong về đến không. Ra xa hơn là hai cái bướu tí hon khó nhìn thấy.'

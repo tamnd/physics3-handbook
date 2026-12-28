@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-04-switch.py in Vietnamese.
+'A circuit. On the left, a terminal marked pin, 0 or 5 volts, leads through a resistor of 470 ohms to the base of an npn transistor, with an arrow I B. The emitter goes down to the ground. The collector goes up, with an arrow I C, into a box marked LED lamp, 12 volts, 60 milliamperes, whose top is joined to a terminal at plus 12 volts.': 'Một mạch điện. Bên trái, một đầu nối ghi chân, 0 hoặc 5 vôn, nối qua điện trở 470 ôm tới cực gốc của một tranzito npn, với mũi tên I B. Cực phát nối xuống đất. Cực góp đi lên, với mũi tên I C, vào một khối ghi đèn LED, 12 vôn, 60 miliampe, mà đầu trên nối với một đầu nối ở cộng 12 vôn.'
+'pin': 'chân'
+'0 or 5 V': '0 hoặc 5 V'
+'LED lamp': 'đèn LED'
+'$12\ \mathrm{V},\ 60\ \mathrm{mA}$': '$12\ \mathrm{V};\ 60\ \mathrm{mA}$'

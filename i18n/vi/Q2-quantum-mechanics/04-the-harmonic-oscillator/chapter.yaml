@@ -1,5 +1,5 @@
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/chapter.yaml
-source_hash: "00ea5fb2"
+source_hash: "756dfa1f"
 translator: agent
 reviewed_by: ""
 title: Dao động tử điều hoà
@@ -8,4 +8,4 @@ concepts: [quantum-harmonic-oscillator, ladder-operators, coherent-state, anharm
 figures: [q2-04-opening, q2-04-well, q2-04-two-atoms, q2-04-ground, q2-04-costs, q2-04-bonds, q2-04-chains, q2-04-runaway, q2-04-why-equal, q2-04-states, q2-04-tails, q2-04-high, q2-04-ex-well, q2-04-ex-field, q2-04-ex-shots, q2-04-ex-density, q2-04-ladder, q2-04-phase, q2-04-table, q2-04-weights, q2-04-coherent, q2-04-morse, q2-04-isotope, q2-04-lab-steps, q2-04-lab-setup, q2-04-ex-weights]
 sims: []
 data: [nist-co-levels]
-sources: [huber1979, planck1900b, mulliken1925, heisenberg1925, schrodinger1926b, urey1932, schrodinger1926c, glauber1963, meekhof1996, maki1992, morse1929, mckellar2001, whittle2021, griffiths2018, shankar1994, landau1977]
+sources: [huber1979, planck1900b, mulliken1925, heisenberg1925, schrodinger1926b, urey1932, schrodinger1926c, glauber1963, meekhof1996, maki1992, morse1929, gordon2022, whittle2021, griffiths2018, shankar1994, landau1977]

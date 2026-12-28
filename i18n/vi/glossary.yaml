@@ -203,6 +203,11 @@ entries:
     home: S15
     source: school practice
     note: reading positions frame by frame from a video, as with the program Tracker
+  - en: lever
+    vi: đòn bẩy
+    home: S15
+    source: GDPT 2018
+    note: a rigid bar that turns about a fixed point, the fulcrum (điểm tựa)
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -3541,6 +3546,40 @@ entries:
     vi: hiệu ứng nhà kính
     home: B2
     source: GDPT 2018
+  - en: tonne of oil equivalent
+    vi: tấn dầu tương đương
+    home: B2
+    source: common use
+    note: the term of the Vietnamese decrees on the use of energy, as Nghị định 21/2011/NĐ-CP, with the symbol TOE; 1 TOE = 41.868 GJ
+  - en: energy per person
+    vi: năng lượng bình quân đầu người
+    home: B2
+    source: common use
+    note: the energy of a country in a year divided by its population, as in the statistics of energy
+  - en: primary energy
+    vi: năng lượng sơ cấp
+    home: B2
+    source: common use
+    note: the term of the Vietnamese statistics and plans of energy, as the Quy hoạch điện VIII
+  - en: final energy
+    vi: năng lượng cuối cùng
+    home: B2
+    source: common use
+    note: the energy that reaches the user, as in tiêu thụ năng lượng cuối cùng of the Vietnamese statistics
+  - en: useful energy
+    vi: năng lượng hữu ích
+    home: B2
+    source: university textbooks
+  - en: substitution method
+    vi: phương pháp thay thế
+    home: B2
+    source: common use
+    note: the method that counts the electricity of wind, sun, water and nuclear as the fuel a thermal power station would burn
+  - en: physical energy content method
+    vi: phương pháp hàm lượng năng lượng vật lí
+    home: B2
+    source: common use
+    note: the method of the IEA and, since 2026, of the Energy Institute; a word for word term, as there is no standard one
   # F3, chapter 1
   - en: vector quantity
     vi: đại lượng vectơ
@@ -3719,6 +3758,31 @@ entries:
     home: R1
     source: university textbooks
     note: a cause comes before its effect in every frame
+  - en: proper time
+    vi: thời gian riêng
+    home: R1
+    source: university textbooks
+    note: the time read by a clock that follows a world line between two events on it
+  - en: four-vector
+    vi: vectơ bốn chiều
+    home: R1
+    source: university textbooks
+    note: four components that change from one inertial frame to another by the Lorentz matrix, as (c dt, dx, dy, dz) does
+  - en: Minkowski metric
+    vi: mêtric Minkowski
+    home: R1
+    source: university textbooks
+    note: the table eta_{mu nu} = diag(1, -1, -1, -1) that gives the interval and the scalar product of four-vectors
+  - en: Lorentz invariant
+    vi: bất biến Lorentz
+    home: R1
+    source: university textbooks
+    note: a quantity that has the same value in every inertial frame
+  - en: four-velocity
+    vi: vận tốc bốn chiều
+    home: R1
+    source: university textbooks
+    note: the rate of change of the position four-vector of a body with its proper time, dx^mu/dtau
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
@@ -5532,7 +5596,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
     home: E3
     source: university textbooks
   - en: optical transfer function
@@ -6148,6 +6212,21 @@ entries:
     home: M3
     source: university textbooks
     note: a continuous family of changes that leaves the Lagrangian unchanged up to a total derivative keeps a quantity
+  - en: apsidal angle
+    vi: góc cận viễn
+    home: M3
+    source: translation of the English term
+    note: the angle that an orbit turns from a near point to the next far point
+  - en: Bertrand's theorem
+    vi: định lí Bertrand
+    home: M3
+    source: university textbooks
+    note: only the inverse-square pull and the spring close every bound orbit
+  - en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+    home: M3
+    source: university textbooks
+    note: the area across a beam whose particles a centre of force sends into a given set of directions
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6392,6 +6471,18 @@ entries:
     vi: phân bố độ lệch chuẩn hoá
     home: F6
     source: translation of the English term
+  - en: nonlinear fit
+    vi: phép khớp phi tuyến
+    home: F6
+    source: translation of the English term
+  - en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+    home: F6
+    source: translation of the English term
+  - en: covariance from the curvature
+    vi: hiệp phương sai từ độ cong
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6467,6 +6558,36 @@ entries:
     home: Q2
     source: university textbooks
     note: the departure of a real well from the parabola, and the number that measures it
+  - en: state vector
+    vi: vectơ trạng thái
+    home: Q2
+    source: university textbooks
+    note: the ket of a state; its components are probability amplitudes
+  - en: observable
+    vi: đại lượng quan sát được
+    home: Q2
+    source: university textbooks
+    note: a quantity that can be measured, given by a Hermitian operator; some books write quan sát được or only đại lượng vật lí
+  - en: quantum measurement
+    vi: phép đo lượng tử
+    home: Q2
+    source: university textbooks
+    note: it gives one eigenvalue by chance and leaves the state that belongs to it
+  - en: Hamiltonian operator
+    vi: toán tử Hamilton
+    home: Q2
+    source: university textbooks
+    note: the operator of the energy; it moves every state in time
+  - en: commutator of two operators
+    vi: giao hoán tử của hai toán tử
+    home: Q2
+    source: university textbooks
+    note: AB - BA; the running text says giao hoán tử after the first use
+  - en: compatible observables
+    vi: các đại lượng quan sát được tương thích
+    home: Q2
+    source: university textbooks
+    note: observables with a common basis; their operators commute
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2
@@ -6707,3 +6828,147 @@ entries:
     home: E2
     source: university textbooks
     note: a junction of a metal and a semiconductor
+  - en: breakdown
+    vi: đánh thủng
+    home: E2
+    source: university textbooks
+    note: the sudden large reverse current of a junction past a certain voltage
+  - en: Zener diode
+    vi: điốt Zener
+    home: E2
+    source: university textbooks
+    note: a diode made to break down at a low, chosen voltage; also điốt ổn áp
+  - en: Zener voltage
+    vi: điện áp Zener
+    home: E2
+    source: university textbooks
+  - en: avalanche breakdown
+    vi: đánh thủng thác lũ
+    home: E2
+    source: university textbooks
+    note: breakdown by carriers that knock more carriers free
+  - en: voltage reference
+    vi: nguồn chuẩn
+    home: E2
+    source: common use
+    note: a circuit that holds a known, steady voltage; also nguồn điện áp chuẩn
+  - en: light-emitting diode
+    vi: điốt phát quang
+    home: E2
+    source: university textbooks
+    note: usually written LED in Vietnamese as well
+  - en: PIN photodiode
+    vi: điốt quang PIN
+    home: E2
+    source: university textbooks
+    note: a layer of pure silicon lies between the p and the n side
+  - en: lux
+    vi: lux
+    home: E2
+    source: TCVN
+    note: the unit of illuminance, symbol lx
+  - en: solar cell
+    vi: pin mặt trời
+    home: E2
+    source: common use
+  # E2, chapter 4
+  - en: transistor
+    vi: tranzito
+    home: E2
+    source: university textbooks
+    note: E1 uses the same word
+  - en: bipolar transistor
+    vi: tranzito lưỡng cực
+    home: E2
+    source: university textbooks
+    note: also BJT
+  - en: emitter
+    vi: cực phát
+    home: E2
+    source: university textbooks
+    note: the terminal E of a bipolar transistor
+  - en: base (of a transistor)
+    vi: cực gốc
+    home: E2
+    source: university textbooks
+    note: the terminal B; some books say cực bazơ
+  - en: collector
+    vi: cực góp
+    home: E2
+    source: university textbooks
+    note: the terminal C; some books say cực colectơ
+  - en: current gain
+    vi: hệ số khuếch đại dòng điện
+    home: E2
+    source: university textbooks
+    note: beta or h_FE of a bipolar transistor
+  - en: active region
+    vi: vùng tích cực
+    home: E2
+    source: university textbooks
+    note: also vùng khuếch đại
+  - en: cut-off
+    vi: vùng ngắt
+    home: E2
+    source: university textbooks
+    note: the transistor carries no current
+  - en: saturation (of a transistor)
+    vi: bão hoà
+    home: E2
+    source: university textbooks
+    note: both junctions forward biased; the switch is fully on
+  - en: Early voltage
+    vi: điện áp Early
+    home: E2
+    source: university textbooks
+    note: after James Early
+  - en: field-effect transistor
+    vi: tranzito hiệu ứng trường
+    home: E2
+    source: university textbooks
+    note: also FET
+  - en: MOSFET
+    vi: MOSFET
+    home: E2
+    source: university textbooks
+    note: the English abbreviation is kept
+    kept: true
+  - en: gate
+    vi: cực cổng
+    home: E2
+    source: university textbooks
+    note: the terminal G of a field-effect transistor
+  - en: source (of a field-effect transistor)
+    vi: cực nguồn
+    home: E2
+    source: university textbooks
+    note: the terminal S
+  - en: drain
+    vi: cực máng
+    home: E2
+    source: university textbooks
+    note: the terminal D of a field-effect transistor
+  - en: threshold voltage
+    vi: điện áp ngưỡng
+    home: E2
+    source: university textbooks
+  - en: on resistance
+    vi: điện trở khi mở
+    home: E2
+    source: translation of the English term
+    note: the resistance of the channel of a MOSFET that is on
+  - en: flyback diode
+    vi: điốt dập
+    home: E2
+    source: common use
+    note: a diode across a coil; also điốt dập xung or điốt chống ngược
+  - en: relay
+    vi: rơle
+    home: E2
+    source: university textbooks
+    note: E1 uses the same word
+  - en: body diode
+    vi: điốt thân
+    home: E2
+    source: translation of the English term
+    note: the diode between the body and the drain of a MOSFET

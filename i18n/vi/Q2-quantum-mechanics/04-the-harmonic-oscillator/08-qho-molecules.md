@@ -1,7 +1,7 @@
 ---
 title: Một phân tử thật
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/08-qho-molecules.md
-source_hash: "4c319b68"
+source_hash: "081e7898"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Bây giờ ta tính cho phân tử nặng hơn được đàng hoàng. Trong $\m
 ::: example ex:qho-isotope (Cacbon 13, đúng đến một phần 50 000)
 Tính theo số sóng, $\hbar\omega$ trở thành $2169{,}81 \times 0{,}97771 = \qty{2121.4}{cm^{-1}}$. Phần hiệu chỉnh $\chi\,\hbar\omega = \qty{13.288}{cm^{-1}}$ trở thành $13{,}288 \times 0{,}95591 = \qty{12.702}{cm^{-1}}$. Vậy bậc thứ nhất là
 $$ 2121.44 - 2 \times 12.702 = \qty{2096.04}{cm^{-1}} . $$
-Bậc đo được là $\qty{2096.07}{cm^{-1}}$ [@mckellar2001]. Quy tắc đơn giản ở @sec:qho-everywhere cho 2095,5.
+Các vạch trong bảng HITRAN cho $\qty{2096.07}{cm^{-1}}$ [@gordon2022]. Quy tắc đơn giản ở @sec:qho-everywhere cho 2095,5.
 :::
 
 ::: figure fig:qho-isotope {fig=q2-04-isotope width=1}

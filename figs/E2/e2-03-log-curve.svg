@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.27pt" height="164.05pt" viewBox="0 0 311.27 164.05">
 <!-- figure e2-03-log-curve from figs/E2/e2-03-log-curve.py, function log_curve; fig:dio-log-curve -->
-<metadata id="m3-figure">{"name": "e2-03-log-curve", "source": "figs/E2/e2-03-log-curve.py", "function": "log_curve", "labels": ["fig:dio-log-curve"], "sha256": "0f35eeaa20cb97a67dbb3db607b6f5fb8d37586bc4353b4e5c5d822d9c70adce", "alt": "A graph of the forward voltage of a small diode, from 0.2 to 1.0 volt, across, against its current on a logarithmic scale from 1 microampere to 100 milliamperes, up. Four points from the data sheet lie on a solid line that is straight over most of the range and bends a little at the top. A step drawn on it marks a rise of 118 millivolts for a factor of ten in current. A dashed line through the point at 1 milliampere rises twice as steeply in current, 59 millivolts for each factor of ten: the ideal diode."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-log-curve", "source": "figs/E2/e2-03-log-curve.py", "function": "log_curve", "labels": ["fig:dio-log-curve"], "sha256": "070e1648ae32c3b1b95db3342ebb22d1d54077f9c56b8eefcb3a583892358522", "alt": "A graph of the forward voltage of a small diode, from 0.2 to 1.0 volt, across, against its current on a logarithmic scale from 1 microampere to 100 milliamperes, up. Four points from the data sheet lie on a solid line that is straight over most of the range and bends a little at the top. A step drawn on it marks a rise of 118 millivolts for a factor of ten in current. A dashed line through the point at 1 milliampere rises twice as steeply in current, 59 millivolts for each factor of ten: the ideal diode."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -255,13 +255,13 @@
 <use xlink:href="#glyph-3-0" x="41.215" y="11.104"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="188.703" y="25.852"/>
+<use xlink:href="#glyph-2-4" x="152.31" y="38.591"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="195.371" y="25.852"/>
+<use xlink:href="#glyph-2-5" x="158.978" y="38.591"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="203.626" y="25.852"/>
+<use xlink:href="#glyph-2-6" x="167.233" y="38.591"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-6" x="154.15" y="83.736"/>

@@ -1,0 +1,11 @@
+title: Năng lượng qua những con số
+budget: 36
+concepts: [tonne-of-oil-equivalent, energy-per-person, primary-energy, final-energy, useful-energy, substitution-method, physical-energy-content-method, national-energy-balance, rejected-energy]
+figures: [b2-01-opening, b2-01-scale, b2-01-per-person, b2-01-electricity, b2-01-population, b2-01-chain, b2-01-methods, b2-01-shares, b2-01-sectors, b2-01-sankey, b2-01-node, b2-01-llnl, b2-01-estimates, b2-01-sunlight, b2-01-lab-kit, b2-01-lab-hours, b2-01-lab-sankey, b2-01-ex-refinery, b2-01-ex-useful, b2-01-ex-meter, b2-01-ex-cooker, b2-01-ex-roof]
+sims: []
+data: [owid-energy, vietnam-balance]
+sources: [mackay2009, andrews2017, owid2026energy, owid2026method, ei2025, ei2026, unsd2025balances, llnl2026flow, gsa2026, nso2025yearbook]
+source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/chapter.yaml
+source_hash: "a3ebc274"
+translator: agent
+reviewed_by: ""

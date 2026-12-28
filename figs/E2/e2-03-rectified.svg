@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.52pt" height="128.46pt" viewBox="0 0 373.52 128.46">
 <!-- figure e2-03-rectified from figs/E2/e2-03-rectified.py, function rectified; fig:dio-rectified -->
-<metadata id="m3-figure">{"name": "e2-03-rectified", "source": "figs/E2/e2-03-rectified.py", "function": "rectified", "labels": ["fig:dio-rectified"], "sha256": "a6d450d6c841b674437b2f148c4d15e1e5cecfa730b6ca9881e1c946ff0adcb9", "alt": "Two graphs of voltage against time over 40 milliseconds. The first is the source, a sine between plus and minus 12.7 volts. The second is the load voltage: a row of four bumps, all above zero, one every 10 milliseconds, each with its peak at 10.7 volts and a short flat gap at zero near each crossing of the source. A thin dashed line shows the size of the source voltage above them."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-rectified", "source": "figs/E2/e2-03-rectified.py", "function": "rectified", "labels": ["fig:dio-rectified"], "sha256": "19f7ec02daca7d8a50e5b3c500aa8a9d24323e51f9b11b4a74cc8390fb4f40f2", "alt": "Two graphs of voltage against time over 40 milliseconds. The first is the source, a sine between plus and minus 12.7 volts. The second is the load voltage: a row of four bumps, all above zero, one every 10 milliseconds, each with its peak at 10.7 volts and a short flat gap at zero near each crossing of the source. A thin dashed line shows the size of the source voltage above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

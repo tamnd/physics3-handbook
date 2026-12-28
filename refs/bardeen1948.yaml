@@ -1,0 +1,12 @@
+key: bardeen1948
+type: article
+authors: [J. Bardeen, W. H. Brattain]
+title: "The transistor, a semi-conductor triode"
+journal: Physical Review
+volume: 74
+number: "2"
+year: 1948
+pages: "230-231"
+doi: 10.1103/PhysRev.74.230
+open: false
+note: "The first report of a transistor: two gold contacts close together on a crystal of germanium, where the current of one contact controls the current of the other, with a gain in power. E2 Chapter 4 cites it for the history of the transistor."

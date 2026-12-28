@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-06-ages.py in Vietnamese.
+'age gained (years)': 'tuổi tăng thêm (năm)'
+'at home': 'ở nhà'
+'traveller': 'người du hành'
+'light': 'ánh sáng'
+'A graph of the years that each twin gains, from 0 to 20, against the speed of the trip as a fraction of c, from 0.4 to 1. The upper curve, at home, falls from 20 years at 0.4 toward a dashed line at 8 years. The lower curve, the traveller, falls from 18.3 years at 0.4 to zero at 1. Dots on both curves mark the speeds 0.6, 0.8, 0.9 and 0.99: 13.33 and 10.67 years, 10 and 6, 8.89 and 3.87, 8.08 and 1.14.': 'Đồ thị số năm mà mỗi người trong cặp song sinh già thêm, từ 0 tới 20, theo tốc độ của chuyến đi tính theo c, từ 0,4 tới 1. Đường cong trên, người ở nhà, giảm từ 20 năm tại 0,4 về phía một đường đứt nét ở 8 năm. Đường cong dưới, người du hành, giảm từ 18,3 năm tại 0,4 về 0 tại 1. Các chấm trên hai đường cong đánh dấu các tốc độ 0,6, 0,8, 0,9 và 0,99: 13,33 và 10,67 năm, 10 và 6, 8,89 và 3,87, 8,08 và 1,14.'

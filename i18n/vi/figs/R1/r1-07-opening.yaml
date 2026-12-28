@@ -1,0 +1,8 @@
+# The labels of figs/R1/r1-07-opening.py in Vietnamese.
+'$x$ (light years)': '$x$ (năm ánh sáng)'
+'$ct$ (years)': '$ct$ (năm)'
+'$x''$ (light years)': '$x''$ (năm ánh sáng)'
+'$ct''$ (years)': '$ct''$ (năm)'
+'(a)~the frame of the Earth': '(a)~hệ quy chiếu của Trái Đất'
+'(b)~a frame at $0.6c$': '(b)~một hệ quy chiếu ở $0{,}6c$'
+'Two spacetime diagrams side by side, in years and light years, each with three arrows from the origin and two dashed rays of light. In the first, the diagram of the Earth, arrow A ends at x equal to 4 and c t equal to 5, arrow L runs along the ray of light to 4 and 4, and arrow B ends at 4 and 2, outside the cone. In the second, the diagram of a frame that moves at 0.6 c, arrow A ends at 1.25 and 3.25, arrow L at 2 and 2 on the ray of light, and arrow B at 3.5 and minus 0.5, below the space axis.': 'Hai giản đồ không thời gian đặt cạnh nhau, tính bằng năm và năm ánh sáng, mỗi giản đồ có ba mũi tên xuất phát từ gốc và hai tia sáng đứt nét. Trên giản đồ thứ nhất, giản đồ của Trái Đất, mũi tên A kết thúc tại x bằng 4 và c t bằng 5, mũi tên L chạy dọc tia sáng tới 4 và 4, còn mũi tên B kết thúc tại 4 và 2, nằm ngoài nón. Trên giản đồ thứ hai, giản đồ của một hệ quy chiếu chuyển động với tốc độ 0,6 c, mũi tên A kết thúc tại 1,25 và 3,25, mũi tên L tại 2 và 2 trên tia sáng, còn mũi tên B tại 3,5 và âm 0,5, nằm dưới trục không gian.'

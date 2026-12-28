@@ -1,0 +1,12 @@
+key: levenberg1944
+type: article
+authors: [Kenneth Levenberg]
+title: A Method for the Solution of Certain Non-Linear Problems in Least Squares
+journal: Quarterly of Applied Mathematics
+volume: 2
+number: 2
+year: 1944
+pages: 164-168
+doi: 10.1090/qam/10666
+open: false
+note: Adds a multiple of the identity to the matrix of the linearised least-squares step, so that the step is shorter and turns toward the steepest descent, and shows that a small enough damping always lowers the sum of squares. F6 Chapter 3, the damped step.

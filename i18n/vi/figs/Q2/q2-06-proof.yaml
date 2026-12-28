@@ -1,0 +1,11 @@
+# The labels of figs/Q2/q2-06-proof.py in Vietnamese.
+'$0.781$': '$0{,}781$'
+'$0.750$': '$0{,}750$'
+'$0.568$': '$0{,}568$'
+'$0.500$': '$0{,}500$'
+'photon': 'photon'
+'box': 'hộp'
+'step 2: a shadow': 'bước 2: cái bóng'
+'step 3: a short side': 'bước 3: một cạnh góc vuông'
+'step 4: the commutator': 'bước 4: giao hoán tử'
+'Four lines, one below the other, with the signs greater or equal, greater or equal, and equal between them. The product of the spreads, the bracket of f and g, its imaginary part, and half of the mean commutator. Beside them two columns of numbers. Photon: 0.781, 0.781, 0.750, 0.750. Box: 0.568, 0.500, 0.500, 0.500.': 'Bốn dòng, dòng nọ dưới dòng kia, ở giữa là các dấu lớn hơn hoặc bằng, lớn hơn hoặc bằng, và bằng. Đó là tích của hai độ tản, dấu ngoặc của f và g, phần ảo của nó, và một nửa giá trị trung bình của giao hoán tử. Bên cạnh là hai cột số. Photon: 0,781; 0,781; 0,750; 0,750. Hộp: 0,568; 0,500; 0,500; 0,500.'
