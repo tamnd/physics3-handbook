@@ -8186,6 +8186,26 @@
   dim: T^-1
   unit: Hz
   home: E2/03-diodes
+- symbol: 'V_\mathrm{Z}'
+  name: Zener voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'r_\mathrm{z}'
+  name: dynamic resistance of a Zener diode
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/03-diodes
+- symbol: 'I_\mathrm{Z}'
+  name: current through a Zener diode
+  dim: I
+  unit: A
+  home: E2/03-diodes
+- symbol: 'I_\mathrm{ph}'
+  name: current that light frees in a photodiode
+  dim: I
+  unit: A
+  home: E2/03-diodes
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T

@@ -6766,3 +6766,46 @@ entries:
     home: E2
     source: university textbooks
     note: a junction of a metal and a semiconductor
+  - en: breakdown
+    vi: đánh thủng
+    home: E2
+    source: university textbooks
+    note: the sudden large reverse current of a junction past a certain voltage
+  - en: Zener diode
+    vi: điốt Zener
+    home: E2
+    source: university textbooks
+    note: a diode made to break down at a low, chosen voltage; also điốt ổn áp
+  - en: Zener voltage
+    vi: điện áp Zener
+    home: E2
+    source: university textbooks
+  - en: avalanche breakdown
+    vi: đánh thủng thác lũ
+    home: E2
+    source: university textbooks
+    note: breakdown by carriers that knock more carriers free
+  - en: voltage reference
+    vi: nguồn chuẩn
+    home: E2
+    source: common use
+    note: a circuit that holds a known, steady voltage; also nguồn điện áp chuẩn
+  - en: light-emitting diode
+    vi: điốt phát quang
+    home: E2
+    source: university textbooks
+    note: usually written LED in Vietnamese as well
+  - en: PIN photodiode
+    vi: điốt quang PIN
+    home: E2
+    source: university textbooks
+    note: a layer of pure silicon lies between the p and the n side
+  - en: lux
+    vi: lux
+    home: E2
+    source: TCVN
+    note: the unit of illuminance, symbol lx
+  - en: solar cell
+    vi: pin mặt trời
+    home: E2
+    source: common use

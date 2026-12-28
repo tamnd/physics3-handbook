@@ -24,13 +24,14 @@ ALT = ("Two graphs of the forward current of a small diode against its voltage, 
 def panel(c, top: float, ticks, caption: str, knee: float):
     f = ph.Frame(c, (0, 1.0), (0, top), box=(0, 0, 2.1, 1.5))
     f.axes(r"V_\mathrm{D}", r"I_\mathrm{D}", "V", "mA", xticks=[0, 0.2, 0.4, 0.6, 0.8, 1.0],
-           xticklabels=["0", "0.2", "0.4", "0.6", "0.8", "1.0"], yticks=ticks)
+           xticklabels=["0", "0.2", "0.4", "0.6", "0.8", "1.0"], yticks=ticks, grid=False)
     vmax = min(v_of_i(top * 1.05e-3), 1.0)
     f.curve(lambda v: 1e3 * i_of_v(v), 0, vmax, n=300)
     for i, v in SHEET:
         if i <= top:
             f.point(v, i, r=1.6, color="ink")
-    # the words stand above the dash, from the axis on, where neither scale has the curve
+    # the words stand above the dash, from the axis on, where neither scale has the curve; without a grid no line
+    # can strike them, and the ticks and the points still give the values
     c.path([f(knee, 0), f(knee, 0.45 * top)], color="muted", width=style.CTRL, dash="dashed")
     c.text(f(0.03, 0.53 * top), "seems to start", pos="right", size="footnotesize", color="muted")
     c.caption = caption
