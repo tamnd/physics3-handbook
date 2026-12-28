@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-02-spectra.py in Vietnamese.
+'Two bar graphs of amplitude in volts against frequency in kilohertz, from 0 to 20. The first, a square wave, has lines only at 1, 3, 5 and the other odd kilohertz, of heights 0.637, 0.212, 0.127 volts and smaller, falling as one over the frequency. The second, a train of narrow pulses, has a line at every kilohertz: about 0.2 volts at first, falling slowly to zero at 10 kilohertz, then small lines again up to 20 kilohertz, where they vanish once more.': 'Hai đồ thị cột của biên độ tính bằng vôn theo tần số tính bằng kilôhéc, từ 0 đến 20. Đồ thị thứ nhất, của một sóng vuông, chỉ có vạch tại 1, 3, 5 và các số kilôhéc lẻ khác, cao 0,637, 0,212, 0,127 vôn rồi nhỏ dần, tỉ lệ nghịch với tần số. Đồ thị thứ hai, của một dãy xung hẹp, có vạch tại mọi kilôhéc: lúc đầu khoảng 0,2 vôn, giảm chậm về không tại 10 kilôhéc, rồi lại có các vạch nhỏ đến 20 kilôhéc, nơi chúng lại triệt tiêu.'
+'(a)~a square wave': '(a)~sóng vuông'
+'(b)~narrow pulses': '(b)~xung hẹp'
+'$0.637\ \mathrm{V}$': '$0{,}637\ \mathrm{V}$'

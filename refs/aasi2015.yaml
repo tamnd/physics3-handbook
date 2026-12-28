@@ -1,0 +1,13 @@
+key: aasi2015
+type: article
+authors: [LIGO Scientific Collaboration, J. Aasi, B. P. Abbott, R. Abbott, others]
+title: "Advanced LIGO"
+journal: Classical and Quantum Gravity
+volume: 32
+number: 7
+year: 2015
+pages: "074001"
+doi: 10.1088/0264-9381/32/7/074001
+url: https://arxiv.org/abs/1411.4547
+open: true
+note: The design of the Advanced LIGO detectors. Table 1 gives arm cavities 3994.5 m long with the finesse 450, a Nd:YAG laser at 1064 nm with up to 125 W, test masses of fused silica of 40 kg, and an input mode cleaner with a round trip of 32.9 m and the finesse 500. Figure 1 gives the input mirror transmission 1.4 percent, 5.2 kW at the beam splitter and 750 kW in the arms. E3 Chapter 9 takes its numbers for the arms of LIGO from it.
