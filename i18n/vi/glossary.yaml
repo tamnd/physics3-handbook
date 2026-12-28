@@ -6400,6 +6400,11 @@ entries:
     home: Q2
     source: university textbooks
     note: electrons tunnel out of a cold conductor through a barrier that a strong electric field makes thin
+  - en: quantum harmonic oscillator
+    vi: dao động tử điều hoà lượng tử
+    home: Q2
+    source: university textbooks
+    note: a particle in a parabolic potential energy; dao động tử is short for it in the running text
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2
