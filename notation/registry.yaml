@@ -1711,6 +1711,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # R1 Special Relativity, chapter 8
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the rest energy of a body, $mc^2$'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the bound on the error of the central difference'
@@ -4035,6 +4038,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # R1 Special Relativity, chapter 8
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the energy of a body, $\gamma_u mc^2$'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the energy of the particles of a beam'
@@ -4414,6 +4420,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # R1 Special Relativity, chapter 8
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the obliquity factor, $(1 + \cos\chi)/2$'
@@ -11502,6 +11511,11 @@ symbols:
     macro: 'P^\mu'
     meaning: 'the four-momentum of a particle, $mU^\mu = (E/c, \mathbf{p})$'
     concept: four-momentum
+    volume: R1
+  - latex: '\mathbf{p}'
+    macro: '\mathbf{p}'
+    meaning: 'the momentum of a body, $\gamma_u m\mathbf{u}$'
+    concept: relativistic-momentum
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
