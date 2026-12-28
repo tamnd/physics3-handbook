@@ -1,0 +1,7 @@
+# Typed from Richards (2010), Relationship between speed and risk of fatal injury, DfT Road Safety Web Publication 16, by data/B1/pedestrian-risk/fetch.py; Table 4.1 (page 25); risk of death in percent at an impact speed of 30 mph (48.28 km/h) and 40 mph (64.37 km/h), each sample weighted and fitted in the same way
+study,country,years,ages,risk_30mph_pct,risk_40mph_pct
+Ashton and Mackay,GB,1970s,all,9,50
+Ashton and Mackay,GB,1970s,15+,14,60
+OTS and police fatal files,GB,2000-2009,all,7,31
+OTS and police fatal files,GB,2000-2009,15+,9,33
+GIDAS (Rosen and Sander),DE,1999-2007,15+,7,25

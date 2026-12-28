@@ -1,7 +1,7 @@
 ---
 title: An toàn
 source: content/B1-physics-of-everyday-things/12-safety/index.md
-source_hash: "ed7f9350"
+source_hash: "a01deba0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một chiếc ô tô lao vào bức tường bê tông với tốc độ $\qty{5
 
 Với chiếc xe và với hình nộm, cú va chạm kéo dài gần như nhau, chừng một phần mười giây. Điều làm nên khác biệt là quãng đường. Chiếc xe dừng lại từ $\qty{57}{km/h}$ trên $\qty{0.74}{m}$, còn hình nộm trên khoảng một mét. Một cái đầu không đội mũ bảo hiểm va vào tường sẽ dừng lại trong vài milimét. Vậy câu hỏi của chương này là: vì sao mũ bảo hiểm có tác dụng, khi nó chỉ thêm vào vài xentimét?
 
-Câu trả lời chạy suốt cả chương. Lực làm một vật dừng lại bằng động năng của vật chia cho quãng đường mà vật dừng trên đó. Kéo dài quãng đường bao nhiêu lần thì lực giảm đi bấy nhiêu lần. Ta bắt đầu với quãng đường mà xe cần để dừng trước khi va vào bất cứ thứ gì, và vì sao quãng đường ấy tăng theo bình phương tốc độ. Rồi ta cho xe dừng trong một bức tường, và xem vùng biến dạng, dây an toàn và túi khí kéo dài cú dừng như thế nào. Cuối cùng ta cho một cái đầu dừng lại, và xem vài xentimét xốp biến hàng trăm $g$ thành chừng một trăm $g$ ra sao.
+Câu trả lời chạy suốt cả chương. Lực làm một vật dừng lại bằng động năng của vật chia cho quãng đường mà vật dừng trên đó. Kéo dài quãng đường bao nhiêu lần thì lực giảm đi bấy nhiêu lần. Ta bắt đầu với quãng đường mà xe cần để dừng trước khi va vào bất cứ thứ gì, và vì sao quãng đường ấy tăng theo bình phương tốc độ. Rồi ta cho xe dừng trong một bức tường, và xem vùng biến dạng, dây an toàn và túi khí kéo dài cú dừng như thế nào. Sau đó ta cho một cái đầu dừng lại, và xem vài xentimét xốp biến hàng trăm $g$ thành chừng một trăm $g$ ra sao. Cuối cùng ta cho một cơ thể đang rơi dừng lại, rồi xét nhiều vụ va chạm cùng lúc, để thấy tốc độ quyết định nguy cơ tử vong thế nào.
 
 ## Mục tiêu
 
@@ -25,7 +25,11 @@ Sau chương này bạn có thể:
 - dùng xung lượng (M1) và công để giải thích vì sao vùng biến dạng làm giảm lực lên xe: cùng một độ biến thiên động lượng trên một quãng đường dài hơn;
 - đọc xung va chạm đo được trong một thử nghiệm va chạm, tìm gia tốc hãm trung bình và cực đại, và theo dõi hình nộm thắt dây an toàn bên trong xe;
 - giải thích mũ bảo hiểm như một lớp xốp bị nén bẹp, và tìm gia tốc hãm cực đại của cái đầu khi có và khi không có mũ;
-- tính chỉ số chấn thương đầu của một xung, và đọc chỉ số HIC đo được trong một thử nghiệm va chạm.
+- tính chỉ số chấn thương đầu của một xung, và đọc chỉ số HIC đo được trong một thử nghiệm va chạm;
+- tìm lực trung bình khi tiếp đất từ độ cao và quãng dừng, và giải thích vì sao khuỵu gối, lăn người và nền mềm giúp giảm lực;
+- đọc đường cong nguy cơ của người đi bộ cùng các khoảng tin cậy của nó, và giải thích vì sao một mẫu gồm những vụ va chạm nặng nhất thổi phồng nguy cơ;
+- dùng mô hình lũy thừa để ước lượng số người chết trên một con đường thay đổi thế nào theo tốc độ trung bình;
+- thử các mặt đỡ bị nén dưới một quả trứng rơi, và dự đoán độ cao an toàn lớn nhất từ lực đo được.
 
 ## Bạn đã sẵn sàng chưa?
 

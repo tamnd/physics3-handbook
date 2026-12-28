@@ -1,0 +1,60 @@
+# B1, chapter 12, fig:saf-stiff-soft. The spring model of der:saf-spring-front: a front that crushes by d stops a car
+# that hits a wall at v0 with a half-sine pulse of peak v0^2/d and duration pi d/(2 v0) (eq:saf-spring-peak). The soft
+# front crushes by d and the stiff front, four times as stiff, by d/2. Both pulses have the same area, v0. The thin
+# curve is the measured pulse of the Camry (data/M1/nhtsa-crash-pulse), which does not change. The start values are
+# those of the still picture figs/B1/b1-12-stiff-soft.py: 57.09 km/h and 0.74 m give 34.7 g for 73 ms and 69.3 g for
+# 37 ms.
+inputs:
+  - key: v
+    label:
+      en: "Speed at the wall, <var>v</var><sub>0</sub> (km/h)"
+      vi: "Tốc độ khi đâm vào tường, <var>v</var><sub>0</sub> (km/h)"
+    min: 30
+    max: 80
+    step: 0.01
+    start: 57.09
+  - key: d
+    label:
+      en: "Crush of the soft front, <var>d</var> (m)"
+      vi: "Độ bẹp của đầu xe mềm, <var>d</var> (m)"
+    min: 0.4
+    max: 1.2
+    step: 0.01
+    start: 0.74
+readout:
+  - key: ps
+    label:
+      en: "peak of the soft front"
+      vi: "cực đại của đầu xe mềm"
+    unit: "<var>g</var>"
+    digits: 1
+  - key: ts
+    label:
+      en: "time of its stop"
+      vi: "thời gian dừng của nó"
+    unit: "ms"
+    digits: 0
+  - key: pk
+    label:
+      en: "peak of the stiff front"
+      vi: "cực đại của đầu xe cứng"
+    unit: "<var>g</var>"
+    digits: 1
+  - key: tk
+    label:
+      en: "time of its stop"
+      vi: "thời gian dừng của nó"
+    unit: "ms"
+    digits: 0
+say:
+  two:
+    en: "Both fronts take away the same speed. The soft front does it in {ts} ms at a peak of {ps} g, the stiff one in {tk} ms at {pk} g."
+    vi: "Cả hai đầu xe đều làm mất cùng một tốc độ. Đầu xe mềm làm việc đó trong {ts} ms, với cực đại {ps} g; đầu xe cứng trong {tk} ms, với cực đại {pk} g."
+checks:
+  # the start values, the Camry test at 57.09 km/h with 0.74 m of crush; the values from node with figure.js
+  - in: {}
+    out: {ps: 34.65474353532457, ts: 73.29832570645655, pk: 69.30948707064914, tk: 36.649162853228276, say: two}
+  - in: {v: 80, d: 0.4}
+    out: {ps: 125.89089049110224, ts: 28.274333882308138, pk: 251.78178098220448, tk: 14.137166941154069, say: two}
+  - in: {v: 30, d: 1.2}
+    out: {ps: 5.901135491770419, ts: 226.19467105846508, pk: 11.802270983540838, tk: 113.09733552923254, say: two}

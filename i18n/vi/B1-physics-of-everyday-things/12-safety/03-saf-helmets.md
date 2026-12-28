@@ -1,7 +1,7 @@
 ---
 title: Mũ bảo hiểm
 source: content/B1-physics-of-everyday-things/12-safety/03-saf-helmets.md
-source_hash: "57d9a9ac"
+source_hash: "09c09138"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ và lực là $F = \qty{4.7}{kg} \times \qty{2452}{m/s^2} = \qty{11.5}{kN}$.
 *Kiểm tra.* Đầu dừng lại trong $2s/v = \qty{2.2}{ms}$. Sáu milimét nén với lực không đổi là đủ để đạt phép thử. Lớp lót thật dày 25 tới $\qty{30}{mm}$ [@mills2003]. Các đoạn tiếp theo giải thích vì sao.
 :::
 
-Có hai lí do cho phần dày thêm. Thứ nhất, 250 $g$ là ranh giới giữa đạt và không đạt, không phải một mức an toàn. Mills và Gilchrist đề nghị rằng một chiếc mũ tốt giữ lực cực đại dưới $\qty{10}{kN}$, tức là khoảng 220 $g$ với một cái đầu nặng $\qty{4.7}{kg}$. Khi đó lớp xốp nên bị nén tới khoảng $90\,\%$ vào cuối phép thử [@mills2003]. Lực nhỏ hơn thì cần quãng nén dài hơn.
+Có hai lí do cho phần dày thêm. Thứ nhất, 250 $g$ là ranh giới giữa đạt và không đạt, không phải một mức an toàn. Mills và Gilchrist đề nghị rằng lực cực đại không nên vượt quá $\qty{10}{kN}$. Đầu giả của họ có khối lượng $\qty{4.7}{kg}$, nên lực này gây cho nó gia tốc $\qty{10000}{N}/\qty{4.7}{kg} = \qty{2130}{m/s^2}$, tức là 217 $g$. Các tác giả làm tròn thành khoảng 200 $g$. Khi đó lớp xốp nên bị nén tới khoảng $90\,\%$ vào cuối phép thử [@mills2003]. Lực nhỏ hơn thì cần quãng nén dài hơn.
 
 Thứ hai, đầu thì tròn. Khi chiếc mũ chạm một mặt đường phẳng, lúc đầu chỉ một vùng xốp nhỏ bị nén. Đầu càng lún vào, vùng đó càng rộng ra. Một quả cầu bán kính $R$ lún sâu một đoạn $x$ vào một mặt phẳng thì vùng tiếp xúc có diện tích $2\pi R x$, khi $x$ nhỏ so với $R$. Với lớp xốp có ứng suất chảy $\sigma$, lực là
 $$ F = 2\pi R \sigma\, x . $$ {#eq:saf-helmet-spring}
@@ -72,7 +72,7 @@ Mills và Gilchrist đo lực theo quãng nén của một chiếc mũ thật tr
 $$ a_\mathrm{max} = \qty{5.42}{m/s} \times \sqrt{\frac{\qty{2.53e5}{N/m}}{\qty{4.7}{kg}}} = \qty{1.26e3}{m/s^2} = 128\,g . $$
 Lớp xốp bị nén $\qty{23}{mm}$, và cái đầu dừng lại trong một phần tư chu kì, $\qty{6.8}{ms}$. Cả xung của mô hình, tính cả lần bật lại, kéo dài $\qty{13.5}{ms}$. Cực đại đo được của chính chiếc mũ đó trong phép thử là 132 $g$. @fig:saf-head-drop so sánh cái đầu có và không có mũ.
 
-::: figure fig:saf-head-drop {fig=b1-12-head-drop width=0.9}
+::: figure fig:saf-head-drop {fig=b1-12-head-drop width=0.9 interactive=saf-helmet}
 Gia tốc hãm của một cái đầu nặng $\qty{4.7}{kg}$ đập xuống mặt phẳng với tốc độ $\qty{5.42}{m/s}$, theo mô hình lò xo. Mô hình trả lại toàn bộ năng lượng, nên mỗi xung gồm cả lần bật lại. Có mũ ($\qty{253}{N/mm}$, hệ số góc do @mills2003 đo), xung đạt cực đại 128 $g$ và kéo dài $\qty{13.5}{ms}$. Không có mũ (đầu giả có da đầu, $\qty{2800}{N/mm}$), xung đạt cực đại 427 $g$ và kéo dài $\qty{4.1}{ms}$. Đường nét đứt là giới hạn 250 $g$ của EN 1078 [@en1078].
 :::
 
