@@ -12,6 +12,8 @@ title: Summary
 - The centre of gravity. The weight of a body acts as one force at its centre of gravity (@sec:cmo-balance). Where $g$ is the same for all parts of the body, the centre of gravity is the centre of mass, and on the Earth this holds for a person or a house.
 - Balance over the base. A body at rest stays up when the vertical line through its centre of gravity passes through its base. A uniform box tilted about one bottom edge tips over when its centre of gravity passes above that edge, at $\tan\theta = w/h$. A cabinet \qty{0.40}{m} wide and \qty{1.20}{m} tall tips beyond about \qty{18}{°}. A wide base and a low centre of gravity make a body hard to tip.
 - The high jump. The takeoff fixes the parabola of the centre of mass, and with it its peak. In the Fosbury flop the jumper arches over the bar on her back. The parts of her body cross the bar in turn, while her centre of mass passes close to the bar or even below it. Dapena finds the flop about \qty{5}{cm} to \qty{7}{cm} better at the bar than the older dive straddle [@dapena2002].
+- The lab. A card hung from a pin settles with its centre of gravity straight under the pin, so a plumb line from the pin passes through the centre of mass (@sec:cmo-plumb-lab). Holes far apart give lines that cross at clear angles. Two holes \qty{2}{cm} apart give lines at \qty{8}{°}, and a line \qty{0.5}{mm} off then moves their crossing \qty{3.5}{mm}. For the card L, simulated crossings give $x = \qty{6.43}{cm} \pm \qty{0.05}{cm}$ and $y = \qty{6.47}{cm} \pm \qty{0.05}{cm}$, which agrees with the computed (6.44, 6.44) cm. A square \qty{4}{cm} on a side cut off the end of the foot moves the centre of mass to (5.0, 7.0) cm.
+- Misconceptions. The centre of mass need not lie in the body: for a ring or a card L it lies where there is no mass (@sec:cmo-misconceptions). Nor does it lie in the heavy part: the centre of mass of a hammer is on the handle, close to the head. A burst is internal, so it does not move the centre of mass of the parts. A gymnast in the air cannot steer her centre of mass off its parabola.
 
 ## Symbols
 
@@ -26,6 +28,9 @@ title: Summary
 | $F_\text{net}$ | the net external force on a system, in newtons (N) | @sec:cmo-motion |
 | $v_\text{cm}$ | the velocity of the centre of mass, in metres per second (m/s) | @sec:cmo-motion |
 | $p_\text{total}$ | the total momentum of a system, in kilogram metres per second (kg m/s) | @sec:cmo-motion |
+| $g$ | the acceleration of free fall, in metres per second squared (m/s²) | @sec:cmo-motion |
+| $v_0$ | the speed of a body at the start, in m/s | @sec:cmo-motion |
 | $R$ | the range of a shell that does not burst, in m | @sec:cmo-motion |
 | $\theta$ | the angle by which a box is tilted about one bottom edge, in degrees (°) | @sec:cmo-balance |
 | $w$, $h$ | the width and the height of a uniform box, in m | @sec:cmo-balance |
+| $s$ | the side of the square cut from a card, in centimetres (cm) | @sec:cmo-plumb-lab |

@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-08-exr-corner.py in Vietnamese.
+'$x$': '$x$'
+'$y$': '$y$'
+'O': 'O'
+'$30\,\mathrm{cm}$': '$30\,\mathrm{cm}$'
+'$20\,\mathrm{cm}$': '$20\,\mathrm{cm}$'
+'$s$': '$s$'
+'A rectangle of card on x and y axes from O, its lower left corner. The bottom edge is marked 30 cm and the left edge 20 cm. A square at the upper right corner is cut away: its outline is dashed and it is empty. Its two sides are marked s.': 'Một tấm bìa hình chữ nhật trên các trục x và y xuất phát từ O, góc dưới bên trái của nó. Cạnh dưới ghi 30 cm và cạnh trái ghi 20 cm. Một hình vuông ở góc trên bên phải bị cắt đi: đường viền của nó là nét đứt và bên trong để trống. Hai cạnh của nó ghi s.'
