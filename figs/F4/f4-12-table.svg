@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.73pt" height="160.25pt" viewBox="0 0 282.73 160.25">
 <!-- figure f4-12-table from figs/F4/f4-12-table.py, function table; fig:tns-table -->
-<metadata id="m3-figure">{"name": "f4-12-table", "source": "figs/F4/f4-12-table.py", "function": "table", "labels": ["fig:tns-table"], "sha256": "4a4dfe5736b2d2ceeadc93a8c28e74b3c46984378952489e112fdb80d30c8f6e", "alt": "(a) Two tables of two by two numbers, one above the other, joined by a downward arrow marked by the rule. The upper one, for east and north, has 120 in the lower right corner and zeros elsewhere. The lower one, for the runway axes, has 90.0 and 30.0 on the diagonal and 52.0 off it. (b) The same upper table, joined by an arrow marked by the recipe to a lower table with 90.0 and 30.0 on the diagonal and highlighted zeros off it, where the rule demands 52.0."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-table", "source": "figs/F4/f4-12-table.py", "function": "table", "labels": ["fig:tns-table"], "sha256": "836667a8338e629d0aa258ecb5dae880369e48db8b3aa2c0068d559dc09e6f74", "alt": "(a) Two tables of two by two numbers, one above the other, joined by a downward arrow marked by the rule. The upper one, for east and north, has 120 in the lower right corner and zeros elsewhere. The lower one, for the runway axes, has 90.0 and 30.0 on the diagonal and 52.0 off it. (b) The same upper table, joined by an arrow marked by the recipe to a lower table with 90.0 and 30.0 on the diagonal and highlighted zeros off it, where the rule demands 52.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

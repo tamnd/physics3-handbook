@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.76pt" height="149.91pt" viewBox="0 0 234.76 149.91">
 <!-- figure m3-05-fall from figs/M3/m3-05-fall.py, function fall; fig:orb-fall -->
-<metadata id="m3-figure">{"name": "m3-05-fall", "source": "figs/M3/m3-05-fall.py", "function": "fall", "labels": ["fig:orb-fall"], "sha256": "430f8572080258a84a2204dc67af9d201b39c4ceda4a975b1416a2e36a7efc13", "sidecar": "c09ee8c9204db5672b67e9bc992586d9214722b405737ffd1fb858e467b5aced", "alt": "A graph of the distance from the Sun, from 1 astronomical unit down to 0, against the time from 0 to 70 days. The curve starts level at 1, bends down slowly, and falls steeply at the end, reaching 0 at 64.6 days. A dot marks half the distance at 52.8 days."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-fall", "source": "figs/M3/m3-05-fall.py", "function": "fall", "labels": ["fig:orb-fall"], "sha256": "80f001ec9374dcd7b5d51892c5ecf73662ded1bcf65659dca8f6b51911908a22", "sidecar": "c09ee8c9204db5672b67e9bc992586d9214722b405737ffd1fb858e467b5aced", "alt": "A graph of the distance from the Sun, from 1 astronomical unit down to 0, against the time from 0 to 70 days. The curve starts level at 1, bends down slowly, and falls steeply at the end, reaching 0 at 64.6 days. A dot marks half the distance at 52.8 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1770,3 +1770,69 @@ symbols:
     concept: ""
     volume: F6/01-probability-for-data
     local: true
+  - latex: 'g(x; \theta)'
+    macro: ""
+    meaning: 'the model, with the parameters $\theta$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'r_i'
+    macro: ""
+    meaning: 'the scaled residual $(y_i - g(x_i; \theta))/u_i$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: 'the frequency of the drive'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'f_0'
+    macro: ""
+    meaning: 'the centre of a resonance'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'H'
+    macro: ""
+    meaning: 'the height of a resonance'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\mathsf{J}'
+    macro: ""
+    meaning: 'the Jacobian, $J_{ij} = (1/u_i)\, \partial g(x_i; \theta)/\partial \theta_j$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\delta'
+    macro: ""
+    meaning: 'the step of the parameters'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'the damping of the Levenberg-Marquardt method'
+    concept: levenberg-marquardt-method
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\mathsf{H}'
+    macro: ""
+    meaning: 'the matrix of second derivatives of $-\ln L$ at its minimum'
+    concept: curvature-covariance
+    volume: F6/03-fitting-nonlinear-models
+    local: false
+  - latex: '\mathsf{V}'
+    macro: ""
+    meaning: 'the uncertainty matrix of the fitted parameters'
+    concept: curvature-covariance
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'Q'
+    macro: ""
+    meaning: 'the quality factor $f_0/\Gamma$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true

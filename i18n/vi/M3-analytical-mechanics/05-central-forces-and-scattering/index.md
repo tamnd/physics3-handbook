@@ -1,7 +1,7 @@
 ---
 title: Lực xuyên tâm và tán xạ
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/index.md
-source_hash: "6304b4f4"
+source_hash: "d19f5f81"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm 1909, Hans Geiger và Ernest Marsden bắn các hạt alpha vào một tấ
 
 Lập luận của Rutherford là một lập luận về quỹ đạo. Một hạt alpha đi qua một hạt nhân chịu một lực dọc theo đường nối giữa chúng, với độ lớn chỉ phụ thuộc vào khoảng cách giữa chúng. Đó là một lực xuyên tâm, cùng loại với lực kéo của Mặt Trời lên một hành tinh, nhưng ngược dấu. Các đường đi trong @fig:orb-opening (b) là các hypebol, giống như đường đi của những sao chổi đi qua Mặt Trời một lần rồi không trở lại.
 
-Chương này xét lực xuyên tâm bằng các phương pháp của Chương 2 và Chương 4. Hai vật trở thành một vật có khối lượng rút gọn, và các phép quay quanh tâm giữ mômen động lượng của nó. Khi đó một thế năng hiệu dụng duy nhất cho các điểm quay lui, các quỹ đạo tròn và tính bền của chúng. Phương trình hình dạng của quỹ đạo cho elip Kepler, và nó cho thấy phần lớn các lực cho những quỹ đạo không khép kín. Một lực thêm nhỏ làm elip quay chậm, và điểm cận nhật của Sao Thủy quay theo cách đó, chủ yếu do lực kéo của các hành tinh khác. Nửa sau của chương trở lại lá vàng: góc lệch, tiết diện tán xạ, và các số đếm năm 1913.
+Chương này xét lực xuyên tâm bằng các phương pháp của Chương 2 và Chương 4. Hai vật trở thành một vật có khối lượng rút gọn, và các phép quay quanh tâm giữ mômen động lượng của nó. Khi đó một thế năng hiệu dụng duy nhất cho các điểm quay lui, các quỹ đạo tròn và tính bền của chúng. Phương trình hình dạng của quỹ đạo cho elip Kepler, và nó cho thấy phần lớn các lực cho những quỹ đạo không khép kín. Một lực thêm nhỏ làm elip quay chậm, và điểm cận nhật của Sao Thủy quay theo cách đó, chủ yếu do lực kéo của các hành tinh khác. Nửa sau của chương trở lại lá vàng: góc lệch, tiết diện tán xạ, các số đếm năm 1913, và cách nhìn từ phòng thí nghiệm.
 
 Chương dùng các lực xuyên tâm của M1: bài toán hai vật (@sec:two-bodies), các điểm quay lui (@sec:turning-points), các quỹ đạo tròn (@sec:circular-orbits), phương trình Binet (@sec:binet) và điểm cận nhật của Sao Thủy (@sec:mercury). Nó cũng dùng phương trình Lagrange (@eq:lag-euler-lagrange), các tọa độ cyclic (@sec:noe-cyclic), và các định luật bảo toàn ứng với phép quay và với thời gian (@sec:noe-rotations, @sec:noe-energy).
 

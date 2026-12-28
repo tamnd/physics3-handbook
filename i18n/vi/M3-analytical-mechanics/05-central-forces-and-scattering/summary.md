@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/summary.md
-source_hash: "15fd02d3"
+source_hash: "b01130b2"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,6 +22,16 @@ reviewed_by: ""
 - Độ dẹt của Trái Đất làm quỹ đạo của một vệ tinh quay một góc $3\pi J_2(R_\mathrm{E}/p)^2$ trong mỗi vòng. Giữa \qty{6900}{km} và \qty{7100}{km} trên xích đạo, góc này là $0{,}486^\circ$ mỗi vòng, $7{,}2^\circ$ mỗi ngày.
 - Điểm cận nhật của Sao Thủy dịch chuyển 5599,74 giây cung mỗi thế kỉ. Tuế sai của các điểm phân góp 5025,6 và các hành tinh góp 531,5, còn lại 42,56 với độ bất định 0,94. Một hành tinh tác dụng như một vành kéo ra ngoài, nên nó làm điểm cận nhật dịch tới trước. Số hạng chính cho 158,7 với Sao Mộc, so với 153,6 của Clemence.
 - Thuyết tương đối rộng thêm vào $\Delta\varpi = 6\pi GM_\odot/(c^2a(1 - e^2))$ trong mỗi vòng: 42,98 giây cung mỗi thế kỉ với Sao Thủy.
+- Một vật đi vào từ xa với tốc độ $v_\infty$ và tham số va chạm $b$ có $E = \tfrac12\mu v_\infty^2$ và $\ell = \mu v_\infty b$. Tới điểm gần, bán kính của nó quay một góc $\phi_0 = \int_{r_\mathrm{min}}^\infty b\,\mathrm{d}r/(r^2\sqrt{1 - b^2/r^2 - U/E})$, và góc tán xạ là $\Theta = \pi - 2\phi_0$. Lực chỉ có mặt qua tỉ số $U/E$.
+- Một quả cầu cứng bán kính $a$ cho $b = a\cos(\Theta/2)$. Hai điện tích với $U = k/r$ cho $\tan(\Theta/2) = d/(2b)$, với $d = k/E$, và khoảng cách gần nhất $r_\mathrm{min} = (d/2)(1 + 1/\sin(\Theta/2))$. Đường đi là một hypebol.
+- Một hạt alpha \qty{7.7}{MeV} tới vàng có $d = \qty{30.15}{fm}$. Nó bị lệch $90^\circ$ tại $b = \qty{15.07}{fm}$, và ngay cả hạt bị bật thẳng trở lại cũng còn cách xa bốn lần bán kính hạt nhân.
+- Tiết diện tán xạ vi phân là $\mathrm{d}\sigma/\mathrm{d}\Omega = (b/\sin\Theta)\,|\mathrm{d}b/\mathrm{d}\Theta|$. Một lá có $nt$ tâm trên mỗi đơn vị diện tích gửi phần $nt\,(\mathrm{d}\sigma/\mathrm{d}\Omega)\,\Delta\Omega$ của chùm vào một máy đếm có góc khối $\Delta\Omega$.
+- Một quả cầu cứng gửi chùm đều về mọi hướng, $\mathrm{d}\sigma/\mathrm{d}\Omega = a^2/4$, và tiết diện tán xạ toàn phần của nó là $\pi a^2$. Hai điện tích cho công thức Rutherford $\mathrm{d}\sigma/\mathrm{d}\Omega = (d/4)^2/\sin^4(\Theta/2)$.
+- Với các hạt alpha tới vàng, công thức cho \qty{2.27}{b/sr} tại $90^\circ$. Một lá vàng dày \qty{0.40}{\micro m} làm lệch quá $90^\circ$ một hạt alpha trong $59\,000$ hạt.
+- Tiết diện tán xạ Rutherford toàn phần không có giới hạn, vì hạt nào cũng bị lệch một chút. Sự chắn của các electron, với $a_\mathrm{s} = \qty{0.011}{nm}$ cho vàng, làm tiết diện tán xạ vi phân thay đổi chưa tới nửa phần trăm ở trên $10^\circ$ và làm phần bị lệch quá $0{,}01^\circ$ nhỏ đi 36 lần.
+- Một hệ số tỉ lệ khớp với các số đếm vàng của Geiger và Marsden từ $45^\circ$ đến $150^\circ$: $A = 29{,}5 \pm 0{,}5$ mỗi phút, với độ tản 4,3 phần trăm. Dưới $45^\circ$ các số đếm nằm trên đường cong 19 đến 34 phần trăm, ở đó bề rộng của chùm hẹp hạt alpha có ảnh hưởng.
+- Các hệ số tỉ lệ của bạc và vàng cho $Z_\mathrm{Ag}/Z_\mathrm{Au} = 0{,}571 \pm 0{,}007$, so với $47/79 = 0{,}595$. Các hạt alpha bị lệch $150^\circ$ đã tới \qty{30.7}{fm}, nên hạt nhân vàng nhỏ hơn khoảng \qty{30}{fm}.
+- Trong phòng thí nghiệm, chuyển động tương đối có $E = m_2K/(m_1 + m_2)$, và hạt của chùm rời đi theo $\tan\theta_1 = \sin\Theta/(\cos\Theta + m_1/m_2)$. Với vàng, hai góc khác nhau nhiều nhất $1{,}2^\circ$. Với hiđrô, một hạt alpha không bao giờ vượt quá $14{,}6^\circ$.
 
 ## Kí hiệu
 
@@ -40,7 +50,7 @@ reviewed_by: ""
 | $r_1$, $r_2$ | điểm cận viễn gần và điểm cận viễn xa của một quỹ đạo liên kết | @sec:orb-effective |
 | $\omega_r$ | tần số góc của một dao động nhỏ theo $r$ quanh một đường tròn | @sec:orb-effective |
 | $n$ | số mũ của khoảng cách trong một lực $F = -kr^n$ | @sec:orb-effective |
-| $k$ | cường độ của một lực $-kr^n$, hay độ cứng của một lò xo | @sec:orb-effective |
+| $k$ | cường độ của một lực $-kr^n$, hay độ cứng của một lò xo, hay cường độ của lực đẩy $k/r$ giữa hai điện tích | @sec:orb-effective |
 | $u$ | nghịch đảo của khoảng cách, $1/r$ | @sec:orb-orbit-equation |
 | $\kappa$ | cường độ của lực kéo $1/r^2$, trong $U = -\kappa/r$ | @sec:orb-orbit-equation |
 | $p$ | tham số tiêu của một đường conic, $\ell^2/(\mu\kappa)$ | @sec:orb-orbit-equation |
@@ -53,3 +63,17 @@ reviewed_by: ""
 | $R_\mathrm{E}$ | bán kính xích đạo của Trái Đất | @sec:orb-precession |
 | $m_\mathrm{p}$ | khối lượng của một hành tinh được coi như một vành | @sec:orb-precession |
 | $a_\mathrm{p}$ | bán kính quỹ đạo của hành tinh đó | @sec:orb-precession |
+| $v_\infty$ | tốc độ ở xa tâm | @sec:orb-scattering |
+| $b$ | tham số va chạm | @sec:orb-scattering |
+| $\Theta$ | góc tán xạ trong hệ quy chiếu khối tâm | @sec:orb-scattering |
+| $r_\mathrm{min}$ | khoảng cách gần nhất tới tâm | @sec:orb-scattering |
+| $\phi_0$ | góc quay của bán kính từ xa tới điểm gần | @sec:orb-scattering |
+| $a$ | bán kính của một quả cầu cứng | @sec:orb-scattering |
+| $d$ | khoảng cách $k/E$ tại đó một vật bắn thẳng vào một điện tích dừng lại | @sec:orb-scattering |
+| $\mathrm{d}\sigma/\mathrm{d}\Omega$ | tiết diện tán xạ vi phân | @sec:orb-cross-section |
+| $\sigma$ | tiết diện tán xạ toàn phần | @sec:orb-cross-section |
+| $\Omega$ | góc khối | @sec:orb-cross-section |
+| $a_\mathrm{s}$ | bán kính chắn của một nguyên tử | @sec:orb-cross-section |
+| $K$ | động năng của hạt của chùm trong phòng thí nghiệm | @sec:orb-lab-frame |
+| $\theta_1$, $\theta_2$ | góc của hạt của chùm và của bia trong phòng thí nghiệm | @sec:orb-lab-frame |
+| $\theta_\mathrm{max}$ | góc lớn nhất của hạt của chùm trong phòng thí nghiệm | @sec:orb-lab-frame |

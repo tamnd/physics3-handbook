@@ -407,3 +407,17 @@
     en: [method of physical energy content]
   home: B2/01-energy-in-numbers/03-enu-primary-final
   prerequisites: [primary-energy, substitution-method]
+- id: national-energy-balance
+  term:
+    en: national energy balance
+    vi: bảng cân bằng năng lượng quốc gia
+  forms:
+    en: [energy balance of a country, national energy balances]
+  home: B2/01-energy-in-numbers/04-enu-flows
+  prerequisites: [primary-energy, final-energy, conservation-of-energy-s15]
+- id: rejected-energy
+  term:
+    en: rejected energy
+    vi: năng lượng thải bỏ
+  home: B2/01-energy-in-numbers/04-enu-flows
+  prerequisites: [national-energy-balance, sankey-diagram, useful-energy]
