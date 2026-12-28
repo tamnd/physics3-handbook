@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.42pt" height="152.74pt" viewBox="0 0 372.42 152.74">
 <!-- figure e2-05-active-filters from figs/E2/e2-05-active-filters.py, function active_filters; fig:opa-active-filters -->
-<metadata id="m3-figure">{"name": "e2-05-active-filters", "source": "figs/E2/e2-05-active-filters.py", "function": "active_filters", "labels": ["fig:opa-active-filters"], "sha256": "cef077fb875fd8d48d9d068bcb025b85d40920aac29d5cd5767c0f080770e99b", "sidecar": "2088ca777e6461eca7b947087af5918b45e693f70d132c5380f0aab155cc7543", "alt": "Two circuits. (a) An input terminal v in feeds a capacitor C in and a resistor R in, in series, into the minus input of an op-amp. From that node a resistor R f runs over the top of the op-amp to its output, v out, and above it a capacitor C f runs the same way. The plus input goes down to a terminal marked V ref. (b) An input terminal v in feeds two resistors, R 1 and R 2, in series into the plus input of an op-amp. A capacitor C 1 runs from the node between the resistors over the top of the op-amp to its output, v out. A capacitor C 2 runs from the plus input down to the ground. A wire below the op-amp joins its output to its minus input, so the op-amp is a voltage follower."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-active-filters", "source": "figs/E2/e2-05-active-filters.py", "function": "active_filters", "labels": ["fig:opa-active-filters"], "sha256": "ebca029126a18ab472caefc7d1f29960094eddc8640201a1c87efa24b869743e", "sidecar": "2088ca777e6461eca7b947087af5918b45e693f70d132c5380f0aab155cc7543", "alt": "Two circuits. (a) An input terminal v in feeds a capacitor C in and a resistor R in, in series, into the minus input of an op-amp. From that node a resistor R f runs over the top of the op-amp to its output, v out, and above it a capacitor C f runs the same way. The plus input goes down to a terminal marked V ref. (b) An input terminal v in feeds two resistors, R 1 and R 2, in series into the plus input of an op-amp. A capacitor C 1 runs from the node between the resistors over the top of the op-amp to its output, v out. A capacitor C 2 runs from the plus input down to the ground. A wire below the op-amp joins its output to its minus input, so the op-amp is a voltage follower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -258,30 +258,30 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 238.91 -71.35 L 241.52 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 217.96 -71.35 L 219.72 -66.33 L 223.2 -76.4 L 226.69 -66.33 L 230.18 -76.4 L 233.66 -66.33 L 237.15 -76.4 L 238.91 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 241.52 -71.35 L 254.61 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 254.61 -71.35 L 255.92 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 271.62 -71.35 L 272.92 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 255.92 -71.35 L 257.22 -67.58 L 259.86 -75.12 L 262.46 -67.58 L 265.07 -75.12 L 267.71 -67.58 L 270.32 -75.12 L 271.62 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 272.92 -71.35 L 294.18 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 254.61 -71.35 L 255.21 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 266.03 -71.35 L 266.66 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 255.21 -71.35 L 256.11 -68.46 L 257.93 -74.24 L 259.72 -68.46 L 261.53 -74.24 L 263.34 -68.46 L 265.15 -74.24 L 266.03 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 266.66 -71.35 L 294.18 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 249.37 -71.35 L 249.37 -39.94 L 293.87 -39.94 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 293.87 -39.94 L 297.53 -39.94 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 305.92 -39.94 L 309.58 -39.94 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 297.53 -51.48 L 297.53 -28.43 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 305.92 -51.48 L 305.92 -28.43 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 309.58 -39.94 L 354.08 -39.94 L 354.08 -81.84 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 279.22 -71.35 L 279.22 -88.64 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 279.22 -88.64 L 279.22 -92.3 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 279.22 -100.69 L 279.22 -104.34 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 267.71 -92.3 L 290.73 -92.3 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 267.71 -100.69 L 290.73 -100.69 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 279.22 -104.34 L 279.22 -110.61 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 273.46 -110.61 L 284.97 -110.61 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 275.64 -114.3 L 282.79 -114.3 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 277.6 -117.95 L 280.83 -117.95 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 294.18 -92.3 L 288.63 -92.3 L 288.63 -114.8 L 354.08 -114.8 L 354.08 -81.84 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 270.82 -71.35 L 270.82 -88.64 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 270.82 -88.64 L 270.82 -92.3 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 270.82 -100.69 L 270.82 -104.34 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 259.32 -92.3 L 282.36 -92.3 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 259.32 -100.69 L 282.36 -100.69 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 270.82 -104.34 L 270.82 -110.61 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 265.07 -110.61 L 276.61 -110.61 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 267.28 -114.3 L 274.4 -114.3 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 269.24 -117.95 L 272.44 -117.95 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 294.18 -92.3 L 291.77 -92.3 L 291.77 -114.8 L 354.08 -114.8 L 354.08 -81.84 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 344.44 -81.84 L 367.18 -81.84 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 212.1 -71.35 C 212.1 -70.25 211.21 -69.36 210.11 -69.36 C 209 -69.36 208.12 -70.25 208.12 -71.35 C 208.12 -72.45 209 -73.34 210.11 -73.34 C 211.21 -73.34 212.1 -72.45 212.1 -71.35 Z M 212.1 -71.35 " transform="matrix(0.998, 0, 0, -0.998, -4.196, 0.555)"/>
 <path fill="#1f2328" d="M 246.54 71.78 C 246.54 70.79 245.73 69.99 244.75 69.99 C 243.76 69.99 242.96 70.79 242.96 71.78 C 242.96 72.77 243.76 73.57 244.75 73.57 C 245.73 73.57 246.54 72.77 246.54 71.78 Z M 246.54 71.78 "/>
-<path fill="#1f2328" d="M 276.34 71.78 C 276.34 70.79 275.54 69.99 274.55 69.99 C 273.56 69.99 272.75 70.79 272.75 71.78 C 272.75 72.77 273.56 73.57 274.55 73.57 C 275.54 73.57 276.34 72.77 276.34 71.78 Z M 276.34 71.78 "/>
+<path fill="#1f2328" d="M 267.96 71.78 C 267.96 70.79 267.16 69.99 266.17 69.99 C 265.18 69.99 264.38 70.79 264.38 71.78 C 264.38 72.77 265.18 73.57 266.17 73.57 C 267.16 73.57 267.96 72.77 267.96 71.78 Z M 267.96 71.78 "/>
 <path fill="#1f2328" d="M 351.07 82.25 C 351.07 81.27 350.27 80.46 349.28 80.46 C 348.29 80.46 347.49 81.27 347.49 82.25 C 347.49 83.24 348.29 84.04 349.28 84.04 C 350.27 84.04 351.07 83.24 351.07 82.25 Z M 351.07 82.25 "/>
 <path fill="#ffffff" d="M 364.34 82.25 C 364.34 81.16 363.45 80.27 362.36 80.27 C 361.26 80.27 360.37 81.16 360.37 82.25 C 360.37 83.35 361.26 84.24 362.36 84.24 C 363.45 84.24 364.34 83.35 364.34 82.25 Z M 364.34 82.25 "/>
 <g clip-path="url(#clip-1)">
@@ -307,10 +307,10 @@
 <use xlink:href="#glyph-3-0" x="224.863" y="88.424"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="254.851" y="85.298"/>
+<use xlink:href="#glyph-0-4" x="251.71" y="84.421"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="260.123" y="87.178"/>
+<use xlink:href="#glyph-3-1" x="256.982" y="86.301"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="292.93" y="23.177"/>
@@ -319,10 +319,10 @@
 <use xlink:href="#glyph-3-0" x="297.827" y="25.057"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="250.99" y="98.883"/>
+<use xlink:href="#glyph-0-3" x="242.642" y="98.883"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="255.886" y="100.763"/>
+<use xlink:href="#glyph-3-1" x="247.538" y="100.763"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="356.372" y="74.615"/>
