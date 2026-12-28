@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.30] - 2026-12-29
+
 ### Added
 
 - B2 chapter 2, "The Earth's energy balance", part 1 (en, vi) (Part of #192): the opening with the CERES flows of 2001 to 2022, and three sections. Sunlight: $S_0 = L_\odot/(4\pi d^2) = 1361$ W/m^2, the record of the total solar irradiance from 1990, the factor 4 of the disc and the sphere, and the daily insolation by latitude and day, with the pole, the equator and Hanoi on 21 June. Albedo: the albedo of nine regions, of each band of latitude under all and clear skies, and of the Earth, 0.291. Radiative equilibrium: the planetary energy balance, the emission temperature of 255.4 K, its change with the absorbed sunlight, the mean of $T$ against the mean of $T^4$ tested on the Diviner temperatures of the Moon, and the transport of up to 5.8 PW towards the poles. 15 figures, 7 problems, 3 new concepts, the data sets ceres-ebaf and diviner-equator, and 5 works cited.
