@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/06-the-twin-paradox/exercises.md
-source_hash: "a22cf0ac"
+source_hash: "7b353658"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,42 @@ Hãy tính chuyến đi của @fig:twn-trip trong hệ quy chiếu $S''$ của c
 
 ::: exercise exr:twn-circle {level=3 kind=derivation}
 Một người du hành bay quanh một đường tròn bán kính $R$ với tốc độ không đổi $v$ trong một hệ quy chiếu quán tính $S$, rồi trở về với người còn lại của cặp song sinh, đang đứng yên tại điểm xuất phát. (a) Chứng tỏ rằng một vòng mất $2\pi R/v$ ở nhà và $(2\pi R/v)\sqrt{1 - v^2/c^2}$ trên đồng hồ của người du hành. (b) Tìm cả hai thời gian với $R = 1$ năm ánh sáng và $v = 0{,}6c$. (c) Ở mỗi thời điểm, người du hành thấy người ở nhà chuyển động với tốc độ $0{,}6c$, nên người du hành chờ đợi đồng hồ ở nhà chạy chậm. Thế nhưng lúc gặp lại nó lại chỉ nhiều hơn. Bước nào trong lập luận của người du hành sai?
+:::
+
+## Các tín hiệu
+
+::: exercise exr:twn-signals-slow {level=1 kind=computation}
+Hai người trong cặp song sinh gửi cho nhau một tín hiệu mỗi năm một lần theo đồng hồ của chính mình. Một người bay với tốc độ $0{,}6c$ tới một ngôi sao cách 3 năm ánh sáng rồi bay về, và quay đầu tức thời. (a) Tìm $\kappa$ của @eq:twn-signal-rate. (b) Mỗi người nhận được bao nhiêu tín hiệu trên mỗi chặng của chuyến đi, và tổng cộng bao nhiêu? (c) Kiểm tra rằng các tổng ấy bằng số tuổi của hai người lúc gặp lại.
+:::
+
+::: exercise exr:twn-signals-stop {level=3 kind=derivation}
+Người du hành của @ex:twn-signals bay với tốc độ $0{,}8c$ tới ngôi sao cách 4 năm ánh sáng, nghỉ ở đó 2 năm rồi bay về với tốc độ $0{,}8c$. Cả hai người gửi một tín hiệu vào mỗi ngày sinh nhật theo đồng hồ của chính mình. (a) Tìm số tuổi của hai người lúc gặp lại. (b) Đếm số tín hiệu mà người du hành nhận được trên đường đi, trong lúc nghỉ và trên đường về. (c) Đếm số tín hiệu mà người ở nhà nhận được, và cho biết nhịp thay đổi vào những lúc nào. (d) Giải thích vì sao thời gian nghỉ cộng thêm 2 vào số đếm của mỗi người.
+:::
+
+## Những đồng hồ thật
+
+::: exercise exr:twn-hk-data {level=2 kind=data}
+*Dữ liệu.* Bộ dữ liệu `hafele-keating-1972` chứa thời gian nhanh thêm của bốn đồng hồ được mang bay năm 1971 [@hafele1972b]. Về phía đông, chúng là $-57$, $-74$, $-55$ và $-51$ ns, còn về phía tây là 277, 284, 266 và 266 ns. (a) Tìm giá trị trung bình của mỗi chuyến. (b) Trừ đi tác dụng dự đoán của hấp dẫn, 144 ns về phía đông và 179 ns về phía tây, để tìm tác dụng đo được của tốc độ. So sánh nó với các giá trị dự đoán $-184 \pm 18$ và $96 \pm 10$ ns. (c) Đồng hồ nào nằm xa giá trị trung bình của chuyến bay của nó nhất, và xa bao nhiêu?
+:::
+
+::: exercise exr:twn-sky-west {level=1 kind=computation}
+Một máy bay bay về phía tây dọc theo xích đạo với tốc độ \qty{465.1}{m/s} so với mặt đất, đúng bằng tốc độ mà mặt đất chuyển động về phía đông trong hệ quy chiếu của tâm Trái Đất. Bỏ qua hấp dẫn. (a) Tốc độ của máy bay trong hệ quy chiếu của tâm là bao nhiêu? (b) Một vòng mất $2\pi R/v$, với $R = \qty{6378}{km}$. Sau một vòng, đồng hồ được mang bay nhanh thêm bao nhiêu so với đồng hồ trên mặt đất?
+:::
+
+::: exercise exr:twn-station {level=2 kind=estimation}
+Trạm Vũ trụ Quốc tế bay quanh Trái Đất với tốc độ khoảng \qty{7.66}{km/s}, ở độ cao \qty{400}{km}. Hấp dẫn làm các đồng hồ của trạm nhanh thêm $4{,}1 \times 10^{-11}$ của mỗi giây so với các đồng hồ trên mặt đất (Chương 12). Bỏ qua chuyển động của mặt đất. (a) Tìm phần chậm đi của mỗi giây do tốc độ. (b) Một nhà du hành vũ trụ ở trên trạm sáu tháng, tức \qty{1.58e7}{s}. Khi trở về, nhà du hành trẻ hơn người song sinh ở lại mặt đất bao nhiêu?
+:::
+
+::: exercise exr:twn-pilot {level=1 kind=context}
+Một phi công bay 900 giờ mỗi năm trong 30 năm, với tốc độ \qty{250}{m/s} ở độ cao \qty{11}{km}. Các chuyến bay về phía đông và về phía tây nhiều như nhau, nên trung bình các số hạng đến từ sự quay của Trái Đất triệt tiêu nhau. (a) Tìm nhịp mà đồng hồ của phi công chậm đi do tốc độ, và nhịp mà nó nhanh thêm do độ cao. (b) Sau 30 năm, phi công già hơn hay trẻ hơn người song sinh ở lại mặt đất, và chênh lệch bao nhiêu?
+:::
+
+## Thực hành
+
+::: exercise exr:twn-lab-floor {level=1 kind=estimation}
+Bạn đạp xe một vòng trên đường bằng phẳng với tốc độ \qty{5.0}{m/s} trong một giờ rồi về nhà. Người song sinh của bạn ở suốt giờ ấy trong một căn hộ cao \qty{6.0}{m} so với mặt đường. (a) Đồng hồ của bạn chậm đi bao nhiêu do tốc độ? (b) Đồng hồ của người song sinh nhanh thêm bao nhiêu do độ cao, so với một đồng hồ dưới mặt đường? (c) Cuối giờ, đồng hồ của ai chỉ nhiều hơn, và nhiều hơn bao nhiêu?
+:::
+
+::: exercise exr:twn-lab-noise {level=2 kind=estimation}
+Các tốc độ trong bản ghi của @lab:twn-trip phân tán quanh tốc độ thật $v_0$ với các sai số $e$ ngẫu nhiên từ hàng này sang hàng khác, có trung bình bằng không và độ phân tán $\sigma = \qty{0.3}{m/s}$. (a) Chứng tỏ rằng trung bình của $v^2$ trên nhiều hàng là $v_0^2 + \sigma^2$. (b) Với một chuyến đi bộ ở tốc độ \qty{1.4}{m/s}, độ phân tán làm độ chậm đi do tốc độ tăng thêm bao nhiêu phần? (c) Các độ cao phân tán \qty{5}{m} một cách ngẫu nhiên từ hàng này sang hàng khác. Vì sao điều này ít ảnh hưởng tới phần nhanh thêm do độ cao hơn một sai số \qty{5}{m} trong độ cao của cửa nhà?
 :::

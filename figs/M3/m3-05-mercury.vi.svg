@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.14pt" height="174.99pt" viewBox="0 0 342.14 174.99">
 <!-- figure m3-05-mercury from figs/M3/m3-05-mercury.py, function mercury; fig:orb-mercury -->
-<metadata id="m3-figure">{"name": "m3-05-mercury", "source": "figs/M3/m3-05-mercury.py", "function": "mercury", "labels": ["fig:orb-mercury"], "sha256": "996f49944b127fd3158c9857a36b15bf5f8b3d2c99a28db16f9fc0fde5028c38", "sidecar": "473f6a153d9f2975f082878ffcf6115fa409d87732f45db865a39e837589b0b1", "alt": "A bar chart of arcseconds a century, from 0 to 300, one bar for each cause. Venus 277.9, Earth 90.0, Mars 2.5, Jupiter 153.6, Saturn 7.3, Uranus, Neptune and the Sun together 0.2, and the rest 42.6 with an error bar. A dashed line at 43.0 for general relativity passes through the end of the last bar."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-mercury", "source": "figs/M3/m3-05-mercury.py", "function": "mercury", "labels": ["fig:orb-mercury"], "sha256": "f07a3c7279fd5d91aef1a54c50b2fbe1a9d608de87bf18dcda15f560d79e85d6", "sidecar": "473f6a153d9f2975f082878ffcf6115fa409d87732f45db865a39e837589b0b1", "alt": "A bar chart of arcseconds a century, from 0 to 300, one bar for each cause. Venus 277.9, Earth 90.0, Mars 2.5, Jupiter 153.6, Saturn 7.3, Uranus, Neptune and the Sun together 0.2, and the rest 42.6 with an error bar. A dashed line at 43.0 for general relativity passes through the end of the last bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

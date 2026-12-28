@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-13-step-wall.py in Vietnamese.
+'(a)~a step of finite height': '(a)~bậc thế có độ cao hữu hạn'
+'(b)~an infinite wall': '(b)~bức tường vô hạn'
+'Two panels. Panel a: a step of potential energy, low on the left and high on the right of x equals 0, drawn as a grey area. A solid wave oscillates on the left and joins smoothly, without a corner, a curve that decays to zero on the right inside the step. Panel b: a wall at x equals 0, drawn as a hatched grey block on the right. A solid sine wave on the left reaches zero at the face of the wall with a sloping line, and is zero inside the wall, so the graph has a corner at the face.': 'Hai hình. Hình a: một bậc thế năng, thấp ở bên trái và cao ở bên phải của x bằng 0, vẽ thành một vùng màu xám. Một sóng nét liền dao động ở bên trái và nối trơn, không có góc gãy, với một đường cong tắt dần về không ở bên phải, bên trong bậc thế. Hình b: một bức tường tại x bằng 0, vẽ thành một khối xám gạch chéo ở bên phải. Một sóng sin nét liền ở bên trái tới không tại mặt tường bằng một đoạn dốc, và bằng không bên trong tường, nên đồ thị có góc gãy tại mặt tường.'
+'wall': 'tường'

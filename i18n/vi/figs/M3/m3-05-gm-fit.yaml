@@ -1,0 +1,7 @@
+# The labels of figs/M3/m3-05-gm-fit.py in Vietnamese.
+'gold': 'vàng'
+'silver': 'bạc'
+'$\mathrm{residual}\;(\mathrm{\%})$': '$\text{phần dư}\;(\mathrm{\%})$'
+'(a)~the counts': '(a)~số đếm'
+'(b)~the residuals': '(b)~phần dư'
+'Two graphs against the angle from 0 to 150 degrees. (a) The counts per minute on a logarithmic scale, from 10 to a million. Dots for gold and open circles for silver fall steeply from about a hundred thousand at 15 degrees to a few tens at 150 degrees, along two curves; the region from 45 to 150 degrees is shaded. (b) The residuals in percent. From 45 to 150 degrees the points lie within a few percent of zero, inside a shaded band of plus or minus 4.3 percent; below 45 degrees most lie 19 to 57 percent above it.': 'Hai đồ thị theo góc từ 0 đến 150 độ. (a) Số đếm mỗi phút theo thang logarit, từ 10 đến một triệu. Các chấm cho vàng và các vòng tròn rỗng cho bạc giảm nhanh từ khoảng một trăm nghìn ở 15 độ xuống vài chục ở 150 độ, dọc theo hai đường cong; vùng từ 45 đến 150 độ được tô màu. (b) Phần dư tính theo phần trăm. Từ 45 đến 150 độ các điểm nằm cách 0 vài phần trăm, trong một dải tô màu cộng trừ 4,3 phần trăm; dưới 45 độ phần lớn các điểm nằm trên nó từ 19 đến 57 phần trăm.'

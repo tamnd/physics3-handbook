@@ -5571,7 +5571,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
     home: E3
     source: university textbooks
   - en: optical transfer function
@@ -6197,6 +6197,11 @@ entries:
     home: M3
     source: university textbooks
     note: only the inverse-square pull and the spring close every bound orbit
+  - en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+    home: M3
+    source: university textbooks
+    note: the area across a beam whose particles a centre of force sends into a given set of directions
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6439,6 +6444,18 @@ entries:
     source: translation of the English term
   - en: pull distribution
     vi: phân bố độ lệch chuẩn hoá
+    home: F6
+    source: translation of the English term
+  - en: nonlinear fit
+    vi: phép khớp phi tuyến
+    home: F6
+    source: translation of the English term
+  - en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+    home: F6
+    source: translation of the English term
+  - en: covariance from the curvature
+    vi: hiệp phương sai từ độ cong
     home: F6
     source: translation of the English term
   - en: superposition of states
