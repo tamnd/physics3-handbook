@@ -12,7 +12,7 @@ This energy comes from the core, where hydrogen burns into helium. Four protons 
 
 A nuclear power plant on the Earth does the same on a smaller scale. A plant that gives \qty{1}{GW} of electric power turns about \qty{3}{GW} of heat into it, and in a year that is $\qty{9.47e16}{J}$. Divided by $c^2$, this is \qty{1.05}{kg}: the uranium and its products lose about a kilogram of mass in a year. Where does $E = mc^2$ come from? What does it say about mass?
 
-This chapter answers both questions with the tools of the earlier chapters. It finds the momentum of a fast body from a collision seen in two frames, and the energy of the body from the work done to speed it up. The energy of a body at rest is $mc^2$, and a body that gains or loses energy gains or loses mass. The energy and the momentum of a particle are tied by $E^2 = (pc)^2 + (mc^2)^2$, which also holds for particles of zero mass.
+This chapter answers both questions with the tools of the earlier chapters. It finds the momentum of a fast body from a collision seen in two frames, and the energy of the body from the work done to speed it up. The energy of a body at rest is $mc^2$, and a body that gains or loses energy gains or loses mass. The energy and the momentum of a particle are tied by $E^2 = (pc)^2 + (mc^2)^2$, which also holds for particles of zero mass. The chapter then tests the energy on electrons that Bertozzi raced over a track of 8.4 m. It closes with the masses of nuclei, which give the energy of fission and of fusion.
 
 The chapter uses the transformation of velocities across the motion (@eq:lrt-add-across), the four-momentum (@eq:fvc-four-momentum) and the product of Lorentz factors (@eq:fvc-gamma-product).
 
@@ -23,7 +23,10 @@ After this chapter you can:
 - derive the momentum $\gamma_u m\mathbf{u}$ of a fast body from a collision that two frames watch, and show that Newton's momentum is not conserved in both;
 - derive the kinetic energy $(\gamma_u - 1)\,mc^2$ from the work done on a body, and expand it at low speed;
 - explain why a body that takes in energy at rest gains mass, and compute the change;
-- use $E^2 = (pc)^2 + (mc^2)^2$ and $\mathbf{u} = \mathbf{p}c^2/E$ for particles with mass and without.
+- use $E^2 = (pc)^2 + (mc^2)^2$ and $\mathbf{u} = \mathbf{p}c^2/E$ for particles with mass and without;
+- compare the speeds of fast electrons with the predictions of Newton and of relativity;
+- compute the energy of a nuclear reaction from the masses of the nuclei;
+- read the curve of the binding energy per nucleon from a table of atomic masses.
 
 ## Are you ready?
 

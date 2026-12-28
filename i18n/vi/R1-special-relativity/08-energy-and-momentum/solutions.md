@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/08-energy-and-momentum/solutions.md
-source_hash: "7493f161"
+source_hash: "560faebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ reviewed_by: ""
 1. $K = (5/3 - 1) \times 0{,}511 = \qty{0.3407}{MeV}$. Newton cho $0{,}32 \times 0{,}511 = \qty{0.1635}{MeV}$.
 2. Khi $\gamma_u = 2$, tức là $u = \sqrt{1 - 1/4}\,c = 0{,}866c$.
 3. Tăng $\qty{1}{J}/c^2 = \qty{1.11e-17}{kg}$.
-4. Có. Trà nóng có nhiều năng lượng hơn khi đứng yên, nên có khối lượng lớn hơn. Một tách \qty{0.3}{kg} nguội đi \qty{60}{K} thì toả ra $0{,}3 \times 4186 \times 60 = \qty{75348}{J}$ và mất \qty{8.4e-13}{kg}.
+4. Có. Trà nóng có nhiều năng lượng hơn khi đứng yên, nên có khối lượng lớn hơn. Một tách \qty{0.3}{kg} nguội đi \qty{60}{K} thì tỏa ra $0{,}3 \times 4186 \times 60 = \qty{75348}{J}$ và mất \qty{8.4e-13}{kg}.
 :::
 
 ::: answer chk:emc-relation
@@ -34,6 +34,26 @@ reviewed_by: ""
 2. $mc^2 = \sqrt{25 - 16} = \qty{3}{GeV}$, nên $m = \qty{3}{GeV}/c^2$. Tốc độ là $u/c = 4/5 = 0{,}8$.
 3. Không. Một hạt có khối lượng bằng không chuyển động với tốc độ $c$ trong mọi hệ quy chiếu.
 4. Với các hạt có khối lượng bằng không, chẳng hạn photon.
+:::
+
+::: answer chk:emc-bertozzi
+1. Biểu thức $\tfrac{1}{2}mu^2$ của Newton bằng $K$ tại $u = c$ khi $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$. Một proton có $u = 0{,}5c$ khi $\gamma_u = 1/\sqrt{0{,}75} = 1{,}15470$, nên $K = 0{,}15470 \times 938{,}272 = \qty{145.15}{MeV}$.
+2. $u/c = \sqrt{0{,}5 \times 1{,}522}/1{,}011 = 0{,}86286$, và $t = \qty{8.4}{m}/(0{,}86286c) = \qty{3.247e-8}{s}$.
+3. Để kiểm tra rằng các electron có đúng năng lượng mà máy gia tốc truyền cho. Nhiệt lượng ứng với mỗi electron khớp với năng lượng đó, nên tốc độ chậm không phải do năng lượng bị mất.
+4. Ở \qty{15}{MeV}, tốc độ của electron bằng $c$ với sai khác $5{,}4 \times 10^{-4}$. Mọi năng lượng nghỉ nhỏ hơn nhiều so với \qty{15}{MeV} đều cho gần như cùng một thời gian, nên lần đo này chỉ cho thấy $u$ vẫn nhỏ hơn $c$.
+:::
+
+::: answer chk:emc-nuclear
+1. Bari và krypton có $56 + 36 = 92$ proton, bằng số proton của urani, nên các nguyên tử trung hoà ở hai vế đều chứa 92 electron.
+2. $B/A = 28{,}296/4 = \qty{7.074}{MeV}$. Độ hụt khối là $28{,}296/931{,}494 = \qty{0.030377}{u}$, bằng $7{,}53 \times 10^{-3}$ của $\qty{4.032980}{u}$ là khối lượng của hai nguyên tử hiđrô 1 và hai neutron.
+3. Từ động năng của các hạt tham gia. Các sản phẩm có khối lượng lớn hơn các chất tham gia.
+4. $B/A$ của nó nằm ở đỉnh đường cong. Mọi nhóm sản phẩm của một phản ứng phân hạch hay nhiệt hạch của sắt 56 đều có $B/A$ nhỏ hơn, nên @eq:emc-q-binding cho $Q < 0$.
+:::
+
+::: answer chk:emc-masses-lab
+1. Một proton đơn lẻ không có gì để liên kết. @eq:emc-binding cho $B = (m(^1\mathrm{H}) - m(^1\mathrm{H}))\,c^2 = 0$.
+2. Về phía $B/A$ lớn hơn, tức về phía đỉnh đường cong gần sắt và niken: các hạt nhân nhẹ bằng nhiệt hạch, các hạt nhân nặng bằng phân hạch.
+3. $10^{-6} \times \qty{931.494}{MeV} = \qty{0.93}{keV}$, khoảng \qty{1}{keV}.
 :::
 
 ## Bài tập
@@ -132,4 +152,62 @@ Dùng @eq:emc-gap, $1 - \beta_u \approx \tfrac{1}{2}(mc^2/E)^2$. Ánh sáng đi 
 
 ::: solution exr:emc-sn1987a
 (a) Với $mc^2 = \qty{1e-6}{MeV}$ và $E = \qty{10}{MeV}$, $1 - \beta_u = \tfrac{1}{2}(10^{-7})^2 = 5 \times 10^{-15}$. Độ trễ là $\qty{5.30e12}{s} \times 5 \times 10^{-15} = \qty{0.0265}{s}$. (b) Neutrino có năng lượng $E$ đến muộn một khoảng $t\,(mc^2)^2/(2E^2)$. Với $E$ tính bằng MeV, hai độ trễ chênh nhau $\tfrac{1}{2}\,t\,(mc^2)^2\,(1/100 - 1/400) = \tfrac{1}{2}\,t\,(mc^2)^2 \times 0{,}0075$. Đặt hiệu này bằng \qty{13}{s}, ta được $(mc^2)^2 = 2 \times 13/(5{,}30 \times 10^{12} \times 0{,}0075) = 6{,}54 \times 10^{-10}$, nên $mc^2 = \qty{2.56e-5}{MeV}$, khoảng \qty{26}{eV}. (c) Bản thân loạt neutrino kéo dài vài giây, nên khoảng trải 13 s không hoàn toàn do khối lượng. Một khối lượng lớn hơn hẳn 30 eV sẽ làm thời điểm đến trải ra hơn 13 s, với các neutrino chậm đến sau cùng, và người ta không thấy điều đó. Ngày nay, các phép đo sự phân rã của triti cho thấy khối lượng ấy nhỏ hơn một electronvôn [@aker2022].
+:::
+
+::: answer exr:emc-proton-race
+$u = 0{,}17670c$ và $t = \qty{1.586e-7}{s}$, gấp hơn năm lần \qty{2.803e-8}{s} của electron. Newton cho $0{,}17881c$, nhanh hơn 1,2 phần trăm.
+:::
+
+::: solution exr:emc-proton-race
+Theo @eq:emc-beta-k, $u/c = \sqrt{15 \times (15 + 2 \times 938{,}272)}/(15 + 938{,}272) = \sqrt{28373{,}16}/953{,}272 = 168{,}443/953{,}272 = 0{,}17670$. Thời gian là $\qty{8.4}{m}/(0{,}17670 \times \qty{2.99792e8}{m/s}) = \qty{1.586e-7}{s}$. Electron \qty{15}{MeV} chuyển động với tốc độ $0{,}99946c$ và mất \qty{2.803e-8}{s}. Newton cho proton $u/c = \sqrt{2 \times 15/938{,}272} = 0{,}17881$, lớn hơn $0{,}17670$ 1,2 phần trăm. Một proton \qty{15}{MeV} là chậm: động năng của nó bằng $1{,}6$ phần trăm năng lượng nghỉ.
+:::
+
+::: answer exr:emc-weigh-electron
+(a) $u/c = 0{,}86747$, $\gamma_u = 2{,}0101$, $mc^2 = \qty{0.495}{MeV}$. (b) \qty{0.877}{MeV}; \qty{0.735}{MeV} và \qty{1.007}{MeV}. (c) Gần $c$, một thay đổi rất nhỏ của thời gian làm $\gamma_u$ thay đổi nhiều.
+:::
+
+::: solution exr:emc-weigh-electron
+(a) $u/c = \qty{8.4}{m}/(\qty{2.99792e8}{m/s} \times \qty{3.23e-8}{s}) = 8{,}4/9{,}6833 = 0{,}86747$. Khi đó $1 - \beta_u^2 = 0{,}24749$ và $\gamma_u = 2{,}0101$, nên $mc^2 = 0{,}5/1{,}0101 = \qty{0.495}{MeV}$, thấp hơn \qty{0.511}{MeV} ba phần trăm. (b) Ở \qty{4.5}{MeV}, $u/c = 0{,}98660$ và $\gamma_u = 6{,}1286$, nên $mc^2 = 4{,}5/5{,}1286 = \qty{0.877}{MeV}$. Với $t = \qty{2.83e-8}{s}$, $\gamma_u = 7{,}1187$ và $mc^2 = \qty{0.735}{MeV}$. Với $t = \qty{2.85e-8}{s}$, $\gamma_u = 5{,}4682$ và $mc^2 = \qty{1.007}{MeV}$. (c) Gần $c$, thừa số $1 - \beta_u^2$ là hiệu nhỏ của hai số gần bằng 1. Thời gian thay đổi 0,35 phần trăm làm nó thay đổi khoảng một phần tư, và $mc^2$ thay đổi theo. Ở \qty{15}{MeV}, tốc độ đo được $1{,}0007c$ không cho giá trị $\gamma_u$ nào cả. Các lần đo chậm cân được electron, còn các lần đo nhanh kiểm tra giới hạn.
+:::
+
+::: answer exr:emc-field-track
+(a) \qty{15}{m}. (b) \qty{51.71}{ns}. (c) $0{,}9676c$.
+:::
+
+::: solution exr:emc-field-track
+(a) Điện trường làm năng lượng tăng \qty{1}{MeV} trên mỗi mét, nên electron cần \qty{15}{m}. (b) Ở \qty{15}{MeV}, $E = \qty{15.511}{MeV}$ và $pc = \sqrt{15{,}511^2 - 0{,}511^2} = \qty{15.5026}{MeV}$. Tích $pc$ tăng \qty{0.29979}{MeV} mỗi nano giây, nên thời gian là $15{,}5026/0{,}29979 = \qty{51.71}{ns}$. (c) Tốc độ trung bình là $\qty{15}{m}/\qty{51.71}{ns} = \qty{0.29007}{m/ns}$, tức $0{,}9676c$. Trên phần lớn quãng đường, electron chuyển động gần với tốc độ $c$.
+:::
+
+::: answer exr:emc-dd
+$Q = \qty{3.269}{MeV}$ cho heli 3 và một neutron, và $Q = \qty{4.033}{MeV}$ cho hiđrô 3 và hiđrô 1. Neutron nhận \qty{2.450}{MeV}, còn heli 3 nhận \qty{0.819}{MeV}.
+:::
+
+::: solution exr:emc-dd
+Mỗi cách đều có hai proton ở cả hai vế, nên các electron triệt tiêu nhau. Trước phản ứng, khối lượng là $2 \times 2{,}014101778 = \qty{4.028203556}{u}$. Ở cách thứ nhất, các sản phẩm có $3{,}016029322 + 1{,}008664916 = \qty{4.024694238}{u}$, nên $Q = 0{,}003509318 \times 931{,}494 = \qty{3.269}{MeV}$. Ở cách thứ hai, chúng có $3{,}016049281 + 1{,}007825032 = \qty{4.023874313}{u}$, nên $Q = 0{,}004329243 \times 931{,}494 = \qty{4.033}{MeV}$. Như trong @ex:emc-dt, các sản phẩm của cách thứ nhất chia nhau $Q$ theo tỉ lệ nghịch với khối lượng. Neutron nhận $3{,}269 \times 3{,}0160/4{,}0247 = \qty{2.450}{MeV}$, còn heli 3 nhận \qty{0.819}{MeV} còn lại.
+:::
+
+::: answer exr:emc-deuteron-split
+(a) $B = \qty{2.22457}{MeV}$. (c) $E_\gamma = \qty{2.22589}{MeV}$, lớn hơn $B$ \qty{1.32}{keV}. Phần năng lượng dư trở thành động năng của proton và neutron.
+:::
+
+::: hint exr:emc-deuteron-split
+Ở năng lượng nhỏ nhất, proton và neutron cùng bay đi, đứng yên đối với nhau. Dùng bất biến $E^2 - (pc)^2$ của cả hệ, trước và sau.
+:::
+
+::: solution exr:emc-deuteron-split
+(a) Nguyên tử hiđrô 1 và neutron có $1{,}007825032 + 1{,}008664916 = \qty{2.016489948}{u}$. Nguyên tử hiđrô 2 có $\qty{2.014101778}{u}$, nên độ hụt khối là $\qty{0.002388170}{u}$ và $B = 0{,}002388170 \times 931{,}494 = \qty{2.22457}{MeV}$. (b) Trước khi tách, tia gamma có năng lượng $E_\gamma$ và động lượng $E_\gamma/c$, còn đơteron đứng yên có năng lượng $Mc^2$. Cả hệ có $E = E_\gamma + Mc^2$ và $pc = E_\gamma$. Sau khi tách ở năng lượng nhỏ nhất, proton và neutron chuyển động cùng nhau, nên bất biến của hệ là $(M_\mathrm{f}c^2)^2$. Bất biến trước và sau như nhau:
+
+$$
+(E_\gamma + Mc^2)^2 - E_\gamma^2 = (M_\mathrm{f}c^2)^2 .
+$$
+
+Các số hạng $E_\gamma^2$ triệt tiêu, và $2E_\gamma Mc^2 = (M_\mathrm{f}^2 - M^2)\,c^4$, từ đó ra công thức. (c) Viết $M_\mathrm{f}^2 - M^2 = (M_\mathrm{f} - M)(M_\mathrm{f} + M)$, với $(M_\mathrm{f} - M)\,c^2 = B$ và $M_\mathrm{f} + M = 2M + B/c^2$. Khi đó $E_\gamma = B\,(2Mc^2 + B)/(2Mc^2) = B + B^2/(2Mc^2)$. Với $Mc^2 = 2{,}014101778 \times 931{,}494 = \qty{1876.12}{MeV}$, số hạng thêm là $2{,}22457^2/(2 \times 1876{,}12) = \qty{0.00132}{MeV}$, và $E_\gamma = \qty{2.22589}{MeV}$. Tia gamma mang theo động lượng, và cặp hạt phải mang động lượng đó đi. Chuyển động của chúng lấy \qty{1.32}{keV} dư dưới dạng động năng.
+:::
+
+::: answer exr:emc-sun-life
+(a) $\qty{2.33e17}{s}$, khoảng 7 tỉ năm. (b) $\qty{9.92e26}{kg}$, năm phần mười nghìn.
+:::
+
+::: solution exr:emc-sun-life
+(a) Lượng hiđrô có thể cháy là $0{,}1 \times 0{,}7 \times \qty{1.99e30}{kg} = \qty{1.393e29}{kg}$. Với $\qty{5.98e11}{kg}$ mỗi giây, nó đủ dùng trong $\qty{1.393e29}{kg}/\qty{5.98e11}{kg/s} = \qty{2.33e17}{s}$. Một năm có $\qty{3.156e7}{s}$, nên thời gian này là $7{,}4 \times 10^{9}$ năm. (b) Hiđrô mất $7{,}12 \times 10^{-3}$ khối lượng của nó khi cháy. Khi đó Mặt Trời mất $\qty{1.393e29}{kg} \times 7{,}12 \times 10^{-3} = \qty{9.92e26}{kg}$, bằng $4{,}98 \times 10^{-4}$ khối lượng của nó.
 :::
