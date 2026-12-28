@@ -22,7 +22,7 @@ The integral for $E(x)$ has a plus sign. So it is this inverse at the point $x' 
 $$ E(x) \propto t\!\left(-\frac{f_1}{f_2}\,x\right) . $$ {#eq:fop-4f-image}
 The screen shows the mask again. The point $x'$ of the mask lands at $x = -(f_2/f_1)x'$. So the image is upside down, and $f_2/f_1$ times as large as the mask. Two equal lenses give an image of the same size, $t(-x, -y)$ in two dimensions. Two transforms in a row turn the mask over, through the axis.
 
-Rays give the same answer. A ray that leaves the point $x'$ parallel to the axis crosses the axis at the back focus of the first lens, at the angle $x'/f_1$. The second lens turns it parallel to the axis again, at the height $-f_2 x'/f_1$.
+Rays give the same answer. Take a ray that leaves the point $x'$ parallel to the axis. It crosses the axis at the back focus of the first lens, at the angle $x'/f_1$. The second lens turns it parallel to the axis again, at the height $-f_2 x'/f_1$.
 
 The plane between the two lenses holds the transform of the mask. It is the **Fourier plane** of the system. By @eq:fop-scale, each point of it carries one spatial frequency, at $X = \lambda f_1 f_x$ from the axis.
 

@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:fop-imaging
 1. By @eq:fop-abbe-oblique, $d_\mathrm{min} = 550\,\mathrm{nm}/(2 \times 1.25) = \qty{220}{nm}$.
-2. Its first orders leave at $n\sin\theta = \lambda/d$, which is larger than $\mathrm{NA}$. They miss the objective, and order 0 alone is a plane wave, which lights the image evenly.
+2. Its first orders leave at $n\sin\theta = \lambda/d$, which is larger than $\mathrm{NA}$. They miss the objective, and order 0 by itself is a plane wave, which lights the image evenly.
 3. $f_\mathrm{c} = 1/(\lambda N) = 1/(550 \times 10^{-9}\,\mathrm{m} \times 4) = \qty{4.5e5}{m^{-1}}$, or \qty{455}{mm^{-1}}.
 4. The lens multiplies the contrast by $M = 0.6$, so the bars come out with the contrast $0.5 \times 0.6 = 0.3$.
 :::

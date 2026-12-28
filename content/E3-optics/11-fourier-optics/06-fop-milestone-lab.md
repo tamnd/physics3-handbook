@@ -5,7 +5,7 @@ title: "Lab: patterns against transforms"
 This chapter claims that a pattern is the square of a transform, $|T|^2$. Chapter 10 tested where the dark gaps of a slit lie (@sec:dif-hair-lab). Does the shape of the pattern follow $|T|^2$ as well, between the gaps? This lab measures the heights of the bands of a slit from a phone photo. It then checks the dots of a grating, and the dots of a mesh in the focal plane of a pair of reading glasses. The tables of this section show simulated readings, not a measurement, and @fig:fop-lab-setup shows the set-up.
 
 ::: figure fig:fop-lab-setup {fig=e3-11-lab-setup width=1}
-The set-up, not to scale. (a) Seen from above: a laser pointer, a slit of two razor blades, and a sheet of paper on a wall a distance $L$ away, with a ruler taped below the pattern. A phone on a stack of books photographs the paper from beside the beam. (b) The mesh: the gauze of a tea strainer against one lens of a pair of reading glasses, and a sheet of paper in the focal plane of the lens, a distance $f$ behind it.
+The set-up, not to scale. (a) Seen from above: a laser pointer, a slit of two razor blades, and a sheet of paper on a wall a distance $L$ away. A ruler is taped below the pattern. A phone on a stack of books photographs the paper from beside the beam. (b) The mesh: the gauze of a tea strainer against one lens of a pair of reading glasses. A sheet of paper stands in the focal plane of the lens, a distance $f$ behind it.
 :::
 
 ## The model
@@ -26,7 +26,7 @@ The grating sends its dots to the angles $\sin\theta = m\lambda/d$. On the wall 
 *Steps.*
 
 1. Make the slit of razor blades on the card, with one sheet of paper as the spacer. Set it \qty{2.00}{m} from a sheet of paper on the wall, with the beam at right angles to it.
-2. Tape the ruler on the wall just below the pattern. Darken the room.
+2. Tape the ruler on the wall a little below the pattern. Darken the room.
 3. Put the phone on books beside the beam, and aim it square at the paper. Turn off its flash and its high dynamic range mode. Lower the exposure until no pixel of the centre is white.
 4. Take the photo. Take a second photo with the laser off, for the dark value.
 5. In the image program, draw a line along the middle of the pattern and read the pixel values along it. Use the ruler in the photo to turn pixels into millimetres.
@@ -73,4 +73,4 @@ The count gave 40 openings in \qty{10}{mm}, or \qty{0.25}{mm}. On a wall \qty{2.
 
 *Uncertainty.* The largest doubt is the code of the phone. The power 2.2 is close to the common code, but a phone may also bend its tones to please the eye. Test it: take two photos with exposure times that differ by a factor of 2. After the conversion, every value should double. The tops of the bands are read to about one pixel value, which is 5 percent for the third band. The wavelength on the label may be off by \qty{5}{nm}, or 0.8 percent, and this enters $a$, $d$ and the gauze alike. The focal length of the glasses, found from the window, is good to about \qty{1}{cm}, or 2 percent.
 
-*Going further.* Photograph the pattern of a hair, as in @sec:dif-hair-lab. Outside its bright centre, its bands should follow the same curve as a slit of the same width (@sec:dif-babinet). Let only the middle row of dots of the mesh through a slot of two strips of paper, and look at the patch of light on a far wall (@exr:fop-lab-mesh).
+*Going further.* Photograph the pattern of a hair, as in @sec:dif-hair-lab. Outside its bright centre, its bands should follow the same curve as a slit of the same width (@sec:dif-babinet). Let only the middle row of dots of the mesh through a slot of two strips of paper. Then look at the patch of light on a far wall (@exr:fop-lab-mesh).

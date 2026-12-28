@@ -10,7 +10,7 @@ Put a grating of period $d$ under a microscope, and light it with a plane wave a
 $$ n\sin\theta = \frac{m\lambda}{d} , $$
 where $\lambda$ is the wavelength in vacuum. In air this is @eq:fop-angle with $f_x = m/d$. The objective takes in a cone of half-angle $\alpha$. So it catches the orders with $n|\sin\theta| \le n\sin\alpha$, which is the numerical aperture $\mathrm{NA}$ of @eq:opi-na. The orders that it catches meet in the back focal plane of the objective. This plane is the Fourier plane of the microscope, and its rim is the card. The light goes on from there to form the image.
 
-Which orders does the image need? Order 0 alone is a plane wave, and it lights the image evenly. A plane wave carries no detail. The bars of the grating appear only when order 0 and at least one first order reach the image, and interfere there. Their fringes have the period $d$, the period of the grating. So the grating shows up only if $\lambda/d \le \mathrm{NA}$. The finest period that the image shows is
+Which orders does the image need? Order 0 by itself is a plane wave, and it lights the image evenly. A plane wave carries no detail. The bars of the grating appear only when order 0 and at least one first order reach the image, and interfere there. Their fringes have the period $d$, the period of the grating. So the grating shows up only if $\lambda/d \le \mathrm{NA}$. The finest period that the image shows is
 $$ d_\mathrm{min} = \frac{\lambda}{\mathrm{NA}} . $$ {#eq:fop-abbe-axial}
 A finer grating sends its first orders outside the cone, and the image is plain light. This is the **Abbe theory of imaging**: the objective forms its image from the orders that it catches, and nothing else [@abbe1873]. More orders do not show finer periods. They make the bars sharper, with steeper edges (@fig:fop-orders).
 
@@ -29,7 +29,7 @@ Abbe's view of a dry objective with $\mathrm{NA} = 0.65$, in green light of \qty
 ::: example ex:fop-microscope-cutoff (The finest period for a dry objective)
 A dry objective has $\mathrm{NA} = 0.65$, and the light is green, at \qty{550}{nm}. Find the finest period of a grating that it shows in light along the axis, and in oblique light. Compare them with the limit of \qty{0.52}{\micro m} for two points from @sec:opi-resolution.
 
-*Estimate.* The numerical aperture is a little below 1, so the finest period should be a little above one wavelength in axial light, and half that in oblique light.
+*Estimate.* The numerical aperture is a little below 1. So the finest period should be a little above one wavelength in axial light, and half that in oblique light.
 
 *Solution.* By @eq:fop-abbe-axial, in light along the axis
 $$ d_\mathrm{min} = \frac{550\,\mathrm{nm}}{0.65} = \qty{846}{nm} . $$
@@ -46,7 +46,7 @@ A camera sees objects lit by the Sun or by lamps, not by a laser. The light from
 $$ \mathcal{V} = \frac{I_\mathrm{max} - I_\mathrm{min}}{I_\mathrm{max} + I_\mathrm{min}} , $$
 as for the fringes of Chapter 7. A lens with no faults keeps the period of the bars, but it lowers their contrast. Let bars of contrast 1 come out with the contrast $M$. The number $M$ for each $f_x$ is the modulation transfer function of the lens. With the phase by which the bars may shift, it forms the **optical transfer function**.
 
-Where does $M$ come from? A pattern of bars in the image comes from pairs of waves that interfere there. The waves of one pair cross the pupil of the lens at two points, a distance $\Delta\rho = \lambda f f_x$ apart, by @eq:fop-scale. Both points must lie inside the pupil. So the bars keep the share of the pupil where the pupil and a copy of it, shifted by $\Delta\rho$, overlap [@goodman2017]. For a round pupil of diameter $D$, the overlap is zero once $\Delta\rho$ reaches $D$. This gives the cut-off
+Interference sets the size of $M$. A pattern of bars in the image comes from pairs of waves that meet there. The waves of one pair cross the pupil of the lens at two points, a distance $\Delta\rho = \lambda f f_x$ apart, by @eq:fop-scale. Both points must lie inside the pupil. So the bars keep the share of the pupil where the pupil and a copy of it, shifted by $\Delta\rho$, overlap [@goodman2017]. For a round pupil of diameter $D$, the overlap is zero once $\Delta\rho$ reaches $D$. This gives the cut-off
 $$ f_\mathrm{c} = \frac{D}{\lambda f} = \frac{1}{\lambda N} , $$ {#eq:fop-mtf-cutoff}
 where $N = f/D$ is the f-number of @eq:opi-f-number. In this section $N$ is the f-number, not a number of slits. Two circles of diameter $D$, with their centres $\Delta\rho$ apart, overlap on the area $(D^2/2)[\arccos(\Delta\rho/D) - (\Delta\rho/D)\sqrt{1 - \Delta\rho^2/D^2}\,]$. Divide it by the area $\pi D^2/4$ of one circle, and put $\Delta\rho/D = f_x/f_\mathrm{c}$:
 $$ M = \frac{2}{\pi}\left[\arccos\frac{f_x}{f_\mathrm{c}} - \frac{f_x}{f_\mathrm{c}}\sqrt{1 - \frac{f_x^2}{f_\mathrm{c}^2}}\,\right] $$ {#eq:fop-mtf}
@@ -60,7 +60,7 @@ The transfer function of a lens with no faults, in green light of \qty{550}{nm},
 
 The phone camera of @sec:opi-camera works at f/1.8. In green light of \qty{550}{nm}, @eq:fop-mtf-cutoff gives its cut-off:
 $$ f_\mathrm{c} = \frac{1}{550 \times 10^{-9}\,\mathrm{m} \times 1.8} = 1.01 \times 10^{6}\,\mathrm{m^{-1}} = \qty{1010}{mm^{-1}} . $$
-The sensor samples the image with its pixels. One period of the bars needs at least two pixels, so the pixels can record bars only up to half their own rate (F4, Chapter 3, @sec:ftr-sampling). The sensor of 12 megapixels of @sec:opi-resolution has its pixels \qty{1.41}{\micro m} apart. So it records bars up to $1/(2 \times \qty{1.41}{\micro m}) = \qty{355}{mm^{-1}}$. There the lens passes the contrast $M = 0.56$, by @eq:fop-mtf. The sensor of 48 megapixels has pixels \qty{0.70}{\micro m} apart. It reaches \qty{714}{mm^{-1}}, where the contrast has fallen to 0.18. In a dim scene such faint bars are lost in the noise, and such phones often join their pixels in groups of four.
+The sensor samples the image with its pixels. One period of the bars needs at least two pixels. So the pixels can record bars only up to half their own rate (F4, Chapter 3, @sec:ftr-sampling). The sensor of 12 megapixels of @sec:opi-resolution has its pixels \qty{1.41}{\micro m} apart. So it records bars up to $1/(2 \times \qty{1.41}{\micro m}) = \qty{355}{mm^{-1}}$. There the lens passes the contrast $M = 0.56$, by @eq:fop-mtf. The sensor of 48 megapixels has pixels \qty{0.70}{\micro m} apart. It reaches \qty{714}{mm^{-1}}, where the contrast has fallen to 0.18. In a dim scene such faint bars are lost in the noise, and such phones often join their pixels in groups of four.
 
 A large camera at f/8 has its cut-off at \qty{227}{mm^{-1}}. Its pixels lie about \qty{5}{\micro m} apart, so they record bars up to \qty{100}{mm^{-1}}, where $M = 0.46$. Close the iris to f/16, and the contrast at \qty{100}{mm^{-1}} drops to 0.05 (@exr:fop-mtf-values). This is the loss of detail to diffraction that @sec:opi-resolution found with the Airy disc.
 
