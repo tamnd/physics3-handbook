@@ -12,7 +12,7 @@ Hai ô tô đồ chơi lăn về phía nhau trên mặt bàn, ngay trước lúc
 
 Cho hai ô tô đồ chơi lăn về phía nhau trên mặt bàn, @fig:mom-opening. Chỉ trong vài phần nghìn giây, hai xe va vào nhau, và vận tốc của cả hai xe đều thay đổi. Có lúc chúng nảy lại và tách xa nhau, có lúc chúng móc vào nhau rồi cùng lăn tiếp. Lực trong va chạm rất lớn và thay đổi rất nhanh, nên khó đo. Liệu ta vẫn dự đoán được hai xe chuyển động thế nào sau va chạm không?
 
-Chương này trả lời bằng một định luật: trong va chạm, động lượng tổng của hai vật giữ nguyên. Mục đầu tiên tìm ra định luật này cùng điều kiện để định luật đúng. Ba mục tiếp theo dùng định luật cho các vật dính vào nhau hoặc nảy lại.
+Chương này trả lời bằng một định luật: trong va chạm, động lượng tổng của hai vật giữ nguyên. Mục đầu tiên tìm ra định luật này cùng điều kiện để định luật đúng. Năm mục tiếp theo dùng định luật cho các vật dính vào nhau hoặc nảy lại, cho sự giật lùi và cho va chạm trong mặt phẳng. Sau đó định luật cho ta tốc độ của một viên đạn súng hoả mai, và một bài thực hành kiểm tra định luật với hai ô tô đồ chơi.
 
 ::: note {for=teachers}
 Mục tiêu: trong va chạm của hệ kín, động lượng luôn được bảo toàn, còn động năng chỉ đôi khi được bảo toàn. Nhiều học sinh coi hai đại lượng này là một, nên dùng định luật bảo toàn năng lượng cho các xe lăn dính vào nhau. Cách giúp: đo cả hai đại lượng trong cùng một bài thực hành, với hai xe dính vào nhau và hai xe nảy lại. Hãy để các con số quyết định. Trước đó, hãy yêu cầu mỗi học sinh viết ra dự đoán, như trong thí nghiệm biểu diễn tương tác [@sokoloff1997].

@@ -91,5 +91,5 @@ Các vận tốc sau va chạm đàn hồi với xe 2 đứng yên, chia cho $v_
 2. Xe lăn \qty{3.0}{kg} chạy với tốc độ \qty{2.0}{m/s} va chạm đàn hồi với xe lăn \qty{1.0}{kg} đang đứng yên. Tìm $v_1'$ và $v_2'$.
 3. Kiểm tra cả hai định luật bảo toàn cho hai xe ở câu 2.
 4. Quả bóng bàn bay với tốc độ \qty{5.0}{m/s} va chạm trực diện và đàn hồi với quả bóng bowling đang đứng yên. Hãy cho biết mỗi quả bóng chuyển động thế nào.
-5. Hai xe lăn lại gần nhau với tốc độ \qty{4.0}{m/s} rồi va chạm đàn hồi. Tìm tốc độ tách ra của hai xe.
+5. Hai xe lăn tiến lại gần nhau với tốc độ lại gần \qty{4.0}{m/s} rồi va chạm đàn hồi. Tìm tốc độ tách ra của hai xe.
 :::
