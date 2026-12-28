@@ -27,7 +27,7 @@ title: Summary
 - In Abbe's theory, an objective forms its image only from the orders that it catches. A grating needs order 0 and a first order in the cone. So light along the axis shows periods down to $d_\mathrm{min} = \lambda/\mathrm{NA}$, and oblique light down to $\lambda/(2\,\mathrm{NA})$. For $\mathrm{NA} = 0.65$ in green light, these are \qty{846}{nm} and \qty{423}{nm}.
 - In light that is not coherent, a lens keeps the period of bars. It lowers their contrast $\mathcal{V} = (I_\mathrm{max} - I_\mathrm{min})/(I_\mathrm{max} + I_\mathrm{min})$ by the factor $M$, the modulation transfer function. For a round pupil with no faults, $M$ is the overlap of the pupil with a copy of it shifted by $\Delta\rho = \lambda f f_x$.
 - The cut-off of the transfer function is $f_\mathrm{c} = 1/(\lambda N)$, where $N$ is the f-number, twice the cut-off for a laser through the same hole. A phone camera at f/1.8 reaches \qty{1010}{mm^{-1}} in green light, and passes $M = 0.56$ at the \qty{355}{mm^{-1}} that its pixels record.
-- A phone photo of a pattern tests $|T|^2$. Turn the value $p$ of each pixel into irradiance by $(p/255)^{2.2}$. Then the side tops of a slit come out near the predicted 0.047, 0.017 and 0.008 of the middle.
+- A phone photo of a pattern tests $|T|^2$. Turn the value $p$ of each pixel into irradiance by $(p/255)^{2.2}$. Then the side tops of a slit come out near the predicted 0.047, 0.016 and 0.008 of the middle.
 
 ## Symbols
 

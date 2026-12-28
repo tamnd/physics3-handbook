@@ -12,7 +12,7 @@ The set-up, not to scale. (a) Seen from above: a laser pointer, a slit of two ra
 
 For a slit of width $a$, @eq:fop-slit and @eq:fop-wall give the irradiance on the wall:
 $$ \frac{I}{I_0} = \left(\frac{\sin(\pi aX/\lambda L)}{\pi aX/\lambda L}\right)^2 . $$
-Its side bands have their tops at the heights 0.047, 0.017 and 0.008 of the centre. They lie close to $X = 1.43$, 2.46 and 3.47 times $\lambda L/a$ from the centre.
+Its side bands have their tops at the heights 0.047, 0.016 and 0.008 of the centre. They lie close to $X = 1.43$, 2.46 and 3.47 times $\lambda L/a$ from the centre.
 
 A phone does not store the irradiance. It stores a pixel value $p$ from 0 to 255, coded so that dark tones get more of the values. In the common code of phones, the irradiance is close to $(p/255)^{2.2}$, in units of a white pixel. So a pixel of 128 has 0.22 of the irradiance of a white one, not one half. Subtract the dark value of the room, measured in the same way, before you divide by the centre.
 
@@ -50,11 +50,11 @@ The laser is a red pointer of class 2, below 1 mW. Never look into the beam or a
 | Pixel value $p$ | 246 | 60 | 40 | 28 |
 | Raw ratio to the centre | 1 | 0.24 | 0.16 | 0.11 |
 | $I/I_0$, from $(p/255)^{2.2}$ | 1 | 0.044 | 0.018 | 0.008 |
-| $I/I_0$, model | 1 | 0.047 | 0.017 | 0.008 |
+| $I/I_0$, model | 1 | 0.047 | 0.016 | 0.008 |
 
 : Simulated tops of the bands of a slit on a wall \qty{2.00}{m} away, read from one photo. The dark value of the room is $p = 8$. {#tbl:fop-lab-slit}
 
-The raw pixel values say that the first band has a quarter of the light of the centre. After the conversion it has 0.044, close to the model (@fig:fop-lab-profile). The tops lie at 18, 31 and \qty{44}{mm}. With $\lambda L/a = \qty{12.7}{mm}$, the model puts them at 18.2, 31.3 and \qty{44.3}{mm}. The gaps of the photo give a straight line with the slope \qty{25.5}{mm}, as in @sec:dif-hair-lab, and so $a = \qty{102}{\micro m}$.
+The raw pixel values say that the first band has a quarter of the light of the centre. After the conversion it has 0.044, close to the model (@fig:fop-lab-profile). The tops lie at 18, 31 and \qty{44}{mm}. With $\lambda L/a = \qty{12.7}{mm}$, the model puts them at 18.2, 31.3 and \qty{44.2}{mm}. The gaps of the photo give a straight line with the slope \qty{25.5}{mm}, as in @sec:dif-hair-lab, and so $a = \qty{102}{\micro m}$.
 
 ::: figure fig:fop-lab-profile {fig=e3-11-lab-profile width=1}
 The profile of a slit from the simulated photo of @tbl:fop-lab-slit, not a measurement. (a) The pixel values along the pattern, as the phone stores them. (b) The same values converted to irradiance, in units of the centre, against the model $|T|^2$ for a slit \qty{102}{\micro m} wide (line). The vertical axis of (b) stops at 0.06, so that the side bands show.

@@ -340,7 +340,7 @@ In (b), multiply only the term 1 by $i$, and leave the term $i\phi$ as it is.
 
 (b) Without the conversion, $64/255 = 0.25$, five times too large.
 
-(c) The bands of a slit have the tops 0.047, 0.017 and 0.008 (@sec:fop-milestone-lab). A value of 0.048 fits the first band.
+(c) The bands of a slit have the tops 0.047, 0.016 and 0.008 (@sec:fop-milestone-lab). A value of 0.048 fits the first band.
 :::
 
 ::: answer exr:fop-lab-mesh

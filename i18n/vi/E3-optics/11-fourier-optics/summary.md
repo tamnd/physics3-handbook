@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/11-fourier-optics/summary.md
-source_hash: "6057d459"
+source_hash: "5fc693dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ reviewed_by: ""
 - Theo lí thuyết của Abbe, vật kính chỉ tạo ảnh từ các bậc mà nó hứng được. Cách tử cần bậc 0 và một bậc một ở trong nón. Vậy ánh sáng dọc trục cho thấy các chu kì nhỏ tới $d_\mathrm{min} = \lambda/\mathrm{NA}$, còn ánh sáng xiên tới $\lambda/(2\,\mathrm{NA})$. Với $\mathrm{NA} = 0{,}65$ trong ánh sáng lục, các giá trị này là \qty{846}{nm} và \qty{423}{nm}.
 - Trong ánh sáng không kết hợp, thấu kính giữ chu kì của các vạch. Thấu kính làm giảm độ tương phản $\mathcal{V} = (I_\mathrm{max} - I_\mathrm{min})/(I_\mathrm{max} + I_\mathrm{min})$ theo thừa số $M$, là hàm truyền điều biến. Với đồng tử tròn không có khuyết tật, $M$ là phần chồng lên giữa đồng tử và bản sao của đồng tử dịch đi $\Delta\rho = \lambda f f_x$.
 - Tần số cắt của hàm truyền là $f_\mathrm{c} = 1/(\lambda N)$, trong đó $N$ là số f. Giá trị này gấp đôi tần số cắt của laser qua cùng lỗ. Camera điện thoại ở f/1,8 đạt tới \qty{1010}{mm^{-1}} trong ánh sáng lục. Nó truyền $M = 0{,}56$ ở tần số \qty{355}{mm^{-1}} mà các điểm ảnh ghi được.
-- Ảnh chụp ảnh nhiễu xạ bằng điện thoại kiểm tra được $|T|^2$. Đổi giá trị $p$ của mỗi điểm ảnh ra độ rọi năng lượng bằng $(p/255)^{2{,}2}$. Khi đó các đỉnh bên của khe đạt gần 0,047; 0,017 và 0,008 lần vân giữa, như dự đoán.
+- Ảnh chụp ảnh nhiễu xạ bằng điện thoại kiểm tra được $|T|^2$. Đổi giá trị $p$ của mỗi điểm ảnh ra độ rọi năng lượng bằng $(p/255)^{2{,}2}$. Khi đó các đỉnh bên của khe đạt gần 0,047; 0,016 và 0,008 lần vân giữa, như dự đoán.
 
 ## Kí hiệu
 

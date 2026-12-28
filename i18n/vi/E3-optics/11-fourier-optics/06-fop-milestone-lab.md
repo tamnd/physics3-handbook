@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ảnh nhiễu xạ và biến đổi Fourier"
 source: content/E3-optics/11-fourier-optics/06-fop-milestone-lab.md
-source_hash: "9760b849"
+source_hash: "9d21c1c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cách bố trí, không theo tỉ lệ. (a) Nhìn từ trên xuống: bút laser
 
 Với khe rộng $a$, @eq:fop-slit và @eq:fop-wall cho độ rọi năng lượng trên tường:
 $$ \frac{I}{I_0} = \left(\frac{\sin(\pi aX/\lambda L)}{\pi aX/\lambda L}\right)^2 . $$
-Các vân bên có đỉnh cao bằng 0,047; 0,017 và 0,008 lần tâm. Các đỉnh nằm gần $X = 1{,}43$, 2,46 và 3,47 lần $\lambda L/a$ tính từ tâm.
+Các vân bên có đỉnh cao bằng 0,047; 0,016 và 0,008 lần tâm. Các đỉnh nằm gần $X = 1{,}43$, 2,46 và 3,47 lần $\lambda L/a$ tính từ tâm.
 
 Điện thoại không lưu độ rọi năng lượng. Nó lưu giá trị điểm ảnh $p$ từ 0 tới 255, được mã hóa sao cho các tông tối có nhiều giá trị hơn. Trong cách mã hóa thông dụng của điện thoại, độ rọi năng lượng gần bằng $(p/255)^{2{,}2}$, theo đơn vị của một điểm ảnh trắng. Vậy điểm ảnh 128 có độ rọi năng lượng bằng 0,22 lần điểm ảnh trắng, chứ không phải một nửa. Hãy trừ đi giá trị tối của phòng, đo theo cùng cách, trước khi chia cho tâm.
 
@@ -54,11 +54,11 @@ Laser là bút đỏ loại 2, dưới 1 mW. Không bao giờ nhìn thẳng vào
 | Giá trị điểm ảnh $p$ | 246 | 60 | 40 | 28 |
 | Tỉ số thô so với tâm | 1 | 0,24 | 0,16 | 0,11 |
 | $I/I_0$, từ $(p/255)^{2{,}2}$ | 1 | 0,044 | 0,018 | 0,008 |
-| $I/I_0$, mô hình | 1 | 0,047 | 0,017 | 0,008 |
+| $I/I_0$, mô hình | 1 | 0,047 | 0,016 | 0,008 |
 
 : Đỉnh mô phỏng của các vân của khe trên bức tường cách \qty{2.00}{m}, đọc từ một ảnh chụp. Giá trị tối của phòng là $p = 8$. {#tbl:fop-lab-slit}
 
-Các giá trị điểm ảnh thô cho rằng vân thứ nhất có một phần tư ánh sáng của tâm. Sau khi đổi, vân này có 0,044, gần với mô hình (@fig:fop-lab-profile). Các đỉnh nằm ở 18, 31 và \qty{44}{mm}. Với $\lambda L/a = \qty{12.7}{mm}$, mô hình đặt chúng ở 18,2; 31,3 và \qty{44.3}{mm}. Các khoảng tối trong ảnh cho một đường thẳng với hệ số góc \qty{25.5}{mm}, như ở @sec:dif-hair-lab, nên $a = \qty{102}{\micro m}$.
+Các giá trị điểm ảnh thô cho rằng vân thứ nhất có một phần tư ánh sáng của tâm. Sau khi đổi, vân này có 0,044, gần với mô hình (@fig:fop-lab-profile). Các đỉnh nằm ở 18, 31 và \qty{44}{mm}. Với $\lambda L/a = \qty{12.7}{mm}$, mô hình đặt chúng ở 18,2; 31,3 và \qty{44.2}{mm}. Các khoảng tối trong ảnh cho một đường thẳng với hệ số góc \qty{25.5}{mm}, như ở @sec:dif-hair-lab, nên $a = \qty{102}{\micro m}$.
 
 ::: figure fig:fop-lab-profile {fig=e3-11-lab-profile width=1}
 Phân bố của khe từ ảnh chụp mô phỏng ở @tbl:fop-lab-slit, không phải phép đo. (a) Các giá trị điểm ảnh dọc theo ảnh nhiễu xạ, như điện thoại lưu chúng. (b) Cùng các giá trị ấy đổi ra độ rọi năng lượng, theo đơn vị của tâm, so với mô hình $|T|^2$ cho khe rộng \qty{102}{\micro m} (đường liền). Trục đứng của (b) dừng ở 0,06, để các vân bên hiện rõ.

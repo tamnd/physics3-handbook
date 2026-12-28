@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/11-fourier-optics/solutions.md
-source_hash: "7cd01a16"
+source_hash: "94a1029b"
 translator: agent
 reviewed_by: ""
 ---
@@ -344,7 +344,7 @@ Viết $|H|^2$ thành $H$ nhân với liên hợp phức $H^*$. Rồi chia các 
 
 (b) Nếu không đổi, $64/255 = 0{,}25$, lớn gấp năm lần giá trị đúng.
 
-(c) Các vân của khe có đỉnh 0,047; 0,017 và 0,008 (@sec:fop-milestone-lab). Giá trị 0,048 khớp với vân thứ nhất.
+(c) Các vân của khe có đỉnh 0,047; 0,016 và 0,008 (@sec:fop-milestone-lab). Giá trị 0,048 khớp với vân thứ nhất.
 :::
 
 ::: answer exr:fop-lab-mesh
