@@ -7,7 +7,7 @@ inputs:
   - key: lga
     label:
       en: "Open-loop gain, <var>A</var><sub>0</sub>, as a power of ten (3 is 1000, 6 is a million)"
-      vi: "Hệ số khuếch đại vòng hở, <var>A</var><sub>0</sub>, theo lũy thừa của mười (3 là 1000, 6 là một triệu)"
+      vi: "Hệ số khuếch đại vòng hở, <var>A</var><sub>0</sub>, theo luỹ thừa của mười (3 là 1000, 6 là một triệu)"
     min: 0
     max: 6
     step: 0.05
