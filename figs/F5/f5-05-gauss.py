@@ -1,8 +1,8 @@
 """F5, Chapter 5, fig:qdr-gauss. The nodes and weights of the Gauss-Legendre rules.
 
-(a) The Legendre polynomial P_4 on [-1, 1], against t, from legendre of _f5_05, in accent, with its four roots, the nodes of the
-four-point rule, as ink dots. (b) The weights against the nodes from gauss_nodes of _f5_05, as GaussNodes of
-examples/F5/quad gives them: ink dots joined by a thin line for 4 points, accent dots for 8 points and hollow dots
+(a) The Legendre polynomial P_4 on [-1, 1], against t, from legendre of _f5_05, in accent, with its four roots, the
+nodes of the four-point rule, as ink dots. (b) The weights against the nodes from gauss_nodes of _f5_05, as GaussNodes
+of examples/F5/quad gives them: ink dots joined by a thin line for 4 points, accent dots for 8 points and hollow dots
 for 16 points. The weights of each rule add up to 2.
 """
 
