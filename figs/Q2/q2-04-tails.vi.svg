@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="145.3pt" viewBox="0 0 369.43 145.3">
 <!-- figure q2-04-tails from figs/Q2/q2-04-tails.py, function tails; fig:qho-tails -->
-<metadata id="m3-figure">{"name": "q2-04-tails", "source": "figs/Q2/q2-04-tails.py", "function": "tails", "labels": ["fig:qho-tails"], "sha256": "9e11bb88f5b6cc304e2de1034732d9316b49a647fe586ac87565889290466d4e", "sidecar": "05457bef98048010cd3916e5542b7a2c6263004d4f2dff4f11d9f5b0afb5398e", "alt": "Panel a: the density of the lowest state, a smooth hill around x = 0. The parts beyond minus 1 and 1 are shaded. Panel b: dots for the chance against n from 0 to 20. They fall from 0.16 to 0.11 and 0.10, then more and more slowly to 0.05."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-tails", "source": "figs/Q2/q2-04-tails.py", "function": "tails", "labels": ["fig:qho-tails"], "sha256": "9e11bb88f5b6cc304e2de1034732d9316b49a647fe586ac87565889290466d4e", "sidecar": "409a49e7028c641d84b04739ff109999285c02cc7d1b209102fbd8a85178b47e", "alt": "Panel a: the density of the lowest state, a smooth hill around x = 0. The parts beyond minus 1 and 1 are shaded. Panel b: dots for the chance against n from 0 to 20. They fall from 0.16 to 0.11 and 0.10, then more and more slowly to 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

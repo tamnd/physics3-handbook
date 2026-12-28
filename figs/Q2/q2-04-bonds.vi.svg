@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.48pt" height="157.74pt" viewBox="0 0 373.48 157.74">
 <!-- figure q2-04-bonds from figs/Q2/q2-04-bonds.py, function bonds; fig:qho-bonds -->
-<metadata id="m3-figure">{"name": "q2-04-bonds", "source": "figs/Q2/q2-04-bonds.py", "function": "bonds", "labels": ["fig:qho-bonds"], "sha256": "d4e1dbadcdd477c17a08cf54aa21ca5289799df6aef78c0f5861bf88b7072b8a", "sidecar": "315b4cda418632323dc905ec0c3896002d83b3b281ee7f94fb97d7cb41ab98da", "alt": "Panel a: the potential energy of two hydrogen atoms against their distance from 30 to 250 picometres. The curve falls to zero at 74 and rises towards a dashed line at 4.75 electronvolts. Two short lines lie close together near the bottom. From each an arrow rises to the dashed line, 4.48 from the upper one and 4.56 from the lower one. Panel b: the bottom enlarged, to 0.5 electronvolts. The line of H 2 lies at 0.27, the line of D 2 at 0.19."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-bonds", "source": "figs/Q2/q2-04-bonds.py", "function": "bonds", "labels": ["fig:qho-bonds"], "sha256": "06a53b37234bbc8382188936429c4374265ced4abc4d0b1303fbe2596defb77b", "sidecar": "315b4cda418632323dc905ec0c3896002d83b3b281ee7f94fb97d7cb41ab98da", "alt": "Panel a: the potential energy of two hydrogen atoms against their distance from 30 to 250 picometres. The curve falls to zero at 74 and rises towards a dashed line at 4.75 electronvolts. Two short lines lie close together near the bottom. From each an arrow rises to the dashed line, 4.48 from the upper one and 4.56 from the lower one. Panel b: the bottom enlarged, to 0.5 electronvolts. The line of H 2 lies at 0.27, the line of D 2 at 0.19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -234,16 +234,16 @@
 <use xlink:href="#glyph-1-2" x="38.757" y="10.02"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="80.257" y="72.971"/>
-<use xlink:href="#glyph-1-5" x="84.42" y="72.971"/>
-<use xlink:href="#glyph-1-4" x="86.389" y="72.971"/>
-<use xlink:href="#glyph-1-6" x="90.552" y="72.971"/>
+<use xlink:href="#glyph-1-4" x="80.257" y="93.092"/>
+<use xlink:href="#glyph-1-5" x="84.42" y="93.092"/>
+<use xlink:href="#glyph-1-4" x="86.389" y="93.092"/>
+<use xlink:href="#glyph-1-6" x="90.552" y="93.092"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="105.614" y="72.975"/>
-<use xlink:href="#glyph-1-5" x="109.777" y="72.975"/>
-<use xlink:href="#glyph-1-7" x="111.746" y="72.975"/>
-<use xlink:href="#glyph-1-8" x="115.909" y="72.975"/>
+<use xlink:href="#glyph-1-4" x="105.614" y="93.096"/>
+<use xlink:href="#glyph-1-5" x="109.777" y="93.096"/>
+<use xlink:href="#glyph-1-7" x="111.746" y="93.096"/>
+<use xlink:href="#glyph-1-8" x="115.909" y="93.096"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="57.724" y="150.048"/>
