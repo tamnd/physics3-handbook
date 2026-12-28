@@ -91,3 +91,49 @@ A copper water pipe is \qty{15}{mm} across outside with a wall of \qty{0.7}{mm}.
 ::: exercise exr:tns-mohr-circle {level=2 kind=derivation}
 (a) Use @eq:tns-cauchy with $\hat{\mathbf{n}} = (\cos\theta, \sin\theta)$ to derive @eq:tns-mohr. (b) Show that $(\sigma_\mathrm{n} - \sigma_\mathrm{c})^2 + \tau^2$ does not depend on $\theta$. (c) For the can of @ex:tns-can draw the circle, and mark the scratch at $30^\circ$ and the scratch along the axis on it.
 :::
+
+## Tensors of a medium
+
+::: exercise exr:tns-wax {level=1 kind=computation}
+Use the conductivities of quartz of @sec:tns-media, \qty{10.4}{W/(m K)} along the axis and \qty{6.21}{W/(m K)} across it. (a) On a plate cut along the axis, Sénarmont's wax melts to an ellipse \qty{12.0}{mm} long along the axis. How wide is it? (b) What shape does the wax melt to on a plate cut across the axis? (c) On a plate of another crystal, cut along its axis, the ellipse is \qty{10}{\%} longer along the axis than across it. What is $k_\parallel/k_\perp$ for that crystal?
+:::
+
+::: exercise exr:tns-heat-angle {level=2 kind=derivation}
+In a plate of quartz cut along its axis, the slope $-\nabla T$ makes the angle $\beta$ with the axis. (a) Use @eq:tns-conduction to show that the flow of heat makes the angle $\gamma$ with the axis, where $\tan\gamma = (k_\perp/k_\parallel)\tan\beta$. (b) Show that the angle $\beta - \gamma$ between the slope and the flow is largest when $\tan\beta = \sqrt{k_\parallel/k_\perp}$, and find $\beta$ and the largest angle for quartz. (c) Show that $\mathbf{q}\cdot(-\nabla T) > 0$ for every direction of the slope. Why must every conductivity tensor have this property?
+:::
+
+::: exercise exr:tns-gas-average {level=2 kind=derivation}
+(a) Show that the mean of $n_in_j$ over all directions $\hat{\mathbf{n}}$ is $\delta_{ij}/3$. Use the change $n_1 \to -n_1$ for the entries off the diagonal, and $n_in_i = 1$ for those on it. (b) A molecule has the polarizability $\alpha_\parallel$ along its line and $\alpha_\perp$ across it. Write its table as $\alpha_{ij} = \alpha_\perp\delta_{ij} + (\alpha_\parallel - \alpha_\perp)\,n_in_j$, with $\hat{\mathbf{n}}$ along its line, and find the mean table of molecules that point every way. (c) In the same way, find the mean of $n_ik_{ij}n_j$ over all directions for quartz.
+:::
+
+## Invariants
+
+::: exercise exr:tns-invariants-phone {level=1 kind=computation}
+In axes turned by $25.9^\circ$ in the face of the phone, so that $x'_1$ runs along the diagonal, the face block of its inertia tensor has $I'_{11} = \qty{1.191e-4}{kg m^2}$, $I'_{22} = \qty{2.661e-4}{kg m^2}$ and $I'_{12} = \qty{9.322e-5}{kg m^2}$. (a) Find the trace and the determinant of the block. (b) Find the principal moments from them alone, and compare them with $I_1$ and $I_2$ of @ex:tns-phone. (c) Find the trace of the whole tensor, with $I_3 = \qty{3.84e-4}{kg m^2}$.
+:::
+
+::: exercise exr:tns-cubic {level=2 kind=derivation}
+A crystal of salt is cubic: it looks the same after a quarter turn about each of the three axes of its cube (@fig:tns-exr-salt). (a) For the new axes $\hat{\mathbf{e}}'_1 = \hat{\mathbf{e}}_2$, $\hat{\mathbf{e}}'_2 = -\hat{\mathbf{e}}_1$, $\hat{\mathbf{e}}'_3 = \hat{\mathbf{e}}_3$, write $\mathsf{R}$, and find $T'_{11}$, $T'_{12}$, $T'_{13}$ and $T'_{23}$ from @eq:tns-tensor-rule. (b) Demand $\mathsf{T}' = \mathsf{T}$ for a symmetric $\mathsf{T}$, add the quarter turn about $x_1$, and show that $T_{ij} = T\delta_{ij}$. (c) Quartz looks the same after a third of a turn about its axis. Use @eq:tns-mohr, with $\sigma$ replaced by $k$, to show that the block of $k_{ij}$ across the axis must then be $k_\perp\delta_{ij}$. (d) Why does a half turn about an axis tell nothing about the block across it?
+:::
+
+::: figure fig:tns-exr-salt {fig=f4-12-exr-salt width=0.6}
+A cube of salt with the axes $x_1$, $x_2$ and $x_3$ along its edges, and a quarter turn about $x_3$ that leaves the pattern of its atoms as it was.
+:::
+
+::: exercise exr:tns-pseudo {level=2 kind=derivation}
+Take the mirror $\mathsf{R} = \mathrm{diag}(-1, 1, 1)$. (a) For $\mathbf{a} = (1, 2, 0)$ and $\mathbf{b} = (0, 1, 3)$, find $\mathbf{a}\times\mathbf{b}$, and the cross product of their images $\mathsf{R}\mathbf{a}$ and $\mathsf{R}\mathbf{b}$. Check @eq:tns-pseudo. (b) Show that $\mathbf{a}\cdot(\mathbf{b}\times\mathbf{c})$, the volume of the box on three edges, changes sign in the mirror. Such a number is a pseudoscalar. (c) The field of a wire is $\mathrm{d}\mathbf{B} = (\mu_0 I/4\pi)\,\mathrm{d}\boldsymbol{\ell}\times\hat{\mathbf{r}}/r^2$, and the force on a second wire is $I_2\,\mathrm{d}\boldsymbol{\ell}_2\times\mathbf{B}$. Which of $\mathrm{d}\boldsymbol{\ell}$, $\mathbf{B}$ and the force are vectors, and which are pseudovectors?
+:::
+
+## The lab
+
+::: exercise exr:tns-amplitude {level=2 kind=derivation}
+Twist the phone on its threads by an angle $\phi$ that need not be small. (a) The lower end of each thread moves along a chord of length $d\sin(\phi/2)$. With $\ell$ much longer than $d$, it rises by the square of the chord divided by $2\ell$. Show that the energy is $U = mgd^2(1 - \cos\phi)/(4\ell)$. (b) Show that for small $\phi$ the torque $-\mathrm{d}U/\mathrm{d}\phi$ is that of @sec:tns-phone-lab. (c) The energy has the form of that of a pendulum, whose period grows as $T_0(1 + \phi_0^2/16)$ for the largest angle $\phi_0$ in radians. By how much does a twist of $10^\circ$, and one of $20^\circ$, lengthen the period? (d) Is a twist of $10^\circ$ small enough for the lab?
+:::
+
+::: exercise exr:tns-other-corner {level=3 kind=computation}
+A real phone of \qty{171}{g} on the threads of the lab, \qty{6.0}{cm} apart and \qty{50}{cm} long, gives $T_1 = \qty{0.990}{s}$ and $T_2 = \qty{2.010}{s}$. Hung from the corner A, with the upright line $25.9^\circ$ from the long edge toward $+x$, it gives $T_\mathrm{A} = \qty{1.262}{s}$. Hung from the corner B, $25.9^\circ$ toward $-x$, it gives $T_\mathrm{B} = \qty{1.238}{s}$ (@fig:tns-exr-corners). (a) In the axes of the edges, with $x_1$ along the long edge and $x_2$ along the short edge toward $+x$, write the moments about the two upright lines with $I_{11}$, $I_{22}$ and $I_{12}$. (b) Find $I_{12}$ in units of $\unit{s^2}$, the units in which each moment is $T^2$. (c) By what angle are the principal axes of the face turned from the edges? (d) Find $I_{11}$, $I_{22}$ and $I_{12}$ in \unit{kg m^2} with @eq:tns-bifilar.
+:::
+
+::: figure fig:tns-exr-corners {fig=f4-12-exr-corners width=0.8}
+The phone of @exr:tns-other-corner hung from two corners in turn, with the axes $x$ and $y$ of its gyroscope. (a) From the corner A: the upright line is $25.9^\circ$ from the long edge toward $+x$. (b) From the corner B: $25.9^\circ$ toward $-x$. If the principal axes of the phone lie along its edges, the two periods are equal.
+:::
