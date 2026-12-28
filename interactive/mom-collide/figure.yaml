@@ -110,8 +110,8 @@ readout:
 # same only when e = 1. Every number in a say is a readout of the model.
 say:
   none:
-    en: "Cart 1 is not faster than cart 2, so it never catches up, and the carts do not collide. With no net outside force, each cart keeps its velocity, and the total momentum stays {P} kg m/s."
-    vi: "Xe lăn 1 không nhanh hơn xe lăn 2, nên không bao giờ đuổi kịp, và hai xe không va chạm. Khi không có ngoại lực tổng hợp, mỗi xe giữ nguyên vận tốc, và động lượng tổng vẫn là {P} kg m/s."
+    en: "The velocity of cart 1 is not above that of cart 2, so cart 1 never reaches cart 2, and the carts do not collide. With no net outside force, each cart keeps its velocity, and the total momentum stays {P} kg m/s."
+    vi: "Vận tốc xe lăn 1 không lớn hơn vận tốc xe lăn 2, nên xe lăn 1 không bao giờ chạm tới xe lăn 2, và hai xe không va chạm. Khi không có ngoại lực tổng hợp, mỗi xe giữ nguyên vận tốc, và động lượng tổng vẫn là {P} kg m/s."
   sticky:
     en: "With e = 0 the carts stick and move on together at {u1} m/s. The total momentum stays {P} kg m/s, as in every collision with no net outside force. The kinetic energy falls from {K} J to {Kp} J, the largest loss that this momentum allows."
     vi: "Với e = 0, hai xe dính vào nhau và cùng chuyển động tiếp với vận tốc {u1} m/s. Động lượng tổng vẫn là {P} kg m/s, như trong mọi va chạm không có ngoại lực tổng hợp. Động năng giảm từ {K} J xuống {Kp} J, mức giảm lớn nhất mà động lượng này cho phép."

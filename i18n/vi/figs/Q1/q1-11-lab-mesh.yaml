@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-11-lab-mesh.py in Vietnamese.
+'(a)~one mesh': '(a)~một tấm lưới'
+'(b)~twelve meshes, turned': '(b)~mười hai tấm lưới, xoay lệch nhau'
+'Two square panels with axes in mm from minus 10 to 10. Panel a: a square grid of dots 3.25 mm apart, with the largest dot at the centre and smaller dots further out. Panel b: the same grid repeated at twelve angles about the centre. The dots line up on circles, and thin grey circles of radius 3.25, 4.60, 6.50 and 7.27 mm are drawn through them.': 'Hai hình vuông có các trục tính bằng mm từ âm 10 đến 10. Hình a: một lưới vuông các chấm cách nhau 3,25 mm, chấm lớn nhất ở tâm và các chấm nhỏ dần khi ra xa. Hình b: cùng lưới ấy lặp lại ở mười hai góc quay quanh tâm. Các chấm xếp lên những vòng tròn, và các vòng tròn mảnh màu xám bán kính 3,25; 4,60; 6,50 và 7,27 mm được vẽ qua chúng.'

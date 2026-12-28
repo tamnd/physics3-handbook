@@ -14,7 +14,7 @@ During the contact the bumpers store elastic energy, as a spring does (@eq:kpe-s
 The carts of @ex:mom-elastic-carts (a) before, (b) at the most squeeze, when they move together, and (c) after. The kinetic energy that the bumpers store in (b) comes back in (c).
 :::
 
-An elastic collision so gives two equations for the two unknowns $v_1'$ and $v_2'$, and substitution solves them (math3:S14, Chapters 7 and 8).
+So an elastic collision gives two equations for the two unknowns $v_1'$ and $v_2'$, and substitution solves them (math3:S14, Chapters 7 and 8).
 
 ::: derivation der:mom-elastic-1d (The velocities after an elastic collision)
 Two carts of masses $m_1 > 0$ and $m_2 > 0$ move on a straight track, positive to the right. Their velocities are $v_1$ and $v_2$ before the collision and $v_1'$ and $v_2'$ after it. No net external force acts on the pair, and the collision is elastic.

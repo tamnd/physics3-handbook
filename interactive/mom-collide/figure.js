@@ -24,7 +24,7 @@ phbFigure("mom-collide", (function () {
     a: ["(a) before", "(a) tr\u01b0\u1edbc va ch\u1ea1m"],
     b: ["(b) after", "(b) sau va ch\u1ea1m"],
     none1: ["no collision:", "kh\u00f4ng c\u00f3 va ch\u1ea1m:"],
-    none2: ["cart 1 never catches cart 2", "xe l\u0103n 1 kh\u00f4ng \u0111u\u1ed5i k\u1ecbp xe l\u0103n 2"]
+    none2: ["cart 1 never reaches cart 2", "xe l\u0103n 1 kh\u00f4ng ch\u1ea1m t\u1edbi xe l\u0103n 2"]
   };
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2, extra) {
@@ -72,7 +72,7 @@ phbFigure("mom-collide", (function () {
     if (a > h) p.push([x0, YV - 3], [x0, YV + 3]);
     p.push([xb, YV + 3], [xb, YV + 7]);
     return pg("body", p, ' style="stroke-width:1.1;stroke-linejoin:miter"') +
-      tx("num", x, YV - 11, lab + t.num(v, dg(v)) + " m/s");
+      tx("num", x, YV - 11, lab + t.num(v, dg(v)).replace("-", "\u2212") + " m/s");
   }
   // a bar of the value val on the base line YB, its middle at x, k px for each unit, with its label under the bar
   // (or under the base line when the bar is up or missing)
