@@ -1755,3 +1755,9 @@
     vi: hàm năng lượng
   home: M3/04-symmetry-and-conservation/04-noe-energy
   prerequisites: [lagrangian, generalized-momentum, mechanical-energy]
+- id: noethers-theorem
+  term:
+    en: Noether's theorem
+    vi: định lí Noether
+  home: M3/04-symmetry-and-conservation/05-noe-theorem
+  prerequisites: [generalized-momentum, cyclic-coordinate, energy-function]

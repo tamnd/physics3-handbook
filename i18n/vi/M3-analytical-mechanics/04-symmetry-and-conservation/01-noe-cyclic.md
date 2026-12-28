@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cyclic
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/01-noe-cyclic.md
-source_hash: "c4ef0868"
+source_hash: "7f964d92"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -66,9 +66,11 @@ Số hạng đầu là động năng của chuyển động chạy vòng quanh b
 
 Bát không sinh công, nên $\tfrac12 mR^2\dot\theta^2 + U_\mathrm{eff}(\theta)$ là năng lượng, và nó giữ cố định. Viên bi chuyển động giữa hai góc mà ở đó $U_\mathrm{eff}$ bằng năng lượng, như trong các giản đồ năng lượng của M1 (@fig:noe-bowl-ueff). Với viên bi của @ex:noe-bowl hai góc đó là $60^\circ$, nơi nó xuất phát, và $24{,}5^\circ$, cách đáy \qty{0.0135}{m}. Ở đó nó chạy vòng theo phương ngang với tốc độ \qty{1.25}{m/s}. Nó đung đưa từ trên xuống đáy rồi trở lại trong \qty{0.42}{s}, trong khi đi được $215^\circ$ quanh trục, nên đường đi của nó không khép kín.
 
-::: figure fig:noe-bowl-ueff {fig=m3-04-bowl-ueff width=0.75}
+::: figure fig:noe-bowl-ueff {fig=m3-04-bowl-ueff interactive=noe-bowl width=0.75}
 Thế năng hiệu dụng @eq:noe-bowl-ueff của viên bi của @ex:noe-bowl, trên một đơn vị khối lượng, theo $\theta$. Đường nằm ngang là năng lượng của nó. Viên bi chuyển động giữa $24{,}5^\circ$ và $60^\circ$, nơi đường này cắt đường cong. Chấm đánh dấu đáy của đường cong, tại $38^\circ$, nơi một viên bi có $p_\phi$ này có thể chạy vòng ở một độ cao cố định.
 :::
+
+Trong phiên bản chuyển động của @fig:noe-bowl-ueff, bạn đặt tốc độ ban đầu của viên bi. Dưới khoảng \qty{1.49}{m/s} viên bi chìm xuống từ chỗ xuất phát, còn trên mức đó nó leo lên. Hình cho biết góc mà viên bi quay lại và tốc độ của nó ở đó.
 
 ## Một tọa độ có thể che giấu một đối xứng
 

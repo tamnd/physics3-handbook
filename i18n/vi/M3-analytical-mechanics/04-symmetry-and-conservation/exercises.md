@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/exercises.md
-source_hash: "6a3a9f18"
+source_hash: "37a3a0aa"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -66,4 +66,62 @@ Bây giờ vòng của @ex:noe-hoop-energy quay với \qty{6.0}{rad/s}. Hạt c�
 
 ::: exercise exr:noe-rising-support {level=3 kind=derivation}
 Điểm treo của một con lắc chiều dài $l$ đi lên với tốc độ không đổi $u$, nên quả nặng ở $(l\sin\theta,\ ut - l\cos\theta)$. (a) Chứng tỏ rằng $\mathcal{L} = \tfrac12 ml^2\dot\theta^2 + mul\sin\theta\,\dot\theta + \tfrac12 mu^2 - mg(ut - l\cos\theta)$. (b) Tìm $h$ và $\mathrm{d}h/\mathrm{d}t$ từ @eq:noe-energy-rate. (c) Chứng tỏ rằng $\mathcal{L}$ khác hàm Lagrange của con lắc có điểm treo cố định một đạo hàm toàn phần, nên các dao động như nhau (@sec:act-constraints). (d) Sự thay đổi của $h$ trong (b) có phải là dấu hiệu của một chuyển động mới không? Nó đo cái gì?
+:::
+
+## Định lí Noether
+
+::: exercise exr:noe-slope-shift {level=1 kind=computation}
+Xét các đĩa trượt của @ex:noe-slope, tổng khối lượng \qty{0.50}{kg}, trên mặt dốc $10^\circ$. (a) Phép dời một đoạn $\varepsilon$ xuống dốc làm $\mathcal{L}$ thay đổi $Mg\sin\alpha\,\varepsilon$. Viết lượng này dưới dạng $\varepsilon\,\mathrm{d}F/\mathrm{d}t$ và tìm đại lượng bảo toàn $Q$ của @eq:noe-noether. (b) Lúc đầu $P_y$ bằng không. Tìm nó lúc \qty{0.50}{s}.
+:::
+
+::: exercise exr:noe-skaters {level=1 kind=computation}
+Hai người trượt băng \qty{50}{kg} và \qty{75}{kg} đứng yên trên mặt băng nhẵn, ở $x = 0$ và $x = \qty{1.0}{m}$. Họ đẩy nhau ra, và người nhẹ hơn chạy đi với \qty{-1.5}{m/s}. (a) Tìm đại lượng bảo toàn $Pt - MX$ của phép chuyển hệ. (b) Tìm tốc độ của người nặng hơn, và vị trí của cả hai sau \qty{4.0}{s}. (c) Kiểm tra rằng khối tâm không dịch chuyển.
+:::
+
+::: exercise exr:noe-plane-turn {level=2 kind=derivation}
+Hàm Lagrange $\mathcal{L}(x, y, \dot x, \dot y)$ của một hạt trong mặt phẳng không đổi dưới phép quay $\delta x = -\varepsilon y$, $\delta y = \varepsilon x$. (a) Chứng tỏ rằng $Q = xp_y - yp_x$ được giữ. (b) Với $\mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2) - U(x^2 + y^2)$, chứng tỏ rằng $Q = L_z$. (c) Một điện tích $q$ trong từ trường đều $B$ dọc theo $z$ có $\mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2) + \tfrac12 qB(x\dot y - y\dot x)$. Coi điều này là đã biết. Kiểm tra rằng nó không đổi dưới phép quay, và tìm $Q$. Nó có phải là mômen động lượng $m(x\dot y - y\dot x)$ không?
+:::
+
+::: exercise exr:noe-mercury {level=1 kind=context}
+Trục lớn của quỹ đạo Sao Thủy quay thêm khoảng 43 giây cung mỗi thế kỉ so với mức mà lực kéo của các hành tinh khác giải thích được. (a) Phần quay thêm này cần bao lâu để đưa trục quay trọn một vòng? (b) Sao Thủy đi quanh Mặt Trời trong 88 ngày. Phần quay thêm này làm trục quay bao nhiêu trong một vòng quỹ đạo?
+:::
+
+## Đối xứng ẩn
+
+::: exercise exr:noe-ex-ey {level=2 kind=derivation}
+Với đĩa trượt của @eq:noe-puck, xét họ $\delta x = \varepsilon\dot x$, $\delta y = -\varepsilon\dot y$. (a) Chứng tỏ rằng nó làm $\mathcal{L}$ thay đổi một đạo hàm toàn phần, và tìm $F$. (b) Tìm đại lượng bảo toàn $Q$, và cho biết nó là hằng số nào trong các hằng số của @sec:noe-hidden.
+:::
+
+::: exercise exr:noe-puck-axes {level=2 kind=derivation}
+(a) Với quỹ đạo $x = a\cos\omega t$, $y = b\sin\omega t$ của đĩa trượt @eq:noe-puck, tìm $A_{xx}$, $A_{yy}$ và $A_{xy}$. (b) Quay quỹ đạo một góc $\beta$. Vì sao hai giá trị $\lambda$ thỏa mãn $(A_{xx} - \lambda)(A_{yy} - \lambda) = A_{xy}^2$ vẫn là $\tfrac12 ka^2$ và $\tfrac12 kb^2$? (c) Chứng tỏ rằng $L_z = m\omega ab$.
+:::
+
+::: exercise exr:noe-lissajous {level=2 kind=computation}
+Một đĩa trượt \qty{0.10}{kg} trên bàn đệm khí được giữ bằng lò xo $k_x = \qty{1.0}{N/m}$ theo $x$ và $k_y = \qty{4.0}{N/m}$ theo $y$. Nó bắt đầu ở $(\qty{0.10}{m}, 0)$ với vận tốc $(0, \qty{0.40}{m/s})$ (@fig:noe-exr-lissajous). (a) Tìm $x(t)$ và $y(t)$, và chứng tỏ rằng quỹ đạo khép kín. Sau bao lâu? (b) Tìm $L_z$ lúc đầu và khi đĩa trượt đi qua chốt. (c) Những đại lượng nào trong $A_{xx}$, $A_{yy}$, $A_{xy}$, $L_z$ được giữ?
+:::
+
+::: figure fig:noe-exr-lissajous {fig=m3-04-exr-lissajous width=0.6}
+Đĩa trượt của @exr:noe-lissajous, tính trong một chu kì. Quỹ đạo của nó là một hình số tám đi qua chốt.
+:::
+
+::: exercise exr:noe-runge-lenz {level=3 kind=derivation}
+Một hành tinh khối lượng $m$ chuyển động trong thế năng $U = -\kappa/r$, nên $\dot{\mathbf{p}} = -\kappa\mathbf{r}/r^3$ và $\mathbf{L}$ không đổi. (a) Chứng tỏ rằng $\mathbf{A}$ của @eq:noe-runge-lenz không đổi. (b) Gọi $\phi$ là góc giữa $\mathbf{r}$ và $\mathbf{A}$. Từ $\mathbf{A}\cdot\mathbf{r}$, chứng tỏ rằng $r = (L^2/m\kappa)/(1 + e\cos\phi)$ với $e = A/(m\kappa)$, một elip khi $e < 1$. (c) Tìm $\mathbf{A}$ cho quỹ đạo tròn.
+:::
+
+## Vòng quay
+
+::: exercise exr:noe-hoop-camera {level=2 kind=computation}
+Một điện thoại quay phim vòng của @sec:noe-hoop-lab, bán kính \qty{0.12}{m}, từ \qty{0.80}{m}, ngang tầm tâm vòng. Hạt cườm nằm yên ở $50^\circ$ (@fig:noe-exr-camera). (a) Tìm độ sâu của nó dưới tâm, và khoảng cách lớn nhất của nó đến mặt phẳng qua trục vuông góc với hướng nhìn của máy ảnh. (b) Một khung hình cho góc bao nhiêu khi hạt cườm ở gần nhất, ở xa nhất, và khi vòng nghiêng $45^\circ$ so với máy ảnh? (c) Điện thoại phải ở xa bao nhiêu để khung hình tệ nhất sai dưới $1^\circ$?
+:::
+
+::: figure fig:noe-exr-camera {fig=m3-04-exr-camera width=0.8}
+Vòng của @exr:noe-hoop-camera nhìn từ trên, không theo tỉ lệ. Khi vòng quay, hạt cườm chạy trên một đường tròn quanh trục, lúc gần điện thoại hơn, lúc xa hơn.
+:::
+
+::: exercise exr:noe-friction-band {level=2 kind=computation}
+Vòng của @sec:noe-hoop-lab quay với \qty{10}{rad/s}, và ma sát giữa hạt cườm và dây có $\mu = 0{,}1$. (a) Tìm lực trên một đơn vị khối lượng dọc theo dây do trọng lực và chuyển động quay gây ra ở $20^\circ$, $35^\circ$ và $48^\circ$. Tìm cả lực ép của dây trên một đơn vị khối lượng. (b) Hạt cườm có thể nằm yên ở đâu? (@fig:noe-exr-band.) (c) Ở \qty{8}{rad/s} nó có thể nằm yên ở đâu?
+:::
+
+::: figure fig:noe-exr-band {fig=m3-04-exr-band width=0.7}
+Vòng của @exr:noe-friction-band ở \qty{10}{rad/s}, tính bằng máy. Lực trên một đơn vị khối lượng dọc theo dây hướng về đáy (đen) và $\mu$ lần lực ép của dây (xám, cả hai dấu). Hạt cườm có thể nằm yên ở nơi đường đen nằm giữa hai đường xám: từ đáy đến $48^\circ$.
 :::

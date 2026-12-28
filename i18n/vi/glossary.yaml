@@ -193,6 +193,11 @@ entries:
     home: S15
     source: university textbooks
     note: a collision in which the bodies leave along different lines; also va chạm lệch tâm
+  - en: ballistic pendulum
+    vi: con lắc thử đạn
+    home: S15
+    source: university textbooks
+    note: a heavy block on strings that catches a bullet; its swing gives the speed of the bullet
   - en: video analysis
     vi: phân tích video
     home: S15
@@ -6138,6 +6143,11 @@ entries:
     home: M3
     source: university textbooks
     note: the sum of each rate times its momentum, less the Lagrangian; kept when time is missing from the Lagrangian
+  - en: Noether's theorem
+    vi: định lí Noether
+    home: M3
+    source: university textbooks
+    note: a continuous family of changes that leaves the Lagrangian unchanged up to a total derivative keeps a quantity
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6425,6 +6435,11 @@ entries:
     home: Q2
     source: university textbooks
     note: electrons tunnel out of a cold conductor through a barrier that a strong electric field makes thin
+  - en: quantum harmonic oscillator
+    vi: dao động tử điều hoà lượng tử
+    home: Q2
+    source: university textbooks
+    note: a particle in a parabolic potential energy; dao động tử is short for it in the running text
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

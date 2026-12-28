@@ -45,7 +45,7 @@ def orbit(a):
     s = d - 1.05 * u
     a.arrow(s, d - (R_DIM + 0.04) * u, color="ink", width=1.0)
     a.polygon([s + (-0.07, -0.04), s + (0.07, -0.04), s + (0.07, 0.04), s + (-0.07, 0.04)], fill="white")
-    a.text(s + (-0.1, 0.0), "DART", pos="left")
+    a.text(s + (0.1, 0.0), "DART", pos="right")
     for k in range(-2, 3):
         t = math.radians(18 * k)
         e = np.array([-u[0] * math.cos(t) + u[1] * math.sin(t), -u[1] * math.cos(t) - u[0] * math.sin(t)])

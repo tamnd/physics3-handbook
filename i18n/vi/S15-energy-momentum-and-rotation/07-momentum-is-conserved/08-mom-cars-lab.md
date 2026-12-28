@@ -13,9 +13,9 @@ Hai ô tô đồ chơi trên mặt bàn cho phép kiểm tra động lượng th
 ::: lab lab:mom-cars (Va chạm của ô tô đồ chơi) {kind=home kit=phone}
 *Mục tiêu.* So sánh động lượng tổng và động năng của hai ô tô đồ chơi trước và sau hai lần va chạm.
 
-*Dụng cụ.* Hai ô tô đồ chơi nặng từ 100 đến \qty{200}{g}, một mẩu băng Velcro và hai quyển sách làm vật chặn. Cân nhà bếp đọc được tới \qty{1}{g}, và thước mét. Điện thoại quay được 240 khung hình mỗi giây, và Tracker của dự án Open Source Physics. Cho bước 9: một quả bóng quần vợt, một quả bóng nảy bằng cao su và ứng dụng phyphox.
+*Dụng cụ.* Hai ô tô đồ chơi nặng từ 100 đến \qty{200}{g}, một miếng dán Velcro và hai quyển sách làm vật chặn. Cân nhà bếp đọc được tới \qty{1}{g}, và thước mét. Điện thoại quay được 240 khung hình mỗi giây, và Tracker của dự án Open Source Physics. Cho bước 9: một quả bóng quần vợt, một quả bóng nảy bằng cao su và ứng dụng phyphox.
 
-*Lắp đặt.* Lắp đặt như ở @fig:mom-cars-setup. Dựng một quyển sách ở mỗi đầu của đoạn bàn nhẵn dài khoảng \qty{1}{m}. Đặt thước mét cạnh đường đi, ở phía điện thoại. Dán mặt có móc của băng Velcro lên đầu xe 1, và mặt có vòng lên đuôi xe 2. Vẽ một chấm trên thân bên của mỗi xe. Đặt điện thoại cách đường đi \qty{1}{m}, ngang tầm hai xe và nhìn thẳng góc vào đường đi.
+*Lắp đặt.* Lắp đặt như ở @fig:mom-cars-setup. Dựng một quyển sách ở mỗi đầu của đoạn bàn nhẵn dài khoảng \qty{1}{m}. Đặt thước mét cạnh đường đi, ở phía điện thoại. Dán mặt có móc của miếng dán Velcro lên đầu xe 1, và mặt có vòng lên đuôi xe 2. Vẽ một chấm trên thân bên của mỗi xe. Đặt điện thoại cách đường đi \qty{1}{m}, ngang tầm hai xe và nhìn thẳng góc vào đường đi.
 
 ::: figure fig:mom-cars-setup {fig=s15-07-lab-setup width=1}
 Cách lắp đặt bài thực hành (không theo tỉ lệ). (a) Điện thoại nhìn thấy gì. Hai ô tô đồ chơi đứng giữa hai vật chặn, có thước mét dọc theo đường đi và một chấm trên thân bên mỗi xe. Xe 1 chuyển động về phía xe 2 đang đứng yên. (b) Cách lắp đặt nhìn từ trên xuống. Điện thoại nhìn thẳng góc vào đường đi, từ khoảng cách khoảng \qty{1}{m}.
@@ -24,10 +24,10 @@ Cách lắp đặt bài thực hành (không theo tỉ lệ). (a) Điện thoạ
 *Các bước.*
 
 1. Ghi lại dự đoán của bạn. Những đại lượng nào sẽ giữ nguyên trong mỗi lần va chạm?
-2. Cân từng xe cùng với băng Velcro, tính bằng kilôgam.
+2. Cân từng xe cùng với miếng dán Velcro, tính bằng kilôgam.
 3. Xoay ngược xe 2 lại, để móc của xe 1 chạm vào nhựa trơn. Đặt xe 2 đứng yên gần giữa bàn.
 4. Quay video khi bạn đẩy nhẹ xe 1 về phía xe 2. Buông tay sớm, trước lúc va chạm khá lâu.
-5. Xoay xe 2 trở lại để hai mẩu băng Velcro chạm nhau, rồi quay video lần nữa.
+5. Xoay xe 2 trở lại để hai miếng dán Velcro chạm nhau, rồi quay video lần nữa.
 6. Trong Tracker, đặt tốc độ khung hình thật là 240 khung hình mỗi giây. Hiệu chuẩn bằng thước mét.
 7. Tìm khung hình cuối cùng trước khi hai xe chạm nhau. Đánh dấu cả hai chấm ở 12 và 2 khung hình trước nó, và ở 4 và 14 khung hình sau nó.
 8. Tìm từng vận tốc cùng dấu của nó, rồi tìm động lượng tổng và động năng.
@@ -100,7 +100,7 @@ Với quả bóng quần vợt, $e$ là tỉ số của hai khoảng thời gian
 
 Ở cả hai lần chạy, động lượng tổng trước và sau va chạm khớp nhau trong phạm vi độ bất định. Trong vài phần trăm giây của các dấu, ma sát làm động lượng thay đổi ít hơn mức các số đọc cho thấy được. Vậy hai xe gần là một hệ kín, và động lượng của chúng được bảo toàn.
 
-Động năng không giữ nguyên. Hai xe dính nhau mất khoảng một phần ba, như @sec:mom-sticky dự đoán, còn hai xe nảy lại mất một phần tư. Vậy không lần va chạm nào là va chạm đàn hồi (@sec:mom-elastic). Phần năng lượng mất đi làm cong nhựa và băng Velcro, rồi cuối cùng thành âm thanh và nhiệt năng. Trên cùng mặt sàn đó, quả bóng cao su trong phần tự kiểm tra dưới đây cho $e$ cao hơn hai xe. Vậy $e$ thuộc về cặp vật gặp nhau (@sec:mom-restitution).
+Động năng không giữ nguyên. Hai xe dính nhau mất khoảng một phần ba, như @sec:mom-sticky dự đoán, còn hai xe nảy lại mất một phần tư. Vậy không lần va chạm nào là va chạm đàn hồi (@sec:mom-elastic). Phần năng lượng mất đi làm cong nhựa và miếng dán Velcro, rồi cuối cùng thành âm thanh và nhiệt năng. Trên cùng mặt sàn đó, quả bóng cao su trong phần tự kiểm tra dưới đây cho $e$ cao hơn hai xe. Vậy $e$ thuộc về cặp vật gặp nhau (@sec:mom-restitution).
 
 ::: check chk:mom-cars-lab
 1. Với 30 khung hình mỗi giây, xe 1 của lần nảy lại đi được bao xa giữa hai khung hình? Vì sao điều đó làm hỏng bước 7?

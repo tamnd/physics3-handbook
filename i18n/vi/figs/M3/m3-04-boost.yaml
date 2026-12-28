@@ -1,0 +1,5 @@
+# The labels of figs/M3/m3-04-boost.py in Vietnamese.
+'cart 2': 'xe 2'
+'cart 1': 'xe 1'
+'centre of mass': 'khối tâm'
+'A graph of place along the track against time, from 0 to 3 seconds. Cart 1 starts at 0 and cart 2 at 0.5 metres; both wiggle, cart 1 widely and cart 2 a little. Between them the centre of mass is a straight black line that falls slowly from 0.375 metres.': 'Đồ thị vị trí dọc đường ray theo thời gian, từ 0 đến 3 giây. Xe 1 bắt đầu ở 0 và xe 2 ở 0,5 mét; cả hai lắc lư, xe 1 nhiều và xe 2 ít. Giữa chúng, khối tâm là một đường thẳng màu đen đi xuống chậm từ 0,375 mét.'
