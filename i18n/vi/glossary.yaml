@@ -6390,6 +6390,16 @@ entries:
     home: Q2
     source: university textbooks
     note: slow electrons of certain energies pass atoms of argon or xenon almost without scattering
+  - en: Gamow factor
+    vi: hệ số Gamow
+    home: Q2
+    source: university textbooks
+    note: the small factor e to the minus G with which a charged particle tunnels through the electric hill of a nucleus
+  - en: field emission
+    vi: phát xạ trường
+    home: Q2
+    source: university textbooks
+    note: electrons tunnel out of a cold conductor through a barrier that a strong electric field makes thin
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

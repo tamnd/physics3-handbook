@@ -16,7 +16,7 @@ In Chapter 2 such a tail joined two wells. In this chapter nothing holds the par
 
 Section 1 starts with one step up or down. A beam of electrons splits there, even when every electron has enough energy to go on (@sec:tnl-step). In Section 2 the step is too high. All electrons come back, but they have been inside (@sec:tnl-under-the-step). Section 3 cuts the high step off behind, and some electrons come out on the far side (@sec:tnl-barrier). Section 4 looks at energies where a barrier lets everything through, and where two barriers in a row stop less than one (@sec:tnl-resonances).
 
-With this the second half of the chapter goes out into the world. Section 5 treats barriers of any shape. Section 6 climbs the hill around the nucleus and comes back to the thorium in the drawer. Section 7 uses the tail of an electron to see single atoms, and Section 8 follows a packet through a barrier. In the lab of Section 9 you see light cross a gap that it should not cross.
+With this the second half of the chapter goes out into the world. Section 5 treats barriers of any shape (@sec:tnl-any-barrier). Section 6 climbs the hill around the nucleus and comes back to the thorium in the drawer (@sec:tnl-alpha). Section 7 uses the tail of an electron to see single atoms (@sec:tnl-microscope), and Section 8 follows a packet through a barrier (@sec:tnl-packets). In the lab of Section 9 you see light cross a gap that it should not cross (@sec:tnl-prism-lab).
 
 ## Goals
 
