@@ -3,14 +3,14 @@ title: Spin one half
 ---
 
 ::: figure fig:spn-opening {fig=q2-09-opening width=1}
-A neutron on two paths. (a) A crystal splits each neutron wave into two parts, and a magnet turns the spin on one of them. Then the parts meet again. (b) The difference of the counts of the two detectors against the field of the magnet, as measured in 1975 [@werner1975]. The dashed lines show the fields that turn the neutron once and twice.
+A neutron on two paths. (a) A crystal splits each neutron wave into two parts, and a magnet turns the spin on one of them. Then the parts meet again. (b) The count of the first detector minus the count of the second one, against the field of the magnet, as measured in 1975 [@werner1975]. The dashed lines show the calculated fields that turn the neutron once and twice.
 :::
 
 Take this book and turn it around once, by $360°$. It is back as it was. If your friend has looked away for a moment, nothing tells them that you have turned the book. It seems that this must be true for everything in the world.
 
 In 1975 two groups asked neutrons about it [@rauch1975; @werner1975]. A neutron is a small magnet, and a magnetic field turns it. The turn cannot be seen on the neutron itself, so they used a trick. A crystal split the wave of each neutron into two parts, @fig:spn-opening (a). One part went through a field and was turned. The other part was not. Then the two parts met again, and behind them stood two detectors.
 
-Without a field the second detector got more neutrons. That is the lowest point of @fig:spn-opening (b). Now let the field grow until it has turned the neutron once. If the neutron were a book, the counts would be back at the lowest point. They are at the highest. The two detectors have changed their parts. Only when the neutron has turned twice, by $720°$, do the old counts return.
+@fig:spn-opening (b) shows by how much the first detector was ahead of the second one. Without a field its lead was as small as it can be. Now let the field grow until it has turned the neutron once. If the neutron were a book, the lead would be small again. It is at its largest. Only when the neutron has turned about twice, by $720°$, do the old counts return.
 
 So one full turn does something to a neutron, and a second full turn undoes it. What kind of thing needs two turns to come back? It cannot be a ball, and no picture of an arrow will do. This chapter builds the thing step by step. In the end the two turns come out by themselves.
 

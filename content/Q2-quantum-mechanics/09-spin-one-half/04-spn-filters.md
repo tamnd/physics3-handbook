@@ -69,7 +69,7 @@ Look at the first two lines. When you open the second beam, more atoms can pass,
 
 So be careful with the sentence "the magnet along $x$ measures $S_x$". The magnet prepares a measurement. It is done when a block, a plate or a detector has taken note of the beam.
 
-To join two beams of atoms sounds easy, and it is not. For the old state to return, the two ways must be equal to a small part of a wavelength. The two parts must also arrive with the same speed. A small fault in a magnet is enough to spoil it. With atoms and uneven magnetic fields, as in our experiment, the full circle was closed only in 2021. A group in Israel split a cloud of cold rubidium atoms and joined it again [@margalit2021]. For neutrons a crystal splits and joins the beams, and there it has been possible since 1974 [@rauch1974].
+To join two beams of atoms sounds easy, and it is not. For the old state to return, the two ways must be equal to a small part of a wavelength. The two parts must also arrive with the same speed. A small fault in a magnet is enough to spoil it. A complete experiment of this kind, with atoms and uneven magnetic fields, was reported only in 2021. A group in Israel split a cloud of cold rubidium atoms and joined it again [@margalit2021]. For neutrons a crystal splits and joins the beams, and there it has been possible since 1974 [@rauch1974].
 
 ::: check chk:spn-filters
 1. A row of filters stands at $0°$, $60°$ and $120°$. Which share of the atoms behind the first filter passes the other two?
