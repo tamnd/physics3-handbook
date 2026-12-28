@@ -71,7 +71,7 @@ Một bộ sạc cho $\qty{10}{W}$ và biến 88 % công suất vào thành côn
 ## Điốt Zener, LED và điốt quang
 
 ::: exercise exr:dio-led-battery {level=1 kind=computation}
-Cần cho một LED đỏ TLDR5800 sáng ở $\qty{10}{mA}$ bằng hai pin AA mắc nối tiếp, $\qty{3.0}{V}$. (a) Tìm điện trở mắc nối tiếp, lấy $\qty{1.8}{V}$ cho LED. (b) Pin yếu dần, chỉ còn $\qty{2.4}{V}$. Khi đó dòng điện bằng bao nhiêu? (c) Tìm dòng điện trên $\qty{3.0}{V}$ với một LED ở đầu trên của khoảng tản mát, $\qty{2.2}{V}$. So sánh với @ex:dio-led-resistor trên $\qty{5.0}{V}$, và giải thích vì sao nguồn lớn hơn giữ dòng điện ổn định hơn.
+Cần cho một LED đỏ TLDR5800 sáng ở $\qty{10}{mA}$ bằng hai pin AA mắc nối tiếp, $\qty{3.0}{V}$. (a) Tìm điện trở mắc nối tiếp, lấy $\qty{1.8}{V}$ cho LED. (b) Pin yếu dần, chỉ còn $\qty{2.4}{V}$. Khi đó dòng điện bằng bao nhiêu? (c) Tìm dòng điện trên $\qty{3.0}{V}$ với một LED ở đầu trên của khoảng chênh, $\qty{2.2}{V}$. So sánh với @ex:dio-led-resistor trên $\qty{5.0}{V}$, và giải thích vì sao nguồn lớn hơn giữ dòng điện ổn định hơn.
 :::
 
 ::: exercise exr:dio-zener-design {level=2 kind=context}

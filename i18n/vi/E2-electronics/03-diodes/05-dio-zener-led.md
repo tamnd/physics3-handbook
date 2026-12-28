@@ -1,7 +1,7 @@
 ---
 title: Điốt Zener, LED và điốt quang
 source: content/E2-electronics/03-diodes/05-dio-zener-led.md
-source_hash: "56d34ca4"
+source_hash: "c2e4c2e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,9 +45,9 @@ Sao không cấp cho LED đỏ một nguồn đúng $\qty{1.8}{V}$? Đường đ
 ::: example ex:dio-led-resistor (Điện trở cho LED đỏ trên cổng USB)
 *Bài toán.* Một LED đỏ TLDR5800 cần sáng ở khoảng $\qty{10}{mA}$ trên nguồn $\qty{5.0}{V}$ của cổng USB. Tìm điện trở. Tìm dòng điện với điện áp thuận điển hình và với điện áp thuận lớn nhất, và công suất trên từng linh kiện.
 
-*Lời giải.* Ở $\qty{10}{mA}$, hiệu điện thế trên điện trở là $\qty{5.0}{V} - \qty{1.8}{V} = \qty{3.2}{V}$, nên $R = \qty{3.2}{V}/\qty{0.010}{A} = \qty{320}{Ω}$. Giá trị thông dụng gần nhất là $\qty{330}{Ω}$, cho $\qty{3.2}{V}/\qty{330}{Ω} = \qty{9.7}{mA}$. Mô hình đường đặc trưng cho kết quả tốt hơn một chút: đường tải cắt nó ở $\qty{1.77}{V}$ và $\qty{9.8}{mA}$ (@fig:dio-led b), vì ở một nửa của $\qty{20}{mA}$ LED cần ít hơn $\qty{1.8}{V}$. Một LED ở đầu trên của khoảng chênh, $\qty{2.2}{V}$, nhận $(\qty{5.0}{V} - \qty{2.2}{V})/\qty{330}{Ω} = \qty{8.5}{mA}$, ít hơn khoảng một phần tám. Điện trở tiêu thụ $(\qty{9.8}{mA})^2 \times \qty{330}{Ω} = \qty{32}{mW}$, so với công suất định mức $\qty{250}{mW}$ của nó. LED tiêu thụ $\qty{9.8}{mA} \times \qty{1.77}{V} = \qty{17}{mW}$, so với giới hạn $\qty{100}{mW}$ của nó.
+*Lời giải.* Ở $\qty{10}{mA}$, hiệu điện thế trên điện trở là $\qty{5.0}{V} - \qty{1.8}{V} = \qty{3.2}{V}$, nên $R = \qty{3.2}{V}/\qty{0.010}{A} = \qty{320}{Ω}$. Giá trị thông dụng gần nhất là $\qty{330}{Ω}$, cho $\qty{3.2}{V}/\qty{330}{Ω} = \qty{9.7}{mA}$. Mô hình đường đặc trưng cho kết quả tốt hơn một chút. Đường tải cắt nó ở $\qty{1.77}{V}$ và $\qty{9.8}{mA}$ (@fig:dio-led b), vì ở một nửa của $\qty{20}{mA}$ LED cần ít hơn $\qty{1.8}{V}$. Một LED ở đầu trên của khoảng chênh, $\qty{2.2}{V}$, nhận $(\qty{5.0}{V} - \qty{2.2}{V})/\qty{330}{Ω} = \qty{8.5}{mA}$, ít hơn khoảng một phần tám. Điện trở tiêu thụ $(\qty{9.8}{mA})^2 \times \qty{330}{Ω} = \qty{32}{mW}$, so với công suất định mức $\qty{250}{mW}$ của nó. LED tiêu thụ $\qty{9.8}{mA} \times \qty{1.77}{V} = \qty{17}{mW}$, so với giới hạn $\qty{100}{mW}$ của nó.
 
-*Kiểm tra.* Trên một hiệu điện thế cố định, khoảng chênh của điện áp thuận làm dòng điện thay đổi theo hệ số 3600; có điện trở, nó chỉ thay đổi một phần tám. Điện trở biến một đường đặc trưng dốc đứng thành một đường thoai thoải. Nếu cổng USB cho cao hơn $\qty{0.25}{V}$, dòng điện chỉ tăng $\qty{0.25}{V}/\qty{330}{Ω} = \qty{0.76}{mA}$, tức 8 %, mắt hầu như không nhận ra.
+*Kiểm tra.* Trên một hiệu điện thế cố định, khoảng chênh của điện áp thuận làm dòng điện thay đổi tới 3600 lần. Có điện trở, nó chỉ thay đổi một phần tám. Điện trở biến một đường đặc trưng dốc đứng thành một đường thoai thoải. Nếu cổng USB cho cao hơn $\qty{0.25}{V}$, dòng điện chỉ tăng $\qty{0.25}{V}/\qty{330}{Ω} = \qty{0.76}{mA}$, tức 8 %, mắt hầu như không nhận ra.
 :::
 
 Cùng điện trở ấy cũng dùng được cho các điốt khác. Thay LED đỏ bằng LED xanh lục TLHG4400 thì dòng là $\qty{8.0}{mA}$; một điốt 1N4148 sẽ nhận $\qty{12.9}{mA}$ và không phát sáng. Mọi giao điểm đều nằm trên cùng một đường tải. Các đường đặc trưng dốc làm dòng điện thay đổi ít hơn nhiều so với hiệu điện thế.

@@ -2,7 +2,7 @@
 title: "Lab: the curve of a diode"
 ---
 
-The curves of this chapter came from data sheets. In this lab you measure two of them yourself: the forward curve of a 1N4148 and that of a red LED, from a few microamperes to about two milliamperes. The board of the maker kit makes a voltage that you can set, and it reads the voltages on both sides of a resistor. A plot on a log scale of current then gives the ideality factor $n$ of each diode, as in @sec:dio-shockley.
+The curves of this chapter came from data sheets. In this lab you measure two of them yourself, the forward curves of a 1N4148 and of a red LED. They run from a few microamperes to about two milliamperes. The board of the maker kit makes a voltage that you can set, and it reads the voltages on both sides of a resistor. A plot on a log scale of current then gives the ideality factor $n$ of each diode, as in @sec:dio-shockley.
 
 ::: lab lab:dio-iv (The curves of a 1N4148 and of a red LED) {kind=home kit=maker}
 *Goal.* Measure the forward curves of a 1N4148 and of a red LED from about $\qty{3}{\mu A}$ to $\qty{2}{mA}$. Plot them on a log scale of current, fit the law of @eq:dio-shockley to each, and find $n$ and $I_\mathrm{S}$ with their uncertainties.
@@ -43,7 +43,7 @@ A run takes about a minute. Do four runs: the 1N4148 with $\qty{10}{kΩ}$ and wi
 3. Fit a straight line $\ln(I/\qty{1}{A}) = a + bV_\mathrm{D}$ to each diode. By @eq:dio-voltage, $n = 1/(bV_\mathrm{T})$ and $I_\mathrm{S} = \mathrm{e}^{a} \times \qty{1}{A}$, with $V_\mathrm{T}$ at the temperature of your room.
 4. Find the uncertainty of $n$. Combine the standard error of the slope with the error of $V_\mathrm{ref}$ and of the temperature. An error of $V_\mathrm{ref}$ scales every voltage, and so $n$, by the same fraction. An error of $R$ only shifts $\ln I$ and changes $I_\mathrm{S}$, not $n$.
 
-*A sample record.* The tables are simulated, not measured. They come from the model of the 1N4148 in @sec:dio-shockley and from a model of the red LED with $n = 1.9$, at $\qty{25}{°C}$ and $V_\mathrm{ref} = \qty{4.95}{V}$, with a noise of $\qty{1.5}{mV}$ added to each mean. They show seven of the lines of each diode. Your record will differ, and finding why is part of the lab.
+*A sample record.* The tables are simulated, not measured. They come from the model of the 1N4148 in @sec:dio-shockley and from a model of the red LED with $n = 1.9$, at $\qty{25}{°C}$ and $V_\mathrm{ref} = \qty{4.95}{V}$. A noise of $\qty{1.5}{mV}$ is added to each mean. They show seven of the lines of each diode. Your record will differ, and finding why is part of the lab.
 
 | 1N4148: $R$ | $\qty{10}{kΩ}$ | $\qty{10}{kΩ}$ | $\qty{10}{kΩ}$ | $\qty{10}{kΩ}$ | $\qty{1.0}{kΩ}$ | $\qty{1.0}{kΩ}$ | $\qty{1.0}{kΩ}$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |

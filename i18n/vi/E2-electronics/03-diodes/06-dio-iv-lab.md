@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đường đặc trưng của điốt"
 source: content/E2-electronics/03-diodes/06-dio-iv-lab.md
-source_hash: "517af527"
+source_hash: "10baf53d"
 translator: agent
 reviewed_by: ""
 ---

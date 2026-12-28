@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E2-electronics/03-diodes/summary.md
-source_hash: "78263b61"
+source_hash: "fb2e9f38"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,12 @@ reviewed_by: ""
 - Các điốt của mạch chỉnh lưu có tụ lọc chỉ dẫn điện thành những xung ngắn gần mỗi đỉnh, lớn gấp vài lần dòng tải. Các xung này làm nóng biến áp và đưa hoạ âm vào điện lưới.
 - Bộ sạc điện thoại chỉnh lưu thẳng điện lưới vào một tụ lọc nguồn ở khoảng $\qty{300}{V}$. Nó băm điện áp này ở khoảng $\qty{100}{kHz}$ qua một biến áp nhỏ lõi ferit, rồi chỉnh lưu lần nữa bằng một điốt nhanh. Hồi tiếp qua một bộ ghép quang giữ đầu ra ở $\qty{5}{V}$.
 - Bộ sạc nhỏ gọn vì biến áp cần tích số vòng dây với tiết diện lõi tỉ lệ với $1/(fB_0)$, nên ở $\qty{100}{kHz}$ tích này nhỏ hơn khoảng 330 lần so với ở $\qty{50}{Hz}$. Không bao giờ được mở bộ sạc, vì tụ lọc nguồn có thể còn giữ nửa jun ở hơn $\qty{300}{V}$ sau khi đã rút phích cắm.
-- Điốt Zener được chế tạo để bị đánh thủng ở một hiệu điện thế thấp, chọn trước, và được dùng có chủ ý trong vùng ấy. Trong vùng đánh thủng, điện trở động của nó chỉ vài chục ôm. Mắc nối tiếp với một điện trở, nó thành một nguồn chuẩn đơn giản: BZX55C5V1 cấp từ $\qty{9.0}{V}$ qua $\qty{680}{Ω}$ chỉ dịch khoảng $\qty{50}{mV}$ khi pin giảm $\qty{1}{V}$.
+- Điốt Zener được chế tạo để bị đánh thủng ở một hiệu điện thế thấp, chọn trước, và được dùng có chủ ý trong vùng ấy. Trong vùng đánh thủng, điện trở động của nó chỉ vài chục ôm. Mắc nối tiếp với một điện trở, nó thành một nguồn chuẩn đơn giản. BZX55C5V1 cấp từ $\qty{9.0}{V}$ qua $\qty{680}{Ω}$ chỉ dịch khoảng $\qty{50}{mV}$ khi pin giảm $\qty{1}{V}$.
 - Dưới khoảng $\qty{5}{V}$, lớp chuyển tiếp bị đánh thủng do hiệu ứng đường hầm, còn trên khoảng $\qty{6}{V}$ là do thác lũ. Hai hiệu ứng thay đổi theo nhiệt độ theo hai chiều ngược nhau, và ở gần $\qty{5}{V}$ chúng gần như bù trừ nhau.
-- LED phát sáng ở nơi electron lấp vào lỗ trống trong lớp chuyển tiếp. Đường đặc trưng của nó dốc như của mọi điốt, nên LED được cấp bằng dòng điện, đơn giản nhất là qua một điện trở mắc nối tiếp. Trên $\qty{5.0}{V}$, điện trở $\qty{330}{Ω}$ cho LED đỏ khoảng $\qty{10}{mA}$, và khi đó độ tản mát của điện áp thuận chỉ làm dòng điện đổi một phần tám.
+- LED phát sáng ở nơi electron lấp vào lỗ trống trong lớp chuyển tiếp. Đường đặc trưng của nó dốc như của mọi điốt, nên LED được cấp bằng dòng điện, đơn giản nhất là qua một điện trở mắc nối tiếp. Trên $\qty{5.0}{V}$, điện trở $\qty{330}{Ω}$ cho LED đỏ khoảng $\qty{10}{mA}$, và khi đó khoảng chênh của điện áp thuận chỉ làm dòng điện đổi một phần tám.
 - Điện áp thuận của LED đi theo màu của nó, $eV_\mathrm{F} \approx hc/\lambda$ với $hc = \qty{1240}{eV nm}$, sai lệch trong vòng vài phần mười vôn. LED đỏ cần khoảng $\qty{1.8}{V}$, LED xanh lục $\qty{2.4}{V}$, còn LED xanh lam ít nhất $\qty{2.6}{V}$.
 - Điốt quang được phân cực ngược là một nguồn dòng, với dòng điện tỉ lệ với ánh sáng: BPW34 cho $\qty{75}{\mu A}$ ở $\qty{1}{klx}$. Một điện trở biến dòng điện ấy thành hiệu điện thế. Nếu để hở, điốt cho một hiệu điện thế chỉ tăng theo logarit của ánh sáng.
-- Trong bài thực hành, một vi điều khiển đặt dòng điện qua điốt và đọc hiệu điện thế trên nó, từ vài micrôampe đến $\qty{2}{mA}$. Đường thẳng khớp với $\ln I_\mathrm{D}$ theo $V_\mathrm{D}$ cho $n$ và $I_\mathrm{S}$: trong bản ghi mô phỏng, $n = 2{,}04$ với 1N4148 và $1{,}89$ với LED đỏ.
+- Trong bài thực hành, một vi điều khiển đặt dòng điện qua điốt và đọc hiệu điện thế trên nó, từ vài micrôampe đến $\qty{2}{mA}$. Đường thẳng khớp với $\ln I_\mathrm{D}$ theo $V_\mathrm{D}$ cho $n$ và $I_\mathrm{S}$. Bản ghi mô phỏng cho $n = 2{,}04$ với 1N4148 và $1{,}89$ với LED đỏ.
 
 ## Kí hiệu
 
