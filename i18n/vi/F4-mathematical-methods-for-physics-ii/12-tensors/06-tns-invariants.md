@@ -1,7 +1,7 @@
 ---
 title: Các bất biến
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/06-tns-invariants.md
-source_hash: "8a96f7fe"
+source_hash: "466db967"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một tenxơ có cùng một bảng trong mọi hệ trục gọi là tenxơ đ�
 
 Phép quay không phải là cách đổi hệ trục duy nhất. Một tấm gương vuông góc với $x_1$ đổi dấu $x_1$, với $\mathsf{R} = \mathrm{diag}(-1, 1, 1)$ và $\det\mathsf{R} = -1$. Nó biến một hệ trục thuận thành một hệ trục nghịch. Một mũi tên, chẳng hạn một vận tốc hay một lực, vẫn tuân theo $v'_i = R_{ij}v_j$ qua gương: chỉ thành phần thứ nhất của nó đổi dấu. Một tích có hướng thì không như vậy. Tấm gương đổi dấu $a_1$ và $b_1$. Vậy $(\mathbf{a}\times\mathbf{b})_1 = a_2b_3 - a_3b_2$ giữ nguyên dấu, còn $(\mathbf{a}\times\mathbf{b})_2 = a_3b_1 - a_1b_3$ và $(\mathbf{a}\times\mathbf{b})_3$ đổi dấu, ngược hẳn với một mũi tên:
 $$ (\mathbf{a}\times\mathbf{b})'_i = \det\mathsf{R}\;R_{ij}\,(\mathbf{a}\times\mathbf{b})_j . $$ {#eq:tns-pseudo}
-Một đại lượng có ba thành phần tuân theo quy tắc này là một **giả vectơ**. Vận tốc góc, mômen động lượng, mômen lực và từ trường là những giả vectơ, vì mỗi đại lượng ấy được dựng từ một tích có hướng hay một rôta.
+Một đại lượng có ba thành phần tuân theo quy tắc này là một *giả vectơ*. Vận tốc góc, mômen động lượng, mômen lực và từ trường là những giả vectơ, vì mỗi đại lượng ấy được dựng từ một tích có hướng hay một rôta.
 
 Một bánh xe quay trước gương cho thấy điều đó (@fig:tns-mirror). Khi trục bánh xe vuông góc với gương, mỗi điểm trên vành chuyển động song song với gương, và ảnh của nó chuyển động theo cùng chiều. Vậy ảnh của bánh xe quay cùng chiều, và $\boldsymbol{\omega}$ của nó chĩa cùng hướng trong phòng. Còn ảnh của một mũi tên dọc theo trục thì chĩa theo hướng ngược lại. Khi trục bánh xe song song với gương, ảnh của một mũi tên dọc theo trục chĩa cùng hướng, nhưng ảnh của bánh xe lại quay theo chiều ngược lại. Trong cả hai trường hợp, $\boldsymbol{\omega}$ của ảnh bằng trừ ảnh của mũi tên, chính là thừa số $\det\mathsf{R} = -1$ trong @eq:tns-pseudo.
 
@@ -42,7 +42,7 @@ Một bánh xe đang quay và ảnh của nó trong gương, một tấm phẳng
 
 Với các phép quay, $\det\mathsf{R} = 1$, và một giả vectơ biến đổi đúng như một vectơ. Vì thế $\boldsymbol{\omega}$ và $\mathbf{L}$ tuân theo @eq:tns-vector-rule trong @sec:tns-inertia. Chỉ có gương mới làm lộ ra sự khác biệt. Thực chất, $\mathbf{a}\times\mathbf{b}$ là bảng $A_{jk} = a_jb_k - a_kb_j$, một tenxơ hạng 2 với $A_{kj} = -A_{jk}$. Nó chỉ có ba phần tử độc lập, và $\tfrac{1}{2}\varepsilon_{ijk}A_{jk} = (\mathbf{a}\times\mathbf{b})_i$ liệt kê chúng thành một vectơ.
 
-Một định luật vật lí đặt một vectơ bằng một vectơ, hay một giả vectơ bằng một giả vectơ, vẫn giữ nguyên dạng khi nhìn qua gương. Lực tác dụng lên một điện tích, $q\,\mathbf{v}\times\mathbf{B}$, là tích có hướng của một vectơ với một giả vectơ, nên nó là một vectơ, như $m\mathbf{a}$ mà nó bằng. Trong một thời gian dài, người ta cho rằng mọi định luật đều thuộc loại này. Năm 1956, Ngô Kiện Hùng (Chien-Shiung Wu) và các cộng sự cho spin của các hạt nhân coban-60, vốn là những giả vectơ, xếp thẳng hàng, và thấy rằng các electron sinh ra khi chúng phân rã bay ra chủ yếu theo hướng ngược với spin [@wu1957]. Trong gương, các spin sẽ quay ngược lại nhưng đường đi của các electron thì không, nên các electron sẽ bay ra chủ yếu theo hướng của spin. Thế giới trong gương không phải là thế giới của chúng ta: lực yếu phân biệt được trái với phải.
+Một định luật vật lí đặt một vectơ bằng một vectơ, hay một giả vectơ bằng một giả vectơ, vẫn giữ nguyên dạng khi nhìn qua gương. Lực tác dụng lên một điện tích, $q\,\mathbf{v}\times\mathbf{B}$, là tích có hướng của một vectơ với một giả vectơ, nên nó là một vectơ, như $m\mathbf{a}$ mà nó bằng. Trong một thời gian dài, người ta cho rằng mọi định luật đều thuộc loại này. Năm 1956, Ngô Kiện Hùng (Chien-Shiung Wu) và các cộng sự cho spin của các hạt nhân coban-60, vốn là những giả vectơ, xếp thẳng hàng, và thấy rằng các electron sinh ra khi chúng phân rã bay ra chủ yếu theo hướng ngược với spin [@wu1957]. Trong gương, các spin sẽ quay ngược lại nhưng đường đi của các electron thì không, nên các electron sẽ bay ra chủ yếu theo hướng của spin. Thế giới trong gương không phải là thế giới của chúng ta: tương tác yếu phân biệt được trái với phải.
 
 ::: check chk:tns-invariants
 1. Một trạng thái ứng suất phẳng có $\sigma_{11} = \qty{80}{MPa}$, $\sigma_{22} = \qty{20}{MPa}$ và $\sigma_{12} = \qty{40}{MPa}$. Hãy tìm các ứng suất chính từ vết và định thức, không cần tìm góc của các trục trước.
