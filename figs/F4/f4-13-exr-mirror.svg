@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.16pt" height="201.42pt" viewBox="0 0 210.16 201.42">
 <!-- figure f4-13-exr-mirror from figs/F4/f4-13-exr-mirror.py, function mirror; fig:var-exr-mirror -->
-<metadata id="m3-figure">{"name": "f4-13-exr-mirror", "source": "figs/F4/f4-13-exr-mirror.py", "function": "mirror", "labels": ["fig:var-exr-mirror"], "sha256": "d068b5735e8bfd6c6bd49f04034fbde0a2d206683c470bb3ad68301e28622a27", "alt": "A circle stands for a round mirror, with its centre O and two points A and B on a horizontal diameter, halfway from the centre to the rim on either side. A path in the accent colour goes from A up to the top point P of the circle and down to B, symmetric about the upright radius OP. A second path in ink goes from A to a point on the rim 60 degrees from the diameter, to the right of P, and on to B. A dashed ellipse with A and B as foci passes through P and lies a little outside the circle on both sides of P."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-exr-mirror", "source": "figs/F4/f4-13-exr-mirror.py", "function": "mirror", "labels": ["fig:var-exr-mirror"], "sha256": "20e939687370766d44e509914c19b2ba188bed2409a01a3db3a4eb62878405bf", "alt": "A circle stands for a round mirror, with its centre O and two points A and B on a horizontal diameter, halfway from the centre to the rim on either side. A path in the accent colour goes from A up to the top point P of the circle and down to B, symmetric about the upright radius OP. A second path in ink goes from A to a point on the rim 60 degrees from the diameter, to the right of P, and on to B. A dashed radius goes to that point, and an arc at O marks its angle phi from the diameter. A dashed ellipse with A and B as foci passes through P and lies a little outside the circle on both sides of P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -38,6 +38,7 @@
 </g>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 16.02 -108.17 L 199.99 -108.17 " transform="matrix(0.996, 0, 0, -0.996, -2.906, -1.207)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 108 -108.17 L 108 -16.19 " transform="matrix(0.996, 0, 0, -0.996, -2.906, -1.207)"/>
+<path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 108 -108.17 L 154.01 -28.52 " transform="matrix(0.996, 0, 0, -0.996, -2.906, -1.207)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 61.99 -108.17 L 154.01 -28.52 L 154.01 -108.17 " transform="matrix(0.996, 0, 0, -0.996, -2.906, -1.207)"/>
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 61.99 -108.17 L 108 -16.19 L 154.01 -108.17 " transform="matrix(0.996, 0, 0, -0.996, -2.906, -1.207)"/>

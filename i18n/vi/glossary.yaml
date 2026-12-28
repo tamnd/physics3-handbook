@@ -6089,6 +6089,37 @@ entries:
     home: F4
     source: university textbooks
     note: an upper bound on the lowest frequency from a guessed shape
+  # F4, chapter 13
+  - en: calculus of variations
+    vi: phép tính biến phân
+    home: F4
+    source: university textbooks
+    note: the search for the paths or functions that make a functional stationary
+  - en: functional
+    vi: phiếm hàm
+    home: F4
+    source: university textbooks
+    note: a rule that turns a whole path or function into one number, as a travel time or a length
+  - en: stationary path
+    vi: đường đi dừng
+    home: F4
+    source: university textbooks
+    note: a path whose functional does not change to first order when the path is changed a little
+  - en: Euler-Lagrange equation
+    vi: phương trình Euler-Lagrange
+    home: F4
+    source: university textbooks
+    note: the differential equation that a stationary path obeys
+  - en: first integral
+    vi: tích phân đầu
+    home: F4
+    source: university textbooks
+    note: a combination of the path and its slope that stays constant along every solution
+  - en: brachistochrone
+    vi: đường đoản thời
+    home: F4
+    source: university textbooks
+    note: the curve of fastest descent between two points, a cycloid
   # M3, chapter 1
   - en: number of degrees of freedom
     vi: số bậc tự do

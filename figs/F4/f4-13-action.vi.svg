@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.43pt" height="168.68pt" viewBox="0 0 374.43 168.68">
 <!-- figure f4-13-action from figs/F4/f4-13-action.py, function action; fig:var-action -->
-<metadata id="m3-figure">{"name": "f4-13-action", "source": "figs/F4/f4-13-action.py", "function": "action", "labels": ["fig:var-action"], "sha256": "ef39b35b9cca520b7ecac6df908e13d1352fe65c663c657edf08d15f0d4c1d1b", "sidecar": "c0806af8a79bc9daaa1f96f452d6c5f37721d674265055e7034943d2993aee2e", "alt": "(a) A graph of the angle against the time, from 0 at t = 0 to 0.50 at 0.40 seconds. Three trial motions join the two ends: a straight line, a curve a little above it and a curve higher still. The true motion starts steeply and flattens, close to the middle trial curve. (b) A graph of the action against the number a of the family: a bowl with its lowest point, 26.59 millijoule seconds, at a = 0.059. A dashed level line just below it marks the action of the true motion, 26.35."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-action", "source": "figs/F4/f4-13-action.py", "function": "action", "labels": ["fig:var-action"], "sha256": "20cfe0dbbe82e8cd11b0669cf1acb5805fc435c1933fbd91d833d1a8da99916d", "sidecar": "c0806af8a79bc9daaa1f96f452d6c5f37721d674265055e7034943d2993aee2e", "alt": "(a) A graph of the angle against the time, from 0 at t = 0 to 0.50 at 0.40 seconds. Three trial motions join the two ends: a straight line, a curve a little above it and a curve higher still. The true motion starts steeply and flattens, close to the middle trial curve. (b) A graph of the action against the number a of the family: a bowl with its lowest point, 26.59 millijoule seconds, at a = 0.059. A dashed level line just below it marks the action of the true motion, 26.35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -245,16 +245,16 @@
 <use xlink:href="#glyph-1-6" x="81.823" y="106.23"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="18.509" y="86.382"/>
+<use xlink:href="#glyph-1-4" x="36.588" y="70.312"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="25.051" y="86.382"/>
+<use xlink:href="#glyph-1-5" x="43.13" y="70.312"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="33.338" y="86.382"/>
-<use xlink:href="#glyph-1-7" x="37.499" y="86.382"/>
-<use xlink:href="#glyph-1-8" x="39.468" y="86.382"/>
-<use xlink:href="#glyph-1-9" x="43.63" y="86.382"/>
+<use xlink:href="#glyph-1-6" x="51.418" y="70.312"/>
+<use xlink:href="#glyph-1-7" x="55.579" y="70.312"/>
+<use xlink:href="#glyph-1-8" x="57.548" y="70.312"/>
+<use xlink:href="#glyph-1-9" x="61.709" y="70.312"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="101.515" y="98.883"/>
@@ -404,24 +404,24 @@
 <use xlink:href="#glyph-1-2" x="243.168" y="10.015"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-4" x="288.407" y="115.603"/>
-<use xlink:href="#glyph-2-6" x="292.237" y="115.603"/>
-<use xlink:href="#glyph-2-7" x="297.052" y="115.603"/>
-<use xlink:href="#glyph-2-8" x="301.804" y="115.603"/>
-<use xlink:href="#glyph-2-9" x="306.413" y="115.603"/>
-<use xlink:href="#glyph-2-10" x="310.414" y="115.603"/>
+<use xlink:href="#glyph-2-4" x="295.141" y="115.603"/>
+<use xlink:href="#glyph-2-6" x="298.971" y="115.603"/>
+<use xlink:href="#glyph-2-7" x="303.786" y="115.603"/>
+<use xlink:href="#glyph-2-8" x="308.538" y="115.603"/>
+<use xlink:href="#glyph-2-9" x="313.147" y="115.603"/>
+<use xlink:href="#glyph-2-10" x="317.148" y="115.603"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-11" x="317.502" y="115.603"/>
-<use xlink:href="#glyph-2-12" x="322.03" y="115.603"/>
-<use xlink:href="#glyph-2-10" x="326.54" y="115.603"/>
-<use xlink:href="#glyph-2-13" x="331.391" y="115.603"/>
+<use xlink:href="#glyph-2-11" x="324.235" y="115.603"/>
+<use xlink:href="#glyph-2-12" x="328.764" y="115.603"/>
+<use xlink:href="#glyph-2-10" x="333.274" y="115.603"/>
+<use xlink:href="#glyph-2-13" x="338.125" y="115.603"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-14" x="338.103" y="115.603"/>
-<use xlink:href="#glyph-2-6" x="340.931" y="115.603"/>
-<use xlink:href="#glyph-2-18" x="345.746" y="115.603"/>
-<use xlink:href="#glyph-2-14" x="349.836" y="115.603"/>
+<use xlink:href="#glyph-2-14" x="344.837" y="115.603"/>
+<use xlink:href="#glyph-2-6" x="347.665" y="115.603"/>
+<use xlink:href="#glyph-2-18" x="352.48" y="115.603"/>
+<use xlink:href="#glyph-2-14" x="356.57" y="115.603"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-9" x="269.892" y="113.431"/>

@@ -41,7 +41,7 @@ def snell(a, b):
     a.point(lamp, r=2.6)
     a.label(lamp, "lamp", math=False, pos="above right", gap=2)
     a.point(peb, r=2.4)
-    a.label(peb, "pebble", math=False, pos="above right", gap=3)
+    a.label(peb, "pebble", math=False, pos="below left", gap=2)
     a.point((X_STRAIGHT, 0), hollow=True, r=2.0)
     a.label((0.32, 0.06), "air", math=False, pos="above", size="small")
     a.label((0.32, -0.06), "water", math=False, pos="below", size="small")
