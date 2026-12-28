@@ -46,7 +46,7 @@ Change needs a spread of energy. (a) The mean place of the nitrogen atom, with a
 
 An excited atom decays. The probability that it is still excited falls as $e^{-t/\tau}$, where $\tau$ is the lifetime. What does its light look like? The amplitude falls as $e^{-t/2\tau}$ and turns at the same time. Split this into waves with sharp energies, as in Q1. The probability of the energies has the shape
 $$ P(E) \propto \frac{1}{(E - E_0)^2 + (\Gamma/2)^2} , \qquad \Gamma = \frac{\hbar}{\tau} . $$ {#eq:cmt-line}
-$\Gamma$ is the full width at half height. Q1 found it in @eq:wpk-linewidth.
+$\Gamma$ is the full width at half height, @fig:cmt-line. Q1 found it in @eq:wpk-linewidth.
 
 ::: example ex:cmt-lifetime (The first line of hydrogen)
 The second level of hydrogen with one unit of angular momentum lives for $\tau = \qty{1.6}{ns}$ [@kramida2026]. Then the atom emits ultraviolet light of $\qty{10.2}{eV}$. How sharp is the line?

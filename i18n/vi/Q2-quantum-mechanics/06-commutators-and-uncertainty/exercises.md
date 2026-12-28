@@ -143,7 +143,7 @@ $$ (\Delta x_t)^2 = (\Delta x)^2 + \frac{2t}{m}\,K + \Bigl(\frac{\Delta p\,t}{m}
 ## Năng lượng và thời gian
 
 ::: exercise exr:cmt-widths (Thời gian sống và độ rộng) {level=1 kind=computation}
-Dùng $\Gamma = \hbar/\tau$. (a) Hạt $\Delta(1232)$ có độ rộng $\qty{117}{MeV}$ [@navas2024]. Nó sống được bao lâu? Trong thời gian ấy, ánh sáng đi được bao xa? (b) Một muon sống $\qty{2.2}{\micro s}$. Năng lượng nghỉ $\qty{105.7}{MeV}$ của nó có độ rộng bao nhiêu? (c) Mức 2s của hiđrô sống $\qty{0.12}{s}$, vì nó chỉ có thể phân rã bằng cách phát hai photon. Tính độ rộng của nó theo hertz. (d) Trong ba trường hợp, trường hợp nào bạn sẽ đo thời gian sống bằng đồng hồ, trường hợp nào bạn sẽ đo độ rộng?
+Dùng $\Gamma = \hbar/\tau$. (a) Hạt $\Delta(1232)$ có độ rộng $\qty{117}{MeV}$ [@navas2024]. Nó sống được bao lâu? Trong thời gian ấy, ánh sáng đi được bao xa? (b) Một muon sống $\qty{2.2}{\micro s}$. Năng lượng nghỉ $\qty{105.7}{MeV}$ của nó có độ rộng bao nhiêu? (c) Mức 2s của hiđrô sống $\qty{0.12}{s}$, vì nó chỉ có thể phân rã bằng cách phát hai photon. Tính độ rộng của nó theo héc. (d) Trong ba trường hợp, trường hợp nào bạn sẽ đo thời gian sống bằng đồng hồ, trường hợp nào bạn sẽ đo độ rộng?
 :::
 
 ::: exercise exr:cmt-line-shape (Hai vạch phổ rộng bằng nhau) {level=2 kind=data}

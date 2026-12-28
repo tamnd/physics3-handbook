@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và thời gian
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/07-cmt-energy-time.md
-source_hash: "f87ff820"
+source_hash: "0b478c91"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Muốn thay đổi thì phải có độ tản của năng lượng. (a) Vị tr
 
 Một nguyên tử bị kích thích thì phân rã. Xác suất để nó còn ở trạng thái kích thích giảm như $e^{-t/\tau}$, trong đó $\tau$ là thời gian sống. Ánh sáng của nó trông ra sao? Biên độ giảm như $e^{-t/2\tau}$, đồng thời cũng quay. Hãy tách nó thành các sóng có năng lượng xác định, như trong Q1. Xác suất của các năng lượng có dạng
 $$ P(E) \propto \frac{1}{(E - E_0)^2 + (\Gamma/2)^2} , \qquad \Gamma = \frac{\hbar}{\tau} . $$ {#eq:cmt-line}
-$\Gamma$ là bề rộng toàn phần ở nửa chiều cao. Q1 đã tìm ra nó trong @eq:wpk-linewidth.
+$\Gamma$ là bề rộng toàn phần ở nửa chiều cao, @fig:cmt-line. Q1 đã tìm ra nó trong @eq:wpk-linewidth.
 
 ::: example ex:cmt-lifetime (Vạch phổ đầu tiên của hiđrô)
 Mức thứ hai của hiđrô với một đơn vị mômen động lượng sống được $\tau = \qty{1.6}{ns}$ [@kramida2026]. Rồi nguyên tử phát ra ánh sáng tử ngoại $\qty{10.2}{eV}$. Vạch phổ này mảnh đến đâu?

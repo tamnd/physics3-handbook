@@ -49,9 +49,11 @@ title: Summary
 | $\varphi$ | angle between the two components of a photon | @sec:cmt-robertson |
 | $\gamma$ | factor between the two parts across, at the limit | @sec:cmt-least |
 | $\hat{x}_t$, $\hat{p}_t$ | operators of the place and the momentum at the time $t$ | @sec:cmt-least |
+| $\hat{A}_t$ | operator of the quantity $A$ at the time $t$ | @sec:cmt-conserved |
 | $\hat{S}_x$, $\hat{S}_y$, $\hat{S}_z$ | components of a spin | @sec:cmt-least |
 | $w$ | width of the spot at half height | @sec:cmt-least |
 | $\hat{T}$ | operator of the time, which does not exist | @sec:cmt-energy-time |
 | $t_A$ | time in which $\langle A\rangle$ moves by one spread | @sec:cmt-energy-time |
-| $\Gamma$, $\tau$ | width of a line at half height, and lifetime | @sec:cmt-energy-time |
+| $\Gamma$ | full width of a line at half height | @sec:cmt-energy-time |
+| $\tau$ | lifetime of a level | @sec:cmt-energy-time |
 | $W$, $S$, $q$ | width of the beam, its shadow, and what is left | @sec:cmt-molecules-lab |

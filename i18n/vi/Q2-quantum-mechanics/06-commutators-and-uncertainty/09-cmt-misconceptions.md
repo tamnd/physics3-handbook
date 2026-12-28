@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/09-cmt-misconceptions.md
-source_hash: "c39ec035"
+source_hash: "38d4b434"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Trong những bài nói chuyện về cuộc đời, không câu nào của vậ
 :::
 
 ::: misconception mis:cmt-one-error ($\Delta x$ là sai số của một lần đo)
-Một lần đo vị trí có thể chính xác đến hết mức mà dụng cụ cho phép. $\Delta x$ là độ tản mạn của nhiều kết quả chính xác, lấy từ nhiều bản sao của cùng một trạng thái. Dụng cụ tốt hơn không làm nó nhỏ đi. Photon ở $30°$ lần nào cũng cho một kết quả $+1$ hoặc $-1$ gọn gàng, vậy mà độ tản của nó vẫn khác không (@fig:cmt-spread).
+Một lần đo vị trí có thể chính xác đến hết mức mà dụng cụ cho phép. $\Delta x$ là độ tản mạn của nhiều kết quả chính xác, lấy từ nhiều bản sao của cùng một trạng thái. Dụng cụ tốt hơn không làm nó nhỏ đi. Photon ở $30°$ lần nào cũng cho một kết quả $+1$ hoặc $-1$ gọn gàng, vậy mà độ tản của nó vẫn khác không (@fig:cmt-spread ở @sec:cmt-robertson).
 :::
 
 ::: misconception mis:cmt-never-both (Hai đại lượng không giao hoán thì không bao giờ cùng xác định)
@@ -25,7 +25,7 @@ Con số này chỉ thuộc về những cặp như $x$ và $p$. Nói chung, gi�
 :::
 
 ::: misconception mis:cmt-borrow (Một hạt có thể vay năng lượng nếu trả lại nhanh)
-Không có ngân hàng nào cả. $\hat{H}$ giao hoán với chính nó, nên mỗi năng lượng giữ nguyên xác suất của mình ở mọi thời điểm (@eq:cmt-rate). Người ta hay nói thế về chui hầm: hạt vay năng lượng để vượt bức tường. Nhưng năng lượng của nó trước, trong và sau tường vẫn là một. Sóng của nó trong tường không bằng không, và để có điều ấy nó chẳng cần vay gì. Thời gian trong @eq:cmt-energy-time cho biết mọi thứ thay đổi nhanh đến đâu, chứ không cho biết một định luật có thể bị vi phạm trong bao lâu.
+Không có ngân hàng nào cả. $\hat{H}$ giao hoán với chính nó, nên mỗi năng lượng giữ nguyên xác suất của mình ở mọi thời điểm (@sec:cmt-conserved). Người ta hay nói thế về chui hầm: hạt vay năng lượng để vượt bức tường. Nhưng năng lượng của nó trước, trong và sau tường vẫn là một. Sóng của nó trong tường không bằng không, và để có điều ấy nó chẳng cần vay gì. Thời gian trong @eq:cmt-energy-time cho biết mọi thứ thay đổi nhanh đến đâu, chứ không cho biết một định luật có thể bị vi phạm trong bao lâu.
 :::
 
 ::: misconception mis:cmt-same (Hai đại lượng giao hoán thì là một, hoặc cái này gây ra cái kia)
@@ -33,5 +33,5 @@ Vị trí theo $x$ và động lượng theo $y$ giao hoán với nhau, mà chú
 :::
 
 ::: misconception mis:cmt-small-only (Hệ thức chỉ đúng với những vật nhỏ)
-Trong hệ thức không có kích thước nào. C70 được ghép từ 70 nguyên tử cacbon. Vậy mà chùm của nó vẫn rộng ra khi bạn khép khe (@fig:cmt-opening). Với một hạt bụi, giới hạn cũng đúng. Nhưng ở đó $\hbar/2m$ nhỏ đến mức bạn không nhận ra (@tbl:wfn-doubling).
+Trong hệ thức không có kích thước nào. C70 được ghép từ 70 nguyên tử cacbon. Vậy mà chùm của nó vẫn rộng ra khi bạn khép khe, và bạn kiểm tra được điều đó trong @lab:cmt-molecules. Với một hạt bụi, giới hạn cũng đúng. Nhưng ở đó $\hbar/2m$ nhỏ đến mức bạn không nhận ra (@tbl:wfn-doubling).
 :::

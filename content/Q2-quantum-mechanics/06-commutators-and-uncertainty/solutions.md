@@ -447,7 +447,7 @@ With @eq:cmt-rate an operator has the pace $\frac{i}{\hbar}[\hat{H}, \hat{A}]$. 
 
 (c) $\Gamma/h = 1/(2\pi\tau) = 1/(2\pi \times \qty{0.12}{s}) = \qty{1.3}{Hz}$.
 
-(d) No clock can follow $\qty{e-24}{s}$, but a width of $\qty{117}{MeV}$ is easy to see. For the muon it is the other way round: microseconds are long for a clock, and nobody can see a width of $\qty{e-10}{eV}$ in $\qty{105.7}{MeV}$. The lifetime of 0.12 s is easy for a clock too. The width of 1.3 Hz is hard to see, though the best lasers are sharp enough.
+(d) No clock can follow $\qty{5.6e-24}{s}$, but a width of $\qty{117}{MeV}$ is easy to see. For the muon it is the other way round: microseconds are long for a clock, and nobody can see a width of $\qty{3.0e-10}{eV}$ in $\qty{105.7}{MeV}$. The lifetime of 0.12 s is easy for a clock too. The width of 1.3 Hz is hard to see, though the best lasers are sharp enough.
 :::
 
 ::: answer exr:cmt-line-shape

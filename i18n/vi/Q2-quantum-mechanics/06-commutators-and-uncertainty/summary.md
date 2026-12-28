@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/summary.md
-source_hash: "7dedf22e"
+source_hash: "854e9865"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,9 +53,11 @@ reviewed_by: ""
 | $\varphi$ | góc giữa hai thành phần của một photon | @sec:cmt-robertson |
 | $\gamma$ | thừa số giữa hai phần vuông góc, khi ở giới hạn | @sec:cmt-least |
 | $\hat{x}_t$, $\hat{p}_t$ | toán tử của vị trí và của động lượng tại thời điểm $t$ | @sec:cmt-least |
+| $\hat{A}_t$ | toán tử của đại lượng $A$ tại thời điểm $t$ | @sec:cmt-conserved |
 | $\hat{S}_x$, $\hat{S}_y$, $\hat{S}_z$ | các thành phần của một spin | @sec:cmt-least |
 | $w$ | bề rộng của vệt ở nửa chiều cao | @sec:cmt-least |
 | $\hat{T}$ | toán tử của thời gian, một thứ không tồn tại | @sec:cmt-energy-time |
 | $t_A$ | thời gian để $\langle A\rangle$ dời đi một độ tản | @sec:cmt-energy-time |
-| $\Gamma$, $\tau$ | bề rộng của vạch ở nửa chiều cao, và thời gian sống | @sec:cmt-energy-time |
+| $\Gamma$ | bề rộng toàn phần của vạch ở nửa chiều cao | @sec:cmt-energy-time |
+| $\tau$ | thời gian sống của một mức | @sec:cmt-energy-time |
 | $W$, $S$, $q$ | bề rộng của chùm, cái bóng của nó, và phần còn lại | @sec:cmt-molecules-lab |

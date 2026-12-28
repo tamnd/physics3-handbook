@@ -9,7 +9,7 @@ Measurements do change states. But the proof in @sec:cmt-robertson has no measur
 :::
 
 ::: misconception mis:cmt-one-error ($\Delta x$ is the error of a single measurement)
-A single measurement of the place can be as exact as your instrument allows. $\Delta x$ is the scatter of many exact results, from many copies of the same state. A better instrument does not make it smaller. The photon at $30°$ gives a clean $+1$ or $-1$ each time, and yet its spread is not zero (@fig:cmt-spread).
+A single measurement of the place can be as exact as your instrument allows. $\Delta x$ is the scatter of many exact results, from many copies of the same state. A better instrument does not make it smaller. The photon at $30°$ gives a clean $+1$ or $-1$ each time, and yet its spread is not zero (@fig:cmt-spread in @sec:cmt-robertson).
 :::
 
 ::: misconception mis:cmt-never-both (Two quantities that do not commute are never sharp together)
@@ -21,7 +21,7 @@ This number belongs to pairs like $x$ and $p$ only. In general the limit is half
 :::
 
 ::: misconception mis:cmt-borrow (A particle may borrow energy if it gives it back quickly)
-There is no bank. $\hat{H}$ commutes with itself, so every energy keeps its probability at every moment (@eq:cmt-rate). People say it about tunnelling: the particle borrows the energy for the wall. But its energy is the same before, in and behind the wall. Its wave is not zero in the wall, and it needs no loan for that. The time in @eq:cmt-energy-time tells how fast things change, and not for how long a law may be broken.
+There is no bank. $\hat{H}$ commutes with itself, so every energy keeps its probability at every moment (@sec:cmt-conserved). People say it about tunnelling: the particle borrows the energy for the wall. But its energy is the same before, in and behind the wall. Its wave is not zero in the wall, and it needs no loan for that. The time in @eq:cmt-energy-time tells how fast things change, and not for how long a law may be broken.
 :::
 
 ::: misconception mis:cmt-same (If two quantities commute, they are the same thing or one causes the other)
@@ -29,5 +29,5 @@ The place along $x$ and the momentum along $y$ commute, and they have nothing to
 :::
 
 ::: misconception mis:cmt-small-only (The relation holds only for small things)
-It has no size in it. C70 is built from 70 carbon atoms. Still its beam gets wider when you close the slit (@fig:cmt-opening). For a grain of dust the limit holds too. But $\hbar/2m$ is so small there that you do not notice it (@tbl:wfn-doubling).
+It has no size in it. C70 is built from 70 carbon atoms. Still its beam gets wider when you close the slit, and you can check it in @lab:cmt-molecules. For a grain of dust the limit holds too. But $\hbar/2m$ is so small there that you do not notice it (@tbl:wfn-doubling).
 :::
