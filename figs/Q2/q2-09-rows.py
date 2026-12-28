@@ -17,7 +17,7 @@ ALT = ("Four rows of boxes, each with an arrow, and a bar with a number behind e
        "50, then down, 25.")
 
 
-@figure("q2-09-rows", size=(FULL, 4.0), alt=ALT)
+@figure("q2-09-rows", size=(FULL, 3.6), alt=ALT)
 def rows(c):
     for j, angles in enumerate(ROWS):
         y = -1.95 * j

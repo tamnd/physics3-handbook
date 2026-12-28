@@ -28,7 +28,7 @@ ALT = ("The same apparatus three times. A beam enters a box marked x and leaves 
        "open, and the bars are 100 and 0. Picture c: a small detector stands beside the lower beam, and the bars are 50 and 50.")
 
 
-@figure("q2-09-joined", size=(FULL, 4.2), panels=3, cols=1, alt=ALT)
+@figure("q2-09-joined", size=(FULL, 3.6), panels=3, cols=1, alt=ALT)
 def joined(*panels):
     names = ("one beam blocked", "both beams open", "both open, with a detector")
     for k, (c, name, show) in enumerate(zip(panels, names, SHOW)):
