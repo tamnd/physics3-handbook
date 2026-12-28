@@ -50,7 +50,7 @@ assert abs(triangle(0) - 3.0) < 1e-9 and abs(triangle(0.005) - 2.0) < 1e-9
 @figure("e2-05-integrator-wave", size=(FULL, 2.4), panels=2, alt=ALT)
 def integrator_wave(a, b):
     # (a) the square wave above and the triangle below, against the time in ms
-    top = ph.Frame(a, (0, 20), (-0.3, 0.3), box=(0, 1.3, 2.0, 1.9))
+    top = ph.Frame(a, (0, 20), (-0.3, 0.3), box=(0, 1.38, 2.0, 1.9))
     top.axes("", r"v_\mathrm{in}", "", "V", xticks=[0, 10, 20], xticklabels=["", "", ""], yticks=[-0.2, 0, 0.2],
              yticklabels=["-0.2", "0", "0.2"], grid=False, xat=0)
     xs, ys = [], []
@@ -61,7 +61,7 @@ def integrator_wave(a, b):
     top.curve((xs, ys), color="ink")
     for k in range(1, 4):
         a.path([top(5 * k, -V_SQ), top(5 * k, V_SQ)], color="ink", width=style.CURVE)
-    bot = ph.Frame(a, (0, 20), (1.8, 3.2), box=(0, 0, 2.0, 1.05))
+    bot = ph.Frame(a, (0, 20), (1.8, 3.2), box=(0, 0, 2.0, 0.95))
     bot.axes("t", r"v_\mathrm{out}", "ms", "V", xticks=[0, 10, 20], yticks=[2.0, 2.5, 3.0],
              yticklabels=["2.0", "2.5", "3.0"], grid=False)
     a.path([bot(0, V_REF), bot(20, V_REF)], color="ink", width=style.CTRL, dash="dashed")

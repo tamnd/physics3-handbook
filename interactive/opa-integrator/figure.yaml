@@ -59,8 +59,8 @@ say:
     en: "The output ramps at {slope} V/s and swings {pp} V about {mid} V, {pct} % of the ideal triangle: the circuit integrates."
     vi: "Đầu ra dốc {slope} V/s và dao động {pp} V quanh {mid} V, bằng {pct} % tam giác lí tưởng: mạch đang tích phân."
   leak:
-    en: "The swing is {pp} V, only {pct} % of the ideal triangle. At this low frequency the current leaks through R<sub>p</sub>, and the ramps bend."
-    vi: "Biên độ dao động là {pp} V, chỉ bằng {pct} % tam giác lí tưởng. Ở tần số thấp như vậy, dòng điện rò qua R<sub>p</sub> và các đoạn dốc bị cong."
+    en: "The swing is {pp} V, only {pct} % of the ideal triangle. At this low frequency the current leaks through the resistor across the capacitor, and the ramps bend."
+    vi: "Đầu ra dao động {pp} V từ đỉnh tới đỉnh, chỉ bằng {pct} % tam giác lí tưởng. Ở tần số thấp như vậy, dòng điện rò qua điện trở mắc song song với tụ điện và các đoạn dốc bị cong."
   clip:
     en: "The triangle would run past a supply. The output stops 25 mV from it, so the shape is lost: lower the input or raise the frequency."
     vi: "Tam giác sẽ vượt quá một trong hai nguồn. Đầu ra dừng cách nguồn 25 mV nên mất dạng: hãy giảm đầu vào hoặc tăng tần số."

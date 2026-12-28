@@ -59,15 +59,25 @@ phbFigure("opa-gbw", (function () {
       }
       out.push(tx("lab", X0 - 6, Y1 - 10, "|" + it("G") + "|", "start"));
       out.push(tx("lab", X1 + 8, Y0 + 32, it("f") + " (Hz)", "end"));
-      // the open loop, thick, and the closed loop
-      var po = [], pc = [];
-      for (k = 0; k <= 280; k++) {
-        var lg = 7 * k / 280, fr = Math.pow(10, lg), a = aol(fr, gbw);
-        po.push(f(X(lg)) + "," + f(Y(Math.max(-1, Math.log10(Math.sqrt(a.re * a.re + a.im * a.im))))));
-        pc.push(f(X(lg)) + "," + f(Y(Math.max(-1, Math.log10(closed(fr, gbw, g))))));
+      // the open loop in ink and the closed loop in the accent colour; each ends where it leaves the picture at the
+      // bottom (|G| = 0.1), at the point found between the last two samples, so that no curve runs along the axis
+      function trace(gain) {
+        var pts = [], lg0 = 0, y0 = Math.log10(gain(1));
+        for (var i = 0; i <= 280; i++) {
+          var lg = 7 * i / 280, y = Math.log10(gain(Math.pow(10, lg)));
+          if (y < -1) {
+            if (i > 0) { pts.push(f(X(lg0 + (lg - lg0) * (y0 + 1) / (y0 - y))) + "," + f(Y(-1))); }
+            break;
+          }
+          pts.push(f(X(lg)) + "," + f(Y(y)));
+          lg0 = lg; y0 = y;
+        }
+        return pts.join(" ");
       }
-      out.push('<polyline class="path" points="' + po.join(" ") + '"/>');
-      out.push('<polyline class="path a" points="' + pc.join(" ") + '"/>');
+      var po = trace(function (fr) { var a = aol(fr, gbw); return Math.sqrt(a.re * a.re + a.im * a.im); });
+      var pc = trace(function (fr) { return closed(fr, gbw, g); });
+      out.push('<polyline class="line" points="' + po + '"/>');
+      out.push('<polyline class="path" points="' + pc + '"/>');
       out.push(tx("lab", X(0.6), Y(Math.log10(A0)) - 6, it("A") + sub("0", ""), "start"));
       // the corner, and the point read at the chosen frequency
       var lc = Math.log10(gbw / g);
@@ -77,7 +87,7 @@ phbFigure("opa-gbw", (function () {
       // the point read at the chosen frequency; its value stands in the empty top right corner, above the open loop
       var px = X(v.lgf), py = Y(Math.log10(m.Gf));
       out.push(ln("alt", px, Y0, px, Y1));
-      out.push(circ("dot-a", px, py, 3.6));
+      if (m.Gf >= 0.1) { out.push(circ("dot-a", px, py, 3.6)); }   // below 0.1 the point is out of the picture
       out.push(tx("lab a", X1 + 8, Y1 - 10, "|" + it("G") + "| = " + t.num(m.Gf, m.Gf < 10 ? 2 : 1), "end"));
       return out.join("");
     },

@@ -70,11 +70,11 @@ def active_filters(a, b):
     b.label((0.0, yp), r"v_\mathrm{in}", pos="above", size="footnotesize", gap=4)
     ph.wire(b, [(0.0, yp), (0.1, yp)])
     ph.resistor(b, (0.1, yp), (0.6, yp), r"R_1", size=0.4, side=-1)
-    xm, xp, xo = 0.75, 1.32, 2.75
+    xm, xp, xo = 0.75, 1.16, 2.75
     ph.wire(b, [(0.6, yp), (0.85, yp)])
     ph.junction(b, (xm, yp))
-    ph.resistor(b, (0.85, yp), (1.2, yp), r"R_2", size=0.3, side=-1)
-    ph.wire(b, [(1.2, yp), q["+"]])
+    ph.resistor(b, (0.85, yp), (1.08, yp), r"R_2", size=0.23, side=-1)
+    ph.wire(b, [(1.08, yp), q["+"]])
     ph.junction(b, (xp, yp))
     # C_1 over the top, from the middle node to the output
     yc = 1.55
@@ -86,7 +86,7 @@ def active_filters(a, b):
     ph.capacitor(b, (xp, 0.62), (xp, 0.32), r"C_2", side=-1)
     ground(b, (xp, 0.32))
     # the follower: the output back to the minus input, below the op-amp
-    xf, yf = 1.5, 0.12
+    xf, yf = 1.56, 0.12
     ph.wire(b, [q["-"], (xf, ym), (xf, yf), (xo, yf), (xo, 0.75)])
     ph.wire(b, [q["out"], (3.0, 0.75)])
     ph.junction(b, (xo, 0.75))

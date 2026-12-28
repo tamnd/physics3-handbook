@@ -17,7 +17,7 @@ from phb.figlib import physics as ph
 R, C, R_P = 100e3, 100e-9, 1e6
 assert abs(R * C - 10e-3) < 1e-12 and abs(1 / (2 * math.pi * R_P * C) - 1.59) < 0.01
 
-ALT = ("A circuit. On the left, a terminal marked pin 8 feeds a resistor of 100 kilohms into pin 2, the minus input "
+ALT = ("A circuit. On the left, a terminal marked board pin 8 feeds a resistor of 100 kilohms into pin 2, the minus input "
        "of an op-amp. From that node a capacitor of 100 nanofarads, and above it a resistor of 1 megohm, run over "
        "the top of the op-amp to its output, pin 1, which goes on to a terminal marked A0. Below, two resistors of "
        "10 kilohms in series run from a terminal marked 5V down to the ground, with a capacitor of 100 nanofarads "
@@ -31,7 +31,7 @@ def lab_setup(c):
     ym, yp = p["-"][1], p["+"][1]
     xn, xo = 1.75, 3.5
     terminal(c, (0.0, ym))
-    c.label((0.0, ym), r"\mathrm{pin}\ 8", pos="left", size="footnotesize", gap=4)
+    c.label((0.0, ym), r"\mathrm{board\ pin}\ 8", pos="left", size="footnotesize", gap=4)
     ph.wire(c, [(0.0, ym), (0.3, ym)])
     ph.resistor(c, (0.3, ym), (1.3, ym), r"100\ \mathrm{k}\Omega", size=0.55, side=1)
     ph.wire(c, [(1.3, ym), p["-"]])
@@ -54,7 +54,7 @@ def lab_setup(c):
     c.label(p["+"], "3", pos="below left", size="scriptsize", gap=1)
     c.label(p["out"], "1", pos="below", size="scriptsize", gap=2)
     # the supply of the chip
-    c.label(p["top"], r"8:\ 5\mathrm{V}", pos="right", size="scriptsize", gap=2)
+    c.label(p["top"], r"8,\ \mathrm{to}\ 5\mathrm{V}", pos="right", size="scriptsize", gap=2)
     c.label(p["bot"], "4", pos="right", size="scriptsize", gap=3)
     ground(c, p["bot"])
     # the divider and its capacitor

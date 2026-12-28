@@ -40,7 +40,7 @@ readout:
       en: "Frequency, <var>f</var>"
       vi: "Tần số, <var>f</var>"
     unit: "kHz"
-    digits: 2
+    digits: 3
   - key: Gf
     label:
       en: "Closed-loop gain at <var>f</var>, |<var>G</var>|"
