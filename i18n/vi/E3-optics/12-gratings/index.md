@@ -1,7 +1,7 @@
 ---
 title: Cách tử và quang phổ học
 source: content/E3-optics/12-gratings/index.md
-source_hash: "1c272f1f"
+source_hash: "6af4462a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ngọn đèn đường kiểu cũ dùng hơi natri áp suất thấp cho ánh s�
 
 A1 và Q1 đều đã làm một kính quang phổ từ một mảnh đĩa DVD, một chiếc hộp và một điện thoại. Cả hai đều thấy rằng kính làm nhòe mỗi vạch trên khoảng \qty{1}{nm}, nên hai vạch D nhập làm một (@sec:spc-dvd-lab). Chương 11 đã tìm ra rằng $N$ khe cho các bậc sắc nét, với độ rộng giảm theo $1/N$ (@eq:fop-n-slits). Độ rộng vạch trong máy quang phổ do đâu mà có, và chiếc kính DVD gắn điện thoại có tách được hai vạch D không?
 
-Chương này trả lời bằng cách tử. Trước hết chương tìm hướng đi của các bậc, với góc tới bất kì, cho cách tử truyền qua hay phản xạ (@sec:grt-equation). Tiếp theo chương hỏi hai màu rơi cách nhau bao xa, và mỗi bậc rộng bao nhiêu. Tỉ số của hai đại lượng này cho năng suất phân giải $mN$, còn sự chồng bậc cho khoảng phổ tự do (@sec:grt-resolving). Sau đó chương coi các rãnh ghi của đĩa CD và đĩa DVD là những cách tử. Một bút laser và một tấm bìa đo được bước rãnh của chúng (@sec:grt-cd-dvd). Tiếp đó chương dựng một máy quang phổ từ một khe, một cách tử và một máy ảnh. Chương đổi các điểm ảnh thành bước sóng nhờ **hiệu chuẩn máy quang phổ** trên các vạch đã biết bước sóng. Rồi chương đọc các vạch của các loại đèn và các vạch tối của Mặt Trời, đối chiếu với bảng của NIST. Một bài thực hành dựng máy quang phổ từ đĩa DVD và tách được hai vạch D.
+Chương này trả lời bằng cách tử. Trước hết chương tìm hướng đi của các bậc, với góc tới bất kì, cho cách tử truyền qua hay phản xạ (@sec:grt-equation). Tiếp theo chương hỏi hai màu rơi cách nhau bao xa, và mỗi bậc rộng bao nhiêu. Tỉ số của hai đại lượng này cho năng suất phân giải $mN$, còn sự chồng bậc cho khoảng phổ tự do (@sec:grt-resolving). Sau đó chương coi các rãnh ghi của đĩa CD và đĩa DVD là những cách tử. Một bút laser và một tấm bìa đo được bước rãnh của chúng (@sec:grt-cd-dvd). Tiếp đó chương dựng một máy quang phổ từ một khe, một cách tử và một camera. Chương đổi các điểm ảnh thành bước sóng nhờ **hiệu chuẩn máy quang phổ** trên các vạch đã biết bước sóng (@sec:grt-spectrometer). Rồi chương đọc các vạch của các loại đèn và các vạch tối của Mặt Trời, đối chiếu với bảng của NIST (@sec:grt-lines). Một bài thực hành dựng máy quang phổ từ đĩa DVD và tách được hai vạch D (@sec:grt-dvd-lab). Chương khép lại với năm quan niệm sai thường gặp (@sec:grt-misconceptions).
 
 ## Mục tiêu
 
@@ -42,7 +42,7 @@ Chương này dùng các phasor của Chương 7, khe và tiêu chuẩn Rayleigh
 ## Dự đoán
 
 ::: figure fig:grt-predict {fig=e3-12-predict width=0.8}
-Một máy quang phổ cách tử nhìn vào đèn natri. Khi toàn bộ cách tử được chiếu sáng, máy cho thấy hai vạch D thành hai đỉnh, với một chỗ trũng giữa chúng. Một tấm bìa có thể trượt ngang qua cách tử và che một phần các vạch của nó.
+Một máy quang phổ cách tử nhìn vào đèn natri. Khi toàn bộ cách tử được chiếu sáng, máy cho thấy hai vạch D thành hai đỉnh, với một chỗ lõm giữa chúng. Một tấm bìa có thể trượt ngang qua cách tử và che một phần các vạch của nó.
 :::
 
 Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho câu hỏi về @fig:grt-predict. Bạn trượt tấm bìa cho tới khi nó che một nửa số vạch của cách tử. Hai đỉnh tách xa nhau hơn, giữ nguyên chỗ nhưng mờ đi, hay nhập làm một? Hãy nghĩ thêm về điều xảy ra khi bạn dùng một cách tử cùng bề rộng nhưng có số vạch trên milimét gấp đôi. @sec:grt-resolving cho câu trả lời.
