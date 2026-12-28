@@ -4707,6 +4707,76 @@
   dim: L
   unit: m
   home: E3/11-fourier-optics
+- symbol: 'x'
+  name: place on the screen of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f_1'
+  name: focal length of the first lens of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f_2'
+  name: focal length of the second lens of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 't_\mathrm{F}'
+  name: transmission of a card in the Fourier plane
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'f_\mathrm{c}'
+  name: cut-off spatial frequency
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: '\mathrm{NA}'
+  name: numerical aperture of an objective
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: '\alpha'
+  name: half-angle of the cone of an objective
+  dim: 1
+  unit: rad
+  home: E3/11-fourier-optics
+- symbol: 'd_\mathrm{min}'
+  name: finest period that an objective shows
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\mathcal{V}'
+  name: contrast of a pattern of bars
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'I_\mathrm{max}'
+  name: largest irradiance of a pattern of bars
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'I_\mathrm{min}'
+  name: smallest irradiance of a pattern of bars
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'M'
+  name: modulation transfer function
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: '\Delta\rho'
+  name: distance between two points of the pupil of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'p'
+  name: value of a pixel
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
 
 # A1 Astronomy
 

@@ -71,3 +71,65 @@ A laser beam of \qty{1064}{nm} with the radius $w = \qty{1.0}{mm}$ passes a lens
 ::: exercise exr:fop-random-holes {level=3 kind=derivation}
 A card has $N$ equal round holes at random places $x_n$ along a line. (a) Write the card as one hole convolved with $N$ spikes, and show that $|H|^2 = N + \sum_{n \ne m} e^{i2\pi f_x(x_n - x_m)}$. (b) Explain why, away from the centre of the pattern, the second sum is close to zero on average. (c) Show that the pattern is then $N$ times the Airy pattern of one hole. (d) A glass plate dusted with many equal round grains is held in front of a lamp. Use Babinet's principle (@sec:dif-babinet) to explain why the lamp shows coloured rings around it.
 :::
+
+## The 4f system
+
+::: exercise exr:fop-4f-magnification {level=1 kind=computation}
+A 4f system has $f_1 = \qty{50}{mm}$ and $f_2 = \qty{150}{mm}$, in red light of \qty{650}{nm}. A mesh with lines \qty{0.10}{mm} apart stands in the front focal plane of the first lens. (a) How far apart are the dots in the Fourier plane? (b) How far apart are the lines of the image, and which way up is the image? (c) Swap the two lenses, and answer (a) and (b) again.
+:::
+
+::: exercise exr:fop-slot-rotate {level=2 kind=derivation}
+The mesh of @fig:fop-opening stands in a 4f system with two lenses of \qty{200}{mm}. A slot along a diagonal of the Fourier plane lets through only the dots with $m = n$ (@fig:fop-exr-slot). (a) Which spatial frequencies $(f_x, f_y)$ get through? (b) Show that the field of the image depends only on $x + y$. Explain why the image is a set of lines at right angles to the slot. (c) Find the distance between the lines.
+
+::: figure fig:fop-exr-slot {fig=e3-11-exr-slot width=0.75}
+The Fourier plane of the mesh, with a slot along a diagonal. Only the dots inside the slot get through.
+:::
+:::
+
+::: exercise exr:fop-pinhole-size {level=2 kind=computation}
+A green laser of \qty{532}{nm} has a beam of radius $w = \qty{1.0}{mm}$. A lens of focal length \qty{25}{mm} focuses it onto a pinhole. (a) Find the radius of the spot. (b) Find the diameter of the pinhole that passes 99 percent of the beam. (c) A pinhole twice as wide passes a little more light. What does it let through that the smaller one stops?
+:::
+
+::: exercise exr:fop-dark-ground {level=3 kind=derivation}
+A grating has the transmission $t = \frac{1}{2} + \frac{1}{2}\cos(2\pi x'/d)$. It stands in a 4f system with two equal lenses, and a small stop blocks the middle dot (@fig:fop-exr-dark-ground). (a) Write the field of the image without the stop, and with it. (b) Show that with the stop the image has bright lines with the period $d/2$. (c) Is the image bright or dark where the grating is clear, and where it is opaque?
+
+::: figure fig:fop-exr-dark-ground {fig=e3-11-exr-dark-ground width=0.75}
+(a) A grating whose transmission varies as a cosine. (b) Its three dots in the Fourier plane, with a small stop on the middle one.
+:::
+:::
+
+::: exercise exr:fop-phase-contrast {level=3 kind=derivation}
+A living cell in water is almost clear. It delays the light by a small phase $\phi(x')$, counted from the water around it, so that $t = e^{i\phi}$ with $|\phi| \ll 1$. (a) Use $e^{iu} \approx 1 + iu$, and show that the image in a 4f system has an irradiance close to the same value everywhere. (b) The water fills most of the view, so the middle dot carries the term 1. A thin plate in the Fourier plane delays only the middle dot by a quarter of a wave, which multiplies it by $i$. Show that the irradiance of the image becomes about $1 + 2\phi$. (c) A cell delays the light by 0.10 rad more than the water. Find its contrast against the water: the difference of the two irradiances, divided by that of the water.
+:::
+
+## Imaging as filtering
+
+::: exercise exr:fop-oil-objective {level=1 kind=computation}
+An oil objective has $\mathrm{NA} = 1.40$, and the light is blue, at \qty{450}{nm}. (a) Find the finest period that it shows in light along the axis. (b) Find it for oblique light. (c) Which of two gratings, with periods of 200 and \qty{150}{nm}, shows in oblique light?
+:::
+
+::: exercise exr:fop-empty-magnification {level=2 kind=context}
+A school microscope has an objective with $\mathrm{NA} = 0.25$, and its condenser fills the cone of the objective. The light is green, at \qty{550}{nm}. (a) Find the finest period that the image can show. (b) The eye sees bars \qty{0.15}{mm} apart at \qty{25}{cm} with ease. Find the magnification that makes the finest period that wide. (c) A student swaps the eyepiece of $10\times$ for one of $25\times$, with an objective of $10\times$. The magnification grows from 100 to 250. What does the student gain, and what not?
+:::
+
+::: exercise exr:fop-mtf-values {level=1 kind=computation}
+Use @eq:fop-mtf, or read @fig:fop-exr-mtf. A lens with no faults is used in green light of \qty{550}{nm}. (a) Find the contrast that it passes for bars of \qty{200}{mm^{-1}}, at f/2.8, f/5.6 and f/11. (b) A photographer wants the contrast at \qty{200}{mm^{-1}} to stay above 0.5. Find the largest f-number that allows it.
+
+::: figure fig:fop-exr-mtf {fig=e3-11-exr-mtf width=0.75}
+The transfer function of a round pupil with no faults, against $f_x/f_\mathrm{c}$.
+:::
+:::
+
+::: exercise exr:fop-coherent-cutoff {level=2 kind=derivation}
+A lens of diameter $D$ and focal length $f$ images an object lit by a laser along the axis. (a) Treat the rim of the lens as the iris of a 4f system. Use @eq:fop-lowpass to show that the image keeps the spatial frequencies up to $D/(2\lambda f)$. (b) Compare with @eq:fop-mtf-cutoff for the light of a lamp. Explain the factor 2 with the pairs of waves of @sec:fop-imaging. (c) Find both cut-offs for a lens at f/1.8, in light of \qty{550}{nm}.
+:::
+
+## The lab
+
+::: exercise exr:fop-lab-gamma {level=1 kind=computation}
+A phone stores the centre of a pattern as the pixel value 255, and the top of a band as 64. The dark value is close to 0. (a) Find the irradiance of the band as a fraction of the centre, with $(p/255)^{2.2}$. (b) What fraction would you report without the conversion? (c) Which band of the pattern of a slit could it be?
+:::
+
+::: exercise exr:fop-lab-mesh {level=2 kind=context}
+In the lab, the gauze has openings \qty{0.25}{mm} apart, and it sits against reading glasses with $f = \qty{0.50}{m}$. The beam of \qty{650}{nm} has the radius \qty{0.5}{mm}. (a) Two strips of paper in the focal plane leave a slot \qty{0.6}{mm} wide along the middle row of dots. Check that the slot passes that row and no other. (b) Beyond the focal plane the light spreads again. On a wall \qty{2.0}{m} beyond it, the patch of light shows the gauze, enlarged $2.0/0.50 = 4$ times. Find the distance between the lines of the patch without the slot. (c) Predict what the slot does to the patch.
+:::

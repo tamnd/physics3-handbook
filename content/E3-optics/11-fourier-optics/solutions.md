@@ -33,6 +33,20 @@ title: Solutions
 4. Each dot is spread into the transform of the beam. A wider beam has a narrower transform, so the dots are sharper. In the language of @eq:fop-n-slits, a wider beam lights more slits, and the dots have the width $1/(Nd)$.
 :::
 
+::: answer chk:fop-4f
+1. By @eq:fop-4f-image, at $x = -(f_2/f_1)x' = -\qty{2.0}{mm}$, which is \qty{2.0}{mm} below the axis. With the lens of \qty{100}{mm}, $f_2/f_1 = 0.5$, and the image point lies \qty{1.0}{mm} below the axis.
+2. A slot upright along the column of dots with $f_x = 0$. It passes the frequencies along $y$ only, so the image keeps the horizontal lines.
+3. $f_\mathrm{c} = D/(2\lambda f_1) = 1.0 \times 10^{-3}/(2 \times 650 \times 10^{-9} \times 0.200) = \qty{3.8e3}{m^{-1}}$, or \qty{3.8}{mm^{-1}}. The finest period is $1/f_\mathrm{c} = \qty{0.26}{mm}$.
+4. The beam is smooth, so its light lands in a small spot on the axis, inside the pinhole. A ripple is fine detail with a high spatial frequency, so its light lands far from the axis, on the card.
+:::
+
+::: answer chk:fop-imaging
+1. By @eq:fop-abbe-oblique, $d_\mathrm{min} = 550\,\mathrm{nm}/(2 \times 1.25) = \qty{220}{nm}$.
+2. Its first orders leave at $n\sin\theta = \lambda/d$, which is larger than $\mathrm{NA}$. They miss the objective, and order 0 alone is a plane wave, which lights the image evenly.
+3. $f_\mathrm{c} = 1/(\lambda N) = 1/(550 \times 10^{-9}\,\mathrm{m} \times 4) = \qty{4.5e5}{m^{-1}}$, or \qty{455}{mm^{-1}}.
+4. The lens multiplies the contrast by $M = 0.6$, so the bars come out with the contrast $0.5 \times 0.6 = 0.3$.
+:::
+
 ## The far field as a transform
 
 ::: answer exr:fop-frequencies
@@ -195,4 +209,148 @@ In (b), find where the numerator of @eq:fop-n-slits is zero but the denominator 
 
 ::: hint exr:fop-random-holes
 Write $|H|^2$ as $H$ times its complex conjugate, and sort the terms of the double sum into those with $n = m$ and the rest.
+:::
+
+## The 4f system
+
+::: answer exr:fop-4f-magnification
+(a) \qty{0.325}{mm}. (b) \qty{0.30}{mm}, upside down. (c) \qty{0.975}{mm}, and lines \qty{0.033}{mm} apart, upside down.
+:::
+
+::: solution exr:fop-4f-magnification
+(a) By @eq:fop-scale the dots lie $\lambda f_1/d = 650 \times 10^{-9} \times 0.050/(1.0 \times 10^{-4}) = 3.25 \times 10^{-4}$ m apart, which is \qty{0.325}{mm}.
+
+(b) By @eq:fop-4f-image the image is $f_2/f_1 = 3$ times as large, so its lines lie \qty{0.30}{mm} apart. The minus sign of @eq:fop-4f-image turns the image upside down.
+
+(c) Now the first lens has \qty{150}{mm}, and the dots lie three times further apart, \qty{0.975}{mm}. The image is $50/150 = 1/3$ as large, with lines \qty{0.033}{mm} apart. It is still upside down.
+:::
+
+::: answer exr:fop-slot-rotate
+(a) $f_x = f_y = m/d$. (c) $d/\sqrt{2} = \qty{0.071}{mm}$.
+:::
+
+::: solution exr:fop-slot-rotate
+(a) The dot $(m, n)$ lies at $f_x = m/d$, $f_y = n/d$. The slot passes the dots with $n = m$, so $f_x = f_y = m/d$.
+
+(b) By @eq:fop-filter, each passed dot adds a term with $e^{i2\pi(f_x x + f_y y)f_1/f_2}$. With $f_x = f_y = m/d$ and equal lenses, this is $e^{i2\pi m(x + y)/d}$. Every term depends on $x$ and $y$ only through $x + y$. So the image is the same along each line $x + y = $ constant. These lines run at right angles to the diagonal of the slot.
+
+(c) Across the lines, along the diagonal, let $u = (x + y)/\sqrt{2}$ be the distance. The term $m = 1$ is $e^{i2\pi\sqrt{2}\,u/d}$, which repeats when $u$ grows by $d/\sqrt{2}$. So the lines lie $\qty{0.10}{mm}/\sqrt{2} = \qty{0.071}{mm}$ apart.
+:::
+
+::: hint exr:fop-slot-rotate
+In (c), write $x + y$ as $\sqrt{2}$ times the distance along the diagonal.
+:::
+
+::: answer exr:fop-pinhole-size
+(a) \qty{4.2}{\micro m}. (b) About \qty{13}{\micro m}. (c) Ripples with periods between about 1 and \qty{2}{mm}.
+:::
+
+::: solution exr:fop-pinhole-size
+(a) By @eq:fop-beam-spot, $X_w = 532 \times 10^{-9} \times 0.025/(\pi \times 1.0 \times 10^{-3}) = 4.2 \times 10^{-6}$ m.
+
+(b) The pinhole of radius $r$ passes $1 - e^{-2r^2/X_w^2}$ of the beam, as in @ex:fop-pinhole. For 0.99, $e^{-2r^2/X_w^2} = 0.01$, so $2r^2/X_w^2 = \ln 100 = 4.6$. Then $r = 1.52\,X_w = \qty{6.4}{\micro m}$, and the diameter is about \qty{13}{\micro m}.
+
+(c) The pinhole passes the frequencies up to $r/(\lambda f) = 6.4 \times 10^{-6}/(532 \times 10^{-9} \times 0.025) = \qty{480}{m^{-1}}$, which is a period of \qty{2.1}{mm}. A pinhole twice as wide passes up to twice that frequency. It lets through the ripples with periods between about 1.0 and \qty{2.1}{mm}, which the smaller one stops.
+:::
+
+::: answer exr:fop-dark-ground
+(b) $I \propto \frac{1}{8}[1 + \cos(4\pi x/d)]$. (c) Bright in both places.
+:::
+
+::: solution exr:fop-dark-ground
+(a) Write $t = \frac{1}{2} + \frac{1}{4}e^{i2\pi x'/d} + \frac{1}{4}e^{-i2\pi x'/d}$. The middle dot carries the term $\frac{1}{2}$, and the side dots the other two. With equal lenses and no stop, @eq:fop-4f-image gives the field $t(-x) = \frac{1}{2} + \frac{1}{2}\cos(2\pi x/d)$. With the stop, the term $\frac{1}{2}$ is gone, and the field is $\frac{1}{2}\cos(2\pi x/d)$.
+
+(b) The irradiance is the square, $\frac{1}{4}\cos^2(2\pi x/d) = \frac{1}{8}[1 + \cos(4\pi x/d)]$. The cosine of $4\pi x/d$ repeats when $x$ grows by $d/2$. So the image has twice as many bright lines as the grating.
+
+(c) Where the grating is clear, $t = 1$ and the field is $\frac{1}{2}$. Where it is opaque, $t = 0$ and the field is $-\frac{1}{2}$. Both give the irradiance $\frac{1}{4}$, so both are bright. The image is dark where $t = \frac{1}{2}$, halfway between.
+:::
+
+::: answer exr:fop-phase-contrast
+(c) About 0.2.
+:::
+
+::: solution exr:fop-phase-contrast
+(a) With $t \approx 1 + i\phi$, the image of a 4f system has the field $1 + i\phi$, upside down. Its irradiance is $|1 + i\phi|^2 = 1 + \phi^2$. Since $|\phi| \ll 1$, this is close to 1 everywhere, and the cell cannot be seen.
+
+(b) The plate multiplies the middle dot, and so the term 1, by $i$. The field becomes $i + i\phi = i(1 + \phi)$. Its irradiance is $(1 + \phi)^2 \approx 1 + 2\phi$. The irradiance now follows the phase.
+
+(c) The water has $\phi = 0$ and the irradiance 1. The cell has $(1 + 0.10)^2 = 1.21$. Its contrast is 0.21, about 0.2, which the eye sees at once. This is the phase contrast microscope of Zernike.
+:::
+
+::: hint exr:fop-phase-contrast
+In (b), multiply only the term 1 by $i$, and leave the term $i\phi$ as it is.
+:::
+
+## Imaging as filtering
+
+::: answer exr:fop-oil-objective
+(a) \qty{321}{nm}. (b) \qty{161}{nm}. (c) The grating of \qty{200}{nm}.
+:::
+
+::: solution exr:fop-oil-objective
+(a) By @eq:fop-abbe-axial, $d_\mathrm{min} = 450\,\mathrm{nm}/1.40 = \qty{321}{nm}$.
+
+(b) By @eq:fop-abbe-oblique, $d_\mathrm{min} = 450\,\mathrm{nm}/2.80 = \qty{161}{nm}$.
+
+(c) The period of \qty{200}{nm} is above \qty{161}{nm}, so its order 1 enters the cone, and its bars show. The period of \qty{150}{nm} is below it, so its image is plain light.
+:::
+
+::: answer exr:fop-empty-magnification
+(a) \qty{1.1}{\micro m}. (b) About 140. (c) Easier viewing, but no finer detail.
+:::
+
+::: solution exr:fop-empty-magnification
+(a) A full condenser gives the limit of oblique light, $d_\mathrm{min} = \lambda/(2\,\mathrm{NA}) = 550\,\mathrm{nm}/0.50 = \qty{1.1}{\micro m}$.
+
+(b) The magnification is $\qty{0.15}{mm}/\qty{1.1}{\micro m} = 136$, about 140.
+
+(c) At 100 times the finest period appears \qty{0.11}{mm} wide, a little small for easy viewing. At 250 times it appears \qty{0.28}{mm} wide, easier to see. But the objective passes the same orders as before, so no finer period appears (@sec:fop-imaging). Far above a few hundred times, the extra size shows nothing new.
+:::
+
+::: answer exr:fop-mtf-values
+(a) 0.61, 0.27 and 0. (b) About f/3.6.
+:::
+
+::: solution exr:fop-mtf-values
+(a) By @eq:fop-mtf-cutoff the cut-offs are $1/(\lambda N) = 649$, 325 and \qty{165}{mm^{-1}}. The bars of \qty{200}{mm^{-1}} lie at $f_x/f_\mathrm{c} = 0.31$ and 0.62, and above the cut-off at f/11. @eq:fop-mtf gives $M = 0.61$ and 0.27, and $M = 0$ at f/11.
+
+(b) @eq:fop-mtf gives $M = 0.5$ at $f_x/f_\mathrm{c} = 0.40$. So the cut-off must be at least $\qty{200}{mm^{-1}}/0.40 = \qty{495}{mm^{-1}}$. Then $N = 1/(\lambda f_\mathrm{c}) = 1/(550 \times 10^{-9}\,\mathrm{m} \times 4.95 \times 10^5\,\mathrm{m^{-1}}) = 3.7$. About f/3.5 is the largest f-number that keeps the contrast above 0.5.
+:::
+
+::: answer exr:fop-coherent-cutoff
+(c) \qty{505}{mm^{-1}} with the laser, and \qty{1010}{mm^{-1}} with a lamp.
+:::
+
+::: solution exr:fop-coherent-cutoff
+(a) The laser light along the axis puts order 0 at the centre of the pupil. A frequency $f_x$ leaves at $\sin\theta = \lambda f_x$, and crosses the plane of the rim at about $\lambda f f_x$ from the centre. It gets through if $\lambda f f_x \le D/2$, which is @eq:fop-lowpass: $f_x \le D/(2\lambda f)$.
+
+(b) In laser light, each frequency must pass together with order 0, which sits at the centre. In the light of a lamp, the two waves of a pair can cross the pupil anywhere, as long as both lie inside it. They can sit on opposite edges, a full diameter apart. So the separation can reach $D$ instead of $D/2$, and the cut-off doubles.
+
+(c) With the laser, $f_\mathrm{c} = 1/(2\lambda N) = 1/(2 \times 550 \times 10^{-9}\,\mathrm{m} \times 1.8) = \qty{505}{mm^{-1}}$. With a lamp, @eq:fop-mtf-cutoff gives twice that, \qty{1010}{mm^{-1}}.
+:::
+
+## The lab
+
+::: answer exr:fop-lab-gamma
+(a) 0.048. (b) 0.25. (c) The first band, with 0.047.
+:::
+
+::: solution exr:fop-lab-gamma
+(a) The irradiance of the band is $(64/255)^{2.2} = 0.251^{2.2} = 0.048$ of the centre.
+
+(b) Without the conversion, $64/255 = 0.25$, five times too large.
+
+(c) The bands of a slit have the tops 0.047, 0.017 and 0.008 (@sec:fop-milestone-lab). A value of 0.048 fits the first band.
+:::
+
+::: answer exr:fop-lab-mesh
+(b) \qty{1.0}{mm}. (c) Only the vertical lines stay, \qty{1.0}{mm} apart.
+:::
+
+::: solution exr:fop-lab-mesh
+(a) The dots lie $\lambda f/d = 650 \times 10^{-9} \times 0.50/(0.25 \times 10^{-3}) = 1.3 \times 10^{-3}$ m apart. Each dot has the radius $\lambda f/(\pi w) = \qty{0.21}{mm}$, by @eq:fop-beam-spot. A slot \qty{0.6}{mm} wide reaches \qty{0.3}{mm} on each side of the middle row. It holds most of the light of that row, and the next rows, \qty{1.3}{mm} away, fall on the paper.
+
+(b) The patch shows the gauze four times as large, so its lines lie $4 \times \qty{0.25}{mm} = \qty{1.0}{mm}$ apart.
+
+(c) The slot passes only the row with $f_y = 0$, as in the opening (@sec:fop-4f). So the patch keeps only the lines that vary along $x$, the vertical ones, still \qty{1.0}{mm} apart. The horizontal lines vanish. Turn the slot upright, and the other lines vanish instead.
 :::
