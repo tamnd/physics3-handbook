@@ -73,3 +73,57 @@ A microscope objective over a point of an object, with oil between the cover gla
 ::: exercise exr:dif-pupil-cones {level=2 kind=context}
 In bright light the pupil of the eye closes to about \qty{2.0}{mm}. The reduced eye has \qty{16.7}{mm} from its lens to the retina, and the cones at the centre of the fovea lie \qty{2.4}{\micro m} apart. Take \qty{550}{nm}. (a) Find the Rayleigh angle of the eye, in minutes of arc, and the radius of the Airy disc on the retina. (b) The finest pattern that the cones report has a period of two cones. Find the pupil whose Airy disc has this radius. (c) Explain why a pupil much wider than this does not let you see finer detail.
 :::
+
+## Hairs and holes
+
+::: exercise exr:dif-wire {level=1 kind=computation}
+A fishing line is taped across the beam of a red laser pointer of \qty{650}{nm} (@fig:dif-exr-wire). On a wall \qty{3.00}{m} away the fourth gaps on the two sides lie \qty{97.5}{mm} apart. Find the thickness of the line, and compare it with the \qty{0.16}{mm} on its spool.
+
+::: figure fig:dif-exr-wire {fig=e3-10-exr-wire width=0.75}
+The pattern of a fishing line on a wall \qty{3.00}{m} away in light of \qty{650}{nm}, computed, with the direct beam in the middle. The gaps of order 4 on the two sides are marked.
+:::
+:::
+
+::: exercise exr:dif-corona {level=2 kind=context}
+A thin cloud of water droplets, all of nearly the same size, drifts in front of the Moon. The Moon then shows a corona, a set of coloured rings close round it (@fig:dif-exr-corona). By Babinet's principle each droplet acts as a round hole of the same diameter $d$. (a) The first dark ring of red light, \qty{650}{nm}, lies $2.0^\circ$ from the middle of the Moon. Find $d$. (b) Find the angle of the first dark ring of blue light, \qty{450}{nm}. (c) Explain why the outer edge of the bright disc round the Moon is red. (d) Explain why a cloud of droplets of many sizes shows no rings.
+
+::: figure fig:dif-exr-corona {fig=e3-10-exr-corona width=0.75}
+The Airy patterns of droplets \qty{22.7}{\micro m} across, in blue, green and red light, against the angle from the middle of the Moon, computed. The dark rings of blue light lie closest to the middle.
+:::
+:::
+
+## Fresnel diffraction
+
+::: exercise exr:dif-zone-count {level=1 kind=computation}
+A round hole \qty{2.0}{mm} across is lit by green light of \qty{550}{nm}. For a point on its axis at \qty{0.50}{m}, \qty{1.0}{m} and \qty{2.0}{m}, find the number of Fresnel zones in the hole and the irradiance relative to the open beam.
+:::
+
+::: exercise exr:dif-pinhole-camera {level=2 kind=context}
+A pinhole camera has a hole of diameter $2b$ and a film \qty{0.20}{m} behind it (@fig:dif-exr-pinhole-camera). Take light of \qty{550}{nm}. (a) Rays from one far point pass through the whole hole. Find the width of the patch that they make on the film. (b) Diffraction spreads the light of the point into an Airy disc. Find its diameter on the film, from @eq:dif-airy-zero. (c) Find the hole for which the two widths are equal, and compare its radius with the first Fresnel zone. (d) Explain why a larger or a smaller hole makes a more blurred picture.
+
+::: figure fig:dif-exr-pinhole-camera {fig=e3-10-exr-pinhole-camera width=0.75}
+The blur of a pinhole camera with the film \qty{0.20}{m} behind the hole, in light of \qty{550}{nm}, against the diameter of the hole. The patch of the rays grows with the hole, and the Airy disc shrinks.
+:::
+:::
+
+::: exercise exr:dif-zone-areas {level=3 kind=derivation}
+The radii of @eq:dif-zone-radii use $r \approx L + \rho^2/(2L)$. (a) Without this step, the $n$-th cut lies where $r = L + n\lambda/2$ exactly. Show that $\rho_n^2 = n\lambda L + n^2\lambda^2/4$. (b) Show that the area of the $n$-th zone is $\pi\lambda L + \pi\lambda^2(2n - 1)/4$. (c) Show that this area divided by the mean distance of the zone from $P$, $L + (2n - 1)\lambda/4$, is $\pi\lambda$ for every zone. (d) Explain what this means for the phasors of the zones, and what then makes the spiral of @fig:dif-zones (b) wind inwards.
+:::
+
+::: exercise exr:dif-poisson-ball {level=2 kind=computation}
+A steel ball \qty{5.0}{mm} across hangs in a wide beam of green light, \qty{532}{nm}, with a screen \qty{1.5}{m} behind it. (a) Find the number of Fresnel zones that the ball covers for the middle of its shadow. (b) Find the radius of the first dark ring round Poisson's spot. (c) Find the width of the zone at the rim of the ball. Is a ball from a bearing round enough?
+:::
+
+::: exercise exr:dif-edge-distance {level=1 kind=computation}
+A razor blade stands in a beam of red light, \qty{650}{nm}. (a) Find the distance of the first fringe from the edge of the shadow on a screen \qty{0.50}{m} behind the blade. (b) How far behind the blade must the screen stand for this distance to be \qty{2.0}{mm}?
+:::
+
+## The lab
+
+::: exercise exr:dif-lab-slit {level=1 kind=computation}
+The slit of @lab:dif-hair-width is made with two sheets of paper as the spacer, so that it is \qty{0.20}{mm} wide. (a) Find the slope of $D_m$ against $m$ on a wall \qty{2.00}{m} away, in light of \qty{650}{nm}. (b) Find the distance to the wall at which the tenth gaps on the two sides lie \qty{0.50}{m} apart.
+:::
+
+::: exercise exr:dif-lab-tan {level=3 kind=derivation}
+The model of @sec:dif-hair-lab takes $\tan\theta \approx \sin\theta$. (a) With $\sin\theta = m\lambda/a$ and $y_m = L\tan\theta$, show that $D_m \approx (2\lambda L/a)\,m\,[1 + (m\lambda/a)^2/2]$ for small angles. (b) Find the order at which this correction reaches 1 percent, for a fibre \qty{30}{\micro m} thick and for a hair \qty{74}{\micro m} thick, in light of \qty{650}{nm}. (c) Say how the fit of a straight line to ten orders is changed by the correction.
+:::
