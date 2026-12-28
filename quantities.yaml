@@ -4477,6 +4477,16 @@
 
 # E3 chapter 11, Fourier optics
 
+- symbol: '\lambda'
+  name: wavelength of the light
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'k'
+  name: wavenumber of the light
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
 - symbol: 't'
   name: transmission of a mask
   dim: 1
@@ -4532,6 +4542,31 @@
   dim: L
   unit: m
   home: E3/11-fourier-optics
+- symbol: '\theta'
+  name: angle of a far point from the axis
+  dim: 1
+  unit: rad
+  home: E3/11-fourier-optics
+- symbol: 'a'
+  name: width of a slit
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'a_x'
+  name: width of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'a_y'
+  name: height of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'D'
+  name: diameter of a round hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
 - symbol: 'x_0'
   name: sideways shift of a mask
   dim: L
@@ -4544,6 +4579,11 @@
   home: E3/11-fourier-optics
 - symbol: 'b'
   name: half-width of a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f'
+  name: focal length of a lens
   dim: L
   unit: m
   home: E3/11-fourier-optics
