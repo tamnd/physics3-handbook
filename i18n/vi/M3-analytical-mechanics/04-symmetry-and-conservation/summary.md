@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/summary.md
-source_hash: "3b3f8abf"
+source_hash: "8c445ee4"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

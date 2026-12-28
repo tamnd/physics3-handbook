@@ -1,7 +1,7 @@
 ---
 title: Không gian theo hướng nào cũng như nhau
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/03-noe-rotations.md
-source_hash: "4a39f0f7"
+source_hash: "345517e8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

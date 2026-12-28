@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cyclic
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/01-noe-cyclic.md
-source_hash: "041555e5"
+source_hash: "db453bc9"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

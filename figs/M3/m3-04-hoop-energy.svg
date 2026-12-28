@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="136.65pt" viewBox="0 0 372.91 136.65">
 <!-- figure m3-04-hoop-energy from figs/M3/m3-04-hoop-energy.py, function hoop_energy; fig:noe-hoop-energy -->
-<metadata id="m3-figure">{"name": "m3-04-hoop-energy", "source": "figs/M3/m3-04-hoop-energy.py", "function": "hoop_energy", "labels": ["fig:noe-hoop-energy"], "sha256": "6005ed813b0eab7562972d40ffbcfa8c8307d177d7214f3f3e42c3c23cb6cc1e", "alt": "Two graphs against the time from 0 to 1.6 seconds. (a) The angle of the bead swings smoothly between 20 and about 79 degrees, about two full swings, around a dashed line at 55 degrees. (b) The energy function h is a level line at minus 6.1 millijoules. The energy E swings between minus 4.9 and plus 3.8 millijoules, high when the angle is large."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-hoop-energy", "source": "figs/M3/m3-04-hoop-energy.py", "function": "hoop_energy", "labels": ["fig:noe-hoop-energy"], "sha256": "4767f730fa4aec6bae9b48ad2acf2a8d2751684f3a52c28beb507229a5054a93", "alt": "Two graphs against the time from 0 to 1.6 seconds. (a) The angle of the bead swings smoothly between 20 and about 79 degrees, about two full swings, around a dashed line at 55 degrees. (b) The energy function h is a level line at minus 6.1 millijoules. The energy E swings between minus 4.9 and plus 3.8 millijoules, high when the angle is large."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -320,17 +320,17 @@
 <use xlink:href="#glyph-1-2" x="252.404" y="22.801"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-5" x="295.832" y="99.007"/>
+<use xlink:href="#glyph-1-5" x="295.832" y="82.46"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="302.513" y="99.007"/>
+<use xlink:href="#glyph-1-1" x="302.513" y="82.46"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-11" x="305.696" y="99.007"/>
-<use xlink:href="#glyph-2-12" x="312.762" y="99.007"/>
+<use xlink:href="#glyph-2-11" x="305.696" y="82.46"/>
+<use xlink:href="#glyph-2-12" x="312.762" y="82.46"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="315.642" y="99.007"/>
+<use xlink:href="#glyph-1-2" x="315.642" y="82.46"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="229.745" y="128.875"/>

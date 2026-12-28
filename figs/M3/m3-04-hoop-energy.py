@@ -37,5 +37,5 @@ def hoop_energy(a, b):
     g.curve((TS[S], E[S]), color="series1", width=style.VECTOR)
     g.curve((TS[S], H[S]), color="series2", width=style.VECTOR, dash="dashed")
     b.label(g(0.39, E.max()), r"E\ (\mathrm{mJ})", pos="above", gap=2, color="series1")
-    b.label(g(1.2, H[0]), r"h\ (\mathrm{mJ})", pos="below", gap=3, color="series2")
+    b.label(g(1.2, H[0]), r"h\ (\mathrm{mJ})", pos="above", gap=2, color="series2")
     b.caption = "energy and energy function"

@@ -31,5 +31,5 @@ def bowl_ueff(a):
     f.point(60.0, E, color="series2")
     f.point(DMIN, U(DMIN), color="ink")
     a.label(f(DLOW, E), r"24.5^\circ", pos="below left", gap=3, size="footnotesize", color="mutedtext")
-    a.label(f(60.0, E), r"60^\circ", pos="above right", gap=3, size="footnotesize", color="mutedtext")
+    a.label(f(60.0, E), r"60^\circ", pos="below right", gap=3, size="footnotesize", color="mutedtext")
     a.label(f(DMIN, U(DMIN)), r"38^\circ", pos="below", gap=3, size="footnotesize", color="mutedtext")

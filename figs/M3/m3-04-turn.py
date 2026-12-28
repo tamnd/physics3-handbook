@@ -14,7 +14,7 @@ ROT = np.array([[math.cos(EPS), -math.sin(EPS)], [math.sin(EPS), math.cos(EPS)]]
 RB = 0.11
 ALT = ("A point O with a small circle and dot, the axis out of the page. Three balls joined by springs, drawn in "
        "grey, with thin lines from O to each. The same three balls and springs drawn in black, turned a little "
-       "counterclockwise about O. Short curved arrows show each ball moving on a circle about O.")
+       "counterclockwise about O. Short curved arrows just outside the balls show each ball moving on a circle about O.")
 
 
 def system(a, q, color, fill):
@@ -34,10 +34,11 @@ def turn(a):
     system(a, Q, "ink", "series1")
     for p in P:
         r, t = np.linalg.norm(p), math.degrees(math.atan2(p[1], p[0]))
-        dt = math.degrees(RB / r) * 1.3
-        a.arc((0, 0), r, t + dt, t + 15 - dt, color="series2", width=style.VECTOR, arrow="->")
+        a.arc((0, 0), r + RB + 0.06, t, t + 15, color="series2", width=style.VECTOR, arrow="->")
     a.circle((0, 0), 0.07, color="ink", width=style.CTRL, fill="white")
     a.point((0, 0), color="ink", r=1.0)
     a.label((0, 0), "O", pos="below", gap=6)
     a.label((0, 0), r"\mathbf{n}", pos="left", gap=6)
-    a.label(Q[0], r"\varepsilon", pos="right", gap=8, color="series2")
+    r0, t0 = np.linalg.norm(P[0]), math.atan2(P[0][1], P[0][0]) + EPS / 2
+    a.label((r0 + RB + 0.06) * np.array([math.cos(t0), math.sin(t0)]), r"\varepsilon", pos="right", gap=3,
+            color="series2")

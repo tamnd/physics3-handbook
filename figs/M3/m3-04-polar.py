@@ -40,5 +40,5 @@ def polar(a, b):
     f.curve((T, RR ** 2 * PHD), color="series3", width=style.VECTOR, dash="dotted")
     b.label(f(0.62, RR[280]), r"r\ (\mathrm{m})", pos="above left", gap=2, color="series1")
     b.label(f(0.08, 3.9), r"\dot\phi\ (\mathrm{rad/s})", pos="right", gap=4, color="series2")
-    b.label(f(-0.55, 1.0), r"r^2\dot\phi\ (\mathrm{m^2/s})", pos="above", gap=2, color="series3")
+    b.label(f(0.0, 1.0), r"r^2\dot\phi\ (\mathrm{m^2/s})", pos="above", gap=2, color="series3")
     b.caption = "against time"

@@ -27,7 +27,7 @@ A person of \qty{70}{kg} stands at the back of a boat of \qty{140}{kg} that floa
 ## Shifts and turns
 
 ::: exercise exr:noe-helix {level=3 kind=derivation}
-A bead moves without friction on a wire bent into a helix of radius $a$, with the axis along $z$. The wire rises by $2\pi b$ in each turn, so on it $z = b\phi$. A field of force is unchanged by a turn $\varepsilon$ about the $z$ axis together with a rise $b\varepsilon$, a screw motion (@fig:noe-exr-helix). (a) Show that for a particle with $U(\rho, \phi - z/b)$ the quantity $L_z + bP_z$ is kept, though neither $L_z$ nor $P_z$ alone need be. (b) For a bead on the helical wire in uniform gravity along $-z$, write $\mathcal{L}$ with $\phi$ as the coordinate. Is $\phi$ cyclic? Find $\ddot\phi$. (c) Compare the bead with a block on a slope: what plays the part of the slope's angle?
+A bead moves without friction on a wire bent into a helix of radius $a$, with the axis along $z$. The wire rises by $2\pi b$ in each turn, so on it $z = b\phi$. A field of force is unchanged by a turn $\varepsilon$ about the $z$ axis together with a rise $b\varepsilon$, a screw motion (@fig:noe-exr-helix). (a) Show that for a particle with $U(\rho, \phi - z/b)$ the quantity $L_z + bP_z$ is kept, though neither $L_z$ nor $P_z$ need be kept by itself. (b) For a bead on the helical wire in uniform gravity along $-z$, write $\mathcal{L}$ with $\phi$ as the coordinate. Is $\phi$ cyclic? Find $\ddot\phi$. (c) Compare the bead with a block on a slope: what plays the part of the slope's angle?
 :::
 
 ::: figure fig:noe-exr-helix {fig=m3-04-exr-helix width=0.5}
@@ -49,7 +49,7 @@ Let $K = \tfrac12\sum_{jk}a_{jk}(q)\,\dot q_j\dot q_k + \sum_j b_j(q, t)\,\dot q
 :::
 
 ::: exercise exr:noe-rod {level=2 kind=computation}
-A bead of \qty{5.0}{g} slides without friction on a straight rod that a motor turns in a level plane at the steady rate $\Omega = \qty{5.0}{rad/s}$ about one end (@fig:noe-exr-rod). It starts at rest on the rod, \qty{0.050}{m} from the axis. (a) Write $\mathcal{L}$ with the distance $r$ along the rod, and find $h$ and $E$. (b) Show that $r = r_0\cosh\Omega t$. (c) When the bead is \qty{0.20}{m} out, find the time, its speed along the rod, and the work the motor has done.
+A bead of \qty{5.0}{g} slides without friction on a straight rod. A motor turns the rod in a level plane at the steady rate $\Omega = \qty{5.0}{rad/s}$ about one end (@fig:noe-exr-rod). It starts at rest on the rod, \qty{0.050}{m} from the axis. (a) Write $\mathcal{L}$ with the distance $r$ along the rod, and find $h$ and $E$. (b) Show that $r = r_0\cosh\Omega t$. (c) When the bead is \qty{0.20}{m} out, find the time, its speed along the rod, and the work the motor has done.
 :::
 
 ::: figure fig:noe-exr-rod {fig=m3-04-exr-rod width=0.6}
@@ -61,5 +61,5 @@ The hoop of @ex:noe-hoop-energy turns at \qty{6.0}{rad/s} instead. The bead is l
 :::
 
 ::: exercise exr:noe-rising-support {level=3 kind=derivation}
-The support of a pendulum of length $l$ rises at the steady speed $u$, so the bob is at $(l\sin\theta,\ ut - l\cos\theta)$. (a) Show that $\mathcal{L} = \tfrac12 ml^2\dot\theta^2 + mul\sin\theta\,\dot\theta + \tfrac12 mu^2 - mg(ut - l\cos\theta)$. (b) Find $h$ and $\mathrm{d}h/\mathrm{d}t$ from @eq:noe-energy-rate. (c) Show that $\mathcal{L}$ differs from the Lagrangian of a pendulum on a fixed support by a total derivative, so the swings are the same (@sec:act-constraints). (d) Is the change of $h$ in (b) a sign that the motion is new? What does it measure?
+The support of a pendulum of length $l$ rises at the steady speed $u$, so the bob is at $(l\sin\theta,\ ut - l\cos\theta)$. (a) Show that $\mathcal{L} = \tfrac12 ml^2\dot\theta^2 + mul\sin\theta\,\dot\theta + \tfrac12 mu^2 - mg(ut - l\cos\theta)$. (b) Find $h$ and $\mathrm{d}h/\mathrm{d}t$ from @eq:noe-energy-rate. (c) Show that $\mathcal{L}$ differs by a total derivative from the Lagrangian of a pendulum on a fixed support. So the swings are the same (@sec:act-constraints). (d) Is the change of $h$ in (b) a sign that the motion is new? What does it measure?
 :::

@@ -2,7 +2,7 @@
 title: Space is the same everywhere
 ---
 
-M1 got the conservation of momentum from Newton's third law: inside a system the forces come in equal and opposite pairs, so they cancel in the total (@sec:conservation-of-momentum). Why should forces come in pairs? This section finds the reason underneath. A lab moved a metre to the left gives the same results, because space has no special places. That sameness keeps the total momentum, with no word about pairs of forces.
+M1 got the conservation of momentum from Newton's third law. Inside a system the forces come in equal and opposite pairs, so they cancel in the total (@sec:conservation-of-momentum). Why should forces come in pairs? This section finds the reason underneath. A lab moved a metre to the left gives the same results, because space has no special places. That sameness keeps the total momentum, with no word about pairs of forces.
 
 ## Shift every position
 
@@ -10,7 +10,7 @@ Take $N$ particles with the masses $m_i$ at the places $\mathbf{r}_i$, with the 
 
 $$ \mathcal{L} = \sum_i \tfrac12 m_i\dot{\mathbf{r}}_i^2 - U(\mathbf{r}_1, \dots, \mathbf{r}_N) . $$
 
-Shift every particle by the same small step $\varepsilon\mathbf{n}$, with $\mathbf{n}$ a unit vector (@fig:noe-shift). The velocities do not change. Suppose $U$ does not change either. This holds when $U$ depends only on the differences $\mathbf{r}_i - \mathbf{r}_k$, as it does for springs, for gravity between the bodies and for electric forces between them. Then the change of $\mathcal{L}$ is zero:
+Shift every particle by the same small step $\varepsilon\mathbf{n}$, with $\mathbf{n}$ a unit vector (@fig:noe-shift). The velocities do not change. Suppose $U$ does not change either. This holds when $U$ depends only on the differences $\mathbf{r}_i - \mathbf{r}_k$, Springs, gravity between the bodies and electric forces between them all have this form. Then the change of $\mathcal{L}$ is zero:
 
 $$ \delta\mathcal{L} = \varepsilon\sum_i \frac{\partial\mathcal{L}}{\partial\mathbf{r}_i}\cdot\mathbf{n} = 0 . $$
 

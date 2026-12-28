@@ -60,7 +60,7 @@ So a cone and a bowl keep the same quantity, for the same reason, and the predic
 
 ## The pucks on the slope
 
-The pucks of @ex:noe-slope have a smaller symmetry still. A turn about an axis at right angles to the slope changes the direction of the slope, so the angular momentum about a fixed point is not kept. But the motion about the centre of mass depends only on the distance between the pucks. Turn the two pucks about their centre of mass, in the plane of the slope, and their Lagrangian of relative motion stays the same. So their angular momentum about the centre of mass, at right angles to the slope, is kept. In @ex:noe-slope it is zero, since the flick was along the spring, and the spring never turns.
+The pucks of @ex:noe-slope have a smaller symmetry still. A turn about an axis at right angles to the slope changes the direction of the slope. So the angular momentum about a fixed point is not kept. But the motion about the centre of mass depends only on the distance between the pucks. Turn the two pucks about their centre of mass, in the plane of the slope, and their Lagrangian of relative motion stays the same. So their angular momentum about the centre of mass, at right angles to the slope, is kept. In @ex:noe-slope it is zero, since the flick was along the spring, and the spring never turns.
 
 ::: check chk:noe-rotations
 1. A particle moves under a force that always points to a fixed line, the $z$ axis, with a size that depends only on the distance from it. Which part of $\mathbf{L}$ is kept?

@@ -5,11 +5,11 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Kepler found from the observations of Mars that the line from the Sun sweeps out equal areas in equal times, and published the rule in 1609 [@kepler1609]. Newton showed in the first proposition of the *Principia* that equal areas follow from any force that points to a fixed centre [@newton1687, Book I]. His proof cut the orbit into small steps and used triangles of equal area, as @fig:noe-polar does for a free puck. In the language of this chapter, he found the conservation of angular momentum from the sameness of space in every direction around the Sun.
+Kepler found from the observations of Mars that the line from the Sun sweeps out equal areas in equal times. He published the rule in 1609 [@kepler1609]. Newton showed in the first proposition of the *Principia* that equal areas follow from any force that points to a fixed centre [@newton1687, Book I]. His proof cut the orbit into small steps and used triangles of equal area, as @fig:noe-polar does for a free puck. In the language of this chapter, he found the conservation of angular momentum from the sameness of space in every direction around the Sun.
 :::
 
 ::: note {for=history}
-Jacobi found in 1836 a conserved quantity for a small body that moves under the gravity of two others, which go round each other on circles. In a frame that turns with the two heavy bodies the time is missing from the Lagrangian, and Jacobi's quantity is the energy function of @eq:noe-energy-function. It is not the energy, for the reason of @eq:noe-h-split: the frame turns. Astronomers still use it to say where a comet near Jupiter can go.
+Jacobi found in 1836 a conserved quantity for a small body under the gravity of two others, which go round each other on circles. In a frame that turns with the two heavy bodies the time is missing from the Lagrangian. Jacobi's quantity is the energy function of @eq:noe-energy-function. It is not the energy, for the reason of @eq:noe-h-split: the frame turns. Astronomers still use it to say where a comet near Jupiter can go.
 :::
 
 ## Where it goes

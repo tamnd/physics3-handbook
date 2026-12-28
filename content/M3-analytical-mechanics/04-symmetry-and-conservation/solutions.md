@@ -30,7 +30,7 @@ title: Solutions
 1. Only $L_z$: a turn about the $z$ axis leaves the distance from the axis unchanged, and a turn about any other axis does not.
 2. $\mathbf{n}\times\mathbf{r} = (-y, x, 0)$, so $\mathbf{p}\cdot(\mathbf{n}\times\mathbf{r}) = xp_y - yp_x$, which is the $z$ part of $\mathbf{r}\times\mathbf{p}$.
 3. Its speed is $\sqrt{gz_0}$, the speed for a level circle, so it goes round at \qty{0.10}{m} for ever.
-4. A turn about any axis through the centre leaves $\mathcal{L}$ unchanged, so all of $\mathbf{L}$ is fixed. The place and the velocity stay at right angles to $\mathbf{L}$, so the orbit lies in the plane through the centre at right angles to $\mathbf{L}$.
+4. A turn about any axis through the centre leaves $\mathcal{L}$ unchanged, so all of $\mathbf{L}$ is fixed. The place and the velocity stay at right angles to $\mathbf{L}$. So the orbit lies in the plane through the centre at right angles to $\mathbf{L}$.
 :::
 
 ::: answer chk:noe-energy
@@ -87,7 +87,7 @@ title: Solutions
 :::
 
 ::: solution exr:noe-comet
-(a) The gravity of the Sun is unchanged by turns about it, so $L = mrv$ is kept at the two points, where $\mathbf{v}$ is at right angles to $\mathbf{r}$. (b) $v_1/v_2 = r_2/r_1 = 35.1/0.586 = 59.9$. (c) No: for the same two distances, the ratio follows from $L$ alone. A heavier Sun changes both speeds, not their ratio.
+(a) The gravity of the Sun is unchanged by turns about it. So $L = mrv$ is kept, and at the two points $\mathbf{v}$ is at right angles to $\mathbf{r}$. (b) $v_1/v_2 = r_2/r_1 = 35.1/0.586 = 59.9$. (c) No: for the same two distances, the ratio follows from $L$ and nothing else. A heavier Sun changes both speeds, not their ratio.
 :::
 
 ::: answer exr:noe-cone-circle

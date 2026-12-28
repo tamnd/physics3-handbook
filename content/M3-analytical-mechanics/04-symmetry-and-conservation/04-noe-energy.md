@@ -26,7 +26,7 @@ For a particle in Cartesian coordinates, $\mathcal{L} = \tfrac12 m\dot x^2 - U(x
 
 $$ h = 2K - (K - U) = K + U \qquad \text{(fixed constraints)} . $$
 
-When a constraint moves, the place $\mathbf{r}$ depends on $t$ as well as on $q$. The velocity then has a part with no $\dot q$ in it, and $K$ splits into three pieces: $K_2$ with two rates, $K_1$ with one, and $K_0$ with none. The same argument gives
+When a constraint moves, the place $\mathbf{r}$ depends on $t$ as well as on $q$. The velocity then has a part with no $\dot q$ in it. Then $K$ splits into three pieces: $K_2$ with two rates, $K_1$ with one, and $K_0$ with none. The same argument gives
 
 $$ h = K_2 - K_0 + U . $$ {#eq:noe-h-split}
 
@@ -53,7 +53,7 @@ with $L_z = mR^2\Omega\sin^2\theta$ the angular momentum of the bead about the a
 :::
 
 ::: figure fig:noe-hoop-energy {fig=m3-04-hoop-energy width=0.8}
-The bead of @ex:noe-hoop-energy, computed for \qty{1.6}{s}. (a) Its angle $\theta$, which swings between $20^\circ$ and $78.7^\circ$ in \qty{0.79}{s}. (b) The energy function $h$, level at \qty{-6.14}{mJ}, and the energy $E$, which climbs to \qty{3.83}{mJ} and falls back as the motor does work and takes it back.
+The bead of @ex:noe-hoop-energy, computed for \qty{1.6}{s}. (a) Its angle $\theta$, which swings between $20^\circ$ and $78.7^\circ$ in \qty{0.79}{s}. (b) The energy function $h$, level at \qty{-6.14}{mJ}, and the energy $E$. The energy climbs to \qty{3.83}{mJ} and falls back as the motor does work and takes it back.
 :::
 
 The rule of @sec:noe-cyclic and this rule look different, but they share a form. There a coordinate was missing from $\mathcal{L}$, and its momentum was kept. Here the time is missing, and $h$ is kept. Chapter 9 makes the likeness exact: $h$ written with the momenta is the Hamiltonian, and time pairs with it as $q_j$ pairs with $p_j$.
@@ -62,7 +62,7 @@ The rule of @sec:noe-cyclic and this rule look different, but they share a form.
 
 Whether $t$ appears in $\mathcal{L}$ depends on the coordinates, as cyclic coordinates did. A free particle seen from a frame that moves at the steady velocity $\mathbf{u}$ has $\mathbf{r} = \mathbf{r}' + \mathbf{u}t$. In the moving coordinates, $\mathcal{L} = \tfrac12 m(\dot{\mathbf{r}}' + \mathbf{u})^2$, which has no $t$, so $h' = \tfrac12 m\dot{\mathbf{r}}'^2 - \tfrac12 mu^2$ is kept. The energy in the ground frame, $\tfrac12 m\dot{\mathbf{r}}^2$, is kept too. The two constants differ, and neither is wrong: each is the energy function of its own coordinates.
 
-When $t$ does appear, $h$ changes at the rate @eq:noe-energy-rate. A pendulum whose support a motor moves up and down has a $t$ in its Lagrangian, and its swings can grow, as a child pumps a swing. The motor's work then has no constant to hide in.
+When $t$ does appear, $h$ changes at the rate @eq:noe-energy-rate. A pendulum whose support a motor moves up and down has a $t$ in its Lagrangian. Its swings can grow, as a child pumps a swing. The motor's work then has no constant to hide in.
 
 ::: check chk:noe-energy
 1. Find $h$ for $\mathcal{L} = \tfrac12 ml^2\dot\theta^2 + mgl\cos\theta$. Is it the energy?

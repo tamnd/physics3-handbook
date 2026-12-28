@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/solutions.md
-source_hash: "1b1e236f"
+source_hash: "1c915e70"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

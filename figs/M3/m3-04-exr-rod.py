@@ -17,7 +17,7 @@ U = np.array([math.cos(OM * T1), math.sin(OM * T1)])
 assert abs(T1 - 0.413) < 0.001
 ALT = ("Seen from above, a rod pivoted at a point, drawn at its last position, pointing up and to the left. A dotted "
        "line shows where it started, pointing to the right. A spiral starts close to the pivot on the dotted line "
-       "and curves outward to the bead at the end of the rod. A curved arrow near the pivot is marked Omega, and "
+       "and curves outward to the bead at the end of the rod. A curved arrow below and left of the pivot is marked Omega, and "
        "the distance along the rod is marked r.")
 
 
@@ -29,7 +29,7 @@ def exr_rod(a):
     a.point((X[0], Y[0]), color="series1", r=1.6)
     ph.particle(a, R1 * U, color="series1", r=2.6)
     a.circle((0, 0), 0.008, color="ink", width=style.CTRL, fill="white")
-    a.arc((0, 0), 0.05, 20, 85, color="series2", width=style.VECTOR, arrow="->")
-    a.label((0.05 * math.cos(math.radians(55)), 0.05 * math.sin(math.radians(55))), r"\Omega", pos="above right",
+    a.arc((0, 0), 0.035, 190, 260, color="series2", width=style.VECTOR, arrow="->")
+    a.label((0.035 * math.cos(math.radians(225)), 0.035 * math.sin(math.radians(225))), r"\Omega", pos="below left",
             gap=2, color="series2")
     a.label(0.12 * U, "r", pos="below left", gap=3)

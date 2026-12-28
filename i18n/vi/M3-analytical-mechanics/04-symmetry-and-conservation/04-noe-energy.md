@@ -1,7 +1,7 @@
 ---
 title: Thời gian lúc nào cũng như nhau
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/04-noe-energy.md
-source_hash: "14b47397"
+source_hash: "3b2136bb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

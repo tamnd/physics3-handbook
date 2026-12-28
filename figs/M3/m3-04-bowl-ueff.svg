@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.7pt" height="155.16pt" viewBox="0 0 250.7 155.16">
 <!-- figure m3-04-bowl-ueff from figs/M3/m3-04-bowl-ueff.py, function bowl_ueff; fig:noe-bowl-ueff -->
-<metadata id="m3-figure">{"name": "m3-04-bowl-ueff", "source": "figs/M3/m3-04-bowl-ueff.py", "function": "bowl_ueff", "labels": ["fig:noe-bowl-ueff"], "sha256": "4256538c284d3863740d5ef7019a89ef36ad23bb4365adbe6131ce0fe1932e80", "alt": "A graph of the effective potential per unit mass, from minus 1 to 0.6 joules per kilogram, against the angle from 15 to 80 degrees. The curve falls steeply from the left, has a minimum near 38 degrees, and rises gently to the right. A level line at about minus 0.56 meets it at 24.5 and 60 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-bowl-ueff", "source": "figs/M3/m3-04-bowl-ueff.py", "function": "bowl_ueff", "labels": ["fig:noe-bowl-ueff"], "sha256": "612d5bc31101f1cdd2e3aefe515c16ce2792138dd1c12e6bec7a17d9758fc8a8", "alt": "A graph of the effective potential per unit mass, from minus 1 to 0.6 joules per kilogram, against the angle from 15 to 80 degrees. The curve falls steeply from the left, has a minimum near 38 degrees, and rises gently to the right. A level line at about minus 0.56 meets it at 24.5 and 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,11 +210,11 @@
 <use xlink:href="#glyph-4-0" x="42.314" y="114.694"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-10" x="149.872" y="104.737"/>
-<use xlink:href="#glyph-1-11" x="154.018" y="104.737"/>
+<use xlink:href="#glyph-1-10" x="149.872" y="118.038"/>
+<use xlink:href="#glyph-1-11" x="154.018" y="118.038"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-4-0" x="158.165" y="101.392"/>
+<use xlink:href="#glyph-4-0" x="158.165" y="114.694"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-12" x="80.415" y="137.351"/>

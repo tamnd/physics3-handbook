@@ -37,7 +37,7 @@ def slope(a, b):
     a.arrow(p1 + (0.18, 0), p1 + (0.7, 0), color="series2", label=r"0.50\,\mathrm{m/s}", pos="above", at=0.6)
     a.arrow((0.35, 0.2), (0.95, 0.2), color="ink", label="x", pos="above")
     a.arrow((0.75, 1.1), (0.45, 0.4), color="ink", label="y", pos="left")
-    a.text((3.3, 0.7), "down", pos="right", gap=2)
+    a.text((2.4, 1.4), "top of the slope", pos="above", gap=2)
     a.caption = "the slope"
     f = ph.Frame(b, (0, 0.25), (-0.05, 0.25), box=(0, 0, 2.6, 2.6))
     f.axes("y", "x", xunit="m", yunit="m", xticks=[0, 0.1, 0.2], yticks=[0, 0.1, 0.2])
