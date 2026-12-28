@@ -1,0 +1,72 @@
+# F6, chapter 3, fig:nlf-start (sec:nlf-traps). The map of the chi-square of the damped sine A exp(-t) cos(2 pi f t)
+# over A and f, for the 61 simulated readings of the section (A = 1, f = 2 Hz, u = 0.05), and the path of LM from
+# the start that the reader sets. LM goes downhill from where it starts: from f below 3.18 Hz it reaches the true
+# minimum, A = 1.040, f = 2.007 Hz, chi2 = 64.1; from 3.2 to 3.8 Hz the false minimum at f = 3.469 Hz,
+# chi2 = 2419.2; from 3.85 Hz up the one at f = 4.183 Hz, chi2 = 2403.9. The start of the sliders is the still
+# figs/F6/f6-03-start.py, and the ends and steps are those of TestRingStarts and TestRingMap in examples/F6/nlfit.
+inputs:
+  - key: a
+    label:
+      en: "Starting amplitude, <var>A</var>"
+      vi: "Biên độ xuất phát, <var>A</var>"
+    min: 0.1
+    max: 1.5
+    step: 0.1
+    start: 0.5
+  - key: f
+    label:
+      en: "Starting frequency, <var>f</var> (Hz)"
+      vi: "Tần số xuất phát, <var>f</var> (Hz)"
+    min: 0.5
+    max: 4.5
+    step: 0.05
+    start: 3.5
+readout:
+  - key: f
+    label:
+      en: "Fitted frequency <var>f</var>"
+      vi: "Tần số khớp được <var>f</var>"
+    unit: "Hz"
+    digits: 3
+  - key: A
+    label:
+      en: "Fitted amplitude <var>A</var>"
+      vi: "Biên độ khớp được <var>A</var>"
+    digits: 3
+  - key: chi2
+    label:
+      en: "Chi-square at the end, <var>χ</var>²"
+      vi: "Chi bình phương ở điểm cuối, <var>χ</var>²"
+    digits: 1
+  - key: steps
+    label:
+      en: "Steps taken"
+      vi: "Số bước đã đi"
+    digits: 0
+say:
+  found:
+    en: "LM reached the true minimum: f = {f} Hz with χ² = {chi2} for 59 degrees of freedom."
+    vi: "LM tới được cực tiểu thật: f = {f} Hz với χ² = {chi2} cho 59 bậc tự do."
+  trapped:
+    en: "LM stopped in a false minimum: f = {f} Hz, but χ² = {chi2} for 59 degrees of freedom gives the trap away."
+    vi: "LM dừng ở một cực tiểu giả: f = {f} Hz, nhưng χ² = {chi2} cho 59 bậc tự do đã để lộ cái bẫy."
+# The values, from node on server3 with the model of figure.js, which repeats LM of nlfit.go. The ends agree with
+# the Go fits to 1e-8; the counts of steps are those of Go for the starts 1.5 and 3.5 Hz.
+checks:
+  # the start: from f = 3.5 Hz into the false minimum, as the still shows
+  - in: {}
+    out: {A: 0.12771925903737233, f: 3.4693280120568275, chi2: 2419.2132442969487, steps: 19, say: trapped}
+  # from f = 1.5 Hz to the true minimum
+  - in: {f: 1.5}
+    out: {A: 1.0397872813932723, f: 2.007438218923466, chi2: 64.11878727047227, steps: 10, say: found}
+  # the two sides of the hump at 3.18 Hz
+  - in: {f: 3.15, a: 0.1}
+    out: {A: 1.039787281395956, f: 2.007438224518906, chi2: 64.11878727047741, steps: 14, say: found}
+  - in: {f: 3.2}
+    out: {A: 0.12771925906315607, f: 3.469327897746294, chi2: 2419.213244296948, steps: 24, say: trapped}
+  # above the second hump, at 3.82 Hz: the third minimum
+  - in: {f: 3.9}
+    out: {A: 0.15251528120096913, f: 4.1825655344492745, chi2: 2403.9209219082095, steps: 10, say: trapped}
+  # a start far below: many steps, but the true minimum
+  - in: {a: 1.5, f: 0.5}
+    out: {A: 1.0397872813940026, f: 2.0074382194226907, chi2: 64.11878727047264, steps: 38, say: found}
