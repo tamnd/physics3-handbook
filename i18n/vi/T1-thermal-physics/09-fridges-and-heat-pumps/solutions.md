@@ -66,7 +66,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:frg-claims
-(a) $K_\mathrm{hp} = 400/100 = 4{,}0$, $1000/100 = 10$ và $450/100 = 4{,}5$. (b) Ở (c), $400 + 100 = 500$, không phải 450, nên \qty{50}{J} biến mất trong mỗi chu trình, trái với @eq:frg-first-law. (c) Giới hạn của @eq:frg-hp-limit là $315/35 = 9{,}0$. Tuyên bố (b) thoả mãn nguyên lí thứ nhất nhưng có hệ số 10, vượt giới hạn. (d) Tuyên bố (a) tuân theo cả hai định luật, ở mức \qty{44}{\%} giới hạn.
+(a) $K_\mathrm{hp} = 400/100 = 4{,}0$, $1000/100 = 10$ và $450/100 = 4{,}5$. (b) Ở (c), $400 + 100 = 500$, không phải 450, nên \qty{50}{J} biến mất trong mỗi chu trình, trái với @eq:frg-first-law. (c) Giới hạn của @eq:frg-hp-limit là $315/35 = 9{,}0$. Tuyên bố (b) thoả mãn nguyên lí thứ nhất nhưng có hệ số 10, vượt giới hạn. (d) Tuyên bố (a) tuân theo cả hai nguyên lí, ở mức \qty{44}{\%} giới hạn.
 :::
 
 ::: answer exr:frg-ice

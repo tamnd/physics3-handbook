@@ -1,0 +1,11 @@
+key: bach2013
+type: article
+authors: [Roger Bach, Damian Pope, Sy-Hwang Liou, Herman Batelaan]
+title: "Controlled double-slit electron diffraction"
+journal: New Journal of Physics
+volume: 15
+year: 2013
+pages: "033018"
+doi: 10.1088/1367-2630/15/3/033018
+open: true
+note: "Feynman's experiment with two slits, done with electrons of 600 eV. A mask behind the slits opens slit 1, slit 2 or both, and a second run records the electrons one at a time."

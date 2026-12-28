@@ -1,0 +1,9 @@
+# The labels of figs/R1/r1-03-fs-setup.py in Vietnamese.
+'(a)~the detector': '(a)~máy dò'
+'(b)~the two flashes': '(b)~hai chớp sáng'
+'iron': 'sắt'
+'plastic': 'nhựa'
+'phototube': 'ống nhân quang'
+'stop': 'dừng'
+'decay': 'phân rã'
+'Two panels side by side. The first is a sketch of the detector: a thick grey slab of iron lies over a block of plastic scintillator, and a phototube looks at the side of the block. A muon track comes down through the iron and ends at a dot inside the plastic, where the muon stops. From the dot a dashed track of the decay electron leaves to the side. The second shows the trace on an oscilloscope against the time from 0 to 8 microseconds: a sharp pulse at 0, labelled stop, and a second pulse at 2.2 microseconds, labelled decay.': 'Hai khung đặt cạnh nhau. Khung thứ nhất là hình vẽ máy dò: một tấm sắt dày màu xám nằm trên một khối nhựa nhấp nháy, và một ống nhân quang nhìn vào cạnh khối nhựa. Vết của một muon đi xuống xuyên qua tấm sắt và dừng ở một chấm bên trong khối nhựa, nơi muon dừng lại. Từ chấm đó, một vết nét đứt của electron sinh ra khi phân rã đi ra một bên. Khung thứ hai là vạch sáng trên dao động ký theo thời gian từ 0 đến 8 micrô giây: một xung nhọn ở 0, ghi là dừng, và một xung thứ hai ở 2,2 micrô giây, ghi là phân rã.'

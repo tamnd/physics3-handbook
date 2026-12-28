@@ -2,7 +2,7 @@
 title: Coherence
 ---
 
-Light two candles side by side in a dark room and hold a white card in front of them. The card is evenly lit, with no bright and dark bands, however still the flames are. Now send the light of one white LED into the Michelson interferometer of Chapter 7. Fringes appear, but only when the two arms are equal to within a few micrometres (@fig:coh-opening). With a laser pointer in place of the LED, the fringes stay as one arm grows by a tenth of a millimetre.
+Light two candles side by side in a dark room and hold a white card in front of them. The card is evenly lit, with no bright and dark bands, however still the flames are. Now send the light of one white LED into the Michelson interferometer of Chapter 7. Fringes appear, but only when the two arms are equal to within a few micrometres (@fig:coh-opening). With a laser pointer in place of the LED, the fringes stay even when one arm grows by a tenth of a millimetre.
 
 ::: figure fig:coh-opening {fig=e3-08-opening width=1}
 Fringes that last and fringes that fade. (a) The irradiance at the centre of a Michelson interferometer lit by a laser pointer, against the move of one mirror. The fringes keep their full contrast over the whole range of \qty{40}{\micro m}. (b) The same with a white LED: a few bright and dark fringes near equal paths, and a steady grey on both sides.

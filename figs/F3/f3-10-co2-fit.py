@@ -6,7 +6,7 @@ rise: the trend curves upward, and a straight line misses it.
 """
 
 import numpy as np
-from _f3_10 import co2, line_fit
+from _f3_10_co2 import co2, line_fit
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph

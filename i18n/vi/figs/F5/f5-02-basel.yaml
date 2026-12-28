@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-02-basel.py in Vietnamese.
+'forward sum stops': 'tổng xuôi ngừng'
+'one gap': 'một khoảng cách'
+'forward': 'chiều xuôi'
+'backward': 'chiều ngược'
+'A graph with logarithmic scales of the size of the error, from 10 to the -9 to 10 to the -3, against the number of terms N, from 10 to a million. A dashed vertical line at N = 4097 is labelled forward sum stops. Filled dots, labelled forward, rise from about 10 to the -9 at N = 10 to about 2 times 10 to the -4 beyond N = 10000. Hollow dots, labelled backward, stay between about 10 to the -9 and 10 to the -7, below a dashed horizontal line labelled one gap.': 'Một đồ thị với thang lôgarit của độ lớn sai số, từ 10 mũ −9 đến 10 mũ −3, theo số số hạng N, từ 10 đến một triệu. Một đường thẳng đứng nét đứt tại N = 4097 có nhãn tổng xuôi ngừng. Các chấm đặc, có nhãn chiều xuôi, tăng từ khoảng 10 mũ −9 tại N = 10 tới khoảng 2 nhân 10 mũ −4 khi N vượt 10000. Các chấm rỗng, có nhãn chiều ngược, nằm giữa khoảng 10 mũ −9 và 10 mũ −7, dưới một đường nằm ngang nét đứt có nhãn một khoảng cách.'

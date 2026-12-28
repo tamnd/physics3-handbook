@@ -1,0 +1,74 @@
+# Chapter 2, fig:flt-number-line. The floats next to x = m 10^p in float64 (sec:flt-floats). The sliders set m from 1
+# to 9.99 and p from -300 to 300, so x stays in the normal range. The power of 2 below x is 2^k, the gap to the next
+# float is 2^(k - 52), and gap/(eps_m x) = 2^k/x lies between 1/2 and 1 (eq:flt-gap). The digits are
+# log10(x/gap). At the start, x = 1, the gap is eps_m = 2^-52, as in ExampleSpacing. The check values come from
+# math.frexp in Python.
+inputs:
+  - key: m
+    label:
+      en: "Significand <var>m</var>"
+      vi: "Phần định trị <var>m</var>"
+    min: 1
+    max: 9.99
+    step: 0.01
+    start: 1
+  - key: p
+    label:
+      en: "Power of ten <var>p</var>"
+      vi: "Số mũ của 10, <var>p</var>"
+    min: -300
+    max: 300
+    step: 1
+    start: 0
+readout:
+  - key: k
+    label:
+      en: "<var>k</var>, the power of 2 below <var>x</var> is 2<sup><var>k</var></sup>"
+      vi: "<var>k</var>, lũy thừa của 2 ngay dưới <var>x</var> là 2<sup><var>k</var></sup>"
+    digits: 0
+  - key: gexp
+    label:
+      en: "the gap is 2 to this power, <var>k</var> − 52"
+      vi: "khoảng cách là 2 mũ số này, <var>k</var> − 52"
+    digits: 0
+  - key: ratio
+    label:
+      en: "gap/(<var>ε</var><sub>m</sub>|<var>x</var>|)"
+      vi: "khoảng cách/(<var>ε</var><sub>m</sub>|<var>x</var>|)"
+    digits: 3
+  - key: digits
+    label:
+      en: "decimal digits, log<sub>10</sub>(|<var>x</var>|/gap)"
+      vi: "số chữ số thập phân, log<sub>10</sub>(|<var>x</var>|/khoảng cách)"
+    digits: 2
+say:
+  above:
+    en: "Just above a power of 2 the gap is close to <var>ε</var><sub>m</sub>|<var>x</var>|."
+    vi: "Ngay trên một lũy thừa của 2, khoảng cách gần bằng <var>ε</var><sub>m</sub>|<var>x</var>|."
+  below:
+    en: "Just below a power of 2 the gap is close to half of <var>ε</var><sub>m</sub>|<var>x</var>|."
+    vi: "Ngay dưới một lũy thừa của 2, khoảng cách gần bằng một nửa <var>ε</var><sub>m</sub>|<var>x</var>|."
+  between:
+    en: "The gap lies between half of <var>ε</var><sub>m</sub>|<var>x</var>| and <var>ε</var><sub>m</sub>|<var>x</var>|."
+    vi: "Khoảng cách nằm giữa một nửa <var>ε</var><sub>m</sub>|<var>x</var>| và <var>ε</var><sub>m</sub>|<var>x</var>|."
+checks:
+  # the start: x = 1, the gap is eps_m
+  - in: {}
+    out: {k: 0, gexp: -52, ratio: 1, digits: 15.6535597745, say: above}
+  - in: {m: 2}
+    out: {k: 1, gexp: -51, ratio: 1, say: above}
+  - in: {m: 1.99}
+    out: {k: 0, gexp: -52, ratio: 0.502512562814, digits: 15.9524128509, say: below}
+  - in: {m: 5}
+    out: {k: 2, gexp: -50, ratio: 0.8, digits: 15.7504697875, say: between}
+  # the ends of the sliders
+  - in: {m: 1, p: -300}
+    out: {k: -997, gexp: -1049, ratio: 0.746610894803, digits: 15.7804654515, say: between}
+  - in: {m: 9.99, p: -300}
+    out: {k: -994, gexp: -1046, ratio: 0.597886602445, digits: 15.8769409528, say: below}
+  - in: {m: 1, p: 300}
+    out: {k: 996, gexp: 944, ratio: 0.669692879491, digits: 15.8276840932, say: between}
+  - in: {m: 9.99, p: 300}
+    out: {k: 999, gexp: 947, ratio: 0.536290594187, digits: 15.9241595944, say: below}
+  - in: {m: 3.16, p: 150}
+    out: {k: 499, gexp: 447, ratio: 0.517941551882, digits: 15.9392790208, say: below}

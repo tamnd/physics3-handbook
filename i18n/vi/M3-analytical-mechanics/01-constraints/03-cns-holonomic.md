@@ -1,7 +1,7 @@
 ---
 title: Liên kết dưới dạng phương trình
 source: content/M3-analytical-mechanics/01-constraints/03-cns-holonomic.md
-source_hash: "8fd7aae7"
+source_hash: "e54b8374"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Chuyển động trên mái vòm là chuyển động của hạt cườm trên 
 Một liên kết như vậy đúng như một phương trình trên một phần của chuyển động rồi buông ra. Trước khi dùng $\lvert\mathbf{r}\rvert = R$ để loại bỏ một tọa độ, hãy kiểm tra dấu của lực duy trì nó. Khi lực phải đổi dấu, liên kết kết thúc ở đó. Tập sách này xét các liên kết là phương trình, và nói rõ khi một liên kết có thể buông ra.
 
 ::: check chk:cns-holonomic
-1. Những liên kết nào sau đây là holonom: một hạt cườm trên một sợi dây cố định, một quả bóng trên mặt bàn, hai hạt nối bằng một thanh, một con lắc có dây bị kéo lên qua một cái lỗ với tốc độ không đổi?
+1. Những liên kết nào sau đây là holonom? Một hạt cườm trên một sợi dây cố định, một quả bóng trên mặt bàn, hai hạt nối bằng một thanh, và một con lắc có dây bị kéo lên qua một cái lỗ với tốc độ không đổi.
 2. Những liên kết nào trong câu 1 chứa thời gian?
 3. Trong @ex:cns-atwood, vì sao công của lực căng triệt tiêu? Nó có triệt tiêu không nếu ròng rọc có khối lượng và quay?
 4. Một quả bóng nằm trong một cái bát trơn. Liên kết là một phương trình hay một bất đẳng thức? Khi nào điều đó quan trọng?

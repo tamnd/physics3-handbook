@@ -6,4 +6,4 @@ url: https://dlmf.nist.gov/10.21
 year: 2026
 accessed: 2026-12-20
 open: true
-note: The zeros j_mn of the Bessel functions, their interlacing and McMahon's expansion for large n (equation 10.21.19). Release 1.2.8 of 2026-09-15. Chapter 11 of M2 takes the table of zeros of a drum from it, checked against the power series.
+note: The zeros j_mn of the Bessel functions, their interlacing and McMahon's expansion for large n (equation 10.21.19). Release 1.2.8 of 2026-09-15. Chapter 11 of M2 takes the table of zeros of a drum from it, checked against the power series. F4 Chapter 10 checks its table of zeros against it.

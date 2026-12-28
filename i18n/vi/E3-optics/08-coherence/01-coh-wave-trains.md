@@ -1,7 +1,7 @@
 ---
 title: Đoàn sóng
 source: content/E3-optics/08-coherence/01-coh-wave-trains.md
-source_hash: "8fb50144"
+source_hash: "26efc56f"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Va chạm trong đèn natri cắt các đoàn sóng xuống độ dài trung bì
 
 ## Hai nguồn không cùng nhịp
 
-Hai ngọn nến là hai nguồn, và mỗi nguồn có các đoàn sóng riêng. Pha của chúng nhảy độc lập. Vậy độ lệch pha $\delta$ của ánh sáng hai nguồn tại một điểm nhận giá trị ngẫu nhiên mới khoảng mỗi thời gian kết hợp một lần. Khi đó $\langle\cos\delta\rangle = 0$ theo @der:coh-mean-cos, và các độ rọi năng lượng cộng lại. Thật ra ánh sáng của hai ngọn nến có tạo vân trong một khoảnh khắc. Nhưng các vân chuyển tới chỗ mới sau mỗi nanô giây hoặc cỡ đó. Mắt cộng khoảng $10^{8}$ hình vân như vậy trong một phần hai mươi giây (@fig:coh-two-sources).
+Hai ngọn nến là hai nguồn, và mỗi nguồn có các đoàn sóng riêng. Pha của chúng nhảy độc lập. Vậy độ lệch pha $\delta$ của ánh sáng hai nguồn tại một điểm nhận giá trị ngẫu nhiên mới khoảng mỗi thời gian kết hợp một lần. Khi đó $\langle\cos\delta\rangle = 0$ theo @der:coh-mean-cos, và các độ rọi năng lượng cộng lại. Thật ra ánh sáng của hai nguồn có tạo vân trong một khoảnh khắc. Nhưng các vân chuyển tới chỗ mới khoảng mỗi thời gian kết hợp một lần. Với hai đèn natri, thời gian này chưa tới một nanô giây, và mắt cộng hơn $10^{8}$ hình vân trong một phần hai mươi giây (@fig:coh-two-sources). Ánh sáng nến chỉ giữ pha trong vài femtô giây, nên các vân của nó còn chuyển chỗ thường xuyên hơn nhiều.
 
 ::: figure fig:coh-two-sources {fig=e3-08-two-sources width=1}
 Mô hình mô phỏng ánh sáng của hai nguồn độc lập trên màn, không phải số liệu đo. (a) Độ rọi năng lượng trên màn ở ba thời điểm, cách nhau một thời gian kết hợp: các vân cùng khoảng vân ở ba chỗ ngẫu nhiên. (b) Trung bình trong 1000 thời gian kết hợp: các vân biến mất, và mọi chỗ trên màn đều có tổng $I_1 + I_2$.
