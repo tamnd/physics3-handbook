@@ -24,7 +24,7 @@ Mọi đường thẳng vẽ trên đĩa rắn đều quay được cùng một 
 $$ \omega = \frac{2\pi}{T} = 2\pi f . $$ {#eq:rot-period}
 Để đổi rpm sang rad/s, hãy chia cho 60 để được tần số theo héc, rồi nhân với $2\pi$.
 
-Kim đồng hồ quay đủ chậm để ta theo dõi được, @fig:rot-clock. Kim phút quay một vòng trong một giờ, nên $T = \qty{3600}{s}$ và tốc độ góc của kim phút là $2\pi/\qty{3600}{s} = \qty{1.745e-3}{rad/s}$. Kim giờ quay một vòng trong 12 giờ, $T = \qty{43200}{s}$, nên tốc độ góc của kim giờ là \qty{1.454e-4}{rad/s}, nhỏ hơn 12 lần. Nhìn từ phía trước, cả hai kim đều quay cùng chiều kim đồng hồ, nên cả hai vận tốc góc đều âm. Đầu kim phút dài \qty{0.15}{m} chỉ nhích đi với tốc độ \qty{0.26}{mm/s}.
+Kim đồng hồ quay đủ chậm để ta theo dõi được, @fig:rot-clock. Kim phút quay một vòng trong một giờ, nên $T = \qty{3600}{s}$ và tốc độ góc của kim phút là $2\pi/\qty{3600}{s} = \qty{1.745e-3}{rad/s}$. Kim giờ quay một vòng trong 12 giờ, $T = \qty{43200}{s}$, nên tốc độ góc của nó là \qty{1.454e-4}{rad/s}. Tốc độ góc này chỉ bằng một phần mười hai của kim phút. Nhìn từ phía trước, cả hai kim đều quay cùng chiều kim đồng hồ, nên cả hai vận tốc góc đều âm. Đầu kim phút dài \qty{0.15}{m} chỉ nhích đi với tốc độ \qty{0.26}{mm/s}.
 
 ::: figure fig:rot-clock {fig=s15-10-clock width=0.5}
 Đồng hồ từ 12:00 tới 12:15. Trong cùng thời gian đó, kim phút quay được $\pi/2$ rad, còn kim giờ quay được $\pi/24$ rad. Hãy so sánh hai cung.
