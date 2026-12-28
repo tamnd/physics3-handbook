@@ -68,7 +68,7 @@ $$ P = \tfrac14\sin^2 2\theta . $$ {#eq:brk-third}
 @fig:brk-third shows it. At $45°$ this is $\frac14$. At $20°$ it is 0.10, so less light comes through. At $0°$ nothing comes through. The middle film then copies the first one, and the photons keep the direction that the last film stops. Of the light from the window the first film passes a half. So the bright square in @fig:brk-opening (b) has one eighth of the light of the window.
 
 ::: figure fig:brk-third {fig=q2-05-third width=1}
-Three films. (a) The two steps for $\theta = 30°$: from the direction $0°$ to the middle film, and from there to the last one. The thin arrow is stopped at each film. (b) The probability to pass the middle film and the last one, against the angle of the middle film.
+Three films. (a) The two steps for $\theta = 30°$: from the direction $0°$ to the middle film, and from there to the last one. The dashed pieces are stopped at the films. (b) The probability to pass the middle film and the last one, against the angle of the middle film.
 :::
 
 Now you see what was wrong with "a film only takes light away". It is true for the number of photons. But the film also changes those that it lets through. We are used to sieves. A sieve sorts things by a property that they have already. Suppose that films were sieves. A photon that gets through all three films would also get through the first and the last one without the middle one. So the third film could only make it darker. You see with your own eyes that it gets brighter. A film is not a sieve.
@@ -88,5 +88,5 @@ The part of the light behind the first film that gets through a row of films to 
 ::: check chk:brk-three-films
 1. A photon passes a film at $0°$ and then meets a film at $60°$. Find the amplitude to pass and the probability to pass. What is its direction behind the film?
 2. The middle film of three stands between $0°$ and $90°$, and you let it turn once around. How often does the light come and go?
-3. A friend says: "The middle film turns the photons, so that they fit the last film." Which photons does he forget?
+3. A friend says: "The middle film turns the photons, so that they fit the last film." Which photons does this forget?
 :::

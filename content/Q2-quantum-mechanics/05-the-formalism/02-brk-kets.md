@@ -20,7 +20,7 @@ A ket is no arrow in the room, although for a photon the two look the same. It i
 
 ## Turn the axes
 
-Your friend has the basis $\lvert\beta\rangle$ and $\lvert\beta + 90°\rangle$ with $\beta = 45°$. Which list does he write? Draw the arrow of the photon first. Then draw your axes and his, @fig:brk-two-bases. The arrow does not move when he turns his axes. Only its shadows change.
+Your friend has the basis $\lvert\beta\rangle$ and $\lvert\beta + 90°\rangle$ with $\beta = 45°$. Which numbers stand in the second list? Draw the arrow of the photon first. Then draw both pairs of axes, @fig:brk-two-bases. The arrow does not move when the axes turn. Only its shadows change.
 
 ::: figure fig:brk-two-bases {fig=q2-05-two-bases width=1}
 One state and two lists. The accent arrow is the same in both panels. (a) In your basis its components are 0.6 and 0.8. (b) In the basis of your friend, turned by $45°$, they are 0.99 and 0.14.
@@ -34,15 +34,15 @@ Put this into $a\,\lvert\mathrm{H}\rangle + b\,\lvert\mathrm{V}\rangle$ and coll
 
 The components in the turned basis are
 $$ a' = a\cos\beta + b\sin\beta , \qquad b' = -a\sin\beta + b\cos\beta . $$ {#eq:brk-turn}
-For $a = \cos\alpha$ and $b = \sin\alpha$ this gives $a' = \cos(\alpha - \beta)$. The square of this is Malus's law for the angle between the photon and the film of your friend. So @eq:brk-turn knows all films at once. Your two numbers are enough to foretell what happens at any film, and so are his.
+For $a = \cos\alpha$ and $b = \sin\alpha$ this gives $a' = \cos(\alpha - \beta)$. The square of this is Malus's law for the angle between the photon and the film of your friend. So @eq:brk-turn knows all films at once. Your two numbers are enough to foretell what happens at any film, and so are the other two.
 
 ::: example ex:brk-friend (The list of your friend)
 You have $a = 0.6$ and $b = 0.8$. With $\beta = 45°$ both the sine and the cosine are 0.7071. So your friend writes
 $$ a' = 0.7071 \times (0.6 + 0.8) = 0.990 , \qquad b' = 0.7071 \times (-0.6 + 0.8) = 0.141 . $$
-The squares are 0.98 and 0.02, and their sum is 1. As a check, look at the angles. Your numbers belong to the direction $53.1°$. This is $8.1°$ away from his first axis, and $\cos 8.1° = 0.990$.
+The squares are 0.98 and 0.02, and their sum is 1. As a check, look at the angles. Your numbers belong to the direction $53.1°$. This is $8.1°$ away from the first axis of your friend, and $\cos 8.1° = 0.990$.
 :::
 
-A photon at $45°$ is a superposition for you. For your friend it is one of his two basis states, as simple as a state can be. So it makes no sense to ask if a state "is" a superposition. You must say of what.
+A photon at $45°$ is a superposition for you. For your friend it is one of the two basis states, as simple as a state can be. So it makes no sense to ask if a state "is" a superposition. You must say of what.
 
 ## Components with a phase
 

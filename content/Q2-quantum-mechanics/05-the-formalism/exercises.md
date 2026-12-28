@@ -23,7 +23,7 @@ The clicks behind a film for 1000 photons at each angle, for @exr:brk-counts.
 :::
 
 ::: exercise exr:brk-real-films (Films that take away more) {level=2 kind=computation}
-A real film lets only 80 % of the light through that swings along its axis. Across the axis it lets nothing through. Behind the first film, $N$ more films lead the light to $90°$ in $N$ equal steps. (a) Write down the part of the light that comes through. (b) Compute it for $N = 1$ to 6. Which $N$ is best? (c) How much better would ideal films be for this $N$? (d) What happens for a very large $N$, with real films and with ideal ones?
+A real film lets only 80 % of the light through that swings along its axis. Across the axis it lets nothing through. Behind the first film, $N$ more films lead the light to $90°$ in $N$ equal steps. (a) Write down the part of the light that comes through. (b) Compute it for $N = 1$ to 6. Which $N$ is best? (c) How much better would ideal films be for this $N$? (d) What happens when $N$ grows without end, with real films and with ideal ones?
 :::
 
 ::: exercise exr:brk-best-row (The best angles) {level=3 kind=derivation}
@@ -45,7 +45,7 @@ $$ \tfrac{1}{\sqrt2}(1, i) , \quad \tfrac{1}{\sqrt2}(i, -1) , \quad \tfrac{1}{\s
 :::
 
 ::: exercise exr:brk-list (A list of energies) {level=2 kind=data}
-@fig:brk-ex-list shows the amplitudes of an electron in a box for the levels of the box. (a) Is the length of this state 1? (b) The energy is measured. Which results are possible, and how often does each one come? (c) Find the mean energy in units of $E_1$. (d) In the middle of the box $\psi_1 = \sqrt{2/a}$ and $\psi_3 = -\sqrt{2/a}$. How large is the density there? (e) A friend forgets the sign of the second amplitude. How large is his density in the middle? Does he get another mean energy?
+@fig:brk-ex-list shows the amplitudes of an electron in a box for the levels of the box. (a) Is the length of this state 1? (b) The energy is measured. Which results are possible, and how often does each one come? (c) Find the mean energy in units of $E_1$. (d) In the middle of the box $\psi_1 = \sqrt{2/a}$ and $\psi_3 = -\sqrt{2/a}$. How large is the density there? (e) A friend forgets the sign of the second amplitude. How large is the density in the middle now? Does the mean energy change?
 :::
 
 ::: figure fig:brk-ex-list {fig=q2-05-ex-list width=0.75}
