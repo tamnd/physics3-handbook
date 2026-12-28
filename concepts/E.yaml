@@ -1692,7 +1692,7 @@
     vi: hốc cộng hưởng quang học
   forms:
     en: [optical cavities]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/04-fpi-cavity
   prerequisites: [fabry-perot-interferometer]
 - id: longitudinal-mode
   term:
@@ -1700,7 +1700,7 @@
     vi: mode dọc
   forms:
     en: [longitudinal modes]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/04-fpi-cavity
   prerequisites: [optical-cavity, standing-wave]
 - id: huygens-fresnel-principle
   term:

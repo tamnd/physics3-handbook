@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-09-exr-ring.py in Vietnamese.
+'in': 'vào'
+'out': 'ra'
+'round trip $32.9\ \mathrm{m}$': 'vòng đi về $32{,}9\ \mathrm{m}$'
+'not to scale': 'không theo tỉ lệ'
+'A sketch from above, not to scale, of the input mode cleaner of LIGO: three mirrors at the corners of a long thin triangle. Two flat mirrors sit close together at the left end, one above the other, and a curved mirror sits at the far right corner. A beam marked in enters through the upper mirror and runs to the far mirror, back to the lower mirror, and up to the upper mirror again, with arrows all one way round. A beam marked out leaves through the lower mirror. A label reads round trip 32.9 metres.': 'Hình vẽ nhìn từ trên xuống, không theo tỉ lệ, hốc lọc mode đầu vào của LIGO: ba gương ở ba đỉnh của một tam giác dài và hẹp. Hai gương phẳng đặt sát nhau ở đầu bên trái, gương này trên gương kia, và một gương cong ở đỉnh xa bên phải. Một chùm ghi vào đi qua gương trên tới gương xa, quay về gương dưới, rồi lên lại gương trên, các mũi tên đều đi một chiều. Một chùm ghi ra ló ra qua gương dưới. Một nhãn ghi vòng đi về 32,9 mét.'
