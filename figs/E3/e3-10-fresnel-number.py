@@ -66,7 +66,9 @@ ALT = ("Three graphs of the irradiance behind a slit 1.0 mm wide, against the di
        "two zeros, with weak bands beside it.")
 
 
-@figure("e3-10-fresnel-number", size=(W(1.0), 1.75), panels=3, share=False, alt=ALT)
+# 0.08 in narrower than W(1.0): the axis name of (c) sets slightly wider than figlib reckons, and the svg
+# must stay within 381.2 pt
+@figure("e3-10-fresnel-number", size=(W(1.0) - 0.08, 1.75), panels=3, share=False, alt=ALT)
 def fresnel_number(*cs):
     for c, (L, xr, ticks, ltxt), (xs, ys), nf in zip(cs, CASES, DATA, ("3.85", "0.385", "0.0385")):
         top = 1.55 * np.max(ys)
