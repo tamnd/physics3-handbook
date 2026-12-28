@@ -133,7 +133,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the number of states below an energy'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
@@ -408,7 +408,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the unit of energy of a cube'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
@@ -567,7 +567,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the volume of a box'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
@@ -665,7 +665,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the angle from the axis $z$'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
@@ -1157,7 +1157,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the moment of inertia of a molecule'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
@@ -1430,7 +1430,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the mass of a particle; elsewhere the number of a value of $L_z$'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
@@ -1782,7 +1782,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a side of a box; elsewhere the speed of light'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
@@ -1883,7 +1883,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the value of $\hat{L}^2$ in units of $\hbar^2$; elsewhere a wavelength'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
@@ -2973,7 +2973,7 @@ symbols:
     volume: E1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the part of a wave function that depends on $x$'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
@@ -4765,7 +4765,7 @@ symbols:
     volume: M2
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a side of a box'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
@@ -5333,7 +5333,7 @@ symbols:
     volume: M2
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a side of a box'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
@@ -5570,7 +5570,7 @@ symbols:
     volume: M2
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the angle of a small turn'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
@@ -6429,7 +6429,7 @@ symbols:
     volume: F3
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the radius of a ball in the space of the three numbers; elsewhere the radius of a ring'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
@@ -6800,7 +6800,7 @@ symbols:
     volume: F3
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the angle around the axis $z$'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
@@ -9578,7 +9578,7 @@ symbols:
     volume: F1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the part of a wave function that depends on $\theta$'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
@@ -9935,7 +9935,7 @@ symbols:
     volume: E3
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the number of half waves along $x$ in a box'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
@@ -9946,7 +9946,7 @@ symbols:
     volume: E3
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the number of half waves along $y$ in a box'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
@@ -10537,7 +10537,7 @@ symbols:
     volume: F1
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
-      - scope: Q2/07-angular-momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the orbital quantum number'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves

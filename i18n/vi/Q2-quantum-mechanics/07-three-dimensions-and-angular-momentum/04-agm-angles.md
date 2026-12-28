@@ -1,6 +1,6 @@
 ---
 title: Quay theo các góc
-source: content/Q2-quantum-mechanics/07-angular-momentum/04-agm-angles.md
+source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/04-agm-angles.md
 source_hash: "53972e98"
 translator: agent
 reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
-source: content/Q2-quantum-mechanics/07-angular-momentum/summary.md
-source_hash: "42dd6cb5"
+source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/summary.md
+source_hash: "c492fdf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,5 +46,6 @@ reviewed_by: ""
 | $m_l$ | số lượng tử từ | @sec:agm-ladder |
 | $\lvert l, m_l\rangle$ | trạng thái có $L^2$ và $L_z$ xác định | @sec:agm-ladder |
 | $I$ | mômen quán tính | @sec:agm-ladder |
+| $E_l$ | năng lượng của một phân tử đang quay | @sec:agm-ladder |
 | $\theta$, $\phi$ | góc tính từ trục $z$, và góc quanh trục ấy | @sec:agm-angles |
 | $\Theta$ | phần của hàm sóng phụ thuộc vào $\theta$ | @sec:agm-angles |

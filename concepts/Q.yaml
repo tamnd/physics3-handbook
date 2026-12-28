@@ -1127,7 +1127,7 @@
     vi: độ suy biến
   forms:
     en: [degeneracies]
-  home: Q2/07-angular-momentum/01-agm-box
+  home: Q2/07-three-dimensions-and-angular-momentum/01-agm-box
   prerequisites: [stationary-state, superposition-of-states]
 - id: orbital-quantum-number
   term:
@@ -1135,5 +1135,5 @@
     vi: số lượng tử quỹ đạo
   forms:
     en: [orbital quantum numbers]
-  home: Q2/07-angular-momentum/03-agm-ladder
+  home: Q2/07-three-dimensions-and-angular-momentum/03-agm-ladder
   prerequisites: [magnetic-quantum-number, angular-momentum, commutator-of-operators]

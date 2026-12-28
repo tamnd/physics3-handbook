@@ -1,6 +1,6 @@
 ---
 title: Mômen động lượng là một toán tử
-source: content/Q2-quantum-mechanics/07-angular-momentum/02-agm-operators.md
+source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/02-agm-operators.md
 source_hash: "db0abcc3"
 translator: agent
 reviewed_by: ""
