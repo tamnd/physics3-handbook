@@ -66,7 +66,6 @@ title: Summary
 | $\lambda$ | the wavelength of light | @sec:col-light-and-colour |
 | $f$ | the frequency of light | @sec:col-light-and-colour |
 | $c$ | the speed of light in empty space | @sec:col-light-and-colour |
-| $a$, $b$ | the powers of the green and the red line of a metamer | @sec:col-light-and-colour |
 | $P_\mathrm{s}$ | the power scattered by a molecule | @sec:col-scattering |
 | $P_0$ | the power of a beam before it crosses the air | @sec:col-scattering |
 | $P$ | the power of a beam after it crosses the air, or the degree of polarisation | @sec:col-scattering |

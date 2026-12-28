@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-03-curve.py in Vietnamese.
+'Two graphs of the forward current of a small diode against its voltage, from 0 to 1 volt. In the first the current axis goes to 100 milliamperes: the curve lies on the axis up to about 0.65 volts and then rises almost straight up, through the points 10 milliamperes at 0.73 volts and 100 milliamperes at 0.87 volts. In the second the current axis goes only to 1 milliampere: the same curve now leaves the axis near 0.45 volts and passes 0.1 milliamperes at 0.49 volts and 1 milliampere at 0.62 volts.': 'Hai đồ thị dòng điện thuận của một điốt nhỏ theo hiệu điện thế trên nó, từ 0 đến 1 vôn. Ở đồ thị thứ nhất, trục dòng điện lên tới 100 miliampe: đường cong nằm sát trục đến khoảng 0,65 vôn rồi vọt lên gần như thẳng đứng, qua các điểm 10 miliampe ở 0,73 vôn và 100 miliampe ở 0,87 vôn. Ở đồ thị thứ hai, trục dòng điện chỉ lên tới 1 miliampe: cũng đường cong ấy giờ rời trục ở gần 0,45 vôn, qua 0,1 miliampe ở 0,49 vôn và 1 miliampe ở 0,62 vôn.'
+'(a)~up to 100 mA': '(a)~thang đến 100 mA'
+'(b)~up to 1 mA': '(b)~thang đến 1 mA'
+'seems to start': 'có vẻ bắt đầu'

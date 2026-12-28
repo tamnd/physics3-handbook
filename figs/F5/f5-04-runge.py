@@ -51,7 +51,7 @@ def rungefig(a, b):
     for x, y in zip(XC, YC):
         g.point(x, y, r=1.5, color="accent")
     a.text(g(-0.86, 1.8), "equal", pos="right")
-    a.text(g(0.3, 0.75), "Chebyshev", pos="right", color="accent")
+    a.text(g(0.1, 1.25), "Chebyshev", pos="right", color="accent")
     a.caption = "the polynomials"
     h = ph.Frame(b, (4, 22), (-3.2, 2.3), box=(0, 0, 2.3, 1.7))
     h.axes("n", "|\\text{error}|", "", "", xticks=[5, 9, 13, 17, 21], yticks=[-3, -2, -1, 0, 1, 2],

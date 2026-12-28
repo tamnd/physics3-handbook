@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.48pt" height="159.11pt" viewBox="0 0 376.48 159.11">
 <!-- figure f5-04-runge from figs/F5/f5-04-runge.py, function rungefig; fig:drv-runge -->
-<metadata id="m3-figure">{"name": "f5-04-runge", "source": "figs/F5/f5-04-runge.py", "function": "rungefig", "labels": ["fig:drv-runge"], "sha256": "0e758abb12c267c4cda0a362c1859f3e0a36a6e6768e9119d854f3785e944d1b", "alt": "Two graphs. Left: y from about -0.3 to 2 against x from -1 to 1. A black bell-shaped curve rises from near 0 at both ends to 1 at x = 0. A dashed curve passes through eleven equally spaced hollow dots on the bell. It follows the bell in the middle but swings near the ends, up to about 2 near x = -0.94 and x = 0.94. It is labelled equal. An accent curve passes through eleven accent dots that crowd towards the ends. It lies close to the bell everywhere and is labelled Chebyshev. Right: the largest error on a logarithmic scale, from 10 to the -3 to 100, against the number of nodes, from 5 to 21. Hollow dots, labelled equal, rise from about 0.4 to about 60. Accent dots, labelled Chebyshev, fall from about 0.4 to about 0.015. Black dots, labelled spline, fall from about 0.3 to about 0.003."}</metadata>
+<metadata id="m3-figure">{"name": "f5-04-runge", "source": "figs/F5/f5-04-runge.py", "function": "rungefig", "labels": ["fig:drv-runge"], "sha256": "768c003be6044cf784b994d44aee0427e7f75de3b531f24184e088147fd184da", "alt": "Two graphs. Left: y from about -0.3 to 2 against x from -1 to 1. A black bell-shaped curve rises from near 0 at both ends to 1 at x = 0. A dashed curve passes through eleven equally spaced hollow dots on the bell. It follows the bell in the middle but swings near the ends, up to about 2 near x = -0.94 and x = 0.94. It is labelled equal. An accent curve passes through eleven accent dots that crowd towards the ends. It lies close to the bell everywhere and is labelled Chebyshev. Right: the largest error on a logarithmic scale, from 10 to the -3 to 100, against the number of nodes, from 5 to 21. Hollow dots, labelled equal, rise from about 0.4 to about 60. Accent dots, labelled Chebyshev, fall from about 0.4 to about 0.015. Black dots, labelled spline, fall from about 0.3 to about 0.003."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,17 +197,17 @@
 <use xlink:href="#glyph-2-4" x="47.539" y="37.681"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-5" x="104.672" y="79.889"/>
-<use xlink:href="#glyph-2-6" x="110.433" y="79.889"/>
-<use xlink:href="#glyph-2-0" x="115.23" y="79.889"/>
-<use xlink:href="#glyph-2-7" x="119.215" y="79.889"/>
-<use xlink:href="#glyph-2-8" x="123.611" y="79.889"/>
-<use xlink:href="#glyph-2-9" x="128.203" y="79.889"/>
-<use xlink:href="#glyph-2-6" x="131.681" y="79.889"/>
-<use xlink:href="#glyph-2-0" x="136.478" y="79.889"/>
+<use xlink:href="#glyph-2-5" x="91.818" y="59.79"/>
+<use xlink:href="#glyph-2-6" x="97.578" y="59.79"/>
+<use xlink:href="#glyph-2-0" x="102.375" y="59.79"/>
+<use xlink:href="#glyph-2-7" x="106.361" y="59.79"/>
+<use xlink:href="#glyph-2-8" x="110.757" y="59.79"/>
+<use xlink:href="#glyph-2-9" x="115.349" y="59.79"/>
+<use xlink:href="#glyph-2-6" x="118.826" y="59.79"/>
+<use xlink:href="#glyph-2-0" x="123.623" y="59.79"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-10" x="140.41" y="79.889"/>
+<use xlink:href="#glyph-2-10" x="127.555" y="59.79"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-11" x="54.431" y="150.821"/>

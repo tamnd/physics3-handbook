@@ -1236,17 +1236,20 @@
 - id: tensor-transformation-rule
   term:
     en: tensor transformation rule
-  home: F4/12-tensors
+    vi: quy tắc biến đổi tenxơ
+  home: F4/12-tensors/02-tns-rotations
   prerequisites: []
 - id: principal-axes-method
   term:
     en: principal axes of a tensor
-  home: F4/12-tensors
+    vi: các trục chính của tenxơ
+  home: F4/12-tensors/03-tns-inertia
   prerequisites: [tensor-transformation-rule, principal-axes-of-inertia]
 - id: traction-on-a-plane
   term:
     en: traction on a plane
-  home: F4/12-tensors
+    vi: vectơ ứng suất trên một mặt
+  home: F4/12-tensors/04-tns-stress
   prerequisites: [tensor-transformation-rule]
 - id: stationary-path
   term:
@@ -1334,3 +1337,25 @@
     vi: độ phân giải của máy dò
   home: F6/01-probability-for-data/05-prb-transform
   prerequisites: [instrument-resolution, experimental-standard-deviation]
+- id: likelihood-function
+  term:
+    en: likelihood function
+    vi: hàm hợp lí
+  forms:
+    en: [likelihood functions]
+  home: F6/02-likelihood/01-lik-function
+  prerequisites: [tail-probability]
+- id: maximum-likelihood-estimate
+  term:
+    en: maximum-likelihood estimate
+    vi: ước lượng hợp lí cực đại
+  forms:
+    en: [maximum-likelihood estimates]
+  home: F6/02-likelihood/02-lik-maximum
+  prerequisites: [likelihood-function]
+- id: score
+  term:
+    en: score
+    vi: hàm điểm
+  home: F6/02-likelihood/02-lik-maximum
+  prerequisites: [maximum-likelihood-estimate]

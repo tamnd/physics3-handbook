@@ -1,0 +1,10 @@
+source: content/F4-mathematical-methods-for-physics-ii/12-tensors/chapter.yaml
+source_hash: "6eed4572"
+translator: agent
+reviewed_by: ""
+title: Tenxơ Descartes
+budget: 35
+concepts: [tensor-transformation-rule, principal-axes-method, traction-on-a-plane]
+figures: [f4-12-opening, f4-12-predict, f4-12-levi, f4-12-axes, f4-12-table, f4-12-dumbbell, f4-12-spin, f4-12-ellipse, f4-12-cut, f4-12-wedge, f4-12-can, f4-12-mohr, f4-12-exr-runway, f4-12-exr-coin, f4-12-exr-scarf, f4-12-exr-chalk]
+sims: []
+sources: [euler1765, cauchy1827, mohr1882, ricci1900, einstein1916, boas2006, riley2006, arfken2013, feynman1964, landau1976, morin2008, kleppner2014, kundu2016]

@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-12-shapes.py in Vietnamese.
+'Gaussian': 'Gauss'
+'triangle': 'tam giác'
+'square': 'vuông'
+'(a)~three packets with $\Delta x = 1$': '(a)~ba bó sóng với $\Delta x = 1$'
+'(b)~$|\phi|^2$ against $k$': '(b)~$|\phi|^2$ theo $k$'
+'Two graphs side by side. Graph a: three packets against the position, all with the same width: a bell-shaped Gaussian, a triangle and a flat-topped square with sharp edges. Graph b: their probability densities against the wave number on one axis: the Gaussian falls smoothly to zero, the triangle has a central peak that falls almost to zero, and the square has a central peak with side lobes that fall off slowly. A key gives the products 0.500, 0.548 and infinity for the three shapes.': 'Hai đồ thị đặt cạnh nhau. Đồ thị a: ba bó sóng theo vị trí, cùng một độ rộng: một hàm Gauss hình chuông, một tam giác và một bó sóng vuông đỉnh phẳng có mép dốc đứng. Đồ thị b: mật độ xác suất của chúng theo số sóng trên cùng một trục: đường Gauss giảm đều về 0, đường của tam giác có một đỉnh giữa giảm gần tới 0, còn đường của bó sóng vuông có một đỉnh giữa với các thuỳ bên giảm chậm. Một bảng chú thích ghi tích 0,500; 0,548 và vô cùng cho ba dạng.'

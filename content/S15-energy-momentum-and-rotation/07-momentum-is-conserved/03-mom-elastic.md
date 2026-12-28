@@ -87,5 +87,5 @@ The velocities after an elastic collision with cart 2 at rest, as fractions of $
 2. A cart of \qty{3.0}{kg} at \qty{2.0}{m/s} hits a cart of \qty{1.0}{kg} at rest elastically. Find $v_1'$ and $v_2'$.
 3. Check both conservation laws for the carts of question 2.
 4. A table-tennis ball at \qty{5.0}{m/s} hits a bowling ball at rest head on, elastically. Say what each ball does.
-5. Two carts approach each other at \qty{4.0}{m/s} and collide elastically. Find the speed at which they separate.
+5. Two carts come together with a speed of approach of \qty{4.0}{m/s} and collide elastically. Find their speed of separation.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.88pt" height="137.51pt" viewBox="0 0 357.88 137.51">
 <!-- figure q1-11-lab-setup from figs/Q1/q1-11-lab-setup.py, function lab_setup; fig:dbw-lab-setup -->
-<metadata id="m3-figure">{"name": "q1-11-lab-setup", "source": "figs/Q1/q1-11-lab-setup.py", "function": "lab_setup", "labels": ["fig:dbw-lab-setup"], "sha256": "64445878000130c450bc21b878c5710da082706579cad5fd1618778a9ac71fe5", "sidecar": "b3f4396a9ee52ee47c312923bd247d7e73d0eb78aec847b5895727fac8280b07", "alt": "Two panels. Panel a is a side view, not to scale. At the left a laser pointer lies on a pile of books. Its beam goes to the right through a card standing upright, labelled hair on card. The beam spreads into a fan that reaches a sheet of paper on a wall at the right. A dimension line from the card to the wall is marked L equals 2.00 m. Panel b shows the card seen along the beam, a rectangle with a round hole. A thin line, the hair, crosses the hole and is held by two strips of tape. A small spot of the beam sits on the hair in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "q1-11-lab-setup", "source": "figs/Q1/q1-11-lab-setup.py", "function": "lab_setup", "labels": ["fig:dbw-lab-setup"], "sha256": "265bad8344f3eae33d28377b01989c362d32876133075d912bd0a99f3a7aebe0", "sidecar": "b3f4396a9ee52ee47c312923bd247d7e73d0eb78aec847b5895727fac8280b07", "alt": "Two panels. Panel a is a side view, not to scale. At the left a laser pointer lies on a pile of books. Its beam goes to the right through a card standing upright, labelled hair on card. The beam spreads into a fan that reaches a sheet of paper on a wall at the right. A dimension line from the card to the wall is marked L equals 2.00 m. Panel b shows the card seen along the beam, a rectangle with a round hole. A thin line, the hair, crosses the hole and is held by two strips of tape. A small spot of the beam sits on the hair in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,28 +262,28 @@
 <use xlink:href="#glyph-0-8" x="287.68" y="9.866"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="317.04" y="44.651"/>
-<use xlink:href="#glyph-0-27" x="321.444" y="44.651"/>
-<use xlink:href="#glyph-0-15" x="325.528" y="44.651"/>
-<use xlink:href="#glyph-0-20" x="330.37" y="44.651"/>
+<use xlink:href="#glyph-0-4" x="314.498" y="94.042"/>
+<use xlink:href="#glyph-0-27" x="318.902" y="94.042"/>
+<use xlink:href="#glyph-0-15" x="322.985" y="94.042"/>
+<use xlink:href="#glyph-0-20" x="327.828" y="94.042"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-28" x="337.071" y="44.651"/>
-<use xlink:href="#glyph-0-29" x="341.592" y="44.651"/>
-<use xlink:href="#glyph-0-15" x="344.013" y="44.651"/>
-<use xlink:href="#glyph-0-3" x="348.856" y="44.651"/>
+<use xlink:href="#glyph-0-28" x="334.529" y="94.042"/>
+<use xlink:href="#glyph-0-29" x="339.05" y="94.042"/>
+<use xlink:href="#glyph-0-15" x="341.471" y="94.042"/>
+<use xlink:href="#glyph-0-3" x="346.314" y="94.042"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="240.732" y="80.034"/>
-<use xlink:href="#glyph-0-11" x="244.216" y="80.034"/>
-<use xlink:href="#glyph-0-12" x="248.693" y="80.034"/>
+<use xlink:href="#glyph-0-0" x="274.825" y="55.737"/>
+<use xlink:href="#glyph-0-11" x="278.309" y="55.737"/>
+<use xlink:href="#glyph-0-12" x="282.786" y="55.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="253.347" y="80.034"/>
-<use xlink:href="#glyph-0-13" x="256.171" y="80.034"/>
+<use xlink:href="#glyph-0-6" x="287.441" y="55.737"/>
+<use xlink:href="#glyph-0-13" x="290.264" y="55.737"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="260.736" y="80.034"/>
+<use xlink:href="#glyph-0-2" x="294.829" y="55.737"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="220.989" y="129.871"/>

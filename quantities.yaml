@@ -8138,6 +8138,54 @@
   dim: 1
   unit: 1
   home: E2/02-signals-in-time-and-frequency
+
+# E2 chapter 3, Diodes
+
+- symbol: 'I_\mathrm{D}'
+  name: current through a diode
+  dim: I
+  unit: A
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{D}'
+  name: voltage of a diode
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{F}'
+  name: fixed forward drop of a diode
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'I_\mathrm{S}'
+  name: saturation current of a diode
+  dim: I
+  unit: A
+  home: E2/03-diodes
+- symbol: 'n'
+  name: ideality factor of a diode
+  dim: 1
+  unit: 1
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{T}'
+  name: thermal voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'r_\mathrm{d}'
+  name: dynamic resistance of a diode
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{p}'
+  name: peak of the AC voltage that feeds a rectifier
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'f_\mathrm{r}'
+  name: frequency of the peaks at the output of a rectifier
+  dim: T^-1
+  unit: Hz
+  home: E2/03-diodes
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T
@@ -8473,3 +8521,143 @@
   dim: L^3 M T^-2
   unit: J m
   home: Q2/03-scattering-and-tunnelling
+- symbol: 'G'
+  name: exponent of the transmission through a hill
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_1'
+  name: inner turning point of a hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_2'
+  name: outer turning point of a hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\kappa_\mathrm{m}'
+  name: largest constant of the tail in a hill
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'b'
+  name: half of the width of a hill at its foot
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'c'
+  name: half of the width of a hill at the energy of the particle
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'Q'
+  name: energy that an alpha decay sets free
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_1'
+  name: inner turning point of the nuclear hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_2'
+  name: outer turning point of the nuclear hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_0'
+  name: constant of the nuclear radius
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\beta_1'
+  name: angle with the cosine of the root of r_1 over r_2
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 't_{1/2}'
+  name: half-life of an alpha decay
+  dim: T
+  unit: s
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 's'
+  name: distance between two pieces of metal
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\mathcal{E}'
+  name: field strength at the surface of a metal
+  dim: L M T^-3 I^-1
+  unit: V/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\sigma_x'
+  name: width of a packet in front of a barrier
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'd'
+  name: gap between a prism and a lens
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'y'
+  name: distance from the middle of a dark spot
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'R_\mathrm{L}'
+  name: radius of curvature of the face of a lens
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_\mathrm{e}'
+  name: bond length of a molecule
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'k'
+  name: stiffness of the spring between two atoms
+  dim: M T^-2
+  unit: N/m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\mu'
+  name: reduced mass of a molecule
+  dim: M
+  unit: kg
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\omega'
+  name: angular frequency of an oscillator
+  dim: T^-1
+  unit: 1/s
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'x_0'
+  name: length of an oscillator
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\xi'
+  name: distance in units of the length of the oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\varepsilon'
+  name: energy in steps of the oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'E_n'
+  name: levels of the oscillator
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'A_n'
+  name: turning distance of a ball on a spring
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'P_\mathrm{out}'
+  name: chance to be beyond the turning points
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator

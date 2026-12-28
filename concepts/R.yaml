@@ -105,6 +105,22 @@
     vi: sự kéo theo ánh sáng
   home: R1/04-the-lorentz-transformation/06-lrt-fizeau-lab
   prerequisites: [velocity-addition, refractive-index]
+- id: spacetime-diagram
+  term:
+    en: spacetime diagram
+    vi: giản đồ không thời gian
+  forms:
+    en: [spacetime diagrams]
+  home: R1/05-spacetime-diagrams/01-std-world-lines
+  prerequisites: [lorentz-transformation]
+- id: world-line
+  term:
+    en: world line
+    vi: đường vũ trụ
+  forms:
+    en: [world lines]
+  home: R1/05-spacetime-diagrams/01-std-world-lines
+  prerequisites: [spacetime-diagram]
 - id: proper-time
   term:
     en: proper time

@@ -8,7 +8,7 @@ Two toy cars roll toward each other on a table, a moment before they hit. The po
 
 Roll two toy cars toward each other across a table, @fig:mom-opening. In a few thousandths of a second they hit, and both cars change their velocities. Sometimes they bounce apart, and sometimes they lock and roll on together. The forces of the hit are large and change fast, so they are hard to measure. Can we still predict how the cars move after the hit?
 
-This chapter answers with one law: in a collision, the total momentum of the two bodies stays the same. The first section finds this law and its condition, and the next three sections use it for bodies that stick together or bounce apart.
+This chapter answers with one law: in a collision, the total momentum of the two bodies stays the same. The first section finds this law and its condition. The next five sections use it for bodies that stick together or bounce apart, for recoil and for collisions in a plane. Then the law gives the speed of a musket ball, and a lab tests it with two toy cars.
 
 ::: note {for=teachers}
 Goal: momentum is always conserved in a collision of a closed system, and kinetic energy only sometimes. Many learners treat the two quantities as one, so they use the conservation of energy for carts that stick together. How to help: measure both quantities in one lab, for a sticky and for a bouncy collision, and let the numbers decide. Ask for a written prediction first, as in an interactive lecture demonstration [@sokoloff1997].

@@ -1390,6 +1390,15 @@ corner angular frequency of a first-order filter: tần số góc gãy của m�
 corner frequency of a first-order filter: tần số gãy của một bộ lọc bậc một
 gain in decibels: hệ số khuếch đại tính theo đêxiben
 frequency over the resonance frequency: tỉ số giữa tần số và tần số cộng hưởng
+current through a diode: dòng điện qua điốt
+voltage of a diode: điện áp trên điốt
+fixed forward drop of a diode: sụt áp thuận cố định của điốt
+saturation current of a diode: dòng bão hoà của điốt
+ideality factor of a diode: hệ số lí tưởng của điốt
+thermal voltage: điện áp nhiệt
+dynamic resistance of a diode: điện trở động của điốt
+peak of the AC voltage that feeds a rectifier: biên độ của điện áp xoay chiều cấp cho mạch chỉnh lưu
+frequency of the peaks at the output of a rectifier: tần số các đỉnh ở đầu ra của mạch chỉnh lưu
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 
@@ -1441,3 +1450,32 @@ width of a barrier or a well: bề rộng của rào hoặc của giếng
 clear energies of a barrier: các năng lượng trong suốt của rào
 transmission probability of one of two equal barriers: xác suất truyền qua của một trong hai rào giống nhau
 height of a thin barrier times its width: độ cao của một rào mỏng nhân với bề rộng của nó
+exponent of the transmission through a hill: số mũ của xác suất truyền qua một ngọn đồi
+inner turning point of a hill: điểm quay lui phía trong của đồi
+outer turning point of a hill: điểm quay lui phía ngoài của đồi
+largest constant of the tail in a hill: hằng số lớn nhất của cái đuôi trong đồi
+half of the width of a hill at its foot: nửa bề rộng của đồi ở chân
+half of the width of a hill at the energy of the particle: nửa bề rộng của đồi ở mức năng lượng của hạt
+energy that an alpha decay sets free: năng lượng mà phân rã alpha giải phóng
+inner turning point of the nuclear hill: điểm quay lui phía trong của đồi hạt nhân
+outer turning point of the nuclear hill: điểm quay lui phía ngoài của đồi hạt nhân
+constant of the nuclear radius: hằng số của bán kính hạt nhân
+angle with the cosine of the root of r_1 over r_2: góc có côsin bằng căn bậc hai của r_1 chia r_2
+half-life of an alpha decay: chu kì bán rã của phân rã alpha
+distance between two pieces of metal: khoảng cách giữa hai mẩu kim loại
+field strength at the surface of a metal: cường độ điện trường ở mặt kim loại
+width of a packet in front of a barrier: bề rộng của bó sóng trước rào
+gap between a prism and a lens: khe giữa lăng kính và thấu kính
+distance from the middle of a dark spot: khoảng cách tới tâm của vết tối
+radius of curvature of the face of a lens: bán kính cong của mặt thấu kính
+# Q2 chapter 4, The harmonic oscillator
+bond length of a molecule: độ dài liên kết của phân tử
+stiffness of the spring between two atoms: độ cứng của lò xo giữa hai nguyên tử
+reduced mass of a molecule: khối lượng rút gọn của phân tử
+angular frequency of an oscillator: tần số góc của dao động tử
+length of an oscillator: độ dài riêng của dao động tử
+distance in units of the length of the oscillator: khoảng cách tính theo độ dài riêng của dao động tử
+energy in steps of the oscillator: năng lượng tính theo bậc của dao động tử
+levels of the oscillator: các mức của dao động tử
+turning distance of a ball on a spring: khoảng cách quay lui của quả bóng trên lò xo
+chance to be beyond the turning points: xác suất ở ngoài các điểm quay lui

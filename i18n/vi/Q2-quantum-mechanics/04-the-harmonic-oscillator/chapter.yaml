@@ -1,0 +1,11 @@
+source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/chapter.yaml
+source_hash: "4ceadccb"
+translator: agent
+reviewed_by: ""
+title: Dao động tử điều hoà
+budget: 42
+concepts: [quantum-harmonic-oscillator]
+figures: [q2-04-opening, q2-04-well, q2-04-two-atoms, q2-04-ground, q2-04-costs, q2-04-bonds, q2-04-chains, q2-04-runaway, q2-04-why-equal, q2-04-states, q2-04-tails, q2-04-high, q2-04-ex-well, q2-04-ex-field, q2-04-ex-shots, q2-04-ex-density]
+sims: []
+data: [nist-co-levels]
+sources: [huber1979, planck1900b, mulliken1925, heisenberg1925, schrodinger1926b, urey1932, griffiths2018, shankar1994, landau1977]

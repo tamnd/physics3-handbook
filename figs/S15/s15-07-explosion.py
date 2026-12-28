@@ -34,7 +34,7 @@ def before(a):
     ph.spring(a, (x1 + W1 / 2, ys), (x2 - W2 / 2, ys), coils=5, width=0.08, lead=0.02)
     a.text((1.0, 0.5), "at rest", pos="above")
     a.label((1.0, YP), r"p_\text{total} = 0", pos="center")
-    positive(a, (1.55, YP - 0.25), 0.45)
+    positive(a, (1.6, YP - 0.36), 0.45)
 
 
 def after(b):

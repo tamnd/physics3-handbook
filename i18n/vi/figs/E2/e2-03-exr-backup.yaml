@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-03-exr-backup.py in Vietnamese.
+'A circuit. Two sources stand side by side on a common bottom wire: on the left a USB supply of 5.0 volts, on the right a coin cell of 3.0 volts. The top of each goes through its own diode, pointing right, to one node, and from the node a box marked clock goes down to the bottom wire. An arrow marks the current of 1.0 milliampere into the clock.': 'Một mạch điện. Hai nguồn đứng cạnh nhau trên một dây chung phía dưới: bên trái là nguồn USB 5,0 vôn, bên phải là pin cúc áo 3,0 vôn. Đầu trên của mỗi nguồn đi qua một điốt riêng, hướng sang phải, tới cùng một nút, và từ nút đó khối ghi đồng hồ đi xuống dây dưới. Một mũi tên chỉ dòng điện 1,0 miliampe đi vào đồng hồ.'
+'USB': 'USB'
+'coin cell': 'pin cúc áo'
+'clock': 'đồng hồ'

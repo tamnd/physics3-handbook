@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-02-newton.py in Vietnamese.
+'$S\;(\mathrm{\text{GeV}^{-1}})$': '$S\;(\mathrm{\text{GeV}^{-1}})$'
+'(a)~start at 96 GeV': '(a)~xuất phát từ 96 GeV'
+'(b)~start at the median': '(b)~xuất phát từ trung vị'
+'Two graphs of the score against the peak position M. (a) From 84 to 98 GeV the score wiggles: positive and high on the left, crossing zero near 90.5 GeV, and negative on the right. Two straight tangent lines start on the curve at 96 GeV and at 92.96 GeV and run down to zero at 92.96 and at 85.27 GeV, where the curve is almost flat. (b) A close view from 90.3 to 90.8 GeV: the curve is almost straight, and a tangent from 90.68 GeV meets zero at 90.46 GeV, beside the crossing at 90.48 GeV.': 'Hai đồ thị của hàm điểm theo vị trí đỉnh M. (a) Từ 84 đến 98 GeV hàm điểm uốn lượn: dương và lớn ở bên trái, cắt 0 gần 90,5 GeV, và âm ở bên phải. Hai đường tiếp tuyến thẳng xuất phát trên đường cong ở 96 GeV và ở 92,96 GeV, đi xuống tới 0 ở 92,96 và ở 85,27 GeV, nơi đường cong gần như nằm ngang. (b) Một hình phóng to từ 90,3 đến 90,8 GeV: đường cong gần như thẳng, và một tiếp tuyến từ 90,68 GeV gặp 0 ở 90,46 GeV, cạnh điểm cắt ở 90,48 GeV.'
