@@ -46,7 +46,7 @@ $$ \omega_\mathrm{c} = \frac{1}{RC} , \qquad f_\mathrm{c} = \frac{1}{2\pi RC} , 
 gọi là **tần số gãy** của bộ lọc. Ở đó điện kháng của tụ điện bằng điện trở, hệ số khuếch đại là $1/\sqrt{2} = 0{,}707$, và độ lệch pha là $-45^\circ$. Hệ số khuếch đại $1/\sqrt{2}$ làm công suất mà tín hiệu ra cấp cho tải giảm một nửa, nên tần số gãy còn được gọi là điểm nửa công suất. Tần số gãy là nơi bộ lọc bắt đầu cắt, chứ không phải một bức tường: tại tần số gãy nó vẫn cho qua 71 phần trăm biên độ, và ở hai lần tần số gãy là 45 phần trăm.
 
 ::: figure fig:sig-rc-gain-phase {fig=e2-02-rc-gain-phase width=1}
-Hệ số khuếch đại (a) và độ lệch pha (b) của bộ lọc thông thấp RC, nét liền, và của bộ lọc thông cao, nét đứt, theo tần số tính bằng đơn vị tần số gãy $f_\mathrm{c}$, trên các trục tuyến tính thông thường. Tại $f = f_\mathrm{c}$, cả hai hệ số khuếch đại đều là $0{,}707$, và độ lệch pha là $-45^\circ$ và $+45^\circ$. Trên các trục này, phần đuôi của mỗi đường bị ép sát vào một trục, và mục sau vẽ chúng trên các trục lôgarit.
+Hệ số khuếch đại (a) và độ lệch pha (b) của bộ lọc thông thấp RC, nét liền, và của bộ lọc thông cao, nét đứt, theo tần số tính bằng đơn vị tần số gãy $f_\mathrm{c}$, trên các trục tuyến tính thông thường. Tại $f = f_\mathrm{c}$, cả hai hệ số khuếch đại đều là $0{,}707$, và độ lệch pha là $-45^\circ$ và $+45^\circ$. Trên các trục này, phần đuôi của mỗi đường bị ép sát vào một trục, và mục sau vẽ chúng trên các trục logarit.
 :::
 
 ::: example ex:sig-corner (Một bộ lọc 10 kΩ và 10 nF)
@@ -92,6 +92,6 @@ Chương 1 còn để lại một lời cảnh báo. Mọi kết quả trên ch�
 ::: check chk:sig-response
 1. Một bộ lọc thông thấp có $R = \qty{4.7}{kΩ}$ và $C = \qty{22}{nF}$. Tìm tần số gãy của nó.
 2. Cho hệ số khuếch đại và độ lệch pha của một bộ lọc thông thấp RC ở hai lần tần số gãy của nó, và của một bộ lọc thông cao RC ở một nửa tần số gãy của nó.
-3. Một tín hiệu biên độ $\qty{1.0}{V}$ ở tần số gãy đi vào một bộ lọc thông thấp RC. Một đồng hồ đo và một dao động kí chỉ biên độ bao nhiêu trên điện trở và trên tụ điện? Vì sao chúng không cộng lại thành $\qty{1.0}{V}$?
+3. Một tín hiệu biên độ $\qty{1.0}{V}$ ở tần số gãy đi vào một bộ lọc thông thấp RC. Một đồng hồ đo và một máy hiện sóng chỉ biên độ bao nhiêu trên điện trở và trên tụ điện? Vì sao chúng không cộng lại thành $\qty{1.0}{V}$?
 4. Một bộ lọc thông thấp RC có tần số gãy $\qty{1.0}{kHz}$. Một hàm sin chậm $\qty{10}{Hz}$ bị trễ bao nhiêu khi đi qua nó?
 :::

@@ -29,7 +29,7 @@ title: Solutions
 ::: answer chk:sig-bode
 1. $20\log_{10}5 = 14.0$ dB, $20\log_{10}0.2 = -14.0$ dB, and $20\log_{10}3000 = 69.5$ dB. $-12$ dB is the ratio $10^{-0.6} = 0.251$, about a quarter: two factors of 2, $6$ dB each.
 2. The chain has $+57$ dB, a factor $10^{57/20} = 708$, so the output is $\qty{3.54}{V}$ rms.
-3. The sketch gives $-20\log_{10}30 = -29.5$ dB. The true gain is $-10\log_{10}901 = -29.55$ dB, a ratio of $0.0333$: three decades of frequency from the corner, the sketch is off by $0.005$ dB.
+3. The sketch gives $-20\log_{10}30 = -29.5$ dB. The true gain is $-10\log_{10}901 = -29.55$ dB, a ratio of $0.0333$: one and a half decades above the corner, the sketch is off by $0.005$ dB.
 4. $12800/50 = 256$, which is $\log_{10}256 = 2.41$ decades and, since $256 = 2^8$, exactly 8 octaves.
 :::
 

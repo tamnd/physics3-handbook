@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/02-signals-in-time-and-frequency/solutions.md
-source_hash: "7d408c40"
+source_hash: "00394937"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 1. Biên độ là $220\sqrt{2} = \qty{311}{V}$ và giá trị đỉnh-đỉnh là $\qty{622}{V}$. Chu kì là $1/50 = \qty{20}{ms}$, và $\omega = 2\pi \times 50 = \qty{314}{rad/s}$.
 2. Độ trễ bằng $0{,}1$ chu kì $\qty{0.5}{ms}$, nên độ lệch pha là $-0{,}1 \times 360^\circ = -36^\circ$. Ở $\qty{20}{kHz}$, độ trễ đúng bằng một chu kì, $-360^\circ$, và hàm sin trông y như không hề bị trễ.
 3. Giá trị trung bình là $\qty{1.0}{V}$. Phần biến thiên là một sóng vuông biên độ $\qty{1.0}{V}$, gồm các hàm sin ở $\qty{500}{Hz}$, $\qty{1500}{Hz}$ và $\qty{2500}{Hz}$ với biên độ $4/\pi = \qty{1.27}{V}$, $4/(3\pi) = \qty{0.424}{V}$ và $4/(5\pi) = \qty{0.255}{V}$.
-4. Bình phương trung bình là $1{,}0^2 + 1{,}0^2/2 = \qty{1.5}{V^2}$, nên giá trị hiệu dụng là $\qty{1.22}{V}$.
+4. Trung bình bình phương là $1{,}0^2 + 1{,}0^2/2 = \qty{1.5}{V^2}$, nên giá trị hiệu dụng là $\qty{1.22}{V}$.
 :::
 
 ::: answer chk:sig-response
@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:sig-bode
 1. $20\log_{10}5 = 14{,}0$ dB, $20\log_{10}0{,}2 = -14{,}0$ dB, và $20\log_{10}3000 = 69{,}5$ dB. $-12$ dB là tỉ số $10^{-0{,}6} = 0{,}251$, khoảng một phần tư: hai lần hệ số 2, mỗi lần $6$ dB.
 2. Cả chuỗi có $+57$ dB, tức hệ số $10^{57/20} = 708$, nên tín hiệu ra là $\qty{3.54}{V}$ hiệu dụng.
-3. Đường phác cho $-20\log_{10}30 = -29{,}5$ dB. Hệ số khuếch đại thật là $-10\log_{10}901 = -29{,}55$ dB, tỉ số $0{,}0333$: cách tần số gãy ba đêcac, đường phác chỉ lệch $0{,}005$ dB.
+3. Đường phác cho $-20\log_{10}30 = -29{,}5$ dB. Hệ số khuếch đại thật là $-10\log_{10}901 = -29{,}55$ dB, tỉ số $0{,}0333$: cao hơn tần số gãy một đêcac rưỡi, đường phác chỉ lệch $0{,}005$ dB.
 4. $12800/50 = 256$, tức là $\log_{10}256 = 2{,}41$ đêcac và, vì $256 = 2^8$, đúng 8 quãng tám.
 :::
 
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sig-rms-sum
-(a) Bình phương trung bình là $2{,}0^2 + 3{,}0^2/2 = \qty{8.5}{V^2}$, nên giá trị hiệu dụng là $\qty{2.92}{V}$.
+(a) Trung bình bình phương là $2{,}0^2 + 3{,}0^2/2 = \qty{8.5}{V^2}$, nên giá trị hiệu dụng là $\qty{2.92}{V}$.
 
 (b) $1{,}0^2/2 + 0{,}50^2/2 = \qty{0.625}{V^2}$, nên giá trị hiệu dụng là $\qty{0.791}{V}$.
 
@@ -77,7 +77,7 @@ reviewed_by: ""
 ::: solution exr:sig-triangle
 (a) Trong một phần tư chu kì, sóng đi theo một đường thẳng từ $0$ đến $A$, $v = As$ với $s$ từ 0 đến 1, và các phần tư khác lặp lại điều đó với dấu thay đổi. Trung bình của $v^2$ là $A^2\int_0^1 s^2\,\mathrm{d}s = A^2/3$.
 
-(b) Thành phần cơ bản có biên độ $8A/\pi^2$ và bình phương trung bình $(8A/\pi^2)^2/2 = 32A^2/\pi^4$. Phần của nó là $96/\pi^4 = 0{,}9855$, so với $0{,}811$ của sóng vuông. Sóng tam giác không có bước nhảy, chỉ có các góc gãy, nên các hoạ âm của nó giảm như $1/n^2$ và mang rất ít: bản thân nó đã gần với hàm sin. Mọi số hạng cộng lại cho $(32A^2/\pi^4) \times \pi^4/96 = A^2/3$.
+(b) Thành phần cơ bản có biên độ $8A/\pi^2$ và trung bình bình phương $(8A/\pi^2)^2/2 = 32A^2/\pi^4$. Phần của nó là $96/\pi^4 = 0{,}9855$, so với $0{,}811$ của sóng vuông. Sóng tam giác không có bước nhảy, chỉ có các góc gãy, nên các hoạ âm của nó giảm như $1/n^2$ và mang rất ít: bản thân nó đã gần với hàm sin. Mọi số hạng cộng lại cho $(32A^2/\pi^4) \times \pi^4/96 = A^2/3$.
 :::
 
 ::: answer exr:sig-corner-design

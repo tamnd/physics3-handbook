@@ -1,7 +1,7 @@
 ---
 title: Mạch bậc hai
 source: content/E2-electronics/02-signals-in-time-and-frequency/04-sig-second-order.md
-source_hash: "c5a44f04"
+source_hash: "4f0c2249"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một mạch RLC nối tiếp, hai bộ lọc. (a) Tín hiệu ra lấy trên đ
 Hãy cấp cho mạch nối tiếp một tín hiệu hình sin và lấy tín hiệu ra trên điện trở, như ở @fig:sig-rlc-circuits(a). Dòng điện lớn nhất khi cộng hưởng, $\omega_0 = 1/\sqrt{LC}$, nên tín hiệu ra cũng vậy.
 
 ::: derivation der:sig-bandpass (Bộ lọc thông dải RLC)
-Trở kháng của mạch vòng là $Z = R + \mathrm{i}(\omega L - 1/(\omega C))$ (@eq:lac-z-series). Như ở @der:lac-width, đặt $x = \omega/\omega_0$ và dùng $\omega_0L = QR$ từ @eq:lac-q; khi đó $\omega L - 1/(\omega C) = QR(x - 1/x)$. Tín hiệu ra là $R\hat{I}$ và tín hiệu vào là $Z\hat{I}$, nên
+Tổng trở của mạch vòng là $Z = R + \mathrm{i}(\omega L - 1/(\omega C))$ (@eq:lac-z-series). Như ở @der:lac-width, đặt $x = \omega/\omega_0$ và dùng $\omega_0L = QR$ từ @eq:lac-q; khi đó $\omega L - 1/(\omega C) = QR(x - 1/x)$. Tín hiệu ra là $R\hat{I}$ và tín hiệu vào là $Z\hat{I}$, nên
 $$ H(\omega) = \frac{R}{Z} = \frac{1}{1 + \mathrm{i}Q\left(x - 1/x\right)} . $$ {#eq:sig-bandpass}
 Độ lớn của nó chính là đường cộng hưởng của @eq:lac-resonance. Tại $x = 1$, $H = 1$. Ở chỗ $Q(x - 1/x) = \pm1$, hệ số khuếch đại bằng $1/\sqrt{2}$ và độ lệch pha bằng $\mp45^\circ$; đó là các điểm nửa công suất của @eq:lac-half-power, và khoảng cách giữa chúng là bề rộng dải thông $\Delta\omega = \omega_0/Q$ của @eq:lac-bandwidth. Ở xa phía dưới $\omega_0$, số hạng $-\mathrm{i}Q/x$ trội hơn và $\lvert H\rvert \approx x/Q$; ở xa phía trên, $\lvert H\rvert \approx 1/(Qx)$.
 :::
@@ -29,7 +29,7 @@ Mạng của @eq:sig-bandpass là một **bộ lọc thông dải**: nó cho qua
 
 *Lời giải.* $LC = \qty{1.0e-9}{s^2}$, nên $\omega_0 = \qty{31623}{rad/s}$ và $f_0 = \omega_0/(2\pi) = \qty{5033}{Hz}$. Theo @eq:lac-q, $Q = \omega_0L/R = \qty{316.2}{Ω}/\qty{100}{Ω} = 3{,}16$. Bề rộng dải thông là $\Delta f = f_0/Q = \qty{1592}{Hz}$. Với $\gamma = R/(2L) = \qty{5000}{s^{-1}}$, @eq:lac-half-power cho $\omega_\pm = \qty{32016}{rad/s} \pm \qty{5000}{rad/s}$, nên $f_- = \qty{4300}{Hz}$ và $f_+ = \qty{5891}{Hz}$. Tại $x = 2$, $Q(x - 1/x) = 3{,}162 \times 1{,}5 = 4{,}743$, và hệ số khuếch đại là $1/\sqrt{1 + 22{,}5} = 0{,}206$, tức $-13{,}7$ dB.
 
-*Kiểm tra.* $f_+ - f_- = \qty{1591}{Hz}$, đúng bằng bề rộng dải thông trong phạm vi làm tròn, và $\sqrt{f_+f_-} = \qty{5033}{Hz} = f_0$: hai điểm nửa công suất nằm cân đối hai bên tâm trên trục logarit, như ở @fig:sig-rlc-gain(a). Bài thực hành ở phần 2 sẽ đo bộ lọc này.
+*Kiểm tra.* $f_+ - f_- = \qty{1591}{Hz}$, đúng bằng bề rộng dải thông trong phạm vi làm tròn, và $\sqrt{f_+f_-} = \qty{5033}{Hz} = f_0$: hai điểm nửa công suất nằm cân đối hai bên tâm trên trục logarit, như ở @fig:sig-rlc-gain(a). Bài thực hành của chương này đo chính bộ lọc đó.
 :::
 
 ## Bộ lọc thông thấp bậc hai

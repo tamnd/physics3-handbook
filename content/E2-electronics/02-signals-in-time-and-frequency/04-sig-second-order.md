@@ -25,7 +25,7 @@ The network of @eq:sig-bandpass is a **band-pass filter**: it passes a band of w
 
 *Solution.* $LC = \qty{1.0e-9}{s^2}$, so $\omega_0 = \qty{31623}{rad/s}$ and $f_0 = \omega_0/(2\pi) = \qty{5033}{Hz}$. By @eq:lac-q, $Q = \omega_0L/R = \qty{316.2}{Ω}/\qty{100}{Ω} = 3.16$. The bandwidth is $\Delta f = f_0/Q = \qty{1592}{Hz}$. With $\gamma = R/(2L) = \qty{5000}{s^{-1}}$, @eq:lac-half-power gives $\omega_\pm = \qty{32016}{rad/s} \pm \qty{5000}{rad/s}$, so $f_- = \qty{4300}{Hz}$ and $f_+ = \qty{5891}{Hz}$. At $x = 2$, $Q(x - 1/x) = 3.162 \times 1.5 = 4.743$, and the gain is $1/\sqrt{1 + 22.5} = 0.206$, or $-13.7$ dB.
 
-*Check.* $f_+ - f_- = \qty{1591}{Hz}$, the bandwidth within the rounding, and $\sqrt{f_+f_-} = \qty{5033}{Hz} = f_0$: the half-power points sit evenly on a log axis about the centre, as on @fig:sig-rlc-gain(a). The lab of part 2 measures this filter.
+*Check.* $f_+ - f_- = \qty{1591}{Hz}$, the bandwidth within the rounding, and $\sqrt{f_+f_-} = \qty{5033}{Hz} = f_0$: the half-power points sit evenly on a log axis about the centre, as on @fig:sig-rlc-gain(a). The lab of this chapter measures this filter.
 :::
 
 ## The low-pass of second order

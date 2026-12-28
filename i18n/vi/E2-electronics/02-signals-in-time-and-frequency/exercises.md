@@ -21,7 +21,7 @@ Một thay đổi truyền dọc theo cáp đồng trục với tốc độ bằ
 ::: exercise exr:sig-triangle {level=2 kind=computation}
 Một sóng tam giác biên độ $A$ và tần số góc $\omega$ là tổng
 $$ v(t) = \frac{8A}{\pi^2}\left(\sin\omega t - \frac{1}{9}\sin3\omega t + \frac{1}{25}\sin5\omega t - \dots\right) . $$
-(a) Sóng tam giác đi theo các đoạn thẳng giữa $-A$ và $A$. Chứng minh rằng bình phương trung bình của nó là $A^2/3$. (b) Thành phần cơ bản mang bao nhiêu phần của bình phương trung bình đó? So sánh với con số $0{,}811$ của sóng vuông ở @ex:sig-square-power, và giải thích vì sao sóng tam giác gần với hàm sin hơn. (Nếu muốn kiểm tra rằng mọi số hạng cộng lại thành $A^2/3$, hãy dùng $\sum 1/n^4 = \pi^4/96$ lấy trên các $n$ lẻ.)
+(a) Sóng tam giác đi theo các đoạn thẳng giữa $-A$ và $A$. Chứng minh rằng trung bình bình phương của nó là $A^2/3$. (b) Thành phần cơ bản mang bao nhiêu phần của trung bình bình phương đó? So sánh với con số $0{,}811$ của sóng vuông ở @ex:sig-square-power, và giải thích vì sao sóng tam giác gần với hàm sin hơn. (Nếu muốn kiểm tra rằng mọi số hạng cộng lại thành $A^2/3$, hãy dùng $\sum 1/n^4 = \pi^4/96$ lấy trên các $n$ lẻ.)
 :::
 
 ## Đáp ứng ở mỗi tần số
@@ -47,7 +47,7 @@ Một ăng-ten cấp cho máy thu một tín hiệu hiệu dụng $\qty{10}{\mu 
 ## Các mạch bậc hai
 
 ::: exercise exr:sig-rlc-design {level=2 kind=computation}
-Bạn muốn một bộ lọc thông dải nối tiếp có tần số trung tâm $\qty{1.0}{kHz}$ và $Q = 5$, với một cuộn cảm $\qty{10}{mH}$. (a) Tìm điện dung. (b) Tìm điện trở tổng của vòng mạch, và dải thông. (c) Dây quấn của cuộn cảm có điện trở $\qty{4.0}{Ω}$. Bạn mắc nối tiếp điện trở nào, và cuộn cảm ảnh hưởng thế nào đến tín hiệu ra, vốn chỉ lấy trên điện trở đó?
+Bạn muốn một bộ lọc thông dải nối tiếp có tần số trung tâm $\qty{1.0}{kHz}$ và $Q = 5$, với một cuộn cảm $\qty{10}{mH}$. (a) Tìm điện dung. (b) Tìm điện trở tổng của vòng mạch, và bề rộng dải thông. (c) Dây quấn của cuộn cảm có điện trở $\qty{4.0}{Ω}$. Bạn mắc nối tiếp điện trở nào, và cuộn cảm ảnh hưởng thế nào đến tín hiệu ra, vốn chỉ lấy trên điện trở đó?
 :::
 
 ::: exercise exr:sig-ringing {level=2 kind=computation}
