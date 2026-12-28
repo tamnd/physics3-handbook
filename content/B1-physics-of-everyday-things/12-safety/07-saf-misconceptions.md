@@ -9,7 +9,7 @@ Ideas about crashes come from films, from old cars and from luck. Many of them f
 :::
 
 ::: misconception mis:saf-brace (Strong arms can hold you in a crash)
-"If I brace my arms on the dashboard, I can hold myself in my seat." In the crash of @ex:saf-belt-force, a person of $\qty{70}{kg}$ who moves as the belted dummy needs a mean force of $\qty{9.0}{kN}$, 13 times the weight. Strong arms can press about the weight of the body, as in a push-up. The belt holds the force over the chest and the pelvis, and over nearly a metre of stop. Arms that try to do the same job only break.
+"If I brace my arms on the dashboard, I can hold myself in my seat." Take the crash of @ex:saf-belt-force in @sec:saf-crumple-zones. A person of $\qty{70}{kg}$ who moves as the belted dummy needs a mean force of $\qty{9.0}{kN}$, 13 times the weight. Strong arms can press about the weight of the body, as in a push-up. The belt holds the force over the chest and the pelvis, and over nearly a metre of stop. Arms that try to do the same job only break.
 :::
 
 ::: misconception mis:saf-double-speed (Twice as fast, twice as far to stop)

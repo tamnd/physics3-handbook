@@ -42,7 +42,7 @@ A person of $\qty{70}{kg}$ jumps down from a wall, and the centre of mass falls 
 
 @fig:saf-landing shows the two stops of @ex:saf-jump against time. The bent knees make the stop four times as long and cut the force three times. The force does not fall by four times, because the weight is still there during the stop. The floor must hold the body up as well as slow it down.
 
-::: figure fig:saf-landing {fig=b1-12-landing width=0.8}
+::: figure fig:saf-landing {fig=b1-12-landing width=0.87}
 The force of the floor on the feet, in units of the weight, against the time from the touch, for the jump of @ex:saf-jump. The force is taken as constant in each stop, a model and not a measurement. With stiff legs the body stops in $\qty{0.10}{m}$, at 11 times its weight for $\qty{45}{ms}$. With bent knees it stops in $\qty{0.40}{m}$, at 3.5 times its weight for $\qty{181}{ms}$. The dashed line is the weight. The shaded areas above it are equal: each is the momentum at the touch divided by the weight.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về an toàn
 source: content/B1-physics-of-everyday-things/12-safety/07-saf-misconceptions.md
-source_hash: "25c23c10"
+source_hash: "c98a5226"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Những ý nghĩ về va chạm thường đến từ phim ảnh, từ những c
 :::
 
 ::: misconception mis:saf-brace (Tay khỏe có thể giữ mình khi va chạm)
-"Nếu chống hai tay vào bảng táp lô, tôi có thể giữ mình ngồi yên trên ghế." Trong vụ va chạm của @ex:saf-belt-force, một người nặng $\qty{70}{kg}$ chuyển động như hình nộm thắt dây cần một lực trung bình $\qty{9.0}{kN}$, gấp 13 lần trọng lượng. Đôi tay khỏe chỉ đẩy được cỡ trọng lượng cơ thể, như khi chống đẩy. Dây an toàn dàn lực ra trên ngực và hông, và trên quãng dừng gần một mét. Đôi tay mà cố làm việc ấy thì chỉ có gãy.
+"Nếu chống hai tay vào bảng táp lô, tôi có thể giữ mình ngồi yên trên ghế." Hãy xét vụ va chạm của @ex:saf-belt-force trong @sec:saf-crumple-zones. Một người nặng $\qty{70}{kg}$ chuyển động như hình nộm thắt dây cần một lực trung bình $\qty{9.0}{kN}$, gấp 13 lần trọng lượng. Đôi tay khỏe chỉ đẩy được cỡ trọng lượng cơ thể, như khi chống đẩy. Dây an toàn dàn lực ra trên ngực và hông, và trên quãng dừng gần một mét. Đôi tay mà cố làm việc ấy thì chỉ có gãy.
 :::
 
 ::: misconception mis:saf-double-speed (Nhanh gấp đôi thì quãng dừng dài gấp đôi)

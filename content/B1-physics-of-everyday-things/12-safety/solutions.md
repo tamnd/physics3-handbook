@@ -142,7 +142,7 @@ Take the direction in which the large car moves as positive. Then the small car 
 
 (b) The small car goes from $\qty{13.89}{m/s}$ one way to $\qty{4.63}{m/s}$ the other way, a change of $\qty{18.52}{m/s}$, or $\qty{66.7}{km/h}$. The large car goes from $\qty{13.89}{m/s}$ to $\qty{4.63}{m/s}$ in the same direction, a change of $\qty{9.26}{m/s}$, or $\qty{33.3}{km/h}$. The small car is hit as if it had driven into a wall at $\qty{67}{km/h}$.
 
-(c) Before the crash the kinetic energy is $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.2}{kJ}$. After it, it is $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. The crash takes $\qty{309}{kJ}$, which is $89\,\%$ of the energy, into bent steel, heat and sound.
+(c) Before the crash the kinetic energy is $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.3}{kJ}$. After it, it is $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. The crash takes $\qty{309}{kJ}$, which is $89\,\%$ of the energy, into bent steel, heat and sound.
 
 (d) The mean deceleration is the change of speed divided by the time. With the same time, the occupants of the small car have twice the mean deceleration of those in the large car. The forces of the two cars on each other are equal and opposite, but the same force gives the lighter car twice the change of speed. The large car is safer to be in, and more dangerous to meet.
 :::
@@ -196,7 +196,7 @@ The work done on the liner is the area under the curve of the force against the 
 :::
 
 ::: solution exr:saf-hic-plateau
-(a) Inside the pulse the mean acceleration over any window is 60. Then @eq:saf-hic gives $(t_2 - t_1) \times 60^{2.5}$, which grows with the length of the window. The longest allowed window is $\qty{15}{ms}$, and it fits inside the pulse of $\qty{20}{ms}$. A window that reaches past the end of the pulse has a smaller mean. So HIC15 $= 0.015 \times 60^{2.5}$. Since $60^{2.5} = 60^2 \times \sqrt{60} = 3600 \times 7.746 = 27885$, HIC15 is 418.
+(a) Inside the pulse the mean acceleration over any window is 60. Then @eq:saf-hic gives $(t_2 - t_1) \times 60^{2.5}$, which grows with the length of the window. The longest allowed window is $\qty{15}{ms}$, and it fits inside the pulse of $\qty{20}{ms}$. A window that reaches past the end of the pulse has a smaller mean. So HIC15 $= 0.015 \times 60^{2.5}$. Since $60^{2.5} = 60^2 \times \sqrt{60} = 3600 \times 7.746 = 27886$, HIC15 is 418.
 
 (b) The change of speed is $60 \times \const{g_n} \times \qty{0.020}{s} = \qty{11.8}{m/s}$.
 

@@ -1,7 +1,7 @@
 ---
 title: Ngã và rơi
 source: content/B1-physics-of-everyday-things/12-safety/04-saf-falls.md
-source_hash: "888cd128"
+source_hash: "6168a423"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Một người nặng $\qty{70}{kg}$ nhảy từ trên tường xuống, và kh�
 
 @fig:saf-landing vẽ hai cách dừng của @ex:saf-jump theo thời gian. Khuỵu gối làm thời gian dừng dài gấp bốn và lực giảm ba lần. Lực không giảm tới bốn lần, vì trọng lượng vẫn còn đó trong lúc dừng. Sàn vừa phải đỡ cơ thể, vừa phải hãm nó lại.
 
-::: figure fig:saf-landing {fig=b1-12-landing width=0.8}
+::: figure fig:saf-landing {fig=b1-12-landing width=0.87}
 Lực của sàn lên bàn chân, tính theo đơn vị trọng lượng, theo thời gian kể từ lúc chạm đất, cho cú nhảy của @ex:saf-jump. Lực được coi là không đổi trong mỗi cách dừng, đây là mô hình chứ không phải số đo. Khi giữ chân cứng, cơ thể dừng trong $\qty{0.10}{m}$, ở 11 lần trọng lượng trong $\qty{45}{ms}$. Khi khuỵu gối, cơ thể dừng trong $\qty{0.40}{m}$, ở 3,5 lần trọng lượng trong $\qty{181}{ms}$. Đường nét đứt là trọng lượng. Hai phần tô màu phía trên nó bằng nhau: mỗi phần là động lượng lúc chạm đất chia cho trọng lượng.
 :::
 

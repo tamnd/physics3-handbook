@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/12-safety/solutions.md
-source_hash: "8c9f391a"
+source_hash: "3c40ad33"
 translator: agent
 reviewed_by: ""
 ---
@@ -146,7 +146,7 @@ Chọn chiều chuyển động của xe lớn làm chiều dương. Khi đó xe
 
 (b) Xe nhỏ chuyển từ $\qty{13.89}{m/s}$ theo một chiều sang $\qty{4.63}{m/s}$ theo chiều kia, tốc độ thay đổi $\qty{18.52}{m/s}$, tức $\qty{66.7}{km/h}$. Xe lớn chuyển từ $\qty{13.89}{m/s}$ xuống $\qty{4.63}{m/s}$ theo cùng chiều, tốc độ thay đổi $\qty{9.26}{m/s}$, tức $\qty{33.3}{km/h}$. Xe nhỏ chịu va chạm như thể nó đâm vào tường ở $\qty{67}{km/h}$.
 
-(c) Trước va chạm, động năng là $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.2}{kJ}$. Sau va chạm, nó là $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. Va chạm lấy đi $\qty{309}{kJ}$, tức $89\,\%$ năng lượng, và biến nó thành thép bị bẻ cong, nhiệt và âm thanh.
+(c) Trước va chạm, động năng là $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.3}{kJ}$. Sau va chạm, nó là $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. Va chạm lấy đi $\qty{309}{kJ}$, tức $89\,\%$ năng lượng, và biến nó thành thép bị bẻ cong, nhiệt và âm thanh.
 
 (d) Gia tốc hãm trung bình bằng độ thay đổi tốc độ chia cho thời gian. Với cùng thời gian, những người ngồi trong xe nhỏ có gia tốc hãm trung bình gấp đôi những người trong xe lớn. Lực mà hai xe tác dụng lên nhau bằng nhau và ngược chiều. Nhưng cùng một lực làm xe nhẹ hơn thay đổi tốc độ gấp đôi. Ngồi trong xe lớn thì an toàn hơn, nhưng gặp xe lớn thì nguy hiểm hơn.
 :::
@@ -200,7 +200,7 @@ Công thực hiện lên lớp lót bằng diện tích dưới đường cong c
 :::
 
 ::: solution exr:saf-hic-plateau
-(a) Bên trong xung, gia tốc trung bình trong mọi cửa sổ đều là 60. Khi đó @eq:saf-hic cho $(t_2 - t_1) \times 60^{2{,}5}$, tăng theo độ dài của cửa sổ. Cửa sổ dài nhất được phép là $\qty{15}{ms}$, và nó nằm gọn trong xung $\qty{20}{ms}$. Một cửa sổ vượt quá cuối xung thì có giá trị trung bình nhỏ hơn. Vậy HIC15 $= 0{,}015 \times 60^{2{,}5}$. Vì $60^{2{,}5} = 60^2 \times \sqrt{60} = 3600 \times 7{,}746 = 27885$, nên HIC15 là 418.
+(a) Bên trong xung, gia tốc trung bình trong mọi cửa sổ đều là 60. Khi đó @eq:saf-hic cho $(t_2 - t_1) \times 60^{2{,}5}$, tăng theo độ dài của cửa sổ. Cửa sổ dài nhất được phép là $\qty{15}{ms}$, và nó nằm gọn trong xung $\qty{20}{ms}$. Một cửa sổ vượt quá cuối xung thì có giá trị trung bình nhỏ hơn. Vậy HIC15 $= 0{,}015 \times 60^{2{,}5}$. Vì $60^{2{,}5} = 60^2 \times \sqrt{60} = 3600 \times 7{,}746 = 27886$, nên HIC15 là 418.
 
 (b) Độ thay đổi tốc độ là $60 \times \const{g_n} \times \qty{0.020}{s} = \qty{11.8}{m/s}$.
 
