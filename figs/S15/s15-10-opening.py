@@ -58,7 +58,7 @@ def words(c, x, name, rate):
     c.text((x, Y_RATE), f"{rate:.0f} turns/min", pos="below")
 
 
-@figure("s15-10-opening", size=(5.2, 1.85), alt=ALT)
+@figure("s15-10-opening", size=(4.75, 1.85), alt=ALT)
 def opening(c):
     drill(c, X_DRILL - 0.1)
     drum(c, DRUM)

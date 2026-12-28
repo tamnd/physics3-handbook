@@ -30,7 +30,7 @@ A clock from 12:00 to 12:15. In the same time the minute hand turns through $\pi
 
 Go back to the disc, which turns through an angle $\Delta\theta$ in a time $\Delta t$. A point at a distance $r$ from the axis moves along an arc of length $s = r\,\Delta\theta$, by @eq:rot-arc. Its speed is the arc divided by the time, $r\,\Delta\theta/\Delta t$, so
 $$ v = \omega r , $$ {#eq:rot-speed}
-with $\omega$ here the angular speed, in rad/s, and $v$ in m/s. A point twice as far from the axis moves twice as fast. This answers the question of @fig:rot-predict: points A and B share one angular velocity, but B on the rim moves faster. Its velocity points along the tangent to its circle, at right angles to the radius, @fig:rot-disc. This velocity keeps its size on a steady disc, but its direction changes all the time. So the point still accelerates, toward the centre, and S17 treats that acceleration.
+with $\omega$ here the angular speed, in rad/s, and $v$ in m/s. A point twice as far from the axis moves twice as fast. Each point moves along the tangent to its circle, at right angles to the radius, @fig:rot-disc. Its velocity keeps its size on a steady disc, but its direction changes all the time. So the point still accelerates, toward the centre, and S17 treats that acceleration. This answers the question of @fig:rot-predict: points A and B share one angular velocity, but B on the rim moves faster.
 
 ::: example ex:rot-record (A record on its player)
 A record of radius \qty{12}{cm} turns at $33\frac13$ rpm, clockwise seen from above. Find its angular velocity and the speed of a point on its edge.
@@ -60,14 +60,14 @@ In the moving version of @fig:rot-disc, you can change the rate of the disc and 
 
 ## The turning Earth
 
-The Earth turns about its axis once in a day. Which day, though? A day of 24 hours is the time from noon to noon, a turn measured against the Sun. In that time the Earth also moves along its orbit, so it must turn a little more than once to face the Sun again. A turn measured against the stars takes \qty{86164}{s}, about \qty{4}{min} less. @ex:inr-earth-spin used this time for the speed at the equator. Now we find the angular velocity and the speed at other places too.
+The Earth turns about its axis once in a day. Which day, though? A day of 24 hours is the time from noon to noon, a turn measured against the Sun. In that time the Earth also moves along its orbit, so it must turn a little more than once to face the Sun again. A turn measured against the stars takes \qty{86164}{s}, about \qty{4}{min} less. @ex:inr-earth-spin used this time for the speed at the equator. Here the angular velocity gives that speed in one step, and the speed at other latitudes too.
 
 ::: example ex:rot-equator (The ground at the equator and at 60°)
 Find the angular speed of the Earth, and the speed of the ground at the equator and at latitude \qty{60}{°}.
 
 Inputs: $T = \qty{86164}{s}$; $R_E = \const{R_E}$; latitude \qty{60}{°}.
 
-Estimate: the equator, about \qty{4.0e7}{m} long, goes round once in about \qty{8.6e4}{s}. That gives a speed near \qty{465}{m/s}.
+Estimate: the equator, about \qty{4.0e7}{m} long, goes round once in about \qty{9e4}{s}. That gives a speed of about \qty{450}{m/s}.
 
 *The angular speed.* By @eq:rot-period,
 $$ \omega = \frac{2\pi}{T} = \frac{2\pi}{\qty{86164}{s}} = \qty{7.292e-5}{rad/s} . $$

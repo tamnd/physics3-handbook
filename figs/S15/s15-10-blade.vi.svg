@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126.11pt" height="134.58pt" viewBox="0 0 126.11 134.58">
 <!-- figure s15-10-blade from figs/S15/s15-10-blade.py, function blade_fig; fig:rot-blade -->
-<metadata id="m3-figure">{"name": "s15-10-blade", "source": "figs/S15/s15-10-blade.py", "function": "blade_fig", "labels": ["fig:rot-blade"], "sha256": "258aede68f4f5f2aa300ecf01c183231e2621548f071b850e7e7e9870cf0bce3", "sidecar": "f912ebbc04dd4fc5c59abb1e9ff7856706f5f8ab7414fb9c874d3fb1d7a2a2f9", "alt": "A fan with three oval blades seen from the front, round a hub whose centre is marked as the axis by a small circle with a dot. A curved arrow between two blades shows a counterclockwise turn, marked omega. A dashed line runs along one blade from the axis to a dot near its tip, marked r equals 0.20 m. From the dot an arrow marked v points along the tangent, in the direction of the turn. A shorter arrow marked a sub t points the opposite way."}</metadata>
+<metadata id="m3-figure">{"name": "s15-10-blade", "source": "figs/S15/s15-10-blade.py", "function": "blade_fig", "labels": ["fig:rot-blade"], "sha256": "59bd163eb32800a540a0441ea87e7a2d6f290574abc740787fc4edc2acb063a5", "sidecar": "f912ebbc04dd4fc5c59abb1e9ff7856706f5f8ab7414fb9c874d3fb1d7a2a2f9", "alt": "A fan with three oval blades seen from the front, round a hub whose centre is marked as the axis by a small circle with a dot. A curved arrow between two blades shows a counterclockwise turn, marked omega. A dashed line runs along one blade from the axis to a dot near its tip, marked r equals 0.20 m. From the dot an arrow marked v points along the tangent, in the direction of the turn. A shorter arrow marked a sub t points the opposite way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,7 +56,7 @@
 </g>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 100.49 -78.32 C 100.49 -72.58 95.83 -67.92 90.09 -67.92 C 84.34 -67.92 79.68 -72.58 79.68 -78.32 C 79.68 -84.07 84.34 -88.72 90.09 -88.72 C 95.83 -88.72 100.49 -84.07 100.49 -78.32 Z M 100.49 -78.32 " transform="matrix(0.993, 0, 0, -0.993, -22.199, -2.88)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 92.47 -78.32 C 92.47 -77.01 91.4 -75.94 90.09 -75.94 C 88.77 -75.94 87.7 -77.01 87.7 -78.32 C 87.7 -79.64 88.77 -80.7 90.09 -80.7 C 91.4 -80.7 92.47 -79.64 92.47 -78.32 Z M 92.47 -78.32 " transform="matrix(0.993, 0, 0, -0.993, -22.199, -2.88)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 91.87 -75.23 L 119.79 -26.87 " transform="matrix(0.993, 0, 0, -0.993, -22.199, -2.88)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 95.3 -69.31 L 119.79 -26.87 " transform="matrix(0.993, 0, 0, -0.993, -22.199, -2.88)"/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 119.79 -26.87 L 99.51 -15.14 " transform="matrix(0.993, 0, 0, -0.993, -22.199, -2.88)"/>
 </g>

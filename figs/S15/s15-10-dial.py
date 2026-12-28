@@ -15,7 +15,7 @@ import numpy as np
 
 R = 1.0
 RAD = ("0", r"\pi/4", r"\pi/2", r"3\pi/4", r"\pi", r"5\pi/4", r"3\pi/2", r"7\pi/4")
-R0, R1 = 0.22, 1.0         # the spiral from R0 to R1
+R0, R1 = 0.14, 1.05        # the spiral from R0 to R1
 K = (R1 - R0) / CV_RAD2
 WINDOW = (-1.55, 1.55, -1.6, 1.35)   # the same window, so the same scale, in both panels
 
@@ -28,7 +28,7 @@ ALT = ("Two panels. (a) A circular dial with a tick every 45 degrees. Outside th
        "marked 5 pi rad.")
 
 
-@figure("s15-10-dial", size=(4.5, 2.25), panels=2, ratios=(1.0, 1.0), alt=ALT)
+@figure("s15-10-dial", size=(4.45, 2.25), panels=2, ratios=(1.0, 1.0), alt=ALT)
 def dial(a, b):
     a.caption = "a dial"
     a.view(*WINDOW)

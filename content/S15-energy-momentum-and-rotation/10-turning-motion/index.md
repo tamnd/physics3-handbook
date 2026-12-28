@@ -2,7 +2,7 @@
 title: Rotational motion
 ---
 
-::: figure fig:rot-opening {fig=s15-10-opening width=1}
+::: figure fig:rot-opening {fig=s15-10-opening width=0.9}
 Three things that turn about an axis: a drill, the drum of a washing machine and the wheel of a bicycle. Each label gives a typical number of turns in a minute.
 :::
 
@@ -39,6 +39,6 @@ Each question names the place where you met its idea.
 
 A bicycle stands upside down, and you turn its wheel at a steady rate, @fig:rot-predict. Point A is on a spoke near the hub, and point B is on the rim. Does every point of the wheel move with the same speed? Write down your answer and your reason; @sec:rot-angular-velocity gives the answer.
 
-::: figure fig:rot-predict {fig=s15-10-predict width=0.5}
+::: figure fig:rot-predict {fig=s15-10-predict width=0.45}
 A bicycle wheel that turns at a steady rate, with point A near the hub and point B on the rim. Predict which point moves faster, or whether they move at the same speed.
 :::

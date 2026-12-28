@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="147.76pt" height="147.76pt" viewBox="0 0 147.76 147.76">
 <!-- figure s15-10-clock from figs/S15/s15-10-clock.py, function clock; fig:rot-clock -->
-<metadata id="m3-figure">{"name": "s15-10-clock", "source": "figs/S15/s15-10-clock.py", "function": "clock", "labels": ["fig:rot-clock"], "sha256": "c60d61f35d08ca77d9cf8be4093fdef51f0f7852aa0fe4560f32fcb2ade74bce", "alt": "A round clock face with twelve marks, the marks at 12, 3, 6 and 9 longer. The minute hand points to 3 and the short hour hand points a little past 12. A curved arrow inside the face runs clockwise from 12 to 3, marked pi over 2. A small curved arrow beyond the tip of the hour hand runs clockwise from 12 to the hour hand, marked pi over 24."}</metadata>
+<metadata id="m3-figure">{"name": "s15-10-clock", "source": "figs/S15/s15-10-clock.py", "function": "clock", "labels": ["fig:rot-clock"], "sha256": "4625baece7beb3f050de0549d352afac039522854eb5ed43b5f78e27fc60b137", "alt": "A round clock face with twelve marks, the marks at 12, 3, 6 and 9 longer. The minute hand points to 3 and the short hour hand points a little past 12. A curved arrow inside the face runs clockwise from 12 to 3, marked pi over 2. A small curved arrow beyond the tip of the hour hand runs clockwise from 12 to the hour hand, marked pi over 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -52,11 +52,11 @@
 <use xlink:href="#glyph-0-2" x="99.012" y="50.874"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="81.029" y="35.334"/>
+<use xlink:href="#glyph-0-0" x="50.784" y="36.239"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="86.319" y="35.334"/>
-<use xlink:href="#glyph-0-2" x="91.019" y="35.334"/>
-<use xlink:href="#glyph-0-3" x="95.182" y="35.334"/>
+<use xlink:href="#glyph-0-1" x="56.075" y="36.239"/>
+<use xlink:href="#glyph-0-2" x="60.775" y="36.239"/>
+<use xlink:href="#glyph-0-3" x="64.937" y="36.239"/>
 </g>
 </svg>

@@ -14,7 +14,7 @@ This holds when the corner of the angle is at the centre, and when $s$ is measur
 
 Lay a piece of string as long as the radius along the circle, and it marks an angle of \qty{1}{rad}, a little less than \qty{60}{°}. In the moving version of the figure, you can turn the radius and watch the arc and the angle change, in radians and in degrees.
 
-::: figure fig:rot-radian {fig=s15-10-radian width=0.55 interactive=rot-radian}
+::: figure fig:rot-radian {fig=s15-10-radian width=0.45 interactive=rot-radian}
 A circle with one radius turned through one radian. Look at the arc in colour: it is as long as the radius.
 :::
 
@@ -51,7 +51,7 @@ Units: in the factor, the degrees above and below cancel, and rad is left.
 Check: both values are close to the estimates. The same factor turns \qty{360}{°} into $2\pi\ \mathrm{rad}$, as it must, and no turn gives \qty{0}{rad}. On the dial, $\pi/4$ is the first mark after zero. The angle $5\pi$ is two full turns and half a turn more, so the spiral of @fig:rot-dial (b) ends at the mark $\pi$.
 :::
 
-::: figure fig:rot-dial {fig=s15-10-dial width=0.9}
+::: figure fig:rot-dial {fig=s15-10-dial width=0.85}
 (a) A dial with degrees outside and radians inside; the shaded angle is \qty{45}{°}, or $\pi/4$ rad. (b) A spiral of 2.5 turns, an angle of $5\pi$ rad.
 :::
 
@@ -65,7 +65,7 @@ Look again at the door of Chapter 9 from above, opened through a quarter turn, @
 $$ s = r\theta = \qty{0.75}{m} \times 1.571 = \qty{1.18}{m} . $$
 The middle of the door, \qty{0.40}{m} from the hinge, moves only $\qty{0.40}{m} \times 1.571 = \qty{0.63}{m}$. The door is a rigid body, so all its points turn through the same angle. Their arcs grow in proportion to their distance from the axis, and the hinge itself does not move.
 
-::: figure fig:rot-door {fig=s15-10-door width=0.6}
+::: figure fig:rot-door {fig=s15-10-door width=0.55}
 A door seen from above, opened through a quarter turn about its hinge. The handle and the middle of the door turn through the same angle, but the handle moves along the longer arc.
 :::
 

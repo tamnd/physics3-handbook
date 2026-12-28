@@ -16,7 +16,7 @@ On a graph of $\omega$ against time, $\alpha$ is the slope. In the same way, the
 
 ## Four equations for a steady change
 
-When $\alpha$ stays constant, a turn follows the same rules as motion on a line with constant acceleration. @sec:acc-equations built four equations from two facts: the definition of the acceleration, and the straight velocity-time graph. Both facts hold here, with $\Delta\theta$ for $\Delta x$, $\omega$ for $v$ and $\alpha$ for $a$, @tbl:rot-equations. So the four equations carry over, each beside its partner from S14 [@ling2016, Section 10.2]:
+When $\alpha$ stays constant, a turn follows the same rules as motion on a line with constant acceleration. @sec:acc-equations built four equations from two facts: the definition of the acceleration, and the straight velocity-time graph. Both facts hold here, with $\Delta\theta$ for $\Delta x$, $\omega$ for $v$ and $\alpha$ for $a$, @tbl:rot-twins. So the four equations carry over, each beside its partner from S14 [@ling2016, Section 10.2]:
 $$ \omega = \omega_0 + \alpha t \qquad (v = v_0 + at) , $$ {#eq:rot-omega-t}
 $$ \Delta\theta = \frac{1}{2}(\omega_0 + \omega)\,t \qquad \left(\Delta x = \frac{1}{2}(v_0 + v)\,t\right) , $$ {#eq:rot-theta-mean}
 $$ \Delta\theta = \omega_0 t + \frac{1}{2}\alpha t^2 \qquad \left(\Delta x = v_0 t + \frac{1}{2}at^2\right) , $$ {#eq:rot-theta-t}
@@ -30,14 +30,14 @@ The partners are @eq:acc-v, @eq:acc-x-mean, @eq:acc-x and @eq:acc-v2. Here $\ome
 | acceleration $a$, in m/s² | angular acceleration $\alpha$, in rad/s² |
 | time $t$, in s | time $t$, in s |
 
-: Each quantity of motion on a line and its twin for a turn. The time is the same in both. {#tbl:rot-equations}
+: Each quantity of motion on a line and its twin for a turn. The time is the same in both. {#tbl:rot-twins}
 
 ::: example ex:rot-fan (A fan that slows down)
 A desk fan turns counterclockwise, seen from the front, at 1200 rpm. After it is switched off, it slows steadily and stops in \qty{8.0}{s}. Find its angular acceleration and the number of turns it makes before it stops.
 
 Inputs: 1200 turns in \qty{60}{s}; $\omega = 0$ at $t = \qty{8.0}{s}$.
 
-Estimate: the fan starts at about \qty{125}{rad/s} and loses it in \qty{8}{s}, about \qty{16}{rad/s} in each second. On average it turns at half its start rate, 10 turns per second, so it makes about 80 turns.
+Estimate: 20 turns in each second is about \qty{125}{rad/s}, and the fan loses it in \qty{8}{s}, about \qty{16}{rad/s} in each second. On average it turns at half its start rate, 10 turns per second, so it makes about 80 turns.
 
 *The start.* 1200 rpm is 1200 turns in \qty{60}{s}, so $f = \qty{20.0}{Hz}$. By @eq:rot-period, $\omega_0 = 2\pi f = \qty{125.7}{rad/s}$.
 

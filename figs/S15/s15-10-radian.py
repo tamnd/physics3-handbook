@@ -20,7 +20,7 @@ ALT = ("A circle with its centre O marked by a dot. One radius runs from O to th
        "angle at O between the radii is marked 1 rad.")
 
 
-@figure("s15-10-radian", size=(2.6, 2.2), alt=ALT)
+@figure("s15-10-radian", size=(2.3, 2.2), alt=ALT)
 def radian(c):
     c.circle(O, RAD_R, color="ink", width=style.VECTOR)
     c.arc(O, RAD_R, 0.0, DEG, color="accent", width=2 * style.CURVE)

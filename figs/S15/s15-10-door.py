@@ -25,7 +25,7 @@ def bar(c, x0, y0, x1, y1, **kw):
     c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], **kw)
 
 
-@figure("s15-10-door", size=(2.9, 2.5), alt=ALT)
+@figure("s15-10-door", size=(2.85, 2.5), alt=ALT)
 def door(c):
     bar(c, -0.32, -W / 2, -0.03, W / 2, fill="light", color="ink", width=style.VECTOR)
     bar(c, DOOR_W + 0.03, -W / 2, DOOR_W + 0.3, W / 2, fill="light", color="ink", width=style.VECTOR)
