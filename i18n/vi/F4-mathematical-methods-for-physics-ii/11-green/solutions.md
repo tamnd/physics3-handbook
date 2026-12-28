@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/11-green/solutions.md
-source_hash: "fd229313"
+source_hash: "ff917444"
 translator: agent
 reviewed_by: ""
 ---
@@ -199,8 +199,7 @@ Cả ba phần được chứng minh trong lời giải.
 :::
 
 ::: solution exr:grn-lasting-source
-(a) Hàm delta theo $x$ chọn ra $x' = 0$, còn hàm bậc thang cho $t'$ chạy từ $0$ tới $t$. Tại $x = 0$ hàm mũ bằng $1$, nên
-$T(0, t) = \frac{P}{\rho c_pA}\int_0^t\frac{\mathrm{d}t'}{\sqrt{4\pi D(t - t')}} = \frac{P}{\rho c_pA}\,\frac{2\sqrt{t}}{\sqrt{4\pi D}} = \frac{P}{\rho c_pA}\sqrt{\frac{t}{\pi D}}$. (b) $P/(\rho c_pA) = \qty{0.0231}{K.m/s}$ và $\pi D = \qty{3.65e-4}{m^2/s}$. Sau \qty{10}{s} độ tăng là $0{,}0231\times\sqrt{10/(3{,}65\times10^{-4})} = \qty{3.8}{K}$, sau \qty{60}{s} là \qty{9.4}{K}. Một chương trình cộng các nhân theo những bước nhỏ của $t'$ cũng cho kết quả ấy. (c) Đoạn thanh bị nóng dài ra như $\sqrt{Dt}$, lượng nhiệt thanh có thể nhận cũng vậy, nên độ tăng cứ lớn dần như $\sqrt{t}$. Trong một thanh thật, bề mặt truyền nhiệt cho không khí, đoạn nóng càng dài thì truyền càng nhiều, và thanh còn dừng lại ở các giá đỡ hay ở hai đầu. Khi đó độ tăng chững lại ở trạng thái dừng của một sợi dây mất nhiệt, @eq:grn-wire-green.
+(a) Hàm delta theo $x$ chọn ra $x' = 0$, còn hàm bậc thang cho $t'$ chạy từ $0$ tới $t$. Tại $x = 0$ hàm mũ bằng $1$, nên $T(0, t) = \frac{P}{\rho c_pA}\int_0^t\frac{\mathrm{d}t'}{\sqrt{4\pi D(t - t')}} = \frac{P}{\rho c_pA}\,\frac{2\sqrt{t}}{\sqrt{4\pi D}} = \frac{P}{\rho c_pA}\sqrt{\frac{t}{\pi D}}$. (b) $P/(\rho c_pA) = \qty{0.0231}{K.m/s}$ và $\pi D = \qty{3.65e-4}{m^2/s}$. Sau \qty{10}{s} độ tăng là $0{,}0231\times\sqrt{10/(3{,}65\times10^{-4})} = \qty{3.8}{K}$, sau \qty{60}{s} là \qty{9.4}{K}. Một chương trình cộng các nhân theo những bước nhỏ của $t'$ cũng cho kết quả ấy. (c) Đoạn thanh bị nóng dài ra như $\sqrt{Dt}$, lượng nhiệt thanh có thể nhận cũng vậy, nên độ tăng cứ lớn dần như $\sqrt{t}$. Trong một thanh thật, bề mặt truyền nhiệt cho không khí, đoạn nóng càng dài thì truyền càng nhiều, và thanh còn dừng lại ở các giá đỡ hay ở hai đầu. Khi đó độ tăng chững lại ở trạng thái dừng của một sợi dây mất nhiệt, @eq:grn-wire-green.
 :::
 
 ::: answer exr:grn-thunder

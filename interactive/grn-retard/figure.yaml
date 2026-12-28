@@ -37,8 +37,8 @@ say:
 # 14.58 ms.
 checks:
   - in: {t: 10}
-    out: {r: 3.43, h: 0.5830904, say: between}
+    out: {r: 3.43, h: 0.5830903790087463, say: between}
   - in: {t: 5}
-    out: {r: 1.715, h: 1.1661808, say: before}
+    out: {r: 1.715, h: 1.1661807580174925, say: before}
   - in: {t: 20}
-    out: {r: 6.86, h: 0.2915452, say: past}
+    out: {r: 6.86, h: 0.29154518950437314, say: past}
