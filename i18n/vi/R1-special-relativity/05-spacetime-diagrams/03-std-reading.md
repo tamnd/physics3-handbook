@@ -1,7 +1,7 @@
 ---
 title: Sự giãn, sự co và sự đồng thời trên cùng một giản đồ
 source: content/R1-special-relativity/05-spacetime-diagrams/03-std-reading.md
-source_hash: "44b457c8"
+source_hash: "508fb6da"
 translator: agent
 reviewed_by: ""
 ---

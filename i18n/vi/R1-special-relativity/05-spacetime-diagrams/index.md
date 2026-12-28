@@ -1,7 +1,7 @@
 ---
 title: Giản đồ không thời gian
 source: content/R1-special-relativity/05-spacetime-diagrams/index.md
-source_hash: "424a59cd"
+source_hash: "591da2bd"
 translator: agent
 reviewed_by: ""
 ---
