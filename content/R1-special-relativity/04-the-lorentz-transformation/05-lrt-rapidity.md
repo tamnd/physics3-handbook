@@ -115,7 +115,7 @@ Since $\cosh^2 - \sinh^2 = 1$, the two lines of @eq:lrt-rocket give $(x + c^2/g)
 :::
 
 ::: figure fig:lrt-rocket {fig=r1-04-rocket width=1}
-A rocket with the proper acceleration $g$, for two years of its own clock. (a) Its path in the frame of the Earth, with $ct$ and $x$ in light years. It nears the line of a ray of light (dashed) that left $0.968$ light year behind the start. (b) Its speed against its own time. The rule of Newton (dashed) passes $c$ before the end of the first year.
+A rocket with the proper acceleration $g$, for two years of its own clock. (a) Its path in the frame of the Earth, with $ct$ and $x$ in light years. It nears the line of a ray of light (dashed) that left $0.968$ light year behind the start. (b) Its speed against its own time, in years. The rule of Newton (dashed) passes $c$ before the end of the first year.
 :::
 
 ::: check chk:lrt-rapidity
