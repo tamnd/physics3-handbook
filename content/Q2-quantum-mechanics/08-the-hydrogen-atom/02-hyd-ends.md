@@ -49,7 +49,7 @@ $$ \psi = \frac{1}{\sqrt{\pi a^3}}\;e^{-r/a} . $$ {#eq:hyd-ground}
 
 *At the proton.* The density there is $1/\pi a^3$, that is $2.1 \times 10^{-6}$ for each cubic picometre. It is the largest density of the whole cloud.
 
-*Inside the proton.* The density changes by nothing worth a word over $\qty{0.84}{fm}$. So multiply it by the volume of the proton. The chance is $\frac43\,(\qty{0.84}{fm}/a)^3 = 5 \times 10^{-15}$. The electron is found inside the proton now and then, and that is no accident for either of them. It happens in 5 of $10^{15}$ measurements.
+*Inside the proton.* The density changes by nothing worth a word over $\qty{0.84}{fm}$. So multiply it by the volume of the proton. The chance is $\frac43\,(\qty{0.84}{fm}/a)^3 = 5 \times 10^{-15}$. So the electron is found inside the proton now and then, in 5 of $10^{15}$ measurements.
 :::
 
 @fig:hyd-ground shows $u$ in its well. Up to $\rho = 2$ the energy lies above the potential, and the curve bends towards the axis. From there on it bends away and becomes a tail. The curve of $\psi$ is different: it has a sharp peak at the proton. This peak has a reason too. The force on the electron has no limit there, and the wave function answers with a kink.

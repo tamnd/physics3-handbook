@@ -47,7 +47,7 @@ We have been here before. We threw this solution out at the far end, and it come
 Solutions of @eq:hyd-unitless for $l = 0$ that all start in the same way at the proton. The numbers are the values of $\varepsilon$. For $\varepsilon = -1$ (black) the curve ends in a tail. With a little less energy it runs up, and with a little more it runs down. In the moving figure, change the energy and see how the tail flips at each level.
 :::
 
-@fig:hyd-runaway shows some of these curves. An error of 1 % in the energy can be seen from $\rho = 5$ on. With an error of one part in a million the curve holds on until $\rho = 16$, and then it runs away too. An electron that is most likely infinitely far away belongs to no atom. So the series must end, and this is possible only for special energies.
+@fig:hyd-runaway shows some of these curves. An error of 1 % in the energy can be seen from about $\rho = 3$ on. With an error of one part in a million the curve holds on until about $\rho = 14$, and then it runs away too. An electron that is most likely infinitely far away belongs to no atom. So the series must end, and this is possible only for special energies.
 
 ## The levels
 

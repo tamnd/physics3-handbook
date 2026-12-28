@@ -90,7 +90,7 @@ $$ a = \frac{(1.055 \times 10^{-34})^2}{6.67 \times 10^{-11} \times (9.11 \times
 
 (c) For 2s the slope at zero, divided by the height, is $-\frac12$ from the bracket and $-\frac12$ from the exponential function. The sum is $-1$. For 3s it is $-\frac23 - \frac13 = -1$.
 
-(d) The attraction is twice as large, $-4/\rho$ in the same units. So $c = -2$, and the kink is twice as steep. In a cloud of electrons each nucleus makes a kink, and its steepness tells the charge of the nucleus. The kinks are the places of the nuclei and carry their names.
+(d) The attraction is twice as large, $-4/\rho$ in the same units. So $c = -2$, and the kink is twice as steep. In a cloud of electrons each nucleus makes a kink, and its steepness tells the charge of the nucleus. So the kinks show where the nuclei are and which elements they are.
 :::
 
 ::: answer exr:hyd-other-pulls
@@ -152,7 +152,7 @@ Three equal directions share the kinetic energy, and for one direction you know 
 
 (b) A curve gets one more node each time the energy passes a level. With no node the energy is below $-1$. With one node it lies between $-1$ and $-\frac14$. With two nodes it lies between $-\frac14$ and $-\frac19$. The last two curves are both of this kind.
 
-(c) Curve (d). It stays near zero longest before it runs away. The closer the energy is to a level, the later the curve leaves the tail. The four energies are $-1.05$, $-0.6$, $-0.2$ and $-0.1115$, and the last one is close to $-\frac19 = -0.1111$.
+(c) Curve (d). After its last hill it comes back almost to the axis, and only then does it run away. The closer the energy is to a level, the later the curve leaves the tail. The four energies are $-1.05$, $-0.6$, $-0.2$ and $-0.1112$, and the last one is close to $-\frac19 = -0.1111$.
 
 (d) A node is not enough. The curve must come back to the axis and stay there. Curve (b) runs away soon after its node, and it belongs to an energy far from both levels.
 :::
@@ -210,7 +210,7 @@ Three equal directions share the kinetic energy, and for one direction you know 
 ::: solution exr:hyd-room
 (a) The mean distance to the next atom is about $N^{-1/3}$. So $\frac32n^2a = \frac12N^{-1/3}$, and $n = \bigl(3aN^{1/3}\bigr)^{-1/2}$. This goes as $N^{-1/6}$.
 
-(b) $N^{-1/3} = \qty{21.5}{nm}$. So $n^2 = 21.5/(3 \times 0.0529) = 136$ and $n = 11.7$. Levels up to about 11 have room.
+(b) $N^{-1/3} = \qty{21.5}{nm}$. So $n^2 = 21.5/(3 \times 0.0529) = 136$, and $n$ is about 11.6. Levels up to about 11 have room.
 
 (c) $N^{-1/3} = \qty{1}{\micro m}$. So $n^2 = 6300$ and $n = 79$.
 
