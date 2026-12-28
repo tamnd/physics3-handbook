@@ -18,7 +18,7 @@ Với $l \ge 1$, cần thêm một thông tin thứ ba là hướng. Bạn cho $
 
 ## Hình thứ nhất: một lát cắt
 
-Hàm sóng choán cả không gian, còn trang giấy thì phẳng. Vậy hãy cắt nguyên tử qua chính giữa rồi tô màu mặt cắt. @fig:hyd-cuts làm việc này cho chín trạng thái có $m_l = 0$. Màu đỏ nghĩa là $\psi$ dương, màu xám nghĩa là $\psi$ âm. Màu càng đậm thì giá trị càng lớn.
+Hàm sóng choán cả không gian, còn trang giấy thì phẳng. Vậy hãy cắt nguyên tử qua chính giữa rồi tô màu mặt cắt. @fig:hyd-cuts làm việc này cho chín trạng thái có $m_l = 0$. Màu đỏ nghĩa là $\psi$ dương, màu xám nghĩa là âm. Màu càng đậm thì giá trị càng lớn.
 
 ::: figure fig:hyd-cuts {fig=q2-08-cuts width=1}
 Chín obitan có $m_l = 0$, cắt qua proton. Đỏ: $\psi$ dương. Xám: $\psi$ âm. Ba độ đậm bắt đầu từ 3, 10 và 30 phần trăm của giá trị lớn nhất. Trục $z$ hướng lên trên. Mỗi ô có thang riêng, và vạch ngang cho biết thang ấy.

@@ -25,7 +25,7 @@ reviewed_by: ""
 - Kích thước của các trạng thái tăng như $n^2$ (@eq:hyd-mean-r). Với $l = n - 1$, khoảng cách dễ gặp nhất là bán kính Bohr $n^2a$.
 - So với các electron khác cùng mức, người ta gặp electron s cả ở xa hơn lẫn ở gần hơn (@fig:hyd-shells).
 - Obitan nguyên tử là hàm sóng của một electron. Một lát cắt cho thấy $n - 1$ ranh giới mà ở đó $\psi$ bằng không: $n - l - 1$ đường tròn và $l$ đường thẳng (@fig:hyd-cuts).
-- Lát cắt giấu những gì nằm ngoài nó, đám chấm giấu dấu của $\psi$, còn mặt thì giấu các nút ở bên trong (@tbl:hyd-pictures). Mép của một mặt là do người vẽ chọn.
+- Lát cắt giấu những gì nằm ngoài nó, đám chấm giấu dấu cộng trừ, còn mặt thì giấu các nút ở bên trong (@tbl:hyd-pictures). Mép của một mặt là do người vẽ chọn.
 - Ở mọi trạng thái có năng lượng xác định, lực hút cho gấp đôi năng lượng của mức, và chuyển động lấy lại một nửa: $\langle U\rangle = -2\langle T\rangle$ (@eq:hyd-balance).
 - Trung bình của $1/\rho$ là $1/n^2$. Trung bình của $1/\rho^2$ là $2/n^3(2l + 1)$ (@eq:hyd-one-over-square).
 - Mọi nguyên tử gồm hai hạt có cùng một bức hình. Chỉ thang độ dài và thang năng lượng là khác nhau (@eq:hyd-scales). Với các điện tích $\pm e$, kích thước nhân năng lượng liên kết là $\qty{0.72}{eV.nm}$ (@eq:hyd-size-energy).
