@@ -1,0 +1,11 @@
+key: davis1984
+type: book
+authors: [Philip J. Davis, Philip Rabinowitz]
+title: Methods of Numerical Integration
+edition: Second Edition
+publisher: Academic Press
+address: Orlando
+year: 1984
+isbn: 978-0-12-206360-2
+open: false
+note: The classic survey of numerical integration, with the Newton-Cotes, Romberg and Gauss rules, the proofs of their errors and much of their history. F5 Chapter 5 cites it for the positive weights and the error of the Gauss rules, and for the history of the rules of Gauss and Romberg.

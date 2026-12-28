@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-05-rules.py in Vietnamese.
+'(a)~chords': '(a)~dây cung'
+'(b)~parabolas': '(b)~parabol'
+'trapezoid': 'hình thang'
+'Simpson': 'Simpson'
+'Two graphs of y against x from 0 to pi, with y from 0 to 1. Each shows the black arch of sin x and five dots on it at x = 0, pi/4, pi/2, 3pi/4 and pi. Left: accent straight chords join neighbouring dots, and the thin slivers between the chords and the arch are shaded. Right: two dashed accent parabolas, each through three dots, lie almost on the arch.': 'Hai đồ thị của y theo x từ 0 đến pi, với y từ 0 đến 1. Mỗi đồ thị có vòm màu đen của sin x và năm chấm trên đó tại x = 0, pi/4, pi/2, 3pi/4 và pi. Bên trái: các dây cung thẳng màu nhấn nối các chấm kề nhau, và các mảnh mỏng giữa dây cung và vòm được tô. Bên phải: hai parabol nét đứt màu nhấn, mỗi parabol đi qua ba chấm, nằm gần như trùng với vòm.'

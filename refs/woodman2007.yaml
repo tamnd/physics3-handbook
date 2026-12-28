@@ -1,0 +1,11 @@
+key: woodman2007
+type: report
+authors: [Oliver J. Woodman]
+title: An introduction to inertial navigation
+publisher: University of Cambridge, Computer Laboratory
+year: 2007
+number: UCAM-CL-TR-696
+url: https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-696.pdf
+accessed: 2026-12-28
+open: true
+note: A readable report on the errors of strapdown inertial navigation with MEMS sensors. Its Section 4.2 derives the position drift b t^2/2 from a constant accelerometer bias and the drift sigma t^(3/2) sqrt(dt/3) from white noise; its Section 8.2 describes the zero-velocity updates of a shoe-mounted sensor. F5 Chapter 5 cites both.
