@@ -10,6 +10,10 @@ title: Summary
 - The mass $m$ is the same in every frame. It is the invariant mass of a particle, and it does not grow with the speed.
 - Energy and momentum satisfy $E^2 = (pc)^2 + (mc^2)^2$ and $\mathbf{u} = \mathbf{p}c^2/E$, a right triangle with legs $mc^2$ and $pc$. An electron of $K = \qty{1}{MeV}$ has $pc = \qty{1.422}{MeV}$ and moves at $0.941c$.
 - A particle of zero mass has $E = pc$ and moves at $c$ in every frame. Light carries the momentum $E/c$, and sunlight at 1 au presses on a black surface with $\qty{4.54e-6}{Pa}$.
+- Bertozzi timed electrons of \qty{0.5}{MeV} to \qty{15}{MeV} over \qty{8.4}{m}. Their speeds bend over like $\beta_u = \sqrt{K(K + 2mc^2)}/(K + mc^2)$, a curve that stays below $c$, and level off at $c$ within the timing error, while Newton's speeds reach $7.66c$. The heat in the target showed that the full energy arrived.
+- A reaction sets free the energy $Q = (\sum m_i - \sum m'_j)\,c^2$, read from the masses of the atoms. The fusion of deuterium and tritium gives \qty{17.589}{MeV}, and one fission of uranium 235 into barium 141 and krypton 92 gives \qty{173.28}{MeV}.
+- The binding energy $B$ of a nucleus is its mass defect times $c^2$. The binding energy for each nucleon, $B/A$, has its top of \qty{8.79}{MeV} at nickel 62, so both fusion of light nuclei and fission of heavy ones give out energy.
+- Nuclear reactions give out about a thousandth of the mass, the Sun $7.12 \times 10^{-3}$ of the hydrogen it burns. The burning of hydrogen to water gives $1.77 \times 10^{-10}$, far too little to weigh.
 
 ## Symbols
 
@@ -19,3 +23,6 @@ title: Summary
 | $K$ | the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$ | @sec:emc-energy |
 | $E$ | the energy of a body, $\gamma_u mc^2$ | @sec:emc-energy |
 | $E_0$ | the rest energy of a body, $mc^2$ | @sec:emc-energy |
+| $Q$ | the energy that a reaction sets free | @sec:emc-nuclear |
+| $B$ | the binding energy of a nucleus | @sec:emc-nuclear |
+| $A$ | the mass number $Z + N$ | @sec:emc-nuclear |
