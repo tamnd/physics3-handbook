@@ -34,7 +34,7 @@ Các số đọc của Michelson và Morley tháng Bảy năm 1887 theo dấu c�
 
 ## Nhanh bao nhiêu xuyên qua ête?
 
-Các số đọc đặt một cận trên cho dao động. Một dao động 0,02 vân sẽ nổi lên khỏi độ tản mát của trung bình ba bộ, và không thấy nó. Vậy biên độ nhỏ hơn khoảng 0,02 vân, một phần mười của 0,20 dự kiến. Biên độ tăng theo bình phương tốc độ, và điều đó biến cận của dao động thành cận của tốc độ.
+Các số đọc đặt một cận trên cho dao động. Một dao động 0,02 vân sẽ nổi lên khỏi độ tản mát của trung bình ba bộ, và không có dao động nào như thế. Vậy biên độ nhỏ hơn khoảng 0,02 vân, một phần mười của 0,20 dự kiến. Biên độ tăng theo bình phương tốc độ, và điều đó biến cận của dao động thành cận của tốc độ.
 
 ::: example ex:gal-mm-bound (Tốc độ xuyên qua ête mà các số đọc cho phép)
 *Bài toán.* Dao động năm 1887 nhỏ hơn 0,02 vân. Ở tốc độ \qty{29.8}{km/s} xuyên qua ête, nó sẽ là 0,20 vân. Hãy tìm tốc độ lớn nhất xuyên qua ête mà các số đọc cho phép.

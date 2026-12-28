@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: độ trễ của tín hiệu trong dây cáp"
 source: content/R1-special-relativity/01-the-problem/07-gal-cable-lab.md
-source_hash: "420e6334"
+source_hash: "9e2f6488"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 Cách bố trí. Chân GP21 của bo Raspberry Pi Pico phát ra các sườn xung của bộ dao động vòng, chạy độc lập với tinh thể thạch anh. Mỗi sườn xung đi qua một điện trở \qty{50}{\ohm} vào một dây cáp đồng trục. Dây ngắn, dài \qty{1}{m}, kết thúc ở chân GP16, còn dây dài, dài \qty{50}{m}, ở chân GP17. Các vỏ bọc nối đất. Bo mạch đếm theo bước \qty{8}{ns} từ lúc tới GP16 đến lúc tới GP17.
 :::
 
-## Dây cáp lẽ ra phải làm gì
+## Dây cáp phải cho kết quả gì
 
 Dây cáp đồng trục là một sợi dây ở tâm nằm trong một ống lưới kim loại, với nhựa ở giữa. Sườn xung truyền đi như một sóng điện từ trong nhựa. Trong E1, Chương 13, sóng chậm lại còn một nửa tốc độ trong vật liệu có $4\varepsilon_0$ thay cho $\varepsilon_0$ (@fig:emw-fdtd). Vật liệu có hằng số điện môi $\kappa$ (E1, Chương 5) đặt $\kappa\varepsilon_0$ thay cho $\varepsilon_0$. Khi đó sóng đi với tốc độ
 
@@ -50,11 +50,11 @@ tức là 31,3 lần đếm.
 *Các bước.*
 
 1. Trải dây cáp dài phẳng trên sàn dọc theo tường. Đo chiều dài của nó bằng thước dây, hoặc đọc trên nhãn.
-2. Đặt bo mạch để chân GP21 phát ra bộ dao động vòng, chia xuống khoảng \qty{10}{kHz}. Bộ dao động vòng là một vòng cổng logic bên trong chip. Nó không dùng tinh thể thạch anh, nên các sườn xung của nó rơi vào những thời điểm ngẫu nhiên của đồng hồ đếm.
+2. Cài đặt bo mạch để chân GP21 phát ra bộ dao động vòng, chia xuống khoảng \qty{10}{kHz}. Bộ dao động vòng là một vòng cổng logic bên trong chip. Nó không dùng tinh thể thạch anh, nên các sườn xung của nó rơi vào những thời điểm ngẫu nhiên của đồng hồ đếm.
 3. Nối GP21 qua một điện trở \qty{50}{\ohm} tới lõi của dây ngắn, và qua điện trở kia tới lõi của dây dài. Nối đầu xa của dây ngắn tới GP16 và của dây dài tới GP17. Nối mọi vỏ bọc xuống đất. Điện trở ở đầu phát hấp thụ tiếng vọng, để mỗi sườn xung chỉ tới một lần.
-4. Lập trình khối I/O khả trình để đếm các chu kì của đồng hồ hệ thống, 125 triệu mỗi giây. Một máy trạng thái chờ sườn lên ở GP16, rồi đếm cho tới khi GP17 lên mức cao. Nó mất hai chu kì cho mỗi bước của vòng lặp, một để đếm và một để kiểm tra chân. Vậy một máy thấy các bước \qty{16}{ns}. Chạy cùng vòng lặp trên hai máy trạng thái, khởi động lệch nhau một chu kì. Giữa chúng, chân được kiểm tra ở mọi chu kì, và mỗi lần đếm là \qty{8}{ns}.
-5. Ghi số đếm của \num{10000} sườn xung, khoảng một giây chạy. Mỗi đầu vào đi qua một bộ đồng bộ hai chu kì. Cả hai lần tới đều qua một bộ như vậy, nên hai độ trễ triệt tiêu trong hiệu.
-6. Thay dây dài bằng dây ngắn thứ hai, và ghi lại. Hai dây giờ bằng nhau, và số đếm trung bình là điểm không của phép đo. Nó chứa những khác biệt nhỏ của các chân và các dây nối.
+4. Lập trình khối I/O khả trình để đọc GP16 và GP17 cùng lúc ở mọi chu kì của đồng hồ hệ thống, 125 triệu lần mỗi giây. Một máy trạng thái làm việc này chỉ với một lệnh lặp lại, và bộ điều khiển bộ nhớ của chip lưu các số đọc thành từng khối dài nửa mili giây. Sau mỗi khối, chương trình tìm các sườn xung trong đó. Với mỗi sườn xung, nó đếm số chu kì từ lúc GP16 lên mức cao tới lúc GP17 lên mức cao. Một lần đếm là \qty{8}{ns}.
+5. Ghi các khối cho tới khi có số đếm của \num{10000} sườn xung. Mỗi đầu vào đi qua một bộ đồng bộ hai chu kì. Cả hai lần tới đều qua một bộ như vậy, nên hai độ trễ triệt tiêu trong hiệu.
+6. Thay dây dài bằng dây ngắn thứ hai, và ghi lại. Hai dây giờ bằng nhau, và số đếm trung bình là điểm không của phép đo. Nó chứa những khác biệt nhỏ của các chân và các dây nối. Nó có thể hơi âm, khi GP17 thường lên mức cao trước.
 
 ::: safety
 Bo mạch làm việc ở \qty{3.3}{V} từ USB, và bài thực hành không dùng nguồn nào khác. Đừng nối dây cáp với thiết bị dùng điện lưới hoặc với ăng-ten. Dây cáp dài nằm phẳng dọc theo tường và được cuộn lại sau bài thực hành. Một vòng dây vắt ngang phòng có thể làm người vấp ngã.
@@ -80,7 +80,7 @@ $$
 
 Theo @eq:gal-cable-speed, $\kappa = (c/u)^2 = 1{,}50^2 = 2{,}25$.
 
-*Kiểm tra.* Đáp số là giá trị của polyethylene, như @ex:gal-cable-delay đã giả thiết. Chiều dài \qty{49}{m} biết tới \qty{5}{cm} giới hạn tốc độ ở mức một phần nghìn. Mức ấy lớn hơn nhiều so với sai số của các số đếm.
+*Kiểm tra.* Đáp số là giá trị của polyethylene, như @ex:gal-cable-delay đã giả thiết. Chiều dài \qty{49}{m} biết tới \qty{5}{cm} giới hạn tốc độ ở mức một phần nghìn. Mức ấy lớn hơn nhiều so với sai số của các số đếm. Trong một lần đo thật, dây cáp dài còn làm sườn xung thoải đi, và GP17 lên mức cao hơi muộn. Độ trễ thêm vài nanô giây như vậy làm tốc độ tìm được thấp hơn thực tế khoảng một phần trăm.
 :::
 
 @fig:gal-lab-speed đặt kết quả cạnh các loại dây cáp khác. Dây cáp có nhựa polyethylene xốp chứa nhiều không khí hơn, $\kappa$ thấp hơn và tốc độ cao hơn. Trong mỗi loại, tín hiệu chậm hơn $c$, và @eq:gal-cable-speed cho tốc độ từ loại nhựa. Tín hiệu đi với tốc độ $0{,}667c$ là một sóng trong vật chất. Nó không vi phạm quy tắc rằng không gì vượt được ánh sáng trong chân không. @sec:gal-misconceptions quay lại điểm này.

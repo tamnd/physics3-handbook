@@ -1,7 +1,7 @@
 ---
 title: Chu trình Carnot
 source: content/T1-thermal-physics/06-engines/04-eng-carnot.md
-source_hash: "ad3082ce"
+source_hash: "d1974ad2"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,10 @@ Một nhà máy điện phát công suất điện \qty{1.0}{GW} với hiệu su
 $$ \Delta T = \frac{\qty{1.94e9}{W}}{\qty{1.0e5}{kg/s} \times \qty{4186}{J/(kg.K)}} = \qty{4.6}{K} . $$
 
 *Kiểm tra.* Nhà máy nhả vào sông một nhiệt lượng gần gấp đôi công suất điện của nó. Nước ấm chứa ít ôxi hơn cho cá, nên các nhà máy bên sông nhỏ dùng tháp giải nhiệt để nhả nhiệt vào không khí.
+:::
+
+::: simulation sim:eng-cycle (Bốn chu trình, từng đỉnh một) {sim=cycle}
+Chương trình `sims/T1/cycle` đưa bốn chu trình của chương này đi từ đỉnh này sang đỉnh kia. Ở mỗi quá trình, nó tính công và nhiệt lượng bằng công thức, rồi kiểm tra nguyên lí thứ nhất trong từng quá trình và trong cả chu trình. Sau đó nó so mỗi hiệu suất với giới hạn Carnot giữa nhiệt độ cao nhất và thấp nhất của khí. Chu trình Otto với $r = 10$ đạt 0,602, còn giới hạn của nó là 0,880, vì khí trong đó nóng tới \qty{2500}{K}. Chu trình Diesel với $r = 18$ và $\rho = 2$ đạt 0,632 so với 0,843. Chu trình Carnot ở @fig:eng-carnot-pv đạt 0,400, đúng bằng giới hạn của nó. Món đồ chơi ở @ex:eng-toy đạt tới giới hạn 0,146 khi có bộ hồi nhiệt hoàn hảo, và chỉ được 0,0093 khi không có. Bạn đặt chu trình Otto bằng các cờ `-r` và `-t3`, chu trình Diesel bằng `-rd` và `-rho`, còn chất khí bằng `-gamma`. Chương trình cũng ghi ra các điểm của mỗi chu trình để vẽ giản đồ $p$-$V$.
 :::
 
 ## Cuốn sách của Carnot

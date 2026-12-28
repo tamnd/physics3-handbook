@@ -1,0 +1,7 @@
+title: Circuits as models
+budget: 32
+concepts: [ideal-voltage-source, ideal-current-source, load-line, operating-point, reference-node, conductance, node-voltage-method, linear-circuit, wheatstone-bridge, thevenins-theorem, open-circuit-voltage, short-circuit-current]
+figures: [e2-01-opening, e2-01-predict, e2-01-ideal-parts, e2-01-real-source, e2-01-capacity, e2-01-load-line, e2-01-nodes, e2-01-ladder, e2-01-superposition, e2-01-bridge, e2-01-thevenin-idea, e2-01-thevenin-divider, e2-01-two-loads, e2-01-power, e2-01-exr-network]
+sims: []
+data: []
+sources: [horowitz2015, hayes2016, sedra2015, energizer2019, thevenin1883, helmholtz1853, johnson2003]

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/01-the-problem/solutions.md
-source_hash: "4181ff83"
+source_hash: "f9c15525"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gal-michelson-morley
-1. Độ lệch thay đổi theo $\cos 2\varphi$. Phép xoay $90^\circ$ đổi chỗ hai nhánh và đảo ngược độ lệch, còn phép xoay $180^\circ$ đưa mỗi nhánh về lại dọc theo gió. Vậy hình ảnh lặp lại sau mỗi nửa vòng, hai lần trong mỗi vòng.
+1. Độ chậm thay đổi theo $\cos 2\varphi$. Phép xoay $90^\circ$ đổi chỗ hai nhánh và đổi dấu độ chậm, còn phép xoay $180^\circ$ đưa mỗi nhánh về lại dọc theo gió. Vậy hình ảnh lặp lại sau mỗi nửa vòng, hai lần trong mỗi vòng.
 2. Độ trôi đi theo một chiều suốt cả vòng xoay, và một đường thẳng loại bỏ được nó. Dao động hai lần mỗi vòng thì lên rồi xuống lại, nên vẫn còn sau khi trừ đường thẳng. Hai thứ có hình dạng khác nhau, nên một phép khớp phân biệt được chúng.
 3. $A = \qty{1.2}{m} \times 10^{-8}/\qty{550e-9}{m} = 0{,}022$ vân, bằng một phần mười dao động của năm 1887.
 4. $v < \qty{29.8}{km/s} \times \sqrt{0{,}005/0{,}20} = \qty{4.7}{km/s}$.
@@ -55,7 +55,7 @@ reviewed_by: ""
 1. Nếu ête gần mặt đất chuyển động cùng Trái Đất, nó đứng yên so với dụng cụ. Không có gió, và hai nhánh cho thời gian bằng nhau ở mọi góc.
 2. Nó không chuyển động cùng Trái Đất. Độ nghiêng đòi hỏi kính thiên văn chuyển động xuyên qua ánh sáng trong lúc ánh sáng chạy dọc ống kính. Một ête bị kéo theo sẽ mang ánh sáng đi cùng kính thiên văn.
 3. Theo @eq:gal-double-star, $2 \times \qty{100}{yr} \times 2 \times 10^{-4} = \qty{0.04}{yr}$, khoảng 15 ngày.
-4. Sự co chỉ làm hai chuyến đi về bằng nhau khi hai nhánh bằng nhau. Với hai nhánh không bằng nhau, hiệu của hai chuyến đi về vẫn phụ thuộc vào tốc độ qua ête. Hiệu ấy phải thay đổi khi tốc độ thay đổi theo ngày và theo năm, và Kennedy và Thorndike không thấy thay đổi nào. Cần thêm cả các đồng hồ chạy chậm.
+4. Sự co chỉ làm hai chuyến đi và về bằng nhau khi hai nhánh bằng nhau. Với hai nhánh không bằng nhau, hiệu của hai chuyến đi và về vẫn phụ thuộc vào tốc độ qua ête. Hiệu ấy phải thay đổi khi tốc độ thay đổi theo ngày và theo năm, và Kennedy và Thorndike không thấy thay đổi nào. Cần thêm cả các đồng hồ chạy chậm.
 :::
 
 ::: answer chk:gal-cable-lab
@@ -215,7 +215,7 @@ Với $\beta$ nhỏ, $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$. Vậy đường
 :::
 
 ::: solution exr:gal-kennedy
-(a) Với sự co, cả hai chuyến đi về đều mất $(2L/c)/\sqrt{1 - \beta^2}$ cho một nhánh dài $L$, ở mọi hướng (@sec:gal-ways-out). Hiệu là $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$, dù ở góc nào. Tính bằng bước sóng, hiệu là $(2(L_1 - L_2)/\lambda)(1 + \beta^2/2)$, và một thay đổi từ $\beta_B$ tới $\beta_A$ làm các vân dịch đi $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) $\beta_A^2 = (40/299\,792)^2 = 1{,}78 \times 10^{-8}$ và $\beta_B^2 = 4{,}45 \times 10^{-9}$, chênh nhau $1{,}34 \times 10^{-8}$. Với $(L_1 - L_2)/\lambda = \qty{0.16}{m}/\qty{546.1e-9}{m} = 2{,}93 \times 10^5$, độ dịch là 0,0039 vân.
+(a) Với sự co, cả hai chuyến đi và về đều mất $(2L/c)/\sqrt{1 - \beta^2}$ cho một nhánh dài $L$, ở mọi hướng (@sec:gal-ways-out). Hiệu là $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$, dù ở góc nào. Tính bằng bước sóng, hiệu là $(2(L_1 - L_2)/\lambda)(1 + \beta^2/2)$, và một thay đổi từ $\beta_B$ tới $\beta_A$ làm các vân dịch đi $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) $\beta_A^2 = (40/299\,792)^2 = 1{,}78 \times 10^{-8}$ và $\beta_B^2 = 4{,}45 \times 10^{-9}$, chênh nhau $1{,}34 \times 10^{-8}$. Với $(L_1 - L_2)/\lambda = \qty{0.16}{m}/\qty{546.1e-9}{m} = 2{,}93 \times 10^5$, độ dịch là 0,0039 vân.
 :::
 
 ::: answer exr:gal-lab-unknown

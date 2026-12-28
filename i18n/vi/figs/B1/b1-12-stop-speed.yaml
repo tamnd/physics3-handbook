@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-12-stop-speed.py in Vietnamese.
+'dry': 'khô'
+'wet': 'ướt'
+'reaction': 'phản ứng'
+? 'A graph of the stopping distance in metres, 0 to 120, against the speed in km/h, 0 to 100. A dashed straight line through the origin, labelled reaction, reaches about 42 m at 100 km/h. Above it two curves start at the origin and bend upward: dry reaches about 91 m and wet about 120 m at 100 km/h. Dots on the curves at 50 km/h mark 33.1 m and 40.5 m.'
+: 'Đồ thị quãng đường dừng xe tính bằng mét, từ 0 tới 120, theo tốc độ tính bằng km/h, từ 0 tới 100. Một đường thẳng nét đứt qua gốc tọa độ, có nhãn phản ứng, đạt khoảng 42 m ở 100 km/h. Phía trên nó, hai đường cong bắt đầu ở gốc tọa độ và cong lên: đường khô đạt khoảng 91 m và đường ướt khoảng 120 m ở 100 km/h. Các chấm trên hai đường cong ở 50 km/h đánh dấu 33,1 m và 40,5 m.'

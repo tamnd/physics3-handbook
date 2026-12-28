@@ -87,7 +87,7 @@ The data set `data/E3/michelson-morley-1887` holds the six sets of readings of 1
 ## Ways out
 
 ::: exercise exr:gal-rain {level=1 kind=computation}
-Rain falls straight down at \qty{8.0}{m/s}, and a cyclist rides at \qty{5.0}{m/s} (@fig:gal-exr-rain). (a) At what angle from the vertical does the rain come at the cyclist? (b) At what speed do the drops hit her? (c) Which quantity of @eq:gal-aberration plays the part of the \qty{8.0}{m/s}, and which the \qty{5.0}{m/s}?
+Rain falls straight down at \qty{8.0}{m/s}, and a cyclist rides at \qty{5.0}{m/s} (@fig:gal-exr-rain). (a) At what angle from the vertical does the rain come at the cyclist? (b) At what speed do the drops hit the cyclist? (c) Which quantity of @eq:gal-aberration plays the part of the \qty{8.0}{m/s}, and which the \qty{5.0}{m/s}?
 :::
 
 ::: figure fig:gal-exr-rain {fig=r1-01-exr-rain width=0.8}
