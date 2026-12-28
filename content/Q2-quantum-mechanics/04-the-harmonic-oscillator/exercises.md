@@ -87,3 +87,51 @@ A particle starts in $\Psi = (\psi_0 + \psi_1)/\sqrt2$. (a) Show that $\psi_1 = 
 ::: exercise exr:qho-warm (Warm gases) {level=1 kind=computation}
 In a warm gas the number of molecules in a level falls by the factor $e^{-\Delta E/(k_\mathrm{B}T)}$ from one level to the next. (a) Find this factor at $\qty{300}{K}$ for carbon monoxide, with a step of $\qty{2143}{cm^{-1}}$. (b) At which temperature does it reach 1 %? (c) Iodine has a step of $\qty{214}{cm^{-1}}$. Find its factor at $\qty{300}{K}$, and the part of its molecules in the lowest state. (d) Which of the two gases shows more than one band of the kind in @fig:qho-opening?
 :::
+
+## The ladder
+
+::: exercise exr:qho-rungs (Steps by hand) {level=1 kind=computation}
+Use only @eq:qho-roots. (a) What are $\hat a\,\psi_9$ and $\hat a^\dagger\psi_{15}$? (b) What are $\hat a\,\hat a\,\psi_3$ and $\hat a\,\hat a\,\hat a\,\psi_2$? (c) What are $\hat a^\dagger\hat a\,\psi_4$ and $\hat a\,\hat a^\dagger\,\psi_4$? Does their difference agree with @eq:qho-order? (d) A particle on a spring has the energy $\frac{27}{2}\hbar\omega$. How many steps is it above the ground, and by which factor does $\hat a$ multiply its state?
+:::
+
+::: exercise exr:qho-order (The order counts) {level=2 kind=derivation}
+(a) Show that $\hat H = \hbar\omega\,(\hat a\,\hat a^\dagger - \frac12)$. Why is the sign of the $\frac12$ now a minus? Test the formula on $\psi_0$. (b) Multiply out $(\hat a + \hat a^\dagger)(\hat a + \hat a^\dagger)$, and take care of the order. (c) Which terms of (b) give a mean value in $\psi_n$ that is not zero? Find $\langle x^2\rangle$ again. (d) Show that $\hat a\,(\hat a^\dagger)^2 - (\hat a^\dagger)^2\,\hat a = 2\hat a^\dagger$.
+:::
+
+## Mean values and light
+
+::: exercise exr:qho-shake (How much a bond shakes) {level=1 kind=computation}
+Hydrogen, $\mathrm{H_2}$, has the reduced mass $\qty{0.504}{u}$ and small swings with the wave number $\qty{4401}{cm^{-1}}$. Its bond is $\qty{74.1}{pm}$ long. (a) Find $x_0$. (b) Find the spread of the length of the bond in the lowest state and in the state $n = 1$. What part of the bond is this? (c) Find the spread of the relative speed of the two atoms in the lowest state. (d) Compare with carbon monoxide. Which has the larger share in the difference, the softer spring or the smaller mass?
+:::
+
+::: exercise exr:qho-crooked (A push that is not straight) {level=2 kind=derivation}
+The charge at the ends of a real molecule does not grow evenly with $x$. Then light pushes with $x + cx^2$, where $c$ is small. (a) Find $x^2\,\psi_0$ as a sum of states. (b) Which new step does this allow from the lowest state? (c) The strength of a step goes with the square of its factor. Show that the new step is weaker than the step from 0 to 1 by about the factor $c^2x_0^2$. (d) How large must $cx_0$ be for a factor of 130? In real carbon monoxide this is not the whole story. What else makes the band from 0 to 2 possible?
+:::
+
+## The state that swings
+
+::: exercise exr:qho-weights (Read a swing from its steps) {level=2 kind=data}
+A calcium ion with $x_0 = \qty{15.9}{nm}$ was in its lowest state. Then its trap was moved aside in no time by the distance $d$. @fig:qho-ex-weights shows how often a measurement finds each level. (a) Compare the bars for $n = 0$ and $n = 1$, and find $\bar n$ from @eq:qho-poisson. (b) Test the value with the bars for 2 and 3. (c) How far was the trap moved? (d) How do the bars change if it is moved twice as far?
+:::
+
+::: figure fig:qho-ex-weights {fig=q2-04-ex-weights width=0.85}
+The probabilities of the levels of an ion, for @exr:qho-weights.
+:::
+
+::: exercise exr:qho-breathing (A packet that breathes) {level=3 kind=derivation}
+A packet on a spring starts at rest with its centre at $x = 0$. Its wave function is a real Gaussian with the spread $s$. (a) Write it as a sum of states. Show that $\langle x^2\rangle$ can contain only a constant and terms that swing with $2\omega$. (b) The start is real. Show that then $\langle x^2\rangle = A + B\cos2\omega t$. (c) Find $A$ from the energy and $B$ from the start, and show @eq:qho-breathing. (d) What becomes of the formula if the spring is taken away, so that $\omega$ goes to zero? (e) An ion with $x_0 = \qty{15.9}{nm}$ starts with half the spread of its lowest state. How wide does it get, and when?
+:::
+
+## Real molecules
+
+::: exercise exr:qho-oxygen (The other heavy molecule) {level=1 kind=computation}
+In one of 500 molecules of carbon monoxide the oxygen atom has the mass $\qty{17.999}{u}$, not $\qty{15.995}{u}$. (a) Find the reduced mass and the factor $\rho$ of the frequency. (b) Predict the first step as in @ex:qho-isotope. (c) Which of the two changes shifts the band more, one more neutron in the carbon or two more in the oxygen? Give the reason.
+:::
+
+::: exercise exr:qho-chloride (Two bands of hydrogen chloride) {level=2 kind=computation}
+Hydrogen chloride takes infrared light at $\qty{2886}{cm^{-1}}$ and, much more weakly, at $\qty{5668}{cm^{-1}}$. These are the steps from 0 to 1 and from 0 to 2 [@huber1979]. (a) Find $\chi\,\hbar\omega$ as a wave number from these two numbers. (b) Find $\hbar\omega$ and $\chi$. (c) Predict the depth of the well with @eq:qho-depth. (d) Measured is $\qty{4.62}{eV}$. The model was much better for carbon monoxide. Over which part of the ladder do the data reach in each case?
+:::
+
+::: exercise exr:qho-area (The area under the steps) {level=3 kind=derivation}
+Draw the steps of a molecule against $n + 1$, as in @fig:qho-morse. (a) Why is the sum of all steps the energy that lifts the molecule from its lowest state to the end of the ladder? (b) Take the straight line of @eq:qho-shrink. Show that the area of the triangle under it is $\hbar\omega/(4\chi)$. (c) The sum of the steps is a little less than the triangle. Which strip is missing on the left, and what does its energy mean? (d) For hydrogen the formula gives $\qty{4.95}{eV}$, and the measured depth is $\qty{4.75}{eV}$. What does this tell you about the high steps of the real molecule?
+:::
