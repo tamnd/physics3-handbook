@@ -35,7 +35,7 @@ def field(a, b):
     g.axes("x", "U", "nm", "eV", xticks=[-1, 0, 1, 2, 3], yticks=[-2, 0, 2, 4, 6], over=(0.12, 0.1))
     a.segment(g(-1, 0), g(3, 0), color="ink", width=style.CTRL, dash="dashed")
     a.segment(g(0, -2), g(0, PHI), color="accent", width=style.CURVE)
-    for f, x, name in ((4, 1.625, "4"), (2, 3.0, "2")):
+    for f, x, name in ((4, 1.45, "4"), (2, 2.7, "2")):
         a.segment(g(0, PHI), g(x, PHI - f * x), color="accent", width=style.CURVE)
         a.label(g(x, PHI - f * x), name, pos="right", gap=5)
     h = ph.Frame(b, (0, 8), (-18, 0), box=(0, 0, 4.4, 4.0))

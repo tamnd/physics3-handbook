@@ -41,5 +41,5 @@ def alpha_fit(a, b):
         b.point(h(t, m), **look)
         if key in MARK:
             a.label(g(X[key], t), MARK[key], pos="above left", gap=5)
-            b.label(h(t, m), MARK[key], pos="below right", gap=5)
+            b.label(h(t, m), MARK[key], pos="right", gap=6)
     a.caption, b.caption = "the measured values", "the model"

@@ -37,7 +37,7 @@ def lab_setup(c):
     c.polygon([(-9, SCREEN), (-2.5, SCREEN), (-2.5, SCREEN + 0.4), (-9, SCREEN + 0.4)], fill="ink!75", color="ink",
               width=style.AXIS)
     c.segment((-5.9, SCREEN - 0.03), (-2.7, SCREEN - 0.03), color="accent", width=style.CURVE)
-    c.path([(-4, SCREEN - 0.05), (0, TOP)], color="ink", width=style.VECTOR)
+    c.path([(-4, SCREEN), (0, TOP)], color="ink", width=style.VECTOR)
     c.arrow((-2.6, TOP + 2.6), (-2, TOP + 2), color="ink", width=style.VECTOR)
     c.arrow((0, TOP), (2.75, TOP + 2.75), color="ink", width=style.VECTOR)
     e = (3.1, TOP + 3.1)

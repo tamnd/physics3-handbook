@@ -77,7 +77,7 @@ Here is the answer to the question of this chapter. Between polonium 212 and tho
 The masses give $Q$, and the charge number is known. Only the edge $r_1$ is open. We take $r_1 = r_0A_\mathrm{d}^{1/3}$, because the volume of a nucleus grows with its number of nucleons $A_\mathrm{d}$ (@sec:rth-size). The constant $r_0$ must be the same for all nuclei. We choose it so that the model is right on the average, and get $r_0 = \qty{1.46}{fm}$.
 
 ::: figure fig:tnl-alpha-fit {fig=q2-03-alpha-fit width=1}
-The half-lives of the 82 nuclei of @fig:tnl-opening. (a) The measured values against $Z_\mathrm{d}/\sqrt Q$, with $Q$ in MeV. The band of the first figure has become narrow. (b) The computed values against the measured ones. On the line both are equal. The two marked dots are polonium 210 (Po) and hassium 264 (Hs).
+The half-lives of the 82 nuclei of @fig:tnl-opening. (a) The measured values against $Z_\mathrm{d}/\sqrt Q$, with $Q$ in MeV. The dots lie closer to one line than in the first figure. (b) The computed values against the measured ones. On the line both are equal. The two marked dots are polonium 210 (Po) and hassium 264 (Hs).
 :::
 
 @fig:tnl-alpha-fit shows the result. The half-lives span 25 powers of ten. The model with one fitted number misses them by a factor of 2.2 in the typical case. The largest miss of the 81 nuclei in the fit is a factor of 10, for polonium 210.

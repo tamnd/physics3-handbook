@@ -25,13 +25,13 @@ ALT = ("Panel a: a dark spot on a light ground, an ellipse that is wider than hi
 @figure("q2-03-lab-spot", size=(FULL, 2.6), panels=2, alt=ALT)
 def lab_spot(a, b):
     s = 2.1
-    a.polygon([(-2.3, -1.8), (2.3, -1.8), (2.3, 1.8), (-2.3, 1.8)], fill="accent!20", color="accent!20",
+    a.polygon([(-2.3, -1.8), (2.3, -1.8), (2.3, 1.8), (-2.3, 1.8)], fill="white", color="muted",
               width=style.AXIS)
     for i in range(SHADES - 1, -1, -1):
         r = RIM[i] * s
         k = round(100 * passed(gap(RIM[i]), 530))
         a.polygon([(r * math.cos(math.radians(4 * j)), r / math.sqrt(2) * math.sin(math.radians(4 * j)))
-                   for j in range(90)], fill=f"ink!{k}!accent!20", color=f"ink!{k}!accent!20", width=0.05)
+                   for j in range(90)], fill=f"ink!{k}", color=f"ink!{k}", width=0.05)
     a.segment((1.1, -1.5), (1.1 + 0.5 * s, -1.5), color="ink", width=style.CURVE)
     a.label((1.1 + 0.25 * s, -1.5), r"0.5\,\mathrm{mm}", pos="above", gap=4)
     g = ph.Frame(b, (0, 1.2), (0, 1), box=(0, 0, 4.4, 3.6))
