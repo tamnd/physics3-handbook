@@ -95,14 +95,14 @@ In Great Britain a single-deck bus or coach with a full load must not tip over o
 ## The lab
 
 ::: exercise exr:trq-ruler-data (A ruler ladder on card) {level=2 kind=data}
-A student does the lab of @sec:trq-ladder-lab with a bare ruler \qty{32.0}{cm} long, so $f = 0.500$. She tapes a sheet of card on the table under the foot of the ruler, and a plastic sheet on the face of the box. The table gives $d$ and $h$ at the last place where the ruler stood, in five runs. The readings are simulated: a computer made them to show what such a lab gives.
+A student does the lab of @sec:trq-ladder-lab with a bare ruler \qty{32.0}{cm} long, so $f = 0.500$. The student tapes a sheet of card on the table under the foot of the ruler, and a plastic sheet on the face of the box. The table gives $d$ and $h$ at the last place where the ruler stood, in five runs. The readings are simulated: a computer made them to show what such a lab gives.
 
 | Run | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
 | $d$ (cm) | 16.2 | 16.6 | 16.4 | 16.0 | 16.8 |
 | $h$ (cm) | 27.6 | 27.4 | 27.5 | 27.7 | 27.2 |
 
-(a) Check that $h^2 + d^2$ is close to $L^2$ for run 5. (b) Find $\mu_s$ for each run with @eq:trq-ruler, and its mean and half range. (c) She tapes coins on the ruler, so that $f = 0.650$. Predict the angle at which the ruler slips, and the distance $d$ of its foot then. (d) A friend leaves the plastic sheet off the box. Does the friend's value of $\mu_s$ come out larger or smaller? Explain.
+(a) Check that $h^2 + d^2$ is close to $L^2$ for run 5. (b) Find $\mu_s$ for each run with @eq:trq-ruler, and its mean and half range. (c) The student then tapes coins on the ruler, so that $f = 0.650$. Predict the angle at which the ruler slips, and the distance $d$ of its foot then. (d) A friend leaves the plastic sheet off the box. Does the friend's value of $\mu_s$ come out larger or smaller? Explain.
 :::
 
 ## Misconceptions

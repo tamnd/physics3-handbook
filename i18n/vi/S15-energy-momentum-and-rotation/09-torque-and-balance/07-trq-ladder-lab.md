@@ -97,5 +97,5 @@ Tấm nhựa cũng không nhẵn hoàn toàn. Với hệ số ma sát 0,10 ở �
 2. Vì sao bạn nhấc thước lên rồi đặt xuống xa hơn, mà không đẩy chân thước dọc theo mặt bàn?
 3. Với đồng xu ở cao, $f = 0{,}62$, trên mặt bàn có $\mu_s = 0{,}40$. Thước trượt khi hợp với mặt bàn góc bao nhiêu?
 4. Một người bạn không dùng túi nhựa. Khi đó mặt hộp nhám. Các giá trị $\mu_s$ đo được quá lớn hay quá nhỏ? Loạt nào cho thấy rõ nhất?
-5. Năm lần đo cho 0,41, 0,37, 0,43, 0,40 và 0,39. Viết $\mu_s$ kèm độ bất định.
+5. Năm lần đo cho 0,41; 0,37; 0,43; 0,40 và 0,39. Viết $\mu_s$ kèm độ bất định.
 :::
