@@ -85,7 +85,7 @@ A transistor has two currents and two voltages, so one curve cannot show it. The
 
 The curves of the active region are not flat. A larger $V_\mathrm{CE}$ widens the depletion region of the collector into the base. The base gets thinner, and fewer electrons vanish in it. The current then grows slowly with the voltage:
 $$ I_\mathrm{C} = \beta I_\mathrm{B}\left(1 + \frac{V_\mathrm{CE}}{V_\mathrm{A}}\right) , $$ {#eq:trn-early}
-where $V_\mathrm{A}$ is the *Early voltage*, named after James Early, who explained it in 1952. The typical curves of the 2N3904 give about $\qty{120}{V}$. With $I_\mathrm{B} = \qty{20}{\mu A}$ and $\beta = 150$, the current is $\qty{3.13}{mA}$ at $\qty{5}{V}$ and $\qty{3.25}{mA}$ at $\qty{10}{V}$. A source that is perfect would give a flat line; this one is good to 4 % over $\qty{5}{V}$.
+where $V_\mathrm{A}$ is the *Early voltage*, named after James Early, who explained it in 1952 [@early1952]. The typical curves of the 2N3904 give about $\qty{120}{V}$. With $I_\mathrm{B} = \qty{20}{\mu A}$ and $\beta = 150$, the current is $\qty{3.13}{mA}$ at $\qty{5}{V}$ and $\qty{3.25}{mA}$ at $\qty{10}{V}$. A source that is perfect would give a flat line; this one is good to 4 % over $\qty{5}{V}$.
 
 ## The limits on the data sheet
 
