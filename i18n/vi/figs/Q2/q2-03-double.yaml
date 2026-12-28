@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-03-double.py in Vietnamese.
+'$0.05$': '$0{,}05$'
+'$0.15$': '$0{,}15$'
+'$0.2$': '$0{,}2$'
+'$0.0001$': '$0{,}0001$'
+'$0.001$': '$0{,}001$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'T on a logarithmic scale from 0.0001 to 1 against the energy from 0 to 0.2 electronvolts. The dashed curve, for one barrier, rises slowly from 0.01 to 0.2. The solid curve, for two barriers, lies far below it at most energies. Near 0.089 it shoots up in a narrow peak that reaches 1, and it falls back below the dashed curve on the other side.': 'T trên thang logarit từ 0,0001 đến 1 theo năng lượng từ 0 đến 0,2 electronvôn. Đường đứt nét, cho một rào, tăng chậm từ 0,01 đến 0,2. Đường liền nét, cho hai rào, nằm thấp hơn nhiều ở phần lớn các năng lượng. Gần 0,089, nó vọt lên thành một đỉnh hẹp chạm tới 1, rồi ở phía bên kia lại xuống dưới đường đứt nét.'

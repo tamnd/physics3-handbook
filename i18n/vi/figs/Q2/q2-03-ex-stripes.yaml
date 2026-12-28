@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-03-ex-stripes.py in Vietnamese.
+'$-1.5$': '$-1{,}5$'
+'$-0.5$': '$-0{,}5$'
+'$0.4$': '$0{,}4$'
+'$0.8$': '$0{,}8$'
+'$1.2$': '$1{,}2$'
+'$1.6$': '$1{,}6$'
+'The density in millions for each metre over x from minus 2 to 0 nanometres, on a grid. It swings regularly between 0.36 and 1.96. The tops are at minus 2, minus 1.5, minus 1, minus 0.5 and 0.': 'Mật độ tính bằng triệu trên mỗi mét, theo x từ trừ 2 đến 0 nanômét, trên một lưới ô. Nó dao động đều đặn giữa 0,36 và 1,96. Các đỉnh nằm ở trừ 2, trừ 1,5, trừ 1, trừ 0,5 và 0.'

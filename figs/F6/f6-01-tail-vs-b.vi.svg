@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.8pt" height="157.12pt" viewBox="0 0 375.8 157.12">
 <!-- figure f6-01-tail-vs-b from figs/F6/f6-01-tail-vs-b.py, function tailb; fig:prb-tail-vs-b -->
-<metadata id="m3-figure">{"name": "f6-01-tail-vs-b", "source": "figs/F6/f6-01-tail-vs-b.py", "function": "tailb", "labels": ["fig:prb-tail-vs-b"], "sha256": "5d57e5020c9a116c31700769d6e0352522f56facc073d2500e5b66b2f4a5fd79", "sidecar": "d88eada3bd7460aed885442361f276f803021a6db3757f783588347d0ab50610", "alt": "A graph of the probability of 12 or more counts on a logarithmic axis, from one in a million to 0.1, against the expected background, from 2 to 6.5. The curve rises steeply from left to right. A shaded band from 3.1 to 5.3 surrounds a dot at 4.2, near 0.0014. Two hollow dots sit on the curve at 2.25, near 0.0000045, and at 4.5, near 0.0024."}</metadata>
+<metadata id="m3-figure">{"name": "f6-01-tail-vs-b", "source": "figs/F6/f6-01-tail-vs-b.py", "function": "tailb", "labels": ["fig:prb-tail-vs-b"], "sha256": "5d57e5020c9a116c31700769d6e0352522f56facc073d2500e5b66b2f4a5fd79", "sidecar": "05d7d9aa4bbbb6c0ef8febc1818e8e86ba426c982c6eddf51cbd68e2cdef5d8c", "alt": "A graph of the probability of 12 or more counts on a logarithmic axis, from one in a million to 0.1, against the expected background, from 2 to 6.5. The curve rises steeply from left to right. A shaded band from 3.1 to 5.3 surrounds a dot at 4.2, near 0.0014. Two hollow dots sit on the curve at 2.25, near 0.0000045, and at 4.5, near 0.0024."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

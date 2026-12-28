@@ -6,11 +6,11 @@ A cord under one bag is the simplest problem with a load, and it is the one that
 
 ## The tent
 
-Let a cord of length $L$ be stretched between two nails with the tension $F_\mathrm{T}$, and let $u(x)$ be how far it hangs below the straight line between the nails, at the distance $x$ from the left nail. A bag of weight $F$ hangs at $x = x'$. Everywhere else the cord carries no load. A piece of cord with no load has only the two pulls of the cord beyond it acting on it, and they must balance. So each piece is straight, and the cord is two straight lines from the nails to the bag (@fig:grn-forces).
+Let a cord of length $L$ be stretched between two posts with the tension $F_\mathrm{T}$, and let $u(x)$ be how far it hangs below the straight line between the posts, at the distance $x$ from the left post. A bag of weight $F$ hangs at $x = x'$. Everywhere else the cord carries no load. A piece of cord with no load has only the two pulls of the cord beyond it acting on it, and they must balance. So each piece is straight, and the cord is two straight lines from the posts to the bag (@fig:grn-forces).
 
 The bag fixes how steep the lines are. Let the cord be at the depth $d$ under the bag. The left piece then has the slope $d/x'$ and the right piece the slope $d/(L - x')$. Each piece pulls on the bag with the tension $F_\mathrm{T}$ along itself. For small slopes the upward part of each pull is $F_\mathrm{T}$ times the slope, and the two upward parts carry the bag:
 $$ F_\mathrm{T}\left(\frac{d}{x'} + \frac{d}{L - x'}\right) = F , \qquad d = \frac{F}{F_\mathrm{T}}\,\frac{x'(L - x')}{L} . $$ {#eq:grn-tent-depth}
-The dip is deepest for a bag at the middle, $FL/(4F_\mathrm{T})$, and it falls to zero as the bag moves to a nail.
+The dip is deepest for a bag at the middle, $FL/(4F_\mathrm{T})$, and it falls to zero as the bag moves to a post.
 
 ::: figure fig:grn-forces {fig=f4-11-forces width=1}
 The forces at the bag. (a) The cord under one bag at $x'$ is two straight pieces. At the bag the two pieces pull with the tension $F_\mathrm{T}$ along themselves (accent arrows), and the weight $F$ pulls down. The upward parts of the two pulls carry the weight. (b) The slope $u'$ of the cord against $x$: it is $d/x'$ on the left and $-d/(L - x')$ on the right, and it drops by $F/F_\mathrm{T}$ at the bag.
@@ -24,18 +24,18 @@ The cord is continuous at the bag, but its slope drops by $F/F_\mathrm{T}$. This
 
 Divide the shape by $F/F_\mathrm{T}$. What is left depends only on where the bag hangs and where you look. With $x_<$ the smaller and $x_>$ the larger of $x$ and $x'$, it is
 $$ G(x, x') = \frac{x_<\,(L - x_>)}{L} , \qquad -\frac{\partial^2 G}{\partial x^2} = \delta(x - x') , \qquad G(0, x') = G(L, x') = 0 . $$ {#eq:grn-string}
-It rises as $x(L - x')/L$ from the left nail, and it falls as $x'(L - x)/L$ to the right nail. The two lines meet at the height $x'(L - x')/L$ at $x = x'$, and the slope drops by $(L - x')/L + x'/L = 1$ there. This is the **response to a point load**: the shape that a unit load at $x'$ gives the cord, here in units of $F/F_\mathrm{T}$. It is the Green's function of the cord, and the shape under the bag is $u = (F/F_\mathrm{T})\,G(x, x')$ (@fig:grn-tents).
+It rises as $x(L - x')/L$ from the left post, and it falls as $x'(L - x)/L$ to the right post. The two lines meet at the height $x'(L - x')/L$ at $x = x'$, and the slope drops by $(L - x')/L + x'/L = 1$ there. This is the **response to a point load**: the shape that a unit load at $x'$ gives the cord, here in units of $F/F_\mathrm{T}$. It is the Green's function of the cord, and the shape under the bag is $u = (F/F_\mathrm{T})\,G(x, x')$ (@fig:grn-tents).
 
 ::: example ex:grn-quarter (A bag at a quarter)
 The elastic cord of @fig:grn-opening is \qty{1.20}{m} long with the tension \qty{6.0}{N}. A bag of \qty{50}{g} hangs at $x' = \qty{30}{cm}$. How far down does the cord go under the bag, and at the middle?
 
-*Estimate.* At the middle the bag would pull the cord down by $FL/(4F_\mathrm{T})$. The weight is $F = \qty{0.050}{kg}\times\qty{9.81}{m/s^2} = \qty{0.49}{N}$, so that is about $0.49\times 1.2/24$ metres, near \qty{25}{mm}. A bag nearer a nail pulls the cord down less, so the dip under the bag is somewhat smaller.
+*Estimate.* At the middle the bag would pull the cord down by $FL/(4F_\mathrm{T})$. The weight is $F = \qty{0.050}{kg}\times\qty{9.81}{m/s^2} = \qty{0.49}{N}$, so that is about $0.49\times 1.2/24$ metres, near \qty{25}{mm}. A bag nearer a post pulls the cord down less, so the dip under the bag is somewhat smaller.
 
 *Solution.* By @eq:grn-tent-depth the dip under the bag is
 $$ d = \frac{\qty{0.4905}{N}}{\qty{6.0}{N}}\times\frac{\qty{0.30}{m}\times\qty{0.90}{m}}{\qty{1.20}{m}} = \qty{18.4}{mm} . $$
 The middle, $x = \qty{60}{cm}$, lies to the right of the bag. There $G = x'(L - x)/L = \qty{0.15}{m}$, so the cord is $(0.4905/6.0)\times\qty{0.15}{m} = \qty{12.3}{mm}$ down.
 
-*Check.* The left piece has the slope $\qty{18.4}{mm}/\qty{30}{cm} = 0.061$ and the right piece $0.020$. Both are small, as the model needs. Their upward pulls are $\qty{6.0}{N}\times 0.061 = \qty{0.368}{N}$ and $\qty{0.123}{N}$, which add up to the weight \qty{0.49}{N}. The left piece is steeper, so it carries three quarters of the bag. The nail nearer the bag carries more of the weight.
+*Check.* The left piece has the slope $\qty{18.4}{mm}/\qty{30}{cm} = 0.061$ and the right piece $0.020$. Both are small, as the model needs. Their upward pulls are $\qty{6.0}{N}\times 0.061 = \qty{0.368}{N}$ and $\qty{0.123}{N}$, which add up to the weight \qty{0.49}{N}. The left piece is steeper, so it carries three quarters of the bag. The post nearer the bag carries more of the weight.
 :::
 
 ::: figure fig:grn-tents {fig=f4-11-tents width=1 interactive=grn-loads}
@@ -44,7 +44,7 @@ The Green's function @eq:grn-string of a cord of length $L$, drawn downward as t
 
 ## Two bags and the row of kicks
 
-Why does the tent solve the problem for two bags? Because @eq:grn-cord is linear. If $u_1$ is the shape under the load $w_1$ and $u_2$ the shape under $w_2$, then $-F_\mathrm{T}(u_1 + u_2)'' = w_1 + w_2$. The sum is zero at the nails, so it is the shape under both loads. This holds as long as the tension does not change with the load and the slopes stay small. Then each bag pulls the cord down by its own tent, whatever the other bags do.
+Why does the tent solve the problem for two bags? Because @eq:grn-cord is linear. If $u_1$ is the shape under the load $w_1$ and $u_2$ the shape under $w_2$, then $-F_\mathrm{T}(u_1 + u_2)'' = w_1 + w_2$. The sum is zero at the posts, so it is the shape under both loads. This holds as long as the tension does not change with the load and the slopes stay small. Then each bag pulls the cord down by its own tent, whatever the other bags do.
 
 For the two bags of @fig:grn-opening, at \qty{30}{cm} and \qty{80}{cm}, the cord at the first bag is down by its own \qty{18.4}{mm} plus $(0.4905/6.0)\times G(0.30, 0.80) = \qty{8.2}{mm}$ from the second, \qty{26.6}{mm} in all. At the second bag it is down by $\qty{21.8}{mm} + \qty{8.2}{mm} = \qty{30.0}{mm}$. Between and beyond the bags the cord is again straight, since a sum of straight pieces is straight. A load spread along the cord is no different. Cut it into short slices. The slice between $x'$ and $x' + \mathrm{d}x'$ is a bag of the weight $w(x')\,\mathrm{d}x'$, and its tent is $w(x')\,\mathrm{d}x'\,G(x, x')/F_\mathrm{T}$. The cord adds the tents of all the slices (@fig:grn-row):
 $$ u(x) = \frac{1}{F_\mathrm{T}}\int_0^L G(x, x')\,w(x')\,\mathrm{d}x' . $$ {#eq:grn-string-response}

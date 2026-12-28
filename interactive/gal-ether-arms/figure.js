@@ -20,13 +20,18 @@ phbFigure("gal-ether-arms", (function () {
   function rect(c, x, y, w, h) {
     return '<rect class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" width="' + f(w) + '" height="' + f(h) + '"/>';
   }
+  // the class of an arrow head: the classes of thin lines have no fill, so their heads take the ink or the accent
+  function headClass(c) {
+    if (/vel|force|fill/.test(c)) return c + " head";
+    return (/path/.test(c) ? "fill-a" : "fill-ink") + " head";
+  }
   // an arrow from (x1, y1) to (x2, y2) with a head of 7 px, in the class c
   function arrow(c, x1, y1, x2, y2) {
     var d = Math.hypot(x2 - x1, y2 - y1);
     if (d < 1) { return ""; }
     var ux = (x2 - x1) / d, uy = (y2 - y1) / d, bx = x2 - 7 * ux, by = y2 - 7 * uy;
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(bx) + '" y2="' + f(by) + '"/>' +
-      '<polygon class="' + c + ' head" points="' + f(x2) + "," + f(y2) + " " + f(bx - 3.5 * uy) + "," +
+      '<polygon class="' + headClass(c) + '" points="' + f(x2) + "," + f(y2) + " " + f(bx - 3.5 * uy) + "," +
       f(by + 3.5 * ux) + " " + f(bx + 3.5 * uy) + "," + f(by - 3.5 * ux) + '"/>';
   }
 

@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-07-bounce.py in Vietnamese.
+'$h_0$': '$h_0$'
+'$h_1$': '$h_1$'
+'$h_2$': '$h_2$'
+'$t_1$': '$t_1$'
+'$t_2$': '$t_2$'
+'A graph of the height h up against the time t across, from 0 to 2.5 s. The curve starts at h 0 on the height axis, falls to the time axis, and then makes five arches, each lower and narrower than the one before. A dot on the time axis marks each bounce. Dashed lines mark the tops of the first two arches, h 1 and h 2. Double arrows above the first two arches mark the times between the first three bounces, t 1 and t 2.': 'Một đồ thị của độ cao h theo chiều đứng và thời gian t theo chiều ngang, từ 0 đến 2,5 s. Đường cong bắt đầu tại h 0 trên trục độ cao, rơi xuống trục thời gian, rồi tạo thành năm vòng cung, vòng sau thấp hơn và hẹp hơn vòng trước. Một chấm trên trục thời gian đánh dấu mỗi lần nảy. Các đường nét đứt đánh dấu đỉnh của hai vòng cung đầu, h 1 và h 2. Các mũi tên hai đầu phía trên hai vòng cung đầu đánh dấu thời gian giữa ba lần nảy đầu, t 1 và t 2.'

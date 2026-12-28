@@ -1,0 +1,11 @@
+# The labels of figs/Q2/q2-03-ex-peaks.py in Vietnamese.
+'$0.05$': '$0{,}05$'
+'$0.15$': '$0{,}15$'
+'$0.2$': '$0{,}2$'
+'$0.25$': '$0{,}25$'
+'$0.3$': '$0{,}3$'
+'$0.0001$': '$0{,}0001$'
+'$0.001$': '$0{,}001$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'T on a logarithmic scale from 0.0001 to 1 against the energy from 0 to 0.3 electronvolts. The curve has two peaks that reach 1. The first, at 0.068, is narrow. The second, at 0.275, is wide. Between them the curve sinks to about 0.05.': 'T trên thang logarit từ 0,0001 đến 1 theo năng lượng từ 0 đến 0,3 electronvôn. Đường cong có hai đỉnh chạm tới 1. Đỉnh thứ nhất, ở 0,068, thì hẹp. Đỉnh thứ hai, ở 0,275, thì rộng. Giữa chúng, đường cong xuống đến khoảng 0,05.'

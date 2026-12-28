@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.39pt" height="203.65pt" viewBox="0 0 265.39 203.65">
 <!-- figure r1-04-flash from figs/R1/r1-04-flash.py, function flash; fig:lrt-flash -->
-<metadata id="m3-figure">{"name": "r1-04-flash", "source": "figs/R1/r1-04-flash.py", "function": "flash", "labels": ["fig:lrt-flash"], "sha256": "bf4e577908130a5d2d85d0b54935562a9a28cf8c048d080a429c5b020424884a", "alt": "Two panels, one above the other, on one scale. In the first, the frame of the Earth at t equal to 10.0 microseconds, the Earth is at 0 on the x axis, the lamp flashes at 1200 metres, and the rocket, moving to the right at 0.6 c, has reached 1799 metres. In the second, the frame of the rocket at t prime equal to 9.50 microseconds, the rocket is at 0 on the x prime axis. The Earth moves to the left at 0.6 c and is at minus 1708 metres. The lamp, 960 metres from the Earth, flashes at minus 748 metres."}</metadata>
+<metadata id="m3-figure">{"name": "r1-04-flash", "source": "figs/R1/r1-04-flash.py", "function": "flash", "labels": ["fig:lrt-flash"], "sha256": "278f2c64c0a38406a6ac3a584a4b03cf3828488152e85385a1ad0bfa708c27a6", "alt": "Two panels, one above the other, on one scale. In the first, the frame of the Earth at t equal to 10.0 microseconds, the Earth is at 0 on the x axis, the lamp flashes at 1200 metres, and the rocket, moving to the right at 0.6 c, has reached 1799 metres. In the second, the frame of the rocket at t prime equal to 9.50 microseconds, the rocket is at 0 on the x prime axis. The Earth moves to the left at 0.6 c and is at minus 1708 metres. The lamp, 960 metres from the Earth, flashes at minus 748 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,8 +220,8 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 183.15 -144.6 L 183.15 -139.75 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 106.22 -142.19 C 106.22 -138.98 103.61 -136.38 100.4 -136.38 C 97.2 -136.38 94.59 -138.98 94.59 -142.19 C 94.59 -145.4 97.2 -148 100.4 -148 C 103.61 -148 106.22 -145.4 106.22 -142.19 Z M 106.22 -142.19 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 100.4 -144.6 L 100.4 -139.75 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 92.64 -124.73 L 74.16 -124.73 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.998, 0, 0, 0.998, 18.898, 127.054)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 92.64 -116.99 L 74.16 -116.99 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
+<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.998, 0, 0, 0.998, 18.898, 119.334)"/>
 <path fill="none" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 150.3 -129.57 L 154.01 -129.57 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
 <path fill="none" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 149.3 -127.19 L 151.94 -124.56 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
 <path fill="none" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 146.89 -126.2 L 146.89 -122.46 " transform="matrix(0.998, 0, 0, -0.998, -56.951, 2.615)"/>
@@ -262,10 +262,10 @@
 <use xlink:href="#glyph-1-5" x="52.026" y="157.598"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="7.363" y="123.089"/>
-<use xlink:href="#glyph-0-6" x="11.523" y="123.089"/>
-<use xlink:href="#glyph-0-7" x="13.491" y="123.089"/>
-<use xlink:href="#glyph-0-8" x="17.651" y="123.089"/>
+<use xlink:href="#glyph-0-1" x="7.363" y="115.367"/>
+<use xlink:href="#glyph-0-6" x="11.523" y="115.367"/>
+<use xlink:href="#glyph-0-7" x="13.491" y="115.367"/>
+<use xlink:href="#glyph-0-8" x="17.651" y="115.367"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="75.816" y="157.598"/>

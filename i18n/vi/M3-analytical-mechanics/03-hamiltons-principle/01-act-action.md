@@ -1,7 +1,7 @@
 ---
 title: Tác dụng của một đường đi
 source: content/M3-analytical-mechanics/03-hamiltons-principle/01-act-action.md
-source_hash: "76441676"
+source_hash: "0b4addd1"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Với $m = \qty{0.15}{kg}$ và $T = \qty{1.0}{s}$ thừa số $\pi^2 m/(4T)$ là
 *Kiểm tra.* Một độ uốn lớn gấp mười lần làm tác dụng tăng gấp một trăm lần: độ biến thiên tỉ lệ với $\varepsilon^2$. Đơn vị của $m\varepsilon^2/T$ là $\mathrm{kg\,m^2/s}$, một jun giây.
 :::
 
-::: figure fig:act-bend {fig=m3-03-bend width=1}
+::: figure fig:act-bend {fig=m3-03-bend interactive=act-paths width=1}
 Uốn cú ném thật bởi $\eta = \varepsilon\sin(\pi t/T)$. (a) Đường đi thật vẽ đậm, và các đường đi uốn lên và xuống $\varepsilon = \qty{0.5}{m}$ vẽ màu xám; hai đầu vẫn ở hai bàn tay. (b) Độ tăng của tác dụng theo $\varepsilon$, từ @eq:act-sine-bend: một parabol không có độ dốc tại $\varepsilon = 0$.
 :::
 

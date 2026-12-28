@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-data-analysis-for-physicists/01-probability-for-data/exercises.md
-source_hash: "6e6d7877"
+source_hash: "694cd928"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -62,4 +62,24 @@ Một sinh viên viết phần dư của cửa sổ là $12 - 4.2 = 7.8$ sự ki
 
 ::: exercise exr:prb-sideband-choice {level=3 kind=context}
 Ba cách chọn dải biên cho $b = 2.25$, 4,2 và 4,5, và các đuôi từ $4.5 \times 10^{-6}$ đến 0,0024. (a) Liệt kê những gì một dải biên tốt cần có: khoảng cách tới cửa sổ, độ rộng, tính đối xứng, và không chứa tín hiệu. (b) Lập luận cho một trong ba cách chọn, khi nhìn vào phổ của @fig:prb-sidebands. (c) Viết quy tắc bạn sẽ cố định trước khi nhìn vào cửa sổ, và nói vì sao nó phải được cố định trước.
+:::
+
+## Nhiễu Gauss và đuôi dày
+
+::: exercise exr:prb-gauss-nine {level=1 kind=computation}
+Một cửa sổ kì vọng 9 sự kiện phông và chứa 18. (a) Tìm đuôi Gauss bằng @eq:prb-gauss-tail, có và không có nửa số đếm. (b) Đuôi Poisson $P(k \ge 18 \mid 9)$ là 0,0053. Mỗi đáp số Gauss nhỏ đi bao nhiêu lần? (c) So với hệ số 7,5 của 12 trên 4,2, và nói vì sao ở đây nó nhỏ hơn.
+:::
+
+::: exercise exr:prb-largest-sample {level=3 kind=computation}
+Dữ liệu LIGO của @sec:prb-gaussian có 16 711 680 mẫu. (a) Nếu chúng là các mẫu Gauss độc lập, bạn kì vọng trung bình có một mẫu nằm ngoài giá trị $|z|$ nào? (b) So với các mẫu lớn nhất của @fig:prb-ligo-noise ngoài nhiễu đột biến, 5,47 và 5,32. (c) Các mẫu liền nhau tương quan với nhau, nên số mẫu độc lập ít hơn. Điều đó làm đáp số của câu (a) tăng hay giảm?
+:::
+
+## Những đại lượng tính từ dữ liệu
+
+::: exercise exr:prb-two-photons {level=2 kind=derivation}
+Một hạt phân rã thành hai photon, có năng lượng $E_1$ và $E_2$, bay theo hai hướng hợp với nhau góc $\theta$. Một photon có $|\mathbf{p}| = E$. (a) Từ @eq:prb-mass viết cho hai hạt, hãy chứng tỏ rằng $m^2 = 2E_1E_2(1 - \cos\theta)$. (b) Với $m = 125$ GeV, $E_1 = 100$ GeV và $E_2 = 50$ GeV, hãy tìm $\theta$. (c) Góc nhỏ nhất mà hai photon 62,5 GeV mỗi hạt có thể có khi đến từ hạt này là bao nhiêu?
+:::
+
+::: exercise exr:prb-z-width {level=2 kind=data}
+Đọc các sự kiện từ 80 đến 100 GeV bằng gói `fourlep`. (a) Tính độ lệch chuẩn của chúng và `RobustSigma`. (b) Bỏ hai sự kiện xa trung vị nhất rồi tính lại cả hai. (c) Thước đo nào xê dịch nhiều hơn, và vì sao đó là thước đo nên tránh với một đỉnh Breit-Wigner?
 :::

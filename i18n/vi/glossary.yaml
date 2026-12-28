@@ -3666,6 +3666,24 @@ entries:
     vi: phép biến đổi Lorentz
     home: R1
     source: university textbooks
+  - en: relativistic velocity addition
+    vi: công thức cộng vận tốc tương đối tính
+    home: R1
+    source: university textbooks
+  - en: rapidity
+    vi: độ nhanh
+    home: R1
+    source: university textbooks
+    note: the artanh of v/c, which adds for boosts along one line
+  - en: Fresnel drag
+    vi: sự kéo theo ánh sáng
+    home: R1
+    source: university textbooks
+    note: the part of the speed of a moving medium that light in it takes up, Fresnel 1818 and Fizeau 1851
+  - en: Fresnel drag coefficient
+    vi: hệ số kéo theo Fresnel
+    home: R1
+    source: university textbooks
   - en: boost
     vi: phép chuyển hệ
     home: R1
@@ -6075,6 +6093,11 @@ entries:
     home: M3
     source: university textbooks
     note: a point where true paths from the same start meet again
+  - en: equivalent Lagrangians
+    vi: hàm Lagrange tương đương
+    home: M3
+    source: university textbooks
+    note: two Lagrangians that differ by the time derivative of a function of the coordinates and time
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6278,6 +6301,10 @@ entries:
     vi: xác suất đuôi
     home: F6
     source: translation of the English term
+  - en: detector resolution
+    vi: độ phân giải của máy dò
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6308,6 +6335,21 @@ entries:
     home: Q2
     source: university textbooks
     note: a crystal layer so thin that the electrons in it have separate energies across the layer
+  - en: transmission probability
+    vi: xác suất truyền qua
+    home: Q2
+    source: university textbooks
+    note: the part of a steady beam that goes on at a step or a barrier, as a ratio of currents
+  - en: resonant tunnelling
+    vi: hiệu ứng đường hầm cộng hưởng
+    home: Q2
+    source: university textbooks
+    note: tunnelling through two barriers at the energy of a level between them, where all particles can pass
+  - en: Ramsauer-Townsend effect
+    vi: hiệu ứng Ramsauer-Townsend
+    home: Q2
+    source: university textbooks
+    note: slow electrons of certain energies pass atoms of argon or xenon almost without scattering
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2
@@ -6362,3 +6404,41 @@ entries:
     vi: điốt quang
     home: E2
     source: university textbooks
+  # E2, chapter 2
+  - en: frequency response
+    vi: đáp ứng tần số
+    home: E2
+    source: university textbooks
+    note: the ratio H(ω) of the output phasor to the input phasor of a network, at each frequency
+  - en: corner frequency
+    vi: tần số gãy
+    home: E2
+    source: university textbooks
+    note: the corner of a first-order filter, 1/(2πRC), where the gain is 1/√2; the Bode sketch breaks there, as in the textbooks of control; many books of electronics say tần số cắt, which this handbook keeps for the cut-off frequency of M2
+  - en: high-pass filter
+    vi: bộ lọc thông cao
+    home: E2
+    source: university textbooks
+  - en: band-pass filter
+    vi: bộ lọc thông dải
+    home: E2
+    source: university textbooks
+  - en: gain in decibels
+    vi: hệ số khuếch đại tính theo đêxiben
+    home: E2
+    source: translation of the English term
+    note: 20 log10 |H|; for short, độ lợi theo dB is heard in workshops, but the text keeps hệ số khuếch đại
+  - en: Bode plot
+    vi: đồ thị Bode
+    home: E2
+    source: university textbooks
+  - en: decade
+    vi: đêcac
+    home: E2
+    source: university textbooks
+    note: a factor of ten in frequency, on a log axis
+  - en: octave
+    vi: quãng tám
+    home: E2
+    source: translation of the English term
+    note: a factor of two in frequency, the name it has in music

@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-01-z-peak.py in Vietnamese.
+'$\text{events per 2 GeV}$': '$\text{sự kiện mỗi 2 GeV}$'
+'natural line': 'vạch tự nhiên'
+'smeared by 1.5 GeV': 'nhòe đi 1,5 GeV'
+'A histogram of events in bins of 2 GeV against the mass of four leptons, from 80 to 100 GeV. The bars rise from 3 events at 84 GeV to 13 at 90 GeV and fall to 5 at 96 GeV. A dashed curve, the natural line of the Z, peaks at about 26 events near 91 GeV and is much narrower than the bars. A solid curve, the same line smeared by 1.5 GeV, peaks at about 16 and follows the bars.': 'Một biểu đồ tần suất của số sự kiện trong các khoảng 2 GeV theo khối lượng của bốn lepton, từ 80 đến 100 GeV. Các cột tăng từ 3 sự kiện ở 84 GeV lên 13 ở 90 GeV, rồi giảm còn 5 ở 96 GeV. Một đường nét đứt, vạch tự nhiên của boson Z, đạt đỉnh khoảng 26 sự kiện gần 91 GeV và hẹp hơn các cột nhiều. Một đường liền, cũng vạch ấy nhưng nhòe đi 1,5 GeV, đạt đỉnh khoảng 16 và bám theo các cột.'
