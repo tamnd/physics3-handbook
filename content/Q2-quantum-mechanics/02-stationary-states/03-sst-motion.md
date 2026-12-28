@@ -55,7 +55,7 @@ The two levels differ by $E_2 - E_1 = 3E_1$, which is $\qty{1.81e-19}{J}$ or $\q
 $$ T = \frac{h}{E_2 - E_1} = \qty{3.67e-15}{s} , $$
 about $\qty{3.7}{fs}$. For the mean position, multiply @eq:sst-beat by $x$ and integrate. The first two terms give $a/2$ together. The third needs the integral of $x\psi_1\psi_2$, which is $-16a/(9\pi^2)$. So
 $$ \langle x \rangle = \frac{a}{2} - \frac{16a}{9\pi^2}\cos\frac{2\pi t}{T} . $$
-The mean position swings by $0.18a$, or $\qty{0.18}{nm}$, to each side of the middle. For a swing of this form the largest speed is $2\pi/T$ times the swing:
+The mean position swings by $0.18a$, or $\qty{0.18}{nm}$, to each side of the middle, @fig:sst-mean. For a swing of this form the largest speed is $2\pi/T$ times the swing:
 $$ v_\mathrm{max} = \frac{2\pi}{T}\,\frac{16a}{9\pi^2} = \qty{3.1e5}{m/s} . $$
 A ball with the energy $E_1$ has a speed of nearly the same size, $\qty{3.6e5}{m/s}$.
 :::
