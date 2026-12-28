@@ -17,8 +17,8 @@ SUMS = sorted({i * i + j * j + k * k for i in range(1, 13) for j in range(1, 13)
 SUMS = [s for s in SUMS if s <= 144]
 ALT = ("Picture a: a square grid with a dot at each crossing, n1 across and n2 up, from 1 to 11. An arc with the radius 10 "
        "cuts off the lower left part. Its 67 dots are red and the others grey. Picture b: a graph of the number of states "
-       "against R from 0 to 12. Black stairs rise to 731, and a red curve runs above them to 905.")
-assert below(144) == 731 and round(math.pi * 1728 / 6) == 905
+       "against R from 0 to 12. Black stairs rise to 738, and a red curve runs above them to 905.")
+assert below(144) == 738 and round(math.pi * 1728 / 6) == 905
 
 
 @figure("q2-07-dots", size=(FULL, 2.75), panels=2, share=False, alt=ALT)

@@ -11,11 +11,11 @@ from _q2_07 import levels  # noqa: E402
 
 CUBE, LONG = levels((1, 1, 1))[:5], levels((1, 1, 1.2))[:8]
 assert [(f"{e:.2f}", len(s)) for e, s in CUBE] == [("1.13", 1), ("2.26", 3), ("3.38", 3), ("4.14", 3), ("4.51", 1)]
-assert [(f"{e:.2f}", s[0]) for e, s in LONG] == [("1.01", "111"), ("1.80", "112"), ("2.14", "211"), ("2.93", "212"),
+assert [(f"{e:.2f}", s[0]) for e, s in LONG] == [("1.01", "111"), ("1.80", "112"), ("2.14", "211"), ("2.92", "212"),
                                                  ("3.10", "113"), ("3.27", "221"), ("4.02", "311"), ("4.05", "222")]
 ALT = ("Energy levels from 1 to 4.6 electronvolts in two columns. Left, the cube: 111 at 1.13 with one short line, 211, 121 "
        "and 112 at 2.26 with three lines, 221, 212 and 122 at 3.38, 311, 131 and 113 at 4.14, and 222 at 4.51. Right, the "
-       "longer box: 111 at 1.01, 112 at 1.80, 211 and 121 at 2.14, 212 and 122 at 2.93, 113 at 3.10, 221 at 3.27, 311 and "
+       "longer box: 111 at 1.01, 112 at 1.80, 211 and 121 at 2.14, 212 and 122 at 2.92, 113 at 3.10, 221 at 3.27, 311 and "
        "131 at 4.02, and 222 at 4.05. Thin dashed lines join the levels of the cube with their parts.")
 
 
