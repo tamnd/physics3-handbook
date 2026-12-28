@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-04-ground.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'Two smooth hills around x = 0, for x from minus 3.5 to 3.5 lengths x 0. The solid one, the wave function, is 0.75 high in the middle and wider. The dashed one, the density, is 0.56 high and narrower. Dotted upright lines stand at minus 1 and 1, where the solid curve changes the way it bends. Both hills are close to zero at 3.': 'Hai ngọn đồi trơn quanh x = 0, với x từ trừ 3,5 đến 3,5 lần độ dài x 0. Đường liền, hàm sóng, cao 0,75 ở giữa và rộng hơn. Đường đứt nét, mật độ, cao 0,56 và hẹp hơn. Hai đường thẳng đứng chấm chấm ở trừ 1 và 1, nơi đường liền đổi chiều cong. Cả hai ngọn đồi đều gần bằng không tại 3.'

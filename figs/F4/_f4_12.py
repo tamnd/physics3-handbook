@@ -1,0 +1,160 @@
+"""Shared numbers of F4, Chapter 12: Cartesian tensors.
+
+The phone (opening, section 3): a uniform box of 171 g, 147.6 mm by 71.6 mm by 7.8 mm, on two threads d = 6.0 cm
+apart and l = 50 cm long. Its principal moments about its centre are I1 = 7.39e-5 (long edge), I2 = 3.11e-4 (short
+edge) and I3 = 3.84e-4 kg m^2 (normal of the face). The period of a twist on the threads is
+T = (4 pi/d) sqrt(I l/(m g)): 0.98 s, 2.02 s and 2.24 s about the three edges, 1.25 s about the diagonal of the face,
+which is 25.9 degrees from the long edge, with the moment 1.19e-4 kg m^2.
+period(I, m)   that period in seconds.
+moment(deg)    the moment of the phone about the line in its face at deg from the long edge, n_i I_ij n_j.
+
+The cube (opening): beech, 680 kg/m^3, 5.0 cm on a side, 0.085 kg, I = m a^2/6 = 3.54e-5 kg m^2 about every line,
+and the period 0.965 s.
+
+The Earth (section 1): Omega = 7.292e-5 rad/s, R = 6371 km, Hanoi at 21.0 degrees north moves east at 434 m/s.
+
+The wind (section 2): 10.0 m/s from the north, v = (0, -10.0) in east and north, the runway axes turned by 60
+degrees, v' = (-8.66, -5.00); the air has rho = 1.20 kg/m^3, so Pi_22 = 120 Pa and in the runway axes
+Pi' = ((90.0, 52.0), (52.0, 30.0)) Pa.
+
+The dumbbell (section 3): two balls of 0.50 kg on a rod 0.40 m long at 30 degrees to the axle, omega = 10 rad/s,
+L = (-0.173, 0, 0.100) kg m^2/s, of size 0.200 at 60 degrees from the axle.
+
+The stresses (section 4): the can carries 41.25 MPa along its axis and 82.5 MPa round it; on axes turned by 30
+degrees, 51.6, 72.2 and the shear 17.9 MPa. The bolt carries 400 MPa along its axis and the shear 150 MPa; Mohr's
+circle has its centre at 200 MPa and the radius 250 MPa, the principal stresses 450 and -50 MPa at 18.4 degrees.
+turn(s11, s22, s12, deg)  the stress table in axes turned by deg, as (s11', s22', s12').
+mohr(s11, s22, s12, deg)  the normal stress and the shear on a cut whose normal is deg from x1, eq:tns-mohr.
+
+Drawing: P3(x, y, z) is the oblique view used for the sketches of bodies in space (x to the right, z up, y into the
+page drawn at 30 degrees and half length). box3(c, centre, size) draws a box in that view with its three visible
+faces tinted. threads(c, tops, h) hangs a body from a ceiling on two threads h long. outline(w, h, r, deg, centre)
+is a rectangle with round corners turned by deg; phone(c, w, h, deg, centre) draws the phone with its screen.
+"""
+
+import math
+
+import numpy as np
+
+from phb.figlib import style, tint
+from phb.figlib import physics as ph
+
+G0 = 9.81
+
+# the phone and its threads
+PM, PA, PB, PC = 0.171, 0.1476, 0.0716, 0.0078
+PI1 = PM * (PB ** 2 + PC ** 2) / 12
+PI2 = PM * (PA ** 2 + PC ** 2) / 12
+PI3 = PM * (PA ** 2 + PB ** 2) / 12
+TD, TL = 0.060, 0.50
+DIAG = math.degrees(math.atan2(PB, PA))
+
+
+def period(i, m=PM):
+    return 4 * math.pi / TD * math.sqrt(i * TL / (m * G0))
+
+
+def moment(deg):
+    t = math.radians(deg)
+    return PI1 * math.cos(t) ** 2 + PI2 * math.sin(t) ** 2
+
+
+# the cube
+CRHO, CA = 680.0, 0.050
+CM = CRHO * CA ** 3
+CI = CM * CA ** 2 / 6
+
+# the Earth
+OMEGA, RE, LAT = 7.292e-5, 6.371e6, 21.0
+VEAST = OMEGA * RE * math.cos(math.radians(LAT))
+
+# the wind
+WIND, PHI, RHO = 10.0, 60.0, 1.20
+V = np.array([0.0, -WIND])
+
+
+def rot(deg):
+    t = math.radians(deg)
+    return np.array([[math.cos(t), math.sin(t)], [-math.sin(t), math.cos(t)]])
+
+
+VP = rot(PHI) @ V
+PIF = RHO * np.outer(V, V)
+PIP = rot(PHI) @ PIF @ rot(PHI).T
+
+# the dumbbell
+DM, DL, DANG, DW = 0.50, 0.40, 30.0, 10.0
+_s, _c = math.sin(math.radians(DANG)), math.cos(math.radians(DANG))
+DI = 2 * DM * (DL / 2) ** 2 * np.array([[1 - _s * _s, 0, -_s * _c], [0, 1, 0], [-_s * _c, 0, 1 - _c * _c]])
+DLV = DI @ np.array([0, 0, DW])
+
+# the stresses
+CAN = (41.25, 82.5, 0.0)
+BOLT = (400.0, 0.0, 150.0)
+
+
+def turn(s11, s22, s12, deg):
+    r = rot(deg)
+    s = r @ np.array([[s11, s12], [s12, s22]]) @ r.T
+    return float(s[0, 0]), float(s[1, 1]), float(s[0, 1])
+
+
+def mohr(s11, s22, s12, deg):
+    t = math.radians(2 * deg)
+    c, d = (s11 + s22) / 2, (s11 - s22) / 2
+    return c + d * math.cos(t) + s12 * math.sin(t), -d * math.sin(t) + s12 * math.cos(t)
+
+
+assert [round(1e5 * PI1, 2), round(1e4 * PI2, 2), round(1e4 * PI3, 2)] == [7.39, 3.11, 3.84]
+assert [round(period(i), 2) for i in (PI1, PI2, PI3, moment(DIAG))] == [0.98, 2.02, 2.24, 1.25]
+assert round(DIAG, 1) == 25.9 and round(1e4 * moment(DIAG), 2) == 1.19
+assert round(CM, 3) == 0.085 and round(1e5 * CI, 2) == 3.54 and round(period(CI, CM), 3) == 0.965
+assert round(VEAST) == 434
+assert [round(x, 2) for x in VP] == [-8.66, -5.00]
+assert [round(x, 1) for x in (PIP[0, 0], PIP[0, 1], PIP[1, 1])] == [90.0, 52.0, 30.0]
+assert [round(x, 3) for x in DLV] == [-0.173, 0.0, 0.100] and round(float(np.linalg.norm(DLV)), 3) == 0.200
+assert [round(x, 1) for x in turn(*CAN, 30)] == [51.6, 72.2, 17.9]
+assert [round(x, 1) for x in mohr(*BOLT, 0)] == [400.0, 150.0]
+
+
+# drawing
+def P3(x, y=0.0, z=None):
+    if z is None:
+        x, y, z = x
+    return np.array([x + 0.5 * y * math.cos(math.radians(30)), z + 0.5 * y * math.sin(math.radians(30))])
+
+
+def box3(c, centre, size, k=(0.85, 0.7, 0.6), color="ink"):
+    """A box of the size (sx, sy, sz) about centre in the view P3: the front, the top and the right side."""
+    x, y, z = centre
+    sx, sy, sz = size[0] / 2, size[1] / 2, size[2] / 2
+    front = [(x - sx, y - sy, z - sz), (x + sx, y - sy, z - sz), (x + sx, y - sy, z + sz), (x - sx, y - sy, z + sz)]
+    top = [(x - sx, y - sy, z + sz), (x + sx, y - sy, z + sz), (x + sx, y + sy, z + sz), (x - sx, y + sy, z + sz)]
+    side = [(x + sx, y - sy, z - sz), (x + sx, y + sy, z - sz), (x + sx, y + sy, z + sz), (x + sx, y - sy, z + sz)]
+    for face, kk in zip((front, top, side), k, strict=True):
+        c.path([P3(p) for p in face], color=color, width=style.CTRL, closed=True, fill=tint("ink", kk))
+
+
+def threads(c, tops, h, w=0.5):
+    """Two threads going up by h from the points tops to a ceiling."""
+    for p in tops:
+        c.path([p, (p[0], p[1] + h)], color="ink", width=style.CONSTR)
+    xs = [p[0] for p in tops]
+    ph.ceiling(c, min(xs) - w, max(xs) + w, tops[0][1] + h)
+
+
+def outline(w, h, r, deg=0.0, centre=(0.0, 0.0)):
+    pts = []
+    for cx, cy, a0 in ((w / 2 - r, -h / 2 + r, -90), (w / 2 - r, h / 2 - r, 0), (-w / 2 + r, h / 2 - r, 90),
+                       (-w / 2 + r, -h / 2 + r, 180)):
+        for t in np.radians(np.linspace(a0, a0 + 90, 7)):
+            pts.append((cx + r * math.cos(t), cy + r * math.sin(t)))
+    t = math.radians(deg)
+    m = np.array([[math.cos(t), -math.sin(t)], [math.sin(t), math.cos(t)]])
+    return [tuple(m @ np.array(p) + np.array(centre)) for p in pts]
+
+
+def phone(c, w, h, deg=0.0, centre=(0.0, 0.0)):
+    c.path(outline(w, h, 0.09, deg, centre), color="ink", width=style.CTRL, closed=True, fill=tint("ink", 0.75))
+    c.path(outline(w - 0.08, h - 0.08, 0.06, deg, centre), color="ink", width=style.CONSTR, closed=True,
+           fill=tint("ink", 0.92))

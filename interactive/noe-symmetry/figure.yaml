@@ -1,0 +1,61 @@
+# M3, chapter 4, fig:noe-family. The puck of @ex:noe-puck on an air table, tied to a pin by springs of 4.0 N/m along
+# x and r times that along y. The reader turns its start by an angle about the pin and sets r. The figure draws the
+# path for 1 s (grey), the path turned (dashed) and the path from the turned start, with L_z of that path against
+# time, and gives the least and greatest L_z. With r = 1 the turn takes paths to paths and L_z stays at 0.012
+# kg m^2/s (section 05). At the start values, 40 degrees and r = 1, it is panel (a) of figs/M3/m3-04-family.py; at r
+# = 2 it is panel (b).
+inputs:
+  - key: a
+    label:
+      en: "Turn of the start (°)"
+      vi: "Góc quay của điểm đầu (°)"
+    min: 0
+    max: 180
+    step: 5
+    start: 40
+  - key: r
+    label:
+      en: "Stiffness along <var>y</var> over that along <var>x</var>"
+      vi: "Độ cứng theo <var>y</var> chia cho độ cứng theo <var>x</var>"
+    min: 1
+    max: 4
+    step: 0.1
+    start: 1
+readout:
+  - key: lmin
+    label:
+      en: "least <var>L</var><sub>z</sub>"
+      vi: "<var>L</var><sub>z</sub> nhỏ nhất"
+    unit: "kg m²/s"
+    digits: 4
+  - key: lmax
+    label:
+      en: "greatest <var>L</var><sub>z</sub>"
+      vi: "<var>L</var><sub>z</sub> lớn nhất"
+    unit: "kg m²/s"
+    digits: 4
+say:
+  same:
+    en: "With equal springs the path from the turned start is the old path turned by the same angle. Every turn is a symmetry, and L<sub>z</sub> stays at {lmax} kg m²/s."
+    vi: "Với lò xo như nhau, quỹ đạo từ điểm đầu đã quay chính là quỹ đạo cũ quay đi cùng góc ấy. Mọi phép quay đều là đối xứng, và L<sub>z</sub> giữ nguyên {lmax} kg m²/s."
+  none:
+    en: "With no turn the two paths are one. Turn the start to compare them. L<sub>z</sub> swings between {lmin} and {lmax} kg m²/s, since these springs pull harder along y."
+    vi: "Khi không quay, hai quỹ đạo là một. Hãy quay điểm đầu để so sánh. L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s, vì các lò xo này kéo mạnh hơn theo y."
+  flip:
+    en: "This one turn takes the path to a path, since each spring pulls the same at −x as at x. Small turns do not, so there is no family, and L<sub>z</sub> swings between {lmin} and {lmax} kg m²/s."
+    vi: "Riêng phép quay này đưa quỹ đạo thành quỹ đạo, vì mỗi lò xo kéo ở −x như ở x. Các phép quay nhỏ thì không, nên không có họ biến đổi, và L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s."
+  differ:
+    en: "The path from the turned start is not the turned path (dashed), so the turn is not a symmetry. L<sub>z</sub> swings between {lmin} and {lmax} kg m²/s."
+    vi: "Quỹ đạo từ điểm đầu đã quay không phải là quỹ đạo cũ quay đi (nét đứt), nên phép quay không là đối xứng. L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s."
+# The puck starts at (0.20 m, 0) with (0.30 m/s, 0.60 m/s), so L_z = 0.10 kg x 0.20 m x 0.60 m/s = 0.012 kg m^2/s.
+checks:
+  - in: {a: 40, r: 1}
+    out: {lmin: 0.011999999999999997, lmax: 0.012000000000000004, say: same}
+  - in: {a: 40, r: 2}
+    out: {lmin: -0.020085222451658398, lmax: 0.012, say: differ}
+  - in: {a: 180, r: 4}
+    out: {lmin: -0.01199785044758238, say: flip}
+  - in: {a: 0, r: 4}
+    out: {lmin: -0.011997850447582378, lmax: 0.012, say: none}
+  - in: {a: 90, r: 3}
+    out: {lmin: -0.0208748588332209, lmax: 0.017485810199551945, say: differ}

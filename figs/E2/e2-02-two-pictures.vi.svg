@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.39pt" height="139.7pt" viewBox="0 0 365.39 139.7">
 <!-- figure e2-02-two-pictures from figs/E2/e2-02-two-pictures.py, function two_pictures; fig:sig-two-pictures -->
-<metadata id="m3-figure">{"name": "e2-02-two-pictures", "source": "figs/E2/e2-02-two-pictures.py", "function": "two_pictures", "labels": ["fig:sig-two-pictures"], "sha256": "2cc32a5b4f3e8e4c839b732ec7c1c11ae6e3233327a7119cdf6bd0d21c6fd23d", "sidecar": "2c4deafdb2a5c4db06254fcc4550960c77d2eebd46ea2e53850314f5ee9993b1", "alt": "Two graphs of the same filter. The first is the output voltage against time, in milliseconds from 0 to 0.6, after the input steps from 0 to 1 volt at time 0. The curve rises at once and bends over toward 1 volt. Dotted lines at 0.1 and 0.9 volt cross it at about 0.01 and 0.23 millisecond, and a bar between the two crossings is marked t r equals 220 microseconds. The second is the gain in decibels against the frequency on a logarithmic axis from 10 hertz to 1 megahertz: flat at 0 decibels at low frequency, 3 decibels down at the corner, marked f c equals 1.59 kilohertz, and falling by 20 decibels for each factor of ten above it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-two-pictures", "source": "figs/E2/e2-02-two-pictures.py", "function": "two_pictures", "labels": ["fig:sig-two-pictures"], "sha256": "e51d13b6d1ffb18c9b7e0609ab054012184535470cce087f52dcd7cc13b9d19c", "sidecar": "2c4deafdb2a5c4db06254fcc4550960c77d2eebd46ea2e53850314f5ee9993b1", "alt": "Two graphs of the same filter. The first is the output voltage against time, in milliseconds from 0 to 0.6, after the input steps from 0 to 1 volt at time 0. The curve rises at once and bends over toward 1 volt. Dotted lines at 0.1 and 0.9 volt cross it at about 0.01 and 0.23 millisecond, and a bar between the two crossings is marked t r equals 220 microseconds. The second is the gain in decibels against the frequency on a logarithmic axis from 10 hertz to 1 megahertz: flat at 0 decibels at low frequency, 3 decibels down at the corner, marked f c equals 1.59 kilohertz, and falling by 20 decibels for each factor of ten above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -477,24 +477,24 @@
 <use xlink:href="#glyph-2-18" x="269.578" y="41.895"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-11" x="281.954" y="88.036"/>
+<use xlink:href="#glyph-1-11" x="225.011" y="68.915"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-6" x="285.72" y="89.915"/>
+<use xlink:href="#glyph-3-6" x="228.777" y="70.794"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-4" x="291.256" y="88.036"/>
+<use xlink:href="#glyph-1-4" x="234.313" y="68.915"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-12" x="299.532" y="88.036"/>
-<use xlink:href="#glyph-1-13" x="303.692" y="88.036"/>
-<use xlink:href="#glyph-1-14" x="305.661" y="88.036"/>
-<use xlink:href="#glyph-1-15" x="309.821" y="88.036"/>
+<use xlink:href="#glyph-1-12" x="242.589" y="68.915"/>
+<use xlink:href="#glyph-1-13" x="246.749" y="68.915"/>
+<use xlink:href="#glyph-1-14" x="248.718" y="68.915"/>
+<use xlink:href="#glyph-1-15" x="252.878" y="68.915"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-19" x="316.226" y="88.036"/>
-<use xlink:href="#glyph-2-20" x="320.807" y="88.036"/>
-<use xlink:href="#glyph-2-21" x="327.338" y="88.036"/>
+<use xlink:href="#glyph-2-19" x="259.283" y="68.915"/>
+<use xlink:href="#glyph-2-20" x="263.864" y="68.915"/>
+<use xlink:href="#glyph-2-21" x="270.395" y="68.915"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="250.964" y="131.971"/>
