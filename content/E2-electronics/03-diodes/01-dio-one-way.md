@@ -28,7 +28,7 @@ The maker of a diode gives its behaviour in a data sheet. For the 1N4148 the dat
 
 Look at these numbers for a moment. Each step of the current by a factor of ten adds only about $\qty{0.12}{V}$ to the voltage. Between $\qty{0.1}{mA}$ and $\qty{100}{mA}$ the current grows a thousand times, and the voltage grows from $\qty{0.49}{V}$ to $\qty{0.87}{V}$. In the reverse direction a voltage of $\qty{20}{V}$ drives a current a million times smaller than the forward current at less than one volt. So the ratio of current to voltage, which for a resistor is fixed, here changes by many factors of ten. A diode does not obey Ohm's law, and it has no resistance in the sense of a resistor.
 
-@fig:dio-curve draws the forward curve. On a scale up to $\qty{100}{mA}$ (a), the current seems to be zero up to about $\qty{0.65}{V}$ and then to shoot up. On a scale up to $\qty{1}{mA}$ (b), the same curve seems to start near $\qty{0.45}{V}$. Neither knee is a property of the diode. Where the curve seems to turn up depends on the scale. The curve is close to an exponential, and an exponential has no corner. This is why the next section draws it on a log scale.
+At what voltage does a diode start to conduct? @fig:dio-curve draws the forward curve. On a scale up to $\qty{100}{mA}$ (a), the current seems to be zero up to about $\qty{0.65}{V}$ and then to shoot up. On a scale up to $\qty{1}{mA}$ (b), the same curve seems to start near $\qty{0.45}{V}$. Neither knee is a property of the diode. Where the curve seems to turn up depends on the scale. The curve is close to an exponential, and an exponential has no corner. This is why the next section draws it on a log scale.
 
 ## Three models
 

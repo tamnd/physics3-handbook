@@ -54,7 +54,7 @@ def hang(a, b):
     a.label(w, "m", pos="below left", gap=5.0)
     a.label((w[0] / 2, w[1] / 2), "l", pos="left")
     a.angle(o, (0.0, -1.0), w, "\\theta", r=22)
-    a.label(o, "O", pos="above left")
+    a.label(o, "O", pos="below left")
     a.caption = "the set-up"
     g = ph.Frame(b, (0, 275), (0, 82), box=(0, 0, 2.3, 1.7))
     g.axes("M", "\\theta", "g", "{}^\\circ", xticks=[0, 50, 100, 150, 200, 250], yticks=[0, 20, 40, 60, 80],

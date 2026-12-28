@@ -1,0 +1,11 @@
+key: goodman2017
+type: book
+authors: [Joseph W. Goodman]
+title: Introduction to Fourier Optics
+edition: 4
+publisher: W. H. Freeman
+address: New York
+year: 2017
+isbn: 978-1-319-11916-4
+open: false
+note: A graduate text on diffraction and imaging as linear systems. It derives the Fourier transform by a thin lens for a mask against the lens, in front of it and behind it, and treats spatial filtering, the transfer functions of an imaging system and holography.

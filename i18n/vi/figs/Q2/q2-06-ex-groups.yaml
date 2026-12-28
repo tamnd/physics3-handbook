@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-06-ex-groups.py in Vietnamese.
+'$0.05$': '$0{,}05$'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.5$': '$0{,}5$'
+'A graph with equal factors on both axes, from 0.05 to 5 nanometres and from 0.1 to 10 units of momentum. Six points with error bars. A: 0.1 and 5.3. B: 0.2 and 1.5. C: 0.5 and 4. D: 1.0 and 0.6. E: 2.0 and 0.88. F: 3.0 and 0.17.': 'Một đồ thị mà trên cả hai trục mỗi bước là nhân lên một số lần như nhau, từ 0,05 đến 5 nanômét và từ 0,1 đến 10 đơn vị động lượng. Sáu điểm có thanh sai số. A: 0,1 và 5,3. B: 0,2 và 1,5. C: 0,5 và 4. D: 1,0 và 0,6. E: 2,0 và 0,88. F: 3,0 và 0,17.'

@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-11-predict.py in Vietnamese.
+'laser': 'laser'
+'grating': 'cách tử'
+'100 lines per mm': '100 vạch trên mm'
+'lens, f = 200 mm': 'thấu kính, f = 200 mm'
+'focal plane': 'mặt phẳng tiêu'
+'not to scale': 'không theo tỉ lệ'
+'A side view, not to scale. On the left a laser sends a red beam to the right, to a slide that carries a grating of 100 lines per mm; a small double arrow beside the slide shows that it can slide up and down, across the beam. Three rays leave the grating, one straight on and two at an angle up and down, and reach a lens of focal length 200 mm, which bends them to three points of its focal plane. There an upright screen shows a row of bright dots, the middle one on the axis and the first one on each side 13.0 mm away.': 'Hình nhìn từ bên, không theo tỉ lệ. Bên trái, laser chiếu chùm tia đỏ sang phải, tới tấm kính ảnh mang cách tử 100 vạch trên milimét; mũi tên hai chiều nhỏ cạnh tấm kính cho thấy có thể dịch nó lên xuống, ngang qua chùm tia. Ba tia rời cách tử, một tia đi thẳng và hai tia lệch lên và xuống, tới thấu kính tiêu cự 200 mm, thấu kính bẻ chúng về ba điểm của mặt phẳng tiêu. Ở đó màn đặt thẳng đứng cho thấy một hàng chấm sáng, chấm giữa nằm trên trục và chấm thứ nhất ở mỗi bên cách 13,0 mm.'

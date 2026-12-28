@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/solutions.md
-source_hash: "d3d6d0d2"
+source_hash: "c1b22e64"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,24 @@ reviewed_by: ""
 1. $\theta = 60^\circ$, nên $\sigma_\mathrm{n} = \qty{100}{MPa}\times\cos^2 60^\circ = \qty{25}{MPa}$ và $\tau = \qty{100}{MPa}\times\sin 60^\circ\cos 60^\circ = \qty{43.3}{MPa}$.
 2. $\sigma_{ij} = -\qty{200}{kPa}\,\delta_{ij}$. Trên mọi mặt, nghiêng hay không, vectơ ứng suất là $-\qty{200}{kPa}\,\hat{\mathbf{n}}$: một lực ép \qty{200}{kPa} dọc theo pháp tuyến, không có ứng suất tiếp.
 3. Mọi ứng suất đều tỉ lệ với $p$, nên mỗi thành phần giảm còn $0{,}6$ giá trị cũ: \qty{24.75}{MPa} dọc theo trục và \qty{49.5}{MPa} theo vòng quanh lon, và vẫn không có ứng suất tiếp.
+:::
+
+::: answer chk:tns-media
+1. Dọc theo $x_2$. Đó là một trục chính, nên $\mathbf{q} = (0, -6{,}21\,\partial_2T, 0)$, xuôi thẳng theo chiều giảm nhiệt độ.
+2. Tỉ số hai bán trục là $\sqrt{10{,}4/6{,}21} = 1{,}29$, nên elip rộng $13/1{,}29 = \qty{10.0}{mm}$.
+3. Các phân tử hướng theo đủ mọi phía, và trung bình bảng của chúng là $\alpha\,\delta_{ij}$ với $\alpha = (\alpha_\parallel + 2\alpha_\perp)/3$, như nhau theo mọi hướng. Chất khí có cùng một chiết suất, dù điện trường hướng thế nào.
+:::
+
+::: answer chk:tns-invariants
+1. Vết bằng \qty{100}{MPa} và định thức bằng $80\times 20 - 40^2 = 0$. Vậy $\lambda^2 - 100\lambda = 0$, và các ứng suất chính là \qty{100}{MPa} và $0$.
+2. Không. Phép quay quanh $x_3$ giữ nguyên bảng, nhưng phép quay quanh $x_1$ trộn hai thành phần $2$ và $3$ và làm xuất hiện các thành phần ngoài đường chéo. Tinh thể lập phương cần ba thành phần bằng nhau. Bảng này hợp với một tinh thể có một trục đặc biệt, như thạch anh.
+3. Mômen lực là tích có hướng của hai vectơ, nên là một giả vectơ. Trong $\mathbf{L}\cdot\boldsymbol{\omega}$, qua gương cả hai thừa số đều nhận dấu $\det\mathsf{R}$, và hai dấu ấy triệt tiêu nhau: đó là một vô hướng thật, bằng hai lần động năng.
+:::
+
+::: answer chk:tns-phone-lab
+1. Chu kì tỉ lệ với $1/d$, nên nó giảm một nửa: $0{,}98/2 = \qty{0.49}{s}$.
+2. Mọi chu kì đều đo với cùng $m$, $g$, $d$ và $\ell$, nên mỗi mômen quán tính bằng cùng một hệ số nhân với $T^2$. Quy tắc cho đường chéo là một tổng các mômen quán tính, nên hệ số ấy triệt tiêu ở cả hai vế.
+3. $\tan\theta = 0{,}50$, nên $\theta = 26{,}6^\circ$.
 :::
 
 ## Phần mở đầu
@@ -268,4 +286,125 @@ $$ \tau = -(\sigma_{11} - \sigma_{22})\sin\theta\cos\theta + \sigma_{12}(\cos^2\
 (b) $(\sigma_\mathrm{n} - \sigma_\mathrm{c})^2 + \tau^2 = (\sigma_\mathrm{d}\cos 2\theta + \sigma_{12}\sin 2\theta)^2 + (-\sigma_\mathrm{d}\sin 2\theta + \sigma_{12}\cos 2\theta)^2 = \sigma_\mathrm{d}^2 + \sigma_{12}^2$, vì các số hạng chéo triệt tiêu nhau.
 
 (c) $\sigma_\mathrm{c} = \qty{61.875}{MPa}$, $\sigma_\mathrm{d} = \qty{-20.625}{MPa}$ và $\sigma_{12} = 0$, nên vòng tròn cắt trục hoành từ \qty{41.25}{MPa} đến \qty{82.5}{MPa}. Pháp tuyến của vết xước nghiêng $30^\circ$ ứng với $\theta = 120^\circ$, và @eq:tns-mohr cho $\sigma_\mathrm{n} = 61{,}875 + 20{,}625\times 0{,}5 = \qty{72.2}{MPa}$ và $\tau = 20{,}625\times\sin 240^\circ = \qty{-17.9}{MPa}$; dấu trừ chỉ cho biết ứng suất tiếp hướng ngược với phương quay $90^\circ$ về phía trước so với pháp tuyến. Vết xước dọc theo trục có $\theta = 90^\circ$, là đầu bên phải của vòng tròn, điểm $(82{,}5; 0)$. Hai điểm cách nhau $60^\circ$ trên vòng tròn, gấp đôi góc $30^\circ$ giữa hai vết xước.
+:::
+
+## Tenxơ của môi trường
+
+::: answer exr:tns-wax
+(a) \qty{9.27}{mm}. (b) Một hình tròn. (c) $1{,}21$.
+:::
+
+::: solution exr:tns-wax
+(a) Hai bán trục tỉ lệ theo $\sqrt{10{,}4/6{,}21} = 1{,}294$, bán trục dài nằm dọc theo trục tinh thể. Vậy elip rộng $12{,}0/1{,}294 = \qty{9.27}{mm}$.
+
+(b) Trên một tấm cắt vuông góc với trục, mọi hướng trong mặt tấm đều vuông góc với trục và có độ dẫn nhiệt $k_\perp$. Phương trình ở @sec:tns-media trở thành phương trình của thủy tinh, và sáp chảy thành một hình tròn.
+
+(c) Tỉ số hai bán trục là $\sqrt{k_\parallel/k_\perp} = 1{,}10$, nên $k_\parallel/k_\perp = 1{,}10^2 = 1{,}21$.
+:::
+
+::: answer exr:tns-heat-angle
+(b) $\beta = 52{,}3^\circ$, và góc lớn nhất là $14{,}6^\circ$.
+:::
+
+::: solution exr:tns-heat-angle
+(a) Chọn $x_1$ dọc theo trục, ta có $-\nabla T = G(\cos\beta, \sin\beta)$, và @eq:tns-conduction cho $\mathbf{q} = G(k_\parallel\cos\beta,\ k_\perp\sin\beta)$. Vậy $\tan\gamma = k_\perp\sin\beta/(k_\parallel\cos\beta) = (k_\perp/k_\parallel)\tan\beta$.
+
+(b) Đặt $r = k_\perp/k_\parallel$ và $t = \tan\beta$. Góc cần xét là $f = \beta - \arctan(rt)$, và
+$$ \frac{\mathrm{d}f}{\mathrm{d}\beta} = 1 - \frac{r\,(1 + t^2)}{1 + r^2t^2} = 0 \quad\Longrightarrow\quad 1 + r^2t^2 = r + rt^2 \quad\Longrightarrow\quad (1 - r)(1 - rt^2) = 0 . $$
+Vì $r \ne 1$ nên $t^2 = 1/r$, tức $\tan\beta = \sqrt{k_\parallel/k_\perp}$. Với thạch anh, $\tan\beta = \sqrt{10{,}4/6{,}21} = 1{,}294$ và $\beta = 52{,}3^\circ$. Khi đó $\tan\gamma = \sqrt{6{,}21/10{,}4} = 0{,}773$, $\gamma = 37{,}7^\circ$, và góc lớn nhất là $14{,}6^\circ$, lớn hơn một chút so với $14{,}2^\circ$ của @ex:tns-quartz-heat.
+
+(c) $\mathbf{q}\cdot(-\nabla T) = G^2(k_\parallel\cos^2\beta + k_\perp\sin^2\beta)$, dương vì cả hai độ dẫn nhiệt đều dương. Dòng nhiệt có thể lệch khỏi chiều giảm nhiệt độ, nhưng không bao giờ có thành phần đi ngược lên phía nóng. Tốc độ sinh entropy của một dòng nhiệt trong mỗi mét khối là $\mathbf{q}\cdot(-\nabla T)/T^2$, và định luật thứ hai đòi hỏi nó dương với mọi $-\nabla T$. Vậy mọi tenxơ độ dẫn nhiệt đều có $n_ik_{ij}n_j > 0$ với mọi hướng.
+:::
+
+::: answer exr:tns-gas-average
+(b) $\tfrac{1}{3}(\alpha_\parallel + 2\alpha_\perp)\,\delta_{ij}$. (c) \qty{7.61}{W/(m K)}.
+:::
+
+::: solution exr:tns-gas-average
+(a) Phép đổi $n_1 \to -n_1$ biến tập mọi hướng thành chính nó và đổi dấu $n_1n_2$ và $n_1n_3$, nên trung bình của chúng bằng không; trung bình của $n_2n_3$ cũng vậy. Trung bình của $n_1^2$, $n_2^2$ và $n_3^2$ bằng nhau, vì không trục nào đặc biệt, và tổng của chúng bằng trung bình của $n_in_i = 1$. Vậy mỗi trung bình bằng $1/3$, và trung bình của $n_in_j$ là $\delta_{ij}/3$.
+
+(b) Trung bình của $\alpha_\perp\delta_{ij} + (\alpha_\parallel - \alpha_\perp)\,n_in_j$ là $\alpha_\perp\delta_{ij} + (\alpha_\parallel - \alpha_\perp)\,\delta_{ij}/3 = \tfrac{1}{3}(\alpha_\parallel + 2\alpha_\perp)\,\delta_{ij}$, tức một phần ba vết nhân với $\delta_{ij}$.
+
+(c) Trung bình của $n_ik_{ij}n_j$ là $k_{ij}\delta_{ij}/3 = k_{ii}/3 = (10{,}4 + 6{,}21 + 6{,}21)/3 = \qty{7.61}{W/(m K)}$.
+:::
+
+## Các bất biến
+
+::: answer exr:tns-invariants-phone
+(a) \qty{3.852e-4}{kg m^2} và \qty{2.300e-8}{kg^2 m^4}. (b) \qty{3.113e-4}{kg m^2} và \qty{7.39e-5}{kg m^2}. (c) \qty{7.69e-4}{kg m^2}.
+:::
+
+::: solution exr:tns-invariants-phone
+(a) Vết bằng $1{,}191\times 10^{-4} + 2{,}661\times 10^{-4} = \qty{3.852e-4}{kg m^2}$. Định thức bằng $1{,}191\times 10^{-4}\times 2{,}661\times 10^{-4} - (9{,}322\times 10^{-5})^2 = 3{,}169\times 10^{-8} - 0{,}869\times 10^{-8} = \qty{2.300e-8}{kg^2 m^4}$.
+
+(b) Các mômen quán tính chính là nghiệm của $\lambda^2 - J_1\lambda + J_2 = 0$:
+$$ \lambda = 1.926\times 10^{-4} \pm \sqrt{(1.926\times 10^{-4})^2 - 2.300\times 10^{-8}} = (1.926 \pm 1.187)\times 10^{-4}\,\unit{kg m^2} , $$
+cho \qty{3.113e-4}{kg m^2} và \qty{7.39e-5}{kg m^2}, chính là $I_2$ và $I_1$ của @ex:tns-phone. Định thức cũng bằng $I_1I_2 = 7{,}39\times 10^{-5}\times 3{,}113\times 10^{-4} = 2{,}30\times 10^{-8}$.
+
+(c) $3{,}852\times 10^{-4} + 3{,}84\times 10^{-4} = \qty{7.69e-4}{kg m^2}$, đúng bằng $I_1 + I_2 + I_3$.
+:::
+
+::: answer exr:tns-cubic
+(a) $T'_{11} = T_{22}$, $T'_{12} = -T_{21}$, $T'_{13} = T_{23}$, $T'_{23} = -T_{13}$. (b) $T_{ij} = T\,\delta_{ij}$. (c) Quay các trục đi $120^\circ$ thì điểm trên vòng tròn Mohr dịch đi $240^\circ$, nên bán kính phải bằng không. (d) Quay nửa vòng thì điểm ấy dịch đi $360^\circ$, trở về chỗ cũ, dù bảng là gì đi nữa.
+:::
+
+::: solution exr:tns-cubic
+(a) Các hàng của $\mathsf{R}$ là các trục mới viết theo các trục cũ:
+$$ \mathsf{R} = \begin{pmatrix} 0 & 1 & 0 \\ -1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} . $$
+Vậy $R_{12} = 1$, $R_{21} = -1$, $R_{33} = 1$, và @eq:tns-tensor-rule cho $T'_{11} = R_{12}R_{12}T_{22} = T_{22}$, $T'_{12} = R_{12}R_{21}T_{21} = -T_{21}$, $T'_{13} = R_{12}R_{33}T_{23} = T_{23}$ và $T'_{23} = R_{21}R_{33}T_{13} = -T_{13}$. Tương tự, $T'_{22} = T_{11}$ và $T'_{33} = T_{33}$.
+
+(b) $\mathsf{T}' = \mathsf{T}$ đòi hỏi $T_{11} = T_{22}$, $T_{12} = -T_{21} = -T_{12}$, nên $T_{12} = 0$, và $T_{13} = T_{23} = -T_{13}$, nên $T_{13} = T_{23} = 0$. Phép quay một phần tư vòng quanh $x_1$ cho, theo cách tương tự, $T_{22} = T_{33}$ và $T_{23} = 0$. Bảng là $T\,\delta_{ij}$, với $T = T_{11}$.
+
+(c) Trong khối ứng với mặt phẳng vuông góc với trục, quay các trục đi $\phi$. Theo @eq:tns-mohr, điểm $(k'_{11}, k'_{12})$ chạy trên một vòng tròn tâm $(k_{11} + k_{22})/2$, bán kính $\sqrt{(k_{11} - k_{22})^2/4 + k_{12}^2}$, quét một góc $2\phi$. Một phần ba vòng quay làm nó dịch đi $240^\circ$. Muốn bảng giữ nguyên thì điểm phải trở về chỗ cũ, mà quay $240^\circ$ trên một vòng tròn chỉ làm được điều đó khi bán kính bằng không. Vậy $k_{11} = k_{22} = k_\perp$ và $k_{12} = 0$.
+
+(d) Quay nửa vòng cho $2\phi = 360^\circ$, và mọi điểm của vòng tròn đều trở về chính nó. Phép quay nửa vòng không đặt điều kiện nào lên khối ấy, nên một tinh thể chỉ có đối xứng quay nửa vòng có thể có ba độ dẫn nhiệt chính khác nhau.
+:::
+
+::: answer exr:tns-pseudo
+(a) $\mathbf{a}\times\mathbf{b} = (6, -3, 1)$, và tích có hướng của hai ảnh là $(6, 3, -1)$. (b) Nó nhận thừa số $\det\mathsf{R} = -1$. (c) $\mathrm{d}\boldsymbol{\ell}$ và lực là vectơ, $\mathbf{B}$ là giả vectơ.
+:::
+
+::: solution exr:tns-pseudo
+(a) $\mathbf{a}\times\mathbf{b} = (2\times 3 - 0\times 1,\ 0\times 0 - 1\times 3,\ 1\times 1 - 2\times 0) = (6, -3, 1)$. Hai ảnh là $(-1, 2, 0)$ và $(0, 1, 3)$, và tích có hướng của chúng là $(2\times 3 - 0,\ 0 - (-1)\times 3,\ -1\times 1 - 0) = (6, 3, -1)$. @eq:tns-pseudo cho $\det\mathsf{R}\,\mathsf{R}\,(6, -3, 1) = -(-6, -3, 1) = (6, 3, -1)$, trùng khớp.
+
+(b) Qua gương, $\mathbf{a}$ thành $\mathsf{R}\mathbf{a}$ và $\mathbf{b}\times\mathbf{c}$ thành $\det\mathsf{R}\,\mathsf{R}(\mathbf{b}\times\mathbf{c})$. Phép quay hay phép phản xạ đều giữ nguyên tích vô hướng, vì $\mathsf{R}^\mathsf{T}\mathsf{R} = 1$, nên tích hỗn tạp trở thành $\det\mathsf{R}\;\mathbf{a}\cdot(\mathbf{b}\times\mathbf{c}) = -\mathbf{a}\cdot(\mathbf{b}\times\mathbf{c})$. Ba cạnh dựng nên một hình hộp thuận tay phải thì qua gương dựng nên một hình hộp thuận tay trái.
+
+(c) $\mathrm{d}\boldsymbol{\ell}$ hướng theo dòng điện và $\hat{\mathbf{r}}$ hướng từ dây dẫn tới điểm đang xét, nên cả hai là vectơ. Tích có hướng của chúng, và do đó $\mathbf{B}$, là giả vectơ. Lực là tích có hướng của vectơ $\mathrm{d}\boldsymbol{\ell}_2$ và giả vectơ $\mathbf{B}$, nên nó nhận thừa số $\det\mathsf{R}$ hai lần và là một vectơ, đúng như một lực phải thế.
+:::
+
+## Thí nghiệm
+
+::: answer exr:tns-amplitude
+(c) Thêm \qty{0.19}{\%} và \qty{0.76}{\%}. (d) Đủ nhỏ.
+:::
+
+::: solution exr:tns-amplitude
+(a) Mỗi đầu dưới cách đường thẳng đứng $d/2$, nên khi vặn đi $\phi$ nó dịch theo dây cung $2(d/2)\sin(\phi/2) = d\sin(\phi/2)$. Nó được nâng lên $d^2\sin^2(\phi/2)/(2\ell) = d^2(1 - \cos\phi)/(4\ell)$, và cả chiếc điện thoại cũng vậy, nên $U = mgd^2(1 - \cos\phi)/(4\ell)$.
+
+(b) $-\mathrm{d}U/\mathrm{d}\phi = -mgd^2\sin\phi/(4\ell)$, với $\phi$ nhỏ thì bằng $-mgd^2\phi/(4\ell)$, chính là mômen lực ở @sec:tns-phone-lab.
+
+(c) Một con lắc dài $L$ có $U = mgL(1 - \cos\phi)$, cùng dạng. Vặn $10^\circ$ tức là $0{,}1745$ rad, và $0{,}1745^2/16 = 0{,}0019$, nên chu kì dài thêm \qty{0.19}{\%}. Vặn $20^\circ$ cho $0{,}349^2/16 = 0{,}0076$, tức \qty{0.76}{\%}.
+
+(d) Đủ nhỏ. \qty{0.19}{\%} nhỏ hơn sai số của một chu kì đọc từ con quay hồi chuyển, và cả bốn chu kì đều được vặn với góc xấp xỉ nhau, nên hệ số này gần như triệt tiêu trong @eq:tns-lab-periods.
+:::
+
+::: answer exr:tns-other-corner
+(b) \qty{0.0382}{s^2}. (c) $0{,}72^\circ$. (d) $I_{11} = \qty{7.50e-5}{kg m^2}$, $I_{22} = \qty{3.09e-4}{kg m^2}$, $I_{12} = \qty{2.92e-6}{kg m^2}$.
+:::
+
+::: hint exr:tns-other-corner
+Góc B chính là góc A với $\theta$ thay bằng $-\theta$. Cả bốn chu kì đều đo với cùng chiếc điện thoại và cùng hai sợi chỉ, nên mỗi mômen quán tính bằng cùng một hệ số nhân với $T^2$, và có thể tính theo đơn vị $\unit{s^2}$ cho tới phần (d).
+:::
+
+::: solution exr:tns-other-corner
+(a) Trong mặt máy, hai đường thẳng đứng là $\hat{\mathbf{n}}_\mathrm{A} = (\cos\theta, \sin\theta)$ và $\hat{\mathbf{n}}_\mathrm{B} = (\cos\theta, -\sin\theta)$. Theo @eq:tns-moment-axis
+$$ I_\mathrm{A} = I_{11}\cos^2\theta + I_{22}\sin^2\theta + 2I_{12}\sin\theta\cos\theta , \qquad I_\mathrm{B} = I_{11}\cos^2\theta + I_{22}\sin^2\theta - 2I_{12}\sin\theta\cos\theta . $$
+
+(b) Hiệu của chúng là $I_\mathrm{A} - I_\mathrm{B} = 4I_{12}\sin\theta\cos\theta$, và $\sin\theta\cos\theta = 0{,}3927$ khi $\theta = 25{,}9^\circ$. Theo đơn vị $\unit{s^2}$, $T_\mathrm{A}^2 - T_\mathrm{B}^2 = 1{,}5926 - 1{,}5326 = 0{,}0600$, nên $I_{12} = 0{,}0600/(4\times 0{,}3927) = \qty{0.0382}{s^2}$. Trung bình $(T_\mathrm{A}^2 + T_\mathrm{B}^2)/2 = \qty{1.5626}{s^2}$ khớp với $0{,}8095\times 0{,}990^2 + 0{,}1905\times 2{,}010^2 = \qty{1.5630}{s^2}$ tới \qty{0.03}{\%}, đúng như quy tắc đòi hỏi.
+
+(c) Theo quy tắc tìm trục chính của @eq:tns-principal-stress, $\tan 2\theta_\mathrm{p} = 2I_{12}/(I_{11} - I_{22}) = 0{,}0764/(0{,}9801 - 4{,}0401) = -0{,}0250$. Vậy $2\theta_\mathrm{p} = -1{,}43^\circ$ và $\theta_\mathrm{p} = -0{,}72^\circ$: trục có mômen quán tính nhỏ nhất lệch $0{,}72^\circ$ khỏi cạnh dài, về phía $-x$, tức phía góc B.
+
+(d) Theo @eq:tns-bifilar, mỗi mômen quán tính bằng $T^2$ nhân với
+$$ \frac{mgd^2}{16\pi^2\ell} = \frac{\qty{0.171}{kg}\times\qty{9.81}{m/s^2}\times(\qty{0.060}{m})^2}{16\pi^2\times\qty{0.50}{m}} = \qty{7.65e-5}{kg m^2/s^2} . $$
+Vậy $I_{11} = 0{,}9801\times 7{,}65\times 10^{-5} = \qty{7.50e-5}{kg m^2}$, $I_{22} = 4{,}0401\times 7{,}65\times 10^{-5} = \qty{3.09e-4}{kg m^2}$ và $I_{12} = 0{,}0382\times 7{,}65\times 10^{-5} = \qty{2.92e-6}{kg m^2}$. Tích quán tính chỉ bằng \qty{1}{\%} hiệu $I_{22} - I_{11}$, vậy mà nó làm hai chu kì theo hai đường chéo lệch nhau \qty{2}{\%}.
 :::

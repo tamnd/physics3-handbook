@@ -1,0 +1,61 @@
+# Q2, chapter 5, fig:brk-two-bases. A photon with the direction a, and a basis whose first axis is turned by b degrees.
+# c1 and c2 are its components in this basis, p1 the probability for the first film.
+inputs:
+  - key: b
+    label:
+      en: "Turn of the axes, in degrees"
+      vi: "Góc xoay của các trục, tính bằng độ"
+    min: -90
+    max: 90
+    step: 1
+    start: 0
+  - key: a
+    label:
+      en: "Direction of the photon, in degrees"
+      vi: "Hướng của photon, tính bằng độ"
+    min: 0
+    max: 180
+    step: 1
+    start: 53
+readout:
+  - key: c1
+    label:
+      en: "First component"
+      vi: "Thành phần thứ nhất"
+    digits: 2
+  - key: c2
+    label:
+      en: "Second component"
+      vi: "Thành phần thứ hai"
+    digits: 2
+  - key: p1
+    label:
+      en: "Probability to pass film 1"
+      vi: "Xác suất đi qua tấm phim 1"
+    digits: 2
+say:
+  sure:
+    en: "The arrow lies on an axis. In this basis the photon is no superposition."
+    vi: "Mũi tên nằm trên một trục. Trong cơ sở này, photon không phải là chồng chất."
+  equal:
+    en: "Both shadows are equally long. Each result has the probability one half."
+    vi: "Hai hình chiếu dài bằng nhau. Mỗi kết quả có xác suất một nửa."
+  minus:
+    en: "A shadow on the far side of its axis counts as negative. The square does not notice."
+    vi: "Có hình chiếu rơi về phía bên kia của trục, nên số của nó âm. Bình phương thì không đổi."
+  both:
+    en: "The arrow stays where it is. The two numbers belong to it and to these axes."
+    vi: "Mũi tên đứng yên. Hai con số vừa tuỳ vào nó, vừa tuỳ vào các trục này."
+checks:
+  - in: {}
+    out: {c1: 0.6018150231520484, c2: 0.7986355100472928, p1: 0.3621813220915005, say: both}
+  - in: {b: 45}
+    out: {c1: 0.9902680687415704, c2: 0.13917310096006544, p1: 0.9806308479691596, say: both}
+  - in: {b: 8}
+    out: {c1: 0.7071067811865476, c2: 0.7071067811865475, p1: 0.5000000000000001, say: equal}
+  - in: {b: 53}
+    out: {c1: 1, c2: 0, p1: 1, say: sure}
+  - in: {b: 80}
+    out: {c1: 0.8910065241883679, c2: -0.4539904997395468, p1: 0.7938926261462367, say: minus}
+  - in: {a: 100, b: -20}
+    out: {c1: -0.4999999999999998, c2: 0.8660254037844387, p1: 0.24999999999999978, say: minus}

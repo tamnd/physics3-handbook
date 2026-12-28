@@ -33,15 +33,15 @@ An estimate is worth more when it can be checked. The balance of @sec:enu-flows 
 The estimates of @ex:enu-estimates as energy for each person and day, against the means of Vietnam in 2023 from the energy balance [@unsd2025balances]. The flight is one return trip a year, and the air conditioner is shared by a home of four over the year. The estimates rest on model values.
 :::
 
-@fig:enu-estimates sets each estimate beside its mean. The motorbike to school is $1.78/4.18 = 0.43$ of the road transport of a person. That fits, since the mean also holds lorries, buses and cars. One return flight a year is $2 \times 215/365 = \qty{1.18}{kW h}$ a day, three times the mean of domestic flights. Most people of Vietnam do not fly every year, so the mean is lower. A daily shower, $\qty{0.776}{kW h}$, is a third of the electricity of a person at home. The air conditioner, shared by four, is $960/(4 \times 365) = \qty{0.658}{kW h}$ a day, near a third as well.
+@fig:enu-estimates sets each estimate beside its mean. The motorbike to school is $1.78/4.18 = 0.43$ of the road transport of a person. That fits, since the mean also holds lorries, buses and cars. One return flight a year is $2 \times 215/365 = \qty{1.18}{kW h}$ a day, three times the mean of domestic flights. Most people of Vietnam do not fly every year, so the mean is lower. A daily shower, $\qty{0.776}{kW h}$, is a third of the electricity of a person at home. The air conditioner, shared by four, is $960/(4 \times 365) = \qty{0.658}{kW h}$ a day, a little over a quarter.
 
-An estimate is good enough when a factor of two would not change the decision it serves. To choose between the motorbike and the flight for one trip, the estimate settles it. To size the wires of a home it does not, and the power of each appliance must be read from its label. Trust the estimate whose inputs you can check, and check it against a mean whenever one exists.
+An estimate is good enough when a factor of two would not change the decision it serves. Our estimates settle whether to look first at the air conditioner or at the phone charger. They do not settle whether the motorbike or the flight takes less energy for a kilometre, since the two differ by only 4 percent. To size the wires of a home they are too rough as well, and the power of each appliance must be read from its label. Trust the estimate whose inputs you can check, and check it against a mean whenever one exists.
 
 ## The sunlight on Vietnam
 
 A level square metre in Hanoi receives about $\qty{1330}{kW h}$ of sunlight a year. In Buon Ma Thuot, in the Central Highlands, it receives $\qty{1850}{kW h}$ [@gsa2026]. Take $\qty{1600}{kW h/m^2}$ a year as a model value for the whole country. Its area is $\qty{331338.3}{km^2}$, or $\qty{3.31338e11}{m^2}$ [@nso2025yearbook]. The sunlight on it in a year is
-$$ E_\text{sun} = \qty{1600}{kW h/m^2} \times \qty{3.31338e11}{m^2} = \qty{530141}{TW h} . $$
-That is $530\,141/1305.3 = 406$ times the primary energy of the country in 2025, about 400 times.
+$$ E_\text{sun} = \qty{1600}{kW h/m^2} \times \qty{3.31338e11}{m^2} = \qty{5.30e5}{TW h} . $$
+That is $5.30 \times 10^{5}/1305.3 = 406$ times the primary energy of the country in 2025, about 400 times.
 
 ::: figure fig:enu-sunlight {fig=b2-01-sunlight width=0.7}
 Two squares to scale. The large one has the area of Vietnam, $\qty{331338}{km^2}$. Take the model value of $\qty{1600}{kW h/m^2}$ a year. Then the small one, $\qty{816}{km^2}$, receives as much sunlight in a year as the primary energy of Vietnam in 2025 [@gsa2026; @nso2025yearbook]. Their sides differ by a factor of 20.

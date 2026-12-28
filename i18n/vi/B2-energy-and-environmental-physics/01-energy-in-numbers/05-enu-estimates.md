@@ -1,7 +1,7 @@
 ---
 title: Ước lượng và so sánh
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/05-enu-estimates.md
-source_hash: "57f54265"
+source_hash: "88b70d69"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,15 +37,15 @@ Một ước lượng có giá trị hơn khi kiểm tra được. Cân bằng n
 Các ước lượng ở @ex:enu-estimates, tính thành năng lượng cho mỗi người mỗi ngày, so với giá trị trung bình của Việt Nam năm 2023 theo cân bằng năng lượng [@unsd2025balances]. Chuyến bay là một chuyến khứ hồi mỗi năm, còn điều hoà được một nhà bốn người dùng chung quanh năm. Các ước lượng dựa trên giá trị mô hình.
 :::
 
-@fig:enu-estimates đặt mỗi ước lượng cạnh giá trị trung bình của nó. Xe máy đi học bằng $1{,}78/4{,}18 = 0{,}43$ phần giao thông đường bộ của một người. Điều đó hợp lí, vì giá trị trung bình còn gồm cả xe tải, xe buýt và ô tô. Một chuyến bay khứ hồi mỗi năm là $2 \times 215/365 = \qty{1.18}{kW h}$ mỗi ngày, gấp ba giá trị trung bình của các chuyến bay nội địa. Phần đông người Việt Nam không bay mỗi năm, nên giá trị trung bình thấp hơn. Tắm mỗi ngày, $\qty{0.776}{kW h}$, bằng một phần ba lượng điện của một người ở nhà. Chiếc điều hoà dùng chung cho bốn người là $960/(4 \times 365) = \qty{0.658}{kW h}$ mỗi ngày, cũng gần một phần ba.
+@fig:enu-estimates đặt mỗi ước lượng cạnh giá trị trung bình của nó. Xe máy đi học bằng $1{,}78/4{,}18 = 0{,}43$ phần giao thông đường bộ của một người. Điều đó hợp lí, vì giá trị trung bình còn gồm cả xe tải, xe buýt và ô tô. Một chuyến bay khứ hồi mỗi năm là $2 \times 215/365 = \qty{1.18}{kW h}$ mỗi ngày, gấp ba giá trị trung bình của các chuyến bay nội địa. Phần đông người Việt Nam không bay mỗi năm, nên giá trị trung bình thấp hơn. Tắm mỗi ngày, $\qty{0.776}{kW h}$, bằng một phần ba lượng điện của một người ở nhà. Chiếc điều hoà dùng chung cho bốn người là $960/(4 \times 365) = \qty{0.658}{kW h}$ mỗi ngày, hơn một phần tư một chút.
 
-Một ước lượng là đủ tốt khi sai hai lần cũng không làm thay đổi quyết định mà nó phục vụ. Để chọn giữa xe máy và máy bay cho một chuyến đi, ước lượng đã đủ để quyết định. Để chọn cỡ dây điện cho một ngôi nhà thì chưa đủ, và phải đọc công suất của từng thiết bị trên nhãn của nó. Hãy tin ước lượng mà bạn kiểm tra được đầu vào, và đối chiếu nó với giá trị trung bình bất cứ khi nào có.
+Một ước lượng là đủ tốt khi sai hai lần cũng không làm thay đổi quyết định mà nó phục vụ. Các ước lượng của ta đủ để quyết định nên xem xét chiếc điều hoà hay bộ sạc điện thoại trước. Chúng không đủ để nói xe máy hay máy bay tốn ít năng lượng hơn cho một kilômét, vì hai con số chỉ chênh nhau 4 phần trăm. Để chọn cỡ dây điện cho một ngôi nhà, chúng cũng quá thô, và phải đọc công suất của từng thiết bị trên nhãn của nó. Hãy tin ước lượng mà bạn kiểm tra được đầu vào, và đối chiếu nó với giá trị trung bình bất cứ khi nào có.
 
 ## Ánh nắng chiếu xuống Việt Nam
 
 Mỗi mét vuông đất Việt Nam nhận từ khoảng $\qty{1330}{kW h}$ ánh nắng mỗi năm ở Hà Nội tới $\qty{1850}{kW h}$ ở Buôn Ma Thuột, trên Tây Nguyên, trên một mặt nằm ngang [@gsa2026]. Hãy lấy $\qty{1600}{kW h/m^2}$ mỗi năm làm giá trị mô hình cho cả nước. Diện tích cả nước là $\qty{331338.3}{km^2}$, hay $\qty{3.31338e11}{m^2}$ [@nso2025yearbook]. Ánh nắng chiếu xuống diện tích đó trong một năm là
-$$ E_\text{sun} = \qty{1600}{kW h/m^2} \times \qty{3.31338e11}{m^2} = \qty{530141}{TW h} . $$
-Con số này bằng $530\,141/1305{,}3 = 406$ lần năng lượng sơ cấp của cả nước năm 2025, khoảng 400 lần.
+$$ E_\text{sun} = \qty{1600}{kW h/m^2} \times \qty{3.31338e11}{m^2} = \qty{5.30e5}{TW h} . $$
+Con số này bằng $5{,}30 \times 10^{5}/1305{,}3 = 406$ lần năng lượng sơ cấp của cả nước năm 2025, khoảng 400 lần.
 
 ::: figure fig:enu-sunlight {fig=b2-01-sunlight width=0.7}
 Hai hình vuông vẽ đúng tỉ lệ. Hình lớn có diện tích bằng Việt Nam, $\qty{331338}{km^2}$. Hình nhỏ, $\qty{816}{km^2}$, nhận lượng ánh nắng trong một năm bằng năng lượng sơ cấp của Việt Nam năm 2025, với giá trị mô hình $\qty{1600}{kW h/m^2}$ mỗi năm [@gsa2026; @nso2025yearbook]. Cạnh của chúng chênh nhau 20 lần.

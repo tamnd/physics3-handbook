@@ -153,3 +153,90 @@ def bridge_block(c, diode, x0: float, y0: float, s: float = 0.7, color: str = "i
     c.label((x0 + s - 0.03, y0 + 0.75 * s), "+", pos="left", size="footnotesize", gap=1.0)
     c.label((x0 + s - 0.03, y0 + 0.25 * s), "-", pos="left", size="footnotesize", gap=1.0)
     return ac_top, ac_bot, plus, minus
+
+
+# The Zener reference of @sec:dio-zener-led: the BZX55C5V1 [vishay2024bzx55], 5.1 V at 5 mA with a dynamic resistance
+# of at most 35 ohm there, fed from a battery of 9.0 V through 680 ohm, with a load of 1.0 mA
+V_Z, R_Z, I_ZT = 5.1, 35.0, 5e-3             # V, ohm, A
+V_BAT, R_SER, I_OUT = 9.0, 680.0, 1.0e-3     # V, ohm, A
+V_KNEE = 0.03                                # V, the width of the bend at the breakdown in the drawn curve
+
+
+def zener_i(v: float) -> float:
+    """The current (A) of the drawn Zener curve at the voltage v (V): the forward curve of the 1N4148 model, and a
+    breakdown that passes 5 mA at -5.1 V and has the slope 1/R_Z beyond its bend."""
+    v0 = V_Z - I_ZT * R_Z
+    x = (-v - v0) / V_KNEE
+    rev = V_KNEE / R_Z * (x + math.log1p(math.exp(-x)) if x > 0 else math.log1p(math.exp(x)))
+    return i_of_v(v) - rev
+
+
+# The LEDs: models with the exponential law through the typical forward voltage at 20 mA of the red TLDR5800
+# [vishay2015redled] and the green TLHG4400 [vishay2023greenled]; the red one passes 1 mA near 1.65 V, as the curve
+# of its data sheet does
+N_RED, V_RED = 1.9, 1.80
+N_GREEN, V_GREEN = 2.0, 2.40
+V_USB, R_LED = 5.0, 330.0                    # V, ohm: the LED of Example ex:dio-led-resistor
+
+
+def led_i(v: float, n: float, v20: float) -> float:
+    """The current (A) of an LED model with the ideality factor n that passes 20 mA at v20 (V)."""
+    return 0.020 * math.exp((v - v20) / (n * V_T))
+
+
+def led_v(i: float, n: float, v20: float) -> float:
+    """The voltage (V) of the same model at the current i (A)."""
+    return v20 + n * V_T * math.log(i / 0.020)
+
+
+HC_E = 1239.84                               # V nm: hc/e, so a photon of the wavelength L nm has hc/(eL) eV
+
+# The BPW34 [vishay2011bpw34]: 75 uA for each klx; the drawn curve is the law with n = 1 through the open-circuit
+# voltage of 0.35 V at a short-circuit current of 47 uA
+PH_PER_KLX = 75e-6                           # A
+PD_I_S = 47e-6 / (math.exp(0.35 / V_T) - 1)
+
+
+def photo_i(v: float, iph: float) -> float:
+    """The current (A) of the photodiode at the voltage v (V), counted from anode to cathode, in a light that frees
+    the current iph (A)."""
+    return PD_I_S * (math.exp(v / V_T) - 1) - iph
+
+
+# The simulated record of lab:dio-iv: the supply of the board read as 4.95 V on the multimeter, a filter of 1.0 kohm
+# and 100 uF, and the sense resistor R of 10 kohm and then 1.0 kohm. Each row is (R ohm, V_A V, V_D V), the means of
+# 100 readings, simulated from the 1N4148 model above and from the red LED model, with a noise of 1.5 mV on each.
+LAB_REF = 4.95
+LAB_1N4148 = ((10e3, 0.344, 0.311), (10e3, 0.474, 0.376), (10e3, 0.731, 0.429), (10e3, 1.495, 0.494),
+              (1e3, 0.848, 0.548), (1e3, 1.612, 0.613), (1e3, 2.649, 0.650))
+LAB_LED = ((10e3, 1.400, 1.370), (10e3, 1.529, 1.433), (10e3, 1.781, 1.481), (10e3, 2.542, 1.542),
+           (1e3, 1.895, 1.594), (1e3, 2.655, 1.654), (1e3, 3.174, 1.675))
+
+
+def lab_fit(rows):
+    """The straight line ln(I/1 A) = a + b V_D fitted by least squares to the rows of the record. Gives back the
+    lists of V_D and I, then a, b, the standard error of b, and n = 1/(b V_T)."""
+    vs = [vd for _, _, vd in rows]
+    cs = [(va - vd) / r for r, va, vd in rows]
+    ys = [math.log(i) for i in cs]
+    m = len(vs)
+    mx, my = sum(vs) / m, sum(ys) / m
+    sxx = sum((x - mx) ** 2 for x in vs)
+    b = sum((x - mx) * (y - my) for x, y in zip(vs, ys)) / sxx
+    a = my - b * mx
+    s = math.sqrt(sum((y - a - b * x) ** 2 for x, y in zip(vs, ys)) / (m - 2))
+    return vs, cs, a, b, s / math.sqrt(sxx), 1 / (b * V_T)
+
+
+# The numbers of section 05 and of the lab that the text prints, checked here
+assert abs(zener_i(-V_Z) + I_ZT) < 0.05e-3
+assert abs((V_BAT - V_Z) / R_SER - 5.74e-3) < 0.01e-3
+assert abs(R_Z / (R_SER + R_Z) - 0.049) < 0.001
+assert abs(led_v(1e-3, N_RED, V_RED) - 1.654) < 0.001
+assert abs((V_USB - V_RED) / R_LED - 9.70e-3) < 0.01e-3
+assert abs(math.exp(0.4 / (N_RED * V_T)) - 3600) < 100
+assert abs(HC_E / 648 - 1.913) < 0.001 and abs(HC_E / 565 - 2.194) < 0.001
+assert abs(V_T * math.log(PH_PER_KLX / PD_I_S + 1) - 0.360) < 0.003
+_fd, _fl = lab_fit(LAB_1N4148), lab_fit(LAB_LED)
+assert abs(_fd[5] - 2.04) < 0.005 and abs(_fd[5] * _fd[4] / _fd[3] - 0.019) < 0.002
+assert abs(_fl[5] - 1.89) < 0.005 and abs(_fl[5] * _fl[4] / _fl[3] - 0.018) < 0.002

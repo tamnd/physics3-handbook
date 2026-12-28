@@ -1,7 +1,7 @@
 ---
 title: Các dòng năng lượng của một quốc gia
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/04-enu-flows.md
-source_hash: "438994a7"
+source_hash: "d033553f"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Nút của các nhà máy điện đốt nhiên liệu của Việt Nam năm 202
 
 Giả sử các nhà máy có một hiệu suất khác và vẫn phát ra $\qty{154.6}{TW h}$. Khi đó nhiên liệu sẽ là $\qty{154.6}{TW h}/\eta$. Với hiệu suất $45\,\%$, các nhà máy sẽ đốt $\qty{343.6}{TW h}$ và thải bỏ $\qty{189.0}{TW h}$, ít hơn năm 2023 là $\qty{127.6}{TW h}$.
 
-Lưới điện cũng là một nút. Nó nhận $274{,}1 + 3{,}5 = \qty{277.6}{TW h}$ và cấp $\qty{252.0}{TW h}$ cho người dùng. Phần $\qty{25.6}{TW h}$ còn lại là điện tự dùng của các nhà máy, $\qty{7.5}{TW h}$, và tổn thất trên đường dây và máy biến áp, $\qty{18.0}{TW h}$. Tổn thất đó bằng $18{,}0/277{,}6 = 6{,}5\,\%$ lượng điện, gần với 6 phần trăm của lưới điện mô hình ở @ex:enu-chain.
+Lưới điện cũng là một nút. Nó nhận $274{,}1 + 3{,}5 = \qty{277.6}{TW h}$ và cấp $\qty{252.0}{TW h}$ cho người dùng. Phần $\qty{25.6}{TW h}$ còn lại là điện tự dùng của các nhà máy, $\qty{7.52}{TW h}$, và tổn thất trên đường dây và máy biến áp, $\qty{18.04}{TW h}$. Tổn thất đó bằng $18{,}04/277{,}6 = 6{,}5\,\%$ lượng điện, gần với 6 phần trăm của lưới điện mô hình ở @ex:enu-chain.
 
 Vậy năng lượng thải bỏ trước khi tới người dùng là $316{,}6 + 25{,}6 + 19{,}5 = \qty{361.7}{TW h}$, hay $29{,}7\,\%$ tổng cung. Số hạng cuối là phần ròng của nhiều hàng. Nhà máy lọc dầu thải bỏ $\qty{13.1}{TW h}$, và các khâu biến đổi sinh khối khác, như đốt than củi, thải bỏ $\qty{15.0}{TW h}$. Bảng cũng ghi một chênh lệch thống kê $\qty{30.2}{TW h}$, là năng lượng được cung cấp nhưng không thấy ở mục sử dụng nào. Ngược lại, các lò luyện cốc ghi $\qty{38.5}{TW h}$ than cốc làm ra mà không cần chút than nào. Nhiều khả năng than của chúng đã được tính vào tiêu thụ cuối cùng của công nghiệp. Một khâu biến đổi thật không thể tạo ra năng lượng, nên phần tăng này là đặc điểm của bảng số liệu, không phải của lò cốc.
 

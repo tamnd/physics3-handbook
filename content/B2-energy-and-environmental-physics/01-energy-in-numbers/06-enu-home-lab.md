@@ -57,7 +57,7 @@ Per person. The four people used $10.6/4 = \qty{2.65}{kW h}$ each. In 2023 the h
 
 *Model.* The meter counts final energy at the home. Where it came from coal or gas, the fuel behind it was about three times as much, by the node of @ex:enu-node. One hot day is not a year. In winter the air conditioner is off, and the day of the home may be half as large. The hourly readings also hide the short peaks: the kettle draws about $\qty{2}{kW}$ for three minutes, but its hour shows only $\qty{0.12}{kW h}$ above the base.
 
-*Questions.* Compare your home per person with the mean of $\qty{2.34}{kW h}$ a day, and name the appliance that explains most of the difference. Find the share of the fridge in your day, and compare it with the sample record. Read the meter twice, an hour apart, late on an evening when the home is asleep and the air conditioner is off. Find the base load of your home.
+*Questions.* Compare your home per person with the mean of $\qty{2.34}{kW h}$ a day, and name the appliance that explains most of the difference. Find the share of the fridge in your day, and compare it with the sample record. On a night without the air conditioner, read the meter when the home goes to sleep and again in the morning. Divide the difference by the hours between to find the base load of your home, and explain why one hour would be too short.
 :::
 
 The lab gives two numbers that the exercises use. The model home of four used $\qty{10.6}{kW h}$ in a hot day of June, $\qty{2.65}{kW h}$ for each person. Its air conditioner used $\qty{5.20}{kW h}$ of it in a night.
