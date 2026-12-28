@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.7pt" height="154.28pt" viewBox="0 0 350.7 154.28">
 <!-- figure e2-01-real-source from figs/E2/e2-01-real-source.py, function real_source; fig:ckt-real-source -->
-<metadata id="m3-figure">{"name": "e2-01-real-source", "source": "figs/E2/e2-01-real-source.py", "function": "real_source", "labels": ["fig:ckt-real-source"], "sha256": "89bc8ff67f6b61615c4fcf4deec9550d83e33946648afdf5efedcd1f2bd0a940", "alt": "Two panels. The first is a circuit: a dashed box, the battery, holds an ideal voltage source script E in series with a resistor r, and leads go out to the terminals a and b. The second is a graph of the terminal voltage against the current, from 0 to 2.5 amperes. A dashed level line at 9.40 volts is the ideal source. A solid line, the model, starts at 9.40 volts and falls to zero at 2.35 amperes, script E over r."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-real-source", "source": "figs/E2/e2-01-real-source.py", "function": "real_source", "labels": ["fig:ckt-real-source"], "sha256": "c0b3f8e2683645ef970ca271c3ad790d0ec8eb7844ac62658c3b118b25deac06", "alt": "Two panels. The first is a circuit: a dashed box, the battery, holds an ideal voltage source script E in series with a resistor r, and leads go out to the terminals a and b. The second is a graph of the terminal voltage against the current, from 0 to 2.5 amperes. A dashed level line at 9.40 volts is the ideal source. A solid line, the model, starts at 9.40 volts and falls to zero at 2.35 amperes, script E over r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,18 @@
+# Davisson and Germer, Phys. Rev. 30, 705 (1927), Table II: the plane grating beams near the surface, written by data/Q1/davisson-germer1927/fetch.py; colatitude in degrees, V in volts, V^(1/2) sin(theta) as printed
+azimuth,colatitude_deg,V,sqrtV_sin_printed
+100,85,32.0,5.64
+100,80,33.0,5.66
+100,75,35.0,5.72
+100,70,36.0,5.64
+100,65,38.5,5.63
+100,60,42.5,5.65
+111,85,32.5,5.68
+111,80,34.0,5.75
+111,75,35.0,5.72
+111,70,36.5,5.68
+111,65,35.0,5.37
+110,85,97.5,9.83
+110,80,100.0,9.85
+110,75,103.5,9.83
+110,70,108.0,9.77
+110,65,112.5,9.62

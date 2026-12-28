@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-11-phase-group.py in Vietnamese.
+'phase velocity': 'vận tốc pha'
+'group velocity': 'vận tốc nhóm'
+'A graph of velocity divided by c, from 0 to 5, against the speed of the particle divided by c, from 0 to 1. A falling curve labelled phase velocity comes down from 5 at 0.2 and reaches 1 at the right end. A straight rising line from the origin labelled group velocity reaches 1 at the right end. A horizontal dashed line at 1 is labelled c.': 'Đồ thị vận tốc chia cho c, từ 0 đến 5, theo tốc độ của hạt chia cho c, từ 0 đến 1. Một đường cong đi xuống ghi vận tốc pha, bắt đầu từ 5 ở 0,2 và đạt 1 ở đầu bên phải. Một đường thẳng đi lên từ gốc tọa độ ghi vận tốc nhóm, đạt 1 ở đầu bên phải. Một đường nét đứt nằm ngang ở mức 1 ghi c.'

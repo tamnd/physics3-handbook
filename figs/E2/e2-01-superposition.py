@@ -1,7 +1,7 @@
 """E2, Chapter 1, fig:ckt-superposition. Superposition in the network of fig:ckt-nodes.
 
-(a) The source of 12 V alone, the source of 6.0 V made a wire: 6.0 ohm and 3.0 ohm in parallel make 2.0 ohm, so node a
-is at 12 x 2.0/(2.0 + 2.0) = 6.0 V. (b) The source of 6.0 V alone, the source of 12 V made a wire: 2.0 ohm and 6.0
+(a) The source of 12 V acting by itself, the source of 6.0 V made a wire: 6.0 ohm and 3.0 ohm in parallel make 2.0 ohm, so node a
+is at 12 x 2.0/(2.0 + 2.0) = 6.0 V. (b) The source of 6.0 V acting by itself, the source of 12 V made a wire: 2.0 ohm and 6.0
 ohm in parallel make 1.5 ohm, so node a is at 6.0 x 1.5/(3.0 + 1.5) = 2.0 V. With both sources node a is at the sum,
 8.0 V, as in fig:ckt-nodes.
 """
@@ -50,6 +50,6 @@ def network(c, left: bool, va: float):
 @figure("e2-01-superposition", size=(FULL, 2.0), panels=2, alt=ALT)
 def superposition(a, b):
     network(a, True, VA1)
-    a.caption = r"$12\ \mathrm{V}$ alone"
+    a.caption = r"$12\ \mathrm{V}$ acting"
     network(b, False, VA2)
-    b.caption = r"$6.0\ \mathrm{V}$ alone"
+    b.caption = r"$6.0\ \mathrm{V}$ acting"

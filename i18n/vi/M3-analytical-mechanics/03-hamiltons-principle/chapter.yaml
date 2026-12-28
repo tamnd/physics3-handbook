@@ -1,0 +1,12 @@
+source: content/M3-analytical-mechanics/03-hamiltons-principle/chapter.yaml
+source_hash: "26620b9d"
+translator: agent
+reviewed_by: ""
+title: Nguyên lí Hamilton
+budget: 34
+concepts: [action, hamiltons-principle, kinetic-focus]
+figures: [m3-03-opening, m3-03-predict, m3-03-family, m3-03-integrand, m3-03-bend, m3-03-variation, m3-03-bump, m3-03-second-variation, m3-03-saddle, m3-03-focus, m3-03-fermat, m3-03-arrows, m3-03-exr-triangle, m3-03-exr-free-end]
+interactive: []
+sims: []
+data: []
+sources: [taylor2005, landau1976, goldstein2002classical, feynman1964, gray2007, hamilton1834, hamilton1835, feynman1948]

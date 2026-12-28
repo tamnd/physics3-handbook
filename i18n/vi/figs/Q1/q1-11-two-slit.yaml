@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-11-two-slit.py in Vietnamese.
+'(a)~one slit at a time': '(a)~mỗi lần một khe'
+'(b)~both slits': '(b)~cả hai khe'
+'(c)~which-path detector': '(c)~có máy dò đường đi'
+'Three panels of the probability density against the position on the screen, with the same axes. Panel a, one slit at a time: two broad humps, one for each slit, side by side and overlapping, drawn as dashed curves. Panel b, both slits: a curve with many narrow peaks under a broad envelope, falling nearly to zero between the peaks near the middle. Panel c, both slits with a which-path detector: one smooth broad curve, the sum of the two humps of panel a, with no fringes.': 'Ba hình mật độ xác suất theo vị trí trên màn, cùng một hệ trục. Hình a, mỗi lần một khe: hai bướu rộng, mỗi khe một bướu, nằm cạnh nhau và chồng lên nhau, vẽ bằng nét đứt. Hình b, cả hai khe: một đường cong có nhiều đỉnh hẹp dưới một đường bao rộng, giữa các đỉnh ở gần chính giữa thì gần như xuống tới 0. Hình c, cả hai khe với máy dò đường đi: một đường cong rộng và trơn, là tổng của hai bướu ở hình a, không có vân.'
