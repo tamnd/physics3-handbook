@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra cột mốc
 source: content/B1-physics-of-everyday-things/99-back/05-b1-milestone-check.md
-source_hash: "675b7fef"
+source_hash: "6e81e8d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Các số dưới đây lấy từ các bản ghi mẫu của các bài thực h
 | 8 | @lab:srf-plates | mực nước dâng giữa hai tấm kính, đầu vào $\gamma\cos\theta_\mathrm{c} = \qty{0.062}{N/m}$ | $\qty{0.0621(8)}{N/m}$ từ cái nêm, $\qty{0.0613(8)}{N/m}$ từ hai tấm song song |
 | 9 | @lab:mus-tension-pitch | dây đàn, $f_1 = \sqrt{F_\mathrm{T}/\mu}/(2L)$ | $\mu = \qty{1.142(4)}{g/m}$, so với $\qty{1.150}{g/m}$ tính từ độ rộng của dây |
 | 10 | @lab:col-rainbow | khúc xạ và một lần phản xạ trong giọt nước, $\varphi = \qty{42.4}{°}$ với ánh sáng đỏ | $\varphi = \qty{42.6}{°} \pm \qty{0.4}{°}$ từ cốc nước; $\qty{42.2}{°}$ từ vòi nước, sai khoảng một độ |
-| 11 | @lab:wth-home-station | chân mây, $z_\mathrm{b} = \qty{125}{m/K} \times (T - T_\mathrm{d})$ | cốc đọc thấp hơn điểm sương của sân bay $\qty{0.6}{K}$; chân mây trung bình cao hơn $\qty{17}{m}$, căn quân phương $\qty{143}{m}$ |
+| 11 | @lab:wth-home-station | chân mây, $z_\mathrm{b} = \qty{125}{m/K} \times (T - T_\mathrm{d})$ | cốc đọc thấp hơn điểm sương của sân bay $\qty{0.6}{K}$; chân mây tính ra trung bình cao hơn bản tin $\qty{17}{m}$, và lệch $\qty{143}{m}$ theo căn quân phương |
 | 12 | @lab:saf-egg-drop | tấm đệm bị nén dưới một lực không đổi, $h_\mathrm{max} = L(\bar F/mg - 1)$ | $\bar F = \qty{18.1}{N}$ với tấm đệm ống giấy, nên $h_\mathrm{max} = \qty{1.19}{m}$; trứng còn nguyên ở $\qty{1.00}{m}$ và vỡ ở $\qty{1.25}{m}$ |
 
-Phần lớn các dòng tìm lại được giá trị đầu vào của bản ghi, trong khoảng một độ bất định chuẩn. Hai dòng dạy nhiều hơn thế. Ở Chương 2, thời gian bay cho độ cao lớn hơn $\qty{2.1}{cm} \pm \qty{0.3}{cm}$. Hai nguyên nhân góp mỗi cái khoảng $\qty{1}{cm}$. Người tiếp đất thấp hơn lúc bật lên, và việc đếm các số đọc gần không bắt đầu sớm và kết thúc muộn. Các sai số này nằm trong phương pháp, và nhảy thêm nhiều lần cũng không loại bỏ được chúng. Ở Chương 11, độ phân tán $\qty{143}{m}$ ứng với độ phân tán khoảng $\qty{1.1}{K}$ của $T - T_\mathrm{d}$. Sân bay làm tròn nhiệt độ đến từng độ và cách nhà hàng chục kilômét, nên một bản ghi thật cũng sẽ phân tán chừng ấy.
+Phần lớn các dòng tìm lại được giá trị đầu vào của bản ghi, trong khoảng một độ bất định chuẩn. Hai dòng dạy nhiều hơn thế. Ở Chương 2, thời gian bay cho độ cao lớn hơn $\qty{2.1}{cm} \pm \qty{0.3}{cm}$. Hai nguyên nhân góp mỗi cái khoảng $\qty{1}{cm}$. Người tiếp đất thấp hơn lúc bật lên, và việc đếm các số đọc gần không bắt đầu sớm và kết thúc muộn. Các sai số này nằm trong phương pháp, và nhảy thêm nhiều lần cũng không loại bỏ được chúng. Ở Chương 11, độ phân tán $\qty{143}{m}$ ứng với độ phân tán khoảng $\qty{1.1}{K}$ của $T - T_\mathrm{d}$. Sân bay làm tròn nhiệt độ đến từng độ và cách nhà nhiều kilômét, nên một bản ghi thật cũng sẽ phân tán chừng ấy.

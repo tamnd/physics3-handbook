@@ -22,7 +22,7 @@ Nhà bếp, đường phố và phòng khám có những đơn vị riêng bên 
 | dặm trên giờ | $\mathrm{mph}$ | $\qty{0.44704}{m/s}$; chính xác | tốc độ chạy, chỉ số gió lạnh và các nghiên cứu về rủi ro, các chương 4 và 12 |
 | inch | $\mathrm{in}$ | $\qty{25.4}{mm}$; chính xác | độ rộng của một dây đàn ghi ta và điểm ảnh của màn hình, các chương 9 và 10 |
 | hectôpascan | $\mathrm{hPa}$ | $\qty{100}{Pa}$; chính xác | bản đồ thời tiết, Chương 11 |
-| êlectron-vôn | $\mathrm{eV}$ | $\qty{1.602176634e-19}{J}$; chính xác | năng lượng của một phân tử hay một phôtôn, các chương 6 và 7 |
+| electron-vôn | $\mathrm{eV}$ | $\qty{1.602176634e-19}{J}$; chính xác | năng lượng của một phân tử hay một photon, các chương 6 và 7 |
 | đêxiben | $\mathrm{dB}$ | mức $20\log_{10}(p/p_0)$ với biên độ áp suất $p$, và $p_0 = \qty{20}{µPa}$ | độ to, Chương 9 (@eq:mus-decibel) |
 
 Vài hệ thức xuất hiện đi xuất hiện lại. Tốc độ $\qty{100}{km/h}$ là $\qty{27.8}{m/s}$, và 30 dặm trên giờ là $\qty{48.3}{km/h}$. Một ngày ăn $\qty{2000}{kcal}$ là $\qty{8.37}{MJ}$, tức công suất trung bình $\qty{96.9}{W}$. Một độ biến thiên $\qty{1}{K}$ là một độ biến thiên $\qty{1}{°C}$, và là 1,8 độ F.
