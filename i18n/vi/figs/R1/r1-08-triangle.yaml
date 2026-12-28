@@ -1,0 +1,8 @@
+# The labels of figs/R1/r1-08-triangle.py in Vietnamese.
+'(a)~an electron with $K = 1$ MeV': '(a)~electron có $K = 1$ MeV'
+'(b)~energy against momentum': '(b)~năng lượng theo động lượng'
+'electron': 'electron'
+'Newton': 'Newton'
+'$pc$ (MeV)': '$pc$ (MeV)'
+'$E$ (MeV)': '$E$ (MeV)'
+'Two panels. The first is a right triangle with the right angle at the lower left. Its upright side is m c squared, 0.511 MeV, its bottom side is p c, 1.422 MeV, and its long side is E, 1.511 MeV. The angle theta at the top, between the upright side and the long side, is 70.2 degrees. The second is a graph of the energy against p c, both in MeV, from 0 to 3. The solid curve of the electron starts at 0.511 on the upright axis and bends over toward the dashed line E equals p c of a particle of zero mass, staying above it. A dot on the solid curve at 1.422 and 1.511 marks the electron of the first panel. Newton''s dotted parabola starts at the same point on the axis and rises far above the solid curve.': 'Hai hình. Hình thứ nhất là một tam giác vuông có góc vuông ở dưới bên trái. Cạnh đứng của nó là m c bình phương, 0,511 M e V, cạnh đáy là p c, 1,422 M e V, và cạnh dài là E, 1,511 M e V. Góc theta ở đỉnh trên, giữa cạnh đứng và cạnh dài, bằng 70,2 độ. Hình thứ hai là đồ thị năng lượng theo p c, cả hai tính bằng M e V, từ 0 tới 3. Đường cong liền của electron bắt đầu tại 0,511 trên trục đứng và uốn dần về phía đường nét đứt E bằng p c của một hạt có khối lượng bằng không, nhưng luôn nằm trên nó. Một chấm trên đường cong liền tại 1,422 và 1,511 đánh dấu electron của hình thứ nhất. Parabol chấm chấm của Newton bắt đầu tại cùng điểm trên trục và vọt lên cao hơn hẳn đường cong liền.'

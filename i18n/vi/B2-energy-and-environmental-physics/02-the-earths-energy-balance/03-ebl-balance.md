@@ -1,7 +1,7 @@
 ---
 title: Cân bằng bức xạ
 source: content/B2-energy-and-environmental-physics/02-the-earths-energy-balance/03-ebl-balance.md
-source_hash: "62521a9a"
+source_hash: "e34a4c4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ $$ \frac{S_0}{4}(1-\alpha) = F_\text{out} . $$ {#eq:ebl-balance}
 
 Vế trái dùng thừa số 4 của @eq:ebl-quarter và phần $1-\alpha$ của @eq:ebl-albedo. Vế phải là thông lượng hồng ngoại trung bình rời đỉnh khí quyển. Một hành tinh mất cân bằng sẽ nóng lên hay nguội đi cho tới khi hai vế bằng nhau. @fig:ebl-balance vẽ hai vế theo nhiệt độ của một vật phát hồng ngoại như vật đen, với $\varepsilon = 1$.
 
-::: figure fig:ebl-balance {fig=b2-02-balance width=0.85}
-Hai vế của cân bằng năng lượng theo nhiệt độ. Đường nằm ngang là lượng ánh nắng Trái Đất hấp thụ, $\qty{241.2}{W/m^2}$, từ $S_0 = \qty{1361}{W/m^2}$ và $\alpha = 0{,}291$. Đường cong là hồng ngoại $\sigma T^4$ của vật đen. Chúng cắt nhau ở $\qty{255}{K}$. Dưới nhiệt độ đó, ánh nắng hấp thụ lớn hơn và vật nóng lên; trên nhiệt độ đó, vật nguội đi.
+::: figure fig:ebl-balance {fig=b2-02-balance width=0.85 interactive=ebl-balance}
+Hai vế của cân bằng năng lượng theo nhiệt độ. Đường nằm ngang là lượng ánh nắng Trái Đất hấp thụ, $\qty{241.2}{W/m^2}$, từ $S_0 = \qty{1361}{W/m^2}$ và $\alpha = 0{,}291$. Đường cong là hồng ngoại $\sigma T^4$ của vật đen. Chúng cắt nhau ở $\qty{255}{K}$. Dưới nhiệt độ đó, ánh nắng hấp thụ lớn hơn và vật nóng lên; trên nhiệt độ đó, vật nguội đi. Trong hình động, các thanh trượt chọn $S_0$ và $\alpha$, và hai đường cắt nhau ở $T_\mathrm{e}$.
 :::
 
 Điểm cắt là bền. Một vật lạnh hơn điểm cắt nhận vào nhiều hơn phát ra, nên nó nóng lên. Một vật nóng hơn điểm cắt phát ra nhiều hơn, nên nó nguội đi. Dù theo hướng nào, nó cũng trở về điểm cắt.
@@ -88,7 +88,7 @@ $$ T_\text{ss} = \left( \frac{\qty{1361}{W/m^2} \times 0.89}{\qty{5.670e-8}{W/(m
 
 Mô hình sai đối với trung bình của $T$. Với ban đêm ở độ không tuyệt đối, nó cho trung bình $\qty{164.3}{K}$ ở xích đạo, trong khi số đo là $\qty{217.0}{K}$. Mặt đất thật tích nhiệt vào ban ngày và toả ra vào ban đêm, nhờ đó đêm giữ ở gần $\qty{100}{K}$. Nhiệt dung làm trung bình của $T$ thay đổi nhiều, còn trung bình của $T^4$ thì ít. Với cả Mặt Trăng, @eq:ebl-te với $\alpha = 0{,}11$ cho $T_\mathrm{e} = \qty{270.3}{K}$. Thế nhưng nhiệt độ trung bình ở xích đạo của nó chỉ là $\qty{217.0}{K}$, và hai cực còn lạnh hơn nữa. Một hành tinh có đại dương và khí quyển mang nhiệt sang phía đêm sẽ có nhiệt độ trung bình gần với $T_\mathrm{e}$ của nó hơn.
 
-Đến đây có thể trả lời câu hỏi ở phần mở đầu chương. Một Trái Đất không có khí quyển cũng sẽ không có mây, nên suất phản chiếu của nó gần bằng của mặt đất, 0,125. Khi đó @eq:ebl-te cho $T_\mathrm{e} = \qty{269.2}{K}$, tức $-\qty{4.0}{°C}$. Với ngày nóng và đêm lạnh như Mặt Trăng, nhiệt độ trung bình của nó còn thấp hơn nữa. Trái Đất thật, có khí quyển, có nhiệt độ bề mặt trung bình gần $\qty{288}{K}$. Chương 3 giải thích khoảng chênh lệch đó.
+Đến đây có thể trả lời câu hỏi ở phần mở đầu chương. Một Trái Đất không có khí quyển cũng sẽ không có mây, nên suất phản chiếu của nó gần bằng của mặt đất, 0,125. Khi đó @eq:ebl-te cho $T_\mathrm{e} = \qty{269.2}{K}$, tức $-\qty{4.0}{°C}$. Với ngày nóng và đêm lạnh như Mặt Trăng, nhiệt độ trung bình của nó còn thấp hơn nữa. Trái Đất thật, có khí quyển, có nhiệt độ bề mặt trung bình gần $\qty{288}{K}$ [@williams2024earth]. @sec:ebl-planets so sánh nó với các hành tinh khác, và Chương 3 giải thích khoảng chênh lệch đó.
 
 ## Cân bằng cho cả Trái Đất, không cho từng nơi
 

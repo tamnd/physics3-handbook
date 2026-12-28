@@ -796,3 +796,33 @@ symbols:
     concept: harmonic-distortion
     volume: E2/04-transistors
     local: true
+  - latex: 'A_0'
+    macro: ""
+    meaning: open-loop gain of an op-amp
+    concept: operational-amplifier
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: '\beta_\mathrm{f}'
+    macro: ""
+    meaning: feedback fraction of a loop
+    concept: golden-rules-of-op-amps
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: 'G'
+    macro: ""
+    meaning: closed-loop gain of an amplifier
+    concept: golden-rules-of-op-amps
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: 'R_\mathrm{f}'
+    macro: ""
+    meaning: feedback resistor of an op-amp circuit
+    concept: inverting-amplifier
+    volume: E2/05-operational-amplifiers
+    local: true
+  - latex: 'V_\mathrm{OS}'
+    macro: ""
+    meaning: input offset voltage of an op-amp
+    concept: operational-amplifier
+    volume: E2/05-operational-amplifiers
+    local: true

@@ -1,7 +1,7 @@
 ---
 title: Hạt trong hộp thế
 source: content/Q1-modern-physics/13-schrodinger-equation/04-sch-box.md
-source_hash: "70f78c3b"
+source_hash: "ad189d59"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ $$
 $$ {#eq:sch-two-mean}
 dao động giữa $0{,}32\,L$ và $0{,}68\,L$.
 
-::: figure fig:sch-box-sloshing {fig=q1-13-box-sloshing width=1}
+::: figure fig:sch-box-sloshing {fig=q1-13-box-sloshing width=1 interactive=sch-states}
 Mật độ của tổng @eq:sch-two-states của hai trạng thái thấp nhất ở năm thời điểm trong một chu kì $T = h/(E_2 - E_1)$. Chấm tròn đánh dấu vị trí trung bình @eq:sch-two-mean. Mật độ dao động từ trái sang phải rồi trở lại, và sau một chu kì thì lặp lại.
 :::
 

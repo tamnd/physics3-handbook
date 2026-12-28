@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-08-ladder.py in Vietnamese.
+'$-13.60$': '$-13{,}60$'
+'$-3.40$': '$-3{,}40$'
+'$-1.51$': '$-1{,}51$'
+'$-0.85$': '$-0{,}85$'
+'$-0.54$': '$-0{,}54$'
+'The levels of hydrogen in five columns for l from 0 to 4, energy upwards. The column for 0 has levels at minus 13.60, minus 3.40, minus 1.51, minus 0.85 and minus 0.54 electronvolts. The next column begins at minus 3.40, the third at minus 1.51, and so on, always at the same heights. Each line carries a number: 1 in the first column, then 3, 5, 7 and 9. Three red arrows go from the third column down to the level at minus 3.40 in the second. Above zero everything is grey. The axis is broken between the lowest level and the others.': 'Các mức của hiđrô trong năm cột cho l từ 0 đến 4, năng lượng hướng lên trên. Cột của 0 có các mức tại trừ 13,60; trừ 3,40; trừ 1,51; trừ 0,85 và trừ 0,54 electronvôn. Cột kế tiếp bắt đầu ở trừ 3,40, cột thứ ba ở trừ 1,51, và cứ thế, luôn ở cùng những độ cao. Mỗi vạch mang một con số: 1 trong cột đầu tiên, rồi 3, 5, 7 và 9. Ba mũi tên đỏ đi từ cột thứ ba xuống mức ở trừ 3,40 trong cột thứ hai. Phía trên mức không, tất cả là màu xám. Trục bị ngắt giữa mức thấp nhất và các mức khác.'
