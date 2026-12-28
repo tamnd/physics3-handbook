@@ -282,6 +282,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the wave number in a round well; in the lab, the stiffness of a bond'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the wave number'
@@ -879,6 +882,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the temperature of a gas'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'a quarter turn of a book on the table'
@@ -2023,6 +2029,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the distance $r$ times the part of the wave function that depends on it'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the half phase across a slit, $\pi a\theta/\lambda$; in Section 7, $\pi(f - f_0)T$'
@@ -2831,6 +2840,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'a small step to the side; in the lab, the amount by which a bond gets longer'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the side of the square cut from a card, in centimetres (cm)'
@@ -3905,6 +3917,9 @@ symbols:
     meaning: the Fried parameter of the air
     volume: A1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the length of a bond'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the constant of the nuclear radius'
@@ -4808,7 +4823,7 @@ symbols:
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
-        meaning: 'a side of a box'
+        meaning: 'a side of a box; in the lab, the value of $\nu/l$ at $l = 0$'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the width of a slit, or of a box'
@@ -5382,7 +5397,7 @@ symbols:
     local:
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
-        meaning: 'a side of a box'
+        meaning: 'a side of a box; in the lab, the fall of $\nu/l$ for each unit of $l^2$'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the upper end of an interval; in the exercises, a length; in Section 5, the distance where the alpha particle leaves the wall; in Section 7, the length $\sqrt{\hbar/(m\omega)}$ of an oscillator'
@@ -5990,6 +6005,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the tilt of the second magnet'
       # E2 chapter 4, Transistors
       - scope: E2/04-transistors
         meaning: 'the current gain of a bipolar transistor, $I_\mathrm{C}/I_\mathrm{B}$'
@@ -6048,6 +6066,9 @@ symbols:
     meaning: the depth of the Lennard-Jones well
     volume: F3
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the depth of a round hole'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the height of a step, or a constant added to the potential energy; in Section 5, the height of the walls of a well or of a barrier'
@@ -6498,7 +6519,7 @@ symbols:
         meaning: 'the radius of a nucleus'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
-        meaning: 'the radius of a ball in the space of the three numbers; elsewhere the radius of a ring'
+        meaning: 'the radius of a ball in the space of the three numbers, of a ring, or of a round well'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the range of a shell that does not burst, in m'
@@ -6933,6 +6954,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the frequency of a vibration'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the fraction of the length from the foot to the centre of gravity, with no unit'
@@ -8718,10 +8742,18 @@ symbols:
     macro: 'P_+'
     meaning: 'the fraction that passes into the beam $+\theta$'
     volume: Q1
+    local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the chance for the upper beam behind a tilted magnet'
   - latex: 'P_-'
     macro: 'P_-'
     meaning: 'the fraction that passes into the beam $-\theta$'
     volume: Q1
+    local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the chance for the lower beam behind a tilted magnet'
   - latex: '\langle S_\theta \rangle'
     macro: '\langle S_\theta \rangle'
     meaning: 'the mean component of the spin along the axis at the angle $\theta$'
@@ -8781,6 +8813,9 @@ symbols:
     meaning: 'the momentum along the width of a slit'
     volume: Q1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the state with $l = 1$ and a dumbbell along $y$'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the components of a momentum along the $x$ and $y$ axes, in kg m/s'
@@ -11159,6 +11194,9 @@ symbols:
     meaning: the power of a beam before it crosses the air
     volume: B1
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the chance for the middle beam behind a tilted magnet'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the small-swing period of a pendulum'
@@ -11745,6 +11783,9 @@ symbols:
     meaning: 'the conserved quantity $\partial\mathcal{L}/\partial\dot x$ of the sliding support'
     volume: M3
     local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'the state with $l = 1$ and a dumbbell along $x$'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the components of a momentum along the $x$ and $y$ axes, in kg m/s'
@@ -11807,6 +11848,10 @@ symbols:
     macro: '\mathbf{n}'
     meaning: 'a unit vector along a shift or the axis of a turn'
     volume: M3
+    local:
+      # Q2 chapter 7, Three dimensions and angular momentum
+      - scope: Q2/07-three-dimensions-and-angular-momentum
+        meaning: 'an arrow of length 1 along a tilted axis'
   - latex: '\mathbf{P}'
     macro: '\mathbf{P}'
     meaning: 'the total momentum of a system'
@@ -13238,6 +13283,26 @@ symbols:
   - latex: 'E_l'
     macro: 'E_l'
     meaning: 'the energy of a turning molecule'
+    concept: orbital-quantum-number
+    volume: Q2
+  - latex: 'Y_l^{m_l}'
+    macro: 'Y_l^{m_l}'
+    meaning: 'the spherical harmonic with the numbers $l$ and $m_l$'
+    concept: orbital-quantum-number
+    volume: Q2
+  - latex: 'p_l'
+    macro: 'p_l'
+    meaning: 'the part of the molecules in the level $l$'
+    concept: rigid-rotor
+    volume: Q2
+  - latex: 'p_z'
+    macro: 'p_z'
+    meaning: 'the state with $l = 1$ and a dumbbell along $z$'
+    concept: orbital-quantum-number
+    volume: Q2
+  - latex: 'p_{\mathbf{n}}'
+    macro: 'p_{\mathbf{n}}'
+    meaning: 'the state with $l = 1$ and a dumbbell along $\mathbf{n}$'
     concept: orbital-quantum-number
     volume: Q2
   # S15 Energy, Momentum and Rotation, chapter 9

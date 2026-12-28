@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-07-rotor-levels.py in Vietnamese.
+'$115.3$': '$115{,}3$'
+'$230.5$': '$230{,}5$'
+'$345.8$': '$345{,}8$'
+'$461.0$': '$461{,}0$'
+'$576.3$': '$576{,}3$'
+'(a)~the levels': '(a)~các mức'
+'(b)~the lines': '(b)~các vạch'
+'Picture a: six levels at 0, 0.48, 1.43, 2.86, 4.77 and 7.15 millielectronvolts, for l from 0 to 5. The numbers of states at the right are 1, 3, 5, 7, 9 and 11. A red arrow goes from each level down to the next one. Picture b: a line of the frequency from 0 to 600 gigahertz with five red lines of the same distance, at 115.3, 230.5, 345.8, 461.0 and 576.3.': 'Hình a: sáu mức ở 0; 0,48; 1,43; 2,86; 4,77 và 7,15 milielectronvôn, với l từ 0 đến 5. Số trạng thái ghi ở bên phải là 1, 3, 5, 7, 9 và 11. Một mũi tên đỏ đi từ mỗi mức xuống mức ngay dưới. Hình b: một trục tần số từ 0 đến 600 gigahéc có năm vạch đỏ cách đều nhau, ở 115,3; 230,5; 345,8; 461,0 và 576,3.'
