@@ -344,13 +344,13 @@ In (b), multiply only the term 1 by $i$, and leave the term $i\phi$ as it is.
 :::
 
 ::: answer exr:fop-lab-mesh
-(b) \qty{1.0}{mm}. (c) Only the vertical lines stay, \qty{1.0}{mm} apart.
+(b) \qty{2.50}{m} behind the glasses, which is \qty{2.0}{m} beyond the focal plane. The image is 4 times as large, with lines \qty{1.0}{mm} apart. (c) Only the vertical lines stay, \qty{1.0}{mm} apart.
 :::
 
 ::: solution exr:fop-lab-mesh
-(a) The dots lie $\lambda f/d = 650 \times 10^{-9} \times 0.50/(0.25 \times 10^{-3}) = 1.3 \times 10^{-3}$ m apart. Each dot has the radius $\lambda f/(\pi w) = \qty{0.21}{mm}$, by @eq:fop-beam-spot. A slot \qty{0.6}{mm} wide reaches \qty{0.3}{mm} on each side of the middle row. It holds most of the light of that row, and the next rows, \qty{1.3}{mm} away, fall on the paper.
+(a) The dots lie $\lambda f/d = 650 \times 10^{-9} \times 0.50/(0.25 \times 10^{-3}) = 1.3 \times 10^{-3}$ m apart. Each dot has the radius $\lambda f/(\pi w) = \qty{0.21}{mm}$, by @eq:fop-beam-spot. A slot \qty{0.6}{mm} wide reaches \qty{0.3}{mm} on each side of the middle row. It holds most of the light of that row, and the next rows, \qty{1.3}{mm} away, fall on the paper. The dots stay put when the gauze moves away from the glasses. The distance changes only the phase in the focal plane (@sec:fop-lens).
 
-(b) The patch shows the gauze four times as large, so its lines lie $4 \times \qty{0.25}{mm} = \qty{1.0}{mm}$ apart.
+(b) By @eq:lns-thin-lens, $1/s_\mathrm{i} = 1/(\qty{0.50}{m}) - 1/(\qty{0.625}{m}) = \qty{0.40}{m^{-1}}$. So the image lies \qty{2.50}{m} behind the glasses, which is \qty{2.0}{m} beyond the focal plane. It is $2.50/0.625 = 4$ times as large as the gauze, and upside down. So its lines lie $4 \times \qty{0.25}{mm} = \qty{1.0}{mm}$ apart. The beam lights about \qty{1}{mm} of the gauze, so the patch shows about four lines across. With the gauze against the glasses, no image forms on the wall. The wall then shows a separate patch for each dot.
 
 (c) The slot passes only the row with $f_y = 0$, as in the opening (@sec:fop-4f). So the patch keeps only the lines that vary along $x$, the vertical ones, still \qty{1.0}{mm} apart. The horizontal lines vanish. Turn the slot upright, and the other lines vanish instead.
 :::

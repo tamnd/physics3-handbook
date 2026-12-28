@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/11-fourier-optics/exercises.md
-source_hash: "caa7d37c"
+source_hash: "6b1b1b72"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,5 +135,5 @@ Thấu kính đường kính $D$, tiêu cự $f$, tạo ảnh của một vật 
 :::
 
 ::: exercise exr:fop-lab-mesh {level=2 kind=context}
-Trong bài thực hành, lưới dây có các lỗ mở cách nhau \qty{0.25}{mm}, và áp vào kính đọc sách có $f = \qty{0.50}{m}$. Chùm tia \qty{650}{nm} có bán kính \qty{0.5}{mm}. (a) Hai dải giấy trong mặt phẳng tiêu để hở một khe rộng \qty{0.6}{mm} dọc theo hàng chấm giữa. Kiểm tra rằng khe cho qua hàng ấy và không cho qua hàng nào khác. (b) Sau mặt phẳng tiêu, ánh sáng lại loe ra. Trên bức tường cách mặt phẳng tiêu \qty{2.0}{m}, vệt sáng cho thấy lưới dây, phóng to $2{,}0/0{,}50 = 4$ lần. Tìm khoảng cách giữa các vạch của vệt sáng khi không có khe. (c) Dự đoán khe làm gì với vệt sáng.
+Trong bài thực hành, lưới dây có các lỗ mở cách nhau \qty{0.25}{mm}, và kính đọc sách có $f = \qty{0.50}{m}$. Chùm tia \qty{650}{nm} có bán kính \qty{0.5}{mm}. Trong phép thử này, lưới dây đặt trước kính, cách kính \qty{0.625}{m}. (a) Hai dải giấy trong mặt phẳng tiêu để hở một khe rộng \qty{0.6}{mm} dọc theo hàng chấm giữa. Kiểm tra rằng khe cho qua hàng ấy và không cho qua hàng nào khác. (b) Sau mặt phẳng tiêu, ánh sáng lại loe ra. Tìm vị trí kính tạo ảnh của lưới dây, và ảnh lớn gấp bao nhiêu lần. Tìm khoảng cách giữa các vạch của vệt sáng ở đó khi không có khe. (c) Dự đoán khe làm gì với vệt sáng.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ảnh nhiễu xạ và biến đổi Fourier"
 source: content/E3-optics/11-fourier-optics/06-fop-milestone-lab.md
-source_hash: "9d21c1c1"
+source_hash: "622847ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,4 +77,4 @@ Phép đếm cho 40 lỗ mở trên \qty{10}{mm}, tức \qty{0.25}{mm}. Trên b�
 
 *Độ bất định.* Nghi ngờ lớn nhất là cách mã hóa của điện thoại. Lũy thừa 2,2 gần với cách mã hóa thông dụng. Nhưng điện thoại cũng có thể uốn các tông màu cho đẹp mắt. Hãy kiểm tra điều này bằng hai ảnh có thời gian phơi sáng khác nhau 2 lần. Sau khi đổi, mọi giá trị phải tăng gấp đôi. Đỉnh các vân được đọc tới khoảng một giá trị điểm ảnh, tức 5 phần trăm với vân thứ ba. Bước sóng trên nhãn có thể lệch \qty{5}{nm}, tức 0,8 phần trăm. Sai số này đi vào $a$, $d$ và lưới dây như nhau. Tiêu cự của kính, tìm từ cửa sổ, chính xác tới khoảng \qty{1}{cm}, tức 2 phần trăm.
 
-*Mở rộng.* Chụp ảnh nhiễu xạ của một sợi tóc, như ở @sec:dif-hair-lab. Bên ngoài vân sáng giữa, các vân của sợi tóc phải theo cùng đường cong như khe có cùng độ rộng (@sec:dif-babinet). Dùng khe hở làm từ hai dải giấy để chỉ cho hàng chấm giữa của lưới đi qua. Rồi nhìn vệt sáng trên bức tường ở xa (@exr:fop-lab-mesh).
+*Mở rộng.* Chụp ảnh nhiễu xạ của một sợi tóc, như ở @sec:dif-hair-lab. Bên ngoài vân sáng giữa, các vân của sợi tóc phải theo cùng đường cong như khe có cùng độ rộng (@sec:dif-babinet). Sau đó đặt lưới dây trước kính, cách kính \qty{0.625}{m}, để kính tạo ảnh của lưới trên bức tường cách mặt phẳng tiêu \qty{2.0}{m}. Dùng khe hở làm từ hai dải giấy để chỉ cho hàng chấm giữa đi qua, rồi quan sát ảnh (@exr:fop-lab-mesh).

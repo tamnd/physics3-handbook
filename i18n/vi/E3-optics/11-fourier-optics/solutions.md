@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/11-fourier-optics/solutions.md
-source_hash: "94a1029b"
+source_hash: "b7494919"
 translator: agent
 reviewed_by: ""
 ---
@@ -348,13 +348,13 @@ Viết $|H|^2$ thành $H$ nhân với liên hợp phức $H^*$. Rồi chia các 
 :::
 
 ::: answer exr:fop-lab-mesh
-(b) \qty{1.0}{mm}. (c) Chỉ các vạch dọc ở lại, cách nhau \qty{1.0}{mm}.
+(b) Sau kính \qty{2.50}{m}, tức là cách mặt phẳng tiêu \qty{2.0}{m}. Ảnh lớn gấp 4 lần, các vạch cách nhau \qty{1.0}{mm}. (c) Chỉ các vạch dọc ở lại, cách nhau \qty{1.0}{mm}.
 :::
 
 ::: solution exr:fop-lab-mesh
-(a) Các chấm cách nhau $\lambda f/d = 650 \times 10^{-9} \times 0{,}50/(0{,}25 \times 10^{-3}) = 1{,}3 \times 10^{-3}$ m. Theo @eq:fop-beam-spot, mỗi chấm có bán kính $\lambda f/(\pi w) = \qty{0.21}{mm}$. Khe rộng \qty{0.6}{mm} trải \qty{0.3}{mm} về mỗi bên hàng giữa. Khe chứa phần lớn ánh sáng của hàng ấy. Các hàng kế bên, cách \qty{1.3}{mm}, rơi lên giấy.
+(a) Các chấm cách nhau $\lambda f/d = 650 \times 10^{-9} \times 0{,}50/(0{,}25 \times 10^{-3}) = 1{,}3 \times 10^{-3}$ m. Theo @eq:fop-beam-spot, mỗi chấm có bán kính $\lambda f/(\pi w) = \qty{0.21}{mm}$. Khe rộng \qty{0.6}{mm} trải \qty{0.3}{mm} về mỗi bên hàng giữa. Khe chứa phần lớn ánh sáng của hàng ấy. Các hàng kế bên, cách \qty{1.3}{mm}, rơi lên giấy. Khi lưới dây rời xa kính, các chấm vẫn nằm yên. Khoảng cách ấy chỉ làm đổi pha trong mặt phẳng tiêu (@sec:fop-lens).
 
-(b) Vệt sáng cho thấy lưới dây lớn gấp bốn lần, nên các vạch của vệt sáng cách nhau $4 \times \qty{0.25}{mm} = \qty{1.0}{mm}$.
+(b) Theo @eq:lns-thin-lens, $1/s_\mathrm{i} = 1/(\qty{0.50}{m}) - 1/(\qty{0.625}{m}) = \qty{0.40}{m^{-1}}$. Vậy ảnh nằm sau kính \qty{2.50}{m}, tức là cách mặt phẳng tiêu \qty{2.0}{m}. Ảnh lớn gấp $2{,}50/0{,}625 = 4$ lần lưới dây, và bị lộn ngược. Vậy các vạch của ảnh cách nhau $4 \times \qty{0.25}{mm} = \qty{1.0}{mm}$. Chùm tia chiếu sáng khoảng \qty{1}{mm} của lưới dây, nên vệt sáng cho thấy chừng bốn vạch. Nếu lưới dây áp sát kính thì không có ảnh nào hiện trên tường. Khi đó tường cho thấy một vệt sáng riêng cho mỗi chấm.
 
 (c) Khe chỉ cho qua hàng có $f_y = 0$, như ở phần mở đầu (@sec:fop-4f). Vậy vệt sáng chỉ giữ các vạch thay đổi theo $x$, tức các vạch dọc, vẫn cách nhau \qty{1.0}{mm}. Các vạch ngang biến mất. Xoay khe cho thẳng đứng, thì các vạch kia biến mất.
 :::
