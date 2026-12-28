@@ -33,6 +33,19 @@ title: Solutions
 4. $0.61 \times \qty{500}{nm}/1.40 = \qty{0.22}{\micro m}$.
 :::
 
+::: answer chk:dif-babinet
+1. Only in the middle, inside the patch of the direct beam. Outside it the two patterns are the same.
+2. The gaps lie $\lambda L/a$ apart, so $a = 650 \times 10^{-9} \times 2.0/(6.5 \times 10^{-3}) = \qty{0.20}{mm}$.
+3. The direct beam hides the centre, so its place is hard to mark. The distance between two gaps does not need the centre. It is also twice as long, so the same error of a mark counts half as much.
+:::
+
+::: answer chk:dif-fresnel
+1. $\rho_1 = \sqrt{500 \times 10^{-9} \times 0.50} = \qty{0.50}{mm}$.
+2. It is dark. The phasors of the two zones make a full circle, so their sum is zero.
+3. Further from it. By @eq:dif-zone-plate $f = \rho_1^2/\lambda$, and green light has a shorter wavelength.
+4. A quarter of the open beam.
+:::
+
 ## Huygens and Fresnel
 
 ::: answer exr:dif-far-distance
@@ -158,7 +171,7 @@ The angle is $0.80'' = 0.80/206\,265 = 3.88 \times 10^{-6}$ rad. @eq:dif-rayleig
 ::: solution exr:dif-moon-laser
 (a) The first dark ring lies at $1.22\lambda/D = 1.22 \times 532 \times 10^{-9}/3.5 = 1.85 \times 10^{-7}$ rad from the axis. At $\qty{3.844e8}{m}$ its radius is \qty{71}{m}, so its diameter is \qty{143}{m}.
 
-(b) $1'' = 4.85 \times 10^{-6}$ rad, so the patch is $4.85 \times 10^{-6} \times \qty{3.844e8}{m} = \qty{1.9}{km}$ wide. This is 13 times the spread by diffraction. The air sets the size of the patch, not the telescope.
+(b) One second of arc is $4.85 \times 10^{-6}$ rad, so the patch is $4.85 \times 10^{-6} \times \qty{3.844e8}{m} = \qty{1.9}{km}$ wide. This is 13 times the spread by diffraction. The air sets the size of the patch, not the telescope.
 
 (c) The cube is the opening now. Its first dark ring has the diameter $2 \times 1.22 \times 532 \times 10^{-9} \times \qty{3.844e8}{m}/0.038 = \qty{13}{km}$. On the way out, the patch is \qty{1.9}{km} wide. Only the part that meets the reflector, a metre or so across, is sent back. On the way back, the telescope \qty{3.5}{m} across catches only a part of about $(3.5/13\,000)^2 = 7 \times 10^{-8}$ of the returning light. With the losses in the air and in the detector, only a few photons of each pulse, or fewer, come back.
 :::
@@ -191,4 +204,120 @@ For (a), find the angle of the dark ring from @eq:dif-airy-zero and turn it into
 (b) Two cones make the period $\qty{4.8}{\micro m}$. The radius $1.22\lambda f/D$ equals this when $D = 1.22 \times 550 \times 10^{-9} \times 0.0167/(4.8 \times 10^{-6}) = \qty{2.3}{mm}$.
 
 (c) With a wider pupil the Airy disc becomes smaller than the period of two cones. The cones then cannot report the finer detail that the optics deliver. A wide pupil also lets in rays near the edge of the lens and cornea, which blur the image. So the eye sees best with a pupil of a few millimetres.
+:::
+
+## Hairs and holes
+
+::: answer exr:dif-wire
+\qty{0.160}{mm}, as on the spool.
+:::
+
+::: solution exr:dif-wire
+The fourth gaps lie at $\pm y_4$, so their distance is $2y_4 = 8\lambda L/a$ by @eq:dif-hair-zeros. Solve for the thickness: $a = 8 \times 650 \times 10^{-9} \times 3.00/0.0975 = 1.60 \times 10^{-4}$ m, which is \qty{0.160}{mm}. It agrees with the spool.
+:::
+
+::: answer exr:dif-corona
+(a) \qty{22.7}{\micro m}. (b) $1.39^\circ$.
+:::
+
+::: solution exr:dif-corona
+(a) The first dark ring of a round hole lies at $\sin\theta_1 = 1.22\lambda/d$, by @eq:dif-airy-zero. So $d = 1.22 \times 650 \times 10^{-9}/\sin 2.0^\circ = 1.22 \times 650 \times 10^{-9}/0.0349 = \qty{22.7}{\micro m}$.
+
+(b) $\sin\theta_1 = 1.22 \times 450 \times 10^{-9}/(22.7 \times 10^{-6}) = 0.0242$, so $\theta_1 = 1.39^\circ$.
+
+(c) The angle of the dark ring grows with the wavelength. Blue light goes dark first, at $1.39^\circ$, and green light at about $1.7^\circ$. Between there and $2.0^\circ$ red light is still bright, so the edge of the disc is red.
+
+(d) Each size of droplet puts its rings at its own angles. Many sizes put the dark rings of one size on the bright rings of another, and the sum is a smooth glow.
+:::
+
+## Fresnel diffraction
+
+::: answer exr:dif-zone-count
+3.64, 1.82 and 0.91 zones. $1.17I_A$, $0.32I_A$ and $3.92I_A$.
+:::
+
+::: solution exr:dif-zone-count
+The hole has the radius $b = \qty{1.0}{mm}$, so $N_\mathrm{F} = (1.0 \times 10^{-3})^2/(550 \times 10^{-9}L)$. This is 3.64 at \qty{0.50}{m}, 1.82 at \qty{1.0}{m} and 0.91 at \qty{2.0}{m}. By @eq:dif-axis, $I_P = 4I_A\sin^2(\pi N_\mathrm{F}/2)$. This gives $4\sin^2(5.71)I_A = 1.17I_A$, $4\sin^2(2.86)I_A = 0.32I_A$ and $4\sin^2(1.43)I_A = 3.92I_A$. At \qty{2.0}{m} the hole holds nearly one zone, and the axis is nearly four times as bright as the open beam.
+:::
+
+::: answer exr:dif-pinhole-camera
+(a) $2b$. (b) $1.22\lambda L/b$. (c) A hole \qty{0.52}{mm} across, with a radius 0.78 times that of the first zone.
+:::
+
+::: solution exr:dif-pinhole-camera
+(a) The rays from a far point are parallel. They pass through the whole hole and make a patch as wide as the hole, $2b$.
+
+(b) By @eq:dif-airy-zero the first dark ring lies at the angle $1.22\lambda/(2b)$. On the film, at the distance $L = \qty{0.20}{m}$, the disc has the diameter $2L \times 1.22\lambda/(2b) = 1.22\lambda L/b$.
+
+(c) The two are equal when $2b = 1.22\lambda L/b$, so $b^2 = 0.61\lambda L = 0.61 \times 550 \times 10^{-9} \times 0.20 = 6.7 \times 10^{-8}$ m². Then $b = \qty{0.26}{mm}$, and the hole is \qty{0.52}{mm} across. The first zone has the radius $\sqrt{\lambda L} = \qty{0.33}{mm}$, so $b$ is 0.78 times that radius. The best pinhole holds a little more than half of the first zone.
+
+(d) A larger hole makes the patch of the rays wider. A smaller hole makes the Airy disc wider. The blur is least near the hole of (c), where the two widths match.
+:::
+
+::: answer exr:dif-zone-areas
+(c) The area divided by the mean distance is $\pi\lambda$ for every zone.
+:::
+
+::: solution exr:dif-zone-areas
+(a) The distance from the ring of radius $\rho_n$ to $P$ is $\sqrt{L^2 + \rho_n^2}$. Set it equal to $L + n\lambda/2$ and square: $L^2 + \rho_n^2 = L^2 + n\lambda L + n^2\lambda^2/4$. So $\rho_n^2 = n\lambda L + n^2\lambda^2/4$.
+
+(b) The area of the $n$-th zone is $\pi(\rho_n^2 - \rho_{n-1}^2)$. The first terms give $\pi\lambda L$. The second terms give $\pi\lambda^2[n^2 - (n - 1)^2]/4 = \pi\lambda^2(2n - 1)/4$.
+
+(c) Take $\pi\lambda$ out of the area: it is $\pi\lambda[L + (2n - 1)\lambda/4]$. The bracket is the mean distance of the zone from $P$, so the ratio is $\pi\lambda$.
+
+(d) Each zone adds a phasor of a size set by its area divided by its distance, times $K$. The outer zones are a little larger, and a little further away, by the same factor. So without $K$ all the zones would add phasors of the same length, and the spiral would be a circle. The obliquity factor $K$ falls slowly as the zones lie further out. It is the only factor that makes the spiral wind inwards.
+:::
+
+::: hint exr:dif-zone-areas
+For (a), square $L + n\lambda/2$. For (c), write the area as $\pi\lambda$ times a bracket, and compare the bracket with the distance from the middle of the zone to $P$.
+:::
+
+::: answer exr:dif-poisson-ball
+(a) 7.8 zones. (b) \qty{0.12}{mm}. (c) \qty{0.16}{mm}. Yes.
+:::
+
+::: solution exr:dif-poisson-ball
+(a) The ball has the radius $b = \qty{2.5}{mm}$, so $N_\mathrm{F} = (2.5 \times 10^{-3})^2/(532 \times 10^{-9} \times 1.5) = 7.8$.
+
+(b) The first dark ring lies at $0.38\lambda L/b = 0.38 \times 532 \times 10^{-9} \times 1.5/(2.5 \times 10^{-3}) = 1.2 \times 10^{-4}$ m, which is \qty{0.12}{mm}.
+
+(c) The zone at the rim has the width $\lambda L/(2b) = 532 \times 10^{-9} \times 1.5/(5.0 \times 10^{-3}) = 1.6 \times 10^{-4}$ m, which is \qty{0.16}{mm}. A ball from a bearing is round to about a micrometre, a hundred times better than this.
+:::
+
+::: answer exr:dif-edge-distance
+(a) \qty{0.49}{mm}. (b) \qty{8.3}{m}.
+:::
+
+::: solution exr:dif-edge-distance
+(a) The first fringe lies at $w_0 = -1.22$, so at $X = 1.22\sqrt{\lambda L/2}$. At \qty{0.50}{m}, $\sqrt{650 \times 10^{-9} \times 0.25} = \qty{0.403}{mm}$, and $X = \qty{0.49}{mm}$.
+
+(b) Solve $X = 1.22\sqrt{\lambda L/2}$ for $L$: $L = 2(X/1.22)^2/\lambda = 2 \times (1.64 \times 10^{-3})^2/(650 \times 10^{-9}) = \qty{8.3}{m}$. Four times the distance gives twice the width, so a large width needs a long room.
+:::
+
+## The lab
+
+::: answer exr:dif-lab-slit
+(a) \qty{13.0}{mm}. (b) \qty{7.7}{m}.
+:::
+
+::: solution exr:dif-lab-slit
+(a) The slope is $s = 2\lambda L/a = 2 \times 650 \times 10^{-9} \times 2.00/(0.20 \times 10^{-3}) = 1.30 \times 10^{-2}$ m, which is \qty{13.0}{mm}. It is half the slope of the slit of one sheet.
+
+(b) The tenth gaps lie $D_{10} = 20\lambda L/a$ apart. Solve for $L$: $L = 0.50 \times 0.20 \times 10^{-3}/(20 \times 650 \times 10^{-9}) = \qty{7.7}{m}$.
+:::
+
+::: answer exr:dif-lab-tan
+(b) Order 6.5 for the fibre and order 16 for the hair.
+:::
+
+::: solution exr:dif-lab-tan
+(a) Write $s = \sin\theta = m\lambda/a$. Then $\tan\theta = s/\sqrt{1 - s^2}$. For small $s$, $1/\sqrt{1 - s^2} \approx 1 + s^2/2$, so $y_m = L\tan\theta \approx L s(1 + s^2/2)$. The distance between the two sides is $D_m = 2y_m \approx (2\lambda L/a)\,m\,[1 + (m\lambda/a)^2/2]$.
+
+(b) The correction reaches 1 percent where $(m\lambda/a)^2/2 = 0.01$, so $m\lambda/a = 0.141$ and $m = 0.141a/\lambda$. For the fibre $m = 0.141 \times 30 \times 10^{-6}/(650 \times 10^{-9}) = 6.5$. For the hair $m = 16$.
+
+(c) The outer points lie a little above the straight line of the model. A line fitted to all ten points then has a slope that is too large, and @eq:dif-lab-width gives a width that is too small. For the hair of the lab the error is about 0.4 percent. For the thin fibre it is about 2.6 percent, so fit only the inner orders, or use $\tan\theta$ in the model.
+:::
+
+::: hint exr:dif-lab-tan
+Write $\tan\theta = \sin\theta/\cos\theta$, with $\cos\theta = \sqrt{1 - \sin^2\theta}$, and expand for small $\sin\theta$ as in @sec:dif-huygens-fresnel.
 :::
