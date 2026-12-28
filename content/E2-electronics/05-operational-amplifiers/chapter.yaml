@@ -1,5 +1,5 @@
 title: Operational amplifiers
-budget: 36
+budget: 46
 concepts: [operational-amplifier, golden-rules-of-op-amps, virtual-ground, inverting-amplifier, non-inverting-amplifier, voltage-follower, transimpedance-amplifier, op-amp-integrator, active-filter, gain-bandwidth-product, slew-rate]
 figures: [e2-05-opening, e2-05-predict, e2-05-model, e2-05-open-loop, e2-05-loop, e2-05-gain-vs-a, e2-05-rules, e2-05-inverting, e2-05-noninverting, e2-05-buffer, e2-05-single-supply, e2-05-inverting-wave, e2-05-summing, e2-05-difference, e2-05-tia-compare, e2-05-tia, e2-05-integrator, e2-05-integrator-wave, e2-05-differentiator, e2-05-active-filters, e2-05-filter-gain, e2-05-gbw, e2-05-slew, e2-05-ranges, e2-05-lab-setup, e2-05-lab-record]
 sims: []
