@@ -1,0 +1,12 @@
+key: dormand1980
+type: article
+authors: [John R. Dormand, Peter J. Prince]
+title: A family of embedded Runge-Kutta formulae
+journal: Journal of Computational and Applied Mathematics
+volume: 6
+number: 1
+year: 1980
+pages: "19-26"
+doi: 10.1016/0771-050X(80)90013-3
+open: false
+note: The embedded pair of orders 4 and 5 with seven slopes, of which the last is the first of the next step. F5 Chapter 6 cites it for the error estimate of library codes.

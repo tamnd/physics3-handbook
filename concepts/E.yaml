@@ -1176,6 +1176,90 @@
     vi: mô hình mạch thông số tập trung
   home: E2/02-signals-in-time-and-frequency/06-sig-lumped
   prerequisites: [electromagnetic-wave, frequency-response]
+- id: diode
+  term:
+    en: diode
+    vi: điốt
+  home: E2/03-diodes/01-dio-one-way
+  prerequisites: [ohms-law, load-line]
+- id: ideality-factor
+  term:
+    en: ideality factor
+    vi: hệ số lí tưởng
+  home: E2/03-diodes/02-dio-shockley
+  prerequisites: [diode]
+- id: rectifier
+  term:
+    en: rectifier
+    vi: mạch chỉnh lưu
+  home: E2/03-diodes/03-dio-rectifiers
+  prerequisites: [diode, rms-value, transformer]
+- id: ripple-voltage
+  term:
+    en: ripple voltage
+    vi: điện áp gợn sóng
+  home: E2/03-diodes/03-dio-rectifiers
+  prerequisites: [rectifier, capacitance]
+- id: switching-power-supply
+  term:
+    en: switching power supply
+    vi: nguồn xung
+  home: E2/03-diodes/04-dio-charger
+  prerequisites: [rectifier, transformer]
+- id: zener-diode
+  term:
+    en: Zener diode
+    vi: điốt Zener
+  home: E2/03-diodes/05-dio-zener-led
+  prerequisites: [diode]
+- id: light-emitting-diode
+  term:
+    en: light-emitting diode
+    vi: điốt phát quang
+  home: E2/03-diodes/05-dio-zener-led
+  prerequisites: [diode]
+- id: photodiode
+  term:
+    en: photodiode
+    vi: điốt quang
+  home: E2/03-diodes/05-dio-zener-led
+  prerequisites: [diode, nortons-theorem]
+- id: bipolar-junction-transistor
+  term:
+    en: bipolar transistor
+    vi: tranzito lưỡng cực
+  home: E2/04-transistors/01-trn-bjt
+  prerequisites: [diode]
+- id: current-gain
+  term:
+    en: current gain
+    vi: hệ số khuếch đại dòng điện
+  home: E2/04-transistors/01-trn-bjt
+  prerequisites: [bipolar-junction-transistor]
+- id: flyback-diode
+  term:
+    en: flyback diode
+    vi: điốt dập
+  home: E2/04-transistors/02-trn-switch
+  prerequisites: [diode, self-inductance]
+- id: field-effect-transistor
+  term:
+    en: field-effect transistor
+    vi: tranzito hiệu ứng trường
+  home: E2/04-transistors/03-trn-mosfet
+  prerequisites: [capacitor, semiconductor]
+- id: mosfet
+  term:
+    en: MOSFET
+    vi: MOSFET
+  home: E2/04-transistors/03-trn-mosfet
+  prerequisites: [field-effect-transistor]
+- id: threshold-voltage
+  term:
+    en: threshold voltage
+    vi: điện áp ngưỡng
+  home: E2/04-transistors/03-trn-mosfet
+  prerequisites: [mosfet]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -1790,13 +1874,13 @@
   term:
     en: "Babinet's principle"
     vi: nguyên lí Babinet
-  home: E3/10-diffraction
+  home: E3/10-diffraction/04-dif-babinet
   prerequisites: [fraunhofer-diffraction]
 - id: fresnel-diffraction
   term:
     en: Fresnel diffraction
     vi: nhiễu xạ Fresnel
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-number]
 - id: fresnel-zone
   term:
@@ -1804,7 +1888,7 @@
     vi: đới Fresnel
   forms:
     en: [Fresnel zones]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-diffraction]
 - id: zone-plate
   term:
@@ -1812,7 +1896,7 @@
     vi: bản đới Fresnel
   forms:
     en: [zone plates]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-zone]
 - id: spatial-frequency
   term:
@@ -1820,12 +1904,13 @@
     vi: tần số không gian
   forms:
     en: [spatial frequencies]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/01-fop-transform
   prerequisites: [wave-number, fourier-transform]
 - id: fourier-transform-by-a-lens
   term:
     en: Fourier transform by a lens
-  home: E3/11-fourier-optics
+    vi: phép biến đổi Fourier bằng thấu kính
+  home: E3/11-fourier-optics/02-fop-lens
   prerequisites: [fraunhofer-diffraction, focal-length]
 - id: fourier-plane
   term:
@@ -1850,7 +1935,7 @@
 - id: abbe-imaging-theory
   term:
     en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
   home: E3/11-fourier-optics
   prerequisites: [spatial-frequency, fourier-plane]
 - id: optical-transfer-function

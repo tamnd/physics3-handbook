@@ -4,7 +4,7 @@ years.
 The ship leaves at 0.8c, x = 0.8 ct, and its clock runs slow by gamma = 5/3, so its year k is the event
 (4k/3, 5k/3); dots for k = 1, 2, 3 with the readings. The signal leaves the Earth at ct = 1 along x = ct - 1 and meets
 the ship at (4, 5) (CT_MEET of _r1_05), when its clock reads 3. The answer runs back along x = 4 - (ct - 5) and
-reaches the Earth at ct = 9.
+reaches the Earth at ct = 9. The names of the axes carry their units.
 """
 
 from _r1_02 import gamma
@@ -29,8 +29,10 @@ ALT = ("A spacetime diagram of the frame of the Earth, with x across from 0 to 5
 
 @figure("r1-05-chase", size=(3.0, 3.4), alt=ALT)
 def chase(c):
-    c.view(-1.0, 6.6, -0.9, TOP + 0.6)
-    axes_st(c, -0.4, 5.7, -0.4, TOP)
+    c.view(-1.0, 9.2, -0.9, TOP + 0.6)
+    axes_st(c, -0.4, 5.7, -0.4, TOP, xname="", yname="")
+    c.text((5.95, 0.0), "$x$ (light years)", pos="right", gap=3)
+    c.text((0.0, TOP + 0.25), "$ct$ (years)", pos="right", gap=4)
     ticks_st(c, xs=(1, 2, 3, 4, 5), ys=(1, 2, 3, 4, 5, 6, 7, 8, 9))
     c.path([(0.0, 0.0), (0.0, TOP)], color="ink", width=style.CURVE)
     c.path([(0.0, 0.0), (B_SHIP * 7.0, 7.0)], color="accent", width=style.CURVE)

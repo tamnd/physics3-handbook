@@ -1,0 +1,101 @@
+# R1, chapter 5, fig:std-cone. The light cone of O with one direction of space, in metres, as panel (b) of
+# figs/R1/r1-05-cone.py and def:std-light-cone. The reader moves an event P = (x, ct); s^2 = c^2t^2 - x^2
+# (eq:std-interval) sorts it into the future, the past or the elsewhere of O, or onto the cone. For a timelike pair the
+# frame at |x/ct| finds O and P at one place, sqrt(s^2) metres of light time apart; for a spacelike pair the frame at
+# |ct/x| finds them at one time, sqrt(-s^2) metres apart. The start value is the event A of the figure, (1, 2), with
+# s^2 = 3 m^2, speed 0.5 and sqrt(3) = 1.73 m.
+inputs:
+  - key: x
+    label:
+      en: "Place of <var>P</var>, <var>x</var> (m)"
+      vi: "Vị trí của <var>P</var>, <var>x</var> (m)"
+    min: -4
+    max: 4
+    step: 0.5
+    start: 1
+  - key: ct
+    label:
+      en: "Time of <var>P</var>, <var>ct</var> (m)"
+      vi: "Thời điểm của <var>P</var>, <var>ct</var> (m)"
+    min: -4
+    max: 4
+    step: 0.5
+    start: 2
+readout:
+  - key: s2
+    label:
+      en: "Interval between <var>O</var> and <var>P</var>, <var>s</var>²"
+      vi: "Khoảng không thời gian giữa <var>O</var> và <var>P</var>, <var>s</var>²"
+    unit: "m²"
+    digits: 2
+  - key: speed
+    label:
+      en: "Speed of the frame that finds <var>O</var> and <var>P</var> at one place or at one time, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của hệ quy chiếu thấy <var>O</var> và <var>P</var> ở cùng một chỗ hoặc cùng một lúc, <var>v</var>/<var>c</var>"
+    unit: ""
+    digits: 2
+  - key: root
+    label:
+      en: "Time or distance between <var>O</var> and <var>P</var> in that frame, √|<var>s</var>²|"
+      vi: "Khoảng thời gian hoặc khoảng cách giữa <var>O</var> và <var>P</var> trong hệ quy chiếu đó, √|<var>s</var>²|"
+    unit: "m"
+    digits: 2
+say:
+  origin:
+    en: "P is the event O itself, and the interval is zero."
+    vi: "P chính là sự kiện O, và khoảng không thời gian bằng không."
+  lightf:
+    en: "P lies on the upper half of the light cone. A flash at O reaches P, and no frame finds the two at one place or at one time."
+    vi: "P nằm trên nửa trên của nón ánh sáng. Một lần lóe sáng tại O tới được P, và không hệ quy chiếu nào thấy hai sự kiện ở cùng một chỗ hay cùng một lúc."
+  lightp:
+    en: "P lies on the lower half of the light cone. A flash at P reaches O, and no frame finds the two at one place or at one time."
+    vi: "P nằm trên nửa dưới của nón ánh sáng. Một lần lóe sáng tại P tới được O, và không hệ quy chiếu nào thấy hai sự kiện ở cùng một chỗ hay cùng một lúc."
+  future:
+    en: "The interval is positive, so P is in the future of O. A frame at {speed}c from O toward P finds both at one place, {root} m of light time apart. Every frame finds P after O."
+    vi: "Khoảng không thời gian dương, nên P nằm trong tương lai của O. Một hệ quy chiếu chuyển động với tốc độ {speed}c từ O về phía P thấy hai sự kiện ở cùng một chỗ, cách nhau {root} m thời gian ánh sáng. Mọi hệ quy chiếu đều thấy P sau O."
+  future0:
+    en: "The interval is positive, so P is in the future of O. S itself finds both at one place, {root} m of light time apart. Every frame finds P after O."
+    vi: "Khoảng không thời gian dương, nên P nằm trong tương lai của O. Chính S thấy hai sự kiện ở cùng một chỗ, cách nhau {root} m thời gian ánh sáng. Mọi hệ quy chiếu đều thấy P sau O."
+  past:
+    en: "The interval is positive, so P is in the past of O. A frame at {speed}c from P toward O finds both at one place, {root} m of light time apart. Every frame finds P before O."
+    vi: "Khoảng không thời gian dương, nên P nằm trong quá khứ của O. Một hệ quy chiếu chuyển động với tốc độ {speed}c từ P về phía O thấy hai sự kiện ở cùng một chỗ, cách nhau {root} m thời gian ánh sáng. Mọi hệ quy chiếu đều thấy P trước O."
+  past0:
+    en: "The interval is positive, so P is in the past of O. S itself finds both at one place, {root} m of light time apart. Every frame finds P before O."
+    vi: "Khoảng không thời gian dương, nên P nằm trong quá khứ của O. Chính S thấy hai sự kiện ở cùng một chỗ, cách nhau {root} m thời gian ánh sáng. Mọi hệ quy chiếu đều thấy P trước O."
+  else:
+    en: "The interval is negative, so P is in the elsewhere of O. A frame at {speed}c finds both at one time, {root} m apart. Frames that move faster in the same direction find them in the other order."
+    vi: "Khoảng không thời gian âm, nên P nằm trong nơi khác của O. Một hệ quy chiếu chuyển động với tốc độ {speed}c thấy hai sự kiện cùng một lúc, cách nhau {root} m. Các hệ quy chiếu chuyển động nhanh hơn theo cùng chiều thấy chúng theo thứ tự ngược lại."
+  else0:
+    en: "The interval is negative, so P is in the elsewhere of O. S itself finds both at one time, {root} m apart. Frames that move one way find P first, and frames that move the other way find O first."
+    vi: "Khoảng không thời gian âm, nên P nằm trong nơi khác của O. Chính S thấy hai sự kiện cùng một lúc, cách nhau {root} m. Các hệ quy chiếu chuyển động theo một chiều thấy P trước, còn các hệ quy chiếu chuyển động theo chiều kia thấy O trước."
+checks:
+  # the event A of fig:std-cone: s^2 = 3 m^2, at one place in the frame at 0.5c, 1.73 m of light time apart
+  - in: {}
+    out: {s2: 3, root: 1.7320508075688772, speed: 0.5, say: future}
+  # the event B of fig:std-cone: s^2 = -3 m^2, at once in the frame at 0.5c, 1.73 m apart
+  - in: {x: 2, ct: 1}
+    out: {s2: -3, root: 1.7320508075688772, speed: 0.5, say: else}
+  # the origin
+  - in: {x: 0, ct: 0}
+    out: {s2: 0, root: 0, speed: 0, say: origin}
+  # on the cone, above and below
+  - in: {x: 2, ct: 2}
+    out: {s2: 0, root: 0, speed: 1, say: lightf}
+  - in: {x: -2, ct: -2}
+    out: {s2: 0, root: 0, speed: 1, say: lightp}
+  # on the ct axis: at one place in S
+  - in: {x: 0, ct: 3}
+    out: {s2: 9, root: 3, speed: 0, say: future0}
+  - in: {x: 0, ct: -3}
+    out: {s2: 9, root: 3, speed: 0, say: past0}
+  # on the x axis: at one time in S
+  - in: {x: -3, ct: 0}
+    out: {s2: -9, root: 3, speed: 0, say: else0}
+  # the corners of the sliders: on the cone
+  - in: {x: -4, ct: -4}
+    out: {s2: 0, root: 0, speed: 1, say: lightp}
+  - in: {x: 4, ct: 4}
+    out: {s2: 0, root: 0, speed: 1, say: lightf}
+  # the past, at 0.5c from P toward O
+  - in: {x: -2, ct: -4}
+    out: {s2: 12, root: 3.4641016151377544, speed: 0.5, say: past}

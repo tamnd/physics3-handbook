@@ -1,0 +1,10 @@
+# The labels of figs/F6/f6-03-nist-digits.py in Vietnamese.
+'$\text{digits}$': '$\text{chữ số}$'
+'Misra1a, start 1': 'Misra1a, xuất phát 1'
+'Misra1a, start 2': 'Misra1a, xuất phát 2'
+'Thurber, start 1': 'Thurber, xuất phát 1'
+'Thurber, start 2': 'Thurber, xuất phát 2'
+'MGH09, start 1': 'MGH09, xuất phát 1'
+'MGH09, start 2': 'MGH09, xuất phát 2'
+'false minimum': 'cực tiểu giả'
+'A chart with six rows, from the top: Misra1a from starts 1 and 2, Thurber from starts 1 and 2, MGH09 from starts 1 and 2. Across, the number of digits from 0 to 11. In every row a filled dot for LM sits between 7 and 10 digits. Hollow dots for Gauss-Newton sit at 10.5 and 11 for Misra1a and at 8.5 for Thurber from start 2. Crosses at 0 mark Thurber from start 1 and MGH09 from start 1, where Gauss-Newton failed, and a hollow dot at 0 marks MGH09 from start 2, labelled false minimum.': 'M'

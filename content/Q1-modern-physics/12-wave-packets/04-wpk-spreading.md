@@ -22,7 +22,7 @@ M2 found the same law for any packet whose $\omega(k)$ bends (@eq:dsp-packet-wid
 
 The packet in @fig:wpk-spreading starts at rest, with $k_0 = 0$. It stays centred and widens. By $t = 3\tau$ it is $\sqrt{10} = 3.16$ times wider and lower by the same factor, since its area stays 1.
 
-::: figure fig:wpk-spreading {fig=q1-12-spreading width=1 alt="A graph of the probability density against the position in units of the starting width, from minus 10 to 10. Five bell-shaped curves are centred at 0: a tall narrow one labelled 0, then lower and wider ones labelled tau, 2 tau, 3 tau and 4 tau. The last is low and wide, reaching past 8 on each side."}
+::: figure fig:wpk-spreading {fig=q1-12-spreading width=1 interactive=wpk-spread alt="A graph of the probability density against the position in units of the starting width, from minus 10 to 10. Five bell-shaped curves are centred at 0: a tall narrow one labelled 0, then lower and wider ones labelled tau, 2 tau, 3 tau and 4 tau. The last is low and wide, reaching past 8 on each side."}
 A free Gaussian packet that starts at rest with the width $\sigma_0$, drawn at the times 0, $\tau$, $2\tau$, $3\tau$ and $4\tau$, with $\tau = 2m\sigma_0^2/\hbar$. The width grows as $\sigma_0\sqrt{1 + (t/\tau)^2}$, and the height falls in the same ratio, so the area under each curve is 1.
 :::
 

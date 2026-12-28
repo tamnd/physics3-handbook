@@ -1,0 +1,77 @@
+# R1, chapter 5, fig:std-order. The order of two pairs of events in a frame S' at beta c, as figs/R1/r1-05-order.py
+# and der:std-order, in years and light years. O is the departure, E = (5, 3) the explosion of ex:std-star (spacelike
+# to O) and L = (3, 5) an event in the future of O (timelike to O). By eq:lrt-boost, ct'_E = gamma (3 - 5 beta) changes
+# sign at beta = 0.6, while ct'_L = gamma (5 - 3 beta) stays positive for every |beta| < 1. The start value is the ship
+# of ex:std-star, 0.8c, where ct'_E = -5/3 and x'_E = 13/3.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of S′, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của S′, <var>v</var>/<var>c</var>"
+    min: -0.9
+    max: 0.9
+    step: 0.05
+    start: 0.8
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: ctpE
+    label:
+      en: "Time of <var>E</var> in S′, <var>ct</var>′ (years)"
+      vi: "Thời điểm của <var>E</var> trong S′, <var>ct</var>′ (năm)"
+    unit: ""
+    digits: 2
+  - key: xpE
+    label:
+      en: "Place of <var>E</var> in S′, <var>x</var>′ (light years)"
+      vi: "Vị trí của <var>E</var> trong S′, <var>x</var>′ (năm ánh sáng)"
+    unit: ""
+    digits: 2
+  - key: ctpL
+    label:
+      en: "Time of <var>L</var> in S′, <var>ct</var>′ (years)"
+      vi: "Thời điểm của <var>L</var> trong S′, <var>ct</var>′ (năm)"
+    unit: ""
+    digits: 2
+  - key: xpL
+    label:
+      en: "Place of <var>L</var> in S′, <var>x</var>′ (light years)"
+      vi: "Vị trí của <var>L</var> trong S′, <var>x</var>′ (năm ánh sáng)"
+    unit: ""
+    digits: 2
+  - key: gapE
+    label:
+      en: "Time between <var>O</var> and <var>E</var> in S′ (years)"
+      vi: "Khoảng thời gian giữa <var>O</var> và <var>E</var> trong S′ (năm)"
+    unit: ""
+    digits: 2
+say:
+  after:
+    en: "E lies above the x′ axis of S′, so in S′ the explosion E comes {gapE} years after the departure O. L comes {ctpL} years after O."
+    vi: "E nằm phía trên trục x′ của S′, nên trong S′ vụ nổ E xảy ra {gapE} năm sau chuyến khởi hành O. L xảy ra {ctpL} năm sau O."
+  once:
+    en: "At 0.6c the x′ axis passes through E, so E happens at the same moment as O. L comes {ctpL} years after O."
+    vi: "Ở 0,6c trục x′ đi qua E, nên E xảy ra cùng lúc với O. L xảy ra {ctpL} năm sau O."
+  before:
+    en: "E lies below the x′ axis of S′, so in S′ the explosion E comes {gapE} years before the departure O. L still comes {ctpL} years after O, as in every frame."
+    vi: "E nằm phía dưới trục x′ của S′, nên trong S′ vụ nổ E xảy ra {gapE} năm trước chuyến khởi hành O. L vẫn xảy ra {ctpL} năm sau O, như trong mọi hệ quy chiếu."
+checks:
+  # ex:std-star: the ship at 0.8c; ct'_E = -5/3, x'_E = 13/3, ct'_L = 13/3
+  - in: {}
+    out: {gamma: 1.666666666666667, ctpE: -1.666666666666667, xpE: 4.333333333333334, ctpL: 4.333333333333334, xpL: -1.666666666666667, gapE: 1.666666666666667, say: before}
+  # at rest: the frame of the Earth
+  - in: {beta: 0}
+    out: {gamma: 1, ctpE: 3, xpE: 5, ctpL: 5, xpL: 3, gapE: 3, say: after}
+  # the frame of fig:std-order in which E and O happen at once
+  - in: {beta: 0.6}
+    out: {gamma: 1.25, ctpE: 0, xpE: 4, ctpL: 4, xpL: 0, gapE: 0, say: once}
+  # the low end of the speed: E after O
+  - in: {beta: -0.9}
+    out: {gamma: 2.294157338705618, ctpE: 17.206180040292136, xpE: 17.66501150803326, ctpL: 17.66501150803326, xpL: 17.206180040292136, gapE: 17.206180040292136, say: after}
+  # the high end of the speed: E before O, L still after
+  - in: {beta: 0.9}
+    out: {gamma: 2.294157338705618, ctpE: -3.4412360080584268, xpE: 5.276561879022921, ctpL: 5.276561879022921, xpL: -3.4412360080584268, gapE: 3.4412360080584268, say: before}

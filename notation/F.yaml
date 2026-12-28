@@ -1710,6 +1710,36 @@ symbols:
     concept: ""
     volume: F6/02-likelihood
     local: true
+  - latex: 's'
+    macro: ""
+    meaning: 'the fraction of the events that belong to the peak'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'A(M)'
+    macro: ""
+    meaning: 'the area of the Gaussian peak that lies inside the range of the fit'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: '\hat\sigma'
+    macro: ""
+    meaning: 'the uncertainty of $\hat\theta$ from the curvature of $\ln L$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'the decay rate, $1/\tau$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'I(\theta)'
+    macro: ""
+    meaning: 'the Fisher information, the mean curvature of $\ln L$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
   - latex: '\mathbf{p}_i'
     macro: ""
     meaning: 'the momentum of lepton $i$, as $pc$'
@@ -1739,4 +1769,70 @@ symbols:
     meaning: 'the robust standard deviation'
     concept: ""
     volume: F6/01-probability-for-data
+    local: true
+  - latex: 'g(x; \theta)'
+    macro: ""
+    meaning: 'the model, with the parameters $\theta$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'r_i'
+    macro: ""
+    meaning: 'the scaled residual $(y_i - g(x_i; \theta))/u_i$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: 'the frequency of the drive'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'f_0'
+    macro: ""
+    meaning: 'the centre of a resonance'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'H'
+    macro: ""
+    meaning: 'the height of a resonance'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\mathsf{J}'
+    macro: ""
+    meaning: 'the Jacobian, $J_{ij} = (1/u_i)\, \partial g(x_i; \theta)/\partial \theta_j$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\delta'
+    macro: ""
+    meaning: 'the step of the parameters'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'the damping of the Levenberg-Marquardt method'
+    concept: levenberg-marquardt-method
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: '\mathsf{H}'
+    macro: ""
+    meaning: 'the matrix of second derivatives of $-\ln L$ at its minimum'
+    concept: curvature-covariance
+    volume: F6/03-fitting-nonlinear-models
+    local: false
+  - latex: '\mathsf{V}'
+    macro: ""
+    meaning: 'the uncertainty matrix of the fitted parameters'
+    concept: curvature-covariance
+    volume: F6/03-fitting-nonlinear-models
+    local: true
+  - latex: 'Q'
+    macro: ""
+    meaning: 'the quality factor $f_0/\Gamma$'
+    concept: ""
+    volume: F6/03-fitting-nonlinear-models
     local: true

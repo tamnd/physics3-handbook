@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/12-wave-packets/exercises.md
-source_hash: "d306c010"
+source_hash: "3e09d3c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,4 +62,46 @@ Một electron $\qty{100}{eV}$ bắt đầu trong một bó sóng Gauss với $\
 
 ::: exercise exr:wpk-best-width (Độ rộng ban đầu tốt nhất) {level=3 kind=derivation}
 Một hạt tự do khối lượng $m$ phải được tìm thấy trong một độ rộng nhỏ nhất có thể sau một khoảng thời gian cố định $T$. (a) Tìm độ rộng ban đầu $\sigma_0$ của bó sóng Gauss làm cho $\sigma(T)$ nhỏ nhất, và chứng minh rằng khi đó $\sigma(T) = \sqrt{2}\,\sigma_0$. (b) Tìm $\sigma_0$ và $\sigma(T)$ cho một electron với $T = \qty{1.0}{ns}$. (c) Tìm chúng cho một hạt bụi $\qty{1.0e-15}{kg}$ với $T = \qty{1.0}{s}$.
+:::
+
+## Ước lượng bằng hệ thức bất định
+
+::: exercise exr:wpk-muonic (Nguyên tử hiđrô với một muon) {level=1 kind=estimation}
+Muon có điện tích như electron và năng lượng nghỉ $\qty{105.66}{MeV}$, gấp 207 lần năng lượng nghỉ của electron. Trong nguyên tử hiđrô muon, nó thế chỗ electron. (a) Dùng @eq:wpk-h-radius để ước lượng bán kính và năng lượng của trạng thái cơ bản, coi proton đứng yên. (b) So sánh bán kính ấy với bán kính của proton, $\qty{0.84}{fm}$.
+:::
+
+::: exercise exr:wpk-lyman-width (Độ rộng của vạch Lyman alpha) {level=2 kind=computation}
+Mức 2p của nguyên tử hiđrô phân rã về 1s với tốc độ $A = \qty{6.265e8}{s^{-1}}$ và phát ra ánh sáng $\qty{121.567}{nm}$ [@kramida2026]. (a) Tìm thời gian sống. (b) Tìm độ rộng tự nhiên theo tần số và theo năng lượng. (c) Tìm độ rộng tự nhiên theo bước sóng. (d) Dùng @eq:bhr-doppler-width với $m_\mathrm{a}c^2 = \qty{938.8}{MeV}$, tìm độ rộng Doppler của vạch phát ra từ một chất khí gồm các nguyên tử hiđrô ở $\qty{300}{K}$, rồi so sánh hai độ rộng.
+:::
+
+::: exercise exr:wpk-bouncing (Một neutron trên một tấm gương) {level=3 kind=estimation}
+Một neutron chậm rơi xuống một tấm gương phẳng nằm ngang và bị gương phản xạ. Một neutron cổ điển có thể nằm yên trên gương mà không có năng lượng nào. (a) Ước lượng độ cao $z$ của trạng thái thấp nhất và năng lượng của nó từ giá trị nhỏ nhất của $mgz + \hbar^2/(2mz^2)$. (b) Q2 giải chính xác bài toán này và tìm được năng lượng thấp nhất $\qty{1.41}{peV}$. Hãy so sánh. (c) Tìm độ cao mà tại đó một neutron cổ điển có đúng năng lượng ấy sẽ quay đầu.
+:::
+
+## Neutron của Shull đi qua một khe
+
+::: exercise exr:wpk-cold-slit (Neutron lạnh qua một khe rộng) {level=1 kind=computation}
+Các neutron có $\lambda = \qty{2.0}{nm}$ đi qua một khe rộng $\qty{0.10}{mm}$. (a) Tìm góc của những chỗ tối đầu tiên, theo radian và theo giây cung. (b) Tìm khoảng cách giữa hai chỗ tối đầu tiên ở sau khe $\qty{5.0}{m}$. (c) Tìm bề rộng toàn phần ở nửa chiều cao của đỉnh trung tâm tại đó, theo @eq:wpk-slit-width.
+:::
+
+::: exercise exr:wpk-shull-momentum (Sau khe hẹp nhất của Shull) {level=2 kind=computation}
+Các neutron có $\lambda = \qty{0.443}{nm}$ đi qua một khe rộng $\qty{4.1}{\micro m}$. (a) Tìm động lượng và tốc độ của chúng. (b) Tìm bề rộng toàn phần $\Delta\theta$ ở nửa chiều cao của đỉnh trung tâm, theo radian và theo giây cung. (c) Tìm bề rộng toàn phần ở nửa chiều cao của tốc độ theo phương ngang. (d) Tìm $a\,\Delta p_y/h$. (e) Ở sau khe $\qty{2.0}{m}$, hai điểm nửa chiều cao cách nhau bao xa?
+:::
+
+::: exercise exr:wpk-half-width (Hệ số 0,886) {level=3 kind=derivation}
+(a) Chứng minh rằng nửa chiều cao của @eq:wpk-slit-pattern nằm ở chỗ $\sin u/u = 1/\sqrt{2}$. (b) Tìm giá trị $u$ này với bốn chữ số. (c) Chứng minh rằng bề rộng toàn phần ở nửa chiều cao là $\Delta\theta = 0{,}886\,\lambda/a$. (d) Bề rộng này bằng bao nhiêu phần khoảng cách giữa hai điểm không đầu tiên?
+:::
+
+## Thí nghiệm: xung âm ngắn và khe hẹp
+
+::: exercise exr:wpk-burst-40 (Một xung dài 40 ms) {level=1 kind=computation}
+Một xung $\qty{1000}{Hz}$ kéo dài $\qty{40}{ms}$. (a) Nó chứa bao nhiêu chu kì? (b) Tìm tần số của các điểm không đầu tiên trong phổ của nó. (c) Tìm bề rộng toàn phần ở nửa chiều cao của phổ.
+:::
+
+::: exercise exr:wpk-lab-lambda (Bước sóng từ một khe) {level=2 kind=data}
+Với khe một tờ trong @tbl:wpk-lab-slits, lấy $D_3 = (75 \pm 1)\ \mathrm{mm}$, $a = (0{,}100 \pm 0{,}005)\ \mathrm{mm}$ và $L = (2{,}00 \pm 0{,}01)\ \mathrm{m}$, là ba phép đo riêng rẽ. (a) Tìm $\lambda$ từ @eq:wpk-lab-d3. (b) Tìm sai số của nó. (c) So sánh với nhãn, $(650 \pm 10)\ \mathrm{nm}$. (d) Sai số nào lớn nhất, và làm thế nào để giảm nó?
+:::
+
+::: exercise exr:wpk-gauss-burst (Một xung có đường bao Gauss) {level=3 kind=derivation}
+Công suất của một xung tăng rồi giảm theo thời gian dạng hàm Gauss với độ lệch chuẩn $\sigma_t$. Khi đó phổ công suất của nó là một hàm Gauss với $\sigma_f = 1/(4\pi\sigma_t)$ (@sec:fou-bound). (a) Chứng minh rằng tích của các bề rộng toàn phần ở nửa chiều cao của công suất theo thời gian và theo tần số là $2\ln 2/\pi = 0{,}441$. (b) Một xung chữ nhật dài $T$ có công suất rộng $T$ theo thời gian. So sánh tích của nó với tích ở câu (a). (c) Vì sao tích của hàm Gauss nhỏ hơn?
 :::

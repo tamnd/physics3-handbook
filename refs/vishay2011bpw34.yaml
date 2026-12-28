@@ -1,0 +1,12 @@
+key: vishay2011bpw34
+type: report
+authors: [Vishay]
+last_names: [Vishay]
+title: "BPW34, BPW34S: silicon PIN photodiode, data sheet"
+publisher: Vishay Semiconductors
+year: 2011
+number: document 81521, rev. 2.1
+url: "https://www.vishay.com/docs/81521/bpw34.pdf"
+accessed: 2026-12-28
+open: true
+note: "The data sheet of the BPW34 silicon photodiode: a sensitive area of 7.5 square millimetres, a reverse voltage of at most 60 V, a dark current of 2 nA at 10 V, a capacitance of 70 pF at 0 V and 25 pF at 3 V, a reverse light current of 75 microamperes at 1 klx of the standard illuminant A and 5 V, a short-circuit current of 47 microamperes and an open-circuit voltage of 350 mV at 1 mW for each square centimetre of light at 950 nm, a peak sensitivity at 900 nm over a range from 430 nm to 1100 nm, and rise and fall times of 100 ns. Its curves show the current in proportion to the illuminance from 10 lx to 10 klx, and nearly independent of the reverse voltage. E2 Chapter 3 uses it as a current source of light."

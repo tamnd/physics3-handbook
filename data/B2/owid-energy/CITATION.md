@@ -1,0 +1,7 @@
+# How to cite the data
+
+Energy supply by physical energy content: H. Ritchie, P. Rosado and M. Roser, "Energy", Our World in Data, data set owid_energy of the OWID catalog, https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv, read on 28 December 2026. The change of method is described in H. Ritchie and P. Rosado, "How primary energy is measured has changed across our charts", Our World in Data, 7 August 2026, https://ourworldindata.org/primary-energy-measurement-change. Cite with it the primary source: Energy Institute, Statistical Review of World Energy 2026, 75th edition, https://www.energyinst.org/statistical-review, and for electricity Ember, Yearly Electricity Data, https://ember-energy.org/data/yearly-electricity-data/.
+
+Energy by the substitution method: H. Ritchie, P. Rosado and M. Roser, "Energy", Our World in Data, file owid-energy-data.csv of the repository https://github.com/owid/energy-data at commit e7897aed55b514b8d16e0a3d8f1518789ac3de31 (27 April 2026), read on 28 December 2026. It is the last substitution count of Our World in Data; its primary source is the Statistical Review of World Energy 2025, 74th edition, of the Energy Institute.
+
+In the book: `refs/owid2026energy.yaml`, `refs/owid2026method.yaml`, `refs/ei2025.yaml` and `refs/ei2026.yaml`. Used in B2, Chapter 1: the energy and the electricity of one person in 2025 across countries and since 1965 (Section 2); the two ways of counting the electricity of wind, sun, water and nuclear, and the shares of Vietnam in 2024 by each (Section 3).

@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-06-stiff.py in Vietnamese.
+'$t\;(\mathrm{ms})$': '$t\;(\mathrm{ms})$'
+'$t\;(\mathrm{min})$': '$t\;(\mathrm{min})$'
+'(a)~Euler''s method': '(a)~phương pháp Euler'
+'(b)~implicit Euler': '(b)~Euler ẩn'
+'$h = 0.48\ \mathrm{ms}$': '$h = 0{,}48\ \mathrm{ms}$'
+'$h = 0.46\ \mathrm{ms}$': '$h = 0{,}46\ \mathrm{ms}$'
+'exact': 'chính xác'
+'Two panels. Left: the ratio N Po over P from -8 to 10 against the time in ms from 0 to 30. Two zigzag lines start at 0. The accent one, labelled h = 0.46 ms, jumps between about 0 and 2 and settles at 1 within about 15 ms. The black one, labelled h = 0.48 ms, swings round 1 with growing size, to about -7 and 9 at 29 ms. Right: N Bi from 0 to 1 against the time in minutes from 0 to 60. A black curve, labelled exact, falls from 1 to about 0.12. Six accent dots joined by a dashed line, labelled 600 s, lie above it, at 10 minute spacing, and end near 0.17.': 'Hai hình. Bên trái: tỉ số N Po trên P từ -8 đến 10 theo thời gian tính bằng ms từ 0 đến 30. Hai đường gấp khúc xuất phát từ 0. Đường màu nhấn, có nhãn h = 0,46 ms, nhảy qua lại giữa khoảng 0 và 2 rồi lắng về 1 trong khoảng 15 ms. Đường màu đen, có nhãn h = 0,48 ms, dao động quanh 1 với biên độ ngày càng lớn, tới khoảng -7 và 9 ở 29 ms. Bên phải: N Bi từ 0 đến 1 theo thời gian tính bằng phút từ 0 đến 60. Một đường cong màu đen, có nhãn chính xác, giảm từ 1 xuống khoảng 0,12. Sáu chấm màu nhấn nối với nhau bằng một đường nét đứt, có nhãn 600 s, nằm phía trên nó, cách nhau 10 phút, và kết thúc gần 0,17.'

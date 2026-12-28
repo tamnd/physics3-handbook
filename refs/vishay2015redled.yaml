@@ -1,0 +1,12 @@
+key: vishay2015redled
+type: report
+authors: [Vishay]
+last_names: [Vishay]
+title: "TLDR5800: high intensity LED, 5 mm clear package, data sheet"
+publisher: Vishay Semiconductors
+year: 2015
+number: document 83004, rev. 1.9
+url: "https://www.vishay.com/docs/83004/tldr5800.pdf"
+accessed: 2026-12-28
+open: true
+note: "The data sheet of the TLDR5800, a red LED of GaAlAs on GaAs: a dominant wavelength of 648 nm and a peak at 650 nm, a forward voltage of 1.8 V typical and 2.2 V at most at 20 mA, a luminous intensity of 2500 mcd typical at 20 mA, a forward current of at most 50 mA, a reverse voltage of at most 6 V and a power of at most 100 mW. Its curve of the forward current against the voltage passes 1 mA near 1.65 V. E2 Chapter 3 chooses its series resistor and measures its curve."

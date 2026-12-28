@@ -1,0 +1,79 @@
+# F6, chapter 2, fig:lik-curve (sec:lik-intervals). The likelihood of a lifetime from n decay times. The reader sets
+# the number n of times and the number of the sample. Sample 1 starts with the 20 times of the table of
+# sec:lik-maximum; the other times are drawn from the exponential density of mean 2.197 us. The graph is
+# ln L(tau) - ln L(tau_hat) = -n (ln(tau/tau_hat) + tau_hat/tau - 1), with the interval where it lies above -1/2
+# shaded. The start, 20 times of sample 1, is the still figs/F6/f6-02-lik-curve.py: tau_hat = 2.25 us, interval
+# 1.81 to 2.84 us, as Interval in examples/F6/likelihood gives for the unrounded times.
+inputs:
+  - key: n
+    label:
+      en: "Number of decay times, <var>n</var>"
+      vi: "Số thời gian phân rã, <var>n</var>"
+    min: 1
+    max: 200
+    step: 1
+    start: 20
+  - key: s
+    label:
+      en: "Sample"
+      vi: "Mẫu"
+    min: 1
+    max: 50
+    step: 1
+    start: 1
+readout:
+  - key: tau
+    label:
+      en: "Estimate, mean time <var>τ̂</var>"
+      vi: "Ước lượng, thời gian trung bình <var>τ̂</var>"
+    unit: "µs"
+    digits: 3
+  - key: lo
+    label:
+      en: "Lower end of the interval"
+      vi: "Đầu dưới của khoảng"
+    unit: "µs"
+    digits: 3
+  - key: hi
+    label:
+      en: "Upper end of the interval"
+      vi: "Đầu trên của khoảng"
+    unit: "µs"
+    digits: 3
+  - key: width
+    label:
+      en: "Width of the interval"
+      vi: "Độ rộng của khoảng"
+    unit: "µs"
+    digits: 3
+say:
+  in:
+    en: "The interval from {lo} to {hi} µs holds the true lifetime, 2.197 µs. About two samples in three do this."
+    vi: "Khoảng từ {lo} đến {hi} µs chứa thời gian sống thật, 2,197 µs. Cứ khoảng ba mẫu thì hai mẫu làm được như vậy."
+  out:
+    en: "This sample misses: the interval from {lo} to {hi} µs leaves out the true lifetime, 2.197 µs. About one sample in three does this."
+    vi: "Mẫu này trượt: khoảng từ {lo} đến {hi} µs bỏ sót thời gian sống thật, 2,197 µs. Cứ khoảng ba mẫu thì một mẫu như vậy."
+# The values, from node on server3 with the model of figure.js: tau_hat is the mean time, and the ends are tau_hat
+# times the two roots of ln x + 1/x - 1 = 1/(2n). Of the 50 samples of 20 times, 18 miss the true lifetime.
+checks:
+  # the start: the 20 times of the table, the still
+  - in: {}
+    out: {tau: 2.25, lo: 1.8136752474327495, hi: 2.8382574583688145, width: 1.024582210936065, say: in}
+  # the first five times of the table: a long time, 7.49 us, pulls the mean up and the interval misses
+  - in: {n: 5}
+    out: {tau: 3.428, lo: 2.260883891620528, hi: 5.557565590488993, say: out}
+  # one time: the interval is lopsided, 1.8 us below and 7.2 us above
+  - in: {n: 1}
+    out: {tau: 3.11, lo: 1.3190952068906816, hi: 10.307926511610518, say: in}
+  # more times: the interval shrinks as 1/sqrt(n)
+  - in: {n: 80}
+    out: {tau: 2.3845244452623886, lo: 2.1366547367466353, hi: 2.6722634460654837, width: 0.5356087093188484, say: in}
+  - in: {n: 200}
+    out: {tau: 2.1874048808628404, width: 0.30990486658722016, say: in}
+  # other samples of 20 times
+  - in: {s: 2}
+    out: {tau: 2.0868486302089906, lo: 1.682162535888438, hi: 2.632450528523294, say: in}
+  - in: {s: 3}
+    out: {tau: 1.6440523379295733, lo: 1.3252342359052485, hi: 2.0738861378121323, say: out}
+  - in: {s: 7}
+    out: {tau: 1.96823562626929, width: 0.8962752042693867, say: in}

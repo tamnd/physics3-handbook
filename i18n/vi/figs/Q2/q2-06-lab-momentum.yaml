@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-06-lab-momentum.py in Vietnamese.
+'$0.05$': '$0{,}05$'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.5$': '$0{,}5$'
+'width of the slit in micrometres': 'bề rộng của khe, tính bằng micrômét'
+'A plot with equal factors on both axes. Across: the slit from 0.05 to 2 micrometres. Up: the spread of the momentum from 0.2 to 20 in units of 10 to the minus 27 kilogram metres per second. A straight line falls from 13 to 0.33. Five filled dots start on the line at the left and lie more and more above it on the right. Five open dots lie close to the line.': 'Một đồ thị mà trên cả hai trục mỗi bước là nhân lên một số lần như nhau. Trục ngang: bề rộng của khe từ 0,05 đến 2 micrômét. Trục đứng: độ tản của động lượng từ 0,2 đến 20, theo đơn vị 10 mũ trừ 27 kilôgam mét trên giây. Một đường thẳng hạ từ 13 xuống 0,33. Năm chấm đặc bắt đầu ở trên đường thẳng tại phía trái, rồi càng sang phải càng nằm cao hơn nó. Năm chấm rỗng nằm gần đường thẳng.'
