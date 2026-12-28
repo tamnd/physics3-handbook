@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.26pt" height="147.51pt" viewBox="0 0 375.26 147.51">
-<!-- figure f6-03-lm-lambda from figs/F6/f6-03-lm-lambda.py, function lmlambda; no label -->
-<metadata id="m3-figure">{"name": "f6-03-lm-lambda", "source": "figs/F6/f6-03-lm-lambda.py", "function": "lmlambda", "labels": [], "sha256": "9052a78326cfd2abfc7e66603319d30291db7e48cc638011e85aa76befd4d1a2", "alt": "Two graphs. (a) The damping lambda, on a logarithmic axis from 10^-7 to 10, against the trial number from 1 to 10: three hollow dots climb from 0.001 to 0.1, then filled dots go from 1 at trial 4 down by a factor of ten at each trial to 10^-6 at trial 10. (b) The chi-square, on a logarithmic axis from 10 to 3000, against the step from 0 to 7: it falls from about 2000 to 1300 and 860, then drops to 35 at step 3 and stays at 33 after that."}</metadata>
+<!-- figure f6-03-lm-lambda from figs/F6/f6-03-lm-lambda.py, function lmlambda; fig:nlf-lm-lambda -->
+<metadata id="m3-figure">{"name": "f6-03-lm-lambda", "source": "figs/F6/f6-03-lm-lambda.py", "function": "lmlambda", "labels": ["fig:nlf-lm-lambda"], "sha256": "9052a78326cfd2abfc7e66603319d30291db7e48cc638011e85aa76befd4d1a2", "alt": "Two graphs. (a) The damping lambda, on a logarithmic axis from 10^-7 to 10, against the trial number from 1 to 10: three hollow dots climb from 0.001 to 0.1, then filled dots go from 1 at trial 4 down by a factor of ten at each trial to 10^-6 at trial 10. (b) The chi-square, on a logarithmic axis from 10 to 3000, against the step from 0 to 7: it falls from about 2000 to 1300 and 860, then drops to 35 at step 3 and stays at 33 after that."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

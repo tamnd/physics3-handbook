@@ -3,5 +3,3 @@
 '(b)~resonance': '(b)~cộng hưởng'
 '(c)~damped sine': '(c)~hàm sin tắt dần'
 'Three small graphs. (a) Three falling curves that start at 1 at time zero: the solid one halves in about half a second, a dashed one falls twice as fast and a dotted one twice as slowly. (b) Three peaks centred at 880 Hz, all of height 1: a solid one of middle width, a narrow dashed one and a wide dotted one. (c) Two waves inside the same shrinking envelope, from 0 to 2 s: they start together and drift apart until one is high where the other is low.': 'Ba đồ thị nhỏ. (a) Ba đường cong đi xuống, bắt đầu ở 1 tại thời điểm không: đường liền giảm còn một nửa sau khoảng nửa giây, một đường nét đứt giảm nhanh gấp đôi và một đường chấm chấm giảm chậm gấp đôi. (b) Ba đỉnh có tâm ở 880 Hz, cùng cao 1: một đỉnh liền có độ rộng vừa, một đỉnh nét đứt hẹp và một đỉnh chấm chấm rộng. (c) Hai sóng nằm trong cùng một đường bao co dần, từ 0 đến 2 s: chúng bắt đầu cùng nhau rồi lệch dần cho tới khi sóng này ở cao thì sóng kia ở thấp.'
-'$t\;(\mathrm{\text{s}})$': '$t\;(\mathrm{\text{s}})$'
-'$f\;(\mathrm{\text{Hz}})$': '$f\;(\mathrm{\text{Hz}})$'

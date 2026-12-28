@@ -74,7 +74,7 @@ title: Solutions
 
 (b) The next steps give $\tau_2 = 0.81345$ s and $\tau_3 = 0.81355$ s. The distances from the minimum, 0.81355 s, are 0.019, 0.0001 and 0.0000004. Each step shrinks the distance by a factor of about 200, so it adds about two digits. Newton's method would square the distance at each step. Gauss-Newton leaves out a part of the curvature, so it shrinks the distance by a steady factor instead. That factor is small when the residuals at the minimum are small, as here.
 
-(c) At $\tau = 4$ s the model is close to 1 at all three times, and the derivatives are small: $J = (0.02758, 0.04868, 0.06443)$. Then $\sum J_i r_i = -0.06737$ and $\sum J_i^2 = 0.007281$, and the step is $-9.25$ s. The step lands at $-5.25$ s, where the model grows with $t$. The tangent at 4 s is nearly flat, so the method trusts it much too far.
+(c) At $\tau = 4$ s the model is near 1 at all three times. The derivatives are small: $J = (0.02758, 0.04868, 0.06443)$. Then $\sum J_i r_i = -0.06737$ and $\sum J_i^2 = 0.007281$, and the step is $-9.25$ s. The step lands at $-5.25$ s, where the model grows with $t$. The tangent at 4 s is nearly flat, so the method trusts it much too far.
 :::
 
 ::: answer exr:nlf-lm-limit
@@ -144,7 +144,7 @@ Divide the equation by $\lambda$: $(\mathsf{D} + \mathsf{A}/\lambda)\delta = \ma
 :::
 
 ::: solution exr:nlf-glass-decay
-(a) $\tau = 1/(\pi \times 3.991) = 0.0798$ s. In that time the glass makes $880.018 \times 0.0798 = 70.2$ cycles. Since $\tau = 1/(\pi\Gamma)$, $f_0\tau = f_0/(\pi\Gamma) = Q/\pi = 220.5/\pi = 70.2$. (b) $\Gamma = 1/\pi = 0.318$ Hz, and $Q = 880/0.318 = 2765$. (c) A scan in steps of 1 Hz would put one reading within the width, or none, and the fit could not find $\Gamma$. Several readings within the width need a step of about 0.05 Hz, which gives six. A drive that holds its frequency that well is hard to build. For such a glass it is easier to record the ringing and fit its decay.
+(a) $\tau = 1/(\pi \times 3.991) = 0.0798$ s. In that time the glass makes $880.018 \times 0.0798 = 70.2$ cycles. Since $\tau = 1/(\pi\Gamma)$, $f_0\tau = f_0/(\pi\Gamma) = Q/\pi = 220.5/\pi = 70.2$. (b) $\Gamma = 1/\pi = 0.318$ Hz, and $Q = f_0/\Gamma = 880\pi = 2765$. (c) A scan in steps of 1 Hz would put one reading within the width, or none, and the fit could not find $\Gamma$. Several readings within the width need a step of about 0.05 Hz, which gives six. A drive that holds its frequency that well is hard to build. For such a glass it is easier to record the ringing and fit its decay.
 :::
 
 ::: answer exr:nlf-scale

@@ -1,7 +1,7 @@
 ---
 title: Gauss-Newton và Levenberg-Marquardt
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/02-nlf-gauss-newton.md
-source_hash: "e580635c"
+source_hash: "6d9106bd"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

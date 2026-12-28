@@ -18,7 +18,7 @@ NIST collected test problems for statistical software, the Statistical Reference
 
 ## Where it goes
 
-Later in this chapter, a map of the chi-square shows how a fit falls into false minima, and three more problems of NIST test the package. A phone records the ring of a glass, and the decay of the sound gives $Q$. Chapter 7 compares models by the change of the chi-square. Chapter 8 turns the curvature of this chapter into the profile likelihood, for parameters that the question does not ask about.
+Later in this chapter, a map of the chi-square shows how a fit falls into false minima. Three more problems of NIST test the package. A phone records the ring of a glass, and the peak of its spectrum gives $Q$. Chapter 7 compares models by the change of the chi-square. Chapter 8 turns the curvature of this chapter into the profile likelihood, for parameters that the question does not ask about.
 
 The convergence of Gauss-Newton and Levenberg-Marquardt, and trust regions that choose the step by its length, are treated as mathematics in math3:C5. Newton's method, from which Gauss-Newton comes, is treated in math3:C1.
 

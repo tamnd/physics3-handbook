@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.18pt" height="155.99pt" viewBox="0 0 372.18 155.99">
-<!-- figure f6-03-opening from figs/F6/f6-03-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "f6-03-opening", "source": "figs/F6/f6-03-opening.py", "function": "opening", "labels": [], "sha256": "2403ef77dbbfc0ed866e7274a3977439999d7b034c1d0c7a6cdf296e18d05ab3", "alt": "A graph of transmittance, from 0 to 0.4, against wavelength, from 400 to 500 nm. The 35 points lie near zero at both ends and rise in a narrow peak to 0.37 near 451.5 nm. A solid curve, a bell-shaped peak, passes through the points. A dashed curve runs almost flat at about 0.08 across the whole range and misses the peak and the wings."}</metadata>
+<!-- figure f6-03-opening from figs/F6/f6-03-opening.py, function opening; fig:nlf-opening -->
+<metadata id="m3-figure">{"name": "f6-03-opening", "source": "figs/F6/f6-03-opening.py", "function": "opening", "labels": ["fig:nlf-opening"], "sha256": "2403ef77dbbfc0ed866e7274a3977439999d7b034c1d0c7a6cdf296e18d05ab3", "alt": "A graph of transmittance, from 0 to 0.4, against wavelength, from 400 to 500 nm. The 35 points lie near zero at both ends and rise in a narrow peak to 0.37 near 451.5 nm. A solid curve, a bell-shaped peak, passes through the points. A dashed curve runs almost flat at about 0.08 across the whole range and misses the peak and the wings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Hiệp phương sai từ độ cong
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/03-nlf-covariance.md
-source_hash: "b328da22"
+source_hash: "00b0a457"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Lối ra là ước lượng cỡ của sai số từ độ tản mát quanh đ�
 
 Khi đã biết độ bất định, đừng nhân. Với đường cộng hưởng, $\chi^2/\nu = 39.26/38 = 1.03$. Nhân vào sẽ đổi mỗi độ bất định 1,6%. Nhưng bản thân $\chi^2/\nu$ tản mát $\sqrt{2/38} = 0.23$ từ bộ dữ liệu này sang bộ khác (@sec:gof-degrees-of-freedom). Một thay đổi 1,6% chỉ là nhiễu.
 
-Phép nhân còn giấu một giả thiết: rằng mô hình đúng, nên độ tản mát là nhiễu. @fig:nlf-residuals kiểm tra điều đó cho cả hai phép khớp. Phần dư của đường cộng hưởng không có quy luật nào. Phần dư của Eckerle4 thì có. Mười bốn phần dư đầu, từ 400 đến 444 nm, đều dương, và 28 trên 35 phần dư là dương. Chúng chỉ tạo thành 7 chuỗi cùng dấu, trong khi @eq:gof-runs chờ đợi $1 + 2 \cdot 28 \cdot 7/35 = 12.2$ với dấu ngẫu nhiên. Vậy vạch của Eckerle4 không hẳn là một vạch Gauss. Độ tản mát mà $s$ đo phần lớn là chỗ mô hình khớp sai, và các độ bất định đã nhân không phải là độ bất định của một phép đo.
+Phép nhân còn giấu một giả thiết: rằng mô hình đúng, nên độ tản mát là nhiễu. @fig:nlf-residuals kiểm tra điều đó cho cả hai phép khớp. Phần dư của đường cộng hưởng không có quy luật nào. Phần dư của Eckerle4 thì có. Mười bốn phần dư đầu, từ 400 đến 444 nm, đều dương, và 28 trên 35 phần dư là dương. Chúng chỉ tạo thành 7 chuỗi cùng dấu, trong khi @eq:gof-runs chờ đợi $1 + 2 \cdot 28 \cdot 7/35 = 12.2$ với dấu ngẫu nhiên. Vậy vạch của Eckerle4 không phải là một vạch Gauss. Độ tản mát mà $s$ đo phần lớn là chỗ mô hình khớp sai, và các độ bất định đã nhân không phải là độ bất định của một phép đo.
 
 ::: figure fig:nlf-residuals {fig=f6-03-residuals width=1}
 Phần dư của hai phép khớp. (a) Đường cộng hưởng mô phỏng: các phần dư chuẩn hoá của phép khớp ở @fig:nlf-lorentz tản mát quanh không, không có quy luật, $\chi^2/\nu = 39.26/38$. (b) Eckerle4: các phần dư $y - g$ tại các giá trị được chứng nhận, theo đơn vị $10^{-3}$, với dải một độ lệch chuẩn phần dư, $s = 0.0068$. Mười bốn phần dư đầu và 28 trên 35 phần dư là dương.

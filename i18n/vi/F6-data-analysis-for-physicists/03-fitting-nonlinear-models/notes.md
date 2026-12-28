@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/notes.md
-source_hash: "d94388e3"
+source_hash: "172d62d8"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ NIST đã thu thập các bài toán thử cho phần mềm thống kê, gọi l
 
 ## Đi tiếp về đâu
 
-Ở phần sau của chương này, một bản đồ của khi bình phương cho thấy phép khớp rơi vào cực tiểu giả ra sao, và ba bài toán nữa của NIST thử gói chương trình. Một chiếc điện thoại ghi tiếng ngân của một chiếc ly, và sự tắt dần của âm thanh cho ra $Q$. Chương 7 so sánh các mô hình qua sự thay đổi của khi bình phương. Chương 8 biến độ cong của chương này thành hàm hợp lí profile, cho những tham số mà câu hỏi không quan tâm.
+Ở phần sau của chương này, một bản đồ của khi bình phương cho thấy phép khớp rơi vào cực tiểu giả ra sao, và ba bài toán nữa của NIST thử gói chương trình. Một chiếc điện thoại ghi tiếng ngân của một chiếc ly, và đỉnh trong phổ của nó cho ra $Q$. Chương 7 so sánh các mô hình qua sự thay đổi của khi bình phương. Chương 8 biến độ cong của chương này thành hàm hợp lí profile, cho những tham số mà câu hỏi không quan tâm.
 
 Sự hội tụ của Gauss-Newton và Levenberg-Marquardt, cùng các miền tin cậy chọn bước theo độ dài của nó, được trình bày như toán học trong math3:C5. Phương pháp Newton, nơi Gauss-Newton bắt nguồn, được trình bày trong math3:C1.
 

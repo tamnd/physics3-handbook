@@ -1,7 +1,7 @@
 ---
 title: Khớp các mô hình phi tuyến
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/index.md
-source_hash: "d7d72370"
+source_hash: "fa60b400"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.56pt" height="147.08pt" viewBox="0 0 369.56 147.08">
-<!-- figure f6-03-gn-map from figs/F6/f6-03-gn-map.py, function gnmap; no label -->
-<metadata id="m3-figure">{"name": "f6-03-gn-map", "source": "figs/F6/f6-03-gn-map.py", "function": "gnmap", "labels": [], "sha256": "203e19e82fb12e8415f6bc192d4b9040a35b4cede9c5996d90174e2f0c976f32", "alt": "Two maps with the amplitude A from 0.4 to 1.2 across and tau from 0.2 to 2.2 s up, each with five nested closed or open level curves around a minimum near A = 1, tau = 0.8 s. (a) From a dot at A = 0.5, tau = 2 s an arrow runs down and right and leaves the map at the bottom edge, toward tau below zero. (b) From the same dot a path of short straight steps runs down to A = 0.59, tau = 1.48, then to A = 0.85, tau = 0.60, then up to the minimum, where the last steps are too short to see."}</metadata>
+<!-- figure f6-03-gn-map from figs/F6/f6-03-gn-map.py, function gnmap; fig:nlf-gn-map -->
+<metadata id="m3-figure">{"name": "f6-03-gn-map", "source": "figs/F6/f6-03-gn-map.py", "function": "gnmap", "labels": ["fig:nlf-gn-map"], "sha256": "203e19e82fb12e8415f6bc192d4b9040a35b4cede9c5996d90174e2f0c976f32", "alt": "Two maps with the amplitude A from 0.4 to 1.2 across and tau from 0.2 to 2.2 s up, each with five nested closed or open level curves around a minimum near A = 1, tau = 0.8 s. (a) From a dot at A = 0.5, tau = 2 s an arrow runs down and right and leaves the map at the bottom edge, toward tau below zero. (b) From the same dot a path of short straight steps runs down to A = 0.59, tau = 1.48, then to A = 0.85, tau = 0.60, then up to the minimum, where the last steps are too short to see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

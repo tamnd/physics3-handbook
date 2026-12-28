@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.52pt" height="99.92pt" viewBox="0 0 370.52 99.92">
-<!-- figure f6-03-models from figs/F6/f6-03-models.py, function models; no label -->
-<metadata id="m3-figure">{"name": "f6-03-models", "source": "figs/F6/f6-03-models.py", "function": "models", "labels": [], "sha256": "5592b0a61ccfc18b37e6a03201046f57e9dae9b49ebf62647e48a35902da5776", "alt": "Three small graphs. (a) Three falling curves that start at 1 at time zero: the solid one halves in about half a second, a dashed one falls twice as fast and a dotted one twice as slowly. (b) Three peaks centred at 880 Hz, all of height 1: a solid one of middle width, a narrow dashed one and a wide dotted one. (c) Two waves inside the same shrinking envelope, from 0 to 2 s: they start together and drift apart until one is high where the other is low."}</metadata>
+<!-- figure f6-03-models from figs/F6/f6-03-models.py, function models; fig:nlf-models -->
+<metadata id="m3-figure">{"name": "f6-03-models", "source": "figs/F6/f6-03-models.py", "function": "models", "labels": ["fig:nlf-models"], "sha256": "5592b0a61ccfc18b37e6a03201046f57e9dae9b49ebf62647e48a35902da5776", "alt": "Three small graphs. (a) Three falling curves that start at 1 at time zero: the solid one halves in about half a second, a dashed one falls twice as fast and a dotted one twice as slowly. (b) Three peaks centred at 880 Hz, all of height 1: a solid one of middle width, a narrow dashed one and a wide dotted one. (c) Two waves inside the same shrinking envelope, from 0 to 2 s: they start together and drift apart until one is high where the other is low."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

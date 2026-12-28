@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/solutions.md
-source_hash: "0830e51b"
+source_hash: "9f56a863"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -148,7 +148,7 @@ Chia phương trình cho $\lambda$: $(\mathsf{D} + \mathsf{A}/\lambda)\delta = \
 :::
 
 ::: solution exr:nlf-glass-decay
-(a) $\tau = 1/(\pi \times 3.991) = 0.0798$ s. Trong khoảng thời gian đó, chiếc ly thực hiện $880.018 \times 0.0798 = 70.2$ chu kì. Vì $\tau = 1/(\pi\Gamma)$, nên $f_0\tau = f_0/(\pi\Gamma) = Q/\pi = 220.5/\pi = 70.2$. (b) $\Gamma = 1/\pi = 0.318$ Hz, và $Q = 880/0.318 = 2765$. (c) Một lần quét với bước 1 Hz sẽ đặt một số đọc trong độ rộng ấy, hoặc không số đọc nào, và phép khớp không tìm được $\Gamma$. Muốn có vài số đọc trong độ rộng thì cần bước khoảng 0,05 Hz, cho sáu số đọc. Một nguồn kích thích giữ tần số ổn định đến thế thì khó làm. Với một chiếc ly như vậy, ghi lại tiếng ngân và khớp sự tắt dần của nó thì dễ hơn.
+(a) $\tau = 1/(\pi \times 3.991) = 0.0798$ s. Trong khoảng thời gian đó, chiếc ly thực hiện $880.018 \times 0.0798 = 70.2$ chu kì. Vì $\tau = 1/(\pi\Gamma)$, nên $f_0\tau = f_0/(\pi\Gamma) = Q/\pi = 220.5/\pi = 70.2$. (b) $\Gamma = 1/\pi = 0.318$ Hz, và $Q = f_0/\Gamma = 880\pi = 2765$. (c) Một lần quét với bước 1 Hz sẽ đặt một số đọc trong độ rộng ấy, hoặc không số đọc nào, và phép khớp không tìm được $\Gamma$. Muốn có vài số đọc trong độ rộng thì cần bước khoảng 0,05 Hz, cho sáu số đọc. Một nguồn kích thích giữ tần số ổn định đến thế thì khó làm. Với một chiếc ly như vậy, ghi lại tiếng ngân và khớp sự tắt dần của nó thì dễ hơn.
 :::
 
 ::: answer exr:nlf-scale

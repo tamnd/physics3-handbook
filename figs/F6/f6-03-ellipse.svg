@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374pt" height="163.15pt" viewBox="0 0 374 163.15">
-<!-- figure f6-03-ellipse from figs/F6/f6-03-ellipse.py, function ellipse; no label -->
-<metadata id="m3-figure">{"name": "f6-03-ellipse", "source": "figs/F6/f6-03-ellipse.py", "function": "ellipse", "labels": [], "sha256": "21ef3d48e80bf7d82f9129cc57e5ade5000e9a06895f94c8f7ea2cf2882de088", "alt": "A graph of the height H, from 0.94 to 1.06, against the width Gamma, from 3.7 to 4.3 Hz. A cloud of small dots runs from upper left to lower right. A tilted ellipse, also from upper left to lower right, sits in the middle of the cloud. Two dashed vertical lines touch the ellipse on the left and the right, and two dashed horizontal lines touch it at the top and the bottom."}</metadata>
+<!-- figure f6-03-ellipse from figs/F6/f6-03-ellipse.py, function ellipse; fig:nlf-ellipse -->
+<metadata id="m3-figure">{"name": "f6-03-ellipse", "source": "figs/F6/f6-03-ellipse.py", "function": "ellipse", "labels": ["fig:nlf-ellipse"], "sha256": "21ef3d48e80bf7d82f9129cc57e5ade5000e9a06895f94c8f7ea2cf2882de088", "alt": "A graph of the height H, from 0.94 to 1.06, against the width Gamma, from 3.7 to 4.3 Hz. A cloud of small dots runs from upper left to lower right. A tilted ellipse, also from upper left to lower right, sits in the middle of the cloud. Two dashed vertical lines touch the ellipse on the left and the right, and two dashed horizontal lines touch it at the top and the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

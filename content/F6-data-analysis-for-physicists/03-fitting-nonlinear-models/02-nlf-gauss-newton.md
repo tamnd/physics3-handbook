@@ -16,19 +16,19 @@ The right side is the chi-square of a model that is linear in $\delta$. Its mini
 $$ \mathsf{J}^\mathsf{T}\mathsf{J}\, \delta = \mathsf{J}^\mathsf{T} \mathbf{r} , $$ {#eq:nlf-gn}
 with $\mathbf{r}$ the column of the residuals. Solve for $\delta$, step to $\theta + \delta$, and repeat with the new $\mathsf{J}$ and $\mathbf{r}$. This is the Gauss-Newton method.
 
-For a model that is linear in its parameters the tangent is the model itself. So one step lands on the answer of F2 from any guess. The test `TestLinearOneStep` starts the line through five points from $A = -40$, $B = 13$, and the first step lands on $A = 1.10$, $B = 1.96$, the values of @eq:lsq-ab.
+For a model that is linear in its parameters the tangent is the model itself. So one step lands on the answer of F2 from any guess. The test `TestLinearOneStep` starts the line through five points from $A = -40$, $B = 13$. The first step lands on $A = 1.10$, $B = 1.96$, the values of @eq:lsq-ab.
 
-For the decay the tangent is only a copy of the model near the guess. Hold $A$ at 0.9996 and step in $\tau$ alone. Then $\mathsf{J}$ is one column, and @eq:nlf-gn gives $\delta = \sum_i J_i r_i / \sum_i J_i^2$. @fig:nlf-gn-line draws this step from two starts. From $\tau = 1$ s it lands at 0.79 s, close to the minimum at 0.80 s. From 2 s it lands at 0.34 s, far past the minimum, because the tangent at 2 s is a poor copy of the curve.
+For the decay the tangent is only a copy of the model near the guess. Hold $A$ at 0.9996 and step in $\tau$ only. Then $\mathsf{J}$ is one column, and @eq:nlf-gn gives $\delta = \sum_i J_i r_i / \sum_i J_i^2$. @fig:nlf-gn-line draws this step from two starts. From $\tau = 1$ s it lands at 0.79 s, close to the minimum at 0.80 s. From 2 s it lands at 0.34 s, far past the minimum, because the tangent at 2 s is a poor copy of the curve.
 
 ::: figure fig:nlf-gn-line {fig=f6-03-gn-line width=1}
-One step of Gauss-Newton in $\tau$ alone for the simulated decay, with $A$ held at 0.9996. The solid curve is the chi-square. The dashed parabola is the chi-square of the tangent model at the start (dot), and the arrow goes to its bottom. (a) From $\tau = 2$ s the step lands at 0.34 s, well past the minimum at 0.80 s. (b) From $\tau = 1$ s it lands at 0.79 s.
+One step of Gauss-Newton in $\tau$ only, for the simulated decay, with $A$ held at 0.9996. The solid curve is the chi-square. The dashed parabola is the chi-square of the tangent model at the start (dot), and the arrow goes to its bottom. (a) From $\tau = 2$ s the step lands at 0.34 s, well past the minimum at 0.80 s. (b) From $\tau = 1$ s it lands at 0.79 s.
 :::
 
 The method is close to Newton's method for the minimum of $\chi^2$ (@eq:rts-newton-min). Newton's method divides by the curvature of $\chi^2$; Gauss-Newton keeps the part of the curvature that needs only first derivatives, $\mathsf{J}^\mathsf{T}\mathsf{J}$. @sec:nlf-covariance writes out the part that it leaves out.
 
 ## The Jacobian by differences
 
-The package does not ask for the derivatives of the model. It takes them by central differences (@eq:drv-central), two calls of the model for each parameter at each point. The step is $6 \times 10^{-6}$ of the size of the parameter. That is about the cube root of the rounding error, the step that @eq:drv-central-best gives for a function whose derivatives have the size of the function. `TestJacobian` checks the differences against the derivatives of the decay worked by hand, to $10^{-8}$.
+The package does not ask for the derivatives of the model. It takes them by central differences (@eq:drv-central), two calls of the model for each parameter at each point. The step is $6 \times 10^{-6}$ of the size of the parameter. That is about the cube root of the rounding error, the best step of @eq:drv-central-best when the derivatives have the size of the function. `TestJacobian` checks the differences against the derivatives of the decay worked by hand, to $10^{-8}$.
 
 The step itself builds the matrix of @eq:nlf-gn and solves it. The same function takes a damping $\lambda$, which the next part needs:
 
@@ -131,7 +131,7 @@ The trials of the Levenberg-Marquardt method on the simulated decay from $A = 0.
 
 ## When to stop
 
-A fit must decide when it is done. The package stops when a step, taken or refused, would move no parameter by more than $10^{-8}$ of its size. Why $10^{-8}$? Near its minimum $\chi^2$ rises with the square of the distance from it. So the position of a minimum is known only to about the square root of the rounding error, as @sec:rts-minima showed for a function of one variable (@eq:rts-min-floor). For a `float64` that is $10^{-8}$. Steps smaller than that move about in the rounding noise of $\chi^2$, and a fit that waits for them may never end.
+A fit must decide when it is done. The package stops when a step, taken or refused, would move no parameter by more than $10^{-8}$ of its size. Why $10^{-8}$? Near its minimum $\chi^2$ rises with the square of the distance from it. So the position of a minimum is known only to about the square root of the rounding error (@sec:rts-minima, @eq:rts-min-floor). For a `float64` that is $10^{-8}$. Steps smaller than that move about in the rounding noise of $\chi^2$, and a fit that waits for them may never end.
 
 The package also gives up: after 1000 steps taken, or when $\lambda$ passes $10^{20}$ without a step that lowers $\chi^2$. Then the field `Converged` of the result is false. But the reverse does not hold. Converged means only that the steps became small. It says nothing about whether a lower minimum lies elsewhere.
 

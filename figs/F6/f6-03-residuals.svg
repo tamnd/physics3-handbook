@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.35pt" height="147.24pt" viewBox="0 0 362.35 147.24">
-<!-- figure f6-03-residuals from figs/F6/f6-03-residuals.py, function residuals; no label -->
-<metadata id="m3-figure">{"name": "f6-03-residuals", "source": "figs/F6/f6-03-residuals.py", "function": "residuals", "labels": [], "sha256": "1125e9289ed457f8187e8137742e9b74168200f55930580db7751037abbdbad8", "alt": "Two graphs of residuals. (a) Against frequency from 860 to 900 Hz, 41 dots scatter on both sides of zero, mostly between -1 and 1, without any pattern. (b) Against wavelength from 400 to 500 nm, 35 dots in thousandths, with a light band from -6.8 to 6.8: the dots on the left rise from zero to 10 and stay above zero up to 444 nm, then swing between -15 and 18 near the peak, then come back to small positive values on the right."}</metadata>
+<!-- figure f6-03-residuals from figs/F6/f6-03-residuals.py, function residuals; fig:nlf-residuals -->
+<metadata id="m3-figure">{"name": "f6-03-residuals", "source": "figs/F6/f6-03-residuals.py", "function": "residuals", "labels": ["fig:nlf-residuals"], "sha256": "1125e9289ed457f8187e8137742e9b74168200f55930580db7751037abbdbad8", "alt": "Two graphs of residuals. (a) Against frequency from 860 to 900 Hz, 41 dots scatter on both sides of zero, mostly between -1 and 1, without any pattern. (b) Against wavelength from 400 to 500 nm, 35 dots in thousandths, with a light band from -6.8 to 6.8: the dots on the left rise from zero to 10 and stay above zero up to 444 nm, then swing between -15 and 18 near the peak, then come back to small positive values on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

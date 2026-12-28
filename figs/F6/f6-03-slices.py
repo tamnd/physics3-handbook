@@ -37,8 +37,9 @@ assert abs(along(0)(1.1) - (C0 + KA / 2 * (1.1 - PD[0]) ** 2)) < 1e-6 * C0
 
 ALT = ("Two graphs of the chi-square. (a) Against A from 0.9 to 1.1: a U-shaped curve with its bottom near 33 at "
        "A = 1, and a dashed curve that lies exactly on it. (b) Against tau from 0 to 4 s: a narrow dip to 33 at "
-       "0.8 s; to the left the curve rises to about 8900 and flattens, and to the right it climbs more slowly and bends over, while a "
-       "dashed parabola through the same dip rises steeply on both sides and leaves the graph.")
+       "0.8 s; to the left the curve rises steeply to about 8900 at the edge, and to the right it climbs more "
+       "slowly and bends over, while a dashed parabola through the same dip rises steeply on both sides and leaves "
+       "the graph.")
 
 
 @figure("f6-03-slices", size=(FULL, 2.1), panels=2, share=False, alt=ALT)
@@ -47,7 +48,7 @@ def slices(a, b):
     f.axes("A", "\\chi^2", "", "", xticks=[0.9, 1.0, 1.1], yticks=[0, 40, 80, 120, 160], grid=False, over=0.1)
     f.curve(along(0), color="accent")
     f.curve(lambda v: C0 + KA / 2 * (v - PD[0]) ** 2, color="ink", dash="dashed", width=style.VECTOR)
-    a.caption = "along A"
+    a.caption = "along \\(A\\)"
     g = ph.Frame(b, (0, 4), (0, 16000), box=(0, 0, 2.3, 1.7))
     g.axes("\\tau", "\\chi^2", "s", "", xticks=[0, 1, 2, 3, 4], yticks=[0, 4000, 8000, 12000, 16000], grid=False,
            over=0.1)

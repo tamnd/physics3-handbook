@@ -10,7 +10,7 @@ Three models cover most signals of this kind. A quantity that dies away at a ste
 $$ y = A\, e^{-t/\tau} , $$ {#eq:nlf-decay}
 with the starting value $A$ and the decay time $\tau$. The power of an oscillator driven near its resonance follows the resonance curve
 $$ y = \frac{H}{1 + \left[ 2(f - f_0)/\Gamma \right]^2} , $$ {#eq:nlf-lorentz}
-where $f$ is the frequency of the drive. The curve has the height $H$ at $f_0$ and half of it at $f_0 \pm \Gamma/2$, so $\Gamma$ is the full width at half maximum. The motion of the oscillator itself, left alone, is a damped sine:
+where $f$ is the frequency of the drive. The curve has the height $H$ at $f_0$ and half of it at $f_0 \pm \Gamma/2$, so $\Gamma$ is the full width at half maximum. The motion of the oscillator itself, left to swing freely, is a damped sine:
 $$ y = A\, e^{-t/\tau} \cos(\omega t + \varphi) . $$ {#eq:nlf-damped}
 @fig:nlf-models draws each model for a few values of one parameter.
 

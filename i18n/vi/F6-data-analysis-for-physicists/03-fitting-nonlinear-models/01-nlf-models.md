@@ -1,7 +1,7 @@
 ---
 title: Những mô hình không phải đường thẳng
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/01-nlf-models.md
-source_hash: "2e1c6154"
+source_hash: "ff87877b"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

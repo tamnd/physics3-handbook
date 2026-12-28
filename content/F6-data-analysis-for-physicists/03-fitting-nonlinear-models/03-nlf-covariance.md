@@ -6,7 +6,7 @@ A fit of the resonance gives three numbers: the height, the centre and the width
 
 ## The resonance of a glass
 
-Take the resonance curve of @eq:nlf-lorentz with $H = 1$, $f_0 = 880$ Hz and $\Gamma = 4$ Hz. Read it every 1 Hz from 860 to 900 Hz, with $u = 0.02$ on each reading. As with the decay, these 41 readings are simulated, so the truth is known. LM starts from $H = 0.8$, $f_0 = 879$ Hz and $\Gamma = 6$ Hz and converges with $\chi^2 = 39.26$ for $41 - 3 = 38$ degrees of freedom:
+Take the resonance curve of @eq:nlf-lorentz with $H = 1$, $f_0 = 880$ Hz and $\Gamma = 4$ Hz. Read it every 1 Hz from 860 to 900 Hz, with $u = 0.02$ on each reading. As with the decay, these 41 readings are simulated, so the truth is known. LM starts from $H = 0.8$, $f_0 = 879$ Hz and $\Gamma = 6$ Hz. It converges with $\chi^2 = 39.26$ for $41 - 3 = 38$ degrees of freedom:
 
 | Parameter | True | Fitted | Standard uncertainty |
 | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ The centre $f_0$ is a different case. Its correlation with $\Gamma$ is close to 
 
 A correlation matters as soon as a result uses two parameters. Take the quality factor of the glass, $Q = f_0/\Gamma$, which says how sharp its resonance is. A glass with a large $Q$ rings for many cycles (@exr:nlf-glass-decay). By @eq:cov-law its uncertainty holds the covariance of $f_0$ and $\Gamma$. That covariance is close to zero, so
 $$ Q = 880.018/3.991 = 220.5 , \qquad \frac{u(Q)}{Q} \approx \frac{u(\Gamma)}{\Gamma} = \frac{0.0901}{3.991} = 2.26\% , $$
-which gives $u(Q) = 5.0$. The area $\tfrac{\pi}{2} H\Gamma$ is another matter: there the correlation of $-0.71$ shrinks the uncertainty a lot (@exr:nlf-area).
+which gives $u(Q) = 5.0$. The area $\tfrac{\pi}{2} H\Gamma$ is another matter: there the correlation of $-0.71$ makes the uncertainty much smaller (@exr:nlf-area).
 
 ## When the uncertainties are not known
 
@@ -109,7 +109,7 @@ The way out is to estimate the size of the errors from the scatter about the fit
 
 When the uncertainties are known, do not scale. For the resonance $\chi^2/\nu = 39.26/38 = 1.03$. Scaling would change each uncertainty by 1.6%. But $\chi^2/\nu$ itself scatters by $\sqrt{2/38} = 0.23$ from one data set to the next (@sec:gof-degrees-of-freedom). A change of 1.6% is only noise.
 
-Scaling also hides an assumption: that the model is right, so that the scatter is noise. @fig:nlf-residuals tests that for both fits. The residuals of the resonance have no pattern. Those of Eckerle4 do. The first 14, from 400 to 444 nm, are all positive, and 28 of the 35 are. They form only 7 runs of one sign, where @eq:gof-runs expects $1 + 2 \cdot 28 \cdot 7/35 = 12.2$ for random signs. So the line of Eckerle4 is not quite a Gaussian. The scatter that $s$ measures is mostly the misfit of the model, and the scaled uncertainties are not the uncertainties of a measurement.
+Scaling also hides an assumption: that the model is right, so that the scatter is noise. @fig:nlf-residuals tests that for both fits. The residuals of the resonance have no pattern. Those of Eckerle4 do. The first 14, from 400 to 444 nm, are all positive, and 28 of the 35 are. They form only 7 runs of one sign, where @eq:gof-runs expects $1 + 2 \cdot 28 \cdot 7/35 = 12.2$ for random signs. So the line of Eckerle4 is not a Gaussian. The scatter that $s$ measures is mostly the misfit of the model, and the scaled uncertainties are not the uncertainties of a measurement.
 
 ::: figure fig:nlf-residuals {fig=f6-03-residuals width=1}
 The residuals of two fits. (a) The simulated resonance: the scaled residuals of the fit of @fig:nlf-lorentz scatter about zero with no pattern, $\chi^2/\nu = 39.26/38$. (b) Eckerle4: the residuals $y - g$ at the certified values, in units of $10^{-3}$, with the band of one residual standard deviation, $s = 0.0068$. The first 14 residuals and 28 of the 35 are positive.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="141.31pt" viewBox="0 0 372.86 141.31">
-<!-- figure f6-03-gn-line from figs/F6/f6-03-gn-line.py, function gnline; no label -->
-<metadata id="m3-figure">{"name": "f6-03-gn-line", "source": "figs/F6/f6-03-gn-line.py", "function": "gnline", "labels": [], "sha256": "253abc28c772f09c26cc7a9067f8d687ac50b97ad3520ff022698fb411babc9f", "alt": "Two graphs of the chi-square against tau. (a) From 0 to 2.5 s: a solid curve with a dip at 0.8 s, and a dashed parabola that touches it at 2 s and has its bottom at about 0.34 s, left of the dip; a dot marks the start at 2 s and an arrow runs along the axis from 2 s to 0.34 s. (b) From 0.6 to 1.1 s: the solid dip and a dashed parabola that touches it at 1 s and bottoms out at 0.79 s, near the bottom of the dip."}</metadata>
+<!-- figure f6-03-gn-line from figs/F6/f6-03-gn-line.py, function gnline; fig:nlf-gn-line -->
+<metadata id="m3-figure">{"name": "f6-03-gn-line", "source": "figs/F6/f6-03-gn-line.py", "function": "gnline", "labels": ["fig:nlf-gn-line"], "sha256": "253abc28c772f09c26cc7a9067f8d687ac50b97ad3520ff022698fb411babc9f", "alt": "Two graphs of the chi-square against tau. (a) From 0 to 2.5 s: a solid curve with a dip at 0.8 s, and a dashed parabola that touches it at 2 s and has its bottom at about 0.34 s, left of the dip; a dot marks the start at 2 s and an arrow runs along the axis from 2 s to 0.34 s. (b) From 0.6 to 1.1 s: the solid dip and a dashed parabola that touches it at 1 s and bottoms out at 0.79 s, near the bottom of the dip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
