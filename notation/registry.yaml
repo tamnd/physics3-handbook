@@ -240,7 +240,7 @@ symbols:
         meaning: 'the shift of the fringes, in fringes'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
-        meaning: 'the number of slits of a grating'
+        meaning: 'the number of slits of a grating, or the f-number of a lens'
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
         meaning: 'the number of atoms in a molecule'
@@ -871,7 +871,7 @@ symbols:
         meaning: 'the inner resistance of the cell'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
-        meaning: 'the distance from a point of the mask to a point of the focal plane'
+        meaning: 'the distance from a point of the mask to a point of the focal plane, or the radius of a pinhole'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -994,6 +994,9 @@ symbols:
       # E2 chapter 2, Signals in time and frequency
       - scope: E2/02-signals-in-time-and-frequency
         meaning: 'the corner frequency of a first-order filter, $1/(2\pi RC)$'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the cut-off spatial frequency of a filter or of a lens'
   - latex: 'v_\parallel'
     macro: 'v_\parallel'
     meaning: the part of the velocity along the magnetic field
@@ -1733,7 +1736,7 @@ symbols:
         meaning: 'the number of coins that show heads'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
-        meaning: 'the index of the glass of a lens, or the order of a dot of a mesh upwards'
+        meaning: 'an index of refraction, or the order of a dot of a mesh upwards'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -2592,6 +2595,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the molar mass of dry air
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the modulation transfer function, the share of the contrast that a lens keeps'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -3226,6 +3232,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the number of a ring, counted from the centre'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the value of a pixel of a photo, from 0 to 255'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -3988,6 +3997,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the voltage gain of a stage, $v_\mathrm{out}/v_\mathrm{in}$'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the amplitude of a plane wave; in Section 4, the factor of the sine in a box'
@@ -6168,7 +6180,7 @@ symbols:
         meaning: 'the walk-off angle'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
-        meaning: 'the distance from the axis of a lens'
+        meaning: 'the distance from the axis of a lens or of a beam'
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -6664,6 +6676,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'a quantum of energy in units of $k_\mathrm{B}T$'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the place on the screen of a 4f system, or in an image'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -6754,6 +6769,9 @@ symbols:
       # R1 Special Relativity, chapter 1
       - scope: R1/01-the-problem
         meaning: 'the angle of aberration'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the half-angle of the cone of light that an objective takes in'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -8970,6 +8988,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the fringe visibility'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the contrast of a pattern of bars'
   - latex: 'P_\mathrm{s}'
     macro: 'P_\mathrm{s}'
     meaning: the potential of the emitter at which the current stops
@@ -9219,7 +9240,7 @@ symbols:
         meaning: 'the distance from the image of the focus to the card'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
-        meaning: 'the diameter of a round hole'
+        meaning: 'the diameter of a round hole, an iris or a pupil'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -9894,6 +9915,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the fundamental frequency, the lowest frequency of a string or a pipe
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the focal length of the first lens of a 4f system'
   # E3 Optics, chapter 1, part 2
   - latex: '\lambda_n'
     macro: '\lambda_n'
@@ -10110,6 +10134,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the numerical aperture of an objective'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the numerical aperture of an objective, $n\sin\alpha$'
   - latex: 'P_\mathrm{in}'
     macro: 'P_\mathrm{in}'
     meaning: 'the power that enters a fibre'
@@ -10287,6 +10314,10 @@ symbols:
     macro: 'd_\mathrm{min}'
     meaning: 'the smallest distance between two points that a microscope shows apart'
     volume: E3
+    local:
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the finest period of a grating that an objective shows'
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
     macro: '\oint'
@@ -11128,6 +11159,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the largest irradiance of the fringes'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the largest irradiance of a pattern of bars'
   - latex: 'I_\mathrm{min}'
     macro: 'I_\mathrm{min}'
     meaning: 'the smallest irradiance behind a turning polarizer'
@@ -11136,6 +11170,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the smallest irradiance of the fringes'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the smallest irradiance of a pattern of bars'
   - latex: 'I_\mathrm{u}'
     macro: 'I_\mathrm{u}'
     meaning: 'the irradiance of unpolarized light'
@@ -11414,6 +11451,10 @@ symbols:
     macro: 'f_2'
     meaning: 'the frequency of a second tone, which beats with a tone at $f_1$'
     volume: B1
+    local:
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the focal length of the second lens of a 4f system'
   # T1 Thermal Physics, chapter 12
   - latex: 'p_\mathrm{c}'
     macro: 'p_\mathrm{c}'
@@ -11621,6 +11662,14 @@ symbols:
   - latex: 'X_w'
     macro: 'X_w'
     meaning: 'the radius of the spot of a Gaussian beam in the focal plane'
+    volume: E3
+  - latex: 't_\mathrm{F}'
+    macro: 't_\mathrm{F}'
+    meaning: 'the transmission of a card in the Fourier plane'
+    volume: E3
+  - latex: '\Delta\rho'
+    macro: '\Delta\rho'
+    meaning: 'the distance between two points of the pupil of a lens'
     volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
@@ -12836,6 +12885,26 @@ symbols:
     macro: 'V_\mathrm{th}'
     meaning: 'the threshold voltage of a MOSFET'
     concept: threshold-voltage
+    volume: E2
+  - latex: 'g_\mathrm{m}'
+    macro: 'g_\mathrm{m}'
+    meaning: 'the transconductance, $I_\mathrm{C}/V_\mathrm{T}$'
+    concept: transconductance
+    volume: E2
+  - latex: 'r_\pi'
+    macro: 'r_\pi'
+    meaning: 'the small-signal resistance of the base, $\beta/g_\mathrm{m}$'
+    concept: transconductance
+    volume: E2
+  - latex: 'r_\mathrm{o}'
+    macro: 'r_\mathrm{o}'
+    meaning: 'the small-signal output resistance from the Early effect'
+    concept: transconductance
+    volume: E2
+  - latex: '\mathrm{HD}_2'
+    macro: '\mathrm{HD}_2'
+    meaning: 'the second-harmonic distortion'
+    concept: harmonic-distortion
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'

@@ -78,7 +78,7 @@ A mesh is a grating in two directions. Its open squares of side $a$ repeat with 
 A mesh as a convolution, computed. (a) One square hole \qty{0.07}{mm} wide. (b) A square grid of spikes \qty{0.10}{mm} apart. (c) The mesh, their convolution. Below each, its pattern in the focal plane of a lens of \qty{200}{mm} in red light of \qty{650}{nm}, shaded on a logarithmic scale. (d) The pattern of one hole, with its first zeros \qty{1.86}{mm} from the centre. (e) A grid of dots \qty{1.3}{mm} apart. (f) Their product, the pattern of the mesh.
 :::
 
-The slot of @fig:fop-opening now makes sense. The middle row of dots has $f_y = 0$. It carries spatial frequencies along $x'$, but none along $y'$. When only that row gets through, the image can vary only along $x'$. That image is a set of vertical lines. The rest of the chapter builds on this idea.
+The slot of @fig:fop-opening now makes sense. The middle row of dots has $f_y = 0$. It carries spatial frequencies along $x'$, but none along $y'$. When only that row gets through, the image can vary only along $x'$. That image is a set of vertical lines. @sec:fop-4f builds the image from a chosen set of dots in this way.
 
 ::: check chk:fop-convolution
 1. Two slits are each \qty{0.10}{mm} wide, with their centres \qty{0.30}{mm} apart. Which orders are missing from their pattern?

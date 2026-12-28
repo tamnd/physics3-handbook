@@ -7005,3 +7005,45 @@ entries:
     home: E2
     source: translation of the English term
     note: the diode between the body and the drain of a MOSFET
+  - en: biasing
+    vi: phân cực
+    home: E2
+    source: university textbooks
+    note: setting the operating point of a transistor; also định thiên
+  - en: common-emitter stage
+    vi: tầng phát chung
+    home: E2
+    source: university textbooks
+    note: also tầng khuếch đại mắc kiểu cực phát chung
+  - en: transconductance
+    vi: hỗ dẫn
+    home: E2
+    source: university textbooks
+    note: g_m, in siemens
+  - en: small-signal model
+    vi: mô hình tín hiệu nhỏ
+    home: E2
+    source: university textbooks
+  - en: bypass capacitor
+    vi: tụ thoát
+    home: E2
+    source: university textbooks
+    note: the capacitor across the emitter resistor
+  - en: emitter degeneration
+    vi: hồi tiếp âm ở cực phát
+    home: E2
+    source: university textbooks
+    note: an emitter resistor that the signal also sees
+  - en: negative feedback
+    vi: hồi tiếp âm
+    home: E2
+    source: university textbooks
+  - en: harmonic distortion
+    vi: méo hài
+    home: E2
+    source: university textbooks
+    note: HD2 is độ méo hoạ âm bậc hai
+  - en: Miller effect
+    vi: hiệu ứng Miller
+    home: E2
+    source: university textbooks

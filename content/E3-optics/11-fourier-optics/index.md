@@ -10,7 +10,7 @@ A mesh of crossed lines \qty{0.10}{mm} apart in red laser light of \qty{650}{nm}
 
 Chapter 10 found the far pattern of a slit with one short integral, and noted that the integral is a Fourier transform (@sec:dif-slit). It also showed the far pattern in the focal plane of a lens (@sec:dif-huygens-fresnel). What does a lens compute, and how can a card in its focal plane change an image before the image forms? This chapter answers with one idea. The light in the focal plane of a lens is the Fourier transform of the light that enters the lens.
 
-The chapter first writes the far field of any mask as a transform. The transform sorts the detail of the mask into spatial frequencies, and each frequency leaves at its own angle (@sec:fop-transform). Then the chapter follows the light through a thin lens, and finds the transform in its focal plane, on the scale $\lambda f$ (@sec:fop-lens). Next the convolution theorem gives the patterns of two slits, a grating, a beam of finite width and a mesh (@sec:fop-convolution). After that a second lens goes behind the first. In this **4f system** the focal plane between the lenses is the **Fourier plane**, where a card can block some spatial frequencies and pass others. This is **spatial filtering**. It leads to the **Abbe theory of imaging**, by which a microscope builds its image from the light that its objective takes in. It also leads to the **optical transfer function**, which tells how well a camera passes each spatial frequency. A lab compares the measured patterns of a slit, a hair and a grating with their transforms.
+The chapter first writes the far field of any mask as a transform. The transform sorts the detail of the mask into spatial frequencies, and each frequency leaves at its own angle (@sec:fop-transform). Then the chapter follows the light through a thin lens, and finds the transform in its focal plane, on the scale $\lambda f$ (@sec:fop-lens). Next the convolution theorem gives the patterns of two slits, a grating, a beam of finite width and a mesh (@sec:fop-convolution). After that a second lens goes behind the first. In this 4f system the focal plane between the lenses is the Fourier plane. A card there can block some spatial frequencies and pass others (@sec:fop-4f). This is spatial filtering. It leads to Abbe's theory of the microscope, which builds its image from the light that its objective takes in. It also leads to the transfer function, which tells how well a camera passes each spatial frequency (@sec:fop-imaging). A lab compares the measured patterns of a slit, a grating and a mesh with their transforms (@sec:fop-milestone-lab).
 
 ## Goals
 
@@ -21,7 +21,7 @@ After this chapter you can:
 - use the convolution theorem for two slits, a grating, a beam of finite width and a mesh;
 - describe the 4f system and spatial filtering, and the pinhole that cleans a laser beam;
 - explain Abbe's theory of the microscope and the transfer function of a camera;
-- compare the measured patterns of a slit, a hair and a grating with their transforms.
+- compare the measured patterns of a slit, a grating and a mesh with their transforms.
 
 ## Are you ready?
 

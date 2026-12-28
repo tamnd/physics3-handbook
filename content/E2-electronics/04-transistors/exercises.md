@@ -49,3 +49,29 @@ A pin of an ESP32 drives the gate of a 2N7000 through $\qty{220}{Ω}$, as in @fi
 ::: exercise exr:trn-square-law {level=3 kind=derivation}
 A simple model of an n-channel MOSFET gives $I_\mathrm{D} = K(V_\mathrm{GS} - V_\mathrm{th})^2$ when $V_\mathrm{DS} > V_\mathrm{GS} - V_\mathrm{th}$, and $I_\mathrm{D} = K\bigl(2(V_\mathrm{GS} - V_\mathrm{th})V_\mathrm{DS} - V_\mathrm{DS}^2\bigr)$ below, with $K$ a constant. (a) Show that the two parts meet at $V_\mathrm{DS} = V_\mathrm{GS} - V_\mathrm{th}$, and that near $V_\mathrm{DS} = 0$ the channel has the resistance $R_\mathrm{on} = 1/\bigl(2K(V_\mathrm{GS} - V_\mathrm{th})\bigr)$. (b) A typical 2N7000 has $V_\mathrm{th} = \qty{2.1}{V}$ and $R_\mathrm{on} = \qty{1.8}{Ω}$ at $V_\mathrm{GS} = \qty{4.5}{V}$. Find $K$, and the current of the flat part at $\qty{4.5}{V}$. Compare with @fig:trn-mosfet-curves (b). (c) With the same $K$, find $R_\mathrm{on}$ at $V_\mathrm{GS} = \qty{3.3}{V}$ for a part with $V_\mathrm{th} = \qty{3.0}{V}$. Does the LED of @fig:trn-esp32 still get its current?
 :::
+
+## The amplifier
+
+::: exercise exr:trn-bias-design {level=2 kind=computation}
+Design a stage like @fig:trn-bias for a supply of $\qty{12}{V}$ and a collector current of $\qty{1.0}{mA}$. Take $V_\mathrm{BE} = \qty{0.65}{V}$. (a) Choose $R_\mathrm{E}$ to put the emitter at $\qty{1.2}{V}$. (b) Put the collector halfway between the supply and the edge of saturation, $\qty{0.2}{V}$ above the emitter. Choose $R_\mathrm{C}$ from the values 4.7, 5.6 and $\qty{6.8}{kΩ}$. (c) Make $R_\mathrm{Th}$ a tenth of $\beta R_\mathrm{E}$ for $\beta = 100$. Find $V_\mathrm{Th}$ with the base current of a part with $\beta = 150$, then $R_1$ and $R_2$. Round $R_2$ to 12 or $\qty{15}{kΩ}$, then choose $R_1$ from 68 or $\qty{82}{kΩ}$ to keep $V_\mathrm{Th}$. (d) Find $I_\mathrm{C}$ and the collector voltage for $\beta = 100$, 150 and 300.
+:::
+
+::: exercise exr:trn-input-resistance {level=3 kind=derivation}
+The stage of @fig:trn-amp has an unbypassed resistor $R_\mathrm{E}$ in its emitter. Neglect $r_\mathrm{o}$. (a) Use the model of @fig:trn-model to show that the base has the input resistance $r_\pi + (\beta + 1)R_\mathrm{E}$. (b) Show that the gain is $-\beta R_\mathrm{C}/\bigl(r_\pi + (\beta + 1)R_\mathrm{E}\bigr)$, and that this is @eq:trn-degen with a factor $\beta/(\beta + 1)$ on $R_\mathrm{E}$. (c) Take the stage of the lab without its load: $R_\mathrm{C} = \qty{4.7}{kΩ}$, $R_\mathrm{E} = \qty{100}{Ω}$ for signals and $I_\mathrm{C} = \qty{0.947}{mA}$. Find the input resistance of the stage, with the divider, and its gain for $\beta = 100$, 150 and 300. Which of the two depends on $\beta$?
+:::
+
+::: exercise exr:trn-mic-distortion {level=2 kind=estimation}
+A microphone gives peaks of $\qty{5}{mV}$. (a) Estimate the second-harmonic distortion and the output of the bypassed stage of @fig:trn-amp, with its gain of 155. (b) The same microphone drives the stage with $\qty{100}{Ω}$ of degeneration and a gain of 37. Find its output. At that output, what distortion would the bypassed stage have? Use the factor 4.7 of @sec:trn-limits to estimate the distortion of the degenerated stage.
+:::
+
+::: exercise exr:trn-pickup {level=2 kind=context}
+Take $\qty{4}{pF}$ from the collector to the base, and neglect the other capacitances. (a) In the lab, the stage has a gain of 28 and is fed from $\qty{212}{Ω}$, with an input resistance of $\qty{5.8}{kΩ}$. Find the corner that the Miller effect sets. (b) A guitar pickup, taken as a source with $\qty{100}{kΩ}$, drives the stage of the lab without its load: gain 37, input resistance $\qty{5.8}{kΩ}$. What fraction of its voltage reaches the stage? Find the Miller corner. (c) What gain would bring that corner down to $\qty{20}{kHz}$? Which problem of (b) matters more for a guitar?
+:::
+
+::: exercise exr:trn-lab-corner {level=2 kind=data}
+Use the sample record of @lab:trn-amp. (a) Find the gain in the middle of the band, as the mean from $\qty{1}{kHz}$ to $\qty{20}{kHz}$. (b) Find where the gain falls to $1/\sqrt2$ of that value. Interpolate between the two nearest frequencies, on a log scale of frequency. (c) The corner is near $1/(2\pi RC)$ with $R = \qty{820}{Ω} \parallel (1/g_\mathrm{m} + \qty{100}{Ω})$ and $1/g_\mathrm{m} = \qty{27}{Ω}$. Find the bypass capacitance that the record implies. (d) Towards what gain does the stage fall at the lowest frequencies?
+:::
+
+::: exercise exr:trn-battery-power {level=1 kind=computation}
+The stage of the lab runs on a $\qty{9.0}{V}$ battery, with $I_\mathrm{C} = \qty{0.95}{mA}$ and the collector at $\qty{4.5}{V}$. (a) Find the current of the battery, the divider included. How long does a battery of $\qty{500}{mA h}$ last? (b) Find the power that the battery gives, and the power of the transistor, with its emitter at $\qty{0.88}{V}$. (c) An output of $\qty{0.29}{V}$ peak goes into the load of $\qty{16.7}{kΩ}$, from $\qty{10.4}{mV}$ peak into $\qty{5.8}{kΩ}$. Find the two signal powers and their ratio. Where does the power of the output come from?
+:::
