@@ -8599,6 +8599,31 @@
   dim: 1
   unit: 1
   home: E2/04-transistors
+- symbol: 'A_0'
+  name: open-loop gain of an op-amp
+  dim: 1
+  unit: 1
+  home: E2/05-operational-amplifiers
+- symbol: '\beta_\mathrm{f}'
+  name: feedback fraction of a loop
+  dim: 1
+  unit: 1
+  home: E2/05-operational-amplifiers
+- symbol: 'G'
+  name: closed-loop gain of an amplifier
+  dim: 1
+  unit: 1
+  home: E2/05-operational-amplifiers
+- symbol: 'R_\mathrm{f}'
+  name: feedback resistor of an op-amp circuit
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/05-operational-amplifiers
+- symbol: 'V_\mathrm{OS}'
+  name: input offset voltage of an op-amp
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/05-operational-amplifiers
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T

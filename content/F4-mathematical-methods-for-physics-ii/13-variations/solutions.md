@@ -36,6 +36,24 @@ title: Solutions
 3. The constraint fixes one number, the length of the whole chain, not a value at each $x$. In the steps of @sec:var-constraints, $\lambda$ is fixed by the one change $\eta_2$, the same for the whole path.
 :::
 
+::: answer chk:var-fermat
+1. $\sin\theta_\text{air} = 1.333\times\sin 40^\circ = 0.857$, so the ray leaves at $59.0^\circ$ from the upright line.
+2. At the surface the angle from the upright line is $90^\circ - \alpha$, so @eq:var-ray-layers reads $n\sin\theta = C$ on both sides. In the air $n = 1$ and $\sin\theta$ is at most $1$, so $C \le 1$. In the water this needs $\sin\theta \le 1/1.333 = 0.750$, that is $\theta \le 48.6^\circ$.
+3. The time is stationary at the true point, so near it the change grows as the square of the shift. Twice the shift gives four times the change, about \qty{24}{ps}. The program gives \qty{25}{ps}.
+:::
+
+::: answer chk:var-action
+1. $\partial L/\partial x = -kx$ and $\partial L/\partial\dot x = m\dot x$, so the equation is $m\ddot x = -kx$. $L$ holds no $t$, so @eq:var-first-integral-x gives $L - \dot x\,\partial L/\partial\dot x = -\bigl(\tfrac12 m\dot x^2 + \tfrac12 kx^2\bigr) = C$: the energy stays the same.
+2. For a turn of $0.50$ in \qty{0.40}{s}, the steady rate has the least kinetic part, \qty{62.5}{mJ.s} against \qty{67.0}{mJ.s}. But it stays low for longer, so it takes away less potential energy, \qty{32.3}{mJ.s} against \qty{40.7}{mJ.s}. The true motion hurries up to where the potential energy is large, and what it gains there is more than what its speed costs.
+3. After half a period, $t_1 = \pi\sqrt{\ell/g} = \pi\sqrt{\qty{0.25}{m}/\qty{9.81}{m/s^2}} = \qty{0.502}{s}$.
+:::
+
+::: answer chk:var-race-lab
+1. The times grow by $\sqrt{5/3} = 1.291$ over sliding: \qty{0.658}{s} on the cycloid and \qty{0.824}{s} on the ramp. The ratio stays $1.253$.
+2. On a track of fixed shape every speed goes as $\sqrt{g}$, so every time goes as $1/\sqrt{g}$. Both times change by the same factor, and their ratio keeps its value.
+3. Rolling down a ramp of length $L$ and drop $H$ takes $t = L\sqrt{2.8/(gH)}$. With $H = \qty{0.39}{m}$ in place of \qty{0.40}{m}, $L$ falls by \qty{0.5}{\%} and $1/\sqrt{H}$ grows by \qty{1.3}{\%}. The time grows by \qty{0.8}{\%}, from \qty{0.756}{s} to \qty{0.761}{s}, about \qty{6}{ms}.
+:::
+
 ## The opening
 
 ::: answer exr:var-predict-check
@@ -262,4 +280,146 @@ A full period is four times the time from an end of the swing to the bottom.
 (b) $r = T/2\gamma = \qty{0.0050}{N}/\qty{0.050}{N/m} = \qty{0.10}{m}$, a loop of $2\pi r = \qty{63}{cm}$.
 
 (c) A short piece $\mathrm{d}s$ of thread is pulled outward with $2\gamma\,\mathrm{d}s$. The tension at its two ends holds it, and the ends bend through $\mathrm{d}s/\rho$, where $\rho$ is the radius of curvature. The balance is $T/\rho = 2\gamma$. The film cannot pull along the thread, so $T$ is the same all round, and so is $\rho$: the loop can rest only as a circle.
+:::
+
+## Light takes the quickest path
+
+::: answer exr:var-pool-torch
+(a) \qty{0.87}{m} from the point above the torch, leaving at $41.8^\circ$. (b) \qty{1.50}{m}, leaving at $70.5^\circ$. (c) $48.6^\circ$. (d) \qty{1.70}{m}.
+:::
+
+::: solution exr:var-pool-torch
+(a) The beam rises \qty{1.5}{m} at $30^\circ$ from the upright line, so it meets the surface $1.5\tan 30^\circ\ \unit{m} = \qty{0.866}{m}$ from the point above the torch. Snell's law gives $\sin\theta_\text{air} = 1.333\times 0.500 = 0.667$, so $\theta_\text{air} = 41.8^\circ$.
+
+(b) $1.5\tan 45^\circ\ \unit{m} = \qty{1.50}{m}$, and $\sin\theta_\text{air} = 1.333\times 0.707 = 0.943$, so $\theta_\text{air} = 70.5^\circ$. The beam leaves close to the level.
+
+(c) The beam can leave only while $1.333\sin\theta \le 1$, so up to $\theta = 48.6^\circ$, as in @chk:var-fermat.
+
+(d) All the light that leaves meets the surface within $1.5\tan 48.6^\circ\ \unit{m} = \qty{1.70}{m}$ of the point above the torch. Beyond that circle the surface sends the light back down, as a mirror.
+:::
+
+::: answer exr:var-round-mirror
+(b) At $\varphi = 0$, length $2R = \qty{2.000}{m}$, and at $\varphi = 90^\circ$, length $2\sqrt{R^2 + d^2} = \qty{2.236}{m}$. (c) The path through the top is the longest of its neighbours: \qty{2.189}{m} at $60^\circ$ and \qty{2.231}{m} at $80^\circ$.
+:::
+
+::: hint exr:var-round-mirror
+The points with the same length $AP + PB$ lie on an ellipse with $A$ and $B$ as its foci. Compare how much the ellipse and the mirror bend at the top.
+:::
+
+::: solution exr:var-round-mirror
+(a) Put the centre at the origin, $A$ at $(-d, 0)$, $B$ at $(d, 0)$ and $P$ at $(R\cos\varphi, R\sin\varphi)$. Then $PB^2 = (R\cos\varphi - d)^2 + R^2\sin^2\varphi = R^2 + d^2 - 2Rd\cos\varphi$, and $AP^2$ has $+2Rd\cos\varphi$.
+
+(b) The derivative is
+$$ L'(\varphi) = Rd\sin\varphi\left(\frac{1}{PB} - \frac{1}{AP}\right) . $$
+It is zero where $\sin\varphi = 0$, at $\varphi = 0$ and $180^\circ$, and where $AP = PB$, at $\varphi = 90^\circ$ and $270^\circ$. At $\varphi = 0$ the length is $(R - d) + (R + d) = 2R = \qty{2.000}{m}$, a straight path along the diameter and back. At $\varphi = 90^\circ$ it is $2\sqrt{R^2 + d^2} = \qty{2.236}{m}$.
+
+(c) At the top point $P = (0, R)$ the normal to the mirror is the radius, along the upright line. By symmetry $AP$ and $PB$ make the same angle with it, $\arctan(d/R) = 26.6^\circ$, so the law of reflection holds. Differentiate once more and put $\varphi = 90^\circ$, where $\cos\varphi = 0$ and $AP = PB = \sqrt{R^2 + d^2}$:
+$$ L''(90^\circ) = -\frac{2R^2d^2}{(R^2 + d^2)^{3/2}} = -0.358\ \unit{m} . $$
+It is negative, so the length is a maximum: at $60^\circ$ it is \qty{2.189}{m}, and at $80^\circ$ \qty{2.231}{m}. At $\varphi = 0$, by contrast, $L'' = Rd\,(1/(R - d) - 1/(R + d)) = \qty{0.667}{m}$ is positive, a minimum.
+
+(d) The ellipse with foci $A$ and $B$ through the top point has the half axes $\sqrt{R^2 + d^2} = \qty{1.118}{m}$ and $R = \qty{1.0}{m}$. At the top it bends with the radius $1.118^2/1.0\ \unit{m} = \qty{1.25}{m}$, less sharply than the mirror. So the mirror lies inside the ellipse on either side of $P$, and every nearby path is shorter. Light still goes through $P$, because the law of reflection holds there. A principle that said least would miss this path, so Fermat's principle must say stationary.
+:::
+
+::: answer exr:var-bernoulli-layers
+(c) \qty{0.673}{s} for $N = 8$, \qty{0.704}{s} for $N = 64$ and \qty{0.715}{s} for $N = 512$, all below \qty{0.721}{s}. (d) The middle speed of the top layer is far above the mean speed there.
+:::
+
+::: hint exr:var-bernoulli-layers
+In layer $i$, of thickness $h = 2R/N$, take $v_i = \sqrt{2g(i - \tfrac12)h}$. With $\sin\theta_i = qv_i$, the ray moves $h\tan\theta_i$ along and takes $h/(v_i\cos\theta_i)$. Halve the interval of $q$ until the steps add up to $\pi R$.
+:::
+
+::: solution exr:var-bernoulli-layers
+(a) With $n = k/\sqrt{y}$, @eq:var-ray-layers reads $k\cos\alpha/\sqrt{y} = C$. Square it and put $\cos^2\alpha = 1/(1 + y'^2)$: $y(1 + y'^2) = k^2/C^2$, a constant. Name it $2R$ and this is @eq:var-brach-first.
+
+(b) For a given $q$ the ray goes down layer by layer, with $\sin\theta_i = qv_i$, and the sum of $h\tan\theta_i$ tells how far along it ends. A larger $q$ tilts it more toward the level and takes it farther, so the method of halving finds the $q$ for which the sum is $\pi R = \qty{1.625}{m}$. For $N = 8$ it is $q = \qty{0.2252}{s/m}$, \qty{1.4}{\%} above the $1/\sqrt{4gR}$ of the cycloid.
+
+(c) The sum of $h/(v_i\cos\theta_i)$ gives \qty{0.673}{s} for $N = 8$, \qty{0.687}{s} for $16$, \qty{0.704}{s} for $64$ and \qty{0.715}{s} for $512$. The times creep up toward \qty{0.721}{s}, and the gap shrinks by about $\sqrt 8$ each time $N$ grows eightfold.
+
+(d) In each layer the speed is taken at the middle, but the bead goes slower than that in the upper half of the layer. The time per metre, $1/\sqrt{2gy}$, is largest near the top of each layer, so the middle value is too small. Most of the error is in the top layer, which starts at rest: going straight down, the true time there is $\sqrt 2 = 1.41$ times the time of the layer. The top layer gets thinner only as $1/N$, so the error shrinks slowly, as $1/\sqrt N$.
+:::
+
+::: answer exr:var-crouch
+(b) About \qty{120}{m} ahead, against \qty{290}{m} for the eye at \qty{1.5}{m}. (c) The ray must come down at $0.333^\circ$ whatever the height of the eye.
+:::
+
+::: solution exr:var-crouch
+(a) The ray is level where it touches the road, so @eq:var-ray-layers gives $C = n_\text{road}$. At the top of the layer $n_\text{top}\cos\alpha = n_\text{road}$, and with $\cos\alpha \approx 1 - \alpha^2/2$ this is $\alpha^2/2 \approx \Delta n$, or $\alpha = \sqrt{2\Delta n}$. Only the two indices enter, not the thickness $h$.
+
+(b) From \qty{0.50}{m} down to the top of the layer at \qty{0.20}{m}, the ray falls \qty{0.30}{m} at the slope $5.81\times 10^{-3}$. That takes $0.30/5.81\times 10^{-3}\ \unit{m} = \qty{51.6}{m}$. Inside the layer it goes \qty{68.9}{m} more to the road, so the patch begins at about \qty{120}{m}.
+
+(c) The slope of the last ray that turns is fixed, so the straight part of its way grows with the height of the eye above the layer. Bring the eye down and the patch comes nearer; lie on the road and only the \qty{69}{m} in the layer is left.
+:::
+
+::: answer exr:var-horizon
+(a) $\mathrm{d}n/\mathrm{d}y = \qty{-2.67e-8}{m^{-1}}$. (b) \qty{37500}{km}, about $5.9$ times the radius of the Earth. (c) \qty{4.65}{km} without the bending and \qty{5.11}{km} with it.
+:::
+
+::: hint exr:var-horizon
+Because $n - 1$ goes as $p/T$, its logarithmic derivative is $p'/p - T'/T$. For (c), measured against the bent ray, the ground has the curvature $1/R_\text{E} - 1/R$, with $R$ the radius of (b).
+:::
+
+::: solution exr:var-horizon
+(a) At the ground $n - 1 = 2.93\times 10^{-4}\times 273/288 = 2.777\times 10^{-4}$. Since $n - 1$ goes as $p/T$,
+$$ \frac{\mathrm{d}n}{\mathrm{d}y} = (n - 1)\left(\frac{1}{p}\frac{\mathrm{d}p}{\mathrm{d}y} - \frac{1}{T}\frac{\mathrm{d}T}{\mathrm{d}y}\right) . $$
+Here $(1/p)\,\mathrm{d}p/\mathrm{d}y = -g/(R_\text{s}T) = -9.81/(287\times 288)\ \unit{m^{-1}} = \qty{-1.187e-4}{m^{-1}}$ and $(1/T)\,\mathrm{d}T/\mathrm{d}y = -0.0065/288\ \unit{m^{-1}} = \qty{-2.26e-5}{m^{-1}}$. So $\mathrm{d}n/\mathrm{d}y = 2.777\times 10^{-4}\times(-9.61\times 10^{-5})\ \unit{m^{-1}} = \qty{-2.67e-8}{m^{-1}}$.
+
+(b) Square @eq:var-ray-layers as $n^2 = C^2(1 + y'^2)$ and take $\mathrm{d}/\mathrm{d}x$, as for the mirage: $y'' = (\mathrm{d}n/\mathrm{d}y)\,n/C^2$. A level ray has $C = n$, so $y'' = (\mathrm{d}n/\mathrm{d}y)/n$, and the radius of its bend is $n/|\mathrm{d}n/\mathrm{d}y| = \qty{3.75e7}{m} = \qty{37500}{km}$. The index falls upward, so the ray bends down, the same way as the ground, but $5.9$ times less sharply.
+
+(c) Without the bending the horizon is $\sqrt{2R_\text{E}h} = \sqrt{2\times\qty{6.371e6}{m}\times\qty{1.7}{m}} = \qty{4.65}{km}$ away. Seen from a ray that bends down, the ground bends away only with $1/R_\text{E} - 1/\qty{37500}{km}$, as for an Earth of radius \qty{7680}{km}. Then $\sqrt{2\times\qty{7.68e6}{m}\times\qty{1.7}{m}} = \qty{5.11}{km}$, about a tenth farther.
+:::
+
+## A look at Hamilton's principle
+
+::: answer exr:var-small-swings
+(a) $\theta = 0.50\sin\omega t/\sin\omega t_1$ with $\omega = \qty{3.132}{s^{-1}}$; it starts at \qty{1.649}{rad/s}, \qty{0.5}{\%} above \qty{1.641}{rad/s}. (b) \qty{29.80}{mJ.s}. (c) \qty{25.77}{mJ.s}, against \qty{26.35}{mJ.s} for the full pendulum.
+:::
+
+::: solution exr:var-small-swings
+(a) With $L = \tfrac12 m\ell^2\dot\theta^2 - \tfrac12 mg\ell\theta^2$ the Euler-Lagrange equation is $m\ell^2\ddot\theta = -mg\ell\theta$, or $\ddot\theta = -\omega^2\theta$ with $\omega = \sqrt{g/\ell} = \qty{3.132}{s^{-1}}$. The solution that is zero at $t = 0$ is $\theta = A\sin\omega t$, and the end fixes $A = 0.50/\sin(1.2528) = 0.526$. At the start $\dot\theta = A\omega = \qty{1.649}{rad/s}$. The full pendulum needs a little less, \qty{1.641}{rad/s}, because its restoring torque $\sin\theta$ is weaker than $\theta$.
+
+(b) With $\theta = \theta_1t/t_1$,
+$$ S = \frac{m\ell^2\theta_1^2}{2t_1} - \frac{mg\ell\theta_1^2t_1}{6} = (62.5 - 32.7)\ \unit{mJ.s} = \qty{29.80}{mJ.s} , $$
+a little below the \qty{30.21}{mJ.s} of the full pendulum, whose potential energy $mg\ell(1 - \cos\theta)$ is smaller than $\tfrac12 mg\ell\theta^2$.
+
+(c) By parts, $\int\dot\theta^2\,\mathrm{d}t = \bigl[\theta\dot\theta\bigr]_0^{t_1} - \int\theta\ddot\theta\,\mathrm{d}t = \theta_1\dot\theta(t_1) + \omega^2\int\theta^2\,\mathrm{d}t$. The last term cancels the potential part of the action, and $S = \tfrac12 m\ell^2\theta_1\dot\theta(t_1)$. Here $\dot\theta(t_1) = A\omega\cos\omega t_1 = \qty{0.515}{rad/s}$, so $S = \tfrac12\times 0.200\times 1.00^2\times 0.50\times 0.515\ \unit{J.s} = \qty{25.77}{mJ.s}$.
+:::
+
+::: answer exr:var-angular-momentum
+(a) $mr^2\dot\varphi$ stays the same: the angular momentum. (b) $\tfrac12 m(\dot r^2 + r^2\dot\varphi^2) + U(r)$ stays the same: the energy. (c) \qty{10}{km/s}.
+:::
+
+::: solution exr:var-angular-momentum
+(a) $L$ holds $\dot\varphi$ but not $\varphi$, so the Euler-Lagrange equation for $\varphi$ is the case of @eq:var-first-integral-y: $\partial L/\partial\dot\varphi = mr^2\dot\varphi$ does not change. This is the angular momentum about the centre. The equation for $r$ does not have this form, because $L$ holds $r$.
+
+(b) $L$ does not hold the time, so @eq:var-first-integral-x applies, with a term for each of $r$ and $\varphi$: $\dot r\,\partial L/\partial\dot r + \dot\varphi\,\partial L/\partial\dot\varphi - L = \tfrac12 m(\dot r^2 + r^2\dot\varphi^2) + U(r)$ is constant. This is the energy.
+
+(c) The speed at right angles to the line to the Sun is $r\dot\varphi$, and $r\cdot r\dot\varphi$ stays the same. At four times the distance it is a quarter: \qty{10}{km/s}.
+:::
+
+## Lab: the marble race
+
+::: answer exr:var-groove
+(b) $r_\text{c} = r/\sqrt 2$. (c) \qty{0.684}{s} and \qty{0.857}{s}, with the ratio $1.253$ as before.
+:::
+
+::: solution exr:var-groove
+(a) The marble turns about the line of contact, so its centre moves at $v = \omega r_\text{c}$. Its kinetic energy is $\tfrac12 mv^2 + \tfrac12\cdot\tfrac25 mr^2\omega^2 = \tfrac12 mv^2\bigl(1 + \tfrac25 r^2/r_\text{c}^2\bigr)$. On the bottom of a wide channel $r_\text{c} = r$ and the factor is $\tfrac75$.
+
+(b) Each wall is $45^\circ$ from the upright line. The radius to a point of contact is at right angles to the wall, so it is $45^\circ$ from the upright line too, and the contact is $r\cos 45^\circ = r/\sqrt 2$ below the centre.
+
+(c) Now $r^2/r_\text{c}^2 = 2$ and the factor is $1 + \tfrac45 = 1.8$. The times grow by $\sqrt{1.8} = 1.342$ over sliding: $0.509\times 1.342\ \unit{s} = \qty{0.684}{s}$ on the cycloid and $0.639\times 1.342\ \unit{s} = \qty{0.857}{s}$ on the ramp. Both are $\sqrt{1.8/1.4} = 1.134$ times the times on a wide channel, and the ratio does not change.
+:::
+
+::: answer exr:var-marble-drag
+(a) \qty{5.36}{g} and \qty{0.0526}{N}. (b) \qty{2.41}{m/s}. (c) \qty{3.3e-4}{N}, \qty{0.63}{\%} of the weight. (d) About \qty{0.7}{\%} of the energy: far too little for a time \qty{3}{\%} too long.
+:::
+
+::: solution exr:var-marble-drag
+(a) The volume is $\tfrac43\pi\times(\qty{0.008}{m})^3 = \qty{2.14e-6}{m^3}$, so the mass is \qty{5.36}{g} and the weight $\qty{5.36e-3}{kg}\times\qty{9.81}{m/s^2} = \qty{0.0526}{N}$.
+
+(b) Rolling, $mg\times 2R = \tfrac75\cdot\tfrac12 mv^2$, so $v = \sqrt{2\times 9.81\times 0.414/1.4}\ \unit{m/s} = \qty{2.41}{m/s}$.
+
+(c) The area across is $\pi\times(\qty{0.008}{m})^2 = \qty{2.01e-4}{m^2}$, and the drag is $\tfrac12\times 1.2\times 0.47\times 2.01\times 10^{-4}\times 2.41^2\ \unit{N} = \qty{3.3e-4}{N}$, \qty{0.63}{\%} of the weight. With the viscosity of air, \qty{1.8e-5}{Pa.s}, the Reynolds number $\rho vD/\mu$ is about $2600$, where $C_\text{d} \approx 0.47$ holds.
+
+(d) On the ramp the square of the speed grows in proportion to the distance, and so does the drag. Its work is half the drag at the end times the length: $\tfrac12\times\qty{3.2e-4}{N}\times\qty{0.894}{m} = \qty{1.4e-4}{J}$. The marble gains $mgH = \qty{0.021}{J}$, so drag takes \qty{0.7}{\%}. The speed falls by less than half of that, and the time grows by less than \qty{0.4}{\%}. The extra \qty{3}{\%} of the lab comes from the foam, not from the air.
 :::

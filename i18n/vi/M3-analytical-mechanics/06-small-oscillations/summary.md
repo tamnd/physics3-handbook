@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/06-small-oscillations/summary.md
-source_hash: "74725782"
+source_hash: "8e66a84b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,16 @@ reviewed_by: ""
 - Dao động uốn của CO$_2$, với $U = \tfrac12\kappa\delta^2$, có dạng mode $(1, -2m_\mathrm{O}/m_\mathrm{C}, 1)$ vuông góc với trục phân tử và $\omega_\mathrm{b}^2/\omega_\mathrm{a}^2 = 2\kappa/(kl^2)$, không chứa khối lượng nào. Các giá trị đo được 667 và \qty{2349}{cm^-1} cho $\kappa/l^2 = 0{,}040k$.
 - Cacbon-13 để nguyên dao động co giãn đối xứng, và hạ dao động co giãn phản đối xứng cùng dao động uốn theo cùng một thừa số 0,9715.
 - Một mode chỉ hấp thụ ánh sáng hồng ngoại nếu nó làm dịch chuyển điện tích. Dao động co giãn đối xứng của CO$_2$ giữ nguyên đối xứng gương và không làm dịch chuyển điện tích nào, còn dao động co giãn phản đối xứng và các dao động uốn thì có. N$_2$, O$_2$ và Ar không có mode nào như vậy.
-- Dao động uốn ở \qty{667}{cm^-1} nằm ngay trên đỉnh phát xạ của mặt đất ở \qty{288}{K}, đỉnh này ở gần \qty{565}{cm^-1}. Dải từ 600 đến \qty{750}{cm^-1} chứa \qty{15.6}{\%} lượng phát xạ đó.
+- Dao động uốn ở \qty{667}{cm^-1} nằm cao hơn một chút so với đỉnh phát xạ của mặt đất ở \qty{288}{K}, đỉnh này ở gần \qty{565}{cm^-1}. Dải từ 600 đến \qty{750}{cm^-1} chứa \qty{15.6}{\%} lượng phát xạ đó.
+- Một phép đối xứng của $U$ dọc theo một cột $\mathbf{a}$ cho $\mathsf{K}\mathbf{a} = \mathbf{0}$, tức một mode không. Tọa độ chuẩn $\zeta_0$ của nó là tọa độ cyclic và trôi với tốc độ không đổi, và động lượng của nó là động lượng toàn phần hoặc mômen động lượng.
+- Một con lắc trên một xe tự do có $\omega^2 = (g/l)(1 + m/M)$ bên cạnh $\omega = 0$. Với \qty{0.50}{kg}, \qty{0.20}{kg} và \qty{0.50}{m}, dao động có tần số \qty{5.24}{rad/s}. Một cú búng vào xe đưa tỉ phần $M/(M + m)$ năng lượng của nó, ở đây là 71,4 phần trăm, vào chuyển động trôi.
+- Một vị trí cân bằng là bền nếu mọi $\omega^2$ đều lớn hơn không, và chỉ một giá trị nhỏ hơn không cũng làm nó không bền. Giá trị bằng không được để cho các số hạng bậc cao hơn quyết định. Một giá trị $\omega^2 = -\gamma^2$ làm độ lệch tăng như $\mathrm{e}^{\gamma t}$, và số giá trị như vậy đếm số hướng rơi.
+- Ở đáy một vòng quay với tốc độ $1{,}5\,\Omega_\mathrm{c}$, $\gamma = 1{,}118\,\Omega_\mathrm{c}$. Trên một vòng bán kính \qty{0.12}{m}, một độ lệch \qty{1.0}{mm} đạt \qty{0.2}{rad} sau \qty{0.38}{s}. Các vị trí cân bằng nghiêng ở $63{,}6^\circ$ dao động với \qty{12.15}{rad/s}.
+- Gần một chỗ rẽ nhánh có đối xứng gương, $\omega^2 = \Omega_\mathrm{c}^2 - \Omega^2$ ở đáy và $\omega^2 \approx 2(\Omega^2 - \Omega_\mathrm{c}^2)$ ở các vị trí cân bằng mới. Tại chỗ rẽ nhánh thế năng là bậc bốn, và chu kì $10{,}49/(A\Omega_\mathrm{c})$ tăng khi biên độ giảm.
+- Rung nhanh điểm treo có thể giữ một con lắc đứng thẳng nếu $a^2\omega_\mathrm{d}^2 > 2gl$. Hàm Lagrange phụ thuộc thời gian thì không có $\mathsf{K}$ cố định, và điều này cần lấy trung bình theo các lần rung.
+- Con lắc Wilberforce, với tọa độ nhân $\sqrt m$ và $\sqrt I$, có ma trận độ cứng gồm $\omega_z^2$, $\omega_\theta^2$ và hệ số liên kết $\beta$. Các mode của nó là $\omega_\pm^2 = \bar\omega^2 \pm \sqrt{\Delta^2 + \beta^2}$, và nhiều nhất $\beta^2/(\beta^2 + \Delta^2)$ năng lượng đến được chuyển động quay.
+- Tại điểm chỉnh khớp $T_\mathrm{b} \approx 2\pi\bar\omega/\beta$: một phách \qty{20.0}{s} ở \qty{7.07}{rad/s} cho $\beta = \qty{2.22}{s^-2}$. Lệch 2 phần trăm, phách kéo dài \qty{18.1}{s} và chuyển động quay nhận nhiều nhất 0,83 năng lượng.
+- Các đai ốc chỉnh chuyển động quay: $1/\omega_\theta^2$ tăng theo một đường thẳng của $r^2$, đường này gặp $1/\omega_z^2$ tại điểm chỉnh khớp. Tỉ phần giảm còn một nửa ở chỗ $\Delta = \beta$.
 
 ## Kí hiệu
 
@@ -44,3 +53,29 @@ reviewed_by: ""
 | $\delta$ | góc uốn của CO$_2$ tại nguyên tử cacbon | @sec:sml-molecule |
 | $\kappa$ | độ cứng ứng với góc đó | @sec:sml-molecule |
 | $\omega_\mathrm{a}$, $\omega_\mathrm{b}$ | tần số góc của dao động co giãn phản đối xứng và của dao động uốn | @sec:sml-molecule |
+| $\mathbf{a}_0$ | dạng đã đổi thang của một mode không | @sec:sml-zero-modes |
+| $\zeta_0$ | tọa độ chuẩn của một mode không | @sec:sml-zero-modes |
+| $M$ | khối lượng của xe | @sec:sml-zero-modes |
+| $\gamma$ | tốc độ tăng của một mode không bền | @sec:sml-stability |
+| $\Omega$ | tốc độ quay của vòng | @sec:sml-stability |
+| $\Omega_\mathrm{c}$ | tốc độ $\sqrt{g/R}$ mà trên nó đáy vòng không bền | @sec:sml-stability |
+| $\theta_\mathrm{b}$ | góc của vị trí nằm yên nghiêng trên vòng quay | @sec:sml-stability |
+| $u_2$ | hệ số của $\tfrac12\theta^2$ trong thế năng hiệu dụng gần chỗ rẽ nhánh | @sec:sml-stability |
+| $u_4$ | hệ số của $\tfrac14\theta^4$ trong thế năng hiệu dụng gần chỗ rẽ nhánh | @sec:sml-stability |
+| $A$ | biên độ | @sec:sml-stability |
+| $a$ | biên độ rung của điểm treo | @sec:sml-stability |
+| $\omega_\mathrm{d}$ | tần số góc rung của điểm treo | @sec:sml-stability |
+| $z$ | độ cao của quả nặng so với vị trí nằm yên | @sec:sml-wilberforce-lab |
+| $I$ | mômen quán tính của quả nặng đối với trục lò xo | @sec:sml-wilberforce-lab |
+| $k_\theta$ | độ cứng xoắn của lò xo | @sec:sml-wilberforce-lab |
+| $\epsilon$ | hệ số liên kết giữa dao động nảy và chuyển động quay | @sec:sml-wilberforce-lab |
+| $\omega_z$ | tần số góc của dao động nảy khi giữ yên chuyển động quay | @sec:sml-wilberforce-lab |
+| $\omega_\theta$ | tần số góc của chuyển động quay khi giữ yên dao động nảy | @sec:sml-wilberforce-lab |
+| $\beta$ | hệ số liên kết $\epsilon/(2\sqrt{mI})$ trong ma trận độ cứng đã đổi thang | @sec:sml-wilberforce-lab |
+| $\omega_\pm$ | tần số góc của hai mode của con lắc Wilberforce | @sec:sml-wilberforce-lab |
+| $\bar\omega$ | căn bậc hai của trung bình cộng của $\omega_z^2$ và $\omega_\theta^2$ | @sec:sml-wilberforce-lab |
+| $\Delta$ | một nửa hiệu $\omega_z^2 - \omega_\theta^2$ | @sec:sml-wilberforce-lab |
+| $T_\mathrm{b}$ | chu kì phách | @sec:sml-wilberforce-lab |
+| $I_0$ | mômen quán tính của quả nặng và thanh ren, chưa kể các đai ốc | @sec:sml-wilberforce-lab |
+| $m_\mathrm{nut}$ | khối lượng của một cặp đai ốc khóa chặt | @sec:sml-wilberforce-lab |
+| $r$ | khoảng cách từ một cặp đai ốc tới trục | @sec:sml-wilberforce-lab |
