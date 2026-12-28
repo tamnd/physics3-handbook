@@ -18,7 +18,7 @@ Trong lúc tiếp xúc, bộ giảm va tích trữ thế năng đàn hồi như 
 Hai xe lăn của @ex:mom-elastic-carts: (a) trước va chạm; (b) lúc nén nhiều nhất, khi hai xe chuyển động cùng nhau; (c) sau va chạm. Phần động năng mà bộ giảm va tích trữ ở (b) được trả lại ở (c).
 :::
 
-Như vậy, va chạm đàn hồi cho hai phương trình với hai ẩn $v_1'$ và $v_2'$. Ta giải hệ này bằng phương pháp cộng (math3:S14, Chương 7 và 8).
+Như vậy, va chạm đàn hồi cho hai phương trình với hai ẩn $v_1'$ và $v_2'$. Ta giải hệ này bằng phương pháp thế (math3:S14, Chương 7 và 8).
 
 ::: derivation der:mom-elastic-1d (Các vận tốc sau va chạm đàn hồi)
 Hai xe lăn có khối lượng $m_1 > 0$ và $m_2 > 0$ chuyển động trên đường ray thẳng, chiều dương hướng sang phải. Vận tốc của hai xe là $v_1$ và $v_2$ trước va chạm, $v_1'$ và $v_2'$ sau va chạm. Tổng các ngoại lực tác dụng lên hai xe bằng không, và va chạm là đàn hồi.
