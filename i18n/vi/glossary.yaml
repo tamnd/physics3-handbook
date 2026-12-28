@@ -208,6 +208,16 @@ entries:
     home: S15
     source: GDPT 2018
     note: a rigid bar that turns about a fixed point, the fulcrum (điểm tựa)
+  - en: radian
+    vi: radian
+    home: S15
+    source: TCVN
+    note: the SI unit of angle, symbol rad; an angle in radians is the arc over the radius
+  - en: angular displacement
+    vi: độ dịch chuyển góc
+    home: S15
+    source: GDPT 2018
+    note: the angle through which a body turns about an axis; also góc quay
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
