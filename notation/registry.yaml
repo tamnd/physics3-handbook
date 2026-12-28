@@ -238,6 +238,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the number of slits of a grating'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the number of atoms in a molecule'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -4551,6 +4554,9 @@ symbols:
       # R1 Special Relativity, chapter 1
       - scope: R1/01-the-problem
         meaning: 'the dielectric constant of the plastic of a cable'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the stiffness of that angle'
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -4641,6 +4647,9 @@ symbols:
       # R1 Special Relativity, chapter 2
       - scope: R1/02-the-two-postulates
         meaning: 'the offset of clock B from clock A'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the angle by which CO$_2$ bends at the carbon'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -5650,6 +5659,9 @@ symbols:
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: a mode shape
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the shapes of two modes'
   # M2 Oscillations and Waves, chapter 5
   - latex: 'y_j'
     macro: 'y_j'
@@ -9244,6 +9256,10 @@ symbols:
     macro: '\mathbf{b}'
     meaning: the column of the data
     volume: F3
+    local:
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the shapes of two modes'
   - latex: '\mathbf{r}'
     macro: '\mathbf{r}'
     meaning: 'the residual, $\mathbf{b} - \mathsf{A}\mathbf{x}$'
@@ -12976,3 +12992,52 @@ symbols:
     meaning: 'the net force on a body, in N, and the net torque on it, in N m'
     concept: static-equilibrium-s15
     volume: S15
+  # M3 Analytical Mechanics, chapter 6
+  - latex: 'q^0'
+    macro: 'q^0'
+    meaning: 'the coordinates of a balance'
+    volume: M3
+  - latex: '\eta_j'
+    macro: '\eta_j'
+    meaning: 'the shift of the coordinate $q_j$ from its balance'
+    volume: M3
+  - latex: '\boldsymbol\eta'
+    macro: '\boldsymbol\eta'
+    meaning: 'the column of the shifts'
+    volume: M3
+  - latex: 'M_{jk}'
+    macro: 'M_{jk}'
+    meaning: 'the entry of $\mathsf{M}$ in row $j$ and column $k$'
+    concept: mass-matrix
+    volume: M3
+  - latex: 'K_{jk}'
+    macro: 'K_{jk}'
+    meaning: 'the entry of $\mathsf{K}$ in row $j$ and column $k$'
+    concept: stiffness-matrix
+    volume: M3
+  - latex: '\mathcal{L}_2'
+    macro: '\mathcal{L}_2'
+    meaning: 'the quadratic Lagrangian'
+    concept: small-oscillation-approximation
+    volume: M3
+  - latex: '\mathsf{\Omega}^2'
+    macro: '\mathsf{\Omega}^2'
+    meaning: 'the diagonal matrix of the values $\omega_\alpha^2$'
+    volume: M3
+  - latex: '\omega_\alpha'
+    macro: '\omega_\alpha'
+    meaning: 'the angular frequency of mode $\alpha$'
+    volume: M3
+  - latex: '\zeta_\alpha'
+    macro: '\zeta_\alpha'
+    meaning: 'the normal coordinate of mode $\alpha$'
+    concept: normal-coordinate
+    volume: M3
+  - latex: '\omega_\mathrm{a}'
+    macro: '\omega_\mathrm{a}'
+    meaning: 'the angular frequency of the antisymmetric stretch'
+    volume: M3
+  - latex: '\omega_\mathrm{b}'
+    macro: '\omega_\mathrm{b}'
+    meaning: 'the angular frequency of the bend'
+    volume: M3

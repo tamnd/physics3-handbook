@@ -6283,6 +6283,34 @@ entries:
     vi: cơ cấu bốn thanh
     home: M3
     source: university textbooks
+  - en: mass matrix
+    vi: ma trận khối lượng
+    home: M3
+    source: university textbooks
+    note: the matrix M of the kinetic energy near a balance, T = (1/2) qdot^T M qdot
+  - en: small-oscillation approximation
+    vi: gần đúng dao động nhỏ
+    home: M3
+    source: university textbooks
+    note: keep the Lagrangian near a stable balance to second order in the shifts and their rates
+  - en: vibrational mode count
+    vi: số mode dao động
+    home: M3
+    source: translation of the English term
+    note: 3N - 6 for a bent molecule of N atoms, 3N - 5 for a straight one
+  - en: symmetric stretch
+    vi: dao động co giãn đối xứng
+    home: M3
+    source: university textbooks
+  - en: antisymmetric stretch
+    vi: dao động co giãn phản đối xứng
+    home: M3
+    source: university textbooks
+  - en: bend
+    vi: dao động uốn
+    home: M3
+    source: university textbooks
+    note: the vibration of a molecule that changes the angle between two bonds
   # F5, chapter 1
   - en: time step
     vi: bước thời gian

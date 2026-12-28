@@ -4,4 +4,4 @@ NIST Computational Chemistry Comparison and Benchmark Database, NIST Standard Re
 
 The CCCBDB takes the three wave numbers from G. Herzberg, *Infrared and Raman Spectra of Polyatomic Molecules* (Van Nostrand, New York, 1945). Cite that book too.
 
-In the book: `refs/cccbdb2022.yaml` and `refs/herzberg1945.yaml`. Used in F3, Chapter 11 (the modes of CO2).
+In the book: `refs/cccbdb2022.yaml` and `refs/herzberg1945.yaml`. Used in F3, Chapter 11 (the modes of CO2), and in M3, Chapter 6 (the bend of CO2 and the modes that light can drive).
