@@ -478,7 +478,7 @@ At $R$ this is zero for the first time if $KR = \pi$. That is twice the value of
 ## Molecules
 
 ::: answer exr:agm-isotope
-(a) 7.172 units. (b) $\qty{110.189}{GHz}$. (c) 7.200 units and $\qty{109.769}{GHz}$. (d) By 0.005 %, or $\qty{0.006}{pm}$. (e) $\qty{13200}{km/s}$. No.
+(a) 7.172 units. (b) $\qty{110.189}{GHz}$. (c) 7.200 units and $\qty{109.769}{GHz}$. (d) By 0.005 %, or $\qty{0.006}{pm}$. (e) About $\qty{13000}{km/s}$. No.
 :::
 
 ::: solution exr:agm-isotope
@@ -490,7 +490,7 @@ At $R$ this is zero for the first time if $KR = \pi$. That is twice the value of
 
 (d) $\nu$ goes as $1/(\mu r_0^2)$. The measured line of ${}^{13}$CO is higher by the factor $110.201/110.189 = 1.00011$. So $r_0$ is smaller by half of this, 0.005 %. The heavier molecule has a smaller step $\hbar\omega$, and in its lowest state it sits lower in the well. The well is wider on the outer side. So the mean distance is a little shorter, further down.
 
-(e) The frequency is lower by the part $5.070/115.271 = 0.044$. So the speed is about 4.4 % of the speed of light. Clouds in our galaxy move at some hundred kilometres each second at most. There the two lines are never mixed up. For a distant galaxy one line is not enough.
+(e) The frequency is lower by the part $5.070/115.271 = 0.044$. So the simple rule for slow motion gives 4.4 % of the speed of light, about $\qty{13000}{km/s}$. The full rule of relativity gives 4.5 %. Clouds in our galaxy move at some hundred kilometres each second at most. There the two lines are never mixed up. For a distant galaxy one line is not enough.
 :::
 
 ::: answer exr:agm-two-clouds

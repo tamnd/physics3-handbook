@@ -1,7 +1,7 @@
 /* Q2, chapter 7, fig:agm-rotor-levels. A stick with two masses at its ends turns in space. Its lines h l/(4 pi^2 I) stand
    below the axis of the frequency, the measured lines of carbon monoxide above it. Only I = mu r^2 decides. */
 phbFigure("agm-rotor", (function () {
-  var W = 420, HT = 214, X0 = 24, X1 = 396, TOP = 620, YA = 138, CX = 210, CY = 46;
+  var W = 420, HT = 214, X0 = 92, X1 = 396, TOP = 620, YA = 138, CX = 210, CY = 46;
   var H = 6.62607015e-34, U = 1.66053906660e-27, MEASURED = [115.2712018, 230.538, 345.7959899, 461.0407682, 576.2679305];
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
@@ -30,7 +30,7 @@ phbFigure("agm-rotor", (function () {
       for (i = 0; i <= 600; i += 100) out.push(ln("tick", at(i), YA - 3, at(i), YA + 3), tx(at(i), HT - 20, i));
       MEASURED.forEach(function (g) { out.push(ln("line", at(g), YA - 30, at(g), YA)); });
       for (i = 1; i * m.line <= TOP && i < 80; i++) out.push(ln("path", at(i * m.line), YA, at(i * m.line), YA + 30));
-      out.push(tx(X0, YA - 22, vi ? "đo được" : "measured", "start"), tx(X0, YA + 24, vi ? "tính được" : "yours", "start"));
+      out.push(tx(X0 - 14, YA - 12, vi ? "đo được" : "measured", "end"), tx(X0 - 14, YA + 20, vi ? "tính được" : "yours", "end"));
       out.push(tx(X1 + 10, HT - 4, "GHz", "end"));
       return out.join("");
     },
