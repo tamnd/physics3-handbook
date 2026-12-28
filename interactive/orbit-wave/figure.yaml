@@ -1,0 +1,49 @@
+# Q1, chapter 11, fig:dbw-orbit-waves. You set the radius r of a circular orbit of hydrogen, in units of a_0. The
+# model uses eq:dbw-orbit-count: the wavelength on the orbit is lambda = 2 pi sqrt(a_0 r), in nm, and the circle
+# holds N = sqrt(r/a_0) wavelengths. The wave closes on itself only when N is a whole number n, at r = n^2 a_0
+# (eq:bhr-radius); the figure calls it closed within 0.02 of a whole number. Checks: the text of
+# sec:dbw-standing-waves (r = a_0: lambda_1 = 2 pi a_0 = 0.332 nm, N = 1; r = 6.25 a_0: N = 2.5, out of step) and the
+# orbits n = 2, 3 and 4. a_0 = 5.29177210544e-11 m (CODATA 2022).
+inputs:
+  - key: r
+    label:
+      en: "Radius of the orbit, <var>r</var>/<var>a</var><sub>0</sub>"
+      vi: "Bán kính quỹ đạo, <var>r</var>/<var>a</var><sub>0</sub>"
+    min: 0.5
+    max: 17
+    step: 0.05
+    start: 1
+readout:
+  - key: lam
+    label:
+      en: "Wavelength on the orbit, <var>λ</var>"
+      vi: "Bước sóng trên quỹ đạo, <var>λ</var>"
+    unit: "nm"
+    digits: 3
+  - key: N
+    label:
+      en: "Wavelengths on the circle, <var>N</var>"
+      vi: "Số bước sóng trên vòng tròn, <var>N</var>"
+    digits: 2
+say:
+  closed:
+    en: "A whole number of wavelengths fits on the circle, so the wave joins itself. This is the orbit n = {n} of Bohr, where r = n²a₀."
+    vi: "Vòng tròn chứa vừa đúng một số nguyên bước sóng, nên sóng khép kín. Đây là quỹ đạo n = {n} của Bohr, tại r = n²a₀."
+  open:
+    en: "The circle holds {N} wavelengths, not a whole number. The wave meets itself out of step, and de Broglie's picture allows no orbit here."
+    vi: "Vòng tròn chứa {N} bước sóng, không phải một số nguyên. Sóng gặp lại chính nó nhưng lệch pha, nên theo de Broglie không có quỹ đạo nào ở đây."
+checks:
+  # the start, the smallest orbit: lambda_1 = 2 pi a_0 = 0.332 nm
+  - in: {}
+    out: {N: 1, lam: 0.3324918474184339, n: 1, say: closed}
+  - in: {r: 4}
+    out: {N: 2, lam: 0.6649836948368678, n: 2, say: closed}
+  # two and a half wavelengths: out of step
+  - in: {r: 6.25}
+    out: {N: 2.5, lam: 0.8312296185460848, say: open}
+  - in: {r: 9}
+    out: {N: 3, lam: 0.9974755422553017, n: 3, say: closed}
+  - in: {r: 16}
+    out: {N: 4, lam: 1.3299673896737356, n: 4, say: closed}
+  - in: {r: 0.5}
+    out: {N: 0.7071067811865476, lam: 0.23510723999881752, say: open}

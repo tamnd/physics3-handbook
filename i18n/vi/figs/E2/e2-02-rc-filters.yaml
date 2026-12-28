@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-02-rc-filters.py in Vietnamese.
+'Two circuits. In the first, the low-pass filter, a source of a sine V in feeds a resistor R in series and then a capacitor C to ground, and the output V out is taken across the capacitor. In the second, the high-pass filter, the capacitor comes first in series and the resistor goes to ground, and the output V out is taken across the resistor.': 'Hai mạch điện. Ở mạch thứ nhất, bộ lọc thông thấp, một nguồn hình sin V vào cấp điện cho một điện trở R mắc nối tiếp rồi một tụ điện C nối xuống đất, và tín hiệu ra V ra lấy trên hai bản tụ. Ở mạch thứ hai, bộ lọc thông cao, tụ điện đứng trước, mắc nối tiếp, còn điện trở nối xuống đất, và tín hiệu ra V ra lấy trên hai đầu điện trở.'
+'(a)~low-pass': '(a)~thông thấp'
+'(b)~high-pass': '(b)~thông cao'

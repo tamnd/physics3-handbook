@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-11-neutron-diffractometer.py in Vietnamese.
+'reactor': 'lò phản ứng'
+'moderator': 'chất làm chậm'
+'collimator': 'ống chuẩn trực'
+'monochromator crystal': 'tinh thể đơn sắc'
+'sample': 'mẫu'
+'detector': 'đầu dò'
+'A schematic, not to scale. At the left, a large box labelled reactor holds a smaller box labelled moderator. A beam leaves it to the right through a narrow channel labelled collimator and meets a tilted plate labelled monochromator crystal. The beam turns there and goes up to the right to a small circle labelled sample. A box labelled detector sits on a dashed arc around the sample, at the angle 2 theta from the straight-on direction of the beam, and a curved double arrow along the arc shows that the detector turns.': 'Hình vẽ sơ đồ, không theo tỉ lệ. Bên trái, một hộp lớn ghi lò phản ứng chứa một hộp nhỏ hơn ghi chất làm chậm. Một chùm rời hộp nhỏ sang phải qua một kênh hẹp ghi ống chuẩn trực và gặp một tấm nghiêng ghi tinh thể đơn sắc. Tại đó chùm đổi hướng và đi lên phía phải tới một vòng tròn nhỏ ghi mẫu. Một hộp ghi đầu dò nằm trên một cung nét đứt quanh mẫu, ở góc 2 theta so với hướng đi thẳng của chùm, và một mũi tên cong hai đầu dọc theo cung cho thấy đầu dò quay được.'

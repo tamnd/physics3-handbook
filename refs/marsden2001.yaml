@@ -1,0 +1,11 @@
+key: marsden2001
+type: article
+authors: [Jerrold E. Marsden, Matthew West]
+title: "Discrete mechanics and variational integrators"
+journal: Acta Numerica
+volume: 10
+year: 2001
+pages: "357-514"
+doi: 10.1017/S096249290100006X
+open: false
+note: The survey of rules that make a discrete action stationary. M3 Chapter 3 cites it for the link between the leapfrog and the discrete action.

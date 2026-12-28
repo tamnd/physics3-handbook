@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ánh sáng trong nước chảy"
 source: content/R1-special-relativity/04-the-lorentz-transformation/06-lrt-fizeau-lab.md
-source_hash: "6b7ae51d"
+source_hash: "8cebaf8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ u = \frac{c}{n} + \left(1 - \frac{1}{n^2}\right) w .
 $$ {#eq:lrt-drag}
 :::
 
-Ánh sáng chỉ nhận thêm một phần $f = 1 - 1/n^2$ của tốc độ nước. Phần nhận thêm này được gọi là **sự kéo theo ánh sáng**, và $f$ là hệ số kéo theo Fresnel. Với nước, $f = 1 - 1/1{,}333^2 = 0{,}437$. Trong chân không $n = 1$ và $f = 0$, nên ánh sáng giữ tốc độ $c$, đúng như phải thế. Trong một môi trường có $n$ lớn, ánh sáng sẽ bò rất chậm, và $f$ sẽ tiến gần 1, tức sự kéo theo trọn vẹn của Galilei.
+Ánh sáng chỉ nhận thêm một phần $f = 1 - 1/n^2$ của tốc độ nước. Phần nhận thêm này được gọi là **sự kéo theo ánh sáng**, và $f$ là hệ số kéo theo Fresnel. Với nước, $f = 1 - 1/1{,}333^2 = 0{,}437$. Trong chân không $n = 1$ và $f = 0$, nên ánh sáng giữ tốc độ $c$, đúng như phải thế. Trong một môi trường có $n$ lớn, ánh sáng sẽ bò rất chậm, và $f$ sẽ tiến gần 1, tức sự kéo theo hoàn toàn của Galilei.
 
 Năm 1818, Fresnel đã tìm ra cùng hệ số này từ hình ảnh một lớp ête mà vật chuyển động kéo theo một phần. Thuyết tương đối không cần ête. Hệ số đến từ quy tắc cộng vận tốc, vốn chẳng biết gì về nước.
 
@@ -74,7 +74,7 @@ Fizeau gọi độ dịch chuyển so với khi nước đứng yên là độ d
 
 ## Dự đoán
 
-Giá trị của $f$ quyết định độ dịch kép. Fizeau tính ba trường hợp cho các ống và dòng chảy nhanh nhất của ông [@fizeau1851]. Nếu ête đứng yên và nước hoàn toàn không kéo theo ánh sáng, thì $f = 0$ và các vân không dịch chuyển. Nếu nước kéo theo ánh sáng trọn vẹn, thì $f = 1$ và độ dịch kép là 0,92 vân. Với hệ số của Fresnel, độ dịch kép là 0,40 vân. Theo @eq:lrt-drag, thuyết tương đối cho đúng hệ số của Fresnel.
+Giá trị của $f$ quyết định độ dịch kép. Fizeau tính ba trường hợp cho các ống và dòng chảy nhanh nhất của ông [@fizeau1851]. Nếu ête đứng yên và nước hoàn toàn không kéo theo ánh sáng, thì $f = 0$ và các vân không dịch chuyển. Nếu nước kéo theo ánh sáng hoàn toàn, thì $f = 1$ và độ dịch kép là 0,92 vân. Với hệ số của Fresnel, độ dịch kép là 0,40 vân. Theo @eq:lrt-drag, thuyết tương đối cho đúng hệ số của Fresnel.
 
 Bài báo không cho bước sóng. Với $\lambda = \qty{530}{nm}$, một màu lục ở giữa phổ ánh sáng mặt trời, là lựa chọn của riêng ta, @eq:lrt-fizeau-shift cho
 
@@ -82,7 +82,7 @@ $$
 \Delta N = \frac{8 \times 1.487 \times 1.7769 \times 0.4372 \times 7.059}{530 \times 10^{-9} \times 2.998 \times 10^8} = 0.4106
 $$
 
-với hệ số của Fresnel, và $0{,}4106/0{,}4372 = 0{,}939$ với sự kéo theo trọn vẹn. Các giá trị này gần với 0,40 và 0,92 của Fizeau. Tỉ số của hai giá trị không phụ thuộc vào $\lambda$: nó chính là $f$, bằng 0,437 theo các con số của ta và $0{,}40/0{,}92 = 0{,}435$ theo các con số của ông.
+với hệ số của Fresnel, và $0{,}4106/0{,}4372 = 0{,}939$ với sự kéo theo hoàn toàn. Các giá trị này gần với 0,40 và 0,92 của Fizeau. Tỉ số của hai giá trị không phụ thuộc vào $\lambda$: nó chính là $f$, bằng 0,437 theo các con số của ta và $0{,}40/0{,}92 = 0{,}435$ theo các con số của ông.
 
 ::: lab lab:lrt-fizeau (Các con số của Fizeau) {kind=data data=fizeau-1851}
 *Dữ liệu.* Bộ dữ liệu `fizeau-1851` chứa các con số trong bài báo của Fizeau đăng trên Comptes rendus năm 1851 [@fizeau1851]. Các ống dài \qty{1.487}{m}, đường kính trong \qty{5.3}{mm}, và nước chảy với tốc độ \qty{7.059}{m/s}. Trung bình của mười chín lần quan sát cho độ dịch đơn 0,23 vân, tức độ dịch kép 0,46 vân. Bài báo cũng cho ba dự đoán của phần trước, và kết quả của một phép thử với không khí chuyển động \qty{25}{m/s}. Bộ dữ liệu còn chứa lần lặp lại thí nghiệm của Michelson và Morley năm 1886 [@michelson1886].
@@ -90,7 +90,7 @@ với hệ số của Fresnel, và $0{,}4106/0{,}4372 = 0{,}939$ với sự kéo
 *Các bước.*
 
 1. Ghi lại độ dịch kép quan sát được, $2 \times 0{,}23 = 0{,}46$ vân.
-2. Lấy độ dịch kép của Fizeau cho sự kéo theo trọn vẹn, 0,92 vân. Con số này đã chứa chiều dài, tốc độ, chiết suất và bước sóng trong thí nghiệm của ông, nên không cần con số nào khác.
+2. Lấy độ dịch kép của Fizeau cho sự kéo theo hoàn toàn, 0,92 vân. Con số này đã chứa chiều dài, tốc độ, chiết suất và bước sóng trong thí nghiệm của ông, nên không cần con số nào khác.
 3. Theo @eq:lrt-fizeau-shift, độ dịch tỉ lệ với $f$. Vậy tỉ số $0{,}46/0{,}92$ là giá trị của $f$ mà thí nghiệm cho.
 4. Tính $1 - 1/n^2$ với $n = 1{,}333$, rồi so sánh với giá trị ấy.
 5. Tìm sai số của giá trị ấy do chữ số in cuối cùng của 0,23 gây ra.
@@ -104,7 +104,7 @@ Các bước cho một giá trị đầu tiên của $f$. Còn lại hai câu h�
 ::: example ex:lrt-fizeau-lab (Hệ số kéo theo từ độ dịch của Fizeau)
 *Bài toán.* Hãy tìm $f$ từ các con số của Fizeau, cùng với sai số do cách in, rồi so sánh với $1 - 1/n^2$.
 
-*Lời giải.* Tỉ số là $f = 0{,}46/0{,}92 = 0{,}50$. Fizeau in 0,23 với hai chữ số, nên độ dịch đơn nằm giữa 0,225 và 0,235. Khi đó độ dịch kép nằm giữa 0,45 và 0,47, và $f$ nằm giữa 0,49 và 0,51. Hệ số của Fresnel và của thuyết tương đối là $1 - 1/1{,}333^2 = 0{,}437$. Ête tự do, $f = 0$, và sự kéo theo trọn vẹn, $f = 1$, đều nằm rất xa ngoài khoảng ấy (@fig:lrt-fizeau-shift).
+*Lời giải.* Tỉ số là $f = 0{,}46/0{,}92 = 0{,}50$. Fizeau in 0,23 với hai chữ số, nên độ dịch đơn nằm giữa 0,225 và 0,235. Khi đó độ dịch kép nằm giữa 0,45 và 0,47, và $f$ nằm giữa 0,49 và 0,51. Hệ số của Fresnel và của thuyết tương đối là $1 - 1/1{,}333^2 = 0{,}437$. Ête tự do, $f = 0$, và sự kéo theo hoàn toàn, $f = 1$, đều nằm rất xa ngoài khoảng ấy (@fig:lrt-fizeau-shift).
 
 *Kiểm tra.* Bài báo không in mười chín số đọc, nên không biết độ tản mát của chúng. Fizeau nói chúng khá phù hợp với nhau. Sai số thật có thể lớn hơn mức mà cách in gợi ra, và phần phân tích dưới đây tìm một nguyên nhân mà cách in không thể cho thấy.
 :::
@@ -116,12 +116,12 @@ Bước 6 cho thấy tốc độ thay đổi ra sao. Với $w = \qty{7.059}{m/s}
 Fizeau kết thúc bài báo bằng việc ủng hộ định luật của Fresnel. Michelson và Morley lặp lại thí nghiệm với các ống có đường kính \qty{28}{mm} và dài tới \qty{6}{m}. Lấy tốc độ trên trục, họ tìm được $f = 0{,}434$, với sai số có thể tới 0,02, so với $1 - 1/n^2 = 0{,}437$ [@michelson1886]. Lớp ête đằng sau hình ảnh của Fresnel không đứng vững, nhưng định luật thì còn, như một trường hợp của phép cộng vận tốc.
 
 ::: figure fig:lrt-fizeau-shift {fig=r1-04-fizeau-shift width=1 interactive=lrt-fizeau}
-Độ dịch kép của các vân theo tốc độ của nước. Mỗi dự đoán tăng tỉ lệ với tốc độ và kết thúc ở giá trị trong bài báo của Fizeau cho \qty{7.059}{m/s}. Giá trị ấy bằng không với ête đứng yên, 0,40 với sự kéo theo của Fresnel và của thuyết tương đối, và 0,92 với sự kéo theo trọn vẹn. Quan sát, 0,46, là trung bình của mười chín số đọc. Vạch sai số cho khoảng do chữ số in cuối cùng.
+Độ dịch kép của các vân theo tốc độ của nước. Mỗi dự đoán tăng tỉ lệ với tốc độ. Tại \qty{7.059}{m/s}, nó có giá trị trong bài báo của Fizeau: bằng không với ête đứng yên, 0,40 với sự kéo theo của Fresnel và của thuyết tương đối, và 0,92 với sự kéo theo hoàn toàn. Quan sát, 0,46, là trung bình của mười chín số đọc. Khoảng do chữ số in cuối cùng, từ 0,45 tới 0,47, nhỏ hơn chấm vẽ trên hình.
 :::
 
 ::: check chk:lrt-fizeau
 1. Hãy tìm hệ số kéo theo $f$ của thủy tinh có $n = 1{,}50$.
-2. Vì sao độ dịch kép không còn phụ thuộc vào bước sóng khi đã chia cho độ dịch ứng với sự kéo theo trọn vẹn?
+2. Vì sao độ dịch kép không còn phụ thuộc vào bước sóng khi đã chia cho độ dịch ứng với sự kéo theo hoàn toàn?
 3. Theo @eq:lrt-fizeau-shift, với hệ số của Fresnel, các ống của Fizeau sẽ cho độ dịch kép bao nhiêu ở \qty{4}{m/s}? Hãy dùng 0,40 vân ở \qty{7.059}{m/s} của ông.
 4. Không khí của Fizeau chuyển động với tốc độ \qty{25}{m/s}, và $n = 1{,}0003$ đối với không khí. Hãy tìm $f$, và giải thích vì sao ông không thấy vân dịch chuyển.
 :::

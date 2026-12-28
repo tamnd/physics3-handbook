@@ -1,0 +1,7 @@
+title: Signals in time and frequency
+budget: 36
+concepts: [frequency-response, corner-frequency, high-pass-filter, decibel-gain, bode-plot, band-pass-filter]
+figures: [e2-02-opening, e2-02-predict, e2-02-waveforms, e2-02-sine-terms, e2-02-square-sum, e2-02-spectra, e2-02-rc-filters, e2-02-rc-gain-phase, e2-02-phasor-divider, e2-02-bode-rc, e2-02-cascade, e2-02-predict-answer, e2-02-rlc-circuits, e2-02-rlc-gain, e2-02-rlc-step]
+sims: []
+data: []
+sources: [fourier1822, bode1945, martin1929, horowitz2015, oppenheim1997]

@@ -7,7 +7,7 @@
    0.47 from the last printed digit, does not move. The start values are 7.059 m/s and n = 1.333, which give
    f = 0.4372 and 0.4106 fringe. */
 phbFigure("lrt-fizeau", (function () {
-  var W = 470, H = 260, C = 299792458, L = 1.487, LAM = 530e-9;
+  var W = 484, H = 260, C = 299792458, L = 1.487, LAM = 530e-9;
   var X0 = 62, X1 = 330, Y0 = 214, Y1 = 30, WMAX = 10, NMAX = 2;
   function f(x) { return Number(x).toFixed(2); }
   function X(w) { return X0 + w / WMAX * (X1 - X0); }

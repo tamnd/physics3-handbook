@@ -55,7 +55,7 @@ reviewed_by: ""
 1. $f = 1 - 1/1{,}50^2 = 1 - 0{,}444 = 0{,}556$.
 2. Theo @eq:lrt-fizeau-shift, cả hai độ dịch đều mang cùng thừa số $8Ln^2w/(\lambda c)$. Tỉ số của chúng là $f/1 = f$, và bước sóng triệt tiêu.
 3. Độ dịch tỉ lệ với $w$, nên bằng $0{,}40 \times 4/7{,}059 = 0{,}23$ vân.
-4. $f = 1 - 1/1{,}0003^2 = 0{,}0006$. Độ dịch chỉ bằng phần ấy của độ dịch ứng với sự kéo theo trọn vẹn, thấp hơn rất xa một phần mười vân.
+4. $f = 1 - 1/1{,}0003^2 = 0{,}0006$. Độ dịch chỉ bằng phần ấy của độ dịch ứng với sự kéo theo hoàn toàn, thấp hơn rất xa một phần mười vân.
 :::
 
 ## Bài tập
@@ -251,7 +251,7 @@ trong đó đã bỏ một số hạng bậc ba. Hai số hạng cuối gộp l�
 :::
 
 ::: solution exr:lrt-fizeau-air
-(a) $f = 1 - 1/1{,}00029^2 = 1 - 0{,}99942 = 0{,}00058$. Khi $n$ gần 1, $f$ xấp xỉ $2(n - 1)$. (b) Độ dịch kép tỉ lệ với $f$, nên bằng $0{,}82 \times 0{,}00058 = 0{,}00048$ vân. Fizeau in 0,000465, vì ông dùng một chiết suất của không khí hơi khác. (c) Một phần mười vân lớn hơn cỡ 200 lần, nên độ dịch quá nhỏ để thấy được. Sự kéo theo trọn vẹn sẽ cho 0,82 vân, và ông sẽ thấy ngay.
+(a) $f = 1 - 1/1{,}00029^2 = 1 - 0{,}99942 = 0{,}00058$. Khi $n$ gần 1, $f$ xấp xỉ $2(n - 1)$. (b) Độ dịch kép tỉ lệ với $f$, nên bằng $0{,}82 \times 0{,}00058 = 0{,}00048$ vân. Fizeau in 0,000465, vì ông dùng một chiết suất của không khí hơi khác. (c) Một phần mười vân lớn hơn cỡ 200 lần, nên độ dịch quá nhỏ để thấy được. Sự kéo theo hoàn toàn sẽ cho 0,82 vân, và ông sẽ thấy ngay.
 :::
 
 ::: answer exr:lrt-fizeau-wavelength

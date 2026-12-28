@@ -46,8 +46,8 @@ say:
     en: "For the Earth the body moves at {u} c. The Galilean sum, {gal} c, differs from it by {diff} c."
     vi: "Đối với Trái Đất, vật chuyển động với vận tốc {u} c. Tổng Galilei, {gal} c, chênh với giá trị này một lượng {diff} c."
   same:
-    en: "For the Earth the body moves at {u} c. With one of the two speeds zero, both rules give the same answer."
-    vi: "Đối với Trái Đất, vật chuyển động với vận tốc {u} c. Khi một trong hai tốc độ bằng 0, hai quy tắc cho cùng một kết quả."
+    en: "For the Earth the body moves at {u} c. Here the two rules agree within 0.0005 c."
+    vi: "Đối với Trái Đất, vật chuyển động với vận tốc {u} c. Ở đây hai quy tắc cho kết quả trùng nhau trong phạm vi 0,0005 c."
 checks:
   # ex:lrt-probe: 0.6c on 0.6c makes 1.2/1.36 = 0.882c
   - in: {}

@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-03-barrier-graphs.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$0.001$': '$0{,}001$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'(a)~a barrier of 0.50 nm': '(a)~một rào 0,50 nm'
+'(b)~an electron and a proton': '(b)~electron và proton'
+'Two panels with T on logarithmic scales. Panel a: T against the energy from 0 to 2 electronvolts. The solid curve rises steeply at first and then slowly, to 0.006 at 0.5, 0.024 at 1.0 and 0.23 at 2.0. The dashed curve lies on it up to about 1.5, and then it bends down, away from the solid one. Panel b: T against the width from 0 to 2 nanometres, from 1 down to ten to the minus 12. The line of the electron falls to five times ten to the minus 9 at 2 nanometres. The line of the proton drops almost upright, close to zero width.': 'Hai hình có T trên thang logarit. Hình a: T theo năng lượng từ 0 đến 2 electronvôn. Đường liền nét lúc đầu lên nhanh rồi chậm lại, đến 0,006 ở 0,5, đến 0,024 ở 1,0 và 0,23 ở 2,0. Đường đứt nét trùng với nó cho đến khoảng 1,5, rồi cong xuống, rời xa đường liền nét. Hình b: T theo bề dày từ 0 đến 2 nanômét, từ 1 xuống mười mũ trừ 12. Đường của electron giảm đến năm nhân mười mũ trừ 9 ở 2 nanômét. Đường của proton rơi gần như thẳng đứng, ở sát bề dày bằng không.'

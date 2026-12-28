@@ -99,9 +99,9 @@ Một tên lửa bay tới sao Proxima Centauri, cách Trái Đất 4,24 năm á
 :::
 
 ::: exercise exr:lrt-fizeau-air {level=2 kind=computation}
-Trước thí nghiệm với nước, Fizeau cho ánh sáng đi qua không khí chuyển động \qty{25}{m/s} và không thấy vân dịch chuyển [@fizeau1851]. Lấy $n = 1{,}00029$ cho không khí. (a) Hãy tìm hệ số kéo theo $f$. (b) Với sự kéo theo trọn vẹn, Fizeau tính được độ dịch kép 0,82 vân trong phép thử ấy. Hệ số của Fresnel cho độ dịch kép bao nhiêu? (c) Nếu đọc được một phần mười vân, ông có thấy được độ dịch ấy không?
+Trước thí nghiệm với nước, Fizeau cho ánh sáng đi qua không khí chuyển động \qty{25}{m/s} và không thấy vân dịch chuyển [@fizeau1851]. Lấy $n = 1{,}00029$ cho không khí. (a) Hãy tìm hệ số kéo theo $f$. (b) Với sự kéo theo hoàn toàn, Fizeau tính được độ dịch kép 0,82 vân trong phép thử ấy. Hệ số của Fresnel cho độ dịch kép bao nhiêu? (c) Nếu đọc được một phần mười vân, ông có thấy được độ dịch ấy không?
 :::
 
 ::: exercise exr:lrt-fizeau-wavelength {level=2 kind=computation}
-Bài báo của Fizeau cho độ dịch kép 0,92 vân ứng với sự kéo theo trọn vẹn, nhưng không cho bước sóng. (a) Dùng @eq:lrt-fizeau-shift với $f = 1$, $L = \qty{1.487}{m}$, $n = 1{,}333$ và $w = \qty{7.059}{m/s}$ để tìm bước sóng cho 0,92 vân. (b) Đó là màu gì?
+Bài báo của Fizeau cho độ dịch kép 0,92 vân ứng với sự kéo theo hoàn toàn, nhưng không cho bước sóng. (a) Dùng @eq:lrt-fizeau-shift với $f = 1$, $L = \qty{1.487}{m}$, $n = 1{,}333$ và $w = \qty{7.059}{m/s}$ để tìm bước sóng cho 0,92 vân. (b) Đó là màu gì?
 :::

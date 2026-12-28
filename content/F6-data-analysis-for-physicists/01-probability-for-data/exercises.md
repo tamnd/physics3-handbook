@@ -59,3 +59,23 @@ A student writes the excess of the window as $12 - 4.2 = 7.8$ events with the un
 ::: exercise exr:prb-sideband-choice {level=3 kind=context}
 Three choices of sidebands give $b = 2.25$, 4.2 and 4.5, and tails from $4.5 \times 10^{-6}$ to 0.0024. (a) List what a good sideband needs: distance from the window, width, symmetry, and freedom from signal. (b) Argue for one of the three choices, with the spectrum of @fig:prb-sidebands in view. (c) Write the rule you would fix before seeing the window, and say why it must be fixed first.
 :::
+
+## Gaussian noise and heavy tails
+
+::: exercise exr:prb-gauss-nine {level=1 kind=computation}
+A window expects 9 background events and holds 18. (a) Find the Gaussian tail with @eq:prb-gauss-tail, with and without the half count. (b) The Poisson tail $P(k \ge 18 \mid 9)$ is 0.0053. By what factor is each Gaussian answer too small? (c) Compare with the factor 7.5 for 12 on 4.2, and say why it is smaller here.
+:::
+
+::: exercise exr:prb-largest-sample {level=3 kind=computation}
+The LIGO data of @sec:prb-gaussian hold 16 711 680 samples. (a) If they were independent Gaussian samples, beyond what $|z|$ would you expect one sample on average? (b) Compare with the largest samples of @fig:prb-ligo-noise outside the glitch, 5.47 and 5.32. (c) Neighbouring samples are correlated, so there are fewer independent ones. Does that raise or lower your answer to (a)?
+:::
+
+## Quantities made from data
+
+::: exercise exr:prb-two-photons {level=2 kind=derivation}
+A particle decays to two photons, of the energies $E_1$ and $E_2$, at the angle $\theta$ between their directions. A photon has $|\mathbf{p}| = E$. (a) Show from @eq:prb-mass, written for two particles, that $m^2 = 2E_1E_2(1 - \cos\theta)$. (b) For $m = 125$ GeV, $E_1 = 100$ GeV and $E_2 = 50$ GeV, find $\theta$. (c) What is the smallest angle at which two photons of 62.5 GeV each can come from this particle?
+:::
+
+::: exercise exr:prb-z-width {level=2 kind=data}
+Read the events from 80 to 100 GeV with the package `fourlep`. (a) Compute their standard deviation and `RobustSigma`. (b) Drop the two events farthest from the median and compute both again. (c) Which of the two measures moved more, and why is that the one to avoid for a Breit-Wigner peak?
+:::

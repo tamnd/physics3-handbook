@@ -29,7 +29,7 @@ phbFigure("lrt-rapidity", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var p1 = artanh(v.b1), p = v.n * p1, b = Math.tanh(p), g = v.n * v.b1;
-      return { phi1: p1, phi: p, beta: b, gap: 1 - b, gamma: Math.cosh(p), gal: g, say: g > 1 ? "over" : "under" };
+      return { phi1: p1, phi: p, beta: b, gap: 1 - b, gamma: Math.cosh(p), gal: g, say: 1 - b < 5e-7 ? "near" : (g > 1 ? "over" : "under") };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", n = t.num, out = [], k;
@@ -54,7 +54,7 @@ phbFigure("lrt-rapidity", (function () {
         var bk = Math.tanh(k * m.phi1);
         out.push(circ(k <= v.n ? "dot-a" : "soft", X(k), Y(bk), k === v.n ? 4.5 : 3));
       }
-      out.push(tx("lab a", X(v.n), Y(m.beta) - 10, n(m.beta, 6), "middle"));
+      out.push(tx("lab a", X(v.n), Y(m.beta) - 10, m.gap < 5e-7 ? "> " + n(0.999999, 6) : n(m.beta, 6), v.n > 8 ? "end" : "middle"));
       // the rapidities end to end
       var yb = 222, pmax = (W - 30 - R0) / RX;
       out.push(tx("lab", R0 - 8, yb + 4, it("φ"), "end"));
@@ -73,7 +73,7 @@ phbFigure("lrt-rapidity", (function () {
       out.push(tx("lab", xr, 76, it("φ") + sub("1") + " = " + n(m.phi1, 3), "start"));
       out.push(tx("lab", xr, 104, it("N") + " = " + n(v.n, 0), "start"));
       out.push(tx("lab a", xr, 124, it("φ") + " = " + n(m.phi, 3), "start"));
-      out.push(tx("lab a", xr, 144, it("β") + " = " + n(m.beta, 6), "start"));
+      out.push(tx("lab a", xr, 144, it("β") + (m.gap < 5e-7 ? " > " + n(0.999999, 6) : " = " + n(m.beta, 6)), "start"));
       out.push(tx("lab", xr, 164, (vi ? "Galilei: " : "Galilean: ") + n(m.gal, 2), "start"));
       return out.join("");
     },

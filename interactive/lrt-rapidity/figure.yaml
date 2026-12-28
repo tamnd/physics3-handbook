@@ -57,6 +57,9 @@ readout:
     unit: ""
     digits: 2
 say:
+  near:
+    en: "The rapidities add to {phi}. The speed rounds to c, but it stays below c by less than one part in a million. The Galilean sum, {gal} c, would pass the speed of light."
+    vi: "Các độ nhanh cộng lại thành {phi}. Tốc độ làm tròn thành c, nhưng vẫn nhỏ hơn c, chưa tới một phần triệu. Tổng Galilei, {gal} c, sẽ vượt tốc độ ánh sáng."
   over:
     en: "The rapidities add to {phi}, so the speed is {beta} c, still below c. The Galilean sum, {gal} c, would pass the speed of light."
     vi: "Các độ nhanh cộng lại thành {phi}, nên tốc độ bằng {beta} c, vẫn dưới c. Tổng Galilei, {gal} c, sẽ vượt tốc độ ánh sáng."
@@ -78,3 +81,6 @@ checks:
     out: {phi1: 0.5493061443340548, phi: 0.5493061443340548, beta: 0.49999999999999994, gap: 0.5, gamma: 1.1547005383792515, gal: 0.5, say: under}
   - in: {n: 10}
     out: {phi1: 0.5493061443340548, phi: 5.493061443340547, beta: 0.9999661303979678, gap: 3.386960203222156e-05, gamma: 121.5020576131686, gal: 5, say: over}
+  # both ends together: the speed rounds to c and stays below it
+  - in: {b1: 0.95, n: 10}
+    out: {phi1: 1.8317808230648227, gal: 9.5, say: near}

@@ -1,0 +1,11 @@
+key: hairer2003
+type: article
+authors: [Ernst Hairer, Christian Lubich, Gerhard Wanner]
+title: "Geometric numerical integration illustrated by the Störmer-Verlet method"
+journal: Acta Numerica
+volume: 12
+year: 2003
+pages: "399-450"
+doi: 10.1017/S0962492902000144
+open: false
+note: A survey of the leapfrog rule, why it keeps the energy over long runs, and where it is used. M3 Chapter 3 cites it for long runs of planets and molecules.

@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-03-energy.py in Vietnamese.
+'Euler': 'Euler'
+'leapfrog': 'nhảy cóc'
+'(a)~two rules': '(a)~hai quy tắc'
+'(b)~the leapfrog, magnified': '(b)~quy tắc nhảy cóc, phóng to'
+'Two panels. (a) A graph of the energy over its starting value, from 0 to 8, against the time from 0 to 10 seconds. A curve for Euler''s rule climbs ever faster from 1 to about 7. A flat line for the leapfrog stays at 1. (b) The leapfrog magnified, from 0.998 to 1.0005, over the first 4 seconds: the energy dips a little below 1 and comes back, twice in each period, and never goes above 1.': 'Hai hình. (a) Đồ thị của năng lượng chia cho giá trị ban đầu, từ 0 đến 8, theo thời gian từ 0 đến 10 giây. Một đường cong cho quy tắc Euler leo lên ngày càng nhanh từ 1 đến khoảng 7. Một đường phẳng cho quy tắc nhảy cóc giữ ở 1. (b) Quy tắc nhảy cóc phóng to, từ 0,998 đến 1,0005, trong 4 giây đầu: năng lượng hạ xuống dưới 1 một chút rồi trở lại, hai lần trong mỗi chu kì, và không bao giờ vượt quá 1.'

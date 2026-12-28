@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-02-cascade.py in Vietnamese.
+'Two graphs of gain in decibels, from minus 40 to plus 5, against the frequency on a logarithmic axis from 1 hertz to 1 megahertz. In the first, two dashed straight-line sketches: the high-pass rises at 20 decibels per decade to 0 decibels at 100 hertz and stays flat above; the low-pass is flat up to 10 kilohertz and falls at 20 decibels per decade above. In the second, their sum: a dashed sketch that rises to 100 hertz, is flat at 0 decibels to 10 kilohertz, and falls above, with the solid true curve 3 decibels below it at each corner.': 'Hai đồ thị của hệ số khuếch đại tính theo đêxiben, từ trừ 40 đến cộng 5, theo tần số trên một trục logarit từ 1 héc đến 1 megahéc. Ở đồ thị thứ nhất có hai đường phác thẳng nét đứt: đường của bộ lọc thông cao đi lên 20 đêxiben mỗi đêcac tới 0 đêxiben tại 100 héc rồi nằm ngang; đường của bộ lọc thông thấp nằm ngang đến 10 kilôhéc rồi đi xuống 20 đêxiben mỗi đêcac. Ở đồ thị thứ hai là tổng của chúng: một đường phác nét đứt đi lên đến 100 héc, nằm ngang ở 0 đêxiben đến 10 kilôhéc rồi đi xuống, và đường thật nét liền thấp hơn nó 3 đêxiben tại mỗi tần số gãy.'
+'(a)~each stage': '(a)~từng tầng'
+'(b)~the chain': '(b)~cả chuỗi'
+'high-pass': 'thông cao'
+'low-pass': 'thông thấp'

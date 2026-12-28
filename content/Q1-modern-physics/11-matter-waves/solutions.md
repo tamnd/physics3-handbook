@@ -28,6 +28,30 @@ title: Solutions
 3. The electrons came about $\qty{124}{km}$ apart on average, @ex:dbw-electron-gap, so almost always only one was inside the microscope at a time. The pattern is built by electrons that never met.
 :::
 
+::: answer chk:dbw-neutrons-molecules
+1. X-rays are scattered by the electrons of an atom, and hydrogen has only one. Neutrons are scattered by the nuclei, and a hydrogen nucleus scatters them about as strongly as a heavy one.
+2. At one temperature $\lambda = h/\sqrt{2Mk_\mathrm{B}T}$ goes as $1/\sqrt{M}$. The hydrogen molecule is lighter, so its wavelength is longer, by $\sqrt{4.0026/2.016} = 1.41$.
+3. The speeds of the molecules spread by 60 percent at half height. Each speed puts its first order at its own place, $x \propto 1/v$, so the side peak is the sum of many narrow peaks at different places.
+:::
+
+::: answer chk:dbw-standing-waves
+1. Three. The orbit has the radius $9a_0 = \qty{0.476}{nm}$, so each wavelength is $2\pi \times \qty{0.476}{nm}/3 = \qty{0.997}{nm}$.
+2. By @eq:dbw-orbit-count the orbit holds $N = \sqrt{2} = 1.41$ wavelengths, not a whole number. After one turn the wave meets itself out of step, and after many turns it cancels.
+3. The steps of $\hbar$ in the angular momentum about one axis survive, $L_z = m_l\hbar$, because the wave must join itself around the axis. The rest fails: the ground state has $L = 0$, not $\hbar$, the size of $\mathbf{L}$ is $\sqrt{l(l+1)}\,\hbar$, the electron has no orbit of one radius, and the wave fills three dimensions.
+:::
+
+::: answer chk:dbw-microscopes
+1. By @eq:opi-microscope-limit the limit is at least about $0.61 \times \qty{400}{nm}/1.4 = \qty{0.17}{\micro m}$ for the shortest visible light and the largest aperture. The atoms of a crystal are 0.1 to $\qty{0.3}{nm}$ apart, about a thousand times closer.
+2. $\qty{550}{nm}/\qty{1.969}{pm} = 279\,000$ times.
+3. Molecules of air would scatter the electrons on their way down the column. In a thick specimen each electron is scattered many times or stopped, and the image blurs. A thin specimen lets most electrons through with at most one scattering.
+:::
+
+::: answer chk:dbw-hair-mesh
+1. Closer together. By @eq:dbw-hair-minima the spacing $\lambda L/w$ falls as $w$ grows.
+2. The bright spot of the beam hides the middle of the pattern, so its place on the ruler is not known well. The difference $\text{RIGHT} - \text{LEFT}$ needs no middle, and a shift of the ruler cancels in it.
+3. Babinet's principle gives the hair the pattern of a slit away from the direct beam. The light that misses the hair must then form only a narrow spot in the middle. A narrow beam spreads by diffraction itself and covers the dark places.
+:::
+
 ## Problems
 
 ::: answer exr:dbw-dust
@@ -136,4 +160,80 @@ A wave cannot locate an object to better than about its wavelength. A photon of 
 
 ::: solution exr:dbw-which-path
 (a) Light cannot locate an object to better than about its wavelength. To tell two slits $\qty{272}{nm}$ apart, the wavelength must be shorter than about $\qty{272}{nm}$, in the ultraviolet. (b) A photon of that light has $p = h/\lambda = \qty{2.4e-27}{kg.m/s}$ or more. The electron has $p = h/\qty{50.07}{pm} = \qty{1.32e-23}{kg.m/s}$. (c) A scattered photon can give the electron a sideways momentum up to about its own. That turns the electron by up to $\qty{2.4e-27}{}/\qty{1.32e-23}{} = \qty{1.8e-4}{rad}$. This is the angle $\lambda/d$ between neighbouring fringes in @ex:dbw-bach, and both are $\lambda_\mathrm{e}/d$. Each electron is moved by a random part of a fringe, so the bright and dark fringes fill in, and the pattern becomes $|\psi_1|^2 + |\psi_2|^2$. Light of a longer wavelength kicks less but can no longer tell the slits apart.
+:::
+
+::: answer exr:dbw-neutron-nickel
+(a) $\theta_\mathrm{B} = 21.6^\circ$, so $2\theta = 43.3^\circ$. (b) $\qty{2640}{m/s}$ and $\qty{36.4}{meV}$.
+:::
+
+::: solution exr:dbw-neutron-nickel
+(a) By @eq:xry-bragg, $\sin\theta_\mathrm{B} = \lambda/(2d) = 0.150/0.4068 = 0.3687$, so $\theta_\mathrm{B} = 21.64^\circ$. The detector sits at $2\theta_\mathrm{B} = 43.27^\circ$ from the beam. (b) The speed is $v = h/(m_\mathrm{n}\lambda) = \qty{6.626e-34}{J.s}/(\qty{1.6749e-27}{kg} \times \qty{1.50e-10}{m}) = \qty{2637}{m/s}$. The kinetic energy is $\tfrac12 m_\mathrm{n}v^2 = \qty{5.825e-21}{J} = \qty{36.4}{meV}$, a little more than $k_\mathrm{B}T = \qty{25.2}{meV}$ at $\qty{293}{K}$.
+:::
+
+::: answer exr:dbw-helium-cold
+(a) $\qty{0.155}{nm}$ and $32.9^\circ$. (b) $\qty{0.218}{nm}$ and $49.9^\circ$. (c) Longer by $\sqrt{295/100} = 1.72$.
+:::
+
+::: solution exr:dbw-helium-cold
+(a) The mass is $M = 4.0026 \times \qty{1.6605e-27}{kg} = \qty{6.646e-27}{kg}$, so $v = \sqrt{2k_\mathrm{B}T/M} = \qty{644.6}{m/s}$. Then $\lambda = h/(Mv) = \qty{0.1547}{nm}$, and $\sin\theta = 0.1547/0.285 = 0.5427$, so $\theta = 32.9^\circ$. (b) At one temperature $\lambda \propto 1/\sqrt{M}$, so the wavelength grows by $\sqrt{4.0026/2.016} = 1.409$ to $\qty{0.2179}{nm}$. Then $\sin\theta = 0.7647$ and $\theta = 49.9^\circ$. (c) Since $\lambda = h/\sqrt{2Mk_\mathrm{B}T}$ goes as $1/\sqrt{T}$, it grows by $\sqrt{2.95} = 1.718$. The orders move further from the mirror beam, so they are easier to tell apart.
+:::
+
+::: answer exr:dbw-c60-data
+(a) $-28$ and $+\qty{30}{\micro m}$, a mean of $\qty{29}{\micro m}$. (b) $\qty{2.32}{pm}$ and $\qty{239}{m/s}$. (c) $\qty{250}{m/s}$, at $x = \qty{27.6}{\micro m}$. (d) Both are faster than $\qty{220}{m/s}$.
+:::
+
+::: hint exr:dbw-c60-data
+For (c), the molecules with speeds in a small range $\mathrm{d}v$ land in a range $\mathrm{d}x$ with $|\mathrm{d}v| = (v^2/K)\,\mathrm{d}x$. Find the maximum of $\ln f + 2\ln v$ by setting its derivative to zero.
+:::
+
+::: solution exr:dbw-c60-data
+(a) The highest points are 636.5 counts at $-\qty{28}{\micro m}$ and 619.4 counts at $+\qty{30}{\micro m}$. Their mean distance from the centre is $\qty{29}{\micro m}$. (b) The first order lands at $x = L\lambda/d$, so $\lambda = xd/L = \qty{29e-6}{m} \times \qty{100e-9}{m}/\qty{1.25}{m} = \qty{2.32}{pm}$. With $M = \qty{1.1967e-24}{kg}$, $v = h/(M\lambda) = \qty{239}{m/s}$. (c) From $x = K/v$, $\mathrm{d}x = -(K/v^2)\,\mathrm{d}v$. The molecules in $\mathrm{d}v$ land in $\mathrm{d}x$, so the density in $x$ is $f(v)\,|\mathrm{d}v/\mathrm{d}x| = f(v)v^2/K$, which goes as $v^5 e^{-((v - v_0)/v_\mathrm{m})^2}$. Setting the derivative of its logarithm to zero gives $5/v = 2(v - v_0)/v_\mathrm{m}^2$, or $v^2 - v_0v - \tfrac52 v_\mathrm{m}^2 = 0$. With $v_0 = \qty{166}{m/s}$ and $v_\mathrm{m} = \qty{92}{m/s}$, $v = \tfrac12\bigl(v_0 + \sqrt{v_0^2 + 10v_\mathrm{m}^2}\bigr) = \qty{250.5}{m/s}$. That speed lands at $x = Lh/(Mdv) = \qty{27.6}{\micro m}$. (d) The most probable speed of $f$ is $\qty{220}{m/s}$, which lands at $\qty{31}{\micro m}$. Slow molecules spread over a wider range of $x$, so they pile up less, and the peak in $x$ belongs to faster molecules. The data points are $\qty{2}{\micro m}$ apart and scatter by a few percent, so the measured $\qty{29}{\micro m}$ agrees with this within a few micrometres.
+:::
+
+::: answer exr:dbw-orbit-five
+(a) $\qty{1.662}{nm}$. (b) $2\pi r = \qty{8.312}{nm} = 5 \times \qty{1.662}{nm}$.
+:::
+
+::: solution exr:dbw-orbit-five
+(a) The speed is $v = \qty{2.188e6}{m/s}/5 = \qty{4.375e5}{m/s}$, so $\lambda = h/(m_\mathrm{e}v) = \qty{6.626e-34}{J.s}/(\qty{9.109e-31}{kg} \times \qty{4.375e5}{m/s}) = \qty{1.662}{nm}$. (b) The radius is $25 \times \qty{0.05292}{nm} = \qty{1.323}{nm}$, and the circumference is $2\pi r = \qty{8.312}{nm}$. That is $5 \times \qty{1.662}{nm}$, as @eq:dbw-orbit-fit demands for $n = 5$.
+:::
+
+::: answer exr:dbw-muonic
+(a) $\mu = 185.84\,m_\mathrm{e}$ and $a = \qty{284.7}{fm}$. (b) $\qty{1.789}{pm}$. (c) About 340 times the radius of the proton.
+:::
+
+::: solution exr:dbw-muonic
+(a) $\mu = 206.77 \times 1836.15/(206.77 + 1836.15)\,m_\mathrm{e} = 185.84\,m_\mathrm{e}$. The radius is $a_0$ times $m_\mathrm{e}/\mu$, so $a = \qty{52.918}{pm}/185.84 = \qty{0.2847}{pm} = \qty{284.7}{fm}$. (b) On the orbit $n = 1$ one wavelength fits, so $\lambda = 2\pi a = \qty{1.789}{pm}$. (c) $\qty{284.7}{fm}/\qty{0.84}{fm} = 339$. The muon stays far outside the proton, but it comes 186 times closer to it than an electron does.
+:::
+
+::: answer exr:dbw-tem-voltages
+(a) $\qty{3.701}{pm}$ at $\qty{100}{kV}$ and $\qty{2.508}{pm}$ at $\qty{200}{kV}$. (b) 4.8 percent and 9.3 percent.
+:::
+
+::: solution exr:dbw-tem-voltages
+(a) Without relativity $\lambda = \qty{1.2264}{nm}/\sqrt{V}$ gives $\qty{3.878}{pm}$ at $\qty{100}{kV}$ and $\qty{2.742}{pm}$ at $\qty{200}{kV}$. By @eq:dbw-relativistic these are divided by $\sqrt{1 + eV/(2m_\mathrm{e}c^2)}$. With $m_\mathrm{e}c^2 = \qty{511.0}{keV}$, the factor is $\sqrt{1.0978} = 1.0478$ at $\qty{100}{kV}$ and $\sqrt{1.1957} = 1.0935$ at $\qty{200}{kV}$. So $\lambda = \qty{3.701}{pm}$ and $\qty{2.508}{pm}$. (b) The simple rule is too long by these factors less one: 4.8 percent and 9.3 percent.
+:::
+
+::: answer exr:dbw-tem-compare
+(a) $\qty{0.191}{nm}$. (b) About 1250 times. (c) $\qty{117}{nm}$: about 2 times smaller than with green light, and 610 times larger than with electrons.
+:::
+
+::: solution exr:dbw-tem-compare
+(a) In vacuum $n = 1$ and $\sin\alpha \approx \alpha$, so $\mathrm{NA} = 0.0080$. With $\lambda = \qty{2.508}{pm}$ from @exr:dbw-tem-voltages, $d_\mathrm{min} = 0.61 \times \qty{2.508}{pm}/0.0080 = \qty{0.191}{nm}$. (b) The oil objective gives $0.61 \times \qty{550}{nm}/1.4 = \qty{0.2396}{\micro m}$, and $\qty{239.6}{nm}/\qty{0.1912}{nm} = 1253$. (c) $d_\mathrm{min} = 0.61 \times \qty{250}{nm}/1.3 = \qty{117.3}{nm}$. That is 2.04 times smaller than in green light, and 613 times larger than with the electrons. The electrons win by the shortness of their wavelength, although their aperture is about 160 times smaller.
+:::
+
+::: answer exr:dbw-green-hair
+(a) $\qty{14.4}{mm}$. (b) $\qty{144}{mm}$.
+:::
+
+::: solution exr:dbw-green-hair
+(a) By @eq:dbw-hair-minima the spacing is $\lambda L/w = \qty{532e-9}{m} \times \qty{2.00}{m}/\qty{74e-6}{m} = \qty{14.38}{mm}$. (b) The two dark places of order 5 lie $5\lambda L/w$ on each side of the middle, so $D = 10\lambda L/w = \qty{143.8}{mm}$. In red light the same hair gives $\qty{175.7}{mm}$.
+:::
+
+::: answer exr:dbw-hair-limits
+(a) About $\qty{260}{\micro m}$; the beam is then only about 6 times wider. (b) $\qty{433}{mm}$ and $\qty{444}{mm}$; the small-angle rule is 2.4 percent short. (c) Four.
+:::
+
+::: solution exr:dbw-hair-limits
+(a) The spacing $\lambda L/w$ reaches $\qty{5}{mm}$ at $w = \qty{650e-9}{m} \times \qty{2.00}{m}/\qty{5e-3}{m} = \qty{260}{\micro m}$. The beam of $\qty{1.5}{mm}$ is then $1.5/0.26 = 5.8$ times wider, so the hair stands in for a slit only roughly. (b) The small-angle rule gives $\lambda L/w = \qty{433}{mm}$. In fact $\sin\theta = 0.650/3 = 0.2167$, so $\theta = 12.5^\circ$ and $y = L\tan\theta = \qty{444}{mm}$. The rule is 2.4 percent short. (c) The order $n$ needs $\sin\theta_n = n \times 0.2167 \le 1$, so $n \le 4.6$. The silk gives four dark places on each side.
 :::

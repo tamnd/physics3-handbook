@@ -21,7 +21,7 @@ reviewed_by: ""
 - Độ nhanh $\phi = \operatorname{artanh}\beta$ cộng được khi các phép chuyển hệ nối tiếp nhau dọc theo một đường thẳng. Khi đó $\gamma = \cosh\phi$ và $\beta\gamma = \sinh\phi$. Ba phép chuyển hệ $0{,}5c$ cho $0{,}929c$, và không số phép chuyển hệ nào đạt tới $c$.
 - Một tên lửa có gia tốc riêng không đổi $g$ có độ nhanh $g\tau/c$ sau thời gian $\tau$ trên đồng hồ của chính nó. Sau một năm với gia tốc \qty{9.81}{m/s^2}, nó chuyển động với tốc độ $0{,}775c$, cách Trái Đất 0,564 năm ánh sáng, và trên Trái Đất đã trôi qua 1,19 năm.
 - Theo phép cộng vận tốc, ánh sáng trong nước chảy với tốc độ $w$ đi với tốc độ $c/n + (1 - 1/n^2)w$. Với nước, hệ số kéo theo Fresnel bằng 0,437.
-- Trong các ống dài \qty{1.487}{m} của Fizeau, nước chảy \qty{7.059}{m/s} cho độ dịch kép 0,46 vân. Sự kéo theo trọn vẹn dự đoán 0,92, còn sự kéo theo của Fresnel dự đoán 0,40. Hệ số đo được, 0,46/0,92 = 0,50, giảm còn 0,43 nếu ánh sáng gặp dòng nước nhanh hơn trên trục ống. Năm 1886, Michelson và Morley tìm được 0,434.
+- Trong các ống dài \qty{1.487}{m} của Fizeau, nước chảy \qty{7.059}{m/s} cho độ dịch kép 0,46 vân. Sự kéo theo hoàn toàn dự đoán 0,92, còn sự kéo theo của Fresnel dự đoán 0,40. Hệ số đo được, 0,46/0,92 = 0,50, giảm còn 0,43 nếu ánh sáng gặp dòng nước nhanh hơn trên trục ống. Năm 1886, Michelson và Morley tìm được 0,434.
 
 ## Kí hiệu
 

@@ -44,7 +44,7 @@ the same rule with $-v$ in place of $v$, as the principle of relativity demands.
 
 With speeds in units of $c$ the rule reads $\beta_u = (\beta_{u'} + \beta)/(1 + \beta_{u'}\beta)$. It is @eq:lrt-two-boosts with new names. A body that moves at a constant velocity is at rest in some inertial frame, so the two rules must agree. The new derivation needs no frame of the body, and it holds for a pulse of light, which has no rest frame.
 
-At everyday speeds the denominator is 1 to many digits. A passenger walks forward at \qty{1.5}{m/s} in an airliner that flies at \qty{250}{m/s}. Then $u'v/c^2 = 1.5 \times 250/(2.998 \times 10^8)^2 = 4.2 \times 10^{-15}$. The Galilean sum of \qty{251.5}{m/s} is too large by about one part in $10^{15}$, far below anything a speedometer can show. @fig:lrt-add compares the two rules at all speeds.
+At everyday speeds the denominator is 1 to many digits. A passenger walks forward at \qty{1.5}{m/s} in an airliner that flies at \qty{250}{m/s}. Then $u'v/c^2 = 1.5 \times 250/(2.998 \times 10^8)^2 = 4.2 \times 10^{-15}$. The Galilean sum of \qty{251.5}{m/s} is too large by about four parts in $10^{15}$, far below anything a speedometer can show. @fig:lrt-add compares the two rules at all speeds.
 
 ::: figure fig:lrt-add {fig=r1-04-add width=1 interactive=lrt-add}
 Relativistic velocity addition against the Galilean sum. (a) Two equal speeds $\beta_1 = \beta_2$ added. The Galilean sum (dashed) crosses $c$ at $\beta_1 = 0.5$; the relativistic sum stays below $c$. (b) A body moves at $u'$ in a rocket that moves at $0.6c$. Its velocity $u$ for the Earth runs from $-c$ to $c$ as $u'$ runs from $-c$ to $c$.

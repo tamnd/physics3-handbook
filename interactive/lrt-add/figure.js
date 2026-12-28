@@ -34,7 +34,7 @@ phbFigure("lrt-add", (function () {
       return { u: u, gal: g, gap: 1 - Math.abs(u), diff: d, say: Math.abs(g) > 1 ? "over" : (d < 5e-4 ? "same" : "under") };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", n = t.num, out = [], k;
+      var vi = t.lang === "vi", n = function (x, d) { return t.num(x, d).replace("-", "\u2212"); }, out = [], k;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       [-1, -0.5, 0, 0.5, 1].forEach(function (u) {
         out.push(ln("grid", X(u), Y0, X(u), Y1), ln("tick", X(u), Y0, X(u), Y0 + 4));

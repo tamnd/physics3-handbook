@@ -15,7 +15,7 @@ from phb.figlib import FULL, figure, style
 ALT = ("A schematic, not to scale. An electron gun at the top sends a vertical beam down onto a block labelled "
        "nickel crystal. A collector box sits on a dashed arc around the spot where the beam hits, at the angle theta "
        "from the incoming beam. A curved double arrow along the arc shows that the collector turns, and a curved "
-       "arrow around the beam just above the crystal shows that the crystal turns about the beam. A wire from the "
+       "arrow around the beam above the crystal shows that the crystal turns about the beam. A wire from the "
        "collector goes to a circle labelled G, the galvanometer.")
 
 SETUP = {r["quantity"]: r["value"] for r in rows("davisson-germer1927", "setup")}
@@ -46,7 +46,7 @@ def dg_apparatus(c):
     c.segment((0, 0), (cc[0] - 0.14 * u[0], cc[1] - 0.14 * u[1]), color="accent", width=style.CTRL, dash="dashed")
     c.angle((0, 0), cc, (0, 1), label=r"\theta", r=20)
     c.arc((0, 0), R + 0.35, phi - 14, phi + 14, color="ink", width=style.CTRL, arrow="<->")
-    pts = [(0.35 * math.cos(math.radians(t)), 0.55 + 0.1 * math.sin(math.radians(t))) for t in range(200, 520, 10)]
+    pts = [(0.35 * math.cos(math.radians(t)), 1.0 + 0.1 * math.sin(math.radians(t))) for t in range(200, 520, 10)]
     c.path(pts, color="ink", width=style.CTRL, arrow="->")
     g = (2.6, 0.5)
     c.circle(g, 0.22, color="ink", width=style.CTRL)
