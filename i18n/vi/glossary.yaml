@@ -3788,6 +3788,16 @@ entries:
     home: R1
     source: university textbooks
     note: the mass times the four-velocity, (E/c, p); động lượng, not xung lượng, which is the impulse
+  - en: invariant mass of a particle
+    vi: khối lượng bất biến của hạt
+    home: R1
+    source: university textbooks
+    note: the mass in the frame in which the particle rests, the same in every frame; the book does not use a mass that grows with the speed
+  - en: mass-energy equivalence
+    vi: sự tương đương giữa khối lượng và năng lượng
+    home: R1
+    source: university textbooks
+    note: the mass of a body is its rest energy divided by c^2, m = E_0/c^2
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
@@ -6373,6 +6383,16 @@ entries:
     home: F5
     source: university textbooks
     note: units built from the scales of a model, as sigma, epsilon and tau for argon; rút gọn as in khối lượng rút gọn
+  - en: energy drift
+    vi: sự trôi năng lượng
+    home: F5
+    source: translation of the English term
+    note: a steady change of the computed energy that grows with the length of a run; trôi as in vận tốc trôi
+  - en: shadow Hamiltonian
+    vi: hàm Hamilton bóng
+    home: F5
+    source: translation of the English term
+    note: the nearby energy that a symplectic method keeps; bóng renders the English shadow
   # E2, chapter 1
   - en: ideal voltage source
     vi: nguồn áp lí tưởng
@@ -6514,6 +6534,18 @@ entries:
     source: translation of the English term
   - en: covariance from the curvature
     vi: hiệp phương sai từ độ cong
+    home: F6
+    source: translation of the English term
+  - en: Bayesian inference
+    vi: suy luận Bayes
+    home: F6
+    source: translation of the English term
+  - en: posterior distribution
+    vi: phân bố hậu nghiệm
+    home: F6
+    source: translation of the English term
+  - en: prior distribution
+    vi: phân bố tiên nghiệm
     home: F6
     source: translation of the English term
   - en: superposition of states
@@ -7045,5 +7077,58 @@ entries:
     note: HD2 is độ méo hoạ âm bậc hai
   - en: Miller effect
     vi: hiệu ứng Miller
+    home: E2
+    source: university textbooks
+  - en: operational amplifier
+    vi: bộ khuếch đại thuật toán
+    home: E2
+    source: university textbooks
+    note: op-amp; vi mạch khuếch đại vi sai có hệ số khuếch đại rất lớn
+  - en: golden rules of op-amps
+    vi: hai quy tắc vàng của bộ khuếch đại thuật toán
+    home: E2
+    source: university textbooks
+  - en: virtual ground
+    vi: đất ảo
+    home: E2
+    source: university textbooks
+  - en: inverting amplifier
+    vi: bộ khuếch đại đảo
+    home: E2
+    source: university textbooks
+  - en: non-inverting amplifier
+    vi: bộ khuếch đại không đảo
+    home: E2
+    source: university textbooks
+  - en: voltage follower
+    vi: bộ lặp điện áp
+    home: E2
+    source: university textbooks
+    note: gain 1; also called a buffer
+  - en: transimpedance amplifier
+    vi: bộ khuếch đại xuyên trở
+    home: E2
+    source: university textbooks
+    note: current to voltage
+  - en: open-loop gain
+    vi: hệ số khuếch đại vòng hở
+    home: E2
+    source: university textbooks
+  - en: feedback fraction
+    vi: hệ số hồi tiếp
+    home: E2
+    source: university textbooks
+    note: beta_f
+  - en: input offset voltage
+    vi: điện áp lệch đầu vào
+    home: E2
+    source: university textbooks
+    note: V_OS
+  - en: summing amplifier
+    vi: bộ khuếch đại cộng
+    home: E2
+    source: university textbooks
+  - en: difference amplifier
+    vi: bộ khuếch đại hiệu
     home: E2
     source: university textbooks

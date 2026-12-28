@@ -32,6 +32,20 @@ title: Solutions
 4. The ground stores part of the heat of the day in its top layers. At night this heat flows back up and is radiated, which keeps the surface near $\qty{100}{K}$.
 :::
 
+::: answer chk:ebl-planets
+1. At the nearest point $S = \qty{1361}{W/m^2} \times (149.6/206.65)^2 = \qty{713.3}{W/m^2}$. At the farthest point $S = \qty{1361}{W/m^2} \times (149.6/249.26)^2 = \qty{490.2}{W/m^2}$.
+2. Its clouds send back 77 percent of the sunlight, so it absorbs less on each square metre than the Earth, though it gets almost twice the flux.
+3. $T_\mathrm{e} = [\qty{1361}{W/m^2} \times 0.9/(4 \times \qty{5.670e-8}{W/(m^2 K^4)})]^{1/4} = \qty{271.1}{K}$. With no air its days are hot and its nights cold, so its mean temperature is likely below $T_\mathrm{e}$, as on the Moon.
+4. $\qty{288}{K} - \qty{255.1}{K} = \qty{32.9}{K}$.
+:::
+
+::: answer chk:ebl-imbalance
+1. $c_\mathrm{a} = \qty{1000}{kg/m^3} \times \qty{4180}{J/(kg K)} \times \qty{50}{m} = \qty{2.09e8}{J/(m^2 K)}$.
+2. $\tau = \qty{2.09e8}{J/(m^2 K)}/\qty{3.78}{W/(m^2 K)} = \qty{5.53e7}{s}$, or 1.75 years.
+3. $\tau = \qty{1.0e7}{J/(m^2 K)}/\qty{3.78}{W/(m^2 K)} = \qty{2.6e6}{s}$, or about 30 days.
+4. It gained energy, at about $\qty{2.2}{W/m^2}$, the highest 12-month mean of the record.
+:::
+
 ## Problems
 
 ::: answer exr:ebl-mars
@@ -88,4 +102,52 @@ title: Solutions
 
 ::: hint exr:ebl-snowball
 (a) Put $\alpha = 0.6$ into @eq:ebl-te. (b) $T_\mathrm{e}$ depends only on $S_0(1-\alpha)$, so this product must return to its present value $S_0 \times 0.709$. (c) Use @eq:ebl-sensitivity to find how much $T_\mathrm{e}$ rises for a Sun brighter by a few percent. Compare it with the warming that the ice would need before it melts.
+:::
+
+::: answer exr:ebl-depth
+(a) $\qty{8.36e6}{J/(m^2 K)}$ and 25.6 days. (b) $\qty{8.36e8}{J/(m^2 K)}$ and 7.00 years. (c) 7.7 days. (d) The land stores heat in a thin layer, so its $c_\mathrm{a}$ is small.
+:::
+
+::: solution exr:ebl-depth
+(a) $c_\mathrm{a} = \qty{4.18e6}{J/(m^3 K)} \times \qty{2}{m} = \qty{8.36e6}{J/(m^2 K)}$. Then $\tau = \qty{8.36e6}{J/(m^2 K)}/\qty{3.78}{W/(m^2 K)} = \qty{2.21e6}{s}$, or 25.6 days. (b) The layer is 100 times deeper, so $c_\mathrm{a} = \qty{8.36e8}{J/(m^2 K)}$ and $\tau = \qty{2.21e8}{s}$, or 7.00 years. (c) $c_\mathrm{a} = \qty{2.5e6}{J/(m^2 K)}$, and $\tau = \qty{6.61e5}{s}$, or 7.7 days. (d) The soil settles in about a week and the sea in years. A season lasts three months, so the land follows the sunlight of each season, and the sea lags behind and swings less.
+:::
+
+::: answer exr:ebl-step-read
+(a) About $\qty{1.25}{K}$ and $\qty{5.8}{yr}$. (b) $\qty{1.6}{W/(m^2 K)}$. (c) $\qty{2.9e8}{J/(m^2 K)}$ and $\qty{69}{m}$. (d) A smaller $\lambda_\mathrm{c}$ gives a larger and slower warming.
+:::
+
+::: solution exr:ebl-step-read
+(a) The curve levels off near $\Delta T_\infty = \qty{1.25}{K}$. It reaches 63 percent of that, $\qty{0.79}{K}$, near $t = \qty{5.8}{yr}$. (b) At the end the gap is closed, so $\lambda_\mathrm{c} = \Delta F/\Delta T_\infty = \qty{2.0}{W/m^2}/\qty{1.25}{K} = \qty{1.6}{W/(m^2 K)}$. (c) $c_\mathrm{a} = \lambda_\mathrm{c}\tau = \qty{1.6}{W/(m^2 K)} \times 5.8 \times \qty{3.156e7}{s} = \qty{2.9e8}{J/(m^2 K)}$. The depth is $\qty{2.9e8}{J/(m^2 K)}/\qty{4.18e6}{J/(m^3 K)} = \qty{69}{m}$. The figure was drawn with $\lambda_\mathrm{c} = \qty{1.6}{W/(m^2 K)}$ and a layer of $\qty{70}{m}$. (d) This planet sends out less than half as much for each kelvin as a black body. The same step then warms it more than twice as much, and $\tau$ is more than twice as long. Chapter 3 shows that the real Earth is like this planet.
+:::
+
+::: answer exr:ebl-relax-proof
+(a) Put the solution into both sides. (b) $\Delta F/c_\mathrm{a}$. (c) $\qty{1.71}{yr}$.
+:::
+
+::: solution exr:ebl-relax-proof
+(a) The derivative is $\mathrm{d}\Delta T/\mathrm{d}t = (\Delta F/\lambda_\mathrm{c})\,e^{-t/\tau}/\tau = (\Delta F/c_\mathrm{a})\,e^{-t/\tau}$, so the left side is $\Delta F\,e^{-t/\tau}$. The right side is $\Delta F - \Delta F(1 - e^{-t/\tau}) = \Delta F\,e^{-t/\tau}$, the same. At $t = 0$, $1 - e^0 = 0$, so $\Delta T(0) = 0$. (b) At $t = 0$ the derivative is $\Delta F/c_\mathrm{a}$. At the start $\Delta T = 0$ and the output has not yet changed, so only the heat capacity matters. (c) $1 - e^{-t/\tau} = 1/2$ gives $e^{-t/\tau} = 1/2$ and $t = \tau \ln 2$. For $\tau = \qty{2.46}{yr}$ this is $\qty{1.71}{yr}$.
+:::
+
+::: answer exr:ebl-ice
+(a) $\qty{15.2}{ZJ}$. (b) $\qty{4.55e16}{kg}$. (c) $\qty{9.1e14}{kg}$ a year. (d) $\qty{0.126}{m}$.
+:::
+
+::: solution exr:ebl-ice
+(a) $0.04 \times \qty{381}{ZJ} = \qty{15.2}{ZJ}$, or $\qty{1.52e22}{J}$. (b) $\qty{1.52e22}{J}/\qty{3.34e5}{J/kg} = \qty{4.55e16}{kg}$, some $\qty{45000}{Gt}$. (c) Over 50 years this is $\qty{9.1e14}{kg}$ a year. (d) The water fills a volume of $\qty{4.55e16}{kg}/\qty{1000}{kg/m^3} = \qty{4.55e13}{m^3}$. Spread over the ocean it is $\qty{4.55e13}{m^3}/\qty{3.61e14}{m^2} = \qty{0.126}{m}$. Much of this ice was afloat, as sea ice and ice shelves. Floating ice hardly raises the sea when it melts, so the true rise from melting was smaller. The same energy would have warmed the whole air by about $\qty{3}{K}$.
+:::
+
+::: answer exr:ebl-hazy
+(a) $\qty{685}{W/m^2}$. (b) $k = 0.510$. (c) Lower than 0.72. The haze scatters sunlight into the light of the sky.
+:::
+
+::: solution exr:ebl-hazy
+(a) $S = \qty{1379}{J/K} \times (\qty{0.260}{K/min} - \qty{0.045}{K/min})/(\qty{60}{s/min} \times 0.95 \times \qty{7.59e-3}{m^2}) = \qty{685}{W/m^2}$. (b) The air mass is $1/\sin\qty{78.5}{°} = 1.02$. From $S = S_\text{top}\,k^{m_\text{air}}$, $k = (685/1361)^{1/1.02} = 0.510$. (c) The haze lets through less of the direct sunlight. Part of what it takes out it scatters, and that light reaches both cans from the sky. So the can in the shade warms faster, and the difference of the two rates is smaller.
+:::
+
+::: answer exr:ebl-deep-ocean
+(a) About $\qty{1}{K}$. (b) About $\qty{0.1}{K}$. (c) The second; the heat goes deeper than the mixed layer.
+:::
+
+::: hint exr:ebl-deep-ocean
+(a) Ten years is about $\qty{3.2e8}{s}$. Use @eq:ebl-warming with the gap held at $\qty{1}{W/m^2}$, and @eq:ebl-ca for $c_\mathrm{a}$. (b) The layer is ten times deeper. (c) The ocean covers about 70 percent of the Earth, and the land stores little. Compare both estimates with the measured warming, and think of which layers of the ocean take part in a decade.
 :::

@@ -1472,6 +1472,11 @@ small-signal resistance of the base of a bipolar transistor: điện trở tín 
 small-signal output resistance of a transistor: điện trở ra tín hiệu nhỏ của tranzito
 voltage gain of a stage: hệ số khuếch đại điện áp của một tầng
 second-harmonic distortion: độ méo hoạ âm bậc hai
+open-loop gain of an op-amp: hệ số khuếch đại vòng hở của bộ khuếch đại thuật toán
+feedback fraction of a loop: hệ số hồi tiếp của một vòng
+closed-loop gain of an amplifier: hệ số khuếch đại vòng kín của một bộ khuếch đại
+feedback resistor of an op-amp circuit: điện trở hồi tiếp của mạch khuếch đại thuật toán
+input offset voltage of an op-amp: điện áp lệch đầu vào của bộ khuếch đại thuật toán
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

@@ -51,3 +51,33 @@ A planet with a day half at $\qty{300}{K}$ and a night half at $\qty{200}{K}$. T
 ::: exercise exr:ebl-snowball (A white Earth) {level=3 kind=estimation}
 Suppose ice covered the whole Earth, so that its albedo rose to 0.6, a model value. (a) Estimate its emission temperature under the present Sun. (b) Estimate by what factor the Sun would have to brighten to bring $T_\mathrm{e}$ back to its present value. (c) Say why, once the Earth is white, it could stay white even if the Sun brightened a little.
 :::
+
+## Planets, heat capacity and the lab
+
+::: exercise exr:ebl-depth (Ponds, soil and seas) {level=1 kind=computation}
+Take $\lambda_\mathrm{c} = \qty{3.78}{W/(m^2 K)}$ and, for water, $\rho c = \qty{4.18e6}{J/(m^3 K)}$. (a) Find the climate heat capacity and the relaxation time of a pond $\qty{2}{m}$ deep, in days. (b) Do the same for a layer of ocean $\qty{200}{m}$ deep, in years. (c) Heat reaches about $\qty{1}{m}$ into wet soil in a season. Take $\rho c = \qty{2.5e6}{J/(m^3 K)}$ for the soil, a model value, and find its relaxation time in days. (d) Say why the land warms and cools faster than the sea through the year.
+:::
+
+::: exercise exr:ebl-step-read (Reading a step response) {level=2 kind=data}
+@fig:ebl-ex-step shows how a model planet warms after its absorbed sunlight rises by a step of $\Delta F = \qty{2.0}{W/m^2}$. Its mixed layer is water, with $\rho c = \qty{4.18e6}{J/(m^3 K)}$. (a) Read the final warming $\Delta T_\infty$ and the relaxation time $\tau$ from the figure. (b) Find $\lambda_\mathrm{c}$ of the planet. (c) Find its climate heat capacity $c_\mathrm{a}$, and the depth of its mixed layer. (d) Compare $\lambda_\mathrm{c}$ with the $\qty{3.78}{W/(m^2 K)}$ of a black body at $\qty{255.4}{K}$, and say what the difference means for the warming.
+:::
+
+::: figure fig:ebl-ex-step {fig=b2-02-ex-step width=0.9}
+The warming of a model planet after its absorbed sunlight rises by $\qty{2.0}{W/m^2}$ at $t = 0$. The curve follows @eq:ebl-relax.
+:::
+
+::: exercise exr:ebl-relax-proof (The solution of the warming equation) {level=2 kind=derivation}
+(a) Show that $\Delta T(t) = (\Delta F/\lambda_\mathrm{c})(1 - e^{-t/\tau})$ with $\tau = c_\mathrm{a}/\lambda_\mathrm{c}$ solves $c_\mathrm{a}\,\mathrm{d}\Delta T/\mathrm{d}t = \Delta F - \lambda_\mathrm{c}\Delta T$ with $\Delta T(0) = 0$. (b) Show that the slope at $t = 0$ is $\Delta F/c_\mathrm{a}$, and so does not depend on $\lambda_\mathrm{c}$. (c) Show that half of the final warming is reached at $t = \tau \ln 2$, and find this time for the mixed layer of $\qty{70}{m}$, with $\tau = \qty{2.46}{yr}$.
+:::
+
+::: exercise exr:ebl-ice (The ice that the heat melted) {level=2 kind=context}
+From 1971 to 2020 the Earth gained $\qty{381}{ZJ}$, and about 4 percent of it melted ice [@vonschuckmann2023]. (a) Find the energy that melted ice. (b) Take the latent heat of melting as $\qty{3.34e5}{J/kg}$, and find the mass of ice at $\qty{0}{°C}$ that this energy melts. (c) Find the mean mass melted in a year. (d) Suppose all of this ice had stood on land. Take the area of the ocean as $\qty{3.61e14}{m^2}$, a model value, and find how far the sea would rise.
+:::
+
+::: exercise exr:ebl-hazy (A hazy noon) {level=2 kind=data}
+The lab of @sec:ebl-can-lab is repeated at noon on a hazy day, with the Sun at the same height, $\qty{78.5}{°}$. The can in the sun warms at $\qty{0.260}{K/min}$ and the can in the shade at $\qty{0.045}{K/min}$. (a) Use @eq:ebl-can with the values of the lab to find the direct sunlight. (b) Take $S_\text{top} = \qty{1361}{W/m^2}$, and find the share $k$ that one air mass lets through on this day. (c) Compare it with the $k = 0.72$ of the clear day of the sample record, and say why the can in the shade warms faster on the hazy day.
+:::
+
+::: exercise exr:ebl-deep-ocean (A deeper store) {level=3 kind=estimation}
+The Earth gains about $\qty{1}{W/m^2}$. (a) Estimate the warming in ten years if all of this heat stayed in a mixed layer of $\qty{70}{m}$ over the whole Earth. (b) Estimate it again if the heat spread through the top $\qty{700}{m}$ of the ocean. (c) The surface of the Earth warmed by about $\qty{0.2}{K}$ a decade in these years, a round value. Say which estimate is closer, and what this tells you about where the heat goes.
+:::
