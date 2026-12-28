@@ -1,0 +1,109 @@
+# R1, chapter 6, fig:twn-signals. The signals of each year on the diagram of the Earth for any speed and distance.
+# The traveller flies at beta c to a star D light years away and back; each twin sends a signal once a year by its own
+# clock. Signals sent from a twin moving away arrive kappa years apart, and from a twin coming closer 1/kappa years
+# apart, with kappa = sqrt((1 + beta)/(1 - beta)) (eq:twn-signal-rate). The start values are ex:twn-signals: 0.8c and
+# 4 light years; the traveller receives 1 + 9 signals and the twin at home 3 + 3.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the traveller, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của người du hành, <var>v</var>/<var>c</var>"
+    min: 0.5
+    max: 0.95
+    step: 0.01
+    start: 0.8
+  - key: D
+    label:
+      en: "Distance to the star, <var>D</var> (light years)"
+      vi: "Khoảng cách tới ngôi sao, <var>D</var> (năm ánh sáng)"
+    min: 1
+    max: 10
+    step: 0.5
+    start: 4
+readout:
+  - key: kappa
+    label:
+      en: "Ratio of the times between signals, <var>κ</var>"
+      vi: "Tỉ số giữa các khoảng thời gian, <var>κ</var>"
+    unit: ""
+    digits: 3
+  - key: home
+    label:
+      en: "Time of the trip at home, 2<var>D</var>/<var>v</var>"
+      vi: "Thời gian chuyến đi ở nhà, 2<var>D</var>/<var>v</var>"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: tau
+    label:
+      en: "Proper time of the traveller, <var>τ</var>"
+      vi: "Thời gian riêng của người du hành, <var>τ</var>"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: seen
+    label:
+      en: "Reading at home when the light of the turn arrives"
+      vi: "Số chỉ ở nhà khi ánh sáng từ điểm quay đầu tới nơi"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: a1
+    label:
+      en: "Signals from home received by the turn"
+      vi: "Tín hiệu từ nhà nhận được tới lúc quay đầu"
+    unit: ""
+    digits: 0
+  - key: a2
+    label:
+      en: "Signals from home received after the turn"
+      vi: "Tín hiệu từ nhà nhận được sau lúc quay đầu"
+    unit: ""
+    digits: 0
+  - key: b1
+    label:
+      en: "Signals sent by the traveller on the outbound leg"
+      vi: "Tín hiệu người du hành gửi trên chặng đi"
+    unit: ""
+    digits: 0
+  - key: b2
+    label:
+      en: "Signals sent by the traveller on the inbound leg"
+      vi: "Tín hiệu người du hành gửi trên chặng về"
+    unit: ""
+    digits: 0
+say:
+  counts:
+    en: "Of the signals from home, the traveller receives {a1} by the turn and {a2} after it, one for each full year at home. Of the signals of the traveller, the twin at home receives {b1} at the slow rate until {seen} years and {b2} at the fast rate after that."
+    vi: "Trong các tín hiệu từ nhà, người du hành nhận {a1} tín hiệu tới lúc quay đầu và {a2} tín hiệu sau đó, mỗi năm tròn ở nhà một tín hiệu. Trong các tín hiệu của người du hành, người ở nhà nhận {b1} tín hiệu với nhịp chậm cho tới {seen} năm, rồi {b2} tín hiệu với nhịp nhanh."
+  late:
+    en: "The twin at home sees the slow rate until {seen} years, close to the end of the trip at {home} years. Then the signals of the fast rate, {b2} in all, arrive in the short time that is left."
+    vi: "Người ở nhà thấy nhịp chậm cho tới {seen} năm, gần cuối chuyến đi lúc {home} năm. Sau đó {b2} tín hiệu với nhịp nhanh đến trong quãng thời gian ngắn còn lại."
+  short:
+    en: "The clock of the traveller reads only {tau} years at the meeting, less than a year, so the twin at home receives no signal from the traveller before the meeting."
+    vi: "Đồng hồ của người du hành chỉ {tau} năm lúc gặp lại, chưa tới một năm, nên người ở nhà không nhận được tín hiệu nào của người du hành trước lúc gặp lại."
+checks:
+  # the trip of ex:twn-signals: 1 + 9 signals for the traveller, 3 + 3 for the twin at home
+  - in: {}
+    out: {kappa: 3.0000000000000004, home: 10, tau: 5.999999999999999, seen: 9, a1: 1, a2: 9, b1: 3, b2: 3, say: counts}
+  # 0.6c to 3 light years, as exr:twn-signals-slow: kappa 2, 2 + 8 and 4 + 4
+  - in: {beta: 0.6, D: 3}
+    out: {kappa: 2, home: 10, tau: 8, seen: 8, a1: 2, a2: 8, b1: 4, b2: 4, say: counts}
+  # the slowest trip of the slider: 16 years at home
+  - in: {beta: 0.5}
+    out: {kappa: 1.7320508075688772, home: 16, tau: 13.856406460551016, seen: 12, a1: 4, a2: 12, b1: 6, b2: 7, say: counts}
+  # 0.9c: the light of the turn reaches home at 8.44 of 8.89 years
+  - in: {beta: 0.9}
+    out: {kappa: 4.358898943540674, home: 8.88888888888889, tau: 3.8745768387028203, seen: 8.444444444444445, a1: 0, a2: 8, b1: 1, b2: 2, say: late}
+  # the nearest star and the fastest trip: no signal from home before the turn
+  - in: {beta: 0.95, D: 1}
+    out: {kappa: 6.244997998398396, home: 2.1052631578947367, tau: 0.6573682103577263, seen: 2.052631578947368, a1: 0, a2: 2, b1: 0, b2: 0, say: short}
+  # the longest trip of the slider
+  - in: {beta: 0.5, D: 10}
+    out: {kappa: 1.7320508075688772, home: 40, tau: 34.64101615137754, seen: 30, a1: 10, a2: 30, b1: 17, b2: 17, say: counts}
+  # the far corner
+  - in: {beta: 0.95, D: 10}
+    out: {kappa: 6.244997998398396, home: 21.05263157894737, tau: 6.573682103577263, seen: 20.526315789473685, a1: 0, a2: 21, b1: 3, b2: 3, say: late}

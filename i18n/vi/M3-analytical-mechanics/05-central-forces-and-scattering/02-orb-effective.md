@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/02-orb-effective.md
-source_hash: "47734015"
+source_hash: "679a2ac0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,11 +26,13 @@ $$ E = \tfrac12\mu\dot r^2 + U_\mathrm{eff}(r) . $$ {#eq:orb-radial-energy}
 
 Đây là năng lượng của một hạt khối lượng $\mu$ trên một đường thẳng, trong thế năng $U_\mathrm{eff}$. Mọi công cụ của giản đồ năng lượng của M1 đều áp dụng được. Vật chỉ có thể ở nơi $U_\mathrm{eff}(r) \le E$. Nó quay lui theo $r$ ở chỗ $U_\mathrm{eff}(r) = E$, tại một [[turning-point]]. Một quỹ đạo liên kết dao động giữa một điểm gần $r_1$ và một điểm xa $r_2$ (@fig:orb-ueff a). Hai điểm đó là các điểm cận viễn của quỹ đạo. Tại mỗi điểm $\dot r = 0$, nên vận tốc vuông góc với bán kính.
 
-::: figure fig:orb-ueff {fig=m3-05-ueff width=1}
+::: figure fig:orb-ueff {fig=m3-05-ueff interactive=orb-effective width=1}
 Các thế năng hiệu dụng, trong hệ đơn vị có $\mu = 1$. (a) Với $U = -\kappa/r$, $\kappa = 1$, và ba giá trị của $\ell$. Mức $E = -0{,}42$ cắt đường cong $\ell = 1$ tại các điểm quay lui $r_1 = 0{,}714$ và $r_2 = 1{,}667$. (b) Với $U = \tfrac12 kr^2$, $k = 1$ và $\ell = 1$: thế năng (nét đứt), rào thế (chấm chấm) và tổng của chúng. Mức $E = 1{,}5$ cắt tổng đó tại $0{,}618$ và $1{,}618$.
 :::
 
 Với lực kéo của hấp dẫn, $U = -\kappa/r$, rào thế thắng ở gần tâm và $U$ thắng ở xa. Đường cong có một cực tiểu, và mỗi $E$ nằm giữa cực tiểu đó và không cho một quỹ đạo liên kết giữa hai điểm cận viễn. Với lò xo, $U = \tfrac12 kr^2$, đường cong đi lên ở cả hai đầu, nên mọi quỹ đạo đều liên kết.
+
+Trong phiên bản chuyển động của @fig:orb-ueff, bạn chọn $\ell$ và $E$ cho lực kéo $U = -1/r$, trong hệ đơn vị với $\mu = \kappa = 1$. Đường mức cắt đường cong tại các điểm quay lui, và quỹ đạo bên cạnh dao động giữa chúng. Với $\ell = 1$ và $E = -0{,}42$, chúng là $0{,}714$ và $1{,}667$, như trong (a). Hạ $E$ xuống cực tiểu $-1/(2\ell^2)$ thì quỹ đạo thành một đường tròn. Nâng $E$ lên không hoặc cao hơn thì điểm xa biến mất: quỹ đạo mở ra.
 
 ::: example ex:orb-puck (Đĩa trượt trên lò xo)
 *Bài toán.* Đĩa trượt của @ex:noe-puck, khối lượng \qty{0.10}{kg}, được buộc vào một cái chốt bằng một lò xo có $k = \qty{4.0}{N/m}$ và có chiều dài bằng không khi chùng, sao cho $U = \tfrac12 kr^2$. Nó bắt đầu ở $(\qty{0.20}{m}, 0)$ với vận tốc $(\qty{0.30}{m/s}, \qty{0.60}{m/s})$. Tìm khoảng cách gần nhất và xa nhất của nó tới chốt.

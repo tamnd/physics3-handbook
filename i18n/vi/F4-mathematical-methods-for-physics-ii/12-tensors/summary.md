@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/summary.md
-source_hash: "1e9b312a"
+source_hash: "6f186754"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,3 +18,8 @@ reviewed_by: ""
 - Một nêm nhỏ cho vectơ ứng suất trên mọi mặt từ chín con số, $t_i = \sigma_{ij}n_j$, với tenxơ ứng suất $\sigma_{ij}$. Các mômen lực tác dụng lên một khối lập phương nhỏ buộc tenxơ này phải đối xứng. Một chất lưu đứng yên có $\sigma_{ij} = -p\,\delta_{ij}$.
 - Một lon nước ngọt có áp suất \qty{250}{kPa}, đường kính \qty{66}{mm} và thành dày \qty{0.10}{mm} chịu ứng suất \qty{82.5}{MPa} theo vòng quanh lon và \qty{41.25}{MPa} dọc theo lon. Một vết xước nghiêng $30^\circ$ so với trục bị kéo hở bởi \qty{72.2}{MPa}, còn một vết xước dọc theo trục bởi \qty{82.5}{MPa}, lớn nhất. Lon, xúc xích và ống nước bị đóng băng đều nứt dọc.
 - Các ứng suất chính là các giá trị riêng của tenxơ ứng suất, và khi mặt cắt xoay, điểm $(\sigma_\mathrm{n}, \tau)$ chạy quanh vòng tròn Mohr. Một bu lông bị kéo với \qty{400}{MPa} và bị vặn xoắn với \qty{150}{MPa} chịu \qty{450}{MPa} theo phương lệch $18{,}4^\circ$ so với trục, \qty{-50}{MPa} theo phương vuông góc với phương ấy, và ứng suất tiếp lớn nhất \qty{250}{MPa}. Viên phấn bị vặn xoắn gãy theo một đường xoắn ốc nghiêng $45^\circ$.
+- Trong một tinh thể, dòng nhiệt là $q_i = -k_{ij}\,\partial_jT$, và dòng điện là $j_i = \sigma_{ij}E_j$. Thạch anh có độ dẫn nhiệt \qty{10.4}{W/(m K)} dọc theo trục và \qty{6.21}{W/(m K)} theo phương vuông góc, nên một độ dốc nghiêng $45^\circ$ so với trục đẩy nhiệt chảy lệch $14{,}2^\circ$ khỏi độ dốc, về phía trục. Quanh một sợi dây nóng, sáp chảy thành một elip dài theo trục gấp $\sqrt{k_\parallel/k_\perp} = 1{,}29$ lần, và nhiệt chạy ra theo các bán kính.
+- Trong canxit, $D_i = \varepsilon_0\varepsilon_{ij}E_j$, với $\varepsilon_\perp = 2{,}7501$ và $\varepsilon_\parallel = 2{,}2086$ đối với ánh sáng vàng. Với một sóng nghiêng $45^\circ$ so với quang trục, $\mathbf{E}$ lệch $6{,}23^\circ$ so với $\mathbf{D}$, và dòng năng lượng lệch đi $6{,}23^\circ$: một tinh thể dày \qty{1}{cm} tách mỗi chữ thành hai ảnh cách nhau \qty{1.09}{mm}.
+- Vết, $J_2$ và định thức của một tenxơ như nhau trong mọi hệ trục; chúng là các hệ số của $\det(\mathsf{T} - \lambda\,1)$. Con bu lông có vết \qty{400}{MPa} và định thức \qty{-22500}{MPa^2}, nên các ứng suất chính của nó, \qty{450}{MPa} và \qty{-50}{MPa}, suy ra ngay mà không cần tìm góc trước.
+- Các tenxơ đẳng hướng hạng 2 và hạng 3 là $\delta_{ij}$ và $\varepsilon_{ijk}$. Một tinh thể lập phương như muối ăn có $k_{ij} = k\,\delta_{ij}$, nên nó dẫn nhiệt và cho ánh sáng đi qua như nhau theo mọi hướng. Một tích có hướng là một giả vectơ: qua gương nó nhận thêm thừa số $\det\mathsf{R} = -1$, như ảnh của một bánh xe đang quay cho thấy.
+- Trên hai sợi chỉ, $T = (4\pi/d)\sqrt{I\ell/(mg)}$. Với cùng hai sợi chỉ, $T_{\hat{n}}^2 = T_1^2\cos^2\theta + T_2^2\sin^2\theta$ chỉ cần các chu kì và một góc. Con quay hồi chuyển của điện thoại cho cả hai: các chu kì từ các đỉnh, và $\tan\theta$ từ tỉ số giữa tốc độ quay quanh $x$ và quanh $y$, bằng $0{,}485$ với hộp đồng chất.

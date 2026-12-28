@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo quay
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/04-orb-precession.md
-source_hash: "028c4963"
+source_hash: "b5b9f36d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ u'' + u = \frac1p + \frac{3\mu\beta}{\ell^2}\,u^2 , \qquad p = \frac{\ell^2}{
 
 Không có số hạng cuối, quỹ đạo là elip @eq:orb-kepler, với $u$ dao động quanh $1/p$. Viết $u = 1/p + w$ và trong số hạng cuối chỉ giữ bậc nhất của các đại lượng nhỏ $\beta$ và $w$: $u^2 \approx 1/p^2 + 2w/p$. Khi đó
 
-$$ w'' + \left(1 - \frac{6\mu\beta}{\ell^2p}\right)w = \text{constant} . $$
+$$ w'' + \left(1 - \frac{6\mu\beta}{\ell^2p}\right)w = \text{hằng số} . $$
 
 Dao động của $w$ có tần số góc $\nu = \sqrt{1 - 6\mu\beta/(\ell^2p)} \approx 1 - 3\beta/(\kappa p^2)$ theo $\phi$, khi dùng $\ell^2 = \mu\kappa p$. Vậy các điểm gần trở lại sau góc $2\pi/\nu$, hơn một vòng trọn một chút. Trong mỗi vòng quỹ đạo, điểm gần tiến lên một góc
 
@@ -29,6 +29,8 @@ $$ \Delta\varpi = \frac{2\pi}{\nu} - 2\pi = \frac{6\pi\beta}{\kappa p^2} = \frac
 Số hạng bị bỏ qua, $w^2$, thêm những dao động có tần số gấp đôi, nhưng không thêm sự quay đều nào ở bậc nhất theo $\beta$, nên @eq:orb-turn đúng với mọi tâm sai. Với một quỹ đạo gần tròn, nó khớp với @eq:orb-psi-circle: @exr:orb-extra-circle kiểm tra điều này.
 
 Dấu của sự quay đáng ghi nhớ. Một lực kéo thêm tăng nhanh hơn khi vào gần tâm làm lực toàn phần giảm nhanh hơn $1/r^2$, như với $n < -2$ trong @fig:orb-apsidal. Khi đó $\psi > 180^\circ$ và điểm gần tiến lên, theo chiều chuyển động. Một lực kéo thêm tăng khi ra xa làm lực toàn phần giảm chậm hơn, và điểm gần lùi lại.
+
+Phiên bản chuyển động của @fig:orb-rosettes theo dõi quỹ đạo của @eq:orb-extra-binet từng bước, trong hệ đơn vị với $\ell = \mu = \kappa = 1$, sao cho $p = 1$. Bạn chọn $\beta$ và tâm sai, và nó đánh dấu các điểm gần của tám vòng. Với $\beta = 0{,}01$ và $e = 0{,}3$, điểm gần dịch đi $11{,}70^\circ$ trong mỗi vòng, so với $10{,}80^\circ$ từ @eq:orb-turn. Phần chênh là bậc hai theo $\beta$, mà @eq:orb-turn bỏ qua. Một $\beta$ âm làm điểm gần lùi lại.
 
 ## Một vệ tinh trên xích đạo
 

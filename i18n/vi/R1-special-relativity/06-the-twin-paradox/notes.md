@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/06-the-twin-paradox/notes.md
-source_hash: "c3fbe8e4"
+source_hash: "9fe6cc22"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,13 @@ Paul Langevin kể câu chuyện về người du hành tại một hội nghị
 Vào những năm 1950, nhà triết học Herbert Dingle viết thư cho tạp chí Nature, lập luận rằng kết quả này phải sai, vì mỗi người trong cặp song sinh đều có thể coi người kia là người chuyển động. Nhiều nhà vật lí đã trả lời, bằng sự bất đối xứng của lúc quay đầu và bằng các giản đồ như @fig:twn-jump. Các chuyến bay mang đồng hồ nguyên tử năm 1971 đã làm hiệu ứng này không còn gì phải nghi ngờ.
 :::
 
+::: note {for=history}
+Joseph Hafele, ở Đại học Washington tại St. Louis, và Richard Keating, ở Phòng Dịch vụ Thời gian của Đài Thiên văn Hải quân Hoa Kì, đã mang bốn đồng hồ của họ đi bay vào tháng 10 năm 1971 [@hafele1972a; @hafele1972b]. Các đồng hồ đi trên những chuyến bay chở khách thông thường, và bài báo thứ hai ghi rằng có thể thấy các hiệu ứng này với những chuyến bay khá rẻ và những đồng hồ xesi mà ai cũng mua được. Trước các chuyến bay, hai tác giả đã chỉ ra rằng đồng hồ trên máy bay chở khách sẽ nhanh thêm hoặc chậm đi đủ để đo được, và chênh lệch giữa một chuyến về phía đông và một chuyến về phía tây sẽ kiểm tra tác dụng của tốc độ. Bài báo thứ hai kết thúc bằng câu: "there seems to be little basis for further arguments about whether clocks will indicate the same time after a round trip, for we find that they do not" (dường như không còn mấy cơ sở để tranh cãi thêm về việc các đồng hồ có chỉ cùng một giờ sau một chuyến đi vòng hay không, vì chúng tôi thấy rằng chúng không chỉ cùng một giờ).
+:::
+
 ## Đi tiếp về đâu
 
-Phần còn lại của chương cho hai người gửi cho nhau một tín hiệu mỗi năm một lần, rồi đếm số tín hiệu mà mỗi người nhận được. Các số đếm khớp với các đồng hồ và không có bước nhảy nào lúc quay đầu. Các đồng hồ nguyên tử bay vòng quanh Trái Đất, các muon trong một vòng lưu trữ và các đồng hồ trên vệ tinh GPS cho thấy hiệu ứng này ở những đồng hồ thật. Một bài thực hành đo thời gian của một chuyến đi bộ. Chương 7 dùng thời gian riêng để định nghĩa vận tốc bốn chiều, $dx^\mu/d\tau$. Chương 12 theo dõi một tên lửa có gia tốc riêng không đổi và tìm các thời gian của một chuyến đi xuyên thiên hà. Thuyết tương đối rộng thêm vào trọng trường, trong đó các đồng hồ ở những độ cao khác nhau chạy với nhịp khác nhau.
+Chương 7 dùng thời gian riêng để định nghĩa vận tốc bốn chiều, $dx^\mu/d\tau$. Chương 10 tìm lại hệ số $\kappa$ của các tín hiệu dưới dạng dịch chuyển Doppler của ánh sáng, ở mọi góc. Chương 12 theo dõi một tên lửa có gia tốc riêng không đổi và tìm các thời gian của một chuyến đi xuyên thiên hà. Chương ấy cũng tìm ra nhịp $gh/c^2$ của một đồng hồ ở một độ cao, điều mà @sec:twn-clocks-flown đã thừa nhận, và cộng cả hai hiệu ứng trên một đồng hồ GPS. Thuyết tương đối rộng, trong tập R2, xét hấp dẫn một cách đầy đủ, và các đồng hồ GPS cần đến nó.
 
 ## Các sách khác
 

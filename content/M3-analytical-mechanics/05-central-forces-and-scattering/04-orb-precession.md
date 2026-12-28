@@ -26,6 +26,8 @@ The term left out, $w^2$, adds swings at twice the frequency, but no steady turn
 
 The sign is worth remembering. An extra pull that grows faster towards the centre makes the total force fall off faster than $1/r^2$, as for $n < -2$ in @fig:orb-apsidal. Then $\psi > 180^\circ$ and the near point moves forward, in the direction of the motion. An extra pull that grows outward makes it fall off more slowly, and the near point moves back.
 
+The moving version of @fig:orb-rosettes follows the orbit of @eq:orb-extra-binet step by step, in units with $\ell = \mu = \kappa = 1$, so that $p = 1$. You set $\beta$ and the eccentricity, and it marks the near points of eight orbits. At $\beta = 0.01$ and $e = 0.3$ the near point moves $11.70^\circ$ in each orbit, against $10.80^\circ$ from @eq:orb-turn. The gap is of the second order in $\beta$, which @eq:orb-turn leaves out. A negative $\beta$ turns the near point back.
+
 ## A satellite over the equator
 
 The Earth bulges at the equator, and the bulge adds to the pull on a satellite. Over the equator the potential energy of a satellite of mass $m$ is, to the first order in the flattening,

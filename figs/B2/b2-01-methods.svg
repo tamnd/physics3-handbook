@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.17pt" height="173.76pt" viewBox="0 0 312.17 173.76">
 <!-- figure b2-01-methods from figs/B2/b2-01-methods.py, function methods; fig:enu-methods -->
-<metadata id="m3-figure">{"name": "b2-01-methods", "source": "figs/B2/b2-01-methods.py", "function": "methods", "labels": ["fig:enu-methods"], "sha256": "5334a652e0ec6a8e2d69571f599c9e45e753d9790365cb3098e1d02473d0ae34", "alt": "A bar chart of the primary energy in terawatt-hours counted for 1 TW h of electricity, with ticks from 0 to 3 and two bars for each of three sources and a legend above them. The left bar of each pair is the substitution method, the right bar the physical energy content. Wind: 2.44 and 1.00. Coal at 38 percent: 2.63 and 2.63. Nuclear: 2.44 and 3.07. A dashed level line at 1 marks the electricity itself."}</metadata>
+<metadata id="m3-figure">{"name": "b2-01-methods", "source": "figs/B2/b2-01-methods.py", "function": "methods", "labels": ["fig:enu-methods"], "sha256": "11c607fc56851dc9170bab331ae4e348ed3efbc777eb16f69a78e14979386f9e", "alt": "A bar chart of the primary energy in terawatt-hours counted for 1 TW h of electricity, with ticks from 0 to 3 and two bars for each of three sources and a legend above them. The left bar of each pair is the substitution method, the right bar the physical energy content. Wind: 2.44 and 1.00. Coal at 38 percent: 2.63 and 2.63. Nuclear: 2.44 and 3.07. A dashed level line at 1 marks the electricity itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

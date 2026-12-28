@@ -4475,6 +4475,239 @@
   unit: m
   home: E3/10-diffraction
 
+# E3 chapter 11, Fourier optics
+
+- symbol: '\lambda'
+  name: wavelength of the light
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'k'
+  name: wavenumber of the light
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 't'
+  name: transmission of a mask
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'x'''
+  name: place across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'y'''
+  name: place up a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'E'
+  name: field of the light beyond a mask
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/11-fourier-optics
+- symbol: 'f_x'
+  name: spatial frequency to the side
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'f_y'
+  name: spatial frequency upwards
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'f_r'
+  name: spatial frequency from the centre of a pattern
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'L'
+  name: distance from a mask to a wall
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'X'
+  name: distance from the axis to the side
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'Y'
+  name: distance from the axis upwards
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'd'
+  name: period of a grating
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\theta'
+  name: angle of a far point from the axis
+  dim: 1
+  unit: rad
+  home: E3/11-fourier-optics
+- symbol: 'a'
+  name: width of a slit
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'a_x'
+  name: width of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'a_y'
+  name: height of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'D'
+  name: diameter of a round hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'x_0'
+  name: sideways shift of a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 's'
+  name: factor of widening of a mask
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'b'
+  name: half-width of a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f'
+  name: focal length of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\rho'
+  name: distance from the axis of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\Delta_0'
+  name: thickness of a lens on its axis
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'n'
+  name: refractive index of the glass of a lens
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'R'
+  name: radius of a face of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'R_1'
+  name: radius of the first face of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'R_2'
+  name: radius of the second face of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\ell'
+  name: extra optical path
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 't_\mathrm{L}'
+  name: transmission of a thin lens
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'r'
+  name: distance from a point of a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 't_1'
+  name: transmission of one opening
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'h'
+  name: row of spikes
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'T_1'
+  name: transform of one opening
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'H'
+  name: transform of a row of spikes
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'I'
+  name: irradiance of a pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'I_0'
+  name: irradiance at the centre of a pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'm'
+  name: order of a dot
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'N'
+  name: number of slits
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'g'
+  name: profile of a beam
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'w'
+  name: radius of a Gaussian beam
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'G'
+  name: transform of the profile of a Gaussian beam
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'T'
+  name: Fourier transform of the transmission of a mask
+  dim: L^2
+  unit: m^2
+  home: E3/11-fourier-optics
+- symbol: 'u'
+  name: variable of integration across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'v'
+  name: second variable of integration across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'X_w'
+  name: radius of the spot of a Gaussian beam
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+
 # A1 Astronomy
 
 - symbol: h
@@ -8206,6 +8439,71 @@
   dim: I
   unit: A
   home: E2/03-diodes
+- symbol: 'I_\mathrm{B}'
+  name: base current of a bipolar transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{C}'
+  name: collector current of a bipolar transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{E}'
+  name: emitter current of a bipolar transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{BE}'
+  name: voltage from the base to the emitter of a bipolar transistor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{CE}'
+  name: voltage from the collector to the emitter of a bipolar transistor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{A}'
+  name: Early voltage of a bipolar transistor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{GS}'
+  name: voltage from the gate to the source of a MOSFET
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{DS}'
+  name: voltage from the drain to the source of a MOSFET
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'R_\mathrm{on}'
+  name: resistance of the channel of a MOSFET that is on
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{th}'
+  name: threshold voltage of a MOSFET
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: '\beta'
+  name: current gain of a bipolar transistor
+  dim: 1
+  unit: 1
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{D}'
+  name: drain current of a MOSFET
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{S}'
+  name: saturation current of a transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T
