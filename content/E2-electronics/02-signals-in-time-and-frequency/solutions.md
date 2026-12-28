@@ -239,11 +239,11 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 :::
 
 ::: solution exr:sig-lab-loading
-(a) At low frequency $H = 1/(1 + 1/20) = 0.952$, or $-0.42$ dB. The size of $H$ is $1/\sqrt2$ of this where $\omega RC = 1 + R/R_\text{in} = 1.05$, at $f = 1.05/(2\pi \times \qty{100}{\mu s}) = \qty{1.67}{kHz}$.
+(a) At low frequency $H = 1/(1 + 1/20) = 0.952$, or $-0.42$ dB. The size of $H$ is $1/\sqrt2$ of this where $\omega RC = 1 + R/R_\mathrm{in} = 1.05$, at $f = 1.05/(2\pi \times \qty{100}{\mu s}) = \qty{1.67}{kHz}$.
 
-(b) $20\log_{10}(1 + R/R_\text{in}) < 0.1$ needs $R/R_\text{in} < 10^{0.005} - 1 = 0.0116$, so $R_\text{in} > \qty{86}{kΩ}$. A sound card does not have it, and that is why the lab puts the load into its model.
+(b) $20\log_{10}(1 + R/R_\mathrm{in}) < 0.1$ needs $R/R_\mathrm{in} < 10^{0.005} - 1 = 0.0116$, so $R_\mathrm{in} > \qty{86}{kΩ}$. A sound card does not have it, and that is why the lab puts the load into its model.
 
-(c) Now $R/R_\text{in} = 5$, so the gain at low frequency is $1/6 = 0.167$, or $-15.6$ dB, and the corner is at $\omega RC = 6$, six times higher, $\qty{9.5}{kHz}$. The card records a different filter. The resistor of a filter that a sound card reads must be small against $\qty{20}{kΩ}$, and the capacitor large to match, which is why the lab uses $\qty{1.0}{kΩ}$ and $\qty{100}{nF}$.
+(c) Now $R/R_\mathrm{in} = 5$, so the gain at low frequency is $1/6 = 0.167$, or $-15.6$ dB, and the corner is at $\omega RC = 6$, six times higher, $\qty{9.5}{kHz}$. The card records a different filter. The resistor of a filter that a sound card reads must be small against $\qty{20}{kΩ}$, and the capacitor large to match, which is why the lab uses $\qty{1.0}{kΩ}$ and $\qty{100}{nF}$.
 :::
 
 ::: answer exr:sig-lab-q

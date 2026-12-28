@@ -2,7 +2,7 @@
 
 (a) The low-pass: the output of the card drives 1.0 kohm and 100 nF; the left input reads the input of the filter,
 the right input the voltage of the capacitor. (b) The band-pass: the output drives the coil of 10 mH (with its own
-resistance R_L), the capacitor of 100 nF and the resistor of 100 ohm to ground; the right input reads the resistor.
+resistance R_coil), the capacitor of 100 nF and the resistor of 100 ohm to ground; the right input reads the resistor.
 """
 
 from _e2_01 import ground, terminal
@@ -15,7 +15,7 @@ ALT = ("Two circuits on the sound card. In the first, the output of the card, dr
        "resistor of 1.0 kilohm along the top and a capacitor of 100 nanofarads down to ground. A terminal marked left "
        "input is joined to the top wire before the resistor, and a terminal marked right input to the joint of the "
        "resistor and the capacitor. In the second, the output drives a coil of 10 millihenries with its resistance R "
-       "L, then a capacitor of 100 nanofarads along the top, and a resistor of 100 ohms down to ground. The left input "
+       "coil, then a capacitor of 100 nanofarads along the top, and a resistor of 100 ohms down to ground. The left input "
        "is joined before the coil and the right input to the top of the resistor.")
 
 
@@ -44,9 +44,9 @@ def lab_setup(a, b):
     ground(a, (1.1, 0))
     a.caption = "low-pass"
     card_out(b, top)
-    ph.inductor(b, (0.6, top), (1.4, top), r"10\ \mathrm{mH},\ R_L", size=0.45, loops=4)
+    ph.inductor(b, (0.6, top), (1.4, top), r"10\ \mathrm{mH},\ R_\mathrm{coil}", size=0.45, loops=4, side=-1)
     ph.wire(b, [(1.4, top), (1.7, top)])
-    ph.capacitor(b, (1.7, top), (2.1, top), r"100\ \mathrm{nF}", side=-1)
+    ph.capacitor(b, (1.7, top), (2.1, top), r"100\ \mathrm{nF}", side=1)
     ph.wire(b, [(2.1, top), (3.0, top)])
     ph.junction(b, (2.6, top))
     ph.resistor(b, (2.6, top), (2.6, 0), r"100\ \Omega", size=0.5, side=1)

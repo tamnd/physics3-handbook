@@ -9,12 +9,12 @@ A computer that can play and record sound holds a signal generator and a two-cha
 @fig:sig-card-input(a) shows a model of one channel of a line input. Each part of it limits what the card can measure.
 
 ::: figure fig:sig-card-input {fig=e2-02-card-input width=1}
-A model of one input channel of a sound card, and what it does to a signal. (a) The jack, a coupling capacitor $C_\text{in}$, the input resistance $R_\text{in}$ to ground, an amplifier whose gain the computer sets, a low-pass that removes the frequencies above about $\qty{20}{kHz}$, and the converter, which takes $48000$ samples each second. With $C_\text{in} = \qty{1}{\mu F}$ and $R_\text{in} = \qty{20}{kΩ}$ the input is a high-pass with its corner at $\qty{8.0}{Hz}$. (b) A sine of amplitude $\qty{1.3}{V}$ on an input whose full scale is $\qty{1.0}{V}$: the samples stop at the full scale, and the tops of the wave are cut flat. The numbers are typical, not those of one card.
+A model of one input channel of a sound card, and what it does to a signal. (a) The jack, a coupling capacitor $C_\mathrm{in}$, the input resistance $R_\mathrm{in}$ to ground, an amplifier whose gain the computer sets, a low-pass that removes the frequencies above about $\qty{20}{kHz}$, and the converter, which takes $48000$ samples each second. With $C_\mathrm{in} = \qty{1}{\mu F}$ and $R_\mathrm{in} = \qty{20}{kΩ}$ the input is a high-pass with its corner at $\qty{8.0}{Hz}$. (b) A sine of amplitude $\qty{1.3}{V}$ on an input whose full scale is $\qty{1.0}{V}$: the samples stop at the full scale, and the tops of the wave are cut flat. The numbers are typical, not those of one card.
 :::
 
-*The coupling capacitor.* The input is joined through a capacitor, so that a steady voltage on the jack does not reach the amplifier. With the input resistance it makes the high-pass of @sec:sig-frequency-response, with the corner $f_\mathrm{L} = 1/(2\pi R_\text{in}C_\text{in})$, which for the numbers of the figure is $\qty{8.0}{Hz}$. So a sound card cannot measure a steady voltage at all. A sine of $\qty{20}{Hz}$ loses $0.6$ dB and turns by $22^\circ$, and by @eq:sig-tilt a square wave of $\qty{100}{Hz}$ sags by a quarter of its amplitude. A card whose input sags in this way is not broken; its high-pass is doing what it was made to do.
+*The coupling capacitor.* The input is joined through a capacitor, so that a steady voltage on the jack does not reach the amplifier. With the input resistance it makes the high-pass of @sec:sig-frequency-response, with the corner $f_\mathrm{L} = 1/(2\pi R_\mathrm{in}C_\mathrm{in})$, which for the numbers of the figure is $\qty{8.0}{Hz}$. So a sound card cannot measure a steady voltage at all. A sine of $\qty{20}{Hz}$ loses $0.6$ dB and turns by $22^\circ$, and by @eq:sig-tilt a square wave of $\qty{100}{Hz}$ sags by a quarter of its amplitude. A card whose input sags in this way is not broken; its high-pass is doing what it was made to do.
 
-*The input resistance.* The input takes a current, like a meter of Chapter 1, and its resistance $R_\text{in}$ is smaller than that of a meter: from about $\qty{10}{kΩ}$ to $\qty{50}{kΩ}$ for a line input. A circuit whose Thévenin resistance is a few kilohms is loaded by it, as @sec:ckt-multimeter showed for a voltmeter, and the lab of the next section must allow for this.
+*The input resistance.* The input takes a current, like a meter of Chapter 1, and its resistance $R_\mathrm{in}$ is smaller than that of a meter: from about $\qty{10}{kΩ}$ to $\qty{50}{kΩ}$ for a line input. A circuit whose Thévenin resistance is a few kilohms is loaded by it, as @sec:ckt-multimeter showed for a voltmeter, and the lab of the next section must allow for this.
 
 *The full scale.* The converter gives numbers from $-1$ to $+1$ of its full scale, and the full scale of a line input is near $\qty{1}{V}$ in amplitude, from about $\qty{0.5}{V}$ to $\qty{2}{V}$ for different cards and settings. A voltage beyond it does not give a larger number: the samples stop at the full scale and the wave is cut flat, as in @fig:sig-card-input(b). A clipped sine is no longer a sine. In its spectrum, harmonics at three and five times its frequency appear that were not in the signal. A record with flat tops, or with numbers at $\pm1$, must be taken again at a lower level.
 
@@ -41,19 +41,19 @@ The numbers of the card are fractions of its full scale, not volts. To turn them
 1. Play a sine of $\qty{200}{Hz}$, in the band of both instruments, at a set volume, with the output joined to the input.
 2. Read the output with the multimeter on AC volts. Its rms value times $\sqrt{2}$ is the amplitude in volts.
 3. Record the input, and find the amplitude of the sine in fractions of the full scale. The ratio of the two amplitudes is the full scale in volts.
-4. Put a resistor $R_\mathrm{s}$ of $\qty{10}{kΩ}$ between the output and the input, and record again. The input and $R_\mathrm{s}$ make a divider, so the amplitude falls by the factor $R_\text{in}/(R_\text{in} + R_\mathrm{s})$, which gives $R_\text{in}$.
+4. Put a resistor $R_\mathrm{s}$ of $\qty{10}{kΩ}$ between the output and the input, and record again. The input and $R_\mathrm{s}$ make a divider, so the amplitude falls by the factor $R_\mathrm{in}/(R_\mathrm{in} + R_\mathrm{s})$, which gives $R_\mathrm{in}$.
 5. Join one signal to both channels, and compare them over the whole band. Their ratio should be 1 and their phase difference $0^\circ$; what you find is the correction for the two channels.
 
 ::: example ex:sig-calibration (Calibrating an input)
 *Problem.* The output of a card plays a sine of $\qty{200}{Hz}$, and the multimeter reads $\qty{0.355}{V}$ rms across it. The input records the sine with the amplitude $0.480$ of its full scale. With $\qty{10}{kΩ}$ in series, the input records $0.320$. Find the full scale and the input resistance.
 
-*Solution.* The amplitude is $\sqrt{2} \times \qty{0.355}{V} = \qty{0.502}{V}$, which the card records as $0.480$ of its full scale, so the full scale is $\qty{0.502}{V}/0.480 = \qty{1.05}{V}$. With the resistor the record falls by $0.320/0.480 = 0.667$, so $R_\text{in}/(R_\text{in} + \qty{10}{kΩ}) = 2/3$, and $R_\text{in} = \qty{20}{kΩ}$.
+*Solution.* The amplitude is $\sqrt{2} \times \qty{0.355}{V} = \qty{0.502}{V}$, which the card records as $0.480$ of its full scale, so the full scale is $\qty{0.502}{V}/0.480 = \qty{1.05}{V}$. With the resistor the record falls by $0.320/0.480 = 0.667$, so $R_\mathrm{in}/(R_\mathrm{in} + \qty{10}{kΩ}) = 2/3$, and $R_\mathrm{in} = \qty{20}{kΩ}$.
 
 *Check.* The output of the card has a Thévenin resistance too, perhaps $\qty{50}{Ω}$, but the meter read the output while the input was joined, so both readings are of the same voltage. The high-pass at $\qty{8}{Hz}$ takes $0.08$ percent at $\qty{200}{Hz}$, far below the error of the meter. The full scale holds only for this setting of the input level: change the setting, and calibrate again.
 :::
 
 ::: check chk:sig-sound-card
-1. A card has $R_\text{in} = \qty{47}{kΩ}$ and $C_\text{in} = \qty{2.2}{\mu F}$. Find the corner of its input high-pass, and the sag of a square wave of $\qty{50}{Hz}$ through it.
+1. A card has $R_\mathrm{in} = \qty{47}{kΩ}$ and $C_\mathrm{in} = \qty{2.2}{\mu F}$. Find the corner of its input high-pass, and the sag of a square wave of $\qty{50}{Hz}$ through it.
 2. A card takes $44100$ samples each second. Up to what frequency can it record a sine?
 3. The full scale of an input is $\qty{0.90}{V}$. What is the largest rms value of a sine that it can record without clipping?
 4. Why can one channel of a sound card not read the voltage across the coil in the band-pass of @fig:sig-rlc-circuits(a)?

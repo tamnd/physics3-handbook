@@ -1,9 +1,9 @@
 """E2, Chapter 2, fig:sig-lab-bode. The simulated record of lab:sig-bode, the table of the text, with the models.
 
 The record is simulated from the models with the load of the right channel, R_in = 20 kohm, and a coil with
-R_L = 30 ohm, plus small deviations, and rounded to 0.1 dB and 1 degree. The low-pass is 1.0 kohm and 100 nF,
-H = 1/(1 + R/R_in + i w R C); the band-pass is 10 mH, 100 nF and 100 ohm, H = R'/(R' + R_L + i w L + 1/(i w C)) with
-R' = R || R_in = 99.5 ohm. The ideal models leave out R_in and R_L.
+R_coil = 30 ohm, plus small deviations, and rounded to 0.1 dB and 1 degree. The low-pass is 1.0 kohm and 100 nF,
+H = 1/(1 + R/R_in + i w R C); the band-pass is 10 mH, 100 nF and 100 ohm, H = R'/(R' + R_coil + i w L + 1/(i w C)) with
+R' = R || R_in = 99.5 ohm. The ideal models leave out R_in and R_coil.
 """
 
 import math
