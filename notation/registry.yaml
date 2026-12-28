@@ -272,7 +272,7 @@ symbols:
         meaning: 'the modulus $\sin(\theta_0/2)$'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
-        meaning: 'the strength of a force $-kr^n$, or of a spring'
+        meaning: 'the strength of a force $-kr^n$, or of a spring, or of the push $k/r$ between two charges'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the wavenumber, $2\pi/\lambda$'
@@ -2161,6 +2161,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the standard deviation of the number of heads'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the total cross section'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -4500,6 +4503,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the bulk modulus of air
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the kinetic energy of the beam particle in the lab'
   - latex: 'm_\mathrm{d}'
     macro: 'm_\mathrm{d}'
     meaning: the mass of a tuned mass damper
@@ -4675,6 +4681,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the power of the green line of a metamer
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the radius of a hard sphere'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -5185,6 +5194,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 5
       - scope: S15/05-power-and-efficiency
         meaning: 'the drag factor of a car, in kilograms per metre (kg/m)'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the impact parameter'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -7217,6 +7229,10 @@ symbols:
     macro: '\phi_0'
     meaning: the lean at the start of a fall
     volume: B1
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the turn of the radius from far away to the near point'
   - latex: '\phi_1'
     macro: '\phi_1'
     meaning: the lean at the end of a fall
@@ -9206,6 +9222,10 @@ symbols:
     macro: '\Theta'
     meaning: 'the dimension of temperature'
     volume: F1
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the scattering angle in the frame of the centre of mass'
   - latex: '\mathsf{N}'
     macro: '\mathsf{N}'
     meaning: 'the dimension of amount of substance'
@@ -9578,6 +9598,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the angles of incidence and of refraction'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the angles of the beam particle and of the target in the lab'
   - latex: '\theta_2'
     macro: '\theta_2'
     meaning: 'the angle of the refracted ray from the normal'
@@ -9586,6 +9609,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the angles of incidence and of refraction'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the angles of the beam particle and of the target in the lab'
   - latex: 'v_1'
     macro: 'v_1'
     meaning: 'the speed of light on the side of the incident ray'
@@ -11293,6 +11319,14 @@ symbols:
   - latex: 'R_\mathrm{E}'
     macro: 'R_\mathrm{E}'
     meaning: 'the equatorial radius of the Earth'
+    volume: M3
+  - latex: 'v_\infty'
+    macro: 'v_\infty'
+    meaning: 'the speed far from the centre'
+    volume: M3
+  - latex: 'a_\mathrm{s}'
+    macro: 'a_\mathrm{s}'
+    meaning: 'the screening radius of an atom'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

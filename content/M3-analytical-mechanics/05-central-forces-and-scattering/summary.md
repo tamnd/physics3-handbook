@@ -18,6 +18,16 @@ title: Summary
 - The flattening of the Earth turns a satellite orbit by $3\pi J_2(R_\mathrm{E}/p)^2$ in each orbit. Between \qty{6900}{km} and \qty{7100}{km} over the equator this is $0.486^\circ$ an orbit, $7.2^\circ$ a day.
 - Mercury's perihelion moves 5599.74 arcseconds a century. The precession of the equinoxes gives 5025.6 and the planets 531.5, which leaves 42.56 with an uncertainty of 0.94. A planet acts as a ring that pulls outward, so it moves the perihelion forward. The leading term gives 158.7 for Jupiter, against Clemence's 153.6.
 - General relativity adds $\Delta\varpi = 6\pi GM_\odot/(c^2a(1 - e^2))$ in each orbit: 42.98 arcseconds a century for Mercury.
+- A body that comes in from far away at the speed $v_\infty$ and the impact parameter $b$ has $E = \tfrac12\mu v_\infty^2$ and $\ell = \mu v_\infty b$. To the near point its radius turns by $\phi_0 = \int_{r_\mathrm{min}}^\infty b\,\mathrm{d}r/(r^2\sqrt{1 - b^2/r^2 - U/E})$, and the scattering angle is $\Theta = \pi - 2\phi_0$. The force enters only through $U/E$.
+- A hard sphere of radius $a$ gives $b = a\cos(\Theta/2)$. Two charges with $U = k/r$ give $\tan(\Theta/2) = d/(2b)$, with $d = k/E$, and the nearest distance $r_\mathrm{min} = (d/2)(1 + 1/\sin(\Theta/2))$. The path is a hyperbola.
+- An alpha particle of \qty{7.7}{MeV} on gold has $d = \qty{30.15}{fm}$. It is turned through $90^\circ$ at $b = \qty{15.07}{fm}$, and even one sent straight back stays four nuclear radii away.
+- The differential cross section is $\mathrm{d}\sigma/\mathrm{d}\Omega = (b/\sin\Theta)\,|\mathrm{d}b/\mathrm{d}\Theta|$. A foil with $nt$ centres per unit area sends the share $nt\,(\mathrm{d}\sigma/\mathrm{d}\Omega)\,\Delta\Omega$ of a beam into a counter of solid angle $\Delta\Omega$.
+- A hard sphere sends a beam equally into all directions, $\mathrm{d}\sigma/\mathrm{d}\Omega = a^2/4$, and its total cross section is $\pi a^2$. Two charges give the Rutherford formula $\mathrm{d}\sigma/\mathrm{d}\Omega = (d/4)^2/\sin^4(\Theta/2)$.
+- For the alphas on gold the formula gives \qty{2.27}{b/sr} at $90^\circ$. A gold foil \qty{0.40}{\micro m} thick turns one alpha in $59\,000$ through more than $90^\circ$.
+- The total Rutherford cross section has no limit, since every particle is turned a little. Screening by the electrons, with $a_\mathrm{s} = \qty{0.011}{nm}$ for gold, changes it by less than half a percent above $10^\circ$ and makes the share beyond $0.01^\circ$ 36 times smaller.
+- One scale fits the gold counts of Geiger and Marsden from $45^\circ$ to $150^\circ$: $A = 29.5 \pm 0.5$ per minute, with a scatter of 4.3 percent. Below $45^\circ$ the counts lie 19 to 34 percent above the curve, where the width of the pencil of alphas matters.
+- The scales of silver and gold give $Z_\mathrm{Ag}/Z_\mathrm{Au} = 0.571 \pm 0.007$, against $47/79 = 0.595$. The alphas turned through $150^\circ$ came to \qty{30.7}{fm}, so the gold nucleus is smaller than about \qty{30}{fm}.
+- In the lab the relative motion has $E = m_2K/(m_1 + m_2)$, and the beam particle leaves at $\tan\theta_1 = \sin\Theta/(\cos\Theta + m_1/m_2)$. On gold the two angles differ by at most $1.2^\circ$. On hydrogen an alpha never passes $14.6^\circ$.
 
 ## Symbols
 
@@ -36,7 +46,7 @@ title: Summary
 | $r_1$, $r_2$ | the near and far apses of a bound orbit | @sec:orb-effective |
 | $\omega_r$ | the angular frequency of a small swing in $r$ about a circle | @sec:orb-effective |
 | $n$ | the power of the distance in a force $F = -kr^n$ | @sec:orb-effective |
-| $k$ | the strength of a force $-kr^n$, or of a spring | @sec:orb-effective |
+| $k$ | the strength of a force $-kr^n$, or of a spring, or of the push $k/r$ between two charges | @sec:orb-effective |
 | $u$ | the inverse distance $1/r$ | @sec:orb-orbit-equation |
 | $\kappa$ | the strength of a pull of $1/r^2$, in $U = -\kappa/r$ | @sec:orb-orbit-equation |
 | $p$ | the semi-latus rectum of a conic, $\ell^2/(\mu\kappa)$ | @sec:orb-orbit-equation |
@@ -49,3 +59,17 @@ title: Summary
 | $R_\mathrm{E}$ | the equatorial radius of the Earth | @sec:orb-precession |
 | $m_\mathrm{p}$ | the mass of a planet treated as a ring | @sec:orb-precession |
 | $a_\mathrm{p}$ | the radius of the orbit of that planet | @sec:orb-precession |
+| $v_\infty$ | the speed far from the centre | @sec:orb-scattering |
+| $b$ | the impact parameter | @sec:orb-scattering |
+| $\Theta$ | the scattering angle in the frame of the centre of mass | @sec:orb-scattering |
+| $r_\mathrm{min}$ | the nearest distance to the centre | @sec:orb-scattering |
+| $\phi_0$ | the turn of the radius from far away to the near point | @sec:orb-scattering |
+| $a$ | the radius of a hard sphere | @sec:orb-scattering |
+| $d$ | the distance $k/E$ at which a body sent straight at a charge stops | @sec:orb-scattering |
+| $\mathrm{d}\sigma/\mathrm{d}\Omega$ | the differential cross section | @sec:orb-cross-section |
+| $\sigma$ | the total cross section | @sec:orb-cross-section |
+| $\Omega$ | the solid angle | @sec:orb-cross-section |
+| $a_\mathrm{s}$ | the screening radius of an atom | @sec:orb-cross-section |
+| $K$ | the kinetic energy of the beam particle in the lab | @sec:orb-lab-frame |
+| $\theta_1$, $\theta_2$ | the angles of the beam particle and of the target in the lab | @sec:orb-lab-frame |
+| $\theta_\mathrm{max}$ | the largest angle of the beam particle in the lab | @sec:orb-lab-frame |

@@ -6197,6 +6197,11 @@ entries:
     home: M3
     source: university textbooks
     note: only the inverse-square pull and the spring close every bound orbit
+  - en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+    home: M3
+    source: university textbooks
+    note: the area across a beam whose particles a centre of force sends into a given set of directions
   - en: virtual work
     vi: công ảo
     home: M3

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.58pt" height="151.14pt" viewBox="0 0 237.58 151.14">
 <!-- figure m3-05-j2 from figs/M3/m3-05-j2.py, function j2; fig:orb-j2 -->
-<metadata id="m3-figure">{"name": "m3-05-j2", "source": "figs/M3/m3-05-j2.py", "function": "j2", "labels": ["fig:orb-j2"], "sha256": "a05f9a8c98e5dc05663535f39ddd942d30232406ab62c282ff99c6b2cc2d451a", "sidecar": "85f958abacb5e7329b928dcd6b0d168b77a01c186717b05552ea1e92185aa140", "alt": "A graph of the direction of the near point in degrees, from 0 to 8, against the time from 0 to 1 day. Fifteen dots rise in a straight line from 0 to about 7 degrees, one for each orbit, and a straight line of slope 7.2 degrees a day passes through them."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-j2", "source": "figs/M3/m3-05-j2.py", "function": "j2", "labels": ["fig:orb-j2"], "sha256": "ace138d7051128fe6f505d9207c6c9ad18c5e43edf4a43e14a28b34998ed9116", "sidecar": "85f958abacb5e7329b928dcd6b0d168b77a01c186717b05552ea1e92185aa140", "alt": "A graph of the direction of the near point in degrees, from 0 to 8, against the time from 0 to 1 day. Fifteen dots rise in a straight line from 0 to about 7 degrees, one for each orbit, and a straight line of slope 7.2 degrees a day passes through them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

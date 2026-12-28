@@ -40,6 +40,32 @@ title: Solutions
 4. It is not a motion of the orbits. The equinox, from which the angles are measured, moves round the sky, so every angle measured from it changes by the same amount.
 :::
 
+::: answer chk:orb-scattering
+1. The speed is in the root, $v_\infty\sqrt{1 - b^2/r^2 - U/E}$, and in $\ell/\mu = v_\infty b$, so it cancels. What is left compares the potential with the energy far away, $U/E$.
+2. $b = a\cos(\Theta/2) = (\qty{2.0}{cm})\cos 30^\circ = \qty{1.73}{cm}$.
+3. $\tan(\Theta/2) = d/(2b) = 30.15/120$, so $\Theta = 28.2^\circ$. Then $r_\mathrm{min} = (\qty{15.07}{fm})(1 + 1/\sin 14.10^\circ) = \qty{76.9}{fm}$.
+4. The alpha. Its charge is twice that of the proton, so $k$ is twice as large. It is also heavier, so a little less of its energy is in the relative motion. Its $d$ is larger by the factor $2 \times 200.97/197.97 = 2.03$.
+:::
+
+::: answer chk:orb-cross-section
+1. All the particles with $b < a\cos(\Theta_0/2)$ are turned beyond $\Theta_0$, so $\sigma = \pi a^2\cos^2(\Theta_0/2)$. At $\Theta_0 = 0$ every particle that hits the sphere counts, and $\sigma = \pi a^2$.
+2. Halving $E$ doubles $d$, so the cross section grows by the factor 4. Silver gives $(47/79)^2 = 0.354$ of the gold value. (With the energy of the relative motion, which is a little smaller for silver, 0.366.)
+3. $\sin^4 75^\circ/\sin^4 15^\circ = 194$.
+4. An alpha turned through $1^\circ$ passed at $b = \qty{1700}{fm}$, a sixth of the screening radius, and one turned through $0.1^\circ$ near that radius. An alpha turned through $90^\circ$ passed at \qty{15}{fm}, far inside all the electrons.
+:::
+
+::: answer chk:orb-gm1913
+1. The formula fixes how the count changes with the angle. The strength of the source, the thickness of the foil and the size of the screen multiply every count by the same factor, so they make up the one free scale.
+2. $33.1 \times 15 = 497$ flashes, so the uncertainty from chance is $1/\sqrt{497} = 4.5$ percent.
+3. $(47/79)^2\sqrt{196.97/107.87} = 0.354 \times 1.351 = 0.478$.
+:::
+
+::: answer chk:orb-lab-frame
+1. By @eq:orb-cm-energy, $E = 0.9801 \times \qty{7.7}{MeV} = \qty{7.547}{MeV}$ is in the relative motion, and \qty{0.153}{MeV} stays with the centre of mass.
+2. With $m_1 = m_2$, $\tan\theta_1 = \sin\Theta/(1 + \cos\Theta) = \tan(\Theta/2)$.
+3. A proton on a deuteron has $m_1 < m_2$, so there is no largest angle: the proton can come straight back. A deuteron on a proton has $\sin\theta_\mathrm{max} = 1.0073/2.0136 = 0.500$, so $\theta_\mathrm{max} = 30.0^\circ$.
+:::
+
 ## Exercises
 
 ::: answer exr:orb-hydrogen
@@ -152,4 +178,76 @@ In (a), Kepler's third law gives $GM_\odot = (2\pi/T_\mathrm{y})^2(\qty{1}{au})^
 
 ::: solution exr:orb-mercury-data
 (a) The planets give 531.499, the Sun 0.010 and the general precession 5025.645, so the sum is 5557.154. The printed 5557.18 is 0.026 more, far less than its uncertainty 0.85. (b) $\sqrt{0.41^2 + 0.85^2} = 0.94$. (c) The rest is $5599.74 - 5557.18 = 42.56$. It is $(43.03 - 42.56)/0.94 = 0.50$ uncertainties below Clemence's relativity value and $(42.98 - 42.56)/0.94 = 0.45$ below the value of Nobili and Will. Both agree. (d) The part of Venus goes as its mass, so it grows by 2.78, and the rest falls by as much, three uncertainties. Clemence needed the mass of Venus to a few parts in a thousand.
+:::
+
+::: answer exr:orb-coulomb-integral
+(a) $A = \sqrt{1 + d^2/(4b^2)}$.
+:::
+
+::: solution exr:orb-coulomb-integral
+(a) $b^2(u + d/(2b^2))^2 = b^2u^2 + du + d^2/(4b^2)$, so $1 - du - b^2u^2 = 1 + d^2/(4b^2) - w^2$, and $A^2 = 1 + d^2/(4b^2)$. (b) With $\mathrm{d}w = b\,\mathrm{d}u$ the integral is $\int\mathrm{d}w/\sqrt{A^2 - w^2}$, from $w_0 = d/(2b)$ at $u = 0$ to $w = A$ at the turning point. So $\phi_0 = \arcsin 1 - \arcsin(w_0/A) = \pi/2 - \arcsin(d/(2bA))$. (c) $\Theta = \pi - 2\phi_0 = 2\arcsin(w_0/A)$, so $\sin(\Theta/2) = w_0/A$ and $\cos(\Theta/2) = \sqrt{A^2 - w_0^2}/A = 1/A$. Their ratio is $\tan(\Theta/2) = w_0 = d/(2b)$.
+:::
+
+::: answer exr:orb-hyperbola
+(c) The centre is at the focus on the outer side of the branch, away from which the path bends. (d) $e = \sqrt2 = 1.414$.
+:::
+
+::: solution exr:orb-hyperbola
+(a) $\mu k/\ell^2 = \mu k/(\mu v_\infty b)^2 = k/(2Eb^2) = d/(2b^2)$. (b) The equation is linear with a constant right side, so $u = -d/(2b^2) + C\cos(\phi - \phi_\mathrm{m})$; write $C = (d/2b^2)\,e$. The first integral @eq:orb-energy-u is $u'^2 + u^2 = 1/b^2 - (d/b^2)\,u$. Put in the near point, where $u' = 0$ and $u = (d/2b^2)(e - 1)$: then $(d^2/4b^4)\left((e - 1)^2 + 2(e - 1)\right) = 1/b^2$, so $e^2 - 1 = 4b^2/d^2$. (c) Far away $u = 0$, at $\cos(\phi - \phi_\mathrm{m}) = 1/e$. So the two far directions are at $\pm\phi_0$ from the near point, with $\cos\phi_0 = 1/e$, and $\Theta = \pi - 2\phi_0$ gives $\sin(\Theta/2) = \cos\phi_0 = 1/e$. With $e > 1$ the orbit is a hyperbola. The path bends away from the centre, so the centre is at the focus outside the branch. (d) $\Theta = 90^\circ$ gives $e = 1/\sin 45^\circ = \sqrt2$.
+:::
+
+::: answer exr:orb-inverse-cube
+(b) $\Theta \to \pi$ for $b \to 0$, and $\Theta \approx \pi C/(2Eb^2)$ for large $b$.
+:::
+
+::: solution exr:orb-inverse-cube
+(a) $1 - b^2/r^2 - C/(Er^2) = 1 - B^2/r^2$, with $B^2 = b^2 + C/E$. The turning point is $r_\mathrm{min} = B$, and with $x = B/r$ the integral is $\phi_0 = (b/B)\int_0^1\mathrm{d}x/\sqrt{1 - x^2} = (b/B)(\pi/2)$. So $\Theta = \pi(1 - b/B)$. (b) For $b \to 0$, $b/B \to 0$ and the body comes straight back. For $b^2 \gg C/E$, $b/B \approx 1 - C/(2Eb^2)$, so $\Theta \approx \pi C/(2Eb^2)$. (c) At small angles $b^2 \approx \pi C/(2E\Theta)$. Since $b\,|\mathrm{d}b| = \tfrac12|\mathrm{d}(b^2)|$, @eq:orb-dsigma gives $\mathrm{d}\sigma/\mathrm{d}\Omega = |\mathrm{d}(b^2)/\mathrm{d}\Theta|/(2\sin\Theta) = \pi C/(4E\Theta^2\sin\Theta)$. Small angles come from large impact parameters. A force that falls off faster turns a far body less, so a given small angle needs a smaller $b$ and a smaller ring of the beam.
+:::
+
+::: answer exr:orb-well
+(c) $31.0^\circ$ for $b = a/2$, and $120^\circ$ at most.
+:::
+
+::: solution exr:orb-well
+(a) At the surface the force is along the radius, so $\ell = \mu vr\sin(\text{angle to the radius})$ is the same on the two sides of the surface. With $r = a$ on both sides, $v\sin\alpha = v'\sin\beta$. The energy gives $\tfrac12\mu v'^2 = E + U_0$, so $v'/v = \sqrt{1 + U_0/E} = n$. (b) The line of approach passes the centre at the distance $b$, and it meets the sphere at the angle $\alpha$ to the radius, so $b = a\sin\alpha$. At the entry the direction turns towards the centre by $\alpha - \beta$. Inside the path is straight, and it leaves at the angle $\beta$ to the other radius, so at the exit it turns by $\alpha - \beta$ again, the same way. (c) $n = 2$. For $b = a/2$, $\alpha = 30^\circ$ and $\sin\beta = 1/4$, $\beta = 14.48^\circ$, so $\Theta = 31.0^\circ$. The angle grows with $b$. At $b \to a$, $\alpha = 90^\circ$ and $\beta = 30^\circ$, so $\Theta = 120^\circ$. (d) A particle with $b > a$ misses the sphere and is not turned at all. So the grazing particles give the largest angle, and the cross section is zero beyond it.
+:::
+
+::: answer exr:orb-sigma-integral
+(b) $\pi a^2\cos^2(\Theta_0/2)$.
+:::
+
+::: solution exr:orb-sigma-integral
+(a) $\mathrm{d}\Omega = 2\pi\sin\Theta\,\mathrm{d}\Theta = 8\pi x\,\mathrm{d}x$, since $\mathrm{d}x = \tfrac12\cos(\Theta/2)\,\mathrm{d}\Theta$. So $\sigma = (d/4)^2\int_{x_0}^1 8\pi\,\mathrm{d}x/x^3 = 4\pi(d/4)^2(1/x_0^2 - 1) = \pi(d/2)^2\cos^2(\Theta_0/2)/\sin^2(\Theta_0/2)$, which is @eq:orb-sigma-beyond. (b) $\sigma = (a^2/4)\int_{\Theta_0}^\pi 2\pi\sin\Theta\,\mathrm{d}\Theta = (\pi a^2/2)(1 + \cos\Theta_0) = \pi a^2\cos^2(\Theta_0/2)$.
+:::
+
+::: answer exr:orb-silver-bound
+(a) \qty{7.415}{MeV} and \qty{18.25}{fm}. (b) \qty{18.6}{fm}. (c) Silver has a radius near \qty{5.7}{fm}, a third of its bound. Gold has \qty{7.0}{fm}, less than a quarter of its bound of \qty{30.7}{fm}.
+:::
+
+::: solution exr:orb-silver-bound
+(a) $E = (107.87/111.87)(\qty{7.69}{MeV}) = \qty{7.415}{MeV}$, and $d = 2 \times 47 \times \qty{1.440}{MeV.fm}/\qty{7.415}{MeV} = \qty{18.25}{fm}$. (b) $r_\mathrm{min} = (\qty{9.13}{fm})(1 + 1/\sin 75^\circ) = \qty{18.6}{fm}$. (c) $(\qty{1.2}{fm})(108)^{1/3} = \qty{5.7}{fm}$ and $(\qty{1.2}{fm})(197)^{1/3} = \qty{7.0}{fm}$. The smaller charge of silver lets the alphas come closer, so its bound is nearer the true size.
+:::
+
+::: answer exr:orb-gm-series2
+(a) $A = 0.0124 \pm 0.0005$ in the units of the series. (b) $+12$, $-2$, $+13$, $-7$, $-10$ and $-3$ percent, with $s = 0.096$. (c) No.
+:::
+
+::: solution exr:orb-gm-series2
+(a) $1/\sin^4(\Theta/2)$ is 222.9, 690.3, 3445, 17331, 54652 and 276237. The mean of $\ln(N\sin^4(\Theta/2))$ gives $A = 0.01241$. (b) The residuals are $+12.1$, $-1.9$, $+12.8$, $-7.0$, $-10.5$ and $-3.1$ percent from $30^\circ$ down to $5^\circ$, and $s = 0.096$, so the standard error of $A$ is $0.096/\sqrt6 = 4$ percent. (c) The residuals scatter by 10 percent with no rise: if anything the three smallest angles lie a little below the curve. With a narrow pencil the shape holds down to $5^\circ$. So the rise of the first series below $45^\circ$ comes from its wider pencil, not from the law.
+:::
+
+::: answer exr:orb-recoil
+(b) \qty{7.10}{MeV} from gold and \qty{4.24}{MeV} from aluminium.
+:::
+
+::: solution exr:orb-recoil
+(a) Along the beam and across it, the target leaves with the velocity $(m_1/M)\,v\,(1 - \cos\Theta, -\sin\Theta)$. Its direction makes the angle $\theta_2$ with $\tan\theta_2 = \sin\Theta/(1 - \cos\Theta) = \cot(\Theta/2)$, so $\theta_2 = 90^\circ - \Theta/2$. Its speed is $(m_1/M)\,v\sqrt{2 - 2\cos\Theta} = (2m_1/M)\,v\sin(\Theta/2)$, so $K_2 = \tfrac12 m_2(4m_1^2/M^2)v^2\sin^2(\Theta/2) = (4m_1m_2/M^2)\sin^2(\Theta/2)\,K$. (b) For gold the share at $180^\circ$ is $4(4.0026)(196.97)/(200.97)^2 = 0.0781$, so the alpha keeps $\qty{7.7}{MeV} \times 0.922 = \qty{7.10}{MeV}$. For aluminium it is $4(4.0026)(26.98)/(30.98)^2 = 0.450$, so the alpha keeps \qty{4.24}{MeV}. (c) A slower alpha gives a fainter flash. At large angles the alphas from a light foil had lost much more of their energy.
+:::
+
+::: answer exr:orb-lab-cross-section
+(c) 1.036 at $30^\circ$, 1.001 at $90^\circ$ and 0.965 at $150^\circ$. (d) They agree to 0.1 percent at all three angles.
+:::
+
+::: hint exr:orb-lab-cross-section
+(a) In the frame of the centre of mass the beam particle moves at $v' = (m_2/M)\,v$, and the centre of mass at $\gamma v'$. So $\cos\theta_1 = (\gamma + \cos\Theta)/\sqrt{1 + 2\gamma\cos\Theta + \gamma^2}$. A turn about the beam is the same in both frames, so $\mathrm{d}\Omega/\mathrm{d}\Omega_1 = \mathrm{d}(\cos\Theta)/\mathrm{d}(\cos\theta_1)$: differentiate. (c) With $\gamma = 0.0203$ the factor is close to $1 + 2\gamma\cos\Theta$. (d) Find $\Theta$ from $\theta_1$ by $\Theta = \theta_1 + \arcsin(\gamma\sin\theta_1)$. The factor of (c), the change from $\Theta$ to $\theta_1$ in $1/\sin^4$, and the change from $E$ to $K$ in $d$ cancel at the first power of $\gamma$.
 :::

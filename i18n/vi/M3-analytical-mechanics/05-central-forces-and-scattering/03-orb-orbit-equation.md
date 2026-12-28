@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của quỹ đạo
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/03-orb-orbit-equation.md
-source_hash: "95c359f8"
+source_hash: "74aafc8e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ \psi = \pi\,\frac{\dot\phi}{\omega_r} = \frac{\pi}{\sqrt{n + 3}} . $$ {#eq:or
 
 Với $n = -1$ góc này là $127{,}3^\circ$, với $n = 0$ (một lực kéo có độ lớn không đổi) là $103{,}9^\circ$, và với $n = -2{,}5$ là $254{,}6^\circ$. Nếu $2\psi$ không bằng $360^\circ$ nhân với một tỉ số của hai số nguyên, các điểm gần không bao giờ trở lại cùng một chỗ, và quỹ đạo lấp đầy một vành giữa hai đường tròn $r_1$ và $r_2$: một hình hoa hồng (@fig:orb-rosettes).
 
-::: figure fig:orb-rosettes {fig=m3-05-rosettes width=1}
+::: figure fig:orb-rosettes {fig=m3-05-rosettes interactive=orb-precession width=1}
 Quỹ đạo của bốn lực $-kr^n$ dao động giữa $r_1 = 1$ và $r_2 = 3$ (các đường tròn nét đứt), theo @eq:orb-binet. (a) Lò xo: một elip có tâm ở tâm lực. (b) Hấp dẫn: một elip có tâm lực ở một tiêu điểm. (c) $n = -1$: $\psi = 124{,}3^\circ$, nên mỗi điểm gần còn thiếu $111{,}4^\circ$ mới đủ một vòng tính từ điểm gần trước nó. (d) $n = -2{,}5$: $\psi = 259{,}9^\circ$, và mỗi điểm gần vượt quá một vòng $159{,}8^\circ$.
 :::
 

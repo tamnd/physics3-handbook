@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.57pt" height="172.79pt" viewBox="0 0 375.57 172.79">
 <!-- figure m3-05-opening from figs/M3/m3-05-opening.py, function opening; fig:orb-opening -->
-<metadata id="m3-figure">{"name": "m3-05-opening", "source": "figs/M3/m3-05-opening.py", "function": "opening", "labels": ["fig:orb-opening"], "sha256": "14cba0b2f3c74cc31b44273075b10ece62e56b83d17fc1298333eda01ea38bea", "alt": "Two panels. (a) A sketch from above: a lead block on the left sends a straight beam to a thin foil in the middle. A dashed circle round the foil is the track of a microscope with a screen in front of it, set at an angle Theta from the beam. (b) Straight lines come in from the left at different heights and bend away from a dot, the nucleus. The line that comes in closest turns back almost the way it came; lines far away hardly bend."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-opening", "source": "figs/M3/m3-05-opening.py", "function": "opening", "labels": ["fig:orb-opening"], "sha256": "047cd47af5d99b01d0be770fd274cec04cf5373bfcb276425bdce86752a3b524", "alt": "Two panels. (a) A sketch from above: a lead block on the left sends a straight beam to a thin foil in the middle. A dashed circle round the foil is the track of a microscope with a screen in front of it, set at an angle Theta from the beam. (b) Straight lines come in from the left at different heights and bend away from a dot, the nucleus. The line that comes in closest turns back almost the way it came; lines far away hardly bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
