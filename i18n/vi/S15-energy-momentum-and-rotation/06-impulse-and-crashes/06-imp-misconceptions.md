@@ -16,8 +16,8 @@ reviewed_by: ""
 "Ô tô có đầu xe gập lại là ô tô làm kém." Ô tô bị bẹp trông như đã hỏng, và ta hay đánh giá đồ vật theo độ nguyên vẹn của nó. Nhưng độ biến thiên động lượng của người bên trong do tốc độ va chạm quyết định. Vùng biến dạng chỉ làm lần dừng dài hơn, và lần dừng dài hơn cần lực nhỏ hơn (@sec:imp-crashes). Với người ở @ex:imp-person, lần dừng \qty{0.10}{s} cần lực gấp khoảng 16 lần trọng lượng. Lần dừng \qty{0.010}{s} cần lực gấp khoảng 160 lần. Đầu xe được chế tạo để chịu hỏng, nhờ đó con người không bị thương.
 :::
 
-::: misconception mis:imp-heavier (Trong va chạm, xe nặng hơn nhận xung lượng lớn hơn)
-"Khi xe tải đâm vào ô tô nhỏ, xe tải giáng cú đánh mạnh hơn." Ô tô nhỏ bị hư hại nhiều hơn, và vận tốc của nó thay đổi nhiều hơn. Nhưng định luật 3 Newton nói rằng hai lực đẩy có cùng độ lớn ở mỗi thời điểm (@sec:trd-third-law). @fig:imp-two-cars vẽ hai lực đó: lực đẩy của xe tải lên ô tô và lực đẩy của ô tô lên xe tải. Hai lực đẩy cũng tác dụng trong cùng một thời gian. Vậy hai xung lượng có cùng độ lớn và ngược hướng. Ô tô \qty{1000}{kg} thay đổi vận tốc \qty{12}{m/s} thì nhận \qty{12000}{N s}. Xe tải \qty{2500}{kg} nhận cùng xung lượng đó, và vận tốc của xe tải chỉ thay đổi \qty{4.8}{m/s}.
+::: misconception mis:imp-heavier (Trong va chạm, xe nặng hơn gây ra xung lượng lớn hơn)
+"Khi xe tải đâm vào ô tô nhỏ, xe tải giáng cú đánh mạnh hơn." Ô tô nhỏ bị hư hại nhiều hơn, và vận tốc của ô tô nhỏ thay đổi nhiều hơn. Nhưng định luật 3 Newton nói rằng hai lực đẩy có cùng độ lớn ở mỗi thời điểm (@sec:trd-third-law). @fig:imp-two-cars vẽ hai lực đó: lực đẩy của xe tải lên ô tô và lực đẩy của ô tô lên xe tải. Hai lực đẩy cũng tác dụng trong cùng một thời gian. Vậy hai xung lượng có cùng độ lớn và ngược hướng. Ô tô \qty{1000}{kg} thay đổi vận tốc \qty{12}{m/s} thì nhận \qty{12000}{N s}. Xe tải \qty{2500}{kg} nhận cùng xung lượng đó, và vận tốc của xe tải chỉ thay đổi \qty{4.8}{m/s}.
 :::
 
 ::: figure fig:imp-two-cars {fig=s15-06-two-cars width=0.8}

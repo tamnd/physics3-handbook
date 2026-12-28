@@ -796,6 +796,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 6
+      - scope: S15/06-impulse-and-crashes
+        meaning: 'the distance over which a body stops, the give, in metres (m)'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the spacing of two pinholes, or of the outer mirrors of the stellar interferometer'
@@ -4261,6 +4264,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 6
+      - scope: S15/06-impulse-and-crashes
+        meaning: 'the height of a fall, in metres'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the height above the ellipsoid'

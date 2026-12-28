@@ -12,7 +12,7 @@ Momentum, impulse and force all sound like words for a hard blow. Physics keeps 
 "A car whose front folds up is badly built." A crushed car looks broken, and we judge a thing by how whole it stays. But the change of momentum of the people is set by the speed of the crash. The crumple zone only makes the stop longer, and a longer stop needs a smaller force (@sec:imp-crashes). For the person of @ex:imp-person, a stop of \qty{0.10}{s} needs about 16 times the weight. A stop of \qty{0.010}{s} needs about 160 times. The front of the car is built to be damaged so that the people are not.
 :::
 
-::: misconception mis:imp-heavier (In a crash the heavier car gets the larger impulse)
+::: misconception mis:imp-heavier (In a crash the heavier car gives the larger impulse)
 "When a van hits a small car, the van gives the larger blow." The small car is damaged more, and its velocity changes more. But the third law says that the two pushes have the same size at each instant (@sec:trd-third-law). @fig:imp-two-cars shows them: the push of the van on the car and the push of the car on the van. The two pushes also act for the same time. So the two impulses have the same size and opposite directions. A car of \qty{1000}{kg} that changes its velocity by \qty{12}{m/s} gets \qty{12000}{N s}. A van of \qty{2500}{kg} gets the same impulse and changes its velocity by only \qty{4.8}{m/s}.
 :::
 
