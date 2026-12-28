@@ -17,7 +17,7 @@ ALT = ("Two panels, each with two pipes end to end, a wall with a hole between t
        "pressure. In panel a the curve starts high at the left end, falls through zero in the middle of the "
        "first pipe to its lowest value at the wall, and rises the same way in the second pipe. In panel b the "
        "curve starts high at the left end and is low at the wall. On the other side of the wall it starts high "
-       "and falls to its lowest value at the right end. Two arrows point through the hole from the high to the "
+       "and falls to its lowest value at the right end. An arrow points through the hole from the high to the "
        "low side.")
 
 

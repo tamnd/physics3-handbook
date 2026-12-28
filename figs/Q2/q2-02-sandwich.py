@@ -31,7 +31,7 @@ def sandwich(c):
     for n in range(3):
         c.segment((X0, Y + K * ELEC[n]), (X1, Y + K * ELEC[n]), color="accent", width=style.VECTOR)
         c.segment((X0, -K * HOLE[n]), (X1, -K * HOLE[n]), color="accent", width=style.VECTOR)
-        c.label((X1, Y + K * ELEC[n]), rf"E_{n + 1}^\mathrm{{e}}", pos="right", size="footnotesize", gap=4)
+        c.label((X1, Y + K * ELEC[n] - 0.05 * n), rf"E_{n + 1}^\mathrm{{e}}", pos="right", size="footnotesize", gap=4)
     for n, x in ((0, 4.6), (1, 5.6)):
         c.arrow((x, -K * HOLE[n]), (x, Y + K * ELEC[n]), color="accent", width=style.CURVE)
         c.label((x, Y / 2), f"n = {n + 1}", pos="right", size="footnotesize", gap=3)

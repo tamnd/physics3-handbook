@@ -30,6 +30,6 @@ def over(*panels):
         ys = [(e * e + o * o) / 2 + e * o * math.cos(math.pi * t) for e, o in STATES]
         assert max(ys) < 4.0
         c.region([g(-0.85, 0)] + [g(x, y) for x, y in zip(XS, ys)] + [g(0.85, 0)], color="accent", k=0.6)
-        g.axes("x", r"|\Psi|^2" if k == 0 else "", "", "", xticks=[], yticks=[], over=(0.13, 0.05))
+        g.axes("x", r"|\Psi|^2", "", "", xticks=[], yticks=[], over=(0.13, 0.05))
         g.curve((XS, ys), color="accent")
         c.caption = WORDS[k]

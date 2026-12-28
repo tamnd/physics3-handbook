@@ -31,7 +31,7 @@ ALT = ("Panel a: two drawings of the molecule. Three small balls, the hydrogen a
 
 @figure("q2-02-ammonia", size=(FULL, 2.4), panels=2, alt=ALT)
 def ammonia(a, b):
-    for x, s in ((1.2, 1), (3.9, -1)):
+    for x, s in ((1.2, 1), (4.4, -1)):
         hs = [(x - 0.95, 0.12), (x + 0.95, 0.12), (x + 0.15, -0.32)]
         n = (x, 0.95 * s)
         order = hs if s > 0 else hs[:2]
@@ -45,9 +45,9 @@ def ammonia(a, b):
         a.circle(n, 0.27, color="accent", fill="accent!50", width=style.VECTOR)
         a.label((x + 0.27, n[1]), r"\mathrm{N}", pos="right", gap=4)
         a.label((x + 1.12, 0.12), r"\mathrm{H}", pos="right", gap=3)
-    g = ph.Frame(b, (-62, 62), (0, 0.4), box=(0, 0, 5.0, 3.6))
-    g.axes("u", "U", "pm", "eV", xticks=[-38, 0, 38], yticks=[0, 0.1, 0.2, 0.3, 0.4], over=(0.15, 0.1))
-    g.curve(lambda u: energy(u / 1000), -57.8, 57.8, n=240, color="ink")
+    g = ph.Frame(b, (-66, 66), (0, 0.45), box=(0, 0, 5.0, 3.6))
+    g.axes("u", "U", "pm", "eV", xticks=[-38, 0, 38], yticks=[0, 0.1, 0.2, 0.3, 0.4], over=(0.15, 0.2))
+    g.curve(lambda u: energy(u / 1000), -57.2, 57.2, n=240, color="ink")
     for e in LEVELS:
         root = (e / TOP) ** 0.5
         lo, hi = 38 * (1 - root) ** 0.5, 38 * (1 + root) ** 0.5

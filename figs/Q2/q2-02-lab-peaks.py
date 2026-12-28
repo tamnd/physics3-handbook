@@ -1,5 +1,5 @@
 """Q2, Chapter 2, fig:sst-lab-peaks. The level at the microphone against the frequency, simulated with the model of
-_q2_02b.py: one pipe of 300 mm, and two pipes joined by a hole of 6.4, 8.4 and 10.5 mm, each curve 20 dB below the one
+_q2_02b.py: one pipe of 300 mm, and two pipes joined by a hole of 6.4, 8.4 and 10.5 mm, each curve 25 dB below the one
 above it. The peaks are those of tbl:sst-lab (asserted to 2 Hz).
 """
 
@@ -23,12 +23,12 @@ ALT = ("Four curves above each other against the frequency from 500 to 800 hertz
 
 @figure("q2-02-lab-peaks", size=(FULL, 2.9), alt=ALT)
 def lab_peaks(c):
-    g = ph.Frame(c, (500, 800), (-62, 42), box=(0, 0, 9.0, 4.8))
-    g.axes("f", "", "Hz", "", xticks=[500, 550, 600, 650, 700, 750, 800], yticks=[-60, -40, -20, 0, 20, 40],
-           yticklabels=[""] * 6, over=(0.2, 0.1))
+    g = ph.Frame(c, (500, 800), (-82, 42), box=(0, 0, 9.0, 5.2))
+    g.axes("f", "", "Hz", "", xticks=[500, 550, 600, 650, 700, 750, 800], yticks=[-80, -60, -40, -20, 0, 20, 40],
+           yticklabels=[""] * 7, over=(0.2, 0.1))
     c.text(g(500, 42), "level, one mark is 20 dB", pos="above right", size="footnotesize", gap=5)
     for k, d in enumerate(HOLES):
-        ys = [20 * math.log10(sound(f, d)) - 20 * k for f in FS]
+        ys = [20 * math.log10(sound(f, d)) - 25 * k for f in FS]
         g.curve((FS, ys), color="accent" if d else "ink")
         name = rf"{1000 * d:.1f}\,\mathrm{{mm}}" if d else r"0"
         if d:
