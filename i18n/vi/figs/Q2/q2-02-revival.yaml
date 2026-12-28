@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-02-revival.py in Vietnamese.
+'(b)~$t = 0.015\,T_\mathrm{rev}$': '(b)~$t = 0{,}015\,T_\mathrm{rev}$'
+'(c)~$t = 0.13\,T_\mathrm{rev}$': '(c)~$t = 0{,}13\,T_\mathrm{rev}$'
+'(d)~$t = 0.25\,T_\mathrm{rev}$': '(d)~$t = 0{,}25\,T_\mathrm{rev}$'
+'(e)~$t = 0.5\,T_\mathrm{rev}$': '(e)~$t = 0{,}5\,T_\mathrm{rev}$'
+'Six panels, each a density over a box. Panel a: a narrow hump on the left. Panel b: the packet at the right wall, cut into thin stripes that grow towards the wall. Panel c: a low irregular pattern of many peaks over the whole box. Panel d: two equal narrow humps, one on the left and one on the right, each half as high as the first. Panel e: one narrow hump on the right, as high as the first. Panel f: the same picture as panel a.': 'Sáu hình, mỗi hình là một mật độ trong hộp. Hình a: một bướu hẹp bên trái. Hình b: bó sóng ở vách phải, bị cắt thành những sọc mảnh cao dần về phía vách. Hình c: một mẫu thấp, không đều, gồm nhiều đỉnh trải khắp hộp. Hình d: hai bướu hẹp bằng nhau, một bên trái và một bên phải, mỗi bướu cao bằng một nửa bướu đầu tiên. Hình e: một bướu hẹp bên phải, cao bằng bướu đầu tiên. Hình f: giống hệt hình a.'

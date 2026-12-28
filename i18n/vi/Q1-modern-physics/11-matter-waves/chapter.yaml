@@ -1,0 +1,11 @@
+source: content/Q1-modern-physics/11-matter-waves/chapter.yaml
+source_hash: "70b287f2"
+translator: agent
+reviewed_by: ""
+title: Sóng vật chất
+budget: 48
+concepts: [matter-wave, de-broglie-wavelength, electron-diffraction, davisson-germer-experiment, probability-amplitude, born-rule, wave-particle-duality]
+figures: [q1-11-opening, q1-11-wavelength-momentum, q1-11-phase-group, q1-11-dg-apparatus, q1-11-dg-polar, q1-11-nickel-rows, q1-11-dg-grating-data, q1-11-dg-refraction, q1-11-thomson-camera, q1-11-rings-powder, q1-11-thomson-fit, q1-11-biprism, q1-11-two-slit]
+sims: []
+data: [davisson-germer1927, thomson1927]
+sources: [debroglie1925, elsasser1925, davisson1927, davisson1927b, thomson1927, thomson1928, bethe1928, born1926, jonsson1961, merli1976, tonomura1989, bach2013, gehrenbeck1978, krane2019, eisberg1985, feynman1965]

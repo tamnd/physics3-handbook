@@ -1,0 +1,60 @@
+# E2, chapter 1, fig:ckt-load-line. A lamp rated 6.0 V and 0.30 A, I = 0.30 A (V/6.0 V)^0.6, on a source V_s through a
+# resistor R, as figs/E2/e2-01-load-line.py and Example ex:ckt-lamp. The reader sets V_s and R; the operating point is
+# where the load line V = V_s - I R meets the curve of the lamp. The start values give the rated point of the still
+# picture, 0.30 A and 6.0 V.
+inputs:
+  - key: vs
+    label:
+      en: "Source, <var>V</var><sub>s</sub> (V)"
+      vi: "Nguồn, <var>V</var><sub>s</sub> (V)"
+    min: 0.5
+    max: 12
+    step: 0.5
+    start: 9
+  - key: r
+    label:
+      en: "Series resistor, <var>R</var> (Ω)"
+      vi: "Điện trở nối tiếp, <var>R</var> (Ω)"
+    min: 2
+    max: 30
+    step: 1
+    start: 10
+readout:
+  - key: I
+    label:
+      en: "Current, <var>I</var>"
+      vi: "Dòng điện, <var>I</var>"
+    unit: "A"
+    digits: 3
+  - key: V
+    label:
+      en: "Voltage of the lamp, <var>V</var>"
+      vi: "Hiệu điện thế trên đèn, <var>V</var>"
+    unit: "V"
+    digits: 2
+  - key: P
+    label:
+      en: "Power of the lamp, <var>P</var>"
+      vi: "Công suất của đèn, <var>P</var>"
+    unit: "W"
+    digits: 2
+say:
+  under:
+    en: "The lamp gets {V} V, less than its rated 6.0 V. Its filament is cooler, so its resistance is lower than the 20 Ω of the rated point."
+    vi: "Đèn nhận {V} V, ít hơn 6,0 V định mức. Dây tóc nguội hơn, nên điện trở của nó nhỏ hơn 20 Ω ở điểm định mức."
+  rated:
+    en: "The load line meets the lamp at its rated point, {I} A and {V} V: the lamp gives {P} W, as it was made to."
+    vi: "Đường tải cắt đường của đèn ở điểm định mức, {I} A và {V} V: đèn tiêu thụ {P} W, đúng như khi được chế tạo."
+  over:
+    en: "The lamp gets {V} V, more than its rated 6.0 V. It is brighter, and it will burn out sooner."
+    vi: "Đèn nhận {V} V, nhiều hơn 6,0 V định mức. Nó sáng hơn, và sẽ cháy sớm hơn."
+checks:
+  # the still picture: V_s = 9.0 V and R = 10 ohm give the rated point
+  - in: {}
+    out: {I: 0.3, V: 6, P: 1.7999999999999998, say: rated}
+  # the second load line of the still picture, V_s = 7.5 V: 0.264 A and 4.86 V
+  - in: {vs: 7.5}
+    out: {I: 0.26427898988421133, V: 4.857210101157886, P: 1.283658579189394, say: under}
+  # the top of the sliders: 12 V through 2 ohm
+  - in: {vs: 12, r: 2}
+    out: {I: 0.43465411767738, V: 11.130691764645238, P: 4.838001008100756, say: over}

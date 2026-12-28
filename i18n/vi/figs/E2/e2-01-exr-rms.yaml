@@ -1,0 +1,2 @@
+# The labels of figs/E2/e2-01-exr-rms.py in Vietnamese.
+'A graph of voltage against time in milliseconds, from 0 to 30. The wave is at 5.0 volts for the first 2.5 milliseconds of each period of 10 milliseconds and at 0 volts for the rest. A dashed level line at 1.25 volts is its mean.': 'Đồ thị hiệu điện thế theo thời gian tính bằng mili giây, từ 0 đến 30. Sóng ở 5,0 vôn trong 2,5 mili giây đầu của mỗi chu kì 10 mili giây và ở 0 vôn trong phần còn lại. Một đường nằm ngang nét đứt ở 1,25 vôn là giá trị trung bình của nó.'
