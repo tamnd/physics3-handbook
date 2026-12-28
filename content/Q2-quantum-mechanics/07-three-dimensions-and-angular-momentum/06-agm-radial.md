@@ -2,7 +2,7 @@
 title: The equation for the distance
 ---
 
-Comet Halley falls towards the sun for decades and never hits it. Its angular momentum turns it away. In mechanics we put this into a drawing: the effective potential of @eq:effective-potential, with a wall around the centre that is made of angular momentum. The motion in space became a motion on a line. Can we do the same with a wave? We can, and it is worth a lot. An equation with three variables becomes one with a single variable, and you have solved many of those.
+Comet Halley falls towards the sun for decades and never hits it. Its angular momentum turns it away. In mechanics we put this into a drawing: the effective potential of @eq:effective-potential, with a wall around the centre that is made of angular momentum. The motion in space became a motion on a line. Can we do the same with a wave? We can, and it pays well. An equation with three variables becomes one with a single variable, and you have solved many of those.
 
 ## How far, and in which direction
 
@@ -53,7 +53,7 @@ Three potentials with the centrifugal barrier added, for $l = 0$, 1 and 2. (a) A
 
 @fig:agm-centrifugal shows what it does to three potentials. For $l = 0$ nothing changes. For $l \ge 1$ the way to the centre is closed, and the lowest place of the curve moves outwards. A deep well can have bound states for $l = 0$ and none for a large $l$, because the barrier has lifted the bottom.
 
-How does the wave behave at such a wall? Very close to the centre the barrier is much larger than $U$ and $E$, so forget these two.
+How does the wave behave at such a wall? Close to the centre the barrier is much larger than $U$ and $E$, so forget these two.
 
 ::: derivation der:agm-near-centre (The function close to the centre)
 What is left of @eq:agm-radial is $u'' = l(l + 1)\,u/r^2$. Try a power, $u = r^s$. Then $s(s - 1) = l(l + 1)$. One solution is $s = l + 1$, and the other one is $s = -l$.
@@ -65,7 +65,7 @@ $$ u \propto r^{\,l + 1} , \qquad \psi \propto r^{\,l}\;Y_l^{m_l} \qquad \text{f
 The larger $l$, the flatter the function starts, @fig:agm-near-centre. Only states with $l = 0$ have a density at the centre itself. In all others you never find the particle there. This has a real consequence. The electrons with $l = 0$ in an atom touch the nucleus, and they feel its size and its magnetism. The others hardly do.
 
 ::: figure fig:agm-near-centre {fig=q2-07-near-centre width=0.85}
-The part of the wave function that depends on the distance, $u/r$, for the lowest states with $l = 0$, 1, 2 and 3 in a round well with the radius $R$. All curves are drawn with the same largest value.
+The factor $u/r$ of the wave function for the lowest states with $l = 0$, 1, 2 and 3. The particle is in a round well with the radius $R$. All curves are drawn with the same largest value.
 :::
 
 ## A round well
