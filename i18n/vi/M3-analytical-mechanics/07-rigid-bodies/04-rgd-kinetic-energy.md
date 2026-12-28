@@ -1,7 +1,7 @@
 ---
 title: Động năng của vật rắn
 source: content/M3-analytical-mechanics/07-rigid-bodies/04-rgd-kinetic-energy.md
-source_hash: "c8f71c2b"
+source_hash: "2039868a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Vậy cách quay có nhiều năng lượng nhất cũng là cách quay nhanh nh
 
 ## Hai mặt trong vật
 
-Bây giờ cho vật bay tự do. Mômen động lượng $\mathbf{L}$ của nó giữ nguyên trong phòng. Năng lượng cũng giữ nguyên, vì không lực nào sinh công lên sự quay. Nhìn từ vật, $\mathbf{L}$ chuyển động, vì vật quay bên dưới nó. Hai quy tắc ràng buộc các thành phần của nó trong hệ trục gắn với vật. Độ dài của $\mathbf{L}$ như nhau trong mọi hệ trục, nên $L_1^2 + L_2^2 + L_3^2 = L^2$, một mặt cầu. Theo @eq:rgd-energy-l, $\mathbf{L}$ cũng nằm trên một elipxoit với các bán trục $\sqrt{2KI_1}$, $\sqrt{2KI_2}$ và $\sqrt{2KI_3}$. Vậy đầu mút của $\mathbf{L}$ chạy dọc một đường cong nơi mặt cầu và elipxoit cắt nhau (@fig:rgd-ellipsoid).
+Bây giờ cho vật bay tự do. Mômen động lượng $\mathbf{L}$ của nó giữ nguyên trong phòng. Năng lượng cũng giữ nguyên, vì không lực nào sinh công lên sự quay. Nhìn từ vật, $\mathbf{L}$ trông ra sao? Nó chuyển động, vì vật quay bên dưới nó. Hai quy tắc ràng buộc các thành phần của nó trong hệ trục gắn với vật. Độ dài của $\mathbf{L}$ như nhau trong mọi hệ trục, nên $L_1^2 + L_2^2 + L_3^2 = L^2$, một mặt cầu. Theo @eq:rgd-energy-l, $\mathbf{L}$ cũng nằm trên một elipxoit với các bán trục $\sqrt{2KI_1}$, $\sqrt{2KI_2}$ và $\sqrt{2KI_3}$. Vậy đầu mút của $\mathbf{L}$ chạy dọc một đường cong nơi mặt cầu và elipxoit cắt nhau (@fig:rgd-ellipsoid).
 
 ::: figure fig:rgd-ellipsoid {fig=m3-07-ellipsoid width=0.8}
 Elipxoit năng lượng của cuốn sách trong không gian của $\mathbf{L}$. Trên đó là các đường cong mà đầu mút của $\mathbf{L}$ có thể chạy theo, mỗi đường ứng với một độ lớn của $L$. Gần trục có mômen nhỏ nhất (1) và gần trục có mômen lớn nhất (3), các đường cong là những vòng nhỏ. Qua trục giữa (2) có hai đường cong cắt nhau tại đó, nằm trong hai mặt phẳng lệch $59{,}9^\circ$ so với trục 1. Chúng tách các vòng quanh trục 1 khỏi các vòng quanh trục 3.

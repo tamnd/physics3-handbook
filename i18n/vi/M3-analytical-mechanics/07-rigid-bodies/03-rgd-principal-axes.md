@@ -1,7 +1,7 @@
 ---
 title: Các trục quán tính chính
 source: content/M3-analytical-mechanics/07-rigid-bodies/03-rgd-principal-axes.md
-source_hash: "1dc701b2"
+source_hash: "461ed84c"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Không có số hạng chéo, giống như với các tọa độ chuẩn của 
 
 ## Một quy tắc tam giác
 
-Ba mômen không thể là ba số dương bất kì. Trong hệ trục chính,
+Ba mômen có thể là ba số dương bất kì không? Không thể. Trong hệ trục chính,
 
 $$ I_1 + I_2 - I_3 = \sum m\,(x_2^2 + x_3^2) + \sum m\,(x_1^2 + x_3^2) - \sum m\,(x_1^2 + x_2^2) = 2\sum m\,x_3^2 \ge 0 , $$ {#eq:rgd-triangle}
 

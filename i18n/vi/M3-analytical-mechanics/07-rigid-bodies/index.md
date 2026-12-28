@@ -1,7 +1,7 @@
 ---
 title: Vật rắn
 source: content/M3-analytical-mechanics/07-rigid-bodies/index.md
-source_hash: "b6783b47"
+source_hash: "acde5565"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Hãy cầm điện thoại phía trên giường và tung nó lên sao cho nó quay quanh cạnh dài. Máy quay êm quanh cạnh ấy và rơi xuống đúng như lúc rời tay. Cho nó quay quanh trục xuyên qua màn hình, như một cái đĩa xoay trên bàn, nó cũng làm như vậy. Bây giờ hãy cho nó quay quanh cạnh ngắn, lộn đầu qua đuôi. Dù bạn tung cẩn thận đến đâu, trong lúc quay nó vẫn lật nửa vòng quanh cạnh dài và rơi xuống với màn hình úp ngược lại. Cây vợt tennis cũng thế khi bạn tung nó quay quanh trục nằm trong mặt lưới, vuông góc với cán.
 
-Khi chiếc điện thoại bay, không có gì đẩy nó ngoài trọng lực. Trọng lực đặt vào khối tâm nên không gây mômen lực nào quanh điểm ấy. Vì vậy mômen động lượng của máy giữ nguyên. Thế nhưng trong @fig:rgd-opening (b), sự quay quanh trục 2 đổi dấu sau mỗi \qty{1.61}{s}. Xen giữa là những đợt quay ngắn quanh hai trục kia. Mômen động lượng đứng yên, còn vật thì xoay bên dưới nó. Để hiểu vì sao, ta cần mối liên hệ giữa mômen động lượng và sự quay của một vật không đối xứng.
+Khi chiếc điện thoại bay, không có gì đẩy nó ngoài trọng lực. Trọng lực đặt vào khối tâm nên không gây mômen lực nào quanh điểm ấy. Vì vậy mômen động lượng của máy giữ nguyên. Thế nhưng trong @fig:rgd-opening (b), sự quay quanh trục 2 đổi dấu sau mỗi \qty{1.61}{s}. Xen giữa là những đợt quay ngắn quanh hai trục kia. Làm sao sự quay có thể lật ngược trong khi mômen động lượng đứng yên? Vật xoay bên dưới nó. Để hiểu vì sao, ta cần mối liên hệ giữa mômen động lượng và sự quay của một vật không đối xứng.
 
 M1 đã chỉ ra rằng mômen động lượng của một vật đang quay không nhất thiết nằm dọc theo trục quay (@sec:l-not-parallel-to-omega). F4 viết mối liên hệ ấy dưới dạng một tenxơ và tìm các trục chính của nó (@sec:tns-inertia). Chương này đưa vật rắn vào cơ học của tập sách. Chương mô tả sự quay của vật bằng một vectơ duy nhất, vận tốc góc. Chương rút ra tenxơ quán tính từ động năng, đúng thứ mà các phương trình Lagrange cần. Sau đó chương tìm các phương trình chuyển động Euler và chỉ ra rằng sự quay quanh trục giữa không thể kéo dài.
 

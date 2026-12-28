@@ -16,7 +16,7 @@ This settles which spins can last without help. Let a body turn about a fixed po
 
 ## A triangle rule
 
-The three moments cannot be any three positive numbers. In the principal axes,
+Can the three moments be any three positive numbers? They cannot. In the principal axes,
 
 $$ I_1 + I_2 - I_3 = \sum m\,(x_2^2 + x_3^2) + \sum m\,(x_1^2 + x_3^2) - \sum m\,(x_1^2 + x_2^2) = 2\sum m\,x_3^2 \ge 0 , $$ {#eq:rgd-triangle}
 
