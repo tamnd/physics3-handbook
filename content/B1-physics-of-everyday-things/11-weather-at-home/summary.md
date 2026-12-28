@@ -8,7 +8,7 @@ title: Summary
 - Weather reports give the sea-level pressure, $p_0 = p\,e^{z/H}$ with the scale height $H = RT/(Mg)$ (@eq:wth-sea-level). Then a map compares the weather, not the heights of the stations.
 - In the northern half of the Earth, wind turns anticlockwise around a low and clockwise around a high. It crosses the isobars a little toward the low. Hanoi sits under a high in winter, with a mean of $\qty{1019.8}{hPa}$ in January, and near a low in summer, with $\qty{1002.6}{hPa}$ in July.
 - The pressure has a daily tide, driven by the Sun: highs near 9:00 and 23:00, lows near 16:00 and 4:00. At Noi Bai it swings by 3 to $\qty{5}{hPa}$ from morning to afternoon. A fall in the afternoon means a storm only after the tide is taken away.
-- A cold surge raised the pressure at Noi Bai by $\qty{21}{hPa}$ in January 2024, about $\qty{210}{kg}$ more air on each square metre. Typhoon Yagi lowered it to $\qty{985}{hPa}$, and took $\qty{84}{kg}$ from each square metre.
+- A cold surge raised the pressure at Noi Bai by $\qty{21}{hPa}$ in January 2024. Without the tide that is $\qty{17}{hPa}$, about $\qty{170}{kg}$ more air on each square metre. Typhoon Yagi lowered it to $\qty{985}{hPa}$, and took $\qty{84}{kg}$ from each square metre.
 
 *Water in the air.*
 

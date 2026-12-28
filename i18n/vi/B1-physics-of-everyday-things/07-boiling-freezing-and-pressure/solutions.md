@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:bol-phase-changes
 1. Bếp cho $\qty{1500}{W} \times \qty{600}{s} = \qty{900}{kJ}$. Năng lượng này làm sôi bay đi $\qty{900}{kJ}/(\qty{2256}{kJ/kg}) = \qty{0.399}{kg}$ nước.
-2. Nước bay hơi khỏi áo, và mỗi kilôgam lấy nhiệt hóa hơi của nó từ áo và từ da bên dưới. Gió mang hơi đi, nên mỗi giây có thêm nước rời đi được, và áo càng lạnh hơn.
+2. Nước bay hơi khỏi áo, và mỗi kilôgam lấy nhiệt hoá hơi của nó từ áo và từ da bên dưới. Gió mang hơi đi, nên mỗi giây có thêm nước rời đi được, và áo càng lạnh hơn.
 3. Ở $\qty{34}{°C}$. Đồ thị cho khoảng $\qty{2420}{kJ/kg}$ ở đó, so với $\qty{2256}{kJ/kg}$ ở $\qty{100}{°C}$. Tức là nhiều hơn 7,3 phần trăm.
 :::
 
@@ -37,7 +37,7 @@ reviewed_by: ""
 ::: answer chk:bol-pressure-cooker
 1. Quả nặng có trọng lượng $\qty{0.100}{kg} \times \qty{9.81}{m/s^2} = \qty{0.981}{N}$, và lỗ thoát hơi có $A = \qty{7.07e-6}{m^2}$. Vậy $mg/A = \qty{139}{kPa}$.
 2. Khi quả nặng nhấc lên, hơi thoát ra, và áp suất bên trong tụt xuống dưới $p_\mathrm{a} + mg/A$. Quả nặng rơi trở lại và đậy lỗ, rồi hơi lại dồn lên. Vì vậy quả nặng nhấc lên rồi rơi xuống hết lần này tới lần khác.
-3. Trứng chín chậm vì nhiệt phải bò vào bằng dẫn nhiệt, và nước nóng hơn chỉ làm nhanh điều đó qua một lôgarit. Đậu chờ một biến đổi hóa học, mà tốc độ tăng dốc theo nhiệt độ, khoảng bốn lần sau $\qty{20.5}{K}$.
+3. Trứng chín chậm vì nhiệt phải bò vào bằng dẫn nhiệt, và nước nóng hơn chỉ làm nhanh điều đó qua một lôgarit. Đậu chờ một biến đổi hoá học, mà tốc độ tăng dốc theo nhiệt độ, khoảng bốn lần sau $\qty{20.5}{K}$.
 :::
 
 ::: answer chk:bol-freezing
@@ -79,7 +79,7 @@ reviewed_by: ""
 ::: solution exr:bol-scale-height
 (a) Theo @eq:bol-scale-height, $H = RT/(Mg) = \qty{8.314}{J/(mol K)} \times \qty{303}{K}/(\qty{0.0290}{kg/mol} \times \qty{9.81}{m/s^2}) = \qty{8855}{m}$ trên Hà Nội. Ở $\qty{243}{K}$, nó là $\qty{7101}{m}$.
 
-(b) $H = \qty{8.314}{J/(mol K)} \times \qty{210}{K}/(\qty{0.0440}{kg/mol} \times \qty{3.71}{m/s^2}) = \qty{1.07e4}{m}$, tức $\qty{10.7}{km}$. Trọng lực yếu của Sao Hỏa bù được nhiều hơn phần do khí lạnh và nặng của nó.
+(b) $H = \qty{8.314}{J/(mol K)} \times \qty{210}{K}/(\qty{0.0440}{kg/mol} \times \qty{3.71}{m/s^2}) = \qty{1.07e4}{m}$, tức $\qty{10.7}{km}$. Trọng lực yếu của Sao Hoả bù được nhiều hơn phần do khí lạnh và nặng của nó.
 
 (c) Ở cùng áp suất, không khí lạnh đặc hơn. Một lớp không khí lạnh dày một mét nặng hơn, nên theo @eq:bol-hydrostatic, áp suất giảm nhanh hơn theo độ cao. Không khí đạt tới một phần cho trước của áp suất mặt đất sớm hơn.
 :::
@@ -133,7 +133,7 @@ reviewed_by: ""
 
 (b) Chỉ 60 phần trăm bay hơi, nên $P = 0{,}60 \times \qty{672}{W} = \qty{403}{W}$.
 
-(c) Nhiệt hóa hơi đi theo các phân tử rời đi dưới dạng hơi. Một giọt rơi xuống chỉ mang theo một ít nhiệt, vì nó ấm gần bằng da. Nó chỉ làm mát cơ thể bằng phần nhiệt nhỏ đã làm nó ấm lên, không bằng nhiệt hóa hơi.
+(c) Nhiệt hoá hơi đi theo các phân tử rời đi dưới dạng hơi. Một giọt rơi xuống chỉ mang theo một ít nhiệt, vì nó ấm gần bằng da. Nó chỉ làm mát cơ thể bằng phần nhiệt nhỏ đã làm nó ấm lên, không bằng nhiệt hoá hơi.
 :::
 
 ::: answer exr:bol-puddle

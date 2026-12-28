@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: lực nâng lên một quả bóng xoáy"
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/06-kck-ball-lab.md
-source_hash: "322b4490"
+source_hash: "046a1e55"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Các đường đi của @sec:kck-spinning-paths và @sec:kck-sports cần một
 ::: lab lab:kck-spinning-ball (Lực nâng lên một quả bóng xoáy) {kind=home kit=phone}
 *Mục tiêu.* Quay phim năm lần ném một quả bóng nhẹ có xoáy ngược và một lần ném không xoáy. Tìm gia tốc theo phương thẳng đứng và tốc độ ở đỉnh của mỗi đường đi, rồi từ chúng tìm hệ số nâng và tham số quay.
 
-*Dụng cụ.* Một chiếc điện thoại quay được video chuyển động chậm ở 240 khung hình mỗi giây. Một giá ba chân cho điện thoại. Một quả bóng nhựa nhẹ có đường kính khoảng $\qty{70}{mm}$, không có lỗ, như một quả bóng đồ chơi; dùng bút dạ vẽ một đường quanh nó. Một chiếc cân nhà bếp đọc được đến $\qty{1}{g}$. Một dải giấy, một thước mét và một thước dây. Một chương trình phân tích video miễn phí trên máy tính, như Tracker. Một căn phòng trống hoặc một khoảng sân không có gió, dài ít nhất $\qty{7}{m}$, và một người thứ hai.
+*Dụng cụ.* Một chiếc điện thoại quay được video chuyển động chậm ở 240 khung hình mỗi giây. Một giá ba chân cho điện thoại. Một quả bóng nhựa nhẹ có đường kính khoảng $\qty{70}{mm}$, không có lỗ, như một quả bóng đồ chơi; dùng bút dạ vẽ một đường quanh nó. Một chiếc cân nhà bếp nhỏ đọc được đến $\qty{0.1}{g}$, như loại cân gia vị. Một dải giấy, một thước mét và một thước dây. Một chương trình phân tích video miễn phí trên máy tính, như Tracker. Một căn phòng trống hoặc một khoảng sân không có gió, dài ít nhất $\qty{7}{m}$ và rộng ít nhất $\qty{6}{m}$, và một người thứ hai.
 
 *Bố trí.* @fig:kck-lab-setup cho thấy cách bố trí. Cân quả bóng. Quấn dải giấy quanh nó, đánh dấu độ dài của một vòng, đo độ dài đó và chia cho $\pi$ để tìm đường kính. Đánh dấu đường ném trên sàn, dài khoảng $\qty{5}{m}$. Đặt điện thoại trên giá ba chân cách đường đó $\qty{5}{m}$, đối diện điểm giữa của nó, với ống kính cao khoảng $\qty{1.5}{m}$ và hướng nhìn vuông góc với đường ném. Đặt thước mét trên đường ném, để nó cách điện thoại cùng một khoảng như quả bóng. Kiểm tra trên màn hình rằng cả lần ném nằm gọn trong khung hình, từ tay đến điểm rơi.
 
@@ -63,7 +63,7 @@ Xét lần ném 1. Ở đỉnh, thừa số trong @eq:kck-lab-lift là $\rho A v
 
 Năm lần ném có xoáy cho giá trị trung bình $C_\mathrm{L} = 0{,}252$, với độ lệch chuẩn $0{,}012$ và độ bất định chuẩn $0{,}012/\sqrt 5 = 0{,}005$. Vậy
 $$ C_\mathrm{L} = 0.252 \pm 0.005 \quad \text{tại } S = 0.34 \text{ đến } 0.38 . $$
-Độ tản mát của năm giá trị, $0{,}012$, nhỏ hơn độ bất định của mỗi giá trị, khoảng $0{,}018$, nên các sai số theo dõi có thể giải thích toàn bộ độ tản mát của các lần ném. Máy tính đã dùng $C_\mathrm{L} = 0{,}25$, và phương pháp tìm lại giá trị này trong phạm vi độ bất định của nó. Một phép khớp lần ném 1 không có sai số ngẫu nhiên cho $0{,}2524$: bản thân phương pháp lệch 1 phần trăm, vì tốc độ thay đổi một chút trong cửa sổ $\qty{0.4}{s}$.
+Độ tản mát của năm giá trị, $0{,}012$, nhỏ hơn độ bất định của mỗi giá trị, khoảng $0{,}018$, nên các sai số theo dõi có thể giải thích toàn bộ độ tản mát của các lần ném. Máy tính đã dùng $C_\mathrm{L} = 0{,}25$, và phương pháp tìm lại giá trị này trong phạm vi độ bất định của nó. Một phép khớp lần ném 1 không có sai số ngẫu nhiên cho $0{,}2524$: bản thân phương pháp lệch 1 phần trăm, vì tốc độ thay đổi một chút trong cửa sổ $\qty{0.4}{s}$. Cân cho khối lượng với sai số không quá $\qty{0.05}{g}$, tức nửa phần trăm của $\qty{10}{g}$. Sai số này như nhau ở cả năm lần ném, nên lấy trung bình không làm nó nhỏ đi, nhưng nó chỉ làm $C_\mathrm{L}$ lệch $0{,}001$.
 
 Lần ném không xoáy là phép kiểm tra tỉ lệ. Nó phải rơi với gia tốc $\const{g}$, và nó cho $a_z = \qty{-9.767}{m/s^2} \pm \qty{0.062}{m/s^2}$, cách $-\const{g}$ chưa đến một độ bất định. Phép kiểm tra này quan trọng, vì $C_\mathrm{L}$ đến từ hiệu số nhỏ $g + a_z$. Một sai số 1 phần trăm trong tỉ lệ làm thay đổi mỗi $a_z$ 1 phần trăm, khoảng $\qty{0.09}{m/s^2}$, và mỗi $v^2$ 2 phần trăm. Gộp lại, chúng làm thay đổi $C_\mathrm{L}$ khoảng 12 phần trăm. Một lần ném không xoáy cho $a_z = -g$ cho thấy tỉ lệ đúng đến khoảng $\qty{0.062}{m/s^2}/\const{g}$, tức là 0,6 phần trăm.
 

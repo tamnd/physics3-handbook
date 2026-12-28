@@ -2,7 +2,7 @@
 title: Units and constants
 ---
 
-The kitchen, the road and the doctor use units of their own beside the SI. This page gives each unit of daily life that the book meets in SI units. Then it gives the constants that the book uses, with all their digits. The values of the constants come from `constants.yaml`, the same file that gives the values in the text (@sec:b1-how-to-use). An exact value has no uncertainty.
+The kitchen, the road and the doctor use units of their own beside the SI. This part gives each unit of daily life that the book meets in SI units. Then it gives the constants that the book uses, with all their digits. The values of the constants come from `constants.yaml`, the same file that gives the values in the text (@sec:b1-how-to-use). An exact value has no uncertainty.
 
 ## Units of daily life
 

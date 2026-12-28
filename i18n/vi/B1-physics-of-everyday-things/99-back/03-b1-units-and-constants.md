@@ -1,12 +1,12 @@
 ---
 title: Đơn vị và hằng số
 source: content/B1-physics-of-everyday-things/99-back/03-b1-units-and-constants.md
-source_hash: "04fef362"
+source_hash: "bdf64a5c"
 translator: agent
 reviewed_by: ""
 ---
 
-Nhà bếp, đường phố và phòng khám có những đơn vị riêng bên cạnh SI. Trang này cho mỗi đơn vị của đời sống mà cuốn sách gặp theo đơn vị SI. Sau đó là các hằng số mà cuốn sách dùng, với đầy đủ các chữ số của chúng. Giá trị của các hằng số lấy từ `constants.yaml`, cũng là tệp cho các giá trị trong văn bản (@sec:b1-how-to-use). Một giá trị chính xác không có độ bất định.
+Nhà bếp, đường phố và phòng khám có những đơn vị riêng bên cạnh SI. Phần này cho mỗi đơn vị của đời sống mà cuốn sách gặp theo đơn vị SI. Sau đó là các hằng số mà cuốn sách dùng, với đầy đủ các chữ số của chúng. Giá trị của các hằng số lấy từ `constants.yaml`, cũng là tệp cho các giá trị trong văn bản (@sec:b1-how-to-use). Một giá trị chính xác không có độ bất định.
 
 ## Các đơn vị của đời sống
 
@@ -15,7 +15,7 @@ Nhà bếp, đường phố và phòng khám có những đơn vị riêng bên 
 | độ C | $\mathrm{°C}$ | số đọc $\theta$ ứng với nhiệt độ $\theta + \qty{273.15}{K}$; chính xác | nhà bếp và thời tiết, các chương 4, 6, 7 và 11 |
 | độ F | $\mathrm{°F}$ | số đọc $\theta_\mathrm{F}$ ứng với $(\theta_\mathrm{F} - 32)/1{,}8$ độ C; chính xác | thời gian nướng, chỉ số gió lạnh và chỉ số nhiệt ở Hoa Kỳ, các chương 4, 6 và 11 |
 | kilôcalo | $\mathrm{kcal}$ | $\qty{4184}{J}$; chính xác | nhãn thực phẩm, Chương 4 |
-| đương lượng chuyển hóa | $\mathrm{MET}$ | $\qty{1}{kcal/(kg.h)} = \qty{1.162}{W/kg}$ | công suất của một hoạt động, Chương 4 (@eq:bdy-met) |
+| đương lượng chuyển hoá | $\mathrm{MET}$ | $\qty{1}{kcal/(kg.h)} = \qty{1.162}{W/kg}$ | công suất của một hoạt động, Chương 4 (@eq:bdy-met) |
 | milimét thủy ngân | $\mathrm{mmHg}$ | $\qty{133.322387415}{Pa}$; chính xác theo quy ước | huyết áp, Chương 4 |
 | lít | $\mathrm{L}$ | $\qty{0.001}{m^3}$; chính xác | thể tích của nước và không khí |
 | kilômét trên giờ | $\mathrm{km/h}$ | $1/3{,}6\ \mathrm{m/s} = \qty{0.2778}{m/s}$; chính xác theo định nghĩa của giờ | xe đạp, ô tô và gió, các chương 5, 11 và 12 |

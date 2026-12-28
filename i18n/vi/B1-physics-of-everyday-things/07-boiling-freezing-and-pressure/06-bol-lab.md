@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: sôi và đông đặc ở nhà"
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/06-bol-lab.md
-source_hash: "038b492d"
+source_hash: "7cc61258"
 translator: agent
 reviewed_by: ""
 ---
 
-Phần lớn căn bếp có sẵn dụng cụ cho chương này. Điện thoại có khí áp kế, một nhiệt kế que đo kĩ thuật số không đắt, còn bếp, muối và nước đá thì đã có sẵn. Trong phần đầu của bài thực hành, bạn đun sôi nước và đọc áp suất không khí cùng một lúc. Rồi bạn so cặp số ấy với đường cong bão hòa của @sec:bol-boiling-point. Trong phần thứ hai, bạn làm đông đặc nước muối có nồng độ biết trước và kiểm tra @eq:bol-freezing. Cả hai phần đều đối chiếu một đường cong lấy từ dữ liệu với chính cái nồi của bạn.
+Phần lớn căn bếp có sẵn dụng cụ cho chương này. Điện thoại có khí áp kế, một nhiệt kế que đo kĩ thuật số không đắt, còn bếp, muối và nước đá thì đã có sẵn. Trong phần đầu của bài thực hành, bạn đun sôi nước và đọc áp suất không khí cùng một lúc. Rồi bạn so cặp số ấy với đường cong bão hoà của @sec:bol-boiling-point. Trong phần thứ hai, bạn làm đông đặc nước muối có nồng độ biết trước và kiểm tra @eq:bol-freezing. Cả hai phần đều đối chiếu một đường cong lấy từ dữ liệu với chính cái nồi của bạn.
 
 ::: lab lab:bol-boil-freeze (Sôi và đông đặc) {kind=home kit=kitchen}
 *Mục tiêu.* Đo nhiệt độ sôi của nước cùng với áp suất không khí, và tìm $L_\mathrm{v}$ từ các số đọc ở vài áp suất khác nhau. Rồi đo điểm đông đặc của nước muối ở bốn nồng độ, và của nước đá trộn muối.
@@ -33,7 +33,7 @@ Làm cùng một người lớn trong bếp. Nước sôi và hơi nước gây 
 4. Số đọc giảm xuống, thường xuống dưới điểm đông đặc, cho tới khi các tinh thể đầu tiên xuất hiện. Rồi nó nhảy lên và đứng yên một lúc. Ghi lại số đọc đứng yên ấy: đó là điểm đông đặc.
 5. Lặp lại với mỗi dung dịch. Cuối cùng, cắm que đo thẳng vào bể, thêm muối tới khi có muối không tan hết, khuấy, và ghi lại số đọc ổn định thấp nhất.
 
-*Phân tích, phần 1.* Với mỗi áp suất $p$, tìm nhiệt độ sôi $T_\mathrm{b}$ từ dữ liệu, bằng @tbl:bol-places hoặc @eq:bol-cc-boiling, và hiệu $T - T_\mathrm{b}$. Rồi vẽ $\ln p$ theo $1/T$. Theo @eq:bol-cc, các điểm nằm trên một đường thẳng có độ dốc $-L_\mathrm{v}M/R$, nên độ dốc cho $L_\mathrm{v}$.
+*Phân tích, phần 1.* Với mỗi áp suất $p$, tìm nhiệt độ sôi $T_\mathrm{b}$ trong bộ dữ liệu `water-properties`, giữa hai hàng như trong @ex:bol-fansipan-boiling, và hiệu $T - T_\mathrm{b}$. @eq:bol-cc-boiling không đủ chính xác ở đây: trên Fansipan nó lệch $\qty{0.22}{K}$. Rồi vẽ $\ln p$ theo $1/T$. Theo @eq:bol-cc, các điểm nằm trên một đường thẳng có độ dốc $-L_\mathrm{v}M/R$, nên độ dốc cho $L_\mathrm{v}$.
 
 *Phân tích, phần 2.* Với mỗi dung dịch nước muối, tìm $b$ và điểm đông đặc theo mô hình, như ở @ex:bol-brine. So cả hai với số đọc của bạn và với dữ liệu của @tbl:bol-brine.
 
@@ -73,7 +73,7 @@ Các số đọc lệch khỏi dữ liệu $\qty{0.23}{K}$, $\qty{0.39}{K}$, $\q
 Điểm đông đặc của nước muối theo lượng muối tính theo khối lượng. Đường liền là đường khớp với dữ liệu đo [@bodnar1993], và đường nét đứt là mô hình của @eq:bol-freezing. Các chấm là bốn số đọc mô phỏng của các dung dịch nước muối. Vòng tròn rỗng là một bể nước đá có muối dư, được mô phỏng, vẽ ở thành phần cùng tinh. Các số đọc là mô phỏng, không phải đo được.
 :::
 
-*Mô hình và giới hạn.* Các số đọc mô phỏng không thể kiểm tra dữ liệu, vì chúng lấy từ chính dữ liệu. Chúng cho thấy một nhiệt kế chính xác tới $\qty{0.15}{K}$ phân biệt được những gì. Nó dễ dàng thấy độ giảm $\qty{10}{K}$ giữa Hà Nội và Phan Xi Păng. Nó thấy được cả sự thay đổi khoảng $\qty{0.3}{K}$ từ một ngày áp suất cao sang một ngày áp suất thấp. Một cái nồi thật thêm vào những sai số của riêng nó. Nước ở đáy nóng hơn ở trên một chút. Nó chịu trọng lượng của lớp nước phía trên, và nó chạm vào kim loại nóng. Nước máy có một chút muối hòa tan, làm tăng nhiệt độ sôi. Với các dung dịch nước muối, những tinh thể đầu tiên là nước đá tinh khiết, nên phần nước muối còn lại đặc dần, và đoạn nằm ngang từ từ chìm xuống. Hãy đọc nó ngay sau cú nhảy.
+*Mô hình và giới hạn.* Các số đọc mô phỏng không thể kiểm tra dữ liệu, vì chúng lấy từ chính dữ liệu. Chúng cho thấy một nhiệt kế chính xác tới $\qty{0.15}{K}$ phân biệt được những gì. Nó dễ dàng thấy độ giảm $\qty{10}{K}$ giữa Hà Nội và Phan Xi Păng. Nó thấy được cả sự thay đổi khoảng $\qty{0.3}{K}$ từ một ngày áp suất cao sang một ngày áp suất thấp. Một cái nồi thật thêm vào những sai số của riêng nó. Nước ở đáy nóng hơn ở trên một chút. Nó chịu trọng lượng của lớp nước phía trên, và nó chạm vào kim loại nóng. Nước máy có một chút muối hoà tan, làm tăng nhiệt độ sôi. Với các dung dịch nước muối, những tinh thể đầu tiên là nước đá tinh khiết, nên phần nước muối còn lại đặc dần, và đoạn nằm ngang từ từ chìm xuống. Hãy đọc nó ngay sau cú nhảy.
 
 *Câu hỏi.* Nhiệt kế có chỉ cùng một số ở trên và ở đáy nồi không? Phải thêm bao nhiêu muối vào $\qty{0.5}{L}$ nước để nâng nhiệt độ sôi của nó lên $\qty{0.15}{K}$, mức mà nhiệt kế của bạn phân biệt được? Vì sao nước muối bị quá lạnh xuống dưới điểm đông đặc trước khi các tinh thể xuất hiện?
 :::

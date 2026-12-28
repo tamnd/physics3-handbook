@@ -1,12 +1,12 @@
 ---
 title: Kiểm tra cột mốc
 source: content/B1-physics-of-everyday-things/99-back/05-b1-milestone-check.md
-source_hash: "6e81e8d2"
+source_hash: "6278138d"
 translator: agent
 reviewed_by: ""
 ---
 
-Mỗi chương của cuốn sách kết thúc bằng một bài thực hành đo hiệu ứng của chương đó. Trang này đặt mười hai kết quả cạnh nhau, mỗi kết quả với mô hình mà nó kiểm tra. Trước khi đọc một dòng, hãy tìm số liệu của chính bạn, hoặc làm lại trên giấy phần phân tích mẫu của bài thực hành. Nếu một dòng làm bạn băn khoăn, hãy đọc lại bài thực hành đó.
+Mỗi chương của cuốn sách kết thúc bằng một bài thực hành đo hiệu ứng của chương đó. Phần này đặt mười hai kết quả cạnh nhau, mỗi kết quả với mô hình mà nó kiểm tra. Trước khi đọc một dòng, hãy tìm số liệu của chính bạn, hoặc làm lại trên giấy phần phân tích mẫu của bài thực hành. Nếu một dòng làm bạn băn khoăn, hãy đọc lại bài thực hành đó.
 
 Các số dưới đây lấy từ các bản ghi mẫu của các bài thực hành, tức là số đọc mô phỏng, không phải một phép đo. Máy tính tạo mỗi bản ghi từ mô hình với một giá trị đầu vào đã biết, rồi thêm một sai số ngẫu nhiên. Vì vậy mỗi dòng cho thấy phương pháp tìm lại được giá trị đầu vào, và tìm lại tốt đến đâu. Chỉ số đo của chính bạn mới kiểm tra được bản thân mô hình. Chiếc cốc và sân bay ở Chương 11 là ngoại lệ duy nhất: các bản tin của sân bay là thật, chỉ các số đọc từ cốc là mô phỏng.
 
