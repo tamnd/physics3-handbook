@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-03-errors.py in Vietnamese.
+'$\text{evaluations}$': '$\text{số lần tính}$'
+'$|\text{error}|$': '$|\text{sai số}|$'
+'bisection': 'chia đôi'
+'Newton': 'Newton'
+'secant': 'dây cung'
+'A graph of the size of the error on a logarithmic scale, from 10 to the -16 to 1, against the number of evaluations, from 0 to 44. Hollow dots, labelled bisection, fall along a sloping line, with ups and downs, from between 0.05 and 0.4 at the first evaluations to about 10 to the -13 at 42. Filled dots, labelled Newton, at 2, 4, 6, 8, 10 and 12 evaluations, fall slowly and then steeply, to about 10 to the -14 at 12. Crosses, labelled secant, at 1 to 9 evaluations, fall slowly and then steeply, to about 10 to the -15 at 9.': 'Một đồ thị của độ lớn sai số trên thang lôgarit, từ 10 mũ −16 đến 1, theo số lần tính, từ 0 đến 44. Các chấm rỗng, có nhãn chia đôi, đi xuống dọc theo một đường dốc, lúc lên lúc xuống, từ giữa 0,05 và 0,4 ở những lần tính đầu tới khoảng 10 mũ −13 tại 42. Các chấm đặc, có nhãn Newton, tại 2, 4, 6, 8, 10 và 12 lần tính, lúc đầu giảm chậm rồi giảm nhanh, tới khoảng 10 mũ −14 tại 12. Các dấu chéo, có nhãn dây cung, tại 1 đến 9 lần tính, lúc đầu giảm chậm rồi giảm nhanh, tới khoảng 10 mũ −15 tại 9.'

@@ -3658,6 +3658,10 @@ entries:
     vi: sự co độ dài
     home: R1
     source: university textbooks
+  - en: mean life of a moving particle
+    vi: thời gian sống trung bình của hạt chuyển động
+    home: R1
+    source: university textbooks
   - en: postulates of special relativity
     vi: tiên đề Einstein
     home: R1
@@ -6101,6 +6105,36 @@ entries:
     home: Q2
     source: university textbooks
     note: the phase between two amplitudes, the angle between their arrows
+  - en: expectation value
+    vi: giá trị kì vọng
+    home: Q2
+    source: university textbooks
+    note: the mean of many measurements on systems in one state
+  - en: probability current
+    vi: dòng xác suất
+    home: Q2
+    source: university textbooks
+    note: the probability that passes a place in each unit of time
+  - en: momentum-space wave function
+    vi: hàm sóng trong không gian động lượng
+    home: Q2
+    source: university textbooks
+    note: the amplitude of each momentum in a state
+  - en: momentum operator
+    vi: toán tử động lượng
+    home: Q2
+    source: university textbooks
+    note: minus i hbar times the derivative with respect to x
+  - en: "Ehrenfest's theorem"
+    vi: định lí Ehrenfest
+    home: Q2
+    source: university textbooks
+    note: the laws that the means of position and momentum follow
+  - en: measurement problem
+    vi: bài toán phép đo
+    home: Q2
+    source: translation of the English term
+    note: why a measurement follows a rule of its own, although a detector is made of atoms
   - en: reduced units
     vi: đơn vị rút gọn
     home: F5

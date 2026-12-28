@@ -1,0 +1,48 @@
+# Q1, chapter 10, fig:stg-zeeman-levels. You set the field B. The model uses eq:stg-zeeman-levels: the sublevels of
+# the red line of cadmium, 643.847 nm (kramida2026), lie de = mu_B B apart, in micro-electronvolts; the three lines lie
+# df = mu_B B/h apart in frequency (eq:stg-zeeman-df), in GHz, and dl = lambda^2 df/c apart in wavelength
+# (eq:stg-zeeman-dl), in pm; ppm is dl as parts per million of the wavelength. Checks: exr:stg-cadmium (1.00 T: 5.79e-5
+# eV, 14.0 GHz, 0.0194 nm), exr:stg-zeeman-em (0.500 T: 9.68 pm) and chk:stg-zeeman (2.0 T: 28.0 GHz). The constants
+# are the CODATA 2022 values, mu_B = 5.7883817982e-5 eV/T and h = 4.135667696e-15 eV s.
+inputs:
+  - key: B
+    label:
+      en: "Magnetic field, <var>B</var> (T)"
+      vi: "Từ trường, <var>B</var> (T)"
+    min: 0
+    max: 2
+    step: 0.01
+    start: 1
+readout:
+  - key: de
+    label:
+      en: "Spacing of the sublevels, <var>μ</var><sub>B</sub><var>B</var>"
+      vi: "Khoảng cách các mức con, <var>μ</var><sub>B</sub><var>B</var>"
+    unit: "µeV"
+    digits: 2
+  - key: df
+    label: "Δ<var>f</var>"
+    unit: "GHz"
+    digits: 2
+  - key: dl
+    label: "Δ<var>λ</var>"
+    unit: "pm"
+    digits: 2
+say:
+  zero:
+    en: "Without a field the sublevels of each level have one energy, and the line stays single."
+    vi: "Khi không có từ trường, các mức con của mỗi mức có cùng năng lượng, và vạch vẫn là một."
+  split:
+    en: "The nine jumps give only three photon energies. The lines lie {dl} pm apart, {ppm} parts in a million of the wavelength."
+    vi: "Chín bước nhảy chỉ cho ba năng lượng photon. Các vạch cách nhau {dl} pm, tức {ppm} phần triệu của bước sóng."
+checks:
+  - in: {}
+    out: {de: 57.883817982, df: 13.996244920254346, dl: 19.353351460481836, ppm: 30.058929311593957, say: split}
+  - in: {B: 0}
+    out: {de: 0.0, df: 0.0, dl: 0.0, say: zero}
+  - in: {B: 0.5}
+    out: {de: 28.941908991, df: 6.998122460127173, dl: 9.676675730240918, say: split}
+  - in: {B: 2}
+    out: {de: 115.767635964, df: 27.992489840508693, dl: 38.70670292096367, ppm: 60.117858623187914, say: split}
+  - in: {B: 0.2}
+    out: {de: 11.576763596400001, df: 2.7992489840508696, dl: 3.870670292096367, say: split}

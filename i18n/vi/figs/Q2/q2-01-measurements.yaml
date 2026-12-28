@@ -1,0 +1,3 @@
+# The labels of figs/Q2/q2-01-measurements.py in Vietnamese.
+'mean of the 200 results': 'trung bình của 200 kết quả'
+'A bar chart of 200 simulated places between 0 and 1 nanometre, in 20 bars. The bars are low at both ends and highest in the middle, with up to about 20 counts, and scatter around a smooth hill, the expected count. A dashed line marks the mean, close to 0.5. Below the axis a double arrow reaches from 0.32 to 0.68.': 'Biểu đồ cột của 200 vị trí mô phỏng từ 0 đến 1 nanômét, chia thành 20 cột. Các cột thấp ở hai đầu và cao nhất ở giữa, nhiều nhất khoảng 20 lần đếm, và tản mạn quanh một đường cong trơn hình ngọn đồi là số đếm kì vọng. Một đường đứt nét đánh dấu trung bình, gần 0,5. Dưới trục, một mũi tên hai đầu đi từ 0,32 đến 0,68.'

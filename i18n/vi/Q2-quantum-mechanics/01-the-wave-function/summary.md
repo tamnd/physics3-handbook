@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/01-the-wave-function/summary.md
-source_hash: "e92d8d8f"
+source_hash: "713e29e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,12 @@ reviewed_by: ""
 - Hạt phải ở đâu đó. Diện tích dưới toàn bộ mật độ bằng 1 (@eq:wfn-norm). Muốn chuẩn hoá một dạng sóng, hãy bình phương nó, lấy tích phân, rồi chia cho căn bậc hai của kết quả (@eq:wfn-constant). Hàm Gauss có bề rộng $s$ có hệ số $(2\pi s^2)^{-1/4}$ (@eq:wfn-gaussian).
 - Sóng phẳng không chuẩn hoá được. Nó dùng tốt cho phần giữa của một đoàn sóng dài, cho các tỉ số, và cho một chùm hạt. Với chùm hạt, $|A|^2$ là số hạt trên mỗi mét, và $R = |A|^2v$ là số hạt đến trong mỗi giây (@eq:wfn-beam).
 - Có đúng là bình phương không? Phép bình phương nối nhiều nhất hai đường, nên hình ảnh của ba khe suy ra được từ các cặp và các khe đơn (@eq:wfn-three-sum). Phép kiểm tra $\varepsilon = 0$ (@eq:wfn-epsilon) không cần lí thuyết nào về các khe. Với laser yếu và máy đếm photon, phép đo năm 2010 cho $\kappa = 0{,}0034 \pm 0{,}0038$. Sai số của dụng cụ đặt ra giới hạn $|\kappa| < 0{,}01$ (@fig:wfn-kappa).
+- Trung bình. Giá trị kì vọng $\langle x \rangle = \int x|\Psi|^2\,\mathrm{d}x$ là trung bình trên nhiều hạt được chuẩn bị giống nhau, mỗi hạt đo một lần (@eq:wfn-mean). Nó không phải là trung bình theo thời gian, và nó có thể nằm ở chỗ không bao giờ tìm thấy hạt nào (@fig:wfn-two-humps). Độ tản mạn là $\Delta x = \sqrt{\langle x^2 \rangle - \langle x \rangle^2}$ (@eq:wfn-spread), và trung bình của $N$ kết quả tản mạn một lượng $\Delta x/\sqrt{N}$.
+- Dòng xác suất. Xác suất chảy, không tự sinh ra và không tự mất đi (@eq:wfn-continuity). Dòng là $j = (\hbar/m)\,\mathrm{Im}(\Psi^*\,\partial\Psi/\partial x)$, tức là mật độ nhân với một vận tốc sinh ra từ pha (@eq:wfn-current-phase). Vì thế sóng đã chuẩn hoá thì luôn chuẩn hoá. Sóng thực không có dòng.
+- Động lượng. $\Phi(p)$ là biên độ của sóng phẳng có động lượng $p$ trong $\Psi$, và $|\Phi|^2$ là mật độ của động lượng (@eq:wfn-to-momentum). Một màn ở xa vẽ ra nó. Nếu không có $\Phi$, toán tử $\hat{p} = -i\hbar\,\partial/\partial x$ đặt giữa $\Psi^*$ và $\Psi$ cho giá trị trung bình (@eq:wfn-mean-p-operator).
+- Hẹp theo vị trí thì rộng theo động lượng. Hàm Gauss có $\Delta x\,\Delta p = \hbar/2$ (@eq:wfn-gaussian-dp). Một electron bị giữ trong phạm vi $\qty{0.1}{nm}$ có động năng trung bình $\qty{0.95}{eV}$ theo mỗi chiều.
+- Các định luật Newton cho trung bình. $\mathrm{d}\langle x \rangle/\mathrm{d}t = \langle p \rangle/m$ và $\mathrm{d}\langle p \rangle/\mathrm{d}t = \langle F \rangle$, luôn luôn đúng (@eq:wfn-ehrenfest). Tâm chuyển động như quả bóng nếu lực không đổi hoặc tăng đều theo vị trí, hoặc nếu bó sóng hẹp. Một bó sóng tách đôi ở ngọn đồi có trung bình nằm ở chỗ không có gì.
+- Hàm sóng là gì vẫn còn là câu hỏi mở. Mọi cách hiểu đều dùng chung các quy tắc và cho cùng số đếm. Chỉ khi có người sửa phương trình thì mới kiểm tra được, và đến nay chưa phép kiểm tra nào thấy một sự thay đổi như vậy (@sec:wfn-meaning).
 - Hai câu hỏi cho mỗi kết quả. Kết quả cách giá trị trông đợi mấy độ lệch chuẩn? Độ lệch chuẩn ấy bỏ sót điều gì?
 
 ## Kí hiệu
@@ -47,3 +53,16 @@ reviewed_by: ""
 | $s$ | số mũ trong quy tắc của số đếm, bằng 2 với quy tắc Born | @sec:wfn-three-slits |
 | $\delta_2$ | tổng các giá trị tuyệt đối của ba số hạng cặp | @sec:wfn-three-slits |
 | $\kappa$ | tỉ số giữa $\varepsilon$ và $\delta_2$ | @sec:wfn-three-slits |
+| $\langle x \rangle$ | giá trị kì vọng của vị trí | @sec:wfn-expectation |
+| $\Delta x$ | độ lệch chuẩn của vị trí | @sec:wfn-expectation |
+| $U(x)$ | thế năng | @sec:wfn-expectation |
+| $P$ | xác suất ở giữa hai mốc | @sec:wfn-current |
+| $j(x,t)$ | dòng xác suất | @sec:wfn-current |
+| $\alpha$ | pha của sóng tại một chỗ | @sec:wfn-current |
+| $B$ | biên độ của sóng quay lại | @sec:wfn-current |
+| $\Phi(p)$ | hàm sóng trong không gian động lượng | @sec:wfn-momentum |
+| $\hat{p}$ | toán tử động lượng | @sec:wfn-momentum |
+| $\langle p \rangle$, $\Delta p$ | trung bình và độ lệch chuẩn của động lượng | @sec:wfn-momentum |
+| $\langle K \rangle$ | động năng trung bình | @sec:wfn-momentum |
+| $F$ | lực tác dụng lên hạt | @sec:wfn-newton |
+| $t_2$ | thời gian để bó sóng rộng ra gấp đôi | @sec:wfn-newton |

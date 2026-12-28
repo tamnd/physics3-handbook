@@ -1,0 +1,77 @@
+# Q1, chapter 10, fig:stg-filters. You set the number of filters after the filter +z, two or three in all, and the
+# angles theta2 and theta3 of their axes from z. The model uses eq:stg-tilted: a filter passes cos^2(phi/2) of the
+# atoms from the filter before it, where phi is the angle between the two axes. p2 is the share through the second
+# filter, out the share through the last one, minus the share in the minus beam of the last one, and direct the
+# share that a single filter at theta3 would pass, all as percentages of the atoms from the first filter. Checks:
+# panel (c) of the figure (the start values), ex:stg-zxz (90 and 180 degrees: 25 percent against none),
+# exr:stg-filter-chain (60 and 120 degrees: 9/16 against 1/4) and chk:stg-filters (60 degrees: 3/4).
+inputs:
+  - key: n
+    label:
+      en: "Number of filters, <var>n</var>"
+      vi: "Số bộ lọc, <var>n</var>"
+    min: 2
+    max: 3
+    step: 1
+    start: 3
+  - key: a
+    label:
+      en: "Axis of the second filter, <var>θ</var><sub>2</sub> (°)"
+      vi: "Trục của bộ lọc thứ hai, <var>θ</var><sub>2</sub> (°)"
+    min: 0
+    max: 180
+    step: 5
+    start: 90
+  - key: b
+    label:
+      en: "Axis of the third filter, <var>θ</var><sub>3</sub> (°)"
+      vi: "Trục của bộ lọc thứ ba, <var>θ</var><sub>3</sub> (°)"
+    min: 0
+    max: 180
+    step: 5
+    start: 0
+readout:
+  - key: p2
+    label:
+      en: "Through the second filter"
+      vi: "Qua bộ lọc thứ hai"
+    unit: "%"
+    digits: 1
+  - key: out
+    label:
+      en: "Through the last filter"
+      vi: "Qua bộ lọc cuối"
+    unit: "%"
+    digits: 1
+  - key: direct
+    label:
+      en: "A single filter at <var>θ</var><sub>3</sub>"
+      vi: "Chỉ một bộ lọc ở <var>θ</var><sub>3</sub>"
+    unit: "%"
+    digits: 1
+say:
+  two:
+    en: "The second filter passes cos²(θ₂/2) of the atoms, {p2} percent, and sends the rest into its minus beam."
+    vi: "Bộ lọc thứ hai cho qua cos²(θ₂/2) số nguyên tử, tức {p2} phần trăm, và đưa phần còn lại vào chùm trừ."
+  more:
+    en: "The middle filter lets more atoms through: {out} percent leave the last filter, but a single filter at θ₃ passes only {direct} percent."
+    vi: "Bộ lọc ở giữa cho nhiều nguyên tử qua hơn: {out} phần trăm ra khỏi bộ lọc cuối, trong khi chỉ một bộ lọc ở θ₃ cho qua {direct} phần trăm."
+  less:
+    en: "Here the middle filter costs atoms: {out} percent leave the last filter, against {direct} percent through a single filter at θ₃."
+    vi: "Ở đây bộ lọc giữa làm mất bớt nguyên tử: {out} phần trăm ra khỏi bộ lọc cuối, so với {direct} phần trăm qua chỉ một bộ lọc ở θ₃."
+  same:
+    en: "The middle filter changes nothing here: {out} percent leave the last filter, as through a single filter at θ₃."
+    vi: "Ở đây bộ lọc giữa không làm thay đổi gì: {out} phần trăm ra khỏi bộ lọc cuối, như khi chỉ có một bộ lọc ở θ₃."
+checks:
+  - in: {}
+    out: {p2: 50.000000000000014, out: 25.00000000000001, minus: 25.0, direct: 100.0, say: less}
+  - in: {a: 90, b: 180}
+    out: {p2: 50.000000000000014, out: 25.00000000000001, minus: 25.0, say: more}
+  - in: {a: 60, b: 120}
+    out: {p2: 75.00000000000001, out: 56.25000000000002, minus: 18.74999999999999, direct: 25.00000000000001, say: more}
+  - in: {n: 2, a: 60}
+    out: {p2: 75.00000000000001, out: 75.00000000000001, minus: 24.99999999999999, say: two}
+  - in: {a: 0, b: 0}
+    out: {p2: 100.0, out: 100.0, minus: 0.0, direct: 100.0, say: same}
+  - in: {a: 30, b: 150}
+    out: {p2: 93.30127018922194, out: 23.325317547305495, minus: 69.97595264191645, direct: 6.698729810778066, say: more}
