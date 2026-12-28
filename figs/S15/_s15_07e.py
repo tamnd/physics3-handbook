@@ -17,7 +17,7 @@ real contact lasts a few ms, and the windows below keep two frames clear of it).
 of each car at frames 108 and 118 (before) and 124 and 134 (after), ten frame steps or 0.0417 s apart. Each reading
 is the true position plus a Gaussian scatter of 0.4 mm, rounded to the whole mm, with the seed LAB_SEED; every
 reading lies within 1 mm of the true position (asserted). The reading uncertainty is 1 mm, so a difference of two
-marks is uncertain by sqrt(2) x 1 mm (as in S14 sec:cen-track-lab... the ch4 lab of S15) and a speed by
+marks is uncertain by sqrt(2) x 1 mm (as in the lab of S15 Chapter 4, sec:cen-track-lab) and a speed by
 sqrt(2) x 1 mm / 0.0417 s = 0.034 m/s. The uncertainties of a sum add (the rule of both readings, S14
 sec:msr-how-sure), so dp = (m1 + m2) dv after the hit and dK = (m1 |v1| + m2 |v2|) dv (from dK = m v dv).
 
@@ -28,8 +28,8 @@ of dv; the speed from a window is the speed at its middle, off from the speed at
 In momentum the bias is under a quarter of the combined uncertainty. During the contact of 10 ms friction gives an
 impulse of 0.0006 kg m/s, 0.5 % of the momentum.
 
-BALL (step 7): phyphox, experiment "(In)elastic collision" (staacks2018), takes e from the times of the clicks of
-the bounces, with no air drag. The model: a ball dropped from 1.00 m, its e changes from drop to drop by a Gaussian
+BALL (step 9): phyphox, experiment "Inelastic Collision" (staacks2018, phyphox-inelastic-collision), times the
+clicks of the bounces; e is the ratio of the first two times between clicks, with no air drag. The model: a ball dropped from 1.00 m, its e changes from drop to drop by a Gaussian
 0.01 (spin, the spot of the floor), the app finds each click to a Gaussian 0.5 ms, and the app value
 e = (t2 - t1) / (t1 - t0) is rounded to 0.01. Five drops of a tennis ball (true e 0.75, as in W2's ex:mom-tennis-e)
 and five of a rubber bouncy ball (true e 0.85), seeds BALL_SEED and BALL_SEED + 100.
