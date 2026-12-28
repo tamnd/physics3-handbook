@@ -77,7 +77,7 @@ title: Solutions
 :::
 
 ::: answer exr:rot-earth-orbit
-(a) \qty{1.99e-7}{rad/s}; (b) about \qty{30}{km/s}; (c) about 64 times as fast as the ground at the equator. (d) The line turns \qty{0.0172}{rad}, or about \qty{1}{°}. The extra spin takes \qty{236}{s}, about 4 min: the gap between the solar and the sidereal day.
+(a) \qty{1.99e-7}{rad/s}; (b) about \qty{30}{km/s}; (c) about 64 times as fast as the ground at the equator. (d) The line turns \qty{0.0172}{rad}, or about \qty{1}{°}. The extra spin takes \qty{236}{s}, about 4 min: the gap between the solar day and the sidereal day (one spin against the stars).
 :::
 
 ::: solution exr:rot-earth-orbit
