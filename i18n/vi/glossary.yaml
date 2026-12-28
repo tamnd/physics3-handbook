@@ -6287,6 +6287,31 @@ entries:
     vi: độ phân giải của máy dò
     home: F6
     source: translation of the English term
+  # F6, chapter 2
+  - en: likelihood function
+    vi: hàm hợp lí
+    home: F6
+    source: translation of the English term
+  - en: maximum-likelihood estimate
+    vi: ước lượng hợp lí cực đại
+    home: F6
+    source: translation of the English term
+  - en: score
+    vi: hàm điểm
+    home: F6
+    source: translation of the English term
+  - en: Neyman's chi-square
+    vi: khi bình phương Neyman
+    home: F6
+    source: translation of the English term
+  - en: Pearson's chi-square
+    vi: khi bình phương Pearson
+    home: F6
+    source: translation of the English term
+  - en: Poisson likelihood
+    vi: hàm hợp lí Poisson
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
