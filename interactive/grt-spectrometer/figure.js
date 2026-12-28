@@ -1,17 +1,19 @@
-/* E3, chapter 12, fig:grt-spectrometer. A phone spectrometer: a slit, a grating lit square on and a camera turned
-   by theta_c, computed, not simulated. First order, sin(theta) = lambda / d (eq:grt-equation with theta_i = 0).
+/* E3, chapter 12, fig:grt-spectrometer. A phone spectrometer: a slit in the focal plane of a collimator of focal
+   length f_c = 333 mm (a lens of reading glasses, +3 dioptres), a grating lit square on by its parallel light and a
+   camera turned by theta_c, computed, not simulated. First order, sin(theta) = lambda / d (eq:grt-equation with
+   theta_i = 0).
    The camera has the focal length f = 3014 pixels and a row of 4032 pixels with its axis at x0 = 2016 (the phone of
-   Chapter 4, f = 4.25 mm, pixels 1.41 micrometres apart, f/1.8 so a pupil D = 2.36 mm). A direction theta lands at
-   x = x0 + f tan(psi), psi = theta - theta_c, if |psi| < atan(2016 / 3014) = 33.77 degrees.
-   Each line on the row is the image of the slit, a rectangle of angular width (w / L) / cos(theta)
-   (eq:grt-slit-angle with theta_i = 0), so s = f (w / L) / (cos(theta) cos^2 psi) pixels, convolved with the blur of
-   the pupil, sinc^2 with its first zero at b = f lambda / (D cos^2 psi) pixels (the angle lambda / D taken to pixels
-   like any other angle; the factor 1 / cos^2 psi is 1.002 at the D lines with theta_c = 50 degrees), and with the
-   pixel, a box of 1 pixel. L = 297 mm. A pixel reads weight x (rectangle of height 1 * box * blur) at its centre,
-   so a slit wider than a pixel and the blur gives the full weight, and a narrower slit gives less light. The blur is
-   summed on 121 points over +- 6 b and normalised to 1.
+   Chapter 4, f = 4.25 mm, pixels 1.41 micrometres apart, f/1.8 so a pupil D = 2.36 mm). A direction theta lands at x
+   = x0 + f tan(psi), psi = theta - theta_c, if |psi| < atan(2016 / 3014) = 33.77 degrees.
+   Each line on the row is the image of the slit, a rectangle of angular width (w / f_c) / cos(theta)
+   (eq:grt-slit-angle with theta_i = 0 and Delta theta_i = w / f_c), so s = f (w / f_c) / (cos(theta) cos^2 psi)
+   pixels, convolved with the blur of the pupil, sinc^2 with its first zero at b = f lambda / (D cos^2 psi) pixels
+   (the angle lambda / D taken to pixels like any other angle; the factor 1 / cos^2 psi is 1.002 at the D lines with
+   theta_c = 50 degrees), and with the pixel, a box of 1 pixel. A pixel reads weight x (rectangle of height 1 * box *
+   blur) at its centre, so a slit wider than a pixel and the blur gives the full weight, and a narrower slit gives
+   less light. The blur is summed on 121 points over +- 6 b and normalised to 1.
    The step in wavelength from one pixel to the next is d cos(theta) cos^2(psi) / f (eq:grt-pixel with the factor
-   cos^2 psi of a pixel off the axis), the slit width in nanometres is d w / L (eq:grt-slit-width with m = 1 and
+   cos^2 psi of a pixel off the axis), the slit width in nanometres is d w / f_c (eq:grt-slit-width with m = 1 and
    theta_i = 0), the same at every angle of the camera.
    Gratings: a DVD (d = 740 nm), 1000 and 600 lines per millimetre, a CD (d = 1600 nm). Lamps, air wavelengths from
    the NIST Atomic Spectra Database (Kramida et al., read 22 December 2026): mercury from data/Q1/nist-hg-lines,
@@ -19,23 +21,22 @@
    the relative intensities of NIST over the strongest line of the lamp, a rough guide only (NIST says they are not
    calibrated, and a lamp differs). The inset zooms on a pair: the D lines of sodium (D2 588.995 nm, D1 589.592 nm)
    and the yellow lines of mercury (576.961 and 579.067 nm); for helium on the line 587.562 nm and for hydrogen on
-   H-alpha, 656.279 nm. The pair is split when the light along the row between and around its two lines has two
-   tops, on a grid of 400 steps refined by golden sections (two tops whose dip is less than 0.5 percent count as
-   one).
-   (a) Top view: the grating, the light from the slit along its normal, the zero order dashed, the first order of
-   400 to 700 nm in colour (every 5 nm, faint) with the lines of the lamp drawn bright, and the camera with its field
-   shaded. The camera may be dragged around the grating (touch-action: none on its handle only; a mouse or a pen may
-   also press anywhere on the top view). (b) The row: a strip of colour (each line as wide as its slit image and a
-   pixel, as bright as its top pixel), the brightness of each pixel under it, the wavelengths on top and the pixels
-   below. (c) The inset: the light of the row around the pair (solid), each line by itself (dashed), and the
-   pixels (dots).
+   H-alpha, 656.279 nm. The pair is split when the light along the row between and around its two lines has two tops,
+   on a grid of 400 steps refined by golden sections (two tops whose dip is less than 0.5 percent count as one).
+   (a) Top view: the grating, the parallel light from the collimator (a small lens) along its normal, the zero order
+   dashed, the first order of 400 to 700 nm in colour (every 5 nm, faint) with the lines of the lamp drawn bright,
+   and the camera with its field shaded. The camera may be dragged around the grating (touch-action: none on its
+   handle only; a mouse or a pen may also press anywhere on the top view). (b) The row: a strip of colour (each line
+   as wide as its slit image and a pixel, as bright as its top pixel), the brightness of each pixel under it, the
+   wavelengths on top and the pixels below. (c) The inset: the light of the row around the pair (solid), each line by
+   itself (dashed), and the pixels (dots).
    At the start values, a DVD, sodium, theta_c = 50 degrees and w = 0.10 mm, the numbers are those of
-   ex:grt-phone-dispersion: D lines at 52.75 and 52.82 degrees, 4.0 pixels apart, 0.148 nm per pixel, the slit
-   0.25 nm or 1.7 pixels, the pupil 0.75 pixels. */
+   ex:grt-phone-dispersion: D lines at 52.75 and 52.82 degrees, 4.0 pixels apart, 0.148 nm per pixel, the slit 0.222
+   nm or 1.5 pixels, the pupil 0.75 pixels. */
 phbFigure("grt-spectrometer", (function () {
   "use strict";
   var W = 400, H = 296;
-  var F = 3014, NX = 4032, X0 = 2016, LT = 297, DP = 2.36, HALF = Math.atan(X0 / F);
+  var F = 3014, NX = 4032, X0 = 2016, FC = 333, DP = 2.36, HALF = Math.atan(X0 / F);
   var GX = 30, GY = 156, RF = 112, RC = 126;                // (a): the grating and the radii of the fan and camera
   var IX0 = 192, IX1 = 390, IT = 38, IB = 148;              // (c): the inset
   var SX0 = 20, SX1 = 388, ST = 198, SB = 211, PB = 260, PH = 42;   // (b): the strip and the plot under it
@@ -88,7 +89,7 @@ phbFigure("grt-spectrometer", (function () {
     if (lam >= d) return null;
     var th = Math.asin(lam / d), psi = th - rad(v.tc), c2 = Math.cos(psi) * Math.cos(psi);
     var o = { lam: lam, wt: wt, th: th, psi: psi, on: Math.abs(psi) < HALF, xc: X0 + F * Math.tan(psi),
-      s: F * (v.w / LT) / (Math.cos(th) * c2), b: F * lam * 1e-6 / (DP * c2) };
+      s: F * (v.w / FC) / (Math.cos(th) * c2), b: F * lam * 1e-6 / (DP * c2) };
     return o;
   }
   var BT = [], BW = [];                                     // the blur, on 121 points over +- 6 (in units of b)
@@ -156,7 +157,7 @@ phbFigure("grt-spectrometer", (function () {
     else if (sep < 3) say = "close";
     else say = split === "two" ? "split" : "merged";
     return { tc: v.tc, w: v.w, g: v.g, lamp: v.lamp, d: d, th: deg(K.th), thA: deg(key[0].th),
-      thB: pair ? deg(key[1].th) : null, k: d * Math.cos(K.th) * c2 / F, sn: d * v.w / LT, sp: K.s, pu: K.b,
+      thB: pair ? deg(key[1].th) : null, k: d * Math.cos(K.th) * c2 / F, sn: d * v.w / FC, sp: K.s, pu: K.b,
       sep: sep, split: split, seen: on ? 1 : 0, lo: v.tc - deg(HALF), hi: v.tc + deg(HALF), say: say };
   }
 
@@ -204,7 +205,8 @@ phbFigure("grt-spectrometer", (function () {
     var z = dir(0, RF);
     out.push(ln("alt", GX, GY, z[0], z[1]), tx("num", GX + 5, z[1] + 4, "0"));
     out.push(ln("axis", GX - 12, GY, GX + 14, GY, ' style="stroke-width:2.6"'));
-    out.push(ln("line", GX, GY + 20, GX, GY + 7), '<polygon class="fill-ink head" points="' + f(GX) + "," + f(GY + 2) +
+    out.push('<ellipse class="body" cx="' + f(GX) + '" cy="' + f(GY + 15) + '" rx="7" ry="2"/>');   // the collimator
+    out.push(ln("line", GX, GY + 24, GX, GY + 7), '<polygon class="fill-ink head" points="' + f(GX) + "," + f(GY + 2) +
       " " + f(GX - 3) + "," + f(GY + 8) + " " + f(GX + 3) + "," + f(GY + 8) + '"/>');
     // the camera: its axis, its body square to the axis, and the handle
     var c = dir(tc, RC), ca = dir(tc, RC - 9);

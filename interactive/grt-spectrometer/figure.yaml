@@ -1,8 +1,8 @@
-# E3, chapter 12, fig:grt-spectrometer. A phone spectrometer, computed, not simulated: a slit L = 297 mm from a
-# grating lit square on, the first order sin(theta) = lambda / d, and the camera of Chapter 4 (f = 3014 pixels, a row
-# of 4032 pixels, a pupil of 2.36 mm) turned by theta_c. A direction theta lands at pixel x = 2016 + f tan(theta -
-# theta_c) if the camera sees it, within 33.8 degrees of its axis. Each line is the slit image, f (w / L) /
-# (cos(theta) cos^2 psi) pixels wide, blurred by the pupil (sinc^2, first zero f lambda / (D cos^2 psi) pixels) and by
+# E3, chapter 12, fig:grt-spectrometer. A phone spectrometer, computed, not simulated: a slit in the focal plane of a
+# collimator of focal length f_c = 333 mm, a grating lit square on by its parallel light, the first order sin(theta) =
+# lambda / d, and the camera of Chapter 4 (f = 3014 pixels, a row of 4032 pixels, a pupil of 2.36 mm) turned by
+# theta_c. A direction theta lands at pixel x = 2016 + f tan(theta - theta_c) if the camera sees it, within 33.8
+# degrees of its axis. Each line is the slit image, f (w / f_c) / (cos(theta) cos^2 psi) pixels wide, blurred by the pupil (sinc^2, first zero f lambda / (D cos^2 psi) pixels) and by
 # the pixel. The reader turns the camera (by its slider or by dragging it in the top view), sets the slit width and
 # picks the grating and the lamp (lines of the NIST Atomic Spectra Database, air wavelengths). The readout is for the
 # lines of the inset (the D lines of sodium, the yellow pair of mercury, the line 587.56 nm of helium, H-alpha of
@@ -59,8 +59,8 @@ readout:
     digits: 4
   - key: sn
     label:
-      en: "width of the slit in wavelength, <var>dw</var>/<var>L</var>"
-      vi: "độ rộng khe tính theo bước sóng, <var>dw</var>/<var>L</var>"
+      en: "width of the slit in wavelength, <var>dw</var>/<var>f</var><sub>c</sub>"
+      vi: "độ rộng khe tính theo bước sóng, <var>dw</var>/<var>f</var><sub>c</sub>"
     unit: "nm"
     digits: 3
   - key: sp
@@ -80,8 +80,8 @@ say:
     en: "The two lines stand {sep} pixels apart. The slit is {sn} nm wide at any angle of the camera, and only its width in pixels changes. A steeper order spreads each nm over more pixels."
     vi: "Hai vạch cách nhau {sep} điểm ảnh. Khe rộng {sn} nm ở mọi góc của máy ảnh, chỉ độ rộng tính bằng điểm ảnh thay đổi. Bậc dốc hơn trải mỗi nm ra nhiều điểm ảnh hơn."
   merged:
-    en: "The slit image, {sp} pixels wide, is wider than the step of {sep} pixels between the two lines, so they merge into one. On a DVD the D lines merge for a slit wider than about 0.24 mm."
-    vi: "Ảnh của khe rộng {sp} điểm ảnh, lớn hơn khoảng cách {sep} điểm ảnh giữa hai vạch, nên chúng nhập làm một. Trên đĩa DVD, hai vạch D nhập lại khi khe rộng hơn khoảng 0,24 mm."
+    en: "The slit image, {sp} pixels wide, is wider than the step of {sep} pixels between the two lines, so they merge into one. On a DVD the D lines merge for a slit wider than about 0.26 mm."
+    vi: "Ảnh của khe rộng {sp} điểm ảnh, lớn hơn khoảng cách {sep} điểm ảnh giữa hai vạch, nên chúng nhập làm một. Trên đĩa DVD, hai vạch D nhập lại khi khe rộng hơn khoảng 0,26 mm."
   close:
     en: "With this grating the two lines lie only {sep} pixels apart, and the pupil alone blurs each over about {pu} pixels. A DVD spreads them further apart."
     vi: "Với cách tử này, hai vạch chỉ cách nhau {sep} điểm ảnh, và riêng con ngươi đã làm mỗi vạch nhòe ra khoảng {pu} điểm ảnh. Đĩa DVD trải chúng ra xa nhau hơn."
@@ -93,30 +93,31 @@ say:
     vi: "Các vạch của khung phóng to đi ra ở góc θ = {th}°, ngoài trường nhìn của máy ảnh, vốn chỉ rộng 33,8° về mỗi phía của trục. Hãy quay máy ảnh về phía chúng."
 # The values come from the formulas above, computed with Python and numpy apart from the JS
 # (~/.cache/physics3/e3/work/mov12/ref12b.py). DVD, sodium, theta_c = 50 degrees, w = 0.1 mm: D2 at 52.744 and D1 at
-# 52.821 degrees, 4.03 pixels apart, 0.1482 nm per pixel, the slit 0.249 nm or 1.68 pixels, the pupil 0.754 pixels
-# (ex:grt-phone-dispersion: 52.75, 52.82, 4.0, 0.148, 0.25, 1.7, 0.75). w = 0.3 mm: the slit 0.75 nm or 5.0 pixels,
-# one line. The D lines merge between w = 0.23 mm (3.87 pixels) and 0.24 mm (4.04 pixels, a little over their distance of
-# 4.03). 1000 lines per mm at theta_c = 36.1 degrees: 0.268 nm per pixel, the D lines 2.23 pixels apart. Mercury on
+# 52.821 degrees, 4.03 pixels apart, 0.1482 nm per pixel, the slit 0.222 nm or 1.50 pixels, the pupil 0.754 pixels
+# (ex:grt-phone-dispersion: 52.75, 52.82, 4.0, 0.1485 without the factor cos^2 psi, 0.222, 1.5, 0.75). w = 0.3 mm:
+# the slit 0.667 nm or 4.50 pixels, one line. The D lines merge between w = 0.25 mm (the slit 3.75 pixels or 0.556 nm)
+# and 0.26 mm (3.90 pixels or 0.578 nm), a little below their distance of 4.03 pixels or 0.597 nm, where the blur
+# fills the dip. 1000 lines per mm at theta_c = 36.1 degrees: 0.268 nm per pixel, the D lines 2.23 pixels apart. Mercury on
 # a DVD: the yellow lines 576.961 and 579.067 nm 13.7 pixels apart. Hydrogen with theta_c = 20 degrees: H-alpha at
 # 62.48 degrees, off the sensor.
 checks:
   - in: {}
-    out: {th: 52.78228228246732, thA: 52.74406678474741, thB: 52.820531368945126, k: 0.14815228444948297, sn: 0.24915824915824916, sp: 1.681771226708335, pu: 0.7543755213093237, sep: 4.031860753082128, split: "two", seen: 1, say: split}
+    out: {th: 52.78228228246732, thA: 52.74406678474741, thB: 52.820531368945126, k: 0.14815228444948297, sn: 0.2222222222222222, sp: 1.499958121118245, pu: 0.7543755213093237, sep: 4.031860753082128, split: "two", seen: 1, say: split}
   - in: {w: 0.3}
-    out: {sn: 0.7474747474747475, sp: 5.0453136801250045, sep: 4.031860753082128, split: "one", say: merged}
-  - in: {w: 0.23}
+    out: {sn: 0.6666666666666666, sp: 4.499874363354734, sep: 4.031860753082128, split: "one", say: merged}
+  - in: {w: 0.25}
     out: {split: "two", say: split}
-  - in: {w: 0.24}
+  - in: {w: 0.26}
     out: {split: "one", say: merged}
   - in: {tc: 36.1, g: 1}
-    out: {th: 36.10690723653133, k: 0.2680553537809778, sn: 0.3367003367003367, sp: 1.256085103136747, pu: 0.7525980580279664, sep: 2.2283795272524003, say: close}
+    out: {th: 36.10690723653133, k: 0.2680553537809778, sn: 0.3003003003003003, sp: 1.1202921190138557, pu: 0.7525980580279664, sep: 2.2283795272524003, say: close}
   - in: {lamp: 0}
-    out: {th: 51.36140098848625, thA: 51.23101380689846, thB: 51.49216041396492, k: 0.15321817550491174, sp: 1.6261664018461166, pu: 0.7386093828600945, sep: 13.745199297164163, split: "two", say: split}
+    out: {th: 51.36140098848625, thA: 51.23101380689846, thB: 51.49216041396492, k: 0.15321817550491174, sp: 1.4503646286735636, pu: 0.7386093828600945, sep: 13.745199297164163, split: "two", say: split}
   - in: {tc: 20, lamp: 3}
     out: {th: 62.481725532254565, thB: null, sep: null, split: null, seen: 0, say: away}
   - in: {lamp: 2}
-    out: {th: 52.561172375540345, thB: null, sep: null, sn: 0.24915824915824916, say: single}
+    out: {th: 52.561172375540345, thB: null, sep: null, sn: 0.2222222222222222, say: single}
   - in: {tc: 75}
-    out: {th: 52.78228228246732, sn: 0.24915824915824916, sp: 1.957724178380894, sep: 4.693426560017315, say: split}
+    out: {th: 52.78228228246732, sn: 0.2222222222222222, sp: 1.7460783212586355, sep: 4.693426560017315, say: split}
   - in: {tc: 30, g: 3}
-    out: {th: 21.611342005289675, k: 0.4830347156598691, sn: 0.5387205387205387, sep: 1.2366171492049034, say: close}
+    out: {th: 21.611342005289675, k: 0.4830347156598691, sn: 0.4804804804804805, sep: 1.2366171492049034, say: close}
