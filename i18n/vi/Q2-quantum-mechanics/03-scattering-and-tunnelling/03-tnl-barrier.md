@@ -1,7 +1,7 @@
 ---
 title: Rào vuông
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/03-tnl-barrier.md
-source_hash: "fb852909"
+source_hash: "50d37834"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Vì thế hiệu ứng đường hầm là chuyện hằng ngày của electron,
 Số mũ còn giải thích vì sao những thay đổi nhỏ lại quan trọng đến thế. Nó chứa bề dày, căn bậc hai của khối lượng và căn bậc hai của phần năng lượng còn thiếu $U_0 - E$. Khi số mũ lớn, chỉ cần một trong các đại lượng ấy thêm bớt vài phần trăm là $T$ thay đổi nhiều lần. Ở Mục 6, số mũ của mẩu thori trong ngăn kéo lớn hơn của poloni 212 rất nhiều.
 
 ::: check chk:tnl-barrier
-1. Các electron ở dưới đỉnh của một rào dày $\qty{1.0}{eV}$. Rào phải dày thêm bao nhiêu để số hạt qua được giảm mười lần?
+1. Các electron gặp một rào dày. Năng lượng của chúng thấp hơn đỉnh rào $\qty{1.0}{eV}$. Rào phải dày thêm bao nhiêu để số hạt qua được giảm mười lần?
 2. Sau một rào, sóng có biên độ bằng 0,15 biên độ của sóng tới. Các electron đến với $\qty{0.80}{eV}$. Tìm $T$ và năng lượng của các electron ở sau rào.
 3. Với $E = U_0/2$ và $\kappa a = 0{,}5$, công thức gọn cho 1,47. Vì sao điều này không thể xảy ra? Tìm giá trị đúng.
 :::

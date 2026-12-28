@@ -61,7 +61,7 @@ A current of $\qty{1.0}{nA}$ is $6.2 \times 10^9$ electrons a second. Of these, 
 
 Behind the barrier the electrons still have $\qty{1.0}{eV}$. They are fewer, and none of them is slower. The state has one energy at all places, and nothing in the barrier takes energy away.
 
-How does $T$ change with the thickness? @tbl:tnl-width has the answer, and @fig:tnl-barrier-graphs shows it. Each $\qty{0.1}{nm}$ more makes $T$ almost three times smaller. In a barrier of twice the thickness, $T$ is not the half: it drops from 0.0235 to 0.000142. Of 10 000 electrons 235 pass the first barrier, and one or two pass the second.
+How does $T$ change with the thickness? @tbl:tnl-width has the answer, and @fig:tnl-barrier-graphs shows it. Each $\qty{0.1}{nm}$ more makes $T$ almost three times smaller. In a barrier of twice the thickness, $T$ is not half as large: it drops from 0.0235 to 0.000142. Of 10 000 electrons 235 pass the first barrier, and one or two pass the second.
 
 | $a$ in nm | $T$, exact | $T$, short form |
 | --- | --- | --- |

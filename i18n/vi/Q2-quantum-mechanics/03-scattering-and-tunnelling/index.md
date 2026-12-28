@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:tnl-opening {fig=q2-03-opening width=1}
-Chu kì bán rã của phân rã alpha theo năng lượng của phân rã, với 82 hạt nhân từ poloni trở đi có số proton và số nơtron đều chẵn. Mỗi ô lưới theo chiều đứng là một triệu lần. Khối lượng lấy từ AME2020 [@wang2021], chu kì bán rã lấy từ NUBASE2020 [@kondev2021].
+Chu kì bán rã của phân rã alpha theo năng lượng của phân rã, với 82 hạt nhân từ poloni trở đi có số proton và số neutron đều chẵn. Mỗi ô lưới theo chiều đứng là một triệu lần. Khối lượng lấy từ AME2020 [@wang2021], chu kì bán rã lấy từ NUBASE2020 [@kondev2021].
 :::
 
 Có một mẩu thori nằm trong ngăn kéo. Hạt nhân của nó phát ra hạt alpha, nhưng hiếm đến mức sau 14 tỉ năm mới hết một nửa. Một hạt nhân khác, poloni 212, cũng làm đúng việc ấy. Một mẫu poloni 212 mất đi một nửa chỉ sau $\qty{0.3}{\micro s}$.

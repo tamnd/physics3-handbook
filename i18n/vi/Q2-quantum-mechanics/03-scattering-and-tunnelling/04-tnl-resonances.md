@@ -1,7 +1,7 @@
 ---
 title: Khi rào trong suốt như thuỷ tinh
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/04-tnl-resonances.md
-source_hash: "b94a4569"
+source_hash: "9f6725fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Lớp phủ mỏng trên thấu kính cũng hoạt động như vậy (@sec:ifr-
 
 Lập luận này không cần đến một cái rào. Giếng cũng có hai mép. Hãy viết $-U_0$ thay cho $U_0$ trong @eq:tnl-over, và bạn có xác suất truyền qua một giếng sâu $U_0$. Các electron chậm gần như đều quay lại, dù giếng hút chúng vào. Ở một số năng lượng thì tất cả đi qua, @fig:tnl-clear (b).
 
-Năm 1921, Carl Ramsauer thấy một điều như vậy trong chất khí [@ramsauer1921]. Ông cho các electron chậm đi qua khí argon và đo xem chúng va vào nguyên tử thường xuyên đến mức nào. Người ta chờ đợi rằng electron càng chậm thì càng dễ bị hất khỏi đường đi. Dưới vài electronvôn, điều ngược lại xảy ra. Electron càng chậm thì đường đi càng thoáng, như thể các nguyên tử không có ở đó. Những phép đo về sau đặt chỗ thoáng nhất ở gần $\qty{0.25}{eV}$. Ở đó, một nguyên tử argon tán xạ yếu hơn mười lần so với ở $\qty{1}{eV}$ [@buckman1997]. Đó là **hiệu ứng Ramsauer-Townsend**. Sinh viên có thể thấy nó ngay trên bàn, với một chiếc đèn chứa đầy khí xenon, ở khoảng $\qty{1}{eV}$ [@kukolich1968].
+Năm 1921, Carl Ramsauer thấy một điều như vậy trong chất khí [@ramsauer1921]. Ông cho các electron chậm đi qua khí argon và đo xem chúng va vào nguyên tử thường xuyên đến mức nào. Người ta chờ đợi rằng electron càng chậm thì càng dễ bị hất khỏi đường đi. Dưới vài electronvôn, điều ngược lại xảy ra. Electron càng chậm thì đường đi càng thoáng, như thể các nguyên tử không có ở đó. Những phép đo về sau đặt chỗ thoáng nhất ở gần $\qty{0.25}{eV}$. Ở đó, một nguyên tử argon tán xạ yếu hơn nhiều lần so với ở $\qty{1}{eV}$ [@buckman1997]. Đó là **hiệu ứng Ramsauer-Townsend**. Sinh viên có thể thấy nó ngay trên bàn, với một chiếc đèn chứa đầy khí xenon, ở khoảng $\qty{1}{eV}$ [@kukolich1968].
 
 Đối với electron chậm, nguyên tử là một cái giếng nhỏ. Ở năng lượng trong suốt, sóng vừa khít với giếng đến mức nó rời đi như thể chưa từng có giếng nào. Một giếng vuông trên đường thẳng chỉ là một mô hình thô của nguyên tử tròn. Nó cho bạn biết vì sao có một khoảng trong suốt, nhưng không cho biết khoảng ấy nằm ở đâu. Năng lượng ấy phải lấy từ một phép tính trong ba chiều.
 
