@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-07-full-shell.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'Five areas on top of each other against theta from 0 to 180 degrees. The lowest one, for m equal to 0, is high at both ends and low between, with a small hill at 90 degrees. The two areas for 1 and minus 1 have hills at 45 and 135 degrees. The two areas for 2 and minus 2 are thickest at 90 degrees. The upper edge of the pile is a straight level line at 0.398.': 'Năm miền xếp chồng lên nhau, theo theta từ 0 đến 180 độ. Miền dưới cùng, của m bằng 0, cao ở hai đầu và thấp ở giữa, có một quả đồi nhỏ tại 90 độ. Hai miền của 1 và trừ 1 có đồi tại 45 và 135 độ. Hai miền của 2 và trừ 2 dày nhất tại 90 độ. Mép trên của cả chồng là một đường thẳng nằm ngang ở 0,398.'

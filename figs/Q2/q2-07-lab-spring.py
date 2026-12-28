@@ -19,7 +19,7 @@ def longer(l):
 
 assert near(longer(1), 0.0007, 4) and near(longer(14), 0.076, 3)
 ALT = ("The extension of the bond in picometres from 0 to 0.08 against l from 0 to 14. Fifteen dots rise faster and faster, from 0 at 0 and "
-       "0.0007 at 1 to 0.022 at 7 and 0.076 at 14.")
+       "0.0007 at 1 to 0.020 at 7 and 0.076 at 14.")
 
 
 @figure("q2-07-lab-spring", size=(WIDE, 2.4), alt=ALT)
