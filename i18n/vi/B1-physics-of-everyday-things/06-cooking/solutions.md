@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/06-cooking/solutions.md
-source_hash: "5080ca91"
+source_hash: "547b0430"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cok-surface
-1. $\mathrm{Bi} = \qty{40}{W/(m^2 K)} \times \qty{0.0243}{m}/\qty{0.6}{W/(m K)} = 1{,}6$. Không bước nào nhỏ, nên cả hai cùng quyết định tốc độ, bên trong nhiều hơn một chút. Mô hình của @sec:cok-egg, với bề mặt giữ ở nhiệt độ của không khí, sẽ cho thời gian quá ngắn.
+1. $\mathrm{Bi} = \qty{40}{W/(m^2 K)} \times \qty{0.0243}{m}/\qty{0.6}{W/(m K)} = 1{,}6$. Không bước nào nhỏ, nên cả hai cùng quyết định tốc độ. Tỉ số $\pi^2/(3\,\mathrm{Bi}) = 2{,}1$ của @exr:cok-two-times cho thấy bước ở bề mặt chậm hơn. Mô hình của @sec:cok-egg, với bề mặt giữ ở nhiệt độ của không khí, sẽ cho thời gian quá ngắn.
 2. Theo @eq:cok-lumped-tau cho hình cầu, $\tau = \rho c_p R/(3h)$ tăng tỉ lệ với $R$, nên $\tau = 2 \times \qty{610}{s} = \qty{1220}{s}$.
 3. Cả hai đều có $h$ lớn, 1500 và $\qty{10000}{W/(m^2 K)}$, nên cả hai đều có số Biot lớn. Trong cả hai, bề mặt sớm gần tới $\qty{100}{°C}$, và sự dẫn nhiệt bên trong quyết định thời gian.
 :::

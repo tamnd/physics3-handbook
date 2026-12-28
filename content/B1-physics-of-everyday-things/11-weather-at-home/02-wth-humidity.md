@@ -92,7 +92,7 @@ The heat index of the US National Weather Service against the temperature of the
 At 13:00 on 5 July the air was at $\qty{34}{°C}$ with the dew point $\qty{24}{°C}$, so $\varphi = 56\,\%$ and the heat index was $\qty{41}{°C}$. At $\qty{35}{°C}$ and $60\,\%$ it is $\qty{45}{°C}$, ten degrees above the air. The index assumes shade and a light wind. In full sun the body takes in much more heat, and the real strain is higher than the number says.
 
 ::: check chk:wth-humidity
-1. Air at $\qty{25}{°C}$ holds water vapour at $\qty{15.8}{hPa}$, and $p_\mathrm{s}(25) = \qty{31.7}{hPa}$. What is its relative humidity?
+1. Air at $\qty{25}{°C}$ holds water vapour at $\qty{15.8}{hPa}$, and $p_\mathrm{s}(25) = \qty{31.6}{hPa}$. What is its relative humidity?
 2. On 5 July 2024 the relative humidity fell from $94\,\%$ to $53\,\%$ between dawn and the early afternoon. Did the air lose water? What happened?
 3. A can from the fridge, at $\qty{8}{°C}$, fogs at once in Hanoi in July. In the cold surge of January 2024, with the dew point $\qty{4}{°C}$, it stays dry. Why?
 :::

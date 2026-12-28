@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-04-fork.py in Vietnamese.
+'$\Omega\;(\mathrm{rad/s})$': '$\Omega\;(\mathrm{rad/s})$'
+'(a)~the fork': '(a)~chỗ rẽ nhánh'
+'$\text{slope } g/R$': '$\text{hệ số góc } g/R$'
+'(b)~a straight line': '(b)~một đường thẳng'
+'Two graphs. (a) The angle of rest of the bead against the rate of the hoop from 0 to 20 radians per second. It is zero up to 9.04, then rises steeply and bends over towards 90 degrees, passing 35, 55, 69 and 78 degrees at 10, 12, 15 and 20. A shaded band around the curve, widest near the fork, shows where friction can hold the bead. (b) The cosine of the angle against one over the rate squared: a straight line from the origin up to the value 1 at 0.0122 seconds squared, then level at 1.': 'Hai đồ thị. (a) Góc nằm yên của hạt cườm theo tốc độ góc của vòng từ 0 đến 20 radian trên giây. Nó bằng không đến 9,04, rồi tăng vọt và uốn dần về phía 90 độ, đi qua 35, 55, 69 và 78 độ ở 10, 12, 15 và 20. Một dải tô màu quanh đường cong, rộng nhất gần chỗ rẽ nhánh, cho biết nơi ma sát có thể giữ hạt cườm. (b) Côsin của góc theo nghịch đảo bình phương tốc độ góc: một đường thẳng từ gốc lên đến giá trị 1 ở 0,0122 giây bình phương, rồi nằm ngang ở 1.'

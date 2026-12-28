@@ -18,7 +18,7 @@ title: Solutions
 :::
 
 ::: answer chk:wth-humidity
-1. By @eq:wth-rh, $\varphi = 15.8/31.7 = 0.498$, so $50\,\%$.
+1. By @eq:wth-rh, $\varphi = 15.8/31.6 = 0.500$, so $50\,\%$.
 2. No. The dew point stayed near $\qty{24}{°C}$ to $\qty{26}{°C}$ all day, so the vapour pressure hardly changed. The air warmed from $\qty{26}{°C}$ to $\qty{35}{°C}$, and the saturation pressure nearly doubled. The same vapour was a smaller fraction of it.
 3. In July the dew point in Hanoi is near $\qty{25}{°C}$, far above the $\qty{8}{°C}$ of the can. The air next to the can cools below its dew point, and water forms. In the cold surge the dew point of $\qty{4}{°C}$ is below the temperature of the can, so the air next to it does not reach saturation.
 :::
@@ -294,16 +294,16 @@ The difference grows by $6.0 - 4.5 = \qty{1.5}{K}$ for each kilometre. For (b), 
 :::
 
 ::: answer exr:wth-surge-depth
-(a) About $\qty{5.5}{km}$. (b) Nearly four times deeper. (c) The rise of the whole high, and the cooling of the air above the layer.
+(a) About $\qty{4.4}{km}$. (b) About three times deeper. (c) The rise of the whole high, and the cooling of the air above the layer.
 :::
 
 ::: solution exr:wth-surge-depth
-(a) At $T = \qty{284.15}{K}$ the scale height is $H = \qty{8318}{m}$. Then
-$$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{21}{1011} \times \frac{284.15}{9} \times \qty{8318}{m} = \qty{5.5}{km} . $$
+(a) Without the tide the rise is $\Delta p = 21 - 4 = \qty{17}{hPa}$. At $T = \qty{284.15}{K}$ the scale height is $H = \qty{8318}{m}$. Then
+$$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{17}{1011} \times \frac{284.15}{9} \times \qty{8318}{m} = \qty{4.4}{km} . $$
 
-(b) The front of 19 March was $\qty{1.5}{km}$ deep, so this is $5.5/1.5 = 3.7$ times deeper.
+(b) The front of 19 March was $\qty{1.5}{km}$ deep, so this is $4.4/1.5 = 2.9$ times deeper.
 
-(c) The model puts all of the rise into one cold layer at the ground. Over three days, though, the whole high over China moved south, and the pressure rose over a region thousands of kilometres across. The air above the layer also cooled. Both add weight that the model puts into the layer, so its depth comes out too large. Over three days the tide also does not cancel exactly.
+(c) The model puts all of the rise into one cold layer at the ground. Over three days, though, the whole high over China moved south, and the pressure rose over a region thousands of kilometres across. The air above the layer also cooled. Both add weight that the model puts into the layer, so its depth comes out too large.
 :::
 
 ::: answer exr:wth-front-slope

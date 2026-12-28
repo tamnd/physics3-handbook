@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.74pt" height="149.3pt" viewBox="0 0 370.74 149.3">
 <!-- figure r1-04-add from figs/R1/r1-04-add.py, function add_fig; fig:lrt-add -->
-<metadata id="m3-figure">{"name": "r1-04-add", "source": "figs/R1/r1-04-add.py", "function": "add_fig", "labels": ["fig:lrt-add"], "sha256": "cb05a89f0e23a7c97e78107c2a76f9be063272d5746a6f3626c15f99cb18ec8c", "alt": "Two graphs side by side. The first shows the sum of two equal speeds against one of them, from 0 to c. The Galilean sum, dashed, is a straight line that crosses the dashed line of the speed of light at 0.5 c and goes on to 2 c. The relativistic sum bends below it and nears c without reaching it; a dot marks 0.882 c for two speeds of 0.6 c. The second graph shows the speed u for the Earth of a body that moves at u prime in a rocket at 0.6 c, for u prime from minus c to c. The curve runs from minus c to c and passes 0.6 c at u prime equal to 0 and 0.882 c at u prime equal to 0.6 c. The dashed Galilean line lies 0.6 c above the diagonal and passes c at u prime equal to 0.4 c."}</metadata>
+<metadata id="m3-figure">{"name": "r1-04-add", "source": "figs/R1/r1-04-add.py", "function": "add_fig", "labels": ["fig:lrt-add"], "sha256": "03721dafee5866b1d22f562de1e162f431571eefd1c6b35421c80dc3bd90fc20", "alt": "Two graphs side by side. The first shows the sum of two equal speeds against one of them, from 0 to c. The Galilean sum, dashed, is a straight line that crosses the dashed line of the speed of light at 0.5 c and goes on to 2 c. The relativistic sum bends below it and nears c without reaching it; a dot marks 0.882 c for two speeds of 0.6 c. The second graph shows the speed u for the Earth of a body that moves at u prime in a rocket at 0.6 c, for u prime from minus c to c. The curve runs from minus c to c and passes 0.6 c at u prime equal to 0 and 0.882 c at u prime equal to 0.6 c. The dashed Galilean line lies 0.6 c above the diagonal and passes c at u prime equal to 0.4 c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,15 +123,6 @@
 </g>
 <g id="glyph-3-19">
 <path d="M 0.77 -1.09 C 0.77 -0.34 0.67 -0.31 0.17 -0.28 C 0.11 -0.22 0.11 -0.03 0.17 0.02 C 0.47 0.02 0.77 0 1.12 0 C 1.44 0 1.73 0.02 1.94 0.02 C 1.98 -0.03 1.98 -0.22 1.94 -0.28 C 1.56 -0.31 1.47 -0.34 1.47 -1.09 L 1.47 -1.86 C 1.64 -1.86 1.77 -1.84 1.86 -1.81 C 1.95 -1.75 2.03 -1.67 2.14 -1.53 L 2.8 -0.66 C 3.05 -0.3 3.16 -0.14 3.17 -0.03 C 3.17 0 3.17 0.02 3.2 0.02 C 3.38 0.02 3.58 0 3.75 0 C 4.03 0 4.31 0.02 4.48 0.02 C 4.55 -0.03 4.55 -0.22 4.48 -0.28 C 4.19 -0.31 3.97 -0.34 3.72 -0.66 L 2.55 -2.12 C 2.5 -2.17 2.48 -2.22 2.48 -2.25 C 2.48 -2.3 2.48 -2.31 2.52 -2.34 L 3.3 -3.16 C 3.56 -3.44 3.88 -3.52 4.23 -3.55 C 4.3 -3.61 4.3 -3.8 4.23 -3.84 C 4.03 -3.84 3.78 -3.83 3.47 -3.83 C 3.12 -3.83 2.8 -3.84 2.59 -3.84 C 2.53 -3.8 2.53 -3.61 2.59 -3.55 C 3.09 -3.52 2.88 -3.2 2.8 -3.09 C 2.59 -2.84 2.31 -2.53 2.08 -2.36 C 1.88 -2.22 1.64 -2.11 1.47 -2.09 L 1.47 -5.2 C 1.47 -5.78 1.5 -6.14 1.5 -6.14 C 1.5 -6.2 1.47 -6.23 1.39 -6.23 C 1.17 -6.14 0.5 -6.02 0.14 -5.98 C 0.12 -5.92 0.14 -5.77 0.2 -5.72 C 0.22 -5.72 0.25 -5.72 0.28 -5.72 C 0.67 -5.69 0.77 -5.69 0.77 -4.98 Z M 0.77 -1.09 "/>
-</g>
-<g id="glyph-3-20">
-<path d="M 2.03 0.09 C 2.72 0.09 3.77 -0.61 3.77 -2.7 C 3.77 -3.59 3.55 -4.34 3.16 -4.86 C 2.92 -5.17 2.55 -5.44 2.06 -5.44 C 1.19 -5.44 0.34 -4.39 0.34 -2.62 C 0.34 -1.67 0.64 -0.78 1.14 -0.28 C 1.39 -0.03 1.69 0.09 2.03 0.09 Z M 2.06 -5.12 C 2.22 -5.12 2.36 -5.08 2.47 -4.98 C 2.75 -4.75 2.98 -4.06 2.98 -2.88 C 2.98 -2.05 2.97 -1.48 2.84 -1.03 C 2.64 -0.3 2.2 -0.22 2.05 -0.22 C 1.22 -0.22 1.12 -1.75 1.12 -2.53 C 1.12 -4.72 1.67 -5.12 2.06 -5.12 Z M 2.06 -5.12 "/>
-</g>
-<g id="glyph-3-21">
-<path d="M 0.52 -0.39 C 0.52 -0.12 0.72 0.09 0.98 0.09 C 1.23 0.09 1.45 -0.12 1.45 -0.39 C 1.45 -0.64 1.23 -0.86 0.98 -0.86 C 0.72 -0.86 0.52 -0.64 0.52 -0.39 Z M 0.52 -0.39 "/>
-</g>
-<g id="glyph-3-22">
-<path d="M 1.28 -3.06 C 1.53 -3.88 2.09 -4.77 3.28 -5.22 C 3.28 -5.33 3.25 -5.41 3.17 -5.45 C 2.28 -5.19 1.72 -4.81 1.22 -4.23 C 0.67 -3.59 0.39 -2.78 0.39 -2.06 C 0.39 -0.27 1.42 0.09 2.11 0.09 C 3.28 0.09 3.75 -1.03 3.75 -1.8 C 3.75 -2.56 3.34 -3.25 2.12 -3.25 C 1.91 -3.25 1.55 -3.19 1.28 -3.06 Z M 1.2 -2.73 C 1.5 -2.94 1.8 -2.94 1.94 -2.94 C 2.81 -2.94 3.02 -2.09 3.02 -1.64 C 3.02 -0.66 2.64 -0.22 2.2 -0.22 C 1.64 -0.22 1.14 -0.52 1.14 -2.05 C 1.14 -2.25 1.16 -2.48 1.2 -2.73 Z M 1.2 -2.73 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -393,45 +384,45 @@
 <use xlink:href="#glyph-1-9" x="285.999" y="55.485"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="214.433" y="68.486"/>
-<use xlink:href="#glyph-3-1" x="220.546" y="68.486"/>
-<use xlink:href="#glyph-3-2" x="224.624" y="68.486"/>
-<use xlink:href="#glyph-3-3" x="226.981" y="68.486"/>
-<use xlink:href="#glyph-3-2" x="229.399" y="68.486"/>
-<use xlink:href="#glyph-3-4" x="231.755" y="68.486"/>
-<use xlink:href="#glyph-3-1" x="235.744" y="68.486"/>
-<use xlink:href="#glyph-3-5" x="239.823" y="68.486"/>
+<use xlink:href="#glyph-3-0" x="254.525" y="38.664"/>
+<use xlink:href="#glyph-3-1" x="260.638" y="38.664"/>
+<use xlink:href="#glyph-3-2" x="264.717" y="38.664"/>
+<use xlink:href="#glyph-3-3" x="267.073" y="38.664"/>
+<use xlink:href="#glyph-3-2" x="269.492" y="38.664"/>
+<use xlink:href="#glyph-3-4" x="271.848" y="38.664"/>
+<use xlink:href="#glyph-3-1" x="275.837" y="38.664"/>
+<use xlink:href="#glyph-3-5" x="279.915" y="38.664"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="250.434" y="141.228"/>
+<use xlink:href="#glyph-3-6" x="250.648" y="141.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-16" x="253.2" y="141.228"/>
-<use xlink:href="#glyph-3-7" x="257.6" y="141.228"/>
+<use xlink:href="#glyph-3-16" x="253.415" y="141.228"/>
+<use xlink:href="#glyph-3-7" x="257.814" y="141.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="262.491" y="141.228"/>
+<use xlink:href="#glyph-3-1" x="262.705" y="141.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-17" x="268.8" y="141.228"/>
+<use xlink:href="#glyph-3-17" x="269.015" y="141.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-10" x="272.058" y="141.228"/>
+<use xlink:href="#glyph-3-10" x="272.272" y="141.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-18" x="276.609" y="141.228"/>
-<use xlink:href="#glyph-3-19" x="280.429" y="141.228"/>
-<use xlink:href="#glyph-3-4" x="284.998" y="141.228"/>
-<use xlink:href="#glyph-3-8" x="288.988" y="141.228"/>
+<use xlink:href="#glyph-3-18" x="276.824" y="141.228"/>
+<use xlink:href="#glyph-3-19" x="280.643" y="141.228"/>
+<use xlink:href="#glyph-3-4" x="285.213" y="141.228"/>
+<use xlink:href="#glyph-3-8" x="289.202" y="141.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="294.039" y="141.228"/>
-<use xlink:href="#glyph-3-8" x="298.117" y="141.228"/>
+<use xlink:href="#glyph-3-1" x="294.253" y="141.228"/>
+<use xlink:href="#glyph-3-8" x="298.332" y="141.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-20" x="303.169" y="141.228"/>
-<use xlink:href="#glyph-3-21" x="307.319" y="141.228"/>
-<use xlink:href="#glyph-3-22" x="309.282" y="141.228"/>
-<use xlink:href="#glyph-3-18" x="313.432" y="141.228"/>
+<use xlink:href="#glyph-1-5" x="303.383" y="141.228"/>
+<use xlink:href="#glyph-1-6" x="307.533" y="141.228"/>
+<use xlink:href="#glyph-1-9" x="309.496" y="141.228"/>
+<use xlink:href="#glyph-1-4" x="313.646" y="141.228"/>
 </g>
 </svg>

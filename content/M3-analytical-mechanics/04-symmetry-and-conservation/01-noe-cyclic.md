@@ -62,9 +62,11 @@ The first term is the kinetic energy of the motion round the bowl, written with 
 
 The bowl does no work, so $\tfrac12 mR^2\dot\theta^2 + U_\mathrm{eff}(\theta)$ is the energy, and it stays fixed. The marble moves between the two angles where $U_\mathrm{eff}$ equals the energy, as in the energy diagrams of M1 (@fig:noe-bowl-ueff). For the marble of @ex:noe-bowl these are $60^\circ$, where it started, and $24.5^\circ$, which is \qty{0.0135}{m} above the bottom. There it moves level round the bowl at \qty{1.25}{m/s}. It swings from the top to the bottom and back in \qty{0.42}{s}, while it goes $215^\circ$ round the axis. So its path does not close.
 
-::: figure fig:noe-bowl-ueff {fig=m3-04-bowl-ueff width=0.75}
+::: figure fig:noe-bowl-ueff {fig=m3-04-bowl-ueff interactive=noe-bowl width=0.75}
 The effective potential @eq:noe-bowl-ueff of the marble of @ex:noe-bowl, per unit mass, against $\theta$. The level line is its energy. The marble moves between $24.5^\circ$ and $60^\circ$, where the line meets the curve. The dot marks the bottom of the curve, at $38^\circ$, where a marble with this $p_\phi$ could go round at one height.
 :::
+
+In the moving version of @fig:noe-bowl-ueff, you set the speed of the marble at the start. Below about \qty{1.49}{m/s} it sinks from the start, and above that speed it climbs. The figure gives the angle where it turns back and its speed there.
 
 ## A coordinate can hide a symmetry
 

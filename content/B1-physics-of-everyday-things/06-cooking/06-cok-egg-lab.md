@@ -19,7 +19,7 @@ Work with an adult in the kitchen. Boiling water burns, so lower the eggs with t
 2. Bring the pot of water to a full boil, with the lid off and the flame high.
 3. Lower one small, one medium and one large egg from the fridge into the water, and start the timer.
 4. After $\qty{4}{min}$ lift all three into the ice water, and leave them there for $\qty{2}{min}$.
-5. Repeat with the other eggs, for $\qty{5}{min}$ and for $\qty{6}{min}$.
+5. Keep the other eggs in the fridge until their turn. Bring the water back to a full boil, then repeat with three eggs for $\qty{5}{min}$ and with the last three for $\qty{6}{min}$.
 6. Peel each egg, cut it in half across its widest part, and measure the width $2a$ of the part that is still runny.
 
 *Method, part 2.*

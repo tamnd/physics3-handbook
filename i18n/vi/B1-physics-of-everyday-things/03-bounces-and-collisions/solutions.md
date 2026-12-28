@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/solutions.md
-source_hash: "c00a7352"
+source_hash: "5f321ddc"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Viết $F_0 = \qty{250}{N}$ và $X = \qty{8}{mm}$. (a) Công của lúc nén là
 :::
 
 ::: solution exr:bnc-tennis-drag
-(a) Diện tích là $A = \pi (\qty{0.0335}{m})^2 = \qty{3.526e-3}{m^2}$, và $v_t = \sqrt{2mg/(\rho C_\mathrm{D} A)} = \qty{22.06}{m/s}$. Khi đó $2gh_0/v_t^2 = 0{,}1024$, và theo @eq:bnc-fall-drag $v = \qty{22.06}{m/s} \times \sqrt{1 - \mathrm{e}^{-0{,}1024}} = \qty{6.882}{m/s}$. Khi không có không khí, tốc độ là $\sqrt{2gh_0} = \qty{7.059}{m/s}$. (b) Như trong @ex:bnc-pingpong-test, $v' = v_t\sqrt{\mathrm{e}^{2gh_1/v_t^2} - 1}$. Với $h_1 = \qty{1.3462}{m}$ giá trị này là $\qty{5.210}{m/s}$, nên $e = 5{,}210/6{,}882 = 0{,}757$. Với $h_1 = \qty{1.4732}{m}$ nó là $\qty{5.457}{m/s}$ và $e = 0{,}793$. Khi không có không khí, dải cho $0{,}728$ tới $0{,}762$. (c) Với quả bóng rổ, $v_t = \qty{20.91}{m/s}$, $2gh_0/v_t^2 = 0{,}0808$, và $v = \qty{5.825}{m/s}$ thay vì $\qty{5.943}{m/s}$. Dải cho $v' = \qty{4.559}{m/s}$ tới $\qty{4.671}{m/s}$, nên $e = 0{,}783$ tới $0{,}802$. Không khí làm tăng $e$ thêm $0{,}029$ tới $0{,}031$ với quả bóng quần vợt và thêm $0{,}024$ tới $0{,}026$ với quả bóng rổ. Với cả hai quả bóng, sự thay đổi lớn hơn độ rộng của dải trong quy định, nên một phép thử bỏ qua không khí là không chính xác.
+(a) Diện tích là $A = \pi (\qty{0.0335}{m})^2 = \qty{3.526e-3}{m^2}$, và $v_t = \sqrt{2mg/(\rho C_\mathrm{D} A)} = \qty{22.06}{m/s}$. Khi đó $2gh_0/v_t^2 = 0{,}1024$, và theo @eq:bnc-fall-drag $v = \qty{22.06}{m/s} \times \sqrt{1 - \mathrm{e}^{-0{,}1024}} = \qty{6.882}{m/s}$. Khi không có không khí, tốc độ là $\sqrt{2gh_0} = \qty{7.059}{m/s}$. (b) Như trong @ex:bnc-pingpong-test, $v' = v_t\sqrt{\mathrm{e}^{2gh_1/v_t^2} - 1}$. Với $h_1 = \qty{1.3462}{m}$ giá trị này là $\qty{5.210}{m/s}$, nên $e = 5{,}210/6{,}882 = 0{,}757$. Với $h_1 = \qty{1.4732}{m}$ nó là $\qty{5.457}{m/s}$ và $e = 0{,}793$. Khi không có không khí, dải cho $0{,}728$ tới $0{,}762$. (c) Với quả bóng rổ, $v_t = \qty{20.91}{m/s}$, $2gh_0/v_t^2 = 0{,}0808$, và $v = \qty{5.825}{m/s}$ thay vì $\qty{5.943}{m/s}$. Dải cho $v' = \qty{4.559}{m/s}$ tới $\qty{4.671}{m/s}$, nên $e = 0{,}783$ tới $0{,}802$. Không khí làm tăng $e$ thêm $0{,}029$ tới $0{,}031$ với quả bóng quần vợt và thêm $0{,}024$ tới $0{,}026$ với quả bóng rổ. Với quả bóng rổ, sự thay đổi lớn hơn độ rộng của dải trong quy định, $0{,}018$. Với quả bóng quần vợt, nó gần bằng độ rộng của dải, $0{,}034$. Vì vậy một phép thử bỏ qua không khí là không chính xác.
 :::
 
 ::: answer exr:bnc-model-peak

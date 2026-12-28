@@ -23,11 +23,11 @@ Sau chương này bạn có thể:
 - giải thích áp suất không khí là trọng lượng của lớp không khí phía trên;
 - tìm áp suất ở một độ cao bằng độ cao thang và bằng khí quyển chuẩn;
 - mô tả sự nóng chảy, sự sôi và sự bay hơi, và tìm năng lượng mỗi quá trình cần từ nhiệt ẩn;
-- giải thích sự sôi là lúc áp suất hơi bão hòa bằng áp suất phía trên mặt nước;
+- giải thích sự sôi là lúc áp suất hơi bão hoà bằng áp suất phía trên mặt nước;
 - tìm nhiệt độ sôi ở một độ cao từ dữ liệu của nước và từ phương trình Clausius-Clapeyron, cùng các điều kiện của phương trình;
 - giải thích nồi áp suất, tìm nhiệt độ trong nồi từ quả nặng trên van, và ước lượng vì sao nồi nấu nhanh hơn;
 - giải thích vì sao muối hạ điểm đông đặc của nước, và vì sao nước đá trộn muối lạnh hơn $\qty{0}{°C}$;
-- đo nhiệt độ sôi của nước và áp suất không khí ở nhà, rồi so sánh chúng với đường cong bão hòa.
+- đo nhiệt độ sôi của nước và áp suất không khí ở nhà, rồi so sánh chúng với đường cong bão hoà.
 
 ## Bạn đã sẵn sàng chưa?
 

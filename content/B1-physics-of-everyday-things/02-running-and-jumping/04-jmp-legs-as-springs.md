@@ -41,7 +41,7 @@ $$ t_\mathrm{c} = \left( \pi + 2 \arcsin \frac{mg}{F_\mathrm{max} - mg} \right) 
 
 The contact lasts more than half a period of the spring, because gravity moves the centre of the oscillation below the point of touch-down. The mass spends more than half of each cycle below that point, and the leg is on the ground for all of it. When the peak force is large compared with the weight, the arcsine is small, and
 $$ t_\mathrm{c} \approx \pi \sqrt{\frac{m}{k}} , $$ {#eq:jmp-half-period}
-the half period of the spring. The condition matters. At $F_\mathrm{max} = 3\,mg$ the arcsine is $\arcsin(1/2) = \pi/6$, and the exact contact time is $4/3 = 1.33$ times the half period. At $5\,mg$ the factor is 1.16, and at $10\,mg$ it is 1.07. For the forces of a hop or a run, 2 to 5 times the weight, the half period is too short by 15 to 30 percent. Blickhan made the same point: the contact time is not fixed by the natural frequency of the spring, but depends on the landing velocity too [@blickhan1989].
+the half period of the spring. The condition matters. At $F_\mathrm{max} = 3\,mg$ the arcsine is $\arcsin(1/2) = \pi/6$, and the exact contact time is $4/3 = 1.33$ times the half period. At $5\,mg$ the factor is 1.16, and at $10\,mg$ it is 1.07. For the forces of a hop or a run, 2 to 5 times the weight, the half period is too short by 14 to 50 percent. Blickhan made the same point: the contact time is not fixed by the natural frequency of the spring, but depends on the landing velocity too [@blickhan1989].
 
 ::: example ex:jmp-contact-time (The contact time of a hop)
 A person of mass $m = \qty{70}{kg}$ hops on a leg of stiffness $k = \qty{20}{kN/m}$ and lands at $v_\mathrm{l} = \qty{1.5}{m/s}$. Find the half period, the peak force and the exact contact time.

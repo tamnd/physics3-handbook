@@ -1,12 +1,12 @@
 ---
 title: Nước và không khí
 source: content/B1-physics-of-everyday-things/99-back/04-b1-water-and-air.md
-source_hash: "338a6468"
+source_hash: "67785c28"
 translator: agent
 reviewed_by: ""
 ---
 
-Nước và không khí có mặt trong gần như mọi chương của cuốn sách. Trang này gom các giá trị mà các chương dùng, cùng các chương dùng chúng và nguồn của mỗi giá trị. Các giá trị ứng với $\qty{20}{°C}$ và $\const{atm}$, trừ khi dòng đó ghi khác. Mỗi nguồn nêu độ bất định riêng của nó. Với các giá trị ở đây, độ bất định nhiều nhất khoảng 1 phần trăm, nhỏ hơn hẳn sai số của một bài thực hành ở nhà.
+Nước và không khí có mặt trong gần như mọi chương của cuốn sách. Phần này gom các giá trị mà các chương dùng, cùng các chương dùng chúng và nguồn của mỗi giá trị. Các giá trị ứng với $\qty{20}{°C}$ và $\const{atm}$, trừ khi dòng đó ghi khác. Mỗi nguồn nêu độ bất định riêng của nó. Với các giá trị ở đây, độ bất định nhiều nhất khoảng 1 phần trăm, nhỏ hơn hẳn sai số của một bài thực hành ở nhà.
 
 ## Nước
 
@@ -18,8 +18,8 @@ Nước và không khí có mặt trong gần như mọi chương của cuốn s
 | hệ số khuếch tán nhiệt $D = k/(\rho c_p)$ | $\qty{1.43e-7}{m^2/s}$ | 6 | từ ba dòng trên |
 | độ nhớt $\eta$ | $\qty{1.00e-3}{Pa.s}$ | 8 | [@huber2009] |
 | sức căng mặt ngoài $\gamma$ | $\qty{0.0727}{N/m}$ | 8 | [@iapws2014] |
-| áp suất hơi bão hòa $p_\mathrm{s}$ | $\qty{2.34}{kPa}$ | 4, 7, 11 | [@lemmon2026; @iapws2018] |
-| nhiệt hóa hơi riêng $L_\mathrm{v}$ | $\qty{2454}{kJ/kg}$ | 8, 11 | [@lemmon2026; @iapws2003unc] |
+| áp suất hơi bão hoà $p_\mathrm{s}$ | $\qty{2.34}{kPa}$ | 4, 7, 11 | [@lemmon2026; @iapws2018] |
+| nhiệt hoá hơi riêng $L_\mathrm{v}$ | $\qty{2454}{kJ/kg}$ | 8, 11 | [@lemmon2026; @iapws2003unc] |
 | chiết suất $n$, ánh sáng vàng | 1,333 | 10 | [@daimon2007] |
 | chiết suất $n$, từ $\qty{700}{nm}$ đến $\qty{400}{nm}$ | 1,3305 đến 1,3436 | 10 | [@daimon2007] |
 
