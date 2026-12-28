@@ -1,7 +1,7 @@
 ---
 title: Chuyển động từ những trạng thái đứng yên
 source: content/Q2-quantum-mechanics/02-stationary-states/03-sst-motion.md
-source_hash: "b111b7af"
+source_hash: "e463081b"
 translator: agent
 reviewed_by: ""
 ---

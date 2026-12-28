@@ -3332,6 +3332,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the tunnel splitting of a pair of levels'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the path difference of the two arms'
@@ -4298,6 +4301,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the step of a grid; elsewhere the Planck constant'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the height above the ellipsoid'
@@ -4467,6 +4473,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the width of a barrier'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the length over which the two-sided exponential falls'
@@ -4644,6 +4653,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the energy unit of a grid'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'what three slits give beyond pairs and single slits'
@@ -7622,6 +7634,10 @@ symbols:
     macro: 'E_\mathrm{g}'
     meaning: the band gap of a semiconductor
     volume: Q1
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the energy that lifts an electron out of its bond'
   - latex: '\lambda_\mathrm{g}'
     macro: '\lambda_\mathrm{g}'
     meaning: 'the threshold wavelength of a semiconductor, $hc/E_\mathrm{g}$'
@@ -7721,6 +7737,10 @@ symbols:
     macro: 'E_\mathrm{e}'
     meaning: 'the total energy of the recoil electron'
     volume: Q1
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the energy of the even state of a pair'
   - latex: 'm_\mathrm{e}'
     macro: 'm_\mathrm{e}'
     meaning: 'the mass of the electron'
@@ -10174,4 +10194,45 @@ symbols:
     macro: 'T_\mathrm{rev}'
     meaning: 'the revival time of a box'
     concept: quantum-revival
+    volume: Q2
+  # Q2 chapter 2, The time-independent Schrödinger equation
+  - latex: '\psi_j'
+    macro: '\psi_j'
+    meaning: 'the value of the wave function at the point $j$ of a grid'
+    concept: bound-state
+    volume: Q2
+  - latex: 'U_j'
+    macro: 'U_j'
+    meaning: 'the potential energy at the point $j$ of a grid'
+    concept: bound-state
+    volume: Q2
+  - latex: 'E_\mathrm{o}'
+    macro: 'E_\mathrm{o}'
+    meaning: 'the energy of the odd state of a pair'
+    concept: tunnel-splitting
+    volume: Q2
+  - latex: '\psi_\mathrm{e}'
+    macro: '\psi_\mathrm{e}'
+    meaning: 'the even state of a double well'
+    concept: tunnel-splitting
+    volume: Q2
+  - latex: '\psi_\mathrm{o}'
+    macro: '\psi_\mathrm{o}'
+    meaning: 'the odd state of a double well'
+    concept: tunnel-splitting
+    volume: Q2
+  - latex: 't_\mathrm{over}'
+    macro: 't_\mathrm{over}'
+    meaning: 'the time for the way over to the other well'
+    concept: tunnel-splitting
+    volume: Q2
+  - latex: 'E_n^\mathrm{e}'
+    macro: 'E_n^\mathrm{e}'
+    meaning: 'the level number $n$ of an electron in a layer'
+    concept: quantum-well
+    volume: Q2
+  - latex: 'E_n^\mathrm{h}'
+    macro: 'E_n^\mathrm{h}'
+    meaning: 'the level number $n$ of a hole in a layer'
+    concept: quantum-well
     volume: Q2

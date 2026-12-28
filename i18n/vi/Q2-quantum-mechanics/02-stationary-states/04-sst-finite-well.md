@@ -1,7 +1,7 @@
 ---
 title: Tự tay giải giếng hữu hạn
 source: content/Q2-quantum-mechanics/02-stationary-states/04-sst-finite-well.md
-source_hash: "5cb8ea05"
+source_hash: "d9e9175d"
 translator: agent
 reviewed_by: ""
 ---
