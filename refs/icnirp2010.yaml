@@ -1,0 +1,12 @@
+key: icnirp2010
+type: article
+authors: [International Commission on Non-Ionizing Radiation Protection]
+title: Guidelines for limiting exposure to time-varying electric and magnetic fields (1 Hz to 100 kHz)
+journal: Health Physics
+volume: 99
+number: 6
+year: 2010
+pages: "818-836"
+doi: 10.1097/HP.0b013e3181f06c86
+open: true
+note: The limits for the fields of power lines and appliances. The reference level for the public at 50 Hz is 5 kV/m for the electric field. E4 Chapter 1 cites it for the field under a power line.
