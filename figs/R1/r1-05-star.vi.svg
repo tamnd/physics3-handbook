@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315pt" height="226.87pt" viewBox="0 0 315 226.87">
 <!-- figure r1-05-star from figs/R1/r1-05-star.py, function star; fig:std-star -->
-<metadata id="m3-figure">{"name": "r1-05-star", "source": "figs/R1/r1-05-star.py", "function": "star", "labels": ["fig:std-star"], "sha256": "3357f627c99bbb317ec9dcec271323dde67978d8a42011221be0f5cbc2a57024", "sidecar": "8e898ff7325b07291b06a01f23139c00ddebbc31b137fe5153ee12c03c080c83", "alt": "A spacetime diagram of the frame of the Earth, with x across from 0 to 6 light years and c t up from 0 to 6 years. The star rests at x equal to 5, and a dot E on its world line at c t equal to 3 marks the explosion. The world line of the ship leaves the origin O and leans to the right. Three lines leave O to the right: the x prime axis of the ship, which rises with the slope 0.8 and passes above E at an open dot at c t equal to 4, labelled now for the ship; a dashed line through E, labelled now at 0.6 c; and a grey dashed ray of light, which reaches the star at a grey dot at c t equal to 5."}</metadata>
+<metadata id="m3-figure">{"name": "r1-05-star", "source": "figs/R1/r1-05-star.py", "function": "star", "labels": ["fig:std-star"], "sha256": "5af1dd86735f13a94c48468b9cd3887a8e4a5ebe5c9e8d3dc8b3cf28235e3c9c", "sidecar": "8e898ff7325b07291b06a01f23139c00ddebbc31b137fe5153ee12c03c080c83", "alt": "A spacetime diagram of the frame of the Earth, with x across from 0 to 6 light years and c t up from 0 to 6 years. The star rests at x equal to 5, and a dot E on its world line at c t equal to 3 marks the explosion. The world line of the ship leaves the origin O and leans to the right. Three lines leave O to the right: the x prime axis of the ship, which rises with the slope 0.8 and passes above E at an open dot at c t equal to 4, labelled now for the ship; a dashed line through E, labelled now at 0.6 c; and a grey dashed ray of light, which reaches the star at a grey dot at c t equal to 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,12 +110,6 @@
 <path d="M 1.5 -2.56 C 1.5 -2.75 1.58 -2.86 1.66 -2.94 C 1.98 -3.28 2.45 -3.47 2.8 -3.47 C 2.98 -3.47 3.17 -3.36 3.28 -3.14 C 3.36 -2.97 3.38 -2.72 3.38 -2.45 L 3.38 -1.09 C 3.38 -0.36 3.3 -0.33 2.83 -0.28 C 2.78 -0.22 2.78 -0.03 2.83 0.02 C 3.08 0.02 3.38 0 3.73 0 C 4.09 0 4.39 0.02 4.69 0.02 C 4.73 -0.03 4.73 -0.22 4.69 -0.28 C 4.19 -0.33 4.09 -0.36 4.09 -1.09 L 4.09 -2.44 C 4.09 -2.92 4.05 -3.36 3.84 -3.62 C 3.69 -3.83 3.42 -3.94 3.11 -3.94 C 2.66 -3.94 2.12 -3.83 1.58 -3.2 C 1.58 -3.2 1.56 -3.2 1.56 -3.19 C 1.53 -3.16 1.48 -3.11 1.48 -3.2 L 1.5 -5.23 C 1.5 -5.81 1.53 -6.17 1.53 -6.17 C 1.53 -6.23 1.5 -6.27 1.42 -6.27 C 1.19 -6.17 0.52 -6.05 0.16 -6.02 C 0.14 -5.95 0.16 -5.8 0.22 -5.75 C 0.23 -5.75 0.27 -5.75 0.3 -5.75 C 0.69 -5.72 0.8 -5.72 0.8 -5.02 L 0.8 -1.09 C 0.8 -0.34 0.69 -0.31 0.16 -0.28 C 0.11 -0.22 0.11 -0.03 0.16 0.02 C 0.45 0.02 0.8 0 1.14 0 C 1.48 0 1.78 0.02 2.03 0.02 C 2.09 -0.03 2.09 -0.22 2.03 -0.28 C 1.58 -0.31 1.5 -0.34 1.5 -1.09 Z M 1.5 -2.56 "/>
 </g>
 </g>
-<clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 2.08 36 L 230 36 L 230 224.75 L 2.08 224.75 Z M 2.08 36 "/>
-</clipPath>
-<clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 2.08 82 L 220 82 L 220 220 L 2.08 220 Z M 2.08 82 "/>
-</clipPath>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 41.53 -196.16 L 250.78 -196.16 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0.999, 0, 0, -0.999, 215.897, 198.602)"/>
@@ -123,12 +117,8 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.999, -0.999, 0, 31.064, 16.631)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 206.45 -196.16 L 206.45 -17.06 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 64.29 -196.16 L 206.45 -18.48 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
-<g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 41.53 -214.36 L 246.25 -50.6 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
-</g>
-<g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 41.53 -209.82 L 246.25 -87 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
-</g>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 64.29 -196.16 L 246.25 -50.6 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 64.29 -196.16 L 246.25 -87 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 64.29 -196.16 L 240.55 -19.9 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 92.72 -197.66 L 92.72 -194.69 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 121.15 -197.66 L 121.15 -194.69 " transform="matrix(0.999, 0, 0, -0.999, -33.189, 2.555)"/>

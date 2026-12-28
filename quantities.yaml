@@ -8058,6 +8058,54 @@
   dim: 1
   unit: 1
   home: E2/02-signals-in-time-and-frequency
+
+# E2 chapter 3, Diodes
+
+- symbol: 'I_\mathrm{D}'
+  name: current through a diode
+  dim: I
+  unit: A
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{D}'
+  name: voltage of a diode
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{F}'
+  name: fixed forward drop of a diode
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'I_\mathrm{S}'
+  name: saturation current of a diode
+  dim: I
+  unit: A
+  home: E2/03-diodes
+- symbol: 'n'
+  name: ideality factor of a diode
+  dim: 1
+  unit: 1
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{T}'
+  name: thermal voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'r_\mathrm{d}'
+  name: dynamic resistance of a diode
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/03-diodes
+- symbol: 'V_\mathrm{p}'
+  name: peak of the AC voltage that feeds a rectifier
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'f_\mathrm{r}'
+  name: frequency of the peaks at the output of a rectifier
+  dim: T^-1
+  unit: Hz
+  home: E2/03-diodes
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T
