@@ -2,7 +2,7 @@
 title: Noether's theorem
 ---
 
-Three sections have found three conserved quantities by the same steps. Make a small change of every path, find that $\mathcal{L}$ does not change, and use Lagrange's equations to turn that into a constant. Is there one rule behind the three? Emmy Noether found it in 1918, and this section states it, proves it and uses it on two new symmetries.
+Three sections have found three conserved quantities by the same steps. Make a small change of every path, find that $\mathcal{L}$ does not change, and use Lagrange's equations to turn that into a constant. Is there one rule behind the three? Emmy Noether found it in 1918, and this section states it, derives it and uses it on two new symmetries.
 
 ## A family of transformations
 
@@ -15,7 +15,7 @@ with $K_j$ a function that may depend on the coordinates, the rates and the time
 The family is a symmetry when it takes true motions to true motions. @fig:noe-family shows a puck tied by a spring to a pin on an air table. Its path is an ellipse, and the same ellipse turned about the pin is again a path the puck can follow. When the pull of the spring differs between two directions, the turned ellipse is not a path at all.
 
 ::: figure fig:noe-family {fig=m3-04-family interactive=noe-symmetry width=1}
-A puck on an air table, tied to a pin by springs, computed for \qty{1}{s}. (a) Springs that pull the same in every direction: the path (grey) and the path that starts from the turned start (ink) are the same ellipse, turned by $40^\circ$. (b) Springs twice as stiff along $y$: the path from the turned start (ink) is not the turned path (dashed).
+A puck on an air table, tied to a pin by springs, computed for \qty{1}{s}. (a) Springs that pull the same in every direction. The path (grey) and the path from the turned start (ink) are the same ellipse, turned by $40^\circ$. (b) Springs twice as stiff along $y$: the path from the turned start (ink) is not the turned path (dashed).
 :::
 
 In the moving version of @fig:noe-family, you turn the start of the puck by any angle and set the stiffness along $y$. With equal springs the new path is always the old one turned, and the figure shows that $L_z$ stays the same along it. With unequal springs $L_z$ rises and falls, and the figure gives its least and greatest values.
@@ -25,7 +25,7 @@ In the moving version of @fig:noe-family, you turn the start of the puck by any 
 Lagrange's equations do not change when $\mathcal{L}$ gains the rate of a function $F(q, t)$, as Chapter 3 showed (@eq:act-total-derivative). So a family is still a symmetry when it changes $\mathcal{L}$ by a total derivative, and the theorem allows this.
 
 ::: definition def:noe-noether (Noether's theorem)
-**Noether's theorem**: suppose that the family @eq:noe-family changes the Lagrangian, for every path and to first order in $\varepsilon$, by the rate of a function: $\delta\mathcal{L} = \varepsilon\,\mathrm{d}F/\mathrm{d}t$. Then along every true motion the quantity
+**Noether's theorem**: suppose the family @eq:noe-family changes the Lagrangian, for every path and to first order in $\varepsilon$, by the rate of a function: $\delta\mathcal{L} = \varepsilon\,\mathrm{d}F/\mathrm{d}t$. Then along every true motion the quantity
 $$ Q = \sum_j p_j K_j - F $$ {#eq:noe-noether}
 stays constant. Here $p_j = \partial\mathcal{L}/\partial\dot q_j$ are the generalized momenta.
 :::
@@ -42,7 +42,7 @@ The proof uses Lagrange's equations once, and nothing else. It needs a family th
 
 ## The old results again
 
-A cyclic coordinate $q_k$ is the simplest case. The family that shifts $q_k$ alone has $K_k = 1$, the other $K_j = 0$, and $F = 0$, so @eq:noe-noether gives $Q = p_k$. A shift of all particles by $\varepsilon\mathbf{n}$ gives $Q = \mathbf{n}\cdot\mathbf{P}$, and a turn about $\mathbf{n}$ gives
+A cyclic coordinate $q_k$ is the simplest case. The family that shifts only $q_k$ has $K_k = 1$, the other $K_j = 0$, and $F = 0$, so @eq:noe-noether gives $Q = p_k$. A shift of all particles by $\varepsilon\mathbf{n}$ gives $Q = \mathbf{n}\cdot\mathbf{P}$, and a turn about $\mathbf{n}$ gives
 
 $$ Q = \sum_i m_i\dot{\mathbf{r}}_i\cdot(\mathbf{n}\times\mathbf{r}_i) = \mathbf{n}\cdot\sum_i \mathbf{r}_i\times m_i\dot{\mathbf{r}}_i = \mathbf{n}\cdot\mathbf{L} . $$
 
@@ -84,7 +84,7 @@ The places of the carts wobble, but their centre of mass does not (@fig:noe-boos
 
 ## Emmy Noether's paper
 
-Noether proved the theorem in Göttingen in 1918, while Hilbert and Klein worked on the energy of Einstein's new theory of gravity [@noether1918]. Her paper treats families with any number of parameters, and also symmetries that may change from place to place, as in general relativity. The first case is the theorem of this section. The second explains why the energy of a field of gravity is hard to pin down.
+Noether found the theorem in Göttingen in 1918, while Hilbert and Klein worked on the energy of Einstein's new theory of gravity [@noether1918]. Her paper treats families with any number of parameters, and also symmetries that may change from place to place, as in general relativity. The first case is the theorem of this section. The second explains why the energy of a field of gravity is hard to pin down.
 
 The theorem also runs backwards. A conserved quantity $Q(q, p)$ generates a family of changes, and the family leaves $\mathcal{L}$ unchanged up to a total derivative. Chapter 10 shows this in the language of Hamilton.
 

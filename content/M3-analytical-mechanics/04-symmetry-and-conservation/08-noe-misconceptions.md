@@ -9,7 +9,7 @@ The bead on a turning hoop slides without friction, and its energy still rises a
 :::
 
 ::: misconception mis:noe-symmetric-path (A conserved quantity means a symmetric path)
-The bowl is the same after any turn about its axis, but the path of the marble is a rosette, not a circle (@fig:noe-opening). A symmetry of the Lagrangian takes one true path to another true path; it does not make each path symmetric. The puck of @ex:noe-puck keeps $L_z$, and its ellipse is tilted at $7.6^\circ$, with no turn that leaves it the same except a half turn (@sec:noe-hidden).
+The bowl is the same after any turn about its axis, but the path of the marble is a rosette, not a circle (@fig:noe-opening). A symmetry of the Lagrangian takes one true path to another true path; it does not make each path symmetric. The puck of @ex:noe-puck keeps $L_z$, yet its ellipse is tilted at $7.6^\circ$. Only a half turn leaves it the same (@sec:noe-hidden).
 :::
 
 ::: misconception mis:noe-separate-law (The conservation of momentum is a separate law of nature)

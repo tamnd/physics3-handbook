@@ -5,14 +5,14 @@ title: "Lab: a bead on a turning hoop"
 @sec:noe-energy found that the bead on a turning hoop keeps its energy function $h$ while its energy changes. The places where it can rest follow from the same Lagrangian. Above the rate $\Omega_\mathrm{c} = \sqrt{g/R}$ the bottom stops being a hollow, and the bead moves out to $\cos\theta_\mathrm{b} = g/(R\Omega^2)$, as @sec:lag-turning-hoop found. This lab tests that fork with a coat hanger, a drill and a phone.
 
 ::: figure fig:noe-lab-setup {fig=m3-04-lab-setup width=1}
-The set-up, not to scale. (a) As the phone sees it: a wire hoop held by its shank in a drill, inside a clear box, with a bead on the wire. (b) From above: the phone films from a distance $D$, level with the centre of the hoop. The bead is in the plane square to the camera only when the hoop faces it.
+The set-up, not to scale. (a) As the phone sees it. A drill holds a wire hoop by its shank inside a clear box, and a bead sits on the wire. (b) From above: the phone films from a distance $D$, level with the centre of the hoop. The bead is in the plane square to the camera only when the hoop faces it.
 :::
 
 ## What the phone sees
 
 The hoop turns, so the camera sees it face on twice in each turn and edge on twice. The height of the bead does not depend on the turn. Its distance from the axis, seen from the side, swings between $R\sin\theta$ and zero. So read the height, not the distance across, and read it in a frame where the hoop faces the camera.
 
-The frame matters because of perspective. At other moments the bead is nearer to the camera or farther from it than the axis, by up to $R\sin\theta$. A nearer bead looks larger, so its depth below the centre looks larger too. For $\theta = 60^\circ$ on a hoop of \qty{0.12}{m}, the bead sits \qty{0.060}{m} below the centre and up to \qty{0.104}{m} out of the plane of the axis. With the phone at $D = \qty{1.0}{m}$, a frame with the bead at its nearest shows the depth 1.12 times too large, and the angle comes out as $56^\circ$. At its farthest it comes out as $63^\circ$. At \qty{0.60}{m} the errors grow to $53^\circ$ and $65^\circ$.
+The frame matters because of perspective. At other moments the bead is nearer to the camera or farther from it than the axis, by up to $R\sin\theta$. A nearer bead looks larger, so its depth below the centre looks larger too. For $\theta = 60^\circ$ on a hoop of \qty{0.12}{m}, the bead sits \qty{0.060}{m} below the centre and up to \qty{0.104}{m} out of the plane of the axis. With the phone at $D = \qty{1.0}{m}$, a frame with the bead at its nearest shows the depth 1.12 times too large. The angle then comes out as $56^\circ$. At its farthest it comes out as $63^\circ$. At \qty{0.60}{m} the errors grow to $53^\circ$ and $65^\circ$.
 
 In a frame where the hoop faces the camera, the bead is in the same plane as the axis and the wire. The hoop is then its own scale: its diameter in the picture is $2R$, in the plane of the motion. The phone must be level with the centre of the hoop. From above or below, the circle looks squashed into an ellipse, and heights shrink.
 
@@ -20,10 +20,10 @@ In a frame where the hoop faces the camera, the bead is in the same plane as the
 
 The rate comes from the film too. A flag of tape on the shank passes the camera once a turn. At \qty{12}{rad/s} a turn takes \qty{0.52}{s}, or 15.7 frames at 30 frames a second. Count the frames for ten turns, about 157 frames, and the error of one frame is under 1 percent.
 
-A real bead feels friction, and friction lets it rest away from the hollow. At rest on the turning hoop, gravity and the turning together push it along the wire towards the bottom with $m(g\sin\theta - R\Omega^2\sin\theta\cos\theta)$, which is zero at the hollow. The wire presses on it with $m(g\cos\theta + R\Omega^2\sin^2\theta)$. Friction can hold it against that push up to $\mu$ times the press. With $\mu = 0.1$ and $\Omega = \qty{10}{rad/s}$, the bead can rest anywhere from the bottom to $48^\circ$, though the hollow is at $35^\circ$. At \qty{12}{rad/s} it can rest between $46^\circ$ and $63^\circ$, around the hollow at $55^\circ$, or below $8^\circ$. So tap the box gently after each change of rate. The taps shake the bead loose, and it settles closer to the bottom of the hollow.
+A real bead feels friction, and friction lets it rest away from the hollow. At rest on the turning hoop, gravity and the turning push it along the wire towards the bottom with $m(g\sin\theta - R\Omega^2\sin\theta\cos\theta)$. This push is zero at the hollow. The wire presses on it with $m(g\cos\theta + R\Omega^2\sin^2\theta)$. Friction can hold it against that push up to $\mu$ times the press. With $\mu = 0.1$ and $\Omega = \qty{10}{rad/s}$, the bead can rest anywhere from the bottom to $48^\circ$, though the hollow is at $35^\circ$. At \qty{12}{rad/s} it can rest between $46^\circ$ and $63^\circ$, around the hollow at $55^\circ$, or below $8^\circ$. So tap the box gently after each change of rate. The taps shake the bead loose, and it settles closer to the bottom of the hollow.
 
 ::: lab lab:noe-turning-hoop (A bead on a turning hoop) {kind=home kit=extras}
-*Goal.* Film a bead on a hoop turned by a drill, read its angle of rest at several rates, and test $\cos\theta_\mathrm{b} = g/(R\Omega^2)$ and the fork at $\Omega_\mathrm{c}$.
+*Goal.* Film a bead on a hoop that a drill turns, and read its angle of rest at several rates. Test $\cos\theta_\mathrm{b} = g/(R\Omega^2)$ and the fork at $\Omega_\mathrm{c}$.
 
 *Kit.* A wire coat hanger and pliers. A light plastic bead that slides freely on the wire. A cordless drill with a trigger that sets the speed. A clear plastic storage box. Tape. A phone on a stand, a ruler, and a computer with Tracker or a frame-by-frame player.
 

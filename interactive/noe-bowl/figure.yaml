@@ -1,0 +1,54 @@
+# M3, chapter 4, fig:noe-bowl-ueff. The marble of @ex:noe-bowl in a round bowl of radius 0.15 m, started at half height
+# (60 degrees from the lowest point), moving level round the bowl at the speed v0 that the reader sets. The figure
+# draws the effective potential per unit mass of @eq:noe-bowl-ueff with the level line of the energy, and gives the
+# other angle theta2 where the marble turns back, its height above the bottom, its speed there (all level, round the
+# bowl) and p_phi/m (section 01). Below about 1.49 m/s the marble sinks from the start, above it it rises. At the
+# start value, 0.60 m/s, it is the still picture, figs/M3/m3-04-bowl-ueff.py.
+inputs:
+  - key: v0
+    label:
+      en: "Speed round the bowl at the start, <var>v</var><sub>0</sub> (m/s)"
+      vi: "Tốc độ quanh bát lúc đầu, <var>v</var><sub>0</sub> (m/s)"
+    min: 0.1
+    max: 2
+    step: 0.05
+    start: 0.6
+readout:
+  - key: th2
+    label: "<var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 1
+  - key: h2
+    label:
+      en: "height at <var>θ</var><sub>2</sub>"
+      vi: "độ cao ở <var>θ</var><sub>2</sub>"
+    unit: "m"
+    digits: 4
+  - key: v2
+    label:
+      en: "speed at <var>θ</var><sub>2</sub>"
+      vi: "tốc độ ở <var>θ</var><sub>2</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: lz
+    label: "<var>p</var><sub>ϕ</sub>/<var>m</var>"
+    unit: "m²/s"
+    digits: 3
+say:
+  down:
+    en: "The marble sinks from the start and turns back at {th2}°, {h2} m above the bottom. There it goes round faster, at {v2} m/s, since the same p<sub>ϕ</sub> needs a larger speed nearer the axis."
+    vi: "Viên bi chìm xuống từ chỗ xuất phát và quay lại ở {th2}°, cao {h2} m trên đáy. Ở đó nó chạy quanh nhanh hơn, {v2} m/s, vì cùng một p<sub>ϕ</sub> cần tốc độ lớn hơn khi gần trục hơn."
+  level:
+    en: "The start is close to the bottom of the curve, so the marble goes round nearly at one height, between 60° and {th2}°."
+    vi: "Chỗ xuất phát gần đáy của đường cong, nên viên bi chạy quanh gần như ở một độ cao, giữa 60° và {th2}°."
+  up:
+    en: "The marble is too fast for a circle at this height, so it climbs and turns back at {th2}°, {h2} m above the bottom. There it goes round more slowly, at {v2} m/s."
+    vi: "Viên bi quá nhanh để chạy tròn ở độ cao này, nên nó leo lên và quay lại ở {th2}°, cao {h2} m trên đáy. Ở đó nó chạy quanh chậm hơn, {v2} m/s."
+# At 0.60 m/s the text gives 24.5 degrees, 0.0135 m and 1.25 m/s (section 01).
+checks:
+  - in: {v0: 0.6}
+    out: {th2: 24.535679503120004, h2: 0.013544571796589877, v2: 1.2513015229555677, lz: 0.07794228634059946, say: down}
+  - in: {v0: 1.5}
+    out: {th2: 60.545713122276396, say: level}
+  - in: {v0: 2}
+    out: {th2: 78.1781419865484, h2: 0.11926957960745148, v2: 1.769584936673514, say: up}

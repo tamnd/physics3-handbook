@@ -28,7 +28,8 @@ ALT = ("A graph against the angle on the hoop from 0 to 90 degrees. The force pe
 @figure("m3-04-exr-band", size=(FULL * 0.7, 2.3), alt=ALT)
 def band(a):
     f = ph.Frame(a, (0, 90), (-3, 6), box=(0, 0, 3.0, 2.0))
-    f.axes(r"\theta", "", xunit=r"^\circ", xticks=[0, 30, 60, 90], yticks=[-3, 0, 3, 6], xat=0)
+    f.axes(r"\theta", "", xunit=r"^\circ", xticks=[0, 30, 60, 90], yticks=[-3, 0, 3, 6])
+    a.segment(f(0, 0), f(90, 0), color="ink", width=style.CTRL)
     a.region([f(0, -3), f(TOP, -3), f(TOP, 6), f(0, 6)], color="series2")
     f.curve((TH, N), color="muted", width=style.VECTOR)
     f.curve((TH, -N), color="muted", width=style.VECTOR)

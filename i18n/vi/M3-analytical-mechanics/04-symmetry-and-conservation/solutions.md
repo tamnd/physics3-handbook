@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/solutions.md
-source_hash: "2693c523"
+source_hash: "e64afe9d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -132,4 +132,84 @@ reviewed_by: ""
 
 ::: hint exr:noe-rising-support
 (a) Quả nặng chuyển động với vận tốc $(l\cos\theta\,\dot\theta,\ u + l\sin\theta\,\dot\theta)$, từ đó có $K$; và $U = mg(ut - l\cos\theta)$. (b) $\partial\mathcal{L}/\partial\dot\theta = ml^2\dot\theta + mul\sin\theta$, nên $h = \tfrac12 ml^2\dot\theta^2 - \tfrac12 mu^2 + mg(ut - l\cos\theta)$, và $\mathrm{d}h/\mathrm{d}t = -\partial\mathcal{L}/\partial t = mgu$. (c) Các số hạng thêm vào là $\mathrm{d}F/\mathrm{d}t$ với $F = -mul\cos\theta + \tfrac12 mu^2t - \tfrac12 mgut^2$. (d) Các dao động là của một con lắc cố định. Sự tăng của $h$ là thế năng của cả con lắc, tăng với tốc độ $mgu$ khi điểm treo nâng nó lên.
+:::
+
+::: answer exr:noe-slope-shift
+(a) $Q = P_y - Mg\sin\alpha\,t$. (b) \qty{0.43}{kg.m/s}.
+:::
+
+::: solution exr:noe-slope-shift
+(a) $Mg\sin\alpha\,\varepsilon$ là tốc độ biến thiên của $\varepsilon Mg\sin\alpha\,t$, nên $F = Mg\sin\alpha\,t$. Phép dời có $\mathbf{K}_i$ là vectơ đơn vị hướng xuống dốc cho mỗi đĩa trượt, nên $\sum_j p_jK_j = P_y$ và $Q = P_y - Mg\sin\alpha\,t$. (b) Lúc đầu $Q = 0$, nên $P_y = Mg\sin\alpha\,t = (\qty{0.50}{kg})(\qty{9.81}{m/s^2})(0{,}174)(\qty{0.50}{s}) = \qty{0.43}{kg.m/s}$.
+:::
+
+::: answer exr:noe-skaters
+(a) \qty{-75}{kg.m}. (b) \qty{1.0}{m/s}; ở \qty{-6.0}{m} và \qty{5.0}{m}. (c) $X = \qty{0.60}{m}$ trước và sau.
+:::
+
+::: solution exr:noe-skaters
+(a) Lúc đầu $P = 0$ và $MX = (\qty{75}{kg})(\qty{1.0}{m}) = \qty{75}{kg.m}$, nên $Pt - MX = \qty{-75}{kg.m}$. (b) $P$ vẫn bằng không, nên người nặng hơn chạy với $(\qty{50}{kg})(\qty{1.5}{m/s})/(\qty{75}{kg}) = \qty{1.0}{m/s}$. Sau \qty{4.0}{s} hai người ở \qty{-6.0}{m} và \qty{5.0}{m}. (c) $X = [(\qty{50}{kg})(\qty{-6.0}{m}) + (\qty{75}{kg})(\qty{5.0}{m})]/(\qty{125}{kg}) = \qty{0.60}{m}$, như lúc đầu. Đại lượng $Pt - MX$ vẫn là \qty{-75}{kg.m}.
+:::
+
+::: answer exr:noe-plane-turn
+(c) $Q = m(x\dot y - y\dot x) + \tfrac12 qB(x^2 + y^2)$; không.
+:::
+
+::: solution exr:noe-plane-turn
+(a) Ở đây $K_x = -y$, $K_y = x$ và $F = 0$, nên @eq:noe-noether cho $Q = -yp_x + xp_y$. (b) Khi đó $p_x = m\dot x$ và $p_y = m\dot y$, nên $Q = m(x\dot y - y\dot x) = L_z$. (c) Phép quay làm $\dot x^2 + \dot y^2$ thay đổi $2\varepsilon(-\dot x\dot y + \dot y\dot x) = 0$. Nó làm $x\dot y - y\dot x$ thay đổi $\varepsilon(-y\dot y + x\dot x - x\dot x + y\dot y) = 0$. Bây giờ $p_x = m\dot x - \tfrac12 qBy$ và $p_y = m\dot y + \tfrac12 qBx$, nên $Q = m(x\dot y - y\dot x) + \tfrac12 qB(x^2 + y^2)$. Nó không phải là mômen động lượng. Như ở @sec:noe-cyclic, động lượng bảo toàn không nhất thiết bằng $m$ nhân một vận tốc.
+:::
+
+::: answer exr:noe-mercury
+(a) Khoảng 3 triệu năm. (b) Khoảng 0,10 giây cung.
+:::
+
+::: solution exr:noe-mercury
+(a) Một vòng trọn là $360 \times 3600 = 1\,296\,000$ giây cung. Với 43 giây cung mỗi thế kỉ, cần khoảng $30\,000$ thế kỉ, tức 3 triệu năm. (b) Một thế kỉ có $36\,525/88 = 415$ vòng quỹ đạo, nên mỗi vòng thêm $43/415 = 0{,}10$ giây cung.
+:::
+
+::: answer exr:noe-ex-ey
+(b) $Q = A_{xx} - A_{yy}$.
+:::
+
+::: solution exr:noe-ex-ey
+(a) $\delta\mathcal{L} = \varepsilon(m\dot x\ddot x - m\dot y\ddot y - kx\dot x + ky\dot y)$, là tốc độ biến thiên của $\varepsilon F$ với $F = \tfrac12 m(\dot x^2 - \dot y^2) - \tfrac12 k(x^2 - y^2)$. (b) Với $K_x = \dot x$ và $K_y = -\dot y$, $Q = m\dot x^2 - m\dot y^2 - F = \tfrac12 m\dot x^2 + \tfrac12 kx^2 - \tfrac12 m\dot y^2 - \tfrac12 ky^2 = A_{xx} - A_{yy}$. Cùng với năng lượng $A_{xx} + A_{yy}$, nó giữ riêng từng năng lượng của hai phương.
+:::
+
+::: answer exr:noe-puck-axes
+(a) $A_{xx} = \tfrac12 ka^2$, $A_{yy} = \tfrac12 kb^2$, $A_{xy} = 0$.
+:::
+
+::: solution exr:noe-puck-axes
+(a) Với $\dot x = -a\omega\sin\omega t$, $\dot y = b\omega\cos\omega t$ và $m\omega^2 = k$, $A_{xx} = \tfrac12 ka^2(\sin^2\omega t + \cos^2\omega t) = \tfrac12 ka^2$, và $A_{yy} = \tfrac12 kb^2$. $A_{xy} = \tfrac12(-mab\omega^2 + kab)\sin\omega t\cos\omega t = 0$. (b) Phương trình cho $\lambda$ là $\lambda^2 - (A_{xx} + A_{yy})\lambda + (A_{xx}A_{yy} - A_{xy}^2) = 0$. Phép quay giữ nguyên năng lượng $A_{xx} + A_{yy}$. Nó cũng giữ nguyên $A_{xx}A_{yy} - A_{xy}^2$, như có thể kiểm tra trực tiếp với $x\cos\beta - y\sin\beta$ và $x\sin\beta + y\cos\beta$. Vậy các nghiệm không đổi. (c) $L_z = m(x\dot y - y\dot x) = mab\omega(\cos^2\omega t + \sin^2\omega t) = m\omega ab$, và phép quay không làm thay đổi $L_z$.
+:::
+
+::: answer exr:noe-lissajous
+(a) $x = (\qty{0.10}{m})\cos(\qty{3.16}{rad/s}\,t)$, $y = (\qty{0.063}{m})\sin(\qty{6.32}{rad/s}\,t)$; sau \qty{1.99}{s}. (b) \qty{0.0040}{kg.m^2/s} và 0. (c) $A_{xx}$ và $A_{yy}$.
+:::
+
+::: solution exr:noe-lissajous
+(a) Hai phương là hai dao động tử riêng rẽ, với $\omega_x = \sqrt{k_x/m} = \qty{3.16}{rad/s}$ và $\omega_y = \qty{6.32}{rad/s}$. Từ điều kiện đầu, $x = (\qty{0.10}{m})\cos\omega_xt$ và $y = (\qty{0.40}{m/s}/\omega_y)\sin\omega_yt = (\qty{0.063}{m})\sin\omega_yt$. Vì $\omega_y = 2\omega_x$, cả hai lặp lại sau $2\pi/\omega_x = \qty{1.99}{s}$, và quỹ đạo khép kín. (b) Lúc đầu $L_z = mx\dot y = (\qty{0.10}{kg})(\qty{0.10}{m})(\qty{0.40}{m/s}) = \qty{0.0040}{kg.m^2/s}$. Lúc $t = \qty{0.50}{s}$, $x = 0$ và $y = 0$, nên $L_z = 0$. (c) Năng lượng của hai phương được giữ. $L_z$ thì không, như (b) cho thấy, vì các lò xo không như nhau theo mọi phương.
+:::
+
+::: answer exr:noe-runge-lenz
+(c) $\mathbf{A} = 0$.
+:::
+
+::: hint exr:noe-runge-lenz
+(a) Viết $\mathbf{L} = m\,\mathbf{r}\times\dot{\mathbf{r}}$, và dùng $\mathbf{r}\times(\mathbf{r}\times\dot{\mathbf{r}}) = \mathbf{r}(\mathbf{r}\cdot\dot{\mathbf{r}}) - r^2\dot{\mathbf{r}}$ cùng $\mathbf{r}\cdot\dot{\mathbf{r}} = r\dot r$. Tốc độ biến thiên của $\mathbf{r}/r$ là $\dot{\mathbf{r}}/r - \mathbf{r}\dot r/r^2$. (b) $\mathbf{r}\cdot(\mathbf{p}\times\mathbf{L}) = (\mathbf{r}\times\mathbf{p})\cdot\mathbf{L} = L^2$. (c) Trên đường tròn, $\mathbf{p}\times\mathbf{L}$ hướng ra ngoài với độ dài $pL = m\kappa$.
+:::
+
+::: answer exr:noe-hoop-camera
+(a) \qty{0.077}{m} và \qty{0.092}{m}. (b) $43^\circ$, $55^\circ$ và $46^\circ$. (c) Khoảng \qty{4.6}{m}.
+:::
+
+::: solution exr:noe-hoop-camera
+(a) Độ sâu là $R\cos 50^\circ = \qty{0.077}{m}$, và hạt cườm cách trục $R\sin 50^\circ = \qty{0.092}{m}$. (b) Một độ dài ở khoảng cách $D - d$ từ điện thoại trông lớn gấp $D/(D - d)$ lần cùng độ dài đó trong mặt phẳng chứa trục. Ở gần nhất, $d = \qty{0.092}{m}$, độ sâu trông như $(\qty{0.077}{m})(0{,}80)/(0{,}708) = \qty{0.087}{m}$, và $\cos\theta = 0{,}726$ cho $43^\circ$. Ở xa nhất, $d = \qty{-0.092}{m}$ cho \qty{0.069}{m} và $55^\circ$. Với vòng nghiêng $45^\circ$, $d = (\qty{0.092}{m})\sin 45^\circ = \qty{0.065}{m}$ cho $46^\circ$. (c) Khung hình ở gần nhất là tệ nhất. Thử các khoảng cách, sai số chỉ xuống dưới $1^\circ$ ở khoảng \qty{4.6}{m}, quá xa để thấy rõ hạt cườm. Vậy hãy chọn những khung hình mà vòng quay mặt về phía máy ảnh.
+:::
+
+::: answer exr:noe-friction-band
+(a) \qty{-0.50}{m/s^2}, 0 và \qty{1.32}{m/s^2}; \qty{10.6}{m/s^2}, \qty{12.0}{m/s^2} và \qty{13.2}{m/s^2}. (b) Từ đáy đến $48^\circ$. (c) Từ đáy đến $22^\circ$.
+:::
+
+::: solution exr:noe-friction-band
+(a) Lực trên một đơn vị khối lượng hướng về đáy là $f = g\sin\theta - R\Omega^2\sin\theta\cos\theta$, với $R\Omega^2 = \qty{12}{m/s^2}$. Nó bằng \qty{-0.50}{m/s^2} ở $20^\circ$, nơi chuyển động quay thắng, bằng không ở $35^\circ$, tức chỗ trũng, và bằng \qty{1.32}{m/s^2} ở $48^\circ$. Lực ép là $g\cos\theta + R\Omega^2\sin^2\theta$: \qty{10.6}{m/s^2}, \qty{12.0}{m/s^2} và \qty{13.2}{m/s^2}. (b) Hạt cườm có thể nằm yên ở nơi $|f|$ không vượt quá $\mu$ lần lực ép. Ở $48^\circ$ hai đại lượng bằng nhau; dưới đó $|f|$ nhỏ hơn, như ở $20^\circ$, nơi $0{,}50 < 1{,}06$. Vậy nó có thể nằm yên ở bất cứ đâu từ đáy đến $48^\circ$. (c) Ở \qty{8}{rad/s}, $R\Omega^2 = \qty{7.7}{m/s^2}$ nhỏ hơn $g$, và $f$ dương ở mọi góc. Nó bằng $0{,}1$ lần lực ép ở $22^\circ$.
 :::

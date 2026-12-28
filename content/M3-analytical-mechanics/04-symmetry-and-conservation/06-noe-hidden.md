@@ -6,7 +6,7 @@ Every symmetry so far moved the points of space or the clock. A puck tied to a p
 
 ## The puck on a spring
 
-A puck of mass $m$ slides on an air table, tied to a pin at the origin by a spring of stiffness $k$ that pulls the same in every direction. Its Lagrangian is
+A puck of mass $m$ slides on an air table. A spring of stiffness $k$ ties it to a pin at the origin and pulls the same in every direction. Its Lagrangian is
 
 $$ \mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2) - \tfrac12 k(x^2 + y^2) . $$ {#eq:noe-puck}
 
@@ -54,7 +54,7 @@ a total derivative for every path, true or not. Noether's theorem, with $K_x = \
 
 $$ Q = m\dot x\,\dot y + m\dot y\,\dot x - (m\dot x\dot y - kxy) = m\dot x\dot y + kxy = 2A_{xy} . $$
 
-This change is not a motion of space. The step of each point depends on its velocity, so two pucks at one place but with different velocities move differently. A symmetry of this kind is called hidden: it does not show in a picture of the potential, but it shows in the closed paths (@fig:noe-oscillator). When the spring is stiffer along one direction, the family is no longer a symmetry, and the path no longer closes.
+This change is not a motion of space. The step of each point depends on its velocity, so two pucks at one place but with different velocities move differently. A symmetry of this kind is called hidden. It does not show in a picture of the potential, but it shows in the closed paths (@fig:noe-oscillator). When the spring is stiffer along one direction, the family is no longer a symmetry, and the path no longer closes.
 
 ## A look ahead: the Kepler problem
 

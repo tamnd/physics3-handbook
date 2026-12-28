@@ -48,6 +48,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the conserved quantity of Noether''s theorem'
       - scope: E1/11-inductance-ac
         meaning: the quality factor of a resonant circuit
       - scope: M2
@@ -3940,6 +3943,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the coefficient of friction between the bead and the wire'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the mass of the smaller body over the total mass'
@@ -4027,6 +4033,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the constant of the tail in a step or a barrier'
@@ -5262,6 +5271,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the tilt of the long axis of an ellipse'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the moment of inertia factor, I over M R squared
@@ -6987,6 +6999,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the function whose rate is the change of $\mathcal{L}$, per unit $\varepsilon$'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the amplitude of the wave behind a barrier'
@@ -8195,6 +8210,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the distance from the phone to the axis of the hoop'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the width of the lit spot, or of the pupil'
@@ -10517,6 +10535,26 @@ symbols:
   - latex: 'K_0'
     macro: 'K_0'
     meaning: 'the part of $K$ with no rates'
+    volume: M3
+  - latex: 'K_j'
+    macro: 'K_j'
+    meaning: 'the step of $q_j$ in a family of changes, per unit $\varepsilon$'
+    volume: M3
+  - latex: 'A_{xx}'
+    macro: 'A_{xx}'
+    meaning: 'the energy of the motion along $x$ of a puck on a round spring'
+    volume: M3
+  - latex: 'A_{yy}'
+    macro: 'A_{yy}'
+    meaning: 'the energy of the motion along $y$ of a puck on a round spring'
+    volume: M3
+  - latex: 'A_{xy}'
+    macro: 'A_{xy}'
+    meaning: 'the third constant of a puck on a round spring'
+    volume: M3
+  - latex: '\mathbf{A}'
+    macro: '\mathbf{A}'
+    meaning: 'the Runge-Lenz vector'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

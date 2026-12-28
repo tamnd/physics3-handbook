@@ -115,7 +115,7 @@ The hoop of @exr:noe-hoop-camera seen from above, not to scale. As it turns, the
 :::
 
 ::: exercise exr:noe-friction-band {level=2 kind=computation}
-The hoop of @sec:noe-hoop-lab turns at \qty{10}{rad/s}, and friction between the bead and the wire has $\mu = 0.1$. (a) Find the force per unit mass along the wire that gravity and the turning give at $20^\circ$, $35^\circ$ and $48^\circ$, and the press of the wire per unit mass. (b) Where can the bead rest? (@fig:noe-exr-band.) (c) Where can it rest at \qty{8}{rad/s}?
+The hoop of @sec:noe-hoop-lab turns at \qty{10}{rad/s}, and friction between the bead and the wire has $\mu = 0.1$. (a) Find the force per unit mass along the wire from gravity and the turning at $20^\circ$, $35^\circ$ and $48^\circ$. Find also the press of the wire per unit mass. (b) Where can the bead rest? (@fig:noe-exr-band.) (c) Where can it rest at \qty{8}{rad/s}?
 :::
 
 ::: figure fig:noe-exr-band {fig=m3-04-exr-band width=0.7}

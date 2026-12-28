@@ -1,0 +1,56 @@
+# M3, chapter 4, fig:noe-hoop-energy. The bead of @ex:noe-hoop-energy, 5.0 g on a hoop of radius 0.12 m, let go at
+# rest on the hoop at 20 degrees from the bottom; the reader sets the rate Omega of the hoop. The figure draws the
+# effective potential, the level line of the energy function h between the two angles where the bead turns back,
+# and the energy E along the swing, which is h plus Omega L_z (@eq:noe-hoop-e-h). The readout gives the angle theta2
+# where the bead turns back, h, and E at both ends. At the start value, 12 rad/s, it is the bead of the still
+# picture, figs/M3/m3-04-hoop-energy.py.
+inputs:
+  - key: om
+    label:
+      en: "Rate of the hoop, <var>Ω</var> (rad/s)"
+      vi: "Tốc độ góc của vòng, <var>Ω</var> (rad/s)"
+    min: 0
+    max: 20
+    step: 0.1
+    start: 12
+readout:
+  - key: th2
+    label: "<var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 1
+  - key: h
+    label: "<var>h</var>"
+    unit: "mJ"
+    digits: 2
+  - key: e1
+    label:
+      en: "<var>E</var> at 20°"
+      vi: "<var>E</var> ở 20°"
+    unit: "mJ"
+    digits: 2
+  - key: e2
+    label:
+      en: "<var>E</var> at <var>θ</var><sub>2</sub>"
+      vi: "<var>E</var> ở <var>θ</var><sub>2</sub>"
+    unit: "mJ"
+    digits: 2
+say:
+  through:
+    en: "The hoop turns slowly, so the bottom is the one hollow. The bead swings through it to 20° on the other side. The energy changes on the way and comes back to {e1} mJ, while h stays at {h} mJ."
+    vi: "Vòng quay chậm, nên đáy là chỗ trũng duy nhất. Hạt cườm dao động qua đáy đến 20° ở phía bên kia. Năng lượng thay đổi trên đường đi rồi trở về {e1} mJ, còn h giữ nguyên {h} mJ."
+  in:
+    en: "The hollow lies just inside 20°, so the bead slides towards the axis and turns back at {th2}°. The motor takes energy out: E falls from {e1} mJ to {e2} mJ, while h stays at {h} mJ."
+    vi: "Chỗ trũng nằm ngay phía trong 20°, nên hạt cườm trượt về phía trục và quay lại ở {th2}°. Động cơ lấy bớt năng lượng: E giảm từ {e1} mJ xuống {e2} mJ, còn h giữ nguyên {h} mJ."
+  out:
+    en: "The bead climbs away from the axis and turns back at {th2}°. The motor puts energy in: E rises from {e1} mJ to {e2} mJ, while h stays at {h} mJ."
+    vi: "Hạt cườm leo ra xa trục và quay lại ở {th2}°. Động cơ đưa năng lượng vào: E tăng từ {e1} mJ lên {e2} mJ, còn h giữ nguyên {h} mJ."
+# At 12 rad/s the text gives 78.7 degrees, -6.14 mJ, -4.92 mJ and 3.83 mJ (@ex:noe-hoop-energy).
+checks:
+  - in: {om: 12}
+    out: {th2: 78.71297656609796, h: -6.137443569381467, e1: -4.924617962510249, e2: 3.8333801012731756, say: out}
+  - in: {om: 0}
+    out: {th2: -20, h: -5.531030765945858, e1: -5.531030765945858, e2: -5.531030765945858, say: through}
+  - in: {om: 9.2}
+    out: {th2: 7.244002501031814, e2: -5.7905709759994, say: in}
+  - in: {om: 20}
+    out: {th2: 122.06916606366397, e2: 13.465767307380935, say: out}
