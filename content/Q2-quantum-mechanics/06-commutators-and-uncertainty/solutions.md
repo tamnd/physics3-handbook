@@ -303,13 +303,13 @@ $|z|^2$ is the square of the real part plus the square of the imaginary part. Th
 :::
 
 ::: answer exr:cmt-stronger
-(b) $0.750^2 + 0.217^2 = 0.609 = 0.781^2$. (c) Both parts across lie on one line. (d) Step 2.
+(b) $0.750^2 + 0.2165^2 = 0.609 = 0.7806^2$. (c) Both parts across lie on one line. (d) Step 2.
 :::
 
 ::: solution exr:cmt-stronger
 (a) Step 2 says $(\Delta A)^2(\Delta B)^2 \ge |z|^2$. The imaginary part is known from step 4. The real part is $\frac12(z + z^*)$ with $z = \langle\hat{A}\hat{B}\rangle - \langle A\rangle\langle B\rangle$ and $z^* = \langle\hat{B}\hat{A}\rangle - \langle A\rangle\langle B\rangle$. This is the second bracket.
 
-(b) For the two crystals $\hat{A}\hat{B} + \hat{B}\hat{A} = 0$, see @ex:cmt-crystals. So the real part is $-\langle A\rangle\langle B\rangle$. The means are $\langle A\rangle = 0.75 - 0.25 = 0.5$ and $\langle B\rangle = 2 \times 0.866 \times 0.5 \times \cos 60° = 0.433$. Their product is 0.217. And $0.5625 + 0.0469 = 0.609$, which is $0.781^2$.
+(b) For the two crystals $\hat{A}\hat{B} + \hat{B}\hat{A} = 0$, see @ex:cmt-crystals. So the real part is $-\langle A\rangle\langle B\rangle$. The means are $\langle A\rangle = 0.75 - 0.25 = 0.5$ and $\langle B\rangle = 2 \times 0.866 \times 0.5 \times \cos 60° = 0.433$. Their product is 0.2165. And $0.5625 + 0.0469 = 0.609$. The root is 0.781, as in the figure.
 
 (c) $\lvert f\rangle$ and $\lvert g\rangle$ are both orthogonal to $\lvert\psi\rangle$. For a photon there is only one such state, apart from a factor. So the two arrows lie on one line, and step 2 loses nothing. The new relation keeps all of step 3. So nothing is lost at all.
 

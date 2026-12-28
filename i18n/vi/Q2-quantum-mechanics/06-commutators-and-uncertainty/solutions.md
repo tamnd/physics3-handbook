@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/solutions.md
-source_hash: "54cd5d89"
+source_hash: "b16ec1fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -307,13 +307,13 @@ $|z|^2$ là bình phương phần thực cộng với bình phương phần ảo
 :::
 
 ::: answer exr:cmt-stronger
-(b) $0{,}750^2 + 0{,}217^2 = 0{,}609 = 0{,}781^2$. (c) Cả hai phần vuông góc nằm trên một đường thẳng. (d) Bước 2.
+(b) $0{,}750^2 + 0{,}2165^2 = 0{,}609 = 0{,}7806^2$. (c) Cả hai phần vuông góc nằm trên một đường thẳng. (d) Bước 2.
 :::
 
 ::: solution exr:cmt-stronger
 (a) Bước 2 nói rằng $(\Delta A)^2(\Delta B)^2 \ge |z|^2$. Phần ảo ta đã biết từ bước 4. Phần thực là $\frac12(z + z^*)$ với $z = \langle\hat{A}\hat{B}\rangle - \langle A\rangle\langle B\rangle$ và $z^* = \langle\hat{B}\hat{A}\rangle - \langle A\rangle\langle B\rangle$. Đó là dấu ngoặc thứ hai.
 
-(b) Với hai tinh thể, $\hat{A}\hat{B} + \hat{B}\hat{A} = 0$, xem @ex:cmt-crystals. Vậy phần thực là $-\langle A\rangle\langle B\rangle$. Các trung bình là $\langle A\rangle = 0{,}75 - 0{,}25 = 0{,}5$ và $\langle B\rangle = 2 \times 0{,}866 \times 0{,}5 \times \cos 60° = 0{,}433$. Tích của chúng là 0,217. Và $0{,}5625 + 0{,}0469 = 0{,}609$, tức là $0{,}781^2$.
+(b) Với hai tinh thể, $\hat{A}\hat{B} + \hat{B}\hat{A} = 0$, xem @ex:cmt-crystals. Vậy phần thực là $-\langle A\rangle\langle B\rangle$. Các trung bình là $\langle A\rangle = 0{,}75 - 0{,}25 = 0{,}5$ và $\langle B\rangle = 2 \times 0{,}866 \times 0{,}5 \times \cos 60° = 0{,}433$. Tích của chúng là 0,2165. Và $0{,}5625 + 0{,}0469 = 0{,}609$. Căn bậc hai là 0,781, đúng như trong hình.
 
 (c) $\lvert f\rangle$ và $\lvert g\rangle$ đều trực giao với $\lvert\psi\rangle$. Với một photon, chỉ có một trạng thái như thế, nếu không kể một thừa số. Vậy hai mũi tên nằm trên một đường thẳng, và bước 2 không làm mất gì. Hệ thức mới giữ lại tất cả ở bước 3. Vậy không có gì bị mất.
 

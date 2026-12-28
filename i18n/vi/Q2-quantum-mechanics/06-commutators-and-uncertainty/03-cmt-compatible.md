@@ -1,7 +1,7 @@
 ---
 title: Những đại lượng có thể cùng xác định
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/03-cmt-compatible.md
-source_hash: "6df316e4"
+source_hash: "2f8e9d53"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $\hat{M}$ là chiếc gương, nó đổi chỗ giếng đầu và giếng cuố
 
 *Các trạng thái.* Gương có giá trị $+1$ với các danh sách $(u, v, u)$ và $-1$ với $(u, 0, -u)$. Loại thứ hai chỉ là một trạng thái duy nhất, $(1, 0, -1)/\sqrt2$. $\hat{H}$ biến nó thành ba số không, nên năng lượng của nó là 0. Với loại thứ nhất, $\hat{H}$ cho $(-v, -2u, -v)$. Danh sách này phải bằng $E\,(u, v, u)$. Vậy $-v = Eu$ và $-2u = Ev$, tức là $E^2 = 2$. Các trạng thái là $(1, \sqrt2, 1)/2$ với $E = -\sqrt2$ và $(1, -\sqrt2, 1)/2$ với $E = +\sqrt2$.
 
-Ta đã không cần đến một phương trình bậc ba. Gương đã phân loại các trạng thái trước khi ta bắt đầu.
+@fig:cmt-three-wells vẽ ba trạng thái ấy. Ta đã không cần đến một phương trình bậc ba. Gương đã phân loại các trạng thái trước khi ta bắt đầu.
 :::
 
 ::: figure fig:cmt-three-wells {fig=q2-06-three-wells width=1}

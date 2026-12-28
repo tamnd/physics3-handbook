@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/summary.md
-source_hash: "2d10eb30"
+source_hash: "12e0ee6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,12 +31,14 @@ reviewed_by: ""
 | $T$, $K$ | xoay quyển sách trên bàn, và lật nó | @sec:cmt-order |
 | $\hat{P}_\theta$ | phép chiếu của tấm phim có trục ở góc $\theta$ | @sec:cmt-order |
 | $\hat{S}$, $\hat{R}$ | phép kéo giãn, và phép quay một phần tư vòng | @sec:cmt-order |
+| $\hat{B}$ | toán tử của một đại lượng thứ hai $B$ | @sec:cmt-order |
 | $[\hat{A}, \hat{B}]$ | giao hoán tử của hai toán tử | @sec:cmt-order |
 | $\hat{C}$ | đại lượng hỏi ánh sáng quay theo chiều nào | @sec:cmt-order |
 | $\hat{G}$ | toán tử Hermite trong một giao hoán tử | @sec:cmt-order |
 | $\hat{D}$, $d$ | toán tử dời một trạng thái, và khoảng dời | @sec:cmt-xp |
 | $\hat{M}$, $\hat{M}_1$, $\hat{M}_2$ | các gương | @sec:cmt-compatible |
 | $\Delta A$, $\Delta B$ | độ tản của hai đại lượng | @sec:cmt-robertson |
-| $\lvert f\rangle$, $\lvert g\rangle$ | các phần vuông góc với trạng thái do $\hat{A}$ và $\hat{B}$ tạo ra | @sec:cmt-robertson |
+| $\lvert f\rangle$ | phần của $\hat{A}\lvert\psi\rangle$ vuông góc với trạng thái | @sec:cmt-robertson |
+| $\lvert g\rangle$ | phần của $\hat{B}\lvert\psi\rangle$ vuông góc với trạng thái | @sec:cmt-robertson |
 | $z$ | số phức $\langle f\vert g\rangle$ | @sec:cmt-robertson |
 | $\varphi$ | góc giữa hai thành phần của một photon | @sec:cmt-robertson |

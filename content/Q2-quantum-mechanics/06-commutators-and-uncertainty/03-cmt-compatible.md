@@ -38,7 +38,7 @@ $\hat{M}$ is the mirror, which exchanges the first and the last well. Find the c
 
 *States.* The mirror has the value $+1$ for the lists $(u, v, u)$ and $-1$ for $(u, 0, -u)$. The second kind is one single state, $(1, 0, -1)/\sqrt2$. $\hat{H}$ makes three zeros of it, so its energy is 0. For the first kind $\hat{H}$ gives $(-v, -2u, -v)$. This must be $E\,(u, v, u)$. So $-v = Eu$ and $-2u = Ev$, which means $E^2 = 2$. The states are $(1, \sqrt2, 1)/2$ with $E = -\sqrt2$ and $(1, -\sqrt2, 1)/2$ with $E = +\sqrt2$.
 
-We did not need a cubic equation. The mirror has sorted the states before we started.
+@fig:cmt-three-wells shows the three states. We did not need a cubic equation. The mirror has sorted the states before we started.
 :::
 
 ::: figure fig:cmt-three-wells {fig=q2-06-three-wells width=1}
