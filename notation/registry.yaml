@@ -5484,6 +5484,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the ratio of the rate at the foot to the rate on the roof'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the reflectance of each mirror'
@@ -5663,6 +5666,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the angle by which a moving cube seems turned in a photograph'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the phase of the wave at one place'
@@ -10205,6 +10211,22 @@ symbols:
   - latex: '\tau_\mu'
     macro: '\tau_\mu'
     meaning: 'the mean life of the muon at rest, \qty{2.197}{\micro s}'
+    volume: R1
+  - latex: 'w_\mathrm{near}'
+    macro: 'w_\mathrm{near}'
+    meaning: 'the width of the near face of a moving cube in a photograph'
+    volume: R1
+  - latex: 'w_\mathrm{rear}'
+    macro: 'w_\mathrm{rear}'
+    meaning: 'the width of the rear face of a moving cube in a photograph'
+    volume: R1
+  - latex: 'N_\mathrm{r}'
+    macro: 'N_\mathrm{r}'
+    meaning: 'the number of muons counted on the roof'
+    volume: R1
+  - latex: 'N_\mathrm{f}'
+    macro: 'N_\mathrm{f}'
+    meaning: 'the number of muons counted at the foot of the building'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
