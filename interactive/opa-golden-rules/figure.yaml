@@ -1,0 +1,82 @@
+# E2, chapter 5, fig:opa-gain-vs-a. The closed-loop gain G = A_0/(1 + A_0 beta_f) of eq:opa-loop against the open-loop
+# gain A_0, as figs/E2/e2-05-gain-vs-a.py. The reader sets A_0 (on a log scale, by its power of ten lga) and the ideal
+# gain g = 1/beta_f; the shaded band is the range of the MCP6002, 25 100 to 398 000. The difference of the inputs is
+# v_out/A_0 for the output of 2.2 V of the opening. The start values, A_0 = 10^5.6 (the typical 398 000) and g = 11,
+# give G = 10.9997 and 5.5 microvolts between the inputs, as in the text.
+inputs:
+  - key: lga
+    label:
+      en: "Open-loop gain, <var>A</var><sub>0</sub>, as a power of ten (3 is 1000, 6 is a million)"
+      vi: "Hệ số khuếch đại vòng hở, <var>A</var><sub>0</sub>, theo luỹ thừa của mười (3 là 1000, 6 là một triệu)"
+    min: 0
+    max: 6
+    step: 0.05
+    start: 5.6
+  - key: g
+    label:
+      en: "Ideal gain, 1/<var>β</var><sub>f</sub>"
+      vi: "Hệ số khuếch đại lí tưởng, 1/<var>β</var><sub>f</sub>"
+    min: 1
+    max: 100
+    step: 1
+    start: 11
+readout:
+  - key: A0
+    label:
+      en: "Open-loop gain, <var>A</var><sub>0</sub>"
+      vi: "Hệ số khuếch đại vòng hở, <var>A</var><sub>0</sub>"
+    digits: 0
+  - key: loop
+    label:
+      en: "Gain round the loop, <var>A</var><sub>0</sub><var>β</var><sub>f</sub>"
+      vi: "Hệ số khuếch đại đi hết một vòng, <var>A</var><sub>0</sub><var>β</var><sub>f</sub>"
+    digits: 1
+  - key: G
+    label:
+      en: "Closed-loop gain, <var>G</var>"
+      vi: "Hệ số khuếch đại vòng kín, <var>G</var>"
+    digits: 4
+  - key: short
+    label:
+      en: "Below the ideal gain by"
+      vi: "Thấp hơn hệ số khuếch đại lí tưởng"
+    unit: "%"
+    digits: 3
+  - key: dv
+    label:
+      en: "Difference of the inputs at an output of 2.2 V, <var>v</var><sub>+</sub> − <var>v</var><sub>−</sub>"
+      vi: "Hiệu điện thế giữa hai đầu vào khi đầu ra là 2,2 V, <var>v</var><sub>+</sub> − <var>v</var><sub>−</sub>"
+    unit: "µV"
+    digits: 1
+say:
+  good:
+    en: "The gain round the loop is {loop}, so the closed-loop gain is {G}, only {short} % below {g}. The inputs differ by {dv} µV: the golden rules hold, and the resistors set the gain."
+    vi: "Hệ số khuếch đại đi hết một vòng là {loop}, nên hệ số khuếch đại vòng kín là {G}, chỉ thấp hơn {g} có {short} %. Hai đầu vào chênh nhau {dv} µV: hai quy tắc vàng đúng, và các điện trở quyết định hệ số khuếch đại."
+  fair:
+    en: "The gain round the loop is {loop}. The closed-loop gain is {G}, {short} % below {g}: the resistors still set most of it, but the chip now shows."
+    vi: "Hệ số khuếch đại đi hết một vòng là {loop}. Hệ số khuếch đại vòng kín là {G}, thấp hơn {g} tới {short} %: các điện trở vẫn quyết định phần lớn, nhưng vi mạch đã lộ ra."
+  poor:
+    en: "The gain round the loop is only {loop}. The closed-loop gain is {G}, {short} % below {g}: it follows the chip, and the golden rules fail."
+    vi: "Hệ số khuếch đại đi hết một vòng chỉ là {loop}. Hệ số khuếch đại vòng kín là {G}, thấp hơn {g} tới {short} %: nó đi theo vi mạch, và hai quy tắc vàng không còn đúng."
+checks:
+  # the typical MCP6002 of the text: 10^5.6 = 398 000, G = 10.9997, 5.5 microvolts between the inputs
+  - in: {}
+    out: {G: 10.999696070139597, short: 0.002762998730931293, dv: 5.526150149321081, say: good}
+  # the least MCP6002, 25 100: G = 10.9952
+  - in: {lga: 4.4}
+    out: {G: 10.995185011805761, short: 0.04377261994762209, dv: 87.58357752176931, say: good}
+  # A_0 = 1000: about 1 % low
+  - in: {lga: 3}
+    out: {G: 10.880316518298715, short: 1.0880316518298714, dv: 2200, say: fair}
+  # near A_0 beta_f = 1, where G is half of 11
+  - in: {lga: 1.05}
+    out: {G: 5.5545006718672125, short: 49.50453934666172, dv: 196075.20638942398, say: poor}
+  # the left end: A_0 = 1
+  - in: {lga: 0}
+    out: {G: 0.9166666666666667, short: 91.66666666666667, dv: 2200000, say: poor}
+  # a gain of 100 on a chip of a million
+  - in: {lga: 6, g: 100}
+    out: {G: 99.9900009999, short: 0.009999000099990002, dv: 2.2, say: good}
+  # a follower on a chip of 100
+  - in: {lga: 2, g: 1}
+    out: {G: 0.9900990099009901, short: 0.9900990099009901, dv: 22000, say: fair}

@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-02-step.py in Vietnamese.
+'63 \%': '63 \%'
+'$\tau = 2.46\ \mathrm{yr}$': '$\tau = 2{,}46\ \text{năm}$'
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
+? 'A graph of the warming in kelvin, from 0 to 0.3, against the time in years from 0 to 12. A curve rises from the origin, fast at first and then more slowly, towards a dashed level line at 0.265 K. Dotted lines from 2.46 years on the time axis and from 0.167 K on the warming axis meet on the curve. A thin straight line from the origin reaches the dashed line at 2.46 years.'
+: 'Một đồ thị độ tăng nhiệt độ theo kelvin, từ 0 đến 0,3, theo thời gian tính bằng năm từ 0 đến 12. Một đường cong đi lên từ gốc toạ độ, lúc đầu nhanh rồi chậm dần, tiến tới một đường nằm ngang nét đứt ở 0,265 K. Các đường chấm chấm xuất phát từ 2,46 năm trên trục thời gian và từ 0,167 K trên trục độ tăng nhiệt độ gặp nhau trên đường cong. Một đường thẳng mảnh từ gốc toạ độ chạm đường nét đứt tại 2,46 năm.'

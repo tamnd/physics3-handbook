@@ -1,7 +1,7 @@
 ---
 title: Cân bằng năng lượng của Trái Đất
 source: content/B2-energy-and-environmental-physics/02-the-earths-energy-balance/index.md
-source_hash: "734b65cf"
+source_hash: "9aab962b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Khi Mặt Trời ở thiên đỉnh, nó chiếu tới mỗi mét vuông ở đ�
 
 Những con số này đặt ra một câu hỏi. Nếu Trái Đất là một quả cầu nhận ánh nắng rồi trả hết lại dưới dạng hồng ngoại thì nó ấm đến mức nào. Câu trả lời, khoảng $\qty{255}{K}$, lạnh hơn nhiều so với mặt đất nơi chúng ta sống. Hình đã cho một gợi ý đầu tiên: mặt đất phát lên nhiều hồng ngoại hơn lượng ánh nắng nó nhận, vì khí quyển gửi hồng ngoại trở xuống mặt đất.
 
-Chương này xây dựng cân bằng năng lượng của một hành tinh từng bước một. Trước hết là ánh nắng tới Trái Đất, cách một hành tinh hình cầu chia nó ra, và cách nó đổi theo vĩ độ và theo mùa. Sau đó ta đo phần bị gửi trở lại, tức suất phản chiếu, bằng số liệu của CERES. Tiếp theo ta cân ánh nắng được hấp thụ với hồng ngoại phát ra và tìm nhiệt độ phát xạ. Mặt Trăng, với ngày nóng và đêm lạnh, giúp kiểm tra kết quả bằng số đo thật.
+Chương này xây dựng cân bằng năng lượng của một hành tinh từng bước một. Trước hết là ánh nắng tới Trái Đất, cách một hành tinh hình cầu chia nó ra, và cách nó đổi theo vĩ độ và theo mùa. Sau đó ta đo phần bị gửi trở lại, tức suất phản chiếu, bằng số liệu của CERES. Tiếp theo ta cân ánh nắng được hấp thụ với hồng ngoại phát ra và tìm nhiệt độ phát xạ. Mặt Trăng, với ngày nóng và đêm lạnh, giúp kiểm tra kết quả bằng số đo thật. Sao Thuỷ, Sao Kim và Sao Hoả kiểm tra nó thêm lần nữa, và cho thấy khí quyển của một hành tinh thêm vào những gì. Cuối cùng ta gán cho Trái Đất một nhiệt dung, đọc xem ngày nay nó lệch khỏi cân bằng bao xa, và đo ánh nắng ở mặt đất bằng một lon sơn đen.
 
 ## Mục tiêu
 
@@ -26,7 +26,10 @@ Sau chương này bạn có thể:
 - viết cân bằng năng lượng của một hành tinh và tính nhiệt độ phát xạ của nó, $\qty{255}{K}$ đối với Trái Đất;
 - tìm sự thay đổi của nhiệt độ phát xạ theo tổng độ rọi Mặt Trời và theo suất phản chiếu;
 - giải thích vì sao một vật có ngày nóng, đêm lạnh có nhiệt độ trung bình thấp hơn căn bậc bốn của trung bình $T^4$, và kiểm tra ý đó bằng số liệu Diviner của Mặt Trăng;
-- đọc từ số liệu CERES cách khí quyển và đại dương mang năng lượng từ vùng nhiệt đới về hai cực.
+- đọc từ số liệu CERES cách khí quyển và đại dương mang năng lượng từ vùng nhiệt đới về hai cực;
+- so sánh nhiệt độ phát xạ và nhiệt độ bề mặt của Sao Thuỷ, Sao Kim, Trái Đất và Sao Hoả, và chỉ ra $\qty{33}{K}$ mà khí quyển của Trái Đất thêm vào;
+- viết phương trình của một hành tinh có nhiệt dung, tìm thời gian hồi phục của nó, và đọc mức mất cân bằng hiện nay vào khoảng $\qty{1}{W/m^2}$;
+- đo ánh nắng trực tiếp bằng một lon nước sơn đen, và ngoại suy nó tới một đường đi không có không khí.
 
 ## Bạn đã sẵn sàng chưa?
 
