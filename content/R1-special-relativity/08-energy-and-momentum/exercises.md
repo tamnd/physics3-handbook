@@ -77,5 +77,5 @@ A gamma ray can split a nucleus of deuterium at rest into a proton and a neutron
 :::
 
 ::: exercise exr:emc-sun-life {level=2 kind=estimation}
-The Sun burns $\qty{5.98e11}{kg}$ of hydrogen each second (@sec:emc-nuclear). About 70 percent of its mass of $\qty{1.99e30}{kg}$ was hydrogen, and about a tenth of the hydrogen lies in the core, hot enough to burn. (a) For how long can the Sun shine at the power of today? (b) What share of its mass will it have lost by then?
+The Sun burns $\qty{5.98e11}{kg}$ of hydrogen each second (@sec:emc-nuclear). About 70 percent of its mass of $\qty{1.99e30}{kg}$ was hydrogen, and about a tenth of the hydrogen lies in the core, hot enough to burn. (a) How long is the whole life of the Sun at the power of today, from its start until the hydrogen of the core is gone? (b) What share of its mass will it have lost by the end?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Giới hạn tốc độ của electron
 source: content/R1-special-relativity/08-energy-and-momentum/04-emc-bertozzi.md
-source_hash: "22d842ff"
+source_hash: "793e842a"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Bốn trong năm thời gian khớp với dự đoán tới $\qty{0.03e-8}{s}$, 
 Các electron của Bertozzi. (a) Tốc độ $u/c$ theo động năng, trên thang logarit từ \qty{0.05}{MeV} đến \qty{20}{MeV}. Đường liền là @eq:emc-beta-k, đường đứt nét là tốc độ $\sqrt{2K/mc^2}$ của Newton, cắt đường chấm $u = c$ tại \qty{0.255}{MeV}. Các chấm là năm lần đo. (b) Thời gian bay hết \qty{8.4}{m}, với cùng các đường và các chấm. Đường chấm là thời gian bay của ánh sáng, \qty{2.80e-8}{s}.
 :::
 
-@fig:emc-bertozzi cho thấy cùng các số liệu đó. Đường của Newton vượt tốc độ ánh sáng tại $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$, thấp hơn cả lần đo đầu tiên. Các tốc độ đo được uốn cong lại và nằm dưới $c$, giống như đường liền.
+@fig:emc-bertozzi cho thấy cùng các số liệu đó. Đường của Newton vượt tốc độ ánh sáng tại $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$, thấp hơn cả lần đo đầu tiên. Các tốc độ đo được uốn cong lại giống như đường liền và dừng ở mức $c$, trong phạm vi sai số của phép đo thời gian.
 
 ::: example ex:emc-bertozzi-run (Lần đo ở 4,5 MeV)
 Các electron \qty{4.5}{MeV} của Bertozzi mất $\qty{2.84e-8}{s}$ để bay hết \qty{8.4}{m}. Tìm thời gian mà @eq:emc-beta-k dự đoán, và thời gian mà Newton dự đoán.

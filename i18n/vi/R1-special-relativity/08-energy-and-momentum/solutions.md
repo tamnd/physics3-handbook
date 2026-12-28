@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/08-energy-and-momentum/solutions.md
-source_hash: "560faebc"
+source_hash: "049cc9e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,14 +40,14 @@ reviewed_by: ""
 1. Biểu thức $\tfrac{1}{2}mu^2$ của Newton bằng $K$ tại $u = c$ khi $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$. Một proton có $u = 0{,}5c$ khi $\gamma_u = 1/\sqrt{0{,}75} = 1{,}15470$, nên $K = 0{,}15470 \times 938{,}272 = \qty{145.15}{MeV}$.
 2. $u/c = \sqrt{0{,}5 \times 1{,}522}/1{,}011 = 0{,}86286$, và $t = \qty{8.4}{m}/(0{,}86286c) = \qty{3.247e-8}{s}$.
 3. Để kiểm tra rằng các electron có đúng năng lượng mà máy gia tốc truyền cho. Nhiệt lượng ứng với mỗi electron khớp với năng lượng đó, nên tốc độ chậm không phải do năng lượng bị mất.
-4. Ở \qty{15}{MeV}, tốc độ của electron bằng $c$ với sai khác $5{,}4 \times 10^{-4}$. Mọi năng lượng nghỉ nhỏ hơn nhiều so với \qty{15}{MeV} đều cho gần như cùng một thời gian, nên lần đo này chỉ cho thấy $u$ vẫn nhỏ hơn $c$.
+4. Ở \qty{15}{MeV}, tốc độ của electron bằng $c$ với sai khác $5{,}4 \times 10^{-4}$. Mọi năng lượng nghỉ nhỏ hơn nhiều so với \qty{15}{MeV} đều cho gần như cùng một thời gian, nên lần đo này chỉ cho thấy $u$ không vượt quá $c$ nhiều hơn sai số của phép đo thời gian.
 :::
 
 ::: answer chk:emc-nuclear
 1. Bari và krypton có $56 + 36 = 92$ proton, bằng số proton của urani, nên các nguyên tử trung hoà ở hai vế đều chứa 92 electron.
 2. $B/A = 28{,}296/4 = \qty{7.074}{MeV}$. Độ hụt khối là $28{,}296/931{,}494 = \qty{0.030377}{u}$, bằng $7{,}53 \times 10^{-3}$ của $\qty{4.032980}{u}$ là khối lượng của hai nguyên tử hiđrô 1 và hai neutron.
 3. Từ động năng của các hạt tham gia. Các sản phẩm có khối lượng lớn hơn các chất tham gia.
-4. $B/A$ của nó nằm ở đỉnh đường cong. Mọi nhóm sản phẩm của một phản ứng phân hạch hay nhiệt hạch của sắt 56 đều có $B/A$ nhỏ hơn, nên @eq:emc-q-binding cho $Q < 0$.
+4. Sắt 56 nằm gần đỉnh đường cong, với $B/A = \qty{8.790}{MeV}$. Hai hạt nhân như thế ghép lại sẽ thành telu 112, chỉ có \qty{8.401}{MeV}. Mọi hạt nhân nhẹ hơn sắt 56 đều có $B/A$ nhỏ hơn, nên mọi cách tách cũng làm nó giảm. Trong cả hai trường hợp, @eq:emc-q-binding cho $Q < 0$. Một hạt nhẹ vẫn có thể ghép với sắt mà tỏa năng lượng, như $^{56}\mathrm{Fe} + {}^{4}\mathrm{He} \to {}^{60}\mathrm{Ni}$ với $Q = \qty{6.3}{MeV}$, vì chính hạt nhân nhẹ leo lên đường cong.
 :::
 
 ::: answer chk:emc-masses-lab
@@ -205,9 +205,9 @@ Các số hạng $E_\gamma^2$ triệt tiêu, và $2E_\gamma Mc^2 = (M_\mathrm{f}
 :::
 
 ::: answer exr:emc-sun-life
-(a) $\qty{2.33e17}{s}$, khoảng 7 tỉ năm. (b) $\qty{9.92e26}{kg}$, năm phần mười nghìn.
+(a) $\qty{2.33e17}{s}$, tổng cộng khoảng 7 tỉ năm. (b) $\qty{9.92e26}{kg}$, năm phần mười nghìn.
 :::
 
 ::: solution exr:emc-sun-life
-(a) Lượng hiđrô có thể cháy là $0{,}1 \times 0{,}7 \times \qty{1.99e30}{kg} = \qty{1.393e29}{kg}$. Với $\qty{5.98e11}{kg}$ mỗi giây, nó đủ dùng trong $\qty{1.393e29}{kg}/\qty{5.98e11}{kg/s} = \qty{2.33e17}{s}$. Một năm có $\qty{3.156e7}{s}$, nên thời gian này là $7{,}4 \times 10^{9}$ năm. (b) Hiđrô mất $7{,}12 \times 10^{-3}$ khối lượng của nó khi cháy. Khi đó Mặt Trời mất $\qty{1.393e29}{kg} \times 7{,}12 \times 10^{-3} = \qty{9.92e26}{kg}$, bằng $4{,}98 \times 10^{-4}$ khối lượng của nó.
+(a) Lượng hiđrô có thể cháy là $0{,}1 \times 0{,}7 \times \qty{1.99e30}{kg} = \qty{1.393e29}{kg}$. Với $\qty{5.98e11}{kg}$ mỗi giây, nó đủ dùng trong $\qty{1.393e29}{kg}/\qty{5.98e11}{kg/s} = \qty{2.33e17}{s}$. Một năm có $\qty{3.156e7}{s}$, nên thời gian này là $7{,}4 \times 10^{9}$ năm. Khoảng 4,57 tỉ năm trong đó đã trôi qua. Các mô hình chi tiết của Mặt Trời cho khoảng 10 tỉ năm, vì cuối cùng hơn một phần mười lượng hiđrô sẽ cháy. (b) Hiđrô mất $7{,}12 \times 10^{-3}$ khối lượng của nó khi cháy. Khi đó Mặt Trời mất $\qty{1.393e29}{kg} \times 7{,}12 \times 10^{-3} = \qty{9.92e26}{kg}$, bằng $4{,}98 \times 10^{-4}$ khối lượng của nó.
 :::

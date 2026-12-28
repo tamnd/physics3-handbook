@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/08-energy-and-momentum/exercises.md
-source_hash: "490a8aba"
+source_hash: "1d86454e"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,5 +81,5 @@ Một tia gamma có thể tách một hạt nhân đơteri đứng yên thành m
 :::
 
 ::: exercise exr:emc-sun-life {level=2 kind=estimation}
-Mỗi giây Mặt Trời đốt $\qty{5.98e11}{kg}$ hiđrô (@sec:emc-nuclear). Khoảng 70 phần trăm khối lượng $\qty{1.99e30}{kg}$ của nó lúc đầu là hiđrô, và khoảng một phần mười lượng hiđrô đó nằm trong lõi, đủ nóng để cháy. (a) Mặt Trời có thể chiếu sáng bao lâu với công suất như ngày nay? (b) Đến lúc đó nó sẽ mất bao nhiêu phần khối lượng của mình?
+Mỗi giây Mặt Trời đốt $\qty{5.98e11}{kg}$ hiđrô (@sec:emc-nuclear). Khoảng 70 phần trăm khối lượng $\qty{1.99e30}{kg}$ của nó lúc đầu là hiđrô, và khoảng một phần mười lượng hiđrô đó nằm trong lõi, đủ nóng để cháy. (a) Với công suất như ngày nay, cả cuộc đời của Mặt Trời dài bao lâu, từ lúc bắt đầu cho tới khi hết hiđrô trong lõi? (b) Đến cuối đời, nó sẽ mất bao nhiêu phần khối lượng của mình?
 :::

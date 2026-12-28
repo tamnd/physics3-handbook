@@ -66,7 +66,7 @@ A reaction gives out energy when its products are bound more tightly than what w
 The binding energy for each nucleon against the mass number $A$, for the most tightly bound nucleus of each $A$ in the Atomic Mass Evaluation of 2020. Larger dots mark the nuclei of the two reactions and iron 56 and nickel 62 at the top. The arrows show two reactions that climb the curve. Fusion joins hydrogen 2 and hydrogen 3 into helium 4 and gives \qty{17.59}{MeV}. Fission splits uranium 235 into barium 141 and krypton 92 and gives \qty{173.28}{MeV}.
 :::
 
-Both ways climb towards the top of the curve. For fission, @eq:emc-q-binding gives $141 \times 8.3261 + 92 \times 8.5127 - 235 \times 7.5909 = \qty{173.3}{MeV}$: each of the 235 nucleons of the uranium gains about \qty{0.74}{MeV}. For fusion it gives $28.2957 - 2.2246 - 8.4818 = \qty{17.589}{MeV}$, the result of @ex:emc-dt. The light nuclei climb steeply, so fusion gives more energy for each nucleon. Nuclei near iron can give out energy neither by fusion nor by fission.
+Both ways climb towards the top of the curve. For fission, @eq:emc-q-binding gives $141 \times 8.3261 + 92 \times 8.5127 - 235 \times 7.5909 = \qty{173.3}{MeV}$: each of the 235 nucleons of the uranium gains about \qty{0.74}{MeV}. For fusion it gives $28.2957 - 2.2246 - 8.4818 = \qty{17.589}{MeV}$, the result of @ex:emc-dt. The light nuclei climb steeply, so fusion gives more energy for each nucleon. Near the top the curve is flat: two nuclei near iron need energy to join with each other, and one of them needs energy to split.
 
 ## The Sun
 
@@ -92,5 +92,5 @@ The scale of nuclear energy comes from the scale of nuclear binding. An electron
 1. Why do the masses of the electrons cancel in @ex:emc-fission?
 2. Helium 4 has $B = \qty{28.296}{MeV}$. Find $B/A$, and the share of the mass of its parts that it has lost.
 3. A reaction has $Q < 0$. Where does the energy come from?
-4. Why can a nucleus of iron 56 give out energy neither by fission nor by fusion?
+4. Why do two nuclei of iron 56 need energy to join, and why does one nucleus of iron 56 need energy to split?
 :::

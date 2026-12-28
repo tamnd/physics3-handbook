@@ -36,14 +36,14 @@ title: Solutions
 1. Newton's $\tfrac{1}{2}mu^2$ equals $K$ at $u = c$ when $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$. A proton has $u = 0.5c$ when $\gamma_u = 1/\sqrt{0.75} = 1.15470$, so $K = 0.15470 \times 938.272 = \qty{145.15}{MeV}$.
 2. $u/c = \sqrt{0.5 \times 1.522}/1.011 = 0.86286$, and $t = \qty{8.4}{m}/(0.86286c) = \qty{3.247e-8}{s}$.
 3. To check that the electrons had the energy that the accelerator gave. The heat for each electron matched it, so the slow speeds were not due to lost energy.
-4. At \qty{15}{MeV} the electron moves at $c$ to within $5.4 \times 10^{-4}$. Any rest energy far below \qty{15}{MeV} gives almost the same time, so the run shows only that $u$ stays below $c$.
+4. At \qty{15}{MeV} the electron moves at $c$ to within $5.4 \times 10^{-4}$. Any rest energy far below \qty{15}{MeV} gives almost the same time, so the run shows only that $u$ does not pass $c$ by more than the error of the timing.
 :::
 
 ::: answer chk:emc-nuclear
 1. Barium and krypton have $56 + 36 = 92$ protons, as many as uranium, so the neutral atoms on both sides hold 92 electrons.
 2. $B/A = 28.296/4 = \qty{7.074}{MeV}$. The mass defect is $28.296/931.494 = \qty{0.030377}{u}$, which is $7.53 \times 10^{-3}$ of the $\qty{4.032980}{u}$ of two atoms of hydrogen 1 and two neutrons.
 3. From the kinetic energy of the particles that go in. The products have more mass than the reactants.
-4. Its $B/A$ lies at the top of the curve. Every set of products of a fission or a fusion of iron 56 has a smaller $B/A$, so @eq:emc-q-binding gives $Q < 0$.
+4. Iron 56 lies near the top of the curve, with $B/A = \qty{8.790}{MeV}$. Two of them would make tellurium 112, with only \qty{8.401}{MeV}. Every nucleus lighter than iron 56 has a smaller $B/A$, so every split lowers it too. In both cases @eq:emc-q-binding gives $Q < 0$. A light partner can still join iron with a gain, as in $^{56}\mathrm{Fe} + {}^{4}\mathrm{He} \to {}^{60}\mathrm{Ni}$ with $Q = \qty{6.3}{MeV}$, since the light nucleus climbs.
 :::
 
 ::: answer chk:emc-masses-lab
@@ -201,9 +201,9 @@ The terms $E_\gamma^2$ cancel, and $2E_\gamma Mc^2 = (M_\mathrm{f}^2 - M^2)\,c^4
 :::
 
 ::: answer exr:emc-sun-life
-(a) $\qty{2.33e17}{s}$, about 7 billion years. (b) $\qty{9.92e26}{kg}$, five parts in ten thousand.
+(a) $\qty{2.33e17}{s}$, about 7 billion years in all. (b) $\qty{9.92e26}{kg}$, five parts in ten thousand.
 :::
 
 ::: solution exr:emc-sun-life
-(a) The hydrogen that can burn is $0.1 \times 0.7 \times \qty{1.99e30}{kg} = \qty{1.393e29}{kg}$. At $\qty{5.98e11}{kg}$ each second it lasts $\qty{1.393e29}{kg}/\qty{5.98e11}{kg/s} = \qty{2.33e17}{s}$. A year has $\qty{3.156e7}{s}$, so this is $7.4 \times 10^{9}$ years. (b) The hydrogen loses $7.12 \times 10^{-3}$ of its mass when it burns. The Sun then loses $\qty{1.393e29}{kg} \times 7.12 \times 10^{-3} = \qty{9.92e26}{kg}$, which is $4.98 \times 10^{-4}$ of its mass.
+(a) The hydrogen that can burn is $0.1 \times 0.7 \times \qty{1.99e30}{kg} = \qty{1.393e29}{kg}$. At $\qty{5.98e11}{kg}$ each second it lasts $\qty{1.393e29}{kg}/\qty{5.98e11}{kg/s} = \qty{2.33e17}{s}$. A year has $\qty{3.156e7}{s}$, so this is $7.4 \times 10^{9}$ years. About 4.57 billion years of it are already over. Detailed models of the Sun give about 10 billion years, since in the end more than a tenth of the hydrogen burns. (b) The hydrogen loses $7.12 \times 10^{-3}$ of its mass when it burns. The Sun then loses $\qty{1.393e29}{kg} \times 7.12 \times 10^{-3} = \qty{9.92e26}{kg}$, which is $4.98 \times 10^{-4}$ of its mass.
 :::

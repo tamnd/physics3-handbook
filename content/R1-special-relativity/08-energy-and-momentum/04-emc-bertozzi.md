@@ -34,7 +34,7 @@ Four of the five times agree with the prediction to $\qty{0.03e-8}{s}$, within o
 Bertozzi's electrons. (a) The speed $u/c$ against the kinetic energy, on a log scale from \qty{0.05}{MeV} to \qty{20}{MeV}. The solid curve is @eq:emc-beta-k, the dashed curve is Newton's $\sqrt{2K/mc^2}$, which crosses the dotted line $u = c$ at \qty{0.255}{MeV}. The dots are the five runs. (b) The time of flight over \qty{8.4}{m}, with the same curves and dots. The dotted line is the time of light, \qty{2.80e-8}{s}.
 :::
 
-@fig:emc-bertozzi shows the same data. Newton's curve leaves the speed of light behind at $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$, below the first run. The measured speeds bend over and stay below $c$, as the solid curve does.
+@fig:emc-bertozzi shows the same data. Newton's curve leaves the speed of light behind at $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$, below the first run. The measured speeds bend over like the solid curve and level off at $c$, within the error of the timing.
 
 ::: example ex:emc-bertozzi-run (The run at 4.5 MeV)
 Bertozzi's electrons of \qty{4.5}{MeV} took $\qty{2.84e-8}{s}$ to fly \qty{8.4}{m}. Find the time that @eq:emc-beta-k predicts, and the time that Newton predicts.

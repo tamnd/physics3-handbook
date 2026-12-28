@@ -1,7 +1,7 @@
 ---
 title: Khối lượng trong các phản ứng hạt nhân
 source: content/R1-special-relativity/08-energy-and-momentum/05-emc-nuclear.md
-source_hash: "83f9d0bd"
+source_hash: "efb191ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Một phản ứng tỏa năng lượng khi các sản phẩm của nó liên k�
 Năng lượng liên kết riêng theo số khối $A$, cho hạt nhân liên kết chặt nhất ứng với mỗi $A$ trong bảng khối lượng nguyên tử năm 2020. Các chấm lớn hơn đánh dấu các hạt nhân của hai phản ứng, cùng sắt 56 và niken 62 ở đỉnh. Các mũi tên chỉ hai phản ứng leo lên đường cong. Phản ứng nhiệt hạch ghép hiđrô 2 với hiđrô 3 thành heli 4 và cho \qty{17.59}{MeV}. Phản ứng phân hạch tách urani 235 thành bari 141 và krypton 92 và cho \qty{173.28}{MeV}.
 :::
 
-Cả hai cách đều leo về phía đỉnh của đường cong. Với phản ứng phân hạch, @eq:emc-q-binding cho $141 \times 8{,}3261 + 92 \times 8{,}5127 - 235 \times 7{,}5909 = \qty{173.3}{MeV}$: mỗi nucleon trong 235 nucleon của urani được thêm khoảng \qty{0.74}{MeV}. Với phản ứng nhiệt hạch, nó cho $28{,}2957 - 2{,}2246 - 8{,}4818 = \qty{17.589}{MeV}$, đúng kết quả của @ex:emc-dt. Các hạt nhân nhẹ leo dốc hơn, nên phản ứng nhiệt hạch cho nhiều năng lượng hơn trên mỗi nucleon. Các hạt nhân gần sắt không thể tỏa năng lượng bằng nhiệt hạch, cũng không thể bằng phân hạch.
+Cả hai cách đều leo về phía đỉnh của đường cong. Với phản ứng phân hạch, @eq:emc-q-binding cho $141 \times 8{,}3261 + 92 \times 8{,}5127 - 235 \times 7{,}5909 = \qty{173.3}{MeV}$: mỗi nucleon trong 235 nucleon của urani được thêm khoảng \qty{0.74}{MeV}. Với phản ứng nhiệt hạch, nó cho $28{,}2957 - 2{,}2246 - 8{,}4818 = \qty{17.589}{MeV}$, đúng kết quả của @ex:emc-dt. Các hạt nhân nhẹ leo dốc hơn, nên phản ứng nhiệt hạch cho nhiều năng lượng hơn trên mỗi nucleon. Gần đỉnh, đường cong gần như nằm ngang: hai hạt nhân gần sắt cần năng lượng để ghép với nhau, và một hạt nhân như thế cần năng lượng để tách ra.
 
 ## Mặt Trời
 
@@ -96,5 +96,5 @@ Quy mô của năng lượng hạt nhân bắt nguồn từ quy mô của liên 
 1. Vì sao khối lượng của các electron triệt tiêu nhau trong @ex:emc-fission?
 2. Heli 4 có $B = \qty{28.296}{MeV}$. Tìm $B/A$, và phần khối lượng của các thành phần mà nó đã mất.
 3. Một phản ứng có $Q < 0$. Năng lượng lấy từ đâu ra?
-4. Vì sao một hạt nhân sắt 56 không thể tỏa năng lượng bằng phân hạch, cũng không thể bằng nhiệt hạch?
+4. Vì sao hai hạt nhân sắt 56 cần năng lượng để ghép lại, và một hạt nhân sắt 56 cần năng lượng để tách ra?
 :::

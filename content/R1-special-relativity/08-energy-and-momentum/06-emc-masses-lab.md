@@ -16,15 +16,15 @@ title: "Lab: the curve of binding energy from the masses"
 3. Compare your $B/A$ with the column of the evaluation. The two should agree to a fraction of an electronvolt; a larger gap means an error in a mass or in the unit.
 4. Plot $B/A$ against $A$ for all rows. For each $A$, mark the row with the largest $B/A$.
 5. Find the three nuclides with the largest $B/A$.
-6. The uncertainty of $B$ is the uncertainty of $m(A, Z)$ times $c^2$, since the masses of hydrogen 1 and of the neutron are known far better. Find the uncertainty of $B/A$ for helium 4, iron 56 and uranium 235.
+6. Each mass in @eq:emc-binding brings its uncertainty into $B$. The mass of the neutron enters $N$ times, so its uncertainty counts $N$ times, and the same holds for hydrogen 1 and $Z$. Find the uncertainty of $B/A$ for helium 4, iron 56 and uranium 235, and see which mass gives most of it.
 7. Find $Q$ by @eq:emc-q for three reactions: uranium 235 split into two equal halves, $\mathrm{n} + {}^{235}\mathrm{U} \to {}^{117}\mathrm{Pd} + {}^{116}\mathrm{Pd} + 3\,\mathrm{n}$; two nuclei of iron 56 joined into tellurium 112; and the alpha decay of polonium 210 into lead 206. Find each $Q$ a second time from your binding energies by @eq:emc-q-binding.
 :::
 
 ## What you should find
 
-The file has 2548 nuclides with $A \ge 2$, and your $B/A$ agrees with the column of the evaluation to better than \qty{0.001}{keV}. The curve rises steeply to helium 4 and has its top among the nuclei near iron. The three most tightly bound nuclides are nickel 62 with \qty{8.7946}{MeV}, iron 58 with \qty{8.7923}{MeV} and iron 56 with \qty{8.7904}{MeV}. Nickel 62 wins by \qty{2.3}{keV} for each nucleon. Below the top line of @fig:emc-binding the rows spread down: for each $A$, the nuclides with too many or too few neutrons are bound less.
+The file has 2548 nuclides with $A \ge 2$, and your $B/A$ agrees with the column of the evaluation to better than \qty{0.001}{keV}. The curve rises steeply to helium 4 and has its top among the nuclei near iron. The three most tightly bound nuclides are nickel 62 with \qty{8.7946}{MeV}, iron 58 with \qty{8.7923}{MeV} and iron 56 with \qty{8.7904}{MeV}. Nickel 62 beats iron 58 by \qty{2.3}{keV} for each nucleon, and iron 56 by \qty{4.2}{keV}. Below the top line of @fig:emc-binding the rows spread down: for each $A$, the nuclides with too many or too few neutrons are bound less.
 
-The uncertainties are tiny. For helium 4 the uncertainty of $B/A$ is $\qty{4e-5}{keV}$, for iron 56 \qty{0.005}{keV} and for uranium 235 also \qty{0.005}{keV}. For half of the nuclides it is below \qty{0.05}{keV}, about five parts in a hundred million of the rest energy of a nucleon. The largest, up to about \qty{50}{keV}, belong to light nuclei that live too briefly to weigh well, such as lithium 4.
+The uncertainties are tiny. For iron 56 and uranium 235 the mass $m(A, Z)$ gives almost all of it, and $B/A$ is uncertain by \qty{0.005}{keV} for both. For helium 4 the neutrons give most of it. The mass of a neutron is uncertain by 0.00047 micro-u, that of helium 4 by 0.00016 micro-u. Two neutrons bring 0.00094 micro-u, or \qty{0.88}{eV}, so $B/A$ of helium 4 is uncertain by $\qty{2e-4}{keV}$, as the column of the evaluation says. For half of the nuclides it is below \qty{0.05}{keV}, about five parts in a hundred million of the rest energy of a nucleon. The largest, up to about \qty{50}{keV}, belong to light nuclei that live too briefly to weigh well, such as lithium 4.
 
 The three reactions give these values.
 
