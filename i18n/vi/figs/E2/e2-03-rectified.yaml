@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-03-rectified.py in Vietnamese.
+'Two graphs of voltage against time over 40 milliseconds. The first is the source, a sine between plus and minus 12.7 volts. The second is the load voltage: a row of four bumps, all above zero, one every 10 milliseconds, each with its peak at 10.7 volts and a short flat gap at zero near each crossing of the source. A thin dashed line shows the size of the source voltage above them.': 'Hai đồ thị hiệu điện thế theo thời gian trong 40 mili giây. Đồ thị thứ nhất là nguồn, một đường hình sin giữa cộng và trừ 12,7 vôn. Đồ thị thứ hai là hiệu điện thế trên tải: một dãy bốn bướu, đều nằm trên số không, cứ 10 mili giây một bướu, mỗi bướu có đỉnh 10,7 vôn, và một đoạn ngắn nằm ở không quanh mỗi lần nguồn đổi dấu. Một đường mảnh nét đứt phía trên các bướu cho thấy độ lớn hiệu điện thế nguồn.'
+'(a)~the source': '(a)~nguồn'
+'(b)~the load': '(b)~tải'
