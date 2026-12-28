@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.15pt" height="112.72pt" viewBox="0 0 217.15 112.72">
 <!-- figure s15-11-pulley-a from figs/S15/s15-11-pulley-a.py, function pulley_a; fig:moi-pulley-a -->
-<metadata id="m3-figure">{"name": "s15-11-pulley-a", "source": "figs/S15/s15-11-pulley-a.py", "function": "pulley_a", "labels": ["fig:moi-pulley-a"], "sha256": "19b003ca8de6ae29cbbc95f72a1520a5a234b88e8c0ff45f5871553c316a155b", "sidecar": "8fe39b686f2c80797938cf421c4e193a94b3a593cd5da6d5671e01f2fd3168d3", "alt": "A graph of the acceleration a in metres per second squared, from 0 to 10, against I over R squared in kilograms, from 0 to 2. A dashed level line at the top is marked g. A curve starts on the dashed line at 0, falls steeply and then more slowly, to under 1 at 2 kg. A dot on the curve at 0.50 kg is marked 2.80 m/s squared, with dotted lines from it to the two axes."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-pulley-a", "source": "figs/S15/s15-11-pulley-a.py", "function": "pulley_a", "labels": ["fig:moi-pulley-a"], "sha256": "55139be87f187099e61a4703d3b2c0ba172521afe99098cbcd85fd17d6466bbd", "sidecar": "8fe39b686f2c80797938cf421c4e193a94b3a593cd5da6d5671e01f2fd3168d3", "alt": "A graph of the acceleration a in metres per second squared, from 0 to 10, against I over R squared in kilograms, from 0 to 2. A dashed level line at the top is marked g. A curve starts on the dashed line at 0, falls steeply and then more slowly, to under 1 at 2 kg. A dot on the curve at 0.50 kg is marked 2.80 m/s squared, with dotted lines from it to the two axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

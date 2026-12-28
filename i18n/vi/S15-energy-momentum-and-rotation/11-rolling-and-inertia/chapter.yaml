@@ -1,0 +1,11 @@
+title: Mômen quán tính
+budget: 24
+concepts: [moment-of-inertia-s15, newtons-second-law-for-rotation, rotational-kinetic-energy-s15, rolling-without-slipping-s15]
+figures: []
+sims: []
+data: []
+sources: [urone2022, ling2016, rimoldini2005]
+source: content/S15-energy-momentum-and-rotation/11-rolling-and-inertia/chapter.yaml
+source_hash: "1ea5c4f6"
+translator: agent
+reviewed_by: ""

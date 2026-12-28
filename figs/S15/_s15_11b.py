@@ -23,7 +23,7 @@ import math
 try:
     import numpy as np
     from phb.figlib import style
-    from phb.figlib.style import tint
+    from phb.figlib.tikz import tint
 except ImportError:  # the numbers below need neither
     np = style = tint = None
 

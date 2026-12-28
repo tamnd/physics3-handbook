@@ -8,7 +8,8 @@ The arrows are to scale with each other.
 
 import numpy as np
 
-from _s15_10a import turn_arrow, wheel
+from _s15_10a import wheel
+from _s15_11b import turn_arrow
 
 from phb.figlib import figure
 from phb.figlib import physics as ph

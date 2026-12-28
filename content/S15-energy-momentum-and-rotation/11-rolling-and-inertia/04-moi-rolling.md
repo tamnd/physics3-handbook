@@ -11,7 +11,7 @@ A wheel that rolls along the ground has two motions at once. Its centre moves fo
 Seen from the centre, the turn moves each point of the rim at the speed $\omega r$, along the rim, by @eq:rot-speed. At the bottom point, the turn moves the rim backward while the centre moves forward. This point is at rest only when the two speeds are equal:
 $$ v = \omega r . $$ {#eq:moi-rolling}
 
-At the top, both motions point forward, so the top moves at $v + \omega r = 2v$, @fig:moi-rolling-wheel. In one turn, the wheel moves forward by its circumference $2\pi r$. Here $v$ is the speed of the centre over the ground. As in Chapter 10, $\omega$ is in rad/s (math3:S19, Chapter 6).
+At the top, both motions point forward, so the top moves at $v + \omega r = 2v$, @fig:moi-rolling-wheel. In one turn, the wheel moves forward by its circumference $2\pi r$. As in Chapter 10, $\omega$ is in rad/s (math3:S19, Chapter 6).
 
 ::: figure fig:moi-rolling-wheel {fig=s15-11-rolling-wheel width=0.9}
 A wheel that rolls to the right without slipping, seen from the ground. (a) The motion of the centre moves every point at $v$. (b) The turn about the centre moves the top forward and the bottom back, each at $\omega r$. (c) Their sum, with $v = \omega r$: the top moves at $2v$, and the bottom point is at rest for an instant.
@@ -21,7 +21,7 @@ On a slope, static friction at the bottom point keeps the wheel from skidding. I
 
 ## The energy of a turning body
 
-A turning body has kinetic energy, even when its centre stays still. Each small piece of mass $m$ at the distance $r$ from the axis moves at $\omega r$, by @eq:rot-speed. By @eq:kpe-kinetic, its kinetic energy is $\frac{1}{2} m (\omega r)^2 = \frac{1}{2} m r^2 \omega^2$. All the pieces share one $\omega$, so the sum over the pieces is $\frac{1}{2}\omega^2$ times the sum of their $m r^2$. That sum is $I$, by @eq:moi-sum. So a body that turns about a fixed axis has the **rotational kinetic energy** [@urone2022, Section 10.4]
+Does a wheel that turns in place have kinetic energy? It does, even though its centre stays still. Each small piece of mass $m$ at the distance $r$ from the axis moves at $\omega r$, by @eq:rot-speed. By @eq:kpe-kinetic, its kinetic energy is $\frac{1}{2} m (\omega r)^2 = \frac{1}{2} m r^2 \omega^2$. All the pieces share one $\omega$, so the sum over the pieces is $\frac{1}{2}\omega^2$ times the sum of their $m r^2$. That sum is $I$, by @eq:moi-sum. So a body that turns about a fixed axis has the **rotational kinetic energy** [@urone2022, Section 10.4]
 $$ K_\text{rot} = \frac{1}{2} I\omega^2 . $$ {#eq:moi-krot}
 
 This has the form of $\frac{1}{2} m v^2$, with $I$ for $m$ and $\omega$ for $v$, as in @tbl:moi-twins. The disc of @ex:moi-pulley, with $I = \qty{0.0050}{kg m^2}$, has \qty{4.0}{J} when it turns at \qty{40}{rad/s}.
@@ -45,7 +45,7 @@ The speed is the positive square root (math3:S15, Chapter 2):
 $$ v = \sqrt{\frac{2 g h}{1 + I/(m r^2)}} . $$ {#eq:moi-rolling-speed}
 :::
 
-The mass and the radius do not appear on their own; only the number $I/(m r^2)$ does. So all bodies with the mass spread in the same way reach the same speed, whatever their mass and size. A block that slides with no friction does not turn, and $I = 0$ gives $v = \sqrt{2 g h}$, as in Chapter 4. A larger $I/(m r^2)$ gives a smaller speed, because more of the energy goes into turning.
+The mass and the radius do not appear on their own; only the number $I/(m r^2)$ does. So all bodies with the mass spread in the same way reach the same speed. A block that slides with no friction does not turn, and $I = 0$ gives $v = \sqrt{2 g h}$, as in Chapter 4. A larger $I/(m r^2)$ gives a smaller speed, because more of the energy goes into turning.
 
 On a board of length $L$ at the angle $\theta$, a body that has rolled a distance $d$ along it has lost the height $d\sin\theta$. By @eq:moi-rolling-speed, $v^2$ then grows in proportion to $d$. By S14's @eq:acc-v2, $v^2 = 2 a d$ from rest, so the acceleration is constant [@ling2016, Section 11.1]:
 $$ a = \frac{g\sin\theta}{1 + I/(m r^2)} . $$ {#eq:moi-slope-a}
@@ -111,7 +111,7 @@ Check: the heavy can has twice the energy to share among twice the mass: $\frac{
 
 ## The race of the four bodies
 
-The opening raced four bodies: a full can of a thin drink, a solid ball, an empty can and a ring. @eq:moi-slope-a puts them in order by $I/(m r^2)$ and nothing else. The empty can is a thin wall with two ends. Its ends hold about a fifth of its metal and are discs, so its $I/(m r^2)$ is a little less than 1, about 0.9. In the full can, the thin drink hardly turns on a short run, so @sec:moi-shapes gave it a rough value of about 0.04. The ball has 0.4, and the ring has 1.
+Which body reaches the bottom first? The opening raced four bodies: a full can of a thin drink, a solid ball, an empty can and a ring. @eq:moi-slope-a puts them in order by $I/(m r^2)$ and nothing else. The empty can is a thin wall with two ends. Its ends hold about a fifth of its metal and are discs, so its $I/(m r^2)$ is a little less than 1, about 0.9. In the full can, the thin drink hardly turns on a short run, so @sec:moi-shapes gave it a rough value of about 0.04. The ball has 0.4, and the ring has 1.
 
 @fig:moi-energy-bars shows where the energy goes at the bottom. Each body starts with the same $m g h$ for each kilogram. The full can puts about 4 % of it into turning, the ball 29 %, the empty can 47 % and the ring 50 %. The rest moves the centre down the board.
 

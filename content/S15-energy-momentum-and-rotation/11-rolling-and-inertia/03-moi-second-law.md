@@ -29,7 +29,7 @@ Take a wheel that is a solid disc of mass $M$ and radius $R$, on a fixed axle wi
 The mass has two forces on it: its weight $m g$ down and the tension $F_T$ of the string up, as in @sec:spr-tension. It speeds up downward, so take down as positive. By @eq:snd-second-law,
 $$ m g - F_T = m a . $$
 
-The wheel has three forces on it. The tension $F_T$ pulls down at the rim. Its weight $M g$ acts down at the centre, and the axle pushes up at the centre with a force $F_A$. The weight and the push of the axle act at the axis, so their torques are zero. The string leaves the rim along a tangent, so the tension has the lever arm $R$, by @eq:trq-torque. By @eq:moi-second-law,
+What does the string do to the wheel? The wheel has three forces on it. The tension $F_T$ pulls down at the rim. Its weight $M g$ acts down at the centre, and the axle pushes up at the centre with a force $F_A$. The weight and the push of the axle act at the axis, so their torques are zero. The string leaves the rim along a tangent, so the tension has the lever arm $R$, by @eq:trq-torque. By @eq:moi-second-law,
 $$ F_T R = I\alpha . $$
 
 The string does not slip or stretch. So the mass moves as far as a point of the rim. Its acceleration is the tangential acceleration of the rim, $a = \alpha R$, by @eq:rot-tangential. Put $\alpha = a/R$ into the equation of the wheel, and $F_T = (I/R^2)\,a$. Add this to the equation of the mass, and $m g = (m + I/R^2)\,a$, so
