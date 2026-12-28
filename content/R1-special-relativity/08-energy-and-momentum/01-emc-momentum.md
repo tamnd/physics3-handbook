@@ -6,9 +6,9 @@ In Newton's mechanics the momentum of a body is $m\mathbf{u}$, and the total mom
 
 ## A glancing collision
 
-Alice rests in the frame $S$, and Bob rests in the frame $S'$, which moves at the speed $v$ along the $x$ axis of $S$. Each has a ball, and the two balls are equal. Alice throws her ball $A$ along $+y$ at the speed $u$. Bob throws his ball $B$ along $-y'$ at the same speed $u$, by his own clocks and rods. The balls meet, touch and bounce back. Alice sees her ball come straight back along $-y$ at the speed $u$.
+Alice rests in the frame $S$, and Bob rests in the frame $S'$, which moves at the speed $v$ along the $x$ axis of $S$. Each has a ball, and the two balls are equal. Alice throws ball $A$ along $+y$ at the speed $u$. Bob throws ball $B$ along $-y'$ at the same speed $u$, by Bob's own clocks and rods. The balls meet, touch and bounce back. Alice sees ball $A$ come straight back along $-y$ at the speed $u$.
 
-The setup is symmetric. Turn the picture of $S$ by half a turn, and it becomes the picture of $S'$, with the roles of the balls swapped. So Bob sees his ball come straight back along $+y'$ at the speed $u$. Each ball keeps the $x$ part of its velocity, since the push between the balls acts along $y$.
+The setup is symmetric. Turn the picture of $S$ by half a turn, and it becomes the picture of $S'$, with the roles of the balls swapped. So Bob sees ball $B$ come straight back along $+y'$ at the speed $u$. Each ball keeps the $x$ part of its velocity, since the push between the balls acts along $y$.
 
 Alice measures the velocity of Bob's ball with @eq:lrt-add-across. In $S'$ ball $B$ has $u'_x = 0$ and $u'_y = \mp u$, so in $S$ it has
 
@@ -79,7 +79,7 @@ An electric field of \qty{1}{MV/m} pushes an electron along $x$ from rest. Find 
 :::
 
 ::: check chk:emc-momentum
-1. In the collision of @fig:emc-collision, Bob throws his ball at $0.3c$ instead, with $v = 0.6c$ as before. Find the velocity of ball $B$ in $S$ before the collision.
+1. In the collision of @fig:emc-collision, Bob throws ball $B$ at $0.3c$ instead, with $v = 0.6c$ as before. Find the velocity of ball $B$ in $S$ before the collision.
 2. Find the momentum of a proton at $0.6c$ in MeV/$c$, and the momentum Newton would give it.
 3. Why does the derivation let $u$ go to zero, and why is the result still good at large $u$?
 4. A constant force acts on a body from rest. Does its momentum have an upper limit? Does its speed?

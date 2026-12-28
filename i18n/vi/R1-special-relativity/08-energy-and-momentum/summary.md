@@ -12,7 +12,7 @@ reviewed_by: ""
 - Công thực hiện lên một vật xuất phát từ trạng thái đứng yên bằng động năng của nó, $K = (\gamma_u - 1)\,mc^2$. Ở tốc độ thấp, $K = \tfrac{1}{2}mu^2 + \tfrac{3}{8}mu^4/c^2 + \dots$. Một electron \qty{10}{MeV} chuyển động với tốc độ $0{,}99882c$, chứ không phải $6{,}26c$ như Newton cho.
 - Năng lượng của một vật là $E = \gamma_u mc^2 = K + mc^2$, và $E_0 = mc^2$ là năng lượng nghỉ của nó. Hai cục dính vào nhau tạo thành một cục khối lượng $2\gamma_u m$: động năng của chúng trở thành khối lượng. Khối lượng của một vật bằng năng lượng nghỉ của nó chia cho $c^2$, và một pin điện thoại đã sạc đầy nặng hơn \qty{7.7e-13}{kg}.
 - Khối lượng $m$ như nhau trong mọi hệ quy chiếu. Nó là khối lượng bất biến của hạt, và nó không tăng theo tốc độ.
-- Năng lượng và động lượng thoả mãn $E^2 = (pc)^2 + (mc^2)^2$ và $\mathbf{u} = \mathbf{p}c^2/E$, một tam giác vuông có hai cạnh góc vuông là $mc^2$ và $pc$. Một electron có $K = \qty{1}{MeV}$ thì có $pc = \qty{1.422}{MeV}$ và chuyển động với tốc độ $0{,}941c$.
+- Năng lượng và động lượng thỏa mãn $E^2 = (pc)^2 + (mc^2)^2$ và $\mathbf{u} = \mathbf{p}c^2/E$, một tam giác vuông có hai cạnh góc vuông là $mc^2$ và $pc$. Một electron có $K = \qty{1}{MeV}$ thì có $pc = \qty{1.422}{MeV}$ và chuyển động với tốc độ $0{,}941c$.
 - Một hạt có khối lượng bằng không có $E = pc$ và chuyển động với tốc độ $c$ trong mọi hệ quy chiếu. Ánh sáng mang động lượng $E/c$, và ánh sáng Mặt Trời ở 1 au ép lên một bề mặt đen với áp suất $\qty{4.54e-6}{Pa}$.
 
 ## Kí hiệu

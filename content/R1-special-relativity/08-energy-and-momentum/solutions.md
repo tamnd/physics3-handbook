@@ -83,7 +83,7 @@ By @eq:emc-kinetic, $K = (\gamma_u - 1) \times \qty{0.511}{MeV}$. At $0.5c$, $\g
 :::
 
 ::: answer exr:emc-kettle
-\qty{5.59e-12}{kg}, a part of $3.7 \times 10^{-12}$.
+\qty{5.59e-12}{kg}, which is $3.7 \times 10^{-12}$ of its mass.
 :::
 
 ::: solution exr:emc-kettle

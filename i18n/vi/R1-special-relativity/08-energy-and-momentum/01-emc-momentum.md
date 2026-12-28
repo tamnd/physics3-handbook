@@ -1,7 +1,7 @@
 ---
 title: Động lượng bảo toàn trong mọi hệ quy chiếu
 source: content/R1-special-relativity/08-energy-and-momentum/01-emc-momentum.md
-source_hash: "bbe797c3"
+source_hash: "3097c0a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ Trong cơ học Newton, động lượng của một vật là $m\mathbf{u}$, v�
 
 ## Một va chạm sượt
 
-Alice đứng yên trong hệ quy chiếu $S$, còn Bob đứng yên trong hệ quy chiếu $S'$, chuyển động với tốc độ $v$ dọc trục $x$ của $S$. Mỗi người có một quả bóng, và hai quả bóng giống hệt nhau. Alice ném quả bóng $A$ của mình theo chiều $+y$ với tốc độ $u$. Bob ném quả bóng $B$ của mình theo chiều $-y'$ với cùng tốc độ $u$, đo bằng đồng hồ và thước của chính anh. Hai quả bóng gặp nhau, chạm vào nhau rồi nảy ngược lại. Alice thấy quả bóng của mình quay thẳng về theo chiều $-y$ với tốc độ $u$.
+Alice đứng yên trong hệ quy chiếu $S$, còn Bob đứng yên trong hệ quy chiếu $S'$, chuyển động với tốc độ $v$ dọc trục $x$ của $S$. Mỗi người có một quả bóng, và hai quả bóng giống hệt nhau. Alice ném quả bóng $A$ theo chiều $+y$ với tốc độ $u$. Bob ném quả bóng $B$ theo chiều $-y'$ với cùng tốc độ $u$, đo bằng đồng hồ và thước của chính Bob. Hai quả bóng gặp nhau, chạm vào nhau rồi nảy ngược lại. Alice thấy quả bóng $A$ quay thẳng về theo chiều $-y$ với tốc độ $u$.
 
-Cách bố trí này có tính đối xứng. Quay hình vẽ của $S$ nửa vòng, nó trở thành hình vẽ của $S'$, với vai trò của hai quả bóng đổi cho nhau. Vậy Bob thấy quả bóng của mình quay thẳng về theo chiều $+y'$ với tốc độ $u$. Mỗi quả bóng giữ nguyên phần $x$ của vận tốc, vì lực đẩy giữa hai quả bóng hướng theo $y$.
+Cách bố trí này có tính đối xứng. Quay hình vẽ của $S$ nửa vòng, nó trở thành hình vẽ của $S'$, với vai trò của hai quả bóng đổi cho nhau. Vậy Bob thấy quả bóng $B$ quay thẳng về theo chiều $+y'$ với tốc độ $u$. Mỗi quả bóng giữ nguyên phần $x$ của vận tốc, vì lực đẩy giữa hai quả bóng hướng theo $y$.
 
 Alice đo vận tốc quả bóng của Bob bằng @eq:lrt-add-across. Trong $S'$ quả bóng $B$ có $u'_x = 0$ và $u'_y = \mp u$, nên trong $S$ nó có
 
@@ -79,11 +79,11 @@ Một điện trường \qty{1}{MV/m} đẩy một electron dọc $x$ từ trạ
 
 *Lời giải.* Lực là $eE$, lực này làm năng lượng của electron tăng \qty{1}{MeV} trên mỗi mét. Trong thời gian $t$, tích $pc$ tăng một lượng $Fct = \qty{1}{MeV/m} \times \qty{0.29979}{m/ns} \times t$. Sau \qty{1}{ns}, $pc = \qty{0.29979}{MeV}$. Electron có $mc^2 = \qty{0.51100}{MeV}$, nên theo @eq:emc-constant-force, $u/c = 0{,}29979/\sqrt{0{,}29979^2 + 0{,}51100^2} = 0{,}29979/0{,}59245 = 0{,}50602$. Newton cho $u/c = p/mc = 0{,}29979/0{,}51100 = 0{,}58668$. Sau \qty{10}{ns}, $pc = \qty{2.9979}{MeV}$ và $u/c = 2{,}9979/3{,}0412 = 0{,}98578$, trong khi Newton cho $5{,}8668$.
 
-*Kiểm tra.* Lúc đầu hai tốc độ trùng nhau. Sau một nano giây, Newton đã nhanh quá 16%, và sau mười nano giây thì tốc độ của Newton vượt cả ánh sáng. Động lượng như nhau trong cả hai lý thuyết, $Ft$; tốc độ đi kèm với nó thì khác.
+*Kiểm tra.* Lúc đầu hai tốc độ trùng nhau. Sau một nano giây, Newton đã nhanh quá 16%, và sau mười nano giây thì tốc độ của Newton vượt cả ánh sáng. Động lượng như nhau trong cả hai lí thuyết, $Ft$; tốc độ đi kèm với nó thì khác.
 :::
 
 ::: check chk:emc-momentum
-1. Trong va chạm của @fig:emc-collision, Bob ném quả bóng với tốc độ $0{,}3c$, còn $v = 0{,}6c$ như trước. Tìm vận tốc của quả bóng $B$ trong $S$ trước va chạm.
+1. Trong va chạm của @fig:emc-collision, Bob ném quả bóng $B$ với tốc độ $0{,}3c$, còn $v = 0{,}6c$ như trước. Tìm vận tốc của quả bóng $B$ trong $S$ trước va chạm.
 2. Tìm động lượng của một proton ở $0{,}6c$ theo MeV/$c$, và động lượng mà Newton sẽ gán cho nó.
 3. Vì sao phép suy luận cho $u$ tiến tới không, và vì sao kết quả vẫn đúng khi $u$ lớn?
 4. Một lực không đổi tác dụng lên một vật xuất phát từ trạng thái đứng yên. Động lượng của nó có giới hạn trên không? Tốc độ của nó thì sao?

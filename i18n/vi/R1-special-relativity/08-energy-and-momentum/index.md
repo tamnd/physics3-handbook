@@ -42,4 +42,4 @@ Chương này dùng phép cộng vận tốc ở Chương 4 và động lượng
 
 ## Dự đoán
 
-Một máy gia tốc truyền cho electron động năng \qty{10}{MeV}, khoảng 20 lần năng lượng nghỉ \qty{0.511}{MeV} của nó. Khi đó công thức $\tfrac{1}{2}mu^2$ của Newton cho $u = \sqrt{2 \times 10/0{,}511}\,c = 6{,}26c$. Trước khi đọc tiếp, hãy đoán xem electron chuyển động nhanh đến đâu, và nó còn chậm hơn $c$ bao nhiêu. Hãy ghi lại dự đoán kèm một lý do. @sec:emc-energy trả lời câu hỏi này.
+Một máy gia tốc truyền cho electron động năng \qty{10}{MeV}, khoảng 20 lần năng lượng nghỉ \qty{0.511}{MeV} của nó. Khi đó công thức $\tfrac{1}{2}mu^2$ của Newton cho $u = \sqrt{2 \times 10/0{,}511}\,c = 6{,}26c$. Trước khi đọc tiếp, hãy đoán xem electron chuyển động nhanh đến đâu, và nó còn chậm hơn $c$ bao nhiêu. Hãy ghi lại dự đoán kèm một lí do. @sec:emc-energy trả lời câu hỏi này.

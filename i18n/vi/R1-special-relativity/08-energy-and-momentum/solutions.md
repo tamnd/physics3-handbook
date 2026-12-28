@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/08-energy-and-momentum/solutions.md
-source_hash: "5a99266a"
+source_hash: "7493f161"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,15 +51,15 @@ reviewed_by: ""
 :::
 
 ::: solution exr:emc-middle
-(a) Trong một hệ quy chiếu chuyển động với tốc độ $v_m$ dọc $x$, quả bóng $A$ chuyển động dọc $x$ với vận tốc $-v_m$, còn quả bóng $B$ với vận tốc $(v - v_m)/(1 - v v_m/c^2)$ theo @eq:lrt-add-inverse. Đặt vận tốc thứ hai bằng $v_m$: $v - v_m = v_m - v v_m^2/c^2$, hay $(v/c^2)\,v_m^2 - 2v_m + v = 0$. Nghiệm nhỏ hơn $c$ là $v_m = (c^2/v)(1 - \sqrt{1 - v^2/c^2})$. Với $v = 0{,}6c$, nó bằng $(c/0{,}6)(1 - 0{,}8) = c/3$, và với $v = 0{,}8c$, nó bằng $(c/0{,}8)(1 - 0{,}6) = 0{,}5c$. (b) Quy tắc theo phương vuông góc với chuyển động, ở dạng của @eq:lrt-add-across đi từ $S$ sang hệ quy chiếu mới, chia $u_y$ cho $\gamma_m(1 - u_x v_m/c^2)$. Quả bóng $A$ có $u_x = 0$, nên nó được $u/\gamma_m$. Quả bóng $B$ có $u_x = v$ và $u_y = -u/\gamma_v$. Theo (a), $1 - v v_m/c^2 = \sqrt{1 - v^2/c^2} = 1/\gamma_v$, nên nó được $-u/\gamma_m$. Sau va chạm cả hai dấu đều đảo lại. (c) Một định luật vật lý phải đúng trong mọi hệ quy chiếu quán tính. Trong mọi hệ quy chiếu khác dọc $x$, tổng của Newton thay đổi trong va chạm, như @sec:emc-momentum đã chỉ ra đối với $S$.
+(a) Trong một hệ quy chiếu chuyển động với tốc độ $v_m$ dọc $x$, quả bóng $A$ chuyển động dọc $x$ với vận tốc $-v_m$, còn quả bóng $B$ với vận tốc $(v - v_m)/(1 - v v_m/c^2)$ theo @eq:lrt-add-inverse. Đặt vận tốc thứ hai bằng $v_m$: $v - v_m = v_m - v v_m^2/c^2$, hay $(v/c^2)\,v_m^2 - 2v_m + v = 0$. Nghiệm nhỏ hơn $c$ là $v_m = (c^2/v)(1 - \sqrt{1 - v^2/c^2})$. Với $v = 0{,}6c$, nó bằng $(c/0{,}6)(1 - 0{,}8) = c/3$, và với $v = 0{,}8c$, nó bằng $(c/0{,}8)(1 - 0{,}6) = 0{,}5c$. (b) Quy tắc theo phương vuông góc với chuyển động, ở dạng của @eq:lrt-add-across đi từ $S$ sang hệ quy chiếu mới, chia $u_y$ cho $\gamma_m(1 - u_x v_m/c^2)$. Quả bóng $A$ có $u_x = 0$, nên nó được $u/\gamma_m$. Quả bóng $B$ có $u_x = v$ và $u_y = -u/\gamma_v$. Theo (a), $1 - v v_m/c^2 = \sqrt{1 - v^2/c^2} = 1/\gamma_v$, nên nó được $-u/\gamma_m$. Sau va chạm cả hai dấu đều đảo lại. (c) Một định luật vật lí phải đúng trong mọi hệ quy chiếu quán tính. Trong mọi hệ quy chiếu khác dọc $x$, tổng của Newton thay đổi trong va chạm, như @sec:emc-momentum đã chỉ ra đối với $S$.
 :::
 
 ::: answer exr:emc-field
-(a) \qty{1.7045}{ns}, $u = 0{,}70711c$. (b) $K = \qty{0.21166}{MeV}$, sau \qty{21.2}{cm}. (c) Động lượng bằng $Ft$ trong cả hai lý thuyết.
+(a) \qty{1.7045}{ns}, $u = 0{,}70711c$. (b) $K = \qty{0.21166}{MeV}$, sau \qty{21.2}{cm}. (c) Động lượng bằng $Ft$ trong cả hai lí thuyết.
 :::
 
 ::: solution exr:emc-field
-(a) Tích $pc$ tăng \qty{0.29979}{MeV} mỗi nano giây, nên nó đạt \qty{0.511}{MeV} sau $0{,}511/0{,}29979 = \qty{1.7045}{ns}$. Khi đó $E = \sqrt{2} \times 0{,}511 = \qty{0.72266}{MeV}$ theo @eq:emc-relation, và $u/c = pc/E = 1/\sqrt{2} = 0{,}70711$ theo @eq:emc-velocity. (b) $K = 0{,}72266 - 0{,}51100 = \qty{0.21166}{MeV}$. Lực thực hiện công \qty{1}{MeV} trên mỗi mét, nên electron đã đi được \qty{0.21166}{m}, tức \qty{21.2}{cm}. (c) Cả hai lý thuyết đều viết định luật dưới dạng $dp/dt = F$, nên cả hai đều cho $p = Ft$. Động lượng $mu$ của Newton bằng $mc$ khi $p = mc$, đó chính là thời điểm ở (a).
+(a) Tích $pc$ tăng \qty{0.29979}{MeV} mỗi nano giây, nên nó đạt \qty{0.511}{MeV} sau $0{,}511/0{,}29979 = \qty{1.7045}{ns}$. Khi đó $E = \sqrt{2} \times 0{,}511 = \qty{0.72266}{MeV}$ theo @eq:emc-relation, và $u/c = pc/E = 1/\sqrt{2} = 0{,}70711$ theo @eq:emc-velocity. (b) $K = 0{,}72266 - 0{,}51100 = \qty{0.21166}{MeV}$. Lực thực hiện công \qty{1}{MeV} trên mỗi mét, nên electron đã đi được \qty{0.21166}{m}, tức \qty{21.2}{cm}. (c) Cả hai lí thuyết đều viết định luật dưới dạng $dp/dt = F$, nên cả hai đều cho $p = Ft$. Động lượng $mu$ của Newton bằng $mc$ khi $p = mc$, đó chính là thời điểm ở (a).
 :::
 
 ::: answer exr:emc-k-electron
@@ -87,7 +87,7 @@ Theo @eq:emc-kinetic, $K = (\gamma_u - 1) \times \qty{0.511}{MeV}$. Ở $0{,}5c$
 :::
 
 ::: answer exr:emc-kettle
-\qty{5.59e-12}{kg}, tức một phần $3{,}7 \times 10^{-12}$.
+\qty{5.59e-12}{kg}, bằng $3{,}7 \times 10^{-12}$ khối lượng của nước.
 :::
 
 ::: solution exr:emc-kettle
