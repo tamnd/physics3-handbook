@@ -13,7 +13,7 @@ $$ I = I_0\left[\frac{2J_1(u)}{u}\right]^2 , \qquad u = \frac{\pi D\sin\theta}{\
 This is the **Airy pattern**: a bright central disc, called the Airy disc, with faint rings around it (@fig:dif-airy). Chapter 8 met the same function in the visibility of the fringes of a round source (@eq:coh-disc).
 
 ::: figure fig:dif-airy {fig=e3-10-airy width=1}
-The Airy pattern, computed from @eq:dif-airy. (a) The pattern seen face on, shaded on a logarithmic scale so that the rings show. (b) A section through its centre against $D\sin\theta/\lambda$, with the single-slit pattern of a slit of width $D$ dashed. The zeros of the hole lie at 1.22, 2.23 and 3.24, and those of the slit at 1, 2 and 3. The first two rings reach 0.0175 and 0.0042 of the centre.
+The Airy pattern, computed from @eq:dif-airy. (a) The pattern seen face on, shaded on a logarithmic scale so that the rings show. (b) A section through its centre against $D\sin\theta/\lambda$, on a logarithmic scale, with the single-slit pattern of a slit of width $D$ dashed. The zeros of the hole lie at 1.22, 2.23 and 3.24, and those of the slit at 1, 2 and 3. The first two rings reach 0.0175 and 0.0042 of the centre.
 :::
 
 The zeros of $J_1$ lie at $u = 3.832$, $7.016$ and $10.17$. Divide by $\pi$, and the dark rings lie at $\sin\theta = 1.220$, 2.233 and $3.238$ times $\lambda/D$. So the first dark ring lies at
