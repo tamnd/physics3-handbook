@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="184.5pt" viewBox="0 0 378.1 184.5">
 <!-- figure q2-08-lab-line from figs/Q2/q2-08-lab-line.py, function line; fig:hyd-lab-line -->
-<metadata id="m3-figure">{"name": "q2-08-lab-line", "source": "figs/Q2/q2-08-lab-line.py", "function": "line", "labels": ["fig:hyd-lab-line"], "sha256": "80519d39265b1b416b420c888dc8bfa13cee7b5b1aef0866f3858227480e4e17", "alt": "The wave number in units of a hundred thousand per centimetre against one over m squared minus one over n squared, both axes from 0 to 1. A thin straight line goes from the origin to 1.1 at the upper right. The points of all measured lines lie on it in three groups: for the lower level 3 close to the origin, for 2 between 0.14 and 0.25, and for 1 between 0.75 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-lab-line", "source": "figs/Q2/q2-08-lab-line.py", "function": "line", "labels": ["fig:hyd-lab-line"], "sha256": "9607322e60fbb68ea9c987c304d8712572b9c4d61cae7bb3e74452806ddc3555", "alt": "The wave number in units of a hundred thousand per centimetre against one over m squared minus one over n squared, both axes from 0 to 1. A thin straight line goes from the origin to 1.1 at the upper right. The points of all measured lines lie on it in three groups: for the lower level 3 close to the origin, for 2 between 0.14 and 0.25, and for 1 between 0.75 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -275,12 +275,12 @@
 <use xlink:href="#glyph-1-10" x="120.391" y="139.97"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-2" x="69.184" y="156.678"/>
+<use xlink:href="#glyph-1-2" x="47.965" y="129.459"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-9" x="78.046" y="156.678"/>
+<use xlink:href="#glyph-1-9" x="56.827" y="129.459"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-11" x="86.326" y="156.678"/>
+<use xlink:href="#glyph-1-11" x="65.107" y="129.459"/>
 </g>
 </svg>

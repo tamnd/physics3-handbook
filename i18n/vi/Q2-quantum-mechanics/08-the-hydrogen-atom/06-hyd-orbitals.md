@@ -53,7 +53,7 @@ Trạng thái $2\mathrm{p}_z$ qua ba bức hình cùng một thang. (a) Lát c�
 
 ## Hình thứ ba: một mặt
 
-Các quả bóng và quả tạ trên tấm tranh là những mặt, @fig:hyd-three-pictures (c). Hãy lấy mọi điểm mà ở đó $|\psi|^2$ có một giá trị đã chọn, và chọn giá trị này sao cho electron nằm bên trong trong 90 trên 100 phép đo. Ở bên trong, mật độ chỗ nào cũng lớn hơn giá trị ấy, còn ở bên ngoài thì nhỏ hơn.
+Các quả bóng và quả tạ trên tấm tranh là những mặt, @fig:hyd-three-pictures (c). Hãy lấy mọi điểm mà ở đó $|\psi|^2$ có cùng một giá trị. Giá trị này được chọn sao cho trong 100 phép đo thì 90 lần electron nằm ở bên trong. Ở bên trong, mật độ chỗ nào cũng lớn hơn giá trị ấy, còn ở bên ngoài thì nhỏ hơn.
 
 Một mặt thì dễ vẽ, và nhìn qua là thấy ngay các hướng. Các nhà hoá học cần điều này nhất. Nhưng nó cũng có những cái bẫy lớn nhất:
 

@@ -1,0 +1,78 @@
+# R1, chapter 8, fig:emc-bertozzi. The speed of an electron against its kinetic energy K, as panel (a) of the still
+# figure: eq:emc-beta-k, solid, Newton's sqrt(2K/mc^2), dashed, and the five runs of Bertozzi [bertozzi1964], with
+# mc^2 = 0.51099895 MeV. The reader sets K on a log scale from 0.05 to 20 MeV. Two dots mark the electron on both
+# curves. Below, the times of flight over L = 8.4 m, and the distance (1 - u/c) L by which the electron trails the
+# light when the light reaches the end of the 8.4 m. The start value is the electron of 1 MeV of ex:emc-electron-mev.
+inputs:
+  - key: lk
+    label:
+      en: "Kinetic energy, log<sub>10</sub>(<var>K</var>/MeV)"
+      vi: "Động năng, log<sub>10</sub>(<var>K</var>/MeV)"
+    min: -1.3
+    max: 1.3
+    step: 0.01
+    start: 0
+readout:
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var>"
+      vi: "Động năng, <var>K</var>"
+    unit: "MeV"
+    digits: 3
+  - key: beta
+    label:
+      en: "Speed by Einstein, <var>u</var>/<var>c</var>"
+      vi: "Tốc độ theo Einstein, <var>u</var>/<var>c</var>"
+    unit: ""
+    digits: 5
+  - key: betaN
+    label:
+      en: "Speed by Newton, <var>u</var>/<var>c</var>"
+      vi: "Tốc độ theo Newton, <var>u</var>/<var>c</var>"
+    unit: ""
+    digits: 3
+  - key: t
+    label:
+      en: "Time of flight over 8.4 m by Einstein, <var>t</var>"
+      vi: "Thời gian bay qua 8,4 m theo Einstein, <var>t</var>"
+    unit: "10⁻⁸ s"
+    digits: 3
+  - key: gap
+    label:
+      en: "Distance behind the light at the end, (1 − <var>u</var>/<var>c</var>)<var>L</var>"
+      vi: "Khoảng cách sau ánh sáng ở đích, (1 − <var>u</var>/<var>c</var>)<var>L</var>"
+    unit: "m"
+    digits: 3
+say:
+  slow:
+    en: "Below 0.255 MeV Newton's speed is still below c, but already above Einstein's: u/c = {betaN} against {beta}."
+    vi: "Dưới 0,255 MeV, tốc độ theo Newton vẫn nhỏ hơn c nhưng đã lớn hơn tốc độ theo Einstein: u/c = {betaN} so với {beta}."
+  over:
+    en: "Newton's electron would outrun light, at u/c = {betaN}. Einstein's reaches u/c = {beta} and ends {gap} m behind the light."
+    vi: "Electron theo Newton sẽ chạy nhanh hơn ánh sáng, với u/c = {betaN}. Electron theo Einstein đạt u/c = {beta} và tới đích sau ánh sáng {gap} m."
+  near:
+    en: "The electron is within one percent of c, at u/c = {beta}. More energy only shrinks the gap of {gap} m to the light."
+    vi: "Tốc độ electron chỉ còn kém c chưa tới một phần trăm, u/c = {beta}. Thêm năng lượng chỉ thu hẹp khoảng cách {gap} m tới ánh sáng."
+checks:
+  # the electron of 1 MeV of ex:emc-electron-mev, computed in Python with mc^2 = 0.51099895 MeV, L = 8.4 m
+  - in: {}
+    out: {K: 1, beta: 0.9410792280273402, betaN: 1.978358503183477, t: 2.9773671718775576, tN: 1.4162945670138836, gap: 0.49493448457034206, gamma: 2.9569511835591835, say: over}
+  # the low end, K = 0.0501 MeV
+  - in: {lk: -1.3}
+    out: {K: 0.05011872336272722, beta: 0.4131112929614713, betaN: 0.44289930007432693, t: 6.782526760714332, tN: 6.326355447376544, gap: 4.929865139123641, say: slow}
+  # the last step below K = mc^2/2 = 0.2555 MeV, and the first above it
+  - in: {lk: -0.6}
+    out: {beta: 0.7419662396209543, betaN: 0.9915280253335179, say: slow}
+  - in: {lk: -0.59}
+    out: {betaN: 1.003009378750275, say: over}
+  # the last step below u/c = 0.99, and the first above it
+  - in: {lk: 0.49}
+    out: {beta: 0.9898819819752755, say: over}
+  - in: {lk: 0.5}
+    out: {beta: 0.990276573909923, gap: 0.0816767791566471, say: near}
+  # K = 4.47 MeV, near the run of 4.5 MeV
+  - in: {lk: 0.65}
+    out: {beta: 0.9947170348303773, t: 2.816819559285294, tN: 0.6701215574429239, gap: 0.04437690742483049, say: near}
+  # the high end, K = 19.95 MeV
+  - in: {lk: 1.3}
+    out: {K: 19.952623149688797, beta: 0.9996881737132853, betaN: 8.837002827643982, t: 2.802812390244485, tN: 0.3170688585613475, gap: 0.0026193408084032033, gamma: 40.04630948789386, say: near}

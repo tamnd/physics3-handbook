@@ -1,0 +1,9 @@
+key: bernoulli1697
+type: article
+authors: [Johann Bernoulli]
+title: "Curvatura radii in diaphanis non uniformibus, Solutioque Problematis a se in Actis 1696, p. 269, propositi, de invenienda Linea Brachystochrona"
+journal: Acta Eruditorum
+year: 1697
+pages: "206-211"
+open: true
+note: Printed in the May issue of the Leipzig journal, and again in his Opera omnia, volume 1 (1742), pages 187 to 193. Bernoulli lets a ray cross a medium whose speed grows as the square root of the depth, bends it by the law of the sines at each thin layer, and finds that the ray is a cycloid, the answer to his challenge bernoulli1696. F4 Chapter 13 cites it in sec:var-fermat.
