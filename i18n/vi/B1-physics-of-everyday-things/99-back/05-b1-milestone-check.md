@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra cột mốc
 source: content/B1-physics-of-everyday-things/99-back/05-b1-milestone-check.md
-source_hash: "fa139ec0"
+source_hash: "675b7fef"
 translator: agent
 reviewed_by: ""
 ---
