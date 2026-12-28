@@ -23,4 +23,4 @@ def size(c):
     c.point(g(1, -1), color="ink", r=2.3)
     c.text(g(0.62, 1 / 0.62 ** 2), "kinetic energy", pos="above right", color="series2", size="footnotesize", gap=2)
     c.text(g(0.85, -2 / 0.85), "attraction", pos="below right", color="series1", size="footnotesize", gap=2)
-    c.text(g(2.6, 1 / 2.6 ** 2 - 2 / 2.6), "sum", pos="above", size="footnotesize", gap=3)
+    c.text(g(1, -1), "sum", pos="above", size="footnotesize", gap=5)

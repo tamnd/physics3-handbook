@@ -72,16 +72,16 @@ Nhưng ý nghĩa của $n$ thì khác. Với Bohr, $n$ là mômen động lượ
 Vì sao $l$ không thể lớn hơn $n - 1$? Công thức nói rằng khi đó $k = n - l - 1$ sẽ âm. Những cái bát của @fig:hyd-wells nói điều ấy bằng hình vẽ. Với $l = n$, đáy bát ở $-1/n(n + 1)$. Nó cao hơn mức $-1/n^2$, mà một trạng thái nằm dưới đáy giếng của mình thì không thể có.
 
 ::: figure fig:hyd-ladder {fig=q2-08-ladder width=1}
-Các mức của hiđrô, mỗi $l$ một cột. Con số bên cạnh mỗi vạch đếm các giá trị của $m_l$, tức là số trạng thái nằm ở đó. Phía trên số không, năng lượng nào cũng được phép. Các vạch của dãy Balmer kết thúc ở mức thứ hai.
+Các mức của hiđrô, mỗi $l$ một cột. Con số bên cạnh mỗi vạch đếm các giá trị của $m_l$, tức là số trạng thái nằm ở đó. Phía trên mức không, năng lượng nào cũng được phép. Các vạch của dãy Balmer kết thúc ở mức thứ hai.
 :::
 
 @fig:hyd-ladder vẽ mọi mức đến $n = 5$. Tên của chúng là các chữ s, p, d và f của Chương 7, có một con số đứng trước. Trong nguyên tử, con số ấy là $n$. Trạng thái có $n = 3$ và $l = 1$ là 3p. Điều này khác với giếng tròn, nơi con số đứng trước đếm các mức trong một cột. Vậy nguyên tử hiđrô không có 1p và không có 2d.
 
-## Phía trên số không
+## Phía trên mức không
 
 Nếu năng lượng dương thì sao? Khi đó @eq:hyd-kappa không cho $\kappa$ thực nào, và ở xa thì phương trình là $u'' = -\varepsilon u$. Các nghiệm của nó là sóng. Dù năng lượng là bao nhiêu, chúng cũng không lớn lên mãi, nên không cần gì phải dừng lại. Mọi năng lượng dương đều được phép. Electron từ xa đến, đi ngang qua proton rồi lại ra đi. Nguyên tử đã bị tách ra, và electron được tự do.
 
-Vậy phổ có hai phần. Các mức chen chúc nhau ngay dưới số không, còn trên số không thì không có khe nào. Nếu bạn dùng một photon để đưa $\qty{10.2}{eV}$ cho một nguyên tử hiđrô ở trạng thái cơ bản thì nó lên mức thứ hai. Với $\qty{11}{eV}$ thì không có gì xảy ra, vì ở chỗ ấy không có mức nào. Với $\qty{15}{eV}$ thì electron rời đi và mang theo $\qty{1.4}{eV}$.
+Vậy phổ có hai phần. Các mức chen chúc nhau ngay dưới mức không, còn trên mức không thì không có khe nào. Nếu bạn dùng một photon để đưa $\qty{10.2}{eV}$ cho một nguyên tử hiđrô ở trạng thái cơ bản thì nó lên mức thứ hai. Với $\qty{11}{eV}$ thì không có gì xảy ra, vì ở chỗ ấy không có mức nào. Với $\qty{15}{eV}$ thì electron rời đi và mang theo $\qty{1.4}{eV}$.
 
 ::: check chk:hyd-series
 1. Một trạng thái có $n = 4$ và $l = 1$. Hàm $u$ có bao nhiêu nút? Luỹ thừa cao nhất trong chuỗi là bao nhiêu?

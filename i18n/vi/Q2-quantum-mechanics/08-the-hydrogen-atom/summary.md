@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Có thể mô tả một electron và một proton như hai hạt độc lập. Một hạt là cả nguyên tử với khối lượng $M$. Hạt kia có khối lượng rút gọn $\mu$, và chỗ của nó là khoảng cách giữa hai hạt thật (@eq:hyd-split).
+- Có thể mô tả một electron và một proton như hai hạt độc lập. Một hạt là cả nguyên tử với khối lượng $M$. Hạt kia có khối lượng rút gọn $\mu$, và vị trí của nó là khoảng cách giữa hai hạt thật (@eq:hyd-split).
 - Proton cũng chuyển động. Đám mây của nó có dạng của đám mây electron và nhỏ hơn 1837 lần (@ex:hyd-proton-moves).
 - Các hằng số $\hbar$, $\mu$ và $e^2/4\pi\varepsilon_0$ cho một độ dài, $a = \qty{53}{pm}$, và một năng lượng, $E_\mathrm{R} = \qty{13.6}{eV}$ (@eq:hyd-units). Theo các đơn vị này, mọi nguyên tử có một electron đều có cùng một phương trình (@eq:hyd-unitless).
 - Với $l \ge 1$, có một quả đồi đứng trước proton. Đáy của cái giếng phía sau đồi nằm ở $-1/l(l + 1)$ (@eq:hyd-bottom). Vậy trạng thái cơ bản phải có $l = 0$.
@@ -30,8 +30,8 @@ reviewed_by: ""
 | Kí hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $M$ | khối lượng của cả nguyên tử | @sec:hyd-one-particle |
-| $X$ | chỗ của khối tâm | @sec:hyd-one-particle |
-| $x$ | hiệu hai chỗ của hai hạt | @sec:hyd-one-particle |
+| $X$ | vị trí của khối tâm | @sec:hyd-one-particle |
+| $x$ | hiệu vị trí của hai hạt | @sec:hyd-one-particle |
 | $\mu$ | khối lượng rút gọn | @sec:hyd-one-particle |
 | $\psi$ | hàm sóng của mũi tên từ proton đến electron | @sec:hyd-one-particle |
 | $l$ | số lượng tử quỹ đạo | @sec:hyd-one-particle |

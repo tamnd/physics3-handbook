@@ -28,7 +28,7 @@ Người ta dùng laser để tạo ra các nguyên tử có $n$ từ 50 đến 
 
 ## Sách khác
 
-Griffiths và Schroeter đi cùng một con đường với hai đầu và chuỗi, và họ in nhiều bức hình của mật độ [@griffiths2018]. Shankar coi vectơ của đường elip là một toán tử và dùng nó để tìm ra $n^2$ trạng thái [@shankar1994]. Landau và Lifshitz giải phương trình cả ở phía trên số không, và cho các công thức của những giá trị trung bình [@landau1977].
+Griffiths và Schroeter đi cùng một con đường với hai đầu và chuỗi, và họ in nhiều bức hình của mật độ [@griffiths2018]. Shankar coi vectơ của đường elip là một toán tử và dùng nó để tìm ra $n^2$ trạng thái [@shankar1994]. Landau và Lifshitz giải phương trình cả ở phía trên mức không, và cho các công thức của những giá trị trung bình [@landau1977].
 
 ## Thảo luận
 
@@ -38,7 +38,7 @@ Griffiths và Schroeter đi cùng một con đường với hai đầu và chu�
 - Trong một thế giới có bốn chiều không gian, lực hút của một điện tích sẽ tỉ lệ với $1/r^3$. Ở đó có thể có nguyên tử không?
 - Năng lượng phụ thuộc vào $n$, mà $n$ là tổng của hai số đếm. Vì sao một tổng các số đếm không phải là thứ tự nhiên nhất cho một định luật của tự nhiên?
 - Một hành tinh có $n$ khổng lồ. Vì sao không ai nhìn thấy đám mây của nó?
-- Các mức chen chúc nhau ngay dưới số không, và chúng nhiều vô hạn. Vì sao chiếc hộp vách cứng không có cảnh chen chúc như thế?
+- Các mức chen chúc nhau ngay dưới mức không, và chúng nhiều vô hạn. Vì sao chiếc hộp vách cứng không có cảnh chen chúc như thế?
 - "Electron s không có mômen động lượng, nên nó đung đưa xuyên thẳng qua hạt nhân." Trong câu này, điều gì đúng và điều gì sai?
 - Điều nào làm bạn ngạc nhiên hơn: một nguyên tử hiđrô to hơn các nguyên tử khác, hay một nguyên tử hơi nặng hơn?
 - Một công thức cho các mức khớp đến một phần mười nghìn. Khi nào thì bạn dừng lại, và khi nào thì bạn đi tìm phần còn thiếu?

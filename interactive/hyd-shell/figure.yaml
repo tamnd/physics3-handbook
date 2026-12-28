@@ -30,14 +30,14 @@ readout:
     digits: 1
 say:
   state1:
-    en: "One hill. The most likely distance is a."
-    vi: "Một quả đồi. Khoảng cách dễ gặp nhất là a."
+    en: "One bump. The most likely distance is a."
+    vi: "Một bướu. Khoảng cách dễ gặp nhất là a."
   state2:
     en: "The gap at 2a is a node. A small part of the cloud lies inside it."
     vi: "Khe trống tại 2a là một nút. Một phần nhỏ của đám mây nằm bên trong nó."
   state3:
-    en: "One hill with its top at 4a, and almost nothing close to the proton."
-    vi: "Một quả đồi có đỉnh tại 4a, và gần proton hầu như không có gì."
+    en: "One bump with its top at 4a, and almost nothing close to the proton."
+    vi: "Một bướu có đỉnh tại 4a, và gần proton hầu như không có gì."
   state4:
     en: "Two gaps, and three layers of the cloud."
     vi: "Hai khe trống, và đám mây có ba lớp."
@@ -45,8 +45,8 @@ say:
     en: "One gap at 6a. The inner layer holds about one ninth of the measurements."
     vi: "Một khe trống tại 6a. Lớp trong chứa khoảng một phần chín số phép đo."
   state6:
-    en: "One wide hill with its top at 9a, and nothing close to the proton."
-    vi: "Một quả đồi rộng có đỉnh tại 9a, và gần proton không có gì."
+    en: "One wide bump with its top at 9a, and nothing close to the proton."
+    vi: "Một bướu rộng có đỉnh tại 9a, và gần proton không có gì."
 checks:
   - in: {}
     out: {pm: 52.9465, share: 32.332358660348945, say: state1}

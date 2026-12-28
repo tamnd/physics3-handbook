@@ -49,7 +49,7 @@ Nguyên tử natri có mười một electron. Mười electron tạo thành m�
 $$ \varepsilon = -\frac{1}{(n - \delta)^2} . $$ {#eq:hyd-defect}
 :::
 
-Số $\delta$ là độ hụt lượng tử của @eq:bhr-quantum-defect. Rydberg đã tìm ra nó từ các vạch của natri vào năm 1890. Mẫu đơn giản của ta nói hai điều về nó. Thứ nhất, $\delta$ phụ thuộc vào $l$, vì $\beta = \delta\,(2l + 1 - \delta)$: với cùng một $\beta$, $l$ lớn hơn thì $\delta$ nhỏ hơn. Thứ hai, $\delta$ không phụ thuộc vào $n$.
+Số $\delta$ là độ hụt lượng tử của @eq:bhr-quantum-defect. Rydberg đã tìm ra nó từ các vạch của natri vào năm 1890. Mô hình đơn giản của ta nói hai điều về nó. Thứ nhất, $\delta$ phụ thuộc vào $l$, vì $\beta = \delta\,(2l + 1 - \delta)$: với cùng một $\beta$, $l$ lớn hơn thì $\delta$ nhỏ hơn. Thứ hai, $\delta$ không phụ thuộc vào $n$.
 
 ::: example ex:hyd-sodium (Độ hụt có như nhau ở mọi mức không?)
 Electron cuối cùng của natri có năng lượng liên kết 5,139, 3,035 và $\qty{1.522}{eV}$ ở 3s, 3p và 3d. Ở 4s, 4p và 4d, các năng lượng ấy là 1,948, 1,386 và $\qty{0.856}{eV}$ (@tbl:bhr-sodium-defects). Hãy kiểm tra hai điều nói trên.
@@ -62,7 +62,7 @@ Electron cuối cùng của natri có năng lượng liên kết 5,139, 3,035 v�
 
 *So sánh.* Đi từ s đến d, độ hụt giảm gần như về không. Từ $n = 3$ đến $n = 4$, với s và p nó chỉ thay đổi khoảng 1 hay 2 phần trăm. Vậy cả hai điều đều đúng.
 
-*Giới hạn.* Độ lớn của độ hụt lại là chuyện khác. Với $l = 0$, mẫu này không cho $\delta$ nào lớn hơn $\frac12$, dù $\beta$ là bao nhiêu, còn natri có 1,37. Cái lõi thật lớn hơn một sai lệch nhỏ rất nhiều.
+*Giới hạn.* Độ lớn của độ hụt lại là chuyện khác. Với $l = 0$, mô hình này không cho $\delta$ nào lớn hơn $\frac12$, dù $\beta$ là bao nhiêu, còn natri có 1,37. Cái lõi thật lớn hơn một sai lệch nhỏ rất nhiều.
 :::
 
 @fig:hyd-sodium cho thấy lí do ngay trong các hàm sóng. Quả đồi của @fig:hyd-wells giữ electron có $l = 2$ ở ngoài lõi. Electron có $l = 0$ không gặp quả đồi nào trước mặt, và nó đi vào. Trong trạng thái 3s của hiđrô, electron ở gần hơn $a$ trong 10 trên 1000 phép đo. Ở 3p thì chỉ 1 trên 1000, còn ở 3d thì hầu như không bao giờ. Vậy 3s nằm thấp nhất, rồi đến 3p, rồi đến 3d. Vì thế đèn natri có màu vàng: ánh sáng ấy đến từ bước nhảy từ 3p xuống 3s, mà trong hiđrô thì không có bước nhảy này.

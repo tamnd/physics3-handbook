@@ -6,18 +6,18 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nguyên tử hiđrô có một electron và một proton. Cả hai đều nhỏ và cả hai đều chuyển động được. Vậy hàm sóng có sáu biến: ba cho chỗ của electron và ba cho chỗ của proton. Trông thật vô vọng. Nhưng bạn đã gặp nỗi khổ này trong cơ học. Ở đó Mặt Trời và một hành tinh trở thành một vật chuyển động quanh một tâm cố định. Cách ấy cũng dùng được cho sóng, và nó chính xác tuyệt đối.
+Nguyên tử hiđrô có một electron và một proton. Cả hai đều nhỏ và cả hai đều chuyển động được. Vậy hàm sóng có sáu biến: ba cho vị trí của electron và ba cho vị trí của proton. Trông thật vô vọng. Nhưng bạn đã gặp nỗi khổ này trong cơ học. Ở đó Mặt Trời và một hành tinh trở thành một vật chuyển động quanh một tâm cố định. Cách ấy cũng dùng được cho sóng, và nó chính xác tuyệt đối.
 
 ## Chỗ của nguyên tử và khoảng cách bên trong nó
 
-Thay cho hai chỗ, ta hãy dùng hai đại lượng khác. Một là khối tâm, nó cho biết nguyên tử ở đâu. Hai là mũi tên từ proton đến electron, nó cho biết bên trong nguyên tử ra sao, @fig:hyd-two-particles.
+Thay cho hai vị trí, ta hãy dùng hai đại lượng khác. Một là khối tâm, nó cho biết nguyên tử ở đâu. Hai là mũi tên từ proton đến electron, nó cho biết bên trong nguyên tử ra sao, @fig:hyd-two-particles.
 
 ::: figure fig:hyd-two-particles {fig=q2-08-two-particles width=1}
-(a) Electron và proton có hai chỗ, đo từ một gốc O tuỳ ý. (b) Cũng hai chỗ ấy, cho bởi khối tâm C và mũi tên $\mathbf{r}$ từ proton đến electron. Proton nằm gần C hơn trong hình này rất nhiều.
+(a) Electron và proton có hai vị trí, đo từ một gốc O tuỳ ý. (b) Cũng hai vị trí ấy, cho bởi khối tâm C và mũi tên $\mathbf{r}$ từ proton đến electron. Proton nằm gần C hơn trong hình này rất nhiều.
 :::
 
 ::: derivation der:hyd-two-to-one (Hai động năng trong các biến mới)
-Ta chỉ cần làm cho một hướng, vì hai hướng kia cũng như vậy. Electron có khối lượng $m_1$ và ở chỗ $x_1$, proton có $m_2$ và $x_2$. Các biến mới là
+Ta chỉ cần làm cho một hướng, vì hai hướng kia cũng như vậy. Electron có khối lượng $m_1$ và ở vị trí $x_1$, proton có $m_2$ và $x_2$. Các biến mới là
 $$ X = \frac{m_1x_1 + m_2x_2}{M} , \qquad x = x_1 - x_2 , \qquad M = m_1 + m_2 . $$
 
 *Những bước nhỏ.* Chỉ dời electron một bước nhỏ $\mathrm{d}x_1$. Khi đó $x$ tăng đúng một bước ấy, còn $X$ tăng một phần $m_1/M$ của nó. Chỉ dời proton thì $x$ giảm, còn $X$ tăng theo phần $m_2/M$. Viết bằng đạo hàm:
@@ -41,7 +41,7 @@ Thừa số thứ hai là thứ ta muốn. Từ đây $\psi(\mathbf{r})$ là th�
 ::: example ex:hyd-proton-moves (Đám mây kia)
 Proton có đứng yên không? Nếu cả nguyên tử đứng yên thì vùng mà bạn gặp proton rộng bao nhiêu?
 
-*Các chỗ.* Hãy đo từ khối tâm. Khi đó electron ở $(m_2/M)\,\mathbf{r}$ và proton ở $-(m_1/M)\,\mathbf{r}$. Với $m_2/m_1 = 1836$, thừa số của proton là $1/1837$.
+*Các vị trí.* Hãy đo từ khối tâm. Khi đó electron ở $(m_2/M)\,\mathbf{r}$ và proton ở $-(m_1/M)\,\mathbf{r}$. Với $m_2/m_1 = 1836$, thừa số của proton là $1/1837$.
 
 *Đám mây.* Vậy proton cũng có một đám mây cùng dạng với đám mây của electron, nhưng nhỏ hơn 1837 lần. Lấy kích thước đám mây của electron là $\qty{53}{pm}$, theo @fig:hyd-opening. Khi đó đám mây của proton có kích thước $\qty{53}{pm}/1837 = \qty{29}{fm}$.
 
