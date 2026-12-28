@@ -1,0 +1,9 @@
+key: legendre1788
+type: article
+authors: [Adrien-Marie Legendre]
+title: "Mémoire sur la manière de distinguer les maxima des minima dans le calcul des variations"
+journal: "Histoire de l'Académie royale des sciences, avec les mémoires de mathématique et de physique"
+year: 1788
+pages: "7-37"
+open: true
+note: The paper, in French, in the volume for the year 1786, printed in 1788, that looks at the second variation and finds the condition on the second derivative of the integrand with respect to the slope now named after Legendre. His argument that the condition is enough had a gap, which Jacobi closed in 1837. F4 Chapter 13 cites it in its history note.
