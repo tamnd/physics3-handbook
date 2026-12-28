@@ -46,6 +46,6 @@ def grid2(c):
     top = ph.Frame(c, VIEW[:2], (0, PX.max() * 1.05), box=(0, 2.2, 3.0, 2.65))
     top.curve((XS2[sx], PX[sx]), color="ink", width=style.CTRL)
     c.segment(top(VIEW[0], 0), top(VIEW[1], 0), color="muted", width=style.GRID)
-    side = ph.Frame(c, (0, PY.max() * 1.05), VIEW[2:], box=(3.2, 0, 3.65, 1.9))
+    side = ph.Frame(c, (0, PY.max() * 1.05), VIEW[2:], box=(3.4, 0, 3.85, 1.9))
     side.curve((PY[sy], YS2[sy]), color="ink", width=style.CTRL)
     c.segment(side(0, VIEW[2]), side(0, VIEW[3]), color="muted", width=style.GRID)
