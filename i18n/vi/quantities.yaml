@@ -659,6 +659,9 @@ number of slits: số khe
 profile of a beam: phân bố trường của chùm tia theo bề ngang
 radius of a Gaussian beam: bán kính của chùm tia Gauss
 transform of the profile of a Gaussian beam: biến đổi Fourier của phân bố trường của chùm tia Gauss
+Fourier transform of the transmission of a mask: biến đổi Fourier của hệ số truyền qua của mặt nạ
+variable of integration across a mask: biến tích phân theo bề ngang của mặt nạ
+second variable of integration across a mask: biến tích phân thứ hai theo bề ngang của mặt nạ
 radius of the spot of a Gaussian beam: bán kính của vết sáng của chùm tia Gauss
 
 # A1 Astronomy

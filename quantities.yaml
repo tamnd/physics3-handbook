@@ -4687,6 +4687,21 @@
   dim: L
   unit: m
   home: E3/11-fourier-optics
+- symbol: 'T'
+  name: Fourier transform of the transmission of a mask
+  dim: L^2
+  unit: m^2
+  home: E3/11-fourier-optics
+- symbol: 'u'
+  name: variable of integration across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'v'
+  name: second variable of integration across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
 - symbol: 'X_w'
   name: radius of the spot of a Gaussian beam
   dim: L
