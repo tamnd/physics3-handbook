@@ -1,0 +1,12 @@
+# The labels of figs/B2/b2-01-chain.py in Vietnamese.
+'power station': 'nhà máy điện'
+'grid': 'lưới điện'
+'kettle': 'ấm đun nước'
+'coal, 100': 'than, 100'
+'hot water, 31.1': 'nước nóng, 31,1'
+'primary': 'sơ cấp'
+'final': 'cuối cùng'
+'useful': 'hữu ích'
+'lost': 'mất mát'
+? 'A Sankey diagram drawn to scale. A wide band labelled coal, 100, enters from the left. At the power station the lower part, 62.0, turns down as a loss, and a band of 38.0 goes on. At the grid a thin band of 2.3 turns down, and 35.7 goes on to the kettle. At the kettle 4.6 turns down, and 31.1 leaves at the right as hot water. The words primary, final and useful stand under the coal, under the band between the grid and the kettle, and under the band after the kettle.'
+: 'Một giản đồ Sankey vẽ đúng tỉ lệ. Một dải rộng có nhãn than, 100, đi vào từ bên trái. Ở nhà máy điện, phần dưới, 62,0, rẽ xuống thành phần mất mát, và một dải 38,0 đi tiếp. Ở lưới điện, một dải mảnh 2,3 rẽ xuống, và 35,7 đi tiếp tới ấm đun nước. Ở ấm, 4,6 rẽ xuống, và 31,1 ra ở bên phải thành nước nóng. Các chữ sơ cấp, cuối cùng và hữu ích đặt dưới dải than, dưới dải giữa lưới điện và ấm, và dưới dải sau ấm.'

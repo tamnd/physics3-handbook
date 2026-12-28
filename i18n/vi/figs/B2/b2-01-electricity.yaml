@@ -1,0 +1,11 @@
+# The labels of figs/B2/b2-01-electricity.py in Vietnamese.
+'United States': 'Hoa Kỳ'
+'China': 'Trung Quốc'
+'United Kingdom': 'Vương quốc Anh'
+'World': 'Thế giới'
+'Vietnam': 'Việt Nam'
+'India': 'Ấn Độ'
+'food': 'thức ăn'
+'$p_\mathrm{el}\;(\mathrm{W})$': '$p_\mathrm{el}\;(\mathrm{W})$'
+? 'A graph of the electricity generated per person as a mean power in watts, on a logarithmic axis from 5 to 3000, against the year from 1985 to 2025. The United States stays near 1500 W. The United Kingdom falls from about 600 to 480 W. China rises from about 45 W to 850 W and passes the United Kingdom in 2018. The world rises from about 230 to 440 W. Vietnam rises from 10 W to 348 W and crosses the dashed line of food, 97 W, between 2008 and 2009. India rises from about 30 to 160 W.'
+: 'Đồ thị của điện năng sản xuất bình quân đầu người, tính thành công suất trung bình bằng oát, trên trục lôgarit từ 5 tới 3000, theo năm từ 1985 tới 2025. Hoa Kỳ ở gần 1500 W. Vương quốc Anh giảm từ khoảng 600 xuống 480 W. Trung Quốc tăng từ khoảng 45 W lên 850 W và vượt Vương quốc Anh năm 2018. Thế giới tăng từ khoảng 230 lên 440 W. Việt Nam tăng từ 10 W lên 348 W và cắt đường nét đứt của thức ăn, 97 W, giữa năm 2008 và năm 2009. Ấn Độ tăng từ khoảng 30 lên 160 W.'
