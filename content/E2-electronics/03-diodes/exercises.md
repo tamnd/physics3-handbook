@@ -51,7 +51,7 @@ A small mains supply has a transformer of $\qty{9.0}{V}$ rms, a bridge rectifier
 :::
 
 ::: exercise exr:dio-pulse-rms {level=2 kind=estimation}
-In @fig:dio-ripple the diodes put back $\qty{1.0}{mC}$ in a pulse of about $\qty{1.2}{ms}$ every $\qty{10}{ms}$. (a) Take each pulse as a steady current over $\qty{1.2}{ms}$. Find that current, and the rms value of the current through the transformer. (b) How many times as much heat does that give in the winding as a steady $\qty{0.10}{A}$? (c) The capacitor is made ten times larger, so the ripple falls to $\qty{0.10}{V}$. Near its peak the source falls short of its peak by about $V_\mathrm{p}(\omega t)^2/2$ at the time $t$ from the peak, with $V_\mathrm{p} = \qty{10.7}{V}$ at the output. Estimate the new length of a pulse, its current, and the heat in the winding.
+In @fig:dio-ripple the diodes put back $\qty{1.0}{mC}$ in a pulse of about $\qty{1.2}{ms}$ every $\qty{10}{ms}$. (a) Take each pulse as a steady current over $\qty{1.2}{ms}$. Find that current, and the rms value of the current through the transformer. (b) How many times as much heat does that give in the winding as a steady $\qty{0.10}{A}$? (c) The capacitor is made ten times larger, so the ripple falls to $\qty{0.10}{V}$. Near its peak the source falls short of its peak by about $V_\mathrm{p}(\omega t)^2/2$ at the time $t$ from the peak, with $V_\mathrm{p} = \qty{12.7}{V}$, the amplitude of the source. Estimate the new length of a pulse, its current, and the heat in the winding.
 :::
 
 ## Inside a phone charger

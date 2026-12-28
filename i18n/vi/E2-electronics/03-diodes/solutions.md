@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/03-diodes/solutions.md
-source_hash: "90ad2567"
+source_hash: "55b7952d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 ::: answer chk:dio-one-way
 1. $\qty{4.5}{V} - \qty{0.7}{V} = \qty{3.8}{V}$, vừa đúng hiệu điện thế định mức của bóng đèn.
-2. $\qty{0.73}{V}/\qty{10}{mA} = \qty{73}{Ω}$. Ở $\qty{1}{mA}$, tỉ số này là $\qty{0.62}{V}/\qty{1}{mA} = \qty{620}{Ω}$, lớn hơn tám lần. Tỉ số đó không phải một tính chất cố định của điốt.
+2. $\qty{0.73}{V}/\qty{10}{mA} = \qty{73}{Ω}$. Ở $\qty{1}{mA}$, tỉ số này là $\qty{0.62}{V}/\qty{1}{mA} = \qty{620}{Ω}$, gấp hơn tám lần. Tỉ số đó không phải một tính chất cố định của điốt.
 3. Gần như toàn bộ $\qty{9.0}{V}$ nằm trên điốt. Dòng điện tối đa là $\qty{25}{nA}$, chỉ gây sụt áp $\qty{25}{nA} \times \qty{470}{Ω} = \qty{12}{\mu V}$ trên điện trở.
 4. Với $\qty{24}{V}$ qua $\qty{2.2}{kΩ}$, mô hình điốt lí tưởng là tốt: nó cho $\qty{10.9}{mA}$, so với $\qty{10.6}{mA}$ khi tính cả sụt áp, tức cao hơn 3 %. Với pin $\qty{1.5}{V}$, sụt áp bằng một nửa nguồn, và kết quả phụ thuộc vào giá trị chính xác của sụt áp. Khi đó hãy dùng đường đặc trưng, hoặc ít nhất là mô hình sụt áp kèm điện trở.
 :::
@@ -153,7 +153,7 @@ Hãy thiết kế cho trường hợp xấu nhất: giá trị đỉnh khi đi�
 :::
 
 ::: answer exr:dio-pulse-rms
-(a) $\qty{0.83}{A}$; $\qty{0.29}{A}$ hiệu dụng. (b) Khoảng 8 lần. (c) Khoảng $\qty{0.43}{ms}$, $\qty{2.3}{A}$, và nhiệt gấp khoảng 23 lần nhiệt của dòng không đổi $\qty{0.10}{A}$.
+(a) $\qty{0.83}{A}$; $\qty{0.29}{A}$ hiệu dụng. (b) Khoảng 8 lần. (c) Khoảng $\qty{0.40}{ms}$, $\qty{2.5}{A}$, và nhiệt gấp khoảng 25 lần nhiệt của dòng không đổi $\qty{0.10}{A}$.
 :::
 
 ::: solution exr:dio-pulse-rms
@@ -161,7 +161,7 @@ Hãy thiết kế cho trường hợp xấu nhất: giá trị đỉnh khi đi�
 
 (b) Nhiệt tỉ lệ với trung bình bình phương: $(0{,}29/0{,}10)^2 = 8{,}3$ lần nhiệt của dòng không đổi $\qty{0.10}{A}$.
 
-(c) Các điốt bắt đầu dẫn khi nguồn đã lên tới cách đỉnh một khoảng bằng điện áp gợn sóng: $V_\mathrm{p}(\omega t)^2/2 = \qty{0.10}{V}$. Với $\omega = 2\pi \times \qty{50}{Hz} = \qty{314}{s^{-1}}$, $t = \sqrt{2 \times 0{,}10/10{,}7}/314 = \qty{0.43}{ms}$. Cùng $\qty{1.0}{mC}$ trong $\qty{0.43}{ms}$ là $\qty{2.3}{A}$. Giá trị hiệu dụng là $\qty{2.3}{A} \times \sqrt{0{,}043} = \qty{0.48}{A}$, và nhiệt gấp $(0{,}48/0{,}10)^2 = 23$ lần nhiệt của dòng không đổi. Với $\Delta V = \qty{0.88}{V}$, cùng phép ước lượng này cho $\qty{1.3}{ms}$, gần với $\qty{1.2}{ms}$ ở @fig:dio-ripple. Điện áp gợn sóng nhỏ hơn phải trả giá bằng nhiệt trong biến áp.
+(c) Các điốt bắt đầu dẫn khi nguồn đã lên tới cách đỉnh một khoảng bằng điện áp gợn sóng: $V_\mathrm{p}(\omega t)^2/2 = \qty{0.10}{V}$. Với $\omega = 2\pi \times \qty{50}{Hz} = \qty{314}{s^{-1}}$, $t = \sqrt{2 \times 0{,}10/12{,}7}/314 = \qty{0.40}{ms}$. Cùng $\qty{1.0}{mC}$ trong $\qty{0.40}{ms}$ là $\qty{2.5}{A}$. Giá trị hiệu dụng là $\qty{2.5}{A} \times \sqrt{0{,}040} = \qty{0.50}{A}$, và nhiệt gấp $(0{,}50/0{,}10)^2 = 25$ lần nhiệt của dòng không đổi. Với $\Delta V = \qty{0.88}{V}$, cùng phép ước lượng này cho $\qty{1.2}{ms}$, đúng bằng độ dài xung ở @fig:dio-ripple. Điện áp gợn sóng nhỏ hơn phải trả giá bằng nhiệt trong biến áp.
 :::
 
 ::: answer exr:dio-holdup

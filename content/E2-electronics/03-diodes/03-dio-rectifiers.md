@@ -25,7 +25,7 @@ The bridge rectifier: four diodes, a source $v$ and a load $R_\mathrm{L}$. (a) W
 :::
 
 ::: figure fig:dio-rectified {fig=e2-03-rectified width=1}
-The output of a bridge rectifier, with no capacitor, over $\qty{40}{ms}$. (a) The source, of amplitude $\qty{12.7}{V}$ at $\qty{50}{Hz}$. (b) The load voltage, $\lvert v\rvert - 2V_\mathrm{F}$ while the source is above $2V_\mathrm{F}$ in size, and zero near each crossing: a bump every $\qty{10}{ms}$, with the peak $\qty{10.7}{V}$.
+The output of a bridge rectifier, with no capacitor, over $\qty{40}{ms}$. (a) The source, of amplitude $\qty{12.7}{V}$ at $\qty{50}{Hz}$. (b) The load voltage, $\lvert v\rvert - 2V_\mathrm{F}$ while the source is above $2V_\mathrm{F}$ in size, and zero near each crossing: a bump every $\qty{10}{ms}$, with the peak $\qty{10.7}{V}$. The dashed line is $\lvert v\rvert$.
 :::
 
 The output of the bridge is a train of bumps, now a hundred a second (@fig:dio-rectified). Its mean is about twice that of the half-wave rectifier, and the gaps between the bumps are short, only near the zero crossings. An older design, the *full-wave rectifier* with a centre tap, gets the same result with two diodes. Its transformer has a tap at the middle of the secondary. Each diode serves one half of the secondary, and only one drop is lost. But each half of the winding works only half of the time. Most rectifiers today are bridges, and a bridge of four diodes is sold as one part with four leads.

@@ -149,7 +149,7 @@ Design for the worst case: the peak at the low mains, less the two drops, must s
 :::
 
 ::: answer exr:dio-pulse-rms
-(a) $\qty{0.83}{A}$; $\qty{0.29}{A}$ rms. (b) About 8 times. (c) About $\qty{0.43}{ms}$, $\qty{2.3}{A}$, and about 23 times the heat of a steady $\qty{0.10}{A}$.
+(a) $\qty{0.83}{A}$; $\qty{0.29}{A}$ rms. (b) About 8 times. (c) About $\qty{0.40}{ms}$, $\qty{2.5}{A}$, and about 25 times the heat of a steady $\qty{0.10}{A}$.
 :::
 
 ::: solution exr:dio-pulse-rms
@@ -157,7 +157,7 @@ Design for the worst case: the peak at the low mains, less the two drops, must s
 
 (b) The heat goes as the mean square: $(0.29/0.10)^2 = 8.3$ times that of a steady $\qty{0.10}{A}$.
 
-(c) The diodes start to conduct when the source has come within the ripple of its peak: $V_\mathrm{p}(\omega t)^2/2 = \qty{0.10}{V}$. With $\omega = 2\pi \times \qty{50}{Hz} = \qty{314}{s^{-1}}$, $t = \sqrt{2 \times 0.10/10.7}/314 = \qty{0.43}{ms}$. The same $\qty{1.0}{mC}$ in $\qty{0.43}{ms}$ is $\qty{2.3}{A}$. The rms value is $\qty{2.3}{A} \times \sqrt{0.043} = \qty{0.48}{A}$, and the heat is $(0.48/0.10)^2 = 23$ times that of a steady current. With $\Delta V = \qty{0.88}{V}$ the same estimate gives $\qty{1.3}{ms}$, close to the $\qty{1.2}{ms}$ of @fig:dio-ripple. A smaller ripple costs heat in the transformer.
+(c) The diodes start to conduct when the source has come within the ripple of its peak: $V_\mathrm{p}(\omega t)^2/2 = \qty{0.10}{V}$. With $\omega = 2\pi \times \qty{50}{Hz} = \qty{314}{s^{-1}}$, $t = \sqrt{2 \times 0.10/12.7}/314 = \qty{0.40}{ms}$. The same $\qty{1.0}{mC}$ in $\qty{0.40}{ms}$ is $\qty{2.5}{A}$. The rms value is $\qty{2.5}{A} \times \sqrt{0.040} = \qty{0.50}{A}$, and the heat is $(0.50/0.10)^2 = 25$ times that of a steady current. With $\Delta V = \qty{0.88}{V}$ the same estimate gives $\qty{1.2}{ms}$, the length of the pulses in @fig:dio-ripple. A smaller ripple costs heat in the transformer.
 :::
 
 ::: answer exr:dio-holdup

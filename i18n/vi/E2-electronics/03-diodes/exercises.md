@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/03-diodes/exercises.md
-source_hash: "2dc673a1"
+source_hash: "3b85e4f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Một nguồn điện lưới nhỏ gồm biến áp $\qty{9.0}{V}$ hiệu dụn
 :::
 
 ::: exercise exr:dio-pulse-rms {level=2 kind=estimation}
-Ở @fig:dio-ripple, các điốt nạp lại $\qty{1.0}{mC}$ trong một xung dài khoảng $\qty{1.2}{ms}$, cứ $\qty{10}{ms}$ một lần. (a) Coi mỗi xung là một dòng không đổi kéo dài $\qty{1.2}{ms}$. Tìm dòng điện đó, và giá trị hiệu dụng của dòng điện qua biến áp. (b) Nhiệt toả ra trong cuộn dây khi đó gấp bao nhiêu lần so với một dòng không đổi $\qty{0.10}{A}$? (c) Tụ điện được làm lớn gấp mười, nên điện áp gợn sóng giảm còn $\qty{0.10}{V}$. Gần đỉnh, tại thời điểm cách đỉnh một khoảng $t$, nguồn thấp hơn giá trị đỉnh chừng $V_\mathrm{p}(\omega t)^2/2$, với $V_\mathrm{p} = \qty{10.7}{V}$ ở đầu ra. Ước lượng độ dài mới của một xung, dòng điện trong xung, và nhiệt trong cuộn dây.
+Ở @fig:dio-ripple, các điốt nạp lại $\qty{1.0}{mC}$ trong một xung dài khoảng $\qty{1.2}{ms}$, cứ $\qty{10}{ms}$ một lần. (a) Coi mỗi xung là một dòng không đổi kéo dài $\qty{1.2}{ms}$. Tìm dòng điện đó, và giá trị hiệu dụng của dòng điện qua biến áp. (b) Nhiệt toả ra trong cuộn dây khi đó gấp bao nhiêu lần so với một dòng không đổi $\qty{0.10}{A}$? (c) Tụ điện được làm lớn gấp mười, nên điện áp gợn sóng giảm còn $\qty{0.10}{V}$. Gần đỉnh, tại thời điểm cách đỉnh một khoảng $t$, nguồn thấp hơn giá trị đỉnh chừng $V_\mathrm{p}(\omega t)^2/2$, với $V_\mathrm{p} = \qty{12.7}{V}$ là biên độ của nguồn. Ước lượng độ dài mới của một xung, dòng điện trong xung, và nhiệt trong cuộn dây.
 :::
 
 ## Bên trong bộ sạc điện thoại

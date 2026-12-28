@@ -14,7 +14,7 @@ Năm 1874, Ferdinand Braun phát hiện rằng một mũi kim loại tì lên m�
 
 ## Đi tiếp về đâu
 
-Nửa sau của chương này dùng hiện tượng đánh thủng lớp chuyển tiếp để làm nguồn điện áp chuẩn. Nó biến lớp chuyển tiếp thành nguồn sáng và đầu thu ánh sáng, rồi đo đường đặc trưng của điốt bằng một vi điều khiển. Chương 4 ghép hai lớp chuyển tiếp thành một tranzito, và định luật hàm mũ của tranzito chính là định luật của chương này. Chương 5 biến dòng điện của điốt quang thành hiệu điện thế. Chương 7 chỉ ra rằng dòng điện qua lớp chuyển tiếp có tính hạt, và dùng nhiễu của nó để đo điện tích của êlectron. Vật lí của lớp chuyển tiếp, cùng các vùng năng lượng mà chương này mới chỉ nêu tên, được trình bày ở C5.
+Nửa sau của chương này dùng hiện tượng đánh thủng lớp chuyển tiếp để làm nguồn điện áp chuẩn. Nó biến lớp chuyển tiếp thành nguồn sáng và đầu thu ánh sáng, rồi đo đường đặc trưng của điốt bằng một vi điều khiển. Chương 4 ghép hai lớp chuyển tiếp thành một tranzito, và định luật hàm mũ của tranzito chính là định luật của chương này. Chương 5 biến dòng điện của điốt quang thành hiệu điện thế. Chương 7 chỉ ra rằng dòng điện qua lớp chuyển tiếp có tính hạt, và dùng nhiễu của nó để đo điện tích của electron. Vật lí của lớp chuyển tiếp, cùng các vùng năng lượng mà chương này mới chỉ nêu tên, được trình bày ở C5.
 
 ## Các sách khác
 

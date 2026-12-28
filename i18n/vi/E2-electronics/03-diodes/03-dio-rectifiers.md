@@ -1,7 +1,7 @@
 ---
 title: Mạch chỉnh lưu
 source: content/E2-electronics/03-diodes/03-dio-rectifiers.md
-source_hash: "ad0fc9d8"
+source_hash: "a84e68ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Mạch chỉnh lưu cầu: bốn điốt, nguồn $v$ và tải $R_\mathrm{L}$. 
 :::
 
 ::: figure fig:dio-rectified {fig=e2-03-rectified width=1}
-Hiệu điện thế ra của mạch chỉnh lưu cầu, không có tụ điện, trong $\qty{40}{ms}$. (a) Nguồn, biên độ $\qty{12.7}{V}$, tần số $\qty{50}{Hz}$. (b) Hiệu điện thế trên tải: bằng $\lvert v\rvert - 2V_\mathrm{F}$ khi độ lớn của nguồn trên $2V_\mathrm{F}$, và bằng không quanh mỗi lần nguồn đổi dấu. Cứ $\qty{10}{ms}$ có một bướu, với đỉnh $\qty{10.7}{V}$.
+Hiệu điện thế ra của mạch chỉnh lưu cầu, không có tụ điện, trong $\qty{40}{ms}$. (a) Nguồn, biên độ $\qty{12.7}{V}$, tần số $\qty{50}{Hz}$. (b) Hiệu điện thế trên tải: bằng $\lvert v\rvert - 2V_\mathrm{F}$ khi độ lớn của nguồn trên $2V_\mathrm{F}$, và bằng không quanh mỗi lần nguồn đổi dấu. Cứ $\qty{10}{ms}$ có một bướu, với đỉnh $\qty{10.7}{V}$. Đường nét đứt là $\lvert v\rvert$.
 :::
 
 Hiệu điện thế ra của mạch cầu là một chuỗi bướu, giờ là một trăm bướu mỗi giây (@fig:dio-rectified). Giá trị trung bình của nó gần gấp đôi của mạch chỉnh lưu nửa chu kì. Khoảng trống giữa các bướu ngắn, chỉ nằm quanh các lần qua không. Một thiết kế cũ hơn, *mạch chỉnh lưu hai nửa chu kì* dùng biến áp có điểm giữa, đạt cùng kết quả chỉ với hai điốt. Biến áp của nó có một đầu ra ở chính giữa cuộn thứ cấp. Mỗi điốt phục vụ một nửa cuộn thứ cấp, và chỉ mất một sụt áp. Nhưng mỗi nửa cuộn dây chỉ làm việc một nửa thời gian. Ngày nay hầu hết các mạch chỉnh lưu là mạch cầu, và cầu bốn điốt được bán thành một linh kiện có bốn chân.

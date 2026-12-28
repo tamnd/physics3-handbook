@@ -1,7 +1,7 @@
 ---
 title: Định luật hàm mũ
 source: content/E2-electronics/03-diodes/02-dio-shockley.md
-source_hash: "d08c6c5e"
+source_hash: "db9f3e2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các số đo của điốt 1N4148 ở @sec:dio-one-way ẩn chứa một quy lu
 Dòng điện thuận của điốt 1N4148 ở $\qty{25}{°C}$, vẽ trên thang logarit từ $\qty{1}{\mu A}$ đến $\qty{100}{mA}$, theo hiệu điện thế trên nó. Các điểm được đọc từ bảng thông số [@vishay2024diode]. Đường liền là @eq:dio-shockley với $n = 2{,}0$ và $I_\mathrm{S} = \qty{6.8}{nA}$, kèm một điện trở nối tiếp $\qty{0.2}{Ω}$ làm nó cong đi ở phía trên. Trên gần hết khoảng đo, đường này thẳng: hiệu điện thế tăng $\qty{118}{mV}$ mỗi khi dòng điện tăng mười lần. Đường nét đứt có độ dốc của điốt lí tưởng, $n = 1$: $\qty{59}{mV}$ cho mỗi lần tăng mười lần.
 :::
 
-Hãy vẽ dòng điện trên thang logarit, như ở @fig:dio-log-curve. Đường cong vốn gập gắt trên thang tuyến tính nay trở thành một đường thẳng. Nó trải qua năm nấc mười lần của dòng điện, từ $\qty{1}{\mu A}$ đến $\qty{10}{mA}$, và chỉ cong ở trên cùng. Ở đó, điện trở của khối silic và của các chân dẫn bắt đầu chiếm một phần hiệu điện thế. Một đường thẳng trên đồ thị này nghĩa là $\ln I = a + bV$, nên $I$ là hàm mũ của $V$. Định luật ấy đúng cho mọi điốt silic, và cả cho các điốt làm từ vật liệu khác, mỗi loại với hai con số riêng.
+Hãy vẽ dòng điện trên thang logarit, như ở @fig:dio-log-curve. Đường cong vốn gập gắt trên thang tuyến tính nay trở thành một đường thẳng. Nó trải qua bốn nấc mười lần của dòng điện, từ $\qty{1}{\mu A}$ đến $\qty{10}{mA}$, và chỉ cong ở trên cùng. Ở đó, điện trở của khối silic và của các chân dẫn bắt đầu chiếm một phần hiệu điện thế. Một đường thẳng trên đồ thị này nghĩa là $\ln I = a + bV$, nên $I$ là hàm mũ của $V$. Định luật ấy đúng cho mọi điốt silic, và cả cho các điốt làm từ vật liệu khác, mỗi loại với hai con số riêng.
 
 ::: law law:dio-shockley (Định luật điốt) {lean="none: an empirical law with a fitted ideality factor; the evidence is the measured curve of each diode, as in the data sheet of the 1N4148"}
 Khi hiệu điện thế trên điốt là $V_\mathrm{D}$, dòng điện qua nó bằng
@@ -82,7 +82,7 @@ Nhiệt độ cần tính là nhiệt độ của lớp chuyển tiếp, không 
 
 *Lời giải.* Công suất là $\qty{100}{mA} \times \qty{0.87}{V} = \qty{87}{mW}$. Lớp chuyển tiếp nóng thêm $\qty{87}{mW} \times \qty{350}{K/W} = \qty{30}{K}$, lên $\qty{55}{°C}$. Ở $\qty{100}{mA}$, hiệu điện thế giảm $\qty{1.1}{mV/K}$, nên nó giảm $\qty{30}{K} \times \qty{1.1}{mV/K} = \qty{0.033}{V}$, còn $\qty{0.84}{V}$.
 
-*Kiểm tra.* Công suất bằng một phần năm giới hạn $\qty{500}{mW}$, và lớp chuyển tiếp còn thấp hơn xa giới hạn $\qty{175}{°C}$ của nó. Thay đổi của hiệu điện thế nhỏ, nhưng xấp xỉ tác dụng của việc tăng gấp đôi dòng điện, $2{,}0 \times \qty{25.69}{mV} \times \ln 2 = \qty{0.036}{V}$. Số đo trên điốt ở dòng lớn bị trôi trong vài giây khi lớp chuyển tiếp nóng lên. Vì lí do đó, bài thực hành của chương này giữ các dòng điện ở mức nhỏ.
+*Kiểm tra.* Công suất bằng khoảng một phần sáu giới hạn $\qty{500}{mW}$, và lớp chuyển tiếp còn thấp hơn xa giới hạn $\qty{175}{°C}$ của nó. Thay đổi của hiệu điện thế nhỏ, nhưng xấp xỉ tác dụng của việc tăng gấp đôi dòng điện, $2{,}0 \times \qty{25.69}{mV} \times \ln 2 = \qty{0.036}{V}$. Số đo trên điốt ở dòng lớn bị trôi trong vài giây khi lớp chuyển tiếp nóng lên. Vì lí do đó, bài thực hành của chương này giữ các dòng điện ở mức nhỏ.
 :::
 
 Việc hiệu điện thế giảm theo nhiệt độ ẩn chứa một mối nguy. Hai điốt mắc song song để chia nhau một dòng điện không bao giờ chia đều. Điốt mang dòng lớn hơn sẽ nóng hơn, hiệu điện thế trên nó giảm, và nó lại nhận thêm dòng. Vì vậy, khi cần tải dòng lớn hơn, người ta chỉ mắc song song các điốt nếu mỗi điốt có một điện trở nhỏ mắc nối tiếp.
