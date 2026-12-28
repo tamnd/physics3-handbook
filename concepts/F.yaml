@@ -929,6 +929,7 @@
 - id: zero-mode
   term:
     en: zero mode
+    vi: mode không
   forms:
     en: [zero modes]
   home: F3/11-eigenvalues/05-eig-molecules
