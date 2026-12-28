@@ -64,7 +64,7 @@ def zener_fig(a, b):
     f.point(-V_Z, -1e3 * I_ZT, r=1.6, color="ink")
     a.label(f(-V_Z, -1e3 * I_ZT), r"(-5.1\ \mathrm{V},\ -5\ \mathrm{mA})", pos="left", size="footnotesize")
     a.text(f(-5.45, -10.5), "breakdown", pos="left", size="footnotesize", color="accent")
-    a.text(f(0.75, 2.5), "forward", pos="left", size="footnotesize", color="accent")
+    a.text(f(-0.2, 2.5), "forward", pos="left", size="footnotesize", color="accent")
     a.caption = "the curve"
 
     ph.battery(b, (0, 0.45), (0, 0.95), r"9.0\ \mathrm{V}", size=0.12, plate=0.22, side=1)

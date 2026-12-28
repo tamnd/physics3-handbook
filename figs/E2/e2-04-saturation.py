@@ -30,14 +30,14 @@ def saturation(c):
     f.axes(r"V_\mathrm{CE}", r"I_\mathrm{C}", "V", "mA", xticks=[0, 1, 2, 3, 4, 5, 6], yticks=[0, 20, 40, 60, 80, 100],
            grid=False)
     for ib in IBS:
-        f.curve(lambda v, ib=ib: 1e3 * ic_of(ib, v), 0, 6.0, color="muted", width=style.VECTOR, n=240)
+        f.curve(lambda v, ib=ib: max(0.0, 1e3 * ic_of(ib, v)), 0, 6.0, color="muted", width=style.VECTOR, n=240)
         c.label(f(6.0, 1e3 * ic_of(ib, 6.0)), f"{ib * 1e3:.1f}" + r"\ \mathrm{mA}", pos="right", size="scriptsize",
                 color="muted")
     lo, hi = 0.0, 1.0
     for _ in range(60):
         m = (lo + hi) / 2
         lo, hi = (lo, m) if ic_of(IB_ON, m) > 0.1 else (m, hi)
-    f.curve(lambda v: 1e3 * ic_of(IB_ON, v), 0, lo, color="muted", width=style.VECTOR, n=200)
+    f.curve(lambda v: max(0.0, 1e3 * ic_of(IB_ON, v)), 0, lo, color="muted", width=style.VECTOR, n=200)
     c.label(f(lo, 100), r"6.7\ \mathrm{mA}", pos="right", size="scriptsize", color="muted")
     f.curve(lambda v: 1e3 * (V_CC - v) / R_COIL, 0, V_CC, color="accent", width=style.CURVE)
     c.text(f(3.9, 1e3 * (V_CC - 3.9) / R_COIL), "load line", pos="above right", size="footnotesize",

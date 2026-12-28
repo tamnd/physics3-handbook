@@ -30,10 +30,10 @@ def output(a, b):
     f.axes(r"V_\mathrm{CE}", r"I_\mathrm{C}", "V", "mA", xticks=[0, 2, 4, 6, 8, 10], yticks=[0, 2, 4, 6, 8],
            grid=False)
     for ib in IBS:
-        f.curve(lambda v, ib=ib: 1e3 * ic_of(ib, v), 0, 10, n=240)
+        f.curve(lambda v, ib=ib: max(0.0, 1e3 * ic_of(ib, v)), 0, 10, n=240)
         a.label(f(10, 1e3 * ic_of(ib, 10)), f"{round(ib * 1e6):d}" + r"\ \mu\mathrm{A}", pos="right",
                 size="scriptsize")
-    a.text(f(10.2, 9.0), "base current", pos="right", size="scriptsize", color="muted")
+    a.text(f(10.2, 10.1), "base current", pos="right", size="scriptsize", color="muted")
     a.text(f(0.5, 8.6), "saturation", pos="right", size="scriptsize", color="muted", halo=True)
     a.path([f(0.55, 8.4), f(0.2, 7.6)], color="muted", width=style.CTRL, arrow="->")
     a.text(f(6.5, 7.1), "active region", pos="center", size="scriptsize", color="muted", halo=True)
@@ -44,5 +44,5 @@ def output(a, b):
     g.axes(r"V_\mathrm{CE}", r"I_\mathrm{C}", "V", "mA", xticks=[0, 0.2, 0.4, 0.6, 0.8, 1.0],
            xticklabels=["0", "0.2", "0.4", "0.6", "0.8", "1.0"], yticks=[0, 2, 4, 6, 8], grid=False)
     for ib in IBS:
-        g.curve(lambda v, ib=ib: 1e3 * ic_of(ib, v), 0, 1.0, n=300)
+        g.curve(lambda v, ib=ib: max(0.0, 1e3 * ic_of(ib, v)), 0, 1.0, n=300)
     b.caption = "the first volt"

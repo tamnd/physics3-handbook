@@ -178,7 +178,7 @@ def npn(c, at, s: float = 0.5, names: bool = True, color: str = "ink", circle: b
                color="muted")
         c.text((x + k * 0.58 * s, y - 0.33 * s), "E", pos="right" if k > 0 else "left", size="scriptsize",
                color="muted")
-        c.text((x - k * 0.2 * s, y + 0.1 * s), "B", pos="above", size="scriptsize", color="muted")
+        c.text((x - k * 0.38 * s, y + 0.03 * s), "B", pos="above", size="scriptsize", color="muted")
     return {"B": b, "C": cc, "E": ee}
 
 
@@ -213,7 +213,7 @@ def nmos(c, at, s: float = 0.5, names: bool = True, color: str = "ink", circle: 
     if circle:
         c.circle((x + 0.3 * s, y), 0.52 * s, color=color, width=0.6)
     if names:
-        c.text((xd + 0.06 * s, y + 0.45 * s), "D", pos="right", size="scriptsize", color="muted")
-        c.text((xd + 0.06 * s, y - 0.45 * s), "S", pos="right", size="scriptsize", color="muted")
-        c.text((x - 0.22 * s, y - 0.08 * s), "G", pos="above", size="scriptsize", color="muted")
+        c.text((xd + 0.06 * s, y + 0.62 * s), "D", pos="right", size="scriptsize", color="muted")
+        c.text((xd + 0.06 * s, y - 0.62 * s), "S", pos="right", size="scriptsize", color="muted")
+        c.text((x - 0.38 * s, y - 0.15 * s), "G", pos="above", size="scriptsize", color="muted")
     return {"G": g, "D": d, "S": src}

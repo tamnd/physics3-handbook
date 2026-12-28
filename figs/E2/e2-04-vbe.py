@@ -34,10 +34,10 @@ def vbe(c):
            yticklabels=[NAMES[k] for k in range(-9, 0)])
     lgs = [-9 + 8.0 * k / 400 for k in range(401)]
     vs = [vbe_of_ic(10 ** lg) for lg in lgs]
-    keep = [k for k, v in enumerate(vs) if v <= 0.9]
+    keep = [k for k, v in enumerate(vs) if 0.4 <= v <= 0.9]
     f.curve(([vs[k] for k in keep], [lgs[k] for k in keep]))
     lb = [lg - math.log10(BETA) for lg in lgs]
-    keep = [k for k, lg in enumerate(lb) if lg >= -9 and vs[k] <= 0.9]
+    keep = [k for k, lg in enumerate(lb) if lg >= -9 and 0.4 <= vs[k] <= 0.9]
     f.curve(([vs[k] for k in keep], [lb[k] for k in keep]), color="ink", width=style.VECTOR)
     for i, v in SHEET_VBE:
         f.point(v, math.log10(i), r=1.8, color="ink")
