@@ -22,15 +22,16 @@ title: Summary
 - At steep angles the errors of the ruler count for little, by the factor $\cos^2\theta_1$, and the error of the wavelength counts in full. A green pointer of \qty{532}{nm} is better than a red diode.
 - Under a lamp, a disc sends the wavelength $\lambda = d\sin\theta/m$ to the eye at the angle $\theta$. A CD shows several bands of colour from several orders, and a DVD one broad band at steep angles.
 - A spectrometer sorts the light by its direction with a slit parallel to the lines of the grating. Each wavelength makes its own image of the slit, and these images are the lines of the spectrum.
-- A slit of width $w$ at the distance $L$ from the grating draws lines $\Delta\lambda_\mathrm{s} = (d\cos\theta_\mathrm{i}/m)(w/L)$ wide, whatever the angle at which the camera looks. The slit of A1 gives \qty{1.05}{nm}, and a slit \qty{0.1}{mm} wide at \qty{300}{mm}, lit square on, gives \qty{0.247}{nm}.
+- Without a collimator, the light of a slit at the distance $L$ leaves the grating as if from $L' = L\cos^2\theta_m/\cos^2\theta_\mathrm{i}$. This distance differs from colour to colour. A camera focused on one colour then blurs the others. With the slit in the focal plane of a collimator, every colour is sharp at infinity.
+- A slit of width $w$ in the focal plane of a collimator of focal length $f_\mathrm{c}$ draws lines $\Delta\lambda_\mathrm{s} = (d\cos\theta_\mathrm{i}/m)(w/f_\mathrm{c})$ wide. The angle at which the camera looks does not change this. Without a collimator $L$ takes the place of $f_\mathrm{c}$, and the slit of A1 gives \qty{1.05}{nm}. A slit \qty{0.1}{mm} wide behind a lens of reading glasses of \qty{333}{mm}, lit square on, gives \qty{0.222}{nm}.
 - A camera close to the grating sees a strip $D/\cos\theta_m$ of it through its pupil, so $\mathcal{R} = mD/(d\cos\theta_m)$. One pixel covers $\delta\lambda_\mathrm{px} = (d\cos\theta_m/m)(p/f)$, and two lines need tops at least two pixels apart.
-- A phone turned to the first order of a DVD lit square on reads \qty{0.1485}{nm} per pixel near the D lines. They lie 4.0 pixels apart, in lines about two pixels wide, so they show as two.
+- A phone turned to the first order of a DVD lit square on reads \qty{0.1485}{nm} per pixel near the D lines. They lie 4.0 pixels apart, in lines less than two pixels wide, so they show as two.
 - A camera turned by $\theta_\mathrm{c}$ has the calibration $\lambda = (d\sin\theta_\mathrm{c})\cos\psi + (d\cos\theta_\mathrm{c})\sin\psi$, with $\tan\psi = (x - x_0)/f$. A least-squares fit on five lines of mercury finds its two coefficients, and with them $d$ and $\theta_\mathrm{c}$. A straight line misses the lines by up to \qty{2.3}{nm}.
 - The lines of a low-pressure lamp are about \qty{0.001}{nm} wide, so a line in the photo shows the instrument. Only its centre belongs to the atoms.
 - The D lines come from the two levels 3p of sodium, \qty{2.13e-3}{eV} apart. A high-pressure sodium lamp widens them into a band with a dark gap in the middle.
-- A spectrometer makes a dark line shallower but keeps its area, the equivalent width. Over the D lines of the Sun it is \qty{0.236}{nm} in the atlas and \qty{0.233}{nm} through the phone spectrometer, where D2 dips only to 0.72.
+- A spectrometer makes a dark line shallower but keeps its area, the equivalent width. Over the D lines of the Sun it is \qty{0.236}{nm} in the atlas and \qty{0.233}{nm} through the phone spectrometer, where D2 dips only to 0.71.
 - A grating measures wavelengths in the air around it. The wavelength in vacuum is longer by $n_\mathrm{air}$, about $1.00028$ in the visible. H$\alpha$ lies at \qty{656.279}{nm} in air and \qty{656.460}{nm} in vacuum.
-- A tube \qty{297}{mm} long, a slit between two razor blades, a clear piece of DVD and a phone turned by $50^\circ$ split the D lines. In the simulated sample record the fit gives $d = \qty{736.1}{nm}$, and the D lines lie $\qty{0.53}{nm} \pm \qty{0.06}{nm}$ apart in sunlight.
+- A home spectrometer splits the D lines. It has a slit between two razor blades, a lens of reading glasses as collimator and two sliding tubes of A4 card. A clear piece of DVD and a phone turned by $50^\circ$ complete it. In the simulated sample record the fit gives $d = \qty{736.2}{nm}$, and the D lines lie $\qty{0.61}{nm} \pm \qty{0.06}{nm}$ apart in sunlight.
 
 ## Symbols
 
@@ -63,6 +64,7 @@ title: Summary
 | $X$ | the distance from the hole to a spot on the card | @sec:grt-cd-dvd |
 | $w$ | the width of the slit | @sec:grt-spectrometer |
 | $f_\mathrm{c}$ | the focal length of the collimator | @sec:grt-spectrometer |
+| $L'$ | the distance from which a diffracted beam seems to come | @sec:grt-spectrometer |
 | $\Delta\lambda_\mathrm{s}$ | the range of wavelengths that the image of the slit covers | @sec:grt-spectrometer |
 | $D$ | the diameter of the pupil of the camera | @sec:grt-spectrometer |
 | $p$ | the size of a pixel | @sec:grt-spectrometer |

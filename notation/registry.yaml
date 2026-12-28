@@ -11903,6 +11903,10 @@ symbols:
     macro: '\delta\lambda_\mathrm{px}'
     meaning: 'the step in wavelength from one pixel to the next'
     volume: E3
+  - latex: "L'"
+    macro: "L'"
+    meaning: 'the distance from which a diffracted beam seems to come'
+    volume: E3
   - latex: '\delta\nu'
     macro: '\delta\nu'
     meaning: 'the full width of a peak in frequency'

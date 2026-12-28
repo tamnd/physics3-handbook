@@ -14,7 +14,7 @@ How wide is a line of a lamp? The atoms of a lamp move at some hundreds of metre
 The lines of hydrogen, helium, sodium and mercury from \qty{380}{nm} to \qty{700}{nm} in air, from the NIST database [@kramida2026]. Each line is a stick whose height is its intensity, relative within each lamp only. The insets show three close pairs, each recorded with lines \qty{1}{nm} wide and with lines \qty{0.25}{nm} wide: the yellow pair of mercury, the D lines, and the helium line beside D2.
 :::
 
-The close pairs show which lines need the better instrument. The yellow lines of mercury lie \qty{2.106}{nm} apart, so even lines \qty{1}{nm} wide show them as two. The helium line lies \qty{1.433}{nm} below D2. So both instruments tell a helium lamp from a sodium lamp, though the cruder one barely does. The D lines, \qty{0.597}{nm} apart, need the narrower lines of @sec:grt-spectrometer.
+The close pairs show which lines need the better instrument. The yellow lines of mercury lie \qty{2.106}{nm} apart, so even lines \qty{1}{nm} wide show them as two. The helium line lies \qty{1.433}{nm} below D2. So both instruments tell a helium lamp from a sodium lamp. The D lines, \qty{0.597}{nm} apart, need the narrower lines of @sec:grt-spectrometer.
 
 A fluorescent lamp shows the lines of mercury on top of broad bands. The mercury inside the tube gives most of its light in the ultraviolet. A coat of phosphor on the inside of the glass turns this into visible light, with bands many nanometres wide. The lines of mercury pass through the coat, so they show as sharp peaks on the bands (@sec:spc-dvd-lab). Only the sharp peaks serve as known lines for a calibration. The centre of a broad band depends on the phosphor, so it is not a fixed mark.
 
@@ -28,7 +28,7 @@ Not every yellow lamp shows the two lines. A low-pressure sodium lamp gives a de
 
 What does the spectrometer do to a dark line? A dark line of the Sun is a dip in a bright band, not a narrow peak. In the Kitt Peak atlas the core of D2 falls to 0.045 of the continuum, and that of D1 to 0.053 [@kurucz2005]. That atlas was measured with a resolving power above $300\,000$. Through a spectrometer each wavelength is spread over the width of the instrument. So the photo shows the true spectrum convolved with the shape of a line of the instrument (@sec:fop-convolution).
 
-Convolution keeps the area of a dip, because the shape it smooths with has the area 1. The area of a dip, counted in units of the continuum, is called its equivalent width. It is the width of a black line that would take out the same light. From \qty{588.0}{nm} to \qty{590.6}{nm}, over both D lines, it is \qty{0.236}{nm} in the atlas (@fig:grt-solar-d). The spectrometer of @sec:grt-spectrometer keeps it, at \qty{0.233}{nm}. But D2 now dips only to 0.72 of the continuum, D1 to 0.78, and the middle between them stays at 0.92. A spectrometer with lines \qty{1}{nm} wide merges the two into one shallow dip, near 0.84.
+Convolution keeps the area of a dip, because the shape it smooths with has the area 1. The area of a dip, counted in units of the continuum, is called its equivalent width. It is the width of a black line that would take out the same light. From \qty{588.0}{nm} to \qty{590.6}{nm}, over both D lines, it is \qty{0.236}{nm} in the atlas (@fig:grt-solar-d). That window also holds the wide wings of the D lines and weak lines beside them, so the two lines by themselves have less. The spectrometer of @sec:grt-spectrometer keeps the area, at \qty{0.233}{nm}. But D2 now dips only to 0.71 of the continuum, D1 to 0.76, and the middle between them stays at 0.92. A spectrometer with lines \qty{1}{nm} wide merges the two into one shallow dip, near 0.84.
 
 ::: figure fig:grt-solar-d {fig=e3-12-solar-d width=1}
 The D lines of the Sun from \qty{588.5}{nm} to \qty{590.2}{nm} in air. (a) The Kitt Peak atlas at its full step [@kurucz2005], with the NIST wavelengths of D2 and D1 [@kramida2026]. (b) The same light, computed through a spectrometer with lines about \qty{0.3}{nm} wide, as in @ex:grt-phone-dispersion: two shallow dips. (c) Through lines about \qty{1}{nm} wide, as in A1: one dip. The shaded area, the equivalent width, is nearly the same in all three.
@@ -58,5 +58,5 @@ NIST gives H$\alpha$ at \qty{656.279}{nm} and H$\beta$ at \qty{486.135}{nm} in s
 1. The lines of a low-pressure lamp are about \qty{0.001}{nm} wide. Why does a phone spectrometer show them \qty{0.3}{nm} wide?
 2. Can a spectrometer with lines \qty{1}{nm} wide tell the helium line at \qty{587.562}{nm} from D2? And one with lines \qty{0.25}{nm} wide?
 3. Why does a high-pressure sodium lamp not show the two D lines?
-4. Through a spectrometer the dip of D2 falls only to 0.72 of the continuum. What stays the same as in the atlas?
+4. Through a spectrometer the dip of D2 falls only to 0.71 of the continuum. What stays the same as in the atlas?
 :::

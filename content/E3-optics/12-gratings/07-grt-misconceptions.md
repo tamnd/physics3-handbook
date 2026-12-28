@@ -17,7 +17,7 @@ A pressed CD holds no dye, yet it shows the brightest colours. The colours move 
 :::
 
 ::: misconception mis:grt-dark-line (A dark line of the Sun means no light at that wavelength)
-The core of the line D2 of the Sun still holds 0.045 of the light of the band beside it [@kurucz2005]. Through a small spectrometer the same line dips only to about 0.72, because the instrument mixes it with its bright neighbours (@sec:grt-lines). A dark line is a place with less light, not with none. Only its area, the equivalent width, says how much light the atoms removed.
+The core of the line D2 of the Sun still holds 0.045 of the light of the band beside it [@kurucz2005]. Through a small spectrometer the same line dips only to about 0.71, because the instrument mixes it with its bright neighbours (@sec:grt-lines). A dark line is a place with less light, not with none. Only its area, the equivalent width, says how much light the atoms removed.
 :::
 
 ::: misconception mis:grt-no-calibration (A spectrometer measures the wavelength by itself)
