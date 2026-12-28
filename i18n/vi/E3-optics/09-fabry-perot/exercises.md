@@ -94,7 +94,7 @@ Hốc lọc mode đầu vào của LIGO, nhìn từ trên xuống, không theo t
 Một nhánh của LIGO có gương vào với hệ số phản xạ của trường $-r$ từ bên ngoài và $r$ từ bên trong. Tích các hệ số truyền qua của gương theo chiều vào và chiều ra là $1 - r^2$. Gương cuối phản xạ toàn bộ ánh sáng, và $\delta$ là pha của một vòng đi về (@fig:fpi-exr-arm). (a) Cộng các chùm đi ra trở lại, như ở @exr:fpi-reflected-sum. Chứng tỏ rằng trường phản xạ là $E_\mathrm{r} = E_0(e^{i\delta} - r)/(1 - re^{i\delta})$. (b) Chứng tỏ rằng $\lvert E_\mathrm{r}\rvert = \lvert E_0\rvert$ với mọi $\delta$. (c) Gần $\delta = 0$, chứng tỏ rằng pha của $E_\mathrm{r}$ là $\delta(1 + r)/(1 - r)$. (d) Với $T = 1 - r^2 = 0{,}014$, tìm $(1 + r)/(1 - r)$ và so sánh với $4/T$. Hãy giải thích vì sao nhánh nhạy với chiều dài hơn một vòng đi về.
 
 ::: figure fig:fpi-exr-arm {fig=e3-09-exr-arm width=0.75}
-Hốc của một nhánh. (a) Gương vào, với hệ số phản xạ của trường $-r$ từ bên ngoài và $r$ từ bên trong, và gương cuối, phản xạ toàn bộ ánh sáng. Trường tới là $E_0$ và trường phản xạ là $E_\mathrm{r}$. (b) Pha của $E_\mathrm{r}$ theo $\delta$ với $T = 0{,}014$. Pha nhảy trọn một vòng gần $\delta = 0$. Đường đứt nét, có độ dốc 1, là pha của một vòng đi về.
+Hốc của một nhánh. (a) Gương vào, với hệ số phản xạ của trường $-r$ từ bên ngoài và $r$ từ bên trong, và gương cuối, phản xạ toàn bộ ánh sáng. Trường tới là $E_0$ và trường phản xạ là $E_\mathrm{r}$. (b) Pha của $E_\mathrm{r}$ theo $\delta$ với $T = 0{,}014$. Pha nhảy trọn một vòng gần $\delta = 0$. Đường đứt nét, có hệ số góc 1, là pha của một vòng đi về.
 :::
 :::
 

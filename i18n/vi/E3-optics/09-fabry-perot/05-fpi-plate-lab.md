@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: các vân tròn của bản thủy tinh"
 source: content/E3-optics/09-fabry-perot/05-fpi-plate-lab.md
-source_hash: "970e5cdc"
+source_hash: "acda8149"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,9 +32,9 @@ Ngược lại, nếu đã biết chiết suất, cùng bước đó cho độ d
 Lấy kính cửa sổ dày \qty{4.00}{mm} với $n = 1{,}52$, ánh sáng đỏ \qty{650}{nm}, và $D = \qty{2.00}{m}$. Bước là $S = (\qty{2.00}{m})^2 \times 1{,}52 \times \qty{650e-9}{m}/\qty{4.00e-3}{m} = \qty{988}{mm^2}$. Khi đó vân thứ tám có bán kính khoảng \qty{85}{mm}, ở góc $\theta = 0{,}043$. Nón ánh sáng từ tiêu điểm phải rộng ít nhất bằng chừng ấy, nên thấu kính phải có tiêu cự ngắn. Các vân này đến từ hai chùm cùng cường độ, nên chúng tối hẳn ở giữa nhưng rộng và mờ. Bản có $F = 0{,}17$, ứng với đường cong thoải của @fig:fpi-airy.
 
 ::: lab lab:fpi-glass-plate (Các vân tròn của bản thủy tinh) {kind=home kit=optics}
-*Mục tiêu.* Đo bán kính các vân tối mà bản thủy tinh gửi trở lại từ một điểm sáng laser. Vẽ $r_p^2$ theo số thứ tự vân $p$. Tìm chiết suất của thủy tinh từ độ dốc, với @eq:fpi-plate-index.
+*Mục tiêu.* Đo bán kính các vân tối mà bản thủy tinh gửi trở lại từ một điểm sáng laser. Vẽ $r_p^2$ theo số thứ tự vân $p$. Tìm chiết suất của thủy tinh từ hệ số góc, với @eq:fpi-plate-index.
 
-*Dụng cụ.* Bút laser đỏ loại 2, công suất dưới 1 mW, bước sóng \qty{650}{nm} ghi trên nhãn. Thấu kính tiêu cự 10 tới \qty{20}{mm} của bộ dụng cụ quang học, với kẹp hoặc một cục đất nặn để giữ thấu kính. Tấm kính cửa sổ khoảng \qty{15}{cm} mỗi cạnh, dày \qty{4}{mm}, các mép đã dán băng dính. Tấm bìa trắng khoảng \qty{30}{cm} mỗi cạnh, có lỗ rộng khoảng \qty{5}{mm} ở giữa. Thước kẹp đọc tới \qty{0.01}{mm}, thước dây, thước kẻ, bút chì và vài cuốn sách làm giá đỡ. Phòng tối.
+*Dụng cụ.* Bút laser đỏ loại 2, công suất dưới 1 mW, bước sóng \qty{650}{nm} ghi trên nhãn. Thấu kính tiêu cự 10 tới \qty{15}{mm} của bộ dụng cụ quang học, với kẹp hoặc một cục đất nặn để giữ thấu kính. Tấm kính cửa sổ khoảng \qty{15}{cm} mỗi cạnh, dày \qty{4}{mm}, các mép đã dán băng dính. Tấm bìa trắng khoảng \qty{30}{cm} mỗi cạnh, có lỗ rộng khoảng \qty{5}{mm} ở giữa. Thước kẹp đọc tới \qty{0.01}{mm}, thước dây, thước kẻ, bút chì và vài cuốn sách làm giá đỡ. Phòng tối.
 
 *Các bước.*
 
@@ -62,14 +62,14 @@ Laser là bút đỏ loại 2, dưới 1 mW. Không bao giờ nhìn vào chùm t
 
 : Bán kính mô phỏng của các vân tối của bản thủy tinh dày \qty{4.00}{mm}, nhìn trên tấm bìa ở $D = \qty{2.00}{m}$ từ ảnh của tiêu điểm. {#tbl:fpi-lab-rings}
 
-Các bán kính tăng chậm dần khi $p$ tăng, nhưng bình phương của chúng tăng theo những bước gần bằng nhau, khoảng \qty{1000}{mm^2}. Đường thẳng khớp với tám điểm có độ dốc $S = \qty{986}{mm^2}$, với sai số \qty{11}{mm^2} (@fig:fpi-lab-rings (b)). Thước kẹp cho $d = \qty{4.00}{mm}$, nên @eq:fpi-plate-index cho
+Các bán kính tăng chậm dần khi $p$ tăng, nhưng bình phương của chúng tăng theo những bước gần bằng nhau, khoảng \qty{1000}{mm^2}. Đường thẳng khớp với tám điểm có hệ số góc $S = \qty{986}{mm^2}$, với sai số \qty{11}{mm^2} (@fig:fpi-lab-rings (b)). Thước kẹp cho $d = \qty{4.00}{mm}$, nên @eq:fpi-plate-index cho
 $$ n = \frac{\qty{986e-6}{m^2} \times \qty{4.00e-3}{m}}{(\qty{2.00}{m})^2 \times \qty{650e-9}{m}} = 1.52 , $$
-là chiết suất của thủy tinh soda-vôi thông thường. Đường thẳng cắt $p = 1$ ở \qty{413}{mm^2}, nên phần lẻ là $q = 413/986 = 0{,}42$. Giá trị này khác 0,37 đã đưa vào mô phỏng, vì sai số nhỏ của độ dốc làm đường thẳng dịch nhiều ở $p = 1$.
+là chiết suất của thủy tinh soda-vôi thông thường. Đường thẳng cắt $p = 1$ ở \qty{413}{mm^2}, nên phần lẻ là $q = 413/986 = 0{,}42$. Giá trị này khác 0,37 đã đưa vào mô phỏng, vì sai số nhỏ của hệ số góc làm đường thẳng dịch nhiều ở $p = 1$.
 
 ::: figure fig:fpi-lab-rings {fig=e3-09-lab-rings width=1}
-Các vân tròn của bản thủy tinh, từ các số đọc mô phỏng của @tbl:fpi-lab-rings, không phải phép đo. (a) Các vân tối trên tấm bìa, tính từ mô hình với cùng các số liệu. (b) Bình phương bán kính theo số thứ tự vân $p$, với đường khớp có độ dốc \qty{986}{mm^2}.
+Các vân tròn của bản thủy tinh, từ các số đọc mô phỏng của @tbl:fpi-lab-rings, không phải phép đo. (a) Các vân tối trên tấm bìa, tính từ mô hình với cùng các số liệu. (b) Bình phương bán kính theo số thứ tự vân $p$, với đường khớp có hệ số góc \qty{986}{mm^2}.
 :::
 
-*Độ bất định.* Phép khớp cho độ dốc với sai số 1,1 phần trăm. Nhãn của bút ghi \qty{650}{nm}, nhưng bước sóng thật có thể lệch khoảng \qty{5}{nm}, tức 0,8 phần trăm. Sai số \qty{1}{cm} của $L$ là 0,5 phần trăm của $L$ và 1 phần trăm của $D^2$. Thước kẹp thêm 0,25 phần trăm. Gộp lại, chúng cho $n = 1{,}52 \pm 0{,}03$. Bản có độ dày thay đổi trong vùng vết sáng sẽ cho các vân hình bầu dục. Đường đo thứ hai ở bước 5 cho thấy điều này.
+*Độ bất định.* Phép khớp cho hệ số góc với sai số 1,1 phần trăm. Nhãn của bút ghi \qty{650}{nm}, nhưng bước sóng thật có thể lệch khoảng \qty{5}{nm}, tức 0,8 phần trăm. Sai số \qty{1}{cm} của $L$ là 0,5 phần trăm của $L$ và 1 phần trăm của $D^2$. Thước kẹp thêm 0,25 phần trăm. Gộp lại, chúng cho $n = 1{,}52 \pm 0{,}03$. Bản có độ dày thay đổi trong vùng vết sáng sẽ cho các vân hình bầu dục. Đường đo thứ hai ở bước 5 cho thấy điều này.
 
 *Mở rộng.* Lặp lại với lam kính hiển vi dày khoảng \qty{1}{mm}. Ở cùng khoảng cách, bước tăng bốn lần, nên các vân rộng hơn và ít hơn. Lam kính chỉ rộng \qty{25}{mm}, nên hãy đặt nó gần tấm bìa hơn (@exr:fpi-lab-slide). Đẩy tấm kính cửa sổ chậm sang ngang trong mặt phẳng của nó, và quan sát tâm. Ở chỗ thủy tinh dày hơn hoặc mỏng hơn, các vân mọc ra từ tâm hoặc co vào tâm (@exr:fpi-lab-wedge).

@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-12-landing.py in Vietnamese.
+'(a)~stiff legs': '(a)~chân cứng'
+'(b)~bent knees': '(b)~khuỵu gối'
+'weight': 'trọng lượng'
+'45 ms': '45 ms'
+'181 ms': '181 ms'
+? 'Two graphs of the force of the floor in units of the weight, 0 to 12, against the time in milliseconds, 0 to 300. A dashed horizontal line at 1 marks the weight in both; it is labelled weight on the left. Left, stiff legs: the force jumps to 11 and stays there for 45 ms, then drops to zero; the part of the rectangle above the weight is shaded. Right, bent knees: the force jumps to 3.5 and stays there for 181 ms, then drops to zero; the part above the weight is shaded.'
+: 'Hai đồ thị lực của sàn tính theo đơn vị trọng lượng, từ 0 tới 12, theo thời gian tính bằng mili giây, từ 0 tới 300. Ở cả hai đồ thị, một đường nét đứt nằm ngang ở 1 chỉ trọng lượng; bên trái nó có nhãn trọng lượng. Bên trái, chân cứng: lực nhảy lên 11 và giữ ở đó trong 45 ms, rồi tụt về không; phần hình chữ nhật nằm trên trọng lượng được tô màu. Bên phải, khuỵu gối: lực nhảy lên 3,5 và giữ ở đó trong 181 ms, rồi tụt về không; phần nằm trên trọng lượng được tô màu.'

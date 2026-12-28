@@ -30,7 +30,7 @@ Take window glass \qty{4.00}{mm} thick with $n = 1.52$, red light of \qty{650}{n
 ::: lab lab:fpi-glass-plate (The rings of a glass plate) {kind=home kit=optics}
 *Goal.* Measure the radii of the dark rings that a glass plate sends back from a point of laser light. Plot $r_p^2$ against the ring number $p$. Find the index of the glass from the slope, with @eq:fpi-plate-index.
 
-*Kit.* A red laser pointer of class 2, with a power below 1 mW and the wavelength \qty{650}{nm} on its label. A lens of focal length 10 to \qty{20}{mm} from the optics kit, with a clamp or a lump of putty to hold it. A piece of window glass about \qty{15}{cm} square and \qty{4}{mm} thick, with its edges taped. A white card about \qty{30}{cm} square with a hole about \qty{5}{mm} across at its centre. A caliper that reads to \qty{0.01}{mm}, a tape measure, a ruler, a pencil and some books as stands. A dark room.
+*Kit.* A red laser pointer of class 2, with a power below 1 mW and the wavelength \qty{650}{nm} on its label. A lens of focal length 10 to \qty{15}{mm} from the optics kit, with a clamp or a lump of putty to hold it. A piece of window glass about \qty{15}{cm} square and \qty{4}{mm} thick, with its edges taped. A white card about \qty{30}{cm} square with a hole about \qty{5}{mm} across at its centre. A caliper that reads to \qty{0.01}{mm}, a tape measure, a ruler, a pencil and some books as stands. A dark room.
 
 *Steps.*
 
