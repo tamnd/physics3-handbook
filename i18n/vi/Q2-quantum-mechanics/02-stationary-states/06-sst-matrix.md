@@ -1,7 +1,7 @@
 ---
 title: Giếng nào cũng giải được bằng ma trận
 source: content/Q2-quantum-mechanics/02-stationary-states/06-sst-matrix.md
-source_hash: "88dcfe9a"
+source_hash: "2e51309e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hộp có gương ở giữa, nên mỗi trạng thái hoặc chẵn hoặc lẻ
 $$ 2u - v = \lambda u , \qquad -u + v = \lambda v . $$
 Từ phương trình thứ nhất, $v = (2 - \lambda)u$. Thay vào phương trình thứ hai: $\lambda^2 - 3\lambda + 1 = 0$, nên $\lambda = \tfrac12(3 \mp \sqrt5) = 0{,}382$ và 2,618. Trạng thái lẻ có các giá trị $(u, v, -v, -u)$. Làm tương tự, ta được $\lambda^2 - 5\lambda + 5 = 0$, nên $\lambda = 1{,}382$ và 3,618.
 
-Theo thứ tự, các mức là 0,364; 1,32; 2,49 và $\qty{3.45}{eV}$. Các mức thật là 0,376; 1,50; 3,38 và $\qty{6.02}{eV}$.
+Theo thứ tự, các mức là 0,364; 1,32; 2,49 và $\qty{3.45}{eV}$. Các mức thật là 0,376; 1,50; 3,38 và $\qty{6.02}{eV}$. @fig:sst-four-points vẽ ba trong bốn trạng thái ấy.
 :::
 
 ::: figure fig:sst-four-points {fig=q2-02-four-points width=1}

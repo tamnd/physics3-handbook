@@ -1,7 +1,7 @@
 ---
 title: Những cái giếng làm bằng tinh thể
 source: content/Q2-quantum-mechanics/02-stationary-states/08-sst-quantum-wells.md
-source_hash: "ddbbb941"
+source_hash: "9f5d2c4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương này mở đầu bằng ánh sáng mà những lớp mỏng gali arsenu
 
 Một lớp gali arsenua, GaAs, nằm giữa hai lớp của một tinh thể khác, trong đó một phần gali được thay bằng nhôm. Các nguyên tử của hai tinh thể nằm trên hai mạng gần như giống hệt nhau, nên tinh thể này mọc tiếp trên tinh thể kia mà không có chỗ đứt.
 
-Trong một tinh thể lạnh và ở trong tối, mọi electron đều nằm trong các liên kết. Muốn bứt một electron ra khỏi liên kết để nó đi lại được, ta phải tốn một năng lượng nhất định $E_\mathrm{g}$. Với GaAs ở $\qty{2}{K}$, năng lượng ấy là $\qty{1.519}{eV}$. Trong tinh thể có nhôm, nó lớn hơn khoảng $\qty{0.25}{eV}$. Vậy một electron tự do có năng lượng thấp hơn khi ở trong lớp mỏng. Với nó, lớp mỏng là một cái giếng sâu $\qty{0.155}{eV}$. Một lớp như thế gọi là **giếng lượng tử**.
+Trong một tinh thể lạnh và ở trong tối, mọi electron đều nằm trong các liên kết. Muốn bứt một electron ra khỏi liên kết để nó đi lại được, ta phải tốn một năng lượng nhất định $E_\mathrm{g}$. Với GaAs ở $\qty{2}{K}$, năng lượng ấy là $\qty{1.519}{eV}$. Trong tinh thể có nhôm, nó lớn hơn khoảng $\qty{0.25}{eV}$. Vậy một electron tự do có năng lượng thấp hơn khi ở trong lớp mỏng. Với nó, lớp mỏng là một cái giếng sâu $\qty{0.155}{eV}$ (@fig:sst-sandwich). Một lớp như thế gọi là **giếng lượng tử**.
 
 Electron để lại một chỗ trống phía sau, gọi là lỗ trống. Các electron khác lần lượt chuyển vào chỗ ấy, nên lỗ trống cũng đi lại được, như một hạt mang điện dương. Với lỗ trống, lớp mỏng là một cái giếng thứ hai, với phần độ sâu còn lại là $\qty{0.095}{eV}$.
 
@@ -36,7 +36,7 @@ $$ E_1 = U_0\left(\frac{z_1}{z_0}\right)^2 = \qty{28.8}{meV} . $$
 Với vách cứng, ta được $\qty{56.1}{meV}$, gần gấp đôi. Các đuôi vươn $\qty{2.1}{nm}$ vào hai bên vách, nên chỗ của electron rộng hơn nhiều so với bề dày của lớp. Với một giếng như vậy, cái hộp cứng là một mô hình kém.
 :::
 
-@tbl:sst-dingle so sánh các vạch của hai lớp mỏng với @eq:sst-photon.
+@tbl:sst-dingle và @fig:sst-dingle-model so sánh các vạch của hai lớp mỏng với @eq:sst-photon.
 
 | Lớp | $n$ | Tính | Đo | Tính, kể từ vạch 1 | Đo, kể từ vạch 1 |
 | --- | --- | --- | --- | --- | --- |

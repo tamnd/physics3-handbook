@@ -37,7 +37,7 @@ The box has a mirror in its middle, so each state is even or odd. An even state 
 $$ 2u - v = \lambda u , \qquad -u + v = \lambda v . $$
 From the first one $v = (2 - \lambda)u$. Put this into the second: $\lambda^2 - 3\lambda + 1 = 0$, so $\lambda = \tfrac12(3 \mp \sqrt5) = 0.382$ and 2.618. An odd state has the values $(u, v, -v, -u)$. The same steps give $\lambda^2 - 5\lambda + 5 = 0$, so $\lambda = 1.382$ and 3.618.
 
-The levels in order are 0.364, 1.32, 2.49 and $\qty{3.45}{eV}$. The real ones are 0.376, 1.50, 3.38 and $\qty{6.02}{eV}$.
+The levels in order are 0.364, 1.32, 2.49 and $\qty{3.45}{eV}$. The real ones are 0.376, 1.50, 3.38 and $\qty{6.02}{eV}$. @fig:sst-four-points shows three of the four states.
 :::
 
 ::: figure fig:sst-four-points {fig=q2-02-four-points width=1}

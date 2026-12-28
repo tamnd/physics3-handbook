@@ -8,7 +8,7 @@ The chapter began with the light that thin layers of gallium arsenide absorb. No
 
 A layer of gallium arsenide, GaAs, lies between two layers of a crystal in which a part of the gallium is replaced by aluminium. The atoms of the two crystals sit on nearly the same grid, so one grows on the other without a break.
 
-In a crystal at rest and in the dark, all electrons sit in bonds. To lift one of them out of its bond, so that it can travel, takes a fixed energy $E_\mathrm{g}$. For GaAs at $\qty{2}{K}$ it is $\qty{1.519}{eV}$. In the crystal with aluminium it is about $\qty{0.25}{eV}$ more. So a free electron has less energy inside the thin layer than outside. The layer is a well for it, $\qty{0.155}{eV}$ deep. Such a layer is called a **quantum well**.
+In a crystal at rest and in the dark, all electrons sit in bonds. To lift one of them out of its bond, so that it can travel, takes a fixed energy $E_\mathrm{g}$. For GaAs at $\qty{2}{K}$ it is $\qty{1.519}{eV}$. In the crystal with aluminium it is about $\qty{0.25}{eV}$ more. So a free electron has less energy inside the thin layer than outside. The layer is a well for it, $\qty{0.155}{eV}$ deep (@fig:sst-sandwich). Such a layer is called a **quantum well**.
 
 The electron leaves an empty place behind, a hole. The other electrons move up into it one after the other, so the hole travels too, like a particle with a positive charge. For the hole the layer is a second well, with the remaining $\qty{0.095}{eV}$ of depth.
 
@@ -32,7 +32,7 @@ $$ E_1 = U_0\left(\frac{z_1}{z_0}\right)^2 = \qty{28.8}{meV} . $$
 Hard walls would give $\qty{56.1}{meV}$, nearly twice as much. The tails reach $\qty{2.1}{nm}$ into the walls, so the electron has far more room than the layer is thick. For such a well the hard box is a poor model.
 :::
 
-@tbl:sst-dingle compares the lines of the two thin layers with @eq:sst-photon.
+@tbl:sst-dingle and @fig:sst-dingle-model compare the lines of the two thin layers with @eq:sst-photon.
 
 | Layer | $n$ | Computed | Measured | Computed, from line 1 | Measured, from line 1 |
 | --- | --- | --- | --- | --- | --- |
