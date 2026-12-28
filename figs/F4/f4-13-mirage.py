@@ -1,13 +1,13 @@
 """F4, Chapter 13, fig:var-mirage. A mirage over a hot road: rays in the hot layer are parabolas.
 
 The air touches the road at 45 C and is at 25 C above a layer h = 0.20 m thick. With n - 1 = 2.93e-4 at 0 C, going
-as 1/T, n - 1 is 2.684e-4 above the layer and 2.516e-4 at the road, Delta n = 1.69e-5. Across the layer n^2 grows in
-proportion to the height, so a ray there has the same y'' = (n_top^2 - n_road^2)/(2 h C^2) = 8.4e-5 per metre
+as 1/T, n - 1 is 2.684e-4 above the layer and 2.516e-4 at the road, Delta n = 1.69e-5. Across the layer n^2 grows evenly
+with the height, so a ray there has the same y'' = (n_top^2 - n_road^2)/(2 h C^2) = 8.4e-5 per metre
 everywhere, with C = n_top cos(alpha) from eq:var-ray-layers.
 (a) 10^4 (n - 1) against the height, 0 to 40 cm, with the layer shaded.
 (b) Rays from an eye 1.5 m up at 0.20, 0.25, 0.30 and 0.40 degrees below the level, out to 560 m: straight above
 the layer, parabolas in it. The first three turn at 12.8, 8.7 and 3.7 cm and go back up; the last reaches the road
-223 m ahead. The heights are stretched about 100 times against the lengths.
+223 m ahead. The heights are stretched about 200 times against the lengths.
 """
 
 import math
@@ -57,7 +57,7 @@ ALT = ("(a) A graph of the index of the air, as ten thousand times n minus 1, ag
        "centimetres. In the shaded hot layer, 20 centimetres thick, it grows from 2.52 at the road to 2.68 at the "
        "top, and stays at 2.68 above. (b) The road, the hot layer over it, and four rays from an eye 1.5 metres "
        "up, going down at small angles. The three gentlest bend in the layer and go back up without touching the "
-       "road; the steepest reaches the road. The heights are stretched a hundred times.")
+       "road; the steepest reaches the road. The heights are stretched two hundred times.")
 
 
 @figure("f4-13-mirage", size=(FULL, 2.5), panels=2, ratios=(0.85, 1.5), share=False, alt=ALT)

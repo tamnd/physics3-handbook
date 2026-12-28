@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng đi theo đường nhanh nhất
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/05-var-fermat.md
-source_hash: "f680e6b0"
+source_hash: "62ea10a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $$ \frac{\mathrm{d}(n^2)}{\mathrm{d}y}\,y' = 2C^2y'y'' , \qquad y'' = \frac{n_\t
 Tia sáng sượt qua mặt đường rồi ngoặt lên tại đó sẽ gặp đỉnh lớp cách điểm thấp nhất \qty{68.9}{m}. Khi ấy độ dốc của tia là $\sqrt{2\Delta n} = \qty{5.81e-3}{rad}$, tức $0{,}333^\circ$. Mọi tia đi xuống thoải hơn đều ngoặt lên phía trên mặt đường và quay về bầu trời. Từ mắt ở độ cao \qty{1.5}{m}, tia hướng xuống dưới phương ngang $0{,}333^\circ$ tới lớp sau \qty{224}{m}. Vì thế vũng nước bắt đầu ở khoảng \qty{290}{m} phía trước (@fig:var-mirage). Thứ trông như nước là bầu trời, nhìn dọc theo những tia sáng đã ngoặt lại trong lớp. E3, Chương 2 gặp cùng ảo ảnh này bằng cách chia không khí thành nhiều lớp phẳng mỏng.
 
 ::: figure fig:var-mirage {fig=f4-13-mirage width=1}
-Ảo ảnh trên mặt đường ở \qty{45}{°C}, dưới lớp không khí \qty{25}{°C}. (a) Chiết suất $n - 1$ theo độ cao: trong lớp nóng dày \qty{20}{cm} (tô màu) nhỏ hơn phía trên. (b) Các tia sáng từ mắt ở độ cao \qty{1.5}{m}, hướng xuống dưới phương ngang các góc $0{,}20^\circ$, $0{,}25^\circ$, $0{,}30^\circ$ và $0{,}40^\circ$. Trong lớp, mỗi tia là một parabol. Ba tia đầu ngoặt lên ở độ cao \qty{13}{cm}, \qty{9}{cm} và \qty{4}{cm} rồi đi lên lại; tia cuối chạm mặt đường. Chiều cao được phóng đại khoảng 100 lần so với chiều dài.
+Ảo ảnh trên mặt đường ở \qty{45}{°C}, dưới lớp không khí \qty{25}{°C}. (a) Chiết suất $n - 1$ theo độ cao: trong lớp nóng dày \qty{20}{cm} (tô màu) nhỏ hơn phía trên. (b) Các tia sáng từ mắt ở độ cao \qty{1.5}{m}, hướng xuống dưới phương ngang các góc $0{,}20^\circ$, $0{,}25^\circ$, $0{,}30^\circ$ và $0{,}40^\circ$. Trong lớp, mỗi tia là một parabol. Ba tia đầu ngoặt lên ở độ cao \qty{13}{cm}, \qty{9}{cm} và \qty{4}{cm} rồi đi lên lại; tia cuối chạm mặt đường. Chiều cao được phóng đại khoảng 200 lần so với chiều dài.
 :::
 
 ::: check chk:var-fermat
