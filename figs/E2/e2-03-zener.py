@@ -71,7 +71,7 @@ def zener_fig(a, b):
     ph.wire(b, [(0, 0.95), (0, 1.5), (0.2, 1.5)])
     ph.resistor(b, (0.2, 1.5), (1.0, 1.5), r"680\ \Omega", size=0.55)
     ph.wire(b, [(1.0, 1.5), (1.4, 1.5), (1.4, 1.2)])
-    ph.current(b, (1.0, 1.5), (1.4, 1.5), label=r"5.7\ \mathrm{mA}", side=-1, t=0.5, length=0.22)
+    ph.current(b, (1.0, 1.5), (1.4, 1.5), label=r"5.7\ \mathrm{mA}", side=1, t=0.5, length=0.22)
     zener(b, (1.4, 0.35), (1.4, 1.2), r"5.1\ \mathrm{V}", side=1)
     ph.wire(b, [(1.4, 0.35), (1.4, 0.0)])
     ph.current(b, (1.4, 0.35), (1.4, 0.0), label=r"4.7\ \mathrm{mA}", side=1, t=0.5, length=0.2)
