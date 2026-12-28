@@ -5,7 +5,8 @@ from 0 to 90 degrees (horizontal axis, ticks every 15 degrees) and lambda from 2
 1000 nm; the lines in the accent, each labelled with its m. The shaded band, a light grey from 400 to 700 nm across
 the plot, is the light a phone camera records. A detector at the fixed angle theta = asin(800/d) = 28.69 degrees
 (the dashed vertical line) receives 800 nm in the first order, 400 nm in the second and 266.7 nm, rounded 267 nm,
-in the third (asserted), each marked by a dot and its wavelength.
+in the third (asserted), each marked by a dot and its wavelength; the label 400 nm stands to the left of its dot,
+a little above the lower edge of the band, between the orders 1 and 2.
 """
 
 import math
@@ -47,6 +48,7 @@ def overlap(c):
         else:
             c.label(f(90, ls[-1]), rf"m = {m}", pos="right", gap=4)
     c.segment(f(TH, YR[0]), f(TH, YR[1]), color="ink", width=style.CTRL, dash="dashed")
-    for lam, pos in zip(LAMS, ("left", "below right", "below right")):
+    # 400 nm sits to the left of its dot, inside the band between the orders 1 and 2, clear of the order 3
+    for lam, at, pos in zip(LAMS, (0, 35, 0), ("left", "left", "below right")):
         f.point(TH, lam)
-        c.label(f(TH, lam), rf"{round(lam)}\ \mathrm{{nm}}", pos=pos, gap=3)
+        c.label(f(TH, lam + at), rf"{round(lam)}\ \mathrm{{nm}}", pos=pos, gap=3)

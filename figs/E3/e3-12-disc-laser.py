@@ -75,4 +75,4 @@ def disc_laser(c):
     c.segment((0, -HALF - 2), (0, yd - 5), color="muted", width=style.CONSTR)
     c.segment((L, YC - R - 2), (L, yd - 5), color="muted", width=style.CONSTR)
     ph.dimension(c, (0, yd), (L, yd), None, color="ink", ext=False)
-    c.text((L / 2, yd), "L = 75 mm", pos="below", gap=3)
+    c.label((L / 2, yd), r"L = 75\ \mathrm{mm}", pos="below", gap=3)

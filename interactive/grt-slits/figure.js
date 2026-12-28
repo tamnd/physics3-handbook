@@ -10,7 +10,10 @@
    1 at beta = 0. An order m is missing where m a / d is a whole number: there the envelope is zero. The width of an
    order, from its top to its first zero, is 1 / N in u. The highest weak top of the array factor is its largest
    value between 1 / N and 2 / N, found on a scan of 400 steps and refined by golden sections; 0 for N < 3, which has
-   no weak top.
+   no weak top. The sentences take 1 / N and the highest weak top as text, 1 / N with three decimals and the top
+   with four, duE and topE in English, duV and topV with a decimal comma in Vietnamese, since these two are not in
+   the readout under the figure: for N = 1 there is no order and for N < 3 no weak top, and a number there would
+   mean nothing. The picture gives 1 / N, or the words "no orders" for N = 1.
    (a) I / I_0 against u from -5 to 5. The curve is sampled at 16 points per fringe, at least 400 per unit of u, so
    that each zero k / N and each order is a sample (6400 points for N = 40); the points are then thinned to the
    lowest and the highest in each half unit of the picture, so no zero is lost. The envelope is dashed. The orders
@@ -34,9 +37,10 @@ phbFigure("grt-slits", (function () {
   var BX0 = 10, BX1 = 206, BY0 = 230, BY1 = 306, LC = 170;  // (b): the box of the chain, a straight chain
   var RX = 218;                                             // the numbers beside the chain
   var WORDS = {
-    en: { env: "envelope", miss: "missing", all: "every order but 0 is missing", pha: "(b) phasors at the marker" },
+    en: { env: "envelope", miss: "missing", all: "every order but 0 is missing", pha: "(b) phasors at the marker",
+      none: "no orders" },
     vi: { env: "đường bao", miss: "bị khuyết", all: "mọi bậc trừ bậc 0 đều bị khuyết",
-      pha: "(b) chuỗi phasor tại vạch đánh dấu" },
+      pha: "(b) chuỗi phasor tại vạch đánh dấu", none: "không có bậc" },
   };
 
   function f(x) { return Number(x).toFixed(2); }
@@ -100,7 +104,9 @@ phbFigure("grt-slits", (function () {
     else if (n === 2) say = "two";
     else if (Math.abs(nq - k) < 0.05) say = k === 1 ? "first" : "zero";
     else say = "weak";
-    return { n: n, r: r, u: u, phid: 360 * q, S: S, A: A, E: E, I: E * A * A, du: 1 / n, top: top(n),
+    var tp = top(n), duE = (1 / n).toFixed(3), topE = (Math.round(1e4 * tp + 1e-6) / 1e4).toFixed(4);
+    return { n: n, r: r, u: u, phid: 360 * q, S: S, A: A, E: E, I: E * A * A, du: 1 / n, top: tp,
+      duE: duE, duV: duE.replace(".", ","), topE: topE, topV: topE.replace(".", ","),
       m: m, mo: mn(m), Em: Em, mr: isMiss ? Math.abs(Math.round(m * r)) : Math.abs(m) * r,
       k: k, z: n - 1, t: n - 2, miss: miss, say: say };
   }
@@ -224,7 +230,7 @@ phbFigure("grt-slits", (function () {
       num(m.A, 3)));
     out.push(tx("num", RX, 272, "(sin " + it("β") + "/" + it("β") + ")\u00b2 = " + num(m.E, 3)));
     out.push(tx("num", RX, 288, it("I") + "/" + sym("I", "0") + " = " + num(m.I, 4)));
-    out.push(tx("num", RX, 304, "δ" + it("u") + " = 1/" + it("N") + " = " + num(m.du, 3)));
+    out.push(tx("num", RX, 304, "δ" + it("u") + (m.n === 1 ? ": " + w.none : " = 1/" + it("N") + " = " + num(m.du, 3))));
     return out.join("");
   }
 

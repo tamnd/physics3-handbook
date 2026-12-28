@@ -5,11 +5,14 @@
 # the N phasors at the marker and its sum (eq:grt-sum). The phase step phi is shown brought into -180 to 180 degrees.
 # |S| / N is the length of the sum over its length at an order; its square is the array factor. An order m is
 # missing where m a / d is a whole number. delta u = 1 / N is the width of an order from its top to its first zero;
-# top is the highest weak top of the array factor, over the principal maximum. The sentence says one for N = 1, touch
-# for a = d, centre, order, missing or faint when the marker is within 0.2 / N of an order (faint: the envelope leaves
-# it less than 0.02), two for N = 2 elsewhere, first or zero within 0.05 / N of a zero of the array factor, weak
-# elsewhere. At the start values, N = 5, a / d = 0.25 and u = 0.3, the plot is panel (b) of the still figure
-# e3-12-n-slits and the marker stands on the first weak top: phi = 108 degrees, |S| = 1.236.
+# top is the highest weak top of the array factor, over the principal maximum. Neither is in the readout, since for
+# N = 1 there is no order and for N < 3 no weak top: the picture shows 1 / N, or "no orders" for N = 1, and the
+# sentences take them as text, 1 / N with three decimals and the top with four (duE, topE; duV, topV with a
+# decimal comma). The sentence says one for N = 1, touch for a = d, centre, order, missing or faint when the marker
+# is within 0.2 / N of an order (faint: the envelope leaves it less than 0.02), two for N = 2 elsewhere, first or
+# zero within 0.05 / N of a zero of the array factor, weak elsewhere. At the start values, N = 5, a / d = 0.25 and
+# u = 0.3, the plot is panel (b) of the still figure e3-12-n-slits and the marker stands on the first weak top:
+# phi = 108 degrees, |S| = 1.236.
 inputs:
   - key: n
     label:
@@ -60,18 +63,6 @@ readout:
       vi: "độ rọi năng lượng <var>I</var>/<var>I</var><sub>0</sub> tại vạch đánh dấu"
     unit: ""
     digits: 4
-  - key: du
-    label:
-      en: "width of an order, from its top to its first zero, δ<var>u</var> = 1/<var>N</var>"
-      vi: "độ rộng một bậc, từ đỉnh đến điểm không đầu tiên, δ<var>u</var> = 1/<var>N</var>"
-    unit: ""
-    digits: 3
-  - key: top
-    label:
-      en: "highest weak top over the principal maximum"
-      vi: "cực đại phụ cao nhất so với cực đại chính"
-    unit: ""
-    digits: 3
 say:
   one:
     en: "One slit by itself has no array factor, so the pattern is its envelope. Add slits, and the light gathers into orders at whole values of u."
@@ -80,8 +71,8 @@ say:
     en: "The slits touch, a = d, so the grating is one wide slit. Every order but 0 falls on a zero of the envelope and is missing. Only the order 0 is left."
     vi: "Các khe chạm nhau, a = d, nên cách tử thành một khe rộng duy nhất. Mọi bậc trừ bậc 0 đều rơi vào một điểm không của đường bao và bị khuyết. Chỉ còn lại bậc 0."
   centre:
-    en: "The marker is on the order 0. All {n} phasors point the same way, so the chain is straight and I = I0. The first zero lies 1/N = {du} away, so more slits make a narrower order."
-    vi: "Vạch đánh dấu nằm ở bậc 0. Cả {n} phasor cùng hướng, nên chuỗi thẳng và I = I0. Điểm không đầu tiên cách đó 1/N = {du}, nên càng nhiều khe thì bậc càng hẹp."
+    en: "The marker is on the order 0. All {n} phasors point the same way, so the chain is straight and I = I0. The first zero lies 1/N = {duE} away, so more slits make a narrower order."
+    vi: "Vạch đánh dấu nằm ở bậc 0. Cả {n} phasor cùng hướng, nên chuỗi thẳng và I = I0. Điểm không đầu tiên cách đó 1/N = {duV}, nên càng nhiều khe thì bậc càng hẹp."
   order:
     en: "The marker is on the order {mo}. The chain is straight again, so the array factor is 1, for any N. The envelope leaves this order {Em} of the order 0."
     vi: "Vạch đánh dấu nằm ở bậc {mo}. Chuỗi phasor lại thẳng, nên thừa số mạng bằng 1, với mọi N. Đường bao chỉ để lại cho bậc này {Em} của bậc 0."
@@ -95,14 +86,14 @@ say:
     en: "With two slits the chain has two phasors. Between two orders lie one zero, halfway, and no weak top. Add slits to see weak tops."
     vi: "Với hai khe, chuỗi chỉ có hai phasor. Giữa hai bậc có một điểm không, ở chính giữa, và không có cực đại phụ nào. Thêm khe để thấy các cực đại phụ."
   first:
-    en: "The chain makes one full turn and closes, so the array factor is zero. This is the first zero beside an order, 1/N = {du} from it."
-    vi: "Chuỗi phasor quay đúng một vòng rồi khép kín, nên thừa số mạng bằng không. Đây là điểm không đầu tiên cạnh một bậc, cách bậc đó 1/N = {du}."
+    en: "The chain makes one full turn and closes, so the array factor is zero. This is the first zero beside an order, 1/N = {duE} from it."
+    vi: "Chuỗi phasor quay đúng một vòng rồi khép kín, nên thừa số mạng bằng không. Đây là điểm không đầu tiên cạnh một bậc, cách bậc đó 1/N = {duV}."
   zero:
     en: "The chain turns {k} × 360° in all and closes, so the array factor is zero. Between two orders lie N − 1 zeros and N − 2 weak tops, here {z} and {t}."
     vi: "Chuỗi phasor quay tổng cộng {k} × 360° rồi khép kín, nên thừa số mạng bằng không. Giữa hai bậc có N − 1 điểm không và N − 2 cực đại phụ, ở đây là {z} và {t}."
   weak:
-    en: "Between two orders lie N − 1 zeros and N − 2 weak tops, here {z} and {t}. The highest weak top has {top} of an order, and about 0.047 for a large N."
-    vi: "Giữa hai bậc có N − 1 điểm không và N − 2 cực đại phụ, ở đây là {z} và {t}. Cực đại phụ cao nhất bằng {top} cực đại chính, và khoảng 0,047 khi N lớn."
+    en: "Between two orders lie N − 1 zeros and N − 2 weak tops, here {z} and {t}. The highest weak top has {topE} of an order, and about 0.047 for a large N."
+    vi: "Giữa hai bậc có N − 1 điểm không và N − 2 cực đại phụ, ở đây là {z} và {t}. Cực đại phụ cao nhất bằng {topV} cực đại chính, và khoảng 0,047 khi N lớn."
 # The values come from the formulas above, computed with Python apart from the JS
 # (~/.cache/physics3/e3/work/mov12/ref12.py). Six slits (fig:grt-phasors): |S| = 6 at phi = 0, 3.86 at 30 degrees,
 # 0 at 60 degrees and 1.41 at 90 degrees. The highest weak top is 0.0480 for N = 20 and 0.0472 for a large N (0.0474
@@ -111,7 +102,7 @@ say:
 # order 0 lies at u = 1/N: 0.2 for N = 5, 0.025 for N = 40.
 checks:
   - in: {}
-    out: {phid: 108.0, S: 1.2360679774997896, A: 0.24721359549995792, E: 0.9816309314246291, I: 0.05999194422335856, du: 0.2, top: 0.06249999999999997, say: weak}
+    out: {phid: 108.0, S: 1.2360679774997896, A: 0.24721359549995792, E: 0.9816309314246291, I: 0.05999194422335856, du: 0.2, top: 0.06249999999999997, duE: "0.200", duV: "0,200", topE: "0.0625", topV: "0,0625", say: weak}
   - in: {n: 6, u: 0}
     out: {phid: 0, S: 6, A: 1, I: 1, say: centre}
   - in: {n: 6, u: 0.08333333333333333}
@@ -121,9 +112,9 @@ checks:
   - in: {n: 6, u: 0.25}
     out: {phid: 90.0, S: 1.4142135623730951, A: 0.23570226039551587, top: 0.05720662607560143, say: weak}
   - in: {n: 20}
-    out: {top: 0.04799321609625886, du: 0.05, k: 6, say: zero}
+    out: {top: 0.04799321609625886, topE: "0.0480", du: 0.05, k: 6, say: zero}
   - in: {n: 40}
-    out: {top: 0.04738949482176073, du: 0.025}
+    out: {top: 0.04738949482176073, topV: "0,0474", du: 0.025, duE: "0.025", duV: "0,025"}
   - in: {u: 1}
     out: {S: 5, A: 1, E: 0.8105694691387021, I: 0.8105694691387021, Em: 0.8105694691387021, mo: "1", say: order}
   - in: {u: 2}

@@ -38,12 +38,12 @@ ALT = ("A view from above, to scale. At the left a green laser of 532 nanometres
 def exr_wall(c):
     # the laser and the grating
     c.rounded_rect(-420, -32, -170, 32, 10, color="ink", width=style.CTRL, fill="muted!35")
-    c.text((-295, 32), "laser, 532 nm", pos="above", gap=2)
+    c.text((-170, -32), "laser, 532 nm", pos="below left", gap=2)
     c.segment((-170, 0), (0, 0), color=GREEN, width=style.CURVE)
     c.segment((0, -90), (0, 90), color="ink", width=style.CURVE)
     for k in range(-4, 5):
         c.segment((0, 20 * k), (18, 20 * k), color="ink", width=style.CONSTR)
-    c.text((0, -90), "grating", pos="below", gap=2)
+    c.text((0, 90), "grating", pos="above", gap=2)
     # the wall
     c.polygon([(L, -YW), (L + 30, -YW), (L + 30, YW), (L, YW)], fill="muted!30", color="ink", width=style.CTRL)
     c.text((L + 15, YW), "wall", pos="above", gap=2)
