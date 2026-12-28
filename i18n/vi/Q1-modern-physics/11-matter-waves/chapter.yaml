@@ -1,11 +1,11 @@
 source: content/Q1-modern-physics/11-matter-waves/chapter.yaml
-source_hash: "70b287f2"
+source_hash: "3943c5d0"
 translator: agent
 reviewed_by: ""
 title: Sóng vật chất
-budget: 48
-concepts: [matter-wave, de-broglie-wavelength, electron-diffraction, davisson-germer-experiment, probability-amplitude, born-rule, wave-particle-duality]
-figures: [q1-11-opening, q1-11-wavelength-momentum, q1-11-phase-group, q1-11-dg-apparatus, q1-11-dg-polar, q1-11-nickel-rows, q1-11-dg-grating-data, q1-11-dg-refraction, q1-11-thomson-camera, q1-11-rings-powder, q1-11-thomson-fit, q1-11-biprism, q1-11-two-slit]
+budget: 46
+concepts: [matter-wave, de-broglie-wavelength, electron-diffraction, davisson-germer-experiment, probability-amplitude, born-rule, wave-particle-duality, neutron-diffraction, electron-microscope]
+figures: [q1-11-opening, q1-11-wavelength-momentum, q1-11-phase-group, q1-11-dg-apparatus, q1-11-dg-polar, q1-11-nickel-rows, q1-11-dg-grating-data, q1-11-dg-refraction, q1-11-thomson-camera, q1-11-rings-powder, q1-11-thomson-fit, q1-11-biprism, q1-11-two-slit, q1-11-neutron-diffractometer, q1-11-c60-pattern, q1-11-mass-year, q1-11-orbit-waves, q1-11-radial, q1-11-tem, q1-11-tem-wavelength, q1-11-lab-setup, q1-11-lab-record, q1-11-lab-mesh]
 sims: []
-data: [davisson-germer1927, thomson1927]
-sources: [debroglie1925, elsasser1925, davisson1927, davisson1927b, thomson1927, thomson1928, bethe1928, born1926, jonsson1961, merli1976, tonomura1989, bach2013, gehrenbeck1978, krane2019, eisberg1985, feynman1965]
+data: [davisson-germer1927, thomson1927, arndt1999]
+sources: [debroglie1925, elsasser1925, davisson1927, davisson1927b, thomson1927, thomson1928, bethe1928, born1926, jonsson1961, merli1976, tonomura1989, bach2013, estermann1930, wollan1948, shull1995, arndt1999, fein2019, phipps1927, knoll1932, abbe1873, erni2009, nakane2020, yip2020, kuhlbrandt2014, gehrenbeck1978, krane2019, eisberg1985, feynman1965]

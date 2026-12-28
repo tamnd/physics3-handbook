@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-03-hard-wall.py in Vietnamese.
+'(a)~$0.2\,\mathrm{eV}$': '(a)~$0{,}2\,\mathrm{eV}$'
+'(b)~$1.0\,\mathrm{eV}$': '(b)~$1{,}0\,\mathrm{eV}$'
+'(c)~$1.8\,\mathrm{eV}$': '(c)~$1{,}8\,\mathrm{eV}$'
+'Three panels, each with a grey ground to the right of x = 0. A wave comes from the left, crosses the edge of the grey and dies away in it. A dashed curve carries the sine of the left side on to the axis, where a dot marks its zero, a little inside the grey. In panel a the wave is long and the tail short. In panel c the wave is short and the tail reaches far beyond the dot.': 'Ba hình, mỗi hình có nền xám ở bên phải x = 0. Một sóng đến từ bên trái, đi qua mép của phần xám và tắt dần trong đó. Một đường đứt nét kéo dài hàm sin ở bên trái đến trục, và một chấm đánh dấu chỗ nó bằng không, ở trong phần xám một chút. Ở hình a, sóng dài và đuôi ngắn. Ở hình c, sóng ngắn và đuôi vươn xa quá cái chấm.'

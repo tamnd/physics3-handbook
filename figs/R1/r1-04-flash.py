@@ -58,7 +58,7 @@ def flash(a, b):
     mark(b, 0.0, "0")
     earth(b, K * X_EARTH)
     mark(b, K * X_EARTH, NUM["e"] + M)
-    b.arrow((K * X_EARTH - 0.16, YO + 0.1), (K * X_EARTH - 0.6, YO + 0.1), color="ink", width=style.VECTOR,
+    b.arrow((K * X_EARTH - 0.16, YO + 0.26), (K * X_EARTH - 0.6, YO + 0.26), color="ink", width=style.VECTOR,
             label=r"0.6c", pos="above")
     lamp(b, (K * X_P, YO))
     mark(b, K * X_P, NUM["l"] + M)

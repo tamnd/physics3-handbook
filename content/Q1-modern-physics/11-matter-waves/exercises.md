@@ -59,3 +59,47 @@ On a line the probability is $dP = |\psi|^2\,dx$. Take $\psi(x) = A\,e^{-x^2/(4\
 ::: exercise exr:dbw-which-path (Watching the slits) {level=3 kind=estimation}
 Take the electrons of @ex:dbw-bach, $\qty{600}{eV}$ through slits $\qty{272}{nm}$ apart. Light scattered off each electron near the slits is to show which slit it passed. (a) What is the longest wavelength of light that can tell the slits apart? (b) Find the momentum of one photon of that light and the momentum of the electron. (c) Estimate the angle through which one scattered photon can turn the electron. Compare it with the angle between fringes, and say what happens to the pattern.
 :::
+
+## Neutrons, atoms and molecules
+
+::: exercise exr:dbw-neutron-nickel (Neutrons on nickel) {level=1 kind=computation}
+A monochromator sends neutrons of $\qty{0.150}{nm}$ onto a powder of nickel. The (111) planes of nickel are $\qty{0.2034}{nm}$ apart. (a) At what angle $2\theta$ from the beam does the detector find the (111) reflection? (b) Find the speed of the neutrons and their kinetic energy in meV.
+:::
+
+::: exercise exr:dbw-helium-cold (A cold source) {level=2 kind=computation}
+Estermann and Stern also cooled the source of their beam. Take a source at $\qty{100}{K}$, the most probable speed $\sqrt{2k_\mathrm{B}T/M}$ and rows $\qty{0.285}{nm}$ apart at normal incidence, as in @ex:dbw-helium. (a) Find the wavelength of helium atoms and the angle of the first order. (b) Do the same for hydrogen molecules, $M = \qty{2.016}{u}$. (c) By what factor does the cooling from 295 to $\qty{100}{K}$ change the wavelength?
+:::
+
+::: exercise exr:dbw-c60-data (The speed from the side peaks) {level=3 kind=data}
+Use the pattern of the data set `arndt1999` (extract/pattern.csv) and the values in extract/setup.csv. (a) On each side, find the highest point between 14 and $\qty{48}{\micro m}$ from the centre, and the mean distance of the two from the centre. (b) Find the wavelength and the speed that put the first order at that distance. (c) The speeds follow $f(v) \propto v^3 e^{-((v - v_0)/v_\mathrm{m})^2}$, with $v_0$ and $v_\mathrm{m}$ from setup.csv. The first order of the speed $v$ lands at $x = K/v$, with $K = Lh/(Md)$. Show that the molecules spread over $x$ with a density proportional to $f(v)v^2$, and find the speed at its peak. (d) Compare the speeds of (b) and (c) with the most probable speed of the beam, $\qty{220}{m/s}$.
+:::
+
+## Standing waves on an orbit
+
+::: exercise exr:dbw-orbit-five (The orbit n = 5) {level=1 kind=computation}
+In the Bohr model the orbit $n = 5$ has the radius $25a_0$ and the speed $v_1/5$, with $v_1 = \qty{2.188e6}{m/s}$. (a) Find the de Broglie wavelength of the electron from its speed. (b) Check that five wavelengths fit around the orbit.
+:::
+
+::: exercise exr:dbw-muonic (Muonic hydrogen) {level=2 kind=computation}
+A negative muon, 206.77 times as heavy as an electron, can take the place of the electron in hydrogen. The Bohr radius goes as $1/m$, where $m$ is now the reduced mass $\mu = m_\mu m_\mathrm{p}/(m_\mu + m_\mathrm{p})$, with $m_\mathrm{p} = 1836.15\,m_\mathrm{e}$. (a) Find $\mu$ and the radius of the orbit $n = 1$. (b) Find the wavelength of the wave that fits that orbit. (c) Compare the orbit with the radius of the proton, $\qty{0.84}{fm}$.
+:::
+
+## Electron microscopes
+
+::: exercise exr:dbw-tem-voltages (The wavelengths of microscopes) {level=1 kind=computation}
+(a) Find the wavelength of electrons of $\qty{100}{kV}$ and of $\qty{200}{kV}$ from @eq:dbw-relativistic. (b) By how many percent is the wavelength without the correction of relativity too long at each voltage?
+:::
+
+::: exercise exr:dbw-tem-compare (Light, ultraviolet and electrons) {level=2 kind=computation}
+A microscope at $\qty{200}{kV}$ has an objective that accepts electrons within $\alpha = \qty{8.0}{mrad}$, in vacuum. (a) Find the limit of @eq:opi-microscope-limit. (b) How many times smaller is it than $\qty{0.24}{\micro m}$, the limit of the oil objective in green light? (c) A microscope with ultraviolet light of $\qty{250}{nm}$ and $\mathrm{NA} = 1.3$ goes below the limit of visible light more cheaply. Find its limit and compare it with the other two.
+:::
+
+## Lab: a hair and a mesh in laser light
+
+::: exercise exr:dbw-green-hair (A green pointer) {level=1 kind=computation}
+The hair of the lab, $\qty{74}{\micro m}$ wide, is put in the beam of a green pointer of $\qty{532}{nm}$, with the wall at $\qty{2.00}{m}$. (a) How far apart are the dark places? (b) What distance $D$ between the two dark places of order 5 do you expect?
+:::
+
+::: exercise exr:dbw-hair-limits (What the lab can measure) {level=2 kind=estimation}
+Use red light of $\qty{650}{nm}$, a wall at $\qty{2.00}{m}$ and a beam $\qty{1.5}{mm}$ wide. (a) Dark places closer than about $\qty{5}{mm}$ are hard to mark. What is the widest hair or thread that the lab can measure, and is the beam still much wider than it? (b) A thread of spider silk is about $\qty{3}{\micro m}$ wide. Find the distance of the first dark place from the middle with @eq:dbw-hair-minima, and with $y = L\tan\theta$ and $\sin\theta = \lambda/w$. By how many percent does the small-angle rule miss? (c) How many dark places does the silk give on each side?
+:::

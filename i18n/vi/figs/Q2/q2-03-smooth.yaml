@@ -1,0 +1,13 @@
+# The labels of figs/Q2/q2-03-smooth.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'$0.001$': '$0{,}001$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'(a)~two steps': '(a)~hai bậc'
+'(b)~the reflection': '(b)~sự phản xạ'
+'Panel a: the potential energy over x from minus 0.6 to 0.6 nanometres. The solid curve jumps from 0 to 1 electronvolt almost like a step. The dashed curve rises to the same height gently, over half a nanometre. Panel b: R on a logarithmic scale against the width of the rise from 0 to 1 nanometre. The curve starts level at 0.07 and bends down into a straight fall, to 0.004 at 0.5 and 0.00003 at 1.0.': 'Hình a: thế năng theo x từ trừ 0,6 đến 0,6 nanômét. Đường liền nét nhảy từ 0 lên 1 electronvôn gần như một bậc dựng đứng. Đường đứt nét lên đến cùng độ cao một cách thoai thoải, trên nửa nanômét. Hình b: R trên thang logarit theo bề rộng của đoạn dâng, từ 0 đến 1 nanômét. Đường cong bắt đầu nằm ngang ở 0,07 rồi cong xuống thành một đường dốc thẳng, đến 0,004 ở 0,5 và 0,00003 ở 1,0.'

@@ -1,0 +1,4 @@
+# The labels of figs/M3/m3-03-exr-two-step.py in Vietnamese.
+'(a)~two steps': '(a)~hai bước'
+'(b)~its action': '(b)~tác dụng của nó'
+'Two panels. (a) A graph of the height in metres, from 0 to 1.5, against the time from 0 to 1 second. A black roof shape of two straight segments goes from 0 up to a point q 1 at half a second and down to 0. A dashed parabola touches its top. (b) A graph of the discrete action in joule seconds against q 1 in metres, from 0 to 2.5: a parabola that opens upward, with its lowest point marked.': 'Hai hình. (a) Đồ thị của độ cao tính bằng mét, từ 0 đến 1,5, theo thời gian từ 0 đến 1 giây. Một hình mái nhà màu đen gồm hai đoạn thẳng đi từ 0 lên một điểm q 1 tại nửa giây rồi xuống 0. Một parabol đứt nét chạm đỉnh của nó. (b) Đồ thị của tác dụng rời rạc tính bằng jun giây theo q 1 tính bằng mét, từ 0 đến 2,5: một parabol có bề lõm hướng lên, với điểm thấp nhất được đánh dấu.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="96.92pt" viewBox="0 0 377.37 96.92">
 <!-- figure f4-11-row from figs/F4/f4-11-row.py, function row; fig:grn-row -->
-<metadata id="m3-figure">{"name": "f4-11-row", "source": "figs/F4/f4-11-row.py", "function": "row", "labels": ["fig:grn-row"], "sha256": "b678d9c0cb5518a02fed8c77ad7914b43e771fd95b47b29bfa00f8a984df77b0", "alt": "(a) A level cord with a row of eight equal slices of load along the top, a dot at the centre of each, and under it eight thin tents, one for each slice. (b) The sum of the eight tents, a polygon with a highlighted dot at each corner, against a thin parabola: the corners lie a little deeper than the parabola, all by the same small amount."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-row", "source": "figs/F4/f4-11-row.py", "function": "row", "labels": ["fig:grn-row"], "sha256": "f7db26b1ce38be1c7d15792743c5695936204679d38b77131c3b7e10fe5e0c9f", "alt": "(a) A level cord with a row of eight equal slices of load along the top, a dot at the centre of each, and under it eight thin tents, one for each slice. (b) The sum of the eight tents, a polygon with a highlighted dot at each corner, against a thin parabola: the corners lie a little deeper than the parabola, all by the same small amount."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
