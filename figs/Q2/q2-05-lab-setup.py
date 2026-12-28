@@ -48,7 +48,7 @@ def lab_setup(a, b):
         b.segment(tuple(1.08 * x for x in ket(s)), tuple(r * x for x in ket(s)), color="muted", width=style.CTRL)
     b.arrow((-0.3 * u, -0.3 * v), (0.98 * u, 0.98 * v), color="ink", width=style.VECTOR)
     b.segment((0, 0), (1.05, 0), color="muted", width=style.VECTOR, dash="dashed")
-    b.angle((0, 0), (1, 0), ket(t), radius=0.6, label=r"\theta")
+    b.angle((0, 0), (1, 0), ket(t), r=26, label=r"\theta")
     b.label((1.28, 0), r"0^\circ", pos="right", size="footnotesize")
     b.label((0, 1.28), r"90^\circ", pos="above", size="footnotesize")
     b.view(-1.5, 1.8, -1.4, 1.65)

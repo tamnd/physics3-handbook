@@ -99,3 +99,63 @@ Có người mời bạn mua một dụng cụ có ma trận với các hàng $(
 ::: exercise exr:brk-momentum (Động lượng có được phép không?) {level=3 kind=derivation}
 Với hàm sóng, tích trong có toán tử ở giữa là $\int\phi^*\,\hat{A}\,\psi\,\mathrm{d}x$. (a) Dùng tích phân từng phần, hãy chứng minh rằng $\hat{p} = -i\hbar\,\mathrm{d}/\mathrm{d}x$ thoả mãn @eq:brk-hermitian-bracket, nếu $\phi$ và $\psi$ bằng không ở xa. (b) Hãy chứng minh rằng đạo hàm $\mathrm{d}/\mathrm{d}x$ không có thừa số phía trước thì không thoả mãn. (c) Cho cả hai toán tử tác dụng lên $e^{ikx}$, và tìm hai giá trị riêng. Chúng khớp với (a) và (b) thế nào? (d) Số $i$ trong $\hat{p}$ làm nhiệm vụ gì?
 :::
+
+## Phép đo
+
+::: exercise exr:brk-tree-count (Hai câu hỏi, một hướng) {level=2 kind=data}
+Một nguồn gửi 1000 photon có cùng một hướng chưa biết đến một tinh thể ở $0°$. Phía sau mỗi lối ra của nó có thêm một tinh thể, và cả hai tinh thể này có cùng một góc chưa biết, nằm giữa $0°$ và $90°$. @fig:brk-ex-tree ghi các số đếm. (a) Các photon của nguồn có thể có những hướng nào? (b) Tìm góc của hai tinh thể phía sau. (c) Bạn chờ đợi những số đếm nào ở nhánh dưới? Các số trên hình có khớp không? (d) Bây giờ người ta bỏ tinh thể thứ nhất đi. Trong 1000 photon mới, tinh thể đứng sau đưa 981 photon lên trên. Các photon có hướng nào? (e) Khi tinh thể thứ nhất còn ở chỗ của nó, có 567 photon kết thúc ở một lối ra phía trên. Hãy giải thích, không dùng công thức, vì sao con số ấy không phải là 981.
+:::
+
+::: figure fig:brk-ex-tree {fig=q2-05-ex-tree width=0.85}
+Các số đếm phía sau hai tinh thể nối tiếp nhau, dùng cho @exr:brk-tree-count.
+:::
+
+::: exercise exr:brk-shared-value (Hai trạng thái có chung một giá trị) {level=2 kind=computation}
+Một hạt ở trong một trong ba ô. Một đại lượng quan sát được có ma trận với các hàng $(0, 1, 0)$, $(1, 0, 0)$ và $(0, 0, 1)$. (a) Nó biến $\lvert1\rangle$, $\lvert2\rangle$ và $\lvert3\rangle$ thành gì? (b) Tìm một vectơ riêng ứng với giá trị $-1$ và hai vectơ riêng trực giao ứng với giá trị $+1$. (c) Viết phép chiếu ứng với giá trị $+1$ dưới dạng một bảng. (d) Trạng thái là $(0{,}6;\ 0;\ 0{,}8)$. Xác suất của $+1$ là bao nhiêu, và trạng thái sau đó là gì? (e) Tính giá trị trung bình bằng hai cách.
+:::
+
+::: exercise exr:brk-zeno (Một phân tử bị canh chừng) {level=3 kind=derivation}
+Amoniac bắt đầu ở trên mặt phẳng. Nếu không ai nhìn, sau $t_\mathrm{over}$ nó chắc chắn ở dưới. Bây giờ có người hỏi $N$ lần "ở trên hay ở dưới?", cách đều nhau về thời gian, lần cuối cùng vào lúc $t_\mathrm{over}$. (a) $N = 2$: xác suất để cả hai lần đều được câu trả lời "ở trên" là bao nhiêu? (b) Tìm xác suất để cả $N$ lần đều được câu trả lời "ở trên". (c) Tính nó với $N = 10$. (d) Điều gì xảy ra khi $N$ lớn? (e) Dãy phim nào có cùng công thức ấy, và vì sao đó không phải là chuyện tình cờ?
+:::
+
+## Đổi cơ sở
+
+::: exercise exr:brk-projections (Một bảng chia làm hai phần) {level=1 kind=computation}
+Một đại lượng quan sát được có ma trận với các hàng $(1, 2)$ và $(2, -2)$. (a) Tìm các giá trị riêng của nó. (b) Tìm hai vectơ riêng có độ dài 1. (c) Viết nó thành tổng của hai phép chiếu kèm theo các giá trị. (d) Dùng tổng này để tìm bình phương và nghịch đảo của nó. (e) Kiểm tra nghịch đảo: tích của nó với ma trận phải bằng 1.
+:::
+
+::: exercise exr:brk-circular-basis (Mọi thứ theo đường tròn) {level=2 kind=derivation}
+Hãy dùng hai trạng thái tròn làm cơ sở. (a) Viết bảng $\hat{U}$ dẫn từ $\lvert\mathrm{H}\rangle$ và $\lvert\mathrm{V}\rangle$ sang cơ sở này, và chứng tỏ nó là unita. (b) Chứng tỏ rằng photon có hướng $\alpha$ có các thành phần $(e^{-i\alpha}, e^{i\alpha})/\sqrt2$. (c) Bạn xoay photon một góc $\beta$. Các thành phần này thay đổi ra sao? (d) Chứng tỏ rằng tinh thể ở góc $\theta$ có bảng với các hàng $(0, e^{-2i\theta})$ và $(e^{2i\theta}, 0)$. (e) Vì sao một photon tròn có giá trị trung bình bằng 0 với mọi $\theta$?
+:::
+
+::: exercise exr:brk-field-line (Một phân tử trong điện trường) {level=2 kind=data}
+Một phân tử chui qua rào thế như amoniac, và ánh sáng có thể đưa nó từ mức dưới lên mức trên của cặp mức. @fig:brk-ex-line cho tần số của vạch này trong một điện trường dọc theo trục của phân tử. (a) Tìm độ tách đường hầm $\Delta$ theo $\unit{\micro eV}$. (b) Khi không có điện trường, phân tử sang phía bên kia mất bao lâu? (c) Tìm mômen lưỡng cực $d$ từ điểm ứng với điện trường mạnh nhất. (d) Ở điện trường nào thì tần số lớn gấp $\sqrt2$ lần lúc đầu? (e) Ở điện trường mạnh nhất, trong trạng thái dưới, xác suất tìm thấy phân tử ở phía có lợi là bao nhiêu?
+:::
+
+::: figure fig:brk-ex-line {fig=q2-05-ex-line width=0.8}
+Tần số của vạch giữa hai mức của một phân tử trong điện trường, dùng cho @exr:brk-field-line. Các điểm được tính ra.
+:::
+
+## Vị trí và động lượng
+
+::: exercise exr:brk-delta (Làm việc với delta) {level=1 kind=computation}
+(a) Tìm $\int (x^2 + 1)\,\delta(x - 2)\,\mathrm{d}x$. (b) Khi $x$ là một độ dài thì $\delta(x)$ được đo bằng đơn vị nào? (c) Dùng chiếc hộp hẹp để tìm $\int f(x)\,\delta(2x)\,\mathrm{d}x$. (d) Vẽ tích phân của $\delta$ từ rất xa bên trái đến điểm $x$, như một hàm của $x$.
+:::
+
+::: exercise exr:brk-two-places (Một hạt ở hai nơi) {level=2 kind=data}
+Một electron ở gần một trong hai nơi, với hai biên độ bằng nhau. Hàm sóng có một giá trị không đổi trên hai đoạn ngắn dài $w$, và bằng không ở những chỗ khác. Điểm giữa của hai đoạn cách nhau $d$. @fig:brk-ex-momentum cho mật độ động lượng của nó. (a) Tìm $d$ từ khoảng cách giữa các vân hẹp. (b) Tìm $w$ từ chỗ cái bướu rộng kết thúc. (c) Ở đó dường như thiếu mất một vân. Điều này nói gì về $d$ và $w$? (d) Biên độ ở nơi bên phải nhận thêm thừa số $-1$. Mật độ theo $x$ và mật độ theo $p$ thay đổi ra sao? (e) Một máy dò tìm thấy electron ở nơi bên trái. Hãy vẽ mật độ động lượng mới.
+:::
+
+::: figure fig:brk-ex-momentum {fig=q2-05-ex-momentum width=1}
+Mật độ động lượng của một electron ở hai nơi, dùng cho @exr:brk-two-places.
+:::
+
+::: exercise exr:brk-shift (Toán tử của một bước dịch) {level=3 kind=derivation}
+Với một độ dài $b$, hãy xét toán tử $\hat{T} = e^{-i\hat{p}b/\hbar}$. (a) Nó biến $\lvert p\rangle$ thành gì? (b) Chứng tỏ rằng nó biến $\psi(x)$ thành $\psi(x - b)$. (c) Nó có phải là Hermite không? Nó có phải là unita không? (d) Lấy $b$ rất nhỏ, và từ (b) tìm lại toán tử $\hat{p}$ trong @eq:wfn-p-operator. (e) Toán tử nào cộng thêm động lượng $q$ vào mọi trạng thái?
+:::
+
+## Trạng thái theo thời gian
+
+::: exercise exr:brk-hands (Hai chiếc kim) {level=1 kind=computation}
+Một nguyên tử ở trong tổng của hai trạng thái với các biên độ 0,6 và 0,8. Trạng thái thứ hai có năng lượng cao hơn $\qty{2.07}{eV}$. (a) Sau thời gian $T$ nào thì trạng thái trở lại như cũ? (b) Viết hai thành phần tại $T/4$ và tại $T/2$. Thành phần thứ nhất có thể để nguyên. (c) Xác suất của năng lượng cao hơn ở các thời điểm ấy là bao nhiêu? (d) Xác suất tìm thấy nguyên tử ở trạng thái lúc đầu, tại $T/4$ và tại $T/2$, là bao nhiêu?
+:::

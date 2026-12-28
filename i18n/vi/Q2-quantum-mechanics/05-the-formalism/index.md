@@ -20,6 +20,8 @@ Con đường tới câu trả lời còn đáng giá hơn chính câu trả l�
 
 Mục 1 đi theo một photon qua ba tấm phim (@sec:brk-three-films). Mục 2 đặt cho trạng thái của nó một cái tên không phụ thuộc vào góc của các tấm phim. Ở đó ta còn thấy rằng một hàm sóng cũng là một mũi tên (@sec:brk-kets). Mục 3 hỏi trong một trạng thái có bao nhiêu phần của một trạng thái khác (@sec:brk-inner-product). Mục 4 gắn các con số vào kết quả, và gói cả một phép đo vào một bảng số nhỏ (@sec:brk-observables).
 
+Mục 5 hỏi một phép đo để lại gì, và gom mọi quy tắc lên một trang (@sec:brk-measurement). Mục 6 đổi cơ sở, và giải phân tử amoniac bằng bốn con số (@sec:brk-basis). Mục 7 đi từ photon trở về với hạt: vị trí và động lượng cũng là những cơ sở (@sec:brk-continuous). Mục 8 cho trạng thái chuyển động (@sec:brk-time). Sau đó bạn tự tay làm lại phần mở đầu (@sec:brk-films-lab), và mục cuối cùng xem xét bảy ý nghĩ sai (@sec:brk-misconceptions).
+
 ## Mục tiêu
 
 Học xong chương này, bạn có thể:
@@ -28,7 +30,11 @@ Học xong chương này, bạn có thể:
 - viết một trạng thái dưới dạng ket, và tìm các thành phần của nó trong hai cơ sở khác nhau;
 - tính tích trong của hai trạng thái có thành phần phức, và đổi nó thành xác suất;
 - nói được đại lượng quan sát được là gì, và tìm từ một ma trận các giá trị có thể có cùng xác suất của chúng;
-- chứng minh vì sao các giá trị riêng của ma trận Hermite là số thực, và vì sao các vectơ riêng của nó vuông góc với nhau.
+- chứng minh vì sao các giá trị riêng của ma trận Hermite là số thực, và vì sao các vectơ riêng của nó vuông góc với nhau;
+- theo dõi một trạng thái qua một hay nhiều phép đo;
+- đổi từ cơ sở này sang cơ sở khác, kể cả từ vị trí sang động lượng;
+- tìm xem một trạng thái có hai thành phần biến đổi ra sao theo thời gian;
+- phát biểu các quy tắc của cơ học lượng tử, và nêu một thí nghiệm làm chỗ dựa cho mỗi quy tắc.
 
 ## Kiến thức cần có
 
@@ -44,3 +50,6 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn s
 4. Bạn đặt mười tấm phim vào giữa hai tấm bắt chéo, tấm sau xoay thêm một chút so với tấm trước. Ánh sáng qua được nhiều hơn hay ít hơn so với khi chỉ có một tấm?
 5. Bạn mô tả một photon bằng hai con số. Một người bạn dùng những tấm phim khác và viết ra hai con số khác. Có phải một trong hai người đã sai?
 6. Một dụng cụ đo chỉ có thể chỉ $+1$ hoặc $-1$. Giá trị trung bình của nó có thể là 0,6 không?
+7. Một photon đã đi qua một tấm phim ở $0°$, rồi một tấm ở $45°$. Bây giờ nó có chắc chắn đi qua một tấm thứ hai ở $0°$ không?
+8. Một hạt ở trong một trong ba ô. Máy dò đặt ở ô thứ nhất im lặng. Trạng thái của hạt có thay đổi không?
+9. Có thể có một cỗ máy làm ra hai photon giống nhau từ một photon, dù hướng của photon ấy là gì không?

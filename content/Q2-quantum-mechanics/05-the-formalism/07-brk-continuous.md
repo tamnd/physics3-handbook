@@ -68,7 +68,7 @@ One thing about this example is strange. The energy is sharp, but $p^2/(2m)$ is 
 
 ## Where care is needed
 
-In the last example the table of the momentum hides a trap. Take a particle that can only be to the right of a wall at $x = 0$. Is $\hat{p} = -i\hbar\,\partial/\partial x$ an observable there?
+The momentum hides a trap where a line comes to an end. Take a particle that can only be to the right of a wall at $x = 0$. Is $\hat{p} = -i\hbar\,\partial/\partial x$ an observable there?
 
 ::: derivation der:brk-half-line (The end of the line)
 Compute the difference of the two sides of @eq:brk-hermitian-bracket. The star changes the sign of $i$, so the two derivatives come with the same sign:

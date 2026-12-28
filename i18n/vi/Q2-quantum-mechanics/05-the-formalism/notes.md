@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/05-the-formalism/notes.md
-source_hash: "da74ed5e"
+source_hash: "082f72ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Ánh sáng phân cực có trước mọi ý nghĩ về photon. Một buổi chiều năm 1808, mặt trời lặn phản chiếu trên các cửa sổ của một cung điện ở Paris. Étienne Louis Malus ngắm nó qua một tinh thể canxit. Ông xoay tinh thể, và một trong hai ảnh của mặt trời mờ đi. Từ những phép thử như thế, ông tìm ra định luật $\cos^2$ của mình.
+Ánh sáng phân cực có trước mọi ý nghĩ về photon. Năm 1808, Étienne Louis Malus nhìn qua một tinh thể canxit, ngắm mặt trời trên các cửa sổ của một cung điện ở Paris. Về sau, bạn ông là François Arago kể lại như thế. Ông xoay tinh thể, và một trong hai ảnh của mặt trời mờ đi. Từ những phép thử như vậy, ông tìm ra định luật $\cos^2$ của mình [@kahr2008].
 :::
 
 Phim rẻ tiền đến muộn hơn nhiều. Năm 1929, Edwin Land ép hàng triệu tinh thể tí hon vào một tấm mỏng và xếp chúng thẳng hàng. Tấm phim thứ hai của ông, năm 1938, là nhựa kéo căng có iot bên trong [@land1951]. Phim trong kính râm của bạn được làm gần như cùng một cách.
@@ -22,13 +22,15 @@ Ta cũng gặp hai số phức của photon trong quang học cổ điển. Năm
 
 Suốt một thời gian dài, không ai chắc được rằng ánh sáng đã mờ đến mức chỉ còn từng photon. Một ngọn đèn yếu thỉnh thoảng vẫn phát ra hai photon cùng lúc. Nhóm ở Paris dùng những nguyên tử phát ra hai photon, cái nọ sau cái kia. Photon thứ nhất báo rằng photon thứ hai đang trên đường tới [@grangier1986].
 
+Quy tắc về trạng thái sau phép đo sáng tỏ muộn nhất, và người ta vẫn còn tranh cãi về nó. Trong cuốn sách năm 1932, von Neumann đặt cạnh nhau hai cách thay đổi của một trạng thái, cách êm ả và cách đột ngột. Năm 1954, các mức của amoniac, phân tử hai trạng thái của chương này, trở thành chiếc maser đầu tiên [@gordon1954]. Laser ra đời từ đó.
+
 ## Ứng dụng ngày nay
 
-Màn hình của nhiều máy tính và điện thoại là một cặp phim bắt chéo. Giữa chúng là một lớp mỏng tinh thể lỏng. Ở loại đơn giản nhất, các phân tử dài của nó xoay đi một chút từ lớp này sang lớp kế, tổng cộng $90°$. Chúng dẫn sự phân cực quay theo, như dãy phim trong @ex:brk-row, nhưng hầu như không mất gì. Một hiệu điện thế làm các phân tử dựng lên. Khi đó không còn gì quay ánh sáng nữa, và điểm ảnh tối đi.
+Màn hình của nhiều máy tính và điện thoại là một cặp phim bắt chéo. Giữa chúng là một lớp mỏng tinh thể lỏng. Năm 1971, Martin Schadt và Wolfgang Helfrich làm ra một loại như thế. Các phân tử dài của nó xoay đi một chút từ lớp này sang lớp kế, tổng cộng $90°$. Chúng dẫn sự phân cực quay theo, như dãy phim trong @ex:brk-row, nhưng hầu như không mất gì. Một hiệu điện thế làm các phân tử dựng lên. Khi đó không còn gì quay ánh sáng nữa, và điểm ảnh tối đi [@schadt1971].
 
 Nhựa trong đặt giữa hai tấm phim bắt chéo hiện màu ở những chỗ chịu ứng suất. Các kĩ sư dùng cách này để tìm chỗ yếu trong mô hình của một chi tiết máy. Bạn có thể thấy điều đó với một chiếc thước nhựa và hai tấm phim.
 
-Những photon đơn có hướng được chọn trước mang các khoá bí mật qua sợi quang, và cả từ một vệ tinh. Kẻ nghe lén đo một photon như thế thì cho nó một trạng thái mới, và để lại dấu vết. Mỗi bước trong đó không dùng gì hơn các quy tắc của chương này.
+Những photon đơn có hướng được chọn trước mang các khoá bí mật qua sợi quang và, từ năm 2017, từ một vệ tinh xuống mặt đất [@liao2017]. Kẻ nghe lén đo một photon như thế thì cho nó một trạng thái mới, và để lại dấu vết. Kẻ ấy cũng không giữ được bản sao nào (@der:brk-clone). Mỗi bước trong đó không dùng gì hơn các quy tắc của chương này.
 
 ## Sách khác
 
@@ -41,6 +43,8 @@ Cuốn sách của chính Dirac đến nay vẫn đáng đọc vì chương đ�
 - Bạn có một photon và muốn biết trạng thái của nó. Vì sao bạn không thể tìm ra? Bạn có thể tìm ra gì với một triệu photon?
 - Thế giới sẽ trông ra sao nếu các tấm phim là những cái sàng?
 - Các trạng thái tròn là tổng của hai hướng. Bạn có thể nói ngược lại rằng một hướng là tổng của hai trạng thái tròn không? Cách mô tả nào mới đúng là sự thật?
+- Một máy dò im lặng có phải là một phép đo không? Nó đã làm gì một hạt mà nó chưa hề gặp?
+- Không ai sao chép được một photon chưa biết, nhưng một trang sách thì sao chép được. Khác nhau ở đâu?
 - Giá trị riêng là một kết quả đo, còn giá trị trung bình thường không trùng với kết quả nào. Giá trị trung bình cho bạn biết gì về một phép đo?
 - Một trạng thái là một danh sách có vô số số. Làm sao một số hữu hạn phép đo có thể nói được điều gì về nó?
 

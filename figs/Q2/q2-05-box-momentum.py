@@ -37,4 +37,4 @@ def box_momentum(c):
         c.segment(g(q, 0), g(q, 0.13), color="muted", width=style.CTRL, dash="dashed")
     g.axes(r"pa/\pi\hbar", r"|\Phi|^2\hbar/a", "", "", xticks=range(-5, 6), yticks=[0, 0.05, 0.1], over=(0.12, 0.1))
     g.curve(density, n=200, color="accent")
-    c.text(g(0, 0.045), "70 %", pos="center", size="footnotesize")
+    c.label(g(0, 0.045), r"70\,\%", pos="center", size="footnotesize")

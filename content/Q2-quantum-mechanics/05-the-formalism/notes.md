@@ -22,7 +22,7 @@ For a long time nobody could be sure that light had been dimmed to single photon
 
 ## Uses today
 
-The screen of many computers and phones is a pair of crossed films. Between them is a thin layer of a liquid crystal. In a kind that Martin Schadt and Wolfgang Helfrich built in 1971 its long molecules are turned a little from layer to layer, by $90°$ in all. They lead the polarization around, as the row of films in @ex:brk-row does, but almost nothing is lost. A voltage makes the molecules stand up. Then nothing turns the light any more, and the dot is dark [@schadt1971].
+The screen of many computers and phones is a pair of crossed films. Between them is a thin layer of a liquid crystal. Martin Schadt and Wolfgang Helfrich built one kind in 1971. Its long molecules are turned a little from layer to layer, by $90°$ in all. They lead the polarization around, as the row of films in @ex:brk-row does, but almost nothing is lost. A voltage makes the molecules stand up. Then nothing turns the light any more, and the dot is dark [@schadt1971].
 
 Clear plastic between crossed films shows colours where it is under stress. Engineers use this to find weak places in a model of a part. You can see it with a plastic ruler and two films.
 

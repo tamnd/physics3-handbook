@@ -22,7 +22,7 @@ A ket is no arrow in the room, although for a photon the two look the same. It i
 
 Your friend has the basis $\lvert\beta\rangle$ and $\lvert\beta + 90°\rangle$ with $\beta = 45°$. Which numbers stand in the second list? Draw the arrow of the photon first. Then draw both pairs of axes, @fig:brk-two-bases. The arrow does not move when the axes turn. Only its shadows change.
 
-::: figure fig:brk-two-bases {fig=q2-05-two-bases width=1}
+::: figure fig:brk-two-bases {fig=q2-05-two-bases width=1 interactive=brk-basis}
 One state and two lists. The accent arrow is the same in both panels. (a) In your basis its components are 0.6 and 0.8. (b) In the basis of your friend, turned by $45°$, they are 0.99 and 0.14.
 :::
 

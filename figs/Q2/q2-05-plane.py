@@ -10,7 +10,7 @@ from phb.figlib import WIDE, figure, style
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _q2_05 import near  # noqa: E402
 
-E = ((0.0, 1.0), (1.0, -0.2), (0.42, 0.5))
+E = ((0.0, 1.0), (1.0, -0.12), (0.55, 0.32))
 S, PART, NEW = (0.6, 0.48, 0.64), (0, 0.48, 0.64), (0, 0.6, 0.8)
 assert near(sum(x * x for x in S), 1, 9) and near(sum(x * x for x in PART), 0.64, 9) and near(0.48 / 0.8, 0.6, 9)
 ALT = ("Three axes in space. Axis 1 points up, the axes 2 and 3 lie in a grey floor. A black arrow stands above the "
@@ -36,4 +36,4 @@ def plane(c):
     c.arrow((0, 0), at(S), color="ink", width=style.CURVE)
     c.label(at(S), r"\lvert\psi\rangle", pos="above", size="footnotesize")
     c.label(at(NEW), r"\lvert\psi'\rangle", pos="right", size="footnotesize")
-    c.view(-0.4, 2.0, -0.4, 1.35)
+    c.view(-0.4, 2.0, -0.35, 1.35)
