@@ -145,7 +145,7 @@ phbFigure("dif-near-far", (function () {
     var st = XR <= 2 ? 0.5 : XR <= 4 ? 1 : XR <= 8 ? 2 : 5, nd = st < 1 ? 1 : 0;
     for (k = -Math.floor(XR / st); k <= Math.floor(XR / st); k++) {
       out.push(ln("tick", X(k * st), PB, X(k * st), PB - (k % 2 ? 2.5 : 4)));
-      if (k % 2 === 0) out.push(tx("num", X(k * st), PB + 13, t.num(k * st, k === 0 ? 0 : nd), "middle"));
+      if (k % 2 === 0) out.push(tx("num", X(k * st), PB + 13, t.num(k * st, k === 0 ? 0 : nd).replace("-", "\u2212"), "middle"));
     }
     // text with a tspan is placed from its start (an estimate of its width), not by its end or middle
     out.push(tx("num", (x0 + x1) / 2 - (t.lang === "vi" ? 32 : 38), PB + 30, it("X") + " " + w.x + " (mm)"));

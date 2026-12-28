@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/10-diffraction/solutions.md
-source_hash: "a90eb5ef"
+source_hash: "8875baa7"
 translator: agent
 reviewed_by: ""
 ---
@@ -319,7 +319,7 @@ Với câu (a), hãy bình phương $L + n\lambda/2$. Với câu (c), hãy viế
 
 (b) Số hạng hiệu chỉnh đạt 1 phần trăm khi $(m\lambda/a)^2/2 = 0{,}01$, nên $m\lambda/a = 0{,}141$ và $m = 0{,}141a/\lambda$. Với sợi vải, $m = 0{,}141 \times 30 \times 10^{-6}/(650 \times 10^{-9}) = 6{,}5$. Với sợi tóc, $m = 16$.
 
-(c) Các điểm ngoài xa nằm hơi cao hơn đường thẳng của mô hình. Khi đó đường thẳng khớp với cả mười điểm có hệ số góc quá lớn, và @eq:dif-lab-width cho độ rộng quá nhỏ. Với sợi tóc của bài thực hành, sai số vào khoảng 0,3 phần trăm. Với sợi vải mảnh, sai số vào khoảng 3 phần trăm. Vậy chỉ nên khớp các bậc bên trong, hoặc dùng $\tan\theta$ trong mô hình.
+(c) Các điểm ngoài xa nằm hơi cao hơn đường thẳng của mô hình. Khi đó đường thẳng khớp với cả mười điểm có hệ số góc quá lớn, và @eq:dif-lab-width cho độ rộng quá nhỏ. Với sợi tóc của bài thực hành, sai số vào khoảng 0,4 phần trăm. Với sợi vải mảnh, sai số vào khoảng 2,6 phần trăm. Vậy chỉ nên khớp các bậc bên trong, hoặc dùng $\tan\theta$ trong mô hình.
 :::
 
 ::: hint exr:dif-lab-tan

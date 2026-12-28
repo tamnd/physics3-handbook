@@ -315,7 +315,7 @@ For (a), square $L + n\lambda/2$. For (c), write the area as $\pi\lambda$ times 
 
 (b) The correction reaches 1 percent where $(m\lambda/a)^2/2 = 0.01$, so $m\lambda/a = 0.141$ and $m = 0.141a/\lambda$. For the fibre $m = 0.141 \times 30 \times 10^{-6}/(650 \times 10^{-9}) = 6.5$. For the hair $m = 16$.
 
-(c) The outer points lie a little above the straight line of the model. A line fitted to all ten points then has a slope that is too large, and @eq:dif-lab-width gives a width that is too small. For the hair of the lab the error is about 0.3 percent. For the thin fibre it is about 3 percent, so fit only the inner orders, or use $\tan\theta$ in the model.
+(c) The outer points lie a little above the straight line of the model. A line fitted to all ten points then has a slope that is too large, and @eq:dif-lab-width gives a width that is too small. For the hair of the lab the error is about 0.4 percent. For the thin fibre it is about 2.6 percent, so fit only the inner orders, or use $\tan\theta$ in the model.
 :::
 
 ::: hint exr:dif-lab-tan

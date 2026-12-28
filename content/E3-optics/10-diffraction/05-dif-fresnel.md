@@ -72,7 +72,7 @@ A zone plate has its first zone \qty{0.50}{mm} in radius, and 20 zones in all, o
 
 *Solution.* By @eq:dif-zone-plate, in red light $f = (0.50 \times 10^{-3}\,\mathrm{m})^2/(650 \times 10^{-9}\,\mathrm{m}) = \qty{0.385}{m}$. In green light, $f = (0.50 \times 10^{-3}\,\mathrm{m})^2/(532 \times 10^{-9}\,\mathrm{m}) = \qty{0.470}{m}$. The radii of the zones go as $\sqrt{n}$, so the outermost zone runs from $\rho_{19} = \sqrt{19} \times \qty{0.50}{mm} = \qty{2.179}{mm}$ to $\rho_{20} = \sqrt{20} \times \qty{0.50}{mm} = \qty{2.236}{mm}$. It is \qty{57}{\micro m} wide.
 
-*Check.* The two foci differ by the ratio $650/532 = 1.22$ of the wavelengths. A zone \qty{57}{\micro m} wide can be printed on film. A plate for X-rays needs zones far narrower, since $\lambda$ is a thousand times smaller. Microscopes for X-rays use such plates, since no glass bends X-rays enough to make a lens.
+*Check.* The two foci differ by the ratio $650/532 = 1.22$ of the wavelengths. A zone \qty{57}{\micro m} wide can be printed on film. A plate for X-rays needs zones far narrower, since $\lambda$ is a thousand times smaller. Microscopes for X-rays use such plates, since glass hardly bends X-rays at all.
 :::
 
 ## Poisson's spot
@@ -81,7 +81,7 @@ In 1818 Fresnel sent his memoir on diffraction to the Academy of Sciences in Par
 
 Babinet's principle gives the spot in one line. A disc and a hole of the same radius $b$ are complementary screens. By @eq:dif-babinet the field on the axis behind the disc is the field of the open wave minus the field behind the hole. The derivation above gives both:
 $$ E_P = E_A e^{-ikL} - E_A e^{-ikL}\left[1 - e^{-i\pi N_\mathrm{F}}\right] = E_A e^{-ikL}e^{-i\pi N_\mathrm{F}} . $$
-The size of this field is $E_A$ for every disc and every distance. So the centre of the shadow of a round disc is as bright as the open beam. In the zones the disc covers the first $N_\mathrm{F}$ of them. The rest of the spiral of @fig:dif-zones (b) still winds to the centre, and its chord is almost as long as the whole radius.
+The size of this field is $E_A$ for every disc and every distance. So the centre of the shadow of a round disc is as bright as the open beam. Seen in zones, the disc covers the first $N_\mathrm{F}$ of them. The rest of the spiral of @fig:dif-zones (b) still winds to the centre, and its chord is almost as long as the whole radius.
 
 The spot is small. A sum over the rim of the disc puts its first dark ring at the radius $0.38\lambda L/b$. For a steel ball \qty{3.0}{mm} across in red light, seen at \qty{2.0}{m}, this is \qty{0.33}{mm} (@fig:dif-poisson). The rim must also be round to a small part of the width of the zone at the rim, $\lambda L/(2b)$, here \qty{0.43}{mm}. A ball from a bearing is round to about a micrometre, so it shows the spot well. The beam must be wider than the ball, and a short lens in front of the laser spreads it.
 
@@ -106,7 +106,7 @@ At the edge of the shadow $X = 0$, so $w_0 = 0$, and the chord runs from the cen
 A straight edge in light of \qty{650}{nm}, computed. (a) The Cornu spiral, the points $(C(w), S(w))$, with the chord from one point to the end $(\tfrac{1}{2}, \tfrac{1}{2})$ that gives the field. (b) The irradiance on a screen \qty{2.0}{m} behind the edge, from @eq:dif-edge. It is relative to the open beam, against the height $X$ above the edge of the shadow. The ray model gives the dashed step.
 :::
 
-All the lengths of the edge pattern scale as $\sqrt{\lambda L}$. Move the screen four times as far, and the fringes grow twice as wide. A far pattern grows in proportion to $L$, so the edge fringes grow more slowly than a far pattern. Every shadow in sunlight has such fringes at its edge, but sunlight comes from a disc half a degree across. Each point of the Sun makes its own fringes, shifted a little, and together they blur out. A laser comes from one point, so it shows them.
+All the lengths of the edge pattern scale as $\sqrt{\lambda L}$. Move the screen four times as far, and the fringes grow twice as wide. A far pattern grows in proportion to $L$, so the edge fringes grow more slowly than a far pattern. Every shadow in sunlight has such fringes at its edge, but sunlight comes from a disc half a degree across. Each point of the Sun makes its own fringes, shifted a little, and together they blur out. The light of a laser comes as if from one point, so it shows them.
 
 ::: check chk:dif-fresnel
 1. Find the radius of the first Fresnel zone for a point \qty{0.50}{m} behind a hole, in light of \qty{500}{nm}.

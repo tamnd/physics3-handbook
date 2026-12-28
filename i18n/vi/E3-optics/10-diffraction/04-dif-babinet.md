@@ -1,7 +1,7 @@
 ---
 title: Sợi tóc và lỗ
 source: content/E3-optics/10-diffraction/04-dif-babinet.md
-source_hash: "32b9155e"
+source_hash: "224c2e41"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Nguyên lí Babinet, tính cho chùm sáng đỏ \qty{650}{nm}, rộng \qty{1.5}
 
 Ở giữa, hai ảnh nhiễu xạ khác nhau. Khe chỉ cho đi qua phần ánh sáng rơi vào nó. Sợi tóc cho đi qua gần như cả chùm sáng. Sợi tóc dày \qty{70}{\micro m} chặn $0{,}070/1{,}5 = 4{,}7$ phần trăm của chùm sáng rộng \qty{1.5}{mm}. Phần còn lại đi thẳng và tạo một vết sáng chói, che mất vân sáng giữa của sợi tóc. Nên khoảng tối đầu tiên thấy được bên cạnh vết sáng là điểm không bậc 1. Vết sáng quá chói để nhìn lâu, và làm lóa mắt ở vùng gần nó. Một mẩu băng dính đen nhỏ dán trên tấm kính trước bức tường chặn chùm sáng đi thẳng. Mẩu băng dính để lại các vân ở hai bên. Mẩu băng dính này được gọi là vật chặn chùm sáng.
 
-Ánh sáng mà sợi tóc gửi vào các vân chính là ánh sáng nó chặn lại. Khe cho đi qua đúng 4,7 phần trăm đó, và trải phần ấy ra thành cùng các vân. Vì vậy các vân của sợi tóc yếu, và phòng tối giúp nhìn thấy chúng. Các vân cũng cần chùm sáng rộng hơn sợi tóc nhiều. Như vậy ánh sáng tại sợi tóc mới như nhau trên khắp bề dày sợi tóc.
+Sợi tóc gửi vào các vân một lượng ánh sáng đúng bằng lượng nó chặn lại. Khe cho đi qua đúng 4,7 phần trăm đó, và trải phần ấy ra thành cùng các vân. Vì vậy các vân của sợi tóc yếu, và phòng tối giúp nhìn thấy chúng. Các vân cũng cần chùm sáng rộng hơn sợi tóc nhiều. Như vậy ánh sáng tại sợi tóc mới như nhau trên khắp bề dày sợi tóc.
 
 ::: example ex:dif-hair-zeros (Độ rộng của sợi tóc từ các điểm không)
 Một sợi tóc được dán ngang qua chùm sáng của bút laser đỏ \qty{650}{nm}. Trên bức tường cách \qty{2.00}{m}, khoảng tối thứ năm bên trái và khoảng tối thứ năm bên phải cách nhau \qty{178}{mm}. Tìm độ rộng của sợi tóc.

@@ -1,7 +1,7 @@
 ---
 title: Nhiễu xạ Fresnel
 source: content/E3-optics/10-diffraction/05-dif-fresnel.md
-source_hash: "72899361"
+source_hash: "94365669"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Chia lỗ thành các vành tại những bán kính mà đường đi từ vàn
 $$ \rho_n = \sqrt{n\lambda L} . $$ {#eq:dif-zone-radii}
 Vành nằm giữa hai đường chia được gọi là một **đới Fresnel** (@fig:dif-zones (a)). Qua mỗi đới, đường đi tăng nửa bước sóng, nên pha của các sóng con quay nửa vòng. Nhìn chung, sóng con của hai đới kề nhau tới nơi với pha ngược nhau.
 
-Các đới có diện tích bằng nhau. Đới thứ $n$ có diện tích $\pi\rho_n^2 - \pi\rho_{n-1}^2 = \pi n\lambda L - \pi(n - 1)\lambda L = \pi\lambda L$. Trong ánh sáng đỏ \qty{650}{nm}, nhìn từ \qty{1.0}{m}, đới thứ nhất là một đĩa bán kính \qty{0.81}{mm}. Các đường chia tiếp theo nằm ở 1,14; \qty{1.40}{mm}, ngày càng sít nhau. Một lỗ bán kính $b$ chứa $b^2/(\lambda L)$ đới. Đây là số Fresnel của @eq:dif-fresnel-number. Vậy $N_\mathrm{F}$ đếm số đới mà một lỗ tròn để hở.
+Các đới có diện tích bằng nhau. Đới thứ $n$ có diện tích $\pi\rho_n^2 - \pi\rho_{n-1}^2 = \pi n\lambda L - \pi(n - 1)\lambda L = \pi\lambda L$. Trong ánh sáng đỏ \qty{650}{nm}, nhìn từ \qty{1.0}{m}, đới thứ nhất là một đĩa bán kính \qty{0.81}{mm}. Các đường chia tiếp theo nằm ở 1,14 và \qty{1.40}{mm}, ngày càng sít nhau. Một lỗ bán kính $b$ chứa $b^2/(\lambda L)$ đới. Đây là số Fresnel của @eq:dif-fresnel-number. Vậy $N_\mathrm{F}$ đếm số đới mà một lỗ tròn để hở.
 
 ::: figure fig:dif-zones {fig=e3-10-zones width=1 interactive=dif-zones}
 Các đới Fresnel của điểm $P$ trên trục, ở sau một lỗ tròn \qty{1.0}{m}, trong ánh sáng \qty{650}{nm}, tính toán. (a) Tám đới đầu tiên, tô xen kẽ. Các đới có diện tích bằng nhau, nên càng ra ngoài càng hẹp. (b) Các phasor của những vành mỏng của lỗ, nối đuôi nhau. Mỗi đới quay nửa vòng. Dây cung qua nửa vòng đầu là trường của một đới để hở. Mũi tên bên dưới, dài bằng dây cung từ điểm đầu tới tâm, là trường của sóng không bị chắn. Trong hình động, hãy mở lỗ từng đới một, và xem ánh sáng trên trục tăng lên rồi giảm xuống.
@@ -76,7 +76,7 @@ Một bản đới Fresnel có đới thứ nhất bán kính \qty{0.50}{mm}, v�
 
 *Lời giải.* Theo @eq:dif-zone-plate, trong ánh sáng đỏ $f = (0{,}50 \times 10^{-3}\,\mathrm{m})^2/(650 \times 10^{-9}\,\mathrm{m}) = \qty{0.385}{m}$. Trong ánh sáng lục, $f = (0{,}50 \times 10^{-3}\,\mathrm{m})^2/(532 \times 10^{-9}\,\mathrm{m}) = \qty{0.470}{m}$. Bán kính các đới tỉ lệ với $\sqrt{n}$. Nên đới ngoài cùng chạy từ $\rho_{19} = \sqrt{19} \times \qty{0.50}{mm} = \qty{2.179}{mm}$ tới $\rho_{20} = \sqrt{20} \times \qty{0.50}{mm} = \qty{2.236}{mm}$. Đới này rộng \qty{57}{\micro m}.
 
-*Kiểm tra.* Hai tiêu điểm chênh nhau đúng tỉ số $650/532 = 1{,}22$ của hai bước sóng. Đới rộng \qty{57}{\micro m} có thể in lên phim. Bản cho tia X cần các đới hẹp hơn nhiều, vì $\lambda$ nhỏ hơn cả nghìn lần. Kính hiển vi tia X dùng những bản như vậy, vì không có thủy tinh nào bẻ cong tia X đủ để làm thấu kính.
+*Kiểm tra.* Hai tiêu điểm chênh nhau đúng tỉ số $650/532 = 1{,}22$ của hai bước sóng. Đới rộng \qty{57}{\micro m} có thể in lên phim. Bản cho tia X cần các đới hẹp hơn nhiều, vì $\lambda$ nhỏ hơn cả nghìn lần. Kính hiển vi tia X dùng những bản như vậy, vì thủy tinh hầu như không bẻ cong tia X.
 :::
 
 ## Vết Poisson
@@ -104,13 +104,13 @@ gọi là các tích phân Fresnel. Chúng không viết được qua sin và co
 Các phasor của các dải, nối đuôi nhau, tạo thành đường cong gồm các điểm $(C(w), S(w))$, gọi là đường xoắn Cornu (@fig:dif-edge (a)). Hai nhánh của đường xoắn cuộn vào các điểm $(\tfrac{1}{2}, \tfrac{1}{2})$ và $(-\tfrac{1}{2}, -\tfrac{1}{2})$, khi $w$ tiến tới dương và âm vô cùng. Sóng không bị chắn có các dải ở cả hai phía của $P$. Nên trường của sóng là dây cung nối hai đầu, có độ dài $\sqrt{2}$. Khi có mép, các dải bắt đầu ở $w_0 = -X\sqrt{2/(\lambda L)}$. Khi đó trường là dây cung từ điểm $w_0$ tới đầu $(\tfrac{1}{2}, \tfrac{1}{2})$. So bình phương của dây cung này với bình phương của $\sqrt{2}$:
 $$ \frac{I}{I_A} = \frac{1}{2}\left\{\left[\tfrac{1}{2} - C(w_0)\right]^2 + \left[\tfrac{1}{2} - S(w_0)\right]^2\right\} . $$ {#eq:dif-edge}
 
-Ở mép bóng $X = 0$, nên $w_0 = 0$, và dây cung chạy từ tâm đường xoắn tới một đầu. Dây cung này bằng nửa dây cung đầy đủ, và $I = I_A/4$. Đi vào trong bóng, $w_0$ chạy lên nhánh cuộn vào $(\tfrac{1}{2}, \tfrac{1}{2})$, và dây cung ngắn dần đều. Nên ánh sáng mờ dần mà không có vân. Đi về phía được chiếu sáng, $w_0$ chạy vòng quanh nhánh kia. Dây cung dài ra rồi ngắn lại khi nó chạy vòng. Dây cung dài nhất ở $w_0 = -1{,}22$, nơi $I = 1{,}37I_A$. Trong ánh sáng đỏ ở \qty{2.0}{m}, đơn vị $\sqrt{\lambda L/2}$ bằng \qty{0.81}{mm}. Nên vân thứ nhất này cách mép bóng \qty{0.98}{mm}. Các vân tiếp theo nằm ở 1,89; \qty{2.48}{mm}, ngày càng sít nhau (@fig:dif-edge (b)).
+Ở mép bóng $X = 0$, nên $w_0 = 0$, và dây cung chạy từ tâm đường xoắn tới một đầu. Dây cung này bằng nửa dây cung đầy đủ, và $I = I_A/4$. Đi vào trong bóng, $w_0$ chạy lên nhánh cuộn vào $(\tfrac{1}{2}, \tfrac{1}{2})$, và dây cung ngắn dần đều. Nên ánh sáng mờ dần mà không có vân. Đi về phía được chiếu sáng, $w_0$ chạy vòng quanh nhánh kia. Dây cung dài ra rồi ngắn lại khi nó chạy vòng. Dây cung dài nhất ở $w_0 = -1{,}22$, nơi $I = 1{,}37I_A$. Trong ánh sáng đỏ ở \qty{2.0}{m}, đơn vị $\sqrt{\lambda L/2}$ bằng \qty{0.81}{mm}. Nên vân thứ nhất này cách mép bóng \qty{0.98}{mm}. Các vân tiếp theo nằm ở 1,89 và \qty{2.48}{mm}, ngày càng sít nhau (@fig:dif-edge (b)).
 
 ::: figure fig:dif-edge {fig=e3-10-edge width=1}
 Mép thẳng trong ánh sáng \qty{650}{nm}, tính toán. (a) Đường xoắn Cornu, gồm các điểm $(C(w), S(w))$, với dây cung từ một điểm tới đầu $(\tfrac{1}{2}, \tfrac{1}{2})$ cho trường. (b) Độ rọi năng lượng trên màn ở sau mép \qty{2.0}{m}, tính từ @eq:dif-edge. Độ rọi được so với chùm sáng không bị chắn, theo độ cao $X$ so với mép bóng. Mô hình tia cho bậc thang vẽ nét đứt.
 :::
 
-Mọi độ dài của ảnh nhiễu xạ ở mép đều tỉ lệ với $\sqrt{\lambda L}$. Dời màn ra xa gấp bốn lần, và các vân rộng gấp đôi. Ảnh nhiễu xạ xa tăng tỉ lệ với $L$, nên các vân ở mép lớn lên chậm hơn ảnh nhiễu xạ xa. Mọi bóng dưới ánh nắng đều có những vân như vậy ở mép. Nhưng ánh nắng đến từ một đĩa rộng nửa độ. Mỗi điểm của Mặt Trời tạo các vân riêng, lệch đi một chút, và gộp lại thì chúng nhòe mất. Laser phát ra từ một điểm, nên cho thấy các vân này.
+Mọi độ dài của ảnh nhiễu xạ ở mép đều tỉ lệ với $\sqrt{\lambda L}$. Dời màn ra xa gấp bốn lần, và các vân rộng gấp đôi. Ảnh nhiễu xạ xa tăng tỉ lệ với $L$, nên các vân ở mép lớn lên chậm hơn ảnh nhiễu xạ xa. Mọi bóng dưới ánh nắng đều có những vân như vậy ở mép. Nhưng ánh nắng đến từ một đĩa rộng nửa độ. Mỗi điểm của Mặt Trời tạo các vân riêng, lệch đi một chút, và gộp lại thì chúng nhòe mất. Ánh sáng laser như thể phát ra từ một điểm, nên cho thấy các vân này.
 
 ::: check chk:dif-fresnel
 1. Tìm bán kính của đới Fresnel thứ nhất cho một điểm ở sau lỗ \qty{0.50}{m}, trong ánh sáng \qty{500}{nm}.

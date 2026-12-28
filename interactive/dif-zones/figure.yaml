@@ -46,13 +46,13 @@ say:
     vi: "Hai đới được để hở. Đới thứ hai đưa phasor đi tiếp nửa vòng còn lại, trở về điểm xuất phát, và hai đới triệt tiêu nhau. Trên trục tối."
   odd:
     en: "{k} zones are open, an odd number. The phasor ends on the far side of the circle, and the light on the axis is about four times the open beam again."
-    vi: "Có {k} đới được để hở, một số lẻ. Phasor dừng ở phía bên kia vòng tròn, và độ rọi năng lượng trên trục lại gần bằng bốn lần chùm sáng không bị chắn."
+    vi: "Có {k} đới được để hở, một số lẻ. Phasor dừng ở phía bên kia đường tròn, và độ rọi năng lượng trên trục lại gần bằng bốn lần chùm sáng không bị chắn."
   even:
     en: "{k} zones are open, an even number. The phasor closes the circle, so the axis is nearly dark."
-    vi: "Có {k} đới được để hở, một số chẵn. Phasor khép kín vòng tròn, nên trên trục gần như tối."
+    vi: "Có {k} đới được để hở, một số chẵn. Phasor khép kín đường tròn, nên trên trục gần như tối."
   between:
     en: "The hole holds {NF} zones, and the light on the axis is {I} times the open beam. Each zone turns the phasor half a turn. The obliquity factor shrinks the circle, but too slowly to see over eight zones."
-    vi: "Lỗ chứa {NF} đới, và độ rọi năng lượng trên trục bằng {I} lần chùm sáng không bị chắn. Mỗi đới làm phasor quay nửa vòng. Hệ số nghiêng làm vòng tròn co lại, nhưng quá chậm để thấy được trong tám đới."
+    vi: "Lỗ chứa {NF} đới, và độ rọi năng lượng trên trục bằng {I} lần chùm sáng không bị chắn. Mỗi đới làm phasor quay nửa vòng. Hệ số nghiêng làm đường tròn co lại, nhưng quá chậm để thấy được trong tám đới."
 # The values come from eq:dif-zone-radii and eq:dif-axis, computed with Python. N_F = 1: b = 0.806 mm, I_P = 4 I_A.
 # N_F = 2: b = 1.140 mm, I_P = 0. N_F = 0.5: I_P = 2 I_A. N_F = 3: b = 1.396 mm, I_P = 4 I_A. N_F = 8: b = 2.280 mm.
 checks:

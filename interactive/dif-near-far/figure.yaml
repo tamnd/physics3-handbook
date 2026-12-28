@@ -47,10 +47,10 @@ say:
     vi: "Màn ở gần khe, và số Fresnel lớn. Ánh sáng tạo thành bóng sắc nét của khe, với các gợn ở hai mép bóng. Các gợn rộng dần khi màn lùi ra xa."
   mid:
     en: "Here N_F = {NF}, which is about 1. The edges of the slit turn their wavelets by a large part of a turn. So the pattern changes its shape as L changes."
-    vi: "Ở đây N_F = {NF}, cỡ 1. Mép khe làm các sóng con của nó quay một phần lớn của một vòng. Vì vậy hình nhiễu xạ đổi dạng khi L thay đổi."
+    vi: "Ở đây N_F = {NF}, cỡ 1. Mép khe làm các sóng con của nó quay một phần lớn của một vòng. Vì vậy ảnh nhiễu xạ đổi dạng khi L thay đổi."
   far:
     en: "Here N_F = {NF}, much less than 1, so this is the far field. The pattern keeps its shape and grows in proportion to L. Its central band is {Wf} mm wide."
-    vi: "Ở đây N_F = {NF}, nhỏ hơn 1 nhiều, nên đây là trường xa. Hình nhiễu xạ giữ nguyên dạng và lớn lên tỉ lệ với L. Vân sáng giữa rộng {Wf} mm."
+    vi: "Ở đây N_F = {NF}, nhỏ hơn 1 nhiều, nên đây là trường xa. Ảnh nhiễu xạ giữ nguyên dạng và lớn lên tỉ lệ với L. Vân sáng giữa rộng {Wf} mm."
 # The values agree with a Simpson sum of the Fresnel integral in Python (~/.cache/physics3/e3/work/mov9/ref10b.py) to
 # 1e-12 or better. N_F = 3.85 at 0.10 m, 0.385 at 1.0 m and 0.0385 at 10 m. At 1 mm the middle is 1.030 (within 2
 # percent of 1) and the edge X = b is 0.2525 (near 1/4). At 10 m the first minimum lies at X = 6.500 mm, where

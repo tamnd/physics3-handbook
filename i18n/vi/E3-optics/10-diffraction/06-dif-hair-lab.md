@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: độ rộng của sợi tóc"
 source: content/E3-optics/10-diffraction/06-dif-hair-lab.md
-source_hash: "6630a146"
+source_hash: "c10934e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,17 +27,17 @@ Có thể đo tới bậc bao nhiêu? Ở \qty{2.00}{m}, sợi tóc dày \qty{74
 ::: lab lab:dif-hair-width (Độ rộng của sợi tóc) {kind=home kit=optics}
 *Mục tiêu.* Chiếu laser vào một sợi tóc. Đo khoảng cách giữa hai khoảng tối cùng bậc ở hai bên ảnh nhiễu xạ, cho các bậc từ 1 tới 10. Vẽ các khoảng cách theo bậc, và tìm độ rộng của sợi tóc từ hệ số góc, với @eq:dif-lab-width. Làm tương tự cho khe làm từ hai lưỡi dao cạo.
 
-*Dụng cụ.* Bút laser đỏ loại 2, công suất dưới 1 mW, bước sóng \qty{650}{nm} ghi trên nhãn. Một sợi tóc dài khoảng \qty{10}{cm}. Hai lưỡi dao cạo mới loại một lưỡi sắc, và một tờ giấy in. Tấm bìa khoảng \qty{10}{cm} mỗi cạnh, có lỗ rộng khoảng \qty{10}{mm} ở giữa, và băng dính. Thước dây \qty{3}{m}, thước kẻ, bút chì, hai tờ giấy trắng và vài cuốn sách làm giá đỡ. Một mẩu băng dính đen nhỏ dán trên tấm kính, chẳng hạn kính của khung ảnh, làm vật chặn chùm sáng. Phòng tối có một bức tường trống.
+*Dụng cụ.* Bút laser đỏ loại 2, công suất dưới 1 mW, bước sóng \qty{650}{nm} ghi trên nhãn. Một sợi tóc dài khoảng \qty{10}{cm}. Hai lưỡi dao cạo mới loại một lưỡi sắc, và một tờ giấy in. Tấm bìa khoảng \qty{10}{cm} mỗi cạnh, có lỗ rộng khoảng \qty{10}{mm} ở giữa, và băng dính. Thước dây \qty{3}{m}, thước kẻ, bút chì, bốn tờ giấy trắng và vài cuốn sách làm giá đỡ. Một mẩu băng dính đen nhỏ dán trên tấm kính, chẳng hạn kính của khung ảnh, làm vật chặn chùm sáng. Phòng tối có một bức tường trống.
 
 *Các bước.*
 
 1. Kéo thẳng sợi tóc và dán ngang qua lỗ trên tấm bìa. Dựng tấm bìa thẳng đứng trên bàn.
 2. Đặt laser lên chồng sách, sau tấm bìa khoảng \qty{10}{cm}, sao cho chùm sáng chiếu vào sợi tóc. Dán cố định laser.
-3. Dán một tờ giấy trắng lên tường. Dùng thước dây đo khoảng cách $L = \qty{2.00}{m}$ từ sợi tóc tới tờ giấy, và dịch bàn cho tới khi đúng khoảng cách.
+3. Dán hai tờ giấy trắng nối cạnh nhau, rồi dán lên tường. Ảnh nhiễu xạ rộng hơn một tờ giấy. Dùng thước dây đo khoảng cách $L = \qty{2.00}{m}$ từ sợi tóc tới tờ giấy, và dịch bàn cho tới khi đúng khoảng cách.
 4. Làm tối phòng. Xoay tấm bìa cho tới khi hàng đốm sáng trên tờ giấy nằm ngang. Dựng vật chặn chùm sáng trước bức tường, sao cho mẩu băng dính che chùm sáng đi thẳng.
 5. Dùng bút chì đánh dấu điểm giữa của mỗi khoảng tối, mười khoảng mỗi bên. Đếm các khoảng tối từ tâm ra ngoài ở cả hai bên.
-6. Gỡ tờ giấy xuống. Đo $D_m$, khoảng cách giữa hai dấu bậc $m$, với $m$ từ 1 tới 10.
-7. Đặt hai lưỡi dao cạo lên tấm bìa ở hai bên lỗ, hai cạnh sắc quay vào nhau. Kẹp một mẩu giấy in giữa hai cạnh, đẩy hai lưỡi dao áp sát vào giấy, rồi dán cố định. Rút giấy ra. Lặp lại các bước 3 tới 6 với một tờ giấy mới.
+6. Gỡ giấy xuống. Dùng thước dây đo $D_m$, khoảng cách giữa hai dấu bậc $m$, với $m$ từ 1 tới 10.
+7. Đặt hai lưỡi dao cạo lên tấm bìa ở hai bên lỗ, hai cạnh sắc quay vào nhau. Kẹp một mẩu giấy in giữa hai cạnh, đẩy hai lưỡi dao áp sát vào giấy, rồi dán cố định. Rút giấy ra. Lặp lại các bước 3 tới 6 với giấy mới.
 
 ::: safety
 Laser là bút đỏ loại 2, dưới 1 mW. Không bao giờ nhìn thẳng vào chùm sáng. Chỉ nhìn vào tờ giấy khi chùm sáng đi thẳng đã rơi vào vật chặn. Giữ chùm sáng thấp hơn tầm mắt, và tắt laser mỗi khi dịch chuyển bất cứ thứ gì. Lưỡi dao cạo rất sắc. Hãy cầm vào sống dao, dán băng dính lên cạnh sắc khi làm xong, và cất xa tầm tay trẻ em.
@@ -63,8 +63,8 @@ Khe cho hệ số góc \qty{26.19}{mm}, với sai số \qty{0.14}{mm}, và độ
 Độ rộng của sợi tóc, từ số đọc mô phỏng ở @tbl:dif-lab-gaps, không phải phép đo. (a) Ảnh nhiễu xạ của sợi tóc dày \qty{74}{\micro m} trên bức tường cách \qty{2.00}{m}, tính toán. Các khoảng tối được đánh số, và chùm sáng đi thẳng bị chặn. (b) Khoảng cách $D_m$ giữa hai khoảng tối bậc $m$ theo $m$, cho sợi tóc (chấm tròn) và khe (hình vuông), cùng các đường thẳng khớp.
 :::
 
-*Độ bất định.* Phép khớp cho hệ số góc với sai số 0,3 phần trăm. Nhãn của bút ghi \qty{650}{nm}, nhưng bước sóng thật có thể lệch khoảng \qty{5}{nm}, tức 0,8 phần trăm. Sai số \qty{1}{cm} của $L$ thêm 0,5 phần trăm. Gộp lại, chúng cho $a = 73{,}8 \pm \qty{0.7}{\micro m}$. Đường thẳng còn dùng $\tan\theta \approx \sin\theta$, làm các điểm ngoài xa cách nhau hơi quá xa. Điều này làm hệ số góc lớn quá 0,3 phần trăm, và độ rộng nhỏ quá 0,3 phần trăm. Sợi tóc không tròn hẳn, và độ rộng thay đổi dọc theo sợi. Hãy đo thêm ở hai chỗ khác dọc sợi tóc, và ở sợi tóc thứ hai trên cùng mái đầu, để xem thay đổi bao nhiêu.
+*Độ bất định.* Phép khớp cho hệ số góc với sai số 0,3 phần trăm. Nhãn của bút ghi \qty{650}{nm}, nhưng bước sóng thật có thể lệch khoảng \qty{5}{nm}, tức 0,8 phần trăm. Sai số \qty{1}{cm} của $L$ thêm 0,5 phần trăm. Gộp lại, chúng cho $a = 73{,}8 \pm \qty{0.7}{\micro m}$. Đường thẳng còn dùng $\tan\theta \approx \sin\theta$, làm các điểm ngoài xa cách nhau hơi quá xa. Vì thế hệ số góc lớn hơn giá trị đúng 0,4 phần trăm, và độ rộng nhỏ hơn 0,4 phần trăm. Sợi tóc không tròn hẳn, và độ rộng thay đổi dọc theo sợi. Hãy đo thêm ở hai chỗ khác dọc sợi tóc, và ở sợi tóc thứ hai trên cùng mái đầu, để xem thay đổi bao nhiêu.
 
-*Đối chiếu với khảo sát.* Loussouarn và cộng sự đã đo tóc của 823 thanh niên ở 15 nước [@loussouarn2016]. Độ rộng trung vị trải từ $69 \pm \qty{8}{\micro m}$ ở một nhóm người Pháp tới $89 \pm \qty{7}{\micro m}$ ở một nhóm người Trung Quốc. Sợi tóc mô phỏng dày \qty{73.8}{\micro m} nằm trong khoảng này. Thước panme đọc tới \qty{0.01}{mm} sẽ cho 0,07 hoặc \qty{0.08}{mm}, kém chính xác hơn laser mười lần.
+*Đối chiếu với khảo sát.* Loussouarn và cộng sự đã đo tóc của 823 thanh niên ở nhiều nước [@loussouarn2016]. Độ rộng điển hình trải từ $69 \pm \qty{8}{\micro m}$ ở một nhóm người Pháp tới $89 \pm \qty{7}{\micro m}$ ở một nhóm người Trung Quốc. Sợi tóc mô phỏng dày \qty{73.8}{\micro m} nằm trong khoảng này. Thước panme đọc tới \qty{0.01}{mm} sẽ cho 0,07 hoặc \qty{0.08}{mm}, kém chính xác hơn laser mười lần.
 
 *Mở rộng.* Đo tóc của từng người trong nhà, và so với khảo sát. Đo một sợi dây mảnh hay một sợi dây câu cá, và so với độ rộng ghi trên nhãn. Dùng hai tờ giấy làm miếng đệm của khe, và kiểm tra rằng hệ số góc giảm một nửa (@exr:dif-lab-slit).

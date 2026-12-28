@@ -1,0 +1,5 @@
+# The labels of figs/R1/r1-05-moon.py in Vietnamese.
+'Moon': 'Mặt Trăng'
+'Earth': 'Trái Đất'
+'rocket': 'tên lửa'
+'A spacetime diagram of the frame of the Earth and the Moon, with x across in light seconds and c t up in seconds, from 0 to about 2.3. The Earth is the c t axis, and the Moon is an upright line at x equal to 1.282. A dot M on the line of the Moon at c t equal to 0 sends a grey dashed ray up and to the left, which meets the Earth at a grey dot at 1.282 seconds. Two dots on the line of the Earth mark L 1 at 1 second, below the ray, and L 2 at 2 seconds, above it. A line from M to L 2 is labelled rocket.': 'Một giản đồ không thời gian của hệ quy chiếu gắn với Trái Đất và Mặt Trăng, với x nằm ngang tính bằng giây ánh sáng và c t hướng lên tính bằng giây, từ 0 tới khoảng 2,3. Trái Đất là trục c t, còn Mặt Trăng là một đường thẳng đứng tại x bằng 1,282. Một chấm M trên đường của Mặt Trăng tại c t bằng 0 phát một tia đứt nét màu xám đi lên về bên trái, gặp Trái Đất tại một chấm xám ở 1,282 giây. Hai chấm trên đường của Trái Đất đánh dấu L 1 tại 1 giây, dưới tia sáng, và L 2 tại 2 giây, trên tia sáng. Một đường từ M tới L 2 được ghi tên lửa.'

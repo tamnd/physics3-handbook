@@ -28,7 +28,7 @@ Babinet's principle, computed for a beam of red light \qty{650}{nm}, \qty{1.5}{m
 
 In the middle the two patterns differ. The slit lets through only the light that falls on it. The hair lets through almost the whole beam. A hair \qty{70}{\micro m} thick blocks $0.070/1.5 = 4.7$ percent of a beam \qty{1.5}{mm} wide. The rest goes straight on and makes a bright spot that hides the central band of the hair. So the first gap that you can see beside the spot is the zero of order 1. The spot is too bright to look at for long, and it dazzles the eye near it. A small piece of black tape on a glass plate in front of the wall stops the direct beam. It leaves the bands on either side. This piece of tape is called a beam stop.
 
-The light that the hair sends into the bands is the light it blocks. The slit passes the same 4.7 percent, and spreads it into the same bands. So the bands of a hair are faint, and a dark room helps to see them. They also need a beam much wider than the hair, so that the light at the hair is the same across its width.
+The hair sends as much light into its bands as it blocks. The slit passes the same 4.7 percent, and spreads it into the same bands. So the bands of a hair are faint, and a dark room helps to see them. They also need a beam much wider than the hair, so that the light at the hair is the same across its width.
 
 ::: example ex:dif-hair-zeros (The width of a hair from its zeros)
 A hair is taped across the beam of a red laser pointer of \qty{650}{nm}. On a wall \qty{2.00}{m} away, the fifth gap on the left and the fifth gap on the right are \qty{178}{mm} apart. Find the width of the hair.

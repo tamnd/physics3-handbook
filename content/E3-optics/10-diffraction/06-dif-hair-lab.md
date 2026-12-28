@@ -23,17 +23,17 @@ How far out can you go? At \qty{2.00}{m} a hair \qty{74}{\micro m} thick puts it
 ::: lab lab:dif-hair-width (The width of a hair) {kind=home kit=optics}
 *Goal.* Shine a laser on a hair. Measure the distances between the gaps of the same order on the two sides of its pattern, for the orders 1 to 10. Plot them against the order, and find the width of the hair from the slope with @eq:dif-lab-width. Do the same for a slit of two razor blades.
 
-*Kit.* A red laser pointer of class 2, with a power below 1 mW and the wavelength \qty{650}{nm} on its label. A hair, about \qty{10}{cm} long. Two new razor blades with one edge each, and a sheet of printer paper. A card about \qty{10}{cm} square with a hole about \qty{10}{mm} across in its middle, and some tape. A tape measure of \qty{3}{m}, a ruler, a pencil, two sheets of white paper and some books as stands. A small piece of black tape on a glass plate, such as a picture frame, as a beam stop. A dark room with a bare wall.
+*Kit.* A red laser pointer of class 2, with a power below 1 mW and the wavelength \qty{650}{nm} on its label. A hair, about \qty{10}{cm} long. Two new razor blades with one edge each, and a sheet of printer paper. A card about \qty{10}{cm} square with a hole about \qty{10}{mm} across in its middle, and some tape. A tape measure of \qty{3}{m}, a ruler, a pencil, four sheets of white paper and some books as stands. A small piece of black tape on a glass plate, such as a picture frame, as a beam stop. A dark room with a bare wall.
 
 *Steps.*
 
 1. Tape the hair across the hole in the card, pulled straight. Stand the card upright on a table.
 2. Put the laser on books about \qty{10}{cm} behind the card, so that its beam meets the hair. Tape the laser down.
-3. Tape a sheet of white paper to the wall. Measure the distance $L = \qty{2.00}{m}$ from the hair to the paper with the tape, and move the table until it fits.
+3. Tape two sheets of white paper together, side by side, and tape them to the wall. The pattern is wider than one sheet. Measure the distance $L = \qty{2.00}{m}$ from the hair to the paper with the tape, and move the table until it fits.
 4. Darken the room. Turn the card until the row of spots on the paper lies level. Stand the beam stop in front of the wall, so that the tape covers the direct beam.
 5. Mark the middle of each dark gap with the pencil, ten on each side. Count the gaps outwards from the centre on both sides.
-6. Take the paper down. Measure $D_m$, the distance between the two marks of order $m$, for $m = 1$ to 10.
-7. Lay the two razor blades on the card on either side of the hole, with their edges facing. Put a strip of the printer paper between the edges, push the blades against it, and tape them down. Pull the paper out. Repeat steps 3 to 6 with a new sheet.
+6. Take the paper down. With the tape measure, find $D_m$, the distance between the two marks of order $m$, for $m = 1$ to 10.
+7. Lay the two razor blades on the card on either side of the hole, with their edges facing. Put a strip of the printer paper between the edges, push the blades against it, and tape them down. Pull the paper out. Repeat steps 3 to 6 with new paper.
 
 ::: safety
 The laser is a red pointer of class 2, below 1 mW. Never look into the beam, and look at the paper only when the direct beam falls on the beam stop. Keep the beam below the height of the eyes, and turn the laser off when you move anything. Razor blades cut. Hold them by their backs, tape their edges when the lab is over, and keep them from children.
@@ -59,8 +59,8 @@ The slit gives the slope \qty{26.19}{mm}, with an error of \qty{0.14}{mm}, and t
 The width of a hair, from the simulated readings of @tbl:dif-lab-gaps, not a measurement. (a) The pattern of a hair \qty{74}{\micro m} thick on a wall \qty{2.00}{m} away, computed, with the gaps numbered and the direct beam stopped. (b) The distance $D_m$ between the gaps of order $m$ against $m$, for the hair (dots) and the slit (squares), with the fitted lines.
 :::
 
-*Uncertainty.* The fit gives the slope to 0.3 percent. The label of the pointer gives \qty{650}{nm}, but the true wavelength may differ by about \qty{5}{nm}, which is 0.8 percent. An error of \qty{1}{cm} in $L$ adds 0.5 percent. Together these give $a = 73.8 \pm \qty{0.7}{\micro m}$. The line also uses $\tan\theta \approx \sin\theta$, which makes the outer points a little too far apart. This makes the slope 0.3 percent too large, and the width 0.3 percent too small. A hair is not exactly round, and its width changes along its length. Measure at two more places along the hair, and on a second hair from the same head, to see how much.
+*Uncertainty.* The fit gives the slope to 0.3 percent. The label of the pointer gives \qty{650}{nm}, but the true wavelength may differ by about \qty{5}{nm}, which is 0.8 percent. An error of \qty{1}{cm} in $L$ adds 0.5 percent. Together these give $a = 73.8 \pm \qty{0.7}{\micro m}$. The line also uses $\tan\theta \approx \sin\theta$, which makes the outer points a little too far apart. This makes the slope 0.4 percent too large, and the width 0.4 percent too small. A hair is not exactly round, and its width changes along its length. Measure at two more places along the hair, and on a second hair from the same head, to see how much.
 
-*Against a survey.* Loussouarn and co-workers measured the hair of 823 young adults from 15 countries [@loussouarn2016]. The median width ranged from $69 \pm \qty{8}{\micro m}$ in a French group to $89 \pm \qty{7}{\micro m}$ in a Chinese group. The simulated hair of \qty{73.8}{\micro m} lies in this range. A micrometer that reads to \qty{0.01}{mm} would give 0.07 or \qty{0.08}{mm}, ten times less sharp than the laser.
+*Against a survey.* Loussouarn and co-workers measured the hair of 823 young adults from many countries [@loussouarn2016]. The typical width ranged from $69 \pm \qty{8}{\micro m}$ in a French group to $89 \pm \qty{7}{\micro m}$ in a Chinese group. The simulated hair of \qty{73.8}{\micro m} lies in this range. A micrometer that reads to \qty{0.01}{mm} would give 0.07 or \qty{0.08}{mm}, ten times less sharp than the laser.
 
 *Going further.* Measure the hair of each person in your home, and compare them with the survey. Measure a thin wire or a fishing line, and compare with the width on its label. Use two sheets of paper as the spacer of the slit, and check that the slope halves (@exr:dif-lab-slit).
