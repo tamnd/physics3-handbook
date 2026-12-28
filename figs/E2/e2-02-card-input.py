@@ -58,5 +58,5 @@ def card_input(a, b):
         t = k * 8 / RATE * 1e3
         v = max(-FS, min(FS, AMP * math.sin(2 * math.pi * F * t * 1e-3)))
         f.point(t, v, r=0.9)
-    b.text(f(10, FS), "full scale", pos="above left", size="footnotesize", color="accent")
+    b.text(f(10, FS), "full scale", pos="right", size="footnotesize", color="accent")
     b.caption = "clipping"

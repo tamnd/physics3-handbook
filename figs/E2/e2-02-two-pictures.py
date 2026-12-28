@@ -42,7 +42,7 @@ def two_pictures(a, b):
     a.path([f(T10, 0.1), f(T10, 0.62)], color="accent", width=style.CONSTR)
     a.path([f(T90, 0.9), f(T90, 0.62)], color="accent", width=style.CONSTR)
     a.path([f(T10, 0.6), f(T90, 0.6)], color="accent", width=style.CTRL, arrow="<->")
-    a.label(f((T10 + T90) / 2, 0.6), r"t_\mathrm{r} = 220\ \mu\mathrm{s}", pos="below", size="footnotesize",
+    a.label(f(T90, 0.6), r"t_\mathrm{r} = 220\ \mu\mathrm{s}", pos="right", size="footnotesize",
             color="accent")
     a.caption = "the step response"
     g = ph.Frame(b, (1, 6), (-60, 5), box=(0, 0, 2.1, 1.4))

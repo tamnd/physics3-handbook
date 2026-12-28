@@ -33,7 +33,7 @@ def cable_ladder(c):
         ph.wire(c, [(x, top), (x + 0.1, top)])
         ph.inductor(c, (x + 0.1, top), (x + 0.7, top), r"L'\Delta x" if k == 0 else None, size=0.45, loops=4)
         ph.wire(c, [(x + 0.7, top), (x + W, top)])
-        ph.capacitor(c, (x + 0.8, top), (x + 0.8, bot), r"C'\Delta x" if k == 0 else None, side=-1)
+        ph.capacitor(c, (x + 0.8, top), (x + 0.8, bot), r"C'\Delta x" if k == 0 else None, side=1)
         ph.junction(c, (x + 0.8, top))
         ph.junction(c, (x + 0.8, bot))
         x += W
