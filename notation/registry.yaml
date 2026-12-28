@@ -6410,6 +6410,10 @@ symbols:
   - latex: 'S(c)'
     meaning: 'the sum of squared deviations from a trial value $c$'
     volume: F2
+    local:
+      # F5 Computational Physics, chapter 5
+      - scope: F5/05-integration
+        meaning: 'Simpson''s rule with the step $h$'
   - latex: 's(x)'
     meaning: 'the experimental standard deviation of $x$, as $s(q_k)$ of single readings and $s(\bar{q})$ of the mean'
     volume: F2
@@ -10678,10 +10682,6 @@ symbols:
   - latex: 'T(h)'
     macro: 'T(h)'
     meaning: 'the trapezoid rule with the step $h$'
-    volume: F5
-  - latex: 'S(h)'
-    macro: 'S(h)'
-    meaning: 'Simpson''s rule with the step $h$'
     volume: F5
   - latex: 't_k'
     macro: 't_k'

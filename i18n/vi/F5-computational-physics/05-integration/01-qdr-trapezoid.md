@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chiếc điện thoại trong bài thí nghiệm báo gia tốc của nó sau mỗi 0,01 s. Vận tốc của nó là tích phân của các số đọc đó theo thời gian, và ta chỉ có các mẫu ấy. Giữa hai số đọc, máy tính phải đoán đường cong, và cách đoán đơn giản nhất là một đoạn thẳng. Cách đoán đó chính là quy tắc hình thang. Mục này tìm sai số của nó, và sai số của quy tắc Simpson, quy tắc đoán bằng một parabol.
+Chiếc điện thoại trong bài thực hành báo gia tốc của nó sau mỗi 0,01 s. Vận tốc của nó là tích phân của các số đọc đó theo thời gian, và ta chỉ có các mẫu ấy. Giữa hai số đọc, máy tính phải đoán đường cong, và cách đoán đơn giản nhất là một đoạn thẳng. Cách đoán đó chính là quy tắc hình thang. Mục này tìm sai số của nó, và sai số của quy tắc Simpson, quy tắc đoán bằng một parabol.
 
 ## Hai quy tắc
 

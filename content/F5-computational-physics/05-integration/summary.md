@@ -31,7 +31,8 @@ title: Summary
 | --- | --- | --- |
 | $h$ | the width of a panel | @sec:qdr-trapezoid |
 | $n$ | the number of panels, or of the points of a Gauss rule | @sec:qdr-trapezoid |
-| $T(h)$, $S(h)$ | the trapezoid and Simpson rules with the step $h$ | @sec:qdr-trapezoid |
+| $T(h)$ | the trapezoid rule with the step $h$ | @sec:qdr-trapezoid |
+| $S(h)$ | Simpson's rule with the step $h$ | @sec:qdr-trapezoid |
 | $I$ | the exact integral | @sec:qdr-trapezoid |
 | $\xi$ | a point of the interval in an error formula | @sec:qdr-trapezoid |
 | $c_j$ | the constant of the term in $h^{2j}$ of the trapezoid error | @sec:qdr-romberg |

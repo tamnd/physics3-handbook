@@ -92,19 +92,23 @@ title: Solutions
 ## Romberg's table and Gauss rules
 
 ::: answer exr:qdr-romberg-exp
-(a) The rows are 1.8591409; 1.7539311, 1.7188612; and 1.7272219, 1.7183188, 1.7182827. (b) $9.0 \times 10^{-3}$, $3.7 \times 10^{-5}$ and $8.6 \times 10^{-7}$. (c) Five.
+(a) The rows are 1.8591409; 1.7539311, 1.7188612; and 1.7272219, 1.7183188, 1.7182827. (b) $8.9 \times 10^{-3}$, $3.7 \times 10^{-5}$ and $8.6 \times 10^{-7}$. (c) Five.
 :::
 
 ::: solution exr:qdr-romberg-exp
-(a) Column 1: $1.7539311 + (1.7539311 - 1.8591409)/3 = 1.7188612$, and $1.7272219 + (1.7272219 - 1.7539311)/3 = 1.7183188$. Column 2: $1.7183188 + (1.7183188 - 1.7188612)/15 = 1.7182827$.
+(a) Column 1: $1.7539311 + (1.7539311 - 1.8591409)/3 = 1.7188612$, and $1.7272219 + (1.7272219 - 1.7539311)/3 = 1.7183188$. Column 2: $1.7183188 + (1.7183188 - 1.7188612)/15 = 1.7182827$, from the unrounded entries.
 
-(b) With $e - 1 = 1.7182818$, the last row has the errors $9.0 \times 10^{-3}$, $3.7 \times 10^{-5}$ and $8.6 \times 10^{-7}$. Each column gains about two digits.
+(b) With $e - 1 = 1.7182818$, the last row has the errors $8.9 \times 10^{-3}$, $3.7 \times 10^{-5}$ and $8.6 \times 10^{-7}$. Each column gains about two digits.
 
 (c) The trapezoid rule with 4 panels uses $e^x$ at 0, 0.25, 0.5, 0.75 and 1. The rows above reuse these values, so the table needs five values in all.
 :::
 
 ::: answer exr:qdr-periodic
 (a) The sum $\sum_j \cos(2\pi m j/n)$ is 0 unless $n$ divides $m$, and then it is $n$. (b) Only the terms with $m = n, 2n, \dots$ contribute an error. (c) $4\pi I_4(1) = 0.03440$ and $4\pi I_8(1) = 1.252 \times 10^{-6}$, as in the table.
+:::
+
+::: hint exr:qdr-periodic
+In (a), write $\cos(2\pi m j/n)$ as the real part of $e^{2\pi i m j/n}$ and sum the geometric series. In (b), apply the rule to each term of the series, and use (a) for each.
 :::
 
 ::: solution exr:qdr-periodic
@@ -130,11 +134,11 @@ Divide the third equation by the second: $t_1^2 = \tfrac35$. Then $w_1 = \tfrac1
 :::
 
 ::: answer exr:qdr-gauss-exp
-(a) 1.7178964, with the error $-3.86 \times 10^{-4}$. (b) The bounds are $-2.3 \times 10^{-4}$ and $-6.3 \times 10^{-4}$. (c) Gauss: Simpson's error is $+5.79 \times 10^{-4}$.
+(a) 1.7178964, with the error $-3.85 \times 10^{-4}$. (b) The bounds are $-2.3 \times 10^{-4}$ and $-6.3 \times 10^{-4}$. (c) Gauss: Simpson's error is $+5.79 \times 10^{-4}$.
 :::
 
 ::: solution exr:qdr-gauss-exp
-(a) The nodes are $\tfrac12 \pm \tfrac12/\sqrt3$, that is 0.211325 and 0.788675, with the weights $\tfrac12$. The rule gives $\tfrac12(e^{0.211325} + e^{0.788675}) = 1.7178964$. With $e - 1 = 1.7182818$ the error is $-3.86 \times 10^{-4}$.
+(a) The nodes are $\tfrac12 \pm \tfrac12/\sqrt3$, that is 0.211325 and 0.788675, with the weights $\tfrac12$. The rule gives $\tfrac12(e^{0.211325} + e^{0.788675}) = 1.7178964$. With $e - 1 = 1.7182818$ the error is $-3.85 \times 10^{-4}$.
 
 (b) With $n = 2$ and $b - a = 1$, @eq:qdr-gauss-error gives $-\tfrac{16}{5 \times 24^3} e^\xi = -2.31 \times 10^{-4}\, e^\xi$. For $\xi$ in $[0, 1]$ the error lies between $-2.31 \times 10^{-4}$ and $-6.29 \times 10^{-4}$. The true error is inside.
 
@@ -181,6 +185,10 @@ Divide the third equation by the second: $t_1^2 = \tfrac35$. Then $w_1 = \tfrac1
 
 ::: answer exr:qdr-noise-density
 (a) $\sigma_v = \sigma_1\sqrt{t}$ and $\sigma_x = \sigma_1\sqrt{t^3/3}$. (b) $\sigma_1 = 0.00314$ m/s$^{3/2}$. (c) More readings at the same sensor give the same position noise.
+:::
+
+::: hint exr:qdr-noise-density
+Put $\sigma = \sigma_1/\sqrt{\Delta t}$ into both formulas, and see where $\Delta t$ goes. For (b), the phone reads every 0.01 s.
 :::
 
 ::: solution exr:qdr-noise-density

@@ -1,12 +1,12 @@
 ---
-title: "Thí nghiệm: chiếc điện thoại đã đi bao xa?"
+title: "Thực hành: chiếc điện thoại đã đi bao xa?"
 source: content/F5-computational-physics/05-integration/06-qdr-phone-lab.md
 source_hash: "8620952f"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong bài thí nghiệm ở @sec:drv-phone-lab, một ngón tay đẩy chiếc điện thoại trên mặt bàn, và gia tốc kế của nó ghi lại cú đẩy, quá trình trượt và lúc dừng. Bài đó tìm tốc độ lúc bắt đầu trượt từ lực ma sát. Nó không cho biết điện thoại đã đi bao xa trong lúc bị đẩy. Bài thí nghiệm này lấy tích phân toàn bộ bản ghi hai lần. Nó trả lời câu hỏi của chương: chiếc điện thoại đã đi bao xa, chỉ theo gia tốc kế của chính nó?
+Trong bài thực hành ở @sec:drv-phone-lab, một ngón tay đẩy chiếc điện thoại trên mặt bàn, và gia tốc kế của nó ghi lại cú đẩy, quá trình trượt và lúc dừng. Bài đó tìm tốc độ lúc bắt đầu trượt từ lực ma sát. Nó không cho biết điện thoại đã đi bao xa trong lúc bị đẩy. Bài thực hành này lấy tích phân toàn bộ bản ghi hai lần. Nó trả lời câu hỏi của chương: chiếc điện thoại đã đi bao xa, chỉ theo gia tốc kế của chính nó?
 
 ::: lab lab:qdr-phone-push (Quãng đường của một chiếc điện thoại bị đẩy) {kind=home kit=phone}
 *Mục tiêu.* Tìm quãng đường mà chiếc điện thoại đi được trong và sau một cú đẩy, từ bản ghi gia tốc của chính nó, kèm theo độ bất định. So sánh với quãng đường đo bằng thước.
@@ -15,7 +15,7 @@ Trong bài thí nghiệm ở @sec:drv-phone-lab, một ngón tay đẩy chiếc 
 
 *Các bước.*
 
-1. Ghi một cú đẩy như trong bài thí nghiệm ở @sec:drv-phone-lab, hoặc dùng bản ghi của bạn từ bài đó. Giữ điện thoại đứng yên ít nhất hai giây trước cú đẩy và sau khi dừng. Đo khoảng cách từ vạch xuất phát tới chỗ dừng bằng thước.
+1. Ghi một cú đẩy như trong bài thực hành ở @sec:drv-phone-lab, hoặc dùng bản ghi của bạn từ bài đó. Giữ điện thoại đứng yên ít nhất hai giây trước cú đẩy và sau khi dừng. Đo khoảng cách từ vạch xuất phát tới chỗ dừng bằng thước.
 2. Tìm các số đọc lúc đứng yên trước cú đẩy và sau khi dừng. Giá trị trung bình của chúng là độ lệch nền, còn độ lệch chuẩn của chúng là nhiễu. Chia nhiễu cho căn bậc hai của số lượng các số đọc đó để được độ bất định của độ lệch nền.
 3. Trừ độ lệch nền khỏi mọi số đọc.
 4. Lấy số đọc đứng yên cuối cùng trước cú đẩy và số đọc đứng yên đầu tiên sau khi dừng. Giữa hai số đọc đó, lấy tích phân các số đọc một lần theo @eq:qdr-running để được vận tốc, rồi thêm một lần nữa để được vị trí.
@@ -117,6 +117,6 @@ Vậy gia tốc kế cho $x = 0{,}3627 \pm 0{,}0013$ m, còn thước cho $0{,}3
 
 Vận tốc ở cuối khoảng phải bằng 0. Nó là 0,0022 m/s. Theo @eq:qdr-noise-v, nhiễu cho $\sigma\sqrt{\Delta t\,T} = 0{,}0027$ m/s, còn độ lệch nền còn dư cho $u(\hat b)\,T = 0{,}0013$ m/s. Gộp lại là 0,0030 m/s, nên 0,0022 m/s nằm trong phạm vi một độ bất định chuẩn.
 
-Bài thí nghiệm ở @sec:drv-phone-lab tìm được tốc độ $1{,}140 \pm 0{,}010$ m/s tại 1,16 s, từ lực ma sát. Tích phân cho 1,138 m/s tại đó, nằm trong khoảng ấy. Bài đó cũng tìm được rằng điện thoại đi được $0{,}098 \pm 0{,}005$ m trước 1,16 s, bằng hiệu giữa số đo bằng thước và quãng trượt. Tích phân cho 0,095 m tới 1,16 s, nằm trong độ bất định đó. Hai bài thí nghiệm dùng cùng một bản ghi theo những cách khác nhau, và chúng phù hợp với nhau.
+Bài thực hành ở @sec:drv-phone-lab tìm được tốc độ $1{,}140 \pm 0{,}010$ m/s tại 1,16 s, từ lực ma sát. Tích phân cho 1,138 m/s tại đó, nằm trong khoảng ấy. Bài đó cũng tìm được rằng điện thoại đi được $0{,}098 \pm 0{,}005$ m trước 1,16 s, bằng hiệu giữa số đo bằng thước và quãng trượt. Tích phân cho 0,095 m tới 1,16 s, nằm trong độ bất định đó. Hai bài thực hành dùng cùng một bản ghi theo những cách khác nhau, và chúng phù hợp với nhau.
 
 Bản ghi của bạn sẽ khác. Một độ nghiêng 1° thêm $g\sin 1° = 0{,}17$ m/s² dọc theo mặt dốc, gấp mười lần độ lệch nền ở đây. Hãy đo độ lệch nền khi điện thoại đứng yên đúng ở chỗ của nó trên mặt bàn. Một cảm biến lọc các số đọc sẽ trải lúc dừng ra trên vài số đọc, điều này ít gây hại cho tích phân hơn cho đạo hàm. Nếu vận tốc ở cuối khác xa 0, trước tiên hãy tìm xem độ lệch nền có thay đổi trong lúc đo không.

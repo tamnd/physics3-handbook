@@ -1,13 +1,13 @@
 ---
 title: Tích phân
 source: content/F5-computational-physics/05-integration/index.md
-source_hash: "41f2ec3c"
+source_hash: "ed4ed361"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: figure fig:qdr-opening {fig=f5-05-opening width=1}
-Số đo mô phỏng của một gia tốc kế nằm yên trong một giờ, cứ 0,01 s đọc một lần, được lấy tích phân hai lần. (a) Sai số vị trí khi độ lệch nền 0,0163 m/s² vẫn còn trong các số đo. Đường cong thấp hơn giữ lại phần dư 0,0017 m/s² sau khi đã trừ độ lệch nền. Các đường cong là $b t^2/2$. (b) Sai số vị trí chỉ do sai số ngẫu nhiên 0,0314 m/s² gây ra, trong một lần chạy mô phỏng, cùng với dải một độ lệch chuẩn $\pm\sigma\sqrt{\Delta t\, t^3/3}$.
+Số đọc mô phỏng của một gia tốc kế nằm yên trong một giờ, cứ 0,01 s đọc một lần, được lấy tích phân hai lần. (a) Sai số vị trí khi độ lệch nền 0,0163 m/s² vẫn còn trong các số đọc. Đường cong thấp hơn giữ lại phần dư 0,0017 m/s² sau khi đã trừ độ lệch nền. Các đường cong là $b t^2/2$. (b) Sai số vị trí chỉ do sai số ngẫu nhiên 0,0314 m/s² gây ra, trong một lần chạy mô phỏng, cùng với dải một độ lệch chuẩn $\pm\sigma\sqrt{\Delta t\, t^3/3}$.
 :::
 
 Một tàu ngầm dưới lớp băng vùng cực không nhìn thấy sao, và tín hiệu vô tuyến của vệ tinh không tới được nó. Nó vẫn phải biết mình đang ở đâu. Một *hệ dẫn đường quán tính* cho nó biết điều đó mà không cần tín hiệu nào từ bên ngoài. Ba gia tốc kế đo gia tốc theo ba trục, và các con quay giữ cho biết hướng của ba trục ấy. Một máy tính lấy tích phân mỗi gia tốc một lần để được vận tốc, rồi thêm một lần nữa để được vị trí.
@@ -20,9 +20,9 @@ Phần thứ hai là sai số của số liệu, và nó quan trọng hơn. Khi 
 
 $$ \frac{b t^2}{2} = \frac{0.0163\ \mathrm{m/s^2} \times (3600\ \mathrm{s})^2}{2} = 105.6\ \mathrm{km}. $$
 
-@fig:qdr-opening (a) cho thấy độ trôi này trong một lần chạy mô phỏng. Trừ đi độ lệch nền đo được lúc nằm yên, phần dư 0,0017 m/s² vẫn làm vị trí trôi 11 km trong một giờ. Sai số ngẫu nhiên của các số đo gây hại ít hơn nhiều: khoảng 390 m sau một giờ (@fig:qdr-opening b). Một hệ dẫn đường quán tính phải giữ sai số dưới 1 km trong một giờ thì cần độ lệch nền nhỏ hơn $2 \times 1000/3600^2 = 1{,}5 \times 10^{-4}$ m/s². Đó là 16 phần triệu của $g$.
+@fig:qdr-opening (a) cho thấy độ trôi này trong một lần chạy mô phỏng. Trừ đi độ lệch nền đo được lúc nằm yên, phần dư 0,0017 m/s² vẫn làm vị trí trôi 11 km trong một giờ. Sai số ngẫu nhiên của các số đọc gây hại ít hơn nhiều: khoảng 390 m sau một giờ (@fig:qdr-opening b). Một hệ dẫn đường quán tính phải giữ sai số dưới 1 km trong một giờ thì cần độ lệch nền nhỏ hơn $2 \times 1000/3600^2 = 1{,}5 \times 10^{-4}$ m/s². Đó là 16 phần triệu của $g$.
 
-Chương này xây dựng các công cụ theo thứ tự. @sec:qdr-trapezoid đưa ra sai số của quy tắc hình thang và quy tắc Simpson, và ước lượng sai số từ hai bước. @sec:qdr-romberg lần lượt khử các số hạng sai số đứng đầu trong bảng Romberg, và giải thích vì sao các hàm tuần hoàn không cần sự giúp đỡ ấy. @sec:qdr-gauss đặt các điểm của quy tắc vào những chỗ có lợi nhất. @sec:qdr-singular xử lí các hàm dưới dấu tích phân trở nên vô hạn và các khoảng không có điểm cuối, với chu kì của con lắc và định luật Stefan-Boltzmann. @sec:qdr-twice lấy tích phân hai lần các gia tốc đo được và theo dõi độ lệch nền và nhiễu đi vào vị trí. Bài thực hành ở @sec:qdr-phone-lab tìm xem chiếc điện thoại đã trượt bao xa.
+Chương này xây dựng các công cụ theo thứ tự. @sec:qdr-trapezoid đưa ra sai số của quy tắc hình thang và quy tắc Simpson, và ước lượng sai số từ hai bước. @sec:qdr-romberg lần lượt khử các số hạng sai số đứng đầu trong bảng Romberg, và giải thích vì sao các hàm tuần hoàn không cần sự giúp đỡ ấy. @sec:qdr-gauss đặt các điểm của quy tắc vào những chỗ có lợi nhất. @sec:qdr-singular xử lí các hàm dưới dấu tích phân trở nên vô hạn và các khoảng không có điểm cuối, với chu kì của con lắc và định luật Stefan-Boltzmann. @sec:qdr-twice lấy tích phân hai lần các gia tốc đo được và theo dõi độ lệch nền và nhiễu đi vào vị trí. Bài thực hành ở @sec:qdr-phone-lab tìm xem chiếc điện thoại đã đi bao xa.
 
 ## Mục tiêu
 
@@ -44,7 +44,7 @@ Chương này dùng tích phân xác định như giới hạn của các tổng
 1. Tính chính xác $\int_0^\pi \sin x\,\mathrm{d}x$.
 2. Viết quy tắc hình thang cho $\int_a^b f\,\mathrm{d}x$ với $n$ khoảng có độ rộng $h$.
 3. Một phương pháp có sai số $c h^2$. Nó cho 0,53960 với bước $h$ và 0,54020 với bước $h/2$. Hãy cho giá trị ngoại suy.
-4. Các số đo có sai số độc lập với độ lệch chuẩn $\sigma$. Độ lệch chuẩn của tổng $N$ sai số như thế là bao nhiêu?
+4. Các số đọc có sai số độc lập với độ lệch chuẩn $\sigma$. Độ lệch chuẩn của tổng $N$ sai số như thế là bao nhiêu?
 :::
 
 ## Dự đoán
