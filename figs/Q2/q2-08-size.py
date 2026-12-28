@@ -6,9 +6,10 @@ from phb.figlib import physics as ph
 
 LOW, TOP, END = -4.2, 4.2, 4.0
 LAWS = ((lambda b: 1 / b ** 2, "series2"), (lambda b: -2 / b, "series1"), (lambda b: 1 / b ** 2 - 2 / b, "ink"))
-ALT = ("Three curves against the size b from 0 to 4. The kinetic energy, brown, comes down steeply from the top and creeps to zero. The "
-       "potential energy, blue, comes up from below and creeps to zero more slowly. Their sum, black, falls from the top, crosses zero at one half, has its "
-       "lowest place at 1 with the energy minus 1, marked by a dot, and rises slowly towards zero.")
+ALT = ("Three curves against the size b from 0 to 4. The kinetic energy, brown, comes down steeply from the top and "
+       "creeps to zero. The potential energy, blue, comes up from below and creeps to zero more slowly. Their sum, "
+       "black, falls from the top, crosses zero at one half, has its lowest place at 1 with the energy minus 1, marked"
+       " by a dot, and rises slowly towards zero.")
 assert LAWS[2][0](0.5) == 0 and LAWS[2][0](1) == -1 and LAWS[2][0](2) == -0.75
 
 
