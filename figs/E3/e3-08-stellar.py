@@ -3,8 +3,10 @@
 (a) The layout, seen from the side. The parallel light of the star comes down from above onto the outer mirrors M1
 and M4, at 45 degrees on the steel beam across the top of the telescope, a distance d apart. They send it along the
 beam to the inner mirrors M2 and M3, also at 45 degrees, which send both beams down into the tube. The telescope is
-drawn as a lens that brings the two beams together in its focus, where a strip of grey shows the fringes. (The
-100-inch telescope at Mount Wilson is a reflector; a lens keeps the sketch simple.)
+the 100-inch reflector at Mount Wilson, drawn by its concave primary mirror at the bottom of the tube, a parabola of
+focal length 1.25 (in the units of the sketch). It reflects the two beams back up and brings them together in its
+focus, where a strip of grey shows the fringes. The further small mirrors that take the light out to the eyepiece
+are left out.
 
 (b) The visibility against the spacing d of the outer mirrors, from 0 to 4.5 m, for a uniform disc,
 V = |2 J1(u) / u| with u = pi d theta_s / lambda (eq:coh-disc), at lambda = 575 nm. The angular diameter is taken as
@@ -62,19 +64,21 @@ assert abs(THETA / 2.28e-7 - 1) < 0.005 and round(DZ, 2) == 3.07
 assert round(1.22 * LAM / 2.28e-7, 3) == 3.077
 
 # ---------------------------------------------------------------------------------------------- (a) the layout
-XO, XI = 1.8, 0.38          # the outer and inner mirrors, at x = -+XO and -+XI on the line y = 0
+XO, XI = 1.8, 0.45          # the outer and inner mirrors, at x = -+XO and -+XI on the line y = 0
 HM = 0.2                    # half the length of a mirror
 YTOP = 1.35                 # where the starlight is drawn from
 TW = 0.75                   # half the width of the tube
-YL, YF, YB = -1.25, -2.45, -2.8     # the lens, the focus and the bottom of the tube
+YP, FM, YB = -2.55, 1.25, -2.75    # the vertex of the primary mirror, its focal length, the bottom of the tube
+YF = YP + FM                        # the focus
+HMP = 0.65                          # half the width of the primary mirror
 NFR = 60                    # the slices of the strip of fringes
 
 ALT = ("Two panels. (a) A side view, not to scale, of Michelson's stellar interferometer. Parallel light from a star "
        "comes down from above onto two outer mirrors, M1 on the left and M4 on the right, a distance d apart at the "
        "two ends of a horizontal steel beam. They are tilted at 45 degrees and send the light inward along the beam to "
        "two inner mirrors, M2 and M3, near the middle, which send both beams down into the tube of a telescope below "
-       "the beam. A lens in the tube brings the two beams together in its focus, where a small strip of light and "
-       "dark bands shows the fringes. (b) A graph of the visibility of the fringes, from 0 to 1, against the spacing "
+       "the beam. A concave mirror at the bottom of the tube reflects the two beams back up and brings them together "
+       "in its focus, where a small strip of light and dark bands shows the fringes. (b) A graph of the visibility of the fringes, from 0 to 1, against the spacing "
        "d of the outer mirrors, from 0 to 4.5 metres, for a uniform disc with the angular diameter of Betelgeuse at "
        "575 nanometres. The curve starts at 1, falls to zero at 3.07 metres, marked by a dot and a dotted line, and "
        "rises to a small lobe beyond.")
@@ -95,26 +99,29 @@ def stellar(a, b):
     a.polygon(beam, color="ink", width=style.CTRL, fill="muted!35")
     tube = [(-TW, -0.28), (-TW, YB), (TW, YB), (TW, -0.28)]
     a.path(tube, color="ink", width=1.2)
-    # the lens
-    th = np.linspace(-1, 1, 41)
-    top = [(TW * 0.85 * t, YL + 0.1 * (1 - t * t)) for t in th]
-    bot = [(TW * 0.85 * t, YL - 0.1 * (1 - t * t)) for t in th[::-1]]
-    a.polygon(top + bot, color="ink", width=style.CTRL, fill="muted!25")
+    # the concave primary mirror, y = YP + x^2 / (4 FM)
+    xm = np.linspace(-HMP, HMP, 41)
+    face = [(x, YP + x * x / (4 * FM)) for x in xm]
+    a.polygon(face + [(HMP, YP - 0.1), (-HMP, YP - 0.1)], color=None, fill="muted!45")
+    a.path(face, color="ink", width=2.0)
+    ym = YP + XI * XI / (4 * FM)
     for s in (-1, 1):
         ray(a, (s * XO, YTOP), (s * XO, 0.0), at=0.45)
         ray(a, (s * XO, 0.0), (s * XI, 0.0), at=0.5)
-        ray(a, (s * XI, 0.0), (s * XI, YL), at=0.55)
-        ray(a, (s * XI, YL), (0.0, YF), at=0.55)
+        ray(a, (s * XI, 0.0), (s * XI, ym), at=0.55)
+        ray(a, (s * XI, ym), (0.0, YF), at=0.45)
         mirror(a, (s * XO, 0.0), s)
         mirror(a, (s * XI, 0.0), s)
     # the fringes in the focus
-    xs = np.linspace(-0.4, 0.4, NFR + 1)
+    xs = np.linspace(-0.28, 0.28, NFR + 1)
     for x0, x1 in zip(xs[:-1], xs[1:]):
-        v = math.cos(math.pi * 0.5 * (x0 + x1) / 0.16) ** 2
-        a.path([(x0, YF - 0.12), (x1 + 0.003, YF - 0.12), (x1 + 0.003, YF), (x0, YF)], color=None, fill=grey(v),
-               closed=True)
-    a.polygon([(-0.4, YF - 0.12), (0.4, YF - 0.12), (0.4, YF), (-0.4, YF)], color="ink", width=style.CONSTR)
-    a.text((0.0, YB), "fringes", pos="below", gap=3)
+        v = math.cos(math.pi * 0.5 * (x0 + x1) / 0.08) ** 2
+        a.path([(x0, YF - 0.06), (x1 + 0.003, YF - 0.06), (x1 + 0.003, YF + 0.06), (x0, YF + 0.06)], color=None,
+               fill=grey(v), closed=True)
+    a.polygon([(-0.28, YF - 0.06), (0.28, YF - 0.06), (0.28, YF + 0.06), (-0.28, YF + 0.06)], color="ink",
+              width=style.CONSTR)
+    a.text((0.0, YF + 0.06), "fringes", pos="above", gap=3)
+    a.text((0.0, YB), "concave mirror", pos="below", gap=3)
     a.text((TW, -1.9), "telescope", pos="right", gap=4)
     a.text((XO - 0.2, -0.28), "steel beam", pos="below", gap=3)
     a.text((0.0, YTOP), "starlight", pos="above", gap=3)

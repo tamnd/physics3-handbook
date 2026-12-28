@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-09-opening.py in Vietnamese.
+'reflected': 'phản xạ'
+'in': 'vào'
+'out': 'ra'
+'mirror': 'gương'
+'not to scale': 'không theo tỉ lệ'
+'(a)~an interference filter for 532 nm': '(a)~kính lọc giao thoa cho 532 nm'
+'(b)~one arm of LIGO': '(b)~một nhánh của LIGO'
+'Two panels. (a) A graph of the transmission of an interference filter, from 0 to 1, against the wavelength from 400 to 700 nanometres. Below about 445 nanometres and above about 655 nanometres the curve swings up and down near 1. Between them it lies close to 0, the colours that the filter reflects, except for one narrow spike at 532 nanometres that reaches 0.96. An inset enlarges the spike: a smooth peak whose width at half height is marked, 0.74 nanometres. (b) A sketch, not to scale, of one arm of LIGO: two mirrors 4 kilometres apart. Light enters through the left mirror, runs back and forth between the two mirrors as a zigzag, and at last leaves back through the left mirror.': 'Hai hình. (a) Đồ thị độ truyền qua của kính lọc giao thoa, từ 0 đến 1, theo bước sóng từ 400 đến 700 nanômét. Dưới khoảng 445 nanômét và trên khoảng 655 nanômét, đường cong dao động lên xuống gần 1. Giữa hai khoảng đó, nó nằm sát 0, đó là các màu mà kính lọc phản xạ, trừ một đỉnh hẹp ở 532 nanômét cao tới 0,96. Một hình nhỏ phóng to đỉnh này: một đỉnh trơn, độ rộng ở nửa chiều cao được đánh dấu, 0,74 nanômét. (b) Hình phác, không theo tỉ lệ, một nhánh của LIGO: hai gương cách nhau 4 kilômét. Ánh sáng đi vào qua gương bên trái, chạy đi chạy lại giữa hai gương thành đường zigzag, và cuối cùng đi ra lại qua gương bên trái.'

@@ -1,0 +1,99 @@
+# F4, chapter 11, fig:grn-tents. Up to three bags on the cord of the chapter, 1.20 m long with the tension 6.0 N. Each
+# bag pulls the cord down by its own tent, m g x_<(L - x_>)/(FT L), and the cord is the sum of the tents. The reader
+# sets the place and the mass of each bag. At the start, 50 g at 30 cm and at 80 cm and an empty third bag, it is
+# panel (b) of the still picture figs/F4/f4-11-tents.py, on the cord of fig:grn-opening.
+inputs:
+  - key: x1
+    label:
+      en: "Bag 1 at <var>x</var> (cm)"
+      vi: "Túi 1 ở <var>x</var> (cm)"
+    min: 5
+    max: 115
+    step: 1
+    start: 30
+  - key: m1
+    label:
+      en: "Mass of bag 1 (g)"
+      vi: "Khối lượng túi 1 (g)"
+    min: 0
+    max: 100
+    step: 5
+    start: 50
+  - key: x2
+    label:
+      en: "Bag 2 at <var>x</var> (cm)"
+      vi: "Túi 2 ở <var>x</var> (cm)"
+    min: 5
+    max: 115
+    step: 1
+    start: 80
+  - key: m2
+    label:
+      en: "Mass of bag 2 (g)"
+      vi: "Khối lượng túi 2 (g)"
+    min: 0
+    max: 100
+    step: 5
+    start: 50
+  - key: x3
+    label:
+      en: "Bag 3 at <var>x</var> (cm)"
+      vi: "Túi 3 ở <var>x</var> (cm)"
+    min: 5
+    max: 115
+    step: 1
+    start: 60
+  - key: m3
+    label:
+      en: "Mass of bag 3 (g)"
+      vi: "Khối lượng túi 3 (g)"
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+readout:
+  - key: d1
+    label:
+      en: "dip at bag 1"
+      vi: "độ võng ở túi 1"
+    unit: "mm"
+    digits: 1
+  - key: d2
+    label:
+      en: "dip at bag 2"
+      vi: "độ võng ở túi 2"
+    unit: "mm"
+    digits: 1
+  - key: d3
+    label:
+      en: "dip at bag 3"
+      vi: "độ võng ở túi 3"
+    unit: "mm"
+    digits: 1
+  - key: deep
+    label:
+      en: "deepest dip"
+      vi: "độ võng lớn nhất"
+    unit: "mm"
+    digits: 1
+say:
+  none:
+    en: "Computed from the tents. With no weight on it the cord is straight. Give a bag some mass."
+    vi: "Tính từ các hình lều. Không có vật nặng nào thì dây thẳng. Hãy cho một túi có khối lượng."
+  one:
+    en: "Computed from the tents. One bag makes one tent: two straight pieces that meet under it, {deep} mm down."
+    vi: "Tính từ các hình lều. Một túi tạo một hình lều: hai đoạn thẳng gặp nhau dưới túi, võng {deep} mm."
+  many:
+    en: "Computed from the tents. Each bag pulls the cord down by its own tent, whatever the others do, and the cord is the sum: straight between the bags, {deep} mm down at its deepest."
+    vi: "Tính từ các hình lều. Mỗi túi kéo dây xuống theo hình lều của riêng nó, bất kể các túi khác ra sao, và sợi dây là tổng: thẳng giữa các túi, chỗ sâu nhất võng {deep} mm."
+# The start is fig:grn-opening (b): 26.6 mm under the bag at 30 cm and 30.0 mm under the bag at 80 cm. One bag of
+# 100 g at the middle: 0.981 x 0.6 x 0.6/(1.2 x 6.0) = 49.05 mm, as in chk:grn-string.
+checks:
+  - in: {x1: 30, m1: 50, x2: 80, m2: 50, x3: 60, m3: 0}
+    out: {d1: 26.56875, d2: 29.975, d3: 28.6125, deep: 29.975, say: many}
+  - in: {x1: 30, m1: 0, x2: 80, m2: 0, x3: 60, m3: 0}
+    out: {d1: 0, d2: 0, d3: 0, deep: 0, say: none}
+  - in: {x1: 60, m1: 100, x2: 80, m2: 0, x3: 30, m3: 0}
+    out: {d1: 49.05, d2: 32.7, d3: 24.525, deep: 49.05, say: one}
+  - in: {x1: 30, m1: 50, x2: 60, m2: 50, x3: 90, m3: 100}
+    out: {d1: 42.91875, d2: 61.3125, d3: 55.18125, deep: 61.3125, say: many}

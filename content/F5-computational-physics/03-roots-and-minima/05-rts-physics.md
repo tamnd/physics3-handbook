@@ -120,7 +120,7 @@ $$ \xi \tan \xi = \sqrt{z_0^2 - \xi^2}, \qquad -\xi \cot \xi = \sqrt{z_0^2 - \xi
 The first equation gives the even states and the second the odd ones. @fig:rts-well draws the three sides of @eq:rts-well. The levels are where the circle of radius $z_0$ meets the branches of $\xi\tan\xi$ and $-\xi\cot\xi$.
 
 ::: figure fig:rts-well {fig=f5-03-well width=1}
-The levels of a finite well of strength $z_0 = 3.6226$, for an electron in a well 1.00 nm wide and 2.00 eV deep. The circle is $\eta = \sqrt{z_0^2 - \xi^2}$. Accent curves: $\xi\tan\xi$, for the even states. Ink dashed curve: $-\xi\cot\xi$, for the odd state. The dotted lines at $\pi/2$, $\pi$ and $3\pi/2$ mark the poles of $\tan$ and $\cot$. The dots are the three levels, at $\xi = 1.2257$, $2.4127$ and $3.4508$.
+The levels of a finite well of strength $z_0 = 3.6226$, for an electron in a well 1.00 nm wide and 2.00 eV deep. The circle is $\eta = \sqrt{z_0^2 - \xi^2}$; it looks flat because the two axes have different scales. Accent curves: $\xi\tan\xi$, for the even states. Ink dashed curve: $-\xi\cot\xi$, for the odd state. The dotted lines at $\pi/2$, $\pi$ and $3\pi/2$ mark the poles of $\tan$ and $\cot$. The dots are the three levels, at $\xi = 1.2257$, $2.4127$ and $3.4508$.
 :::
 
 The poles are a trap. At $\xi = \pi/2$ the function $\xi\tan\xi - \eta$ jumps from $+\infty$ to $-\infty$. A bracket across the pole has a change of sign, and bisection converges to the pole, as it did for $1/x$ in @sec:rts-bisection. So take the poles out first. Multiply the even condition by $\cos\xi$ and the odd one by $-\sin\xi$:

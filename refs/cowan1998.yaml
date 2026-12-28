@@ -1,0 +1,10 @@
+key: cowan1998
+type: book
+authors: [Glen Cowan]
+title: Statistical Data Analysis
+publisher: Clarendon Press
+address: Oxford
+year: 1998
+isbn: 978-0-19-850156-5
+open: false
+note: A text of statistics for physicists, from probability and the common distributions to the Monte Carlo method, tests, maximum likelihood, least squares and unfolding. F6 cites it from Chapter 1 on; its Chapter 2 treats the binomial and Poisson distributions.

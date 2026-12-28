@@ -57,7 +57,7 @@ func HangAngle(m, l, mm, d float64) (float64, int, error) {
 }
 ```
 
-If the pulley were far away, $s/d$ would tend to 1 and @eq:rts-hang would become $\tan\theta = M/m$, the rule of a horizontal pull. With the pulley 0.8 m away the second string rises toward P, and the angle is larger.
+If the pulley were far away, $s/d$ would tend to 1 and @eq:rts-hang would become $\tan\theta = M/m$, the rule of a horizontal pull. With the pulley 0.8 m away two things change. The second string rises toward P and carries part of the weight. And $s$ differs from $d$. For a small pull $s > d$, and the angle is a little smaller than the rule gives. Once $\sin\theta > l/(2d)$, here above 18.2°, $s < d$ and the angle is larger.
 
 ## Prediction and readings
 
@@ -97,7 +97,7 @@ func ExampleHangAngle() {
 The readings in the last column are simulated. `TestLabReadings` adds a normal error with a standard deviation of 1° to each predicted angle and rounds to 0.5°. Its generator has a fixed seed, so the readings are the same at every run. They stand in for the readings of step 3 until you make your own.
 
 ::: figure fig:rts-hang {fig=f5-03-hang width=1}
-The hanging weight. (a) The weight $m$ hangs from O on a string of length $l$. The weight $M$ pulls it over the pulley P, a distance $d$ from O at the same height. $\theta$ is the angle of the first string from the vertical. (b) The angle against the pulling weight $M$, for $m = 200$ g, $l = 0.500$ m and $d = 0.800$ m. Accent curve: the root of @eq:rts-hang. Dashed curve: $\tan\theta = M/m$, a horizontal pull. Hollow dots with bars of $\pm 1°$: simulated readings, the predicted angle with a random error added by the program.
+The hanging weight. (a) The weight $m$ hangs from O on a string of length $l$. The weight $M$ pulls it over the pulley P, a distance $d$ from O at the same height. $\theta$ is the angle of the first string from the vertical. (b) The angle against the pulling weight $M$, for $m = 200$ g, $l = 0.500$ m and $d = 0.800$ m. Accent curve: the root of @eq:rts-hang. Dashed curve: $\tan\theta = M/m$, a horizontal pull. Hollow dots: simulated readings, the predicted angle with a random error added by the program. The reading error of 1° is smaller than the dots.
 :::
 
 The readings differ from the roots by 0.60°, $-0.13$°, 1.32°, 1.31° and $-0.91$°. The root mean square of the differences is 0.97°, close to the 1° of the reading error. The rule $\tan\theta = M/m$ misses the readings by up to 18.0°, far outside that error (@fig:rts-hang (b)).

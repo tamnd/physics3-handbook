@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/03-roots-and-minima/summary.md
-source_hash: "b87355c2"
+source_hash: "261aad70"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,10 +21,10 @@ reviewed_by: ""
 - Một cực tiểu được chặn bởi ba điểm $a < c < b$ với $f(c)$ nhỏ hơn $f(a)$ và $f(b)$. Lát cắt vàng đặt hai điểm bên trong tại các phần $1 - r$ và $r$ của khoảng chứa, với $r = 1/\varphi = 0{,}618034$ theo @eq:rts-golden. Mỗi lần tính giữ lại phần $0{,}618$ của khoảng chứa.
 - Gần một cực tiểu, $f$ thay đổi theo bình phương khoảng cách. Một phép tìm kiếm so sánh các giá trị chỉ tìm được vị trí tới cỡ $\sqrt{\epsilon_\mathrm{m}\lvert f \rvert/f''}$, tám chữ số chứ không phải mười sáu. Trên thế Lennard-Jones @eq:rts-lj, lát cắt vàng dừng ở sai số $1{,}39 \times 10^{-9}$ của @eq:rts-min-floor.
 - Phương pháp Newton trên $f'$, @eq:rts-newton-min, tìm vị trí cực tiểu với đủ độ chính xác khi $f''(x_\mathrm{m}) > 0$: bảy bước từ $r = 1$ tới được $r_\mathrm{m} = 2^{1/6}$ với sai số $2{,}2 \times 10^{-16}$. Nó tìm bất kì nghiệm nào của $f'$, nên cần một điểm xuất phát tại đó $f'' > 0$. Từ $r = 1{,}3$, bên kia điểm uốn, nó chạy ra xa.
-- Hằng số Wien đến từ nghiệm $x = 4{,}965114231744277$ của @eq:rts-wien, đỉnh của định luật Planck @eq:rts-planck. Với $h$, $c$ và $k$ được SI cố định, $b = hc/(xk) = 2{,}8977719552 \times 10^{-3}$ m K là giá trị chính xác. Phép lặp điểm bất động $x \leftarrow g(x)$ hội tụ gần một nghiệm khi $\lvert g'(x) \rvert < 1$, hội tụ tuyến tính với hệ số $\lvert g'(x) \rvert$, ở đây là $0{,}0349$.
+- Hằng số Wien đến từ nghiệm $x = 4{,}965114231744277$ của @eq:rts-wien, đỉnh của định luật Planck @eq:rts-planck. Với $h$, $c$ và $k$ được SI cố định, $b = hc/(xk) = 2{,}8977719552 \times 10^{-3}$ m K, không kèm độ bất định. Phép lặp điểm bất động $x \leftarrow g(x)$ hội tụ gần một nghiệm khi $\lvert g'(x) \rvert < 1$, hội tụ tuyến tính với hệ số $\lvert g'(x) \rvert$, ở đây là $0{,}0349$.
 - Điểm L1 của hệ Mặt Trời và Trái Đất là nghiệm của điều kiện cân bằng @eq:rts-l1 trong hệ quy chiếu quay. Ước lượng Hill @eq:rts-hill cho khoảng chứa nghiệm, và `Safe` cho khoảng cách 1 497 621 km tính từ Trái Đất, gần hơn ước lượng $0{,}34$ phần trăm.
 - Các mức năng lượng của một giếng thế hữu hạn là nghiệm của @eq:rts-well. Nhân với $\cos\xi$ hoặc $-\sin\xi$ sẽ khử các cực điểm, @eq:rts-well-smooth, và đặt một mức vào mỗi phần tư chu kì nằm dưới $z_0$, nên giếng có $\lceil 2z_0/\pi \rceil$ mức. Một giếng rộng $1{,}00$ nm và sâu $2{,}00$ eV có ba mức, thấp hơn các mức của giếng vô hạn từ 39 đến 46 phần trăm.
-- Trong bài thực hành, góc của một vật bị kéo qua ròng rọc là nghiệm của điều kiện cân bằng mômen @eq:rts-hang trong $[0, \pi/2]$. Các số đọc mô phỏng bám theo nghiệm với căn quân phương của độ lệch là $0{,}97°$, còn $\tan\theta = M/m$ lệch tới 18°. Nghiệm dịch chuyển theo một đại lượng đầu vào theo @eq:rts-root-shift, cho độ không đảm bảo $0{,}395°$ của góc dự đoán tại $M = 100$ g. Chỉ có tỉ số $M/m$ xuất hiện, nên một sai số chung của cân triệt tiêu.
+- Trong bài thực hành, góc của một vật bị kéo qua ròng rọc là nghiệm của điều kiện cân bằng mômen @eq:rts-hang trong $[0, \pi/2]$. Các số đọc mô phỏng bám theo nghiệm với căn quân phương của độ lệch là $0{,}97°$, còn $\tan\theta = M/m$ lệch tới 18°. Nghiệm dịch chuyển theo một đại lượng đầu vào theo @eq:rts-root-shift, cho độ bất định $0{,}395°$ của góc dự đoán tại $M = 100$ g. Chỉ có tỉ số $M/m$ xuất hiện, nên một sai số chung của cân triệt tiêu.
 - Phần quan niệm sai sửa bốn ý nghĩ. Đổi dấu chưa chắc đã có nghiệm, và phương pháp Newton chưa chắc hội tụ nhanh. Cực tiểu không tìm được chính xác như nghiệm, và đáp số không có công thức chưa chắc chỉ là ước lượng.
 
 ## Kí hiệu

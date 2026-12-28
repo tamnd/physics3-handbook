@@ -1,0 +1,11 @@
+key: maxwell1864
+type: article
+authors: [J. Clerk Maxwell]
+title: "On the calculation of the equilibrium and stiffness of frames"
+journal: "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science"
+volume: 27
+year: 1864
+pages: "294-299"
+doi: 10.1080/14786446408643668
+open: false
+note: Maxwell's method for the forces in the bars of a frame, with the rule that a load at one joint moves a second joint as much as the same load at the second joint moves the first, now called the reciprocal theorem. F4 Chapter 11 cites it for reciprocity of response.

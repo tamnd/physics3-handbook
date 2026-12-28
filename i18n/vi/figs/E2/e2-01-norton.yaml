@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-01-norton.py in Vietnamese.
+'Three panels. The first is the Thevenin equivalent: an ideal voltage source V Th in series with a resistor R Th, joined to the terminals a and b. The second is the Norton equivalent: an ideal current source I N in parallel with a resistor R N, joined to the same terminals. The third is a graph of the terminal voltage V against the current I: one straight line that falls from V Th on the voltage axis to I N on the current axis.': 'Ba hình. Hình thứ nhất là mạch tương đương Thévenin: một nguồn điện áp lí tưởng V Th mắc nối tiếp với một điện trở R Th, nối ra hai cực a và b. Hình thứ hai là mạch tương đương Norton: một nguồn dòng lí tưởng I N mắc song song với một điện trở R N, nối ra cùng hai cực đó. Hình thứ ba là đồ thị hiệu điện thế giữa hai cực V theo dòng điện I: một đường thẳng duy nhất đi xuống từ V Th trên trục hiệu điện thế đến I N trên trục dòng điện.'
+'(a)~Thévenin': '(a)~dạng Thévenin'
+'(b)~Norton': '(b)~dạng Norton'
+'(c)~the same line': '(c)~cùng một đường'

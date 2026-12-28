@@ -1096,6 +1096,38 @@
     vi: dòng đoản mạch
   home: E2/01-circuits-as-models/03-ckt-thevenin
   prerequisites: [electric-current, internal-resistance]
+- id: nortons-theorem
+  term:
+    en: "Norton's theorem"
+    vi: định lí Norton
+  home: E2/01-circuits-as-models/04-ckt-norton
+  prerequisites: [thevenins-theorem, ideal-current-source, short-circuit-current]
+- id: source-transformation
+  term:
+    en: source transformation
+    vi: phép biến đổi nguồn
+  forms:
+    en: [source transformations]
+  home: E2/01-circuits-as-models/04-ckt-norton
+  prerequisites: [nortons-theorem]
+- id: input-resistance
+  term:
+    en: input resistance
+    vi: điện trở vào
+  home: E2/01-circuits-as-models/05-ckt-multimeter
+  prerequisites: [voltmeter, thevenins-theorem]
+- id: loading-error
+  term:
+    en: loading error
+    vi: sai số do tải
+  home: E2/01-circuits-as-models/05-ckt-multimeter
+  prerequisites: [input-resistance, voltage-divider]
+- id: burden-voltage
+  term:
+    en: burden voltage
+    vi: sụt áp trên đồng hồ
+  home: E2/01-circuits-as-models/05-ckt-multimeter
+  prerequisites: [ammeter, input-resistance]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -1609,12 +1641,14 @@
 - id: airy-transmission-function
   term:
     en: Airy transmission function
-  home: E3/09-fabry-perot
+    vi: hàm truyền qua Airy
+  home: E3/09-fabry-perot/01-fpi-many-beams
   prerequisites: [thin-film-interference]
 - id: coefficient-of-finesse
   term:
     en: coefficient of finesse
-  home: E3/09-fabry-perot
+    vi: hệ số độ mịn
+  home: E3/09-fabry-perot/01-fpi-many-beams
   prerequisites: [airy-transmission-function]
 - id: fabry-perot-interferometer
   term:
@@ -1622,17 +1656,19 @@
     vi: giao thoa kế Fabry-Pérot
   forms:
     en: [Fabry-Pérot interferometers]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/02-fpi-etalon
   prerequisites: [airy-transmission-function]
 - id: free-spectral-range
   term:
     en: free spectral range
-  home: E3/09-fabry-perot
+    vi: khoảng phổ tự do
+  home: E3/09-fabry-perot/02-fpi-etalon
   prerequisites: [fabry-perot-interferometer]
 - id: finesse
   term:
     en: finesse
-  home: E3/09-fabry-perot
+    vi: độ mịn
+  home: E3/09-fabry-perot/02-fpi-etalon
   prerequisites: [coefficient-of-finesse, free-spectral-range]
 - id: dielectric-mirror
   term:
@@ -1640,7 +1676,7 @@
     vi: gương điện môi
   forms:
     en: [dielectric mirrors]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/03-fpi-filters-mirrors
   prerequisites: [thin-film-interference]
 - id: interference-filter
   term:
@@ -1648,7 +1684,7 @@
     vi: kính lọc giao thoa
   forms:
     en: [interference filters]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/03-fpi-filters-mirrors
   prerequisites: [fabry-perot-interferometer]
 - id: optical-cavity
   term:
@@ -1661,6 +1697,7 @@
 - id: longitudinal-mode
   term:
     en: longitudinal mode
+    vi: mode dọc
   forms:
     en: [longitudinal modes]
   home: E3/09-fabry-perot

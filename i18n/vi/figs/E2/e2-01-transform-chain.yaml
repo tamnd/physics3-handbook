@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-transform-chain.py in Vietnamese.
+'Two circuits in a row. In the first, the two sources of the node figure and their resistors are replaced by current sources beside resistors: 6.0 amperes beside 2.0 ohms on the left and 2.0 amperes beside 3.0 ohms on the right, all in parallel with the 6.0 ohms from node a to the reference node. In the second a single current source of 8.0 amperes is beside 1.0 ohm, and node a is at 8.0 volts.': 'Hai mạch điện cạnh nhau. Ở mạch thứ nhất, hai nguồn của hình điện thế nút cùng điện trở của chúng được thay bằng các nguồn dòng song song với điện trở: 6,0 ampe song song với 2,0 ôm ở bên trái và 2,0 ampe song song với 3,0 ôm ở bên phải, tất cả song song với điện trở 6,0 ôm nối từ nút a xuống nút gốc. Ở mạch thứ hai, chỉ còn một nguồn dòng 8,0 ampe song song với 1,0 ôm, và nút a ở điện thế 8,0 vôn.'
+'(a)~Norton forms': '(a)~các dạng Norton'
+'(b)~one source': '(b)~một nguồn'

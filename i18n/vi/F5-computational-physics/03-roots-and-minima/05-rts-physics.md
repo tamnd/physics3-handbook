@@ -1,7 +1,7 @@
 ---
 title: Nghiệm trong vật lí
 source: content/F5-computational-physics/03-roots-and-minima/05-rts-physics.md
-source_hash: "c4404afa"
+source_hash: "5a7b9c91"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,11 +56,11 @@ func ExampleWienX() {
 }
 ```
 
-Vậy $x = 4{,}965114231744277$. Từ năm 2019, SI cố định chính xác các giá trị của $h$, $c$ và $k$ [@bipm2019], nên $hc/k = 1{,}4387768775 \times 10^{-2}$ m K không có độ không đảm bảo. Khi đó hằng số Wien là
+Vậy $x = 4{,}965114231744277$. Từ năm 2019, SI cố định chính xác các giá trị của $h$, $c$ và $k$ [@bipm2019], nên $hc/k = 1{,}4387768775 \times 10^{-2}$ m K không có độ bất định. Khi đó hằng số Wien là
 
 $$ b = \frac{hc}{xk} = 2.8977719552 \times 10^{-3}\ \mathrm{m\,K}, $$
 
-và $\lambda_\mathrm{max} = b/T$. CODATA cho đúng các chữ số này, không kèm độ không đảm bảo [@mohr2025]. Dây tóc của một bóng đèn ở 3000 K có đỉnh bức xạ tại $965{,}9$ nm, trong vùng hồng ngoại.
+và $\lambda_\mathrm{max} = b/T$. CODATA cho đúng các chữ số này, không kèm độ bất định [@mohr2025]. Dây tóc của một bóng đèn ở 3000 K có đỉnh bức xạ tại $965{,}9$ nm, trong vùng hồng ngoại.
 
 Phương trình cũng gợi ý một cách đơn giản hơn: thay một giá trị đoán vào vế phải của @eq:rts-wien và lấy kết quả làm giá trị đoán tiếp theo. Chương trình in ra bốn bước như vậy, bắt đầu từ 5. Các sai số là $1{,}20 \times 10^{-3}$; $4{,}17 \times 10^{-5}$; $1{,}45 \times 10^{-6}$ và $5{,}07 \times 10^{-8}$, mỗi sai số bằng $0{,}0349$ lần sai số trước. Lí do nằm ở hệ số góc của vế phải, $g(x) = 5(1 - e^{-x})$. Gần nghiệm, $x_{n+1} - x = g(x_n) - g(x) \approx g'(x)(x_n - x)$, và tại nghiệm $g'(x) = 5e^{-x} = 5 - x = 0{,}034886$. Một phép lặp điểm bất động như thế hội tụ gần nghiệm $x$ khi $\lvert g'(x) \rvert < 1$, và khi đó mỗi sai số xấp xỉ $\lvert g'(x) \rvert$ lần sai số trước. Ở đây, cách này cho 16 chữ số sau mười bước. Cũng phép lặp ấy trên $x = \ln(5/(5 - x))$, phương trình có cùng nghiệm, lại có $g' = 1/(5 - x) = 28{,}7$ và chạy ra xa.
 
@@ -124,7 +124,7 @@ $$ \xi \tan \xi = \sqrt{z_0^2 - \xi^2}, \qquad -\xi \cot \xi = \sqrt{z_0^2 - \xi
 Phương trình thứ nhất cho các trạng thái chẵn, phương trình thứ hai cho các trạng thái lẻ. @fig:rts-well vẽ ba vế của @eq:rts-well. Các mức năng lượng nằm ở chỗ đường tròn bán kính $z_0$ gặp các nhánh của $\xi\tan\xi$ và $-\xi\cot\xi$.
 
 ::: figure fig:rts-well {fig=f5-03-well width=1}
-Các mức năng lượng của một giếng thế hữu hạn có độ mạnh $z_0 = 3{,}6226$, ứng với một electron trong giếng rộng $1{,}00$ nm và sâu $2{,}00$ eV. Đường tròn là $\eta = \sqrt{z_0^2 - \xi^2}$. Các đường màu nhấn: $\xi\tan\xi$, cho các trạng thái chẵn. Đường nét đứt màu mực: $-\xi\cot\xi$, cho trạng thái lẻ. Các đường chấm chấm tại $\pi/2$, $\pi$ và $3\pi/2$ đánh dấu các cực điểm của $\tan$ và $\cot$. Các chấm là ba mức năng lượng, tại $\xi = 1{,}2257$; $2{,}4127$ và $3{,}4508$.
+Các mức năng lượng của một giếng thế hữu hạn có độ mạnh $z_0 = 3{,}6226$, ứng với một electron trong giếng rộng $1{,}00$ nm và sâu $2{,}00$ eV. Đường tròn là $\eta = \sqrt{z_0^2 - \xi^2}$; nó trông dẹt vì hai trục có tỉ lệ khác nhau. Các đường màu nhấn: $\xi\tan\xi$, cho các trạng thái chẵn. Đường nét đứt màu mực: $-\xi\cot\xi$, cho trạng thái lẻ. Các đường chấm chấm tại $\pi/2$, $\pi$ và $3\pi/2$ đánh dấu các cực điểm của $\tan$ và $\cot$. Các chấm là ba mức năng lượng, tại $\xi = 1{,}2257$; $2{,}4127$ và $3{,}4508$.
 :::
 
 Các cực điểm là một cái bẫy. Tại $\xi = \pi/2$, hàm $\xi\tan\xi - \eta$ nhảy từ $+\infty$ xuống $-\infty$. Một khoảng chứa vắt qua cực điểm có đổi dấu, và phương pháp chia đôi hội tụ về cực điểm, như nó đã làm với $1/x$ trong @sec:rts-bisection. Vì vậy hãy khử các cực điểm trước. Nhân điều kiện chẵn với $\cos\xi$ và điều kiện lẻ với $-\sin\xi$:

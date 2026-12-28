@@ -1,0 +1,15 @@
+# Davisson and Germer, Phys. Rev. 30, 705 (1927), pages 707 to 711: the apparatus and the 54 V beam, written by data/Q1/davisson-germer1927/fetch.py
+quantity,value,unit
+target size,8 x 5 x 3,mm
+target face,{111} planes of a single nickel crystal,
+incidence,normal,
+gun aperture diameter,1,mm
+gun to target,7,mm
+collector outer opening diameter,1.0,mm
+collector inner opening diameter,2.0,mm
+target to collector opening,11,mm
+colatitude range,20 to 90,degree
+54 V beam colatitude,50,degree
+54 V beam first seen,40,V
+54 V beam still strong,64,V
+angular width of the 54 V beam,25,degree

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: góc của một vật treo"
 source: content/F5-computational-physics/03-roots-and-minima/06-rts-pendulum-lab.md
-source_hash: "ec97a5f6"
+source_hash: "de166bdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,11 +61,11 @@ func HangAngle(m, l, mm, d float64) (float64, int, error) {
 }
 ```
 
-Nếu ròng rọc ở rất xa, $s/d$ sẽ tiến tới 1 và @eq:rts-hang trở thành $\tan\theta = M/m$, quy tắc của một lực kéo nằm ngang. Khi ròng rọc cách $0{,}8$ m, sợi dây thứ hai đi chếch lên về phía P, và góc lớn hơn.
+Nếu ròng rọc ở rất xa, $s/d$ sẽ tiến tới 1 và @eq:rts-hang trở thành $\tan\theta = M/m$, quy tắc của một lực kéo nằm ngang. Khi ròng rọc cách $0{,}8$ m, có hai điều thay đổi. Sợi dây thứ hai đi chếch lên về phía P và đỡ một phần trọng lượng. Ngoài ra $s$ khác $d$. Khi lực kéo nhỏ, $s > d$, và góc nhỏ hơn một chút so với quy tắc. Khi $\sin\theta > l/(2d)$, ở đây là trên $18{,}2°$, ta có $s < d$ và góc lớn hơn.
 
 ## Dự đoán và số đọc
 
-Lấy $m = 200$ g, $l = 0{,}500$ m và $d = 0{,}800$ m. Chương trình in ra góc dự đoán, quy tắc của lực kéo nằm ngang và số đọc ứng với mỗi $M$. Sau đó nó thay đổi từng đại lượng đầu vào một lượng bằng độ không đảm bảo của đại lượng đó, rồi in ra góc ứng với $M = 100$ g dịch đi bao nhiêu:
+Lấy $m = 200$ g, $l = 0{,}500$ m và $d = 0{,}800$ m. Chương trình in ra góc dự đoán, quy tắc của lực kéo nằm ngang và số đọc ứng với mỗi $M$. Sau đó nó thay đổi từng đại lượng đầu vào một lượng bằng độ bất định của đại lượng đó, rồi in ra góc ứng với $M = 100$ g dịch đi bao nhiêu:
 
 ```go file=examples/F5/roots/physics_test.go region=hangexample
 func ExampleHangAngle() {
@@ -101,24 +101,24 @@ func ExampleHangAngle() {
 Các số đọc ở cột cuối là số đọc mô phỏng. `TestLabReadings` cộng vào mỗi góc dự đoán một sai số phân bố chuẩn với độ lệch chuẩn 1° và làm tròn tới $0{,}5°$. Bộ sinh số của nó có hạt giống cố định, nên các số đọc giống nhau ở mọi lần chạy. Chúng thay cho các số đọc của bước 3 cho tới khi bạn tự đo.
 
 ::: figure fig:rts-hang {fig=f5-03-hang width=1}
-Vật treo. (a) Vật $m$ treo vào O bằng một sợi dây dài $l$. Vật $M$ kéo nó qua ròng rọc P, cách O một khoảng $d$ ở cùng độ cao. $\theta$ là góc của sợi dây thứ nhất so với phương thẳng đứng. (b) Góc theo vật kéo $M$, với $m = 200$ g, $l = 0{,}500$ m và $d = 0{,}800$ m. Đường màu nhấn: nghiệm của @eq:rts-hang. Đường nét đứt: $\tan\theta = M/m$, một lực kéo nằm ngang. Các chấm rỗng với thanh $\pm 1°$: số đọc mô phỏng, tức góc dự đoán cộng một sai số ngẫu nhiên do chương trình thêm vào.
+Vật treo. (a) Vật $m$ treo vào O bằng một sợi dây dài $l$. Vật $M$ kéo nó qua ròng rọc P, cách O một khoảng $d$ ở cùng độ cao. $\theta$ là góc của sợi dây thứ nhất so với phương thẳng đứng. (b) Góc theo vật kéo $M$, với $m = 200$ g, $l = 0{,}500$ m và $d = 0{,}800$ m. Đường màu nhấn: nghiệm của @eq:rts-hang. Đường nét đứt: $\tan\theta = M/m$, một lực kéo nằm ngang. Các chấm rỗng: số đọc mô phỏng, tức góc dự đoán cộng một sai số ngẫu nhiên do chương trình thêm vào. Sai số đọc 1° nhỏ hơn kích thước của chấm.
 :::
 
 Các số đọc lệch khỏi các nghiệm $0{,}60°$; $-0{,}13°$; $1{,}32°$; $1{,}31°$ và $-0{,}91°$. Căn quân phương của các độ lệch là $0{,}97°$, gần với 1° của sai số đọc. Quy tắc $\tan\theta = M/m$ lệch khỏi các số đọc tới $18{,}0°$, vượt xa sai số đó (@fig:rts-hang (b)).
 
 ## Nghiệm dịch chuyển theo các đại lượng đầu vào
 
-Mỗi đại lượng đầu vào của @eq:rts-hang có một độ không đảm bảo, và nghiệm dịch chuyển theo nó. Viết điều kiện cân bằng dưới dạng $F(\theta; p) = 0$ với một đại lượng đầu vào $p$. Một thay đổi nhỏ $\delta p$ làm nghiệm dịch đi $\delta\theta$ với $F_\theta\,\delta\theta + F_p\,\delta p = 0$, cũng chính là đường tiếp tuyến như trong phương pháp Newton:
+Mỗi đại lượng đầu vào của @eq:rts-hang có một độ bất định, và nghiệm dịch chuyển theo nó. Viết điều kiện cân bằng dưới dạng $F(\theta; p) = 0$ với một đại lượng đầu vào $p$. Một thay đổi nhỏ $\delta p$ làm nghiệm dịch đi $\delta\theta$ với $F_\theta\,\delta\theta + F_p\,\delta p = 0$, cũng chính là đường tiếp tuyến như trong phương pháp Newton:
 
 $$ \delta\theta = -\frac{\partial F/\partial p}{\partial F/\partial \theta}\, \delta p. $$ {#eq:rts-root-shift}
 
 Với $M = 100$ g, nghiệm là $\theta = 29{,}6338°$, tại đó $s = 0{,}703162$ m và $\partial F/\partial\theta = 0{,}112897$ kg m. Đại lượng $M$ có mặt dưới dạng $-Md\cos\theta$, nên $\partial F/\partial M = -d\cos\theta = -0{,}695363$ m. Khi đó @eq:rts-root-shift cho $\delta\theta/\delta M = 0{,}695363/0{,}112897 = 6{,}1592$ rad/kg, tức $0{,}3529°$ cho mỗi gam. Giải lại với $M + 1$ g cho $0{,}3534°$, giá trị này còn chứa cả độ cong nhỏ.
 
-Lấy 1 g của cân và 2 mm của thước dây làm độ không đảm bảo chuẩn, độc lập với nhau. Khi đó các độ dịch của chương trình cho độ không đảm bảo chuẩn của góc dự đoán tại $M = 100$ g:
+Lấy 1 g của cân và 2 mm của thước dây làm độ bất định chuẩn, độc lập với nhau. Khi đó các độ dịch của chương trình cho độ bất định chuẩn của góc dự đoán tại $M = 100$ g:
 
 $$ u(\theta) = \sqrt{0.1755^2 + 0.3534^2 + 0.0151^2 + 0.0092^2}\ ° = 0.395°. $$
 
-Các khối lượng chiếm phần lớn, còn các độ dài hầu như không đáng kể. Với sai số đọc 1°, hiệu giữa một số đọc và nghiệm có độ không đảm bảo chuẩn $\sqrt{1^2 + 0{,}395^2}° = 1{,}075°$.
+Các khối lượng chiếm phần lớn, còn các độ dài hầu như không đáng kể. Với sai số đọc 1°, hiệu giữa một số đọc và nghiệm có độ bất định chuẩn $\sqrt{1^2 + 0{,}395^2}° = 1{,}075°$.
 
 Sai số của hai khối lượng không nhất thiết độc lập. Một chiếc cân đọc cao hơn 1 phần trăm làm cả hai khối lượng lớn hơn 1 phần trăm. Khi đó @eq:rts-hang không đổi, vì chỉ có tỉ số $M/m$ xuất hiện, và `TestHangScale` xác nhận rằng góc không dịch chuyển. Vậy sai số của hệ số thang đo triệt tiêu, chỉ còn lại các sai số độc lập của từng lần đọc cân.
 
