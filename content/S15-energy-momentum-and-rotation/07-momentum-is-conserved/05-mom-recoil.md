@@ -33,7 +33,7 @@ The skater and the ball of @ex:mom-skater, with positive to the right, (a) befor
 
 ## Explosions
 
-A firework that bursts is an explosion: a body at rest breaks into parts. If the parts form a closed system for the short burst, their total momentum stays zero. So two parts get momenta of the same size in opposite directions, and the lighter part moves faster, @fig:mom-explosion. The kinetic energy comes from chemical energy, as the \qty{104}{J} of the throw came from the muscles of the skater, or from a spring (@eq:kpe-spring). So an explosion is a sticky collision run backward (@sec:mom-sticky), in which internal energy becomes kinetic energy.
+A firework that bursts is an explosion: a body at rest breaks into parts. If the parts form a closed system for the short burst, their total momentum stays zero. So if the body breaks into two parts, they get momenta of the same size in opposite directions, and the lighter part moves faster, @fig:mom-explosion. The kinetic energy comes from chemical energy, as the \qty{104}{J} of the throw came from the muscles of the skater, or from a spring (@eq:kpe-spring). So an explosion is a sticky collision run backward (@sec:mom-sticky), in which internal energy becomes kinetic energy.
 
 ::: figure fig:mom-explosion {fig=s15-07-explosion width=0.8}
 A squeezed spring pushes apart two carts of masses $2m$ and $m$ at rest. The momentum arrows have the same length, so the total momentum stays zero.

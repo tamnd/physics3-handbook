@@ -1,7 +1,7 @@
 ---
 title: Sự giật lùi và vụ nổ
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/05-mom-recoil.md
-source_hash: "7290560a"
+source_hash: "3ec50da8"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Người trượt băng và quả bóng của @ex:mom-skater, chiều dương h�
 
 ## Vụ nổ
 
-Pháo hoa nổ tung là một vụ nổ: một vật đang đứng yên vỡ ra thành nhiều mảnh. Nếu các mảnh tạo thành hệ kín trong lúc nổ ngắn, động lượng tổng của chúng vẫn bằng không. Vậy hai mảnh nhận động lượng cùng độ lớn và ngược chiều, và mảnh nhẹ hơn chuyển động nhanh hơn, @fig:mom-explosion. Động năng đến từ năng lượng hóa học hoặc từ lò xo (@eq:kpe-spring). Cũng vậy, \qty{104}{J} của cú ném đến từ cơ bắp của người trượt băng. Vậy vụ nổ là va chạm mềm diễn ra theo chiều ngược lại (@sec:mom-sticky), trong đó nội năng trở thành động năng.
+Pháo hoa nổ tung là một vụ nổ: một vật đang đứng yên vỡ ra thành nhiều mảnh. Nếu các mảnh tạo thành hệ kín trong lúc nổ ngắn, động lượng tổng của chúng vẫn bằng không. Vậy nếu vật vỡ thành hai mảnh, hai mảnh nhận động lượng cùng độ lớn và ngược chiều, và mảnh nhẹ hơn chuyển động nhanh hơn, @fig:mom-explosion. Động năng đến từ năng lượng hóa học hoặc từ lò xo (@eq:kpe-spring). Cũng vậy, \qty{104}{J} của cú ném đến từ cơ bắp của người trượt băng. Vậy vụ nổ là va chạm mềm diễn ra theo chiều ngược lại (@sec:mom-sticky), trong đó nội năng trở thành động năng.
 
 ::: figure fig:mom-explosion {fig=s15-07-explosion width=0.8}
 Lò xo bị nén đẩy hai xe lăn đang đứng yên, khối lượng $2m$ và $m$, ra xa nhau. Hai mũi tên động lượng dài bằng nhau, nên động lượng tổng vẫn bằng không.

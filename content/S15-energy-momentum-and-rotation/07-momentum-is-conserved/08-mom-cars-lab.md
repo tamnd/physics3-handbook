@@ -80,6 +80,8 @@ Check: the momentum ranges, 0.129 to \qty{0.141}{kg m/s} and 0.127 to \qty{0.147
 
 : The velocities of the cars, their total momentum and their kinetic energy, from @tbl:mom-cars-marks. {#tbl:mom-cars-results}
 
+@fig:mom-cars-plot shows the total momentum and the kinetic energy of each run with their error bars.
+
 ::: figure fig:mom-cars-plot {fig=s15-07-lab-plot width=1}
 The two cars before and after each collision, from @tbl:mom-cars-results (simulated readings). (a) The total momentum, with error bars. In each run the bars before and after overlap. (b) The kinetic energy, with error bars. In each run the energy after lies below the energy before.
 :::
@@ -94,7 +96,7 @@ For the tennis ball, the ratio of the first two times between clicks gave $e = 0
 
 In both runs the total momentum agreed within the uncertainty. Over the few hundredths of a second of the marks, friction changes it by less than the readings show. So the two cars are close to a closed system, and their momentum is conserved.
 
-Kinetic energy did not stay the same. The sticky cars lost about a third, as @sec:mom-sticky predicts, and the bouncy cars a quarter, so neither collision is elastic (@sec:mom-elastic). The lost energy bends the plastic and the Velcro, and it ends as sound and thermal energy. On the same floor the rubber ball of the check block gives a higher $e$. So $e$ belongs to the pair of bodies that meet (@sec:mom-restitution).
+Kinetic energy did not stay the same. The sticky cars lost about a third, as @sec:mom-sticky predicts, and the bouncy cars a quarter, so neither collision is elastic (@sec:mom-elastic). The lost energy bends the plastic and the Velcro, and it ends as sound and thermal energy. On the same floor the rubber ball in the check below gives a higher $e$ than the cars. So $e$ belongs to the pair of bodies that meet (@sec:mom-restitution).
 
 ::: check chk:mom-cars-lab
 1. At 30 frames per second, how far does car 1 of the bouncy run move between frames? Why does that spoil step 7?

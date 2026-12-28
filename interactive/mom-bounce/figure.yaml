@@ -76,9 +76,9 @@ checks:
   # the start: ex:mom-tennis-e, t1 0.677 s, t2 0.508 s, e 0.750, h1 0.5625 m, h2 0.3164 m
   - in: {}
     out: {h0: 1.0, t1: 0.6772854614785964, t2: 0.5079640961089473, et: 0.7500000000000001, h1: 0.5625, h2: 0.31640625, hr: 0.5625, eh: 0.75, say: bounce}
-  # e = 0: no bounce, no ratios
+  # e = 0: no bounce; the ratios show 0, the value they approach as e goes to 0
   - in: {e: 0}
-    out: {h0: 1.0, t1: 0.0, t2: 0.0, et: null, h1: 0.0, h2: 0.0, hr: null, eh: 0.0, say: none}
+    out: {h0: 1.0, t1: 0.0, t2: 0.0, et: 0.0, h1: 0.0, h2: 0.0, hr: 0.0, eh: 0.0, say: none}
   # the switch next to e = 0
   - in: {e: 0.01}
     out: {h0: 1.0, t1: 0.009030472819714619, t2: 9.030472819714619e-05, et: 0.01, h1: 0.0001, h2: 0.00000001, hr: 9.999999999999999e-05, eh: 0.01, say: bounce}

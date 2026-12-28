@@ -53,7 +53,7 @@ phbFigure("mom-bounce", (function () {
     model: function (v) {
       var e = v.e, t1 = 2 * e * V0 / G, t2 = 2 * e * e * V0 / G, h1 = e * e * H0, h2 = Math.pow(e, 4) * H0;
       return {
-        h0: H0, t1: t1, t2: t2, et: t1 > TOL ? t2 / t1 : null, h1: h1, h2: h2, hr: h1 > TOL ? h2 / h1 : null,
+        h0: H0, t1: t1, t2: t2, et: t1 > TOL ? t2 / t1 : 0, h1: h1, h2: h2, hr: h1 > TOL ? h2 / h1 : 0,
         eh: Math.sqrt(h1 / H0), say: e < TOL ? "none" : (e > 1 - TOL ? "elastic" : "bounce")
       };
     },

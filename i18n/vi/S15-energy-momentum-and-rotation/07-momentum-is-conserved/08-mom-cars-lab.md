@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: va chạm của ô tô đồ chơi"
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/08-mom-cars-lab.md
-source_hash: "92bebb71"
+source_hash: "47188afc"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,8 @@ Kiểm tra: hai khoảng giá trị của động lượng, từ 0,129 đến \q
 
 : Vận tốc của hai xe, động lượng tổng và động năng của chúng, tính từ @tbl:mom-cars-marks. {#tbl:mom-cars-results}
 
+@fig:mom-cars-plot cho thấy động lượng tổng và động năng của mỗi lần chạy, cùng với thanh sai số.
+
 ::: figure fig:mom-cars-plot {fig=s15-07-lab-plot width=1}
 Hai xe trước và sau mỗi lần va chạm, theo @tbl:mom-cars-results (số đọc mô phỏng). (a) Động lượng tổng, với thanh sai số. Trong mỗi lần chạy, thanh sai số trước và sau va chạm chồng lên nhau. (b) Động năng, với thanh sai số. Trong mỗi lần chạy, động năng sau va chạm nằm dưới động năng trước va chạm.
 :::
@@ -98,7 +100,7 @@ Với quả bóng quần vợt, $e$ là tỉ số của hai khoảng thời gian
 
 Ở cả hai lần chạy, động lượng tổng trước và sau va chạm khớp nhau trong phạm vi độ bất định. Trong vài phần trăm giây của các dấu, ma sát làm động lượng thay đổi ít hơn mức các số đọc cho thấy được. Vậy hai xe gần là một hệ kín, và động lượng của chúng được bảo toàn.
 
-Động năng không giữ nguyên. Hai xe dính nhau mất khoảng một phần ba, như @sec:mom-sticky dự đoán, còn hai xe nảy lại mất một phần tư. Vậy không lần va chạm nào là va chạm đàn hồi (@sec:mom-elastic). Phần năng lượng mất đi làm cong nhựa và băng Velcro, rồi cuối cùng thành âm thanh và nhiệt năng. Trên cùng mặt sàn đó, quả bóng cao su trong phần tự kiểm tra cho $e$ cao hơn. Vậy $e$ thuộc về cặp vật gặp nhau (@sec:mom-restitution).
+Động năng không giữ nguyên. Hai xe dính nhau mất khoảng một phần ba, như @sec:mom-sticky dự đoán, còn hai xe nảy lại mất một phần tư. Vậy không lần va chạm nào là va chạm đàn hồi (@sec:mom-elastic). Phần năng lượng mất đi làm cong nhựa và băng Velcro, rồi cuối cùng thành âm thanh và nhiệt năng. Trên cùng mặt sàn đó, quả bóng cao su trong phần tự kiểm tra dưới đây cho $e$ cao hơn hai xe. Vậy $e$ thuộc về cặp vật gặp nhau (@sec:mom-restitution).
 
 ::: check chk:mom-cars-lab
 1. Với 30 khung hình mỗi giây, xe 1 của lần nảy lại đi được bao xa giữa hai khung hình? Vì sao điều đó làm hỏng bước 7?
