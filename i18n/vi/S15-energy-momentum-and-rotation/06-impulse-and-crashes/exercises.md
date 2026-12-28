@@ -69,3 +69,33 @@ Một cô gái đi xe đạp bị ngã, và đầu cô đập thẳng xuống m�
 ::: figure fig:imp-exr-strips {fig=s15-06-exr-strips width=0.8}
 Gia tốc của chiếc Camry ở @exr:imp-strips từ $t = 0$ đến \qty{0.100}{s}. Đường màu xám cho một số đọc sau mỗi \qty{1}{ms}, và mỗi cột là giá trị trung bình trên \qty{10}{ms}. Số liệu: thử nghiệm 10146 của NHTSA [@nhtsa10146].
 :::
+
+## Bắt và tiếp đất
+
+::: exercise exr:imp-water-balloon (Bắt quả bóng nước) {level=1 kind=computation}
+Quả bóng nước \qty{0.50}{kg} bay ngang với tốc độ \qty{6.0}{m/s}. Lấy chiều bay của quả bóng làm chiều dương, và coi quả bóng chậm dần đều trong mỗi lần dừng. (a) Tìm động lượng của quả bóng. (b) Một học sinh bắt quả bóng, hai tay lùi \qty{0.30}{m}. Dùng @eq:imp-give để tìm thời gian dừng và lực trung bình của hai tay lên quả bóng. (c) Học sinh khác giữ tay cứng, và tay chỉ lùi \qty{0.05}{m}. Tìm thời gian dừng và lực trung bình lúc này. (d) So sánh mỗi lực với trọng lượng của quả bóng.
+:::
+
+::: exercise exr:imp-jump (Nhảy xuống từ trên tường) {level=2 kind=computation}
+Người \qty{70}{kg} nhảy xuống từ bức tường cao \qty{0.80}{m} và tiếp đất bằng cả hai chân. Lấy chiều hướng lên làm chiều dương, và coi người chậm dần đều trong mỗi lần dừng. (a) Tìm tốc độ và động lượng của người ngay trước khi chân chạm đất. (b) Với chân thẳng, cơ thể dừng lại trong \qty{2.0}{cm}. Tìm thời gian dừng, hợp lực trung bình và lực đẩy của mặt đất. (c) Làm tương tự khi gập gối, với quãng đường dừng \qty{0.40}{m}. (d) Chứng tỏ rằng lực đẩy của mặt đất bằng $1 + h/d$ lần trọng lượng cơ thể. Ở đây $h$ là độ cao của cú nhảy và $d$ là quãng đường dừng. Dùng kết quả này để kiểm tra đáp số ở (b) và (c).
+:::
+
+::: exercise exr:imp-bat (Quả bóng chày trên gậy) {level=2 kind=estimation}
+Quả bóng chày \qty{0.145}{kg} bay tới gậy với tốc độ \qty{35}{m/s} và bật ra theo cùng đường thẳng với tốc độ \qty{45}{m/s}. Lấy chiều bóng bật ra làm chiều dương. Hai tốc độ này là các giá trị điển hình giả định cho bài này. Dùng thời gian tiếp xúc \qty{1.5}{ms}, như trong thí nghiệm ở @sec:imp-sport [@cross1998]. (a) Tìm độ biến thiên động lượng của quả bóng. (b) Tìm lực trung bình của gậy lên quả bóng, và so sánh lực này với trọng lượng của quả bóng. (c) Gậy chuyển động với tốc độ \qty{30}{m/s}. Gậy đi được bao xa trong lúc quả bóng chạm gậy? (d) Một người bạn nói rằng vung theo dài giữ quả bóng trên gậy lâu hơn, nên cho xung lượng lớn hơn. Bạn sẽ nói gì?
+:::
+
+## Bài thực hành
+
+::: exercise exr:imp-lab-strips (Các dải của lần rơi xuống gối) {level=3 kind=data}
+@fig:imp-exr-lab cho mười số đọc mô phỏng của "Acceleration with g", cứ \qty{5}{ms} một số đọc, trong lần dừng của một điện thoại. Điện thoại nằm phẳng, màn hình hướng lên, trong một hộp rơi \qty{0.30}{m} xuống gối. Các số đọc là 12, 40, 75, 100, 110, 100, 75, 50, 35 và \qty{20}{m/s^2}. Lấy chiều hướng lên làm chiều dương. (a) Tìm tốc độ của hộp khi chạm gối. (b) Dùng @eq:imp-reading để tìm $\Delta v$ từ mười dải. (c) So sánh (b) với (a), và giải thích sự chênh lệch. (d) Tìm đỉnh theo đơn vị $g$. (e) Điện thoại chỉ đọc được tới $8g$ thì cho $8g$ thay cho mỗi số đọc lớn hơn mức đó. Tìm $\Delta v$ từ các dải của điện thoại này, và nói vì sao kết quả cho thấy đỉnh đã bị cắt.
+:::
+
+::: figure fig:imp-exr-lab {fig=s15-06-exr-lab width=0.8}
+Mười số đọc mô phỏng của @exr:imp-lab-strips, cứ \qty{5}{ms} một số đọc trong lần dừng. Mỗi cột là một dải. Các đường nét đứt đánh dấu $g$ và $8g$.
+:::
+
+## Các quan niệm sai
+
+::: exercise exr:imp-two-cars (Xe tải và ô tô nhỏ) {level=2 kind=context}
+Xe tải \qty{2500}{kg} và ô tô \qty{1000}{kg} va chạm trực diện, và vụ va chạm kéo dài \qty{0.10}{s}. Lấy chiều chuyển động của xe tải làm chiều dương. Vận tốc của ô tô thay đổi \qty{12}{m/s} theo chiều dương. (a) Tìm xung lượng lên ô tô. (b) Dùng định luật 3 Newton để tìm xung lượng lên xe tải. (c) Tìm độ thay đổi vận tốc của xe tải. (d) Tìm độ lớn của lực trung bình lên mỗi xe, và gia tốc trung bình của mỗi xe theo đơn vị $g$. Giải thích vì sao người trong ô tô gặp nguy hiểm hơn.
+:::

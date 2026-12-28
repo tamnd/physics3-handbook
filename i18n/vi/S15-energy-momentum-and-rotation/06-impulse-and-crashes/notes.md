@@ -14,6 +14,8 @@ Năm 1687, Newton định nghĩa "lượng chuyển động". Theo ông, đại 
 
 Ở Hoa Kỳ, NHTSA cho ô tô mới đâm vào tường chắn để kiểm tra xe bảo vệ người bên trong tốt đến đâu. Thử nghiệm 10146 ghi 634 kênh số liệu, và @sec:imp-crashes dùng bốn kênh của các cảm biến đặt trên ghế sau [@nhtsa10146]. Các kĩ sư thiết kế lớp đệm bảng đồng hồ và túi khí để người dừng lại lâu hơn, chịu lực nhỏ hơn [@urone2022, Section 8.2]. Cũng ý đó định hướng việc thiết kế dây an toàn [@ling2016, Section 9.2].
 
+Ứng dụng miễn phí phyphox biến điện thoại thành một phòng thí nghiệm với chính các cảm biến của nó [@staacks2018]. Thí nghiệm "Acceleration with g" của ứng dụng chỉ khoảng \const{g} khi điện thoại nằm trên bàn và gần bằng không khi rơi tự do. @sec:imp-drop-lab dùng thí nghiệm này để đo một lần dừng [@phyphox-acceleration-g].
+
 ## Sách khác
 
 - Sách OpenStax College Physics miễn phí, không dùng giải tích, trình bày động lượng ở Mục 8.1 và xung lượng ở Mục 8.2 [@urone2022].
