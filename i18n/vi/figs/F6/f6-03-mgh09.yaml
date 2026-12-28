@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-03-mgh09.py in Vietnamese.
+'(a)~two minima': '(a)~hai cực tiểu'
+'$\text{step}$': '$\text{bước}$'
+'(b)~the crawl of LM': '(b)~LM bò chậm'
+'Two graphs. (a) Eleven dots against x from 0.06 to 4 on a logarithmic axis rise from 0.02 to 0.2 and level off. A solid curve passes through them. A dashed curve follows the same dots, but between the dots at 0.25 and 0.5 it falls sharply to the bottom of the graph and comes back from the top, close to a dotted vertical line at 0.43. (b) The sum of squares, on a logarithmic axis from 10^-4 to 10^3, against the step of the fit from 0 to 200: it falls steeply over the first few steps to about 10^-2, then sinks slowly along a nearly flat stretch, and drops to the dashed level 3.1 times 10^-4 near the end.': 'H'

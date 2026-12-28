@@ -9196,6 +9196,9 @@ symbols:
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the constant term of the parabola through the dips'
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the height of the amplitude spectrum of a ring'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length

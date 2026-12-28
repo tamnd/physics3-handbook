@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-03-trap.py in Vietnamese.
+'(a)~two fits': '(a)~hai phép khớp'
+'(b)~the profile': '(b)~profile'
+'(c)~the false minima': '(c)~các cực tiểu giả'
+'Three graphs of simulated readings. (a) Against time from 0 to 3 s, 61 dots swing up and down inside a shrinking envelope, from 1 at the start to near 0 at 3 s, with six peaks. A solid curve follows them. A dashed curve stays small, below 0.13, and swings faster, out of step with the dots. (b) The chi-square, from 0 to 2600, against the frequency from 0.5 to 4.5 Hz: the curve is high and flat at about 2400 almost everywhere, with one narrow dip to 64 at 2.0 Hz. (c) The same curve from 2.8 to 4.6 Hz, with the chi-square from 2380 to 2470: it falls from the top edge into a shallow dip at 3.47 Hz, rises over a low hump, and dips again at 4.18 Hz, slightly lower. A dashed level at 2455, labelled A = 0, runs above both dips.': 'B'
