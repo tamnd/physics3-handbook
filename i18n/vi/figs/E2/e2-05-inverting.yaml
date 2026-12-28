@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-05-inverting.py in Vietnamese.
+'A circuit. A source v in, on the left, drives a current of 20 microamperes through a resistor R in into the minus input of an op-amp. That node is marked 0 volts. The plus input is joined to the ground. A resistor R f runs from the node over the top of the op-amp to its output, and the same 20 microamperes flows on through it. The output, v out, is marked minus 2.0 volts for 0.20 volts in.': 'Một mạch điện. Một nguồn v vào, ở bên trái, đẩy một dòng điện 20 micrôampe qua điện trở R vào tới đầu vào đảo của một bộ khuếch đại thuật toán. Nút đó ghi 0 vôn. Đầu vào không đảo nối đất. Một điện trở R f chạy từ nút vòng qua phía trên bộ khuếch đại tới đầu ra của nó, và cũng 20 micrôampe ấy chạy tiếp qua nó. Đầu ra, v ra, ghi trừ 2,0 vôn khi đầu vào là 0,20 vôn.'
+'$-2.0\ \mathrm{V}$': '$-2{,}0\ \mathrm{V}$'
+'$0.20\ \mathrm{V}$': '$0{,}20\ \mathrm{V}$'

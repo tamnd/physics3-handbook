@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-02-lab-curves.py in Vietnamese.
+'sun, 0.326 K/min': 'nắng, 0,326 K/phút'
+'shade, 0.034 K/min': 'bóng râm, 0,034 K/phút'
+'$t\;(\mathrm{min})$': '$t\;(\text{phút})$'
+? 'A graph of the temperature in degrees Celsius, from 29.5 to 35, against the time in minutes from 0 to 15. Two rows of dots start at 30. The upper row, labelled sun, rises to about 34.5 at 15 minutes, a little below a straight line of slope 0.326 K/min that reaches about 34.9. The lower row, labelled shade, rises to about 30.5 along a line of slope 0.034 K/min. The dots go up in small steps.'
+: 'Một đồ thị nhiệt độ theo độ C, từ 29,5 đến 35, theo thời gian tính bằng phút từ 0 đến 15. Hai dãy chấm bắt đầu ở 30. Dãy trên, ghi là nắng, tăng tới khoảng 34,5 ở phút 15, hơi thấp hơn một đường thẳng có độ dốc 0,326 K/phút chạm khoảng 34,9. Dãy dưới, ghi là bóng râm, tăng tới khoảng 30,5 dọc theo một đường có độ dốc 0,034 K/phút. Các chấm đi lên theo từng bậc nhỏ.'

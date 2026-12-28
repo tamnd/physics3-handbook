@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/exercises.md
-source_hash: "8585e4c0"
+source_hash: "a9fc4931"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,54 @@ Một sợi xích dài \qty{1.2}{m} treo giữa hai cái đinh cùng độ cao, 
 
 ::: exercise exr:var-loop-tension {level=2 kind=computation}
 Trong vòng chỉ của @fig:var-loop, lực căng là $2\gamma r$. (a) Kiểm tra điều này bằng cân bằng lực trên nửa vòng. (b) Một sợi chỉ mảnh đứt khi chịu lực \qty{5.0}{mN}. Tìm độ dài của vòng chỉ để màng xà phòng có $\gamma = \qty{0.025}{N/m}$ làm đứt nó. (c) Giải thích vì sao vòng chỉ lập tức thành hình tròn khi màng bên trong vỡ, dù trước đó nó có hình dạng gì.
+:::
+
+## Ánh sáng đi theo đường nhanh nhất
+
+::: exercise exr:var-pool-torch {level=1 kind=computation}
+Một chiếc đèn pin nằm dưới đáy bể bơi sâu \qty{1.5}{m}, nước có $n = 1{,}333$. (a) Đèn chiếu lên theo hướng lệch $30^\circ$ so với phương thẳng đứng. Chùm sáng gặp mặt nước ở đâu, và ló ra không khí dưới góc bao nhiêu? (b) Làm lại với góc $45^\circ$. (c) Vượt quá góc nào thì không còn tia sáng nào ló ra? (d) Trên mặt nước, ngay phía trên đèn, mọi tia ló ra đều phải đi qua một hình tròn. Tìm bán kính của hình tròn ấy.
+:::
+
+::: exercise exr:var-round-mirror {level=2 kind=derivation}
+Gương tròn bán kính $R = \qty{1.0}{m}$ có hai điểm $A$ và $B$ nằm trên một đường kính, ở hai phía của tâm, mỗi điểm cách tâm $d = \qty{0.50}{m}$ (@fig:var-exr-mirror). Ánh sáng đi từ $A$ tới điểm $P$ trên gương rồi tới $B$. Gọi $\varphi$ là góc giữa bán kính qua $P$ và đường thẳng $AB$. (a) Chứng minh rằng độ dài đường đi là $\sqrt{R^2 + d^2 - 2Rd\cos\varphi} + \sqrt{R^2 + d^2 + 2Rd\cos\varphi}$. (b) Tìm những chỗ độ dài ấy dừng, cùng các giá trị của nó tại đó. (c) Chứng minh rằng đường đi qua $P$ tại $\varphi = 90^\circ$ tuân theo định luật phản xạ, và dài hơn mọi đường lân cận. (d) Giải thích bằng lời vì sao nguyên lí Fermat phải nói là dừng, chứ không phải ngắn nhất.
+:::
+
+::: figure fig:var-exr-mirror {fig=f4-13-exr-mirror width=0.6}
+Gương tròn bán kính \qty{1.0}{m}, với $A$ và $B$ trên một đường kính, cách tâm \qty{0.50}{m} về hai phía. Đường đi qua điểm cao nhất $P$ (màu nhấn), tại $\varphi = 90^\circ$, dài \qty{2.236}{m} và tuân theo định luật phản xạ. Đường lân cận qua điểm tại $\varphi = 60^\circ$ (màu mực) ngắn hơn, chỉ \qty{2.189}{m}. Đường elip nét đứt có tiêu điểm $A$, $B$ và đi qua $P$ nằm ngoài gương ở cả hai bên $P$.
+:::
+
+::: exercise exr:var-bernoulli-layers {level=2 kind=computation}
+(a) Cho $n$ tỉ lệ với $1/\sqrt{y}$ trong @eq:var-ray-layers, và chứng minh rằng ta được @eq:var-brach-first. (b) Hãy làm theo Johann Bernoulli. Chia độ sâu từ điểm xuất phát của cuộc đua tới điểm thấp nhất của đường cycloid, $2R = \qty{1.034}{m}$, thành $N$ lớp, và gán cho mỗi lớp tốc độ $\sqrt{2gy}$ ở giữa lớp. Viết chương trình theo dõi tia sáng đi qua từng lớp với $\sin\theta/v$ như nhau ở mọi lớp. Chương trình cần tìm giá trị $\sin\theta/v$ để tia kết thúc tại $x = \pi R$. (c) Tìm thời gian với $N = 8$, $64$ và $512$, rồi so sánh với $\pi\sqrt{R/g} = \qty{0.721}{s}$. (d) Vì sao thời gian tính theo lớp lại quá ngắn?
+:::
+
+::: exercise exr:var-crouch {level=1 kind=computation}
+Xét ảo ảnh của @fig:var-mirage. (a) Chứng minh rằng góc của tia sáng sượt qua mặt đường, $\sqrt{2\Delta n}$, không phụ thuộc bề dày lớp không khí nóng. (b) Một em bé có mắt ở độ cao \qty{0.50}{m} nhìn dọc cùng con đường. Với em, vũng nước bắt đầu ở đâu? (c) Vì sao vũng nước lại gần hơn khi bạn ngồi thụp xuống?
+:::
+
+::: exercise exr:var-horizon {level=3 kind=computation}
+Không khí làm cong những tia sáng gần nằm ngang ở mọi nơi trên Trái Đất, chứ không riêng trên mặt đường nóng. Tại mặt đất lấy $p = \qty{101.3}{kPa}$ và $T = \qty{288}{K}$. Cứ lên cao một kilômét, nhiệt độ giảm \qty{6.5}{K}. Áp suất giảm theo $\mathrm{d}p/\mathrm{d}y = -pg/(R_\text{s}T)$, với $R_\text{s} = \qty{287}{J/(kg K)}$, và $n - 1 = 2{,}93\times 10^{-4}\times(p/\qty{101.3}{kPa})(\qty{273}{K}/T)$. (a) Tìm $\mathrm{d}n/\mathrm{d}y$ tại mặt đất. (b) Từ @eq:var-ray-layers, chứng minh rằng tia nằm ngang cong với bán kính $n/|\mathrm{d}n/\mathrm{d}y|$, rồi tính bán kính ấy. So sánh với bán kính Trái Đất, \qty{6371}{km}. (c) Tia sáng cong theo Trái Đất cho ta nhìn xa hơn đường chân trời hình học một chút. Tìm khoảng cách tới đường chân trời từ mắt ở độ cao \qty{1.7}{m}, khi bỏ qua và khi tính đến sự uốn cong. Hãy coi sự uốn cong như một Trái Đất lớn hơn.
+:::
+
+## Sơ lược về nguyên lí Hamilton
+
+::: exercise exr:var-small-swings {level=2 kind=computation}
+Với dao động nhỏ, lấy $1 - \cos\theta \approx \theta^2/2$ trong @eq:var-action. (a) Tìm phương trình Euler-Lagrange và nghiệm của nó với $\theta = 0$ tại $t = 0$ và $\theta = 0{,}50$ tại $t = \qty{0.40}{s}$, khi $\ell = \qty{1.00}{m}$. So sánh tốc độ góc lúc $t = 0$ với \qty{1.64}{rad/s} khi không lấy gần đúng. (b) Tìm biểu thức tường minh của tác dụng ứng với chuyển động quay đều $\theta = 0{,}50\,t/t_1$, và so sánh với \qty{30.21}{mJ.s} của @sec:var-action. (c) Lấy tích phân từng phần $\dot\theta^2$ trên chuyển động thật để chứng minh rằng tác dụng của nó là $\tfrac12 m\ell^2\theta_1\dot\theta(t_1)$, rồi tính giá trị ấy.
+:::
+
+::: exercise exr:var-angular-momentum {level=1 kind=derivation}
+Một vật chuyển động trong mặt phẳng, chịu lực hướng về một tâm cố định. Trong tọa độ cực, hàm Lagrange của nó là $L = \tfrac12 m(\dot r^2 + r^2\dot\varphi^2) - U(r)$. (a) Tích phân đầu nào của @sec:var-euler-lagrange áp dụng được cho $\varphi$, và nó cho ta điều gì? (b) Tích phân đầu nào áp dụng được cho thời gian, và nó cho ta điều gì? (c) Ở điểm gần Mặt Trời nhất, một sao chổi cách Mặt Trời \qty{1.0}{au} và chuyển động với tốc độ \qty{40}{km/s}, vuông góc với đường nối tới Mặt Trời. Khi sao chổi cách \qty{4.0}{au}, thành phần vận tốc vuông góc với đường ấy bằng bao nhiêu?
+:::
+
+## Thí nghiệm: cuộc đua viên bi
+
+::: exercise exr:var-groove {level=2 kind=derivation}
+Trong rãnh hẹp hơn viên bi, viên bi chạm hai thành rãnh và lăn quanh đường thẳng qua hai điểm tiếp xúc (@fig:var-exr-groove). (a) Viên bi có bán kính $r$, và đường thẳng ấy nằm dưới tâm viên bi một khoảng $r_\text{c}$. Chứng minh rằng động năng là $\tfrac12 mv^2\bigl(1 + \tfrac25 r^2/r_\text{c}^2\bigr)$. (b) Tìm $r_\text{c}$ với rãnh có hai thành phẳng hợp với nhau góc $90^\circ$. (c) Tìm thời gian trên hai máng của bài thí nghiệm khi dùng rãnh như vậy, và tỉ số của chúng.
+:::
+
+::: figure fig:var-exr-groove {fig=f4-13-exr-groove width=0.79}
+Mặt cắt ngang của viên bi bán kính $r$ trong hai loại rãnh. (a) Trong rãnh tròn rộng hơn mình, viên bi chạm đáy rãnh và lăn trên cả bán kính. (b) Trong rãnh có hai thành phẳng hợp với nhau góc $90^\circ$, viên bi chạm cả hai thành. Nó lăn quanh đường thẳng qua hai điểm tiếp xúc, nằm dưới tâm $r_\text{c} = r/\sqrt 2$ (màu nhấn).
+:::
+
+::: exercise exr:var-marble-drag {level=2 kind=estimation}
+Hãy kiểm tra rằng không khí không làm viên bi trong bài thí nghiệm chậm lại. (a) Viên bi thủy tinh đường kính \qty{16}{mm} có khối lượng riêng \qty{2500}{kg/m^3}. Tìm khối lượng và trọng lượng của nó. (b) Tìm tốc độ lớn nhất của viên bi khi lăn trên đường cycloid, ở độ sâu $2R = \qty{41.4}{cm}$. (c) Lực cản tác dụng lên quả cầu là $\tfrac12\rho C_\text{d}Av^2$, với $\rho = \qty{1.2}{kg/m^3}$ và $C_\text{d} \approx 0{,}47$. So sánh lực cản lớn nhất với trọng lượng. (d) Ước lượng phần năng lượng mà lực cản lấy đi trên máng thẳng. Cho biết nó có giải thích được thời gian dài hơn \qty{3}{\%} hay không.
 :::

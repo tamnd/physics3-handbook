@@ -1,0 +1,11 @@
+key: jeffreys1946
+type: article
+authors: [H. Jeffreys]
+title: "An Invariant Form for the Prior Probability in Estimation Problems"
+journal: "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences"
+volume: 186
+year: 1946
+pages: "453-461"
+doi: 10.1098/rspa.1946.0056
+open: false
+note: "The prior proportional to the square root of the Fisher information, the same whatever the parameter is called. For a Poisson mean it is 1/sqrt(mu). F6 Chapter 4 uses it for a count of zero (sec:bay-priors)."
