@@ -10,11 +10,11 @@ Chương 10 đã tìm ảnh nhiễu xạ ở xa của một khe và của một 
 
 ## Hệ số truyền qua của mặt nạ
 
-Cho một sóng phẳng bước sóng $\lambda$ chiếu vuông góc vào một mặt nạ mỏng nằm trong mặt phẳng $z = 0$. Ngay sau mặt nạ, trường tại điểm $(x', y')$ bằng trường của sóng nhân với một số $t(x', y')$. Số này là hệ số truyền qua của mặt nạ. Một khe có $t = 1$ trong lỗ mở và $t = 0$ ở chỗ khác. Một phim dương bản có các giá trị nằm giữa 0 và 1. Một tấm kính mỏng có chỗ gồ lên thì cho mọi ánh sáng đi qua. Nhưng tấm kính làm trễ ánh sáng ở chỗ này nhiều hơn chỗ khác. Khi đó $t$ có độ dài 1, và có pha thay đổi ngang qua tấm kính.
+Cho một sóng phẳng bước sóng $\lambda$ chiếu vuông góc vào một mặt nạ mỏng nằm trong mặt phẳng $z = 0$. Ngay sau mặt nạ, trường tại điểm $(x', y')$ bằng trường của sóng nhân với một số $t(x', y')$. Số này là hệ số truyền qua của mặt nạ. Một khe có $t = 1$ trong lỗ mở và $t = 0$ ở chỗ khác. Một phim dương bản có các giá trị nằm giữa 0 và 1. Một tấm kính mỏng có chỗ gồ lên thì cho mọi ánh sáng đi qua. Nhưng tấm kính làm trễ ánh sáng ở chỗ này nhiều hơn chỗ khác. Khi đó $t$ có độ lớn bằng 1, và có pha thay đổi ngang qua tấm kính.
 
 ## Trường xa
 
-Chương 10 đã cộng các sóng con của một lỗ chữ nhật về phía một điểm ở xa (@eq:dif-rectangle). Cùng tổng đó dùng được cho mọi mặt nạ. Một điểm ở xa nằm theo hướng có góc $\theta_x$ sang ngang và góc $\theta_y$ lên trên. Sóng con từ điểm $(x', y')$ có đường đi ngắn hơn sóng con từ gốc tọa độ một lượng $x'\sin\theta_x + y'\sin\theta_y$. Vì vậy pha của sóng con này sớm hơn một lượng $k(x'\sin\theta_x + y'\sin\theta_y)$, với $k = 2\pi/\lambda$. Mỗi sóng con cũng mang thừa số $t$ của điểm riêng. Nên trường xa bằng một hằng số $C$ nhân với một tích phân:
+Chương 10 đã cộng các sóng con của một lỗ chữ nhật về phía một điểm ở xa (@eq:dif-rectangle). Cùng tổng đó dùng được cho mọi mặt nạ. Một điểm ở xa nằm theo hướng có góc $\theta_x$ sang ngang và góc $\theta_y$ lên trên. Sóng con từ điểm $(x', y')$ có đường đi ngắn hơn sóng con từ gốc tọa độ một lượng $x'\sin\theta_x + y'\sin\theta_y$. Vì vậy pha của sóng con này sớm hơn một lượng $k(x'\sin\theta_x + y'\sin\theta_y)$, với $k = 2\pi/\lambda$. Mỗi sóng con cũng mang thừa số $t$ của chính điểm đó. Nên trường xa bằng một hằng số $C$ nhân với một tích phân:
 $$ E = C\iint t(x', y')\,e^{ik(x'\sin\theta_x + y'\sin\theta_y)}\,\mathrm{d}x'\,\mathrm{d}y' . $$
 Giờ hãy viết hai góc thành hai biến mới,
 $$ f_x = \frac{\sin\theta_x}{\lambda} , \qquad f_y = \frac{\sin\theta_y}{\lambda} . $$ {#eq:fop-frequencies}
