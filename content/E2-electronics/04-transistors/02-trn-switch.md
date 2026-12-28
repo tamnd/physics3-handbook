@@ -52,7 +52,7 @@ How large would the voltage be? The coil stores $\tfrac12 LI^2 = \tfrac12 \times
 A **flyback diode** is a diode across an inductive load, with its cathode on the positive end, so that it blocks while the load is on. When the switch turns off, it gives the current of the load a closed path. It holds the voltage at the switch to the supply voltage plus one diode drop.
 :::
 
-With the diode in place, the current of the coil turns off the transistor and goes round through the diode, as in @fig:trn-flyback. The collector sits one diode drop above the supply, at $\qty{5}{V} + \qty{0.84}{V} = \qty{5.84}{V}$, where the 1N4148 carries $\qty{69}{mA}$. The energy of the coil goes into its own resistance and into the diode. The diode has to carry the full current of the coil for a moment. A 1N4148 can do that: it is rated for $\qty{300}{mA}$ steady [@vishay2024diode].
+With the diode in place, the current of the coil goes round through the diode when the transistor turns off, as in @fig:trn-flyback. The collector sits one diode drop above the supply, at $\qty{5}{V} + \qty{0.84}{V} = \qty{5.84}{V}$, where the 1N4148 carries $\qty{69}{mA}$. The energy of the coil goes into its own resistance and into the diode. The diode has to carry the full current of the coil for a moment. A 1N4148 can do that: it is rated for $\qty{300}{mA}$ steady [@vishay2024diode].
 
 ::: example ex:trn-flyback (How long the coil holds on)
 *Problem.* The coil of @fig:trn-flyback carries $I_0 = \qty{69}{mA}$ when the transistor turns off. Take the drop of the diode as a constant $V_\mathrm{D} = \qty{0.8}{V}$. How long does the current take to reach zero?

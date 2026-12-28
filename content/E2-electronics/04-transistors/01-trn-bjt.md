@@ -83,13 +83,13 @@ A transistor has two currents and two voltages, so one curve cannot show it. The
 - In *saturation*, $V_\mathrm{CE}$ is below about $\qty{0.2}{V}$. Both junctions are forward biased, and the collector current is less than $\beta I_\mathrm{B}$. The outside circuit sets it. The transistor acts as a closed switch with a small drop.
 - In *cut-off*, no base current flows, and the collector current is tiny, at most $\qty{50}{nA}$ for the 2N3904 at $\qty{30}{V}$ [@onsemi2021bjt]. The transistor acts as an open switch.
 
-Why are the curves of the active region not flat? A larger $V_\mathrm{CE}$ widens the depletion region of the collector into the base. The base gets thinner, and fewer electrons vanish in it. The current then grows slowly with the voltage:
+Why are the curves of the active region not flat? A larger $V_\mathrm{CE}$ widens the depletion region of the collector into the base. The base gets thinner, and the electrons cross it more easily. The current then grows slowly with the voltage:
 $$ I_\mathrm{C} = \beta I_\mathrm{B}\left(1 + \frac{V_\mathrm{CE}}{V_\mathrm{A}}\right) , $$ {#eq:trn-early}
 where $V_\mathrm{A}$ is the *Early voltage*, named after James Early, who explained it in 1952 [@early1952]. The typical curves of the 2N3904 give about $\qty{120}{V}$. With $I_\mathrm{B} = \qty{20}{\mu A}$ and $\beta = 150$, the current is $\qty{3.13}{mA}$ at $\qty{5}{V}$ and $\qty{3.25}{mA}$ at $\qty{10}{V}$. A source that is perfect would give a flat line; this one is good to 4 % over $\qty{5}{V}$.
 
 ## The limits on the data sheet
 
-A transistor fails if any of its limits is passed, even for a moment. The data sheet of the 2N3904 gives these maximum ratings [@onsemi2021bjt]:
+A transistor may fail if any of its limits is passed, some of them even for a moment. The data sheet of the 2N3904 gives these maximum ratings [@onsemi2021bjt]:
 
 - $V_\mathrm{CE}$ at most $\qty{40}{V}$, with the base open; the junction of the collector breaks down above it;
 - $I_\mathrm{C}$ at most $\qty{200}{mA}$, a steady current;

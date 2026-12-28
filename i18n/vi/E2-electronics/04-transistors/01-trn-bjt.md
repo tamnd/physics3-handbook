@@ -1,7 +1,7 @@
 ---
 title: Tranzito lưỡng cực
 source: content/E2-electronics/04-transistors/01-trn-bjt.md
-source_hash: "dc3cacf4"
+source_hash: "74b81738"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,13 +87,13 @@ Tranzito có hai dòng điện và hai hiệu điện thế, nên một đườn
 - Trong *vùng bão hoà*, $V_\mathrm{CE}$ nhỏ hơn khoảng $\qty{0.2}{V}$. Cả hai lớp chuyển tiếp đều phân cực thuận, và dòng điện cực góp nhỏ hơn $\beta I_\mathrm{B}$. Mạch bên ngoài đặt ra dòng điện ấy. Tranzito hoạt động như một công tắc đóng có sụt áp nhỏ.
 - Trong *vùng ngắt*, không có dòng điện cực gốc, và dòng điện cực góp rất nhỏ, với 2N3904 nhiều nhất là $\qty{50}{nA}$ ở $\qty{30}{V}$ [@onsemi2021bjt]. Tranzito hoạt động như một công tắc mở.
 
-Vì sao các đường trong vùng tích cực không nằm ngang hẳn? $V_\mathrm{CE}$ lớn hơn làm vùng nghèo của cực góp lấn sâu vào cực gốc. Cực gốc mỏng đi, và ít electron biến mất trong đó hơn. Khi ấy dòng điện tăng chậm theo hiệu điện thế:
+Vì sao các đường trong vùng tích cực không nằm ngang hẳn? $V_\mathrm{CE}$ lớn hơn làm vùng nghèo của cực góp lấn sâu vào cực gốc. Cực gốc mỏng đi, và electron băng qua nó dễ hơn. Khi ấy dòng điện tăng chậm theo hiệu điện thế:
 $$ I_\mathrm{C} = \beta I_\mathrm{B}\left(1 + \frac{V_\mathrm{CE}}{V_\mathrm{A}}\right) , $$ {#eq:trn-early}
 trong đó $V_\mathrm{A}$ là *điện áp Early*, mang tên James Early, người giải thích hiện tượng này năm 1952 [@early1952]. Các đường đặc trưng điển hình của 2N3904 cho khoảng $\qty{120}{V}$. Với $I_\mathrm{B} = \qty{20}{\mu A}$ và $\beta = 150$, dòng điện bằng $\qty{3.13}{mA}$ ở $\qty{5}{V}$ và $\qty{3.25}{mA}$ ở $\qty{10}{V}$. Một nguồn dòng hoàn hảo sẽ cho một đường nằm ngang; nguồn này chính xác đến 4 % trên một khoảng $\qty{5}{V}$.
 
 ## Các giới hạn trong bảng thông số
 
-Tranzito hỏng nếu bất kì giới hạn nào của nó bị vượt, dù chỉ trong một khoảnh khắc. Bảng thông số của 2N3904 cho các giá trị cực đại sau [@onsemi2021bjt]:
+Tranzito có thể hỏng nếu bất kì giới hạn nào của nó bị vượt, có giới hạn chỉ cần vượt trong một khoảnh khắc. Bảng thông số của 2N3904 cho các giá trị cực đại sau [@onsemi2021bjt]:
 
 - $V_\mathrm{CE}$ nhiều nhất là $\qty{40}{V}$, khi cực gốc để hở; trên mức đó lớp chuyển tiếp của cực góp bị đánh thủng;
 - $I_\mathrm{C}$ nhiều nhất là $\qty{200}{mA}$, với dòng điện không đổi;

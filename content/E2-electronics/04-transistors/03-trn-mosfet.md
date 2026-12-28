@@ -18,7 +18,7 @@ Make the gate positive with respect to the source and the body. The gate and the
 A **field-effect transistor** is a transistor whose current flows along a channel that the electric field of a third terminal, the gate, opens and closes. A **MOSFET** (metal–oxide–semiconductor field-effect transistor) is a field-effect transistor whose gate is insulated from the channel by a thin layer of oxide. Its terminals are the source, the gate and the drain. In an n-channel MOSFET the drain current $I_\mathrm{D}$ flows into the drain, and the voltages $V_\mathrm{GS}$ and $V_\mathrm{DS}$ are taken from the source.
 :::
 
-The bipolar transistor and the MOSFET differ in what controls them. A bipolar transistor needs a current into its base, because its base current is part of how it works. A MOSFET needs only a voltage on its gate, and a current flows into the gate only while its charge changes. The data sheet of the 2N7000 allows at most $\qty{10}{nA}$ into the gate at $V_\mathrm{GS} = \qty{15}{V}$ [@onsemi2025mosfet]. That is a million times less than the base current of @ex:trn-lamp.
+The bipolar transistor and the MOSFET differ in what controls them. A bipolar transistor needs a current into its base, because its base current is part of how it works. A MOSFET needs only a voltage on its gate, and a current flows into the gate only while its charge changes. The data sheet of the 2N7000 allows at most $\qty{10}{nA}$ into the gate at $V_\mathrm{GS} = \qty{15}{V}$ [@onsemi2025mosfet]. That is more than half a million times less than the base current of @ex:trn-lamp.
 
 ## The threshold and the curves
 

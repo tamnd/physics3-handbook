@@ -1,7 +1,7 @@
 ---
 title: MOSFET
 source: content/E2-electronics/04-transistors/03-trn-mosfet.md
-source_hash: "48434370"
+source_hash: "63180a30"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,18 +11,18 @@ Khoá ở @sec:trn-switch lấy $\qty{6.7}{mA}$ từ chân suốt thời gian r�
 ## Cực cổng trên một lớp cách điện
 
 ::: figure fig:trn-mosfet-structure {fig=e2-04-mosfet-structure width=1}
-(a) Mặt cắt của một MOSFET kênh n, phóng to rất nhiều. Hai đảo loại n, cực nguồn và cực máng, nằm trong một khối loại p. Giữa chúng, một lớp ôxit mỏng ngăn cách cực cổng với silic. Cực cổng dương hút electron vào một kênh dẫn mỏng dưới lớp ôxit, nối cực nguồn với cực máng. (b) Kí hiệu, cùng với điốt do khối và cực máng tạo thành. Bên cạnh là vỏ của 2N7000 nhìn từ mặt phẳng, với các chân S, G và D từ trái sang phải [@onsemi2025mosfet].
+(a) Mặt cắt của một MOSFET kênh n, phóng to rất nhiều. Hai đảo loại n, cực nguồn và cực máng, nằm trên một đế loại p. Giữa chúng, một lớp ôxit mỏng ngăn cách cực cổng với silic. Cực cổng dương hút electron vào một kênh dẫn mỏng dưới lớp ôxit, nối cực nguồn với cực máng. (b) Kí hiệu, cùng với điốt do đế và cực máng tạo thành. Bên cạnh là vỏ của 2N7000 nhìn từ mặt phẳng, với các chân S, G và D từ trái sang phải [@onsemi2025mosfet].
 :::
 
-Bên trong, như @fig:trn-mosfet-structure (a) cho thấy, một khối silic loại p có hai đảo loại n ở mặt trên, là cực nguồn và cực máng. Khi cực cổng không có hiệu điện thế, đường từ cực nguồn sang cực máng đi qua hai lớp chuyển tiếp pn quay lưng vào nhau, và không có dòng điện. Trên khe giữa hai đảo là một lớp silic điôxit dày vài chục nanômét. Trên lớp đó là một bản dẫn điện, gọi là cực cổng. Ôxit là chất cách điện tốt, nên không có dòng điện không đổi nào chạy vào cực cổng.
+Bên trong, như @fig:trn-mosfet-structure (a) cho thấy, một đế silic loại p có hai đảo loại n ở mặt trên, là cực nguồn và cực máng. Khi cực cổng không có hiệu điện thế, đường từ cực nguồn sang cực máng đi qua hai lớp chuyển tiếp pn quay lưng vào nhau, và không có dòng điện. Trên khe giữa hai đảo là một lớp silic điôxit dày vài chục nanômét. Trên lớp đó là một bản dẫn điện, gọi là cực cổng. Ôxit là chất cách điện tốt, nên không có dòng điện không đổi nào chạy vào cực cổng.
 
-Hãy làm cho cực cổng dương so với cực nguồn và khối. Cực cổng và lớp silic dưới nó tạo thành một tụ điện, với lớp ôxit ở giữa. Điện tích dương trên cực cổng hút electron lên bề mặt silic. Khi có đủ electron, một lớp mỏng của khối p chuyển thành loại n. Kênh electron này nối cực nguồn với cực máng, và dòng điện có thể chạy giữa chúng. Hiệu điện thế của cực cổng càng lớn, kênh càng có nhiều electron, và điện trở của nó càng nhỏ.
+Hãy làm cho cực cổng dương so với cực nguồn và đế. Cực cổng và lớp silic dưới nó tạo thành một tụ điện, với lớp ôxit ở giữa. Điện tích dương trên cực cổng hút electron lên bề mặt silic. Khi có đủ electron, một lớp mỏng của đế p chuyển thành loại n. Kênh electron này nối cực nguồn với cực máng, và dòng điện có thể chạy giữa chúng. Hiệu điện thế của cực cổng càng lớn, kênh càng có nhiều electron, và điện trở của nó càng nhỏ.
 
 ::: definition def:trn-mosfet (MOSFET)
 **Tranzito hiệu ứng trường** là tranzito có dòng điện chạy dọc một kênh dẫn, được mở và đóng bởi điện trường của một cực thứ ba, cực cổng. **MOSFET** (tranzito hiệu ứng trường kim loại – ôxit – bán dẫn) là tranzito hiệu ứng trường có cực cổng cách điện với kênh dẫn bằng một lớp ôxit mỏng. Các cực của nó là cực nguồn, cực cổng và cực máng. Trong MOSFET kênh n, dòng điện cực máng $I_\mathrm{D}$ chạy vào cực máng, còn các hiệu điện thế $V_\mathrm{GS}$ và $V_\mathrm{DS}$ được tính từ cực nguồn.
 :::
 
-Tranzito lưỡng cực và MOSFET khác nhau ở thứ điều khiển chúng. Tranzito lưỡng cực cần một dòng điện vào cực gốc, vì dòng điện cực gốc là một phần trong cách nó làm việc. MOSFET chỉ cần một hiệu điện thế trên cực cổng, và chỉ có dòng điện vào cực cổng khi điện tích của nó thay đổi. Bảng thông số của 2N7000 cho phép nhiều nhất $\qty{10}{nA}$ vào cực cổng ở $V_\mathrm{GS} = \qty{15}{V}$ [@onsemi2025mosfet]. Con số ấy nhỏ hơn dòng điện cực gốc của @ex:trn-lamp một triệu lần.
+Tranzito lưỡng cực và MOSFET khác nhau ở thứ điều khiển chúng. Tranzito lưỡng cực cần một dòng điện vào cực gốc, vì dòng điện cực gốc là một phần trong cách nó làm việc. MOSFET chỉ cần một hiệu điện thế trên cực cổng, và chỉ có dòng điện vào cực cổng khi điện tích của nó thay đổi. Bảng thông số của 2N7000 cho phép nhiều nhất $\qty{10}{nA}$ vào cực cổng ở $V_\mathrm{GS} = \qty{15}{V}$ [@onsemi2025mosfet]. Con số ấy nhỏ hơn dòng điện cực gốc của @ex:trn-lamp hơn nửa triệu lần.
 
 ## Ngưỡng và các đường đặc trưng
 
@@ -68,7 +68,7 @@ Cực cổng có lấy dòng điện trong lúc nó được nạp. Bảng thôn
 
 Lớp ôxit mỏng có hai điểm yếu. Hiệu điện thế cực cổng trên $\qty{20}{V}$ đánh thủng nó vĩnh viễn [@onsemi2025mosfet]. Một tia lửa tĩnh điện cũng làm được điều đó, và một người đi trên thảm mang trên mình hàng nghìn vôn. Hãy để linh kiện trong túi cho tới khi dùng, và chạm vào một vật kim loại nối đất trước.
 
-Kí hiệu trên @fig:trn-mosfet-structure (b) có một điốt. Khối được nối với cực nguồn, và khối cùng cực máng tạo thành một lớp chuyển tiếp pn. Nó dẫn điện khi cực máng xuống thấp hơn cực nguồn. Nó không thay được điốt dập của cuộn dây, vì tia lửa của cuộn dây đẩy cực máng lên, chứ không đẩy xuống. MOSFET đóng ngắt một rơle cần một điốt dập riêng, như trên @fig:trn-flyback.
+Kí hiệu trên @fig:trn-mosfet-structure (b) có một điốt. Đế được nối với cực nguồn, và đế cùng cực máng tạo thành một lớp chuyển tiếp pn. Nó dẫn điện khi cực máng xuống thấp hơn cực nguồn. Nó không thay được điốt dập của cuộn dây, vì tia lửa của cuộn dây đẩy cực máng lên, chứ không đẩy xuống. MOSFET đóng ngắt một rơle cần một điốt dập riêng, như trên @fig:trn-flyback.
 
 ## Chọn tranzito nào làm khoá
 

@@ -1,7 +1,7 @@
 ---
 title: Tranzito làm khoá
 source: content/E2-electronics/04-transistors/02-trn-switch.md
-source_hash: "645e3ffa"
+source_hash: "2828629e"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Hiệu điện thế sẽ lớn đến đâu? Cuộn dây tích $\tfrac12 LI^2 =
 **Điốt dập** là một điốt mắc song song với một tải cảm, với catốt ở đầu dương, để nó chặn dòng khi tải đang bật. Khi khoá tắt, nó cho dòng điện của tải một đường khép kín. Nó giữ hiệu điện thế trên khoá ở mức hiệu điện thế nguồn cộng thêm sụt áp của một điốt.
 :::
 
-Khi có điốt, dòng điện của cuộn dây rời tranzito đã tắt và vòng qua điốt, như trên @fig:trn-flyback. Cực góp nằm trên nguồn một sụt áp điốt, ở $\qty{5}{V} + \qty{0.84}{V} = \qty{5.84}{V}$, khi 1N4148 mang $\qty{69}{mA}$. Năng lượng của cuộn dây đi vào điện trở của chính nó và vào điốt. Điốt phải mang toàn bộ dòng điện của cuộn dây trong một lúc. Một 1N4148 làm được việc đó: nó chịu được $\qty{300}{mA}$ không đổi [@vishay2024diode].
+Khi có điốt, dòng điện của cuộn dây vòng qua điốt lúc tranzito tắt, như trên @fig:trn-flyback. Cực góp nằm trên nguồn một sụt áp điốt, ở $\qty{5}{V} + \qty{0.84}{V} = \qty{5.84}{V}$, khi 1N4148 mang $\qty{69}{mA}$. Năng lượng của cuộn dây đi vào điện trở của chính nó và vào điốt. Điốt phải mang toàn bộ dòng điện của cuộn dây trong một lúc. Một 1N4148 làm được việc đó: nó chịu được $\qty{300}{mA}$ không đổi [@vishay2024diode].
 
 ::: example ex:trn-flyback (Cuộn dây giữ dòng bao lâu)
 *Bài toán.* Cuộn dây trên @fig:trn-flyback mang $I_0 = \qty{69}{mA}$ khi tranzito tắt. Coi sụt áp của điốt là một hằng số $V_\mathrm{D} = \qty{0.8}{V}$. Dòng điện mất bao lâu để về không?

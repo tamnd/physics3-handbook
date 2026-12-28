@@ -37,7 +37,7 @@ def output(a, b):
     a.text(f(0.5, 8.6), "saturation", pos="right", size="scriptsize", color="muted", halo=True)
     a.path([f(0.55, 8.4), f(0.2, 7.6)], color="muted", width=style.CTRL, arrow="->")
     a.text(f(6.5, 7.1), "active region", pos="center", size="scriptsize", color="muted", halo=True)
-    a.text(f(5.0, 0.45), "cut-off", pos="center", size="scriptsize", color="muted", halo=True)
+    a.text(f(5.0, 0.75), "cut-off", pos="center", size="scriptsize", color="muted", halo=True)
     a.caption = "up to 10 V"
 
     g = ph.Frame(b, (0, 1.0), (0, 9), box=(0, 0, 1.8, 1.7))
