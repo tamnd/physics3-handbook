@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-07-beam.py in Vietnamese.
+'chance': 'xác suất'
+'$0.5$': '$0{,}5$'
+'(a)~two magnets': '(a)~hai nam châm'
+'(b)~the chances': '(b)~các xác suất'
+'Picture a: a beam comes from the left into a box with an upright arrow. Three beams leave it, marked 1, 0 and minus 1. The upper one is red and goes into a second box with an arrow that is tilted by beta. Three beams leave the second box, marked P plus, P zero and P minus. Picture b: three curves against beta from 0 to 180 degrees. P plus falls from 1 to 0, P minus rises from 0 to 1, and P zero rises to one half at 90 degrees and falls again. P plus and P minus are both one quarter at 90 degrees.': 'Hình a: một chùm đi từ bên trái vào một cái hộp có mũi tên thẳng đứng. Ba chùm đi ra, ghi 1, 0 và trừ 1. Chùm trên màu đỏ và đi vào hộp thứ hai có mũi tên nghiêng một góc beta. Ba chùm đi ra khỏi hộp thứ hai, ghi P cộng, P không và P trừ. Hình b: ba đường cong theo beta từ 0 đến 180 độ. P cộng hạ từ 1 xuống 0, P trừ đi lên từ 0 đến 1, còn P không lên đến một nửa tại 90 độ rồi hạ xuống. Tại 90 độ, P cộng và P trừ đều bằng một phần tư.'
