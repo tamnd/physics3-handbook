@@ -10,7 +10,7 @@ Ferdinand Braun found in 1874 that a metal point pressed on some crystals of met
 
 ## Where it goes
 
-The second half of this chapter uses the breakdown of a junction for a reference of voltage. It turns a junction into a source of light and a detector of light, and measures the curve of a diode with a microcontroller. Chapter 4 joins two junctions into a transistor, and its exponential law is the law of this chapter. Chapter 5 turns the current of a photodiode into a voltage. Chapter 7 shows that the current through a junction is grainy, and uses its noise to measure the charge of the electron. The physics of the junction, with the energy bands that this chapter only names, is in C5.
+Chapter 4 joins two junctions into a transistor, and its exponential law is the law of this chapter. Chapter 5 turns the current of a photodiode into a voltage with an amplifier, so that the voltage across the diode stays near zero. Chapter 7 shows that the current of a photodiode is grainy, and uses its noise to measure the charge of the electron. The physics of the junction, with the energy bands that this chapter only names, is in C5.
 
 ## Other books
 
