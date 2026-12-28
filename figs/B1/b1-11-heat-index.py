@@ -31,7 +31,7 @@ def heat(c):
     ph.plot_frame(c, 27, 38, 25, 65, x="T", xunit="°C", y=r"\mathit{HI}", yunit="°C",
                   xticks=[28, 30, 32, 34, 36, 38], yticks=[30, 40, 50, 60], grid=False)
     c.segment((27, 27), (38, 38), color="muted", width=0.6, dash="dashed")
-    c.text((37.0, 37.0), "HI = T", pos="below right", halo=True)
+    c.label((37.0, 37.0), r"\mathit{HI} = T", pos="below right", halo=True)
     for rh, color in ((40, "ink"), (60, "accent"), (80, "ink")):
         pts = line(rh)
         c.curve(pts, color=color, width=1.0)

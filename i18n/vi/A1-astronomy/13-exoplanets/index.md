@@ -1,7 +1,7 @@
 ---
 title: Hành tinh của những ngôi sao khác
 source: content/A1-astronomy/13-exoplanets/index.md
-source_hash: 277691f0
+source_hash: 0e22d889
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -14,14 +14,18 @@ Trong phần lớn lịch sử, không ai biết Mặt Trời có phải là ng�
 
 Nay đã biết hơn 6000 hành tinh như thế. Gần như chưa hành tinh nào được thấy như một chấm sáng. Người ta tìm ra chúng qua những gì chúng gây ra cho ngôi sao của mình. Một hành tinh kéo ngôi sao của nó đi trên một vòng tròn nhỏ, và các vạch phổ của ngôi sao đung đưa qua lại. Một hành tinh đi ngang trước mặt ngôi sao của nó che đi một chút ánh sáng, như ở @fig:exo-opening. Câu hỏi của chương này là: làm sao tìm được một hành tinh mà bạn không nhìn thấy?
 
-@sec:exo-wobble cân một hành tinh từ sự lắc lư của ngôi sao của nó. @sec:exo-transits đo kích thước của nó từ chỗ sụt của ánh sáng. Các mục sau sẽ thêm những phương pháp khác, cuộc điều tra mọi hành tinh đã biết và những hành tinh có thể giữ nước lỏng.
+@sec:exo-wobble cân một hành tinh từ sự lắc lư của ngôi sao của nó. @sec:exo-transits đo kích thước của nó từ chỗ sụt của ánh sáng. @sec:exo-other-methods thêm những cách khác: đo thời điểm của một sao xung, ảnh chụp trực tiếp và sự bẻ cong ánh sáng bởi lực hấp dẫn. @sec:exo-census đọc cuộc điều tra mọi hành tinh đã biết, cùng các thiên lệch của mỗi phương pháp. @sec:exo-habitable hỏi những hành tinh nào có thể giữ nước lỏng, và một dấu hiệu của sự sống sẽ trông ra sao. Bài thực hành tạo một lần đi qua trên bàn, rồi tìm kích thước của HD 209458 b từ dữ liệu của TESS.
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
 - giải thích sự lắc lư của một ngôi sao quanh khối tâm chung với hành tinh của nó, và tìm khối lượng tối thiểu của hành tinh từ đường cong vận tốc;
-- giải thích một lần đi qua, và tìm bán kính của hành tinh từ độ sâu, cùng kích thước quỹ đạo từ chu kì.
+- giải thích một lần đi qua, và tìm bán kính của hành tinh từ độ sâu, cùng kích thước quỹ đạo từ chu kì;
+- kể tên các phương pháp khác (đo thời điểm, chụp ảnh, vi thấu kính, đo vị trí sao) và nói mỗi phương pháp tìm tốt nhất loại hành tinh nào;
+- đọc cuộc điều tra của Kho lưu trữ Ngoại hành tinh NASA cùng các thiên lệch của nó, và nói vì sao Sao Mộc nóng được tìm thấy trước;
+- tính nhiệt độ cân bằng của một hành tinh, và các biên của vùng ở được của một ngôi sao;
+- tạo một lần đi qua trên bàn với một ngọn đèn và một quả bóng, và tìm bán kính của một hành tinh từ một đường cong ánh sáng TESS.
 
 ## Bạn đã sẵn sàng chưa?
 

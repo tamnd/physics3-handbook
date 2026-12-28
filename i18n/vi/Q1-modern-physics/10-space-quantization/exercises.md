@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/10-space-quantization/exercises.md
-source_hash: "fb2ef88e"
+source_hash: "d0eeb397"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,4 +58,42 @@ Một chùm nguyên tử hiđrô thoát ra từ một lò ở $\qty{300}{K}$. L�
 
 ::: exercise exr:stg-spots-count (Bao nhiêu chùm?) {level=1 kind=computation}
 (a) Các nguyên tử có $l = 3$ và không có mômen từ spin đi qua một gradient. Có bao nhiêu chùm đi ra, và chúng mang những giá trị nào của $\mu_z$? (b) Nguyên tử có $l = 1$ sẽ cho bao nhiêu chùm, và nguyên tử bạc cho bao nhiêu chùm? (c) Vì sao không mômen từ quỹ đạo nào cho được một số chẵn chùm?
+:::
+
+## Các bộ lọc nối tiếp
+
+::: exercise exr:stg-two-filters (Bộ lọc đặt nghiêng) {level=1 kind=computation}
+Nguyên tử ra khỏi bộ lọc $+z$ và gặp bộ lọc thứ hai có trục hợp với $z$ góc $\theta$. (a) Tỉ lệ đi qua là bao nhiêu khi $\theta = 30^\circ$, và khi $\theta = 150^\circ$? (b) Ở góc nào thì một phần tư số nguyên tử đi qua?
+:::
+
+::: exercise exr:stg-filter-chain (Từng bước nhỏ) {level=2 kind=computation}
+Nguyên tử ra khỏi bộ lọc $+z$. (a) Chúng qua một bộ lọc ở $60^\circ$ rồi một bộ lọc ở $120^\circ$, cả hai góc đều đo từ $z$. Bao nhiêu phần trong số đó ra khỏi bộ lọc cuối? (b) So sánh với một bộ lọc duy nhất ở $120^\circ$. (c) Thêm bộ lọc thứ tư ở $180^\circ$. Bao nhiêu phần ra khỏi nó, và bao nhiêu phần sẽ qua một bộ lọc duy nhất ở $180^\circ$?
+:::
+
+::: exercise exr:stg-many-filters (Quay spin bằng các bộ lọc) {level=3 kind=derivation}
+Nguyên tử từ bộ lọc $+z$ đi qua thêm $N$ bộ lọc. Mỗi bộ lọc xoay $180^\circ/N$ so với bộ lọc trước, nên bộ lọc cuối là bộ lọc $-z$. (a) Chứng minh rằng tỉ lệ ra khỏi bộ lọc cuối là $\cos^{2N}(\pi/2N)$. (b) Tính tỉ lệ ấy với $N = 2$, 10 và 100. (c) Chứng minh rằng với $N$ lớn, phần bị mất vào khoảng $\pi^2/(4N)$.
+:::
+
+## Hiệu ứng Zeeman
+
+::: exercise exr:stg-cadmium (Vạch đỏ của cadmi) {level=1 kind=computation}
+Vạch đỏ của cadmi, $\qty{643.847}{nm}$, cho hiệu ứng Zeeman thường. Trong từ trường $\qty{1.00}{T}$, tìm (a) năng lượng giữa hai mức con kề nhau, (b) khoảng cách giữa các vạch theo tần số và (c) theo bước sóng.
+:::
+
+::: exercise exr:stg-zeeman-em (Tỉ số điện tích trên khối lượng từ một vạch) {level=2 kind=data}
+Trong từ trường $\qty{0.500}{T}$, vạch đỏ của cadmi, $\qty{643.847}{nm}$, tách thành ba vạch cách nhau $\qty{9.68}{pm}$. (a) Tìm $e/m$ của điện tích phát ra ánh sáng. (b) So sánh với $e/m_\mathrm{e}$ và với tỉ số của ion hiđrô, $\qty{9.6e7}{C/kg}$. (c) Các vạch của chính Zeeman chỉ bị mở rộng chứ chưa tách. Vì sao như vậy vẫn cho đúng bậc độ lớn?
+:::
+
+::: exercise exr:stg-sunspot-field (Từ trường yếu nhất mà máy quang phổ thấy được) {level=3 kind=estimation}
+Một máy quang phổ Mặt Trời có năng suất phân giải $\lambda/\delta\lambda = 2{,}0 \times 10^5$. Nó quan sát vạch sắt ở $\qty{630.25}{nm}$ có $g_\mathrm{eff} = 2{,}5$, nhìn dọc theo từ trường. (a) Ước lượng từ trường yếu nhất làm vạch tách ra thấy được. (b) Từ trường của Mặt Trời bên ngoài các vết đen vào khoảng $\qty{1e-4}{T}$. Độ tách có cho thấy được từ trường ấy không?
+:::
+
+## Bài thực hành
+
+::: exercise exr:stg-lab-distance (Ra xa hơn) {level=1 kind=computation}
+Nam châm phía trên trong bài thực hành dịch từ $\qty{30}{mm}$ lên $\qty{45}{mm}$. (a) Từ trường, gradient và lực thay đổi bao nhiêu lần? (b) Kiểm tra đáp số bằng bộ số liệu mô phỏng trong @tbl:stg-magnet-record.
+:::
+
+::: exercise exr:stg-lab-moment (Hai mômen từ từ một hàng số liệu) {level=2 kind=data}
+Lấy hàng $z = \qty{40}{mm}$ của @tbl:stg-magnet-record, khi hai cực cùng tên đối diện nhau. (a) Tìm mômen từ của nam châm thứ nhất từ từ trường của nó. (b) Tìm gradient và lực, rồi từ đó tìm mômen từ của nam châm thứ hai. (c) Mômen từ ở câu (b) bằng bao nhiêu magneton Bohr?
 :::

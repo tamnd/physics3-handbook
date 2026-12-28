@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-10-filter-angle.py in Vietnamese.
+'atoms': 'nguyên tử'
+'light': 'ánh sáng'
+'A plot of the fraction that passes, from 0 to 1, against the angle between two filters from 0 to 180 degrees. A solid curve labelled atoms, cos squared of theta over 2, falls smoothly from 1 at 0 degrees through 0.5 at 90 degrees to 0 at 180 degrees. A dashed curve labelled light, cos squared theta, falls from 1 to 0 at 90 degrees and rises back to 1 at 180 degrees. A dot marks 0.5 on the solid curve at 90 degrees.': 'Đồ thị phần đi qua, từ 0 đến 1, theo góc giữa hai bộ lọc từ 0 đến 180 độ. Đường liền ghi nguyên tử, cos bình phương của theta chia 2, giảm đều từ 1 ở 0 độ qua 0,5 ở 90 độ xuống 0 ở 180 độ. Đường nét đứt ghi ánh sáng, cos bình phương theta, giảm từ 1 xuống 0 ở 90 độ rồi tăng lại 1 ở 180 độ. Một chấm đánh dấu 0,5 trên đường liền ở 90 độ.'

@@ -2,7 +2,7 @@
 title: Spectra from fringes
 ---
 
-@sec:coh-temporal went from a spectrum to its fringes. Can we go back, and read the spectrum of a source from the fringes that it makes? Michelson did this in 1891 with his eye as the detector @michelson1892. Today every chemistry laboratory does it with an infrared spectrometer. This section shows how the fringes hold the spectrum, and how to get it out.
+@sec:coh-temporal went from a spectrum to its fringes. Can we go back, and read the spectrum of a source from the fringes that it makes? Michelson did this in 1891 with his eye as the detector [@michelson1892]. Today every chemistry laboratory does it with an infrared spectrometer. This section shows how the fringes hold the spectrum, and how to get it out.
 
 ## The fringes as a transform
 
@@ -16,7 +16,7 @@ This is **Fourier transform spectroscopy**: record the fringes against the path 
 
 ## The beats of the sodium doublet
 
-The yellow light of a sodium lamp is two lines, at \qty{588.995}{nm} and \qty{589.592}{nm} @kramida2026. Each line makes its own fringes, and the two sets slowly fall out of step. With two equal lines of wavenumbers $\sigma_1$ and $\sigma_2$, @eq:coh-interferogram gives
+The yellow light of a sodium lamp is two lines, at \qty{588.995}{nm} and \qty{589.592}{nm} [@kramida2026]. Each line makes its own fringes, and the two sets slowly fall out of step. With two equal lines of wavenumbers $\sigma_1$ and $\sigma_2$, @eq:coh-interferogram gives
 $$ I(x) = 2I_1\left[1 + \cos(\pi\Delta\sigma\,x)\cos(2\pi\bar\sigma x)\right] , $$ {#eq:coh-doublet}
 with the mean $\bar\sigma = (\sigma_1 + \sigma_2)/2$ and the spacing $\Delta\sigma = \sigma_1 - \sigma_2$ (@exr:coh-doublet-sum). The fast cosine makes the fringes. The slow one is the envelope, so the visibility is $\mathcal{V} = \lvert\cos(\pi\Delta\sigma\,x)\rvert$. The fringes fade, vanish, and come back, as beats of two notes do in time (@fig:coh-doublet).
 
@@ -34,7 +34,7 @@ Find the path difference at which the fringes of the sodium doublet first vanish
 *Check.* The number of fringes is $\bar\lambda/\Delta\lambda = 589.29/0.597 = 987$, as the estimate said.
 :::
 
-So a hand on the screw of a Michelson and a sodium lamp measure the spacing of the doublet to a part in a thousand. Michelson went further. He judged by eye the visibility of the fringes of many lines against the path difference. From these curves he inferred the shapes of the lines @michelson1892. Several lines turned out to be doublets or groups too close for any prism of the time. The red line of cadmium gave a smooth curve with no zeros, close to that of one simple line. Michelson later chose it as his standard of length.
+So a hand on the screw of a Michelson and a sodium lamp measure the spacing of the doublet to a part in a thousand. Michelson went further. He judged by eye the visibility of the fringes of many lines against the path difference. From these curves he inferred the shapes of the lines [@michelson1892]. Several lines turned out to be doublets or groups too close for any prism of the time. The red line of cadmium gave a smooth curve with no zeros, close to that of one simple line. Michelson later chose it as his standard of length.
 
 ## The infrared spectrometer
 

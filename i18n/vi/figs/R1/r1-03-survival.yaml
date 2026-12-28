@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-03-survival.py in Vietnamese.
+'summit': 'đỉnh núi'
+'with dilation': 'có giãn thời gian'
+'without dilation': 'không giãn thời gian'
+'measured': 'đo được'
+'A graph of the fraction of muons left, from 0 to 1, against the height above sea level, from 0 to 2000 metres. Both curves start at 1 at the summit, 1907 metres, and fall towards sea level on the left. The solid curve, with time dilation for gamma equal to 9, falls gently to 0.72 at sea level. The dashed curve, without dilation, falls steeply to 0.05. A dot with a short error bar at sea level, at 0.722, marks the measurement of Frisch and Smith and lies on the solid curve.': 'Đồ thị phần muon còn lại, từ 0 đến 1, theo độ cao so với mực nước biển, từ 0 đến 2000 mét. Cả hai đường cong bắt đầu ở 1 tại đỉnh núi, độ cao 1907 mét, rồi giảm dần về phía mực nước biển ở bên trái. Đường liền, có sự giãn thời gian với gamma bằng 9, giảm chậm tới 0,72 ở mực nước biển. Đường nét đứt, không có sự giãn thời gian, giảm nhanh tới 0,05. Một chấm có thanh sai số ngắn ở mực nước biển, tại 0,722, là kết quả đo của Frisch và Smith và nằm trên đường liền.'
