@@ -168,6 +168,36 @@ entries:
     home: S15
     source: GDPT 2018
     note: the area under it is the impulse
+  - en: closed system
+    vi: hệ kín
+    home: S15
+    source: GDPT 2018
+    note: a system with no net outside force on it, so its total momentum stays the same; M1 says isolated system, hệ cô lập
+  - en: speed of approach
+    vi: tốc độ lại gần
+    home: S15
+    source: university textbooks
+    note: how fast two bodies close the gap before a collision
+  - en: speed of separation
+    vi: tốc độ tách ra
+    home: S15
+    source: university textbooks
+    note: how fast two bodies open the gap after a collision; e is its ratio to the speed of approach
+  - en: explosion
+    vi: vụ nổ
+    home: S15
+    source: GDPT 2018
+    note: the parts of a body at rest fly apart, and their total momentum stays zero
+  - en: glancing collision
+    vi: va chạm xiên
+    home: S15
+    source: university textbooks
+    note: a collision in which the bodies leave along different lines; also va chạm lệch tâm
+  - en: video analysis
+    vi: phân tích video
+    home: S15
+    source: school practice
+    note: reading positions frame by frame from a video, as with the program Tracker
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -6268,6 +6298,16 @@ entries:
     home: Q2
     source: university textbooks
     note: whether a state keeps or changes its sign in the mirror x to minus x
+  - en: tunnel splitting
+    vi: độ tách đường hầm
+    home: Q2
+    source: university textbooks
+    note: the difference of the two energies that one level of a well becomes when two equal wells stand side by side
+  - en: quantum well
+    vi: giếng lượng tử
+    home: Q2
+    source: university textbooks
+    note: a crystal layer so thin that the electrons in it have separate energies across the layer
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

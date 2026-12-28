@@ -4126,6 +4126,76 @@
   dim: 1
   unit: 1
   home: E3/09-fabry-perot
+- symbol: 'L'
+  name: distance between the mirrors of a cavity
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: '\nu_m'
+  name: frequency of a mode of a cavity
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: 'R_1'
+  name: reflectance of the first mirror of a cavity
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'R_2'
+  name: reflectance of the second mirror of a cavity
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'W'
+  name: energy stored in a cavity
+  dim: M L^2 T^-2
+  unit: J
+  home: E3/09-fabry-perot
+- symbol: 'W_0'
+  name: energy stored in a cavity at the start
+  dim: M L^2 T^-2
+  unit: J
+  home: E3/09-fabry-perot
+- symbol: '\tau'
+  name: storage time of a cavity
+  dim: T
+  unit: s
+  home: E3/09-fabry-perot
+- symbol: '\tau_0'
+  name: storage time of an empty cavity
+  dim: T
+  unit: s
+  home: E3/09-fabry-perot
+- symbol: 'r_1'
+  name: field reflection of the input mirror
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'r'
+  name: field reflection of a mirror
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'k'
+  name: number of round trips
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'D'
+  name: distance from the image of the focus to the card
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'S'
+  name: step of the squared radius from one ring to the next
+  dim: L^2
+  unit: m^2
+  home: E3/09-fabry-perot
+- symbol: '\alpha'
+  name: part of the light absorbed on each metre of path
+  dim: L^-1
+  unit: 1/m
+  home: E3/09-fabry-perot
 
 # A1 Astronomy
 
@@ -7916,4 +7986,39 @@
   name: state number n of a well
   dim: L^-1/2
   unit: m^-1/2
+  home: Q2/02-stationary-states
+- symbol: 'h'
+  name: step of a grid
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: '\varepsilon'
+  name: energy unit of a grid
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: '\Delta'
+  name: tunnel splitting of a pair of levels
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'b'
+  name: width of a barrier between two wells
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{e}'
+  name: energy of the even state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{o}'
+  name: energy of the odd state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 't_\mathrm{over}'
+  name: time for the way over to the other well
+  dim: T
+  unit: s
   home: Q2/02-stationary-states

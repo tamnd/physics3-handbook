@@ -1,0 +1,9 @@
+key: phyphox-acceleration-g
+type: web
+authors: [phyphox team, RWTH Aachen University]
+title: "Sensor: Acceleration with g"
+url: https://phyphox.org/wiki/index.php?title=Sensor:_Acceleration_with_g
+year: 2016
+accessed: 2026-12-28
+open: true
+note: The page of the phyphox wiki on the experiment "Acceleration with g", last edited 2 September 2016. The experiment gives the raw data of the accelerometer of the phone. The sensor is a tiny mechanical system (MEMS) that measures the pull of gravity as a force on a sample mass, so it reports 9.81 m/s^2 while the phone rests. The virtual sensor "Acceleration (without g)" takes this away and reports zero at rest. The experiment file accelerometer.phyphox of the phyphox-experiments repository shows the x, y and z components and the absolute value. S15 Chapter 6 uses it in lab:imp-drop.

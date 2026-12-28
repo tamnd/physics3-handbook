@@ -1,0 +1,83 @@
+# S15, chapter 6, fig:imp-catch (04-imp-sport.md, ex:imp-egg). An egg of 0.060 kg flies level at 5.0 m/s into a
+# hand, the direction of the egg positive, and the hand moves back a distance d with it while the egg slows steadily
+# to rest. The slider sets the give d, from 1 cm to 30 cm (the bent knees of the text stop in 0.3 m); the example has
+# 2 cm and 20 cm, and the still draws 20 cm with 2 cm for comparison. By eq:imp-give the stop lasts
+# Delta t = 2 d / v_initial, the change of momentum is Delta p = 0 - m v_initial = -0.30 kg m/s for every give, and
+# the mean force of the hand on the egg is F_avg = Delta p / Delta t = -m v_initial^2 / (2 d): -37.5 N for 2 cm and
+# -3.75 N for 20 cm, 64 and 6.4 times the weight m g = 0.589 N.
+inputs:
+  - key: d
+    label:
+      en: "Give of the hand, <var>d</var> (cm)"
+      vi: "Quãng tay lùi, <var>d</var> (cm)"
+    min: 1
+    max: 30
+    step: 1
+    start: 20
+readout:
+  - key: d
+    label:
+      en: "Give of the hand, <var>d</var>"
+      vi: "Quãng tay lùi, <var>d</var>"
+    unit: "cm"
+    digits: 0
+  - key: v0
+    label:
+      en: "Speed of the egg, <var>v</var><sub>initial</sub>"
+      vi: "Tốc độ của quả trứng, <var>v</var><sub>initial</sub>"
+    unit: "m/s"
+    digits: 1
+  - key: dtms
+    label:
+      en: "Time of the stop, Δ<var>t</var> = 2<var>d</var> / <var>v</var><sub>initial</sub>"
+      vi: "Thời gian dừng, Δ<var>t</var> = 2<var>d</var> / <var>v</var><sub>initial</sub>"
+    unit: "ms"
+    digits: 0
+  - key: dp
+    label:
+      en: "Change of momentum, Δ<var>p</var> = 0 − <var>m</var><var>v</var><sub>initial</sub>"
+      vi: "Độ biến thiên động lượng, Δ<var>p</var> = 0 − <var>m</var><var>v</var><sub>initial</sub>"
+    unit: "kg m/s"
+    digits: 2
+  - key: F
+    label:
+      en: "Mean force of the hand, <var>F</var><sub>avg</sub> = Δ<var>p</var> / Δ<var>t</var>"
+      vi: "Lực trung bình của bàn tay, <var>F</var><sub>avg</sub> = Δ<var>p</var> / Δ<var>t</var>"
+    unit: "N"
+    digits: 1
+  - key: w
+    label:
+      en: "Size of the mean force in egg weights, |<var>F</var><sub>avg</sub>| / (<var>m</var><var>g</var>)"
+      vi: "Độ lớn của lực trung bình so với trọng lượng quả trứng, |<var>F</var><sub>avg</sub>| / (<var>m</var><var>g</var>)"
+    digits: 1
+# The say tells a short give (under 5 cm, a large force that can break the egg) and a longer give apart. Each case
+# states the rule with its condition: the change of momentum is the same for every give, so for a steady stop a
+# longer give makes the stop last longer and the mean force smaller, falling as 1/d.
+say:
+  short:
+    en: "The hand gives {d} cm, so the steady stop lasts only {dtms} ms. The change of momentum is {dp} kg m/s, the same for every give. So the mean force of the hand is {F} N, {w} times the weight of the egg. A push this large can easily break the egg. For a steady stop the force falls as 1/d, so a longer give spreads the same impulse over more time."
+    vi: "Tay chỉ lùi {d} cm, nên lần dừng chậm dần đều chỉ kéo dài {dtms} ms. Độ biến thiên động lượng là {dp} kg m/s, như nhau với mọi quãng tay lùi. Vì vậy lực trung bình của bàn tay là {F} N, gấp {w} lần trọng lượng của quả trứng. Lực đẩy lớn như vậy dễ làm vỡ quả trứng. Với lần dừng chậm dần đều, lực tỉ lệ với 1/d, nên tay lùi xa hơn trải cùng xung lượng ra thời gian dài hơn."
+  give:
+    en: "The hand moves back {d} cm with the egg, so the steady stop lasts {dtms} ms. The change of momentum is {dp} kg m/s, the same for every give, and the impulse of the hand equals it. So the mean force of the hand is {F} N, {w} times the weight of the egg. For a steady stop the force falls as 1/d: twice the give, half the force."
+    vi: "Tay lùi {d} cm cùng quả trứng, nên lần dừng chậm dần đều kéo dài {dtms} ms. Độ biến thiên động lượng là {dp} kg m/s, như nhau với mọi quãng tay lùi. Xung lượng của bàn tay bằng đúng giá trị đó. Vì vậy lực trung bình của bàn tay là {F} N, gấp {w} lần trọng lượng của quả trứng. Với lần dừng chậm dần đều, lực tỉ lệ với 1/d: tay lùi xa gấp đôi thì lực chỉ còn một nửa."
+# The values, from python3 with the same steps as the model (mb13 catch_vals.py), from the unrounded inputs.
+checks:
+  # the start: the soft hand of ex:imp-egg, 20 cm: 0.080 s, -3.75 N, 6.4 times the weight
+  - in: {}
+    out: {d: 20, v0: 5.0, dtms: 80.0, dp: -0.3, F: -3.75, w: 6.3710499490316, say: give}
+  # the stiff hand of ex:imp-egg, 2 cm: 0.0080 s, -37.5 N, 64 times the weight
+  - in: {d: 2}
+    out: {dtms: 8.0, dp: -0.3, F: -37.5, w: 63.710499490316, say: short}
+  # the ends of the slider
+  - in: {d: 1}
+    out: {dtms: 4.0, dp: -0.3, F: -75.0, w: 127.420998980632, say: short}
+  - in: {d: 30}
+    out: {dtms: 120.0, dp: -0.3, F: -2.5, w: 4.247366632687734, say: give}
+  # the switch of the says, between 4 cm and 5 cm
+  - in: {d: 4}
+    out: {dtms: 16.0, F: -18.75, w: 31.855249745158, say: short}
+  - in: {d: 5}
+    out: {dtms: 20.0, F: -15.0, w: 25.4841997961264, say: give}
+  # half the give of the start: twice the force, -7.5 N
+  - in: {d: 10}
+    out: {dtms: 40.0, F: -7.5, w: 12.7420998980632, say: give}

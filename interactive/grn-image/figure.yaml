@@ -1,0 +1,51 @@
+# F4, chapter 11, fig:grn-image. A charge of 1.0 nC at the height z0 above a grounded metal sheet, by the image of
+# eq:grn-image. The reader sets z0. The charge drawn into the sheet is densest at the foot, q/(2 pi z0^2), half of it
+# lies within sqrt(3) z0, and the force on the charge is k q^2/(2 z0)^2 (eq:grn-image-force), with k = 8.988e9 N m^2/C^2.
+# At the start, z0 = 1.0 cm, it is the still picture figs/F4/f4-11-image.py with z0 as the unit of length.
+inputs:
+  - key: z0
+    label:
+      en: "Height of the charge <var>z</var><sub>0</sub> (cm)"
+      vi: "Độ cao của điện tích <var>z</var><sub>0</sub> (cm)"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: foot
+    label:
+      en: "charge on the sheet at the foot"
+      vi: "điện tích trên tấm ở chân"
+    unit: "nC/cm²"
+    digits: 3
+  - key: half
+    label:
+      en: "half of the charge within"
+      vi: "một nửa điện tích nằm trong bán kính"
+    unit: "cm"
+    digits: 2
+  - key: force
+    label:
+      en: "pull of the sheet on the charge"
+      vi: "lực tấm kim loại hút điện tích"
+    unit: "µN"
+    digits: 1
+say:
+  near:
+    en: "Computed from the image charge. Close to the sheet the electrons crowd under the charge: {foot} nC on each square centimetre at the foot, half of them within {half} cm, and a pull of {force} µN."
+    vi: "Tính từ điện tích ảnh. Khi điện tích ở gần tấm, các electron dồn lại ngay bên dưới nó: {foot} nC trên mỗi xentimét vuông ở chân, một nửa số đó nằm trong bán kính {half} cm, và lực hút là {force} µN."
+  mid:
+    en: "Computed from the image charge. The sheet holds the charge −1 nC in all, densest at the foot with {foot} nC/cm², half of it within {half} cm. It pulls the charge with {force} µN, as the image would."
+    vi: "Tính từ điện tích ảnh. Tổng điện tích trên tấm là −1 nC, dày nhất ở chân với {foot} nC/cm², một nửa nằm trong bán kính {half} cm. Tấm hút điện tích một lực {force} µN, đúng bằng lực của điện tích ảnh."
+  far:
+    en: "Computed from the image charge. Far from the sheet the same −1 nC spreads thin, {foot} nC/cm² at the foot and half of it within {half} cm, and the pull falls as the square of the height, to {force} µN."
+    vi: "Tính từ điện tích ảnh. Khi điện tích ở xa tấm, vẫn −1 nC ấy trải mỏng ra, {foot} nC/cm² ở chân và một nửa nằm trong bán kính {half} cm, còn lực hút giảm theo bình phương độ cao, chỉ còn {force} µN."
+# At 1 cm: 1/(2 pi) = 0.159 nC/cm^2 at the foot, half within 1.73 cm, and 8.988e9 x (1e-9)^2/(0.02)^2 = 22.47 uN.
+# Half the height gives four times the charge at the foot and four times the force.
+checks:
+  - in: {z0: 1}
+    out: {foot: 0.15915494309189535, half: 1.7320508075688772, force: 22.47, say: mid}
+  - in: {z0: 0.5}
+    out: {foot: 0.6366197723675814, half: 0.8660254037844386, force: 89.88, say: near}
+  - in: {z0: 3}
+    out: {foot: 0.01768388256576615, half: 5.196152422706632, force: 2.4966666666666666, say: far}

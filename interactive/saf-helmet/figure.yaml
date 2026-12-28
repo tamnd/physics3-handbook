@@ -1,0 +1,66 @@
+# B1, chapter 12, fig:saf-head-drop. The spring model of a head of 4.7 kg that hits a flat surface at the speed v: a
+# half sine of peak v w and duration pi/w, with w = sqrt(k/m) (eq:saf-spring-peak). The crush of the liner is v/w.
+# The reader sets the speed and the stiffness of the liner; the bare head, the headform with its scalp, has
+# k = 2800 N/mm. The start values are those of the still picture figs/B1/b1-12-head-drop.py: 5.42 m/s, the flat anvil
+# of EN 1078, and 253 N/mm, the slope measured by mills2003. They give 128 g for 13.5 ms with a crush of 23 mm, and
+# 427 g without the helmet. The liner is 30 mm thick; past 27 mm the foam bottoms out and the model fails.
+inputs:
+  - key: v
+    label:
+      en: "Speed of the head, <var>v</var> (m/s)"
+      vi: "Tốc độ của đầu, <var>v</var> (m/s)"
+    min: 1
+    max: 7
+    step: 0.01
+    start: 5.42
+  - key: k
+    label:
+      en: "Stiffness of the liner, <var>k</var> (N/mm)"
+      vi: "Độ cứng của lớp lót, <var>k</var> (N/mm)"
+    min: 100
+    max: 600
+    step: 1
+    start: 253
+readout:
+  - key: pk
+    label:
+      en: "peak with the helmet"
+      vi: "cực đại khi có mũ"
+    unit: "<var>g</var>"
+    digits: 0
+  - key: tp
+    label:
+      en: "time of the pulse"
+      vi: "thời gian của xung"
+    unit: "ms"
+    digits: 1
+  - key: x
+    label:
+      en: "crush of the liner"
+      vi: "quãng nén của lớp lót"
+    unit: "mm"
+    digits: 1
+  - key: pb
+    label:
+      en: "peak without a helmet"
+      vi: "cực đại khi không có mũ"
+    unit: "<var>g</var>"
+    digits: 0
+say:
+  under:
+    en: "With the helmet the head peaks at {pk} g, under the limit of 250 g, and the liner crushes {x} mm. Without it the head peaks at {pb} g."
+    vi: "Khi có mũ, gia tốc của đầu đạt cực đại {pk} g, dưới giới hạn 250 g, và lớp lót bị nén {x} mm. Khi không có mũ, cực đại là {pb} g."
+  over:
+    en: "With the helmet the head peaks at {pk} g, above the limit of 250 g. The liner is too stiff for this speed."
+    vi: "Khi có mũ, gia tốc của đầu đạt cực đại {pk} g, vượt giới hạn 250 g. Lớp lót quá cứng với tốc độ này."
+  bottom:
+    en: "The liner would crush {x} mm, more than 27 mm of its 30 mm. It bottoms out, and the model no longer holds."
+    vi: "Lớp lót sẽ bị nén {x} mm, quá 27 mm trong 30 mm bề dày của nó. Lớp lót bị nén hết, và mô hình không còn đúng."
+checks:
+  # the start values, the drop of EN 1078 at 5.42 m/s on a liner of 253 N/mm; the values from node with figure.js
+  - in: {}
+    out: {pk: 128.23008867078693, tp: 13.540619710878243, x: 23.360813105129843, pb: 426.5880620430771, say: under}
+  - in: {v: 7, k: 600}
+    out: {pk: 255.03751062154126, tp: 8.79271864339276, x: 19.59166489437111, pb: 550.9439915685497, say: over}
+  - in: {v: 6.5, k: 150}
+    out: {pk: 118.41027278857273, tp: 17.58543728678552, x: 36.384520518117775, pb: 511.59084931365334, say: bottom}

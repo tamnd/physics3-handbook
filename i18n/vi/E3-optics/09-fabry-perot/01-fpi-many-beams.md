@@ -6,19 +6,19 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bản thủy tinh trần phản xạ khoảng 4 phần trăm ánh sáng ở mỗi mặt. Ánh sáng đi vào bản sẽ phản xạ đi lại bên trong. Nhưng mỗi lượt đi về chỉ giữ lại 4 phần trăm của 4 phần trăm. Trong ánh sáng đi qua, chùm thứ hai yếu hơn chùm thứ nhất hơn 600 lần. Hai chùm mang gần như toàn bộ ánh sáng, và Chương 7 đã cộng chúng. Giờ hãy phủ cả hai mặt sao cho mỗi mặt phản xạ 90 phần trăm. Khi đó ánh sáng phản xạ nhiều lần rồi mới tắt dần, và mỗi lần phản xạ thêm một chùm. Mục này cộng tất cả các chùm đó cùng lúc, bằng tổng của một cấp số nhân.
+Bản thủy tinh trần phản xạ khoảng 4 phần trăm ánh sáng ở mỗi mặt. Ánh sáng đi vào bản sẽ phản xạ đi lại bên trong. Nhưng mỗi vòng đi về chỉ giữ lại 4 phần trăm của 4 phần trăm. Trong ánh sáng đi qua, chùm thứ hai yếu hơn chùm thứ nhất hơn 600 lần. Hai chùm mang gần như toàn bộ ánh sáng, và Chương 7 đã cộng chúng. Giờ hãy phủ cả hai mặt sao cho mỗi mặt phản xạ 90 phần trăm. Khi đó ánh sáng phản xạ nhiều lần rồi mới tắt dần, và mỗi lần phản xạ thêm một chùm. Mục này cộng tất cả các chùm đó cùng lúc, bằng tổng của một cấp số nhân.
 
 ## Các chùm giữa hai gương
 
-Lấy hai gương phẳng, song song với nhau và cách nhau $d$, với môi trường chiết suất $n$ ở giữa. Mỗi gương phản xạ phần $R$ của độ rọi năng lượng và cho đi qua phần $T$. Ánh sáng bước sóng $\lambda$ gặp gương thứ nhất. Trong khe, ánh sáng đi theo góc $\theta$ so với pháp tuyến, và lại tách ra ở mỗi gương. Một phần đi ra qua gương thứ hai, phần còn lại quay về cho một lượt đi về nữa (@fig:fpi-beams).
+Lấy hai gương phẳng, song song với nhau và cách nhau $d$, với môi trường chiết suất $n$ ở giữa. Mỗi gương phản xạ phần $R$ của độ rọi năng lượng và cho đi qua phần $T$. Ánh sáng bước sóng $\lambda$ gặp gương thứ nhất. Trong khe, ánh sáng đi theo góc $\theta$ so với pháp tuyến, và lại tách ra ở mỗi gương. Một phần đi ra qua gương thứ hai, phần còn lại quay về cho một vòng đi về nữa (@fig:fpi-beams).
 
 ::: figure fig:fpi-beams {fig=e3-09-beams width=1}
-Nhiều chùm giữa hai gương song song, vẽ xiên để tách chúng ra. Chùm có trường $E_0$ đi vào từ bên trái. Ở mỗi gương, một phần ánh sáng phản xạ và một phần đi qua. Các chùm đi ra bên phải có trường $TE_0$, $TRE_0$, $TR^2E_0$, và cứ thế. Mỗi chùm chậm hơn chùm trước một lượt đi về. Các chùm đi ra bên trái được vẽ mờ.
+Nhiều chùm giữa hai gương song song, vẽ xiên để tách chúng ra. Chùm có trường $E_0$ đi vào từ bên trái. Ở mỗi gương, một phần ánh sáng phản xạ và một phần đi qua. Các chùm đi ra bên phải có trường $TE_0$, $TRE_0$, $TR^2E_0$, và cứ thế. Mỗi chùm chậm hơn chùm trước một vòng đi về. Các chùm đi ra bên trái được vẽ mờ.
 :::
 
 Chùm thứ nhất đi ra bên phải đã qua cả hai gương, mỗi gương một lần. Khi tới vuông góc, trường của chùm này là $TE_0$. Lí do là các hệ số của trường khi vào và khi ra khỏi một mặt nhân với nhau thành $T$. Với mặt giữa hai chiết suất $n_1$ và $n_2$, hai hệ số đó là $2n_1/(n_1 + n_2)$ và $2n_2/(n_1 + n_2)$. Tích của chúng là $T$ của @eq:frs-normal-rt. Gương có lớp phủ cũng tuân theo quy tắc này.
 
-Mỗi chùm sau đã đi thêm một lượt đi về trong khe. Trên đường đi, chùm phản xạ hai lần, mỗi gương một lần. Hai lần phản xạ nhân trường với $r^2 = R$. Lượt đi về cũng thêm quang lộ $2nd\cos\theta$ như trong màng mỏng (@eq:ifr-film-path), và quang lộ này cho pha
+Mỗi chùm sau đã đi thêm một vòng đi về trong khe. Trên đường đi, chùm phản xạ hai lần, mỗi gương một lần. Hai lần phản xạ nhân trường với $r^2 = R$. Vòng đi về cũng thêm quang lộ $2nd\cos\theta$ như trong màng mỏng (@eq:ifr-film-path), và quang lộ này cho pha
 $$ \delta = \frac{4\pi nd\cos\theta}{\lambda} . $$ {#eq:fpi-delta}
 Pha mà hai lần phản xạ thêm vào cũng được tính trong $\delta$. Vậy các trường đi ra bên phải là $TE_0$, $TE_0Re^{i\delta}$, $TE_0R^2e^{2i\delta}$, và cứ thế. Mỗi trường bằng trường trước nhân với cùng một số phức $Re^{i\delta}$.
 
@@ -50,7 +50,7 @@ Các phasor của những chùm đi ra khỏi cặp gương có $R = 0{,}80$, n�
 @fig:fpi-airy vẽ @eq:fpi-airy-lossless với ba độ phản xạ. Ở chỗ $\delta$ là một số nguyên vòng, $\sin(\delta/2) = 0$ và toàn bộ ánh sáng đi qua, dù $R$ bằng bao nhiêu. Ở giữa hai đỉnh, tại $\delta = \pi$, độ truyền qua giảm tới giá trị nhỏ nhất $1/(1 + F) = (1 - R)^2/(1 + R)^2$.
 
 ::: figure fig:fpi-airy {fig=e3-09-airy width=1 interactive=fpi-airy}
-Hàm truyền qua Airy $I_\mathrm{t}/I_0$ của hai gương không hấp thụ gì, theo pha $\delta$ của một lượt đi về, với $R = 0{,}04$, 0,50 và 0,90. Các hệ số độ mịn là $F = 0{,}17$, 8,0 và 360. Thủy tinh trần cho gợn sóng nhẹ, còn gương tốt cho các đỉnh hẹp với gần như không có ánh sáng giữa chúng. Trong hình động, hãy đặt độ phản xạ và pha, rồi xem các đỉnh nhọn dần và đường xoắn ốc của các phasor khép lại.
+Hàm truyền qua Airy $I_\mathrm{t}/I_0$ của hai gương không hấp thụ gì, theo pha $\delta$ của một vòng đi về, với $R = 0{,}04$, 0,50 và 0,90. Các hệ số độ mịn là $F = 0{,}17$, 8,0 và 360. Thủy tinh trần cho gợn sóng nhẹ, còn gương tốt cho các đỉnh hẹp với gần như không có ánh sáng giữa chúng. Trong hình động, hãy đặt độ phản xạ và pha, rồi xem các đỉnh nhọn dần và đường xoắn ốc của các phasor khép lại.
 :::
 
 Đỉnh rộng bao nhiêu? Gần đỉnh ở $\delta = 2\pi m$, đặt $\delta = 2\pi m + x$ với $x$ nhỏ. Khi đó $\sin^2(\delta/2) = \sin^2(x/2)$, gần bằng $x^2/4$. Độ truyền qua bằng nửa giá trị đỉnh ở chỗ $Fx^2/4 = 1$, tức tại $x = \pm 2/\sqrt{F}$. Vậy độ rộng toàn phần của đỉnh ở nửa chiều cao là

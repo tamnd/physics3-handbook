@@ -1218,17 +1218,20 @@
 - id: point-load-response
   term:
     en: response to a point load
-  home: F4/11-green
+    vi: đáp ứng với tải điểm
+  home: F4/11-green/01-grn-string
   prerequisites: [impulse-response]
 - id: reciprocity-of-response
   term:
     en: reciprocity of response
-  home: F4/11-green
+    vi: tính thuận nghịch của đáp ứng
+  home: F4/11-green/02-grn-construction
   prerequisites: [point-load-response]
 - id: retarded-response
   term:
     en: retarded response
-  home: F4/11-green
+    vi: đáp ứng trễ
+  home: F4/11-green/03-grn-oscillator
   prerequisites: [point-load-response]
 - id: tensor-transformation-rule
   term:

@@ -17,7 +17,7 @@ Poincaré đặt tên cho các phép biến đổi này. Trong một bài báo v
 :::
 
 ::: note {for=history}
-Năm 1905, Einstein suy ra phép biến đổi từ hai tiên đề của ông và các đồng hồ của @sec:pst-synchronising [@einstein1905d]. Thời gian $t'$ của ông là số đọc của các đồng hồ thuộc hệ quy chiếu chuyển động. Đó là bước mà Lorentz và Poincaré chưa bước tới. Cách suy ra trong @sec:lrt-derivation theo tinh thần của ông, với ít bước hơn.
+Năm 1905, Einstein suy ra phép biến đổi từ hai tiên đề của ông và các đồng hồ của @sec:pst-synchronising [@einstein1905d]. Thời gian $t'$ của ông là số chỉ của các đồng hồ thuộc hệ quy chiếu chuyển động. Đó là bước mà Lorentz và Poincaré chưa bước tới. Cách suy ra trong @sec:lrt-derivation theo tinh thần của ông, với ít bước hơn.
 :::
 
 ::: note {for=history}

@@ -55,3 +55,59 @@ The interference filter of @fig:fpi-filter passes \qty{532}{nm} along the normal
 ::: exercise exr:fpi-beetle-angle {level=3 kind=context}
 Take the model beetle of @fig:fpi-beetle: ten pairs of layers with the indices 1.7 and 1.5 on 1.56, made for \qty{530}{nm}. (a) Find the thickness of each layer and of the whole stack. (b) Check the peak reflectance 0.81 with @eq:fpi-stack, and find it for twenty pairs. (c) Treat the stack as one material with the mean index 1.6, and use the formula of @exr:fpi-filter-tilt (a). Find the peak at $45^\circ$ and at $70^\circ$. (d) The same beetle seen in the sunlight looks green from above and blue from the side. Explain why a painted model of the beetle would not do this.
 :::
+
+## Cavities
+
+::: exercise exr:fpi-mode-count {level=1 kind=computation}
+A helium-neon laser at \qty{632.8}{nm} has mirrors \qty{15.0}{cm} apart. Its gain is larger than its loss over a band \qty{1.2}{GHz} wide (@fig:fpi-exr-modes). (a) Find the spacing of the modes. (b) Explain why one or two modes run, by where the comb sits. (c) Find the change of length that moves a mode by one spacing. (d) The tube grows by \qty{0.10}{\micro m}. Find how far each mode moves in frequency, and in which direction.
+
+::: figure fig:fpi-exr-modes {fig=e3-09-exr-modes width=0.75}
+The gain curve of a helium-neon laser against the offset of the frequency from the centre of the line. The shaded band, \qty{1.2}{GHz} wide, is where the gain is larger than the loss. Below it lies a comb of modes, $c/(2L)$ apart.
+:::
+:::
+
+::: exercise exr:fpi-photon-lifetime {level=1 kind=computation}
+A cavity \qty{0.50}{m} long in air has mirrors with $R_1 = 0.98$ and $R_2 = 0.95$. (a) Find the storage time from @eq:fpi-storage. (b) Find the width of a peak, the free spectral range and the finesse. (c) Find the finesse from @eq:fpi-finesse with $R = \sqrt{R_1R_2}$. Explain why the two values differ by a few percent.
+:::
+
+::: exercise exr:fpi-ringdown {level=2 kind=computation}
+A cavity \qty{0.50}{m} long has two mirrors with $R = 0.9999$. A short pulse of light fills it, and a detector behind one mirror records the light that leaks out (@fig:fpi-exr-ringdown). (a) Find the storage time of the empty cavity. (b) A gas fills the cavity and absorbs the part $\alpha$ of the light on each metre of path. Show that $1/\tau = 1/\tau_0 + c\alpha$, where $\tau_0$ is the storage time without the gas. (c) With the gas the storage time is \qty{12.0}{\micro s}. Find $\alpha$, and the part of the light that one pass through \qty{0.50}{m} of gas absorbs. (d) Explain why the cavity can measure an absorption far too weak for one pass.
+
+::: figure fig:fpi-exr-ringdown {fig=e3-09-exr-ringdown width=0.75}
+The power that leaks out of a cavity after a short pulse, against the time, on a logarithmic scale. The straight lines are the empty cavity, with $\tau_0$, and the cavity filled with a gas that absorbs, with the shorter $\tau$.
+:::
+:::
+
+::: exercise exr:fpi-mode-cleaner {level=2 kind=computation}
+Before the light of LIGO reaches the arms, it passes a ring cavity of three mirrors in a triangle, the input mode cleaner. The light goes round the triangle in one direction, a round trip of \qty{32.9}{m}, and the finesse is 500 [@aasi2015] (@fig:fpi-exr-ring). (a) Find the free spectral range, $c$ divided by the round trip. (b) Find the width of a peak. (c) Find the storage time and the number of round trips that the light survives. (d) Find the loss of one round trip, and compare it with $2\pi/\mathcal{F}$. (e) Explain why light whose frequency drifts off a peak is turned back by this cavity.
+
+::: figure fig:fpi-exr-ring {fig=e3-09-exr-ring width=0.75}
+The input mode cleaner of LIGO, from above, not to scale. The light enters through one mirror, goes round the triangle of three mirrors, and leaves through another. The round trip is \qty{32.9}{m}.
+:::
+:::
+
+::: exercise exr:fpi-arm-phase {level=3 kind=derivation}
+An arm of LIGO has an input mirror with the field reflection $-r$ from outside and $r$ from inside. Its transmissions in and out multiply to $1 - r^2$. The far mirror reflects all the light, and $\delta$ is the phase of one round trip (@fig:fpi-exr-arm). (a) Add the beams that come back out, as in @exr:fpi-reflected-sum. Show that the reflected field is $E_\mathrm{r} = E_0(e^{i\delta} - r)/(1 - re^{i\delta})$. (b) Show that $\lvert E_\mathrm{r}\rvert = \lvert E_0\rvert$ for every $\delta$. (c) Near $\delta = 0$, show that the phase of $E_\mathrm{r}$ is $\delta(1 + r)/(1 - r)$. (d) For $T = 1 - r^2 = 0.014$, find $(1 + r)/(1 - r)$ and compare it with $4/T$. Explain why the arm is more sensitive to its length than one round trip.
+
+::: figure fig:fpi-exr-arm {fig=e3-09-exr-arm width=0.75}
+An arm cavity. (a) The input mirror, with the field reflection $-r$ from outside and $r$ from inside, and the far mirror, which reflects all the light. The incident field is $E_0$ and the reflected field $E_\mathrm{r}$. (b) The phase of $E_\mathrm{r}$ against $\delta$ for $T = 0.014$. It jumps by a whole turn near $\delta = 0$. The dashed line, of slope 1, is the phase of one round trip.
+:::
+:::
+
+## The lab
+
+::: exercise exr:fpi-lab-slide {level=2 kind=computation}
+The lab is repeated with a microscope slide \qty{25}{mm} wide. The caliper gives $d = \qty{1.02}{mm}$, and the slide stands $L = \qty{0.200}{m}$ from the card (@fig:fpi-exr-slide). The laser has \qty{650}{nm}. The first four dark rings have the radii 9.6, 15.8, 20.1 and \qty{23.6}{mm}. (a) Find $r_p^2$ for each ring and the mean step. (b) Find the index of the glass with @eq:fpi-plate-index. (c) Find the angle of the fourth ring, and the largest focal length of a lens that fills it with a beam \qty{1.5}{mm} wide. (d) The slide is centred on the axis. The light for the $p$-th ring meets it at the distance $L\theta_p$ from the axis. Show that the slide catches the light of the fourth ring. The fifth ring would lie at \qty{26.7}{mm}; show that the slide misses its light.
+
+::: figure fig:fpi-exr-slide {fig=e3-09-exr-slide width=0.75}
+The lab with a microscope slide, seen from the side, not to scale. The cone of light from the focus in the card is wider than the slide. Only the rays that meet the slide come back to the card as rings.
+:::
+:::
+
+::: exercise exr:fpi-lab-wedge {level=3 kind=context}
+In the lab the window glass is slid sideways in its own plane by \qty{5.0}{cm}. In this move six dark rings shrink into the centre and vanish (@fig:fpi-exr-wedge). (a) The order at the centre is $m_0 = 2nd/\lambda$. Show that one ring vanishes at the centre when $d$ falls by $\lambda/(2n)$. (b) Find this step for $n = 1.52$ and \qty{650}{nm}. Find the change of thickness over the \qty{5.0}{cm}, and the angle between the two faces. (c) Explain why the caliper of the lab cannot see this change. (d) Explain why rings that grow out of the centre mean that the glass is thicker there.
+
+::: figure fig:fpi-exr-wedge {fig=e3-09-exr-wedge width=0.75}
+A glass plate whose faces are not exactly parallel, with the angle drawn far too large. The plate slides sideways across the cone of light. The thickness where the light meets it changes, and the rings on the card grow or shrink.
+:::
+:::
