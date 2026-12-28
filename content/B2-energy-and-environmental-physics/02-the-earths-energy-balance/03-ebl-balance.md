@@ -15,8 +15,8 @@ $$ \frac{S_0}{4}(1-\alpha) = F_\text{out} . $$ {#eq:ebl-balance}
 
 The left side uses the factor 4 of @eq:ebl-quarter and the share $1-\alpha$ of @eq:ebl-albedo. The right side is the mean infrared flux that leaves the top of the air. A planet out of balance warms or cools until the two sides match. @fig:ebl-balance draws both sides against the temperature of a body that sends out infrared as a black body, with $\varepsilon = 1$.
 
-::: figure fig:ebl-balance {fig=b2-02-balance width=0.85}
-The two sides of the energy balance against the temperature. The flat line is the sunlight that the Earth absorbs, $\qty{241.2}{W/m^2}$, from $S_0 = \qty{1361}{W/m^2}$ and $\alpha = 0.291$. The curve is the infrared $\sigma T^4$ of a black body. They cross at $\qty{255}{K}$. Below that temperature the absorbed sunlight is larger and the body warms; above it the body cools.
+::: figure fig:ebl-balance {fig=b2-02-balance width=0.85 interactive=ebl-balance}
+The two sides of the energy balance against the temperature. The flat line is the sunlight that the Earth absorbs, $\qty{241.2}{W/m^2}$, from $S_0 = \qty{1361}{W/m^2}$ and $\alpha = 0.291$. The curve is the infrared $\sigma T^4$ of a black body. They cross at $\qty{255}{K}$. Below that temperature the absorbed sunlight is larger and the body warms; above it the body cools. In the moving figure sliders set $S_0$ and $\alpha$, and the lines cross at $T_\mathrm{e}$.
 :::
 
 The crossing is stable. A body colder than the crossing takes in more than it sends out, so it warms. A body warmer than the crossing sends out more, so it cools. Either way it moves back to the crossing.
@@ -84,7 +84,7 @@ At the equator the daily mean of the sunlight is $S_0(1-\alpha)/\pi$, as in @sec
 
 The model fails for the mean of $T$. With nights at absolute zero, it gives a mean of $\qty{164.3}{K}$ at the equator, against the measured $\qty{217.0}{K}$. The real ground stores heat in the day and gives it off at night, which keeps the night near $\qty{100}{K}$. The heat capacity moves the mean of $T$ a great deal, and the mean of $T^4$ little. Over the whole Moon, @eq:ebl-te with $\alpha = 0.11$ gives $T_\mathrm{e} = \qty{270.3}{K}$. Yet the mean temperature of its equator is only $\qty{217.0}{K}$, and the poles are colder still. A planet with oceans and air that carry heat to the night side has a mean temperature closer to its $T_\mathrm{e}$.
 
-This answers the question of the opening of the chapter. An Earth without air would also have no clouds, so its albedo would be near that of the ground, 0.125. @eq:ebl-te then gives $T_\mathrm{e} = \qty{269.2}{K}$, or $-\qty{4.0}{°C}$. With hot days and cold nights, like the Moon, its mean temperature would be lower still. The real Earth, with its air, has a mean surface temperature near $\qty{288}{K}$. Chapter 3 explains the difference.
+This answers the question of the opening of the chapter. An Earth without air would also have no clouds, so its albedo would be near that of the ground, 0.125. @eq:ebl-te then gives $T_\mathrm{e} = \qty{269.2}{K}$, or $-\qty{4.0}{°C}$. With hot days and cold nights, like the Moon, its mean temperature would be lower still. The real Earth, with its air, has a mean surface temperature near $\qty{288}{K}$ [@williams2024earth]. @sec:ebl-planets compares it with the other planets, and Chapter 3 explains the difference.
 
 ## Balance over the whole Earth, not at each place
 

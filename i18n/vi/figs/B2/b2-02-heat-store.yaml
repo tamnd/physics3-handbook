@@ -1,0 +1,11 @@
+# The labels of figs/B2/b2-02-heat-store.py in Vietnamese.
+'ocean': 'đại dương'
+'land': 'đất liền'
+'ice': 'băng'
+'air': 'không khí'
+'339 ZJ, 89 \%': '339 ZJ, 89 \%'
+'23 ZJ, 6 \%': '23 ZJ, 6 \%'
+'15 ZJ, 4 \%': '15 ZJ, 4 \%'
+'3.8 ZJ, 1 \%': '3,8 ZJ, 1 \%'
+? 'A bar chart of energy in zettajoules, from 0 to 400, with four bars from the top: ocean 339 ZJ, 89 percent; land 23 ZJ, 6 percent; ice 15 ZJ, 4 percent; air 3.8 ZJ, 1 percent. The bar of the ocean is far longer than the other three together.'
+: 'Một biểu đồ cột năng lượng theo zettajun, từ 0 đến 400, với bốn cột từ trên xuống: đại dương 339 ZJ, 89 phần trăm; đất liền 23 ZJ, 6 phần trăm; băng 15 ZJ, 4 phần trăm; không khí 3,8 ZJ, 1 phần trăm. Cột của đại dương dài hơn nhiều so với ba cột kia gộp lại.'
