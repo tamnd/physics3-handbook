@@ -40,9 +40,9 @@ def saturation_fig(a, b):
     a.point((30, PS30), r=1.6)
     a.point((30, PV), r=1.6)
     a.text((30, PV), "the air", pos="right", halo=True)
-    a.text((30, PS30), "saturated", pos="right", halo=True)
+    a.text((29.2, PS30 + 3), "saturated", pos="above left", halo=True)
     a.text((TD + 0.4, 12.0), "dew point 23.9 °C", pos="right", halo=True)
-    a.label((36, es_data(36.0)), r"p_\mathrm{s}(T)", pos="left")
+    a.label((36.2, 68.0), r"p_\mathrm{s}(T)", pos="left")
     a.caption = "the saturation curve"
     ph.plot_frame(b, 0, 50, -0.3, 0.1, x="T", xunit="°C", y=r"\varepsilon", yunit=r"\%",
                   xticks=[0, 10, 20, 30, 40, 50], yticks=[-0.3, -0.2, -0.1, 0, 0.1],

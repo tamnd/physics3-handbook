@@ -75,3 +75,49 @@ In early summer, a west wind crosses the Trường Sơn range from Laos into cen
 ::: figure fig:wth-exr-mountain {fig=b1-11-exr-mountain width=0.85}
 Damp air crosses a ridge. It starts at the foot, $\qty{200}{m}$ up, at $\qty{27}{°C}$ with the dew point $\qty{23}{°C}$. It rises over the crest at $\qty{1700}{m}$ and comes down to the coast at sea level. A cloud sits on the slope that faces the wind, and rain falls from it. The sketch is not to scale.
 :::
+
+## Clouds and fog
+
+::: exercise exr:wth-kelvin (Drops on nothing) {level=1 kind=computation}
+A drop of pure water of radius $r$ grows only in air whose vapour pressure is above saturation by the fraction $\qty{1.1}{nm}/r$ (@sec:wth-clouds). (a) Find that fraction, in percent, for $r = \qty{0.05}{µm}$, $\qty{0.5}{µm}$ and $\qty{5}{µm}$. (b) The air in a cloud is $0.5\,\%$ above saturation. What is the smallest drop of pure water that can grow in it? (c) Drops start on grains of sea salt far smaller than your answer to (b). What does the salt do?
+:::
+
+::: exercise exr:wth-bottle-hard (A harder squeeze) {level=2 kind=computation}
+Repeat @ex:wth-bottle with a harder squeeze. The saturated air at $\qty{25.0}{°C}$ is held at $\qty{108.0}{kPa}$ and released fast to $\qty{101.3}{kPa}$. (a) Find the temperature after the release. (b) Find the vapour pressure and the dew point after the release. (c) By how many kelvins is the air below its dew point? Compare with the gentler squeeze of the example. (d) Now the bottle is opened slowly, so that the air stays at $\qty{25.0}{°C}$. What is its relative humidity after the release, and does a cloud form?
+:::
+
+::: exercise exr:wth-fog-night (A night of fog) {level=2 kind=data}
+@fig:wth-exr-fog shows the reports of Noi Bai from 18:00 on 1 February to 12:00 on 2 February 2024. The wind was $\qty{2.1}{m/s}$ or less all night. (a) At 18:00 the air was at $\qty{21}{°C}$ with the dew point $\qty{18}{°C}$. Find the cloud base by @eq:wth-cloud-base and compare it with the reported $\qty{427}{m}$. (b) From 2:00 to 9:00 the airport reported fog. What does the rule give when $T = T_\mathrm{d}$, and what did the airport report? (c) At 12:00 the air was at $\qty{23}{°C}$ with the dew point $\qty{20}{°C}$, and the base was reported at $\qty{305}{m}$. Explain in a sentence or two how the fog went.
+:::
+
+::: figure fig:wth-exr-fog {fig=b1-11-exr-fog width=1}
+A night of fog at Noi Bai, 1 to 2 February 2024, local time [@smith2011]. (a)~The temperature $T$ and the dew point $T_\mathrm{d}$ in the hourly reports. (b)~The reported height of the lowest cloud. The band marks the hours with fog, when the airport could not see the sky and gave the height to which it could see upward.
+:::
+
+::: exercise exr:wth-thunder-climb (How fast a storm cloud climbs) {level=3 kind=estimation}
+Cloud air leaves its base at $\qty{1}{km}$ at the temperature of the air around, $\qty{24}{°C}$. Inside the cloud it cools by $\qty{4.5}{K/km}$, while the air around cools by $\qty{6.0}{K/km}$. (a) How much warmer than the air around is the cloud air at $\qty{5}{km}$? (b) The upward force on each kilogram of warm air is about $g\,\Delta T/T$. Find it at $\qty{5}{km}$. (c) Estimate the work done on each kilogram from $\qty{1}{km}$ to $\qty{5}{km}$, and the speed it would reach if none of it were lost. (d) Measured upward winds in thunderstorms are often 10 to $\qty{20}{m/s}$. Name one thing that takes away part of the speed.
+:::
+
+## Fronts and storms
+
+::: exercise exr:wth-surge-depth (The depth of the January surge) {level=2 kind=data}
+In the cold surge of January 2024 (@fig:wth-week), the pressure at Noi Bai rose by $\qty{21}{hPa}$ in three days, from about $\qty{1011}{hPa}$. The night temperature fell by $\qty{9}{K}$, to $\qty{11}{°C}$. (a) Use the model of @ex:wth-front-depth to find the depth of the cold air. (b) Compare it with the depth of the front of 19 March. (c) The model of one layer gives too large a depth here. Name two things that it leaves out.
+:::
+
+::: exercise exr:wth-front-slope (Under the wedge) {level=1 kind=computation}
+A cold front rises $\qty{1}{m}$ for each $\qty{80}{m}$ along the ground. (a) How far behind the front at the ground is the cold air $\qty{1.5}{km}$ deep? (b) The front moves at $\qty{30}{km/h}$. How long after the front passes your home is the cold air that deep above you? (c) Why do the cloud and the rain of a cold front last for a shorter time than those of a warm front?
+:::
+
+::: exercise exr:wth-yagi-where (Where was Yagi?) {level=2 kind=data}
+At Noi Bai on 7 and 8 September 2024 the wind blew from $300°$ at 14:00, from $350°$ at 20:00, from $50°$ at 22:00 and from $120°$ at 6:00 the next morning (@fig:wth-yagi-turn). (a) Use the rule of Buys Ballot, with the wind turned $30°$ in towards the low, to find the direction of the low at each time. (b) Sketch the path of the low past the airport. (c) Had the centre passed to the north of the airport, which way would the wind have turned?
+:::
+
+::: exercise exr:wth-typhoon-rain (The heat in the rain) {level=2 kind=computation}
+A typhoon drops $\qty{100}{mm}$ of rain in a day over a disc of radius $\qty{100}{km}$. (a) Find the mass of the rain. (b) Find the latent heat released when that much vapour condenses, with $L = \qty{2.45}{MJ/kg}$. (c) Find the mean power in watts. How many power stations of $\qty{1}{GW}$ would match it?
+:::
+
+## The lab
+
+::: exercise exr:wth-lab-cup (How good is the cup?) {level=2 kind=data}
+Use the sample readings of @lab:wth-home-station, or your own. (a) For each day find the cup reading minus the airport dew point. Find the mean and the standard deviation. (b) The cup reads low because its wall is warmer than the water. If you add the mean of (a) back to each reading, how does the cloud base from the cup change? (c) Find the mean of the corrected base minus the reported base. Is the cup or the rounding of the airport report the larger source of error?
+:::

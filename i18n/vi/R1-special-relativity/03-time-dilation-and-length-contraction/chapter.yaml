@@ -1,0 +1,11 @@
+source: content/R1-special-relativity/03-time-dilation-and-length-contraction/chapter.yaml
+source_hash: "a34c1e6a"
+translator: agent
+reviewed_by: ""
+title: Sự giãn thời gian và sự co độ dài
+budget: 30
+concepts: [time-dilation, mean-life-of-a-moving-particle, length-contraction]
+figures: [r1-03-opening, r1-03-reciprocal, r1-03-fs-setup, r1-03-fs-counts, r1-03-survival, r1-03-ring, r1-03-ring-decay, r1-03-rod, r1-03-two-frames]
+sims: []
+data: [frisch-smith-1963, bailey-1977]
+sources: [rossi1941, frisch1963, bailey1977, navas2024, taylor1992, french1968, morin2017]

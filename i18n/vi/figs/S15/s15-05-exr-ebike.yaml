@@ -1,0 +1,13 @@
+# The labels of figs/S15/s15-05-exr-ebike.py in Vietnamese.
+'$90\,\%$': '$90\,\%$'
+'$95\,\%$': '$95\,\%$'
+'$80\,\%$': '$80\,\%$'
+'charger': 'bộ sạc'
+'battery': 'pin'
+'motor': 'động cơ điện'
+'from the socket': 'từ ổ cắm'
+'$1000\,\mathrm{J}$': '$1000\,\mathrm{J}$'
+'work at': 'công ở'
+'the wheel': 'bánh xe'
+'thermal energy': 'nhiệt năng'
+'A Sankey diagram drawn as broad bands. A grey band marked 1000 J from the socket enters from the left. Above the band stand the charger, 90 %, the battery, 95 %, and the motor, 80 %. At each of them an amber band bends down, marked thermal energy at the first one. The band of the battery is the thinnest and the band of the motor the widest. The rest runs on to an arrow head on the right, marked work at the wheel.': 'Một biểu đồ Sankey vẽ bằng các dải rộng. Một dải màu xám ghi 1000 J từ ổ cắm đi vào từ bên trái. Phía trên dải là bộ sạc, 90 %, pin, 95 %, và động cơ điện, 80 %. Tại mỗi bộ phận, một dải màu hổ phách uốn xuống, dải đầu tiên ghi nhiệt năng. Dải của pin mảnh nhất và dải của động cơ điện rộng nhất. Phần còn lại chạy tiếp tới một đầu mũi tên bên phải, ghi công ở bánh xe.'

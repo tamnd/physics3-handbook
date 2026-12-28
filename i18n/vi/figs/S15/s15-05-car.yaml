@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-05-car.py in Vietnamese.
+'chemical energy': 'năng lượng hóa học'
+'$\text{of the fuel, } 100\,\mathrm{J}$': '$\text{của nhiên liệu, } 100\,\mathrm{J}$'
+'work that drives the car': 'công làm xe chạy'
+'$30\,\mathrm{J}\;(30\,\%)$': '$30\,\mathrm{J}\;(30\,\%)$'
+'thermal energy': 'nhiệt năng'
+'$70\,\mathrm{J}\;(70\,\%)$': '$70\,\mathrm{J}\;(70\,\%)$'
+'A Sankey diagram drawn as broad bands. A band 100 J wide enters from the left, marked chemical energy of the fuel. Part way along it splits. The upper part, 30 J or 30 %, runs straight on to an arrow head on the right, marked work that drives the car. The lower part, 70 J or 70 %, bends down to an arrow head at the bottom, marked thermal energy.': 'Một biểu đồ Sankey vẽ bằng các dải rộng. Một dải rộng 100 J đi vào từ bên trái, ghi năng lượng hóa học của nhiên liệu. Đến giữa đường nó tách làm hai. Phần trên, 30 J hay 30 %, chạy thẳng tới một đầu mũi tên bên phải, ghi công làm xe chạy. Phần dưới, 70 J hay 70 %, uốn xuống tới một đầu mũi tên ở dưới, ghi nhiệt năng.'

@@ -27,7 +27,7 @@ phbFigure("exo-wobble", (function () {
   }
   function sig(x, vi) {                                   // three significant figures, with the comma in Vietnamese
     var s = String(Number(x.toPrecision(3)));
-    if (Math.abs(x) >= 1e4 || (Math.abs(x) < 1e-3 && x !== 0)) s = x.toExponential(2);
+    if (Math.abs(x) >= 1e5 || (Math.abs(x) < 1e-3 && x !== 0)) s = x.toExponential(2);
     return vi ? s.replace(".", ",") : s;
   }
   function band(K) { return K >= 10 ? "big" : K >= 1 ? "mid" : K >= 0.1 ? "small" : "lost"; }
@@ -56,18 +56,18 @@ phbFigure("exo-wobble", (function () {
         if (q[0] < top && q[0] >= 0.05 * top) {
           out.push(ln("ref", X0, Y(q[0]), X1, Y(q[0]), "stroke-dasharray:4 3"),
             ln("ref", X0, Y(-q[0]), X1, Y(-q[0]), "stroke-dasharray:4 3"),
-            tx("num", X1 + 30, Y(q[0]) + 4, q[1] + " ±" + (vi ? String(q[0]).replace(".", ",") : String(q[0])), "start"));
+            tx("num", X1 + 30, Y(q[0]) + 4, q[1] + " ±" + t.num(q[0], q[0] < 1 ? 1 : 0), "start"));
         }
       });
       // the axes
       out.push(ln("axis", X0, Y1, X0, Y0 - 10), ln("axis", X0, YM, X1 + 10, YM));
+      var dg = (String(top / 2).split(".")[1] || "").length;  // the decimals of the tick numbers
       [-top, -top / 2, 0, top / 2, top].forEach(function (u) {
-        out.push(ln("tick", X0 - 4, Y(u), X0, Y(u)),
-          tx("num", X0 - 8, Y(u) + 4, vi ? String(u).replace(".", ",") : String(u), "end"));
+        out.push(ln("tick", X0 - 4, Y(u), X0, Y(u)), tx("num", X0 - 8, Y(u) + 4, t.num(u, dg), "end"));
       });
       [0.5, 1, 1.5, 2].forEach(function (s) {
         out.push(ln("tick", X(s), YM, X(s), YM + 4), tx("num", X(s) + (s % 1 ? -5 : 5), YM + 17,
-          (vi ? String(s).replace(".", ",") : String(s)) + '<tspan class="it">P</tspan>', s % 1 ? "end" : "start"));
+          t.num(s, s % 1 ? 1 : 0) + '<tspan class="it">P</tspan>', s % 1 ? "end" : "start"));
       });
       out.push(tx("num", X0, Y0 - 16, '<tspan class="it">v</tspan><tspan class="sub" dy="3">r</tspan><tspan dy="-3"> (m/s)</tspan>', "middle"),
         tx("lab", X1 + 16, YM + 4, '<tspan class="it">t</tspan>', "start"));

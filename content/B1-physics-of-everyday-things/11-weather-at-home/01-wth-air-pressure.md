@@ -63,13 +63,13 @@ A cold surge at Noi Bai, 18 to 26 January 2024, local time [@smith2011]. (a) The
 
 Until the evening of 20 January a south-east wind brought warm, damp air from the sea. The temperature swung between $\qty{20}{°C}$ at night and $\qty{27}{°C}$ in the afternoon. The pressure rose and fell with the daily tide, between $\qty{1011}{hPa}$ and $\qty{1018}{hPa}$. The lowest reading came at 15:00 on 19 January, the hour of the afternoon low of the tide. Between 21:00 and midnight on 20 January the wind swung to the north-east, a little rain fell, and the air cooled by 4 degrees. By the night of 22 January the temperature was $\qty{11}{°C}$, and the pressure stood at $\qty{1028}{hPa}$. It reached $\qty{1032}{hPa}$ at 9:30 on 24 January.
 
-The boundary between the warm air and the cold air is a [cold front]{.idx}. Behind it, cold air from the high over China spread south along the ground. Cold air is denser than warm air at the same pressure, so a column of it weighs more. The rise of $\qty{21}{hPa}$ is about $\qty{210}{kg}$ more air on each square metre. The dew point fell too, from $\qty{20}{°C}$ to about $\qty{4}{°C}$, which @sec:wth-humidity explains. Later sections come back to this front.
+The boundary between the warm air and the cold air is a [cold front]{.idx}. Behind it, cold air from the high over China spread south along the ground. Cold air is denser than warm air at the same pressure, so a column of it weighs more. The rise of $\qty{21}{hPa}$ is about $\qty{210}{kg}$ more air on each square metre. The dew point fell too, from $\qty{20}{°C}$ to about $\qty{4}{°C}$, which @sec:wth-humidity explains. @sec:wth-storms comes back to this front.
 
 ## Typhoon Yagi
 
 Typhoon Yagi was the strongest tropical cyclone of 2024 [@wmo2025asia]. At its peak, on 5 September over the South China Sea, its centre had the pressure $\qty{915}{hPa}$, and its winds blew at 105 knots. It crossed Hainan Island and made landfall in northern Viet Nam on 7 September, then weakened fast over land. @fig:wth-yagi shows what the airport of Hanoi saw.
 
-::: figure fig:wth-yagi {fig=b1-11-yagi width=1}
+::: figure fig:wth-yagi {fig=b1-11-yagi width=1 interactive=wth-yagi}
 Typhoon Yagi at Noi Bai, 6 to 9 September 2024, local time [@smith2011]. (a) The pressure (solid), and the pressure with the daily tide of September taken away (dashed). The lowest reading is $\qty{985}{hPa}$ at 18:00 and 18:30 on 7 September. (b) The mean wind (line) and the gusts (dots).
 :::
 

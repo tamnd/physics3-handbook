@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.15pt" height="164.54pt" viewBox="0 0 250.15 164.54">
 <!-- figure m3-01-lab-readings from figs/M3/m3-01-lab-readings.py, function readings; fig:cns-lab-readings -->
-<metadata id="m3-figure">{"name": "m3-01-lab-readings", "source": "figs/M3/m3-01-lab-readings.py", "function": "readings", "labels": ["fig:cns-lab-readings"], "sha256": "7793c806803dcf066458ef0c00d6b311555497ca9bd14975798fa83ddba1cebc", "alt": "A graph of the reading of the scale in kilograms, from 0 to 1.8, against the number of strands, from 0 to 5. A curve m over n falls from 1.55 at one strand to 0.39 at four. At 1, 2 and 4 strands there are three points each: a filled point up, above the curve, a hollow point down, below it, and a black point, the mean, on the curve. The gap between up and down shrinks from 0.16 at one strand to 0.10 at four."}</metadata>
+<metadata id="m3-figure">{"name": "m3-01-lab-readings", "source": "figs/M3/m3-01-lab-readings.py", "function": "readings", "labels": ["fig:cns-lab-readings"], "sha256": "70a7f3e8ad9a756bf7c27746e28e62766f191ed7d77c26b3bb54325d7f372285", "alt": "A graph of the reading of the scale in kilograms, from 0 to 1.8, against the number of strands, from 0 to 5. A curve m over n falls from 1.55 at one strand to 0.39 at four. At 1, 2 and 4 strands there are three points each: a filled point up, above the curve, a hollow point down, below it, and a black point, the mean, on the curve. The gap between up and down shrinks from 0.16 at one strand to 0.10 at four. A small legend at the upper right names the three kinds of point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,6 +130,9 @@
 <path fill="#a1381b" d="M 182.57 120.17 C 182.57 118.86 181.5 117.79 180.19 117.79 C 178.87 117.79 177.8 118.86 177.8 120.17 C 177.8 121.49 178.87 122.55 180.19 122.55 C 181.5 122.55 182.57 121.49 182.57 120.17 Z M 182.57 120.17 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#a1381b" stroke-miterlimit="10" d="M 202.63 -126.03 C 202.63 -124.71 201.56 -123.64 200.24 -123.64 C 198.92 -123.64 197.85 -124.71 197.85 -126.03 C 197.85 -127.35 198.92 -128.42 200.24 -128.42 C 201.56 -128.42 202.63 -127.35 202.63 -126.03 Z M 202.63 -126.03 " transform="matrix(0.997, 0, 0, -0.997, -19.377, 1.659)"/>
 <path fill="#1f2328" d="M 181.97 123.73 C 181.97 122.74 181.17 121.94 180.19 121.94 C 179.2 121.94 178.4 122.74 178.4 123.73 C 178.4 124.72 179.2 125.52 180.19 125.52 C 181.17 125.52 181.97 124.72 181.97 123.73 Z M 181.97 123.73 "/>
+<path fill="#a1381b" d="M 158.08 34.4 C 158.08 33.09 157.01 32.02 155.7 32.02 C 154.38 32.02 153.31 33.09 153.31 34.4 C 153.31 35.72 154.38 36.79 155.7 36.79 C 157.01 36.79 158.08 35.72 158.08 34.4 Z M 158.08 34.4 "/>
+<path fill="#ffffff" stroke-width="0.598" stroke="#a1381b" stroke-miterlimit="10" d="M 178.06 -47.08 C 178.06 -45.76 176.98 -44.69 175.67 -44.69 C 174.35 -44.69 173.27 -45.76 173.27 -47.08 C 173.27 -48.4 174.35 -49.47 175.67 -49.47 C 176.98 -49.47 178.06 -48.4 178.06 -47.08 Z M 178.06 -47.08 " transform="matrix(0.997, 0, 0, -0.997, -19.377, 1.659)"/>
+<path fill="#1f2328" d="M 157.48 62.77 C 157.48 61.78 156.68 60.98 155.7 60.98 C 154.71 60.98 153.91 61.78 153.91 62.77 C 153.91 63.75 154.71 64.55 155.7 64.55 C 156.68 64.55 157.48 63.75 157.48 62.77 Z M 157.48 62.77 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="15.022" y="160.464"/>
 </g>
@@ -208,22 +211,22 @@
 <use xlink:href="#glyph-1-2" x="211.585" y="121.926"/>
 <use xlink:href="#glyph-1-0" x="216.276" y="121.926"/>
 </g>
-<g fill="#a1381b">
-<use xlink:href="#glyph-2-2" x="63.363" y="36.772"/>
-<use xlink:href="#glyph-2-3" x="68.108" y="36.772"/>
-</g>
-<g fill="#a1381b">
-<use xlink:href="#glyph-2-4" x="63.363" y="50.232"/>
-<use xlink:href="#glyph-2-5" x="67.884" y="50.232"/>
-</g>
-<g fill="#a1381b">
-<use xlink:href="#glyph-2-6" x="72.334" y="50.232"/>
-<use xlink:href="#glyph-2-7" x="79.01" y="50.232"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-2" x="161.337" y="35.331"/>
+<use xlink:href="#glyph-2-3" x="166.082" y="35.331"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="32.067" y="43.423"/>
-<use xlink:href="#glyph-2-9" x="39.126" y="43.423"/>
-<use xlink:href="#glyph-2-10" x="43.121" y="43.423"/>
-<use xlink:href="#glyph-2-7" x="47.205" y="43.423"/>
+<use xlink:href="#glyph-2-4" x="161.337" y="51.644"/>
+<use xlink:href="#glyph-2-5" x="165.858" y="51.644"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-6" x="170.308" y="51.644"/>
+<use xlink:href="#glyph-2-7" x="176.983" y="51.644"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-8" x="161.337" y="64.695"/>
+<use xlink:href="#glyph-2-9" x="168.396" y="64.695"/>
+<use xlink:href="#glyph-2-10" x="172.39" y="64.695"/>
+<use xlink:href="#glyph-2-7" x="176.474" y="64.695"/>
 </g>
 </svg>

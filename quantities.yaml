@@ -3898,6 +3898,31 @@
   dim: 1
   unit: rad
   home: E3/08-coherence
+- symbol: '\theta_\mathrm{s}'
+  name: angle that a source fills
+  dim: 1
+  unit: rad
+  home: E3/08-coherence
+- symbol: 'd_\mathrm{c}'
+  name: coherence width
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'w'
+  name: size of a speckle grain
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\bar I'
+  name: mean irradiance of a speckle pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/08-coherence
+- symbol: 'x_{1/2}'
+  name: path difference at half the peak visibility
+  dim: L
+  unit: m
+  home: E3/08-coherence
 
 # A1 Astronomy
 
@@ -7116,6 +7141,26 @@
   unit: m
   home: M3/01-constraints
 
+# M3 Analytical Mechanics, chapter 2
+
+- symbol: '\mathcal{L}'
+  name: Lagrangian of a system
+  dim: M L^2 T^-2
+  unit: J
+  home: M3
+
+- symbol: '\mathcal{F}'
+  name: dissipation function of a system
+  dim: M L^2 T^-3
+  unit: W
+  home: M3
+
+- symbol: '\Gamma'
+  name: rate of loss of energy of a mode
+  dim: T^-1
+  unit: 1/s
+  home: M3/02-the-lagrangian
+
 # F5 Computational Physics, chapter 1
 
 - symbol: e
@@ -7168,6 +7213,86 @@
   name: time of a round trip of light across the ether wind
   dim: T
   unit: s
+  home: R1/01-the-problem
+- symbol: '\varphi'
+  name: angle between an arm and the ether wind
+  dim: 1
+  unit: rad
+  home: R1/01-the-problem
+- symbol: 'N'
+  name: shift of the fringes in fringes
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
+- symbol: 'A'
+  name: amplitude of the swing of the fringes
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
+- symbol: 'A'
+  name: amplitude of a plane wave
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/01-the-wave-function
+- symbol: 'R'
+  name: number of particles that arrive each second
+  dim: T^-1
+  unit: 1/s
+  home: Q2/01-the-wave-function
+- symbol: 'I'
+  name: pair term of two open slits
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\varepsilon'
+  name: what three slits give beyond pairs and single slits
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\delta_2'
+  name: sum of the absolute values of the three pair terms
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\kappa'
+  name: ratio of the three-slit term to the sum of the pair terms
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'L'
+  name: length of a wave train
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\tau'
+  name: time for which a counter is blind after a count
+  dim: T
+  unit: s
+  home: Q2/01-the-wave-function
+- symbol: 'u'
+  name: standard deviation of a result
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\alpha'
+  name: angle of aberration of a star
+  dim: 1
+  unit: rad
+  home: R1/01-the-problem
+- symbol: 'D'
+  name: distance to a star
+  dim: L
+  unit: m
+  home: R1/01-the-problem
+- symbol: 'L_\parallel'
+  name: contracted length of an arm along its motion
+  dim: L
+  unit: m
+  home: R1/01-the-problem
+- symbol: '\kappa'
+  name: dielectric constant of the plastic of a cable
+  dim: 1
+  unit: 1
   home: R1/01-the-problem
 
 # R1 chapter 2, Einstein's two postulates
@@ -7222,6 +7347,106 @@
   dim: T
   unit: s
   home: R1/02-the-two-postulates
+- symbol: '\Psi'
+  name: wave function in one dimension
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_1'
+  name: wave of slit 1 at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_2'
+  name: wave of slit 2 at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_A'
+  name: wave of slit A at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_B'
+  name: wave of slit B at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_C'
+  name: wave of slit C at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'P'
+  name: count at a place on the screen, or probability
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\alpha'
+  name: phase of an amplitude
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\delta'
+  name: relative phase of the waves of two slits
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\varphi'
+  name: extra phase of one way
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\beta'
+  name: phase common to all the ways
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: 'a'
+  name: width of one slit
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 'p'
+  name: probability that an electron lands in one strip
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'q'
+  name: number that is 1 for a hit in a strip and 0 for a miss
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'n'
+  name: count in one strip
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'N'
+  name: number of electrons
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'f'
+  name: shape of a wave function before it is normalized
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'b'
+  name: length over which a wave function falls
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 's'
+  name: standard deviation of a Gaussian density
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 'G'
+  name: area under a Gaussian curve
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
 
 # E2 chapter 1, Circuits as models
 
@@ -7275,3 +7500,91 @@
   dim: 1
   unit: 1
   home: R1/02-the-two-postulates
+- symbol: 'j'
+  name: probability current in one dimension
+  dim: T^-1
+  unit: 1/s
+  home: Q2/01-the-wave-function
+- symbol: '\Phi'
+  name: wave function in momentum space, in one dimension
+  dim: M^-1/2 L^-1/2 T^1/2
+  unit: kg^-1/2 m^-1/2 s^1/2
+  home: Q2/01-the-wave-function
+- symbol: '\hat{p}'
+  name: momentum operator
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q2/01-the-wave-function
+- symbol: '\Delta x'
+  name: standard deviation of the position of a particle
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\Delta p'
+  name: standard deviation of the momentum of a particle
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q2/01-the-wave-function
+- symbol: '\sigma'
+  name: width of a Gaussian packet at a later time
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\rho'
+  name: density of the probability to find a particle
+  dim: L^-1
+  unit: 1/m
+  home: Q2/01-the-wave-function
+- symbol: 'k_0'
+  name: wave number that sets a wave function in motion
+  dim: L^-1
+  unit: 1/m
+  home: Q2/01-the-wave-function
+- symbol: 'X'
+  name: mean position of a packet
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 't_2'
+  name: time in which a packet doubles its width
+  dim: T
+  unit: s
+  home: Q2/01-the-wave-function
+
+# R1 chapter 3, Time dilation and length contraction
+
+- symbol: '\Delta t_0'
+  name: time between two events on the one clock that is present at both
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\Delta t'
+  name: time between the same two events by the clocks of a frame in which that clock moves
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\tau'
+  name: mean life of an unstable particle at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\tau_\mu'
+  name: mean life of the muon at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_0'
+  name: number of particles at the start
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N'
+  name: number of particles left at the time t
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'L_0'
+  name: length of a rod in its own frame
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
