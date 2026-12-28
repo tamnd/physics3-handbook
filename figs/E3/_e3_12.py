@@ -45,7 +45,7 @@ calc3.py, on numpy arrays). No scipy. Wavelengths in nm.
   convolved with a rectangle of full width p (one pixel), convolved with [sin(pi x/z)/(pi x/z)]^2 (the pupil, first
   zero at z), cut at +-half and normalised to area 1 (sum times h = 1). The two rectangles make an exact trapezoid;
   the pupil is convolved on a grid at most 0.0005 nm fine and sampled back at h. Returns (x, k).
-  LAB_K = (s, z, p) = (0.247, 0.112, 0.1485) nm, the lab spectrometer; A1_K = (1.047, 0.184, 0.2445) nm, the
+  LAB_K = (s, z, p) = (0.222, 0.112, 0.1485) nm, the lab spectrometer; A1_K = (1.047, 0.184, 0.2445) nm, the
   spectroscope of A1. smooth(f, h, s, z, p): the samples f (step h) convolved with the kernel, divided at the ends
   by the part of the kernel that falls inside (as calc9.py), so the caller should pass data that reach about 1.5 nm
   beyond the plotted window. conv_same(a, b): np.convolve(a, b, "same") done by the FFT, for long arrays.
@@ -201,7 +201,7 @@ def tint_hex(rgb, k):
 SODIUM = wl_hex(NA_MID)
 SODIUM_FILL = tint_hex(wl_rgb(NA_MID), 0.55)
 
-LAB_K = (0.247, 0.112, 0.1485)
+LAB_K = (0.222, 0.112, 0.1485)
 A1_K = (1.047, 0.184, 0.2445)
 SOLAR = Path(__file__).resolve().parents[2] / "data" / "A1" / "solar-spectrum" / "extract"
 

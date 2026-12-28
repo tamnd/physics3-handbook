@@ -1,7 +1,7 @@
 ---
 title: Đọc các vạch
 source: content/E3-optics/12-gratings/05-grt-lines.md
-source_hash: "25f18859"
+source_hash: "ed28a2af"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Máy quang phổ làm gì với một vạch tối? Một vạch tối của M�
 Phép tích chập giữ nguyên diện tích của chỗ lõm, vì dạng dùng để làm trơn có diện tích bằng 1. Diện tích của chỗ lõm, tính theo đơn vị của phổ nền liên tục, gọi là độ rộng tương đương của nó. Đó là độ rộng của một vạch đen hoàn toàn lấy đi cùng một lượng ánh sáng. Từ \qty{588.0}{nm} tới \qty{590.6}{nm}, trên cả hai vạch D, độ rộng này là \qty{0.236}{nm} trong atlas (@fig:grt-solar-d). Khoảng bước sóng đó còn chứa các cánh rộng của hai vạch D và các vạch yếu bên cạnh. Nên riêng hai vạch D có độ rộng tương đương nhỏ hơn. Máy quang phổ của @sec:grt-spectrometer giữ được diện tích, ở \qty{0.233}{nm}. Nhưng giờ D2 chỉ lõm xuống tới 0,71 của phổ nền, D1 tới 0,76, và chỗ giữa hai vạch vẫn ở 0,92. Một máy quang phổ có vạch rộng \qty{1}{nm} gộp hai vạch thành một chỗ lõm nông, gần 0,84.
 
 ::: figure fig:grt-solar-d {fig=e3-12-solar-d width=1}
-Hai vạch D của Mặt Trời từ \qty{588.5}{nm} tới \qty{590.2}{nm} trong không khí. (a) Atlas Kitt Peak ở bước đầy đủ của nó [@kurucz2005], cùng các bước sóng NIST của D2 và D1 [@kramida2026]. (b) Cũng ánh sáng đó, tính qua một máy quang phổ có vạch rộng khoảng \qty{0.3}{nm}, như ở @ex:grt-phone-dispersion: hai chỗ lõm nông. (c) Qua các vạch rộng khoảng \qty{1}{nm}, như ở A1: một chỗ lõm. Diện tích tô đậm, tức độ rộng tương đương, gần như bằng nhau trong cả ba hình.
+Hai vạch D của Mặt Trời từ \qty{588.5}{nm} tới \qty{590.2}{nm} trong không khí. (a) Atlas Kitt Peak ở bước đầy đủ của nó [@kurucz2005], cùng các bước sóng NIST của D2 và D1 [@kramida2026]. (b) Cũng ánh sáng đó, tính qua một máy quang phổ có vạch rộng khoảng \qty{0.24}{nm}, như ở @ex:grt-phone-dispersion: hai chỗ lõm nông. (c) Qua các vạch rộng khoảng \qty{1}{nm}, như ở A1: một chỗ lõm. Diện tích tô đậm, tức độ rộng tương đương, gần như bằng nhau trong cả ba hình.
 :::
 
 Vậy qua một dụng cụ nhỏ, vạch tối không bao giờ trông tối như thực tế. Chỗ lõm nông không có nghĩa là Mặt Trời có ít natri. Chỉ diện tích mới mang thông tin đó. Và chỉ một mô hình các lớp ngoài của Mặt Trời mới đổi được nó thành số nguyên tử (@sec:spc-sun-lines).
@@ -59,7 +59,7 @@ NIST cho H$\alpha$ ở \qty{656.279}{nm} và H$\beta$ ở \qty{486.135}{nm} tron
 :::
 
 ::: check chk:grt-lines
-1. Các vạch của đèn áp suất thấp rộng khoảng \qty{0.001}{nm}. Vì sao máy quang phổ điện thoại cho thấy chúng rộng \qty{0.3}{nm}?
+1. Các vạch của đèn áp suất thấp rộng khoảng \qty{0.001}{nm}. Vì sao máy quang phổ điện thoại cho thấy chúng rộng khoảng \qty{0.24}{nm}?
 2. Một máy quang phổ có vạch rộng \qty{1}{nm} có phân biệt được vạch heli ở \qty{587.562}{nm} với D2 không? Còn máy có vạch rộng \qty{0.25}{nm} thì sao?
 3. Vì sao đèn natri áp suất cao không cho thấy hai vạch D?
 4. Qua một máy quang phổ, chỗ lõm của D2 chỉ xuống tới 0,71 của phổ nền liên tục. Điều gì vẫn giữ nguyên như trong atlas?
