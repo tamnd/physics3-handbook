@@ -38,14 +38,14 @@ def row(c, names, counts):
     for x, n in zip((1.7, 3.7), names):
         c.region([(x + 0.26 * math.cos(k * math.pi / 20), 0.62 * math.sin(k * math.pi / 20)) for k in range(40)], color="muted",
                  k=0.82, edge="ink")
-        c.label((x, 0), n, pos="center")
+        c.label((x, 0.62), n, pos="above", gap=3)
     c.arrow((0.4, 0.45), (1.0, 0.45), color="accent", width=style.VECTOR)
     for x, n in zip((0.7, 2.7, 4.75), (10000, *counts)):
         c.label((x, 0), str(n), pos="below", size="footnotesize", gap=5)
-    c.view(-0.1, 5.8, -0.8, 0.8)
+    c.view(-0.1, 5.8, -0.8, 1.1)
 
 
-@figure("q2-06-ex-counts", size=(FULL, 1.3), panels=2, share=True, alt=ALT)
+@figure("q2-06-ex-counts", size=(FULL, 1.5), panels=2, share=True, alt=ALT)
 def counts(a, b):
     row(a, "FG", N[0])
     row(b, "GF", N[1])

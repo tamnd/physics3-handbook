@@ -12,7 +12,7 @@ Một chùm phân tử lớn phía sau một khe. Mỗi chấm là bề rộng �
 
 Làm thế nào để có một chùm thật mảnh? Hãy lấy một chùm rộng rồi đặt một cái khe chắn đường nó. Khe càng hẹp thì chùm càng mảnh. Cách ấy dùng được với ánh sáng của ngọn đèn trong căn phòng nhiều bụi, và với những hạt đậu lăn qua một kẽ hở.
 
-Năm 2001, một nhóm ở Vienna thử cách này với C70, một chiếc lồng rỗng gồm 70 nguyên tử cacbon. Một lò nung ở $\qty{900}{K}$ phóng các phân tử ra, một số có tốc độ $\qty{200}{m/s}$. Chúng đi qua một khe cố định rồi qua khe thứ hai, và bề rộng của khe thứ hai thay đổi được, @fig:cmt-setup. Bề rộng của chùm được đo ở phía sau, cách đó $\qty{1.33}{m}$.
+Năm 2001, một nhóm ở Viên thử cách này với C70, một chiếc lồng rỗng gồm 70 nguyên tử cacbon. Một lò nung ở $\qty{900}{K}$ phóng các phân tử ra, một số có tốc độ $\qty{200}{m/s}$. Chúng đi qua một khe cố định rồi qua khe thứ hai, và bề rộng của khe thứ hai thay đổi được, @fig:cmt-setup. Bề rộng của chùm được đo ở phía sau, cách đó $\qty{1.33}{m}$.
 
 Lúc đầu mọi thứ đúng như mong đợi. Khe $\qty{18.6}{\micro m}$ cho chùm $\qty{40}{\micro m}$. Khe $\qty{7.6}{\micro m}$ cho chùm $\qty{20}{\micro m}$. Rồi chùm không mảnh thêm nữa. Hãy khép khe tiếp, đến một phần mười lăm micrômét, thì chùm lại rộng tới $\qty{42}{\micro m}$, @fig:cmt-opening. Khe hẹp nhất cho chùm rộng nhất.
 
