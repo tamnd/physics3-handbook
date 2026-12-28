@@ -1,7 +1,7 @@
 ---
 title: Phân rã alpha
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/06-tnl-alpha.md
-source_hash: "aecb839d"
+source_hash: "965b46ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Chu kì bán rã của 82 hạt nhân trong @fig:tnl-opening. (a) Các giá tr�
 
 @fig:tnl-alpha-fit cho thấy kết quả. Các chu kì bán rã trải trên 25 bậc độ lớn. Mô hình chỉ có một con số được chỉnh cho khớp, và nó thường lệch khoảng 2,2 lần. Trong 81 hạt nhân được dùng để chỉnh, chỗ lệch lớn nhất là 10 lần, ở poloni 210.
 
-Hạt nhân thứ 82 nằm rất xa đường thẳng. Với hassi 264, bảng số liệu ghi chu kì bán rã $\qty{0.7}{s}$, còn mô hình cho $\qty{0.2}{ms}$. Không hạt nhân nào khác lệch quá 10 lần, mà hạt nhân này lệch đến 4000 lần. Nhóm đã thấy nguyên tử đầu tiên của nó phân rã, năm 1986, tìm được chu kì bán rã $\qty{76}{\micro s}$ [@thoennessen2013]. Vậy con số trong bảng có lẽ là một lỗi ghi, giây thay cho mili giây. Ta đã để hạt nhân này ra ngoài khi chỉnh $r_0$. Mỗi khi bỏ một điểm số liệu, bạn hãy nói rõ là đã bỏ, và nói vì sao.
+Hạt nhân thứ 82 nằm rất xa đường thẳng. Với hassi 264, bảng số liệu ghi chu kì bán rã $\qty{0.7}{s}$, tức là $\qty{1.0}{s}$ nếu chỉ kể phân rã alpha. Mô hình thì cho $\qty{0.2}{ms}$. Không hạt nhân nào khác lệch quá 10 lần, mà hạt nhân này lệch đến 4000 lần. Nhóm đã thấy nguyên tử đầu tiên của nó phân rã, năm 1986, tìm được chu kì bán rã $\qty{76}{\micro s}$ [@thoennessen2013]. Vậy con số trong bảng có lẽ là một lỗi ghi, giây thay cho mili giây. Ta đã để hạt nhân này ra ngoài khi chỉnh $r_0$. Mỗi khi bỏ một điểm số liệu, bạn hãy nói rõ là đã bỏ, và nói vì sao.
 
 ## Những điều mô hình không biết
 

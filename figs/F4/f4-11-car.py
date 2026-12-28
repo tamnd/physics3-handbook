@@ -46,14 +46,15 @@ def car(a, b):
         f.curve((xs, ys), color=color, dash=dash, width=width)
     a.caption = "the load"
 
-    g = ph.Frame(b, (0, 3), (0, 5.6), box=(0, 0, 2.4, 1.6))
+    g = ph.Frame(b, (0, 3), (0, 6.0), box=(0, 0, 2.4, 1.6))
     g.axes("t", "x", "s", "cm", xticks=[0, 1, 2, 3], yticks=[0, 2, 3.70], yticklabels=["0", "2", "3.70"],
            grid=False)
     b.path([g(0, END), g(3, END)], color="muted", width=style.CONSTR)
     for (tau, color, dash, width), (t, x) in zip(RUNS, PEAKS):
         g.curve((TS, 100 * car_ramp(TS, tau)), color=color, dash=dash, width=width)
         g.point(t, x, color=color, r=1.8)
-    b.label(g(*PEAKS[0]), "5.07", pos="left", size="small", gap=4)
-    b.label(g(*PEAKS[1]), "4.95", pos="above right", size="small", gap=3)
+    b.label(g(*PEAKS[0]), "5.07", pos="above", size="small", gap=3)
+    # Clear of 5.07, which sits straight above its own dot.
+    b.label(g(PEAKS[1][0] + 0.12, PEAKS[1][1]), "4.95", pos="above right", size="small", gap=3)
     b.label(g(*PEAKS[2]), "3.95", pos="above", size="small", gap=3)
     b.caption = "the corner"

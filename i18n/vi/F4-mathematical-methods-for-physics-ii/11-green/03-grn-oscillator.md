@@ -1,7 +1,7 @@
 ---
 title: Một đáp ứng biết chờ
 source: content/F4-mathematical-methods-for-physics-ii/11-green/03-grn-oscillator.md
-source_hash: "b355b7bb"
+source_hash: "94fce558"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ta dựng nó như đã dựng hình lều, mỗi phía của tải một mảnh
 $$ G(t, t') = \Theta(t - t')\,\frac{e^{-\gamma(t - t')}\sin\omega_\mathrm{d}(t - t')}{m\,\omega_\mathrm{d}} = h(t - t') . $$ {#eq:grn-causal}
 Với một bài toán theo thời gian, hàm Green và đáp ứng xung là một. Đáp ứng với một lực bất kì là tổng các dao động tắt dần, tức tích chập @eq:dlt-convolution, và biến đổi của $G$ là hàm truyền của Chương 5, @eq:lpl-h. Một hàm Green có tính chất này, bằng không cho tới khi tải tác dụng, gọi là hàm Green nhân quả, và đáp ứng mà nó cho, chỉ đến sau nguyên nhân của nó, là một **đáp ứng trễ**.
 
-So với sợi dây, có hai điều mới. Thứ nhất, $G$ chỉ phụ thuộc $t$ và $t'$ qua hiệu $t - t'$. Dao động tử ở mọi thời điểm đều như nhau, nên một cú hích muộn hơn một giờ cho cùng một dao động, muộn hơn một giờ. Sợi dây thì không như nhau ở mọi chỗ: hai cái đinh đứng ở $0$ và $L$, và hình lều gần đinh thấp hơn hình lều ở giữa. Thứ hai, $G$ không đối xứng. Một cú hích ở $t'$ làm vật chuyển động ở thời điểm $t$ muộn hơn, nhưng $G(t', t)$, tác dụng tại $t'$ của một cú hích ở thời điểm muộn hơn $t$, bằng không. Tính thuận nghịch cần cùng một kiểu điều kiện ở cả hai đầu khoảng, để các giá trị ở đầu trong @eq:stl-green triệt tiêu nhau. Ở đây cả hai điều kiện đều nằm ở lúc đầu, còn ở đầu kia chuyển động là tự do. Giảm chấn cũng phá sự đối xứng: số hạng chứa $\dot{G}$ của nó làm phương trình, để nguyên như vậy, không có dạng của Chương 8, giống chuyển động của sợi dây đang được kéo. @fig:grn-causal vẽ $G$ đọc theo cả hai chiều.
+So với sợi dây, có hai điều mới. Thứ nhất, $G$ chỉ phụ thuộc $t$ và $t'$ qua hiệu $t - t'$. Dao động tử ở mọi thời điểm đều như nhau, nên một cú hích muộn hơn một giờ cho cùng một dao động, muộn hơn một giờ. Sợi dây thì không như nhau ở mọi chỗ: hai cái cột đứng ở $0$ và $L$, và hình lều gần cột thấp hơn hình lều ở giữa. Thứ hai, $G$ không đối xứng. Một cú hích ở $t'$ làm vật chuyển động ở thời điểm $t$ muộn hơn, nhưng $G(t', t)$, tác dụng tại $t'$ của một cú hích ở thời điểm muộn hơn $t$, bằng không. Tính thuận nghịch cần cùng một kiểu điều kiện ở cả hai đầu khoảng, để các giá trị ở đầu trong @eq:stl-green triệt tiêu nhau. Ở đây cả hai điều kiện đều nằm ở lúc đầu, còn ở đầu kia chuyển động là tự do. Giảm chấn cũng phá sự đối xứng: số hạng chứa $\dot{G}$ của nó làm phương trình, để nguyên như vậy, không có dạng của Chương 8, giống chuyển động của sợi dây đang được kéo. @fig:grn-causal vẽ $G$ đọc theo cả hai chiều.
 
 ::: figure fig:grn-causal {fig=f4-11-causal width=1}
 Hàm Green nhân quả @eq:grn-causal của góc xe trong @ex:grn-car, tính bằng milimét trên niutơn giây. (a) Theo $t$, với một cú hích ở $t' = \qty{0.2}{s}$: bằng không trước cú hích, sau đó là dao động tắt dần với chu kì \qty{0.87}{s}. (b) Theo $t'$, tại thời điểm $t = \qty{1.5}{s}$ (nét đứt): trọng số mà một lực ở $t'$ được tính vào lúc $t = \qty{1.5}{s}$. Các lực trong nửa giây gần nhất được tính nhiều nhất, còn các lực cách đó khoảng \qty{0.6}{s} được tính với dấu trừ. Một lực sau \qty{1.5}{s} chưa tác dụng nên được tính bằng không.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.1pt" height="106.69pt" viewBox="0 0 224.1 106.69">
 <!-- figure f4-11-exr-ramp from figs/F4/f4-11-exr-ramp.py, function ramp; fig:grn-exr-ramp -->
-<metadata id="m3-figure">{"name": "f4-11-exr-ramp", "source": "figs/F4/f4-11-exr-ramp.py", "function": "ramp", "labels": ["fig:grn-exr-ramp"], "sha256": "d9ecb2d480622576fa35ac7eedd7e3902c531fb6335e26fa68ffa35784288f53", "alt": "The load and the sinking of a corner with no damper, against time from 0 to 2 seconds. The load, dashed, rises in a straight line to its end value at 0.83 seconds and stays. The corner, highlighted, lags below the line with a wobble, catches up with it exactly at 0.83 seconds at 3.70 centimetres, and stays there without ringing."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-exr-ramp", "source": "figs/F4/f4-11-exr-ramp.py", "function": "ramp", "labels": ["fig:grn-exr-ramp"], "sha256": "80797f36d6e9e31f417824a903a1e0c4ccf9cb4635dbbac6b018742ac9762803", "alt": "The load and the sinking of a corner with no damper, against time from 0 to 2 seconds. The load, dashed, rises in a straight line to its end value at 0.83 seconds and stays. The corner, highlighted, lags below the line with a wobble, catches up with it exactly at 0.83 seconds at 3.70 centimetres, and stays there without ringing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

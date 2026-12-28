@@ -43,7 +43,7 @@ say:
   short:
     en: "The model lets this nucleus decay too fast, by a factor between 4 and 100."
     vi: "Mô hình cho hạt nhân này phân rã nhanh hơn thực tế, từ 4 đến 100 lần."
-  off:
+  far:
     en: "The two half-lives are far apart. The text says what may be wrong with this one."
     vi: "Hai chu kì bán rã khác nhau rất xa. Trong bài có nói trường hợp này có thể sai ở đâu."
 checks:
@@ -56,7 +56,7 @@ checks:
   - in: {n: 7}
     out: {q: 4.8707, r2: 50.849753423532555, g: 74.1517381982226, lc: 11.10276872067934, lm: 10.703205370695485, say: good}
   - in: {n: 82}
-    out: {q: 10.5908, r2: 28.82430732333724, g: 40.59814057899108, lc: -3.6146063655032226, lm: 0, say: off}
+    out: {q: 10.5908, r2: 28.82430732333724, g: 40.59814057899108, lc: -3.6146063655032226, lm: 0, say: far}
   - in: {n: 40}
     out: {q: 6.6779, r2: 37.08858982614295, g: 52.97127078999043, lc: 1.8329816676351673, lm: 1.5263392773898439, say: good}
   - in: {n: 78}

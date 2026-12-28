@@ -1,7 +1,7 @@
 ---
 title: Tải điểm
 source: content/F4-mathematical-methods-for-physics-ii/11-green/01-grn-string.md
-source_hash: "0c362c04"
+source_hash: "db197a13"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Một sợi dây treo một túi là bài toán có tải đơn giản nhất, v
 
 ## Hình lều
 
-Cho một sợi dây dài $L$ căng giữa hai cái đinh với lực căng $F_\mathrm{T}$, và gọi $u(x)$ là khoảng dây võng xuống dưới đường thẳng nối hai đinh, ở khoảng cách $x$ tính từ đinh bên trái. Một túi có trọng lượng $F$ treo tại $x = x'$. Mọi chỗ khác trên dây không có tải. Một đoạn dây không có tải chỉ chịu hai lực kéo của phần dây hai bên nó, và hai lực ấy phải cân bằng nhau. Vì vậy mỗi đoạn đều thẳng, và sợi dây gồm hai đoạn thẳng đi từ hai đinh tới túi (@fig:grn-forces).
+Cho một sợi dây dài $L$ căng giữa hai cái cột với lực căng $F_\mathrm{T}$, và gọi $u(x)$ là khoảng dây võng xuống dưới đường thẳng nối hai cột, ở khoảng cách $x$ tính từ cột bên trái. Một túi có trọng lượng $F$ treo tại $x = x'$. Mọi chỗ khác trên dây không có tải. Một đoạn dây không có tải chỉ chịu hai lực kéo của phần dây hai bên nó, và hai lực ấy phải cân bằng nhau. Vì vậy mỗi đoạn đều thẳng, và sợi dây gồm hai đoạn thẳng đi từ hai cột tới túi (@fig:grn-forces).
 
 Túi quyết định hai đoạn dốc đến mức nào. Gọi $d$ là độ sâu của dây ngay dưới túi. Khi đó đoạn bên trái có độ dốc $d/x'$ và đoạn bên phải có độ dốc $d/(L - x')$. Mỗi đoạn kéo túi bằng lực căng $F_\mathrm{T}$ hướng dọc theo chính nó. Khi độ dốc nhỏ, thành phần hướng lên của mỗi lực kéo bằng $F_\mathrm{T}$ nhân với độ dốc, và hai thành phần hướng lên ấy đỡ lấy túi:
 $$ F_\mathrm{T}\left(\frac{d}{x'} + \frac{d}{L - x'}\right) = F , \qquad d = \frac{F}{F_\mathrm{T}}\,\frac{x'(L - x')}{L} . $$ {#eq:grn-tent-depth}
-Độ võng lớn nhất khi túi ở chính giữa, bằng $FL/(4F_\mathrm{T})$, và giảm về không khi túi dời dần tới một đinh.
+Độ võng lớn nhất khi túi ở chính giữa, bằng $FL/(4F_\mathrm{T})$, và giảm về không khi túi dời dần tới một cột.
 
 ::: figure fig:grn-forces {fig=f4-11-forces width=1}
 Các lực tại túi. (a) Sợi dây treo một túi tại $x'$ gồm hai đoạn thẳng. Tại túi, hai đoạn kéo bằng lực căng $F_\mathrm{T}$ dọc theo chính chúng (mũi tên màu nhấn), còn trọng lượng $F$ kéo xuống. Thành phần hướng lên của hai lực kéo đỡ lấy trọng lượng. (b) Độ dốc $u'$ của dây theo $x$: bằng $d/x'$ ở bên trái và $-d/(L - x')$ ở bên phải, và giảm đột ngột một lượng $F/F_\mathrm{T}$ tại túi.
@@ -28,18 +28,18 @@ Tại túi sợi dây liền nét, nhưng độ dốc của nó giảm đột ng
 
 Chia dáng của dây cho $F/F_\mathrm{T}$. Phần còn lại chỉ phụ thuộc vào chỗ treo túi và chỗ ta nhìn. Gọi $x_<$ là số nhỏ hơn và $x_>$ là số lớn hơn trong hai số $x$ và $x'$, phần ấy là
 $$ G(x, x') = \frac{x_<\,(L - x_>)}{L} , \qquad -\frac{\partial^2 G}{\partial x^2} = \delta(x - x') , \qquad G(0, x') = G(L, x') = 0 . $$ {#eq:grn-string}
-Nó tăng theo $x(L - x')/L$ kể từ đinh bên trái, và giảm theo $x'(L - x)/L$ về đến đinh bên phải. Hai đường thẳng gặp nhau ở độ cao $x'(L - x')/L$ tại $x = x'$, và ở đó độ dốc giảm một lượng $(L - x')/L + x'/L = 1$. Đây là **đáp ứng với tải điểm**: dáng mà một tải đơn vị đặt tại $x'$ tạo ra cho sợi dây, ở đây tính theo đơn vị $F/F_\mathrm{T}$. Nó là hàm Green của sợi dây, và dáng của dây dưới túi là $u = (F/F_\mathrm{T})\,G(x, x')$ (@fig:grn-tents).
+Nó tăng theo $x(L - x')/L$ kể từ cột bên trái, và giảm theo $x'(L - x)/L$ về đến cột bên phải. Hai đường thẳng gặp nhau ở độ cao $x'(L - x')/L$ tại $x = x'$, và ở đó độ dốc giảm một lượng $(L - x')/L + x'/L = 1$. Đây là **đáp ứng với tải điểm**: dáng mà một tải đơn vị đặt tại $x'$ tạo ra cho sợi dây, ở đây tính theo đơn vị $F/F_\mathrm{T}$. Nó là hàm Green của sợi dây, và dáng của dây dưới túi là $u = (F/F_\mathrm{T})\,G(x, x')$ (@fig:grn-tents).
 
 ::: example ex:grn-quarter (Một túi ở một phần tư chiều dài)
 Sợi dây chun ở @fig:grn-opening dài \qty{1.20}{m}, lực căng \qty{6.0}{N}. Một túi \qty{50}{g} treo tại $x' = \qty{30}{cm}$. Dây võng xuống bao nhiêu ngay dưới túi, và bao nhiêu ở chính giữa?
 
-*Ước lượng.* Nếu ở chính giữa, túi sẽ kéo dây xuống $FL/(4F_\mathrm{T})$. Trọng lượng là $F = \qty{0.050}{kg}\times\qty{9.81}{m/s^2} = \qty{0.49}{N}$, nên độ võng ấy vào khoảng $0{,}49\times 1{,}2/24$ mét, gần \qty{25}{mm}. Túi ở gần một đinh hơn thì kéo dây xuống ít hơn, nên độ võng dưới túi nhỏ hơn con số đó một chút.
+*Ước lượng.* Nếu ở chính giữa, túi sẽ kéo dây xuống $FL/(4F_\mathrm{T})$. Trọng lượng là $F = \qty{0.050}{kg}\times\qty{9.81}{m/s^2} = \qty{0.49}{N}$, nên độ võng ấy vào khoảng $0{,}49\times 1{,}2/24$ mét, gần \qty{25}{mm}. Túi ở gần một cột hơn thì kéo dây xuống ít hơn, nên độ võng dưới túi nhỏ hơn con số đó một chút.
 
 *Lời giải.* Theo @eq:grn-tent-depth, độ võng dưới túi là
 $$ d = \frac{\qty{0.4905}{N}}{\qty{6.0}{N}}\times\frac{\qty{0.30}{m}\times\qty{0.90}{m}}{\qty{1.20}{m}} = \qty{18.4}{mm} . $$
 Điểm giữa, $x = \qty{60}{cm}$, nằm bên phải túi. Ở đó $G = x'(L - x)/L = \qty{0.15}{m}$, nên dây võng xuống $(0{,}4905/6{,}0)\times\qty{0.15}{m} = \qty{12.3}{mm}$.
 
-*Kiểm tra.* Đoạn bên trái có độ dốc $\qty{18.4}{mm}/\qty{30}{cm} = 0{,}061$, còn đoạn bên phải $0{,}020$. Cả hai đều nhỏ, đúng như mô hình đòi hỏi. Lực kéo lên của chúng là $\qty{6.0}{N}\times 0{,}061 = \qty{0.368}{N}$ và \qty{0.123}{N}, cộng lại đúng bằng trọng lượng \qty{0.49}{N}. Đoạn bên trái dốc hơn nên đỡ ba phần tư túi. Đinh nào gần túi hơn thì gánh phần lớn trọng lượng hơn.
+*Kiểm tra.* Đoạn bên trái có độ dốc $\qty{18.4}{mm}/\qty{30}{cm} = 0{,}061$, còn đoạn bên phải $0{,}020$. Cả hai đều nhỏ, đúng như mô hình đòi hỏi. Lực kéo lên của chúng là $\qty{6.0}{N}\times 0{,}061 = \qty{0.368}{N}$ và \qty{0.123}{N}, cộng lại đúng bằng trọng lượng \qty{0.49}{N}. Đoạn bên trái dốc hơn nên đỡ ba phần tư túi. Cột nào gần túi hơn thì gánh phần lớn trọng lượng hơn.
 :::
 
 ::: figure fig:grn-tents {fig=f4-11-tents width=1 interactive=grn-loads}
@@ -48,7 +48,7 @@ Hàm Green @eq:grn-string của một sợi dây dài $L$, vẽ hướng xuống
 
 ## Hai túi và dãy cú hích
 
-Vì sao hình lều giải được bài toán có hai túi? Vì @eq:grn-cord là tuyến tính. Nếu $u_1$ là dáng của dây dưới tải $w_1$ và $u_2$ là dáng dưới tải $w_2$, thì $-F_\mathrm{T}(u_1 + u_2)'' = w_1 + w_2$. Tổng này bằng không ở hai đinh, nên nó là dáng của dây dưới cả hai tải. Điều này đúng chừng nào lực căng không đổi theo tải và các độ dốc còn nhỏ. Khi đó mỗi túi kéo dây xuống theo hình lều của riêng nó, bất kể các túi khác ra sao.
+Vì sao hình lều giải được bài toán có hai túi? Vì @eq:grn-cord là tuyến tính. Nếu $u_1$ là dáng của dây dưới tải $w_1$ và $u_2$ là dáng dưới tải $w_2$, thì $-F_\mathrm{T}(u_1 + u_2)'' = w_1 + w_2$. Tổng này bằng không ở hai cột, nên nó là dáng của dây dưới cả hai tải. Điều này đúng chừng nào lực căng không đổi theo tải và các độ dốc còn nhỏ. Khi đó mỗi túi kéo dây xuống theo hình lều của riêng nó, bất kể các túi khác ra sao.
 
 Với hai túi ở @fig:grn-opening, tại \qty{30}{cm} và \qty{80}{cm}, dây ở túi thứ nhất võng xuống \qty{18.4}{mm} của chính túi ấy cộng thêm $(0{,}4905/6{,}0)\times G(0{,}30; 0{,}80) = \qty{8.2}{mm}$ do túi thứ hai, tổng cộng \qty{26.6}{mm}. Ở túi thứ hai, dây võng $\qty{21.8}{mm} + \qty{8.2}{mm} = \qty{30.0}{mm}$. Giữa hai túi và phía ngoài chúng, dây lại thẳng, vì tổng của các đoạn thẳng là một đoạn thẳng. Một tải trải dọc sợi dây cũng chẳng khác gì. Hãy cắt nó thành những lát mỏng. Lát nằm giữa $x'$ và $x' + \mathrm{d}x'$ là một túi có trọng lượng $w(x')\,\mathrm{d}x'$, và hình lều của nó là $w(x')\,\mathrm{d}x'\,G(x, x')/F_\mathrm{T}$. Sợi dây cộng các hình lều của mọi lát lại (@fig:grn-row):
 $$ u(x) = \frac{1}{F_\mathrm{T}}\int_0^L G(x, x')\,w(x')\,\mathrm{d}x' . $$ {#eq:grn-string-response}

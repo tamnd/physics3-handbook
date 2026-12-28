@@ -1,0 +1,12 @@
+# The labels of figs/S15/s15-07-squeeze.py in Vietnamese.
+'(a)~before': '(a)~trước va chạm'
+'(b)~most squeeze': '(b)~lúc nén nhiều nhất'
+'(c)~after': '(c)~sau va chạm'
+'$3.0\,\mathrm{m/s}$': '$3{,}0\,\mathrm{m/s}$'
+'$2.0\,\mathrm{m/s}$': '$2{,}0\,\mathrm{m/s}$'
+'$1.0\,\mathrm{m/s}$': '$1{,}0\,\mathrm{m/s}$'
+'$4.0\,\mathrm{m/s}$': '$4{,}0\,\mathrm{m/s}$'
+'$K$': '$K$'
+'$U_s$': '$U_s$'
+'positive': 'chiều dương'
+'Three panels, each with two carts on a level track and two bars below them. The longer cart, on the left, has a spring at its front as a bumper. A thin arrow, marked positive, points to the right. (a) Before: the long cart moves to the right with an open arrow 3.0 m/s toward the short cart at rest. The bar K reaches a dashed line, and there is no bar U s. (b) Most squeeze: the bumper touches the short cart and is squeezed to less than half its length; one arrow 2.0 m/s over both carts points to the right. The bar K is lower and a bar U s fills the gap up to the dashed line. (c) After: the carts are apart, the long cart with a short arrow 1.0 m/s and the short cart with a longer arrow 4.0 m/s, both to the right. The bar K again reaches the dashed line, and there is no bar U s.': 'Ba hình, mỗi hình có hai xe lăn trên một đường ray nằm ngang và hai cột bên dưới. Xe lăn dài hơn, bên trái, có một lò xo ở đầu xe làm bộ giảm va. Một mũi tên mảnh, ghi chiều dương, hướng sang phải. (a) Trước va chạm: xe lăn dài chuyển động sang phải với một mũi tên rỗng 3,0 m/s về phía xe lăn ngắn đang đứng yên. Cột K chạm tới một đường nét đứt, và không có cột U s. (b) Lúc nén nhiều nhất: bộ giảm va chạm vào xe lăn ngắn và bị nén còn chưa tới một nửa chiều dài; một mũi tên 2,0 m/s phía trên cả hai xe hướng sang phải. Cột K thấp hơn và một cột U s lấp phần còn lại tới đường nét đứt. (c) Sau va chạm: hai xe tách ra, xe lăn dài với một mũi tên ngắn 1,0 m/s và xe lăn ngắn với một mũi tên dài hơn 4,0 m/s, cả hai hướng sang phải. Cột K lại chạm tới đường nét đứt, và không có cột U s.'

@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-01-gauss-tail.py in Vietnamese.
+'$\text{probability}$': '$\text{xác suất}$'
+'Poisson': 'Poisson'
+'Gaussian': 'Gauss'
+'A graph on a logarithmic axis, from 0.0000001 to 1, against the count k, from 0 to 15. Bars show the Poisson probabilities of mean 4.2, and a curve shows the Gaussian of the same mean and variance. Up to k = 8 the curve passes close to the tops of the bars. Beyond k = 10 it falls ever further below them: at k = 15 the bar is near 0.00003 and the curve near 0.0000002. A short dashed line marks where 12 or more begins.': 'Một đồ thị trên trục logarit, từ 0,0000001 đến 1, theo số đếm k từ 0 đến 15. Các cột là xác suất Poisson với trung bình 4,2, còn một đường cong là phân bố Gauss có cùng trung bình và phương sai. Đến k = 8, đường cong đi sát đỉnh các cột. Từ k = 10 trở đi, nó tụt ngày càng xa bên dưới các cột: ở k = 15, cột vào khoảng 0,00003 còn đường cong chỉ khoảng 0,0000002. Một đoạn nét đứt ngắn đánh dấu chỗ bắt đầu của vùng từ 12 trở lên.'

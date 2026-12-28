@@ -1,0 +1,11 @@
+key: trefethen2019
+type: book
+authors: [Lloyd N. Trefethen]
+title: Approximation Theory and Approximation Practice
+edition: Extended Edition
+publisher: Society for Industrial and Applied Mathematics
+address: Philadelphia
+year: 2019
+isbn: 978-1-611975-93-2
+open: false
+note: A short course on polynomial interpolation and approximation, with Chebyshev points, the Runge phenomenon and the Lebesgue constant, each chapter tied to a few lines of code. F5 Chapter 4 cites Chapter 13 for Runge's function.

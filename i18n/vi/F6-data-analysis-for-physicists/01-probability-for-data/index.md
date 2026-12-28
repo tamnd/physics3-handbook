@@ -1,7 +1,7 @@
 ---
 title: Xác suất cho dữ liệu
 source: content/F6-data-analysis-for-physicists/01-probability-for-data/index.md
-source_hash: "c8b4cb66"
+source_hash: "c89da4fc"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Từ đó, CMS đã mở một phần dữ liệu của mình cho mọi người
 
 Khoảng ấy là một hạt, hay chỉ là ngẫu nhiên? Số đếm luôn dao động. Một khoảng chờ một hai sự kiện thỉnh thoảng sẽ nhận năm, hay bảy. Câu hỏi của chương này là: ngẫu nhiên tự nó tạo ra điều dữ liệu đã cho thấy thường đến mức nào? Để trả lời, ta cần bốn thứ. Ta cần nói một xác suất có nghĩa gì đối với một phép đo. Ta cần hiệu suất của phép chọn lọc, vì máy dò bỏ sót một số lepton. Ta cần phân bố của một số đếm trên nền phông, và một cách ước lượng phông đó từ dữ liệu. Có đủ những thứ này, nửa đầu chương sẽ cho một con số cho khoảng chứa 7 sự kiện.
 
-Nửa sau so sánh đuôi Poisson với đuôi Gauss và xem xét nhiễu của một máy dò thật. Nó dựng lại khối lượng bốn lepton từ động lượng của chúng và đọc các tệp của CMS trong một bài thực hành. Các con số đến từ một gói Go ngắn, `examples/F6/counts`, được kiểm thử trên các số đếm mô phỏng có đáp số đã biết trước khi chạm vào các sự kiện thật.
+Nửa sau so sánh đuôi Poisson với đuôi Gauss và xem xét nhiễu của một máy dò thật. Nó dựng lại khối lượng bốn lepton từ động lượng của chúng và đọc các tệp của CMS trong một bài thực hành. Các con số đến từ hai gói Go ngắn, `examples/F6/counts` và `examples/F6/fourlep`. Mỗi gói được kiểm thử trên dữ liệu mô phỏng có đáp số đã biết trước khi chạm vào các sự kiện thật.
 
 ## Mục tiêu
 

@@ -53,7 +53,7 @@ phbFigure("tnl-alpha", (function () {
       var g = 2 * r2 * Math.sqrt(2 * mu * d[3]) / HC * (b - Math.sin(b) * Math.cos(b));
       var t = Math.LN2 * 2 * r1 / (Math.sqrt(2 * d[3] / mu) * C) * Math.exp(g), x = log10(t / d[4]);
       return { q: d[3], r2: r2, g: g, lc: log10(t), lm: log10(d[4]),
-        say: x < -2 ? "off" : x < -0.6 ? "short" : "good" };
+        say: x < -2 ? "far" : x < -0.6 ? "short" : "good" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + HT + '"/>'];

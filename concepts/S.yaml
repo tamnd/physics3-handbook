@@ -793,3 +793,23 @@
     en: [perfectly inelastic collisions]
   home: S15/07-momentum-is-conserved/02-mom-sticky
   prerequisites: [inelastic-collision-s15]
+- id: elastic-collision-s15
+  term:
+    en: elastic collision
+    vi: va chạm đàn hồi
+  forms:
+    en: [elastic collisions]
+  home: S15/07-momentum-is-conserved/03-mom-elastic
+  prerequisites: [conservation-of-momentum-s15, kinetic-energy-s15]
+- id: coefficient-of-restitution-s15
+  term:
+    en: coefficient of restitution
+    vi: hệ số phục hồi
+  home: S15/07-momentum-is-conserved/04-mom-restitution
+  prerequisites: [elastic-collision-s15, inelastic-collision-s15]
+- id: recoil-s15
+  term:
+    en: recoil
+    vi: sự giật lùi
+  home: S15/07-momentum-is-conserved/05-mom-recoil
+  prerequisites: [conservation-of-momentum-s15, closed-system]

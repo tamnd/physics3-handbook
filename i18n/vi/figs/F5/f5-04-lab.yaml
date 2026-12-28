@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-04-lab.py in Vietnamese.
+'(a)~the acceleration': '(a)~gia tốc'
+'(b)~the jerk': '(b)~độ giật'
+'push': 'đẩy'
+'slide': 'trượt'
+'stop': 'dừng'
+'Two graphs against time in seconds, from 0.8 to 2. Left: acceleration in metres per second squared, from -5 to 20. The dots lie near 0 until about 1.02 s, rise to about 17.5 near 1.08 s, fall below 0, and stay near -2.5 until 1.62 s, then return to 0. The labels push, slide and stop mark the three parts. Right: jerk in metres per second cubed, from -400 to 400. Hollow dots lie near 0, swing up to about 400 and down to about -400 during the push, and show a narrow spike of about 125 at the stop. A black curve follows the same pattern, lower and wider, with a spike of about 30 at the stop. An accent curve is lower and wider still, with small bumps.': 'Hai đồ thị theo thời gian tính bằng giây, từ 0,8 đến 2. Bên trái: gia tốc tính bằng mét trên giây bình phương, từ −5 đến 20. Các chấm nằm gần 0 cho tới khoảng 1,02 s, đi lên tới khoảng 17,5 gần 1,08 s, giảm xuống dưới 0, rồi ở quanh −2,5 cho tới 1,62 s, sau đó trở về 0. Các nhãn đẩy, trượt và dừng đánh dấu ba giai đoạn. Bên phải: độ giật tính bằng mét trên giây lập phương, từ −400 đến 400. Các chấm rỗng nằm gần 0, vọt lên tới khoảng 400 và xuống tới khoảng −400 trong lúc đẩy, và có một gai hẹp cao khoảng 125 lúc dừng. Một đường cong màu đen có cùng dáng, thấp hơn và rộng hơn, với một gai cao khoảng 30 lúc dừng. Một đường cong màu nhấn còn thấp hơn và rộng hơn nữa, có vài chỗ gồ nhỏ.'

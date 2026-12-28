@@ -1,0 +1,12 @@
+source: content/M3-analytical-mechanics/04-symmetry-and-conservation/chapter.yaml
+source_hash: "e38a73cd"
+translator: agent
+reviewed_by: ""
+title: Đối xứng và bảo toàn
+budget: 34
+concepts: [generalized-momentum, cyclic-coordinate, energy-function]
+figures: [m3-04-opening, m3-04-predict, m3-04-bowl, m3-04-bowl-ueff, m3-04-polar, m3-04-shift, m3-04-slope, m3-04-turn, m3-04-cone, m3-04-hoop-energy, m3-04-exr-hole, m3-04-exr-helix, m3-04-exr-rod]
+interactive: []
+sims: []
+data: []
+sources: [taylor2005, landau1976, goldstein2002classical, jose1998, kepler1609, newton1687]
