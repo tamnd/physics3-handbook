@@ -1,7 +1,7 @@
 ---
 title: Tranzito lưỡng cực
 source: content/E2-electronics/04-transistors/01-trn-bjt.md
-source_hash: "74b81738"
+source_hash: "bac2610c"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Các đường đặc trưng ra của một tranzito 2N3904 có $\beta = 150$ v�
 
 Tranzito có hai dòng điện và hai hiệu điện thế, nên một đường cong không mô tả hết được nó. Đồ thị quen dùng giữ cố định dòng điện cực gốc và vẽ dòng điện cực góp theo $V_\mathrm{CE}$, mỗi dòng điện cực gốc một đường, như trên @fig:trn-output. Đồ thị có ba vùng.
 
-- Trong *vùng tích cực*, $V_\mathrm{CE}$ lớn hơn vài phần mười vôn. Dòng điện cực góp gần bằng $\beta I_\mathrm{B}$, dù hiệu điện thế là bao nhiêu. Tranzito hoạt động như một nguồn dòng do cực gốc điều khiển. Đây là vùng của các bộ khuếch đại.
+- Trong *vùng tích cực*, $V_\mathrm{CE}$ lớn hơn vài phần mười vôn. Dòng điện cực góp gần bằng $\beta I_\mathrm{B}$, dù hiệu điện thế là bao nhiêu. Tranzito hoạt động như một nguồn dòng do cực gốc điều khiển. Đây là vùng của các bộ khuếch đại, @sec:trn-bias.
 - Trong *vùng bão hoà*, $V_\mathrm{CE}$ nhỏ hơn khoảng $\qty{0.2}{V}$. Cả hai lớp chuyển tiếp đều phân cực thuận, và dòng điện cực góp nhỏ hơn $\beta I_\mathrm{B}$. Mạch bên ngoài đặt ra dòng điện ấy. Tranzito hoạt động như một công tắc đóng có sụt áp nhỏ.
 - Trong *vùng ngắt*, không có dòng điện cực gốc, và dòng điện cực góp rất nhỏ, với 2N3904 nhiều nhất là $\qty{50}{nA}$ ở $\qty{30}{V}$ [@onsemi2021bjt]. Tranzito hoạt động như một công tắc mở.
 

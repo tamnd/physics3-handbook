@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-11-exr-dark-ground.py in Vietnamese.
+'stop': 'vật chặn'
+'(a)~the grating': '(a)~cách tử'
+'(b)~the three dots': '(b)~ba chấm sáng'
+'Two panels. (a) The transmission of a grating over three periods, a smooth cosine between 0 and 1, against x'' over d from 0 to 3. (b) Its dots in the Fourier plane as stems against f x times d: a stem of height 1 at 0 and stems of height 0.25 at minus 1 and 1. A small black square sits on the middle stem, marked stop.': 'Hai hình. (a) Hệ số truyền qua của cách tử trên ba chu kỳ, đường cosin trơn giữa 0 và 1, theo x'' chia d từ 0 đến 3. (b) Các chấm sáng của nó trong mặt phẳng Fourier vẽ thành các đoạn thẳng đứng theo f x nhân d: đoạn cao 1 tại 0 và các đoạn cao 0,25 tại âm 1 và 1. Một hình vuông đen nhỏ nằm trên đoạn giữa, ghi vật chặn.'
