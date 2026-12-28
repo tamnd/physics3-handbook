@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/06-the-twin-paradox/solutions.md
-source_hash: "108850af"
+source_hash: "4d721d91"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Mỗi chặng là một đường thẳng, nên @eq:std-interval-time cho thời
 :::
 
 ::: solution exr:twn-proxima
-(a) Theo @eq:twn-trip, $t_{\text{nhà}} = 2 \times 4{,}24/0{,}6 = 14{,}13$ năm. (b) $\tau = 14{,}13 \times 0{,}8 = 11{,}31$ năm. (c) $14{,}13 - 11{,}31 = 2{,}83$ năm, sau khi làm tròn. Một chuyến đi ở tốc độ $0{,}6c$ mất nhiều thời gian và chỉ giúp người du hành bớt được chưa tới một phần năm thời gian ấy.
+(a) Theo @eq:twn-trip, $t_{\text{nhà}} = 2 \times 4{,}24/0{,}6 = 14{,}133$ năm. (b) $\tau = 14{,}133 \times 0{,}8 = 11{,}307$ năm. (c) $14{,}133 - 11{,}307 = 2{,}83$ năm. Một chuyến đi ở tốc độ $0{,}6c$ mất nhiều thời gian và chỉ giúp người du hành bớt được chưa tới một phần năm thời gian ấy.
 :::
 
 ::: answer exr:twn-one-year

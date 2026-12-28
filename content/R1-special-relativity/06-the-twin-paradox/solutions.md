@@ -75,7 +75,7 @@ Each leg is straight, so @eq:std-interval-time gives its proper time. For (a), c
 :::
 
 ::: solution exr:twn-proxima
-(a) By @eq:twn-trip, $t_{\text{home}} = 2 \times 4.24/0.6 = 14.13$ years. (b) $\tau = 14.13 \times 0.8 = 11.31$ years. (c) $14.13 - 11.31 = 2.83$ years, to rounding. A trip at $0.6c$ takes a long time and saves the traveller less than a fifth of it.
+(a) By @eq:twn-trip, $t_{\text{home}} = 2 \times 4.24/0.6 = 14.133$ years. (b) $\tau = 14.133 \times 0.8 = 11.307$ years. (c) $14.133 - 11.307 = 2.83$ years. A trip at $0.6c$ takes a long time and saves the traveller less than a fifth of it.
 :::
 
 ::: answer exr:twn-one-year

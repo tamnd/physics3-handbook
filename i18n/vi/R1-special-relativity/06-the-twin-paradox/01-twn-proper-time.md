@@ -25,7 +25,7 @@ $$
 Vế phải là khoảng không thời gian của @eq:std-interval giữa hai đầu của đoạn. Với một đồng hồ chuyển động cả theo $y$ và $z$, $v^2 dt^2$ bằng $dx^2 + dy^2 + dz^2$, và vế phải là toàn bộ khoảng không thời gian. Vậy mỗi đoạn cộng thêm $ds/c$ vào số chỉ của đồng hồ, và mọi hệ quy chiếu quán tính đều cho cùng một $ds$. Số chỉ của đồng hồ như nhau trong mọi hệ quy chiếu. Điều đó là tất nhiên, vì đó là một con số trên một mặt đồng hồ.
 
 ::: definition def:twn-proper-time (Thời gian riêng)
-**Thời gian riêng** dọc theo một đường vũ trụ giữa hai sự kiện nằm trên nó là thời gian mà một đồng hồ chỉ khi đi theo đường vũ trụ ấy từ sự kiện thứ nhất tới sự kiện thứ hai:
+Dọc theo một đường vũ trụ, **thời gian riêng** giữa hai sự kiện nằm trên nó là thời gian mà một đồng hồ chỉ khi đi theo đường vũ trụ ấy từ sự kiện thứ nhất tới sự kiện thứ hai:
 
 $$
 \tau = \int_{t_1}^{t_2} \sqrt{1 - \frac{v^2}{c^2}}\,dt .

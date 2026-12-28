@@ -60,7 +60,7 @@ Nothing happens to the clock at home during the turn. It ticks at its steady rat
 
 ## The whole trip in one frame
 
-Any inertial frame gives the same ages, and the frame of the outbound leg is as good as the frame of the Earth. It only makes the arithmetic longer.
+Any inertial frame gives the same ages, and the frame of the outbound leg is as good as the frame of the Earth. It only makes the arithmetic longer. @fig:twn-outbound draws the trip in that frame.
 
 ::: example ex:twn-outbound (The trip in the frame of the outbound leg)
 *Problem.* Work out the trip in the frame $S'$ of the outbound leg, in years and light years. Find the event of the meeting and the readings of both clocks there.

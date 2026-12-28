@@ -1,7 +1,7 @@
 ---
 title: "Vì sao hai người khác nhau: lúc quay đầu và các đường cùng thời điểm"
 source: content/R1-special-relativity/06-the-twin-paradox/03-twn-not-symmetric.md
-source_hash: "e0154a45"
+source_hash: "6ae52053"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Không có gì xảy ra với đồng hồ ở nhà trong lúc quay đầu. Nó 
 
 ## Cả chuyến đi trong một hệ quy chiếu
 
-Mọi hệ quy chiếu quán tính đều cho cùng những số tuổi, và hệ quy chiếu của chặng đi cũng tốt như hệ quy chiếu của Trái Đất. Nó chỉ làm phép tính dài hơn.
+Mọi hệ quy chiếu quán tính đều cho cùng những số tuổi, và hệ quy chiếu của chặng đi cũng tốt như hệ quy chiếu của Trái Đất. Nó chỉ làm phép tính dài hơn. @fig:twn-outbound vẽ chuyến đi trong hệ quy chiếu ấy.
 
 ::: example ex:twn-outbound (Chuyến đi trong hệ quy chiếu của chặng đi)
 *Bài toán.* Hãy tính chuyến đi trong hệ quy chiếu $S'$ của chặng đi, theo năm và năm ánh sáng. Tìm sự kiện gặp lại và số chỉ của cả hai đồng hồ tại đó.
