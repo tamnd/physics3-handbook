@@ -40,12 +40,12 @@ def buffer(a, b):
     ph.resistor(a, (1.3, mid), (1.3, bot), r"10\ \mathrm{k}\Omega", size=0.5, side=-1)
     ph.wire(a, [(0.4, bot), (1.3, bot)])
     ground(a, (0.85, bot))
-    a.label((0.85, mid), r"2.50 \to 0.42\ \mathrm{V}", pos="above", size="footnotesize", color="accent", gap=3)
+    a.label((0.9, mid), r"2.50 \to 0.42\ \mathrm{V}", pos="above", size="footnotesize", color="accent", gap=3)
     a.caption = "a divider"
     divider(b, 0.4, top, mid, bot)
     p = opamp(b, (1.05, 0.75), minus_top=False)
     ph.wire(b, [(0.4, mid), p["+"]])
-    b.label((0.62, mid), r"2.50\ \mathrm{V}", pos="above", size="footnotesize", color="accent", gap=3)
+    b.label((0.7, mid), r"2.50\ \mathrm{V}", pos="above", size="footnotesize", color="accent", gap=3)
     xo = 2.05
     ph.wire(b, [p["-"], (0.75, p["-"][1]), (0.75, 0.3), (xo, 0.3), (xo, 0.75)])
     ph.junction(b, (xo, 0.75))

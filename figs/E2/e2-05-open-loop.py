@@ -12,7 +12,7 @@ from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 W_TYP, W_MIN = (V_HI - V_LO) / A_TYP * 1e6, (V_HI - V_LO) / A_MIN * 1e6   # uV
-assert abs(W_TYP - 12.4) < 0.05 and abs(W_MIN - 197) < 0.5 and abs(4500 / W_TYP - 363) < 1
+assert abs(W_TYP - 12.4) < 0.05 and abs(W_MIN - 197) < 0.5 and abs(4500 / W_TYP - 362) < 1
 
 ALT = ("A graph of the output, from 0 to 5 volts, against the difference of the inputs, from minus 150 to plus 150 "
        "microvolts. Two lines run flat along the bottom at the left and flat along the top at the right. Between, "

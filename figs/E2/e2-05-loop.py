@@ -46,7 +46,7 @@ def loop(a, b):
     b.path([(1.05, 0.85), (1.65, 0.85), (1.65, 1.35), (1.05, 1.35)], color="ink", width=PART, closed=True)
     b.label((1.35, 1.1), "A_0", pos="center")
     b.arrow((s[0] + 0.13, y), (1.05, y), width=style.VECTOR)
-    b.label((0.86, y), r"v_+ - v_-", pos="above", size="footnotesize", gap=5)
+    b.label((0.86, y + 0.12), r"v_+ - v_-", pos="above", size="footnotesize")
     ph.wire(b, [(1.65, y), (2.05, y)])
     b.arrow((2.05, y), (2.45, y), width=style.VECTOR)
     ph.junction(b, (2.05, y))

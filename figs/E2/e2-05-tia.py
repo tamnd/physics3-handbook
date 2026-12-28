@@ -27,7 +27,7 @@ def tia(c):
     p = opamp(c, (2.2, 0.9))
     ym, yp = p["-"][1], p["+"][1]
     xd, xn = 1.0, 1.6
-    diode(c, (xd, 0.0), (xd, 0.8), "BPW34", light=True, size=0.3, side=-1)
+    diode(c, (xd, 0.0), (xd, 0.8), r"\mathrm{BPW34}", light=True, size=0.3, side=-1)
     ph.wire(c, [(xd, 0.8), (xd, ym), p["-"]])
     ph.current(c, (xd, ym), (xd, 0.8), None, side=-1, length=0.16, off=0.15)
     ph.junction(c, (xn, ym))

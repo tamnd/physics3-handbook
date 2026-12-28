@@ -43,7 +43,7 @@ def opening(a, b):
     p = opamp(b, (1.2, 0.85))
     ym, yp = p["-"][1], p["+"][1]
     xd, xn = 0.25, 0.75
-    diode(b, (xd, 0.0), (xd, 0.75), "BPW34", light=True, size=0.3, side=-1)
+    diode(b, (xd, 0.0), (xd, 0.75), r"\mathrm{BPW34}", light=True, size=0.3, side=-1)
     ph.wire(b, [(xd, 0.75), (xd, ym), p["-"]])
     ph.junction(b, (xn, ym))
     yf, xo = 1.65, 2.15

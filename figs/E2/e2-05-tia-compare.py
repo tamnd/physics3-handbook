@@ -33,7 +33,7 @@ ALT = ("A graph of the output voltage, from 1 millivolt to 10 volts on a log sca
 @figure("e2-05-tia-compare", size=(4.25, 2.6), alt=ALT)
 def tia_compare(c):
     f = ph.Frame(c, (-1, 4), (-3, 1), box=(0, 0, 3.2, 2.1))
-    names = {-1: "0.1", 0: "1", 1: "10", 2: "100", 3: "1000", 4: "10^4"}
+    names = {-1: "0.1", 0: "1", 1: "10", 2: "100", 3: "1000", 4: r"10\,000"}
     f.axes(r"E_\mathrm{v}", "V", "lx", "V", xticks=list(range(-1, 5)), xticklabels=[names[k] for k in range(-1, 5)],
            yticks=[-3, -2, -1, 0, 1], yticklabels=["0.001", "0.01", "0.1", "1", "10"])
     lgs = [-1 + 5 * k / 500 for k in range(501)]
