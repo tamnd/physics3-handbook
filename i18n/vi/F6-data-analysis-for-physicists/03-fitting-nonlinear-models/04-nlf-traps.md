@@ -66,7 +66,7 @@ Phép kiểm `TestRingMap` cho LM xuất phát từ một lưới điểm, $A$ t
 @fig:nlf-start vẽ toàn bộ bản đồ $\chi^2$ theo $f$ và $A$, cùng đường đi của LM từ điểm xuất phát xấu. Trong hình động, các thanh trượt đặt biên độ và tần số xuất phát. Hình chạy LM từ đó, vẽ đường đi và báo nơi nó dừng. Hãy thử $f = 3.15$ Hz rồi 3,2 Hz: dời điểm xuất phát 0,05 Hz làm đáp số dời đi 1,46 Hz.
 
 ::: figure fig:nlf-start {fig=f6-03-start width=1 interactive=nlf-start}
-Khi bình phương của hàm sin tắt dần theo tần số $f$ và biên độ $A$, vẽ bằng các đường mức ở $\chi^2 = 200$, 800, 1600, 2300, 2427, 2600, 3500 và 5000. Các đường khép kín quanh cực tiểu thật gần $f = 2$ Hz, $A = 1$. Hai cực tiểu giả (chấm gần $A = 0.13$ và 0.15) nằm trong những hõm nông trên một nền gần như phẳng. Đường đi của LM từ $A = 0.5$, $f = 3.5$ Hz (màu nhấn) đi 19 bước vào hõm ở 3,469 Hz.
+Khi bình phương của hàm sin tắt dần theo tần số $f$ và biên độ $A$, vẽ bằng các đường mức ở $\chi^2 = 200$, 800, 1600, 2300, 2427, 2600, 3500 và 5000. Các đường khép kín quanh cực tiểu thật gần $f = 2$ Hz, $A = 1$. Hai cực tiểu giả (chấm gần $A = 0.13$ và $A = 0.15$) nằm trong những hõm nông trên một nền gần như phẳng. Đường đi của LM từ $A = 0.5$, $f = 3.5$ Hz (màu nhấn) đi 19 bước vào hõm ở 3,469 Hz.
 :::
 
 ## Thung lũng của MGH09
@@ -87,7 +87,7 @@ với tổng bình phương $4.2367 \times 10^{-4}$. Đó là một cực tiểu
 Bài toán MGH09 của NIST. (a) Mười một số đọc trên trục logarit, đường cong ở các giá trị được chứng nhận (màu nhấn), và đường cong ở cực tiểu giả của Gauss-Newton từ điểm xuất phát thứ hai (nét đứt). Đường cong giả có một không điểm ở $x = 0.4148$ và một cực ở 0,4343 (đường chấm chấm), giữa hai số đọc ở 0,25 và 0,5. (b) Tổng bình phương dọc đường đi của LM từ điểm xuất phát thứ nhất, trên trục logarit, qua 192 bước. Đường nét đứt là giá trị được chứng nhận.
 :::
 
-Đường cong giả đi sát cả 11 số đọc. Tổng bình phương của nó chỉ lớn hơn giá trị được chứng nhận 38%. Khi không có độ bất định để so, không con số nào cho thấy phép khớp sai. Chính đường cong cho thấy điều đó. Giữa $x = 0.25$ và 0.5, nó rơi xuống không ở 0,4148 rồi vọt ra vô cùng ở 0,4343, như ô (a) cho thấy. Không có số đọc nào ở đó để ngăn nó lại.
+Đường cong giả đi sát cả 11 số đọc. Tổng bình phương của nó chỉ lớn hơn giá trị được chứng nhận 38%. Khi không có độ bất định để so, không con số nào cho thấy phép khớp sai. Chính đường cong cho thấy điều đó. Giữa $x = 0.25$ và $x = 0.5$, nó rơi xuống không ở 0,4148 rồi vọt ra vô cùng ở 0,4343, như ô (a) cho thấy. Không có số đọc nào ở đó để ngăn nó lại.
 
 ## Quy tắc tránh bẫy
 
