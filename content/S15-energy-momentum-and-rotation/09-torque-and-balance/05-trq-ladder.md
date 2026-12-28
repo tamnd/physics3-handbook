@@ -38,7 +38,7 @@ $$ \mu_s \ge \frac{1}{2\tan\theta} . $$ {#eq:trq-ladder}
 
 The right side of @eq:trq-ladder is the least coefficient of static friction that holds the ladder at the angle $\theta$. Neither the length nor the weight of the ladder appears in it. A steeper ladder has a larger $\tan\theta$, so it needs less friction, @fig:trq-ladder-mu. In the moving version of @fig:trq-ladder, sliders set the angle and $\mu_s$, and the ladder slips below the angle of @eq:trq-ladder.
 
-::: figure fig:trq-ladder-mu {fig=s15-09-ladder-mu width=0.8}
+::: figure fig:trq-ladder-mu {fig=s15-09-ladder-mu width=0.75}
 The least coefficient of static friction for a uniform ladder against a smooth wall, against its angle to the floor. Look at how fast the curve rises as the ladder gets shallower.
 :::
 

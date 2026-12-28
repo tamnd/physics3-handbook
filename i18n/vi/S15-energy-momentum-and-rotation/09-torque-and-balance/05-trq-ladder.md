@@ -42,7 +42,7 @@ $$ \mu_s \ge \frac{1}{2\tan\theta} . $$ {#eq:trq-ladder}
 
 Vế phải của @eq:trq-ladder là hệ số ma sát nghỉ nhỏ nhất giữ được thang ở góc $\theta$. Trong đó không có chiều dài hay trọng lượng của thang. Thang dựng dốc hơn có $\tan\theta$ lớn hơn, nên cần ít ma sát hơn, @fig:trq-ladder-mu. Trong hình động của @fig:trq-ladder, các thanh trượt đặt góc và $\mu_s$. Thang bị trượt khi góc nhỏ hơn góc cho bởi @eq:trq-ladder.
 
-::: figure fig:trq-ladder-mu {fig=s15-09-ladder-mu width=0.8}
+::: figure fig:trq-ladder-mu {fig=s15-09-ladder-mu width=0.75}
 Hệ số ma sát nghỉ nhỏ nhất của cái thang đồng chất tựa vào tường nhẵn, theo góc giữa thang và sàn. Hãy nhìn đường cong tăng nhanh thế nào khi thang thoải dần.
 :::
 

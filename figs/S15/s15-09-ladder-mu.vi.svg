@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.8pt" height="143.7pt" viewBox="0 0 278.8 143.7">
 <!-- figure s15-09-ladder-mu from figs/S15/s15-09-ladder-mu.py, function ladder_mu; fig:trq-ladder-mu -->
-<metadata id="m3-figure">{"name": "s15-09-ladder-mu", "source": "figs/S15/s15-09-ladder-mu.py", "function": "ladder_mu", "labels": ["fig:trq-ladder-mu"], "sha256": "488cff97067e2164365850a207a74509de797f13174468d6d19dbcd22f7f4301", "sidecar": "fa33773e24bcb61ae1d8c7a93864032fbc15247631b9f3589ec003e56aced2c2", "alt": "A graph of the least coefficient of static friction mu s, from 0 to 0.7, against the angle theta of the ladder to the floor, from 40 to 85 degrees. The curve starts near 0.6 at 40 degrees and falls ever more slowly, to 0.29 at 60 degrees and near 0.04 at 85 degrees. It is marked mu s equals 1 over 2 tan theta. A dot on the curve at 70 degrees is marked 70 degrees, 0.18. A dashed upright line at 75.5 degrees is marked 75 degree rule, with a dot where it meets the curve, at 0.13. The word stays sits above the curve and the word slips below it."}</metadata>
+<metadata id="m3-figure">{"name": "s15-09-ladder-mu", "source": "figs/S15/s15-09-ladder-mu.py", "function": "ladder_mu", "labels": ["fig:trq-ladder-mu"], "sha256": "8ce4fa6cce2d5da541713c05874013bc7d38b105e7c4a079ee399708a3f0c11e", "sidecar": "fa33773e24bcb61ae1d8c7a93864032fbc15247631b9f3589ec003e56aced2c2", "alt": "A graph of the least coefficient of static friction mu s, from 0 to 0.7, against the angle theta of the ladder to the floor, from 40 to 85 degrees. The curve starts near 0.6 at 40 degrees and falls ever more slowly, to 0.29 at 60 degrees and near 0.04 at 85 degrees. It is marked mu s equals 1 over 2 tan theta. A dot on the curve at 70 degrees is marked 70 degrees, 0.18. A dashed upright line at 75.5 degrees is marked 75 degree rule, with a dot where it meets the curve, at 0.13. The word stays sits above the curve and the word slips below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -257,10 +257,10 @@
 <use xlink:href="#glyph-2-0" x="214.173" y="6.76"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="200.549" y="104.709"/>
-<use xlink:href="#glyph-1-11" x="204.709" y="104.709"/>
-<use xlink:href="#glyph-1-5" x="206.678" y="104.709"/>
-<use xlink:href="#glyph-1-12" x="210.838" y="104.709"/>
+<use xlink:href="#glyph-1-10" x="178.503" y="118.952"/>
+<use xlink:href="#glyph-1-11" x="182.663" y="118.952"/>
+<use xlink:href="#glyph-1-5" x="184.632" y="118.952"/>
+<use xlink:href="#glyph-1-12" x="188.792" y="118.952"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="133.836" y="110.547"/>
@@ -279,21 +279,21 @@
 <use xlink:href="#glyph-1-14" x="160.866" y="110.547"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-8" x="207.31" y="59.577"/>
-<use xlink:href="#glyph-3-9" x="211.838" y="59.577"/>
-<use xlink:href="#glyph-3-2" x="216.589" y="59.577"/>
-<use xlink:href="#glyph-3-10" x="221.439" y="59.577"/>
+<use xlink:href="#glyph-3-8" x="121.344" y="51.459"/>
+<use xlink:href="#glyph-3-9" x="125.871" y="51.459"/>
+<use xlink:href="#glyph-3-2" x="130.623" y="51.459"/>
+<use xlink:href="#glyph-3-10" x="135.472" y="51.459"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-5" x="228.15" y="59.577"/>
-<use xlink:href="#glyph-3-11" x="232.758" y="59.577"/>
-<use xlink:href="#glyph-3-2" x="236.757" y="59.577"/>
+<use xlink:href="#glyph-3-5" x="142.183" y="51.459"/>
+<use xlink:href="#glyph-3-11" x="146.791" y="51.459"/>
+<use xlink:href="#glyph-3-2" x="150.791" y="51.459"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-0" x="48.452" y="109.573"/>
-<use xlink:href="#glyph-3-12" x="51.28" y="109.573"/>
-<use xlink:href="#glyph-3-13" x="54.608" y="109.573"/>
-<use xlink:href="#glyph-3-14" x="59.36" y="109.573"/>
-<use xlink:href="#glyph-3-0" x="63.842" y="109.573"/>
+<use xlink:href="#glyph-3-0" x="33.29" y="116.079"/>
+<use xlink:href="#glyph-3-12" x="36.118" y="116.079"/>
+<use xlink:href="#glyph-3-13" x="39.446" y="116.079"/>
+<use xlink:href="#glyph-3-14" x="44.197" y="116.079"/>
+<use xlink:href="#glyph-3-0" x="48.68" y="116.079"/>
 </g>
 </svg>

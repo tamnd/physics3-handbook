@@ -12,7 +12,7 @@ The **tipping angle** of a body is the angle of tilt at which the line of its we
 $$ \tan\theta = \frac{\text{half the width}}{\text{height of the centre of gravity}} . $$
 A wide base and a low centre of gravity give a large tipping angle.
 
-::: figure fig:trq-box-tip {fig=s15-09-box-tip width=0.9}
+::: figure fig:trq-box-tip {fig=s15-09-box-tip width=0.7}
 (a) A box tilted to its tipping angle, with the line of its weight through the edge. (b) The same box pushed level at its top edge, at the moment it starts to tip. Look at the lever arms about the edge.
 :::
 
@@ -45,7 +45,7 @@ Take the left and right wheels \qty{2.0}{m} apart. The line of the weight passes
 $$ H = \frac{\qty{1.0}{m}}{\tan\qty{28}{°}} = \qty{1.9}{m} . $$
 In this simple model the bus is rigid. On a real bus the springs and tyres on the low side squeeze, so the body leans a little further. The centre of gravity must then lie a little lower still.
 
-::: figure fig:trq-bus-tilt {fig=s15-09-bus-tilt width=0.8}
+::: figure fig:trq-bus-tilt {fig=s15-09-bus-tilt width=0.6}
 A double-deck bus seen from behind on a tilted platform, with its centre of gravity and the line of its weight. Look at where the line meets the platform: inside the lower wheels.
 :::
 

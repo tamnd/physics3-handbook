@@ -16,7 +16,7 @@ Nghiêng chiếc hộp quanh một cạnh đáy rồi buông tay, @fig:trq-box-t
 $$ \tan\theta = \frac{\text{nửa bề rộng}}{\text{độ cao của trọng tâm}} . $$
 Mặt chân đế rộng và trọng tâm thấp cho góc lật lớn.
 
-::: figure fig:trq-box-tip {fig=s15-09-box-tip width=0.9}
+::: figure fig:trq-box-tip {fig=s15-09-box-tip width=0.7}
 (a) Chiếc hộp nghiêng tới góc lật, với giá của trọng lượng đi qua cạnh đáy. (b) Cũng chiếc hộp đó bị đẩy theo phương ngang ở cạnh trên, đúng lúc nó bắt đầu lật. Hãy nhìn các cánh tay đòn đối với cạnh đáy.
 :::
 
@@ -49,7 +49,7 @@ Lấy khoảng cách giữa bánh xe bên trái và bánh xe bên phải là \qt
 $$ H = \frac{\qty{1.0}{m}}{\tan\qty{28}{°}} = \qty{1.9}{m} . $$
 Trong mô hình đơn giản này, xe buýt là vật rắn. Ở xe buýt thật, lò xo và lốp phía thấp bị nén lại, nên thân xe nghiêng thêm một chút. Khi đó trọng tâm còn phải thấp hơn nữa một chút.
 
-::: figure fig:trq-bus-tilt {fig=s15-09-bus-tilt width=0.8}
+::: figure fig:trq-bus-tilt {fig=s15-09-bus-tilt width=0.6}
 Xe buýt hai tầng nhìn từ phía sau, đặt trên bệ nghiêng, với trọng tâm và giá của trọng lượng. Hãy nhìn chỗ giá đó gặp mặt bệ: ở phía trong các bánh xe phía thấp.
 :::
 

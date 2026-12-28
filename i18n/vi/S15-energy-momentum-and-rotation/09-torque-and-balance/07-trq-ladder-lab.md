@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bạn có thể kiểm tra @eq:trq-ladder mà không cần cái thang thật không? Cây thước kẻ dựa vào một chiếc hộp nặng là một cái thang nhỏ. Thước trượt trên mặt bàn như thang trượt trên sàn. Bạn tìm $\mu_s$ từ vị trí mà thước bắt đầu trượt. Sau đó bạn dán đồng xu ở phần dưới hoặc phần trên của thước, rồi làm lại.
+Bạn có thể kiểm tra @eq:trq-ladder mà không cần cái thang thật không? Cây thước kẻ dựa vào một chiếc hộp nặng là một cái thang nhỏ. Thước trượt trên mặt bàn như thang trượt trên sàn. Bạn tìm $\mu_s$ từ vị trí mà thước bắt đầu trượt. Sau đó bạn dán đồng xu ở thấp hoặc ở cao trên thước, rồi làm lại.
 
 ## Thước kẻ có đồng xu
 
@@ -14,7 +14,7 @@ Chân thước đặt cách hộp một khoảng $d$, còn đầu trên chạm v
 
 Đối với chân thước, như ở @der:trq-ladder, trọng lượng có cánh tay đòn $f d$, còn lực đẩy của hộp có cánh tay đòn $h$. Vậy $F_W h = F_g f d$, trong khi $F_N = F_g$ và $F_{f,s} = F_W$. Thước trượt khi $F_{f,s}$ đạt tới $\mu_s F_N$, nên lúc trượt
 $$ \mu_s = \frac{f d}{h} . $$ {#eq:trq-ruler}
-Với $f = 1/2$, đây chính là @eq:trq-ladder tại giới hạn. Đồng xu ở trên làm $f$ tăng, và thước trượt ở góc dốc hơn, nhưng $\mu_s$ phải giữ nguyên.
+Với $f = 1/2$, đây chính là @eq:trq-ladder tại giới hạn. Đồng xu ở cao làm $f$ tăng, và thước trượt ở góc dốc hơn, nhưng $\mu_s$ phải giữ nguyên.
 
 ::: figure fig:trq-lab-forces {fig=s15-09-lab-forces width=0.6}
 Thước kẻ có đồng xu gần đầu trên, lúc bắt đầu trượt, với bốn lực và trục quay ở chân thước. Hãy nhìn các cánh tay đòn: $f d$ của trọng lượng và $h$ của lực đẩy của hộp.
@@ -75,8 +75,8 @@ Trung bình của năm giá trị là 0,389, và nửa khoảng biến thiên c�
 | Loạt | $f$ | $\mu_s$ của năm lần đo | Trung bình | Kết quả | Góc trượt |
 | --- | --- | --- | --- | --- | --- |
 | Không có đồng xu | 0,500 | 0,401; 0,388; 0,401; 0,388; 0,368 | 0,389 | 0,39 ± 0,02 | \qty{52}{°} |
-| Đồng xu ở dưới | 0,377 | 0,400; 0,409; 0,400; 0,402; 0,359 | 0,394 | 0,39 ± 0,03 | \qty{44}{°} |
-| Đồng xu ở trên | 0,623 | 0,382; 0,399; 0,387; 0,378; 0,415 | 0,392 | 0,39 ± 0,02 | \qty{58}{°} |
+| Đồng xu ở thấp | 0,377 | 0,400; 0,409; 0,400; 0,402; 0,359 | 0,394 | 0,39 ± 0,03 | \qty{44}{°} |
+| Đồng xu ở cao | 0,623 | 0,382; 0,399; 0,387; 0,378; 0,415 | 0,392 | 0,39 ± 0,02 | \qty{58}{°} |
 
 : Kết quả mô phỏng của ba loạt. Góc trượt tính từ $\tan\theta = f/\mu_s$, với giá trị trung bình. {#tbl:trq-lab-sets}
 
@@ -88,14 +88,14 @@ Các giá trị mô phỏng của $\mu_s$, năm lần đo trong mỗi loạt, v�
 
 Cả ba loạt đều cho 0,39 trong phạm vi độ bất định, trong khi góc trượt thay đổi tới \qty{14}{°}, @fig:trq-lab-plot. Vậy $\mu_s$ thuộc về cặp thước kẻ và mặt bàn. Còn góc trượt phụ thuộc vào chỗ đặt của trọng lượng, như với người trèo ở @ex:trq-ladder-climber. Các kết quả hơi thấp, vì mỗi số đọc là vị trí cuối cùng mà thước còn đứng được. Vị trí trượt thật nằm xa hơn tới \qty{2}{mm}, tức là tới khoảng 0,007 theo $\mu_s$, và trung bình khoảng một nửa số đó.
 
-Mặt hộp trần ở bước 11 thêm lực ma sát ở đầu trên, giúp giữ thước đứng. Vì vậy $\mu_s$ tính được lớn quá mức. Với hệ số ma sát 0,20 ở mặt hộp, mô hình cho 0,43 với thước không có đồng xu. Với đồng xu ở dưới và ở trên, mô hình cho 0,46 và 0,42. Loạt đồng xu ở dưới cho thấy rõ nhất. Khi đó thước đứng thoải nhất, nên lực ma sát ở đầu trên có cánh tay đòn dài nhất.
+Mặt hộp trần ở bước 11 thêm lực ma sát ở đầu trên, giúp giữ thước đứng. Vì vậy $\mu_s$ tính được lớn quá mức. Với hệ số ma sát 0,20 ở mặt hộp, mô hình cho 0,43 với thước không có đồng xu. Với đồng xu ở thấp và ở cao, mô hình cho 0,46 và 0,42. Loạt đồng xu ở thấp cho thấy rõ nhất. Khi đó thước đứng thoải nhất, nên lực ma sát ở đầu trên có cánh tay đòn dài nhất.
 
-Tấm nhựa cũng không nhẵn hoàn toàn. Với hệ số ma sát 0,10 ở đầu trên, mô hình cho 0,42 với thước không có đồng xu. Với đồng xu ở dưới và ở trên, mô hình cho 0,43 và 0,41. Trong phạm vi độ bất định, bạn khó mà thấy được điều này.
+Tấm nhựa cũng không nhẵn hoàn toàn. Với hệ số ma sát 0,10 ở đầu trên, mô hình cho 0,42 với thước không có đồng xu. Với đồng xu ở thấp và ở cao, mô hình cho 0,43 và 0,41. Trong phạm vi độ bất định, bạn khó mà thấy được điều này.
 
 ::: check chk:trq-ladder-lab
 1. Thước không có đồng xu trượt khi chân thước cách hộp \qty{18.0}{cm} và đầu trên cao \qty{25.0}{cm}. Tìm $\mu_s$.
 2. Vì sao bạn nhấc thước lên rồi đặt xuống xa hơn, mà không đẩy chân thước dọc theo mặt bàn?
-3. Với đồng xu ở trên, $f = 0{,}62$, trên mặt bàn có $\mu_s = 0{,}40$. Thước trượt khi hợp với mặt bàn góc bao nhiêu?
+3. Với đồng xu ở cao, $f = 0{,}62$, trên mặt bàn có $\mu_s = 0{,}40$. Thước trượt khi hợp với mặt bàn góc bao nhiêu?
 4. Một người bạn không dùng túi nhựa. Khi đó mặt hộp nhám. Các giá trị $\mu_s$ đo được quá lớn hay quá nhỏ? Loạt nào cho thấy rõ nhất?
 5. Năm lần đo cho 0,41, 0,37, 0,43, 0,40 và 0,39. Viết $\mu_s$ kèm độ bất định.
 :::

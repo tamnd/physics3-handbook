@@ -14,10 +14,10 @@ assert [f"{RES[k][2]:.2f}" for k in CASES] == ["0.39"] * 3 and [RES[k][3] for k 
 assert [round(ANG[k]) for k in CASES] == [52, 44, 58]
 
 ALT = ("A graph of mu sub s from 0.34 to 0.44 for three sets side by side: no coins, coins low and coins high. "
-       "Each set has five small dots in a row, between about 0.36 and 0.42. Beside each row, a larger dot at 0.39 "
-       "has an error bar: from 0.37 to 0.41 for no coins, from 0.36 to 0.42 for coins low, and from 0.37 to 0.41 "
-       "for coins high. A dashed line runs across the graph at 0.40. Above the three sets the angles theta are "
-       "marked 52, 44 and 58 degrees.")
+       "Each set has five small dots next to each other, between about 0.36 and 0.42. Beside the dots of each set, "
+       "a larger dot at 0.39 has an error bar: from 0.37 to 0.41 for no coins, from 0.36 to 0.42 for coins low, "
+       "and from 0.37 to 0.41 for coins high. A dashed line runs across the graph at 0.40. Above the three sets the "
+       "angles theta are marked 52, 44 and 58 degrees.")
 
 
 @figure("s15-09-lab-plot", size=(4.6, 2.3), aspect="auto", alt=ALT)
