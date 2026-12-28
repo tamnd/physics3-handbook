@@ -182,6 +182,7 @@
 - id: four-momentum
   term:
     en: four-momentum
+    vi: động lượng bốn chiều
   forms:
     en: [four-momenta]
   home: R1/07-four-vectors/04-fvc-four-momentum

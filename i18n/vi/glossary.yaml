@@ -3783,6 +3783,11 @@ entries:
     home: R1
     source: university textbooks
     note: the rate of change of the position four-vector of a body with its proper time, dx^mu/dtau
+  - en: four-momentum
+    vi: động lượng bốn chiều
+    home: R1
+    source: university textbooks
+    note: the mass times the four-velocity, (E/c, p); động lượng, not xung lượng, which is the impulse
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1

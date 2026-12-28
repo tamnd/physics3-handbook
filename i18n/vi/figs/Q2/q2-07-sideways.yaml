@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-07-sideways.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.05$': '$0{,}05$'
+'Three bar charts against L_x divided by its largest value, from minus 1 to 1. a: three bars with 0.25, 0.5 and 0.25. b: nine bars that make a hill with the top at 0.27. c: forty-one thin bars that make a narrow hill around zero with the top at 0.125.': 'Ba biểu đồ cột theo L_x chia cho giá trị lớn nhất của nó, từ trừ 1 đến 1. a: ba cột cao 0,25; 0,5 và 0,25. b: chín cột làm thành một cái bướu có đỉnh ở 0,27. c: bốn mươi mốt cột mảnh làm thành một cái bướu hẹp quanh số không, có đỉnh ở 0,125.'

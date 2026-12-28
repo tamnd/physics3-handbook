@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-07-angles.py in Vietnamese.
+'(a)~a point': '(a)~một điểm'
+'(b)~a patch on a ball': '(b)~một mảnh trên mặt cầu'
+'Picture a: three axes x, y and z. A red line r leads from the origin to a point. An arc from the axis z to this line is the angle theta. Below the point a dashed line goes down to the plane, and an arc in the plane from the axis x is the angle phi. Picture b: a ball with circles around the axis and lines from pole to pole. One of the fields is red. Its upright side is d theta and its lower side sine theta d phi.': 'Hình a: ba trục x, y và z. Một đường đỏ r đi từ gốc đến một điểm. Cung từ trục z đến đường này là góc theta. Từ điểm ấy một đường đứt nét đi xuống mặt phẳng, và cung trong mặt phẳng tính từ trục x là góc phi. Hình b: một quả cầu có các vòng tròn quanh trục và các đường nối hai cực. Một trong các ô có màu đỏ. Cạnh đứng của nó là d theta và cạnh dưới là sin theta d phi.'
