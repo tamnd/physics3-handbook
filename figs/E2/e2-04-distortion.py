@@ -101,6 +101,6 @@ def distortion(a, b):
     g.point(1.0, HD_D1, r=1.6, color="ink")
     b.label(g(1.25, at_output(1.25, IC_B, 0.0)), r"\text{bypassed, } |A| = 155", pos="below right",
             size="footnotesize", gap=4, halo=True)
-    b.label(g(1.4, at_output(1.4, IC_D, R_DEG)), r"100\ \Omega\text{, } |A| = 37", pos="above left", size="footnotesize",
+    b.label(g(1.75, at_output(1.75, IC_D, R_DEG)), r"100\ \Omega\text{, } |A| = 37", pos="above left", size="footnotesize",
             gap=3, halo=True)
     b.caption = "second-harmonic distortion"
