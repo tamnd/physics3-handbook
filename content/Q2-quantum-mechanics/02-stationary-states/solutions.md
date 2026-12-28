@@ -53,7 +53,7 @@ You can see (c) in @eq:sst-beat as well. Only $E_2 - E_1$ appears there, and $(E
 :::
 
 ::: answer exr:sst-push
-(a) When the wall moves out by $\mathrm{d}a$, the electron does the work $F\,\mathrm{d}a$, and its energy falls by this work. So $F = -\mathrm{d}E_1/\mathrm{d}a$. With $E_1 \propto 1/a^2$ this is $2E_1/a = \qty{1.2e-10}{N}$. (b) Each hit changes the momentum by $2mv$, and there is one hit in the time $2a/v$. The mean force is $mv^2/a = 2K/a$. (c) $E_1$ falls to a quarter, so the loss is $\tfrac34 \times \qty{0.376}{eV} = \qty{0.28}{eV}$. (d) There the wall is gone before the wave function can change. It has zero density at the wall, so nothing pushes on the wall during the jump, and no work is done.
+(a) When the wall moves out by $\mathrm{d}a$, the electron does the work $F\,\mathrm{d}a$, and its energy falls by this work. So $F = -\mathrm{d}E_1/\mathrm{d}a$. With $E_1 \propto 1/a^2$ this is $2E_1/a = \qty{1.2e-10}{N}$. (b) Each hit changes the momentum by $2mv$, and there is one hit in the time $2a/v$. The mean force is $mv^2/a = 2K/a$. (c) $E_1$ falls to a quarter, so the loss is $\tfrac34 \times \qty{0.376}{eV} = \qty{0.28}{eV}$. (d) There the wall is gone before the wave function can change. From then on the electron no longer pushes on that wall, so it does no work on it.
 :::
 
 ::: solution exr:sst-push
