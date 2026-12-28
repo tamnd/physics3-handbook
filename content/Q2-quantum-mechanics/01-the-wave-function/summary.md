@@ -9,6 +9,12 @@ title: Summary
 - The particle is somewhere. The area under the whole density is 1 (@eq:wfn-norm). To normalize a shape, square it, integrate, and divide by the root of the result (@eq:wfn-constant). The Gaussian of width $s$ has the factor $(2\pi s^2)^{-1/4}$ (@eq:wfn-gaussian).
 - The plane wave cannot be normalized. It is good for the middle of a long train, for ratios, and for a beam. In a beam, $|A|^2$ is the number of particles on each metre, and $R = |A|^2v$ is the number that arrives each second (@eq:wfn-beam).
 - Is it a square? A square joins two ways at most, so the pattern of three slits follows from the pairs and the single slits (@eq:wfn-three-sum). The test $\varepsilon = 0$ (@eq:wfn-epsilon) needs no theory of the slits. With a weak laser and a photon counter, the test of 2010 gave $\kappa = 0.0034 \pm 0.0038$. The errors of the apparatus set the bound $|\kappa| < 0.01$ (@fig:wfn-kappa).
+- Means. The expectation value $\langle x \rangle = \int x|\Psi|^2\,\mathrm{d}x$ is the mean over many particles prepared alike, each measured once (@eq:wfn-mean). It is not a mean over time, and it may lie where no particle is ever found (@fig:wfn-two-humps). The scatter is $\Delta x = \sqrt{\langle x^2 \rangle - \langle x \rangle^2}$ (@eq:wfn-spread), and the mean of $N$ results scatters by $\Delta x/\sqrt{N}$.
+- The current. Probability flows and is never made or lost (@eq:wfn-continuity). The current is $j = (\hbar/m)\,\mathrm{Im}(\Psi^*\,\partial\Psi/\partial x)$, the density times a velocity that comes from the phase (@eq:wfn-current-phase). So a normalized wave stays normalized. A real wave has no current.
+- Momentum. $\Phi(p)$ is the amplitude of the plane wave with the momentum $p$ in $\Psi$, and $|\Phi|^2$ is the density of the momentum (@eq:wfn-to-momentum). A far screen draws it. Without $\Phi$, the operator $\hat{p} = -i\hbar\,\partial/\partial x$ between $\Psi^*$ and $\Psi$ gives the mean (@eq:wfn-mean-p-operator).
+- Narrow in position is broad in momentum. A Gaussian has $\Delta x\,\Delta p = \hbar/2$ (@eq:wfn-gaussian-dp). An electron held to $\qty{0.1}{nm}$ has a mean kinetic energy of $\qty{0.95}{eV}$ for each direction.
+- Newton's laws for the means. $\mathrm{d}\langle x \rangle/\mathrm{d}t = \langle p \rangle/m$ and $\mathrm{d}\langle p \rangle/\mathrm{d}t = \langle F \rangle$, always (@eq:wfn-ehrenfest). The centre moves like a ball if the force is constant or grows evenly with the place, or if the packet is narrow. A packet that splits at a hill has a mean where nothing is.
+- What the wave function is remains open. All readings use the same rules and give the same counts. Only a changed equation can be tested, and up to now no test has found a change (@sec:wfn-meaning).
 - Two questions for each result. How many standard deviations is it from the expected value? What does the standard deviation leave out?
 
 ## Symbols
@@ -43,3 +49,16 @@ title: Summary
 | $s$ | power in the rule of the count, 2 for Born's rule | @sec:wfn-three-slits |
 | $\delta_2$ | sum of the absolute values of the three pair terms | @sec:wfn-three-slits |
 | $\kappa$ | ratio of $\varepsilon$ to $\delta_2$ | @sec:wfn-three-slits |
+| $\langle x \rangle$ | expectation value of the position | @sec:wfn-expectation |
+| $\Delta x$ | standard deviation of the position | @sec:wfn-expectation |
+| $U(x)$ | potential energy | @sec:wfn-expectation |
+| $P$ | probability between two marks | @sec:wfn-current |
+| $j(x,t)$ | probability current | @sec:wfn-current |
+| $\alpha$ | phase of the wave at one place | @sec:wfn-current |
+| $B$ | amplitude of the wave that comes back | @sec:wfn-current |
+| $\Phi(p)$ | momentum-space wave function | @sec:wfn-momentum |
+| $\hat{p}$ | momentum operator | @sec:wfn-momentum |
+| $\langle p \rangle$, $\Delta p$ | mean and standard deviation of the momentum | @sec:wfn-momentum |
+| $\langle K \rangle$ | mean kinetic energy | @sec:wfn-momentum |
+| $F$ | force on the particle | @sec:wfn-newton |
+| $t_2$ | time in which a packet doubles its width | @sec:wfn-newton |

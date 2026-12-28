@@ -28,6 +28,24 @@ title: Solutions
 3. Two bands as before, but with $\mu_z = \pm\tfrac12\mu_\mathrm{B}$. So they would lie half as far apart, about $\qty{0.10}{mm}$ at the middle of the trace.
 :::
 
+::: answer chk:stg-filters
+1. By @eq:stg-tilted, $\cos^2 30^\circ = \tfrac34$ of the atoms pass.
+2. Half the atoms pass the filter $+x$. The filter $-x$ is turned by $180^\circ$ from $+x$, so none of these atoms pass it. The fraction is $\tfrac12 \times 0 = 0$.
+3. A magnet $x$ gives each atom one of two answers, $S_x = +\tfrac12\hbar$ or $-\tfrac12\hbar$, and each answer means a push to one side. No atom gives $S_x = 0$, so no atom flies straight on.
+:::
+
+::: answer chk:stg-zeeman
+1. By @eq:stg-zeeman-df, $\Delta f = \qty{14.0}{GHz/T} \times \qty{2.0}{T} = \qty{28.0}{GHz}$.
+2. In a jump, $m_l$ of the upper sublevel minus $m_l$ of the lower one is $0$ or $\pm 1$. Both levels have the same spacing $\mu_\mathrm{B}B$, so the photon energy is $E_\mathrm{ph}$ plus this difference times $\mu_\mathrm{B}B$, which takes only three values. The five sublevels give nine jumps, but only three energies.
+3. The field of a sunspot points roughly along the line of sight, so Hale looked along the field. Seen along the field the middle line is missing, and only the two outer lines remain, circularly polarized in opposite senses.
+:::
+
+::: answer chk:stg-magnet-lab
+1. By @eq:stg-axis-gradient the gradient goes as $1/z^4$, and the force $\mu'G$ with it. Doubling the distance makes the force $\tfrac1{16}$ as large.
+2. Turned over, the second moment points along the field, and the magnets attract. The upper magnet pulls the lower one up, so the scale carries less than when it was set to zero.
+3. The magnet makes the steel a magnet too and is pulled down to it. That force is far larger than the force from the upper magnet, and the steel also changes the field around the magnet. The upturned glass keeps the steel far away.
+:::
+
 ## Problems
 
 ::: answer exr:stg-coil
@@ -132,4 +150,88 @@ $$
 
 ::: solution exr:stg-spots-count
 (a) By @eq:stg-lz, $m_l$ runs from $-3$ to $3$, which is seven values. By @eq:stg-muz-orbit they carry $\mu_z = -m_l\mu_\mathrm{B}$, from $-3\mu_\mathrm{B}$ to $3\mu_\mathrm{B}$ in steps of $\mu_\mathrm{B}$. (b) For $l = 1$ the values $m_l = -1, 0, 1$ give three beams. Silver has no orbital moment, and its spin gives two beams, @fig:stg-spots. (c) For a whole number $l$, $2l + 1$ is odd. Only a half-integer quantum number, as the spin $s = \tfrac12$, gives an even number.
+:::
+
+::: answer exr:stg-two-filters
+(a) 0.933 at $30^\circ$ and 0.067 at $150^\circ$. (b) At $120^\circ$.
+:::
+
+::: solution exr:stg-two-filters
+(a) By @eq:stg-tilted, $\cos^2 15^\circ = 0.933$ and $\cos^2 75^\circ = 0.067$. The two add to 1, since $\cos^2 75^\circ = \sin^2 15^\circ$. (b) $\cos^2(\theta/2) = \tfrac14$ gives $\cos(\theta/2) = \tfrac12$, so $\theta/2 = 60^\circ$ and $\theta = 120^\circ$.
+:::
+
+::: answer exr:stg-filter-chain
+(a) $\tfrac9{16} = 0.5625$. (b) A single filter at $120^\circ$ passes 0.25. (c) $\tfrac{27}{64} = 0.42$, against none through a single filter at $180^\circ$.
+:::
+
+::: solution exr:stg-filter-chain
+(a) Each filter turns the axis by $60^\circ$ from the one before. The atoms that leave a filter belong to its beam, so the next filter passes $\cos^2 30^\circ = \tfrac34$ of them. Two steps pass $\left(\tfrac34\right)^2 = \tfrac9{16}$. (b) One filter at $120^\circ$ passes $\cos^2 60^\circ = \tfrac14$. Small steps lose fewer atoms than one large step. (c) Three steps pass $\left(\tfrac34\right)^3 = \tfrac{27}{64} = 0.42$. A single filter at $180^\circ$ is the filter $-z$ and passes none.
+:::
+
+::: answer exr:stg-many-filters
+(a) Each of the $N$ filters passes $\cos^2(\pi/2N)$ of the atoms from the one before. (b) 0.250, 0.781 and 0.976. (c) $\ln\left[\cos^{2N}(\pi/2N)\right] \approx -\pi^2/(4N)$.
+:::
+
+::: hint exr:stg-many-filters
+In (c), take the logarithm of the fraction and use $\cos x \approx 1 - x^2/2$ and $\ln(1 - y) \approx -y$ for small $x$ and $y$ (math3:N1, Chapter 9).
+:::
+
+::: solution exr:stg-many-filters
+(a) The atoms that leave a filter all belong to its beam $+$. The next filter is turned by $\pi/N$ from it, so by @eq:stg-tilted it passes the fraction $\cos^2(\pi/2N)$. The same holds at each of the $N$ steps, and the fractions multiply to $\cos^{2N}(\pi/2N)$. (b) $N = 2$ gives $\left(\cos^2 45^\circ\right)^2 = 0.250$, as in @ex:stg-zxz. $N = 10$ gives $\left(\cos^2 9^\circ\right)^{10} = 0.781$, and $N = 100$ gives 0.976. (c) With $x = \pi/(2N)$,
+$$
+\ln\left(\cos^{2N} x\right) = 2N\ln\cos x \approx 2N\ln\left(1 - \frac{x^2}{2}\right) \approx -N x^2 = -\frac{\pi^2}{4N}.
+$$
+So the fraction is about $e^{-\pi^2/(4N)} \approx 1 - \pi^2/(4N)$, and the fraction lost is about $\pi^2/(4N)$. For $N = 100$ that gives 0.0247, against the exact 0.0244. With many small steps the filters turn almost every atom from $+z$ to $-z$.
+:::
+
+::: answer exr:stg-cadmium
+(a) $\qty{5.79e-5}{eV}$. (b) $\qty{14.0}{GHz}$. (c) $\qty{0.0194}{nm}$.
+:::
+
+::: solution exr:stg-cadmium
+(a) By @eq:stg-zeeman-levels the sublevels lie $\mu_\mathrm{B}B = \qty{5.788e-5}{eV/T} \times \qty{1.00}{T} = \qty{5.79e-5}{eV}$ apart. (b) $\Delta f = \mu_\mathrm{B}B/h = \qty{14.0}{GHz}$, @eq:stg-zeeman-df. (c) $\Delta\lambda = \lambda^2\Delta f/c = (\qty{6.43847e-7}{m})^2 \times \qty{1.3996e10}{Hz}/\qty{2.998e8}{m/s} = \qty{1.94e-11}{m}$, or $\qty{0.0194}{nm}$. That is three parts in a hundred thousand of the wavelength.
+:::
+
+::: answer exr:stg-zeeman-em
+(a) $\qty{1.759e11}{C/kg}$. (b) It agrees with $e/m_\mathrm{e}$ to better than a tenth of a percent and is 1830 times the ratio of the hydrogen ion. (c) The width of a widened line is about twice the shift.
+:::
+
+::: solution exr:stg-zeeman-em
+(a) Solving @eq:stg-zeeman-dl for $e/m$ gives
+$$
+\frac{e}{m} = \frac{4\pi c\,\Delta\lambda}{B\lambda^2} = \frac{4\pi(\qty{2.998e8}{m/s})(\qty{9.68e-12}{m})}{(\qty{0.500}{T})(\qty{6.43847e-7}{m})^2} = \qty{1.759e11}{C/kg}.
+$$
+(b) The value of today is $e/m_\mathrm{e} = \qty{1.7588e11}{C/kg}$, so the two agree to 0.03 percent. Against the hydrogen ion the ratio is $\qty{1.759e11}{C/kg}/\qty{9.6e7}{C/kg} = 1830$. The charge that gives out the light is an electron. (c) The outer lines lie $\Delta\lambda$ on each side of the centre. A line that is widened but not split spreads over about $2\Delta\lambda$, so its width gives $\Delta\lambda$ within a factor of about two. Since $e/m$ is proportional to $\Delta\lambda$, it has the same accuracy.
+:::
+
+::: answer exr:stg-sunspot-field
+(a) About $\qty{0.03}{T}$ for the spectrograph; the width of the line itself raises the limit to about $\qty{0.1}{T}$. (b) No: $\qty{1e-4}{T}$ is about 300 times weaker than even $\qty{0.03}{T}$.
+:::
+
+::: hint exr:stg-sunspot-field
+Two lines can be told apart when they lie at least $\delta\lambda$ apart. Along the field the line splits into two parts. How far apart are they in terms of the shift $\Delta\lambda$?
+:::
+
+::: solution exr:stg-sunspot-field
+(a) Along the field only the two outer lines appear, at $\pm\Delta\lambda$ from the centre, so they lie $2\Delta\lambda$ apart. The shift is $g_\mathrm{eff}$ times @eq:stg-zeeman-dl. Setting $2\Delta\lambda = \delta\lambda = \lambda/(2.0 \times 10^5)$ gives
+$$
+B_\mathrm{min} = \frac{2\pi m_\mathrm{e}c}{g_\mathrm{eff}\,e\lambda}\,\frac{\delta\lambda}{\lambda} = \frac{2\pi(\qty{9.109e-31}{kg})(\qty{2.998e8}{m/s})}{2.5\,(\qty{1.602e-19}{C})(\qty{6.3025e-7}{m})(2.0 \times 10^5)} = \qty{0.034}{T}.
+$$
+So $\qty{0.034}{T}$ is the limit of the spectrograph. The line in the hot gas of the Sun has a width of its own. Iron atoms at $\qty{5500}{K}$ move at the most probable speed $\sqrt{2k_\mathrm{B}T/m_\mathrm{Fe}} = \qty{1.3}{km/s}$, and the gas itself moves at about $\qty{1}{km/s}$. The two random motions add in quadrature, to $v = \qty{1.6}{km/s}$. As an estimate, the Doppler effect then gives the line a full width at half maximum of $2\sqrt{\ln 2}\,\lambda v/c = \qty{5.7}{pm}$, nearly twice $\delta\lambda = \qty{3.2}{pm}$. The two parts merge unless $2\Delta\lambda$ reaches about this width, which raises the limit to about $\qty{0.06}{T}$. Collisions and the strength of the line make the real line wider still, and the limit comes near $\qty{0.1}{T}$. The fields of sunspots, near $\qty{0.2}{T}$, are still above it. (b) The field of $\qty{1e-4}{T}$ is about 300 times weaker than $B_\mathrm{min}$, and its splitting would hide inside the line. Weaker fields show in the polarization instead. The two circular parts shift in opposite directions, and their difference reveals a shift far smaller than the width of the line.
+:::
+
+::: answer exr:stg-lab-distance
+(a) The field falls to 0.296 of its value, and the gradient and the force fall to 0.198. (b) The record gives 0.285 for the field and 0.196 for the force.
+:::
+
+::: solution exr:stg-lab-distance
+(a) The distance grows by the factor $\tfrac32$. By @eq:stg-axis-field the field changes by $\left(\tfrac23\right)^3 = 0.296$. By @eq:stg-axis-gradient the gradient $3B/z$ changes by $\left(\tfrac23\right)^4 = 0.198$, and the force $\mu'G$ with it. (b) In @tbl:stg-magnet-record the field falls from $\qty{1821}{\micro T}$ to $\qty{519}{\micro T}$, a factor of 0.285. The reading with like poles facing falls from $\qty{4.48}{g}$ to $\qty{0.88}{g}$, a factor of 0.196. An error of $\qty{0.3}{mm}$ in a distance of $\qty{30}{mm}$ changes the field by 3 percent, which covers the difference.
+:::
+
+::: answer exr:stg-lab-moment
+(a) $\qty{0.240}{A.m^2}$. (b) $G = \qty{0.0563}{T/m}$, $F = \qty{13.7}{mN}$ and $\mu' = \qty{0.244}{A.m^2}$. (c) $2.63 \times 10^{22}$ Bohr magnetons.
+:::
+
+::: solution exr:stg-lab-moment
+(a) By @eq:stg-axis-field, $\mu = 2\pi Bz^3/\mu_0 = 2\pi(\qty{7.51e-4}{T})(\qty{0.040}{m})^3/\qty{1.2566e-6}{T.m/A} = \qty{0.240}{A.m^2}$. (b) By @eq:stg-axis-gradient, $G = 3B/z = 3 \times \qty{7.51e-4}{T}/\qty{0.040}{m} = \qty{0.0563}{T/m}$. The reading of $\qty{1.40}{g}$ means $F = \qty{1.40e-3}{kg} \times \qty{9.81}{m/s^2} = \qty{13.7}{mN}$. Then $\mu' = F/G = \qty{0.244}{A.m^2}$. One row has larger errors than the fit of all seven, which gives $\qty{0.238}{A.m^2}$. (c) $\qty{0.244}{A.m^2}/\qty{9.274e-24}{A.m^2} = 2.63 \times 10^{22}$.
 :::
