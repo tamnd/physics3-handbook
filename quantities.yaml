@@ -6268,6 +6268,71 @@
   dim: 1
   unit: 1
   home: Q1/11-matter-waves
+- symbol: T
+  name: temperature of a gas
+  dim: Θ
+  unit: K
+  home: Q1/11-matter-waves
+- symbol: M
+  name: mass of an atom or a molecule
+  dim: M
+  unit: kg
+  home: Q1/11-matter-waves
+- symbol: x
+  name: position of a detector across a beam
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: r
+  name: radius of an orbit
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: N
+  name: number of wavelengths on a circle
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
+- symbol: 'd_\mathrm{min}'
+  name: smallest distance that a microscope resolves
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: '\mathrm{NA}'
+  name: numerical aperture of an objective
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
+- symbol: '\alpha'
+  name: half-angle of the cone of light that an objective accepts
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: w
+  name: width of a hair or a slit
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: 'y_n'
+  name: distance of a dark place from the middle of a pattern
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: S
+  name: slope of the distance between dark places against their order
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: g
+  name: pitch of a mesh
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: b
+  name: spacing of the spots of a mesh
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
 
 # T1 Thermal Physics
 - symbol: T
