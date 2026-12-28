@@ -37,8 +37,11 @@ def intervals(a, b):
     f = ph.Frame(a, (4, 24), (-3, 0.4), box=(0, 0, 2.3, 1.7))
     f.axes("\\mu", "", "", "", xticks=[4, 8, 12, 16, 20, 24], yticks=[-3, -2, -1, 0], grid=False, over=0.1)
     a.segment(f(4, -0.5), f(24, -0.5), color="light", width=style.GRID)
-    f.curve(lambda mu: -(mu - 12) ** 2 / 24, 12 - 8.4, 12 + 8.4, color="ink", dash="dashed")
-    f.curve(lambda mu: logpoisson(12, mu) - logpoisson(12, 12), 5.3, 24, color="accent", n=200)
+    f.curve(lambda mu: -(mu - 12) ** 2 / 24, 4, 12 + 72**0.5, color="ink", dash="dashed")
+    xs = [5.3 + 18.7 * i / 200 for i in range(201)]
+    pts = [(x, logpoisson(12, x) - logpoisson(12, 12)) for x in xs]
+    pts = [(x, y) for x, y in pts if y >= -3]
+    f.curve(([x for x, _ in pts], [y for _, y in pts]), color="accent")
     for x in (A12, B12):
         a.segment(f(x, -3), f(x, -0.5), color="accent", width=style.CTRL, dash="dotted")
     a.caption = "12 counts"

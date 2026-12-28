@@ -6441,6 +6441,18 @@ entries:
     vi: phân bố độ lệch chuẩn hoá
     home: F6
     source: translation of the English term
+  - en: nonlinear fit
+    vi: phép khớp phi tuyến
+    home: F6
+    source: translation of the English term
+  - en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+    home: F6
+    source: translation of the English term
+  - en: covariance from the curvature
+    vi: hiệp phương sai từ độ cong
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2

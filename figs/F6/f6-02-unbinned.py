@@ -61,7 +61,7 @@ def unbinned(a, b):
     g = ph.Frame(b, (0, 5.6), (122.5, 126.5), box=(0, 0, 2.3, 1.7))
     g.axes("w", "\\hat M", "GeV", "GeV", xticks=[0, 1, 2, 3, 4, 5], yticks=[123, 124, 125, 126], grid=False,
            over=0.1)
-    b.segment(g(0, M0), g(5.6, M0), color="accent", width=style.CTRL)
+    b.segment(g(0, M0), g(5.6, M0), color="accent", width=style.VECTOR)
     for w, m in zip(WS, MB):
         g.point(w, m, r=2.1, color="ink")
     b.caption = "fits to bins of width $w$"

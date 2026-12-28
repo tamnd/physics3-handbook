@@ -51,6 +51,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the quality factor $f_0/\Gamma$'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the conserved quantity of Noether''s theorem'
@@ -1278,6 +1281,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the height of a resonance'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the slope of a fit of the velocities of galaxies against their distances'
@@ -1795,6 +1801,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the damping of the Levenberg-Marquardt method'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the rate of $y'' = \lambda y$'
@@ -4446,6 +4455,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the step of the parameters'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the depth of the tail under a step'
@@ -6631,6 +6643,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the frequency of the drive'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the part of a stationary state that depends on the time'
@@ -7479,6 +7494,9 @@ symbols:
     meaning: the density of modes, per unit volume and unit frequency
     volume: Q1
     local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the model, with the parameters $\theta$'
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the Legendre transform of a function $f(x)$, with the slope $m$'
@@ -8449,6 +8467,10 @@ symbols:
     macro: 'f_0'
     meaning: 'the frequency at the middle of a line or a spectrum'
     volume: Q1
+    local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the centre of a resonance'
   - latex: '\Delta\theta'
     macro: '\Delta\theta'
     meaning: 'the full width of the pattern of a slit at half height'
@@ -9313,6 +9335,10 @@ symbols:
     macro: '\mathsf{J}'
     meaning: 'the dimension of luminous intensity'
     volume: F1
+    local:
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the Jacobian, $J_{ij} = (1/u_i)\, \partial g(x_i; \theta)/\partial \theta_j$'
   - latex: 'm_1'
     macro: 'm_1'
     meaning: 'the first of two masses'
@@ -12259,6 +12285,11 @@ symbols:
     meaning: 'the frequency of the peaks at the output of a rectifier'
     concept: ripple-voltage
     volume: E2
+  # F6 Data Analysis for Physicists, chapter 3
+  - latex: '\mathsf{H}'
+    meaning: 'the matrix of second derivatives of $-\ln L$ at its minimum'
+    concept: curvature-covariance
+    volume: F6
   - latex: 'V_\mathrm{Z}'
     macro: 'V_\mathrm{Z}'
     meaning: 'the Zener voltage, the voltage of a Zener diode in breakdown'
