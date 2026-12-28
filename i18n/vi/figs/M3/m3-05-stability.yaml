@@ -1,0 +1,5 @@
+# The labels of figs/M3/m3-05-stability.py in Vietnamese.
+'$U_\mathrm{eff}$': '$U_\mathrm{eff}$'
+'stable': 'bền'
+'unstable': 'không bền'
+'A graph of the effective potential against r from 0.4 to 3. One curve has a valley with its bottom at r = 1, marked stable. A flat line at zero is marked n = minus 3. A third curve rises from below to a hump with its top at r = 1, marked unstable, and falls slowly towards zero to the right.': 'Đồ thị thế năng hiệu dụng theo r từ 0,4 đến 3. Một đường cong có một thung lũng với đáy tại r = 1, ghi là bền. Một đường nằm ngang tại 0 ghi là n = âm 3. Đường cong thứ ba đi lên từ dưới đến một cái gò có đỉnh tại r = 1, ghi là không bền, rồi giảm chậm về 0 ở bên phải.'

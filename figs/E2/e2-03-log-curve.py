@@ -42,7 +42,8 @@ def log_curve(c):
     v1 = v_of_i(1e-3)
     f.curve(lambda v: -3 + (v - v1) / DEC1, v1 - 3 * DEC1, v1 + 2 * DEC1, color="ink", width=style.VECTOR,
             dash="dashed")
-    c.label(f(v1 + 2 * DEC1, -1), r"n = 1", pos="right", size="footnotesize")
+    # half way between the grid lines of 10 mA and 100 mA, left of the dashed line, clear of the 0.6 V line
+    c.label(f(v1 + 1.5 * DEC1 - 0.004, -1.5), r"n = 1", pos="left", size="footnotesize")
     # the step of one decade on the straight part, from 1 mA to 10 mA
     va, vb = v_of_i(1e-3), v_of_i(1e-3) + DEC
     c.path([f(va, -3), f(vb, -3), f(vb, -2)], color="muted", width=style.CTRL)

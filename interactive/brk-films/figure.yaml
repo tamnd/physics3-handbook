@@ -1,0 +1,64 @@
+# Q2, chapter 5, fig:brk-third. n photons have passed a film at 0 degrees and meet the films at the angles a and b. p is
+# the chance to pass both, share the part of the n photons that did. The random numbers have a fixed seed.
+inputs:
+  - key: a
+    label:
+      en: "Middle film, in degrees"
+      vi: "Tấm giữa, tính bằng độ"
+    min: 0
+    max: 90
+    step: 5
+    start: 45
+  - key: b
+    label:
+      en: "Last film, in degrees"
+      vi: "Tấm cuối, tính bằng độ"
+    min: 0
+    max: 90
+    step: 5
+    start: 90
+  - key: n
+    label:
+      en: "Photons behind the first film"
+      vi: "Số photon phía sau tấm thứ nhất"
+    min: 1
+    max: 200
+    step: 1
+    start: 40
+readout:
+  - key: p
+    label:
+      en: "Probability to pass both"
+      vi: "Xác suất đi qua cả hai tấm"
+    digits: 3
+  - key: share
+    label:
+      en: "Share of the photons that passed"
+      vi: "Tỉ lệ photon đã đi qua"
+    digits: 3
+say:
+  dark:
+    en: "Two films in a row are crossed. No photon gets to the end."
+    vi: "Có hai tấm liền nhau bắt chéo. Không photon nào đi được đến cuối."
+  all:
+    en: "All axes agree. Every photon passes."
+    vi: "Mọi trục trùng nhau. Photon nào cũng đi qua."
+  back:
+    en: "The outer films are crossed, and still light comes through."
+    vi: "Hai tấm ngoài bắt chéo nhau, thế mà ánh sáng vẫn đi qua."
+  some:
+    en: "Each film stops a part of the photons. Which ones, chance decides."
+    vi: "Mỗi tấm phim chặn một phần số photon. Chặn photon nào là do ngẫu nhiên."
+checks:
+  - in: {}
+    out: {p: 0.2500000000000001, share: 0.225, say: back}
+  - in: {a: 0}
+    out: {p: 0, share: 0, say: dark}
+  - in: {a: 20, n: 200}
+    out: {p: 0.10329397779163377, share: 0.11, say: back}
+  - in: {a: 0, b: 0}
+    out: {p: 1, share: 1, say: all}
+  - in: {a: 30, b: 60, n: 100}
+    out: {p: 0.5625000000000002, share: 0.55, say: some}
+  - in: {b: 45}
+    out: {p: 0.5000000000000001, share: 0.575, say: some}

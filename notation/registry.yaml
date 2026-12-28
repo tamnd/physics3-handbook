@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the perihelion distance $a(1 - e)$'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the excess of the order at the centre of the rings'
@@ -98,6 +101,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the coefficient of restitution, the speed of separation over the speed of approach, with no unit'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the eccentricity of a conic'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the eccentricity of the orbit'
@@ -123,6 +129,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'a constant of normalization'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the number of photons, or of films in a row'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the number of open zones of a zone plate'
@@ -267,6 +276,9 @@ symbols:
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the modulus $\sin(\theta_0/2)$'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the strength of a force $-kr^n$, or of a spring'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the wavenumber, $2\pi/\lambda$'
@@ -431,6 +443,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # R1 Special Relativity, chapter 6
+      - scope: R1/06-the-twin-paradox
+        meaning: 'the rate at which the Earth turns'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the rate at which a motor turns a hoop'
@@ -625,6 +640,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the angle of a film or of a crystal'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the angle from the direction of the beam'
@@ -705,6 +723,9 @@ symbols:
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the distance of the electron from the proton, or the radius of a nucleus'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the distance between the bodies'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the radius of an orbit, or the distance from the nucleus'
@@ -937,6 +958,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the electric dipole moment of a molecule'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the distance by which a state is moved'
@@ -1488,6 +1512,9 @@ symbols:
       # E2 chapter 3, Diodes
       - scope: E2/03-diodes
         meaning: 'the ideality factor of a diode'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the power of the distance in a force $F = -kr^n$'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the refractive index of water'
@@ -1729,6 +1756,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the energy of ammonia without tunnelling'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the bound on the error of the central difference'
@@ -1765,6 +1795,12 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the rate of $y'' = \lambda y$'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'an eigenvalue of an operator'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the decay rate, $1/\tau$'
@@ -1876,6 +1912,9 @@ symbols:
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the half phase across a slit, $\pi a\theta/\lambda$; in Section 7, $\pi(f - f_0)T$'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the inverse distance $1/r$'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: '$\pi D\sin\theta/\lambda$'
@@ -2169,6 +2208,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the distance between the walls of a box'
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the Lipschitz constant'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the distance from the axis of the pendulum to that point of the block, in m'
@@ -2346,6 +2388,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the total mass of a system, in kg'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the total mass $m_1 + m_2$'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the mass at the centre of a peak'
@@ -2448,6 +2493,9 @@ symbols:
     concept: electromotive-force
     volume: E1
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the electric field'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the electric field strength'
@@ -2479,6 +2527,9 @@ symbols:
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the mean life of a particle at rest'
+      # R1 Special Relativity, chapter 6
+      - scope: R1/06-the-twin-paradox
+        meaning: 'the proper time along a world line'
       # F5 chapter 2, numbers in a computer
       - scope: F5/02-numbers-in-a-computer
         meaning: 'the unit of time of a Lennard-Jones model, $\sigma\sqrt{m/\varepsilon}$'
@@ -2642,6 +2693,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the side of the square cut from a card, in centimetres (cm)'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the fraction of the events that belong to the peak'
@@ -2946,6 +3000,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the momentum of the particle'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the semi-latus rectum of a conic, $\ell^2/(\mu\kappa)$'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the order of a method'
@@ -3042,6 +3099,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'a probability'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the probability of a result'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the period of a pendulum'
@@ -3184,6 +3244,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the part of a stationary state that depends on the place'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the apsidal angle, from a near point to the next far point'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the amplitude of a packet as a function of the position'
@@ -3746,6 +3809,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the tunnel splitting'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the tunnel splitting of a pair of levels'
@@ -3778,6 +3844,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the amplitude of a plane wave; in Section 4, the factor of the sine in a box'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'a quantity that can be measured'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the turning distance of a ball'
@@ -4041,6 +4110,9 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the speed of a body at the start, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the speed of a body at the start'
@@ -4196,6 +4268,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: '$GM$ of the Sun'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the reduced mass'
@@ -4295,6 +4370,12 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the rate at which $\psi$ dies away where $E < U$'
+      # R1 Special Relativity, chapter 6
+      - scope: R1/06-the-twin-paradox
+        meaning: 'the ratio of the time between signals received to the time between signals sent, $\sqrt{(1 + \beta)/(1 - \beta)}$'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
@@ -4524,6 +4605,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the lower end of an interval'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the first component of the state of a photon'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the width of a slit'
@@ -4863,6 +4947,12 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the step in time'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the length of a cell of the axis; elsewhere the Planck constant'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the height to which a ball rises, the height from which it falls, and the height of its first bounce, in metres (m); $h$ is also the rise of the block of a ballistic pendulum'
@@ -4977,6 +5067,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the length of $\boldsymbol{\ell}$, $\mu r^2\dot\phi$'
       # E2 chapter 2, Signals in time and frequency
       - scope: E2/02-signals-in-time-and-frequency
         meaning: 'the length of a circuit or a cable'
@@ -5059,6 +5152,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the upper end of an interval; in the exercises, a length'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the second component of the state of a photon'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the constant in the exponent of the Morse well'
@@ -5559,6 +5655,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the product $h\lambda$'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'a deviation in units of the standard deviation'
@@ -5636,6 +5735,12 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the strength of a small extra term $-\beta/r^3$ in $U$'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the angle between two bases'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the tilt of the long axis of an ellipse'
@@ -6313,6 +6418,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'a phase angle'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the direction of the polarization of a photon'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the number that belongs to a coherent state'
@@ -6621,6 +6729,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the wave function in momentum space'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the probability that a Gaussian variable of mean 0 and standard deviation 1 lies below $z$'
@@ -8916,6 +9027,10 @@ symbols:
     macro: '\mathbf{r}'
     meaning: 'the residual, $\mathbf{b} - \mathsf{A}\mathbf{x}$'
     volume: F3
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the place of body 2 seen from body 1'
   - latex: '\mathbf{a}_j'
     macro: '\mathbf{a}_j'
     meaning: 'the column $j$ of a matrix'
@@ -8998,6 +9113,9 @@ symbols:
     meaning: 'the Fourier coefficient of $\cos n\omega t$'
     volume: F3
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the value number $n$ of an observable'
       - scope: F4
         meaning: the coefficient of $(z - z_0)^n$ in a Laurent series
   - latex: '\operatorname{Res}_{z_0} f'
@@ -9121,6 +9239,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the acceleration of free fall, in metres per second squared (m/s²)'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the polynomial part of the wave function'
@@ -9200,6 +9321,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the masses of the two bodies'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
@@ -9220,6 +9344,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the masses of the two bodies'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
@@ -9366,6 +9493,10 @@ symbols:
     meaning: the parallax of a star
     concept: parallax
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the direction of a near point'
   # A1 chapter 5, section 06 (part D)
   - latex: '\bar{x}'
     macro: '\bar{x}'
@@ -9921,6 +10052,10 @@ symbols:
     macro: 't_0'
     meaning: 'a delay'
     volume: F4
+    local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the initial time'
   - latex: 'f * g'
     macro: 'f * g'
     meaning: 'the convolution of $f$ and $g$'
@@ -11042,6 +11177,9 @@ symbols:
     meaning: 'the field reflection of the input mirror'
     volume: E3
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the near and far apses of a bound orbit'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the inner turning point of the nuclear hill'
@@ -11233,6 +11371,27 @@ symbols:
   - latex: '\mathbf{A}'
     macro: '\mathbf{A}'
     meaning: 'the Runge-Lenz vector'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 5
+  - latex: '\boldsymbol{\ell}'
+    macro: '\boldsymbol{\ell}'
+    meaning: 'the angular momentum of the relative motion'
+    volume: M3
+  - latex: '\omega_r'
+    macro: '\omega_r'
+    meaning: 'the angular frequency of a small swing in $r$ about a circle'
+    volume: M3
+  - latex: '\Delta\varpi'
+    macro: '\Delta\varpi'
+    meaning: 'the turn of the near point in each orbit'
+    volume: M3
+  - latex: 'J_2'
+    macro: 'J_2'
+    meaning: 'the number that measures the flattening of the Earth'
+    volume: M3
+  - latex: 'R_\mathrm{E}'
+    macro: 'R_\mathrm{E}'
+    meaning: 'the equatorial radius of the Earth'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
@@ -11548,6 +11707,47 @@ symbols:
   - latex: 's_n'
     macro: 's_n'
     meaning: 'the slope of the secant through the last two points'
+    volume: F5
+  # F5 chapter 6, Ordinary differential equations
+  - latex: '\mathbf{y}'
+    macro: '\mathbf{y}'
+    meaning: 'the state, the vector of the unknowns'
+    volume: F5
+  - latex: '\mathbf{f}(t, \mathbf{y})'
+    macro: '\mathbf{f}(t, \mathbf{y})'
+    meaning: 'the slope, the right side of the system'
+    volume: F5
+  - latex: '\mathbf{y}_0'
+    macro: '\mathbf{y}_0'
+    meaning: 'the initial state'
+    volume: F5
+  - latex: '\mathbf{y}_n'
+    macro: '\mathbf{y}_n'
+    meaning: 'the computed state after $n$ steps'
+    volume: F5
+  - latex: '\mathbf{k}_i'
+    macro: '\mathbf{k}_i'
+    meaning: 'the slopes of one step of a Runge-Kutta method'
+    volume: F5
+  - latex: '\mathbf{y}_\mathrm{one}'
+    macro: '\mathbf{y}_\mathrm{one}'
+    meaning: 'the result of one step'
+    volume: F5
+  - latex: '\mathbf{y}_\mathrm{two}'
+    macro: '\mathbf{y}_\mathrm{two}'
+    meaning: 'the result of two half steps'
+    volume: F5
+  - latex: '\mathbf{C}'
+    macro: '\mathbf{C}'
+    meaning: 'the constant of the leading term of a local error'
+    volume: F5
+  - latex: '\mathrm{Tol}'
+    macro: '\mathrm{Tol}'
+    meaning: 'the tolerance for the error of one step'
+    volume: F5
+  - latex: '\mathrm{err}'
+    macro: '\mathrm{err}'
+    meaning: 'the estimated error of a step, relative to the state'
     volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'
@@ -11959,6 +12159,10 @@ symbols:
     meaning: 'the outer turning point of the nuclear hill'
     concept: gamow-factor
     volume: Q2
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the near and far apses of a bound orbit'
   - latex: 'w(E)'
     macro: 'w(E)'
     meaning: 'the distribution of the energy in a packet'
@@ -12012,6 +12216,9 @@ symbols:
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the Hamiltonian, the operator of the energy'
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the Hamiltonian operator, the operator of the energy'
   # E2 Electronics, chapter 3
   - latex: 'I_\mathrm{D}'
     macro: 'I_\mathrm{D}'
@@ -12052,3 +12259,135 @@ symbols:
     meaning: 'the frequency of the peaks at the output of a rectifier'
     concept: ripple-voltage
     volume: E2
+  - latex: 'V_\mathrm{Z}'
+    macro: 'V_\mathrm{Z}'
+    meaning: 'the Zener voltage, the voltage of a Zener diode in breakdown'
+    concept: zener-diode
+    volume: E2
+  - latex: 'r_\mathrm{z}'
+    macro: 'r_\mathrm{z}'
+    meaning: 'the dynamic resistance of a Zener diode in breakdown'
+    concept: zener-diode
+    volume: E2
+  - latex: 'I_\mathrm{Z}'
+    macro: 'I_\mathrm{Z}'
+    meaning: 'the reverse current through a Zener diode in breakdown'
+    concept: zener-diode
+    volume: E2
+  - latex: 'I_\mathrm{ph}'
+    macro: 'I_\mathrm{ph}'
+    meaning: 'the current that light frees in a photodiode'
+    concept: photodiode
+    volume: E2
+  # Q2 chapter 5, The formalism
+  - latex: '\lvert\psi\rangle'
+    macro: '\lvert\psi\rangle'
+    meaning: 'the state vector of a system, a ket'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{H}\rangle'
+    macro: '\lvert\mathrm{H}\rangle'
+    meaning: 'a photon that passes a horizontal film for sure'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{V}\rangle'
+    macro: '\lvert\mathrm{V}\rangle'
+    meaning: 'a photon that passes a vertical film for sure'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{C}_+\rangle'
+    macro: '\lvert\mathrm{C}_+\rangle'
+    meaning: 'the circular state of a photon with the components 1 and $i$'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{C}_-\rangle'
+    macro: '\lvert\mathrm{C}_-\rangle'
+    meaning: 'the circular state of a photon with the components 1 and $-i$'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert j\rangle'
+    macro: '\lvert j\rangle'
+    meaning: 'a particle that is in the cell $j$ for sure'
+    concept: state-vector
+    volume: Q2
+  - latex: '\langle\phi\rvert'
+    macro: '\langle\phi\rvert'
+    meaning: 'a bra, the row that belongs to the ket of $\phi$'
+    concept: state-vector
+    volume: Q2
+  - latex: '\langle\phi\vert\psi\rangle'
+    macro: '\langle\phi\vert\psi\rangle'
+    meaning: 'the inner product of two states'
+    concept: state-vector
+    volume: Q2
+  - latex: '\hat{A}'
+    macro: '\hat{A}'
+    meaning: 'the operator of the quantity $A$'
+    concept: observable
+    volume: Q2
+  - latex: '\langle A\rangle'
+    macro: '\langle A\rangle'
+    meaning: 'the mean value of the quantity $A$'
+    concept: observable
+    volume: Q2
+  - latex: 'A_{jk}'
+    macro: 'A_{jk}'
+    meaning: 'a matrix element of an operator'
+    concept: observable
+    volume: Q2
+  - latex: '\lvert a_n\rangle'
+    macro: '\lvert a_n\rangle'
+    meaning: 'the eigenvector that belongs to the value $a_n$'
+    concept: observable
+    volume: Q2
+  # Q2 chapter 5, The formalism
+  - latex: '\hat{P}_n'
+    macro: '\hat{P}_n'
+    meaning: 'the projection on the states with the value $a_n$'
+    concept: quantum-measurement
+    volume: Q2
+  - latex: '\hat{U}'
+    macro: '\hat{U}'
+    meaning: 'a unitary operator, the table of a change of basis'
+    concept: observable
+    volume: Q2
+  - latex: '\hat{U}^\dagger'
+    macro: '\hat{U}^\dagger'
+    meaning: 'the operator that undoes a unitary operator'
+    concept: observable
+    volume: Q2
+  - latex: '\lvert\mathrm{a}\rangle'
+    macro: '\lvert\mathrm{a}\rangle'
+    meaning: 'ammonia with the nitrogen atom above the plane'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{b}\rangle'
+    macro: '\lvert\mathrm{b}\rangle'
+    meaning: 'ammonia with the nitrogen atom below the plane'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{e}\rangle'
+    macro: '\lvert\mathrm{e}\rangle'
+    meaning: 'the even state of ammonia'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{o}\rangle'
+    macro: '\lvert\mathrm{o}\rangle'
+    meaning: 'the odd state of ammonia'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert x\rangle'
+    macro: '\lvert x\rangle'
+    meaning: 'the state of one exact place'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert p\rangle'
+    macro: '\lvert p\rangle'
+    meaning: 'the state of one exact momentum'
+    concept: state-vector
+    volume: Q2
+  - latex: '\hat{U}(t)'
+    macro: '\hat{U}(t)'
+    meaning: 'the operator that moves a state by the time $t$'
+    concept: hamiltonian-operator
+    volume: Q2

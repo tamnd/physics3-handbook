@@ -36,7 +36,7 @@ A wave on a string obeys the wave equation of M2, $\partial^2y/\partial t^2 = v^
 
 ## Adding a potential energy
 
-Now let a force act on the particle, with the potential energy $U(x)$. Its energy is $E = p^2/(2m) + U(x)$, and the same rule turns this into an equation. Schrödinger found it in the winter of 1925 to 1926 [@schrodinger1926].
+Now let a force act on the particle, with the potential energy $U(x)$. Its energy is $E = p^2/(2m) + U(x)$, and the same rule turns this into an equation. Schrödinger found it in the winter of 1925 to 1926, first in the form for a fixed energy that Section 3 derives [@schrodinger1926]. The form with time followed a few months later.
 
 ::: law law:sch-schrodinger (The Schrödinger equation) {lean="none: a postulate of quantum mechanics; the evidence is the agreement of its solutions with measured spectra, which Q2 starts with hydrogen"}
 A particle of mass $m$ that moves along the $x$ axis with the potential energy $U(x)$ has a wave $\Psi(x, t)$ that obeys

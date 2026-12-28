@@ -1,0 +1,10 @@
+# The labels of figs/B2/b2-01-per-person.py in Vietnamese.
+'United States': 'Hoa Kỳ'
+'United Kingdom': 'Vương quốc Anh'
+'China': 'Trung Quốc'
+'World': 'Thế giới'
+'Vietnam': 'Việt Nam'
+'India': 'Ấn Độ'
+'food': 'thức ăn'
+? 'A graph of the power per person in watts on a logarithmic axis from 50 to 20 000, against the year from 1965 to 2025. The United States stays between 8000 and 10 700 W. The United Kingdom stays near 5000 W until 2005 and falls to 2900 W. China rises from about 240 W to 3600 W. The world rises slowly from 1400 W to 2300 W. Vietnam stays between about 90 and 250 W until 1990 and rises to 1470 W. India rises from about 140 W to 850 W. A dashed level line at 97 W is labelled food.'
+: 'Đồ thị của công suất bình quân đầu người tính bằng oát trên trục lôgarit từ 50 tới 20 000, theo năm từ 1965 tới 2025. Hoa Kỳ ở trong khoảng từ 8000 tới 10 700 W. Vương quốc Anh ở gần 5000 W cho tới năm 2005 rồi giảm xuống 2900 W. Trung Quốc tăng từ khoảng 240 W lên 3600 W. Thế giới tăng chậm từ 1400 W lên 2300 W. Việt Nam ở trong khoảng từ 90 tới 250 W cho tới năm 1990 rồi tăng lên 1470 W. Ấn Độ tăng từ khoảng 140 W lên 850 W. Một đường ngang nét đứt ở 97 W có nhãn thức ăn.'

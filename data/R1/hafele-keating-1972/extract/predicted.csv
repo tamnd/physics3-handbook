@@ -1,0 +1,4 @@
+part,east_ns,east_err_ns,west_ns,west_err_ns
+gravity,144,14,179,18
+speed,-184,18,96,10
+sum,-40,23,275,21

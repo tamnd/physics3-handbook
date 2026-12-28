@@ -1,7 +1,7 @@
 ---
 title: Một phương trình cho sóng vật chất
 source: content/Q1-modern-physics/13-schrodinger-equation/01-sch-equation.md
-source_hash: "317aca23"
+source_hash: "58c99e42"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Sóng trên dây tuân theo phương trình sóng của M2, $\partial^2y/\partia
 
 ## Thêm thế năng
 
-Bây giờ cho một lực tác dụng lên hạt, với thế năng $U(x)$. Năng lượng của hạt là $E = p^2/(2m) + U(x)$, và cùng quy tắc ấy biến hệ thức này thành một phương trình. Schrödinger tìm ra nó vào mùa đông năm 1925 sang 1926 [@schrodinger1926].
+Bây giờ cho một lực tác dụng lên hạt, với thế năng $U(x)$. Năng lượng của hạt là $E = p^2/(2m) + U(x)$, và cùng quy tắc ấy biến hệ thức này thành một phương trình. Schrödinger tìm ra nó vào mùa đông năm 1925 sang 1926, trước hết ở dạng ứng với một năng lượng cố định mà Mục 3 sẽ rút ra [@schrodinger1926]. Dạng có thời gian xuất hiện vài tháng sau.
 
 ::: law law:sch-schrodinger (Phương trình Schrödinger) {lean="none: a postulate of quantum mechanics; the evidence is the agreement of its solutions with measured spectra, which Q2 starts with hydrogen"}
 Một hạt khối lượng $m$ chuyển động dọc trục $x$ với thế năng $U(x)$ có sóng $\Psi(x, t)$ tuân theo

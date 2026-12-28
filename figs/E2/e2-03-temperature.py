@@ -32,5 +32,7 @@ def temperature(c):
         f.curve(lambda t, k=k: temp_line(k, t), -40, 150, color="accent" if k == 1 else "ink",
                 width=style.CURVE if k == 1 else style.VECTOR, n=2)
         c.label(f(150, temp_line(k, 150)), NAMES[k], pos="right", size="footnotesize")
-    c.label(f(100, temp_line(1, 100)), r"-1.8\ \mathrm{mV/K}", pos="above right", size="footnotesize",
-            color="accent")
+    # in the open space between the lines of 1 mA and 10 mA, right of the 100 degC grid line and between the grid
+    # lines of 0.4 V and 0.6 V, so that it touches no line
+    assert temp_line(1, 106) < 0.48 and temp_line(2, 144) > 0.55
+    c.label(f(125, 0.512), r"-1.8\ \mathrm{mV/K}", pos="center", size="footnotesize", color="accent")

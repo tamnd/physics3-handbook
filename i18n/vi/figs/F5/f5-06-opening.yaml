@@ -1,0 +1,13 @@
+# The labels of figs/F5/f5-06-opening.py in Vietnamese.
+'$x\;(\mathrm{au})$': '$x\;(\mathrm{au})$'
+'$y\;(\mathrm{au})$': '$y\;(\mathrm{au})$'
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
+'$\text{error}\;(\mathrm{km})$': '$\text{sai số}\;(\mathrm{km})$'
+'(a)~the orbits': '(a)~các quỹ đạo'
+'(b)~the error': '(b)~sai số'
+'Jupiter': 'Sao Mộc'
+'Encke': 'Encke'
+'Sun': 'Mặt Trời'
+'Jupiter and Saturn': 'Sao Mộc và Sao Thổ'
+'full model': 'mô hình đầy đủ'
+'Two panels. Left: the Solar System seen from above, axes x and y in au from -5 to 5, a dot for the Sun at the centre. Five nearly circular orbits surround it, the outermost, labelled Jupiter, of radius about 5. A long thin accent ellipse, labelled Encke, reaches from just inside the smallest orbit, about 0.3 au from the Sun, out to about 4 au on the right. Accent dots lie along the ellipse, far apart near the Sun and crowded near its far end. Right: the error in km on a logarithmic scale from 1 to 10 to the 8, against time in years from 0 to 10. A shaded band lies between 100 and 500 km. A solid black curve, labelled Sun, rises from about 20 km to about 4 times 10 to the 7 at 10 years, with peaks near 3.5 and 7 years. A dashed black curve, labelled Jupiter and Saturn, rises below it to about 1.4 times 10 to the 6. An accent curve, labelled full model, starts at 1 km after about a year, stays below the band with peaks near 3.5 and 7 years, and ends near 110 km.': 'Hai hình. Bên trái: Hệ Mặt Trời nhìn từ trên xuống, các trục x và y tính bằng au từ −5 đến 5, một chấm cho Mặt Trời ở tâm. Năm quỹ đạo gần tròn bao quanh nó, quỹ đạo ngoài cùng có nhãn Sao Mộc, bán kính khoảng 5. Một elip dài và hẹp màu nhấn, có nhãn Encke, đi từ ngay bên trong quỹ đạo nhỏ nhất, cách Mặt Trời khoảng 0,3 au, ra tới khoảng 4 au ở bên phải. Các chấm màu nhấn nằm dọc elip, thưa ở gần Mặt Trời và dày ở đầu xa. Bên phải: sai số tính bằng km trên thang logarit từ 1 đến 10 mũ 8, theo thời gian tính bằng năm từ 0 đến 10. Một dải tô nằm giữa 100 và 500 km. Một đường liền màu đen, có nhãn Mặt Trời, đi lên từ khoảng 20 km tới khoảng 4 nhân 10 mũ 7 tại 10 năm, có các đỉnh gần 3,5 và 7 năm. Một đường nét đứt màu đen, có nhãn Sao Mộc và Sao Thổ, đi lên bên dưới nó tới khoảng 1,4 nhân 10 mũ 6. Một đường màu nhấn, có nhãn mô hình đầy đủ, bắt đầu tại 1 km sau khoảng một năm, nằm dưới dải, có các đỉnh gần 3,5 và 7 năm, và kết thúc gần 110 km.'
