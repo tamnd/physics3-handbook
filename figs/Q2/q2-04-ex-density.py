@@ -15,8 +15,8 @@ from _q2_04 import HB, U, state  # noqa: E402
 X0 = math.sqrt(HB / (40.0 * U * 2 * math.pi * 1.0e6)) * 1e9          # nm
 assert (f"{X0:.1f}", f"{X0 * math.sqrt(1.5):.1f}") == ("15.9", "19.5")
 ALT = ("The density from 0 to 0.026 per nanometre against x from minus 60 to 60 nanometres, on squared paper. It has "
-       "four bumps and touches zero at about minus 19.5, at 0 and at 19.5. The two outer bumps, near minus 33 and "
-       "33, are the highest and reach 0.022.")
+       "four bumps and touches zero at about minus 19.5, at 0 and at 19.5. The two outer bumps, near minus 32 and "
+       "32, are the highest and reach 0.022.")
 
 
 @figure("q2-04-ex-density", size=(WIDE, 2.4), alt=ALT)
