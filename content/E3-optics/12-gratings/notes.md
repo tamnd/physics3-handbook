@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Joseph Fraunhofer made glass for telescopes in Munich. To measure how strongly each glass bent each colour, he needed fixed marks in the spectrum. In his paper of 1817 he used the dark lines of sunlight, and named the strongest ones with letters [@fraunhofer1817]. The yellow line D of the Sun lies where a sodium flame gives its bright yellow light.
+Joseph Fraunhofer made glass for telescopes in Munich. To measure how strongly each glass bent each colour, he needed fixed marks in the spectrum. In his paper of 1817 he used the dark lines of sunlight, and named the strongest ones with letters [@fraunhofer1817]. The dark line D, in the yellow of the solar spectrum, lies exactly where a sodium flame gives its bright yellow light.
 :::
 
 ::: note {for=history}

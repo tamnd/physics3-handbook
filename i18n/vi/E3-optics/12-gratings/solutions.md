@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:grt-ready
 1. Bằng không. Bốn phasor tạo thành một hình vuông khép kín, nên đầu của phasor cuối trùng với đuôi của phasor đầu.
 2. $\sin\theta = \lambda/a = 589/2000 = 0{,}2945$, nên $\theta = 17{,}13^\circ$.
-3. Khi đỉnh của đỉnh này rơi vào điểm không đầu tiên của đỉnh kia, hoặc xa hơn.
+3. Khi chỗ cao nhất của đỉnh này rơi vào điểm không đầu tiên cạnh đỉnh kia, hoặc xa hơn.
 4. Điểm không đầu tiên cách bậc một khoảng $1/(Nd)$, với bậc nằm tại $f_x = m/d$.
 5. Hai vạch cho cùng những đỉnh. Etalon không phân biệt được chúng.
 :::

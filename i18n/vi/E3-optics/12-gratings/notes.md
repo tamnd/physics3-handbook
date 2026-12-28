@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/12-gratings/notes.md
-source_hash: "b65215ea"
+source_hash: "a481aa9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Joseph Fraunhofer làm thủy tinh cho kính thiên văn ở München. Để đo mỗi loại thủy tinh làm lệch mỗi màu mạnh tới đâu, ông cần những mốc cố định trong quang phổ. Trong bài báo năm 1817, ông dùng các vạch tối của ánh sáng Mặt Trời. Ông đặt tên cho các vạch đậm nhất bằng chữ cái [@fraunhofer1817]. Vạch vàng D của Mặt Trời nằm đúng chỗ ngọn lửa natri phát ra ánh sáng vàng rực.
+Joseph Fraunhofer làm thủy tinh cho kính thiên văn ở München. Để đo mỗi loại thủy tinh làm lệch mỗi màu mạnh tới đâu, ông cần những mốc cố định trong quang phổ. Trong bài báo năm 1817, ông dùng các vạch tối của ánh sáng Mặt Trời. Ông đặt tên cho các vạch đậm nhất bằng chữ cái [@fraunhofer1817]. Vạch tối D trong vùng vàng của quang phổ Mặt Trời nằm đúng chỗ ngọn lửa natri phát ra ánh sáng vàng rực.
 :::
 
 ::: note {for=history}
