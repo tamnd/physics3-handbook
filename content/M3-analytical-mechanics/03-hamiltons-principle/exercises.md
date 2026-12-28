@@ -57,3 +57,69 @@ Two towns lie on the equator, the second $200^\circ$ of longitude east of the fi
 ::: exercise exr:act-buckyball {level=2 kind=computation}
 A molecule of carbon 60, of mass \qty{1.2e-24}{kg}, flies \qty{1.0}{m} at \qty{200}{m/s} through a vacuum. (a) Find $\varepsilon_\hbar$ of @eq:act-eps-hbar for its flight. (b) Compare it with the size of the molecule, about \qty{1}{nm}. (c) Would you expect such molecules to show the spread of quantum mechanics? Give a reason.
 :::
+
+## Constraints and equivalent Lagrangians
+
+::: exercise exr:act-lift {level=1 kind=computation}
+A lift rises with the steady acceleration $A = \qty{1.5}{m/s^2}$. A ball is tossed straight up inside it, and caught at the same height above the floor \qty{0.80}{s} later (@fig:act-exr-lift). (a) Use @eq:act-lift to find how high it rises above the hand. (b) How high would it rise, with the same time of flight, in a lift at rest?
+:::
+
+::: figure fig:act-exr-lift {fig=m3-03-exr-lift width=0.5}
+A ball tossed up and caught inside a lift that speeds up upward at $A$. Its path above the hand is drawn as the lift sees it (ink), next to the path for the same time in a lift at rest (dashed).
+:::
+
+::: exercise exr:act-gauge-throw {level=2 kind=computation}
+A ball of \qty{0.15}{kg} is given the Lagrangian $\mathcal{L}' = \tfrac12 m\dot z^2 + mgt\dot z$ in place of $\mathcal{L} = \tfrac12 m\dot z^2 - mgz$. (a) Find $F(z, t)$ with $\mathcal{L}' = \mathcal{L} + \mathrm{d}F/\mathrm{d}t$. (b) Show that $S' = S$ for every path that starts at $z = 0$ at $t = 0$ and ends at $z = 0$. (c) A ball is thrown from the hand at $z = 0$ to a shelf \qty{1.0}{m} higher, in \qty{1.0}{s} (@fig:act-exr-shelf). Find $S' - S$ for every path between these ends, and say why both Lagrangians give the same throw.
+:::
+
+::: figure fig:act-exr-shelf {fig=m3-03-exr-shelf width=0.5}
+A ball thrown from a hand at the height $z = 0$ to a shelf higher up. The true path (ink) and two other paths between the same ends at the same times (grey).
+:::
+
+::: exercise exr:act-dido {level=3 kind=derivation}
+A fence of length $\ell$ runs from one point of a straight shore to another, and the land between the fence and the shore has the area $\int y\,\mathrm{d}x$ (@fig:act-exr-dido). (a) The two ends are fixed. Use a multiplier to show that the fence of the largest area for its length is an arc of a circle. (b) Let the ends move along the shore. Among arcs of a circle of length $\ell$, show that the semicircle encloses the most. (c) For $\ell = \qty{100}{m}$, compare the semicircle with the best rectangle of three sides.
+:::
+
+::: figure fig:act-exr-dido {fig=m3-03-exr-dido width=0.6}
+Fences of the same length along a straight shore: three arcs of a circle with different ends (grey and ink), and a rectangle of three sides (dashed). The semicircle is drawn in ink.
+:::
+
+::: exercise exr:act-damped {level=3 kind=derivation}
+Take the Lagrangian $\mathcal{L} = \mathrm{e}^{\gamma t}\bigl(\tfrac12 m\dot x^2 - \tfrac12 kx^2\bigr)$, with a constant $\gamma$. (a) Show that Lagrange's equation gives $m\ddot x + m\gamma\dot x + kx = 0$, the oscillator with a drag proportional to the speed. (b) Find $\partial\mathcal{L}/\partial\dot x$. How does it differ from the momentum $m\dot x$? (c) Why does this Lagrangian not undo @mis:act-covers-friction?
+:::
+
+## Paths on a grid
+
+::: exercise exr:act-two-steps {level=1 kind=computation}
+Put the throw of @ex:act-grid-throw on a grid of only $N = 2$ steps of $\Delta t = \qty{0.5}{s}$, with one inner point $q_1$ (@fig:act-exr-two-step). (a) Write $S_\mathrm{d}$ as a function of $q_1$. (b) Find the $q_1$ that makes it stationary, and the value of $S_\mathrm{d}$ there. (c) Compare both with @exr:act-triangle.
+:::
+
+::: figure fig:act-exr-two-step {fig=m3-03-exr-two-step width=0.6}
+(a) A grid path of two steps for a throw: the ends are fixed and one point $q_1$ in the middle is free (ink), with the smooth parabola dashed. (b) The discrete action against $q_1$: a parabola that opens upward.
+:::
+
+::: exercise exr:act-euler-energy {level=1 kind=computation}
+Take Euler's rule for the oscillator of @ex:act-two-rules, with $\Delta t = \qty{0.02}{s}$. (a) After how many steps has the energy doubled, and at what time? (b) What step would keep the growth of the energy below 1 percent over \qty{10}{s}? How many steps would that take?
+:::
+
+::: exercise exr:act-leapfrog-energy {level=2 kind=derivation}
+Apply the leapfrog @eq:act-leapfrog to an oscillator, $U = \tfrac12 kx^2$. (a) Show that the quantity $E_\mathrm{d} = \tfrac12 m\bigl((x_{k+1} - x_k)/\Delta t\bigr)^2 + \tfrac12 k\,x_k x_{k+1}$ is the same at every step. (b) Show that $E_\mathrm{d}$ tends to the energy as $\Delta t \to 0$. (c) Find $E_\mathrm{d}$ for the start of @ex:act-two-rules, and compare it with the energy at the start.
+:::
+
+::: exercise exr:act-leapfrog-period {level=3 kind=derivation}
+(a) Show that $x_k = \cos(k\,\Omega\,\Delta t)$ solves the leapfrog for an oscillator of angular frequency $\omega_0$, if $\sin(\Omega\,\Delta t/2) = \omega_0\Delta t/2$. (b) For $\omega_0 = \pi$ in $\mathrm{rad/s}$ and $\Delta t = \qty{0.5}{s}$, find the period of the leapfrog (@fig:act-exr-leapfrog). (c) What happens for $\Delta t > 2/\omega_0$?
+:::
+
+::: figure fig:act-exr-leapfrog {fig=m3-03-exr-leapfrog width=0.7}
+An oscillator with a period of \qty{2}{s} (dashed) and the leapfrog with steps of \qty{0.5}{s} (dots). The dots lie on a cosine of a shorter period (ink), and they get ahead of the true swing.
+:::
+
+## Lab: the action of a thrown ball
+
+::: exercise exr:act-lab-scale {level=2 kind=computation}
+In the lab of @sec:act-thrown-ball-lab the scale is set 10 percent too small, so every tracked length comes out 0.9 of the true one. (a) Show that the tracked heights then follow a parabola with the downward acceleration $a' = 0.9\,g$. (b) Use the smooth action with $g$ to find the slope $b$ and the curvature $c$ of $S(\varepsilon)$ for the bend $\varepsilon\sin(\pi t/T)$. Show that the bottom lies at $\varepsilon^* = 4T^2(g - a')/\pi^3$. (c) Find $\varepsilon^*$ for $T = \qty{0.800}{s}$.
+:::
+
+::: exercise exr:act-lab-drag {level=1 kind=context}
+The drag of the air on a tennis ball at \qty{5}{m/s} is about a twentieth of its weight. Yet in the lab it moves the bottom of the action by only \qty{0.24}{mm}. (a) Which way does the vertical part of the drag point while the ball rises, and while it falls? (b) Why do the two halves of the flight nearly cancel for the bend $\sin(\pi t/T)$? (c) Which bend would show the drag better?
+:::

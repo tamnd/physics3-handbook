@@ -6031,6 +6031,11 @@ entries:
     home: M3
     source: university textbooks
     note: a point where true paths from the same start meet again
+  - en: equivalent Lagrangians
+    vi: hàm Lagrange tương đương
+    home: M3
+    source: university textbooks
+    note: two Lagrangians that differ by the time derivative of a function of the coordinates and time
   - en: virtual work
     vi: công ảo
     home: M3

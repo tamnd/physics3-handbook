@@ -40,6 +40,26 @@ title: Solutions
 4. The true path is stationary, not always least. A principle of paths says only that the first-order change is zero.
 :::
 
+::: answer chk:act-constraints
+1. The constraint enters $S'$ only as $\lambda f$, so a bend $\delta\lambda$ changes $S'$ by $\int f\,\delta\lambda\,\mathrm{d}t$. This vanishes for every $\delta\lambda$ only if $f = 0$ at every instant.
+2. Every length is twice that of @ex:act-chain, and the catenary keeps its shape when all lengths scale together. So the sag is $2 \times \qty{0.265}{m} = \qty{0.531}{m}$.
+3. $F = mgtz$, since $\mathrm{d}F/\mathrm{d}t = mgz + mgt\dot z$.
+4. Here $A = \qty{-2.0}{m/s^2}$, so the ball falls at $g + A = \qty{7.8}{m/s^2}$.
+:::
+
+::: answer chk:act-numerical
+1. $(t + \Delta t)^2 - 2t^2 + (t - \Delta t)^2 = 2\,\Delta t^2$, the same at every $t$. So a quadratic meets the grid rule of uniform gravity exactly.
+2. $m\delta^2/\Delta t = \qty{0.15}{kg} \times (\qty{0.10}{m})^2/\qty{0.05}{s} = \qty{0.030}{J.s}$.
+3. $q_2 = 2 \times \qty{0.4415}{m} - 0 - g\,(\qty{0.1}{s})^2 = \qty{0.7849}{m}$. The parabola gives $\tfrac12 g \times \qty{0.2}{s} \times \qty{0.8}{s} = \qty{0.7848}{m}$, the same to the rounding of $q_1$.
+4. Past half a period the true path is a saddle: some bends lower its action. Relaxation moves only downhill, so it slides away along such a bend, and $S_\mathrm{d}$ falls without end.
+:::
+
+::: answer chk:act-lab
+1. The bend enters the kinetic term as a square, so the curvature is $\pi^2 m/(4T)$ for any tracked path. The slope at $\varepsilon = 0$ is the first variation, and it vanishes only if the filmed path makes the action stationary.
+2. The scatter of the marks adds a bias to the squared speeds that grows as $1/\Delta t$. With every frame it is \qty{5.8}{mJ.s}, and with every fourth only \qty{0.6}{mJ.s}.
+3. Every number of the table grows by $1/58$, or 1.7 percent. The bottom stays where it is, since every action scales by the same factor.
+:::
+
 ## Exercises
 
 ::: answer exr:act-earth-orbit
@@ -128,4 +148,96 @@ For (b), write $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) - x\ddot x$ a
 
 ::: solution exr:act-buckyball
 (a) The flight lasts $T = \qty{1.0}{m}/\qty{200}{m/s} = \qty{5.0e-3}{s}$. Then $\varepsilon_\hbar = \sqrt{4\hbar T/(\pi^2 m)} = \sqrt{4 \times \qty{1.055e-34}{J.s} \times \qty{5.0e-3}{s}/(9.87 \times \qty{1.2e-24}{kg})} = \qty{4.2e-7}{m}$. (b) This is about 400 times the size of the molecule. (c) The paths that add up spread over far more than the molecule itself. So a molecule sent through two slits a few hundred nanometres apart can go through both. Such molecules do show the stripes of interference.
+:::
+
+::: answer exr:act-lift
+(a) $(g + A)T^2/8 = \qty{0.905}{m}$. (b) $gT^2/8 = \qty{0.785}{m}$.
+:::
+
+::: solution exr:act-lift
+(a) By @eq:act-lift the ball moves in the lift as if gravity were $g + A = \qty{11.31}{m/s^2}$. A ball caught at the height of the throw after $T$ rises to $(g + A)T^2/8 = \qty{11.31}{m/s^2} \times (\qty{0.80}{s})^2/8 = \qty{0.905}{m}$. (b) In a lift at rest, $gT^2/8 = \qty{0.785}{m}$. To stay in the air as long in the rising lift, the ball must be tossed faster, and it rises higher above the hand.
+:::
+
+::: answer exr:act-gauge-throw
+(a) $F = mgtz$. (c) $S' - S = \qty{1.47}{J.s}$ for every path.
+:::
+
+::: solution exr:act-gauge-throw
+(a) $\mathrm{d}(mgtz)/\mathrm{d}t = mgz + mgt\dot z$, so $\mathcal{L} + \mathrm{d}F/\mathrm{d}t = \tfrac12 m\dot z^2 + mgt\dot z = \mathcal{L}'$. (b) By @eq:act-total-derivative, $S' - S = F(z_2, t_2) - F(z_1, t_1) = mgt_2z_2 - 0$, since $t_1 = 0$. For $z_2 = 0$ this is zero. (c) Now $S' - S = mgTz_2 = \qty{0.15}{kg} \times \qty{9.81}{m/s^2} \times \qty{1.0}{s} \times \qty{1.0}{m} = \qty{1.47}{J.s}$. It is the same for every path between these ends, so the path that makes $S$ stationary also makes $S'$ stationary. Both give the same throw.
+:::
+
+::: answer exr:act-dido
+(a) An arc of radius $\lambda$. (b) The semicircle, of area $\ell^2/(2\pi)$. (c) \qty{1590}{m^2} for the semicircle and \qty{1250}{m^2} for the rectangle of $25 \times 50 \times 25$ metres.
+:::
+
+::: hint exr:act-dido
+(a) Make $\int\bigl(y - \lambda\sqrt{1 + y'^2}\bigr)\,\mathrm{d}x$ stationary, with one number $\lambda$, and integrate Lagrange's equation once. (b) An arc of radius $r$ and half angle $\theta$ has the length $2r\theta$, and the area between it and its chord is $r^2(\theta - \sin\theta\cos\theta)$.
+:::
+
+::: solution exr:act-dido
+(a) The length $\int\sqrt{1 + y'^2}\,\mathrm{d}x = \ell$ holds for the whole fence, so the multiplier is one number. Lagrange's equation for $G = y - \lambda\sqrt{1 + y'^2}$ is $\frac{\mathrm{d}}{\mathrm{d}x}\bigl(-\lambda y'/\sqrt{1 + y'^2}\bigr) - 1 = 0$. Integrate once: $y'/\sqrt{1 + y'^2} = -(x - x_0)/\lambda$. Solve for $y'$ and integrate again: $(x - x_0)^2 + (y - y_0)^2 = \lambda^2$, a circle of radius $\lambda$. (b) With $r = \ell/(2\theta)$ the area is $A(\theta) = \ell^2(\theta - \sin\theta\cos\theta)/(4\theta^2)$. Its slope is $\ell^2\cos\theta\,(\sin\theta - \theta\cos\theta)/(2\theta^3)$. The bracket is positive for $0 < \theta < \pi$, so the slope vanishes only at $\theta = \pi/2$: the semicircle. Its area is $\pi r^2/2 = \ell^2/(2\pi)$. (c) With $r = \ell/\pi = \qty{31.8}{m}$, the semicircle encloses \qty{1590}{m^2}. A rectangle with sides $x$, $\ell - 2x$ and $x$ encloses $x(\ell - 2x)$, which is largest at $x = \ell/4$: $\qty{25}{m} \times \qty{50}{m} = \qty{1250}{m^2}$. The semicircle wins by more than a quarter.
+:::
+
+::: answer exr:act-damped
+(b) $\partial\mathcal{L}/\partial\dot x = \mathrm{e}^{\gamma t}m\dot x$, which grows with time at a fixed speed.
+:::
+
+::: hint exr:act-damped
+The factor $\mathrm{e}^{\gamma t}$ depends on $t$, so the time derivative of $\partial\mathcal{L}/\partial\dot x$ has two terms.
+:::
+
+::: solution exr:act-damped
+(a) $\partial\mathcal{L}/\partial\dot x = \mathrm{e}^{\gamma t}m\dot x$, and its time derivative is $\mathrm{e}^{\gamma t}(m\ddot x + m\gamma\dot x)$. With $\partial\mathcal{L}/\partial x = -\mathrm{e}^{\gamma t}kx$, Lagrange's equation is $\mathrm{e}^{\gamma t}(m\ddot x + m\gamma\dot x + kx) = 0$. The factor never vanishes, so $m\ddot x + m\gamma\dot x + kx = 0$. (b) The quantity $\mathrm{e}^{\gamma t}m\dot x$ is not the momentum: at the same speed it grows with time. The Lagrangian is not $K - U$ either, and its value is not an energy. (c) The trick works for one drag proportional to the speed, by a factor chosen to fit it. It gives no rule for friction in general, and the energy that the drag takes away appears nowhere in it. The general rule stays @eq:act-nonpotential.
+:::
+
+::: answer exr:act-two-steps
+(a) $S_\mathrm{d} = mq_1^2/\Delta t - mg\,\Delta t\,q_1$. (b) $q_1 = \tfrac12 g\,\Delta t^2 = \qty{1.226}{m}$ and $S_\mathrm{d} = \qty{-0.451}{J.s}$. (c) The same path and the same action as the best triangle.
+:::
+
+::: solution exr:act-two-steps
+(a) With $q_0 = q_2 = 0$, each of the two steps has the speed $\pm q_1/\Delta t$ and the mean height $q_1/2$. So $S_\mathrm{d} = 2\,\Delta t\bigl(\tfrac12 m q_1^2/\Delta t^2 - \tfrac12 mgq_1\bigr) = mq_1^2/\Delta t - mg\,\Delta t\,q_1$. (b) The slope $2mq_1/\Delta t - mg\,\Delta t$ vanishes at $q_1 = \tfrac12 g\,\Delta t^2 = \qty{1.226}{m}$, the top of the true parabola. There $S_\mathrm{d} = -\tfrac14 mg^2\Delta t^3 = \qty{-0.451}{J.s}$. (c) The grid path of two steps is the triangle of @exr:act-triangle, with $h = gT^2/8$. Since $U$ is linear in the height, the mean of its end values is exact, and the two actions agree.
+:::
+
+::: answer exr:act-euler-energy
+(a) After 176 steps, at \qty{3.52}{s}. (b) About \qty{1.0e-4}{s}, or 100 000 steps.
+:::
+
+::: solution exr:act-euler-energy
+(a) Each step multiplies the energy by $1 + \omega_0^2\Delta t^2 = 1 + (\pi \times 0.02)^2 = 1.00395$. It doubles after $\ln 2/\ln 1.00395 = 176$ steps, which is \qty{3.52}{s}. (b) Over a time $t$ the factor is about $\mathrm{e}^{\omega_0^2\Delta t\,t}$. For 1 percent, $\omega_0^2\Delta t \times \qty{10}{s} = \ln 1.01 = 0.00995$, so $\Delta t = 0.00995/(\pi^2 \times 10)$ in seconds, or \qty{1.0e-4}{s}. That takes 100 000 steps for \qty{10}{s}, where the leapfrog does better with 500.
+:::
+
+::: answer exr:act-leapfrog-energy
+(c) $E_\mathrm{d} = 0.99901$ times the energy at the start.
+:::
+
+::: solution exr:act-leapfrog-energy
+(a) Subtract $E_\mathrm{d}$ at the step before. The kinetic terms give $\frac{m}{2\Delta t^2}\bigl[(x_{k+1} - x_k)^2 - (x_k - x_{k-1})^2\bigr] = \frac{m}{2\Delta t^2}(x_{k+1} - x_{k-1})(x_{k+1} - 2x_k + x_{k-1})$. The potential terms give $\tfrac12 k\,x_k(x_{k+1} - x_{k-1})$. Together they are $\tfrac12(x_{k+1} - x_{k-1})\bigl[m(x_{k+1} - 2x_k + x_{k-1})/\Delta t^2 + kx_k\bigr]$. The bracket is zero by @eq:act-grid-rule, so $E_\mathrm{d}$ does not change. (b) As $\Delta t \to 0$, $(x_{k+1} - x_k)/\Delta t$ tends to the speed and $x_kx_{k+1}$ to $x^2$, so $E_\mathrm{d}$ tends to $\tfrac12 mv^2 + \tfrac12 kx^2$. (c) With $k = m\omega_0^2 = \qty{9.87}{N/m}$, $x_0 = \qty{0.10}{m}$ and $x_1 = x_0(1 - \tfrac12\omega_0^2\Delta t^2) = \qty{0.099803}{m}$, the kinetic part is \qty{4.9e-5}{J} and the potential part \qty{0.049251}{J}. So $E_\mathrm{d} = \qty{0.049300}{J}$, while the energy at the start is $\tfrac12 kx_0^2 = \qty{0.049348}{J}$. Their ratio is 0.99901, the lowest value of the leapfrog energy in @fig:act-energy.
+:::
+
+::: answer exr:act-leapfrog-period
+(b) \qty{1.739}{s}. (c) No real $\Omega$ exists, and the steps grow without bound.
+:::
+
+::: hint exr:act-leapfrog-period
+Use $\cos(a + b) + \cos(a - b) = 2\cos a\cos b$, and then $1 - \cos\theta = 2\sin^2(\theta/2)$.
+:::
+
+::: solution exr:act-leapfrog-period
+(a) With $U' = m\omega_0^2x$ the rule is $x_{k+1} + x_{k-1} = (2 - \omega_0^2\Delta t^2)\,x_k$. Put in $x_k = \cos k\theta$, with $\theta = \Omega\,\Delta t$. The left side is $2\cos\theta\cos k\theta$, so the rule holds if $2\cos\theta = 2 - \omega_0^2\Delta t^2$. That is $1 - \cos\theta = \omega_0^2\Delta t^2/2$, or $\sin(\theta/2) = \omega_0\Delta t/2$. (b) $\sin(\theta/2) = \pi/4$ gives $\theta = 1.807$, so $\Omega = \theta/\Delta t = 3.613$ in $\mathrm{rad/s}$. The period is $2\pi/\Omega = \qty{1.739}{s}$, against \qty{2}{s} for the oscillator. (c) For $\omega_0\Delta t/2 > 1$ no real $\theta$ exists, since then $\cos\theta = 1 - \omega_0^2\Delta t^2/2 < -1$. The solutions are then powers of a number larger than 1 in size, of alternating sign, and they grow without bound. The leapfrog is stable only for $\Delta t < 2/\omega_0$.
+:::
+
+::: answer exr:act-lab-scale
+(b) $b = 2mT(a' - g)/\pi$ and $c = \pi^2 m/(4T)$. (c) $\varepsilon^* = \qty{0.081}{m}$.
+:::
+
+::: solution exr:act-lab-scale
+(a) The true heights follow $z = v_zt - \tfrac12 gt^2$, if drag is left out. Every tracked height is $0.9z = 0.9v_zt - \tfrac12(0.9\,g)t^2$, a parabola with the downward acceleration $a' = 0.9\,g$. (b) The bend changes only the height, so $S(\varepsilon) - S(0) = \int\bigl(m\dot z\,\dot\eta\,\varepsilon + \tfrac12 m\dot\eta^2\varepsilon^2 - mg\,\eta\,\varepsilon\bigr)\,\mathrm{d}t$, with $\eta = \sin(\pi t/T)$. Integrate the first term by parts: $b = \int(-m\ddot z - mg)\,\eta\,\mathrm{d}t = m(a' - g)\int_0^T\sin(\pi t/T)\,\mathrm{d}t = 2mT(a' - g)/\pi$. The second term gives $c = \tfrac12 m\int\dot\eta^2\,\mathrm{d}t = \pi^2m/(4T)$. The bottom is at $\varepsilon^* = -b/(2c) = 4T^2(g - a')/\pi^3$. (c) With $g - a' = \qty{0.981}{m/s^2}$ and $T = \qty{0.800}{s}$, $\varepsilon^* = 4 \times \qty{0.64}{s^2} \times \qty{0.981}{m/s^2}/31.0 = \qty{0.081}{m}$. The mass drops out, and the scale must be right to a part in a thousand to keep the bottom within a millimetre.
+:::
+
+::: answer exr:act-lab-drag
+(a) Down while it rises, up while it falls. (c) The bend $\sin(2\pi t/T)$.
+:::
+
+::: solution exr:act-lab-drag
+(a) Drag points against the velocity. While the ball rises, its vertical part points down; while it falls, up. (b) The slope of the action at the filmed path is the integral of the vertical drag times the bend. The bend $\sin(\pi t/T)$ has the same sign on both halves, while the drag changes sign at the top. The two halves nearly cancel. They do not cancel exactly, because drag slows the ball and the fall is a little slower than the rise. (c) A bend with opposite signs on the two halves, such as $\sin(2\pi t/T)$, adds the two halves. In the model of the lab its bottom moves by \qty{3.1}{mm}, thirteen times as far.
 :::

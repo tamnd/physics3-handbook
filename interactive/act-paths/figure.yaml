@@ -1,0 +1,50 @@
+# M3, chapter 3, fig:act-bend. The throw of ex:act-throw (0.15 kg, 4.0 m in T = 1.0 s) bent by eps sin(n pi t/T)
+# with its ends held. The reader sets eps and n; the figure gives the rise of the action, n^2 pi^2 m eps^2/(4T), and
+# the action of the bent path, S_true + rise, with S_true = 0.599 J s. At the start values, eps = 0.5 m and n = 1,
+# it is the upper grey path of the still picture, figs/M3/m3-03-bend.py, with a rise of 0.093 J s.
+inputs:
+  - key: eps
+    label:
+      en: "Size of the bend, <var>ε</var> (m)"
+      vi: "Độ lớn của độ uốn, <var>ε</var> (m)"
+    min: -0.6
+    max: 0.6
+    step: 0.05
+    start: 0.5
+  - key: n
+    label:
+      en: "Number of half waves, <var>n</var>"
+      vi: "Số nửa sóng, <var>n</var>"
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: dS
+    label: "Δ<var>S</var>"
+    unit: "J s"
+    digits: 4
+  - key: S
+    label: "<var>S</var>"
+    unit: "J s"
+    digits: 3
+say:
+  true-path:
+    en: "This is the true throw. Its action is {S} J s, lower than that of any bent path with the same ends."
+    vi: "Đây là cú ném thật. Tác dụng của nó là {S} J s, thấp hơn tác dụng của mọi đường đi bị uốn có cùng hai đầu."
+  bent:
+    en: "The bend raises the action by {dS} J s, to {S} J s. The rise goes as the square of n times ε, so a bend of the other sign raises it by the same amount."
+    vi: "Độ uốn làm tác dụng tăng thêm {dS} J s, lên {S} J s. Độ tăng tỉ lệ với bình phương của n nhân ε, nên một độ uốn ngược dấu làm tác dụng tăng đúng bằng thế."
+# The rise is 0.0037 J s for eps = 0.1 m and 0.093 J s for eps = 0.5 m (ex:act-sine-bend), four times larger for
+# n = 2 and nine times for n = 3.
+checks:
+  - in: {eps: 0.5, n: 1}
+    out: {dS: 0.09252754126021273, S: 0.6910519162602127, say: bent}
+  - in: {eps: 0.1, n: 1}
+    out: {dS: 0.0037011016504085096, S: 0.6022254766504084, say: bent}
+  - in: {eps: 0.5, n: 2}
+    out: {dS: 0.3701101650408509, say: bent}
+  - in: {eps: -0.3, n: 3}
+    out: {dS: 0.29978923368308924, S: 0.8983136086830892, say: bent}
+  - in: {eps: 0, n: 2}
+    out: {dS: 0, S: 0.5985243749999999, say: true-path}
