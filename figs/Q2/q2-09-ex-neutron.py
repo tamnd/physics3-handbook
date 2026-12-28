@@ -29,7 +29,7 @@ ALT = ("Simulated dots of a wave against the product of field and length, from 0
 
 @figure("q2-09-ex-neutron", size=(WIDE, 2.5), alt=ALT)
 def ex_neutron(c):
-    g = ph.Frame(c, (0, 6), (0, 1), box=(0, 0, 6.2, 3.2))
+    g = ph.Frame(c, (0, 6), (0, 1.1), box=(0, 0, 6.2, 3.2))
     g.axes(r"B\ell\ (10^{-4}\,\mathrm{T\,m})", "P_1", "", "", xticks=[0, 1, 2, 3, 4, 5, 6], yticks=[0, 0.5, 1], over=(0.12, 0.1))
     for x, y in DOTS:
         g.point(x, y, color="accent")

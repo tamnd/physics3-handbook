@@ -44,6 +44,6 @@ def paths(a, b):
     g.axes(r"\alpha", "P", "deg", "", xticks=[0, 180, 360, 540, 720], yticks=[0, 0.5, 1], over=(0.12, 0.1))
     g.curve(share, n=160, color="accent")
     g.curve(lambda k: 1 - share(k), n=160, color="ink")
-    b.label(g(125, 0.8), "P_1", pos="above right", size="footnotesize", gap=2, color="accent")
-    b.label(g(270, 0.93), "P_2", pos="above left", size="footnotesize", gap=2)
+    b.label(g(75, 0.8), "P_1", pos="below left", size="footnotesize", gap=2, color="accent")
+    b.label(g(360, 0.95), "P_2", pos="below", size="footnotesize", gap=2)
     a.caption, b.caption = "two parts and their sum", "two detectors"

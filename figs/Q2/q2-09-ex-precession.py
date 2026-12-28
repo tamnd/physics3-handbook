@@ -30,7 +30,7 @@ ALT = ("Simulated dots of a wave against the time from 0 to 2 microseconds. The 
 
 @figure("q2-09-ex-precession", size=(WIDE, 2.5), alt=ALT)
 def ex_precession(c):
-    g = ph.Frame(c, (0, 2), (0, 1), box=(0, 0, 6.2, 3.2))
+    g = ph.Frame(c, (0, 2), (0, 1.1), box=(0, 0, 6.2, 3.2))
     g.axes(r"t\ (\mu\mathrm{s})", "P_+", "", "", xticks=[0, 0.5, 1, 1.5, 2], yticks=[0, 0.25, 0.5, 0.75, 1], over=(0.12, 0.1))
     for x, y in DOTS:
         g.point(x, y, color="accent")

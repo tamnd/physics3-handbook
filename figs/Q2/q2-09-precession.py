@@ -36,7 +36,7 @@ def precession(a, b):
     a.label(page((0, 0.17, 0.36)), r"\theta", pos="center", size="footnotesize")
     a.path([tip(f, 1.15) for f in range(106, 151, 4)], color="ink", width=style.VECTOR, arrow="->")
     a.view(-1.2, 1.4, -0.35, 1.55)
-    g = ph.Frame(b, (0, 2), (-1, 1), box=(0, 0, 4.4, 2.9))
+    g = ph.Frame(b, (0, 2), (-1, 1.2), box=(0, 0, 4.4, 2.9))
     g.axes(r"\omega_\mathrm{L}t/2\pi", r"2\langle S\rangle/\hbar", "", "", xticks=[0, 0.5, 1, 1.5, 2], yticks=[-1, -0.5, 0, 0.5, 1],
            over=(0.12, 0.1))
     g.curve(lambda x: SIDE * math.cos(2 * math.pi * x), n=160, color="accent")

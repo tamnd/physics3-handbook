@@ -45,6 +45,6 @@ def two_filters(a, b):
     g.axes(r"\vartheta", "P", "deg", "", xticks=[0, 45, 90, 135, 180], yticks=[0, 0.25, 0.5], over=(0.12, 0.1))
     g.curve(lambda k: pair(spin(0), spin(k)), n=90, color="accent")
     g.curve(lambda k: pair(spin(0), spin(180 + k)), n=90, color="ink")
-    b.label(g(132, 0.46), "P_{++}", pos="above left", size="footnotesize", gap=3, color="accent")
-    b.label(g(42, 0.465), "P_{+-}", pos="above right", size="footnotesize", gap=3)
+    b.label(g(142, 0.41), "P_{++}", pos="below right", size="footnotesize", gap=3, color="accent")
+    b.label(g(38, 0.41), "P_{+-}", pos="below left", size="footnotesize", gap=3)
     a.caption, b.caption = "one filter on each side", "two probabilities"
