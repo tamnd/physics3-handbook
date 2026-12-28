@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.19pt" height="212.47pt" viewBox="0 0 241.19 212.47">
 <!-- figure r1-07-orthogonal from figs/R1/r1-07-orthogonal.py, function orthogonal; fig:fvc-orthogonal -->
-<metadata id="m3-figure">{"name": "r1-07-orthogonal", "source": "figs/R1/r1-07-orthogonal.py", "function": "orthogonal", "labels": ["fig:fvc-orthogonal"], "sha256": "f1c3518da0f0b7b8c978402ca6f19961cd7270983d19c898acff842e3168aaef", "sidecar": "f50ea3568aa6bbd86c17f590f0d30a98427b8d572ae516c71fe770b6093cbbdc", "alt": "A spacetime diagram with x across and c t up, in metres. A dashed ray of light leaves the origin at 45 degrees. Two arrows run from the origin along the axes, to c t equal to 1 and to x equal to 1. Two arrows in colour run to the points 0.75, 1.25 and 1.25, 0.75, one on each side of the ray and mirror images of each other in it. An upper hyperbola passes through the tips of the two upward arrows, and a side hyperbola through the tips of the two arrows to the right. A short dotted line touches the upper hyperbola at the tip of the upper coloured arrow, parallel to the other coloured arrow."}</metadata>
+<metadata id="m3-figure">{"name": "r1-07-orthogonal", "source": "figs/R1/r1-07-orthogonal.py", "function": "orthogonal", "labels": ["fig:fvc-orthogonal"], "sha256": "e7cacf37af263c4976f665e09750b3ce6769160488dd0a456debb35b71ec6f83", "sidecar": "f50ea3568aa6bbd86c17f590f0d30a98427b8d572ae516c71fe770b6093cbbdc", "alt": "A spacetime diagram with x across and c t up, in metres. A dashed ray of light leaves the origin at 45 degrees. Two arrows run from the origin along the axes, to c t equal to 1 and to x equal to 1. Two arrows in colour run to the points 0.75, 1.25 and 1.25, 0.75, one on each side of the ray and mirror images of each other in it. An upper hyperbola passes through the tips of the two upward arrows, and a side hyperbola through the tips of the two arrows to the right. A short dotted line touches the upper hyperbola at the tip of the upper coloured arrow, parallel to the other coloured arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,13 +85,13 @@
 <use xlink:href="#glyph-2-1" x="78.736" y="175.26"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-3" x="81.818" y="87.301"/>
+<use xlink:href="#glyph-0-3" x="84.671" y="79.561"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-2" x="85.223" y="83.95"/>
+<use xlink:href="#glyph-2-2" x="88.076" y="76.209"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="84.838" y="89.178"/>
+<use xlink:href="#glyph-2-0" x="87.692" y="81.438"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-3" x="130.356" y="126.826"/>
