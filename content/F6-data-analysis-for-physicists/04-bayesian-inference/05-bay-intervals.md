@@ -44,7 +44,7 @@ The numbers agree, but the statements do not. The credible interval says: given 
 
 ## A signal near zero
 
-A counter expects a background of $b = 4.2$ counts, known well, and looks for a signal of mean $s \ge 0$ on top of it. The count $n$ is Poisson with the mean $s + b$ (@eq:prb-mean-count). A flat prior on $s \ge 0$ gives the posterior
+A counter expects a background of $b = 4.2$ counts, known well. It looks for a signal of mean $s \ge 0$ on top of it. The count $n$ is Poisson with the mean $s + b$ (@eq:prb-mean-count). A flat prior on $s \ge 0$ gives the posterior
 $$ p(s \mid n) \propto (s + b)^n e^{-s} , \qquad s \ge 0 . $$ {#eq:bay-signal}
 The 95 percent upper limit on $s$ is the point below which the posterior holds 0.95. Integrate by parts, as in @sec:bay-theorem, and the probability above $s$ becomes $P(k \le n \mid s + b)/P(k \le n \mid b)$. That ratio equals 0.05 at the limit.
 

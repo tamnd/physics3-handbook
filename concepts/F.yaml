@@ -1428,3 +1428,17 @@
     en: [prior distributions]
   home: F6/04-bayesian-inference/02-bay-priors
   prerequisites: [posterior-distribution]
+- id: marginalisation
+  term:
+    en: marginalisation
+    vi: biên hoá
+  home: F6/04-bayesian-inference/04-bay-marginal
+  prerequisites: [posterior-distribution]
+- id: credible-interval
+  term:
+    en: credible interval
+    vi: khoảng khả tín
+  forms:
+    en: [credible intervals]
+  home: F6/04-bayesian-inference/05-bay-intervals
+  prerequisites: [posterior-distribution, likelihood-interval]

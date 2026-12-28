@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/solutions.md
-source_hash: "ab4fe1bb"
+source_hash: "8a0f6264"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -31,6 +31,24 @@ reviewed_by: ""
 1. Độ rộng là $h = 0.2$, nên bằng chứng là $4.0 \times 0.2 = 0.8$.
 2. Có $100^5 = 10^{10}$ ô, mất $10^4$ s, gần ba giờ.
 3. Hàm hợp lí của nhiều số đọc có thể nhỏ hơn số độ chính xác kép nhỏ nhất, và hàm mũ của nó sẽ bằng không ở mọi ô. Sau phép trừ, ô cao nhất bằng $e^0 = 1$.
+:::
+
+::: answer chk:bay-marginal
+1. $0.3 \sqrt{1 - 0.6^2} = 0.3 \times 0.8 = 0.24$.
+2. Lát cắt giữ $q_0$ ở một giá trị. Hậu nghiệm biên để $q_0$ chạy khắp hậu nghiệm của nó, và hệ số tương quan 0,835 biến khoảng chạy ấy thành một độ trải của $\Delta$. Hai cái trùng nhau khi hệ số tương quan bằng không.
+3. Tại $\ln 4 = 1.386$, vì logarit giữ nguyên thứ tự của các giá trị.
+:::
+
+::: answer chk:bay-intervals
+1. Khoảng trung tâm chạy từ $-\ln 0.95 = 0.051$ đến $\ln 20 = 3.00$. Khoảng mật độ cao nhất chạy từ 0 đến $\ln 10 = 2.30$, vì mật độ lớn nhất tại 0.
+2. Với tiên nghiệm phẳng, hậu nghiệm là hàm hợp lí được nhân hệ số để có diện tích 1. Hai đầu ở cùng độ cao của mật độ là hai đầu có cùng hàm hợp lí. Khoảng hợp lí là khoảng có hai đầu nằm dưới đỉnh $\tfrac{1}{2}$ theo $\ln L$, và nó chứa 68,0 phần trăm.
+3. Giới hạn cổ điển cần $e^{-(s + 4.2)} = 0.05$, nên $s = -1.20$, và không còn tín hiệu $s \ge 0$ nào. Tiên nghiệm phẳng cho 3,00, giống như khi không có phông.
+:::
+
+::: answer chk:bay-hubble
+1. $70 \times 10^{(-19.253 + 19.3232 - 0.0317)/5} = 70 \times 10^{0.0077} = 71.25$ km/s/Mpc.
+2. Khoảng 0,52: phần đến từ $M$ giảm từ 0,89 xuống 0,44, và $\sqrt{0.44^2 + 0.27^2} = 0.52$.
+3. SH0ES dùng cùng giá trị $M$. Thay đổi $M$ nhân cả hai giá trị $H_0$ với cùng một thừa số, và khoảng cách giữa chúng vẫn như cũ.
 :::
 
 ## Từ hàm hợp lí đến hậu nghiệm
@@ -152,4 +170,94 @@ Với (a), $I(\mu)$ là số đối của trung bình của $\mathrm{d}^2 \ln L/
 
 ::: solution exr:bay-offset
 (a) Theo @eq:bay-modulus, $m_i = M + 5 \log_{10} d_L + 25$. Khoảng cách của @eq:bay-dl tỉ lệ nghịch với $H_0$, nên $d_L(z;\, H_0,\, q_0) = d_L(z;\, 70,\, q_0) \cdot 70/H_0$. Khi đó $y_i = m_i - M_{70} = 5 \log_{10} d_L(z_i;\, 70,\, q_0) + 25 + M - M_{70} - 5 \log_{10}(H_0/70)$, chính là @eq:bay-offset. (b) $M = M_{70} + \Delta + 5 \log_{10}(H_0/70)$. Với $H_0 = 73$, đó là $-19.3232 + 0.0317 + 0.0911 = -19.200$. Với $H_0 = 67.4$, đó là $-19.3232 + 0.0317 - 0.0822 = -19.374$. (c) Chênh 0,17 cấp sao, nhiều hơn độ tản mát của một siêu tân tinh. Giản đồ chỉ xác định $\Delta$, và mọi cặp $M$ và $H_0$ có cùng $\Delta$ đều khớp với nó tốt như nhau. Chỉ một khoảng cách đo bằng cách khác, chẳng hạn các sao Cepheid trong một thiên hà có siêu tân tinh, mới xác định được $M$.
+:::
+
+## Biên hoá
+
+::: answer exr:bay-gauss-slice
+(c) Dời đi $r \sigma_\Delta \times 0.101/\sigma_{q_0} = 0.0259$, tới 0,0058. Lưới cho 0,0052.
+:::
+
+::: solution exr:bay-gauss-slice
+(a) Các số hạng chứa $x$ là $x^2/\sigma_x^2 - 2rxy_0/(\sigma_x \sigma_y) = (x - r\sigma_x y_0/\sigma_y)^2/\sigma_x^2 - r^2 y_0^2/\sigma_y^2$. Số hạng cuối không phụ thuộc vào $x$. Vậy lát cắt tỉ lệ với $\exp[-(x - r\sigma_x y_0/\sigma_y)^2/(2\sigma_x^2(1 - r^2))]$, một hàm Gauss có trung bình $r\sigma_x y_0/\sigma_y$ và độ lệch chuẩn $\sigma_x\sqrt{1 - r^2}$.
+
+(b) Theo cùng cách ấy, biểu thức trong ngoặc bằng $(y - r\sigma_y x/\sigma_x)^2/\sigma_y^2 + (1 - r^2)x^2/\sigma_x^2$. Tích phân của $\exp[-(y - r\sigma_y x/\sigma_x)^2/(2\sigma_y^2(1 - r^2))]$ theo $y$ là $\sigma_y\sqrt{2\pi(1 - r^2)}$, như nhau với mọi $x$. Phần còn lại là $\exp(-x^2/2\sigma_x^2)$, một hàm Gauss có độ lệch chuẩn $\sigma_x$.
+
+(c) Độ dốc là $r\sigma_\Delta/\sigma_{q_0} = 0.835 \times 0.0082/0.0267 = 0.256$. Một bước $-0.101$ theo $q_0$ dời trung bình đi $-0.0259$, từ 0,0317 tới 0,0058. Lưới cho 0,0052. Hai kết quả khớp nhau tới 0,0006, chưa bằng một phần bảy độ rộng của lát cắt, vì hậu nghiệm gần với một hàm Gauss.
+:::
+
+::: answer exr:bay-log-centres
+(b) $\lambda = \ln 13$, nên $\mu = 13$. (c) Logarit giữ nguyên thứ tự của các giá trị. (d) $e^{2.5260} = 12.50$. Theo $\lambda$, thứ tự là 12,50, 12,668 và 13 cho trung bình, trung vị và mốt. Theo $\mu$, thứ tự là 12, 12,668 và 13 cho mốt, trung vị và trung bình.
+:::
+
+::: solution exr:bay-log-centres
+(a) Với $\mu = e^\lambda$, ta có $|\mathrm{d}\mu/\mathrm{d}\lambda| = e^\lambda$. Mật độ $\mu^{12} e^{-\mu}/12!$ trở thành $e^{12\lambda} \exp(-e^\lambda)\, e^\lambda/12! = e^{13\lambda}\exp(-e^\lambda)/12!$. (b) Logarit của nó, $13\lambda - e^\lambda$, có đạo hàm $13 - e^\lambda$, bằng không tại $\lambda = \ln 13$. Đó là $\mu = 13$, trung bình theo $\mu$ chứ không phải mốt. (c) Hậu nghiệm chứa một nửa xác suất dưới $\mu = 12.668$. Các giá trị $\lambda$ dưới $\ln 12.668$ ứng đúng với những giá trị $\mu$ ấy, nên chúng chứa cùng một nửa. (d) Trung bình của $\lambda$ cho $\mu = e^{2.5260} = 12.50$. Mốt và trung bình đổi chỗ cho nhau, còn trung vị vẫn ở giữa. Trung bình của $\ln \mu$ không phải là logarit của trung bình của $\mu$.
+:::
+
+::: answer exr:bay-slices
+(a) $\Delta = 0.0442$ và $H_0 = 70.84$ tại $q_0 = -0.40$; $\Delta = 0.0185$ và $H_0 = 71.69$ tại $q_0 = -0.50$. (b) Độ dốc 0,257, so với 0,256. (c) $0.257 \times 0.0267 = 0.0069$, và $\sqrt{0.0069^2 + 0.0045^2} = 0.0082$, đúng độ rộng của hậu nghiệm biên.
+:::
+
+::: solution exr:bay-slices
+(a) Các lát cắt là `Posterior(func(x float64) float64 { return LogLikeSN(sn)(x, q0) }, -0.1, 0.2, 3000)` với hai giá trị của $q_0$. Trung bình của chúng là 0,0442 và 0,0185, và @eq:bay-h0 đổi chúng thành 70,84 và 71,69. Phép kiểm thử `TestExercises` kiểm tra bốn con số này. (b) $(0.0442 - 0.0185)/0.10 = 0.257$, và $r\sigma_\Delta/\sigma_{q_0} = 0.835 \times 0.0082/0.0267 = 0.256$. (c) $q_0$ chạy khắp hậu nghiệm của nó với độ rộng 0,0267, và trung bình của lát cắt đi theo với độ dốc 0,257. Điều đó thêm một độ trải 0,0069 vào độ rộng 0,0045 của mỗi lát cắt. Cộng bình phương, hai con số thành 0,0082. Với hàm Gauss, kết quả này là chính xác: $\sigma_\Delta^2 (1 - r^2) + r^2 \sigma_\Delta^2 = \sigma_\Delta^2$.
+:::
+
+## Khoảng khả tín
+
+::: answer exr:bay-three-intervals
+(a) Khoảng trung tâm chạy từ 1,09 đến 8,77, và khoảng mật độ cao nhất từ 0,71 đến 7,95. (b) Lần lượt 7,68 và 7,24. (c) Chỉ khoảng mật độ cao nhất.
+:::
+
+::: solution exr:bay-three-intervals
+(a) Trên một lưới từ 0 đến 40, `Quantile(0.025)` và `Quantile(0.975)` cho 1,090 và 8,767, còn `HPD(0.95)` cho 0,712 đến 7,948. (b) Khoảng mật độ cao nhất ngắn hơn 0,44, vì hậu nghiệm lệch có nhiều xác suất hơn gần đỉnh của nó tại 3. (c) Giá trị $\mu = 1$ nằm trong khoảng mật độ cao nhất và nằm ngoài khoảng trung tâm. Cả hai khoảng đều chứa 95 phần trăm, vậy mà một khoảng giữ lí thuyết lại, còn khoảng kia bác bỏ nó. Một khoảng không phải là một phép kiểm định, và một báo cáo dùng khoảng để đánh giá một lí thuyết phải nói rõ đó là khoảng nào. Chương 10 so sánh trực tiếp các mô hình.
+:::
+
+::: answer exr:bay-signal-prior
+(b) Giới hạn là 2,53 với $b = 1$, và 2,78 với $b = 4.2$. (c) Với $b = 0$, hậu nghiệm chính là hậu nghiệm Jeffreys. (d) Tiến về 3,00, giới hạn của tiên nghiệm phẳng.
+:::
+
+::: hint exr:bay-signal-prior
+Với 0 số đếm, hàm hợp lí là $e^{-(s + b)}$, và $e^{-b}$ là một hằng số. Trên lưới, logarit của hậu nghiệm là `-s - 0.5*math.Log(s+b)`. Với (d), hãy so sánh $1/\sqrt{s + b}$ tại $s = 0$ và tại $s = 3$ khi $b = 100$.
+:::
+
+::: solution exr:bay-signal-prior
+(a) Hậu nghiệm tỉ lệ với $e^{-s}/\sqrt{s + b}$ với $s \ge 0$. Tiên nghiệm chứa $b$, nên hậu nghiệm cũng chứa $b$, khác với tiên nghiệm phẳng của @sec:bay-intervals. (b) Trên một lưới 400 000 ô từ 0 đến 40, điểm 95 phần trăm là 2,532 với $b = 1$ và 2,776 với $b = 4.2$. Phép kiểm thử `TestExercises` kiểm tra cả hai. (c) Với $b = 0$, hậu nghiệm là $s^{-1/2} e^{-s}$, tức hậu nghiệm Jeffreys của @ex:bay-zero, với giới hạn $1.960^2/2 = 1.92$. (d) Với $b$ lớn, tiên nghiệm hầu như không đổi ở vùng mà $e^{-s}$ chưa nhỏ. Tại $b = 100$, nó chỉ giảm 1,5 phần trăm từ $s = 0$ đến $s = 3$. Khi đó hậu nghiệm tiến tới $e^{-s}$, và giới hạn tiến tới $\ln 20 = 3.00$. Giới hạn tăng từ 1,92 về phía 3,00 khi phông tăng: kết quả phụ thuộc vào phông qua tiên nghiệm, dù 0 số đếm không mang tin tức gì về phông.
+:::
+
+::: answer exr:bay-one-count
+(a) Giới hạn là 3,51. (b) $\mu = 4.744$, nên $s < 0.54$. (c) Giới hạn khả tín là 3,00, 3,51 và 4,14 với 0, 1 và 2 số đếm; giới hạn cổ điển là không có, 0,54 và 2,10.
+:::
+
+::: solution exr:bay-one-count
+(a) Với $n = 1$, xác suất phía trên $s$ là $(1 + s + 4.2)e^{-(s + 4.2)}/[(1 + 4.2)e^{-4.2}] = (5.2 + s)e^{-s}/5.2$. Nó bằng 0,05 tại $s = 3.51$. Một lưới 60 000 ô từ 0 đến 60 cho 3,512. (b) $P(k \le 1 \mid \mu) = (1 + \mu)e^{-\mu} = 0.05$ tại $\mu = 4.744$. Trừ đi phông, ta được $s < 0.544$. (c) Cả hai giới hạn đều tăng theo số đếm, nhưng giới hạn cổ điển tăng từ dưới không. Với 1 số đếm, nó chưa bằng một phần sáu giới hạn khả tín, và nó sẽ loại bỏ một tín hiệu bằng 1, thứ mà máy đếm rất dễ bỏ lỡ.
+:::
+
+## Bài thực hành
+
+::: answer exr:bay-hubble-prior
+(c) Dời đi $-0.93^2/71.27 = -0.012$, tới 71,258.
+:::
+
+::: solution exr:bay-hubble-prior
+(a) Một mật độ phẳng theo $\ln H_0$ tỉ lệ với $1/H_0$ theo $H_0$, theo @eq:prb-density-change. Hậu nghiệm là hàm hợp lí nhân với tiên nghiệm, nên nó bằng hậu nghiệm cũ nhân với $1/H_0$, rồi chuẩn hoá lại. (b) Trung bình mới bằng trung bình cũ của $H_0 \times (1/H_0)$ chia cho trung bình cũ của $1/H_0$, tức là $1/\langle 1/H_0 \rangle$. Khai triển $1/H_0$ quanh $\bar H$ tới bậc hai: $\langle 1/H_0 \rangle \approx (1 + \sigma^2/\bar H^2)/\bar H$. Khi đó trung bình mới vào khoảng $\bar H(1 - \sigma^2/\bar H^2) = \bar H - \sigma^2/\bar H$. (c) $0.93^2/71.27 = 0.012$, nên trung bình dời từ 71,270 tới 71,258. Phép kiểm thử tìm được 71,258 trên lưới. Tiên nghiệm dời kết quả chưa tới một phần bảy mươi độ bất định của nó, nên ở đây dữ liệu quyết định.
+:::
+
+::: answer exr:bay-hubble-fifty
+(a) $\Delta = 0.0281 \pm 0.0174$. (b) $H_0 = 71.39 \pm 1.06$. (c) Phần từ các siêu tân tinh là 0,57, phần từ $M$ là 0,89. (d) $\Delta = 0.0251$, đẩy $H_0$ lên 0,10; điều này ít quan trọng.
+:::
+
+::: hint exr:bay-hubble-fifty
+Đọc mọi siêu tân tinh bằng `ReadSN(extract, 2)`, xếp chúng theo độ dịch đỏ, và giữ 50 siêu tân tinh đầu tiên. Có hai siêu tân tinh cùng độ dịch đỏ 0,03117, nên một ngưỡng cắt ở độ dịch đỏ cố định sẽ giữ 51. Phần độ bất định đến từ các siêu tân tinh bằng $H_0 \ln 10/5$ nhân với độ rộng của $\Delta$.
+:::
+
+::: solution exr:bay-hubble-fifty
+(a) Năm mươi siêu tân tinh có độ dịch đỏ thấp nhất đạt tới $z = 0.0312$. Trên một lưới từ $-0.3$ đến 0,4 với $q_0 = -0.449$, ta được $\Delta = 0.0281 \pm 0.0174$. Độ rộng này gấp 3,9 lần độ rộng của lát cắt từ 955 siêu tân tinh. (b) `PostH0` trên 2000 ô từ 50 đến 95 cho $71.39 \pm 1.06$. (c) Thừa số $H_0 \ln 10/5$ bằng 32,9 km/s/Mpc cho mỗi cấp sao. Các siêu tân tinh cho $32.9 \times 0.0174 = 0.57$ và $M$ cho $32.9 \times 0.027 = 0.89$. Cộng bình phương, chúng thành 1,06. Trong bài thực hành, các siêu tân tinh chỉ cho 0,27; với 50 siêu tân tinh thì phần của chúng đáng kể, nhưng $M$ vẫn quyết định phần lớn độ bất định. (d) Với $q_0 = -0.55$, ta được $\Delta = 0.0251$, và $H_0$ tăng 0,10, chưa tới một phần năm phần đến từ các siêu tân tinh. Dưới $z = 0.031$, số hạng $(1 - q_0)z/2$ của @eq:bay-dl thay đổi khoảng cách nhiều nhất $0.101 \times 0.0312/2 = 0.16$ phần trăm, tức 0,0034 cấp sao. Vậy các siêu tân tinh gần cho $H_0$ gần như không cần đến mô hình của sự giãn nở. Phép kiểm thử `TestExercises` kiểm tra các con số này.
+:::
+
+::: answer exr:bay-update
+(a) Mật độ gamma có hình dạng 45 và tốc độ 9: $5.00 \pm 0.745$, với $w = 4/9$. (b) Hình dạng 138 và tốc độ 24: $5.75 \pm 0.49$, với $w = 1/6$. (c) Hình dạng 123 và tốc độ 20: $6.15 \pm 0.555$. (d) Bằng 16 số đếm trong 4 khoảng, xuất phát từ tiên nghiệm phẳng theo $\ln \mu$.
+:::
+
+::: solution exr:bay-update
+(a) Tổng 5 số đếm là 29. `GammaUpdate(16, 4, UpdateCounts[:5])` cho hình dạng $16 + 29 = 45$ và tốc độ $4 + 5 = 9$. Trung bình là $45/9 = 5.00$ và độ lệch chuẩn là $\sqrt{45}/9 = 0.745$. Theo @eq:bay-update, $w = 4/9$, và $\tfrac{4}{9} \times 4 + \tfrac{5}{9} \times 5.8 = 5.00$. (b) Tổng 20 số đếm là 122: hình dạng 138, tốc độ 24, trung bình 5,75 và độ lệch chuẩn $\sqrt{138}/24 = 0.49$. Giờ $w = 4/24 = 1/6$. (c) $1 + 122 = 123$ và $0 + 20 = 20$, nên kết quả là $6.15 \pm 0.555$. Tiên nghiệm phẳng cho số đếm trung bình cộng thêm $1/20$, còn tiên nghiệm gamma kéo nó thấp hơn 0,40, về phía 4. (d) Tiên nghiệm phẳng theo $\ln \mu$ là mật độ gamma có hình dạng 0 và tốc độ 0. Thêm 16 số đếm trong 4 khoảng cho hình dạng 16 và tốc độ 4. Vậy tiên nghiệm tác động như 4 khoảng đo trước đó với số đếm trung bình 4. Sau 20 khoảng mới, dữ liệu nặng gấp năm lần tiên nghiệm.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tiên nghiệm
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/02-bay-priors.md
-source_hash: "77612b52"
+source_hash: "7c3578ad"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -67,6 +67,30 @@ $$ p(\theta \mid x_1, x_2) \propto \exp\!\left[ -\frac{(\theta - x_1)^2}{2u_1^2}
 Đưa về bình phương đủ theo $\theta$ (@exr:bay-gauss-product). Hậu nghiệm là một phân bố Gauss với
 $$ \hat\theta = \frac{w_1 x_1 + w_2 x_2}{w_1 + w_2} , \qquad \frac{1}{u^2(\hat\theta)} = w_1 + w_2 , \qquad w_i = \frac{1}{u_i^2} . $$ {#eq:bay-gauss-product}
 Đây là trung bình có trọng số của F2, @eq:cmb-wmean cùng độ bất định @eq:cmb-u-wmean. Vậy trung bình có trọng số chính là định lí Bayes cho sai số Gauss, với kết quả thứ nhất làm tiên nghiệm cho kết quả thứ hai.
+
+Số đếm cũng làm việc theo cách ấy. Giả sử một lần đo trước thấy 16 số đếm trong 4 khoảng thời gian. Xuất phát từ tiên nghiệm phẳng theo $\ln \mu$, nó để lại mật độ gamma có hình dạng 16 và tốc độ 4. Mật độ ấy có trung bình 4 và độ lệch chuẩn 1. Hãy lấy mật độ đó làm tiên nghiệm cho một lần đo mới gồm $n$ khoảng với các số đếm $k_1, \dots, k_n$. Mỗi khoảng nhân mật độ với $\mu^{k_i} e^{-\mu}$, nên hình dạng tăng thêm đúng số đếm và tốc độ tăng thêm một. Với một tiên nghiệm có trung bình $\mu_\mathrm{p}$ và tốc độ 4, trung bình hậu nghiệm là
+$$ \hat\mu = \frac{4\mu_\mathrm{p} + \sum_i k_i}{4 + n} = w\, \mu_\mathrm{p} + (1 - w)\, \bar k , \qquad w = \frac{4}{4 + n} , $$ {#eq:bay-update}
+trong đó $\bar k$ là số đếm trung bình. Đây lại là một trung bình có trọng số của tiên nghiệm và dữ liệu. Tiên nghiệm có giá trị như 4 khoảng, và trọng số của nó giảm dần khi các khoảng mới dồn lại. Hàm `GammaUpdate` làm phép cộng này:
+
+```go file=examples/F6/posterior/posterior.go region=update
+// GammaUpdate returns the posterior of a Poisson mean for a gamma prior of shape a and rate b: the
+// prior times the likelihood of the counts is the gamma density of shape a plus the sum of the counts,
+// and rate b plus their number. Its mean is a/b, and its standard deviation is sqrt(a)/b.
+func GammaUpdate(a, b float64, counts []int) (shape, rate float64) {
+    shape, rate = a, b
+    for _, k := range counts {
+        shape += float64(k)
+        rate++
+    }
+    return shape, rate
+}
+```
+
+@fig:bay-update vẽ một lần mô phỏng với trung bình thật bằng 6. Tổng 20 số đếm của nó là 122, tức số đếm trung bình 6,10. Hậu nghiệm là mật độ gamma có hình dạng 138 và tốc độ 24, với trung bình 5,75 và độ lệch chuẩn 0,49. Tiên nghiệm vẫn giữ một phần sáu trọng số và kéo trung bình xuống 0,35 so với 6,10. Trong hình động, bạn có thể thay đổi trung bình của tiên nghiệm và số các số đếm.
+
+::: figure fig:bay-update {fig=f6-04-update width=1 interactive=bay-update}
+Một tiên nghiệm từ lần đo trước và hậu nghiệm sau 20 số đếm mới. Tiên nghiệm là mật độ gamma có hình dạng 16 và tốc độ 4, với trung bình 4 (nét đứt). Có 20 số đếm được rút với trung bình thật 6 (đường chấm chấm), và tổng của chúng là 122. Hậu nghiệm là mật độ gamma có hình dạng 138 và tốc độ 24: $5.75 \pm 0.49$ (màu nhấn).
+:::
 
 ## Tiên nghiệm là một phát biểu bạn phải bảo vệ
 

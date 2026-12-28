@@ -1,5 +1,5 @@
 # F6, chapter 4, fig:bay-update (sec:bay-priors). A gamma prior of a Poisson mean meets counts one interval at a
-# time. The reader sets the mean m of the prior and the number n of intervals seen. The prior is the gamma density
+# time. You set the mean m of the prior and the number n of intervals seen. The prior is the gamma density
 # of shape 4m and rate 4; the counts are the 20 of UpdateCounts in examples/F6/posterior, drawn with the true mean 6,
 # which add up to 122. After n intervals the posterior is the gamma density of shape 4m plus the sum of the counts
 # and rate 4 + n (GammaUpdate). The start, the prior of mean 4 after all 20 intervals, is the still
@@ -8,8 +8,8 @@
 inputs:
   - key: m
     label:
-      en: "Mean of the prior, <var>m</var>"
-      vi: "Trung bình của tiên nghiệm, <var>m</var>"
+      en: "Mean of the prior"
+      vi: "Trung bình của tiên nghiệm"
     min: 2
     max: 10
     step: 0.5

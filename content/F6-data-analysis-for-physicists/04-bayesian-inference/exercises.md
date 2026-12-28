@@ -59,3 +59,47 @@ A computer evaluates a posterior in $10^6$ cells per second. (a) How long does a
 ::: exercise exr:bay-offset {level=2 kind=derivation}
 (a) Start from @eq:bay-modulus with the luminosity distance of @eq:bay-dl, and derive @eq:bay-offset. (b) The supernovae give $\Delta = 0.0317$. What absolute magnitude $M$ would $H_0 = 73$ require? And $H_0 = 67.4$? (c) By how much must the two values of $M$ differ? Why must the calibration of $M$ come from outside the Hubble diagram?
 :::
+
+## Marginalisation
+
+::: exercise exr:bay-gauss-slice {level=2 kind=derivation}
+A posterior of two parameters $x$ and $y$ is a Gaussian with the means 0, the standard deviations $\sigma_x$ and $\sigma_y$ and the correlation $r$. Up to a constant, its logarithm is
+$$ \ln p = -\frac{1}{2(1 - r^2)} \left[ \frac{x^2}{\sigma_x^2} - \frac{2rxy}{\sigma_x \sigma_y} + \frac{y^2}{\sigma_y^2} \right] . $$
+(a) Fix $y = y_0$ and complete the square in $x$. Show that the slice is a Gaussian of mean $r \sigma_x y_0/\sigma_y$ and standard deviation $\sigma_x \sqrt{1 - r^2}$, as in @eq:bay-slice. (b) Complete the square in $y$ instead, and integrate over $y$. Show that the marginal of $x$ is a Gaussian of standard deviation $\sigma_x$. (c) For the supernovae, $\sigma_\Delta = 0.0082$, $\sigma_{q_0} = 0.0267$ and $r = 0.835$. By (a), how far does the mean of the slice move when $q_0$ goes from $-0.449$ to $-0.55$? The grid moves it from 0.0317 to 0.0052.
+:::
+
+::: exercise exr:bay-log-centres {level=2 kind=computation}
+The posterior of 12 counts with a flat prior is the gamma density of shape 13. Write it in $\lambda = \ln \mu$. (a) Use @eq:prb-density-change to show that the density in $\lambda$ is proportional to $e^{13\lambda} \exp(-e^{\lambda})$. (b) Find its mode, and turn it back into $\mu$. (c) Why is its median $\ln 12.668$? (d) Its mean is $\psi(13) = 2.5260$, where $\psi$ is the digamma function. Which $\mu$ does that give? Put the three centres in order, and compare with the order in $\mu$.
+:::
+
+::: exercise exr:bay-slices {level=2 kind=computation}
+Use `Posterior` and `LogLikeSN` with the 955 supernovae below $z = 0.5$, as the test does for $q_0 = -0.55$. (a) Compute the slice of $\Delta$ at $q_0 = -0.40$ and at $q_0 = -0.50$. Give the mean of each, and $H_0$ from @eq:bay-h0 with $M = -19.253$. (b) Find the slope of the mean of the slice against $q_0$. Compare it with $r \sigma_\Delta/\sigma_{q_0}$ from @exr:bay-gauss-slice. (c) Multiply the slope by $\sigma_{q_0} = 0.0267$, and add the result in quadrature to the width 0.0045 of the slice. Compare the sum with the width of the marginal.
+:::
+
+## Credible intervals
+
+::: exercise exr:bay-three-intervals {level=1 kind=computation}
+A run gives 3 counts, and the prior is flat, so the posterior is the gamma density of shape 4. (a) Use `Quantile` and `HPD` to find the central interval and the interval of highest density at 95 percent. (b) How long is each? (c) A theory predicts $\mu = 1$. Which of the two intervals holds it? What does that say about testing a theory against an interval?
+:::
+
+::: exercise exr:bay-signal-prior {level=3 kind=computation}
+@sec:bay-intervals put a flat prior on the signal $s$. Try instead $p(s) \propto 1/\sqrt{s + b}$ for $s \ge 0$, the prior of Jeffreys for the mean $s + b$ of the count. (a) Write the posterior for 0 counts, and show that it now depends on $b$. (b) Find the 95 percent upper limit on a grid for $b = 1$ and for $b = 4.2$. (c) Show that for $b = 0$ the limit is the 1.92 of @ex:bay-zero. (d) Toward which limit do the values move as $b$ grows, and why?
+:::
+
+::: exercise exr:bay-one-count {level=2 kind=computation}
+A counter with the background $b = 4.2$ sees 1 count. (a) With a flat prior on $s \ge 0$, find the 95 percent credible upper limit on $s$. Use the ratio of @sec:bay-intervals or a grid. (b) Find the classical limit: the mean $\mu$ for which $P(k \le 1 \mid \mu) = 0.05$, less the background. (c) Place the two limits in the table of @sec:bay-intervals, between 0 and 2 counts.
+:::
+
+## The lab
+
+::: exercise exr:bay-hubble-prior {level=2 kind=derivation}
+The lab put a flat prior on $H_0$. Take a prior flat in $\ln H_0$ instead. (a) Show that the new posterior is the old one times $1/H_0$, divided by a constant. (b) The old posterior is close to a Gaussian of mean $\bar H$ and width $\sigma$, with $\sigma \ll \bar H$. Show that the mean moves by about $-\sigma^2/\bar H$. (c) How far does it move for $71.27 \pm 0.93$? The test finds 71.258 on the grid.
+:::
+
+::: exercise exr:bay-hubble-fifty {level=3 kind=computation}
+A smaller lab takes the 50 supernovae of DES-SN5YR with the lowest redshifts, up to $z = 0.0312$. (a) Fix $q_0 = -0.449$, and find the posterior of $\Delta$ with `Posterior` and `LogLikeSN`. (b) Turn it into the posterior of $H_0$ with `PostH0`, using $M = -19.253 \pm 0.027$. (c) How much of the uncertainty of $H_0$ comes from the supernovae, and how much from $M$? Compare with the lab. (d) Repeat (a) with $q_0 = -0.55$. Does the choice of $q_0$ matter for these supernovae?
+:::
+
+::: exercise exr:bay-update {level=2 kind=computation}
+Take the prior of @fig:bay-update, the gamma density of shape 16 and rate 4. (a) Use `GammaUpdate` with the first 5 counts of `UpdateCounts`: 5, 5, 6, 8 and 5. Give the posterior mean and standard deviation, and the weight $w$ of @eq:bay-update. (b) Do the same with all 20 counts. (c) Start instead from the flat prior, the shape 1 and the rate 0, and use all 20 counts. (d) How many counts in how many intervals is the prior worth?
+:::
