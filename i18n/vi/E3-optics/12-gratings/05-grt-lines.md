@@ -1,7 +1,7 @@
 ---
 title: Đọc các vạch
 source: content/E3-optics/12-gratings/05-grt-lines.md
-source_hash: "0ead4192"
+source_hash: "25f18859"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một vạch của ngọn đèn rộng bao nhiêu? Các nguyên tử trong đèn
 Các vạch của hiđrô, heli, natri và thủy ngân từ \qty{380}{nm} tới \qty{700}{nm} trong không khí, lấy từ cơ sở dữ liệu NIST [@kramida2026]. Mỗi vạch là một que có chiều cao bằng cường độ của nó, chỉ so sánh được trong cùng một ngọn đèn. Các hình nhỏ vẽ ba cặp vạch gần nhau, mỗi cặp ghi với các vạch rộng \qty{1}{nm} và rộng \qty{0.25}{nm}. Đó là cặp vạch vàng của thủy ngân, hai vạch D, và vạch heli cạnh D2.
 :::
 
-Các cặp vạch gần nhau cho thấy vạch nào cần dụng cụ tốt hơn. Hai vạch vàng của thủy ngân cách nhau \qty{2.106}{nm}, nên ngay cả các vạch rộng \qty{1}{nm} cũng cho thấy chúng là hai. Vạch heli nằm thấp hơn D2 \qty{1.433}{nm}. Nên cả hai dụng cụ đều phân biệt được đèn heli với đèn natri, dù dụng cụ thô hơn chỉ vừa đủ làm được. Hai vạch D, cách nhau \qty{0.597}{nm}, cần các vạch hẹp hơn của @sec:grt-spectrometer.
+Các cặp vạch gần nhau cho thấy vạch nào cần dụng cụ tốt hơn. Hai vạch vàng của thủy ngân cách nhau \qty{2.106}{nm}, nên ngay cả các vạch rộng \qty{1}{nm} cũng cho thấy chúng là hai. Vạch heli nằm thấp hơn D2 \qty{1.433}{nm}. Nên cả hai dụng cụ đều phân biệt được đèn heli với đèn natri. Hai vạch D, cách nhau \qty{0.597}{nm}, cần các vạch hẹp hơn của @sec:grt-spectrometer.
 
 Đèn huỳnh quang cho các vạch thủy ngân nằm trên những dải rộng. Thủy ngân trong ống phát phần lớn ánh sáng ở vùng tử ngoại. Một lớp bột huỳnh quang phủ mặt trong ống thủy tinh đổi ánh sáng này thành ánh sáng nhìn thấy. Ánh sáng đó có các dải rộng nhiều nanômét. Các vạch thủy ngân đi xuyên qua lớp phủ, nên chúng hiện thành những đỉnh nhọn trên các dải (@sec:spc-dvd-lab). Chỉ các đỉnh nhọn mới dùng làm vạch đã biết cho phép hiệu chuẩn. Tâm của một dải rộng phụ thuộc vào loại bột huỳnh quang, nên nó không phải là một mốc cố định.
 
@@ -32,7 +32,7 @@ Không phải đèn vàng nào cũng cho thấy hai vạch. Đèn natri áp su�
 
 Máy quang phổ làm gì với một vạch tối? Một vạch tối của Mặt Trời là một chỗ lõm trong một dải sáng, không phải một đỉnh hẹp. Trong atlas Kitt Peak, lõi của D2 xuống tới 0,045 của phổ nền liên tục, còn lõi của D1 xuống tới 0,053 [@kurucz2005]. Atlas đó được đo với năng suất phân giải trên $300\,000$. Qua một máy quang phổ, mỗi bước sóng bị trải ra trên độ rộng của dụng cụ. Nên ảnh cho thấy phổ thật tích chập với dạng một vạch của dụng cụ (@sec:fop-convolution).
 
-Phép tích chập giữ nguyên diện tích của chỗ lõm, vì dạng dùng để làm trơn có diện tích bằng 1. Diện tích của chỗ lõm, tính theo đơn vị của phổ nền liên tục, gọi là độ rộng tương đương của nó. Đó là độ rộng của một vạch đen hoàn toàn lấy đi cùng một lượng ánh sáng. Từ \qty{588.0}{nm} tới \qty{590.6}{nm}, trên cả hai vạch D, độ rộng này là \qty{0.236}{nm} trong atlas (@fig:grt-solar-d). Máy quang phổ của @sec:grt-spectrometer giữ được nó, ở \qty{0.233}{nm}. Nhưng giờ D2 chỉ lõm xuống tới 0,72 của phổ nền, D1 tới 0,78, và chỗ giữa hai vạch vẫn ở 0,92. Một máy quang phổ có vạch rộng \qty{1}{nm} gộp hai vạch thành một chỗ lõm nông, gần 0,84.
+Phép tích chập giữ nguyên diện tích của chỗ lõm, vì dạng dùng để làm trơn có diện tích bằng 1. Diện tích của chỗ lõm, tính theo đơn vị của phổ nền liên tục, gọi là độ rộng tương đương của nó. Đó là độ rộng của một vạch đen hoàn toàn lấy đi cùng một lượng ánh sáng. Từ \qty{588.0}{nm} tới \qty{590.6}{nm}, trên cả hai vạch D, độ rộng này là \qty{0.236}{nm} trong atlas (@fig:grt-solar-d). Khoảng bước sóng đó còn chứa các cánh rộng của hai vạch D và các vạch yếu bên cạnh. Nên riêng hai vạch D có độ rộng tương đương nhỏ hơn. Máy quang phổ của @sec:grt-spectrometer giữ được diện tích, ở \qty{0.233}{nm}. Nhưng giờ D2 chỉ lõm xuống tới 0,71 của phổ nền, D1 tới 0,76, và chỗ giữa hai vạch vẫn ở 0,92. Một máy quang phổ có vạch rộng \qty{1}{nm} gộp hai vạch thành một chỗ lõm nông, gần 0,84.
 
 ::: figure fig:grt-solar-d {fig=e3-12-solar-d width=1}
 Hai vạch D của Mặt Trời từ \qty{588.5}{nm} tới \qty{590.2}{nm} trong không khí. (a) Atlas Kitt Peak ở bước đầy đủ của nó [@kurucz2005], cùng các bước sóng NIST của D2 và D1 [@kramida2026]. (b) Cũng ánh sáng đó, tính qua một máy quang phổ có vạch rộng khoảng \qty{0.3}{nm}, như ở @ex:grt-phone-dispersion: hai chỗ lõm nông. (c) Qua các vạch rộng khoảng \qty{1}{nm}, như ở A1: một chỗ lõm. Diện tích tô đậm, tức độ rộng tương đương, gần như bằng nhau trong cả ba hình.
@@ -62,5 +62,5 @@ NIST cho H$\alpha$ ở \qty{656.279}{nm} và H$\beta$ ở \qty{486.135}{nm} tron
 1. Các vạch của đèn áp suất thấp rộng khoảng \qty{0.001}{nm}. Vì sao máy quang phổ điện thoại cho thấy chúng rộng \qty{0.3}{nm}?
 2. Một máy quang phổ có vạch rộng \qty{1}{nm} có phân biệt được vạch heli ở \qty{587.562}{nm} với D2 không? Còn máy có vạch rộng \qty{0.25}{nm} thì sao?
 3. Vì sao đèn natri áp suất cao không cho thấy hai vạch D?
-4. Qua một máy quang phổ, chỗ lõm của D2 chỉ xuống tới 0,72 của phổ nền liên tục. Điều gì vẫn giữ nguyên như trong atlas?
+4. Qua một máy quang phổ, chỗ lõm của D2 chỉ xuống tới 0,71 của phổ nền liên tục. Điều gì vẫn giữ nguyên như trong atlas?
 :::

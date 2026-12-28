@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E3-optics/12-gratings/07-grt-misconceptions.md
-source_hash: "87c4aa21"
+source_hash: "1cb973d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Năng suất phân giải là $mN$, tích của bậc với số vạch được
 :::
 
 ::: misconception mis:grt-dark-line (Vạch tối của Mặt Trời nghĩa là không có ánh sáng ở bước sóng đó)
-Lõi của vạch D2 của Mặt Trời vẫn còn 0,045 ánh sáng của dải sáng bên cạnh [@kurucz2005]. Qua một máy quang phổ nhỏ, cũng vạch đó chỉ lõm xuống tới khoảng 0,72. Đó là vì dụng cụ trộn nó với các vùng sáng lân cận (@sec:grt-lines). Vạch tối là chỗ có ít ánh sáng hơn, không phải chỗ không có ánh sáng. Chỉ diện tích của nó, tức độ rộng tương đương, cho biết các nguyên tử đã lấy đi bao nhiêu ánh sáng.
+Lõi của vạch D2 của Mặt Trời vẫn còn 0,045 ánh sáng của dải sáng bên cạnh [@kurucz2005]. Qua một máy quang phổ nhỏ, cũng vạch đó chỉ lõm xuống tới khoảng 0,71. Đó là vì dụng cụ trộn nó với các vùng sáng lân cận (@sec:grt-lines). Vạch tối là chỗ có ít ánh sáng hơn, không phải chỗ không có ánh sáng. Chỉ diện tích của nó, tức độ rộng tương đương, cho biết các nguyên tử đã lấy đi bao nhiêu ánh sáng.
 :::
 
 ::: misconception mis:grt-no-calibration (Máy quang phổ tự nó đo được bước sóng)

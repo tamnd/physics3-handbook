@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/12-gratings/summary.md
-source_hash: "eb8784d2"
+source_hash: "c9dda0ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,15 +26,16 @@ reviewed_by: ""
 - Ở góc lớn, sai số của thước ít ảnh hưởng nhờ thừa số $\cos^2\theta_1$, còn sai số của bước sóng ảnh hưởng trọn vẹn. Bút laser lục \qty{532}{nm} tốt hơn laser điốt đỏ.
 - Dưới ngọn đèn, đĩa gửi bước sóng $\lambda = d\sin\theta/m$ tới mắt ở góc $\theta$. Đĩa CD cho thấy nhiều dải màu từ nhiều bậc, còn đĩa DVD cho thấy một dải rộng ở góc lớn.
 - Máy quang phổ phân loại ánh sáng theo hướng bằng một khe song song với các vạch của cách tử. Mỗi bước sóng tạo một ảnh riêng của khe, và các ảnh này là các vạch của quang phổ.
-- Khe có độ rộng $w$ cách cách tử một khoảng $L$ vẽ ra các vạch rộng $\Delta\lambda_\mathrm{s} = (d\cos\theta_\mathrm{i}/m)(w/L)$, dù camera nhìn dưới góc nào. Khe của A1 cho \qty{1.05}{nm}. Khe rộng \qty{0.1}{mm} ở cách \qty{300}{mm}, với ánh sáng tới vuông góc, cho \qty{0.247}{nm}.
+- Khi không có ống chuẩn trực, ánh sáng từ khe ở cách một khoảng $L$ rời cách tử như thể đến từ $L' = L\cos^2\theta_m/\cos^2\theta_\mathrm{i}$. Khoảng cách này thay đổi theo màu. Camera lấy nét vào một màu thì làm nhòe các màu khác. Khi khe nằm ở mặt phẳng tiêu của ống chuẩn trực, mọi màu đều nét ở vô cực.
+- Khe có độ rộng $w$ ở mặt phẳng tiêu của ống chuẩn trực có tiêu cự $f_\mathrm{c}$ vẽ ra các vạch rộng $\Delta\lambda_\mathrm{s} = (d\cos\theta_\mathrm{i}/m)(w/f_\mathrm{c})$. Góc nhìn của camera không làm thay đổi độ rộng này. Khi không có ống chuẩn trực, $L$ thay cho $f_\mathrm{c}$, và khe của A1 cho \qty{1.05}{nm}. Khe rộng \qty{0.1}{mm} đặt sau một mắt kính lão \qty{333}{mm}, với ánh sáng tới vuông góc, cho \qty{0.222}{nm}.
 - Camera đặt sát cách tử thấy một dải $D/\cos\theta_m$ của cách tử qua đồng tử của nó, nên $\mathcal{R} = mD/(d\cos\theta_m)$. Một điểm ảnh phủ $\delta\lambda_\mathrm{px} = (d\cos\theta_m/m)(p/f)$, và đỉnh của hai vạch phải cách nhau ít nhất hai điểm ảnh.
-- Điện thoại xoay về bậc một của đĩa DVD được chiếu vuông góc đọc \qty{0.1485}{nm} mỗi điểm ảnh gần hai vạch D. Hai vạch cách nhau 4,0 điểm ảnh, mỗi vạch rộng khoảng hai điểm ảnh, nên chúng hiện thành hai.
+- Điện thoại xoay về bậc một của đĩa DVD được chiếu vuông góc đọc \qty{0.1485}{nm} mỗi điểm ảnh gần hai vạch D. Hai vạch cách nhau 4,0 điểm ảnh, mỗi vạch rộng chưa tới hai điểm ảnh, nên chúng hiện thành hai.
 - Camera xoay một góc $\theta_\mathrm{c}$ có phép hiệu chuẩn $\lambda = (d\sin\theta_\mathrm{c})\cos\psi + (d\cos\theta_\mathrm{c})\sin\psi$, với $\tan\psi = (x - x_0)/f$. Phép khớp bình phương tối thiểu trên năm vạch thủy ngân tìm được hai hệ số, và từ đó tìm được $d$ và $\theta_\mathrm{c}$. Đường thẳng lệch khỏi các vạch tới \qty{2.3}{nm}.
 - Các vạch của đèn áp suất thấp rộng khoảng \qty{0.001}{nm}, nên vạch trên ảnh cho thấy dụng cụ. Chỉ tâm của vạch là thuộc về nguyên tử.
 - Hai vạch D đến từ hai mức 3p của natri, cách nhau \qty{2.13e-3}{eV}. Đèn natri áp suất cao làm chúng rộng ra thành một dải có khe tối ở giữa.
-- Máy quang phổ làm vạch tối nông đi nhưng giữ nguyên diện tích của nó, tức độ rộng tương đương. Với hai vạch D của Mặt Trời, độ rộng này là \qty{0.236}{nm} trong atlas. Qua máy quang phổ điện thoại, nó là \qty{0.233}{nm}, và D2 chỉ lõm xuống tới 0,72.
+- Máy quang phổ làm vạch tối nông đi nhưng giữ nguyên diện tích của nó, tức độ rộng tương đương. Với hai vạch D của Mặt Trời, độ rộng này là \qty{0.236}{nm} trong atlas. Qua máy quang phổ điện thoại, nó là \qty{0.233}{nm}, và D2 chỉ lõm xuống tới 0,71.
 - Cách tử đo bước sóng trong không khí quanh nó. Bước sóng trong chân không dài hơn $n_\mathrm{air}$ lần, khoảng $1{,}00028$ trong vùng nhìn thấy. H$\alpha$ nằm ở \qty{656.279}{nm} trong không khí và \qty{656.460}{nm} trong chân không.
-- Dụng cụ gồm ống dài \qty{297}{mm}, một khe giữa hai lưỡi dao cạo, một mảnh DVD trong suốt và một điện thoại xoay $50^\circ$. Chúng tách được hai vạch D. Trong bản ghi mẫu mô phỏng, phép khớp cho $d = \qty{736.1}{nm}$. Hai vạch D trong ánh sáng Mặt Trời cách nhau $\qty{0.53}{nm} \pm \qty{0.06}{nm}$.
+- Một máy quang phổ tự làm ở nhà tách được hai vạch D. Nó có một khe giữa hai lưỡi dao cạo, một mắt kính lão làm ống chuẩn trực và hai ống bìa A4 trượt trong nhau. Một mảnh DVD trong suốt và một điện thoại xoay $50^\circ$ làm nên phần còn lại. Trong bản ghi mẫu mô phỏng, phép khớp cho $d = \qty{736.2}{nm}$. Hai vạch D trong ánh sáng Mặt Trời cách nhau $\qty{0.61}{nm} \pm \qty{0.06}{nm}$.
 
 ## Kí hiệu
 
@@ -67,6 +68,7 @@ reviewed_by: ""
 | $X$ | khoảng cách từ lỗ tới một chấm sáng trên tấm bìa | @sec:grt-cd-dvd |
 | $w$ | độ rộng của khe | @sec:grt-spectrometer |
 | $f_\mathrm{c}$ | tiêu cự của ống chuẩn trực | @sec:grt-spectrometer |
+| $L'$ | khoảng cách mà chùm nhiễu xạ dường như đến từ đó | @sec:grt-spectrometer |
 | $\Delta\lambda_\mathrm{s}$ | khoảng bước sóng mà ảnh của khe phủ | @sec:grt-spectrometer |
 | $D$ | đường kính đồng tử của camera | @sec:grt-spectrometer |
 | $p$ | kích thước một điểm ảnh | @sec:grt-spectrometer |

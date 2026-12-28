@@ -100,7 +100,7 @@ The mercury in a fluorescent lamp is near \qty{310}{K}. A mercury atom has the m
 The spectrometer of the sample record of @sec:grt-dvd-lab looks at an unknown lamp. @fig:grt-exr-lamp shows its row of pixels. Use the coefficients of the fit, \qty{562.60}{nm} and \qty{474.77}{nm}, with $f = 3014$ and $x_0 = 2016$. (a) Find the wavelengths of the four lines. (b) Which gas is in the lamp? (c) One of the lines lies \qty{0.19}{nm} from its NIST value, more than the others. Which one, and why?
 
 ::: figure fig:grt-exr-lamp {fig=e3-12-exr-lamp width=0.9}
-A simulated row of the photo of an unknown lamp, through the spectrometer of the sample record. Four lines stand at the pixels 1351.3, 1651.7, 2180.1 and 2841.3.
+A simulated row of the photo of an unknown lamp, through the spectrometer of the sample record. Four lines stand at the pixels 1351.1, 1651.9, 2180.0 and 2841.2.
 :::
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/12-gratings/solutions.md
-source_hash: "1b1e2305"
+source_hash: "6cd5c7e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,23 +38,23 @@ reviewed_by: ""
 :::
 
 ::: answer chk:grt-spectrometer
-1. Theo @eq:grt-slit-width với $\cos\theta_\mathrm{i} = 1$ và $m = 1$, độ rộng là $\qty{740}{nm} \times 0{,}2/200 = \qty{0.74}{nm}$.
+1. Theo @eq:grt-slit-width với $\cos\theta_\mathrm{i} = 1$, $m = 1$ và $f_\mathrm{c} = \qty{200}{mm}$, độ rộng là $\qty{740}{nm} \times 0{,}2/200 = \qty{0.74}{nm}$.
 2. Một thay đổi của góc tới biến thành một thay đổi của góc ra. Độ tán sắc lại quy độ thay đổi ấy về nanômét. Thừa số $\cos\theta_m$ triệt tiêu giữa hai bước, nên độ rộng tính bằng nanômét không phụ thuộc vào $\theta_m$. Các điểm ảnh đi theo góc ra, và góc ra thì phụ thuộc vào nó.
 3. Đồng tử có $D = \qty{4.0}{mm}/2{,}2 = \qty{1.82}{mm}$. Nó thấy một dải $W = D/\cos 52{,}8^\circ = \qty{3.01}{mm}$ của đĩa DVD, chứa $\qty{3.01}{mm}/\qty{740}{nm} = 4060$ vạch.
 4. @eq:grt-calibration có hai hệ số chưa biết, $d\sin\theta_\mathrm{c}$ và $d\cos\theta_\mathrm{c}$, nên cần ít nhất hai phương trình. Năm vạch cho số phương trình nhiều hơn số ẩn là ba. Chúng lấy trung bình sai số của các số đọc, và phần dư của chúng cho thấy mô hình đúng tới đâu.
 :::
 
 ::: answer chk:grt-lines
-1. Mỗi vạch trên ảnh là ảnh của khe, bị đồng tử làm nhòe và bị các điểm ảnh cắt thành từng ô. Gộp lại, các độ rộng này vào khoảng \qty{0.25}{nm}, lớn hơn rất nhiều so với độ rộng thật của vạch. Nên ảnh cho thấy máy quang phổ, không phải vạch.
-2. Hai vạch cách nhau $588{,}995 - 587{,}562 = \qty{1.43}{nm}$. Các vạch rộng \qty{1}{nm} cho thấy chúng là hai khi cả hai cùng có mặt, dù hai ảnh gần như chạm nhau. Một vạch đơn lẻ, đọc chính xác tới khoảng \qty{0.4}{nm} như ở A1, vẫn gần một trong hai giá trị hơn. Các vạch rộng \qty{0.25}{nm} tách chúng ra sáu lần độ rộng.
+1. Mỗi vạch trên ảnh là ảnh của khe, bị đồng tử làm nhòe và bị các điểm ảnh cắt thành từng ô. Gộp lại, các độ rộng này vào khoảng \qty{0.24}{nm}, lớn hơn rất nhiều so với độ rộng thật của vạch. Nên ảnh cho thấy máy quang phổ, không phải vạch.
+2. Hai vạch cách nhau $588{,}995 - 587{,}562 = \qty{1.43}{nm}$. Các vạch rộng \qty{1}{nm} cho thấy chúng là hai khi cả hai cùng có mặt, với một chỗ lõm xuống khoảng một nửa ở giữa. Một vạch đơn lẻ, đọc chính xác tới khoảng \qty{0.4}{nm} như ở A1, vẫn gần một trong hai giá trị hơn. Các vạch rộng \qty{0.25}{nm} tách chúng ra sáu lần độ rộng.
 3. Áp suất làm hai vạch D rộng ra nhiều nanômét, nên chúng nhập thành một dải. Natri lạnh hơn ở gần thành đèn hấp thụ phần giữa của dải đó.
 4. Diện tích của chỗ lõm, tức độ rộng tương đương của nó. Máy quang phổ làm trơn chỗ lõm bằng một dạng có diện tích bằng 1. Phép làm trơn trải phần ánh sáng bị thiếu ra nhưng giữ nguyên tổng của nó.
 :::
 
 ::: answer chk:grt-dvd-lab
 1. Với ánh sáng tới vuông góc, bậc một của đĩa DVD ra trong khoảng từ $32{,}7^\circ$ tới $71{,}1^\circ$. Nên điện thoại phải xoay đi để bắt nó. Bậc ra dưới góc lớn cho độ tán sắc lớn, $1/(d\cos\theta)$, và hai vạch D cách nhau 4 điểm ảnh. A1 thì nghiêng ánh sáng tới $45^\circ$, để bậc ra gần pháp tuyến, nơi độ tán sắc nhỏ hơn.
-2. Ở đây $\tan\psi = (1564{,}7 - 2016)/3014$, nên $\psi = -8{,}52^\circ$. Khi đó $\lambda = 562{,}59\cos\psi + 474{,}75\sin\psi = \qty{486.08}{nm}$. Đó là H$\beta$, vạch F của Fraunhofer, ở \qty{486.135}{nm} [@kramida2026].
-3. Không. Theo @eq:grt-slit-width, các vạch rộng thành $\qty{740}{nm} \times 0{,}3/297 = \qty{0.75}{nm}$, lớn hơn khoảng cách \qty{0.597}{nm} giữa chúng. Hai ảnh chồng lên nhau và nhập thành một vạch.
+2. Ở đây $\tan\psi = (1564{,}9 - 2016)/3014$, nên $\psi = -8{,}512^\circ$. Khi đó $\lambda = 562{,}60\cos\psi + 474{,}77\sin\psi = \qty{486.13}{nm}$. Đó là H$\beta$, vạch F của Fraunhofer, ở \qty{486.135}{nm} [@kramida2026].
+3. Không. Theo @eq:grt-slit-width, các vạch rộng thành $\qty{740}{nm} \times 0{,}3/333 = \qty{0.67}{nm}$, lớn hơn khoảng cách \qty{0.597}{nm} giữa chúng. Hai ảnh chồng lên nhau và nhập thành một vạch.
 :::
 
 ## Phương trình cách tử
@@ -268,23 +268,23 @@ Cộng theo căn bậc hai của tổng bình phương, chúng cho 0,92 phần t
 
 (b) Theo @eq:grt-pixel, $\delta\lambda_\mathrm{px} = \qty{1000}{nm} \times 0{,}8079/3014 = \qty{0.268}{nm}$. Hai vạch D cách nhau $0{,}597/0{,}268 = 2{,}2$ điểm ảnh.
 
-(c) Theo @eq:grt-slit-width, khe cho $\qty{1000}{nm} \times 0{,}1/297 = \qty{0.34}{nm}$, tức 1,3 điểm ảnh. Đồng tử cho \qty{0.20}{nm}, chưa tới một điểm ảnh. Giới hạn tệ nhất là các điểm ảnh. Hai vạch cách nhau 2,2 điểm ảnh, mỗi vạch rộng ít nhất hai điểm ảnh, chỉ vừa đủ cho thấy một chỗ lõm.
+(c) Theo @eq:grt-slit-width, khe cho $\qty{1000}{nm} \times 0{,}1/333 = \qty{0.30}{nm}$, tức 1,1 điểm ảnh. Đồng tử cho \qty{0.20}{nm}, chưa tới một điểm ảnh. Giới hạn tệ nhất là các điểm ảnh. Hai vạch cách nhau 2,2 điểm ảnh, mỗi vạch rộng ít nhất hai điểm ảnh, chỉ vừa đủ cho thấy một chỗ lõm.
 
 (d) Đĩa DVD. Các rãnh ghi sít nhau hơn của nó đưa hai vạch D tới $52{,}8^\circ$, nơi chúng cách nhau 4,0 điểm ảnh (@ex:grt-phone-dispersion). Cách tử thưa hơn trải các màu ra ít hơn.
 :::
 
 ::: answer exr:grt-two-lines
-(a) \qty{562.57}{nm} và \qty{474.45}{nm}, nên $d = \qty{735.9}{nm}$ và $\theta_\mathrm{c} = 49{,}86^\circ$. (b) \qty{589.00}{nm} và \qty{589.52}{nm}. (c) \qty{404.78}{nm}, cao hơn \qty{0.12}{nm}, và \qty{579.08}{nm}, cao hơn \qty{0.01}{nm}.
+(a) \qty{562.62}{nm} và \qty{474.75}{nm}, nên $d = \qty{736.2}{nm}$ và $\theta_\mathrm{c} = 49{,}84^\circ$. (b) \qty{589.04}{nm} và \qty{589.66}{nm}. (c) \qty{404.70}{nm}, cao hơn \qty{0.05}{nm}, và \qty{579.08}{nm}, cao hơn \qty{0.01}{nm}.
 :::
 
 ::: solution exr:grt-two-lines
-(a) Từ $\tan\psi = (x - 2016)/3014$, vạch lam có $\psi_1 = -13{,}542^\circ$, với $\cos\psi_1 = 0{,}972197$ và $\sin\psi_1 = -0{,}234165$. Vạch lục có $\psi_2 = -1{,}953^\circ$, với $\cos\psi_2 = 0{,}999419$ và $\sin\psi_2 = -0{,}034086$. Đặt $a = d\sin\theta_\mathrm{c}$ và $b = d\cos\theta_\mathrm{c}$. @eq:grt-calibration cho hai phương trình:
-$$ 0.972197\,a - 0.234165\,b = \qty{435.8335}{nm} , \qquad 0.999419\,a - 0.034086\,b = \qty{546.0750}{nm} . $$
-Giải hệ này được $a = \qty{562.57}{nm}$ và $b = \qty{474.45}{nm}$. Khi đó $d = \sqrt{a^2 + b^2} = \qty{735.9}{nm}$ và $\tan\theta_\mathrm{c} = a/b$, nên $\theta_\mathrm{c} = 49{,}86^\circ$.
+(a) Từ $\tan\psi = (x - 2016)/3014$, vạch lam có $\psi_1 = -13{,}540^\circ$, với $\cos\psi_1 = 0{,}972208$ và $\sin\psi_1 = -0{,}234117$. Vạch lục có $\psi_2 = -1{,}957^\circ$, với $\cos\psi_2 = 0{,}999417$ và $\sin\psi_2 = -0{,}034154$. Đặt $a = d\sin\theta_\mathrm{c}$ và $b = d\cos\theta_\mathrm{c}$. @eq:grt-calibration cho hai phương trình:
+$$ 0.972208\,a - 0.234117\,b = \qty{435.8335}{nm} , \qquad 0.999417\,a - 0.034154\,b = \qty{546.0750}{nm} . $$
+Giải hệ này được $a = \qty{562.62}{nm}$ và $b = \qty{474.75}{nm}$. Khi đó $d = \sqrt{a^2 + b^2} = \qty{736.2}{nm}$ và $\tan\theta_\mathrm{c} = a/b$, nên $\theta_\mathrm{c} = 49{,}84^\circ$.
 
-(b) Các bước tương tự cho các điểm ảnh 2190,1 và 2193,7 cho \qty{589.00}{nm} và \qty{589.52}{nm}.
+(b) Các bước tương tự cho các điểm ảnh 2190,0 và 2194,2 cho \qty{589.04}{nm} và \qty{589.66}{nm}.
 
-(c) Vạch tím đọc được \qty{404.78}{nm}, cao hơn \qty{404.66}{nm} là \qty{0.12}{nm}. Vạch vàng đọc được \qty{579.08}{nm}, cao hơn \qty{579.07}{nm} là \qty{0.01}{nm}. Hai vạch xác định đúng hai hệ số, nên không để lại phần dư nào và không cho cách kiểm tra phép khớp. Năm vạch cho số phương trình nhiều hơn số ẩn là ba. Phần dư của chúng đo mức độ đúng của mô hình và các số đọc, tức là $s$. Chúng cũng lấy trung bình sai số của các số đọc.
+(c) Vạch tím đọc được \qty{404.70}{nm}, cao hơn \qty{404.66}{nm} là \qty{0.05}{nm}. Vạch vàng đọc được \qty{579.08}{nm}, cao hơn \qty{579.07}{nm} là \qty{0.01}{nm}. Hai vạch xác định đúng hai hệ số, nên không để lại phần dư nào và không cho cách kiểm tra phép khớp. Năm vạch cho số phương trình nhiều hơn số ẩn là ba. Phần dư của chúng đo mức độ đúng của mô hình và các số đọc, tức là $s$. Chúng cũng lấy trung bình sai số của các số đọc.
 :::
 
 ::: answer exr:grt-step-pixel
@@ -302,7 +302,7 @@ Giải hệ này được $a = \qty{562.57}{nm}$ và $b = \qty{474.45}{nm}$. Khi
 ## Đọc các vạch
 
 ::: answer exr:grt-doppler-hg
-(a) \qty{113}{m/s}. (b) \qty{2.1e-4}{nm}. (c) Khoảng 1200 lần.
+(a) \qty{113}{m/s}. (b) \qty{2.1e-4}{nm}. (c) Khoảng 1100 lần.
 :::
 
 ::: solution exr:grt-doppler-hg
@@ -310,19 +310,19 @@ Giải hệ này được $a = \qty{562.57}{nm}$ và $b = \qty{474.45}{nm}$. Khi
 
 (b) Độ dịch bằng một phần $v/c = 113/(3{,}00 \times 10^8) = 3{,}8 \times 10^{-7}$ của bước sóng, tức $\qty{546.075}{nm} \times 3{,}8 \times 10^{-7} = \qty{2.1e-4}{nm}$.
 
-(c) $\qty{0.25}{nm}/\qty{2.1e-4}{nm} = 1200$. Vậy vạch trên ảnh chỉ cho thấy máy quang phổ, như @sec:grt-lines đã nói.
+(c) $\qty{0.24}{nm}/\qty{2.1e-4}{nm} = 1100$, lấy hai chữ số có nghĩa. Vậy vạch trên ảnh chỉ cho thấy máy quang phổ, như @sec:grt-lines đã nói.
 :::
 
 ::: answer exr:grt-unknown-lamp
-(a) \qty{447.15}{nm}, \qty{501.56}{nm}, \qty{587.56}{nm} và \qty{667.99}{nm}. (b) Heli. (c) Vạch đỏ, nằm xa ngoài vạch thủy ngân cuối cùng.
+(a) \qty{447.11}{nm}, \qty{501.60}{nm}, \qty{587.56}{nm} và \qty{668.00}{nm}. (b) Heli. (c) Vạch đỏ, nằm xa ngoài vạch thủy ngân cuối cùng.
 :::
 
 ::: solution exr:grt-unknown-lamp
-(a) Với điểm ảnh 1351,3, $\tan\psi = (1351{,}3 - 2016)/3014$, nên $\psi = -12{,}437^\circ$. @eq:grt-calibration cho $\lambda = 562{,}59 \cos\psi + 474{,}75 \sin\psi = \qty{447.15}{nm}$. Các bước tương tự cho \qty{501.56}{nm}, \qty{587.56}{nm} và \qty{667.99}{nm} với ba điểm ảnh còn lại.
+(a) Với điểm ảnh 1351,1, $\tan\psi = (1351{,}1 - 2016)/3014$, nên $\psi = -12{,}440^\circ$. @eq:grt-calibration cho $\lambda = 562{,}60 \cos\psi + 474{,}77 \sin\psi = \qty{447.11}{nm}$. Các bước tương tự cho \qty{501.60}{nm}, \qty{587.56}{nm} và \qty{668.00}{nm} với ba điểm ảnh còn lại.
 
 (b) NIST liệt kê các vạch heli ở \qty{447.148}{nm}, \qty{501.568}{nm}, \qty{587.562}{nm} và \qty{667.815}{nm} [@kramida2026]. Cả bốn đều khớp. Vạch vàng không phải D2 của natri: nó thấp hơn vạch đó \qty{1.43}{nm}, cách khoảng mười điểm ảnh.
 
-(c) Vạch đỏ đọc cao hơn \qty{0.17}{nm}. Nó nằm xa ngoài vạch thủy ngân cuối cùng ở \qty{579.07}{nm}, nên ở đó phép khớp là một phép ngoại suy. Bản ghi mẫu có một độ nghiêng nhỏ của ánh sáng và một độ dời của trục. Phép khớp chỉ hấp thụ chúng ở gần các vạch của chính nó (@sec:grt-spectrometer).
+(c) Vạch đỏ đọc cao hơn \qty{0.19}{nm}. Nó nằm xa ngoài vạch thủy ngân cuối cùng ở \qty{579.07}{nm}, nên ở đó phép khớp là một phép ngoại suy. Bản ghi mẫu có một độ nghiêng nhỏ của ánh sáng và một độ dời của trục. Phép khớp chỉ hấp thụ chúng ở gần các vạch của chính nó (@sec:grt-spectrometer).
 :::
 
 ::: answer exr:grt-equivalent-width
@@ -352,15 +352,15 @@ Giải hệ này được $a = \qty{562.57}{nm}$ và $b = \qty{474.45}{nm}$. Khi
 ## Máy quang phổ bằng đĩa DVD
 
 ::: answer exr:grt-wedge
-(a) Ở trên, \qty{0.20}{nm}, tức 1,4 điểm ảnh. Ở dưới, \qty{0.35}{nm}, tức 2,4 điểm ảnh. (b) \qty{0.24}{mm}. (c) Ở trên.
+(a) Ở trên, \qty{0.18}{nm}, tức 1,2 điểm ảnh. Ở dưới, \qty{0.31}{nm}, tức 2,1 điểm ảnh. (b) \qty{0.27}{mm}. (c) Ở trên.
 :::
 
 ::: solution exr:grt-wedge
-(a) Theo @eq:grt-slit-width với $\cos\theta_\mathrm{i} = 1$, phía trên cho $\qty{740}{nm} \times 0{,}08/297 = \qty{0.20}{nm}$, tức $0{,}20/0{,}146 = 1{,}4$ điểm ảnh. Phía dưới cho \qty{0.35}{nm}, tức 2,4 điểm ảnh.
+(a) Theo @eq:grt-slit-width với $\cos\theta_\mathrm{i} = 1$, phía trên cho $\qty{740}{nm} \times 0{,}08/333 = \qty{0.178}{nm}$, tức $0{,}178/0{,}146 = 1{,}2$ điểm ảnh. Phía dưới cho \qty{0.311}{nm}, tức 2,1 điểm ảnh.
 
-(b) Ảnh rộng \qty{0.597}{nm} khi $w = \qty{0.597}{nm} \times \qty{297}{mm}/\qty{740}{nm} = \qty{0.24}{mm}$.
+(b) Ảnh rộng \qty{0.597}{nm} khi $w = \qty{0.597}{nm} \times \qty{333}{mm}/\qty{740}{nm} = \qty{0.27}{mm}$.
 
-(c) Ở phía trên, nơi khe hẹp nhất và các vạch hẹp nhất, nên chỗ lõm giữa hai vạch D sâu nhất. Khe hình nêm còn làm mỗi vạch nghiêng đi một chút, nếu một mép khe thẳng dọc theo các hàng còn mép kia xiên. Khi đó tâm của một vạch dịch từ hàng này sang hàng khác. Phép hiệu chuẩn đọc trên một hàng chỉ đúng trên hàng đó.
+(c) Ở phía trên, nơi khe hẹp nhất và các vạch hẹp nhất, nên chỗ lõm giữa hai vạch D sâu nhất. Khe hình nêm còn làm mỗi vạch nghiêng đi một chút, nếu một mép khe vuông góc với các hàng còn mép kia xiên. Khi đó tâm của một vạch dịch từ hàng này sang hàng khác. Phép hiệu chuẩn đọc trên một hàng chỉ đúng trên hàng đó.
 :::
 
 ::: answer exr:grt-dvd-littrow
@@ -374,7 +374,7 @@ Giải hệ này được $a = \qty{562.57}{nm}$ và $b = \qty{474.45}{nm}$. Khi
 
 (c) Theo @eq:grt-dispersion, $\mathrm{d}\theta/\mathrm{d}\lambda = 2/(\qty{740}{nm} \times 0{,}6048) = \qty{4.47e-3}{rad/nm}$, gấp đôi giá trị ở bậc một khi chiếu vuông góc. Một điểm ảnh chắn $1/3014$ rad, nên nó phủ $1/(3014 \times \qty{4.47e-3}{rad/nm}) = \qty{0.074}{nm}$. Hai vạch D cách nhau $0{,}597/0{,}074 = 8{,}0$ điểm ảnh.
 
-(d) Ở đây $\theta_\mathrm{i} = \theta_\mathrm{L}$ và $m = 2$. @eq:grt-slit-width cho $\qty{740}{nm} \times 0{,}6048 \times 0{,}1/(2 \times 297) = \qty{0.075}{nm}$. Con số này bằng một phần ba độ rộng ở bậc một khi chiếu vuông góc. Cả góc xiên lẫn bậc đều có lợi.
+(d) Ở đây $\theta_\mathrm{i} = \theta_\mathrm{L}$, và hai vạch D rời đi dưới cùng góc đó. Vậy $\cos\theta_m = \cos\theta_\mathrm{i}$, và theo @eq:grt-virtual-source chúng dường như đến từ chính khe, $L' = L$. Camera lấy nét vào khe sẽ vẽ chúng sắc nét mà không cần ống chuẩn trực. Với $m = 2$ và $L$ thay cho $f_\mathrm{c}$, @eq:grt-slit-width cho $\qty{740}{nm} \times 0{,}6048 \times 0{,}1/(2 \times 297) = \qty{0.075}{nm}$. Con số này bằng một phần ba độ rộng ở bậc một khi chiếu vuông góc. Cả góc xiên lẫn bậc đều có lợi.
 
 (e) Các góc chỉ phụ thuộc vào $m\lambda$, nên bậc một của $2 \times \qty{589.29}{nm} = \qty{1179}{nm}$ quay về cùng góc đó. Ánh sáng này là hồng ngoại. Camera điện thoại ghi được rất ít ánh sáng dài hơn khoảng \qty{700}{nm}, nên nó không làm hỏng bức ảnh (@sec:grt-resolving).
 :::
