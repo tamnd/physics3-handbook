@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="69.01pt" viewBox="0 0 301.77 69.01">
 <!-- figure f4-11-predict from figs/F4/f4-11-predict.py, function predict; fig:grn-predict -->
-<metadata id="m3-figure">{"name": "f4-11-predict", "source": "figs/F4/f4-11-predict.py", "function": "predict", "labels": ["fig:grn-predict"], "sha256": "2038fb5cd8555919de697b68e32381299fd525cba24aaa8915ad61955efec1c4", "sidecar": "a204f87ff27906675c0a13960d27c6ab434b73837c592f8b0d015603245971ca", "alt": "Two copies of a cord stretched between two posts, with the point A a quarter of the way along and the point B at the middle. (a) A bag hangs at A, and a question mark asks how far the cord is down at B. (b) The bag hangs at B, and the question mark asks how far the cord is down at A."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-predict", "source": "figs/F4/f4-11-predict.py", "function": "predict", "labels": ["fig:grn-predict"], "sha256": "1a701ebc6508102209ce9594eab51f688f4c3fdd45015a56933e2f523e1edb52", "sidecar": "a204f87ff27906675c0a13960d27c6ab434b73837c592f8b0d015603245971ca", "alt": "Two copies of a cord stretched between two posts, with the point A a quarter of the way along and the point B at the middle. (a) A bag hangs at A, and a question mark asks how far the cord is down at B. (b) The bag hangs at B, and the question mark asks how far the cord is down at A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
