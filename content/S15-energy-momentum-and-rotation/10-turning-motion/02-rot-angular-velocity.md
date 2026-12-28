@@ -6,13 +6,13 @@ A record turns on its player at a steady rate. A speck of dust near the edge rac
 
 ## How fast a body turns
 
-Draw a line on the disc from the axis to the edge, and watch it sweep through an angle as the disc turns. @sec:rot-angle measured this angle $\theta$ in radians, with @eq:rot-radian. In a time $\Delta t$ the line turns through an angle $\Delta\theta$. The **angular velocity** $\omega$, the Greek letter omega, is the angle turned divided by the time taken [@urone2022, Section 6.1]:
+Draw a line on the disc from the axis to the edge, and watch it sweep through an angle as the disc turns. @sec:rot-angle measured this angle $\theta$ in radians, with @eq:rot-radian. In a time $\Delta t$ the line turns through an angular displacement $\Delta\theta$. The **angular velocity** $\omega$, the Greek letter omega, is the angular displacement divided by the time [@urone2022, Section 6.1]:
 $$ \omega = \frac{\Delta\theta}{\Delta t} . $$ {#eq:rot-omega}
 Its unit is the radian per second, rad/s. A radian is a ratio of two lengths, so rad/s equals 1/s, but we keep the "rad" to show that an angle turned. A door that swings through \qty{1.2}{rad} in \qty{2.0}{s} has an average angular velocity of \qty{0.60}{rad/s}.
 
 Compare the average velocity of @sec:vel-average, a distance along a line divided by a time. Here an angle takes the place of the distance. Over a short time, @eq:rot-omega gives the angular velocity at an instant, as @sec:vel-instantaneous did for velocity.
 
-Every line drawn on a rigid disc turns through the same angle in the same time. So the whole disc has one angular velocity, and that is the number we wanted. Like a torque in @sec:trq-turning-effect, an angular velocity has a sign. Seen from a stated side, a counterclockwise turn is positive and a clockwise turn is negative. The size of $\omega$, with no sign, is the angular speed.
+Every line drawn on a rigid disc turns through the same angle in the same time. So the whole disc has one angular velocity, and that is the number we wanted. An angular velocity takes the sign of its angular displacement, with the rule of @sec:rot-angle. Seen from a stated side, a counterclockwise turn is positive and a clockwise turn is negative. The size of $\omega$, with no sign, is the angular speed.
 
 ## Turns per minute, period and frequency
 
@@ -30,9 +30,9 @@ A clock from 12:00 to 12:15. In the same time the minute hand turns through $\pi
 
 Go back to the disc, which turns through an angle $\Delta\theta$ in a time $\Delta t$. A point at a distance $r$ from the axis moves along an arc of length $s = r\,\Delta\theta$, by @eq:rot-arc. Its speed is the arc divided by the time, $r\,\Delta\theta/\Delta t$, so
 $$ v = \omega r , $$ {#eq:rot-speed}
-with $\omega$ here the angular speed, in rad/s, and $v$ in m/s. A point twice as far from the axis moves twice as fast. Its velocity points along the tangent to its circle, at right angles to the radius, @fig:rot-disc. This velocity keeps its size on a steady disc, but its direction changes all the time. So the point still accelerates, toward the centre, and S17 treats that acceleration.
+with $\omega$ here the angular speed, in rad/s, and $v$ in m/s. A point twice as far from the axis moves twice as fast. This answers the question of @fig:rot-predict: points A and B share one angular velocity, but B on the rim moves faster. Its velocity points along the tangent to its circle, at right angles to the radius, @fig:rot-disc. This velocity keeps its size on a steady disc, but its direction changes all the time. So the point still accelerates, toward the centre, and S17 treats that acceleration.
 
-::: example ex:rot-record (A record at 33⅓ rpm)
+::: example ex:rot-record (A record on its player)
 A record of radius \qty{12}{cm} turns at $33\frac13$ rpm, clockwise seen from above. Find its angular velocity and the speed of a point on its edge.
 
 Inputs: $33\frac13$ turns in \qty{60}{s}; $r = \qty{0.12}{m}$.

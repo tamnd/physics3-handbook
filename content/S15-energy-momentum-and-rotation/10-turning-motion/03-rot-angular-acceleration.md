@@ -21,11 +21,11 @@ $$ \omega = \omega_0 + \alpha t \qquad (v = v_0 + at) , $$ {#eq:rot-omega-t}
 $$ \Delta\theta = \frac{1}{2}(\omega_0 + \omega)\,t \qquad \left(\Delta x = \frac{1}{2}(v_0 + v)\,t\right) , $$ {#eq:rot-theta-mean}
 $$ \Delta\theta = \omega_0 t + \frac{1}{2}\alpha t^2 \qquad \left(\Delta x = v_0 t + \frac{1}{2}at^2\right) , $$ {#eq:rot-theta-t}
 $$ \omega^2 = \omega_0^2 + 2\alpha\,\Delta\theta \qquad (v^2 = v_0^2 + 2a\,\Delta x) . $$ {#eq:rot-omega2}
-The partners are @eq:acc-v, @eq:acc-x-mean, @eq:acc-x and @eq:acc-v2. Here $\omega_0$ is the angular velocity at the start, and $\omega$ is the angular velocity after the time $t$. The rule for the choice stays the same: use the equation that leaves out the quantity you neither know nor need. A turn has one thing that a line lacks: the body comes round again and again. The equations still hold, because an angle in radians can grow without end. Divide the angle by $2\pi$ to count the turns.
+The partners are @eq:acc-v, @eq:acc-x-mean, @eq:acc-x and @eq:acc-v2. Here $\omega_0$ is the angular velocity at the start, and $\omega$ is the angular velocity after the time $t$. The rule for the choice stays the same: use the equation that leaves out the quantity you neither know nor need. A turn has one thing that a line lacks: the body comes round again and again. The equations still hold, because an angular displacement keeps growing past one turn, as in @sec:rot-angle. Divide it by $2\pi$ to count the turns.
 
 | motion on a line | turn about a fixed axis |
 | --- | --- |
-| displacement $\Delta x$, in m | angle turned $\Delta\theta$, in rad |
+| displacement $\Delta x$, in m | angular displacement $\Delta\theta$, in rad |
 | velocity $v$, in m/s | angular velocity $\omega$, in rad/s |
 | acceleration $a$, in m/s² | angular acceleration $\alpha$, in rad/s² |
 | time $t$, in s | time $t$, in s |
