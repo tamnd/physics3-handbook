@@ -62,6 +62,10 @@ title: Solutions
 (a) Each of the $N$ films stands at $90°/N$ to the one before. It passes $0.8\cos^2(90°/N)$, and there are $N$ of them. (b) For $N = 4$ the angle is $22.5°$, and $(0.8 \times 0.8536)^4 = 0.6828^4 = 0.217$. (c) Ideal films give $0.8536^4 = 0.531$. The ratio is $1/0.8^4 = 2.44$. (d) The loss at the angles gets smaller with each new film. The loss in the material does not: each film costs 20 %, and $0.8^N$ goes to zero. Polarizers made of crystals lose far less, and with them a long row works well.
 :::
 
+::: hint exr:brk-best-row
+For (a) use $2\cos x\cos y = \cos(x + y) + \cos(x - y)$. For (c) use $\cos\varepsilon \approx 1 - \frac12\varepsilon^2$.
+:::
+
 ::: answer exr:brk-best-row
 (b) All steps are equal. (d) About 250.
 :::
@@ -140,6 +144,10 @@ title: Solutions
 (a) The squares give $\frac33$, $\frac22$ and $\frac66$. The brackets are, without the roots, $1 + 0 - 1 = 0$, $1 - 2 + 1 = 0$ and $1 + 0 - 1 = 0$. (b) The bracket of each state with $(1, 0, 0)$ is its first entry. (c) $\frac13 + \frac12 + \frac16 = 1$. (d) The squares of its entries. (e) Look at the signs from left to right. The first state never changes its sign, the second one changes it once, and the third one twice. So they have 0, 1 and 2 nodes, as the states $n = 1$, 2 and 3 of a box do. But a list with three entries is only a rough picture of a wave.
 :::
 
+::: hint exr:brk-unknown
+Compute the three probabilities for a general $\delta$ first. The film at $45°$ gives $\frac12 + ab\cos\delta$.
+:::
+
 ::: answer exr:brk-unknown
 (a) $a = 0.6$ and $b = 0.8$. (b) $\cos\delta = 0$, so $\delta$ is $90°$ or $-90°$. (c) $90°$. (d) No. (e) Three.
 :::
@@ -196,6 +204,10 @@ This is the first column. The table is Hermitian and real, so 0.650 stands at th
 
 ::: solution exr:brk-not-hermitian
 (a) $\lambda^2 - 2 \times \frac12 = 0$. (b) For $\lambda = 1$ the first line says $2b = a$, and for $\lambda = -1$ it says $2b = -a$. (c) The bracket of the two states is $(4 - 1)/5 = 0.6$. So a photon that gives $+1$ for sure would also give $-1$ with the probability 0.36. The chances add up to 1.36, and this is nonsense. Real eigenvalues are not enough. The states must be orthogonal too. (d) The matrix makes $(2i, \frac12)/\sqrt2$ of the column $(1, i)/\sqrt2$. The row $(1, -i)/\sqrt2$ then gives $\frac12\bigl(2i - \frac12i\bigr) = 0.75i$. No meter shows an imaginary number.
+:::
+
+::: hint exr:brk-momentum
+In (a) start from $\int\phi^*\,\psi'\,\mathrm{d}x$ and move the derivative. Then compare with the star of $\int\psi^*\,\phi'\,\mathrm{d}x$.
 :::
 
 ::: answer exr:brk-momentum

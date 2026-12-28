@@ -16,7 +16,11 @@ A quantity with two values. (a) A calcite crystal sends each photon to one of tw
 
 Let the mark stand at $0°$. A photon in the state $a\,\lvert\mathrm{H}\rangle + b\,\lvert\mathrm{V}\rangle$ gives $+1$ with the probability $|a|^2$ and $-1$ with $|b|^2$. So the mean of many results is
 $$ \langle A\rangle = (+1)\,|a|^2 + (-1)\,|b|^2 . $$ {#eq:brk-two-values}
-For a photon with the direction $\alpha$ this is $\cos^2\alpha - \sin^2\alpha = \cos 2\alpha$.
+For a photon with the direction $\alpha$ this is $\cos^2\alpha - \sin^2\alpha = \cos 2\alpha$, the curve in @fig:brk-mean.
+
+::: figure fig:brk-mean {fig=q2-05-mean width=0.85}
+The mean value of the crystal at $0°$ for photons with the direction $\alpha$. The curve is $\cos 2\alpha$. Each dot is the mean of 100 results that are $+1$ or $-1$, simulated. The scatter is smallest where the result is sure.
+:::
 
 ## The numbers move into a table
 
@@ -51,10 +55,6 @@ In the same way $\hat{A}\,\lvert\mathrm{V}\rangle = \sin\theta\,\lvert\theta\ran
 So the matrix of the turned crystal is
 $$ \begin{pmatrix} \cos 2\theta & \sin 2\theta \\ \sin 2\theta & -\cos 2\theta \end{pmatrix} . $$ {#eq:brk-crystal}
 Test it with a photon in the state $\lvert\mathrm{H}\rangle$. @eq:brk-mean picks the entry at the upper left, $\cos 2\theta$. And this is right, because the angle between the photon and the mark is $\theta$.
-
-::: figure fig:brk-mean {fig=q2-05-mean width=0.85}
-The mean value of the crystal at $0°$ for photons with the direction $\alpha$. The curve is $\cos 2\alpha$. Each dot is the mean of 100 results that are $+1$ or $-1$, simulated. The scatter is smallest where the result is sure.
-:::
 
 ## The values inside a matrix
 

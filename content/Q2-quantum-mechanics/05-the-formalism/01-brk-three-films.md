@@ -14,11 +14,11 @@ First the photons pass a film that stands at $0°$. This one prepares them: behi
 
 You hear half as many clicks. Each click is as strong as before. And the light behind the film has the same colour, so each photon still has the energy $hf$. No one has ever found half a photon. In 1986 a group in Paris sent single photons onto a mirror that lets half of the light through. The two detectors behind it clicked together far less often than any divided light would allow [@grangier1986]. So a photon passes the film as a whole, or it is stopped as a whole.
 
+And which photons pass? @fig:brk-clicks shows such a list. It has no pattern. Yet all these photons were prepared in the same way. Put the second film at $0°$, and all of them pass. Put it at $90°$, and none does. Only between the two does chance come in. Nobody knows a property that the lucky photons have and the others lack. Volume Q5 asks if there could be a hidden one.
+
 ::: figure fig:brk-clicks {fig=q2-05-clicks width=1}
 Forty photons with the same direction, sent one after the other to a film. A filled dot is a photon that passes, a ring is one that is stopped. The film stands at (a) $0°$, (b) $30°$, (c) $45°$, (d) $70°$ and (e) $90°$ to the direction of the photons. The numbers at the right count the filled dots. The list is simulated with the rule of @eq:brk-pass.
 :::
-
-And which photons pass? @fig:brk-clicks shows such a list. It has no pattern. Yet all these photons were prepared in the same way. Put the second film at $0°$, and all of them pass. Put it at $90°$, and none does. Only between the two does chance come in. Nobody knows a property that the lucky photons have and the others lack. Volume Q5 asks if there could be a hidden one.
 
 So for one photon Malus's law becomes a statement about chance. The probability to pass is
 $$ P = \cos^2\theta . $$ {#eq:brk-pass}
@@ -38,11 +38,11 @@ The square in $\cos^2\theta$ looks familiar. By the Born rule a probability is t
 $$ \cos\theta \quad\text{(it passes)} , \qquad \sin\theta \quad\text{(it is stopped)} . $$ {#eq:brk-two}
 The two squares add up to 1, as they must. One of the two things happens.
 
+@fig:brk-one-photon (a) draws this. The photon is an arrow of length 1. Its shadow on the axis of the film is the amplitude to pass. Its shadow on the direction across is the amplitude to be stopped. The picture is that of the field in E1, but the meaning is new. The field was split, and one part of it went on. The arrow of the photon is not a thing that is cut in two. It is a list of chances, one list for every way to turn the film.
+
 ::: figure fig:brk-one-photon {fig=q2-05-one-photon width=1}
 The arrow of one photon. (a) Its length is 1, and the film stands at the angle $\theta$ to it. The shadow of the arrow on the axis of the film is the amplitude to pass, and the rest is the amplitude to be stopped. (b) Behind the film the photon has a new arrow. It has the length 1 again, and it points along the axis of the film.
 :::
-
-@fig:brk-one-photon (a) draws this. The photon is an arrow of length 1. Its shadow on the axis of the film is the amplitude to pass. Its shadow on the direction across is the amplitude to be stopped. The picture is that of the field in E1, but the meaning is new. The field was split, and one part of it went on. The arrow of the photon is not a thing that is cut in two. It is a list of chances, one list for every way to turn the film.
 
 ## A film makes a new state
 
@@ -73,16 +73,16 @@ Three films. (a) The two steps for $\theta = 30°$: from the direction $0°$ to 
 
 Now you see what was wrong with "a film only takes light away". It is true for the number of photons. But the film also changes those that it lets through. We are used to sieves. A sieve sorts things by a property that they have already. Suppose that films were sieves. A photon that gets through all three films would also get through the first and the last one without the middle one. So the third film could only make it darker. You see with your own eyes that it gets brighter. A film is not a sieve.
 
-One middle film saves a quarter of the light. More films in smaller steps save more of it.
+One middle film saves a quarter of the light. More films in smaller steps save more of it, @fig:brk-row.
+
+::: figure fig:brk-row {fig=q2-05-row width=1}
+The part of the light behind the first film that gets through a row of films to $90°$. The row has $N$ equal steps. With one step the films are crossed, two steps are the case of @fig:brk-opening, and nine steps are the row of @ex:brk-row.
+:::
 
 ::: example ex:brk-row (A row of films)
 Put eight films between the crossed ones, so that each film is turned by $10°$ against the one before. A photon behind the first film has to pass nine more. Each one lets it through with the probability $\cos^2 10° = 0.9698$. All nine together give
 $$ (\cos^2 10°)^9 = 0.9698^9 = 0.759 . $$
 Three quarters of the photons come through, and they have turned by $90°$ on the way. In steps of $1°$ there are 90 films, and the result is $(\cos^2 1°)^{90} = 0.973$. In this way you can lead a state wherever you like, by many small questions. Real films would spoil the game, because each one takes away some more light (@exr:brk-real-films).
-:::
-
-::: figure fig:brk-row {fig=q2-05-row width=1}
-The part of the light behind the first film that gets through a row of films to $90°$. The row has $N$ equal steps. With one step the films are crossed, two steps are the case of @fig:brk-opening, and nine steps are the row of @ex:brk-row.
 :::
 
 ::: check chk:brk-three-films

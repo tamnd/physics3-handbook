@@ -1,0 +1,10 @@
+# The labels of figs/Q2/q2-05-two-bases.py in Vietnamese.
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$0.60$': '$0{,}60$'
+'$0.80$': '$0{,}80$'
+'$0.99$': '$0{,}99$'
+'$0.14$': '$0{,}14$'
+'(a)~your axes': '(a)~các trục của bạn'
+'(b)~the axes of your friend': '(b)~các trục của người bạn'
+'Two pictures with the same red arrow of length 1, which points up to the right at 53 degrees. Picture a: a horizontal axis H and a vertical axis V. Dashed lines lead from the tip to the axes, at 0.6 and at 0.8. Picture b: the axes are turned by 45 degrees. The arrow lies close to the first axis. The dashed lines meet the axes at 0.99 and at 0.14.': 'Hai hình có cùng một mũi tên đỏ dài 1, chỉ lên trên về bên phải ở góc 53 độ. Hình a: một trục ngang H và một trục đứng V. Các đường đứt nét đi từ đầu mũi tên đến hai trục, tại 0,6 và 0,8. Hình b: các trục xoay đi 45 độ. Mũi tên nằm sát trục thứ nhất. Các đường đứt nét gặp hai trục tại 0,99 và 0,14.'

@@ -64,11 +64,11 @@ In @sec:sst-matrix a computer stored a wave function as a list. It cut the axis 
 $$ \lvert\psi\rangle = \sum_j \psi_j\sqrt h\;\lvert j\rangle , \qquad \sum_j |\psi_j|^2h = 1 . $$ {#eq:brk-grid}
 Compare this with @eq:brk-ket and @eq:brk-one. It is the same thing. A photon has two components, and a particle on a grid has one for each cell. The states $\lvert j\rangle$ exclude each other, as $\lvert\mathrm{H}\rangle$ and $\lvert\mathrm{V}\rangle$ do. The norm of the wave function says that the vector has the length 1.
 
+And the list for the cells is only one of many. @fig:brk-bars shows a particle in a box in the state $(\psi_1 + \psi_2)/\sqrt2$. Asked for its place, it has an amplitude for each cell. Asked for its energy, it has an amplitude for each level, and these are the numbers $c_n$ of @eq:sst-sum. The first list has 16 entries, the second one has two that count. Yet they describe the same state, as your list and that of your friend do. The change from one list to the other is a turn of the axes in a space with many directions.
+
 ::: figure fig:brk-bars {fig=q2-05-bars width=1}
 One state of a particle in a box, in two bases. (a) The amplitude for each of 16 cells. The curve is the wave function times $\sqrt h$. (b) The amplitude for each level of the box. This list has only two entries that are not zero.
 :::
-
-And the list for the cells is only one of many. @fig:brk-bars shows a particle in a box in the state $(\psi_1 + \psi_2)/\sqrt2$. Asked for its place, it has an amplitude for each cell. Asked for its energy, it has an amplitude for each level, and these are the numbers $c_n$ of @eq:sst-sum. The first list has 16 entries, the second one has two that count. Yet they describe the same state, as your list and that of your friend do. The change from one list to the other is a turn of the axes in a space with many directions.
 
 The space of all states of a system has a name in mathematics, Hilbert space (math3:N7, Chapter 2). For the polarization of a photon it has two dimensions, and for the box it has endlessly many. What happens when the cells become narrower and narrower needs some care, and we come back to it. The rules of this section and the next one stay the same.
 

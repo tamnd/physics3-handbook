@@ -28,8 +28,6 @@ A real film lets only 80 % of the light through that swings along its axis. Acro
 
 ::: exercise exr:brk-best-row (The best angles) {level=3 kind=derivation}
 You have $N$ films behind the first one, and the last one must stand at $90°$. You may choose the angles of the others. (a) Show that two neighbouring steps $x$ and $y$ with a fixed sum pass the most light when they are equal. (b) What does this say about the best row? (c) Show that for a large $N$ the lost part is about $\pi^2/(4N)$. (d) How many films do you need to lose only 1 %?
-
-*Hint.* For (a) use $2\cos x\cos y = \cos(x + y) + \cos(x - y)$. For (c) use $\cos\varepsilon \approx 1 - \frac12\varepsilon^2$.
 :::
 
 ## Kets and components
@@ -70,8 +68,6 @@ $$ \tfrac{1}{\sqrt3}(1, 1, 1) , \qquad \tfrac{1}{\sqrt2}(1, 0, -1) , \qquad \tfr
 
 ::: exercise exr:brk-unknown (An unknown state) {level=3 kind=data}
 Many photons come in the same unknown state $(a, b\,e^{i\delta})$ with $a$ and $b$ real and not negative. A film at $0°$ passes 36 % of them, and a film at $45°$ passes 50 %. An apparatus that lets $\lvert\mathrm{C}_+\rangle$ through passes 98 %. (a) Find $a$ and $b$. (b) What does the second test say about $\delta$? (c) Find $\delta$. (d) Would a third film at another angle do the work of the last test? (e) How many tests do you need for one state of a photon, and why can you not do them all on the same photon?
-
-*Hint.* Compute the three probabilities for a general $\delta$ first. The film at $45°$ gives $\frac12 + ab\cos\delta$.
 :::
 
 ## Observables
@@ -98,6 +94,4 @@ Someone offers you an instrument with the matrix with the rows $(0, 2)$ and $(\f
 
 ::: exercise exr:brk-momentum (Is the momentum allowed?) {level=3 kind=derivation}
 For wave functions the bracket with an operator is $\int\phi^*\,\hat{A}\,\psi\,\mathrm{d}x$. (a) Show with an integration by parts that $\hat{p} = -i\hbar\,\mathrm{d}/\mathrm{d}x$ obeys @eq:brk-hermitian-bracket, if $\phi$ and $\psi$ are zero far out. (b) Show that the derivative $\mathrm{d}/\mathrm{d}x$ without the factor does not obey it. (c) Let both operators act on $e^{ikx}$, and find the two eigenvalues. How do they fit to (a) and (b)? (d) What does the $i$ in $\hat{p}$ do?
-
-*Hint.* In (a) start from $\int\phi^*\,\psi'\,\mathrm{d}x$ and move the derivative. Then compare with the star of $\int\psi^*\,\phi'\,\mathrm{d}x$.
 :::
