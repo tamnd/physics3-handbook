@@ -1,7 +1,7 @@
 title: Commutators and uncertainty
-budget: 36
-concepts: [commutator-of-operators, compatible-observables]
-figures: [q2-06-opening, q2-06-setup, q2-06-book, q2-06-films, q2-06-square, q2-06-test-function, q2-06-shift, q2-06-cut-ladder, q2-06-three-wells, q2-06-labels, q2-06-cross, q2-06-spread, q2-06-proof, q2-06-eight, q2-06-photon, q2-06-ex-counts, q2-06-ex-grid, q2-06-ex-cube, q2-06-ex-groups]
+budget: 46
+concepts: [commutator-of-operators, compatible-observables, squeezed-state]
+figures: [q2-06-opening, q2-06-setup, q2-06-book, q2-06-films, q2-06-square, q2-06-test-function, q2-06-shift, q2-06-cut-ladder, q2-06-three-wells, q2-06-labels, q2-06-cross, q2-06-spread, q2-06-proof, q2-06-eight, q2-06-photon, q2-06-least, q2-06-squeezed, q2-06-two-places, q2-06-slit, q2-06-rates, q2-06-symmetry, q2-06-needs-time, q2-06-line, q2-06-lab-momentum, q2-06-ex-counts, q2-06-ex-grid, q2-06-ex-cube, q2-06-ex-groups, q2-06-ex-breathing, q2-06-ex-wells, q2-06-ex-line]
 sims: []
 data: [nairz2002]
-sources: [nairz2002, arndt1999, robertson1929, schrodinger1930, kennard1927, heisenberg1927, heisenberg1925, born1925, born1955, griffiths2018, shankar1994, landau1977, feynman1965]
+sources: [nairz2002, meekhof1996, mandelstam1945, hilgevoord1996, noether1918, kramida2026, navas2024, tse2019, arndt1999, robertson1929, schrodinger1930, kennard1927, heisenberg1927, heisenberg1925, born1925, born1955, griffiths2018, shankar1994, landau1977, feynman1965]

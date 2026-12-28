@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/solutions.md
-source_hash: "fcd84160"
+source_hash: "38ab23d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,30 @@ reviewed_by: ""
 1. Hai thành phần có độ lớn bằng nhau, nên $\langle A\rangle = 0$ và $\Delta A = 1$. Tấm phim ở $45°$ cho một nửa đi qua, nên $\langle B\rangle = 0$ và $\Delta B = 1$. Giới hạn là $|\langle C\rangle| = 1$. Tích nằm đúng ở giới hạn.
 2. Ở bước 1, nơi dấu ngoặc chuyển từ bra sang ket, và một lần nữa ở bước 4.
 3. Nó nói rằng $\Delta A\,\Delta B \ge 0$, và đây không phải là một giới hạn. Chúng không nhất thiết phải xác định. Tổng của hai trạng thái chung có độ tản ở cả hai đại lượng. Nhưng với các đại lượng tương thích, bạn tìm được những trạng thái mà ở đó cả hai cùng xác định.
+:::
+
+::: answer chk:cmt-least
+1. $\Delta x$ giảm một nửa và $\Delta p$ tăng gấp đôi. Vậy $\gamma$ lớn gấp bốn lần.
+2. Lúc này $\Delta p = 0{,}5/0{,}35 = 1{,}4$ theo đơn vị $\hbar/x_0$. Sau một phần tư chu kì, hai độ tản đã đổi vai cho nhau: $\Delta x = 1{,}4\,x_0$ và $\Delta p = 0{,}35\,\hbar/x_0$.
+3. Bước sóng giảm một nửa. Khe tốt nhất tỉ lệ với căn bậc hai của bước sóng, nên nó hẹp lại, chỉ còn 0,71 lần.
+:::
+
+::: answer chk:cmt-conserved
+1. Chỉ có năng lượng. Trọng lượng là một lực, nên động lượng thay đổi. Thế năng $mgx$ không có gương nào cả.
+2. Không. Ở một trạng thái có năng lượng xác định, mọi giá trị trung bình đều không đổi. Hãy lấy một bó sóng bay qua bay lại trong hộp: động lượng của nó thay đổi mỗi lần gặp vách.
+3. Lại được $-1$, chừng nào bên ngoài không có gì làm phiền ion. Sau phép đo đầu tiên, ion ở một trạng thái lẻ, và tính chẵn lẻ được bảo toàn.
+:::
+
+::: answer chk:cmt-energy-time
+1. Nó là vô hạn. $\Delta E = 0$, và không giá trị trung bình nào nhúc nhích.
+2. $t_A = \hbar/(2\,\Delta E) = \qty{6.58e-16}{eV.s}/\qty{2.0}{eV} = \qty{0.33}{fs}$.
+3. Vạch phổ của hạt nhân thứ nhất rộng bằng một nửa.
+:::
+
+::: answer chk:cmt-lab
+1. Trong thời gian $L/v$, phân tử dời sang bên một đoạn $q$. Vậy vận tốc ngang của nó là $qv/L$, và động lượng là $mvq/L$. Góc phải nhỏ, và ở đây nó chỉ khoảng $3 \times 10^{-5}$.
+2. Khe sẽ rộng $\qty{0.037}{\micro m}$. Chùm vẫn rộng như trước, nên $\Delta p$ giữ nguyên, và tích giảm từ 0,93 xuống 0,5.
+3. Khe hẹp hơn, vì khi ấy chùm rộng hơn cái bóng nhiều. Nhưng số phân tử lọt qua sẽ ít đi. Hơn nữa phải biết bề rộng của cái khe hẹp như thế đến mức 5 %, tức là vài phần triệu milimét.
 :::
 
 ## Thứ tự của hai mệnh lệnh
@@ -318,4 +342,168 @@ $|z|^2$ là bình phương phần thực cộng với bình phương phần ảo
 (c) $\lvert f\rangle$ và $\lvert g\rangle$ đều trực giao với $\lvert\psi\rangle$. Với một photon, chỉ có một trạng thái như thế, nếu không kể một thừa số. Vậy hai mũi tên nằm trên một đường thẳng, và bước 2 không làm mất gì. Hệ thức mới giữ lại tất cả ở bước 3. Vậy không có gì bị mất.
 
 (d) Với $\psi$ thực, động lượng trung bình bằng không, và $\langle\hat{x}\hat{p}\rangle = -i\hbar\int x\psi\psi'\,\mathrm{d}x$ là một số thuần ảo. Trung bình của $\hat{p}\hat{x}$ là số ấy có dấu sao. Vậy tổng của hai số bằng không, và số hạng mới cũng thế. Bước 3 không mất gì, và chiếc hộp chỉ mất ở bước 2: $x\psi$ và $\psi'$ không phải là bội của nhau. Với những hàm nào thì chúng là bội của nhau? Đó là con đường dẫn đến trạng thái có độ tản nhỏ nhất.
+:::
+
+## Độ tản nhỏ nhất
+
+::: answer exr:cmt-atom-beam
+(a) $\qty{37}{\micro m}$. (b) $\qty{6.1}{\micro m}$. (c) $s = \qty{4.3}{\micro m}$, và có. (d) $\qty{2.4}{mm}$.
+:::
+
+::: solution exr:cmt-atom-beam
+(a) Giới hạn @eq:cmt-two-places là $\hbar t/2m = \qty{1.055e-34}{J.s} \times \qty{0.10}{s}/\qty{2.88e-25}{kg} = \qty{3.66e-11}{m^2}$. Chia cho $\qty{1.0e-6}{m}$: ít nhất $\qty{37}{\micro m}$.
+
+(b) Hai độ tản cùng bằng căn bậc hai của số này, $\qty{6.1}{\micro m}$.
+
+(c) Từ giữa chặng đến mỗi đầu là một thời gian $t/2$. Vậy ở cả hai đầu, bình phương của độ tản là $s^2 + (\hbar t/4ms)^2$. Tích của hai số hạng không đổi, nên tổng của chúng nhỏ nhất khi hai số hạng bằng nhau. Từ đó $s^2 = \hbar t/4m$, tức là $s = \qty{4.3}{\micro m}$. Khi ấy tổng bằng $2s^2 = \hbar t/2m$. Đó đúng là giới hạn.
+
+(d) Khối lượng nhỏ đi $1{,}6 \times 10^5$ lần, nên độ tản lớn lên bằng căn bậc hai của số ấy, tức là 400 lần. Electron cần ít nhất $\qty{2.4}{mm}$.
+:::
+
+::: answer exr:cmt-breathing
+(a) $\qty{2.0}{MHz}$. (b) A: 0,35 và 1,41; B: 0,50 và 2,0. Động lượng có 1,41 và 2,0. (c) A, nhưng không phải mọi lúc. (d) A và B. (e) 1,1 và 2,1. (f) Mức $n = 1$.
+:::
+
+::: solution exr:cmt-breathing
+(a) Các đường lặp lại sau $\qty{0.25}{\micro s}$. Đó là nửa chu kì, vì bó sóng rộng như nhau ở hai phía của vòng dao động. Vậy chu kì là $\qty{0.50}{\micro s}$ và tần số là $\qty{2.0}{MHz}$.
+
+(b) A có 0,35 và 1,41, B có 0,50 và 2,0. Trong một phần tư chu kì, động lượng trở thành vị trí. Vậy lúc bó sóng hẹp nhất, hãy xem vị trí sẽ có độ tản bao nhiêu sau đó một phần tư chu kì. Con số ấy là độ tản của động lượng lúc này, theo đơn vị $\hbar/x_0$: 1,41 cho A và 2,0 cho B.
+
+(c) A có $0{,}35 \times 1{,}41 = 0{,}49$, bằng $\frac12$ trong phạm vi sai số khi đọc hình. B có 1,0, gấp đôi giới hạn. Sau một phần tư chu kì, A lại nằm ở giới hạn. Ở khoảng giữa, hình elip của nó nằm nghiêng, và tích lớn hơn.
+
+(d) Ở trạng thái thấp nhất, cả hai độ tản bằng 0,71. A và B đều có lúc có độ tản dưới con số này, nên cả hai ở trạng thái nén. Một trạng thái nén không nhất thiết nằm ở giới hạn.
+
+(e) Vị trí trung bình đứng yên tại không, nên động lượng trung bình cũng bằng không. Khi ấy năng lượng là $\frac12\bigl((\Delta p)^2 + (\Delta x)^2\bigr)$ theo các đơn vị này. Với A, nó bằng $\frac12(1{,}99 + 0{,}12) = 1{,}1$, với B, nó bằng $\frac12(4{,}0 + 0{,}25) = 2{,}1$.
+
+(f) Muốn có đường nằm ngang, độ tản của vị trí và của động lượng phải bằng nhau. C cho 1,22, và $1{,}22^2 = 1{,}5 = n + \frac12$. Vậy đó có thể là mức $n = 1$. Tích của nó là 1,5, không phải giới hạn $\frac12$. Cũng có những trạng thái khác cho đường nằm ngang.
+:::
+
+## Không đổi hay thay đổi
+
+::: answer exr:cmt-which-constant
+(a) Cả ba. (b) Năng lượng và tính chẵn lẻ. (c) Năng lượng. (d) Năng lượng. (e) Năng lượng và tính chẵn lẻ. (f) Tất cả.
+:::
+
+::: solution exr:cmt-which-constant
+Bên ngoài không có gì thay đổi theo thời gian, nên năng lượng được bảo toàn trong mọi trường hợp.
+
+(a) Không có lực nào, và trong không gian trống, đặt gương ở đâu cũng được. Động lượng và tính chẵn lẻ được bảo toàn.
+
+(b) Lò xo kéo, nên động lượng thay đổi. $U = \frac12m\omega^2x^2$ có gương tại $x = 0$, và tính chẵn lẻ được bảo toàn.
+
+(c) Thế năng là một con dốc thẳng. Có lực, và không có gương.
+
+(d) Các vách làm động lượng quay ngược lại. Chiếc hộp có một cái gương, nhưng nó đứng tại $x = a/2$. Cái gương tại $x = 0$ sẽ đưa chiếc hộp sang phía bên kia của số không, nên tính chẵn lẻ này không được bảo toàn.
+
+(e) Như câu (b): có lực, và có gương tại $x = 0$.
+
+(f) Một mức là một trạng thái có năng lượng xác định. Giá trị trung bình của mọi đại lượng đều không đổi, chẳng hạn $\langle x\rangle = 0$, $\langle p\rangle = 0$ và $\langle x^2\rangle = 3{,}5\,x_0^2$. Dù vậy, động lượng của ion không phải là một đại lượng bảo toàn.
+:::
+
+::: answer exr:cmt-wells-in-time
+(a) $\qty{10}{ps}$. (b) $\frac14$, $\frac12$, $\frac14$. (c) $\qty{2.1e-4}{eV}$. (d) 0 và 0,71. (e) $\qty{2.3}{ps}$ và $\hbar/2$. (f) Lúc nào cũng bằng 0.
+:::
+
+::: solution exr:cmt-wells-in-time
+(a) Lúc $\qty{10}{ps}$, xác suất của giếng phải bằng 1.
+
+(b) Số đầu tiên của mỗi trạng thái là biên độ cần tìm. Các trạng thái là $(1, \sqrt2, 1)/2$, $(1, 0, -1)/\sqrt2$ và $(1, -\sqrt2, 1)/2$. Bình phương lên, bạn được $\frac14$, $\frac12$ và $\frac14$.
+
+(c) Gọi một bậc là $\hbar\omega$. Kim của ba trạng thái quay với các tần số $-\omega$, 0 và $+\omega$. Sau thời gian $t$ mà $\omega t = \pi$, hai kim ngoài đã quay nửa vòng. Danh sách khi ấy là $-(0, 0, 1)$, tức là giếng phải. Vậy $\hbar\omega = \pi\hbar/\qty{10}{ps} = h/\qty{20}{ps} = \qty{2.1e-4}{eV}$.
+
+(d) Lúc $\qty{5}{ps}$, các xác suất là $\frac14$, $\frac12$ và $\frac14$. Vậy $\langle X\rangle = 0$ và $\langle X^2\rangle = \frac12$. Độ tản bằng 0,71.
+
+(e) $t_X = 0{,}707 \times \qty{10}{ps}/\pi = \qty{2.25}{ps}$. Các năng lượng là $-\hbar\omega$, 0, $\hbar\omega$ với các xác suất ở câu (b), nên $\Delta E = \hbar\omega/\sqrt2 = \qty{1.46e-4}{eV}$. Tích bằng $\qty{3.3e-16}{eV.s}$, và đó là $\hbar/2$. Vị trí $X$ thay đổi nhanh hết mức mà độ tản của năng lượng cho phép.
+
+(f) Lúc đầu, ảnh gương là giếng phải, và nó không chồng lên giếng trái chút nào. Vậy $\langle M\rangle = 0$. Cái gương giao hoán với $\hat{H}$, nên trung bình của nó mãi mãi bằng không. Bạn cũng có thể dùng câu (b): hai trạng thái ngoài có $M = +1$ với xác suất tổng cộng $\frac12$, trạng thái giữa có $M = -1$ cũng với xác suất $\frac12$.
+:::
+
+::: hint exr:cmt-falling-packet
+Theo @eq:cmt-rate, một toán tử biến đổi với nhịp $\frac{i}{\hbar}[\hat{H}, \hat{A}]$. Hãy bắt đầu với $\hat{p}$. Với câu (b), hãy nhớ lại một hằng số cộng thêm làm gì với độ tản.
+:::
+
+::: answer exr:cmt-falling-packet
+(d) Lúc đầu bó sóng hẹp lại. Nó hẹp nhất tại $t = -mK/(\Delta p)^2$. (e) $\qty{3.1}{mm}$, sau khi rơi $\qty{4.9}{m}$.
+:::
+
+::: solution exr:cmt-falling-packet
+(a) $[\hat{H}, \hat{p}] = -F\,[\hat{x}, \hat{p}] = -i\hbar F$, nên nhịp biến đổi của động lượng là $\frac{i}{\hbar}(-i\hbar F) = F$. Đó là một con số, và nó cộng dồn thành $\hat{p}_t = \hat{p} + Ft$. Nhịp biến đổi của vị trí là $\hat{p}_t/m = \hat{p}/m + Ft/m$. Cộng dồn theo thời gian, bạn được công thức cho $\hat{x}_t$.
+
+(b) Lực chỉ có mặt trong con số $Ft^2/2m$. Nó dời mọi kết quả đi cùng một đoạn, và điều đó không làm thay đổi độ tản mạn của chúng.
+
+(c) Vậy chỉ cần xét $\hat{x} + \hat{p}\,t/m$. Bình phương của nó là $\hat{x}^2 + (\hat{x}\hat{p} + \hat{p}\hat{x})\,t/m + \hat{p}^2t^2/m^2$. Lấy trung bình rồi trừ đi bình phương của trung bình, $(\langle x\rangle + \langle p\rangle t/m)^2$. Xếp các số hạng theo luỹ thừa của $t$.
+
+(d) Nếu $K$ âm, các phần của bó sóng chạy lại gần nhau: phần nào đứng bên phải thì chạy sang trái, so với trung bình. Bình phương của bề rộng là một parabol theo $t$. Đạo hàm $2K/m + 2(\Delta p)^2t/m^2$ của nó bằng không tại $t = -mK/(\Delta p)^2$. Sau đó bó sóng rộng ra mãi. Một thấu kính cho nguyên tử tạo ra một $K$ như thế.
+
+(e) @eq:cmt-two-places cho $\hbar t/2m = \qty{1.055e-34}{J.s} \times \qty{1.0}{s}/\qty{3.35e-27}{kg} = \qty{3.15e-8}{m^2}$. Chia cho $\qty{10}{\micro m}$: ít nhất $\qty{3.1}{mm}$. Neutron rơi được $\frac12gt^2 = \qty{4.9}{m}$, và theo câu (b), điều này không ảnh hưởng gì đến độ tản.
+:::
+
+## Năng lượng và thời gian
+
+::: answer exr:cmt-widths
+(a) $\qty{5.6e-24}{s}$ và $\qty{1.7}{fm}$. (b) $\qty{3.0e-10}{eV}$. (c) $\qty{1.3}{Hz}$. (d) Độ rộng cho (a), đồng hồ cho (b) và (c).
+:::
+
+::: solution exr:cmt-widths
+(a) $\tau = \hbar/\Gamma = \qty{6.58e-22}{MeV.s}/\qty{117}{MeV} = \qty{5.6e-24}{s}$. Ánh sáng đi được $\qty{1.7}{fm}$, chừng bằng đường kính của một proton.
+
+(b) $\Gamma = \qty{6.58e-16}{eV.s}/\qty{2.2e-6}{s} = \qty{3.0e-10}{eV}$. Con số này bằng $3 \times 10^{-18}$ năng lượng nghỉ. Khối lượng của muon coi như xác định hoàn toàn.
+
+(c) $\Gamma/h = 1/(2\pi\tau) = 1/(2\pi \times \qty{0.12}{s}) = \qty{1.3}{Hz}$.
+
+(d) Không đồng hồ nào theo kịp $\qty{5.6e-24}{s}$, nhưng độ rộng $\qty{117}{MeV}$ thì dễ thấy. Với muon thì ngược lại: đối với đồng hồ, vài micrôgiây là dài, còn không ai thấy nổi độ rộng $\qty{3.0e-10}{eV}$ trong $\qty{105.7}{MeV}$. Thời gian sống 0,12 s cũng dễ đo bằng đồng hồ. Độ rộng 1,3 Hz thì khó thấy, tuy những laser tốt nhất đủ sắc để làm việc ấy.
+:::
+
+::: answer exr:cmt-line-shape
+(a) $\qty{2.0}{MHz}$. (b) 0,10 và gần bằng 0. Vạch có hai sườn dài là của các nguyên tử đứng yên. (c) $\qty{80}{ns}$. (d) Nó là vô hạn. (e) Không.
+:::
+
+::: solution exr:cmt-line-shape
+(a) Cả hai vạch xuống còn nửa chiều cao tại $\qty{1.0}{MHz}$ ở mỗi bên, nên bề rộng là $\qty{2.0}{MHz}$.
+
+(b) Tại $\qty{3}{MHz}$, một vạch vẫn còn 0,10 chiều cao của nó. @eq:cmt-line cho $1/(1 + 3^2) = 0{,}10$. Vậy đó là vạch của các nguyên tử đứng yên. Vạch kia là một hàm Gauss, vì vận tốc trong chất khí phân bố như thế. Tại đó nó chỉ còn $2^{-9} = 0{,}002$.
+
+(c) $\tau = 1/(2\pi \times \qty{2.0}{MHz}) = \qty{80}{ns}$.
+
+(d) Trung bình của bình phương tăng theo cửa sổ, không có điểm dừng. Vậy độ lệch chuẩn là vô hạn, và không phép đo nào tìm được một con số cố định: ai nhìn ra xa hơn thì được số lớn hơn. Bề rộng ở nửa chiều cao không gặp chuyện này.
+
+(e) Không. Bề rộng của nó cho biết các nguyên tử chuyển động nhanh đến đâu. Bạn chỉ có thể nói rằng độ rộng tự nhiên nhỏ hơn $\qty{2}{MHz}$ nhiều, nên thời gian sống dài hơn $\qty{80}{ns}$ nhiều.
+:::
+
+::: hint exr:cmt-speed-limit
+Một phép chiếu thoả mãn $\hat{A}^2 = \hat{A}$. Với câu (b), đặt kết quả (a) vào bất đẳng thức của @der:cmt-energy-time. Với câu (c), lấy đạo hàm của $\cos^2\varphi$.
+:::
+
+::: answer exr:cmt-speed-limit
+(d) $h/(4\,\Delta E)$. (e) Nguyên tử nitơ mất đúng thời gian này, $\qty{20.9}{ps}$. Electron cần $\qty{10}{ps}$, còn giới hạn là $\qty{7.1}{ps}$. (f) Khoảng $10^{15}$ lần.
+:::
+
+::: solution exr:cmt-speed-limit
+(a) $\langle A^2\rangle = \langle A\rangle = P$, vì chiếu lần thứ hai không thay đổi gì nữa. Vậy $(\Delta A)^2 = P - P^2$.
+
+(b) Bất đẳng thức trong @der:cmt-energy-time là $\frac{\hbar}{2}\,|\mathrm{d}P/\mathrm{d}t| \le \Delta E\,\Delta A$. Đặt (a) vào.
+
+(c) $\mathrm{d}P/\mathrm{d}t = -2\cos\varphi\sin\varphi\,\mathrm{d}\varphi/\mathrm{d}t$, và $\sqrt{P(1 - P)} = \cos\varphi\sin\varphi$ với các góc đến $90°$. Thừa số ấy mất đi, và còn lại $|\mathrm{d}\varphi/\mathrm{d}t| \le \Delta E/\hbar$. Lúc đầu $\varphi = 0$. Vậy $\varphi \le \Delta E\,t/\hbar$, và $P \ge \cos^2(\Delta E\,t/\hbar)$ cho đến khi góc bằng $90°$.
+
+(d) Vuông góc nghĩa là $\varphi = \pi/2$. Việc này mất ít nhất $t = \pi\hbar/(2\,\Delta E) = h/(4\,\Delta E)$.
+
+(e) Với amoniac, $\Delta E = \Delta/2$, nên giới hạn là $h/(2\Delta)$. Đó là $t_\mathrm{over}$ trong @eq:brk-above. Với ba cái giếng, $\Delta E = \qty{1.46e-4}{eV}$ và $h/(4\,\Delta E) = \qty{7.1}{ps}$. Electron cần $\qty{10}{ps}$, vì nó phải đi qua giếng giữa.
+
+(f) $h/(4\,\Delta E) = \qty{4.14e-15}{eV.s}/\qty{4.0}{eV} = \qty{1.0e-15}{s}$. Vậy trong một giây nó lật được nhiều nhất $10^{15}$ lần. Các con chip thật chậm hơn thế $10^5$ lần có dư.
+:::
+
+::: answer exr:cmt-loan
+(a) $\qty{1.4}{fm}$. (b) Câu nói rằng năng lượng ấy được vay. (c) $\qty{0.20}{nm}$. (d) $\qty{0.20}{nm}$. (e) Vì chỉ có thể ghép ra một độ dài duy nhất.
+:::
+
+::: solution exr:cmt-loan
+(a) $\hbar c/\qty{140}{MeV} = \qty{197.3}{MeV.fm}/\qty{140}{MeV} = \qty{1.41}{fm}$.
+
+(b) Câu nói rằng năng lượng được vay. $\hat{H}$ giao hoán với chính nó, nên xác suất của mỗi năng lượng không đổi ở mọi thời điểm. Không có khoảng thời gian ngắn nào mà ở đó chuyện lại khác đi. Còn @eq:cmt-energy-time nói về nhịp của những thay đổi, chứ không nói về một món nợ.
+
+(c) Thời gian là $\qty{6.58e-16}{eV.s}/\qty{2.0}{eV} = \qty{0.33}{fs}$. Tốc độ là $\sqrt{2 \times \qty{1.602e-19}{J}/\qty{9.11e-31}{kg}} = \qty{5.93e5}{m/s}$. Vậy electron vào sâu $\qty{0.20}{nm}$.
+
+(d) $1/\kappa = \hbar/\sqrt{2m \times \qty{1.0}{eV}} = \qty{0.20}{nm}$. Ở đây chẳng có gì được vay. Cái đuôi thuộc về một trạng thái có đúng một năng lượng xác định.
+
+(e) Từ $\hbar$, khối lượng và một năng lượng, bạn chỉ ghép được một độ dài duy nhất, sai khác một thừa số. Với electron, đó là $\hbar/\sqrt{2mE}$, với pion, đó là $\hbar/mc$. Câu chuyện nào dùng ba đại lượng này cũng phải đi đến đó. Câu chuyện đúng cho pion thì giống câu (d): trường của nó giảm như một cái đuôi có độ dài ấy. Các con số khớp nhau không chứng tỏ rằng câu chuyện là thật.
 :::
