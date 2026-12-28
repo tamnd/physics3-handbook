@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Erwin Schrödinger tìm ra phương trình của mình vào khoảng cuối năm 1925, lúc đầu ở vùng núi Arosa, rồi ở nhà tại Zürich. Bài báo đầu tiên ra đời đầu năm 1926 [@schrodinger1926]. Trong đó có phương trình không chứa thời gian, cùng với lời giải cho nguyên tử hydro. Trước đó Bohr phải tự tay đặt các số nguyên vào nguyên tử. Schrödinger chỉ ra rằng trong lí thuyết của ông chúng tự xuất hiện, giống như số nút của một sợi dây đang rung. Phương trình có thời gian đến sau cùng, trong bài thứ tư của loạt bài ấy, vào mùa hè. Trong bộ sách này, bạn gặp hai phương trình theo thứ tự ngược lại.
+Erwin Schrödinger tìm ra phương trình của mình vào khoảng cuối năm 1925, lúc đầu ở vùng núi Arosa, rồi ở nhà tại Zürich. Bài báo đầu tiên ra đời đầu năm 1926 [@schrodinger1926]. Trong đó có phương trình không chứa thời gian, cùng với lời giải cho nguyên tử hiđrô. Trước đó Bohr phải tự tay đặt các số nguyên vào nguyên tử. Schrödinger chỉ ra rằng trong lí thuyết của ông chúng tự xuất hiện, giống như số nút của một sợi dây đang rung. Phương trình có thời gian đến sau cùng, trong bài thứ tư của loạt bài ấy, vào mùa hè. Trong bộ sách này, bạn gặp hai phương trình theo thứ tự ngược lại.
 :::
 
 Quy tắc về số nút có trước cơ học lượng tử rất lâu. Vào những năm 1830, Charles Sturm ở Paris nghiên cứu nhiệt truyền thế nào trong một thanh không đồng đều. Các hình dạng ông tìm được tuân theo một phương trình cùng loại với @eq:sst-tise, và ông đếm được số không điểm của chúng mà không cần giải. Cách đếm của ông đúng cho mọi giếng trong chương này.
