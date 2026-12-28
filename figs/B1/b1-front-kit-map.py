@@ -2,7 +2,7 @@
 
 The table KIT is the kit of the plan of the volume (docs/plan/volumes/B1.md, section 3.1), with the price in US dollars
 of 2026 (0 for a thing that the reader has at home). The program checks that every chapter uses the phone, and that the
-kit costs about 80 US dollars besides the phone, the kitchen and the bicycle, as the front matter says.
+kit costs about 90 US dollars besides the phone, the kitchen and the bicycle, as the front matter says.
 """
 
 from phb.figlib import FULL, figure
@@ -12,7 +12,7 @@ KIT = [
     ("Phone clamp, small tripod", [1, 3, 5, 8, 10], 10),
     ("Tape measure, rule, string, tape", [1, 2, 3, 5, 9, 12], 5),
     ("Six sports balls", [1, 3], 15),
-    ("Kitchen scale", [4, 6, 9], 10),
+    ("Kitchen scales", [1, 6, 7, 9, 12], 20),
     ("Probe thermometer", [6, 7], 10),
     ("Kettle, pot, microwave oven, eggs", [6, 7], 0),
     ("Ice, salt, glass jar", [7], 0),
@@ -24,7 +24,7 @@ KIT = [
     ("A bicycle", [5], 0),
 ]
 assert all(n in KIT[0][1] for n in range(1, 13))
-assert sum(usd for *_, usd in KIT) == 80
+assert sum(usd for *_, usd in KIT) == 90
 
 X0, DX, DY = 7.4, 0.62, 0.42
 ALT = ("A grid with the fourteen items of the kit in rows and the twelve chapters in columns. A dot marks each "

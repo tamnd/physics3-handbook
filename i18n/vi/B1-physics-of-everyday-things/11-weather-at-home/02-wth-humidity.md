@@ -1,7 +1,7 @@
 ---
 title: Nước trong không khí
 source: content/B1-physics-of-everyday-things/11-weather-at-home/02-wth-humidity.md
-source_hash: "40e78a20"
+source_hash: "b94b4577"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Chỉ số nhiệt của Cơ quan Khí tượng Quốc gia Hoa Kỳ theo nhiệt
 Lúc 13:00 ngày 5 tháng 7, không khí ở $\qty{34}{°C}$ với điểm sương $\qty{24}{°C}$, nên $\varphi = 56\,\%$ và chỉ số nhiệt là $\qty{41}{°C}$. Ở $\qty{35}{°C}$ và $60\,\%$, chỉ số là $\qty{45}{°C}$, cao hơn nhiệt độ không khí mười độ. Chỉ số này giả định có bóng râm và gió nhẹ. Dưới nắng gắt, cơ thể nhận thêm nhiều nhiệt hơn, và gánh nặng thật sự cao hơn con số đó.
 
 ::: check chk:wth-humidity
-1. Không khí ở $\qty{25}{°C}$ chứa hơi nước với áp suất $\qty{15.8}{hPa}$, và $p_\mathrm{s}(25) = \qty{31.7}{hPa}$. Độ ẩm tương đối của nó là bao nhiêu?
+1. Không khí ở $\qty{25}{°C}$ chứa hơi nước với áp suất $\qty{15.8}{hPa}$, và $p_\mathrm{s}(25) = \qty{31.6}{hPa}$. Độ ẩm tương đối của nó là bao nhiêu?
 2. Ngày 5 tháng 7 năm 2024, độ ẩm tương đối giảm từ $94\,\%$ xuống $53\,\%$ trong khoảng từ rạng sáng tới đầu buổi chiều. Không khí có mất nước không? Chuyện gì đã xảy ra?
 3. Một lon nước lấy từ tủ lạnh ra, ở $\qty{8}{°C}$, mờ hơi nước ngay lập tức ở Hà Nội vào tháng 7. Trong đợt không khí lạnh tháng 1 năm 2024, với điểm sương $\qty{4}{°C}$, nó vẫn khô. Vì sao?
 :::

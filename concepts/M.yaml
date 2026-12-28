@@ -1733,3 +1733,31 @@
     vi: hàm Lagrange tương đương
   home: M3/03-hamiltons-principle/05-act-constraints
   prerequisites: [lagrangian, hamiltons-principle]
+- id: generalized-momentum
+  term:
+    en: generalized momentum
+    vi: động lượng suy rộng
+  forms:
+    en: [generalized momenta]
+  home: M3/04-symmetry-and-conservation/01-noe-cyclic
+  prerequisites: [lagrangian, generalized-coordinates, momentum]
+- id: cyclic-coordinate
+  term:
+    en: cyclic coordinate
+    vi: tọa độ cyclic
+  forms:
+    en: [cyclic coordinates]
+  home: M3/04-symmetry-and-conservation/01-noe-cyclic
+  prerequisites: [generalized-momentum, lagranges-equations]
+- id: energy-function
+  term:
+    en: energy function
+    vi: hàm năng lượng
+  home: M3/04-symmetry-and-conservation/04-noe-energy
+  prerequisites: [lagrangian, generalized-momentum, mechanical-energy]
+- id: noethers-theorem
+  term:
+    en: Noether's theorem
+    vi: định lí Noether
+  home: M3/04-symmetry-and-conservation/05-noe-theorem
+  prerequisites: [generalized-momentum, cyclic-coordinate, energy-function]

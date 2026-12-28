@@ -1,0 +1,12 @@
+key: kennard1927
+type: article
+authors: [Earle Hesse Kennard]
+title: "Zur Quantenmechanik einfacher Bewegungstypen"
+journal: Zeitschrift für Physik
+volume: 44
+number: 4
+year: 1927
+pages: 326-352
+doi: 10.1007/BF01391200
+open: false
+note: Defines the widths of position and momentum as standard deviations, proves Delta x Delta p_x >= hbar/2 with equality for the Gaussian, and works out the spreading of a free Gaussian packet. Q1 Chapter 12 uses it for the exact form of the relation and for the spreading law.

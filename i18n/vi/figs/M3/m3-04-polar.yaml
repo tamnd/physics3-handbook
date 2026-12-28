@@ -1,0 +1,5 @@
+# The labels of figs/M3/m3-04-polar.py in Vietnamese.
+'(a)~equal times, equal areas': '(a)~thời gian bằng nhau, diện tích bằng nhau'
+'$\dot\phi\ (\mathrm{rad/s})$': '$\dot\phi\ (\mathrm{rad/s})$'
+'(b)~against time': '(b)~theo thời gian'
+'Two panels. (a) A level row of seven dots, equally spaced, 0.5 metres above a point O. Thin lines join O to each dot, making six thin triangles with the same base and height, shaded in turn. (b) Three curves against the time from minus 0.75 to 0.75 seconds: the distance r dips to 0.5 in the middle; the rate phi dot peaks at 4 in the middle; r squared phi dot is a level line at 1.': 'Hai hình. (a) Một hàng nằm ngang gồm bảy chấm cách đều, cao 0,5 mét trên một điểm O. Các đường mảnh nối O với từng chấm, tạo thành sáu tam giác hẹp có cùng đáy và chiều cao, tô màu xen kẽ. (b) Ba đường cong theo thời gian từ âm 0,75 đến 0,75 giây: khoảng cách r hạ xuống 0,5 ở giữa; tốc độ góc phi chấm đạt đỉnh 4 ở giữa; r bình phương phi chấm là một đường nằm ngang ở 1.'

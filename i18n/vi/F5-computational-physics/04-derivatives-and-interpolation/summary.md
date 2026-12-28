@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/04-derivatives-and-interpolation/summary.md
-source_hash: "e05f916b"
+source_hash: "0dff1272"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,17 @@ reviewed_by: ""
 - Ba kết quả ở các bước $h$, $h/2$ và $h/4$ cho bậc @eq:drv-order, và cho sai số của kết quả cuối là $(b - c)/(2^p - 1)$. Bậc là phép thử đầu tiên cho đoạn mã mới tính đạo hàm.
 - Trên các thời điểm qua mốc, một bước ngoại suy Richardson dịch tốc độ ở mốc 50 m từ 12,12 lên 12,15 m/s. Nó cũng làm độ bất định tăng từ 0,21 lên 0,28 m/s. Trên số liệu có nhiễu, nó chủ yếu khuếch đại nhiễu.
 
+- Qua $n + 1$ nút phân biệt có đúng một đa thức bậc không quá $n$, @eq:drv-lagrange. Nếu $f$ có các đạo hàm liên tục tới cấp $n + 1$, sai số của nó là @eq:drv-interp-error. Đó là một đạo hàm của $f$ chia cho $(n + 1)!$, nhân với tích nút $w$.
+- Trên các nút cách đều, các đa thức đi qua hàm Runge $1/(1 + 25x^2)$ phân kì gần hai đầu. Với 21 nút, sai số lớn nhất là 60. Các đạo hàm cấp cao tăng như $5^{n+1}$, và với 11 nút, $\lvert w \rvert$ gần hai đầu gấp 87 lần ở giữa.
+- Các nút Chebyshev @eq:drv-chebyshev cho $\lvert w \rvert \le 2^{-n}$ trên $[-1; 1]$, giá trị lớn nhất nhỏ nhất có thể. Trên các nút đó, sai số với hàm Runge giảm từ 0,40 với 5 nút xuống 0,015 với 21 nút. Chúng chỉ giúp được khi bạn chọn được chỗ lấy mẫu.
+- Một spline bậc ba tự nhiên nối các đa thức bậc ba @eq:drv-spline-piece với đạo hàm cấp một và cấp hai liên tục, và $s'' = 0$ ở hai đầu. Các đạo hàm cấp hai của nó là nghiệm của hệ ba đường chéo @eq:drv-spline-system, giải trong thời gian tỉ lệ với $n$. Giả sử $f$ có các đạo hàm liên tục tới cấp bốn và thỏa mãn các điều kiện biên. Khi đó sai số giảm như $h^4$, còn sai số của hệ số góc giảm như $h^3$. Một điều kiện biên sai làm hỏng cả hai gần hai đầu.
+- Theo spline qua các mốc thời gian của Bolt, tốc độ cao nhất của anh là 12,37 m/s tại 64,6 m. Điểm tại 0 m, nơi anh xuất phát từ trạng thái nghỉ, gây ra một chỗ trũng giả gần 25 m. Hệ số góc của một spline là một tổng có trọng số của các thời điểm, với độ bất định @eq:drv-spline-u. Nó bằng 0,35 m/s tại 50 m và 0,56 m/s tại đỉnh. Các mốc thời gian không thể định vị đỉnh giữa hai vạch.
+- Nhiễu độc lập $\sigma$ trên các số đọc cho sai phân trung tâm nhiễu $\sigma/(\sqrt2\,h)$ và sai phân cấp hai nhiễu $\sqrt6\,\sigma/h^2$, @eq:drv-noise. Bước tốt nhất cho hệ số góc, @eq:drv-noisy-step, tăng như $\sigma^{1/3}$. Với lò xo mô phỏng, bước đó là 0,044 s. Bước 0,04 s cho sai số 0,019 m/s, so với 0,065 m/s ở 0,01 s.
+- Hệ số góc của đường thẳng bình phương tối thiểu qua $2m + 1$ số đọc, @eq:drv-line-slope, dùng mọi số đọc. Nhiễu của nó giảm như $m^{-3/2}$ và sai số cắt cụt của nó là @eq:drv-line-bias. Qua 13 số đọc, nó giảm một nửa sai số của sai phân trung tâm tốt nhất. Đó là bộ lọc Savitzky-Golay đơn giản nhất.
+- Trong bài thực hành, các số đọc mô phỏng của một chiếc điện thoại bị đẩy trên mặt bàn có nhiễu 0,0314 m/s². Nhiễu của độ giật theo đúng $\sigma/(\sqrt2\,h)$ trong phạm vi 4 phần trăm ở ba bước. Lúc dừng, gia tốc nhảy bậc, và sai phân tăng như $1/h$ mà không hội tụ.
+- Gia tốc hãm $2{,}451$ m/s² và thời gian trượt cho tốc độ $v_\mathrm{p} = 1{,}140 \pm 0{,}010$ m/s khi bắt đầu trượt. Quãng trượt dài $0{,}265 \pm 0{,}005$ m. Với 0,363 m của thước, còn lại 0,098 m cho cú đẩy, nằm trong khoảng mà các tốc độ cho phép.
+- Bằng chứng trong chương bác bỏ ba quan niệm sai. Bước nhỏ hơn không phải lúc nào cũng tốt hơn, và đa thức qua nhiều điểm hơn không nhất thiết khớp hơn. Đạo hàm của số liệu kém chắc chắn hơn chính số liệu.
+
 ## Kí hiệu
 
 | Kí hiệu | Ý nghĩa | Mục |
@@ -37,3 +48,13 @@ reviewed_by: ""
 | $h_+$, $h_0$ | các bước tốt nhất của sai phân tiến và sai phân trung tâm | @sec:drv-best-step |
 | $c_j$ | hằng số của số hạng chứa $h^{2j}$ trong sai số trung tâm | @sec:drv-richardson |
 | $T_{i,j}$ | phần tử ở hàng $i$ và cột $j$ của bảng Richardson | @sec:drv-richardson |
+| $L_j$ | đa thức Lagrange của nút $j$ | @sec:drv-interpolation |
+| $w$ | tích nút $\prod_j (x - x_j)$ | @sec:drv-interpolation |
+| $m_i$ | đạo hàm cấp hai của một spline tại nút $i$ | @sec:drv-interpolation |
+| $w_j$ | trọng số của giá trị tại nút $j$ trong hệ số góc của một spline | @sec:drv-interpolation |
+| $\sigma$ | độ lệch chuẩn của nhiễu của một số đọc | @sec:drv-noisy-data |
+| $h_\sigma$ | bước tốt nhất của sai phân trung tâm với các số đọc có nhiễu | @sec:drv-noisy-data |
+| $\hat b$ | hệ số góc của đường thẳng bình phương tối thiểu qua một cửa sổ | @sec:drv-noisy-data |
+| $a_\mathrm{f}$ | gia tốc hãm của điện thoại do ma sát | @sec:drv-phone-lab |
+| $v_\mathrm{p}$ | tốc độ của điện thoại khi bắt đầu trượt | @sec:drv-phone-lab |
+| $t_\mathrm{p}$, $t_\mathrm{s}$ | thời điểm bắt đầu trượt và thời điểm dừng | @sec:drv-phone-lab |

@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-03-slices.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'(a)~the hill': '(a)~ngọn đồi'
+'(b)~the constant of the tail': '(b)~hằng số của cái đuôi'
+'Two graphs with the same x axis from 0 to 1.6 nanometres. Panel a: the potential energy climbs steeply to a rounded top of 2.4 electronvolts at 0.6 and falls more slowly. A dashed line at 1 electronvolt cuts it at x 1 and x 2. Between these points the grey part of the hill is cut into thin upright slices. Panel b: kappa is zero at x 1, rises to 6 per nanometre above the top of the hill and falls back to zero at x 2. The area under the curve is grey.': 'Hai đồ thị có cùng trục x từ 0 đến 1,6 nanômét. Hình a: thế năng lên dốc nhanh đến một đỉnh tròn 2,4 electronvôn ở 0,6 rồi giảm chậm hơn. Một đường đứt nét ở 1 electronvôn cắt nó tại x 1 và x 2. Giữa hai điểm này, phần đồi tô xám được cắt thành những lát mỏng thẳng đứng. Hình b: kappa bằng không tại x 1, tăng đến 6 trên nanômét ở đỉnh đồi rồi giảm về không tại x 2. Diện tích dưới đường cong được tô xám.'

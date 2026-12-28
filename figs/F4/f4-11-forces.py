@@ -1,6 +1,6 @@
 """F4, Chapter 11, fig:grn-forces. The forces at the bag, and the slope of the cord with its drop.
 
-Drawn as a sketch, not to scale: the nails 4 units apart, the bag at x' = 1.4, the dip d = 0.8, so that the angles
+Drawn as a sketch, not to scale: the posts 4 units apart, the bag at x' = 1.4, the dip d = 0.8, so that the angles
 show. (a) The two straight pieces, the pulls FT along them at the bag (accent arrows of length 0.9), the weight F
 down (ink), the dip d and the lengths x' and L - x'. (b) The slope u' (u counted down): d/x' = 0.571 on the left and
 -d/(L - x') = -0.308 on the right (asserted), with the drop F/FT = d/x' + d/(L - x') = 0.879 at x' as a double arrow.

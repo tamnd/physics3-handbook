@@ -1,25 +1,25 @@
 ---
 title: Nhiệt độ sôi
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/03-bol-boiling-point.md
-source_hash: "714fdd15"
+source_hash: "24ad74fd"
 translator: agent
 reviewed_by: ""
 ---
 
 Chương 6 lấy nhiệt độ sôi trên Phan Xi Păng, $\qty{89.5}{°C}$, từ một bảng. Từ đó chương ấy thấy luộc trứng ở đó lâu hơn 43 phần trăm (@ex:cok-fansipan). Chương ấy chưa nói vì sao nước sôi ở nhiệt độ thấp hơn, nhưng hai mục trước đã có đủ các mảnh ghép. Trên núi, không khí ép ít hơn, và hơi nước có áp suất tăng theo nhiệt độ. Đặt hai điều ấy cạnh nhau, và nhiệt độ sôi hiện ra.
 
-## Áp suất hơi bão hòa
+## Áp suất hơi bão hoà
 
 Hơi trong cái lọ đậy kín của @fig:bol-evaporation b thôi tăng khi số phân tử trở lại nước bằng số phân tử rời đi. Khi đó áp suất của hơi có một giá trị chỉ phụ thuộc vào nhiệt độ.
 
-::: definition def:bol-saturation (Áp suất hơi bão hòa)
-**Áp suất hơi bão hòa** $p_\mathrm{s}(T)$ của một chất lỏng là áp suất của hơi cân bằng với chất lỏng ở nhiệt độ $T$. Trong sự cân bằng này, mỗi giây số phân tử đi vào chất lỏng bằng số phân tử rời khỏi nó. Với nước, đó là một tính chất của nước và của $T$, cho mặt phẳng của nước tinh khiết.
+::: definition def:bol-saturation (Áp suất hơi bão hoà)
+**Áp suất hơi bão hoà** $p_\mathrm{s}(T)$ của một chất lỏng là áp suất của hơi cân bằng với chất lỏng ở nhiệt độ $T$. Trong sự cân bằng này, mỗi giây số phân tử đi vào chất lỏng bằng số phân tử rời khỏi nó. Với nước, đó là một tính chất của nước và của $T$, cho mặt phẳng của nước tinh khiết.
 :::
 
 Bộ dữ liệu `water-properties` cho $p_\mathrm{s}$ của nước từ $\qty{0.01}{°C}$ đến $\qty{150}{°C}$ [@lemmon2026]. Nó bằng $\qty{0.612}{kPa}$ ở $\qty{0.01}{°C}$ và $\qty{2.34}{kPa}$ ở $\qty{20}{°C}$. Ở $\qty{60}{°C}$ nó là $\qty{19.9}{kPa}$, ở $\qty{100}{°C}$ là $\qty{101.4}{kPa}$, và ở $\qty{120}{°C}$ là $\qty{198.7}{kPa}$. @fig:bol-vapour-pressure vẽ đường cong này. Lúc đầu nó tăng chậm, rồi tăng dốc, và gần nhiệt độ phòng nó gấp đôi sau khoảng mỗi $\qty{12}{K}$.
 
 ::: figure fig:bol-vapour-pressure {fig=b1-07-vapour-pressure width=0.85}
-Áp suất hơi bão hòa của nước theo nhiệt độ, từ bộ dữ liệu `water-properties` [@lemmon2026]. Các đường chấm đánh dấu áp suất của khí quyển chuẩn ở Hà Nội, Đà Lạt, trên Phan Xi Păng và trên Everest [@ussa1976]. Mỗi đường gặp đường cong tại nhiệt độ sôi của nơi đó: $\qty{99.9}{°C}$, $\qty{95.0}{°C}$, $\qty{89.5}{°C}$ và $\qty{70.2}{°C}$.
+Áp suất hơi bão hoà của nước theo nhiệt độ, từ bộ dữ liệu `water-properties` [@lemmon2026]. Các đường chấm đánh dấu áp suất của khí quyển chuẩn ở Hà Nội, Đà Lạt, trên Phan Xi Păng và trên Everest [@ussa1976]. Mỗi đường gặp đường cong tại nhiệt độ sôi của nơi đó: $\qty{99.9}{°C}$, $\qty{95.0}{°C}$, $\qty{89.5}{°C}$ và $\qty{70.2}{°C}$.
 :::
 
 Vì sao dốc như vậy? Một phân tử cần khoảng 18 lần $k_\mathrm{B}T$ để rời khỏi nước (@sec:bol-phase-changes). Chỉ một phần nhỏ phân tử có nhiều năng lượng như thế, và phần ấy tăng nhanh khi nhiệt độ tăng. Trong chất khí, phần phân tử có năng lượng lớn hơn $\varepsilon$ biến đổi gần như theo $e^{-\varepsilon/(k_\mathrm{B}T)}$. Với $\varepsilon/k_\mathrm{B} = L_\mathrm{v}M/R$, bước từ $\qty{25}{°C}$ lên $\qty{35}{°C}$ nhân phần ấy lên
@@ -28,14 +28,14 @@ với $L_\mathrm{v} = \qty{2430}{kJ/kg}$ ở $\qty{30}{°C}$. Dữ liệu cho $5
 
 ## Khi nào bọt hơi hình thành
 
-Điều gì xảy ra trong một cái nồi được đun từ dưới? Gần đáy nóng, một bọt hơi nhỏ hình thành. Hơi trong bọt có áp suất bão hòa của nước quanh nó, $p_\mathrm{s}(T)$. Từ bên ngoài, nước ép lên bọt (@fig:bol-bubble). Lực ép đó bằng áp suất của không khí trên nồi cộng với trọng lượng của lớp nước phía trên bọt. Bọt chỉ lớn lên được nếu hơi đẩy ra ít nhất mạnh bằng nước ép vào. Nếu không, bọt xẹp lại, và nồi reo nhưng không sôi.
+Điều gì xảy ra trong một cái nồi được đun từ dưới? Gần đáy nóng, một bọt hơi nhỏ hình thành. Hơi trong bọt có áp suất bão hoà của nước quanh nó, $p_\mathrm{s}(T)$. Từ bên ngoài, nước ép lên bọt (@fig:bol-bubble). Lực ép đó bằng áp suất của không khí trên nồi cộng với trọng lượng của lớp nước phía trên bọt. Bọt chỉ lớn lên được nếu hơi đẩy ra ít nhất mạnh bằng nước ép vào. Nếu không, bọt xẹp lại, và nồi reo nhưng không sôi.
 
 ::: figure fig:bol-bubble {fig=b1-07-bubble width=0.75}
 Một bọt hơi ở đáy nồi, ở độ sâu $d$ dưới mặt nước, không theo tỉ lệ. Hơi bên trong đẩy ra với $p_\mathrm{s}(T)$. Nước ép vào với áp suất $p$ của không khí cộng $\rho g d$. Bọt lớn lên khi $p_\mathrm{s}(T) \geq p + \rho g d$.
 :::
 
 ::: definition def:bol-boiling-point (Nhiệt độ sôi)
-**Nhiệt độ sôi** $T_\mathrm{b}$ của một chất lỏng dưới áp suất $p$ là nhiệt độ mà tại đó áp suất hơi bão hòa của nó bằng $p$:
+**Nhiệt độ sôi** $T_\mathrm{b}$ của một chất lỏng dưới áp suất $p$ là nhiệt độ mà tại đó áp suất hơi bão hoà của nó bằng $p$:
 $$ p_\mathrm{s}(T_\mathrm{b}) = p . $$ {#eq:bol-boiling}
 Ở $T_\mathrm{b}$, các bọt hơi có thể lớn lên bên trong chất lỏng, và chất lỏng sôi.
 :::
@@ -58,7 +58,7 @@ Gần $\qty{100}{°C}$, các điều kiện này đúng đến mức nào? Ở $
 @eq:bol-cc nói rằng $\ln p_\mathrm{s}$ nằm trên một đường thẳng theo $1/T$, với độ dốc $-L_\mathrm{v}M/R$. @fig:bol-clausius kiểm tra điều này trên dữ liệu. Từ $\qty{80}{°C}$ đến $\qty{120}{°C}$, đường thẳng vẽ từ $\qty{100}{°C}$ lệch khỏi dữ liệu không quá 2 phần trăm. Xa điểm xuất phát, nó trôi dần ra xa. Ở $\qty{20}{°C}$ nó cho $\qty{2.84}{kPa}$, cao hơn 21 phần trăm, vì ở đó $L_\mathrm{v}$ lớn hơn.
 
 ::: figure fig:bol-clausius {fig=b1-07-clausius width=0.85}
-Kiểm tra phương trình Clausius-Clapeyron. Các chấm là lôgarit tự nhiên của áp suất hơi bão hòa của nước, tính bằng kilôpascan, theo $1/T$. Chúng lấy từ bộ dữ liệu `water-properties`, cứ mười hàng lấy một [@lemmon2026]. Đường thẳng là @eq:bol-cc, xuất phát từ nhiệt độ sôi ở $\qty{101.325}{kPa}$ với $L_\mathrm{v} = \qty{2256}{kJ/kg}$. Ở nhiệt độ thấp, dữ liệu cong khỏi đường thẳng, vì ở đó $L_\mathrm{v}$ lớn hơn.
+Kiểm tra phương trình Clausius-Clapeyron. Các chấm là lôgarit tự nhiên của áp suất hơi bão hoà của nước, tính bằng kilôpascan, theo $1/T$. Chúng lấy từ bộ dữ liệu `water-properties`, cứ mười hàng lấy một [@lemmon2026]. Đường thẳng là @eq:bol-cc, xuất phát từ nhiệt độ sôi ở $\qty{101.325}{kPa}$ với $L_\mathrm{v} = \qty{2256}{kJ/kg}$. Ở nhiệt độ thấp, dữ liệu cong khỏi đường thẳng, vì ở đó $L_\mathrm{v}$ lớn hơn.
 :::
 
 ## Sôi trên núi
@@ -74,7 +74,7 @@ Hãy tìm nhiệt độ sôi của nước trên đỉnh Phan Xi Păng, nơi kh�
 $$ \frac{1}{T_\mathrm{b}} = \qty{2.68010e-3}{K^{-1}} + \qty{2.0458e-4}{K^{-1}} \times 0.3863 = \qty{2.75913e-3}{K^{-1}} , $$
 nên $T_\mathrm{b} = \qty{362.43}{K} = \qty{89.28}{°C}$.
 
-*Dữ liệu.* Bộ dữ liệu có $\qty{67.898}{kPa}$ ở $\qty{89.131}{°C}$ và $\qty{69.530}{kPa}$ ở $\qty{89.755}{°C}$. Giữa hai hàng, $\ln p_\mathrm{s}$ gần như là một đường thẳng theo $T$. Áp suất $\qty{68.86}{kPa}$ nằm ở phần $\ln(68{,}86/67{,}898)/\ln(69{,}530/67{,}898) = 0{,}590$ của bước, nên $T_\mathrm{b} = 89{,}131 + 0{,}590 \times 0{,}624 = \qty{89.50}{°C}$.
+*Dữ liệu.* Bộ dữ liệu có $\qty{67.898}{kPa}$ ở $\qty{89.131}{°C}$ và $\qty{69.530}{kPa}$ ở $\qty{89.755}{°C}$. Giữa hai hàng, $\ln p_\mathrm{s}$ gần như là một đường thẳng theo $T$. Áp suất $\qty{68.86}{kPa}$ nằm ở phần $\ln(68{,}86/67{,}898)/\ln(69{,}530/67{,}898) = 0{,}592$ của bước, nên $T_\mathrm{b} = 89{,}131 + 0{,}592 \times 0{,}624 = \qty{89.50}{°C}$.
 
 *Kiểm tra.* Phương trình thấp hơn dữ liệu $\qty{0.22}{K}$. Ở $\qty{90}{°C}$, $L_\mathrm{v}$ thật lớn hơn giá trị ở $\qty{100}{°C}$, và @eq:bol-cc bỏ qua điều đó. Nhiệt độ sôi của Chương 6, $\qty{89.5}{°C}$, chính là giá trị này của dữ liệu.
 :::

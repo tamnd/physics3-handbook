@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cầu vồng tại nhà"
 source: content/B1-physics-of-everyday-things/10-colour-and-light/06-col-rainbow-lab.md
-source_hash: "cf26a8cd"
+source_hash: "a319bf6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Khoảng năm 1304, Theodoric xứ Freiberg đổ đầy nước vào một bìn
 ::: lab lab:col-rainbow (Cầu vồng tại nhà) {kind=home kit=phone}
 *Mục tiêu.* Hắt cầu vồng của một cốc nước tròn lên một tấm bìa, và đo vị trí mép đỏ của nó ở năm khoảng cách. Tìm góc cầu vồng từ hệ số góc của một đường thẳng. Đo cầu vồng của một vòi tưới vườn theo độ cao của Mặt Trời. Xem màu sắc và sự phân cực của ánh sáng tán xạ bởi nước pha sữa.
 
-*Dụng cụ.* Một cốc thủy tinh tròn, thành thẳng, bề ngang khoảng $\qty{7}{cm}$, đổ đầy nước. Một tấm bìa trắng cỡ A3, giữa có cắt một khe rộng $\qty{8}{cm}$ và cao $\qty{2}{cm}$. Ánh nắng qua cửa sổ, hoặc một đèn pin sáng đặt cách xa ít nhất $\qty{2}{m}$. Một cây thước, một thước dây và một quyển sách để dựng tấm bìa. Cho phần thứ hai, một vòi tưới vườn có đầu phun, một cây gậy dài $\qty{1}{m}$ và một chiếc điện thoại có ứng dụng miễn phí phyphox. Công cụ Inclination của nó đọc góc. Cho phần thứ ba, một cốc nước trong có vài giọt sữa, và một màng phân cực hoặc kính râm phân cực.
+*Dụng cụ.* Một cốc thủy tinh tròn, thành thẳng, bề ngang khoảng $\qty{7}{cm}$, đổ đầy nước. Một tấm bìa trắng cỡ A3, giữa có cắt một khe rộng $\qty{8}{cm}$ và cao $\qty{2}{cm}$. Một đèn pin sáng đặt cách xa ít nhất $\qty{2}{m}$, ngang tầm cốc. Cũng có thể dùng ánh nắng qua cửa sổ khi Mặt Trời chỉ cách đường chân trời vài độ. Một cây thước, một thước dây và một quyển sách để dựng tấm bìa. Cho phần thứ hai, một vòi tưới vườn có đầu phun, một cây gậy dài $\qty{1}{m}$ và một chiếc điện thoại có ứng dụng miễn phí phyphox. Công cụ Inclination của nó đọc góc. Cho phần thứ ba, một cốc nước trong có vài giọt sữa, và một màng phân cực hoặc kính râm phân cực.
 
 ::: safety
 Không bao giờ nhìn vào Mặt Trời, dù trực tiếp hay qua cốc nước. Trong phần vòi tưới, Mặt Trời ở sau lưng bạn, nên hãy giữ nó ở đó. Không bao giờ nhìn vào một đèn pin sáng từ gần. Giữ nước tránh xa ổ cắm, dây điện và bộ sạc của đèn pin, và lau nước đổ ngay lập tức.
@@ -25,7 +25,7 @@ Phần thứ nhất nhìn từ trên xuống, đúng tỉ lệ. Ánh sáng đi l
 
 *Cách làm.*
 
-1. Làm tối căn phòng, trừ chùm ánh nắng hay chùm đèn pin. Đặt cốc trong chùm sáng, và tấm bìa giữa nguồn sáng và cốc, sao cho chùm sáng đi qua khe.
+1. Làm tối căn phòng, trừ chùm ánh nắng hay chùm đèn pin. Đặt cốc trong chùm sáng, và tấm bìa giữa nguồn sáng và cốc, sao cho chùm sáng đi qua khe. Chùm sáng phải nằm ngang. Một chùm chiếu chếch xuống sẽ đi xiên qua cốc, và cầu vồng trên bìa nhỏ đi. Khi Mặt Trời cao $\qty{10}{°}$, nó nhỏ đi hơn $\qty{1}{°}$.
 2. Nhìn lên tấm bìa cạnh khe, ở mặt hướng về cốc. Một dải màu hiện ra ở mỗi bên, màu đỏ ở phía ngoài. Dịch tấm bìa một chút cho tới khi các dải nét nhất.
 3. Đo $d$ từ tấm bìa tới tâm cốc. Đo $s$ từ giữa khe tới mép đỏ của dải ở một bên. Lặp lại cho bên kia, và lấy trung bình.
 4. Lặp lại với $d$ từ $\qty{8}{cm}$ tới $\qty{16}{cm}$, mỗi bước $\qty{2}{cm}$.

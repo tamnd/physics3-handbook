@@ -1,0 +1,11 @@
+# The labels of figs/Q2/q2-04-bonds.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$4.48$': '$4{,}48$'
+'$4.56$': '$4{,}56$'
+'(a)~the whole well': '(a)~cả cái giếng'
+'(b)~the bottom': '(b)~đáy giếng'
+'Panel a: the potential energy of two hydrogen atoms against their distance from 30 to 250 picometres. The curve falls to zero at 74 and rises towards a dashed line at 4.75 electronvolts. Two short lines lie close together near the bottom. From each an arrow rises to the dashed line, 4.48 from the upper one and 4.56 from the lower one. Panel b: the bottom enlarged, to 0.5 electronvolts. The line of H 2 lies at 0.27, the line of D 2 at 0.19.': 'Hình a: thế năng của hai nguyên tử hiđrô theo khoảng cách giữa chúng, từ 30 đến 250 picômét. Đường cong xuống đến không tại 74 rồi đi lên về phía một đường đứt nét ở 4,75 electronvôn. Hai vạch ngang ngắn nằm sát nhau ở gần đáy. Từ mỗi vạch có một mũi tên đi lên đến đường đứt nét, dài 4,48 từ vạch trên và 4,56 từ vạch dưới. Hình b: phần đáy phóng to, đến 0,5 electronvôn. Vạch của H 2 nằm ở 0,27, vạch của D 2 ở 0,19.'

@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-12-sum-waves.py in Vietnamese.
+'(a)~two waves, $L = 2\pi/\delta k$': '(a)~hai sóng, $L = 2\pi/\delta k$'
+'(b)~five waves': '(b)~năm sóng'
+'Two graphs side by side, each of a wave against the position from minus 1.5 to 1.5 in units of 2 pi over delta k. Graph a: the sum of two waves, an oscillation whose size swells and shrinks inside a dashed envelope; it has three swellings, at minus 1, 0 and 1. Graph b: the sum of five waves, a tall narrow burst of oscillation at 0 and again at minus 1 and 1, with small ripples between them.': 'Hai đồ thị đặt cạnh nhau, mỗi đồ thị là một sóng theo vị trí từ âm 1,5 đến 1,5 tính theo đơn vị 2 pi chia delta k. Đồ thị a: tổng của hai sóng, một dao động có biên độ phình ra rồi co lại trong một đường bao nét đứt; nó có ba chỗ phình, tại âm 1, tại 0 và tại 1. Đồ thị b: tổng của năm sóng, một chùm dao động cao và hẹp tại 0, lặp lại tại âm 1 và tại 1, giữa chúng là những gợn nhỏ.'

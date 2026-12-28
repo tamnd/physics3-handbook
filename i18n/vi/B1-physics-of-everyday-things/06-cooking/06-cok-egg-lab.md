@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: trứng và sô cô la"
 source: content/B1-physics-of-everyday-things/06-cooking/06-cok-egg-lab.md
-source_hash: "c6665bad"
+source_hash: "9775a7da"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Làm cùng một người lớn trong bếp. Nước sôi gây bỏng, nên hãy
 2. Đun nồi nước tới khi sôi mạnh, không đậy nắp và để lửa to.
 3. Thả một quả nhỏ, một quả vừa và một quả to lấy từ tủ lạnh vào nước, và bấm giờ.
 4. Sau $\qty{4}{min}$, vớt cả ba quả sang bát nước đá, và để chúng ở đó $\qty{2}{min}$.
-5. Lặp lại với các quả còn lại, trong $\qty{5}{min}$ và trong $\qty{6}{min}$.
+5. Để các quả còn lại trong tủ lạnh cho tới lượt của chúng. Đun nước sôi mạnh trở lại, rồi lặp lại với ba quả trong $\qty{5}{min}$ và với ba quả cuối trong $\qty{6}{min}$.
 6. Bóc vỏ mỗi quả, cắt đôi ngang chỗ rộng nhất, và đo bề rộng $2a$ của phần còn lỏng.
 
 *Cách làm, phần 2.*

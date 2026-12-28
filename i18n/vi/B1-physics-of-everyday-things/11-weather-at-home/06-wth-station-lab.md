@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: trạm thời tiết tại nhà"
 source: content/B1-physics-of-everyday-things/11-weather-at-home/06-wth-station-lab.md
-source_hash: "8bbc96b1"
+source_hash: "080d09e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Trung bình, cốc đọc thấp hơn điểm sương của sân bay $\qty{0.6}{
 Cốc so với sân bay, trong bảy ngày của tháng 10 năm 2024 ở Nội Bài. (a)~Điểm sương từ cốc so với điểm sương trong bản tin của sân bay. (b)~Chân mây tính theo @eq:wth-cloud-base với số đọc của cốc, so với chân mây trong bản tin. Các đường nét đứt đánh dấu chỗ hai giá trị bằng nhau. Các số đọc của cốc là mô phỏng, không phải đo được; các giá trị của sân bay là bản tin thật [@smith2011].
 :::
 
-*Mô hình và giới hạn.* Các số đọc mô phỏng cho thấy cỡ của sai số, chứ không kiểm chứng được phương pháp. Cốc thật đọc thấp vì một lí do đơn giản: nước đọng ở mặt ngoài của thành cốc, và thành cốc ấm hơn nước bên trong một chút. Cốc kim loại mỏng và khuấy đều làm khoảng chênh này nhỏ. Sân bay báo $T$ và $T_\mathrm{d}$ theo độ nguyên và chân mây theo bước $\qty{100}{ft}$, khoảng $\qty{30}{m}$, nên các giá trị của sân bay cũng có sai số. Nhà bạn có thể cách sân bay hàng chục kilômét. Quy tắc chân mây giả định không khí được khuấy đều từ mặt đất lên tới mây, điều này đúng nhất vào những buổi chiều nắng. Ngày 17 tháng 10, chân mây trong bản tin cao hơn quy tắc $\qty{275}{m}$; một đám mây tích riêng lẻ có thể cao hơn hoặc thấp hơn các đám bên cạnh.
+*Mô hình và giới hạn.* Các số đọc mô phỏng cho thấy cỡ của sai số, chứ không kiểm chứng được phương pháp. Cốc thật đọc thấp vì một lí do đơn giản: nước đọng ở mặt ngoài của thành cốc, và thành cốc ấm hơn nước bên trong một chút. Cốc kim loại mỏng và khuấy đều làm khoảng chênh này nhỏ. Sân bay báo $T$ và $T_\mathrm{d}$ theo độ nguyên và chân mây theo bước $\qty{100}{ft}$, khoảng $\qty{30}{m}$, nên các giá trị của sân bay cũng có sai số. Nhà bạn có thể cách sân bay hàng chục kilômét. Quy tắc chân mây giả định không khí được khuấy đều từ mặt đất lên tới mây, điều này đúng nhất vào những buổi chiều nắng. Ngày 17 tháng 10, chân mây trong bản tin cao hơn $\qty{338}{m}$ so với quy tắc áp dụng cho số liệu của sân bay. Một đám mây tích riêng lẻ có thể cao hơn hoặc thấp hơn các đám bên cạnh.
 
 *Câu hỏi.* Khi không có khói, cái chai có tạo ra làn mù không, và khói đã thay đổi nó ra sao? Vào một ngày nồm, điểm sương chỉ cách nhiệt độ không khí chưa tới một độ. Quy tắc cho chân mây ở độ cao nào, và bạn có nhìn thấy đỉnh một toà nhà cao trong thành phố của mình không?
 :::

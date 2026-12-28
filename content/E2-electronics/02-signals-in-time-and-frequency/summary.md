@@ -14,6 +14,11 @@ title: Summary
 - A square wave at the corner of a low-pass keeps nearly its full swing; the sines and the time constant of E1 give the same wave, with rounded corners. A filter does not cut sharply at its corner.
 - The series RLC circuit gives a band-pass, across $R$, with $H = 1/(1 + \mathrm{i}Q(x - 1/x))$: the peak is at $f_0$, the bandwidth is $f_0/Q$, and the slopes are $20$ dB per decade. Across $C$ it gives a low-pass of the second order, with the gain $Q$ at $f_0$ and a fall of $40$ dB per decade above it.
 - The step response of the RLC low-pass overshoots and rings when $Q > 0.5$, with an overshoot $\mathrm{e}^{-\pi\gamma/\omega_\mathrm{d}}$, and creeps with no overshoot when $Q \le 0.5$. A tall peak in the frequency response goes with long ringing in time: the ringing lasts about $Q$ periods.
+- The step response and the frequency response describe one circuit. The rise time $t_\mathrm{r}$, from 10 to 90 percent of a step, and the corner of a low-pass with no peak obey $t_\mathrm{r}f_\mathrm{c} \approx 0.35$; for the RC low-pass $t_\mathrm{r} = RC\ln 9$. Rise times of stages in a chain add roughly in squares.
+- A square wave through a low-pass keeps its levels and loses its edges; through a high-pass it keeps its edges and its tops sag, by $\pi f_\mathrm{L}/f$ of the amplitude when the corner $f_\mathrm{L}$ is far below the frequency $f$ of the wave.
+- The lumped model, in which each wire is a node, holds while the circuit is short against the wavelength, $\ell < \lambda/10 = v/(10f)$, or, for edges, while the delay along it is less than about $t_\mathrm{r}/3.5$. A change moves along a cable at $v = 1/\sqrt{L'C'}$, about two thirds of $c$, and the cable has the characteristic impedance $Z_0 = \sqrt{L'/C'}$. Inside the lumped model a wire is still a small resistance and inductance.
+- A sound card is a two-channel generator and recorder for about $\qty{20}{Hz}$ to $\qty{20}{kHz}$. Its input is a high-pass with $f_\mathrm{L}$ of a few hertz, an input resistance of $\qty{10}{kΩ}$ to $\qty{50}{kΩ}$ and a full scale near $\qty{1}{V}$, beyond which it clips; it samples at, say, $\qty{48}{kHz}$ and records only below half that. Its numbers become volts after a calibration against a multimeter, and its input must be kept away from the mains and from large voltages.
+- A Bode plot is measured by reading the input and the output of a filter on two channels and taking the ratio of the amplitudes and the difference of the phases, found by fitting a sine. Before building, run the measurement in thought with real numbers: the load of the input, the resistance of the coil and the full scale change what is read, and the models must include them.
 
 ## Symbols
 
@@ -24,3 +29,10 @@ title: Summary
 | $f_\mathrm{c}$ | the corner frequency of a first-order filter, $1/(2\pi RC)$ | @sec:sig-frequency-response |
 | $G_\mathrm{dB}$ | a gain in decibels, $20\log_{10}\lvert H\rvert$ | @sec:sig-bode |
 | $x$ | the frequency over the resonance frequency, $\omega/\omega_0$ | @sec:sig-second-order |
+| $t_\mathrm{r}$ | the rise time of a step response, from 10 to 90 percent | @sec:sig-time-and-frequency |
+| $f_\mathrm{L}$ | the corner of a high-pass at the low end of a band | @sec:sig-time-and-frequency |
+| $\ell$ | the length of a circuit or a cable | @sec:sig-lumped |
+| $L'$ | the inductance of a cable for each metre | @sec:sig-lumped |
+| $C'$ | the capacitance of a cable for each metre | @sec:sig-lumped |
+| $Z_0$ | the characteristic impedance of a cable | @sec:sig-lumped |
+| $C_\mathrm{in}$ | the coupling capacitor of an input | @sec:sig-sound-card |

@@ -35,10 +35,10 @@ def neutron_diffractometer(c):
     c.polygon([(-2.4, -0.9), (-0.8, -0.9), (-0.8, 0.9), (-2.4, 0.9)], fill="light", color="ink", width=style.CTRL)
     c.text((-1.6, 0.9), "reactor", pos="above", size="footnotesize", gap=3)
     c.polygon([(-1.6, -0.35), (-1.0, -0.35), (-1.0, 0.35), (-1.6, 0.35)], color="ink", width=style.CTRL)
-    c.text((-1.3, -0.35), "moderator", pos="below", size="footnotesize", gap=3)
+    c.text((-1.6, -0.35), "moderator", pos="below", size="footnotesize", gap=3)
     for s in (1, -1):
         c.segment((-0.8, s * 0.09), (0.4, s * 0.09), color="ink", width=1.6)
-    c.text((-0.2, -0.09), "collimator", pos="below", size="footnotesize", gap=3)
+    c.text((-0.1, -0.09), "collimator", pos="below", size="footnotesize", gap=3)
     m = (1.3, 0.0)
     c.segment((-1.3, 0), m, color="accent", width=style.VECTOR)
     half = [rot(p, TB) for p in ((-0.45, -0.05), (0.45, -0.05), (0.45, 0.05), (-0.45, 0.05))]
@@ -59,6 +59,6 @@ def neutron_diffractometer(c):
     box = [rot(p, det) for p in ((-0.12, -0.15), (0.2, -0.15), (0.2, 0.15), (-0.12, 0.15))]
     c.polygon([(cc[0] + x, cc[1] + y) for x, y in box], fill="light", color="ink", width=style.CTRL)
     c.segment(s, (cc[0] - 0.12 * v[0], cc[1] - 0.12 * v[1]), color="accent", width=style.CTRL)
-    c.text((cc[0] + 0.05, cc[1] - 0.2), "detector", pos="below", size="footnotesize", gap=3)
+    c.text((cc[0] - 0.15, cc[1] - 0.2), "detector", pos="below", size="footnotesize", gap=3)
     c.angle(s, cc, (s[0] + u[0], s[1] + u[1]), label=r"2\theta", r=26)
     c.arc(s, R + 0.45, det - 12, det + 12, color="ink", width=style.CTRL, arrow="<->")

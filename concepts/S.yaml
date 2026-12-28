@@ -813,6 +813,12 @@
     vi: sự giật lùi
   home: S15/07-momentum-is-conserved/05-mom-recoil
   prerequisites: [conservation-of-momentum-s15, closed-system]
+- id: ballistic-pendulum-s15
+  term:
+    en: ballistic pendulum
+    vi: con lắc thử đạn
+  home: S15/07-momentum-is-conserved/07-mom-ballistic-pendulum
+  prerequisites: [perfectly-inelastic-collision-s15, conservation-of-mechanical-energy-s15]
 - id: centre-of-mass-s15
   term:
     en: centre of mass
