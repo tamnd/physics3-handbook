@@ -1,0 +1,74 @@
+# E3, chapter 10, fig:dif-zones. The Fresnel zones of a point P on the axis 1.0 m behind a round hole in light of
+# 650 nm, and the light at P (eq:dif-zone-radii, der:dif-axis, eq:dif-axis): computed, not simulated. The input is the
+# number of open zones N_F = b^2 / (lambda L), from 0 to 8, so that whole numbers of zones can be set exactly; the
+# radius b = sqrt(N_F lambda L) of the hole is a readout (0 to 2.28 mm). The field at P in units of the open beam is
+# 1 - e^{-i pi N_F}, a circle of radius 1 about the point 1, drawn ideal (obliquity factor 1), so
+# I_P / I_A = 4 sin^2(pi N_F / 2). The sentence says one, two, odd or even within 0.05 of a whole number of zones,
+# few below one zone and between otherwise. At the start values, N_F = 1 (b = 0.806 mm), one open zone gives
+# I_P = 4 I_A.
+inputs:
+  - key: N
+    label:
+      en: "Open zones, <var>N</var><sub>F</sub> = <var>b</var><sup>2</sup>/(<var>λL</var>)"
+      vi: "Số đới để hở, <var>N</var><sub>F</sub> = <var>b</var><sup>2</sup>/(<var>λL</var>)"
+    min: 0
+    max: 8
+    step: 0.01
+    start: 1
+readout:
+  - key: b
+    label:
+      en: "radius of the hole <var>b</var>"
+      vi: "bán kính lỗ <var>b</var>"
+    unit: "mm"
+    digits: 3
+  - key: NF
+    label:
+      en: "number of open zones <var>N</var><sub>F</sub>"
+      vi: "số đới để hở <var>N</var><sub>F</sub>"
+    unit: ""
+    digits: 2
+  - key: I
+    label:
+      en: "light on the axis <var>I</var><sub>P</sub>/<var>I</var><sub>A</sub> = 4 sin<sup>2</sup>(π<var>N</var><sub>F</sub>/2)"
+      vi: "độ rọi năng lượng trên trục <var>I</var><sub>P</sub>/<var>I</var><sub>A</sub> = 4 sin<sup>2</sup>(π<var>N</var><sub>F</sub>/2)"
+    unit: ""
+    digits: 3
+say:
+  few:
+    en: "Less than one zone is open. Each zone turns the phasor half a turn, so this part turns it less. The light on the axis is {I} times the open beam."
+    vi: "Chưa đến một đới được để hở. Mỗi đới làm phasor quay nửa vòng, nên phần này làm nó quay ít hơn. Độ rọi năng lượng trên trục bằng {I} lần chùm sáng không bị chắn."
+  one:
+    en: "One zone is open, and the phasor makes half a turn. Its chord is the diameter, twice the field of the open beam. So the light on the axis is four times the open beam."
+    vi: "Một đới được để hở, và phasor quay nửa vòng. Dây cung của nó là đường kính, gấp đôi trường của chùm sáng không bị chắn. Vì vậy độ rọi năng lượng trên trục gấp bốn lần chùm sáng không bị chắn."
+  two:
+    en: "Two zones are open. The second turns the phasor back along the other half of the circle, and the two zones cancel. The axis is dark."
+    vi: "Hai đới được để hở. Đới thứ hai đưa phasor đi tiếp nửa vòng còn lại, trở về điểm xuất phát, và hai đới triệt tiêu nhau. Trên trục tối."
+  odd:
+    en: "{k} zones are open, an odd number. The phasor ends on the far side of the circle, and the light on the axis is about four times the open beam again."
+    vi: "Có {k} đới được để hở, một số lẻ. Phasor dừng ở phía bên kia vòng tròn, và độ rọi năng lượng trên trục lại gần bằng bốn lần chùm sáng không bị chắn."
+  even:
+    en: "{k} zones are open, an even number. The phasor closes the circle, so the axis is nearly dark."
+    vi: "Có {k} đới được để hở, một số chẵn. Phasor khép kín vòng tròn, nên trên trục gần như tối."
+  between:
+    en: "The hole holds {NF} zones, and the light on the axis is {I} times the open beam. Each zone turns the phasor half a turn. The obliquity factor shrinks the circle, but too slowly to see over eight zones."
+    vi: "Lỗ chứa {NF} đới, và độ rọi năng lượng trên trục bằng {I} lần chùm sáng không bị chắn. Mỗi đới làm phasor quay nửa vòng. Hệ số nghiêng làm vòng tròn co lại, nhưng quá chậm để thấy được trong tám đới."
+# The values come from eq:dif-zone-radii and eq:dif-axis, computed with Python. N_F = 1: b = 0.806 mm, I_P = 4 I_A.
+# N_F = 2: b = 1.140 mm, I_P = 0. N_F = 0.5: I_P = 2 I_A. N_F = 3: b = 1.396 mm, I_P = 4 I_A. N_F = 8: b = 2.280 mm.
+checks:
+  - in: {N: 1}
+    out: {b: 0.8062257748298549, NF: 1, I: 4.0, re: 2.0, say: "one"}
+  - in: {N: 2}
+    out: {b: 1.140175425099138, I: 0.0, re: 0.0, say: "two"}
+  - in: {N: 0.5}
+    out: {b: 0.570087712549569, I: 2.0, im: 1.0, say: "few"}
+  - in: {N: 3}
+    out: {b: 1.396424004376894, I: 4.0, k: 3, say: "odd"}
+  - in: {N: 4}
+    out: {b: 1.6124515496597098, I: 0.0, k: 4, say: "even"}
+  - in: {N: 1.5}
+    out: {b: 0.987420882906575, I: 2.0, say: "between"}
+  - in: {N: 8}
+    out: {b: 2.280350850198276, I: 0.0, say: "even"}
+  - in: {N: 0}
+    out: {b: 0.0, I: 0.0, say: "few"}
