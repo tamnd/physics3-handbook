@@ -1,7 +1,7 @@
 ---
 title: Giá trị trung bình và một sự cân bằng
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/07-hyd-means.md
-source_hash: "00000000"
+source_hash: "2c022688"
 translator: agent
 reviewed_by: ""
 ---

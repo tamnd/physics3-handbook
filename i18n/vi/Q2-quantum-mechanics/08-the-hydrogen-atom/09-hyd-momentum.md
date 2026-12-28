@@ -1,7 +1,7 @@
 ---
 title: Electron chuyển động nhanh chừng nào?
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/09-hyd-momentum.md
-source_hash: "00000000"
+source_hash: "df0476c1"
 translator: agent
 reviewed_by: ""
 ---

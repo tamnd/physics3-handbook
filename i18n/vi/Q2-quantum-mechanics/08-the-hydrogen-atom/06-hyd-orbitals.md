@@ -1,7 +1,7 @@
 ---
 title: Hình ảnh của một nguyên tử
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/06-hyd-orbitals.md
-source_hash: "00000000"
+source_hash: "660ea696"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Họ hàng của hiđrô
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/08-hyd-relatives.md
-source_hash: "00000000"
+source_hash: "410ccc85"
 translator: agent
 reviewed_by: ""
 ---
