@@ -1,0 +1,7 @@
+title: Diffraction
+budget: 29  # the first budget of the plan; the draft build sets it when the chapter is complete
+concepts: [huygens-fresnel-principle, fresnel-number, fraunhofer-diffraction, single-slit-pattern, airy-pattern, babinet-principle, fresnel-diffraction, fresnel-zone, zone-plate]
+figures: [e3-10-opening, e3-10-predict, e3-10-wavelets, e3-10-fresnel-number, e3-10-slit-phasors, e3-10-sinc, e3-10-slit-widths, e3-10-rectangle, e3-10-airy, e3-10-rayleigh, e3-10-exr-side-maxima, e3-10-exr-double-slit, e3-10-exr-oblique, e3-10-exr-microscope]
+sims: []
+data: []
+sources: [hecht2017, pedrotti2017, saleh2019, huygens1690, fresnel1826, kirchhoff1883, airy1835, rayleigh1879, grimaldi1665, young1804]

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/B1-physics-of-everyday-things/00-front/01-b1-how-to-use.md
-source_hash: "e49492a9"
+source_hash: "871d030d"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Khi học xong cuốn sách, bạn có thể:
 - tìm điểm sương và độ cao của chân mây từ một trạm thời tiết mà bạn tự làm tại nhà;
 - giải thích cách một vùng biến dạng và một chiếc mũ bảo hiểm làm giảm lực lên cơ thể, và ước lượng quãng đường dừng của một chiếc ô tô.
 
-Mười hai phép đo này hợp lại là cột mốc của cuốn sách. Phần cuối sách sẽ đặt chúng trên một trang, mỗi phép đo với bài thực hành của nó, mô hình của nó và kết quả với thanh sai số.
+Mười hai phép đo này hợp lại là cột mốc của cuốn sách. Bài kiểm tra cột mốc ở cuối sách đặt chúng trên một trang, mỗi phép đo với bài thực hành của nó, mô hình của nó và kết quả với thanh sai số (@sec:b1-milestone-check).
 
 ## Cuốn sách dành cho ai
 
@@ -146,6 +146,8 @@ Cuốn sách dùng đơn vị SI, và ba đơn vị của đời sống bên c�
 - Tốc độ của ô tô tính bằng km/h bên cạnh m/s, và $1\ \mathrm{m/s} = 3{,}6\ \mathrm{km/h}$.
 
 Gia tốc rơi tự do là $g = \const{g}$, trừ khi một mục cần giá trị của một nơi. Các hằng số lấy từ bộ giá trị CODATA 2022 của các hằng số cơ bản [@mohr2025], và các tính chất của nước lấy từ các công bố của Hiệp hội Quốc tế về Tính chất của Nước và Hơi nước. Mỗi số liệu từ một phép đo có một độ bất định, cùng cách mà độ bất định đó được tìm ra. Một giá trị từ một mô hình mà văn bản chưa kiểm tra với dữ liệu được gọi là một giá trị mô hình. Các ví dụ có lời giải giữ hai hoặc ba chữ số có nghĩa, và các bài thực hành cho mỗi kết quả cùng độ bất định của nó và so sánh nó với mô hình.
+
+Phần cuối sách cho các đơn vị khác của đời sống và các hằng số với đầy đủ chữ số (@sec:b1-units-and-constants), cùng các tính chất của nước và không khí với nguồn của chúng (@sec:b1-water-and-air).
 
 ## Kí hiệu
 

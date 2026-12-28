@@ -1,0 +1,13 @@
+quantity,value,unit,page
+tube_length,1.487,m,352
+tube_inner_diameter,5.3,mm,352
+water_speed,7.059,m/s,353
+observations,19,,353
+simple_shift_observed,0.23,fringe,353
+double_shift_observed,0.46,fringe,353
+double_shift_full_drag,0.92,fringe,353
+double_shift_fresnel,0.4,fringe,353
+double_shift_free_ether,0.0,fringe,353
+air_speed,25.0,m/s,354
+air_double_shift_full_drag,0.82,fringe,354
+air_double_shift_fresnel,0.000465,fringe,354

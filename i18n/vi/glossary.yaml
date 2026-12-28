@@ -3666,6 +3666,24 @@ entries:
     vi: phép biến đổi Lorentz
     home: R1
     source: university textbooks
+  - en: relativistic velocity addition
+    vi: công thức cộng vận tốc tương đối tính
+    home: R1
+    source: university textbooks
+  - en: rapidity
+    vi: độ nhanh
+    home: R1
+    source: university textbooks
+    note: the artanh of v/c, which adds for boosts along one line
+  - en: Fresnel drag
+    vi: sự kéo theo ánh sáng
+    home: R1
+    source: university textbooks
+    note: the part of the speed of a moving medium that light in it takes up, Fresnel 1818 and Fizeau 1851
+  - en: Fresnel drag coefficient
+    vi: hệ số kéo theo Fresnel
+    home: R1
+    source: university textbooks
   - en: boost
     vi: phép chuyển hệ
     home: R1
@@ -6080,6 +6098,21 @@ entries:
     home: M3
     source: university textbooks
     note: two Lagrangians that differ by the time derivative of a function of the coordinates and time
+  - en: generalized momentum
+    vi: động lượng suy rộng
+    home: M3
+    source: university textbooks
+    note: the derivative of the Lagrangian with respect to the rate of a coordinate
+  - en: cyclic coordinate
+    vi: tọa độ cyclic
+    home: M3
+    source: university textbooks
+    note: a coordinate that does not appear in the Lagrangian; its generalized momentum is constant
+  - en: energy function
+    vi: hàm năng lượng
+    home: M3
+    source: university textbooks
+    note: the sum of each rate times its momentum, less the Lagrangian; kept when time is missing from the Lagrangian
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6287,6 +6320,31 @@ entries:
     vi: độ phân giải của máy dò
     home: F6
     source: translation of the English term
+  # F6, chapter 2
+  - en: likelihood function
+    vi: hàm hợp lí
+    home: F6
+    source: translation of the English term
+  - en: maximum-likelihood estimate
+    vi: ước lượng hợp lí cực đại
+    home: F6
+    source: translation of the English term
+  - en: score
+    vi: hàm điểm
+    home: F6
+    source: translation of the English term
+  - en: Neyman's chi-square
+    vi: khi bình phương Neyman
+    home: F6
+    source: translation of the English term
+  - en: Pearson's chi-square
+    vi: khi bình phương Pearson
+    home: F6
+    source: translation of the English term
+  - en: Poisson likelihood
+    vi: hàm hợp lí Poisson
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6424,3 +6482,27 @@ entries:
     home: E2
     source: translation of the English term
     note: a factor of two in frequency, the name it has in music
+  - en: rise time
+    vi: thời gian tăng
+    home: E2
+    source: university textbooks
+    note: the time of a step response from 10 to 90 percent of the step; some books say thời gian lên
+  - en: lumped circuit model
+    vi: mô hình mạch thông số tập trung
+    home: E2
+    source: university textbooks
+    note: each wire a node, each part at a point; the opposite is a circuit with distributed parameters, mạch thông số phân bố
+  - en: sound card
+    vi: card âm thanh
+    home: E2
+    source: common use
+    note: the word card is kept, as in shops and in computer books
+  - en: full scale
+    vi: toàn thang
+    home: E2
+    source: university textbooks
+    note: the largest input that a converter or a meter reads without clipping
+  - en: coupling capacitor
+    vi: tụ ghép
+    home: E2
+    source: university textbooks

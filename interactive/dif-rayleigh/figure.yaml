@@ -1,0 +1,93 @@
+# E3, chapter 10, fig:dif-rayleigh. Two equal, incoherent stars seen through a round opening (eq:dif-airy,
+# eq:dif-rayleigh): computed, not simulated. Each star makes the Airy pattern [2 J_1(u)/u]^2 with u = 3.8317 x, where
+# x is the angle in units of theta_R, so the first dark ring of each lies at x = 1. The irradiances add. The reader sets
+# the separation s of the stars in units of theta_R (0.3 to 2.5) and the diameter D of the opening (0.005 to 2.4 m);
+# lambda = 550 nm is fixed. The readout gives s, the dip (the sum at the midpoint over the peak of the sum, set to 1
+# when the sum has one peak), theta_R = 1.22 lambda / D in seconds of arc and the separation s theta_R in seconds of arc.
+# The midpoint stops being a minimum at s_c = 0.77657 theta_R, where s/2 is the inflection point of one Airy pattern
+# (found in Python from the Bessel series). The sentence says one below s_c, close from s_c to 1, rayleigh at
+# s = 1.00 and apart above. At the start values, s = 1.0 and D = 2.4 m, the dip is 0.735 and theta_R = 0.058 arcsec,
+# panel (b) of the still figure e3-10-rayleigh and the Hubble Space Telescope of the text.
+inputs:
+  - key: s
+    label:
+      en: "Separation of the stars, <var>s</var> (in units of <var>θ</var><sub>R</sub>)"
+      vi: "Khoảng cách góc giữa hai sao, <var>s</var> (theo đơn vị <var>θ</var><sub>R</sub>)"
+    min: 0.3
+    max: 2.5
+    step: 0.01
+    start: 1
+  - key: D
+    label:
+      en: "Diameter of the opening, <var>D</var> (m)"
+      vi: "Đường kính của lỗ, <var>D</var> (m)"
+    min: 0.005
+    max: 2.4
+    step: 0.005
+    start: 2.4
+readout:
+  - key: s
+    label:
+      en: "separation of the stars <var>s</var>/<var>θ</var><sub>R</sub>"
+      vi: "khoảng cách góc giữa hai sao <var>s</var>/<var>θ</var><sub>R</sub>"
+    unit: ""
+    digits: 2
+  - key: dip
+    label:
+      en: "dip at the midpoint, as a fraction of the peak (1 for one peak)"
+      vi: "tỉ số giữa chỗ lõm ở điểm giữa và đỉnh (bằng 1 khi chỉ có một đỉnh)"
+    unit: ""
+    digits: 3
+  - key: tR
+    label:
+      en: "Rayleigh limit <var>θ</var><sub>R</sub> = 1.22<var>λ</var>/<var>D</var> at 550 nm, in seconds of arc"
+      vi: "giới hạn Rayleigh <var>θ</var><sub>R</sub> = 1,22<var>λ</var>/<var>D</var> ở 550 nm, tính bằng giây cung"
+    unit: "″"
+    digits: 3
+  - key: sep
+    label:
+      en: "separation of the stars <var>sθ</var><sub>R</sub>, in seconds of arc"
+      vi: "khoảng cách góc giữa hai sao <var>sθ</var><sub>R</sub>, tính bằng giây cung"
+    unit: "″"
+    digits: 3
+say:
+  apart:
+    en: "The stars are {s} θR apart, wider than the Rayleigh limit. Between them the sum dips to {dip} of its peaks. The stars are incoherent, so their irradiances add."
+    vi: "Hai sao cách nhau {s} θR, xa hơn giới hạn Rayleigh. Ở giữa hai sao, tổng lõm xuống còn {dip} lần đỉnh. Hai sao không kết hợp, nên độ rọi năng lượng của chúng cộng lại."
+  rayleigh:
+    en: "The centre of each pattern falls on the first dark ring of the other. This is the Rayleigh criterion, and the sum dips to {dip} of its peaks. The irradiances add, since the stars are incoherent."
+    vi: "Tâm của mỗi ảnh nhiễu xạ rơi đúng vào vân tối thứ nhất của ảnh kia. Đây là tiêu chuẩn Rayleigh, và tổng ở chỗ lõm bằng {dip} lần đỉnh. Độ rọi năng lượng cộng lại, vì hai sao không kết hợp."
+  close:
+    en: "The stars are closer than θR. The dip is shallow, {dip} of the peaks. It vanishes at 0.777 θR, where the midpoint stops being a minimum."
+    vi: "Hai sao gần nhau hơn θR. Chỗ lõm nông, tổng ở đó bằng {dip} lần đỉnh. Chỗ lõm biến mất ở 0,777 θR, khi điểm giữa không còn là cực tiểu."
+  one:
+    en: "The midpoint is now the brightest point, and the sum has one peak. Below 0.777 θR the dip is gone, and the two stars blur into one."
+    vi: "Giờ điểm giữa là điểm sáng nhất, và tổng chỉ còn một đỉnh. Dưới 0,777 θR thì chỗ lõm biến mất, và hai sao nhòe thành một."
+# The values come from the Bessel series in Python with 50 digits (~/.cache/physics3/e3/work/mov9/ref10.py) and agree
+# with the model to all printed digits. s = 1: the peaks lie at the centres of the stars (the other pattern is zero
+# there) and the dip is 2 A(0.5) = 0.735. s = 0.6: one peak, as in panel (c). s = 1.5: dip 0.142, panel (a). s = 0.78
+# still has a dip (0.99988); s = 0.77 has one peak. theta_R = 2.80e-7 rad = 0.058 arcsec for D = 2.4 m, and
+# 1.34e-4 rad = 27.7 arcsec for a pupil of 5 mm (ex:dif-headlights).
+checks:
+  - in: {s: 1, D: 2.4}
+    out: {mid: 0.735031662423275, peak: 1.0, dip: 0.735031662423275, one: false, tR: 0.05766820207991736, sep: 0.05766820207991736, say: "rayleigh"}
+  - in: {s: 0.6}
+    out: {mid: 1.423576779963208, dip: 1, one: true, say: "one"}
+  - in: {s: 1.5}
+    out: {mid: 0.143308253886106, peak: 1.01246674381468, dip: 0.141543665272562, say: "apart"}
+  - in: {s: 1.2}
+    out: {dip: 0.435892834417861, say: "apart"}
+  - in: {s: 2.5}
+    out: {peak: 1.000914462603796, dip: 0.0306571937113, sep: 0.1441705051997934, say: "apart"}
+  - in: {s: 0.8}
+    out: {peak: 1.082579772208097, dip: 0.994602575145057, say: "close"}
+  - in: {s: 0.78}
+    out: {dip: 0.999876310571796, one: false, say: "close"}
+  - in: {s: 0.77}
+    out: {dip: 1, one: true, say: "one"}
+  - in: {s: 0.3}
+    out: {mid: 1.840403367516879, dip: 1, say: "one"}
+  - in: {D: 0.005}
+    out: {tR: 27.680736998360334, dip: 0.735031662423275}
+  - in: {D: 0.1}
+    out: {tR: 1.3840368499180167}

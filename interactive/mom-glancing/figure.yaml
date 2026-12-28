@@ -1,0 +1,114 @@
+# S15, chapter 7, fig:mom-pool (06-mom-two-dimensions.md, ex:mom-pool). A pool ball at v_1 = 2.0 m/s along +x hits
+# an equal ball at rest, and the collision is elastic. The reader sets the angle phi of the line through the centres
+# at the moment of the hit, below the x axis (0 to 85 degrees; phi = 0 is a head-on hit). The push between the balls
+# acts along that line, so ball 2 leaves along it, at theta_2 = -phi with the speed v_1 cos(phi), and ball 1 leaves
+# at theta_1 = 90 - phi with the speed v_1 sin(phi): then both components of momentum and the kinetic energy are the
+# same as before, and the paths make 90 degrees. The start is the example of the text and of the still
+# figs/S15/s15-07-pool.py (PV1, PTH1, PTH2 of _s15_07d.py): phi = 60, so v_1' = 1.732 m/s at 30 degrees and
+# v_2' = 1.0 m/s at -60 degrees. The balls have the same mass m, so the momenta and kinetic energies are given
+# divided by m, as fig:mom-pool-parts gives them. At phi = 0 ball 1 stops, and its direction does not exist; the
+# readouts theta_1 and theta_1 - theta_2 then give their limits for phi -> 0, 90 and 90 degrees (a null readout would
+# show the infinite value).
+inputs:
+  - key: phi
+    label:
+      en: "Angle of the line through the centres below the <var>x</var> axis, <var>φ</var> (°)"
+      vi: "Góc giữa đường nối hai tâm và trục <var>x</var>, phía dưới trục, <var>φ</var> (°)"
+    min: 0
+    max: 85
+    step: 1
+    start: 60
+readout:
+  - key: v1p
+    label:
+      en: "Speed of ball 1 after, <var>v</var><sub>1</sub>′"
+      vi: "Tốc độ quả bi 1 sau va chạm, <var>v</var><sub>1</sub>′"
+    unit: "m/s"
+    digits: 2
+  - key: th1
+    label:
+      en: "Direction of ball 1 after, <var>θ</var><sub>1</sub>"
+      vi: "Hướng của quả bi 1 sau va chạm, <var>θ</var><sub>1</sub>"
+    unit: "°"
+    digits: 0
+  - key: v2p
+    label:
+      en: "Speed of ball 2 after, <var>v</var><sub>2</sub>′"
+      vi: "Tốc độ quả bi 2 sau va chạm, <var>v</var><sub>2</sub>′"
+    unit: "m/s"
+    digits: 2
+  - key: th2
+    label:
+      en: "Direction of ball 2 after, <var>θ</var><sub>2</sub>"
+      vi: "Hướng của quả bi 2 sau va chạm, <var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 0
+  - key: gap
+    label:
+      en: "Angle between the two paths, <var>θ</var><sub>1</sub> − <var>θ</var><sub>2</sub>"
+      vi: "Góc giữa hai đường đi, <var>θ</var><sub>1</sub> − <var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 0
+  - key: px0
+    label:
+      en: "Total <var>x</var> momentum before, divided by <var>m</var>"
+      vi: "Thành phần <var>x</var> của động lượng tổng trước va chạm, chia cho <var>m</var>"
+    unit: "m/s"
+    digits: 2
+  - key: pxa
+    label:
+      en: "Total <var>x</var> momentum after, divided by <var>m</var>"
+      vi: "Thành phần <var>x</var> của động lượng tổng sau va chạm, chia cho <var>m</var>"
+    unit: "m/s"
+    digits: 2
+  - key: py0
+    label:
+      en: "Total <var>y</var> momentum before, divided by <var>m</var>"
+      vi: "Thành phần <var>y</var> của động lượng tổng trước va chạm, chia cho <var>m</var>"
+    unit: "m/s"
+    digits: 2
+  - key: pya
+    label:
+      en: "Total <var>y</var> momentum after, divided by <var>m</var>"
+      vi: "Thành phần <var>y</var> của động lượng tổng sau va chạm, chia cho <var>m</var>"
+    unit: "m/s"
+    digits: 2
+  - key: K0
+    label:
+      en: "Kinetic energy before, divided by <var>m</var>"
+      vi: "Động năng trước va chạm, chia cho <var>m</var>"
+    unit: "J/kg"
+    digits: 2
+  - key: Ka
+    label:
+      en: "Kinetic energy after, divided by <var>m</var>"
+      vi: "Động năng sau va chạm, chia cho <var>m</var>"
+    unit: "J/kg"
+    digits: 2
+say:
+  headon:
+    en: "A head-on hit: ball 1 stops, and ball 2 leaves along the x axis at {v2p} m/s. The equal balls swap velocities, as equal carts do. Divided by m, the x momentum stays {pxa} m/s, and the kinetic energy stays {Ka} J/kg."
+    vi: "Va chạm trực diện: quả bi 1 dừng lại, còn quả bi 2 đi dọc trục x với tốc độ {v2p} m/s. Hai quả bi đổi vận tốc cho nhau, như hai xe lăn có khối lượng bằng nhau. Chia cho m, thành phần x của động lượng vẫn là {pxa} m/s, và động năng vẫn là {Ka} J/kg."
+  glancing:
+    en: "Ball 2 leaves along the line through the centres, at {th2}° and {v2p} m/s. Ball 1 leaves at {th1}° and {v1p} m/s, at {gap}° to the path of ball 2. Divided by m, the x momentum stays {pxa} m/s and the y momentum stays {pya} m/s. The kinetic energy also stays {Ka} J/kg, because the hit is elastic."
+    vi: "Quả bi 2 đi theo đường nối hai tâm, ở góc {th2}° với tốc độ {v2p} m/s. Quả bi 1 đi ở góc {th1}° với tốc độ {v1p} m/s, hợp với đường đi của quả bi 2 một góc {gap}°. Chia cho m, thành phần x của động lượng vẫn là {pxa} m/s, thành phần y vẫn là {pya} m/s. Động năng cũng vẫn là {Ka} J/kg, vì va chạm là đàn hồi."
+# The values, from python3 with the same steps as the model (mb12 gl_vals.py), from the unrounded inputs.
+checks:
+  # the start: ex:mom-pool, 1.732 m/s at 30 deg and 1.0 m/s at -60 deg, 90 deg apart, sums 2.0 and 0
+  - in: {}
+    out: {v1p: 1.7320508075688772, th1: 30, v2p: 1.0000000000000002, th2: -60, gap: 90, px0: 2.0, pxa: 2.0, py0: 0, pya: 0, K0: 2.0, Ka: 2.0, say: glancing}
+  # phi = 0: the head-on limit, ball 1 stops and ball 2 takes all the velocity
+  - in: {phi: 0}
+    out: {v1p: 0, th1: 90, v2p: 2.0, th2: 0, gap: 90, px0: 2.0, pxa: 2.0, py0: 0, pya: 0, K0: 2.0, Ka: 2.0, say: headon}
+  # the switch next to phi = 0
+  - in: {phi: 1}
+    out: {v1p: 0.03490481287456702, th1: 89, v2p: 1.9996953903127825, th2: -1, gap: 90, px0: 2.0, pxa: 2.0, py0: 0, pya: 0, K0: 2.0, Ka: 2.0, say: glancing}
+  # the mirror of the start: 1.0 m/s at 60 deg and 1.732 m/s at -30 deg
+  - in: {phi: 30}
+    out: {v1p: 0.9999999999999999, th1: 60, v2p: 1.7320508075688774, th2: -30, gap: 90, px0: 2.0, pxa: 2.0, py0: 0, pya: 0, K0: 2.0, Ka: 2.0, say: glancing}
+  # equal speeds, 1.414 m/s at 45 deg and -45 deg
+  - in: {phi: 45}
+    out: {v1p: 1.414213562373095, th1: 45, v2p: 1.4142135623730951, th2: -45, gap: 90, px0: 2.0, pxa: 2.0, py0: 0, pya: 0, K0: 2.0, Ka: 2.0, say: glancing}
+  # the largest angle: a graze, ball 2 slow
+  - in: {phi: 85}
+    out: {v1p: 1.992389396183491, th1: 5, v2p: 0.17431148549531628, th2: -85, gap: 90, px0: 2.0, pxa: 2.0, py0: 0, pya: 0, K0: 2.0, Ka: 2.0, say: glancing}

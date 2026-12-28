@@ -51,3 +51,53 @@ A frame $S'$ moves at $0.5c$ along $S$, and $S''$ moves at $0.8c$ along $S'$. (a
 ::: exercise exr:lrt-galilean-matrix {level=2 kind=derivation}
 Write the Galilean transformation $x' = x - vt$, $t' = t$ as a matrix acting on the column $(ct, x)$. (a) Find its determinant and its inverse. (b) Find the product of two such matrices with $\beta_1$ and $\beta_2$, and the speed of the combined frame. (c) Apply the matrix to the light ray $(1, 1)$. Does the result lie on a light ray? What speed does light have in $S'$ by this rule?
 :::
+
+## Adding velocities
+
+::: exercise exr:lrt-add-numbers {level=1 kind=computation}
+A rocket moves at $0.9c$ along the $x$ axis of the Earth. It fires a probe at $0.5c$, measured in its own frame. Find the velocity of the probe for the Earth if the rocket fires it (a) forward, (b) backward. (c) What does the Galilean rule give in each case?
+:::
+
+::: exercise exr:lrt-closing {level=1 kind=computation}
+Two rockets fly toward the Earth from opposite sides, each at $0.9c$ in the frame of the Earth. (a) How fast does one rocket move in the frame of the other? (b) At what rate does the distance between them shrink in the frame of the Earth? (c) Explain why the answer to (b) may exceed $c$.
+:::
+
+::: exercise exr:lrt-across-numbers {level=2 kind=computation}
+A rocket moves at $0.8c$ along the $x$ axis of the Earth. In its own frame it fires a probe at $0.6c$ at a right angle to its motion. (a) Find the two components of the velocity of the probe for the Earth. (b) Find its speed, and the angle between its path and the $x$ axis. (c) Find the speed that the Galilean rule gives.
+:::
+
+::: exercise exr:lrt-light-any-angle {level=3 kind=derivation}
+A pulse of light moves in $S'$ at the angle $\theta'$ to the $x'$ axis, so $u'_x = c\cos\theta'$ and $u'_y = c\sin\theta'$. (a) Use @eq:lrt-add-across to show that its speed in $S$ is $c$. (b) Show that its angle $\theta$ to the $x$ axis in $S$ obeys $\cos\theta = (\cos\theta' + \beta)/(1 + \beta\cos\theta')$. (c) At $\beta = 0.6$, light leaves at a right angle in $S'$. At what angle does it move in $S$?
+:::
+
+## Rapidity and the rocket
+
+::: exercise exr:lrt-rapidity-numbers {level=1 kind=computation}
+(a) Show that the rapidities of $0.6c$ and $0.8c$ are $\ln 2$ and $\ln 3$. (b) Add them, and find the speed of the combined boost from the sum. (c) Check the result with @eq:lrt-two-boosts.
+:::
+
+::: exercise exr:lrt-ten-boosts {level=2 kind=computation}
+A frame moves at $0.1c$ along $S$, a second at $0.1c$ along the first, and so on, ten frames in all. (a) How fast does the tenth frame move along $S$? (b) How many such boosts are needed to pass $0.99c$? (c) What does the Galilean rule give for (a)?
+:::
+
+::: exercise exr:lrt-doppler-rapidity {level=2 kind=derivation}
+(a) Show that $\gamma(1 + \beta) = e^\phi$ and $\gamma(1 - \beta) = e^{-\phi}$, with $\phi$ the rapidity of @eq:lrt-rapidity. (b) Apply two boosts in a row to the column $(1, -1)$ of @eq:lrt-light-rays. Show that the factors multiply, and derive @eq:lrt-rapidity-sum from this.
+:::
+
+::: exercise exr:lrt-rocket-trip {level=3 kind=computation}
+A rocket flies to Proxima Centauri, 4.24 light years from the Earth. It keeps the proper acceleration $g = \qty{9.81}{m/s^2}$ for the first half of the distance, and turns round to slow down at $g$ for the second half. Use $c/g = 0.9684$ year and $c^2/g = 0.9684$ light year. (a) Find its top speed. (b) How long does the trip last by the clock of the crew? (c) How long does it last for the Earth?
+:::
+
+## Light in moving water
+
+::: exercise exr:lrt-drag-second-order {level=3 kind=derivation}
+(a) Keep the terms of the second order in $w/c$ in @der:lrt-drag. Show that $u = c/n + fw - fw^2/(nc)$ to that order, with $f = 1 - 1/n^2$. (b) Find the term of the second order for Fizeau's water at \qty{7.059}{m/s}, and compare it with $fw$.
+:::
+
+::: exercise exr:lrt-fizeau-air {level=2 kind=computation}
+Before his test with water, Fizeau sent light through moving air at \qty{25}{m/s} and saw no shift [@fizeau1851]. Take $n = 1.00029$ for air. (a) Find the drag coefficient $f$. (b) For the full drag Fizeau worked out a double shift of 0.82 fringe in that test. What double shift does the factor of Fresnel give? (c) Could he see it, if he could read a tenth of a fringe?
+:::
+
+::: exercise exr:lrt-fizeau-wavelength {level=2 kind=computation}
+Fizeau's paper gives the double shift of 0.92 fringe for the full drag, but no wavelength. (a) Use @eq:lrt-fizeau-shift with $f = 1$, $L = \qty{1.487}{m}$, $n = 1.333$ and $w = \qty{7.059}{m/s}$ to find the wavelength that gives 0.92 fringe. (b) What colour is it?
+:::

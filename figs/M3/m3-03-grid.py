@@ -33,7 +33,8 @@ def grid(a, b):
     for t, q in zip(kb.TK, kb.GRID):
         f.point(t, q, color="ink", r=1.8)
     a.point(f(kb.TK[KUP], UP[KUP]), color="accent", r=2.0, hollow=True)
-    ph.dimension(a, f(kb.TK[KUP], kb.GRID[KUP]), f(kb.TK[KUP], UP[KUP]), r"\delta")
+    ph.dimension(a, f(kb.TK[KUP], kb.GRID[KUP]), f(kb.TK[KUP], UP[KUP]))
+    a.label(f(kb.TK[KUP], UP[KUP]), r"\delta", pos="above", gap=4)
     a.caption = "a grid path and a lifted point"
     g = ph.Frame(b, (0, 1), (0, 1.6), box=(0, 0, 3.0, 2.0))
     g.axes("t", "q", xunit="s", yunit="m", xticks=[0, 0.25, 0.5, 0.75, 1], yticks=[0, 0.5, 1, 1.5])

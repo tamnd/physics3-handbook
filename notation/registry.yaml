@@ -243,6 +243,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the wavenumber, $2\pi/\lambda$'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the wave number'
@@ -404,6 +407,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the rate at which a motor turns a hoop'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the rate of precession
@@ -463,6 +469,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the width of the central band'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the sum of the weights $w_i$'
@@ -586,6 +595,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'a parameter of a model'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the angle with the tangent $\kappa/k_1$'
@@ -660,6 +672,9 @@ symbols:
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the part of the amplitude that the front edge reflects'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance from a point of the opening to $P$'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'a root of $f$'
@@ -1080,6 +1095,12 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the node product $\prod_j (x - x_j)$'
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the speed of the water in the laboratory'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the length over which a smooth step rises from 10 % to 90 %'
@@ -1249,6 +1270,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the order of a zero'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the mass of the particle'
@@ -1363,6 +1387,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the full width of a Breit-Wigner peak'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the full width at half maximum of a resonance'
@@ -1380,9 +1407,15 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the refractive index of water'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the number of half waves in a barrier'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the index between the object and the objective'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the number of trials'
@@ -1606,6 +1639,9 @@ symbols:
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the bound on the error of the central difference'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the field straight ahead, the length of the chain of phasors'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the incident field'
@@ -1642,6 +1678,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the multiplier of a constraint'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the wavelength of the light'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the local wavelength in a potential'
@@ -1738,6 +1777,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: '$\pi D\sin\theta/\lambda$'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'a standard uncertainty'
@@ -1930,6 +1972,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the standard deviation of the noise of a reading'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the standard deviation of $\lvert\psi\rvert^2$ for a Gaussian packet; $\sigma(t)$, the width of a free packet at the time $t$'
@@ -2016,6 +2061,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance from the opening to the screen'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the length of the rod in a frame in which it moves along its length'
@@ -2181,6 +2229,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the mass at the centre of a peak'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the mass of an atom or a molecule'
@@ -2293,6 +2344,12 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the mean lifetime of a decay'
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the time of the clock of an accelerated rocket'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the delay of a reflected packet'
@@ -2609,6 +2666,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance from the axis on the screen'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the part of the motion of the Sun along the axis to $\alpha = 0$, $\delta = 0$, in the fit of Hubble'
@@ -2710,6 +2770,9 @@ symbols:
     meaning: the amplitude of a current
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the irradiance straight ahead'
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the reference intensity, $10^{-12}$ W/m²
@@ -4179,6 +4242,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the obliquity factor, $(1 + \cos\chi)/2$'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
@@ -4256,6 +4322,9 @@ symbols:
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the width of a barrier or a well'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the width of a slit'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the width of a box or of a well'
@@ -4387,6 +4456,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the height of a point on the wall, from the centre'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the ratio $cB/E$ of the fields at a plane in a stack'
@@ -4564,6 +4636,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the energy function'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the step of a difference'
@@ -4669,6 +4744,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the length of a circuit or a cable'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the mean free path'
@@ -4745,12 +4823,18 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'a flat level: the expected count in each bin'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the half width of a triangle or a square packet'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the scale of a catenary'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the half-width of a slit, or the radius of a round hole'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the width of a barrier'
@@ -4940,6 +5024,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the size of a small shift or turn'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the energy unit of a grid'
@@ -5117,11 +5204,18 @@ symbols:
     macro: 'a_x'
     meaning: the component of a vector along x
     volume: F3
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the width of a rectangular hole'
   - latex: 'a_y'
     macro: 'a_y'
     meaning: the component of a vector along y
     volume: F3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the height of a rectangular hole'
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: acceleration along the axis y; a_y = -g in free fall
@@ -5265,6 +5359,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the half phase across a slit, $\pi a\sin\theta/\lambda$'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'a real number in the proof of the width relation'
@@ -5412,6 +5509,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the distance from the axis'
       # T1 chapter 6, Engines
       - scope: T1/06-engines
         meaning: the cutoff ratio of the Diesel cycle
@@ -5460,6 +5560,9 @@ symbols:
     meaning: the distribution of molecular speeds
     volume: F3
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the density of one value $x$ when the parameter is $\theta$'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the probability density of a reading $x$'
@@ -5887,6 +5990,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the half-angle of the cone that an objective takes in'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the half-angle of the lens of a microscope'
@@ -6037,6 +6143,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the rapidity of a boost, $\tanh\phi = \beta$'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the amplitude of the plane wave with the wave number $k$'
@@ -6085,6 +6194,12 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the drag coefficient of Fresnel, $1 - 1/n^2$'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the focal length of a lens'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the focal length of the lens behind the etalon'
@@ -6329,6 +6444,9 @@ symbols:
     meaning: the push time of a jump
     volume: B1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the time at which the phone starts its slide'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmission coefficients of the field for s and p light'
@@ -6380,6 +6498,10 @@ symbols:
   - latex: 'S(c)'
     meaning: 'the sum of squared deviations from a trial value $c$'
     volume: F2
+    local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the score, the derivative of $\ln L$ with respect to $\theta$'
   - latex: 's(x)'
     meaning: 'the experimental standard deviation of $x$, as $s(q_k)$ of single readings and $s(\bar{q})$ of the mean'
     volume: F2
@@ -6410,6 +6532,9 @@ symbols:
     meaning: 'the counting time with the source'
     volume: F2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the time at which the phone stops'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmission coefficients of the field for s and p light'
@@ -6683,6 +6808,10 @@ symbols:
     macro: 'm_i'
     meaning: 'the mass of nutrient $i$ in a food'
     volume: B1
+    local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the second derivative of a spline at node $i$'
   - latex: 'P_\mathrm{m}'
     macro: 'P_\mathrm{m}'
     meaning: the metabolic rate, the power that the body uses
@@ -7274,10 +7403,18 @@ symbols:
     macro: 'K_1'
     meaning: 'the amplitude of the radial velocity of the first star of a binary'
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the part of $K$ with one rate'
   - latex: 'K_2'
     macro: 'K_2'
     meaning: 'the amplitude of the radial velocity of the second star of a binary'
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the part of $K$ with two rates'
   - latex: 'a_1'
     macro: 'a_1'
     meaning: 'the semi-major axis of the orbit of the first star of a binary around the centre of mass'
@@ -7723,6 +7860,10 @@ symbols:
     macro: '\mathbf{L}'
     meaning: 'the orbital angular momentum of an electron'
     volume: Q1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the total angular momentum about the origin'
   - latex: '\omega_\mathrm{L}'
     macro: '\omega_\mathrm{L}'
     meaning: 'the Larmor angular frequency'
@@ -7896,6 +8037,10 @@ symbols:
     macro: '\Delta N'
     meaning: 'the number of particles counted'
     volume: Q1
+    local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the double shift of the fringes in Fizeau''s apparatus'
   - latex: 'm_\alpha'
     macro: 'm_\alpha'
     meaning: 'the mass of a helium-4 nucleus'
@@ -8135,6 +8280,10 @@ symbols:
     macro: 'Z_0'
     meaning: 'the crossing of the fitted line with the axis of $Z$'
     volume: Q1
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the characteristic impedance of a cable'
   - latex: '\sigma_{Z_0}'
     macro: '\sigma_{Z_0}'
     meaning: 'the standard error of $Z_0$'
@@ -8204,6 +8353,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the diameter of a round hole'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the width of the lit spot, or of the pupil'
@@ -8462,6 +8614,10 @@ symbols:
     macro: '\chi'
     meaning: 'the response function, $\chi'' - i\chi''''$'
     volume: F4
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the angle between the normal of the opening and the line to $P$'
   - latex: '\chi'''
     macro: '\chi'''
     meaning: 'the in-phase part of $\chi$'
@@ -8557,6 +8713,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the size of a constant proper acceleration'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the pitch of a mesh'
@@ -8824,6 +8983,10 @@ symbols:
     macro: 'C'''
     meaning: the capacitance per unit length
     volume: F4
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the capacitance of a cable for each metre'
   # E3 Optics, chapter 1
   - latex: '\alpha_\odot'
     macro: '\alpha_\odot'
@@ -8950,6 +9113,9 @@ symbols:
     meaning: 'the angle of the incident ray from the normal'
     volume: E3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the angle of the first dark ring'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the angle of the first dark places of a slit'
@@ -9044,6 +9210,9 @@ symbols:
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the numerical aperture of an objective'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the numerical aperture, $n\sin\alpha$'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the numerical aperture of an objective'
@@ -9587,6 +9756,9 @@ symbols:
     meaning: 'the most likely speed of a molecule'
     volume: T1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the speed of the phone at the start of its slide'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the phase velocity'
@@ -10427,6 +10599,35 @@ symbols:
     macro: 'r_1'
     meaning: 'the field reflection of the input mirror'
     volume: E3
+  # E3 chapter 10, Diffraction
+  - latex: 'E_A'
+    macro: 'E_A'
+    meaning: 'the field of the light in the opening'
+    volume: E3
+  - latex: 'E_P'
+    macro: 'E_P'
+    meaning: 'the field at the point $P$ beyond the opening'
+    volume: E3
+  - latex: 'N_\mathrm{F}'
+    macro: 'N_\mathrm{F}'
+    meaning: 'the Fresnel number, $b^2/(\lambda L)$'
+    volume: E3
+  - latex: '\theta_x'
+    macro: '\theta_x'
+    meaning: 'the angle of a far point to the side'
+    volume: E3
+  - latex: '\theta_y'
+    macro: '\theta_y'
+    meaning: 'the angle of a far point upwards'
+    volume: E3
+  - latex: '\beta_x'
+    macro: '\beta_x'
+    meaning: '$\pi a_x\sin\theta_x/\lambda$'
+    volume: E3
+  - latex: '\beta_y'
+    macro: '\beta_y'
+    meaning: '$\pi a_y\sin\theta_y/\lambda$'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -10501,6 +10702,35 @@ symbols:
   - latex: 'S_\mathrm{d}'
     macro: 'S_\mathrm{d}'
     meaning: 'the discrete action of a grid path'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 4
+  - latex: 'p_j'
+    macro: 'p_j'
+    meaning: 'the generalized momentum of the coordinate $q_j$'
+    volume: M3
+  - latex: 'p_\phi'
+    macro: 'p_\phi'
+    meaning: 'the momentum of the angle round the axis, the angular momentum $L_z$'
+    volume: M3
+  - latex: 'v_\phi'
+    macro: 'v_\phi'
+    meaning: 'the speed round the axis'
+    volume: M3
+  - latex: '\mathbf{n}'
+    macro: '\mathbf{n}'
+    meaning: 'a unit vector along a shift or the axis of a turn'
+    volume: M3
+  - latex: '\mathbf{P}'
+    macro: '\mathbf{P}'
+    meaning: 'the total momentum of a system'
+    volume: M3
+  - latex: '\mathbf{R}'
+    macro: '\mathbf{R}'
+    meaning: 'the place of the centre of mass'
+    volume: M3
+  - latex: 'K_0'
+    macro: 'K_0'
+    meaning: 'the part of $K$ with no rates'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
@@ -10577,6 +10807,26 @@ symbols:
     macro: 'T_{i,j}'
     meaning: 'the entry in row $i$ and column $j$ of Richardson''s table'
     volume: F5
+  - latex: 'L_j'
+    macro: 'L_j'
+    meaning: 'the Lagrange polynomial of node $j$'
+    volume: F5
+  - latex: 'w_j'
+    macro: 'w_j'
+    meaning: 'the weight of the value at node $j$ in the slope of a spline'
+    volume: F5
+  - latex: 'h_\sigma'
+    macro: 'h_\sigma'
+    meaning: 'the best step of the central difference for noisy readings'
+    volume: F5
+  - latex: '\hat b'
+    macro: '\hat b'
+    meaning: 'the slope of the least-squares line through a window'
+    volume: F5
+  - latex: 'a_\mathrm{f}'
+    macro: 'a_\mathrm{f}'
+    meaning: 'the deceleration of the phone by friction'
+    volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'
     macro: 'U_g'
@@ -10601,6 +10851,10 @@ symbols:
     macro: "x'"
     meaning: "the position of an event on the $x'$ axis of the frame $S'$"
     volume: R1
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the place across the slit, from its middle'
   - latex: "u'"
     macro: "u'"
     meaning: "the velocity of a body in the frame $S'$"
@@ -10634,6 +10888,10 @@ symbols:
     macro: 't_\mathrm{r}'
     meaning: 'the time at which light reaches the rear door'
     volume: R1
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the rise time of a step response, from 10 to 90 percent'
   # R1 Special Relativity, chapter 3
   - latex: '\Delta t_0'
     macro: '\Delta t_0'
@@ -10683,6 +10941,22 @@ symbols:
   - latex: '\gamma_2'
     macro: '\gamma_2'
     meaning: 'the Lorentz factor of the second of two boosts in a row'
+    volume: R1
+  - latex: "u_x"
+    macro: "u_x"
+    meaning: "the component along $x$ of the velocity of a body in $S$"
+    volume: R1
+  - latex: "u_y"
+    macro: "u_y"
+    meaning: "the component along $y$ of the velocity of a body in $S$"
+    volume: R1
+  - latex: "u'_x"
+    macro: "u'_x"
+    meaning: "the component along $x$ of the velocity of a body in $S'$"
+    volume: R1
+  - latex: "u'_y"
+    macro: "u'_y"
+    meaning: "the component along $y$ of the velocity of a body in $S'$"
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
@@ -10950,6 +11224,25 @@ symbols:
     macro: '\sigma_\mathrm{r}'
     meaning: 'the robust standard deviation'
     volume: F6
+  # F6 chapter 2, Likelihood
+  - latex: 'L(\theta)'
+    macro: 'L(\theta)'
+    meaning: 'the likelihood: the probability of the data as a function of $\theta$'
+    concept: likelihood-function
+    volume: F6
+  - latex: '\hat\theta'
+    macro: '\hat\theta'
+    meaning: 'the maximum-likelihood estimate of $\theta$'
+    concept: maximum-likelihood-estimate
+    volume: F6
+  - latex: 't_i'
+    macro: 't_i'
+    meaning: 'the decay time of event $i$'
+    volume: F6
+  - latex: '\chi^2(\theta)'
+    macro: '\chi^2(\theta)'
+    meaning: 'the chi-square, the sum of squared residuals in units of their uncertainties'
+    volume: F6
   # Q2 chapter 2, The time-independent Schrödinger equation
   - latex: '\psi_n'
     macro: '\psi_n'
@@ -11037,4 +11330,16 @@ symbols:
     macro: 'G_\mathrm{dB}'
     meaning: 'a gain in decibels, $20\log_{10}\lvert H\rvert$'
     concept: decibel-gain
+    volume: E2
+  - latex: 'L'''
+    macro: 'L'''
+    meaning: 'the inductance of a cable for each metre'
+    volume: E2
+  - latex: 'f_\mathrm{L}'
+    macro: 'f_\mathrm{L}'
+    meaning: 'the corner of a high-pass at the low end of a band'
+    volume: E2
+  - latex: 'C_\mathrm{in}'
+    macro: 'C_\mathrm{in}'
+    meaning: 'the coupling capacitor of an input'
     volume: E2

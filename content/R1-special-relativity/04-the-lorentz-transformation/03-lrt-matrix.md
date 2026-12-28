@@ -104,7 +104,7 @@ The formula is symmetric in $\beta_1$ and $\beta_2$, so two boosts along one lin
 Two boosts of $0.5c$ in a row. The frame $S'$ moves at $0.5c$ along $S$, and $S''$ moves at $0.5c$ along $S'$. The product of the two matrices is the boost of $0.8c$, so $S''$ moves at $0.8c$ along $S$. The Galilean rule would give $1.0c$.
 :::
 
-The probe of @fig:lrt-opening is at rest in a frame two boosts of $0.6c$ away from the Earth. By @eq:lrt-two-boosts it moves at $1.2/1.36 = 0.88c$ for the Earth, below $c$. The fourth section of the chapter derives the same rule for a body with any velocity, without frames attached to it.
+The probe of @fig:lrt-opening is at rest in a frame two boosts of $0.6c$ away from the Earth. By @eq:lrt-two-boosts it moves at $1.2/1.36 = 0.88c$ for the Earth, below $c$. @sec:lrt-velocities derives the same rule for a body with any velocity, without frames attached to it.
 
 ::: check chk:lrt-matrix
 1. Write $\Lambda(0.8)$ with fractions, and find its determinant.
