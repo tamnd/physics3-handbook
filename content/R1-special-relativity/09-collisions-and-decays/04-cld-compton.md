@@ -59,7 +59,7 @@ The electron takes the kinetic energy $661.657 - 288.33 = \qty{373.33}{keV}$. It
 At high energy the photon that comes back keeps a fixed energy. At $\theta = 180°$, @eq:cld-compton-energy gives $E' = E/(1 + 2E/mc^2)$. When $E$ is much larger than $mc^2$, the 1 in the denominator drops out, and $E' \to mc^2/2 = \qty{255.5}{keV}$. A photon of \qty{10}{MeV} comes back with \qty{249.1}{keV}, and a photon of \qty{1}{GeV} with \qty{255.4}{keV}. @fig:cld-compton shows the share $E'/E$ against the angle for three energies.
 
 ::: figure fig:cld-compton {fig=r1-09-compton width=1 interactive=cld-compton}
-The share $E'/E$ of its energy that a photon keeps after Compton scattering on a free electron at rest, against the angle $\theta$, by @eq:cld-compton-energy. The three curves are for molybdenum K-alpha X-rays of \qty{17.4}{keV}, gamma rays of caesium 137 of \qty{662}{keV} and photons of \qty{10}{MeV}. At high energy the photon gives most of its energy to the electron at all but small angles.
+The share $E'/E$ of its energy that a photon keeps after Compton scattering on a free electron at rest, against the angle $\theta$, by @eq:cld-compton-energy. The three curves are for molybdenum K-alpha X-rays of \qty{17.4}{keV}, gamma rays of caesium 137 of \qty{662}{keV} and photons of \qty{10}{MeV}, and the dotted line marks $90°$. At high energy the photon gives most of its energy to the electron at all but small angles.
 :::
 
 The same formula holds for any target at rest. The electron mass $m$ is then the mass of the target. A proton has $h/m_\mathrm{p} c = \qty{1.3214}{fm}$, 1836 times less than the electron. A gamma ray of \qty{661.657}{keV} scattered at $90°$ by a free proton loses only \qty{0.47}{keV}.

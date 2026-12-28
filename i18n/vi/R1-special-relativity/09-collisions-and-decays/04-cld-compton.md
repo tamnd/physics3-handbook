@@ -1,7 +1,7 @@
 ---
 title: Công thức Compton từ động lượng bốn chiều
 source: content/R1-special-relativity/09-collisions-and-decays/04-cld-compton.md
-source_hash: "c69fd4e9"
+source_hash: "4eab0d20"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Electron nhận động năng $661{,}657 - 288{,}33 = \qty{373.33}{keV}$. Độn
 Ở năng lượng cao, photon bật ngược trở lại giữ một năng lượng cố định. Ở $\theta = 180°$, @eq:cld-compton-energy cho $E' = E/(1 + 2E/mc^2)$. Khi $E$ lớn hơn nhiều so với $mc^2$, số 1 ở mẫu số không còn đáng kể, và $E' \to mc^2/2 = \qty{255.5}{keV}$. Một photon \qty{10}{MeV} bật ngược lại với \qty{249.1}{keV}, và một photon \qty{1}{GeV} với \qty{255.4}{keV}. @fig:cld-compton vẽ phần $E'/E$ theo góc cho ba năng lượng.
 
 ::: figure fig:cld-compton {fig=r1-09-compton width=1 interactive=cld-compton}
-Phần $E'/E$ của năng lượng mà photon giữ lại sau tán xạ Compton trên một electron tự do đứng yên, theo góc $\theta$, tính bằng @eq:cld-compton-energy. Ba đường cong ứng với tia X K-alpha \qty{17.4}{keV} của molypden, tia gamma \qty{662}{keV} của caesium 137 và photon \qty{10}{MeV}. Ở năng lượng cao, photon trao phần lớn năng lượng cho electron ở mọi góc trừ các góc nhỏ.
+Phần $E'/E$ của năng lượng mà photon giữ lại sau tán xạ Compton trên một electron tự do đứng yên, theo góc $\theta$, tính bằng @eq:cld-compton-energy. Ba đường cong ứng với tia X K-alpha \qty{17.4}{keV} của molypden, tia gamma \qty{662}{keV} của caesium 137 và photon \qty{10}{MeV}; đường chấm chấm đánh dấu góc $90°$. Ở năng lượng cao, photon trao phần lớn năng lượng cho electron ở mọi góc trừ các góc nhỏ.
 :::
 
 Cùng một công thức đúng cho mọi bia đứng yên. Khi đó khối lượng electron $m$ được thay bằng khối lượng của bia. Một proton có $h/m_\mathrm{p} c = \qty{1.3214}{fm}$, bằng 1/1836 giá trị của electron. Một tia gamma \qty{661.657}{keV} bị một proton tự do tán xạ dưới góc $90°$ chỉ mất \qty{0.47}{keV}.
