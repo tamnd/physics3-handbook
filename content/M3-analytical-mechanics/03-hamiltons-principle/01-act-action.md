@@ -68,7 +68,7 @@ With $m = \qty{0.15}{kg}$ and $T = \qty{1.0}{s}$ the factor $\pi^2 m/(4T)$ is \q
 Bending the true throw by $\eta = \varepsilon\sin(\pi t/T)$. (a) The true path in ink, and the paths bent by $\varepsilon = \qty{0.5}{m}$ up and down in grey; the two ends stay at the hands. (b) The rise of the action against $\varepsilon$, from @eq:act-sine-bend: a parabola with no slope at $\varepsilon = 0$.
 :::
 
-This is the main fact of the chapter. A change of the path of the first order in $\varepsilon$ changes the action only at the second order (@fig:act-bend). The same happens to a smooth function $f(x)$ at its lowest point $x_0$: there $f'(x_0) = 0$, and $f$ rises as $\tfrac12 f''(x_0)\,\delta x^2$. A path at which the action has no first-order change is a path of **stationary action**. @sec:act-principle shows that the true path of every system with a Lagrangian has this property, and that the property gives Lagrange's equations. The lab of this chapter measures the parabola of @fig:act-bend with a filmed throw.
+This is the main fact of the chapter. A change of the path of the first order in $\varepsilon$ changes the action only at the second order (@fig:act-bend). The same happens to a smooth function $f(x)$ at its lowest point $x_0$: there $f'(x_0) = 0$, and $f$ rises as $\tfrac12 f''(x_0)\,\delta x^2$. A path at which the action has no first-order change is a path of stationary action. @sec:act-principle shows that the true path of every system with a Lagrangian has this property, and that the property gives Lagrange's equations. The lab of this chapter measures the parabola of @fig:act-bend with a filmed throw.
 
 ::: check chk:act-action
 1. Show that a joule second is the unit of angular momentum, $\mathrm{kg\,m^2/s}$.

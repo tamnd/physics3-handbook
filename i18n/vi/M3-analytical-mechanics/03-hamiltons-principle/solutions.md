@@ -131,5 +131,5 @@ Với (b), viết $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) - x\ddot x
 :::
 
 ::: solution exr:act-buckyball
-(a) Chuyến bay kéo dài $T = \qty{1.0}{m}/\qty{200}{m/s} = \qty{5.0e-3}{s}$. Khi đó $\varepsilon_\hbar = \sqrt{4\hbar T/(\pi^2 m)} = \sqrt{4 \times \qty{1.055e-34}{J.s} \times \qty{5.0e-3}{s}/(9{,}87 \times \qty{1.2e-24}{kg})} = \qty{4.2e-7}{m}$. (b) Giá trị này khoảng 400 lần kích thước của phân tử. (c) Các đường đi cộng lại trải ra xa hơn nhiều so với chính phân tử. Vậy một phân tử được gửi qua hai khe cách nhau vài trăm nanomét có thể đi qua cả hai. Các phân tử như vậy quả thật cho các vân giao thoa.
+(a) Chuyến bay kéo dài $T = \qty{1.0}{m}/\qty{200}{m/s} = \qty{5.0e-3}{s}$. Khi đó $\varepsilon_\hbar = \sqrt{4\hbar T/(\pi^2 m)} = \sqrt{4 \times \qty{1.055e-34}{J.s} \times \qty{5.0e-3}{s}/(9{,}87 \times \qty{1.2e-24}{kg})} = \qty{4.2e-7}{m}$. (b) Giá trị này khoảng 400 lần kích thước của phân tử. (c) Các đường đi cộng lại trải ra xa hơn nhiều so với chính phân tử. Vậy một phân tử được gửi qua hai khe cách nhau vài trăm nanômét có thể đi qua cả hai. Các phân tử như vậy quả thật cho các vân giao thoa.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tác dụng của một đường đi
 source: content/M3-analytical-mechanics/03-hamiltons-principle/01-act-action.md
-source_hash: "1145d5ce"
+source_hash: "76441676"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Với $m = \qty{0.15}{kg}$ và $T = \qty{1.0}{s}$ thừa số $\pi^2 m/(4T)$ là
 Uốn cú ném thật bởi $\eta = \varepsilon\sin(\pi t/T)$. (a) Đường đi thật vẽ đậm, và các đường đi uốn lên và xuống $\varepsilon = \qty{0.5}{m}$ vẽ màu xám; hai đầu vẫn ở hai bàn tay. (b) Độ tăng của tác dụng theo $\varepsilon$, từ @eq:act-sine-bend: một parabol không có độ dốc tại $\varepsilon = 0$.
 :::
 
-Đây là sự kiện chính của chương. Một thay đổi bậc nhất theo $\varepsilon$ của đường đi chỉ làm tác dụng đổi ở bậc hai (@fig:act-bend). Điều tương tự xảy ra với một hàm trơn $f(x)$ tại điểm thấp nhất $x_0$ của nó: ở đó $f'(x_0) = 0$, và $f$ tăng như $\tfrac12 f''(x_0)\,\delta x^2$. Một đường đi tại đó tác dụng không có biến thiên bậc nhất là một đường đi có **tác dụng dừng**. @sec:act-principle cho thấy đường đi thật của mọi hệ có hàm Lagrange đều có tính chất này, và tính chất này cho phương trình Lagrange. Bài thực hành của chương này đo parabol của @fig:act-bend với một cú ném được quay phim.
+Đây là sự kiện chính của chương. Một thay đổi bậc nhất theo $\varepsilon$ của đường đi chỉ làm tác dụng đổi ở bậc hai (@fig:act-bend). Điều tương tự xảy ra với một hàm trơn $f(x)$ tại điểm thấp nhất $x_0$ của nó: ở đó $f'(x_0) = 0$, và $f$ tăng như $\tfrac12 f''(x_0)\,\delta x^2$. Một đường đi tại đó tác dụng không có biến thiên bậc nhất là một đường đi có tác dụng dừng. @sec:act-principle cho thấy đường đi thật của mọi hệ có hàm Lagrange đều có tính chất này, và tính chất này cho phương trình Lagrange. Bài thực hành của chương này đo parabol của @fig:act-bend với một cú ném được quay phim.
 
 ::: check chk:act-action
 1. Chứng tỏ rằng jun giây là đơn vị của mômen động lượng, $\mathrm{kg\,m^2/s}$.
