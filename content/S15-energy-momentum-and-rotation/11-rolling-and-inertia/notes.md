@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Leonhard Euler named the moment of inertia in Scientia navalis, his book on ships, printed in 1749 [@euler1749]. There it is the sum, over the particles of a body, of each mass times the square of its distance from an axis. Euler then shows that the angular acceleration is the sum of the moments of the forces divided by this sum. He adds that the axis must be named, because a body can turn about any number of axes. These are @eq:moi-sum, @eq:moi-second-law and the rule that $I$ belongs to a body and an axis.
+Leonhard Euler used the moment of inertia in Scientia navalis, his book on ships, printed in 1749 [@euler1749]. There it is the sum, over the particles of a body, of each mass times the square of its distance from an axis. Euler then shows that the angular acceleration is the sum of the moments of the forces divided by this sum. He adds that the axis must be named, because a body can turn about any number of axes. These are @eq:moi-sum, @eq:moi-second-law and the rule that $I$ belongs to a body and an axis. The Latin name *momentum inertiae* is in his book of 1765 on the motion of rigid bodies [@euler1765].
 
 ## Uses today
 

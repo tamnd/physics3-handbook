@@ -73,8 +73,8 @@ readout:
 # have arrived. Every number in a say is a value of the model.
 say:
   ready:
-    en: "All four start from rest, {h} m above the bottom. A heavier body does not win: changing m leaves every time as it is."
-    vi: "Cả bốn vật bắt đầu từ trạng thái đứng yên, ở độ cao {h} m. Vật nặng hơn không thắng: đổi m thì mọi thời gian vẫn giữ nguyên."
+    en: "All four start from rest, {h} m above the bottom. Being heavier does not help: changing m leaves every time as it is."
+    vi: "Cả bốn vật bắt đầu từ trạng thái đứng yên, ở độ cao {h} m. Vật nặng hơn không vì thế mà thắng: đổi m thì mọi thời gian vẫn giữ nguyên."
   running:
     en: "The full can leads, because it has the least I/(m r²). The ring, with the most, is last."
     vi: "Lon đầy dẫn đầu, vì lon đầy có I/(m r²) nhỏ nhất. Vòng, có I/(m r²) lớn nhất, đi sau cùng."
