@@ -55,7 +55,7 @@ func Sigmas(p float64) float64 {
 
 ## The noise of a real detector
 
-A number of sigma assumes Gaussian noise. Is the noise of a real instrument Gaussian that far out? On 14 September 2015 the two LIGO detectors saw the first gravitational wave, GW150914, from two black holes that merged 1.3 billion light years away [@abbott2016]. The Gravitational Wave Open Science Center gives the strain of each detector for 4096 seconds around the event [@abbott2021]. We read the data of LIGO Hanford, 4096 samples a second.
+A significance in sigma assumes Gaussian noise. Is the noise of a real instrument Gaussian that far out? On 14 September 2015 the two LIGO detectors saw the first gravitational wave, GW150914. It came from two black holes that merged 1.3 billion light years away [@abbott2016]. The Gravitational Wave Open Science Center gives the strain of each detector for 4096 seconds around the event [@abbott2021]. We read the data of LIGO Hanford, 4096 samples a second.
 
 The strain $h(t)$ is the relative change in the length of the arms, of order $10^{-21}$. Its noise is far larger at low frequencies than at high ones. The program `fetch.py` of the data set takes out that difference, a step called whitening, which Chapter 11 explains. It keeps the band from 20 to 1000 Hz and divides by the spread of the result. Each sample is then a deviation $z$ in units of the noise. After 8 seconds are dropped at each end, 4080 seconds remain, with 16 711 680 samples.
 
@@ -84,13 +84,13 @@ The whitened strain of LIGO Hanford around GW150914, 4080 seconds at 4096 sample
 
 Look now at the moment of the event, 2047 seconds into the file. The largest sample there is 5.32. Another second, 742 seconds later, holds a sample of 5.47. In single samples the first gravitational wave ever seen is weaker than chance noise. It was found by a matched filter, which adds up the signal over many cycles, with a signal-to-noise ratio of 24 [@abbott2016]. Chapter 11 builds it.
 
-A glitch can mimic a signal, so the tail of the noise must be measured, not assumed. LIGO does it with time slides. The two detectors are 3000 km apart, and a real wave reaches both within 10 ms. Shift the data of one detector by much more than that, and any coincidence left is noise. Repeat with many shifts, and you count how often noise alone gives a coincidence as loud as the event. This is the idea of the sidebands of @sec:prb-poisson: estimate the background from data that cannot hold the signal. For GW150914 the time slides gave fewer than one such false alarm in 203 000 years [@abbott2016].
+A glitch can mimic a signal, so the tail of the noise must be measured, not assumed. LIGO does it with time slides. The two detectors are 3000 km apart, and a real wave reaches both within 10 ms. Shift the data of one detector by much more than that, and any coincidence left is noise. Repeat with many shifts, and you count how often noise by itself gives a coincidence as loud as the event. This is the idea of the sidebands of @sec:prb-poisson: estimate the background from data that cannot hold the signal. For GW150914 the time slides gave fewer than one such false alarm in 203 000 years [@abbott2016].
 
 ## Where it fails
 
 @eq:prb-gauss-tail is good near the centre and poor in the tail, and the error grows with the distance from the mean. For a small count use the Poisson tail, as the package does. Even at $\mu = 1000$ the Gaussian tail 3.8 standard deviations out is wrong by 31 percent.
 
-The table of the noise needs care too. Neighbouring samples are not independent, since the band from 20 to 1000 Hz ties each to the next few. So the counts in the table scatter more than Poisson counts would. That does not save the Gaussian. Beyond 7 standard deviations it allows $4.3 \times 10^{-5}$ samples, and one glitch gave 3. Heavy tails come from rare causes that the Gaussian knows nothing of, the blunders of @sec:dis-gaussian. A number of sigma read from a Gaussian table is a claim about the tail of the noise. It must be checked on the noise.
+The table of the noise needs care too. Neighbouring samples are not independent, since the band from 20 to 1000 Hz ties each to the next few. So the counts in the table scatter more than Poisson counts would. That does not save the Gaussian. Beyond 7 standard deviations it allows $4.3 \times 10^{-5}$ samples, and one glitch gave 3. Heavy tails come from rare causes that the Gaussian knows nothing of, the blunders of @sec:dis-gaussian. A significance in sigma, read from a Gaussian table, is a claim about the tail of the noise. It must be checked on the noise.
 
 ::: check chk:prb-gaussian
 1. A count has the mean 25. Use @eq:prb-gauss-tail to estimate the probability of 35 or more.

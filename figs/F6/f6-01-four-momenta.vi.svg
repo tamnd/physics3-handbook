@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.38pt" height="179.5pt" viewBox="0 0 187.38 179.5">
-<!-- figure f6-01-four-momenta from figs/F6/f6-01-four-momenta.py, function fourmom; no label -->
-<metadata id="m3-figure">{"name": "f6-01-four-momenta", "source": "figs/F6/f6-01-four-momenta.py", "function": "fourmom", "labels": [], "sha256": "437635b5334a618ffedb510eb60041d0f9fa420fc3fa4b1a8c66f285e6a7c264", "sidecar": "7856b90b90645f25151c147554deb465130cd1792b9d31196ac0d7d6e84c7c40", "alt": "Four arrows from the origin of a plane with axes px and py, from -40 to 30 GeV, numbered 1 to 4. Arrow 1 points down and to the left, to about (-21, -34). Arrow 2 points up and a little left, to about (-9, 26). Arrow 3 points right and a little up, to about (19, 9). Arrow 4 points straight up, to about (0, 15). A fifth arrow in another colour, their sum, points up and to the left, to about (-12, 16)."}</metadata>
+<!-- figure f6-01-four-momenta from figs/F6/f6-01-four-momenta.py, function fourmom; fig:prb-four-momenta -->
+<metadata id="m3-figure">{"name": "f6-01-four-momenta", "source": "figs/F6/f6-01-four-momenta.py", "function": "fourmom", "labels": ["fig:prb-four-momenta"], "sha256": "437635b5334a618ffedb510eb60041d0f9fa420fc3fa4b1a8c66f285e6a7c264", "sidecar": "7856b90b90645f25151c147554deb465130cd1792b9d31196ac0d7d6e84c7c40", "alt": "Four arrows from the origin of a plane with axes px and py, from -40 to 30 GeV, numbered 1 to 4. Arrow 1 points down and to the left, to about (-21, -34). Arrow 2 points up and a little left, to about (-9, 26). Arrow 3 points right and a little up, to about (19, 9). Arrow 4 points straight up, to about (0, 15). A fifth arrow in another colour, their sum, points up and to the left, to about (-12, 16)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

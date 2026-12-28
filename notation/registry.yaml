@@ -1307,6 +1307,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the full width at half maximum of a resonance'
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the phase difference of a plate'
@@ -2095,6 +2098,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the mass at the peak of a resonance'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the mean anomaly, $2\pi(t - t_\mathrm{p})/P$'
@@ -4991,6 +4997,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'a deviation in units of the standard deviation'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'half of the phase of the wave across a well'
@@ -5935,6 +5944,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the probability that a Gaussian variable of mean 0 and standard deviation 1 lies below $z$'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the momentum-space wave function'
@@ -7262,6 +7274,10 @@ symbols:
     macro: 'E_i'
     meaning: 'the energy of the first state of a jump'
     volume: Q1
+    local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the energy of lepton $i$'
   - latex: 'E_f'
     macro: 'E_f'
     meaning: 'the energy of the last state of a jump'
@@ -9012,6 +9028,10 @@ symbols:
     meaning: 'the impulse response'
     concept: impulse-response
     volume: F4
+    local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the strain of a gravitational-wave detector'
   - latex: '\tilde{h}(\omega)'
     macro: '\tilde{h}(\omega)'
     meaning: 'the transfer function, the transform of $h$'
@@ -10404,6 +10424,23 @@ symbols:
   - latex: 'w_\mathrm{sb}'
     macro: 'w_\mathrm{sb}'
     meaning: 'the total width of the sidebands'
+    volume: F6
+  - latex: 'm_{4\ell}'
+    macro: 'm_{4\ell}'
+    meaning: 'the mass of four leptons, as its rest energy'
+    volume: F6
+  - latex: '\mathbf{p}_i'
+    macro: '\mathbf{p}_i'
+    meaning: 'the momentum of lepton $i$, as $pc$'
+    volume: F6
+  - latex: '\sigma_\mathrm{det}'
+    macro: '\sigma_\mathrm{det}'
+    meaning: 'the detector resolution'
+    concept: detector-resolution
+    volume: F6
+  - latex: '\sigma_\mathrm{r}'
+    macro: '\sigma_\mathrm{r}'
+    meaning: 'the robust standard deviation'
     volume: F6
   # Q2 chapter 2, The time-independent Schrödinger equation
   - latex: '\psi_n'

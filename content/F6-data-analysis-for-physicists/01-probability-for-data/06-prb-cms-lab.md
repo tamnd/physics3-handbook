@@ -96,7 +96,7 @@ A bin includes its lower edge and not its upper one, so an event at 130.00 GeV f
 
 ## What you should find
 
-The test `TestCMS` of the package does steps 4 to 7. All 278 masses agree with `M` within 0.01 GeV. From 70 to 181 GeV there are 102 events. The window holds 12, and the sidebands hold 3 and 11, so $b = 14 \times 9/30 = 4.2$. The tail is 0.00137, as in @ex:prb-tail. In bins of 2 GeV from 80 to 100 GeV the counts are 0, 0, 3, 7, 8, 13, 7, 4, 5 and 0, the Z peak of @fig:prb-z-peak.
+The test `TestCMS` of the package does steps 4 to 7. All 278 masses agree with `M` within 0.01 GeV. From 70 to 181 GeV there are 102 events. The window holds 12, and the sidebands hold 3 and 11, so $b = 14 \times 9/30 = 4.2$. The tail is 0.00137, as in @ex:prb-tail. Bins of 2 GeV from 80 to 100 GeV show the Z peak of @fig:prb-z-peak. They hold 0, 0, 3, 7, 8, 13, 7, 4, 5 and 0 events.
 
 ::: figure fig:prb-lab-spectrum {fig=f6-01-lab-spectrum width=1 interactive=prb-sidebands}
 The 112 events from 64 to 187 GeV, with the masses rebuilt from the energies and momenta, in bins of 3 GeV. The window from 121 to 130 GeV is in the accent, and the sidebands from 103 to 118 GeV and from 133 to 148 GeV are grey. The window holds 12 events and the sidebands 14, which give the background 4.2 and the tail 0.00137.
@@ -106,7 +106,7 @@ The 112 events from 64 to 187 GeV, with the masses rebuilt from the energies and
 
 ## Where it fails
 
-The rebuilt masses agree with `M` because both come from the same rounded numbers in the files. That checks your program, not the detector. The files keep only the events that passed the selection of the analysis example, and the record warns that they "are not suitable for a full physics analysis" [@mccauley2019]. The counts of this chapter teach the method. They do not repeat the discovery, which used far more information about each event [@chatrchyan2012].
+The rebuilt masses agree with `M` because both come from the same rounded numbers in the files. That checks your program, not the detector. The files keep only the events that passed the selection of the analysis example. The record warns that they "are not suitable for a full physics analysis" [@mccauley2019]. The counts of this chapter teach the method. They do not repeat the discovery, which used far more information about each event [@chatrchyan2012].
 
 ::: check chk:prb-lab
 1. Why should a program find a column by its name and not by its place?

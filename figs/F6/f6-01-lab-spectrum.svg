@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="164.24pt" viewBox="0 0 376.97 164.24">
-<!-- figure f6-01-lab-spectrum from figs/F6/f6-01-lab-spectrum.py, function labspec; no label -->
-<metadata id="m3-figure">{"name": "f6-01-lab-spectrum", "source": "figs/F6/f6-01-lab-spectrum.py", "function": "labspec", "labels": [], "sha256": "a3cc7f9450b45a1e46067cc13e970a1e8d3c1a6e12ee776e82557ae511ef2fad", "alt": "A histogram of events in bins of 3 GeV against the mass of four leptons rebuilt from their energies and momenta, from 64 to 187 GeV. A tall peak near 91 GeV reaches 16 events; above 100 GeV the bars hold 0 to 4 events, except the bin from 124 to 127 GeV with 7 and the last bin with 6. The window from 121 to 130 GeV and the two sidebands, from 103 to 118 GeV and from 133 to 148 GeV, are shaded. A note at the top right reads: window 12, sidebands 14, background 4.2, tail 0.00137."}</metadata>
+<!-- figure f6-01-lab-spectrum from figs/F6/f6-01-lab-spectrum.py, function labspec; fig:prb-lab-spectrum -->
+<metadata id="m3-figure">{"name": "f6-01-lab-spectrum", "source": "figs/F6/f6-01-lab-spectrum.py", "function": "labspec", "labels": ["fig:prb-lab-spectrum"], "sha256": "a3cc7f9450b45a1e46067cc13e970a1e8d3c1a6e12ee776e82557ae511ef2fad", "alt": "A histogram of events in bins of 3 GeV against the mass of four leptons rebuilt from their energies and momenta, from 64 to 187 GeV. A tall peak near 91 GeV reaches 16 events; above 100 GeV the bars hold 0 to 4 events, except the bin from 124 to 127 GeV with 7 and the last bin with 6. The window from 121 to 130 GeV and the two sidebands, from 103 to 118 GeV and from 133 to 148 GeV, are shaded. A note at the top right reads: window 12, sidebands 14, background 4.2, tail 0.00137."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

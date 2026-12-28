@@ -1,5 +1,5 @@
 title: Probability for data
-budget: 26  # the plan; the last PR of the chapter sets the draft count, rounded up to even (#390)
+budget: 36  # the draft count of the whole chapter, 35 pages, rounded up to even (#390)
 concepts: [bayes-theorem, selection-efficiency, sideband-estimate, tail-probability, detector-resolution]
 figures: [f6-01-opening, f6-01-frequency, f6-01-tree, f6-01-four-leptons, f6-01-binomial, f6-01-all-pass,
   f6-01-poisson-limit, f6-01-channels, f6-01-sidebands, f6-01-tail, f6-01-tail-vs-b, f6-01-gauss-tail,

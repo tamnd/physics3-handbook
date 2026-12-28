@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="164.72pt" viewBox="0 0 376.97 164.72">
-<!-- figure f6-01-z-peak from figs/F6/f6-01-z-peak.py, function zpeak; no label -->
-<metadata id="m3-figure">{"name": "f6-01-z-peak", "source": "figs/F6/f6-01-z-peak.py", "function": "zpeak", "labels": [], "sha256": "ff2a5f819079503d5e597925c66265b37d25859f35a8c4b18aeecb7fed51f7f4", "sidecar": "34cb9ce60fda2ed0f68d23ed94fbcb063532449efd918a8dc1f9204a55e100e3", "alt": "A histogram of events in bins of 2 GeV against the mass of four leptons, from 80 to 100 GeV. The bars rise from 3 events at 84 GeV to 13 at 90 GeV and fall to 5 at 96 GeV. A dashed curve, the natural line of the Z, peaks at about 26 events near 91 GeV and is much narrower than the bars. A solid curve, the same line smeared by 1.5 GeV, peaks at about 16 and follows the bars."}</metadata>
+<!-- figure f6-01-z-peak from figs/F6/f6-01-z-peak.py, function zpeak; fig:prb-z-peak -->
+<metadata id="m3-figure">{"name": "f6-01-z-peak", "source": "figs/F6/f6-01-z-peak.py", "function": "zpeak", "labels": ["fig:prb-z-peak"], "sha256": "ff2a5f819079503d5e597925c66265b37d25859f35a8c4b18aeecb7fed51f7f4", "sidecar": "34cb9ce60fda2ed0f68d23ed94fbcb063532449efd918a8dc1f9204a55e100e3", "alt": "A histogram of events in bins of 2 GeV against the mass of four leptons, from 80 to 100 GeV. The bars rise from 3 events at 84 GeV to 13 at 90 GeV and fall to 5 at 96 GeV. A dashed curve, the natural line of the Z, peaks at about 26 events near 91 GeV and is much narrower than the bars. A solid curve, the same line smeared by 1.5 GeV, peaks at about 16 and follows the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

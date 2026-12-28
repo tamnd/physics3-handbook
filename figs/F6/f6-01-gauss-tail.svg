@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="164.38pt" viewBox="0 0 376.25 164.38">
-<!-- figure f6-01-gauss-tail from figs/F6/f6-01-gauss-tail.py, function gausstail; no label -->
-<metadata id="m3-figure">{"name": "f6-01-gauss-tail", "source": "figs/F6/f6-01-gauss-tail.py", "function": "gausstail", "labels": [], "sha256": "c5dcb5d4de5b3df0f1019e284e94929eb02549eca8cf5c20c8946984d4be0a59", "alt": "A graph on a logarithmic axis, from 0.0000001 to 1, against the count k, from 0 to 15. Bars show the Poisson probabilities of mean 4.2, and a curve shows the Gaussian of the same mean and variance. Up to k = 8 the curve passes close to the tops of the bars. Beyond k = 10 it falls ever further below them: at k = 15 the bar is near 0.00003 and the curve near 0.0000002. A short dashed line marks where 12 or more begins."}</metadata>
+<!-- figure f6-01-gauss-tail from figs/F6/f6-01-gauss-tail.py, function gausstail; fig:prb-gauss-tail -->
+<metadata id="m3-figure">{"name": "f6-01-gauss-tail", "source": "figs/F6/f6-01-gauss-tail.py", "function": "gausstail", "labels": ["fig:prb-gauss-tail"], "sha256": "c5dcb5d4de5b3df0f1019e284e94929eb02549eca8cf5c20c8946984d4be0a59", "alt": "A graph on a logarithmic axis, from 0.0000001 to 1, against the count k, from 0 to 15. Bars show the Poisson probabilities of mean 4.2, and a curve shows the Gaussian of the same mean and variance. Up to k = 8 the curve passes close to the tops of the bars. Beyond k = 10 it falls ever further below them: at k = 15 the bar is near 0.00003 and the curve near 0.0000002. A short dashed line marks where 12 or more begins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
