@@ -1113,3 +1113,27 @@
     en: [compatible observable]
   home: Q2/06-commutators-and-uncertainty/03-cmt-compatible
   prerequisites: [observable, commutator-of-operators]
+- id: squeezed-state
+  term:
+    en: squeezed state
+    vi: trạng thái nén
+  forms:
+    en: [squeezed states]
+  home: Q2/06-commutators-and-uncertainty/05-cmt-least
+  prerequisites: [commutator-of-operators, quantum-harmonic-oscillator, position-momentum-uncertainty]
+- id: degeneracy
+  term:
+    en: degeneracy
+    vi: độ suy biến
+  forms:
+    en: [degeneracies]
+  home: Q2/07-three-dimensions-and-angular-momentum/01-agm-box
+  prerequisites: [stationary-state, superposition-of-states]
+- id: orbital-quantum-number
+  term:
+    en: orbital quantum number
+    vi: số lượng tử quỹ đạo
+  forms:
+    en: [orbital quantum numbers]
+  home: Q2/07-three-dimensions-and-angular-momentum/03-agm-ladder
+  prerequisites: [magnetic-quantum-number, angular-momentum, commutator-of-operators]

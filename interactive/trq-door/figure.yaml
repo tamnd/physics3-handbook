@@ -1,0 +1,139 @@
+# S15, chapter 9, fig:trq-door (01-trq-turning-effect.md, with eq:trq-lever-arm and eq:trq-angle of 02-trq-angle.md).
+# A door 0.80 m wide seen from above, the hinge at its left end. The reader sets the distance r of the push from the
+# hinge (0 to 0.80 m, the width of the door), the angle theta between the door and the push (0 to 180 degrees, as
+# in the text) and the size F of the push (5 N to 40 N). The lever arm is r_perp = r sin theta and the torque about
+# the hinge is tau = F r_perp = r F sin theta, counterclockwise seen from above, so positive or zero. The start is the
+# still figs/S15/s15-09-door.py (DOOR_* of _s15_09a.py): 20 N at right angles at the handle, 0.75 m from the hinge,
+# tau = 15 N m; at 0.40 m it is 8.0 N m and at the hinge 0.
+inputs:
+  - key: r
+    label:
+      en: "Distance of the push from the hinge, <var>r</var> (m)"
+      vi: "Khoảng cách từ bản lề tới điểm đặt lực đẩy, <var>r</var> (m)"
+    min: 0
+    max: 0.8
+    step: 0.05
+    start: 0.75
+  - key: th
+    label:
+      en: "Angle between the door and the push, <var>θ</var> (°)"
+      vi: "Góc giữa cánh cửa và lực đẩy, <var>θ</var> (°)"
+    min: 0
+    max: 180
+    step: 5
+    start: 90
+  - key: F
+    label:
+      en: "Size of the push, <var>F</var> (N)"
+      vi: "Độ lớn của lực đẩy, <var>F</var> (N)"
+    min: 5
+    max: 40
+    step: 5
+    start: 20
+readout:
+  - key: r
+    label:
+      en: "Distance from the hinge, <var>r</var>"
+      vi: "Khoảng cách tới bản lề, <var>r</var>"
+    unit: "m"
+    digits: 2
+  - key: th
+    label:
+      en: "Angle between the door and the push, <var>θ</var>"
+      vi: "Góc giữa cánh cửa và lực đẩy, <var>θ</var>"
+    unit: "°"
+    digits: 0
+  - key: F
+    label:
+      en: "Push, <var>F</var>"
+      vi: "Lực đẩy, <var>F</var>"
+    unit: "N"
+    digits: 0
+  - key: rp
+    label:
+      en: "Lever arm, <var>r</var><sub>⊥</sub> = <var>r</var> sin <var>θ</var>"
+      vi: "Cánh tay đòn, <var>r</var><sub>⊥</sub> = <var>r</var> sin <var>θ</var>"
+    unit: "m"
+    digits: 3
+  - key: tau
+    label:
+      en: "Torque about the hinge, <var>τ</var> = <var>F</var><var>r</var><sub>⊥</sub> (counterclockwise seen from above is positive)"
+      vi: "Mômen lực đối với bản lề, <var>τ</var> = <var>F</var><var>r</var><sub>⊥</sub> (nhìn từ trên xuống, ngược chiều kim đồng hồ là dương)"
+    unit: "N m"
+    digits: 2
+# The say tells five cases apart: the push at the hinge (r = 0), the push along the door (theta = 0 or 180 degrees),
+# the push at right angles at the far edge (the largest torque for this push), the push at right angles nearer the
+# hinge, and a slanted push. The push always comes from the same side of the door, so the torque is never negative.
+# Every number in a say is a readout of the model.
+say:
+  hinge:
+    en: "The push acts at the hinge, so its line passes through the axis. The lever arm is zero, so the torque is zero, however large the push is."
+    vi: "Lực đẩy đặt ngay tại bản lề, nên giá của lực đi qua trục quay. Cánh tay đòn bằng không, nên mômen lực bằng không, dù lực đẩy lớn đến đâu."
+  along:
+    en: "The push points along the door, so its line passes through the hinge. The lever arm is zero, so the torque is zero, however large the push is."
+    vi: "Lực đẩy hướng dọc theo cánh cửa, nên giá của lực đi qua bản lề. Cánh tay đòn bằng không, nên mômen lực bằng không, dù lực đẩy lớn đến đâu."
+  max:
+    en: "The push is at 90° at the far edge, so the lever arm is the whole width of the door, {rp} m. This gives the largest torque for this push, {tau} N m."
+    vi: "Lực đẩy vuông góc với cánh cửa ở mép xa nhất, nên cánh tay đòn bằng cả chiều rộng cánh cửa, {rp} m. Đây là mômen lực lớn nhất với lực đẩy này, {tau} N m."
+  right:
+    en: "The push is at 90° to the door, so the lever arm is the distance from the hinge, {rp} m. The torque is F r = {tau} N m, counterclockwise seen from above. A push further out gives more torque."
+    vi: "Lực đẩy vuông góc với cánh cửa, nên cánh tay đòn bằng khoảng cách tới bản lề, {rp} m. Mômen lực bằng F r = {tau} N m, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Đẩy xa bản lề hơn thì mômen lực lớn hơn."
+  slant:
+    en: "The push is at {th}° to the door, so its lever arm, r sin θ = {rp} m, is shorter than r = {r} m. The torque is {tau} N m, counterclockwise seen from above. A push at 90° would give more."
+    vi: "Lực đẩy hợp với cánh cửa góc {th}°, nên cánh tay đòn r sin θ = {rp} m ngắn hơn r = {r} m. Mômen lực bằng {tau} N m, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Lực đẩy vuông góc sẽ cho mômen lớn hơn."
+# The values, from python3 with the same steps as the model (mb16 door_vals.py), from the unrounded inputs.
+checks:
+  # the start, the still and the text: 20 N at right angles at the handle, 0.75 m from the hinge, 15 N m
+  - in: {}
+    out: {r: 0.75, th: 90, F: 20, rp: 0.75, tau: 15.0, say: right}
+  # the still: the same push at the middle, 0.40 m, gives 8.0 N m
+  - in: {r: 0.4}
+    out: {r: 0.4, th: 90, F: 20, rp: 0.4, tau: 8.0, say: right}
+  # the still: the push at the hinge has no lever arm and no torque
+  - in: {r: 0}
+    out: {r: 0, th: 90, F: 20, rp: 0.0, tau: 0.0, say: hinge}
+  - in: {r: 0, th: 0, F: 40}
+    out: {r: 0, th: 0, F: 40, rp: 0, tau: 0, say: hinge}
+  # at right angles at the far edge: the largest torque of a push of 20 N
+  - in: {r: 0.8}
+    out: {r: 0.8, th: 90, F: 20, rp: 0.8, tau: 16.0, say: max}
+  # chk:trq-angle 5: 20 N on the handle, 0.75 m out, at 60 degrees to the door, 12.99 N m (13 N m)
+  - in: {th: 60}
+    out: {r: 0.75, th: 60, F: 20, rp: 0.649519052838329, tau: 12.99038105676658, say: slant}
+  # 02-trq-angle: a pull on the handle at 30 degrees to the door gives half the torque at right angles, 7.5 N m
+  - in: {th: 30}
+    out: {r: 0.75, th: 30, F: 20, rp: 0.37499999999999994, tau: 7.499999999999999, say: slant}
+  # the same rule with the numbers of ex:trq-spanner-angle: 40 N at 0.25 m and 60 degrees, 0.217 m and 8.66 N m
+  - in: {r: 0.25, F: 40, th: 60}
+    out: {r: 0.25, th: 60, F: 40, rp: 0.21650635094610965, tau: 8.660254037844386, say: slant}
+  # chk:trq-turning-effect 1: 30 N at right angles, 0.20 m out, 6.0 N m
+  - in: {r: 0.2, F: 30}
+    out: {r: 0.2, th: 90, F: 30, rp: 0.2, tau: 6.0, say: right}
+  # chk:trq-angle 4: 30 and 150 degrees give the same torque; so do 60 and 120 degrees
+  - in: {r: 0.75, th: 150}
+    out: {r: 0.75, th: 150, F: 20, rp: 0.37499999999999994, tau: 7.499999999999999, say: slant}
+  - in: {r: 0.75, th: 120}
+    out: {r: 0.75, th: 120, F: 20, rp: 0.649519052838329, tau: 12.99038105676658, say: slant}
+  # along the door, both ways: no torque
+  - in: {th: 0}
+    out: {r: 0.75, th: 0, F: 20, rp: 0.0, tau: 0.0, say: along}
+  - in: {th: 180}
+    out: {r: 0.75, th: 180, F: 20, rp: 0.0, tau: 0.0, say: along}
+  - in: {r: 0.8, th: 180, F: 40}
+    out: {r: 0.8, th: 180, F: 40, rp: 0.0, tau: 0.0, say: along}
+  # the switches of the says next to 0, 90 and 180 degrees, and next to the hinge
+  - in: {th: 5}
+    out: {r: 0.75, th: 5, F: 20, rp: 0.06536680706074363, tau: 1.3073361412148725, say: slant}
+  - in: {th: 175}
+    out: {r: 0.75, th: 175, F: 20, rp: 0.06536680706074398, tau: 1.3073361412148796, say: slant}
+  - in: {th: 85}
+    out: {r: 0.75, th: 85, F: 20, rp: 0.7471460235688092, tau: 14.942920471376183, say: slant}
+  - in: {th: 95}
+    out: {r: 0.75, th: 95, F: 20, rp: 0.7471460235688092, tau: 14.942920471376183, say: slant}
+  - in: {r: 0.05}
+    out: {r: 0.05, th: 90, F: 20, rp: 0.05, tau: 1.0, say: right}
+  # the ends of the slider of the push at the far edge
+  - in: {r: 0.8, F: 40}
+    out: {r: 0.8, th: 90, F: 40, rp: 0.8, tau: 32.0, say: max}
+  - in: {r: 0.8, F: 5}
+    out: {r: 0.8, th: 90, F: 5, rp: 0.8, tau: 4.0, say: max}

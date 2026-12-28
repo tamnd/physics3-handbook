@@ -1,0 +1,13 @@
+# The labels of figs/S15/s15-09-sine.py in Vietnamese.
+'$\theta$': '$\theta$'
+'$\tau\;(\mathrm{N\,m})$': '$\tau\;(\mathrm{N\,m})$'
+'$0^\circ$': '$0^\circ$'
+'$30^\circ$': '$30^\circ$'
+'$60^\circ$': '$60^\circ$'
+'$90^\circ$': '$90^\circ$'
+'$120^\circ$': '$120^\circ$'
+'$150^\circ$': '$150^\circ$'
+'$180^\circ$': '$180^\circ$'
+'$8.7$': '$8{,}7$'
+'$10$': '$10$'
+'A graph of the torque in newton metres, from 0 to 10, against the angle theta, from 0 to 180 degrees. The curve starts at 0, rises to a flat top of 10 at 90 degrees and falls back to 0 at 180 degrees, the same on both sides. A dot at 60 degrees is marked 8.7, and a dot at the top, at 90 degrees, is marked 10.': 'Một đồ thị của mômen lực, tính bằng niutơn mét, từ 0 tới 10, theo góc theta, từ 0 tới 180 độ. Đường cong bắt đầu ở 0, đi lên tới một đỉnh phẳng bằng 10 ở 90 độ rồi đi xuống lại 0 ở 180 độ, giống nhau ở hai bên. Một chấm ở 60 độ ghi 8,7, và một chấm ở đỉnh, ở 90 độ, ghi 10.'

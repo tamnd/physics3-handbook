@@ -1,0 +1,11 @@
+key: hairer1996
+type: book
+authors: [Ernst Hairer, Gerhard Wanner]
+title: "Solving Ordinary Differential Equations II: Stiff and Differential-Algebraic Problems"
+edition: 2
+publisher: Springer
+address: Berlin
+year: 1996
+doi: 10.1007/978-3-642-05221-7
+open: false
+note: The standard work on stiff equations, with stability regions, A-stability, implicit Runge-Kutta methods and their codes. F5 Chapter 6 cites it for stiff equations and implicit steps.

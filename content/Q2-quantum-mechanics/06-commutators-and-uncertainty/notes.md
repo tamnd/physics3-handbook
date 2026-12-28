@@ -12,6 +12,8 @@ In 1927 Heisenberg asked what the formula means for measurements. His paper has 
 
 Two years later Howard Robertson proved the relation for any two quantities, on less than two pages [@robertson1929]. His proof is the one of Section 4. In 1930 Erwin Schrödinger kept the part that Robertson had thrown away, and got a stronger relation [@schrodinger1930]. You find it in @exr:cmt-stronger.
 
+Energy and time made trouble from the start. Heisenberg wrote their relation next to the other one in 1927. In 1930 Einstein attacked it with a box full of light that hangs on a scale, and Bohr defended it for a whole night. What $\Delta t$ means stayed unclear, until Leonid Mandelstam and Igor Tamm gave the version of Section 7 in 1945 [@mandelstam1945]. Jan Hilgevoord has written a clear paper about what is right and wrong in the textbooks [@hilgevoord1996].
+
 The question for the smallest beam is younger. In 1999 a group in Vienna showed that molecules of C60 make a pattern behind a grating, as waves do [@arndt1999]. Two years later the same group closed a slit on a beam of C70 and watched it widen [@nairz2002]. With 840 times the mass of a hydrogen atom these were the heaviest things for which the relation had been tested in this way.
 
 ## Uses today
@@ -23,6 +25,10 @@ The names of states are everywhere in chemistry and in astronomy. A table of spe
 If two quantities are not compatible, nobody can read both from one photon. The secret keys of Chapter 5 rest on this. The sender chooses at random between the bases at $0°$ and at $45°$. A spy cannot know both answers, because the two crystals do not commute.
 
 Computers that calculate molecules cut their endless tables somewhere. The people who use them know the lesson of @fig:cmt-cut-ladder. They repeat the calculation with a larger table, and trust only the numbers that stay.
+
+Squeezed light helps to hear black holes. The detectors of LIGO compare the lengths of two arms, each four kilometres long, with laser light. The light has a spread of its own, even where there is no laser light at all. Since 2019 a crystal squeezes this empty part, so that the spread is small in the quantity that is read. The other spread gets larger, and nobody reads it. With this the two detectors expect to find 40 % and 50 % more events than before [@tse2019].
+
+Whoever builds lenses for electrons or atoms knows @eq:cmt-two-places as a rule of the workshop. A small spot needs a wide lens. The telescope and the microscope for light obey the same rule.
 
 ## Other books
 
@@ -37,6 +43,8 @@ Griffiths and Schroeter prove the relation in the third chapter of their book, i
 - A friend says that an electron has a sharp place and a sharp momentum, and that we only cannot know both. Which step of this chapter would you show, and what does it prove?
 - A name should belong to one person only. What do you do with two people who have the same name, and what does a physicist do with two states?
 - Would you call the commutator a quantity that can be measured?
+- A squeezed state has a smaller spread than the lowest state. Why is this not a way around the relation?
+- Your phone receives a message in a short pulse. What does the length of the pulse have to do with the width of its channel, and where is Planck's constant in this?
 
 ## Where it goes
 

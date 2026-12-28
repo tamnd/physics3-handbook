@@ -1,0 +1,4 @@
+# The labels of figs/B2/b2-02-te-albedo.py in Vietnamese.
+'Earth': 'Trái Đất'
+? 'A graph of the emission temperature in kelvin, from 150 to 300, against the albedo from 0 to 1. The curve falls from 278 K at albedo 0, slowly at first and then faster, to 186 K at 0.8 and 150 K near 0.92. A dot at albedo 0.291 and 255 K is labelled Earth.'
+: 'Một đồ thị nhiệt độ phát xạ theo kelvin, từ 150 đến 300, theo suất phản chiếu từ 0 đến 1. Đường cong giảm từ 278 K ở suất phản chiếu 0, lúc đầu chậm rồi nhanh dần, xuống 186 K ở 0,8 và 150 K gần 0,92. Một chấm ở suất phản chiếu 0,291 và 255 K được ghi Trái Đất.'

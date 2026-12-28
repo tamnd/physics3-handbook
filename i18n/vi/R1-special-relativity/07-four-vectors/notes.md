@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/07-four-vectors/notes.md
-source_hash: "c1cf6a41"
+source_hash: "54e4b444"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,13 @@ Hermann Minkowski nói về không gian và thời gian tại Köln vào tháng 
 Quy tắc lấy tổng theo một chỉ số lặp lại bắt nguồn từ bài báo năm 1916 của Einstein về thuyết tương đối rộng [@einstein1916]. Ông nhận xét rằng một chỉ số cần lấy tổng hầu như luôn xuất hiện hai lần trong một số hạng, nên có thể bỏ dấu tổng mà không làm mất sự rõ ràng. Theo quy tắc của ông, mọi chỉ số xuất hiện hai lần trong một số hạng đều được lấy tổng. Ngày nay các nhà vật lí gọi nó là quy ước lấy tổng Einstein.
 :::
 
+::: note {for=history}
+Năm 1952, Donald Glaser công bố rằng bức xạ ion hoá làm xuất hiện bọt trong một chất lỏng quá nhiệt [@glaser1952]. Một hạt mang điện đi qua chất lỏng như vậy để lại một dãy bọt, và một máy ảnh có thể chụp lại. Glaser nhận giải Nobel Vật lí năm 1960 cho buồng bọt. Sau đó các buồng chứa hiđrô lỏng, như buồng 2 m của CERN ở @sec:fvc-tracks-lab, đã chụp lại vết của các hạt từ máy gia tốc.
+:::
+
 ## Đi tiếp về đâu
 
-Phần còn lại của chương này dựng động lượng bốn chiều từ vận tốc bốn chiều và khối lượng, dùng chuẩn của nó để giải các phân rã và va chạm, và đọc ra động lượng từ vết của các hạt. Chương 8 tìm động lượng và năng lượng của một vật chuyển động nhanh, còn Chương 9 giải các va chạm và phân rã bằng động lượng bốn chiều. Chương 11 biến đổi điện trường và từ trường qua một phép chuyển hệ và tìm ra hai đại lượng của trường mà mọi hệ quy chiếu đều đồng ý. Thuyết tương đối rộng, trong tập R2, giữ lại các vectơ bốn chiều và tích vô hướng, nhưng để cho mêtric thay đổi từ nơi này sang nơi khác.
+Chương 8 tìm động lượng và năng lượng của một vật chuyển động nhanh từ một va chạm và kiểm chứng chúng trên các electron nhanh, để $P^\mu = (E/c, \mathbf{p})$ dựa trên thực nghiệm. Chương 9 giải các va chạm và phân rã bằng động lượng bốn chiều, với các ngưỡng phản ứng và sự tán xạ của photon. Chương 11 biến đổi điện trường và từ trường qua một phép chuyển hệ và tìm ra hai đại lượng của trường mà mọi hệ quy chiếu đều đồng ý. Thuyết tương đối rộng, trong tập R2, giữ lại các vectơ bốn chiều và tích vô hướng, nhưng để cho mêtric thay đổi từ nơi này sang nơi khác.
 
 ## Các sách khác
 

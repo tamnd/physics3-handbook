@@ -1,7 +1,7 @@
 ---
 title: Giao hoán tử và nguyên lí bất định
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/index.md
-source_hash: "0c47acd1"
+source_hash: "450d5718"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Q1 có một câu trả lời ngắn cho chuyện này. Cái khe ấn định v�
 
 Con đường mới cho nhiều hơn con đường cũ. Nó dùng được cho hai đại lượng bất kì, không riêng gì vị trí và động lượng. Nó cho biết những đại lượng nào có thể cùng xác định, và cho bạn tên gọi của các trạng thái. Và nó đi kèm một chứng minh gồm năm bước ngắn.
 
-Mục 1 xem các mệnh lệnh theo hai thứ tự, và đặt tên cho chỗ khác nhau giữa chúng (@sec:cmt-order). Mục 2 tìm chỗ khác nhau ấy cho vị trí và động lượng, dòng quan trọng nhất của chương (@sec:cmt-xp). Mục 3 xét trường hợp dễ chịu, khi thứ tự không quan trọng và hai đại lượng cùng xác định một lúc (@sec:cmt-compatible). Mục 4 xét trường hợp còn lại, và chứng minh giới hạn cho hai đại lượng bất kì (@sec:cmt-robertson).
+Mục 1 xem các mệnh lệnh theo hai thứ tự, và đặt tên cho chỗ khác nhau giữa chúng (@sec:cmt-order). Mục 2 tìm chỗ khác nhau ấy cho vị trí và động lượng, dòng quan trọng nhất của chương (@sec:cmt-xp). Mục 3 xét trường hợp dễ chịu, khi thứ tự không quan trọng và hai đại lượng cùng xác định một lúc (@sec:cmt-compatible). Mục 4 xét trường hợp còn lại, và chứng minh giới hạn cho hai đại lượng bất kì (@sec:cmt-robertson). Mục 5 hỏi những trạng thái nào xác định đến hết mức mà giới hạn cho phép, và chùm phân tử có thể mảnh đến đâu (@sec:cmt-least). Mục 6 để cho thời gian trôi, và tìm xem cái gì không đổi (@sec:cmt-conserved). Mục 7 giải thích hệ thức của năng lượng và thời gian có nghĩa gì, và không có nghĩa gì (@sec:cmt-energy-time). Ở Mục 8, bạn tìm ra hằng số Planck trong các bề rộng đo được của chùm (@sec:cmt-molecules-lab), còn Mục 9 sửa lại bảy câu sai (@sec:cmt-misconceptions).
 
 ## Mục tiêu
 
@@ -34,7 +34,11 @@ Học xong chương này, bạn có thể:
 - nhìn giao hoán tử mà nói được hai đại lượng nào có thể cùng xác định, và tìm những trạng thái mà ở đó chúng cùng xác định;
 - dùng giá trị của nhiều đại lượng làm tên của một trạng thái;
 - chứng minh từng bước hệ thức bất định cho hai đại lượng quan sát được bất kì;
-- nói được khi nào giới hạn là một con số cố định, và khi nào nó tuỳ thuộc trạng thái.
+- nói được khi nào giới hạn là một con số cố định, và khi nào nó tuỳ thuộc trạng thái;
+- tìm những trạng thái chạm tới giới hạn, và giải thích trạng thái nén là gì;
+- so sánh hệ thức với chùm phân tử đo được phía sau một khe;
+- nhìn một giao hoán tử mà biết những đại lượng nào không đổi theo thời gian;
+- nói được hệ thức của năng lượng và thời gian có nghĩa gì, và không có nghĩa gì.
 
 ## Kiến thức cần có
 
@@ -52,3 +56,6 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn s
 6. Hai ma trận cho hai tích khác nhau theo hai thứ tự. Liệu vẫn có thể có một trạng thái mà trong đó cả hai đại lượng đều có giá trị chắc chắn không?
 7. Giới hạn dưới của tích hai độ tản có phải lúc nào cũng là cùng một con số không?
 8. Trạng thái thấp nhất của một chiếc hộp không phải là hàm Gauss. Tích $\Delta x\,\Delta p$ của nó lớn hơn $\hbar/2$ nhiều, hay chỉ một chút?
+9. Giả sử bạn được thay cái khe ở đầu chương bằng một thấu kính tuỳ ý. Khi ấy chùm có thể vừa mảnh ở thấu kính, vừa mảnh ở máy dò không?
+10. Một bó sóng dao động qua lại trên lò xo. Đại lượng nào sau đây không đổi: vị trí trung bình, năng lượng, phần chồng lên ảnh gương của chính nó?
+11. "Trong một thời gian ngắn, một hạt có thể vay một ít năng lượng." Câu này có đúng không?

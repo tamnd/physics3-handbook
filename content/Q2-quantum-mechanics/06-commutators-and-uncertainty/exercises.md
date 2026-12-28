@@ -101,3 +101,59 @@ In step 3 of the proof we threw away the real part of $z$. (a) Keep it, and show
 $$ (\Delta A)^2\,(\Delta B)^2 \ge \Bigl(\tfrac12\bigl|\langle[\hat{A}, \hat{B}]\rangle\bigr|\Bigr)^2 + \Bigl(\tfrac12\langle\hat{A}\hat{B} + \hat{B}\hat{A}\rangle - \langle A\rangle\langle B\rangle\Bigr)^2 . $$
 (b) Check it for the photon in @fig:cmt-proof. (c) For photons this is always an equality. Why? (d) Show that the new term is zero for the place and the momentum, if $\psi$ is real. Which step of the proof makes the box lose, then?
 :::
+
+## The least spread
+
+::: exercise exr:cmt-atom-beam (Atoms that should stay together) {level=2 kind=computation}
+A cloud of cold rubidium atoms moves freely for $\qty{0.10}{s}$. One atom has the mass $\qty{1.44e-25}{kg}$. (a) At the start the place of an atom has the spread $\qty{1.0}{\micro m}$. How small can the spread be at the end? (b) How small can it be if it should be the same at the start and at the end? (c) Take a Gaussian packet that is narrowest halfway, with the spread $s$ there. Use the formula above @eq:wfn-doubling and find the best $s$. Does this packet reach the limit of (b)? (d) What changes in (b) for an electron?
+:::
+
+::: exercise exr:cmt-breathing (Three ions that breathe) {level=2 kind=data}
+Three equal ions swing in three equal traps. The mean place of each one rests in the middle. @fig:cmt-ex-breathing shows how the spread of the place changes in time, in units of $x_0$. (a) What is the frequency of the traps? (b) Read the smallest and the largest spread of the ions A and B. How large is the spread of the momentum at the moment when $\Delta x$ is smallest? (c) Which ion is at the limit $\hbar/2$ at this moment? Is it there all the time? (d) Which ions are in a squeezed state? (e) Find the mean energy of A and of B in units of $\hbar\omega$. (f) The curve of C is level. In which state can this ion be?
+:::
+
+::: figure fig:cmt-ex-breathing {fig=q2-06-ex-breathing width=1}
+The spread of the place of three ions, for @exr:cmt-breathing.
+:::
+
+## Constant or not
+
+::: exercise exr:cmt-which-constant (What stays?) {level=1 kind=computation}
+Which of the quantities energy, momentum and parity are conserved? The parity belongs to the mirror at $x = 0$. (a) A free electron. (b) An ion on a spring with its middle at $x = 0$. (c) An electron in a constant electric field. (d) An electron in a box from $x = 0$ to $x = a$. (e) An electron in two equal wells at $x = \pm b$. (f) In (b) the ion is in the level $n = 3$. Which mean values are constant now?
+:::
+
+::: exercise exr:cmt-wells-in-time (Three wells and a clock) {level=2 kind=data}
+At the time 0 an electron sits in the left one of the three wells of @ex:cmt-three-wells. @fig:cmt-ex-wells shows the probabilities of the three wells. (a) When is the electron in the right well for sure? (b) The start is a sum of the three states in @fig:cmt-three-wells. Find the probabilities of the three energies. (c) The steps between the energies are equal. Find their size in electronvolts from the time in (a). (d) Let $X$ be $-1$, 0 and $+1$ for the three wells. Read $\langle X\rangle$ and $\Delta X$ at $\qty{5}{ps}$. (e) At this time $\langle X\rangle$ grows at the rate $\pi/(\qty{10}{ps})$. Find $t_X$ and the product $\Delta E\,t_X$. (f) How large is the mean of the mirror $\hat{M}$ at the start, and how large is it at $\qty{7}{ps}$?
+:::
+
+::: figure fig:cmt-ex-wells {fig=q2-06-ex-wells width=1}
+The probabilities of finding an electron in each of three wells, for @exr:cmt-wells-in-time.
+:::
+
+::: exercise exr:cmt-falling-packet (A packet of any shape that falls) {level=3 kind=derivation}
+A constant force $F$ acts on a particle, so $\hat{H} = \hat{p}^2/2m - F\hat{x}$. (a) Let the operators move. Show that $\hat{p}_t = \hat{p} + Ft$ and $\hat{x}_t = \hat{x} + \hat{p}\,t/m + Ft^2/2m$. (b) Show for any packet that $\Delta x_t$ does not depend on the force. (c) Show that
+$$ (\Delta x_t)^2 = (\Delta x)^2 + \frac{2t}{m}\,K + \Bigl(\frac{\Delta p\,t}{m}\Bigr)^2 , \qquad K = \tfrac12\langle\hat{x}\hat{p} + \hat{p}\hat{x}\rangle - \langle x\rangle\langle p\rangle . $$
+(d) What does it mean for the packet if $K$ is negative? When is it narrowest then? (e) A neutron falls for $\qty{1.0}{s}$. At the start its height has the spread $\qty{10}{\micro m}$. What is the smallest spread at the end? How far did it fall?
+:::
+
+## Energy and time
+
+::: exercise exr:cmt-widths (Lifetimes and widths) {level=1 kind=computation}
+Use $\Gamma = \hbar/\tau$. (a) The $\Delta(1232)$ particle has a width of $\qty{117}{MeV}$ [@navas2024]. How long does it live? How far does light get in this time? (b) A muon lives for $\qty{2.2}{\micro s}$. How wide is its rest energy of $\qty{105.7}{MeV}$? (c) The level 2s of hydrogen lives for $\qty{0.12}{s}$, because it can only decay with two photons. Give its width in hertz. (d) For which of the three would you measure the lifetime with a clock, and for which one the width?
+:::
+
+::: exercise exr:cmt-line-shape (Two lines of the same width) {level=2 kind=data}
+@fig:cmt-ex-line shows two lines with equal height and equal width. One comes from atoms at rest. The other one comes from a warm gas of atoms that live long, and there the motion of the atoms makes the width. (a) Read the width at half height. (b) Read both lines at $\qty{3}{MHz}$ from the middle. Which one is the line of the atoms at rest? (c) Find the lifetime of these atoms. (d) For the line @eq:cmt-line the mean square of $E - E_0$ in a window from $-W$ to $+W$ is about $\Gamma W/\pi$. Here $W$ must be much larger than $\Gamma$. What does this say about the standard deviation? (e) Can you find the lifetime of the atoms in the warm gas from the other line?
+:::
+
+::: figure fig:cmt-ex-line {fig=q2-06-ex-line width=1}
+Two spectral lines, for @exr:cmt-line-shape. The frequency is counted from the middle of the lines.
+:::
+
+::: exercise exr:cmt-speed-limit (A speed limit for every state) {level=3 kind=derivation}
+How fast can a state become a different one? Let $P(t)$ be the probability of finding the state of the start again. (a) $P$ is the mean value of the projection $\hat{A} = \lvert\psi(0)\rangle\langle\psi(0)\rvert$. Show that $\Delta A = \sqrt{P(1 - P)}$. (b) Show that $|\mathrm{d}P/\mathrm{d}t| \le (2\,\Delta E/\hbar)\sqrt{P(1 - P)}$. (c) Write $P = \cos^2\varphi$, and conclude that $\varphi$ cannot grow faster than $\Delta E/\hbar$. This is the dashed curve in @fig:cmt-needs-time (b). (d) How long does it take at least until the state is orthogonal to the start? (e) Compare with the nitrogen atom, and with the electron of @exr:cmt-wells-in-time. (f) A computer switches a bit with $\Delta E = \qty{1.0}{eV}$. How often can it do this in a second, at most?
+:::
+
+::: exercise exr:cmt-loan (The story of the borrowed energy) {level=2 kind=computation}
+Many books tell this story: "Two protons exchange a pion. Its rest energy of $\qty{140}{MeV}$ is borrowed for the time $\hbar/\Delta E$. It cannot get further than light does in this time, and this is the range of the force." (a) Compute this range. (b) Which sentence of the story is against @eq:cmt-rate? (c) Tell the same story about an electron that goes into a wall $\qty{1.0}{eV}$ higher than its energy. Take the time $\hbar/(2\,\Delta E)$ and the speed that belongs to $\qty{1.0}{eV}$. How deep does it get? (d) Now use what you know from Chapter 3: the wave in the wall falls as $e^{-\kappa x}$. Compute $1/\kappa$. (e) Why does a wrong story give the right length?
+:::

@@ -20,7 +20,7 @@ Q1 has a short answer for this. The slit fixes the place of a molecule, and a sh
 
 The new way gives more than the old one. It works for any two quantities, not only for place and momentum. It tells you which quantities can be sharp together, and gives you names for states. And it comes with a proof in five short steps.
 
-Section 1 looks at instructions in two orders, and gives their difference a name (@sec:cmt-order). Section 2 finds the difference for place and momentum, the most important line of this chapter (@sec:cmt-xp). Section 3 takes the good case, where the order does not matter, and two quantities are sharp at once (@sec:cmt-compatible). Section 4 takes the other case and proves the limit for any two quantities (@sec:cmt-robertson).
+Section 1 looks at instructions in two orders, and gives their difference a name (@sec:cmt-order). Section 2 finds the difference for place and momentum, the most important line of this chapter (@sec:cmt-xp). Section 3 takes the good case, where the order does not matter, and two quantities are sharp at once (@sec:cmt-compatible). Section 4 takes the other case and proves the limit for any two quantities (@sec:cmt-robertson). Section 5 asks which states are as sharp as the limit allows, and how thin the beam of molecules can get (@sec:cmt-least). Section 6 lets the time run and finds what stays constant (@sec:cmt-conserved). Section 7 explains what the relation for energy and time means, and what it does not (@sec:cmt-energy-time). In Section 8 you find Planck's constant in the measured widths of the beam (@sec:cmt-molecules-lab), and Section 9 clears up seven wrong sentences (@sec:cmt-misconceptions).
 
 ## Goals
 
@@ -30,7 +30,11 @@ After this chapter you can:
 - tell from the commutator which two quantities can both be sharp, and find states where they are;
 - use the values of several quantities as the name of a state;
 - prove the uncertainty relation for any two observables, step by step;
-- say when the limit is a fixed number, and when it depends on the state.
+- say when the limit is a fixed number, and when it depends on the state;
+- find the states that reach the limit, and explain what a squeezed state is;
+- compare the relation with the measured beam of molecules behind a slit;
+- find out from a commutator which quantities stay constant in time;
+- say what the relation for energy and time means, and what it does not.
 
 ## Prerequisites
 
@@ -48,3 +52,6 @@ Before you read on, write down your answers. You check them in the chapter.
 6. Two matrices give different products in the two orders. Can there still be a state in which both quantities have a sure value?
 7. Is the lower limit for the product of two spreads always the same number?
 8. The lowest state of a box is not a Gaussian. Is its product $\Delta x\,\Delta p$ much larger than $\hbar/2$, or only a little?
+9. The slit of the opening could be replaced by any lens you like. Could the beam then be thin at the lens and thin at the detector?
+10. A packet swings to and fro on a spring. Which of these stay constant: its mean place, its energy, the overlap with its mirror image?
+11. "For a short time a particle can borrow some energy." Is this right?

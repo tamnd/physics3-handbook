@@ -1,0 +1,12 @@
+key: onsemi2025mosfet
+type: report
+authors: [onsemi]
+last_names: [onsemi]
+title: "2N7000, 2N7002, NDS7002A: N-channel enhancement mode field effect transistor, data sheet"
+publisher: Semiconductor Components Industries (onsemi)
+year: 2025
+number: NDS7002A/D, rev. 11
+url: "https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf"
+accessed: 2026-12-28
+open: true
+note: "The data sheet of the 2N7000 N-channel MOSFET in a TO-92 case: a drain-source voltage of 60 V, a gate-source voltage of at most 20 V, a drain current of 200 mA, a power of 400 mW, a threshold voltage of 0.8 to 3.0 V (typically 2.1 V) at 1 mA, an on resistance of at most 5 ohms at a gate voltage of 10 V and 5.3 ohms at 4.5 V, a gate leakage of at most 10 nA, and an input capacitance of at most 50 pF. E2 Chapter 4 reads its typical transfer and output curves."

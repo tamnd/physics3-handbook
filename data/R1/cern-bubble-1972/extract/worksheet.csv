@@ -1,0 +1,14 @@
+quantity,value,unit,where
+date,1972-08-10,,introduction
+chamber_length,2,m,introduction
+chamber_height,0.6,m,introduction
+liquid_hydrogen,1150,l,introduction
+temperature,26,K,introduction
+field,1.7,T,introduction
+beam_momentum,24,GeV/c,introduction
+electron_radius_print,3.5,mm,"solutions, Activity 3 e)"
+track_length_print,12.5,cm,"solutions, Activity 3 e)"
+electron_radius,0.056,m,"solutions, Activity 3 e)"
+electron_momentum_si,1.5e-20,kg m/s,"solutions, Activity 3 f)"
+electron_momentum,28,MeV/c,"solutions, Activity 3 f)"
+beam_radius,47,m,"solutions, Activity 3 g)"

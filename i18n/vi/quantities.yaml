@@ -1454,6 +1454,19 @@ Zener voltage: điện áp Zener
 dynamic resistance of a Zener diode: điện trở động của điốt Zener
 current through a Zener diode: dòng điện qua điốt Zener
 current that light frees in a photodiode: dòng điện do ánh sáng giải phóng trong điốt quang
+base current of a bipolar transistor: dòng điện cực gốc của tranzito lưỡng cực
+collector current of a bipolar transistor: dòng điện cực góp của tranzito lưỡng cực
+emitter current of a bipolar transistor: dòng điện cực phát của tranzito lưỡng cực
+voltage from the base to the emitter of a bipolar transistor: hiệu điện thế từ cực gốc đến cực phát của tranzito lưỡng cực
+voltage from the collector to the emitter of a bipolar transistor: hiệu điện thế từ cực góp đến cực phát của tranzito lưỡng cực
+Early voltage of a bipolar transistor: điện áp Early của tranzito lưỡng cực
+voltage from the gate to the source of a MOSFET: hiệu điện thế từ cực cổng đến cực nguồn của MOSFET
+voltage from the drain to the source of a MOSFET: hiệu điện thế từ cực máng đến cực nguồn của MOSFET
+resistance of the channel of a MOSFET that is on: điện trở của kênh dẫn khi MOSFET mở
+threshold voltage of a MOSFET: điện áp ngưỡng của MOSFET
+current gain of a bipolar transistor: hệ số khuếch đại dòng điện của tranzito lưỡng cực
+drain current of a MOSFET: dòng điện cực máng của MOSFET
+saturation current of a transistor: dòng điện bão hoà của tranzito
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

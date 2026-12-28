@@ -16,12 +16,16 @@ Kenneth Levenberg worked at the Frankford Arsenal, a weapons laboratory of the U
 NIST collected test problems for statistical software, the Statistical Reference Datasets [@nist-strd-nonlinear]. The certified values of the nonlinear problems were computed in 128-bit arithmetic, confirmed by at least two different programs, and printed to 11 digits. Some problems are real measurements, such as Eckerle4; others were built to be hard. Fitting programs are still judged by how many digits they reach from each start.
 :::
 
+::: note {for=history}
+In 1981 Jorge Moré, Burton Garbow and Kenneth Hillstrom, at Argonne National Laboratory, gathered test functions for programs that minimise [@more1981]. Some came from real fits, such as the data of Kowalik and Osborne that NIST keeps as MGH09. Others had long curved valleys on purpose, like the valley of Rosenbrock. They gave each function fixed starts, so that anyone could compare programs on the same problems.
+:::
+
 ## Where it goes
 
-Later in this chapter, a map of the chi-square shows how a fit falls into false minima. Three more problems of NIST test the package. A phone records the ring of a glass, and the peak of its spectrum gives $Q$. Chapter 7 compares models by the change of the chi-square. Chapter 8 turns the curvature of this chapter into the profile likelihood, for parameters that the question does not ask about.
+Chapter 7 compares models by the change of the chi-square. Chapter 8 turns the curvature of this chapter into the profile likelihood, for parameters that the question does not ask about.
 
 The convergence of Gauss-Newton and Levenberg-Marquardt, and trust regions that choose the step by its length, are treated as mathematics in math3:C5. Newton's method, from which Gauss-Newton comes, is treated in math3:C1.
 
 ## Other books
 
-Press and his coauthors [@press2007] give the method of Levenberg and Marquardt in a few pages, with code close to that of this chapter. Cowan [@cowan1998] derives the covariance of least-squares estimates from the curvature of the likelihood. Hughes and Hase [@hughes2010] fit nonlinear models to laboratory data and show how to read the residuals.
+Press and his coauthors [@press2007] give the method of Levenberg and Marquardt in a few pages, with code close to that of this chapter. Cowan [@cowan1998] derives the covariance of least-squares estimates from the curvature of the likelihood. Hughes and Hase [@hughes2010] fit nonlinear models to laboratory data and show how to read the residuals. Staacks and his coauthors [@staacks2018] describe phyphox and the experiments it runs on a phone, among them the spectrum of a sound.

@@ -1,0 +1,11 @@
+# The labels of figs/F5/f5-06-lab.py in Vietnamese.
+'$\text{slopes}$': '$\text{số độ dốc}$'
+'$\text{error}\;(\mathrm{km})$': '$\text{sai số}\;(\mathrm{km})$'
+'adaptive': 'bước thích nghi'
+'fixed step': 'bước cố định'
+'(a)~the cost': '(a)~chi phí'
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
+'Sun': 'Mặt Trời'
+'full model': 'mô hình đầy đủ'
+'(b)~the step': '(b)~bước'
+'Two panels. Left: the error after ten years in km on a logarithmic scale from 1 to 10 to the 5, against the slopes computed on a logarithmic scale from 10 to the 4 to 3 times 10 to the 5. Six accent dots joined by a line, labelled adaptive, fall from about 9 times 10 to the 4 km at 2 times 10 to the 4 slopes to 3 km at about 1.9 times 10 to the 5. Five black dots joined by a line, labelled fixed step, fall from about 1.4 times 10 to the 5 km at 1.5 times 10 to the 4 slopes to 2 km at 2.3 times 10 to the 5. The black line lies below the accent line over their common range. Right: the step in days on a logarithmic scale from 1/10 to 100, against time in years from 0 to 10. A black curve, labelled Sun, falls to about 0.15 days in three sharp dips near 0.2, 3.5 and 6.8 years, and rises to about 10 days between them. An accent curve, labelled full model, swings between about 0.4 and 0.8 days about 43 times, all through the ten years.': 'Hai hình. Bên trái: sai số sau mười năm tính bằng km theo thang logarit từ 1 đến 10 mũ 5, theo số độ dốc đã tính theo thang logarit từ 10 mũ 4 đến 3 nhân 10 mũ 5. Sáu chấm màu nhấn nối bằng một đường, có nhãn bước thích nghi, giảm từ khoảng 9 nhân 10 mũ 4 km ở 2 nhân 10 mũ 4 độ dốc xuống 3 km ở khoảng 1,9 nhân 10 mũ 5. Năm chấm màu đen nối bằng một đường, có nhãn bước cố định, giảm từ khoảng 1,4 nhân 10 mũ 5 km ở 1,5 nhân 10 mũ 4 độ dốc xuống 2 km ở 2,3 nhân 10 mũ 5. Trên khoảng chung của hai đường, đường đen nằm dưới đường màu nhấn. Bên phải: bước tính bằng ngày theo thang logarit từ 1/10 đến 100, theo thời gian tính bằng năm từ 0 đến 10. Một đường cong màu đen, có nhãn Mặt Trời, giảm xuống khoảng 0,15 ngày ở ba chỗ trũng nhọn gần 0,2; 3,5 và 6,8 năm, và tăng lên khoảng 10 ngày giữa chúng. Một đường cong màu nhấn, có nhãn mô hình đầy đủ, dao động giữa khoảng 0,4 và 0,8 ngày chừng 43 lần, suốt mười năm.'
