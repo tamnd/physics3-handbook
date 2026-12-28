@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.28pt" height="132.37pt" viewBox="0 0 371.28 132.37">
 <!-- figure f4-11-car from figs/F4/f4-11-car.py, function car; fig:grn-car -->
-<metadata id="m3-figure">{"name": "f4-11-car", "source": "figs/F4/f4-11-car.py", "function": "car", "labels": ["fig:grn-car"], "sha256": "647d64c417d4e643c2a22a76aa86414b3fd80870714f6022f0c8debcbd22969e", "alt": "(a) The load of 736 newtons against time: put on at once, a step; put on over 0.2 seconds, dashed; and over 1 second, dotted. (b) How far the corner sinks, in centimetres, for each of the three: the sudden load overshoots to 5.07 centimetres at 0.44 seconds, the load over 0.2 seconds to 4.95, the load over 1 second only to 3.95, and all three settle at 3.70 centimetres, a thin line."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-car", "source": "figs/F4/f4-11-car.py", "function": "car", "labels": ["fig:grn-car"], "sha256": "b8a2e524c9f78fc6e70d206fa7fe16ef58c9a275ea2d1eb0180156b0d4c0ea54", "alt": "(a) The load of 736 newtons against time: put on at once, a step; put on over 0.2 seconds, dashed; and over 1 second, dotted. (b) How far the corner sinks, in centimetres, for each of the three: the sudden load overshoots to 5.07 centimetres at 0.44 seconds, the load over 0.2 seconds to 4.95, the load over 1 second only to 3.95, and all three settle at 3.70 centimetres, a thin line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

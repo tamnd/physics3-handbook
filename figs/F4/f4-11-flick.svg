@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.95pt" height="133.48pt" viewBox="0 0 370.95 133.48">
-<!-- figure f4-11-flick from figs/F4/f4-11-flick.py, function flick; no label -->
-<metadata id="m3-figure">{"name": "f4-11-flick", "source": "figs/F4/f4-11-flick.py", "function": "flick", "labels": [], "sha256": "6a47e5620f1522b1a71b43d8b09fa2e582f8f000cfebc0ff0130eaf0006db7a6", "alt": "(a) A cord between two posts 1.2 metres apart, drawn at 3, 6 and 9 milliseconds after a sharp sideways flick at 30 centimetres: each time a flat step 5.27 millimetres high, centred on the flick, which grows wider as its two edges run apart. (b) The plane of the place and the time: a shaded wedge opens upward from the flick; its left edge meets the left post at 9.5 milliseconds and its right edge the right post at 28.5."}</metadata>
+<!-- figure f4-11-flick from figs/F4/f4-11-flick.py, function flick; fig:grn-flick -->
+<metadata id="m3-figure">{"name": "f4-11-flick", "source": "figs/F4/f4-11-flick.py", "function": "flick", "labels": ["fig:grn-flick"], "sha256": "6a47e5620f1522b1a71b43d8b09fa2e582f8f000cfebc0ff0130eaf0006db7a6", "alt": "(a) A cord between two posts 1.2 metres apart, drawn at 3, 6 and 9 milliseconds after a sharp sideways flick at 30 centimetres: each time a flat step 5.27 millimetres high, centred on the flick, which grows wider as its two edges run apart. (b) The plane of the place and the time: a shaded wedge opens upward from the flick; its left edge meets the left post at 9.5 milliseconds and its right edge the right post at 28.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

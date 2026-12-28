@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.46pt" height="144.17pt" viewBox="0 0 297.46 144.17">
-<!-- figure f4-11-pole from figs/F4/f4-11-pole.py, function pole; no label -->
-<metadata id="m3-figure">{"name": "f4-11-pole", "source": "figs/F4/f4-11-pole.py", "function": "pole", "labels": [], "sha256": "f1cee477ba011c6b25c9559e01f5b7184e84631cb8b581ce1d5cd483085a94f1", "alt": "The swing of the middle of a cord, in millimetres, against the frequency of a shaker that pushes it, from 0 to 45 hertz. It starts at 5.0 millimetres, is 6.37 at 6.6 hertz, and climbs without bound towards the first frequency, 13.2 hertz, a dashed line. Above it the swing comes back from far below the axis, rises through zero at 26.4 hertz, and climbs again towards the next pole at 39.5 hertz."}</metadata>
+<!-- figure f4-11-pole from figs/F4/f4-11-pole.py, function pole; fig:grn-pole -->
+<metadata id="m3-figure">{"name": "f4-11-pole", "source": "figs/F4/f4-11-pole.py", "function": "pole", "labels": ["fig:grn-pole"], "sha256": "f1cee477ba011c6b25c9559e01f5b7184e84631cb8b581ce1d5cd483085a94f1", "alt": "The swing of the middle of a cord, in millimetres, against the frequency of a shaker that pushes it, from 0 to 45 hertz. It starts at 5.0 millimetres, is 6.37 at 6.6 hertz, and climbs without bound towards the first frequency, 13.2 hertz, a dashed line. Above it the swing comes back from far below the axis, rises through zero at 26.4 hertz, and climbs again towards the next pole at 39.5 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
