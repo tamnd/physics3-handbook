@@ -53,5 +53,5 @@ def opening(a, b):
     lo = h.fn(lambda t: -band(60 * t), 0, 60)
     b.region(list(up) + list(lo[::-1]), color="accent")
     h.curve((TS, XS), color="ink", width=style.VECTOR)
-    b.label(h(30, band(1800)), "+\\sigma_x", pos="above left", color="accent")
+    b.label(h(30, band(1800)), "\\pm\\sigma_x", pos="above left", color="accent")
     b.caption = "the random error"

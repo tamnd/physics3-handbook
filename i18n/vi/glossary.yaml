@@ -6187,6 +6187,16 @@ entries:
     home: M3
     source: university textbooks
     note: a continuous family of changes that leaves the Lagrangian unchanged up to a total derivative keeps a quantity
+  - en: apsidal angle
+    vi: góc cận viễn
+    home: M3
+    source: translation of the English term
+    note: the angle that an orbit turns from a near point to the next far point
+  - en: Bertrand's theorem
+    vi: định lí Bertrand
+    home: M3
+    source: university textbooks
+    note: only the inverse-square pull and the spring close every bound orbit
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6506,6 +6516,26 @@ entries:
     home: Q2
     source: university textbooks
     note: the departure of a real well from the parabola, and the number that measures it
+  - en: state vector
+    vi: vectơ trạng thái
+    home: Q2
+    source: university textbooks
+    note: the ket of a state; its components are probability amplitudes
+  - en: observable
+    vi: đại lượng quan sát được
+    home: Q2
+    source: university textbooks
+    note: a quantity that can be measured, given by a Hermitian operator; some books write quan sát được or only đại lượng vật lí
+  - en: quantum measurement
+    vi: phép đo lượng tử
+    home: Q2
+    source: university textbooks
+    note: it gives one eigenvalue by chance and leaves the state that belongs to it
+  - en: Hamiltonian operator
+    vi: toán tử Hamilton
+    home: Q2
+    source: university textbooks
+    note: the operator of the energy; it moves every state in time
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2
@@ -6746,3 +6776,46 @@ entries:
     home: E2
     source: university textbooks
     note: a junction of a metal and a semiconductor
+  - en: breakdown
+    vi: đánh thủng
+    home: E2
+    source: university textbooks
+    note: the sudden large reverse current of a junction past a certain voltage
+  - en: Zener diode
+    vi: điốt Zener
+    home: E2
+    source: university textbooks
+    note: a diode made to break down at a low, chosen voltage; also điốt ổn áp
+  - en: Zener voltage
+    vi: điện áp Zener
+    home: E2
+    source: university textbooks
+  - en: avalanche breakdown
+    vi: đánh thủng thác lũ
+    home: E2
+    source: university textbooks
+    note: breakdown by carriers that knock more carriers free
+  - en: voltage reference
+    vi: nguồn chuẩn
+    home: E2
+    source: common use
+    note: a circuit that holds a known, steady voltage; also nguồn điện áp chuẩn
+  - en: light-emitting diode
+    vi: điốt phát quang
+    home: E2
+    source: university textbooks
+    note: usually written LED in Vietnamese as well
+  - en: PIN photodiode
+    vi: điốt quang PIN
+    home: E2
+    source: university textbooks
+    note: a layer of pure silicon lies between the p and the n side
+  - en: lux
+    vi: lux
+    home: E2
+    source: TCVN
+    note: the unit of illuminance, symbol lx
+  - en: solar cell
+    vi: pin mặt trời
+    home: E2
+    source: common use

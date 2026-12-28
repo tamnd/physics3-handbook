@@ -1,0 +1,10 @@
+{
+ "planets_arcsec_per_century": 531.499,
+ "planets_and_sun_arcsec_per_century": 531.509,
+ "sum_of_parts_arcsec_per_century": 5557.154,
+ "printed_sum_arcsec_per_century": 5557.18,
+ "printed_sum_minus_sum_of_parts": 0.026,
+ "observed_minus_printed_sum": 42.56,
+ "observed_minus_sum_of_parts": 42.586,
+ "note": "the printed sum is 0.026 larger than the sum of the printed parts; the remaining difference 42.56 is the observed advance minus the printed sum"
+}

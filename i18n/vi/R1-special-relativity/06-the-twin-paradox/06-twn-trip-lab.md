@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: thời gian riêng của một chuyến đi bộ"
 source: content/R1-special-relativity/06-the-twin-paradox/06-twn-trip-lab.md
-source_hash: "e84a6359"
+source_hash: "cc737328"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ tức là nhanh thêm \qty{1178.8}{fs}. Về tới cửa, đồng hồ của ng�
 
 Con dốc thắng với tỉ lệ 67 lần. Ở tốc độ đi bộ, $v^2/2c^2$ vào khoảng $10^{-17}$, trong khi mỗi mét độ cao cho $1{,}1 \times 10^{-16}$. Các độ cao lấy từ vệ tinh tản ra vài mét, và một sai số \qty{6}{m} ở độ cao trung bình có thể làm kết quả tăng gấp đôi hoặc triệt tiêu nó. Vì vậy phần của độ cao chỉ tốt bằng các độ cao, và áp suất cho các độ cao tốt hơn.
 
-Không đồng hồ nào bạn có thể kiểm tra được kết quả này. Điện thoại ghi thời điểm của các số đo tới mili giây, thô hơn \qty{1}{ps} tới $10^9$ lần. Ngay cả một đồng hồ xesi, giữ giờ chính xác tới vài nanô giây mỗi ngày, cũng trôi đi hàng chục picô giây trong nửa giờ. Đồng hồ quang học thì làm được. Năm 2010, một cặp đồng hồ như thế trong một phòng thí nghiệm đã cho thấy một đồng hồ chạy chậm đi khi được di chuyển với tốc độ dưới \qty{10}{m/s}, và chạy nhanh lên khi được nâng cao chưa tới \qty{1}{m} [@chou2010]. Vậy bài thực hành đo chuyến đi bộ, rồi tính thời gian riêng từ đó. Phép tính ấy chính là phép tính mà các đồng hồ năm 1971 đã kiểm chứng.
+Không đồng hồ nào bạn có thể kiểm tra được kết quả này. Điện thoại ghi thời điểm của các số đo tới mili giây, thô hơn \qty{1}{ps} tới $10^9$ lần. Ngay cả một đồng hồ xesi, giữ giờ chính xác tới vài nanô giây mỗi ngày, cũng trôi đi một phần mười nanô giây hoặc hơn trong nửa giờ. Đồng hồ quang học thì làm được. Năm 2010, một cặp đồng hồ như thế trong một phòng thí nghiệm đã cho thấy một đồng hồ chạy chậm đi khi được di chuyển với tốc độ dưới \qty{10}{m/s}, và chạy nhanh lên khi được nâng cao chưa tới \qty{1}{m} [@chou2010]. Vậy bài thực hành đo chuyến đi bộ, rồi tính thời gian riêng từ đó. Phép tính ấy chính là phép tính mà các đồng hồ năm 1971 đã kiểm chứng.
 
 ::: check chk:twn-trip-lab
 1. Trong @ex:twn-lab, đoạn nào của chuyến đi bộ góp nhiều nhất vào độ chậm đi do tốc độ?

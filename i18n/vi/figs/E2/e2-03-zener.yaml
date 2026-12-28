@@ -1,0 +1,8 @@
+# The labels of figs/E2/e2-03-zener.py in Vietnamese.
+'Two panels. The first is a graph of the current of a Zener diode against its voltage, from minus 6.5 to plus 1.2 volts. For positive voltage the curve rises steeply near 0.7 volts, like any silicon diode. For negative voltage it lies on the axis down to about minus 5 volts and then falls almost straight down: the breakdown. A point marks minus 5 milliamperes at minus 5.1 volts. The second panel is a circuit: a battery of 9.0 volts, a resistor of 680 ohms, and the Zener diode from the bottom wire up to the top wire, with its bar at the top, so in reverse. A box marked load sits across the diode. Arrows mark 5.7 milliamperes in the resistor, 4.7 milliamperes down through the diode and 1.0 milliampere through the load.': 'Hai hình. Hình thứ nhất là đồ thị dòng điện của một điốt Zener theo hiệu điện thế trên nó, từ âm 6,5 đến dương 1,2 vôn. Khi hiệu điện thế dương, đường cong vọt lên dốc ở gần 0,7 vôn, như mọi điốt silic. Khi hiệu điện thế âm, đường cong nằm sát trục cho tới khoảng âm 5 vôn rồi đổ xuống gần như thẳng đứng: đó là vùng đánh thủng. Một điểm đánh dấu âm 5 miliampe ở âm 5,1 vôn. Hình thứ hai là một mạch điện: pin 9,0 vôn, điện trở 680 ôm, và điốt Zener nối từ dây dưới lên dây trên, vạch ở phía trên, tức là mắc ngược. Một khối ghi tải mắc song song với điốt. Các mũi tên chỉ 5,7 miliampe qua điện trở, 4,7 miliampe đi xuống qua điốt và 1,0 miliampe qua tải.'
+'(a)~the curve': '(a)~đường đặc trưng'
+'(b)~a reference of 5.1 V': '(b)~nguồn chuẩn 5,1 V'
+'breakdown': 'đánh thủng'
+'forward': 'thuận'
+'load': 'tải'
+'$(-5.1\ \mathrm{V},\ -5\ \mathrm{mA})$': '$(-5{,}1\ \mathrm{V};\ -5\ \mathrm{mA})$'
