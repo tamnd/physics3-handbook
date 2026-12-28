@@ -30,8 +30,9 @@ assert round(SA, 3) == 1.118 and Q[0] ** 2 / SA ** 2 + Q[1] ** 2 < 1
 ALT = ("A circle stands for a round mirror, with its centre O and two points A and B on a horizontal diameter, "
        "halfway from the centre to the rim on either side. A path in the accent colour goes from A up to the top "
        "point P of the circle and down to B, symmetric about the upright radius OP. A second path in ink goes from "
-       "A to a point on the rim 60 degrees from the diameter, to the right of P, and on to B. A dashed ellipse "
-       "with A and B as foci passes through P and lies a little outside the circle on both sides of P.")
+       "A to a point on the rim 60 degrees from the diameter, to the right of P, and on to B. A dashed radius goes "
+       "to that point, and an arc at O marks its angle phi from the diameter. A dashed ellipse with A and B as "
+       "foci passes through P and lies a little outside the circle on both sides of P.")
 
 
 @figure("f4-13-exr-mirror", size=(3.0, 2.9), alt=ALT)
@@ -41,6 +42,7 @@ def mirror(c):
     c.circle((0, 0), R, color="ink", width=style.CURVE)
     c.path([(-R, 0), (R, 0)], color="ink", width=style.GRID, dash="dashed")
     c.path([(0, 0), P], color="ink", width=style.GRID, dash="dashed")
+    c.path([(0, 0), Q], color="ink", width=style.GRID, dash="dashed")
     c.path([A, Q, B], color="ink", width=style.CTRL)
     c.path([A, P, B], color="accent", width=style.CURVE)
     c.angle((0, 0), (1, 0), Q, label="\\varphi", r=14)

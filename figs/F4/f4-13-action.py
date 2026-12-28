@@ -32,7 +32,7 @@ def action(a, b):
     for av in AS:
         f.curve((ts, family(av, ts)), color="ink", width=style.CTRL)
     a.label(f(0.14, float(family(0.0, 0.14))), "a = 0", pos="below right", gap=3)
-    a.label(f(0.10, float(family(0.12, 0.10))), "a = 0.12", pos="above left", gap=3)
+    a.label(f(0.16, float(family(0.12, 0.16))), "a = 0.12", pos="above left", gap=2)
     a.path(f.pts([0.33, 0.31], [0.22, float(family(A_BEST, 0.31))]), color="ink", width=style.GRID)
     a.label(f(0.33, 0.22), "a = 0.059", pos="below", gap=2)
     f.curve((T_TRUE, TH_TRUE), color="accent")
@@ -45,7 +45,7 @@ def action(a, b):
     av = np.linspace(-0.04, 0.16, 81)
     g.curve((av, [family_action(x) * 1e3 for x in av]), color="ink")
     b.path(g.pts([-0.04, 0.16], [S_TRUE * 1e3] * 2), color="accent", width=style.CTRL, dash="dashed")
-    b.label(g(0.12, S_TRUE * 1e3), "true motion", math=False, pos="above", size="small", gap=3, color="accent")
+    b.label(g(0.13, S_TRUE * 1e3), "true motion", math=False, pos="above", size="small", gap=3, color="accent")
     g.point(A_BEST, S_BEST * 1e3, r=2.2)
     b.label(g(A_BEST, S_BEST * 1e3), f"{S_BEST * 1e3:.2f}", pos="above", gap=4)
     g.point(0, S_STEADY * 1e3, hollow=True, r=2.2)
