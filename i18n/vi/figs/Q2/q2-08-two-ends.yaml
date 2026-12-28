@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-08-two-ends.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'(a)~close to the proton': '(a)~gần proton'
+'(b)~far away': '(b)~ở xa'
+'Two graphs of the function u against rho. a: from 0 to 1.6. The function starts flat and rises to 1.15. A dashed curve starts in the same way and rises faster, so it leaves the picture at 1.1. b: from 0 to 30 on a logarithmic scale from 0.0001 to 10. The function rises to a round top at 4 and then falls along a line that gets straighter. A dashed straight line comes down from the upper left and meets it at the right end.': 'Hai đồ thị của hàm u theo rho. Hình a: từ 0 đến 1,6. Hàm khởi đầu nằm ngang rồi lên đến 1,15. Một đường đứt nét khởi đầu giống thế nhưng lên nhanh hơn, nên nó ra khỏi hình ở 1,1. Hình b: từ 0 đến 30, trên thang logarit từ 0,0001 đến 10. Hàm lên đến một đỉnh tròn tại 4 rồi hạ xuống theo một đường mỗi lúc một thẳng hơn. Một đường thẳng đứt nét đi từ phía trên bên trái xuống và gặp nó ở đầu bên phải.'

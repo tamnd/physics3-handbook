@@ -1,0 +1,11 @@
+source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/chapter.yaml
+source_hash: "03dc050a"
+translator: agent
+reviewed_by: ""
+title: Nguyên tử hiđrô
+budget: 46
+concepts: [principal-quantum-number, radial-probability-density]
+figures: [q2-08-opening, q2-08-two-particles, q2-08-wells, q2-08-two-ends, q2-08-ground, q2-08-size, q2-08-recursion, q2-08-runaway, q2-08-ladder, q2-08-squares, q2-08-ellipses, q2-08-sodium, q2-08-point-shell, q2-08-radial, q2-08-shells, q2-08-ex-powers, q2-08-ex-curves, q2-08-ex-counts]
+sims: []
+data: []
+sources: [phipps1927, schrodinger1926, pauli1926, sommerfeld1916, griffiths2018, shankar1994, landau1977]

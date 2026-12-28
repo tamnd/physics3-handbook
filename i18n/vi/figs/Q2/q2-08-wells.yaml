@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-08-wells.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'ground state, measured': 'trạng thái cơ bản, đo được'
+'Energy against the distance from 0 to 18, four curves. The curve for l equal to 0 comes up from below at the left and creeps towards zero. The curves for 1, 2 and 3 fall from the top at the left, go below zero, have a lowest place and creep back towards zero. The dots at the lowest places lie at 2, 6 and 12. The deepest is at minus one half. A dashed line lies at minus 1, below all three.': 'Năng lượng theo khoảng cách từ 0 đến 18, bốn đường cong. Đường có l bằng 0 đi từ phía dưới lên ở bên trái rồi tiến chậm về không. Các đường của 1, 2 và 3 đi từ phía trên xuống ở bên trái, xuống dưới không, có một chỗ thấp nhất rồi tiến chậm trở lại không. Các chấm ở chỗ thấp nhất nằm tại 2, 6 và 12. Chỗ sâu nhất ở trừ một phần hai. Một đường đứt nét nằm ở trừ 1, thấp hơn cả ba.'
