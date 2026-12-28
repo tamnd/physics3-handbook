@@ -41,4 +41,4 @@ title: Summary
 | $P_\mathrm{out}$ | probability to find the particle outside the well | @sec:sst-finite-well |
 | $B$ | binding energy, $U_0 - E$ | @sec:sst-finite-well |
 | $\lambda(x)$ | local wavelength | @sec:sst-shape |
-| $v(x)$ | speed of a ball with the same energy | @sec:sst-shape |
+| $v$ | speed of a ball with the same energy | @sec:sst-shape |

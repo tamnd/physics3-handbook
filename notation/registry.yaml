@@ -6871,6 +6871,10 @@ symbols:
     macro: '\Delta E'
     meaning: 'the energy of a level above the ground state'
     volume: A1
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the standard deviation of the energy'
   - latex: 'T_\odot'
     macro: 'T_\odot'
     meaning: 'the effective temperature of the Sun'

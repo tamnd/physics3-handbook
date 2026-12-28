@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/02-stationary-states/summary.md
-source_hash: "caa97db4"
+source_hash: "fc71cac3"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,4 +45,4 @@ reviewed_by: ""
 | $P_\mathrm{out}$ | xác suất tìm thấy hạt ở ngoài giếng | @sec:sst-finite-well |
 | $B$ | năng lượng liên kết, $U_0 - E$ | @sec:sst-finite-well |
 | $\lambda(x)$ | bước sóng tại chỗ | @sec:sst-shape |
-| $v(x)$ | tốc độ của quả bóng có cùng năng lượng | @sec:sst-shape |
+| $v$ | tốc độ của quả bóng có cùng năng lượng | @sec:sst-shape |
