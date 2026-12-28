@@ -50,7 +50,7 @@ phbFigure("agm-cone", (function () {
       var c = results(v), a = 0, b = 0, m = rung(v);
       c.forEach(function (n, i) { a += n * (i - v.l) / v.n; b += n * Math.pow(i - v.l, 2) / v.n; });
       return {
-        length: Math.sqrt(v.l * (v.l + 1)), mean: a, spread: Math.sqrt(Math.max(0, b - a * a)),
+        length: Math.sqrt(v.l * (v.l + 1)), mean: Math.abs(a) < 0.005 ? 0 : a, spread: Math.sqrt(Math.max(0, b - a * a)),
         say: v.l === 0 ? "none" : m !== v.m ? "outside" : Math.abs(m) === v.l ? "top" : m === 0 ? "flat" : "middle",
       };
     },
