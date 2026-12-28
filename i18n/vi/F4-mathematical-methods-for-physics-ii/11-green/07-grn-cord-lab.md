@@ -20,6 +20,8 @@ Sợi dây phải là dây chun, và đó không phải chuyện vặt. Một t�
 Cách bố trí thí nghiệm. (a) Nhìn từ phía trước: sợi dây căng giữa hai cột cách nhau \qty{1.20}{m}, với các mẩu băng dính đánh dấu ở \qty{30}{cm}, \qty{60}{cm} và \qty{90}{cm}, một túi xu treo vào móc ở một mẩu, và một cây thước dựng đứng trên một quyển sách, sau sợi dây, ở mẩu băng dính nơi đọc độ võng. (b) Nhìn từ bên cạnh: điện thoại đặt ngang tầm sợi dây, cách dây chừng \qty{50}{cm} về phía trước, để nhìn sợi dây và cây thước theo phương ngang.
 :::
 
+## Bài thí nghiệm
+
 ::: lab lab:grn-elastic-cord (Sợi dây dưới một tải và hai tải) {kind=home kit=phone}
 *Mục tiêu.* Tìm lực căng của một sợi dây từ một độ võng. Sau đó kiểm tra hình lều, tổng của hai hình lều và tính thuận nghịch với các độ võng mà lực căng ấy dự đoán.
 

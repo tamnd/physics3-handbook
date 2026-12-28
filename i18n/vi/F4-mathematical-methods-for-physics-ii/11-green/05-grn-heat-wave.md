@@ -12,7 +12,7 @@ Cho tới giờ, tải hoặc nằm yên ở một chỗ, như trên sợi dây,
 
 Một thanh có tiết diện $A$, khối lượng riêng $\rho$, nhiệt dung riêng $c_p$ và hệ số dẫn nhiệt $k$. Một nguồn đưa vào nhiệt lượng $q(x, t)$, tính bằng oát trên một mét thanh. Phương trình nhiệt @eq:pde-heat có nguồn này viết là
 $$ \rho c_pA\,\frac{\partial T}{\partial t} - kA\,\frac{\partial^2 T}{\partial x^2} = q(x, t) . $$
-Hàm Green của nó là độ tăng nhiệt độ khi một jun được đưa vào tại điểm $x'$ ở thời điểm $t'$. Trước $t'$ không có gì xảy ra. Sau $t'$, jun nhiệt ấy lan ra như nguồn điểm của @eq:pde-kernel, với $D = k/(\rho c_p)$, và cứ mỗi mét thanh cần $\rho c_pA$ jun để nóng thêm một kenvin:
+Hàm Green của nó là độ tăng nhiệt độ khi một jun được đưa vào tại điểm $x'$ ở thời điểm $t'$. Trước $t'$ không có gì xảy ra. Sau $t'$, jun nhiệt ấy lan ra như nguồn điểm của @eq:pde-kernel, với $D = k/(\rho c_p)$, và cứ mỗi mét thanh cần $\rho c_pA$ jun để nóng thêm một kelvin:
 $$ G(x, t; x', t') = \frac{\Theta(t - t')}{\rho c_pA\,\sqrt{4\pi D(t - t')}}\,\exp\!\left(-\frac{(x - x')^2}{4D(t - t')}\right) . $$ {#eq:grn-heat}
 Nhiệt độ dưới một nguồn bất kì là tổng của những đáp ứng như thế, mỗi chỗ và mỗi thời điểm một đáp ứng:
 $$ T(x, t) = \int_{-\infty}^{t}\!\int_{-\infty}^{\infty} G(x, t; x', t')\,q(x', t')\,\mathrm{d}x'\,\mathrm{d}t' . $$ {#eq:grn-heat-response}
@@ -21,13 +21,13 @@ Thời gian ở đây làm việc như ở chiếc xe: $G$ bằng không trướ
 ::: example ex:grn-iron (Mỏ hàn chạm vào thanh đồng)
 Một mỏ hàn chạm thoáng qua vào giữa một thanh đồng đường kính \qty{4.0}{mm} và đưa vào $Q = \qty{10}{J}$. Hai cảm biến mảnh gắn trên thanh, cách chỗ chạm \qty{3}{cm} và \qty{6}{cm}. Mỗi cảm biến nóng nhất vào lúc nào, và nóng thêm bao nhiêu? Đồng có $k = \qty{401}{W/(m.K)}$, $\rho = \qty{8960}{kg/m^3}$ và $c_p = \qty{385}{J/(kg.K)}$ [@haynes2016].
 
-*Ước lượng.* Hệ số khuếch tán là $D = k/(\rho c_p) = \qty{1.16e-4}{m^2/s}$. Theo @eq:pde-scaling, nhiệt đi được quãng $x$ trong khoảng thời gian cỡ $x^2/D$: \qty{8}{s} cho \qty{3}{cm}. Tới lúc ấy \qty{10}{J} đã trải ra vài xentimét về mỗi phía. Mỗi mét thanh cần $\rho c_pA = \qty{43.3}{J/(K.m)}$ cho một kenvin, nên \qty{10}{J} dồn vào \qty{6}{cm} thanh sẽ làm nó nóng thêm \qty{3.8}{K}. Hãy chờ đợi độ tăng cỡ một hai kenvin sau vài giây.
+*Ước lượng.* Hệ số khuếch tán là $D = k/(\rho c_p) = \qty{1.16e-4}{m^2/s}$. Theo @eq:pde-scaling, nhiệt đi được quãng $x$ trong khoảng thời gian cỡ $x^2/D$: \qty{8}{s} cho \qty{3}{cm}. Tới lúc ấy \qty{10}{J} đã trải ra vài xentimét về mỗi phía. Mỗi mét thanh cần $\rho c_pA = \qty{43.3}{J/(K.m)}$ cho một kelvin, nên \qty{10}{J} dồn vào \qty{6}{cm} thanh sẽ làm nó nóng thêm \qty{3.8}{K}. Hãy chờ đợi độ tăng cỡ một hai kelvin sau vài giây.
 
 *Lời giải.* Cú chạm là $q = Q\,\delta(x)\,\delta(t)$, nên @eq:grn-heat-response cho $T = Q\,G(x, t; 0, 0)$. Tại một cảm biến cố định ở $x$, độ tăng có một thừa số $t^{-1/2}$ giảm dần và một thừa số $e^{-x^2/(4Dt)}$ tăng dần. Cho đạo hàm của lôgarit bằng không, $-1/(2t) + x^2/(4Dt^2) = 0$. Cảm biến nóng nhất ở thời điểm $t_\mathrm{p}$, với
 $$ t_\mathrm{p} = \frac{x^2}{2D} , \qquad T_\mathrm{p} = \frac{Q}{\rho c_pA\;x\,\sqrt{2\pi e}} . $$ {#eq:grn-heat-peak}
 Ở \qty{3}{cm}, $t_\mathrm{p} = \qty{3.87}{s}$ và $T_\mathrm{p} = \qty{1.86}{K}$. Ở \qty{6}{cm}, $t_\mathrm{p} = \qty{15.5}{s}$ và $T_\mathrm{p} = \qty{0.93}{K}$. Xa gấp đôi thì phải chờ lâu gấp bốn, và chỉ nóng thêm được một nửa.
 
-*Kiểm tra.* Nhiệt không thoát khỏi thanh: diện tích dưới đường $\rho c_pA\,T$ dọc thanh luôn bằng $Q$, vì nhân có diện tích bằng $1$. Đơn vị của $T_\mathrm{p}$ là \unit{J} chia cho $\unit{J/(K.m)}\times\unit{m}$, tức là kenvin. Thanh còn mất nhiệt qua bề mặt, điều mà mô hình bỏ qua. Với $h = \qty{10}{W/(m^2 K)}$ cho không khí lặng, phần mất đi là $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ của độ tăng, cỡ \qty{3}{\%} trong mười giây. Điều đó làm đỉnh thứ hai thấp đi vài phần trăm và không làm dời đỉnh thứ nhất.
+*Kiểm tra.* Nhiệt không thoát khỏi thanh: diện tích dưới đường $\rho c_pA\,T$ dọc thanh luôn bằng $Q$, vì nhân có diện tích bằng $1$. Đơn vị của $T_\mathrm{p}$ là \unit{J} chia cho $\unit{J/(K.m)}\times\unit{m}$, tức là kelvin. Thanh còn mất nhiệt qua bề mặt, điều mà mô hình bỏ qua. Với $h = \qty{10}{W/(m^2 K)}$ cho không khí lặng, phần mất đi là $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ của độ tăng, cỡ \qty{3}{\%} trong mười giây. Điều đó làm đỉnh thứ hai thấp đi vài phần trăm và không làm dời đỉnh thứ nhất.
 :::
 
 ::: figure fig:grn-iron {fig=f4-11-iron width=1}
