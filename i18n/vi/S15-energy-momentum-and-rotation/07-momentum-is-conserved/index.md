@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn động lượng
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/index.md
-source_hash: "d88212f0"
+source_hash: "f29d0896"
 translator: agent
 reviewed_by: ""
 ---

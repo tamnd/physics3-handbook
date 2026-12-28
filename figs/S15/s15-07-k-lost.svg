@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.21pt" height="113.99pt" viewBox="0 0 201.21 113.99">
-<!-- figure s15-07-k-lost from figs/S15/s15-07-k-lost.py, function k_lost; no label -->
-<metadata id="m3-figure">{"name": "s15-07-k-lost", "source": "figs/S15/s15-07-k-lost.py", "function": "k_lost", "labels": [], "sha256": "d0fdcb31239b94aad5da9c31032ed6b0bc26164ea1d02c6d997bff84b9ae1492", "alt": "A graph of K prime over K, from 0 to 1, against m 2 over m 1, from 0 to 3. A curve starts at 1 on the left and falls more and more slowly, to 0.25 at the right end. A dot on the curve at m 2 over m 1 = 0.5 is marked the carts, and a dot at 1 is marked equal masses."}</metadata>
+<!-- figure s15-07-k-lost from figs/S15/s15-07-k-lost.py, function k_lost; fig:mom-k-lost -->
+<metadata id="m3-figure">{"name": "s15-07-k-lost", "source": "figs/S15/s15-07-k-lost.py", "function": "k_lost", "labels": ["fig:mom-k-lost"], "sha256": "d0fdcb31239b94aad5da9c31032ed6b0bc26164ea1d02c6d997bff84b9ae1492", "alt": "A graph of K prime over K, from 0 to 1, against m 2 over m 1, from 0 to 3. A curve starts at 1 on the left and falls more and more slowly, to 0.25 at the right end. A dot on the curve at m 2 over m 1 = 0.5 is marked the carts, and a dot at 1 is marked equal masses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
