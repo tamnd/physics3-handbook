@@ -37,11 +37,16 @@ phbFigure("acc-signs", (function () {
     return '<polygon class="' + c + '" points="' + pts.map(function (p) { return f(p[0]) + "," + f(p[1]); }).join(" ") +
       '"' + (extra || "") + "/>";
   }
+  // the class of an arrow head: the classes of thin lines have no fill, so their heads take the ink or the accent
+  function headClass(c) {
+    if (/vel|force|fill/.test(c)) return c + " head";
+    return (/path/.test(c) ? "fill-a" : "fill-ink") + " head";
+  }
   function arrow(c, x1, y1, x2, y2, hd) {   // a thin arrow with a full head, along a line
     var n = Math.abs(x2 - x1);
     if (n < 0.5) return "";
     var s = x2 > x1 ? 1 : -1, h = Math.min(hd, n), bx = x2 - s * h;
-    return ln(c, x1, y1, bx, y2) + poly(c + " head", [[x2, y2], [bx, y2 - hd * 0.5], [bx, y2 + hd * 0.5]]);
+    return ln(c, x1, y1, bx, y2) + poly(headClass(c), [[x2, y2], [bx, y2 - hd * 0.5], [bx, y2 + hd * 0.5]]);
   }
   var OPEN = ' style="fill:var(--paper, #fff);stroke:var(--accent, #a1381b);stroke-width:1.4;stroke-linejoin:round"';
   function openArrow(x1, x2, y) {           // the open arrow of a velocity: an outline with a white inside
