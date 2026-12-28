@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/11-green/exercises.md
-source_hash: "03aee1d5"
+source_hash: "fe688b4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Quay lại @fig:grn-predict và dự đoán của bạn. Sợi dây dài \qty{1.
 ## Tải điểm
 
 ::: exercise exr:grn-two-bags {level=1 kind=computation}
-Sợi dây của @fig:grn-opening, dài \qty{1.20}{m} với lực căng \qty{6.0}{N}, mang một túi \qty{50}{g} ở \qty{30}{cm} và một túi \qty{100}{g} ở \qty{90}{cm}. (a) Tìm độ võng dưới mỗi túi và ở chính giữa, dưới dạng tổng của hai hình lều. (b) Tìm độ dốc của ba đoạn thẳng. (c) Kiểm tra rằng hai lực kéo lên của sợi dây ở hai cái đinh đỡ được hai trọng lượng. (d) Các độ dốc có đủ nhỏ để mô hình còn dùng được không?
+Sợi dây của @fig:grn-opening, dài \qty{1.20}{m} với lực căng \qty{6.0}{N}, mang một túi \qty{50}{g} ở \qty{30}{cm} và một túi \qty{100}{g} ở \qty{90}{cm}. (a) Tìm độ võng dưới mỗi túi và ở chính giữa, dưới dạng tổng của hai hình lều. (b) Tìm độ dốc của ba đoạn thẳng. (c) Kiểm tra rằng hai lực kéo lên của sợi dây ở hai cái cột đỡ được hai trọng lượng. (d) Các độ dốc có đủ nhỏ để mô hình còn dùng được không?
 :::
 
 ::: exercise exr:grn-slackline {level=1 kind=estimation}
@@ -45,11 +45,11 @@ Bộ nung của @ex:grn-wire được dời đến chỗ cách khối bên trái
 :::
 
 ::: exercise exr:grn-free-end {level=2 kind=computation}
-Sợi dây của @fig:grn-opening được buộc vào một cái đinh ở $x = 0$. Ở $x = L = \qty{1.20}{m}$ nó được buộc vào một cái vòng nhẹ, trượt không ma sát trên một cột nhẵn dựng đứng (@fig:grn-exr-free-end). Lực căng là \qty{6.0}{N}. (a) Cột chỉ đẩy được vòng theo phương ngang. Vì sao sợi dây phải nằm ngang ở chỗ vòng, tức $u'(L) = 0$? (b) Dùng cách dựng với $u_1 = x$ và $u_2 = 1$ để chứng tỏ $G = x_</F_\mathrm{T}$. (c) Tìm độ võng dưới một túi \qty{50}{g} treo ở \qty{30}{cm} và ở \qty{90}{cm}, và độ võng ở vòng trong mỗi trường hợp. (d) Hàm $G$ này có đối xứng không?
+Sợi dây của @fig:grn-opening được buộc vào một cái cột ở $x = 0$. Ở $x = L = \qty{1.20}{m}$ nó được buộc vào một cái vòng nhẹ, trượt không ma sát trên một cột nhẵn dựng đứng (@fig:grn-exr-free-end). Lực căng là \qty{6.0}{N}. (a) Cột chỉ đẩy được vòng theo phương ngang. Vì sao sợi dây phải nằm ngang ở chỗ vòng, tức $u'(L) = 0$? (b) Dùng cách dựng với $u_1 = x$ và $u_2 = 1$ để chứng tỏ $G = x_</F_\mathrm{T}$. (c) Tìm độ võng dưới một túi \qty{50}{g} treo ở \qty{30}{cm} và ở \qty{90}{cm}, và độ võng ở vòng trong mỗi trường hợp. (d) Hàm $G$ này có đối xứng không?
 :::
 
 ::: figure fig:grn-exr-free-end {fig=f4-11-exr-free-end width=0.8}
-Sợi dây của @exr:grn-free-end, buộc vào một cái đinh ở bên trái và vào một cái vòng trượt trên cột nhẵn ở bên phải. Khi có túi ở $x'$, dây chạy thẳng xuống từ đinh đến túi, rồi nằm ngang đến vòng (màu nhấn). Độ võng được vẽ sâu gấp mười lần thật.
+Sợi dây của @exr:grn-free-end, buộc vào một cái cột ở bên trái và vào một cái vòng trượt trên cột nhẵn ở bên phải. Khi có túi ở $x'$, dây chạy thẳng xuống từ cột đến túi, rồi nằm ngang đến vòng (màu nhấn). Độ võng được vẽ sâu gấp mười lần thật.
 :::
 
 ## Một đáp ứng biết chờ

@@ -11,7 +11,7 @@ Go back to @fig:grn-predict and to your prediction. The cord is \qty{1.20}{m} lo
 ## The point load
 
 ::: exercise exr:grn-two-bags {level=1 kind=computation}
-The cord of @fig:grn-opening, \qty{1.20}{m} long with the tension \qty{6.0}{N}, carries a bag of \qty{50}{g} at \qty{30}{cm} and a bag of \qty{100}{g} at \qty{90}{cm}. (a) Find the dip under each bag and at the middle as a sum of two tents. (b) Find the slopes of the three straight pieces. (c) Check that the upward pulls of the cord at the two nails carry the two weights. (d) Are the slopes small enough for the model?
+The cord of @fig:grn-opening, \qty{1.20}{m} long with the tension \qty{6.0}{N}, carries a bag of \qty{50}{g} at \qty{30}{cm} and a bag of \qty{100}{g} at \qty{90}{cm}. (a) Find the dip under each bag and at the middle as a sum of two tents. (b) Find the slopes of the three straight pieces. (c) Check that the upward pulls of the cord at the two posts carry the two weights. (d) Are the slopes small enough for the model?
 :::
 
 ::: exercise exr:grn-slackline {level=1 kind=estimation}
@@ -41,11 +41,11 @@ The heater of @ex:grn-wire is moved to \qty{5}{cm} from the left block. (a) Use 
 :::
 
 ::: exercise exr:grn-free-end {level=2 kind=computation}
-The cord of @fig:grn-opening is tied to a nail at $x = 0$. At $x = L = \qty{1.20}{m}$ it is tied to a light ring that slides without friction on a smooth upright pole (@fig:grn-exr-free-end). The tension is \qty{6.0}{N}. (a) The pole can push the ring only sideways. Why must the cord be level at the ring, $u'(L) = 0$? (b) Use the recipe with $u_1 = x$ and $u_2 = 1$ to show that $G = x_</F_\mathrm{T}$. (c) Find the dip under a bag of \qty{50}{g} at \qty{30}{cm} and at \qty{90}{cm}, and at the ring in each case. (d) Is this $G$ symmetric?
+The cord of @fig:grn-opening is tied to a post at $x = 0$. At $x = L = \qty{1.20}{m}$ it is tied to a light ring that slides without friction on a smooth upright pole (@fig:grn-exr-free-end). The tension is \qty{6.0}{N}. (a) The pole can push the ring only sideways. Why must the cord be level at the ring, $u'(L) = 0$? (b) Use the recipe with $u_1 = x$ and $u_2 = 1$ to show that $G = x_</F_\mathrm{T}$. (c) Find the dip under a bag of \qty{50}{g} at \qty{30}{cm} and at \qty{90}{cm}, and at the ring in each case. (d) Is this $G$ symmetric?
 :::
 
 ::: figure fig:grn-exr-free-end {fig=f4-11-exr-free-end width=0.8}
-The cord of @exr:grn-free-end, tied to a nail on the left and to a ring that slides on a smooth pole on the right. Under a bag at $x'$ the cord runs straight down from the nail to the bag, and then level to the ring (accent). The dip is drawn ten times deeper than it is.
+The cord of @exr:grn-free-end, tied to a post on the left and to a ring that slides on a smooth pole on the right. Under a bag at $x'$ the cord runs straight down from the post to the bag, and then level to the ring (accent). The dip is drawn ten times deeper than it is.
 :::
 
 ## A response that waits
