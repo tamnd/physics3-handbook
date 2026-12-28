@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/10-diffraction/exercises.md
-source_hash: "af28b74f"
+source_hash: "4c6ad277"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,58 @@ Vật kính của kính hiển vi đặt trên một điểm của vật, với 
 
 ::: exercise exr:dif-pupil-cones {level=2 kind=context}
 Trong ánh sáng mạnh, đồng tử của mắt co lại còn khoảng \qty{2.0}{mm}. Mắt rút gọn có \qty{16.7}{mm} từ thấu kính tới màng lưới, và các tế bào nón ở giữa điểm vàng cách nhau \qty{2.4}{\micro m}. Lấy \qty{550}{nm}. (a) Tìm góc Rayleigh của mắt, tính bằng phút cung, và bán kính của đĩa Airy trên màng lưới. (b) Họa tiết mảnh nhất mà các tế bào nón báo về có chu kì bằng hai tế bào nón. Tìm đồng tử có đĩa Airy với bán kính này. (c) Giải thích vì sao đồng tử rộng hơn thế nhiều không giúp bạn thấy chi tiết mảnh hơn.
+:::
+
+## Sợi tóc và lỗ
+
+::: exercise exr:dif-wire {level=1 kind=computation}
+Một sợi dây câu cá được dán ngang qua chùm sáng của bút laser đỏ \qty{650}{nm} (@fig:dif-exr-wire). Trên bức tường cách \qty{3.00}{m}, hai khoảng tối thứ tư ở hai bên cách nhau \qty{97.5}{mm}. Tìm độ dày của sợi dây, và so sánh với con số \qty{0.16}{mm} ghi trên cuộn dây.
+
+::: figure fig:dif-exr-wire {fig=e3-10-exr-wire width=0.75}
+Ảnh nhiễu xạ của sợi dây câu cá trên bức tường cách \qty{3.00}{m} trong ánh sáng \qty{650}{nm}, tính toán, với chùm sáng đi thẳng ở giữa. Hai khoảng tối bậc 4 ở hai bên được đánh dấu.
+:::
+:::
+
+::: exercise exr:dif-corona {level=2 kind=context}
+Một đám mây mỏng gồm các giọt nước có kích thước gần như nhau trôi qua trước Mặt Trăng. Khi đó quanh Mặt Trăng hiện ra quầng nhiễu xạ, một bộ vành màu nằm sát quanh nó (@fig:dif-exr-corona). Theo nguyên lí Babinet, mỗi giọt nước đóng vai trò như một lỗ tròn có cùng đường kính $d$. (a) Vân tối thứ nhất của ánh sáng đỏ \qty{650}{nm} cách tâm Mặt Trăng $2{,}0^\circ$. Tìm $d$. (b) Tìm góc của vân tối thứ nhất của ánh sáng xanh lam \qty{450}{nm}. (c) Giải thích vì sao mép ngoài của đĩa sáng quanh Mặt Trăng có màu đỏ. (d) Giải thích vì sao đám mây gồm các giọt nước đủ mọi kích thước không cho thấy vành nào.
+
+::: figure fig:dif-exr-corona {fig=e3-10-exr-corona width=0.75}
+Ảnh nhiễu xạ Airy của các giọt nước đường kính \qty{22.7}{\micro m}, trong ánh sáng xanh lam, lục và đỏ, theo góc tính từ tâm Mặt Trăng, tính toán. Các vân tối của ánh sáng xanh lam nằm gần tâm nhất.
+:::
+:::
+
+## Nhiễu xạ Fresnel
+
+::: exercise exr:dif-zone-count {level=1 kind=computation}
+Một lỗ tròn đường kính \qty{2.0}{mm} được chiếu bằng ánh sáng lục \qty{550}{nm}. Xét một điểm trên trục của lỗ ở \qty{0.50}{m}, \qty{1.0}{m} và \qty{2.0}{m}. Với mỗi điểm, tìm số đới Fresnel trong lỗ và độ rọi năng lượng so với chùm sáng không bị chắn.
+:::
+
+::: exercise exr:dif-pinhole-camera {level=2 kind=context}
+Một máy ảnh lỗ kim có lỗ đường kính $2b$ và phim đặt sau lỗ \qty{0.20}{m} (@fig:dif-exr-pinhole-camera). Lấy ánh sáng \qty{550}{nm}. (a) Các tia từ một điểm ở xa đi qua toàn bộ lỗ. Tìm bề rộng của vệt sáng mà chúng tạo ra trên phim. (b) Nhiễu xạ làm ánh sáng của điểm đó loe ra thành một đĩa Airy. Tìm đường kính của đĩa trên phim, từ @eq:dif-airy-zero. (c) Tìm lỗ mà với nó hai bề rộng bằng nhau, và so sánh bán kính của lỗ với đới Fresnel thứ nhất. (d) Giải thích vì sao lỗ lớn hơn hay nhỏ hơn đều làm ảnh nhòe hơn.
+
+::: figure fig:dif-exr-pinhole-camera {fig=e3-10-exr-pinhole-camera width=0.75}
+Độ nhòe của máy ảnh lỗ kim có phim đặt sau lỗ \qty{0.20}{m}, trong ánh sáng \qty{550}{nm}, theo đường kính của lỗ. Vệt sáng của các tia lớn dần theo lỗ, còn đĩa Airy thì co lại.
+:::
+:::
+
+::: exercise exr:dif-zone-areas {level=3 kind=derivation}
+Các bán kính của @eq:dif-zone-radii dùng $r \approx L + \rho^2/(2L)$. (a) Nếu bỏ bước này, đường chia thứ $n$ nằm ở chỗ $r = L + n\lambda/2$ một cách chính xác. Chứng minh rằng $\rho_n^2 = n\lambda L + n^2\lambda^2/4$. (b) Chứng minh rằng diện tích của đới thứ $n$ là $\pi\lambda L + \pi\lambda^2(2n - 1)/4$. (c) Khoảng cách trung bình từ đới tới $P$ là $L + (2n - 1)\lambda/4$. Chứng minh rằng diện tích chia cho khoảng cách này bằng $\pi\lambda$ với mọi đới. (d) Giải thích ý nghĩa của điều này đối với các phasor của các đới. Rồi cho biết thứ gì làm đường xoắn của @fig:dif-zones (b) cuộn vào trong.
+:::
+
+::: exercise exr:dif-poisson-ball {level=2 kind=computation}
+Một viên bi thép đường kính \qty{5.0}{mm} treo trong chùm sáng lục rộng, \qty{532}{nm}, với màn đặt sau viên bi \qty{1.5}{m}. (a) Tìm số đới Fresnel mà viên bi che đối với điểm giữa bóng. (b) Tìm bán kính của vòng tối thứ nhất quanh vết Poisson. (c) Tìm bề rộng của đới ở vành viên bi. Viên bi của ổ bi có đủ tròn không?
+:::
+
+::: exercise exr:dif-edge-distance {level=1 kind=computation}
+Một lưỡi dao cạo đặt trong chùm sáng đỏ \qty{650}{nm}. (a) Tìm khoảng cách từ vân thứ nhất tới mép bóng trên màn đặt sau lưỡi dao \qty{0.50}{m}. (b) Phải đặt màn sau lưỡi dao bao xa để khoảng cách này bằng \qty{2.0}{mm}?
+:::
+
+## Bài thực hành
+
+::: exercise exr:dif-lab-slit {level=1 kind=computation}
+Khe của @lab:dif-hair-width được làm với hai tờ giấy làm miếng đệm, nên khe rộng \qty{0.20}{mm}. (a) Tìm hệ số góc của $D_m$ theo $m$ trên bức tường cách \qty{2.00}{m}, trong ánh sáng \qty{650}{nm}. (b) Tìm khoảng cách tới bức tường mà ở đó hai khoảng tối thứ mười ở hai bên cách nhau \qty{0.50}{m}.
+:::
+
+::: exercise exr:dif-lab-tan {level=3 kind=derivation}
+Mô hình của @sec:dif-hair-lab lấy $\tan\theta \approx \sin\theta$. (a) Với $\sin\theta = m\lambda/a$ và $y_m = L\tan\theta$, chứng minh rằng $D_m \approx (2\lambda L/a)\,m\,[1 + (m\lambda/a)^2/2]$ khi góc nhỏ. (b) Lấy ánh sáng \qty{650}{nm}. Tìm bậc mà ở đó số hạng hiệu chỉnh này đạt 1 phần trăm, cho sợi vải dày \qty{30}{\micro m} và cho sợi tóc dày \qty{74}{\micro m}. (c) Cho biết số hạng hiệu chỉnh làm thay đổi phép khớp đường thẳng với mười bậc như thế nào.
 :::

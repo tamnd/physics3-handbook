@@ -1176,6 +1176,36 @@
     vi: mô hình mạch thông số tập trung
   home: E2/02-signals-in-time-and-frequency/06-sig-lumped
   prerequisites: [electromagnetic-wave, frequency-response]
+- id: diode
+  term:
+    en: diode
+    vi: điốt
+  home: E2/03-diodes/01-dio-one-way
+  prerequisites: [ohms-law, load-line]
+- id: ideality-factor
+  term:
+    en: ideality factor
+    vi: hệ số lí tưởng
+  home: E2/03-diodes/02-dio-shockley
+  prerequisites: [diode]
+- id: rectifier
+  term:
+    en: rectifier
+    vi: mạch chỉnh lưu
+  home: E2/03-diodes/03-dio-rectifiers
+  prerequisites: [diode, rms-value, transformer]
+- id: ripple-voltage
+  term:
+    en: ripple voltage
+    vi: điện áp gợn sóng
+  home: E2/03-diodes/03-dio-rectifiers
+  prerequisites: [rectifier, capacitance]
+- id: switching-power-supply
+  term:
+    en: switching power supply
+    vi: nguồn xung
+  home: E2/03-diodes/04-dio-charger
+  prerequisites: [rectifier, transformer]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -1790,13 +1820,13 @@
   term:
     en: "Babinet's principle"
     vi: nguyên lí Babinet
-  home: E3/10-diffraction
+  home: E3/10-diffraction/04-dif-babinet
   prerequisites: [fraunhofer-diffraction]
 - id: fresnel-diffraction
   term:
     en: Fresnel diffraction
     vi: nhiễu xạ Fresnel
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-number]
 - id: fresnel-zone
   term:
@@ -1804,7 +1834,7 @@
     vi: đới Fresnel
   forms:
     en: [Fresnel zones]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-diffraction]
 - id: zone-plate
   term:
@@ -1812,7 +1842,7 @@
     vi: bản đới Fresnel
   forms:
     en: [zone plates]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-zone]
 - id: spatial-frequency
   term:

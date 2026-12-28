@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-12-axes.py in Vietnamese.
+'(a) Two axes, x 1 to the east and x 2 to the north, and the wind as an arrow from the origin pointing south, 10 metres per second from the north. (b) The same arrow with a second pair of axes turned by 60 degrees, x 1 prime along a runway that points 30 degrees east of north and x 2 prime to its left. Dashed lines from the tip of the wind drop onto the new axes, and two thin arrows along them give its components, minus 8.66 along the runway and minus 5.00 across it.': '(a) Hai trục, x 1 hướng về phía đông và x 2 hướng về phía bắc, và gió là một mũi tên từ gốc chỉ về phía nam, 10 mét trên giây thổi từ phía bắc. (b) Cùng mũi tên đó với một cặp trục thứ hai xoay đi 60 độ, x 1 phẩy dọc theo một đường băng hướng 30 độ về phía đông so với hướng bắc và x 2 phẩy ở bên trái nó. Các đường nét đứt từ đầu mũi tên gió hạ xuống các trục mới, và hai mũi tên mảnh dọc theo chúng cho các thành phần của gió, âm 8,66 dọc đường băng và âm 5,00 ngang đường băng.'
+'east': 'đông'
+'north': 'bắc'
+'(a)~east and north': '(a)~đông và bắc'
+'(b)~the runway axes': '(b)~các trục của đường băng'

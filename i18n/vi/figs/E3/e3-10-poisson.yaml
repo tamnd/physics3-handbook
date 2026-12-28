@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-10-poisson.py in Vietnamese.
+'(a)~face on': '(a)~nhìn chính diện'
+'(b)~across the shadow': '(b)~cắt ngang bóng'
+'rim': 'mép'
+'spot': 'vết Poisson'
+'$X\;(\mathrm{mm})$': '$X\;(\mathrm{mm})$'
+'$Y\;(\mathrm{mm})$': '$Y\;(\mathrm{mm})$'
+'Two panels. (a) The shadow of a round disc 3.0 millimetres across, seen face on from minus 3 to 3 millimetres both ways: a dark round shadow inside a dashed circle at the rim, with bright fringes round its edge outside and faint rings inside, and a small bright spot at its centre. (b) The irradiance relative to the open beam against the distance X from the axis, from minus 3 to 3 millimetres. Inside the rim, marked by dashed lines at minus 1.5 and 1.5, the curve is low except for a narrow peak at the centre that reaches 1, the spot, falling nearly to zero 0.33 millimetres from the axis. Outside the rim it rises in fringes to about 1.4.': 'Hai hình. (a) Bóng của đĩa tròn rộng 3,0 milimét, nhìn chính diện từ âm 3 đến 3 milimét theo cả hai chiều: bóng tròn tối bên trong vòng tròn nét đứt ở mép, với các vân sáng quanh mép bóng ở bên ngoài, các vân tròn mờ ở bên trong, và vết sáng nhỏ ở tâm. (b) Độ rọi năng lượng so với chùm sáng không bị chắn theo khoảng cách X tới trục, từ âm 3 đến 3 milimét. Bên trong mép, đánh dấu bằng các đường nét đứt tại âm 1,5 và 1,5, đường cong nằm thấp, trừ đỉnh hẹp ở tâm đạt tới 1, là vết Poisson, giảm gần về không ở cách trục 0,33 milimét. Bên ngoài mép, đường cong tăng lên thành các vân tới khoảng 1,4.'

@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-03-opening.py in Vietnamese.
+'Two graphs of voltage against time, each over 40 milliseconds. The first, the wall socket, is a sine that swings between plus and minus 325 volts and passes through zero every 10 milliseconds, two periods in all. The second, the USB plug of the charger, is a flat line at 5.0 volts on a scale from 0 to 6 volts.': 'Hai đồ thị hiệu điện thế theo thời gian, mỗi đồ thị trong 40 mili giây. Đồ thị thứ nhất, ổ cắm điện, là một đường hình sin dao động giữa cộng và trừ 325 vôn, qua số không sau mỗi 10 mili giây, tất cả hai chu kì. Đồ thị thứ hai, đầu cắm USB của bộ sạc, là một đường nằm ngang ở 5,0 vôn trên thang từ 0 đến 6 vôn.'
+'(a)~the wall socket': '(a)~ổ cắm điện'
+'(b)~the USB plug': '(b)~đầu cắm USB'

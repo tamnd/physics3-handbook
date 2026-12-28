@@ -1,0 +1,71 @@
+# E3, chapter 10, fig:dif-fresnel-number. The light behind a long slit 1.0 mm wide in red light of 650 nm, from the
+# near field to the far field (eq:dif-huygens-fresnel, eq:dif-fresnel-number): computed, not simulated. The reader
+# moves the screen on a log scale: the input g is log10 of the distance L in metres, from -3 (1 mm) to 1 (10 m). The
+# irradiance relative to the open beam is I / I_A = (1/2) {[C(w2) - C(w1)]^2 + [S(w2) - S(w1)]^2} with
+# w1,2 = (-+b - X) sqrt(2 / (lambda L)) and the Fresnel integrals C, S. The readout gives L, the Fresnel number
+# N_F = b^2 / (lambda L), the far width 2 lambda L / a of the central band (eq:dif-band-width) and I / I_A in the
+# middle. The sentence says near for N_F >= 3 (L up to 0.13 m), far for N_F <= 0.1 (L from 3.85 m) and mid between.
+# At the start values, L = 1.0 m and N_F = 0.385, the pattern is one hump about as wide as the slit, panel (b) of the
+# still figure e3-10-fresnel-number.
+inputs:
+  - key: g
+    label:
+      en: "Distance to the screen on a log scale: <var>L</var> = 10<sup><var>g</var></sup> m, from 1 mm (−3) to 10 m (1)"
+      vi: "Khoảng cách đến màn theo thang logarit: <var>L</var> = 10<sup><var>g</var></sup> m, từ 1 mm (−3) đến 10 m (1)"
+    min: -3
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: L
+    label:
+      en: "distance to the screen <var>L</var>"
+      vi: "khoảng cách đến màn <var>L</var>"
+    unit: "m"
+    digits: 3
+  - key: NF
+    label:
+      en: "Fresnel number <var>N</var><sub>F</sub> = <var>b</var><sup>2</sup>/(<var>λL</var>)"
+      vi: "số Fresnel <var>N</var><sub>F</sub> = <var>b</var><sup>2</sup>/(<var>λL</var>)"
+    unit: ""
+    digits: 4
+  - key: Wf
+    label:
+      en: "far width of the central band 2<var>λL</var>/<var>a</var>"
+      vi: "bề rộng vân sáng giữa ở trường xa 2<var>λL</var>/<var>a</var>"
+    unit: "mm"
+    digits: 3
+  - key: I0
+    label:
+      en: "irradiance in the middle <var>I</var>/<var>I</var><sub>A</sub>"
+      vi: "độ rọi năng lượng ở giữa <var>I</var>/<var>I</var><sub>A</sub>"
+    unit: ""
+    digits: 3
+say:
+  near:
+    en: "The screen is close to the slit, and the Fresnel number is large. The light makes a sharp shadow of the slit, with ripples at its edges. They grow wider as the screen moves away."
+    vi: "Màn ở gần khe, và số Fresnel lớn. Ánh sáng tạo thành bóng sắc nét của khe, với các gợn ở hai mép bóng. Các gợn rộng dần khi màn lùi ra xa."
+  mid:
+    en: "Here N_F = {NF}, which is about 1. The edges of the slit turn their wavelets by a large part of a turn. So the pattern changes its shape as L changes."
+    vi: "Ở đây N_F = {NF}, cỡ 1. Mép khe làm các sóng con của nó quay một phần lớn của một vòng. Vì vậy ảnh nhiễu xạ đổi dạng khi L thay đổi."
+  far:
+    en: "Here N_F = {NF}, much less than 1, so this is the far field. The pattern keeps its shape and grows in proportion to L. Its central band is {Wf} mm wide."
+    vi: "Ở đây N_F = {NF}, nhỏ hơn 1 nhiều, nên đây là trường xa. Ảnh nhiễu xạ giữ nguyên dạng và lớn lên tỉ lệ với L. Vân sáng giữa rộng {Wf} mm."
+# The values agree with a Simpson sum of the Fresnel integral in Python (~/.cache/physics3/e3/work/mov9/ref10b.py) to
+# 1e-12 or better. N_F = 3.85 at 0.10 m, 0.385 at 1.0 m and 0.0385 at 10 m. At 1 mm the middle is 1.030 (within 2
+# percent of 1) and the edge X = b is 0.2525 (near 1/4). At 10 m the first minimum lies at X = 6.500 mm, where
+# I / I_A = 9.2e-5; at 5 m (g = 0.69897) it lies at 3.250 mm. xm is the first minimum, found by the model for
+# N_F <= 0.2 only; its last digits depend on the search, so it is checked against the model's own value.
+checks:
+  - in: {g: 0}
+    out: {L: 1, NF: 0.3846153846153846, Wf: 1.3, I0: 1.3495898992995385, Ib: 0.17462375424718207, xm: null, say: "mid"}
+  - in: {g: -1}
+    out: {L: 0.1, NF: 3.846153846153846, Wf: 0.13, I0: 0.7138215881335419, Ib: 0.23537989485551608, say: "near"}
+  - in: {g: 1}
+    out: {L: 10, NF: 0.03846153846153846, Wf: 13.0, I0: 0.15364660665311922, Ib: 0.15067991849933202, xm: 6.49999998253159, Im: 0.00009216624646131071, say: "far"}
+  - in: {g: -3}
+    out: {L: 0.001, NF: 384.6153846153846, Wf: 0.0013, I0: 1.029859421785878, Ib: 0.2525185763388423, say: "near"}
+  - in: {g: -2}
+    out: {L: 0.01, NF: 38.46153846153846, I0: 1.0656039197208724, Ib: 0.23791025294621143, say: "near"}
+  - in: {g: 0.69897}
+    out: {NF: 0.07692307769108095, xm: 3.249999965489971, I0: 0.3060985944410996, say: "far"}

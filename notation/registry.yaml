@@ -120,6 +120,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the number of open zones of a zone plate'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the observed count in the window'
@@ -1128,6 +1131,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance across the strips at an edge, in the unit $\sqrt{\lambda L/2}$'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the node product $\prod_j (x - x_j)$'
@@ -1446,6 +1452,9 @@ symbols:
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the number of panels, or of the points of a Gauss rule'
+      # E2 chapter 3, Diodes
+      - scope: E2/03-diodes
+        meaning: 'the ideality factor of a diode'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the refractive index of water'
@@ -1454,7 +1463,7 @@ symbols:
         meaning: 'the refractive index, and earlier the number of half waves in a barrier'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
-        meaning: 'the index between the object and the objective'
+        meaning: 'the index between the object and the objective; in Section 5, the number of a Fresnel zone'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the number of trials'
@@ -1938,6 +1947,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the Fresnel integral of the cosine'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'a constant added to the energy; in the exercises, a constant of normalization'
@@ -2579,6 +2591,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the slope of $D_m$ against $m$'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the spread of the position in any state'
@@ -2734,7 +2749,7 @@ symbols:
     local:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
-        meaning: 'the distance from the axis on the screen'
+        meaning: 'the distance from the axis on the screen, or from the edge of the shadow'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the part of the motion of the Sun along the axis to $\alpha = 0$, $\delta = 0$, in the fit of Hubble'
@@ -3859,6 +3874,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the Fresnel integral of the sine'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the slope of $D$ against $n$'
@@ -4961,7 +4979,7 @@ symbols:
         meaning: 'the scale of a catenary'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
-        meaning: 'the half-width of a slit, or the radius of a round hole'
+        meaning: 'the half-width of a slit, or the radius of a round hole or disc'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the width of a barrier'
@@ -5230,11 +5248,19 @@ symbols:
     meaning: the energy of the first oscillator
     concept: beats
     volume: M2
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the field behind a screen, such as a slit'
   - latex: 'E_2'
     macro: 'E_2'
     meaning: the energy of the second oscillator
     concept: beats
     volume: M2
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the field behind the complementary screen'
   - latex: '\Omega_\mathrm{a}'
     macro: '\Omega_\mathrm{a}'
     meaning: the angular frequency of the first oscillator with the other held at rest
@@ -5663,6 +5689,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the radius of a ring of a round hole'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the distance from the axis'
@@ -5963,6 +5992,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the range of a shell that does not burst, in m'
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance from the rim of a round hole to a point on its axis'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the reflection probability'
@@ -6375,7 +6407,7 @@ symbols:
         meaning: 'the drag coefficient of Fresnel, $1 - 1/n^2$'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
-        meaning: 'the focal length of a lens'
+        meaning: 'the focal length of a lens, or of a zone plate'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the focal length of the lens behind the etalon'
@@ -10863,6 +10895,38 @@ symbols:
     macro: '\beta_y'
     meaning: '$\pi a_y\sin\theta_y/\lambda$'
     volume: E3
+  - latex: 'E_\mathrm{f}'
+    macro: 'E_\mathrm{f}'
+    meaning: 'the field of the light with no screen'
+    volume: E3
+  - latex: 'y_m'
+    macro: 'y_m'
+    meaning: 'the height of the zero of order $m$ on a wall'
+    volume: E3
+  - latex: '\rho_n'
+    macro: '\rho_n'
+    meaning: 'the radius of the $n$-th cut between Fresnel zones'
+    volume: E3
+  - latex: '\rho_1'
+    macro: '\rho_1'
+    meaning: 'the radius of the first Fresnel zone'
+    volume: E3
+  - latex: 'I_A'
+    macro: 'I_A'
+    meaning: 'the irradiance of the open beam'
+    volume: E3
+  - latex: 'I_P'
+    macro: 'I_P'
+    meaning: 'the irradiance at a point $P$ on the axis'
+    volume: E3
+  - latex: 'w_0'
+    macro: 'w_0'
+    meaning: 'the value of $w$ at the edge of the screen'
+    volume: E3
+  - latex: 'D_m'
+    macro: 'D_m'
+    meaning: 'the distance between the gaps of order $m$ on the two sides'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -11265,6 +11329,11 @@ symbols:
   - latex: "u'_y"
     macro: "u'_y"
     meaning: "the component along $y$ of the velocity of a body in $S'$"
+    volume: R1
+  # R1 Special Relativity, chapter 5
+  - latex: 's^2'
+    macro: 's^2'
+    meaning: 'the spacetime interval between two events, $c^2\Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2$'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
@@ -11722,3 +11791,43 @@ symbols:
     meaning: 'the Hermite polynomial of the degree $n$'
     concept: quantum-harmonic-oscillator
     volume: Q2
+  # E2 Electronics, chapter 3
+  - latex: 'I_\mathrm{D}'
+    macro: 'I_\mathrm{D}'
+    meaning: 'the current through a diode, from anode to cathode'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{D}'
+    macro: 'V_\mathrm{D}'
+    meaning: 'the voltage of a diode, anode minus cathode'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{F}'
+    macro: 'V_\mathrm{F}'
+    meaning: 'the fixed forward drop of a diode in a simple model'
+    concept: diode
+    volume: E2
+  - latex: 'I_\mathrm{S}'
+    macro: 'I_\mathrm{S}'
+    meaning: 'the saturation current of a diode'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{T}'
+    macro: 'V_\mathrm{T}'
+    meaning: 'the thermal voltage, $k_\mathrm{B}T/e$'
+    volume: E2
+  - latex: 'r_\mathrm{d}'
+    macro: 'r_\mathrm{d}'
+    meaning: 'the dynamic resistance of a diode, $nV_\mathrm{T}/I_\mathrm{D}$'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{p}'
+    macro: 'V_\mathrm{p}'
+    meaning: 'the peak of the AC voltage that feeds a rectifier'
+    concept: rectifier
+    volume: E2
+  - latex: 'f_\mathrm{r}'
+    macro: 'f_\mathrm{r}'
+    meaning: 'the frequency of the peaks at the output of a rectifier'
+    concept: ripple-voltage
+    volume: E2

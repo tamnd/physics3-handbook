@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.89pt" height="117.77pt" viewBox="0 0 237.89 117.77">
 <!-- figure e3-10-predict from figs/E3/e3-10-predict.py, function predict; fig:dif-predict -->
-<metadata id="m3-figure">{"name": "e3-10-predict", "source": "figs/E3/e3-10-predict.py", "function": "predict", "labels": ["fig:dif-predict"], "sha256": "767beb42b4bbdc610324cdc508c8712424bc8fae5e406033921b73c43c943f52", "sidecar": "b3beecac7adabc2c7ae0db8e0ecae871559b80a8bd17de4987150cae4c4a3f18", "alt": "A side view, not to scale. On the left a laser pointer sends a red beam to the right, to two razor blades whose sharp edges almost meet, leaving a slit 0.10 mm wide. Behind the slit the light spreads out to a wall 2.0 m away. The wall is drawn a little turned so that its face shows: across it runs a bright central band, with weaker bands above and below."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-predict", "source": "figs/E3/e3-10-predict.py", "function": "predict", "labels": ["fig:dif-predict"], "sha256": "d8548ffefe692c885d37ca5c867a146dc0cda99664c1d03482e4f88bb721e9fc", "sidecar": "b3beecac7adabc2c7ae0db8e0ecae871559b80a8bd17de4987150cae4c4a3f18", "alt": "A side view, not to scale. On the left a laser pointer sends a red beam to the right, to two razor blades whose sharp edges almost meet, leaving a slit 0.10 mm wide. Behind the slit the light spreads out to a wall 2.0 m away. The wall is drawn a little turned so that its face shows: across it runs a bright central band, with weaker bands above and below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
