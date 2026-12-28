@@ -26,7 +26,7 @@ def ellipse(a, b):
         for t in range(0, 360, 45):
             main = t in (45, 135)
             c.arrow((0, 0), f(ket(t)), color="accent" if main else "ink", width=style.CURVE if main else style.AXIS)
-        c.view(-1.25, 1.25, -1.15, 1.15)
+        c.view(-1.25, 1.25, -1.15, 1.25)
     b.label(act(m, ket(45)), "1.5", pos="above", size="footnotesize")
     b.label(act(m, ket(135)), "0.5", pos="above left", size="footnotesize")
     a.caption, b.caption = "before", "after the matrix"

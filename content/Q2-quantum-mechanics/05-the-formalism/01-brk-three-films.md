@@ -82,7 +82,7 @@ Three quarters of the photons come through, and they have turned by $90°$ on th
 :::
 
 ::: figure fig:brk-row {fig=q2-05-row width=1}
-The part of the light behind the first film that gets through a row of films to $90°$. All steps of the row are equal. With one step the films are crossed, two steps are the case of @fig:brk-opening, and nine steps are the row of @ex:brk-row.
+The part of the light behind the first film that gets through a row of films to $90°$. The row has $N$ equal steps. With one step the films are crossed, two steps are the case of @fig:brk-opening, and nine steps are the row of @ex:brk-row.
 :::
 
 ::: check chk:brk-three-films

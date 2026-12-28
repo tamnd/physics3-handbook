@@ -18,25 +18,26 @@ ALT = ("Picture a: three arrows of length 1 start at one point, along 0, 30 and 
        "shadows are labelled cosine 30 and cosine 60 degrees. Picture b: a curve against the angle of the middle "
        "film from 0 to 90 degrees. It starts at zero, rises to 0.25 at 45 degrees and falls back to zero. Dots "
        "mark 0.10 at 20 degrees and 0.25 at 45 degrees.")
+S = 2.7
 
 
 @figure("q2-05-third", size=(FULL, 2.3), panels=2, alt=ALT)
 def third_film(a, b):
-    m, k = ket(30), math.cos(math.radians(30))
-    foot, last = (k * m[0], k * m[1]), (0, 0.5)
-    a.segment((1, 0), foot, color="muted", dash="dashed", width=style.VECTOR)
+    k = math.cos(math.radians(30))
+    m = tuple(S * v for v in ket(30))
+    foot, last = (k * m[0], k * m[1]), (0, 0.5 * S)
+    a.segment((S, 0), foot, color="muted", dash="dashed", width=style.VECTOR)
     a.segment(m, last, color="muted", dash="dashed", width=style.VECTOR)
-    a.arrow((0, 0), (1, 0), color="ink", width=style.VECTOR)
-    a.arrow((0, 0), (0, 1), color="ink", width=style.VECTOR)
+    a.arrow((0, 0), (S, 0), color="ink", width=style.VECTOR)
+    a.arrow((0, 0), (0, S), color="ink", width=style.VECTOR)
     a.arrow((0, 0), m, color="accent", width=style.CURVE)
     a.point(foot)
     a.point(last)
-    a.label((1, 0), r"0^\circ", pos="right", size="footnotesize")
+    a.label((S, 0), r"0^\circ", pos="right", size="footnotesize")
     a.label(m, r"30^\circ", pos="right", size="footnotesize")
-    a.label((0, 1), r"90^\circ", pos="above", size="footnotesize")
-    a.label((0.42, 0.22), r"\cos 30^\circ", pos="above left", size="footnotesize", gap=1)
-    a.label((0, 0.25), r"\cos 60^\circ", pos="left", size="footnotesize", gap=4)
-    a.view(-0.38, 1.25, -0.1, 1.15)
+    a.label((0, S), r"90^\circ", pos="above", size="footnotesize")
+    a.label((0.27 * S, 0.36 * S), r"\cos 30^\circ", pos="center", size="footnotesize")
+    a.label((0, 0.25 * S), r"\cos 60^\circ", pos="left", size="footnotesize", gap=4)
     g = ph.Frame(b, (0, 90), (0, 0.3), box=(0, 0, 4.4, 3.0))
     g.axes(r"\theta", "P", "deg", "", xticks=[0, 20, 45, 70, 90], yticks=[0, 0.1, 0.2, 0.25], over=(0.12, 0.1))
     g.curve(third, n=180, color="accent")

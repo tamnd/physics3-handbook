@@ -16,8 +16,8 @@ DRAW = random.Random(11)
 COUNTS = [(t, sum(DRAW.random() < passes(ket(t), ket(35)) for _ in range(1000)) + sum(DRAW.random() < 0.04 for _ in range(1000)))
           for t in range(0, 166, 15)]
 print(COUNTS, sum(n for _, n in COUNTS) / 12)
-ALT = ("Dots against the angle of the film, from 0 to 165 degrees in steps of 15. They start near 710, rise to "
-       "about 1040 at 30 degrees, fall to about 50 at 120 degrees and rise again to about 450 at 165 degrees.")
+ALT = ("Dots against the angle of the film, from 0 to 165 degrees in steps of 15. They start near 700, rise to "
+       "about 1030 at 30 degrees, fall to about 45 at 120 degrees and rise again to about 470 at 165 degrees.")
 
 
 @figure("q2-05-ex-counts", size=(WIDE, 2.4), alt=ALT)

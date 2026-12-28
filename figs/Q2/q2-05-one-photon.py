@@ -25,8 +25,8 @@ def one_photon(a, b):
     foot = (k * u, k * v)
     for c in (a, b):
         c.segment((-0.35 * u, -0.35 * v), (1.3 * u, 1.3 * v), color="muted", width=style.AXIS)
-        c.text((1.3 * u, 1.3 * v), "axis of the film", pos="below", size="footnotesize", gap=5)
-        c.view(-0.4, 1.65, -0.2, 0.98)
+        c.text((1.08 * u, 1.08 * v), "axis of the film", pos="below right", size="footnotesize", gap=5)
+        c.view(-0.4, 1.75, -0.2, 0.98)
     a.segment((0, 0), foot, color="accent", width=2.0)
     a.segment(foot, (p, q), color="ink", dash="dashed", width=style.VECTOR)
     a.arrow((0, 0), (p, q), color="ink", width=style.CURVE)
