@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/solutions.md
-source_hash: "e5ec8557"
+source_hash: "f65a678e"
 translator: agent
 reviewed_by: ""
 ---

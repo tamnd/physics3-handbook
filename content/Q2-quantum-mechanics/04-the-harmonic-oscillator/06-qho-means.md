@@ -7,7 +7,7 @@ How far does a particle in the state $n = 7$ stray from the middle? The direct w
 ## Place and momentum on the ladder
 
 Add the two operators of @eq:qho-ladder, and the derivative drops out. Subtract them, and $\xi$ drops out. So place and momentum are sums of a step up and a step down:
-$$ x = \frac{x_0}{\sqrt2}\,\bigl(\hat a + \hat a^\dagger\bigr) , \qquad \hat p = \frac{i\hbar}{\sqrt2\,x_0}\,\bigl(\hat a^\dagger - \hat a\bigr) . $$ {#eq:qho-xp}
+$$ x = \frac{x_0}{\sqrt2}\,\bigl(\hat{a} + \hat{a}^\dagger\bigr) , \qquad \hat{p} = \frac{i\hbar}{\sqrt2\,x_0}\,\bigl(\hat{a}^\dagger - \hat{a}\bigr) . $$ {#eq:qho-xp}
 Let $x$ act on a state. By @eq:qho-roots two neighbours appear:
 $$ x\,\psi_n = \frac{x_0}{\sqrt2}\,\bigl(\sqrt n\;\psi_{n-1} + \sqrt{n + 1}\;\psi_{n+1}\bigr) . $$ {#eq:qho-neighbours}
 Now every mean value is a matter of counting. Two different states have no overlap, and each state has the norm 1 (@eq:sst-orthonormal). So an integral over $\psi_m\psi_k$ is 1 or 0.
@@ -17,7 +17,7 @@ Take the mean position first. In $\int\psi_n\,x\,\psi_n\,\mathrm{d}x$ the state 
 ::: derivation der:qho-spreads (The two spreads)
 The mean of $x^2$ is the integral of $(x\psi_n)^2$. Square @eq:qho-neighbours. The mixed term has the integral 0, and the two squares give 1 each, times their factors:
 $$ \langle x^2\rangle = \tfrac12x_0^2\,\bigl(n + (n + 1)\bigr) = \bigl(n + \tfrac12\bigr)\,x_0^2 . $$
-For the momentum one integration by parts moves one $\hat p$ to the other side, and $\langle p^2\rangle$ is the integral of $|\hat p\psi_n|^2$. The minus sign in @eq:qho-xp stands before a mixed term, which gives 0 again. So
+For the momentum one integration by parts moves one $\hat{p}$ to the other side, and $\langle p^2\rangle$ is the integral of $|\hat{p}\psi_n|^2$. The minus sign in @eq:qho-xp stands before a mixed term, which gives 0 again. So
 $$ \langle p^2\rangle = \frac{\hbar^2}{2x_0^2}\,\bigl(n + (n + 1)\bigr) = \bigl(n + \tfrac12\bigr)\,\frac{\hbar^2}{x_0^2} . $$
 :::
 

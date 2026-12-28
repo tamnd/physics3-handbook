@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/summary.md
-source_hash: "6af9dd54"
+source_hash: "1c4a1dd1"
 translator: agent
 reviewed_by: ""
 ---

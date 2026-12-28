@@ -8533,3 +8533,38 @@
   dim: 1
   unit: 1
   home: Q2/04-the-harmonic-oscillator
+- symbol: 'd'
+  name: distance by which a state is moved
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\alpha'
+  name: number that belongs to a coherent state
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\bar{n}'
+  name: mean number of steps of an oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\chi'
+  name: anharmonicity of a molecule
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'D'
+  name: depth of the well of a molecule
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'b'
+  name: constant in the exponent of the Morse well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\rho'
+  name: factor of the frequency for a heavier isotope
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator

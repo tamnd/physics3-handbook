@@ -1,7 +1,7 @@
 ---
 title: Một chuỗi bắt buộc phải kết thúc
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/03-qho-series.md
-source_hash: "1dfd771f"
+source_hash: "fe841374"
 translator: agent
 reviewed_by: ""
 ---

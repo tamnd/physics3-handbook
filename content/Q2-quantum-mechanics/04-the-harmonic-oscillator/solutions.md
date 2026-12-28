@@ -29,9 +29,9 @@ title: Solutions
 :::
 
 ::: answer chk:qho-ladder
-1. $\hat a^\dagger\hat a\,\psi_5 = 5\,\psi_5$ and $\hat a\,\hat a^\dagger\,\psi_5 = 6\,\psi_5$. The state stays the same, and only the number in front depends on the order.
-2. Go down from $2\hbar\omega$. The next rungs are at $\hbar\omega$ and at 0, and 0 is less than $\frac12\hbar\omega$. So the ladder must have ended before. But it can end only on a state with $\hat a\,\psi = 0$, and this one has $\frac12\hbar\omega$. No whole number of steps leads from there to $2\hbar\omega$.
-3. The derivative of $\sqrt2\,\xi\psi_0$ is $\sqrt2\,(1 - \xi^2)\,\psi_0$. Add $\xi$ times $\psi_1$, which is $\sqrt2\,\xi^2\psi_0$. The sum is $\sqrt2\,\psi_0$, and with the factor $1/\sqrt2$ we get $\hat a\,\psi_1 = \psi_0$. The formula says $\sqrt1\;\psi_0$.
+1. $\hat{a}^\dagger\hat{a}\,\psi_5 = 5\,\psi_5$ and $\hat{a}\,\hat{a}^\dagger\,\psi_5 = 6\,\psi_5$. The state stays the same, and only the number in front depends on the order.
+2. Go down from $2\hbar\omega$. The next rungs are at $\hbar\omega$ and at 0, and 0 is less than $\frac12\hbar\omega$. So the ladder must have ended before. But it can end only on a state with $\hat{a}\,\psi = 0$, and this one has $\frac12\hbar\omega$. No whole number of steps leads from there to $2\hbar\omega$.
+3. The derivative of $\sqrt2\,\xi\psi_0$ is $\sqrt2\,(1 - \xi^2)\,\psi_0$. Add $\xi$ times $\psi_1$, which is $\sqrt2\,\xi^2\psi_0$. The sum is $\sqrt2\,\psi_0$, and with the factor $1/\sqrt2$ we get $\hat{a}\,\psi_1 = \psi_0$. The formula says $\sqrt1\;\psi_0$.
 :::
 
 ::: answer chk:qho-means
@@ -41,9 +41,9 @@ title: Solutions
 :::
 
 ::: answer chk:qho-coherent
-1. $\bar n = d^2/(2x_0^2) = 2$. The probability of $n = 0$ is $e^{-2} = 0.135$.
+1. $\bar{n} = d^2/(2x_0^2) = 2$. The probability of $n = 0$ is $e^{-2} = 0.135$.
 2. In the middle, at $x = 0$. There the momentum is largest, and a large momentum means a short wave.
-3. $\hbar\omega\,\bar n = \hbar\omega\,d^2/(2x_0^2)$. With $x_0^2 = \hbar/(m\omega)$ this is $\frac12m\omega^2d^2$, the energy of a ball that is let go at $d$. The rest is $\frac12\hbar\omega$.
+3. $\hbar\omega\,\bar{n} = \hbar\omega\,d^2/(2x_0^2)$. With $x_0^2 = \hbar/(m\omega)$ this is $\frac12m\omega^2d^2$, the energy of a ball that is let go at $d$. The rest is $\frac12\hbar\omega$.
 :::
 
 ::: answer chk:qho-molecules
@@ -205,15 +205,15 @@ $$ \langle x\rangle = x_0\cos\omega t\int\xi\,\psi_0\psi_1\,\mathrm{d}x = \sqrt2
 :::
 
 ::: solution exr:qho-rungs
-(b) The first step gives $\sqrt3\,\psi_2$ and the second one $\sqrt3\sqrt2\,\psi_1$. In the other case two steps lead from $\psi_2$ to $\sqrt2\,\psi_0$. The third one gives zero, because $\hat a\,\psi_0 = 0$. (d) $\frac{27}{2} = 13 + \frac12$.
+(b) The first step gives $\sqrt3\,\psi_2$ and the second one $\sqrt3\sqrt2\,\psi_1$. In the other case two steps lead from $\psi_2$ to $\sqrt2\,\psi_0$. The third one gives zero, because $\hat{a}\,\psi_0 = 0$. (d) $\frac{27}{2} = 13 + \frac12$.
 :::
 
 ::: answer exr:qho-order
-(a) See the solution. On $\psi_0$ it gives $\hbar\omega\,(1 - \frac12)\,\psi_0$. (b) $\hat a\hat a + \hat a\hat a^\dagger + \hat a^\dagger\hat a + \hat a^\dagger\hat a^\dagger$. (c) Only the two in the middle, and $\langle x^2\rangle = \frac12x_0^2\,(2n + 1)$. (d) See the solution.
+(a) See the solution. On $\psi_0$ it gives $\hbar\omega\,(1 - \frac12)\,\psi_0$. (b) $\hat{a}\hat{a} + \hat{a}\hat{a}^\dagger + \hat{a}^\dagger\hat{a} + \hat{a}^\dagger\hat{a}^\dagger$. (c) Only the two in the middle, and $\langle x^2\rangle = \frac12x_0^2\,(2n + 1)$. (d) See the solution.
 :::
 
 ::: solution exr:qho-order
-(a) Put $\hat a^\dagger\hat a = \hat a\,\hat a^\dagger - 1$ into @eq:qho-hamiltonian. The product in the new order is larger by 1, so $\frac12$ must be taken away. (c) $\hat a\hat a$ leads two rungs down and $\hat a^\dagger\hat a^\dagger$ two rungs up. The result has no overlap with $\psi_n$. The two in the middle give $n + 1$ and $n$. (d) Bring $\hat a$ to the right, one place at a time. $\hat a\,\hat a^\dagger\hat a^\dagger = (\hat a^\dagger\hat a + 1)\,\hat a^\dagger = \hat a^\dagger\,(\hat a\,\hat a^\dagger) + \hat a^\dagger = \hat a^\dagger\,(\hat a^\dagger\hat a + 1) + \hat a^\dagger$. That is $(\hat a^\dagger)^2\,\hat a + 2\hat a^\dagger$. Each $\hat a^\dagger$ that $\hat a$ passes leaves one term behind, as the derivative of $\xi^2$ is $2\xi$.
+(a) Put $\hat{a}^\dagger\hat{a} = \hat{a}\,\hat{a}^\dagger - 1$ into @eq:qho-hamiltonian. The product in the new order is larger by 1, so $\frac12$ must be taken away. (c) $\hat{a}\hat{a}$ leads two rungs down and $\hat{a}^\dagger\hat{a}^\dagger$ two rungs up. The result has no overlap with $\psi_n$. The two in the middle give $n + 1$ and $n$. (d) Bring $\hat{a}$ to the right, one place at a time. $\hat{a}\,\hat{a}^\dagger\hat{a}^\dagger = (\hat{a}^\dagger\hat{a} + 1)\,\hat{a}^\dagger = \hat{a}^\dagger\,(\hat{a}\,\hat{a}^\dagger) + \hat{a}^\dagger = \hat{a}^\dagger\,(\hat{a}^\dagger\hat{a} + 1) + \hat{a}^\dagger$. That is $(\hat{a}^\dagger)^2\,\hat{a} + 2\hat{a}^\dagger$. Each $\hat{a}^\dagger$ that $\hat{a}$ passes leaves one term behind, as the derivative of $\xi^2$ is $2\xi$.
 :::
 
 ## Mean values and light
@@ -237,11 +237,11 @@ $$ \langle x\rangle = x_0\cos\omega t\int\xi\,\psi_0\psi_1\,\mathrm{d}x = \sqrt2
 ## The state that swings
 
 ::: answer exr:qho-weights
-(a) 0.205 divided by 0.082 is 2.5, so $\bar n = 2.5$. (b) The law gives 0.257 and 0.214, as drawn. (c) $d = \sqrt5\,x_0 = \qty{36}{nm}$. (d) $\bar n = 10$. The hill moves to 10 and gets twice as wide, and the bar at 0 is practically gone.
+(a) 0.205 divided by 0.082 is 2.5, so $\bar{n} = 2.5$. (b) The law gives 0.257 and 0.214, as drawn. (c) $d = \sqrt5\,x_0 = \qty{36}{nm}$. (d) $\bar{n} = 10$. The hill moves to 10 and gets twice as wide, and the bar at 0 is practically gone.
 :::
 
 ::: solution exr:qho-weights
-(a) By @eq:qho-poisson each bar is the one before times $\bar n/n$. So the bar for 1 is $\bar n$ times the bar for 0. (b) $0.205 \times 2.5/2 = 0.256$ and $0.256 \times 2.5/3 = 0.214$. (c) A moved trap and a moved wave are the same thing, seen from the trap. From @eq:qho-mean-n $d = \sqrt{2\bar n}\,x_0$. (d) $\bar n$ goes with $d^2$. The scatter is $\sqrt{\bar n}$, so it grows from 1.6 to 3.2. The chance of the lowest state falls from 0.08 to $e^{-10} = 5 \times 10^{-5}$.
+(a) By @eq:qho-poisson each bar is the one before times $\bar{n}/n$. So the bar for 1 is $\bar{n}$ times the bar for 0. (b) $0.205 \times 2.5/2 = 0.256$ and $0.256 \times 2.5/3 = 0.214$. (c) A moved trap and a moved wave are the same thing, seen from the trap. From @eq:qho-mean-n $d = \sqrt{2\bar{n}}\,x_0$. (d) $\bar{n}$ goes with $d^2$. The scatter is $\sqrt{\bar{n}}$, so it grows from 1.6 to 3.2. The chance of the lowest state falls from 0.08 to $e^{-10} = 5 \times 10^{-5}$.
 :::
 
 ::: hint exr:qho-breathing

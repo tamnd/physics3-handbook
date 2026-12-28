@@ -41,7 +41,7 @@ The weak band of the last sections has its place now too. From 0 to 2 the energy
 
 ## A new atom, the same well
 
-Now we can do the heavier molecule properly. In $\mathrm{^{13}CO}$ the well is the same, with the same $k$ and the same $D$. The frequency falls by the factor $\rho = \sqrt{6.856/7.172} = 0.97771$. And $\chi = \hbar\omega/(4D)$ falls by the same factor. So the correction $\chi\,\hbar\omega$ falls by $\rho^2$, @fig:qho-isotope.
+Now we can do the heavier molecule properly. In $\mathrm{^{13}CO}$ the well is the same, with the same $k$ and the same $D$. The frequency falls by the factor $\rho = \sqrt{6.8562/7.1724} = 0.97771$. And $\chi = \hbar\omega/(4D)$ falls by the same factor. So the correction $\chi\,\hbar\omega$ falls by $\rho^2$, @fig:qho-isotope.
 
 ::: example ex:qho-isotope (Carbon 13 to one part in 50 000)
 In wave numbers $\hbar\omega$ becomes $2169.81 \times 0.97771 = \qty{2121.4}{cm^{-1}}$. The correction $\chi\,\hbar\omega = \qty{13.288}{cm^{-1}}$ becomes $13.288 \times 0.95591 = \qty{12.702}{cm^{-1}}$. So the first step is

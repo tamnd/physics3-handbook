@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/exercises.md
-source_hash: "fa78e43f"
+source_hash: "014aa5b0"
 translator: agent
 reviewed_by: ""
 ---

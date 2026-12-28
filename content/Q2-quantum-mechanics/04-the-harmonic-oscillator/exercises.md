@@ -91,11 +91,11 @@ In a warm gas the number of molecules in a level falls by the factor $e^{-\Delta
 ## The ladder
 
 ::: exercise exr:qho-rungs (Steps by hand) {level=1 kind=computation}
-Use only @eq:qho-roots. (a) What are $\hat a\,\psi_9$ and $\hat a^\dagger\psi_{15}$? (b) What are $\hat a\,\hat a\,\psi_3$ and $\hat a\,\hat a\,\hat a\,\psi_2$? (c) What are $\hat a^\dagger\hat a\,\psi_4$ and $\hat a\,\hat a^\dagger\,\psi_4$? Does their difference agree with @eq:qho-order? (d) A particle on a spring has the energy $\frac{27}{2}\hbar\omega$. How many steps is it above the ground, and by which factor does $\hat a$ multiply its state?
+Use only @eq:qho-roots. (a) What are $\hat{a}\,\psi_9$ and $\hat{a}^\dagger\psi_{15}$? (b) What are $\hat{a}\,\hat{a}\,\psi_3$ and $\hat{a}\,\hat{a}\,\hat{a}\,\psi_2$? (c) What are $\hat{a}^\dagger\hat{a}\,\psi_4$ and $\hat{a}\,\hat{a}^\dagger\,\psi_4$? Does their difference agree with @eq:qho-order? (d) A particle on a spring has the energy $\frac{27}{2}\hbar\omega$. How many steps is it above the ground, and by which factor does $\hat{a}$ multiply its state?
 :::
 
 ::: exercise exr:qho-order (The order counts) {level=2 kind=derivation}
-(a) Show that $\hat H = \hbar\omega\,(\hat a\,\hat a^\dagger - \frac12)$. Why is the sign of the $\frac12$ now a minus? Test the formula on $\psi_0$. (b) Multiply out $(\hat a + \hat a^\dagger)(\hat a + \hat a^\dagger)$, and take care of the order. (c) Which terms of (b) give a mean value in $\psi_n$ that is not zero? Find $\langle x^2\rangle$ again. (d) Show that $\hat a\,(\hat a^\dagger)^2 - (\hat a^\dagger)^2\,\hat a = 2\hat a^\dagger$.
+(a) Show that $\hat{H} = \hbar\omega\,(\hat{a}\,\hat{a}^\dagger - \frac12)$. Why is the sign of the $\frac12$ now a minus? Test the formula on $\psi_0$. (b) Multiply out $(\hat{a} + \hat{a}^\dagger)(\hat{a} + \hat{a}^\dagger)$, and take care of the order. (c) Which terms of (b) give a mean value in $\psi_n$ that is not zero? Find $\langle x^2\rangle$ again. (d) Show that $\hat{a}\,(\hat{a}^\dagger)^2 - (\hat{a}^\dagger)^2\,\hat{a} = 2\hat{a}^\dagger$.
 :::
 
 ## Mean values and light
@@ -111,7 +111,7 @@ The charge at the ends of a real molecule does not grow evenly with $x$. Then li
 ## The state that swings
 
 ::: exercise exr:qho-weights (Read a swing from its steps) {level=2 kind=data}
-A calcium ion with $x_0 = \qty{15.9}{nm}$ was in its lowest state. Then its trap was moved aside in no time by the distance $d$. @fig:qho-ex-weights shows how often a measurement finds each level. (a) Compare the bars for $n = 0$ and $n = 1$, and find $\bar n$ from @eq:qho-poisson. (b) Test the value with the bars for 2 and 3. (c) How far was the trap moved? (d) How do the bars change if it is moved twice as far?
+A calcium ion with $x_0 = \qty{15.9}{nm}$ was in its lowest state. Then its trap was moved aside in no time by the distance $d$. @fig:qho-ex-weights shows how often a measurement finds each level. (a) Compare the bars for $n = 0$ and $n = 1$, and find $\bar{n}$ from @eq:qho-poisson. (b) Test the value with the bars for 2 and 3. (c) How far was the trap moved? (d) How do the bars change if it is moved twice as far?
 :::
 
 ::: figure fig:qho-ex-weights {fig=q2-04-ex-weights width=0.85}

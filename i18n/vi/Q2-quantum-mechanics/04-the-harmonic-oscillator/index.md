@@ -1,7 +1,7 @@
 ---
 title: Dao động tử điều hoà
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/index.md
-source_hash: "d2f921b9"
+source_hash: "542d131d"
 translator: agent
 reviewed_by: ""
 ---

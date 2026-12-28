@@ -20,8 +20,8 @@ $E_n/h$ is the pace of the phase of one state, and no measurement shows it. What
 The pictures with waves on their levels suggest this. But the density of each $\psi_n$ stands still for ever. A swing needs a sum of at least two neighbouring states (@sec:qho-states, @sec:qho-coherent). The waves of a high state are short because its momentum is large, in both directions at the same time.
 :::
 
-::: misconception mis:qho-destroys (The operator $\hat a$ destroys a particle)
-You find this name in many books, and in the theory of light it is right: there one step down means one photon less. Here there is one particle on one spring, before and after. $\hat a$ makes one of its states into the next lower one (@sec:qho-ladder). What it takes away is one step of energy.
+::: misconception mis:qho-destroys (The operator $\hat{a}$ destroys a particle)
+You find this name in many books, and in the theory of light it is right: there one step down means one photon less. Here there is one particle on one spring, before and after. $\hat{a}$ makes one of its states into the next lower one (@sec:qho-ladder). What it takes away is one step of energy.
 :::
 
 ::: misconception mis:qho-equal-forever (A molecule has equal steps, however high you go)
