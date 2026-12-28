@@ -50,7 +50,7 @@ Inputs [@williams2024]: the Earth, $m_1 = \qty{5.97e24}{kg}$ at $x_1 = 0$; the M
 Estimate: the Moon has about one eightieth of the mass of the Earth, so the centre lies about $d/80 = \qty{4.8e6}{m}$ from the Earth.
 
 *The centre of mass.* By @eq:cmo-line,
-$$ x_\text{cm} = \frac{m_2 d}{m_1 + m_2} = \frac{\qty{7.35e22}{kg} \times \qty{3.844e8}{m}}{\qty{6.04e24}{kg}} = \qty{4.675e6}{m} , $$
+$$ x_\text{cm} = \frac{m_2 d}{m_1 + m_2} = \frac{\qty{7.35e22}{kg} \times \qty{3.844e8}{m}}{\qty{6.04e24}{kg}} = \qty{4.68e6}{m} , $$
 about \qty{4700}{km}. The radius of the Earth is \const{R_E_mean}, so the centre of mass lies inside the Earth, about \qty{1700}{km} under its surface.
 
 Units: $\mathrm{kg} \times \mathrm{m} \div \mathrm{kg} = \mathrm{m}$.

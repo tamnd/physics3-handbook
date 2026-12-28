@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/summary.md
-source_hash: "4e5184f5"
+source_hash: "55634dae"
 translator: agent
 reviewed_by: ""
 ---

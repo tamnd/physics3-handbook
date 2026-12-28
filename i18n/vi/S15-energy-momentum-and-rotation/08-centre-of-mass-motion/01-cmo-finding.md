@@ -1,7 +1,7 @@
 ---
 title: Tìm khối tâm
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/01-cmo-finding.md
-source_hash: "f5086e2a"
+source_hash: "ef03621f"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Dữ kiện [@williams2024]: Trái Đất, $m_1 = \qty{5.97e24}{kg}$ ở $x_1 = 
 Ước lượng: khối lượng Mặt Trăng chỉ bằng khoảng một phần tám mươi khối lượng Trái Đất. Vậy khối tâm cách tâm Trái Đất khoảng $d/80 = \qty{4.8e6}{m}$.
 
 *Khối tâm.* Theo @eq:cmo-line,
-$$ x_\text{cm} = \frac{m_2 d}{m_1 + m_2} = \frac{\qty{7.35e22}{kg} \times \qty{3.844e8}{m}}{\qty{6.04e24}{kg}} = \qty{4.675e6}{m} , $$
+$$ x_\text{cm} = \frac{m_2 d}{m_1 + m_2} = \frac{\qty{7.35e22}{kg} \times \qty{3.844e8}{m}}{\qty{6.04e24}{kg}} = \qty{4.68e6}{m} , $$
 tức khoảng \qty{4700}{km}. Bán kính Trái Đất là \const{R_E_mean}, nên khối tâm nằm bên trong Trái Đất, sâu khoảng \qty{1700}{km} dưới mặt đất.
 
 Đơn vị: $\mathrm{kg} \times \mathrm{m} \div \mathrm{kg} = \mathrm{m}$.

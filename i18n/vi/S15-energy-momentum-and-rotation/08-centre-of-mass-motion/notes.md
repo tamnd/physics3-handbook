@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/notes.md
-source_hash: "059f5fe8"
+source_hash: "2b296217"
 translator: agent
 reviewed_by: ""
 ---
