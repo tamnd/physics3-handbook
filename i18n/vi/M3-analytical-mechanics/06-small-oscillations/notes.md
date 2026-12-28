@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M3-analytical-mechanics/06-small-oscillations/notes.md
-source_hash: "07a7a698"
+source_hash: "1063275e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Lagrange xét các dao động nhỏ của một hệ vật bất kì trong phần thứ hai của cuốn *Méchanique analitique* [@lagrange1788, Phần 2]. Ông viết các độ lệch khỏi vị trí cân bằng theo những tọa độ phù hợp với các liên kết, giữ các số hạng bậc thấp nhất, và còn lại các phương trình tuyến tính với hệ số hằng. Đó là con đường của @sec:sml-linearize, một thế kỉ rưỡi trước khi có phổ đầu tiên của một phân tử.
+Lagrange xét các dao động nhỏ của một hệ vật bất kì trong phần thứ hai của cuốn *Méchanique analitique* [@lagrange1788, Phần 2]. Ông viết các độ lệch khỏi vị trí cân bằng theo những tọa độ phù hợp với các liên kết, giữ các số hạng bậc thấp nhất, và còn lại các phương trình tuyến tính với hệ số hằng. Đó là con đường của @sec:sml-linearize.
 :::
 
 ::: note {for=history}
@@ -24,9 +24,13 @@ Cuốn *Theory of Sound* của Rayleigh đã cho chương này phần lớn ngô
 Dao động co giãn đối xứng của CO$_2$ ở \qty{1333}{cm^-1} không phải là một vạch đơn. Trong phổ Raman, nó hiện ra thành hai vạch ở gần 1285 và \qty{1388}{cm^-1}, và giá trị ghi trong các bảng là trung bình của chúng [@shimanouchi1972]. Hai lần tần số dao động uốn là \qty{1334}{cm^-1}, gần như cùng tần số, nên hai chuyển động chia sẻ năng lượng với nhau và đẩy nhau ra xa. Fermi giải thích hiện tượng này năm 1931, và hiệu ứng mang tên ông [@fermi1931]. Đó là dấu hiệu cho thấy các số hạng bậc ba, mà @sec:sml-linearize đã bỏ đi, có thể quan trọng khi hai tần số ở gần nhau.
 :::
 
+::: note {for=history}
+Năm 1894, Lionel Wilberforce ở Cambridge mô tả một lò xo xoắn ốc mang vật nặng, có chuyển động chuyển từ dao động nảy sang chuyển động quay rồi quay lại. Ông gắn vào quả nặng các cánh tay và đai ốc để chỉnh tần số của chuyển động quay cho khớp với tần số của dao động nảy [@wilberforce1894]. Bài thí nghiệm của @sec:sml-wilberforce-lab dùng một thanh ren với các đai ốc cho cùng mục đích đó.
+:::
+
 ## Đi tiếp về đâu
 
-Chương này viết hàm Lagrange gần vị trí cân bằng thành hai dạng toàn phương, tìm các mode từ $\det(\mathsf{K} - \omega^2\mathsf{M}) = 0$, và tách mọi trạng thái ban đầu thành các tọa độ chuẩn không liên kết với nhau. Nó đếm các dao động của một phân tử, tìm dao động uốn của CO$_2$ và các mode mà ánh sáng có thể kích thích. Nửa sau của chương loại bỏ các mode không của một vật tự do, xét vị trí cân bằng trong hệ quy chiếu quay, và chỉnh một con lắc Wilberforce trong phòng thí nghiệm. Chương 7 và Chương 8 chuyển sang vật rắn, nơi tenxơ quán tính đóng vai trò của ma trận khối lượng. Chương 14 cho số khối lượng tăng lên không giới hạn, và các mode của một chuỗi trở thành các sóng của một trường. Trong Q2, mỗi tọa độ chuẩn trở thành một dao động tử lượng tử, với các mức cách nhau $\hbar\omega_\alpha$, và B2 theo dõi dải dao động uốn qua không khí.
+Chương này viết hàm Lagrange gần vị trí cân bằng thành hai dạng toàn phương, tìm các mode từ $\det(\mathsf{K} - \omega^2\mathsf{M}) = 0$, và tách mọi trạng thái ban đầu thành các tọa độ chuẩn không liên kết với nhau. Nó đếm các dao động của một phân tử, tìm dao động uốn của CO$_2$ và các mode mà ánh sáng có thể kích thích. Nó tìm các mode không mà một phép đối xứng sinh ra. Nó theo dõi chuyển động bỏ chạy khỏi một vị trí cân bằng không phải là cực tiểu, và chỗ rẽ nhánh của vòng quay. Bài thí nghiệm của nó chỉnh khớp một con lắc Wilberforce và đo thời gian của phách. Chương 7 và Chương 8 chuyển sang vật rắn, nơi tenxơ quán tính đóng vai trò của ma trận khối lượng. Chương 14 cho số khối lượng tăng lên không giới hạn, và các mode của một chuỗi trở thành các sóng của một trường. Trong Q2, mỗi tọa độ chuẩn trở thành một dao động tử lượng tử, với các mức cách nhau $\hbar\omega_\alpha$, và B2 theo dõi dải dao động uốn qua không khí.
 
 ## Các sách khác
 

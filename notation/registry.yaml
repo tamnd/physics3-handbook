@@ -110,6 +110,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the eccentricity of an orbit'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the coefficient of restitution, the speed of separation over the speed of approach, with no unit'
@@ -260,6 +263,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the factor in the step $\eta r^{3/2}$ that changes along an orbit'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: '$\kappa a$ in a finite well'
@@ -456,6 +462,9 @@ symbols:
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the part $(v - c)/c$'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the coupling of the bounce and the turn'
   # E1 Electricity and Magnetism, chapter 3
   - latex: '\hat{\mathbf{n}}'
     macro: '\hat{\mathbf{n}}'
@@ -500,6 +509,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the multiplicity, the number of microstates of a macrostate'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the rate at which the hoop turns'
   - latex: 'q_\text{enc}'
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
@@ -780,6 +792,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the radius of a circle, or the distance of a point from the axis, in m'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the order of a symplectic method'
@@ -908,6 +923,9 @@ symbols:
       # F6 chapter 4, Bayesian inference
       - scope: F6/04-bayesian-inference
         meaning: 'the correlation of two parameters'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the distance of a pair of nuts from the axis'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -1259,6 +1277,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the irradiance of the pattern'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the moment of inertia of the bob about the axis of the spring'
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -1817,6 +1838,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular velocity of a turning body, in rad/s'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the angular frequency of the oscillator'
@@ -2214,6 +2238,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the constant in the turn $C/n^2$ of the perihelion per orbit'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the Fresnel integral of the cosine'
@@ -2397,6 +2424,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the length of the pendulum, from the hook to the centre of the phone'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the angular momentum in units of $\hbar$'
@@ -2589,6 +2619,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the invariant mass of a system of particles'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the mass of the whole atom'
@@ -2688,6 +2721,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the molar mass of dry air
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the mass of the cart'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the modulation transfer function, the share of the contrast that a lens keeps'
@@ -2824,6 +2860,12 @@ symbols:
     concept: lc-circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular velocity at the start, in rad/s'
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: '$\sqrt{g/L}$, the angular frequency of small swings'
       - scope: M2
         meaning: the natural angular frequency
       # F4 chapter 4, The Dirac delta
@@ -2906,6 +2948,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: 'the ratio of the heat capacities $c_p/c_V$'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the growth rate of an unstable mode'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -2920,10 +2965,16 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the angular frequency of a damped oscillator'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the angular frequency of the shake of the pivot'
   - latex: 's'
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the length of an arc, in m'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the power of the distance in another law of attraction'
@@ -3241,6 +3292,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the irradiance at the centre of the pattern'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the moment of inertia of the bob and the rod without the nuts'
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
         meaning: 'the irradiance straight ahead'
@@ -3249,6 +3303,10 @@ symbols:
     meaning: the half-power points of a resonance
     concept: resonance-electric
     volume: E1
+    local:
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the angular frequencies of the two modes of the Wilberforce pendulum'
   - latex: '\Delta\omega'
     macro: '\Delta\omega'
     meaning: the bandwidth of a resonance
@@ -4143,6 +4201,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the thickness of a lens at the distance $\rho$ from its axis'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'half the difference $\omega_z^2 - \omega_\theta^2$'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -5129,6 +5190,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the width of a slit, or the side of a square hole'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the amplitude of the shake of the pivot'
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
         meaning: 'the width of one slit'
@@ -5188,6 +5252,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the speed of a point of a turning body, in m/s'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the speed of the alpha particle inside the nucleus'
@@ -5473,6 +5540,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the angular momentum of a planet per unit mass'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the length of $\boldsymbol{\ell}$, $\mu r^2\dot\phi$'
@@ -5782,6 +5852,10 @@ symbols:
     meaning: the mean angular frequency of the two modes
     concept: beats
     volume: M2
+    local:
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the root of the mean of $\omega_z^2$ and $\omega_\theta^2$'
   - latex: 'T_\mathrm{b}'
     macro: 'T_\mathrm{b}'
     meaning: the beat period
@@ -5912,6 +5986,9 @@ symbols:
     local:
       # M3 Analytical Mechanics, chapter 2
       - scope: M3/02-the-lagrangian
+        meaning: 'the rate $\sqrt{g/R}$ above which the bottom of the hoop is unstable'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
         meaning: 'the rate $\sqrt{g/R}$ above which the bottom of the hoop is unstable'
   - latex: '\mathbf{a}'
     macro: '\mathbf{a}'
@@ -6171,6 +6248,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the height
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the height of the bob from rest'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -6242,6 +6322,9 @@ symbols:
       # R1 Special Relativity
       - scope: R1
         meaning: 'a speed in units of $c$'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the coupling $\epsilon/(2\sqrt{mI})$ in the scaled stiffness matrix'
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
         meaning: 'the phase of the slit envelope, $\pi a\sin\theta/\lambda$'
@@ -6939,6 +7022,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular acceleration, in rad/s²'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the constant of a bell'
@@ -7068,6 +7154,9 @@ symbols:
     meaning: the heat flux density
     volume: F3
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the position of a planet'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the column of the lean and the steer
@@ -7170,6 +7259,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the frequency, the number of turns in each second, in Hz'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the frequency of a vibration'
@@ -7417,6 +7509,10 @@ symbols:
     macro: '\theta^*'
     meaning: the best angle of a throw
     volume: B1
+    local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the angle of a product to the motion of the parent, in the rest frame of the parent'
   # B1 Physics of Everyday Things, chapter 2
   - latex: 't_\mathrm{f}'
     macro: 't_\mathrm{f}'
@@ -8866,6 +8962,10 @@ symbols:
     macro: 'K_\mathrm{th}'
     meaning: 'the threshold of an inelastic collision'
     volume: Q1
+    local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the threshold energy of a reaction on a target at rest'
   - latex: 'V_\mathrm{a}'
     macro: 'V_\mathrm{a}'
     meaning: 'the accelerating voltage'
@@ -9060,6 +9160,10 @@ symbols:
     macro: '\Delta\theta'
     meaning: 'the full width of the pattern of a slit at half height'
     volume: Q1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular displacement of a body, in radians (rad)'
   - latex: '\Delta p_y'
     macro: '\Delta p_y'
     meaning: 'the full width of the distribution of $p_y$ at half height'
@@ -9419,6 +9523,9 @@ symbols:
     meaning: 'the momentum of the photon before the collision'
     volume: Q1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the momentum of a planet per unit mass'
       # R1 chapter 8, Energy and momentum
       - scope: R1/08-energy-and-momentum
         meaning: 'the momentum of a body, $\gamma_u m\mathbf{u}$'
@@ -9891,6 +9998,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the acceleration of gravity'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the power series between the two ends of $u$'
@@ -11198,6 +11308,9 @@ symbols:
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the standard uncertainty of $x_2$'
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the factor of $\tfrac12\theta^2$ in the effective potential near the fork'
   - latex: '\xi_0'
     macro: '\xi_0'
     meaning: 'the constant of the blast law'
@@ -12164,6 +12277,10 @@ symbols:
     macro: '\mathbf{A}'
     meaning: 'the Runge-Lenz vector'
     volume: M3
+    local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the Laplace-Runge-Lenz vector, pointing to the perihelion'
   # M3 Analytical Mechanics, chapter 5
   - latex: '\boldsymbol{\ell}'
     macro: '\boldsymbol{\ell}'
@@ -12532,6 +12649,23 @@ symbols:
     macro: 'P^\mu'
     meaning: 'the four-momentum of a particle, $mU^\mu = (E/c, \mathbf{p})$'
     concept: four-momentum
+    volume: R1
+  # R1 Special Relativity, chapter 9
+  - latex: 'p^*'
+    macro: 'p^*'
+    meaning: 'the momentum of each product of a two-body decay in the rest frame of the parent'
+    volume: R1
+  - latex: 'E_\mathrm{cm}'
+    macro: 'E_\mathrm{cm}'
+    meaning: 'the energy of two colliding particles in their centre-of-momentum frame, their invariant mass times $c^2$'
+    volume: R1
+  - latex: 'E^*'
+    macro: 'E^*'
+    meaning: 'the energy of one particle in the centre-of-momentum frame, or of one product in the rest frame of the parent'
+    volume: R1
+  - latex: '\mathbf{v}_\mathrm{cm}'
+    macro: '\mathbf{v}_\mathrm{cm}'
+    meaning: 'the velocity of the centre-of-momentum frame of a group of particles'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
@@ -13646,6 +13780,11 @@ symbols:
     meaning: 'the push of the wall on the top of a ladder, in N'
     concept: static-equilibrium-s15
     volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 10
+  - latex: 'a_t'
+    macro: 'a_t'
+    meaning: 'the tangential acceleration of a point of a turning body, in m/s²'
+    volume: S15
   # M3 Analytical Mechanics, chapter 6
   - latex: 'q^0'
     macro: 'q^0'
@@ -13694,4 +13833,34 @@ symbols:
   - latex: '\omega_\mathrm{b}'
     macro: '\omega_\mathrm{b}'
     meaning: 'the angular frequency of the bend'
+    volume: M3
+  - latex: '\mathbf{a}_0'
+    macro: '\mathbf{a}_0'
+    meaning: 'the scaled shape of a zero mode'
+    concept: zero-mode
+    volume: M3
+  - latex: '\zeta_0'
+    macro: '\zeta_0'
+    meaning: 'the normal coordinate of a zero mode'
+    concept: zero-mode
+    volume: M3
+  - latex: 'u_4'
+    macro: 'u_4'
+    meaning: 'the factor of $\tfrac14\theta^4$ in the effective potential near the fork'
+    volume: M3
+  - latex: 'k_\theta'
+    macro: 'k_\theta'
+    meaning: 'the stiffness of the spring to a twist'
+    volume: M3
+  - latex: '\omega_z'
+    macro: '\omega_z'
+    meaning: 'the angular frequency of the bounce with the turn held still'
+    volume: M3
+  - latex: '\omega_\theta'
+    macro: '\omega_\theta'
+    meaning: 'the angular frequency of the turn with the bounce held still'
+    volume: M3
+  - latex: 'm_\mathrm{nut}'
+    macro: 'm_\mathrm{nut}'
+    meaning: 'the mass of one locked pair of nuts'
     volume: M3
