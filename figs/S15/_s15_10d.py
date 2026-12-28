@@ -99,7 +99,10 @@ RCK_W = TAU * 20 / RCK_T
 RCK_PHONE = -3.47             # the mean reading of the model phone
 assert s(RCK_W, ".2f") == "3.47" and s(-RCK_W, ".2f") == s(RCK_PHONE, ".2f")
 assert s((REC_33 - RCK_W) / REC_33 * 100, ".1f") == "0.6"
-assert s(0.2 / 36.2 * 100, ".1f") == "0.6"     # a start and a stop each late by about 0.1 s
+assert s(0.2 / 36.2 * 100, ".1f") == "0.6"     # a late start and an early stop of about 0.1 s each
+assert s(100 * 60 / (100 / 3), ".0f") == "180" and s(0.2 / 180 * 100, ".1f") == "0.1"   # 100 turns, 3 minutes
+# the record-player check: the spindle keeps the middle of the phone 5 to 6 cm out; at 33 1/3 rpm it needs
+assert s(REC_33**2 * 0.055, ".1f") == "0.7" and s(REC_33**2 * 0.06, ".1f") == "0.7" and REC_33**2 * 0.06 < GRP_LO
 
 # ------------------------------------------------------------------------------------------- chk:rot-gyroscope-lab
 CHK_1 = -REC_45
@@ -152,6 +155,7 @@ PGR_D33 = PGR_HOLD / REC_33**2
 assert s(PGR_D45, ".2f") == "0.13"
 assert s(REC_33**2, ".1f") == "12.2" and s(PGR_D33, ".2f") == "0.24"
 assert s(2.94 / 22.2, ".2f") == "0.13" and s(2.94 / 12.2, ".2f") == "0.24"
+assert s(22.2 * 0.06, ".2f") == "1.33" and s(REC_45**2 * 0.06, ".2f") == "1.33"   # beside the spindle
 
 # exr:rot-slow-record: a player set at 45 rpm reads -4.60 rad/s, clockwise from above
 SLR_W = 4.60
