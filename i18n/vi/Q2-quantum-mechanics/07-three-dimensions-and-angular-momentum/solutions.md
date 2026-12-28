@@ -506,7 +506,7 @@ Tại $R$, đại lượng này bằng không lần đầu tiên khi $KR = \pi$.
 
 (b) $p_1/p_0 = 3e^{-5{,}53/T}$. $0{,}404/0{,}213 = 1{,}897$, nên $T = 5{,}53/\ln(3/1{,}897) = 12{,}1$.
 
-(c) Sai 5 % ở tỉ số làm lôgarit thay đổi 0,05. Với A, đó là 0,05 trên 0,92. Với B, đó là 0,05 trên 0,28, và nhiệt độ có thể nằm từ 34 đến $\qty{48}{K}$. Ở đó, bậc giữa hai mức nhỏ so với $k_\mathrm{B}T$, nên tỉ số gần bằng $\frac53$ và hầu như không phụ thuộc vào $T$. Hãy lấy hai mức xa nhau hơn, chẳng hạn 2 và 6.
+(c) Sai 5 % ở tỉ số làm logarit thay đổi 0,05. Với A, đó là 0,05 trên 0,92. Với B, đó là 0,05 trên 0,28, và nhiệt độ có thể nằm từ 34 đến $\qty{48}{K}$. Ở đó, bậc giữa hai mức nhỏ so với $k_\mathrm{B}T$, nên tỉ số gần bằng $\frac53$ và hầu như không phụ thuộc vào $T$. Hãy lấy hai mức xa nhau hơn, chẳng hạn 2 và 6.
 
 (d) $p_1/p_0 = 3e^{-5{,}53/2{,}73} = 0{,}395$ và $p_2/p_0 = 5e^{-16{,}6/2{,}73} = 0{,}011$. Vậy $p_1 = 0{,}395/1{,}406 = 0{,}28$. Ánh sáng yếu ớt của bầu trời giữ cho hơn một phần tư số phân tử luôn quay.
 :::
