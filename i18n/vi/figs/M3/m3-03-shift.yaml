@@ -1,0 +1,4 @@
+# The labels of figs/M3/m3-03-shift.py in Vietnamese.
+'thrower': 'người ném'
+'cyclist': 'người đi xe đạp'
+'A graph of the action in joule seconds, from minus 0.8 to 1.4, against a from 0 to 2. Two parabolas of the same shape open upward, one above the other. Both have their lowest point at a equals 1, marked with dots. A double arrow at a equals 1.75 shows the same gap between them as anywhere else. The upper is marked thrower, the lower cyclist.': 'Đồ thị của tác dụng tính bằng jun giây, từ âm 0,8 đến 1,4, theo a từ 0 đến 2. Hai parabol cùng hình dạng có bề lõm hướng lên, cái này trên cái kia. Cả hai có điểm thấp nhất tại a bằng 1, đánh dấu bằng các chấm. Một mũi tên hai đầu tại a bằng 1,75 cho thấy khoảng cách giữa chúng như ở mọi chỗ khác. Parabol trên ghi người ném, parabol dưới ghi người đi xe đạp.'

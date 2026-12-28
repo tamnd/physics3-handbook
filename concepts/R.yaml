@@ -80,9 +80,10 @@
 - id: lorentz-transformation
   term:
     en: Lorentz transformation
+    vi: phép biến đổi Lorentz
   forms:
     en: [Lorentz transformations]
-  home: R1/04-the-lorentz-transformation
+  home: R1/04-the-lorentz-transformation/01-lrt-derivation
   prerequisites: [time-dilation, length-contraction]
 - id: proper-time
   term:

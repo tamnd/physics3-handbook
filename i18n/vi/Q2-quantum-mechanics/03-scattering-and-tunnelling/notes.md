@@ -1,0 +1,41 @@
+---
+title: Ghi chú
+source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/notes.md
+source_hash: "6a25ed1e"
+translator: agent
+reviewed_by: ""
+---
+
+## Lịch sử
+
+::: note {for=history}
+Hiệu ứng đường hầm ra đời gần như cùng lúc với phương trình Schrödinger. Năm 1927, Friedrich Hund tìm ra nó trong các phân tử, nơi một hạt rò từ giếng này sang giếng kia. Năm 1928, Lothar Nordheim và Ralph Fowler tính xem electron rời một kim loại lạnh trong điện trường mạnh như thế nào. Cũng mùa hè ấy, George Gamow ở Göttingen nhận ra rằng hạt alpha rời hạt nhân theo cách này [@gamow1928]. Ở Princeton, Ronald Gurney và Edward Condon có cùng ý tưởng.
+:::
+
+Hiệu ứng Ramsauer có trước lí thuyết. Carl Ramsauer đo xem electron chậm đi qua chất khí như thế nào. Năm 1921, ông có một kết quả mà không mô hình nguyên tử nào giải thích được [@ramsauer1921]. Ở Oxford, John Townsend và Victor Bailey tìm thấy điều tương tự với những đám electron trôi trong chất khí. Lúc ấy, ai cũng coi electron là một quả bóng nhỏ, và một quả bóng không có lí do gì tránh được nguyên tử chỉ vì nó đi chậm. Lí thuyết đầu tiên giải thích được khoảng trong suốt đã coi electron là sóng.
+
+Năm 1957, Leo Esaki tìm thấy dòng điện đường hầm trong một lớp tiếp giáp mỏng bằng gecmani. Ông nhận chung giải Nobel năm 1973 với Ivar Giaever và Brian Josephson. Một năm sau, ông và các đồng nghiệp công bố hai cái rào của @sec:tnl-resonances [@chang1974].
+
+## Ứng dụng ngày nay
+
+Mỗi ô của bộ nhớ flash giữ điện tích của nó sau một lớp oxit dày vài nanômét. Để ghi hoặc xoá, người ta đặt một điện áp làm cho rào mỏng đi đối với electron, và chúng chui hầm qua. Khi không có điện áp, số mũ lớn đến mức điện tích ở lại nhiều năm.
+
+Điôt hai rào là những nguồn nhỏ nhất của sóng có tần số gần $\qty{1}{THz}$. Sóng như thế đi xuyên qua vải và giấy, và người ta đang dùng chúng để làm máy quét và đường truyền vô tuyến nhanh [@asada2021].
+
+Gương cho neutron dùng cái bậc của @sec:tnl-step. Đối với một neutron chậm, một miếng niken là một bậc cao khoảng một phần tư micrôelectronvôn. Một neutron tới với góc nhỏ có ít năng lượng hơn thế theo hướng vuông góc với bề mặt, nên nó bị phản xạ toàn phần. Những ống thuỷ tinh có lớp phủ như vậy dẫn neutron từ lò phản ứng đến các thí nghiệm ở xa một trăm mét.
+
+## Sách khác
+
+Ở chương hai, Griffiths và Schroeter trình bày rào mỏng như tờ giấy của @exr:tnl-sheet rồi đến giếng [@griffiths2018]. Hai ông để dành cái rào cho một bài tập. Shankar đi theo một bó sóng qua một bậc, và chỉ ra cẩn thận vì sao dòng của các sóng phẳng cho câu trả lời đúng cho bó sóng ấy [@shankar1994]. Landau và Lifshitz giải bậc thoải của @fig:tnl-smooth và vài hình dạng khác có nghiệm chính xác [@landau1977].
+
+## Thảo luận
+
+- Một electron quay lại ở một bậc mà nó đủ năng lượng để leo qua. Có phải cái bậc đã đẩy nó không?
+- Suốt một năm, mỗi giây bạn ném một quả bóng vào tường. Xác suất để nó chui hầm không bằng không. Nói rằng quả bóng có thể đi xuyên tường thì có trung thực không?
+- Trước một bậc cao có những chỗ mà bạn không bao giờ tìm thấy electron. Thế mà electron nào cũng đi qua đó hai lần. Có thật vậy không?
+- Hai rào cho nhiều electron đi qua hơn một rào. Vậy tiếng "không" của rào thứ nhất đã đi đâu?
+- Sau rào, các electron có đủ năng lượng của mình. Khi chúng còn ở trong rào, năng lượng ấy ở đâu?
+
+## Đi tiếp đến đâu
+
+Các rào trong phần này là những chiếc hộp có nắp phẳng. Phần thứ hai của chương chuyển sang những ngọn đồi có hình dạng bất kì, và đến hạt nhân. Chương 4 rời khoảng không rộng mở và lại giữ hạt trong một thế năng, lần này là thế năng của lò xo.

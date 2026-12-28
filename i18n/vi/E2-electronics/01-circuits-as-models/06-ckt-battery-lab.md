@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: mô hình Thévenin của một cục pin và của một chiếc hộp"
 source: content/E2-electronics/01-circuits-as-models/06-ckt-battery-lab.md
-source_hash: "9e36d77d"
+source_hash: "1fb0bb7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Phần mở đầu của chương này cho thấy một cục pin 9 V có số c
 ::: lab lab:ckt-battery-thevenin (Mạch tương đương Thévenin của một cục pin và của một chiếc hộp kín) {kind=home kit=maker}
 *Mục tiêu.* Đo hiệu điện thế giữa hai cực của một cục pin 9 V với năm tải, kiểm tra xem các điểm có nằm trên một đường thẳng không, và tìm suất điện động cùng điện trở trong. Sau đó tìm mạch tương đương Thévenin của một chiếc hộp kín từ hai tải, và kiểm tra nó bằng tải thứ ba.
 
-*Dụng cụ.* Một cục pin kiềm 9 V còn mới và một đầu kẹp pin có hai dây. Đồng hồ vạn năng trong bộ dụng cụ. Các điện trở $\qty{1.0}{kΩ}$ và $\qty{470}{Ω}$ loại $\qty{0.25}{W}$, và các điện trở $\qty{220}{Ω}$, $\qty{100}{Ω}$ và $\qty{47}{Ω}$ loại $\qty{2}{W}$. Một bảng cắm, dây nối, và một nút bấm hoặc một dây nối để đóng tải. Một chiếc đồng hồ có kim giây. Cho phần đo chiếc hộp: một chiếc hộp do một người bạn làm, gồm một cục pin 9 V thứ hai và hai đến bốn điện trở từ $\qty{1}{kΩ}$ trở lên, đóng kín trong một hộp nhỏ, chỉ để hai cực ra ngoài.
+*Dụng cụ.* Một cục pin kiềm 9 V còn mới và một đầu kẹp pin có hai dây. Đồng hồ vạn năng trong bộ dụng cụ. Các điện trở $\qty{1.0}{kΩ}$ và $\qty{470}{Ω}$ loại $\qty{0.25}{W}$, và các điện trở $\qty{220}{Ω}$, $\qty{100}{Ω}$ và $\qty{47}{Ω}$ loại $\qty{2}{W}$. Một bảng cắm, dây nối, và một nút bấm chịu được từ $\qty{0.5}{A}$ trở lên để đóng tải: với tải $\qty{47}{Ω}$, dòng điện lên gần $\qty{0.2}{A}$, trong khi các nút bấm nhỏ bán kèm bảng cắm thường chỉ chịu được khoảng $\qty{50}{mA}$. Cũng có thể dùng một dây nối, cắm vào rồi rút ra bằng tay. Một chiếc đồng hồ có kim giây. Cho phần đo chiếc hộp: một chiếc hộp do một người bạn làm, gồm một cục pin 9 V thứ hai và hai đến bốn điện trở từ $\qty{1}{kΩ}$ trở lên, đóng kín trong một hộp nhỏ, chỉ để hai cực ra ngoài.
 
 *Lắp đặt.* @fig:ckt-lab-setup cho thấy mạch điện.
 

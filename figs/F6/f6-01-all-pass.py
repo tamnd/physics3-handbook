@@ -28,6 +28,7 @@ def allpass(c):
     c.text(f(0.3, 0.05), "0.05", pos="above left")
     c.segment(f(D95, 0), f(D95, 0.05), color="ink", width=style.CONSTR, dash="dotted")
     f.point(D95, 0.05, r=2.0, color="accent")
-    c.label(f(D95, 0.05), "0.139", pos="above right", color="accent")
+    c.segment(f(D95, 0.05) + (-0.01, 0.04), f(D95, 0.05) + (-0.05, 0.28), color="accent", width=style.CONSTR)
+    c.label(f(D95, 0.05) + (-0.05, 0.28), "0.139", pos="above left", color="accent")
     c.label(f(0.15, 0.0) + (0, 0.42), "3/n", pos="above", size="footnotesize")
     c.segment(f(0.15, 0) + (0, 0.05), f(0.15, 0) + (0, 0.42), color="ink", width=style.CONSTR)

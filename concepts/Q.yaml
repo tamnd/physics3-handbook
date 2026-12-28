@@ -999,3 +999,23 @@
     en: [quantum wells]
   home: Q2/02-stationary-states/08-sst-quantum-wells
   prerequisites: [bound-state]
+- id: transmission-probability
+  term:
+    en: transmission probability
+    vi: xác suất truyền qua
+  forms:
+    en: [transmission probabilities]
+  home: Q2/03-scattering-and-tunnelling/01-tnl-step
+  prerequisites: [probability-current, bound-state]
+- id: ramsauer-townsend-effect
+  term:
+    en: Ramsauer-Townsend effect
+    vi: hiệu ứng Ramsauer-Townsend
+  home: Q2/03-scattering-and-tunnelling/04-tnl-resonances
+  prerequisites: [transmission-probability]
+- id: resonant-tunnelling
+  term:
+    en: resonant tunnelling
+    vi: hiệu ứng đường hầm cộng hưởng
+  home: Q2/03-scattering-and-tunnelling/04-tnl-resonances
+  prerequisites: [transmission-probability, bound-state, quantum-tunnelling]

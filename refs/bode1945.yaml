@@ -1,0 +1,9 @@
+key: bode1945
+type: book
+authors: [Hendrik W. Bode]
+title: Network Analysis and Feedback Amplifier Design
+publisher: D. Van Nostrand
+address: New York
+year: 1945
+open: false
+note: Bode's book from his work at Bell Labs on the feedback amplifiers of long telephone lines. It plots the gain in decibels and the phase against the frequency on log axes, draws the gain with straight lines of fixed slope, and ties the slope of the gain to the phase in a minimum-phase network. E2 Chapter 2 cites it for the Bode plot and its straight-line sketch.

@@ -1,0 +1,10 @@
+# The labels of figs/E2/e2-02-opening.py in Vietnamese.
+'Two panels, each a cable 5 metres long drawn as two parallel lines, with the voltage along it at one moment drawn above. In the first, a speaker cable at 20 kilohertz, where the wavelength is 15 kilometres, the voltage is a flat line: the same at both ends. In the second, an antenna cable at 100 megahertz, where the wavelength is 3.0 metres, the voltage is a sine that goes through one and two thirds periods along the cable and changes sign three times.': 'Hai hình, mỗi hình là một sợi cáp dài 5 mét vẽ bằng hai đường song song, phía trên là hiệu điện thế dọc theo cáp tại một thời điểm. Ở hình thứ nhất, cáp loa ở 20 kilôhéc, có bước sóng 15 kilômét, hiệu điện thế là một đường thẳng nằm ngang: như nhau ở cả hai đầu. Ở hình thứ hai, cáp ăng-ten ở 100 megahéc, có bước sóng 3,0 mét, hiệu điện thế là một đường hình sin đi qua một và hai phần ba chu kì dọc theo cáp và đổi dấu ba lần.'
+'(a)~the speaker cable': '(a)~cáp loa'
+'(b)~the antenna cable': '(b)~cáp ăng-ten'
+'amplifier': 'bộ khuếch đại'
+'speaker': 'loa'
+'antenna': 'ăng-ten'
+'radio': 'máy thu'
+'$20\ \mathrm{kHz},\ \lambda = 15\ \mathrm{km}$': '$20\ \mathrm{kHz};\ \lambda = 15\ \mathrm{km}$'
+'$100\ \mathrm{MHz},\ \lambda = 3.0\ \mathrm{m}$': '$100\ \mathrm{MHz};\ \lambda = 3{,}0\ \mathrm{m}$'

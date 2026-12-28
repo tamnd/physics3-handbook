@@ -30,7 +30,7 @@ The bend $n$ raises the action if $T < n\pi/\omega_0$ and lowers it if $T > n\pi
 *Check.* At \qty{0.8}{s} the path is shorter than half a period, and the action is a minimum. At \qty{1.2}{s} the first bend lowers it and the second raises it: the true path is a saddle. It is still stationary, since neither bend changes $S$ at the first order. The unit of $m\varepsilon^2/T$ is a joule second, as it should be.
 :::
 
-::: figure fig:act-second-variation {fig=m3-03-second-variation width=0.8}
+::: figure fig:act-second-variation {fig=m3-03-second-variation interactive=act-oscillator-focus width=0.8}
 The change of the action of the oscillator of @ex:act-oscillator for the bends $n = 1$, $2$ and $3$, divided by $\varepsilon^2$. It is plotted against the time $T$ of the path, from @eq:act-osc-bend. The bend $n$ changes sign at $T = n\pi/\omega_0$, at 1, 2 and \qty{3}{s}. The dots mark the two paths of the example.
 :::
 

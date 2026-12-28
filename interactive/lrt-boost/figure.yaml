@@ -1,0 +1,86 @@
+# R1, chapter 4, fig:lrt-two-frames. One event in two frames, as figs/R1/r1-04-two-frames.py and eq:lrt-boost. The
+# frame S' moves at beta c along S, and the origins met at the time zero. A lamp flashes at x and t in S; the moving
+# frame gives it x' = gamma (x - v t) and t' = gamma (t - v x/c^2). Both frames give the same c^2 t^2 - x^2
+# (eq:lrt-invariant). The start values are the flash of ex:lrt-flash: 0.6c, 1200 m and 10.0 us, so x' = -748 m and
+# t' = 9.50 us, with c^2 t^2 - x^2 = 7.55e6 m^2.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of S′, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của S′, <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.95
+    step: 0.05
+    start: 0.6
+  - key: x
+    label:
+      en: "Place of the flash in S, <var>x</var> (m)"
+      vi: "Vị trí của chớp sáng trong S, <var>x</var> (m)"
+    min: -2000
+    max: 3000
+    step: 100
+    start: 1200
+  - key: t
+    label:
+      en: "Time of the flash in S, <var>t</var> (µs)"
+      vi: "Thời điểm của chớp sáng trong S, <var>t</var> (µs)"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 10
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: xp
+    label:
+      en: "Place of the flash in S′, <var>x</var>′"
+      vi: "Vị trí của chớp sáng trong S′, <var>x</var>′"
+    unit: "m"
+    digits: 0
+  - key: d
+    label:
+      en: "Distance of the flash from O′ in S′"
+      vi: "Khoảng cách từ chớp sáng tới O′ trong S′"
+    unit: "m"
+    digits: 0
+  - key: tp
+    label:
+      en: "Time of the flash in S′, <var>t</var>′"
+      vi: "Thời điểm của chớp sáng trong S′, <var>t</var>′"
+    unit: "µs"
+    digits: 2
+  - key: s2
+    label:
+      en: "<var>c</var>²<var>t</var>² − <var>x</var>², the same in both frames"
+      vi: "<var>c</var>²<var>t</var>² − <var>x</var>², như nhau trong hai hệ quy chiếu"
+    unit: "× 10⁶ m²"
+    digits: 3
+say:
+  behind:
+    en: "In S′ the flash is {d} m behind the origin O′, at the time {tp} µs. The quantity c²t² − x² is {s2} × 10⁶ m² in both frames."
+    vi: "Trong S′, chớp sáng ở sau gốc O′ một khoảng {d} m, vào thời điểm {tp} µs. Đại lượng c²t² − x² bằng {s2} × 10⁶ m² trong cả hai hệ quy chiếu."
+  ahead:
+    en: "In S′ the flash is {d} m ahead of the origin O′, at the time {tp} µs. The quantity c²t² − x² is {s2} × 10⁶ m² in both frames."
+    vi: "Trong S′, chớp sáng ở trước gốc O′ một khoảng {d} m, vào thời điểm {tp} µs. Đại lượng c²t² − x² bằng {s2} × 10⁶ m² trong cả hai hệ quy chiếu."
+checks:
+  # ex:lrt-flash: 0.6c, x = 1200 m, t = 10.0 us; x' = -748 m, t' = 9.50 us, c^2 t^2 - x^2 = 7.55e6 m^2
+  - in: {}
+    out: {gamma: 1.25, xp: -748.4434350000001, d: 748.4434350000001, tp: 9.497923143216632, s2: 7.547551787368176, say: behind}
+  # the low end of the speed: no boost, the same numbers
+  - in: {beta: 0}
+    out: {gamma: 1, xp: 1200, d: 1200, tp: 10, s2: 7.547551787368176, say: ahead}
+  # the high end of the speed: gamma = 3.20
+  - in: {beta: 0.95}
+    out: {gamma: 3.202563076101742, xp: -5277.91474528144, d: 5277.91474528144, tp: 19.847466136355695, s2: 7.547551787368176, say: behind}
+  # the ends of the place
+  - in: {x: -2000}
+    out: {gamma: 1.25, xp: -4748.443435, d: 4748.443435, tp: 17.503461427972283, s2: 4.987551787368177, say: behind}
+  - in: {x: 3000}
+    out: {gamma: 1.25, xp: 1501.5565649999999, d: 1501.5565649999999, tp: 4.994807858041579, s2: -0.012448212631823495, say: ahead}
+  # the low end of the time: the flash at t = 0 is at t' = -3.00 us
+  - in: {t: 0}
+    out: {gamma: 1.25, xp: 1500, d: 1500, tp: -3.0020768567833684, s2: -1.44, say: ahead}

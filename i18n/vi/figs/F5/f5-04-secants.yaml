@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-04-secants.py in Vietnamese.
+'tangent': 'tiếp tuyến'
+'central': 'trung tâm'
+'forward': 'tiến'
+'backward': 'lùi'
+'A graph of a curve that rises and bends over, with three dots on it, above the marks x minus h, x and x plus h on the horizontal axis. Four straight lines cross near the middle dot. A solid accent line touches the curve at the middle dot, labelled tangent. A solid black line, labelled central, joins the outer two dots and runs nearly parallel to the tangent, a little below it. A dashed line, labelled forward, joins the middle and the right dot and is less steep than the tangent. A dotted line, labelled backward, joins the left and the middle dot and is steeper than the tangent.': 'Một đồ thị của một đường cong đi lên rồi uốn xuống, có ba chấm trên nó, nằm phía trên các vạch x trừ h, x và x cộng h trên trục ngang. Bốn đường thẳng cắt nhau gần chấm ở giữa. Một đường liền màu nhấn tiếp xúc với đường cong tại chấm ở giữa, có nhãn tiếp tuyến. Một đường liền màu đen, có nhãn trung tâm, nối hai chấm ở ngoài và chạy gần song song với tiếp tuyến, thấp hơn nó một chút. Một đường nét đứt, có nhãn tiến, nối chấm ở giữa với chấm bên phải và thoải hơn tiếp tuyến. Một đường chấm chấm, có nhãn lùi, nối chấm bên trái với chấm ở giữa và dốc hơn tiếp tuyến.'
