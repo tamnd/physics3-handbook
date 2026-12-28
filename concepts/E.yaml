@@ -1970,13 +1970,13 @@
     vi: cách tử nhiễu xạ
   forms:
     en: [diffraction gratings]
-  home: E3/12-gratings
+  home: E3/12-gratings/01-grt-equation
   prerequisites: [interference, diffraction]
 - id: grating-equation
   term:
     en: grating equation
     vi: phương trình cách tử
-  home: E3/12-gratings
+  home: E3/12-gratings/01-grt-equation
   prerequisites: [diffraction-grating]
 - id: diffraction-order
   term:
@@ -1984,26 +1984,27 @@
     vi: bậc nhiễu xạ
   forms:
     en: [diffraction orders]
-  home: E3/12-gratings
+  home: E3/12-gratings/01-grt-equation
   prerequisites: [grating-equation]
 - id: angular-dispersion
   term:
     en: angular dispersion
     vi: độ tán sắc góc
-  home: E3/12-gratings
+  home: E3/12-gratings/02-grt-resolving
   prerequisites: [grating-equation]
 - id: chromatic-resolving-power
   term:
     en: chromatic resolving power
     vi: năng suất phân giải của cách tử
-  home: E3/12-gratings
+  home: E3/12-gratings/02-grt-resolving
   prerequisites: [diffraction-grating]
 - id: blazed-grating
   term:
     en: blazed grating
+    vi: cách tử blaze
   forms:
     en: [blazed gratings]
-  home: E3/12-gratings
+  home: E3/12-gratings/02-grt-resolving
   prerequisites: [diffraction-grating]
 - id: spectrometer-calibration
   term:
