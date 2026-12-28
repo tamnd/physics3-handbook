@@ -29,6 +29,24 @@ title: Solutions
 3. No. $\chi^2/\nu = 1.1$, and for $\nu = 40$ it scatters by $\sqrt{2/40} = 0.22$ about 1. The uncertainties are known, and the value agrees with them.
 :::
 
+::: answer chk:nlf-traps
+1. $\chi^2/\nu = 22.5$, so the fit is probably at a false minimum, or the model is wrong. Plot the curve over the readings, and fit again from several starts, one of them from a count of the sign changes.
+2. A cosine at $f$ changes sign $2f$ times each second, so $f \approx 20/(2 \times 4) = 2.5$ Hz.
+3. The readings carry no uncertainties, so there is no $\nu$ to compare the sum of squares with. A sum 38% too large looks like any other fit.
+:::
+
+::: answer chk:nlf-nist
+1. $|v - c|/|c| = 0.00002918/238.94 = 1.22 \times 10^{-7}$, so 6.9 digits.
+2. At the bottom of the valley the sum of squares changes with the square of a change of the parameters. An error of $10^{-7}$ in a parameter moves the sum by only about $10^{-14}$ of itself.
+3. Not in general. It gets more digits when it converges, because it takes the last small step. But it failed from three of the six starts, and it converged to a false minimum without warning.
+:::
+
+::: answer chk:nlf-glass
+1. $Q = 880/8 = 110$ and $\tau = 1/(8\pi) = 39.8$ ms.
+2. The bins lie $48\,000/8192 = 5.86$ Hz apart, so the width of 8 Hz spans less than two bins. The fit would rest on two or three bins and could not fix the width well.
+3. The amplitudes of the phone carry no stated uncertainty, so the scatter about the fit is the only estimate of it. The simulated resonance had a known $u = 0.02$.
+:::
+
 ## Models that are not lines
 
 ::: answer exr:nlf-predict-check
@@ -165,4 +183,84 @@ In (b) the variance is $2 \cdot 28 \cdot 7\,(2 \cdot 28 \cdot 7 - 35)/(35^2 \cdo
 
 ::: solution exr:nlf-runs
 (a) $\langle R \rangle = 1 + 2 \cdot 28 \cdot 7/35 = 1 + 11.2 = 12.2$. (b) $2n_+n_- = 392$, so the variance is $392 \times 357/(1225 \times 34) = 139\,944/41\,650 = 3.36$. The standard deviation is 1.83, and $(7 - 12.2)/1.83 = -2.84$. For random signs so few runs are rare. (c) The readings from 400 to 444 nm all lie above the fitted line, in the wing on the short side. @fig:nlf-residuals shows the same in the wing on the long side, while the middle swings about the line. A Gaussian falls off faster than the readings do. The filter passes a line with wider wings than a Gaussian.
+:::
+
+## Local minima and flat valleys
+
+::: answer exr:nlf-profile
+(a) and (b) follow from $\partial\chi^2/\partial A = 0$. (c) The second term is never negative. It is small wherever the wave is out of step with the readings: 36 at 3.469 Hz and 51 at 4.183 Hz, against 2391 at 2.007 Hz.
+:::
+
+::: solution exr:nlf-profile
+(a) $\chi^2 = \sum_i (y_i - A g_i)^2/u^2$. Its derivative in $A$ is $-2\sum_i (y_i - A g_i) g_i/u^2$, which is zero at $\hat A = \sum_i y_i g_i/\sum_i g_i^2$. (b) Expand the square: $\chi^2 = \left[\sum y_i^2 - 2A\sum y_i g_i + A^2 \sum g_i^2\right]/u^2$. At $A = \hat A$ the last two terms add up to $-(\sum y_i g_i)^2/\sum g_i^2$. (c) The second term is a square divided by a positive sum, so the profile never rises above 2455.2. It is large only when $g_i$ follows the readings. A wave of the wrong frequency is in step for a while and then out of step, and the two parts of $\sum y_i g_i$ almost cancel. At 3.469 Hz the term is $2455.2 - 2419.2 = 36$, and at 4.183 Hz it is 51. At the true frequency it is $2455.2 - 64.1 = 2391$. The dips far from 2 Hz are only the places where the cancellation is a little less complete.
+:::
+
+::: answer exr:nlf-sign-count
+(a) 2 Hz and 2.67 Hz. (b) From the noise: near 3 s the wave has fallen to $e^{-3} = 0.05$, the size of $u$. (c) Both lie below 3.1 Hz, in the valley of the true minimum.
+:::
+
+::: solution exr:nlf-sign-count
+(a) $8/(2 \times 2) = 2$ Hz, and $16/(2 \times 3) = 2.67$ Hz. (b) The wave $e^{-t}\cos(4\pi t)$ has the size $e^{-2.5} = 0.08$ at 2.5 s and $e^{-3} = 0.05$ at 3 s, no larger than the scatter of a reading. There the sign of a reading is set as much by the noise as by the wave. The extra changes come at 2.5 to 2.6 s and 2.85 to 2.95 s. The count of the first 2 s, where the wave stands well above the noise, is the better one. (c) Starts with $f \le 3.1$ Hz reach the true minimum, so both do. The rough count still works, because the valley of the true minimum is wide.
+:::
+
+::: answer exr:nlf-mgh09-pole
+(a) A zero at $x = 0.4148$ and a pole at $x = 0.4343$. (b) 0.0764, $-0.41$ and 0.1607. (c) Drawing the curve on a fine grid, or fitting from a second start.
+:::
+
+::: solution exr:nlf-mgh09-pole
+(a) The numerator $x(x + b_2)$ is zero at $x = -b_2 = 0.4148$. The denominator $x^2 - 0.0245x - 0.1780$ is zero at $x = [0.0245 + \sqrt{0.0245^2 + 4 \times 0.1780}\,]/2 = 0.4343$. (b) At 0.25 the false curve gives 0.0764, against the reading 0.0844 and the certified 0.0928. At 0.5 it gives 0.1607, against 0.1600 and 0.1489. At both readings it is as close as the certified curve, or closer. At 0.43, between them, it gives $-0.41$, a negative value where every reading is positive. (c) The fine grid of rule 4 shows the pole at once. Rule 2 also works: LM from the same start reaches the certified answer with a smaller sum of squares. Rule 3 does not help, since the readings carry no uncertainties.
+:::
+
+## Certified answers
+
+::: answer exr:nlf-misra-start
+(a) $b_1 b_2 \approx 0.13$. (b) $b_2 \approx 5.2 \times 10^{-4}$, close to the second start. (c) A start from the readings lies near the answer and saves most of the steps.
+:::
+
+::: solution exr:nlf-misra-start
+(a) $b_1 b_2 \approx 10.07/77.6 = 0.130$. (b) $b_2 = 0.130/250 = 5.2 \times 10^{-4}$. The second start of NIST is $(250, 5 \times 10^{-4})$, nearly the same point. (c) The first start has $b_1 b_2 = 0.05$, so its curve rises far too slowly, and LM spends 37 steps finding the valley along which $b_1 b_2$ is right. A start built from two readings and a rough level is already in that valley. It also keeps the fit away from false minima, if the model has any.
+:::
+
+::: answer exr:nlf-half-digits
+(a) $\sigma_1 = 26.6$. (b) About $9 \times 10^{-8}$, so 9.4 digits. (c) LM, which compares sums, gets 9.6; Gauss-Newton finds the zero of the gradient, which changes linearly, and reaches 11.
+:::
+
+::: hint exr:nlf-half-digits
+In (b), set $(b_1 - \hat b_1)^2/\sigma_1^2 = 10^{-16} S_\mathrm{min}$ and solve for $b_1 - \hat b_1$.
+:::
+
+::: solution exr:nlf-half-digits
+(a) The scaled deviation is $s$ times the unscaled one, so $\sigma_1 = 2.707/0.1019 = 26.57$. (b) $S$ changes visibly when $(b_1 - \hat b_1)^2/\sigma_1^2 > 10^{-16} \times 0.12455$, that is when $|b_1 - \hat b_1| > 26.57 \times \sqrt{1.2455 \times 10^{-17}} = 26.57 \times 3.53 \times 10^{-9} = 9.4 \times 10^{-8}$. Relative to 238.94 that is $3.9 \times 10^{-10}$, or 9.4 digits. (c) LM decides by comparing sums of squares, and its 9.6 digits lie at this limit. Gauss-Newton never compares sums. Its step comes from $\mathsf{J}^\mathsf{T}\mathbf{r}$, which is proportional to the slope of $S$, and the slope crosses zero linearly. So the step can place the minimum to nearly the precision of the arithmetic, as F5 found for Newton's method on the slope of a potential (@sec:rts-minima).
+:::
+
+## Lab: the ring of a glass
+
+::: answer exr:nlf-glass-q
+(a) $Q = 64.25 \pm 0.55$. (b) $\tau = 26.09 \pm 0.22$ ms. (c) Both about 1.9 standard uncertainties.
+:::
+
+::: solution exr:nlf-glass-q
+(a) $Q = 783.85/12.20 = 64.25$. With no correlation, $u(Q)/Q = \sqrt{(0.049/783.85)^2 + (0.105/12.20)^2} = \sqrt{3.9 \times 10^{-9} + 7.41 \times 10^{-5}} = 0.0086$. So $u(Q) = 0.55$, nearly all from the width. (b) $\tau = 1/(\pi \times 12.20) = 26.09$ ms, and $u(\tau)/\tau = u(\Gamma)/\Gamma = 0.0086$, so $u(\tau) = 0.22$ ms. (c) $(65.3 - 64.25)/0.55 = 1.9$ and $(26.5 - 26.09)/0.22 = 1.9$. Both come from the width, which lies 1.9 standard uncertainties above 12.0 Hz. A deviation of that size turns up in about one fit in 17.
+:::
+
+::: answer exr:nlf-block
+(a) 6.25 s, or 300 000 samples. (b) By $e^{-15.7} = 1.5 \times 10^{-7}$; the noise of the room fills most of the block. (c) In time, every sample of the ring counts, and the fit stops where the ring meets the noise.
+:::
+
+::: solution exr:nlf-block
+(a) Five bins within 0.80 Hz need bins 0.16 Hz apart, so the block lasts $1/0.16 = 6.25$ s, and $N = 6.25 \times 48\,000 = 300\,000$ samples. (b) $e^{-6.25/0.398} = e^{-15.7} = 1.5 \times 10^{-7}$. After about 2 s the ring has fallen to $e^{-5}$ of its start, and the rest of the block holds only the noise of the room. That noise spreads over every bin and buries the wings of the peak. (c) In time, the ring is a decay of known form that a fit follows from the tap until it reaches the noise, about a second later. The decay time comes out directly, as in the lab of F2 (@lab:gof-ringing-glass). The spectrum needs the whole ring inside one block, and much more noise along with it.
+:::
+
+::: answer exr:nlf-exact-line
+(a) $D \approx f_0^2 [4(f - f_0)^2 + \Gamma^2]$, which gives @eq:nlf-line. (b) 0.023 Hz below $f_0$. (c) No; the rest comes from the lopsided wings.
+:::
+
+::: hint exr:nlf-exact-line
+In (b), $D$ depends on $f$ only through $f^2$. Set the derivative of $D$ with respect to $f^2$ to zero.
+:::
+
+::: solution exr:nlf-exact-line
+(a) Near $f_0$, $f_0^2 + \Gamma^2/4 - f^2 \approx 2f_0(f_0 - f)$, since $\Gamma^2/4$ is small next to $f_0^2$. Then $D \approx 4f_0^2(f - f_0)^2 + \Gamma^2 f_0^2$, and
+$$ a(f) \approx \frac{a_0\Gamma f_0}{f_0\sqrt{4(f - f_0)^2 + \Gamma^2}} = \frac{a_0}{\sqrt{1 + [2(f - f_0)/\Gamma]^2}} . $$
+(b) With $z = f^2$, $dD/dz = -2(f_0^2 + \Gamma^2/4 - z) + \Gamma^2$, which is zero at $z = f_0^2 - \Gamma^2/4$. The top lies at $\sqrt{784^2 - 36} = 784 - 36/1568 = 783.977$ Hz, 0.023 Hz below $f_0$. (c) No. The top accounts for less than a third of the 0.08 Hz. The rest comes from the wings. $D$ is smaller at $f_0 - \Delta$ than at $f_0 + \Delta$, so the exact form lies higher in the wing below the peak. A symmetric line fitted over the window of 120 Hz moves its centre down to follow that wing.
 :::

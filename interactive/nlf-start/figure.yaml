@@ -1,6 +1,6 @@
 # F6, chapter 3, fig:nlf-start (sec:nlf-traps). The map of the chi-square of the damped sine A exp(-t) cos(2 pi f t)
 # over A and f, for the 61 simulated readings of the section (A = 1, f = 2 Hz, u = 0.05), and the path of LM from
-# the start that the reader sets. LM goes downhill from where it starts: from f below 3.18 Hz it reaches the true
+# the start that the sliders set. LM goes downhill from where it starts: from f below 3.18 Hz it reaches the true
 # minimum, A = 1.040, f = 2.007 Hz, chi2 = 64.1; from 3.2 to 3.8 Hz the false minimum at f = 3.469 Hz,
 # chi2 = 2419.2; from 3.85 Hz up the one at f = 4.183 Hz, chi2 = 2403.9. The start of the sliders is the still
 # figs/F6/f6-03-start.py, and the ends and steps are those of TestRingStarts and TestRingMap in examples/F6/nlfit.

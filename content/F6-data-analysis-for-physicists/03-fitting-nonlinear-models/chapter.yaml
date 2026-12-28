@@ -2,6 +2,9 @@ title: Fitting nonlinear models
 budget: 26
 concepts: [nonlinear-fit, levenberg-marquardt-method, curvature-covariance]
 figures: [f6-03-opening, f6-03-models, f6-03-slices, f6-03-log-trick, f6-03-gn-line, f6-03-gn-map, f6-03-lm-lambda,
-  f6-03-lorentz, f6-03-ellipse, f6-03-residuals]
-data: [nist-strd-nonlinear]
-sources: [nist-strd-nonlinear, stigler1986, levenberg1944, marquardt1963, press2007, cowan1998, hughes2010]
+  f6-03-lorentz, f6-03-ellipse, f6-03-residuals, f6-03-trap, f6-03-start, f6-03-mgh09, f6-03-nist-digits,
+  f6-03-misra, f6-03-lab-spectrum]
+sims: [nlf-start]
+data: [nist-strd-nonlinear, phone-resonance]
+sources: [nist-strd-nonlinear, stigler1986, levenberg1944, marquardt1963, press2007, cowan1998, hughes2010,
+  more1981, staacks2018]

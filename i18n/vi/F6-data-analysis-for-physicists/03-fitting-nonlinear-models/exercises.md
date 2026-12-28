@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/exercises.md
-source_hash: "5cabf49d"
+source_hash: "f077c9d7"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -62,4 +62,44 @@ Một người khớp Eckerle4 với độ bất định $u = 0.001$ cho mọi s
 
 ::: exercise exr:nlf-runs {level=3 kind=computation}
 Trong 35 phần dư của Eckerle4, 28 phần dư dương và 7 âm, và chúng tạo thành 7 chuỗi. (a) Tìm số chuỗi kì vọng theo @eq:gof-runs. (b) Với các dấu theo thứ tự ngẫu nhiên, phương sai của số chuỗi là $2n_+n_-(2n_+n_- - n)/[n^2(n-1)]$, với $n = n_+ + n_-$. Số chuỗi nằm dưới giá trị kì vọng bao nhiêu độ lệch chuẩn? (c) Mười bốn phần dư đầu, từ 400 đến 444 nm, đều dương. Điều đó nói gì về hình dạng của vạch so với một vạch Gauss?
+:::
+
+## Cực tiểu địa phương và thung lũng phẳng
+
+::: exercise exr:nlf-profile {level=2 kind=derivation}
+Giữ cố định $f$ trong hàm sin tắt dần của @eq:nlf-ring và viết $g_i = e^{-t_i}\cos(2\pi f t_i)$, để mô hình là $A g_i$. Mọi số đọc có cùng $u$. (a) Chứng tỏ rằng $A$ tốt nhất là $\hat A(f) = \sum_i y_i g_i / \sum_i g_i^2$. (b) Chứng tỏ rằng profile là
+$$ \chi^2(f) = \frac{1}{u^2} \left[ \sum_i y_i^2 - \frac{\left( \sum_i y_i g_i \right)^2}{\sum_i g_i^2} \right] . $$
+(c) Số hạng đầu là $\chi^2$ khi $A = 0$, bằng 2455,2 với tiếng ngân mô phỏng. Giải thích vì sao ở xa 2 Hz, profile luôn nằm thấp hơn giá trị đó một chút. Vì sao các chỗ trũng của nó ở đó không thể xuống thấp hơn nhiều?
+:::
+
+::: exercise exr:nlf-sign-count {level=1 kind=computation}
+Các số đọc của tiếng ngân mô phỏng đổi dấu 8 lần trong 2 s đầu, và 16 lần trong cả 3 s. (a) Mỗi số đếm cho tần số nào, nếu một hàm cosin tần số $f$ đổi dấu $2f$ lần mỗi giây? (b) Sóng thật đổi dấu 12 lần trong 3 s. Bốn lần đổi dấu dư đến từ đâu? Hãy so $e^{-t}$ với $u = 0.05$ gần $t = 3$ s. (c) Mỗi ước lượng dẫn LM vào thung lũng nào của @sec:nlf-traps?
+:::
+
+::: exercise exr:nlf-mgh09-pole {level=2 kind=computation}
+Cực tiểu giả của MGH09 là $\mathbf{b} = (0.2254, -0.4148, -0.0245, -0.1780)$, và các số đọc ở $x = 0.25$ và 0,5 là 0,0844 và 0,1600. (a) Tìm chỗ đường cong của @eq:nlf-mgh09 bằng không và chỗ nó có cực, với $x > 0$. (b) Tính đường cong giả ở $x = 0.25$, 0,43 và 0,5. So sánh với các số đọc và với đường cong được chứng nhận, đường này cho 0,0928 và 0,1489 ở 0,25 và 0,5. (c) Quy tắc nào của @sec:nlf-traps lẽ ra đã bắt được phép khớp này?
+:::
+
+## Đáp số được chứng nhận
+
+::: exercise exr:nlf-misra-start {level=1 kind=context}
+Hãy chọn một điểm xuất phát cho Misra1a từ các số đọc, như trong @ex:nlf-misra. (a) Số đọc đầu tiên là $y = 10.07$ ở $x = 77.6$. Dùng $1 - e^{-b_2 x} \approx b_2 x$ để ước lượng $b_1 b_2$. (b) Các số đọc vẫn còn tăng ở $x = 760$, nơi $y = 81.78$. Lấy $b_1 = 250$ và tìm $b_2$ từ (a). So sánh với điểm xuất phát thứ hai của NIST, $(250, 5 \times 10^{-4})$. (c) LM cần 5 bước từ điểm xuất phát thứ hai và 37 bước từ điểm thứ nhất. Điều đó nói gì về một điểm xuất phát lấy từ các số đọc?
+:::
+
+::: exercise exr:nlf-half-digits {level=3 kind=derivation}
+Gần cực tiểu, tổng bình phương của Misra1a, với $b_2$ tốt nhất cho từng $b_1$, là $S(b_1) = S_\mathrm{min} + (b_1 - \hat b_1)^2/\sigma_1^2$, trong đó $\sigma_1$ là độ lệch chuẩn của $b_1$ khi $u = 1$. Ở đây $S_\mathrm{min} = 0.12455$. (a) Độ lệch chuẩn được chứng nhận của $b_1$, bằng 2,707, đã được nhân với $s = 0.1019$. Tìm $\sigma_1$. (b) Máy tính làm tròn $S$ tới khoảng $10^{-16}$ độ lớn của nó. $b_1$ có thể dời bao xa trước khi $S$ thay đổi nhiều hơn mức đó? Như vậy là bao nhiêu chữ số của $b_1 = 238.94$? (c) So sánh với 9,6 chữ số của LM, và giải thích vì sao Gauss-Newton, phương pháp giải $\mathsf{J}^\mathsf{T}\mathsf{J}\,\delta = \mathsf{J}^\mathsf{T}\mathbf{r}$ mà không so sánh các tổng, có thể làm tốt hơn.
+:::
+
+## Thí nghiệm: tiếng ngân của một chiếc ly
+
+::: exercise exr:nlf-glass-q {level=1 kind=computation}
+Phép khớp chiếc ly cầm ở bầu cho $f_0 = 783.85 \pm 0.049$ Hz và $\Gamma = 12.20 \pm 0.105$ Hz, với hệ số tương quan gần 0. (a) Tìm $Q$ và $u(Q)$ bằng @eq:cov-law. (b) Tìm $\tau = 1/(\pi\Gamma)$ và $u(\tau)$. (c) Mô phỏng đã dùng $Q = 65.3$ và $\tau = 26.5$ ms. Các giá trị đã khớp cách đó bao nhiêu độ bất định chuẩn?
+:::
+
+::: exercise exr:nlf-block {level=2 kind=context}
+Một điện thoại lấy một khối $N$ mẫu ở 48 000 mẫu mỗi giây. Khối kéo dài $N/48\,000$ s, và các ô của nó cách nhau $48\,000/N$ Hz. (a) Chiếc ly cầm ở chân có $\Gamma = 0.80$ Hz. Khối phải dài bao lâu để có năm ô nằm trong $\Gamma$, và như vậy là bao nhiêu mẫu? (b) Tiếng ngân của chiếc ly đó có $\tau = 0.398$ s. Ở cuối một khối như vậy, biên độ của nó đã giảm bao nhiêu lần, và cái gì lấp đầy phần lớn khối? (c) Giải thích vì sao khớp tiếng ngân theo thời gian hợp với chiếc ly này hơn khớp phổ của nó.
+:::
+
+::: exercise exr:nlf-exact-line {level=3 kind=derivation}
+Phổ của cả tiếng ngân là $a(f) = a_0\Gamma f_0/\sqrt{D}$ với $D = (f_0^2 + \Gamma^2/4 - f^2)^2 + \Gamma^2 f^2$ (@sec:nlf-resonance-lab). (a) Với $f$ gần $f_0$ và $\Gamma \ll f_0$, viết $f_0^2 - f^2 \approx 2f_0(f_0 - f)$ và $\Gamma^2 f^2 \approx \Gamma^2 f_0^2$. Chứng tỏ rằng $a(f)$ trở thành @eq:nlf-line. (b) Chứng tỏ rằng đỉnh của dạng chính xác nằm ở $f = \sqrt{f_0^2 - \Gamma^2/4}$. Với chiếc ly cầm ở bầu, $f_0 = 784$ Hz và $\Gamma = 12$ Hz, điểm đó thấp hơn $f_0$ bao nhiêu? (c) Phép khớp @eq:nlf-line với phổ không nhiễu đặt tâm thấp đi 0,08 Hz. Độ dời của đỉnh có đủ để giải thích điều đó không?
 :::

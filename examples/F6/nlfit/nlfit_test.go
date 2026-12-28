@@ -443,6 +443,11 @@ func TestRingMap(t *testing.T) {
 	}
 	near(t, "u(A)", math.Sqrt(V[0][0]), 0.0213, 0.00005)
 	near(t, "u(f)", math.Sqrt(V[1][1]), 0.0050, 0.00005)
+	Vb, err := Covariance(Ring, d, LM(Ring, d, []float64{0.5, 3.5}).P, false)
+	if err != nil {
+		t.Fatal(err)
+	}
+	near(t, "false u(f)", math.Sqrt(Vb[1][1]), 0.0406, 0.00005)
 	for _, A := range []float64{0.1, 0.5, 1, 1.5} {
 		for k := 0; k <= 40; k++ {
 			f := 0.5 + 0.1*float64(k)

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/solutions.md
-source_hash: "9f56a863"
+source_hash: "e3ae4a05"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -31,6 +31,24 @@ reviewed_by: ""
 1. $\mathsf{H} = \tfrac{1}{2} \times 800 = 400$, nên $u(\theta) = 1/\sqrt{400} = 0.05$.
 2. $u^2(a + b) = 0.01 + 0.04 + 2(-0.5)(0.1)(0.2) = 0.03$, nên $u(a + b) = 0.17$.
 3. Không. $\chi^2/\nu = 1.1$, và với $\nu = 40$ nó tản mát $\sqrt{2/40} = 0.22$ quanh 1. Các độ bất định đã biết, và giá trị này phù hợp với chúng.
+:::
+
+::: answer chk:nlf-traps
+1. $\chi^2/\nu = 22.5$, nên có lẽ phép khớp đang ở một cực tiểu giả, hoặc mô hình sai. Vẽ đường cong lên trên các số đọc, và khớp lại từ nhiều điểm xuất phát, trong đó có một điểm lấy từ số lần đổi dấu.
+2. Một hàm cosin tần số $f$ đổi dấu $2f$ lần mỗi giây, nên $f \approx 20/(2 \times 4) = 2.5$ Hz.
+3. Các số đọc không mang độ bất định, nên không có $\nu$ để so với tổng bình phương. Một tổng lớn hơn 38% trông như mọi phép khớp khác.
+:::
+
+::: answer chk:nlf-nist
+1. $|v - c|/|c| = 0.00002918/238.94 = 1.22 \times 10^{-7}$, nên được 6,9 chữ số.
+2. Ở đáy thung lũng, tổng bình phương thay đổi theo bình phương của độ thay đổi tham số. Sai số $10^{-7}$ ở một tham số chỉ dời tổng đi khoảng $10^{-14}$ lần chính nó.
+3. Nói chung là không. Nó được nhiều chữ số hơn khi hội tụ, vì nó đi bước nhỏ cuối cùng. Nhưng nó thất bại từ ba trong sáu điểm xuất phát, và hội tụ về một cực tiểu giả mà không cảnh báo.
+:::
+
+::: answer chk:nlf-glass
+1. $Q = 880/8 = 110$ và $\tau = 1/(8\pi) = 39.8$ ms.
+2. Các ô cách nhau $48\,000/8192 = 5.86$ Hz, nên độ rộng 8 Hz trải chưa tới hai ô. Phép khớp sẽ dựa trên hai hay ba ô và không xác định tốt được độ rộng.
+3. Biên độ của điện thoại không kèm độ bất định, nên độ tản quanh đường khớp là ước lượng duy nhất cho nó. Đường cộng hưởng mô phỏng thì có $u = 0.02$ đã biết.
 :::
 
 ## Những mô hình không phải đường thẳng
@@ -169,4 +187,84 @@ Chia phương trình cho $\lambda$: $(\mathsf{D} + \mathsf{A}/\lambda)\delta = \
 
 ::: solution exr:nlf-runs
 (a) $\langle R \rangle = 1 + 2 \cdot 28 \cdot 7/35 = 1 + 11.2 = 12.2$. (b) $2n_+n_- = 392$, nên phương sai là $392 \times 357/(1225 \times 34) = 139\,944/41\,650 = 3.36$. Độ lệch chuẩn là 1,83, và $(7 - 12.2)/1.83 = -2.84$. Với dấu ngẫu nhiên, ít chuỗi đến vậy là hiếm. (c) Các số đọc từ 400 đến 444 nm đều nằm trên đường khớp, ở cánh phía bước sóng ngắn. @fig:nlf-residuals cho thấy điều tương tự ở cánh phía bước sóng dài, trong khi phần giữa dao động quanh đường khớp. Một vạch Gauss giảm nhanh hơn các số đọc. Kính lọc cho qua một vạch có cánh rộng hơn vạch Gauss.
+:::
+
+## Cực tiểu địa phương và thung lũng phẳng
+
+::: answer exr:nlf-profile
+(a) và (b) suy ra từ $\partial\chi^2/\partial A = 0$. (c) Số hạng thứ hai không bao giờ âm. Nó nhỏ ở bất cứ đâu sóng lệch nhịp với các số đọc: 36 ở 3,469 Hz và 51 ở 4,183 Hz, so với 2391 ở 2,007 Hz.
+:::
+
+::: solution exr:nlf-profile
+(a) $\chi^2 = \sum_i (y_i - A g_i)^2/u^2$. Đạo hàm của nó theo $A$ là $-2\sum_i (y_i - A g_i) g_i/u^2$, bằng không tại $\hat A = \sum_i y_i g_i/\sum_i g_i^2$. (b) Khai triển bình phương: $\chi^2 = \left[\sum y_i^2 - 2A\sum y_i g_i + A^2 \sum g_i^2\right]/u^2$. Tại $A = \hat A$, hai số hạng cuối cộng lại thành $-(\sum y_i g_i)^2/\sum g_i^2$. (c) Số hạng thứ hai là một bình phương chia cho một tổng dương, nên profile không bao giờ vượt quá 2455,2. Nó chỉ lớn khi $g_i$ bám theo các số đọc. Một sóng sai tần số cùng nhịp được một lúc rồi lệch nhịp, và hai phần của $\sum y_i g_i$ gần như triệt tiêu nhau. Ở 3,469 Hz số hạng này là $2455.2 - 2419.2 = 36$, và ở 4,183 Hz là 51. Ở tần số thật, nó là $2455.2 - 64.1 = 2391$. Các chỗ trũng xa 2 Hz chỉ là những nơi sự triệt tiêu kém trọn vẹn hơn một chút.
+:::
+
+::: answer exr:nlf-sign-count
+(a) 2 Hz và 2,67 Hz. (b) Từ nhiễu: gần 3 s, sóng đã giảm còn $e^{-3} = 0.05$, bằng cỡ $u$. (c) Cả hai đều dưới 3,1 Hz, trong thung lũng của cực tiểu thật.
+:::
+
+::: solution exr:nlf-sign-count
+(a) $8/(2 \times 2) = 2$ Hz, và $16/(2 \times 3) = 2.67$ Hz. (b) Sóng $e^{-t}\cos(4\pi t)$ có độ lớn $e^{-2.5} = 0.08$ ở 2,5 s và $e^{-3} = 0.05$ ở 3 s, không lớn hơn độ tản của một số đọc. Ở đó dấu của một số đọc do nhiễu quyết định ngang với sóng. Các lần đổi dấu dư rơi vào khoảng 2,5 đến 2,6 s và 2,85 đến 2,95 s. Số đếm trong 2 s đầu, khi sóng còn nổi hẳn trên nhiễu, là số đếm tốt hơn. (c) Các điểm xuất phát có $f \le 3.1$ Hz đều tới cực tiểu thật, nên cả hai đều tới. Số đếm thô vẫn dùng được, vì thung lũng của cực tiểu thật rộng.
+:::
+
+::: answer exr:nlf-mgh09-pole
+(a) Một không điểm ở $x = 0.4148$ và một cực ở $x = 0.4343$. (b) 0,0764, $-0.41$ và 0,1607. (c) Vẽ đường cong trên một lưới mịn, hoặc khớp từ một điểm xuất phát thứ hai.
+:::
+
+::: solution exr:nlf-mgh09-pole
+(a) Tử số $x(x + b_2)$ bằng không tại $x = -b_2 = 0.4148$. Mẫu số $x^2 - 0.0245x - 0.1780$ bằng không tại $x = [0.0245 + \sqrt{0.0245^2 + 4 \times 0.1780}\,]/2 = 0.4343$. (b) Ở 0,25, đường cong giả cho 0,0764, so với số đọc 0,0844 và giá trị được chứng nhận 0,0928. Ở 0,5, nó cho 0,1607, so với 0,1600 và 0,1489. Tại cả hai số đọc, nó gần bằng hoặc gần hơn đường cong được chứng nhận. Ở 0,43, giữa hai số đọc, nó cho $-0.41$, một giá trị âm ở nơi mọi số đọc đều dương. (c) Lưới mịn của quy tắc 4 cho thấy cực ngay lập tức. Quy tắc 2 cũng dùng được: LM từ cùng điểm xuất phát tới đáp số được chứng nhận với tổng bình phương nhỏ hơn. Quy tắc 3 không giúp được, vì các số đọc không mang độ bất định.
+:::
+
+## Đáp số được chứng nhận
+
+::: answer exr:nlf-misra-start
+(a) $b_1 b_2 \approx 0.13$. (b) $b_2 \approx 5.2 \times 10^{-4}$, gần điểm xuất phát thứ hai. (c) Một điểm xuất phát lấy từ các số đọc nằm gần đáp số và tiết kiệm phần lớn số bước.
+:::
+
+::: solution exr:nlf-misra-start
+(a) $b_1 b_2 \approx 10.07/77.6 = 0.130$. (b) $b_2 = 0.130/250 = 5.2 \times 10^{-4}$. Điểm xuất phát thứ hai của NIST là $(250, 5 \times 10^{-4})$, gần như cùng một điểm. (c) Điểm xuất phát thứ nhất có $b_1 b_2 = 0.05$, nên đường cong của nó tăng quá chậm, và LM mất 37 bước để tìm ra thung lũng mà dọc theo đó $b_1 b_2$ đúng. Một điểm xuất phát dựng từ hai số đọc và một mức ước chừng đã nằm sẵn trong thung lũng đó. Nó cũng giữ phép khớp tránh xa các cực tiểu giả, nếu mô hình có.
+:::
+
+::: answer exr:nlf-half-digits
+(a) $\sigma_1 = 26.6$. (b) Khoảng $9 \times 10^{-8}$, tức 9,4 chữ số. (c) LM, phương pháp so sánh các tổng, được 9,6; Gauss-Newton tìm không điểm của gradient, đại lượng thay đổi tuyến tính, và đạt 11.
+:::
+
+::: hint exr:nlf-half-digits
+Ở (b), đặt $(b_1 - \hat b_1)^2/\sigma_1^2 = 10^{-16} S_\mathrm{min}$ và giải ra $b_1 - \hat b_1$.
+:::
+
+::: solution exr:nlf-half-digits
+(a) Độ lệch đã nhân hệ số bằng $s$ nhân độ lệch chưa nhân, nên $\sigma_1 = 2.707/0.1019 = 26.57$. (b) $S$ thay đổi thấy được khi $(b_1 - \hat b_1)^2/\sigma_1^2 > 10^{-16} \times 0.12455$, tức là khi $|b_1 - \hat b_1| > 26.57 \times \sqrt{1.2455 \times 10^{-17}} = 26.57 \times 3.53 \times 10^{-9} = 9.4 \times 10^{-8}$. So với 238,94, đó là $3.9 \times 10^{-10}$, tức 9,4 chữ số. (c) LM quyết định bằng cách so sánh các tổng bình phương, và 9,6 chữ số của nó nằm ở giới hạn này. Gauss-Newton không bao giờ so sánh các tổng. Bước của nó đến từ $\mathsf{J}^\mathsf{T}\mathbf{r}$, đại lượng tỉ lệ với độ dốc của $S$, và độ dốc đi qua không một cách tuyến tính. Vậy bước đó có thể định vị cực tiểu gần tới độ chính xác của phép tính, như F5 đã thấy với phương pháp Newton trên độ dốc của một thế năng (@sec:rts-minima).
+:::
+
+## Thí nghiệm: tiếng ngân của một chiếc ly
+
+::: answer exr:nlf-glass-q
+(a) $Q = 64.25 \pm 0.55$. (b) $\tau = 26.09 \pm 0.22$ ms. (c) Cả hai đều cách khoảng 1,9 độ bất định chuẩn.
+:::
+
+::: solution exr:nlf-glass-q
+(a) $Q = 783.85/12.20 = 64.25$. Khi không có tương quan, $u(Q)/Q = \sqrt{(0.049/783.85)^2 + (0.105/12.20)^2} = \sqrt{3.9 \times 10^{-9} + 7.41 \times 10^{-5}} = 0.0086$. Vậy $u(Q) = 0.55$, gần như hoàn toàn do độ rộng. (b) $\tau = 1/(\pi \times 12.20) = 26.09$ ms, và $u(\tau)/\tau = u(\Gamma)/\Gamma = 0.0086$, nên $u(\tau) = 0.22$ ms. (c) $(65.3 - 64.25)/0.55 = 1.9$ và $(26.5 - 26.09)/0.22 = 1.9$. Cả hai đều do độ rộng, giá trị nằm trên 12,0 Hz 1,9 độ bất định chuẩn. Một độ lệch cỡ đó xuất hiện ở khoảng một trong 17 phép khớp.
+:::
+
+::: answer exr:nlf-block
+(a) 6,25 s, tức 300 000 mẫu. (b) Giảm còn $e^{-15.7} = 1.5 \times 10^{-7}$ lần; tiếng ồn của căn phòng lấp đầy phần lớn khối. (c) Theo thời gian, mỗi mẫu của tiếng ngân đều có ích, và phép khớp dừng ở nơi tiếng ngân chạm mức nhiễu.
+:::
+
+::: solution exr:nlf-block
+(a) Năm ô trong 0,80 Hz cần các ô cách nhau 0,16 Hz, nên khối kéo dài $1/0.16 = 6.25$ s, và $N = 6.25 \times 48\,000 = 300\,000$ mẫu. (b) $e^{-6.25/0.398} = e^{-15.7} = 1.5 \times 10^{-7}$. Sau khoảng 2 s, tiếng ngân đã giảm còn $e^{-5}$ lần lúc đầu, và phần còn lại của khối chỉ chứa tiếng ồn của căn phòng. Tiếng ồn đó trải ra mọi ô và vùi lấp hai cánh của đỉnh. (c) Theo thời gian, tiếng ngân là một sự tắt dần có dạng đã biết, mà phép khớp bám theo từ lúc gõ cho tới khi nó chạm mức nhiễu, khoảng một giây sau. Thời gian tắt hiện ra trực tiếp, như trong thí nghiệm của F2 (@lab:gof-ringing-glass). Phổ thì cần cả tiếng ngân nằm trong một khối, kéo theo nhiều nhiễu hơn hẳn.
+:::
+
+::: answer exr:nlf-exact-line
+(a) $D \approx f_0^2 [4(f - f_0)^2 + \Gamma^2]$, từ đó ra @eq:nlf-line. (b) Thấp hơn $f_0$ 0,023 Hz. (c) Không; phần còn lại đến từ hai cánh lệch nhau.
+:::
+
+::: hint exr:nlf-exact-line
+Ở (b), $D$ chỉ phụ thuộc $f$ qua $f^2$. Đặt đạo hàm của $D$ theo $f^2$ bằng không.
+:::
+
+::: solution exr:nlf-exact-line
+(a) Gần $f_0$, $f_0^2 + \Gamma^2/4 - f^2 \approx 2f_0(f_0 - f)$, vì $\Gamma^2/4$ nhỏ so với $f_0^2$. Khi đó $D \approx 4f_0^2(f - f_0)^2 + \Gamma^2 f_0^2$, và
+$$ a(f) \approx \frac{a_0\Gamma f_0}{f_0\sqrt{4(f - f_0)^2 + \Gamma^2}} = \frac{a_0}{\sqrt{1 + [2(f - f_0)/\Gamma]^2}} . $$
+(b) Với $z = f^2$, $dD/dz = -2(f_0^2 + \Gamma^2/4 - z) + \Gamma^2$, bằng không tại $z = f_0^2 - \Gamma^2/4$. Đỉnh nằm ở $\sqrt{784^2 - 36} = 784 - 36/1568 = 783.977$ Hz, thấp hơn $f_0$ 0,023 Hz. (c) Không. Đỉnh chỉ giải thích chưa tới một phần ba của 0,08 Hz. Phần còn lại đến từ hai cánh. $D$ nhỏ hơn ở $f_0 - \Delta$ so với ở $f_0 + \Delta$, nên dạng chính xác nằm cao hơn ở cánh dưới đỉnh. Một vạch đối xứng khớp trên cửa sổ 120 Hz dời tâm xuống để bám theo cánh đó.
 :::

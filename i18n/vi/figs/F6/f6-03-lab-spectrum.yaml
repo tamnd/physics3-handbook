@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-03-lab-spectrum.py in Vietnamese.
+'(a)~held glass': '(a)~ly cầm ở bầu'
+'(b)~residuals': '(b)~phần dư'
+'(c)~free glass': '(c)~ly để tự do'
+'Three graphs of simulated spectra. (a) Against frequency from 690 to 880 Hz, dots rise from about 3 to a rounded peak of 23 near 784 Hz and fall again; a solid curve passes through the dots between 725 and 845 Hz. (b) The residuals of that fit, between -3 and 3, against frequency from 725 to 845 Hz, scatter on both sides of zero without a pattern. (c) Against frequency from 760 to 820 Hz, dots joined by thin lines stay below 20 except for one sharp spike: a bin at 98 and the next at 162, near 790 Hz.': 'B'
