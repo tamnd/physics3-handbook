@@ -1761,3 +1761,41 @@
     vi: định lí Noether
   home: M3/04-symmetry-and-conservation/05-noe-theorem
   prerequisites: [generalized-momentum, cyclic-coordinate, energy-function]
+- id: apsidal-angle
+  term:
+    en: apsidal angle
+    vi: góc cận viễn
+  home: M3/05-central-forces-and-scattering/03-orb-orbit-equation
+  prerequisites: [central-force, effective-potential, turning-point]
+- id: bertrands-theorem
+  term:
+    en: Bertrand's theorem
+    vi: định lí Bertrand
+  home: M3/05-central-forces-and-scattering/03-orb-orbit-equation
+  prerequisites: [apsidal-angle, keplers-laws]
+- id: classical-cross-section
+  term:
+    en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+  forms:
+    en: [classical cross sections]
+  home: M3/05-central-forces-and-scattering/06-orb-cross-section
+  prerequisites: [impact-parameter, scattering-angle]
+- id: mass-matrix
+  term:
+    en: mass matrix
+    vi: ma trận khối lượng
+  home: M3/06-small-oscillations/01-sml-linearize
+  prerequisites: [generalized-coordinates, stiffness-matrix]
+- id: small-oscillation-approximation
+  term:
+    en: small-oscillation approximation
+    vi: gần đúng dao động nhỏ
+  home: M3/06-small-oscillations/01-sml-linearize
+  prerequisites: [stable-equilibrium, mass-matrix]
+- id: vibrational-mode-count
+  term:
+    en: vibrational mode count
+    vi: số mode dao động
+  home: M3/06-small-oscillations/04-sml-molecule
+  prerequisites: [zero-mode, normal-mode]

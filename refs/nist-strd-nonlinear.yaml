@@ -1,0 +1,10 @@
+key: nist-strd-nonlinear
+type: web
+authors: [National Institute of Standards and Technology]
+title: "Statistical Reference Datasets, Nonlinear Regression: Eckerle4, Misra1a, Thurber and MGH09"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://www.itl.nist.gov/div898/strd/nls/nls_main.shtml
+accessed: 2026-12-28
+open: true
+note: Test problems for programs of nonlinear least squares, each with its observations, two starting points and the certified parameters, standard deviations and residual sum of squares, computed by NIST in 128-bit arithmetic and printed to 11 significant digits. Eckerle4 holds 35 transmittances of a circular interference filter against the wavelength. The page carries no date; the year is that of reading. A work of the U.S. government. The data set nist-strd-nonlinear of F6 Chapter 3.

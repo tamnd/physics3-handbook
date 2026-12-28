@@ -1,0 +1,10 @@
+# The labels of figs/Q2/q2-05-bars.py in Vietnamese.
+'$-0.1$': '$-0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$0.35$': '$0{,}35$'
+'$0.71$': '$0{,}71$'
+'(a)~for the cells': '(a)~theo các ô'
+'(b)~for the levels': '(b)~theo các mức'
+'Picture a: sixteen bars side by side across a box. They follow a curve that rises steeply from zero at the left wall to a peak of 0.44 near a third of the box, falls through zero at two thirds and stays a little negative up to the right wall. Picture b: a list for the levels 1 to 6. The bars for 1 and 2 are 0.71 high, and all others are zero.': 'Hình a: mười sáu cột đứng cạnh nhau suốt chiều ngang của hộp. Chúng đi theo một đường cong lên rất dốc từ không ở vách trái đến đỉnh 0,44 ở gần một phần ba hộp, xuống qua không ở hai phần ba hộp, rồi hơi âm cho đến vách phải. Hình b: danh sách theo các mức từ 1 đến 6. Các cột của mức 1 và 2 cao 0,71, mọi cột khác bằng không.'

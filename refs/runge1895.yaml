@@ -1,0 +1,12 @@
+key: runge1895
+type: article
+authors: [Carl Runge]
+title: "Ueber die numerische Auflösung von Differentialgleichungen"
+journal: Mathematische Annalen
+volume: 46
+number: 2
+year: 1895
+pages: "167-178"
+doi: 10.1007/BF01446807
+open: false
+note: The first step method that takes a slope inside the step, the midpoint method of order 2. F5 Chapter 6 cites it for the origin of the Runge-Kutta methods.

@@ -33,7 +33,7 @@ Cách lắp đặt của @lab:ckt-battery-thevenin. (a) Mạch điện: cục pi
 
 1. Với mỗi tải, tìm dòng điện $I = V/R$, dùng giá trị $R$ bạn đã đo.
 2. Vẽ $V$ theo $I$ cho loạt thứ nhất. Các điểm có nằm trên một đường thẳng không?
-3. Khớp một đường thẳng bằng phương pháp bình phương tối thiểu. Theo @eq:cur-terminal, tung độ gốc của nó là $\mathcal{E}$ và hệ số góc của nó là $-r$.
+3. Khớp một đường thẳng bằng phương pháp bình phương tối thiểu. Theo @eq:cur-terminal, tung độ gốc của nó là $\mathcal{E}$ và độ dốc của nó là $-r$.
 4. Thang đo của đồng hồ chính xác đến 0,5 %, khoảng $\qty{0.05}{V}$ ở $\qty{9}{V}$, gấp năm lần bước của chữ số cuối. Chứng tỏ rằng một sai số thang của đồng hồ, tức cùng một hệ số cho mọi số chỉ, không làm thay đổi $r$. Gợi ý: với mỗi tải, $r = R(V_\mathrm{oc} - V)/V$.
 5. Khớp loạt thứ hai theo cùng cách, rồi so sánh $\mathcal{E}$ và $r$ trước và sau mười phút.
 

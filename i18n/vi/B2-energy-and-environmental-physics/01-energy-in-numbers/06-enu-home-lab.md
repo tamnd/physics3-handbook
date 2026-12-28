@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện năng của một ngôi nhà trong một ngày"
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/06-enu-home-lab.md
-source_hash: "80557c24"
+source_hash: "05054195"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Mỗi người. Bốn người dùng mỗi người $10{,}6/4 = \qty{2.65}{kW h}
 
 *Mô hình.* Công tơ đếm năng lượng cuối cùng ở ngôi nhà. Ở chỗ điện được làm từ than hay khí, nhiên liệu đứng sau nó lớn gấp khoảng ba lần, theo nút ở @ex:enu-node. Một ngày nóng không phải là cả năm. Vào mùa đông, điều hoà tắt, và điện năng một ngày của ngôi nhà có thể chỉ còn một nửa. Các số đọc theo giờ cũng che đi những đỉnh ngắn: ấm siêu tốc tiêu thụ khoảng $\qty{2}{kW}$ trong ba phút, nhưng giờ của nó chỉ cao hơn mức nền $\qty{0.12}{kW h}$.
 
-*Câu hỏi.* So sánh điện năng mỗi người của nhà bạn với giá trị trung bình $\qty{2.34}{kW h}$ mỗi ngày, và nêu thiết bị giải thích phần lớn mức chênh. Tìm tỉ lệ của tủ lạnh trong một ngày của nhà bạn, và so sánh với bản ghi mẫu. Đọc công tơ hai lần, cách nhau một giờ, vào lúc khuya khi cả nhà đã ngủ và điều hoà đã tắt, rồi tìm mức tải nền của nhà bạn.
+*Câu hỏi.* So sánh điện năng mỗi người của nhà bạn với giá trị trung bình $\qty{2.34}{kW h}$ mỗi ngày, và nêu thiết bị giải thích phần lớn mức chênh. Tìm tỉ lệ của tủ lạnh trong một ngày của nhà bạn, và so sánh với bản ghi mẫu. Vào một đêm không bật điều hoà, đọc công tơ khi cả nhà đi ngủ và đọc lại vào buổi sáng. Chia hiệu cho số giờ giữa hai lần đọc để tìm mức tải nền của nhà bạn, và giải thích vì sao một giờ là quá ngắn.
 :::
 
 Bài thực hành cho hai con số mà phần bài tập sẽ dùng. Ngôi nhà mô hình bốn người dùng $\qty{10.6}{kW h}$ trong một ngày nóng tháng Sáu, tức $\qty{2.65}{kW h}$ mỗi người. Riêng chiếc điều hoà dùng $\qty{5.20}{kW h}$ trong số đó, chỉ trong một đêm.

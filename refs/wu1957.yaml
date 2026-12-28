@@ -1,0 +1,12 @@
+key: wu1957
+type: article
+authors: [C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes, R. P. Hudson]
+title: Experimental Test of Parity Conservation in Beta Decay
+journal: Physical Review
+volume: 105
+number: 4
+year: 1957
+pages: "1413-1415"
+doi: 10.1103/PhysRev.105.1413
+open: false
+note: The experiment at the National Bureau of Standards that lined up the spins of cobalt-60 nuclei in a magnetic field at about 0.01 K and found that the electrons of their beta decay come out mostly opposite to the spins. Its mirror image would send them out along the spins, so the weak interaction tells left from right. F4 Chapter 12 uses it to show why a law may not set a vector equal to a pseudovector.

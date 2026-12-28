@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B2-energy-and-environmental-physics/02-the-earths-energy-balance/notes.md
-source_hash: "6cb23ca2"
+source_hash: "9275c0e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 ## Nguồn và tài liệu đọc thêm
 
 - **Vật lí của cân bằng.** Pierrehumbert trình bày cân bằng năng lượng của Trái Đất và các hành tinh khác, nhiệt độ phát xạ, và bức xạ mặt trời tới theo vĩ độ và theo mùa [@pierrehumbert2010]. Sách cần nhiều toán hơn chương này.
-- **Mặt Trời.** Kopp lưu bản ghi tổng hợp của tổng độ rọi Mặt Trời trên trang của ông, kèm ghi chú về từng bức xạ kế [@kopp2025tsi]. Bài báo của Kopp và Lean giải thích vì sao giá trị này giảm xuống [@kopp2011].
+- **Mặt Trời.** Kopp lưu bản ghi tổng hợp của tổng độ rọi Mặt Trời trên một trang mạng, kèm ghi chú về từng bức xạ kế [@kopp2025tsi]. Bài báo của Kopp và Lean giải thích vì sao giá trị này giảm xuống [@kopp2011].
 - **Bản ghi CERES.** Loeb và các đồng nghiệp mô tả cách CERES biến ánh sáng mà các bức xạ kế của nó đo được thành các thông lượng hằng tháng ở đỉnh khí quyển [@loeb2018]. Kato và các đồng nghiệp mô tả các thông lượng ở bề mặt [@kato2018]. Bộ dữ liệu data/B2/ceres-ebaf của sách này chứa các giá trị trung bình theo vĩ độ và theo năm mà các hình sử dụng.
 - **Mặt Trăng.** Williams và các đồng nghiệp lập bản đồ nhiệt độ của toàn bộ Mặt Trăng từ Diviner [@williams2017moon]. Bộ dữ liệu data/B2/diviner-equator giữ đường cong của xích đạo.
 - **Nhiệt từ lòng đất.** Davies và Davies tập hợp các số đo dòng nhiệt từ lòng đất đi ra trên toàn Trái Đất [@davies2010].

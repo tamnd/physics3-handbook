@@ -48,7 +48,7 @@ Bản ghi CERES cũng cho thấy cân bằng này gần đúng chứ không chí
 
 ## $T_\mathrm{e}$ thay đổi thế nào
 
-Căn bậc bốn làm $T_\mathrm{e}$ đổi chậm. Lấy lôgarit của @eq:ebl-te rồi lấy vi phân. Một thay đổi nhỏ $\Delta F$ của thông lượng hấp thụ $F = (S_0/4)(1-\alpha)$ cho
+Căn bậc bốn làm $T_\mathrm{e}$ đổi chậm. Lấy logarit của @eq:ebl-te rồi lấy vi phân. Một thay đổi nhỏ $\Delta F$ của thông lượng hấp thụ $F = (S_0/4)(1-\alpha)$ cho
 $$ \frac{\Delta T_\mathrm{e}}{T_\mathrm{e}} = \frac{1}{4} \frac{\Delta F}{F} . $$ {#eq:ebl-sensitivity}
 Ánh nắng hấp thụ đổi 1 phần trăm chỉ làm $T_\mathrm{e}$ đổi 0,25 phần trăm.
 

@@ -1,0 +1,12 @@
+key: marquardt1963
+type: article
+authors: [Donald W. Marquardt]
+title: An Algorithm for Least-Squares Estimation of Nonlinear Parameters
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 11
+number: 2
+year: 1963
+pages: 431-441
+doi: 10.1137/0111030
+open: false
+note: Scales the damping by the diagonal of the matrix of the step and changes it by a factor after each trial, the rule that programs of nonlinear least squares have used since. F6 Chapter 3, the Levenberg-Marquardt method.

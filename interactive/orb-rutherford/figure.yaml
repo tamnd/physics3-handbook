@@ -1,0 +1,68 @@
+# M3, chapter 5, fig:orb-coulomb. An alpha particle (4.002602 u) passes a gold nucleus (196.966570 u, Z = 79) at
+# the impact parameter b (section "The angle of a deflection"). In the frame of the centre of mass the energy is
+# E = K M/(M + m) and the force constant k = 2 x 79 x 1.43996448 MeV fm; d = k/E is the distance of the head-on
+# approach, tan(Theta/2) = d/(2b) and r_min = (d/2)(1 + 1/sin(Theta/2)). At K = 7.7 MeV the text gives E = 7.5466
+# MeV and d = 30.148 fm, and b = 15.07 fm gives Theta = 90 degrees. The counter at the right sends a fixed beam of
+# 2000 alphas, spread evenly over a disc of radius 100 fm, and counts their Theta in bins of 15 degrees against the
+# Rutherford count of each bin. At the start values, b = 15 fm and K = 7.7 MeV, Theta = 90.3 degrees and 49 of the
+# 2000 come back beyond 90 degrees, where Rutherford's law gives 2000 (d/2)^2/100^2 = 45.4. Theta stays above 13
+# degrees in the range of the inputs, so the say "slight" does not come up there.
+inputs:
+  - key: b
+    label:
+      en: "Impact parameter, <var>b</var> (fm)"
+      vi: "Tham số va chạm, <var>b</var> (fm)"
+    min: 1
+    max: 100
+    step: 0.5
+    start: 15
+  - key: K
+    label:
+      en: "Kinetic energy of the alpha, <var>K</var> (MeV)"
+      vi: "Động năng của hạt alpha, <var>K</var> (MeV)"
+    min: 2
+    max: 10
+    step: 0.1
+    start: 7.7
+readout:
+  - key: Theta
+    label: "<var>Θ</var>"
+    unit: "°"
+    digits: 1
+  - key: rmin
+    label: "<var>r</var><sub>min</sub>"
+    unit: "fm"
+    digits: 1
+  - key: d
+    label: "<var>d</var>"
+    unit: "fm"
+    digits: 1
+  - key: back
+    label:
+      en: "back beyond 90°"
+      vi: "bật ngược quá 90°"
+    unit:
+      en: "of 2000"
+      vi: "trên 2000"
+    digits: 0
+say:
+  back:
+    en: "Θ = {Theta}°: the alpha comes back. It turns {rmin} fm from the nucleus. Of the 2000 alphas of the beam, {back} come back beyond 90°, where Rutherford's law gives about {backx}."
+    vi: "Θ = {Theta}°: hạt alpha bật ngược lại. Nó quay lui cách hạt nhân vàng {rmin} fm. Trong 2000 hạt alpha của chùm, {back} hạt bật ngược quá 90°, còn định luật Rutherford cho khoảng {backx}."
+  side:
+    en: "Θ = {Theta}°: the alpha is turned aside and comes no nearer than {rmin} fm. Of the 2000 alphas of the beam, {back} come back beyond 90°, where Rutherford's law gives about {backx}."
+    vi: "Θ = {Theta}°: hạt alpha bị lệch sang bên và không đến gần hơn {rmin} fm. Trong 2000 hạt alpha của chùm, {back} hạt bật ngược quá 90°, còn định luật Rutherford cho khoảng {backx}."
+  slight:
+    en: "Θ = {Theta}°: the alpha passes far out and is turned a little. Of the 2000 alphas of the beam, {back} come back beyond 90°."
+    vi: "Θ = {Theta}°: hạt alpha đi qua ở xa và chỉ lệch một chút. Trong 2000 hạt alpha của chùm, {back} hạt bật ngược quá 90°."
+checks:
+  - in: {}
+    out: {E: 7.546642969698856, d: 30.147760898920442, Theta: 90.28150869550922, rmin: 36.339389420670365, back: 49, backx: 45, say: back}
+  - in: {b: 15.07}
+    out: {Theta: 90.01475147672704, rmin: 36.388822903162016, say: back}
+  - in: {b: 3, K: 2}
+    out: {Theta: 174.08163573640005, rmin: 116.14636789344158, d: 116.0688794608437, back: 693, say: back}
+  - in: {b: 100, K: 10}
+    out: {Theta: 13.241263941102162, rmin: 112.27823365971312, d: 23.21377589216874, back: 21, say: side}
+  - in: {b: 50, K: 5}
+    out: {Theta: 49.80857638877447, rmin: 78.3398077752259, back: 127, say: side}

@@ -1,0 +1,10 @@
+key: euler1744
+type: book
+authors: [Leonhard Euler]
+title: Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes
+publisher: Marc-Michel Bousquet
+address: Lausanne and Geneva
+year: 1744
+url: https://scholarlycommons.pacific.edu/euler-works/65/
+open: true
+note: Euler's book, in Latin, on the curves that make an integral greatest or least (E65 of the Euler Archive). It finds the equation that such a curve obeys by changing the curve at one ordinate at a time, solves many problems with it, the hanging chain among them, and in an appendix treats the motion of a body by the least action. F4 Chapter 13 cites it in its history note.

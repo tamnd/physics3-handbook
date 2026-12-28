@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-05-circle-film.py in Vietnamese.
+'$0.36$': '$0{,}36$'
+'$0.5$': '$0{,}5$'
+'$0.64$': '$0{,}64$'
+'Three curves against the angle of the film from 0 to 180 degrees. The dashed one, for a photon at 45 degrees, rises from 0.5 to 1 at 45 degrees and falls to 0 at 135 degrees. The dotted one, for the state 0.6, 0.8 i, starts at 0.36, rises to 0.64 at 90 degrees and comes back to 0.36. The solid one, for circular light, is a horizontal line at 0.5.': 'Ba đường theo góc của tấm phim từ 0 đến 180 độ. Đường đứt nét, cho photon ở 45 độ, đi lên từ 0,5 đến 1 tại 45 độ rồi xuống đến 0 tại 135 độ. Đường chấm chấm, cho trạng thái 0,6 và 0,8 i, bắt đầu ở 0,36, lên đến 0,64 tại 90 độ rồi trở về 0,36. Đường liền, cho ánh sáng phân cực tròn, là một đường nằm ngang ở 0,5.'

@@ -1,0 +1,8 @@
+# The labels of figs/R1/r1-07-components.py in Vietnamese.
+'$x$ (light years)': '$x$ (năm ánh sáng)'
+'$ct$ (years)': '$ct$ (năm)'
+'3.25': '3,25'
+'1.25': '1,25'
+'(a)~the axes of $S$': '(a)~các trục của $S$'
+'(b)~the axes of $S''$ at $0.6c$': '(b)~các trục của $S''$ ở $0{,}6c$'
+'Two copies of one spacetime diagram, in years and light years, each with the arrow A from the origin to x equal to 4 and c t equal to 5. In the first, dashed steps run 4 light years along the x axis and then 5 years up to the tip of A. In the second, the tilted axes of a frame that moves at 0.6 c are drawn in colour with ticks at each of their units. A dot marks 3.25 units up the tilted time axis, and a dashed step runs from it 1.25 units parallel to the tilted space axis, to the tip of A.': 'Hai bản của cùng một giản đồ không thời gian, tính bằng năm và năm ánh sáng, mỗi bản có mũi tên A đi từ gốc tới x bằng 4 và c t bằng 5. Trên bản thứ nhất, các bước đứt nét đi 4 năm ánh sáng dọc trục x rồi 5 năm lên tới đầu mũi tên A. Trên bản thứ hai, các trục nghiêng của một hệ quy chiếu chuyển động với tốc độ 0,6 c được vẽ bằng màu, có vạch chia tại mỗi đơn vị của chúng. Một chấm đánh dấu 3,25 đơn vị trên trục thời gian nghiêng, và từ đó một bước đứt nét đi 1,25 đơn vị song song với trục không gian nghiêng, tới đầu mũi tên A.'

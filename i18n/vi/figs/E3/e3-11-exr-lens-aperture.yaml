@@ -1,0 +1,7 @@
+# The labels of figs/E3/e3-11-exr-lens-aperture.py in Vietnamese.
+'beam': 'chùm tia'
+'grating': 'cách tử'
+'lens': 'thấu kính'
+'focal plane': 'mặt phẳng tiêu'
+'misses the lens': 'đi ra ngoài thấu kính'
+'A sketch, not to scale. A narrow beam comes from the left along the axis and crosses a grating. Three rays leave the grating: the order 0 straight along the axis, and the orders 1 and minus 1 at an angle above and below it. A lens stands a distance f behind the grating. The orders 1 and minus 1 reach its plane above and below its rim and pass outside it, marked misses the lens. The order 0 goes through the centre of the lens to the focus in the focal plane, a further distance f behind the lens.': 'Hình phác họa, không theo tỉ lệ. Chùm tia hẹp tới từ bên trái dọc theo trục và đi qua cách tử. Ba tia rời cách tử: bậc 0 đi thẳng dọc theo trục, các bậc 1 và âm 1 đi chếch lên trên và xuống dưới trục. Thấu kính đặt sau cách tử một khoảng f. Các bậc 1 và âm 1 tới mặt phẳng của thấu kính ở trên và dưới mép thấu kính và đi ra ngoài nó, ghi là đi ra ngoài thấu kính. Bậc 0 đi qua tâm thấu kính tới tiêu điểm trong mặt phẳng tiêu, cách thấu kính thêm một khoảng f.'

@@ -13,7 +13,7 @@ title: Notes
 ## Sources and further reading
 
 - **The physics of the balance.** Pierrehumbert treats the energy balance of the Earth and the other planets, the emission temperature and the insolation by latitude and season [@pierrehumbert2010]. It needs more mathematics than this chapter.
-- **The Sun.** Kopp keeps the composite record of the total solar irradiance on his page, with notes on each radiometer [@kopp2025tsi]. The paper of Kopp and Lean explains why the value fell [@kopp2011].
+- **The Sun.** Kopp keeps the composite record of the total solar irradiance on a web page, with notes on each radiometer [@kopp2025tsi]. The paper of Kopp and Lean explains why the value fell [@kopp2011].
 - **The CERES record.** Loeb and his colleagues describe how CERES turns the light measured by its radiometers into monthly fluxes at the top of the air [@loeb2018]. Kato and his colleagues describe the fluxes at the surface [@kato2018]. The data set data/B2/ceres-ebaf of this book holds the means by latitude and by year that the figures use.
 - **The Moon.** Williams and his colleagues map the temperature of the whole Moon from Diviner [@williams2017moon]. The data set data/B2/diviner-equator keeps the curve of the equator.
 - **The heat from inside.** Davies and Davies collect the measured flow of heat out of the ground over the whole Earth [@davies2010].

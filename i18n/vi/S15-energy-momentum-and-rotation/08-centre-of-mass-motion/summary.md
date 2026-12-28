@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/summary.md
-source_hash: "55634dae"
+source_hash: "32560a77"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,8 @@ reviewed_by: ""
 - Trọng tâm. Trọng lượng của vật tác dụng như một lực duy nhất đặt tại trọng tâm (@sec:cmo-balance). Ở nơi mọi phần của vật có cùng $g$, trọng tâm trùng với khối tâm. Trên Trái Đất, điều này đúng với một người hay một ngôi nhà.
 - Cân bằng trên mặt chân đế. Vật đứng yên sẽ không đổ khi đường thẳng đứng qua trọng tâm đi qua mặt chân đế. Hộp đồng chất nghiêng quanh một cạnh đáy sẽ lật đổ khi trọng tâm vượt qua phía trên cạnh đó, tại $\tan\theta = w/h$. Chiếc tủ rộng \qty{0.40}{m} và cao \qty{1.20}{m} lật đổ khi nghiêng quá khoảng \qty{18}{°}. Mặt chân đế rộng và trọng tâm thấp làm vật khó bị lật.
 - Môn nhảy cao. Cú giậm nhảy định sẵn parabol của khối tâm, và cùng với nó là đỉnh parabol. Trong kiểu nhảy Fosbury, vận động viên nằm ngửa, lưng uốn cong qua xà. Nhờ vậy các phần cơ thể lần lượt vượt qua xà, trong khi khối tâm đi qua sát xà, thậm chí thấp hơn xà. Theo Dapena, khi qua xà, kiểu nhảy Fosbury lợi hơn kiểu úp bụng cũ khoảng \qty{5}{cm} đến \qty{7}{cm} [@dapena2002].
+- Bài thực hành. Tấm bìa treo vào đinh ghim đứng yên với trọng tâm nằm ngay dưới đinh ghim. Vì vậy dây dọi thả từ đinh ghim đi qua khối tâm (@sec:cmo-plumb-lab). Các lỗ cách xa nhau cho các đường kẻ cắt nhau dưới góc rõ ràng. Hai lỗ cách nhau \qty{2}{cm} cho các đường kẻ hợp với nhau góc \qty{8}{°}. Khi đó một đường kẻ lệch \qty{0.5}{mm} làm giao điểm dời đi \qty{3.5}{mm}. Với tấm bìa chữ L, các giao điểm mô phỏng cho $x = \qty{6.43}{cm} \pm \qty{0.05}{cm}$ và $y = \qty{6.47}{cm} \pm \qty{0.05}{cm}$. Kết quả này khớp với điểm tính được (6,44; 6,44) cm. Cắt bỏ một hình vuông cạnh \qty{4}{cm} ở đầu chân làm khối tâm dời tới (5,0; 7,0) cm.
+- Những quan niệm sai. Khối tâm không nhất thiết nằm trong vật: với chiếc vòng hay tấm bìa chữ L, nó nằm ở chỗ không có khối lượng (@sec:cmo-misconceptions). Khối tâm cũng không nằm ở phần nặng: khối tâm của cây búa ở trên cán, sát đầu búa. Các lực của vụ nổ là nội lực, nên vụ nổ không làm dời khối tâm của các mảnh. Vận động viên thể dục dụng cụ trên không không thể lái khối tâm ra khỏi parabol của nó.
 
 ## Kí hiệu
 
@@ -30,6 +32,9 @@ reviewed_by: ""
 | $F_\text{net}$ | tổng các ngoại lực tác dụng lên hệ, tính bằng niutơn (N) | @sec:cmo-motion |
 | $v_\text{cm}$ | vận tốc của khối tâm, tính bằng mét trên giây (m/s) | @sec:cmo-motion |
 | $p_\text{total}$ | động lượng tổng của hệ, tính bằng kilôgam mét trên giây (kg m/s) | @sec:cmo-motion |
+| $g$ | gia tốc rơi tự do, tính bằng mét trên giây bình phương (m/s²) | @sec:cmo-motion |
+| $v_0$ | tốc độ ban đầu của vật, tính bằng m/s | @sec:cmo-motion |
 | $R$ | tầm xa của quả pháo khi không nổ, tính bằng m | @sec:cmo-motion |
 | $\theta$ | góc nghiêng của hộp quanh một cạnh đáy, tính bằng độ (°) | @sec:cmo-balance |
 | $w$, $h$ | bề rộng và chiều cao của hộp đồng chất, tính bằng m | @sec:cmo-balance |
+| $s$ | cạnh của hình vuông cắt khỏi tấm bìa, tính bằng xentimét (cm) | @sec:cmo-plumb-lab |

@@ -1,0 +1,12 @@
+key: early1952
+type: article
+authors: [J. M. Early]
+title: "Effects of space-charge layer widening in junction transistors"
+journal: Proceedings of the IRE
+volume: 40
+number: "11"
+year: 1952
+pages: "1401-1406"
+doi: 10.1109/JRPROC.1952.273969
+open: false
+note: "The depletion region of the collector widens with the voltage of the collector and thins the base, so the collector current grows slowly with the voltage. E2 Chapter 4 cites it for the Early voltage."

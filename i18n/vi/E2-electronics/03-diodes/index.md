@@ -29,7 +29,7 @@ Sau chương này, bạn có thể:
 - dùng định luật hàm mũ của điốt, tìm hiệu điện thế trên nó tăng bao nhiêu khi dòng điện tăng mười lần, và tìm hệ số lí tưởng từ hai số đo;
 - thiết kế mạch chỉnh lưu có tụ lọc, tìm điện áp gợn sóng, và giải thích vì sao các điốt của mạch mang những xung dòng ngắn mà lớn;
 - mô tả các tầng của bộ sạc điện thoại, giải thích vì sao nó có thể nhỏ và vì sao không được mở nó ra;
-- chọn điện trở cho LED, dùng điốt Zener làm nguồn tham chiếu, và dùng điốt quang như một nguồn dòng;
+- chọn điện trở cho LED, dùng điốt Zener làm nguồn chuẩn, và dùng điốt quang như một nguồn dòng;
 - đo đường đặc trưng của một điốt nhỏ và của một LED đỏ, và tìm hệ số lí tưởng của chúng kèm độ bất định.
 
 ## Bạn đã sẵn sàng chưa?

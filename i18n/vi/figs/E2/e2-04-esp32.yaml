@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-04-esp32.py in Vietnamese.
+'A circuit. On the left, a box marked ESP32 has a pin at 3.3 volts. The pin leads through a resistor of 220 ohms to the gate of an n-channel MOSFET, a 2N7000. From the gate a resistor of 100 kilohms goes down to the ground. The source goes down to the ground. The drain goes up, with an arrow of 9.7 milliamperes, through a red LED that points down and a resistor of 330 ohms, to a terminal at plus 5.0 volts.': 'Một mạch điện. Bên trái, một khối ghi ESP32 có một chân ở 3,3 vôn. Chân ấy nối qua điện trở 220 ôm tới cực cổng của một MOSFET kênh n, loại 2N7000. Từ cực cổng, một điện trở 100 kilôôm nối xuống đất. Cực nguồn nối xuống đất. Cực máng đi lên, với mũi tên 9,7 miliampe, qua một LED đỏ chỉ xuống và một điện trở 330 ôm, tới một đầu nối ở cộng 5,0 vôn.'
+'ESP32': 'ESP32'
+'red LED': 'LED đỏ'
