@@ -7767,6 +7767,34 @@
   dim: M L^2 T^-3 I^-2
   unit: Ω
   home: E2/01-circuits-as-models
+
+# E2 chapter 2, Signals in time and frequency
+
+- symbol: 'H(\omega)'
+  name: frequency response of a network
+  dim: 1
+  unit: 1
+  home: E2/02-signals-in-time-and-frequency
+- symbol: '\omega_\mathrm{c}'
+  name: corner angular frequency of a first-order filter
+  dim: T^-1
+  unit: rad/s
+  home: E2/02-signals-in-time-and-frequency
+- symbol: 'f_\mathrm{c}'
+  name: corner frequency of a first-order filter
+  dim: T^-1
+  unit: Hz
+  home: E2/02-signals-in-time-and-frequency
+- symbol: 'G_\mathrm{dB}'
+  name: gain in decibels
+  dim: 1
+  unit: 1
+  home: E2/02-signals-in-time-and-frequency
+- symbol: 'x'
+  name: frequency over the resonance frequency
+  dim: 1
+  unit: 1
+  home: E2/02-signals-in-time-and-frequency
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T

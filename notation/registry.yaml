@@ -828,11 +828,19 @@ symbols:
     meaning: the cyclotron angular frequency
     concept: cyclotron-frequency
     volume: E1
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the corner angular frequency of a first-order filter, $1/(RC)$'
   - latex: 'f_\mathrm{c}'
     macro: 'f_\mathrm{c}'
     meaning: the cyclotron frequency
     concept: cyclotron-frequency
     volume: E1
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the corner frequency of a first-order filter, $1/(2\pi RC)$'
   - latex: 'v_\parallel'
     macro: 'v_\parallel'
     meaning: the part of the velocity along the magnetic field
@@ -5638,6 +5646,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the frequency over the resonance frequency, $\omega/\omega_0$'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the horizontal coordinate of the bob from the pivot in Tracker'
@@ -10703,4 +10714,15 @@ symbols:
     macro: 'R_\mathrm{in}'
     meaning: 'the input resistance of a meter or a stage'
     concept: input-resistance
+    volume: E2
+  # E2 Electronics, chapter 2
+  - latex: 'H(\omega)'
+    macro: 'H(\omega)'
+    meaning: 'the frequency response of a network, the output phasor over the input phasor'
+    concept: frequency-response
+    volume: E2
+  - latex: 'G_\mathrm{dB}'
+    macro: 'G_\mathrm{dB}'
+    meaning: 'a gain in decibels, $20\log_{10}\lvert H\rvert$'
+    concept: decibel-gain
     volume: E2
