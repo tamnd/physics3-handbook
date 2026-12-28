@@ -120,6 +120,8 @@ Find the factor $e^{-iE_nt/\hbar}$ at the two times, for even and for odd $n$. T
 (a) At half the time the factor is $e^{-i\pi n^2} = (-1)^n$, and $\psi_n(a - x) = (-1)^{n+1}\psi_n(x)$. So each term is $-c_n\psi_n(a - x)$. (b) At a quarter of the time the factor is 1 for even $n$ and $-i$ for odd $n$. The part with odd $n$ is $\tfrac12[\Psi(x,0) + \Psi(a - x,0)]$, the part with even $n$ is $\tfrac12[\Psi(x,0) - \Psi(a - x,0)]$. Add them with their factors. (c) At its first place and at the mirror image of it, each with the probability $1/2$. The two parts add no third term to the density, because they do not overlap. (d) One. Every measurement finds one electron, in one of the two places.
 :::
 
+## The finite well by hand
+
 ::: answer exr:sst-read-circle
 (a) The circle meets the axes at $z_0 = 5.0$. From @eq:sst-circle, $U_0 = \frac{4z_0^2\hbar^2}{2ma^2} = 4 \times 25 \times \qty{0.106}{eV} = \qty{10.6}{eV}$. (b) There are four crossings, and $1 + \lfloor 3.18 \rfloor = 4$. (c) $z_1 = 1.31$ gives $E_1 = U_0(1.31/5.0)^2 = \qty{0.73}{eV}$, and $z_4 = 4.91$ gives $E_4 = \qty{10.2}{eV}$. (d) The fifth state needs $z_0 = 2\pi = 6.28$, so the depth must be $(6.28/5.0)^2 = 1.58$ times as large: $\qty{16.7}{eV}$, or $\qty{6.1}{eV}$ more.
 :::

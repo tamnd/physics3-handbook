@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-02-shooting.py in Vietnamese.
+'(a)~$0.92\,\mathrm{eV}$': '(a)~$0{,}92\,\mathrm{eV}$'
+'(b)~$0.961\,\mathrm{eV}$': '(b)~$0{,}961\,\mathrm{eV}$'
+'(c)~$1.00\,\mathrm{eV}$': '(c)~$1{,}00\,\mathrm{eV}$'
+'Three panels with a grey well in the middle. In each a curve starts as a small tail on the left and makes one bump in the well. In panel a it comes out on the right above the axis and runs up out of the picture. In panel b it falls to the axis and stays there. In panel c it crosses the axis and runs down out of the picture.': 'Ba hình, mỗi hình có một giếng màu xám ở giữa. Trong mỗi hình, một đường cong bắt đầu bằng một cái đuôi nhỏ bên trái và có một bướu trong giếng. Ở hình a, nó ra khỏi giếng bên phải ở phía trên trục và chạy lên khỏi hình. Ở hình b, nó giảm về trục và ở lại đó. Ở hình c, nó cắt trục và chạy xuống khỏi hình.'
