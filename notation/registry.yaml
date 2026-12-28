@@ -649,6 +649,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the angle between the line from the axis and the force, in degrees (°)'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the angle of a film or of a crystal'
@@ -729,6 +732,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the distance from the axis to the point where the force acts, in m'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the distance of two atoms'
@@ -2575,6 +2581,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the torque of a force about an axis, in newton metres (N m)'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the time scale of the spreading, $2m\sigma_0^2/\hbar$; in Section 5, the lifetime of a level'
@@ -6261,6 +6270,9 @@ symbols:
     meaning: 'the net force on one line, with a sign; or the size of $\mathbf{F}_\text{net}$'
     volume: S14
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the net force on a body, in N, and the net torque on it, in N m'
       # S14 Motion and Newton's Laws, chapter 8
       - scope: S14/08-newtons-third-law
         meaning: for a system, the sum of the external forces on it along one line
@@ -7725,6 +7737,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the size of a force, in newtons (N)'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the function whose rate is the change of $\mathcal{L}$, per unit $\varepsilon$'
@@ -10768,10 +10783,18 @@ symbols:
     macro: 'F_{g1}'
     meaning: the weight of the first of two bodies
     volume: S14
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the weights of two bodies on a seesaw, in N'
   - latex: 'F_{g2}'
     macro: 'F_{g2}'
     meaning: the weight of the second of two bodies
     volume: S14
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the weights of two bodies on a seesaw, in N'
   - latex: '\Delta m_0'
     macro: '\Delta m_0'
     meaning: the extra mass that keeps two bottles over a pulley moving at a steady speed
@@ -11365,6 +11388,9 @@ symbols:
     meaning: 'the field reflection of the input mirror'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the distances of these weights from the pivot, in m'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the near and far apses of a bound orbit'
@@ -12432,6 +12458,9 @@ symbols:
     concept: gamow-factor
     volume: Q2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the distances of these weights from the pivot, in m'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the near and far apses of a bound orbit'
@@ -12798,3 +12827,14 @@ symbols:
     meaning: 'the part of $\hat{B}\lvert\psi\rangle$ across the state'
     concept: commutator-of-operators
     volume: Q2
+  # S15 Energy, Momentum and Rotation, chapter 9
+  - latex: 'r_\perp'
+    macro: 'r_\perp'
+    meaning: 'the lever arm, the distance from the axis to the line of the force, in metres (m)'
+    concept: lever-arm-s15
+    volume: S15
+  - latex: '\tau_\text{net}'
+    macro: '\tau_\text{net}'
+    meaning: 'the net force on a body, in N, and the net torque on it, in N m'
+    concept: static-equilibrium-s15
+    volume: S15
