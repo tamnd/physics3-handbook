@@ -68,7 +68,8 @@ for f_, (a_, b_, c_, d_) in TABLE.items():
     _, up_, dn_, pp_, mid_ = RES[f_]
     assert round(up_, 1) == a_ and round(dn_, 1) == b_ and round(pp_, 3) == c_ and round(mid_, 3) == d_, (f_, RES[f_][1:])
 PRED = V_CC / (2 * R * 100e-9)
-assert round(PRED, 1) == 248.5 and abs(PRED * 100e-9 / ((RES[125][1] - RES[125][2]) / 2) - 98.4e-9) < 0.05e-9
+SLOPE = sum(RES[f_][1] - RES[f_][2] for f_ in (125, 250)) / 4
+assert round(PRED, 1) == 248.5 and round(SLOPE, 1) == 252.6 and abs(PRED * 100e-9 / SLOPE - 98.4e-9) < 0.05e-9
 
 ALT = ("Two graphs. (a) Voltage against time from 0 to 16 milliseconds: dots climb and fall in straight lines, a "
        "triangle between about 2.02 and 3.03 volts with four ramps, each with a fitted line through it; a dashed "
