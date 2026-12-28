@@ -45,7 +45,7 @@ $$
 
 so $p = \qty{1.42197}{MeV}/c$. By @eq:emc-velocity the speed is $u/c = pc/E = 1.42197/1.51100 = 0.94108$. Newton's $\tfrac{1}{2}mu^2 = \qty{1}{MeV}$ would give $u/c = \sqrt{2/0.51100} = 1.978$.
 
-*Check.* The Lorentz factor is $E/mc^2 = 1.51100/0.51100 = 2.9569$, and $\sqrt{1 - 1/2.9569^2} = 0.94108$, the same speed.
+*Check.* The Lorentz factor is $E/mc^2 = 1.51100/0.51100 = 2.9569$, and $\sqrt{1 - 1/2.9569^2} = 0.94108$, the same speed. @exr:fvc-electron-energy found the same numbers from the four-momentum.
 :::
 
 For a particle with $E \gg mc^2$, the gap between its speed and $c$ is small. By @eq:emc-velocity and the triangle,
@@ -54,7 +54,7 @@ $$
 1 - \beta_u = \frac{E - pc}{E} = \frac{(mc^2)^2}{E\,(E + pc)} \approx \frac{1}{2}\left( \frac{mc^2}{E} \right)^2 .
 $$ {#eq:emc-gap}
 
-The protons of the Large Hadron Collider have $E = \qty{6.8}{TeV}$. Their gap is $\tfrac{1}{2}(0.938272/6800)^2 = \num{9.52e-9}$, so they move \qty{2.85}{m/s} slower than light.
+The protons of the Large Hadron Collider have $E = \qty{6.8}{TeV}$. Their gap is $\tfrac{1}{2}(0.938272/6800)^2 = 9.52 \times 10^{-9}$, so they move \qty{2.85}{m/s} slower than light.
 
 ## Particles of zero mass
 

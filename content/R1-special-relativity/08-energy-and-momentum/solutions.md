@@ -83,11 +83,11 @@ By @eq:emc-kinetic, $K = (\gamma_u - 1) \times \qty{0.511}{MeV}$. At $0.5c$, $\g
 :::
 
 ::: answer exr:emc-kettle
-\qty{5.59e-12}{kg}, a part of $\num{3.7e-12}$.
+\qty{5.59e-12}{kg}, a part of $3.7 \times 10^{-12}$.
 :::
 
 ::: solution exr:emc-kettle
-The heat is $1.5 \times 4186 \times 80 = \qty{502320}{J}$. Divided by $c^2 = \qty{8.988e16}{m^2/s^2}$, it is \qty{5.59e-12}{kg}, a few nanograms. As a part of \qty{1.5}{kg}, this is $\num{3.7e-12}$.
+The heat is $1.5 \times 4186 \times 80 = \qty{502320}{J}$. Divided by $c^2 = \qty{8.988e16}{m^2/s^2}$, it is \qty{5.59e-12}{kg}, a few nanograms. As a part of \qty{1.5}{kg}, this is $3.7 \times 10^{-12}$.
 :::
 
 ::: answer exr:emc-stick-rest
@@ -115,7 +115,7 @@ By @eq:emc-relation, $E = \sqrt{200^2 + 105.658^2} = \sqrt{40000 + 11163.61} = \
 :::
 
 ::: solution exr:emc-lhc-lap
-(a) $\gamma_u = E/mc^2 = 6800/0.938272 = 7247.4$. (b) By @eq:emc-gap, $1 - \beta_u = \tfrac{1}{2}(0.938272/6800)^2 = \num{9.519e-9}$. While the proton goes once round, the flash goes $\qty{26659}{m}/\beta_u$, which is longer by $26659 \times \num{9.519e-9} = \qty{2.538e-4}{m}$, or \qty{0.2538}{mm}. (c) The proton makes $\qty{299792458}{m/s}/\qty{26659}{m} = 11245$ turns each second. The flash gains $11245 \times \qty{0.2538}{mm} = \qty{2.854}{m}$, which is $c\,(1 - \beta_u)$ as in @sec:emc-relation.
+(a) $\gamma_u = E/mc^2 = 6800/0.938272 = 7247.4$. (b) By @eq:emc-gap, $1 - \beta_u = \tfrac{1}{2}(0.938272/6800)^2 = 9.519 \times 10^{-9}$. While the proton goes once round, the flash goes $\qty{26659}{m}/\beta_u$, which is longer by $26659 \times 9.519 \times 10^{-9} = \qty{2.538e-4}{m}$, or \qty{0.2538}{mm}. (c) The proton makes $\qty{299792458}{m/s}/\qty{26659}{m} = 11245$ turns each second. The flash gains $11245 \times \qty{0.2538}{mm} = \qty{2.854}{m}$, which is $c\,(1 - \beta_u)$ as in @sec:emc-relation.
 :::
 
 ::: answer exr:emc-sn1987a
@@ -127,5 +127,5 @@ Use @eq:emc-gap, $1 - \beta_u \approx \tfrac{1}{2}(mc^2/E)^2$. Light takes $t = 
 :::
 
 ::: solution exr:emc-sn1987a
-(a) With $mc^2 = \qty{1e-6}{MeV}$ and $E = \qty{10}{MeV}$, $1 - \beta_u = \tfrac{1}{2}(10^{-7})^2 = \num{5e-15}$. The delay is $\qty{5.30e12}{s} \times \num{5e-15} = \qty{0.0265}{s}$. (b) The neutrino of energy $E$ is late by $t\,(mc^2)^2/(2E^2)$. With $E$ in MeV, the two delays differ by $\tfrac{1}{2}\,t\,(mc^2)^2\,(1/100 - 1/400) = \tfrac{1}{2}\,t\,(mc^2)^2 \times 0.0075$. Setting this to \qty{13}{s} gives $(mc^2)^2 = 2 \times 13/(\num{5.30e12} \times 0.0075) = \num{6.54e-10}$, so $mc^2 = \qty{2.56e-5}{MeV}$, about \qty{26}{eV}. (c) The burst itself lasts a few seconds, so the spread of 13 s is not all due to the mass. A mass much above 30 eV would spread the arrivals over more than 13 s, with the slow neutrinos last, and this was not seen. Today, measurements of the decay of tritium put the mass below one electronvolt.
+(a) With $mc^2 = \qty{1e-6}{MeV}$ and $E = \qty{10}{MeV}$, $1 - \beta_u = \tfrac{1}{2}(10^{-7})^2 = 5 \times 10^{-15}$. The delay is $\qty{5.30e12}{s} \times 5 \times 10^{-15} = \qty{0.0265}{s}$. (b) The neutrino of energy $E$ is late by $t\,(mc^2)^2/(2E^2)$. With $E$ in MeV, the two delays differ by $\tfrac{1}{2}\,t\,(mc^2)^2\,(1/100 - 1/400) = \tfrac{1}{2}\,t\,(mc^2)^2 \times 0.0075$. Setting this to \qty{13}{s} gives $(mc^2)^2 = 2 \times 13/(5.30 \times 10^{12} \times 0.0075) = 6.54 \times 10^{-10}$, so $mc^2 = \qty{2.56e-5}{MeV}$, about \qty{26}{eV}. (c) The burst itself lasts a few seconds, so the spread of 13 s is not all due to the mass. A mass much above 30 eV would spread the arrivals over more than 13 s, with the slow neutrinos last, and this was not seen. Today, measurements of the decay of tritium put the mass below one electronvolt.
 :::

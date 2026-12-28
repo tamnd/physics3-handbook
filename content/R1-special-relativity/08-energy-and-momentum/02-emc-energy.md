@@ -42,7 +42,7 @@ $$
 K = \tfrac{1}{2}mu^2 + \tfrac{3}{8}\,\frac{mu^4}{c^2} + \dots
 $$ {#eq:emc-k-series}
 
-The first term is Newton's kinetic energy. The second term is $\tfrac{3}{4}\beta_u^2$ times the first. For a rifle bullet at \qty{1000}{m/s}, $\beta_u = \num{3.34e-6}$ and $\tfrac{3}{4}\beta_u^2 = \num{8.3e-12}$, one part in $\num{1.2e11}$. At $0.1c$ the true kinetic energy exceeds Newton's by 0.76%, at $0.5c$ by 24%, and at $0.9c$ it is 3.2 times as large. @fig:emc-curves draws the momentum and the kinetic energy against the speed, with Newton's curves dashed.
+The first term is Newton's kinetic energy. The second term is $\tfrac{3}{4}\beta_u^2$ times the first. For a rifle bullet at \qty{1000}{m/s}, $\beta_u = 3.34 \times 10^{-6}$ and $\tfrac{3}{4}\beta_u^2 = 8.3 \times 10^{-12}$, one part in $1.2 \times 10^{11}$. At $0.1c$ the true kinetic energy exceeds Newton's by 0.76%, at $0.5c$ by 24%, and at $0.9c$ it is 3.2 times as large. @fig:emc-curves draws the momentum and the kinetic energy against the speed, with Newton's curves dashed.
 
 ::: figure fig:emc-curves {fig=r1-08-curves width=1}
 The momentum and the kinetic energy of a body against its speed $\beta_u = u/c$. (a) The momentum $p/mc = \beta_u\gamma_u$, solid, and Newton's $\beta_u$, dashed. At $0.6c$ they are 0.75 and 0.6. (b) The kinetic energy $K/mc^2 = \gamma_u - 1$, solid, and Newton's $\tfrac{1}{2}\beta_u^2$, dashed. At $0.8c$ they are 0.67 and 0.32. The solid curves rise without bound as the speed nears $c$, shown by the dotted line.
@@ -85,7 +85,7 @@ The $m$ in the momentum, the energy and the four-momentum is the mass in the fra
 ::: example ex:emc-sun (The Sun gets lighter)
 The Sun sends out $\qty{3.828e26}{W}$. How much mass does it lose each second and each year? How much has it lost in 4.57 billion years, if it always shone as brightly as today?
 
-*Solution.* Each second the Sun loses the mass $\qty{3.828e26}{J}/c^2 = \qty{3.828e26}{J}/(\qty{8.988e16}{m^2/s^2}) = \qty{4.259e9}{kg}$. A year has $\qty{3.156e7}{s}$, so in a year it loses $\qty{1.344e17}{kg}$. Over 4.57 billion years this comes to $\qty{6.14e26}{kg}$. The Earth has $\qty{5.97e24}{kg}$, so the Sun has lost 103 masses of the Earth. That is $\num{3.1e-4}$ of the mass of the Sun, $\qty{1.99e30}{kg}$.
+*Solution.* Each second the Sun loses the mass $\qty{3.828e26}{J}/c^2 = \qty{3.828e26}{J}/(\qty{8.988e16}{m^2/s^2}) = \qty{4.259e9}{kg}$. A year has $\qty{3.156e7}{s}$, so in a year it loses $\qty{1.344e17}{kg}$. Over 4.57 billion years this comes to $\qty{6.14e26}{kg}$. The Earth has $\qty{5.97e24}{kg}$, so the Sun has lost 103 masses of the Earth. That is $3.1 \times 10^{-4}$ of the mass of the Sun, $\qty{1.99e30}{kg}$.
 
 *Check.* The young Sun was fainter than it is today, so the true loss is somewhat less. The wind of the Sun carries off about a third as much mass again. Neither changes the conclusion: the Sun has burnt less than one part in a thousand of its mass.
 :::
@@ -95,7 +95,7 @@ A phone battery holds \qty{5000}{mAh} at \qty{3.85}{V}. How much mass does it ga
 
 *Solution.* The energy is $\qty{5}{Ah} \times \qty{3.85}{V} = \qty{19.25}{Wh}$. One watt hour is \qty{3600}{J}, so the energy is $\qty{69300}{J}$. The gain in mass is $\qty{69300}{J}/c^2 = \qty{7.7e-13}{kg}$, less than a nanogram.
 
-*Check.* The battery has a mass of about \qty{70}{g}. The gain is one part in $\num{9e10}$ of it, far below what any balance can weigh. A chemical reaction changes the mass by the same rule as a nuclear one, but by a part that is a million times smaller.
+*Check.* The battery has a mass of about \qty{70}{g}. The gain is one part in $9 \times 10^{10}$ of it, far below what any balance can weigh. A chemical reaction changes the mass by the same rule as a nuclear one, but by a part that is a million times smaller.
 :::
 
 ::: check chk:emc-energy
