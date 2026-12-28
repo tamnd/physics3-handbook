@@ -573,6 +573,44 @@ distance from the image of the focus to the card: khoảng cách từ ảnh củ
 step of the squared radius from one ring to the next: bước tăng của bình phương bán kính từ vân này sang vân kế tiếp
 part of the light absorbed on each metre of path: phần ánh sáng bị hấp thụ trên mỗi mét đường đi
 
+# E3 chapter 10, Diffraction
+wavenumber of the light: số sóng của ánh sáng
+field of the light in an opening: trường của ánh sáng trong lỗ mở
+field at a point beyond an opening: trường tại một điểm phía sau lỗ mở
+field of the diffracted light: trường của ánh sáng nhiễu xạ
+field straight ahead of an opening: trường ở ngay phía trước lỗ mở
+area of an opening: diện tích của lỗ mở
+distance from a point of an opening: khoảng cách từ một điểm của lỗ mở
+angle from the normal of an opening: góc so với pháp tuyến của lỗ mở
+obliquity factor: hệ số nghiêng
+distance from an opening to the screen: khoảng cách từ lỗ mở đến màn
+half-width of a slit or radius of a round hole: nửa bề rộng của khe hoặc bán kính của lỗ tròn
+Fresnel number: số Fresnel
+place across a slit: vị trí theo bề ngang của khe
+distance from the axis on a screen: khoảng cách từ trục trên màn
+angle of a far point from the axis: góc của một điểm ở xa so với trục
+half phase across a slit: nửa độ lệch pha giữa hai mép khe
+irradiance of the diffracted light: độ rọi của ánh sáng nhiễu xạ
+irradiance straight ahead of an opening: độ rọi ở ngay phía trước lỗ mở
+order of a zero: bậc của một cực tiểu
+height of a point on the wall: độ cao của một điểm trên tường
+width of the central band: bề rộng của vân trung tâm
+width of a rectangular hole: bề rộng của lỗ chữ nhật
+height of a rectangular hole: chiều cao của lỗ chữ nhật
+angle of a far point to the side: góc của một điểm ở xa sang ngang
+angle of a far point upwards: góc của một điểm ở xa lên trên
+half phase across the width of a rectangular hole: nửa độ lệch pha theo bề rộng của lỗ chữ nhật
+half phase across the height of a rectangular hole: nửa độ lệch pha theo chiều cao của lỗ chữ nhật
+diameter of a round hole: đường kính của lỗ tròn
+variable of the Airy pattern: biến số của ảnh nhiễu xạ Airy
+angle of the first dark ring: góc của vân tối thứ nhất
+Rayleigh angle of an opening: góc Rayleigh của một lỗ mở
+half-angle of the cone of an objective: nửa góc mở của nón ánh sáng vào vật kính
+refractive index between the object and the objective: chiết suất giữa vật và vật kính
+numerical aperture of an objective: khẩu độ số của vật kính
+smallest distance that a microscope resolves: khoảng cách nhỏ nhất mà kính hiển vi phân giải được
+distance between two lights: khoảng cách giữa hai ngọn đèn
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời

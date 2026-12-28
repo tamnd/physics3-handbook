@@ -240,6 +240,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the wavenumber, $2\pi/\lambda$'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the number of passes, or a count'
@@ -457,6 +460,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the width of the central band'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the sum of the weights $w_i$'
@@ -645,6 +651,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance from a point of the opening to $P$'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'a root of $f$'
@@ -1214,6 +1223,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the order of a zero'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the order of a peak'
@@ -1339,6 +1351,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the index between the object and the objective'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the number of trials'
@@ -1559,6 +1574,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the field straight ahead, the length of the chain of phasors'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the incident field'
@@ -1589,6 +1607,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the wavelength of the light'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the local wavelength in a potential'
@@ -1685,6 +1706,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: '$\pi D\sin\theta/\lambda$'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'a standard uncertainty'
@@ -1954,6 +1978,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance from the opening to the screen'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the length of the rod in a frame in which it moves along its length'
@@ -2538,6 +2565,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the distance from the axis on the screen'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the part of the motion of the Sun along the axis to $\alpha = 0$, $\delta = 0$, in the fit of Hubble'
@@ -2639,6 +2669,9 @@ symbols:
     meaning: the amplitude of a current
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the irradiance straight ahead'
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the reference intensity, $10^{-12}$ W/m²
@@ -4075,6 +4108,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the obliquity factor, $(1 + \cos\chi)/2$'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
@@ -4146,6 +4182,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the width of a slit'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the width of a box or of a well'
@@ -4277,6 +4316,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the height of a point on the wall, from the centre'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the ratio $cB/E$ of the fields at a plane in a stack'
@@ -4626,6 +4668,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the half-width of a slit, or the radius of a round hole'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the width of a barrier'
@@ -4986,11 +5031,18 @@ symbols:
     macro: 'a_x'
     meaning: the component of a vector along x
     volume: F3
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the width of a rectangular hole'
   - latex: 'a_y'
     macro: 'a_y'
     meaning: the component of a vector along y
     volume: F3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the height of a rectangular hole'
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: acceleration along the axis y; a_y = -g in free fall
@@ -5131,6 +5183,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the half phase across a slit, $\pi a\sin\theta/\lambda$'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the moment of inertia factor, I over M R squared
@@ -5732,6 +5787,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the half-angle of the cone that an objective takes in'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the angle by which a moving cube seems turned in a photograph'
@@ -5921,6 +5979,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the focal length of a lens'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the focal length of the lens behind the etalon'
@@ -7987,6 +8048,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the diameter of a round hole'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the width of the lit spot, or of the pupil'
@@ -8245,6 +8309,10 @@ symbols:
     macro: '\chi'
     meaning: 'the response function, $\chi'' - i\chi''''$'
     volume: F4
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the angle between the normal of the opening and the line to $P$'
   - latex: '\chi'''
     macro: '\chi'''
     meaning: 'the in-phase part of $\chi$'
@@ -8723,6 +8791,9 @@ symbols:
     meaning: 'the angle of the incident ray from the normal'
     volume: E3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the angle of the first dark ring'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the angles of incidence and of refraction'
@@ -8811,6 +8882,9 @@ symbols:
     meaning: 'the numerical aperture of a fibre'
     volume: E3
     local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the numerical aperture, $n\sin\alpha$'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the numerical aperture of an objective'
@@ -10167,6 +10241,39 @@ symbols:
   - latex: 'r_1'
     macro: 'r_1'
     meaning: 'the field reflection of the input mirror'
+    volume: E3
+  # E3 chapter 10, Diffraction
+  - latex: 'E_A'
+    macro: 'E_A'
+    meaning: 'the field of the light in the opening'
+    volume: E3
+  - latex: 'E_P'
+    macro: 'E_P'
+    meaning: 'the field at the point $P$ beyond the opening'
+    volume: E3
+  - latex: 'N_\mathrm{F}'
+    macro: 'N_\mathrm{F}'
+    meaning: 'the Fresnel number, $b^2/(\lambda L)$'
+    volume: E3
+  - latex: 'x'''
+    macro: 'x'''
+    meaning: 'the place across the slit, from its middle'
+    volume: E3
+  - latex: '\theta_x'
+    macro: '\theta_x'
+    meaning: 'the angle of a far point to the side'
+    volume: E3
+  - latex: '\theta_y'
+    macro: '\theta_y'
+    meaning: 'the angle of a far point upwards'
+    volume: E3
+  - latex: '\beta_x'
+    macro: '\beta_x'
+    meaning: '$\pi a_x\sin\theta_x/\lambda$'
+    volume: E3
+  - latex: '\beta_y'
+    macro: '\beta_y'
+    meaning: '$\pi a_y\sin\theta_y/\lambda$'
     volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
