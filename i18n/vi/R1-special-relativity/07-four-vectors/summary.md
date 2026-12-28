@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/07-four-vectors/summary.md
-source_hash: "8b543473"
+source_hash: "5468150f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,10 @@ reviewed_by: ""
 - Hai vectơ bốn chiều trực giao khi tích vô hướng của chúng bằng không. Trục thời gian và trục không gian của một hệ quy chiếu chuyển động, $e'_0 = (\gamma, \beta\gamma, 0, 0)$ và $e'_1 = (\beta\gamma, \gamma, 0, 0)$, trực giao với nhau, dù trên giản đồ chúng nghiêng về phía nhau. Tích vô hướng của một vectơ bốn chiều với hai vectơ này cho các thành phần của nó trong $S'$, thành phần thứ hai kèm dấu trừ. Hạ chỉ số, $A_\mu = \eta_{\mu\nu} A^\nu$, đổi dấu các thành phần không gian, và $A \cdot B = A_\mu B^\mu$.
 - Vận tốc bốn chiều của một vật là $U^\mu = dx^\mu/d\tau = \gamma_u (c, \mathbf{u})$, với $\tau$ là thời gian riêng của vật. Chuẩn của nó bằng $c^2$ với mọi vật, nên đầu mút của nó nằm trên một hypebol. Phần không gian $\gamma_u \mathbf{u}$ của nó không có giới hạn trên: với một muon trong vòng lưu trữ, phần ấy bằng $29{,}313c$.
 - Một phép chuyển hệ duy nhất cho vận tốc bốn chiều đưa ra các quy tắc cộng vận tốc, và thành phần thời gian của nó cho $\gamma_u = \gamma\gamma_{u'}(1 + u'_x v/c^2)$.
+- Động lượng bốn chiều của một hạt khối lượng $m$ là $P^\mu = mU^\mu = (E/c, \mathbf{p})$, với năng lượng $E = \gamma_u mc^2$ và động lượng $\mathbf{p} = \gamma_u m\mathbf{u}$. Chuẩn của nó cho $E^2 = (pc)^2 + (mc^2)^2$: một proton của chùm tia có động lượng $\qty{24}{GeV}/c$ có $E = \qty{24.0183}{GeV}$. Một hạt không có khối lượng có $E = pc$.
+- Nếu tổng động lượng được bảo toàn trong mọi hệ quy chiếu quán tính, thì tổng năng lượng cũng vậy, và tổng các động lượng bốn chiều được bảo toàn. Trong sự phân rã của một kaon trung hoà thành hai pion, các động lượng bốn chiều cộng lại thành động lượng bốn chiều của kaon trong mọi hệ quy chiếu, còn các khối lượng và các động năng thì không.
+- Tích vô hướng của hai vectơ bốn chiều cho các bất biến của một cặp. $U_1 \cdot U_2 = \gamma_\mathrm{rel} c^2$ cho tốc độ tương đối, còn $P_1 \cdot P_2/m_1$ cho năng lượng của hạt 2 trong hệ quy chiếu của hạt 1. Chuẩn của $P_1 + P_2$ cho khối lượng của cặp, 497,61 MeV/$c^2$ đối với hai pion.
+- Một điện tích $q$ trong từ trường $B$ chạy trên một đường tròn bán kính $r = p/(qB)$, và bán kính đo $p = \gamma_u m u$. Từ một dây cung $L$ và mũi tên $s$ của nó, $r = L^2/(8s) + s/2$. Một vết electron bán kính \qty{56}{mm} trong buồng bọt 2 m của CERN, ở \qty{1.7}{T}, cho $\qty{28.5}{MeV}/c$ và $\gamma = 55{,}9$.
 
 ## Kí hiệu
 
@@ -29,3 +33,4 @@ reviewed_by: ""
 | $e'_1$ | vectơ bốn chiều đi từ gốc tới vạch đầu tiên trên trục $x'$ của hệ quy chiếu $S'$, có chuẩn $-1$ | @sec:fvc-scalar-product |
 | $U^\mu$ | vận tốc bốn chiều của một vật, $dx^\mu/d\tau$ | @sec:fvc-four-velocity |
 | $\gamma_u$ | hệ số Lorentz của một vật chuyển động với tốc độ $u$ | @sec:fvc-four-velocity |
+| $P^\mu$ | động lượng bốn chiều của một hạt, $mU^\mu = (E/c, \mathbf{p})$ | @sec:fvc-four-momentum |

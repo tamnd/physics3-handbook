@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/07-four-vectors/exercises.md
-source_hash: "dde6e026"
+source_hash: "0fb90304"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,42 @@ Một tên lửa chuyển động với tốc độ $0{,}6c$ dọc theo trục $
 
 ::: exercise exr:fvc-acceleration {level=3 kind=derivation}
 Gia tốc bốn chiều của một vật là $a^\mu = dU^\mu/d\tau$. (a) Lấy đạo hàm của $U \cdot U = c^2$ theo $\tau$ để chứng tỏ rằng $U \cdot a = 0$. (b) Trong một hệ quy chiếu mà vật đứng yên tại một thời điểm, chứng tỏ rằng $a^0 = 0$ tại thời điểm ấy. $a$ thuộc kiểu thời gian, kiểu ánh sáng hay kiểu không gian? (c) Một muon với $\gamma_u = 29{,}33$ chạy vòng với tốc độ không đổi trong vòng lưu trữ của @sec:tdl-storage-ring, có bán kính \qty{7.0}{m}. Chứng tỏ rằng trong hệ quy chiếu của vòng, $a^0 = 0$ và phần không gian của $a$ có độ lớn $\gamma_u^2 u^2/r$. Tìm độ lớn ấy theo đơn vị $g$.
+:::
+
+## Động lượng bốn chiều
+
+::: exercise exr:fvc-electron-energy {level=1 kind=computation}
+Một electron, có năng lượng nghỉ \qty{0.511}{MeV}, có động năng \qty{1.000}{MeV}. Tìm năng lượng, động lượng, hệ số Lorentz và tốc độ của nó.
+:::
+
+::: exercise exr:fvc-boost-momentum {level=2 kind=computation}
+Một proton chuyển động với tốc độ $0{,}6c$ dọc theo $x$, với $E = \qty{1172.84}{MeV}$ và $pc = \qty{703.70}{MeV}$ như ở @sec:fvc-four-momentum. (a) Tìm năng lượng và động lượng của nó trong một hệ quy chiếu chuyển động với tốc độ $0{,}8c$ dọc theo $x$. (b) Kiểm tra rằng chuẩn cho năng lượng nghỉ của proton. (c) Tìm vận tốc của proton trong hệ quy chiếu đó từ các thành phần, và kiểm tra nó bằng @eq:lrt-add.
+:::
+
+::: exercise exr:fvc-photon-pair {level=2 kind=derivation}
+Trong buồng bọt của @sec:fvc-tracks-lab, một photon tạo ra một electron và một positron gần một hạt nhân. Chứng tỏ rằng một photon không thể tạo ra cặp hạt này trong chân không. Hãy so sánh chuẩn của động lượng bốn chiều trước và sau.
+:::
+
+::: exercise exr:fvc-energy-every-frame {level=3 kind=derivation}
+@der:fvc-conservation xuất phát từ động lượng. Lần này hãy xuất phát từ năng lượng. (a) Giả sử năng lượng được bảo toàn trong mọi hệ quy chiếu quán tính. Chứng tỏ rằng thành phần của động lượng theo $x$ được bảo toàn. (b) Chứng tỏ điều tương tự cho các thành phần theo $y$ và $z$.
+:::
+
+## Các bất biến của hai hạt
+
+::: exercise exr:fvc-two-ships {level=1 kind=computation}
+Trong hệ quy chiếu của Trái Đất, tàu A bay với tốc độ $0{,}8c$ dọc theo $x$ và tàu B bay với tốc độ $0{,}6c$ dọc theo $y$. Dùng @eq:fvc-relative để tìm tốc độ của B trong hệ quy chiếu của A.
+:::
+
+::: exercise exr:fvc-two-photons {level=2 kind=computation}
+Một pion trung hoà, có năng lượng nghỉ \qty{134.977}{MeV} [@navas2024], phân rã khi đang bay thành hai photon có năng lượng \qty{100}{MeV} và \qty{300}{MeV}. (a) Dùng @eq:fvc-pair-mass để tìm góc giữa hai photon. (b) Năng lượng của pion bằng bao nhiêu?
+:::
+
+## Các vết
+
+::: exercise exr:fvc-muon-track {level=1 kind=computation}
+Một muon, có năng lượng nghỉ \qty{105.66}{MeV}, có động lượng $\qty{1}{GeV}/c$ trong một từ trường \qty{2}{T} vuông góc với đường đi của nó. (a) Tìm bán kính vết của nó. (b) Tìm mũi tên của vết trên một dây cung dài \qty{1}{m}. (c) Tìm hệ số Lorentz và tốc độ của nó.
+:::
+
+::: exercise exr:fvc-beam-sagitta {level=2 kind=data}
+*Dữ liệu.* Bộ dữ liệu `cern-bubble-1972` cho từ trường của buồng bọt 2 m của CERN, \qty{1.7}{T}, và động lượng của các proton trong chùm tia, $\qty{24}{GeV}/c$ [@woithe2018]. (a) Kiểm tra bán kính \qty{47}{m} mà phiếu học tập cho đối với một vết chùm tia. (b) Trên một bản in mà 2 m của buồng dài \qty{12.5}{cm}, tìm mũi tên của một vết chùm tia trên cả chiều dài buồng, tính bằng milimét trên bản in. (c) Động lượng nào sẽ cho mũi tên \qty{1}{mm} trên bản in đó, trên cùng chiều dài?
 :::

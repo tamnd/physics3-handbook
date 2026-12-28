@@ -32,6 +32,25 @@ title: Solutions
 4. In $S'$ it is $(c, 0, 0, 0)$. The boost at $-\beta$ gives $U^0 = \gamma c$ and $U^1 = \beta\gamma c$, so $U = \gamma\,(c, v, 0, 0)$, as @eq:fvc-u-components gives for a body at $v$.
 :::
 
+::: answer chk:fvc-four-momentum
+1. $\gamma = 1.25$, so $E = 1.25 \times 0.511 = \qty{0.639}{MeV}$ and $pc = 0.75 \times 0.511 = \qty{0.383}{MeV}$.
+2. $mc^2 = \sqrt{25 - 16} = \qty{3}{GeV}$, and $\beta = pc/E = 0.8$.
+3. No. Its norm is $m^2c^2$, which is positive for a particle with mass and zero for one without.
+4. Only the sum of the energies. The masses add up to \qty{497.611}{MeV}/$c^2$ before and \qty{279.140}{MeV}/$c^2$ after, and the kinetic energies to 0 before and \qty{218.47}{MeV} after.
+:::
+
+::: answer chk:fvc-invariants
+1. $U_1 \cdot U_2 = \gamma^2 (1 - 0.64)\,c^2 = c^2$, since $\gamma^2 = 1/0.36$. So $\gamma_\mathrm{rel} = 1$, and the electrons rest relative to each other.
+2. In the frame of the pion, $P_\pi \cdot P_\mathrm{p} = m_\pi E_\mathrm{p} = 139.570 \times 1172.84 = 163\,693$ MeV$^2/c^2$.
+3. Zero. Each photon has the norm zero, and $P_1 \cdot P_2 = E_1 E_2 (1 - \cos 0)/c^2 = 0$.
+:::
+
+::: answer chk:fvc-tracks-lab
+1. The track of radius \qty{1}{m}, by a factor of 10, if the two charges are equal.
+2. The force is at right angles to the velocity, so it does no work. The energy stays fixed, and so does the speed.
+3. $r = 1/(0.2998 \times 1.7) = \qty{1.96}{m}$.
+:::
+
 ## Exercises
 
 ::: answer exr:fvc-event
@@ -134,4 +153,72 @@ In (a) the product rule works for the scalar product, since $\eta_{\mu\nu}$ is c
 
 ::: solution exr:fvc-acceleration
 (a) $U \cdot U = \eta_{\mu\nu} U^\mu U^\nu$, and the entries of $\eta_{\mu\nu}$ are constants. By the product rule, $d(U \cdot U)/d\tau = a \cdot U + U \cdot a = 2\,U \cdot a$. The left side is the derivative of the constant $c^2$, which is zero. So $U \cdot a = 0$. (b) In a frame in which the body is at rest at one moment, $U = (c, 0, 0, 0)$ at that moment. Then $U \cdot a = c\,a^0 = 0$, so $a^0 = 0$. By (a) of @exr:fvc-orthogonal, $a$ is orthogonal to the timelike $U$, so it is spacelike or zero. (c) The speed does not change, so $\gamma_u$ is constant and $a^0 = c\,d\gamma_u/d\tau = 0$. For the space part, $U^i = \gamma_u u_i$, and $d/d\tau = \gamma_u\,d/dt$. So the space part of $a$ is $\gamma_u^2$ times the acceleration $d\mathbf{u}/dt$, which points to the centre with the size $u^2/r$. Its size is $\gamma_u^2 u^2/r = (\gamma_u^2 - 1)\,c^2/r = 859.25 \times (2.998 \times 10^8)^2/7.0 = \qty{1.10e19}{m/s^2}$. Divided by $g = \qty{9.81}{m/s^2}$, this is $1.1 \times 10^{18}\,g$. It is the acceleration of about $10^{18}\,g$ that the muons feel in their own frame, as @sec:tdl-storage-ring said.
+:::
+
+::: answer exr:fvc-electron-energy
+$E = \qty{1.511}{MeV}$, $pc = \qty{1.422}{MeV}$, $\gamma = 2.957$ and $u = 0.9411c$.
+:::
+
+::: solution exr:fvc-electron-energy
+The energy is the rest energy plus the kinetic energy, $E = 0.511 + 1.000 = \qty{1.511}{MeV}$. By @eq:fvc-energy-momentum, $pc = \sqrt{1.511^2 - 0.511^2} = \sqrt{2.283121 - 0.261121} = \sqrt{2.022} = \qty{1.422}{MeV}$, so $p = \qty{1.422}{MeV}/c$. The Lorentz factor is $E/mc^2 = 1.511/0.511 = 2.957$. The speed is $\beta = pc/E = 1.422/1.511 = 0.9411$. With $\tfrac{1}{2}mu^2 = \qty{1}{MeV}$, Newton would give $u = \sqrt{2/0.511}\,c = 1.98c$.
+:::
+
+::: answer exr:fvc-boost-momentum
+(a) $E' = \qty{1016.46}{MeV}$, $p'c = \qty{-390.95}{MeV}$. (b) \qty{938.27}{MeV}. (c) $-0.3846c$.
+:::
+
+::: solution exr:fvc-boost-momentum
+(a) At $0.8c$, $\gamma = 5/3$. The boost of @eq:fvc-boost acts on $(E/c, p)$ as on $(ct, x)$. So $E' = \tfrac{5}{3}(1172.84 - 0.8 \times 703.70) = \tfrac{5}{3} \times 609.88 = \qty{1016.46}{MeV}$ and $p'c = \tfrac{5}{3}(703.70 - 0.8 \times 1172.84) = \tfrac{5}{3} \times (-234.57) = \qty{-390.95}{MeV}$. (b) $1016.46^2 - 390.95^2 = 1\,033\,191 - 152\,842 = 880\,349$, whose root is \qty{938.27}{MeV}. (c) The velocity is $p'c^2/E'$, so $\beta' = -390.95/1016.46 = -0.3846$. In @eq:lrt-add put $u' = 0.6c$ and $v = -0.8c$, the velocity of $S$ in the new frame. It gives $(0.6 - 0.8)/(1 - 0.48) = -0.2/0.52 = -0.3846$, the same.
+:::
+
+::: answer exr:fvc-photon-pair
+Before, the norm is 0. After, it is at least $(2m_\mathrm{e}c)^2 > 0$. The norm is an invariant and the four-momentum is conserved, so the two cannot be equal.
+:::
+
+::: solution exr:fvc-photon-pair
+The photon has no mass, so the norm of its four-momentum is zero (@sec:fvc-four-momentum). Look at the pair in the frame in which its total momentum is zero. There each particle has at least its rest energy, so the total energy is at least $2m_\mathrm{e}c^2$ and the norm of the sum is at least $(2m_\mathrm{e}c)^2$. The norm is the same in every frame. If the four-momentum were conserved, the norm before would equal the norm after, and $0 \neq (2m_\mathrm{e}c)^2$. Near a nucleus the nucleus takes up some momentum, so the photon and the nucleus together can have the norm the pair needs.
+:::
+
+::: answer exr:fvc-energy-every-frame
+(a) $\Delta P'^0 = -\gamma\beta\,\Delta P^1 = 0$, so $\Delta P^1 = 0$. (b) The same with boosts along $y$ and $z$.
+:::
+
+::: hint exr:fvc-energy-every-frame
+Write the time line of the boost for the difference $\Delta P$ between after and before.
+:::
+
+::: solution exr:fvc-energy-every-frame
+(a) Let $\Delta P^\mu$ be the sum of the four-momenta after minus the sum before. Energy is conserved in $S$, so $\Delta P^0 = 0$. In $S'$, which moves at $\beta c$ along $x$, the time line of @eq:fvc-boost gives $\Delta P'^0 = \gamma\,(\Delta P^0 - \beta\,\Delta P^1) = -\gamma\beta\,\Delta P^1$. Energy is conserved in $S'$ as well, so $\Delta P'^0 = 0$. Since $\gamma\beta \neq 0$, $\Delta P^1 = 0$. (b) A boost along $y$ mixes the time component with the $y$ component in the same way, $\Delta P'^0 = \gamma\,(\Delta P^0 - \beta\,\Delta P^2)$. The same steps give $\Delta P^2 = 0$, and a boost along $z$ gives $\Delta P^3 = 0$. So energy conserved in every frame brings the conservation of momentum with it, as momentum brought energy in @der:fvc-conservation.
+:::
+
+::: answer exr:fvc-two-ships
+$U_A \cdot U_B = 2.0833\,c^2$, so B moves at $0.8773c$ in the frame of A.
+:::
+
+::: solution exr:fvc-two-ships
+At $0.8c$, $\gamma = 5/3$, and at $0.6c$, $\gamma = 1.25$. So $U_A = \tfrac{5}{3}(c, 0.8c, 0, 0)$ and $U_B = 1.25\,(c, 0, 0.6c, 0)$. The space parts are at right angles, so only the time components add to the product: $U_A \cdot U_B = \tfrac{5}{3} \times 1.25\,c^2 = 2.0833\,c^2$. By @eq:fvc-relative, $\gamma_\mathrm{rel} = 2.0833$, and $\beta_\mathrm{rel} = \sqrt{1 - 1/2.0833^2} = \sqrt{0.7696} = 0.8773$.
+:::
+
+::: answer exr:fvc-two-photons
+(a) $45.9°$. (b) \qty{400}{MeV}.
+:::
+
+::: solution exr:fvc-two-photons
+(a) Photons have no mass, and $p_1 c = E_1$, $p_2 c = E_2$. So @eq:fvc-pair-mass reads $(Mc^2)^2 = 2E_1E_2\,(1 - \cos\theta)$. Then $1 - \cos\theta = 134.977^2/(2 \times 100 \times 300) = 18\,218.8/60\,000 = 0.30365$, so $\cos\theta = 0.69635$ and $\theta = 45.9°$. (b) The energy is conserved, so the pion had $100 + 300 = \qty{400}{MeV}$.
+:::
+
+::: answer exr:fvc-muon-track
+(a) \qty{1.668}{m}. (b) \qty{7.67}{cm}. (c) $\gamma = 9.517$, $u = 0.99446c$.
+:::
+
+::: solution exr:fvc-muon-track
+(a) By @eq:fvc-track, $r = p/(0.2998\,B) = 1/(0.2998 \times 2) = \qty{1.668}{m}$. (b) Solve $(r - s)^2 + (L/2)^2 = r^2$ for $s$: $s = r - \sqrt{r^2 - L^2/4} = 1.6678 - \sqrt{2.7815 - 0.25} = 1.6678 - 1.5911 = \qty{0.0767}{m}$. The first term of @eq:fvc-sagitta, $L^2/8r = \qty{0.0750}{m}$, is close to it. (c) $p/mc = 1000/105.66 = 9.464$, so $\gamma = \sqrt{1 + 9.464^2} = 9.517$ and $\beta = 9.464/9.517 = 0.99446$.
+:::
+
+::: answer exr:fvc-beam-sagitta
+(a) \qty{47.09}{m}. (b) \qty{0.66}{mm}. (c) About $\qty{16}{GeV}/c$.
+:::
+
+::: solution exr:fvc-beam-sagitta
+(a) By @eq:fvc-track, $r = 24/(0.2998 \times 1.7) = 24/0.50966 = \qty{47.09}{m}$. (b) Over the chord $L = \qty{2}{m}$, $s = L^2/8r = 4/(8 \times 47.09) = \qty{0.01062}{m}$. The print is $2/0.125 = 16$ times smaller, so the sagitta on it is $10.62/16 = \qty{0.66}{mm}$. (c) A sagitta of \qty{1}{mm} on the print is \qty{16}{mm} in the chamber. By @eq:fvc-sagitta, $r = 4/(8 \times 0.016) + 0.008 = \qty{31.26}{m}$, and $p = 0.2998 \times 1.7 \times 31.26 = \qty{15.9}{GeV}/c$.
 :::
