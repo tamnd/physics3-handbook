@@ -1,7 +1,7 @@
 ---
 title: Góc đo bằng radian
 source: content/S15-energy-momentum-and-rotation/10-turning-motion/01-rot-angle.md
-source_hash: "00000000"
+source_hash: "379d91f6"
 translator: agent
 reviewed_by: ""
 ---
