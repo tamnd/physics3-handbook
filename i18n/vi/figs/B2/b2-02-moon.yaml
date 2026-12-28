@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-02-moon.py in Vietnamese.
+'Diviner': 'Diviner'
+'model': 'mô hình'
+? 'A graph of the temperature in kelvin, from 0 to 400, against the local time from 0 to 24 hours, with noon at 12. The thick line of the Diviner data stays near 100 K through the night, rises steeply after 6 hours to about 390 K at noon and falls again to about 130 K at 18 hours. A thin line of a model with no heat capacity is 0 K through the night and rises at 6 hours to 382 K at noon. Two dashed level lines mark 217 K, the mean, and 290 K, the fourth root of the mean of T to the fourth.'
+: 'Một đồ thị nhiệt độ theo kelvin, từ 0 đến 400, theo giờ địa phương từ 0 đến 24 giờ, giữa trưa ở 12. Đường đậm của dữ liệu Diviner nằm gần 100 K suốt đêm, tăng vọt sau 6 giờ lên khoảng 390 K lúc giữa trưa rồi lại giảm xuống khoảng 130 K lúc 18 giờ. Một đường mảnh của mô hình không có nhiệt dung bằng 0 K suốt đêm và tăng từ 6 giờ lên 382 K lúc giữa trưa. Hai đường nằm ngang đứt nét đánh dấu 217 K, giá trị trung bình, và 290 K, căn bậc bốn của trung bình của T mũ bốn.'

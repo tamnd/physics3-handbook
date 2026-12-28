@@ -1,0 +1,9 @@
+key: bernoulli1696
+type: article
+authors: [Johann Bernoulli]
+title: Problema novum ad cujus solutionem Mathematici invitantur
+journal: Acta Eruditorum
+year: 1696
+pages: "269"
+open: true
+note: The challenge, in Latin, printed in the June issue of the Leipzig journal. Given two points in a vertical plane, find the curve on which a body falling under its own weight goes from the upper to the lower in the shortest time. Bernoulli adds that the answer is a curve well known to geometers and is not the straight line. The solutions of Johann and Jacob Bernoulli, Leibniz and others followed in the issue of May 1697. F4 Chapter 13 cites it in the section on the brachistochrone.

@@ -10,6 +10,10 @@ title: Summary
 - The uncertainty matrix of the fitted parameters is the inverse of the curvature of $-\ln L$ at the minimum, $\mathsf{V} \approx \mathsf{H}^{-1} \approx (\mathsf{J}^\mathsf{T}\mathsf{J})^{-1}$. It is exact for a line, and toys confirm it for the decay and the resonance.
 - Fitted parameters are correlated. The height and the width of a peak have $r = -0.71$, because the readings fix the area well. Any result that uses two parameters needs the covariance.
 - When the readings have no stated uncertainty, scale $\mathsf{V}$ by $\chi^2/(n - m)$. That assumes the model is right. When the uncertainties are known, do not scale. The residuals of Eckerle4 run in long stretches of one sign, so its scaled uncertainties measure the misfit of the model.
+- A fit goes downhill from where it starts and stops in the first valley. The damped sine from 3.5 Hz converged to a false minimum with a chi-square 38 times too large. Start from the physics, fit from several starts, compare $\chi^2$ with $\nu$, and draw the curve between the readings.
+- In a long flat valley LM crawls, as on MGH09 for 192 steps. A false minimum can fit the readings well, as the curve of MGH09 with a pole between two readings did.
+- The problems of NIST test a program against certified answers. LM reached all three from both starts, with 7.3 to 9.6 digits of every parameter and more than 10 of the sum of squares. A method that compares sums of squares places a minimum to only about half the digits of the arithmetic.
+- The spectrum of a ringing glass is a peak of width $\Gamma = 1/(\pi\tau)$, and $Q = f_0/\Gamma$. A fit of the peak gives $Q$ to about 1%, but the model of the peak can shift $f_0$ by more than its uncertainty. A peak narrower than a bin cannot be fitted at all.
 
 ## Symbols
 
@@ -26,3 +30,5 @@ title: Summary
 | $\mathsf{H}$ | the matrix of second derivatives of $-\ln L$ at its minimum | @sec:nlf-covariance |
 | $\mathsf{V}$ | the uncertainty matrix of the fitted parameters | @sec:nlf-covariance |
 | $Q$ | the quality factor $f_0/\Gamma$ | @sec:nlf-covariance |
+| $A$ | the amplitude of the damped sine | @sec:nlf-traps |
+| $a_0$ | the height of the amplitude spectrum of a ring | @sec:nlf-resonance-lab |

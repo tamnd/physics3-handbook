@@ -1,0 +1,12 @@
+key: more1981
+type: article
+authors: [Jorge J. Moré, Burton S. Garbow, Kenneth E. Hillstrom]
+title: Testing Unconstrained Optimization Software
+journal: ACM Transactions on Mathematical Software
+volume: 7
+number: 1
+year: 1981
+pages: 17-41
+doi: 10.1145/355934.355936
+open: false
+note: A set of test functions for programs that minimise a sum of squares or a general function, each with fixed starting points, among them the function of Kowalik and Osborne that NIST keeps as MGH09. F6 Chapter 3, the valley of MGH09 and the notes.
