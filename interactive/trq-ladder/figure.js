@@ -7,15 +7,15 @@
    tan theta_min = 1/(2 mu_s). Neither the length nor the mass enters the rule, so they are not sliders. The start
    is the still (LAD_* of _s15_09d.py): 70 degrees and mu_s = 0.30, so the ladder stands and slips below 59.0 degrees.
    The drawing: the floor, the wall, the ladder with its rungs, the axis at the foot (a small circle with a dot), the
-   angle theta at the foot, and the four forces at their points, on one fixed scale (0.68 px for each newton, so F_g
-   is 80 px); an arrow shorter than 10 px is drawn 10 px long so that its head shows. The dashed lines and the two
+   angle theta at the foot, and the four forces at their points, on one fixed scale (1 px for each newton, so F_g
+   is 118 px); an arrow shorter than 10 px is drawn 10 px long so that its head shows. The dashed lines and the two
    double arrows give the lever arms about the foot, (L/2) cos theta and L sin theta, as in the still. When the
    floor cannot give the friction needed, the ladder slips: the friction is drawn in ink at its largest value
    mu_s F_N, a faint dashed ladder 6 degrees lower shows the way it goes (the foot out, the top down), and the word
    "slips" stands at the top left. The drawing shows whether the ladder slips, not how fast. */
 phbFigure("trq-ladder", (function () {
   var G = 9.81, M = 12, TOL = 1e-9, SLIP = 6;
-  var SW = 560, SH = 320, GY = 262, WX = 440, WT = 12, LP = 240, WD = 7, STEP = 22.4, KF = 0.68, AMIN = 10;
+  var SW = 560, SH = 350, GY = 262, WX = 440, WT = 12, LP = 240, WD = 7, STEP = 22.4, KF = 1.0, AMIN = 10;
   var YD = GY + 28, XL = WX + WT + 26;
   var WORDS = {
     stays: ["stays", "\u0111\u1ee9ng y\u00ean"],
@@ -121,10 +121,10 @@ phbFigure("trq-ladder", (function () {
       }
       // a force: an arrow of the length KF per newton (at least AMIN) from (x0, y0) along (ux, uy), or with its head
       // at (x0, y0) when head is true. Gives the tail and the head.
-      function force(c, hc, x0, y0, ux, uy, F, head) {
+      function force(c, hc, x0, y0, ux, uy, F, head, w) {
         var L = Math.max(KF * F, AMIN), a = head ? [x0 - L * ux, y0 - L * uy] : [x0, y0];
         var b = head ? [x0, y0] : [x0 + L * ux, y0 + L * uy];
-        out.push(arrow(c, hc, a[0], a[1], b[0], b[1], 2, 9));
+        out.push(arrow(c, hc, a[0], a[1], b[0], b[1], w || 2, 9));
         seg(a[0], a[1], b[0], b[1]);
         return { a: a, b: b, L: L };
       }
@@ -137,11 +137,11 @@ phbFigure("trq-ladder", (function () {
       boxes.push([20, GY, WX, GY + 7], [WX, 10, WX + WT, GY + 7]);
       seg(20, GY, WX, GY);
       var co = cosd(v.th), si = sind(v.th), foot = S(-LP * co, 0), top = S(0, LP * si), mid = S(-LP / 2 * co, LP / 2 * si);
-      // the lever arms about the foot: the line of the weight and the upright through the foot, down to the level
-      // arm (L/2) cos theta under the floor; the level of the foot and of the top behind the wall, with the upright
+      // the lever arms about the foot: the line of the weight and the upright through the foot under the floor,
+      // down to the level arm (L/2) cos theta (the arrow of the weight carries its line above the floor); the level of the foot and of the top behind the wall, with the upright
       // arm L sin theta between them
-      out.push(ln("muted", mid[0], mid[1], mid[0], YD + 5, dash), ln("muted", foot[0], GY + 8, foot[0], YD + 5, dash));
-      seg(mid[0], mid[1], mid[0], YD + 5); seg(foot[0], GY + 8, foot[0], YD + 5);
+      out.push(ln("muted", mid[0], GY + 8, mid[0], YD + 5, dash), ln("muted", foot[0], GY + 8, foot[0], YD + 5, dash));
+      seg(mid[0], GY + 8, mid[0], YD + 5); seg(foot[0], GY + 8, foot[0], YD + 5);
       if (mid[0] - foot[0] > 22) {
         var xm = (foot[0] + mid[0]) / 2;
         out.push(arrow("line", "fill-ink head", xm, YD, foot[0], YD, 1, 7), arrow("line", "fill-ink head", xm, YD, mid[0], YD, 1, 7));
@@ -156,7 +156,7 @@ phbFigure("trq-ladder", (function () {
       if (slips) ladder(v.th - SLIP, "muted", ' style="stroke-dasharray:4 3;stroke-width:1.2"', false);
       var lad = ladder(v.th, "line", ' style="stroke-width:2"', true);
       // the angle theta at the foot, between the floor and the ladder
-      var ra = Math.max(8, Math.min(22, 0.42 * LP * co)), q1 = on(foot[0], foot[1], ra, v.th);
+      var ra = Math.max(12, Math.min(22, 0.45 * LP * co)), q1 = on(foot[0], foot[1], ra, v.th);
       out.push('<path class="muted" d="M ' + f(foot[0] + ra) + " " + f(GY) + " A " + f(ra) + " " + f(ra) + " 0 0 0 " +
         f(q1[0]) + " " + f(q1[1]) + '" style="fill:none;stroke-width:1"/>');
       for (k = 0; k < 10; k++) {
@@ -167,8 +167,8 @@ phbFigure("trq-ladder", (function () {
       out.push(circ("dot", mid[0], mid[1], 2));
       var fg = force("force", "force head", mid[0], mid[1], 0, 1, m.FN, false);
       var fn = force("force", "force head", foot[0], foot[1], 0, -1, m.FN, false);
-      var ff = slips ? force("vel", "fill-ink head", foot[0], foot[1], 1, 0, m.most, true)
-        : force("force", "force head", foot[0], foot[1], 1, 0, m.need, true);
+      var ff = slips ? force("vel", "fill-ink head", foot[0] - 5, foot[1], 1, 0, m.most, true, 2.6)
+        : force("force", "force head", foot[0] - 5, foot[1], 1, 0, m.need, true);
       var fw = force("force", "force head", top[0], top[1], -1, 0, m.FW, false);
       out.push(circ("body", foot[0], foot[1], 4.6, ' style="stroke-width:1.2"'), circ("dot", foot[0], foot[1], 1.3));
       boxes.push([foot[0] - 6, foot[1] - 6, foot[0] + 6, foot[1] + 6]);
