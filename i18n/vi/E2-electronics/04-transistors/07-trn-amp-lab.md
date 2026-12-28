@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một bộ khuếch đại chạy bằng pin"
 source: content/E2-electronics/04-transistors/07-trn-amp-lab.md
-source_hash: "52d207ca"
+source_hash: "dc8a6a11"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ Bộ khuếch đại của chương đã được vẽ và tính toán. Trong b�
 2. *Đầu vào.* Card nên cấp một hình sin lớn so với nhiễu của nó, còn tầng cần khoảng $\qty{10}{mV}$. Một cầu chia áp gồm $\qty{10}{kΩ}$ ở trên và $\qty{220}{Ω}$ ở dưới làm được cả hai việc. Tầng có điện trở vào $\qty{47}{kΩ} \parallel \qty{10}{kΩ} \parallel (r_\pi + 151 \times \qty{100}{Ω}) = \qty{5.8}{kΩ}$, làm $\qty{220}{Ω}$ giảm còn $\qty{212}{Ω}$. Vì vậy $\qty{0.50}{V}$ từ card cho $\qty{10.4}{mV}$ ở điểm A trên @fig:trn-lab-setup. Kênh trái đọc chính điểm A, nên các con số này không cần chính xác.
 3. *Đầu ra.* Cực góp ở $\qty{4.5}{V}$, và card không bao giờ được thấy mức ấy. Tụ điện $\qty{10}{\mu F}$ chặn hiệu điện thế không đổi. Sau đó một cầu chia áp gồm hai điện trở $\qty{10}{kΩ}$ chia đôi tín hiệu. Đầu vào của card, $\qty{20}{kΩ}$, mắc song song với điện trở dưới và làm tỉ số thành $k = \qty{6.7}{kΩ}/\qty{16.7}{kΩ} = 0{,}40$. Khi nối pin, tụ điện được nạp, và kênh phải thấy một bước nhảy tới $0{,}40 \times \qty{4.5}{V} = \qty{1.8}{V}$. Bước nhảy tắt dần với hằng số thời gian bằng một phần năm giây. Chỉ cắm dây cáp của card sau khi đã nối pin, và rút nó ra trước.
 4. *Hệ số khuếch đại.* Tải gồm cầu chia áp và card, $\qty{16.7}{kΩ}$, mắc song song với $R_\mathrm{C}$ và $r_\mathrm{o}$: tổng cộng $\qty{3.57}{kΩ}$. Với $1/g_\mathrm{m} = \qty{27}{Ω}$, @eq:trn-degen cho $\qty{3.57}{kΩ}/\qty{127}{Ω} = 28$ ở giữa dải. Khi đó kênh phải đọc $28 \times \qty{10.4}{mV} \times 0{,}40 = \qty{0.12}{V}$, thấp hơn toàn thang nhiều.
-5. *Dải tần.* Tụ $\qty{22}{\mu F}$ chỉ nối thoát $\qty{820}{Ω}$ ở tần số cao. Dưới tần số góc của nó, hệ số khuếch đại giảm dần về $\qty{3.57}{kΩ}/\qty{947}{Ω} = 3{,}8$. Tần số góc là nơi tổng trở của tụ điện bằng $\qty{820}{Ω} \parallel \qty{127}{Ω} = \qty{110}{Ω}$, tức ở $1/(2\pi \times \qty{110}{Ω} \times \qty{22}{\mu F}) = \qty{66}{Hz}$. Hai tụ ghép có tần số góc dưới $\qty{3}{Hz}$. Hiệu ứng Miller, $29 \times \qty{4}{pF}$ được cấp từ $\qty{212}{Ω}$, chỉ tác động trên $\qty{6}{MHz}$. Vì vậy đồ thị phải phẳng từ vài trăm héc đến $\qty{20}{kHz}$.
-6. *Độ méo.* Khi có hồi tiếp âm ở cực phát, $\qty{10}{mV}$ ở đầu vào cho $\qty{0.29}{V}$ ở cực góp và 0,46 % hoạ âm bậc hai. Khi có dây nối tắt $\qty{100}{Ω}$, hệ số khuếch đại tăng lên $\qty{3.57}{kΩ} \times \qty{36.9}{mS} = 132$. Khi đó $\qty{10}{mV}$ cho $\qty{1.4}{V}$ và 10 %. Trong trường hợp này, giữ card ở $\qty{0.5}{V}$ trở xuống, nếu không kênh phải sẽ vượt toàn thang và cực góp tiến sát các giới hạn của nó.
+5. *Dải tần.* Tụ $\qty{22}{\mu F}$ chỉ nối thoát $\qty{820}{Ω}$ ở tần số cao. Dưới tần số gãy của nó, hệ số khuếch đại giảm dần về $\qty{3.57}{kΩ}/\qty{947}{Ω} = 3{,}8$. Tần số gãy là nơi tổng trở của tụ điện bằng $\qty{820}{Ω} \parallel \qty{127}{Ω} = \qty{110}{Ω}$, tức ở $1/(2\pi \times \qty{110}{Ω} \times \qty{22}{\mu F}) = \qty{66}{Hz}$. Hai tụ ghép có tần số gãy dưới $\qty{3}{Hz}$. Hiệu ứng Miller, $29 \times \qty{4}{pF}$ được cấp từ $\qty{212}{Ω}$, chỉ tác động trên $\qty{6}{MHz}$. Vì vậy đồ thị phải phẳng từ vài trăm héc đến $\qty{20}{kHz}$.
+6. *Độ méo.* Khi có hồi tiếp âm ở cực phát, $\qty{10}{mV}$ ở đầu vào cho $\qty{0.29}{V}$ ở cực góp và 0,46 % hoạ âm bậc hai. Khi có dây nối tắt $\qty{100}{Ω}$, @eq:trn-gain cho $\qty{3.57}{kΩ} \times \qty{36.9}{mS} = 132$. Tụ $\qty{22}{\mu F}$, có tổng trở $\qty{7.2}{Ω}$ ở $\qty{1}{kHz}$, giờ chỉ còn đứng cạnh $1/g_\mathrm{m} = \qty{27}{Ω}$ và lấy đi khoảng 4 %, nên hệ số khuếch đại vào khoảng 127. Dây nối tắt còn làm điện trở vào giảm xuống khoảng $\qty{2.8}{kΩ}$, và nút A giảm từ $\qty{10.4}{mV}$ xuống $\qty{10.0}{mV}$. Khi đó $\qty{0.50}{V}$ từ card cho $\qty{1.3}{V}$ ở cực góp và khoảng 9 %. Trong trường hợp này, giữ card ở $\qty{0.5}{V}$ trở xuống, nếu không kênh phải sẽ vượt toàn thang và cực góp tiến sát các giới hạn của nó.
 
 *Lắp đặt.*
 
@@ -38,7 +38,7 @@ Cách lắp đặt của @lab:trn-amp. Đầu ra trái của card cấp tín hi�
 1. Đặt card ở $\qty{0.50}{V}$, $\qty{1}{kHz}$. Với mỗi tần số trong kế hoạch, phát một hình sin trong một giây và ghi cả hai kênh. Một kế hoạch: $20$, $30$, $50$, $70$, $100$, $200$, $500$ Hz, $1$, $2$, $5$, $10$ và $20$ kHz.
 2. Từ nửa giây ở giữa của mỗi bản ghi, khớp biên độ ở tần số đã phát, như ở @lab:sig-bode. Hệ số khuếch đại là tỉ số hai biên độ, kênh phải chia kênh trái, rồi chia cho $k$.
 3. Ở $\qty{1}{kHz}$, phát các mức $0{,}1$, $0{,}2$, $0{,}5$ và $\qty{1.0}{V}$. Khớp cả hình sin lẫn hoạ âm bậc hai của nó với kênh phải. Khớp kênh trái theo cùng cách để biết chính card gây ra bao nhiêu độ méo.
-4. Rút card ra. Nối tắt $\qty{100}{Ω}$ bằng một dây, cắm card lại, và lặp lại bước 3 ở $0{,}1$, $0{,}2$ và $\qty{0.5}{V}$.
+4. Rút card ra. Nối tắt $\qty{100}{Ω}$ bằng một dây, cắm card lại, và lặp lại bước 3 ở $0{,}1$, $0{,}2$ và $\qty{0.5}{V}$. Đọc lại cả kênh trái, vì dây nối tắt làm thay đổi điện trở vào, và do đó cả nút A.
 
 *Phân tích.*
 
@@ -66,14 +66,16 @@ Cách lắp đặt của @lab:trn-amp. Đầu ra trái của card cấp tín hi�
 
 | card (V) | 0,1 | 0,2 | 0,5 | 1,0 |
 | --- | --- | --- | --- | --- |
+| nút A, có $\qty{100}{Ω}$ (mV) | 2,08 | 4,15 | 10,38 | 20,75 |
 | cực góp, có $\qty{100}{Ω}$ (V) | 0,058 | 0,116 | 0,29 | 0,58 |
-| $\mathrm{HD}_2$, có $\qty{100}{Ω}$ | 0,09 % | 0,18 % | 0,46 % | 0,93 % |
-| cực góp, nối tắt (V) | 0,27 | 0,55 | 1,39 | - |
-| $\mathrm{HD}_2$, nối tắt | 2,0 % | 4,0 % | 10,0 % | - |
+| $\mathrm{HD}_2$, có $\qty{100}{Ω}$ | 0,09 % | 0,18 % | 0,46 % | 0,92 % |
+| nút A, nối tắt (mV) | 2,00 | 4,00 | 10,01 | - |
+| cực góp, nối tắt (V) | 0,25 | 0,51 | 1,29 | - |
+| $\mathrm{HD}_2$, nối tắt | 1,9 % | 3,7 % | 9,2 % | - |
 
 ::: figure fig:trn-lab-record {fig=e2-04-lab-record width=1}
-Bản ghi mẫu của @lab:trn-amp, mô phỏng. (a) Hệ số khuếch đại theo tần số, với mô hình của tầng vẽ thành đường liền. Nó phẳng ở 28 từ vài trăm héc trở lên và giảm xuống dưới tần số góc gần $\qty{66}{Hz}$. (b) Độ méo hoạ âm bậc hai ở $\qty{1}{kHz}$ theo biên độ ở cực góp, khi có $\qty{100}{Ω}$ và khi có dây nối tắt nó. Cả hai tăng tỉ lệ với biên độ, và dây nối tắt làm độ méo tăng khoảng năm lần.
+Bản ghi mẫu của @lab:trn-amp, mô phỏng. (a) Hệ số khuếch đại theo tần số, với mô hình của tầng vẽ thành đường liền. Nó phẳng ở 28 từ vài trăm héc trở lên và giảm xuống dưới tần số gãy gần $\qty{66}{Hz}$. (b) Độ méo hoạ âm bậc hai ở $\qty{1}{kHz}$ theo biên độ ở cực góp, khi có $\qty{100}{Ω}$ và khi có dây nối tắt nó. Cả hai tăng tỉ lệ với biên độ, và dây nối tắt làm độ méo tăng khoảng năm lần.
 :::
 
-Trong bản ghi mẫu, hệ số khuếch đại giảm một nửa trong khoảng từ $\qty{50}{Hz}$ xuống $\qty{30}{Hz}$, đúng như bước 5 đã dự kiến. Khi có $\qty{100}{Ω}$, độ méo ở dưới 1 % cho tới hơn nửa vôn. Khi có dây nối tắt, cùng đầu ra ấy chịu độ méo lớn gấp khoảng năm lần. Ở khoảng $\qty{0.28}{V}$, tỉ số của hai độ méo là 4,6, gần với $1 + g_\mathrm{m} \times \qty{100}{Ω} = 4{,}7$. Một card thật tự gây thêm một chút méo, thường gần 0,01 %. Một linh kiện thật cũng có $\beta$ và hiệu điện thế Early riêng của nó.
+Trong bản ghi mẫu, hệ số khuếch đại giảm một nửa trong khoảng từ $\qty{50}{Hz}$ xuống $\qty{30}{Hz}$, đúng như bước 5 đã dự kiến. Khi có $\qty{100}{Ω}$, độ méo ở dưới 1 % cho tới hơn nửa vôn. Khi có dây nối tắt, cùng đầu ra ấy chịu độ méo lớn gấp khoảng năm lần. Ở $\qty{0.29}{V}$, đường thẳng qua các chấm rỗng cho 2,1 %, gấp 4,6 lần 0,46 % khi có $\qty{100}{Ω}$. Con số ấy gần với $1 + g_\mathrm{m} \times \qty{100}{Ω} = 4{,}7$. Một card thật tự gây thêm một chút méo, thường gần 0,01 %. Một linh kiện thật cũng có $\beta$ và hiệu điện thế Early riêng của nó.
 :::

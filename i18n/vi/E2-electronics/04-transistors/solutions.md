@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/04-transistors/solutions.md
-source_hash: "5d5531a9"
+source_hash: "9f1cf501"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,9 +53,8 @@ reviewed_by: ""
 ::: answer chk:trn-limits
 1. $V = 4 \times 0{,}05 \times \qty{25.7}{mV} = \qty{5.1}{mV}$, và đầu ra là $155 \times \qty{5.1}{mV} = \qty{0.80}{V}$.
 2. Đi xuống. Hiệu điện thế cực góp là $V_\mathrm{CC} - I_\mathrm{C}R_\mathrm{C}$, nên khi dòng điện tăng nhiều hơn thì hiệu điện thế giảm nhiều hơn. Với $\qty{10}{mV}$, cực góp giảm $\qty{1.9}{V}$ và chỉ tăng $\qty{1.3}{V}$.
-3. Tụ điện chịu một hiệu điện thế gấp $1 + A$ lần hiệu điện thế của cực gốc. Với hệ số khuếch đại 10, nó tác dụng như $11 \times \qty{4}{pF} = \qty{44}{pF}$, nhỏ hơn $\qty{620}{pF}$ mười bốn lần. Tần số góc cao hơn mười bốn lần.
+3. Tụ điện chịu một hiệu điện thế gấp $1 + A$ lần hiệu điện thế của cực gốc. Với hệ số khuếch đại 10, nó tác dụng như $11 \times \qty{4}{pF} = \qty{44}{pF}$, nhỏ hơn $\qty{620}{pF}$ mười bốn lần. Tần số gãy cao hơn mười bốn lần.
 :::
-
 
 ## Bài tập
 
@@ -237,11 +236,11 @@ vì $r_\pi/\beta = 1/g_\mathrm{m}$. Khi $\beta$ lớn, đây chính là @eq:trn-
 :::
 
 ::: solution exr:trn-pickup
-(a) Điện dung tác dụng như $(1 + 28) \times \qty{4}{pF} = \qty{116}{pF}$. Nó thấy $\qty{212}{Ω} \parallel \qty{5.8}{kΩ} = \qty{204}{Ω}$, nên tần số góc là $1/(2\pi \times \qty{204}{Ω} \times \qty{116}{pF}) = \qty{6.7}{MHz}$.
+(a) Điện dung tác dụng như $(1 + 28) \times \qty{4}{pF} = \qty{116}{pF}$. Nó thấy $\qty{212}{Ω} \parallel \qty{5.8}{kΩ} = \qty{204}{Ω}$, nên tần số gãy là $1/(2\pi \times \qty{204}{Ω} \times \qty{116}{pF}) = \qty{6.7}{MHz}$.
 
-(b) Bộ thu âm và tầng tạo thành một cầu chia áp: $\qty{5.8}{kΩ}/(\qty{100}{kΩ} + \qty{5.8}{kΩ}) = 5{,}5 \%$. Điện dung tác dụng như $38 \times \qty{4}{pF} = \qty{152}{pF}$, và nó thấy $\qty{100}{kΩ} \parallel \qty{5.8}{kΩ} = \qty{5.45}{kΩ}$. Tần số góc là $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{152}{pF}) = \qty{0.19}{MHz}$.
+(b) Bộ thu âm và tầng tạo thành một cầu chia áp: $\qty{5.8}{kΩ}/(\qty{100}{kΩ} + \qty{5.8}{kΩ}) = 5{,}5 \%$. Điện dung tác dụng như $38 \times \qty{4}{pF} = \qty{152}{pF}$, và nó thấy $\qty{100}{kΩ} \parallel \qty{5.8}{kΩ} = \qty{5.5}{kΩ}$. Tần số gãy là $1/(2\pi \times \qty{5.5}{kΩ} \times \qty{152}{pF}) = \qty{0.19}{MHz}$.
 
-(c) Tần số góc $\qty{20}{kHz}$ cần $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{20}{kHz}) = \qty{1.46}{nF}$, tức là $365 \times \qty{4}{pF}$. Vậy hệ số khuếch đại phải khoảng 360. Tầng đã bỏ mất 95 % tín hiệu của bộ thu âm trước khi khuếch đại. Đàn ghi-ta cần một điện trở vào cỡ một megaôm. Một tầng phát chung không cho được điện trở ấy, còn một bộ khuếch đại thuật toán ở Chương 5 thì cho được.
+(c) Tần số gãy $\qty{20}{kHz}$ cần $1/(2\pi \times \qty{5.5}{kΩ} \times \qty{20}{kHz}) = \qty{1.45}{nF}$, tức là $362 \times \qty{4}{pF}$. Vậy hệ số khuếch đại phải khoảng 360. Tầng đã bỏ mất 95 % tín hiệu của bộ thu âm trước khi khuếch đại. Đàn ghi-ta cần một điện trở vào cỡ một megaôm. Một tầng phát chung không cho được điện trở ấy, còn một bộ khuếch đại thuật toán ở Chương 5 thì cho được.
 :::
 
 ::: answer exr:trn-lab-corner

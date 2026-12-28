@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của một tranzito
 source: content/E2-electronics/04-transistors/06-trn-limits.md
-source_hash: "5e21ec42"
+source_hash: "366675a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,18 +29,18 @@ Hồi tiếp âm ở cực phát cũng giúp ở đây. Khi $R_\mathrm{E}$ khôn
 
 ## Phần dao động bị xén
 
-Hiệu điện thế không đổi của cực góp trên @fig:trn-amp là $\qty{4.9}{V}$, và tín hiệu dao động quanh mức đó. Đi xuống, cực góp không thể vượt qua mép vùng bão hoà, cao hơn cực phát ở $\qty{0.9}{V}$ khoảng $\qty{0.2}{V}$. Như vậy còn $\qty{3.8}{V}$. Đi lên, dòng điện không thể giảm dưới không. Khi không có tải, điều đó cho phép cực góp lên tới nguồn, cao hơn $\qty{4.1}{V}$. Với một tải $\qty{10}{kΩ}$ nối qua tụ ra, dòng điện của tải cũng lấy từ tranzito. Khi đó cực góp chỉ lên được $I_\mathrm{C}(R_\mathrm{C} \parallel R_\mathrm{L}) = \qty{0.88}{mA} \times \qty{3.2}{kΩ} = \qty{2.8}{V}$. Vượt quá các giới hạn này, đầu ra bị xén phẳng, như ở mức toàn thang của card âm thanh trong @sec:sig-sound-card. Khi khuếch đại tối đa, tầng đã méo nặng từ lâu trước khi bị xén. Khi có hồi tiếp âm, nó có thể bị xén trước.
+Đầu ra có thể lớn tới đâu? Hiệu điện thế không đổi của cực góp trên @fig:trn-amp là $\qty{4.9}{V}$, và tín hiệu dao động quanh mức đó. Đi xuống, cực góp không thể vượt qua mép vùng bão hoà, cao hơn cực phát ở $\qty{0.9}{V}$ khoảng $\qty{0.2}{V}$. Như vậy còn $\qty{3.8}{V}$. Đi lên, dòng điện không thể giảm dưới không. Khi không có tải, điều đó cho phép cực góp lên tới nguồn, cao hơn $\qty{4.1}{V}$. Với một tải $\qty{10}{kΩ}$ nối qua tụ ra, dòng điện của tải cũng lấy từ tranzito. Khi đó cực góp chỉ lên được $I_\mathrm{C}(R_\mathrm{C} \parallel R_\mathrm{L}) = \qty{0.88}{mA} \times \qty{3.2}{kΩ} = \qty{2.8}{V}$. Vượt quá các giới hạn này, đầu ra bị xén phẳng, như ở mức toàn thang của card âm thanh trong @sec:sig-sound-card. Khi khuếch đại tối đa, tầng đã méo nặng từ lâu trước khi bị xén. Khi có hồi tiếp âm, nó có thể bị xén trước.
 
 ## Điện dung bị nhân theo hệ số khuếch đại
 
 Bên trong tranzito, hai lớp chuyển tiếp có điện dung vài picôfara. Bảng thông số của 2N3904 cho nhiều nhất $\qty{4}{pF}$ giữa cực góp và cực gốc [@onsemi2021bjt]. Tụ điện nhỏ ấy nối đầu ra với đầu vào, mà đầu ra lại chuyển động ngược chiều, lớn gấp 155 lần. Một thay đổi $v$ ở cực gốc đặt $v(1 + 155)$ lên tụ điện. Vì thế nó lấy dòng điện như một tụ $156 \times \qty{4}{pF} = \qty{620}{pF}$ nối xuống đất. Sự nhân điện dung theo hệ số khuếch đại này gọi là *hiệu ứng Miller*.
 
-::: example ex:trn-miller (Tần số góc trên của bộ khuếch đại)
-*Bài toán.* Một micrô có điện trở Thévenin $\qty{2.0}{kΩ}$ cấp tín hiệu cho bộ khuếch đại trên @fig:trn-amp. Ước tính tần số góc trên do hiệu ứng Miller quyết định.
+::: example ex:trn-miller (Tần số gãy trên của bộ khuếch đại)
+*Bài toán.* Một micrô có điện trở Thévenin $\qty{2.0}{kΩ}$ cấp tín hiệu cho bộ khuếch đại trên @fig:trn-amp. Ước tính tần số gãy trên do hiệu ứng Miller quyết định.
 
-*Lời giải.* Nhìn từ tụ điện, nguồn và điện trở vào $\qty{2.9}{kΩ}$ mắc song song: $\qty{2.0}{kΩ} \parallel \qty{2.9}{kΩ} = \qty{1.2}{kΩ}$. Bộ lọc thông thấp gồm $\qty{1.2}{kΩ}$ và $\qty{620}{pF}$ có tần số góc $1/(2\pi \times \qty{1.2}{kΩ} \times \qty{620}{pF}) = \qty{0.21}{MHz}$.
+*Lời giải.* Nhìn từ tụ điện, nguồn và điện trở vào $\qty{2.9}{kΩ}$ mắc song song: $\qty{2.0}{kΩ} \parallel \qty{2.9}{kΩ} = \qty{1.2}{kΩ}$. Bộ lọc thông thấp gồm $\qty{1.2}{kΩ}$ và $\qty{620}{pF}$ có tần số gãy $1/(2\pi \times \qty{1.2}{kΩ} \times \qty{620}{pF}) = \qty{0.21}{MHz}$.
 
-*Kiểm tra.* Điện dung giữa cực gốc và cực phát cộng thêm vào $\qty{620}{pF}$, và tần số góc còn thấp hơn nữa. Nó vẫn cao hơn $\qty{20}{kHz}$ rất nhiều, nên hiệu ứng Miller không giới hạn một bộ khuếch đại âm thanh có hệ số khuếch đại này. Với một nguồn $\qty{100}{kΩ}$, như bộ thu âm của đàn ghi-ta, tần số góc sẽ giảm xuống $\qty{90}{kHz}$, và với hệ số khuếch đại lớn hơn thì giảm theo tỉ lệ.
+*Kiểm tra.* Điện dung giữa cực gốc và cực phát cộng thêm vào $\qty{620}{pF}$, và tần số gãy còn thấp hơn nữa. Nó vẫn cao hơn $\qty{20}{kHz}$ rất nhiều, nên hiệu ứng Miller không giới hạn một bộ khuếch đại âm thanh có hệ số khuếch đại này. Với một nguồn $\qty{100}{kΩ}$, như bộ thu âm của đàn ghi-ta, tần số gãy sẽ giảm xuống $\qty{90}{kHz}$, và với hệ số khuếch đại lớn hơn thì giảm theo tỉ lệ.
 :::
 
 ## Điều một tranzito không làm được

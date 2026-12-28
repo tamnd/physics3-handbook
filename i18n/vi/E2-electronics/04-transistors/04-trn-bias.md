@@ -1,7 +1,7 @@
 ---
 title: Điểm làm việc
 source: content/E2-electronics/04-transistors/04-trn-bias.md
-source_hash: "b1715a20"
+source_hash: "0f066efa"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Dòng điện cực góp là $I_\mathrm{E} \times 150/151$, cũng bằng $\qty{0
 *Kiểm tra.* Cầu chia áp mang $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, gấp hai mươi bảy lần dòng điện cực gốc $\qty{5.9}{\mu A}$. Hệ số khuếch đại lớn gấp ba chỉ làm dòng điện đổi 6 %, trong khi với một điện trở cực gốc nó đổi tới ba lần. Mô hình của 2N3904, với $V_\mathrm{BE}$ lấy từ @eq:trn-ic, cho $\qty{0.877}{mA}$ khi $\beta = 150$.
 :::
 
-Điện trở cực phát không chỉ đặt dòng điện. Giả sử dòng điện tăng lên vì một lí do nào đó. Cực phát khi ấy lên cao theo, và phần hiệu điện thế còn lại cho lớp chuyển tiếp của cực gốc giảm đi. Điều đó kéo dòng điện xuống lại. Tầng tự sửa dòng điện của mình. Đây là một ví dụ đầu tiên về *hồi tiếp âm*, mà Chương 6 sẽ bàn đầy đủ.
+Điện trở cực phát không chỉ đặt dòng điện. Nếu dòng điện tăng lên vì một lí do nào đó thì sao? Cực phát khi ấy lên cao theo, và phần hiệu điện thế còn lại cho lớp chuyển tiếp của cực gốc giảm đi. Điều đó kéo dòng điện xuống lại. Tầng tự sửa dòng điện của mình. Đây là một ví dụ đầu tiên về *hồi tiếp âm*, mà Chương 6 sẽ bàn đầy đủ.
 
 Cũng sự hồi tiếp ấy giữ điểm làm việc khi nhiệt độ thay đổi. Ở một dòng điện cố định, $V_\mathrm{BE}$ giảm khoảng $\qty{2}{mV}$ cho mỗi kelvin, như với điốt ở @sec:dio-shockley. Một tranzito nóng hơn $\qty{30}{K}$ cần ít hơn $\qty{60}{mV}$. Với $\qty{1.0}{kΩ}$ ở cực phát, dòng điện chỉ tăng khoảng $\qty{60}{mV}/\qty{1.055}{kΩ} = \qty{0.06}{mA}$, tức 6 %. Nếu không có điện trở cực phát, cũng $\qty{60}{mV}$ ấy ở một hiệu điện thế cực gốc cố định sẽ nhân dòng điện lên $\mathrm{e}^{\qty{60}{mV}/V_\mathrm{T}}$ lần, tức mười lần.
 

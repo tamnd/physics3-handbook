@@ -69,11 +69,11 @@ Một micrô cho các đỉnh $\qty{5}{mV}$. (a) Ước tính độ méo hoạ �
 :::
 
 ::: exercise exr:trn-pickup {level=2 kind=context}
-Lấy điện dung giữa cực góp và cực gốc bằng $\qty{4}{pF}$, và bỏ qua các điện dung khác. (a) Trong bài thực hành, tầng có hệ số khuếch đại 28 và được cấp từ $\qty{212}{Ω}$, với điện trở vào $\qty{5.8}{kΩ}$. Tìm tần số góc do hiệu ứng Miller quyết định. (b) Một bộ thu âm của đàn ghi-ta, coi như một nguồn có $\qty{100}{kΩ}$, cấp tín hiệu cho tầng của bài thực hành khi không có tải: hệ số khuếch đại 37, điện trở vào $\qty{5.8}{kΩ}$. Bao nhiêu phần hiệu điện thế của nó tới được tầng? Tìm tần số góc Miller. (c) Hệ số khuếch đại bằng bao nhiêu thì đưa tần số góc ấy xuống $\qty{20}{kHz}$? Với đàn ghi-ta, vấn đề nào ở câu (b) quan trọng hơn?
+Lấy điện dung giữa cực góp và cực gốc bằng $\qty{4}{pF}$, và bỏ qua các điện dung khác. (a) Trong bài thực hành, tầng có hệ số khuếch đại 28 và được cấp từ $\qty{212}{Ω}$, với điện trở vào $\qty{5.8}{kΩ}$. Tìm tần số gãy do hiệu ứng Miller quyết định. (b) Một bộ thu âm của đàn ghi-ta, coi như một nguồn có $\qty{100}{kΩ}$, cấp tín hiệu cho tầng của bài thực hành khi không có tải: hệ số khuếch đại 37, điện trở vào $\qty{5.8}{kΩ}$. Bao nhiêu phần hiệu điện thế của nó tới được tầng? Tìm tần số gãy Miller. (c) Hệ số khuếch đại bằng bao nhiêu thì đưa tần số gãy ấy xuống $\qty{20}{kHz}$? Với đàn ghi-ta, vấn đề nào ở câu (b) quan trọng hơn?
 :::
 
 ::: exercise exr:trn-lab-corner {level=2 kind=data}
-Dùng bản ghi mẫu của @lab:trn-amp. (a) Tìm hệ số khuếch đại ở giữa dải, là trung bình từ $\qty{1}{kHz}$ đến $\qty{20}{kHz}$. (b) Tìm nơi hệ số khuếch đại giảm còn $1/\sqrt2$ giá trị ấy. Nội suy giữa hai tần số gần nhất, trên thang logarit của tần số. (c) Tần số góc gần bằng $1/(2\pi RC)$ với $R = \qty{820}{Ω} \parallel (1/g_\mathrm{m} + \qty{100}{Ω})$ và $1/g_\mathrm{m} = \qty{27}{Ω}$. Tìm điện dung của tụ thoát mà bản ghi cho thấy. (d) Ở các tần số thấp nhất, hệ số khuếch đại của tầng giảm dần về giá trị nào?
+Dùng bản ghi mẫu của @lab:trn-amp. (a) Tìm hệ số khuếch đại ở giữa dải, là trung bình từ $\qty{1}{kHz}$ đến $\qty{20}{kHz}$. (b) Tìm nơi hệ số khuếch đại giảm còn $1/\sqrt2$ giá trị ấy. Nội suy giữa hai tần số gần nhất, trên thang logarit của tần số. (c) Tần số gãy gần bằng $1/(2\pi RC)$ với $R = \qty{820}{Ω} \parallel (1/g_\mathrm{m} + \qty{100}{Ω})$ và $1/g_\mathrm{m} = \qty{27}{Ω}$. Tìm điện dung của tụ thoát mà bản ghi cho thấy. (d) Ở các tần số thấp nhất, hệ số khuếch đại của tầng giảm dần về giá trị nào?
 :::
 
 ::: exercise exr:trn-battery-power {level=1 kind=computation}

@@ -40,7 +40,7 @@ The collector current is $I_\mathrm{E} \times 150/151 = \qty{0.88}{mA}$ too. The
 *Check.* The divider carries $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, twenty-seven times the base current of $\qty{5.9}{\mu A}$. A gain three times larger changes the current by 6 %, where the single base resistor changed it by a factor of three. The model of the 2N3904, with $V_\mathrm{BE}$ from @eq:trn-ic, gives $\qty{0.877}{mA}$ for $\beta = 150$.
 :::
 
-The emitter resistor does more than set the current. Suppose the current rises for any reason. The emitter then rises with it, and the voltage left for the junction of the base falls. That pulls the current back down. The stage corrects its own current, a first example of *negative feedback*, which Chapter 6 treats in full.
+The emitter resistor does more than set the current. What if the current rises for any reason? The emitter then rises with it, and the voltage left for the junction of the base falls. That pulls the current back down. The stage corrects its own current, a first example of *negative feedback*, which Chapter 6 treats in full.
 
 The same feedback holds the point against heat. $V_\mathrm{BE}$ falls by about $\qty{2}{mV}$ for each kelvin at a fixed current, as for the diode of @sec:dio-shockley. A transistor warmer by $\qty{30}{K}$ needs $\qty{60}{mV}$ less. With $\qty{1.0}{kΩ}$ in the emitter, the current rises by only about $\qty{60}{mV}/\qty{1.055}{kΩ} = \qty{0.06}{mA}$, or 6 %. Without the emitter resistor, the same $\qty{60}{mV}$ at a fixed base voltage would multiply the current by $\mathrm{e}^{\qty{60}{mV}/V_\mathrm{T}}$, ten times.
 

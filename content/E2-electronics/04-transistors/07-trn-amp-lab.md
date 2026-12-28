@@ -16,7 +16,7 @@ The amplifier of this chapter has been drawn and computed. In this lab you build
 3. *The output.* The collector sits at $\qty{4.5}{V}$, and the card must never see that. The capacitor of $\qty{10}{\mu F}$ blocks the steady voltage. A divider of two $\qty{10}{kΩ}$ then halves the signal. The input of the card, $\qty{20}{kΩ}$, sits in parallel with the lower one and makes the ratio $k = \qty{6.7}{kΩ}/\qty{16.7}{kΩ} = 0.40$. When the battery is joined, the capacitor charges, and the right channel sees a jump of up to $0.40 \times \qty{4.5}{V} = \qty{1.8}{V}$. The jump dies away with a time constant of a fifth of a second. Plug in the cable of the card only after the battery, and unplug it first.
 4. *The gain.* The load of the divider and the card, $\qty{16.7}{kΩ}$, is in parallel with $R_\mathrm{C}$ and $r_\mathrm{o}$: together $\qty{3.57}{kΩ}$. With $1/g_\mathrm{m} = \qty{27}{Ω}$, @eq:trn-degen gives $\qty{3.57}{kΩ}/\qty{127}{Ω} = 28$ in the middle of the band. The right channel then reads $28 \times \qty{10.4}{mV} \times 0.40 = \qty{0.12}{V}$, well below the full scale.
 5. *The band.* The $\qty{22}{\mu F}$ bypasses the $\qty{820}{Ω}$ only at high frequencies. Below its corner the gain falls towards $\qty{3.57}{kΩ}/\qty{947}{Ω} = 3.8$. The corner is where the capacitor matches $\qty{820}{Ω} \parallel \qty{127}{Ω} = \qty{110}{Ω}$, at $1/(2\pi \times \qty{110}{Ω} \times \qty{22}{\mu F}) = \qty{66}{Hz}$. The two coupling capacitors have corners below $\qty{3}{Hz}$. The Miller effect, $29 \times \qty{4}{pF}$ fed from $\qty{212}{Ω}$, acts only above $\qty{6}{MHz}$. So the plot should be flat from a few hundred hertz to $\qty{20}{kHz}$.
-6. *The distortion.* With degeneration, $\qty{10}{mV}$ in gives $\qty{0.29}{V}$ at the collector and 0.46 % of second harmonic. With a wire across the $\qty{100}{Ω}$, the gain rises to $\qty{3.57}{kΩ} \times \qty{36.9}{mS} = 132$. Then $\qty{10}{mV}$ gives $\qty{1.4}{V}$ and 10 %. Keep the card at or below $\qty{0.5}{V}$ in that case, or the right channel goes beyond the full scale and the collector nears its limits.
+6. *The distortion.* With degeneration, $\qty{10}{mV}$ in gives $\qty{0.29}{V}$ at the collector and 0.46 % of second harmonic. With a wire across the $\qty{100}{Ω}$, @eq:trn-gain gives $\qty{3.57}{kΩ} \times \qty{36.9}{mS} = 132$. The $\qty{22}{\mu F}$, $\qty{7.2}{Ω}$ at $\qty{1}{kHz}$, now sits beside $1/g_\mathrm{m} = \qty{27}{Ω}$ alone and takes about 4 %, so the gain is about 127. The wire also lowers the input resistance to about $\qty{2.8}{kΩ}$, and node A falls from $\qty{10.4}{mV}$ to $\qty{10.0}{mV}$. Then $\qty{0.50}{V}$ from the card gives $\qty{1.3}{V}$ at the collector and about 9 %. Keep the card at or below $\qty{0.5}{V}$ in that case, or the right channel goes beyond the full scale and the collector nears its limits.
 
 *Set-up.*
 
@@ -34,7 +34,7 @@ The set-up of @lab:trn-amp. The left output of the card drives the divider of $\
 1. Set the card to $\qty{0.50}{V}$ at $\qty{1}{kHz}$. For each frequency of the plan, play a sine for one second and record both channels. A plan: $20$, $30$, $50$, $70$, $100$, $200$, $500$ Hz, $1$, $2$, $5$, $10$ and $20$ kHz.
 2. From the middle half second of each record, fit the amplitude at the frequency played, as in @lab:sig-bode. The gain is the ratio of the amplitudes, right over left, divided by $k$.
 3. At $\qty{1}{kHz}$, play the levels $0.1$, $0.2$, $0.5$ and $\qty{1.0}{V}$. Fit both the sine and its second harmonic to the right channel. Fit the left channel the same way, to see how much distortion the card itself brings.
-4. Unplug the card. Put a wire across the $\qty{100}{Ω}$, plug in again, and repeat step 3 at $0.1$, $0.2$ and $\qty{0.5}{V}$.
+4. Unplug the card. Put a wire across the $\qty{100}{Ω}$, plug in again, and repeat step 3 at $0.1$, $0.2$ and $\qty{0.5}{V}$. Read the left channel again too, since the wire changes the input resistance and so node A.
 
 *Analysis.*
 
@@ -62,14 +62,16 @@ The set-up of @lab:trn-amp. The left output of the card drives the divider of $\
 
 | card (V) | 0.1 | 0.2 | 0.5 | 1.0 |
 | --- | --- | --- | --- | --- |
+| node A, with $\qty{100}{Ω}$ (mV) | 2.08 | 4.15 | 10.38 | 20.75 |
 | collector, with $\qty{100}{Ω}$ (V) | 0.058 | 0.116 | 0.29 | 0.58 |
-| $\mathrm{HD}_2$, with $\qty{100}{Ω}$ | 0.09 % | 0.18 % | 0.46 % | 0.93 % |
-| collector, wire across (V) | 0.27 | 0.55 | 1.39 | - |
-| $\mathrm{HD}_2$, wire across | 2.0 % | 4.0 % | 10.0 % | - |
+| $\mathrm{HD}_2$, with $\qty{100}{Ω}$ | 0.09 % | 0.18 % | 0.46 % | 0.92 % |
+| node A, wire across (mV) | 2.00 | 4.00 | 10.01 | - |
+| collector, wire across (V) | 0.25 | 0.51 | 1.29 | - |
+| $\mathrm{HD}_2$, wire across | 1.9 % | 3.7 % | 9.2 % | - |
 
 ::: figure fig:trn-lab-record {fig=e2-04-lab-record width=1}
 The sample record of @lab:trn-amp, simulated. (a) The gain against the frequency, with the model of the stage as a line. It is flat at 28 from a few hundred hertz up and falls below the corner near $\qty{66}{Hz}$. (b) The second-harmonic distortion at $\qty{1}{kHz}$ against the amplitude at the collector, with the $\qty{100}{Ω}$ in place and with a wire across it. Both grow in proportion to the amplitude, and the wire raises them about five times.
 :::
 
-The gain halves between $\qty{50}{Hz}$ and $\qty{30}{Hz}$ in the sample record, as step 5 expected. With the $\qty{100}{Ω}$ in place the distortion stays below 1 % up to more than half a volt. With the wire, the same output costs about five times as much distortion. At about $\qty{0.28}{V}$ the ratio of the two is 4.6, close to $1 + g_\mathrm{m} \times \qty{100}{Ω} = 4.7$. A real card adds a little distortion of its own, often near 0.01 %. A real part has its own $\beta$ and Early voltage too.
+The gain halves between $\qty{50}{Hz}$ and $\qty{30}{Hz}$ in the sample record, as step 5 expected. With the $\qty{100}{Ω}$ in place the distortion stays below 1 % up to more than half a volt. With the wire, the same output costs about five times as much distortion. At $\qty{0.29}{V}$ the line through the open dots gives 2.1 %, 4.6 times the 0.46 % with the $\qty{100}{Ω}$. That is close to $1 + g_\mathrm{m} \times \qty{100}{Ω} = 4.7$. A real card adds a little distortion of its own, often near 0.01 %. A real part has its own $\beta$ and Early voltage too.
 :::

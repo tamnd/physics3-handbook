@@ -234,9 +234,9 @@ since $r_\pi/\beta = 1/g_\mathrm{m}$. For large $\beta$ this is @eq:trn-degen.
 ::: solution exr:trn-pickup
 (a) The capacitance acts as $(1 + 28) \times \qty{4}{pF} = \qty{116}{pF}$. It sees $\qty{212}{Ω} \parallel \qty{5.8}{kΩ} = \qty{204}{Ω}$, so the corner is $1/(2\pi \times \qty{204}{Ω} \times \qty{116}{pF}) = \qty{6.7}{MHz}$.
 
-(b) The pickup and the stage form a divider: $\qty{5.8}{kΩ}/(\qty{100}{kΩ} + \qty{5.8}{kΩ}) = 5.5 \%$. The capacitance acts as $38 \times \qty{4}{pF} = \qty{152}{pF}$, and it sees $\qty{100}{kΩ} \parallel \qty{5.8}{kΩ} = \qty{5.45}{kΩ}$. The corner is $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{152}{pF}) = \qty{0.19}{MHz}$.
+(b) The pickup and the stage form a divider: $\qty{5.8}{kΩ}/(\qty{100}{kΩ} + \qty{5.8}{kΩ}) = 5.5 \%$. The capacitance acts as $38 \times \qty{4}{pF} = \qty{152}{pF}$, and it sees $\qty{100}{kΩ} \parallel \qty{5.8}{kΩ} = \qty{5.5}{kΩ}$. The corner is $1/(2\pi \times \qty{5.5}{kΩ} \times \qty{152}{pF}) = \qty{0.19}{MHz}$.
 
-(c) A corner of $\qty{20}{kHz}$ needs $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{20}{kHz}) = \qty{1.46}{nF}$, which is $365 \times \qty{4}{pF}$. So the gain would be about 360. The stage throws away 95 % of the signal of the pickup before any gain. A guitar needs an input resistance of about a megohm. A single common-emitter stage cannot give it, and an op-amp of Chapter 5 can.
+(c) A corner of $\qty{20}{kHz}$ needs $1/(2\pi \times \qty{5.5}{kΩ} \times \qty{20}{kHz}) = \qty{1.45}{nF}$, which is $362 \times \qty{4}{pF}$. So the gain would be about 360. The stage throws away 95 % of the signal of the pickup before any gain. A guitar needs an input resistance of about a megohm. A single common-emitter stage cannot give it, and an op-amp of Chapter 5 can.
 :::
 
 ::: answer exr:trn-lab-corner
