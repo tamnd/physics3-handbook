@@ -4126,6 +4126,76 @@
   dim: 1
   unit: 1
   home: E3/09-fabry-perot
+- symbol: 'L'
+  name: distance between the mirrors of a cavity
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: '\nu_m'
+  name: frequency of a mode of a cavity
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: 'R_1'
+  name: reflectance of the first mirror of a cavity
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'R_2'
+  name: reflectance of the second mirror of a cavity
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'W'
+  name: energy stored in a cavity
+  dim: M L^2 T^-2
+  unit: J
+  home: E3/09-fabry-perot
+- symbol: 'W_0'
+  name: energy stored in a cavity at the start
+  dim: M L^2 T^-2
+  unit: J
+  home: E3/09-fabry-perot
+- symbol: '\tau'
+  name: storage time of a cavity
+  dim: T
+  unit: s
+  home: E3/09-fabry-perot
+- symbol: '\tau_0'
+  name: storage time of an empty cavity
+  dim: T
+  unit: s
+  home: E3/09-fabry-perot
+- symbol: 'r_1'
+  name: field reflection of the input mirror
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'r'
+  name: field reflection of a mirror
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'k'
+  name: number of round trips
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'D'
+  name: distance from the image of the focus to the card
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'S'
+  name: step of the squared radius from one ring to the next
+  dim: L^2
+  unit: m^2
+  home: E3/09-fabry-perot
+- symbol: '\alpha'
+  name: part of the light absorbed on each metre of path
+  dim: L^-1
+  unit: 1/m
+  home: E3/09-fabry-perot
 
 # A1 Astronomy
 
@@ -6088,6 +6158,116 @@
   dim: M
   unit: kg
   home: Q1/10-space-quantization
+- symbol: '\lambda'
+  name: de Broglie wavelength of a particle
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: p
+  name: momentum of a particle and of its matter wave
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q1/11-matter-waves
+- symbol: E
+  name: total energy of a free particle
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/11-matter-waves
+- symbol: '\nu'
+  name: frequency of a matter wave
+  dim: T^-1
+  unit: Hz
+  home: Q1/11-matter-waves
+- symbol: V
+  name: accelerating voltage of an electron beam
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: K
+  name: kinetic energy of an accelerated electron
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/11-matter-waves
+- symbol: 'v_\mathrm{p}'
+  name: phase velocity of a matter wave
+  dim: L T^-1
+  unit: m/s
+  home: Q1/11-matter-waves
+- symbol: 'v_\mathrm{g}'
+  name: group velocity of a matter wave
+  dim: L T^-1
+  unit: m/s
+  home: Q1/11-matter-waves
+- symbol: '\omega'
+  name: angular frequency of a matter wave
+  dim: T^-1
+  unit: rad/s
+  home: Q1/11-matter-waves
+- symbol: k
+  name: wave number of a matter wave
+  dim: L^-1
+  unit: rad/m
+  home: Q1/11-matter-waves
+- symbol: '\theta'
+  name: angle of a diffracted beam from the incoming beam
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: d
+  name: spacing of the rows or planes of atoms of a crystal
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: n
+  name: order of a diffracted beam
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
+- symbol: 'V_0'
+  name: inner potential of a crystal for electrons
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: '\theta_\mathrm{B}'
+  name: Bragg angle of a set of planes
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: L
+  name: distance from a film or from slits to the plate
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: D
+  name: diameter of a diffraction ring
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: a
+  name: side of the cubic cell of a crystal
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: P
+  name: voltage from the spark gap of Thomson's camera
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: k
+  name: product of the diameter of a ring and the square root of the corrected voltage
+  dim: M^1/2 L^2 T^-3/2 I^-1/2
+  unit: m V^1/2
+  home: Q1/11-matter-waves
+- symbol: '\psi'
+  name: probability amplitude of a particle
+  dim: L^-3/2
+  unit: m^-3/2
+  home: Q1/11-matter-waves
+- symbol: '\mathrm{d}P'
+  name: probability of finding a particle in a small volume
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
 
 # T1 Thermal Physics
 - symbol: T
@@ -7449,11 +7629,6 @@
   dim: T
   unit: s
   home: R1/02-the-two-postulates
-- symbol: '\Delta t'
-  name: lag of the front clock behind the rear clock
-  dim: T
-  unit: s
-  home: R1/02-the-two-postulates
 - symbol: '\Psi'
   name: wave function in one dimension
   dim: L^-1/2
@@ -7592,6 +7767,34 @@
   dim: M L^2 T^-3 I^-2
   unit: Ω
   home: E2/01-circuits-as-models
+
+# E2 chapter 2, Signals in time and frequency
+
+- symbol: 'H(\omega)'
+  name: frequency response of a network
+  dim: 1
+  unit: 1
+  home: E2/02-signals-in-time-and-frequency
+- symbol: '\omega_\mathrm{c}'
+  name: corner angular frequency of a first-order filter
+  dim: T^-1
+  unit: rad/s
+  home: E2/02-signals-in-time-and-frequency
+- symbol: 'f_\mathrm{c}'
+  name: corner frequency of a first-order filter
+  dim: T^-1
+  unit: Hz
+  home: E2/02-signals-in-time-and-frequency
+- symbol: 'G_\mathrm{dB}'
+  name: gain in decibels
+  dim: 1
+  unit: 1
+  home: E2/02-signals-in-time-and-frequency
+- symbol: 'x'
+  name: frequency over the resonance frequency
+  dim: 1
+  unit: 1
+  home: E2/02-signals-in-time-and-frequency
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T
@@ -7657,19 +7860,6 @@
   dim: T
   unit: s
   home: Q2/01-the-wave-function
-
-# R1 chapter 3, Time dilation and length contraction
-
-- symbol: '\Delta t_0'
-  name: time between two events on the one clock that is present at both
-  dim: T
-  unit: s
-  home: R1/03-time-dilation-and-length-contraction
-- symbol: '\Delta t'
-  name: time between the same two events by the clocks of a frame in which that clock moves
-  dim: T
-  unit: s
-  home: R1/03-time-dilation-and-length-contraction
 - symbol: '\tau'
   name: mean life of an unstable particle at rest
   dim: T
@@ -7695,3 +7885,168 @@
   dim: L
   unit: m
   home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{near}'
+  name: width of the near face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{rear}'
+  name: width of the rear face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\alpha'
+  name: angle by which a moving cube seems turned
+  dim: 1
+  unit: rad
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{r}'
+  name: number of muons counted on the roof
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{f}'
+  name: number of muons counted at the foot
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'R'
+  name: ratio of the rate at the foot to the rate on the roof
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'E'
+  name: energy of a stationary state
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'E_n'
+  name: energy of the state number n
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'a'
+  name: width of a box or of a well
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: 'n'
+  name: number of a state
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'c_n'
+  name: amplitude of a state in a superposition
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\xi'
+  name: place in units of the width of a box
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\varepsilon_0'
+  name: natural unit of energy of a well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'T'
+  name: period of the density of two states
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states
+- symbol: 'T_\mathrm{rev}'
+  name: revival time of a box
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states
+- symbol: 'U_0'
+  name: depth of a finite well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'k'
+  name: wave number inside a well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/02-stationary-states
+- symbol: '\kappa'
+  name: constant of the tail outside a well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/02-stationary-states
+- symbol: 'z'
+  name: half of the phase of the wave across a well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\zeta'
+  name: half width of a well in tail lengths
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'z_0'
+  name: depth of a well as a pure number
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'N'
+  name: number of bound states of a well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'P_\mathrm{out}'
+  name: probability to find a bound particle outside its well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'B'
+  name: binding energy of a particle in a well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'v_\mathrm{max}'
+  name: largest speed of the mean position
+  dim: L T^-1
+  unit: m/s
+  home: Q2/02-stationary-states
+- symbol: '\psi_n'
+  name: state number n of a well
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/02-stationary-states
+- symbol: 'h'
+  name: step of a grid
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: '\varepsilon'
+  name: energy unit of a grid
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: '\Delta'
+  name: tunnel splitting of a pair of levels
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'b'
+  name: width of a barrier between two wells
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{e}'
+  name: energy of the even state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{o}'
+  name: energy of the odd state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 't_\mathrm{over}'
+  name: time for the way over to the other well
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states

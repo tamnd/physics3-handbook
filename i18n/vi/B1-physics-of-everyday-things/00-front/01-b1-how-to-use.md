@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/B1-physics-of-everyday-things/00-front/01-b1-how-to-use.md
-source_hash: "03dd7a4e"
+source_hash: "e49492a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Bạn làm phần lớn các bài thực hành tại nhà, trong bếp, ngoài s
 | Một cây đàn guitar, hoặc một dây đàn guitar bằng thép trên một tấm gỗ với hai con vít | 9 | 8 |
 | Một bình cầu hoặc một cốc nước tròn, một vòi tưới vườn có đầu phun sương, một cốc nước có vài giọt sữa, một tấm phim phân cực hoặc một kính râm phân cực | 10 | 5 |
 | Một bo mạch ESP32 với một cảm biến BME280 đo nhiệt độ, độ ẩm và áp suất, một cáp USB, một chai nhựa trong | 11 | 12 |
-| Trứng sống, túi nhựa, bìa cứng, ống hút, một cái đệm | 12 | 2 |
+| Trứng sống, túi nhựa, giấy in, giấy báo, bìa mỏng, một cái đệm | 12 | 2 |
 | Một chiếc xe đạp | 5 | xe đạp của bạn |
 
 ::: figure fig:b1-kit-map {fig=b1-front-kit-map width=1 alt="A grid with the fourteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone is used in all twelve chapters. The tape measure is used in Chapters 1, 2, 3, 5, 9 and 12, the tripod in Chapters 1, 3, 5, 8 and 10. Each of the last eight items is used in one or two chapters."}

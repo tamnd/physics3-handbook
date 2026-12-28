@@ -36,7 +36,7 @@ $$
 Marks made at once at the two ends would be the same distance apart, since every point of the rod moves at the same speed.
 :::
 
-::: figure fig:tdl-rod {fig=r1-03-rod width=1}
+::: figure fig:tdl-rod {fig=r1-03-rod width=1 interactive=tdl-rod}
 A rod of length $L_0$ at rest on the platform, and a clock that moves along it at $v = 0.6c$. (a) The frame of the platform: the clock takes $L_0/v$ to pass the rod, and its own reading grows by $L_0/(\gamma v)$. (b) The frame of the clock: the rod moves to the left at $v$, and its two ends pass the clock $L_0/(\gamma v)$ apart. The rod is $L_0/\gamma$ long, $0.8L_0$ here.
 :::
 

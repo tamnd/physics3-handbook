@@ -19,7 +19,7 @@ Hãy theo ánh sáng phản xạ ở mỗi mặt phân cách, với bước són
 Mặt thứ ba đi từ chiết suất thấp sang cao, nên phản xạ ở đó đổi dấu. Ánh sáng phản xạ ở đó đã đi qua hai màng hai lần, tức một bước sóng, và một vòng trọn không thay đổi gì. Vậy nó cũng đi ra với nửa vòng, cùng pha với các chùm kia. Mọi mặt phân cách đều như vậy. Mọi chùm phản xạ cộng lại, và chồng lớp đủ nhiều lớp phản xạ gần như toàn bộ ánh sáng.
 
 ::: figure fig:fpi-stack {fig=e3-09-stack width=1}
-Chồng lớp một phần tư bước sóng gồm titan điôxit, $n_\mathrm{H} = 2{,}35$, và silica, $n_\mathrm{L} = 1{,}46$, trên thủy tinh có $n_\mathrm{s} = 1{,}52$, thiết kế cho $\lambda_0 = \qty{550}{nm}$. (a) Các lớp dày \qty{58.5}{nm} và \qty{94.2}{nm}. Các chùm phản xạ ở mọi mặt phân cách đi ra cùng pha. (b) Độ phản xạ ở \qty{550}{nm} theo số cặp lớp $N$. Thủy tinh trần phản xạ 0,043, còn 1, 2, 5 và 10 cặp phản xạ 0,354, 0,675, 0,978 và 0,9998.
+Chồng lớp một phần tư bước sóng gồm titan điôxit, $n_\mathrm{H} = 2{,}35$, và silica, $n_\mathrm{L} = 1{,}46$, trên thủy tinh có $n_\mathrm{s} = 1{,}52$, thiết kế cho $\lambda_0 = \qty{550}{nm}$. (a) Các lớp dày \qty{58.5}{nm} và \qty{94.2}{nm}. Các chùm phản xạ ở mọi mặt phân cách đi ra cùng pha. (b) Độ phản xạ ở \qty{550}{nm} theo số cặp lớp $N$. Thủy tinh trần phản xạ 0,043, còn 1, 2, 5 và 10 cặp phản xạ 0,354; 0,675; 0,978 và 0,9998.
 :::
 
 Cộng nhiều chùm cần cẩn thận, vì mỗi chùm còn phản xạ đi lại bên trong chồng lớp. Sau đây là cách gọn để theo dõi mọi lần phản xạ.

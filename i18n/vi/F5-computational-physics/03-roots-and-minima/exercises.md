@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/03-roots-and-minima/exercises.md
-source_hash: "06afce28"
+source_hash: "9924c08f"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,4 +42,24 @@ Bài tập này dẫn ra định luật sai số @eq:rts-secant-error của phư
 
 ::: exercise exr:rts-beam {level=2 kind=computation}
 Một cây thước bị kẹp ở một đầu và tự do ở đầu kia dao động theo các mode. Với một cây thước dài $L$, mode $n$ có $kL = x_n$, trong đó $x_n$ là nghiệm thứ $n$ của $\cos x \cosh x + 1 = 0$. Tần số tăng theo $x_n^2$. (a) Viết một hàm đi dọc $[0; 12]$ với bước 0,5, tìm các khoảng mà $f$ đổi dấu, và gọi `Safe` trên từng khoảng. Hãy cho bốn nghiệm đầu tiên. (b) Chứng minh rằng với $x$ lớn, các nghiệm tiến tới $(2n - 1)\pi/2$, và hãy so sánh. (c) Tỉ số giữa tần số thứ hai và tần số thứ nhất là bao nhiêu? (d) Ở đây một bước bằng 2 vẫn tìm được cả bốn nghiệm. Vì sao một bước quá lớn có thể bỏ sót hai nghiệm của một hàm, và bạn sẽ chọn bước như thế nào?
+:::
+
+## Cực tiểu
+
+::: exercise exr:rts-golden-ratio {level=2 kind=derivation}
+(a) Một khoảng chứa $[0, 1]$ có hai điểm bên trong tại $1 - r$ và $r$, với $\tfrac12 < r < 1$. Phần $[r, 1]$ bị bỏ đi. Chứng minh rằng điểm cũ $1 - r$ nằm ở một vị trí mà cùng quy tắc ấy chọn trong khoảng chứa mới chỉ khi $r^2 = 1 - r$. (b) Cần bao nhiêu bước lát cắt vàng để thu một khoảng chứa dài 1 xuống còn $10^{-8}$? Đó là bao nhiêu lần tính, và phương pháp chia đôi tìm nghiệm sẽ cần bao nhiêu lần? So sánh với lần chạy `Golden` trong @sec:rts-minima. (c) Vì sao với cực tiểu của thế Lennard-Jones, dung sai $10^{-12}$ không tốt hơn $10^{-8}$?
+:::
+
+## Nghiệm trong vật lí
+
+::: exercise exr:rts-wien-frequency {level=2 kind=computation}
+Tính trên một đơn vị tần số, định luật Planck có dạng $u_\nu = (8\pi h\nu^3/c^3)/(e^{h\nu/(kT)} - 1)$. (a) Với $x = h\nu/(kT)$, chứng minh rằng đỉnh của $u_\nu$ thỏa mãn $x = 3(1 - e^{-x})$. (b) Tìm nghiệm khác 0 bằng `Bisect` hoặc `Newton`, rồi cho giá trị $\nu_\mathrm{max}/T$ theo Hz/K. (c) Chứng minh rằng ở cùng một nhiệt độ, $\lambda_\mathrm{max}\nu_\mathrm{max} = 0{,}568\,c$, trong đó $\lambda_\mathrm{max}$ là đỉnh của @eq:rts-wien. Vì sao tích đó không bằng $c$?
+:::
+
+::: exercise exr:rts-l2 {level=2 kind=computation}
+Điểm L2 nằm trên đường thẳng đi từ Mặt Trời qua Trái Đất, ở phía bên kia Trái Đất, cách Trái Đất một khoảng $r$. Kính viễn vọng không gian James Webb bay quanh điểm này. (a) Trong các đơn vị của @sec:rts-physics, chứng minh rằng điều kiện cân bằng ở đó là $(1 - \mu)/(1 + r)^2 + \mu/r^2 - (1 - \mu + r) = 0$. (b) Chứng minh rằng ước lượng Hill @eq:rts-hill cũng đúng cho L2. (c) Giải điều kiện cân bằng bằng `Safe` trên $[r_\mathrm{H}/2, 2r_\mathrm{H}]$ với $\mu = 3{,}040423 \times 10^{-6}$, rồi cho khoảng cách theo km. L2 gần hơn hay xa hơn ước lượng Hill, và so với L1 thì sao?
+:::
+
+::: exercise exr:rts-well-count {level=2 kind=derivation}
+(a) Từ @eq:rts-well-smooth, chứng minh rằng một giếng thế hữu hạn có ít nhất một mức chẵn, dù $z_0$ nhỏ đến đâu. (b) Chứng minh rằng giếng có $\lceil 2z_0/\pi \rceil$ mức. (c) Với $z_0 = 0{,}5$, tìm mức năng lượng và cho biết nó nằm dưới miệng giếng bao nhiêu, tính theo phần của $V_0$. (d) Giếng của @sec:rts-physics, rộng $1{,}00$ nm, phải sâu bao nhiêu để có mức thứ hai? So sánh với mức thấp nhất của giếng vô hạn có cùng bề rộng.
 :::

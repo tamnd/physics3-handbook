@@ -1,0 +1,8 @@
+# Typed from Richards (2010), Relationship between speed and risk of fatal injury, DfT Road Safety Web Publication 16, by data/B1/pedestrian-risk/fetch.py; Table A2.2 (page 38); pedestrians hit by the front of a car, Great Britain 2000-2009, all ages, 197 in the sample, 66 killed; risk of death as a fraction; the range is 95 percent
+v_mph,v_kmh,bayes,logistic,lower95,upper95
+20,32.19,0.008,0.013,0.003,0.054
+30,48.28,0.055,0.071,0.025,0.190
+40,64.37,0.303,0.309,0.078,0.702
+50,80.47,0.783,0.723,0.164,0.972
+60,96.56,0.982,0.938,0.291,0.998
+70,112.65,0.999,0.989,0.455,1.000

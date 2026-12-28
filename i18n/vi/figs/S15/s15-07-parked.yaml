@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-07-parked.py in Vietnamese.
+'$v_1 = 13.9\,\mathrm{m/s}$': '$v_1 = 13{,}9\,\mathrm{m/s}$'
+'$v_2 = 0$': '$v_2 = 0$'
+'$v'' = 8.3\,\mathrm{m/s}$': '$v'' = 8{,}3\,\mathrm{m/s}$'
+'positive': 'chiều dương'
+'Two rows. In the top row a car on the left moves to the right with an open arrow v 1 = 13.9 m/s toward a parked car that faces it, marked v 2 = 0. The fronts of both cars are shaded. In the bottom row the two cars touch front to front with their shaded fronts folded, and a shorter open arrow above them, marked v prime = 8.3 m/s, points to the right. A thin arrow, marked positive, points to the right.': 'Hai hàng. Ở hàng trên, một ô tô bên trái chạy sang phải với một mũi tên rỗng v 1 = 13,9 m/s, về phía một ô tô đang đỗ quay đầu về phía nó, ghi v 2 = 0. Đầu của cả hai xe được tô màu. Ở hàng dưới, hai xe chạm đầu vào nhau với phần đầu tô màu bị gập lại, và một mũi tên rỗng ngắn hơn phía trên chúng, ghi v phẩy = 8,3 m/s, hướng sang phải. Một mũi tên mảnh, ghi chiều dương, hướng sang phải.'

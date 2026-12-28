@@ -5,7 +5,7 @@ title: "Lab: the action of a thrown ball"
 Hamilton's principle makes a claim that a phone can test. Film a thrown ball, and compute the action of the path it took and of paths bent away from it. If the principle holds, the filmed path sits at the bottom of the action, and bends of either sign raise it by the same amount. The ball must fly freely, so the test needs a clear view of the whole flight. @fig:act-lab-setup shows the set-up.
 
 ::: figure fig:act-lab-setup {fig=m3-03-lab-setup width=1}
-The set-up, not to scale. (a) As the phone sees it: a ball tossed along a plain wall, from one person to another. A metre stick on the wall lies in the plane of the throw. (b) From above: the phone films from about \qty{4}{m} in front, square to the wall.
+The set-up, not to scale. (a) As the phone sees it: a ball tossed along a plain wall, from one person to another. A metre stick on the wall gives the scale, close behind the plane of the throw. (b) From above: the phone films from about \qty{4}{m} in front, square to the wall.
 :::
 
 ## What the model leaves out
@@ -23,10 +23,10 @@ It moves little. The bends of the lab are $\varepsilon\sin(\pi t/T)$, the same o
 
 1. Weigh the ball.
 2. Tape the metre stick level to a plain wall, about \qty{1}{m} above the floor.
-3. Stand with your friend about \qty{2.5}{m} apart, both with your shoulders to the wall, so that the throw passes close in front of the stick.
-4. Set up the phone square to the wall, about \qty{4}{m} in front of it, so that the whole flight and the stick fill the picture.
+3. Stand with your friend about \qty{2.5}{m} apart, both with your shoulders to the wall, so that the throw passes close in front of the stick. Measure the distance $d$ from the wall to the line between your throwing hands, about \qty{0.35}{m}.
+4. Set up the phone square to the wall, about \qty{4}{m} in front of it, so that the whole flight and the stick fill the picture. Measure its distance $D$ from the wall.
 5. Toss the ball underarm along the wall, so that it rises about \qty{0.8}{m}, and let your friend catch it. Film ten throws.
-6. In Tracker, set the frame rate to 240 by hand, set the scale with the stick, and track the ball in each frame of its free flight.
+6. In Tracker, set the frame rate to 240 by hand, set the scale with the stick, and track the ball in each frame of its free flight. The stick is farther from the phone than the ball, so enter its length as $(D - d)/D$ metres.
 7. Pick 193 frames of free flight, \qty{0.800}{s}, and keep every fourth frame: 49 points, a sixtieth of a second apart.
 8. In the spreadsheet, compute the action of the tracked path with @eq:act-discrete-action. Then compute it for the paths with the heights $z + \varepsilon\sin(\pi t/T)$, for $\varepsilon$ from \qty{-0.10}{m} to \qty{0.10}{m}.
 
@@ -73,7 +73,7 @@ Read the result with care. The curvature $c$ is fixed by $m$ and $T$, whatever t
 
 The slope $b$ is a sum over the tracked heights, so the scatter of the marks makes it scatter too. From throw to throw the bottom moves by about \qty{0.9}{mm}, and \qty{-0.37}{mm} lies well inside that. The error bars of @fig:act-lab-path (b) come from the same sum. Drag moves the bottom by \qty{-0.24}{mm} in the model, less than the scatter.
 
-The scale matters more. A scale wrong by 10 percent makes the heights 0.9 of the true ones, as if gravity were $0.9\,g$. The tracked path is then a parabola for the wrong $g$, and the bottom moves by $4T^2(0.1\,g)/\pi^3 = \qty{81}{mm}$ (@exr:act-lab-scale). A stick read to \qty{1}{mm} in \qty{1}{m} leaves less than a millimetre. The frame rate matters most. Many phones store slow motion as a video that plays at 30 frames a second. Left at 30, every time is eight times too long, the ball seems to fall at $g/64$, and the bottom moves by metres.
+The scale matters more. A scale wrong by 10 percent makes the heights 0.9 of the true ones, as if gravity were $0.9\,g$. The tracked path is then a parabola for the wrong $g$, and the bottom moves by $4T^2(0.1\,g)/\pi^3 = \qty{81}{mm}$ (@exr:act-lab-scale). The stick on the wall is behind the ball, so it looks too short. Entered as a full metre, with $D = \qty{4.0}{m}$ and $d = \qty{0.35}{m}$, it makes every length 1.10 times the true one. The bottom then moves by \qty{78}{mm} the other way. Entered as $(D - d)/D = 0.91$ metres, it leaves only the error of $d$: \qty{2}{cm} in \qty{4}{m} is half a percent, or \qty{4}{mm} at the bottom. The simulated readings have no such error; yours will. The frame rate matters most. Many phones store slow motion as a video that plays at 30 frames a second. Left at 30, every time is eight times too long, the ball seems to fall at $g/64$, and the bottom moves by about \qty{50}{m}.
 
 The mass scales every action by the same factor. A scale off by \qty{1}{g} in \qty{58}{g} changes the numbers of the table by 1.7 percent and leaves the bottom where it is.
 

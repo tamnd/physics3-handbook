@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-02-waveforms.py in Vietnamese.
+'Five small graphs of voltage against time over the same two periods. The first is a flat line, a steady voltage. The second is a sine. The third is a square wave that jumps between two levels. The fourth is a row of narrow pulses, two in the stretch shown. The fifth is noise, a jagged trace that wanders at random about zero.': 'Năm đồ thị nhỏ của hiệu điện thế theo thời gian, cùng trên hai chu kì. Đồ thị thứ nhất là một đường thẳng nằm ngang, một hiệu điện thế không đổi. Đồ thị thứ hai là một đường hình sin. Đồ thị thứ ba là một sóng vuông nhảy qua lại giữa hai mức. Đồ thị thứ tư là một dãy xung hẹp, hai xung trong đoạn được vẽ. Đồ thị thứ năm là nhiễu, một đường lởm chởm dao động ngẫu nhiên quanh số không.'
+'(a)~DC': '(a)~một chiều'
+'(b)~sine': '(b)~hình sin'
+'(c)~square wave': '(c)~sóng vuông'
+'(d)~pulses': '(d)~xung'
+'(e)~noise': '(e)~nhiễu'

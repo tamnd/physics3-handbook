@@ -65,3 +65,34 @@ A cyclist falls, and her head hits the road at \qty{6.0}{m/s} straight down. Tre
 ::: figure fig:imp-exr-strips {fig=s15-06-exr-strips width=0.8}
 The acceleration of the Camry of @exr:imp-strips from $t = 0$ to \qty{0.100}{s}. The grey line gives a reading every \qty{1}{ms}, and each bar is the mean over \qty{10}{ms}. Data: NHTSA test 10146 [@nhtsa10146].
 :::
+
+
+## Catching and landing
+
+::: exercise exr:imp-water-balloon (Catching a water balloon) {level=1 kind=computation}
+A water balloon of \qty{0.50}{kg} flies level at \qty{6.0}{m/s}. Take its direction as positive, and take each stop as steady. (a) Find its momentum. (b) A pupil catches it with hands that move back \qty{0.30}{m}. Use @eq:imp-give to find the time of the stop and the mean force of the hands on the balloon. (c) Another pupil holds the hands stiff, and they move back only \qty{0.05}{m}. Find the time and the mean force now. (d) Compare each force with the weight of the balloon.
+:::
+
+::: exercise exr:imp-jump (Jumping down from a wall) {level=2 kind=computation}
+A person of \qty{70}{kg} jumps down from a wall \qty{0.80}{m} high and lands on both feet. Take up as positive, and take each stop as steady. (a) Find the speed and the momentum of the person just before the feet touch the ground. (b) With straight legs the body stops in \qty{2.0}{cm}. Find the time of the stop, the mean net force and the push of the ground. (c) Do the same for bent knees, with a stop of \qty{0.40}{m}. (d) Show that the push of the ground is $1 + h/d$ body weights, where $h$ is the height of the jump and $d$ the distance of the stop. Check your answers to (b) and (c) with it.
+:::
+
+::: exercise exr:imp-bat (A baseball on a bat) {level=2 kind=estimation}
+A baseball of \qty{0.145}{kg} comes toward a bat at \qty{35}{m/s} and leaves along the same line at \qty{45}{m/s}. Take the direction in which it leaves as positive. The two speeds are typical values assumed for this problem. Use a contact time of \qty{1.5}{ms}, as in the test of @sec:imp-sport [@cross1998]. (a) Find the change of momentum of the ball. (b) Find the mean force of the bat on the ball, and compare it with the weight of the ball. (c) The bat moves at \qty{30}{m/s}. How far does it move while the ball touches it? (d) A friend says that a long follow-through keeps the ball on the bat for longer, and so gives a larger impulse. What do you say?
+:::
+
+## The lab
+
+::: exercise exr:imp-lab-strips (The strips of a pillow drop) {level=3 kind=data}
+@fig:imp-exr-lab gives ten simulated readings of "Acceleration with g", one every \qty{5}{ms}, through the stop of a phone. The phone lay flat with its screen up, in a box that fell \qty{0.30}{m} onto a pillow. The readings are 12, 40, 75, 100, 110, 100, 75, 50, 35 and \qty{20}{m/s^2}. Take up as positive. (a) Find the speed of the box when it hit the pillow. (b) Use @eq:imp-reading to find $\Delta v$ from the ten strips. (c) Compare (b) with (a), and explain the difference. (d) Find the peak in units of $g$. (e) A phone that reads only up to $8g$ gives $8g$ in place of each reading above it. Find $\Delta v$ from its strips, and say how the result shows that the peak was cut.
+:::
+
+::: figure fig:imp-exr-lab {fig=s15-06-exr-lab width=0.8}
+The ten simulated readings of @exr:imp-lab-strips, one every \qty{5}{ms} through the stop. Each bar is one strip. The dashed lines mark $g$ and $8g$.
+:::
+
+## Misconceptions
+
+::: exercise exr:imp-two-cars (A van and a small car) {level=2 kind=context}
+A van of \qty{2500}{kg} and a car of \qty{1000}{kg} collide head-on, and the crash lasts \qty{0.10}{s}. Take the direction in which the van moved as positive. The velocity of the car changes by \qty{12}{m/s} in the positive direction. (a) Find the impulse on the car. (b) Use the third law to find the impulse on the van. (c) Find the change of velocity of the van. (d) Find the size of the mean force on each vehicle and of its mean acceleration in units of $g$. Explain why the people in the car are in more danger.
+:::

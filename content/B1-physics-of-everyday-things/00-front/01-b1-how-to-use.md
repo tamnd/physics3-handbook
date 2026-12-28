@@ -109,7 +109,7 @@ You do most labs at home, in the kitchen, in a yard or in a park, with a phone a
 | A guitar, or one steel guitar string on a plank with two screws | 9 | 8 |
 | A round flask or a round glass of water, a garden hose with a spray nozzle, a glass of water with a few drops of milk, a polarising film or polarised sunglasses | 10 | 5 |
 | An ESP32 board with a BME280 sensor of temperature, humidity and pressure, a USB cable, a clear plastic bottle | 11 | 12 |
-| Raw eggs, plastic bags, card, straws, a cushion | 12 | 2 |
+| Raw eggs, plastic bags, printer paper, newspaper, card, a cushion | 12 | 2 |
 | A bicycle | 5 | your own bicycle |
 
 ::: figure fig:b1-kit-map {fig=b1-front-kit-map width=1 alt="A grid with the fourteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone is used in all twelve chapters. The tape measure is used in Chapters 1, 2, 3, 5, 9 and 12, the tripod in Chapters 1, 3, 5, 8 and 10. Each of the last eight items is used in one or two chapters."}

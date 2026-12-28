@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: tác dụng của một quả bóng được ném"
 source: content/M3-analytical-mechanics/03-hamiltons-principle/07-act-thrown-ball-lab.md
-source_hash: "4e8f396d"
+source_hash: "4a9e1aa9"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Nguyên lí Hamilton đưa ra một khẳng định mà một chiếc điện thoại có thể kiểm tra. Quay video một quả bóng được ném, và tính tác dụng của đường đi nó đã đi và của các đường đi bị uốn khỏi nó. Nếu nguyên lí đúng, đường đi quay được nằm ở đáy của tác dụng, và các độ uốn của cả hai dấu làm nó tăng cùng một lượng. Quả bóng phải bay tự do, nên phép thử cần nhìn rõ cả chuyến bay. @fig:act-lab-setup cho thấy cách bố trí.
 
 ::: figure fig:act-lab-setup {fig=m3-03-lab-setup width=1}
-Cách bố trí, không đúng tỉ lệ. (a) Như điện thoại nhìn thấy: một quả bóng được tung dọc theo một bức tường trơn, từ người này sang người kia. Một cây thước mét trên tường nằm trong mặt phẳng của cú ném. (b) Nhìn từ trên xuống: điện thoại quay từ khoảng \qty{4}{m} phía trước, vuông góc với tường.
+Cách bố trí, không đúng tỉ lệ. (a) Như điện thoại nhìn thấy: một quả bóng được tung dọc theo một bức tường trơn, từ người này sang người kia. Một cây thước mét trên tường cho thang đo, ở ngay phía sau mặt phẳng của cú ném. (b) Nhìn từ trên xuống: điện thoại quay từ khoảng \qty{4}{m} phía trước, vuông góc với tường.
 :::
 
 ## Những gì mô hình bỏ qua
@@ -27,10 +27,10 @@ Nó dời ít. Các độ uốn của bài thực hành là $\varepsilon\sin(\pi
 
 1. Cân quả bóng.
 2. Dán cây thước mét nằm ngang lên một bức tường trơn, cao khoảng \qty{1}{m} trên sàn.
-3. Đứng cách người bạn khoảng \qty{2.5}{m}, cả hai quay vai về phía tường, để cú ném đi qua ngay phía trước cây thước.
-4. Đặt điện thoại vuông góc với tường, khoảng \qty{4}{m} phía trước nó, để cả chuyến bay và cây thước lấp đầy khung hình.
+3. Đứng cách người bạn khoảng \qty{2.5}{m}, cả hai quay vai về phía tường, để cú ném đi qua ngay phía trước cây thước. Đo khoảng cách $d$ từ tường đến đường nối hai bàn tay ném và bắt, khoảng \qty{0.35}{m}.
+4. Đặt điện thoại vuông góc với tường, khoảng \qty{4}{m} phía trước nó, để cả chuyến bay và cây thước lấp đầy khung hình. Đo khoảng cách $D$ từ nó đến tường.
 5. Tung quả bóng từ dưới lên dọc theo tường, để nó lên cao khoảng \qty{0.8}{m}, và để bạn bắt nó. Quay mười cú ném.
-6. Trong Tracker, tự đặt tốc độ khung hình là 240, đặt thang đo bằng cây thước, và theo dõi quả bóng trong mỗi khung hình của chuyến bay tự do.
+6. Trong Tracker, tự đặt tốc độ khung hình là 240, đặt thang đo bằng cây thước, và theo dõi quả bóng trong mỗi khung hình của chuyến bay tự do. Cây thước ở xa điện thoại hơn quả bóng, nên hãy nhập chiều dài của nó là $(D - d)/D$ mét.
 7. Chọn 193 khung hình bay tự do, \qty{0.800}{s}, và giữ một khung hình trong mỗi bốn khung hình: 49 điểm, cách nhau một phần sáu mươi giây.
 8. Trong bảng tính, tính tác dụng của đường đi theo dõi được bằng @eq:act-discrete-action. Sau đó tính nó cho các đường đi có độ cao $z + \varepsilon\sin(\pi t/T)$, với $\varepsilon$ từ \qty{-0.10}{m} đến \qty{0.10}{m}.
 
@@ -77,7 +77,7 @@ Hãy đọc kết quả cẩn thận. Độ cong $c$ do $m$ và $T$ quyết đ�
 
 Độ dốc $b$ là một tổng theo các độ cao theo dõi được, nên độ tản mát của các dấu cũng làm nó tản mát. Từ cú ném này sang cú ném khác đáy dời khoảng \qty{0.9}{mm}, và \qty{-0.37}{mm} nằm gọn trong khoảng đó. Các thanh sai số của @fig:act-lab-path (b) đến từ cùng tổng đó. Lực cản dời đáy một lượng \qty{-0.24}{mm} trong mô hình, nhỏ hơn độ tản mát.
 
-Thang đo quan trọng hơn. Một thang đo sai 10 phần trăm làm các độ cao bằng 0,9 lần độ cao thật, như thể trọng trường là $0{,}9\,g$. Khi đó đường đi theo dõi được là một parabol cho một $g$ sai, và đáy dời một lượng $4T^2(0{,}1\,g)/\pi^3 = \qty{81}{mm}$ (@exr:act-lab-scale). Một cây thước đọc tới \qty{1}{mm} trên \qty{1}{m} để lại chưa tới một milimét. Tốc độ khung hình quan trọng nhất. Nhiều điện thoại lưu video quay chậm thành một video phát ở 30 khung hình một giây. Nếu để ở 30, mọi thời gian dài gấp tám lần, quả bóng có vẻ rơi với $g/64$, và đáy dời đi hàng mét.
+Thang đo quan trọng hơn. Một thang đo sai 10 phần trăm làm các độ cao bằng 0,9 lần độ cao thật, như thể trọng trường là $0{,}9\,g$. Khi đó đường đi theo dõi được là một parabol cho một $g$ sai, và đáy dời một lượng $4T^2(0{,}1\,g)/\pi^3 = \qty{81}{mm}$ (@exr:act-lab-scale). Cây thước trên tường ở phía sau quả bóng, nên trông ngắn hơn thật. Nếu nhập nó là đủ một mét, với $D = \qty{4.0}{m}$ và $d = \qty{0.35}{m}$, mọi độ dài thành 1,10 lần độ dài thật. Khi đó đáy dời \qty{78}{mm} theo chiều ngược lại. Nếu nhập $(D - d)/D = 0{,}91$ mét, chỉ còn lại sai số của $d$: \qty{2}{cm} trên \qty{4}{m} là nửa phần trăm, tức \qty{4}{mm} ở đáy. Các số đọc mô phỏng không có sai số này; số đọc của bạn sẽ có. Tốc độ khung hình quan trọng nhất. Nhiều điện thoại lưu video quay chậm thành một video phát ở 30 khung hình một giây. Nếu để ở 30, mọi thời gian dài gấp tám lần, quả bóng có vẻ rơi với $g/64$, và đáy dời đi khoảng \qty{50}{m}.
 
 Khối lượng nhân mọi tác dụng với cùng một thừa số. Một cái cân lệch \qty{1}{g} trên \qty{58}{g} làm các số trong bảng đổi 1,7 phần trăm và để đáy ở nguyên chỗ cũ.
 

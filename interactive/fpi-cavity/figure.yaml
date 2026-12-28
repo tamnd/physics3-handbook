@@ -1,0 +1,108 @@
+# E3, chapter 9, fig:fpi-cavity-modes. The longitudinal modes of a helium-neon laser at 632.8 nm under the gain curve
+# of neon (eq:fpi-modes, ex:fpi-hene-modes): computed, not simulated. The modes are c / (2 L) apart. The gain curve is
+# a Gaussian with the peak 1 and the full width 1.5 GHz at half height, and the loss is 0.5, so a mode runs within
+# 0.75 GHz of the centre. The reader sets the length L of the cavity (5 to 60 cm) and a fine move dL of one mirror
+# (0 to 0.63 um, two spacings). A convenience of the model: at dL = 0 one mode sits at the centre, for every L. A move
+# dL slides every mode down by s = dL / (lambda / 2) spacings. The readout gives c / (2 L), the number of modes that
+# run, the round trip time 2 L / c, the number m = 2 (L + dL) / lambda, rounded, of the mode nearest the centre, and
+# s. The sentence says one or few with the mirror at rest, and none, one or few once it has moved. At the start
+# values, L = 30.0 cm and dL = 0, the modes sit at 0, +-0.50 and +-1.00 GHz and three run, as in the still picture
+# e3-09-cavity-modes. The step of dL is 5 nm. At 30 cm three spacings, 1.4990 GHz, are a little less than 1.5 GHz, so
+# four modes would run only for dL within 0.3 nm of 158 nm, which the steps of 5 nm skip; the text says two or three.
+inputs:
+  - key: L
+    label:
+      en: "Length of the cavity, <var>L</var> (cm)"
+      vi: "Chiều dài hốc cộng hưởng, <var>L</var> (cm)"
+    min: 5
+    max: 60
+    step: 0.1
+    start: 30
+  - key: dL
+    label:
+      en: "Fine move of one mirror, Δ<var>L</var> (µm)"
+      vi: "Độ dịch gương, Δ<var>L</var> (µm)"
+    min: 0
+    max: 0.63
+    step: 0.005
+    start: 0
+readout:
+  - key: fs
+    label:
+      en: "spacing of the modes <var>c</var>/2<var>L</var>"
+      vi: "khoảng cách giữa các mode <var>c</var>/2<var>L</var>"
+    unit: "MHz"
+    digits: 1
+  - key: n
+    label:
+      en: "modes that run"
+      vi: "số mode phát"
+    unit: ""
+    digits: 0
+  - key: trt
+    label:
+      en: "round trip time 2<var>L</var>/<var>c</var>"
+      vi: "thời gian một vòng đi về 2<var>L</var>/<var>c</var>"
+    unit: "ns"
+    digits: 2
+  - key: m
+    label:
+      en: "number <var>m</var> of the mode nearest the centre"
+      vi: "số thứ tự <var>m</var> của mode dọc gần tâm vạch nhất"
+    unit: ""
+    digits: 0
+  - key: shift
+    label:
+      en: "slide of the comb in spacings, Δ<var>L</var>/(<var>λ</var>/2)"
+      vi: "độ trượt của dãy mode, tính theo khoảng cách giữa các mode, Δ<var>L</var>/(<var>λ</var>/2)"
+    unit: ""
+    digits: 2
+say:
+  one:
+    en: "The modes are {fs} MHz apart, more than half the width of the gain curve. Only one mode lies where the gain is above the loss, so the laser runs on one frequency. A move of the mirror by half a wavelength, 316 nm, slides the comb by one spacing."
+    vi: "Các mode cách nhau {fs} MHz, lớn hơn nửa độ rộng của đường cong khuếch đại. Chỉ một mode nằm ở chỗ độ khuếch đại lớn hơn độ hao hụt, nên laser phát ở một tần số. Dịch gương nửa bước sóng, 316 nm, thì dãy mode trượt đi đúng một khoảng cách giữa hai mode."
+  few:
+    en: "The modes are {fs} MHz apart, and the gain is above the loss over a band 1.5 GHz wide. So {n} modes run at once. A move of the mirror by half a wavelength, 316 nm, slides the comb by one spacing."
+    vi: "Các mode cách nhau {fs} MHz, và độ khuếch đại lớn hơn độ hao hụt trên một dải rộng 1,5 GHz. Vì thế {n} mode cùng phát. Dịch gương nửa bước sóng, 316 nm, thì dãy mode trượt đi đúng một khoảng cách giữa hai mode."
+  none-moved:
+    en: "The mirror has moved {dLnm} nm, so the comb has slid down by {shift} spacings. No mode lies where the gain is above the loss, and the laser stops. The modes are {fs} MHz apart, more than the band of gain."
+    vi: "Gương đã dịch {dLnm} nm, nên dãy mode đã trượt xuống {shift} lần khoảng cách giữa hai mode. Không mode nào nằm ở chỗ độ khuếch đại lớn hơn độ hao hụt, và laser tắt. Các mode cách nhau {fs} MHz, rộng hơn dải khuếch đại."
+  one-moved:
+    en: "The mirror has moved {dLnm} nm, so the comb has slid down by {shift} spacings. One mode lies where the gain is above the loss. Modes fade at the left edge of the curve and grow at the right edge."
+    vi: "Gương đã dịch {dLnm} nm, nên dãy mode đã trượt xuống {shift} lần khoảng cách giữa hai mode. Một mode nằm ở chỗ độ khuếch đại lớn hơn độ hao hụt. Các mode tắt dần ở mép trái của đường cong và lớn dần ở mép phải."
+  few-moved:
+    en: "The mirror has moved {dLnm} nm, so the comb has slid down by {shift} spacings. Now {n} modes lie where the gain is above the loss. Modes fade at the left edge of the curve and grow at the right edge."
+    vi: "Gương đã dịch {dLnm} nm, nên dãy mode đã trượt xuống {shift} lần khoảng cách giữa hai mode. Lúc này {n} mode nằm ở chỗ độ khuếch đại lớn hơn độ hao hụt. Các mode tắt dần ở mép trái của đường cong và lớn dần ở mép phải."
+# The values come from the formulas above, computed with Python. At 30.0 cm: c / (2 L) = 499.65 MHz (500 in
+# ex:fpi-hene-modes), 2 L / c = 2.00 ns, m = 0.600 m / 632.8 nm = 948 167, three modes at 0 and +-0.4997 GHz. A move
+# of lambda / 2 = 0.3164 um slides the comb by one spacing: the same three modes run, with the next number m at the
+# centre. Moves of 155 and 160 nm (half a spacing, nearly) leave three modes, the nearest 245 MHz below or 247 MHz
+# above the centre. At 9 cm the spacing is 1665.5 MHz and one mode runs; at 5 cm (3.0 GHz) a move of 80 or 160 nm
+# leaves no mode above the loss. At 60 cm seven modes run (the outer two at +-0.7495 GHz, just inside).
+checks:
+  - in: {L: 30, dL: 0}
+    out: {fs: 499.6540966666667, n: 3, trt: 2.0013845711889124, m: 948167, shift: 0.0, near: 0.0, say: "few"}
+  - in: {dL: 0.3164}
+    out: {n: 3, m: 948168, shift: 1.0, near: 0.0, dLnm: 316, say: "few-moved"}
+  - in: {dL: 0.155}
+    out: {n: 3, shift: 0.48988621997471554, near: -244.77365671091448, dLnm: 155, say: "few-moved"}
+  - in: {dL: 0.16}
+    out: {n: 3, shift: 0.5056890012642226, near: 246.9845155457227, say: "few-moved"}
+  - in: {L: 9}
+    out: {fs: 1665.5136555555555, n: 1, trt: 0.6004153713566737, m: 284450, say: "one"}
+  - in: {L: 10}
+    out: {fs: 1498.96229, n: 1, say: "one"}
+  - in: {L: 5}
+    out: {fs: 2997.92458, n: 1, trt: 0.33356409519815206, m: 158028, say: "one"}
+  - in: {L: 5, dL: 0.08}
+    out: {n: 0, near: -758.0087433628319, say: "none-moved"}
+  - in: {L: 5, dL: 0.16}
+    out: {n: 0, near: 1481.9070932743361, say: "none-moved"}
+  - in: {L: 15, dL: 0.24}
+    out: {fs: 999.3081933333334, n: 1, near: 241.2994499705015, say: "one-moved"}
+  - in: {L: 60}
+    out: {fs: 249.82704833333335, n: 7, trt: 4.002769142377825, m: 1896334, say: "few"}
+  - in: {L: 45, dL: 0.1}
+    out: {n: 4, m: 1422251, shift: 0.31605562579013907, near: -105.27899213372665, say: "few-moved"}
+  - in: {L: 20, dL: 0.63}
+    out: {n: 2, m: 632113, shift: 1.991150442477876, near: 6.632576504424788, say: "few-moved"}

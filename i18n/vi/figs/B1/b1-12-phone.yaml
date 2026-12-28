@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-12-phone.py in Vietnamese.
+'concrete': 'bê tông'
+'carpet': 'thảm'
+? 'A graph of the force on the phone in kilonewtons, 0 to 2.5, against the time in milliseconds, 0 to 5. A tall narrow shaded rectangle labelled concrete rises to about 2.4 kN and ends at about 0.4 ms. A low wide shaded rectangle labelled carpet rises to about 0.24 kN and ends at about 4.1 ms.'
+: 'Đồ thị lực lên chiếc điện thoại tính bằng kilôniutơn, từ 0 tới 2,5, theo thời gian tính bằng mili giây, từ 0 tới 5. Một hình chữ nhật cao và hẹp được tô màu, có nhãn bê tông, lên tới khoảng 2,4 kN và kết thúc ở khoảng 0,4 ms. Một hình chữ nhật thấp và rộng được tô màu, có nhãn thảm, lên tới khoảng 0,24 kN và kết thúc ở khoảng 4,1 ms.'

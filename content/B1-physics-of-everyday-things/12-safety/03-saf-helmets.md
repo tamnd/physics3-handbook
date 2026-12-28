@@ -52,7 +52,7 @@ and the force is $F = \qty{4.7}{kg} \times \qty{2452}{m/s^2} = \qty{11.5}{kN}$.
 *Check.* The head stops in $2s/v = \qty{2.2}{ms}$. Six millimetres of crush at a constant force would pass the test. Real liners are 25 to $\qty{30}{mm}$ thick [@mills2003]. The next paragraphs say why.
 :::
 
-There are two reasons for the extra thickness. First, 250 $g$ is the line between a pass and a fail, not a safe level. Mills and Gilchrist suggest that a good helmet keeps the peak force below $\qty{10}{kN}$, which is about 220 $g$ for a head of $\qty{4.7}{kg}$. The foam should then crush to about $90\,\%$ by the end of the test [@mills2003]. A lower force needs a longer crush.
+There are two reasons for the extra thickness. First, 250 $g$ is the line between a pass and a fail, not a safe level. Mills and Gilchrist suggest that the peak force should not pass $\qty{10}{kN}$. Their headform had a mass of $\qty{4.7}{kg}$, so this force gives it $\qty{10000}{N}/\qty{4.7}{kg} = \qty{2130}{m/s^2}$, which is 217 $g$. The authors round it to about 200 $g$. The foam should then crush to about $90\,\%$ by the end of the test [@mills2003]. A lower force needs a longer crush.
 
 Second, a head is round. When a helmet meets a flat road, only a small patch of foam crushes at first. As the head sinks in, the patch grows. For a sphere of radius $R$ that sinks a depth $x$ into a flat surface, the patch has the area $2\pi R x$, for $x$ small beside $R$. With a foam of yield stress $\sigma$, the force is
 $$ F = 2\pi R \sigma\, x . $$ {#eq:saf-helmet-spring}
@@ -68,7 +68,7 @@ Mills and Gilchrist measured the force against the crush for a real helmet on a 
 $$ a_\mathrm{max} = \qty{5.42}{m/s} \times \sqrt{\frac{\qty{2.53e5}{N/m}}{\qty{4.7}{kg}}} = \qty{1.26e3}{m/s^2} = 128\,g . $$
 The foam crushes by $\qty{23}{mm}$, and the head stops in a quarter of a period, $\qty{6.8}{ms}$. The whole pulse of the model, with its bounce, lasts $\qty{13.5}{ms}$. The measured peak of the same helmet in that test was 132 $g$. @fig:saf-head-drop compares the head with and without the helmet.
 
-::: figure fig:saf-head-drop {fig=b1-12-head-drop width=0.9}
+::: figure fig:saf-head-drop {fig=b1-12-head-drop width=0.9 interactive=saf-helmet}
 The deceleration of a head of $\qty{4.7}{kg}$ that hits a flat surface at $\qty{5.42}{m/s}$, in the spring model. The model gives all the energy back, so each pulse includes the bounce. With a helmet ($\qty{253}{N/mm}$, the slope measured by @mills2003), the pulse peaks at 128 $g$ and lasts $\qty{13.5}{ms}$. Without a helmet (the headform with a scalp, $\qty{2800}{N/mm}$), it peaks at 427 $g$ and lasts $\qty{4.1}{ms}$. The dashed line is the limit of 250 $g$ of EN 1078 [@en1078].
 :::
 

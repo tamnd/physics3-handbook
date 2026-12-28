@@ -1,0 +1,13 @@
+key: alexander1960
+type: article
+authors: [J. M. Alexander]
+title: "An approximate analysis of the collapse of thin cylindrical shells under axial loading"
+journal: The Quarterly Journal of Mechanics and Applied Mathematics
+volume: 13
+number: 1
+year: 1960
+pages: 10-15
+doi: 10.1093/qjmam/13.1.10
+url: https://doi.org/10.1093/qjmam/13.1.10
+open: false
+note: The mean force that folds a thin tube of a ductile material into rings as it is crushed along its axis, about 6 sigma t sqrt(D t) for a wall t, a width D and a flow stress sigma. B1 Chapter 12 uses it as a rough rule for the pads of the egg lab, a plastic straw and a tube of newsprint.

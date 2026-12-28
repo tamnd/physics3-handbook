@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-09-exr-modes.py in Vietnamese.
+'gain': 'độ khuếch đại'
+'loss': 'độ hao hụt'
+'gain curve': 'đường cong khuếch đại'
+'modes': 'mode dọc'
+'A graph of the gain of a helium-neon laser against the offset of the frequency from the centre of the line, from minus 2 to 2 gigahertz. A bell shaped curve reaches its peak at the centre. A dashed line, the loss, crosses the curve at minus 0.6 and 0.6 gigahertz; the band between them, under the curve, is shaded and marked 1.2 gigahertz. Below the axis is a comb of modes, evenly spaced, with one spacing marked c over 2 L; one tooth of the comb lies inside the band, a little right of the centre.': 'Đồ thị độ khuếch đại của laser heli-neon theo độ lệch tần số so với tâm vạch, từ âm 2 đến 2 gigahéc. Một đường cong hình chuông đạt đỉnh ở tâm. Một đường nét đứt, độ hao hụt, cắt đường cong tại âm 0,6 và 0,6 gigahéc; dải giữa hai điểm này, dưới đường cong, được tô và ghi 1,2 gigahéc. Dưới trục là một lược các mode cách đều nhau, một khoảng cách được ghi c chia 2 L; một răng của lược nằm trong dải, hơi lệch về bên phải tâm.'
