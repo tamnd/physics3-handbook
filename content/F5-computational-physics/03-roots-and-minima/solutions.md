@@ -29,6 +29,12 @@ title: Solutions
 3. `Safe` accepts the secant point only if it lies strictly between $a$ and $b$, and takes the midpoint otherwise. After each new point it keeps the half with the sign change. `Secant` takes the crossing of the line wherever it lands and keeps no bracket.
 :::
 
+::: answer chk:rts-minima
+1. $f(d) = 1.5$ is above $f(c) = 1$, so the part beyond $d$ is dropped. The new bracket is $[a, d]$, with $c$ inside.
+2. About $\sqrt{\epsilon_\mathrm{m} \times 2/0.5} = \sqrt{4 \times 2.22 \times 10^{-16}} = 3.0 \times 10^{-8}$.
+3. Newton's method on $f'$ seeks a zero of the slope, and the slope is zero at a maximum as well. Check that $f'' > 0$ at the answer.
+:::
+
 ## Bisection
 
 ::: answer exr:rts-predict-check
@@ -121,4 +127,58 @@ In (c), use the definition of $f[a, b, c]$ with $a = r$, $b = x_n$ and $c = x_{n
 
 ::: solution exr:rts-beam
 (a) $f(0) = 2$, and the signs change in $[1.5, 2]$, $[4.5, 5]$, $[7.5, 8]$ and $[10.5, 11]$. `Safe` gives $x_1 = 1.875104$, $x_2 = 4.694091$, $x_3 = 7.854757$ and $x_4 = 10.995541$. (b) Write the equation as $\cos x = -1/\cosh x$. For large $x$ the right side tends to 0, so $\cos x$ does too, and the roots approach the zeros $(2n - 1)\pi/2$ of $\cos x$. These are 1.570796, 4.712389, 7.853982 and 10.995574. The differences are 0.3043, $-0.0183$, $7.8 \times 10^{-4}$ and $-3.4 \times 10^{-5}$. The last three shrink by a factor of about $e^{\pi} = 23$ each, since $\cosh x$ grows by that factor from one zero of $\cos x$ to the next. (c) $(4.694091/1.875104)^2 = 6.267$, so the second mode is not a harmonic of the first. (d) Between two samples $f$ can cross the axis twice and end with the same sign it began with. Then the scan sees no change. With the step 4 the samples 0, 4, 8, 12 give $f = 2$, $-16.8$, $-215.9$ and $6.9 \times 10^4$. The roots 4.694 and 7.855 both lie in $[4, 8]$, and both are missed. Choose the step below the smallest spacing of the roots. Here that is $4.694 - 1.875 = 2.8$, between the first two roots; the later spacings are near $\pi$. An estimate such as (b) gives these spacings before any search.
+:::
+
+## Minima
+
+::: answer exr:rts-golden-ratio
+(a) $r^2 = 1 - r$, so $r = 0.618034$. (b) 39 steps and 41 evaluations, against 27 for bisection. `Golden` took 39 steps with the tolerance $10^{-8}$. (c) $V$ cannot tell points within $1.39 \times 10^{-9}$ of the minimum apart.
+:::
+
+::: solution exr:rts-golden-ratio
+(a) The new bracket is $[0, r]$. The same rule puts its inner points at $r(1 - r)$ and $r \cdot r$. The old point $1 - r$ lies in $(0, r)$ and is larger than $r(1 - r)$, so it must be the upper one: $1 - r = r^2$. The positive root of $r^2 + r - 1 = 0$ is $r = (\sqrt5 - 1)/2 = 0.618034$.
+
+(b) After $n$ steps the bracket is $0.618034^n$ long. This falls below $10^{-8}$ when $n > \ln 10^{-8}/\ln 0.618034 = 38.28$, so after 39 steps. With the two first inner points that makes 41 evaluations. Bisection needs $\lceil \log_2 10^8 \rceil = \lceil 26.58 \rceil = 27$. `Golden` on $[1, 2]$ with the tolerance $10^{-8}$ took the same 39 steps.
+
+(c) By @eq:rts-min-floor, every $r$ within $1.39 \times 10^{-9}$ of $r_\mathrm{m}$ gives the computed value $V = -1$. Once the bracket lies inside that flat stretch, the comparisons of `Golden` no longer point to the minimum. The tolerance $10^{-8}$ already reaches an error of $1.92 \times 10^{-9}$, and $10^{-12}$ adds 19 steps that leave the error at $1.39 \times 10^{-9}$.
+:::
+
+## Roots in physics
+
+::: answer exr:rts-wien-frequency
+(b) $x = 2.821439$, and $\nu_\mathrm{max}/T = 5.8789257576 \times 10^{10}$ Hz/K. (c) $\lambda_\mathrm{max}\nu_\mathrm{max}/c = 2.821439/4.965114 = 0.568253$.
+:::
+
+::: solution exr:rts-wien-frequency
+(a) At a fixed $T$, $u_\nu$ is a constant times $x^3/(e^x - 1)$, and $x$ grows with $\nu$. The derivative of $x^3/(e^x - 1)$ is $[3x^2(e^x - 1) - x^3 e^x]/(e^x - 1)^2$. It is zero where $3(e^x - 1) = x e^x$. Dividing by $e^x$ gives $x = 3(1 - e^{-x})$.
+
+(b) The right side is below 3, and $f(x) = x - 3(1 - e^{-x})$ has $f(1) = -0.896$ and $f(3) = 0.149$. `Bisect` on $[1, 3]$ gives $x = 2.821439372122079$. Then $\nu_\mathrm{max}/T = xk/h = 2.821439372 \times 1.380649 \times 10^{-23}/(6.62607015 \times 10^{-34}) = 5.8789257576 \times 10^{10}$ Hz/K.
+
+(c) At one temperature, $\lambda_\mathrm{max} = hc/(4.965114\,kT)$ and $\nu_\mathrm{max} = 2.821439\,kT/h$. Their product is $c \times 2.821439/4.965114 = 0.568253\,c$. The two laws give the energy per unit of wavelength and per unit of frequency. Since $\nu = c/\lambda$, a fixed $d\lambda$ holds the band $d\nu = c\,d\lambda/\lambda^2$, which is wider at short wavelengths. So $u_\lambda = u_\nu c/\lambda^2$, and the extra factor moves the peak. A peak of a density depends on the variable it is a density of.
+:::
+
+::: answer exr:rts-l2
+(c) $r = 0.0100782404$, or 1 507 683 km from the Earth. That is 0.33 percent farther than Hill's estimate of 1 502 668 km, while L1 is nearer.
+:::
+
+::: solution exr:rts-l2
+(a) The body is at $x = 1 - \mu + r$, beyond the Earth. The Sun, at the distance $1 + r$, pulls it toward $-x$ with $(1 - \mu)/(1 + r)^2$. The Earth, at the distance $r$, also pulls it toward $-x$, with $\mu/r^2$. The centrifugal force pushes it outward with $1 - \mu + r$. The balance is $(1 - \mu)/(1 + r)^2 + \mu/r^2 - (1 - \mu + r) = 0$.
+
+(b) For small $r$, $(1 + r)^{-2} \approx 1 - 2r$. With $\mu$ dropped next to 1, the balance becomes $1 - 2r + \mu/r^2 - 1 - r = 0$, so $3r = \mu/r^2$ and $r = (\mu/3)^{1/3}$, as for L1.
+
+(c) The left side is $0.1055$ at $r_\mathrm{H}/2$ and $-0.0516$ at $2r_\mathrm{H}$, so the interval is a bracket. `Safe` gives $r = 0.0100782404$ in nine evaluations. With 1 au that is 1 507 683 km. Hill's estimate, 1 502 668 km, lies between L1 at 1 497 621 km and L2. It is the first term of an expansion in $r$, and the next term moves L1 in and L2 out, each by about 0.34 percent.
+:::
+
+::: answer exr:rts-well-count
+(c) $\xi = 0.450184$, and the level lies $0.189\,V_0$ below the rim. (d) $V_0 > 0.376030$ eV, the lowest level of the infinite well.
+:::
+
+::: solution exr:rts-well-count
+(a) The even function $\xi\sin\xi - \eta\cos\xi$ is $-z_0 < 0$ at $\xi = 0$. If $z_0 \le \pi/2$, at $\xi = z_0$ it is $z_0\sin z_0 > 0$. If $z_0 > \pi/2$, at $\xi = \pi/2$ it is $\pi/2 > 0$. Either way it changes sign in $(0, \min(z_0, \pi/2))$, so an even level exists for every $z_0 > 0$.
+
+(b) Each full quarter $[k\pi/2, (k+1)\pi/2]$ below $z_0$ holds one change of sign of one of the two functions of @eq:rts-well-smooth, and so one level. A quarter cut off at $z_0$ still holds its level. At $\xi = z_0$ we have $\eta = 0$, and the function has the sign of the far end of a full quarter. So every quarter that starts below $z_0$ holds one level. Their number is the number of $k \ge 0$ with $k\pi/2 < z_0$, which is $\lceil 2z_0/\pi \rceil$.
+
+(c) `WellLevels(0.5)` gives $\xi = 0.450184$. The level lies $V_0\xi^2/z_0^2 = 0.810663\,V_0$ above the bottom, so $0.189\,V_0$ below the rim.
+
+(d) A second level needs $z_0 > \pi/2$. Since $z_0^2 = 2mV_0a^2/\hbar^2$, that means $V_0 > (\pi/2)^2\hbar^2/(2ma^2)$. For $a = 0.5$ nm, $\hbar^2/(2ma^2) = 0.1523993$ eV, so $V_0 > 2.4674011 \times 0.1523993$ eV $= 0.376030$ eV. That is the lowest level of the infinite well of the same width. The second level appears when the well is as deep as that level is high.
 :::

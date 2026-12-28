@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/03-roots-and-minima/solutions.md
-source_hash: "d13f0298"
+source_hash: "fc3b43a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,12 @@ reviewed_by: ""
 1. $x_2 = 2 - 2 \times (2 - 1)/(2 - (-1)) = 4/3 = 1{,}3333$. Nó nhỏ hơn $\sqrt2$ một khoảng 0,0809.
 2. $1 \times 10^{-3} \times 10^{-2} = 10^{-5}$, rồi $10^{-5} \times 10^{-3} = 10^{-8}$.
 3. `Safe` chỉ nhận điểm dây cung nếu nó nằm hẳn giữa $a$ và $b$, và lấy trung điểm trong trường hợp ngược lại. Sau mỗi điểm mới, nó giữ lại nửa khoảng có đổi dấu. `Secant` lấy giao điểm của đường thẳng với trục hoành ở bất cứ đâu và không giữ khoảng chứa nghiệm nào.
+:::
+
+::: answer chk:rts-minima
+1. $f(d) = 1{,}5$ lớn hơn $f(c) = 1$, nên phần nằm ngoài $d$ bị bỏ đi. Khoảng chứa mới là $[a, d]$, với $c$ ở bên trong.
+2. Khoảng $\sqrt{\epsilon_\mathrm{m} \times 2/0{,}5} = \sqrt{4 \times 2{,}22 \times 10^{-16}} = 3{,}0 \times 10^{-8}$.
+3. Phương pháp Newton trên $f'$ tìm một nghiệm của hệ số góc, mà hệ số góc cũng bằng không tại một cực đại. Hãy kiểm tra rằng $f'' > 0$ tại đáp số.
 :::
 
 ## Phương pháp chia đôi
@@ -125,4 +131,58 @@ Vậy $e_{n+1}/e_n \to 0$, và thực ra $e_{n+1} \approx g'(r) e_n^2/(m g(r))$,
 
 ::: solution exr:rts-beam
 (a) $f(0) = 2$, và dấu đổi trong $[1{,}5; 2]$, $[4{,}5; 5]$, $[7{,}5; 8]$ và $[10{,}5; 11]$. `Safe` cho $x_1 = 1{,}875104$, $x_2 = 4{,}694091$, $x_3 = 7{,}854757$ và $x_4 = 10{,}995541$. (b) Viết phương trình dưới dạng $\cos x = -1/\cosh x$. Với $x$ lớn, vế phải tiến tới 0, nên $\cos x$ cũng vậy, và các nghiệm tiến tới các không điểm $(2n - 1)\pi/2$ của $\cos x$. Các giá trị đó là 1,570796; 4,712389; 7,853982 và 10,995574. Các hiệu là 0,3043; $-0{,}0183$; $7{,}8 \times 10^{-4}$ và $-3{,}4 \times 10^{-5}$. Ba hiệu sau giảm mỗi lần khoảng $e^{\pi} = 23$ lần, vì $\cosh x$ tăng theo đúng hệ số đó từ một không điểm của $\cos x$ tới không điểm kế tiếp. (c) $(4{,}694091/1{,}875104)^2 = 6{,}267$, nên mode thứ hai không phải là một họa âm của mode thứ nhất. (d) Giữa hai điểm lấy mẫu, $f$ có thể cắt trục hoành hai lần và kết thúc với đúng dấu lúc đầu. Khi đó phép quét không thấy đổi dấu. Với bước 4, các điểm lấy mẫu 0, 4, 8, 12 cho $f = 2$; $-16{,}8$; $-215{,}9$ và $6{,}9 \times 10^4$. Hai nghiệm 4,694 và 7,855 đều nằm trong $[4; 8]$, và cả hai đều bị bỏ sót. Hãy chọn bước nhỏ hơn khoảng cách nhỏ nhất giữa các nghiệm. Ở đây khoảng cách đó là $4{,}694 - 1{,}875 = 2{,}8$, giữa hai nghiệm đầu tiên; các khoảng cách sau gần bằng $\pi$. Một ước lượng như câu (b) cho biết các khoảng cách này trước khi tìm kiếm.
+:::
+
+## Cực tiểu
+
+::: answer exr:rts-golden-ratio
+(a) $r^2 = 1 - r$, nên $r = 0{,}618034$. (b) 39 bước và 41 lần tính, so với 27 lần của phương pháp chia đôi. `Golden` chạy 39 bước với dung sai $10^{-8}$. (c) $V$ không phân biệt được các điểm cách cực tiểu dưới $1{,}39 \times 10^{-9}$.
+:::
+
+::: solution exr:rts-golden-ratio
+(a) Khoảng chứa mới là $[0, r]$. Cùng quy tắc ấy đặt hai điểm bên trong của nó tại $r(1 - r)$ và $r \cdot r$. Điểm cũ $1 - r$ nằm trong $(0, r)$ và lớn hơn $r(1 - r)$, nên nó phải là điểm phía trên: $1 - r = r^2$. Nghiệm dương của $r^2 + r - 1 = 0$ là $r = (\sqrt5 - 1)/2 = 0{,}618034$.
+
+(b) Sau $n$ bước, khoảng chứa dài $0{,}618034^n$. Độ dài này nhỏ hơn $10^{-8}$ khi $n > \ln 10^{-8}/\ln 0{,}618034 = 38{,}28$, tức là sau 39 bước. Cộng thêm hai điểm bên trong ban đầu, ta có 41 lần tính. Phương pháp chia đôi cần $\lceil \log_2 10^8 \rceil = \lceil 26{,}58 \rceil = 27$ lần. `Golden` trên $[1, 2]$ với dung sai $10^{-8}$ cũng chạy đúng 39 bước.
+
+(c) Theo @eq:rts-min-floor, mọi $r$ cách $r_\mathrm{m}$ dưới $1{,}39 \times 10^{-9}$ đều cho giá trị tính được $V = -1$. Khi khoảng chứa đã nằm trong đoạn phẳng đó, các phép so sánh của `Golden` không còn chỉ về phía cực tiểu nữa. Dung sai $10^{-8}$ đã đạt sai số $1{,}92 \times 10^{-9}$, còn $10^{-12}$ thêm 19 bước mà sai số vẫn ở $1{,}39 \times 10^{-9}$.
+:::
+
+## Nghiệm trong vật lí
+
+::: answer exr:rts-wien-frequency
+(b) $x = 2{,}821439$, và $\nu_\mathrm{max}/T = 5{,}8789257576 \times 10^{10}$ Hz/K. (c) $\lambda_\mathrm{max}\nu_\mathrm{max}/c = 2{,}821439/4{,}965114 = 0{,}568253$.
+:::
+
+::: solution exr:rts-wien-frequency
+(a) Ở một nhiệt độ $T$ cố định, $u_\nu$ bằng một hằng số nhân với $x^3/(e^x - 1)$, và $x$ tăng theo $\nu$. Đạo hàm của $x^3/(e^x - 1)$ là $[3x^2(e^x - 1) - x^3 e^x]/(e^x - 1)^2$. Nó bằng không khi $3(e^x - 1) = x e^x$. Chia cho $e^x$, ta được $x = 3(1 - e^{-x})$.
+
+(b) Vế phải nhỏ hơn 3, và $f(x) = x - 3(1 - e^{-x})$ có $f(1) = -0{,}896$ và $f(3) = 0{,}149$. `Bisect` trên $[1, 3]$ cho $x = 2{,}821439372122079$. Khi đó $\nu_\mathrm{max}/T = xk/h = 2{,}821439372 \times 1{,}380649 \times 10^{-23}/(6{,}62607015 \times 10^{-34}) = 5{,}8789257576 \times 10^{10}$ Hz/K.
+
+(c) Ở cùng một nhiệt độ, $\lambda_\mathrm{max} = hc/(4{,}965114\,kT)$ và $\nu_\mathrm{max} = 2{,}821439\,kT/h$. Tích của chúng là $c \times 2{,}821439/4{,}965114 = 0{,}568253\,c$. Hai dạng của định luật cho năng lượng trên một đơn vị bước sóng và trên một đơn vị tần số. Vì $\nu = c/\lambda$, một khoảng $d\lambda$ cố định ứng với dải $d\nu = c\,d\lambda/\lambda^2$, dải này rộng hơn ở bước sóng ngắn. Vậy $u_\lambda = u_\nu c/\lambda^2$, và thừa số thêm vào đó làm dịch đỉnh. Đỉnh của một mật độ phụ thuộc vào biến mà nó là mật độ theo.
+:::
+
+::: answer exr:rts-l2
+(c) $r = 0{,}0100782404$, tức 1 507 683 km tính từ Trái Đất. Khoảng cách đó xa hơn ước lượng Hill 1 502 668 km là $0{,}33$ phần trăm, trong khi L1 thì gần hơn.
+:::
+
+::: solution exr:rts-l2
+(a) Vật nằm tại $x = 1 - \mu + r$, ở phía bên kia Trái Đất. Mặt Trời, ở khoảng cách $1 + r$, kéo nó về phía $-x$ với lực $(1 - \mu)/(1 + r)^2$. Trái Đất, ở khoảng cách $r$, cũng kéo nó về phía $-x$, với lực $\mu/r^2$. Lực li tâm đẩy nó ra ngoài với lực $1 - \mu + r$. Điều kiện cân bằng là $(1 - \mu)/(1 + r)^2 + \mu/r^2 - (1 - \mu + r) = 0$.
+
+(b) Khi $r$ nhỏ, $(1 + r)^{-2} \approx 1 - 2r$. Bỏ $\mu$ bên cạnh 1, điều kiện cân bằng trở thành $1 - 2r + \mu/r^2 - 1 - r = 0$, nên $3r = \mu/r^2$ và $r = (\mu/3)^{1/3}$, như với L1.
+
+(c) Vế trái bằng $0{,}1055$ tại $r_\mathrm{H}/2$ và $-0{,}0516$ tại $2r_\mathrm{H}$, nên khoảng này là một khoảng chứa nghiệm. `Safe` cho $r = 0{,}0100782404$ sau chín lần tính. Với 1 au, đó là 1 507 683 km. Ước lượng Hill, 1 502 668 km, nằm giữa L1 ở 1 497 621 km và L2. Nó là số hạng đầu của một khai triển theo $r$, và số hạng tiếp theo kéo L1 vào trong và đẩy L2 ra ngoài, mỗi điểm khoảng $0{,}34$ phần trăm.
+:::
+
+::: answer exr:rts-well-count
+(c) $\xi = 0{,}450184$, và mức năng lượng nằm dưới miệng giếng $0{,}189\,V_0$. (d) $V_0 > 0{,}376030$ eV, mức thấp nhất của giếng vô hạn.
+:::
+
+::: solution exr:rts-well-count
+(a) Hàm chẵn $\xi\sin\xi - \eta\cos\xi$ bằng $-z_0 < 0$ tại $\xi = 0$. Nếu $z_0 \le \pi/2$, tại $\xi = z_0$ nó bằng $z_0\sin z_0 > 0$. Nếu $z_0 > \pi/2$, tại $\xi = \pi/2$ nó bằng $\pi/2 > 0$. Trong cả hai trường hợp, hàm đổi dấu trong $(0, \min(z_0, \pi/2))$, nên với mọi $z_0 > 0$ đều có một mức chẵn.
+
+(b) Mỗi phần tư đầy đủ $[k\pi/2, (k+1)\pi/2]$ nằm dưới $z_0$ chứa một lần đổi dấu của một trong hai hàm của @eq:rts-well-smooth, và do đó chứa một mức. Một phần tư bị cắt tại $z_0$ vẫn chứa mức của nó. Tại $\xi = z_0$ ta có $\eta = 0$, và hàm có dấu giống như ở đầu xa của một phần tư đầy đủ. Vậy mọi phần tư bắt đầu dưới $z_0$ đều chứa một mức. Số phần tư đó bằng số các $k \ge 0$ có $k\pi/2 < z_0$, tức là $\lceil 2z_0/\pi \rceil$.
+
+(c) `WellLevels(0.5)` cho $\xi = 0{,}450184$. Mức này nằm trên đáy giếng $V_0\xi^2/z_0^2 = 0{,}810663\,V_0$, nên nằm dưới miệng giếng $0{,}189\,V_0$.
+
+(d) Muốn có mức thứ hai thì cần $z_0 > \pi/2$. Vì $z_0^2 = 2mV_0a^2/\hbar^2$, điều đó có nghĩa là $V_0 > (\pi/2)^2\hbar^2/(2ma^2)$. Với $a = 0{,}5$ nm, $\hbar^2/(2ma^2) = 0{,}1523993$ eV, nên $V_0 > 2{,}4674011 \times 0{,}1523993$ eV $= 0{,}376030$ eV. Đó là mức thấp nhất của giếng vô hạn có cùng bề rộng. Mức thứ hai xuất hiện khi giếng sâu bằng độ cao của mức đó.
 :::
