@@ -29,4 +29,4 @@ def population(*panels):
         for l in range(10):
             y = part(l, temp)
             p.path([g(l - 0.36, 0), g(l + 0.36, 0), g(l + 0.36, y), g(l - 0.36, y)], color="accent", width=style.CTRL, closed=True, fill="accent!35", layer=1)
-        p.caption = rf"$\qty{{{temp}}}{{K}}$"
+        p.caption = rf"${temp}\,\mathrm{{K}}$"

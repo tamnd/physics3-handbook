@@ -51,3 +51,41 @@ A rocket moves at $0.6c$ along the $x$ axis of $S$. It fires a probe at $0.8c$ a
 ::: exercise exr:fvc-acceleration {level=3 kind=derivation}
 The four-acceleration of a body is $a^\mu = dU^\mu/d\tau$. (a) Differentiate $U \cdot U = c^2$ with respect to $\tau$ to show that $U \cdot a = 0$. (b) In a frame in which the body is at rest at one moment, show that $a^0 = 0$ at that moment. Is $a$ timelike, lightlike or spacelike? (c) A muon with $\gamma_u = 29.33$ circles at a steady speed in the ring of @sec:tdl-storage-ring, of radius \qty{7.0}{m}. Show that in the frame of the ring $a^0 = 0$ and the space part of $a$ has the size $\gamma_u^2 u^2/r$. Find it in units of $g$.
 :::
+
+## Four-momentum
+
+::: exercise exr:fvc-electron-energy {level=1 kind=computation}
+An electron, of rest energy \qty{0.511}{MeV}, has the kinetic energy \qty{1.000}{MeV}. Find its energy, its momentum, its Lorentz factor and its speed.
+:::
+
+::: exercise exr:fvc-boost-momentum {level=2 kind=computation}
+A proton moves at $0.6c$ along $x$, with $E = \qty{1172.84}{MeV}$ and $pc = \qty{703.70}{MeV}$ as in @sec:fvc-four-momentum. (a) Find its energy and momentum in a frame that moves at $0.8c$ along $x$. (b) Check that the norm gives the rest energy of the proton. (c) Find the velocity of the proton in that frame from the components, and check it with @eq:lrt-add.
+:::
+
+::: exercise exr:fvc-photon-pair {level=2 kind=derivation}
+In the bubble chamber of @sec:fvc-tracks-lab a photon makes an electron and a positron near a nucleus. Show that a photon cannot make the pair in empty space. Compare the norm of the four-momentum before and after.
+:::
+
+::: exercise exr:fvc-energy-every-frame {level=3 kind=derivation}
+@der:fvc-conservation started from momentum. Start from energy instead. (a) Suppose that energy is conserved in every inertial frame. Show that the component of the momentum along $x$ is conserved. (b) Show the same for the components along $y$ and $z$.
+:::
+
+## Invariants of two particles
+
+::: exercise exr:fvc-two-ships {level=1 kind=computation}
+In the frame of the Earth, ship A flies at $0.8c$ along $x$ and ship B at $0.6c$ along $y$. Use @eq:fvc-relative to find the speed of B in the frame of A.
+:::
+
+::: exercise exr:fvc-two-photons {level=2 kind=computation}
+A neutral pion, of rest energy \qty{134.977}{MeV} [@navas2024], decays in flight into two photons of energies \qty{100}{MeV} and \qty{300}{MeV}. (a) Use @eq:fvc-pair-mass to find the angle between the two photons. (b) What is the energy of the pion?
+:::
+
+## Tracks
+
+::: exercise exr:fvc-muon-track {level=1 kind=computation}
+A muon, of rest energy \qty{105.66}{MeV}, has the momentum $\qty{1}{GeV}/c$ in a field of \qty{2}{T} at right angles to its path. (a) Find the radius of its track. (b) Find the sagitta of the track over a chord of \qty{1}{m}. (c) Find its Lorentz factor and its speed.
+:::
+
+::: exercise exr:fvc-beam-sagitta {level=2 kind=data}
+*Data.* The data set `cern-bubble-1972` gives the field of the 2 m bubble chamber of CERN, \qty{1.7}{T}, and the momentum of its beam protons, $\qty{24}{GeV}/c$ [@woithe2018]. (a) Check the radius of \qty{47}{m} that the worksheet gives for a beam track. (b) On a print on which the 2 m of the chamber are \qty{12.5}{cm} long, find the sagitta of a beam track over the whole chamber, in millimetres on the print. (c) What momentum would give a sagitta of \qty{1}{mm} on that print, over the same length?
+:::

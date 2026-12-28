@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cái thang để ngỏ một câu hỏi. Nó cho phép những cột có số nửa nguyên, như $l = \frac12$. Nếu một phân tử quay dùng các số ấy, @eq:agm-turning sẽ cho những vạch có tỉ số 3, 5, 7. Kính thiên văn thì thấy 1, 2, 3. Vì sao phân tử bỏ qua các số nửa nguyên? Ba giao hoán tử không trả lời được. Ta phải trở lại với hàm sóng, và xem một phép quay làm gì chúng.
+Cái thang để ngỏ một câu hỏi. Nó cho phép những cột có số nửa nguyên, như $l = \frac12$. Nếu một phân tử quay dùng các số ấy, @eq:agm-turning sẽ cho những vạch có tỉ số 3, 5, 7. Kính thiên văn thì thấy 1, 2, 3. Vì sao phân tử bỏ qua các số nửa nguyên? Ba giao hoán tử không trả lời được. Ta phải trở lại với hàm sóng, và xem một phép quay làm gì với chúng.
 
 ## Hai góc và một khoảng cách
 
