@@ -1,7 +1,7 @@
 """R1, Chapter 3, fig:tdl-lab-setup and lab:tdl-muons. The kit and the two places of the lab, as a sketch.
 
 (a) Two CosmicWatch detectors, one on the other, each a slab of plastic scintillator 5 x 5 x 1 cm in its case. A
-cable joins them, so that they count only a muon that crosses both, and a power bank runs them.
+cable joins them, so that they count only a muon that crosses both, and a power bank runs each of them.
 (b) The two places: the roof of a building 100 m tall, away from its edge, and open ground at its foot, away from
 the walls. Between them a muon crosses 100 m of air, 12 g/cm^2 (_r1_03b).
 """
@@ -11,7 +11,7 @@ from phb.figlib import physics as ph
 
 ALT = ("Two panels. The first is the kit: two flat boxes, one on the other, each holding a slab of plastic "
        "scintillator. A muon comes down through both slabs. A short cable joins the two boxes on one side, and "
-       "another cable runs to a power bank. The second panel shows a building 100 metres tall. A detector stands on "
+       "two more cables run from a power bank, one to each box. The second panel shows a building 100 metres tall. A detector stands on "
        "its roof, away from the edge, and another on open ground some way from its foot. Muons come down through "
        "the sky to both.")
 
@@ -41,6 +41,7 @@ def lab_setup(a, b):
     a.path([(1.3, 0.93), (1.55, 0.93), (1.55, 0.43), (1.3, 0.43)], color="ink", width=style.CTRL)
     a.text((1.55, 0.86), "cable", pos="right", gap=4)
     a.path([(0.2, 0.4), (0.0, 0.4), (0.0, -0.1), (1.9, -0.1), (1.9, 0.05)], color="ink", width=style.CTRL)
+    a.path([(0.2, 0.9), (-0.1, 0.9), (-0.1, -0.2), (2.1, -0.2), (2.1, 0.05)], color="ink", width=style.CTRL)
     a.rounded_rect(1.75, 0.05, 2.55, 0.35, 0.04, color="ink", width=ph.PART, fill="white")
     a.text((2.15, 0.35), "power bank", pos="above", gap=4)
     a.caption = "the kit"
@@ -50,9 +51,9 @@ def lab_setup(a, b):
     b.polygon([(0.0, 0.0), (0.9, 0.0), (0.9, 1.8), (0.0, 1.8)], fill=tikz.tint("ink", 0.85), color="ink",
               width=ph.PART)
     unit(b, 0.45, 1.8)
-    b.text((0.3, 1.88), "roof", pos="left", gap=3)
+    b.text((0.25, 2.12), "roof", pos="left", gap=3)
     unit(b, 2.3, 0.0)
-    b.text((2.45, 0.08), "foot", pos="right", gap=3)
+    b.text((2.5, 0.35), "foot", pos="right", gap=3)
     ph.dimension(b, (-0.45, 0.0), (-0.45, 1.8), r"100\;\mathrm{m}", offset=0.0001, ext=False)
     for (x0, y0), (x1, y1) in (((0.85, 2.36), (0.55, 2.0)), ((2.75, 2.36), (2.5, 1.95)), ((1.85, 2.36), (1.65, 1.9))):
         b.arrow((x0, y0), (x1, y1), color="accent", width=style.VECTOR)

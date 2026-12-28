@@ -53,7 +53,7 @@ def lab_counts(a, b):
     a.caption = "the runs"
     # (b) the ratio against the height
     g = ph.Frame(b, (0, 400), (0.4, 1.05), box=(0, 0, 2.3, 1.7))
-    g.axes(r"h", r"R_\mathrm{f}/R_\mathrm{r}", xunit=r"m", xticks=[0, 100, 200, 300, 400],
+    g.axes(r"h", r"R", xunit=r"m", xticks=[0, 100, 200, 300, 400],
            yticks=[0.4, 0.6, 0.8, 1.0])
     g.curve((list(R["h_m"]), list(R["with_dilation"])), color="accent", width=style.CURVE)
     g.curve((list(R["h_m"]), list(R["without_dilation"])), color="ink", width=style.CURVE, dash="dashed")
