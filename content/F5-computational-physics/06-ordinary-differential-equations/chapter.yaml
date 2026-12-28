@@ -1,5 +1,5 @@
 title: Ordinary differential equations
-budget: 28
+budget: 46
 concepts: []
 figures: [f5-06-opening, f5-06-euler, f5-06-rk4, f5-06-steps, f5-06-stiff, f5-06-comet, f5-06-lab]
 sims: [ode-step]

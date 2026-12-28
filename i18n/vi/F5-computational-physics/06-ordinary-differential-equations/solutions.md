@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/06-ordinary-differential-equations/solutions.md
-source_hash: "403e4290"
+source_hash: "39d8c67c"
 translator: agent
 reviewed_by: ""
 ---
@@ -160,7 +160,7 @@ Nghiệm đúng có $y'' = \partial f/\partial t + f\,\partial f/\partial y$, n�
 ::: solution exr:ode-tol-steps
 (a) $1{,}44 \times 10^{-5}/10^{-8} = 1440$, rồi đến 1600, 1710, 1800 và 1840. Tỉ số tăng chậm khi dung sai giảm. Các tỉ số này ứng với sai số tính bằng au. Tính theo phần của $a$, sai số nhỏ hơn 2,218 lần, và các tỉ số trở thành khoảng 650, 720, 770, 810 và 830.
 
-(b) Với tỉ số gần 1850, sai số $10^{-10}$ au đòi hỏi $\mathrm{Tol} \approx 10^{-10}/1850 = 5{,}4 \times 10^{-14}$. Số bước tỉ lệ với $\mathrm{Tol}^{-1/5}$, nên cần $627 \times (10^{-12}/5{,}4 \times 10^{-14})^{1/5} = 627 \times 1{,}79 = 1124$ bước. Lượt chạy với 1123 bước xác nhận điều này.
+(b) Với tỉ số gần 1850, sai số $10^{-10}$ au đòi hỏi $\mathrm{Tol} \approx 10^{-10}/1850 = 5{,}4 \times 10^{-14}$. Số bước tỉ lệ với $\mathrm{Tol}^{-1/5}$, nên cần $627 \times (10^{-12}/5{,}4 \times 10^{-14})^{1/5} = 627 \times 1{,}792 = 1124$ bước. Lượt chạy với 1123 bước xác nhận điều này.
 
 (c) Lượt chạy thích nghi thực hiện $1123 + 2 = 1125$ lần thử, mỗi lần 12 lần tính độ dốc, tổng cộng 13 500 lần. Bước cố định cần 54 390 bước, mỗi bước 4 lần tính độ dốc, tổng cộng 217 560 lần. Với cùng sai số, bước thích nghi rẻ hơn 16 lần. Mức tiết kiệm càng lớn khi tâm sai của quỹ đạo càng lớn.
 :::
@@ -216,7 +216,7 @@ Nghiệm đúng có $y'' = \partial f/\partial t + f\,\partial f/\partial y$, n�
 
 (c) Khai triển $1/(1 - z/2) = 1 + z/2 + z^2/4 + z^3/8 + \dots$, rồi nhân với $1 + z/2$. Ta được $R = 1 + z + z^2/2 + z^3/4 + \dots$, trong khi $e^z = 1 + z + z^2/2 + z^3/6 + \dots$. Hai chuỗi trùng nhau tới $z^2$, và mỗi bước chênh nhau $z^3/12$. Phương pháp có bậc 2.
 
-(d) Với poloni, $z = -600 \times 4240{,}2 = -2\,544\,126$, và $R = (1 - 1\,272\,063)/(1 + 1\,272\,063) = -0{,}99999843$. Mỗi bước nhân khoảng cách từ poloni tới giá trị cố định của nó với $R$. Với bismut tinh khiết, khoảng cách ấy lúc đầu là $-1{,}37 \times 10^{-7}$. Nó giữ nguyên độ lớn và đổi dấu sau mỗi bước. Sau một bước, poloni là $2{,}33 \times 10^{-7}$, và sau sáu bước là $-1{,}20 \times 10^{-7}$, trong khi $\rho^* N_\mathrm{Bi}$ chỉ bằng $1{,}66 \times 10^{-8}$. Với bismut, $z = -0{,}3483$ và $R = 0{,}70335$, so với $e^z = 0{,}70588$. Sáu bước cho kết quả thấp hơn 2,1 phần trăm, so với 35 phần trăm của bước Euler ẩn: bậc 2 so với bậc 1. Hệ số của bước Euler ẩn, $1/(1 - z)$, tiến tới 0 khi $z \to -\infty$, và xoá mode nhanh chỉ trong một bước. Hệ số của phương pháp hình thang tiến tới $-1$, và giữ mode ấy lại. Một phương pháp có hệ số tiến tới 0 ở đó được gọi là *ổn định L*.
+(d) Với poloni, $z = -600 \times 4240{,}21 = -2\,544\,126$, và $R = (1 - 1\,272\,063)/(1 + 1\,272\,063) = -0{,}99999843$. Mỗi bước nhân khoảng cách từ poloni tới giá trị cố định của nó với $R$. Với bismut tinh khiết, khoảng cách ấy lúc đầu là $-1{,}37 \times 10^{-7}$. Nó giữ nguyên độ lớn và đổi dấu sau mỗi bước. Sau một bước, poloni là $2{,}33 \times 10^{-7}$, và sau sáu bước là $-1{,}20 \times 10^{-7}$, trong khi $\rho^* N_\mathrm{Bi}$ chỉ bằng $1{,}66 \times 10^{-8}$. Với bismut, $z = -0{,}3483$ và $R = 0{,}70335$, so với $e^z = 0{,}70588$. Sáu bước cho kết quả thấp hơn 2,1 phần trăm, so với 35 phần trăm của bước Euler ẩn: bậc 2 so với bậc 1. Hệ số của bước Euler ẩn, $1/(1 - z)$, tiến tới 0 khi $z \to -\infty$, và xoá mode nhanh chỉ trong một bước. Hệ số của phương pháp hình thang tiến tới $-1$, và giữ mode ấy lại. Một phương pháp có hệ số tiến tới 0 ở đó được gọi là *ổn định L*.
 :::
 
 ## Một sao chổi trong mười năm

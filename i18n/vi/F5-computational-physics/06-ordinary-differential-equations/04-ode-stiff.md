@@ -1,7 +1,7 @@
 ---
 title: Phương trình cứng
 source: content/F5-computational-physics/06-ordinary-differential-equations/04-ode-stiff.md
-source_hash: "781650f3"
+source_hash: "11235f1d"
 translator: agent
 reviewed_by: ""
 ---

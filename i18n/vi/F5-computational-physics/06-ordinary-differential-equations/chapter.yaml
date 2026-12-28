@@ -1,9 +1,9 @@
 source: content/F5-computational-physics/06-ordinary-differential-equations/chapter.yaml
-source_hash: "23703642"
+source_hash: "996d10d2"
 translator: agent
 reviewed_by: ""
 title: Phương trình vi phân thường
-budget: 28
+budget: 46
 concepts: []
 figures: [f5-06-opening, f5-06-euler, f5-06-rk4, f5-06-steps, f5-06-stiff, f5-06-comet, f5-06-lab]
 sims: [ode-step]

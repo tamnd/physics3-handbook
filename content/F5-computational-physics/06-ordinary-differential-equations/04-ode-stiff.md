@@ -2,7 +2,7 @@
 title: Stiff equations
 ---
 
-Radon gas seeps from the ground into houses, and its decay products cling to dust. Two of them follow each other closely. Bismuth-214 decays with a half-life of 19.9 minutes into polonium-214. Polonium-214 decays with a half-life of only 163.47 μs [@kondev2021]. A program that follows the decay of radon must carry both. Their time scales differ by a factor of seven million. This section shows what such a gap does to the methods of the chapter, and how a different kind of step avoids the trouble.
+Radon gas seeps from the ground into houses, and its decay products cling to dust. Two of them follow each other closely. Bismuth-214 decays with a half-life of 19.9 minutes into polonium-214. Polonium-214 decays with a half-life of only 163.47 μs [@kondev2021]. A program that follows the decay of radon must carry both. Their time scales differ by a factor of seven million. This section shows what such a gap does to the methods of the chapter, and how a step of another type avoids the trouble.
 
 ## Two rates far apart
 

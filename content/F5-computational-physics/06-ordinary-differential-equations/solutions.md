@@ -156,7 +156,7 @@ In (a), $R(z)$ has its least value $0.27$ near $z = -1.6$, so it never reaches $
 ::: solution exr:ode-tol-steps
 (a) $1.44 \times 10^{-5}/10^{-8} = 1440$, then 1600, 1710, 1800 and 1840. The ratio grows slowly as the tolerance falls. These ratios belong to the error in au. As a fraction of $a$ the error is 2.218 times smaller, and the ratios become about 650, 720, 770, 810 and 830.
 
-(b) With a ratio near 1850, an error of $10^{-10}$ au needs $\mathrm{Tol} \approx 10^{-10}/1850 = 5.4 \times 10^{-14}$. The steps go as $\mathrm{Tol}^{-1/5}$, so $627 \times (10^{-12}/5.4 \times 10^{-14})^{1/5} = 627 \times 1.79 = 1124$ steps. The run with 1123 steps confirms this.
+(b) With a ratio near 1850, an error of $10^{-10}$ au needs $\mathrm{Tol} \approx 10^{-10}/1850 = 5.4 \times 10^{-14}$. The steps go as $\mathrm{Tol}^{-1/5}$, so $627 \times (10^{-12}/5.4 \times 10^{-14})^{1/5} = 627 \times 1.792 = 1124$ steps. The run with 1123 steps confirms this.
 
 (c) The adaptive run makes $1123 + 2 = 1125$ tries of 12 slopes each, 13,500 slopes. The fixed step needs 54,390 steps of 4 slopes each, 217,560 slopes. The adaptive step is 16 times cheaper for the same error. The saving grows with the eccentricity of the orbit.
 :::
@@ -212,7 +212,7 @@ For (b), write $z = x + iy$ and show that $|1 + z/2|^2 - |1 - z/2|^2 = 2x$. For 
 
 (c) Expand $1/(1 - z/2) = 1 + z/2 + z^2/4 + z^3/8 + \dots$, and multiply by $1 + z/2$. That gives $R = 1 + z + z^2/2 + z^3/4 + \dots$, while $e^z = 1 + z + z^2/2 + z^3/6 + \dots$. They agree through $z^2$, and differ by $z^3/12$ a step. The method has order 2.
 
-(d) For polonium, $z = -600 \times 4240.2 = -2\,544\,126$, and $R = (1 - 1\,272\,063)/(1 + 1\,272\,063) = -0.99999843$. Each step multiplies the distance of polonium from its fixed value by $R$. That distance starts at $-1.37 \times 10^{-7}$, for pure bismuth. It keeps that size and changes sign at every step. After one step polonium is $2.33 \times 10^{-7}$, and after six it is $-1.20 \times 10^{-7}$, while $\rho^* N_\mathrm{Bi}$ is only $1.66 \times 10^{-8}$. For bismuth, $z = -0.3483$ and $R = 0.70335$, against $e^z = 0.70588$. Six steps are 2.1 percent low, against 35 percent for the implicit Euler step: order 2 against order 1. The factor of the implicit Euler step, $1/(1 - z)$, goes to 0 as $z \to -\infty$, and removes the fast mode in one step. The factor of the trapezoid method goes to $-1$, and keeps it. A method whose factor goes to 0 there is called *L-stable*.
+(d) For polonium, $z = -600 \times 4240.21 = -2\,544\,126$, and $R = (1 - 1\,272\,063)/(1 + 1\,272\,063) = -0.99999843$. Each step multiplies the distance of polonium from its fixed value by $R$. That distance starts at $-1.37 \times 10^{-7}$, for pure bismuth. It keeps that size and changes sign at every step. After one step polonium is $2.33 \times 10^{-7}$, and after six it is $-1.20 \times 10^{-7}$, while $\rho^* N_\mathrm{Bi}$ is only $1.66 \times 10^{-8}$. For bismuth, $z = -0.3483$ and $R = 0.70335$, against $e^z = 0.70588$. Six steps are 2.1 percent low, against 35 percent for the implicit Euler step: order 2 against order 1. The factor of the implicit Euler step, $1/(1 - z)$, goes to 0 as $z \to -\infty$, and removes the fast mode in one step. The factor of the trapezoid method goes to $-1$, and keeps it. A method whose factor goes to 0 there is called *L-stable*.
 :::
 
 ## A comet for ten years
