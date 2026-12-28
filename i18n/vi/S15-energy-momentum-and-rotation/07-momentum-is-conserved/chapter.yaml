@@ -1,11 +1,11 @@
 title: Bảo toàn động lượng
-budget: 28
+budget: 38
 concepts: [closed-system, conservation-of-momentum-s15, inelastic-collision-s15, perfectly-inelastic-collision-s15, elastic-collision-s15, coefficient-of-restitution-s15, recoil-s15, ballistic-pendulum-s15]
 figures: [s15-07-opening, s15-07-predict, s15-07-contact, s15-07-two-carts, s15-07-sticky, s15-07-k-lost, s15-07-parked, s15-07-squeeze, s15-07-collide, s15-07-swap, s15-07-mass-ratio, s15-07-restitution, s15-07-bounce, s15-07-skater, s15-07-explosion, s15-07-dart, s15-07-pool, s15-07-pool-parts, s15-07-triangle, s15-07-ballistic, s15-07-robins, s15-07-lab-setup, s15-07-lab-plot, s15-07-exr-boat, s15-07-exr-crossroads]
 sims: []
 data: []
 sources: [urone2022, sokoloff1997, wallis1669, ling2016, itf2024, cheng2023, thomas2023, phyphox-inelastic-collision, staacks2018, robins1742, lawson1987, singh2003]
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/chapter.yaml
-source_hash: "358c02ba"
+source_hash: "9679fd33"
 translator: agent
 reviewed_by: ""

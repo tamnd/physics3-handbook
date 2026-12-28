@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/summary.md
-source_hash: "a9259842"
+source_hash: "1592ac69"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 - Sự giật lùi và vụ nổ. Các vật đẩy nhau ra từ trạng thái đứng yên giữ động lượng tổng bằng không, nên $v_1' = -(m_2/m_1) v_2'$ (@sec:mom-recoil, @eq:mom-recoil). Người trượt băng \qty{50}{kg} trên mặt băng ném quả bóng \qty{2.0}{kg} với tốc độ \qty{10}{m/s} thì trượt lùi với tốc độ \qty{0.40}{m/s}. Cú ném tạo ra \qty{104}{J} động năng từ năng lượng hoá học của cơ bắp, và phần lớn số đó thuộc về quả bóng nhẹ. Tên lửa đẩy khí ra phía sau theo cùng cách đó.
 - DART. Năm 2022, tàu vũ trụ DART, khối lượng \qty{579.4}{kg}, bay với tốc độ \qty{6.14}{km/s} và đâm vào Dimorphos, một mặt trăng nhỏ. Nếu không có vật chất bắn ra, va chạm mềm sẽ làm vận tốc của Dimorphos thay đổi khoảng \qty{0.77}{mm/s}. Độ biến thiên đo được là \qty{2.70}{mm/s}, lớn hơn khoảng 3,5 lần. Đó là vì vật chất bắn ngược lại đã cho Dimorphos thêm động lượng về phía trước.
 - Va chạm trong mặt phẳng. Động lượng là vectơ, nên mỗi thành phần của động lượng được bảo toàn riêng (@sec:mom-two-dimensions, @eq:mom-components). Quả bi-a lăn với tốc độ \qty{2.0}{m/s} đập lệch tâm vào quả bi giống hệt đang đứng yên. Nó đi ra hợp \qty{30}{°} với đường đi ban đầu, với tốc độ \qty{1.7}{m/s}. Quả bi kia đi ra hợp \qty{60}{°} ở phía bên kia, với tốc độ \qty{1.0}{m/s}. Khi hai khối lượng bằng nhau va chạm đàn hồi và một vật đứng yên, hai đường đi hợp với nhau góc vuông.
-- Con lắc thử đạn. Một khối nặng treo vào một điểm treo hứng một viên đạn bay nhanh (@sec:mom-ballistic-pendulum). Trong cú va chạm ngắn, động lượng dọc theo phương va chạm được bảo toàn, còn động năng thì không. Lúc lắc lên, dây không thực hiện công nên cơ năng được bảo toàn, còn động lượng thì không. Kết hợp hai giai đoạn, ta được $v = (m+M)\sqrt{2gh}/m$ (@eq:mom-ballistic). Dây cung $c$ của cú lắc cho biết độ cao, $h = c^2/(2L)$. Viên đạn súng hoả mai của Robins năm 1742 có tốc độ \qty{497}{m/s}. Nếu giữ động năng không đổi qua cú va chạm, ta chỉ được \qty{22.1}{m/s}.
+- Con lắc thử đạn. Một khối nặng treo vào một điểm treo hứng một viên đạn bay nhanh (@sec:mom-ballistic-pendulum). Trong cú va chạm ngắn, động lượng dọc theo phương va chạm được bảo toàn, còn động năng thì không. Lúc lắc lên, dây không thực hiện công nên cơ năng được bảo toàn, còn động lượng của khối thì không. Kết hợp hai giai đoạn, ta được $v = (m+M)\sqrt{2gh}/m$ (@eq:mom-ballistic). Dây cung $c$ của cú lắc cho biết độ cao, $h = c^2/(2L)$. Viên đạn súng hoả mai của Robins năm 1742 có tốc độ \qty{497}{m/s}. Nếu giữ động năng không đổi qua cú va chạm, ta chỉ được \qty{22.1}{m/s}.
 - Bài thực hành. Các ô tô đồ chơi được quay video với 240 khung hình mỗi giây và đánh dấu trong Tracker để kiểm tra định luật (@sec:mom-cars-lab). Mỗi tốc độ có độ bất định khoảng \qty{0.034}{m/s}, và độ bất định của hai động lượng cộng lại. Ở cả hai lần chạy, động lượng tổng giữ nguyên trong phạm vi độ bất định. Động năng giảm khoảng một phần tư ở lần nảy lại, và khoảng một phần ba ở lần va chạm mềm.
 - Những quan niệm sai. Động năng chỉ được bảo toàn trong va chạm đàn hồi, còn động lượng được bảo toàn cả khi các vật dính vào nhau (@sec:mom-misconceptions). Trong cú va chạm, hai vật nhận độ biến thiên động lượng bằng nhau và ngược chiều, dù khối lượng của chúng thế nào. Vật đứng yên đẩy lại ngay từ lúc vừa chạm nhau. Động lượng và năng lượng là hai đại lượng khác nhau, và con lắc thử đạn cần cả hai.
 

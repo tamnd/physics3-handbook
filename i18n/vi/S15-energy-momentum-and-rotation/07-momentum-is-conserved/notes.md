@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/notes.md
-source_hash: "39f4f331"
+source_hash: "0744cbee"
 translator: agent
 reviewed_by: ""
 ---

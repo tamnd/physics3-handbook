@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/exercises.md
-source_hash: "2b6104f4"
+source_hash: "c4d1a275"
 translator: agent
 reviewed_by: ""
 ---

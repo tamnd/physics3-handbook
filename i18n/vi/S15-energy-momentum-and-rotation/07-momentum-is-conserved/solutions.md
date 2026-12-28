@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/solutions.md
-source_hash: "50e5055e"
+source_hash: "55556783"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mom-cars-lab
-1. Xe 1 chuyển động với tốc độ \qty{0.960}{m/s}, nên nó đi \qty{32}{mm} trong mỗi khung hình dài $1/30$ giây. Khi đó các dấu ở bước 7 cách nhau \qty{0.33}{s}. Trong thời gian đó, ma sát làm tốc độ thay đổi khoảng $\qty{0.20}{m/s^2} \times \qty{0.33}{s} = \qty{0.067}{m/s}$, gấp đôi độ bất định của một tốc độ.
+1. Xe 1 chuyển động với tốc độ \qty{0.960}{m/s}, nên nó đi \qty{32}{mm} trong mỗi khung hình dài $1/30$ giây. Khi đó các dấu ở bước 7 cách nhau \qty{0.33}{s}. Trong thời gian đó, ma sát làm tốc độ thay đổi khoảng $\qty{0.20}{m/s^2} \times \qty{0.33}{s} = \qty{0.066}{m/s}$, gấp đôi độ bất định của một tốc độ.
 2. Có, trong phạm vi độ bất định. Động lượng tổng thay đổi \qty{0.003}{kg m/s}, nhỏ hơn tổng hai độ bất định, $\qty{0.006}{kg m/s} + \qty{0.010}{kg m/s} = \qty{0.016}{kg m/s}$.
 3. Hai mươi khung hình kéo dài \qty{0.0833}{s}, nên độ bất định của một tốc độ giảm một nửa, còn $\qty{1.4}{mm} / \qty{0.0833}{s} = \qty{0.017}{m/s}$. Độ thay đổi do ma sát tăng gấp đôi, khoảng $\qty{0.25}{m/s^2} \times \qty{0.0833}{s} = \qty{0.021}{m/s}$, giờ lớn hơn độ bất định.
 4. Giá trị trung bình là $4{,}25/5 = 0{,}85$, và nửa khoảng biến thiên là $(0{,}86 - 0{,}83)/2 = 0{,}015$. Vậy $e = 0{,}85 \pm 0{,}02$.

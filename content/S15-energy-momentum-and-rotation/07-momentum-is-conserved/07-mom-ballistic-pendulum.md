@@ -16,7 +16,7 @@ The two stages of a ballistic pendulum, with the positive direction to the right
 $$ v' = \frac{m}{m+M}\,v . $$
 Kinetic energy is not conserved: the block keeps only the share $m/(m+M)$ of it, and the rest goes into the wood.
 
-*The swing.* Now take the block, the ball and the Earth as the system. The pull of the string and the weight give a net force, so momentum is not conserved. But the string pulls at right angles to the motion and does no work. If we leave out the drag of the air, mechanical energy is conserved (@eq:cen-conservation). The block rises by $h$, so as in @sec:cen-pendulum, $v' = \sqrt{2gh}$. The two stages together give the speed of the ball:
+*The swing.* Now take the block, the ball and the Earth as the system. The pull of the string and the weight give a net force on the block, so the momentum of the block is not conserved. But the string pulls at right angles to the motion and does no work. If we leave out the drag of the air, mechanical energy is conserved (@eq:cen-conservation). The block rises by $h$, so as in @sec:cen-pendulum, $v' = \sqrt{2gh}$. The two stages together give the speed of the ball:
 $$ v = \frac{m+M}{m}\sqrt{2gh} . $$ {#eq:mom-ballistic}
 
 The method replaces a fast flight that no one can time with a slow swing that anyone can measure, through the large factor $(m+M)/m$. The two laws must not change places. If we wrongly keep the kinetic energy equal across the hit, we get $v = \sqrt{(m+M)/m}\,\sqrt{2gh}$. That has the square root of the right factor, so the speed comes out far too small.

@@ -5,7 +5,7 @@ title: Misconceptions about collisions
 A collision is over in a moment, and we see only what it leaves behind: a dent, a bounce, a block that swings. So we guess what happened during it, and some guesses are wrong. Each box names one wrong idea, says why it is tempting, and points to the section that settles it.
 
 ::: misconception mis:mom-k-conserved (Kinetic energy is conserved in every collision)
-"A collision keeps the kinetic energy of the bodies." The energy of a closed system is conserved, and kinetic energy is the part we can see. But a sticky collision turns part of it into dents and heat. The carts of @ex:mom-sticky keep \qty{6.0}{J} of \qty{9.0}{J} (@sec:mom-sticky). The toy cars of the lab keep about two thirds of it when they stick, and lose about a quarter when they bounce (@sec:mom-cars-lab). Kinetic energy is conserved only in an elastic collision.
+"A collision keeps the kinetic energy of the bodies." The energy of an isolated system is conserved (@law:cen-energy), and kinetic energy is the part we can see. But a sticky collision turns part of it into dents and heat. The carts of @ex:mom-sticky keep \qty{6.0}{J} of \qty{9.0}{J} (@sec:mom-sticky). The toy cars of the lab keep about two thirds of it when they stick, and lose about a quarter when they bounce (@sec:mom-cars-lab). Kinetic energy is conserved only in an elastic collision.
 :::
 
 ::: misconception mis:mom-sticky-lost (Momentum is lost in a sticky collision)
@@ -17,7 +17,7 @@ A collision is over in a moment, and we see only what it leaves behind: a dent, 
 :::
 
 ::: misconception mis:mom-rest (A body at rest takes no part until it moves)
-"The cart at rest has no momentum, so only the moving cart matters." Its momentum is zero, and a zero is easy to leave out. But from the first instant of contact, the cart at rest pushes back as hard as it is pushed (@fig:mom-contact). That push slows the moving cart. In @ex:mom-sticky, the cart of \qty{1.0}{kg} at rest is the reason that the speed falls from \qty{3.0}{m/s} to \qty{2.0}{m/s}.
+"The cart at rest has no momentum, so only the moving cart matters." Its momentum is zero, and a zero is easy to leave out. But from the first instant of contact, the cart at rest pushes back as hard as it is pushed (@fig:mom-contact, @sec:mom-two-carts). That push slows the moving cart. In @ex:mom-sticky, the cart of \qty{1.0}{kg} at rest is the reason that the speed falls from \qty{3.0}{m/s} to \qty{2.0}{m/s}.
 :::
 
 ::: misconception mis:mom-same-thing (Momentum and energy are two names for one thing)

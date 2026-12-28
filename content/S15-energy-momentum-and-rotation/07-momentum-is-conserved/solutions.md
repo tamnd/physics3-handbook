@@ -61,7 +61,7 @@ title: Solutions
 :::
 
 ::: answer chk:mom-ballistic-pendulum
-1. In the hit, the system is the ball and the block. The hit is so short that the string still hangs straight down, so no external force acts along the line of the hit. Momentum along that line is conserved, but kinetic energy is not, because the collision is sticky. In the swing, the system is the block, the ball and the Earth. The string pulls at right angles to the motion and does no work, so mechanical energy is conserved if we leave out the drag of the air. Momentum is not conserved, because the string and the weight give a net force.
+1. In the hit, the system is the ball and the block. The hit is so short that the string still hangs straight down, so no external force acts along the line of the hit. Momentum along that line is conserved, but kinetic energy is not, because the collision is sticky. In the swing, the system is the block, the ball and the Earth. The string pulls at right angles to the motion and does no work, so mechanical energy is conserved if we leave out the drag of the air. The momentum of the block is not conserved, because the pull of the string and the weight give it a net force.
 2. The swing gives $v' = \sqrt{2 \times \const{g} \times \qty{0.050}{m}} = \qty{0.990}{m/s}$. The factor is $(m+M)/m = \qty{2.00}{kg} / \qty{0.010}{kg} = 200$, so by @eq:mom-ballistic $v = 200 \times \qty{0.990}{m/s} = \qty{198}{m/s}$.
 3. The block keeps the share $m/(m+M) = \qty{0.010}{kg} / \qty{2.00}{kg} = 0.005$, half of one percent. The other 99.5 percent goes into the wood as internal energy.
 4. She finds $\sqrt{200} \times \qty{0.990}{m/s} = \qty{14.0}{m/s}$, far less than the true \qty{198}{m/s}. Kinetic energy is not conserved in the sticky hit, so she may use energy only in the swing.
@@ -69,7 +69,7 @@ title: Solutions
 :::
 
 ::: answer chk:mom-cars-lab
-1. Car 1 moves at \qty{0.960}{m/s}, so it goes \qty{32}{mm} in each frame of $1/30$ of a second. The marks of step 7 then lie \qty{0.33}{s} apart. In that time friction changes the speed by about $\qty{0.20}{m/s^2} \times \qty{0.33}{s} = \qty{0.067}{m/s}$, twice the uncertainty of a speed.
+1. Car 1 moves at \qty{0.960}{m/s}, so it goes \qty{32}{mm} in each frame of $1/30$ of a second. The marks of step 7 then lie \qty{0.33}{s} apart. In that time friction changes the speed by about $\qty{0.20}{m/s^2} \times \qty{0.33}{s} = \qty{0.066}{m/s}$, twice the uncertainty of a speed.
 2. Yes, within the uncertainty. The total changed by \qty{0.003}{kg m/s}, less than the sum of the two uncertainties, $\qty{0.006}{kg m/s} + \qty{0.010}{kg m/s} = \qty{0.016}{kg m/s}$.
 3. Twenty frames take \qty{0.0833}{s}, so the uncertainty of a speed halves to $\qty{1.4}{mm} / \qty{0.0833}{s} = \qty{0.017}{m/s}$. The change from friction doubles to about $\qty{0.25}{m/s^2} \times \qty{0.0833}{s} = \qty{0.021}{m/s}$, now larger than the uncertainty.
 4. The mean is $4.25/5 = 0.85$, and the half range is $(0.86 - 0.83)/2 = 0.015$. So $e = 0.85 \pm 0.02$.
