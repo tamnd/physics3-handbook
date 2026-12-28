@@ -6217,6 +6217,26 @@ entries:
     home: E2
     source: university textbooks
     note: dòng ngắn mạch is also in use
+  - en: superposition of states
+    vi: chồng chất trạng thái
+    home: Q2
+    source: university textbooks
+    note: a sum of states with an amplitude for each, itself a possible state
+  - en: quantum revival
+    vi: sự hồi sinh lượng tử
+    home: Q2
+    source: university textbooks
+    note: the return of a spread wave packet to its first form, when all phases agree again
+  - en: bound state
+    vi: trạng thái liên kết
+    home: Q2
+    source: university textbooks
+    note: a state whose energy is too low for the particle to escape
+  - en: parity
+    vi: tính chẵn lẻ
+    home: Q2
+    source: university textbooks
+    note: whether a state keeps or changes its sign in the mirror x to minus x
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

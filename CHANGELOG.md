@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- Q2 chapter 2, "The time-independent Schrödinger equation", part 1 (en, vi, Part of #113). It opens with the light that layers of gallium arsenide absorb (Dingle, 1974): a layer of 14 nm shows three peaks where thick crystal has one. States with one energy: a clock for each state, and why nothing moves. Any state from the states of a box: how the products of sines give each amplitude, a tent as a sum, and a box that doubles its width. Motion from states at rest: an electron that swings between the walls of a box of 1 nm in 3.67 fs, the constant mean energy, and the revival after 11.0 fs. The finite well by hand: the circle and its crossings, the number of bound states, the three levels of a well of 10 eV and 0.5 nm (0.961, 3.755 and 7.950 eV), and the shallow well that keeps one state. Reading a wave function from a potential: curvature, nodes, tails, the height of the waves where the particle is slow, and parity. 17 exercises with answers, hints and solutions, and 23 figures. Four concepts join the registry. In the Vietnamese text of the moving figure `wfn-arrows` a wrong word is mended.
+
 ## [0.1.26] - 2026-12-28
 
 ### Added
