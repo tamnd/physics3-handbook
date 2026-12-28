@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/exercises.md
-source_hash: "c3aa2c0f"
+source_hash: "8585e4c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Cho $J[y] = \int_0^1 (y'^2 + y^2)\,\mathrm{d}x$ với $y(0) = 0$ và $y(1) = 1$.
 :::
 
 ::: exercise exr:var-can-helix {level=2 kind=computation}
-Một con kiến bò trên chiếc lon bán kính \qty{3.3}{cm}, cao \qty{11.5}{cm}, từ một điểm trên vành dưới tới điểm đối diện trên vành trên (@fig:var-exr-can). (a) Mô tả một đường đi trên mặt bên của lon bằng độ cao $z(\theta)$ theo góc quanh lon. Viết độ dài đường đi thành một phiếm hàm, và chứng minh rằng đường đi dừng có $z' = $ hằng số, tức là một đường xoắn ốc. (b) Tìm độ dài của nó. (c) So sánh với đường đi thẳng lên rồi băng qua nắp lon, và với đường đi nửa vòng vành dưới rồi thẳng lên. (d) Giải thích đường xoắn ốc bằng cách cắt mặt bên của lon dọc một đường thẳng rồi trải phẳng ra.
+Một con kiến bò trên chiếc lon bán kính \qty{3.3}{cm}, cao \qty{11.5}{cm}, từ một điểm trên vành dưới tới điểm đối diện trên vành trên (@fig:var-exr-can). (a) Mô tả một đường đi trên mặt bên của lon bằng độ cao $z(\theta)$ theo góc quanh lon. Viết độ dài đường đi thành một phiếm hàm, và chứng minh rằng đường đi dừng có $z'$ không đổi, tức là một đường xoắn ốc. (b) Tìm độ dài của nó. (c) So sánh với đường đi thẳng lên rồi băng qua nắp lon, và với đường đi nửa vòng vành dưới rồi thẳng lên. (d) Giải thích đường xoắn ốc bằng cách cắt mặt bên của lon dọc một đường thẳng rồi trải phẳng ra.
 :::
 
 ::: figure fig:var-exr-can {fig=f4-13-exr-can width=0.8}

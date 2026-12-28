@@ -1268,7 +1268,7 @@
 - id: fermat-principle
   term:
     en: Fermat's principle
-  home: F4/13-variations
+  home: F4/13-variations/05-var-fermat
   prerequisites: [stationary-path]
 
 # F5 Computational Physics

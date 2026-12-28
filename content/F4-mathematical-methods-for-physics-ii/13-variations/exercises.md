@@ -33,7 +33,7 @@ Let $J[y] = \int_0^1 (y'^2 + y^2)\,\mathrm{d}x$ with $y(0) = 0$ and $y(1) = 1$. 
 :::
 
 ::: exercise exr:var-can-helix {level=2 kind=computation}
-An ant walks on a can of radius \qty{3.3}{cm} and height \qty{11.5}{cm}, from a point on the bottom rim to the opposite point on the top rim (@fig:var-exr-can). (a) Describe a path on the side of the can by its height $z(\theta)$ against the angle round the can. Write its length as a functional, and show that the stationary path has $z' = $ constant, a helix. (b) Find its length. (c) Compare it with the path straight up and then across the lid, and with the path half round the bottom rim and then straight up. (d) Explain the helix by cutting the side of the can along a line and laying it flat.
+An ant walks on a can of radius \qty{3.3}{cm} and height \qty{11.5}{cm}, from a point on the bottom rim to the opposite point on the top rim (@fig:var-exr-can). (a) Describe a path on the side of the can by its height $z(\theta)$ against the angle round the can. Write its length as a functional, and show that the stationary path has $z'$ constant, a helix. (b) Find its length. (c) Compare it with the path straight up and then across the lid, and with the path half round the bottom rim and then straight up. (d) Explain the helix by cutting the side of the can along a line and laying it flat.
 :::
 
 ::: figure fig:var-exr-can {fig=f4-13-exr-can width=0.8}
