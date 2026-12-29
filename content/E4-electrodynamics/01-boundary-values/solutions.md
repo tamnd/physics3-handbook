@@ -40,13 +40,13 @@ title: Solutions
 ::: answer chk:bnd-spheres
 1. $p = 4\pi\varepsilon_0a^3E_0 = 4\pi \times 8.854\times 10^{-12} \times 10^{-6} \times 10^3\ \unit{C\,m} = \qty{1.11e-13}{C\,m}$.
 2. The field at the top is $3E_0 = \qty{3}{MV/m}$, enough for a spark in air. It does not depend on the radius: the factor 3 comes from the shape, and a bump of any size scales to the same answer.
-3. At the pole that faces the field the charge is $Q/(4\pi a^2) - 3\varepsilon_0E_0$. It keeps the sign of $Q$ when $|Q| \geq 12\pi\varepsilon_0a^2E_0$.
+3. At the pole where the field enters the ball the charge is $Q/(4\pi a^2) - 3\varepsilon_0E_0$. It keeps the sign of $Q$ when $|Q| \geq 12\pi\varepsilon_0a^2E_0$.
 4. With no charge in the air, Gauss's law over a thin slab says the field is the same at every height, so it would be \qty{130}{V/m} at \qty{10}{km} too (less 0.3 % from the curving of the Earth). The measured field there is a few volts per metre, which is how we know the air carries a positive charge.
 :::
 
 ::: answer chk:bnd-cylinders
-1. At the front $2E_0 = \qty{4}{V/m}$, at the side 0. On the axis at $r = 2a$ the field is $E_0(1 + a^2/r^2) = 2(1 + 1/4) = \qty{2.5}{V/m}$.
-2. Far away the potential is $-E_0r\cos\phi$, which has the term $n = 1$ only. On the round boundary each harmonic meets its own condition and the conditions do not mix them, so a term $\cos 3\phi$ would have to vanish far away and at the tin, and it is zero.
+1. At the front $2E_0 = \qty{4}{V/m}$, at the side 0. On the axis at $s = 2a$ the field is $E_0(1 + a^2/s^2) = 2(1 + 1/4) = \qty{2.5}{V/m}$.
+2. Far away the potential is $-E_0s\cos\phi$, which has the term $n = 1$ only. On the round boundary each harmonic meets its own condition and the conditions do not mix them, so a term $\cos 3\phi$ would have to vanish far away and at the tin, and it is zero.
 3. At the two sides, where the current runs past it, with the field $2E_0$. At the front and back the field is zero.
 4. The double layer at the metal is a capacitor. A steady current cannot cross it, and at a small voltage no chemistry carries a current through it either, so the metal takes in no current and acts as an insulator.
 :::
@@ -277,17 +277,17 @@ The field of the induced charge pushes the ball neither way. The ball feels the 
 
 (b) With $Q = 0$ the pressure is $\tfrac92\varepsilon_0E_0^2\cos^2\theta$, and on the upper half
 $$ F_z = \frac92\varepsilon_0E_0^2 \cdot 2\pi a^2\int_0^{\pi/2}\cos^3\theta\sin\theta\,\mathrm{d}\theta = \frac94\pi\varepsilon_0a^2E_0^2 . $$
-The pressure always pulls outward. On the lower half it pulls down by the same amount, so the two halves are pulled apart and the ball as a whole feels nothing, as @eq:bnd-neutral-force said.
+The pressure always pulls outward. On the lower half it pulls down by the same amount, so the two halves are pulled apart and the ball as a whole feels nothing.
 
-(c) $\tfrac94\pi \times 8.854\times 10^{-12} \times (10^{-3})^2 \times (10^5)^2\ \unit{N} = \qty{6.3e-7}{N}$. The surface tension holds the halves together along the equator with $2\pi a\gamma = 2\pi \times 10^{-3} \times 0.072\ \unit{N} = \qty{4.5e-4}{N}$, about 700 times more. The field pulls on the drop with about a thousandth of the force that holds it round. The two forces become equal near $E_0 = \qty{2.7}{MV/m}$, close to the spark field of the air, and there drops do pull out into points and spray.
+(c) $\tfrac94\pi \times 8.854\times 10^{-12} \times (10^{-3})^2 \times (10^5)^2\ \unit{N} = \qty{6.3e-7}{N}$. The surface tension holds the halves together along the equator with $2\pi a\gamma = 2\pi \times 10^{-3} \times 0.072\ \unit{N} = \qty{4.5e-4}{N}$, about 700 times more. The field pulls on the drop with about a thousandth of the force that holds it round. The two forces would become equal near $E_0 = \qty{2.7}{MV/m}$. A real drop gives way at a lower field, since it stretches and the field at its ends then grows, and it sprays from its points.
 :::
 
 ::: answer exr:bnd-carnegie-current
-(a) \qty{7.050e5}{C}, \qty{6.874e5}{C}, \qty{6.517e5}{C}, \qty{6.070e5}{C}. (b) $-4.9$, $-9.9$ and $-12.4$ A; the largest is $-12.4$ A, between 21.5 and 22.5 hours. (c) Leak \qty{1216}{A} and \qty{1047}{A}; storms \qty{1211}{A} and \qty{1034}{A}. (d) Within about 1 %. (e) Least \qty{866}{A} at 2.5 hours, largest \qty{1215}{A} at 18.5 hours UT.
+(a) \qty{7.050e5}{C}, \qty{6.873e5}{C}, \qty{6.517e5}{C}, \qty{6.070e5}{C}. (b) $-4.9$, $-9.9$ and $-12.4$ A; the largest is $-12.4$ A, between 21.5 and 22.5 hours. (c) Leak \qty{1216}{A} and \qty{1047}{A}; storms \qty{1211}{A} and \qty{1034}{A}. (d) Within about 1 %. (e) Least \qty{866}{A} at 2.5 hours, largest \qty{1215}{A} at 18.5 hours UT.
 :::
 
 ::: solution exr:bnd-carnegie-current
-(a) $Q = \qty{4516}{C} \times E$: \qty{7.050e5}{C} at 19.5 hours, \qty{6.874e5}{C}, \qty{6.517e5}{C} and \qty{6.070e5}{C} at 22.5 hours.
+(a) $Q = \qty{4516}{C} \times E$: \qty{7.050e5}{C} at 19.5 hours, \qty{6.873e5}{C}, \qty{6.517e5}{C} and \qty{6.070e5}{C} at 22.5 hours.
 
 (b) The changes over each hour are $-1.76$, $-3.57$ and $-4.47$ in units of \qty{e4}{C}. Divided by \qty{3600}{s} they give $-4.9$, $-9.9$ and $-12.4$ A. The charge falls fastest late in the evening of Greenwich time, after the storms over the Americas have passed their peak.
 
@@ -295,7 +295,7 @@ The pressure always pulls outward. On the lower half it pulls down by the same a
 
 (d) The rate of change is about 1 % of the leak. The charge relaxes in $\tau \approx 10$ minutes, far less than the day over which the storms change, so the charge follows the storms almost at once: $I_\mathrm{s} \approx Q/\tau$, and the Carnegie curve is a record of the current of all the thunderstorms of the world. A slow lag of 10 minutes would not show in hourly means.
 
-(e) With the centred rate the storm current is least, \qty{866}{A}, at 2.5 hours UT, and largest, \qty{1215}{A}, at 18.5 hours UT, 40 % more. Over the whole day $|\mathrm{d}Q/\mathrm{d}t|$ stays below 1.2 % of $Q/\tau$. The largest current comes when the afternoon lies over the Americas, and the least when it lies over the western Pacific, where there is little land to start storms.
+(e) With the centred rate the storm current is least, \qty{866}{A}, at 2.5 hours UT, and largest, \qty{1215}{A}, at 18.5 hours UT, 40 % more. Over the whole day $|\mathrm{d}Q/\mathrm{d}t|$ stays below 1.2 % of $Q/\tau$. The largest current comes when the afternoon lies over the Americas, and the least when it lies over the middle of the Pacific, where there is little land to start storms.
 :::
 
 ::: answer exr:bnd-lightning-rod
@@ -370,7 +370,7 @@ $$ |E| = \frac{2E_0R}{a_y} = \frac{(a_x + a_y)E_0}{a_y} = \Bigl(1 + \frac{a_x}{a
 :::
 
 ::: solution exr:bnd-probe-length
-(a) On the axis in front of the bare tin, @eq:bnd-cyl-conductor gives $V = -E_0(r - a^2/r)$. The pins sit at $r = s \pm \delta$, and
+(a) Let $r$ be the distance from the axis of the tin. On the line through the centre along the field, @eq:bnd-cyl-conductor gives $V = -E_0(r - a^2/r)$ behind the tin, where $\cos\phi = 1$. In front $V$ has the other sign, and the size of the reading is the same. The pins sit at $r = s \pm \delta$, and
 $$ V(s + \delta) - V(s - \delta) = -E_0\Bigl[2\delta + a^2\Bigl(\frac{1}{s - \delta} - \frac{1}{s + \delta}\Bigr)\Bigr] = -2\delta E_0\Bigl[1 + \frac{a^2}{s^2 - \delta^2}\Bigr] . $$
 Divided by $-2\delta$ it is the stated reading. The field at the centre is $E_0(1 + a^2/s^2)$, so the probe reads a little high.
 

@@ -12,11 +12,11 @@ with one number $K$ for the boundary to fix. By symmetry the tin is at $V = 0$, 
 
 A bare tin conducts far better than the water and is an equipotential, so $V = 0$ on $s = a$ and $K = 1$:
 $$ V = -E_0\left(s - \frac{a^2}{s}\right)\cos\phi , \qquad E_s(a) = 2E_0\cos\phi . $$ {#eq:bnd-cyl-conductor}
-In electrostatics the same potential round a metal cylinder carries the charge $2\varepsilon_0E_0\cos\phi$ on each square metre of its surface. In the tray the current $2\sigma E_0\cos\phi$ on each square metre enters the tin at the front and leaves at the back. The field at the front and at the back is $2E_0$. On the sides, at $\phi = \pm 90°$, it is zero.
+In electrostatics the same potential round a metal cylinder carries the charge $2\varepsilon_0E_0\cos\phi$ on each square metre of its surface. In the tray the current density at the surface has the size $2\sigma E_0|\cos\phi|$; it enters the tin on the side that faces the higher potential and leaves on the other. The field at the front and at the back is $2E_0$. On the sides, at $\phi = \pm 90°$, it is zero.
 
 A body that carries no current, the taped tin or the plastic bottle, needs $\partial V/\partial s = 0$ on $s = a$, so $K = -1$:
-$$ V = -E_0\left(s + \frac{a^2}{s}\right)\cos\phi , \qquad E_\phi(a) = 2E_0\sin\phi . $$ {#eq:bnd-cyl-insulator}
-The current flows round it, and the field along the surface is $2E_0$ at the sides and zero at the front. By @thm:bnd-first, or by @thm:bnd-second for the insulating body, these are the only answers.
+$$ V = -E_0\left(s + \frac{a^2}{s}\right)\cos\phi , \qquad E_\phi(a) = -2E_0\sin\phi . $$ {#eq:bnd-cyl-insulator}
+The current flows round it, and the field along the surface has the size $2E_0|\sin\phi|$: $2E_0$ at the sides and zero at the front. By @thm:bnd-first, or by @thm:bnd-second for the insulating body, these are the only answers.
 
 The radius enters only as $s/a$. That answers the Predict: a tin of \qty{10}{mm} and a tin of \qty{73}{mm} both have $2E_0$ right at their fronts. The two differ in how far the extra field reaches. Along the axis in front of the bare tin the field is $E_0(1 + a^2/s^2)$, and the excess falls to a tenth of its value at $s = \sqrt{10}\,a$. In front of the large tin that is \qty{79}{mm} from its surface, and in front of the small one \qty{11}{mm}. The plane $x = 0$ is at $V = 0$, so half of the answer also holds above a grounded plane. A long ridge of half-round section on the plane, in a field normal to it, has $2E_0$ at its top, where the hemispherical bump of @sec:bnd-spheres had $3E_0$.
 

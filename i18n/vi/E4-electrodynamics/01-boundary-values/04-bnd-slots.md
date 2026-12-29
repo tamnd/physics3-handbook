@@ -36,8 +36,8 @@ Một lỗ tròn trên thành dày là một ống ngắn. Trong một ống n�
 $$ E \propto e^{-2.405\,z/a} . $$ {#eq:bnd-pipe}
 Một ống đường kính $2a$ dập tắt điện trường nhanh hơn một khe rộng $2a$, vì $2{,}405/a$ lớn hơn $\pi/(2a)$: thành ống bao quanh điện trường từ mọi phía (@fig:bnd-leak (b)).
 
-::: figure fig:bnd-leak {fig=e4-01-leak width=1}
-Điện trường tắt dần trong một lỗ mở. (a) Một khe rộng $w$ trên một tấm nối đất, miệng khe ở thế $V_0$: các đường đẳng thế từ $0{,}1$ đến $0{,}9\,V_0$, tính từ dạng đóng của tổng @eq:bnd-slot. (b) Điện trường trên đường trục giữa theo độ sâu $z$ tính bằng milimét, trên thang lôgarit, cho một khe rộng \qty{10}{mm} (nét đứt) và một ống đường kính \qty{10}{mm} (màu mực, độ dốc $2{,}405/a$; đường mảnh, số hạng $m = 1$ với độ dốc $3{,}832/a$). Mức $10^{-3}$ đạt được ở \qty{22}{mm} trong khe và ở \qty{14}{mm} trong ống (chấm).
+::: figure fig:bnd-leak {fig=e4-01-leak width=1 interactive=bnd-leak}
+Điện trường tắt dần trong một lỗ mở. (a) Một khe rộng $w$ trên một tấm nối đất, miệng khe ở thế $V_0$: các đường đẳng thế từ $0{,}1$ đến $0{,}9\,V_0$, tính từ dạng đóng của tổng @eq:bnd-slot. (b) Điện trường trên đường trục giữa theo độ sâu $z$ tính bằng milimét, trên thang lôgarit, cho một khe rộng \qty{10}{mm} (nét đứt) và một ống đường kính \qty{10}{mm} (màu mực, độ dốc $2{,}405/a$; đường mảnh, số hạng $m = 1$ với độ dốc $3{,}832/a$). Mức $10^{-3}$ đạt được ở \qty{22}{mm} trong khe và ở \qty{14}{mm} trong ống (chấm). Trong hình động, thanh trượt đặt bề rộng; các đường đẳng thế và hai độ sâu thay đổi theo.
 :::
 
 ::: example ex:bnd-vent (Lỗ thông gió trên hộp kim loại)
