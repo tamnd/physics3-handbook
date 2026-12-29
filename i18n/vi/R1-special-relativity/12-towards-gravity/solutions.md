@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/12-towards-gravity/solutions.md
-source_hash: "ecd75006"
+source_hash: "5adbcc34"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ reviewed_by: ""
 ::: solution exr:eqv-late-message
 (a) Đặt $a = c/g$, đo khoảng cách bằng năm ánh sáng và thời gian bằng năm, để $c = 1$. Thông điệp rời $X = a$ ở thời điểm $t_e$, nên nó đi theo đường $X = a + t - t_e$. Nó gặp tên lửa ở nơi $(a + t - t_e)^2 - t^2 = a^2$. Khai triển, ta được $(a - t_e)^2 + 2t(a - t_e) = a^2$. Vậy $t = [a^2 - (a - t_e)^2]/[2(a - t_e)] = t_e(2a - t_e)/[2(a - t_e)]$.
 
-(b) Với $t_e = 0{,}5$, $t = 0{,}5 \times 1{,}437/(2 \times 0{,}468) = 0{,}767$ năm. Thời gian của phi hành đoàn là $a \operatorname{arsinh}(t/a) = 0{,}9684 \times \operatorname{arsinh} 0{,}792 = 0{,}703$ năm. Với $t_e = 0{,}9$, $t = 0{,}9 \times 1{,}037/(2 \times 0{,}068) = 6{,}82$ năm, và thời gian của phi hành đoàn là $0{,}9684 \times \operatorname{arsinh} 7{,}04 = 2{,}57$ năm.
+(b) Với $t_e = 0{,}5$, $t = 0{,}5 \times 1{,}4368/(2 \times 0{,}4684) = 0{,}767$ năm. Thời gian của phi hành đoàn là $a \operatorname{arsinh}(t/a) = 0{,}9684 \times \operatorname{arsinh} 0{,}792 = 0{,}703$ năm. Với $t_e = 0{,}9$, $t = 0{,}9 \times 1{,}0368/(2 \times 0{,}0684) = 6{,}82$ năm, và thời gian của phi hành đoàn là $0{,}9684 \times \operatorname{arsinh} 7{,}04 = 2{,}57$ năm.
 
 (c) Mẫu số $a - t_e$ tiến tới không, nên thông điệp tới càng lúc càng muộn. Một thông điệp gửi ở thời điểm $c/g$ hoặc sau đó không bao giờ tới: nó chạy dọc theo chân trời của @fig:eqv-hyperbola hoặc ở phía sau chân trời.
 :::
@@ -110,7 +110,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:eqv-rocket-laser
-(a) Ánh sáng leo lên, nên máy dò thấy tần số thấp hơn. Phần ấy là $gh/c^2 = 9{,}81 \times 100/(8{,}988 \times 10^{16}) = 1{,}09 \times 10^{-14}$. Độ dịch là $5{,}0 \times 10^{14} \times 1{,}09 \times 10^{-14} = \qty{5.46}{Hz}$.
+(a) Ánh sáng leo lên, nên máy dò thấy tần số thấp hơn. Phần ấy là $gh/c^2 = 9{,}81 \times 100/(8{,}988 \times 10^{16}) = 1{,}0915 \times 10^{-14}$. Độ dịch là $5{,}0 \times 10^{14} \times 1{,}0915 \times 10^{-14} = \qty{5.46}{Hz}$.
 
 (b) Theo @eq:eqv-clock-rate, đồng hồ ở đỉnh chạy nhanh hơn cùng một phần như vậy. Trong một năm, tức \qty{3.156e7}{s}, nó nhanh hơn \qty{3.4e-7}{s}.
 :::
@@ -160,11 +160,11 @@ Trong @eq:eqv-hyperbola, số ở vế phải là $(c^2/g)^2$; hãy đọc ra $g
 :::
 
 ::: solution exr:eqv-geostationary
-(a) Theo @eq:eqv-potential, phần nhanh hơn của nhịp là $4{,}435 \times 10^{-3} \times (1/6{,}371 \times 10^6 - 1/4{,}2164 \times 10^7) = 5{,}91 \times 10^{-10}$. Trong một ngày, con số ấy là \qty{51.1}{\micro s}.
+(a) Theo @eq:eqv-potential, phần nhanh hơn của nhịp là $4{,}435 \times 10^{-3} \times (1/(6{,}371 \times 10^6) - 1/(4{,}2164 \times 10^7)) = 5{,}91 \times 10^{-10}$. Trong một ngày, con số ấy là \qty{51.1}{\micro s}.
 
 (b) Phần chậm đi của nhịp là $GM_E/(2rc^2) = 4{,}435 \times 10^{-3}/(2 \times 4{,}2164 \times 10^7) = 5{,}26 \times 10^{-11}$, tức \qty{4.5}{\micro s} mỗi ngày. Tốc độ là \qty{3.07}{km/s}.
 
-(c) Phần nhanh hơn tổng cộng là $51{,}1 - 4{,}5 = \qty{46.5}{\micro s}$ mỗi ngày.
+(c) Phần nhanh hơn tổng cộng của nhịp là $5{,}909 \times 10^{-10} - 0{,}526 \times 10^{-10} = 5{,}383 \times 10^{-10}$. Trong một ngày, đồng hồ nhanh hơn \qty{46.5}{\micro s}.
 :::
 
 ::: answer exr:eqv-orbit-far

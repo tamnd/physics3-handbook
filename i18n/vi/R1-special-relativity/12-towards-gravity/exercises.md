@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/12-towards-gravity/exercises.md
-source_hash: "5697eb19"
+source_hash: "9ea15da9"
 translator: agent
 reviewed_by: ""
 ---

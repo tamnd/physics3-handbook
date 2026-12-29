@@ -2,7 +2,7 @@
 title: The equivalence principle again
 ---
 
-M1 stated the equivalence principle for bodies that fall (@sec:einstein-box). In a small region and for a short time, a freely falling frame is an inertial frame, and a frame with the proper acceleration $g$ cannot be told from a frame at rest in a uniform gravity $g$. This section widens the principle to all of physics, as Einstein did in 1907, and asks what it means for the special relativity of the earlier chapters.
+M1 stated the equivalence principle for bodies that fall (@sec:einstein-box). In a small region and for a short time, a freely falling frame is an inertial frame. A frame with the proper acceleration $g$ then cannot be told from a frame at rest in a uniform gravity $g$. This section widens the principle to all of physics, as Einstein did in 1907, and asks what it means for the special relativity of the earlier chapters.
 
 ## From falling bodies to all of physics
 

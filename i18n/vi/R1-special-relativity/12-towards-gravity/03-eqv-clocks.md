@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ trong tên lửa và trên tháp
 source: content/R1-special-relativity/12-towards-gravity/03-eqv-clocks.md
-source_hash: "b4ca9588"
+source_hash: "a120eaca"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Cụm từ "chạy chậm" cần được hiểu cẩn thận. Mỗi đồng h�
 
 ## Tòa tháp của Pound và Rebka
 
-Năm 1960, Robert Pound và Glen Rebka phát tia gamma lên và xuống một tòa tháp cao \qty{22.5}{m} ở Harvard [@pound1960]. Độ dịch mà họ tìm là $gh/c^2 = 2{,}5 \times 10^{-15}$. Thời ấy chưa có nguồn sáng nào có tần số sắc nét đến vậy. Họ dùng tia gamma \qty{14.4}{keV} từ hạt nhân sắt 57. Trong một tinh thể, một phần các tia này được phát ra và hấp thụ mà không bị giật lùi. Đó là hiệu ứng mà Rudolf Mössbauer tìm ra năm 1958. Vạch của các tia này có bề rộng chỉ bằng $3 \times 10^{-13}$ lần tần số của chúng.
+Năm 1960, Robert Pound và Glen Rebka phát tia gamma lên và xuống một tòa tháp cao \qty{22.5}{m} ở Harvard (@fig:eqv-tower) [@pound1960]. Độ dịch mà họ tìm là $gh/c^2 = 2{,}5 \times 10^{-15}$. Thời ấy chưa có nguồn sáng nào có tần số sắc nét đến vậy. Họ dùng tia gamma \qty{14.4}{keV} từ hạt nhân sắt 57. Trong một tinh thể, một phần các tia này được phát ra và hấp thụ mà không bị giật lùi. Đó là hiệu ứng mà Rudolf Mössbauer tìm ra năm 1958. Vạch của các tia này có bề rộng chỉ bằng $3 \times 10^{-13}$ lần tần số của chúng.
 
 ::: figure fig:eqv-tower {fig=r1-12-tower width=1 interactive=eqv-tower}
 Thí nghiệm của Pound và Rebka, không vẽ theo tỉ lệ. (a) Tòa tháp, cao \qty{22.5}{m}. Một nguồn tia gamma \qty{14.4}{keV} ở chân tháp đặt trên màng của một loa, màng loa đưa nó lên xuống chậm rãi. Một chất hấp thụ bằng sắt 57 ở đỉnh tháp cho ít tia đi qua hơn khi tần số của chúng khớp với tần số của nó. Một máy đếm phía trên chất hấp thụ đếm các tia đi qua. (b) Tỉ lệ các tia đi qua, theo tốc độ của nguồn, gần đáy của vạch hấp thụ. Nếu không có hấp dẫn, chỗ trũng sẽ nằm ở tốc độ không. Hấp dẫn làm giảm tần số của các tia leo lên, và chỗ trũng dời tới tốc độ $gh/c$ hướng về chất hấp thụ. Với tòa tháp này, tốc độ ấy là \qty{0.74}{\micro m/s}.
@@ -89,7 +89,7 @@ $$
 
 (d) Các tia rơi xuống tăng thêm $2{,}46 \times 10^{-15}$, còn các tia leo lên mất đi đúng chừng ấy. Hiệu của hai lần đo là $4{,}9 \times 10^{-15}$.
 
-*Kiểm tra.* Tốc độ ở (c) là $gh/c = 9{,}81 \times 22{,}5/2{,}998 \times 10^8 = \qty{7.4e-7}{m/s}$. Đó là tốc độ mà một vật đạt được khi rơi tự do trong thời gian $h/c = \qty{75}{ns}$, thời gian các tia cần để leo lên tòa tháp. Ánh sáng leo lên trong lúc hệ quy chiếu rơi tự do của @sec:eqv-principle đạt được tốc độ ấy so với tòa tháp.
+*Kiểm tra.* Tốc độ ở (c) là $gh/c = 9{,}81 \times 22{,}5/(2{,}998 \times 10^8) = \qty{7.4e-7}{m/s}$. Đó là tốc độ mà một vật đạt được khi rơi tự do trong thời gian $h/c = \qty{75}{ns}$, thời gian các tia cần để leo lên tòa tháp. Ánh sáng leo lên trong lúc hệ quy chiếu rơi tự do của @sec:eqv-principle đạt được tốc độ ấy so với tòa tháp.
 :::
 
 Kết quả khớp với $2gh/c^2$ trong khoảng 10 phần trăm. Năm 1964, Pound và Snider lặp lại thí nghiệm và nâng độ khớp lên khoảng 1 phần trăm [@pound1964]. Ánh sáng quả thật mất tần số khi leo lên, đúng bằng lượng mà một tên lửa có gia tốc riêng $g$ dự đoán.

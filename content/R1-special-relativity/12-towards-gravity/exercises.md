@@ -13,7 +13,7 @@ In a linear accelerator an electric field of \qty{20}{MV/m} along the beam pushe
 :::
 
 ::: exercise exr:eqv-simultaneity {level=2 kind=derivation}
-A rocket has the world line $X = (c^2/g)\cosh\phi$, $ct = (c^2/g)\sinh\phi$, with $\phi = g\tau/c$, as in @eq:lrt-rocket. (a) Show that its speed at $\tau$ is $c\,ct/X$. (b) The events that the rocket counts as simultaneous with $\tau$ lie on the space axis of its frame of that moment, a line through its event that rises by $\beta$ in $ct$ for each unit of $X$ (@eq:std-axes). Show that this line passes through the event $X = 0$, $t = 0$. (c) Show that the rocket is at the distance $c^2/g$ from that event in its own frame at $\tau$.
+A rocket has the world line $X = (c^2/g)\cosh\phi$, $ct = (c^2/g)\sinh\phi$, with $\phi = g\tau/c$, as in @eq:lrt-rocket. (a) Show that its speed at $\tau$ is $c\,ct/X$. (b) The events that the rocket counts as simultaneous with $\tau$ lie on the space axis of its frame of that moment. This axis is a line through its event that rises by $\beta$ in $ct$ for each unit of $X$ (@eq:std-axes). Show that this line passes through the event $X = 0$, $t = 0$. (c) Show that the rocket is at the distance $c^2/g$ from that event in its own frame at $\tau$.
 :::
 
 ::: exercise exr:eqv-andromeda {level=2 kind=computation}

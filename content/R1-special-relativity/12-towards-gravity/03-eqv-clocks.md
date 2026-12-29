@@ -62,7 +62,7 @@ The shift of light also follows from energy. Drop a body of mass $m$ from the he
 
 ## The tower of Pound and Rebka
 
-In 1960 Robert Pound and Glen Rebka sent gamma rays up and down a tower \qty{22.5}{m} tall, at Harvard [@pound1960]. The shift that they looked for is $gh/c^2 = 2.5 \times 10^{-15}$. No light of the time had so sharp a frequency. They used gamma rays of \qty{14.4}{keV} from nuclei of iron 57. In a crystal a part of these rays are sent and absorbed without recoil, by the effect that Rudolf Mössbauer found in 1958. The line of these rays has the width of only $3 \times 10^{-13}$ of their frequency.
+In 1960 Robert Pound and Glen Rebka sent gamma rays up and down a tower \qty{22.5}{m} tall, at Harvard (@fig:eqv-tower) [@pound1960]. The shift that they looked for is $gh/c^2 = 2.5 \times 10^{-15}$. No light of the time had so sharp a frequency. They used gamma rays of \qty{14.4}{keV} from nuclei of iron 57. In a crystal a part of these rays are sent and absorbed without recoil, by the effect that Rudolf Mössbauer found in 1958. The line of these rays has the width of only $3 \times 10^{-13}$ of their frequency.
 
 ::: figure fig:eqv-tower {fig=r1-12-tower width=1 interactive=eqv-tower}
 The test of Pound and Rebka, drawn not to scale. (a) The tower, \qty{22.5}{m} tall. A source of gamma rays of \qty{14.4}{keV} at the bottom rides on the cone of a loudspeaker, which moves it slowly up and down. An absorber of iron 57 at the top lets through fewer rays when their frequency matches its own, and a counter above it counts the rays that pass. (b) The fraction of the rays that pass, against the speed of the source, near the bottom of the absorption line. Without gravity the dip would be centred at zero speed. Gravity lowers the frequency of the rays that climb, and the dip moves to the speed $gh/c$ toward the absorber, which is \qty{0.74}{\micro m/s} for this tower.
@@ -85,7 +85,7 @@ $$
 
 (d) Rays that fall gain $2.46 \times 10^{-15}$, and rays that climb lose as much. The difference of the two runs is $4.9 \times 10^{-15}$.
 
-*Check.* The speed of (c) is $gh/c = 9.81 \times 22.5/2.998 \times 10^8 = \qty{7.4e-7}{m/s}$. It is the speed that a body gains by falling freely for the time $h/c = \qty{75}{ns}$ that the rays take to climb the tower. The light climbs while the falling frame of @sec:eqv-principle gains that speed on the tower.
+*Check.* The speed of (c) is $gh/c = 9.81 \times 22.5/(2.998 \times 10^8) = \qty{7.4e-7}{m/s}$. It is the speed that a body gains by falling freely for the time $h/c = \qty{75}{ns}$ that the rays take to climb the tower. The light climbs while the falling frame of @sec:eqv-principle gains that speed on the tower.
 :::
 
 The result agreed with $2gh/c^2$ to about 10 per cent. Pound and Snider repeated the test in 1964 and brought the agreement to about 1 per cent [@pound1964]. Light does lose frequency as it climbs, by the amount that a rocket with the proper acceleration $g$ predicts.

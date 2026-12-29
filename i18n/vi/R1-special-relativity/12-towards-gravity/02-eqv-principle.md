@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại nguyên lí tương đương
 source: content/R1-special-relativity/12-towards-gravity/02-eqv-principle.md
-source_hash: "27a197ac"
+source_hash: "7f95caec"
 translator: agent
 reviewed_by: ""
 ---

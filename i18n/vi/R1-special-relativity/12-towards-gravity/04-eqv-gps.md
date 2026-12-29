@@ -1,7 +1,7 @@
 ---
 title: "Đồng hồ trên quỹ đạo: 38 µs mỗi ngày"
 source: content/R1-special-relativity/12-towards-gravity/04-eqv-gps.md
-source_hash: "51a3a3fa"
+source_hash: "e9531cd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Phần nhanh hơn mỗi ngày của một đồng hồ trên quỹ đạo tròn 
 ::: example ex:eqv-gps-sum (38 µs mỗi ngày của GPS)
 *Bài toán.* Một vệ tinh GPS bay vòng ở khoảng cách $r = \qty{26562}{km}$ tới tâm Trái Đất. Lấy $GM_E = \qty{3.986e14}{m^3/s^2}$, $R = \qty{6371}{km}$, một ngày dài \qty{86400}{s}, và bỏ qua sự quay của Trái Đất. (a) Mỗi ngày, đồng hồ của nó chạy nhanh hơn bao nhiêu do độ cao? (b) Nó chạy chậm đi bao nhiêu do tốc độ? (c) Tìm phần nhanh hơn tổng cộng, và quãng đường ánh sáng đi được trong thời gian đó. (d) Quy tắc $gh/c^2$, với $g$ trên mặt đất, cho phần nhanh hơn do độ cao bằng bao nhiêu?
 
-*Lời giải.* Độ dài $GM_E/c^2 = 3{,}986 \times 10^{14}/8{,}988 \times 10^{16} = \qty{4.435e-3}{m}$ có mặt trong mỗi số hạng.
+*Lời giải.* Độ dài $GM_E/c^2 = 3{,}986 \times 10^{14}/(8{,}988 \times 10^{16}) = \qty{4.435e-3}{m}$ có mặt trong mỗi số hạng.
 
 (a) Theo @eq:eqv-potential, phần ấy bằng
 
@@ -55,9 +55,9 @@ Trong một ngày, đồng hồ nhanh hơn $5{,}292 \times 10^{-10} \times 86\,4
 
 (c) Phần nhanh hơn tổng cộng là $45{,}7 - 7{,}2 = \qty{38.5}{\micro s}$ mỗi ngày. Trong thời gian đó, ánh sáng đi được $3{,}85 \times 10^{-5} \times 2{,}998 \times 10^8 = \qty{11.5}{km}$.
 
-(d) Trên mặt đất $g = GM_E/R^2 = \qty{9.82}{m/s^2}$, và độ cao là $r - R = \qty{20191}{km}$. Quy tắc cho $9{,}82 \times 2{,}0191 \times 10^7/8{,}988 \times 10^{16} = 2{,}21 \times 10^{-9}$, tức \qty{191}{\micro s} mỗi ngày, lớn gấp bốn lần giá trị đúng.
+(d) Trên mặt đất $g = GM_E/R^2 = \qty{9.82}{m/s^2}$, và độ cao là $r - R = \qty{20191}{km}$. Quy tắc cho $9{,}82 \times 2{,}0191 \times 10^7/(8{,}988 \times 10^{16}) = 2{,}21 \times 10^{-9}$, tức \qty{191}{\micro s} mỗi ngày, lớn gấp bốn lần giá trị đúng.
 
-*Kiểm tra.* Theo @eq:eqv-orbit, phần tổng cộng là $4{,}435 \times 10^{-3} \times (1/6{,}371 \times 10^6 - 1{,}5/2{,}6562 \times 10^7) = 4{,}457 \times 10^{-10}$, tức \qty{38.5}{\micro s} mỗi ngày, như ở (c).
+*Kiểm tra.* Theo @eq:eqv-orbit, phần tổng cộng là $4{,}435 \times 10^{-3} \times (1/(6{,}371 \times 10^6) - 1{,}5/(2{,}6562 \times 10^7)) = 4{,}457 \times 10^{-10}$, tức \qty{38.5}{\micro s} mỗi ngày, như ở (c).
 :::
 
 Con số \qty{38.5}{\micro s} khớp với M1 (@ex:gps-clocks), nơi hai nhịp được coi là đã biết. Một máy thu dùng các đồng hồ lệch chừng ấy sẽ đặt mình cách vị trí thật hàng kilômét chỉ trong một ngày.

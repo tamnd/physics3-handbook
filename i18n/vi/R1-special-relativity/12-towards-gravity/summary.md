@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/12-towards-gravity/summary.md
-source_hash: "f4b26283"
+source_hash: "d3cd59d0"
 translator: agent
 reviewed_by: ""
 ---

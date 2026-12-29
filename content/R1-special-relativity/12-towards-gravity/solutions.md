@@ -96,7 +96,7 @@ title: Solutions
 ::: solution exr:eqv-late-message
 (a) Write $a = c/g$ and measure distance in light years and time in years, so $c = 1$. The message leaves $X = a$ at $t_e$, so it runs on $X = a + t - t_e$. It meets the rocket where $(a + t - t_e)^2 - t^2 = a^2$. Expand: $(a - t_e)^2 + 2t(a - t_e) = a^2$. So $t = [a^2 - (a - t_e)^2]/[2(a - t_e)] = t_e(2a - t_e)/[2(a - t_e)]$.
 
-(b) For $t_e = 0.5$, $t = 0.5 \times 1.437/(2 \times 0.468) = 0.767$ year. The crew's time is $a \operatorname{arsinh}(t/a) = 0.9684 \times \operatorname{arsinh} 0.792 = 0.703$ year. For $t_e = 0.9$, $t = 0.9 \times 1.037/(2 \times 0.068) = 6.82$ years, and the crew's time is $0.9684 \times \operatorname{arsinh} 7.04 = 2.57$ years.
+(b) For $t_e = 0.5$, $t = 0.5 \times 1.4368/(2 \times 0.4684) = 0.767$ year. The crew's time is $a \operatorname{arsinh}(t/a) = 0.9684 \times \operatorname{arsinh} 0.792 = 0.703$ year. For $t_e = 0.9$, $t = 0.9 \times 1.0368/(2 \times 0.0684) = 6.82$ years, and the crew's time is $0.9684 \times \operatorname{arsinh} 7.04 = 2.57$ years.
 
 (c) The denominator $a - t_e$ goes to zero, so the message arrives later and later. A message sent at $c/g$ or after never arrives: it runs along the horizon of @fig:eqv-hyperbola or behind it.
 :::
@@ -106,7 +106,7 @@ title: Solutions
 :::
 
 ::: solution exr:eqv-rocket-laser
-(a) The light climbs, so the detector sees a lower frequency. The fraction is $gh/c^2 = 9.81 \times 100/(8.988 \times 10^{16}) = 1.09 \times 10^{-14}$. The shift is $5.0 \times 10^{14} \times 1.09 \times 10^{-14} = \qty{5.46}{Hz}$.
+(a) The light climbs, so the detector sees a lower frequency. The fraction is $gh/c^2 = 9.81 \times 100/(8.988 \times 10^{16}) = 1.0915 \times 10^{-14}$. The shift is $5.0 \times 10^{14} \times 1.0915 \times 10^{-14} = \qty{5.46}{Hz}$.
 
 (b) By @eq:eqv-clock-rate the top clock runs fast by the same fraction. In a year, \qty{3.156e7}{s}, it gains \qty{3.4e-7}{s}.
 :::
@@ -156,11 +156,11 @@ In @eq:eqv-hyperbola the number on the right is $(c^2/g)^2$; read off $g$ for th
 :::
 
 ::: solution exr:eqv-geostationary
-(a) By @eq:eqv-potential the rate gained is $4.435 \times 10^{-3} \times (1/6.371 \times 10^6 - 1/4.2164 \times 10^7) = 5.91 \times 10^{-10}$. In a day that is \qty{51.1}{\micro s}.
+(a) By @eq:eqv-potential the rate gained is $4.435 \times 10^{-3} \times (1/(6.371 \times 10^6) - 1/(4.2164 \times 10^7)) = 5.91 \times 10^{-10}$. In a day that is \qty{51.1}{\micro s}.
 
 (b) The rate lost is $GM_E/(2rc^2) = 4.435 \times 10^{-3}/(2 \times 4.2164 \times 10^7) = 5.26 \times 10^{-11}$, or \qty{4.5}{\micro s} a day. The speed is \qty{3.07}{km/s}.
 
-(c) The net gain is $51.1 - 4.5 = \qty{46.5}{\micro s}$ a day.
+(c) The net rate gained is $5.909 \times 10^{-10} - 0.526 \times 10^{-10} = 5.383 \times 10^{-10}$. In a day the clock gains \qty{46.5}{\micro s}.
 :::
 
 ::: answer exr:eqv-orbit-far

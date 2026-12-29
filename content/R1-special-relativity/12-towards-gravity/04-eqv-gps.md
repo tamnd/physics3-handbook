@@ -37,7 +37,7 @@ The daily gain of a clock in a circular orbit over a clock on the ground, in mic
 ::: example ex:eqv-gps-sum (The 38 µs a day of GPS)
 *Problem.* A satellite of GPS circles at $r = \qty{26562}{km}$ from the centre of the Earth. Take $GM_E = \qty{3.986e14}{m^3/s^2}$, $R = \qty{6371}{km}$, and a day of \qty{86400}{s}, and leave out the turning of the Earth. (a) How much does its clock gain in a day by its height? (b) How much does it lose by its speed? (c) Find the net gain, and the distance that light covers in that time. (d) What gain from the height would the rule $gh/c^2$ give, with $g$ of the ground?
 
-*Solution.* The length $GM_E/c^2 = 3.986 \times 10^{14}/8.988 \times 10^{16} = \qty{4.435e-3}{m}$ appears in each term.
+*Solution.* The length $GM_E/c^2 = 3.986 \times 10^{14}/(8.988 \times 10^{16}) = \qty{4.435e-3}{m}$ appears in each term.
 
 (a) By @eq:eqv-potential the fraction is
 
@@ -51,9 +51,9 @@ In a day that is $5.292 \times 10^{-10} \times 86\,400 = \qty{45.7}{\micro s}$, 
 
 (c) The net gain is $45.7 - 7.2 = \qty{38.5}{\micro s}$ a day. Light covers $3.85 \times 10^{-5} \times 2.998 \times 10^8 = \qty{11.5}{km}$ in that time.
 
-(d) On the ground $g = GM_E/R^2 = \qty{9.82}{m/s^2}$, and the height is $r - R = \qty{20191}{km}$. The rule gives $9.82 \times 2.0191 \times 10^7/8.988 \times 10^{16} = 2.21 \times 10^{-9}$, which is \qty{191}{\micro s} a day, four times too much.
+(d) On the ground $g = GM_E/R^2 = \qty{9.82}{m/s^2}$, and the height is $r - R = \qty{20191}{km}$. The rule gives $9.82 \times 2.0191 \times 10^7/(8.988 \times 10^{16}) = 2.21 \times 10^{-9}$, which is \qty{191}{\micro s} a day, four times too much.
 
-*Check.* By @eq:eqv-orbit the net fraction is $4.435 \times 10^{-3} \times (1/6.371 \times 10^6 - 1.5/2.6562 \times 10^7) = 4.457 \times 10^{-10}$, which is \qty{38.5}{\micro s} a day, as in (c).
+*Check.* By @eq:eqv-orbit the net fraction is $4.435 \times 10^{-3} \times (1/(6.371 \times 10^6) - 1.5/(2.6562 \times 10^7)) = 4.457 \times 10^{-10}$, which is \qty{38.5}{\micro s} a day, as in (c).
 :::
 
 The number \qty{38.5}{\micro s} matches M1 (@ex:gps-clocks), which took the two rates as given. A receiver that used clocks off by this much would place itself kilometres away from the truth within a day.
