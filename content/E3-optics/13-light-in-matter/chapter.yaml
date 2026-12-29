@@ -1,7 +1,7 @@
 title: Light in matter
-budget: 30
+budget: 56
 concepts: [lorentz-oscillator-model, complex-refractive-index, normal-dispersion, anomalous-dispersion, sellmeier-equation, abbe-number, group-index, beer-lambert-law, plasma-frequency]
-figures: [e3-13-opening, e3-13-predict, e3-13-spring, e3-13-response, e3-13-n-squared, e3-13-sheet, e3-13-one-term, e3-13-decay, e3-13-line, e3-13-complex-index, e3-13-window, e3-13-exr-xray]
+figures: [e3-13-opening, e3-13-predict, e3-13-spring, e3-13-response, e3-13-n-squared, e3-13-sheet, e3-13-one-term, e3-13-decay, e3-13-line, e3-13-complex-index, e3-13-window, e3-13-sellmeier, e3-13-abbe, e3-13-prism-spread, e3-13-water, e3-13-group, e3-13-pulse, e3-13-metal, e3-13-ionosphere, e3-13-scatter, e3-13-sky, e3-13-lab-setup, e3-13-lab-fit, e3-13-exr-xray, e3-13-exr-prism-pair, e3-13-exr-film, e3-13-exr-slant, e3-13-exr-gps, e3-13-exr-low-e]
 sims: []
 data: [refractive-index]
-sources: [lorentz1909, thomson1904, feynman1963, schott2014nbk7, polyanskiy2024, daimon2007, kramida2026, jackson1999, saleh2019, hecht2017, pedrotti2017]
+sources: [lorentz1909, thomson1904, feynman1963, schott2014nbk7, polyanskiy2024, daimon2007, kramida2026, jackson1999, saleh2019, hecht2017, pedrotti2017, cauchy1836, sellmeier1871, schott2017catalogue, malitson1965, lambert1760, beer1852, pope1997, segelstein1981, braun1993, tamura2018, ashcroft1976, tonks1929, wood1933, itu2019p531, rayleigh1871, edlen1966, bodhaine1999, kasten1989, hulburt1953, kao1966]

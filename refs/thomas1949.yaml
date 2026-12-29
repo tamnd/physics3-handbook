@@ -1,0 +1,9 @@
+key: thomas1949
+type: report
+authors: [L. H. Thomas]
+title: Elliptic problems in linear difference equations over a network
+publisher: Watson Scientific Computing Laboratory, Columbia University
+address: New York
+year: 1949
+open: false
+note: The report from which the elimination for tridiagonal systems takes the name Thomas algorithm. F5 Chapter 9 cites it in its history note.

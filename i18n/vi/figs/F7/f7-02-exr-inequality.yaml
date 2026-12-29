@@ -1,0 +1,5 @@
+# The labels of figs/F7/f7-02-exr-inequality.py in Vietnamese.
+'$\text{mean longitude}\;(\mathrm{^\circ})$': '$\text{hoàng kinh trung bình}\;(\mathrm{^\circ})$'
+'$\text{true} - \text{mean}\;(\mathrm{^\circ})$': '$\text{thực} - \text{trung bình}\;(\mathrm{^\circ})$'
+? 'A graph of true minus mean longitude in degrees, from minus 12 to plus 12, against the mean longitude from 0 to 360 degrees. Twelve hollow marks lie between minus 10 and plus 10.7 degrees. An accent sine curve of amplitude about 10.4 degrees passes near them. It crosses zero going up near 329 degrees and going down near 149 degrees.'
+: 'Đồ thị hoàng kinh thực trừ hoàng kinh trung bình tính bằng độ, từ âm 12 đến dương 12, theo hoàng kinh trung bình từ 0 đến 360 độ. Mười hai dấu rỗng nằm giữa âm 10 và dương 10,7 độ. Một đường hình sin màu nhấn với biên độ khoảng 10,4 độ đi gần chúng. Nó cắt không theo chiều đi lên gần 329 độ và theo chiều đi xuống gần 149 độ.'

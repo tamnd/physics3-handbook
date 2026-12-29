@@ -1,0 +1,12 @@
+# The labels of figs/Q2/q2-12-bowl.py in Vietnamese.
+'$-0.4$': '$-0{,}4$'
+'$-0.2$': '$-0{,}2$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.8$': '$0{,}8$'
+'$1.2$': '$1{,}2$'
+'$1.4$': '$1{,}4$'
+'$1.6$': '$1{,}6$'
+'$1.8$': '$1{,}8$'
+'the true level': 'mức thật'
+'The mean energy in units of E one against delta from minus 0.4 to 0.4. Two bowls touch the red line at 1 in the middle. The black one, with a part of the state 2, rises to 1.41 at the sides. The grey one, with a part of the state 3, is steeper and leaves the picture at 1.8. Both are flat near the middle.': 'Năng lượng trung bình theo đơn vị E một, vẽ theo delta từ trừ 0,4 đến 0,4. Hai cái bát chạm đường đỏ ở 1 tại chính giữa. Cái màu đen, có thêm một phần của trạng thái 2, lên đến 1,41 ở hai bên. Cái màu xám, có thêm một phần của trạng thái 3, dốc hơn và ra khỏi hình ở 1,8. Cả hai đều phẳng ở gần chính giữa.'

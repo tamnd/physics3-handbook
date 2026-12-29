@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-06-poisson-acf.py in Vietnamese.
+'step 8': 'bước 8'
+'step 0.35': 'bước 0,35'
+'A graph of the autocorrelation, from -0.2 to 1, against the lag on a log scale from 1 to 5000. The coloured curve of the tuned chain starts at 0.65 at lag 1 and falls to zero by lag 10. The black curve of the timid chain falls slowly from 1, passes 0.5 near lag 160 and reaches zero near lag 1300, then stays within 0.03 of zero. Short marks on the axis show the windows at 12 and 1205.': 'Một đồ thị của hàm tự tương quan, từ -0,2 đến 1, theo độ trễ trên thang logarit từ 1 đến 5000. Đường cong màu của chuỗi đã chỉnh bắt đầu ở 0,65 tại độ trễ 1 và giảm về không ở độ trễ 10. Đường cong đen của chuỗi rụt rè giảm chậm từ 1, đi qua 0,5 gần độ trễ 160 và về không gần độ trễ 1300, rồi nằm trong khoảng 0,03 quanh số không. Các vạch ngắn trên trục chỉ các cửa sổ ở 12 và 1205.'

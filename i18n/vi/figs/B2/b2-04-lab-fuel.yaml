@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-04-lab-fuel.py in Vietnamese.
+'coal unit': 'tổ máy than'
+'combined cycle': 'chu trình hỗn hợp'
+? 'Two scatter plots of the heat of the fuel of each hour, in gigajoules, against the gross load in megawatts, both from zero. Left, the coal unit: dots from about 150 to 420 megawatts and 1500 to 4000 gigajoules, close to a straight line; dashed, the line runs down to 212 gigajoules at zero load, marked H0. Right, the combined cycle: dots from about 160 to 265 megawatts and 1300 to 2050 gigajoules, on a straight line that meets zero load at 165 gigajoules; five open dots at low load lie above the line.'
+: 'Hai đồ thị chấm của nhiệt của nhiên liệu từng giờ, tính bằng gigajun, theo tải thô tính bằng megaoát, cả hai đều từ 0. Bên trái, tổ máy than: các chấm từ khoảng 150 đến 420 megaoát và 1500 đến 4000 gigajun, sát một đường thẳng; nét đứt, đường thẳng kéo xuống 212 gigajun ở tải bằng 0, ghi H0. Bên phải, chu trình hỗn hợp: các chấm từ khoảng 160 đến 265 megaoát và 1300 đến 2050 gigajun, trên một đường thẳng gặp tải bằng 0 ở 165 gigajun; năm chấm rỗng ở tải thấp nằm phía trên đường thẳng.'

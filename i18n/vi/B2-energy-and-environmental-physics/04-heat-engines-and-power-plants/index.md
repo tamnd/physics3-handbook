@@ -1,7 +1,7 @@
 ---
 title: Động cơ nhiệt và nhà máy điện
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/index.md
-source_hash: "f48660f2"
+source_hash: "724bf23a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một nhà máy nhiệt điện than đốt nhiên liệu trong lò, nơi ngọn
 
 Nước làm mát nhận nhiều nhiệt hơn lưới điện. Ngay cả một động cơ hoàn hảo ở các nhiệt độ này cũng phải nhả đi khoảng một phần ba lượng nhiệt. Chương 6 của T1 đã chỉ ra rằng mọi động cơ nhiệt đều phải nhả nhiệt cho một vật lạnh (T1, @eq:eng-limit). Chương này hỏi các nhà máy thật tiến gần giới hạn ấy tới đâu, và điều gì cản chúng lại.
 
-Ta bắt đầu với chính giới hạn đó, cho các nhiệt độ của một nhà máy thật. Ngọn lửa, thép của các ống và nước làm mát, mỗi thứ đặt ra một nhiệt độ. Sau đó ta theo nước và hơi nước đi một vòng chu trình Rankine của nhà máy nhiệt điện hơi nước, với các số liệu từ bảng hơi nước. Cuối cùng, ta chuyển sang tuabin khí, loại máy đốt khí trong không khí nén và chạy bằng khí nóng. Khí thải của nó vẫn đủ nóng để đun sôi nước, và các mục sau đem nhiệt đó ra dùng.
+Ta bắt đầu với chính giới hạn đó, cho các nhiệt độ của một nhà máy thật. Ngọn lửa, thép của các ống và nước làm mát, mỗi thứ đặt ra một nhiệt độ. Sau đó ta theo nước và hơi nước đi một vòng chu trình Rankine của nhà máy nhiệt điện hơi nước, với các số liệu từ bảng hơi nước. Cuối cùng, ta chuyển sang tuabin khí, loại máy đốt khí trong không khí nén và chạy bằng khí nóng. Khí thải của nó vẫn đủ nóng để đun sôi nước. Mục 4 đem nhiệt đó ra dùng trong một chu trình hỗn hợp. Mục 5 theo dấu phần nhiệt mà mọi nhà máy trao cho nước làm mát, còn Mục 6 đọc hiệu suất của hai nhà máy thật theo từng giờ từ dữ liệu công khai.
 
 ## Mục tiêu
 

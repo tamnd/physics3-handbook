@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-07-johnson-model.py in Vietnamese.
+'Three small circuits, each between two terminals at the top and the bottom. The first is a resistor R at the temperature T, marked noisy. The second is a source of noise, a circle with a ragged line, marked 4 k B T R, in series with a resistor R. The third is a noise current source with an arrow, marked 4 k B T over R, in parallel with a resistor R.': 'Ba mạch điện nhỏ, mỗi mạch nằm giữa hai cực ở trên và ở dưới. Mạch thứ nhất là một điện trở R ở nhiệt độ T, ghi có nhiễu. Mạch thứ hai là một nguồn nhiễu, một hình tròn có một đường lởm chởm, ghi 4 k B T R, mắc nối tiếp với một điện trở R. Mạch thứ ba là một nguồn dòng nhiễu có một mũi tên, ghi 4 k B T chia R, mắc song song với một điện trở R.'
+'noisy': 'có nhiễu'
+'(a)~a real resistor': '(a)~một điện trở thực'
+'(b)~a voltage source in series': '(b)~một nguồn hiệu điện thế nối tiếp'
+'(c)~a current source in parallel': '(c)~một nguồn dòng song song'

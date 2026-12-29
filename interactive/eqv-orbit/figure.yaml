@@ -1,0 +1,74 @@
+# R1, chapter 12, fig:eqv-orbit. A clock on a circular orbit of radius r about an Earth of radius R = 6371 km that
+# does not turn, against a clock on the ground (figs/R1/r1-12-orbit.py). With GM_E = 3.986004418e14 m^3/s^2 and a
+# day of 86400 s, the height gives GM_E/c^2 (1/R - 1/r) (eq:eqv-potential), the speed takes away GM_E/(2rc^2), and
+# the sum is eq:eqv-orbit, all in us a day. Left, the Earth and the orbit to scale, with the satellite; right, the
+# three rates against r from R to 50 thousand km, with a dot on each at the slider. The sum is zero at r = 3R/2.
+# The start is the orbit of GPS, ex:eqv-gps-sum: 45.7, -7.2 and 38.5 us a day at 3.874 km/s.
+inputs:
+  - key: r
+    label:
+      en: "Radius of the orbit, <var>r</var> (10<sup>3</sup> km)"
+      vi: "Bán kính quỹ đạo, <var>r</var> (10<sup>3</sup> km)"
+    min: 6.38
+    max: 50
+    step: 0.01
+    start: 26.56
+readout:
+  - key: height
+    label:
+      en: "Gain from the height"
+      vi: "Phần nhanh hơn do độ cao"
+    unit: {en: "µs/day", vi: "µs/ngày"}
+    digits: 2
+  - key: speed
+    label:
+      en: "Gain from the speed"
+      vi: "Phần nhanh hơn do tốc độ"
+    unit: {en: "µs/day", vi: "µs/ngày"}
+    digits: 2
+  - key: sum
+    label:
+      en: "Net gain over the ground"
+      vi: "Tổng phần nhanh hơn so với mặt đất"
+    unit: {en: "µs/day", vi: "µs/ngày"}
+    digits: 2
+  - key: v
+    label:
+      en: "Speed on the orbit, <var>v</var>"
+      vi: "Tốc độ trên quỹ đạo, <var>v</var>"
+    unit: "km/s"
+    digits: 3
+  - key: period
+    label:
+      en: "Time for one turn"
+      vi: "Thời gian đi hết một vòng"
+    unit: {en: "h", vi: "giờ"}
+    digits: 2
+say:
+  gain:
+    en: "The height wins: the clock on the orbit gains {sum} µs a day on the ground."
+    vi: "Độ cao thắng: mỗi ngày đồng hồ trên quỹ đạo chạy nhanh hơn đồng hồ ở mặt đất {sum} µs."
+  lose:
+    en: "The speed wins: the net gain is {sum} µs a day, and the clock on the orbit falls behind the ground."
+    vi: "Tốc độ thắng: tổng phần nhanh hơn là {sum} µs mỗi ngày, và đồng hồ trên quỹ đạo chậm dần so với mặt đất."
+  zero:
+    en: "Near r = 3R/2 the two effects cancel, and the clock on the orbit keeps the rate of the ground."
+    vi: "Gần r = 3R/2 hai hiệu ứng triệt tiêu nhau, và đồng hồ trên quỹ đạo chạy cùng nhịp với mặt đất."
+checks:
+  # the start, computed in Python: GPS, ex:eqv-gps-sum
+  - in: {}
+    out: {height: 45.71821278283108, speed: -7.213599822661272, sum: 38.50461296016981, v: 3.8739575055126863, period: 11.966043733573317, say: gain}
+  # the space station at a height of 420 km
+  - in: {r: 6.79}
+    out: {height: 3.711476849395635, speed: -28.216967789378998, sum: -24.505490939983364, v: 7.6618562700046215, period: 1.5467251281436984, say: lose}
+  # geostationary, exr:eqv-geostationary
+  - in: {r: 42.16}
+    out: {height: 51.056550412504514, speed: -4.544431007824558, sum: 46.51211940467996, v: 3.0748121377025925, period: 23.93091934359931, say: gain}
+  # near 3R/2 = 9.5565
+  - in: {r: 9.56}
+    out: {sum: 0.02201976396427696, say: zero}
+  # the ends of the slider
+  - in: {r: 50}
+    out: {height: 52.481683976558294, speed: -3.8318642257976676, sum: 48.64981975076063, say: gain}
+  - in: {r: 6.38}
+    out: {sum: -29.94543927555329, say: lose}
