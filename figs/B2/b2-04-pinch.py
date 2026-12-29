@@ -81,7 +81,7 @@ def pinch(c_):
     c_.curve(WATER, color="series1", width=style.CURVE)
     c_.text((250, 520), "exhaust gas", pos="above left")
     c_.text((210, 200), "water", pos="below")
-    c_.text((Q_BOIL + 5, 420), "steam", pos="right")
+    c_.text((Q_BOIL + 15, 420), "steam", pos="center")
     c_.text((Q_ALL, T_IN - K0), "599", pos="above")
     c_.text((Q_ALL, T_STEAM - K0), "565", pos="below right")
     c_.text((0, T_OUT - K0), "149", pos="below right")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.97pt" height="185.89pt" viewBox="0 0 325.97 185.89">
 <!-- figure b2-04-pinch from figs/B2/b2-04-pinch.py, function pinch; fig:pwp-pinch -->
-<metadata id="m3-figure">{"name": "b2-04-pinch", "source": "figs/B2/b2-04-pinch.py", "function": "pinch", "labels": ["fig:pwp-pinch"], "sha256": "74062b3c627455b52c6baf07437c2470838424c0ebe6a8a0484c9daef155a21b", "sidecar": "5dea5808cc5f77d512803ab7215b006d35fc31c3c75a30c9e3e9c9dbdb5db811", "alt": "A graph of temperature in degrees Celsius, from 0 to 650, against the heat taken in by the water, in megawatts, from 0 to 400. The exhaust gas runs as a nearly straight line from 599 degrees at the right, at 355 megawatts, down to 149 degrees at 0 on the left. The water starts at 33 degrees at 0, rises along a curve to 311 degrees at 132 megawatts, runs flat at 311 degrees while it boils, to about 270 megawatts, and then rises to 565 degrees at the right. The flat part is labelled boils at 311. Where the flat part begins, the gas is only 10 kelvin above the water, marked as the pinch."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-pinch", "source": "figs/B2/b2-04-pinch.py", "function": "pinch", "labels": ["fig:pwp-pinch"], "sha256": "df27c2699368b68608e720016517629dd4aac9e3c593eae122c23171a3605943", "sidecar": "5dea5808cc5f77d512803ab7215b006d35fc31c3c75a30c9e3e9c9dbdb5db811", "alt": "A graph of temperature in degrees Celsius, from 0 to 650, against the heat taken in by the water, in megawatts, from 0 to 400. The exhaust gas runs as a nearly straight line from 599 degrees at the right, at 355 megawatts, down to 149 degrees at 0 on the left. The water starts at 33 degrees at 0, rises along a curve to 311 degrees at 132 megawatts, runs flat at 311 degrees while it boils, to about 270 megawatts, and then rises to 565 degrees at the right. The flat part is labelled boils at 311. Where the flat part begins, the gas is only 10 kelvin above the water, marked as the pinch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -231,9 +231,9 @@
 <use xlink:href="#glyph-2-12" x="156.781" y="134.946"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="196.231" y="75.288"/>
-<use xlink:href="#glyph-2-13" x="201.052" y="75.288"/>
-<use xlink:href="#glyph-2-8" x="205.542" y="75.288"/>
+<use xlink:href="#glyph-2-4" x="192.805" y="75.288"/>
+<use xlink:href="#glyph-2-13" x="197.626" y="75.288"/>
+<use xlink:href="#glyph-2-8" x="202.116" y="75.288"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-14" x="236.704" y="25.19"/>

@@ -1,7 +1,7 @@
 ---
 title: Chu trình hỗn hợp
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/04-pwp-combined.md
-source_hash: "2ebf22fd"
+source_hash: "c396f833"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Nhà chế tạo OGT5-4000F bán nó dưới dạng một nhà máy chu trình h
 $$ \eta = \frac{\qty{485}{MW}}{\qty{802}{MW}} = 0{,}604 . $$
 Làm nguội nitơ từ $\qty{599}{°C}$ xuống $\qty{90}{°C}$ nhả ra $\qty{551}{kJ/kg}$ theo các bảng JANAF [@chase1998]. Với $\qty{724}{kg/s}$, con số đó là $\qty{399}{MW}$. Vậy $r = 399/473 = 0{,}84$, và chu trình hơi nước biến $\eta_2 = 156/399 = 0{,}39$ nhiệt của nó thành công. Để kiểm tra, @eq:pwp-combined cho $0{,}41 + 0{,}84 \times 0{,}39 \times 0{,}59 = 0{,}60$.
 
-*Kiểm tra.* Nhà chế tạo cho nhà máy hiệu suất 61,0 phần trăm [@omterra2026ogt5], gần với 0,604 của ta. Chu trình hơi nước đạt khoảng 0,40 của chu trình đơn giản trong @ex:pwp-rankine. Cặp máy tốt hơn hẳn từng phần. Một tuabin khí 41 phần trăm và một nhà máy hơi nước 39 phần trăm cùng nhau đạt 60 phần trăm.
+*Kiểm tra.* Nhà chế tạo cho nhà máy hiệu suất 61,0 phần trăm [@omterra2026ogt5], gần với 0,604 của ta. Chu trình hơi nước đạt gần 0,40, bằng chu trình đơn giản trong @ex:pwp-rankine. Cặp máy tốt hơn hẳn từng phần. Một tuabin khí 41 phần trăm và một nhà máy hơi nước 39 phần trăm cùng nhau đạt 60 phần trăm.
 :::
 
 Tuabin hơi thêm vào gần một nửa công của tuabin khí, mà không đốt gì cả. Vì thế một chu trình hỗn hợp làm ra mỗi đơn vị điện chỉ với khoảng hai phần ba lượng nhiên liệu của một tuabin khí chạy riêng.

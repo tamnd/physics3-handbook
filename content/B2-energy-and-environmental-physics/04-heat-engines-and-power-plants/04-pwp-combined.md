@@ -27,7 +27,7 @@ The maker of the OGT5-4000F sells it as a combined-cycle plant with one gas turb
 $$ \eta = \frac{\qty{485}{MW}}{\qty{802}{MW}} = 0.604 . $$
 Cooling nitrogen from $\qty{599}{°C}$ to $\qty{90}{°C}$ gives out $\qty{551}{kJ/kg}$ by the JANAF tables [@chase1998]. For $\qty{724}{kg/s}$ that is $\qty{399}{MW}$. So $r = 399/473 = 0.84$, and the steam cycle turns $\eta_2 = 156/399 = 0.39$ of its heat into work. As a check, @eq:pwp-combined gives $0.41 + 0.84 \times 0.39 \times 0.59 = 0.60$.
 
-*Check.* The maker gives 61.0 percent for the plant [@omterra2026ogt5], close to our 0.604. The steam cycle reaches about the 0.40 of the simple cycle of @ex:pwp-rankine. The pair is far better than either part. A gas turbine of 41 percent and a steam plant of 39 percent make 60 percent together.
+*Check.* The maker gives 61.0 percent for the plant [@omterra2026ogt5], close to our 0.604. The steam cycle reaches about 0.40, like the simple cycle of @ex:pwp-rankine. The pair is far better than either part. A gas turbine of 41 percent and a steam plant of 39 percent make 60 percent together.
 :::
 
 The steam turbine adds almost half of the work of the gas turbine, and it burns nothing. That is why a combined cycle makes each unit of electricity with about two thirds of the fuel of a gas turbine by itself.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.97pt" height="185.89pt" viewBox="0 0 325.97 185.89">
 <!-- figure b2-04-pinch from figs/B2/b2-04-pinch.py, function pinch; fig:pwp-pinch -->
-<metadata id="m3-figure">{"name": "b2-04-pinch", "source": "figs/B2/b2-04-pinch.py", "function": "pinch", "labels": ["fig:pwp-pinch"], "sha256": "74062b3c627455b52c6baf07437c2470838424c0ebe6a8a0484c9daef155a21b", "alt": "A graph of temperature in degrees Celsius, from 0 to 650, against the heat taken in by the water, in megawatts, from 0 to 400. The exhaust gas runs as a nearly straight line from 599 degrees at the right, at 355 megawatts, down to 149 degrees at 0 on the left. The water starts at 33 degrees at 0, rises along a curve to 311 degrees at 132 megawatts, runs flat at 311 degrees while it boils, to about 270 megawatts, and then rises to 565 degrees at the right. The flat part is labelled boils at 311. Where the flat part begins, the gas is only 10 kelvin above the water, marked as the pinch."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-pinch", "source": "figs/B2/b2-04-pinch.py", "function": "pinch", "labels": ["fig:pwp-pinch"], "sha256": "df27c2699368b68608e720016517629dd4aac9e3c593eae122c23171a3605943", "alt": "A graph of temperature in degrees Celsius, from 0 to 650, against the heat taken in by the water, in megawatts, from 0 to 400. The exhaust gas runs as a nearly straight line from 599 degrees at the right, at 355 megawatts, down to 149 degrees at 0 on the left. The water starts at 33 degrees at 0, rises along a curve to 311 degrees at 132 megawatts, runs flat at 311 degrees while it boils, to about 270 megawatts, and then rises to 565 degrees at the right. The flat part is labelled boils at 311. Where the flat part begins, the gas is only 10 kelvin above the water, marked as the pinch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -239,11 +239,11 @@
 <use xlink:href="#glyph-2-12" x="158.793" y="134.13"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="196.231" y="74.768"/>
-<use xlink:href="#glyph-2-9" x="199.726" y="74.768"/>
-<use xlink:href="#glyph-2-3" x="202.558" y="74.768"/>
-<use xlink:href="#glyph-2-6" x="206.563" y="74.768"/>
-<use xlink:href="#glyph-2-13" x="210.659" y="74.768"/>
+<use xlink:href="#glyph-2-8" x="187.921" y="74.768"/>
+<use xlink:href="#glyph-2-9" x="191.416" y="74.768"/>
+<use xlink:href="#glyph-2-3" x="194.248" y="74.768"/>
+<use xlink:href="#glyph-2-6" x="198.253" y="74.768"/>
+<use xlink:href="#glyph-2-13" x="202.349" y="74.768"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-14" x="236.704" y="25.19"/>
