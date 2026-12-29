@@ -29,6 +29,18 @@ title: Solutions
 3. It lies above the top of the well, so an electron with that energy is not held by the well. The eigenvector is a standing wave between the ends of the grid at $\pm 10$ nm, where the program set $\psi = 0$. It moves when the ends move, as @exr:bvp-well-walls shows.
 :::
 
+::: answer chk:bvp-wells
+1. $0.049 \times 0.05 = 2.5$ meV. `Example_jump` prints $2.452 \times 10^{-3}$ eV for $h = 0.05$ nm.
+2. For the box the integral is $\pi^4$, so the error is $-\pi^4h^2/12 = -97.41/(12 \times 121) = -0.0671$. `Example_boxError` prints $-0.0669$.
+3. $(4 \times 0.999843726 - 0.999374609)/3 = 1.000000098$, within $10^{-7}$ of the exact level 1.
+:::
+
+::: answer chk:bvp-beam
+1. The tone goes as $1/L^2$: $80 \times (10/15)^2 = 35.6$ Hz.
+2. The box is of second order, with one condition at the start, so one slope is left unknown, and it only scales the shot. The beam is of fourth order, with two conditions at the clamp, so two starting values are unknown. Their ratio decides whether the free end can satisfy both of its conditions, and one shot cannot test every ratio. Two shots can, since every other shot is a mix of them.
+3. At $b = 1.8$, $1 + \cos b\cosh b = 1 - 0.2272 \times 3.1075 = 0.294$. At $b = 1.9$ it is $1 - 0.3233 \times 3.4177 = -0.105$. So $D$ goes from $0.147$ to $-0.052$ and crosses zero between them, at 1.8751.
+:::
+
 ## Shooting
 
 ::: answer exr:bvp-predict-check
@@ -173,4 +185,115 @@ Write the row as the difference of two neighbouring differences. For (d), compar
 (b) $2.7552 - 0.0168 = 2.7384$ eV, and $\lambda = 1239.84/2.7384 = 452.8$ nm, 2.8 nm longer. The rule for a small change, $\Delta\lambda = \lambda^2\,\Delta E/hc$, gives 2.7 nm.
 
 (c) The field pushes the electron to the low side of the well and the hole to the other side. Each level moves toward the edge of its own band, so both shifts lower the energy of the photon, and the red shift of the light is larger than that of the electron by itself. A reverse voltage across the diode works against the field of the layer and moves the light back toward the blue, and from that shift Takeuchi's group found the field [@takeuchi1998].
+:::
+
+## Wells
+
+::: answer exr:bvp-jump-width
+(a) The well on the grid is about $w - h$ wide. (b) 0.25 and 0.68 meV, against 0.2 and 0.7 meV. (c) $-0.389829$ and $-0.105450$ eV; the errors fall by 730 and 840.
+:::
+
+::: solution exr:bvp-jump-width
+(a) Each point of the grid stands for a piece of the line $h$ long around it. With $V = 0$ on the two wall points, the points that see $-v_0$ run from $-1.5 + h$ to $1.5 - h$. Their pieces cover $w - h$, so the grid solves a well narrower by about $h$.
+
+(b) A well narrower by $h$ lifts the levels by $h\,\lvert \mathrm{d}E/\mathrm{d}w \rvert$. For $h = 0.005$ nm this is $0.049 \times 0.005 = 0.25$ meV for the lower level and $0.135 \times 0.005 = 0.68$ meV for the upper. The grid of @sec:bvp-eigen gave $2.5 \times 10^{-4}$ and $6.8 \times 10^{-4}$ eV above the matching condition, which rounded to four decimals is 0.2 and 0.7 meV. So the narrower well accounts for the whole error.
+
+(c) With $-0.25$ eV on the wall points the grid gives $-0.3898289$ and $-0.1054502$ eV, against $-0.3898293$ and $-0.1054510$ eV from the matching condition. The errors are $3.4 \times 10^{-7}$ and $8.0 \times 10^{-7}$ eV, 730 and 840 times smaller than with $V = 0$. `Example_jump` prints $2.110 \times 10^{-6}$ eV for the mean value at $h = 0.0125$ nm. Scaled by $(0.005/0.0125)^2 = 0.16$ it gives $3.38 \times 10^{-7}$ eV, as found: the error with the mean value is of order $h^2$.
+:::
+
+::: answer exr:bvp-harmonic-p4
+(b) At $h = 0.1$: $-6.254 \times 10^{-4}$, $-3.129 \times 10^{-3}$, $-8.139 \times 10^{-3}$ and $-1.566 \times 10^{-2}$, against $-6.250 \times 10^{-4}$, $-3.125 \times 10^{-3}$, $-8.125 \times 10^{-3}$ and $-1.5625 \times 10^{-2}$. (c) $h \le 5.7 \times 10^{-4}$.
+:::
+
+::: solution exr:bvp-harmonic-p4
+(a) With $N = \sqrt 2\,\pi^{-1/4}$, $\psi_1' = N(1 - x^2)e^{-x^2/2}$ and $\psi_1'' = N(x^3 - 3x)e^{-x^2/2}$. Then
+$$ \int\psi_1''^2\,\mathrm{d}x = N^2\int(x^6 - 6x^4 + 9x^2)\,e^{-x^2}\mathrm{d}x = \frac{2}{\sqrt\pi}\,\sqrt\pi\left(\frac{15}{8} - 6 \cdot \frac34 + 9 \cdot \frac12\right) = \frac{15}{4} , $$
+and @eq:bvp-level-error gives $-(h^2/12)(15/4) = -5h^2/16$. For any level, $\psi_n'' = (x^2 - \varepsilon_n)\psi_n$ and the integral is $\langle x^4 \rangle - 2\varepsilon_n\langle x^2 \rangle + \varepsilon_n^2$. With $\langle x^2 \rangle = \varepsilon_n/2$ and $\langle x^4 \rangle = \tfrac34(2n^2 + 2n + 1)$ this is $\tfrac34(2n^2 + 2n + 1)$, which gives the error $-(h^2/16)(2n^2 + 2n + 1)$.
+
+(b) The errors are
+
+| $n$ | $h = 0.1$ | $h = 0.05$ | $-(h^2/16)(2n^2 + 2n + 1)$ at $h = 0.1$ |
+| --- | --- | --- | --- |
+| 0 | $-6.254 \times 10^{-4}$ | $-1.563 \times 10^{-4}$ | $-6.250 \times 10^{-4}$ |
+| 1 | $-3.129 \times 10^{-3}$ | $-7.815 \times 10^{-4}$ | $-3.125 \times 10^{-3}$ |
+| 2 | $-8.139 \times 10^{-3}$ | $-2.032 \times 10^{-3}$ | $-8.125 \times 10^{-3}$ |
+| 3 | $-1.566 \times 10^{-2}$ | $-3.909 \times 10^{-3}$ | $-1.5625 \times 10^{-2}$ |
+
+The formula holds within 0.3 percent at $h = 0.1$, and each error falls by close to 4 when the step is halved. The higher levels err more, because their wave functions bend more sharply.
+
+(c) An error below $5 \times 10^{-7}$ for level 3 needs $25h^2/16 \le 5 \times 10^{-7}$, so $h \le 5.7 \times 10^{-4}$, about 21000 points on $[-6, 6]$.
+:::
+
+::: answer exr:bvp-quartic-scale
+(b) 0.1201 and 0.4302 eV. (c) 1.5619, against 1.5662.
+:::
+
+::: solution exr:bvp-quartic-scale
+(a) With $x = su$, $\mathrm{d}^2/\mathrm{d}x^2 = s^{-2}\,\mathrm{d}^2/\mathrm{d}u^2$, and the equation becomes $-s^{-2}\psi_{uu} + \lambda s^4u^4\psi = \varepsilon\psi$. Multiply by $s^2$: $-\psi_{uu} + \lambda s^6u^4\psi = \varepsilon s^2\psi$. With $s^6 = 1/\lambda$ this is the well with $\lambda = 1$ and the energy $\varepsilon s^2$, so $\varepsilon s^2 = \varepsilon_n$ and $\varepsilon = \lambda^{1/3}\varepsilon_n$.
+
+(b) Divide $-c\psi'' + ax^4\psi = E\psi$ by $c$. It is the well of (a) with $\lambda = a/c$ and $\varepsilon = E/c$, so $E = c\,(a/c)^{1/3}\varepsilon_n = c^{2/3}a^{1/3}\varepsilon_n$. With $c = 0.0381$ eV nm$^2$ and $a = 1$ eV/nm$^4$, $c^{2/3}a^{1/3} = 0.11323$ eV, and the two lowest levels are $0.11323 \times 1.06036 = 0.1201$ eV and $0.11323 \times 3.79967 = 0.4302$ eV.
+
+(c) $11.644746/7.455698 = 1.5619$, and $(3.5/2.5)^{4/3} = 1.5662$. They differ by 0.3 percent already at $n = 2$ and 3, and the rule becomes exact as $n$ grows.
+:::
+
+::: answer exr:bvp-spurious-airy
+(a) $-0.8610$ and $-0.6073$ eV, as the grid gives. (b) $-1.4610$, $-1.2073$, $-0.9996$ and $-0.8160$ eV, at $\langle z \rangle = -13.1$, $-11.7$, $-10.6$ and $-9.5$ nm. The formula gives the first two, and with the next zeros of the Airy function the other two.
+:::
+
+::: solution exr:bvp-spurious-airy
+(a) $(cF^2)^{1/3} = (0.2117 \times 0.0144)^{1/3} = 0.144998$ eV and $Fz_0 = -1.2$ eV. Then $E_1 = -1.2 + 2.33811 \times 0.144998 = -0.8610$ eV and $E_2 = -1.2 + 4.08795 \times 0.144998 = -0.6073$ eV, the two lowest eigenvalues of `Example_spurious` to four decimals.
+
+(b) With the end at $-15$ nm the grid from $-15$ to 10 nm has 4999 points. The four lowest eigenvalues are $-1.4610$, $-1.2073$, $-0.9996$ and $-0.8160$ eV, with $\langle z \rangle$ at $-13.1$, $-11.7$, $-10.6$ and $-9.5$ nm. All four sit in the corner at the new end. The formula with $Fz_0 = -1.8$ eV gives $-1.4610$ and $-1.2073$ eV, and with the next zeros, $a_3 = 5.52056$ and $a_4 = 6.78671$, it gives $-0.9996$ and $-0.8160$ eV. The end went down by 0.6 eV, and so did every corner state. The electron in the well is now the seventh eigenvalue, at $-0.4278$ eV and $\langle z \rangle = -1.0$ nm.
+
+(c) A corner state dies off beyond its turning point, where $Fz = E$, over the length $(c/F)^{1/3} = 1.2$ nm, and faster than exponentially. For the lowest state of (a) the turning point is at $-7.2$ nm, 5.7 nm or almost five decay lengths from the well, and the floor of the well, which is never below $-0.68$ eV, lies above $E_1$ everywhere. The state feels the well only through a tail below $10^{-3}$ of its largest value, and its level moves by less than the fourth decimal. The formula describes the triangle that the grid made, and the grid solves that triangle correctly. The fault is in the problem it was given.
+:::
+
+::: hint exr:bvp-spurious-airy
+For (b), change only the left end and the number of points in `Example_spurious`. For (c), compare the length $(c/F)^{1/3}$ over which a corner state dies off with the distance from its turning point to the well.
+:::
+
+## Beams and rulers
+
+::: answer exr:bvp-beam-roots
+(c) $\epsilon = 7.76 \times 10^{-4}$ for $k = 3$ and $-3.355 \times 10^{-5}$ for $k = 4$, against $7.758 \times 10^{-4}$ and $-3.355 \times 10^{-5}$.
+:::
+
+::: solution exr:bvp-beam-roots
+(a) For $u = (\cosh bx - \cos bx)/2b^2$ the derivatives are $u' = (\sinh bx + \sin bx)/2b$, $u'' = (\cosh bx + \cos bx)/2$, $u''' = b(\sinh bx - \sin bx)/2$ and $u'''' = b^4u$. At $x = 0$ they give $u = u' = u''' = 0$ and $u'' = 1$, the first start of `BeamEnd`. In the same way $v = (\sinh bx - \sin bx)/2b^3$ has $v = v' = v'' = 0$ and $v''' = 1$ at the clamp. At $x = 1$:
+$$ D = u''v''' - u'''v'' = \frac{(\cosh b + \cos b)^2}{4} - \frac{\sinh^2 b - \sin^2 b}{4} = \frac{2 + 2\cos b\cosh b}{4} , $$
+since $\cosh^2 b - \sinh^2 b = 1$ and $\cos^2 b + \sin^2 b = 1$. This is @eq:bvp-beam-exact.
+
+(b) $D = 0$ means $\cos b = -1/\cosh b$, and for large $b$, $1/\cosh b \approx 2e^{-b}$. Put $b = b_0 + \epsilon$ with $b_0 = (k - \tfrac12)\pi$. Since $\cos b_0 = 0$ and $\sin b_0 = (-1)^{k+1}$, $\cos b \approx -(-1)^{k+1}\epsilon$. Setting it equal to $-2e^{-b_0}$, and dropping $\epsilon$ in the exponent, gives $\epsilon \approx 2(-1)^{k+1}e^{-b_0}$.
+
+(c) For $k = 3$, $b_0 = 7.853982$ and $\epsilon \approx 2e^{-7.853982} = 7.76 \times 10^{-4}$. The root is $7.8547574$, which is $7.758 \times 10^{-4}$ above $b_0$. For $k = 4$, $\epsilon \approx -2e^{-10.995574} = -3.355 \times 10^{-5}$, and the root $10.9955407$ lies $3.355 \times 10^{-5}$ below $b_0$. For $k = 2$ the rule gives $-0.0180$ against $-0.0183$, and for $k = 1$ it gives 0.42 against 0.30, too far from large $b$. Above the first two modes the roots are $(k - \tfrac12)\pi$ to the digits a ruler needs.
+:::
+
+::: answer exr:bvp-tuning-fork
+(a) 9.6 cm. (b) Near $6.27 \times 440 = 2760$ Hz. (c) $\sqrt 2$ times longer, 13.6 cm.
+:::
+
+::: solution exr:bvp-tuning-fork
+(a) From @eq:bvp-beam-f, $fL^2 = K = (b_1^2/2\pi)\,t\sqrt{E/12\rho}$. With $b_1^2 = 3.5160$, $t = 0.005$ m and $\sqrt{200 \times 10^9/(12 \times 7850)} = 1457$ m/s, $K = 0.5596 \times 0.005 \times 1457 = 4.077$ Hz m$^2$. Then $L = \sqrt{K/f} = \sqrt{4.077/440} = 0.0963$ m, 9.6 cm.
+
+(b) The second mode of a clamped beam has $f_2/f_1 = (b_2/b_1)^2 = 6.267$, so the clang is near 2760 Hz. It is not a harmonic of 440 Hz, which is why it sounds like a clang, and it dies out much faster than the first tone.
+
+(c) The tone goes as $1/L^2$, so a lower note needs a longer prong. Half the frequency needs $\sqrt 2$ times the length, 13.6 cm. A thinner prong would do it too, since $f$ is proportional to $t$.
+:::
+
+::: answer exr:bvp-ruler-origin
+(a) $K = 7113$ Hz cm$^2$, with misses $-6.5$, $-4.3$, $-3.8$, $-2.7$, $+1.6$, $+1.5$, $+0.7$ and $+2.4$ percent. (b) 17.8 Hz without $\delta$, 18.7 Hz with it. (c) By 4.3 percent at 20 cm, against 15.5 percent at 5 cm.
+:::
+
+::: solution exr:bvp-ruler-origin
+(a) The line through the origin has the slope $\sum L_i y_i/\sum L_i^2$, with $y_i = 1/\sqrt{f_i}$, and $K = 7113$ Hz cm$^2$. Its misses, measured against $K/L^2$, are
+
+| $L$ (cm) | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| miss (percent) | $-6.5$ | $-4.3$ | $-3.8$ | $-2.7$ | $+1.6$ | $+1.5$ | $+0.7$ | $+2.4$ |
+
+The short lengths sound lower than this fit says and the long ones higher, a trend from one end to the other. Misses from noise would change sign at random. A trend says that the model is wrong, here that it leaves out the clamp offset. The fit with $\delta$ leaves misses of $+0.6$, $+0.3$, $-1.2$, $-1.5$, $+1.6$, $+0.6$, $-0.9$ and $+0.1$ percent, with no trend.
+
+(b) Without $\delta$, $7113/20^2 = 17.8$ Hz. With $\delta$, $7820/20.44^2 = 18.7$ Hz.
+
+(c) The offset multiplies the tone by $(L/(L + \delta))^2$. At 20 cm this is $(20/20.44)^2 = 0.957$, 4.3 percent lower. At 5 cm it is $(5/5.44)^2 = 0.845$, 15.5 percent lower. The offset matters through $\delta/L$, so a long ruler hides it and a short one shows it. That is why the short lengths decide the fit for $\delta$.
 :::

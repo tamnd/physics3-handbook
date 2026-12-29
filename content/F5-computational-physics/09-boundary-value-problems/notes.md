@@ -20,6 +20,10 @@ James Joseph Sylvester proved in 1852 that a quadratic form, however it is writt
 The elimination for tridiagonal systems is often called the Thomas algorithm, after a report of Llewellyn Thomas of 1949 on difference equations over a network [@thomas1949]. The idea is simple enough to have been found more than once, and it is often traced to earlier work.
 :::
 
+::: note {for=history}
+The clamped beam is one of the oldest eigenvalue problems. Daniel Bernoulli sent Euler the problem of an elastic ribbon fastened at one end in a wall, and Euler solved it in a paper of 1740. He treated it again in an appendix on elastic curves to his book of 1744 on the calculus of variations [@euler1744], which Oldfather, Ellis and Brown translated into English in 1933 [@oldfather1933]. There Euler found the first root of what is now $\cos b\cosh b = -1$ as 1.8751040813, and the second as 4.6940910795, both by hand and both correct to seven decimals. He drew the musical consequences himself: "a ribbon twice as long will give forth a tone two octaves lower", while a string twice as long sounds only one octave lower, and the second tone lies above the first "as 1 to 6.266891", about two octaves plus a fifth plus a half tone.
+:::
+
 ::: note {for=teachers}
 The three problems of this chapter can be checked against formulas: the catenary, the cooling of the pin, and the levels of the box and of the harmonic well. A class can first see each program agree to many digits, then change the problem a little, with a tip that loses heat in @exr:bvp-fin-tip or a field across the well, where the formula is gone and the program is not.
 :::
@@ -28,10 +32,14 @@ The three problems of this chapter can be checked against formulas: the catenary
 The rise of the error of the pin beyond $n = 5000$ surprises students who have learned that a finer grid is always better. @exr:bvp-fin-march shows that the loss of digits comes from the way the rows are written, not from the problem, and it is worth working through in class. Lienhard and Lienhard treat fins in detail, with the heat they carry and how to choose their shape [@lienhard2024].
 :::
 
+::: note {for=teachers}
+The ruler lab needs nothing but a ruler, a table and a phone, and it shows a habit that matters in every lab: a model with one more parameter, here the clamp offset $\delta$, is tested by the pattern of the misses, not only by their size. Students who first fit $f = K/L^2$ see the misses run from negative at short lengths to positive at long ones, and @exr:bvp-ruler-origin asks them to read that trend. If a class has several rulers, compare a steel one 1 mm thick with an acrylic one 3 mm thick. The acrylic is three times thicker, but its $\sqrt{E/\rho}$ is three times smaller, so @eq:bvp-beam-f gives nearly the same $K$, about 0.79 Hz m$^2$, for both. The class can predict that and test it.
+:::
+
 ## Where it goes
 
 Chapter 11 on partial differential equations puts the second difference of @sec:bvp-differences in two dimensions, where the tridiagonal matrix becomes a sparse one. Volume F4 treats Sturm-Liouville problems and the count of zeros of their modes, and Volume Q2 the levels of wells in quantum mechanics.
 
 ## Other books
 
-Newman [@newman2013] treats shooting and the method of relaxation in his Chapter 8, with the levels of a quantum well among the examples. Press and coworkers [@press2007] give programs for shooting from both ends and for relaxation in their chapter on two-point boundary-value problems. Golub and Van Loan [@golub2013] describe bisection by Sturm sequences, with other methods for tridiagonal eigenvalue problems, in their Chapter 8.
+Newman [@newman2013] treats shooting and the method of relaxation in his Chapter 8, with the levels of a quantum well among the examples. Press and coworkers [@press2007] give programs for shooting from both ends and for relaxation in their chapter on two-point boundary-value problems. Golub and Van Loan [@golub2013] describe bisection by Sturm sequences, with other methods for tridiagonal eigenvalue problems, in their Chapter 8. Fletcher and Rossing [@fletcher1998] give the bending modes of bars with clamped and free ends in their Chapter 2, with the ratios of their tones.

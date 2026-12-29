@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/09-boundary-value-problems/summary.md
-source_hash: "b83c8887"
+source_hash: "4d92617c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,13 @@ reviewed_by: ""
 - Theo định luật quán tính Sylvester, các phần tử trụ @eq:bvp-pivots của $\mathsf{A} - x\mathsf{I}$, khử không đổi hàng, có số phần tử âm bằng số giá trị riêng nhỏ hơn $x$. Một lần đếm tốn khoảng $4N$ phép tính, và phương pháp chia đôi bắt đầu từ khoảng chứa Gershgorin tìm được bất kì giá trị riêng nào sau khoảng 60 lần đếm. Sau đó phép lặp nghịch đảo cho vectơ riêng của nó, và vectơ riêng thứ $k$ đổi dấu $k$ lần.
 - Trên 3999 điểm từ $-10$ đến 10 nm, giếng mô hình khi không có điện trường có các mức ở $-0{,}3896$ và $-0{,}1048$ eV, cao hơn điều kiện khớp của Chương 3 lần lượt 0,2 và 0,7 meV. Các bước nhảy của $V$ ở hai thành giếng làm sai số chỉ giảm như $h$.
 - Trong điện trường 1,2 MV/cm, mức dưới giảm 16,8 meV xuống $-0{,}4063$ eV, còn mức trên tăng lên $-0{,}0954$ eV. Giá trị riêng kế tiếp, 0,0250 eV, là một sóng dừng giữa hai đầu lưới và dịch chuyển theo chúng. Các mức liên kết tắt dần trong nhiều nhất 1,5 nm và không dịch chuyển theo hai đầu lưới.
+- Trên một lưới có một điểm nằm trên mỗi thành của giếng vuông, đặt $V = 0$ tại điểm trên thành giếng làm giếng trông hẹp hơn khoảng $h$, và sai số giảm như $h$. Trung bình của hai phía, $-v_0/2$, làm sai số giảm như $h^2$, nhỏ hơn 290 lần ở $h = 0{,}0125$ nm.
+- Ở bậc một, sai số của lưới đối với một mức là $-(h^2/12)\int\psi''^2\,\mathrm{d}x$, @eq:bvp-level-error. Với giếng điều hoà, nó bằng $-(h^2/16)(2n^2 + 2n + 1)$. Bước Richardson từ các lưới 119 và 239 điểm cho mức thấp nhất đúng tới $10^{-7}$.
+- Giếng bậc bốn $x^4$ không có công thức. Lưới cùng với bước Richardson cho 1,0603621, 3,7996730, 7,4556979 và 11,644746. Quy tắc Bohr-Sommerfeld, @eq:bvp-quartic-wkb, thấp hơn 18 phần trăm với mức thấp nhất và 0,3 phần trăm với mức 3, nên nó kiểm tra các mức cao, còn lưới kiểm tra các mức thấp.
+- Một dầm bị kẹp ở một đầu tuân theo $y'''' = \beta^4y$, @eq:bvp-beam, với hai điều kiện ở mỗi đầu. Hai phát bắn từ chỗ kẹp cho định thức @eq:bvp-beam-det, mà các không điểm là các mode, $b = 1{,}8751$, 4,6941, 7,8548 và 10,9955. Chúng khớp với các nghiệm của $\cos b\cosh b = -1$ đến $10^{-10}$ với mode thứ nhất và $8 \times 10^{-7}$ với mode thứ tư.
+- Âm @eq:bvp-beam-f tỉ lệ với $t/L^2$: dài gấp đôi thì thấp hơn hai quãng tám. Mode thứ hai nằm cao hơn mode thứ nhất 6,267 lần. Một cây thước thép dày 1 mm với 20 cm tự do phát âm ở 19,9 Hz.
+- Trong bài thí nghiệm, một chỗ kẹp trên mép bàn tác dụng như thể nó thêm một chiều dài $\delta$ vào cây thước. Khớp một đường thẳng của $1/\sqrt f$ theo $L$, @eq:bvp-ruler-line, với các âm mô phỏng ở tám chiều dài cho $K = 7820 \pm 126$ Hz cm$^2$ và $\delta = 0{,}44 \pm 0{,}07$ cm. Buộc $\delta = 0$ cho một $K$ thấp hơn 9 phần trăm, với các phần dư có xu hướng chạy từ đầu này sang đầu kia.
+- Giá trị riêng thấp nhất thuộc về bài toán như nó được cho, kể cả các bức tường của lưới. Một điện trường đặt lên toàn bộ lưới tạo ra các trạng thái bị giữ sát đầu lưới, dịch chuyển theo đầu lưới. Một lưới mịn hơn làm các mức chính xác hơn, nhưng không làm chúng nhiều hơn. Các phát bắn tăng lên chỉ gây hại khi sự tăng đạt tới khoảng $10^{16}$.
 
 ## Kí hiệu
 
@@ -27,7 +34,7 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\psi$ | hàm sóng | @sec:bvp-shooting |
 | $V$ | thế năng của electron | @sec:bvp-shooting |
-| $E$ | năng lượng của một mức | @sec:bvp-shooting |
+| $E$ | năng lượng của một mức; trong @sec:bvp-beam, suất Young | @sec:bvp-shooting |
 | $y$ | độ cao của sợi cáp | @sec:bvp-shooting |
 | $T_\mathrm{H}$ | thành phần nằm ngang của lực căng sợi cáp | @sec:bvp-shooting |
 | $w$ | trọng lượng của sợi cáp trên mỗi mét | @sec:bvp-shooting |
@@ -38,7 +45,7 @@ reviewed_by: ""
 | $\varepsilon$ | năng lượng theo đơn vị của hộp hoặc của giếng điều hoà | @sec:bvp-shooting |
 | $\theta$ | nhiệt độ của thanh cao hơn nhiệt độ không khí | @sec:bvp-differences |
 | $\alpha$ | hệ số truyền nhiệt từ thanh ra không khí | @sec:bvp-differences |
-| $\mu$ | nghịch đảo của quãng đường trên đó nhiệt độ của một thanh dài chỉ còn $1/e$ | @sec:bvp-differences |
+| $\mu$ | nghịch đảo của quãng đường trên đó nhiệt độ của một thanh dài chỉ còn $1/e$; trong @sec:bvp-beam, khối lượng của dầm trên một đơn vị chiều dài | @sec:bvp-differences |
 | $h$ | bước của lưới | @sec:bvp-differences |
 | $q$ | phần nhỏ $\mu^2h^2$ của đường chéo; trong @sec:bvp-eigen, các $q_i$ là các phần tử trụ | @sec:bvp-differences |
 | $\lambda$ | một giá trị riêng của $-\mathrm{d}^2/\mathrm{d}x^2$ hoặc của ma trận của nó | @sec:bvp-eigen |
@@ -46,3 +53,15 @@ reviewed_by: ""
 | $d_i$ | các phần tử đường chéo của một ma trận ba đường chéo | @sec:bvp-eigen |
 | $e_i$ | các phần tử ngoài đường chéo của một ma trận ba đường chéo, $e_i$ nối hàng $i$ với hàng $i + 1$ | @sec:bvp-eigen |
 | $c$ | $\hbar^2/2m$, tính bằng eV nm$^2$ | @sec:bvp-eigen |
+| $v_0$ | độ sâu của giếng vuông | @sec:bvp-wells |
+| $\varepsilon_n$ | mức $n$ của giếng điều hoà hoặc giếng bậc bốn, theo đơn vị riêng của giếng | @sec:bvp-wells |
+| $u$ | chuyển động theo phương ngang của dầm | @sec:bvp-beam |
+| $I$ | mômen bậc hai của tiết diện dầm | @sec:bvp-beam |
+| $\rho$ | khối lượng riêng của dầm | @sec:bvp-beam |
+| $t$ | bề dày của dầm; cũng là thời gian | @sec:bvp-beam |
+| $\beta$ | số sóng của một mode của dầm, @eq:bvp-beam | @sec:bvp-beam |
+| $b$ | $\beta L$, nghiệm của @eq:bvp-beam-det quyết định tần số của một mode | @sec:bvp-beam |
+| $D$ | định thức của hai phát bắn, @eq:bvp-beam-det | @sec:bvp-beam |
+| $f$ | tần số của một âm | @sec:bvp-beam |
+| $K$ | $fL^2$ với âm thứ nhất, một hằng số của cây thước | @sec:bvp-beam |
+| $\delta$ | độ lệch kẹp, phần chiều dài thêm mà chỗ kẹp thêm vào | @sec:bvp-ruler-lab |

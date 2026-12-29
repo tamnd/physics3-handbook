@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/09-boundary-value-problems/exercises.md
-source_hash: "6f2c6072"
+source_hash: "63902f6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,36 @@ Trong `Example_tiltedWell` lưới kết thúc ở $\pm 10$ nm, nơi $\psi = 0$.
 
 ::: exercise exr:bvp-red-shift {level=1 kind=context}
 Trong điện trường 1,2 MV/cm, mức thấp của electron hạ xuống 16,8 meV. (a) Tìm năng lượng của một photon 450 nm, với $hc = 1239{,}84$ eV nm. (b) Hạ nó xuống 16,8 meV và tìm bước sóng mới. Ánh sáng đã dịch đi bao nhiêu nanômét? (c) Lỗ trống trong giếng của nó cũng dịch chuyển. Độ dịch của nó cộng thêm vào độ dịch của electron hay trừ bớt đi? Dùng hình ảnh điện trường đẩy hai hạt về hai phía ngược nhau của giếng.
+:::
+
+## Các giếng
+
+::: exercise exr:bvp-jump-width {level=2 kind=computation}
+Trong `Example_tiltedWell` khi không có điện trường, các điểm lưới ở $\pm 1{,}5$ nm nằm trên các thành giếng, nơi chương trình lấy $V = 0$. (a) Giải thích vì sao khi đó lưới thấy một giếng hẹp hơn khoảng $h$. (b) Điều kiện khớp cho $\mathrm{d}E/\mathrm{d}w = -0{,}049$ eV/nm với mức dưới và $-0{,}135$ eV/nm với mức trên. Ước lượng sai số của cả hai mức với $h = 0{,}005$ nm, và so sánh chúng với 0,2 và 0,7 meV của @sec:bvp-eigen. (c) Thay vào đó, cho các điểm trên thành giếng giá trị trung bình $-0{,}25$ eV, và tìm hai mức. Các sai số giảm đi bao nhiêu lần? So sánh với các sai số mà `Example_jump` in ra, chia tỉ lệ theo $h^2$.
+:::
+
+::: exercise exr:bvp-harmonic-p4 {level=2 kind=derivation}
+(a) Trạng thái kích thích thứ nhất của giếng điều hoà là $\psi_1 = \sqrt 2\,\pi^{-1/4}\,x\,e^{-x^2/2}$. Chứng tỏ rằng $\int\psi_1''^2\,\mathrm{d}x = 15/4$, để @eq:bvp-level-error cho sai số $-5h^2/16$. Bạn cần $\int x^{2k}e^{-x^2}\mathrm{d}x = \sqrt\pi\,(2k - 1)(2k - 3)\cdots 1/2^k$. (b) Sửa `Example_harmonicGrid` để in ra sai số của bốn mức thấp nhất với $h = 0{,}1$ và $0{,}05$, và so sánh chúng với $-(h^2/16)(2n^2 + 2n + 1)$. (c) Bước nào cho mức 3 với sai số dưới $5 \times 10^{-7}$, không dùng bước Richardson?
+:::
+
+::: exercise exr:bvp-quartic-scale {level=2 kind=derivation}
+(a) Đặt $x = s u$ trong $-\psi'' + \lambda x^4\psi = \varepsilon\psi$, với $s = \lambda^{-1/6}$. Chứng tỏ rằng các mức là $\lambda^{1/3}\varepsilon_n$, trong đó $\varepsilon_n$ là các mức ứng với $\lambda = 1$. (b) Một electron với khối lượng tự do của nó, $\hbar^2/2m = 0{,}0381$ eV nm$^2$, chuyển động trong $V = a x^4$ với $a = 1$ eV/nm$^4$. Tìm hai mức thấp nhất của nó, tính bằng eV, từ các mức của `Example_quartic`. (c) Với $n$ lớn, @eq:bvp-quartic-wkb làm các mức tăng như $(n + \tfrac12)^{4/3}$. So sánh $\varepsilon_3/\varepsilon_2$ với $(3{,}5/2{,}5)^{4/3}$.
+:::
+
+::: exercise exr:bvp-spurious-airy {level=3 kind=computation}
+Trong `Example_spurious`, hai trạng thái thấp nhất nằm trong góc giữa đầu lưới ở $z_0 = -10$ nm, nơi $\psi = 0$, và thế $V = Fz$ tăng lên từ đó, với $F = 0{,}12$ eV/nm. Góc ấy là một giếng tam giác, có các mức $E_n = Fz_0 + a_n (cF^2)^{1/3}$, với các không điểm $a_1 = 2{,}33811$ và $a_2 = 4{,}08795$ của hàm Airy và $c = 0{,}2117$ eV nm$^2$. (a) Tính cả hai mức và so sánh chúng với $-0{,}8610$ và $-0{,}6073$ eV. (b) Dời đầu lưới tới $-15$ nm, giữ bước 0,005 nm, và tìm bốn giá trị riêng thấp nhất cùng các $\langle z \rangle$ của chúng. Công thức dự đoán được những giá trị nào? (c) Vì sao công thức đúng tốt như vậy, dù giếng vuông chỉ cách đầu lưới 8,5 nm?
+:::
+
+## Dầm và thước
+
+::: exercise exr:bvp-beam-roots {level=2 kind=derivation}
+(a) Kiểm tra rằng $(\cosh bx - \cos bx)/2b^2$ và $(\sinh bx - \sin bx)/2b^3$ là nghiệm của @eq:bvp-beam với các giá trị đầu của `BeamEnd`, và suy ra @eq:bvp-beam-exact từ các đạo hàm bậc hai và bậc ba của chúng tại $x = 1$. (b) Với $b$ lớn, $\cos b = -1/\cosh b \approx -2e^{-b}$. Đặt $b = (k - \tfrac12)\pi + \epsilon$ và chứng tỏ rằng $\epsilon \approx 2(-1)^{k+1}e^{-(k - 1/2)\pi}$. (c) Tính $\epsilon$ với $k = 3$ và 4 và so sánh với các nghiệm của `Example_beam`.
+:::
+
+::: exercise exr:bvp-tuning-fork {level=1 kind=context}
+Mỗi nhánh của một âm thoa dao động như một dầm bị kẹp ở chuôi. (a) Một âm thoa thép có các nhánh dày 5,0 mm theo phương chuyển động, với $E = 200$ GPa và $\rho = 7850$ kg/m$^3$. Các nhánh phải dài bao nhiêu để cho 440 Hz? (b) Khi gõ mạnh, âm thoa phát ra một tiếng "keng" cao và ngắn trước âm thuần. Bạn chờ đợi nó ở tần số nào? (c) Vì sao một âm thoa cho nốt thấp hơn có các nhánh dài hơn, và dài hơn bao nhiêu với 220 Hz?
+:::
+
+::: exercise exr:bvp-ruler-origin {level=2 kind=computation}
+Lấy các số đọc mô phỏng của `Example_rulerLab`. (a) Khớp $1/\sqrt f = L/\sqrt K$, một đường thẳng qua gốc tọa độ, bằng bình phương tối thiểu, và tìm $K$. In ra các phần dư của phép khớp này theo phần trăm với mỗi chiều dài. Chúng cho thấy dạng nào? (b) Dự đoán âm ở $L = 20$ cm từ phép khớp này và từ phép khớp có $\delta$. (c) Một độ lệch kẹp 0,44 cm làm âm ở 20 cm thấp đi bao nhiêu phần trăm? Vì sao ở đó nó ít quan trọng hơn ở 5 cm?
 :::

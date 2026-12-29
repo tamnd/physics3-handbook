@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-09-beam.py in Vietnamese.
+'(a)~the determinant of the two shots': '(a)~định thức của hai phát bắn'
+'mode 1': 'mode 1'
+'mode 2': 'mode 2'
+'mode 3': 'mode 3'
+'(b)~the first three modes': '(b)~ba mode đầu tiên'
+'Two plots side by side. Left, D over cosh b, from -0.6 to 1, against b from 0 to 12. The curve starts at 1, falls through zero near b = 1.9, and then swings like a cosine of amplitude one half about zero, crossing near 4.7, 7.9 and 11.0. Four dots mark the crossings. Right, the deflection y from -1 to 1 against x from 0 to 1. Three curves start flat at the clamp at x = 0 and end at 1 at the free end. The first rises smoothly. The second dips below zero near the middle and crosses once. The third crosses twice.': 'Hai đồ thị đặt cạnh nhau. Bên trái, D chia cho cosh b, từ -0,6 đến 1, theo b từ 0 đến 12. Đường cong bắt đầu ở 1, đi qua không gần b = 1,9, rồi dao động như một hàm cosin biên độ một nửa quanh không, cắt trục gần 4,7, 7,9 và 11,0. Bốn chấm đánh dấu các giao điểm. Bên phải, độ võng y từ -1 đến 1 theo x từ 0 đến 1. Ba đường cong bắt đầu nằm ngang ở chỗ kẹp tại x = 0 và kết thúc ở 1 tại đầu tự do. Đường thứ nhất đi lên đều. Đường thứ hai lõm xuống dưới không gần chính giữa và cắt trục một lần. Đường thứ ba cắt trục hai lần.'

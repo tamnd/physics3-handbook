@@ -16,6 +16,13 @@ title: Summary
 - The pivots @eq:bvp-pivots of $\mathsf{A} - x\mathsf{I}$, eliminated without swaps, have as many negative ones as there are eigenvalues below $x$, by Sylvester's law of inertia. A count costs about $4N$ operations, and bisection from Gershgorin's bracket finds any eigenvalue in about 60 counts. Inverse iteration then gives its eigenvector, and eigenvector $k$ changes sign $k$ times.
 - On 3999 points from $-10$ to 10 nm the model well without the field has levels at $-0.3896$ and $-0.1048$ eV, 0.2 and 0.7 meV above the matching condition of Chapter 3. The jumps of $V$ at the walls make the error fall only as $h$.
 - In the field of 1.2 MV/cm the lower level falls by 16.8 meV to $-0.4063$ eV and the upper rises to $-0.0954$ eV. The next eigenvalue, 0.0250 eV, is a standing wave between the ends of the grid and moves with them. The bound levels die off over 1.5 nm at most and do not.
+- On a grid with a point on each wall of the square well, $V = 0$ on the wall point makes the well look narrower by about $h$, and the error falls as $h$. The mean of the two sides, $-v_0/2$, makes it fall as $h^2$, 290 times smaller at $h = 0.0125$ nm.
+- To first order the grid error of a level is $-(h^2/12)\int\psi''^2\,\mathrm{d}x$, @eq:bvp-level-error. For the harmonic well it is $-(h^2/16)(2n^2 + 2n + 1)$. Richardson's step from grids of 119 and 239 points gives the ground level to $10^{-7}$.
+- The quartic well $x^4$ has no formula. The grid with Richardson's step gives 1.0603621, 3.7996730, 7.4556979 and 11.644746. The rule of Bohr and Sommerfeld, @eq:bvp-quartic-wkb, is 18 percent low for the ground level and 0.3 percent low for level 3, so it checks the high levels and the grid the low ones.
+- A beam clamped at one end obeys $y'''' = \beta^4y$, @eq:bvp-beam, with two conditions at each end. Two shots from the clamp give the determinant @eq:bvp-beam-det, whose zeros are the modes, $b = 1.8751$, 4.6941, 7.8548 and 10.9955. They agree with the roots of $\cos b\cosh b = -1$ to $10^{-10}$ for the first and $8 \times 10^{-7}$ for the fourth.
+- The tone @eq:bvp-beam-f goes as $t/L^2$: twice the length sounds two octaves lower. The second mode lies 6.267 times above the first. A steel ruler 1 mm thick with 20 cm free sounds at 19.9 Hz.
+- In the lab a clamp on a table edge acts as if it added a length $\delta$ to the ruler. A straight-line fit of $1/\sqrt f$ against $L$, @eq:bvp-ruler-line, to simulated tones at eight lengths gives $K = 7820 \pm 126$ Hz cm$^2$ and $\delta = 0.44 \pm 0.07$ cm. Forcing $\delta = 0$ gives a $K$ 9 percent low, with misses that trend from one end to the other.
+- The lowest eigenvalue belongs to the problem as given, walls of the grid included. A field laid over the whole grid makes states held against the end of the grid, which move with the end. A finer grid makes the levels more accurate, but not more numerous. Growing shots harm only when the growth reaches about $10^{16}$.
 
 ## Symbols
 
@@ -23,7 +30,7 @@ title: Summary
 | --- | --- | --- |
 | $\psi$ | the wave function | @sec:bvp-shooting |
 | $V$ | the potential energy of the electron | @sec:bvp-shooting |
-| $E$ | the energy of a level | @sec:bvp-shooting |
+| $E$ | the energy of a level; in @sec:bvp-beam, Young's modulus | @sec:bvp-shooting |
 | $y$ | the height of the cable | @sec:bvp-shooting |
 | $T_\mathrm{H}$ | the horizontal part of the tension of the cable | @sec:bvp-shooting |
 | $w$ | the weight of the cable per metre | @sec:bvp-shooting |
@@ -34,7 +41,7 @@ title: Summary
 | $\varepsilon$ | the energy in the units of the box or of the harmonic well | @sec:bvp-shooting |
 | $\theta$ | the temperature of the pin above the air | @sec:bvp-differences |
 | $\alpha$ | the heat transfer coefficient from the pin to the air | @sec:bvp-differences |
-| $\mu$ | the inverse length over which the temperature of a long pin falls by $e$ | @sec:bvp-differences |
+| $\mu$ | the inverse length over which the temperature of a long pin falls by $e$; in @sec:bvp-beam, the mass of the beam per length | @sec:bvp-differences |
 | $h$ | the step of the grid | @sec:bvp-differences |
 | $q$ | the small part $\mu^2h^2$ of the diagonal; $q_i$ in @sec:bvp-eigen are pivots | @sec:bvp-differences |
 | $\lambda$ | an eigenvalue of $-\mathrm{d}^2/\mathrm{d}x^2$ or of its matrix | @sec:bvp-eigen |
@@ -42,3 +49,15 @@ title: Summary
 | $d_i$ | the diagonal entries of a tridiagonal matrix | @sec:bvp-eigen |
 | $e_i$ | the off-diagonal entries of a tridiagonal matrix, $e_i$ joining rows $i$ and $i + 1$ | @sec:bvp-eigen |
 | $c$ | $\hbar^2/2m$, in eV nm$^2$ | @sec:bvp-eigen |
+| $v_0$ | the depth of the square well | @sec:bvp-wells |
+| $\varepsilon_n$ | level $n$ of the harmonic or the quartic well, in its own units | @sec:bvp-wells |
+| $u$ | the sideways motion of the beam | @sec:bvp-beam |
+| $I$ | the second moment of the cross-section of the beam | @sec:bvp-beam |
+| $\rho$ | the density of the beam | @sec:bvp-beam |
+| $t$ | the thickness of the beam; also the time | @sec:bvp-beam |
+| $\beta$ | the wavenumber of a mode of the beam, @eq:bvp-beam | @sec:bvp-beam |
+| $b$ | $\beta L$, the root of @eq:bvp-beam-det that sets the frequency of a mode | @sec:bvp-beam |
+| $D$ | the determinant of the two shots, @eq:bvp-beam-det | @sec:bvp-beam |
+| $f$ | the frequency of a tone | @sec:bvp-beam |
+| $K$ | $fL^2$ for the first tone, a constant of the ruler | @sec:bvp-beam |
+| $\delta$ | the clamp offset, the extra length the clamp adds | @sec:bvp-ruler-lab |
