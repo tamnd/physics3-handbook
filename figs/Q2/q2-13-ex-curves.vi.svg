@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.21pt" height="174.33pt" viewBox="0 0 320.21 174.33">
 <!-- figure q2-13-ex-curves from figs/Q2/q2-13-ex-curves.py, function curves; fig:tdp-ex-curves -->
-<metadata id="m3-figure">{"name": "q2-13-ex-curves", "source": "figs/Q2/q2-13-ex-curves.py", "function": "curves", "labels": ["fig:tdp-ex-curves"], "sha256": "a4bfeebcd95bc099aab35ee421d6d2f5fcc595385ff6326071668b3b227f3732", "sidecar": "98efc7fa51f92cb04f51c3fcdcfefdf20d40238106adaac2f16ed495eb9c20a2", "alt": "Three curves of the probability of state 2 against the time from 0 to 10 microseconds. The black curve A rises to 1 at 4 and falls to 0 at 8. The dashed curve B swings between 0 and 0.5 and has its first maximum at 2.8. The red curve C swings between 0 and 0.2, with the first maximum at 1.8."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-ex-curves", "source": "figs/Q2/q2-13-ex-curves.py", "function": "curves", "labels": ["fig:tdp-ex-curves"], "sha256": "a4bfeebcd95bc099aab35ee421d6d2f5fcc595385ff6326071668b3b227f3732", "sidecar": "cbc4e73f7c7d9cd26e6125753c3ebe651ad0d9c8d177fae39ca69bd7d0753031", "alt": "Three curves of the probability of state 2 against the time from 0 to 10 microseconds. The black curve A rises to 1 at 4 and falls to 0 at 8. The dashed curve B swings between 0 and 0.5 and has its first maximum at 2.8. The red curve C swings between 0 and 0.2, with the first maximum at 1.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

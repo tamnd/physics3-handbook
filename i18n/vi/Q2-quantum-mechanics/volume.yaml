@@ -1,5 +1,5 @@
 source: content/Q2-quantum-mechanics/volume.yaml
-source_hash: "37d6a605"
+source_hash: "e11a0c5d"
 translator: agent
 reviewed_by: ""
 code: Q2
@@ -9,7 +9,7 @@ description: >-
 slug: quantum-mechanics
 level: undergraduate
 year: 2
-budget: 684
+budget: 694
 prerequisites: [Q1]
 math3: [A2]
 units: SI
