@@ -1,0 +1,91 @@
+# E2, chapter 5, fig:opa-integrator-wave. The integrator of ex:opa-slope, R = 10 kohm, C = 100 nF and R_p = 1 Mohm, on
+# one supply of 5.0 V with V_ref = 2.5 V, fed a square wave of +-va about V_ref at the frequency f, as panel (a) of
+# figs/E2/e2-05-integrator-wave.py. Each half period is an arc of an exponential with R_p C = 0.10 s; the size from
+# peak to peak is 2 (R_p/R) va tanh(1/(4 f R_p C)), and an offset V_OS moves the middle by V_OS (1 + R_p/R). The
+# output stops 25 mV from either supply. The start values, 0.20 V at 100 Hz with no offset, give the triangle of the
+# text: 200 V/s and 1.0 V from peak to peak, from 2.0 V to 3.0 V.
+inputs:
+  - key: va
+    label:
+      en: "Size of the square wave in, <var>v</var><sub>a</sub> (V)"
+      vi: "Biên độ của sóng vuông ở đầu vào, <var>v</var><sub>a</sub> (V)"
+    min: 0.01
+    max: 1
+    step: 0.01
+    start: 0.2
+  - key: f
+    label:
+      en: "Frequency, <var>f</var> (Hz)"
+      vi: "Tần số, <var>f</var> (Hz)"
+    min: 2
+    max: 400
+    step: 1
+    start: 100
+  - key: vos
+    label:
+      en: "Input offset voltage, <var>V</var><sub>OS</sub> (mV): at most ±4.5 for the MCP6002"
+      vi: "Điện áp lệch đầu vào, <var>V</var><sub>OS</sub> (mV): nhiều nhất ±4,5 với MCP6002"
+    min: -4.5
+    max: 4.5
+    step: 0.1
+    start: 0
+readout:
+  - key: slope
+    label:
+      en: "Slope of the output at its middle"
+      vi: "Độ dốc của đầu ra ở giữa"
+    unit: "V/s"
+    digits: 0
+  - key: pp
+    label:
+      en: "Output from peak to peak"
+      vi: "Đầu ra từ đỉnh tới đỉnh"
+    unit: "V"
+    digits: 3
+  - key: pct
+    label:
+      en: "As a share of the ideal triangle"
+      vi: "So với tam giác lí tưởng"
+    unit: "%"
+    digits: 1
+  - key: mid
+    label:
+      en: "Middle of the output"
+      vi: "Mức giữa của đầu ra"
+    unit: "V"
+    digits: 3
+say:
+  good:
+    en: "The output ramps at {slope} V/s and swings {pp} V about {mid} V, {pct} % of the ideal triangle: the circuit integrates."
+    vi: "Đầu ra dốc {slope} V/s và dao động {pp} V quanh {mid} V, bằng {pct} % tam giác lí tưởng: mạch đang tích phân."
+  leak:
+    en: "The swing is {pp} V, only {pct} % of the ideal triangle. At this low frequency the current leaks through the resistor across the capacitor, and the ramps bend."
+    vi: "Đầu ra dao động {pp} V từ đỉnh tới đỉnh, chỉ bằng {pct} % tam giác lí tưởng. Ở tần số thấp như vậy, dòng điện rò qua điện trở mắc song song với tụ điện và các đoạn dốc bị cong."
+  clip:
+    en: "The triangle would run past a supply. The output stops 25 mV from it, so the shape is lost: lower the input or raise the frequency."
+    vi: "Tam giác sẽ vượt quá một trong hai nguồn. Đầu ra dừng cách nguồn 25 mV nên mất dạng: hãy giảm đầu vào hoặc tăng tần số."
+checks:
+  # the triangle of ex:opa-slope: 200 V/s, 1.0 V from 2.0 V to 3.0 V
+  - in: {}
+    out: {slope: 200, pp: 0.9997917187368275, pct: 99.97917187368274, mid: 2.5, say: good}
+  # the worst offset: the middle moves by 0.4545 V, the triangle runs from 2.45 V to 3.45 V
+  - in: {vos: 4.5}
+    out: {slope: 200, pp: 0.9997917187368275, pct: 99.97917187368274, mid: 2.9545, say: good}
+  # the other sign
+  - in: {vos: -4.5}
+    out: {slope: 200, pp: 0.9997917187368275, pct: 99.97917187368274, mid: 2.0455, say: good}
+  # 400 Hz: 0.25 V
+  - in: {f: 400}
+    out: {slope: 200, pp: 0.24999674484252843, pct: 99.99869793701137, mid: 2.5, say: good}
+  # a slow wave with a small input: the ramps bend through R_p
+  - in: {va: 0.02, f: 3}
+    out: {slope: 20, pp: 2.729047160952679, pct: 81.87141482858038, mid: 2.5, say: leak}
+  # 20 Hz: 5.0 V would pass the supplies
+  - in: {f: 20}
+    out: {slope: 200, pp: 4.949999999999999, pct: 98.99999999999997, mid: 2.5, say: clip}
+  # the left ends
+  - in: {va: 0.01, f: 2, vos: -4.5}
+    out: {slope: 10, pp: 1.6965672799150255, pct: 67.86269119660102, mid: 2.0455, say: leak}
+  # the right ends
+  - in: {va: 1, f: 400, vos: 4.5}
+    out: {slope: 1000, pp: 1.249983724212643, pct: 99.99869793701144, mid: 2.9545, say: good}

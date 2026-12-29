@@ -11,6 +11,8 @@ title: Summary
 - Angular acceleration. The angular acceleration is the change of the angular velocity divided by the time, $\alpha = \Delta\omega/\Delta t$, in rad/s² (@sec:rot-angular-acceleration, @eq:rot-alpha). When $\alpha$ and $\omega$ have the same sign, the body turns faster. When their signs differ, it slows down.
 - Constant angular acceleration. The four equations of @tbl:rot-twins hold only when $\alpha$ is constant: $\omega = \omega_0 + \alpha t$, $\Delta\theta = \frac{1}{2}(\omega_0 + \omega)t$, $\Delta\theta = \omega_0 t + \frac{1}{2}\alpha t^2$ and $\omega^2 = \omega_0^2 + 2\alpha\Delta\theta$ (@eq:rot-omega-t, @eq:rot-theta-mean, @eq:rot-theta-t, @eq:rot-omega2). They are the equations of motion along a line, with $\theta$, $\omega$ and $\alpha$ in place of $x$, $v$ and $a$. Choose the equation that leaves out the quantity you neither know nor need.
 - The tangential acceleration. A point at the distance $r$ from the axis speeds up along its circle with the tangential acceleration $a_t = \alpha r$ (@eq:rot-tangential). A fan at 1200 rpm that stops steadily in \qty{8.0}{s} has $\alpha = -\qty{15.7}{rad/s^2}$, and it turns 80 times as it stops.
+- The lab. A phone face up on a turntable reads $\omega_z$, its angular velocity about the axis out of the screen (@sec:rot-gyroscope-lab). On Android phones, a counterclockwise turn seen from above reads positive. A turntable that slows by itself gives a straight line of $\omega_z$ against time, and the slope of the line is $\alpha$. In simulated readings, a lazy Susan let go at \qty{4.20}{rad/s} slowed at \qty{-0.200}{rad/s^2} and stopped after \qty{21.0}{s}. The area under the line gave 7.02 turns, and the count gave 7.
+- Misconceptions. The points of a turning body share one angular velocity, but each point has its own speed. A radian is a ratio, the same on every circle. The angular velocity, in rad/s, belongs to the whole body, and the speed, in m/s, to one point. A point of a body that turns at a steady rate still accelerates, toward the centre (@sec:rot-misconceptions).
 
 ## Symbols
 
@@ -26,3 +28,4 @@ title: Summary
 | $\alpha$ | the angular acceleration, in rad/s² | @sec:rot-angular-acceleration |
 | $t$ | the time from the start, in s | @sec:rot-angular-acceleration |
 | $a_t$ | the tangential acceleration of a point, in m/s² | @sec:rot-angular-acceleration |
+| $\omega_z$ | the reading of the gyroscope of a phone: its angular velocity about its own $z$ axis, out of the screen, in rad/s | @sec:rot-gyroscope-lab |

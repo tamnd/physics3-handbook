@@ -7201,3 +7201,36 @@ entries:
     vi: bộ khuếch đại hiệu
     home: E2
     source: university textbooks
+  - en: primary source
+    vi: tư liệu gốc
+    home: F7
+    source: GDPT 2018
+    note: the term of the history textbooks, Lịch sử 6
+  - en: secondary source
+    vi: tư liệu phái sinh
+    home: F7
+    source: common use
+    note: a later account built from primary sources; also tư liệu thứ cấp
+  - en: critical edition
+    vi: ấn bản phê bình
+    home: F7
+    source: common use
+    note: an edition that compares the manuscripts and records their readings
+  - en: ecliptic longitude
+    vi: hoàng kinh
+    home: F7
+    source: university textbooks
+    note: the angle along the ecliptic, east from the vernal equinox
+  - en: star catalogue
+    vi: danh mục sao
+    home: F7
+    source: common use
+  - en: catalogue epoch
+    vi: kỉ nguyên của danh mục
+    home: F7
+    source: common use
+    note: the date for which the positions of a catalogue hold
+  - en: dating by precession
+    vi: định niên đại bằng tuế sai
+    home: F7
+    source: common use
