@@ -1,0 +1,11 @@
+key: sylvester1852
+type: article
+authors: [J. J. Sylvester]
+title: A demonstration of the theorem that every homogeneous quadratic polynomial is reducible by real orthogonal substitutions to the form of a sum of positive and negative squares
+journal: The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science
+volume: 4
+number: 23
+pages: 138-142
+year: 1852
+open: false
+note: Proves that every way of writing a real quadratic form as a sum of squares has the same number of positive and of negative squares, the law of inertia. F5 Chapter 9 counts eigenvalues with it.

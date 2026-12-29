@@ -1,0 +1,12 @@
+key: takeuchi1998
+type: article
+authors: [Tetsuya Takeuchi, Christian Wetzel, Shigeo Yamaguchi, Hiromitsu Sakai, Hiroshi Amano, Isamu Akasaki, Yawara Kaneko, Shigeru Nakagawa, Yoshifumi Yamaoka, Norihide Yamada]
+title: Determination of piezoelectric fields in strained GaInN quantum wells using the quantum-confined Stark effect
+journal: Applied Physics Letters
+volume: 73
+number: 12
+pages: 1691-1693
+year: 1998
+doi: 10.1063/1.122247
+open: false
+note: Measures the piezoelectric field across strained quantum wells of GaInN in GaN from the shift of their light, and finds about 1.2 MV/cm for Ga0.84In0.16N. F5 Chapter 9 tilts its model well by this field.
