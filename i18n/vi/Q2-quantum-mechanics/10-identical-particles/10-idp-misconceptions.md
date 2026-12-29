@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/10-identical-particles/10-idp-misconceptions.md
-source_hash: "26923cd3"
+source_hash: "8ebf3662"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,6 @@ Chúng dùng chung hàm của vị trí, nhưng spin của chúng ngược nhau,
 Chúng được phép, chứ không bắt buộc. Trong một chất khí ấm, các nguyên tử heli 4 trải ra trên một số trạng thái khổng lồ, cũng như các nguyên tử heli 3. Người ta thấy các boson ở cùng một trạng thái thường xuyên hơn mức ngẫu nhiên (@sec:idp-two-signs). Chúng chỉ tụ hết về trạng thái thấp nhất khi đủ lạnh.
 :::
 
-::: misconception mis:idp-here-there (Trong trạng thái phản đối xứng, một electron ở đây và electron kia ở đó)
+::: misconception mis:idp-here-there (Ở trạng thái phản đối xứng, một electron ở đây, một ở đằng kia)
 Trạng thái $\psi_-$ không nói electron nào ở $a$ và electron nào ở $b$. Nó thậm chí không cố định hai trạng thái ấy: bạn có thể dựng cùng một hàm từ hai trạng thái khác (@exr:idp-other-states). Nó cũng không giữ hai electron ở hai nửa khác nhau của hộp. Ở các trạng thái 1 và 2, chúng ở chung một nửa trong 14 trên 100 trường hợp (@sec:idp-two-signs).
 :::
