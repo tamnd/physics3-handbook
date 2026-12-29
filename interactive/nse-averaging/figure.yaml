@@ -1,0 +1,72 @@
+# E2, chapter 7, fig:nse-welch. The spectral density of a white noise of 4 k_B T R for 10 kohm at 20 degrees,
+# 1.62e-16 V^2/Hz, from the generator of figs/E2/_e2_07.lcg_gauss, found by Welch's method as figs/E2/_e2_07.welch
+# with M segments of n samples at 48 000 samples each second. The reader sets M and n (as a power of two); the
+# readout gives the width of the bins, the length of the record and the scatter 1/sqrt(M) of the mean, and the
+# drawing writes the scatter of this record. The still figs/E2/e2-07-welch.py uses segments of 4800 samples; the
+# moving figure uses 256 to 1024, so that it stays quick. The start, 20 segments of 512 samples, scatters by about
+# 22 %, as panel (b) of the still.
+inputs:
+  - key: m
+    label:
+      en: "Number of segments, <var>M</var>"
+      vi: "Số đoạn, <var>M</var>"
+    min: 1
+    max: 256
+    step: 1
+    start: 20
+  - key: p
+    label:
+      en: "Samples in each segment, as a power of two (8 is 256, 10 is 1024)"
+      vi: "Số mẫu trong mỗi đoạn, theo lũy thừa của hai (8 là 256, 10 là 1024)"
+    min: 8
+    max: 10
+    step: 1
+    start: 9
+readout:
+  - key: bin
+    label:
+      en: "Width of each bin"
+      vi: "Độ rộng mỗi khoảng tần số"
+    unit: "Hz"
+    digits: 2
+  - key: rec
+    label:
+      en: "Length of the record"
+      vi: "Độ dài bản ghi"
+    unit: "s"
+    digits: 3
+  - key: sc
+    label:
+      en: "Scatter of the mean, 1/√<var>M</var>"
+      vi: "Độ tản của giá trị trung bình, 1/√<var>M</var>"
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "One segment: each bin scatters by about its own size. A longer segment gives narrower bins, {bin} Hz wide, but not steadier ones."
+    vi: "Một đoạn: mỗi khoảng tần số tản mát cỡ chính độ lớn của nó. Đoạn dài hơn cho khoảng tần số hẹp hơn, rộng {bin} Hz, nhưng không ổn định hơn."
+  some:
+    en: "The mean of {m} segments, a record of {rec} s: the bins scatter by about {sc} %. Four times as many segments halve the scatter."
+    vi: "Trung bình của {m} đoạn, một bản ghi dài {rec} s: các khoảng tần số tản mát cỡ {sc} %. Gấp bốn lần số đoạn thì độ tản mát giảm một nửa."
+  many:
+    en: "The mean of {m} segments lies close to the true density, within about {sc} %. A longer record buys a steadier spectrum."
+    vi: "Trung bình của {m} đoạn nằm sát mật độ thật, lệch cỡ {sc} %. Bản ghi dài hơn cho phổ ổn định hơn."
+checks:
+  # the start: 20 segments of 512 samples, as panel (b) of the still
+  - in: {}
+    out: {bin: 93.75, rec: 0.21333333333333335, sc: 22.360679774997894, say: some}
+  # one segment, as panel (a)
+  - in: {m: 1}
+    out: {bin: 93.75, rec: 0.010666666666666666, sc: 100, say: one}
+  # longer segments: narrower bins, the same scatter
+  - in: {p: 10}
+    out: {bin: 46.875, rec: 0.4266666666666667, sc: 22.360679774997894, say: some}
+  # 100 segments: 10 %
+  - in: {m: 100}
+    out: {bin: 93.75, rec: 1.0666666666666667, sc: 10, say: many}
+  # the most: 256 segments of 1024 samples
+  - in: {m: 256, p: 10}
+    out: {bin: 46.875, rec: 5.461333333333333, sc: 6.25, say: many}
+  # few short segments
+  - in: {m: 5, p: 8}
+    out: {bin: 187.5, rec: 0.02666666666666667, sc: 44.72135954999579, say: some}

@@ -14,7 +14,7 @@ In 1879 Lord Rayleigh asked how fine a detail a spectroscope can show [@rayleigh
 
 ## Where it goes
 
-The grating is the heart of most spectrometers, from a phone in a box to the spectrographs of large telescopes. The volumes on atoms and stars read such spectra to find what a source of light is made of and how fast it moves. Chapter 13 explains why a prism spreads the colours in a different way, through the index of its glass. The rule $\mathcal{R} = mN$ has a twin in every instrument that adds many delayed copies of a wave. It appears again in the etalon of Chapter 9 and in the crystals that diffract X-rays.
+The grating is the heart of most spectrometers, from a phone in a box to the spectrographs of large telescopes. The volumes on atoms and stars read such spectra to find what a source of light is made of and how fast it moves. Chapter 13 explains why a prism spreads the colours in a different way, through the index of its glass (@sec:lim-dispersion). The rule $\mathcal{R} = mN$ has a twin in every instrument that adds many delayed copies of a wave. It appears again in the etalon of Chapter 9 and in the crystals that diffract X-rays.
 
 ## Data
 

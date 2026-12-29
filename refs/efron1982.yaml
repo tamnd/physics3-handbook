@@ -1,0 +1,12 @@
+key: efron1982
+type: book
+authors: [Bradley Efron]
+title: The Jackknife, the Bootstrap and Other Resampling Plans
+publisher: Society for Industrial and Applied Mathematics
+address: Philadelphia
+series: CBMS-NSF Regional Conference Series in Applied Mathematics 38
+year: 1982
+isbn: 978-0-89871-179-0
+doi: 10.1137/1.9781611970319
+open: false
+note: Lectures that set the jackknife and the bootstrap side by side. They tell how Tukey named the jackknife and used it for a standard error, show that the jackknife error is the bootstrap error of the linear part of a statistic, and show that the jackknife error of a median does not settle on the true error. F6 Chapter 6 uses it in sec:mce-jackknife and sec:mce-failures.

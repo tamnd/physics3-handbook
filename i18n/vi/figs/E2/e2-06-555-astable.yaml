@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-06-555-astable.py in Vietnamese.
+'Two graphs against time from 0 to 2.6 milliseconds, both with a voltage axis from 0 to 9 volts. In the first, the voltage on the capacitor rises along a curve that bends over from 3 to 6 volts in 0.541 milliseconds, then falls along a curve from 6 back to 3 volts in 0.471 milliseconds, and repeats; dashed lines mark 3 and 6 volts. In the second, the output is a square wave, high at about 7.3 volts for 0.541 milliseconds and low near 0 for 0.471 milliseconds.': 'Hai đồ thị theo thời gian từ 0 tới 2,6 mili giây, cả hai có trục hiệu điện thế từ 0 tới 9 vôn. Trong đồ thị thứ nhất, hiệu điện thế trên tụ điện tăng theo một đường cong uốn dần từ 3 tới 6 vôn trong 0,541 mili giây, rồi giảm theo một đường cong từ 6 về 3 vôn trong 0,471 mili giây, và cứ thế lặp lại; các đường nét đứt đánh dấu 3 và 6 vôn. Trong đồ thị thứ hai, đầu ra là một sóng vuông, ở mức cao khoảng 7,3 vôn trong 0,541 mili giây và ở mức thấp gần 0 trong 0,471 mili giây.'
+'(a)~the capacitor': '(a)~tụ điện'
+'$v_\mathrm{out}\;(\mathrm{V})$': '$v_\mathrm{out}\;(\mathrm{V})$'
+'(b)~the output': '(b)~đầu ra'

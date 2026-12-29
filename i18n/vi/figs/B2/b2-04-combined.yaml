@@ -1,0 +1,13 @@
+# The labels of figs/B2/b2-04-combined.py in Vietnamese.
+'gas, 802': 'khí, 802'
+'gas turbine': 'tuabin khí'
+'exhaust, 473': 'khí thải, 473'
+'boiler': 'lò hơi'
+'steam, 399': 'hơi, 399'
+'steam turbine': 'tuabin hơi'
+'work, 329': 'công, 329'
+'work, 156': 'công, 156'
+'condenser, 243': 'bình ngưng, 243'
+'stack, 74': 'ống khói, 74'
+? 'A Sankey diagram drawn to scale, in megawatts. A broad band from the left, gas, 802, runs into a black bar, the gas turbine. From it a coloured band of 329 goes to the right to an arrow, work, 329, and a band of 473, exhaust, runs down into a second bar, the boiler. From the boiler a band of 399, steam, runs to a third bar, the steam turbine, and a thin grey band of 74 runs to an arrow at the bottom right, stack, 74. From the steam turbine a coloured band goes to an arrow, work, 156, and a grey band to an arrow, condenser, 243.'
+: 'Một giản đồ Sankey vẽ đúng tỉ lệ, tính bằng megaoát. Một dải rộng từ bên trái, khí, 802, chạy vào một thanh đen, tuabin khí. Từ đó một dải màu 329 đi sang phải tới một mũi tên, công, 329, và một dải 473, khí thải, chạy xuống một thanh thứ hai, lò hơi. Từ lò hơi một dải 399, hơi, chạy tới một thanh thứ ba, tuabin hơi, và một dải xám mảnh 74 chạy tới một mũi tên ở góc dưới bên phải, ống khói, 74. Từ tuabin hơi một dải màu đi tới một mũi tên, công, 156, và một dải xám tới một mũi tên, bình ngưng, 243.'

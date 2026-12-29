@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-13-wrong-way.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'(a)~$\Omega = 0.04\,\omega_0$': '(a)~$\Omega = 0{,}04\,\omega_0$'
+'(b)~$\Omega = 0.3\,\omega_0$': '(b)~$\Omega = 0{,}3\,\omega_0$'
+'Two graphs of the probability of state 2 against the time in periods of the push. Picture a, the weak push, from 0 to 30 periods: a red curve goes from 0 to 1 at 12.5 and back to 0 at 25. The black curve lies on it with tiny ripples. Picture b, the strong push, from 0 to 5 periods: the red curve has its tops at 1.7 and 5. The black curve goes the same way with large steps, two in each period.': 'Hai đồ thị của xác suất của trạng thái 2 theo thời gian, tính bằng chu kì của cú đẩy. Hình a, cú đẩy yếu, từ 0 đến 30 chu kì: một đường đỏ đi từ 0 lên 1 tại 12,5 rồi trở về 0 tại 25. Đường đen nằm trùng lên nó, với những gợn rất nhỏ. Hình b, cú đẩy mạnh, từ 0 đến 5 chu kì: đường đỏ có đỉnh tại 1,7 và 5. Đường đen đi theo cùng lối ấy với những bậc lớn, mỗi chu kì hai bậc.'

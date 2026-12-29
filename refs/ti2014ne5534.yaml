@@ -1,0 +1,12 @@
+key: ti2014ne5534
+type: report
+authors: [Texas Instruments]
+last_names: [Texas Instruments]
+title: "NE5534x, SA5534x low-noise operational amplifiers, data sheet"
+publisher: Texas Instruments
+year: 2014
+number: SLOS070D
+url: "https://www.ti.com/lit/ds/symlink/ne5534.pdf"
+accessed: 2026-12-29
+open: true
+note: "The data sheet of the NE5534 and NE5534A, op-amps with a bipolar input stage for audio, first issued in 1979 and revised in November 2014. At 25 °C and ±15 V, typical values: a supply from ±3 V to ±20 V, an input bias current of 500 nA (1500 nA at most), a unity-gain bandwidth of 10 MHz and a supply current of 4 mA. For the NE5534A: a voltage noise of 5.5 nV/√Hz at 30 Hz and 3.5 nV/√Hz at 1 kHz, a current noise of 1.5 pA/√Hz at 30 Hz and 0.4 pA/√Hz at 1 kHz, and an average noise figure of 0.9 dB with a source of 5 kilohms over 10 Hz to 20 kHz. E2 Chapter 7 compares it with the OPA2134."

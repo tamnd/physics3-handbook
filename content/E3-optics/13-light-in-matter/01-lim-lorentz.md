@@ -73,7 +73,7 @@ Each displaced electron and its nucleus form a dipole. The nucleus stays at its 
 $$ \tilde{P} = -N_\mathrm{e}e\tilde{x} = \frac{N_\mathrm{e}e^2}{m_\mathrm{e}}\,\frac{\tilde{E}}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} . $$
 E1 wrote the polarization of a dielectric as $P = \varepsilon_0\chi E$ (@eq:cap-chi). Compare the two, and the susceptibility of the electrons is
 $$ \chi(\omega) = \frac{\omega_\mathrm{p}^2}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} , \qquad \omega_\mathrm{p}^2 = \frac{N_\mathrm{e}e^2}{\varepsilon_0m_\mathrm{e}} . $$ {#eq:lim-chi}
-The constant $\omega_\mathrm{p}$ has the unit of an angular frequency, as you can check from the units of $N_\mathrm{e}$, $e$, $\varepsilon_0$ and $m_\mathrm{e}$. It grows with the number of electrons, and it sets how strongly the material answers the field. A later section, on metals, gives it its name, the plasma frequency.
+The constant $\omega_\mathrm{p}$ has the unit of an angular frequency, as you can check from the units of $N_\mathrm{e}$, $e$, $\varepsilon_0$ and $m_\mathrm{e}$. It grows with the number of electrons, and it sets how strongly the material answers the field. The section on metals, @sec:lim-metals, gives it its name, the plasma frequency.
 
 The susceptibility is now a function of the frequency, and in general a complex number. Its phase tells how far the polarization lags the field. @sec:lim-resonance follows the complex case near the resonance. Here take frequencies well away from it, where $\gamma\omega$ is small next to $|\omega_0^2 - \omega^2|$. Then $\chi$ is real.
 
@@ -161,7 +161,7 @@ The model fails for four reasons, and most of them point to physics beyond this 
 - The field at an atom is not the field of the wave. In a dense material the dipoles of the neighbours add a field of their own. This local field changes the relation between $N_\mathrm{e}$ and $n$, and E4, Chapter 3, "Fields in matter", derives it.
 - Electrons in atoms obey quantum mechanics. An atom absorbs at the frequencies of the jumps between its levels, and quantum theory gives each jump a weight. These weights explain why the fit needs only 0.37 of the outer electrons. The model still gives the right form of $n(\omega)$, for a reason that the volumes on quantum physics give.
 
-So the model is a good guide, and a poor table of numbers. A later section fits the formula of Sellmeier, a sum of such terms, to measured indices.
+So the model is a good guide, and a poor table of numbers. @sec:lim-dispersion fits the formula of Sellmeier, a sum of such terms, to measured indices.
 
 ::: example ex:lim-sunlight (How far sunlight moves an electron)
 Sunlight with the irradiance $I = \qty{1000}{W/m^2}$ falls on N-BK7. Take the whole irradiance at one frequency of yellow light, $\omega = \qty{3.20e15}{rad/s}$. Find the field amplitude and the swing of an electron for the resonance $\omega_0 = \qty{1.93e16}{rad/s}$ of @ex:lim-bk7-resonance.

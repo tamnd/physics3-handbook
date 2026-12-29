@@ -1,0 +1,8 @@
+# The labels of figs/F6/f6-06-opening.py in Vietnamese.
+'step 8: 45.7\% accepted': 'bước 8: chấp nhận 45,7\%'
+'$\text{step}$': '$\text{bước}$'
+'step 0.35: 96.8\% accepted': 'bước 0,35: chấp nhận 96,8\%'
+'(a)~the first 2000 steps': '(a)~2000 bước đầu'
+'$\text{mean}$': '$\text{trung bình}$'
+'(b)~the running means': '(b)~các trung bình tích lũy'
+'Two graphs. (a) Two traces of the Poisson mean, from 0 to 30, against the step from 0 to 2000. The upper one, step 8, is a dense jagged band between about 6 and 25. The lower one, step 0.35, is a slow smooth wander that drifts between about 8 and 20 over hundreds of steps. (b) The running mean of each chain, from 9 to 17, against the number of steps on a log scale from 100 to a million. A narrow band around 13 holds the first chain, which settles near 13 early. A band ten times wider holds the second, which dips to 11.3, climbs to 15.4 near step 8000 and comes back to 13 by the end.': 'Hai đồ thị. (a) Hai vết của giá trị trung bình Poisson, từ 0 đến 30, theo số bước từ 0 đến 2000. Vết trên, bước 8, là một dải răng cưa dày đặc giữa khoảng 6 và 25. Vết dưới, bước 0,35, là một đường lang thang chậm và trơn, trôi giữa khoảng 8 và 20 qua hàng trăm bước. (b) Trung bình tích lũy của mỗi chuỗi, từ 9 đến 17, theo số bước trên thang logarit từ 100 đến một triệu. Một dải hẹp quanh 13 chứa chuỗi thứ nhất, chuỗi này sớm ổn định gần 13. Một dải rộng gấp mười lần chứa chuỗi thứ hai, chuỗi này tụt xuống 11,3, leo lên 15,4 gần bước 8000 và trở về 13 ở cuối.'

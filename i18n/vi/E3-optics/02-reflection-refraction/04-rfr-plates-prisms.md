@@ -1,7 +1,7 @@
 ---
 title: Bản mặt song song, độ sâu và lăng kính
 source: content/E3-optics/02-reflection-refraction/04-rfr-plates-prisms.md
-source_hash: "f62125e8"
+source_hash: "9f064517"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Tìm góc lệch cực tiểu của lăng kính thủy tinh có $A = 60^\circ$ v
 *Kiểm tra.* Thay $\delta_\mathrm{m}$ trở lại @eq:rfr-min-deviation: $\sin(49{,}5^\circ)/\sin(30^\circ) = 0{,}760/0{,}500 = 1{,}52$.
 :::
 
-Cực tiểu có ích trong phòng thí nghiệm. Tại cực tiểu, đường cong nằm ngang, nên sai số nhỏ của góc tới không làm góc lệch thay đổi. Nhờ đó nó là cách tốt nhất để đo chiết suất. Máy quang phổ xoay lăng kính cho tới khi ảnh của khe dừng lại rồi quay ngược. Khi đó máy đọc $\delta_\mathrm{m}$ chính xác tới một phút cung. Với lăng kính của @ex:rfr-prism-60, một phút cung làm $n$ thay đổi $1{,}9 \times 10^{-4}$. Vì thế chiết suất được xác định tới khoảng hai đơn vị ở chữ số thập phân thứ tư. Newton và sau này Fraunhofer đã đo chiết suất theo cách này. Họ cũng thấy chiết suất của thủy tinh với ánh sáng lam lớn hơn một chút so với ánh sáng đỏ. Vì vậy lăng kính làm lệch ánh sáng lam nhiều hơn ánh sáng đỏ, và nó tách ánh sáng trắng thành các màu. Chương 13 giải thích vì sao, và Chương 12 so sánh lăng kính với cách tử.
+Cực tiểu có ích trong phòng thí nghiệm. Tại cực tiểu, đường cong nằm ngang, nên sai số nhỏ của góc tới không làm góc lệch thay đổi. Nhờ đó nó là cách tốt nhất để đo chiết suất. Máy quang phổ xoay lăng kính cho tới khi ảnh của khe dừng lại rồi quay ngược. Khi đó máy đọc $\delta_\mathrm{m}$ chính xác tới một phút cung. Với lăng kính của @ex:rfr-prism-60, một phút cung làm $n$ thay đổi $1{,}9 \times 10^{-4}$. Vì thế chiết suất được xác định tới khoảng hai đơn vị ở chữ số thập phân thứ tư. Newton và sau này Fraunhofer đã đo chiết suất theo cách này. Họ cũng thấy chiết suất của thủy tinh với ánh sáng lam lớn hơn một chút so với ánh sáng đỏ. Vì vậy lăng kính làm lệch ánh sáng lam nhiều hơn ánh sáng đỏ, và nó tách ánh sáng trắng thành các màu. Chương 13 giải thích vì sao (@sec:lim-dispersion), và Chương 12 so sánh lăng kính với cách tử (@mis:grt-prism).
 
 ::: check chk:rfr-plates-prisms
 1. Đồng xu nằm ở đáy cốc nước sâu \qty{12}{cm}. Nhìn thẳng từ trên xuống, nó có vẻ sâu bao nhiêu?

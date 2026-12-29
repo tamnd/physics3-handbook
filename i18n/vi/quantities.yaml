@@ -10,6 +10,26 @@
 vertical position: vị trí theo phương thẳng đứng
 average velocity: vận tốc trung bình
 
+# S15 Energy, Momentum and Rotation (the other names of S15 are the names of M1 below)
+
+mechanical energy: cơ năng
+thermal energy: nhiệt năng
+total mass: tổng khối lượng
+position of the centre of mass: vị trí của khối tâm
+distance from an axis: khoảng cách đến trục quay
+lever arm: cánh tay đòn
+angular velocity: vận tốc góc
+rotational kinetic energy: động năng quay
+buoyant force: lực đẩy Archimedes
+second angle: góc thứ hai
+drag factor: thừa số cản
+chord of a swing: dây cung của chuyển động lắc
+fraction of the length: phần của chiều dài
+moment of inertia of the two bottles: mômen quán tính của hai chai
+ratio of the angular velocities with bottles: tỉ số của các vận tốc góc khi cầm chai
+ratio of the angular velocities without bottles: tỉ số của các vận tốc góc khi không cầm chai
+volume flow rate: lưu lượng thể tích
+
 # F2 Measurement and Uncertainty (the other names of F2 are the names of M1 below)
 
 height of a fall: độ cao rơi
@@ -1549,6 +1569,12 @@ capacitance of a photodiode: điện dung của một điốt quang
 frequency of an oscillator: tần số của một mạch dao động
 gain of the amplifier of an oscillator: hệ số khuếch đại của bộ khuếch đại trong một mạch dao động
 delay once round a loop: thời gian trễ đi hết một vòng
+one-sided spectral density of a noise voltage: mật độ phổ một phía của một hiệu điện thế nhiễu
+one-sided spectral density of a noise current: mật độ phổ một phía của một dòng điện nhiễu
+bandwidth of a measurement of noise: băng thông của một phép đo nhiễu
+noise bandwidth of a filter: băng thông nhiễu của một bộ lọc
+white part of a spectral density with 1/f noise: phần trắng của một mật độ phổ có nhiễu 1/f
+corner frequency of 1/f noise: tần số gãy của nhiễu 1/f
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

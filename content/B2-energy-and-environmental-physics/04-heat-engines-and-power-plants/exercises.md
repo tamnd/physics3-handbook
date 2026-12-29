@@ -82,3 +82,53 @@ The net work of each kilogram of the ideal Brayton cycle, in units of $c_p T_1$,
 ::: exercise exr:pwp-exhaust-boiler (A boiler on the exhaust) {level=2 kind=estimation}
 The OGT5-4000F sends out $\qty{724}{kg/s}$ of exhaust at $\qty{599}{°C}$ and burns fuel at $\qty{802}{MW}$ to make $\qty{329}{MW}$ [@omterra2026ogt5]. Take the exhaust as nitrogen, with $M = \qty{28.0}{g/mol}$. The JANAF tables give its enthalpy above $\qty{298.15}{K}$ as $\qty{17.34}{kJ/mol}$ at $\qty{872}{K}$ and $\qty{2.19}{kJ/mol}$ at $\qty{373}{K}$ [@chase1998]. (a) Find the heat that a boiler takes from the exhaust if it cools the gas to $\qty{100}{°C}$. (b) A steam cycle turns one third of that heat into work, a model value. Find the work, and the efficiency of the gas turbine and the steam cycle together.
 :::
+
+## Combined cycles
+
+::: exercise exr:pwp-older-pair (An older combined cycle) {level=1 kind=computation}
+An older combined-cycle plant has a gas turbine of 39 percent and a steam cycle of 36 percent. Its boiler takes 86 percent of the heat of the exhaust. (a) Find the efficiency of the pair. (b) What share of the fuel does the pair save for each unit of electricity, against the gas turbine by itself?
+:::
+
+::: exercise exr:pwp-hl-pair (A hotter gas turbine) {level=2 kind=estimation}
+The maker gives the OGT5-9000HL by itself as $\qty{593}{MW}$ at more than 43 percent, and a plant with one of them and one steam turbine as $\qty{880}{MW}$ at more than 64 percent [@omterra2026hl]. Take 43 percent for the gas turbine. (a) Find the heat of the fuel and the heat of the exhaust. (b) Find the work of the steam turbine and the efficiency of the pair. (c) Find the product $r\,\eta_2$ and compare it with that of @ex:pwp-combined. If the boiler takes 88 percent of the exhaust, a model value, find $\eta_2$. (d) Explain the gain with the exhaust at $\qty{670}{°C}$.
+:::
+
+::: exercise exr:pwp-boiler-pressure (Which pressure for the boiler?) {level=2 kind=computation}
+Use @tbl:pwp-pressures. The gas turbine gives $\qty{329}{MW}$ from fuel at $\qty{802}{MW}$, and its exhaust carries $\qty{473}{MW}$ that is not turned into work. (a) Find the efficiency of the pair with a boiler at $\qty{2}{MPa}$ and at $\qty{10}{MPa}$. (b) Find the share $r$ of the heat of the exhaust that each boiler takes in. (c) The boiler at $\qty{2}{MPa}$ takes in more heat. Explain why its steam turbine gives less work.
+:::
+
+::: exercise exr:pwp-brayton-means (The two mean temperatures of a gas turbine) {level=3 kind=derivation}
+An ideal Brayton cycle takes in heat from state 2 to state 3 and gives it out from state 4 to state 1, both at constant pressure, with constant $c_p$. (a) Show that the mean temperature of the heat taken in is $\bar T_\mathrm{h} = (T_3 - T_2)/\ln(T_3/T_2)$, and find the mean temperature $\bar T_\mathrm{c}$ of the heat given out. (b) Use $T_3/T_2 = T_4/T_1$ to show that $1 - \bar T_\mathrm{c}/\bar T_\mathrm{h}$ is the efficiency of @eq:pwp-brayton. (c) Find $\bar T_\mathrm{h}$, $\bar T_\mathrm{c}$ and the efficiency for air at $\qty{288.15}{K}$, $r_p = 20$ and gas at $\qty{1644}{K}$. (d) A steam cycle on the exhaust lets the pair give out its heat at the condenser, at $\qty{306}{K}$. Explain with $\bar T_\mathrm{c}$ why that gains so much.
+:::
+
+## Heat rate and cooling
+
+::: exercise exr:pwp-heat-rates (Heat rates) {level=1 kind=computation}
+(a) Find the heat rate of a plant at 0.33, like the coal fleet of Vietnam in 2023, at 0.50 and at 0.6418, like Keadby 2. (b) A plant of $\qty{600}{MW}$ runs for 6000 hours a year. Find the fuel that it burns in a year at 0.33 and at 0.50, and the fuel that the better plant saves.
+:::
+
+::: exercise exr:pwp-river-summer (A river in summer) {level=2 kind=estimation}
+The coal plant of @ex:pwp-cooling sends out $\qty{1.0}{GW}$ and gives $\qty{1.24}{GW}$ to its cooling water, once through. In a dry summer its river carries only $\qty{150}{m^3/s}$, and the rules allow the mixed river to warm by at most $\qty{1.5}{K}$, a model value. (a) How much does the river warm at full output? (b) Find the largest output that the rules allow, if the heat to the condenser falls in proportion to the output. (c) Name two ways in which the plant could keep its output.
+:::
+
+::: exercise exr:pwp-tower-water (The water of a cooling tower) {level=2 kind=computation}
+The combined-cycle plant of @ex:pwp-combined sends $\qty{243}{MW}$ to its condenser and $\qty{485}{MW}$ to the grid. It cools its water in a tower. Take all the heat as leaving by evaporation, with $\qty{2430}{kJ/kg}$. (a) Find the water that the tower loses each second. (b) Find the loss for each kilowatt hour, and compare it with the coal plant of Section 5.
+:::
+
+::: exercise exr:pwp-chp-town (Heat for a town) {level=2 kind=estimation}
+A steam plant takes in $\qty{500}{MW}$ of heat in its steam and stops its turbine at $\qty{0.1}{MPa}$, so that it turns 0.330 of that heat into work and gives out 0.670 as heat at $\qty{100}{°C}$. Its boiler has an efficiency of 0.88. (a) Find the electricity, the heat for the town and the fuel. (b) The same electricity could come from the condensing cycle of 0.402 with the same boiler, and the heat from a boiler of 0.90 in the town, model values. Find the fuel of the two together, and the share that the plant of combined heat and power saves. (c) Now let a combined cycle of 0.60 make the electricity, and the electricity for a heat pump of COP 3 that makes the heat. Find the fuel, and compare.
+:::
+
+## Plants hour by hour
+
+::: exercise exr:pwp-two-units (Two units or one?) {level=2 kind=data}
+Two coal units like Springerville 1 each burn $H = \qty{212}{GJ} + \qty{8.90}{GJ/(MW h)} \times P$ in each hour (@tbl:pwp-lab-fits). Together they must give $\qty{350}{MW}$. (a) Find the efficiency if both run at $\qty{175}{MW}$. (b) Find it if one runs at $\qty{350}{MW}$ and the other stands still. (c) Find the fuel saved in a day by (b). (d) Show that with a straight fuel line, the way in which two running units share a load does not change their fuel.
+:::
+
+::: exercise exr:pwp-hot-air (A hot afternoon) {level=2 kind=data}
+Use the fits of the lab for West Phoenix CC5B, $P = \qty{259.2}{MW} - \qty{0.200}{MW/K} \times T$ and $\eta = 0.4672 - \qty{1.6e-4}{K^{-1}} \times T$. (a) Find the output and the efficiency that the fits give at $\qty{5}{°C}$ and at $\qty{46}{°C}$. (b) A gas turbine takes in a fixed volume of air. By what share does the mass of air fall from $\qty{5}{°C}$ to $\qty{46}{°C}$? (c) The output falls far less than the mass of the air. Give two reasons.
+:::
+
+::: exercise exr:pwp-lab-heat-rate (The heat rate of the two units) {level=1 kind=data}
+(a) Find the heat rate in kJ/(kW h) of the two units of @tbl:pwp-lab-fits at full load. (b) Find it in British thermal units for each kilowatt hour, with 3412 of them in one kilowatt hour. (c) Find the heat rate of the combined cycle against the lower heating value, at 0.52.
+:::

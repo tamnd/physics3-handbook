@@ -1,0 +1,12 @@
+key: sokal1997
+type: chapter
+authors: [Alan D. Sokal]
+title: "Monte Carlo methods in statistical mechanics: foundations and new algorithms"
+booktitle: "Functional Integration: Basics and Applications, NATO ASI Series B 361"
+publisher: Plenum Press
+address: New York
+year: 1997
+pages: 131-192
+doi: 10.1007/978-1-4899-0319-8_6
+open: false
+note: Lectures of the Cargèse summer school of 1996, edited by C. DeWitt-Morette, P. Cartier and A. Folacci. They define the integrated autocorrelation time with the half, $\tau_\mathrm{int} = \tfrac12 + \sum_k \rho(k)$, and give the self-consistent window, the first $W$ with $W \ge c\,\hat\tau(W)$, with $c$ near 5. F6 Chapter 6 uses both.

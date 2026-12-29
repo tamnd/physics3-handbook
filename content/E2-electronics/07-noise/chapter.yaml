@@ -1,0 +1,7 @@
+title: Noise
+budget: 44
+concepts: [noise-spectral-density, white-noise, noise-bandwidth, signal-to-noise-ratio, johnson-noise, shot-noise, flicker-noise, noise-figure]
+figures: [e2-07-opening, e2-07-predict, e2-07-trace, e2-07-quadrature, e2-07-bandwidth, e2-07-welch, e2-07-johnson-data, e2-07-johnson-model, e2-07-nyquist, e2-07-ktc, e2-07-johnson, e2-07-shot-pulses, e2-07-shot, e2-07-flicker, e2-07-hum, e2-07-amp-model, e2-07-amp-density, e2-07-amp-rs, e2-07-amp-nf, e2-07-lab-setup, e2-07-lab-spectra, e2-07-lab-fit, e2-07-shot-setup, e2-07-shot-record]
+sims: []
+data: []
+sources: [horowitz2015, johnson1928, nyquist1928, schottky1918, friis1944, ti2024opa2134, ti2014ne5534, vishay2011bpw34, vishay2015redled, energizer2019]
