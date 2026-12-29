@@ -29,7 +29,7 @@ ALT = ("Two graphs of the probability of state 2 against the detuning in hertz t
 def fringes(a, b):
     f = ph.Frame(a, (-1.5, 1.5), (0, 1.1), box=(0, 0, 4.4, 3.2))
     f.axes(r"\delta t_\mathrm{p}/2\pi", "P_2", "", "", xticks=(-1, 0, 1), yticks=(0, 0.5, 1), over=(0.2, 0.15))
-    f.curve(lambda x: two(x, 10), color="ink", width=style.VECTOR, n=600)
+    f.curve(lambda x: two(x, 10), color="ink", width=style.VECTOR, n=1800)
     g = ph.Frame(b, (-0.15, 0.15), (0, 1.1), box=(0, 0, 4.4, 3.2))
     g.axes(r"\delta t_\mathrm{p}/2\pi", "", "", "", xticks=(-0.1, 0, 0.1), yticks=(0, 0.5, 1), over=(0.2, 0.15))
     g.curve(lambda x: two(x, 20), color="accent", n=240)

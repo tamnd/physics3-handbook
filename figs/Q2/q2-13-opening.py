@@ -54,7 +54,7 @@ def opening(a, b):
     a.view(-4.9, 4.9, -2.8, 2.6)
     f = ph.Frame(b, (0.33, 0.35), (50, 105), box=(0, 0, 3.4, 3.4))
     f.axes("B_0", "", "T", "", xticks=(0.33, 0.34, 0.35), yticks=(60, 80, 100), over=(0.15, 0.2))
-    b.text(f(0.33, 105) + (0, 0.2), "beam (%)", pos="right", gap=4)
+    b.text(f(0.33, 105) + (0, 0.2), r"beam (\%)", pos="right", gap=4)
     b.path([f(x, y) for x, y in CURVE], color="muted", width=style.AXIS)
     for x, y in CURVE:
         f.point(x, y, color="accent")

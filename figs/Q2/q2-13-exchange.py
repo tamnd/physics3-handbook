@@ -27,7 +27,7 @@ def exchange(a, b):
         f.curve(lambda x, d=d: rabi(1, d, math.pi * x), color=col, dash=dash, n=160)
     a.label(f(1.0, 1.0), "0", pos="above", gap=3)
     a.label(f(2.1, 0.5), r"\Omega", pos="above", gap=3)
-    a.label(f(2.7, 0.1), r"3\,\Omega", pos="above", color="accent", gap=3)
+    a.label(f(2.84, 0.1), r"3\,\Omega", pos="above", color="accent", gap=3)
     g = ph.Frame(b, (-6, 6), (0, 1.1), box=(0, 0, 4.4, 3.2))
     g.axes(r"\omega_0/\Omega", "", "", "", xticks=(-6, -3, 0, 3, 6), yticks=(0, 0.5, 1), over=(0.2, 0.15))
     g.curve(lambda x: 1 / (1 + x * x), n=160, color="ink")
