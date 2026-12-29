@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/11-perturbation-theory/exercises.md
-source_hash: "3027a433"
+source_hash: "d69b2f33"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,10 +26,6 @@ Một cái gờ hẹp nằm ở đâu đó trong một cái hộp có chiều d�
 Proton không phải là một điểm. Giả sử điện tích của nó nằm trên một vỏ cầu mỏng có bán kính $r_\mathrm{p} = \qty{0.84}{fm}$. Bên trong vỏ, thế năng không đổi. (a) Viết số hạng nhỏ, tức là hiệu so với thế năng của một điện tích điểm. (b) Bên trong proton, hàm sóng của electron gần như không đổi. Hãy chứng tỏ rằng một trạng thái s đi lên
 $$ E^{(1)} = \frac{e^2}{6\varepsilon_0}\,|\psi(0)|^2\,r_\mathrm{p}^2 = \frac{4E_\mathrm{R}}{3n^3}\left(\frac{r_\mathrm{p}}{a_0}\right)^2 . $$
 (c) Tính độ dịch này cho 1s, theo electronvôn và theo megahéc. So nó với phần dư của trạng thái cơ bản trong bài thực hành. (d) Bây giờ thay electron bằng một muon. Mọi độ dài chỉ còn bằng 1/186, và mọi năng lượng tăng lên 186 lần. Tìm độ dịch của 2s. (e) Trước năm 2010, phần lớn mọi người lấy bán kính là $\qty{0.88}{fm}$. Độ dịch ở câu (d) thay đổi bao nhiêu? Vì sao muon đã phân định được câu hỏi này?
-
-::: hint
-Ở câu (b), hãy đưa $|\psi(0)|^2$ ra ngoài tích phân, rồi cộng các vỏ có thể tích $4\pi r^2\,\mathrm{d}r$ từ tâm đến $r_\mathrm{p}$. Để có dạng thứ hai, dùng $|\psi(0)|^2 = 1/\pi n^3a_0^3$. Ở câu (d), hãy xem độ dịch phụ thuộc vào $E_\mathrm{R}$ và vào $a_0$ như thế nào.
-:::
 :::
 
 ## Bậc hai
@@ -50,20 +46,12 @@ Một lực không đổi $F$ kéo hạt trên lò xo của Chương 4. Số h�
 Độ phân cực hoá của hiđrô cần một tổng trên mọi trạng thái, kể cả các trạng thái của electron tự do. Có một lối đi vòng. (a) Trong @eq:ptb-order-one, thay đổi của trạng thái là một hàm chưa biết $\chi(\mathbf{r})$. Với trạng thái cơ bản trong một điện trường, phương trình là $(\hat{H}_0 - E_1)\,\chi = -e\mathcal{E}z\,\psi_{1\mathrm{s}}$. Hãy chứng tỏ rằng
 $$ \chi = -\frac{e\mathcal{E}}{2E_\mathrm{R}}\,z\left(1 + \frac{r}{2a_0}\right)\psi_{1\mathrm{s}} $$
 là nghiệm của nó. (b) Tìm độ dịch bậc hai bằng giá trị trung bình $\langle1\mathrm{s}\rvert e\mathcal{E}z\lvert\chi\rangle$. Bạn cần $\langle z^2\rangle = a_0^2$ và $\langle r^3\rangle = 7{,}5\,a_0^3$. (c) Chứng tỏ rằng $\alpha_\mathrm{pol} = 4{,}5 \times 4\pi\varepsilon_0a_0^3$, và tính giá trị của nó. (d) Trạng thái 2p góp bao nhiêu phần trong đó?
-
-::: hint
-Ở câu (a), hãy viết $\chi = f\,\psi_{1\mathrm{s}}$. Khi ấy $\nabla^2(f\psi)$ có ba số hạng, và số hạng có $\nabla^2\psi$ triệt tiêu với thế năng và $E_1$. Dùng $\nabla^2z = 0$ và $\nabla^2(zr) = 4z/r$.
-:::
 :::
 
 ::: exercise exr:ptb-attraction (Hai nguyên tử hút nhau) {level=3 kind=estimation}
 Hai nguyên tử hiđrô ở trạng thái cơ bản cách nhau một khoảng $R$ lớn hơn $a_0$ nhiều. Lực điện giữa bốn điện tích của chúng cho số hạng nhỏ
 $$ \hat{H}' = \frac{e^2}{4\pi\varepsilon_0R^3}\,(x_1x_2 + y_1y_2 - 2z_1z_2) , $$
 trong đó trục $z$ nối hai nguyên tử, và vị trí của mỗi electron tính từ proton của chính nó. (a) Chứng tỏ rằng bậc một bằng không. (b) $\hat{H}'$ nối những trạng thái nào của hai nguyên tử với trạng thái cơ bản? Mẫu số nhỏ nhất lớn bao nhiêu? (c) Tìm một cận trên cho độ lớn của bậc hai, như trong @ex:ptb-polarizability. (d) Kết quả chính xác là $-13{,}0\,E_\mathrm{R}(a_0/R)^6$. Hãy so sánh, và tính nó cho $R = \qty{0.53}{nm}$. (e) Vì sao ở khoảng cách lớn, lực giữa hai nguyên tử trung hoà luôn là lực hút?
-
-::: hint
-Bình phương của $\hat{H}'$ có giá trị trung bình là một tổng các tích. Mọi số hạng chéo như $\langle x_1y_1\rangle$ đều bằng không.
-:::
 :::
 
 ## Kết quả tốt đến đâu?

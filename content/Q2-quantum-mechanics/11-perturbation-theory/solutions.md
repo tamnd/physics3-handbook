@@ -86,6 +86,10 @@ title: Solutions
 (d) No. All densities of the box are symmetric about the middle. In first order the place $x$ and the place $L - x$ give the same shifts for every level. By the symmetry of the box this holds in all orders. You would have to break the symmetry, for instance with a sloping floor.
 :::
 
+::: hint exr:ptb-nucleus
+In (b) take $|\psi(0)|^2$ out of the integral, and add up shells of the volume $4\pi r^2\,\mathrm{d}r$ from the middle to $r_\mathrm{p}$. For the second form use $|\psi(0)|^2 = 1/(\pi n^3a_0^3)$. In (d) look at how the shift depends on $E_\mathrm{R}$ and on $a_0$.
+:::
+
 ::: answer exr:ptb-nucleus
 (c) $\qty{4.6e-9}{eV}$ or $\qty{1.1}{MHz}$. (d) $\qty{3.7}{meV}$. (e) By 10 percent, $\qty{0.36}{meV}$.
 :::
@@ -97,7 +101,7 @@ It is positive: the attraction is weaker than that of a point.
 
 (b) Take $|\psi(0)|^2$ out of the integral. With shells of the volume $4\pi r^2\mathrm{d}r$,
 $$ E^{(1)} = \frac{e^2}{\varepsilon_0}\,|\psi(0)|^2\int_0^{r_\mathrm{p}}\left(r - \frac{r^2}{r_\mathrm{p}}\right)\mathrm{d}r = \frac{e^2}{\varepsilon_0}\,|\psi(0)|^2\,\frac{r_\mathrm{p}^2}{6} . $$
-With $|\psi(0)|^2 = 1/\pi n^3a_0^3$ and $e^2 = 8\pi\varepsilon_0a_0E_\mathrm{R}$ the second form follows.
+With $|\psi(0)|^2 = 1/(\pi n^3a_0^3)$ and $e^2 = 8\pi\varepsilon_0a_0E_\mathrm{R}$ the second form follows.
 
 (c) $\frac43 \times \qty{13.6}{eV} \times (0.84 \times 10^{-15}/5.29 \times 10^{-11})^2 = \qty{4.6e-9}{eV}$. Divided by $h$ this is $\qty{1.1}{MHz}$. The rest of the ground state in the lab was about $\qty{8}{GHz}$, seven thousand times more. The size of the proton is not the reason.
 
@@ -136,6 +140,10 @@ since $x_0^2 = \hbar/m\omega$.
 (d) The exact shift is the one of second order. So all higher orders are zero. Here the series ends, which is a rare piece of luck.
 :::
 
+::: hint exr:ptb-exact-cloud
+For (a) write $\chi = f\,\psi_{1\mathrm{s}}$. Then $\nabla^2(f\psi)$ has three terms, and the one with $\nabla^2\psi$ cancels against the potential and $E_1$. Use $\nabla^2z = 0$ and $\nabla^2(zr) = 4z/r$.
+:::
+
 ::: answer exr:ptb-exact-cloud
 (b) $E^{(2)} = -\frac98e^2\mathcal{E}^2a_0^2/E_\mathrm{R}$. (c) $\qty{7.42e-41}{C.m^2/V}$. (d) About two thirds.
 :::
@@ -152,6 +160,10 @@ With $\hbar^2/2ma_0^2 = E_\mathrm{R}$ this gives $(\hat{H}_0 - E_1)f\psi = 2E_\m
 (c) Compare with $-\frac12\alpha_\mathrm{pol}\mathcal{E}^2$: $\alpha_\mathrm{pol} = \frac94e^2a_0^2/E_\mathrm{R}$. With $e^2 = 8\pi\varepsilon_0a_0E_\mathrm{R}$ this is $18\pi\varepsilon_0a_0^3 = 4.5 \times 4\pi\varepsilon_0a_0^3$. The value is $4.5 \times 1.113 \times 10^{-10} \times 1.482 \times 10^{-31} = \qty{7.42e-41}{C.m^2/V}$.
 
 (d) From @ex:ptb-polarizability the state 2p gives 2.96, and $2.96/4.5 = 0.66$. The rest comes from the higher p states and from the free states above the ionization limit.
+:::
+
+::: hint exr:ptb-attraction
+The square of $\hat{H}'$ has the mean value of a sum of products. All mixed terms such as $\langle x_1y_1\rangle$ vanish.
 :::
 
 ::: answer exr:ptb-attraction
