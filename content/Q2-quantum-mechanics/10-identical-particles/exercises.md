@@ -37,7 +37,7 @@ Two particles share $M$ states. (a) Find the number of states of the pair for pa
 ## No two in one state
 
 ::: exercise exr:idp-cube (Ten electrons in a cube) {level=1 kind=computation}
-A cube has levels at 3, 6, 9, 11, 12 and 14 units $\varepsilon_0 = h^2/8m_\mathrm{e}a^2$, with 1, 3, 3, 3, 1 and 6 states (@eq:agm-cube). The electrons do not act on each other. (a) Ten electrons are in the cube. Find the lowest energy. (b) Compare it with ten bosons. (c) With how many electrons is a level completely filled? Give the first six numbers. (d) For which of these numbers does the next electron need the largest step up?
+A cube has levels at 3, 6, 9, 11, 12, 14 and 17 units $\varepsilon_0 = h^2/8m_\mathrm{e}a^2$ (@eq:agm-cube). To these levels belong 1, 3, 3, 3, 1, 6 and 3 states. The electrons do not act on each other. (a) Ten electrons are in the cube. Find the lowest energy. (b) Compare it with ten bosons. (c) With how many electrons is a level completely filled? Give the first six numbers. (d) For which of these numbers does the next electron need the largest step up?
 :::
 
 ::: exercise exr:idp-added (What the next one costs) {level=2 kind=data}

@@ -8,13 +8,13 @@ Two electrons come together, one from the left and one from the right. A moment 
 
 Take two white billiard balls, as alike as a factory can make them. There are two ways to keep them apart. You can paint a small dot on one of them. Or you leave them as they are and film them. Each ball has a path, and you follow it from picture to picture, @fig:idp-balls (a). The path does the work of a name.
 
-With electrons both ways fail. There is no place for a dot. All electrons have the same mass, the same charge and the same length of the spin. No experiment has ever found another property in which two of them could differ. If you could mark an electron, it would be a new kind of particle. And there is no film. An electron has no path that you could follow, it has a wave. When two electrons come close, their waves overlap, @fig:idp-balls (b). Behind the meeting you find one electron at the top and one at the bottom. Nothing in the world has kept the record of who is who.
+With electrons both ways fail. There is no place for a dot. All electrons have the same mass, the same charge and the same size of the spin. No experiment has ever found another property in which two of them could differ. If you could mark an electron, it would be a new kind of particle. And there is no film. An electron has no path that you could follow, it has a wave. When two electrons come close, their waves overlap, @fig:idp-balls (b). Behind the meeting you find one electron at the top and one at the bottom. Nothing in the world has kept the record of who is who.
 
 ::: figure fig:idp-balls {fig=q2-10-balls width=1}
 (a) Two balls meet. Each has a path, so you know at the end which one came from the left. (b) Two electrons meet. In the shaded region you may find either of them, and no path leads through it.
 :::
 
-Particles that agree in all their fixed properties are called **identical particles**. A fixed property is one that you cannot change without making another kind of particle, such as the mass or the charge. The place, the speed and the direction of the spin are not fixed. They belong to the state. All electrons are identical, the ones in your finger and the ones in a star. So are all protons, and so are all neutrons. Whole atoms can be identical too. Two atoms of helium 4, both in their ground state, cannot be told apart.
+Particles that agree in all their fixed properties are called **identical particles**. A fixed property is one that you cannot change without making another kind of particle, such as the mass or the charge. The place, the speed and the direction of the spin are not fixed. They belong to the state. All electrons are identical, the ones in your finger and the ones in a star. So are all protons, and so are all neutrons. Whole atoms can be identical too. Any two atoms of helium 4 are identical particles. If one of them is in a higher level, this belongs to its state.
 
 ## One function for two
 
