@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E2-electronics/06-feedback-and-stability/summary.md
-source_hash: "03d5ede3"
+source_hash: "9ae45a62"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,14 @@ reviewed_by: ""
 - Mạch dao động dịch pha quay pha $180^\circ$ bằng ba mắt $C$ và $R$ tại $f_0 = 1/(2\pi\sqrt{6}\,RC)$, nơi thang cho qua $1/29$; một bộ khuếch đại đảo có hệ số khuếch đại 29 khép vòng.
 - Micrô và loa tạo thành một vòng có thời gian trễ $\tau = d/c$. Các cao độ được phép nằm gần các bội số của $1/\tau$, và tiếng rú lấy cao độ có hệ số khuếch đại vòng lớn nhất trên 1, ở gần đỉnh của dải thông. Giảm hệ số khuếch đại hay tăng khoảng cách sẽ chặn nó; đảo dấu chỉ làm nó dời đi.
 
+- Một bộ so sánh nhận một tín hiệu chậm và có nhiễu sẽ đổi trạng thái nhiều lần gần ngưỡng của nó. Một trigơ Schmitt đưa phần $\beta_\mathrm{f} = R_1/(R_1 + R_2)$ của đầu ra về đầu vào không đảo. Đầu vào tăng làm nó đổi trạng thái ở $V_\mathrm{T+}$, đầu vào giảm làm nó đổi ở $V_\mathrm{T-}$, và giữa hai ngưỡng là khoảng hở $\beta_\mathrm{f}(V_\mathrm{OH} - V_\mathrm{OL})$. Ở giữa hai ngưỡng, đầu ra giữ trạng thái cuối cùng của nó: đó là hiện tượng trễ của một mạch điện.
+- Hồi tiếp dương với hệ số khuếch đại vòng lớn hơn 1 và không có thời gian trễ thì không dao động: nó đưa đầu ra tới một mức nguồn và giữ ở đó.
+- Một mạch dao động tích thoát nạp một tụ điện qua $R$ từ chính đầu ra của nó, giữa hai ngưỡng của một trigơ Schmitt. Khi đầu ra dao động đều hai bên mức tham chiếu, $T = 2RC\ln[(1 + \beta_\mathrm{f})/(1 - \beta_\mathrm{f})]$. Đầu ra của nó là một sóng vuông, do $RC$ và các ngưỡng quyết định, chứ không do một cộng hưởng.
+- Các ngưỡng của 74HC14 có thể nằm bất cứ đâu trong những khoảng rộng, nên một mạch dao động dùng một cổng có thể khác nhau tới gần sáu lần giữa các vi mạch.
+- Mạch định thời 555 chứa một bộ chia gồm ba điện trở bằng nhau, hai bộ so sánh ở $\tfrac{2}{3}V_\mathrm{CC}$ và $\tfrac{1}{3}V_\mathrm{CC}$, một mạch lật, một tầng ra và một khóa xả. Khi làm mạch dao động, $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln 2$, $t_\mathrm{L} = R_\mathrm{B}C\ln 2$ và $f \approx 1{,}44/[(R_\mathrm{A} + 2R_\mathrm{B})C]$. Nguồn bị triệt tiêu khỏi công thức, nên tần số hầu như không phụ thuộc vào nó. Đầu ra luôn ở mức cao trong hơn một nửa mỗi chu kì.
+- Công thức dừng lại ở khóa xả, với $\qty{0.15}{V}$ làm $t_\mathrm{L}$ dài thêm 3,7 % ở $\qty{9}{V}$, và ở các điện trở trên khoảng $\qty{3.4}{MΩ}$ hay các tần số trên khoảng $\qty{100}{kHz}$. Tần số trôi $\qty{150}{ppm}$ cho mỗi độ và 0,3 % cho mỗi vôn. Ở $\qty{5}{V}$, mức cao của đầu ra chỉ còn $\qty{3.3}{V}$ khi dòng là $\qty{100}{mA}$.
+- Trong bài thực hành, đồng hồ đo nguồn, các điện trở, các tụ điện khi đã tháo khỏi mạch và tần số; card âm thanh đọc đầu ra qua một bộ chia. Thời gian $t_\mathrm{H}$ cho biết tụ điện khi nằm trong mạch, còn $t_\mathrm{L}/t_\mathrm{H}$ cho biết hiệu điện thế của khóa xả. Một tụ hóa sai số $\pm 20$ % có thể làm tần số lệch 10 % mà không có lỗi nào.
+
 ## Kí hiệu
 
 | Kí hiệu | Ý nghĩa | Mục |
@@ -32,3 +40,8 @@ reviewed_by: ""
 | $f_0$ | tần số của một mạch dao động | @sec:fbk-oscillators |
 | $K$ | hệ số khuếch đại của bộ khuếch đại trong một mạch dao động; với tiếng rú, hệ số khuếch đại vòng ở đỉnh của loa khi micrô ở 1 m | @sec:fbk-oscillators |
 | $\tau$ | thời gian trễ đi hết một vòng | @sec:fbk-oscillators |
+| $V_\mathrm{T+}$, $V_\mathrm{T-}$ | ngưỡng trên và ngưỡng dưới của một trigơ Schmitt | @sec:fbk-schmitt |
+| $V_\mathrm{OH}$, $V_\mathrm{OL}$ | mức cao và mức thấp của một đầu ra | @sec:fbk-schmitt |
+| $R_\mathrm{A}$, $R_\mathrm{B}$ | hai điện trở định thời của một mạch dao động 555 | @sec:fbk-555 |
+| $t_\mathrm{H}$, $t_\mathrm{L}$ | thời gian đầu ra của mạch 555 ở mức cao và ở mức thấp trong mỗi chu kì | @sec:fbk-555 |
+| $V_\mathrm{d}$ | hiệu điện thế trên khóa xả của mạch 555 khi khóa đóng | @sec:fbk-555 |

@@ -1,0 +1,8 @@
+# The labels of figs/E2/e2-06-chatter.py in Vietnamese.
+'Two drawings, each with a graph of the input above a graph of the output, against time from 0 to 80 milliseconds. In both, the input is a ramp from 2.1 to 2.9 volts with a small ragged noise on it. In the first drawing a dashed line marks the threshold at 2.5 volts, and the output below, which starts high at 5 volts, flips up and down many times, 27 changes in all, between 36.5 and 42.5 milliseconds, then stays low. In the second drawing two dashed lines mark the thresholds at 2.725 and 2.275 volts, and the output falls once, at 60.6 milliseconds, and stays low.': 'Hai hình, mỗi hình có một đồ thị của đầu vào nằm trên một đồ thị của đầu ra, theo thời gian từ 0 tới 80 mili giây. Trong cả hai hình, đầu vào là một đường dốc từ 2,1 tới 2,9 vôn có một chút nhiễu lởm chởm. Trong hình thứ nhất, một đường nét đứt đánh dấu ngưỡng ở 2,5 vôn, và đầu ra bên dưới, lúc đầu ở mức cao 5 vôn, lật lên lật xuống nhiều lần, tổng cộng 27 lần đổi, trong khoảng từ 36,5 tới 42,5 mili giây, rồi ở mức thấp. Trong hình thứ hai, hai đường nét đứt đánh dấu các ngưỡng ở 2,725 và 2,275 vôn, và đầu ra giảm xuống một lần, ở 60,6 mili giây, rồi ở mức thấp.'
+'$v_\mathrm{in}\;(\mathrm{V})$': '$v_\mathrm{in}\;(\mathrm{V})$'
+'$v_\mathrm{out}\;(\mathrm{V})$': '$v_\mathrm{out}\;(\mathrm{V})$'
+'27 changes': '27 lần đổi'
+'$60.6\ \mathrm{ms}$': '$60{,}6\ \mathrm{ms}$'
+'(a)~a comparator': '(a)~một bộ so sánh'
+'(b)~a Schmitt trigger': '(b)~một trigơ Schmitt'

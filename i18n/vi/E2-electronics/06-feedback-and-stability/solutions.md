@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/06-feedback-and-stability/solutions.md
-source_hash: "fa26b8ac"
+source_hash: "3b908394"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,18 @@ reviewed_by: ""
 2. Nó tắt dần. $\sigma = (2{,}9 - 3)/(2 \times \qty{0.10}{ms}) = \qty{-500}{s^{-1}}$, nên cứ sau $\qty{2}{ms}$ hàm sin lại chỉ còn $1/\mathrm{e}$.
 3. $f_0 = 1/(2\pi\sqrt{6} \times \qty{10}{kΩ} \times \qty{22}{nF}) = \qty{295}{Hz}$, và $R_\mathrm{f} = 29R = \qty{290}{kΩ}$.
 4. $\tau = \qty{1.5}{m}/(\qty{343}{m/s}) = \qty{4.37}{ms}$, và các cao độ được phép cách nhau $1/\tau = \qty{229}{Hz}$.
+:::
+
+::: answer chk:fbk-schmitt
+1. $\beta_\mathrm{f} = 10/57 = 0{,}175$. Hai ngưỡng là $\qty{2.5}{V} \pm 0{,}175 \times \qty{2.475}{V}$, tức $\qty{2.93}{V}$ và $\qty{2.07}{V}$, và khoảng hở là $\qty{0.87}{V}$.
+2. $(1 + \beta_\mathrm{f})/(1 - \beta_\mathrm{f}) = \mathrm{e}$ cho $\beta_\mathrm{f} = (\mathrm{e} - 1)/(\mathrm{e} + 1) = 0{,}462$.
+3. Nhiễu đạt tới khoảng ba lần giá trị hiệu dụng của nó về mỗi phía, nên nó trải chừng $\qty{0.6}{V}$ từ đỉnh tới đỉnh. Khoảng hở $\qty{0.20}{V}$ nhỏ hơn thế, và nhiễu vẫn có thể đưa đầu vào vượt ngược qua ngưỡng kia. Khoảng hở phải lớn hơn biên độ trải của nhiễu: với $\qty{0.45}{V}$, mạch đổi trạng thái một lần trong bản ghi này, và từ $\qty{0.6}{V}$ trở lên thì an toàn hơn.
+:::
+
+::: answer chk:fbk-555
+1. $f = 1{,}44/(\qty{104}{kΩ} \times \qty{1}{\mu F}) = \qty{13.8}{Hz}$, và đầu ra ở mức cao trong $57/104 = 55$ % mỗi chu kì.
+2. Đầu ra ở mức cao khi $C$ nạp qua $R_\mathrm{A} + R_\mathrm{B}$, và ở mức thấp khi tụ phóng chỉ qua $R_\mathrm{B}$, trên cùng một bước hiệu điện thế. Vì $R_\mathrm{A} + R_\mathrm{B} > R_\mathrm{B}$, thời gian ở mức cao luôn dài hơn.
+3. Chỉ có $t_\mathrm{L}$ thay đổi, và nó dài ra: khóa xả làm nó dài hơn $R_\mathrm{B}C\ln 2$ 3,7 % ở $\qty{9}{V}$, và 7,0 % ở $\qty{5}{V}$. Thời gian $t_\mathrm{H}$ không liên quan tới khóa xả.
 :::
 
 ## Bài tập
@@ -176,4 +188,94 @@ Tỉ số $\beta_\mathrm{f} = v_3/v_\mathrm{out}$ là nghịch đảo của nó,
 (c) Cao độ lớn kế tiếp là $\qty{2171}{Hz}$, với 1,208. Nó cần $1/\ln 1{,}208 = 5{,}3$ lượt, tức $\qty{12}{ms}$, để lớn lên $\mathrm{e}$ lần, lâu gấp 1,4 lần. Hội trường vẫn rú, chỉ thấp hơn một chút. Bộ lọc chặn làm tiếng rú dời đi; giảm hệ số khuếch đại mới chặn được nó.
 
 (d) Không cao độ nào được có $\lvert L\rvert \ge 1$. Lớn nhất là cao độ ở $\qty{2567}{Hz}$, nên $K$ phải giảm xuống dưới $1{,}05/1{,}308 = 0{,}80$. Vì dải thông không bao giờ cho qua nhiều hơn mức đỉnh của nó, $K < d = 0{,}80$ là một quy tắc an toàn ở khoảng cách này.
+:::
+
+::: answer exr:fbk-schmitt-design
+(a) $\beta_\mathrm{f} = 0{,}0606$. (b) $\qty{155}{kΩ}$; $\qty{150}{kΩ}$. (c) $\qty{2.655}{V}$ và $\qty{2.345}{V}$, khoảng hở $\qty{0.309}{V}$.
+:::
+
+::: solution exr:fbk-schmitt-design
+(a) Đầu ra dao động trong khoảng $\qty{4.95}{V}$, nên @eq:fbk-schmitt đòi hỏi $\beta_\mathrm{f} = \qty{0.30}{V}/\qty{4.95}{V} = 0{,}0606$.
+
+(b) $\beta_\mathrm{f} = R_1/(R_1 + R_2)$ cho $R_2 = R_1(1/\beta_\mathrm{f} - 1) = \qty{10}{kΩ} \times 15{,}5 = \qty{155}{kΩ}$. Giá trị gần nhất của dãy E12 là $\qty{150}{kΩ}$.
+
+(c) Giờ đây $\beta_\mathrm{f} = 10/160 = 0{,}0625$. Hai ngưỡng là $\qty{2.5}{V} \pm 0{,}0625 \times \qty{2.475}{V}$, tức $\qty{2.655}{V}$ và $\qty{2.345}{V}$, và khoảng hở là $\qty{0.309}{V}$, rộng hơn yêu cầu 3 %.
+:::
+
+::: answer exr:fbk-relaxation-duty
+(a) $\qty{3.49}{V}$ và $\qty{1.01}{V}$. (b) $0{,}980RC$ ở mức cao và $1{,}255RC$ ở mức thấp. (c) $\qty{448}{Hz}$, ở mức cao trong 44 % mỗi chu kì.
+:::
+
+::: solution exr:fbk-relaxation-duty
+(a) Đầu ra cao hơn mức tham chiếu $\qty{2.975}{V}$ khi ở mức cao, và thấp hơn nó $\qty{1.975}{V}$ khi ở mức thấp. Lấy một nửa mỗi giá trị, ta được $V_\mathrm{T+} = \qty{3.4875}{V}$ và $V_\mathrm{T-} = \qty{1.0125}{V}$.
+
+(b) Khi đầu ra ở mức cao, $C$ nạp về phía $\qty{4.975}{V}$, từ $V_\mathrm{T-}$ tới $V_\mathrm{T+}$: $t_1 = RC\ln(3{,}9625/1{,}4875) = 0{,}980RC$. Khi đầu ra ở mức thấp, $C$ phóng về phía $\qty{0.025}{V}$, từ $V_\mathrm{T+}$ tới $V_\mathrm{T-}$: $t_2 = RC\ln(3{,}4625/0{,}9875) = 1{,}255RC$.
+
+(c) $T = 2{,}234RC = \qty{2.234}{ms}$, nên $f = \qty{448}{Hz}$, và đầu ra ở mức cao trong $0{,}980/2{,}234 = 44$ % mỗi chu kì. @eq:fbk-relaxation giả thiết rằng đầu ra dao động đều hai bên mức tham chiếu. Ở đây tụ điện đi cùng một quãng $\qty{2.475}{V}$ theo cả hai chiều. Nhưng mức cao của đầu ra nằm cách ngưỡng trên $\qty{1.49}{V}$, còn mức thấp chỉ cách ngưỡng dưới $\qty{0.99}{V}$. Vì thế quá trình nạp kết thúc trên một đoạn dốc hơn của cung so với quá trình phóng, và mất ít thời gian hơn. Tần số chỉ lệch 1,7 %, nhưng sóng vuông không còn đều nữa.
+:::
+
+::: answer exr:fbk-hc14-spread
+(a) $\qty{12.2}{kHz}$. (b) $\qty{28.0}{kHz}$ và $\qty{4.90}{kHz}$. (c) Chỉ được với từng vi mạch một; mạch 555 có các ngưỡng cố định ở một phần ba và hai phần ba nguồn.
+:::
+
+::: solution exr:fbk-hc14-spread
+(a) $RC = \qty{0.1}{ms}$ và $T = 0{,}818RC = \qty{81.8}{\mu s}$, nên $f = \qty{12.2}{kHz}$.
+
+(b) Khoảng hở hẹp nhất quanh điểm giữa, $\qty{2.5}{V}$ và $\qty{2.1}{V}$, cho $T = 0{,}357RC$ và $\qty{28.0}{kHz}$. Khoảng hở rộng nhất, $\qty{3.13}{V}$ và $\qty{1.03}{V}$, cho $T = 2{,}04RC$ và $\qty{4.90}{kHz}$.
+
+(c) Một biến trở tinh chỉnh có thể chỉnh tay từng vi mạch về $\qty{12}{kHz}$, nhưng nó phải chỉnh được trong khoảng gần sáu lần, và giá trị đã chỉnh chỉ đúng cho vi mạch đó. Mạch 555 lấy các ngưỡng từ một bộ chia gồm ba điện trở bằng nhau. Vì thế cùng các giá trị $R_\mathrm{A}$, $R_\mathrm{B}$ và $C$ cho cùng một tần số ở mọi vi mạch, trong phạm vi dung sai của linh kiện.
+:::
+
+::: answer exr:fbk-555-blink
+(a) $R_\mathrm{B} = \qty{28.9}{kΩ}$ và $R_\mathrm{A} = \qty{14.4}{kΩ}$; $\qty{27}{kΩ}$ và $\qty{15}{kΩ}$. (b) $t_\mathrm{H} = \qty{0.291}{s}$, $t_\mathrm{L} = \qty{0.187}{s}$, $f = \qty{2.09}{Hz}$. (c) Từ $\qty{1.74}{Hz}$ tới $\qty{2.61}{Hz}$.
+:::
+
+::: solution exr:fbk-555-blink
+(a) $t_\mathrm{L} = R_\mathrm{B}C\ln 2$ cho $R_\mathrm{B} = \qty{0.2}{s}/(\qty{10}{\mu F} \times 0{,}693) = \qty{28.9}{kΩ}$. $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln 2$ cho $R_\mathrm{A} + R_\mathrm{B} = \qty{43.3}{kΩ}$, nên $R_\mathrm{A} = \qty{14.4}{kΩ}$. Các giá trị gần nhất của dãy là $\qty{27}{kΩ}$ và $\qty{15}{kΩ}$.
+
+(b) $t_\mathrm{H} = \qty{42}{kΩ} \times \qty{10}{\mu F} \times 0{,}693 = \qty{0.291}{s}$ và $t_\mathrm{L} = \qty{27}{kΩ} \times \qty{10}{\mu F} \times 0{,}693 = \qty{0.187}{s}$. Chu kì là $\qty{0.478}{s}$, và $f = \qty{2.09}{Hz}$.
+
+(c) Tần số tỉ lệ với $1/C$. Khi $C$ lớn hơn 20 %, nó bằng $\qty{2.09}{Hz}/1{,}2 = \qty{1.74}{Hz}$, và khi $C$ nhỏ hơn 20 %, nó bằng $\qty{2.09}{Hz}/0{,}8 = \qty{2.61}{Hz}$. Với một đèn nhấp nháy, điều đó không quan trọng.
+:::
+
+::: answer exr:fbk-555-diode
+(a) Xem lời giải. (b) $t_\mathrm{H} = 0{,}811R_\mathrm{A}C$, lớn hơn $R_\mathrm{A}C\ln 2$ 17 %. (c) $R_\mathrm{A} = \qty{5.81}{kΩ}$.
+:::
+
+::: solution exr:fbk-555-diode
+(a) Khi khóa xả ngắt, chân 7 được $R_\mathrm{A}$ kéo lên và điốt dẫn từ chân 7 vào $C$. Điốt mang gần hết dòng nạp, và $R_\mathrm{B}$ mắc cạnh nó góp thêm rất ít. Khi khóa xả đóng, chân 7 nằm gần đất, thấp hơn tụ điện, nên điốt bị khóa và $C$ chỉ phóng qua $R_\mathrm{B}$. Nếu không có sụt áp, $t_\mathrm{H} = R_\mathrm{A}C\ln 2$ và $t_\mathrm{L} = R_\mathrm{B}C\ln 2$, bằng nhau khi $R_\mathrm{A} = R_\mathrm{B}$.
+
+(b) Khi có sụt áp, $C$ nạp về phía $V_\mathrm{CC} - \qty{0.6}{V} = \qty{8.4}{V}$, từ $\qty{3}{V}$ tới $\qty{6}{V}$. Vậy $t_\mathrm{H} = R_\mathrm{A}C\ln(5{,}4/2{,}4) = R_\mathrm{A}C\ln 2{,}25 = 0{,}811R_\mathrm{A}C$, lớn hơn $R_\mathrm{A}C\ln 2$ 17 %.
+
+(c) Hai thời gian bằng nhau khi $0{,}811R_\mathrm{A} = 0{,}693R_\mathrm{B}$, nên $R_\mathrm{A} = \qty{6.8}{kΩ} \times 0{,}855 = \qty{5.81}{kΩ}$. Trong thực tế, một điện trở $\qty{5.6}{kΩ}$ nối với một biến trở tinh chỉnh nhỏ là đủ.
+:::
+
+::: answer exr:fbk-555-control
+(a) Xem lời giải. (b) $\qty{1363}{Hz}$, $\qty{988}{Hz}$ và $\qty{793}{Hz}$. (c) Trong còi hụ và chuông báo động; các ngưỡng không còn là những phần của nguồn nữa.
+:::
+
+::: hint exr:fbk-555-control
+Lặp lại @der:fbk-555 với hai ngưỡng $V_\mathrm{c}$ và $V_\mathrm{c}/2$. Khi tụ phóng, hiệu điện thế vẫn giảm còn một nửa.
+:::
+
+::: solution exr:fbk-555-control
+(a) Khi đầu ra ở mức cao, $C$ nạp về phía $V_\mathrm{CC}$, từ $V_\mathrm{c}/2$ tới $V_\mathrm{c}$. Quãng còn phải đi co lại từ $V_\mathrm{CC} - V_\mathrm{c}/2$ còn $V_\mathrm{CC} - V_\mathrm{c}$, và điều đó cho $t_\mathrm{H}$ của đề bài. Khi đầu ra ở mức thấp, $C$ phóng về phía đất, từ $V_\mathrm{c}$ tới $V_\mathrm{c}/2$. Hiệu điện thế giảm còn một nửa, dù $V_\mathrm{c}$ bằng bao nhiêu, nên $t_\mathrm{L} = R_\mathrm{B}C\ln 2$ như trước.
+
+(b) $t_\mathrm{L} = \qty{0.471}{ms}$. Với $V_\mathrm{c} = \qty{4}{V}$, $t_\mathrm{H} = \qty{0.78}{ms} \times \ln(7/5) = \qty{0.262}{ms}$ và $f = \qty{1363}{Hz}$. Với $\qty{6}{V}$, $\ln 2$ trở lại, $t_\mathrm{H} = \qty{0.541}{ms}$ và $f = \qty{988}{Hz}$. Với $\qty{7}{V}$, $t_\mathrm{H} = \qty{0.78}{ms} \times \ln(5{,}5/2) = \qty{0.789}{ms}$ và $f = \qty{793}{Hz}$.
+
+(c) Một cao độ lên xuống liên tục là tiếng của còi hụ, của chuông báo động hay của đồ chơi. Hai mạch 555 tạo ra nó: một mạch chậm điều khiển chân điều khiển của một mạch nhanh. Nguồn bị triệt tiêu khỏi @eq:fbk-555 vì cả hai ngưỡng đều là những phần của nó. Một $V_\mathrm{c}$ cố định phá vỡ điều đó, và giờ đây $t_\mathrm{H}$ phụ thuộc vào $V_\mathrm{CC}$ qua tỉ số ở câu (a).
+:::
+
+::: answer exr:fbk-lab-electrolytic
+(a) Có: khoảng cho phép là từ $\qty{82}{Hz}$ tới $\qty{123}{Hz}$ với các giá trị ghi trên linh kiện, và khóa xả hạ nó xuống 1,7 %, còn khoảng $\qty{81}{Hz}$. (b) $\qty{1.19}{\mu F}$; có. (c) Độ nghiêng làm dịch các mức, chứ không làm dịch thời điểm nhảy.
+:::
+
+::: solution exr:fbk-lab-electrolytic
+(a) Với $\pm 20$ %, @eq:fbk-555 cho từ $\qty{98.6}{Hz}/1{,}2 = \qty{82.2}{Hz}$ tới $\qty{98.6}{Hz}/0{,}8 = \qty{123}{Hz}$. Khóa xả hạ mọi tần số xuống 1,7 %, nên đầu dưới vào khoảng $\qty{80.8}{Hz}$, và $\qty{81.5}{Hz}$ nằm trong khoảng đó. Tụ điện lớn hơn giá trị ghi chừng 19 %, vẫn trong dung sai của nó.
+
+(b) $T = t_\mathrm{H}(1 + t_\mathrm{L}/t_\mathrm{H})$ và $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln 2$, nên
+$$ C = \frac{1}{f\,(R_\mathrm{A} + R_\mathrm{B})\ln 2\,(1 + t_\mathrm{L}/t_\mathrm{H})} = \frac{1}{\qty{81.5}{Hz} \times \qty{7.786}{kΩ} \times 0.693 \times 1.904} = \qty{1.19}{\mu F} . $$
+Đồng hồ đọc được $\qty{1.21}{\mu F}$, chính xác tới khoảng $\pm\qty{0.04}{\mu F}$, nên hai giá trị khớp nhau.
+
+(c) Tụ ghép của card âm thanh làm các đoạn phẳng suy giảm dần về không, nhưng nó cho một bước nhảy nhanh đi qua trọn vẹn. Mỗi sườn vẫn là một bước nhảy $\qty{0.66}{V}$, được mạch 555 thực hiện trong một phần nhỏ của micrô giây, vào cùng thời điểm như trước. Điểm giữa của hai mức ngay trước và ngay sau sườn rơi vào đúng thời điểm đó, dù độ nghiêng đã làm gì với các mức.
 :::

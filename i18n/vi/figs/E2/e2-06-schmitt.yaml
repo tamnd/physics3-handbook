@@ -1,0 +1,9 @@
+# The labels of figs/E2/e2-06-schmitt.py in Vietnamese.
+'Two drawings. The first is a circuit. The input comes in from the left to the minus input of an op-amp. From the plus input a wire goes down to a point. From that point a resistor R 1 goes down to a terminal marked V ref, and a resistor R 2 goes to the right and up to the output, which leaves on the right as v out. The second drawing is a graph of v out against v in from 2.0 to 3.0 volts. The output is high, near 5 volts, from the left up to V T plus at 2.725 volts, where an arrow takes it down to near 0. It is low from the right down to V T minus at 2.275 volts, where an arrow takes it up. Arrows on the upper line point right and on the lower line left, so the path is a loop that runs anticlockwise.': 'Hai hình. Hình thứ nhất là một mạch điện. Đầu vào đi từ bên trái vào đầu vào trừ của một bộ khuếch đại thuật toán. Từ đầu vào cộng, một dây đi xuống tới một điểm. Từ điểm đó, một điện trở R 1 đi xuống tới một cực ghi V ref, và một điện trở R 2 đi sang phải rồi lên tới đầu ra, ra ở bên phải với tên v out. Hình thứ hai là đồ thị của v out theo v in từ 2,0 tới 3,0 vôn. Đầu ra ở mức cao, gần 5 vôn, từ bên trái cho tới V T cộng ở 2,725 vôn, nơi một mũi tên đưa nó xuống gần 0. Đầu ra ở mức thấp từ bên phải cho tới V T trừ ở 2,275 vôn, nơi một mũi tên đưa nó lên. Các mũi tên trên đường trên chỉ sang phải và trên đường dưới chỉ sang trái, nên đường đi là một vòng chạy ngược chiều kim đồng hồ.'
+'$v_\mathrm{in}$': '$v_\mathrm{in}$'
+'$v_\mathrm{out}$': '$v_\mathrm{out}$'
+'$V_\mathrm{ref}$': '$V_\mathrm{ref}$'
+'(a)~the circuit': '(a)~mạch điện'
+'$v_\mathrm{in}\;(\mathrm{V})$': '$v_\mathrm{in}\;(\mathrm{V})$'
+'$v_\mathrm{out}\;(\mathrm{V})$': '$v_\mathrm{out}\;(\mathrm{V})$'
+'(b)~the loop': '(b)~vòng trễ'

@@ -1,11 +1,11 @@
 source: content/E2-electronics/06-feedback-and-stability/chapter.yaml
-source_hash: "875b0b54"
+source_hash: "7422c0df"
 translator: agent
 reviewed_by: ""
 title: Hồi tiếp và ổn định
 budget: 32
-concepts: [negative-feedback, loop-gain, positive-feedback, phase-margin, barkhausen-criterion, wien-bridge-oscillator]
-figures: [e2-06-opening, e2-06-predict, e2-06-block, e2-06-crossover, e2-06-margin, e2-06-tia-ring, e2-06-growth, e2-06-wien, e2-06-phase-shift, e2-06-howl]
+concepts: [negative-feedback, loop-gain, positive-feedback, phase-margin, barkhausen-criterion, wien-bridge-oscillator, schmitt-trigger, relaxation-oscillator, timer-555]
+figures: [e2-06-opening, e2-06-predict, e2-06-block, e2-06-crossover, e2-06-margin, e2-06-tia-ring, e2-06-growth, e2-06-wien, e2-06-phase-shift, e2-06-howl, e2-06-chatter, e2-06-schmitt, e2-06-relaxation, e2-06-555-blocks, e2-06-555-astable, e2-06-lab-setup, e2-06-lab-record]
 sims: []
 data: []
-sources: [black1934, hewlett1939, horowitz2015, microchip2020mcp6002, nyquist1932, sedra2015, vishay2011bpw34]
+sources: [black1934, fluke2020, hewlett1939, horowitz2015, microchip2020mcp6002, nichicon2023uvr, nyquist1932, schmitt1938, sedra2015, ti2025sn74hc14, ti2026ne555, vishay2011bpw34]
