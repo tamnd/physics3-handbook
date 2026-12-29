@@ -1,0 +1,9 @@
+key: epa2026campd
+type: web
+title: "Clean Air Markets Program Data: hourly emissions, Arizona, 2025"
+publisher: US Environmental Protection Agency
+year: 2026
+url: "https://campd.epa.gov/data/bulk-data-files"
+accessed: 2026-12-29
+open: true
+note: "The hourly gross load and heat input that power plants report under 40 CFR Part 75. B2 Chapter 4, Section 6, uses Springerville unit 1 and West Phoenix unit CC5B in 2025, through the data set data/B2/campd-arizona."

@@ -1,0 +1,12 @@
+key: johnson1928
+type: article
+authors: [J. B. Johnson]
+title: "Thermal agitation of electricity in conductors"
+journal: Physical Review
+volume: 32
+number: "1"
+year: 1928
+pages: "97-109"
+doi: 10.1103/PhysRev.32.97
+open: false
+note: "Johnson's measurement of the noise of resistors of many materials at temperatures from liquid air to boiling water: the mean square voltage is in proportion to the resistance and to the absolute temperature, and the same for every material. Table I gives Boltzmann's constant from 23 runs near room temperature. E2 Chapter 7 cites it for the discovery of the noise and re-plots Table I."

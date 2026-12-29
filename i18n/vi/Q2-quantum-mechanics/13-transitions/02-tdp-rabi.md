@@ -1,7 +1,7 @@
 ---
 title: Một cú đẩy có nhịp
 source: content/Q2-quantum-mechanics/13-transitions/02-tdp-rabi.md
-source_hash: "c9060117"
+source_hash: "f2793d2c"
 translator: agent
 reviewed_by: ""
 ---
