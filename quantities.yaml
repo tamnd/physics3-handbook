@@ -125,7 +125,8 @@
   name: momentum
   dim: M L T^-1
   unit: kg m/s
-  home: S15
+  home: S15/06-impulse-and-crashes
+  chapters: [S15/00-front, S15/07-momentum-is-conserved, S15/08-centre-of-mass-motion, S15/12-spin-and-angular-momentum, S15/99-back]
 - symbol: J
   name: impulse
   dim: M L T^-1
@@ -135,7 +136,7 @@
   name: coefficient of restitution
   dim: 1
   unit: 1
-  home: S15
+  home: S15/07-momentum-is-conserved
 - symbol: M
   name: total mass
   dim: M
@@ -170,7 +171,8 @@
   name: angular acceleration
   dim: T^-2
   unit: rad/s^2
-  home: S15
+  home: S15/10-turning-motion
+  chapters: [S15/11-rolling-and-inertia, S15/12-spin-and-angular-momentum]
 - symbol: I
   name: moment of inertia
   dim: M L^2
