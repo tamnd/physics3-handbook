@@ -77,3 +77,51 @@ A person of height $h = \qty{1.75}{m}$ stands on the ground in a vertical field 
 ::: exercise exr:bnd-oven-door {level=2 kind=computation}
 The door of a microwave oven at \qty{2.45}{GHz} has round holes of \qty{3.0}{mm} diameter in a metal sheet. For waves in a round pipe the slowest term has the first zero of $J_1'$, $j'_{11} = 1.841$, in place of $j_{01}$. (a) Find the decay rate $\sqrt{(j'_{11}/a)^2 - k^2}$ in the holes, and how much it differs from the rate at zero frequency. (b) What part of the field at one end of a hole is left \qty{1}{mm} and \qty{3}{mm} along it? (c) Find the wavelength and the frequency below which a pipe of \qty{1.0}{cm} diameter shields. (d) How large may a round hole be before the waves of the oven run through it?
 :::
+
+## A sphere in a uniform field
+
+::: exercise exr:bnd-charged-ball-force {level=2 kind=derivation}
+The field pulls on each square metre of the surface of a conductor with the force $\sigma^2/(2\varepsilon_0)$, along the outward normal; Chapter 5 derives this from the stress of the field. (a) For the charged ball of @eq:bnd-charged-ball, write the $z$ part of the pull on a ring between $\theta$ and $\theta + \mathrm{d}\theta$, and integrate over the ball. Show that the net force is $QE_0$. (b) For the neutral ball, find the pull on the upper half, $0 < \theta < 90°$. Why does the ball as a whole feel no force? (c) A drop of water of radius \qty{1}{mm} hangs in the field of \qty{100}{kV/m} below a thundercloud. Compare the pull of (b) with the force $2\pi a\gamma$ with which the surface tension $\gamma = \qty{0.072}{N/m}$ holds the two halves of the drop together.
+:::
+
+::: exercise exr:bnd-carnegie-current {level=2 kind=data}
+The hourly values of the fair-weather field of cruise VII in the data set `carnegie-curve` (@fig:bnd-carnegie) are 156.1, 152.2, 144.3 and \qty{134.4}{V/m} at 19.5, 20.5, 21.5 and 22.5 hours UT [@harrison2020]. (a) Find the charge of the Earth at each hour, with $4\pi\varepsilon_0R^2 = \qty{4516}{C}$ for each volt per metre. (b) Find the largest rate of change of the charge from one hour to the next, in amperes. (c) The charge leaks away through the air with the time $\tau = \qty{580}{s}$ of @sec:bnd-spheres, so the leak current is $Q/\tau$. Find it at 19.5 and at 22.5 hours UT. With the rate of (b) next to each hour, find the current $I_\mathrm{s} = Q/\tau + \mathrm{d}Q/\mathrm{d}t$ that the thunderstorms must carry. (d) How far is $I_\mathrm{s}$ from the leak current? What does that tell you about how closely the field follows the storms? (e) Do the same for all 24 hours of the file, with the rate from the hour before to the hour after, and find the least and the largest storm current over the day.
+:::
+
+::: exercise exr:bnd-lightning-rod {level=3 kind=estimation}
+A lightning rod \qty{10}{m} high and \qty{1}{cm} in radius stands on flat ground in a vertical field $E_0$. (a) Model the rod with its image as a prolate spheroid of metal with the half axes $c = \qty{10}{m}$ and $b = \qty{1}{cm}$. For a long spheroid $n_z \approx (b/c)^2[\ln(2c/b) - 1]$. Find the factor at the tip. (b) Find the radius of curvature $b^2/c$ of the tip of this spheroid, and say why a real rod with a round end of radius $b$ has a much smaller factor. (c) With the charge per length of @exr:bnd-person-under-line, a rod with a round end has a factor near $(h/b)/\ln(2h/b)$. Find it. (d) Corona starts near \qty{3}{MV/m}. Find the field $E_0$ at which it starts on each model, and compare with the fair-weather field and with the field of \qty{10}{kV/m} under a storm.
+:::
+
+## A cylinder in a uniform field
+
+::: exercise exr:bnd-ellipse {level=3 kind=derivation}
+The map $z = \zeta + k/\zeta$, with $k$ real, takes the circle $|\zeta| = R$ in the plane of $\zeta$ to an ellipse in the plane of $z$ (@fig:bnd-exr-ellipse). (a) Show that the ellipse has the half axes $a_x = R + k/R$ and $a_y = R - k/R$, so that $R = (a_x + a_y)/2$. (b) Show that the complex potential $F = -E_0(\zeta - R^2/\zeta)$ has $\operatorname{Re}F = 0$ on the ellipse, and that $\operatorname{Re}F \to -E_0x$ far away. So it is the potential of a conducting elliptic cylinder in the field $E_0$ along $x$. (c) The field is $|\mathrm{d}F/\mathrm{d}z| = |\mathrm{d}F/\mathrm{d}\zeta|/|\mathrm{d}z/\mathrm{d}\zeta|$. Find it at the tip $\zeta = R$, and show that it is $(1 + a_x/a_y)E_0$, @eq:bnd-ellipse. (d) Do the same for $F = -E_0(\zeta + R^2/\zeta)$, a cylinder that carries no current, and find the field at its sides.
+:::
+
+::: figure fig:bnd-exr-ellipse {fig=e4-01-exr-ellipse width=1}
+The map of @exr:bnd-ellipse. (a) The plane of $\zeta$: the circle $|\zeta| = R$ (ink) and the equipotentials of $-E_0(\zeta - R^2/\zeta)$ round it (grey). (b) The plane of $z$ after the map $z = \zeta + k/\zeta$ with $k = R^2/2$: the circle has become an ellipse with $a_x/a_y = 3$, and the same curves are the equipotentials round it. The points $\zeta = \pm R$ go to the tips $z = \pm a_x$ (dots).
+:::
+
+::: exercise exr:bnd-tin-frequency {level=2 kind=computation}
+Take the double layer of a bare tin as a pure capacitance $C$ per square metre, so that $\ell = -\mathrm{i}\ell_0$ in @eq:bnd-surface-layer with $\ell_0 = \sigma/(\omega C)$. (a) Show that the field at the front is $|1 + K|E_0 = 2E_0/\sqrt{1 + (\ell_0/a)^2}$, and find the field at the side. (b) With $\sigma = \qty{0.05}{S/m}$ and $C = \qty{0.1}{F/m^2}$, find the frequency at which the front factor of the tin of \qty{10}{mm} has fallen to 1.9, and the frequency at which it is 1. (c) A meter is specified only from 40 to \qty{400}{Hz}. Is \qty{300}{Hz} good enough for the lab with the tin of \qty{73}{mm}? (d) What does the meter read at the front of the tin of \qty{10}{mm} at \qty{10}{Hz}, and what does a sound card see that the meter does not?
+:::
+
+## The real tray on a grid
+
+::: exercise exr:bnd-tray-length {level=2 kind=computation}
+@fig:bnd-exr-length gives the change of the field at the front of the bare tin of \qty{73}{mm}, from the series of @sec:bnd-relaxation, in trays \qty{30}{cm} wide and of the length $L$ from 36 to \qty{90}{cm}: $+3.20$, $+1.50$, $+0.44$, $-0.85$ and $-1.60$ % at $L = 0.36$, $0.45$, $0.54$, $0.72$ and \qty{0.90}{m}. (a) Plot the change against $1/L$, fit a line, and find where it meets $1/L = 0$. Compare with the $-4.5$ % of the walls only. (b) In a thin sheet a small conducting disc of area $A$ raises the conductance of a strip of length $L$ and width $W$ by the part $2A/(LW)$. Explain why the field near the tin rises by the same part when the voltage between the foils is fixed. (c) Compare the slope of your line with $2\pi a^2/W$. (d) How long must the tray be for the field at the front to be within 1 % of the walls only?
+:::
+
+::: figure fig:bnd-exr-length {fig=e4-01-exr-length width=0.8}
+The change of the field at the front of a bare tin of \qty{73}{mm} from its open-water value $2E_0$, in per cent, in a tray \qty{30}{cm} wide, against the length $L$ of the tray (dots, from the series). The dashed line is the walls only, $-4.5$ %, which an endless tray reaches.
+:::
+
+## The lab
+
+::: exercise exr:bnd-probe-length {level=2 kind=derivation}
+The probe of @lab:bnd-can-in-tray has two pins at the distance $2\delta$ apart, and it reads the difference of the potential between them divided by $2\delta$ (@fig:bnd-exr-probe). (a) Use @eq:bnd-cyl-conductor to show that on the axis in front of a bare tin in open water, with its centre at the distance $s$ from the axis, it reads $E_0[1 + a^2/(s^2 - \delta^2)]$. (b) Use @eq:bnd-cyl-insulator to show that across at the side of a taped tin, with the pins along the field, it reads $E_0[1 + a^2/(s^2 + \delta^2)]$. (c) For $a = \qty{36.5}{mm}$, $\delta = \qty{2.5}{mm}$ and the centre \qty{5}{mm} from the surface, find by how much each reading differs from the field at the centre of the probe. (d) How far from the surface must the centre be for the difference to be below 0.1 %?
+:::
+
+::: figure fig:bnd-exr-probe {fig=e4-01-exr-probe width=0.8}
+The probe of two pins at the distance $2\delta$ apart near a tin of radius $a$, seen from above, with the field $E_0$ from left to right. On the axis in front of the bare tin the pins lie along the line of the field (ink dots); at the side of the taped tin they lie along the field too, across the line from the centre (accent dots). The distance $s$ runs from the axis of the tin to the centre of the probe.
+:::

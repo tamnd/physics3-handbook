@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-07-johnson-data.py in Vietnamese.
+'A graph of 23 points, the value of Boltzmann''s constant from each run of Johnson''s Table I, against the number of the run from 1 to 23, on a scale from 0.8 to 1.8 times 10 to the minus 23 joules per kelvin. The points scatter between 0.95 and 1.70. A solid line marks their mean, 1.27, and a dashed line higher up marks the exact value of today, 1.38.': 'Một đồ thị gồm 23 điểm, giá trị của hằng số Boltzmann từ mỗi lần đo trong Bảng I của Johnson, theo số thứ tự của lần đo từ 1 đến 23, trên thang từ 0,8 đến 1,8 nhân 10 mũ trừ 23 jun trên kelvin. Các điểm tản mát giữa 0,95 và 1,70. Một đường liền đánh dấu giá trị trung bình của chúng, 1,27, và một đường nét đứt cao hơn đánh dấu giá trị chính xác ngày nay, 1,38.'
+'$\mathrm{mean}\ 1.27$': '$\text{trung bình}\ 1{,}27$'
+'$\mathrm{exact}\ 1.380649$': '$\text{chính xác}\ 1{,}380649$'

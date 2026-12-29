@@ -1,0 +1,11 @@
+key: mackay2003
+type: book
+authors: [David J. C. MacKay]
+title: "Information Theory, Inference, and Learning Algorithms"
+publisher: Cambridge University Press
+address: Cambridge
+year: 2003
+isbn: 978-0-521-64298-9
+url: https://www.inference.org.uk/itila/book.html
+open: true
+note: A physicist's text on inference. Its chapters on Monte Carlo methods explain the Metropolis algorithm, the slow progress of a random walk and Hamiltonian Monte Carlo with short examples. The book is free to read online.

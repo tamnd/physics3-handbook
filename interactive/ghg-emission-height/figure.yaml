@@ -1,0 +1,58 @@
+# B2, chapter 3, fig:ghg-emission-height. The temperature of the air against height, as in
+# figs/B2/b2-03-emission-height.py. The reader adds carbon dioxide, n doublings, and lets the planet warm by a share
+# of Gamma dz. More gas lifts the emission height by dz = n 5.35 ln 2/(lambda_P Gamma), lambda_P = 3.78 W/(m^2 K),
+# Gamma = 6.5 K/km (eq:ghg-lift): 151 m for a doubling. The output to space is 241.2 W/m^2 - lambda_P (Gamma dz - dT).
+# The lift and the warming are drawn ten times larger, as in the still picture. At the start, one doubling and the
+# full warming, it is the still picture.
+inputs:
+  - key: n
+    label:
+      en: "Carbon dioxide added, in doublings"
+      vi: "Lượng cacbon điôxit thêm vào, tính bằng số lần nhân đôi"
+    min: 0.25
+    max: 2
+    step: 0.25
+    start: 1
+  - key: p
+    label:
+      en: "Warming allowed, as a share of <var>Γ</var>Δ<var>z</var> (%)"
+      vi: "Độ nóng lên cho phép, tính theo phần của <var>Γ</var>Δ<var>z</var> (%)"
+    min: 0
+    max: 100
+    step: 10
+    start: 100
+readout:
+  - key: dz
+    label:
+      en: "lift of the emission height, Δ<var>z</var>"
+      vi: "độ nâng của độ cao phát xạ, Δ<var>z</var>"
+    unit: "m"
+    digits: 0
+  - key: ts
+    label:
+      en: "temperature of the surface, <var>T</var><sub>s</sub>"
+      vi: "nhiệt độ bề mặt, <var>T</var><sub>s</sub>"
+    unit: "K"
+    digits: 2
+  - key: out
+    label:
+      en: "infrared sent to space"
+      vi: "bức xạ hồng ngoại gửi ra vũ trụ"
+    unit: "W/m²"
+    digits: 1
+say:
+  short:
+    en: "The new emission height lies in air colder than the emission temperature. The planet sends out less than the 241.2 W/m² it takes in, so it warms."
+    vi: "Độ cao phát xạ mới nằm trong lớp không khí lạnh hơn nhiệt độ phát xạ. Hành tinh phát ra ít hơn 241,2 W/m² mà nó nhận vào, nên nó nóng lên."
+  balance:
+    en: "The air has warmed by ΓΔz. The new emission height is back at the emission temperature, and the planet sends out what it takes in."
+    vi: "Không khí đã nóng lên một lượng ΓΔz. Độ cao phát xạ mới lại có nhiệt độ phát xạ, và hành tinh phát ra đúng bằng phần nó nhận vào."
+# Section 4: one doubling lifts the emission height by 3.71/(3.78 x 6.5) km = 151 m; Gamma dz = 0.98 K, so the surface
+# reaches 288.98 K and the output is back at 241.2 W/m^2. With no warming the output is 241.2 - 3.71 = 237.5 W/m^2.
+checks:
+  - in: {n: 1, p: 100}
+    out: {dz: 150.92948376050902, ts: 288.9810416444433, out: 241.2, say: balance}
+  - in: {n: 1, p: 0}
+    out: {dz: 150.92948376050902, ts: 288, out: 237.49166258400427, say: short}
+  - in: {n: 2, p: 50}
+    out: {dz: 301.85896752101803, ts: 288.9810416444433, out: 237.49166258400427, say: short}

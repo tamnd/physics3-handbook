@@ -32,13 +32,13 @@ Cuốn sách của ông vẽ hệ này ở trang 158, dưới nhan đề "Nova m
 Hai cách sắp xếp của cùng những chuyển động, không theo tỉ lệ. (a) Copernicus, với Mặt Trời ở tâm. (b) Hệ Tycho, vẽ lại từ trang 158 của ông [@brahe1922, p. 158], với Trái Đất ở tâm và các hành tinh đi quanh Mặt Trời. Trong cả hai hình, đường nối từ Trái Đất đến Sao Hỏa là như nhau ở mọi thời điểm.
 :::
 
-Hệ Tycho là một lựa chọn về cái gì đứng yên. Đặt Mặt Trời ở gốc toạ độ, và cho Trái Đất ở $\mathbf{r}_\mathrm{E}(t)$ và một hành tinh ở $\mathbf{r}_\mathrm{P}(t)$, như ở Copernicus. Hành tinh nhìn từ Trái Đất khi đó ở $\mathbf{r}_\mathrm{P} - \mathbf{r}_\mathrm{E}$. Bây giờ dời gốc toạ độ đến Trái Đất và giữ nó ở đó. Mặt Trời ở $-\mathbf{r}_\mathrm{E}(t)$ và đi quanh Trái Đất mỗi năm một vòng, còn hành tinh ở $-\mathbf{r}_\mathrm{E} + \mathbf{r}_\mathrm{P}$, cùng một vectơ. Cho các quỹ đạo quanh Mặt Trời có cùng kích thước và chu kì trong cả hai hệ. Khi đó mọi hướng và mọi khoảng cách nhìn từ Trái Đất đều như nhau. Không phép đo vị trí của các hành tinh trên bầu trời nào có thể phân xử giữa hai hệ. Lựa chọn dựa vào vật lí học, vào Kinh Thánh và vào các ngôi sao.
+Hệ Tycho là một lựa chọn về cái gì đứng yên. Đặt Mặt Trời ở gốc tọa độ, và cho Trái Đất ở $\mathbf{r}_\mathrm{E}(t)$ và một hành tinh ở $\mathbf{r}_\mathrm{P}(t)$, như ở Copernicus. Hành tinh nhìn từ Trái Đất khi đó ở $\mathbf{r}_\mathrm{P} - \mathbf{r}_\mathrm{E}$. Bây giờ dời gốc tọa độ đến Trái Đất và giữ nó ở đó. Mặt Trời ở $-\mathbf{r}_\mathrm{E}(t)$ và đi quanh Trái Đất mỗi năm một vòng, còn hành tinh ở $-\mathbf{r}_\mathrm{E} + \mathbf{r}_\mathrm{P}$, cùng một vectơ. Cho các quỹ đạo quanh Mặt Trời có cùng kích thước và chu kì trong cả hai hệ. Khi đó mọi hướng và mọi khoảng cách nhìn từ Trái Đất đều như nhau. Không phép đo vị trí của các hành tinh trên bầu trời nào có thể phân xử giữa hai hệ. Lựa chọn dựa vào vật lí học, vào Kinh Thánh và vào các ngôi sao.
 
 ## Sao chổi năm 1577
 
 Những người theo Aristotle, phái Tiêu dao, đặt các sao chổi ở rất thấp dưới Mặt Trăng, "trong vùng trên của không khí" [@brahe1922, p. 95], bản dịch của chúng tôi. Tycho kiểm tra điều này với sao chổi năm 1577. Ông viết rằng chuyển động của sao chổi giữ trong vùng ê-te, "và hoàn toàn không ở trong quả cầu dưới Mặt Trăng và thuộc về các nguyên tố" [@brahe1922, p. 94], bản dịch của chúng tôi. Phép thử của ông là thị sai ngày.
 
-Một người quan sát đứng trên bề mặt Trái Đất chứ không ở tâm của nó. Khi Trái Đất quay, người quan sát được mang đi quanh một vòng tròn cỡ Trái Đất. Khi đó một vật ở gần Trái Đất dịch đi so với các ngôi sao phía sau nó, và độ dịch lớn nhất khi ở gần chân trời. Với một vật cách tâm Trái Đất một khoảng $d$, nhìn dưới góc $z$ tính từ thiên đỉnh, thị sai $\pi$ thoả mãn
+Một người quan sát đứng trên bề mặt Trái Đất chứ không ở tâm của nó. Khi Trái Đất quay, người quan sát được mang đi quanh một vòng tròn cỡ Trái Đất. Khi đó một vật ở gần Trái Đất dịch đi so với các ngôi sao phía sau nó, và độ dịch lớn nhất khi ở gần chân trời. Với một vật cách tâm Trái Đất một khoảng $d$, nhìn dưới góc $z$ tính từ thiên đỉnh, thị sai $\pi$ thỏa mãn
 $$
 \sin \pi = \frac{R}{d}\,\sin z,
 $$ {#eq:nas-daily-parallax}

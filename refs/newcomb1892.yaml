@@ -1,0 +1,12 @@
+key: newcomb1892
+type: article
+authors: [Simon Newcomb]
+title: On the dynamics of the Earth's rotation, with respect to the periodic variations of latitude
+journal: Monthly Notices of the Royal Astronomical Society
+volume: 52
+number: 5
+year: 1892
+pages: 336-341
+doi: 10.1093/mnras/52.5.336
+open: true
+note: Newcomb shows that a yielding Earth and the motion of the oceans make the free wobble of the pole slower than Euler's ten months of a rigid Earth, which explains the period that Chandler found. M3 Chapter 7 uses it in sec:rgd-free-top.

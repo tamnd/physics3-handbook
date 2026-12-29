@@ -1,0 +1,78 @@
+# F6, chapter 6, fig:mce-blocks (sec:mce-binning). The error of a mean from blocks, for an AR(1) chain of 4096
+# steps. You set the correlation phi of the chain and the length b = 2^k of the blocks. The numbers of the chain
+# come from a fixed seed, so the same sliders give the same chain. The start, phi = 0.9 and b = 16, is the still
+# figs/F6/f6-06-blocks.py: 256 blocks give the error 0.047, against the true error 0.068.
+inputs:
+  - key: phi
+    label:
+      en: "Correlation of neighbouring steps, <var>φ</var>"
+      vi: "Hệ số tương quan của hai bước liền nhau, <var>φ</var>"
+    min: 0
+    max: 0.99
+    step: 0.01
+    start: 0.9
+  - key: k
+    label:
+      en: "Length of a block, <var>b</var> = 2<sup><var>k</var></sup>, with <var>k</var>"
+      vi: "Độ dài một khối, <var>b</var> = 2<sup><var>k</var></sup>, với <var>k</var>"
+    min: 0
+    max: 9
+    step: 1
+    start: 4
+readout:
+  - key: b
+    label:
+      en: "Steps in a block"
+      vi: "Số bước trong một khối"
+    digits: 0
+  - key: blocks
+    label:
+      en: "Number of blocks"
+      vi: "Số khối"
+    digits: 0
+  - key: err
+    label:
+      en: "Error of the mean from the blocks"
+      vi: "Sai số của giá trị trung bình tính từ các khối"
+    digits: 4
+  - key: truth
+    label:
+      en: "True error of the mean"
+      vi: "Sai số thật của giá trị trung bình"
+    digits: 4
+say:
+  short:
+    en: "The blocks are too short: neighbouring block means are still correlated, and the error comes out too small."
+    vi: "Các khối quá ngắn: trung bình của hai khối liền nhau vẫn còn tương quan, nên sai số tính ra quá nhỏ."
+  plateau:
+    en: "The blocks are long enough: the error from the blocks has reached its plateau, the true error."
+    vi: "Các khối đủ dài: sai số tính từ các khối đã lên tới bình nguyên của nó, tức là sai số thật."
+  few:
+    en: "Too few blocks: the spread of so few block means is itself uncertain, and the error jumps about."
+    vi: "Quá ít khối: độ tản mát của số ít trung bình khối này tự nó đã bất định, nên sai số nhảy lung tung."
+# The values, from node on server3 with the model of figure.js.
+checks:
+  # the start: the still
+  - in: {}
+    out: {b: 16, err: 0.04670336797303493, truth: 0.06810779599282303, blocks: 256, say: short}
+  # blocks of one step: the naive error
+  - in: {k: 0}
+    out: {b: 1, err: 0.015297500572067132, truth: 0.06810779599282303, blocks: 4096, say: short}
+  - in: {k: 2}
+    out: {b: 4, err: 0.02857617749470552, truth: 0.06810779599282303, blocks: 1024, say: short}
+  # longer blocks climb toward the true error
+  - in: {k: 6}
+    out: {b: 64, err: 0.06327454486558734, truth: 0.06810779599282303, blocks: 64, say: short}
+  # eight blocks of 512 steps: too few
+  - in: {k: 9}
+    out: {b: 512, err: 0.05270271387661674, truth: 0.06810779599282303, blocks: 8, say: few}
+  # no correlation: every block length gives the true error
+  - in: {phi: 0}
+    out: {b: 16, err: 0.015342526966867696, truth: 0.015625, blocks: 256, say: plateau}
+  - in: {phi: 0.5, k: 2}
+    out: {b: 4, err: 0.021789592480479625, truth: 0.027063293868263706, blocks: 1024, say: short}
+  # tau = 99.5: the chain is too short for any plateau
+  - in: {phi: 0.99, k: 4}
+    out: {b: 16, err: 0.05580432400103124, truth: 0.22041774968227934, blocks: 256, say: short}
+  - in: {phi: 0.99, k: 7}
+    out: {b: 128, err: 0.13446184185216814, truth: 0.22041774968227934, blocks: 32, say: short}

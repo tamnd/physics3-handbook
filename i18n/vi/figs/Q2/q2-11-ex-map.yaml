@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-11-ex-map.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'A square drum with x and y from 0 to 1. Around each of four dots, at 0.30 and 0.70 in both directions, closed lines for the values 4, 3 and 2 are nested. The line for 1 runs near the edge around all four dots, and a second one runs around the middle.': 'Một mặt trống hình vuông với x và y từ 0 đến 1. Quanh mỗi chấm trong bốn chấm, ở 0,30 và 0,70 theo cả hai phương, có các đường kín lồng vào nhau cho các giá trị 4, 3 và 2. Đường của giá trị 1 chạy gần mép, vòng quanh cả bốn chấm, và một đường thứ hai của giá trị này chạy quanh điểm giữa.'

@@ -46,7 +46,7 @@ phbFigure("rdp-precession", (function () {
       out.push(tx("it", X1 + 14, YB + 4, "t", "start"));
       out.push(tx("lab", X0 + 8, YT - 6, '<tspan class="it">λ</tspan> (°)', "start"));
       out.push(ln("line", X(-200), Y(trueLon(-200)), X(200), Y(trueLon(200))));
-      out.push(tx("lab", X(150) - 4, Y(trueLon(150)) - 6, vi ? "thực" : "true", "end"));
+      out.push(tx("lab", X(60) - 2, Y(trueLon(60)) - 6, vi ? "thực" : "true", "end"));
       out.push(ln("alt", X(-200), Y(rule(-200)), X(200), Y(rule(200))));
       out.push(tx("lab", X(-40) + 4, Y(rule(-40)) + 15, vi ? "1° trong 100 năm" : "1° in 100 years", "start"));
       out.push(ln("ref", X(v.t), YB, X(v.t), YT));

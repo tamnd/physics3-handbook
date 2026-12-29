@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng và hiệu ứng Doppler
 source: content/R1-special-relativity/10-light-and-doppler/index.md
-source_hash: "a8486332"
+source_hash: "7a1ccefd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bây giờ hãy nhìn ánh sáng mà đèn phát từ điểm ngay phía trên b
 
 Sự dịch chuyển của một ngọn đèn đi cắt ngang tầm nhìn của bạn thì nhỏ, còn sự dịch chuyển của ánh sáng khi đèn tới gần và khi đèn đi xa thì lớn. Muốn thấy sự dịch chuyển nhỏ, bạn phải khử những sự dịch chuyển lớn. Năm 1938, Herbert Ives và G. R. Stilwell đã làm được điều đó với các nguyên tử hydro chuyển động trong một ống, và kết quả của họ là phép đo đầu tiên cho thấy đồng hồ của các nguyên tử chuyển động chạy chậm [@ives1938].
 
-Tần số của ánh sáng thay đổi thế nào theo tốc độ và hướng của nguồn? Vì sao ánh sáng của một nguồn nhanh dồn về phía trước, như chùm sáng của đèn pha? Và Ives và Stilwell đã thấy gì năm 1938? Chương này trả lời các câu hỏi đó bằng động lượng bốn chiều của photon. Chương tìm hệ số Doppler dọc theo đường thẳng và ở mọi góc, rồi tìm quang sai của ánh sáng. Sau đó chương chuyển sang thí nghiệm năm 1938 và các phiên bản hiện đại của nó, sang dịch chuyển đỏ của các quasar và những tia phụt trông như chuyển động nhanh hơn ánh sáng. Một bài thực hành làm việc với tín hiệu của các vệ tinh dẫn đường.
+Tần số của ánh sáng thay đổi thế nào theo tốc độ và hướng của nguồn? Vì sao ánh sáng của một nguồn nhanh dồn về phía trước, như chùm sáng của đèn pha? Và Ives và Stilwell đã thấy gì năm 1938? Chương này trả lời các câu hỏi đó bằng động lượng bốn chiều của photon. Chương tìm hệ số Doppler dọc theo đường thẳng và ở mọi góc, rồi tìm quang sai của ánh sáng. Sau đó chương chuyển sang thí nghiệm năm 1938 và các phiên bản hiện đại của nó (@sec:dop-ives-stilwell), sang dịch chuyển đỏ của các quasar và những tia vật chất trông như chuyển động nhanh hơn ánh sáng (@sec:dop-astronomy). Một bài thực hành làm việc với tín hiệu của các vệ tinh dẫn đường (@sec:dop-gnss-lab).
 
 Chương này dùng tốc độ của các tín hiệu giữa hai hệ quy chiếu (@eq:twn-signal-rate), phép chuyển hệ của một vectơ bốn chiều (@eq:fvc-boost) và hệ thức giữa năng lượng và động lượng, hệ thức này cho $E = pc$ với một hạt không có khối lượng (@eq:emc-relation).
 
@@ -29,7 +29,7 @@ Sau chương này bạn có thể:
 - tìm góc mà theo đó một nguồn chuyển động không cho dịch chuyển nào;
 - suy ra quang sai của ánh sáng, và tính hình nón mà một nguồn nhanh phát một nửa số photon của nó vào trong;
 - đọc các dịch chuyển của các vạch trong thí nghiệm của Ives và Stilwell như một phép thử sự giãn thời gian;
-- tính tốc độ biểu kiến của một tia phụt trên bầu trời, và giải thích vì sao nó có thể vượt quá $c$;
+- tính tốc độ biểu kiến của một tia vật chất trên bầu trời, và giải thích vì sao nó có thể vượt quá $c$;
 - đọc dịch chuyển Doppler của một vệ tinh dẫn đường từ điện thoại, và so sánh nó với tốc độ của vệ tinh.
 
 ## Bạn đã sẵn sàng chưa?

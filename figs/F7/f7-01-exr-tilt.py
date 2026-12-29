@@ -27,7 +27,7 @@ def tilt(c):
     a, b = (DIST - EX, -EY), (DIST + EX, EY)
     c.segment((DIST, -HW), (DIST, HW), color="muted", width=0.6, dash="dashed")
     c.segment(a, b, color="accent", width=2.0)
-    c.angle((DIST, 0), b, (DIST, HW), r"\alpha", r=30)
+    c.angle((DIST, 0), a, (DIST, -HW), r"\alpha", r=26)
     for p in (a, b):
         c.segment(HOLE, p, color="ink", width=0.4)
     ph.dimension(c, (0, -HW - 0.25), (DIST, -HW - 0.25), "d")
@@ -35,5 +35,5 @@ def tilt(c):
     c.helper(b, (DIST + 0.6, EY))
     c.helper(a, (DIST + 0.6, -EY))
     ph.dimension(c, (DIST - 0.45 - EX, -HW), (DIST - 0.45 - EX, HW))
-    c.label((DIST - 0.45 - EX, 0.35), "w", pos=180, color="ink")
+    c.label((DIST - 0.45 - EX, 0.2), "w", pos=180, color="ink")
     c.view(-0.2, DIST + 1.5, -HW - 0.5, HW + 0.2)

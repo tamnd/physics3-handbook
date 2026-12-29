@@ -10,6 +10,9 @@ box_series(x, y, z)  the potential of a cube of side 1 with the face z = 1 at V0
 power_line(x)        the RMS field at the ground in V/m under the three phases of sec:bnd-lines (400 kV, h = 12 m,
                      8 m apart, r_eq = 0.21 m), from the coefficients of potential with the images in the ground;
                      power_line_one(x) is one phase at 231 kV by itself. charges() gives the three |lambda| in C/m.
+tray_series(L, W, a, s)  the potential and the lines of current round a round body at the centre of a tray with
+                     foils at the ends and side walls (sec:bnd-relaxation), as a series in r^k cos k phi fitted to
+                     the boundary; s = -1 for a bare tin, +1 for a taped one.
 """
 
 import cmath
@@ -97,3 +100,40 @@ def power_line(x):
 
 def power_line_one(x):
     return LAMBDA_ONE * 2 * H_LINE / (x * x + H_LINE ** 2) / (2 * math.pi * EPS0)
+
+
+def tray_series(length, width, a, s, nk=41, m=1200):
+    """The potential of a round body of radius a at the centre of a tray length x width, with the foils at
+    x = -+length/2 at V = -+1/2 (so E0 = 1/length far from the body) and side walls y = +-width/2 that carry no
+    current. s = -1 for a conductor, +1 for an insulator. V = sum over odd k of c_k (rho^k + s alpha^2k rho^-k)
+    cos k phi with rho = r/R0 and alpha = a/R0, fitted by least squares to V = 1/2 on the foil and dV/dy = 0 on the
+    wall at m points each; symmetry does the rest. Gives back (V, psi, res): V(x, y) and its conjugate psi(x, y),
+    whose level lines are the lines of current, both for arrays, and the largest misfit on the boundary."""
+    ks = np.arange(1, 2 * nk, 2)
+    t = (np.arange(m) + 0.5) / m
+    r0 = 0.5 * math.hypot(length, width)
+    al = a / r0
+    xe, ye = np.full(m, length / 2), t * width / 2
+    r, ph = np.hypot(xe, ye) / r0, np.arctan2(ye, xe)
+    ae = np.stack([(r ** k + s * al ** (2 * k) * r ** -k) * np.cos(k * ph) for k in ks], 1)
+    xw, yw = t * length / 2, np.full(m, width / 2)
+    r, ph = np.hypot(xw, yw) / r0, np.arctan2(yw, xw)
+    cols = []
+    for k in ks:
+        f, g = r ** k, s * al ** (2 * k) * r ** -k
+        cols.append(np.sin(ph) * k / r * (f - g) * np.cos(k * ph) - np.cos(ph) / r * (f + g) * k * np.sin(k * ph))
+    aw = np.stack(cols, 1)
+    amat = np.vstack([ae, aw])
+    rhs = np.concatenate([np.full(m, 0.5), np.zeros(m)])
+    coef = np.linalg.lstsq(amat, rhs, rcond=None)[0]
+    res = float(np.abs(amat @ coef - rhs).max())
+
+    def v(x, y):
+        rr, pp = np.hypot(x, y) / r0, np.arctan2(y, x)
+        return sum(c * (rr ** k + s * al ** (2 * k) * rr ** -k) * np.cos(k * pp) for c, k in zip(coef, ks))
+
+    def psi(x, y):
+        rr, pp = np.hypot(x, y) / r0, np.arctan2(y, x)
+        return sum(c * (rr ** k - s * al ** (2 * k) * rr ** -k) * np.sin(k * pp) for c, k in zip(coef, ks))
+
+    return v, psi, res

@@ -1,0 +1,12 @@
+key: duane1987
+type: article
+authors: [Simon Duane, A. D. Kennedy, Brian J. Pendleton, Duncan Roweth]
+title: "Hybrid Monte Carlo"
+journal: Physics Letters B
+volume: 195
+number: 2
+year: 1987
+pages: 216-222
+doi: 10.1016/0370-2693(87)91197-X
+open: false
+note: Joins molecular dynamics with a Metropolis test at the end of each trajectory, so that the errors of the step leave the distribution exact; written for lattice field theory. F6 Chapter 5 starts its section on Hamiltonian Monte Carlo from it.

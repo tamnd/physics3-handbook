@@ -81,7 +81,7 @@ Now you can say what is wrong with an atom that has all its electrons in 1s. The
 The energy that removes one electron. The dots are measured [@kramida2026]. The line is calculated for atoms in which all electrons may sit in 1s.
 :::
 
-In neon the ten electrons fill the lowest states: two in 1s, two in 2s and six in 2p. The eleventh electron of sodium finds all of them taken. It must go to 3s, far outside, and there it is easy to remove. Two questions are left open. Why do 2s and 2p together make a complete shell? And why is this electron bound with $\qty{5.1}{eV}$, and not with the $\qty{1.5}{eV}$ of the level 3 in hydrogen? The later sections on many electrons answer them.
+In neon the ten electrons fill the lowest states: two in 1s, two in 2s and six in 2p. The eleventh electron of sodium finds all of them taken. It must go to 3s, far outside, and there it is easy to remove. Two questions are left open. Why do 2s and 2p together make a complete shell? And why is this electron bound with $\qty{5.1}{eV}$, and not with the $\qty{1.5}{eV}$ of the level 3 in hydrogen? @sec:idp-screening and @sec:idp-periodic-table answer them.
 
 ::: check chk:idp-pauli
 1. Can two electrons in one atom agree in $n$, $l$ and $m_l$? Can three?

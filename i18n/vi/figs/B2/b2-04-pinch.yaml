@@ -1,0 +1,8 @@
+# The labels of figs/B2/b2-04-pinch.py in Vietnamese.
+'exhaust gas': 'khí thải'
+'water': 'nước'
+'steam': 'hơi'
+'boils at 311': 'sôi ở 311'
+'pinch, 10 K': 'điểm thắt, 10 K'
+? 'A graph of temperature in degrees Celsius, from 0 to 650, against the heat taken in by the water, in megawatts, from 0 to 400. The exhaust gas runs as a nearly straight line from 599 degrees at the right, at 355 megawatts, down to 149 degrees at 0 on the left. The water starts at 33 degrees at 0, rises along a curve to 311 degrees at 132 megawatts, runs flat at 311 degrees while it boils, to about 270 megawatts, and then rises to 565 degrees at the right. The flat part is labelled boils at 311. Where the flat part begins, the gas is only 10 kelvin above the water, marked as the pinch.'
+: 'Đồ thị nhiệt độ tính bằng độ C, từ 0 đến 650, theo nhiệt lượng nước đã nhận, tính bằng megaoát, từ 0 đến 400. Khí thải chạy theo một đường gần thẳng từ 599 độ ở bên phải, ở 355 megaoát, xuống 149 độ ở 0 bên trái. Nước bắt đầu ở 33 độ ở 0, đi lên theo một đường cong tới 311 độ ở 132 megaoát, nằm ngang ở 311 độ trong lúc sôi, tới khoảng 270 megaoát, rồi đi lên tới 565 độ ở bên phải. Đoạn nằm ngang được ghi sôi ở 311. Nơi đoạn nằm ngang bắt đầu, khí chỉ nóng hơn nước 10 kelvin, được đánh dấu là điểm thắt.'

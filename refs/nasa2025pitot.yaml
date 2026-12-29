@@ -1,0 +1,10 @@
+key: nasa2025pitot
+type: web
+authors: [NASA Glenn Research Center]
+title: Pitot-Static Tube Speedometer
+publisher: NASA Glenn Research Center, Beginner's Guide to Aeronautics
+url: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/pitot-static-tube-speedometer/
+year: 2025
+accessed: 2026-12-29
+open: true
+note: A page of the Beginner's Guide to Aeronautics, last updated on 13 August 2025. Pitot-static tubes, also called Prandtl tubes, serve as speedometers on aircraft. The centre tube points into the flow and gives the total pressure; side holes at right angles to it give the static pressure. A transducer measures the difference, and Bernoulli's equation turns it into the speed, V = sqrt(2 (pt - ps)/rho). At low speed the difference is small and hard to measure; at supersonic speed the assumptions of Bernoulli's equation fail. S15 Chapter 13 uses it in its notes.

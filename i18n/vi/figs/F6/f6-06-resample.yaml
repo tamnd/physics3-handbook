@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-06-resample.py in Vietnamese.
+'data': 'dữ liệu'
+'sample 1': 'mẫu 1'
+'sample 2': 'mẫu 2'
+'sample 3': 'mẫu 3'
+'Four rows of dots on a scale of the period from 1.90 to 2.12 seconds. The top row holds the 15 readings of the long pendulum, with small stacks at 2.00, 2.03 and 2.06 where readings repeat. Each of the three rows below is a sample of 15 readings drawn with replacement, with taller stacks where a reading was drawn more than once. The third sample has a stack of six dots at 1.92 seconds. A short bar under each row marks its mean: 2.024 for the data and 2.007, 2.028 and 1.985 for the samples.': 'Bốn hàng chấm trên một thang chu kì từ 1,90 đến 2,12 giây. Hàng trên cùng chứa 15 số đo của con lắc dài, với những chồng nhỏ ở 2,00, 2,03 và 2,06, nơi các số đo lặp lại. Mỗi hàng trong ba hàng bên dưới là một mẫu 15 số đo rút có hoàn lại, với những chồng cao hơn ở nơi một số đo được rút nhiều hơn một lần. Mẫu thứ ba có một chồng sáu chấm ở 1,92 giây. Một vạch ngắn dưới mỗi hàng đánh dấu trung bình của hàng ấy: 2,024 cho dữ liệu và 2,007, 2,028 và 1,985 cho các mẫu.'

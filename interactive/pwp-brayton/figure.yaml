@@ -1,0 +1,77 @@
+# B2, chapter 4, fig:pwp-brayton-eta. The efficiency of a gas turbine against its pressure ratio, as in
+# figs/B2/b2-04-brayton-eta.py, with air at 288.15 K and gamma = 1.4. The reader sets the pressure ratio, the
+# hottest temperature T_3 and the loss of each machine. The readout gives the ideal efficiency (eq:pwp-brayton), the
+# efficiency with the losses, the share of the work of the turbine that the compressor takes, and the temperature of
+# the exhaust.
+inputs:
+  - key: r
+    label:
+      en: "Pressure ratio, <var>r</var><sub>p</sub>"
+      vi: "Tỉ số áp suất, <var>r</var><sub>p</sub>"
+    min: 2
+    max: 40
+    step: 0.5
+    start: 20
+  - key: t3
+    label:
+      en: "Hottest temperature of the gas, <var>T</var><sub>3</sub> (K)"
+      vi: "Nhiệt độ cao nhất của khí, <var>T</var><sub>3</sub> (K)"
+    min: 1000
+    max: 1800
+    step: 10
+    start: 1644
+  - key: loss
+    label:
+      en: "Loss of the compressor and of the turbine (%)"
+      vi: "Tổn hao của máy nén và của tuabin (%)"
+    min: 0
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: ideal
+    label:
+      en: "efficiency of the ideal cycle"
+      vi: "hiệu suất của chu trình lí tưởng"
+    unit: ""
+    digits: 3
+  - key: eta
+    label:
+      en: "efficiency with the losses, <var>η</var>"
+      vi: "hiệu suất khi có tổn hao, <var>η</var>"
+    unit: ""
+    digits: 3
+  - key: back
+    label:
+      en: "work of the compressor over work of the turbine, <var>w</var><sub>c</sub>/<var>w</var><sub>t</sub>"
+      vi: "công của máy nén chia cho công của tuabin, <var>w</var><sub>c</sub>/<var>w</var><sub>t</sub>"
+    unit: ""
+    digits: 2
+  - key: t4
+    label:
+      en: "temperature of the exhaust, <var>T</var><sub>4</sub>"
+      vi: "nhiệt độ khí thải, <var>T</var><sub>4</sub>"
+    unit: "K"
+    digits: 0
+say:
+  ideal:
+    en: "With no losses the efficiency depends only on the pressure ratio, not on the hottest temperature."
+    vi: "Khi không có tổn hao, hiệu suất chỉ phụ thuộc vào tỉ số áp suất, không phụ thuộc vào nhiệt độ cao nhất."
+  lossy:
+    en: "With losses a hotter gas pays: it keeps the work of the turbine well above the work of the compressor."
+    vi: "Khi có tổn hao, khí nóng hơn có lợi: nó giữ cho công của tuabin lớn hơn hẳn công của máy nén."
+  nowork:
+    en: "The compressor needs all the work of the turbine, or more: no net work is left."
+    vi: "Máy nén cần hết công của tuabin, thậm chí hơn: không còn công có ích."
+# Section 3: at a ratio of 20 and 1644 K the ideal cycle gives 0.575 and the compressor takes 41 percent of the work
+# of the turbine. With a loss of 10 percent in each machine the efficiency falls to 0.453 and the exhaust leaves at
+# 793 K. At a ratio of 10 the lossy cycle gives 0.393, as in the dashed curve of the still figure.
+checks:
+  - in: {r: 20, t3: 1644, loss: 10}
+    out: {ideal: 0.5751093795080319, eta: 0.452656951394847, t4: 793.0681620799161, say: lossy}
+  - in: {r: 20, t3: 1644, loss: 0}
+    out: {ideal: 0.5751093795080319, back: 0.41251492542902696, t4: 698.5201800887957, say: ideal}
+  - in: {r: 10, t3: 1644, loss: 10}
+    out: {eta: 0.39254908896361607, say: lossy}
+  - in: {r: 40, t3: 1000, loss: 20}
+    out: {eta: 0, say: nowork}

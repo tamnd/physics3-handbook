@@ -1,0 +1,7 @@
+# The labels of figs/F6/f6-05-valley.py in Vietnamese.
+'(a)~the valley of $q_0$ and $j_0$': '(a)~thung lũng của $q_0$ và $j_0$'
+'$\text{scale}$': '$\text{tỉ lệ bước}$'
+'$\text{jump}$': '$\text{bước nhảy}$'
+'ensemble': 'tập hợp'
+'(b)~jump of $j_0$ per evaluation': '(b)~bước nhảy của $j_0$ mỗi lần tính'
+'Two graphs. (a) A map of j0, from -4 to 2.5, against q0, from -0.7 to 0.4: a long, thin grey cloud runs from upper left to lower right, and a coloured path of steps covers only part of it. (b) The mean squared jump of j0, from 0 to 0.08, against the step scale from 0.05 to 1 on a logarithmic axis: dots rise from 0.002 to 0.02, labelled with acceptance rates from 79 to 5 percent, all far below a dashed line at 0.0675 for the ensemble.': 'Hai đồ thị. (a) Một bản đồ của j0, từ -4 đến 2,5, theo q0, từ -0,7 đến 0,4: một đám xám dài, mảnh chạy từ phía trên bên trái xuống phía dưới bên phải, và một đường đi màu gồm các bước chỉ phủ một phần của nó. (b) Bước nhảy bình phương trung bình của j0, từ 0 đến 0,08, theo tỉ lệ bước từ 0,05 đến 1 trên một trục lôgarit: các chấm tăng từ 0,002 lên 0,02, ghi kèm tỉ lệ chấp nhận từ 79 đến 5 phần trăm, tất cả đều nằm xa bên dưới một đường nét đứt ở 0,0675 của tập hợp.'

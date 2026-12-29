@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.35pt" height="158.34pt" viewBox="0 0 180.35 158.34">
 <!-- figure m3-07-exr-cube from figs/M3/m3-07-exr-cube.py, function cube; fig:rgd-exr-cube -->
-<metadata id="m3-figure">{"name": "m3-07-exr-cube", "source": "figs/M3/m3-07-exr-cube.py", "function": "cube", "labels": ["fig:rgd-exr-cube"], "sha256": "20dcdac7ce1cebac489b9564b5806c78a0612463ce2ebef0765fb22153435af4", "sidecar": "4c9abb36a1003c0c7d646935755fc4437dd4781a3f6fda6548a6c07e0d6b6fff", "alt": "A cube drawn in space with its near lower corner O. Three arrows x, y and z run from O along the three edges that meet there and on past the cube. A dashed line runs from O through the inside of the cube to the far upper corner. One edge is marked a."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-exr-cube", "source": "figs/M3/m3-07-exr-cube.py", "function": "cube", "labels": ["fig:rgd-exr-cube"], "sha256": "adb7a56f8c596c9c698cf1de3726509ff8afd3f15d3a21ab896acb9921ca2c28", "sidecar": "4c9abb36a1003c0c7d646935755fc4437dd4781a3f6fda6548a6c07e0d6b6fff", "alt": "A cube drawn in space with its near lower corner O. Three arrows x, y and z run from O along the three edges that meet there and on past the cube. A dashed line runs from O through the inside of the cube to the far upper corner. One edge is marked a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

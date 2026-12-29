@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.69pt" height="155.45pt" viewBox="0 0 362.69 155.45">
 <!-- figure e4-01-box from figs/E4/e4-01-box.py, function box; fig:bnd-box -->
-<metadata id="m3-figure">{"name": "e4-01-box", "source": "figs/E4/e4-01-box.py", "function": "box", "labels": ["fig:bnd-box"], "sha256": "3967ea676885adab9e8ab90c7057bd63dc80b93871e09cc8541ebba63a0a3e85", "alt": "(a) A square, the cut through the middle of the cube, with a thick top edge at V0 and grounded sides. Nine equipotentials from 0.1 to 0.9 are nested under the top edge: the high ones hug the top and bend down into the corners, the low ones sag to the middle and lower. (b) The potential on the axis against height from 0 to 1. The ink curve, the full sum, rises from 0 to 1. The dashed first term lies close to it in the lower half and passes 1 near the top. Two dots at height one half mark one sixth and 0.1738."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-box", "source": "figs/E4/e4-01-box.py", "function": "box", "labels": ["fig:bnd-box"], "sha256": "2041bb118863ee5ef70e64a8f640c5fd8789a94ebf967ade92c89e9757cd5419", "alt": "(a) A square, the cut through the middle of the cube, with a thick top edge at V0 and grounded sides. Nine equipotentials from 0.1 to 0.9 are nested under the top edge: the high ones hug the top and bend down into the corners, the low ones sag to the middle and lower. (b) The potential on the axis against height from 0 to 1. The ink curve, the full sum, rises from 0 to 1. The dashed first term lies close to it in the lower half and passes 1 near the top. Two dots at height one half mark one sixth and 0.1738."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

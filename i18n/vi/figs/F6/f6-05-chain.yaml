@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-05-chain.py in Vietnamese.
+'(a)~the chain on the target': '(a)~chuỗi trên phân bố đích'
+'$\text{step}$': '$\text{bước}$'
+'(b)~the trace of $x$': '(b)~vết của $x$'
+'Two graphs. (a) A map of y against x, both from -3.5 to 3.5, with two dashed ellipses tilted at 45 degrees and a cloud of 1000 dots along them; a coloured path joins the first 100 points near the centre. (b) The trace of x, from -3.5 to 3.5, against the step from 0 to 1000: a jagged line with flat stretches that wanders between about -2 and 2.': 'Hai đồ thị. (a) Một bản đồ của y theo x, cả hai từ -3,5 đến 3,5, với hai elip nét đứt nghiêng 45 độ và một đám 1000 chấm dọc theo chúng; một đường màu nối 100 điểm đầu tiên ở gần tâm. (b) Vết của x, từ -3,5 đến 3,5, theo số bước từ 0 đến 1000: một đường răng cưa có những đoạn nằm ngang, lang thang giữa khoảng -2 và 2.'

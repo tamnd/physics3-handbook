@@ -114,7 +114,7 @@ Two black layers give the Earth a surface at $3^{1/4} \times \qty{255.4}{K} = \q
 The layer model gets the size of the effect right with few numbers, but it leaves out much of the real air.
 
 - **Convection.** Warm air rises and water evaporates and condenses in clouds. At the real surface the sunlight and the downward infrared bring $\qty{163.9}{W/m^2} + \qty{346.4}{W/m^2} = \qty{510.3}{W/m^2}$, and the upward infrared takes $\qty{398.8}{W/m^2}$. Apart from the small imbalance of Chapter 2, the other $\qty{111.5}{W/m^2}$ leaves the ground as rising warm air and vapour.
-- **A smooth fall of temperature.** The real air gets colder with height. The standard atmosphere cools by $\qty{6.5}{K}$ for each kilometre up to a height of $\qty{11}{km}$ [@ussa1976]. It is not a set of thin layers each at one temperature. The rest of the chapter uses this fall.
+- **A smooth fall of temperature.** The real air gets colder with height. The standard atmosphere cools by $\qty{6.5}{K}$ for each kilometre up to a height of $\qty{11}{km}$ [@ussa1976]. It is not a set of thin layers each at one temperature. @sec:ghg-forcing uses this fall.
 - **Sunlight in the air.** The air absorbs $\qty{77.6}{W/m^2}$ of sunlight (@sec:ghg-two-spectra). The model sends all of it to the ground (@exr:ghg-sun-layer).
 - **One value of ε.** The real air is not grey, since it is almost black at some wavelengths and almost clear at others (@sec:ghg-absorbing-gases).
 

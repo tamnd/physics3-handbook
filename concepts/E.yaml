@@ -1386,6 +1386,66 @@
     vi: mạch dao động cầu Wien
   home: E2/06-feedback-and-stability/03-fbk-oscillators
   prerequisites: [barkhausen-criterion, band-pass-filter]
+- id: noise-spectral-density
+  term:
+    en: noise spectral density
+    vi: mật độ phổ nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [rms-value, frequency-response]
+- id: white-noise
+  term:
+    en: white noise
+    vi: nhiễu trắng
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [noise-spectral-density]
+- id: noise-bandwidth
+  term:
+    en: noise bandwidth
+    vi: băng thông nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [noise-spectral-density, low-pass-filter]
+- id: signal-to-noise-ratio
+  term:
+    en: signal-to-noise ratio
+    vi: tỉ số tín hiệu trên nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [rms-value, decibel-gain]
+- id: johnson-noise
+  term:
+    en: Johnson noise
+    vi: nhiễu Johnson
+  home: E2/07-noise/02-nse-johnson
+  prerequisites: [white-noise, temperature, thevenins-theorem]
+- id: shot-noise
+  term:
+    en: shot noise
+    vi: nhiễu bắn
+  home: E2/07-noise/03-nse-shot
+  prerequisites: [white-noise, elementary-charge, poisson-counting]
+- id: flicker-noise
+  term:
+    en: flicker noise
+    vi: nhiễu nhấp nháy
+  home: E2/07-noise/04-nse-flicker
+  prerequisites: [noise-spectral-density]
+- id: schmitt-trigger
+  term:
+    en: Schmitt trigger
+    vi: trigơ Schmitt
+  home: E2/06-feedback-and-stability/04-fbk-schmitt
+  prerequisites: [positive-feedback, operational-amplifier, hysteresis]
+- id: relaxation-oscillator
+  term:
+    en: relaxation oscillator
+    vi: mạch dao động tích thoát
+  home: E2/06-feedback-and-stability/04-fbk-schmitt
+  prerequisites: [schmitt-trigger, time-constant]
+- id: timer-555
+  term:
+    en: 555 timer
+    vi: mạch định thời 555
+  home: E2/06-feedback-and-stability/05-fbk-555
+  prerequisites: [relaxation-oscillator, schmitt-trigger]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -2123,32 +2183,32 @@
 - id: lorentz-oscillator-model
   term:
     en: Lorentz oscillator model
-    vi: mẫu dao động tử Lorentz
-  home: E3/13-light-in-matter
+    vi: mô hình dao động tử Lorentz
+  home: E3/13-light-in-matter/01-lim-lorentz
   prerequisites: [driven-oscillator, refractive-index]
 - id: complex-refractive-index
   term:
     en: complex refractive index
     vi: chiết suất phức
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model]
 - id: normal-dispersion
   term:
     en: normal dispersion
     vi: tán sắc thường
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model, dispersion]
 - id: anomalous-dispersion
   term:
     en: anomalous dispersion
     vi: tán sắc dị thường
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model, dispersion]
 - id: sellmeier-equation
   term:
     en: Sellmeier equation
     vi: công thức Sellmeier
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/03-lim-dispersion
   prerequisites: [normal-dispersion]
 - id: abbe-number
   term:
@@ -2156,25 +2216,25 @@
     vi: số Abbe
   forms:
     en: [Abbe numbers]
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/03-lim-dispersion
   prerequisites: [normal-dispersion]
 - id: beer-lambert-law
   term:
     en: Beer-Lambert law
     vi: định luật Beer-Lambert
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/04-lim-absorption
   prerequisites: [complex-refractive-index, irradiance]
 - id: group-index
   term:
     en: group index
     vi: chiết suất nhóm
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/05-lim-group
   prerequisites: [group-velocity, refractive-index]
 - id: plasma-frequency
   term:
     en: plasma frequency
     vi: tần số plasma
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/06-lim-metals
   prerequisites: [lorentz-oscillator-model]
 # E4 Electrodynamics
 # The ideas of E4 (docs/plan/volumes/E4.md). Each home is a chapter folder until the chapter is written. E1 keeps the

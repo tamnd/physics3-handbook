@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-08-lsq.py in Vietnamese.
+'$\text{residual}/\sigma$': '$\text{phần dư}/\sigma$'
+'dots: QR': 'chấm: QR'
+'circles: normal equations': 'vòng tròn: hệ phương trình chuẩn'
+'(a)~the residuals': '(a)~các phần dư'
+'$\text{digits lost}$': '$\text{số chữ số mất}$'
+'circles: normal': 'vòng tròn: hệ chuẩn'
+'(b)~the digits lost': '(b)~số chữ số bị mất'
+'Two plots side by side. Left, residual over sigma, from -3 to 3, against nu in per cm, from 0 to 22, with a thin grey line at 0. Two lines of text at the top read dots: QR and circles: normal equations. Over each of 43 values of nu there is a dot and a hollow circle, scattered between about -2.6 and 2.3; the two marks of a pair are close, at most about 0.7 apart. Right, digits lost, from 0 to 13, against log10 kappa, from 0 to 6.5. From the origin a grey line of slope 1, labelled log10 kappa, and a dashed grey line of slope 2, labelled 2 log10 kappa, rise to the right. Sixteen dots, labelled dots: QR, lie near or below the slope 1 line and reach about 6 at the right. Sixteen hollow circles, labelled circles: normal, lie below the slope 2 line and reach about 11.3.': 'Hai đồ thị đặt cạnh nhau. Bên trái, phần dư chia cho sigma, từ -3 đến 3, theo nu tính trên mỗi cm, từ 0 đến 22, với một đường xám mảnh ở 0. Hai dòng chữ ở trên cùng ghi chấm: QR và vòng tròn: hệ phương trình chuẩn. Ở mỗi giá trị trong 43 giá trị của nu có một chấm và một vòng tròn rỗng, rải từ khoảng -2,6 đến 2,3; hai dấu của một cặp nằm gần nhau, cách nhau nhiều nhất khoảng 0,7. Bên phải, số chữ số mất, từ 0 đến 13, theo log10 kappa, từ 0 đến 6,5. Từ gốc toạ độ, một đường xám có hệ số góc 1, ghi log10 kappa, và một đường xám nét đứt có hệ số góc 2, ghi 2 log10 kappa, đi lên về bên phải. Mười sáu chấm, ghi chấm: QR, nằm gần hoặc dưới đường có hệ số góc 1 và lên tới khoảng 6 ở bên phải. Mười sáu vòng tròn rỗng, ghi vòng tròn: hệ chuẩn, nằm dưới đường có hệ số góc 2 và lên tới khoảng 11,3.'

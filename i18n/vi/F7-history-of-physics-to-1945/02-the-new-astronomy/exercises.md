@@ -11,7 +11,7 @@ Bài tập mức 1 dùng một ý của một mục, còn bài tập mức 2 k�
 ## Ba hệ thế giới và một sao chổi
 
 ::: exercise exr:nas-equant (Điểm đẳng tốc đặt hành tinh ở đâu) {level=1 kind=computation}
-Một hành tinh chuyển động trên một vòng tròn bán kính 1 với tâm $C$ ở gốc toạ độ. Trái Đất ở $(-0{,}1;\ 0)$ và điểm đẳng tốc $Q$ ở $(0{,}1;\ 0)$, như trong @fig:exr-nas-equant. Đường nối từ $Q$ đến hành tinh $P$ đã quay $90°$ tính từ chiều dương của trục $x$. (a) Tìm toạ độ của $P$. (b) Tìm góc của $P$ tính từ chiều dương của trục $x$ khi nhìn từ $C$ và khi nhìn từ Trái Đất. (c) Một chuyển động đều quanh $C$ sẽ quay được $90°$ trong cùng thời gian đó. Nhìn từ Trái Đất, hành tinh ở trước hay sau điểm ấy?
+Một hành tinh chuyển động trên một vòng tròn bán kính 1 với tâm $C$ ở gốc tọa độ. Trái Đất ở $(-0{,}1;\ 0)$ và điểm đẳng tốc $Q$ ở $(0{,}1;\ 0)$, như trong @fig:exr-nas-equant. Đường nối từ $Q$ đến hành tinh $P$ đã quay $90°$ tính từ chiều dương của trục $x$. (a) Tìm tọa độ của $P$. (b) Tìm góc của $P$ tính từ chiều dương của trục $x$ khi nhìn từ $C$ và khi nhìn từ Trái Đất. (c) Một chuyển động đều quanh $C$ sẽ quay được $90°$ trong cùng thời gian đó. Nhìn từ Trái Đất, hành tinh ở trước hay sau điểm ấy?
 :::
 
 ::: figure fig:exr-nas-equant {fig=f7-02-exr-equant width=0.5}

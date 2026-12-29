@@ -128,7 +128,7 @@ because the shared error has the covariance $\sigma_\mathrm{c}^2$ between any tw
 
 Shared errors can also help. Both angles use the same card with the same rule for "going out". For small angles $\theta \approx w/(x + x_0)$, so a change shared by both widths almost cancels in the ratio of the two angles (@sec:cov-ratio). But the ratio is not free of $w$. Castor and Pollux are brighter, so their width is $\qty{0.35}{mm}$ smaller, which changes the ratio by 1.3 %. That difference rests on the same model, so take it as uncertain by $\qty{0.15}{mm}$.
 
-The simulated ratio is $4.462/2.748 = 1.624$. Its uncertainty is $0.018$. The readings give $0.016$ of it, the difference of the widths $0.009$, and the shared part of the width $0.0005$. Treated as two independent errors, the width would add $0.058$ by itself. The catalogue gives $4.505/2.736 = 1.647$, within $1.2$ uncertainties of the simulated ratio. The ratio is good to about 1 %, and each angle only to about 2.6 to 2.7 %.
+The simulated ratio is $4.462/2.748 = 1.624$. Its uncertainty is $0.018$. The readings give $0.016$ of it, the difference of the widths $0.009$, and the shared part of the width $0.0005$. Treated as two independent errors, the width would add $0.058$ by itself. The catalogue gives $4.505/2.736 = 1.647$, within $1.3$ uncertainties of the simulated ratio. The ratio is good to about 1 %, and each angle only to about 2.6 to 2.7 %.
 
 ## You and Ptolemy
 
