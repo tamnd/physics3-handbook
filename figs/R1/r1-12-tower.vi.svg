@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.33pt" height="184.22pt" viewBox="0 0 358.33 184.22">
 <!-- figure r1-12-tower from figs/R1/r1-12-tower.py, function tower; fig:eqv-tower -->
-<metadata id="m3-figure">{"name": "r1-12-tower", "source": "figs/R1/r1-12-tower.py", "function": "tower", "labels": ["fig:eqv-tower"], "sha256": "07e126549f562451f7ec1dfdaa77cc4d214c56012d529558adf2cb5abc33745c", "sidecar": "ab46734f0e2a4bd32789769e53fc91b08f041c1579f87891b10897d7d2cb5949", "alt": "Two drawings side by side. The first shows a tall narrow tower. At its foot a small source sits on the cone of a loudspeaker; a dashed arrow, the gamma rays, runs up the tower to a thin absorber at the top, with a box for the counter above it. A dimension beside the tower gives 22.5 metres. The second is a graph of the fraction of rays that pass against the speed v of the source. A dashed curve dips to a minimum at v equal to 0. An accent curve of the same shape dips to its minimum a little to the right, at v equal to g h over c."}</metadata>
+<metadata id="m3-figure">{"name": "r1-12-tower", "source": "figs/R1/r1-12-tower.py", "function": "tower", "labels": ["fig:eqv-tower"], "sha256": "d553c837f1351a14897b5b7f3a3357eebbbc33485b8a8bcf491feb4c2022e96e", "sidecar": "ab46734f0e2a4bd32789769e53fc91b08f041c1579f87891b10897d7d2cb5949", "alt": "Two drawings side by side. The first shows a tall narrow tower. At its foot a small source sits on the cone of a loudspeaker; a dashed arrow, the gamma rays, runs up the tower to a thin absorber at the top, with a box for the counter above it. A dimension beside the tower gives 22.5 metres. The second is a graph of the fraction of rays that pass against the speed v of the source. A dashed curve dips to a minimum at v equal to 0. An accent curve of the same shape dips to its minimum a little to the right, at v equal to g h over c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,9 +141,9 @@
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0, -0.996, -0.996, 0, 40.231, 22.542)"/>
 <path fill="#a1381b" d="M 69.57 134.26 C 69.57 132.95 68.5 131.88 67.19 131.88 C 65.88 131.88 64.81 132.95 64.81 134.26 C 64.81 135.57 65.88 136.64 67.19 136.64 C 68.5 136.64 69.57 135.57 69.57 134.26 Z M 69.57 134.26 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="86.997" y="145.038"/>
-<use xlink:href="#glyph-0-1" x="89.354" y="145.038"/>
-<use xlink:href="#glyph-0-2" x="93.854" y="145.038"/>
+<use xlink:href="#glyph-0-0" x="86.997" y="141.82"/>
+<use xlink:href="#glyph-0-1" x="89.354" y="141.82"/>
+<use xlink:href="#glyph-0-2" x="93.854" y="141.82"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="86.997" y="128.684"/>
