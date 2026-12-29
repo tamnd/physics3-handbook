@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.03pt" height="191.98pt" viewBox="0 0 351.03 191.98">
 <!-- figure e2-06-lab-setup from figs/E2/e2-06-lab-setup.py, function lab_setup; fig:fbk-lab-setup -->
-<metadata id="m3-figure">{"name": "e2-06-lab-setup", "source": "figs/E2/e2-06-lab-setup.py", "function": "lab_setup", "labels": ["fig:fbk-lab-setup"], "sha256": "595ddb298bdbc824f47f0566c8a5e54ba0fa93f197ba3507588b95a9e42b1764", "alt": "A circuit. A 9 volt battery on the left feeds a supply rail along the top. The 555 chip is a box with numbered pins. Pins 8 and 4 at the top go up to the rail, and a capacitor of 100 nanofarads goes from the rail to the ground beside the chip. On the left of the chip, a resistor R A of 1.0 kilohm comes down from the rail to pin 7, a resistor R B of 6.8 kilohms goes on down to pin 6, which is joined to pin 2, and a capacitor C goes from there to the ground. At the bottom, pin 1 goes to the ground and pin 5 goes to the ground through 10 nanofarads. From pin 3 on the right, a meter marked Hz goes down to the ground, and a resistor of 10 kilohms leads to a point from which a resistor of 1.0 kilohm goes to the ground and a wire goes to the sound input."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-lab-setup", "source": "figs/E2/e2-06-lab-setup.py", "function": "lab_setup", "labels": ["fig:fbk-lab-setup"], "sha256": "7cfdfe4b6dec82cdc4fa2ce791423e0bc951442f83fd88abcaf124992f208171", "alt": "A circuit. A 9 volt battery on the left feeds a supply rail along the top. The 555 chip is a box with numbered pins. Pins 8 and 4 at the top go up to the rail, and a capacitor of 100 nanofarads goes from the rail to the ground beside the chip. On the left of the chip, a resistor R A of 1.0 kilohm comes down from the rail to pin 7, a resistor R B of 6.8 kilohms goes on down to pin 6, which is joined to pin 2, and a capacitor C goes from there to the ground. At the bottom, pin 1 goes to the ground and pin 5 goes to the ground through 10 nanofarads. From pin 3 on the right, a meter marked Hz goes down to the ground, and a resistor of 10 kilohms leads to a point from which a resistor of 1.0 kilohm goes to the ground and a wire goes to the sound input."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -236,16 +236,16 @@
 <use xlink:href="#glyph-1-7" x="61.511" y="118.616"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="88.506" y="59.306"/>
+<use xlink:href="#glyph-1-8" x="93.255" y="35.775"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="93.772" y="61.184"/>
+<use xlink:href="#glyph-3-0" x="98.521" y="37.653"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="88.506" y="92.069"/>
+<use xlink:href="#glyph-1-8" x="91.134" y="81.938"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="93.772" y="93.947"/>
+<use xlink:href="#glyph-3-1" x="96.401" y="83.816"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="159.302" y="163.24"/>
