@@ -1428,6 +1428,12 @@
     vi: nhiễu nhấp nháy
   home: E2/07-noise/04-nse-flicker
   prerequisites: [noise-spectral-density]
+- id: noise-figure
+  term:
+    en: noise figure
+    vi: hệ số nhiễu
+  home: E2/07-noise/05-nse-amplifiers
+  prerequisites: [johnson-noise, signal-to-noise-ratio, operational-amplifier]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
