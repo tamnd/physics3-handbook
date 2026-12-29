@@ -335,7 +335,7 @@ Dùng các bước của @der:idp-pairs. Vị trí xuất phát bây giờ là m
 :::
 
 ::: solution exr:idp-inner-charge
-(a) Với điện tích 1, phần nằm trong $\rho = r/a_0$ là $1 - (1 + 2\rho + 2\rho^2)e^{-2\rho}$, theo @eq:hyd-share. Trạng thái với $\zeta$ chỉ rộng bằng $1/\zeta$ của nó. Vậy hãy đặt $\zeta\rho$ vào chỗ của $\rho$ và viết $x = 2\zeta\rho$. Khi đó $2(\zeta\rho)^2 = \frac12x^2$. Hai electron che hai lần phần này, và lúc đầu có ba điện tích.
+(a) Với điện tích 1, phần nằm trong $\rho = r/a_0$ là $1 - (1 + 2\rho + 2\rho^2)e^{-2\rho}$, theo @eq:hyd-share. Trạng thái với $\zeta$ chỉ rộng bằng $1/\zeta$. Vậy hãy đặt $\zeta\rho$ vào chỗ của $\rho$ và viết $x = 2\zeta\rho$. Khi đó $2(\zeta\rho)^2 = \frac12x^2$. Hai electron che hai lần phần này, và lúc đầu có ba điện tích.
 
 (b) Với $r = 0{,}2\,a_0$: $x = 1{,}08$, $e^{-x} = 0{,}341$, và dấu ngoặc là $1 - 0{,}341 \times 2{,}66 = 0{,}095$. Vậy $Q = 2{,}81\,e$. Với $r = 0{,}5\,a_0$: $x = 2{,}69$, dấu ngoặc là 0,504, và $Q = 1{,}99\,e$. Với $r = 1{,}0\,a_0$: $x = 5{,}38$, dấu ngoặc là 0,904, và $Q = 1{,}19\,e$.
 
