@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/solutions.md
-source_hash: "00000000"
+source_hash: "15fe86eb"
 translator: agent
 reviewed_by: ""
 ---

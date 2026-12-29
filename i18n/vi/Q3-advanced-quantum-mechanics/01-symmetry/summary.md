@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/summary.md
-source_hash: "00000000"
+source_hash: "2dd14242"
 translator: agent
 reviewed_by: ""
 ---
