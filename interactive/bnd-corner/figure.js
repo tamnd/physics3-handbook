@@ -114,7 +114,7 @@ phbFigure("bnd-corner", (function () {
       out.push(ln("muted", PX(0), PY(0), x, y));
       out.push(tx("lab", PX(0.5 * Math.cos(c.al)) - 9 * Math.sin(c.al),
         PY(0.5 * Math.sin(c.al)) - 9 * Math.cos(c.al), it("ρ")));
-      out.push(tx("lab a", W - 8, 14, "180°/" + tr.num(n, 0) + " = " + tr.num(m.angle, 0) + "°", "end"));
+      out.push(tx("lab a", W - 8, H - 10, "180°/" + tr.num(n, 0) + " = " + tr.num(m.angle, 0) + "°", "end"));
       return out.join("");
     },
   };
