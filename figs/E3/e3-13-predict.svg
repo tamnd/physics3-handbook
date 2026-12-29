@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.33pt" height="150.67pt" viewBox="0 0 223.33 150.67">
-<!-- figure e3-13-predict from figs/E3/e3-13-predict.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "e3-13-predict", "source": "figs/E3/e3-13-predict.py", "function": "predict", "labels": [], "sha256": "eb06c33bf7b8c38850e8428ea27610799571402cbd9e7e487a2944a50c5dd90a", "alt": "A sketch. A triangular hollow prism, apex up, with thin glass walls, is filled with a gas tinted light yellow. A white ray comes from the left, enters the prism and crosses the gas; where it reaches the right wall stands a question mark. Below the prism a strip shows the colours from violet at 400 nanometres to red at 700 nanometres, crossed by one dark line in the yellow, marked absorption line: the gas absorbs the light of that one colour."}</metadata>
+<!-- figure e3-13-predict from figs/E3/e3-13-predict.py, function predict; fig:lim-predict -->
+<metadata id="m3-figure">{"name": "e3-13-predict", "source": "figs/E3/e3-13-predict.py", "function": "predict", "labels": ["fig:lim-predict"], "sha256": "eb06c33bf7b8c38850e8428ea27610799571402cbd9e7e487a2944a50c5dd90a", "alt": "A sketch. A triangular hollow prism, apex up, with thin glass walls, is filled with a gas tinted light yellow. A white ray comes from the left, enters the prism and crosses the gas; where it reaches the right wall stands a question mark. Below the prism a strip shows the colours from violet at 400 nanometres to red at 700 nanometres, crossed by one dark line in the yellow, marked absorption line: the gas absorbs the light of that one colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

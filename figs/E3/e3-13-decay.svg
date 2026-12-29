@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.26pt" height="128.44pt" viewBox="0 0 308.26 128.44">
-<!-- figure e3-13-decay from figs/E3/e3-13-decay.py, function decay; no label -->
-<metadata id="m3-figure">{"name": "e3-13-decay", "source": "figs/E3/e3-13-decay.py", "function": "decay", "labels": [], "sha256": "44d285214a09f0e94cbead14135296f2dd5f33e13323d8567274f6a9517b3f5d", "alt": "A graph of the field of a wave against the depth in a material, in units of the vacuum wavelength, from 0 to 8. The wave swings up and down with crests two thirds of a wavelength apart, and its swings shrink with depth. Two dashed curves, the envelope, fall from plus and minus 1. A dotted line at 3.2 wavelengths marks where the envelope has fallen to 1 over e."}</metadata>
+<!-- figure e3-13-decay from figs/E3/e3-13-decay.py, function decay; fig:lim-decay -->
+<metadata id="m3-figure">{"name": "e3-13-decay", "source": "figs/E3/e3-13-decay.py", "function": "decay", "labels": ["fig:lim-decay"], "sha256": "44d285214a09f0e94cbead14135296f2dd5f33e13323d8567274f6a9517b3f5d", "alt": "A graph of the field of a wave against the depth in a material, in units of the vacuum wavelength, from 0 to 8. The wave swings up and down with crests two thirds of a wavelength apart, and its swings shrink with depth. Two dashed curves, the envelope, fall from plus and minus 1. A dotted line at 3.2 wavelengths marks where the envelope has fallen to 1 over e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

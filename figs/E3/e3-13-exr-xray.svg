@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.42pt" height="96.74pt" viewBox="0 0 237.42 96.74">
-<!-- figure e3-13-exr-xray from figs/E3/e3-13-exr-xray.py, function exr_xray; no label -->
-<metadata id="m3-figure">{"name": "e3-13-exr-xray", "source": "figs/E3/e3-13-exr-xray.py", "function": "exr_xray", "labels": [], "sha256": "1b727ab1b1a971318bf3034e9a1e54fe18693a923fb24210d9e676f78a2801ae", "alt": "A sketch, angles drawn larger than they are. A horizontal surface with glass below it. An X-ray comes down from the upper left at a small grazing angle theta to the surface and meets it at one point. The reflected ray leaves at the same angle to the upper right. A ray in the glass goes on to the lower right at a smaller angle theta t, bent towards the surface, because the index of the glass is a little less than 1."}</metadata>
+<!-- figure e3-13-exr-xray from figs/E3/e3-13-exr-xray.py, function exr_xray; fig:lim-exr-xray -->
+<metadata id="m3-figure">{"name": "e3-13-exr-xray", "source": "figs/E3/e3-13-exr-xray.py", "function": "exr_xray", "labels": ["fig:lim-exr-xray"], "sha256": "1b727ab1b1a971318bf3034e9a1e54fe18693a923fb24210d9e676f78a2801ae", "alt": "A sketch, angles drawn larger than they are. A horizontal surface with glass below it. An X-ray comes down from the upper left at a small grazing angle theta to the surface and meets it at one point. The reflected ray leaves at the same angle to the upper right. A ray in the glass goes on to the lower right at a smaller angle theta t, bent towards the surface, because the index of the glass is a little less than 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

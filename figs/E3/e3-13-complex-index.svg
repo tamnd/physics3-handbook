@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212pt" height="184.71pt" viewBox="0 0 212 184.71">
-<!-- figure e3-13-complex-index from figs/E3/e3-13-complex-index.py, function complex_index; no label -->
-<metadata id="m3-figure">{"name": "e3-13-complex-index", "source": "figs/E3/e3-13-complex-index.py", "function": "complex_index", "labels": [], "sha256": "d56397970b1dd5d273cf1681d0257fab1002b0e5d3ffb22e2da85ed4fa51108a", "alt": "Two graphs against the frequency over the natural frequency, from 0 to 2, for a dense material with one resonance. (a) The index, solid, starts at 1.17, climbs to 1.80 just below the resonance, drops to 0.42 just above it, then rises slowly towards 1. The extinction index, dashed, is near 0 far from the resonance and peaks at 1.28 a little above it. (b) The reflectance at normal incidence: about 0.01 at low frequency, rising to a peak of 0.32 in the band just above the resonance, then falling again."}</metadata>
+<!-- figure e3-13-complex-index from figs/E3/e3-13-complex-index.py, function complex_index; fig:lim-complex-index -->
+<metadata id="m3-figure">{"name": "e3-13-complex-index", "source": "figs/E3/e3-13-complex-index.py", "function": "complex_index", "labels": ["fig:lim-complex-index"], "sha256": "d56397970b1dd5d273cf1681d0257fab1002b0e5d3ffb22e2da85ed4fa51108a", "alt": "Two graphs against the frequency over the natural frequency, from 0 to 2, for a dense material with one resonance. (a) The index, solid, starts at 1.17, climbs to 1.80 just below the resonance, drops to 0.42 just above it, then rises slowly towards 1. The extinction index, dashed, is near 0 far from the resonance and peaks at 1.28 a little above it. (b) The reflectance at normal incidence: about 0.01 at low frequency, rising to a peak of 0.32 in the band just above the resonance, then falling again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

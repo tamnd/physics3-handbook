@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.73pt" height="111.78pt" viewBox="0 0 316.73 111.78">
-<!-- figure e3-13-spring from figs/E3/e3-13-spring.py, function spring; no label -->
-<metadata id="m3-figure">{"name": "e3-13-spring", "source": "figs/E3/e3-13-spring.py", "function": "spring", "labels": [], "sha256": "74bf773e7fac76ab89ec6fe9c41354c15c00c2cc8ec50494ef35913668768b42", "alt": "Two sketches. (a) A large shaded ball, the nucleus, at the left holds a small electron, marked minus e, by a spring of constant k s along the x axis. A dashed upright line marks where the electron rests, and an arrow x from it to the electron shows how far it is moved. Above, an arrow E along x stands for the field of the light. (b) Thomson's atom: a tinted disc, a sphere of positive charge plus e and radius a. The electron sits a distance x from the centre, and a dashed circle of radius x about the centre marks the charge that pulls it back."}</metadata>
+<!-- figure e3-13-spring from figs/E3/e3-13-spring.py, function spring; fig:lim-spring -->
+<metadata id="m3-figure">{"name": "e3-13-spring", "source": "figs/E3/e3-13-spring.py", "function": "spring", "labels": ["fig:lim-spring"], "sha256": "74bf773e7fac76ab89ec6fe9c41354c15c00c2cc8ec50494ef35913668768b42", "alt": "Two sketches. (a) A large shaded ball, the nucleus, at the left holds a small electron, marked minus e, by a spring of constant k s along the x axis. A dashed upright line marks where the electron rests, and an arrow x from it to the electron shows how far it is moved. Above, an arrow E along x stands for the field of the light. (b) Thomson's atom: a tinted disc, a sphere of positive charge plus e and radius a. The electron sits a distance x from the centre, and a dashed circle of radius x about the centre marks the charge that pulls it back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

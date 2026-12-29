@@ -44,13 +44,13 @@ readout:
   - key: k
     label:
       en: "extinction index <var>κ</var>"
-      vi: "chỉ số tắt <var>κ</var>"
+      vi: "hệ số tắt <var>κ</var>"
     unit: ""
     digits: 3
   - key: R
     label:
       en: "reflectance <var>R</var> at normal incidence"
-      vi: "hệ số phản xạ <var>R</var> khi chiếu vuông góc"
+      vi: "độ phản xạ <var>R</var> khi chiếu vuông góc"
     unit: ""
     digits: 3
   - key: chi1
@@ -62,16 +62,16 @@ readout:
 say:
   normal:
     en: "Below the resonance n is above 1 and rises with the frequency. This is normal dispersion, as in glass in the visible. The extinction index grows as the marker nears the resonance."
-    vi: "Dưới tần số cộng hưởng, n lớn hơn 1 và tăng theo tần số. Đó là tán sắc thường, như của thủy tinh trong vùng nhìn thấy. Chỉ số tắt tăng dần khi vạch đánh dấu tiến lại gần cộng hưởng."
+    vi: "Dưới tần số cộng hưởng, n lớn hơn 1 và tăng theo tần số. Đó là tán sắc thường, như của thủy tinh trong vùng nhìn thấy. Hệ số tắt tăng dần khi vạch đánh dấu tiến lại gần cộng hưởng."
   anomalous:
     en: "Here n falls as the frequency rises. This is anomalous dispersion. It lies where the extinction index is near its top, so the material absorbs the light that enters."
-    vi: "Ở đây n giảm khi tần số tăng. Đó là tán sắc dị thường. Nó nằm ở nơi chỉ số tắt gần cực đại, nên vật hấp thụ ánh sáng đi vào nó."
+    vi: "Ở đây n giảm khi tần số tăng. Đó là tán sắc dị thường. Nó nằm ở nơi hệ số tắt gần cực đại, nên vật hấp thụ ánh sáng đi vào nó."
   band:
     en: "Here 1 + χ′ is negative, so κ is larger than n and the wave cannot run through the material. The reflectance rises. Without damping, this band of reflection runs from ω0 to {edgeE} ω0, and there R = 1."
-    vi: "Ở đây 1 + χ′ âm, nên κ lớn hơn n và sóng không thể truyền qua vật. Hệ số phản xạ tăng lên. Khi không có tắt dần, dải phản xạ này trải từ ω0 đến {edgeV} ω0, và ở đó R = 1."
+    vi: "Ở đây 1 + χ′ âm, nên κ lớn hơn n và sóng không thể truyền qua vật. Độ phản xạ tăng lên. Khi không có tắt dần, dải phản xạ này trải từ ω0 đến {edgeV} ω0, và ở đó R = 1."
   above:
     en: "Above the resonance n is below 1 and climbs back toward 1 as the frequency rises. The extinction index is small, so the material is clear again. An index below 1 gives a phase speed above c, but no signal goes faster than light."
-    vi: "Trên tần số cộng hưởng, n nhỏ hơn 1 và tăng dần về 1 khi tần số tăng. Chỉ số tắt nhỏ, nên vật lại trong suốt. Chiết suất nhỏ hơn 1 cho tốc độ pha lớn hơn c, nhưng không tín hiệu nào đi nhanh hơn ánh sáng."
+    vi: "Trên tần số cộng hưởng, n nhỏ hơn 1 và tăng dần về 1 khi tần số tăng. Hệ số tắt nhỏ, nên vật lại trong suốt. Chiết suất nhỏ hơn 1 cho tốc độ pha lớn hơn c, nhưng không tín hiệu nào đi nhanh hơn ánh sáng."
 # The values come from the formulas above, computed with Python apart from the JS
 # (~/physics3/m1ch13/ref13.py on server3, which also checks the closed form of n and kappa against the complex square
 # root). With omega_p = 0.6 omega_0 and gamma = 0.1 omega_0 (fig:lim-complex-index): n = sqrt(1.36) = 1.166 at

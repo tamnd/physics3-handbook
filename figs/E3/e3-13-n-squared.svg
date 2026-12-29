@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.59pt" height="152.15pt" viewBox="0 0 279.59 152.15">
-<!-- figure e3-13-n-squared from figs/E3/e3-13-n-squared.py, function n_squared; no label -->
-<metadata id="m3-figure">{"name": "e3-13-n-squared", "source": "figs/E3/e3-13-n-squared.py", "function": "n_squared", "labels": [], "sha256": "4fe781df7f1147064f961fac7cbc686d1d6b7666b32cf7c86f23c0814159797d", "alt": "A graph of the square of the index against the frequency over the natural frequency, from 0 to 3, for a material with no damping. From 0 to 1 the curve starts at 2 and climbs steeply towards the resonance at 1, where it shoots up without bound. Just above 1 it comes up from far below zero and crosses zero at the square root of 2; this band, where the square of the index is negative, is shaded grey and marked reflected. Above the square root of 2 the curve lies between 0 and 1 and creeps up towards 1, the dashed line of the vacuum."}</metadata>
+<!-- figure e3-13-n-squared from figs/E3/e3-13-n-squared.py, function n_squared; fig:lim-n-squared -->
+<metadata id="m3-figure">{"name": "e3-13-n-squared", "source": "figs/E3/e3-13-n-squared.py", "function": "n_squared", "labels": ["fig:lim-n-squared"], "sha256": "4fe781df7f1147064f961fac7cbc686d1d6b7666b32cf7c86f23c0814159797d", "alt": "A graph of the square of the index against the frequency over the natural frequency, from 0 to 3, for a material with no damping. From 0 to 1 the curve starts at 2 and climbs steeply towards the resonance at 1, where it shoots up without bound. Just above 1 it comes up from far below zero and crosses zero at the square root of 2; this band, where the square of the index is negative, is shaded grey and marked reflected. Above the square root of 2 the curve lies between 0 and 1 and creeps up towards 1, the dashed line of the vacuum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
