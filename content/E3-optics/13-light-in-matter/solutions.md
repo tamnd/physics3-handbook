@@ -171,7 +171,7 @@ Write $\mathrm{d}\omega = -\mathrm{d}\Delta$, and change to the variable $u = 2\
 :::
 
 ::: solution exr:lim-cauchy-silica
-(a) Subtract the two equations: $B_\mathrm{c}(1/0.4861^2 - 1/0.6563^2) = 1.46313 - 1.45637$. The bracket is $1.9105\ \mu\mathrm{m}^{-2}$, so $B_\mathrm{c} = 0.00676/1.9105 = 0.00354\ \mu\mathrm{m}^2$. Then $A = 1.46313 - 0.00354/0.2363 = 1.44815$.
+(a) Subtract the two equations: $B_\mathrm{c}(1/0.4861^2 - 1/0.6563^2) = 1.46313 - 1.45637$. The bracket is $1.9104\ \mu\mathrm{m}^{-2}$, so $B_\mathrm{c} = 0.00676/1.9104 = 0.00354\ \mu\mathrm{m}^2$. Then $A = 1.46313 - 0.00354/0.2363 = 1.44815$.
 
 (b) At \qty{404.7}{nm}, $n = 1.44815 + 0.00354/0.16378 = 1.46976$, which is $0.00015$ above the data. At \qty{1064}{nm}, $n = 1.45128$, which is $0.00165$ too high, and at \qty{1550}{nm}, $n = 1.44963$, which is $0.00561$ too high.
 
@@ -213,7 +213,7 @@ Write $\mathrm{d}\omega = -\mathrm{d}\Delta$, and change to the variable $u = 2\
 
 (b) $c = A_{10}/(\varepsilon_\mathrm{m}\ell) = 1/(1.0 \times 10^5 \times 1)\ \mathrm{mol/L} = 1.0 \times 10^{-5}\ \mathrm{mol/L}$. That is $\qty{1.0e-2}{mol/m^3}$, or $N = 6.0 \times 10^{21}\ \mathrm{m^{-3}}$. Water has $3.34 \times 10^{28}$ molecules per cubic metre, so the dye is $1.8 \times 10^{-7}$ of them.
 
-(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. The molecule has an area of about $10^{-18}\ \mathrm{m^2}$, so at the top of its band it catches the light that falls on about \qty{4}{\%} of it. A strong band of the electrons is almost as large as the molecule; an overtone of a vibration is ten billion times weaker.
+(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. The molecule has an area of about $10^{-18}\ \mathrm{m^2}$, so at the top of its band it catches the light that falls on about \qty{4}{\%} of it. At a strong band of the electrons the cross-section is a few per cent of the area of the molecule; at an overtone of a vibration of the molecule it is only about a two-billionth of that.
 :::
 
 ::: answer exr:lim-diver

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/13-light-in-matter/summary.md
-source_hash: "3a7e6363"
+source_hash: "691cb32f"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,13 +32,13 @@ reviewed_by: ""
 - Số Abbe $V_\mathrm{d} = (n_\mathrm{d} - 1)/(n_\mathrm{F} - n_\mathrm{C})$ lớn với thủy tinh ít tán sắc. Một cộng hưởng cho $V_\mathrm{d} \approx (2n_\mathrm{d}/(n_\mathrm{d} + 1))/(\lambda_0^2\Delta_\mathrm{FC})$: vị trí của cộng hưởng quyết định sự tán sắc, còn độ mạnh của nó quyết định chiết suất. Với 26 loại thủy tinh của SCHOTT, $V_\mathrm{d}\lambda_0^2$ nằm giữa $0{,}606$ và $0{,}640\ \mu\mathrm{m}^2$.
 - Một lăng kính mỏng tách F khỏi C một góc $\delta_\mathrm{d}/V_\mathrm{d}$. Ở góc lệch cực tiểu, $\mathrm{d}\delta_\mathrm{m}/\mathrm{d}n = 2\sin(A/2)/\cos\theta_1$.
 - Các lớp hạt hấp thụ có tiết diện $\sigma$ cho định luật Beer-Lambert, $I = I_0\mathrm{e}^{-\alpha_\mathrm{a}z}$ với $\alpha_\mathrm{a} = N\sigma$. Độ hấp thụ là $A_{10} = 0{,}434\,\alpha_\mathrm{a}z$. Định luật cần các hạt hấp thụ tác động độc lập với nhau, và nó đúng bên trong vật.
-- Nước tinh khiết hấp thụ ít nhất gần \qty{418}{nm}, và mạnh gấp hơn một trăm lần trong vùng đỏ. Sự hấp thụ ánh sáng đỏ đến từ các họa âm của dao động của liên kết giữa ôxi và hiđrô, nên nước sâu có màu lam.
+- Nước tinh khiết hấp thụ ít nhất gần \qty{418}{nm}, và mạnh gấp hơn một trăm lần trong vùng đỏ. Sự hấp thụ ánh sáng đỏ đến từ các họa âm của dao động của liên kết giữa oxy và hydro, nên nước sâu có màu lam.
 - Một xung đi với vận tốc nhóm $c/n_\mathrm{g}$, với chiết suất nhóm $n_\mathrm{g} = n - \lambda\,\mathrm{d}n/\mathrm{d}\lambda$. Trong tán sắc thường, $n_\mathrm{g} > n$.
 - Các màu của một xung đến cách nhau $\Delta\tau = DL\,\Delta\lambda$, với $D = -(\lambda/c)\,\mathrm{d}^2n/\mathrm{d}\lambda^2$. Silica có $D = \qty{21.9}{ps/(nm.km)}$ ở \qty{1550}{nm} và $D = 0$ ở \qty{1.273}{\mu m}, nơi $n_\mathrm{g}$ nhỏ nhất.
 - Gần một vạch, chiết suất nhóm có thể nhỏ hơn 1, nhưng đầu của một tín hiệu vẫn đi với tốc độ $c$.
 - Electron tự do không có lò xo, và $n^2 = 1 - \omega_\mathrm{p}^2/\omega^2$. Dưới tần số plasma, kim loại phản xạ toàn bộ ánh sáng; trên tần số đó kim loại trong suốt. Tần số plasma là tần số mà các electron tự do dao động quanh các ion.
-- Kim loại có tần số plasma trong vùng tử ngoại. Ánh sáng nhìn thấy tắt hẳn trong vài nanômét tính từ bề mặt, và natri trở nên trong suốt dưới khoảng \qty{210}{nm}.
-- Tầng điện li có $f_\mathrm{p} = \qty{8.98}{Hz}\sqrt{N_\mathrm{e}/\mathrm{m^{-3}}}$, vài megahec. Nó phản xạ sóng ngắn, và làm tín hiệu của vệ tinh định vị trễ một quãng $\Delta L = \qty{40.3}{m^3/s^2}\,\mathrm{TEC}/f^2$. Với electron tự do, $n_\mathrm{g} = 1/n$.
+- Kim loại có tần số plasma trong vùng tử ngoại. Ánh sáng nhìn thấy tắt hẳn trong vài chục nanômét tính từ bề mặt, và natri trở nên trong suốt dưới khoảng \qty{210}{nm}.
+- Tầng điện li có $f_\mathrm{p} = \qty{8.98}{Hz}\sqrt{N_\mathrm{e}/\mathrm{m^{-3}}}$, vài megahéc. Nó phản xạ sóng ngắn, và làm tín hiệu của vệ tinh định vị trễ một quãng $\Delta L = \qty{40.3}{m^3/s^2}\,\mathrm{TEC}/f^2$. Với electron tự do, $n_\mathrm{g} = 1/n$.
 - Một electron liên kết tán xạ với tiết diện $\sigma_\mathrm{s} = \sigma_\mathrm{T}\omega^4/[(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2]$, với $\sigma_\mathrm{T} = \qty{6.65e-29}{m^2}$. Ở xa phía dưới cộng hưởng, đây là định luật Rayleigh, $\sigma_\mathrm{T}(\lambda_0/\lambda)^4$; ở xa phía trên, định luật Thomson.
 - Chiết suất của một chất khí cho biết sự tán xạ của nó, $\sigma_\mathrm{s} = (32\pi^3/3)(n - 1)^2/(N^2\lambda^4)$. Với không khí ở \qty{550}{nm}, độ dày quang học theo phương thẳng đứng vào khoảng 0,1.
 - Một vật đồng đều không tán xạ sang ngang, vì các sóng của các phân tử của nó triệt tiêu nhau từng cặp. Sự tán xạ đến từ những thăng giáng của số phân tử, lớn trong chất khí và nhỏ trong thủy tinh.
@@ -75,7 +75,7 @@ reviewed_by: ""
 | $n_\mathrm{g}$ | chiết suất nhóm | @sec:lim-group |
 | $v_\mathrm{g}$ | vận tốc nhóm | @sec:lim-group |
 | $D$ | tham số tán sắc của một sợi quang | @sec:lim-group |
-| $f_\mathrm{p}$ | tần số plasma tính bằng hec, $\omega_\mathrm{p}/(2\pi)$ | @sec:lim-metals |
+| $f_\mathrm{p}$ | tần số plasma tính bằng héc, $\omega_\mathrm{p}/(2\pi)$ | @sec:lim-metals |
 | $\lambda_\mathrm{p}$ | bước sóng trong chân không của tần số plasma | @sec:lim-metals |
 | $\mathrm{TEC}$ | tổng hàm lượng electron của một cột có tiết diện $\qty{1}{m^2}$ | @sec:lim-metals |
 | $\sigma_\mathrm{s}$ | tiết diện tán xạ | @sec:lim-scattering |

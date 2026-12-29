@@ -1,7 +1,7 @@
 ---
 title: Chiết suất nhóm
 source: content/E3-optics/13-light-in-matter/05-lim-group.md
-source_hash: "8e3768b3"
+source_hash: "b004279b"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $$ \Delta\tau = D\,L\,\Delta\lambda , \qquad D = -\frac{\lambda}{c}\,\frac{\math
 
 Tham số tán sắc $D$ được cho theo picôgiây trên mỗi nanômét của dải và trên mỗi kilômét sợi quang. Với silica ở \qty{1550}{nm}, phép khớp Sellmeier cho $D = \qty{21.9}{ps/(nm.km)}$. Khi đó một laser có dải \qty{0.1}{nm} làm xung giãn ra \qty{219}{ps} sau \qty{100}{km}. Một xung ngắn \qty{100}{ps} ra khỏi sợi dài khoảng \qty{240}{ps} (@fig:lim-pulse). Một dải \qty{1}{nm} sẽ làm nó giãn ra \qty{2.2}{ns}.
 
-Đây là sự giãn xung nhỏ hơn mà Chương 2 để lại cho chương này (@sec:rfr-fibres). Sợi quang chiết suất bậc của @ex:rfr-fibre-1km làm xung giãn ra \qty{67.6}{ns} trong một kilômét, do các tia sáng có độ dài khác nhau của nó. Sợi quang đơn mode không có những tia như vậy. Sau \qty{100}{km}, với dải \qty{0.1}{nm}, nó làm xung giãn ít hơn khoảng 300 lần. Phần còn lại đến từ $n(\lambda)$, nên nó được gọi là tán sắc vật liệu.
+Đây là sự giãn xung nhỏ hơn mà Chương 2 để lại cho chương này (@sec:rfr-fibres). Sợi quang chiết suất bậc của @ex:rfr-fibre-1km làm xung giãn ra \qty{67.6}{ns} trong một kilômét, do các tia sáng có độ dài khác nhau của nó. Sợi quang đơn mode không có những tia như vậy. Sau \qty{100}{km}, với dải \qty{0.1}{nm}, độ giãn xung của nó chỉ bằng khoảng 1/300 độ giãn mà sợi kia gây ra trong một kilômét. Phần còn lại đến từ $n(\lambda)$, nên nó được gọi là tán sắc vật liệu.
 
 Ở \qty{1.273}{\mu m}, nơi $n_\mathrm{g}$ nhỏ nhất, $D = 0$ với silica. Một tuyến làm việc gần bước sóng đó làm các xung của nó giãn ít. Bản thân ống dẫn sóng cũng thêm một tán sắc nhỏ của riêng nó, mà E4, Chương 6, "Sóng trong môi trường", sẽ xét. Nó dời điểm không của một sợi quang thật đi một chút. Các tuyến dài vẫn làm việc gần \qty{1550}{nm}, nơi các sợi quang tốt nhất chỉ mất 0,14 dB trên mỗi kilômét [@tamura2018]. Chúng khắc phục sự giãn xung bằng những cách khác.
 

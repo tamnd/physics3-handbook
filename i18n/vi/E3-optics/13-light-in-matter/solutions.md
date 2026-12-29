@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/13-light-in-matter/solutions.md
-source_hash: "a2fb8ba1"
+source_hash: "590b3a65"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ reviewed_by: ""
 ::: answer chk:lim-prism-lab
 1. Chiết suất của mọi màu khác nhau chưa tới 0,01, nên @eq:rfr-min-deviation thay đổi mỗi chiết suất gần như cùng một lượng, $-0{,}0072$ cho mỗi độ của $A$.
 2. Nó giảm $3 \times 1{,}0 \times 10^{-4} = 3 \times 10^{-4}$.
-3. Nước tán sắc yếu. Hai vạch, cách nhau \qty{2.1}{nm}, chỉ bị lệch cách nhau $0{,}006^\circ$, tức 0,3 pixel, trong khi ảnh của khe rộng 0,9 pixel. Cách tử của đĩa DVD làm chúng lệch xa nhau hơn nhiều so với ảnh của khe.
+3. Nước tán sắc yếu. Hai vạch, cách nhau \qty{2.1}{nm}, chỉ bị lệch cách nhau $0{,}006^\circ$, tức 0,3 điểm ảnh, trong khi ảnh của khe rộng 0,9 điểm ảnh. Cách tử của đĩa DVD làm chúng lệch xa nhau hơn nhiều so với ảnh của khe.
 :::
 
 ## Electron gắn với lò xo
@@ -83,7 +83,7 @@ reviewed_by: ""
 
 (b) $\hbar\omega_0 = \qty{4.36e-18}{J}$, tức là \qty{27.2}{eV}. Giá trị này gấp đôi năng lượng cần để giải phóng electron, \qty{13.6}{eV}.
 
-(c) Vạch Lyman $\alpha$ có năng lượng photon $hc/\lambda = \qty{10.2}{eV}$. Mô hình đặt cộng hưởng ở tần số gấp 2,67 lần. Quả cầu Thomson là bức tranh sai về nguyên tử hiđrô, vì electron của nó không nằm trong một đám mây điện tích dương. Dù vậy, mô hình vẫn cho đúng bậc độ lớn và đúng vùng tử ngoại xa.
+(c) Vạch Lyman $\alpha$ có năng lượng photon $hc/\lambda = \qty{10.2}{eV}$. Mô hình đặt cộng hưởng ở tần số gấp 2,67 lần. Quả cầu Thomson là bức tranh sai về nguyên tử hydro, vì electron của nó không nằm trong một đám mây điện tích dương. Dù vậy, mô hình vẫn cho đúng bậc độ lớn và đúng vùng tử ngoại xa.
 :::
 
 ::: answer exr:lim-water-resonance
@@ -175,7 +175,7 @@ Viết $\mathrm{d}\omega = -\mathrm{d}\Delta$, rồi đổi sang biến $u = 2\D
 :::
 
 ::: solution exr:lim-cauchy-silica
-(a) Trừ hai phương trình cho nhau: $B_\mathrm{c}(1/0{,}4861^2 - 1/0{,}6563^2) = 1{,}46313 - 1{,}45637$. Biểu thức trong ngoặc bằng $1{,}9105\ \mu\mathrm{m}^{-2}$, nên $B_\mathrm{c} = 0{,}00676/1{,}9105 = 0{,}00354\ \mu\mathrm{m}^2$. Khi đó $A = 1{,}46313 - 0{,}00354/0{,}2363 = 1{,}44815$.
+(a) Trừ hai phương trình cho nhau: $B_\mathrm{c}(1/0{,}4861^2 - 1/0{,}6563^2) = 1{,}46313 - 1{,}45637$. Biểu thức trong ngoặc bằng $1{,}9104\ \mu\mathrm{m}^{-2}$, nên $B_\mathrm{c} = 0{,}00676/1{,}9104 = 0{,}00354\ \mu\mathrm{m}^2$. Khi đó $A = 1{,}46313 - 0{,}00354/0{,}2363 = 1{,}44815$.
 
 (b) Ở \qty{404.7}{nm}, $n = 1{,}44815 + 0{,}00354/0{,}16378 = 1{,}46976$, cao hơn số liệu $0{,}00015$. Ở \qty{1064}{nm}, $n = 1{,}45128$, cao quá $0{,}00165$, và ở \qty{1550}{nm}, $n = 1{,}44963$, cao quá $0{,}00561$.
 
@@ -217,7 +217,7 @@ Viết $\mathrm{d}\omega = -\mathrm{d}\Delta$, rồi đổi sang biến $u = 2\D
 
 (b) $c = A_{10}/(\varepsilon_\mathrm{m}\ell) = 1/(1{,}0 \times 10^5 \times 1)\ \mathrm{mol/L} = 1{,}0 \times 10^{-5}\ \mathrm{mol/L}$. Đó là $\qty{1.0e-2}{mol/m^3}$, hay $N = 6{,}0 \times 10^{21}\ \mathrm{m^{-3}}$. Nước có $3{,}34 \times 10^{28}$ phân tử trong một mét khối, nên chất nhuộm chiếm $1{,}8 \times 10^{-7}$ số đó.
 
-(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. Phân tử có diện tích khoảng $10^{-18}\ \mathrm{m^2}$, nên ở đỉnh dải hấp thụ nó bắt ánh sáng chiếu vào khoảng \qty{4}{\%} diện tích của nó. Một dải mạnh của các electron lớn gần bằng phân tử; một họa âm của một dao động phân tử yếu hơn mười tỉ lần.
+(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. Phân tử có diện tích khoảng $10^{-18}\ \mathrm{m^2}$, nên ở đỉnh dải hấp thụ nó bắt ánh sáng chiếu vào khoảng \qty{4}{\%} diện tích của nó. Ở một dải mạnh của các electron, tiết diện bằng vài phần trăm diện tích của phân tử; ở một họa âm của một dao động phân tử, nó chỉ bằng khoảng một phần hai tỉ giá trị đó.
 :::
 
 ::: answer exr:lim-diver

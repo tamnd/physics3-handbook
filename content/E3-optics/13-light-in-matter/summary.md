@@ -33,7 +33,7 @@ title: Summary
 - The colours of a pulse arrive apart by $\Delta\tau = DL\,\Delta\lambda$, with $D = -(\lambda/c)\,\mathrm{d}^2n/\mathrm{d}\lambda^2$. Silica has $D = \qty{21.9}{ps/(nm.km)}$ at \qty{1550}{nm} and $D = 0$ at \qty{1.273}{\mu m}, where $n_\mathrm{g}$ is least.
 - Near a line the group index can fall below 1, but the front of a signal still moves at $c$.
 - Free electrons have no spring, and $n^2 = 1 - \omega_\mathrm{p}^2/\omega^2$. Below the plasma frequency a metal reflects all the light; above it the metal is clear. The plasma frequency is the frequency at which the free electrons swing about the ions.
-- Metals have their plasma frequencies in the ultraviolet. Visible light dies within some nanometres of the surface, and sodium becomes clear below about \qty{210}{nm}.
+- Metals have their plasma frequencies in the ultraviolet. Visible light dies out within a few tens of nanometres of the surface, and sodium becomes clear below about \qty{210}{nm}.
 - The ionosphere has $f_\mathrm{p} = \qty{8.98}{Hz}\sqrt{N_\mathrm{e}/\mathrm{m^{-3}}}$, a few megahertz. It reflects short waves, and delays the signals of navigation satellites by $\Delta L = \qty{40.3}{m^3/s^2}\,\mathrm{TEC}/f^2$. For free electrons $n_\mathrm{g} = 1/n$.
 - A bound electron scatters with the cross-section $\sigma_\mathrm{s} = \sigma_\mathrm{T}\omega^4/[(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2]$, with $\sigma_\mathrm{T} = \qty{6.65e-29}{m^2}$. Far below the resonance this is the law of Rayleigh, $\sigma_\mathrm{T}(\lambda_0/\lambda)^4$; far above it, the law of Thomson.
 - The index of a gas gives its scattering, $\sigma_\mathrm{s} = (32\pi^3/3)(n - 1)^2/(N^2\lambda^4)$. For air at \qty{550}{nm} the optical depth straight up is about 0.1.

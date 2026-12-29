@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Electron gắn với lò xo
 
 ::: exercise exr:lim-hydrogen-spring {level=1 kind=computation}
-Đặt electron của nguyên tử hiđrô vào quả cầu Thomson của @est:lim-spring, với bán kính bằng bán kính quỹ đạo Bohr, $a = \qty{5.29e-11}{m}$. (a) Tìm độ cứng $k_\mathrm{s}$, tần số riêng $\omega_0$ và bước sóng $\lambda_0 = 2\pi c/\omega_0$. (b) Tìm năng lượng photon $\hbar\omega_0$ theo electronvôn. (c) Vạch hấp thụ mạnh nhất của nguyên tử hiđrô ở trạng thái cơ bản, vạch Lyman $\alpha$, nằm ở \qty{121.6}{nm} [@kramida2026]. Mô hình lệch bao xa?
+Đặt electron của nguyên tử hydro vào quả cầu Thomson của @est:lim-spring, với bán kính bằng bán kính quỹ đạo Bohr, $a = \qty{5.29e-11}{m}$. (a) Tìm độ cứng $k_\mathrm{s}$, tần số riêng $\omega_0$ và bước sóng $\lambda_0 = 2\pi c/\omega_0$. (b) Tìm năng lượng photon $\hbar\omega_0$ theo electronvôn. (c) Vạch hấp thụ mạnh nhất của nguyên tử hydro ở trạng thái cơ bản, vạch Lyman $\alpha$, nằm ở \qty{121.6}{nm} [@kramida2026]. Mô hình lệch bao xa?
 :::
 
 ::: exercise exr:lim-water-resonance {level=2 kind=data}
@@ -21,7 +21,7 @@ Không khí ở \qty{0}{°C} và 1 atm có chiết suất $1{,}000293$ đối v�
 :::
 
 ::: exercise exr:lim-x-ray {level=2 kind=computation}
-Tia X bước sóng \qty{0.154}{nm}, từ một ống có bia đồng, chiếu vào thủy tinh dưới một góc sượt nhỏ $\theta$, đo từ mặt thủy tinh (@fig:lim-exr-xray). Tần số của chúng cao hơn rất nhiều so với mọi tần số cộng hưởng của silic và ôxi, kể cả của các electron lớp trong. Coi thủy tinh là $\mathrm{SiO_2}$ có khối lượng riêng \qty{2510}{kg/m^3}, với cả 30 electron của mỗi đơn vị đều chuyển động tự do. (a) Tìm $N_\mathrm{e}$ và $\omega_\mathrm{p}$. (b) Chứng tỏ rằng $n = 1 - \delta$ với $\delta = \omega_\mathrm{p}^2/(2\omega^2)$, và tìm $\delta$. (c) Định luật Snell với góc đo từ mặt phân cách có dạng $\cos\theta = n\cos\theta_\mathrm{t}$. Chứng tỏ rằng tia X bị phản xạ toàn phần khi góc sượt nhỏ hơn $\theta_\mathrm{c} \approx \sqrt{2\delta}$, và tìm góc đó theo độ.
+Tia X bước sóng \qty{0.154}{nm}, từ một ống có bia đồng, chiếu vào thủy tinh dưới một góc sượt nhỏ $\theta$, đo từ mặt thủy tinh (@fig:lim-exr-xray). Tần số của chúng cao hơn rất nhiều so với mọi tần số cộng hưởng của silic và oxy, kể cả của các electron lớp trong. Coi thủy tinh là $\mathrm{SiO_2}$ có khối lượng riêng \qty{2510}{kg/m^3}, với cả 30 electron của mỗi đơn vị đều chuyển động tự do. (a) Tìm $N_\mathrm{e}$ và $\omega_\mathrm{p}$. (b) Chứng tỏ rằng $n = 1 - \delta$ với $\delta = \omega_\mathrm{p}^2/(2\omega^2)$, và tìm $\delta$. (c) Định luật Snell với góc đo từ mặt phân cách có dạng $\cos\theta = n\cos\theta_\mathrm{t}$. Chứng tỏ rằng tia X bị phản xạ toàn phần khi góc sượt nhỏ hơn $\theta_\mathrm{c} \approx \sqrt{2\delta}$, và tìm góc đó theo độ.
 
 ::: figure fig:lim-exr-xray {fig=e3-13-exr-xray width=0.8}
 Tia X gặp thủy tinh dưới góc sượt nhỏ $\theta$, được vẽ lớn hơn nhiều so với thực tế. Đối với tia X, chiết suất của thủy tinh nhỏ hơn 1 một chút, nên tia trong thủy tinh lệch về phía mặt phân cách. Dưới góc tới hạn $\theta_\mathrm{c}$, không có tia nào trong thủy tinh, và tia X bị phản xạ toàn phần.
