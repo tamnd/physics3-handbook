@@ -70,7 +70,7 @@ The levels 1s2s lie at 19.820 and $\qty{20.616}{eV}$, and the levels 1s2p at 20.
 *Read it.* For 1s2p this lies between the two levels. For 1s2s both levels lie deeper, by $\qty{1.0}{eV}$ on average. An s electron dives into the inner cloud and sees more of the nucleus. The next section makes this precise.
 :::
 
-There is one more thing to say, in all honesty. The calculation takes the same functions $a$ and $b$ for both states. In truth the functions adapt to the state. In the triplet the electrons seldom come close, so they cover the nucleus less from each other. Both of them then sit a little deeper. Precise calculations show that much of the lower energy comes from this stronger attraction [@boyd1984]. The order of the levels stays as we found it, and so does the reason behind it, the sign.
+There is one more thing to say. The calculation takes the same functions $a$ and $b$ for both states. In truth the functions adapt to the state. In the triplet the electrons seldom come close, so they cover the nucleus less from each other. Both of them then sit a little deeper. Precise calculations show that much of the lower energy comes from this stronger attraction [@boyd1984]. The order of the levels stays as we found it, and so does the reason behind it, the sign.
 
 ## A state that cannot get down
 

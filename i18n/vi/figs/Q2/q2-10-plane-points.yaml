@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-10-plane-points.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.7$': '$0{,}7$'
+'(a)~on the line': '(a)~trên đường thẳng'
+'(b)~in the plane': '(b)~trên mặt phẳng'
+'Picture a: two lines of the length L with the numbers 0, 0.2, 0.7 and 1. On the upper one, called P, particle 1 is at 0.2 and particle 2 at 0.7. On the lower one, called P prime, they are exchanged. Picture b: a square with x 1 to the right and x 2 upwards. P is the point 0.2, 0.7 and P prime the point 0.7, 0.2. The dashed diagonal lies halfway between them.': 'Hình a: hai đường thẳng dài L có các số 0; 0,2; 0,7 và 1. Trên đường phía trên, gọi là P, hạt 1 ở 0,2 và hạt 2 ở 0,7. Trên đường phía dưới, gọi là P phẩy, chúng đổi chỗ cho nhau. Hình b: một hình vuông có x 1 hướng sang phải và x 2 hướng lên. P là điểm 0,2 và 0,7, còn P phẩy là điểm 0,7 và 0,2. Đường chéo đứt nét nằm chính giữa hai điểm.'

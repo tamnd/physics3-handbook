@@ -20,7 +20,7 @@ inputs:
   - key: s
     label:
       en: "Size of the cloud, in µm"
-      vi: "Kích thước của đám khí, tính bằng µm"
+      vi: "Kích thước của đám mây, tính bằng µm"
     min: 4
     max: 20
     step: 1
@@ -37,7 +37,7 @@ readout:
   - key: l
     label:
       en: "Width ℓ, in mm"
-      vi: "Độ rộng ℓ, tính bằng mm"
+      vi: "Bề rộng ℓ, tính bằng mm"
     digits: 2
   - key: c
     label:

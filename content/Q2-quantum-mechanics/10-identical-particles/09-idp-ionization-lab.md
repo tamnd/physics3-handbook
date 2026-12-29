@@ -25,7 +25,7 @@ The periodic table hangs on the wall of every classroom, and its rows look like 
 
 *Steps of the work.* You need a calculator and a sheet of squared paper.
 
-1. *The ends.* Divide the energy of each noble gas by that of the next element. For neon this is $21.565/5.139$. Which other step in the table changes the energy by such a factor?
+1. *The ends.* Divide the energy of each noble gas by that of the next element. For neon this is $21.565/5.139$. Which other step down in the table is the largest, and what is its factor?
 2. *The alkali metals.* Calculate $Z_\mathrm{eff} = n\sqrt{E/\qty{13.606}{eV}}$ for lithium, sodium, potassium, rubidium and caesium, with $n = 2$ to 6. Then divide $n$ by $Z_\mathrm{eff}$.
 3. *The first break.* Compare "before p" with $\mathrm{p}^1$. How large is the step down in each row?
 4. *The second break.* Compare $\mathrm{p}^3$ with $\mathrm{p}^4$ in each row. In which rows does the energy fall?
@@ -38,7 +38,7 @@ Try it before you read on. It takes about an hour, and most of it is reading and
 
 ## What you should see
 
-*The ends.* The factors are 4.2 for neon, 3.6 for argon, 3.4 for krypton and 3.1 for xenon. The next largest step is the first break, from cadmium to indium and from zinc to gallium, with a factor of 1.6. So the ends of the shells stand out without any chemistry.
+*The ends.* The factors are 4.2 for neon, 3.6 for argon, 3.4 for krypton and 3.1 for xenon. The next largest step down is the first break, from zinc to gallium and from cadmium to indium, with a factor of 1.6. So the ends of the shells stand out without any chemistry.
 
 *The alkali metals.* The charge seen grows slowly while $Z$ grows from 3 to 55:
 

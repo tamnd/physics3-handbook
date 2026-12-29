@@ -1,7 +1,7 @@
 """Q2, Chapter 10, fig:idp-ex-dips. Simulated pairs of two falling clouds, for the exercise idp-dips.
 
-The ratio is 1 +- exp(-(d/l)^2) with l = hbar t/(m s), t = 0.40 s and s = 5.0 um: red rubidium 87 and black potassium 40,
-with a spread of 0.03 from the finite number of pairs.
+The ratio is 1 +- exp(-(d/l)^2) with l = hbar t/(m s), t = 0.40 s and s = 5.0 um: red rubidium 87 and black potassium 40.
+Each point is a simulated count of pairs (Poisson), divided by the 1000 pairs that chance gives there.
 """
 
 import math
@@ -24,7 +24,17 @@ def width(a):
 
 assert near(width(86.909), 0.058, 5e-4) and near(width(39.964), 0.127, 5e-4)
 R = random.Random(11)
-CLOUDS = [(color, s, width(a), [(0.01 * i, 1 + s * math.exp(-(0.01 * i / width(a)) ** 2) + R.gauss(0, 0.03)) for i in range(1, 40)])
+CHANCE = 1000
+
+
+def count(mean):
+    n, t = 0, R.expovariate(1)
+    while t < mean:
+        n, t = n + 1, t + R.expovariate(1)
+    return n
+
+
+CLOUDS = [(color, s, width(a), [(0.01 * i, count(CHANCE * (1 + s * math.exp(-(0.01 * i / width(a)) ** 2))) / CHANCE) for i in range(1, 40)])
           for color, s, a in (("accent", 1, 86.909), ("ink", -1, 39.964))]
 for _, s, w, pts in CLOUDS:   # the width that a reader finds: where the curve passes 1 +- 1/e
     seen = [x for x, y in pts if s * (y - 1) > math.exp(-1)]
