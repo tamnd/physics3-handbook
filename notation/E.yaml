@@ -868,3 +868,39 @@ symbols:
     concept: barkhausen-criterion
     volume: E2/06-feedback-and-stability
     local: true
+  - latex: 'S_V'
+    macro: ""
+    meaning: one-sided spectral density of a noise voltage
+    concept: noise-spectral-density
+    volume: E2/07-noise
+    local: true
+  - latex: 'S_I'
+    macro: ""
+    meaning: one-sided spectral density of a noise current
+    concept: noise-spectral-density
+    volume: E2/07-noise
+    local: true
+  - latex: '\Delta f'
+    macro: ""
+    meaning: bandwidth of a measurement of noise
+    concept: noise-spectral-density
+    volume: E2/07-noise
+    local: true
+  - latex: 'B_\mathrm{n}'
+    macro: ""
+    meaning: noise bandwidth of a filter
+    concept: noise-bandwidth
+    volume: E2/07-noise
+    local: true
+  - latex: 'S_\mathrm{w}'
+    macro: ""
+    meaning: white part of a spectral density with 1/f noise
+    concept: flicker-noise
+    volume: E2/07-noise
+    local: true
+  - latex: 'f_\mathrm{c}'
+    macro: ""
+    meaning: corner frequency of 1/f noise
+    concept: flicker-noise
+    volume: E2/07-noise
+    local: true
