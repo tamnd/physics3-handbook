@@ -65,7 +65,7 @@ phbFigure("rdp-dating", (function () {
         out.push(ln("tick", X(l), YB, X(l), YB + 4), tx("num", X(l), YB + 17, String(l)));
       });
       [-2, -1.5, -1, -0.5, 0].forEach(function (e) {
-        out.push(ln("tick", X0 - 4, Y(e), X0, Y(e)), tx("num", X0 - 7, Y(e) + 4, t.num(e, e === 0 ? 0 : 1), "end"));
+        out.push(ln("tick", X0 - 4, Y(e), X0, Y(e)), tx("num", X0 - 7, Y(e) + 4, t.num(e, e === 0 ? 0 : 1).replace("-", "−"), "end"));
       });
       out.push(tx("lab", (X0 + X1) / 2, YB + 36, '<tspan class="it">λ</tspan><tspan class="sub" dy="3">P</tspan><tspan dy="-3"> (°)</tspan>'));
       out.push(tx("lab", X0 + 8, YT + 2, 'Δ<tspan class="it">λ</tspan> (°)', "start"));
