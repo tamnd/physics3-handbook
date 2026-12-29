@@ -536,6 +536,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the rate of the steady spin about one principal axis'
       # R1 Special Relativity, chapter 6
       - scope: R1/06-the-twin-paradox
         meaning: 'the rate at which the Earth turns'
@@ -1005,6 +1008,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the time between two flips'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the kinetic energy'
@@ -1333,6 +1339,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the equal moment across the axis of a symmetric top'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the moment of inertia of a body about an axis, in kg m²'
@@ -1408,6 +1417,10 @@ symbols:
     macro: '\boldsymbol{\tau}'
     meaning: the torque on a loop in a magnetic field
     volume: E1
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the torque about the centre of mass or the fixed point'
   - latex: 'k_\mathrm{t}'
     macro: 'k_\mathrm{t}'
     meaning: the torsion constant of a spring
@@ -1554,6 +1567,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the dynamical flattening $(I_3 - I)/I_3$ of the Earth'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the Hamiltonian, the energy as a function of $q$ and $p$'
@@ -2033,6 +2049,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the weight of $\omega_y$ in $g_\pm$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the speed of light; in an exercise a coefficient of a series'
@@ -2161,6 +2180,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the growth rate of a wobble about the middle axis'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the ecliptic longitude'
@@ -6376,6 +6398,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the start wobble as a share of $\Omega$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the energy in units of $E_\mathrm{R}$'
@@ -6481,6 +6506,10 @@ symbols:
     meaning: the angular frequency of the second oscillator with the other held at rest
     concept: avoided-crossing
     volume: M2
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the rate of the wobble seen in the body'
   - latex: '\Omega_\mathrm{c}'
     macro: '\Omega_\mathrm{c}'
     meaning: the coupling frequency
@@ -10537,6 +10566,10 @@ symbols:
     macro: 'k'''
     meaning: 'the spring between the oxygen atoms of CO$_2$'
     volume: F3
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the constant of the start wobble in the time between flips'
   - latex: '\tilde\nu'
     macro: '\tilde\nu'
     meaning: a wave number
@@ -15052,6 +15085,26 @@ symbols:
   - latex: '\boldsymbol\omega_\mathrm{rel}'
     macro: '\boldsymbol\omega_\mathrm{rel}'
     meaning: 'the angular velocity of a body relative to a turning frame'
+    volume: M3
+  - latex: '\eta_i'
+    macro: '\eta_i'
+    meaning: 'a small part of $\boldsymbol\omega$ across the axis of the spin'
+    volume: M3
+  - latex: '\mathbf{e}_3'
+    macro: '\mathbf{e}_3'
+    meaning: 'the unit vector along the axis of a symmetric top'
+    volume: M3
+  - latex: '\Omega_\mathrm{s}'
+    macro: '\Omega_\mathrm{s}'
+    meaning: 'the rate at which the axis goes round $\mathbf{L}$ in the room'
+    volume: M3
+  - latex: '\theta_\omega'
+    macro: '\theta_\omega'
+    meaning: 'the angle between the axis and $\boldsymbol\omega$'
+    volume: M3
+  - latex: 'g_\pm'
+    macro: 'g_\pm'
+    meaning: 'the two sums $\omega_z \pm c\,\omega_y$ of a record'
     volume: M3
   - latex: 'T_{ij}'
     macro: 'T_{ij}'
