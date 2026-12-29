@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.79pt" height="150.02pt" viewBox="0 0 367.79 150.02">
 <!-- figure f6-06-boot-median from figs/F6/f6-06-boot-median.py, function boot_median; fig:mce-boot-median -->
-<metadata id="m3-figure">{"name": "f6-06-boot-median", "source": "figs/F6/f6-06-boot-median.py", "function": "boot_median", "labels": ["fig:mce-boot-median"], "sha256": "c3bfb50358f7c6ee5cd9bbb177eb320c9c4b175c3c335c02c03f42aa8229ac46", "alt": "A histogram of bootstrap medians against the period from 1.96 to 2.11 seconds, with counts up to 4000. Three tall bars stand at 2.00, 2.03 and 2.06 seconds, with about 3800, 3800 and 1900 samples. Small bars sit at 1.98, 1.99, 2.07, 2.08 and 2.09. A grey band covers 1.99 to 2.07 and a dashed line marks 2.03."}</metadata>
+<metadata id="m3-figure">{"name": "f6-06-boot-median", "source": "figs/F6/f6-06-boot-median.py", "function": "boot_median", "labels": ["fig:mce-boot-median"], "sha256": "3125dc963e9051afb468e581c6bc5c89679e6c220969218ba947ff2728617f55", "alt": "A histogram of bootstrap medians against the period from 1.96 to 2.11 seconds, with counts up to 4000. Three tall bars stand at 2.00, 2.03 and 2.06 seconds, with about 3800, 3800 and 1900 samples. Small bars sit at 1.98, 1.99, 2.07, 2.08 and 2.09. A grey band covers 1.99 to 2.07 and a dashed line marks 2.03."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

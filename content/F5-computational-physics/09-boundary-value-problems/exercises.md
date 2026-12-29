@@ -51,3 +51,35 @@ In `Example_tiltedWell` the grid ends at $\pm 10$ nm, where $\psi = 0$. (a) Move
 ::: exercise exr:bvp-red-shift {level=1 kind=context}
 In the field of 1.2 MV/cm the lower level of the electron falls by 16.8 meV. (a) Find the energy of a photon of 450 nm, with $hc = 1239.84$ eV nm. (b) Lower it by 16.8 meV and find the new wavelength. By how many nanometres has the light moved? (c) The hole in its own well moves too. Does its shift add to that of the electron or take from it? Use the picture of the field pushing the two to opposite sides of the well.
 :::
+
+## Wells
+
+::: exercise exr:bvp-jump-width {level=2 kind=computation}
+In `Example_tiltedWell` without the field the grid points at $\pm 1.5$ nm fall on the walls, where the program takes $V = 0$. (a) Explain why the grid then sees a well narrower by about $h$. (b) The matching condition gives $\mathrm{d}E/\mathrm{d}w = -0.049$ eV/nm for the lower level and $-0.135$ eV/nm for the upper. Estimate the errors of both levels for $h = 0.005$ nm, and compare them with the 0.2 and 0.7 meV of @sec:bvp-eigen. (c) Give the wall points the mean value $-0.25$ eV instead, and find the two levels. By what factor do the errors fall? Compare with the errors that `Example_jump` prints, scaled by $h^2$.
+:::
+
+::: exercise exr:bvp-harmonic-p4 {level=2 kind=derivation}
+(a) The first excited state of the harmonic well is $\psi_1 = \sqrt 2\,\pi^{-1/4}\,x\,e^{-x^2/2}$. Show that $\int\psi_1''^2\,\mathrm{d}x = 15/4$, so that @eq:bvp-level-error gives the error $-5h^2/16$. You need $\int x^{2k}e^{-x^2}\mathrm{d}x = \sqrt\pi\,(2k - 1)(2k - 3)\cdots 1/2^k$. (b) Change `Example_harmonicGrid` to print the errors of the four lowest levels for $h = 0.1$ and $0.05$, and compare them with $-(h^2/16)(2n^2 + 2n + 1)$. (c) What step gives level 3 with an error below $5 \times 10^{-7}$, without Richardson's step?
+:::
+
+::: exercise exr:bvp-quartic-scale {level=2 kind=derivation}
+(a) Put $x = s u$ in $-\psi'' + \lambda x^4\psi = \varepsilon\psi$, with $s = \lambda^{-1/6}$. Show that the levels are $\lambda^{1/3}\varepsilon_n$, where $\varepsilon_n$ are the levels for $\lambda = 1$. (b) An electron with its free mass, $\hbar^2/2m = 0.0381$ eV nm$^2$, moves in $V = a x^4$ with $a = 1$ eV/nm$^4$. Find its two lowest levels in eV from those of `Example_quartic`. (c) For large $n$, @eq:bvp-quartic-wkb makes the levels grow as $(n + \tfrac12)^{4/3}$. Compare $\varepsilon_3/\varepsilon_2$ with $(3.5/2.5)^{4/3}$.
+:::
+
+::: exercise exr:bvp-spurious-airy {level=3 kind=computation}
+In `Example_spurious` the two lowest states sit in the corner between the end of the grid at $z_0 = -10$ nm, where $\psi = 0$, and the potential $V = Fz$ that rises from it, with $F = 0.12$ eV/nm. That corner is a triangular well, whose levels are $E_n = Fz_0 + a_n (cF^2)^{1/3}$, with the zeros $a_1 = 2.33811$ and $a_2 = 4.08795$ of the Airy function and $c = 0.2117$ eV nm$^2$. (a) Evaluate both levels and compare them with $-0.8610$ and $-0.6073$ eV. (b) Move the end to $-15$ nm, keep the step 0.005 nm, and find the four lowest eigenvalues and their $\langle z \rangle$. Which ones does the formula predict? (c) Why does the formula hold so well, although the square well lies only 8.5 nm from the end?
+:::
+
+## Beams and rulers
+
+::: exercise exr:bvp-beam-roots {level=2 kind=derivation}
+(a) Check that $(\cosh bx - \cos bx)/2b^2$ and $(\sinh bx - \sin bx)/2b^3$ solve @eq:bvp-beam with the starts of `BeamEnd`, and derive @eq:bvp-beam-exact from their second and third derivatives at $x = 1$. (b) For large $b$, $\cos b = -1/\cosh b \approx -2e^{-b}$. Put $b = (k - \tfrac12)\pi + \epsilon$ and show that $\epsilon \approx 2(-1)^{k+1}e^{-(k - 1/2)\pi}$. (c) Evaluate $\epsilon$ for $k = 3$ and 4 and compare with the roots of `Example_beam`.
+:::
+
+::: exercise exr:bvp-tuning-fork {level=1 kind=context}
+Each prong of a tuning fork vibrates like a beam clamped at the stem. (a) A steel fork has prongs 5.0 mm thick in the direction of the motion, with $E = 200$ GPa and $\rho = 7850$ kg/m$^3$. How long must the prongs be for 440 Hz? (b) Struck hard, a fork gives a short high "clang" before the pure tone. At what frequency do you expect it? (c) Why does a fork for a lower note have longer prongs, and how much longer for 220 Hz?
+:::
+
+::: exercise exr:bvp-ruler-origin {level=2 kind=computation}
+Take the simulated readings of `Example_rulerLab`. (a) Fit $1/\sqrt f = L/\sqrt K$, a line through the origin, by least squares, and find $K$. Print the misses of this fit in percent for each length. What pattern do they show? (b) Predict the tone at $L = 20$ cm from this fit and from the fit with $\delta$. (c) By how many percent does a clamp offset of 0.44 cm lower the tone at 20 cm? Why does it matter less there than at 5 cm?
+:::

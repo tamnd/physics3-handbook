@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="183.82pt" viewBox="0 0 367.64 183.82">
 <!-- figure f6-06-ar1 from figs/F6/f6-06-ar1.py, function ar1; fig:mce-ar1 -->
-<metadata id="m3-figure">{"name": "f6-06-ar1", "source": "figs/F6/f6-06-ar1.py", "function": "ar1", "labels": ["fig:mce-ar1"], "sha256": "51e6b4bb6830109c6eda982b7545e89d727793fa37f6a2ab71652a8da571f27d", "sidecar": "aa265d8e75c0dab5dc05a5c4cad9f9e2a7dba250f50301e22731f057b2a595a3", "alt": "Three traces, each from -3.5 to 3.5, against the step from 0 to 500, stacked, with dashed lines at 0 and at plus and minus 2. Top, phi = 0: a dense band of independent points. Middle, phi = 0.9: a jagged line with swings of about ten steps. Bottom, phi = 0.99: a smooth line that stays on one side of zero for stretches of a hundred steps or more."}</metadata>
+<metadata id="m3-figure">{"name": "f6-06-ar1", "source": "figs/F6/f6-06-ar1.py", "function": "ar1", "labels": ["fig:mce-ar1"], "sha256": "207b93a4ad95c98500e317b918cacab6d6c00f7dd1cca2bc601ba4282a2464eb", "sidecar": "aa265d8e75c0dab5dc05a5c4cad9f9e2a7dba250f50301e22731f057b2a595a3", "alt": "Three traces, each from -3.5 to 3.5, against the step from 0 to 500, stacked, with dashed lines at 0 and at plus and minus 2. Top, phi = 0: a dense band of independent points. Middle, phi = 0.9: a jagged line with swings of about ten steps. Bottom, phi = 0.99: a smooth line that stays on one side of zero for stretches of a hundred steps or more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

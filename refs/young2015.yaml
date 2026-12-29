@@ -1,0 +1,13 @@
+key: young2015
+type: book
+authors: [Peter Young]
+title: Everything You Wanted to Know About Data Analysis and Fitting but Were Afraid to Ask
+publisher: Springer
+address: Cham
+series: SpringerBriefs in Physics
+year: 2015
+isbn: 978-3-319-19050-1
+doi: 10.1007/978-3-319-19051-8
+url: https://arxiv.org/abs/1210.3781
+open: true
+note: Short notes for physicists on the errors of averages and functions of averages, the jackknife and the bootstrap, and fitting. They use the jackknife for the bias and the error of a function of means. F6 Chapter 6 cites them in sec:mce-jackknife.

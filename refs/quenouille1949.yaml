@@ -1,0 +1,12 @@
+key: quenouille1949
+type: article
+authors: [M. H. Quenouille]
+title: "Approximate Tests of Correlation in Time-Series"
+journal: Journal of the Royal Statistical Society, Series B
+volume: 11
+number: 1
+year: 1949
+pages: 68-84
+doi: 10.1111/j.2517-6161.1949.tb00023.x
+open: false
+note: Introduces the reduction of the bias of an estimate by comparing it with the estimates from parts of the data, the start of the jackknife. F6 Chapter 6 cites it for the origin of the method in sec:mce-jackknife.

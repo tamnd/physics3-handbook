@@ -98,7 +98,7 @@ func Example_boxError() {
 Hộp @eq:bvp-box trên một lưới. (a) Mười giá trị riêng của ma trận với $N = 10$ (chấm) so với các mức đúng $(k\pi)^2$ (vòng tròn rỗng), với $k$ từ 1 đến 10. Các giá trị của lưới uốn cong xuống và nằm dưới đường nét đứt $4/h^2 = 484$. (b) Sai số của mức thấp nhất theo bước $h$, trên thang logarit: lưới (chấm màu nhấn), đi theo $\pi^4h^2/12$ (nét đứt), và phương pháp bắn với Runge-Kutta (hình vuông), có sai số giảm như $h^4$.
 :::
 
-Sai số đi theo @eq:bvp-box-error đến ba chữ số ở $N = 40$, và đến năm chữ số ở $N = 160$. Chia đôi bước thì sai số giảm 4 lần. Để có mức 5 với sai số dưới 0,1 phần trăm, @eq:bvp-box-error đòi $(5\pi h)^2/12 \le 10^{-3}$, nên $h \le 0{,}0070$ và $N \ge 143$. Các mức của lưới nằm dưới các mức đúng, còn phương pháp bắn với Runge-Kutta cho các mức nằm trên, với sai số giảm như $h^4$ (@fig:bvp-box). Phương pháp bắn chính xác hơn cho một mức. Lưới cho mọi mức của nó cùng một lúc, và ma trận của nó dẫn tới các phương pháp của đại số tuyến tính.
+Sai số đi theo @eq:bvp-box-error đến ba chữ số ở $N = 40$, và đến năm chữ số ở $N = 160$. Chia đôi bước thì sai số chỉ còn 1/4. Để có mức 5 với sai số dưới 0,1 phần trăm, @eq:bvp-box-error đòi $(5\pi h)^2/12 \le 10^{-3}$, nên $h \le 0{,}0070$ và $N \ge 143$. Các mức của lưới nằm dưới các mức đúng, còn phương pháp bắn với Runge-Kutta cho các mức nằm trên, với sai số giảm như $h^4$ (@fig:bvp-box). Phương pháp bắn chính xác hơn cho một mức. Lưới cho mọi mức của nó cùng một lúc, và ma trận của nó dẫn tới các phương pháp của đại số tuyến tính.
 
 ## Đếm các giá trị riêng
 
