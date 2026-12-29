@@ -61,3 +61,41 @@ Four equal charges $q$ sit at $(\pm a, 0, 0)$ and $(0, \pm a, 0)$. (a) Use @eq:m
 ::: exercise exr:mpl-magnet-pair {level=2 kind=derivation}
 Two magnetic dipoles $+m\hat{\mathbf{z}}$ and $-m\hat{\mathbf{z}}$ sit at $x = s/2$ and $x = -s/2$. Far away the field is $\mathbf{B} = -\mu_0\nabla\Phi$ with the magnetic potential $\Phi = \mathbf{m}\cdot\mathbf{r}/(4\pi r^3)$ for each dipole. (a) Show that for $r \gg s$ the pair has $\Phi = 3ms\,xz/(4\pi r^5)$. (b) Find $\mathbf{B}$ on the $x$ axis and on the $z$ axis. In which direction does the field point straight above the pair? (c) Which spherical moments does $\Phi$ have? (d) The discs of the opening have $m = \qty{0.244}{A.m^2}$, and $s = \qty{1}{cm}$. Find the field \qty{10}{cm} above the middle of the pair, and compare it with the field \qty{10}{cm} above one disc on its axis. Check your result on the $x$ axis against the opening.
 :::
+
+## Magnetic moments
+
+::: exercise exr:mpl-earth-current {level=1 kind=estimation}
+@ex:lgd-earth-dipole found the dipole moment of the Earth, $m = \qty{7.69e22}{A.m^2}$. (a) Suppose it came from one ring of current at the edge of the core, of radius \qty{3480}{km}. Find the current. (b) Iron can be magnetized to about $M = \qty{1.7e6}{A/m}$. What volume of fully magnetized iron would give the moment of the Earth? Give the radius of a ball of that volume. (c) The core of the Earth is mostly iron. Why is it not a magnet of that kind?
+:::
+
+::: exercise exr:mpl-cube-loop {level=2 kind=derivation}
+A wire carries the current $I$ round six edges of a cube of side $L$, through the corners $(0, 0, 0)$, $(L, 0, 0)$, $(L, L, 0)$, $(L, L, L)$, $(0, L, L)$, $(0, 0, L)$ and back (@fig:mpl-exr-cube). The loop is not flat. (a) Show that the vector area $\mathbf{a} = \tfrac{1}{2}\oint\mathbf{r}'\times\mathrm{d}\mathbf{l}'$ of any closed loop does not depend on the origin. (b) Show that for a flat loop it is the area times the unit normal. (c) Find $\mathbf{a}$ for the loop on the cube, and show that it is the sum of the vector areas of the three faces that meet at the corner $(L, 0, L)$. (d) Take $L = \qty{2}{cm}$ and $I = \qty{1}{A}$. Find the moment, its direction, and the field \qty{1}{m} away along it.
+:::
+
+::: figure fig:mpl-exr-cube {fig=e4-02-exr-cube width=0.6}
+A loop of current round six edges of a cube (accent, with arrows). The loop is the edge of the three faces that meet at the far corner $(L, 0, L)$ (shaded), and its moment is the sum of their vector areas (ink arrows).
+:::
+
+::: exercise exr:mpl-muonium {level=2 kind=computation}
+Muonium is an atom of an electron round a positive muon. The muon has the moment $\mu_\mu = \qty{4.4904e-26}{J/T}$ and the mass $m_\mu = 206.768\,m_\mathrm{e}$, and it has no size that has been measured. (a) Find the hyperfine frequency of muonium from @eq:mpl-hyperfine, with $\mu_\mathrm{e} = \qty{9.2848e-24}{J/T}$ and the cloud shrunk by the factor $(1 + m_\mathrm{e}/m_\mu)^{-3}$ for the density at the muon. (b) The measured frequency is \qty{4463.302765}{MHz} [@liu1999]. By what fraction does the formula miss? (c) Hydrogen missed by $6 \times 10^{-5}$ (@ex:mpl-hydrogen). Why is muonium the cleaner test of the contact term?
+:::
+
+## Moments in fields
+
+::: exercise exr:mpl-two-turn {level=2 kind=derivation}
+Two equal dipoles $p$ sit on the $x$ axis at the fixed distance $r$, and each can turn in the $xy$ plane. Their angles from the $x$ axis are $\theta_1$ and $\theta_2$. (a) Show from @eq:mpl-two-dipoles that $U = (p^2/4\pi\varepsilon_0r^3)(\sin\theta_1\sin\theta_2 - 2\cos\theta_1\cos\theta_2)$. (b) Find the arrangements in which neither dipole feels a torque. Show that head to tail is the minimum, and that side by side and opposite is a saddle: there is a way to turn both dipoles that lowers the energy. (c) Two light disc magnets on a table snap together side by side, one north up and one south up. Sometimes they flip up onto their edges and form a short chain. Explain why, and say what holds a heavier pair flat. (d) For the discs of @ex:mpl-snap, with $m = \qty{0.244}{A.m^2}$ and centres \qty{1}{cm} apart, find the energy of the two arrangements in the dipole approximation.
+:::
+
+::: exercise exr:mpl-tide-height {level=2 kind=derivation}
+(a) Show that the tidal part of the potential of a mass $M'$ at the distance $d$ is $\Phi_\mathrm{t} = -(GM'r^2/d^3)P_2(\cos\theta)$ near the centre of the Earth, with $\theta$ the angle from the line to the body. (b) The surface of a sea that covers the whole Earth is a surface of constant total potential. Show that the tide raises it by $h = (M'/M)(R^4/d^3)P_2(\cos\theta)$, where $M$ and $R$ are the mass and the radius of the Earth and $g = GM/R^2$. (c) Find the difference between high and low water for the Moon, with $M'/M = 0.0123$ and $d = \qty{3.844e8}{m}$, and for the Sun, with $GM_\odot = \const{GM_sun}$, $GM = \const{GM_E}$ and $d = \const{au}$. Take $R = \const{R_E_mean}$. (d) Tides in some bays reach ten metres. What does the model of (b) leave out?
+:::
+
+::: exercise exr:mpl-mars {level=2 kind=computation}
+Mars has $H = (C - A)/C = 0.00537$, spins once in \qty{24.623}{h}, has its axis tilted by \qty{25.19}{°} from the normal of its orbit, and goes round the Sun in \qty{686.98}{d}. (a) Find the rate of its precession from @eq:mpl-precession, in arcseconds a year, and the time of one turn. (b) Its moon Phobos has $GM' = \qty{7.09e5}{m^3/s^2}$ and goes round at $d = \qty{9376}{km}$, almost in the plane of the equator of Mars. Find $GM'/d^3$ and compare it with $n^2$ of the Sun. Why does Phobos add almost nothing to the precession?
+:::
+
+## The lab
+
+::: exercise exr:mpl-lab-offset {level=2 kind=derivation}
+In @lab:mpl-magnet-quadrupole the mark of the sensor is off, so that the true distance is $r + \delta$ when the ruler reads $r$. (a) Show that the local slope of $\ln|B_z|$ against $\ln r$ for one disc is $-3r/(r + \delta)$. (b) Take $\delta = \qty{3}{mm}$. Find the local slope at 3 and \qty{15}{cm}. A least-squares line through the nine distances of the lab gives the slope $-2.86$, and through the six from 5 to \qty{15}{cm} gives $-2.90$. Explain why the close points pull the slope further from $-3$. (c) Show that $|B_z|^{-1/3}$ is a straight line in $r$, and say how its intercept gives $\delta$. (d) Does the same offset spoil the slope of the pair more or less?
+:::

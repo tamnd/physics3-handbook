@@ -36,6 +36,18 @@ title: Solutions
 3. The cube is the same after the inversion $\mathbf{r} \to -\mathbf{r}$, so every odd $\ell$ drops out. The term $\ell = 2$ drops out too, because a turn by $90°$ about each axis leaves the cube as it is, so the second derivatives of $V$ are all equal, and they add to zero. The first term after the constant is $\ell = 4$.
 :::
 
+::: answer chk:mpl-magnetic
+1. $m = IL^2 = \qty{1.2e-3}{A.m^2}$. On the axis $B = 2\mu_0m/4\pi r^3 = \qty{1.92}{nT}$, and on the equator half of that, \qty{0.96}{nT}, pointing against $\mathbf{m}$. At \qty{50}{cm} the loop of \qty{2}{cm} is small, and its shape does not matter.
+2. On the table the phone is on the equator of the disc. On the axis at the same distance the dipole field is twice as large, \qty{48.8}{\micro T}, and points along $\mathbf{m}$ instead of against it.
+3. The lines of $\mathbf{E}$ start on the positive charge and end on the negative one, so between the charges, inside the ball, the field points from $+q$ to $-q$, against $\mathbf{p}$. The lines of $\mathbf{B}$ have no ends. They close through the loop, so inside the loop the field points along $\mathbf{m}$, and the return flux outside the loop is spread thin over a large region.
+:::
+
+::: answer chk:mpl-interaction
+1. In the plane of a flat disc the field of the disc is vertical, \qty{3.05}{\micro T} downward, and a compass needle turns only in the horizontal plane. It does not turn. With the disc on its edge, north pole to the east, the compass is on the axis, where the field is $2\mu_0m/4\pi r^3 = \qty{6.1}{\micro T}$ toward the east. The needle turns east by $\arctan(6.1/40) = 8.7°$.
+2. $U = -2p^2/4\pi\varepsilon_0r^3 = \qty{-2.56e-20}{J}$, about 6 times $k_\mathrm{B}T = \qty{4.14e-21}{J}$. So two neighbouring molecules line up against the shaking of heat. At \qty{0.3}{nm} the molecules are not small against their distance, and the point dipole is only a rough guide.
+3. Slower, by half. The torque is set by the bulge and stays the same, but the angular momentum $C\omega$ doubles, so the same torque turns it at half the rate. A real Earth spinning faster would also have a larger bulge.
+:::
+
 ## The expansion in 1/r
 
 ::: answer exr:mpl-cross
@@ -211,4 +223,102 @@ $$ \Phi = \frac{m}{4\pi}\left(\frac{z}{\lvert\mathbf{r} - \tfrac{s}{2}\hat{\math
 (c) $xz/r^2 = \sin\theta\cos\theta\cos\varphi$ is a combination of $Y_2^1$ and $Y_2^{-1}$ with nothing else, so the only moments are $q_{2,\pm 1}$. In Cartesian form the only part of the tensor that is not zero is $Q_{xz}$, as @tbl:mpl-dictionary pairs it.
 
 (d) $3\mu_0ms/(4\pi z^4) = 3 \times 10^{-7} \times 0.244 \times 0.01/10^{-4}\ \unit{T} = \qty{7.3}{\micro T}$ at \qty{10}{cm} above. One disc on its axis gives $2\mu_0m/(4\pi z^3) = \qty{48.8}{\micro T}$, which is $2r/3s = 6.7$ times more. On the $x$ axis at \qty{10}{cm}, (b) gives the same \qty{7.3}{\micro T}, and the exact sum of the two dipole fields gives the \qty{7.4}{\micro T} of the opening.
+:::
+
+## Magnetic moments
+
+::: answer exr:mpl-earth-current
+(a) \qty{2.0e9}{A}. (b) \qty{4.5e16}{m^3}, a ball of radius \qty{221}{km}. (c) It is far above the Curie point.
+:::
+
+::: solution exr:mpl-earth-current
+(a) A ring of radius $b$ has $m = I\pi b^2$, so $I = \qty{7.69e22}{A.m^2}/(\pi \times (\qty{3.48e6}{m})^2) = \qty{2.0e9}{A}$, two billion amperes.
+
+(b) $V = m/M = \qty{7.69e22}{A.m^2}/\qty{1.7e6}{A/m} = \qty{4.5e16}{m^3}$. A ball of that volume has the radius $(3V/4\pi)^{1/3} = \qty{221}{km}$, small next to the core of radius \qty{3480}{km}.
+
+(c) Iron loses its magnetization above its Curie point, \qty{770}{°C}, and the core is at several thousand degrees. Only the outer few tens of kilometres of the Earth are cool enough to hold a magnetization, and their rocks hold far less iron. The field comes from currents in the liquid iron of the outer core, kept going by its flow.
+:::
+
+::: answer exr:mpl-cube-loop
+(c) $\mathbf{a} = L^2(1, -1, 1)$. (d) $m = \qty{6.93e-4}{A.m^2}$ along $(1, -1, 1)/\sqrt{3}$, and \qty{0.139}{nT} at \qty{1}{m} along it.
+:::
+
+::: solution exr:mpl-cube-loop
+(a) Move the origin by $\mathbf{b}$, so $\mathbf{r}'$ becomes $\mathbf{r}' - \mathbf{b}$. The vector area changes by $-\tfrac{1}{2}\mathbf{b}\times\oint\mathrm{d}\mathbf{l}'$, and $\oint\mathrm{d}\mathbf{l}' = 0$ for a closed loop.
+
+(b) For a flat loop put the origin in its plane. Then $\tfrac{1}{2}\mathbf{r}'\times\mathrm{d}\mathbf{l}'$ is the area of the thin triangle from the origin to the element, times the normal, and the triangles add up to the area inside the loop.
+
+(c) For straight sides, $\mathbf{a} = \tfrac{1}{2}\sum\mathbf{r}_k\times\mathbf{r}_{k+1}$ over the corners. With the origin at the first corner the terms are $(0, 0, L^2)$, $(L^2, -L^2, 0)$, $(0, -L^2, L^2)$ and $(L^2, 0, 0)$, and two are zero. Half the sum is $L^2(1, -1, 1)$. The three faces at $(L, 0, L)$ are $x = L$, $y = 0$ and $z = L$. The loop is their edge, and with the normals that the direction of the current gives by the right-hand rule they are $L^2\hat{\mathbf{x}}$, $-L^2\hat{\mathbf{y}}$ and $L^2\hat{\mathbf{z}}$. Their sum is the same. By Stokes's theorem any surface with the loop as its edge gives the same vector area.
+
+(d) $m = I\sqrt{3}L^2 = \qty{6.93e-4}{A.m^2}$, along the diagonal $(1, -1, 1)/\sqrt{3}$. On that line at \qty{1}{m}, $B = 2\mu_0m/4\pi r^3 = \qty{1.39e-10}{T}$.
+:::
+
+::: answer exr:mpl-muonium
+(a) \qty{4464.2}{MHz}. (b) $1.9 \times 10^{-4}$ too high. (c) The muon is a point, with no spread of charge or moment.
+:::
+
+::: solution exr:mpl-muonium
+(a) In @eq:mpl-hyperfine put $\mu_\mu$ for $\mu_\mathrm{p}$. Then $\Delta E/h = \qty{4529.3}{MHz}$. The factor for the density is $(1 + 1/206.768)^{-3} = 0.98563$, which gives \qty{4464.2}{MHz}. The muon is lighter than the proton, so this factor matters more than for hydrogen.
+
+(b) $(4464.2 - 4463.3)/4463.3 = 1.9 \times 10^{-4}$.
+
+(c) The proton is a body of about \qty{0.84}{fm} with its charge and its moment spread out, and the cloud of the electron overlaps it. Part of the miss for hydrogen comes from that structure, which the contact term leaves out. The muon is a point, as far as any experiment can tell. Its miss comes only from small effects of relativity and from the radiative corrections of quantum electrodynamics, which can be computed. Those corrections are of the order of $\alpha^2 = 5 \times 10^{-5}$ and $\alpha(m_\mathrm{e}/m_\mu)$, which gives the size of the miss.
+:::
+
+## Moments in fields
+
+::: answer exr:mpl-two-turn
+(b) Head to tail, $U = -2p^2/4\pi\varepsilon_0r^3$, is the minimum; side by side and opposite, $U = -p^2/4\pi\varepsilon_0r^3$, is a saddle. (d) \qty{-11.9}{mJ} head to tail, \qty{-5.95}{mJ} side by side.
+:::
+
+::: solution exr:mpl-two-turn
+(a) With $\hat{\mathbf{r}} = \hat{\mathbf{x}}$, $\mathbf{p}_1\cdot\mathbf{p}_2 = p^2\cos(\theta_1 - \theta_2) = p^2(\cos\theta_1\cos\theta_2 + \sin\theta_1\sin\theta_2)$ and $(\mathbf{p}_1\cdot\hat{\mathbf{r}})(\mathbf{p}_2\cdot\hat{\mathbf{r}}) = p^2\cos\theta_1\cos\theta_2$. @eq:mpl-two-dipoles gives the result.
+
+(b) The torques are $-\partial U/\partial\theta_1$ and $-\partial U/\partial\theta_2$. Both vanish when the dipoles are along the line or across it: $\theta_1, \theta_2 \in \{0, 90°, 180°, 270°\}$ with both along or both across. Along and the same way, $U = -2$ in units of $p^2/4\pi\varepsilon_0r^3$, the lowest value the expression can take. Across and opposite, put $\theta_1 = 90° + \alpha$ and $\theta_2 = -90° + \beta$. To second order $U = -1 + \tfrac{1}{2}(\alpha^2 + \beta^2) + 2\alpha\beta$. Its matrix of second derivatives has the eigenvalues 3 and $-1$, so turning the two dipoles by equal angles in opposite senses, $\alpha = -\beta$, lowers $U$: a saddle. That turn brings both toward the same direction along the line. Along and opposite, $U = +2$, and across and the same way, $U = +1$, are a maximum and a saddle.
+
+(c) Side by side and opposite is a saddle, so the pair can lower its energy by turning both discs toward the line, onto their edges, which ends head to tail. A light pair can do it. A heavier pair has to lift its centre of mass to stand on edge, and the table and the weight hold it flat.
+
+(d) $\mu_0m^2/4\pi r^3 = 10^{-7} \times 0.244^2/10^{-6}\ \unit{J} = \qty{5.95e-3}{J}$. Head to tail, twice that.
+:::
+
+::: answer exr:mpl-tide-height
+(c) \qty{0.54}{m} for the Moon, \qty{0.25}{m} for the Sun. (d) The continents, the depth of the oceans, and resonance in bays.
+:::
+
+::: solution exr:mpl-tide-height
+(a) The potential of $M'$ at the point $\mathbf{r}$ near the centre is $-GM'/\lvert\mathbf{d} - \mathbf{r}\rvert = -(GM'/d)\sum(r/d)^\ell P_\ell(\cos\theta)$. The term $\ell = 0$ is a constant. The term $\ell = 1$ is a uniform field that moves the Earth as a whole. The term $\ell = 2$ is the tide.
+
+(b) On the surface, $gh + \Phi_\mathrm{t}(R)$ is constant, so $h = (GM'R^2/gd^3)P_2(\cos\theta) + \text{const} = (M'/M)(R^4/d^3)P_2(\cos\theta) + \text{const}$. The constant keeps the volume of water fixed.
+
+(c) $P_2$ runs from 1 under the body to $-\tfrac{1}{2}$ at right angles, so the range is $\tfrac{3}{2}(M'/M)(R^4/d^3)$. For the Moon, $1.5 \times 0.0123 \times (\qty{6.371e6}{m})^4/(\qty{3.844e8}{m})^3 = \qty{0.54}{m}$. For the Sun, $M'/M = 332\,946$ and the range is \qty{0.25}{m}.
+
+(d) The bulge would have to run round the Earth in a day, at about \qty{460}{m/s} at the equator. A long wave in an ocean \qty{4}{km} deep travels at only $\sqrt{gH} \approx \qty{200}{m/s}$, and the continents stand in the way. The real tide is a set of waves that turn round points of no tide in each ocean. Where a bay has a natural period near \qty{12.4}{h}, the tide in it builds up by resonance, as in the Bay of Fundy. The solid Earth also yields to the tide, which lowers the tide measured against the ground.
+:::
+
+::: answer exr:mpl-mars
+(a) 7.5 arcseconds a year, one turn in about 173 000 years. (b) $GM'/d^3 = \qty{8.6e-16}{s^{-2}}$, 0.077 of $n^2$.
+:::
+
+::: solution exr:mpl-mars
+(a) $\omega = 2\pi/\qty{88643}{s} = \qty{7.088e-5}{rad/s}$, and $n = 2\pi/\qty{5.935e7}{s} = \qty{1.0586e-7}{rad/s}$. Then
+$$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{1.152e-12}{rad/s} , $$
+which is \qty{3.64e-5}{rad}, or 7.5 arcseconds, a year. A full turn takes $1\,296\,000/7.5 = 173\,000$ years. Mars has no large moon, so its precession is slower than that of the Earth, though its bulge is larger.
+
+(b) $GM'/d^3 = \qty{7.09e5}{m^3/s^2}/(\qty{9.376e6}{m})^3 = \qty{8.6e-16}{s^{-2}}$, which is 0.077 of $n^2 = \qty{1.12e-14}{s^{-2}}$. But the torque goes as $\sin\beta\cos\beta$, with $\beta$ the angle between the axis and the line to the body. Phobos goes round almost in the plane of the equator, where $\beta$ is near $90°$ all the time, so it pulls on the bulge almost evenly from all sides, and the torque is nearly zero.
+:::
+
+## The lab
+
+::: answer exr:mpl-lab-offset
+(b) $-2.73$ at \qty{3}{cm} and $-2.94$ at \qty{15}{cm}. (c) The line meets the $r$ axis at $r = -\delta$. (d) The same by fraction: $-4r/(r + \delta)$.
+:::
+
+::: solution exr:mpl-lab-offset
+(a) $|B_z| = C/(r + \delta)^3$, so $\ln|B_z| = \ln C - 3\ln(r + \delta)$ and $\mathrm{d}\ln|B_z|/\mathrm{d}\ln r = -3r/(r + \delta)$.
+
+(b) $-3 \times 3/3.3 = -2.73$ and $-3 \times 15/15.3 = -2.94$. The slope is wrong by the fraction $\delta/r$, which is largest at the close points, and a fit through them carries that error.
+
+(c) $|B_z|^{-1/3} = C^{-1/3}(r + \delta)$, a straight line in $r$. Its slope gives $C$, and so $m$, and it crosses the $r$ axis at $r = -\delta$. A plot of $|B_z|^{-1/3}$ against $r$ shows the offset at once, and a fit with $\delta$ free removes it.
+
+(d) For the pair the local slope is $-4r/(r + \delta)$, wrong by the same fraction $\delta/r$: $-3.64$ at \qty{3}{cm}. Measured from the midpoint, the offset of the pair is the offset of the mark, so both slopes need the same correction.
 :::

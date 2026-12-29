@@ -73,7 +73,7 @@ In a year of \qty{3.156e7}{s} that is \qty{7.73e-5}{rad}, or 15.9 arcseconds. Fo
 :::
 
 ::: check chk:mpl-interaction
-1. A compass needle sits \qty{20}{cm} due east of a disc magnet that lies flat with its north pole up. Which way does the needle try to point, and why does it not point north?
+1. A compass sits \qty{20}{cm} due east of a disc magnet with $m = \qty{0.244}{A.m^2}$, at the height of the disc, where the Earth has a horizontal field of \qty{40}{\micro T}. The disc lies flat with its north pole up. Does the needle turn? By how much does it turn if the disc stands on its edge with its north pole to the east?
 2. Two molecules of water, each with $p = \qty{6.2e-30}{C.m}$, are \qty{0.3}{nm} apart, in line and head to tail. Find their energy from @eq:mpl-two-dipoles and compare it with $k_\mathrm{B}T$ at \qty{300}{K}.
 3. The Moon pulls the bulge of the Earth harder than the Sun does. Would the precession be faster or slower if the Earth spun twice as fast, with the same bulge?
 :::
