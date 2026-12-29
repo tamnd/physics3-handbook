@@ -18,9 +18,7 @@ $$
 The boost from $S'$ to $S$ has $-\beta$ in place of $\beta$ (@eq:lrt-inverse). Its first two rows give the energy and the momentum along $x$ in $S$:
 
 $$
-\frac{E}{c} = \gamma\,\frac{E'}{c}\,(1 + \beta\cos\theta') ,
-\qquad
-p_x = \gamma\,\frac{E'}{c}\,(\cos\theta' + \beta) .
+\frac{E}{c} = \gamma\,\frac{E'}{c}\,(1 + \beta\cos\theta') , \qquad p_x = \gamma\,\frac{E'}{c}\,(\cos\theta' + \beta) .
 $$
 
 The momentum across the motion does not change, so $p_y = (E'/c)\sin\theta'$. In $S$ the photon still has $|\mathbf{p}| = E/c$, so the cosine of its angle there is $p_x/(E/c)$. The factors $\gamma E'/c$ cancel:

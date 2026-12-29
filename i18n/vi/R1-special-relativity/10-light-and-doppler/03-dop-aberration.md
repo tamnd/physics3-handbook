@@ -1,7 +1,7 @@
 ---
 title: Quang sai và hiệu ứng đèn pha
 source: content/R1-special-relativity/10-light-and-doppler/03-dop-aberration.md
-source_hash: "ebdfad5f"
+source_hash: "5e2b374c"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,9 +22,7 @@ $$
 Phép chuyển hệ từ $S'$ sang $S$ có $-\beta$ thay cho $\beta$ (@eq:lrt-inverse). Hai dòng đầu của nó cho năng lượng và động lượng dọc theo $x$ trong $S$:
 
 $$
-\frac{E}{c} = \gamma\,\frac{E'}{c}\,(1 + \beta\cos\theta') ,
-\qquad
-p_x = \gamma\,\frac{E'}{c}\,(\cos\theta' + \beta) .
+\frac{E}{c} = \gamma\,\frac{E'}{c}\,(1 + \beta\cos\theta') , \qquad p_x = \gamma\,\frac{E'}{c}\,(\cos\theta' + \beta) .
 $$
 
 Động lượng theo phương vuông góc với chuyển động không đổi, nên $p_y = (E'/c)\sin\theta'$. Trong $S$ photon vẫn có $|\mathbf{p}| = E/c$, nên côsin của góc của nó ở đó là $p_x/(E/c)$. Các thừa số $\gamma E'/c$ triệt tiêu nhau:
