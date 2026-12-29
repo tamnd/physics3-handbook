@@ -35,7 +35,7 @@ Take helium and remove nothing but add protons: Li⁺, Be²⁺ and so on up to O
 :::
 
 ::: figure fig:vwk-ex-ions {fig=q2-12-ex-ions width=0.85}
-The formula with one free charge lies too high by this energy in electronvolts, for ions with two electrons and the nuclear charge $Z$. Calculated from the ionization energies in the NIST tables [@kramida2026]. For @exr:vwk-ions.
+The formula with one free charge lies too high by the energy $\Delta E$, for ions with two electrons and the nuclear charge $Z$. Calculated from the ionization energies in the NIST tables [@kramida2026]. For @exr:vwk-ions.
 :::
 
 ::: exercise exr:vwk-sun (Why sunlight starts where it does) {level=1 kind=computation}
