@@ -23,7 +23,7 @@ ALT = ("Two panels, seen from above. (a) On a circle: a small round body, labell
 R = 0.9
 A = 40.0                                          # the place of the body on the circle, degrees
 H = 0.75                                          # (b) the height of the line above O
-X1, X2 = 1.0, -0.55                               # (b) the body now, and later
+X1, X2 = 1.0, -1.05                               # (b) the body now, and later
 
 
 @figure("s15-12-point", size=(4.4, 2.0), panels=2, ratios=(1.0, 1.25), alt=ALT)
@@ -51,10 +51,10 @@ def point(a, b):
     b.label((X1 * 0.55, H * 0.55), "r", pos="below right", gap=2.0)
     b.segment((0.0, 0.0), (0.0, H), color="ink", width=style.CONSTR)
     b.right_angle((0.0, H), (0.0, 0.0), (1.0, H))
-    b.label((0.0, H * 0.45), r"r_\perp", pos="left", gap=2.5)
+    b.label((0.0, H * 0.45), r"r_\perp", pos="left", gap=3.0)
     b.arrow((X1, H), (X1 - 0.55, H), color="ink", width=style.CURVE)
     b.label((X1 - 0.40, H), "v", pos="above", gap=3.0)
     ph.ball(b, (X1, H), 0.07, fill="muted", k=0.4)
-    b.label((X1 + 0.07, H), "m", pos="right", gap=2.5)
+    b.label((X1, H + 0.07), "m", pos="above", gap=2.0)
     b.point((0.0, 0.0), r=2.0)
     b.label((0.0, 0.0), "O", pos="below", gap=3.0)

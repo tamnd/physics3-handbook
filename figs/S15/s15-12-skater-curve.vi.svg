@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.69pt" height="129.14pt" viewBox="0 0 234.69 129.14">
 <!-- figure s15-12-skater-curve from figs/S15/s15-12-skater-curve.py, function skater_curve; fig:amo-skater-curve -->
-<metadata id="m3-figure">{"name": "s15-12-skater-curve", "source": "figs/S15/s15-12-skater-curve.py", "function": "skater_curve", "labels": ["fig:amo-skater-curve"], "sha256": "c7a4a5930c9d81be44450bc486871b7aa9e31db6a191736c56f4a209a40d0681", "sidecar": "97581846967b39b0dbac0114636e218c437b21c9a416fb74571a806cc66c0b32", "alt": "A graph of the angular velocity omega in radians per second, from 0 to 25, against the moment of inertia I in kilogram metres squared, from 0 to 4. A curve in colour falls steeply at small I and flattens at large I. It is labelled I omega = 22.0. Two points on the curve: arms out at I = 3.5 and omega about 6.3, and arms in at I = 1.0 and omega = 22. A grey arrow beside the curve goes from the arms out point to the arms in point."}</metadata>
+<metadata id="m3-figure">{"name": "s15-12-skater-curve", "source": "figs/S15/s15-12-skater-curve.py", "function": "skater_curve", "labels": ["fig:amo-skater-curve"], "sha256": "e8c3fcd48c6f9c3ce21845d2324465b0a78199a7b943f1b3ad81d14b2b132351", "sidecar": "97581846967b39b0dbac0114636e218c437b21c9a416fb74571a806cc66c0b32", "alt": "A graph of the angular velocity omega in radians per second, from 0 to 25, against the moment of inertia I in kilogram metres squared, from 0 to 4. A curve in colour falls steeply at small I and flattens at large I. It is labelled I omega = 22.0. Two points on the curve: arms out at I = 3.5 and omega about 6.3, and arms in at I = 1.0 and omega = 22. A grey arrow beside the curve goes from the arms out point to the arms in point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -93,17 +93,6 @@
 </g>
 </g>
 </defs>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18.2 -114.94 L 18.2 -14.26 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 60.15 -114.94 L 60.15 -14.26 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 102.11 -114.94 L 102.11 -14.26 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 144.06 -114.94 L 144.06 -14.26 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 185.98 -114.94 L 185.98 -14.26 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18.2 -114.94 L 185.98 -114.94 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18.2 -94.82 L 185.98 -94.82 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18.2 -74.67 L 185.98 -74.67 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18.2 -54.54 L 185.98 -54.54 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18.2 -34.38 L 185.98 -34.38 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18.2 -14.26 L 185.98 -14.26 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 18.2 -114.94 L 193.5 -114.94 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0.993, 0, 0, -0.993, 188.315, 115.67)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 18.2 -114.94 L 18.2 -8.79 " transform="matrix(0.993, 0, 0, -0.993, -2.356, 1.484)"/>
@@ -201,30 +190,30 @@
 <use xlink:href="#glyph-1-2" x="52.627" y="9.971"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="119.511" y="74.055"/>
+<use xlink:href="#glyph-1-0" x="86.874" y="55.02"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-3" x="123.145" y="74.055"/>
+<use xlink:href="#glyph-1-3" x="90.508" y="55.02"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-5" x="131.206" y="74.055"/>
+<use xlink:href="#glyph-1-5" x="98.569" y="55.02"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="139.454" y="74.055"/>
-<use xlink:href="#glyph-1-6" x="143.595" y="74.055"/>
-<use xlink:href="#glyph-1-7" x="147.737" y="74.055"/>
-<use xlink:href="#glyph-1-8" x="149.697" y="74.055"/>
+<use xlink:href="#glyph-1-6" x="106.817" y="55.02"/>
+<use xlink:href="#glyph-1-6" x="110.958" y="55.02"/>
+<use xlink:href="#glyph-1-7" x="115.1" y="55.02"/>
+<use xlink:href="#glyph-1-8" x="117.06" y="55.02"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="145.809" y="82.779"/>
-<use xlink:href="#glyph-2-4" x="150.316" y="82.779"/>
-<use xlink:href="#glyph-2-7" x="154.386" y="82.779"/>
-<use xlink:href="#glyph-2-1" x="159.214" y="82.779"/>
+<use xlink:href="#glyph-2-5" x="145.809" y="77.823"/>
+<use xlink:href="#glyph-2-4" x="150.316" y="77.823"/>
+<use xlink:href="#glyph-2-7" x="154.386" y="77.823"/>
+<use xlink:href="#glyph-2-1" x="159.214" y="77.823"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="165.894" y="82.779"/>
-<use xlink:href="#glyph-2-4" x="168.709" y="82.779"/>
-<use xlink:href="#glyph-2-9" x="172.779" y="82.779"/>
+<use xlink:href="#glyph-2-8" x="165.894" y="77.823"/>
+<use xlink:href="#glyph-2-4" x="168.709" y="77.823"/>
+<use xlink:href="#glyph-2-9" x="172.779" y="77.823"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="63.023" y="29.767"/>

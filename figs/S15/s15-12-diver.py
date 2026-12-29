@@ -1,9 +1,10 @@
-"""S15, Chapter 12, fig:amo-diver (02). A diver in the air seen from the side, as a rough stick shape, with the axis
+"""S15, Chapter 12, fig:amo-diver (02). A diver in the air seen from the side, as a simple stick shape, with the axis
 of the somersault through the middle of the body, seen end on. (a) The layout: the body straight, the arms along the
-sides; a long curved arrow in the accent round the axis, omega_1. (b) The tuck: the knees pulled to the chest and the
-hands on the shins; a short, thicker curved arrow round the axis, omega_2. Under each shape, the moment of inertia of
-the rough estimate in 02: about 14 kg m^2 (a thin rod of 60 kg and 1.7 m about its middle) and about 3.5 kg m^2 (a
-solid ball of 60 kg and radius 0.38 m) (DV_* of _s15_12a.py).
+sides. (b) The tuck: the knees pulled to the chest and the hands on the shins. Round each axis, a curved arrow in the
+accent shows the angle turned in the same short time: 50 degrees in the layout (omega_1) and four times as much,
+200 degrees, in the tuck (omega_2), since the moment of inertia is about four times smaller. Under each shape, the
+moment of inertia of the rough estimate in 02: about 14 kg m^2 (a thin rod of 60 kg and 1.7 m about its middle) and
+about 3.5 kg m^2 (a solid ball of 60 kg and radius 0.38 m) (DV_* of _s15_12a.py).
 """
 
 import numpy as np
@@ -12,16 +13,21 @@ from _s15_12a import DV_I_LAYOUT, DV_I_TUCK, axis_mark, turn_arrow, unit
 from phb.figlib import figure, style
 
 assert f"{DV_I_LAYOUT:.0f}" == "14" and f"{DV_I_TUCK:.1f}" == "3.5"
+assert f"{DV_I_LAYOUT / DV_I_TUCK:.0f}" == "4"
 
 ALT = ("Two panels with a diver in the air seen from the side, drawn as a simple stick shape. The axis of the turn "
        "is a small circle with a dot at the middle of the body. (a) Layout: the body is straight and the arms lie "
-       "along the sides. A long curved arrow in colour, labelled omega 1, goes round the axis. Under the body: I "
-       "about 14 kilogram metres squared. (b) Tuck: the knees are pulled up to the chest and the hands hold the "
-       "shins. A short, thicker curved arrow in colour, labelled omega 2, goes round the axis. Under the body: I "
-       "about 3.5 kilogram metres squared.")
+       "along the sides. A short curved arrow in colour, labelled omega 1, goes a little way round the axis. Under "
+       "the body: I about 14 kilogram metres squared. (b) Tuck: the knees are pulled up to the chest and the hands "
+       "hold the shins. A curved arrow in colour, labelled omega 2, goes more than half way round the axis. Under "
+       "the body: I about 3.5 kilogram metres squared.")
 
 LIMB, TRUNK = 2.4, 5.0                           # widths in points: the arms and legs, the trunk
 TILT = 12.0                                      # (a) the tilt of the straight body, degrees
+SWEEP1 = 50.0                                    # degrees turned in the layout in the drawn time
+SWEEP2 = SWEEP1 * round(DV_I_LAYOUT / DV_I_TUCK)  # four times as far in the tuck
+assert SWEEP2 == 200.0
+YLAB = -0.62                                     # the height of the labels of I
 
 
 def rot(p, a):
@@ -30,8 +36,8 @@ def rot(p, a):
 
 
 def layout(c):
-    P = {k: rot(v, TILT) for k, v in dict(foot=(-0.86, 0.0), hip=(-0.08, 0.0), sh=(0.48, 0.0), head=(0.64, 0.0),
-                                           hand=(-0.06, 0.07), arm=(0.46, 0.06)).items()}
+    P = {k: rot(v, TILT) for k, v in dict(foot=(-0.86, 0.0), hip=(-0.08, 0.0), sh=(0.44, 0.0), head=(0.56, 0.0),
+                                           hand=(-0.12, 0.075), arm=(0.42, 0.03)).items()}
     c.segment(P["foot"], P["hip"], color="ink", width=LIMB)
     c.segment(P["hip"], P["sh"], color="ink", width=TRUNK)
     c.segment(P["arm"], P["hand"], color="ink", width=LIMB * 0.8)
@@ -39,27 +45,29 @@ def layout(c):
 
 
 def tuck(c):
-    hip, sh, head = (-0.14, -0.10), (0.02, 0.22), (0.15, 0.35)
-    knee, foot, hand = (0.24, 0.05), (0.05, -0.21), (0.15, -0.07)
-    c.path([hip, knee, foot], color="ink", width=LIMB)
-    c.segment(hip, sh, color="ink", width=TRUNK)
-    c.path([(0.04, 0.20), (0.20, 0.10), hand], color="ink", width=LIMB * 0.8)
-    c.circle(head, 0.095, color="ink", width=style.VECTOR, fill="white")
+    hip, sh = np.array([-0.12, -0.12]), np.array([0.06, 0.20])
+    d = (sh - hip) / np.linalg.norm(sh - hip)
+    head = sh + 0.10 * d
+    knee, foot, hand = (0.24, 0.10), (0.08, -0.20), (0.17, -0.05)
+    c.path([tuple(hip), knee, foot], color="ink", width=LIMB)
+    c.segment(tuple(hip), tuple(sh), color="ink", width=TRUNK)
+    c.segment(tuple(sh - 0.02 * d), hand, color="ink", width=LIMB * 0.8)
+    c.circle(tuple(head), 0.09, color="ink", width=style.VECTOR, fill="white")
 
 
-@figure("s15-12-diver", size=(4.2, 2.0), panels=2, ratios=(1.55, 1.0), alt=ALT)
+@figure("s15-12-diver", size=(4.2, 2.1), panels=2, ratios=(1.55, 1.0), alt=ALT)
 def diver(a, b):
     a.caption = "layout"
     b.caption = "tuck"
     layout(a)
-    turn_arrow(a, (0.0, 0.0), 0.95, 40, 140, color="accent")
-    a.label(tuple(0.95 * unit(90)), r"\omega_1", pos="above", gap=2.5, color="accent")
+    turn_arrow(a, (0.0, 0.0), 0.62, 90 - SWEEP1 / 2, 90 + SWEEP1 / 2, color="accent")
+    a.label(tuple(0.62 * unit(90)), r"\omega_1", pos="above", gap=3.0, color="accent")
     axis_mark(a, (0.0, 0.0), 0.04)
-    a.label((0.0, -0.50), r"I \approx 14\ \mathrm{kg\,m^2}", pos="center")
+    a.label((0.0, YLAB), r"I \approx 14\ \mathrm{kg\,m^2}", pos="center")
 
     o = np.array([0.05, 0.05])
     tuck(b)
-    turn_arrow(b, tuple(o), 0.52, 40, 140, color="accent", width=1.4)
-    b.label(tuple(o + 0.52 * unit(90)), r"\omega_2", pos="above", gap=2.5, color="accent")
+    turn_arrow(b, tuple(o), 0.52, -10, -10 + SWEEP2, color="accent")
+    b.label(tuple(o + 0.52 * unit(90)), r"\omega_2", pos="above", gap=3.0, color="accent")
     axis_mark(b, tuple(o), 0.04)
-    b.label((0.05, -0.50), r"I \approx 3.5\ \mathrm{kg\,m^2}", pos="center")
+    b.label((0.05, YLAB), r"I \approx 3.5\ \mathrm{kg\,m^2}", pos="center")

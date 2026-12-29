@@ -33,7 +33,7 @@ def kepler(c):
         c.path(s, color="accent", width=style.CONSTR, closed=True, fill="accent!30")
     c.path(orbit, color="ink", width=style.CURVE, closed=True, smooth=True)
     c.circle((0.0, 0.0), 0.11, color="ink", width=style.CTRL, fill="accent")
-    c.text((0.0, 0.11), "Sun", pos="above", gap=2)
+    c.text((-0.04, 0.11), "Sun", pos="above left", gap=1)     # left, clear of the short wedge
     p1, p2 = kepler_pos(0.0), kepler_pos(math.pi)
     c.point(p1, r=1.6)
     c.point(p2, r=1.6)

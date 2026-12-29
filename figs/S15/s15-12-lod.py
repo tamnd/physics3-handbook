@@ -41,9 +41,9 @@ def lod(c):
     c.path([tuple(f(T0, tide_line(T0))), tuple(f(T1, tide_line(T1)))], color="ink", width=style.VECTOR,
            dash="dashed")
     c.point(tuple(f(*LOD_TOP)), color="accent")
-    c.label(tuple(f(*LOD_TOP)), r"3.1\,\mathrm{ms}", pos="right", gap=4)
+    c.label(tuple(f(*LOD_TOP)), r"3.1\,\mathrm{ms}", pos="above", gap=12)    # above the monthly wiggles
     c.point(tuple(f(*LOD_LOW)), color="accent")
-    c.label(tuple(f(*LOD_LOW)), r"-0.3\,\mathrm{ms}", pos="below left", gap=3)
+    c.label(tuple(f(*LOD_LOW)), r"-0.3\,\mathrm{ms}", pos="below left", gap=6)
     p = f(2016, tide_line(2016))
     q = f(2008, 3.55)
     c.path([tuple(p), tuple(q)], color="ink", width=style.CONSTR)

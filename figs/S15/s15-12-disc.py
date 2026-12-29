@@ -31,15 +31,16 @@ def disc(a, b):
     # (a) the disc, face on
     r = DISC_R * S
     a.circle((0.0, 0.0), r, color="ink", width=style.CURVE, fill="light")
-    ph.dimension(a, (0.0, 0.0), tuple(r * unit(-35)), r"0.15\ \mathrm{m}", offset=0.12)
-    a.label((0.0, 0.0), r"2.0\ \mathrm{kg}", pos="above", gap=6.0)
+    ph.dimension(a, (0.0, 0.0), (-r, 0.0), r"0.15\ \mathrm{m}", offset=-0.12)
+    a.label((0.0, 0.0), r"2.0\ \mathrm{kg}", pos="below", gap=9.0)
     turn_arrow(a, (0.0, 0.0), r + 0.17, 20, 160, color="accent")
     a.label(tuple((r + 0.17) * unit(90)), r"\omega = 30\ \mathrm{rad/s}", pos="above", gap=2.5, color="accent")
     axis_mark(a, (0.0, 0.0), 0.05)
 
     # (b) L against t
     f = ph.Frame(b, (0, 4.0), (0, 0.8), box=(0, 0, 2.6, 1.45))
-    f.axes("t", "L", "s", r"kg\,m^2/s", xticks=[0, 1, 2, 3, 4], yticks=[0, 0.2, 0.4, 0.6, 0.8], over=(0.15, 0.12))
+    f.axes("t", "L", "s", r"kg\,m^2/s", xticks=[0, 1, 2, 3, 4], yticks=[0, 0.2, 0.4, 0.6, 0.8], grid=False,
+           over=(0.15, 0.12))
     f.curve(([0.0, DISC_DT, 4.0], [DISC_L, 0.0, 0.0]))
     f.point(0.0, DISC_L, r=2.0)
     b.label(tuple(f(1.6, DISC_L * (1 - 1.6 / DISC_DT))), r"\Delta L/\Delta t = \tau_{\mathrm{net}}",

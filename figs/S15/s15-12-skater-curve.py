@@ -23,12 +23,13 @@ ALT = ("A graph of the angular velocity omega in radians per second, from 0 to 2
 def skater_curve(c):
     f = ph.Frame(c, (0, 4.0), (0, 25.0), box=(0, 0, 2.5, 1.5))
     f.axes("I", r"\omega", r"kg\,m^2", "rad/s", xticks=[0, 1, 2, 3, 4], yticks=[0, 5, 10, 15, 20, 25],
+           grid=False,
            over=(0.15, 0.12))
     f.curve(lambda i: SK_L / i, 0.88, 4.0)
-    c.label(tuple(f(2.4, SK_L / 2.4)), r"I\omega = 22.0", pos="above right", gap=3.0, color="accent")
+    c.label(tuple(f(1.6, SK_L / 1.6)), r"I\omega = 22.0", pos="above right", gap=4.0, color="accent")
     f.point(SK_I1, SK_W1, r=2.2)
     f.point(SK_I2, SK_W2, r=2.2)
-    c.text(tuple(f(SK_I1, SK_W1)), "arms out", pos="above", gap=4.0)
+    c.text(tuple(f(SK_I1, SK_W1)), "arms out", pos="above", gap=9.0)
     c.text(tuple(f(SK_I2, SK_W2)), "arms in", pos="right", gap=4.0)
     i = np.linspace(SK_I1 - 0.15, SK_I2 + 0.35, 40)
     pts = [tuple(f(x, SK_L / x) + np.array([-0.10, -0.10])) for x in i]

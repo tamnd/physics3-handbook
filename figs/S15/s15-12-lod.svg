@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.35pt" height="143.97pt" viewBox="0 0 351.35 143.97">
 <!-- figure s15-12-lod from figs/S15/s15-12-lod.py, function lod; fig:amo-lod -->
-<metadata id="m3-figure">{"name": "s15-12-lod", "source": "figs/S15/s15-12-lod.py", "function": "lod", "labels": ["fig:amo-lod"], "sha256": "ff96122ac348313692f9d07787d47f56ec827cd5ad1aff9baac5ad002e6e19d9", "alt": "A graph of the length of the day minus 86 400 seconds, in milliseconds, from -1.5 to 4, against the year, from 1960 to 2030. A thin grey line of monthly means wiggles up and down each year. A coloured line, the mean over 12 months, rises from about 1.3 ms in 1962 to a top of 3.1 ms about 1972, falls to about 0.7 ms near 2000, and falls again to -0.3 ms about 2022. A dashed straight line rises gently from left to right, by a little over 1 ms across the whole graph, and is marked tides, 1.8 ms per century."}</metadata>
+<metadata id="m3-figure">{"name": "s15-12-lod", "source": "figs/S15/s15-12-lod.py", "function": "lod", "labels": ["fig:amo-lod"], "sha256": "3dc6af27cfcb9f94053cae19a3d2b15d9a45281d6d59f5518086544187bba2be", "alt": "A graph of the length of the day minus 86 400 seconds, in milliseconds, from -1.5 to 4, against the year, from 1960 to 2030. A thin grey line of monthly means wiggles up and down each year. A coloured line, the mean over 12 months, rises from about 1.3 ms in 1962 to a top of 3.1 ms about 1972, falls to about 0.7 ms near 2000, and falls again to -0.3 ms about 2022. A dashed straight line rises gently from left to right, by a little over 1 ms across the whole graph, and is marked tides, 1.8 ms per century."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -280,23 +280,23 @@
 <use xlink:href="#glyph-1-2" x="92.855" y="10.132"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="78.586" y="39.979"/>
-<use xlink:href="#glyph-1-9" x="82.748" y="39.979"/>
-<use xlink:href="#glyph-1-10" x="84.717" y="39.979"/>
+<use xlink:href="#glyph-1-8" x="61.734" y="23.602"/>
+<use xlink:href="#glyph-1-9" x="65.895" y="23.602"/>
+<use xlink:href="#glyph-1-10" x="67.864" y="23.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="90.37" y="39.979"/>
-<use xlink:href="#glyph-2-7" x="97.441" y="39.979"/>
+<use xlink:href="#glyph-2-8" x="73.518" y="23.602"/>
+<use xlink:href="#glyph-2-7" x="80.588" y="23.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="237.624" y="115.887"/>
-<use xlink:href="#glyph-1-7" x="243.423" y="115.887"/>
-<use xlink:href="#glyph-1-9" x="247.585" y="115.887"/>
-<use xlink:href="#glyph-1-8" x="249.554" y="115.887"/>
+<use xlink:href="#glyph-1-3" x="235.53" y="118.009"/>
+<use xlink:href="#glyph-1-7" x="241.329" y="118.009"/>
+<use xlink:href="#glyph-1-9" x="245.491" y="118.009"/>
+<use xlink:href="#glyph-1-8" x="247.46" y="118.009"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="255.207" y="115.887"/>
-<use xlink:href="#glyph-2-7" x="262.278" y="115.887"/>
+<use xlink:href="#glyph-2-8" x="253.113" y="118.009"/>
+<use xlink:href="#glyph-2-7" x="260.184" y="118.009"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-9" x="168.905" y="23.21"/>

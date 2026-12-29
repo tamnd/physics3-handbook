@@ -6,10 +6,12 @@ The cases (g is not needed here; angles of turn in radians, rates in rad/s):
 - ex:amo-skater-energy (sec:amo-spin-energy; fig:amo-skater, the still of the moving figure amo-skater): the skater
   of ex:amo-skater in sec:amo-conservation, whose moment of inertia falls from 3.5 to 1.0 kg m^2 (round values,
   an estimate) at the start rate of 1.00 turn each second, with no outside torque (SK_*). These are the start
-  numbers of amo-skater;
-- fig:amo-arms-work: the path of one hand, pulled toward the axis at a steady inward speed by a pull that points at
-  the axis (a central pull keeps the m v r_perp of the hand), so its path is r = R0 - u t, theta = K (1/r - 1/R0)
-  (ARM_*); a drawing of the shape, not to scale;
+  numbers of amo-skater. The still draws the skater from above, arms out and arms in (TOP_*, rough sizes in metres,
+  hands 0.78 m and about 0.2 m from the axis), with bars of I, omega, L and K_rot (BAR_*);
+- fig:amo-arms-work: the path of one hand seen from above while the arms come in. The skater is a body plus two
+  hands, I(r) = ARM_IB + ARM_C r^2, fitted to I = 3.5 kg m^2 with the hands at 0.78 m and 1.0 kg m^2 at 0.20 m;
+  L stays the same, so omega = L/I(r); the hand moves inward at a steady speed u, much faster than a real pull, so
+  that the spiral shows (ARM_*). A drawing of the shape, not to scale;
 - sec:amo-earth: the spin of the Earth from the NASA Earth Fact Sheet (williams2024earth): mass 5.9722e24 kg,
   volumetric mean radius 6371.000 km, I/(M R^2) = 0.3308, sidereal day 23.9345 h (EAR_*);
 - fig:amo-lod and ex:amo-day: the excess length of the day, LOD - 86 400 s, from the IERS series EOP 20 C04
@@ -45,8 +47,8 @@ TAU = 2 * math.pi
 for _i, _w in ((3.5, 6.28), (0.020, 10.0), (1.0, 22.0)):
     assert abs(0.5 * _i * _w ** 2 - (_i * _w) ** 2 / (2 * _i)) < 1e-9
 
-# ex:amo-skater-energy, the skater of ex:amo-skater (W1, sec:amo-conservation; the same numbers as SK_* of
-# _s15_12a.py, written here again because that helper is not yet pushed)
+# ex:amo-skater-energy, the skater of ex:amo-skater (sec:amo-conservation). The numbers are those of SK_* in
+# _s15_12a.py, written here again so that the figures of section 03 do not depend on that helper
 SK_I1 = 3.5                   # kg m^2, arms out (round values for a skater, an estimate)
 SK_I2 = 1.0                   # kg m^2, arms in
 SK_W1 = TAU * 1.00            # rad/s, 1.00 turn each second, the start rate of ex:amo-skater
@@ -69,42 +71,67 @@ assert f"{0.5 * 1.0 * 22.0 ** 2:.0f}" == "242"                            # the 
 assert f"{0.5 * 3.5 * 6 ** 2:.0f}" == "63" and f"{3.5 * 63:.0f}" == "220"
 # the moving figure amo-skater: start at arms out; I runs from SK_I2 to SK_I1
 
-# fig:amo-arms-work: the path of one hand (units of the drawing), r = R0 - u t, theta = K (1/r - 1/R0)
-ARM_R0 = 1.0
-ARM_R1 = 0.62
-ARM_K = 1.9                   # = omega0 R0^2 / u, chosen for a short, clear stretch of the path
-ARM_TH1 = ARM_K * (1 / ARM_R1 - 1 / ARM_R0)
-assert 1.0 < ARM_TH1 < 1.3     # about 65 degrees of turn while the hand moves in
-ARM_S = 0.45                  # the point of the arrows, as a share of the way in
+# fig:amo-skater: the skater from above (metres) and the bars (units of the drawing)
+TOP_HAND_OUT = 0.78           # m, a hand from the axis with the arms out
+TOP_SHOULDER = 0.19           # m
+TOP_HEAD = 0.10               # m, the radius of the head
+BAR_LEN = {"I": 0.85 / SK_I1, "w": 1.05 / SK_W2, "L": 0.75 / SK_L, "K": 1.05 / SK_K2}   # length per unit
+BAR_ROWS = (("I", SK_I1, SK_I2), ("w", SK_W1, SK_W2), ("L", SK_L, SK_L), ("K", SK_K1, SK_K2))
+assert all(a > 0 and b > 0 for _, a, b in BAR_ROWS)
+# the printed values beside the bars
+BAR_TXT = {"I": ("3.5", "1.0"), "w": (f"{SK_W1:.2f}", f"{SK_W2:.1f}"), "L": (f"{SK_L:.1f}", f"{SK_L:.1f}"),
+           "K": (f"{SK_K1:.1f}", f"{SK_K2:.0f}")}
+assert BAR_TXT == {"I": ("3.5", "1.0"), "w": ("6.28", "22.0"), "L": ("22.0", "22.0"), "K": ("69.1", "242")}
+
+# fig:amo-arms-work: the skater as a body plus two hands, I(r) = ARM_IB + ARM_C r^2 (kg m^2, r in m)
+ARM_R0, ARM_R1 = TOP_HAND_OUT, 0.20                  # m, the hands out and in
+ARM_C = (SK_I1 - SK_I2) / (ARM_R0 ** 2 - ARM_R1 ** 2)
+ARM_IB = SK_I1 - ARM_C * ARM_R0 ** 2
+assert ARM_IB > 0 and abs(ARM_IB + ARM_C * ARM_R1 ** 2 - SK_I2) < 1e-12
+ARM_REND = 0.30               # m, the drawn path stops here
+ARM_K = 8.5                   # = L/u, in kg m^2 per m: u is chosen so that the spiral is short and clear
+ARM_TH0 = math.radians(-35.0)  # the start angle of the hand in the drawing
+ARM_S = 0.45                  # the arrows sit at this share of the way in
 
 
-def arm_path(n=80):
-    """Points (x, y) of the hand from r = ARM_R0 at angle -20 deg, turning counterclockwise."""
+def arm_i(r):
+    return ARM_IB + ARM_C * r * r
+
+
+def arm_path(n=200, r_end=ARM_REND):
+    """Points (x, y, r) of the hand from ARM_R0 in to r_end, turning counterclockwise: d theta = (L/u) dr / I(r)."""
     pts = []
+    th = ARM_TH0
+    r_prev = ARM_R0
     for i in range(n + 1):
-        r = ARM_R0 - (ARM_R0 - ARM_R1) * i / n
-        th = math.radians(-20.0) + ARM_K * (1 / r - 1 / ARM_R0)
-        pts.append((r * math.cos(th), r * math.sin(th)))
+        r = ARM_R0 - (ARM_R0 - r_end) * i / n
+        if i:
+            th += ARM_K * (r_prev - r) * 0.5 * (1 / arm_i(r_prev) + 1 / arm_i(r))
+        pts.append((r * math.cos(th), r * math.sin(th), r))
+        r_prev = r
     return pts
 
 
 def arm_point(s):
-    """The hand at the share s of the way in: its place, and the direction of its velocity (a unit vector)."""
-    r = ARM_R0 - (ARM_R0 - ARM_R1) * s
-    th = math.radians(-20.0) + ARM_K * (1 / r - 1 / ARM_R0)
-    # dr/dt = -u, dtheta/dt = K u / r^2 (u = 1): v = (-1) r_hat + (K / r) theta_hat
-    vr, vt = -1.0, ARM_K / r
-    er = (math.cos(th), math.sin(th))
-    et = (-math.sin(th), math.cos(th))
+    """The hand at the share s of the way from ARM_R0 to ARM_REND: its place, and the unit vector of its velocity.
+    The velocity is -u along the radius and omega r = (L/u) u r / I(r) across it."""
+    pts = arm_path(400, ARM_R0 - (ARM_R0 - ARM_REND) * s)
+    x, y, r = pts[-1]
+    er = (x / r, y / r)
+    et = (-er[1], er[0])
+    vr, vt = -1.0, ARM_K * r / arm_i(r)
     v = (vr * er[0] + vt * et[0], vr * er[1] + vt * et[1])
     n = math.hypot(*v)
-    return (r * er[0], r * er[1]), (v[0] / n, v[1] / n)
+    return (x, y), (v[0] / n, v[1] / n)
 
 
 _p, _v = arm_point(ARM_S)
 _pull = (-_p[0] / math.hypot(*_p), -_p[1] / math.hypot(*_p))
 ARM_ANGLE = math.degrees(math.acos(_pull[0] * _v[0] + _pull[1] * _v[1]))
-assert 60 < ARM_ANGLE < 85    # less than 90 degrees: the pull has a part along the motion, positive work
+_end = arm_path()[-1]
+ARM_TURN = math.degrees(math.atan2(_end[1], _end[0]) - ARM_TH0)
+assert 55 < ARM_ANGLE < 80    # less than 90 degrees: the pull has a part along the motion, positive work
+assert 80 < ARM_TURN < 150    # the hand turns a clear part of a turn while it moves in
 
 # ------------------------------------------------------------------------------------------- section 04
 # The spin of the Earth, williams2024earth
@@ -225,11 +252,13 @@ assert f"{KEP_VRATIO:.2f}" == "3.00"
 CHK_SE = {
     1: f"{2.0 ** 2 / (2 * 0.40):.1f}",                           # L = 2.0 kg m^2/s, I = 0.40 kg m^2: J
     2: f"{4.0 / 2.0:.0f}",                                       # I from 4.0 to 2.0 kg m^2: K_rot times 2
+    3: f"{2.0:.0f}",                                             # same L, I_A = 2 I_B: K_B = 2 K_A
     "5out": f"{100 / 3:.0f}",                                    # 100 J with the arms in, I three times larger
     "5work": f"{100 / 3 - 100:.0f}",                             # the work of the arms as they go out
 }
 assert abs(0.5 * 0.40 * (2.0 / 0.40) ** 2 - 5.0) < 1e-12
-assert CHK_SE == {1: "5.0", 2: "2", "5out": "33", "5work": "-67"}
+assert CHK_SE == {1: "5.0", 2: "2", 3: "2", "5out": "33", "5work": "-67"}
+assert abs((1.0 ** 2 / (2 * 1.0)) / (1.0 ** 2 / (2 * 2.0)) - 2.0) < 1e-12             # K = L^2/(2I), I_B = I_A/2
 CHK_EA = {
     1: f"{0.01 * EAR_T:.0f}",                                    # I falls by 1 %: T = TAU I / L falls by 1 %, s
     "1min": f"{0.01 * EAR_T / 60:.0f}",
@@ -248,7 +277,8 @@ def unit(a):
 if __name__ == "__main__":
     print(f"skater: L = {SK_L:.4f} kg m^2/s, w2 = {SK_W2:.4f} rad/s, K1 = {SK_K1:.3f} J, K2 = {SK_K2:.3f} J, "
           f"ratio {SK_K2 / SK_K1:.4f}, work {SK_WORK:.3f} J")
-    print(f"arms: path turns {math.degrees(ARM_TH1):.1f} deg, angle pull to motion {ARM_ANGLE:.1f} deg")
+    print(f"arms: I_body {ARM_IB:.3f}, c {ARM_C:.3f}, path turns {ARM_TURN:.1f} deg, angle pull to motion "
+          f"{ARM_ANGLE:.1f} deg")
     print(f"earth: I = {EAR_I:.4e} kg m^2, w = {EAR_W:.5e} rad/s, L = {EAR_L:.4e} kg m^2/s, T = {EAR_T:.1f} s")
     print(f"lod: {len(LOD_MONTHS)} months, top {LOD_TOP[1]:.3f} ms at {LOD_TOP[0]:.2f}, low {LOD_LOW[1]:.3f} ms at "
           f"{LOD_LOW[0]:.2f}, swing {LOD_SWING:.3f} ms, trend days {LOD_TREND:.3f}, months {LOD_TREND_MONTHS:.3f} "

@@ -15,7 +15,7 @@ The cases (counterclockwise is positive, seen from the side that each case names
 - the diver (fig:amo-diver), a rough estimate with round values: a diver of 60 kg and 1.7 m in the layout as a
   thin rod about its middle (1/12 m l^2 = 14 kg m^2), and in the tuck as a solid ball of radius 0.38 m
   (2/5 m r^2 = 3.5 kg m^2); about four times smaller, so about four times faster: 2 rad/s becomes about 8 rad/s;
-- the cat (fig:amo-cat): no numbers. L = 0 at the start and at the end;
+- the cat (no figure): no numbers. L = 0 at the start and at the end;
 - the answers of chk:amo-ready, chk:amo-angular-momentum and chk:amo-conservation.
 """
 
@@ -52,6 +52,8 @@ DISC_ALPHA = (0.0 - DISC_W) / DISC_DT        # eq:rot-alpha
 assert f"{DISC_I:.4f}" == "0.0225" and f"{DISC_L:.3f}" == "0.675"
 assert f"{DISC_TAU:.3f}" == "-0.225" and f"{DISC_ALPHA:.1f}" == "-10.0"
 assert abs(DISC_I * DISC_ALPHA - DISC_TAU) < 1e-12                # tau_net = I alpha again
+assert f"{DISC_L + 1e-9:.2f}" == "0.68" and f"{abs(DISC_TAU) + 1e-9:.2f}" == "0.23"   # printed; 0.675 and 0.225 round half up
+assert f"{0.0225 * -10.0:.3f}" == "-0.225"                          # the check from the printed I and alpha
 assert f"{0.5 * 2 * 0.02:.2f}" == "0.02" and f"{0.02 * 30:.1f}" == "0.6"   # the estimate: 0.15^2 is about 0.02
 assert f"{0.5 * DISC_M * DISC_R ** 2 * DISC_W:.3f}" == "0.675"
 # the same disc at the rim, as small bodies: m r^2 omega for each piece sums to I omega (eq:moi-point)
@@ -80,6 +82,8 @@ DV_W2 = DV_W1 * DV_I_LAYOUT / DV_I_TUCK
 assert f"{DV_I_LAYOUT:.0f}" == "14" and f"{DV_I_LAYOUT:.2f}" == "14.45"
 assert f"{DV_I_TUCK:.1f}" == "3.5" and f"{DV_I_LAYOUT / DV_I_TUCK:.0f}" == "4"
 assert f"{DV_W2:.0f}" == "8" and f"{2.0 * 14 / 3.5:.0f}" == "8"
+assert DV_W2 / (2 * PI) > 1.0                # about 8 rad/s is more than one turn each second
+assert f"{60 * 1.7 ** 2 / 12:.0f}" == "14" and f"{0.4 * 60 * 0.38 ** 2:.1f}" == "3.5"
 
 # ------------------------------------------------------------------------------------------- the checks
 CHK_READY = {

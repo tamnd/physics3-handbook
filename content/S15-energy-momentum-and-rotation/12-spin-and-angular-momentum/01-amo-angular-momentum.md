@@ -20,7 +20,7 @@ Take a small body of mass $m$ that moves on a circle of radius $r$ about an axis
 $$ L = I\omega = m r^2 \omega = m (\omega r) r = m v r . $$
 This is the momentum $m v$ of the body times its distance $r$ from the axis. The velocity is along the circle, at right angles to the radius.
 
-A small body has angular momentum about an axis even when it does not move on a circle. In @fig:amo-point(b), a puck slides in a straight line on smooth ice and passes a point $O$. Take an axis through $O$, at right angles to the ice. The distance from the axis to the line of motion is $r_\perp$, measured at right angles to that line. It is the lever arm of Chapter 9, @eq:trq-lever-arm, here for the momentum in place of a force. The angular momentum of a small body about the axis is
+A small body has angular momentum about an axis even when it does not move on a circle. In @fig:amo-point(b), a puck slides in a straight line on smooth ice and passes a point $O$. Take an axis through $O$, at right angles to the ice. The distance from the axis to the line of motion is $r_\perp$, measured at right angles to that line. It is the lever arm of Chapter 9, @eq:trq-torque, here for the momentum in place of a force. The angular momentum of a small body about the axis is
 $$ L = m v r_\perp . $$ {#eq:amo-point}
 On a circle, the velocity is at right angles to the radius, so $r_\perp = r$, and @eq:amo-point gives $m v r$ again.
 
@@ -32,7 +32,7 @@ Seen from above, the puck passes $O$ counterclockwise, so its $L$ about $O$ is p
 
 ## A torque changes the angular momentum
 
-In Chapter 6, a net force changed the momentum of a body: $F_\text{net} = \Delta p/\Delta t$, @eq:imp-newton. A turn follows the same rule, with the net torque in place of the net force [@ling2016, Chapter 11]:
+In Chapter 6, a net force changed the momentum of a body: $F_\text{net} = \Delta p/\Delta t$, @eq:imp-newton. A turn follows the same rule, with the net torque in place of the net force [@ling2016, Section 11.2]:
 $$ \tau_\text{net} = \frac{\Delta L}{\Delta t} . $$ {#eq:amo-torque}
 Here $\Delta L$ is the final angular momentum minus the first one. A counterclockwise net torque makes $L$ grow, and a clockwise one makes it fall. A torque in N m acts for a time in s, and $\mathrm{N\,m\,s} = \mathrm{kg\,m^2/s}$, so the units agree.
 
