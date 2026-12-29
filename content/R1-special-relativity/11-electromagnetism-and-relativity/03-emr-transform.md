@@ -60,11 +60,11 @@ $$ {#eq:emr-transform}
 
 To go back from $S'$ to $S$, change the sign of $\mathbf{v}$, as for the boost itself (@eq:lrt-inverse). Neither field is the same in all frames. A field that one frame calls purely magnetic has an electric part in another, and the reverse. The two fields together describe one thing, the electromagnetic field, and each frame splits it into $\mathbf{E}$ and $\mathbf{B}$ in its own way.
 
+@fig:emr-boost shows the rule for a frame that moves across a magnetic field. At low speed the electric field grows as $vB$. At high speed both fields grow, and the difference of their squares, $(\gamma B)^2 - (\gamma\beta B)^2 = B^2$, stays fixed. @sec:emr-invariants returns to that difference.
+
 ::: figure fig:emr-boost {fig=r1-11-boost width=1 interactive=emr-boost-fields}
 The fields in a frame that moves at the speed $\beta c$ across a uniform magnetic field $B$, in a region where the frame at rest has no electric field. The upper curve is the magnetic field in the moving frame, $\gamma B$, and the accent curve is its electric field divided by $c$, $\gamma\beta B$. Both grow without limit as $\beta \to 1$. The dotted line marks $B$. The dashed vertical line at $\beta = 0.6$ meets the curves at $1.25B$ and $0.75B$.
 :::
-
-@fig:emr-boost shows the rule for a frame that moves across a magnetic field. At low speed the electric field grows as $vB$. At high speed both fields grow, and the difference of their squares, $(\gamma B)^2 - (\gamma\beta B)^2 = B^2$, stays fixed. @sec:emr-invariants returns to that difference.
 
 ## Two checks
 
