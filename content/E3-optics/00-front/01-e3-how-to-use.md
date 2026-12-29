@@ -57,24 +57,26 @@ Some figures have a moving form on the website of the book. There you can open a
 
 ## The labs and the kit
 
-The labs use a phone, a laptop with a liquid-crystal screen, a red laser pointer and cheap optics, with things from the kitchen. The phone runs the free app phyphox, which reads the light sensor, records sound and takes the data of the camera. @tbl:e3-kit lists the items.
+The labs use a phone, a laptop with a liquid-crystal screen, a red laser pointer and cheap optics, with things from the kitchen. The phone runs the free app phyphox, which reads the light sensor, records sound and takes the data of the camera. @tbl:e3-kit lists the items, and @sec:e3-labs-and-kit at the back of the book lists what each lab needs.
 
 | Item | Chapters | Price in US dollars, 2026 |
 | --- | --- | --- |
-| A phone with phyphox, and a second phone or a small LED torch | 1, 3, 5, 6, 12 | the phone of the reader |
+| A phone with phyphox and a camera that can lock its exposure and focus, and a second phone or a small LED torch | 1, 3, 5 to 8, 11 to 13 | the phone of the reader |
 | A laptop or a monitor with a liquid-crystal screen | 5, 6 | the laptop of the reader |
-| A red laser pointer of class 2, below \qty{1}{mW}, with a clamp | 2, 7, 8, 9, 10, 11, 12 | 6 |
+| A red laser pointer of class 2, below \qty{1}{mW}, with a clamp | 2, 7 to 11 | 6 |
 | A clear plastic box, milk, a printed protractor, a plastic bottle | 2 | 4 |
-| Two lenses of about \qty{100}{mm} and \qty{25}{mm}, a small concave mirror, a ruler, white card | 3, 4, 11 | 8 |
-| Two pieces of linear polarizer film, clear tape, a clear plastic ruler | 5 | 5 |
-| A sheet of glass from a picture frame | 6 | 2 |
-| A Michelson interferometer kit, or a glass plate and two small mirrors on a heavy board; an aluminium rod and a mug | 7, 8 | 60 for a kit, 10 for a home build |
-| A white LED with a coin cell, a microscope slide | 8, 9 | 2 |
-| Two razor blades, a hair, a thin wire, a tea strainer | 10, 11 | 2 |
-| A CD, a DVD, a box, black card | 12 | 2 |
-| A glass prism, or two microscope slides and glue for a water prism | 13 | 2 |
+| Three lenses of about \qty{100}{mm}, \qty{25}{mm} and \qty{12}{mm}, modelling clay, kitchen foil and a pin, a ruler, white card | 3, 4, 7, 8, 9 | 9 |
+| Two pieces of linear polarizer film, clear tape, a clear plastic ruler, a plastic fork | 5, 6 | 5 |
+| A sheet of glass from a picture frame, a dark cloth | 6, 10 | 2 |
+| A Michelson kit, or a microscope slide and two small mirrors on a heavy board; an aluminium rod, a mug and a kitchen thermometer | 7, 8 | 60 for a kit, 10 for a home build |
+| A clear red LED and a clear white LED of \qty{5}{mm}, a holder for three AA cells, a resistor of \qty{150}{\ohm} | 8 | 3 |
+| A piece of window glass about \qty{15}{cm} square and \qty{4}{mm} thick, a caliper that reads to \qty{0.01}{mm} | 9 | 12 |
+| Two razor blades, a hair, a tea strainer | 10, 11, 12 | 2 |
+| A grating slide with 100 lines per millimetre, reading glasses of $+2.0$ and $+3$ dioptres | 11, 12 | 6 |
+| A recordable DVD, black card, black tape, a compact fluorescent lamp | 12, 13 | 6 |
+| Three microscope slides, a piece of clear plastic, aquarium silicone or a hot glue gun | 13 | 4 |
 
-: The kit of the book. The items cost about 35 US dollars in 2026, or about 85 with a Michelson kit. {#tbl:e3-kit}
+: The kit of the book. With the home-built Michelson the items cost about 70 US dollars in 2026, and with a Michelson kit about 120. {#tbl:e3-kit}
 
 Four labs use published data as well: the luminous efficiency of the eye in Chapter 1, the refractive index of water and glass in Chapters 2 and 13, the readings of Michelson and Morley in Chapter 7, and the solar spectrum with the table of atomic lines in Chapter 12.
 
@@ -100,7 +102,7 @@ The book keeps the notation of M2 and E1, with $i$ for $\sqrt{-1}$, and adds the
 - In a drawing of a lens or a mirror, light goes from left to right. Distances of real objects and real images are positive, as Chapter 3 explains.
 - The handedness of circular polarization is named as the receiver sees it, looking into the beam. Engineers name it the other way, as Chapter 5 says.
 
-The table of symbols at the end of each chapter lists the symbols that the chapter brings in, and the notation table at the back lists them all.
+The table of symbols at the end of each chapter lists the symbols that the chapter brings in, and the notation table at the back lists them all. @sec:e3-table-of-quantities gives the unit and the dimension of each quantity.
 
 ## The five parts
 

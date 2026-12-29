@@ -213,7 +213,7 @@ Write $\mathrm{d}\omega = -\mathrm{d}\Delta$, and change to the variable $u = 2\
 
 (b) $c = A_{10}/(\varepsilon_\mathrm{m}\ell) = 1/(1.0 \times 10^5 \times 1)\ \mathrm{mol/L} = 1.0 \times 10^{-5}\ \mathrm{mol/L}$. That is $\qty{1.0e-2}{mol/m^3}$, or $N = 6.0 \times 10^{21}\ \mathrm{m^{-3}}$. Water has $3.34 \times 10^{28}$ molecules per cubic metre, so the dye is $1.8 \times 10^{-7}$ of them.
 
-(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. The molecule has an area of about $10^{-18}\ \mathrm{m^2}$, so at the top of its band it catches the light that falls on about \qty{4}{\%} of it. At a strong band of the electrons the cross-section is a few per cent of the area of the molecule; at an overtone of a vibration of the molecule it is only about a two-billionth of that.
+(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. The molecule has an area of about $10^{-18}\ \mathrm{m^2}$, so at the top of its band it catches the light that falls on about \qty{4}{\%} of it. At a strong band of the electrons the cross-section is a few per cent of the area of the molecule. At an overtone of a vibration of the molecule it is only about a two-billionth of that.
 :::
 
 ::: answer exr:lim-diver

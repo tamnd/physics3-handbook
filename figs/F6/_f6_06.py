@@ -22,7 +22,7 @@ def table(name):
     """The columns of a CSV file of the simulation, as arrays of floats, without its comment line."""
     with open(os.path.join(OUT, name), encoding="ascii") as fh:
         rows = list(csv.DictReader(line for line in fh if not line.startswith("#")))
-    return {k: np.array([float(r[k]) for r in rows]) for k in rows[0]}
+    return {k: np.array([float(r[k]) if r[k] else math.nan for r in rows]) for k in rows[0]}
 
 
 with open(os.path.join(OUT, "summary.json"), encoding="ascii") as fh:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.3pt" height="149.89pt" viewBox="0 0 380.3 149.89">
 <!-- figure f6-06-window from figs/F6/f6-06-window.py, function window; fig:mce-window -->
-<metadata id="m3-figure">{"name": "f6-06-window", "source": "figs/F6/f6-06-window.py", "function": "window", "labels": ["fig:mce-window"], "sha256": "ea21bf45c93a4a9e45f9f7ec7631d08e535645ce761544c0017dde12ac779d38", "sidecar": "6dce01f4a68d4f4f09a9e6faac13bc59114075b2072a083693d059fe9877fa5d", "alt": "A graph of the summed autocorrelation, from 0 to 12, against the window from 0 to 400 steps. The dots rise steeply from 1.4 along a smooth exact curve and level off near 9.3 by a window of about 40, just below a dashed line at 9.5, then wander slowly between 8.96 and 9.34. A straight line rises from the origin with the slope 1/5 and crosses the dots at a window of 47, marked with a larger dot labelled W = 47."}</metadata>
+<metadata id="m3-figure">{"name": "f6-06-window", "source": "figs/F6/f6-06-window.py", "function": "window", "labels": ["fig:mce-window"], "sha256": "0d85e496cffa1e8dd189f423baf6aa065979b3ce8d85c255b4c37f83d83b85d1", "sidecar": "6dce01f4a68d4f4f09a9e6faac13bc59114075b2072a083693d059fe9877fa5d", "alt": "A graph of the summed autocorrelation, from 0 to 12, against the window from 0 to 400 steps. The dots rise steeply from 1.4 along a smooth exact curve and level off near 9.3 by a window of about 40, just below a dashed line at 9.5, then wander slowly between 8.96 and 9.34. A straight line rises from the origin with the slope 1/5 and crosses the dots at a window of 47, marked with a larger dot labelled W = 47."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

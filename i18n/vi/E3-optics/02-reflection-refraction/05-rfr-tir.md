@@ -1,7 +1,7 @@
 ---
 title: Phản xạ toàn phần
 source: content/E3-optics/02-reflection-refraction/05-rfr-tir.md
-source_hash: "a5a34655"
+source_hash: "0b5a2f0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Vì sao kim cương lấp lánh hơn mẩu thủy tinh? Câu trả lời là gó
 Mặt cắt của viên đá đã cắt mài, các mặt sau hợp với phương ngang góc $40^\circ$. (a) Trong kim cương, tia đi thẳng xuống bị phản xạ toàn phần ở cả hai mặt sau, và ló ra qua mặt trên. (b) Trong thủy tinh cùng hình dạng, với $\theta_\mathrm{c} = 41{,}1^\circ$, tia gặp mặt sau thứ nhất dưới góc nhỏ hơn góc giới hạn. Phần lớn ánh sáng của nó thoát ra phía sau.
 :::
 
-Bản sao bằng thủy tinh cùng hình dạng không sáng lên như vậy. Với $n = 1{,}52$, góc giới hạn của nó là $41{,}1^\circ$. Vì thế tia gặp mặt sau thứ nhất dưới góc $40^\circ$, nhỏ hơn góc giới hạn, và phần lớn ánh sáng thoát ra phía sau. Kim cương cũng tách ánh sáng trắng thành các màu mạnh hơn thủy tinh. Các mặt cắt gửi những màu này ra khỏi mặt trên thành các tia lóe. Chương 13 giải thích vì sao chiết suất phụ thuộc vào màu.
+Bản sao bằng thủy tinh cùng hình dạng không sáng lên như vậy. Với $n = 1{,}52$, góc giới hạn của nó là $41{,}1^\circ$. Vì thế tia gặp mặt sau thứ nhất dưới góc $40^\circ$, nhỏ hơn góc giới hạn, và phần lớn ánh sáng thoát ra phía sau. Kim cương cũng tách ánh sáng trắng thành các màu mạnh hơn thủy tinh. Các mặt cắt gửi những màu này ra khỏi mặt trên thành các tia lóe. Chương 13 giải thích vì sao chiết suất phụ thuộc vào màu (@sec:lim-dispersion).
 
 ## Tia nước
 

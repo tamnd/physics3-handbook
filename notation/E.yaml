@@ -904,6 +904,48 @@ symbols:
     concept: flicker-noise
     volume: E2/07-noise
     local: true
+  - latex: 'e_\mathrm{n}'
+    macro: ""
+    meaning: voltage noise density of an amplifier, referred to its input
+    concept: noise-figure
+    volume: E2/07-noise
+    local: true
+  - latex: 'i_\mathrm{n}'
+    macro: ""
+    meaning: current noise density of an amplifier, referred to its input
+    concept: noise-figure
+    volume: E2/07-noise
+    local: true
+  - latex: 'R_\mathrm{s}'
+    macro: ""
+    meaning: resistance of the source at the input of an amplifier
+    concept: noise-figure
+    volume: E2/07-noise
+    local: true
+  - latex: 'R_\mathrm{opt}'
+    macro: ""
+    meaning: source resistance that gives an amplifier its least noise figure
+    concept: noise-figure
+    volume: E2/07-noise
+    local: true
+  - latex: 'F'
+    macro: ""
+    meaning: noise factor of an amplifier
+    concept: noise-figure
+    volume: E2/07-noise
+    local: true
+  - latex: 'T_0'
+    macro: ""
+    meaning: standard temperature of a noise figure, 290 K
+    concept: noise-figure
+    volume: E2/07-noise
+    local: true
+  - latex: 'R_\mathrm{L}'
+    macro: ""
+    meaning: load resistor of a photodiode
+    concept: shot-noise
+    volume: E2/07-noise
+    local: true
   - latex: 'V_\mathrm{T+}'
     macro: ""
     meaning: upper threshold of a Schmitt trigger

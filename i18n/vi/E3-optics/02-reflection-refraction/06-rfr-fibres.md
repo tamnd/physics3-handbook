@@ -1,7 +1,7 @@
 ---
 title: Sợi quang
 source: content/E3-optics/02-reflection-refraction/06-rfr-fibres.md
-source_hash: "8a3aaf00"
+source_hash: "b4577b85"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Các xung phải rời đi cách nhau ít nhất khoảng \qty{67.6}{ns}. Như v
 
 Độ giãn sinh ra do các đường đi có độ dài khác nhau, và sợi quang chiết suất biến đổi bù lại điều đó. Trong sợi này, chiết suất lớn nhất trên trục và giảm dần đều về phía lớp vỏ. Theo quy tắc của @sec:rfr-least-time, tia sáng cong về phía chiết suất lớn hơn. Vì vậy tia rời trục sẽ cong trở lại trục, và nó đi theo đường lượn sóng dọc sợi (@fig:rfr-pulse c). Tia đi xa trục có đường dài hơn, nhưng nó đi qua thủy tinh chiết suất nhỏ hơn, nơi ánh sáng nhanh hơn. Nếu chiết suất giảm theo bình phương khoảng cách tới trục, các đường dài hơn mất gần đúng bằng thời gian đi dọc trục. Với dạng phân bố chiết suất tốt nhất, độ giãn nhỏ hơn ở @eq:rfr-pulse-spread khoảng $8n_1/(n_1 - n_2)$ lần [@gloge1973]. Với các chiết suất của @ex:rfr-fibre-1km, hệ số này khoảng 600.
 
-Các tuyến dài của internet còn tiến xa hơn. Sợi quang của chúng có lõi đường kính chỉ khoảng \qty{9}{\micro m}. Trong lõi mảnh như vậy, các tia của mục này không còn là mô hình tốt. Ánh sáng chỉ truyền theo một dạng sóng duy nhất. Khi đó các đường đi dài ngắn khác nhau biến mất. E4 xem sợi quang như ống dẫn sóng. Chương 13 tìm phần độ giãn nhỏ hơn còn lại, sinh ra vì chiết suất phụ thuộc vào màu.
+Các tuyến dài của internet còn tiến xa hơn. Sợi quang của chúng có lõi đường kính chỉ khoảng \qty{9}{\micro m}. Trong lõi mảnh như vậy, các tia của mục này không còn là mô hình tốt. Ánh sáng chỉ truyền theo một dạng sóng duy nhất. Khi đó các đường đi dài ngắn khác nhau biến mất. E4 xem sợi quang như ống dẫn sóng. Chương 13 tìm phần độ giãn nhỏ hơn còn lại, sinh ra vì chiết suất phụ thuộc vào màu (@sec:lim-group).
 
 ## Suy hao
 

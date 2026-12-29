@@ -175,7 +175,7 @@ Giếng điều hoà khó hơn. Theo đơn vị độ dài $\sqrt{\hbar/m\omega}
 $$ \psi'' = (x^2 - \varepsilon)\,\psi , $$ {#eq:bvp-harmonic}
 với $\varepsilon = 2E/\hbar\omega$. Các mức $E = (n + 1/2)\hbar\omega$ ứng với $\varepsilon = 1, 3, 5$, và cứ thế. Ở chỗ $x^2 > \varepsilon$, electron ở trong một vùng cấm, và $\psi''$ cùng dấu với $\psi$. Đường cong uốn ra xa trục. Ở xa, nó có hai loại nghiệm: một loại tắt dần như $e^{-x^2/2}$ và một loại tăng như $e^{x^2/2}$. Một trạng thái liên kết phải tắt dần ở cả hai phía.
 
-Bắt đầu phát bắn ở $x = -6$, sâu trong vùng cấm, với $\psi = 0$ và hệ số góc rất nhỏ $10^{-6}$. Khi đi từng bước sang phải, về phía giếng, nghiệm tăng về bên phải chính là nghiệm tắt dần về bên trái. Vậy điểm bắt đầu tự chọn đúng phần đuôi. Bên trong giếng, phát bắn dao động. Qua khỏi điểm quay lui bên phải, nghiệm tăng quay trở lại, và chỉ một chút dấu vết của nó cũng lấn át mọi thứ. Ở $x = 6$ nó lớn hơn nghiệm tắt dần khoảng $e^{36}$ lần. Chỉ năng lượng đúng mới không để lại chút dấu vết nào của nó.
+Bắt đầu phát bắn ở $x = -6$, sâu trong vùng cấm, với $\psi = 0$ và hệ số góc rất nhỏ $10^{-6}$. Khi đi từng bước sang phải, về phía giếng, nghiệm tăng về bên phải chính là nghiệm tắt dần về bên trái. Vậy điểm bắt đầu tự chọn đúng phần đuôi. Bên trong giếng, phát bắn dao động. Qua khỏi điểm quay lui bên phải, nghiệm tăng quay trở lại, và chỉ một chút dấu vết của nó cũng lấn át mọi thứ. Ở $x = 6$ nó gấp khoảng $e^{36}$ lần nghiệm tắt dần. Chỉ năng lượng đúng mới không để lại chút dấu vết nào của nó.
 
 ```go file=examples/F5/eigen/shoot_test.go region=harmonic
 // The harmonic well in its own units, shot from x = -6 with ψ = 0 and a

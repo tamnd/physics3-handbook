@@ -57,7 +57,7 @@ Why does a diamond sparkle more than a piece of glass? The answer is its small c
 A section through a cut stone whose back faces make $40^\circ$ with the horizontal. (a) In diamond, a ray that enters straight down is totally reflected at both back faces, and it leaves through the top. (b) In glass of the same shape, with $\theta_\mathrm{c} = 41.1^\circ$, the ray meets the first back face inside the critical angle. Most of its light leaves through the back.
 :::
 
-A copy in glass of the same shape does not shine in this way. With $n = 1.52$ its critical angle is $41.1^\circ$. So the ray meets the first back face at $40^\circ$, inside the critical angle, and most of the light leaves through the back. Diamond also spreads white light into its colours more strongly than glass does. The faces of the cut send these colours out of the top as flashes. Chapter 13 explains why the index depends on the colour.
+A copy in glass of the same shape does not shine in this way. With $n = 1.52$ its critical angle is $41.1^\circ$. So the ray meets the first back face at $40^\circ$, inside the critical angle, and most of the light leaves through the back. Diamond also spreads white light into its colours more strongly than glass does. The faces of the cut send these colours out of the top as flashes. Chapter 13 explains why the index depends on the colour (@sec:lim-dispersion).
 
 ## The jet of water
 

@@ -14,6 +14,15 @@ title: Summary
 - For the mean of 15 periods the bootstrap gives 0.0134 s, against $s/\sqrt{N} = 0.0137$ s. For their median, 2.03 s, it gives 0.0238 s, and the bootstrap medians fall only on the readings. The large-sample formula gives 0.0171 s.
 - The ratio of the periods of two pendulums is $2.031 \pm 0.025$, against 2 for lengths in the ratio 4. The bootstrap error 0.0247 and the propagated 0.0253 agree to 2 percent. The percentile interval runs from 1.984 to 2.080.
 - A bootstrap error from $B$ samples has the random error $1/\sqrt{2B}$ of its value. A few hundred samples suffice for an error, and an interval needs more. No $B$ removes the uncertainty of a small sample. Resampling single points of a chain gives the naive error, and blocks of the chain must be resampled instead.
+- The jackknife leaves out one reading at a time and multiplies the variance of the $N$ values by $N - 1$. For the mean it gives $s/\sqrt{N}$ exactly, with no random error.
+- Quenouille's bias $b_\mathrm{J} = (N - 1)(\bar\theta_{(\cdot)} - \theta)$ removes the term in $1/N$. For the variance with $1/N$ it gives $s^2$ exactly. For $g = 4\pi^2 L/\bar T^2$ it gives 0.00132 m/s$^2$, the value of the second order of propagation and 1 percent of the error: $g = 9.64 \pm 0.13$ m/s$^2$.
+- For the ratio of the two periods the jackknife gives $2.0308 \pm 0.0253$, against 0.02532 from propagation.
+- The block bootstrap and the blocked jackknife resample blocks of a chain. On the AR(1) chain of 16 384 steps, blocks of 256 steps give 0.0346 and 0.0335, against the exact 0.0340.
+- The 15 jackknife medians take two values, and the corrected median, 2.142 s, lies above every reading. For the largest of 50 readings, 63.6 percent of the bootstrap samples return the largest reading, and none goes above it.
+- For three normal readings the 95 percent percentile interval holds the true mean 74 times in 100, and Student's interval 95 times.
+- In the lab the noise of the crossings gives neighbouring periods the correlation $-1/2$, and $\tau_\mathrm{int} = 0$. The mean period is $(t_N - t_0)/N$, with the error $s/N = 0.0168$ ms. That is about a tenth of the naive and bootstrap error, 0.176 ms. Blocks find no plateau, since the period drifts by 1.6 ms as the swing dies.
+- The amplitude moves $g$ from 9.7925 to 9.8102 m/s$^2$, and the length sets the error: $g = 9.810 \pm 0.025$ m/s$^2$.
+- Thinning a chain never lowers the error of its mean.
 
 ## Symbols
 
@@ -33,3 +42,10 @@ title: Summary
 | $F(b)$ | $b$ times the variance of a block mean, for $\sigma = 1$ | @sec:mce-binning |
 | $\theta$, $\theta^*$ | a statistic of the data, and its value for a bootstrap sample | @sec:mce-bootstrap |
 | $B$ | the number of bootstrap samples | @sec:mce-bootstrap |
+| $\theta_{(i)}$ | the statistic of the readings without reading $i$ | @sec:mce-jackknife |
+| $\bar\theta_{(\cdot)}$ | the mean of the $N$ jackknife values | @sec:mce-jackknife |
+| $\sigma_\mathrm{J}$ | the jackknife error | @sec:mce-jackknife |
+| $b_\mathrm{J}$, $\theta_\mathrm{J}$ | the jackknife bias, and the statistic corrected for it | @sec:mce-jackknife |
+| $t_i$, $T_i$ | the time of crossing $i$, and the period $t_i - t_{i-1}$ | @sec:mce-pendulum-lab |
+| $\sigma_t$ | the random error of a crossing time | @sec:mce-pendulum-lab |
+| $A$ | the amplitude of a swing | @sec:mce-pendulum-lab |
