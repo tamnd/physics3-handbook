@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-11-exr-wheel-data.py in Vietnamese.
+'$m\;(\mathrm{kg})$': '$m\;(\mathrm{kg})$'
+'$a\;(\mathrm{m/s^2})$': '$a\;(\mathrm{m/s^2})$'
+'A graph of the acceleration a in metres per second squared, from 0 to 3, against the hanging mass m in kilograms, from 0 to 0.4. Three points: 0.88 at 0.10 kg, 1.65 at 0.20 kg and 2.25 at 0.30 kg. A faint dashed straight line runs from the origin through the first point and passes above the other two points. No other line is drawn.': 'Một đồ thị của gia tốc a, tính bằng mét trên giây bình phương, từ 0 tới 3, theo khối lượng treo m, tính bằng kilôgam, từ 0 tới 0,4. Ba điểm: 0,88 ở 0,10 kg; 1,65 ở 0,20 kg và 2,25 ở 0,30 kg. Một đường thẳng nét đứt mờ đi từ gốc toạ độ qua điểm thứ nhất và nằm phía trên hai điểm còn lại. Không có đường nào khác được vẽ.'

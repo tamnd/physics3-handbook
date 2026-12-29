@@ -29,6 +29,18 @@ title: Solutions
 3. On a fixed target the products must carry the momentum of the beam, so they move and have kinetic energy. In a collider of equal beams the total momentum is zero, and the products can be made at rest.
 :::
 
+::: answer chk:cld-compton
+1. Here $E/mc^2 = 511/510.999 = 1.000$. At $90°$, $E' = 511/2 = \qty{255.5}{keV}$; at $180°$, $E' = 511/3 = \qty{170.3}{keV}$.
+2. The norm of a four-momentum is $m^2c^2$ for any speed and any direction of the particle. It depends only on the mass.
+3. No. The photon and the electron at rest have $(Mc^2)^2 = (E + mc^2)^2 - E^2 = (mc^2)^2 + 2Emc^2$, so their invariant mass is larger than $m$. A single electron after the collision would have the invariant mass $m$, and the invariant mass is conserved.
+:::
+
+::: answer chk:cld-peaks
+1. By @eq:cld-width, $\tau = \qty{6.582e-22}{MeV.s}/\qty{0.293}{MeV} = \qty{2.25e-21}{s}$.
+2. No. The J/ψ has the natural width \qty{92.6}{keV}, 335 times less. The \qty{31}{MeV} come from the errors of the momenta that the detector measures.
+3. A common error multiplies every mass by the same factor. A mass near \qty{9.5}{GeV} then moves by 17 times more than the difference of \qty{0.56}{GeV}.
+:::
+
 ## Exercises
 
 ::: answer exr:cld-two-photons
@@ -165,4 +177,79 @@ $$
 which is $1.1 \times 10^{20}$ eV. Photons of other energies and other angles move the threshold, so this is an estimate.
 
 (b) A proton above this energy makes pions on the background photons and loses part of its energy each time. Protons of such energy cannot come from far away with their energy intact. Greisen, Zatsepin and Kuzmin predicted this limit in 1966.
+:::
+
+::: answer exr:cld-cobalt-back
+$E' = \qty{209.81}{keV}$.
+:::
+
+::: solution exr:cld-cobalt-back
+Straight back, $\theta = 180°$ and $1 - \cos\theta = 2$. By @eq:cld-compton-energy, $E' = E/(1 + 2E/mc^2)$. Here $2E/mc^2 = 2 \times 1173.228/510.999 = 4.5919$, so $E' = 1173.228/5.5919 = \qty{209.81}{keV}$.
+:::
+
+::: answer exr:cld-compton-edge
+(a) $K = \qty{477.33}{keV}$. (b) Straight back, at $180°$.
+:::
+
+::: solution exr:cld-compton-edge
+(a) The electron takes $K = E - E'$, which is largest when $E'$ is smallest. By @eq:cld-compton-energy, $E'$ is smallest when $1 - \cos\theta$ is largest, at $\theta = 180°$. There $2E/mc^2 = 2 \times 661.657/510.999 = 2.58966$, so $E' = 661.657/3.58966 = \qty{184.32}{keV}$ and $K = 661.657 - 184.32 = \qty{477.33}{keV}$. Spectra of caesium 137 show a sharp edge at this energy.
+
+(b) The photon leaves straight back, and the electron goes straight forward.
+:::
+
+::: answer exr:cld-inverse-compton
+(a) As stated. (b) As stated. (c) $x = 0.3569$ and $\varepsilon' = \qty{2.63}{GeV}$.
+:::
+
+::: hint exr:cld-inverse-compton
+Write the conservation of four-momentum as $P_\mathrm{e}' = P_\mathrm{e} + K - K'$, where $K$ and $K'$ are the four-momenta of the photons, and take the norm of both sides as in @der:cld-compton. For (b), use $1 - \beta \approx (mc^2)^2/2E^2$.
+:::
+
+::: solution exr:cld-inverse-compton
+(a) Let $P_\mathrm{e}$ and $P_\mathrm{e}'$ be the four-momenta of the electron before and after, and $K$ and $K'$ those of the photons. Then $P_\mathrm{e}' = P_\mathrm{e} + K - K'$. The norms give $m^2c^2$ on the left. On the right, $P_\mathrm{e} \cdot P_\mathrm{e} = m^2c^2$ and $K \cdot K = K' \cdot K' = 0$, so
+$$ 0 = 2 P_\mathrm{e} \cdot K - 2 P_\mathrm{e} \cdot K' - 2 K \cdot K' . $$
+Let the electron move along $+x$. The photon $K$ moves along $-x$, so $P_\mathrm{e} \cdot K = (E\varepsilon + p c\, \varepsilon)/c^2 = E\varepsilon(1 + \beta)/c^2$. The photon $K'$ moves along $+x$, so $P_\mathrm{e} \cdot K' = E\varepsilon'(1 - \beta)/c^2$. The two photons move in opposite directions, so $K \cdot K' = 2\varepsilon\varepsilon'/c^2$. Put these in and multiply by $c^2/2$:
+$$ E\varepsilon(1 + \beta) = \varepsilon' \left[ E(1 - \beta) + 2\varepsilon \right] , $$
+which gives the stated $\varepsilon'$.
+
+(b) For $E \gg mc^2$, $1 + \beta \approx 2$, and $1 - \beta = (1 - \beta^2)/(1 + \beta) \approx 1/2\gamma^2 = (mc^2)^2/2E^2$. Then
+$$ \varepsilon' \approx \frac{2\varepsilon E}{(mc^2)^2/2E + 2\varepsilon} = \frac{4\varepsilon E^2}{(mc^2)^2 + 4\varepsilon E} = \frac{E x}{1 + x} . $$
+
+(c) $x = 4 \times \qty{2.33e-9}{GeV} \times \qty{10}{GeV}/(\qty{0.000511}{GeV})^2 = 9.32 \times 10^{-8}/2.6112 \times 10^{-7} = 0.3569$. So $\varepsilon' = 10 \times 0.3569/1.3569 = \qty{2.63}{GeV}$. A photon of visible light comes back as a gamma ray with a quarter of the energy of the electron.
+:::
+
+::: answer exr:cld-z-lifetime
+(a) $\tau = \qty{2.64e-25}{s}$. (b) $\qty{7.9e-17}{m} = \qty{0.079}{fm}$, about a tenth of the radius of a proton.
+:::
+
+::: solution exr:cld-z-lifetime
+(a) By @eq:cld-width, $\tau = \hbar/\Gamma = \qty{6.5821e-25}{GeV.s}/\qty{2.4955}{GeV} = \qty{2.64e-25}{s}$.
+
+(b) $c\tau = \qty{2.9979e8}{m/s} \times \qty{2.64e-25}{s} = \qty{7.9e-17}{m}$, or \qty{0.079}{fm}. That is $0.079/0.84 = 0.094$ of the radius of a proton. No detector can see the track of a Z; only its products and their invariant mass show it.
+:::
+
+::: answer exr:cld-upsilon-gaps
+(a) \qty{0.556}{GeV} against \qty{0.563}{GeV}, and \qty{0.896}{GeV} against \qty{0.895}{GeV}. (b) $f = 0.00142$. (c) \qty{0.557}{GeV} and \qty{0.897}{GeV}; the correction is smaller than the uncertainties of the fit.
+:::
+
+::: solution exr:cld-upsilon-gaps
+(a) $10.003 - 9.447 = \qty{0.556}{GeV}$, against $10.0234 - 9.4604 = \qty{0.5630}{GeV}$ in the Review. And $10.343 - 9.447 = \qty{0.896}{GeV}$, against $10.3551 - 9.4604 = \qty{0.8947}{GeV}$.
+
+(b) A muon of a few GeV has $E \approx pc$, since its rest energy is \qty{0.106}{GeV}. If every momentum is multiplied by $1 - f$, so is every energy, and by @eq:cld-invariant-mass $(Mc^2)^2$ is multiplied by $(1 - f)^2$. So every mass is too small by the fraction $f$. The Υ(1S) gives $f = (9.4604 - 9.447)/9.4604 = 0.00142$.
+
+(c) Each gap grows by the same fraction: $0.556 \times 1.00142 = \qty{0.557}{GeV}$ and $0.896 \times 1.00142 = \qty{0.897}{GeV}$. The changes, about \qty{1}{MeV}, are ten times smaller than the uncertainties of the fitted centres, \qty{9}{MeV} and \qty{11}{MeV}. For a gap the common error of scale does not matter.
+:::
+
+::: answer exr:cld-side-bands
+(a) $N_\mathrm{b} = 1206$, so $N_\mathrm{s} = 1819$. (b) \qty{2.4}{MeV}. (c) The upper band holds part of the Υ(2S) peak, so $N_\mathrm{s}$ comes out too small, by about 140. (d) About 2300, near the 2400 of the fit.
+:::
+
+::: solution exr:cld-side-bands
+(a) The two bands are \qty{0.15}{GeV} wide each, together \qty{0.30}{GeV}, as wide as the window. So they estimate the background in the window as $N_\mathrm{b} = 481 + 725 = 1206$, and the peak holds $N_\mathrm{s} = 3025 - 1206 = 1819$ events.
+
+(b) By @eq:cld-peak-error, $\delta\bar{M}_\mathrm{s} = 0.102/\sqrt{1819} = 0.102/42.65 = \qty{0.0024}{GeV}$, or \qty{2.4}{MeV}.
+
+(c) The Υ(2S) sits at \qty{10.003}{GeV} in this file, and its peak has $\sigma$ of about \qty{0.11}{GeV}. The band ends about $1\sigma$ below it, so the tail of the peak reaches into the band. The fit of @fig:cld-peaks puts about 140 events of the Υ(2S) there. They count as background, so $N_\mathrm{b}$ is about 140 too large and $N_\mathrm{s}$ about 140 too small, near 1960 instead of 1819. Between two close peaks no band is free of both, and a fit of all three peaks at once does better.
+
+(d) With the correction of (c), about 1960 events lie in the window. They are 86 percent of the peak, so the whole peak holds about $1960/0.86 = 2280$, or about 2300 events. The fit of @sec:cld-peaks finds about 2400.
 :::

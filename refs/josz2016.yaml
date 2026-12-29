@@ -1,0 +1,9 @@
+key: josz2016
+type: preprint
+authors: [Cédric Josz, Stéphane Fliscounakis, Jean Maeght, Patrick Panciatici]
+title: "AC Power Flow Data in MATPOWER and QCQP Format: iTesla, RTE Snapshots, and PEGASE"
+year: 2016
+url: https://arxiv.org/abs/1603.01533
+accessed: 2026-12-29
+open: true
+note: "The large test cases of MATPOWER from France and Europe. The case case13659pegase has 13,659 buses, 4,092 generators and 20,467 branches; its file says that it has the size and complexity of the European high-voltage grid, with numbers that are fictitious. F5 Chapter 8 uses it for the size of a real grid model."

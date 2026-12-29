@@ -61,7 +61,7 @@ For the hoop of \qty{0.12}{m} and $A = \qty{0.20}{rad}$ this gives $T = \qty{5.8
 
 ## A balance held by shaking
 
-The top of a pendulum on a fixed pivot has $\omega^2 = -g/l$. Shake the pivot up and down fast enough, though, and the bob can stand upright. Let the pivot move as $a\cos\omega_\mathrm{d}t$, with a small amplitude $a$ and a high angular frequency $\omega_\mathrm{d}$. Averaged over the fast shake, the bob feels an extra potential that grows with the square of $a\omega_\mathrm{d}$, the top speed of the pivot. For a bob on a light rod of length $l$ the top becomes stable if [@landau1976, §30]
+The top of a pendulum on a fixed pivot has $\omega^2 = -g/l$. Shake the pivot up and down fast enough, though, and the bob can stand upright. Let the pivot move as $a\cos\omega_\mathrm{d}t$, with a small amplitude $a$ and a high angular frequency $\omega_\mathrm{d}$. Averaged over the fast shake, the bob feels an extra potential that grows with the square of $a\omega_\mathrm{d}$, the top speed of the pivot. For a bob on a light rod of length $l$ the top becomes stable if [@landau1976]
 
 $$ a^2\omega_\mathrm{d}^2 > 2gl . $$
 
