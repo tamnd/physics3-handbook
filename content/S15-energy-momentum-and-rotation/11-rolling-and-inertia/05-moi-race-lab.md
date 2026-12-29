@@ -84,7 +84,7 @@ The mean time of each body over the run of \qty{1.20}{m} against its predicted $
 
 ## What the lab shows
 
-The order of the race is the order of $I/(m r^2)$, as @sec:moi-rolling predicted. The full can holds about 20 times the mass of the empty can, but the ball and the roll of tape finish between them. So the way the mass is spread sets the order, not the mass.
+The order of the race is the order of $I/(m r^2)$, as @sec:moi-rolling predicted. The full can holds more than 20 times the mass of the empty can, but the ball and the roll of tape finish between them. So the way the mass is spread sets the order, not the mass.
 
 The mean times lie 1.6 to 2.3 % above the closed form. In @eq:moi-lab-ratio the time comes in as its square, so 2 % on $t$ is about 4 % on $1 + I/(m r^2)$. As a result, every measured value comes out high, by 0.04 to 0.09.
 
@@ -94,7 +94,7 @@ A random error, though, pushes some values up and some down, and here all four a
 
 The values still tell the bodies apart. The roll of tape and the empty can differ by 0.13 in the lab, close to the 0.11 of the prediction. At 60 or 240 frames per second, one frame is shorter, and the error of the timing shrinks in proportion.
 
-To test that the mass does not decide, race a rubber ball against a steel ball of the same size. They should tie, as @ex:moi-two-cans predicts for two cans of soup.
+To test that the mass does not decide, race a solid rubber ball against a steel ball of the same size. They should tie, as @ex:moi-two-cans predicts for two cans of soup.
 
 ::: check chk:moi-race-lab
 1. Why does the lab release two bodies together from one ruler, and not time each body on its own?
