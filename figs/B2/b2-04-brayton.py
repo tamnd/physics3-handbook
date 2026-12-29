@@ -74,4 +74,5 @@ def brayton_fig(a, b):
         b.point(p, r=1.6)
         b.label(p, lab, pos=pos, gap=2.5)
     b.label((0.45, 220), r"q_\mathrm{out}", pos="center")
-    b.text((0.5, 800), "net work", pos="center")
+    b.text((0.55, 860), "net", pos="center")
+    b.text((0.55, 750), "work", pos="center")

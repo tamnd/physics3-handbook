@@ -40,9 +40,9 @@ def plant(c):
     c.arrow((0.875, 1.15), (0.875, 1.48), color="series2", width=style.CURVE)
     c.label((0.875, 1.31), r"Q_\mathrm{h}", pos="right")
     c.text((0.875, 2.2), "furnace and boiler", pos="above")
-    c.arrow((-0.25, 0.55), (0.3, 0.55), color="ink", width=PIPE)
-    c.text((-0.25, 0.69), "coal", pos="above right")
-    c.text((-0.25, 0.55), "air", pos="above right")
+    c.arrow((-0.45, 0.55), (0.3, 0.55), color="ink", width=PIPE)
+    c.text((-0.45, 0.69), "coal", pos="above right")
+    c.text((-0.45, 0.55), "air", pos="above right")
     # the steam to the turbine
     a, b = (1.45, 1.95), (2.2, 1.95)
     c.path([a, b], color="series2", width=PIPE)

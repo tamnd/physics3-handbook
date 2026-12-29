@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.96pt" height="206.47pt" viewBox="0 0 312.96 206.47">
 <!-- figure b2-04-limits from figs/B2/b2-04-limits.py, function limits; fig:pwp-limits -->
-<metadata id="m3-figure">{"name": "b2-04-limits", "source": "figs/B2/b2-04-limits.py", "function": "limits", "labels": ["fig:pwp-limits"], "sha256": "90cb9405c2069ce4ca01bff25e9758dcfa251102b92776ed1e161e01d095c509", "sidecar": "52291a3e18d742359cd891e0a330404cdf73e27e470119aba0b739b224215bfa", "alt": "A graph of efficiency, from 0.3 to 0.8, against the temperature of the steam in degrees Celsius, from 400 to 800. The upper curve, Carnot, rises from about 0.57 to about 0.73. The lower curve, endoreversible, rises from about 0.35 to about 0.48. Three dots between 565 and 593 °C lie between 0.36 and 0.40, just below the lower curve. A square at 620 °C and 0.45 marks ultra-supercritical plants. A short bar from 700 to 760 °C at 0.50, with an arrow up, marks the aim of over 50 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-limits", "source": "figs/B2/b2-04-limits.py", "function": "limits", "labels": ["fig:pwp-limits"], "sha256": "a7931efbecc66073c5eca31623e65cba7d3e578325fecb997f971b82440e51d6", "sidecar": "52291a3e18d742359cd891e0a330404cdf73e27e470119aba0b739b224215bfa", "alt": "A graph of efficiency, from 0.3 to 0.8, against the temperature of the steam in degrees Celsius, from 400 to 800. The upper curve, Carnot, rises from about 0.57 to about 0.73. The lower curve, endoreversible, rises from about 0.35 to about 0.48. Three dots between 565 and 593 °C lie between 0.36 and 0.40, just below the lower curve. A square at 620 °C and 0.45 marks ultra-supercritical plants. A short bar from 700 to 760 °C at 0.50, with an arrow up, marks the aim of over 50 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -292,26 +292,26 @@
 <use xlink:href="#glyph-2-16" x="109.728" y="175.133"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="146.017" y="160.059"/>
-<use xlink:href="#glyph-2-6" x="148.843" y="160.059"/>
-<use xlink:href="#glyph-2-17" x="153.655" y="160.059"/>
-<use xlink:href="#glyph-2-18" x="156.079" y="160.059"/>
-<use xlink:href="#glyph-2-5" x="160.076" y="160.059"/>
+<use xlink:href="#glyph-2-5" x="147.29" y="163.961"/>
+<use xlink:href="#glyph-2-6" x="150.116" y="163.961"/>
+<use xlink:href="#glyph-2-17" x="154.927" y="163.961"/>
+<use xlink:href="#glyph-2-18" x="157.351" y="163.961"/>
+<use xlink:href="#glyph-2-5" x="161.349" y="163.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="165.138" y="160.059"/>
-<use xlink:href="#glyph-2-18" x="169.717" y="160.059"/>
+<use xlink:href="#glyph-2-16" x="166.411" y="163.961"/>
+<use xlink:href="#glyph-2-18" x="170.99" y="163.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="175.951" y="160.059"/>
-<use xlink:href="#glyph-2-19" x="180.798" y="160.059"/>
-<use xlink:href="#glyph-2-20" x="184.885" y="160.059"/>
+<use xlink:href="#glyph-2-3" x="177.223" y="163.961"/>
+<use xlink:href="#glyph-2-19" x="182.071" y="163.961"/>
+<use xlink:href="#glyph-2-20" x="186.158" y="163.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-21" x="194.187" y="160.059"/>
-<use xlink:href="#glyph-2-22" x="198.345" y="160.059"/>
-<use xlink:href="#glyph-2-23" x="202.504" y="160.059"/>
-<use xlink:href="#glyph-2-24" x="206.663" y="160.059"/>
+<use xlink:href="#glyph-2-21" x="195.459" y="163.961"/>
+<use xlink:href="#glyph-2-22" x="199.617" y="163.961"/>
+<use xlink:href="#glyph-2-23" x="203.776" y="163.961"/>
+<use xlink:href="#glyph-2-24" x="207.935" y="163.961"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-14" x="84.438" y="142.566"/>

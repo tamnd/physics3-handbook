@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.23pt" height="183pt" viewBox="0 0 371.23 183">
 <!-- figure b2-04-brayton from figs/B2/b2-04-brayton.py, function brayton_fig; fig:pwp-brayton -->
-<metadata id="m3-figure">{"name": "b2-04-brayton", "source": "figs/B2/b2-04-brayton.py", "function": "brayton_fig", "labels": ["fig:pwp-brayton"], "sha256": "60887b69e9c3442851c9c4fe4cc876eddb9a3cd3218e55ced3b7e94b47203709", "alt": "Two diagrams of the same cycle. (a) Pressure, as a multiple of the pressure at 1, from 0 to 20, against volume, as a multiple of the volume at 1, from 0 to 2.5. Point 1 is at 1 and 1. A steep curve rises from 1 to point 2 at a volume near 0.12 and a pressure of 20. A flat line runs right to point 3 near 0.29. A curve falls from 3 to point 4 at a volume near 2.4 and a pressure of 1, and a flat line returns to 1. (b) Temperature in kelvin, from 0 to 1800, against entropy from 0 to 1 kilojoule per kilogram per kelvin. Point 1 at 288 K and point 2 at 678 K lie on one vertical line at 0. A curve rises from 2 to point 3 at 1644 K near 0.89. A vertical line drops to point 4 near 700 K, and a lower curve runs back to 1. A dark band under the curve from 4 to 1 marks the heat out; a lighter area inside the cycle sits on top of it."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-brayton", "source": "figs/B2/b2-04-brayton.py", "function": "brayton_fig", "labels": ["fig:pwp-brayton"], "sha256": "1e3c7e6b766c0e177b987c3e10b329ce7603d7742058a576aac0fec1fa79db1d", "alt": "Two diagrams of the same cycle. (a) Pressure, as a multiple of the pressure at 1, from 0 to 20, against volume, as a multiple of the volume at 1, from 0 to 2.5. Point 1 is at 1 and 1. A steep curve rises from 1 to point 2 at a volume near 0.12 and a pressure of 20. A flat line runs right to point 3 near 0.29. A curve falls from 3 to point 4 at a volume near 2.4 and a pressure of 1, and a flat line returns to 1. (b) Temperature in kelvin, from 0 to 1800, against entropy from 0 to 1 kilojoule per kilogram per kelvin. Point 1 at 288 K and point 2 at 678 K lie on one vertical line at 0. A curve rises from 2 to point 3 at 1644 K near 0.89. A vertical line drops to point 4 near 700 K, and a lower curve runs back to 1. A dark band under the curve from 4 to 1 marks the heat out; a lighter area inside the cycle sits on top of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -206,7 +206,7 @@
 <use xlink:href="#glyph-1-3" x="68.514" y="139.324"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="13.42" y="24.588"/>
+<use xlink:href="#glyph-1-4" x="18.945" y="23.852"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="32.842" y="24.516"/>
@@ -352,17 +352,19 @@
 <use xlink:href="#glyph-4-2" x="263.54" y="135.413"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="246.443" y="92.843"/>
-<use xlink:href="#glyph-3-8" x="251.293" y="92.843"/>
-<use xlink:href="#glyph-3-9" x="255.293" y="92.843"/>
+<use xlink:href="#glyph-3-7" x="260.303" y="87.921"/>
+<use xlink:href="#glyph-3-8" x="265.153" y="87.921"/>
+<use xlink:href="#glyph-3-9" x="269.153" y="87.921"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-10" x="260.357" y="92.843"/>
+<use xlink:href="#glyph-3-10" x="256.626" y="96.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-11" x="266.979" y="92.843"/>
-<use xlink:href="#glyph-3-12" x="271.488" y="92.843"/>
-<use xlink:href="#glyph-3-3" x="274.817" y="92.843"/>
+<use xlink:href="#glyph-3-11" x="263.247" y="96.549"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-12" x="267.748" y="96.549"/>
+<use xlink:href="#glyph-3-3" x="271.076" y="96.549"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="281.3" y="175.685"/>

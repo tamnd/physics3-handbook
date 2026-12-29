@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.47pt" height="193.11pt" viewBox="0 0 316.47 193.11">
 <!-- figure b2-04-heat-split from figs/B2/b2-04-heat-split.py, function heat_split; fig:pwp-heat-split -->
-<metadata id="m3-figure">{"name": "b2-04-heat-split", "source": "figs/B2/b2-04-heat-split.py", "function": "heat_split", "labels": ["fig:pwp-heat-split"], "sha256": "96fa09628250d362eb6157589ebb14f96ba9b3b33fa2f8ee865c20808fcbb562", "alt": "A graph of the temperature of the water in degrees Celsius, from 0 to 550, against the heat taken in, in kilojoules per kilogram, from 0 to 3200. The curve starts at 46 °C and climbs, bending over, to 311 °C at about 1200. It stays flat at 311 °C until about 2500, then climbs again to 500 °C at about 3200. The areas under the three parts are shaded in three tints and marked warming the liquid, 38 percent, boiling, 42 percent, and superheating, 20 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-heat-split", "source": "figs/B2/b2-04-heat-split.py", "function": "heat_split", "labels": ["fig:pwp-heat-split"], "sha256": "a6b39256d9448c6ee5dad76613389f7dec8ca28c54b2b9507b2fdd1a139cfdb7", "alt": "A graph of the temperature of the water in degrees Celsius, from 0 to 550, against the heat taken in, in kilojoules per kilogram, from 0 to 3200. The curve starts at 46 °C and climbs, bending over, to 311 °C at about 1200. It stays flat at 311 °C until about 2500, then climbs again to 500 °C at about 3200. The areas under the three parts are shaded in three tints and marked warming the liquid, 38 percent, boiling, 42 percent, and superheating, 20 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -267,33 +267,33 @@
 <use xlink:href="#glyph-1-4" x="41.428" y="9.986"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="43.581" y="145.981"/>
-<use xlink:href="#glyph-3-5" x="50.248" y="145.981"/>
-<use xlink:href="#glyph-3-6" x="54.327" y="145.981"/>
-<use xlink:href="#glyph-3-7" x="57.647" y="145.981"/>
-<use xlink:href="#glyph-3-8" x="64.698" y="145.981"/>
-<use xlink:href="#glyph-3-9" x="67.117" y="145.981"/>
-<use xlink:href="#glyph-3-2" x="71.954" y="145.981"/>
+<use xlink:href="#glyph-3-4" x="51.736" y="147.448"/>
+<use xlink:href="#glyph-3-5" x="58.403" y="147.448"/>
+<use xlink:href="#glyph-3-6" x="62.482" y="147.448"/>
+<use xlink:href="#glyph-3-7" x="65.802" y="147.448"/>
+<use xlink:href="#glyph-3-8" x="72.853" y="147.448"/>
+<use xlink:href="#glyph-3-9" x="75.272" y="147.448"/>
+<use xlink:href="#glyph-3-2" x="80.109" y="147.448"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-10" x="42.608" y="159.516"/>
-<use xlink:href="#glyph-3-11" x="45.429" y="159.516"/>
-<use xlink:href="#glyph-3-12" x="50.23" y="159.516"/>
+<use xlink:href="#glyph-3-10" x="50.763" y="160.391"/>
+<use xlink:href="#glyph-3-11" x="53.583" y="160.391"/>
+<use xlink:href="#glyph-3-12" x="58.385" y="160.391"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-13" x="56.451" y="159.516"/>
-<use xlink:href="#glyph-3-8" x="58.808" y="159.516"/>
-<use xlink:href="#glyph-3-14" x="61.226" y="159.516"/>
-<use xlink:href="#glyph-3-15" x="65.716" y="159.516"/>
-<use xlink:href="#glyph-3-8" x="70.455" y="159.516"/>
-<use xlink:href="#glyph-3-16" x="72.874" y="159.516"/>
+<use xlink:href="#glyph-3-13" x="64.606" y="160.391"/>
+<use xlink:href="#glyph-3-8" x="66.962" y="160.391"/>
+<use xlink:href="#glyph-3-14" x="69.381" y="160.391"/>
+<use xlink:href="#glyph-3-15" x="73.87" y="160.391"/>
+<use xlink:href="#glyph-3-8" x="78.61" y="160.391"/>
+<use xlink:href="#glyph-3-16" x="81.028" y="160.391"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-17" x="52.262" y="173.376"/>
-<use xlink:href="#glyph-3-18" x="56.413" y="173.376"/>
+<use xlink:href="#glyph-3-17" x="60.417" y="173.376"/>
+<use xlink:href="#glyph-3-18" x="64.567" y="173.376"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-19" x="62.044" y="173.376"/>
+<use xlink:href="#glyph-3-19" x="70.199" y="173.376"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-20" x="132.473" y="146.208"/>
@@ -339,6 +339,6 @@
 <use xlink:href="#glyph-1-7" x="225.947" y="28.497"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="22.718" y="162.598"/>
+<use xlink:href="#glyph-1-8" x="24.919" y="168.765"/>
 </g>
 </svg>
