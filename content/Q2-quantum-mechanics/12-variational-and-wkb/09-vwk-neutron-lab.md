@@ -63,7 +63,7 @@ The rate behind the slit against its height, without the background. The grey cu
 :::
 
 The straight line of step 5 meets the axis near $\qty{13}{\micro m}$, @fig:vwk-counts-read. Lines between 12 and $\qty{14}{\micro m}$ still look good. So
-$$ X = \qty{13 \pm 1}{\micro m} , $$
+$$ X = (13 \pm 1)\ \unit{\micro m} , $$
 and the first level at $\qty{13.7}{\micro m}$ lies inside the error. For balls the line would have to go through zero.
 
 ::: figure fig:vwk-counts-read {fig=q2-12-counts-read width=1}

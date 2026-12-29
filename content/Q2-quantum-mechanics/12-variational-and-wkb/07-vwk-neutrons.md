@@ -60,7 +60,7 @@ The energy is $mgh_n$. From the state 1 to the state 3 it is
 $$ \Delta E = mg\,(h_3 - h_1) = \qty{0.1025}{peV/\micro m} \times \qty{18.76}{\micro m} = \qty{1.92}{peV} , $$
 and $\Delta E/h$ is $\qty{465}{Hz}$. For the state 4 the same calculation gives $\qty{649}{Hz}$. Exact levels give 463 and $\qty{647}{Hz}$. The measurement has an error of 1 to 2 Hz, so all these numbers fit.
 
-Think about what this means. The step between two levels of a bouncing neutron has a frequency that your ear could hear. It depends on Planck's constant and on the weight at the same time. Few experiments join the two. You can even turn it round and find $g$ from the two frequencies. The group did this and got $\qty{9.87 \pm 0.04}{m/s^2}$. At that place in Grenoble it is $\qty{9.81}{m/s^2}$.
+Think about what this means. The step between two levels of a bouncing neutron has a frequency that your ear could hear. It depends on Planck's constant and on the weight at the same time. Few experiments join the two. You can even turn it round and find $g$ from the two frequencies. The group did this and got $(9.87 \pm 0.04)\ \unit{m/s^2}$. At that place in Grenoble it is $\qty{9.81}{m/s^2}$.
 
 ::: check chk:vwk-neutrons
 1. By which factor does the lowest bounce change on the Moon, where $g$ is about one sixth?

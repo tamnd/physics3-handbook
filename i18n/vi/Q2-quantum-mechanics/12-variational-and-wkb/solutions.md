@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/solutions.md
-source_hash: "89aff1f6"
+source_hash: "5b19ace7"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:vwk-wkb
 1. Động lượng lớn gấp đôi. Vậy bước sóng dài bằng một nửa, và mật độ cao bằng một nửa.
-2. Ở xa các điểm quay lui, bước sóng giữ ở gần $\qty{e-32}{m}$ dọc theo một quãng đường vài xentimét. Vậy ở đó vế trái của @eq:vwk-slow bé tí. Viên bi chuyển động đúng như cơ học cũ nói.
+2. Ở xa các điểm quay lui, bước sóng giữ ở gần $10^{-32}\ \unit{m}$ dọc theo một quãng đường vài xentimét. Vậy ở đó vế trái của @eq:vwk-slow bé tí. Viên bi chuyển động đúng như cơ học cũ nói.
 3. Phép suy ra đã bỏ $A''$, và cùng với nó là mọi sự phản xạ. Một thay đổi chậm gửi trả lại từ mỗi nơi một sóng nhỏ, nhưng những sóng này có đủ mọi pha và triệt tiêu lẫn nhau.
 :::
 
