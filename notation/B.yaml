@@ -623,3 +623,141 @@ symbols:
     concept: heat-rate
     volume: B2/04-heat-engines-and-power-plants
     local: true
+  - latex: 'K_\mathrm{fr}'
+    macro: ""
+    meaning: coefficient of performance of a fridge or an air conditioner, heat taken from the cold side for each unit of work
+    concept: coefficient-of-performance
+    volume: B2/05-heat-pumps-and-buildings
+    local: false
+  - latex: 'K_\mathrm{hp}'
+    macro: ""
+    meaning: coefficient of performance of a heat pump, heat given to the warm side for each unit of work
+    concept: coefficient-of-performance
+    volume: B2/05-heat-pumps-and-buildings
+    local: false
+  - latex: 'T_\mathrm{i}'
+    macro: ""
+    meaning: temperature of the air inside a room, in K or degrees C
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'T_\mathrm{o}'
+    macro: ""
+    meaning: temperature of the outdoor air, in K or degrees C
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: '\phi_{35}'
+    macro: ""
+    meaning: cooling capacity of an air conditioner at 35 degrees C outdoors, in kW
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: cooling load of a room at one outdoor temperature, in kW
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'X'
+    macro: ""
+    meaning: load factor, the share of the capacity that the load needs
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'C_\mathrm{D}'
+    macro: ""
+    meaning: degradation coefficient of a machine that cycles on and off
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: '\mathrm{PLF}'
+    macro: ""
+    meaning: part load factor, the share of the full-load ratio kept when a machine cycles
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'n_j'
+    macro: ""
+    meaning: hours of the season in the temperature bin j
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'L_j'
+    macro: ""
+    meaning: cooling load in the temperature bin j, in kW
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'K_j'
+    macro: ""
+    meaning: ratio of cooling to electric power in the temperature bin j
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: '\mathrm{CSPF}'
+    macro: ""
+    meaning: cooling seasonal performance factor, the heat removed over a season for each unit of electricity
+    concept: seasonal-performance-factor
+    volume: B2/05-heat-pumps-and-buildings
+    local: false
+  - latex: 'U'
+    macro: ""
+    meaning: thermal transmittance of a wall, a roof or a window (U-value), in W m^-2 K^-1
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'R_\mathrm{si}'
+    macro: ""
+    meaning: thermal resistance of the inner surface of a wall, per area, in m^2 K/W
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: false
+  - latex: 'R_\mathrm{se}'
+    macro: ""
+    meaning: thermal resistance of the outer surface of a wall, per area, in m^2 K/W
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: false
+  - latex: '\mathrm{SHGC}'
+    macro: ""
+    meaning: solar heat gain coefficient of a window, the share of the sunlight on it that enters the room as heat
+    concept: ""
+    volume: B2/05-heat-pumps-and-buildings
+    local: false
+  - latex: '\mathrm{SC}'
+    macro: ""
+    meaning: shading coefficient of a window, its solar gain compared with that of clear glass 3 mm thick
+    concept: ""
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: absorptance of a surface for sunlight
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'h_\mathrm{o}'
+    macro: ""
+    meaning: heat transfer coefficient of the outer surface, by convection and radiation, in W m^-2 K^-1
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: '\varepsilon \Delta R'
+    macro: ""
+    meaning: correction of the sol-air temperature for the infrared a roof sends to the cold sky, in W/m^2
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'T_\mathrm{f}'
+    macro: ""
+    meaning: temperature of the outer face of a wall or a roof, in K or degrees C
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true
+  - latex: 'T_\mathrm{sa}'
+    macro: ""
+    meaning: sol-air temperature, the outdoor temperature that would give the same heat flow without sunlight
+    concept: u-value
+    volume: B2/05-heat-pumps-and-buildings
+    local: true

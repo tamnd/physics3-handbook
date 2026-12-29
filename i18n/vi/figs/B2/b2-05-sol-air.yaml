@@ -1,0 +1,10 @@
+# The labels of figs/B2/b2-05-sol-air.py in Vietnamese.
+'$T_\mathrm{sa}\;(\mathrm{°C})$': '$T_\mathrm{sa}\;(\mathrm{°C})$'
+'air, 35\,°C': 'không khí, 35\,°C'
+'white tile, light sheet': 'ngói trắng, tôn sáng màu'
+'white paint': 'sơn trắng'
+'concrete': 'bê tông'
+'dark paint': 'sơn tối màu'
+'black sheet': 'tôn đen'
+? 'A graph of the sol-air temperature, from 30 to 70 °C, against the absorptance of the roof, from 0 to 1. A straight line rises from about 33 °C at 0 to about 69 °C at 1, above a dashed level line for the air at 35 °C. Dots on the line mark white tile and light sheet at 0.26, 42 °C; white paint at 0.40; concrete at 0.65, 56 °C; dark paint at 0.73; and black sheet at 0.86, 64 °C.'
+: 'Đồ thị nhiệt độ không khí-mặt trời, từ 30 đến 70 °C, theo hệ số hấp thụ của mái, từ 0 đến 1. Một đường thẳng tăng từ khoảng 33 °C ở 0 tới khoảng 69 °C ở 1, nằm trên một đường ngang nét đứt của không khí ở 35 °C. Các chấm trên đường đánh dấu ngói trắng và tôn sáng màu ở 0,26, 42 °C; sơn trắng ở 0,40; bê tông ở 0,65, 56 °C; sơn tối màu ở 0,73; và tôn đen ở 0,86, 64 °C.'

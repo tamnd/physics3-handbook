@@ -568,3 +568,19 @@
     vi: năng lượng thải bỏ
   home: B2/01-energy-in-numbers/04-enu-flows
   prerequisites: [national-energy-balance, sankey-diagram, useful-energy]
+- id: seasonal-performance-factor
+  term:
+    en: seasonal performance factor
+    vi: hệ số hiệu quả theo mùa
+  forms:
+    en: [seasonal performance factors]
+  home: B2/05-heat-pumps-and-buildings/02-bld-labels
+  prerequisites: [coefficient-of-performance]
+- id: u-value
+  term:
+    en: U-value
+    vi: hệ số truyền nhiệt U
+  forms:
+    en: [U-values]
+  home: B2/05-heat-pumps-and-buildings/03-bld-walls
+  prerequisites: [thermal-resistance]

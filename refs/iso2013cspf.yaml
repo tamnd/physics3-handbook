@@ -1,0 +1,9 @@
+key: iso2013cspf
+type: standard
+title: "Air-cooled air conditioners and air-to-air heat pumps: Testing and calculating methods for seasonal performance factors, Part 1: Cooling seasonal performance factor"
+publisher: International Organization for Standardization
+year: 2013
+number: ISO 16358-1:2013
+url: "https://cdn.standards.iteh.ai/samples/56467/90c463d2acea405e9eb3ee48f2d34b38/ISO-16358-1-2013.pdf"
+open: false
+note: "The method of the CSPF. Clause 6.3 gives the load line, zero at 20 °C and the full capacity at 35 °C, and Table 3 on page 8 the reference season of 1817 hours in bins from 21 °C to 35 °C. Pages 5 and 6 give the default capacity and power at 29 °C, 1.077 and 0.914 times those at 35 °C, and the default degradation coefficient of 0.25. The address leads to a free sample with these pages. B2 Chapter 5 computes the CSPF of a machine with it."

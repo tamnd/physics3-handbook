@@ -1,0 +1,13 @@
+# The labels of figs/B2/b2-05-opening.py in Vietnamese.
+'room, 27\,°C': 'phòng, 27\,°C'
+'street, 35\,°C': 'đường phố, 35\,°C'
+'indoor unit': 'dàn lạnh'
+'outdoor unit': 'dàn nóng'
+'refrigerant': 'môi chất lạnh'
+'heat from the room,': 'nhiệt lấy từ phòng,'
+'3.52\,kW': '3,52\,kW'
+'electricity, 0.96\,kW': 'điện, 0,96\,kW'
+'heat to the street,': 'nhiệt thải ra,'
+'4.48\,kW': '4,48\,kW'
+? 'A drawing of a room on the left and a street on the right, with a wall between them. On the room side an indoor unit hangs high on the wall; a broad arrow labelled heat from the room, 3.52 kW, runs into it. Two refrigerant pipes go through the wall to an outdoor unit with a fan on the street side. An arrow from below labelled electricity, 0.96 kW, runs into the outdoor unit, and a broader arrow labelled heat to the street, 4.48 kW, leaves it to the right.'
+: 'Hình vẽ một căn phòng bên trái và đường phố bên phải, giữa là một bức tường. Phía phòng, dàn lạnh treo cao trên tường; một mũi tên rộng ghi nhiệt lấy từ phòng, 3,52 kW, đi vào nó. Hai ống môi chất lạnh xuyên qua tường tới dàn nóng có quạt ở phía đường phố. Một mũi tên từ dưới lên ghi điện, 0,96 kW, đi vào dàn nóng, và một mũi tên rộng hơn ghi nhiệt thải ra đường phố, 4,48 kW, rời nó sang phải.'

@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-05-ladder.py in Vietnamese.
+'room, 27\,°C': 'phòng, 27\,°C'
+'dew point, 14.6\,°C': 'điểm sương 14,6\,°C'
+'coil indoors, 10\,°C': 'dàn lạnh, 10\,°C'
+'street, 35\,°C': 'đường phố, 35\,°C'
+'coil outdoors, 45\,°C': 'dàn nóng, 45\,°C'
+'lift 35\,K': 'độ nâng 35\,K'
+? 'A vertical temperature scale from 0 to 50 °C with five levels. On the left: the room at 27 °C, the dew point at 14.6 °C as a dashed line, and the coil indoors at 10 °C. An arrow from the room down to the coil is marked 17 K. On the right: the street at 35 °C and the coil outdoors at 45 °C, with an arrow from the coil down to the street marked 10 K. A thick arrow climbs from the coil indoors to the coil outdoors, marked lift 35 K. A short double arrow on the right marks the 8 K between the room and the street.'
+: 'Một thang nhiệt độ thẳng đứng từ 0 đến 50 °C với năm mức. Bên trái: phòng ở 27 °C, điểm sương ở 14,6 °C là một đường nét đứt, và dàn lạnh ở 10 °C. Một mũi tên từ phòng xuống dàn lạnh ghi 17 K. Bên phải: đường phố ở 35 °C và dàn nóng ở 45 °C, với một mũi tên từ dàn nóng xuống đường phố ghi 10 K. Một mũi tên đậm leo từ dàn lạnh lên dàn nóng, ghi độ nâng 35 K. Một mũi tên hai đầu ngắn bên phải đánh dấu 8 K giữa phòng và đường phố.'

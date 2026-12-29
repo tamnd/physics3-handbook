@@ -1,0 +1,78 @@
+# B2, chapter 5, fig:bld-cop. The coefficient of an air conditioner against the outdoor temperature (sec:bld-cop).
+# The sliders set the room, the street and the two gaps between the air and the refrigerant in the coils. The
+# readout gives the Carnot limit of the room and the street, the limit between the coils, 0.45 of it, and the
+# electricity that moves 3.52 kWh of heat at that coefficient. At the start values, 27 °C, 35 °C, 17 K and 10 K,
+# the limits are 37.5 and 8.09, as in ex:bld-carnot, Section 1 and the still picture figs/B2/b2-05-cop.py.
+inputs:
+  - key: room
+    label:
+      en: "Room, <var>T</var><sub>i</sub> (°C)"
+      vi: "Phòng, <var>T</var><sub>i</sub> (°C)"
+    min: 22
+    max: 29
+    step: 1
+    start: 27
+  - key: street
+    label:
+      en: "Street, <var>T</var><sub>o</sub> (°C)"
+      vi: "Đường phố, <var>T</var><sub>o</sub> (°C)"
+    min: 30
+    max: 46
+    step: 1
+    start: 35
+  - key: gi
+    label:
+      en: "Coil indoors below the room (K)"
+      vi: "Dàn lạnh thấp hơn phòng (K)"
+    min: 5
+    max: 20
+    step: 1
+    start: 17
+  - key: go
+    label:
+      en: "Coil outdoors above the street (K)"
+      vi: "Dàn nóng cao hơn đường phố (K)"
+    min: 5
+    max: 15
+    step: 1
+    start: 10
+readout:
+  - key: carnot
+    label:
+      en: "Carnot limit of room and street"
+      vi: "Giới hạn Carnot giữa phòng và đường phố"
+    unit: ""
+    digits: 1
+  - key: coil
+    label:
+      en: "Limit between the coils"
+      vi: "Giới hạn giữa hai dàn"
+    unit: ""
+    digits: 2
+  - key: real
+    label:
+      en: "A real machine, 0.45 of it"
+      vi: "Máy thật, bằng 0,45 lần"
+    unit: ""
+    digits: 2
+  - key: elec
+    label:
+      en: "Electricity for 3.52 kWh of heat"
+      vi: "Điện năng cho 3,52 kWh nhiệt"
+    unit: "kWh"
+    digits: 2
+say:
+  limits:
+    en: "The room and the street allow {carnot}, but the coils allow only {coil}. A real machine reaches about {real} and needs {elec} kWh of electricity for an hour at full power."
+    vi: "Phòng và đường phố cho phép {carnot}, nhưng hai dàn chỉ cho phép {coil}. Máy thật đạt khoảng {real} và cần {elec} kWh điện cho một giờ chạy hết công suất."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # ex:bld-carnot and Section 1: 37.5 and 8.09, and 0.45 of the coil limit is near the rated 3.67
+  - in: {}
+    out: {carnot: 37.51875, coil: 8.09, real: 3.6405, elec: 0.9669001510781486, say: limits}
+  # the hottest row of tbl:bld-daikin, 46 °C, where the machine gives 2.92
+  - in: {street: 46}
+    out: {carnot: 15.79736842105263, coil: 6.155434782608695, real: 2.7699456521739125}
+  # the larger coils of exr:bld-coil-size, at 14 °C and 41 °C
+  - in: {gi: 13, go: 6}
+    out: {coil: 10.635185185185184, real: 4.785833333333333, elec: 0.7355040919380116}

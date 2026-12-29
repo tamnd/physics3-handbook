@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-05-wall.py in Vietnamese.
+'foam': 'xốp'
+'brick': 'gạch'
+'street': 'đường phố'
+'room': 'phòng'
+'bare wall': 'tường trần'
+'with foam': 'có xốp'
+? 'A graph of temperature, from 26 to 36 °C, against the distance from the inner face of a wall, from -360 to 60 mm. Shaded bands mark the foam, from -300 to -250 mm, and the brick between two thin layers of plaster, from -250 to 0 mm. The line for the bare wall is level at 35 °C in the street, drops a little at the outer face, falls steeply across the brick to 29.2 °C at the inner face and steps down to 27 °C in the room. The dashed line for the wall with foam falls mostly across the foam, to 29 °C, then gently across the brick to 27.6 °C at the inner face.'
+: 'Đồ thị nhiệt độ, từ 26 đến 36 °C, theo khoảng cách tới mặt trong của tường, từ -360 đến 60 mm. Các dải tô màu đánh dấu lớp xốp, từ -300 đến -250 mm, và lớp gạch giữa hai lớp vữa mỏng, từ -250 đến 0 mm. Đường của tường trần nằm ngang ở 35 °C ngoài đường phố, hạ một chút ở mặt ngoài, giảm nhanh qua lớp gạch tới 29,2 °C ở mặt trong rồi hạ xuống 27 °C trong phòng. Đường nét đứt của tường có xốp giảm chủ yếu qua lớp xốp, tới 29 °C, rồi giảm chậm qua lớp gạch tới 27,6 °C ở mặt trong.'

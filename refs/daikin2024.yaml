@@ -1,0 +1,10 @@
+key: daikin2024
+type: report
+authors: [Daikin]
+title: "Engineering data: inverter split unit air conditioner, wall mounted, cooling only and heat pump, FTKF-A and FTXF-A series, R32"
+publisher: Daikin
+year: 2024
+number: ED3WM22S-NA24V1
+url: "https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Daikin/OTERRA_FTXF_FTKF_RXF_RKF/DAIKIN%20OTERRA%20R-32%20FTXF-FTKF%20AXVJU%20SERIES%20-%20ENGINEERING%20DATA.pdf"
+open: true
+note: "The engineering data of a range of split air conditioners for the American market. Page 4 gives the FTKF12A with the outdoor unit RKF12A: a rated capacity of 3.52 kW (1.30 to 4.28 kW) for 960 W, an EER2 of 12.5 Btu/(W h), an SEER2 of 21.0 Btu/(W h), and fans of 29 W indoors and 46 W outdoors. The capacity table on page 19 (drawing 3D148831A) gives the total capacity, the sensible capacity and the power input at each pair of indoor and outdoor temperatures. The year is not printed; the file was made in January 2024. B2 Chapter 5 takes the row for a room at 27 °C dry bulb and 19 °C wet bulb, as data/B2/ac-labels."

@@ -1,0 +1,5 @@
+type,capacity_min_W,capacity_max_W,level_1,level_2,level_3,level_4,level_5
+single package,0,12000,2.8,3,3.2,3.4,3.6
+split,0,4500,3.1,3.4,3.6,4.8,5.2
+split,4500,7000,3,3.2,3.4,4.6,5
+split,7000,12000,2.8,3,3.2,4.4,4.8

@@ -1,0 +1,7 @@
+title: Heat pumps and buildings
+budget: 36
+concepts: [seasonal-performance-factor, u-value]
+figures: [b2-05-opening, b2-05-ladder, b2-05-cop, b2-05-capacity, b2-05-bins, b2-05-stars, b2-05-wall, b2-05-sol-air, b2-05-u-values, b2-05-ex-bins, b2-05-ex-wall]
+sims: []
+data: [ac-labels, hanoi-weather]
+sources: [daikin2024, thao2026, nguyen2026, iso2013cspf, tcvn2021ac, eu2011ac, iso1996, bxd2017, smith2011, thomson1852, mackay2009, andrews2017]

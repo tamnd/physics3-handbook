@@ -1,0 +1,67 @@
+# B2, chapter 5, fig:bld-wall. The temperature through a wall of brick with plaster on each side and foam outside,
+# from the street to a room at 27 °C (sec:bld-walls). The sliders set the brick, the foam and the street. The
+# readout gives the U-value of eq:bld-u, the flux and the temperature of the inner face. At the start values, 220 mm
+# of brick, no foam and 35 °C, U = 2.11, q = 16.9 and the inner face is at 29.2 °C; with 50 mm of foam they are
+# 0.58, 4.6 and 27.6, as in ex:bld-brick-wall and the still picture figs/B2/b2-05-wall.py.
+inputs:
+  - key: brick
+    label:
+      en: "Brick (mm)"
+      vi: "Gạch (mm)"
+    min: 100
+    max: 330
+    step: 5
+    start: 220
+  - key: foam
+    label:
+      en: "Foam outside (mm)"
+      vi: "Xốp bên ngoài (mm)"
+    min: 0
+    max: 120
+    step: 5
+    start: 0
+  - key: tout
+    label:
+      en: "Street, <var>T</var><sub>o</sub> (°C)"
+      vi: "Đường phố, <var>T</var><sub>o</sub> (°C)"
+    min: 28
+    max: 40
+    step: 0.5
+    start: 35
+readout:
+  - key: u
+    label:
+      en: "U-value"
+      vi: "Hệ số truyền nhiệt U"
+    unit: "W/(m² K)"
+    digits: 2
+  - key: q
+    label:
+      en: "Flux"
+      vi: "Mật độ dòng nhiệt"
+    unit: "W/m²"
+    digits: 1
+  - key: tface
+    label:
+      en: "Inner face"
+      vi: "Mặt trong"
+    unit: "°C"
+    digits: 1
+say:
+  brick:
+    en: "The brick has more resistance than the foam, so it takes most of the fall. The inner face is at {tface} °C."
+    vi: "Gạch có nhiệt trở lớn hơn xốp nên chịu phần lớn độ giảm nhiệt độ. Mặt trong ở {tface} °C."
+  foam:
+    en: "The foam has more resistance than the brick, so it takes most of the fall. The inner face is at {tface} °C, close to the room."
+    vi: "Xốp có nhiệt trở lớn hơn gạch nên chịu phần lớn độ giảm nhiệt độ. Mặt trong ở {tface} °C, gần bằng nhiệt độ phòng."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # ex:bld-brick-wall without foam: 2.11, 16.9 and 29.2
+  - in: {}
+    out: {u: 2.110314572180154, q: 16.882516577441233, tface: 29.194727155067355, say: brick}
+  # ex:bld-brick-wall with 50 mm of foam: 0.58, 4.6 and 27.6
+  - in: {foam: 50}
+    out: {u: 0.5800925006122043, q: 4.640740004897634, tface: 27.603296200636695, say: foam}
+  # a thin layer of foam already takes a third of the flux away
+  - in: {foam: 10}
+    out: {u: 1.3814768763547935, q: 11.051815010838348, say: brick}

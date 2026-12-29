@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-05-ex-bins.py in Vietnamese.
+'load': 'tải'
+'capacity': 'công suất lạnh'
+? 'Two small graphs. Left: bars of hours against the outdoor temperature, 600 hours at 25 °C, 400 at 30 °C and 100 at 35 °C. Right: power in kilowatts against the same temperatures. A dashed straight line, the load, rises from zero at 20 °C to 3.52 kW at 35 °C. Three dots joined by a line, the full capacity, lie above it, falling from 3.85 kW at 25 °C to 3.52 kW at 35 °C, where they meet the load.'
+: 'Hai đồ thị nhỏ. Bên trái: các cột số giờ theo nhiệt độ ngoài trời, 600 giờ ở 25 °C, 400 ở 30 °C và 100 ở 35 °C. Bên phải: công suất tính bằng kilôoát theo cùng các nhiệt độ đó. Một đường thẳng nét đứt, tải, tăng từ không ở 20 °C tới 3,52 kW ở 35 °C. Ba chấm nối bằng một đường, công suất lạnh tối đa, nằm trên nó, giảm từ 3,85 kW ở 25 °C xuống 3,52 kW ở 35 °C, nơi chúng gặp tải.'

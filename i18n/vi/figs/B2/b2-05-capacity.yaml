@@ -1,0 +1,7 @@
+# The labels of figs/B2/b2-05-capacity.py in Vietnamese.
+'full capacity': 'công suất lạnh tối đa'
+'electrical power': 'công suất điện'
+'load of the': 'tải của'
+'standard season': 'mùa chuẩn'
+? 'A graph of power in kilowatts, from 0 to 6, against the outdoor temperature, from 10 to 40 °C. The full capacity falls from 5.2 kW at 10 °C to 3.4 kW at 40 °C. The electrical power lies low and rises gently from 0.74 to 1.04 kW. A dashed straight line, the load of the standard season, starts at zero at 20 °C and rises to meet the capacity at 35 °C, marked with a dot.'
+: 'Đồ thị công suất tính bằng kilôoát, từ 0 đến 6, theo nhiệt độ ngoài trời, từ 10 đến 40 °C. Công suất lạnh tối đa giảm từ 5,2 kW ở 10 °C xuống 3,4 kW ở 40 °C. Công suất điện nằm thấp và tăng chậm từ 0,74 lên 1,04 kW. Một đường thẳng nét đứt, tải của mùa chuẩn, bắt đầu từ không ở 20 °C và tăng lên gặp công suất lạnh ở 35 °C, tại một chấm.'

@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-05-cop.py in Vietnamese.
+'Carnot, room and street': 'Carnot, phòng và đường phố'
+'limit of the coils': 'giới hạn của hai dàn'
+'the machine': 'máy thật'
+? 'A graph of the coefficient of performance, from 0 to 30, against the outdoor temperature, from 20 to 48 °C. The Carnot limit of the room and the street enters at the top at 37 °C and falls steeply to about 14 at 48 °C. The limit of the coils falls gently from 14.2 at 20 °C to about 6 at 48 °C. Dots for the real machine lie lower, falling from 5.4 at 20 °C to 3.2 at 40 °C; a hollow dot at 46 °C, 2.9, marks a row at reduced speed.'
+: 'Đồ thị hệ số hiệu năng, từ 0 đến 30, theo nhiệt độ ngoài trời, từ 20 đến 48 °C. Giới hạn Carnot của phòng và đường phố đi vào từ phía trên ở 37 °C và giảm nhanh tới khoảng 14 ở 48 °C. Giới hạn của hai dàn giảm chậm từ 14,2 ở 20 °C tới khoảng 6 ở 48 °C. Các chấm của máy thật nằm thấp hơn, giảm từ 5,4 ở 20 °C xuống 3,2 ở 40 °C; một chấm rỗng ở 46 °C, 2,9, đánh dấu một hàng chạy ở tốc độ giảm.'

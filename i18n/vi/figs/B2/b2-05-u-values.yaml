@@ -1,0 +1,13 @@
+# The labels of figs/B2/b2-05-u-values.py in Vietnamese.
+'solid brick 105': 'gạch đặc 105'
+'solid brick 220': 'gạch đặc 220'
+'hollow brick 220': 'gạch rỗng 220'
+'aerated concrete 200': 'bê tông khí 200'
+'brick 220 + foam 50': 'gạch 220 + xốp 50'
+'one pane, 6': 'kính một lớp, 6'
+'two panes, 4 + 15 + 4': 'kính hộp, 4 + 15 + 4'
+'concrete roof 100': 'mái bê tông 100'
+'roof 100 + foam 50': 'mái 100 + xốp 50'
+'dashed: limits of QCVN 09': 'nét đứt: giới hạn QCVN 09'
+? 'A horizontal bar chart of U-values in W per square metre and kelvin, from 0 to 6, for nine elements. Walls: solid brick 105, 3.01; solid brick 220, 2.11; hollow brick 220, 1.60; aerated concrete 200, 0.66; brick 220 with foam 50, 0.58. Windows: one pane, 5.63; two panes, 2.86. Roofs: concrete 100, 3.44; with foam 50, 0.65. A dashed line at 1.79 crosses the wall bars and one at 1.00 crosses the roof bars.'
+: 'Biểu đồ cột nằm ngang của hệ số truyền nhiệt U, tính bằng W trên mét vuông và kelvin, từ 0 đến 6, cho chín bộ phận. Tường: gạch đặc 105, 3,01; gạch đặc 220, 2,11; gạch rỗng 220, 1,60; bê tông khí 200, 0,66; gạch 220 có xốp 50, 0,58. Cửa sổ: kính một lớp, 5,63; kính hộp, 2,86. Mái: bê tông 100, 3,44; có xốp 50, 0,65. Một đường nét đứt ở 1,79 cắt các cột của tường và một đường ở 1,00 cắt các cột của mái.'
