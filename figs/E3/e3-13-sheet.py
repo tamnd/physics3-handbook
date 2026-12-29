@@ -29,7 +29,7 @@ ZR = np.linspace(0.0, 2.2, 221)
 ALT = ("Two parts. (a) A thin upright sheet of material. A wave comes from the left and goes on through the sheet. "
        "The sheet sends weaker waves both ways, to the left and to the right, drawn thin. (b) A phasor diagram just "
        "beyond the sheet. The incoming field E 0 points along the real axis. The field of the sheet, E s, starts at "
-       "its tip and points straight down, a quarter turn behind, drawn ten times longer than it is. Their sum goes "
+       "its tip and points straight down, a quarter turn behind, drawn at ten times its length. Their sum goes "
        "from the origin to the tip of E s, a little below the real axis, and the small angle between the sum and "
        "E 0 is marked omega chi delta z over 2 c.")
 

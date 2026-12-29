@@ -68,11 +68,11 @@ BOX = (0.0, 0.0, 2.2, 1.45)
 
 ALT = ("Three panels about the glass N-BK7. (a) A triangular glass prism, apex up. A white ray comes from the left, "
        "crosses the glass parallel to the base and leaves the right face as a fan of colours, violet bent the most "
-       "and red the least; the rays of 486 and 656 nanometres are marked, and the fan is drawn five times wider "
-       "than it is. (b) A graph of the index of the glass against the wavelength from 300 to 1000 nanometres: it "
-       "falls from about 1.553 to about 1.507, steeply at the short wavelengths and slowly at the long ones. (c) A "
-       "graph of the share of the light that 10 millimetres of the glass passes, from 300 to 500 nanometres: nearly "
-       "1 above 350 nanometres, falling fast below about 330 nanometres to 0.3 at 300 nanometres.")
+       "and red the least; the rays of 486 and 656 nanometres are marked, and the fan is drawn at "
+       "five times its width. (b) A graph of the index of the glass against the wavelength from 300 to 1000 "
+       "nanometres: it falls from about 1.553 to about 1.507, steeply at the short wavelengths and slowly at the "
+       "long ones. (c) A graph of the share of the light that 10 millimetres of the glass passes, from 300 to 500 "
+       "nanometres: nearly 1 above 350 nanometres, falling fast below about 330 nanometres to 0.3 at 300 nanometres.")
 
 
 @figure("e3-13-opening", size=(W(1.0), 1.75), panels=3, share=False, ratios=(1.15, 1.0, 1.0), alt=ALT)
