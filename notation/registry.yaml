@@ -1189,6 +1189,9 @@ symbols:
       # E2 chapter 5, Operational amplifiers
       - scope: E2/05-operational-amplifiers
         meaning: 'the corner of a closed loop'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the corner of an RC filter; for $1/f$ noise, the frequency where it equals the white noise'
   - latex: 'v_\parallel'
     macro: 'v_\parallel'
     meaning: the part of the velocity along the magnetic field
@@ -11953,6 +11956,9 @@ symbols:
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the spacing of the Zeeman lines in frequency'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the bandwidth of a measurement of noise'
   - latex: 'P_1'
     macro: 'P_1'
     meaning: 'the power of the crown lens of an achromat'
@@ -15031,6 +15037,27 @@ symbols:
     macro: 'C_\mathrm{d}'
     meaning: 'the capacitance of a photodiode'
     concept: phase-margin
+    volume: E2
+  # E2 chapter 7, Noise
+  - latex: 'S_V'
+    macro: 'S_V'
+    meaning: 'the one-sided spectral density of a noise voltage'
+    concept: noise-spectral-density
+    volume: E2
+  - latex: 'S_I'
+    macro: 'S_I'
+    meaning: 'the one-sided spectral density of a noise current'
+    concept: noise-spectral-density
+    volume: E2
+  - latex: 'B_\mathrm{n}'
+    macro: 'B_\mathrm{n}'
+    meaning: 'the noise bandwidth of a filter'
+    concept: noise-bandwidth
+    volume: E2
+  - latex: 'S_\mathrm{w}'
+    macro: 'S_\mathrm{w}'
+    meaning: 'the white part of a spectral density with $1/f$ noise'
+    concept: flicker-noise
     volume: E2
   - latex: 'V_\mathrm{T+}'
     macro: 'V_\mathrm{T+}'

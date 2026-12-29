@@ -1386,6 +1386,48 @@
     vi: mạch dao động cầu Wien
   home: E2/06-feedback-and-stability/03-fbk-oscillators
   prerequisites: [barkhausen-criterion, band-pass-filter]
+- id: noise-spectral-density
+  term:
+    en: noise spectral density
+    vi: mật độ phổ nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [rms-value, frequency-response]
+- id: white-noise
+  term:
+    en: white noise
+    vi: nhiễu trắng
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [noise-spectral-density]
+- id: noise-bandwidth
+  term:
+    en: noise bandwidth
+    vi: băng thông nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [noise-spectral-density, low-pass-filter]
+- id: signal-to-noise-ratio
+  term:
+    en: signal-to-noise ratio
+    vi: tỉ số tín hiệu trên nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [rms-value, decibel-gain]
+- id: johnson-noise
+  term:
+    en: Johnson noise
+    vi: nhiễu Johnson
+  home: E2/07-noise/02-nse-johnson
+  prerequisites: [white-noise, temperature, thevenins-theorem]
+- id: shot-noise
+  term:
+    en: shot noise
+    vi: nhiễu bắn
+  home: E2/07-noise/03-nse-shot
+  prerequisites: [white-noise, elementary-charge, poisson-counting]
+- id: flicker-noise
+  term:
+    en: flicker noise
+    vi: nhiễu nhấp nháy
+  home: E2/07-noise/04-nse-flicker
+  prerequisites: [noise-spectral-density]
 - id: schmitt-trigger
   term:
     en: Schmitt trigger
