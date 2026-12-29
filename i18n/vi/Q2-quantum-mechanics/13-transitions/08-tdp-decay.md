@@ -1,7 +1,7 @@
 ---
 title: Một trạng thái tàn dần
 source: content/Q2-quantum-mechanics/13-transitions/08-tdp-decay.md
-source_hash: "99afd475"
+source_hash: "70075580"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \frac{\mathrm{d}P}{\mathrm{d}t} = -\Gamma P , \qquad P(t) = e^{-\Gamma t} . $
 
 Sau mười lần thời gian sống, trong 100 000 nguyên tử chỉ còn 5. Nhưng mỗi nguyên tử trong số 5 ấy vẫn mới như ngày đầu. Xác suất để nó rơi trong nanogiây tới cũng bằng của một nguyên tử vừa được kích thích một thoáng trước. Nguyên tử không già đi. Người và xe thì có, vì chúng mòn dần. Trong một nguyên tử bị kích thích không có gì để mòn cả.
 
-Thời gian sống $\tau = 1/\Gamma$ là một giá trị trung bình, và không nguyên tử nào phải sống tới đó. Đến lúc ấy, 63 trong 100 nguyên tử đã rơi. Một nửa đã rơi sau $\tau\ln2$, tức chu kì bán rã của @sec:dcy-half-life.
+Thời gian sống $\tau = 1/\Gamma$ là một giá trị trung bình, và không nguyên tử nào phải sống tới đó. Đến lúc ấy, 63 trong 100 nguyên tử đã rơi. Một nửa đã rơi sau $\tau\ln2$, tức chu kì bán rã của @eq:dcy-half-life.
 
 ## Độ rộng đi kèm theo
 

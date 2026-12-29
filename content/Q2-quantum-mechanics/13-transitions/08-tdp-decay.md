@@ -11,7 +11,7 @@ $$ \frac{\mathrm{d}P}{\mathrm{d}t} = -\Gamma P , \qquad P(t) = e^{-\Gamma t} . $
 
 After ten lifetimes only 5 atoms of 100 000 are left. But each of these 5 is as fresh as on the first day. It falls in the next nanosecond with the same probability as an atom that was excited a moment ago. Atoms do not get old. People and cars do, because they wear out. An excited atom has nothing in it that could wear out.
 
-The lifetime $\tau = 1/\Gamma$ is a mean, and no atom has to reach it. By this time 63 of 100 atoms have fallen. Half of them have fallen after $\tau\ln2$, the half-life of @sec:dcy-half-life.
+The lifetime $\tau = 1/\Gamma$ is a mean, and no atom has to reach it. By this time 63 of 100 atoms have fallen. Half of them have fallen after $\tau\ln2$, the half-life of @eq:dcy-half-life.
 
 ## The width comes with it
 
