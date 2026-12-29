@@ -1,0 +1,12 @@
+# Electric dipole moment of the electron, Particle Data Group listing S003EDM (2026), in 1e-28 e cm
+year,first_author,system,value,error,error_apparatus
+1970,Player and Sandars,Xe atom,7000,22000,
+1989,Murthy,Cs atom,-150,550,150
+1990,Abdullah,Tl atom,-27,83,
+1994,Commins,Tl atom,18,12,10
+2002,Regan,Tl atom,6.9,7.4,
+2011,Hudson,YbF molecule,-2.4,5.7,1.5
+2014,Baron,ThO molecule,-0.21,0.37,0.25
+2017,Cairncross,HfF+ molecule,0.09,0.77,0.17
+2018,Andreev,ThO molecule,0.043,0.031,0.026
+2023,Roussy,HfF+ molecule,-0.013,0.020,0.006

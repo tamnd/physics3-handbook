@@ -1,0 +1,22 @@
+# Wu et al. (1957), Phys. Rev. 105, 1413, Fig. 2: rate of the electrons divided by the warm rate, read by eye
+field,time_min,rate
+down,0.9,1.182
+down,2.6,1.135
+down,4.4,1.106
+down,6.0,0.988
+down,7.8,1.012
+down,9.5,1.003
+down,11.2,1.037
+down,13.0,1.004
+down,16.0,0.994
+down,17.7,0.966
+up,0.8,0.816
+up,2.4,0.859
+up,4.0,0.88
+up,5.8,0.97
+up,7.4,1.007
+up,9.1,0.99
+up,11.0,1.02
+up,12.7,1.005
+up,15.7,0.987
+up,17.4,0.993
