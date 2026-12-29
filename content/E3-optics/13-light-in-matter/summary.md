@@ -36,7 +36,8 @@ title: Summary
 | $\omega_\mathrm{p}$ | the plasma frequency, $\sqrt{N_\mathrm{e}e^2/(\varepsilon_0m_\mathrm{e})}$ | @sec:lim-lorentz |
 | $B$ | the strength of a resonance, $\omega_\mathrm{p}^2/\omega_0^2$ | @sec:lim-lorentz |
 | $\lambda_0$ | the vacuum wavelength of a resonance | @sec:lim-lorentz |
-| $\chi'$, $\chi''$ | the real part and minus the imaginary part of $\chi$ | @sec:lim-resonance |
+| $\chi'$ | the real part of $\chi$ | @sec:lim-resonance |
+| $\chi''$ | minus the imaginary part of $\chi$ | @sec:lim-resonance |
 | $\tilde{n}$ | the complex refractive index, $n - \mathrm{i}\kappa$ | @sec:lim-resonance |
 | $\kappa$ | the extinction index | @sec:lim-resonance |
 | $k_0$ | the wave number in vacuum, $2\pi/\lambda$ | @sec:lim-resonance |

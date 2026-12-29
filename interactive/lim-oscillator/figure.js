@@ -92,7 +92,7 @@ phbFigure("lim-oscillator", (function () {
     }
     out.push(tx("num", PX1 - 40, BB + 28, it("ω") + "/" + sym("ω", "0")));
     // the legend of (a)
-    out.push(ln("line", 300, 42, 318, 42, ' style="stroke-width:1.2"'), tx("num", 322, 45.5, it("n")));
+    out.push(ln("path", 300, 42, 318, 42, ' style="stroke-width:1.2"'), tx("num", 322, 45.5, it("n")));
     out.push(ln("alt", 340, 42, 358, 42), tx("num", 362, 45.5, it("κ")));
     // the curves
     var pn = [], pk = [], pr = [];

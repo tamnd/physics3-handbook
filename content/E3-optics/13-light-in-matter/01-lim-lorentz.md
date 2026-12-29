@@ -113,7 +113,7 @@ $$ n - 1 = \frac{\chi}{2} . $$ {#eq:lim-dilute-index}
 For small $\chi$, @eq:lim-index gives $n = \sqrt{1 + \chi} \approx 1 + \chi/2$, the same result. The sheet explains it. Every field in the sheet moves at $c$. The wave from the sheet lags the wave that drives it by a quarter period, and the sum of the two has a phase a little behind that of the driving wave (@fig:lim-sheet (b)). A thick piece of glass is many sheets, each adding a little delay to the wave that reaches it. The wave is slower because its phase is the sum of the old wave and the new ones.
 
 ::: figure fig:lim-sheet {fig=e3-13-sheet width=1}
-Why a sheet delays light. (a) A wave falls on a thin sheet of material. Its field shakes the electrons, and the moving charges send waves both ways, drawn thin. (b) The phasors just beyond the sheet. The incoming field $\tilde{E}_0$ is drawn along the real axis. The field of the sheet $\tilde{E}_\mathrm{s}$ lags it by a quarter turn, and is drawn ten times longer than it is. Their sum lags $\tilde{E}_0$ by the small angle $\omega\chi\Delta z/(2c)$.
+Why a sheet delays light. (a) A wave falls on a thin sheet of material. Its field shakes the electrons, and the moving charges send waves both ways, drawn thin. (b) The phasors just beyond the sheet. The incoming field $\tilde{E}_0$ is drawn along the real axis. The field of the sheet $\tilde{E}_\mathrm{s}$ lags it by a quarter turn, and is drawn at ten times its length. Their sum lags $\tilde{E}_0$ by the small angle $\omega\chi\Delta z/(2c)$.
 :::
 
 Above the resonance the electrons move against the push, and $\chi$ is negative. Then the wave of the sheet leads, and the sum is ahead of the driving wave. So $n < 1$ above the resonance, as in @fig:lim-n-squared.
@@ -139,7 +139,7 @@ At $\lambda = 0.58756\ \mu\mathrm{m}$, $\lambda^2 = 0.345227\ \mu\mathrm{m}^2$, 
 $$ n_\mathrm{d}^2 = 1 + \frac{1.26460 \times 0.345227}{0.345227 - 0.009512} = 2.30043 , $$
 so $n_\mathrm{d} = 1.51672$.
 
-*Check.* SCHOTT gives $n_\mathrm{d} = 1.51680$. The model misses by $8 \times 10^{-5}$, the change of the index over about \qty{3}{nm} of wavelength. SCHOTT gives the wavelengths in air. With the wavelengths in vacuum, $\lambda_0$ changes by less than \qty{0.01}{nm}.
+*Check.* SCHOTT gives $n_\mathrm{d} = 1.51680$. The model misses by $8 \times 10^{-5}$, the change of the index over about \qty{2}{nm} of wavelength. SCHOTT gives the wavelengths in air. With the wavelengths in vacuum, $\lambda_0$ changes by less than \qty{0.04}{nm}.
 :::
 
 The resonance of N-BK7 lies at $\omega_0 = 2\pi c/\lambda_0 = \qty{1.93e16}{rad/s}$, a photon energy $\hbar\omega_0$ of \qty{12.7}{eV}. The strength gives $\omega_\mathrm{p} = \sqrt{B}\,\omega_0 = \qty{2.17e16}{rad/s}$. From @eq:lim-chi, $N_\mathrm{e} = \varepsilon_0m_\mathrm{e}\omega_\mathrm{p}^2/e^2 = \qty{1.48e29}{m^{-3}}$.
@@ -148,7 +148,7 @@ Is that a sensible number of electrons? Treat N-BK7 as silica, $\mathrm{SiO_2}$,
 
 ## How good is one resonance?
 
-Over the visible range the line of @eq:lim-straight fits N-BK7 well. Between \qty{400}{nm} and \qty{700}{nm} it misses the SCHOTT values by less than $4 \times 10^{-4}$ (@fig:lim-one-term). In the infrared it fails. At \qty{1550}{nm}, the wavelength of fibre links, it gives 1.50653, while the measured index is 1.50065. The miss of 0.006 is almost as large as the whole spread from blue to red, $n_\mathrm{F} - n_\mathrm{C} = 0.0081$.
+Over the visible range the line of @eq:lim-straight fits N-BK7 well. Between \qty{400}{nm} and \qty{700}{nm} it misses the SCHOTT values by less than $4 \times 10^{-4}$ (@fig:lim-one-term). In the infrared it fails. At \qty{1550}{nm}, the wavelength of fibre links, it gives 1.50653, while the measured index is 1.50065. The miss of 0.006 is about three quarters of the whole spread from blue to red, $n_\mathrm{F} - n_\mathrm{C} = 0.0081$.
 
 ::: figure fig:lim-one-term {fig=e3-13-one-term width=1}
 One resonance against the glass N-BK7. (a) $1/(n^2 - 1)$ against $1/\lambda^2$, from the SCHOTT formula for \qty{0.3}{\mu m} to \qty{2.5}{\mu m}. The straight line of @eq:lim-straight goes through the F and C lines. At small $1/\lambda^2$, in the infrared, the measured curve rises above the line. (b) The index of the one-resonance model, $n_\mathrm{one}$, minus the SCHOTT index $n$. It stays within $\pm 4 \times 10^{-4}$ in the visible band, and grows to $0.006$ at \qty{1550}{nm}.
@@ -164,7 +164,7 @@ The model fails for four reasons, and each of them points to physics beyond this
 So the model is a good guide, and a poor table of numbers. A later section fits the formula of Sellmeier, a sum of such terms, to measured indices.
 
 ::: example ex:lim-sunlight (How far sunlight moves an electron)
-Sunlight with the irradiance $I = \qty{1000}{W/m^2}$ falls on N-BK7. Find the field amplitude and the swing of an electron at $\omega = \qty{3.20e15}{rad/s}$, yellow light, for the resonance $\omega_0 = \qty{1.93e16}{rad/s}$ of @ex:lim-bk7-resonance.
+Sunlight with the irradiance $I = \qty{1000}{W/m^2}$ falls on N-BK7. Take the whole irradiance at one frequency of yellow light, $\omega = \qty{3.20e15}{rad/s}$. Find the field amplitude and the swing of an electron for the resonance $\omega_0 = \qty{1.93e16}{rad/s}$ of @ex:lim-bk7-resonance.
 
 *Solution.* @eq:lit-irradiance gives the field amplitude of a wave in vacuum,
 $$ E_0 = \sqrt{\frac{2I}{c\varepsilon_0}} = \qty{868}{V/m} . $$

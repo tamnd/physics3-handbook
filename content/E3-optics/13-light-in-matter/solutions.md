@@ -24,13 +24,13 @@ title: Solutions
 1. By @eq:lim-alpha the depth is $\lambda/(4\pi\kappa) = \qty{39.8}{\mu m}$.
 2. From $\omega_0 - \gamma/2$ to $\omega_0 + \gamma/2$, the band in which the absorption is more than half its top.
 3. The index comes from $\chi'$, and $\chi'$ comes from the resonances in the ultraviolet and the infrared. Far from a resonance $\chi''$ falls as $1/\Delta^2$, but $\chi'$ falls only as $1/\Delta$.
-4. $n - 1$ falls by the factor 2, as $1/\Delta$. $\kappa$ falls by the factor 4, as $1/\Delta^2$.
+4. $n - 1$ falls to half, as $1/\Delta$, and $\kappa$ falls to a quarter, as $1/\Delta^2$.
 :::
 
 ## Electrons on springs
 
 ::: answer exr:lim-hydrogen-spring
-(a) $k_\mathrm{s} = \qty{1.56e3}{N/m}$, $\omega_0 = \qty{4.13e16}{rad/s}$, $\lambda_0 = \qty{45.6}{nm}$. (b) $\hbar\omega_0 = \qty{27.2}{eV}$. (c) Lyman $\alpha$ lies at a wavelength 2.67 times longer.
+(a) $k_\mathrm{s} = \qty{1.56e3}{N/m}$, $\omega_0 = \qty{4.13e16}{rad/s}$, $\lambda_0 = \qty{45.6}{nm}$. (b) $\hbar\omega_0 = \qty{27.2}{eV}$. (c) Lyman $\alpha$ lies at a wavelength 2.67 times as long.
 :::
 
 ::: solution exr:lim-hydrogen-spring
@@ -48,7 +48,7 @@ title: Solutions
 ::: solution exr:lim-water-resonance
 (a) In micrometres, $1/(n^2 - 1)$ is $1.243825$ at $1/\lambda^2 = 6.10567$, and $1.293797$ at $1/\lambda^2 = 2.32164$. The slope is $-0.049972/3.78403 = -0.0132059$, in $\mu\mathrm{m}^2$. The line meets the axis at $1/B = 1.293797 + 0.0132059 \times 2.32164 = 1.324456$, so $B = 0.75503$. Then $\lambda_0^2 = 0.0132059 \times 0.75503 = \qty{0.0099708}{\mu m^2}$, and $\lambda_0 = \qty{99.9}{nm}$.
 
-(b) At \qty{0.532}{\mu m}, $\lambda^2 = 0.283024$, and $n^2 = 1 + 0.75503 \times 0.283024/(0.283024 - 0.009971) = 1.78260$, so $n = 1.33514$. The measured value is $1.33538$. The model misses by three times more than for N-BK7. Water has strong resonances in the infrared, near \qty{3}{\mu m}, which the model leaves out.
+(b) At \qty{0.532}{\mu m}, $\lambda^2 = 0.283024$, and $n^2 = 1 + 0.75503 \times 0.283024/(0.283024 - 0.009971) = 1.78260$, so $n = 1.33514$. The measured value is $1.33538$. The model misses by three times as much as for N-BK7. Water has strong resonances in the infrared, near \qty{3}{\mu m}, which the model leaves out.
 
 (c) The model has only electrons. In a slow field the water molecules turn their dipoles to follow it, and that gives the large dielectric constant. At the frequencies of light the molecules cannot turn, so only the electrons count.
 
@@ -92,7 +92,7 @@ title: Solutions
 :::
 
 ::: answer exr:lim-dense-reflect
-(a) $1 + \chi$ is real and negative in the band. (b) $R = 1$. (c) The band runs from $\omega_0$ to $1.166\,\omega_0$. At $1.05\,\omega_0$, $\kappa = 1.585$, and the field falls by $\mathrm{e}$ over $0.100\lambda$.
+(a) $1 + \chi$ is real and negative in the band. (b) $R = 1$. (c) The band runs from $\omega_0$ to $1.166\,\omega_0$. At $1.05\,\omega_0$, $\kappa = 1.585$, and the field falls to $1/\mathrm{e}$ over $0.100\lambda$.
 :::
 
 ::: solution exr:lim-dense-reflect
@@ -100,7 +100,7 @@ title: Solutions
 
 (b) With $\tilde{n} = -\mathrm{i}\kappa$, $R = |(-\mathrm{i}\kappa - 1)/(-\mathrm{i}\kappa + 1)|^2$. The top and the bottom both have the modulus squared $1 + \kappa^2$, so $R = 1$.
 
-(c) The band runs up to $\sqrt{1 + 0.36}\,\omega_0 = 1.166\,\omega_0$. At $1.05\,\omega_0$, $1 + \chi = 1 + 0.36/(1 - 1.1025) = -2.512$, so $\kappa = 1.585$. The field falls by $\mathrm{e}$ over $1/(\kappa k_0) = \lambda/(2\pi\kappa) = 0.100\lambda$. The light hardly enters the material before it turns back.
+(c) The band runs up to $\sqrt{1 + 0.36}\,\omega_0 = 1.166\,\omega_0$. At $1.05\,\omega_0$, $1 + \chi = 1 + 0.36/(1 - 1.1025) = -2.512$, so $\kappa = 1.585$. The field falls to $1/\mathrm{e}$ over $1/(\kappa k_0) = \lambda/(2\pi\kappa) = 0.100\lambda$. The light hardly enters the material before it turns back.
 :::
 
 ::: answer exr:lim-power-chi

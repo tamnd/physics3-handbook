@@ -5,14 +5,14 @@ title: Exercises
 ## Electrons on springs
 
 ::: exercise exr:lim-hydrogen-spring {level=1 kind=computation}
-Put the electron of a hydrogen atom into Thomson's sphere of @est:lim-spring, with the radius of the Bohr orbit, $a = \qty{5.29e-11}{m}$. (a) Find the spring constant $k_\mathrm{s}$, the natural frequency $\omega_0$ and the wavelength $\lambda_0 = 2\pi c/\omega_0$. (b) Find the photon energy $\hbar\omega_0$ in electronvolts. (c) The strongest absorption line of hydrogen gas at room temperature, Lyman $\alpha$, lies at \qty{121.6}{nm} [@kramida2026]. How far off is the model?
+Put the electron of a hydrogen atom into Thomson's sphere of @est:lim-spring, with the radius of the Bohr orbit, $a = \qty{5.29e-11}{m}$. (a) Find the spring constant $k_\mathrm{s}$, the natural frequency $\omega_0$ and the wavelength $\lambda_0 = 2\pi c/\omega_0$. (b) Find the photon energy $\hbar\omega_0$ in electronvolts. (c) The strongest absorption line of hydrogen atoms in their ground state, Lyman $\alpha$, lies at \qty{121.6}{nm} [@kramida2026]. How far off is the model?
 :::
 
 ::: exercise exr:lim-water-resonance {level=2 kind=data}
-Daimon and Masumura measured the index of pure water at \qty{20}{°C} [@daimon2007]. Their fit gives $1.34312$ at \qty{404.7}{nm} and $1.33151$ at \qty{656.3}{nm}. (a) Fit one resonance, @eq:lim-straight, through these two points, and find $B$ and $\lambda_0$. (b) Predict the index at \qty{532}{nm}, and compare it with the measured $1.33538$. (c) The model gives the index at low frequency as $\sqrt{1 + B}$. Compare it with $\sqrt{\kappa} = 8.9$ from the dielectric constant of water (@sec:lit-matter), and explain the difference. (d) Find $N_\mathrm{e}$, and compare it with the number of water molecules per cubic metre. Each molecule has 8 outer electrons.
+Daimon and Masumura measured the index of pure water at \qty{20}{°C} [@daimon2007]. Their fit gives $1.34312$ at \qty{404.7}{nm} and $1.33151$ at \qty{656.3}{nm}. (a) Fit one resonance, @eq:lim-straight, through these two points, and find $B$ and $\lambda_0$. (b) Predict the index at \qty{532}{nm}, and compare it with the measured $1.33538$. (c) The model gives the index at low frequency as $\sqrt{1 + B}$. Compare it with 8.9, the square root of the dielectric constant of water (@sec:lit-matter), and explain the difference. (d) Find $N_\mathrm{e}$, and compare it with the number of water molecules per cubic metre. Each molecule has 8 outer electrons.
 :::
 
-::: exercise exr:lim-air-index {level=2 kind=estimate}
+::: exercise exr:lim-air-index {level=2 kind=estimation}
 Air at \qty{0}{°C} and 1 atm has the index $1.000293$ for yellow light of \qty{589}{nm} (@sec:lit-matter), and holds $2.69 \times 10^{25}$ molecules per cubic metre. Take one resonance at $\lambda_0 = \qty{100}{nm}$. (a) Use @eq:lim-dilute-index and @eq:lim-chi to find $\omega_\mathrm{p}^2$ and $N_\mathrm{e}$. (b) How many electrons per molecule take part? A molecule of nitrogen has 10 outer electrons. (c) Why does $n - 1$ of a gas grow in proportion to its pressure, at a fixed temperature?
 :::
 
@@ -31,7 +31,7 @@ The data of SCHOTT for N-BK7 give the extinction index $\kappa = 2.86 \times 10^
 :::
 
 ::: exercise exr:lim-dense-reflect {level=2 kind=derivation}
-Take the dense material of @sec:lim-dense with no damping. (a) Show that, between $\omega_0$ and $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, the complex index is $\tilde{n} = -\mathrm{i}\kappa$, with $\kappa$ real and positive. (b) Show that the reflectance at normal incidence from air, $R = |(\tilde{n} - 1)/(\tilde{n} + 1)|^2$, is then exactly 1. (c) For $\omega_\mathrm{p} = 0.6\,\omega_0$, find the band, and $\kappa$ at $\omega = 1.05\,\omega_0$. Over what depth, in vacuum wavelengths, does the field fall by the factor $\mathrm{e}$?
+Take the dense material of @sec:lim-dense with no damping. (a) Show that, between $\omega_0$ and $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, the complex index is $\tilde{n} = -\mathrm{i}\kappa$, with $\kappa$ real and positive. (b) Show that the reflectance at normal incidence from air, $R = |(\tilde{n} - 1)/(\tilde{n} + 1)|^2$, is then exactly 1. (c) For $\omega_\mathrm{p} = 0.6\,\omega_0$, find the band, and $\kappa$ at $\omega = 1.05\,\omega_0$. Over what depth, in vacuum wavelengths, does the field fall to $1/\mathrm{e}$?
 :::
 
 ::: exercise exr:lim-power-chi {level=2 kind=derivation}

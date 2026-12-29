@@ -10536,10 +10536,18 @@ symbols:
     macro: '\chi'''
     meaning: 'the in-phase part of $\chi$'
     volume: F4
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the real part of $\chi$'
   - latex: '\chi'''''
     macro: '\chi'''''
     meaning: 'the absorbing part of $\chi$'
     volume: F4
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'minus the imaginary part of $\chi$'
   - latex: '\mathrm{P}\!\int'
     macro: '\mathrm{P}\!\int'
     meaning: 'the principal value of an integral'
@@ -12611,6 +12619,9 @@ symbols:
     meaning: 'the wavenumber in vacuum, 2 pi over the wavelength'
     volume: E3
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the wave number in vacuum, $2\pi/\lambda$'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the mean wave number of a packet'

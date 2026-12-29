@@ -67,8 +67,8 @@ say:
     en: "Here n falls as the frequency rises. This is anomalous dispersion. It lies where the extinction index is near its top, so the material absorbs the light that enters."
     vi: "Ở đây n giảm khi tần số tăng. Đó là tán sắc dị thường. Nó nằm ở nơi chỉ số tắt gần cực đại, nên vật hấp thụ ánh sáng đi vào nó."
   band:
-    en: "Here 1 + χ′ < 0, so κ is larger than n and the wave cannot run through the material. The reflectance rises. Without damping, this band of reflection runs from ω0 to {edgeE} ω0, and there R = 1."
-    vi: "Ở đây 1 + χ′ < 0, nên κ lớn hơn n và sóng không thể truyền qua vật. Hệ số phản xạ tăng lên. Khi không có tắt dần, dải phản xạ này trải từ ω0 đến {edgeV} ω0, và ở đó R = 1."
+    en: "Here 1 + χ′ is negative, so κ is larger than n and the wave cannot run through the material. The reflectance rises. Without damping, this band of reflection runs from ω0 to {edgeE} ω0, and there R = 1."
+    vi: "Ở đây 1 + χ′ âm, nên κ lớn hơn n và sóng không thể truyền qua vật. Hệ số phản xạ tăng lên. Khi không có tắt dần, dải phản xạ này trải từ ω0 đến {edgeV} ω0, và ở đó R = 1."
   above:
     en: "Above the resonance n is below 1 and climbs back toward 1 as the frequency rises. The extinction index is small, so the material is clear again. An index below 1 gives a phase speed above c, but no signal goes faster than light."
     vi: "Trên tần số cộng hưởng, n nhỏ hơn 1 và tăng dần về 1 khi tần số tăng. Chỉ số tắt nhỏ, nên vật lại trong suốt. Chiết suất nhỏ hơn 1 cho tốc độ pha lớn hơn c, nhưng không tín hiệu nào đi nhanh hơn ánh sáng."
