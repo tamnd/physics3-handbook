@@ -1,11 +1,11 @@
 title: Mômen động lượng
 budget: 22
 concepts: [angular-momentum-s15, conservation-of-angular-momentum-s15, keplers-second-law-s15]
-figures: []
+figures: [s15-12-opening, s15-12-point, s15-12-disc, s15-12-skater-curve, s15-12-diver, s15-12-skater, s15-12-arms-work, s15-12-tides, s15-12-lod, s15-12-kepler]
 sims: []
 data: [iers-lod]
-sources: [urone2022, ling2016, rimoldini2005, sokoloff1997, iers-eop20c04, kepler1609]
+sources: [urone2022, ling2016, rimoldini2005, sokoloff1997, iers-eop20c04, kepler1609, stephenson2016, williams2016, williams2024earth]
 source: content/S15-energy-momentum-and-rotation/12-spin-and-angular-momentum/chapter.yaml
-source_hash: "c9e219fd"
+source_hash: "390a3ec7"
 translator: agent
 reviewed_by: ""

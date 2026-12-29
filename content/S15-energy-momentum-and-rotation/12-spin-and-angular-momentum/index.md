@@ -19,7 +19,7 @@ Goal: angular momentum is conserved when no outside torque acts, even when the b
 After this chapter you can:
 
 - find the angular momentum of a body that turns about a fixed axis, and of a small body about an axis;
-- state the conservation of angular momentum with its condition, and use it for a skater, a diver and a swivel chair;
+- state the conservation of angular momentum with its condition, and use it for a skater, a diver and a falling cat;
 - explain why the kinetic energy of a skater grows when the arms are pulled in;
 - use angular momentum to explain the slow lengthening of the day and the second law of Kepler.
 
