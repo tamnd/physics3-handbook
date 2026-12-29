@@ -17,6 +17,13 @@ title: Summary
 - The Brayton cycle. A gas turbine squeezes air by the pressure ratio $r_p$, burns fuel in it at constant pressure and expands the hot gas. The ideal cycle gives $\eta = 1 - r_p^{(1-\gamma)/\gamma}$ (@eq:pwp-brayton), 0.575 for $r_p = 20$ and $\gamma = 1.4$ (@ex:pwp-brayton). A real machine with $r_p = 20.1$ reaches 41 percent.
 - The hot gas. The compressor takes the share $T_2/T_3$ of the work of the turbine, 41 percent for $r_p = 20$ and gas at $\qty{1644}{K}$. With 10 percent lost in each machine, the efficiency falls to 0.453. The net work of each kilogram is largest at $r_p = (T_3/T_1)^{\gamma/(2(\gamma - 1))}$ (@eq:pwp-best-ratio), so a hotter gas allows a higher ratio.
 - The exhaust. A gas turbine of $\qty{329}{MW}$ at 41 percent sends about $\qty{455}{MW}$ out in its exhaust. At $\qty{599}{°C}$, the exhaust is as hot as the steam of a coal plant.
+- The combined cycle. A boiler on the exhaust of a gas turbine raises steam for a steam cycle, which burns no fuel of its own. With the share $r$ of the heat of the exhaust taken in, $\eta = \eta_1 + r\,\eta_2\,(1 - \eta_1)$ (@eq:pwp-combined). One OGT5-4000F gives $\qty{329}{MW}$, and its steam adds $\qty{156}{MW}$, so the pair reaches 0.604 with $r = 0.84$ and $\eta_2 = 0.39$ (@ex:pwp-combined).
+- The pinch. The water boils at one temperature, and the gas must stay hotter than it at each point of the boiler. With one pressure of $\qty{10}{MPa}$ the gas leaves at $\qty{149}{°C}$. A lower pressure takes more heat but makes worse steam (@tbl:pwp-pressures), so real plants boil at three pressures.
+- The limit of the pair. Gas at $\qty{1644}{K}$ and a condenser at $\qty{306}{K}$ allow 0.814. The burner takes in its heat at a mean of $\qty{1091}{K}$, which allows 0.72. The record is Keadby 2 at 64.18 percent. The gas plants of Vietnam made about 0.50 of the heat of their gas into electricity in 2023, a rough figure.
+- The heat rate. The fuel for each kilowatt hour is $\mathrm{HR} = \qty{3600}{kJ/(kW h)}/\eta$ (@eq:pwp-heat-rate), $\qty{9000}{kJ/(kW h)}$ for 0.40. Compare heat rates only on the same heating value, and gross with gross or net with net.
+- The cooling water. A coal plant of $\qty{1.0}{GW}$ at 38.6 percent sends $\qty{1.24}{GW}$ to its condenser. Once through, with water warmed by $\qty{8}{K}$, it needs $\dot m = \dot Q/(c\,\Delta T) = \qty{3.72e4}{kg/s}$ (@eq:pwp-cooling-flow), and a river of $\qty{500}{m^3/s}$ warms by $\qty{0.59}{K}$ (@ex:pwp-cooling). A cooling tower evaporates about $\qty{0.5}{t/s}$ instead, $\qty{1.8}{kg}$ for each kilowatt hour, and does not give it back.
+- Combined heat and power. A turbine that stops at $\qty{0.1}{MPa}$ gives out its heat at $\qty{100}{°C}$, where a town can use it. The ideal cycle then makes 0.330 of its heat into work instead of 0.402. Counted with the work that the heat could still give, it reaches 0.48 against 0.46.
+- Plants hour by hour. The efficiency of each hour is $\eta = 3.6P/H$ with $P$ in MW and $H$ in GJ (@eq:pwp-lab-eta). The fuel lies on a line $H = H_0 + bP$ (@eq:pwp-fuel-line), so the efficiency falls at part load. The coal unit Springerville 1 reaches 0.381 at full load and 0.367 at half load, the combined cycle West Phoenix CC5B 0.467 and 0.410, against the higher heating value (@tbl:pwp-lab-fits). The top output of CC5B falls by $\qty{0.200}{MW}$ for each kelvin of the air.
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |
@@ -35,3 +42,9 @@ title: Summary
 | efficiency of the Brayton cycle | $\eta$ | $1 - r_p^{(1-\gamma)/\gamma}$ | 1 |
 | back work of the Brayton cycle | $w_\mathrm{c}/w_\mathrm{t}$ | $T_2/T_3$ | 1 |
 | best pressure ratio | $r_p$ | $(T_3/T_1)^{\gamma/(2(\gamma-1))}$ | 1 |
+| efficiency of a combined cycle | $\eta$ | $\eta_1 + r\,\eta_2\,(1 - \eta_1)$ | 1 |
+| mean temperature at constant $c_p$ | $\bar T_\mathrm{h}$ | $(T_3 - T_2)/\ln(T_3/T_2)$ | $\mathrm{K}$ |
+| heat rate | $\mathrm{HR}$ | $\qty{3600}{kJ/(kW h)}/\eta$ | $\mathrm{kJ/(kW\,h)}$ |
+| flow of cooling water | $\dot m$ | $\dot Q/(c\,\Delta T)$ | $\mathrm{kg/s}$ |
+| efficiency of one hour | $\eta$ | $3.6\,P/H$, $P$ in MW, $H$ in GJ | 1 |
+| fuel line | $H$ | $H_0 + b\,P$ | $\mathrm{GJ}$ |
