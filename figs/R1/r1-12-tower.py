@@ -54,6 +54,6 @@ def tower(a, b):
     b.label(f(V0, 0.33), "gh/c", pos="above right", gap=2)
     f.curve(lambda v: passing(v, 0.0), -3.5, 3, color="ink", width=style.VECTOR, dash="dashed")
     f.curve(lambda v: passing(v, V0), -3.5, 3, color="accent", width=style.CURVE)
-    b.text(f(-1.4, passing(-1.4, 0.0)), "no gravity", pos="below left", gap=3)
+    b.text(f(2.3, passing(2.3, 0.0)), "no gravity", pos="above left", gap=3)
     b.text(f(1.9, passing(1.9, V0)), "gravity", pos="below right", gap=3, color="accent")
     b.caption = "the rays that pass"
