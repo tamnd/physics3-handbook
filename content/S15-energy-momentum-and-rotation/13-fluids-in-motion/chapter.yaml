@@ -1,7 +1,7 @@
 title: Fluids in motion
 budget: 22
 concepts: [pressure-s15, pascal-s15, pressure-in-a-liquid, buoyant-force-s15, archimedes-principle-s15, continuity-equation-s15, bernoulli-equation-s15]
-figures: []
+figures: [s15-13-opening, s15-13-snow, s15-13-column, s15-13-diver, s15-13-block, s15-13-ship, s15-13-scale, s15-13-pipe, s15-13-tap, s15-13-bars, s15-13-torricelli, s15-13-wing, s15-13-exr-iceberg, s15-13-exr-best-hole]
 sims: []
 data: []
-sources: [urone2022, ling2016, sokoloff1997]
+sources: [urone2022, ling2016, sokoloff1997, heath1897, babinsky2003, oconnor2002, nasa2025pitot]

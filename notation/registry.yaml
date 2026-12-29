@@ -63,6 +63,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the volume flow rate, in m³/s'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the quality factor of a closed loop that rings'
@@ -650,6 +653,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the volume of a body, or the volume under the surface, in m³'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the volume of a box'
@@ -1159,6 +1165,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the diameter of a round cross section, in m'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the distance of two places on the detector'
@@ -1503,6 +1512,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the time of fall of a jet, in s'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the time of the fall'
@@ -1554,6 +1566,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the height of a hole above the floor, in m'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the Hamiltonian, the energy as a function of $q$ and $p$'
@@ -1642,6 +1657,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the mass of a body, in kg'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the number of the lower level of a line'
@@ -3628,6 +3646,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the pressure, in Pa'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the pitch of the screw axis'
@@ -4111,6 +4132,9 @@ symbols:
     meaning: 'the pressure of the air ahead of the shock'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the pressure of the air at the surface, in Pa'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the momentum of an electron of the beam'
@@ -4135,6 +4159,9 @@ symbols:
     meaning: 'the height of the upper mark above the hole'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the depth of the top face of a block under water, in m'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the height to which a ball rises, the height from which it falls, and the height of its first bounce, in metres (m); $h$ is also the rise of the block of a ballistic pendulum'
@@ -4142,6 +4169,10 @@ symbols:
     macro: 'h_2'
     meaning: 'the height of the lower mark above the hole'
     volume: F1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the depth of the bottom face of a block under water, in m'
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 6
   - latex: 'L_\text{m}'
     macro: 'L_\text{m}'
@@ -4558,6 +4589,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the area that a force acts on, or the area of a cross section of a pipe, in m²'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the gain of the forward part of a loop, which may change with the frequency'
@@ -4881,6 +4915,9 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the speed of a stream as it leaves a tap, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the speed of a body at the start, in m/s'
@@ -5691,6 +5728,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the mean speed of a flow, or the speed of a jet, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the speed of the centre of a rolling body, in m/s'
@@ -5866,6 +5906,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the depth below the surface of a liquid, or a height above a chosen level, in m'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the height a rolling body loses, in m'
@@ -6981,6 +7024,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the density of a fluid, in kg/m³'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the distance from the proton in units of $a$'
@@ -7259,6 +7305,9 @@ symbols:
     meaning: 'the weight of a body, the pull of the Earth on it; $F_g = mg$'
     volume: S14
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the weight of a body, in N'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the weight of a body, in N'
@@ -7337,6 +7386,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the distance from a hole at which its jet reaches the floor, in m'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the radius of a wheel, a disc or a can, in m'
@@ -8667,6 +8719,9 @@ symbols:
     meaning: the size of the first peak of the roll rate
     volume: B1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the area of a cross section at the first place of a pipe, in m²'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the radial strength of the jets at 1 au'
@@ -8678,6 +8733,9 @@ symbols:
     meaning: the size of the second peak of the roll rate
     volume: B1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the area of a cross section at the second place of a pipe, in m²'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the transverse strength of the jets at 1 au'
@@ -8854,6 +8912,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'a force at right angles to a surface, in N'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the size of a force, in newtons (N)'
@@ -9359,6 +9420,9 @@ symbols:
     meaning: 'the activity per gram of living carbon'
     volume: Q1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the area of a stream as it leaves a tap, in m²'
       # E2 chapter 5, Operational amplifiers
       - scope: E2/05-operational-amplifiers
         meaning: 'the open-loop gain of an op-amp'
@@ -10244,6 +10308,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the depth of the water in a tank, in m'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the shift from Ptolemy''s longitude to the longitude for J2000'
@@ -11320,6 +11387,9 @@ symbols:
     meaning: 'the speed of light on the side of the incident ray'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the speed of the flow at the first place of a pipe, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
@@ -11328,6 +11398,9 @@ symbols:
     meaning: 'the speed of light on the side of the refracted ray'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the speed of the flow at the second place of a pipe, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
@@ -12259,6 +12332,9 @@ symbols:
     meaning: the pressure of a first point on the saturation curve
     volume: B1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the pressure at the first point of a streamline, in Pa'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the momenta of the two bodies, in kilogram metres per second (kg m/s)'
@@ -12271,6 +12347,9 @@ symbols:
     volume: B1
 
     local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the pressure at the second point of a streamline, in Pa'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the momenta of the two bodies, in kilogram metres per second (kg m/s)'
@@ -14831,6 +14910,27 @@ symbols:
   - latex: 'F_A'
     macro: 'F_A'
     meaning: 'the force of the axle on a wheel, in N'
+    volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 13
+  - latex: 'F_B'
+    macro: 'F_B'
+    meaning: 'the buoyant force, in N'
+    volume: S15
+  - latex: '\rho_\text{body}'
+    macro: '\rho_\text{body}'
+    meaning: 'the density of a body, in kg/m³'
+    volume: S15
+  - latex: '\rho_\text{ice}'
+    macro: '\rho_\text{ice}'
+    meaning: 'the density of ice, in kg/m³'
+    volume: S15
+  - latex: '\rho_\text{sea}'
+    macro: '\rho_\text{sea}'
+    meaning: 'the density of sea water, in kg/m³'
+    volume: S15
+  - latex: 'V_\text{under}'
+    macro: 'V_\text{under}'
+    meaning: 'the volume of a floating body under the surface, in m³'
     volume: S15
   # M3 Analytical Mechanics, chapter 6
   - latex: 'q^0'
