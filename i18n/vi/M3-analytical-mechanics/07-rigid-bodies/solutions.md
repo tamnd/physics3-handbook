@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/07-rigid-bodies/solutions.md
-source_hash: "00000000"
+source_hash: "2f5d1e71"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

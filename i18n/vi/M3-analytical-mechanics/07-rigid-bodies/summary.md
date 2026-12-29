@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/07-rigid-bodies/summary.md
-source_hash: "00000000"
+source_hash: "b4471cac"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

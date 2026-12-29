@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: chiếc điện thoại bị tung"
 source: content/M3-analytical-mechanics/07-rigid-bodies/08-rgd-racket-lab.md
-source_hash: "00000000"
+source_hash: "1df50ea6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Con quay đối xứng tự do
 source: content/M3-analytical-mechanics/07-rigid-bodies/07-rgd-free-top.md
-source_hash: "00000000"
+source_hash: "0afccfcb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

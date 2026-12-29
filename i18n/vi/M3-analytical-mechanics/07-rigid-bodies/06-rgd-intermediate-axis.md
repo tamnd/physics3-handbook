@@ -1,7 +1,7 @@
 ---
 title: Trục giữa
 source: content/M3-analytical-mechanics/07-rigid-bodies/06-rgd-intermediate-axis.md
-source_hash: "00000000"
+source_hash: "8c3f72a1"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
