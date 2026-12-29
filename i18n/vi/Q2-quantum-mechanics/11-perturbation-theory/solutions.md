@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/11-perturbation-theory/solutions.md
-source_hash: "8bd45255"
+source_hash: "62c1adab"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,10 @@ reviewed_by: ""
 (d) Không. Mọi mật độ của cái hộp đều đối xứng qua chính giữa. Ở bậc một, vị trí $x$ và vị trí $L - x$ cho cùng độ dịch ở mọi mức. Do tính đối xứng của cái hộp, điều này đúng ở mọi bậc. Bạn phải phá vỡ sự đối xứng, chẳng hạn bằng một cái sàn dốc.
 :::
 
+::: hint exr:ptb-nucleus
+Ở câu (b), hãy đưa $|\psi(0)|^2$ ra ngoài tích phân, rồi cộng các vỏ có thể tích $4\pi r^2\,\mathrm{d}r$ từ tâm đến $r_\mathrm{p}$. Để có dạng thứ hai, dùng $|\psi(0)|^2 = 1/(\pi n^3a_0^3)$. Ở câu (d), hãy xem độ dịch phụ thuộc vào $E_\mathrm{R}$ và vào $a_0$ như thế nào.
+:::
+
 ::: answer exr:ptb-nucleus
 (c) $\qty{4.6e-9}{eV}$ hay $\qty{1.1}{MHz}$. (d) $\qty{3.7}{meV}$. (e) 10 phần trăm, tức là $\qty{0.36}{meV}$.
 :::
@@ -101,7 +105,7 @@ Nó dương: lực hút yếu hơn lực hút của một điện tích điểm.
 
 (b) Đưa $|\psi(0)|^2$ ra ngoài tích phân. Với các vỏ có thể tích $4\pi r^2\mathrm{d}r$,
 $$ E^{(1)} = \frac{e^2}{\varepsilon_0}\,|\psi(0)|^2\int_0^{r_\mathrm{p}}\left(r - \frac{r^2}{r_\mathrm{p}}\right)\mathrm{d}r = \frac{e^2}{\varepsilon_0}\,|\psi(0)|^2\,\frac{r_\mathrm{p}^2}{6} . $$
-Với $|\psi(0)|^2 = 1/\pi n^3a_0^3$ và $e^2 = 8\pi\varepsilon_0a_0E_\mathrm{R}$, bạn được dạng thứ hai.
+Với $|\psi(0)|^2 = 1/(\pi n^3a_0^3)$ và $e^2 = 8\pi\varepsilon_0a_0E_\mathrm{R}$, bạn được dạng thứ hai.
 
 (c) $\frac43 \times \qty{13.6}{eV} \times (0{,}84 \times 10^{-15}/5{,}29 \times 10^{-11})^2 = \qty{4.6e-9}{eV}$. Chia cho $h$, ta được $\qty{1.1}{MHz}$. Phần dư của trạng thái cơ bản trong bài thực hành là khoảng $\qty{8}{GHz}$, lớn gấp bảy nghìn lần. Độ lớn của proton không phải là lí do.
 
@@ -140,6 +144,10 @@ vì $x_0^2 = \hbar/m\omega$.
 (d) Độ dịch chính xác đúng bằng độ dịch bậc hai. Vậy mọi bậc cao hơn đều bằng không. Ở đây chuỗi kết thúc, và đó là một may mắn hiếm có.
 :::
 
+::: hint exr:ptb-exact-cloud
+Ở câu (a), hãy viết $\chi = f\,\psi_{1\mathrm{s}}$. Khi ấy $\nabla^2(f\psi)$ có ba số hạng, và số hạng có $\nabla^2\psi$ triệt tiêu với thế năng và $E_1$. Dùng $\nabla^2z = 0$ và $\nabla^2(zr) = 4z/r$.
+:::
+
 ::: answer exr:ptb-exact-cloud
 (b) $E^{(2)} = -\frac98e^2\mathcal{E}^2a_0^2/E_\mathrm{R}$. (c) $\qty{7.42e-41}{C.m^2/V}$. (d) Khoảng hai phần ba.
 :::
@@ -156,6 +164,10 @@ Với $\hbar^2/2ma_0^2 = E_\mathrm{R}$, điều này cho $(\hat{H}_0 - E_1)f\psi
 (c) So với $-\frac12\alpha_\mathrm{pol}\mathcal{E}^2$: $\alpha_\mathrm{pol} = \frac94e^2a_0^2/E_\mathrm{R}$. Với $e^2 = 8\pi\varepsilon_0a_0E_\mathrm{R}$, đó là $18\pi\varepsilon_0a_0^3 = 4{,}5 \times 4\pi\varepsilon_0a_0^3$. Giá trị là $4{,}5 \times 1{,}113 \times 10^{-10} \times 1{,}482 \times 10^{-31} = \qty{7.42e-41}{C.m^2/V}$.
 
 (d) Từ @ex:ptb-polarizability, trạng thái 2p cho 2,96, và $2{,}96/4{,}5 = 0{,}66$. Phần còn lại đến từ các trạng thái p cao hơn và từ các trạng thái tự do ở trên giới hạn ion hoá.
+:::
+
+::: hint exr:ptb-attraction
+Bình phương của $\hat{H}'$ có giá trị trung bình là một tổng các tích. Mọi số hạng chéo như $\langle x_1y_1\rangle$ đều bằng không.
 :::
 
 ::: answer exr:ptb-attraction

@@ -284,6 +284,10 @@ Use the steps of @der:idp-pairs. The place of the start is now a direction in th
 (d) The electron in 2s is mostly outside the other one, so it sees a charge close to 1 and not 2. The true function is almost twice as wide. In the narrow one the electron comes too close to the inner electron. This makes both $J$ and $K$ too large.
 :::
 
+::: hint exr:idp-hydrogen-gas
+The whole state of the two protons must change its sign. For each $l$ look first at the space part, and then ask what the spin part must do. For (d) think of what a collision would have to turn.
+:::
+
 ::: answer exr:idp-hydrogen-gas
 (a) The singlet goes with even $l$ and the triplet with odd $l$. (b) 3 to 1 for the triplet. (c) The singlet with $l = 0$. (d) A spin must turn; the tank gets warm from inside. (e) Even $l$ goes with six spin states and odd $l$ with three.
 :::
@@ -293,7 +297,7 @@ Use the steps of @der:idp-pairs. The place of the start is now a direction in th
 
 (b) There are three triplet states and one singlet state. So three molecules of four have an odd $l$.
 
-(c) At $\qty{20}{K}$ the heat $k_\mathrm{B}T$ is $\qty{0.0017}{eV}$. The step of $\qty{0.015}{eV}$ is nine times larger. In the end nearly all molecules are in $l = 0$, and this belongs to the singlet.
+(c) At $\qty{20}{K}$ the heat $k_\mathrm{B}T$ is $\qty{0.0017}{eV}$. The step of $\qty{0.015}{eV}$ is nine times as large. In the end nearly all molecules are in $l = 0$, and this belongs to the singlet.
 
 (d) To come from $l = 1$ to $l = 0$, a molecule must turn the spin of a proton. The spins are small magnets deep inside the molecule, and a collision hardly touches them. So the gas becomes liquid with three quarters of the molecules in the wrong state. They change over in the tank, day by day. Each of them sets free $\qty{0.015}{eV}$. This is more than the $\qty{0.009}{eV}$ that evaporate one molecule, and so the liquid boils away. In practice a magnetic material turns the spins before the gas is made liquid.
 
@@ -397,6 +401,10 @@ $$ \frac{3}{2E_\mathrm{F}^{3/2}}\int_0^{E_\mathrm{F}}E^{3/2}\,\mathrm{d}E = \fra
 (d) The sea explains the size of the number: nearly half of it, without any fitting. The rest comes from the ions, whose filled shells push into each other. They repel for the same reason, the minus sign.
 :::
 
+::: hint exr:idp-dwarf
+$n_\mathrm{e}$ is $N$ divided by the volume of the sphere. The lowest energy is where the slope of $A/R^2 - B/R$ is zero. For (d) go through (a) and (b) again and ask at each step: which mass moves, and which mass weighs?
+:::
+
 ::: answer exr:idp-dwarf
 (c) $\qty{7.2e6}{m}$. (d) $\qty{12}{km}$. (e) $m_\mathrm{e}$ belongs to the motion and $2m_\mathrm{u}$ to the weight.
 :::
@@ -415,5 +423,5 @@ Put $N = M/2m_\mathrm{u}$ into it. The mass stands there with the power $\frac53
 $$ R = \left(\frac{9\pi}{4}\right)^{2/3}\frac{\hbar^2}{G\,m_\mathrm{n}^{8/3}}\,\frac{1}{M^{1/3}} = \qty{12}{km} . $$
 Real neutron stars have about this size. This is partly luck, because the forces between neutrons and the theory of relativity are left out.
 
-(e) $m_\mathrm{e}$ stands in the energy of motion, and $2m_\mathrm{u}$ in the weight per electron. A light particle has a large energy when it is locked up. An electron is 1800 times lighter than a neutron, and so it resists much earlier. In the ratio of the radii there is also the factor $2^{5/3} = 3.2$, because each electron has to carry two nucleons. $1839/3.2$ is nearly 600.
+(e) $m_\mathrm{e}$ stands in the energy of motion, and $2m_\mathrm{u}$ in the weight per electron. A light particle has a large energy when it is locked up. A neutron is 1800 times as heavy as an electron, and so the electron resists much earlier. In the ratio of the radii there is also the factor $2^{5/3} = 3.2$, because each electron has to carry two nucleons. $1839/3.2$ is nearly 600.
 :::
