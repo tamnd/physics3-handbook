@@ -40,7 +40,7 @@ This chapter uses the cross product, the moment of inertia, and the eigenvalues 
 
 ## Predict
 
-::: figure fig:rgd-predict {fig=m3-07-predict width=0.7}
+::: figure fig:rgd-predict {fig=m3-07-predict width=0.78}
 A hardback book held shut by a rubber band. Its three axes through the centre run along the spine, across the cover and through the pages. You give it the same angular momentum about each axis in turn.
 :::
 

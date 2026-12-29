@@ -1,7 +1,7 @@
 ---
 title: Vật rắn
 source: content/M3-analytical-mechanics/07-rigid-bodies/index.md
-source_hash: "acde5565"
+source_hash: "761eb476"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Chương này dùng tích có hướng, mômen quán tính và giá trị riêng
 
 ## Dự đoán
 
-::: figure fig:rgd-predict {fig=m3-07-predict width=0.7}
+::: figure fig:rgd-predict {fig=m3-07-predict width=0.78}
 Một cuốn sách bìa cứng được giữ kín bằng dây chun. Ba trục đi qua tâm của nó chạy dọc gáy sách, ngang qua bìa và xuyên qua các trang. Lần lượt bạn truyền cho nó cùng một mômen động lượng quanh mỗi trục.
 :::
 
