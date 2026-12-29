@@ -30,6 +30,9 @@ type Summary struct {
 	Tuned     map[string]float64 `json:"tuned"`
 	Timid     map[string]float64 `json:"timid"`
 	Bootstrap map[string]float64 `json:"bootstrap"`
+	Jackknife map[string]float64 `json:"jackknife"`
+	Failures  map[string]float64 `json:"failures"`
+	Lab       map[string]float64 `json:"lab"`
 }
 
 type table struct {
@@ -244,6 +247,9 @@ func run(args []string, stderr io.Writer) error {
 		return err
 	}
 
+	if err := part2(*out, head, rng, *nb, x, &sum); err != nil {
+		return err
+	}
 	js, err := json.MarshalIndent(sum, "", "  ")
 	if err != nil {
 		return err
