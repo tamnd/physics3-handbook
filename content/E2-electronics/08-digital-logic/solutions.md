@@ -131,7 +131,7 @@ $$ Y = \overline{A}BC + A\overline{B}\,\overline{C} + A\overline{B}C + AB\overli
 
 (b) $S = 0$, $R = 0$: hold. $S = 1$, $R = 0$: $Q = 1$. $S = 0$, $R = 1$: $Q = 0$. $S = 1$, $R = 1$: both outputs are 0, so they are not opposites, and if both inputs fall together the gates race. That row is not allowed.
 
-(c) A 1 acts and a 0 leaves the latch alone, so the inputs are active when high. That is why they carry no bar.
+(c) A 1 acts and a 0 leaves the latch as it was, so the inputs are active when high. That is why they carry no bar.
 :::
 
 ::: answer exr:dig-button

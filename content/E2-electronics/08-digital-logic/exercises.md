@@ -21,7 +21,7 @@ The inverter of @fig:dig-inverters (a) has a resistor of $\qty{2.2}{kΩ}$ in pla
 :::
 
 ::: exercise exr:dig-nor {level=2 kind=derivation}
-Build a NOT, an OR and an AND gate from NOR gates of two inputs alone. How many NOR gates does each take? Check the AND with a truth table.
+Build a NOT, an OR and an AND gate from NOR gates of two inputs only. How many NOR gates does each take? Check the AND with a truth table.
 :::
 
 ::: exercise exr:dig-simplify {level=2 kind=computation}

@@ -65,7 +65,7 @@ The first law says that "not both" means "at least one is not". In a diagram it 
 A NAND gate can make each of the three basic gates (@fig:dig-nand-all). Join its two inputs, and it is an inverter: $\overline{A \cdot A} = \overline{A}$. A NAND followed by such an inverter is an AND. An inverter on each input of a NAND gives $\overline{\overline{A} \cdot \overline{B}} = A + B$ by @eq:dig-de-morgan, an OR.
 
 ::: figure fig:dig-nand-all {fig=e2-08-nand-all width=1}
-The three basic gates built from NAND gates alone. (a) NOT: a NAND with its inputs joined, one gate. (b) AND: a NAND followed by a NOT, two gates. (c) OR: a NOT on each input of a NAND, three gates, since $\overline{\overline{A}\,\overline{B}} = A + B$.
+The three basic gates built from NAND gates only. (a) NOT: a NAND with its inputs joined, one gate. (b) AND: a NAND followed by a NOT, two gates. (c) OR: a NOT on each input of a NAND, three gates, since $\overline{\overline{A}\,\overline{B}} = A + B$.
 :::
 
 Any truth table can be written with NOT, AND and OR. Take each row whose output is 1, and write the AND of its inputs, each inverted where it is 0 in that row. Then join these products with OR. This is the sum of products. XOR, for instance, is 1 in the rows 01 and 10, so $A \oplus B = \overline{A}B + A\overline{B}$. Since NAND makes NOT, AND and OR, it makes any function at all. NOR can do the same.
