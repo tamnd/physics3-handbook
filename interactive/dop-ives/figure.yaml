@@ -1,0 +1,83 @@
+# R1, chapter 10, fig:dop-ives. The experiment of Ives and Stilwell, eq:dop-mean-shift. A source of H-beta, 486.13 nm
+# in its own frame, moves at beta c; the light seen along the motion and against it arrives at lambda_f and lambda_b,
+# and their mean is shifted from lambda_0 by (G - 1) lambda_0, with the factor of the slow clock written as
+# G = (1 - beta^2)^(-n), as Mandelberg and Witten wrote it. Relativity is n = 1/2; n = 0 is a clock that keeps its
+# rate, which gives no shift of the mean. The reader sets beta from 0 to 0.01 and n from 0 to 1. Below, the first-order
+# shift beta lambda_0, the shift of the mean and the shift by relativity. The start is near plate 172 of
+# ex:dop-hbeta: beta = 0.0038 and n = 1/2, a shift of 3.51 pm against 3.45 pm measured.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the source, <var>β</var> = <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của nguồn, <var>β</var> = <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.01
+    step: 0.0001
+    start: 0.0038
+  - key: n
+    label:
+      en: "Power in the slow clock, <var>n</var>, with 1/2 for relativity"
+      vi: "Số mũ của đồng hồ chậm, <var>n</var>, bằng 1/2 theo thuyết tương đối"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.5
+readout:
+  - key: lamf
+    label:
+      en: "Forward line, <var>λ</var><sub>f</sub>"
+      vi: "Vạch phía trước, <var>λ</var><sub>f</sub>"
+    unit: "nm"
+    digits: 3
+  - key: lamb
+    label:
+      en: "Backward line, <var>λ</var><sub>b</sub>"
+      vi: "Vạch phía sau, <var>λ</var><sub>b</sub>"
+    unit: "nm"
+    digits: 3
+  - key: shift
+    label:
+      en: "Shift of the mean of the two lines"
+      vi: "Độ dịch của trung bình hai vạch"
+    unit: "pm"
+    digits: 2
+  - key: rel
+    label:
+      en: "Shift of the mean by relativity"
+      vi: "Độ dịch của trung bình theo thuyết tương đối"
+    unit: "pm"
+    digits: 2
+say:
+  rel:
+    en: "With the slow clock of relativity, the mean of the two lines lies {shift} pm to the red of 486.13 nm."
+    vi: "Với đồng hồ chậm của thuyết tương đối, trung bình của hai vạch nằm lệch {shift} pm về phía đỏ so với 486,13 nm."
+  less:
+    en: "This clock slows less than relativity says: the mean moves {shift} pm, against {rel} pm."
+    vi: "Đồng hồ này chậm ít hơn mức mà thuyết tương đối cho: trung bình dịch {shift} pm, so với {rel} pm."
+  more:
+    en: "This clock slows more than relativity says: the mean moves {shift} pm, against {rel} pm."
+    vi: "Đồng hồ này chậm nhiều hơn mức mà thuyết tương đối cho: trung bình dịch {shift} pm, so với {rel} pm."
+  keep:
+    en: "A clock that keeps its rate: the two lines move by the same amount, and their mean stays at 486.13 nm."
+    vi: "Một đồng hồ giữ nguyên nhịp: hai vạch dịch đi như nhau, và trung bình của chúng vẫn ở 486,13 nm."
+  none:
+    en: "A source at rest gives one line, at 486.13 nm."
+    vi: "Nguồn đứng yên cho một vạch duy nhất, ở 486,13 nm."
+checks:
+  # the start, near plate 172 of ex:dop-hbeta, computed in Python: 1.847 nm of first-order shift, 3.51 pm for the mean
+  - in: {}
+    out: {lamf: 484.28620255900506, lamb: 487.9808172342194, shift: 3.5098966122242414, rel: 3.5098966122242414, first: 1.847294, say: rel}
+  # a clock that keeps its rate: the two lines move by the same amount, and the mean stays at lambda_0
+  - in: {n: 0}
+    out: {lamf: 484.28270599999996, lamb: 487.97729400000003, shift: 0.0, rel: 3.5098966122242414, say: keep}
+  # n = 1: the shift of the mean doubles
+  - in: {n: 1}
+    out: {lamf: 484.2896991432556, lamb: 487.98434049387663, shift: 7.019818566119489, say: more}
+  # the low end of the speed: one line, no shift
+  - in: {beta: 0}
+    out: {lamf: 486.13, lamb: 486.13, shift: 0.0, rel: 0.0, first: 0.0, say: none}
+  # the high end of the speed: 24.3 pm, and with n = 1 48.6 pm, the largest on the scale of 50 pm
+  - in: {beta: 0.01}
+    out: {lamf: 481.292765239908, lamb: 491.01585140637087, shift: 24.308323139469344, first: 4.8613, say: rel}
+  - in: {beta: 0.01, n: 1}
+    out: {lamf: 481.31683168316823, lamb: 491.040404040404, shift: 48.61786178613832, rel: 24.308323139469344, say: more}
