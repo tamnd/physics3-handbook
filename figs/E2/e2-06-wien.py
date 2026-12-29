@@ -61,12 +61,13 @@ def wien(a, b):
     ph.capacitor(a, (1.65, yt), (1.3, yt), "C", side=-1)
     ph.wire(a, [(1.3, yt), (xp, yt), (xp, p["+"][1]), p["+"]])
     ph.junction(a, (xp, 1.6))
-    ph.wire(a, [(xp, 1.6), (0.3, 1.6)])
-    ph.junction(a, (0.6, 1.6))
-    ph.resistor(a, (0.3, 1.6), (0.3, 0.75), "R", size=0.4, side=-1)
-    ph.capacitor(a, (0.6, 1.6), (0.6, 0.75), "C", side=1, size=0.12, plate=0.16)
-    ph.wire(a, [(0.3, 0.75), (0.6, 0.75)])
-    ground(a, (0.45, 0.75))
+    xr, xc = 0.25, 0.52                        # the resistor and the capacitor side by side, labels outside
+    ph.wire(a, [(xp, 1.6), (xr, 1.6)])
+    ph.junction(a, (xc, 1.6))
+    ph.resistor(a, (xr, 1.6), (xr, 0.75), "R", size=0.4, side=-1)
+    ph.capacitor(a, (xc, 1.6), (xc, 0.75), "C", side=1, size=0.12, plate=0.16)
+    ph.wire(a, [(xr, 0.75), (xc, 0.75)])
+    ground(a, ((xr + xc) / 2, 0.75))
     a.label((xp + 0.05, 1.35), r"\beta_\mathrm{f}v_\mathrm{out}", pos="right", size="footnotesize", color="accent")
     a.caption = "the oscillator"
     # the size and the phase of beta_f
