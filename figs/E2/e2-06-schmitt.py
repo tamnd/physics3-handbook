@@ -44,11 +44,8 @@ def schmitt(a, b):
     a.label((xn - 0.05, 0.62), r"v_+", pos="left", size="footnotesize", color="accent")
     a.caption = "the circuit"
     f = ph.Frame(b, (2.0, 3.0), (0, 5), box=(0, 0, 2.0, 1.6))
-    f.axes(r"v_\mathrm{in}", r"v_\mathrm{out}", "V", "V", xticks=[2.0, T_M, 2.5, T_P, 3.0],
-           xticklabels=["2.0", "", "2.5", "", "3.0"], yticks=[0, 5], yticklabels=["0", "5"], grid=False)
-    for v, name in ((T_M, r"V_\mathrm{T-}"), (T_P, r"V_\mathrm{T+}")):
-        b.path([f(v, 0), f(v, 5)], color="light", width=style.GRID)
-        b.label(f(v, 5), name, pos="above", size="footnotesize", gap=3)
+    f.axes(r"v_\mathrm{in}", r"v_\mathrm{out}", "V", "V", xticks=[2.0, T_M, T_P, 3.0],
+           xticklabels=["2.0", r"V_\mathrm{T-}", r"V_\mathrm{T+}", "3.0"], yticks=[0, 5], yticklabels=["0", "5"], grid=False)
     w = style.CURVE
     b.path([f(2.0, V_OH5), f(T_P, V_OH5)], color="accent", width=w)
     b.path([f(T_M, V_OL5), f(3.0, V_OL5)], color="accent", width=w)

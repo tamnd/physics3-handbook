@@ -39,7 +39,7 @@ def steps(f, outs):
 
 
 def panel(c, outs, lines, names):
-    f = ph.Frame(c, (0, 80), (2.1, 2.9), box=(0, 0.95, 2.2, 2.25))
+    f = ph.Frame(c, (0, 80), (2.1, 2.9), box=(0, 1.15, 2.2, 2.35))
     f.axes("", r"v_\mathrm{in}", "", "V", xticks=[0, 20, 40, 60, 80], xticklabels=["", "", "", "", ""],
            yticks=[2.1, 2.5, 2.9], yticklabels=["2.1", "2.5", "2.9"], grid=False)
     c.path([f(t, v) for t, v in zip(TS, VS)], color="accent", width=style.CTRL)
@@ -53,7 +53,7 @@ def panel(c, outs, lines, names):
     return f, g
 
 
-@figure("e2-06-chatter", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
+@figure("e2-06-chatter", size=(FULL, 2.5), panels=2, share=False, alt=ALT)
 def chatter_fig(a, b):
     f, g = panel(a, OUT0, [V_MID], [r"2.50\ \mathrm{V}"])
     a.text(g(42.5, 2.5), f"{FLIPS0} changes", pos="right", size="footnotesize", gap=6)

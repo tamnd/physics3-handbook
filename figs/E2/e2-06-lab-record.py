@@ -39,13 +39,13 @@ def lab_record(a, b):
     a.path([f(0, 0), f(35, 0)], color="light", width=style.GRID)
     a.path([f(t, y) for t, y in TRACE], color="accent", width=style.CTRL)
     a.caption = "the sound card, 1 µF"
-    g = ph.Frame(b, (1, 3), (0.97, 1.01), box=(0, 0, 2.0, 1.5))
+    g = ph.Frame(b, (1, 3.1), (0.97, 1.01), box=(0, 0, 2.0, 1.5))
     g.axes("", r"f/f_\mathrm{ideal}", "", "", xticks=[], yticks=[0.97, 0.98, 0.99, 1.0, 1.01],
            yticklabels=["0.97", "0.98", "0.99", "1.00", "1.01"], grid=False)
     log_ticks(b, g, 1, 3, 0.97, {1: "10", 2: "100", 3: "1000"})
-    b.label(g(3, 0.97) + (0.25, 0), r"C\ (\mathrm{nF})", pos="right", size="footnotesize", gap=2)
-    b.path([g(1, 1.0), g(3, 1.0)], color="ink", width=style.CURVE)
-    b.path([g(1, K_SW), g(3, K_SW)], color="ink", width=style.CTRL, dash="dashed")
+    b.label(g(3.1, 0.97) + (0.25, 0), r"C\ (\mathrm{nF})", pos="right", size="footnotesize", gap=2)
+    b.path([g(1, 1.0), g(3.1, 1.0)], color="ink", width=style.CURVE)
+    b.path([g(1, K_SW), g(3.1, K_SW)], color="ink", width=style.CTRL, dash="dashed")
     for cap, r in zip(CS, RATIOS):
         g.point(math.log10(cap * 1e9), r, r=2.2, color="accent")
     b.label(g(1.5, 1.0), r"V_\mathrm{d} = 0", pos="above", size="footnotesize", gap=3)

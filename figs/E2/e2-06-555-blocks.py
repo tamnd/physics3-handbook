@@ -31,7 +31,7 @@ ALT = ("A block diagram of the 555 timer chip inside a dashed outline, with its 
        "ground.")
 
 
-@figure("e2-06-555-blocks", size=(FULL, 3.2), alt=ALT)
+@figure("e2-06-555-blocks", size=(FULL, 3.3), alt=ALT)
 def blocks(c):
     c.path([(XL, YB), (XR, YB), (XR, YT), (XL, YT)], color="muted", width=style.CTRL, dash="dashed", closed=True)
     c.text((XR - 0.08, YT - 0.12), "NE555", pos="below left", size="scriptsize", color="muted")
@@ -83,7 +83,8 @@ def blocks(c):
     ph.wire(c, [(XD, YT), (XD, YV)])
     for x in (XD, xq):
         ph.junction(c, (x, YV))
-    ground(c, (XD, YB))
+    ph.wire(c, [(XD, YB), (XD, -0.1)])
+    ground(c, (XD, -0.1))
     # pin 5 to the ground through 10 nF
     y5 = 2.72
     ph.wire(c, [(x5, YT), (x5, y5), (2.15, y5)])
@@ -103,10 +104,10 @@ def blocks(c):
         ph.junction(c, p)
     ph.capacitor(c, (xb, y2), (xb, 0.3), "C", side=1, size=0.12, plate=0.16)
     ground(c, (xb, 0.3))
-    yu = -0.45
+    yu = -0.62
     ph.wire(c, [(xa, y7), (xa, yu), (x7, yu), (x7, YB)])
     # the pin numbers, outside the outline
     for p, n, pos in (((XD, YT), "8", "above left"), ((xq, YT), "4", "above right"), ((x5, YT), "5", "above left"),
-                      ((XL, y6), "6", "above left"), ((XL, y2), "2", "above left"), ((XD, YB - 0.04), "1", "left"),
+                      ((XL, y6), "6", "above left"), ((XL, y2), "2", "above left"), ((XD, YB - 0.05), "1", "left"),
                       ((x7, YB), "7", "below right"), ((XR, yq), "3", "above right")):
         c.label(p, n, pos=pos, size="scriptsize", gap=1.5, color="muted")
