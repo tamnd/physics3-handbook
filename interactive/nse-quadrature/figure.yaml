@@ -1,0 +1,80 @@
+# E2, chapter 7, fig:nse-quadrature. Two noises of rms values a and b over 2 ms, and their sum, from the generator of
+# figs/E2/_e2_07.lcg_gauss, made so that the rms value of the sum is exactly sqrt(a^2 + b^2 + 2 r a b), where r is
+# the share of the second noise that copies the first; and the triangle of the three rms values. The start, 3 and
+# 4 uV with r = 0, is the still figs/E2/e2-07-quadrature.py: 5 uV.
+inputs:
+  - key: a
+    label:
+      en: "First noise, rms value (µV)"
+      vi: "Nhiễu thứ nhất, giá trị hiệu dụng (µV)"
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 3
+  - key: b
+    label:
+      en: "Second noise, rms value (µV)"
+      vi: "Nhiễu thứ hai, giá trị hiệu dụng (µV)"
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 4
+  - key: r
+    label:
+      en: "Share of the second noise that copies the first"
+      vi: "Phần của nhiễu thứ hai chép lại nhiễu thứ nhất"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0
+readout:
+  - key: s
+    label:
+      en: "Sum, rms value"
+      vi: "Tổng, giá trị hiệu dụng"
+    unit: "µV"
+    digits: 2
+  - key: q
+    label:
+      en: "In quadrature, √(<var>a</var>² + <var>b</var>²)"
+      vi: "Cộng bình phương, √(<var>a</var>² + <var>b</var>²)"
+    unit: "µV"
+    digits: 2
+  - key: l
+    label:
+      en: "Added as voltages, <var>a</var> + <var>b</var>"
+      vi: "Cộng như hiệu điện thế, <var>a</var> + <var>b</var>"
+    unit: "µV"
+    digits: 1
+say:
+  indep:
+    en: "The two noises are independent, so they add in quadrature: {s} µV, less than the {l} µV of the two rms values added. The larger noise sets most of the sum."
+    vi: "Hai nhiễu độc lập nên chúng cộng theo bình phương: {s} µV, nhỏ hơn {l} µV khi cộng thẳng hai giá trị hiệu dụng. Nhiễu lớn hơn quyết định phần lớn tổng."
+  part:
+    en: "Part of the second noise copies the first, so the sum, {s} µV, lies between the {q} µV of independent noises and the {l} µV of added voltages."
+    vi: "Một phần của nhiễu thứ hai chép lại nhiễu thứ nhất, nên tổng {s} µV nằm giữa {q} µV của hai nhiễu độc lập và {l} µV khi cộng như hiệu điện thế."
+  copy:
+    en: "The second noise is a copy of the first. They move together and add like ordinary voltages, to {s} µV."
+    vi: "Nhiễu thứ hai là bản sao của nhiễu thứ nhất. Chúng dao động cùng nhau và cộng như các hiệu điện thế thông thường, thành {s} µV."
+checks:
+  # the start, the still: 3 and 4 give 5
+  - in: {}
+    out: {s: 5.0, q: 5.0, l: 7, say: indep}
+  # an exact copy: 3 and 4 give 7
+  - in: {r: 1}
+    out: {s: 7.0, q: 5.0, l: 7, say: copy}
+  # half a copy
+  - in: {r: 0.5}
+    out: {s: 6.082762530298219, q: 5.0, l: 7, say: part}
+  # the text: 10 and 3 give 10.4, the smaller adds 4 %
+  - in: {a: 10, b: 3}
+    out: {s: 10.44030650891055, q: 10.44030650891055, l: 13, say: indep}
+  # two equal independent noises give sqrt 2 times one
+  - in: {a: 10, b: 10}
+    out: {s: 14.142135623730951, q: 14.142135623730951, l: 20, say: indep}
+  # two equal hums from one source give twice one
+  - in: {a: 4, b: 4, r: 1}
+    out: {s: 8.0, q: 5.656854249492381, l: 8, say: copy}
+  # a small noise beside a large one, a quarter copied
+  - in: {a: 0.5, b: 10, r: 0.25}
+    out: {s: 10.136567466356647, q: 10.012492197250394, l: 10.5, say: part}
