@@ -243,3 +243,15 @@
     vi: quang sai tương đối tính
   home: R1/10-light-and-doppler/03-dop-aberration
   prerequisites: [aberration-of-starlight, four-momentum, velocity-addition]
+- id: field-of-a-moving-charge
+  term:
+    en: field of a moving charge
+    vi: trường của điện tích chuyển động
+  home: R1/11-electromagnetism-and-relativity/02-emr-moving-charge
+  prerequisites: [coulombs-law, lorentz-transformation, length-contraction]
+- id: field-transformation
+  term:
+    en: field transformation
+    vi: phép biến đổi trường
+  home: R1/11-electromagnetism-and-relativity/03-emr-transform
+  prerequisites: [electric-field, magnetic-field, lorentz-force, lorentz-transformation]

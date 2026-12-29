@@ -1,0 +1,84 @@
+# R1, chapter 11, fig:emr-densities. A charge moves at u along a wire with a current. The ions of the wire carry
+# the charge lambda on each length in the frame of the wire, and the electrons drift at v against the current with
+# the charge -lambda. In the frame of the charge the ions carry gamma_u lambda and the electrons
+# -gamma_u (1 + u v / c^2) lambda, eq:emr-wire-charge; the sum is -gamma_u u v lambda / c^2. Above, the two rows of
+# the wire in the frame of the charge, with spacings 1/gamma_u and 1/(gamma_u (1 + u v / c^2)) of the spacing in the
+# frame of the wire; below, the three curves of fig:emr-densities against u, with dots at the value of the slider.
+# The force on the charge is F = q u B in the frame of the wire and F' = gamma_u q u B in its own frame, so
+# F'/F = gamma_u. The reader sets u from -0.9c to 0.9c and the drift v from 0 to 0.5c, far more than in a real
+# wire, so that the difference shows. The start is u = 0.6c, v = 0.2c: 1.25, -1.40 and -0.15.
+inputs:
+  - key: u
+    label:
+      en: "Speed of the charge along the current, <var>u</var>/<var>c</var>"
+      vi: "Tốc độ của điện tích theo chiều dòng điện, <var>u</var>/<var>c</var>"
+    min: -0.9
+    max: 0.9
+    step: 0.01
+    start: 0.6
+  - key: v
+    label:
+      en: "Drift speed of the electrons, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ trôi của electron, <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.5
+    step: 0.01
+    start: 0.2
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor of the charge, <var>γ</var><sub><var>u</var></sub>"
+      vi: "Hệ số Lorentz của điện tích, <var>γ</var><sub><var>u</var></sub>"
+    unit: ""
+    digits: 4
+  - key: ions
+    label:
+      en: "Charge of the ions, <var>λ</var>′<sub>+</sub>/<var>λ</var>"
+      vi: "Điện tích của các ion, <var>λ</var>′<sub>+</sub>/<var>λ</var>"
+    unit: ""
+    digits: 3
+  - key: electrons
+    label:
+      en: "Charge of the electrons, <var>λ</var>′<sub>−</sub>/<var>λ</var>"
+      vi: "Điện tích của các electron, <var>λ</var>′<sub>−</sub>/<var>λ</var>"
+    unit: ""
+    digits: 3
+  - key: net
+    label:
+      en: "Net charge, <var>λ</var>′/<var>λ</var>"
+      vi: "Điện tích tổng, <var>λ</var>′/<var>λ</var>"
+    unit: ""
+    digits: 3
+  - key: ratio
+    label:
+      en: "Force in the frame of the charge over force in the frame of the wire, <var>F</var>′/<var>F</var>"
+      vi: "Lực trong hệ của điện tích chia cho lực trong hệ của dây, <var>F</var>′/<var>F</var>"
+    unit: ""
+    digits: 4
+say:
+  neg:
+    en: "In the frame of the charge the wire is negative, with {net} times the charge of the ions on each length: a positive charge is pulled toward it."
+    vi: "Trong hệ của điện tích, dây mang điện âm, bằng {net} lần điện tích của các ion trên mỗi đơn vị dài: một điện tích dương bị kéo về phía dây."
+  pos:
+    en: "In the frame of the charge the wire is positive, with {net} times the charge of the ions on each length: a positive charge is pushed away from it."
+    vi: "Trong hệ của điện tích, dây mang điện dương, bằng {net} lần điện tích của các ion trên mỗi đơn vị dài: một điện tích dương bị đẩy ra xa dây."
+  zero:
+    en: "The wire is neutral in the frame of the charge, and the charge feels no force from it."
+    vi: "Dây trung hòa trong hệ của điện tích, và điện tích không chịu lực nào từ dây."
+checks:
+  # the start, computed in Python: gamma 1.25, ions 1.25, electrons -1.4, net -0.15
+  - in: {}
+    out: {gamma: 1.25, ions: 1.25, electrons: -1.4000000000000001, net: -0.15000000000000013, ratio: 1.25, say: neg}
+  # against the current the wire is positive
+  - in: {u: -0.6}
+    out: {ions: 1.25, electrons: -1.1, net: 0.1499999999999999, say: pos}
+  # a charge at rest, or no current, sees a neutral wire
+  - in: {u: 0}
+    out: {gamma: 1.0, ions: 1.0, electrons: -1.0, net: 0.0, ratio: 1.0, say: zero}
+  - in: {v: 0}
+    out: {ions: 1.25, electrons: -1.25, net: 0.0, say: zero}
+  # the ends of the sliders
+  - in: {u: 0.9, v: 0.5}
+    out: {gamma: 2.294157338705618, ions: 2.294157338705618, electrons: -3.326528141123146, net: -1.0323708024175282, say: neg}
+  - in: {u: -0.9, v: 0.5}
+    out: {electrons: -1.26178653628809, net: 1.032370802417528, say: pos}
