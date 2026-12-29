@@ -16,9 +16,9 @@ Mỗi phần của biên đi vào mạch theo cách riêng của nó. Một nút
 
 ## Phương pháp hồi phục, nhanh hơn
 
-F4 đã giải lưới bằng phương pháp Jacobi, trong đó mỗi nút lấy trung bình các giá trị cũ của các nút lân cận (@sec:pde-grids). Trên một lưới $n$ bước, sai số chậm nhất giảm theo thừa số $\cos(\pi/n)$ sau mỗi lượt quét, nên cần cỡ $n^2$ lượt. Hai thay đổi làm nó nhanh hơn nhiều. Trong phương pháp Gauss-Seidel, mỗi nút dùng giá trị mới của các nút lân cận đã tính trong cùng lượt quét, và số lượt giảm đi một nửa. Trong phương pháp hồi phục quá mức, mỗi nút vượt qua giá trị trung bình, với thừa số $\omega$ nhân với độ thay đổi:
+F4 đã giải lưới bằng phương pháp Jacobi, trong đó mỗi nút lấy trung bình các giá trị cũ của các nút lân cận (@sec:pde-grids). Trên một lưới $n$ bước, sai số chậm nhất được nhân với $\cos(\pi/n)$ sau mỗi lượt quét, nên cần cỡ $n^2$ lượt. Hai thay đổi làm nó nhanh hơn nhiều. Trong phương pháp Gauss-Seidel, mỗi nút dùng giá trị mới của các nút lân cận đã tính trong cùng lượt quét, và số lượt giảm đi một nửa. Trong phương pháp hồi phục quá mức, mỗi nút vượt qua giá trị trung bình, với thừa số $\omega$ nhân với độ thay đổi:
 $$ V_{ij} \leftarrow V_{ij} + \omega\left(\bar{V}_{ij} - V_{ij}\right) , \qquad \omega = \frac{2}{1 + \pi/n} , $$ {#eq:bnd-sor}
-trong đó $\bar{V}_{ij}$ là trung bình của các nút lân cận. Với giá trị $\omega$ này, sai số chậm nhất giảm theo thừa số cỡ $1 - 2\pi/n$ sau mỗi lượt, nên số lượt tăng theo $n$ chứ không theo $n^2$. Với khay có $h = \qty{1}{mm}$, một lưới $361 \times 301$ nút, phương pháp hồi phục quá mức cần 1144 lượt để đưa độ thay đổi lớn nhất xuống dưới $10^{-12}$ hiệu điện thế. Phương pháp Jacobi sẽ cần cỡ 700000 lượt.
+trong đó $\bar{V}_{ij}$ là trung bình của các nút lân cận. Với giá trị $\omega$ này, sai số chậm nhất được nhân với khoảng $1 - 2\pi/n$ sau mỗi lượt, nên số lượt tăng theo $n$ chứ không theo $n^2$. Với khay có $h = \qty{1}{mm}$, một lưới $361 \times 301$ nút, phương pháp hồi phục quá mức cần 1144 lượt để đưa độ thay đổi lớn nhất xuống dưới $10^{-12}$ hiệu điện thế. Phương pháp Jacobi sẽ cần cỡ 700000 lượt.
 
 ## Kết quả
 
