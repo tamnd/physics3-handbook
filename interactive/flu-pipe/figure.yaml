@@ -71,14 +71,14 @@ readout:
 # between. Every number in a say is a value of the model; at half the diameter the model gives A_1/A_2 = 4.
 say:
   same:
-    en: "The pipe keeps its width, so v₂ = v₁ = {v2} m/s, and the water stands at the same height in both tubes: there is no pressure drop. Narrow the pipe: the water there moves faster, and the pressure there falls."
-    vi: "Ống giữ nguyên đường kính, nên v₂ = v₁ = {v2} m/s, và nước dâng cao như nhau ở hai ống: áp suất không giảm. Hãy thu hẹp ống: nước ở phần hẹp chảy nhanh hơn, và áp suất ở đó giảm."
+    en: "The pipe keeps its width, so v₂ = v₁ = {v2} m/s. The water stands at the same height in both tubes: there is no pressure drop. Narrow the pipe: the water there moves faster, and the pressure there falls."
+    vi: "Ống giữ nguyên đường kính, nên v₂ = v₁ = {v2} m/s. Nước dâng cao như nhau ở hai ống: áp suất không giảm. Hãy thu hẹp ống: nước ở phần hẹp chảy nhanh hơn, và áp suất ở đó giảm."
   mid:
-    en: "The narrow part has 1/{fa} of the area of the wide part, so the water there moves {fa} times as fast, at {v2} m/s, and Q stays {QL} L/min. The pressure there is {dp} Pa lower, and its tube stands {col} m lower. A narrower pipe gives faster water and a lower pressure."
-    vi: "Tiết diện của phần hẹp chỉ còn 1/{fa} so với phần rộng, nên nước ở đó chảy nhanh gấp {fa} lần, với tốc độ {v2} m/s, còn lưu lượng Q vẫn là {QL} L/min. Áp suất ở đó thấp hơn {dp} Pa, và nước ở ống phía trên thấp hơn {col} m. Ống càng hẹp, nước chảy càng nhanh và áp suất càng thấp."
+    en: "The narrow part has 1/{fa} of the area of the wide part, so the water there moves {fa} times as fast, at {v2} m/s. Q stays {QL} L/min. The pressure there is {dp} Pa lower, and its tube stands {col} m lower. A narrower pipe gives faster water and a lower pressure."
+    vi: "Tiết diện của phần hẹp chỉ còn 1/{fa} so với phần rộng, nên nước ở đó chảy nhanh gấp {fa} lần, đạt {v2} m/s. Lưu lượng Q vẫn là {QL} L/min. Áp suất ở đó thấp hơn {dp} Pa, và nước ở ống phía trên thấp hơn {col} m. Ống càng hẹp, nước chảy càng nhanh và áp suất càng thấp."
   half:
-    en: "Half the diameter gives a quarter of the area, so the water moves four times as fast, at {v2} m/s, and Q stays {QL} L/min. The pressure in the narrow part is {dp} Pa lower, and the water in its tube stands {col} m lower."
-    vi: "Đường kính còn một nửa thì tiết diện chỉ còn 1/4, nên nước chảy nhanh gấp bốn lần, với tốc độ {v2} m/s, còn lưu lượng Q vẫn là {QL} L/min. Áp suất ở phần hẹp thấp hơn {dp} Pa, và nước ở ống phía trên phần hẹp thấp hơn {col} m."
+    en: "Half the diameter gives a quarter of the area, so the water moves four times as fast, at {v2} m/s. Q stays {QL} L/min. The pressure in the narrow part is {dp} Pa lower, and the water in its tube stands {col} m lower."
+    vi: "Đường kính còn một nửa thì tiết diện chỉ còn 1/4, nên nước chảy nhanh gấp bốn lần, đạt {v2} m/s. Lưu lượng Q vẫn là {QL} L/min. Áp suất ở phần hẹp thấp hơn {dp} Pa, và nước ở ống phía trên phần hẹp thấp hơn {col} m."
 checks:
   # the start, the still and ex:flu-pipe: 3.14 and 0.785 cm^2, 2.00 m/s, 1.57e-4 m^3/s = 9.42 L/min, 1875 Pa, 0.191 m
   - in: {}

@@ -159,6 +159,7 @@ phbFigure("flu-pipe", (function () {
       if (m.col > 5e-4) {
         out.push(ln("ref", X(T1 + TW), Y(H1), X(T2 + 0.45), Y(H1)));
         var xd = X(T2 + 0.35), cm = m.col * 100;
+        out.push(ln("ref", X(T2 + TW), Y(H2), xd + 6, Y(H2)));
         if (Y(H2) - Y(H1) > 14) {
           out.push(arrow("vel", xd, (Y(H1) + Y(H2)) / 2, xd, Y(H1)) + arrow("vel", xd, (Y(H1) + Y(H2)) / 2, xd, Y(H2)));
         } else {

@@ -91,8 +91,8 @@ say:
     en: "Fully under, F_B = {FB} N and the scale reads F_g − F_B = {R} N. Lower it deeper: the reading stays the same, because the volume under the water no longer changes. F_g/F_B = {q} = ρ_body/ρ."
     vi: "Khi vật ngập hoàn toàn, F_B = {FB} N và lực kế chỉ F_g − F_B = {R} N. Hạ vật sâu hơn: số chỉ không đổi, vì thể tích phần chìm trong nước không thay đổi nữa. F_g/F_B = {q} = ρ_body/ρ."
   zero:
-    en: "This body is as dense as water. Fully under, F_B = F_g = {Fg} N, so the scale reads {R} N: the body hangs in the water with no help, at any depth."
-    vi: "Vật này có khối lượng riêng bằng của nước. Khi ngập hoàn toàn, F_B = F_g = {Fg} N, nên lực kế chỉ {R} N: vật lơ lửng trong nước mà không cần đỡ, ở mọi độ sâu."
+    en: "This body is as dense as water. Fully under, F_B = F_g = {Fg} N, so the scale reads {R} N. The body hangs in the water with no help, at any depth."
+    vi: "Vật này có khối lượng riêng bằng của nước. Khi ngập hoàn toàn, F_B = F_g = {Fg} N, nên lực kế chỉ {R} N. Vật lơ lửng trong nước mà không cần đỡ, ở mọi độ sâu."
   float:
     en: "This body is less dense than water, so it floats with only {pu} % of its volume under the water. There F_B = F_g = {Fg} N, the string is slack, and the scale reads {R} N."
     vi: "Vật này có khối lượng riêng nhỏ hơn của nước, nên vật nổi, chỉ {pu} % thể tích ở dưới nước. Khi đó F_B = F_g = {Fg} N, dây chùng, và lực kế chỉ {R} N."
