@@ -58,7 +58,7 @@ The law of the molecule knows only the distances between its particles. So a cha
 The six symmetries of a ring of three equal atoms. The numbers show where each atom has gone. The upper row shows the ring as it was, a turn by $120°$ and a turn by $240°$. The lower row shows the three mirrors. A dashed line is the line of the mirror.
 :::
 
-Now give an electron to the ring, as in @exr:cmt-ring. Its state is a list of three amplitudes $(u, v, w)$, one for each atom. The turn $\hat{R}$ takes the amplitude of atom 1 to the place 2, that of 2 to the place 3 and that of 3 to the place 1. The mirror $\hat{M}_3$ leaves the atom 3 alone and exchanges the other two. As tables they are
+Now give an electron to the ring, as in @exr:cmt-ring. Its state is a list of three amplitudes $(u, v, w)$, one for each atom. The turn $\hat{R}$ takes the amplitude of atom 1 to the place 2. The amplitude of 2 goes to the place 3, and that of 3 goes to the place 1. The mirror $\hat{M}_3$ leaves the atom 3 alone and exchanges the other two. As tables they are
 $$ \hat{R} = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} , \qquad \hat{M}_3 = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} . $$ {#eq:sym-ring-tables}
 
 Do two of the six changes in a row. No experiment notices the first, and none notices the second, so none can notice both. The result must be one of the six again. Try it. First the mirror and then the turn make $(w, v, u)$ of $(u, v, w)$, and this is the mirror that leaves the atom 2 alone. First the turn and then the mirror make $(u, w, v)$, which is the mirror of the atom 1. So the order matters. Each change can also be undone by one of the six. Mathematicians call such a collection a *group*, and they can say a lot about it (math3:A3).
@@ -67,7 +67,7 @@ Do two of the six changes in a row. No experiment notices the first, and none no
 
 Put the electron on atom 1. Its state $(1, 0, 0)$ is not symmetric at all. The turn makes another state of it, $(0, 1, 0)$. Does this break the symmetry of the ring?
 
-It does not. A symmetry does not say that every state looks the same after the change. It says that the changed state is possible too, and that everything it does is a changed copy of what the old one does. If an electron on atom 1 needs a certain time to reach atom 2, an electron on atom 2 needs the same time to reach atom 3. The force of the Sun is the same in all directions, and still no planet runs on an exact circle. Its orbit can lie in any direction, and this is what the symmetry promises.
+It does not. A symmetry does not say that every state looks the same after the change. It says that the changed state is possible too, and that everything it does is a changed copy of what the old one does. Suppose that an electron on atom 1 needs a certain time to reach atom 2. Then an electron on atom 2 needs the same time to reach atom 3. The force of the Sun is the same in all directions, and still no planet runs on an exact circle. Its orbit can lie in any direction, and this is what the symmetry promises.
 
 Some states are left alone by all six changes, for example $(1, 1, 1)/\sqrt3$. Such a state is special. In the ring it is the ground state, as you will see in Section 4.
 

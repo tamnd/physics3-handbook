@@ -5,24 +5,24 @@ title: Notes
 ## History
 
 ::: note {for=history}
-When Eugene Wigner began to use the theory of groups for atoms, many physicists did not like it. They had just learned matrices, and now they were told to learn groups as well. Some of them spoke of the "group pest". Wigner's book came out in German in 1931 [@wigner1931]. Its results have been in every textbook since then, and the word pest is forgotten.
+When Eugene Wigner began to use the theory of groups for atoms, many physicists did not like it. They had learned matrices a short time before, and now they were told to learn groups as well. Some of them spoke of the "group pest". Wigner's book came out in German in 1931 [@wigner1931]. Its results have been in every textbook since then, and the word pest is forgotten.
 :::
 
-Classical mechanics came first. In 1918 Emmy Noether found out how symmetries and conserved quantities belong together [@noether1918]. She was asked for help because energy behaved strangely in Einstein's new theory of gravity. Her answer holds for every theory that can be written with an action, and Chapter 5 shows what an action has to do with quantum mechanics.
+Classical mechanics came first. In 1918 Emmy Noether found out how symmetries and conserved quantities belong together [@noether1918]. She was asked for help because energy behaved strangely in Einstein's new theory of gravity. Her answer holds for every theory that can be written with an action. Chapter 5 shows what an action has to do with quantum mechanics.
 
 Wigner's theorem stands in his book in one short part. His proof left some steps to the reader, and others closed the gaps later. Valentine Bargmann gave a proof in 1964 that needs no special basis and no long lists of cases [@bargmann1964]. The proof on the ball of directions in @sec:sym-wigner is the case of two states only.
 
-That a mirror could fail was a shock. In the summer of 1956 two decays of one and the same particle, as it seemed, had end states with opposite parities. Lee and Yang asked what was really known. They found much evidence for the mirror in atoms and nuclei, and none at all in weak decays [@lee1956]. They proposed several tests. Within half a year the first one was done [@wu1957].
+That a mirror could fail was a shock. In the summer of 1956 two decays of one and the same particle, as it seemed, had end states with opposite parities. Lee and Yang asked what was known for sure. They found much evidence for the mirror in atoms and nuclei, and none at all in weak decays [@lee1956]. They proposed several tests. Within half a year the first one was done [@wu1957].
 
 ## Uses today
 
-Chemists sort the vibrations and the orbitals of a molecule by its symmetries before they calculate anything. The tables for this are printed in every textbook of spectroscopy. A vibration that is even in the inversion does not absorb infrared light, and one that is odd does not scatter light with a change of colour. For a molecule with a centre, the two kinds of spectra have no line in common.
+Chemists sort the vibrations and the orbitals of a molecule by its symmetries before they calculate anything. The tables for this are printed in every textbook of spectroscopy. Take a molecule that the inversion leaves alone. A vibration that is even in the inversion does not absorb infrared light. One that is odd does not scatter light with a change of colour. So the two kinds of spectra have no line in common.
 
 The blocks of @fig:sym-blocks are daily work on large computers. A table for a chain of spins can have billions of rows. Sorted by shifts, turns and mirrors, it falls into blocks that fit into the memory.
 
 The step that never changes the length, from @exr:sym-step-count, is the heart of many programs that follow a wave function in time.
 
-Three hydrogen atoms in a ring are more than a toy. The ion of @fig:sym-ring takes part in most of the chemistry between the stars, because it gives its extra proton to nearly everything that it meets [@geballe1996].
+Three hydrogen atoms in a ring are more than a toy. The ion of @fig:sym-ring starts much of the chemistry in the clouds between the stars [@geballe1996]. It gives its extra proton away easily, and what takes it can go on to react.
 
 ## Other books
 
@@ -36,7 +36,7 @@ Sakurai and Napolitano treat symmetry in a chapter of its own, with parity and w
 - The law of the ring is symmetric, and an electron on atom 1 is not. Can you find a similar case in a game or in a town?
 - Why is it easier to accept a turn by any angle as a symmetry than a mirror?
 - Which symmetry of a football is broken by the printing on it? Does it matter for the flight?
-- "The star is only a change of sign in front of $i$, and nobody can measure $i$." What is right about this, and what is wrong?
+- A friend says: "The star only changes the sign of $i$, and nobody can measure $i$." What is right about this, and what is wrong?
 - If you had found that two levels share an energy, how would you find out whether it is chance?
 - A sorted table is easier to solve than an unsorted one. Where else does sorting save work?
 - Before 1956 the mirror had never failed, so everybody trusted it. Which other rule do you trust for the same reason?

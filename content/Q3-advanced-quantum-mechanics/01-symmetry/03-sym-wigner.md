@@ -16,7 +16,7 @@ This is **Wigner's theorem**. (The trivial system with only one state is left ou
 
 ## Two states: turn the ball or mirror it
 
-For a system with two states you can *see* the proof. Every state of such a system is a point on the ball of directions (@fig:spn-ball), whether the system is a spin, a photon or an ammonia molecule.
+For a system with two states you can *see* the proof. The system may be a spin, a photon or an ammonia molecule. Each of its states is a point on the ball of directions (@fig:spn-ball).
 
 ::: derivation der:sym-wigner-two (The proof on the ball)
 Two states along the directions $\mathbf{n}$ and $\mathbf{m}$ have the probability $\cos^2\frac{\vartheta}{2}$, where $\vartheta$ is the angle between them (@eq:spn-two-directions). If every probability stays, every angle stays.

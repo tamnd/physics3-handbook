@@ -10,7 +10,7 @@ The operator of the inversion is called $\hat{\Pi}$. In Q2 you knew it for one d
 $$ \hat{\Pi}\,\psi(\mathbf{r}) = \psi(-\mathbf{r}) . $$ {#eq:sym-parity}
 Done twice, it does nothing, so $\hat{\Pi}\hat{\Pi} = 1$. Its values can only be $+1$ and $-1$. This is the [[parity]] of a state. For an electron with the angular momentum number $l$ it is $(-1)^l$ (@eq:agm-parity): s and d states are even, p and f states are odd.
 
-Which kind of operator is it? There is no half inversion, so the quick answer of @sec:sym-wigner is of no use. On the wave functions @eq:sym-parity is clearly linear, but we should ask whether nature agrees. Use the relation between place and momentum. The inversion takes a particle at $x$ to $-x$. A particle that runs to the right runs to the left afterwards, so the momentum changes its sign too:
+Which kind of operator is it? There is no half inversion, so the quick answer of @sec:sym-wigner is of no use. On the wave functions @eq:sym-parity is linear, but we should ask whether nature agrees. Use the relation between place and momentum. The inversion takes a particle at $x$ to $-x$. A particle that runs to the right runs to the left afterwards, so the momentum changes its sign too:
 $$ \hat{\Pi}^\dagger\,\hat{x}\,\hat{\Pi} = -\hat{x} , \qquad \hat{\Pi}^\dagger\,\hat{p}\,\hat{\Pi} = -\hat{p} . $$ {#eq:sym-parity-xp}
 Now change both sides of $[\hat{x}, \hat{p}] = i\hbar$. On the left stand two minus signs, and they cancel. So the left side stays. Then the right side must stay as well, and the $i$ must not get a star. The inversion is unitary.
 

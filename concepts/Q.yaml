@@ -1387,3 +1387,35 @@
     vi: phát xạ kích thích
   home: Q2/13-transitions/07-tdp-light
   prerequisites: [photon]
+
+# Q3 Advanced Quantum Mechanics (docs/plan/volumes/Q3.md, section 4)
+- id: symmetry-transformation
+  term:
+    en: symmetry transformation
+    vi: phép biến đổi đối xứng
+  forms:
+    en: [symmetry transformations]
+  home: Q3/01-symmetry/01-sym-what
+  prerequisites: [state-vector, probability-amplitude]
+- id: wigner-theorem
+  term:
+    en: Wigner's theorem
+    vi: định lí Wigner
+  home: Q3/01-symmetry/03-sym-wigner
+  prerequisites: [symmetry-transformation]
+- id: symmetry-generator
+  term:
+    en: symmetry generator
+    vi: phần tử sinh của phép đối xứng
+  forms:
+    en: [symmetry generators]
+  home: Q3/01-symmetry/04-sym-steps
+  prerequisites: [symmetry-transformation, hamiltonian-operator]
+- id: axial-vector
+  term:
+    en: axial vector
+    vi: vectơ trục
+  forms:
+    en: [axial vectors]
+  home: Q3/01-symmetry/05-sym-parity
+  prerequisites: [parity]

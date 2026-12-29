@@ -62,7 +62,7 @@ A shift built from derivatives. The filled bell is the start, and the dashed one
 
 ## The conserved quantity
 
-So far we have used only the first test. Now let the change pass the second test too. By @eq:sym-test-two it does not matter whether you change first or wait first. So $\hat{U}(s)$ commutes with the operator of waiting, for each time $t$. Take a very short time, and you find that it commutes with $\hat{H}$.
+So far we have used only the first test. Now let the change pass the second test too. By @eq:sym-test-two it does not matter whether you change first or wait first. So $\hat{U}(s)$ commutes with the operator of waiting, for each time $t$. Take a tiny time, and you find that it commutes with $\hat{H}$.
 
 ::: derivation der:sym-conserved (Symmetry and conservation are one statement)
 *From the symmetry to the quantity.* $\hat{U}(s)$ commutes with $\hat{H}$ for each $s$. Take a tiny $s$. The 1 in @eq:sym-small commutes with everything, so $\hat{G}$ must commute with $\hat{H}$. By @eq:cmt-rate the mean of $G$ is constant in every state, and by @sec:cmt-conserved so is the probability of each of its values.

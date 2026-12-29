@@ -6,7 +6,7 @@ title: Summary
 - The change must pass two tests. All probabilities $|\langle\phi\vert\psi\rangle|^2$ stay as they are (@eq:sym-test-one). And it does not matter whether you change first or wait first (@eq:sym-test-two).
 - The law has the symmetry, and a single state need not have it. The changed state is possible too, and it behaves as a changed copy.
 - A ring of three equal atoms has six symmetries: three turns and three mirrors (@fig:sym-ring). Their order matters.
-- A table is unitary if each column has the length 1 and different columns are at right angles, with a star on the first one (@eq:sym-unitary).
+- A table is unitary if each column has the length 1 and different columns are at right angles (@eq:sym-unitary). For the angle, put a star on the first of the two columns.
 - Complex conjugation $\hat{K}$ puts a star on each number of a list. It keeps all probabilities, but it is not linear (@eq:sym-antilinear). It depends on the basis. On a wave function $\psi(x)$ it turns the motion round and leaves the place alone.
 - Each antiunitary operator is a star followed by a unitary table, $\hat{A} = \hat{U}\hat{K}$ (@eq:sym-star-table). Two of them in a row are unitary.
 - A device acts with a unitary operator. No device can put a star on an unknown state, and none can reverse every spin (@ex:sym-opposite).

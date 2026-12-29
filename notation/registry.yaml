@@ -3462,6 +3462,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'the size of a step'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the scatter of the points about a fitted curve'
@@ -4821,6 +4824,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'the amplitude for a step to a neighbour'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the coefficient of the sine in the fit of the elongation'
@@ -6758,6 +6764,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'the extra energy of atom 1'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the distance of the levels of a band'
@@ -9861,6 +9870,9 @@ symbols:
     meaning: 'the expected number of intervals in the class $k$'
     volume: Q1
     local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'the energy of the running state $\lvert k\rangle$'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the energy of the final state number $k$'
@@ -11377,6 +11389,52 @@ symbols:
     macro: '\vartheta'
     meaning: 'the angle between two directions'
     volume: Q2
+  # Q3 Advanced Quantum Mechanics, chapter 1
+  - latex: '\lvert\psi''\rangle'
+    macro: '\lvert\psi''\rangle'
+    meaning: 'the state after a change'
+    concept: symmetry-transformation
+    volume: Q3
+  - latex: '\hat{M}_3'
+    macro: '\hat{M}_3'
+    meaning: 'the mirror that leaves atom 3 alone'
+    concept: symmetry-transformation
+    volume: Q3
+  - latex: '\hat{K}'
+    macro: '\hat{K}'
+    meaning: 'complex conjugation in a fixed basis'
+    concept: wigner-theorem
+    volume: Q3
+  - latex: '\hat{U}(s)'
+    macro: '\hat{U}(s)'
+    meaning: 'a family of changes with the size $s$'
+    concept: symmetry-generator
+    volume: Q3
+  - latex: '\hat{T}(b)'
+    macro: '\hat{T}(b)'
+    meaning: 'the shift by the length $b$'
+    concept: symmetry-generator
+    volume: Q3
+  - latex: '\lvert k\rangle'
+    macro: '\lvert k\rangle'
+    meaning: 'a running state of the ring'
+    concept: symmetry-generator
+    volume: Q3
+  - latex: '\hat{\Pi}'
+    macro: '\hat{\Pi}'
+    meaning: 'the parity operator'
+    concept: parity
+    volume: Q3
+  - latex: '\pi_a'
+    macro: '\pi_a'
+    meaning: 'the sign of a state in the inversion'
+    concept: parity
+    volume: Q3
+  - latex: '\pi_O'
+    macro: '\pi_O'
+    meaning: 'the sign of a quantity in the inversion'
+    concept: parity
+    volume: Q3
   # Q2 Quantum Mechanics, chapter 13
   - latex: '\Omega_\mathrm{eff}'
     macro: '\Omega_\mathrm{eff}'
@@ -11538,6 +11596,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'a value of the generator'
       # R1 chapter 12, Towards gravity
       - scope: R1/12-towards-gravity
         meaning: 'the proper acceleration of the rocket, or the acceleration of free fall at the ground'
@@ -15486,6 +15547,10 @@ symbols:
     meaning: 'the operator of the quantity $A$'
     concept: observable
     volume: Q2
+    local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'an antiunitary operator'
   - latex: '\langle A\rangle'
     macro: '\langle A\rangle'
     meaning: 'the mean value of the quantity $A$'
@@ -15512,6 +15577,10 @@ symbols:
     meaning: 'a unitary operator, the table of a change of basis'
     concept: observable
     volume: Q2
+    local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'a unitary operator'
   - latex: '\hat{U}^\dagger'
     macro: '\hat{U}^\dagger'
     meaning: 'the operator that undoes a unitary operator'
@@ -15586,6 +15655,10 @@ symbols:
     meaning: 'the matrix of a quarter turn'
     concept: commutator-of-operators
     volume: Q2
+    local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'the turn of the ring by $120°$'
   - latex: '\hat{C}'
     macro: '\hat{C}'
     meaning: 'the quantity that asks in which sense the light turns'
@@ -15596,6 +15669,10 @@ symbols:
     meaning: 'the Hermitian operator in the commutator of two observables'
     concept: commutator-of-operators
     volume: Q2
+    local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'the generator of a family of changes'
   - latex: '\hat{D}'
     macro: '\hat{D}'
     meaning: 'the operator that moves a state by a distance'

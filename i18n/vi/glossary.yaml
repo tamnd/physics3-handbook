@@ -7756,3 +7756,23 @@ entries:
     home: F7
     source: translation of the English term
     note: the time between two greatest elongations of a moon on the same side of its planet
+  - en: "symmetry transformation"
+    vi: phép biến đổi đối xứng
+    home: Q3
+    source: university textbooks
+    note: 'a change of all states that no experiment inside the changed system can notice'
+  - en: "Wigner's theorem"
+    vi: định lí Wigner
+    home: Q3
+    source: translation of the English term
+    note: 'a change of states that keeps all probabilities is unitary or antiunitary'
+  - en: "symmetry generator"
+    vi: phần tử sinh của phép đối xứng
+    home: Q3
+    source: university textbooks
+    note: 'the Hermitian operator in the smallest step of a family of changes; short phần tử sinh. The words toán tử sinh are kept for the creation operator'
+  - en: "axial vector"
+    vi: vectơ trục
+    home: Q3
+    source: university textbooks
+    note: 'a vector that keeps its sign when all of space is inverted; F4 says giả vectơ'
