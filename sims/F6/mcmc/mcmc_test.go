@@ -10,12 +10,14 @@ import (
 )
 
 const extract = "../../../data/F6/des-sn5yr/extract/hd.csv"
+const extractDir = "../../../data/F6/des-sn5yr/extract/"
 
 // On a normal target with the correlation 0.9, the Metropolis algorithm and the ensemble agree with the
 // means 0, the variances 1 and the covariance 0.9 within four Monte Carlo errors, by batch means.
 func TestGauss(t *testing.T) {
 	dir := t.TempDir()
-	if err := run([]string{"-out", dir, "-data", extract, "-steps", "20000"}, os.Stderr); err != nil {
+	if err := run([]string{"-out", dir, "-data", extract, "-nodes", extractDir + "nodes.csv",
+		"-nodescov", extractDir + "nodes-cov.csv", "-steps", "20000"}, os.Stderr); err != nil {
 		t.Fatal(err)
 	}
 	var s Summary
@@ -36,13 +38,22 @@ func TestGauss(t *testing.T) {
 		}
 	}
 	for _, name := range []string{"poisson.csv", "poisson-trace.csv", "traces.csv", "sn-points.csv", "burnin.csv",
-		"accept.csv", "dims.csv", "bins.csv", "jerk-points.csv", "jerk-mh.csv", "jerk-path.csv"} {
+		"accept.csv", "dims.csv", "bins.csv", "jerk-points.csv", "jerk-mh.csv", "jerk-path.csv",
+		"hmc-eps.csv", "hmc-path.csv", "ring-profile.csv", "ring-traces.csv", "lab-points.csv"} {
 		if _, err := os.Stat(filepath.Join(dir, name)); err != nil {
 			t.Error(err)
 		}
 	}
 	if s.Supernovae != 955 {
 		t.Errorf("%d supernovae, want 955", s.Supernovae)
+	}
+	// HMC, the damped sine and the lab give the numbers of examples/F6/mcmc, from the same seeds
+	for name, c := range map[string][3]float64{"hmc rate": {s.HMC["rate_0.3"], 0.9649, 1e-4}, "lab om": {s.Lab["om"], 0.3529, 1e-4},
+		"lab H0": {s.Lab["H0"], 71.633, 1e-3}, "lab rhat om": {s.Lab["rhat_om"], 1, 0.01}, "diag om": {s.Lab["diag_om"], 0.3635, 1e-4},
+		"ring f from 3.5": {s.Ring["start_3.5_f"], 3.4713, 1e-4}, "ring rhat f": {s.Ring["rhat_f"], 33.05, 0.01}} {
+		if math.Abs(c[0]-c[1]) > c[2] {
+			t.Errorf("%s = %g, want %g", name, c[0], c[1])
+		}
 	}
 }
 

@@ -1,7 +1,7 @@
 ---
 title: Monte Carlo chuỗi Markov
 source: content/F6-data-analysis-for-physicists/05-markov-chain-monte-carlo/index.md
-source_hash: "9a2b9aa6"
+source_hash: "ebd8ac7f"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Chương trình đứng sau các chấm ấy không hề dựng lưới. Nó đi
 
 Chương 13 của F5 dùng cùng thuật toán này trong cơ học thống kê, để lấy mẫu các trạng thái của một mô hình spin với trọng số Boltzmann. Chính ở đó Metropolis và các đồng nghiệp đã phát minh ra nó, năm 1953 [@metropolis1953]. Ở đây trọng số là một hậu nghiệm, và trạng thái là các giá trị của tham số. Phần vật lí khác nhau, nhưng thuật toán vẫn là một.
 
-@sec:mcm-metropolis-hastings dựng thuật toán Metropolis và thử nó trên hậu nghiệm của một giá trị trung bình Poisson, một hậu nghiệm đã biết công thức. Mục ấy cho thấy vì sao thuật toán đúng, trên một không gian ba trạng thái. Sau đó nó thêm hệ số Hastings cho những bước không đối xứng, và chạy chuỗi trên các siêu tân tinh của Chương 4. @sec:mcm-tuning chọn độ dài của bước và tìm tỉ lệ chấp nhận trên một phân bố đích Gauss. Mục ấy cũng tìm xem chuỗi cần bao lâu để quên điểm xuất phát. @sec:mcm-ensemble thả tự do độ giật $j_0$, và hậu nghiệm trở thành một thung lũng dài, hẹp. Ở đó bước kéo giãn của Goodman và Weare đi với 32 người đi cùng lúc và không cần cỡ bước. Mã nguồn là gói Go `examples/F6/mcmc`, và mô phỏng `mcmc` ghi ra các chuỗi của các hình. Các phép kiểm thử thử từng bộ lấy mẫu trên những phân bố đích đã biết đáp số, rồi so với lưới của Chương 4.
+@sec:mcm-metropolis-hastings dựng thuật toán Metropolis và thử nó trên hậu nghiệm của một giá trị trung bình Poisson, một hậu nghiệm đã biết công thức. Mục ấy cho thấy vì sao thuật toán đúng, trên một không gian ba trạng thái. Sau đó nó thêm hệ số Hastings cho những bước không đối xứng, và chạy chuỗi trên các siêu tân tinh của Chương 4. @sec:mcm-tuning chọn độ dài của bước và tìm tỉ lệ chấp nhận trên một phân bố đích Gauss. Mục ấy cũng tìm xem chuỗi cần bao lâu để quên điểm xuất phát. @sec:mcm-ensemble thả tự do độ giật $j_0$, và hậu nghiệm trở thành một thung lũng dài, hẹp. Ở đó bước kéo giãn của Goodman và Weare đi với 32 người đi cùng lúc và không cần cỡ bước. @sec:mcm-hamiltonian gán cho mỗi tham số một động lượng và dịch chuyển chuỗi dọc các quỹ đạo của bước nhảy cóc trong Chương 7 của F5. @sec:mcm-convergence chạy các chuỗi trên một hậu nghiệm có những đỉnh giả và hỏi khi nào một chuỗi đã hội tụ. Thống kê $\hat R$ của Gelman và Rubin so sánh nhiều chuỗi, và mục ấy cho thấy nó thấy được gì và không thấy được gì. Bài thực hành của @sec:mcm-supernova-lab khớp mật độ vật chất, $H_0$ và cấp sao tuyệt đối với DES-SN5YR cùng các sai số hệ thống của nó. Mã nguồn là gói Go `examples/F6/mcmc`, và mô phỏng `mcmc` ghi ra các chuỗi của các hình. Các phép kiểm thử thử từng bộ lấy mẫu trên những phân bố đích đã biết đáp số, rồi so với lưới của Chương 4.
 
 ## Mục tiêu
 
@@ -30,19 +30,23 @@ Sau chương này, bạn có thể:
 - thêm hệ số Hastings cho một đề xuất không đối xứng, và nói điều gì sai khi thiếu nó;
 - chọn bước của một chuỗi từ tỉ lệ chấp nhận và các bước nhảy của nó, và nhận ra một chuỗi rụt rè và một chuỗi liều lĩnh;
 - tìm giai đoạn khởi động của một chuỗi từ vết của nó và từ logarit của hậu nghiệm;
-- chạy một tập hợp người đi với bước kéo giãn, và nói khi nào nó thắng thuật toán Metropolis.
+- chạy một tập hợp người đi với bước kéo giãn, và nói khi nào nó thắng thuật toán Metropolis;
+- chạy Monte Carlo Hamilton với bước nhảy cóc, và chọn bước của nó từ giới hạn ổn định;
+- tính $\hat R$ từ nhiều chuỗi, và nói nó không phát hiện được điều gì;
+- khớp một mô hình có ma trận hiệp phương sai đầy đủ bằng MCMC, và báo cáo hậu nghiệm kèm một phép kiểm định sự hội tụ.
 
 ## Bạn đã sẵn sàng chưa?
 
-Chương này dùng hậu nghiệm trên lưới và các siêu tân tinh của Chương 4 (@sec:bay-grid). Chương cũng dùng lát cắt và phân bố biên của một hậu nghiệm có tương quan (@sec:bay-marginal), cùng phép đổi biến của một mật độ (@sec:prb-transform). Hãy thử các câu hỏi sau.
+Chương này dùng hậu nghiệm trên lưới và các siêu tân tinh của Chương 4 (@sec:bay-grid). Chương cũng dùng lát cắt và phân bố biên của một hậu nghiệm có tương quan (@sec:bay-marginal), cùng phép đổi biến của một mật độ (@sec:prb-transform). Các mục sau của chương dùng bước nhảy cóc của Chương 7 của F5 (@sec:ham-leapfrog) và các cực tiểu giả của Chương 3 (@sec:nlf-traps). Hãy thử các câu hỏi sau.
 
 ::: check chk:mcm-ready
 1. Với tiên nghiệm phẳng, 12 số đếm cho hậu nghiệm $\mu^{12} e^{-\mu}/12!$. Trung bình và độ lệch chuẩn của nó là bao nhiêu? (@sec:bay-theorem)
 2. Một lưới 100 ô mỗi trục tốn một micrô giây cho mỗi ô. Với 6 tham số thì mất bao lâu? (@sec:bay-grid)
 3. Một hậu nghiệm Gauss của hai tham số có các độ lệch chuẩn bằng 1 và hệ số tương quan 0,9. Độ lệch chuẩn của một tham số trên lát cắt tại một giá trị cố định của tham số kia là bao nhiêu? (@sec:bay-marginal)
 4. Biến $u$ phân bố đều trên $[1, 2]$. Mật độ của $z = u^2$ là gì? (@sec:prb-transform)
+5. Bước nhảy cóc với bước $h$ theo dõi một dao động tử có tần số góc $\omega$. Với những $h$ nào thì nó ổn định? (@sec:ham-energy)
 :::
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. (1) Một chuỗi chấp nhận 93 phần trăm số bước được đề xuất, một chuỗi khác chấp nhận 21 phần trăm. Chuỗi nào khám phá hậu nghiệm nhanh hơn? (2) Một chuỗi xuất phát ở xa hậu nghiệm. Điểm đầu tiên của nó có phải là một mẫu của hậu nghiệm không? (3) Một hậu nghiệm là một thung lũng dài, hẹp nằm dọc một đường chéo. Các bước nên dài bằng thung lũng, rộng bằng nó, hay ở khoảng giữa? @sec:mcm-tuning và @sec:mcm-ensemble cho câu trả lời, và @exr:mcm-predict-check mời bạn kiểm tra câu trả lời của mình.
+Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. (1) Một chuỗi chấp nhận 93 phần trăm số bước được đề xuất, một chuỗi khác chấp nhận 21 phần trăm. Chuỗi nào khám phá hậu nghiệm nhanh hơn? (2) Một chuỗi xuất phát ở xa hậu nghiệm. Điểm đầu tiên của nó có phải là một mẫu của hậu nghiệm không? (3) Một hậu nghiệm là một thung lũng dài, hẹp nằm dọc một đường chéo. Các bước nên dài bằng thung lũng, rộng bằng nó, hay ở khoảng giữa? (4) Bốn chuỗi xuất phát từ cùng một điểm khớp nhau tới ba chữ số thập phân. Chúng đã tìm ra hậu nghiệm chưa? @sec:mcm-tuning, @sec:mcm-ensemble và @sec:mcm-convergence cho câu trả lời, và @exr:mcm-predict-check mời bạn kiểm tra câu trả lời của mình.
