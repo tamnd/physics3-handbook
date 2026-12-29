@@ -1,0 +1,11 @@
+key: bender2015
+type: report
+authors: [Donald Bender]
+title: Flywheels
+publisher: Sandia National Laboratories
+year: 2015
+number: SAND2015-3976
+url: https://www.sandia.gov/app/uploads/sites/163/2021/09/SAND2015-3976.pdf
+accessed: 2026-12-28
+open: true
+note: "A short report on flywheels that store energy. It gives the stored energy as one half of the moment of inertia times the square of the angular velocity, and says that nearly all flywheels in use are solid or hollow cylinders, with I = m r^2/2 for a solid one and m r^2 for a thin-walled one. A modern flywheel of about 1 tonne can store more than 25 kWh."

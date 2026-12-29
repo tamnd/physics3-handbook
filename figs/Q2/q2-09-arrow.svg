@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.16pt" height="156.72pt" viewBox="0 0 382.16 156.72">
 <!-- figure q2-09-arrow from figs/Q2/q2-09-arrow.py, function arrow; fig:spn-arrow -->
-<metadata id="m3-figure">{"name": "q2-09-arrow", "source": "figs/Q2/q2-09-arrow.py", "function": "arrow", "labels": ["fig:spn-arrow"], "sha256": "53212fd3340b0c459fb5801e83bf35c63d746722e8b252b42fedef65e616ca6b", "alt": "Picture a: four arrows from one point in a plane with the axes c x and c z, in millielectronvolts. All of them reach the same distance to the left, 0.049. Their heights are 0, 0.031, 0.061 and 0.092, for the fields 0, 1, 2 and 3 megavolts per metre. Picture b: two curves against the field from 0 to 4 megavolts per metre, one above and one below zero. They start at plus and minus 0.049 and move apart. Four pairs of dots mark the four fields."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-arrow", "source": "figs/Q2/q2-09-arrow.py", "function": "arrow", "labels": ["fig:spn-arrow"], "sha256": "50a45194f3b6b75a4981b28f6c8288b1bd67c6256763b87ffea86a5c835cefa8", "alt": "Picture a: four arrows from one point in a plane with the axes c x and c z, in millielectronvolts. All of them reach the same distance to the left, 0.049. Their heights are 0, 0.031, 0.061 and 0.092, for the fields 0, 1, 2 and 3 megavolts per metre. Picture b: two curves against the field from 0 to 4 megavolts per metre, one above and one below zero. They start at plus and minus 0.049 and move apart. Four pairs of dots mark the four fields."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

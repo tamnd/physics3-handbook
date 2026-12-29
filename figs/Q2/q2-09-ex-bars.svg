@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.12pt" height="125.25pt" viewBox="0 0 374.12 125.25">
 <!-- figure q2-09-ex-bars from figs/Q2/q2-09-ex-bars.py, function ex_bars; fig:spn-ex-bars -->
-<metadata id="m3-figure">{"name": "q2-09-ex-bars", "source": "figs/Q2/q2-09-ex-bars.py", "function": "ex_bars", "labels": ["fig:spn-ex-bars"], "sha256": "58231a3a5d30080fbcbcf81f3ae792d423a513cb72ec97682c062d7c243f8457", "alt": "Three pictures with three bars each, for magnets along x, y and z. Beam A: 0.8, 0.9 and 0.5. Beam B: 0.8, 0.5 and 0.9. Beam C: 0.9, 0.5 and 0.9."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-ex-bars", "source": "figs/Q2/q2-09-ex-bars.py", "function": "ex_bars", "labels": ["fig:spn-ex-bars"], "sha256": "2fbc31a9bc3991530da089f3c870266026bcfeb08eceb45843d309badb53ba3b", "alt": "Three pictures with three bars each, for magnets along x, y and z. Beam A: 0.8, 0.9 and 0.5. Beam B: 0.8, 0.5 and 0.9. Beam C: 0.9, 0.5 and 0.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

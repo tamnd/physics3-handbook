@@ -1,7 +1,7 @@
 ---
 title: Va chạm và phân rã
 source: content/R1-special-relativity/09-collisions-and-decays/index.md
-source_hash: "683304f0"
+source_hash: "06e56420"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Giữa các đỉnh, số đếm thay đổi chậm từ khoảng này sang kho�
 
 Không phải cặp muon nào cũng được giữ lại. CERN chọn những sự kiện có hai muon trái dấu với khối lượng nằm giữa \qty{0.3}{GeV} và \qty{300}{GeV}, lấy từ một dòng dữ liệu do các bộ kích hoạt cho hai muon tạo ra. Các bộ kích hoạt ưu tiên một số khối lượng hơn những khối lượng khác. Vì vậy độ cao của các đỉnh cho biết các bộ kích hoạt giữ lại những cặp như thế thường đến đâu, chứ không cho biết các va chạm sinh ra các hạt thường đến đâu.
 
-Làm sao đọc được khối lượng của một hạt không để lại vết từ các hạt con của nó? Vì sao một hạt có khối lượng cho trước lại phân rã thành các hạt con có năng lượng xác định? Và một máy gia tốc phải truyền cho chùm tia năng lượng bao nhiêu để tạo ra một hạt có khối lượng cho trước? Chương này trả lời các câu hỏi đó bằng năng lượng và động lượng của Chương 8.
+Làm sao đọc được khối lượng của một hạt không để lại vết từ các hạt con của nó? Vì sao một hạt có khối lượng cho trước lại phân rã thành các hạt con có năng lượng xác định? Và một máy gia tốc phải truyền cho chùm tia năng lượng bao nhiêu để tạo ra một hạt có khối lượng cho trước? Chương này trả lời các câu hỏi đó bằng năng lượng và động lượng của Chương 8. Chương cũng rút ra độ dịch Compton trong vài dòng, và kết thúc bằng một bài thực hành đọc khối lượng của hạt J/ψ và hạt Z từ các sự kiện CMS.
 
 Chương dùng chuẩn của động lượng bốn chiều (@eq:fvc-p-norm), định luật bảo toàn của nó (@der:fvc-conservation), chuẩn của một tổng (@eq:fvc-pair-norm) và hệ thức giữa năng lượng và động lượng (@eq:emc-relation).
 
@@ -34,7 +34,10 @@ Sau chương này bạn có thể:
 - chứng tỏ rằng khối lượng bất biến của một hệ ít nhất bằng tổng khối lượng các phần của nó, và tìm hệ quy chiếu trong đó hệ không có động lượng;
 - tìm năng lượng và động lượng của các sản phẩm khi một hạt đứng yên phân rã hai hạt;
 - chuyển một phân rã sang hệ quy chiếu trong đó hạt mẹ chuyển động, và tìm khoảng năng lượng của các sản phẩm;
-- tính năng lượng ngưỡng của một phản ứng trên bia cố định và trong máy va chạm, và giải thích vì sao máy va chạm đạt tới những khối lượng lớn hơn.
+- tính năng lượng ngưỡng của một phản ứng trên bia cố định và trong máy va chạm, và giải thích vì sao máy va chạm đạt tới những khối lượng lớn hơn;
+- rút ra công thức Compton từ động lượng bốn chiều và áp dụng nó cho mọi bia đứng yên;
+- liên hệ độ rộng của một đỉnh với thời gian sống của hạt, và phân biệt nó với độ rộng do máy dò thêm vào;
+- tìm một đỉnh trong dữ liệu CMS, trừ phông dưới đỉnh, và cho biết tâm của đỉnh cùng độ bất định tính từ các số đếm.
 
 ## Bạn đã sẵn sàng chưa?
 
