@@ -29,6 +29,18 @@ title: Solutions
 3. The condition number, or an estimate of it, and how accurate the data are. A small residual means only that the answer solves a nearby system.
 :::
 
+::: answer chk:lin-lsq
+1. The normal equations hold $\kappa^2 = 10^{12}$, so they can lose about 12 digits and keep about 4. QR loses about 6 and keeps about 10.
+2. The fit of the higher degree may set its new coefficient to zero and repeat the old fit. Its smallest chi-square can only be the same or lower.
+3. Shift and scale the year, for example $x = (\text{year} - 1960)/60$, so that $x$ runs from -1 to 1. In powers of the year itself, the columns $1$, $t$, $t^2$ and $t^3$ point in almost the same direction, and $\kappa$ is huge.
+:::
+
+::: answer chk:lin-eigen
+1. The error of the estimate shrinks by $(9/10)^2 = 0.81$ a step. One digit needs $0.81^k = 0.1$, so $k = \ln 0.1/\ln 0.81 \approx 11$ steps.
+2. By @eq:lin-local-shape the mode needs $z = \mu/(2 - \mu) < 1$. For $\mu > 1$, $z$ is larger than 1 or negative, and the shifts would not die away from the atom. A heavier atom only vibrates more slowly, inside the band.
+3. The shift 4.5 lies 0.504 from the top of the band, 3.99621, and 1.453 from the local mode. So it finds the top of the band. The next eigenvalue, 3.99607, is almost as close. The ratio is 0.9997 a step, and each digit takes about 4000 steps.
+:::
+
 ## Elimination
 
 ::: answer exr:lin-predict-check
@@ -241,4 +253,154 @@ The determinant of a product is the product of the determinants. For (d), ask ho
 (b) The net power of a bus can change by up to 0.1 MW, where both a load and a generator sit. The largest net power in the reduced system is 94.2 MW, at bus 3. So $\lVert\delta\mathbf{P}\rVert_\infty/\lVert\mathbf{P}\rVert_\infty \le 0.1/94.2$. Times $\kappa_\infty = 180$, that allows 19 percent of the largest angle. The changes found are far smaller.
 
 (c) Moving every reactance by up to 1 percent, 2000 times, changed no flow by more than 1.0 MW. That is still only a ninth of the 9 MW by which the DC model misses on line 1-2.
+:::
+
+## Least squares
+
+::: answer exr:lin-reflect
+(a) 5. (b) $\mathsf{H}$ has the rows $(-0.6, -0.8)$ and $(-0.8, 0.6)$. (c) $\mathsf{H}(1, 2) = (-2.2, 0.4)$, of squared length 5. (d) To avoid the difference of two nearly equal numbers in the first entry of $\mathbf{v}$.
+:::
+
+::: solution exr:lin-reflect
+(a) $\lVert\mathbf{a}_1\rVert = \sqrt{9 + 16} = 5$.
+
+(b) $\mathbf{v} = (3, 4) - (-5, 0) = (8, 4)$, and $\mathbf{v}^\mathsf{T}\mathbf{v} = 80$. The matrix $\mathbf{v}\mathbf{v}^\mathsf{T}$ has the rows $(64, 32)$ and $(32, 16)$. Times $2/80$, it has the rows $(1.6, 0.8)$ and $(0.8, 0.4)$. So $\mathsf{H}$ has the rows $(-0.6, -0.8)$ and $(-0.8, 0.6)$. Then $\mathsf{H}\mathbf{a}_1 = (-1.8 - 3.2, -2.4 + 2.4) = (-5, 0)$.
+
+(c) $\mathsf{H}(1, 2) = (-0.6 - 1.6, -0.8 + 1.2) = (-2.2, 0.4)$. Its squared length is $4.84 + 0.16 = 5$, the same as $1 + 4$.
+
+(d) Take $\mathbf{a}_1 = (1, 10^{-9})$. Its length is $1 + 5 \times 10^{-19}$, which rounds to 1 in float64. With $\alpha = +1$ the first entry of $\mathbf{v}$ is $1 - 1 = 0$, and all its information is lost. The reflection with $\mathbf{v} = (0, 10^{-9})$ only flips the sign of the second entry, and the zero below the diagonal never appears. With $\alpha = -1$ the first entry is $1 + 1 = 2$, a sum of two numbers of the same sign, with no cancellation.
+:::
+
+::: answer exr:lin-lauchli-digits
+(a) About 2. (b) About 14 of 16, which leaves about 2, as in (a). (c) About 7. (d) For $\delta$ below about $10^{-8}$.
+:::
+
+::: solution exr:lin-lauchli-digits
+(a) $\delta^2 = 10^{-14}$ is about 45 steps of $2.2 \times 10^{-16}$. The stored sum is off by up to half a step, $1.1 \times 10^{-16}$. That is 1 percent of $\delta^2$, so about 2 digits of $\delta^2$ survive.
+
+(b) $\kappa(\mathsf{A}) \approx 1.4 \times 10^{7}$, so by @eq:lin-kappa-square $\kappa(\mathsf{A}^\mathsf{T}\mathsf{A}) \approx 2 \times 10^{14}$. Its logarithm is 14.3, and about 2 of the 16 digits are left. The two counts agree. The normal equations know $\delta$ only through $\delta^2$, and (a) shows that $\delta^2$ is stored to 2 digits.
+
+(c) QR works on $\mathsf{A}$ itself, so it loses about $\log_{10}\kappa(\mathsf{A}) = 7.2$ digits and keeps about 9.
+
+(d) The normal equations keep nothing once $\delta^2$ is below half a step, $1.1 \times 10^{-16}$, so for $\delta$ below about $10^{-8}$. At $\delta = 10^{-8}$, $\kappa(\mathsf{A}) = 1.4 \times 10^{8}$, and QR keeps about 8 digits.
+:::
+
+::: answer exr:lin-firas-columns
+(a) From $3.3 \times 10^{4}$ at degree 6 to $3.5 \times 10^{12}$ at degree 16, smaller by 4 to 12 powers of ten. (b) Neither changes by more than about one digit. (c) Both methods already behaved as the scaled matrix.
+:::
+
+::: solution exr:lin-firas-columns
+(a) Divide column $j$ of $\mathsf{A}$ by its length $s_j$, and fit. The coefficient of the scaled column is $s_jc_j$, so divide it by $s_j$ at the end. The program gives $\kappa(\mathsf{R}) = 3.3 \times 10^{4}$, $1.2 \times 10^{6}$, $4.3 \times 10^{7}$, $1.8 \times 10^{9}$, $8.0 \times 10^{10}$ and $3.5 \times 10^{12}$ for the degrees 6 to 16. The first table had $8.3 \times 10^{8}$ to $9.7 \times 10^{24}$.
+
+(b) QR loses 3.2, 5.1, 6.0, 8.4, 9.5 and 12.1 digits, against 1.9 to 12.5 before. The normal equations lose 7.3, 11.3, 13.5, 15.6, 15.7 and 15.7, against 7.8 to 15.8. No row moves by much more than one digit.
+
+(c) The large unscaled $\kappa$ came mostly from the lengths of the columns, which range over a factor of $10^{20}$ at degree 16. A change of length does not change the digits that a column holds, and both methods treat each column nearly the same whatever its length. So the digits lost follow the scaled $\kappa$ in both cases, as @sec:lin-least-squares said [@higham2002]. The shift to $x$ from -1 to 1 changes the directions of the columns, not only their lengths. The powers of $x$ are far from parallel, and $\kappa(\mathsf{R})$ falls to $1.5 \times 10^{6}$ at degree 16, with no scaling at all.
+:::
+
+::: answer exr:lin-chi2-down
+(a) The first term of @eq:lin-qr-split can be made zero. (b) The old fit is still allowed. (c) The square of the last entry of the new $\mathbf{y}_1$. (d) The drop of 2.88 for two terms is below 5.99, the 95 percent point of a chi-square with 2 degrees of freedom. Keep degree 12.
+:::
+
+::: hint exr:lin-chi2-down
+For (b), a fit with one more column may set the new coefficient to zero. For (c), follow what the next reflection does to $\mathbf{y}_2$.
+:::
+
+::: solution exr:lin-chi2-down
+(a) $\mathsf{R}$ is square and has an inverse, so $\mathbf{c} = \mathsf{R}^{-1}\mathbf{y}_1$ makes the first term zero. The second term does not depend on $\mathbf{c}$. So the smallest chi-square is $\lVert\mathbf{y}_2\rVert^2$.
+
+(b) With one more column, every old $\mathbf{c}$ is still a possible fit, with the new coefficient 0. The smallest chi-square over a larger set cannot be larger.
+
+(c) The first $p + 1$ reflections are the same as before, since a reflection is chosen from its own column only. The new column then needs one more reflection, which acts only on rows $p + 2$ and below. It turns $\mathbf{y}_2$ into a vector of the same length. Its first entry joins $\mathbf{y}_1$, and the rest form the new $\mathbf{y}_2$. The chi-square falls by the square of that first entry, a number that QR computes anyway.
+
+(d) The two extra terms buy a drop of $39.87 - 36.99 = 2.88$. If the terms were not needed, the drop would follow a chi-square with 2 degrees of freedom, whose 95 percent point is 5.99 (@sec:gof-model-choice). A drop of 2.88 is common for terms that are not needed, so degree 12 is enough.
+:::
+
+## Eigenvalues
+
+::: answer exr:lin-power-hand
+(a) 2.8, 2.9756, 2.9973. (b) The errors 0.2, 0.0244, 0.0027 fall by 0.122 and then 0.112, towards $1/9$. (c) The method stays on the eigenvalue 1.
+:::
+
+::: solution exr:lin-power-hand
+(a) $\mathsf{A}(1, 0) = (2, 1)$. Then $\mathsf{A}(2, 1) = (5, 4)$, and $\mathsf{A}(5, 4) = (14, 13)$. The Rayleigh quotients of the three new vectors are $(2 \cdot 5 + 1 \cdot 4)/5 = 2.8$, $(5 \cdot 14 + 4 \cdot 13)/41 = 2.9756$ and $(14 \cdot 41 + 13 \cdot 40)/365 = 2.9973$.
+
+(b) The errors are $3 - 2.8 = 0.2$, then 0.0244 and 0.0027. The ratios are 0.122 and 0.112, near $(1/3)^2 = 0.111$. By @eq:lin-rayleigh the error of the estimate is proportional to $\varepsilon^2$. The part $\varepsilon$ along the second vector shrinks by $1/3$ a step.
+
+(c) $(1, -1)$ is the eigenvector of the eigenvalue 1, since $\mathsf{A}(1, -1) = (1, -1)$. It has no part along $(1, 1)$, and the method never leaves it. A start chosen at random has such a part, unless it is unlucky to the last digit. In a large matrix, rounding also adds a tiny part along the top vector at every step, and that part then grows.
+:::
+
+::: answer exr:lin-boron
+(a) Boron-11: $\lambda_\mathrm{L} = 6.350$, 655 per cm. Boron-10: $\lambda_\mathrm{L} = 6.834$, 680 per cm. (b) $z = 0.2435$ and $0.2166$. Three neighbours on each side for both. (c) 1.037.
+:::
+
+::: solution exr:lin-boron
+(a) For boron-11, $\mu = 0.3917$ and $\lambda_\mathrm{L} = 4/(0.3917 \times 1.6083) = 6.350$. The wavenumber is $520.2\sqrt{6.350/4} = 655.4$ per cm. For boron-10, $\mu = 0.3561$, $\lambda_\mathrm{L} = 6.834$ and the wavenumber is 679.9 per cm.
+
+(b) $z = \mu/(2 - \mu)$ is 0.2435 for boron-11 and 0.2166 for boron-10. The shift of the neighbour $n$ is $z^{\lvert n\rvert}$ times $u_0$. For boron-11, $z^3 = 0.0144$ and $z^4 = 0.0035$. For boron-10, $z^3 = 0.0102$. So in both, three neighbours on each side move by more than 1 percent.
+
+(c) $679.9/655.4 = 1.037$. The model keeps the springs of silicon, though the bonds of boron are not the same. A wrong spring moves both isotopes in nearly the same way, and that error largely cancels in the ratio. The masses, which differ between the two isotopes, are known exactly.
+:::
+
+::: answer exr:lin-stop-cost
+(b) $2.9 \times 10^{-11}$. (c) About 4700 steps. (d) About $\tau$ itself.
+:::
+
+::: solution exr:lin-stop-cost
+(a) The change in step $k$ is $e_k - e_{k+1} = (1 - r)e_k$. The test stops when it falls below $\tau$, that is, when $e_k$ falls below $\tau/(1 - r)$.
+
+(b) $1/(1 - r) = 1/0.0014 = 714$. The error left is $714 \times 4 \times 10^{-14} = 2.9 \times 10^{-11}$, close to the $3.0 \times 10^{-11}$ found in @sec:lin-eigen.
+
+(c) The error must shrink by 714 more. That takes $\ln 714/(-\ln 0.9986) = 6.57/0.0014 \approx 4700$ steps, a third more than the 13 839 already done.
+
+(d) $r = 5.8 \times 10^{-4}$, so $1/(1 - r) = 1.0006$. The error left is $\tau$ itself. A test of the change per step is safe when the method is fast.
+:::
+
+::: answer exr:lin-jacobi-two
+(b) $t = 1$, $45^\circ$, the eigenvalues 1 and 3. (c) $t = 1 \pm \sqrt 2$. The smaller, $1 - \sqrt 2 = -0.414$, is the angle $-22.5^\circ$. (d) It keeps the angle within $45^\circ$.
+:::
+
+::: hint exr:lin-jacobi-two
+Rotate by $\mathsf{J}$ with the rows $(c, s)$ and $(-s, c)$, where $c = \cos\phi$ and $s = \sin\phi$. Write the off-diagonal entry of $\mathsf{J}^\mathsf{T}\mathsf{B}\mathsf{J}$, and divide it by $c^2$.
+:::
+
+::: solution exr:lin-jacobi-two
+(a) The off-diagonal entry of $\mathsf{J}^\mathsf{T}\mathsf{B}\mathsf{J}$ is $b(c^2 - s^2) + cs(a - d)$. Divide by $c^2$ and set it to zero: $b(1 - t^2) + t(a - d) = 0$. Divide by $-b$: $t^2 + t(d - a)/b - 1 = 0$. That is the quadratic, with $\theta = (d - a)/(2b)$. With the zero entry, the new diagonal entries are $a - tb$ and $d + tb$.
+
+(b) $\theta = 0$, so $t^2 = 1$, and $t = 1$ is the angle $45^\circ$. The new diagonal entries are $2 - 1 = 1$ and $2 + 1 = 3$, the two eigenvalues.
+
+(c) $\theta = (1 - 3)/2 = -1$, so $t^2 - 2t - 1 = 0$ and $t = 1 \pm \sqrt 2$. The roots are 2.414 and -0.414. The smaller in size is the angle $\arctan(-0.414) = -22.5^\circ$. The new diagonal entries are $3 + 0.414 = 2 + \sqrt 2$ and $1 - 0.414 = 2 - \sqrt 2$.
+
+(d) The product of the two roots is -1, so one of them has $\lvert t\rvert \le 1$, an angle within $45^\circ$. Both roots clear the entry. The smaller angle moves the matrix least, so it disturbs least the entries that earlier rotations made small [@golub2013].
+:::
+
+## The lab
+
+::: answer exr:lin-lab-scale
+(c) About 18 mV for $s = 100$, and a little less than 180 mV for $s = 1000$. The program gives 18.3 and 172 mV.
+:::
+
+::: solution exr:lin-lab-scale
+(a) Every conductance becomes $G/s$. Every entry of the matrix and of the right side of @eq:lin-network is a sum of conductances, or a conductance times $V_a$. So both sides are divided by $s$, and the solution stays the same.
+
+(b) The meter adds $10^{-7}$ S, while the other entries of the row shrink as $1/s$. Its share of the row grows as $s$. To first order, the voltage falls by $V R_\mathrm{Th}/R_\mathrm{m}$, where $R_\mathrm{Th}$ is the resistance seen from the node (@sec:ckt-multimeter). $R_\mathrm{Th}$ grows as $s$.
+
+(c) $100 \times 0.18 = 18$ mV, and $1000 \times 0.18 = 180$ mV. The full form is $V R_\mathrm{Th}/(R_\mathrm{Th} + R_\mathrm{m})$. At $s = 1000$, $R_\mathrm{Th}$ is several percent of $R_\mathrm{m}$, and the true error is smaller than the first-order one. `Example_labDesign` changed to scale the resistors gives 18.3 mV and 172 mV.
+:::
+
+::: answer exr:lin-lab-bridge
+(c) $R_{ac} = 455$ Ω. Then $V_b = V_c = 2.687$ V for $V_a = 3.1$ V. (d) The node voltages hold no information on $R_{bc}$.
+:::
+
+::: hint exr:lin-lab-bridge
+Take out the resistor b-c. Each path is then a divider between $V_a$ and $V_d$.
+:::
+
+::: solution exr:lin-lab-bridge
+(a) The current in b-c is $(V_b - V_c)/R_{bc}$.
+
+(b) Without the resistor b-c, the path through b is a divider between $V_a$ and $V_d$, and $V_b = V_d + (V_a - V_d)R_{bd}/(R_{ab} + R_{bd})$. In the same way, $V_c = V_d + (V_a - V_d)R_{cd}/(R_{ac} + R_{cd})$. The two are equal when $R_{bd}/(R_{ab} + R_{bd}) = R_{cd}/(R_{ac} + R_{cd})$. Turn both fractions over and subtract 1: $R_{ab}/R_{bd} = R_{ac}/R_{cd}$. Put the resistor b-c back. It joins two points at the same voltage, so it carries no current and changes nothing, whatever its value.
+
+(c) $R_{ac} = R_{ab}R_{cd}/R_{bd} = 1000 \times 1500/3300 = 455$ Ω. With $V_a = 3.1$ V the program gives $V_b = V_c = 2.687$ V and $V_d = 1.323$ V.
+
+(d) A change of $R_{bc}$ moves no node voltage, so the voltages cannot tell its value. The problem of finding $R_{bc}$ from them is singular, like the grid before a bus is fixed. Near the balance it is ill-conditioned: a tiny error of a voltage means a huge error of $R_{bc}$. A bridge is used the other way round. Its balance shows a zero, which a meter reads far better than a large voltage.
 :::

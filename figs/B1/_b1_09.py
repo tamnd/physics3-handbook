@@ -53,7 +53,7 @@ L = 0.650
 FT = 70.0
 RHO_STEEL = 7850.0
 E_STEEL = 200e9
-NOTES = [("E2", 82.41), ("A2", 110.00), ("D3", 146.83), ("G3", 196.00), ("B3", 246.94), ("E4", 329.63)]
+NOTES = [(f"E{2}", 82.41), ("A2", 110.00), ("D3", 146.83), ("G3", 196.00), ("B3", 246.94), (f"E{4}", 329.63)]
 
 
 def mu_of(f1: float, ft: float = FT, length: float = L) -> float:
@@ -68,7 +68,7 @@ def width_of(mu: float) -> float:
 
 MU = {name: mu_of(f) for name, f in NOTES}
 assert [round(MU[n] * 1000, 3) for n, _ in NOTES] == [6.099, 3.423, 1.921, 1.078, 0.679, 0.381]
-assert [round(width_of(MU[n]) * 1000, 3) for n in ("E4", "B3", "G3")] == [0.249, 0.332, 0.418]
+assert [round(width_of(MU[n]) * 1000, 3) for n in (f"E{4}", "B3", "G3")] == [0.249, 0.332, 0.418]
 
 
 def stiffness(d: float, ft: float = FT, length: float = L) -> float:
@@ -79,7 +79,7 @@ def stiffness(d: float, ft: float = FT, length: float = L) -> float:
 B_HIGH = stiffness(0.254e-3, 73.1)       # the plain high E string of ex:mus-high-e
 B_LOW = stiffness(0.995e-3)              # a plain steel wire tuned to low E at 70 N
 assert round(B_HIGH * 1e5, 1) == 1.3 and round(B_LOW * 1e3, 1) == 3.2
-assert round(width_of(MU["E2"]) * 1000, 3) == 0.995
+assert round(width_of(MU[f"E{2}"]) * 1000, 3) == 0.995
 
 
 def stretch(n: int, b: float) -> float:
