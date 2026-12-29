@@ -6669,6 +6669,34 @@ entries:
     vi: khoảng khả tín
     home: F6
     source: translation of the English term
+  - en: Markov chain Monte Carlo
+    vi: Monte Carlo chuỗi Markov
+    home: F6
+    source: translation of the English term
+  - en: Metropolis-Hastings algorithm
+    vi: thuật toán Metropolis-Hastings
+    home: F6
+    source: translation of the English term
+  - en: burn-in
+    vi: giai đoạn khởi động
+    home: F6
+    source: translation of the English term
+  - en: ensemble sampler
+    vi: bộ lấy mẫu tập hợp
+    home: F6
+    source: translation of the English term
+  - en: detailed balance
+    vi: cân bằng chi tiết
+    home: F6
+    source: translation of the English term
+  - en: stationary distribution
+    vi: phân bố dừng
+    home: F6
+    source: translation of the English term
+  - en: affine invariance
+    vi: tính bất biến afin
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
