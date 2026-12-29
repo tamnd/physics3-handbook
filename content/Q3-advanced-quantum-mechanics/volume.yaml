@@ -1,0 +1,27 @@
+code: Q3
+title: Advanced Quantum Mechanics
+description: >-
+  Quantum Mechanics gave you states, operators and the hydrogen atom. This volume asks deeper questions of the same theory. What does a symmetry tell you before you solve an equation? How do you describe a system that you know only in part? Why can an electron notice a magnetic field that it never meets? You learn to add angular momenta, to sum over all paths of a particle, to compute how waves scatter, and to describe many identical particles without giving them names. Then light itself becomes a quantum system, and you find out why an excited atom lets go of its light in the dark. In the last part quantum mechanics meets relativity, and one equation gives the electron its spin, its magnet and its partner, the positron. You test the results on real data, from the cold cobalt of 1957 to the levels of hydrogen, and at home with polarizing film, sugar water, a drop of milk, an old CD and a ball. By the end you can compute how long a hydrogen atom stays excited, starting from an empty sheet.
+slug: advanced-quantum-mechanics
+level: undergraduate
+year: 3
+budget: 612
+# The budget of the plan, docs/plan/volumes/Q3.md: chapters of 488 pages and an apparatus of 124 pages, against the 500 pages of the roadmap. The chapters of Q2 came out at 42 to 54 pages and its solutions at 89, so the plan gives a chapter 36 to 46 pages and the solutions 86. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [Q2, F4]
+math3: []
+units: SI
+status: draft
+# lean_lib: Q3 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-symmetry
+  - 02-rotations
+  - 03-tensor-operators
+  - 04-mixed-states
+  - 05-the-path-integral
+  - 06-geometric-phases
+  - 07-scattering-theory
+  - 08-second-quantization
+  - 09-the-quantized-field
+  - 10-light-and-matter
+  - 11-the-dirac-equation
+  - 12-hydrogen-and-dirac
