@@ -1,0 +1,8 @@
+title: Tops and gyroscopes
+budget: 36
+concepts: [euler-angles, heavy-symmetric-top, steady-precession]
+figures: [m3-08-opening, m3-08-predict, m3-08-turns, m3-08-angles, m3-08-gimbal, m3-08-top, m3-08-potential, m3-08-rates, m3-08-exr-cone]
+interactive: []
+sims: []
+data: []
+sources: [goldstein2002classical, taylor2005, landau1976, euler1765, lagrange1788]

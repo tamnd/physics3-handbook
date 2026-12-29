@@ -1844,3 +1844,21 @@
     vi: chương động tự do
   home: M3/07-rigid-bodies/07-rgd-free-top
   prerequisites: [eulers-equations-of-motion, nutation]
+- id: euler-angles
+  term:
+    en: Euler angles
+    vi: góc Euler
+  home: M3/08-tops-and-gyroscopes/01-gyr-euler-angles
+  prerequisites: [angular-velocity, generalized-coordinates]
+- id: heavy-symmetric-top
+  term:
+    en: heavy symmetric top
+    vi: con quay đối xứng nặng
+  home: M3/08-tops-and-gyroscopes/02-gyr-lagrangian
+  prerequisites: [euler-angles, principal-moments-of-inertia, lagrangian, cyclic-coordinate]
+- id: steady-precession
+  term:
+    en: steady precession
+    vi: tuế sai đều
+  home: M3/08-tops-and-gyroscopes/04-gyr-precession
+  prerequisites: [heavy-symmetric-top, precession]
