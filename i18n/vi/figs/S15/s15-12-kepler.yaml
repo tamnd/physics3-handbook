@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-12-kepler.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'$v_1$': '$v_1$'
+'$v_2$': '$v_2$'
+'$r_1$': '$r_1$'
+'$r_2$': '$r_2$'
+'An ellipse, a little longer than wide, with a filled circle marked Sun inside it, near its right end. Two shaded wedges run from the Sun to the ellipse: a short, wide wedge round the nearest point on the right, and a long, thin wedge round the furthest point on the left. They have the same area. At the nearest point, a long arrow marked v1 points up along the ellipse, and the distance from the Sun is marked r1. At the furthest point, a short arrow marked v2 points down, and the distance from the Sun is marked r2. An arrow on the ellipse shows that the planet goes round counterclockwise.': 'Một hình elip, dài hơn rộng một chút, với một hình tròn tô kín ghi Mặt Trời ở bên trong, gần đầu bên phải. Hai hình quạt tô bóng đi từ Mặt Trời tới elip: một hình quạt ngắn, rộng quanh điểm gần nhất ở bên phải, và một hình quạt dài, hẹp quanh điểm xa nhất ở bên trái. Chúng có diện tích bằng nhau. Tại điểm gần nhất, một mũi tên dài ghi v1 chỉ lên dọc theo elip, và khoảng cách tới Mặt Trời ghi r1. Tại điểm xa nhất, một mũi tên ngắn ghi v2 chỉ xuống, và khoảng cách tới Mặt Trời ghi r2. Một mũi tên trên elip cho thấy hành tinh đi vòng ngược chiều kim đồng hồ.'
