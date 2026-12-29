@@ -21,7 +21,7 @@ Mặt nước trong một tháp nước cao hơn \qty{25}{m} so với một vòi
 ## Nổi và cân vật dưới nước
 
 ::: exercise exr:flu-iceberg (Tảng băng trôi) {level=2 kind=context}
-Nước đá có khối lượng riêng $\rho_\text{ice} = \qty{917}{kg/m^3}$, còn nước biển có khối lượng riêng $\rho_\text{sea} = \qty{1025}{kg/m^3}$ [@urone2022, Section 11.2]. Một tảng băng trôi nổi trên biển, với một phần thể tích nhô lên trên mặt nước, @fig:flu-exr-iceberg. (a) Chứng tỏ rằng phần thể tích nằm dưới mặt nước chiếm tỉ lệ $\rho_\text{ice}/\rho_\text{sea}$ của toàn bộ thể tích, và tìm giá trị của tỉ lệ này. (b) Một tảng băng trôi có thể tích \qty{2.0e4}{m^3}. Tìm khối lượng và trọng lượng của nó, cùng thể tích phần nước đá dưới mặt nước và phần trên mặt nước. (c) Một khối cùng loại nước đá đó nổi trong nước ngọt. Tìm tỉ lệ thể tích nằm dưới mặt nước, và cho biết khối nước đá nổi cao hơn hay thấp hơn so với khi ở biển.
+Nước đá có khối lượng riêng $\rho_\text{ice} = \qty{917}{kg/m^3}$, còn nước biển có khối lượng riêng $\rho_\text{sea} = \qty{1025}{kg/m^3}$ [@urone2022, Section 11.2]. Một tảng băng trôi nổi trên biển, với một phần thể tích nhô lên trên mặt nước, @fig:flu-exr-iceberg. (a) Chứng tỏ rằng phần thể tích dưới mặt nước chiếm tỉ lệ $\rho_\text{ice}/\rho_\text{sea}$ của thể tích, rồi tìm giá trị tỉ lệ này. (b) Một tảng băng trôi có thể tích \qty{2.0e4}{m^3}. Tìm khối lượng và trọng lượng của nó, cùng thể tích phần nước đá dưới mặt nước và phần trên mặt nước. (c) Một khối cùng loại nước đá đó nổi trong nước ngọt. Tìm tỉ lệ thể tích dưới mặt nước, và cho biết khối nước đá nổi cao hơn hay thấp hơn so với ở biển.
 :::
 
 ::: figure fig:flu-exr-iceberg {fig=s15-13-exr-iceberg width=0.7}

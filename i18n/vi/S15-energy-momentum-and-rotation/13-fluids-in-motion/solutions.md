@@ -28,7 +28,7 @@ reviewed_by: ""
 1. Chai có $V = \qty{2.0e-3}{m^3}$, nên theo @eq:flu-buoyancy, $F_B = \qty{1000}{kg/m^3} \times \qty{2.0e-3}{m^3} \times \const{g} = \qty{19.6}{N}$.
 2. Khối gỗ nổi, nên lực đẩy Archimedes bằng trọng lượng của khối gỗ. Gọi $V_\text{under}$ là thể tích phần dưới mặt thoáng, ta có $\rho V_\text{under} g = \rho_\text{body} V g$, nên $V_\text{under}/V = 600/1000 = 0{,}60$.
 3. Lực đẩy Archimedes bằng độ giảm số chỉ, $\qty{2.70}{N} - \qty{1.70}{N} = \qty{1.00}{N}$. Khi đó khối lượng riêng là $\qty{1000}{kg/m^3} \times \qty{2.70}{N}/\qty{1.00}{N} = \qty{2700}{kg/m^3}$.
-4. Khối lượng riêng quyết định, không phải trọng lượng: vật chìm khi khối lượng riêng của nó lớn hơn của nước, và nổi khi nhỏ hơn. Khúc gỗ có khối lượng riêng nhỏ hơn của nước, còn đồng xu có khối lượng riêng lớn hơn.
+4. Khối lượng riêng quyết định, không phải trọng lượng: vật chìm khi khối lượng riêng lớn hơn của nước, và nổi khi nhỏ hơn. Khúc gỗ có khối lượng riêng nhỏ hơn của nước, còn đồng xu có khối lượng riêng lớn hơn.
 5. Số chỉ không đổi, vì $F_B = \rho V g$ không chứa độ sâu. Ở sâu hơn, áp suất lên mặt trên và lên mặt dưới tăng thêm cùng một lượng, nên hiệu của chúng giữ nguyên.
 :::
 
@@ -45,7 +45,7 @@ reviewed_by: ""
 2. Với $v = 0$, phương trình trở thành $p_1 + \rho g h_1 = p_2 + \rho g h_2$. Đặt điểm 1 ở mặt thoáng, cao hơn điểm 2 một đoạn $h$, ta được $p_2 = p_0 + \rho g h$, chính là @eq:flu-depth.
 3. Theo @eq:flu-torricelli, tia nước ra khỏi lỗ với tốc độ $v = \sqrt{2 \times \const{g} \times \qty{0.80}{m}} = \qty{3.96}{m/s}$.
 4. Tốc độ tăng theo căn bậc hai của độ sâu, nên muốn tia nước nhanh gấp đôi thì lỗ phải sâu gấp bốn lần.
-5. Dòng chảy ổn định, chất lưu không có ma sát (không có độ nhớt), chất lưu không bị nén, và hai điểm nằm trên cùng một đường dòng.
+5. Dòng chảy ổn định, và chất lưu không có ma sát (không có độ nhớt). Chất lưu không bị nén, và hai điểm nằm trên cùng một đường dòng.
 :::
 
 ::: answer chk:flu-bottle-lab
@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:flu-heel
-(a) Gót giày gây ra \qty{3.6e6}{Pa}, còn bàn chân voi gây ra \qty{1.02e5}{Pa}. (b) Gót giày gây ra áp suất gấp khoảng 35 lần áp suất của bàn chân voi, còn bàn chân voi ép với áp suất cỡ áp suất không khí. Gót giày dễ làm lõm sàn hơn.
+(a) Gót giày gây ra \qty{3.6e6}{Pa}, còn bàn chân voi gây ra \qty{1.02e5}{Pa}. (b) Gót giày gây ra áp suất gấp khoảng 35 lần của bàn chân voi. Bàn chân voi ép với áp suất cỡ áp suất không khí. Gót giày dễ làm lõm sàn hơn.
 :::
 
 ::: solution exr:flu-heel
@@ -142,3 +142,122 @@ $$ v_2 = \frac{Q}{A_2} = \frac{\qty{2.41e-4}{m^3/s}}{\qty{1.96e-5}{m^2}} = \qty{
 (c) Trong \qty{5.0}{cm} đầu, dòng nước hẹp đi $\qty{1.2}{cm} - \qty{0.73}{cm} = \qty{0.47}{cm}$. Trong \qty{15}{cm} tiếp theo, nó chỉ hẹp đi $\qty{0.73}{cm} - \qty{0.53}{cm} = \qty{0.20}{cm}$. Gần vòi, nước còn chậm, nên một chút tốc độ tăng thêm đã là một tỉ lệ lớn của tốc độ. Ở phía dưới, nước nhanh hơn, và mỗi phần tốc độ tăng thêm chỉ là một tỉ lệ nhỏ hơn.
 :::
 
+::: answer exr:flu-artery
+(a) Máu chảy với tốc độ \qty{1.2}{m/s} ở phần hẹp. Ở đó áp suất thấp hơn ở phần rộng \qty{709}{Pa}, khoảng \qty{0.71}{kPa}. (b) Máu vi phạm điều kiện chất lưu không có ma sát, nên độ giảm áp suất thật lớn hơn.
+:::
+
+::: solution exr:flu-artery
+(a) Đường kính còn một nửa thì diện tích chỉ còn 1/4. Theo @eq:flu-continuity, khi đó máu chảy nhanh gấp bốn lần, với tốc độ $4 \times \qty{0.30}{m/s} = \qty{1.2}{m/s}$. Động mạch nằm ngang, nên các số hạng $\rho g h$ trong @eq:flu-bernoulli triệt tiêu nhau, và độ giảm áp suất là
+$$ p_1 - p_2 = \frac{1}{2} \times \qty{1050}{kg/m^3} \times \left( (\qty{1.2}{m/s})^2 - (\qty{0.30}{m/s})^2 \right) = \qty{709}{Pa} . $$
+
+(b) Độ nhớt vi phạm điều kiện chất lưu không có ma sát. Khi máu chảy, ma sát biến một phần năng lượng của máu thành nhiệt năng. Vì vậy áp suất giảm nhiều hơn mức phương trình Bernoulli cho, và độ giảm thật lớn hơn \qty{709}{Pa}.
+:::
+
+::: answer exr:flu-best-hole
+(a) Các tia nước chạm sàn ở cách lỗ \qty{0.87}{m}, \qty{1.00}{m} và \qty{0.87}{m}. (b) Lỗ ở độ cao bằng một nửa độ sâu của nước, $H = D/2$, cho tia nước đi xa nhất, với $R = D$. (c) Hai lỗ có cùng tích $hH$, nên tia nước của chúng đi xa như nhau.
+:::
+
+::: hint exr:flu-best-hole
+Ở câu (b), khai triển $(h + H)^2$ và $(h - H)^2$, rồi lấy biểu thức này trừ biểu thức kia. Sau đó dùng điều này: bình phương không bao giờ âm. Ở câu (c), tìm độ sâu $h$ của lỗ ở độ cao $D - H$.
+:::
+
+::: solution exr:flu-best-hole
+(a) Lỗ thấp nhất có $H = \qty{0.25}{m}$ và $h = \qty{0.75}{m}$, nên $R = 2\sqrt{\qty{0.75}{m} \times \qty{0.25}{m}} = \qty{0.87}{m}$. Lỗ giữa cho $R = 2\sqrt{\qty{0.50}{m} \times \qty{0.50}{m}} = \qty{1.00}{m}$. Lỗ trên cùng có $h = \qty{0.25}{m}$ và $H = \qty{0.75}{m}$, nên tia nước của nó cũng đi được \qty{0.87}{m}. Để kiểm tra, @eq:flu-torricelli cho tia nước của lỗ giữa tốc độ $v = \sqrt{2 \times \const{g} \times \qty{0.50}{m}} = \qty{3.13}{m/s}$. Tia nước rơi mất $t = \sqrt{2 \times \qty{0.50}{m}/\const{g}} = \qty{0.319}{s}$, nên $R = \qty{3.13}{m/s} \times \qty{0.319}{s} = \qty{1.00}{m}$.
+
+(b) Khai triển hai bình phương rồi lấy biểu thức này trừ biểu thức kia:
+$$ (h + H)^2 - (h - H)^2 = (h^2 + 2hH + H^2) - (h^2 - 2hH + H^2) = 4hH . $$
+Với $h + H = D$, ta được $4hH = D^2 - (h - H)^2$. Bình phương $(h - H)^2$ không bao giờ âm, và chỉ bằng không khi $h = H$. Vậy $4hH$ lớn nhất, bằng $D^2$, khi $h = H = D/2$. Khi đó tầm xa $R = \sqrt{4hH}$ bằng $\sqrt{D^2} = D$. Lỗ ở độ cao bằng một nửa độ sâu của nước cho tia nước đi xa nhất, xa đúng bằng độ sâu của nước. Trong bể này, đó là lỗ giữa, với \qty{1.00}{m}.
+
+(c) Lỗ ở độ cao $D - H$ nằm ở độ sâu $D - (D - H) = H$ dưới mặt nước. Vậy hai lỗ đổi chỗ giá trị của $h$ và $H$ cho nhau, nên tích $hH$ và tầm xa $R$ không đổi. Tia nước ở cao hơn thì chậm hơn, nhưng rơi lâu hơn.
+:::
+
+::: answer exr:flu-lab-ratio
+(a) Tia nước ra khỏi lỗ với tốc độ \qty{1.72}{m/s} và rơi trong \qty{0.202}{s}. (b) Tầm xa theo lí thuyết là \qty{34.6}{cm}, còn tích cho \qty{34.7}{cm}, như nhau nếu tính đến sai số làm tròn. (c) Tầm xa trung bình là \qty{33.3}{cm}, và tỉ số là 0,96.
+:::
+
+::: solution exr:flu-lab-ratio
+(a) Theo @eq:flu-torricelli, tia nước ra khỏi lỗ với tốc độ $v = \sqrt{2 \times \const{g} \times \qty{0.15}{m}} = \qty{1.72}{m/s}$. Tia nước ra theo phương ngang, nên nó rơi \qty{0.20}{m} với vận tốc đầu theo phương thẳng đứng bằng không. Thời gian rơi là $t = \sqrt{2 \times \qty{0.20}{m}/\const{g}} = \qty{0.202}{s}$.
+
+(b) Tầm xa theo lí thuyết là $R = 2\sqrt{\qty{0.15}{m} \times \qty{0.20}{m}} = \qty{0.346}{m}$, tức \qty{34.6}{cm}. Để kiểm tra, $v t = \qty{1.72}{m/s} \times \qty{0.202}{s} = \qty{0.347}{m}$. Hai kết quả khác nhau chỉ vì $v$ và $t$ đã được làm tròn.
+
+(c) Giá trị trung bình của ba lần đo là $(\qty{33.0}{cm} + \qty{33.6}{cm} + \qty{33.2}{cm})/3 = \qty{33.3}{cm}$. Tỉ số của nó với tầm xa theo lí thuyết là $33{,}3/34{,}6 = 0{,}96$. Tia nước hụt khoảng 4 phần trăm, giống các tia nước ở @sec:flu-bottle-lab.
+:::
+
+::: answer exr:flu-lab-level
+(a) Tia nước ra khỏi lỗ với tốc độ \qty{1.98}{m/s}, và lưu lượng là \qty{2.49e-5}{m^3/s}, tức \qty{1.49}{L/min}. (b) Mực nước hạ với tốc độ \qty{3.2}{mm/s}, nên hạ \qty{2.0}{cm} mất \qty{6.3}{s}. (c) Tầm xa theo lí thuyết là \qty{31.0}{cm} lúc đầu và \qty{29.4}{cm} sau khi mực nước hạ. (d) Học sinh nhận được 0,95 và kết luận sai rằng tia nước mất 5 phần trăm tầm xa.
+:::
+
+::: solution exr:flu-lab-level
+(a) Theo @eq:flu-torricelli, tia nước ra khỏi lỗ với tốc độ $v = \sqrt{2 \times \const{g} \times \qty{0.20}{m}} = \qty{1.98}{m/s}$. Lỗ có diện tích $\pi \times (\qty{0.0040}{m})^2/4 = \qty{1.26e-5}{m^2}$. Vậy $Q = A v = \qty{1.26e-5}{m^2} \times \qty{1.98}{m/s} = \qty{2.49e-5}{m^3/s}$. Nhân với 1000 lít và với 60 giây, ta được \qty{1.49}{L/min}.
+
+(b) Chai có tiết diện $\pi \times (\qty{0.100}{m})^2/4 = \qty{7.85e-3}{m^2}$. Lượng nước ra khỏi lỗ mỗi giây lấy từ phần trên cùng của chai. Vậy mực nước hạ với tốc độ $Q/A = \qty{2.49e-5}{m^3/s}/\qty{7.85e-3}{m^2} = \qty{3.17e-3}{m/s}$, khoảng \qty{3.2}{mm/s}. Khi đó mực nước hạ \qty{2.0}{cm} mất $\qty{0.020}{m}/\qty{3.17e-3}{m/s} = \qty{6.3}{s}$.
+
+(c) Lúc đầu, $R = 2\sqrt{\qty{0.20}{m} \times \qty{0.12}{m}} = \qty{0.310}{m}$. Sau khi mực nước hạ, $h = \qty{0.18}{m}$, và $R = 2\sqrt{\qty{0.18}{m} \times \qty{0.12}{m}} = \qty{0.294}{m}$. Lỗ vẫn ở cùng độ cao, nên $H$ không đổi.
+
+(d) Học sinh chia tầm xa lúc cuối cho tầm xa theo lí thuyết lúc đầu. Với tia nước không mất năng lượng, phép chia này cho $29{,}4/31{,}0 = 0{,}95$, cũng bằng $\sqrt{0{,}18/0{,}20}$. Học sinh liền kết luận rằng tia nước mất 5 phần trăm tầm xa ở lỗ. Nhưng tia nước này không mất gì cả, và phần hụt đến từ cách đọc. Vì vậy hãy đọc $h$ và $R$ trong cùng một khung hình của video.
+:::
+
+::: answer exr:flu-lab-tall
+(a) Các lỗ có $h = \qty{23}{cm}$, \qty{15}{cm} và \qty{7}{cm}, và $H = \qty{13}{cm}$, \qty{21}{cm} và \qty{29}{cm}. (b) Tầm xa theo lí thuyết là \qty{34.6}{cm}, \qty{35.5}{cm} và \qty{28.5}{cm}, còn tầm xa trung bình là \qty{33.2}{cm}, \qty{34.1}{cm} và \qty{27.0}{cm}. (c) Các tỉ số là 0,96; 0,96; 0,95. (d) Sai số khoảng 3, 3 và 5 phần trăm. Các tia nước đạt 95 đến 96 phần trăm tầm xa theo lí thuyết, với sai số 3 đến 5 phần trăm.
+:::
+
+::: solution exr:flu-lab-tall
+(a) Độ sâu dưới vạch là $h = \qty{28}{cm}$ trừ đi độ cao của lỗ trên chai. Độ cao trên khay là $H = \qty{8}{cm}$ cộng với độ cao đó. Vậy lỗ dưới có $h = \qty{23}{cm}$ và $H = \qty{13}{cm}$. Lỗ giữa có \qty{15}{cm} và \qty{21}{cm}, còn lỗ trên có \qty{7}{cm} và \qty{29}{cm}.
+
+(b) Với lỗ dưới, $2\sqrt{hH} = 2\sqrt{\qty{23}{cm} \times \qty{13}{cm}} = \qty{34.6}{cm}$. Lỗ giữa và lỗ trên cho \qty{35.5}{cm} và \qty{28.5}{cm}. Tầm xa trung bình của các lần đo là \qty{33.2}{cm}, \qty{34.1}{cm} và \qty{27.0}{cm}.
+
+(c) Các tỉ số là $33{,}2/34{,}6 = 0{,}96$, $34{,}1/35{,}5 = 0{,}96$ và $27{,}0/28{,}5 = 0{,}95$.
+
+(d) Như ở @sec:flu-bottle-lab, hãy cộng các tỉ lệ sai số. Với lỗ dưới, \qty{0.5}{cm} là 1,5 phần trăm của \qty{33.2}{cm}. Sai số \qty{0.3}{cm} của $h$ là 1,3 phần trăm của \qty{23}{cm}, và $2\sqrt{hH}$ thay đổi một nửa chừng đó, tức 0,7 phần trăm. Tương tự, $H$ góp thêm 1,2 phần trăm, nên tổng cộng khoảng 3 phần trăm. Lỗ giữa cũng cho khoảng 3 phần trăm. Lỗ trên cho khoảng 5 phần trăm, vì \qty{0.3}{cm} là một phần lớn của độ sâu \qty{7}{cm}. Vậy nhóm có thể khẳng định rằng các tia nước đạt 95 đến 96 phần trăm tầm xa theo lí thuyết. Sai số là 3 đến 5 phần trăm. Cả ba lỗ đều hụt, như ở @sec:flu-bottle-lab.
+:::
+
+::: answer exr:flu-lab-tilt
+(a) và (b) Xem lời giải. (c) Độ nghiêng \qty{2}{°} chếch lên làm các tia nước dài thêm lần lượt khoảng 3,9; 2,6; 1,4 phần trăm. Khi đó tia nước của lỗ dưới đi được \qty{35.1}{cm}, đúng như tầm xa chính xác. (d) Lỗ dưới cần khoan cẩn thận nhất.
+:::
+
+::: hint exr:flu-lab-tilt
+Ở câu (a), độ cao của tia nước so với khay là $H + v\theta t - \frac{1}{2} g t^2$, và bằng không khi tia nước chạm khay. Đặt $t = t_0 + \delta$, rồi bỏ các số hạng nhỏ chứa $\theta\delta$ và $\delta^2$. Ở câu (b), dùng $v t_0 = 2\sqrt{hH}$ và $v^2/g = 2h$.
+:::
+
+::: solution exr:flu-lab-tilt
+(a) Lúc đầu tia nước có tốc độ $v\theta$ hướng lên và tốc độ $v$ theo phương ngang. Độ cao của tia nước so với khay là $H + v\theta t - \frac{1}{2} g t^2$, và độ cao này bằng không khi tia nước chạm khay. Đặt $t = t_0 + \delta$, với $\delta$ nhỏ:
+$$ H + v\theta (t_0 + \delta) - \tfrac{1}{2} g \left( t_0^2 + 2 t_0 \delta + \delta^2 \right) = 0 . $$
+Với tia nước nằm ngang, $H = \frac{1}{2} g t_0^2$, nên hai số hạng này triệt tiêu nhau. Các số hạng $v\theta\delta$ và $\frac{1}{2} g \delta^2$ là tích của hai số nhỏ, nên ta bỏ chúng đi. Phần còn lại là $v\theta t_0 - g t_0 \delta = 0$. Vậy $\delta = v\theta/g$, và $t \approx t_0 + v\theta/g$.
+
+(b) Theo phương ngang, tia nước chuyển động với tốc độ $v\cos\theta \approx v$, nên $R \approx v t_0 + v^2\theta/g$. Ở đây $v t_0 = \sqrt{2gh}\sqrt{2H/g} = 2\sqrt{hH}$, và $v^2/g = 2h$. Vậy
+$$ R \approx 2\sqrt{hH} + 2h\theta = 2\sqrt{hH}\left(1 + \theta\sqrt{h/H}\right) . $$
+
+(c) Đổi ra radian, \qty{2}{°} là $2 \times \pi/180 = 0{,}0349$. Các thừa số $\sqrt{h/H}$ của lỗ dưới, lỗ giữa và lỗ trên là 1,125; 0,739; 0,415. Vậy các tia nước dài thêm một phần bằng $0{,}0349 \times 1{,}125 = 0{,}039$, rồi 0,026 và 0,014. Đó là 3,9; 2,6; 1,4 phần trăm. Với lỗ dưới, $\qty{33.8}{cm} \times 1{,}039 = \qty{35.1}{cm}$, đúng bằng tầm xa chính xác.
+
+(d) Lỗ dưới có cột nước phía trên sâu nhất và nằm thấp nhất, nên thừa số $\sqrt{h/H}$ của nó lớn nhất. Chỉ nghiêng chếch lên \qty{1}{°} đã làm tia nước của nó dài thêm 2 phần trăm. Mức đó cỡ bằng sai số của một số đọc $R$. Vì vậy hãy khoan lỗ dưới cẩn thận nhất.
+:::
+
+::: answer exr:flu-mis-hose
+(a) Tia nước chuyển động với tốc độ \qty{7.35}{m/s}, và lưu lượng là \qty{17.0}{L/min}. (b) Áp suất trong ống là \qty{128}{kPa}. (c) Áp suất ở chính giữa vùng bị đập vào cũng khoảng \qty{128}{kPa}. (d) Học sinh đúng ở chỗ phần nước bị chặn lại ép mạnh lên bàn tay. Học sinh sai về chính tia nước: tia nước có áp suất của không khí, thấp hơn áp suất trong ống.
+:::
+
+::: solution exr:flu-mis-hose
+(a) Theo @eq:flu-continuity, tia nước chuyển động với tốc độ $\qty{0.90}{m/s} \times (2{,}0/0{,}70)^2 = \qty{7.35}{m/s}$. Ống tưới có tiết diện $\pi \times (\qty{0.020}{m})^2/4 = \qty{3.14e-4}{m^2}$. Vậy $Q = \qty{3.14e-4}{m^2} \times \qty{0.90}{m/s} = \qty{2.83e-4}{m^3/s}$, tức \qty{17.0}{L/min}.
+
+(b) Đầu vòi phun nằm ngang, nên các số hạng $\rho g h$ triệt tiêu nhau. Theo @eq:flu-bernoulli, áp suất trong ống lớn hơn áp suất trong tia nước một lượng
+$$ \tfrac{1}{2} \times \qty{1000}{kg/m^3} \times \left( (\qty{7.35}{m/s})^2 - (\qty{0.90}{m/s})^2 \right) = \qty{26.6}{kPa} . $$
+Vậy áp suất trong ống là $\qty{101}{kPa} + \qty{26.6}{kPa} = \qty{128}{kPa}$.
+
+(c) Ở chính giữa vùng bị đập vào, nước dừng lại. Phương trình Bernoulli viết từ tia nước tới điểm đó cho $p = p_0 + \frac{1}{2}\rho v^2 = \qty{101}{kPa} + \qty{27.0}{kPa} = \qty{128}{kPa}$. Đây là áp suất trong ống cộng với số hạng nhỏ $\frac{1}{2}\rho (\qty{0.90}{m/s})^2 = \qty{405}{Pa}$.
+
+(d) Học sinh đúng ở chỗ nước ép mạnh lên bàn tay, với áp suất vượt quá áp suất không khí khoảng \qty{27}{kPa}. Nhưng áp suất đó sinh ra khi nước bị chặn lại. Tia nước đang chuyển động có áp suất của không khí, \qty{101}{kPa}, thấp hơn áp suất trong ống. Nước trong ống chảy nhanh lên chính là nhờ áp suất phía sau nó cao hơn.
+:::
+
+::: answer exr:flu-mis-flask
+(a) Nước góp thêm \qty{1.77}{kPa} ở mỗi đáy. (b) Lực lên mỗi đáy là \qty{35.3}{N}. Nước trong lon nặng \qty{35.3}{N}, còn nước trong bình nặng \qty{17.7}{N}. (c) Thành nghiêng của bình đẩy nước xuống. (d) Mỗi tia nước ra khỏi lỗ với tốc độ \qty{1.88}{m/s}.
+:::
+
+::: solution exr:flu-mis-flask
+(a) Theo @eq:flu-depth, nước góp thêm $\rho g h = \qty{1000}{kg/m^3} \times \const{g} \times \qty{0.18}{m} = \qty{1766}{Pa}$, tức \qty{1.77}{kPa}, ở mỗi đáy. Độ sâu như nhau nên áp suất như nhau, dù hình dạng thế nào.
+
+(b) Theo @eq:flu-pressure, lực lên mỗi đáy là $F = pA = \qty{1766}{Pa} \times \qty{0.020}{m^2} = \qty{35.3}{N}$. Lon chứa \qty{3.6}{kg} nước, có trọng lượng $\qty{3.6}{kg} \times \const{g} = \qty{35.3}{N}$. Bình chứa \qty{1.8}{kg} nước, có trọng lượng \qty{17.7}{N}.
+
+(c) Nước ép lên thành nghiêng theo phương vuông góc với thành. Theo định luật 3 Newton, thành bình đẩy ngược lại lên nước, và lực đẩy này có một thành phần hướng xuống. Gộp lại, các thành phần này đẩy nước xuống với lực $\qty{35.3}{N} - \qty{17.7}{N} = \qty{17.6}{N}$. Đáy bình đỡ trọng lượng của nước cùng với lực đẩy này. Thành lon thẳng đứng, nên chỉ đẩy theo phương ngang.
+
+(d) Theo @eq:flu-torricelli, mỗi tia nước ra khỏi lỗ với tốc độ $v = \sqrt{2 \times \const{g} \times \qty{0.18}{m}} = \qty{1.88}{m/s}$. Tốc độ phụ thuộc vào độ sâu, không phụ thuộc vào hình dạng, nên ý nghĩ của học sinh ở đây cũng sai.
+:::

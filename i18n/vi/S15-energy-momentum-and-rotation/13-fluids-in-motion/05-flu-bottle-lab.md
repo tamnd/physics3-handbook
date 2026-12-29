@@ -79,7 +79,7 @@ Tầm xa mô phỏng ở @tbl:flu-lab-readings so với $2\sqrt{hH}$. Các chấ
 
 Sự cân bằng năng lượng ở @sec:flu-bernoulli giải thích kết quả. Nước ở mặt thoáng và nước trong tia ngay tại lỗ đều có áp suất $p_0$. Vì vậy phần giảm $\rho g h$ trên mỗi mét khối trở thành $\frac{1}{2}\rho v^2$, và $v = \sqrt{2gh}$.
 
-Bây giờ xét các sai số đọc. Sai số \qty{0.5}{cm} của $R$ bằng 1,5 phần trăm tầm xa của lỗ dưới. Sai số \qty{0.3}{cm} của $h$ bằng 1,6 phần trăm của \qty{19}{cm}, và $2\sqrt{hH}$ thay đổi bằng một nửa tỉ lệ đó, 0,8 phần trăm. Tương tự, \qty{0.3}{cm} của $H$ cho 1,0 phần trăm. Gộp lại, tỉ số của lỗ dưới chính xác tới khoảng 3 phần trăm, và tỉ số của lỗ giữa tới khoảng 4 phần trăm. Lỗ trên kém nhất: \qty{0.3}{cm} bằng 6 phần trăm độ sâu \qty{5}{cm} của lỗ, nên tỉ số chỉ chính xác tới khoảng 6 phần trăm.
+Bây giờ xét các sai số đọc. Sai số \qty{0.5}{cm} của $R$ bằng 1,5 phần trăm tầm xa của lỗ dưới. Sai số \qty{0.3}{cm} của $h$ bằng 1,6 phần trăm của \qty{19}{cm}, và $2\sqrt{hH}$ thay đổi bằng một nửa tỉ lệ đó, 0,8 phần trăm. Tương tự, \qty{0.3}{cm} của $H$ cho 1,0 phần trăm. Gộp lại, tỉ số của lỗ dưới chính xác tới khoảng 3 phần trăm, và tỉ số của lỗ giữa tới khoảng 4 phần trăm. Lỗ trên kém nhất: \qty{0.3}{cm} bằng 6 phần trăm độ sâu \qty{5}{cm} của lỗ, nên $2\sqrt{hH}$ thay đổi 3 phần trăm. Cộng thêm sai số của $R$ và $H$, tỉ số chỉ chính xác tới khoảng 6 phần trăm.
 
 Vậy các tia nước đạt 96 đến 97 phần trăm tầm xa theo lí thuyết, với sai số 3 đến 6 phần trăm. Phần hụt lớn cỡ các sai số, nên một lỗ riêng lẻ không chứng minh được nó. Tuy vậy, cả ba lỗ đều cho tầm xa ngắn hơn, và điều này cho thấy có sự mất năng lượng thật ở các lỗ. Kết quả $R = 2\sqrt{hH}$ đúng trong phạm vi vài phần trăm.
 

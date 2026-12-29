@@ -75,7 +75,7 @@ The simulated ranges of @tbl:flu-lab-readings against $2\sqrt{hH}$. The small do
 
 The energy balance of @sec:flu-bernoulli explains the result. The water at the level and the water in the jet at the hole both have the pressure $p_0$. So the drop $\rho g h$ in each cubic metre becomes $\frac{1}{2}\rho v^2$, and $v = \sqrt{2gh}$.
 
-Now look at the reading errors. An error of \qty{0.5}{cm} in $R$ is 1.5 per cent of the bottom range. An error of \qty{0.3}{cm} in $h$ is 1.6 per cent of \qty{19}{cm}, and $2\sqrt{hH}$ changes by half that share, 0.8 per cent. In the same way, \qty{0.3}{cm} in $H$ gives 1.0 per cent. Together, the ratio of the bottom hole is good to about 3 per cent, and that of the middle hole to about 4 per cent. The top hole is worst: \qty{0.3}{cm} is 6 per cent of its depth of \qty{5}{cm}, so its ratio is good only to about 6 per cent.
+Now look at the reading errors. An error of \qty{0.5}{cm} in $R$ is 1.5 per cent of the bottom range. An error of \qty{0.3}{cm} in $h$ is 1.6 per cent of \qty{19}{cm}, and $2\sqrt{hH}$ changes by half that share, 0.8 per cent. In the same way, \qty{0.3}{cm} in $H$ gives 1.0 per cent. Together, the ratio of the bottom hole is good to about 3 per cent, and that of the middle hole to about 4 per cent. The top hole is worst: \qty{0.3}{cm} is 6 per cent of its depth of \qty{5}{cm}, so $2\sqrt{hH}$ changes by 3 per cent. With the errors in $R$ and $H$, its ratio is good only to about 6 per cent.
 
 So the jets reach 96 to 97 per cent of the range from theory, give or take 3 to 6 per cent. The shortfall is about as large as the errors, so one hole cannot prove it. All three holes fall short, though, and this points to a real loss at the holes. The result $R = 2\sqrt{hH}$ holds to within a few per cent.
 
