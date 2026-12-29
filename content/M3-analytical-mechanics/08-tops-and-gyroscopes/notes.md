@@ -18,4 +18,4 @@ This chapter fixes the place of a top by the three Euler angles and writes its L
 
 ## Other books
 
-Goldstein, Poole and Safko [@goldstein2002classical] define the Euler angles, write the angular velocity through them, and then solve the heavy symmetric top with the same cubic in $\cos\theta$. Landau and Lifshitz [@landau1976] give the Euler angles and the heavy top in a few dense pages, with the condition for a top to sleep. Taylor [@taylor2005] treats the Euler angles, the Lagrangian of the top and its steady precession at the level of this chapter, with worked numbers.
+Goldstein, Poole and Safko [@goldstein2002classical] define the Euler angles and write the angular velocity through them. They then solve the heavy symmetric top with the same cubic in $\cos\theta$. Landau and Lifshitz [@landau1976] give the Euler angles and the heavy top in a few dense pages, with the condition for a top to sleep. Taylor [@taylor2005] treats the Euler angles, the Lagrangian of the top and its steady precession at the level of this chapter, with worked numbers.

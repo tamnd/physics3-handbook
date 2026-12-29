@@ -32,8 +32,8 @@ def heavy(c):
     c.segment3(5.6 * E3, 7.0 * E3, color="ink", width=style.VECTOR, arrow=True)
     c.label(7.0 * E3, r"\mathbf{e}_3", pos="right", gap=2)
     cm = 3.0 * E3
-    c.path(c.P([cm, cm + (0, 0, -1.4)]), color="accent", width=style.VECTOR, arrow="->")
-    c.label(cm + (0, 0, -0.9), "mg", pos="right", color="accent", gap=2)
+    c.path(c.P([cm, cm + (0, 0, -2.0)]), color="accent", width=style.VECTOR, arrow="->")
+    c.label(cm + (0, 0, -1.9), "mg", pos="right", color="accent", gap=3)
     c.point(cm, r=1.8)
     c.label(cm, "C", pos="above left", gap=3)
     c.path(c.P([(0, 0, 0), 1.5 * TAU]), color="ink", width=style.VECTOR, arrow="->")

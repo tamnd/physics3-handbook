@@ -2,8 +2,8 @@
 title: Summary
 ---
 
-- Three turns fix the way a body with a fixed point is turned: by $\phi$ about $z$, by $\theta$ about the line of nodes $n$, and by $\psi$ about the axis $\mathbf{e}_3$. The matrix is $\mathsf{R} = \mathsf{R}_z(\phi)\,\mathsf{R}_x(\theta)\,\mathsf{R}_z(\psi)$, and its third column is $\mathbf{e}_3 = (\sin\theta\sin\phi, -\sin\theta\cos\phi, \cos\theta)$.
-- On a top, $\theta$ is the tilt, a change of $\phi$ is the precession, a change of $\theta$ the nutation, and a change of $\psi$ the spin.
+- Three turns place a body with a fixed point: $\phi$ about $z$, $\theta$ about the line of nodes $n$, and $\psi$ about the axis $\mathbf{e}_3$. The matrix is $\mathsf{R} = \mathsf{R}_z(\phi)\,\mathsf{R}_x(\theta)\,\mathsf{R}_z(\psi)$, and its third column is $\mathbf{e}_3 = (\sin\theta\sin\phi, -\sin\theta\cos\phi, \cos\theta)$.
+- On a top, $\theta$ is the tilt. A change of $\phi$ is the precession, a change of $\theta$ the nutation, and a change of $\psi$ the spin.
 - The rates add as $\boldsymbol\omega = \dot\phi\,\hat{\mathbf{z}} + \dot\theta\,\mathbf{n} + \dot\psi\,\mathbf{e}_3$. In body axes $\omega_1^2 + \omega_2^2 = \dot\theta^2 + \dot\phi^2\sin^2\theta$ and $\omega_3 = \dot\phi\cos\theta + \dot\psi$. The model top at 100 turns a second, precessing at \qty{1.044}{rad/s} at $30^\circ$, has $\boldsymbol\omega$ within $0.048^\circ$ of its axis.
 - The map from the rates to $\boldsymbol\omega$ has the determinant $-\sin\theta$. At $\theta = 0$ only $\phi + \psi$ counts. This is the gimbal lock of a gyroscope whose rotor axis lines up with its outer axis.
 - The heavy symmetric top has $\mathcal{L} = \tfrac12 I_1(\dot\theta^2 + \dot\phi^2\sin^2\theta) + \tfrac12 I_3(\dot\psi + \dot\phi\cos\theta)^2 - mgl\cos\theta$, with $I_1$ about the tip. The model top, a disc of \qty{50}{g} and \qty{3.0}{cm} with its centre \qty{3.0}{cm} up, has $I_3 = \qty{2.25e-5}{kg m^2}$, $I_1 = \qty{5.625e-5}{kg m^2}$ and $mgl = \qty{0.01471}{J}$.

@@ -48,7 +48,7 @@ def turns(a, b, c):
     b.caption = r"turn by $\theta$ about $n$"
 
     axes(c, B, ("n", "y''", r"\mathbf{e}_3"), "muted", ("below left", "above right", "above left"))
-    axes(c, C, (r"\mathbf{e}_1", r"\mathbf{e}_2", ""), "ink", ("below", "right", "above"), skip=(2,))
+    axes(c, C, (r"\mathbf{e}_1", r"\mathbf{e}_2", ""), "ink", ("right", "right", "above"), skip=(2,))
     m = k.arc3(c, (0, 0, 0), B[:, 0], C[:, 0], 0.55)
     c.label(m, r"\psi", pos="right", gap=1.5)
     c.caption = r"turn by $\psi$ about $\mathbf{e}_3$"

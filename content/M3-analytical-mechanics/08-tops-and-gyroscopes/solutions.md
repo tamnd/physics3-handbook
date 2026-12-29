@@ -26,7 +26,7 @@ title: Solutions
 
 ::: answer chk:gyr-effective
 1. In $\mathcal{L}$ the term of the swing is part of $K$, with a plus sign. Put in there, it acts as minus a potential. The barrier at the vertical turns into a pit, which would draw the axis toward the vertical.
-2. Since $(1 - \cos\theta)/\sin\theta = \tan(\theta/2)$, the potential is $V = p_\psi^2\tan^2(\theta/2)/2I_1 + mgl\cos\theta$, and $V(0) = mgl$ is finite. The axis can reach the vertical and stand there. The top can sleep upright.
+2. Since $(1 - \cos\theta)/\sin\theta = \tan(\theta/2)$, the potential is $V = p_\psi^2\tan^2(\theta/2)/2I_1 + mgl\cos\theta$, and $V(0) = mgl$ is finite. The axis can reach the vertical and stand there. Whether it stays there is a question of the spin.
 3. The two turning points coincide, so the tilt stays fixed. The axis precesses steadily.
 :::
 
@@ -47,7 +47,7 @@ title: Solutions
 
 (b) @eq:gyr-axis gives $\mathbf{e}_3 = (\sin90^\circ\sin90^\circ, -\sin90^\circ\cos90^\circ, \cos90^\circ) = (1, 0, 0)$ and $\mathbf{n} = (0, 1, 0)$. With $\psi = 0$ the last turn does nothing, so $\mathbf{e}_1 = \mathbf{n}$, as found.
 
-(c) $\mathsf{R}_x(\theta)$ sends $(0, 0, 1)$ to $(0, -\sin\theta, \cos\theta)$, and $\mathsf{R}_z(\phi)$ sends that to $(\sin\theta\sin\phi, -\sin\theta\cos\phi, \cos\theta)$. The third column of $\mathsf{R}$ is $\mathsf{R}$ applied to $(0, 0, 1)$. $\mathsf{R}_z(\psi)$ leaves $(0, 0, 1)$ as it is, since it turns about that very axis.
+(c) $\mathsf{R}_x(\theta)$ sends $(0, 0, 1)$ to $(0, -\sin\theta, \cos\theta)$, and $\mathsf{R}_z(\phi)$ sends that to $(\sin\theta\sin\phi, -\sin\theta\cos\phi, \cos\theta)$. The third column of $\mathsf{R}$ is $\mathsf{R}$ applied to $(0, 0, 1)$. $\mathsf{R}_z(\psi)$ leaves $(0, 0, 1)$ as it is, since it turns about that same axis.
 :::
 
 ::: answer exr:gyr-omega-room
@@ -114,6 +114,10 @@ title: Solutions
 (b) $T_\theta \approx 2\pi/\sqrt{\beta u_3} \approx 2\pi/a$. (c) \qty{0.0250}{s} and \qty{0.125}{s}.
 :::
 
+::: hint exr:gyr-period
+For (a), the substitution turns the square root into $(u_0 - u_2)\sin s\cos s$. For (b), take $u_3 - u \approx u_3$ and use $u_3 \approx 2\lambda$ from @ex:gyr-let-go.
+:::
+
 ::: solution exr:gyr-period
 (a) With $u = u_2 + (u_0 - u_2)\sin^2 s$, $\mathrm{d}u = 2(u_0 - u_2)\sin s\cos s\,\mathrm{d}s$, and $(u_0 - u)(u - u_2) = (u_0 - u_2)^2\sin^2 s\cos^2 s$. The integrand becomes $2\,\mathrm{d}s$, from $s = 0$ to $\pi/2$, and the integral is $\pi$.
 
@@ -131,7 +135,7 @@ title: Solutions
 
 (b) The ratio is $4.433/2.112 = 2.099$. The slow root exceeds $mgl/(I_3\omega_3)$ by the share $I_1\,mgl\cos\theta/(I_3\omega_3)^2$, which is $5.7\%$ at the slower spin and $1.4\%$ at the faster. So halving the spin a little more than doubles the rate.
 
-(c) $\dot\phi_+ = \qty{68.12}{rad/s}$ and \qty{142.99}{rad/s}. The product of the two roots does not depend on the spin, so the fast rates have the same ratio as the slow ones, the other way round.
+(c) $\dot\phi_+ = \qty{68.12}{rad/s}$ and \qty{142.99}{rad/s}. The product of the two roots does not depend on the spin. So the fast rates have the same ratio as the slow ones, the other way round.
 :::
 
 ::: answer exr:gyr-cone

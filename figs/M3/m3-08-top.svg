@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.84pt" height="177.63pt" viewBox="0 0 227.84 177.63">
 <!-- figure m3-08-top from figs/M3/m3-08-top.py, function heavy; fig:gyr-heavy -->
-<metadata id="m3-figure">{"name": "m3-08-top", "source": "figs/M3/m3-08-top.py", "function": "heavy", "labels": ["fig:gyr-heavy"], "sha256": "8b7d9d41f2e3b8906e2984d2680b3aded4d547f069c32d9ee52c202677f8e1b1", "alt": "A top with its tip O fixed on a table and its axis e 3 leaning 30 degrees from the vertical z. A dot C on the axis, at the centre of the disc, is at the distance l from O. At the top of the spindle a dashed vertical and the axis make the angle theta. A red arrow m g points straight down from C. From O a black arrow tau, the torque, lies level in the table along the dashed line n, at right angles to the axis and to the vertical."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-top", "source": "figs/M3/m3-08-top.py", "function": "heavy", "labels": ["fig:gyr-heavy"], "sha256": "5d01e7577f1ab4abd96281c7074c85df910a10788656ca895d0c978f4d87b45f", "alt": "A top with its tip O fixed on a table and its axis e 3 leaning 30 degrees from the vertical z. A dot C on the axis, at the centre of the disc, is at the distance l from O. At the top of the spindle a dashed vertical and the axis make the angle theta. A red arrow m g points straight down from C. From O a black arrow tau, the torque, lies level in the table along the dashed line n, at right angles to the axis and to the vertical."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -274,8 +274,8 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 91.62 -161.12 L 129.97 -150.44 " transform="matrix(0.998, 0, 0, -0.998, -38.842, -3.109)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 148.99 -110.18 L 151.51 -112.85 " transform="matrix(0.998, 0, 0, -0.998, -38.842, -3.109)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 152.45 -102.87 L 154.97 -105.54 " transform="matrix(0.998, 0, 0, -0.998, -38.842, -3.109)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 173.74 -100.12 L 173.74 -124.78 " transform="matrix(0.998, 0, 0, -0.998, -38.842, -3.109)"/>
-<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0, 0.998, 0.998, 0, 134.534, 119.55)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 173.74 -100.12 L 173.74 -136.57 " transform="matrix(0.998, 0, 0, -0.998, -38.842, -3.109)"/>
+<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0, 0.998, 0.998, 0, 134.534, 131.318)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 152.99 -144.03 L 184.81 -135.18 " transform="matrix(0.998, 0, 0, -0.998, -38.842, -3.109)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.961, -0.267, -0.267, -0.961, 143.79, 132.289)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 191.71 -40.45 L 191.91 -40.51 L 192.1 -40.59 L 192.5 -40.76 L 192.73 -40.85 L 192.93 -40.93 L 193.13 -41.02 L 193.33 -41.13 L 193.52 -41.21 L 193.92 -41.44 L 194.15 -41.56 L 194.34 -41.67 L 194.54 -41.81 L 194.94 -42.04 L 195.14 -42.18 L 195.54 -42.46 L 195.73 -42.6 L 195.93 -42.75 L 196.13 -42.89 L 196.33 -43.06 L 196.5 -43.2 L 196.7 -43.37 L 196.9 -43.54 L 197.1 -43.71 L 197.26 -43.88 L 197.46 -44.05 L 197.66 -44.22 L 198.03 -44.59 L 198.2 -44.76 L 198.4 -44.96 L 198.57 -45.16 L 198.77 -45.36 L 198.94 -45.55 L 199.11 -45.75 L 199.31 -45.95 " transform="matrix(0.998, 0, 0, -0.998, -38.842, -3.109)"/>
@@ -295,10 +295,10 @@
 <use xlink:href="#glyph-2-0" x="170.16" y="41.257"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="138.205" y="115.326"/>
+<use xlink:href="#glyph-0-2" x="139.194" y="134.929"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-3" x="144.593" y="115.326"/>
+<use xlink:href="#glyph-0-3" x="145.583" y="134.929"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="125.166" y="92.902"/>

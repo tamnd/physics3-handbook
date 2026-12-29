@@ -3,10 +3,10 @@ title: Tops and gyroscopes
 ---
 
 ::: figure fig:gyr-opening {fig=m3-08-opening width=1}
-A top of \qty{50}{g}, a disc of radius \qty{3.0}{cm} with its centre \qty{3.0}{cm} above the tip, spun at 20 turns a second and let go at rest with its axis $30^\circ$ from the vertical. (a) The path of the end of its spindle for one turn round the vertical. (b) The same path seen from above. The axis dips to $38.1^\circ$ and comes back every \qty{0.153}{s}, and it goes round once in \qty{1.10}{s}.
+A top of \qty{50}{g}, a disc of radius \qty{3.0}{cm} with its centre \qty{3.0}{cm} above the tip. It is spun at 20 turns a second and let go at rest, its axis $30^\circ$ from the vertical. (a) The path of the end of its spindle for one turn round the vertical. (b) The same path seen from above. The axis dips to $38.1^\circ$ and comes back every \qty{0.153}{s}, and it goes round once in \qty{1.10}{s}.
 :::
 
-Spin a top on a table and let it go with its axis leaning. Gravity pulls its centre of mass down, and a top that does not spin falls over at once. The spinning top does not fall. Its axis moves slowly round the vertical, and it nods a little as it goes. In @fig:gyr-opening the axis drops by $8^\circ$, rises again, and draws a ring of seven arches in each turn. The axis of the Earth does the same, slowly. It goes round once in about 26 000 years, and it nods with a period of 18.6 years.
+Spin a top on a table and let it go with its axis leaning. Gravity pulls its centre of mass down, and a top that does not spin falls over at once. The spinning top does not fall. Its axis moves slowly round the vertical, and it nods a little as it goes. In @fig:gyr-opening the axis drops by $8^\circ$, rises again, and draws a ring of seven arches in each turn. The axis of the Earth also goes round, slowly, once in about 26 000 years. It nods too, every 18.6 years, but for another reason: the plane of the Moon's orbit turns.
 
 M1 found the rate of this turn for a fast gyroscope, $\Omega = Mgd/(I\omega)$ (@eq:precession-rate). It took only the spin part of the angular momentum and left the rest out. M1 also saw the nod in a simulation (@fig:nutation-path), but it could not say where the nod comes from. Why does a top not fall, and what sets the size of its nod? This chapter answers with the whole motion, slow spins and nods included.
 
@@ -30,7 +30,7 @@ This chapter uses the angular velocity, the principal moments, cyclic coordinate
 
 ::: check chk:gyr-ready
 1. A frame turns about $z$ at the rate $\Omega$, and a wheel turns in it about the frame's axis $x$ at the rate $\omega$. Give the angular velocity of the wheel at the instant when the frame's $x$ lies along the room's $x$.
-2. A uniform disc of mass $m$ and radius $R$ is mounted at right angles on a light rod, at the distance $l$ from the end of the rod. Give its moment of inertia about the rod, and about a line through the end of the rod at right angles to it.
+2. A uniform disc of mass $m$ and radius $R$ sits at right angles on a light rod, at the distance $l$ from its end. Give its moment of inertia about the rod, and about a line through the end of the rod at right angles to it.
 3. A Lagrangian is $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\phi^2) - U(r)$. Which coordinate is cyclic, and what is its momentum?
 4. For the Lagrangian of question 3, write the energy with the constant momentum in place of $\dot\phi$. Which function of $r$ plays the part of the potential?
 5. A wheel with $I = \qty{0.18}{kg m^2}$ spins at \qty{62.8}{rad/s} on a level axle held at one end, with its centre \qty{0.20}{m} out. Its mass is \qty{2.0}{kg}. Find its rate of precession by @eq:precession-rate.
