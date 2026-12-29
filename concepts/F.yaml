@@ -1319,6 +1319,26 @@
     vi: hàm Hamilton bóng
   home: F5/07-hamiltonian-integrators/03-ham-energy
   prerequisites: [energy-drift]
+- id: partial-pivoting
+  term:
+    en: partial pivoting
+    vi: chọn phần tử trội theo cột
+  home: F5/08-linear-algebra/01-lin-elimination
+  prerequisites: []
+- id: lu-factorization
+  term:
+    en: LU factorization
+    vi: phân tích LU
+  home: F5/08-linear-algebra/02-lin-lu
+  prerequisites: [partial-pivoting]
+- id: condition-number
+  term:
+    en: condition number
+    vi: số điều kiện
+  forms:
+    en: [condition numbers]
+  home: F5/08-linear-algebra/03-lin-condition
+  prerequisites: []
 - id: bayes-theorem
   term:
     en: Bayes' theorem

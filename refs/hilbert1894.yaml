@@ -1,0 +1,11 @@
+key: hilbert1894
+type: article
+authors: [David Hilbert]
+title: Ein Beitrag zur Theorie des Legendre'schen Polynoms
+journal: Acta Mathematica
+volume: 18
+pages: 155-159
+year: 1894
+doi: 10.1007/BF02418278
+open: false
+note: Hilbert met the matrix with entries 1/(i + j - 1) when he fitted polynomials on an interval by least squares, and computed its determinant. F5 Chapter 8 uses it as the standard ill-conditioned matrix.

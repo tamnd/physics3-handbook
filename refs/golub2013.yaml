@@ -1,0 +1,11 @@
+key: golub2013
+type: book
+authors: [Gene H. Golub, Charles F. Van Loan]
+title: Matrix Computations
+edition: 4
+publisher: Johns Hopkins University Press
+address: Baltimore
+year: 2013
+isbn: 978-1-4214-0794-4
+open: false
+note: The reference book of numerical linear algebra. F5 Chapter 8 takes from it the operation counts of elimination and of the triangular solves, and the algorithm for tridiagonal systems.

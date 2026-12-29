@@ -1,0 +1,12 @@
+key: wilkinson1961
+type: article
+authors: [J. H. Wilkinson]
+title: Error analysis of direct methods of matrix inversion
+journal: Journal of the ACM
+volume: 8
+number: 3
+pages: 281-330
+year: 1961
+doi: 10.1145/321075.321076
+open: false
+note: Wilkinson showed that elimination with partial pivoting gives the exact solution of a nearby system, the backward view of rounding error, and bounded the growth of the numbers during elimination. F5 Chapter 8 takes both from it.
