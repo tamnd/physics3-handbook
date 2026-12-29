@@ -37,7 +37,7 @@ YEARS = [int(r["date_julian"][:4]) for r in OPP]
 LON = [float(r["lon_deg"]) for r in OPP]               # observed longitude, chapter 15
 MEAN = [float(r["mean_lon_deg"]) for r in OPP]         # mean longitude, chapter 15
 RES = [int(r["computed_minus_observed_arcsec"]) / 60 for r in OPP]   # chapter 18, minutes, our sign
-APHELION = 148 + 44 / 60                               # chapter 18, p. 254
+APHELION = 148 + 44 / 60                               # chapter 18, the aphelion of 1582, p. 253
 
 VIC = (0.11332, 0.07232)
 BIS = (0.09282, 0.09282)
@@ -111,6 +111,23 @@ def _worst(model):
 assert round(_worst(BIS)[0], 2) == 7.83 and round(_worst(VIC)[0], 2) == 1.17
 assert round(max(abs(against_ellipse(k / 2, BIS)[1]) for k in range(720)), 4) == 0.0043
 assert round(max(abs(against_ellipse(k / 2, VIC)[1]) for k in range(720)), 4) == 0.0207
+
+# Kepler's test of chapter 18 (pp. 253 to 255) adds 3' 55" to each mean longitude of the table, his correction of
+# Tycho's mean longitudes in chapter 16 (p. 249), and takes the aphelion of each year, 148 deg 44' 27" for 1582.
+MEAN_FIX = (3 + 55 / 60) / 60
+APH_1582 = 148 + 44 / 60 + 27 / 3600
+
+
+def place_1582(model: tuple[float, float], fix: float = MEAN_FIX) -> float:
+    """Longitude (degrees) of the opposition of 1582 in a circle model, from the mean longitude of p. 241."""
+    return math.degrees(circle(math.radians(MEAN[1] + fix - APH_1582), *model)[0]) + APH_1582
+
+
+# minutes past Cancer 0: vicarious 16 deg 57.1' (Kepler 16 deg 57' 4", p. 253); bisected 17 deg 3.2' (Kepler 17 deg
+# 4 3/4', p. 258); without the 3' 55" both come out 3.4' smaller
+assert round((place_1582(VIC) - 90) * 60, 1) == 1017.1 and round((place_1582(BIS) - 90) * 60, 1) == 1023.2
+assert round((place_1582(VIC) - place_1582(VIC, 0)) * 60, 1) == 3.4
+assert round((place_1582(BIS) - place_1582(BIS, 0)) * 60, 1) == 3.4
 
 # ---------------------------------------------------------------------------------------------- Jupiter
 STARS = _read(SID)

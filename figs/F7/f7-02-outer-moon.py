@@ -42,4 +42,4 @@ def outer_moon(c):
     k = max(range(len(CAL)), key=lambda i: CAL[i][1] if 5 < CAL[i][0] < 15 else -99)
     k = max(range(len(CAL)), key=lambda i: CAL[i][1] if CAL[i][0] > CAL[k][0] + 10 else -99)
     c.text((CAL[k][0], 2.0), "Callisto", pos="above", gap=0)
-    c.text((T1 - 1, -15), "s = 1.35′", pos="above left", gap=3)
+    c.text((T1 - 1, -15), "$s = 1.35'$", pos="above left", gap=3)

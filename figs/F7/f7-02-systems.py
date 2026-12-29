@@ -66,9 +66,9 @@ def systems(a, b):
     for name, r in R.items():
         b.circle(SUN_T, r, color="ink", width=0.5)
     b.point((0, 0), color="ink", r=1.8)
-    b.text((0, 0), "Earth", pos="below", gap=3, halo=True)
+    b.text((0, 0), "Earth", pos="below left", gap=3, halo=True)
     b.point(SUN_T, color="ink", r=2.6)
-    b.text(SUN_T, "Sun", pos="below", gap=3, halo=True)
+    b.text(SUN_T, "Sun", pos="below right", gap=3, halo=True)
     b.point(MARS_T, color="ink", r=1.8)
     b.text(MARS_T, "Mars", pos="above right", gap=2, halo=True)
     b.arrow((0, 0), MARS_T, color="accent", width=0.9)

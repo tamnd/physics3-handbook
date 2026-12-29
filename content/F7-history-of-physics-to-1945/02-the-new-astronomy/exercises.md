@@ -41,11 +41,11 @@ Use @tbl:nas-oppositions. (a) Write the longitudes of oppositions I and V in deg
 :::
 
 ::: exercise exr:nas-mean-motion (The period of Mars from two rows) {level=2 kind=data}
-Oppositions I and XII of @tbl:nas-oppositions are 8 531 days apart, counting from the start of each Julian day. (a) Check the day count. (b) About how many turns did Mars make between them? Use the mean longitudes to find the exact angle. (c) Find the period of Mars. (d) The hours of the two rows are left out of the day count. How much could that change the period?
+Oppositions I and XII of @tbl:nas-oppositions are 8 531 days apart, counting from the start of each Julian day. (a) Check the day count. (b) About how many turns did Mars make between them? Use the mean longitudes to find the exact angle. (c) Find the period of Mars. (d) The table also gives the hours of the two oppositions. Add them to the day count and find the period again.
 :::
 
 ::: exercise exr:nas-inequality (The swing of Mars about its mean place) {level=2 kind=data}
-@fig:exr-nas-inequality plots the true minus the mean longitude of the twelve oppositions of @tbl:nas-oppositions against the mean longitude. For a small eccentricity $e$, the difference is close to $2e \sin(L - L_\mathrm{p})$ in radians. Here $L$ is the mean longitude and $L_\mathrm{p}$ the longitude of the perihelion. (a) Read the amplitude from the figure and estimate $e$. (b) Where does the curve cross zero going up? That is the perihelion. Find the aphelion and compare it with Kepler's 148°44′ [@kepler1860, p. 254]. (c) Compare your $e$ with Kepler's 0.09264 [@kepler1860, p. 328].
+@fig:exr-nas-inequality plots the true minus the mean longitude of the twelve oppositions of @tbl:nas-oppositions against the mean longitude. For a small eccentricity $e$, the difference is close to $2e \sin(L - L_\mathrm{p})$ in radians. Here $L$ is the mean longitude and $L_\mathrm{p}$ the longitude of the perihelion. (a) Read the amplitude from the figure and estimate $e$. (b) Where does the curve cross zero going up? That is the perihelion, the point of the orbit nearest to the Sun. Find the aphelion and compare it with Kepler's 148°44′ for 1582 [@kepler1860, p. 253]. (c) Compare your $e$ with Kepler's 0.09264 [@kepler1860, p. 328].
 :::
 
 ::: figure fig:exr-nas-inequality {fig=f7-02-exr-inequality width=0.8 alt="A graph of true minus mean longitude in degrees, from minus 12 to plus 12, against the mean longitude from 0 to 360 degrees. Twelve hollow marks lie between minus 10 and plus 10.7 degrees. An accent sine curve of amplitude about 10.4 degrees passes near them. It crosses zero going up near 329 degrees and going down near 149 degrees."}

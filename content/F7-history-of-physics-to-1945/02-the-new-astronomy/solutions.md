@@ -65,11 +65,11 @@ title: Solutions
 :::
 
 ::: answer exr:nas-mean-motion
-(a) 8 531 days. (b) 12 turns and $151.1781°$, so $4471.1781°$. (c) $\qty{686.879}{d}$. (d) About $\qty{0.08}{d}$ for each day.
+(a) 8 531 days. (b) 12 turns and $151.1781°$, so $4471.1781°$. (c) $\qty{686.879}{d}$. (d) $\qty{686.929}{d}$.
 :::
 
 ::: solution exr:nas-mean-motion
-(a) From 18 November 1580 to 18 November 1604 are 24 Julian years, $24 \times 365.25 = 8766$ days. From 28 March to 18 November 1604 are $3 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 18 = 235$ days. So the gap is $8766 - 235 = 8531$ days. (b) With a period near 687 days, $8531/687 \approx 12.4$, so Mars made 12 whole turns and a part. The mean longitudes give the part: $207.0033° - 55.8253° = 151.1781°$. The whole angle is $12 \times 360° + 151.1781° = 4471.1781°$. (c) $T = 8531 \times 360/4471.1781 = \qty{686.879}{d}$. (d) The times of the two rows are hours of the printed days, and they differ by less than a day. A change of one day in the gap changes $T$ by $360/4471.1781 = \qty{0.081}{d}$. So the period is $\qty{686.9}{d} \pm \qty{0.1}{d}$. The modern mean motion gives $\qty{686.980}{d}$ [@standish2026], inside that range.
+(a) From 18 November 1580 to 18 November 1604 are 24 Julian years, $24 \times 365.25 = 8766$ days. From 28 March to 18 November 1604 are $3 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 18 = 235$ days. So the gap is $8766 - 235 = 8531$ days. (b) With a period near 687 days, $8531/687 \approx 12.4$, so Mars made 12 whole turns and a part. The mean longitudes give the part: $207.0033° - 55.8253° = 151.1781°$. The whole angle is $12 \times 360° + 151.1781° = 4471.1781°$. (c) $T = 8531 \times 360/4471.1781 = \qty{686.879}{d}$. (d) Opposition I fell at 1 h 31 min and opposition XII at 16 h 23 min, so the gap is longer by 14 h 52 min, or $\qty{0.6194}{d}$. With $\qty{8531.6194}{d}$, $T = 8531.6194 \times 360/4471.1781 = \qty{686.929}{d}$. The modern mean motion gives $\qty{686.980}{d}$ [@standish2026], so the hours bring the period from 0.101 d to 0.051 d of it.
 :::
 
 ::: answer exr:nas-inequality
@@ -77,7 +77,7 @@ title: Solutions
 :::
 
 ::: solution exr:nas-inequality
-(a) The fitted amplitude is $10.40° = 0.1816$ rad. So $2e = 0.1816$ and $e = 0.0908$. (b) The curve crosses zero going up at $L = 329.0°$, the perihelion. The aphelion is opposite, at $149.0°$. Kepler's aphelion, 148°44′, is $148.74°$, a quarter of a degree away. (c) $0.0908$ is 2 percent below $0.09264$. The formula keeps only the terms of first order in $e$. The next term, $\tfrac{5}{4}e^2 \sin 2(L - L_\mathrm{p})$, reaches about $0.6°$, and the points scatter about the sine by $0.43°$. We fitted the same sine to the exact motion on Kepler's ellipse, at the same twelve mean longitudes. It also gives an amplitude of $10.40°$. So the shortfall comes from the terms left out of the formula and from the spacing of the twelve points, not from the observations.
+(a) The fitted amplitude is $10.40° = 0.1816$ rad. So $2e = 0.1816$ and $e = 0.0908$. (b) The curve crosses zero going up at $L = 329.0°$, the perihelion. The aphelion is opposite, at $149.0°$. Kepler's aphelion for 1582, 148°44′, is $148.74°$, a quarter of a degree away. (c) $0.0908$ is 2 percent below $0.09264$. The formula keeps only the terms of first order in $e$. The next term, $\tfrac{5}{4}e^2 \sin 2(L - L_\mathrm{p})$, reaches about $0.6°$, and the points scatter about the sine by $0.43°$. We fitted the same sine to the exact motion on Kepler's ellipse, at the same twelve mean longitudes. It also gives an amplitude of $10.40°$. So the shortfall comes from the terms left out of the formula and from the spacing of the twelve points, not from the observations.
 :::
 
 ::: answer exr:nas-lunula-modern

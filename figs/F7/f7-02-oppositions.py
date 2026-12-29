@@ -1,8 +1,8 @@
 """F7, Chapter 2, fig:nas-oppositions, Section 2 (Twelve oppositions). The twelve oppositions of Mars of Kepler's
 table in chapter 15 (Frisch, Opera omnia III, 1860, p. 241) as directions from the Sun, on a circle of radius 1
 because the table gives no distances. Hollow marks: the observed longitudes. Filled ticks: the mean longitudes of
-the same table, each joined to its hollow mark by an arc. The dashed line is the aphelion of chapter 18, 148 degrees
-44 minutes (p. 254). Longitude is counted counterclockwise from 0 degrees of Aries, on +x."""
+the same table, each joined to its hollow mark by an arc. The dashed line is the aphelion, 148 degrees 44 minutes,
+Kepler's value for 1582 in chapter 18 (p. 253). Longitude is counted counterclockwise from 0 degrees of Aries, on +x."""
 
 import math
 import os

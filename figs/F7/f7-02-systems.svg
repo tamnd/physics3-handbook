@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.16pt" height="205.55pt" viewBox="0 0 363.16 205.55">
 <!-- figure f7-02-systems from figs/F7/f7-02-systems.py, function systems; fig:nas-systems -->
-<metadata id="m3-figure">{"name": "f7-02-systems", "source": "figs/F7/f7-02-systems.py", "function": "systems", "labels": ["fig:nas-systems"], "sha256": "35f60b2ff7c3e7f636891f94ea83bf2a0bee84a5cd55e2e16e7729018e392269", "alt": "Two panels side by side. The left panel is labelled Copernicus 1543 and has the Sun at the centre, with circles for Mercury, Venus, the Earth with a small circle of the Moon, Mars, Jupiter and Saturn around it. The right panel is labelled Tycho 1588 and has the Earth at the centre with a small circle for the Moon and a larger circle for the Sun around the Earth. On the Sun's circle sits the Sun, with small circles for Mercury and Venus around it and larger circles for Mars, Jupiter and Saturn around it. The circle of Mars crosses the circle of the Sun and encloses the Earth. Both panels have an outer ring labelled stars. The points of the Sun, the Earth and Mars are labelled, and in each panel an accent arrow runs from the Earth to Mars."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-systems", "source": "figs/F7/f7-02-systems.py", "function": "systems", "labels": ["fig:nas-systems"], "sha256": "a44c6c5ddc5692c6fd2f876527cdcad41c2dd70a2959a89bc85f794efee83f18", "alt": "Two panels side by side. The left panel is labelled Copernicus 1543 and has the Sun at the centre, with circles for Mercury, Venus, the Earth with a small circle of the Moon, Mars, Jupiter and Saturn around it. The right panel is labelled Tycho 1588 and has the Earth at the centre with a small circle for the Moon and a larger circle for the Sun around the Earth. On the Sun's circle sits the Sun, with small circles for Mercury and Venus around it and larger circles for Mars, Jupiter and Saturn around it. The circle of Mars crosses the circle of the Sun and encloses the Earth. Both panels have an outer ring labelled stars. The points of the Sun, the Earth and Mars are labelled, and in each panel an accent arrow runs from the Earth to Mars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -182,19 +182,19 @@
 <use xlink:href="#glyph-0-3" x="277.234" y="29.856"/>
 <use xlink:href="#glyph-0-0" x="280.562" y="29.856"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 285.96 103.9 L 264.93 103.9 C 264.38 103.9 263.93 104.35 263.93 104.89 L 263.93 112.22 C 263.93 112.77 264.38 113.22 264.93 113.22 L 285.96 113.22 C 286.5 113.22 286.95 112.77 286.95 112.22 L 286.95 104.89 C 286.95 104.35 286.5 103.9 285.96 103.9 Z M 285.96 103.9 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 272.12 103.03 L 251.09 103.03 C 250.55 103.03 250.1 103.47 250.1 104.02 L 250.1 111.35 C 250.1 111.89 250.55 112.34 251.09 112.34 L 272.12 112.34 C 272.68 112.34 273.12 111.89 273.12 111.35 L 273.12 104.02 C 273.12 103.47 272.68 103.03 272.12 103.03 Z M 272.12 103.03 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="265.421" y="111.637"/>
-<use xlink:href="#glyph-0-2" x="270.404" y="111.637"/>
-<use xlink:href="#glyph-0-3" x="274.492" y="111.637"/>
-<use xlink:href="#glyph-0-1" x="277.82" y="111.637"/>
-<use xlink:href="#glyph-0-8" x="280.647" y="111.637"/>
+<use xlink:href="#glyph-0-7" x="251.591" y="110.761"/>
+<use xlink:href="#glyph-0-2" x="256.574" y="110.761"/>
+<use xlink:href="#glyph-0-3" x="260.662" y="110.761"/>
+<use xlink:href="#glyph-0-1" x="263.99" y="110.761"/>
+<use xlink:href="#glyph-0-8" x="266.817" y="110.761"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 305.9 103.9 L 290.97 103.9 C 290.42 103.9 289.97 104.35 289.97 104.89 L 289.97 111.89 C 289.97 112.44 290.42 112.89 290.97 112.89 L 305.9 112.89 C 306.45 112.89 306.89 112.44 306.89 111.89 L 306.89 104.89 C 306.89 104.35 306.45 103.9 305.9 103.9 Z M 305.9 103.9 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 316.68 103.03 L 301.75 103.03 C 301.2 103.03 300.75 103.47 300.75 104.02 L 300.75 111.02 C 300.75 111.57 301.2 112.01 301.75 112.01 L 316.68 112.01 C 317.23 112.01 317.67 111.57 317.67 111.02 L 317.67 104.02 C 317.67 103.47 317.23 103.03 316.68 103.03 Z M 316.68 103.03 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="291.465" y="111.279"/>
-<use xlink:href="#glyph-0-5" x="295.803" y="111.279"/>
-<use xlink:href="#glyph-0-6" x="300.553" y="111.279"/>
+<use xlink:href="#glyph-0-4" x="302.244" y="110.403"/>
+<use xlink:href="#glyph-0-5" x="306.583" y="110.403"/>
+<use xlink:href="#glyph-0-6" x="311.333" y="110.403"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 305.12 63.68 L 285.71 63.68 C 285.16 63.68 284.72 64.12 284.72 64.67 L 284.72 71.54 C 284.72 72.09 285.16 72.54 285.71 72.54 L 305.12 72.54 C 305.66 72.54 306.11 72.09 306.11 71.54 L 306.11 64.67 C 306.11 64.12 305.66 63.68 305.12 63.68 Z M 305.12 63.68 "/>
 <g fill="#1f2328">

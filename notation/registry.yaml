@@ -15201,7 +15201,11 @@ symbols:
     macro: 'm_\mathrm{nut}'
     meaning: 'the mass of one locked pair of nuts'
     volume: M3
-  # F7 History of Physics to 1945, chapter 2
+  # S14 Motion and Newton's Laws, the circle constant
   - latex: '\pi'
-    meaning: 'the daily parallax of a body'
-    volume: F7
+    meaning: 'the ratio of the circumference of a circle to its diameter'
+    volume: S14
+    local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the daily parallax of a body'

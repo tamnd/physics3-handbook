@@ -54,9 +54,9 @@ Use the outer-moon rows of the data set. Callisto was far west on 17 January and
 *Check.* Half a month is about 15.2 days, 1.4 days shorter than the fit. That is about nine times the uncertainty of the fit. So Galileo's own numbers, read with least squares, give a longer period than his estimate in words. Horizons gives $T = \qty{16.677}{d}$ [@horizons2026], within the uncertainty of the fit.
 :::
 
-## A ruler that is too long
+## Minutes that are too small
 
-Galileo's amplitude, 11.97′, is larger than Callisto's 9.31′ from Horizons. For the 27 chosen distances, Galileo's minutes divided by the minutes of Horizons give a mean ratio of 1.342. The single ratios range from 1.11 to 1.67. @fig:nas-scale plots each distance of Galileo against the distance of Callisto at the same hour.
+Galileo's amplitude, 11.97′, is larger than Callisto's 9.31′ from Horizons. For the 27 chosen distances, Galileo's minutes divided by the minutes of Horizons give a mean ratio of 1.342. The single ratios range from 1.11 to 1.67. So Galileo's readings are too large, and the same angle held more of his minutes than true minutes. His minute was too small, like a ruler whose marks stand too close together. @fig:nas-scale plots each distance of Galileo against the distance of Callisto at the same hour.
 
 ::: figure fig:nas-scale {fig=f7-02-scale width=0.7 alt="A graph of Galileo's distance in minutes of arc, from 0 to 15, against the distance of Callisto from Horizons in minutes of arc, from 0 to 12, both taken without sign. Twenty-seven hollow marks lie between about 5.5 and 10 minutes on the horizontal axis and between 9 and 14 on the vertical axis. A dashed line through the origin with slope 1 is labelled equal. A solid accent line through the origin with slope 1.342 is labelled mean ratio 1.342. The marks lie around the accent line and above the dashed line."}
 Galileo's distances of the outer moon against Callisto's distances from JPL Horizons at the same hours, without sign [@galilei1892, pp. 82 to 93; @horizons2026]. The accent line has the mean ratio, 1.342. Every mark lies above the dashed line of equal distances.
