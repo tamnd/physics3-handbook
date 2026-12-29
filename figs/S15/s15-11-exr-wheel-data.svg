@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.76pt" height="125.03pt" viewBox="0 0 239.76 125.03">
 <!-- figure s15-11-exr-wheel-data from figs/S15/s15-11-exr-wheel-data.py, function wheel_data; fig:moi-exr-wheel-data -->
-<metadata id="m3-figure">{"name": "s15-11-exr-wheel-data", "source": "figs/S15/s15-11-exr-wheel-data.py", "function": "wheel_data", "labels": ["fig:moi-exr-wheel-data"], "sha256": "b3d3772829cc9786812ca9905d71f22751d0d958361ff400ddf1954ea63e865e", "alt": "A graph of the acceleration a in metres per second squared, from 0 to 3, against the hanging mass m in kilograms, from 0 to 0.4. Three points: 0.88 at 0.10 kg, 1.65 at 0.20 kg and 2.25 at 0.30 kg. A faint dashed straight line runs from the origin through the first point and passes above the other two points. No other line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-exr-wheel-data", "source": "figs/S15/s15-11-exr-wheel-data.py", "function": "wheel_data", "labels": ["fig:moi-exr-wheel-data"], "sha256": "9e7e8499ff6b025f9fcba673d6fc522d8db2fb300a68ad0da80d872e5b4f1902", "alt": "A graph of the acceleration a in metres per second squared, from 0 to 3, against the hanging mass m in kilograms, from 0 to 0.4. Three points: 0.88 at 0.10 kg, 1.65 at 0.20 kg and 2.25 at 0.30 kg. A faint dashed straight line runs from the origin through the first point and passes above the other two points. No other line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

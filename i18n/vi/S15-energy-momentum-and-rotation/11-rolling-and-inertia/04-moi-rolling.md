@@ -1,7 +1,7 @@
 ---
 title: Chuyển động lăn
 source: content/S15-energy-momentum-and-rotation/11-rolling-and-inertia/04-moi-rolling.md
-source_hash: "094cf6e3"
+source_hash: "b5972d9a"
 translator: agent
 reviewed_by: ""
 ---
