@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/10-identical-particles/solutions.md
-source_hash: "33673880"
+source_hash: "953d6ee4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,36 @@ reviewed_by: ""
 1. Đường đứt nét. Spin phân biệt hai electron, nên chúng hành xử như hai hạt khác loại.
 2. Nó hẹp đi một nửa.
 3. Không. Hai sóng không chồng lên nhau, nên $x_{ab} = 0$.
+:::
+
+::: answer chk:idp-helium
+1. Cả hai electron có cùng một hàm của vị trí, nên phần không gian đối xứng. Khi ấy phần spin phải đổi dấu trong phép hoán đổi, và chỉ singlet làm được như vậy.
+2. Không. Hai spin cùng hướng lên là một trạng thái triplet, và nó cần một phần không gian phản đối xứng.
+3. Mức thấp hơn, ở $\qty{23.708}{eV}$. $2K = \qty{0.034}{eV}$, nên $K = \qty{0.017}{eV}$.
+:::
+
+::: answer chk:idp-screening
+1. Ở xa bên ngoài, nó cảm thấy điện tích 1, vì 17 electron kia che 17 proton. Ở sát hạt nhân, nó cảm thấy gần 18.
+2. $Z_\mathrm{eff} = 4\sqrt{4{,}34/13{,}606} = 2{,}26$.
+3. $1\mathrm{s}^2\,2\mathrm{s}^2\,2\mathrm{p}^6\,3\mathrm{s}^2\,3\mathrm{p}^3$. Ba electron ở 3p lấy ba hàm, nên có ba electron không có bạn cùng đôi.
+:::
+
+::: answer chk:idp-periodic-table
+1. Mức 4p.
+2. Đó là xesi. Năng lượng ion hoá của nó thấp ($\qty{3.9}{eV}$), nó là một trong những nguyên tử lớn nhất, và nó phản ứng với nước còn dữ dội hơn natri.
+3. 4, 16 và 16. Các số 2 và 8 được tăng gấp đôi.
+:::
+
+::: answer chk:idp-sea
+1. $N$ tăng gấp đôi. $n_\mathrm{e}$ và $E_\mathrm{F}$ giữ nguyên.
+2. $E_\mathrm{F} = 7{,}0 \times (2{,}5/8{,}49)^{2/3}\,\mathrm{eV} = \qty{3.1}{eV}$.
+3. Không. Tất cả chúng có thể ngồi ở trạng thái thấp nhất. Trong một cái hộp lớn cỡ một ngôi sao, năng lượng của trạng thái ấy nhỏ xíu, nên gần như không có áp suất.
+:::
+
+::: answer chk:idp-lab
+1. Không. Không có một vị trí chính xác nào mà oxi "đáng lẽ" phải ở đó. Hai cách kéo dài đường đi lên cho 4,0 và $\qty{4.2}{eV}$, và cả hai cho thấy cùng một bậc.
+2. Dọc theo các nguyên tố d, lớp ngoài lúc nào cũng là một mức s, và một electron s mất trước. Các năng lượng thay đổi ít, nên không có đỉnh và không có đáy.
+3. Mỗi mức s sẽ có một chỗ và mỗi mức p có ba chỗ. Bậc thứ nhất vẫn còn. Bậc thứ hai không còn, vì sau ba electron p thì lớp đã đầy, và bậc lớn nằm ở đó.
 :::
 
 ## Bài tập
@@ -216,4 +246,186 @@ Dùng các bước của @der:idp-pairs. Vị trí xuất phát bây giờ là m
 (c) Một gương lớn cỡ này phải chính xác đến một phần nhỏ của bước sóng trên suốt bề rộng của nó. Và không khí luôn xao động làm hỏng hình ảnh của nó. Với hai máy đếm, chỉ cường độ ánh sáng là quan trọng, không phải pha của nó. Hai gương có thể thô, và một sợi dây nối chúng lại.
 
 (d) Một chỗ lõm thay vì một chỗ lồi. Nếu một máy đếm vừa báo tín hiệu, máy kia sẽ khó báo tín hiệu ở cùng thời điểm hơn.
+:::
+
+::: answer exr:idp-spin-magnets
+(a) $\qty{1.1e-4}{eV}$. (b) Nó chỉ bằng khoảng một phần 7000. (c) $\qty{0.005}{nm}$.
+:::
+
+::: solution exr:idp-spin-magnets
+(a) $\mu_0\mu_\mathrm{B}^2/2\pi r^3 = 2 \times 10^{-7} \times (9{,}27 \times 10^{-24})^2/(10^{-10})^3\,\mathrm{J} = \qty{1.7e-23}{J} = \qty{1.1e-4}{eV}$.
+
+(b) Hai mức cách nhau $\qty{0.80}{eV}$. Đó là $0{,}80/(1{,}1 \times 10^{-4})$, tức là gấp khoảng 7000 lần.
+
+(c) Năng lượng thay đổi như $1/r^3$. Muốn được thêm thừa số 7000, khoảng cách phải được chia cho $\sqrt[3]{7000} = 19$, chỉ còn $\qty{0.005}{nm}$. Đó là một phần mười bán kính Bohr. Phần lớn thời gian, hai electron ở xa nhau hơn thế nhiều. Vậy các nam châm nhỏ không giải thích được hai mức.
+:::
+
+::: answer exr:idp-exchange-data
+(a) Khoảng 0,80 và $\qty{0.080}{eV}$, thừa số 10, như $n^{-3{,}3}$. (b) Khoảng $\qty{0.04}{eV}$. (c) Tích $a\,b$ rất bé. (d) Có: so với $n^{-3}$, sóng của trạng thái d ở gần hạt nhân lớn lên khi đi từ $n = 3$ đến $n = 4$.
+:::
+
+::: solution exr:idp-exchange-data
+(a) Các điểm nằm ở 0,80 và $\qty{0.080}{eV}$. Thừa số là 10, trong khi $n$ tăng gấp đôi. Vì $2^{3{,}3} = 10$, luỹ thừa là khoảng $n^{-3{,}3}$.
+
+(b) $0{,}080 \times (4/5)^{3{,}3} = \qty{0.038}{eV}$.
+
+(c) Hàm dưới dấu tích phân chứa $a\,b$ hai lần, với $a$ cho 1s và $b$ cho electron ngoài. Quả đồi của mômen động lượng giữ electron d tránh xa vùng mà 1s lớn. Vậy $a\,b$ nhỏ ở khắp nơi, và $K$ chứa bình phương của nó.
+
+(d) Với $n = 3$, con số $(n^2 - 1)(n^2 - 4)/n^7$ là $40/2187 = 0{,}0183$, và với $n = 4$ nó là $180/16384 = 0{,}0110$. Tỉ số là 0,60. Luỹ thừa $n^{-3{,}3}$ sẽ cho 0,39. Các điểm cho $0{,}000244/0{,}000423 = 0{,}58$. Vậy độ lớn của sóng ở gần hạt nhân giải thích được điều này.
+:::
+
+::: answer exr:idp-fixed-functions
+(a) $\qty{-68.0}{eV}$. (b) $\qty{-57.8}{eV}$ và $\qty{-55.4}{eV}$. (c) 21,2 và $\qty{23.6}{eV}$. (d) Hàm 2s quá hẹp.
+:::
+
+::: solution exr:idp-fixed-functions
+(a) Một electron ở trạng thái $n$ của He⁺ có $-4E_\mathrm{R}/n^2$. Tổng là $-4E_\mathrm{R} - E_\mathrm{R} = -5E_\mathrm{R} = \qty{-68.03}{eV}$.
+
+(b) Triplet có $-68{,}03 + 11{,}42 - 1{,}19 = \qty{-57.80}{eV}$, và singlet có $-68{,}03 + 11{,}42 + 1{,}19 = \qty{-55.42}{eV}$.
+
+(c) Chúng nằm cao hơn trạng thái cơ bản 21,2 và $\qty{23.6}{eV}$. Các giá trị đo được là 19,8 và 20,6. Thứ tự đúng và độ lớn đúng một cách đại khái, nhưng cả hai mức đều quá cao.
+
+(d) Electron ở 2s phần lớn ở phía ngoài electron kia, nên nó thấy một điện tích gần 1 chứ không phải 2. Hàm đúng rộng gần gấp đôi. Trong hàm hẹp, electron ấy đến quá gần electron bên trong. Điều này làm cho cả $J$ và $K$ quá lớn.
+:::
+
+::: hint exr:idp-hydrogen-gas
+Trạng thái toàn phần của hai proton phải đổi dấu. Với mỗi $l$, trước hết hãy xem phần không gian, rồi hỏi phần spin phải làm gì. Với câu (d), hãy nghĩ xem một va chạm phải lật được cái gì.
+:::
+
+::: answer exr:idp-hydrogen-gas
+(a) Singlet đi với $l$ chẵn và triplet đi với $l$ lẻ. (b) 3 trên 1, nghiêng về triplet. (c) Singlet với $l = 0$. (d) Một spin phải xoay; bình chứa ấm lên từ bên trong. (e) $l$ chẵn đi với sáu trạng thái spin và $l$ lẻ đi với ba.
+:::
+
+::: solution exr:idp-hydrogen-gas
+(a) Toàn bộ trạng thái phải đổi dấu khi hai proton được hoán đổi. Với $l$ chẵn, phần không gian giữ nguyên dấu, nên phần spin phải đổi dấu. Đó là singlet. Với $l$ lẻ, phần spin phải là một trong các trạng thái triplet.
+
+(b) Có ba trạng thái triplet và một trạng thái singlet. Vậy cứ bốn phân tử thì ba phân tử có $l$ lẻ.
+
+(c) Ở $\qty{20}{K}$, nhiệt $k_\mathrm{B}T$ là $\qty{0.0017}{eV}$. Bậc $\qty{0.015}{eV}$ lớn gấp chín lần. Cuối cùng gần như mọi phân tử ở $l = 0$, và mức này thuộc về singlet.
+
+(d) Muốn đi từ $l = 1$ xuống $l = 0$, một phân tử phải xoay spin của một proton. Các spin là những nam châm nhỏ nằm sâu trong phân tử, và một va chạm hầu như không chạm tới chúng. Vì vậy khí hoá lỏng khi ba phần tư số phân tử còn ở trạng thái sai. Chúng chuyển dần trong bình, ngày này qua ngày khác. Mỗi phân tử giải phóng $\qty{0.015}{eV}$. Số này lớn hơn $\qty{0.009}{eV}$ cần để làm bay hơi một phân tử, nên chất lỏng sôi hết. Trong thực tế, người ta dùng một vật liệu từ để xoay các spin trước khi hoá lỏng khí.
+
+(e) Hạt nhân của đơteri có hai phần, nên nó là boson, và toàn bộ trạng thái phải giữ nguyên dấu. Hai spin 1 có chín trạng thái. Sáu trạng thái đối xứng (spin tổng cộng 2 và 0), và ba trạng thái phản đối xứng (spin tổng cộng 1). $l$ chẵn đi với sáu trạng thái và $l$ lẻ đi với ba trạng thái. Trong khí ấm, tỉ số là 2 trên 1, và bây giờ loại có $l$ chẵn là loại thường gặp hơn.
+:::
+
+::: answer exr:idp-configurations
+(a) O: $1\mathrm{s}^2\,2\mathrm{s}^2\,2\mathrm{p}^4$. Cl: $[\mathrm{Ne}]\,3\mathrm{s}^2\,3\mathrm{p}^5$. As: $[\mathrm{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^2\,4\mathrm{p}^3$. Ba: $[\mathrm{Xe}]\,6\mathrm{s}^2$. (b) 2, 1, 3 và 0. (c) Crom; đúng cho Fe²⁺.
+:::
+
+::: solution exr:idp-configurations
+(a) Hãy đi dọc theo @eq:idp-filling cho đến khi mọi electron đều có chỗ. Kết quả đã viết ở trên.
+
+(b) Một mức đầy chỉ gồm các cặp. Trong oxi, bốn electron chia nhau ba hàm, tạo thành một cặp và 2 electron không có bạn. Trong clo, năm electron chia nhau ba hàm, và 1 electron còn lẻ. Trong asen, ba electron lấy ba hàm, nên có 3. Trong bari, mọi electron đều có cặp.
+
+(c) Agon có 18 electron, và thêm sáu electron thành 24. Đó là crom. Theo quy tắc, nó sẽ có $[\mathrm{Ar}]\,3\mathrm{d}^4\,4\mathrm{s}^2$, còn trên thực tế nó có $[\mathrm{Ar}]\,3\mathrm{d}^5\,4\mathrm{s}$. Trong một nguyên tử trung hoà của hàng này, 4s không trống. Ion Fe²⁺ cũng có $26 - 2 = 24$ electron, và với nó cấu hình ấy là đúng.
+:::
+
+::: answer exr:idp-read-charge
+(a) A là bo, B là neon và C là agon. (b) Ở khoảng 0,60, 0,35 và $0{,}29\,a_0$. (c) Khoảng $\qty{-350}{eV}$. (d) Electron không che hạt nhân đối với chính nó.
+:::
+
+::: solution exr:idp-read-charge
+(a) Tại $r = 0$ không có gì che hạt nhân, nên các đường cong bắt đầu ở số hiệu nguyên tử: 5, 10 và 18.
+
+(b) A đạt 2,5 tại $0{,}60\,a_0$, B đạt 5 tại $0{,}35\,a_0$, và C đạt 9 tại $0{,}29\,a_0$. Điện tích hạt nhân càng lớn thì lớp trong cùng càng khít.
+
+(c) Tại $r = \frac12a_0$, đường C có khoảng 6,4. Thế năng là $-6{,}4 \times 27{,}2/0{,}5\,\mathrm{eV} = \qty{-350}{eV}$.
+
+(d) $Z(r)$ là điện tích mà *một electron trong số các electron của nguyên tử* cảm thấy. Hạt nhân có $Z$ điện tích, và các electron kia chỉ có $Z - 1$. Vậy còn lại một điện tích.
+:::
+
+::: answer exr:idp-inner-charge
+(b) 2,81, 1,99 và 1,19. (c) Lớn gấp khoảng hai lần. (d) Nó gần như luôn ở trong vùng mà điện tích gần bằng 1.
+:::
+
+::: solution exr:idp-inner-charge
+(a) Với điện tích 1, phần nằm trong $\rho = r/a_0$ là $1 - (1 + 2\rho + 2\rho^2)e^{-2\rho}$, theo @eq:hyd-share. Trạng thái với $\zeta$ chỉ rộng bằng $1/\zeta$. Vậy hãy đặt $\zeta\rho$ vào chỗ của $\rho$ và viết $x = 2\zeta\rho$. Khi đó $2(\zeta\rho)^2 = \frac12x^2$. Hai electron che hai lần phần này, và lúc đầu có ba điện tích.
+
+(b) Với $r = 0{,}2\,a_0$: $x = 1{,}08$, $e^{-x} = 0{,}341$, và dấu ngoặc là $1 - 0{,}341 \times 2{,}66 = 0{,}095$. Vậy $Q = 2{,}81\,e$. Với $r = 0{,}5\,a_0$: $x = 2{,}69$, dấu ngoặc là 0,504, và $Q = 1{,}99\,e$. Với $r = 1{,}0\,a_0$: $x = 5{,}38$, dấu ngoặc là 0,904, và $Q = 1{,}19\,e$.
+
+(c) Trường của một đám mây tròn chỉ phụ thuộc vào điện tích nằm bên trong. Lực ấy bằng $1{,}99$ lần lực của một điện tích trần $+e$ ở cùng khoảng cách.
+
+(d) Ngoài $a_0$, điện tích nhiều nhất là 1,19 và giảm nhanh về 1. Electron ở 2p nằm gần hơn thế chỉ trong chưa tới một trên 100 trường hợp. Vậy nó chuyển động trong trường của một điện tích, và năng lượng của nó gần như bằng năng lượng trong hiđrô.
+:::
+
+::: answer exr:idp-noble-gases
+(a) 2, 10, 18, 36, 54, 86. (b) $86 + 32 = 118$. (c) 50 chỗ, kết thúc ở 168. (d) Xem lời giải.
+:::
+
+::: solution exr:idp-noble-gases
+(a) $2$, $2 + 8 = 10$, $10 + 8 = 18$, $18 + 18 = 36$, $36 + 18 = 54$ và $54 + 32 = 86$.
+
+(b) Hàng 7 có 7s, 5f, 6d và 7p, với $2 + 14 + 10 + 6 = 32$ chỗ. $86 + 32 = 118$.
+
+(c) Tiếp theo là các tổng $n + l = 8$ và 9: 8s, 5g, 6f, 7d và 8p. Một mức g có $2(2 \times 4 + 1) = 18$ chỗ. Hàng này có $2 + 18 + 14 + 10 + 6 = 50$ chỗ và kết thúc ở 168.
+
+(d) Quy tắc đã có 20 ngoại lệ trong số các nguyên tố đã biết, và khi nhiều mức nằm sát nhau hơn thì sẽ có thêm nữa. Hơn nữa, trong những nguyên tử có điện tích lớn như thế, các electron bên trong đến gần tốc độ ánh sáng. Điều này làm các mức dịch đi, và phương trình Schrödinger không còn đủ tốt. Lí do thứ ba: không ai biết những hạt nhân như thế có sống đủ lâu để tạo thành một nguyên tử không.
+:::
+
+::: answer exr:idp-mystery
+(a) Số 8 là khí hiếm và số 9 là kim loại kiềm. (b) Số 3. (c) Ga, Ge, As, Se, Br, Kr, Rb. (d) Đồng và kẽm, ở cuối mức 3d.
+:::
+
+::: solution exr:idp-mystery
+(a) Ngay sau điểm cao nhất là điểm thấp nhất. Đó là chỗ kết thúc của một lớp. Vậy nguyên tố 8 là một khí hiếm, và nguyên tố 9 là một kim loại kiềm.
+
+(b) Nguyên tố 3 nằm thấp hơn nguyên tố 2 là $\qty{3.4}{eV}$. Một bậc đi xuống bên trong hàng có nghĩa là một mức p bắt đầu. Từ khí hiếm lùi về đến nó có sáu nguyên tố, từ 3 đến 8, và như thế là khớp. Trong @tbl:idp-ionization, chỉ những hàng có một mức d mới có bậc lớn như vậy; ở các hàng khác, nó là 1,0 và $\qty{1.7}{eV}$.
+
+(c) Khí hiếm có $\qty{14.0}{eV}$, và đó là kripton. Từ đó lùi lại: brom, selen, asen, gecmani, gali. Sau nó là rubiđi. Bậc nhỏ từ 5 sang 6 là bậc thứ hai, từ asen sang selen.
+
+(d) Chúng đứng ngay trước gali, nên chúng là kẽm (2) và đồng (1), với $Z = 30$ và 29. Trong kẽm, 3d và 4s đều đầy. Đồng có $3\mathrm{d}^{10}\,4\mathrm{s}$, và electron s lẻ loi của nó được giữ lỏng hơn.
+:::
+
+::: answer exr:idp-other-world
+(a) A: 1, 3, 5. B: 4, 12, 20. (b) A: 1, 5, 9, 18. B: 4, 20, 36, 72. (c) Trong A nó là một kim loại kiềm, và trong B nó cũng là một kim loại. (d) Các hạt có spin 0 là boson.
+:::
+
+::: solution exr:idp-other-world
+(a) Một mức $l$ có $2l + 1$ hàm. Trong A, mỗi hàm nhận một electron, nên có 1, 3 và 5 chỗ. Spin $\frac32$ có bốn hướng, nên trong B có 4, 12 và 20 chỗ.
+
+(b) Các hàng kết thúc sau một mức p. Trong A, chúng dài 1, $1 + 3 = 4$, 4 và $1 + 5 + 3 = 9$. Từ đó có 1, 5, 9 và 18. Trong B, chúng dài 4, 16, 16 và 36, và từ đó có 4, 20, 36 và 72.
+
+(c) Trong A, khí hiếm là $Z = 5$. Cacbon có một electron ở ngoài một lớp đầy và hành xử như natri của chúng ta. Trong B, khí hiếm là $Z = 4$. Cacbon có hai electron ở 2s, nơi có bốn chỗ. Nó dễ dàng cho chúng đi. Trong cả hai thế giới đều không có những chuỗi cacbon dài, và vì thế không có sự sống nào như ta biết.
+
+(d) Nguyên lí Pauli đến từ dấu trừ, và tự nhiên dành dấu trừ cho các hạt có spin $\frac12$, $\frac32$ và cứ thế tiếp tục. Một hạt có spin 0 mang dấu cộng.
+:::
+
+::: answer exr:idp-sea-pressure
+(c) $\qty{6.4e10}{Pa}$. (d) Biển electron cho khoảng một nửa sức chống lại.
+:::
+
+::: solution exr:idp-sea-pressure
+(a) Gọi $M(E) = N(E/E_\mathrm{F})^{3/2}$ là số electron nằm dưới $E$. Giữa $E$ và $E + \mathrm{d}E$ có $\frac32N\,E^{1/2}\,\mathrm{d}E/E_\mathrm{F}^{3/2}$ electron. Năng lượng trung bình là
+$$ \frac{3}{2E_\mathrm{F}^{3/2}}\int_0^{E_\mathrm{F}}E^{3/2}\,\mathrm{d}E = \frac32 \times \frac25\,E_\mathrm{F} = \frac35\,E_\mathrm{F} . $$
+
+(b) $E_\mathrm{F}$ chứa $n_\mathrm{e}^{2/3}$, nên với $N$ cố định, $U$ thay đổi như $V^{-2/3}$. Khi đó $-\mathrm{d}U/\mathrm{d}V = \frac23U/V = \frac23 \times \frac35n_\mathrm{e}E_\mathrm{F} = \frac25n_\mathrm{e}E_\mathrm{F}$.
+
+(c) Áp suất thay đổi như $V^{-5/3}$, nên $-V\,\mathrm{d}p/\mathrm{d}V = \frac53p$. Với đồng, đó là $\frac53 \times \qty{3.83e10}{Pa} = \qty{6.4e10}{Pa}$.
+
+(d) Biển electron giải thích được cỡ của con số: gần một nửa, mà không phải chỉnh tham số nào. Phần còn lại đến từ các ion, khi những lớp đầy của chúng lấn vào nhau. Chúng đẩy nhau vì cùng một lí do, đó là dấu trừ.
+:::
+
+::: hint exr:idp-dwarf
+$n_\mathrm{e}$ là $N$ chia cho thể tích quả cầu. Năng lượng thấp nhất ở chỗ độ dốc của $A/R^2 - B/R$ bằng không. Với câu (d), hãy đi lại các câu (a) và (b), và ở mỗi bước hãy hỏi: khối lượng nào chuyển động, và khối lượng nào có trọng lượng?
+:::
+
+::: answer exr:idp-dwarf
+(c) $\qty{7.2e6}{m}$. (d) $\qty{12}{km}$. (e) $m_\mathrm{e}$ thuộc về chuyển động và $2m_\mathrm{u}$ thuộc về trọng lượng.
+:::
+
+::: solution exr:idp-dwarf
+(a) Năng lượng trung bình là $\frac35E_\mathrm{F}$, và $n_\mathrm{e} = 3N/4\pi R^3$. Vậy $3\pi^2n_\mathrm{e} = 9\pi N/4R^3$, và
+$$ U = \frac35N\,\frac{\hbar^2}{2m_\mathrm{e}}\left(\frac{9\pi N}{4}\right)^{2/3}\frac{1}{R^2} = \frac{A}{R^2} . $$
+
+(b) Tổng $A/R^2 - B/R$ với $B = \frac35GM^2$ có điểm thấp nhất ở nơi $2A/R^3 = B/R^2$, nên $R = 2A/B$. Từ đó
+$$ R = \left(\frac{9\pi}{4}\right)^{2/3}\frac{\hbar^2}{G\,m_\mathrm{e}}\,\frac{N^{5/3}}{M^2} . $$
+Đặt $N = M/2m_\mathrm{u}$ vào. Khối lượng có luỹ thừa $\frac53 - 2 = -\frac13$, đúng như phải có.
+
+(c) Con số ở phía trước là 3,68. Với các hằng số của tự nhiên, kết quả là $R = \qty{7.2e6}{m}$, lớn hơn bán kính Trái Đất một chút.
+
+(d) Bây giờ các hạt chống lại cũng chính là các hạt có trọng lượng, $N = M/m_\mathrm{n}$. Công thức trở thành
+$$ R = \left(\frac{9\pi}{4}\right)^{2/3}\frac{\hbar^2}{G\,m_\mathrm{n}^{8/3}}\,\frac{1}{M^{1/3}} = \qty{12}{km} . $$
+Các sao neutron thật có kích thước khoảng chừng này. Một phần đó là nhờ may mắn, vì ta đã bỏ qua các lực giữa những neutron và thuyết tương đối.
+
+(e) $m_\mathrm{e}$ nằm trong năng lượng của chuyển động, và $2m_\mathrm{u}$ nằm trong trọng lượng tính trên mỗi electron. Một hạt nhẹ có năng lượng lớn khi bị nhốt lại. Khối lượng của electron chỉ bằng một phần 1800 khối lượng của neutron, nên nó chống lại sớm hơn nhiều. Trong tỉ số của hai bán kính còn có thừa số $2^{5/3} = 3{,}2$, vì mỗi electron phải mang hai nucleon. $1839/3{,}2$ là gần 600.
 :::

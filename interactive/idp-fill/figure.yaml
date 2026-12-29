@@ -1,0 +1,88 @@
+# Q2, chapter 10, fig:idp-filling. The levels 1s to 5p are filled in the order of n + l. r is the row, p the place in the row and
+# s the length of the row.
+inputs:
+  - key: z
+    label:
+      en: "Atomic number Z, one more electron each step"
+      vi: "Số hiệu nguyên tử Z, mỗi nấc thêm một electron"
+    min: 1
+    max: 54
+    step: 1
+    start: 11
+  - key: w
+    label:
+      en: "Spin of the electron: 1 for 0, 2 for ½, 3 for 3/2"
+      vi: "Spin của electron: 1 là 0, 2 là ½, 3 là 3/2"
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+readout:
+  - key: r
+    label:
+      en: "Row"
+      vi: "Hàng"
+    digits: 0
+  - key: p
+    label:
+      en: "Place in the row"
+      vi: "Vị trí trong hàng"
+    digits: 0
+  - key: s
+    label:
+      en: "Length of the row"
+      vi: "Độ dài của hàng"
+    digits: 0
+say:
+  start:
+    en: "The first level is not full yet."
+    vi: "Mức đầu tiên chưa đầy."
+  first:
+    en: "A new shell begins. The last electron sits far outside and is given away easily."
+    vi: "Một lớp mới bắt đầu. Electron cuối cùng nằm xa bên ngoài và dễ bị nhường đi."
+  noble:
+    en: "The row is full. The next electron must start a new shell. This is a noble gas."
+    vi: "Hàng đã đầy. Electron tiếp theo phải mở một lớp mới. Đây là một khí hiếm."
+  hole:
+    en: "One place is empty. Such an atom takes an electron from nearly any other."
+    vi: "Còn trống một chỗ. Nguyên tử như thế lấy electron của hầu như mọi nguyên tử khác."
+  s:
+    en: "The s level of the new shell is being filled."
+    vi: "Mức s của lớp mới đang được lấp đầy."
+  p:
+    en: "The p level is being filled. The nucleus pulls more strongly with each step, and the atom shrinks."
+    vi: "Mức p đang được lấp đầy. Sau mỗi bước, hạt nhân kéo mạnh hơn và nguyên tử co lại."
+  d:
+    en: "An inner d level is being filled. The outer shell stays the same, so these elements are much alike."
+    vi: "Một mức d bên trong đang được lấp đầy. Lớp ngoài giữ nguyên, nên các nguyên tố này khá giống nhau."
+  odd:
+    en: "An exception. The real atom has fewer electrons in s and more in d than the rule says."
+    vi: "Một ngoại lệ. Nguyên tử thật có ít electron ở s hơn và nhiều electron ở d hơn so với quy tắc."
+  end:
+    en: "All levels of the picture are full. The next electron would go to 6s."
+    vi: "Mọi mức trong hình đã đầy. Electron tiếp theo sẽ vào 6s."
+checks:
+  - in: {}
+    out: {r: 3, p: 1, s: 8, say: first}
+  - in: {z: 1}
+    out: {r: 1, p: 1, s: 2, say: start}
+  - in: {z: 4}
+    out: {r: 2, p: 2, s: 8, say: s}
+  - in: {z: 10}
+    out: {r: 2, p: 8, s: 8, say: noble}
+  - in: {z: 17}
+    out: {r: 3, p: 7, s: 8, say: hole}
+  - in: {z: 24}
+    out: {r: 4, p: 6, s: 18, say: odd}
+  - in: {z: 26}
+    out: {r: 4, p: 8, s: 18, say: d}
+  - in: {z: 33}
+    out: {r: 4, p: 15, s: 18, say: p}
+  - in: {z: 54}
+    out: {r: 5, p: 18, s: 18, say: noble}
+  - in: {z: 28, w: 1}
+    out: {r: 5, p: 9, s: 9, say: end}
+  - in: {z: 18, w: 1}
+    out: {r: 4, p: 9, s: 9, say: noble}
+  - in: {z: 40, w: 3}
+    out: {r: 4, p: 4, s: 36, say: s}

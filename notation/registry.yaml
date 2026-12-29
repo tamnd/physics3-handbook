@@ -3650,6 +3650,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the pressure of the electrons'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the pitch of the screw axis'
@@ -5378,6 +5381,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the exchange part of the repulsion'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the gain of the amplifier of an oscillator; for the howl, the loop gain at the peak of the speaker with the microphone at 1 m'
@@ -7347,6 +7353,9 @@ symbols:
     meaning: the Jacobian determinant of a change of coordinates
     volume: F3
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the repulsion of two clouds of charge'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the matrix of the derivatives of a map of the phase plane'
@@ -9676,6 +9685,10 @@ symbols:
     macro: 'Z_\mathrm{eff}'
     meaning: 'the effective charge number that the outer electron feels'
     volume: Q1
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the effective nuclear charge'
   - latex: 'E_\mathrm{ph}'
     macro: 'E_\mathrm{ph}'
     meaning: 'the energy of a photon'
@@ -9984,6 +9997,9 @@ symbols:
     meaning: 'the number of electrons in each cubic metre'
     volume: A1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the number of free electrons per volume'
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the extraordinary index of a crystal'
@@ -10803,6 +10819,10 @@ symbols:
   - latex: 'x_{ab}'
     macro: 'x_{ab}'
     meaning: 'the integral of $a^*(x)\,x\,b(x)$'
+    volume: Q2
+  - latex: 'E_\mathrm{F}'
+    macro: 'E_\mathrm{F}'
+    meaning: 'the highest filled level, the Fermi energy'
     volume: Q2
   - latex: '\hat{P}_{\mathbf{n}}'
     macro: '\hat{P}_{\mathbf{n}}'
@@ -11875,6 +11895,10 @@ symbols:
     macro: 'Z(s)'
     meaning: 'the impedance'
     volume: F4
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the charge that an electron feels at the distance $r$'
   - latex: 'I(s)'
     macro: 'I(s)'
     meaning: 'the transform of a current'
