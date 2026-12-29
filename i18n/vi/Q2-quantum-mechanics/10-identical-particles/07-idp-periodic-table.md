@@ -47,7 +47,7 @@ Bậc thứ nhất đến từ sự chắn. Bậc thứ hai đến từ dấu c�
 Có lẽ bạn nghĩ một nguyên tử có 50 electron phải lớn hơn hiđrô rất nhiều. Hãy nhìn @fig:idp-sizes. Mọi nguyên tử có kích thước gần như nhau, chênh nhau nhiều nhất là tám lần. Dọc theo một hàng, chúng co lại, vì hạt nhân kéo cùng một lớp mạnh hơn. Đến mỗi lớp mới, chúng lại nhảy lên. Những nguyên tử lớn nhất là các kim loại kiềm. Nguyên tử nhỏ nhất là heli, dù nó có số electron gấp đôi hiđrô.
 
 ::: figure fig:idp-sizes {fig=q2-10-sizes width=1}
-Khoảng cách mà ở đó người ta tìm thấy các electron của mức ngoài cùng có electron thường xuyên nhất, tính trong trường trung bình, cho 54 nguyên tố đầu tiên. Palađi là một trường hợp đặc biệt. Nó không có electron nào ở 5s, nên mức ngoài cùng của nó là 4d.
+Khoảng cách mà ở đó bạn gặp các electron ngoài cùng thường xuyên nhất, tính trong trường trung bình, cho 54 nguyên tố đầu tiên. Palađi là một trường hợp đặc biệt. Nó không có electron nào ở 5s, nên mức ngoài cùng của nó là 4d.
 :::
 
 Từ liti đến rubiđi, các kim loại kiềm chỉ lớn lên từ $3{,}0\,a_0$ đến $4{,}4\,a_0$. Với hiđrô, kích thước đi theo $n^2$ (@eq:hyd-mean-r), và như thế sẽ cho thừa số sáu. Nhưng electron cuối cùng của một nguyên tử nặng cũng thấy nhiều hơn một điện tích, và điều đó kéo nó vào. Trong cùng phép tính ấy, một nguyên tử chì còn nhỏ hơn một nguyên tử natri một chút, dù nó nặng bằng chín nguyên tử natri.
