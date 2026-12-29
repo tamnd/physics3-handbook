@@ -1,7 +1,7 @@
 ---
 title: Tính chẵn lẻ
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/05-sym-parity.md
-source_hash: "ec95bcd3"
+source_hash: "51e3512f"
 translator: agent
 reviewed_by: ""
 ---

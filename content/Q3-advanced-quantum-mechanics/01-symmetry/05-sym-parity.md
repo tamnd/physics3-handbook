@@ -87,7 +87,7 @@ Suppose that you want the levels of a complicated system. You choose some basis 
 The same table twice. It belongs to a box with a bump in its middle, in the basis of the eight lowest states of the empty box. Red circles stand for positive entries and grey ones for negative entries, and the area shows the size. (a) The states in the order of their energy. (b) First the four even states, then the four odd ones.
 :::
 
-Each block is a problem of its own. In place of one table with 8 rows you have two tables with 4 rows. The work for the eigenvalues of a table grows with about the third power of the number of rows. So the two halves need only $2 \times (\frac12)^3$, a quarter of the work. With more symmetries there are more and smaller blocks. When a table falls into blocks with one row each, the symmetry has solved the problem alone. This is what happened in the ring.
+Each block is a problem of its own. In place of one table with 8 rows you have two tables with 4 rows. The work for the eigenvalues of a table grows with about the third power of the number of rows. So the two halves need only $2 \times (\frac12)^3$, a quarter of the work. With more symmetries there are more and smaller blocks. When a table falls into blocks with one row each, the symmetry has solved the whole problem. This is what happened in the ring.
 
 ## The law may have it, and a state may not
 

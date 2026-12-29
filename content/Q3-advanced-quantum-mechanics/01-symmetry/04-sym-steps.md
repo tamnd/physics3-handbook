@@ -57,7 +57,7 @@ The sums after each term are 1, 0.5, 0.625 and 0.6042. The next term brings 0.60
 :::
 
 ::: figure fig:sym-push {fig=q3-01-push width=1}
-A shift built from derivatives. The filled bell is the start, and the dashed one is the moved bell, for $b = 1$. (a) One small step too far: the sum $\psi - b\,\psi'$ alone. (b) The series with all terms up to $b^2$ (thin line) and up to $b^6$ (strong line).
+A shift built from derivatives. The filled bell is the start, and the dashed one is the moved bell, for $b = 1$. (a) One small step too far: only the sum $\psi - b\,\psi'$. (b) The series with all terms up to $b^2$ (thin line) and up to $b^6$ (strong line).
 :::
 
 ## The conserved quantity
@@ -74,7 +74,7 @@ In short:
 $$ \hat{U}(s)\,\hat{H} = \hat{H}\,\hat{U}(s) \;\text{ for all } s \qquad \Longleftrightarrow \qquad [\hat{G}, \hat{H}] = 0 . $$ {#eq:sym-noether}
 In classical mechanics it takes some work to get from a symmetry to a conserved quantity [@noether1918]. Here the two are the same line, read from the left or from the right. The operator that makes the change *is* the conserved quantity, up to an exponential.
 
-Use it as a recipe. Look at a system and ask which changes leave its law alone. An electron near a long straight wire may be shifted along the wire and turned around it. So $p_z$ and $L_z$ are conserved, and $p_x$ and $L_x$ are not. An electron in the field of a proton at rest may be turned around any axis, so all three components of $\hat{\mathbf{L}}$ are conserved. It may not be shifted, so its momentum changes all the time.
+Use it as a recipe. Look at a system and ask which changes leave its law the same. An electron near a long straight wire may be shifted along the wire and turned around it. So $p_z$ and $L_z$ are conserved, and $p_x$ and $L_x$ are not. An electron in the field of a proton at rest may be turned around any axis, so all three components of $\hat{\mathbf{L}}$ are conserved. It may not be shifted, so its momentum changes all the time.
 
 A mirror has no small steps, and so it has no generator. The turn of the ring by $120°$ has none either, for a turn by $1°$ is not a symmetry of the ring. For such changes the operator itself takes the place of the generator. It commutes with $\hat{H}$, and its values are constant in time. For the mirror these are $+1$ and $-1$. For the turn of the ring they are three complex numbers, as you see next.
 
@@ -99,7 +99,7 @@ $$ E_k = -2A\cos\frac{2\pi k}{3} : \qquad E_0 = -2A , \qquad E_{+1} = E_{-1} = +
 
 *Check.* The sum of the three energies is zero, as is the sum of the diagonal of $\hat{H}$. These are also the values of @exr:cmt-ring.
 
-*Read it.* Why do two levels share an energy? The mirror turns an electron that runs to the left into one that runs to the right. It makes a new state, and by @eq:sym-shared the energy is the same. The state with $k = 0$ does not run at all, and all six changes leave it alone.
+*Read it.* Why do two levels share an energy? The mirror turns an electron that runs to the left into one that runs to the right. It makes a new state, and by @eq:sym-shared the energy is the same. The state with $k = 0$ does not run at all, and all six changes leave it unchanged.
 :::
 
 @fig:sym-levels shows the levels, and it shows what happens when the symmetry gets lost. In (b) atom 1 is replaced by a different one, and its energy grows by $\varepsilon$. The turn is no symmetry any more, and the shared level splits into two. One of its two states stays where it was. It is the state $(0, 1, -1)/\sqrt2$, which is never on atom 1.

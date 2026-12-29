@@ -45,7 +45,7 @@ Now look at a bracket. In $\sum_k\phi_k^*\psi_k$ each number gets its star, so t
 $$ \langle\phi'\vert\psi'\rangle = \langle\phi\vert\psi\rangle^* . $$ {#eq:sym-antiunitary}
 A number and its star have the same size. So every probability stays, and $\hat{K}$ passes the first test.
 
-But it is no table of numbers. Suppose there were a table for it. The lists $(1, 0)$ and $(0, 1)$ are real, and $\hat{K}$ leaves them alone. So the table would have the columns $(1, 0)$ and $(0, 1)$, and it would leave *every* list alone. But $\hat{K}$ makes $(1, -i)$ of $(1, i)$. The rule that breaks here is the rule for a factor. A linear operator lets a number pass, and $\hat{K}$ puts a star on it:
+But it is no table of numbers. Suppose there were a table for it. The lists $(1, 0)$ and $(0, 1)$ are real, and $\hat{K}$ leaves them unchanged. So the table would have the columns $(1, 0)$ and $(0, 1)$, and it would leave *every* list unchanged. But $\hat{K}$ makes $(1, -i)$ of $(1, i)$. The rule that breaks here is the rule for a factor. A linear operator lets a number pass, and $\hat{K}$ puts a star on it:
 $$ \hat{K}\,(c\,\lvert\psi\rangle) = c^*\,\hat{K}\,\lvert\psi\rangle . $$ {#eq:sym-antilinear}
 For sums nothing changes. An operator with this rule for factors is called *antilinear*.
 
@@ -56,7 +56,7 @@ An electron runs to the right. Its wave function is $\psi(x) = g(x)\,e^{ikx}$, w
 
 *After.* The function $\psi^*(x) = g(x)\,e^{-ikx}$ has the momentum $-\hbar k$. The density is $g^2$ in both cases. So the electron is at the same place, with the same energy and the same speed, and it runs to the left.
 
-*Read it.* On a list of values $\psi(x)$ the star leaves the place alone and turns the motion round, @fig:sym-conjugate. This is what a film shows when it runs backwards. A real wave function, such as the ground state of a box, does not change at all. It has no motion that could turn round.
+*Read it.* On a list of values $\psi(x)$ the star leaves the place the same and turns the motion round, @fig:sym-conjugate. This is what a film shows when it runs backwards. A real wave function, such as the ground state of a box, does not change at all. It has no motion that could turn round.
 :::
 
 ::: figure fig:sym-conjugate {fig=q3-01-conjugate width=1}

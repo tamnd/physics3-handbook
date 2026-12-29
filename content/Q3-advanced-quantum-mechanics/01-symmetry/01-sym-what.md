@@ -30,7 +30,7 @@ A change of all states that passes both tests is a **symmetry transformation** o
 
 The two tests are independent. Take the electron of a hydrogen atom and move its wave function by $\qty{0.1}{nm}$ to the side, but leave the proton where it is. All brackets between states of the electron stay as they are, so the first test is passed. But the electron in its ground state would stay at rest, and the moved one falls back towards the proton. The second test fails. Now move the electron and the proton together. Both tests are passed.
 
-The first test is about the states and their probabilities alone. The next two sections find out which changes pass it. The second test is about the law. You need it from Section 4 on.
+The first test is only about the states and their probabilities. The next two sections find out which changes pass it. The second test is about the law. You need it from Section 4 on.
 
 ::: example ex:sym-stretch (Can you make everything larger?)
 Imagine that every atom became twice as wide overnight. Could you notice it?
@@ -46,7 +46,7 @@ All brackets stay the same, so the first test is passed.
 *Read it.* An atom has a size of its own, and $\hbar$, the mass and the charge of the electron fix it. So "everything twice as large" is not a symmetry of nature. You could tell in the morning.
 :::
 
-One more word about the way in which we speak. This book always changes the *thing* and leaves the axes where they are. A shift by $b$ moves the state to the right. Some books leave the thing alone and move the axes to the left. The numbers are the same in the end, but the signs in the formulas on the way are opposite. When you compare two books, look at this first.
+One more word about the way in which we speak. This book always changes the *thing* and leaves the axes where they are. A shift by $b$ moves the state to the right. Some books leave the thing at rest and move the axes to the left. The numbers are the same in the end, but the signs in the formulas on the way are opposite. When you compare two books, look at this first.
 
 ## A ring of three atoms
 
@@ -58,10 +58,10 @@ The law of the molecule knows only the distances between its particles. So a cha
 The six symmetries of a ring of three equal atoms. The numbers show where each atom has gone. The upper row shows the ring as it was, a turn by $120°$ and a turn by $240°$. The lower row shows the three mirrors. A dashed line is the line of the mirror.
 :::
 
-Now give an electron to the ring, as in @exr:cmt-ring. Its state is a list of three amplitudes $(u, v, w)$, one for each atom. The turn $\hat{R}$ takes the amplitude of atom 1 to the place 2. The amplitude of 2 goes to the place 3, and that of 3 goes to the place 1. The mirror $\hat{M}_3$ leaves the atom 3 alone and exchanges the other two. As tables they are
+Now give an electron to the ring, as in @exr:cmt-ring. Its state is a list of three amplitudes $(u, v, w)$, one for each atom. The turn $\hat{R}$ takes the amplitude of atom 1 to the place 2. The amplitude of 2 goes to the place 3, and that of 3 goes to the place 1. The mirror $\hat{M}_3$ leaves the atom 3 in its place and exchanges the other two. As tables they are
 $$ \hat{R} = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} , \qquad \hat{M}_3 = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} . $$ {#eq:sym-ring-tables}
 
-Do two of the six changes in a row. No experiment notices the first, and none notices the second, so none can notice both. The result must be one of the six again. Try it. First the mirror and then the turn make $(w, v, u)$ of $(u, v, w)$, and this is the mirror that leaves the atom 2 alone. First the turn and then the mirror make $(u, w, v)$, which is the mirror of the atom 1. So the order matters. Each change can also be undone by one of the six. Mathematicians call such a collection a *group*, and they can say a lot about it (math3:A3).
+Do two of the six changes in a row. No experiment notices the first, and none notices the second, so none can notice both. The result must be one of the six again. Try it. First the mirror and then the turn make $(w, v, u)$ of $(u, v, w)$, and this is the mirror that leaves the atom 2 in its place. First the turn and then the mirror make $(u, w, v)$, which is the mirror of the atom 1. So the order matters. Each change can also be undone by one of the six. Mathematicians call such a collection a *group*, and there is a whole theory of groups (math3:A3).
 
 ## The law has it, not each state
 
@@ -69,7 +69,7 @@ Put the electron on atom 1. Its state $(1, 0, 0)$ is not symmetric at all. The t
 
 It does not. A symmetry does not say that every state looks the same after the change. It says that the changed state is possible too, and that everything it does is a changed copy of what the old one does. Suppose that an electron on atom 1 needs a certain time to reach atom 2. Then an electron on atom 2 needs the same time to reach atom 3. The force of the Sun is the same in all directions, and still no planet runs on an exact circle. Its orbit can lie in any direction, and this is what the symmetry promises.
 
-Some states are left alone by all six changes, for example $(1, 1, 1)/\sqrt3$. Such a state is special. In the ring it is the ground state, as you will see in Section 4.
+Some states stay the same under all six changes, for example $(1, 1, 1)/\sqrt3$. Such a state is special. In the ring it is the ground state, as you will see in Section 4.
 
 ::: check chk:sym-what
 1. Your laboratory is turned by $90°$ on its side, so that the old wall is the floor now. Which experiments notice it? What would have to be turned as well?

@@ -11397,18 +11397,13 @@ symbols:
     volume: Q3
   - latex: '\hat{M}_3'
     macro: '\hat{M}_3'
-    meaning: 'the mirror that leaves atom 3 alone'
+    meaning: 'the mirror that leaves atom 3 in its place'
     concept: symmetry-transformation
     volume: Q3
   - latex: '\hat{K}'
     macro: '\hat{K}'
     meaning: 'complex conjugation in a fixed basis'
     concept: wigner-theorem
-    volume: Q3
-  - latex: '\hat{U}(s)'
-    macro: '\hat{U}(s)'
-    meaning: 'a family of changes with the size $s$'
-    concept: symmetry-generator
     volume: Q3
   - latex: '\hat{T}(b)'
     macro: '\hat{T}(b)'
@@ -15621,6 +15616,10 @@ symbols:
     meaning: 'the operator that moves a state by the time $t$'
     concept: hamiltonian-operator
     volume: Q2
+    local:
+      # Q3 chapter 1, Symmetry in quantum mechanics
+      - scope: Q3/01-symmetry
+        meaning: 'a family of changes with the size $s$'
   # Q2 chapter 6, Commutators and uncertainty
   - latex: '\hat{B}'
     macro: '\hat{B}'

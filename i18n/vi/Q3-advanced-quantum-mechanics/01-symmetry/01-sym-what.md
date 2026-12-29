@@ -1,7 +1,7 @@
 ---
 title: Đối xứng là gì
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/01-sym-what.md
-source_hash: "0d351fd8"
+source_hash: "3f45ee8a"
 translator: agent
 reviewed_by: ""
 ---

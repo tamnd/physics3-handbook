@@ -40,7 +40,7 @@ Before you read on, write down your answers. You check them in the chapter.
 2. Three equal atoms sit at the corners of a triangle with equal sides. In how many ways can you put the triangle onto itself?
 3. You take a wave function and put a star on every number. An electron is running to the right. What does it do after this change?
 4. You want a device that turns every spin into its opposite, whatever its direction is. Can you build it?
-5. You know what an operator does in a very small step. Do you also know what it does in a large one?
+5. You know what an operator does in a tiny step. Do you also know what it does in a large one?
 6. An electron moves around a ring of three equal atoms. It has three levels. How many different energies do you expect?
 7. All of space is turned inside out, so that each point $\mathbf{r}$ goes to $-\mathbf{r}$. A wheel turns to the left. In which sense does it turn afterwards?
 8. A table with 8 rows and 8 columns belongs to a system with a mirror. How much smaller can you make the problem before you start?

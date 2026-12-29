@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/notes.md
-source_hash: "31ed5e59"
+source_hash: "cf6646b3"
 translator: agent
 reviewed_by: ""
 ---

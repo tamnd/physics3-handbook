@@ -16,7 +16,7 @@ That a mirror could fail was a shock. In the summer of 1956 two decays of one an
 
 ## Uses today
 
-Chemists sort the vibrations and the orbitals of a molecule by its symmetries before they calculate anything. The tables for this are printed in every textbook of spectroscopy. Take a molecule that the inversion leaves alone. A vibration that is even in the inversion does not absorb infrared light. One that is odd does not scatter light with a change of colour. So the two kinds of spectra have no line in common.
+Chemists sort the vibrations and the orbitals of a molecule by its symmetries before they calculate anything. The tables for this are printed in every textbook of spectroscopy. Take a molecule that the inversion leaves unchanged. A vibration that is even in the inversion does not absorb infrared light. One that is odd does not scatter light with a change of colour. So the two kinds of spectra have no line in common.
 
 The blocks of @fig:sym-blocks are daily work on large computers. A table for a chain of spins can have billions of rows. Sorted by shifts, turns and mirrors, it falls into blocks that fit into the memory.
 

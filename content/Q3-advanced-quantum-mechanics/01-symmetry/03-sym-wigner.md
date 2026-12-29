@@ -25,7 +25,7 @@ Two states along the directions $\mathbf{n}$ and $\mathbf{m}$ have the probabili
 
 *Where does any other point go?* A direction is fixed by its three angles to the axes. Its image has the same three angles to $x'$, $y'$ and $z'$. So the images of the three axes fix the image of every point.
 
-*Two cases.* Hold up three fingers for $x'$, $y'$ and $z'$. They fit either your right hand, like the old axes, or your left hand. In the first case you can bring the old axes to the new ones by a turn, and @eq:spn-turn gives a unitary operator for it. In the second case use $\hat{K}$ first. It makes $(a^*, b^*)$ of $(a, b)$, so it changes the sign of $\phi$ in @eq:spn-n-state. On the ball this is a mirror that takes $y$ to $-y$ and leaves $x$ and $z$ alone. After it the axes are left-handed, and a turn does the rest. The whole change is $\hat{U}\hat{K}$, an antiunitary operator.
+*Two cases.* Hold up three fingers for $x'$, $y'$ and $z'$. They fit either your right hand, like the old axes, or your left hand. In the first case you can bring the old axes to the new ones by a turn, and @eq:spn-turn gives a unitary operator for it. In the second case use $\hat{K}$ first. It makes $(a^*, b^*)$ of $(a, b)$, so it changes the sign of $\phi$ in @eq:spn-n-state. On the ball this is a mirror that takes $y$ to $-y$ and leaves $x$ and $z$ as they are. After it the axes are left-handed, and a turn does the rest. The whole change is $\hat{U}\hat{K}$, an antiunitary operator.
 :::
 
 So for two states the theorem becomes a sentence about a ball, @fig:sym-ball. A change that keeps all angles is a turn, or it is a mirror followed by a turn. Turns are unitary, and mirrors are antiunitary.
@@ -65,7 +65,7 @@ Suppose you want to know of which kind a given change is. For shifts and turns t
 This quick answer does not work for changes without halves. There is no half of a mirror. Then you must look at one relation that contains the number $i$. An antiunitary operator turns this $i$ into $-i$, and the relation tells you whether nature allows it. You will do this for the mirror of space in Section 5.
 
 ::: check chk:sym-wigner
-1. A change takes $x$ to $y$, $y$ to $x$ and leaves $z$ alone on the ball of directions. Is its operator unitary or antiunitary?
+1. A change takes $x$ to $y$, $y$ to $x$ and leaves $z$ as it is on the ball of directions. Is its operator unitary or antiunitary?
 2. Another change takes $x$ to $y$, $y$ to $z$ and $z$ to $x$. Which kind is it? Which turn could do it?
 3. A turn by $360°$ changes no state. Its operator for a spin one half is $-1$. Does this contradict the theorem?
 :::

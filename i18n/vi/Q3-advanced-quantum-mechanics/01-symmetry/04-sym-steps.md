@@ -1,7 +1,7 @@
 ---
 title: Từ bước nhỏ đến bước lớn
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/04-sym-steps.md
-source_hash: "c3c3fb08"
+source_hash: "3b6c3992"
 translator: agent
 reviewed_by: ""
 ---

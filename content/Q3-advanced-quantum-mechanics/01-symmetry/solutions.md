@@ -43,7 +43,7 @@ title: Solutions
 ::: solution exr:sym-square
 (a) Two mirror lines run through the middles of opposite sides, and two run through opposite corners. There cannot be more than eight. The corner 1 can go to four places. Its neighbour 2 can then go to two places, on one side or on the other. After this the rest is fixed.
 
-(b) The first atom has 4 places, the next one 3, and the next one 2: $4 \times 3 \times 2 = 24$. Exchange 1 and 2, and leave 3 and 4 alone. Before, 1 and 3 were at the ends of a diagonal. Now 1 stands at the old place of 2, which is next to 3. So the distance from 1 to 3 was $\sqrt2$ sides before, and it is one side now.
+(b) The first atom has 4 places, the next one 3, and the next one 2: $4 \times 3 \times 2 = 24$. Exchange 1 and 2, and leave 3 and 4 where they are. Before, 1 and 3 were at the ends of a diagonal. Now 1 stands at the old place of 2, which is next to 3. So the distance from 1 to 3 was $\sqrt2$ sides before, and it is one side now.
 
 (c) Use a point with the coordinates $(x, y)$ from the middle. The quarter turn makes $(-y, x)$ of it. The mirror then changes the sign of the first number, and we have $(y, x)$. This is the mirror in the diagonal from the lower left to the upper right. In the other order the mirror makes $(-x, y)$, and the turn makes $(-y, -x)$ of it. This is the mirror in the other diagonal.
 
@@ -143,7 +143,7 @@ For (a), let the operator act on the wave $e^{ipx/\hbar}$. For (c), write down w
 
 (d) The factor is 1 if $qb/\hbar$ is a multiple of $2\pi$, so $qb = nh$. For $n = 1$ and $b = \qty{0.50}{nm}$ this is $q = \qty{6.626e-34}{J.s}/\qty{5.0e-10}{m} = \qty{1.33e-24}{kg.m/s}$. Divide by the mass of the electron to get $\qty{1.45e6}{m/s}$.
 
-(e) The step $\hat{T}(b)$ is a symmetry of the crystal, so its value $e^{-ipb/\hbar}$ is conserved. The momentum itself may change, but only by amounts that leave this number alone. These are $q = nh/b$, the kicks of (d). In Q1 you found the same directions with the waves that are scattered by a row of atoms.
+(e) The step $\hat{T}(b)$ is a symmetry of the crystal, so its value $e^{-ipb/\hbar}$ is conserved. The momentum itself may change, but only by amounts that leave this number the same. These are $q = nh/b$, the kicks of (d). In Q1 you found the same directions with the waves that are scattered by a row of atoms.
 :::
 
 ::: answer exr:sym-hexagon
@@ -155,7 +155,7 @@ For (a), let the operator act on the wave $e^{ipx/\hbar}$. For (c), write down w
 
 (b) The corners of the hexagon lie at the angles $60°k$ from the bottom. The height of such a corner above the middle is $-2A\cos(60°k)$. The six values of $\hat{R}$ are themselves the corners of a hexagon, and the energy only asks for their shadow on one axis.
 
-(c) The mirror exchanges $k$ and $-k$, an electron that runs to the left and one that runs to the right. For $k = 0$ and $k = 3$ this is the same state, so these two levels stand alone.
+(c) The mirror exchanges $k$ and $-k$, an electron that runs to the left and one that runs to the right. For $k = 0$ and $k = 3$ this is the same state, so each of these two levels has one state only.
 
 (d) Two electrons go into $-2A$ and four into $-A$. Together this makes $-8A$. A pair of atoms has the table with $-A$ beside the diagonal, and its lower level is $-A$. Two electrons in it have $-2A$, and three pairs have $-6A$. So the ring lies lower by $2A$. This is why chemists do not draw benzene with three double bonds that stay where they are.
 :::

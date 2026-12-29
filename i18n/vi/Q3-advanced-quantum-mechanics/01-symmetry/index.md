@@ -1,7 +1,7 @@
 ---
 title: Tính đối xứng trong cơ học lượng tử
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/index.md
-source_hash: "e4b8057a"
+source_hash: "ba676659"
 translator: agent
 reviewed_by: ""
 ---

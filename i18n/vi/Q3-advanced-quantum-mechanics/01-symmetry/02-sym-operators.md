@@ -1,7 +1,7 @@
 ---
 title: Hai loại toán tử
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/02-sym-operators.md
-source_hash: "52c7fda2"
+source_hash: "4d504675"
 translator: agent
 reviewed_by: ""
 ---
