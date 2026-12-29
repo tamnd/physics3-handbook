@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-06-predict.py in Vietnamese.
+'Two drawings of a microphone on the left, facing a loudspeaker on the right. In the first the distance between them is marked 1.0 metre, the time 2.9 milliseconds, and the howl 2.4 kilohertz. In the second the microphone stands at half the distance, marked 0.50 metre and 1.5 milliseconds, and the pitch of the howl is a question mark.': 'Hai hình vẽ một micrô ở bên trái, quay về phía một loa ở bên phải. Trong hình thứ nhất, khoảng cách giữa chúng được ghi 1,0 mét, thời gian 2,9 mili giây, và tiếng rú 2,4 kilôhéc. Trong hình thứ hai, micrô đứng ở một nửa khoảng cách, ghi 0,50 mét và 1,5 mili giây, và cao độ của tiếng rú là một dấu hỏi.'
+'$\mathrm{howl}\ 2.4\ \mathrm{kHz}$': '$\text{tiếng rú}\ 2.4\ \mathrm{kHz}$'
+'(a)~at 1.0 m': '(a)~ở 1,0 m'
+'$\mathrm{howl}\ ?$': '$\text{tiếng rú}\ ?$'
+'(b)~at 0.50 m': '(b)~ở 0,50 m'

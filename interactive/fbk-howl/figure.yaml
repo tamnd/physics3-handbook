@@ -47,10 +47,10 @@ readout:
 say:
   howl:
     en: "At {fw} Hz the loop gain is {lw}, more than 1: each trip of {tau} ms makes the sound louder, and the hall howls."
-    vi: "Ở {fw} Hz hệ số khuếch đại vòng là {lw}, lớn hơn 1: mỗi vòng đi {tau} ms làm âm to thêm, và cả hội trường rú lên."
+    vi: "Ở {fw} Hz hệ số khuếch đại vòng là {lw}, lớn hơn 1: mỗi lượt {tau} ms làm âm to thêm, và cả hội trường rú lên."
   quiet:
     en: "Even at {fw} Hz the loop gain is only {lw}, less than 1: every sound dies away after a few trips, and the hall stays quiet."
-    vi: "Ngay ở {fw} Hz hệ số khuếch đại vòng cũng chỉ là {lw}, nhỏ hơn 1: mọi âm tắt dần sau vài vòng đi, và hội trường vẫn yên."
+    vi: "Ngay ở {fw} Hz hệ số khuếch đại vòng cũng chỉ là {lw}, nhỏ hơn 1: mọi âm tắt dần sau vài lượt, và hội trường vẫn yên."
 checks:
   # the start, the case of the text: 2407 Hz with 1.043
   - in: {}
