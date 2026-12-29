@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: lần nảy thấp nhất"
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/09-vwk-neutron-lab.md
-source_hash: "1ec8cb0a"
+source_hash: "724ca5cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $$ N = c\,(h - X)^{3/2} \quad \text{với } h > X , \qquad N = 0 \quad \text{v�
 
 ## Bạn sẽ thấy gì
 
-Năm hàng cuối cho $c = 0{,}36$, tính theo số lần đếm trong 1000 giây và theo $\mathrm{\micro m^{3/2}}$. @tbl:vwk-balls cho thấy những quả bóng sẽ làm gì.
+Năm hàng cuối cho $c = 0{,}36$, tính theo số lần đếm trong 1000 giây và theo $\unit{\micro m^{3/2}}$. @tbl:vwk-balls cho thấy những quả bóng sẽ làm gì.
 
 | $h$ (µm) | Bóng | Đo được, đã trừ nền |
 | --- | --- | --- |
