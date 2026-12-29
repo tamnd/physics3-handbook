@@ -1,0 +1,7 @@
+# The labels of figs/F6/f6-04-marginal.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+'$\text{marginal}$': '$\text{biên}$'
+'(a)~$\Delta$': '(a)~$\Delta$'
+'(b)~$\mu$': '(b)~$\mu$'
+'(c)~$\tau = 1/\mu$': '(c)~$\tau = 1/\mu$'
+'Three small graphs. (a) Three bell-shaped curves of the offset delta from -0.01 to 0.065. A low wide accent curve and a tall narrow solid curve both peak at 0.032; a tall narrow dashed curve peaks at 0.005. (b) A skewed density of mu from 0 to 30 with three vertical marks close together at 12, 12.7 and 13. (c) A skewed density of tau from 0.03 to 0.16 with three vertical marks at 0.071, 0.079 and 0.083.': 'Ba đồ thị nhỏ. (a) Ba đường hình chuông của độ dời delta từ -0,01 đến 0,065. Một đường màu nhấn thấp và rộng cùng một đường nét liền cao và hẹp đều có đỉnh ở 0,032; một đường nét đứt cao và hẹp có đỉnh ở 0,005. (b) Một mật độ lệch của mu từ 0 đến 30 với ba vạch thẳng đứng sát nhau ở 12, 12,7 và 13. (c) Một mật độ lệch của tau từ 0,03 đến 0,16 với ba vạch thẳng đứng ở 0,071, 0,079 và 0,083.'

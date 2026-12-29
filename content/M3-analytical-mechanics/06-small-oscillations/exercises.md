@@ -49,3 +49,45 @@ In 1938 Nielsen measured the antisymmetric stretch of $^{13}$CO$_2$ at \qty{2284
 ::: exercise exr:sml-gases {level=1 kind=context}
 Nitrous oxide, N$_2$O, is straight with the order N, N, O. Which of these gases have a vibration that infrared light can drive: nitrogen, N$_2$; argon, Ar; hydrogen chloride, HCl; nitrous oxide; and water vapour, H$_2$O? Give a reason for each.
 :::
+
+## Zero frequencies
+
+::: exercise exr:sml-ring {level=2 kind=computation}
+Three beads of mass $m$ slide without friction on a fixed horizontal ring. Three equal springs of constant $k$ lie along the ring between neighbours, and they are slack when the beads sit $120^\circ$ apart (@fig:sml-exr-ring). Use the distances $s_1$, $s_2$ and $s_3$ that the beads move along the ring from their balances. (a) Write $\mathsf{M}$ and $\mathsf{K}$. (b) Find the zero mode and the quantity that it keeps. (c) Find the other two frequencies, and explain why they are equal. (d) Give two shapes for them that are orthogonal to each other with the weight $\mathsf{M}$.
+:::
+
+::: figure fig:sml-exr-ring {fig=m3-06-exr-ring width=0.5}
+Three equal beads on a fixed horizontal ring, joined by three equal springs along the ring, seen from above. Each bead moves along the ring by $s_1$, $s_2$ or $s_3$.
+:::
+
+::: exercise exr:sml-cart-kick {level=2 kind=computation}
+Take the cart and pendulum of @ex:sml-cart. (a) Flick the cart with the bob at rest. Show that the share $M/(M + m)$ of the energy goes into the zero mode, for any masses. (b) Now leave the cart at rest and tap the bob, so that it starts at \qty{0.20}{m/s}. Find the drift, the amplitude of the swing and the share of the energy in the zero mode. Compare the energy of the swing with that of @ex:sml-cart. (c) Find the frequency of the swing for $M \gg m$ and for $M \ll m$, and describe each motion.
+:::
+
+## Stable and unstable balances
+
+::: exercise exr:sml-growth {level=1 kind=computation}
+The hoop of @ex:cns-turning-hoop has $R = \qty{0.20}{m}$ and turns at \qty{10}{rad/s}. Take $g = \qty{9.81}{m/s^2}$. (a) Find the growth rate at the bottom, and the time in which a shift grows by a factor e. (b) A bead is let go at rest \qty{0.50}{mm} along the wire from the bottom. When does the cosh of @eq:sml-runaway put it at \qty{0.10}{rad}? (c) A real bead feels friction with $\mu = 0.1$. Near the bottom, up to what angle from the bottom can it rest on this hoop?
+:::
+
+::: exercise exr:sml-balances {level=2 kind=computation}
+A double pendulum has two equal point masses $m$ on light rods of length $l$. It has four balances: both rods down, both up, and the two mixed ones (@fig:sml-exr-balances). Use the angles $\theta_1$ and $\theta_2$ of the rods from the downward vertical. (a) Show that at each balance $\mathsf{M}$ is $ml^2$ times the matrix with rows $(2, c)$ and $(c, 1)$, with $c = \cos(\theta_1 - \theta_2)$. Show that $\mathsf{K}$ is $mgl$ times the diagonal matrix of $2\cos\theta_1$ and $\cos\theta_2$. (b) Find the two values of $\omega^2$ at each balance, in units of $g/l$. (c) How many directions of fall does each balance have? Which balance is stable?
+:::
+
+::: figure fig:sml-exr-balances {fig=m3-06-exr-balances width=1}
+The four balances of a double pendulum of two equal point masses. Both rods point down, or the upper down and the lower up, or the upper up and the lower down, or both up. In the two mixed ones the rods are drawn a little apart, so that both show.
+:::
+
+::: exercise exr:sml-wire {level=3 kind=derivation}
+A bead slides without friction on a wire bent into the parabola $z = \rho^2/(2a)$, where $\rho$ is the distance from the vertical axis. The wire turns about that axis at the rate $\Omega$. (a) Show that the effective potential is $U_\mathrm{eff} = \tfrac12 m(g/a - \Omega^2)\rho^2$ exactly, with no terms of higher order. (b) Find the frequency of small swings about the bottom below $\Omega_0 = \sqrt{g/a}$, and the growth rate above it. (c) The hoop has a fork at $\Omega_\mathrm{c}$, with new balances above it. Show that the parabola has none. What does the bead do at $\Omega = \Omega_0$? (d) Below $\Omega_0$, does the period of a large swing equal that of a small one?
+:::
+
+::: exercise exr:sml-shaken {level=2 kind=computation}
+A jigsaw moves its blade up and down with a stroke of \qty{2.0}{cm}, 3000 times a minute. A light rod with a small heavy ball at its end is hinged to the blade, so that it can swing in a vertical plane. Use the condition $a^2\omega_\mathrm{d}^2 > 2gl$ of @sec:sml-stability, with $a$ half the stroke. (a) Can the jigsaw hold a rod of $l = \qty{0.10}{m}$ upright? (b) What is the longest rod it can hold upright? (c) The condition comes from an average over the fast shake. Compare $\omega_\mathrm{d}$ with $\sqrt{g/l}$ for the rod of (a), and say whether the shake is fast.
+:::
+
+## The Wilberforce pendulum
+
+::: exercise exr:sml-tolerance {level=2 kind=computation}
+A Wilberforce pendulum has $\omega_z = \qty{6.0}{rad/s}$, and at the tuning it beats every \qty{25}{s}. (a) Find $\beta$. (b) At least 90 percent of the energy is to reach the turn. By how many percent may $\omega_\theta$ differ from $\omega_z$? (c) What is the beat period at that limit?
+:::

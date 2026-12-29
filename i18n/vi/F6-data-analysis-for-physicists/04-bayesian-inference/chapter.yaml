@@ -1,12 +1,13 @@
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/chapter.yaml
-source_hash: "517f1e83"
+source_hash: "b373bd54"
 translator: agent:m1ch08
 reviewed_by: ""
 title: Suy luận Bayes
-budget: 26
-concepts: [bayesian-inference, posterior-distribution, prior-distribution]
-figures: [f6-04-opening, f6-04-bayes, f6-04-priors, f6-04-zero, f6-04-grid2, f6-04-grid1]
-sims: []
+budget: 36  # the draft count of the whole chapter, 35 pages, rounded up to even (#390)
+concepts: [bayesian-inference, posterior-distribution, prior-distribution, marginalisation, credible-interval]
+figures: [f6-04-opening, f6-04-bayes, f6-04-priors, f6-04-update, f6-04-zero, f6-04-grid2, f6-04-grid1, f6-04-marginal,
+  f6-04-intervals, f6-04-hubble]
+sims: [bay-update]
 data: [des-sn5yr]
 sources: [sanchez2024, des2024, riess2022, phillips1993, planck2020, jeffreys1946, bayes1763, stigler1986, riess1998,
   perlmutter1999, hubble1929, lemaitre1927, sivia2006, cowan1998]

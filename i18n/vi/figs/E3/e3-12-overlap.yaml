@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-12-overlap.py in Vietnamese.
+'$\theta\;(\mathrm{^\circ})$': '$\theta\;(\mathrm{^\circ})$'
+'$\lambda\;(\mathrm{nm})$': '$\lambda\;(\mathrm{nm})$'
+'phone camera': 'máy ảnh điện thoại'
+'A graph of the wavelength, from 200 to 1000 nanometres, against the angle from the normal, from 0 to 90 degrees, for a grating of 600 lines per millimetre. Three rising lines, one for each order: the first order reaches 1000 nanometres at 37 degrees, the second rises half as fast and the third a third as fast. A grey band from 400 to 700 nanometres marks what a phone camera records. A dashed vertical line at 28.7 degrees crosses the three lines at 800, 400 and 267 nanometres.': 'Đồ thị bước sóng, từ 200 đến 1000 nanômét, theo góc so với pháp tuyến, từ 0 đến 90 độ, cho cách tử 600 vạch trên milimét. Ba đường đi lên, mỗi đường một bậc: bậc 1 đạt 1000 nanômét ở 37 độ, bậc 2 tăng chậm bằng một nửa và bậc 3 chậm bằng một phần ba. Một dải xám từ 400 đến 700 nanômét đánh dấu vùng máy ảnh điện thoại ghi được. Một đường thẳng đứng nét đứt ở 28,7 độ cắt ba đường tại 800, 400 và 267 nanômét.'

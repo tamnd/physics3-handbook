@@ -1,7 +1,7 @@
 ---
 title: Cái thang
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/05-trq-ladder.md
-source_hash: "4f6af490"
+source_hash: "f02e7cdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Lượng ma sát cần có tăng dần khi người trèo lên cao. Vì vậy th
 
 ## Quy tắc 75 độ
 
-Các quy định an toàn biến @eq:trq-ladder thành một thói quen. Trên các công trường xây dựng ở Mỹ, chân thang phải cách tường khoảng một phần tư chiều dài thang [@osha1990, paragraph (b)(5)(i)]. Khi đó $\cos\theta = 1/4$ và $\theta = \qty{75.5}{°}$, nên quy tắc này có tên là quy tắc 75 độ. Nhiều tài liệu hướng dẫn nói "cứ lên bốn thì ra một". Cách đó cho $\tan\theta = 4$ và \qty{76.0}{°}, gần như cùng một góc.
+Các quy định an toàn biến @eq:trq-ladder thành một thói quen. Trên các công trường xây dựng ở Mỹ, chân thang phải cách tường khoảng một phần tư chiều dài thang [@osha1990, paragraph (b)(5)(i)]. Khi đó $\cos\theta = 1/4$ và $\theta = \qty{75.5}{°}$, nên quy tắc này có tên là quy tắc 75 độ. Nhìn theo cách khác, ở \qty{75}{°} thì $\tan\theta$ vào khoảng 3,7, nên thang lên cao 3,7 đơn vị cho mỗi đơn vị chân thang đứng ra xa tường, gần với lên bốn ra một.
 
 Ở \qty{75.5}{°}, thang đồng chất cần $\mu_s \ge 0{,}13$, và khi người trèo của @ex:trq-ladder-climber đứng ở đỉnh thang, thang cần 0,24. Chân cao su trên nền bê tông khô cho khoảng 1,0 (@sec:frc-friction), một khoảng an toàn rộng. Nước, bụi hay băng có thể lấy mất khoảng an toàn đó.
 

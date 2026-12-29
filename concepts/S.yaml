@@ -874,3 +874,42 @@
     en: [tipping angles]
   home: S15/09-torque-and-balance/06-trq-stability
   prerequisites: [torque-s15, centre-of-gravity-s15]
+# angular velocity, angular acceleration and the radian are homed in M1, which S15 cannot link to (C006).
+- id: radian-s15
+  term:
+    en: radian
+    vi: radian
+  forms:
+    en: [radians]
+  home: S15/10-turning-motion/01-rot-angle
+  prerequisites: []
+- id: angular-displacement
+  term:
+    en: angular displacement
+    vi: độ dịch chuyển góc
+  forms:
+    en: [angular displacements]
+  home: S15/10-turning-motion/01-rot-angle
+  prerequisites: [radian-s15]
+- id: angular-velocity-s15
+  term:
+    en: angular velocity
+    vi: vận tốc góc
+  forms:
+    en: [angular velocities]
+  home: S15/10-turning-motion/02-rot-angular-velocity
+  prerequisites: [angular-displacement, velocity-s14]
+- id: revolutions-per-minute
+  term:
+    en: revolutions per minute
+    vi: vòng/phút
+  home: S15/10-turning-motion/02-rot-angular-velocity
+  prerequisites: [angular-velocity-s15]
+- id: angular-acceleration-s15
+  term:
+    en: angular acceleration
+    vi: gia tốc góc
+  forms:
+    en: [angular accelerations]
+  home: S15/10-turning-motion/03-rot-angular-acceleration
+  prerequisites: [angular-velocity-s15, acceleration-s14]
