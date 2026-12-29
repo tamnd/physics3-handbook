@@ -57,3 +57,43 @@ Liquid carbon tetrachloride at \qty{20}{°C} has the refractive index 1.4601 for
 ::: exercise exr:fim-water-fit {level=2 kind=data}
 Use the data set `malmberg-water`, the measured permittivity of water at 21 temperatures from \qty{0.1}{°C} to \qty{99}{°C} [@malmberg1956]. (a) Fit $\varepsilon_\mathrm{r} = a + b/T$ by least squares, and find $a$, $b$ and the largest misfit. (b) Fix $a = 1.78$, the square of the refractive index, and fit $b$ by itself. Find the largest misfit now, and say at which ends the data lie above and below the curve. (c) Find how much $(\varepsilon_\mathrm{r} - 1.78)T$ falls from the first point to the last. The density falls by 4 % over the same range. If the turning part goes as $ngp^2/T$, by how much does Kirkwood's factor $g$ fall? (d) What does the result of (a) mean for the use of a good fit as evidence for a model?
 :::
+
+## Magnetization and H
+
+::: exercise exr:fim-copper-wire {level=1 kind=computation}
+A straight copper wire of radius \qty{1.0}{mm} carries \qty{10}{A}, spread evenly over its cross-section. Copper has $\chi_m = -9.7 \times 10^{-6}$ [@griffiths2017]. (a) Find $\mathbf{H}$ and $\mathbf{B}$ inside the wire, and $B$ at its surface. (b) Find the bound current in the volume and on the surface, with their directions, and show that they add to zero. (c) By how much does the copper change $B$ just inside its surface, and outside the wire? Could a meter see it?
+:::
+
+::: exercise exr:fim-iron-ball {level=2 kind=computation}
+A ball of soft iron with $\mu_r = 1000$ sits in a uniform field $B_0 = \qty{1.0}{mT}$, far from any current. (a) Use the demagnetizing factor to find $M$ and $B$ inside. (b) Find $B$ just outside the poles and just outside the equator. Why is the field at the equator almost zero? (c) A spheroid of the same iron, ten times as long as it is wide, lies along the field. Find $M$ and $B$ inside. (d) A friend says that iron multiplies a field by $\mu_r$. For which shape is that close to true?
+:::
+
+## Magnetized bodies
+
+::: exercise exr:fim-earth {level=1 kind=computation}
+The dipole part of the field of the Earth is \qty{29733}{nT} on its equator (@sec:mpl-magnetic). (a) If the Earth were a sphere of uniform magnetization, what would $M$ be? (b) What would the field be at the poles? (c) Iron at saturation has $M = \qty{1.71e6}{A/m}$, and loses it above its Curie temperature of \qty{1043}{K}. The core of the Earth is at several thousand kelvin. Can the field come from magnetized iron?
+:::
+
+::: exercise exr:fim-magnet-gap {level=2 kind=computation}
+A disc magnet of neodymium, iron and boron, $L_\mathrm{m} = \qty{5.0}{mm}$ thick, with $B_\mathrm{r} = \qty{1.3}{T}$ and $\mu_\text{rec} = 1.05$, sits in a yoke of soft iron with an air gap $g$ (@fig:fim-exr-gap). Take the iron as perfect, with $\mathbf{H} = 0$ in it, and neglect the flux that leaks round the gap. (a) Use $\oint\mathbf{H}\cdot\mathrm{d}\boldsymbol{\ell} = 0$ round the circuit, and the same flux through the magnet and the gap, to find the load line of the magnet when the gap has the same area as the magnet. (b) Find $B$ in the gap for $g = \qty{2.0}{mm}$ and $g = \qty{5.0}{mm}$. (c) Pole pieces shape the iron so that the gap has half the area of the magnet. Find $B$ in the magnet and in the gap for $g = \qty{2.0}{mm}$.
+:::
+
+::: figure fig:fim-exr-gap {fig=e4-03-exr-gap width=0.9}
+A magnet of thickness $L_\mathrm{m}$ (accent, with $\mathbf{M}$ upward) in a C-shaped yoke of soft iron, with an air gap of width $g$ in the yoke. The dashed line runs round the circuit through the magnet, the iron and the gap. (a) The gap with the same area as the magnet. (b) The gap with half the area, between tapered pole pieces.
+:::
+
+::: exercise exr:fim-shield-pipe {level=2 kind=computation}
+A long pipe of soft iron with $\mu_r = 1000$, inner radius $a = \qty{5.0}{cm}$ and wall $t = \qty{1.0}{mm}$, lies in a uniform field across its axis (@fig:fim-exr-shield-pipe). The potential problem with three regions gives the field inside as $B_0/S$, with $S = [(\mu_r + 1)^2 - (a/b)^2(\mu_r - 1)^2]/4\mu_r$ and $b = a + t$. (a) Find $S$, and compare with the thin-wall form $1 + \mu_rt/2a$. (b) Compare with a sphere of the same radius and wall, $S = 13.8$. Why does the sphere shield better? (c) Turn the pipe so that the field runs along its axis. Use the condition on $H_\parallel$ to find the field inside, far from the ends.
+:::
+
+::: figure fig:fim-exr-shield-pipe {fig=e4-03-exr-shield-pipe width=0.9}
+A long iron pipe in a uniform field, seen end on. (a) The field across the axis: the lines crowd into the wall and run round it, and few cross the hollow inside. (b) The field along the axis, seen from the side: the lines run straight through the wall and the hollow, and the pipe does not change the field far from its ends.
+:::
+
+::: exercise exr:fim-spinning {level=3 kind=derivation}
+A thin spherical shell of radius $R$ carries the charge $Q$ spread evenly over it, and spins at the angular velocity $\omega$ about $z$ (@fig:fim-exr-spinning). (a) Find the surface current $\mathbf{K}$ at the polar angle $\theta$. (b) Compare it with the bound current $\mathbf{M}\times\hat{\mathbf{n}}$ of a uniformly magnetized sphere, and find the $\mathbf{M}$ that gives the same current. (c) Use @eq:fim-magnetized-sphere to find $\mathbf{B}$ inside the shell and its moment. (d) Find $B$ inside for $Q = \qty{1.0}{\micro C}$, $R = \qty{5.0}{cm}$ and 100 turns per second, and compare with the field of the Earth.
+:::
+
+::: figure fig:fim-exr-spinning {fig=e4-03-exr-spinning width=0.9}
+(a) A charged spherical shell spinning about $z$, with its surface current, largest at the equator and zero at the poles, as rings of arrows. (b) A sphere with a uniform $\mathbf{M}$ along $z$ and its bound current $M\sin\theta$, drawn the same way. The two currents have the same pattern.
+:::

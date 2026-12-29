@@ -36,6 +36,24 @@ title: Solutions
 3. The turning part $p^2/(3k_\mathrm{B}T)$ falls as the thermal motion grows, while the stretching part $\alpha$ of the electrons does not depend on the temperature. A gas of non-polar molecules has only the second.
 :::
 
+::: answer chk:fim-magnetization
+1. $\nabla\times(ks\,\hat{\boldsymbol{\phi}}) = (1/s)\,\mathrm{d}(s \cdot ks)/\mathrm{d}s\,\hat{\mathbf{z}} = 2k\,\hat{\mathbf{z}}$, so $\mathbf{J}_\mathrm{b} = 2k\,\hat{\mathbf{z}}$. On the surface $\mathbf{K}_\mathrm{b} = ka\,\hat{\boldsymbol{\phi}}\times\hat{\mathbf{s}} = -ka\,\hat{\mathbf{z}}$. The total along the cylinder is $2k\pi a^2 - ka \cdot 2\pi a = 0$.
+2. $\tan\theta_\text{iron} = 2000\tan 30° = 1155$, so the field in the iron is at $89.95°$ to the normal, almost along the face.
+3. On the two end faces, $+M$ on the north face and $-M$ on the south face, none on the sides. At the centre $\mathbf{H}$ points from the north face toward the south face, against $\mathbf{M}$.
+:::
+
+::: answer chk:fim-demagnetization
+1. $B = \tfrac23\mu_0M = \qty{0.80}{T}$ and $\mu_0H = -\tfrac13\mu_0M = \qty{-0.40}{T}$ inside. Just outside the pole $B = \qty{0.80}{T}$, since $B_\perp$ does not jump.
+2. $\tfrac13 + \tfrac13 + \tfrac13 = 1$. A long cylinder has $N_\mathrm{d} = 0$ along its axis, and the two axes across it are equal, so each has $\tfrac12$.
+3. The magnet with $N_\mathrm{d} = 0.9$ has the reverse field $0.9M$ inside, nine times that of the other, and it works closer to the knee of its loop, so it is closer to losing its magnetization.
+:::
+
+::: answer chk:fim-oil-lab
+1. The plates and the gap set $C_\mathrm{a}$, and both the slope and the intercept of the line are in proportion to $C_\mathrm{a}$, so it cancels in their ratio. $C_\mathrm{L}$ adds to the intercept but not to the slope, so it must be taken away from the intercept.
+2. At $f = 0.600$ the line gives $\qty{220.5}{pF} + 0.600 \times \qty{405.9}{pF} = \qty{464}{pF}$.
+3. Too small: $1 + 405.9/220.5 = 2.84$, lower by 0.13.
+:::
+
 ## Exercises
 
 ::: answer exr:fim-radial
@@ -150,4 +168,74 @@ A dipole $p\hat{\mathbf{z}}$ at $\mathbf{r}$ makes at the origin the part $p(3z^
 (c) $(\varepsilon_\mathrm{r} - 1.78)T$ falls from \qty{23480}{K} to \qty{20170}{K}, by 14.1 %. With the density down to 0.959 of its value, $g$ falls to $0.859/0.959 = 0.896$ of its value at the freezing point, by about a tenth.
 
 (d) Between \qty{0}{°C} and \qty{100}{°C}, $1/T$ changes only by a factor of 1.37, and over so short a range nearly any smooth curve is close to a straight line in $1/T$. The fit of (a) is good because $a$ is left free to take a value with no meaning. A good fit is evidence for a model only when its constants make sense, here a part that does not turn of about 1.8.
+:::
+
+::: answer exr:fim-copper-wire
+(a) $H = Is/2\pi a^2$ and $B = \mu_0\mu_rH$ inside; $B = \qty{2.00}{mT}$ at the surface. (b) $\chi_mI = \qty{-9.7e-5}{A}$ in the volume, against the current, and $\qty{+9.7e-5}{A}$ on the surface. (c) \qty{19}{nT} less just inside, no change outside.
+:::
+
+::: solution exr:fim-copper-wire
+(a) By symmetry $\mathbf{H}$ circles the axis, and @eq:mmt-ampere-h round a circle of radius $s$ inside the wire gives $H = Is/2\pi a^2$. Then $B = \mu_0(1 + \chi_m)Is/2\pi a^2$, and at the surface $B = \mu_0I/2\pi a = \qty{2.00}{mT}$. The factor $1 + \chi_m$ changes it only in the sixth figure.
+
+(b) In the volume $\mathbf{J}_\mathrm{b} = \chi_m\mathbf{J}_\mathrm{f}$, a total of $\chi_mI = \qty{-9.7e-5}{A}$, flowing against the current since $\chi_m < 0$. On the surface $\mathbf{M} = \chi_mH(a)\,\hat{\boldsymbol{\phi}}$ and $\hat{\mathbf{n}} = \hat{\mathbf{s}}$, so $\mathbf{K}_\mathrm{b} = -\chi_mH(a)\,\hat{\mathbf{z}}$. Round the circumference $2\pi a$ this is $-\chi_mI = \qty{+9.7e-5}{A}$, along the current. The two add to zero.
+
+(c) Outside the wire the enclosed current is $I$, free and bound together, so $B$ is unchanged. Just inside the surface the bound current of the volume is enclosed but not that of the surface, and $B$ is lower by $|\chi_m| \times \qty{2.00}{mT} = \qty{19}{nT}$. That is less than a thousandth of the field of the Earth, and no meter beside a wire could pick it out.
+:::
+
+::: answer exr:fim-iron-ball
+(a) $M = \qty{2380}{A/m}$, $B = \qty{2.99}{mT}$. (b) \qty{2.99}{mT} at the poles, \qty{3.0}{\micro T} at the equator. (c) $M = \qty{3.74e4}{A/m}$, $B = \qty{47.0}{mT}$. (d) For a long body with $N_\mathrm{d}\chi_m \ll 1$, or a closed ring.
+:::
+
+::: solution exr:fim-iron-ball
+(a) The field far away is $H_0 = B_0/\mu_0 = \qty{796}{A/m}$. Inside, $\mathbf{H} = \mathbf{H}_0 - \mathbf{M}/3$ and $\mathbf{M} = \chi_m\mathbf{H}$, so $M = \chi_mH_0/(1 + \chi_m/3) = 2.991H_0 = \qty{2380}{A/m}$. Then $B = \mu_0(H + M) = \mu_0(H_0 + \tfrac23M) = \qty{2.99}{mT}$.
+
+(b) At the poles $B_\perp$ does not jump, so the field just outside is \qty{2.99}{mT}. At the equator the part along the surface is $H_\parallel$, which does not jump. Inside, $H = H_0 - M/3 = 0.0030H_0$, so outside $B = \mu_0H = \qty{3.0}{\micro T}$. The ball draws the lines of the field into itself through its poles, and almost none are left to pass beside its equator.
+
+(c) With $N_\mathrm{d} = 0.0203$ from @eq:fim-prolate, $M = \chi_mH_0/(1 + N_\mathrm{d}\chi_m) = 47.0H_0 = \qty{3.74e4}{A/m}$. Inside, $B = \mu_0(H_0 - N_\mathrm{d}M + M) = 47.0B_0 = \qty{47.0}{mT}$.
+
+(d) The factor $\mu_r$ holds when $N_\mathrm{d}\chi_m \ll 1$, here when $N_\mathrm{d}$ is well below $10^{-3}$. That needs a body hundreds of times longer than it is wide, or a closed ring of iron with no ends at all, as in a transformer core.
+:::
+
+::: answer exr:fim-earth
+(a) $M = \qty{71.0}{A/m}$. (b) \qty{59.5}{\micro T}. (c) No.
+:::
+
+::: solution exr:fim-earth
+(a) On the equator of a uniformly magnetized sphere the field outside is $\tfrac13\mu_0M$, so $M = 3B_0/\mu_0 = 3 \times \qty{29733e-9}{T}/\mu_0 = \qty{71.0}{A/m}$.
+
+(b) At the poles the dipole field is twice the field on the equator, \qty{59.5}{\micro T}, equal to $\tfrac23\mu_0M$.
+
+(c) The value of $M$ is small, about $4 \times 10^{-5}$ of the saturation of iron. But the core is far above the Curie temperature of iron, so its iron cannot hold any lasting magnetization at all. The field must come from currents that flow in the liquid outer core, kept going by its motion.
+:::
+
+::: answer exr:fim-magnet-gap
+(a) $B_\mathrm{m} = -\mu_0(L_\mathrm{m}/g)H_\mathrm{m}$. (b) \qty{0.915}{T} and \qty{0.634}{T}. (c) \qty{0.707}{T} in the magnet and \qty{1.41}{T} in the gap.
+:::
+
+::: solution exr:fim-magnet-gap
+(a) With $\mathbf{H} = 0$ in the iron and no free current, the loop gives $H_\mathrm{m}L_\mathrm{m} + H_\mathrm{g}g = 0$. The same flux crosses the magnet and the gap, so with equal areas $B_\mathrm{g} = B_\mathrm{m}$, and in the gap $H_\mathrm{g} = B_\mathrm{m}/\mu_0$. Then $B_\mathrm{m} = -\mu_0(L_\mathrm{m}/g)H_\mathrm{m}$, a load line with the slope $-\mu_0L_\mathrm{m}/g$.
+
+(b) With @eq:fim-recoil the crossing is at $B = B_\mathrm{r}/(1 + \mu_\text{rec}g/L_\mathrm{m})$. For $g = \qty{2.0}{mm}$ this is \qty{0.915}{T}, and for $g = \qty{5.0}{mm}$ it is \qty{0.634}{T}. A wider gap pulls the magnet down its line.
+
+(c) The flux gives $B_\mathrm{g} = 2B_\mathrm{m}$, and the loop gives $H_\mathrm{m} = -2B_\mathrm{m}g/\mu_0L_\mathrm{m}$. With @eq:fim-recoil, $B_\mathrm{m} = B_\mathrm{r}/(1 + 2\mu_\text{rec}g/L_\mathrm{m}) = \qty{0.707}{T}$, and $B_\mathrm{g} = \qty{1.41}{T}$. The field in the gap is larger than the remanence of the magnet, at the price of a smaller gap.
+:::
+
+::: answer exr:fim-shield-pipe
+(a) $S = 10.7$, against 11.0 from the thin-wall form. (b) The sphere has $S = 13.8$; its wall carries half the flux per area. (c) $B_0$, no shielding.
+:::
+
+::: solution exr:fim-shield-pipe
+(a) With $a/b = 50/51$, $S = [1001^2 - 0.9612 \times 999^2]/4000 = 10.7$. The thin-wall form gives $1 + 1000 \times 1/(2 \times 50) = 11.0$, close.
+
+(b) The sphere gives 13.8, larger by the ratio of the thin-wall forms, $\tfrac23/\tfrac12 = \tfrac43$, nearly. A pipe collects the flux $2aB_0$ per length and carries it round through two walls of thickness $t$. A sphere collects $\pi a^2B_0$ and carries it through a ring of wall of area $2\pi at$, half the flux per area of wall. The less the wall must carry, the smaller the $H$ in it, and the less of the field reaches the hollow.
+
+(c) Along the axis the walls are parallel to the field, and $H_\parallel$ is continuous across both of them. So $H$ in the hollow is $H_0$ and $B = B_0$: the pipe does not shield a field along its axis at all, far from its ends. A shield must close round the space it protects, or be long and capped.
+:::
+
+::: answer exr:fim-spinning
+(a) $\mathbf{K} = (Q\omega/4\pi R)\sin\theta\,\hat{\boldsymbol{\phi}}$. (b) $M = Q\omega/4\pi R$. (c) $\mathbf{B} = \mu_0Q\boldsymbol{\omega}/6\pi R$, $\mathbf{m} = QR^2\boldsymbol{\omega}/3$. (d) \qty{8.4e-10}{T}.
+:::
+
+::: hint exr:fim-spinning
+The charge per area is $\sigma = Q/4\pi R^2$, and a point at the polar angle $\theta$ moves at the speed $\omega R\sin\theta$, so $K = \sigma\omega R\sin\theta$. The bound current of a uniformly magnetized sphere is $M\sin\theta$ in the same direction, so the two are the same current when $M = \sigma\omega R$. Then the field inside is $\tfrac23\mu_0M$ and the moment is $\tfrac43\pi R^3M$, as for the sphere. In (d), $\omega = 2\pi \times \qty{100}{s^{-1}}$.
 :::
