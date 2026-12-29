@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.77pt" height="140.47pt" viewBox="0 0 214.77 140.47">
 <!-- figure f7-01-exr-cube from figs/F7/f7-01-exr-cube.py, function cubes; fig:exr-rdp-cube -->
-<metadata id="m3-figure">{"name": "f7-01-exr-cube", "source": "figs/F7/f7-01-exr-cube.py", "function": "cubes", "labels": ["fig:exr-rdp-cube"], "sha256": "e896677d806793919ffa7335674e079842eb4032f5873189f79a0f4e44920556", "alt": "Two cubes in an oblique view, drawn to the same scale. The large cube at the left has its edge marked one foot. The small cube at the right, a little more than three times smaller in each edge, has its edge marked one decimetre, and its faces are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f7-01-exr-cube", "source": "figs/F7/f7-01-exr-cube.py", "function": "cubes", "labels": ["fig:exr-rdp-cube"], "sha256": "a2e8eff1d70a862306c4d1100abfcafdd7114248d0bc9a609b80cf878993c9a8", "alt": "Two cubes in an oblique view, drawn to the same scale. The large cube at the left has its edge marked one foot. The small cube at the right, with edges a little under a third as long, has its edge marked one decimetre, and its faces are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
