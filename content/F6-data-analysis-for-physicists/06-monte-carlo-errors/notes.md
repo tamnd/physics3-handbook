@@ -18,7 +18,7 @@ Bradley Efron, a statistician at Stanford, introduced the bootstrap in 1979 [@ef
 
 ## Where it goes
 
-The next sections of this chapter take up the jackknife. It leaves out one reading at a time and corrects the bias of a nonlinear statistic. They show where resampling fails: for correlated data, for the largest reading of a sample, and for samples that are too small. The lab of the chapter times a pendulum with the gyroscope of a phone. It gives the error of the period by blocks and by the bootstrap. Chapter 7 finds the distribution of a test statistic from toys. These are simulated data sets like the bootstrap samples, but drawn from a model.
+Chapter 7 finds the distribution of a test statistic from toys. These are simulated data sets like the bootstrap samples, but drawn from a model.
 
 The bootstrap and the jackknife are treated as mathematics in math3:P7, and the autocorrelation of time series in math3:C5.
 

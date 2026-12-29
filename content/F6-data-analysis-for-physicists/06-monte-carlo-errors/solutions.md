@@ -71,6 +71,14 @@ title: Solutions
 (a) $0.9^{31}/0.1 = 0.38$, $0.9^{48}/0.1 = 0.064$ and $0.9^{101}/0.1 = 0.0002$. These are 4.0, 0.67 and 0.003 percent of 9.5. (b) $\sqrt{2(2W + 1)/2^{20}} \times 9.5$ gives 0.103, 0.128 and 0.186. (c) In quadrature the totals are 0.395, 0.143 and 0.186. The short window loses true correlation, and the long one sums noise. Sokal's window with $c = 5$ sits near the best balance for an exponential $\rho$.
 :::
 
+::: answer exr:mce-sum-zero
+(a) $\hat C(0) = 14/3$, $\hat C(1) = -1/3$ and $\hat C(2) = -2$, so $\tfrac12 - \tfrac1{14} - \tfrac37 = 0$. (b) The square is zero and equals $N\hat C(0) + 2N\sum_k \hat C(k)$. (c) $-9.278$.
+:::
+
+::: solution exr:mce-sum-zero
+(a) The mean is 3, so the deviations are $-2$, $-1$ and 3. Then $\hat C(0) = (4 + 1 + 9)/3 = 14/3$, $\hat C(1) = (2 - 3)/3 = -1/3$ and $\hat C(2) = -6/3 = -2$. So $\hat\rho(1) = -1/14$ and $\hat\rho(2) = -3/7$, and $\tfrac12 - \tfrac1{14} - \tfrac6{14} = 0$. (b) Write $d_t = x_t - \bar x$, whose sum is zero. Expanding the square, $(\sum_t d_t)^2 = \sum_t d_t^2 + 2\sum_{k=1}^{N-1} \sum_{t=1}^{N-k} d_t d_{t+k} = N\hat C(0) + 2N\sum_{k=1}^{N-1} \hat C(k)$. It is zero, and dividing by $2N\hat C(0)$ gives the result. (c) The full sum is zero, so the lags after 47 sum to $-9.278$. Each of them is tiny, about $-9.3/N$ on average, but together they cancel the whole time. So the sum must stop at a window, and a longer sum does not tend to $\tau_\mathrm{int}$.
+:::
+
 ::: answer exr:mce-ess-cost
 (a) 1000 s, about 17 minutes. (b) About $10^8$ steps, 28 hours. (c) Tuning is cheap and saves a factor of 100.
 :::

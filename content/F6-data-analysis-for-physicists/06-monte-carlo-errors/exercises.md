@@ -24,6 +24,10 @@ An AR(1) chain has $\phi = -0.5$, so that each point tends to lie on the other s
 For the AR(1) chain of $2^{20}$ steps with $\phi = 0.9$, take three windows, $W = 30$, 47 and 100. (a) For each, compute the true correlation left out after $W$, $\phi^{W+1}/(1 - \phi)$. (b) Compute the noise of $\hat\tau(W)$ from @eq:mce-tau-error, with $\tau_\mathrm{int} = 9.5$. (c) Add the two in quadrature. Which window gives the smallest total error of $\hat\tau$?
 :::
 
+::: exercise exr:mce-sum-zero {level=2 kind=derivation}
+The full sum of the estimated autocorrelation is always zero. (a) For the chain 1, 2, 6, compute $\hat C(0)$, $\hat C(1)$ and $\hat C(2)$ from @eq:mce-rho-hat. Check that $\tfrac12 + \hat\rho(1) + \hat\rho(2) = 0$. (b) Prove it for every chain of $N$ points, starting from the square of $\sum_t (x_t - \bar x)$. (c) On the AR(1) chain of $2^{20}$ steps, the window $W = 47$ gives $\hat\tau = 9.278$. What do the lags from 48 to $N - 1$ sum to?
+:::
+
 ::: exercise exr:mce-ess-cost {level=1 kind=computation}
 Each step of a chain takes one millisecond. (a) How long does the tuned chain of the opening take to reach the error 0.0079? (b) How many steps, and how long, would the timid chain need to reach the same error? Use $\hat\tau = 2.39$ and 241. (c) What does this say about the value of tuning a chain before running it long?
 :::
@@ -53,7 +57,7 @@ Let $\bar x$ and $s$ be the mean and the standard deviation, with $N - 1$, of $N
 :::
 
 ::: exercise exr:mce-median-exact {level=3 kind=derivation}
-The bootstrap distribution of a median can be computed without random numbers. Sorted, the 15 periods of the long pendulum are 1.92, 1.95, 1.98, 1.99, 2.00, 2.00, 2.00, 2.03, 2.03, 2.06, 2.06, 2.07, 2.08, 2.09, 2.10 s. (a) The median of a sample of 15 is the eighth smallest value. Show that it is at most $v$ when at least 8 of the 15 draws are at most $v$. (b) A draw is at most 2.00 s with the probability $7/15$. Write the probability that the median is at most 2.00 s as a sum over the binomial distribution. (c) Compute the probabilities that the median is 2.00, 2.03 and 2.06 s. Compare them with the counts 3769, 3836 and 1876 of 10 000.
+The bootstrap distribution of a median can be computed without random numbers. Sorted, the first eight periods of the long pendulum are 1.92, 1.95, 1.98, 1.99, 2.00, 2.00, 2.00 and 2.03 s. The other seven are 2.03, 2.06, 2.06, 2.07, 2.08, 2.09 and 2.10 s. (a) The median of a sample of 15 is the eighth smallest value. Show that it is at most $v$ when at least 8 of the 15 draws are at most $v$. (b) A draw is at most 2.00 s with the probability $7/15$. Write the probability that the median is at most 2.00 s as a sum over the binomial distribution. (c) Compute the probabilities that the median is 2.00, 2.03 and 2.06 s. Compare them with the counts 3769, 3836 and 1876 of 10 000.
 :::
 
 ::: exercise exr:mce-ratio-prop {level=1 kind=computation}

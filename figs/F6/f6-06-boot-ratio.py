@@ -37,7 +37,7 @@ ALT = ("A histogram of 10000 bootstrap ratios against the ratio from 1.93 to 2.1
 @figure("f6-06-boot-ratio", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def boot_ratio(c):
     f = ph.Frame(c, (1.93, 2.14), (0, 720), box=(0, 0, 4.4, 1.8))
-    f.axes("\\bar T_\\mathrm{long}/\\bar T_\\mathrm{short}", "", "", "", xticks=[1.95, 2.00, 2.05, 2.10],
+    f.axes("\\bar T_\\mathrm{long}/\\bar T_\\mathrm{short}", "\\text{samples}", "", "", xticks=[1.95, 2.00, 2.05, 2.10],
            xticklabels=["1.95", "2.00", "2.05", "2.10"], yticks=[0, 200, 400, 600], grid=False, over=0.1)
     c.region([f(LO, 0), f(HI, 0), f(HI, 720), f(LO, 720)], color="muted", k=0.88)
     for lo, n in BINS:

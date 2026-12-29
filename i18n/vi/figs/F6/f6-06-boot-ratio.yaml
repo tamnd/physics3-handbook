@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-06-boot-ratio.py in Vietnamese.
+'$\bar T_\mathrm{long}/\bar T_\mathrm{short}$': '$\bar T_\text{dài}/\bar T_\text{ngắn}$'
+'$\text{samples}$': '$\text{số mẫu}$'
+'A histogram of 10000 bootstrap ratios against the ratio from 1.93 to 2.14, with counts up to 700. The bars form a hump that peaks near 2.03 at about 650 samples and spreads from 1.94 to 2.13. A smooth normal curve lies over the bars and follows them closely. A grey band covers 1.984 to 2.080, and a dashed line at 2 lies inside the band, left of the peak.': 'Một biểu đồ tần số của 10000 tỉ số bootstrap theo tỉ số từ 1,93 đến 2,14, với số đếm tới 700. Các cột tạo thành một cái bướu có đỉnh gần 2,03 với khoảng 650 mẫu và trải từ 1,94 đến 2,13. Một đường cong chuẩn trơn nằm trên các cột và bám sát chúng. Một dải xám phủ từ 1,984 đến 2,080, và một đường nét đứt ở 2 nằm trong dải, bên trái đỉnh.'

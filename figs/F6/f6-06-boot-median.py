@@ -25,7 +25,7 @@ ALT = ("A histogram of bootstrap medians against the period from 1.96 to 2.11 se
 @figure("f6-06-boot-median", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def boot_median(c):
     f = ph.Frame(c, (1.96, 2.11), (0, 4300), box=(0, 0, 4.4, 1.8))
-    f.axes("\\tilde T", "", "s", "", xticks=[1.97, 2.00, 2.03, 2.06, 2.09],
+    f.axes("\\tilde T", "\\text{samples}", "s", "", xticks=[1.97, 2.00, 2.03, 2.06, 2.09],
            xticklabels=["1.97", "2.00", "2.03", "2.06", "2.09"], yticks=[0, 1000, 2000, 3000, 4000],
            grid=False, over=0.1)
     c.region([f(LO - 0.0025, 0), f(HI + 0.0025, 0), f(HI + 0.0025, 4300), f(LO - 0.0025, 4300)], color="muted",

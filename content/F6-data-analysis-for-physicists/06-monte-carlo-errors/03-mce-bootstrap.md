@@ -38,10 +38,10 @@ var (
 )
 ```
 
-@fig:mce-resample shows three bootstrap samples of the 15 periods. The first holds 10 of the 15 readings, the second 11, and the third 8. In the third, the shortest period 1.92 s appears six times, and the mean of that sample falls to 1.985 s. A sample of $N$ leaves out each reading with the chance $(1 - 1/N)^N$, which is 0.355 for $N = 15$ and close to $1/\mathrm{e}$ for large $N$. So a bootstrap sample holds about 64 percent of the readings, 9.7 of 15 on average.
+@fig:mce-resample shows three bootstrap samples of the 15 periods. The first holds 10 of the 15 readings, the second 11, and the third 8. In the third, the shortest period 1.92 s appears six times, and the mean of that sample falls to 1.985 s. The three are the first samples of the simulation, not picked ones. The third is a rare one: a sample in which some reading appears six times or more comes about once in 260. A sample of $N$ leaves out each reading with the chance $(1 - 1/N)^N$, which is 0.355 for $N = 15$ and close to $1/\mathrm{e}$ for large $N$. So a bootstrap sample holds about 64 percent of the readings, 9.7 of 15 on average.
 
 ::: figure fig:mce-resample {fig=f6-06-resample width=1}
-The 15 periods of the long pendulum (top row) and three bootstrap samples drawn from them with replacement. Each dot is a reading, and a stack of dots is a reading drawn more than once. The samples hold 10, 11 and 8 distinct readings. The bar under each row is its mean: 2.024 s for the data, and 2.007 s, 2.028 s and 1.985 s for the three samples.
+The 15 periods of the long pendulum (top row) and the first three bootstrap samples of the simulation, drawn from them with replacement. Each dot is a reading, and a stack of dots is a reading drawn more than once. The samples hold 10, 11 and 8 distinct readings. The bar under each row is its mean: 2.024 s for the data, and 2.007 s, 2.028 s and 1.985 s for the three samples.
 :::
 
 The first test of the method is the mean, whose error we know. The 15 periods have the mean 2.024 s and the standard deviation 0.0529 s, so that $s/\sqrt{N} = 0.0137$ s. The bootstrap with $B = 10\,000$ gives 0.0134 s, within 3 percent of the formula. The bootstrap uses the weight $1/N$ where the formula for $s$ uses $1/(N - 1)$. Exercise @exr:mce-boot-factor shows that it should give $\sqrt{14/15}$ times the formula, or 0.0132 s. The remaining 0.0002 s is twice the random error of 10 000 samples.

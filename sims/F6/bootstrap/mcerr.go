@@ -101,7 +101,8 @@ func lagged(d []float64, k int) float64 {
 
 // TauInt returns the integrated autocorrelation time tau = 1/2 + rho(1) + ... + rho(W) of x, and the window W:
 // the smallest W with W >= c tau(W), the automatic window of Sokal. A window much shorter than tau misses
-// correlation; a window much longer adds the noise of the far lags. Sokal advises c between 4 and 10.
+// correlation; a window much longer adds the noise of the far lags. Sokal finds c near 4 enough for an
+// exponential rho, and advises at least 6, up to 10, for a slower tail. The chapter takes c = 5.
 func TauInt(x []float64, c float64) (tau float64, w int) {
 	d := centre(x)
 	c0 := lagged(d, 0)

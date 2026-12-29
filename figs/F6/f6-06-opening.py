@@ -43,13 +43,13 @@ def band(f, err, n):
 @figure("f6-06-opening", size=(FULL, 2.5), panels=2, share=False, alt=ALT)
 def opening(a, b):
     for k, (key, words) in enumerate((("tuned", "step 8: 45.7\\% accepted"), ("timid", "step 0.35: 96.8\\% accepted"))):
-        y0 = 1.0 - 1.0 * k
+        y0 = 1.15 - 1.15 * k
         f = ph.Frame(a, (0, 2000), (0, 30), box=(0, y0, 2.3, y0 + 0.8))
         f.axes("\\text{step}" if k == 1 else "", "\\mu", "", "", xticks=[0, 1000, 2000],
                xticklabels=None if k == 1 else ["", "", ""], yticks=[0, 13, 30], grid=False, over=0.05)
         a.segment(f(0, 13), f(2000, 13), color="muted", width=style.GRID, dash="dashed")
         a.path(f.pts(O["step"], O[key]), color="accent" if key == "tuned" else "ink", width=0.3)
-        a.text(f(2000, 30), words, pos="below left", size="footnotesize")
+        a.text(f(2000, 30), words, pos="above left", size="footnotesize")
     a.caption = "the first 2000 steps"
     n = np.logspace(2, 6, 120)
     g = ph.Frame(b, (2, 6), (LO, HI), box=(0, 0, 2.3, 1.8))

@@ -82,14 +82,15 @@ The autocorrelation of an AR(1) chain of $2^{20}$ steps with $\phi = 0.9$. (a) T
 
 The time $\tau_\mathrm{int}$ is the sum of all the $\rho(k)$, but summing all the $\hat\rho(k)$ does not work. Each far lag adds almost nothing true and a little noise. Madras and Sokal showed that the sum up to a lag $W$ has the variance
 $$ \operatorname{Var}\big(\hat\tau(W)\big) \approx \frac{2(2W + 1)}{N}\, \tau_\mathrm{int}^2 , $$ {#eq:mce-tau-error}
-which grows with $W$ [@madras1988]. Summing all the lags up to $N$ gives a variance near $4\tau_\mathrm{int}^2$, as large as the answer. Stopping too soon fails the other way, because it leaves out true correlation: for the AR(1) chain, the lags after $W$ hold $\phi^{W+1}/(1 - \phi)$.
+which grows with $W$ [@madras1988]. The formula holds for windows long against $\tau_\mathrm{int}$ and short against $N$, and in that range the noise grows with the window. The full sum tells nothing at all, because it is always zero. The deviations $x_t - \bar x$ sum to zero, so the square of their sum is zero too. That square is $N\hat C(0) + 2N \sum_{k=1}^{N-1} \hat C(k)$, so $\tfrac12 + \sum_{k=1}^{N-1} \hat\rho(k) = 0$ for every chain (@exr:mce-sum-zero). Stopping too soon fails the other way, because it leaves out true correlation: for the AR(1) chain, the lags after $W$ hold $\phi^{W+1}/(1 - \phi)$.
 
-Sokal's answer is a window that grows with the time it measures [@sokal1997]. Sum $\hat\rho(k)$ up to $W$, and stop at the first $W$ with $W \ge c\, \hat\tau(W)$. With $c = 5$ the left-out tail of an exponential $\rho$ is below one percent of $\tau_\mathrm{int}$, and the noise stays small. Sokal advises a value of $c$ near 5. The function `TauInt` applies the rule:
+Sokal's answer is a window that grows with the time it measures [@sokal1997]. Sum $\hat\rho(k)$ up to $W$, and stop at the first $W$ with $W \ge c\, \hat\tau(W)$. Sokal notes that $c$ near 4 suffices when $\rho$ is close to a pure exponential, since the left-out tail is then about $\mathrm{e}^{-4}$, 2 percent of $\tau_\mathrm{int}$. When $\rho$ has a tail that falls more slowly than an exponential, he advises $c$ of at least 6, and up to 10. The chains of this chapter have a $\rho$ close to an exponential, so the chapter takes $c = 5$. The left-out tail is then below one percent of $\tau_\mathrm{int}$, and the noise stays small. The function `TauInt` applies the rule:
 
 ```go file=examples/F6/mcerr/mcerr.go region=tauint
 // TauInt returns the integrated autocorrelation time tau = 1/2 + rho(1) + ... + rho(W) of x, and the window W:
 // the smallest W with W >= c tau(W), the automatic window of Sokal. A window much shorter than tau misses
-// correlation; a window much longer adds the noise of the far lags. Sokal advises c between 4 and 10.
+// correlation; a window much longer adds the noise of the far lags. Sokal finds c near 4 enough for an
+// exponential rho, and advises at least 6, up to 10, for a slower tail. The chapter takes c = 5.
 func TauInt(x []float64, c float64) (tau float64, w int) {
     d := centre(x)
     c0 := lagged(d, 0)
