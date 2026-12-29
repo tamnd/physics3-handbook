@@ -54,7 +54,7 @@ def clay_side(c, x):
 
 
 def side(c):
-    ph.ground(c, -0.27, 0.46, 0.0)
+    ph.ground(c, -0.27, TRAY, 0.0)       # the table ends below the end of the tray, clear of its label
     # the box and the tray with its low rim
     c.path([(-BOXW, 0.0), (0.0, 0.0), (0.0, LAB_STAND), (-BOXW, LAB_STAND)], color="ink", width=style.CTRL,
            closed=True, fill=tint("muted", 0.7))

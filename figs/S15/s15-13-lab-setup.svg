@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.16pt" height="152.25pt" viewBox="0 0 328.16 152.25">
 <!-- figure s15-13-lab-setup from figs/S15/s15-13-lab-setup.py, function lab_setup; fig:flu-lab-setup -->
-<metadata id="m3-figure">{"name": "s15-13-lab-setup", "source": "figs/S15/s15-13-lab-setup.py", "function": "lab_setup", "labels": ["fig:flu-lab-setup"], "sha256": "686c3abf0b027465c8aca1786fe52b7580b5751fe159c5254bd03cc91a769c19", "alt": "Two drawings of the lab, not to scale. (a) The side view: a box stands on the hatched table at the left end of a tray with a low rim. A clear bottle of water stands on the box at its right edge, with a tape band at the water surface, labelled mark. Of the three holes up its right side, the bottom and top holes are covered with tape, and a jet from the middle hole curves down and splashes in front of a ruler. The ruler stands on its long edge, held by clay at each end. A double arrow left of the bottle, from the water surface down to the middle hole, is marked h. A longer double arrow, from the middle hole down to the tray, is marked H. (b) The view from above: the bottle as a circle on the square box, the tray to its right, and the jet as a straight line from the bottle along the tray. The ruler stands close behind the jet, on the far side from the phone. The phone is below the tray, opposite the splash, and dashed lines run from it to the bottle and to the far end of the ruler."}</metadata>
+<metadata id="m3-figure">{"name": "s15-13-lab-setup", "source": "figs/S15/s15-13-lab-setup.py", "function": "lab_setup", "labels": ["fig:flu-lab-setup"], "sha256": "5266ae3b4c737b3b5e5adf94ea038ba85572e36f199f5dd3fdd0ad3e98bf4db7", "alt": "Two drawings of the lab, not to scale. (a) The side view: a box stands on the hatched table at the left end of a tray with a low rim. A clear bottle of water stands on the box at its right edge, with a tape band at the water surface, labelled mark. Of the three holes up its right side, the bottom and top holes are covered with tape, and a jet from the middle hole curves down and splashes in front of a ruler. The ruler stands on its long edge, held by clay at each end. A double arrow left of the bottle, from the water surface down to the middle hole, is marked h. A longer double arrow, from the middle hole down to the tray, is marked H. (b) The view from above: the bottle as a circle on the square box, the tray to its right, and the jet as a straight line from the bottle along the tray. The ruler stands close behind the jet, on the far side from the phone. The phone is below the tray, opposite the splash, and dashed lines run from it to the bottle and to the far end of the ruler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,56 +87,50 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 2.37 100 L 139 100 L 139 102 L 2.37 102 Z M 2.37 100 "/>
+<path clip-rule="nonzero" d="M 2.37 100 L 132 100 L 132 102 L 2.37 102 Z M 2.37 100 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 2.37 95 L 9 95 L 9 109.03 L 2.37 109.03 Z M 2.37 95 "/>
 </clipPath>
 <clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 8 95 L 36 95 L 36 109.03 L 8 109.03 Z M 8 95 "/>
+<path clip-rule="nonzero" d="M 13 95 L 41 95 L 41 109.03 L 13 109.03 Z M 13 95 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 35 95 L 63 95 L 63 109.03 L 35 109.03 Z M 35 95 "/>
+<path clip-rule="nonzero" d="M 45 95 L 73 95 L 73 109.03 L 45 109.03 Z M 45 95 "/>
 </clipPath>
 <clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 63 95 L 90 95 L 90 109.03 L 63 109.03 Z M 63 95 "/>
+<path clip-rule="nonzero" d="M 77 95 L 105 95 L 105 109.03 L 77 109.03 Z M 77 95 "/>
 </clipPath>
 <clipPath id="clip-5">
-<path clip-rule="nonzero" d="M 90 95 L 117 95 L 117 109.03 L 90 109.03 Z M 90 95 "/>
+<path clip-rule="nonzero" d="M 109 95 L 137 95 L 137 109.03 L 109 109.03 Z M 109 95 "/>
 </clipPath>
 <clipPath id="clip-6">
-<path clip-rule="nonzero" d="M 117 95 L 142.68 95 L 142.68 109.03 L 117 109.03 Z M 117 95 "/>
-</clipPath>
-<clipPath id="clip-7">
 <path clip-rule="nonzero" d="M 36 80 L 142.68 80 L 142.68 109.03 L 36 109.03 Z M 36 80 "/>
 </clipPath>
-<clipPath id="clip-8">
+<clipPath id="clip-7">
 <path clip-rule="nonzero" d="M 19 22.54 L 70 22.54 L 70 100 L 19 100 Z M 19 22.54 "/>
 </clipPath>
-<clipPath id="clip-9">
+<clipPath id="clip-8">
 <path clip-rule="nonzero" d="M 41 54 L 116 54 L 116 109.03 L 41 109.03 Z M 41 54 "/>
 </clipPath>
 </defs>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 4.28 -101.45 L 140.4 -101.45 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 4.28 -101.45 L 132.95 -101.45 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 4.28 -101.45 L -11.37 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 31.52 -101.45 L 15.85 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 36.45 -101.45 L 20.78 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <g clip-path="url(#clip-3)">
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 58.73 -101.45 L 43.06 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 68.63 -101.45 L 52.95 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <g clip-path="url(#clip-4)">
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 85.95 -101.45 L 70.3 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 100.77 -101.45 L 85.13 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <g clip-path="url(#clip-5)">
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 113.19 -101.45 L 97.51 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
-</g>
-<g clip-path="url(#clip-6)">
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 140.4 -101.45 L 124.75 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 132.95 -101.45 L 117.3 -123.85 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <path fill="#d3d5d9" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 30.39 -101.45 L 54.62 -101.45 L 54.62 -82.8 L 30.39 -82.8 Z M 30.39 -101.45 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 <path fill="#c9ced6" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 56.49 -100.92 L 121.78 -100.92 L 121.78 -95.3 L 56.49 -95.3 Z M 56.49 -100.92 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
@@ -150,18 +144,18 @@
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 121.78 -95.3 L 121.78 -96.81 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 <path fill="#b5b8bf" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 53.89 -100.92 L 59.1 -100.92 L 58.37 -98.48 L 54.62 -98.48 Z M 53.89 -100.92 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 <path fill="#b5b8bf" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 119.14 -100.92 L 124.38 -100.92 L 123.62 -98.48 L 119.91 -98.48 Z M 119.14 -100.92 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
-<g clip-path="url(#clip-7)">
+<g clip-path="url(#clip-6)">
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 55.19 -97.74 L 56.13 -101.08 L 132.01 -101.08 L 132.95 -97.74 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <path fill="#cdd8f6" d="M 36.33 82.48 L 53.03 82.48 L 53.03 45.39 L 36.33 45.39 Z M 36.33 82.48 "/>
 <path fill="none" stroke-width="0.498" stroke="#1d4ed8" stroke-miterlimit="10" d="M 37.84 -45.53 L 54.62 -45.53 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
-<g clip-path="url(#clip-8)">
+<g clip-path="url(#clip-7)">
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 43.46 -26.87 L 43.46 -30.61 L 37.84 -38.07 L 37.84 -82.8 L 54.62 -82.8 L 54.62 -38.07 L 49.04 -30.61 L 49.04 -26.87 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <path fill="#9095a0" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 37.11 -46.26 L 55.39 -46.26 L 55.39 -44.76 L 37.11 -44.76 Z M 37.11 -46.26 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 <path fill="#a6aab3" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 54.62 -78.89 L 55.76 -78.89 L 55.76 -75.54 L 54.62 -75.54 Z M 54.62 -78.89 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 <path fill="#a6aab3" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 54.62 -56.52 L 55.76 -56.52 L 55.76 -53.18 L 54.62 -53.18 Z M 54.62 -56.52 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
-<g clip-path="url(#clip-9)">
+<g clip-path="url(#clip-8)">
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 54.62 -66.02 L 55.9 -66.05 L 57.18 -66.1 L 58.45 -66.22 L 59.76 -66.39 L 61.03 -66.59 L 62.31 -66.81 L 63.58 -67.1 L 64.86 -67.41 L 66.13 -67.78 L 67.41 -68.2 L 68.69 -68.66 L 69.96 -69.17 L 71.23 -69.7 L 72.51 -70.27 L 73.79 -70.89 L 75.06 -71.58 L 76.34 -72.28 L 77.61 -73.05 L 78.89 -73.85 L 80.16 -74.69 L 81.44 -75.6 L 82.72 -76.54 L 83.99 -77.5 L 85.27 -78.52 L 86.54 -79.57 L 87.85 -80.68 L 89.12 -81.84 L 90.4 -83.03 L 91.67 -84.28 L 92.95 -85.55 L 94.23 -86.85 L 95.5 -88.22 L 96.78 -89.63 L 98.05 -91.08 L 99.33 -92.58 L 100.6 -94.11 L 101.88 -95.7 L 103.16 -97.34 L 104.43 -99.02 L 105.7 -100.72 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1d4ed8" stroke-miterlimit="10" d="M 104.37 -100.35 L 102.59 -97.37 " transform="matrix(0.995, 0, 0, -0.995, -1.326, 0.087)"/>
