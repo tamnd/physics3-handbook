@@ -107,7 +107,8 @@ def tia_step(cf: float, t_end: float = 300e-6, dt: float = 2e-9, every: int = 25
 
 # ---------------------------------------------------------------------------------------------- two poles
 def two_pole(x: float, f2: float) -> complex:
-    """A loop of an integrator and one more pole, in units of its crossing without the pole: L = 1/(i x (1 + i x/f2))."""
+    """A loop of an integrator and one more pole, L = 1/(i x (1 + i x/f2)), with the frequency x and the pole f2 in
+    units of the crossing of the integrator by itself."""
     return 1 / (1j * x * (1 + 1j * x / f2))
 
 
