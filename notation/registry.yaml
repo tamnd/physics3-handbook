@@ -2134,6 +2134,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'an eigenvalue, the square of a frequency in units of $k/M$'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the ecliptic longitude'
@@ -3218,6 +3221,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the shift of inverse iteration'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the length of an arc, in m'
@@ -4118,6 +4124,9 @@ symbols:
     meaning: the frequency of light
     volume: A1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the wavenumber of a point of the spectrum, per cm'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the frequency of a matter wave, $E/h$'
@@ -6595,6 +6604,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the factor by which the shifts of the local mode fall from atom to atom'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the complex number $\langle f\vert g\rangle$ in the proof of the uncertainty relation'
@@ -6814,6 +6826,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the conductance $1/R$ of a resistor'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the gradient of the field along $z$'
@@ -6888,6 +6903,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the Rayleigh quotient, the estimate of an eigenvalue'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the distance from the proton in units of $a$'
@@ -7353,6 +7371,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the shifted and scaled variable $(\nu - 11.80)/9.53$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the difference of the places of two particles'
@@ -8216,6 +8237,9 @@ symbols:
     meaning: 'the column of sensitivity coefficients'
     volume: F2
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the coefficients of the fitted polynomial'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the arrow in the table of a system with two states'
@@ -9510,6 +9534,10 @@ symbols:
     macro: 'V_k'
     meaning: 'the accelerating voltage of the peak or dip $k$'
     volume: Q1
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the voltage of node $k$ of the lab against g, for $k$ = a, b, c, d'
   - latex: '\delta_k'
     macro: '\delta_k'
     meaning: 'the energy gained over one mean free path at the dip $k$'
@@ -10399,6 +10427,10 @@ symbols:
     macro: '\mathsf{Q}'
     meaning: the orthogonal matrix of the unit eigenvectors
     volume: F3
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the orthogonal factor of QR, the product of the reflections'
   - latex: '\mathsf{\Lambda}'
     macro: '\mathsf{\Lambda}'
     meaning: the diagonal matrix of the eigenvalues
@@ -12497,6 +12529,10 @@ symbols:
     macro: '\sigma_i'
     meaning: 'the spread of the velocity of galaxy $i$ about the line of a fit'
     volume: A1
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the standard uncertainty of point $i$'
   - latex: '\sigma_{v,i}'
     macro: '\sigma_{v,i}'
     meaning: 'the error of the measured velocity of galaxy $i$'
@@ -13573,6 +13609,14 @@ symbols:
     meaning: 'the shadow Hamiltonian'
     volume: F5
   # F5 chapter 8, Linear algebra
+  - latex: 'u_n'
+    macro: 'u_n'
+    meaning: 'the shift of atom $n$ in a mode'
+    volume: F5
+  - latex: 'R_\mathrm{m}'
+    macro: 'R_\mathrm{m}'
+    meaning: 'the input resistance of a voltmeter'
+    volume: F5
   - latex: '\theta_i'
     macro: '\theta_i'
     meaning: 'the phase angle of the voltage at bus $i$, in radians'
@@ -14162,7 +14206,7 @@ symbols:
     local:
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
-        meaning: 'the Hilbert matrix, with the entries $1/(i + j - 1)$'
+        meaning: 'the Hilbert matrix, with the entries $1/(i + j - 1)$; in @sec:lin-least-squares, a Householder reflection'
   - latex: 'V_\mathrm{Z}'
     macro: 'V_\mathrm{Z}'
     meaning: 'the Zener voltage, the voltage of a Zener diode in breakdown'
@@ -14834,6 +14878,9 @@ symbols:
     meaning: 'the matrix that turns the axes, $R_{ij} = \hat{\mathbf{e}}''_i\cdot\hat{\mathbf{e}}_j$'
     volume: F4
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the upper triangular factor of QR'
       - scope: M3
         meaning: the rotation matrix from body axes to room axes
   # M3 Analytical Mechanics, chapter 7

@@ -1,0 +1,12 @@
+key: golub1965
+type: article
+authors: [Gene H. Golub]
+title: Numerical methods for solving linear least squares problems
+journal: Numerische Mathematik
+volume: 7
+number: 3
+year: 1965
+pages: 206-216
+doi: 10.1007/BF01436075
+open: false
+note: Solves least squares problems with Householder reflections instead of the normal equations, with column pivoting and an error analysis. F5 Chapter 8 follows this method in its QR fit.
