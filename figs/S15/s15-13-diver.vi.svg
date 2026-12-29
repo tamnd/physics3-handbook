@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.01pt" height="159.17pt" viewBox="0 0 305.01 159.17">
-<!-- figure s15-13-diver from figs/S15/s15-13-diver.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "s15-13-diver", "source": "figs/S15/s15-13-diver.py", "function": "picture", "labels": [], "sha256": "4ad999d391e345ce2ad62f5c60cba00b9a2c2f4999c53eb1412463a41380935e", "sidecar": "ff9e8bf14d920f22e1d2abc12054df87880daba473a67eb17ff20b8c176c0725", "alt": "Two panels. (a) A lake seen in cut, with a scale of depth on the left marked 0, 10 m and 20 m. At the surface the pressure is marked 101 kPa. A diver drawn as a small stick figure swims at 10 m, marked 199 kPa, and another at 20 m, marked 297 kPa. (b) A dam seen in cut, with water on its left. The wall of the dam is narrow at the top and wide at the bottom. Arrows in the water push on the wall, short near the surface and longer toward the bottom."}</metadata>
+<!-- figure s15-13-diver from figs/S15/s15-13-diver.py, function picture; fig:flu-diver -->
+<metadata id="m3-figure">{"name": "s15-13-diver", "source": "figs/S15/s15-13-diver.py", "function": "picture", "labels": ["fig:flu-diver"], "sha256": "4ad999d391e345ce2ad62f5c60cba00b9a2c2f4999c53eb1412463a41380935e", "sidecar": "ff9e8bf14d920f22e1d2abc12054df87880daba473a67eb17ff20b8c176c0725", "alt": "Two panels. (a) A lake seen in cut, with a scale of depth on the left marked 0, 10 m and 20 m. At the surface the pressure is marked 101 kPa. A diver drawn as a small stick figure swims at 10 m, marked 199 kPa, and another at 20 m, marked 297 kPa. (b) A dam seen in cut, with water on its left. The wall of the dam is narrow at the top and wide at the bottom. Arrows in the water push on the wall, short near the surface and longer toward the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
