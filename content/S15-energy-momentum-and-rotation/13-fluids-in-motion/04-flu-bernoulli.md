@@ -6,13 +6,13 @@ Water that enters the narrow part of a pipe speeds up, so it gains kinetic energ
 
 ## Energy for each volume
 
-Think of a small piece of water of volume $V$ and mass $m = \rho V$. By @eq:kpe-kinetic, its kinetic energy is $\frac{1}{2} m v^2$, so the kinetic energy for each cubic metre is $\frac{1}{2}\rho v^2$. In the same way, @eq:kpe-gravity gives the gravitational potential energy for each cubic metre, $\rho g h$. Here $h$ is the height above a level that you choose. Both terms are in J/m³, and a joule for each cubic metre is a newton for each square metre. So they have the unit of pressure, the pascal.
+Think of a small amount of water of volume $V$ and mass $m = \rho V$. By @eq:kpe-kinetic, its kinetic energy is $\frac{1}{2} m v^2$, so the kinetic energy for each cubic metre is $\frac{1}{2}\rho v^2$. In the same way, @eq:kpe-gravity gives the gravitational potential energy for each cubic metre, $\rho g h$. Here $h$ is the height above a level that you choose. Both terms are in J/m³, and a joule for each cubic metre is a newton for each square metre. So they have the unit of pressure, the pascal.
 
-The pressure is an energy for each volume too. The water behind the piece pushes on its back face, of area $A$, with the force $p A$. As the piece moves the distance $d$, this force does the work $p A d = p V$, by @eq:wrk-along. The water ahead pushes back on the front face and does negative work. Their sum, $(p_1 - p_2) V$, is the net work on the piece.
+Pressure is also work for each volume. Take all the water in a pipe between place 1, where the area is $A_1$, and place 2, where it is $A_2$. In a short time, the water at place 1 moves on by a short distance $s_1$, so the volume $V = A_1 s_1$ enters the stretch there. By @eq:flu-continuity, the same volume leaves at place 2, where the water moves on by $s_2$, with $A_2 s_2 = V$. The water behind the stretch pushes at place 1 with the force $p_1 A_1$, and by @eq:wrk-along it does the work $p_1 A_1 s_1 = p_1 V$. The water ahead pushes back at place 2 and does the work $-p_2 A_2 s_2 = -p_2 V$. So the net work on the water is $(p_1 - p_2) V$.
 
-With no friction, this net work changes the kinetic and potential energy of the piece:
+The flow is steady, so the water between the two places looks the same after the short time as before. The energy has changed only as if the volume $V$, of mass $\rho V$, had been carried from place 1, with $v_1$ and $h_1$, to place 2, with $v_2$ and $h_2$. With no friction, the net work equals this change of kinetic and potential energy:
 $$ (p_1 - p_2) V = \frac{1}{2}\rho V (v_2^2 - v_1^2) + \rho V g (h_2 - h_1) . $$
-Divide by $V$, and move the terms of point 1 to one side. The result is **Bernoulli's equation** [@ling2016, Section 14.6]:
+Divide by $V$, and put the terms of place 1 on the left and those of place 2 on the right. The result is **Bernoulli's equation** [@ling2016, Section 14.6]:
 $$ p_1 + \frac{1}{2}\rho v_1^2 + \rho g h_1 = p_2 + \frac{1}{2}\rho v_2^2 + \rho g h_2 . $$ {#eq:flu-bernoulli}
 
 So the sum $p + \frac{1}{2}\rho v^2 + \rho g h$ is the same at every point of one streamline, the path that a small piece of the fluid follows. Four conditions must hold: a steady flow, no friction in the fluid (no viscosity), a fluid that does not compress, and points on one streamline. The equation is the energy balance of @sec:cen-mechanical-energy, written for each cubic metre of a moving fluid [@urone2022, Section 12.2]. For a fluid at rest, $v_1 = v_2 = 0$, and it gives @eq:flu-depth again.

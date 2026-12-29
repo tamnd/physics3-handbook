@@ -11526,6 +11526,10 @@ symbols:
     macro: 's_1'
     meaning: 'the distance of the image made by the first face'
     volume: E3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 13
+      - scope: S15/13-fluids-in-motion
+        meaning: 'the short distance that the water moves on at the first place in a short time, in m'
   - latex: 'F'''
     macro: 'F'''
     meaning: 'the focal point behind a lens'
@@ -14912,6 +14916,10 @@ symbols:
     meaning: 'the force of the axle on a wheel, in N'
     volume: S15
   # S15 Energy, Momentum and Rotation, chapter 13
+  - latex: 's_2'
+    macro: 's_2'
+    meaning: 'the short distance that the water moves on at the second place in a short time, in m'
+    volume: S15
   - latex: 'F_B'
     macro: 'F_B'
     meaning: 'the buoyant force, in N'

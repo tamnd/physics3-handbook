@@ -14,7 +14,7 @@ A Pitot tube measures the speed of the air past an aircraft [@urone2022, Section
 
 Many learners expect a faster flow to have a higher pressure. In a level pipe the opposite holds: the water speeds up only because the pressure behind it is higher (@sec:flu-bernoulli).
 
-Many have also heard that the air over a wing must meet the air below it at the back edge. Smoke in a wind tunnel shows that the air over the top arrives first [@babinsky2003]. Air that did arrive together would give no lift [@babinsky2003].
+Many have also heard that the air over a wing must meet the air below it at the back edge. Smoke in a wind tunnel shows that the air over the top arrives first [@babinsky2003, p. 498]. Babinsky adds that if the air over the top did arrive at the back edge together with the air below, the wing would give no lift [@babinsky2003, p. 498, note 1].
 
 A third idea is that heavy things sink and light things float. @sec:flu-buoyancy shows that the density decides instead: a large log floats, while a small coin sinks.
 
