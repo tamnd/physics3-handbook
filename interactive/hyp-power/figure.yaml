@@ -23,7 +23,7 @@ readout:
   - key: alpha
     label:
       en: "Size, <var>α</var>"
-      vi: "Kích thước, <var>α</var>"
+      vi: "Cỡ, <var>α</var>"
     digits: 4
   - key: beta
     label:
@@ -38,12 +38,12 @@ readout:
   - key: z
     label:
       en: "Significance of the cut, <var>Z</var>"
-      vi: "Độ ý nghĩa của ngưỡng cắt, <var>Z</var>"
+      vi: "Độ ý nghĩa của vết cắt, <var>Z</var>"
     digits: 2
 say:
   loose:
     en: "The cut is loose: the background by itself passes it more than 5 times in 100."
-    vi: "Ngưỡng cắt quá lỏng: riêng nền đã vượt qua nó nhiều hơn 5 lần trong 100."
+    vi: "Vết cắt quá lỏng: riêng nền đã vượt qua nó nhiều hơn 5 lần trong 100."
   miss:
     en: "The test misses the signal more often than it finds it."
     vi: "Phép kiểm định bỏ sót tín hiệu nhiều hơn là tìm thấy nó."
@@ -52,7 +52,7 @@ say:
     vi: "Phép kiểm định tìm thấy tín hiệu trong đa số thí nghiệm, với rủi ro nhỏ báo nhầm tín hiệu."
   five:
     en: "The cut lies beyond five sigma, and the test still finds the signal in most experiments."
-    vi: "Ngưỡng cắt nằm ngoài năm sigma, mà phép kiểm định vẫn tìm thấy tín hiệu trong đa số thí nghiệm."
+    vi: "Vết cắt nằm ngoài năm sigma, mà phép kiểm định vẫn tìm thấy tín hiệu trong đa số thí nghiệm."
 # The values, from node on server3 with the model of figure.js.
 checks:
   # the start: the still, the test at the level 0.05

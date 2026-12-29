@@ -6,7 +6,7 @@ Chapter 1 asked how often the background by itself would give 12 events in the w
 
 ## Two hypotheses
 
-The window from 121 to 130 GeV holds 12 events, and the sidebands give the background $b = 4.2$ (@eq:prb-sideband). Two descriptions of the data compete. In the first there is no new particle, and the count is Poisson with the mean $b$. In the second a particle adds a signal of mean $s$, and the mean is $b + s$. The first is the **null hypothesis** $H_0$, the one that the test tries to reject. The second is the alternative $H_1$:
+The window from 121 to 130 GeV holds 12 events, and the sidebands give the background $b = 4.2$ (@eq:prb-sideband). Two descriptions of the data compete. In the first there is no new particle, and the count is Poisson with the mean $b$. In the second a particle adds a signal of mean $s$, and the mean is $b + s$. The first is the null hypothesis $H_0$, the one that the test tries to reject. The second is the alternative $H_1$:
 $$ H_0 :\ n \sim \mathrm{Poisson}(b) , \qquad H_1 :\ n \sim \mathrm{Poisson}(b + s) . $$ {#eq:hyp-hypotheses}
 
 A hypothesis that fixes the distribution of the data completely is called simple. $H_0$ is simple once $b$ is known. $H_1$ with an unknown $s > 0$ is composite: it is a family of hypotheses, one for each $s$. For now take $s = 8$, near the excess $12 - 4.2 = 7.8$. This section also treats $b$ as exact. Its uncertainty, 1.12 events, is a nuisance parameter, the subject of Chapter 8.
@@ -17,7 +17,7 @@ The rule comes first because a rule chosen after the data can always be made to 
 
 ## The count as a statistic
 
-The natural statistic here is the count $n$ itself. Its distribution under each hypothesis is known exactly (@fig:hyp-counts). Under $H_0$ the count peaks at 4, with the probability 0.194, and 12 counts have the probability 0.00094. Under $H_1$ the count peaks at 11 and 12, near 0.114 each. The observed 12 is typical of $H_1$ and lies far out in the tail of $H_0$. The test must turn that picture into a rule and a number.
+The natural statistic here is the count $n$ itself. Its distribution under each hypothesis is known exactly (@fig:hyp-counts). Under $H_0$ the count peaks at 4, with the probability 0.194, and 12 counts have the probability 0.00094. Under $H_1$ the count peaks at 12, with 0.114, and 11 counts have nearly as much, 0.112. The observed 12 is typical of $H_1$ and lies far out in the tail of $H_0$. The test must turn that picture into a rule and a number.
 
 ::: figure fig:hyp-counts {fig=f6-07-counts width=1}
 The Poisson probabilities of the count $n$ in the window from 121 to 130 GeV. The grey bars are for the background by itself, $b = 4.2$, and the coloured bars for the background and a signal of 8 events, $b + s = 12.2$. The bars of each count stand side by side. The dashed line marks the observed count, 12.
@@ -48,7 +48,7 @@ func LogRatio(n int, b, s float64) float64 {
 }
 ```
 
-@eq:hyp-ln-ratio is a straight line in $n$ with a positive slope for every $s > 0$ (@fig:hyp-ratio). A cut $\lambda \ge k$ is therefore a cut $n \ge c$. For one window the count is the statistic of Neyman and Pearson, and for every signal at once. A test whose critical region is the same for every hypothesis of $H_1$ is called uniformly most powerful. For $s = 8$ the slope is $\ln(1 + 8/4.2) = 1.066$ per count. The line crosses zero between 7 and 8 counts, and at 12 counts it reaches 4.80. The 12 events are $e^{4.80} = 121$ times more probable with the signal than without.
+@eq:hyp-ln-ratio is a straight line in $n$ with a positive slope for every $s > 0$ (@fig:hyp-ratio). A cut $\lambda \ge k$ is therefore a cut $n \ge c$. For one window the count is the statistic of Neyman and Pearson, and for every signal at once. A test whose critical region is the same for every hypothesis of $H_1$ has the highest power against all of them at once. Statistics books call it a UMP test. For $s = 8$ the slope is $\ln(1 + 8/4.2) = 1.066$ per count. The line crosses zero between 7 and 8 counts, and at 12 counts it reaches 4.80. The 12 events are $e^{4.80} = 121$ times more probable with the signal than without.
 
 ::: figure fig:hyp-ratio {fig=f6-07-ratio width=1}
 The logarithm of the likelihood ratio, $\ln\lambda = n \ln(1 + s/b) - s$, against the count $n$, for the background $b = 4.2$ and the signals $s = 2$, 8 and 20. Each line rises with $n$, so each orders the counts in the same way as $n$ itself. The dots are the whole counts for $s = 8$. That line crosses zero between 7 and 8 counts and reaches 4.80 at 12.
@@ -62,7 +62,7 @@ When each event has a mass, the likelihood is a product over the events (@sec:li
 $$ \ln \lambda = \sum_{i=1}^{n} \ln\!\Big(1 + \frac{s\,f_s(m_i)}{b\,f_b(m_i)}\Big) - s . $$ {#eq:hyp-ln-ratio-masses}
 Each event adds the logarithm of one plus its own ratio of signal to background. An event at the top of the peak adds much, and an event far from it adds nearly nothing. With both densities flat over the window, every event adds $\ln(1 + s/b)$, and @eq:hyp-ln-ratio returns.
 
-With the masses, the best ordering of the data sets depends on $s$ and on the mass of the particle. No test is then uniformly most powerful. Physicists fit $s$ to the data and use the ratio at the fitted value, the profile likelihood ratio. Section 5 of this chapter builds that statistic.
+With the masses, the best ordering of the data sets depends on $s$ and on the mass of the particle. No test then has the highest power for every $s$ at once. Physicists fit $s$ to the data and use the ratio at the fitted value, the profile likelihood ratio. Section 5 of this chapter builds that statistic.
 
 ::: check chk:hyp-tests
 1. Is the hypothesis "the count is Poisson with the mean 4.2" simple or composite? And "the mean exceeds 4.2"?

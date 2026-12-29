@@ -48,11 +48,11 @@ title: Solutions
 :::
 
 ::: answer exr:hyp-np-gauss
-(a) $\ln\lambda = N\mu_1\bar x/\sigma^2 - N\mu_1^2/(2\sigma^2)$. (b) For $\mu_1 > 0$ it rises with $\bar x$. (c) Reject when $\bar x \le -c$. No test is uniformly most powerful against both signs.
+(a) $\ln\lambda = N\mu_1\bar x/\sigma^2 - N\mu_1^2/(2\sigma^2)$. (b) For $\mu_1 > 0$ it rises with $\bar x$. (c) Reject when $\bar x \le -c$. No test has the highest power against both signs at once.
 :::
 
 ::: solution exr:hyp-np-gauss
-(a) The likelihood is $\prod_i \exp(-(x_i - \mu)^2/(2\sigma^2))$ up to a constant. Its logarithm is $-\sum_i (x_i - \mu)^2/(2\sigma^2)$. The difference between $\mu = \mu_1$ and $\mu = 0$ is $\sum_i (2 x_i \mu_1 - \mu_1^2)/(2\sigma^2) = N\mu_1\bar x/\sigma^2 - N\mu_1^2/(2\sigma^2)$. (b) For $\mu_1 > 0$ the coefficient of $\bar x$ is positive. A cut $\lambda \ge k$ is then a cut $\bar x \ge c$. The level fixes $c$ through $P(\bar x \ge c \mid H_0) = \alpha$, with $\bar x$ Gaussian of mean 0 and width $\sigma/\sqrt N$. So $c = z_\alpha\sigma/\sqrt N$, the same for every $\mu_1 > 0$. (c) For $\mu_1 < 0$ the coefficient is negative, and the best test rejects when $\bar x \le -c$. The best region for one sign is the worst for the other. So no test is uniformly most powerful against $\mu_1 \ne 0$, and the usual compromise is the two-sided test, $|\bar x| \ge z_{\alpha/2}\sigma/\sqrt N$.
+(a) The likelihood is $\prod_i \exp(-(x_i - \mu)^2/(2\sigma^2))$ up to a constant. Its logarithm is $-\sum_i (x_i - \mu)^2/(2\sigma^2)$. The difference between $\mu = \mu_1$ and $\mu = 0$ is $\sum_i (2 x_i \mu_1 - \mu_1^2)/(2\sigma^2) = N\mu_1\bar x/\sigma^2 - N\mu_1^2/(2\sigma^2)$. (b) For $\mu_1 > 0$ the coefficient of $\bar x$ is positive. A cut $\lambda \ge k$ is then a cut $\bar x \ge c$. The level fixes $c$ through $P(\bar x \ge c \mid H_0) = \alpha$, with $\bar x$ Gaussian of mean 0 and width $\sigma/\sqrt N$. So $c = z_\alpha\sigma/\sqrt N$, the same for every $\mu_1 > 0$. (c) For $\mu_1 < 0$ the coefficient is negative, and the best test rejects when $\bar x \le -c$. The best region for one sign is the worst for the other. So no test has the highest power against every $\mu_1 \ne 0$ at once, and the usual compromise is the two-sided test, $|\bar x| \ge z_{\alpha/2}\sigma/\sqrt N$.
 :::
 
 ::: answer exr:hyp-two-windows

@@ -13,7 +13,7 @@ The window holds 12 counts on the background 4.2. (a) Compute $\ln\lambda$ of @e
 :::
 
 ::: exercise exr:hyp-np-gauss {level=2 kind=derivation}
-A quantity is measured $N$ times, each time with a Gaussian error of width $\sigma$. Under $H_0$ its true value is 0, and under $H_1$ it is $\mu_1$. (a) Show that $\ln\lambda$ is a linear function of the mean $\bar x$ of the measurements. (b) Show that for every $\mu_1 > 0$ the best test rejects when $\bar x \ge c$, with the same $c$ for a given level. (c) What is the best test when $\mu_1 < 0$? Is there a uniformly most powerful test against every $\mu_1 \ne 0$?
+A quantity is measured $N$ times, each time with a Gaussian error of width $\sigma$. Under $H_0$ its true value is 0, and under $H_1$ it is $\mu_1$. (a) Show that $\ln\lambda$ is a linear function of the mean $\bar x$ of the measurements. (b) Show that for every $\mu_1 > 0$ the best test rejects when $\bar x \ge c$, with the same $c$ for a given level. (c) What is the best test when $\mu_1 < 0$? Is there a test with the highest power against every $\mu_1 \ne 0$ at once?
 :::
 
 ::: exercise exr:hyp-two-windows {level=2 kind=derivation}
