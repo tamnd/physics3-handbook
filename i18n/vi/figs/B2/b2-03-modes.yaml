@@ -1,0 +1,12 @@
+# The labels of figs/B2/b2-03-modes.py in Vietnamese.
+'nitrogen': 'nitơ'
+'carbon dioxide': 'cacbon điôxit'
+'water': 'nước'
+'stretch': 'co giãn'
+'no dipole': 'không có lưỡng cực'
+'symmetric stretch': 'co giãn đối xứng'
+'bend': 'uốn'
+'dipole changes': 'lưỡng cực đổi'
+'antisymmetric stretch': 'co giãn phản đối xứng'
+? 'Five sketches of molecules as balls with arrows for the motion of the atoms. Nitrogen, two N atoms moving apart: stretch, no dipole. Carbon dioxide, a straight O C O, in three ways: the two O atoms moving out together, symmetric stretch, no dipole; the C atom moving up and the two O atoms down, bend at 15.0 micrometres, dipole changes; the two O atoms moving left and the C atom right, antisymmetric stretch at 4.26 micrometres, dipole changes. Water, a bent H O H, with the two H atoms moving towards each other: bend at 6.27 micrometres, dipole changes.'
+: 'Năm hình vẽ các phân tử dưới dạng những quả cầu, với các mũi tên chỉ chuyển động của các nguyên tử. Nitơ, hai nguyên tử N đi ra xa nhau: co giãn, không có lưỡng cực. Cacbon điôxit, một chuỗi thẳng O C O, theo ba cách: hai nguyên tử O cùng đi ra ngoài, co giãn đối xứng, không có lưỡng cực; nguyên tử C đi lên còn hai nguyên tử O đi xuống, uốn ở 15,0 micrômét, lưỡng cực thay đổi; hai nguyên tử O đi sang trái còn nguyên tử C đi sang phải, co giãn phản đối xứng ở 4,26 micrômét, lưỡng cực thay đổi. Nước, một phân tử H O H gập góc, với hai nguyên tử H đi lại gần nhau: uốn ở 6,27 micrômét, lưỡng cực thay đổi.'

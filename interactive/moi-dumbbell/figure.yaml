@@ -1,0 +1,134 @@
+# S15, chapter 11, fig:moi-dumbbell (01-moi-mass-and-place.md, ex:moi-dumbbell, eq:moi-sum). Two small masses of
+# 1.0 kg on a light rod 0.60 m long, at the distance x from the middle of the rod that the reader sets (0.02 to
+# 0.30 m, the end of the rod). The axis is at right angles to the rod, through its middle (axis 0) or through its left
+# end (axis 1). About the middle both masses are x from the axis; about the end they are 0.30 m - x and 0.30 m + x.
+# Then I = m r1^2 + m r2^2 (eq:moi-sum). A fixed torque of 0.10 N m turns the dumbbell from rest, so alpha = tau / I,
+# and a quarter turn, pi/2 rad = alpha t^2 / 2, takes t = sqrt(2 (pi/2) / alpha). The time t (0 to 3.4 s) gives the
+# angle turned, theta = alpha t^2 / 2, up to the quarter turn; the play button runs t at the true rate. A time within
+# 0.005 s of the quarter turn counts as the quarter turn. The start is the still figs/S15/s15-11-dumbbell.py (DB_M,
+# DB_L, DB_X and DB_TAU of _s15_11a.py): 0.18 kg m^2 and 2.378 s about the middle, 0.36 kg m^2 and 3.363 s about one end.
+inputs:
+  - key: x
+    label:
+      en: "Distance of each mass from the middle of the rod, <var>x</var> (m)"
+      vi: "Khoảng cách từ mỗi quả nặng tới điểm giữa thanh, <var>x</var> (m)"
+    min: 0.02
+    max: 0.3
+    step: 0.01
+    start: 0.3
+  - key: axis
+    label:
+      en: "Axis: through the middle (0) or through one end (1)"
+      vi: "Trục quay: qua điểm giữa thanh (0) hay qua một đầu thanh (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: t
+    label:
+      en: "Time from rest, <var>t</var> (s)"
+      vi: "Thời gian kể từ lúc bắt đầu quay, <var>t</var> (s)"
+    min: 0
+    max: 3.4
+    step: 0.01
+    start: 0
+readout:
+  - key: m
+    label:
+      en: "Each mass, <var>m</var>"
+      vi: "Mỗi quả nặng, <var>m</var>"
+    unit: "kg"
+    digits: 1
+  - key: r1
+    label:
+      en: "Distance of mass 1 from the axis, <var>r</var><sub>1</sub>"
+      vi: "Khoảng cách từ quả nặng 1 tới trục quay, <var>r</var><sub>1</sub>"
+    unit: "m"
+    digits: 2
+  - key: r2
+    label:
+      en: "Distance of mass 2 from the axis, <var>r</var><sub>2</sub>"
+      vi: "Khoảng cách từ quả nặng 2 tới trục quay, <var>r</var><sub>2</sub>"
+    unit: "m"
+    digits: 2
+  - key: I
+    label:
+      en: "Moment of inertia, <var>I</var> = <var>m</var><var>r</var><sub>1</sub><sup>2</sup> + <var>m</var><var>r</var><sub>2</sub><sup>2</sup>"
+      vi: "Mômen quán tính, <var>I</var> = <var>m</var><var>r</var><sub>1</sub><sup>2</sup> + <var>m</var><var>r</var><sub>2</sub><sup>2</sup>"
+    unit: "kg m²"
+    digits: 4
+  - key: al
+    label:
+      en: "Angular acceleration under 0.10 N m, <var>α</var> = <var>τ</var>/<var>I</var>"
+      vi: "Gia tốc góc dưới mômen lực 0,10 N m, <var>α</var> = <var>τ</var>/<var>I</var>"
+    unit: "rad/s²"
+    digits: 3
+  - key: tq
+    label:
+      en: "Time of a quarter turn from rest"
+      vi: "Thời gian quay một phần tư vòng từ lúc đứng yên"
+    unit: "s"
+    digits: 3
+  - key: tm
+    label:
+      en: "The same time about the middle"
+      vi: "Thời gian ấy khi trục quay ở giữa"
+    unit: "s"
+    digits: 3
+  - key: th
+    label:
+      en: "Angle turned so far, <var>θ</var>"
+      vi: "Góc đã quay tới lúc này, <var>θ</var>"
+    unit: "rad"
+    digits: 2
+# The say tells four cases apart by the axis and the distance: about the middle; about the middle with the masses
+# within 0.05 m of the axis; about one end; and about one end with the masses at the ends of the rod (the still).
+# Every number in a say is a value of the model.
+say:
+  mid:
+    en: "About the middle, each mass is {r1} m from the axis, so I = {I} kg m². Twice the distance would give four times I, because r is squared."
+    vi: "Khi trục quay ở giữa, mỗi quả nặng cách trục {r1} m, nên I = {I} kg m². Khoảng cách gấp đôi sẽ cho I gấp bốn, vì r được bình phương."
+  near:
+    en: "Each mass is still {m} kg, as at every setting, but only {r1} m from the axis. So I is only {I} kg m², and it would be zero with both masses on the axis."
+    vi: "Mỗi quả nặng vẫn là {m} kg, như ở mọi vị trí, nhưng chỉ cách trục {r1} m. Vì vậy I chỉ còn {I} kg m², và sẽ bằng không nếu cả hai quả nặng nằm trên trục."
+  end:
+    en: "About one end, the masses are {r1} m and {r2} m from the axis, and I = {I} kg m². The same masses turn more slowly than about the middle: {tq} s for a quarter turn, not {tm} s."
+    vi: "Khi trục quay ở một đầu, hai quả nặng cách trục {r1} m và {r2} m, và I = {I} kg m². Vẫn hai quả nặng ấy nhưng quay chậm hơn so với khi trục ở giữa: một phần tư vòng mất {tq} s, chứ không phải {tm} s."
+  endon:
+    en: "About one end, one mass sits on the axis and adds nothing, and the other is {r2} m away. So I = {I} kg m², twice the value about the middle, and a quarter turn takes {tq} s, not {tm} s."
+    vi: "Khi trục quay ở một đầu, một quả nặng nằm trên trục và không góp gì, còn quả kia cách trục {r2} m. Vì vậy I = {I} kg m², gấp đôi so với khi trục ở giữa, và một phần tư vòng mất {tq} s, chứ không phải {tm} s."
+checks:
+  # the start, the still (a) and ex:moi-dumbbell about the middle: 0.18 kg m^2; alpha = 0.556 rad/s^2; 2.378 s
+  - in: {}
+    out: {m: 1.0, r1: 0.3, r2: 0.3, I: 0.18, al: 0.5555555555555556, tq: 2.3779963785636067, th: 0.0, say: mid}
+  # the still (b) and ex:moi-dumbbell about one end: 0.36 kg m^2, twice as much; 3.363 s
+  - in: {axis: 1}
+    out: {r1: 0.0, r2: 0.6, I: 0.36, al: 0.2777777777777778, tq: 3.362994729838757, tm: 2.3779963785636067, say: endon}
+  # half the distance about the middle: a quarter of I, and half the time of a quarter turn
+  - in: {x: 0.15}
+    out: {r1: 0.15, I: 0.045, al: 2.2222222222222223, tq: 1.1889981892818033, say: mid}
+  # the switch of the case near, at 0.05 m, and the lowest value of the slider: I falls towards zero
+  - in: {x: 0.05}
+    out: {I: 0.005000000000000001, tq: 0.3963327297606011, say: mid}
+  - in: {x: 0.04}
+    out: {I: 0.0032, tq: 0.31706618380848084, say: near}
+  - in: {x: 0.02}
+    out: {r1: 0.02, r2: 0.02, I: 0.0008, al: 125.0, tq: 0.15853309190424042, say: near}
+  # about one end with the masses moved in: still more than about the middle, and slower
+  - in: {axis: 1, x: 0.15}
+    out: {r1: 0.15, r2: 0.44999999999999996, I: 0.22499999999999995, tq: 2.6586807763582736, tm: 1.1889981892818033, say: end}
+  - in: {axis: 1, x: 0.29}
+    out: {say: end}
+  - in: {axis: 1, x: 0.02}
+    out: {r1: 0.27999999999999997, r2: 0.32, I: 0.1808, tq: 2.383274956376277, tm: 0.15853309190424042, say: end}
+  # the angle turned: theta = alpha t^2 / 2, up to the quarter turn
+  - in: {t: 1}
+    out: {t: 1.0, th: 0.2777777777777778}
+  - in: {t: 2.375}
+    out: {t: 2.3779963785636067, th: 1.5707963267948966}
+  - in: {t: 3.4}
+    out: {t: 2.3779963785636067, th: 1.5707963267948966}
+  - in: {axis: 1, t: 2}
+    out: {th: 0.5555555555555556}
+  - in: {axis: 1, t: 3.4}
+    out: {t: 3.362994729838757, th: 1.5707963267948966}

@@ -1,5 +1,5 @@
 source: content/M3-analytical-mechanics/volume.yaml
-source_hash: "083d310e"
+source_hash: "882caacd"
 translator: agent
 reviewed_by: ""
 code: M3
@@ -9,8 +9,8 @@ description: >-
 slug: analytical-mechanics
 level: undergraduate
 year: 2
-budget: 560
-# The budget of the plan, docs/plan/volumes/M3.md: chapters of 506 pages and an apparatus of 54 pages, against the 460 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 has 39 pages without the works cited in a draft build, so its budget is 40, not 34. Chapter 2 has 43 pages without the works cited in a draft build, so its budget is 44, not 36. Chapter 3 has 35 pages without the works cited in a draft build, so its budget is 36, not 34. Chapter 5 has 41 pages without the works cited in a draft build, so its budget is 42, not 38.
+budget: 562
+# The budget of the plan, docs/plan/volumes/M3.md: chapters of 508 pages and an apparatus of 54 pages, against the 460 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 has 39 pages without the works cited in a draft build, so its budget is 40, not 34. Chapter 2 has 43 pages without the works cited in a draft build, so its budget is 44, not 36. Chapter 3 has 35 pages without the works cited in a draft build, so its budget is 36, not 34. Chapter 5 has 41 pages without the works cited in a draft build, so its budget is 42, not 38. Chapter 6 has 37 pages without the works cited in a draft build, so its budget is 38, not 36.
 prerequisites: [M2, F4]
 math3: [N4, A2]
 units: SI

@@ -9,11 +9,11 @@ A ball can turn faster, slower or not at all. The spin of an electron has one le
 :::
 
 ::: misconception mis:spn-no-side (A spin along $z$ has no part along $x$)
-The mean along $x$ is zero, as for an arrow. But an arrow along $z$ would give the value zero in each measurement along $x$. The spin gives $+\frac12\hbar$ or $-\frac12\hbar$ each time, and never zero (@ex:spn-spread).
+The mean along $x$ is zero, as for an arrow. But an arrow along $z$ would give the value zero in each measurement along $x$. The spin gives $+\frac12\hbar$ or $-\frac12\hbar$ each time, and never zero (@sec:spn-pauli, @ex:spn-spread).
 :::
 
 ::: misconception mis:spn-already-there (A spin along $x$ was up or down along $z$ all the time)
-Then a beam with $\lvert{+x}\rangle$ would be a mixture of atoms with $\lvert{+z}\rangle$ and atoms with $\lvert{-z}\rangle$. Such a mixture gives one half and one half in a magnet along $x$. The beam gives $+\frac12\hbar$ there every time. The joined beams say the same (@tbl:spn-joined).
+Then a beam with $\lvert{+x}\rangle$ would be a mixture of atoms with $\lvert{+z}\rangle$ and atoms with $\lvert{-z}\rangle$. Such a mixture gives one half and one half in a magnet along $x$. The beam gives $+\frac12\hbar$ there every time. The joined beams say the same (@sec:spn-filters, @tbl:spn-joined).
 :::
 
 ::: misconception mis:spn-sign-hidden (The minus sign after one turn can never be seen)

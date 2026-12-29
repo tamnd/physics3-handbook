@@ -1,0 +1,12 @@
+key: vonneumann1947
+type: article
+authors: [John von Neumann, H. H. Goldstine]
+title: Numerical inverting of matrices of high order
+journal: Bulletin of the American Mathematical Society
+volume: 53
+number: 11
+pages: 1021-1099
+year: 1947
+doi: 10.1090/S0002-9904-1947-08909-6
+open: true
+note: The first full analysis of the rounding errors of elimination, written for the first electronic computers. F5 Chapter 8 cites it in its notes.

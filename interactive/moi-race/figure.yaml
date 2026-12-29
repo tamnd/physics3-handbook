@@ -1,0 +1,114 @@
+# S15, chapter 11, fig:moi-race (04-moi-rolling.md, eq:moi-slope-a, ex:moi-board). Four bodies roll from rest, side
+# by side, down a board 1.5 m long at the angle the reader sets (3 to 30 degrees): a full can (I/(m r^2) about 0.04,
+# RACE_K of _s15_11b.py), a solid ball (0.4), an empty can (about 0.9) and a ring (1). Each rolls with the steady
+# a = g sin(theta) / (1 + I/(m r^2)) (eq:moi-slope-a), with g = 9.81 m/s^2, so it goes d = a t^2 / 2 along the board
+# and reaches the bottom at t = sqrt(2 (1.5 m) / a). The mass m of each body (one slider for all four, 0.1 to
+# 2.0 kg) cancels out of a: it changes m g h, but no time. The time t (0 to 3.5 s) sets the moment shown; a time
+# within 0.005 s of the time of a body counts as that time, and the clock stops when the ring arrives. The start,
+# t = 1.35 s at 10 degrees, is the still figs/S15/s15-11-race.py: the full can wins in 1.35 s, when the ball has
+# rolled 1.11 m, the empty can 0.82 m and the ring 0.78 m. The play button runs the race from the start.
+inputs:
+  - key: th
+    label:
+      en: "Angle of the board, <var>θ</var> (°)"
+      vi: "Góc nghiêng của tấm ván, <var>θ</var> (°)"
+    min: 3
+    max: 30
+    step: 1
+    start: 10
+  - key: m
+    label:
+      en: "Mass of each body, <var>m</var> (kg)"
+      vi: "Khối lượng của mỗi vật, <var>m</var> (kg)"
+    min: 0.1
+    max: 2
+    step: 0.1
+    start: 0.4
+  - key: t
+    label:
+      en: "Time from the start, <var>t</var> (s)"
+      vi: "Thời gian kể từ lúc xuất phát, <var>t</var> (s)"
+    min: 0
+    max: 3.5
+    step: 0.01
+    start: 1.35
+readout:
+  - key: h
+    label:
+      en: "Height of the top of the board, <var>h</var> = <var>L</var> sin <var>θ</var>"
+      vi: "Độ cao của đầu trên tấm ván, <var>h</var> = <var>L</var> sin <var>θ</var>"
+    unit: "m"
+    digits: 2
+  - key: E
+    label:
+      en: "Energy of each body at the top, <var>m</var><var>g</var><var>h</var>"
+      vi: "Thế năng của mỗi vật ở đầu trên, <var>m</var><var>g</var><var>h</var>"
+    unit: "J"
+    digits: 2
+  - key: tF
+    label:
+      en: "Time of the full can"
+      vi: "Thời gian về đích của lon đầy"
+    unit: "s"
+    digits: 2
+  - key: tB
+    label:
+      en: "Time of the ball"
+      vi: "Thời gian về đích của quả cầu đặc"
+    unit: "s"
+    digits: 2
+  - key: tE
+    label:
+      en: "Time of the empty can"
+      vi: "Thời gian về đích của lon rỗng"
+    unit: "s"
+    digits: 2
+  - key: tR
+    label:
+      en: "Time of the ring"
+      vi: "Thời gian về đích của vòng"
+    unit: "s"
+    digits: 2
+# The say tells four moments apart: at the start; while all four roll; after the full can has won; and when all four
+# have arrived. Every number in a say is a value of the model.
+say:
+  ready:
+    en: "All four start from rest, {h} m above the bottom. Being heavier does not help: changing m leaves every time as it is."
+    vi: "Cả bốn vật bắt đầu từ trạng thái đứng yên, ở độ cao {h} m. Vật nặng hơn không vì thế mà thắng: đổi m thì mọi thời gian vẫn giữ nguyên."
+  running:
+    en: "The full can leads, because it has the least I/(m r²). The ring, with the most, is last."
+    vi: "Lon đầy dẫn đầu, vì lon đầy có I/(m r²) nhỏ nhất. Vòng, có I/(m r²) lớn nhất, đi sau cùng."
+  partway:
+    en: "The full can won in {tF} s, because it has the least I/(m r²). Its mass, {m} kg like the others, plays no part."
+    vi: "Lon đầy thắng sau {tF} s, vì lon đầy có I/(m r²) nhỏ nhất. Khối lượng {m} kg, như mọi vật khác, không có vai trò gì."
+  done:
+    en: "All four arrived in the order full can, ball, empty can, ring: {tF}, {tB}, {tE} and {tR} s. A steeper board makes every body faster, but the order stays."
+    vi: "Cả bốn vật về đích theo thứ tự lon đầy, quả cầu đặc, lon rỗng, vòng: {tF}; {tB}; {tE} và {tR} s. Ván càng dốc thì mọi vật càng nhanh, nhưng thứ tự vẫn giữ nguyên."
+checks:
+  # the start, the still at 10 degrees: the full can wins in 1.35 s; the ball is at 1.11 m, the empty can at 0.82 m
+  # and the ring at 0.78 m; the times of ex:moi-board and the race: 1.35, 1.57, 1.83 and 1.88 s
+  - in: {}
+    out: {t: 1.3533423685469976, h: 0.2604722665003955, E: 1.022093173747552, tF: 1.3533423685469976, tB: 1.5702001933567125, tE: 1.8292278678864105, tR: 1.8767481934823396, dF: 1.5, dB: 1.1142857142857145, dE: 0.8210526315789475, dR: 0.78, inorder: 1, say: partway}
+  # the mass changes m g h but no time
+  - in: {m: 0.1}
+    out: {tF: 1.3533423685469976, tB: 1.5702001933567125, tE: 1.8292278678864105, tR: 1.8767481934823396}
+  - in: {m: 2}
+    out: {E: 5.1104658687377595, tF: 1.3533423685469976, tB: 1.5702001933567125, tE: 1.8292278678864105, tR: 1.8767481934823396}
+  # the lowest and the steepest board: every time changes, the order stays
+  - in: {th: 3}
+    out: {h: 0.07850393436441575, tF: 2.465146372990018, tB: 2.8601582286065135, tE: 3.3319835015095465, tR: 3.418542942053686, inorder: 1, say: running}
+  - in: {th: 30}
+    out: {h: 0.7499999999999999, tF: 0.7975497645359285, tB: 0.9253481037695204, tE: 1.0779979177639278, tR: 1.1060025272186622, inorder: 1}
+  # the moments of the race at 10 degrees: the start, a moment while all roll, the ring arriving
+  - in: {t: 0}
+    out: {t: 0.0, dF: 0.0, dR: 0.0, say: ready}
+  - in: {t: 1}
+    out: {dF: 0.8189849148618206, dB: 0.6083887938973525, dE: 0.4482864797138386, dR: 0.4258721557281467, say: running}
+  - in: {t: 1.88}
+    out: {t: 1.8767481934823396, dR: 1.5, say: done}
+  - in: {t: 3.5}
+    out: {t: 1.8767481934823396, dF: 1.5, dB: 1.5, dE: 1.5, dR: 1.5, say: done}
+  - in: {th: 3, t: 3.5}
+    out: {t: 3.418542942053686, say: done}
+  - in: {th: 30, t: 1}
+    out: {dF: 1.5, dB: 1.5, say: partway}

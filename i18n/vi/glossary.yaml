@@ -223,6 +223,11 @@ entries:
     home: S15
     source: university textbooks
     note: the part of the acceleration of a point of a turning body along its path, the radius times the angular acceleration
+  - en: "Newton's second law for rotation"
+    vi: định luật 2 Newton cho chuyển động quay
+    home: S15
+    source: university textbooks
+    note: the net torque on a body about a fixed axis equals its moment of inertia times its angular acceleration
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -6387,6 +6392,38 @@ entries:
     home: M3
     source: university textbooks
     note: the vibration of a molecule that changes the angle between two bonds
+  # M3, chapter 7
+  - en: Chasles's theorem
+    vi: định lí Chasles
+    home: M3
+    source: university textbooks
+  - en: inertia tensor
+    vi: tenxơ quán tính
+    home: M3
+    source: university textbooks
+  - en: product of inertia
+    vi: tích quán tính
+    home: M3
+    source: university textbooks
+    note: an entry of the inertia tensor off the diagonal, minus the sum of m x_i x_j
+  - en: principal moment of inertia
+    vi: mômen quán tính chính
+    home: M3
+    source: university textbooks
+  - en: inertia ellipsoid
+    vi: elipxoit quán tính
+    home: M3
+    source: university textbooks
+  - en: symmetric top
+    vi: con quay đối xứng
+    home: M3
+    source: university textbooks
+    note: a body with two equal principal moments
+  - en: energy ellipsoid
+    vi: elipxoit năng lượng
+    home: M3
+    source: translation of the English term
+    note: the surface of fixed kinetic energy in the space of the angular momentum
   # F5, chapter 1
   - en: time step
     vi: bước thời gian
@@ -6454,6 +6491,21 @@ entries:
     home: F5
     source: translation of the English term
     note: the nearby energy that a symplectic method keeps; bóng renders the English shadow
+  - en: partial pivoting
+    vi: chọn phần tử trội theo cột
+    home: F5
+    source: university textbooks
+    note: the row swap that brings the largest entry of a column to the pivot place; phần tử trội as in phương pháp Gauss chọn phần tử trội
+  - en: LU factorization
+    vi: phân tích LU
+    home: F5
+    source: university textbooks
+    note: A = LU, or PA = LU with row swaps; phân tích as in phân tích thừa số
+  - en: condition number
+    vi: số điều kiện
+    home: F5
+    source: university textbooks
+    note: kappa = ||A|| ||A^-1||, the factor by which a relative change of the data can grow in the answer
   # E2, chapter 1
   - en: ideal voltage source
     vi: nguồn áp lí tưởng
