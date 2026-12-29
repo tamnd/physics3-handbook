@@ -4,8 +4,8 @@ and for twice that. Left: kappa Sigma on a scale of logarithms; the line kappa S
 nu_0 +- l ln(kappa_0 Sigma), half widths 69.08 and 76.01 cm^-1 (eq:ghg-black-width). Right: the radiance that leaves
 in the same model, mW/(m^2 sr cm^-1) as in fig:ghg-cris: from the air at 216.65 K inside the black part and from the
 ground at 288 K outside it. The two strips of width l ln 2 on each side, 2 l ln 2 = 13.86 cm^-1 in all, are shaded.
-At the edges near 620 and 720 cm^-1 a strip sends out 0.275 W/m^2 more for each cm^-1 from 288 K than from 216.65 K,
-pi times the difference of the radiances."""
+At the edges near 598 and 736 cm^-1 a strip sends out 0.271 and 0.274 W/m^2 more for each cm^-1 from 288 K than from
+216.65 K, pi times the difference of the radiances; the text takes the mean, 0.273."""
 
 import math
 import os
@@ -20,9 +20,11 @@ from phb.figlib import physics as ph  # noqa: E402
 NU0, ELL, K1 = 667.0, 10.0, 1000.0
 T_G, T_A = 288.0, 216.65
 H1, H2 = ELL * math.log(K1), ELL * math.log(2 * K1)
-STRIP = math.pi * 0.5 * sum(planck_nu(n, T_G) - planck_nu(n, T_A) for n in (620.0, 720.0)) / 1000
+EDGE = [math.pi * (planck_nu(n, T_G) - planck_nu(n, T_A)) / 1000 for n in (NU0 - H1, NU0 + H1)]
+STRIP = 0.5 * sum(EDGE)
 assert (round(H1, 2), round(H2, 2), round(2 * (H2 - H1), 2)) == (69.08, 76.01, 13.86)
-assert round(STRIP, 3) == 0.275 and round(2 * (H2 - H1) * STRIP, 1) == 3.8
+assert [round(e, 3) for e in EDGE] == [0.271, 0.274] and round(NU0 - H1) == 598 and round(NU0 + H1) == 736
+assert round(STRIP, 3) == 0.273 and round(2 * (H2 - H1) * STRIP, 1) == 3.8
 
 
 def ks(nu: float, k: float) -> float:

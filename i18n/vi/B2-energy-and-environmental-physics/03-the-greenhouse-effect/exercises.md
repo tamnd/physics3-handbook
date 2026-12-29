@@ -88,7 +88,7 @@ Dùng xu hướng khớp $a + b\tau + c\tau^2$ của @eq:ghg-keeling-fit với c
 :::
 
 ::: exercise exr:ghg-square-root (Hai cánh giảm chậm) {level=3 kind=derivation}
-Ở xa tâm, một vạch đơn của chất khí có hai cánh giảm theo nghịch đảo bình phương, $\kappa = \kappa_0\gamma^2/(\tilde\nu - \tilde\nu_0)^2$, với $\gamma$ là một độ rộng không đổi. Dùng quy tắc của @der:ghg-wings, đen ở nơi $\kappa\Sigma > 1$, và coi $\kappa_0\Sigma \gg 1$. (a) Chứng minh rằng phần đen có độ rộng $w = 2\gamma\sqrt{\kappa_0\Sigma}$. (b) Một lần nhân đôi lượng khí làm nó rộng ra bao nhiêu lần? (c) Lấy $w = \qty{30}{cm^-1}$ ngày nay, một giá trị mô hình. Mỗi $\mathrm{cm^{-1}}$ chuyển sang đen làm lượng phát ra giảm $\qty{0.275}{W/m^2}$. Tìm cưỡng bức của lần nhân đôi thứ nhất và của lần thứ hai. (d) So sánh với dải của @der:ghg-wings khi $\ell = \qty{10}{cm^-1}$.
+Ở xa tâm, một vạch đơn của chất khí có hai cánh giảm theo nghịch đảo bình phương, $\kappa = \kappa_0\gamma^2/(\tilde\nu - \tilde\nu_0)^2$, với $\gamma$ là một độ rộng không đổi. Dùng quy tắc của @der:ghg-wings, đen ở nơi $\kappa\Sigma > 1$, và coi $\kappa_0\Sigma \gg 1$. (a) Chứng minh rằng phần đen có độ rộng $w = 2\gamma\sqrt{\kappa_0\Sigma}$. (b) Một lần nhân đôi lượng khí làm nó rộng ra bao nhiêu lần? (c) Lấy $w = \qty{30}{cm^-1}$ ngày nay, một giá trị mô hình. Mỗi $\mathrm{cm^{-1}}$ chuyển sang đen làm lượng phát ra giảm $\qty{0.273}{W/m^2}$. Tìm cưỡng bức của lần nhân đôi thứ nhất và của lần thứ hai. (d) So sánh với dải của @der:ghg-wings khi $\ell = \qty{10}{cm^-1}$.
 :::
 
 ::: exercise exr:ghg-methane (Mêtan so với cacbon điôxit) {level=2 kind=computation}
@@ -102,7 +102,7 @@ Báo cáo năm 2021 cho phản hồi mây là $\qty{0.42}{W/(m^2 K)}$, với kho
 :::
 
 ::: exercise exr:ghg-ramp (Một cưỡng bức tăng đều) {level=3 kind=derivation}
-Cho cưỡng bức tăng theo đường thẳng, $\Delta F = rt$, bắt đầu từ $\Delta T = 0$ ở $t = 0$. (a) Chứng minh rằng $\Delta T = (r/\lambda_\mathrm{c})\left[t - \tau\left(1 - e^{-t/\tau}\right)\right]$ là nghiệm của @eq:ghg-response, với $\tau = c_\mathrm{a}/\lambda_\mathrm{c}$. (b) Khi $t \gg \tau$, chứng minh rằng $\Delta T$ tụt lại sau độ nóng lên cân bằng của cưỡng bức ở thời điểm đó một lượng $r\tau/\lambda_\mathrm{c}$. (c) Lấy tốc độ năm 2025 của riêng cacbon điôxit, $r = \qty{0.0321}{W/m^2}$ mỗi năm (@sec:ghg-forcing), với $\lambda_\mathrm{c} = \qty{1.16}{W/(m^2 K)}$ và $\tau = \qty{8.0}{yr}$. Tìm tốc độ nóng lên mỗi thập niên sau thời gian dài và độ trễ của câu (b). (d) Tìm tốc độ mỗi thập niên khi có đại dương sâu của @eq:ghg-deep-ocean, $\lambda_\mathrm{c} + \kappa_\mathrm{o} = \qty{2.00}{W/(m^2 K)}$.
+Cho cưỡng bức tăng theo đường thẳng, $\Delta F = rt$, bắt đầu từ $\Delta T = 0$ ở $t = 0$. (a) Chứng minh rằng $\Delta T = (r/\lambda_\mathrm{c})\left[t - \tau\left(1 - e^{-t/\tau}\right)\right]$ là nghiệm của @eq:ghg-response, với $\tau = c_\mathrm{a}/\lambda_\mathrm{c}$. (b) Khi $t \gg \tau$, chứng minh rằng $\Delta T$ tụt lại sau độ nóng lên cân bằng của cưỡng bức ở thời điểm đó một lượng $r\tau/\lambda_\mathrm{c}$. (c) Lấy tốc độ năm 2025 của riêng cacbon điôxit, $r = \qty{0.0321}{W/m^2}$ mỗi năm (@sec:ghg-forcing), với $\lambda_\mathrm{c} = \qty{1.16}{W/(m^2 K)}$ và $\tau = \qty{8.0}{yr}$. Tìm tốc độ nóng lên mỗi thập kỉ sau thời gian dài và độ trễ của câu (b). (d) Tìm tốc độ mỗi thập kỉ khi có đại dương sâu của @eq:ghg-deep-ocean, $\lambda_\mathrm{c} + \kappa_\mathrm{o} = \qty{2.00}{W/(m^2 K)}$.
 :::
 
 ::: exercise exr:ghg-imbalance (Phản hồi suy ra từ mức mất cân bằng) {level=2 kind=data}

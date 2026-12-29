@@ -68,7 +68,7 @@ The forcing of carbon dioxide against its amount, from $\qty{180}{µmol/mol}$ to
 
 Why does the band behave like this? Let the mass attenuation coefficient of @eq:ghg-beam peak at the centre $\tilde\nu_0$ of the band and fall off on each side. For the band of carbon dioxide at $\qty{15}{µm}$, a simple model of its many lines is an exponential [@pierrehumbert2011]:
 $$ \kappa(\tilde\nu) = \kappa_0\, e^{-|\tilde\nu - \tilde\nu_0|/\ell} , $$
-where $\ell$ is the width over which $\kappa$ falls by a factor $e$.
+where $\ell$ is the width over which $\kappa$ falls to $1/e$ of its value.
 
 ::: derivation der:ghg-wings (Each doubling widens the band by the same amount)
 Call a wave number black if the column of gas above the emission height absorbs it strongly, $\kappa\Sigma > 1$ in @eq:ghg-beam. With the model above this holds where
@@ -84,7 +84,7 @@ Double the gas, $\Sigma \to 2\Sigma$. Then $\ln(2\kappa_0\Sigma) = \ln(\kappa_0\
 Left: the model $\kappa\Sigma$ of the band of carbon dioxide against wave number, on a scale of logarithms. It is drawn for one amount of gas and for twice that. The line $\kappa\Sigma = 1$ cuts each curve at the edges of the black part. Right: the infrared that leaves, in the same model. Inside the black part it comes from the air at $\qty{216.65}{K}$, outside it from the ground at $\qty{288}{K}$. Doubling the gas widens the cold part by $2\ell\ln 2$, shaded, and leaves the centre as it was. The width $\ell = \qty{10}{cm^-1}$ is a model value.
 :::
 
-How large is the cut? Take $\ell = \qty{10}{cm^-1}$, a model value, so each doubling widens the cold part by $2\ell\ln 2 = \qty{13.86}{cm^-1}$. Take the edges near $\qty{620}{cm^-1}$ and $\qty{720}{cm^-1}$. By Planck's law (Q1, @law:bbr-planck), a strip there that leaves from the ground at $\qty{288}{K}$ sends out $\qty{0.275}{W/m^2}$ more for each $\mathrm{cm^{-1}}$. That is against a strip that leaves from air at $\qty{216.65}{K}$. The cut is about $\qty{13.86}{cm^-1} \times \qty{0.275}{W/(m^2 cm^-1)} = \qty{3.8}{W/m^2}$. The crude model lands close to the $\qty{3.7}{W/m^2}$ of the full computation.
+How large is the cut? Take $\ell = \qty{10}{cm^-1}$, a model value, so each doubling widens the cold part by $2\ell\ln 2 = \qty{13.86}{cm^-1}$. In @fig:ghg-wings the edges lie near $\qty{598}{cm^-1}$ and $\qty{736}{cm^-1}$. Take a strip at the lower edge that leaves from the ground at $\qty{288}{K}$. By Planck's law (Q1, @law:bbr-planck), it sends out $\qty{0.271}{W/m^2}$ more for each $\mathrm{cm^{-1}}$ than a strip that leaves from air at $\qty{216.65}{K}$. At the upper edge the gap is $\qty{0.274}{W/m^2}$, so take the mean, $\qty{0.273}{W/m^2}$. The cut is about $\qty{13.86}{cm^-1} \times \qty{0.273}{W/(m^2 cm^-1)} = \qty{3.8}{W/m^2}$. The crude model lands close to the $\qty{3.7}{W/m^2}$ of the full computation.
 
 The logarithm is not a law of nature. In the model it needs an exponential fall of $\kappa$ in the wings. A band whose wings fall off more slowly widens faster, as a square root (@exr:ghg-square-root). For carbon dioxide on the Earth the logarithm fits the computations well over the range of this chapter.
 

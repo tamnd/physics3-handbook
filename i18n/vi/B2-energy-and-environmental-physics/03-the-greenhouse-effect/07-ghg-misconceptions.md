@@ -25,7 +25,7 @@ Hiệu ứng nhà kính thường được giải thích trong một câu, và n
 :::
 
 ::: misconception mis:ghg-second-law (Hiệu ứng nhà kính vi phạm định luật thứ hai)
-"Không khí lạnh không thể làm ấm mặt đất ấm hơn nó, vì nhiệt đi từ nóng sang lạnh." Dòng nhiệt tổng quả thật đi từ nóng sang lạnh. Mặt đất gửi lên $\qty{398.8}{W/m^2}$ hồng ngoại và nhận lại $\qty{346.4}{W/m^2}$, nên dòng hồng ngoại tổng hướng lên trên (@sec:ghg-layer-model). Không khí không đốt nóng mặt đất. Nó làm giảm phần mất mát của mặt đất, và ánh nắng khi đó làm mặt đất ấm thêm. Một hành tinh không phải là một hệ kín. Nó nhận nhiệt từ bề mặt nóng của ngôi sao và gửi nhiệt ra vũ trụ lạnh. Vì thế nó ổn định ở một nhiệt độ nằm giữa hai mức đó [@pierrehumbert2011]. Các chất khí đẩy nhiệt độ ấy về phía đầu nóng. Thí nghiệm bầu trời quang cho thấy cùng điều đó: cỏ dưới bầu trời quang lạnh xuống dưới nhiệt độ không khí (@sec:ghg-sky-lab).
+"Không khí lạnh không thể làm ấm mặt đất ấm hơn nó, vì nhiệt đi từ nóng sang lạnh." Dòng nhiệt ròng quả thật đi từ nóng sang lạnh. Mặt đất gửi lên $\qty{398.8}{W/m^2}$ hồng ngoại và nhận lại $\qty{346.4}{W/m^2}$, nên dòng hồng ngoại ròng hướng lên trên (@sec:ghg-layer-model). Không khí không đốt nóng mặt đất. Nó làm giảm phần mất mát của mặt đất, và ánh nắng khi đó làm mặt đất ấm thêm. Một hành tinh không phải là một hệ kín. Nó nhận nhiệt từ bề mặt nóng của ngôi sao và gửi nhiệt ra vũ trụ lạnh. Vì thế nó ổn định ở một nhiệt độ nằm giữa hai mức đó [@pierrehumbert2011]. Các chất khí đẩy nhiệt độ ấy về phía đầu nóng. Thí nghiệm bầu trời quang cho thấy cùng điều đó: cỏ dưới bầu trời quang lạnh xuống dưới nhiệt độ không khí (@sec:ghg-sky-lab).
 :::
 
 ::: misconception mis:ghg-at-once (Sự nóng lên theo ngay cưỡng bức)

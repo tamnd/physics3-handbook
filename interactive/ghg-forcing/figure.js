@@ -38,8 +38,8 @@ phbFigure("ghg-forcing", (function () {
       var L = t.lang === "vi" ? "vi" : "en";
       for (k = YMIN; k <= YMAX; k += 3) {
         if (k === 0) out.push(ln("grid", X0, PY(0), X1, PY(0)));
-        out.push(ln("tick", X0 - 3, PY(k), X0, PY(k)), tx("num", X0 - 6, PY(k) + 3.5, t.num(k, 0), "end"));
-        out.push(ln("tick", X1, PY(k), X1 + 3, PY(k)), tx("num", X1 + 6, PY(k) + 3.5, t.num(k, 0), "start"));
+        out.push(ln("tick", X0 - 3, PY(k), X0, PY(k)), tx("num", X0 - 6, PY(k) + 3.5, t.num(k, 0).replace("-", "\u2212"), "end"));
+        out.push(ln("tick", X1, PY(k), X1 + 3, PY(k)), tx("num", X1 + 6, PY(k) + 3.5, t.num(k, 0).replace("-", "\u2212"), "start"));
       }
       for (k = 200; k <= 1000; k += 200) {
         out.push(ln("tick", PX(k), YB, PX(k), YB + 3), tx("num", PX(k), YB + 14, t.num(k, 0)));

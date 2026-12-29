@@ -72,7 +72,7 @@ Cưỡng bức của cacbon điôxit theo lượng của nó, từ $\qty{180}{µ
 
 Vì sao dải lại hành xử như vậy? Giả sử hệ số suy giảm khối của @eq:ghg-beam đạt đỉnh ở tâm $\tilde\nu_0$ của dải và giảm dần ở hai bên. Với dải $\qty{15}{µm}$ của cacbon điôxit, một mô hình đơn giản cho rất nhiều vạch của nó là một hàm mũ [@pierrehumbert2011]:
 $$ \kappa(\tilde\nu) = \kappa_0\, e^{-|\tilde\nu - \tilde\nu_0|/\ell} , $$
-trong đó $\ell$ là độ rộng mà trên đó $\kappa$ giảm đi $e$ lần.
+trong đó $\ell$ là độ rộng mà trên đó $\kappa$ chỉ còn $1/e$ giá trị trước đó.
 
 ::: derivation der:ghg-wings (Mỗi lần nhân đôi làm dải rộng thêm cùng một lượng)
 Gọi một số sóng là đen nếu cột khí phía trên độ cao phát xạ hấp thụ mạnh nó, tức $\kappa\Sigma > 1$ trong @eq:ghg-beam. Với mô hình trên, điều này đúng ở những chỗ
@@ -88,7 +88,7 @@ Nhân đôi lượng khí, $\Sigma \to 2\Sigma$. Khi đó $\ln(2\kappa_0\Sigma) 
 Bên trái: mô hình $\kappa\Sigma$ của dải cacbon điôxit theo số sóng, trên thang lôgarit. Nó được vẽ cho một lượng khí và cho lượng gấp đôi. Đường $\kappa\Sigma = 1$ cắt mỗi đường cong ở hai mép của phần đen. Bên phải: hồng ngoại rời đi, trong cùng mô hình đó. Bên trong phần đen, nó đến từ không khí ở $\qty{216.65}{K}$, bên ngoài thì đến từ mặt đất ở $\qty{288}{K}$. Nhân đôi lượng khí làm phần lạnh rộng thêm $2\ell\ln 2$, phần được tô, và để tâm dải như cũ. Độ rộng $\ell = \qty{10}{cm^-1}$ là một giá trị mô hình.
 :::
 
-Mức giảm lớn bao nhiêu? Lấy $\ell = \qty{10}{cm^-1}$, một giá trị mô hình, nên mỗi lần nhân đôi làm phần lạnh rộng thêm $2\ell\ln 2 = \qty{13.86}{cm^-1}$. Lấy hai mép gần $\qty{620}{cm^-1}$ và $\qty{720}{cm^-1}$. Theo định luật Planck (Q1, @law:bbr-planck), một dải hẹp ở đó rời đi từ mặt đất ở $\qty{288}{K}$ phát ra nhiều hơn $\qty{0.275}{W/m^2}$ cho mỗi $\mathrm{cm^{-1}}$. Đó là so với một dải hẹp rời đi từ không khí ở $\qty{216.65}{K}$. Mức giảm vào khoảng $\qty{13.86}{cm^-1} \times \qty{0.275}{W/(m^2 cm^-1)} = \qty{3.8}{W/m^2}$. Mô hình thô này cho kết quả gần với $\qty{3.7}{W/m^2}$ của phép tính đầy đủ.
+Mức giảm lớn bao nhiêu? Lấy $\ell = \qty{10}{cm^-1}$, một giá trị mô hình, nên mỗi lần nhân đôi làm phần lạnh rộng thêm $2\ell\ln 2 = \qty{13.86}{cm^-1}$. Trên @fig:ghg-wings, hai mép nằm gần $\qty{598}{cm^-1}$ và $\qty{736}{cm^-1}$. Xét một dải hẹp ở mép dưới, rời đi từ mặt đất ở $\qty{288}{K}$. Theo định luật Planck (Q1, @law:bbr-planck), nó phát ra nhiều hơn $\qty{0.271}{W/m^2}$ cho mỗi $\mathrm{cm^{-1}}$ so với một dải hẹp rời đi từ không khí ở $\qty{216.65}{K}$. Ở mép trên, chênh lệch này là $\qty{0.274}{W/m^2}$, nên ta lấy giá trị trung bình $\qty{0.273}{W/m^2}$. Mức giảm vào khoảng $\qty{13.86}{cm^-1} \times \qty{0.273}{W/(m^2 cm^-1)} = \qty{3.8}{W/m^2}$. Mô hình thô này cho kết quả gần với $\qty{3.7}{W/m^2}$ của phép tính đầy đủ.
 
 Hàm lôgarit không phải là một định luật của tự nhiên. Trong mô hình, nó cần $\kappa$ giảm theo hàm mũ ở hai cánh. Một dải có hai cánh giảm chậm hơn sẽ rộng ra nhanh hơn, theo căn bậc hai (@exr:ghg-square-root). Với cacbon điôxit trên Trái Đất, hàm lôgarit khớp tốt với các tính toán trong khoảng mà chương này xét.
 

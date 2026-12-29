@@ -149,11 +149,11 @@ nên xu hướng đạt tới $\qty{556}{µmol/mol}$ vào năm 2067. (b) $\mathr
 :::
 
 ::: answer exr:ghg-square-root
-(b) Gấp $\sqrt 2 = 1{,}414$ lần. (c) $\qty{3.42}{W/m^2}$ và $\qty{4.83}{W/m^2}$. (d) Dải hàm mũ cho $\qty{3.81}{W/m^2}$ cho mỗi lần nhân đôi.
+(b) Gấp $\sqrt 2 = 1{,}414$ lần. (c) $\qty{3.39}{W/m^2}$ và $\qty{4.80}{W/m^2}$. (d) Dải hàm mũ cho $\qty{3.78}{W/m^2}$ cho mỗi lần nhân đôi.
 :::
 
 ::: hint exr:ghg-square-root
-Với (a), hai mép của phần đen nằm ở nơi $\kappa\Sigma = 1$. Với (c), một lần nhân đôi làm phần đen rộng gấp $\sqrt 2$ lần; nhân phần rộng thêm của phần đen với $\qty{0.275}{W/m^2}$ cho mỗi $\mathrm{cm^{-1}}$. Với (d), dải của @der:ghg-wings rộng thêm $2\ell\ln 2$ sau mỗi lần nhân đôi.
+Với (a), hai mép của phần đen nằm ở nơi $\kappa\Sigma = 1$. Với (c), một lần nhân đôi làm phần đen rộng gấp $\sqrt 2$ lần; nhân phần rộng thêm của phần đen với $\qty{0.273}{W/m^2}$ cho mỗi $\mathrm{cm^{-1}}$. Với (d), dải của @der:ghg-wings rộng thêm $2\ell\ln 2$ sau mỗi lần nhân đôi.
 :::
 
 ::: answer exr:ghg-methane
@@ -169,11 +169,11 @@ Với (a), hai mép của phần đen nằm ở nơi $\kappa\Sigma = 1$. Với (
 :::
 
 ::: solution exr:ghg-clouds
-(a) Hai đầu của khoảng nằm cách 0,42 một lượng $\qty{0.52}{W/(m^2 K)}$ về mỗi phía. Phản hồi mây $-0{,}10$ cho $\lambda_\mathrm{c} = 1{,}16 + 0{,}52 = \qty{1.68}{W/(m^2 K)}$ và ECS bằng $3{,}93/1{,}68 = \qty{2.34}{K}$. Phản hồi mây 0,94 cho $\lambda_\mathrm{c} = 1{,}16 - 0{,}52 = \qty{0.64}{W/(m^2 K)}$ và $3{,}93/0{,}64 = \qty{6.14}{K}$. (b) ECS nằm dưới giá trị giữa $3{,}39 - 2{,}34 = \qty{1.05}{K}$ và trên nó $6{,}14 - 3{,}39 = \qty{2.75}{K}$. ECS tăng theo $1/\lambda_\mathrm{c}$, hàm này tăng vọt khi $\lambda_\mathrm{c}$ nhỏ dần. Vì vậy một khoảng phản hồi đều hai phía cho một khoảng nóng lên có đuôi dài về phía ấm. (c) ECS bằng $\qty{5}{K}$ cần $\lambda_\mathrm{c} = 3{,}93/5 = \qty{0.786}{W/(m^2 K)}$, nhỏ hơn tổng $1{,}16 - 0{,}786 = 0{,}374$. Phản hồi mây phải là $0{,}42 + 0{,}374 = \qty{0.79}{W/(m^2 K)}$, vẫn nằm trong khoảng 90 phần trăm của nó.
+(a) Hai đầu của khoảng nằm cách 0,42 một lượng $\qty{0.52}{W/(m^2 K)}$ về mỗi phía. Phản hồi mây $-0{,}10$ cho $\lambda_\mathrm{c} = 1{,}16 + 0{,}52 = \qty{1.68}{W/(m^2 K)}$ và ECS bằng $3{,}93/1{,}68 = \qty{2.34}{K}$. Phản hồi mây 0,94 cho $\lambda_\mathrm{c} = 1{,}16 - 0{,}52 = \qty{0.64}{W/(m^2 K)}$ và $3{,}93/0{,}64 = \qty{6.14}{K}$. (b) ECS nằm dưới giá trị giữa $3{,}39 - 2{,}34 = \qty{1.05}{K}$ và trên nó $6{,}14 - 3{,}39 = \qty{2.75}{K}$. ECS tăng theo $1/\lambda_\mathrm{c}$, hàm này tăng vọt khi $\lambda_\mathrm{c}$ nhỏ dần. Vì vậy một khoảng phản hồi đều hai phía cho một khoảng nóng lên có đuôi dài về phía ấm. (c) ECS bằng $\qty{5}{K}$ cần $\lambda_\mathrm{c} = 3{,}93/5 = \qty{0.786}{W/(m^2 K)}$, nhỏ hơn tổng $1{,}16$ một lượng $1{,}16 - 0{,}786 = 0{,}374$. Phản hồi mây phải là $0{,}42 + 0{,}374 = \qty{0.79}{W/(m^2 K)}$, vẫn nằm trong khoảng 90 phần trăm của nó.
 :::
 
 ::: answer exr:ghg-ramp
-(c) $\qty{0.277}{K}$ mỗi thập niên, và độ trễ $\qty{0.221}{K}$. (d) $\qty{0.161}{K}$ mỗi thập niên.
+(c) $\qty{0.277}{K}$ mỗi thập kỉ, và độ trễ $\qty{0.221}{K}$. (d) $\qty{0.161}{K}$ mỗi thập kỉ.
 :::
 
 ::: hint exr:ghg-ramp
@@ -201,5 +201,5 @@ Với (a), thay nghiệm thử $\Delta T$ và độ dốc của nó vào hai v�
 :::
 
 ::: hint exr:ghg-hemisphere
-Với (a), dùng $\int_0^1 \mu\,\mathrm{d}\mu = 1/2$. Với (b), xét cả hai thừa số của biểu thức dưới dấu tích phân khi $\mu \to 0$. Với (c), biểu thức dưới dấu tích phân là $f = 2\mu\,(0{,}5)^{1/\mu}$, với $f = 0$ tại $\mu = 0$. Với (d), lấy lôgarit hai vế.
+Với (a), dùng $\int_0^1 \mu\,\mathrm{d}\mu = 1/2$. Với (b), xét cả hai thừa số của hàm dưới dấu tích phân khi $\mu \to 0$. Với (c), hàm dưới dấu tích phân là $f = 2\mu\,(0{,}5)^{1/\mu}$, với $f = 0$ tại $\mu = 0$. Với (d), lấy lôgarit hai vế.
 :::

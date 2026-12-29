@@ -51,4 +51,5 @@ def emission_height(c):
     c.segment((200, z1), (T_E - WARM, z1), color="muted", width=0.4, dash="dotted")
     c.arrow((T_E - WARM - 7, Z_E), (T_E - WARM - 7, z1), color="ink", width=0.8)
     c.label((T_E - WARM - 7, Z_E + DRAW / 2), r"\Delta z", pos="left")
-    c.brace((T_E - WARM, z1 + 0.25), (T_E, z1 + 0.25), r"\Gamma\Delta z")
+    c.brace((T_E - WARM, z1 + 0.25), (T_E, z1 + 0.25))
+    c.label((T_E + 1.0, z1 + 0.55), r"\Gamma\Delta z", pos="right")    # clear of the dashed line

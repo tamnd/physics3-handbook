@@ -100,7 +100,7 @@ Sao Kim có nhiệt độ phát xạ $\qty{226.6}{K}$ nhưng bề mặt lại �
 ::: derivation der:ghg-layers (Bề mặt dưới n lớp đen)
 Đánh số các lớp từ trên xuống, $k = 1, 2, \ldots, n$, và gọi bề mặt là lớp $n+1$. Mỗi lớp hấp thụ mọi hồng ngoại, nên mỗi lớp chỉ thấy hai lớp kề nó.
 
-Xét khoảng giữa lớp $k$ và lớp $k+1$ ngay bên dưới. Ở trạng thái dừng, dòng năng lượng tổng đi lên qua mọi khoảng đều như nhau, nếu không năng lượng sẽ dồn lại giữa hai khoảng. Mọi ánh nắng đều tới bề mặt, nên dòng tổng này bằng $F$, dòng rời khỏi đỉnh. Lớp $k+1$ gửi $\sigma T_{k+1}^4$ lên qua khoảng đó, còn lớp $k$ gửi $\sigma T_k^4$ xuống. Vậy
+Xét khoảng giữa lớp $k$ và lớp $k+1$ ngay bên dưới. Ở trạng thái dừng, dòng năng lượng ròng đi lên qua mọi khoảng đều như nhau, nếu không năng lượng sẽ dồn lại giữa hai khoảng. Mọi ánh nắng đều tới bề mặt, nên dòng ròng này bằng $F$, dòng rời khỏi đỉnh. Lớp $k+1$ gửi $\sigma T_{k+1}^4$ lên qua khoảng đó, còn lớp $k$ gửi $\sigma T_k^4$ xuống. Vậy
 $$ \sigma T_{k+1}^4 - \sigma T_k^4 = F . $$
 Phía trên lớp trên cùng chỉ có vũ trụ, nên $\sigma T_1^4 = F$. Mỗi bước đi xuống cộng thêm $F$. Bằng quy nạp, $\sigma T_k^4 = kF$ với mọi $k$: điều này đúng với $k = 1$, và nếu nó đúng với $k$ thì $\sigma T_{k+1}^4 = kF + F = (k+1)F$. Bề mặt là lớp $n+1$, nên
 $$ T_\mathrm{s} = (n+1)^{1/4}\,T_\mathrm{e} . $$ {#eq:ghg-layers}
@@ -108,7 +108,7 @@ Với $n = 1$ ta được @eq:ghg-one-layer.
 :::
 
 ::: figure fig:ghg-layers {fig=b2-03-layers width=1}
-Bên trái: hai lớp đen trên một bề mặt, với dòng tổng $F$ đi lên qua mỗi khoảng. Bên phải: nhiệt độ của các lớp và của bề mặt khi $n = 1$ đến $4$, theo @eq:ghg-layers với $T_\mathrm{e} = \qty{255.4}{K}$. Lớp trên cùng luôn ở $T_\mathrm{e}$.
+Bên trái: hai lớp đen trên một bề mặt, với dòng ròng $F$ đi lên qua mỗi khoảng. Bên phải: nhiệt độ của các lớp và của bề mặt khi $n = 1$ đến $4$, theo @eq:ghg-layers với $T_\mathrm{e} = \qty{255.4}{K}$. Lớp trên cùng luôn ở $T_\mathrm{e}$.
 :::
 
 Hai lớp đen cho Trái Đất một bề mặt ở $3^{1/4} \times \qty{255.4}{K} = \qty{336.1}{K}$, và bốn lớp cho $\qty{381.9}{K}$. Với Sao Kim, $(737/226{,}6)^4 = 111{,}9$, nên mô hình cần khoảng 111 lớp đen. Khí quyển của Sao Kim có khối lượng $\qty{4.8e20}{kg}$, gấp 94 lần khí quyển của Trái Đất. Trong số các phân tử của nó, 96,5 phần trăm là cacbon điôxit, nên ngay cả một lát mỏng của nó cũng hấp thụ hồng ngoại rất mạnh [@williams2024venus; @williams2024earth].

@@ -84,7 +84,7 @@ Use the fitted trend $a + b\tau + c\tau^2$ of @eq:ghg-keeling-fit with the print
 :::
 
 ::: exercise exr:ghg-square-root (Wings that fall off slowly) {level=3 kind=derivation}
-Far from its centre, a single line of gas has wings that fall off as an inverse square, $\kappa = \kappa_0\gamma^2/(\tilde\nu - \tilde\nu_0)^2$, with $\gamma$ a constant width. Use the rule of @der:ghg-wings, black where $\kappa\Sigma > 1$, and take $\kappa_0\Sigma \gg 1$. (a) Show that the black part has the width $w = 2\gamma\sqrt{\kappa_0\Sigma}$. (b) By what factor does a doubling of the gas widen it? (c) Take $w = \qty{30}{cm^-1}$ today, a model value. Each $\mathrm{cm^{-1}}$ that turns black cuts the output by $\qty{0.275}{W/m^2}$. Find the forcing of the first and of the second doubling. (d) Compare with the band of @der:ghg-wings with $\ell = \qty{10}{cm^-1}$.
+Far from its centre, a single line of gas has wings that fall off as an inverse square, $\kappa = \kappa_0\gamma^2/(\tilde\nu - \tilde\nu_0)^2$, with $\gamma$ a constant width. Use the rule of @der:ghg-wings, black where $\kappa\Sigma > 1$, and take $\kappa_0\Sigma \gg 1$. (a) Show that the black part has the width $w = 2\gamma\sqrt{\kappa_0\Sigma}$. (b) By what factor does a doubling of the gas widen it? (c) Take $w = \qty{30}{cm^-1}$ today, a model value. Each $\mathrm{cm^{-1}}$ that turns black cuts the output by $\qty{0.273}{W/m^2}$. Find the forcing of the first and of the second doubling. (d) Compare with the band of @der:ghg-wings with $\ell = \qty{10}{cm^-1}$.
 :::
 
 ::: exercise exr:ghg-methane (Methane against carbon dioxide) {level=2 kind=computation}

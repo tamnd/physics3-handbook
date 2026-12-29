@@ -145,11 +145,11 @@ so the trend reaches $\qty{556}{µmol/mol}$ in 2067. (b) $\mathrm{d}C/\mathrm{d}
 :::
 
 ::: answer exr:ghg-square-root
-(b) By $\sqrt 2 = 1.414$. (c) $\qty{3.42}{W/m^2}$ and $\qty{4.83}{W/m^2}$. (d) The exponential band gives $\qty{3.81}{W/m^2}$ for each doubling.
+(b) By $\sqrt 2 = 1.414$. (c) $\qty{3.39}{W/m^2}$ and $\qty{4.80}{W/m^2}$. (d) The exponential band gives $\qty{3.78}{W/m^2}$ for each doubling.
 :::
 
 ::: hint exr:ghg-square-root
-For (a), the edges of the black part lie where $\kappa\Sigma = 1$. For (c), a doubling makes the black part $\sqrt 2$ times as wide; multiply the new black width by $\qty{0.275}{W/m^2}$ for each $\mathrm{cm^{-1}}$. For (d), the band of @der:ghg-wings widens by $2\ell\ln 2$ at each doubling.
+For (a), the edges of the black part lie where $\kappa\Sigma = 1$. For (c), a doubling makes the black part $\sqrt 2$ times as wide; multiply the added black width by $\qty{0.273}{W/m^2}$ for each $\mathrm{cm^{-1}}$. For (d), the band of @der:ghg-wings widens by $2\ell\ln 2$ at each doubling.
 :::
 
 ::: answer exr:ghg-methane
