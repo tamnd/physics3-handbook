@@ -389,8 +389,22 @@
   term:
     en: greenhouse effect
     vi: hiệu ứng nhà kính
-  home: B2/03-the-greenhouse-effect
-  prerequisites: [albedo, temperature]
+  home: B2/03-the-greenhouse-effect/02-ghg-layer-model
+  prerequisites: [albedo, temperature, emission-temperature, thermal-radiation]
+- id: layer-model
+  term:
+    en: layer model
+    vi: mô hình lớp
+  home: B2/03-the-greenhouse-effect/02-ghg-layer-model
+  prerequisites: [planetary-energy-balance, emission-temperature, emissivity]
+- id: infrared-active-gas
+  term:
+    en: infrared-active gas
+    vi: khí hấp thụ hồng ngoại
+  forms:
+    en: [infrared-active gases]
+  home: B2/03-the-greenhouse-effect/03-ghg-absorbing-gases
+  prerequisites: [electric-dipole, dipole-moment, normal-mode, thermal-radiation]
 - id: betz-limit
   term:
     en: Betz limit

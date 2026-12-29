@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-03-ex-half.py in Vietnamese.
+'surface': 'bề mặt'
+'layer': 'lớp'
+'space': 'vũ trụ'
+? 'A diagram of a shaded strip, the surface, at the bottom and a tinted strip, the layer, marked epsilon equals 0.5, above it, with space at the top. An arrow of sunlight F equals 241.2 goes down to the surface. An arrow A goes up from the surface to the layer and a thinner arrow B goes on through the layer to space. Two arrows leave the layer, C up to space and D down to the surface.'
+: 'Một sơ đồ gồm một dải tô xám ở dưới cùng là bề mặt, một dải tô màu phía trên là lớp, ghi epsilon bằng 0,5, và vũ trụ ở trên cùng. Một mũi tên ánh nắng F bằng 241,2 đi xuống bề mặt. Một mũi tên A đi lên từ bề mặt tới lớp, và một mũi tên mảnh hơn B đi tiếp qua lớp ra vũ trụ. Hai mũi tên rời khỏi lớp, C đi lên vũ trụ và D đi xuống bề mặt.'
