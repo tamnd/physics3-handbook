@@ -28,6 +28,6 @@ Then the answer would depend on your choice, and a level cannot do that. In a fi
 In the ground state the centre of the cloud lies exactly on the proton, so there is no dipole. A field has to make it first. This is why the shift goes with the square of the field, and why it is so small (@sec:ptb-second). Only on a shared level such as $n = 2$ can a weak field choose a lopsided cloud.
 :::
 
-::: misconception mis:ptb-only-spin (The fine structure comes from the spin alone)
+::: misconception mis:ptb-only-spin (The fine structure comes only from the spin)
 The spin is one half of the story, and the speed is the other half. In the lab the lines miss by up to $\qty{22}{GHz}$ if you put in the speed and leave out the spin (@lab:ptb-balmer). The two parts have the same size, because both are effects of relativity and go with $(v/c)^2$. Only their sum has the simple form with $j$.
 :::

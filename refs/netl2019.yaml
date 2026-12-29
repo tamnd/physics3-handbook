@@ -1,0 +1,10 @@
+key: netl2019
+type: report
+authors: [Robert James, Alexander Zoelle, Dale Keairns, Marc Turner, Mark Woods, Norma Kuehn]
+title: "Cost and Performance Baseline for Fossil Energy Plants, Volume 1: Bituminous Coal and Natural Gas to Electricity, Revision 4"
+publisher: National Energy Technology Laboratory, US Department of Energy
+year: 2019
+number: NETL-PUB-22638
+url: "https://netl.doe.gov/projects/files/CostAndPerformanceBaselineForFossilEnergyPlantsVol1BitumCoalAndNGtoElectBBRRev4-1_092419.pdf"
+open: true
+note: "Design studies of coal and gas power plants with their full energy and mass balances. B2 Chapter 4 takes the subcritical case B11A and the supercritical case B12A, with steam at 16.5 MPa and 566 °C and at 24.1 MPa and 593 °C, their net efficiencies, the efficiency of the boiler, the own use of the plant and the energy balance of B11A (Exhibit 4-27), and the firing temperature of an F-class gas turbine."

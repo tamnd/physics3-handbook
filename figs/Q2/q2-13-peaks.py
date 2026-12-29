@@ -5,7 +5,7 @@ import math
 import os
 import sys
 
-from phb.figlib import FULL, figure
+from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -25,9 +25,9 @@ def peaks(a, b):
     f.axes(r"\Delta f\,t_1", "P_2", "", "", xticks=(-1, 0, 1), yticks=(0, 0.5, 1), over=(0.2, 0.15))
     for t, col, dash in ((1, "ink", "dashed"), (2, "ink", "solid"), (4, "accent", "solid")):
         f.curve(lambda x, t=t: rabi(math.pi / t, 2 * math.pi * x, t), color=col, dash=dash, n=240)
-    a.label(f(0.62, 0.32), "t_1", pos="right", gap=4)
-    a.label(f(0.33, 0.66), "2t_1", pos="right", gap=2)
-    a.label(f(-0.06, 0.8), "4t_1", pos="left", color="accent", gap=12)
+    for y, name, col, dash in ((0.92, "t_1", "ink", "dashed"), (0.76, "2t_1", "ink", "solid"), (0.6, "4t_1", "accent", "solid")):
+        a.segment(f(1.06, y), f(1.32, y), color=col, dash=dash, width=style.CURVE)
+        a.label(f(1.32, y), name, pos="right", color=col, gap=3)
     g = ph.Frame(b, (-3.2, 3.2), (0, 1.1), box=(0, 0, 4.4, 3.2))
     g.axes(r"\Delta f\,t", "", "", "", xticks=(-3, -2, -1, 0, 1, 2, 3), yticks=(0, 0.5, 1), over=(0.2, 0.15))
     g.curve(lambda x: rabi(3 * math.pi, 2 * math.pi * x, 1), color="accent", n=300)

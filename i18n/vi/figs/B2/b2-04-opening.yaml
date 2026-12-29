@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-04-opening.py in Vietnamese.
+'coal, 100': 'than, 100'
+'air, water': 'không khí, nước'
+'up the stack, 13': 'lên ống khói, 13'
+'to the grid, 39': 'lên lưới điện, 39'
+'to the cooling water, 48': 'vào nước làm mát, 48'
+'hot surfaces, motors, ash, 3': 'bề mặt nóng, động cơ, tro, 3'
+? 'A Sankey diagram drawn to scale. From the left a broad band, labelled coal, 100, and a thin band below it, labelled air, water, run into a black bar, the plant. Four bands leave the bar to the right and end in arrows. From top to bottom: a grey band, up the stack, 13; a coloured band, to the grid, 39; the widest band, grey, to the cooling water, 48; and a thin grey band, hot surfaces, motors, ash, 3.'
+: 'Một giản đồ Sankey vẽ đúng tỉ lệ. Từ bên trái, một dải rộng ghi than, 100, và một dải mảnh bên dưới ghi không khí, nước, cùng đi vào một thanh đen là nhà máy. Bốn dải rời thanh sang phải và kết thúc bằng mũi tên. Từ trên xuống: một dải xám, lên ống khói, 13; một dải có màu, lên lưới điện, 39; dải rộng nhất, màu xám, vào nước làm mát, 48; và một dải xám mảnh, bề mặt nóng, động cơ, tro, 3.'

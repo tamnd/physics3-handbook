@@ -31,7 +31,7 @@ ALT = ("Eighteen red points of the beam in percent against the field from 0.331 
 def measured(c):
     f = ph.Frame(c, (0.33, 0.349), (50, 105), box=(0, 0, 8, 4.4))
     f.axes("B_0", "", "T", "", xticks=(0.33, 0.335, 0.34, 0.345), yticks=(50, 60, 70, 80, 90, 100), over=(0.3, 0.25))
-    c.text(f(0.33, 105) + (0, 0.25), "beam (%)", pos="right", gap=4)
+    c.text(f(0.33, 105) + (0, 0.25), r"beam (\%)", pos="right", gap=4)
     c.path([f(x, y) for x, y in CURVE], color="muted", width=style.VECTOR)
     c.arrow(f(L, HALF), f(R, HALF), color="ink", width=style.VECTOR, both=True)
     c.label(f(R, HALF), r"3.1\,\mathrm{mT}", pos="right", gap=7)
