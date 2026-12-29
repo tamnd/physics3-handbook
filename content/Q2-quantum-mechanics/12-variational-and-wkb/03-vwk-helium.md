@@ -25,7 +25,7 @@ The function is symmetric in the two places. So the two spins have to be opposit
 ::: derivation der:vwk-helium (The three parts of the energy)
 *Motion.* In a hydrogen atom $\langle T\rangle = E_\mathrm{R}$. The cloud with $\zeta$ is a hydrogen cloud whose lengths are all divided by $\zeta$. Slopes grow by $\zeta$, and the kinetic energy by $\zeta^2$. For two electrons this is $2\zeta^2E_\mathrm{R}$.
 
-*Attraction.* In hydrogen it is $-2E_\mathrm{R}$ (@eq:hyd-balance). Here $1/r$ is $\zeta$ times larger in the mean, and the nucleus has $Z$ charges. Two electrons give $-4Z\zeta E_\mathrm{R}$.
+*Attraction.* In hydrogen it is $-2E_\mathrm{R}$ (@eq:hyd-balance). Here $1/r$ is $\zeta$ times as large in the mean, and the nucleus has $Z$ charges. Two electrons give $-4Z\zeta E_\mathrm{R}$.
 
 *Repulsion.* Equation @eq:ptb-helium holds for two clouds of the charge $\zeta$ as well. It gives $\frac54\zeta E_\mathrm{R}$.
 :::
@@ -73,9 +73,6 @@ Where is the second electron, if the first one is at the red point, $0.6a_0$ fro
 
 @tbl:vwk-helium puts the guesses in a row. One free number brings the error from 4.2 down to $\qty{1.5}{eV}$. The distance brings it to $\qty{0.3}{eV}$. With one more term, and with six numbers, Hylleraas came so close that theory and measurement agreed to a few hundredths of an electronvolt. It was a great success for the new quantum mechanics. The old theory of orbits had failed at helium completely.
 
-::: table tbl:vwk-helium
-The energy of helium from better and better guesses. The last column is the distance to the measured value, $-\qty{79.005}{eV}$. All values are calculated for a nucleus at rest.
-
 | Guess | Free numbers | Energy (eV) | Too high by (eV) |
 | --- | --- | --- | --- |
 | both electrons see the charge 2 | 0 | $-74.83$ | 4.17 |
@@ -84,7 +81,8 @@ The energy of helium from better and better guesses. The last column is the dist
 | one charge and the distance $r_{12}$ | 2 | $-78.67$ | 0.33 |
 | the same and one more term | 3 | $-78.98$ | 0.03 |
 | six terms | 6 | $-79.00$ | 0.00 |
-:::
+
+: The energy of helium from better and better guesses. The last column is the distance to the measured value, $-\qty{79.005}{eV}$. All values are calculated for a nucleus at rest. {#tbl:vwk-helium}
 
 Look at the two rows with two free numbers. The number of free numbers is the same, but the energies are not. It pays more to have the right *idea* than to have many numbers.
 

@@ -17,7 +17,7 @@ Three guesses for a box, with $w = 0.10$, 0.25 and 0.50. All are normalized. For
 :::
 
 ::: exercise exr:vwk-spring (A tent for the spring) {level=2 kind=derivation}
-Take the guess $\phi = e^{-\kappa|x|}$ for the ground state of the oscillator of Chapter 4. (a) Show that the kinetic energy is $\hbar^2\kappa^2/2m$. (b) Show that $\langle x^2\rangle = 1/2\kappa^2$, and find the mean energy. (c) Find the best $\kappa$ and the lowest energy. Compare it with $\frac12\hbar\omega$. (d) At which places is this guess bad? (e) Which energy would the family $e^{-ax^2}$ give, and why do you not need to calculate it?
+Take the guess $\phi = e^{-\kappa|x|}$ for the ground state of the oscillator of Chapter 4. (a) Show that the kinetic energy is $\hbar^2\kappa^2/2m$. (b) Show that $\langle x^2\rangle = 1/(2\kappa^2)$, and find the mean energy. (c) Find the best $\kappa$ and the lowest energy. Compare it with $\frac12\hbar\omega$. (d) At which places is this guess bad? (e) Which energy would the family $e^{-ax^2}$ give, and why do you not need to calculate it?
 :::
 
 ::: exercise exr:vwk-odd (The second level) {level=2 kind=computation}

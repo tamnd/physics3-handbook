@@ -69,7 +69,7 @@ A nucleus has one sharp edge on the inside and the long slope of the electric re
 $$ s = 4\sqrt{0.144 \times 0.856} = 1.40 . $$
 The alpha particle gets out 1.4 times as often, and the half-life falls from 55 to 39 billion years. The measured one is 14 billion years.
 
-So the better formula moves in the right direction, and it still is not right. It cannot be. We do not know the edge of the nucleus well enough. If the radius $r_1$ is larger by only $\qty{0.25}{fm}$, the half-life falls to about a third, and the gap is closed. And we do not know how often four nucleons join into an alpha particle at the edge. For polonium 210 the rule of @tbl:tnl-alpha was too fast by a factor of 9. With $s$ this factor is 15. The front factor of a rule is worth a look when the exponent is known. Here it is not known to 1 in 90.
+So the better formula moves in the right direction, and it still is not right. It cannot be. We do not know the edge of the nucleus well enough. If the radius $r_1$ is larger by only $\qty{0.25}{fm}$, the half-life falls to about a third, and the gap is closed. And we do not know how often four nucleons join into an alpha particle at the edge. For polonium 210 the rule of @tbl:tnl-alpha was too fast by a factor of 9. With $s$ this factor is 15. The front factor of a rule is worth a look when the exponent is known. Here the exponent is not known well enough. $G$ is about 90, and an error of 1 in $G$ changes the rate by a factor $e = 2.7$. This is more than $s$ does.
 
 ::: check chk:vwk-tunnel
 1. A square barrier has the height $U_0$. Compare the front factors for $E = \frac12U_0$ and for $E = \frac{1}{10}U_0$.

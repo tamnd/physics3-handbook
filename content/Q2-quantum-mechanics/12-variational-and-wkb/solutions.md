@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:vwk-wkb
 1. The momentum is twice as large. So the wavelength is half as long, and the density is half as high.
-2. The wavelength changes by less than $\qty{e-32}{m}$ over the whole bowl. So the left side of @eq:vwk-slow is tiny everywhere, except close to the turning points. The marble moves as the old mechanics says.
+2. Away from the turning points the wavelength stays near $\qty{e-32}{m}$ along a path of centimetres. So the left side of @eq:vwk-slow is tiny there. The marble moves as the old mechanics says.
 3. The derivation left out $A''$, and with it every reflection. A slow change sends a little wave back from each place, but these waves have all possible phases and cancel each other.
 :::
 
@@ -75,16 +75,16 @@ title: Solutions
 :::
 
 ::: answer exr:vwk-spring
-(b) $\langle E\rangle = \hbar^2\kappa^2/2m + m\omega^2/4\kappa^2$. (c) $\kappa^2 = m\omega/\sqrt2\,\hbar$; $0.707\,\hbar\omega$, 41 percent too high. (e) $\frac12\hbar\omega$.
+(b) $\langle E\rangle = \hbar^2\kappa^2/2m + m\omega^2/(4\kappa^2)$. (c) $\kappa^2 = m\omega/(\sqrt2\,\hbar)$; $0.707\,\hbar\omega$, 41 percent too high. (e) $\frac12\hbar\omega$.
 :::
 
 ::: solution exr:vwk-spring
 (a) The slope of $\phi$ is $\mp\kappa\phi$. So $(\phi')^2 = \kappa^2\phi^2$ at every place, and @eq:vwk-kinetic gives $\hbar^2\kappa^2/2m$. This form counts the sharp tip in the right way.
 
-(b) On the right side you need $\int_0^\infty x^2e^{-2\kappa x}\,\mathrm{d}x = 2/(2\kappa)^3$ and $\int_0^\infty e^{-2\kappa x}\,\mathrm{d}x = 1/2\kappa$. Their ratio is $2/(2\kappa)^2 = 1/2\kappa^2$. The left side gives the same. So the potential energy is $\frac12m\omega^2/2\kappa^2$, and
+(b) On the right side you need $\int_0^\infty x^2e^{-2\kappa x}\,\mathrm{d}x = 2/(2\kappa)^3$ and $\int_0^\infty e^{-2\kappa x}\,\mathrm{d}x = 1/(2\kappa)$. Their ratio is $2/(2\kappa)^2 = 1/(2\kappa^2)$. The left side gives the same. So the potential energy is $m\omega^2/(4\kappa^2)$, and
 $$ \langle E\rangle = \frac{\hbar^2\kappa^2}{2m} + \frac{m\omega^2}{4\kappa^2} . $$
 
-(c) The first term grows with $\kappa^2$ and the second falls. The sum is lowest where the two are equal: $\kappa^4 = m^2\omega^2/2\hbar^2$. Each term is then $\hbar\omega/2\sqrt2$, and the sum is $\hbar\omega/\sqrt2 = 0.707\,\hbar\omega$. This is 41 percent above $\frac12\hbar\omega$.
+(c) The first term grows with $\kappa^2$ and the second falls. The sum is lowest where the two are equal: $\kappa^4 = m^2\omega^2/(2\hbar^2)$. Each term is then $\hbar\omega/(2\sqrt2)$, and the sum is $\hbar\omega/\sqrt2 = 0.707\,\hbar\omega$. This is 41 percent above $\frac12\hbar\omega$.
 
 (d) In the middle and far out. The true state is round at $x = 0$, and the tent has a tip. Far out the true state falls like $e^{-x^2/2x_0^2}$, much faster than the tent. There the spring costs much energy.
 
@@ -274,7 +274,7 @@ The error in percent is $\frac32$ times that of the tone: $\frac32 \times 1.3/46
 
 (c) $9.805 \times (464.8/465.0)^{3/2} = 9.80$ and $9.805 \times (649.8/649.4)^{3/2} = \qty{9.81}{m/s^2}$.
 
-(d) No. The rule makes the tones 0.4 percent too high. The measured tones are also 0.4 percent too high, for a reason in the experiment. The two errors cancel by luck. We know the size of the error of the rule, so we must use the exact levels. Then the result lies 1.5 times its error above the true $g$, and this happens now and then.
+(d) No. The rule makes the tones 0.4 percent too high. The measured tones are also 0.4 percent too high, by chance or because of something in the experiment. The two errors cancel by luck. We know the size of the error of the rule, so we must use the exact levels. Then the result lies 1.5 times its error above the true $g$, and this happens now and then.
 :::
 
 ::: answer exr:vwk-which-state

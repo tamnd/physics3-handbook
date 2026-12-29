@@ -6,7 +6,7 @@ Two protons repel each other. Put one electron between them, and they stay toget
 
 ## Two places for one electron
 
-Let the two protons rest at the distance $R$. This is a good approximation, because they are 1836 times heavier than the electron and move much more slowly. The electron has the energy operator
+Let the two protons rest at the distance $R$. This is a good approximation, because they are 1836 times as heavy as the electron and move much more slowly. The electron has the energy operator
 $$ \hat{H} = \hat{T} - \frac{e^2}{4\pi\varepsilon_0r_a} - \frac{e^2}{4\pi\varepsilon_0r_b} + \frac{e^2}{4\pi\varepsilon_0R} , $$ {#eq:vwk-ion}
 where $r_a$ and $r_b$ are its distances from the two protons. The last term is the repulsion of the protons.
 
@@ -65,15 +65,13 @@ Find the energy of $\psi_+$ at $R = 2.5a_0$, and compare the lowest point of the
 
 The usual answer is short. The electron sits between the protons and pulls both to the middle. There is some truth in this, but it is not all. Look at the two kinds of energy separately. At the distance $2.49a_0$ the guess gives
 
-::: table tbl:vwk-bond-parts
-The mean kinetic and potential energy of the ion $\mathrm{H_2^+}$, with the repulsion of the protons in the potential part. The first row is a hydrogen atom and a far proton.
-
 | State | Kinetic (eV) | Potential (eV) | Total (eV) |
 | --- | --- | --- | --- |
 | atom and proton | 13.61 | $-27.21$ | $-13.61$ |
 | $\psi_+$, no free number, $2.49a_0$ | 10.41 | $-25.78$ | $-15.37$ |
 | $\psi_+$, free charge $\zeta$, $2.00a_0$ | 15.96 | $-31.92$ | $-15.96$ |
-:::
+
+: The mean kinetic and potential energy of the ion $\mathrm{H_2^+}$, with the repulsion of the protons in the potential part. The first row is a hydrogen atom and a far proton. {#tbl:vwk-bond-parts}
 
 In the simple guess the potential energy goes *up* by $\qty{1.4}{eV}$. All of the gain comes from the kinetic energy. The electron has two places to live, so it has more room along the line of the protons. Its wave function is flatter there, and flat functions are cheap. This is the same reason why the lowest level of a wide box lies below that of a narrow box.
 

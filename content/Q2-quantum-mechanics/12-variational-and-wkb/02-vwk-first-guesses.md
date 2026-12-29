@@ -51,7 +51,7 @@ Take $\phi = e^{-\alpha r^2/a_0^2}$ with a free number $\alpha$. Find the lowest
 
 *Potential energy.* The mean of $1/r$ is $\sqrt{8\alpha/\pi}/a_0$, so $\langle U\rangle = -2\sqrt{8\alpha/\pi}\,E_\mathrm{R}$. A narrow cloud is closer to the proton.
 
-*Best value.* The sum is $E_\mathrm{R}\left(3\alpha - 2\sqrt{8\alpha/\pi}\right)$. Set the derivative to zero: $3 = \sqrt{8/\pi\alpha}$, so $\alpha = 8/9\pi = 0.283$.
+*Best value.* The sum is $E_\mathrm{R}\left(3\alpha - 2\sqrt{8\alpha/\pi}\right)$. Set the derivative to zero: $3 = \sqrt{8/(\pi\alpha)}$, so $\alpha = 8/(9\pi) = 0.283$.
 
 *Energy.* Put it in:
 $$ \langle E\rangle = -\frac{8}{3\pi}\,E_\mathrm{R} = -0.849\,E_\mathrm{R} = -\qty{11.5}{eV} . $$
