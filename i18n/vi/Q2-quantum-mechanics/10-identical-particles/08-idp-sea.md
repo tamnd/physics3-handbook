@@ -1,7 +1,7 @@
 ---
 title: Biển electron
 source: content/Q2-quantum-mechanics/10-identical-particles/08-idp-sea.md
-source_hash: "00000000"
+source_hash: "7675b61f"
 translator: agent
 reviewed_by: ""
 ---

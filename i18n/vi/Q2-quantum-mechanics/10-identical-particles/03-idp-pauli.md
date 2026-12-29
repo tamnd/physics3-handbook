@@ -85,7 +85,7 @@ Bây giờ bạn nói được có gì sai ở một nguyên tử mà mọi elec
 Năng lượng lấy đi một electron. Các chấm là giá trị đo [@kramida2026]. Đường nối là giá trị tính cho những nguyên tử mà mọi electron đều được ngồi ở 1s.
 :::
 
-Trong neon, mười electron lấp đầy các trạng thái thấp nhất: hai ở 1s, hai ở 2s và sáu ở 2p. Electron thứ mười một của natri thấy tất cả đều đã có chủ. Nó phải lên 3s, ở tít phía ngoài, và ở đó nó dễ bị lấy đi. Còn lại hai câu hỏi. Vì sao 2s và 2p cùng nhau làm thành một lớp đầy? Và vì sao electron này được giữ với $\qty{5.1}{eV}$, chứ không phải với $\qty{1.5}{eV}$ của mức 3 trong hiđrô? Các mục sau về nhiều electron sẽ trả lời.
+Trong neon, mười electron lấp đầy các trạng thái thấp nhất: hai ở 1s, hai ở 2s và sáu ở 2p. Electron thứ mười một của natri thấy tất cả đều đã có chủ. Nó phải lên 3s, ở tít phía ngoài, và ở đó nó dễ bị lấy đi. Còn lại hai câu hỏi. Vì sao 2s và 2p cùng nhau làm thành một lớp đầy? Và vì sao electron này được giữ với $\qty{5.1}{eV}$, chứ không phải với $\qty{1.5}{eV}$ của mức 3 trong hiđrô? @sec:idp-screening và @sec:idp-periodic-table sẽ trả lời.
 
 ::: check chk:idp-pauli
 1. Hai electron trong một nguyên tử có thể giống nhau ở $n$, $l$ và $m_l$ không? Ba electron thì sao?

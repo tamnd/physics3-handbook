@@ -20,6 +20,8 @@ Các cặp photon có câu chuyện riêng. Khi Robert Hanbury Brown và Richard
 
 Các con số về những nguyên tử này lấy từ bài báo năm 2007 [@jeltes2007]. Bài báo cho các độ lớn rms của đám mây là 110, 12 và $\qty{12}{\micro m}$. Các tác giả biết chúng từ nhiệt độ và từ độ mạnh của cái bẫy. Họ cũng nói máy đếm làm mất độ tương phản như thế nào. Theo ước tính của họ, chỗ lõm của heli 3 phải sâu gấp 1,5 lần chiều cao chỗ lồi của heli 4. Họ đo được 2,4 lần, và họ nêu ra vài lí do có thể có, chẳng hạn cái bẫy không tắt ngay lập tức.
 
+Heli mang đến phép thử đầu tiên cho các nguyên tử có hơn một electron. Năm 1895, Carl Runge và Friedrich Paschen xếp các vạch của nó thành hai bộ, và họ tưởng chất khí ấy là một hỗn hợp. Mọi phiên bản mô hình của Bohr đều thất bại với heli. Năm 1926, Heisenberg viết ra hai dấu, và hai bộ vạch lập tức suy ra từ đó [@heisenberg1926]. Hai năm sau, Douglas Hartree đi tiếp đến các nguyên tử nặng hơn [@hartree1928]. Cha ông, William, một thầy giáo đã nghỉ hưu, về sau dành nhiều năm cho các phép tính ấy. Năm 1930, Vladimir Fock và John Slater đưa cái dấu còn thiếu vào phương pháp. Khi có máy tính điện tử, nó trở thành công việc hằng ngày của hoá học.
+
 ## Ứng dụng ngày nay
 
 Người ta làm lạnh các nguyên tử bằng va chạm. Những nguyên tử nóng nhất bỏ đi, và những nguyên tử còn lại chia nhau phần năng lượng còn lại. Với các fermion có cùng spin, cách này không còn tác dụng ở nhiệt độ thấp, vì chúng không đến đủ gần nhau để va chạm nữa. Lối ra là dùng một loại nguyên tử thứ hai, hoặc một trạng thái spin thứ hai, làm bạn đồng hành.
@@ -32,7 +34,7 @@ Trong một lớp mỏng giữa hai chất bán dẫn, electron chỉ có thể 
 
 ## Sách khác
 
-Griffiths và Schroeter có một chương về các hạt đồng nhất gần với chương này [@griffiths2018]. Ở đó có khoảng cách trung bình trong hộp và bảng tuần hoàn. Feynman bắt đầu từ hai cách mà ta không phân biệt được, và ông đi được rất xa với ý ấy trước khi viết ra một hàm sóng nào [@feynman1965]. Shankar trình bày cẩn thận phép hoán đổi như một toán tử [@shankar1994].
+Griffiths và Schroeter có một chương về các hạt đồng nhất gần với chương này [@griffiths2018]. Ở đó có khoảng cách trung bình trong hộp, heli, bảng tuần hoàn và các electron tự do của một kim loại. Về electron trong kim loại, cuốn sách của Ashcroft và Mermin bắt đầu ở nơi @sec:idp-sea kết thúc [@ashcroft1976]. Feynman bắt đầu từ hai cách mà ta không phân biệt được, và ông đi được rất xa với ý ấy trước khi viết ra một hàm sóng nào [@feynman1965]. Shankar trình bày cẩn thận phép hoán đổi như một toán tử [@shankar1994].
 
 ## Thảo luận
 
@@ -44,3 +46,6 @@ Griffiths và Schroeter có một chương về các hạt đồng nhất gần 
 - Không gì đẩy các fermion ra xa nhau, vậy mà bạn vẫn thấy chúng xa nhau. Bạn có biết trường hợp nào khác mà việc đếm trông giống như một lực không?
 - Có thể có một hạt là boson vào thứ hai và là fermion vào thứ ba không?
 - Một phép kiểm tra tìm suốt mười ngày mà không thấy gì. Nó dạy ta điều gì?
+- Hai electron của heli hầu như không cảm thấy spin của nhau, vậy mà spin lại quyết định năng lượng. Bạn sẽ giải thích điều này thế nào cho một người chỉ mới đọc @sec:idp-helium?
+- "Các nguyên tố trong một cột hành xử giống nhau vì chúng có cùng số electron ngoài." Bây giờ bạn hiểu câu này rõ hơn trước đến đâu?
+- Nếu được thay đổi một con số trong tự nhiên, bạn sẽ thay đổi phần nào của bảng tuần hoàn trước tiên?

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: những cái lớp trong một bảng số"
 source: content/Q2-quantum-mechanics/10-identical-particles/09-idp-ionization-lab.md
-source_hash: "00000000"
+source_hash: "2e111f40"
 translator: agent
 reviewed_by: ""
 ---

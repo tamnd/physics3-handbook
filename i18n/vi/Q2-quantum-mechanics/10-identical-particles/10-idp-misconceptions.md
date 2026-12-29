@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/10-identical-particles/10-idp-misconceptions.md
-source_hash: "00000000"
+source_hash: "26923cd3"
 translator: agent
 reviewed_by: ""
 ---
