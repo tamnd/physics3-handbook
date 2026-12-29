@@ -1,0 +1,82 @@
+# R1, chapter 10, fig:dop-angle. The Doppler factor f/f_0 = 1/(gamma (1 - beta cos theta)) of eq:dop-angle against
+# the angle theta between the motion of the source and the path of the light, in the frame of the receiver, on a
+# logarithmic scale from 0.2 to 5. The small dot marks the angle of no shift theta_0 of eq:dop-no-shift. The reader
+# sets beta from 0 to 0.9 and theta from 0 to 180 degrees. On the right, the colour received from a lamp of 532 nm
+# in its own frame, lambda = 532 nm / (f/f_0). The start values are those of the Predict question and
+# ex:dop-passing: 0.6c at 90 degrees, f/f_0 = 1/gamma = 0.8 and 665 nm.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the source, <var>β</var> = <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của nguồn, <var>β</var> = <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.9
+    step: 0.01
+    start: 0.6
+  - key: theta
+    label:
+      en: "Angle of the light to the motion, <var>θ</var> (degrees)"
+      vi: "Góc giữa ánh sáng và chuyển động, <var>θ</var> (độ)"
+    min: 0
+    max: 180
+    step: 1
+    start: 90
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 4
+  - key: D
+    label:
+      en: "Doppler factor, <var>f</var>/<var>f</var><sub>0</sub>"
+      vi: "Hệ số Doppler, <var>f</var>/<var>f</var><sub>0</sub>"
+    unit: ""
+    digits: 4
+  - key: lam
+    label:
+      en: "Wavelength received from a lamp of 532 nm, <var>λ</var>"
+      vi: "Bước sóng nhận được từ đèn 532 nm, <var>λ</var>"
+    unit: "nm"
+    digits: 1
+  - key: theta0
+    label:
+      en: "Angle of no shift, <var>θ</var><sub>0</sub>"
+      vi: "Góc không lệch, <var>θ</var><sub>0</sub>"
+    unit: "°"
+    digits: 1
+say:
+  blue:
+    en: "The light arrives at {D} times its frequency, at {lam} nm: it is shifted to the blue."
+    vi: "Ánh sáng đến với tần số gấp {D} lần, ở bước sóng {lam} nm: nó lệch về phía xanh."
+  red:
+    en: "The light arrives at {D} times its frequency, at {lam} nm: it is shifted to the red."
+    vi: "Ánh sáng đến với tần số bằng {D} lần, ở bước sóng {lam} nm: nó lệch về phía đỏ."
+  none:
+    en: "A source at rest gives no shift: the light arrives at {lam} nm at every angle."
+    vi: "Nguồn đứng yên thì không gây lệch: ánh sáng đến ở bước sóng {lam} nm theo mọi góc."
+checks:
+  # the start, 0.6c at 90 degrees, computed in Python: the transverse effect 1/gamma = 0.8 and 665 nm
+  - in: {}
+    out: {gamma: 1.25, D: 0.8, lam: 665.0, theta0: 70.52877936550931, say: red}
+  # the lamp of the opening figure at 0.2c, ahead, across and behind: 434.4, 543.0 and 651.6 nm, no shift at 84.2
+  - in: {beta: 0.2, theta: 0}
+    out: {gamma: 1.0206207261596576, D: 1.224744871391589, lam: 434.3761810535503, theta0: 84.20206074633026, say: blue}
+  - in: {beta: 0.2, theta: 90}
+    out: {D: 0.9797958971132712, lam: 542.9702263169378, say: red}
+  - in: {beta: 0.2, theta: 180}
+    out: {D: 0.816496580927726, lam: 651.5642715803253, say: red}
+  # the steps on either side of the angle of no shift at 0.6c, 70.53 degrees
+  - in: {theta: 70}
+    out: {D: 1.0065578324777738, lam: 528.5339628130581, say: blue}
+  - in: {theta: 71}
+    out: {D: 0.9942098370809591, lam: 535.0983063715944, say: red}
+  # the low end of the speed: no shift at any angle, theta_0 at its limit of 90 degrees
+  - in: {beta: 0, theta: 45}
+    out: {gamma: 1.0, D: 1.0, lam: 532.0, theta0: 90, say: none}
+  # the high end of the speed, ahead and behind: ultraviolet and infrared
+  - in: {beta: 0.9, theta: 0}
+    out: {gamma: 2.294157338705618, D: 4.358898943540674, lam: 122.04917041913885, theta0: 51.18638344198273, say: blue}
+  - in: {beta: 0.9, theta: 180}
+    out: {D: 0.22941573387056174, lam: 2318.9342379636387, say: red}
