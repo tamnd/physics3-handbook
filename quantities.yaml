@@ -86,6 +86,194 @@
   dim: 1
   unit: rad
   home: S15
+- symbol: W
+  name: work
+  dim: M L^2 T^-2
+  unit: J
+  home: S15
+- symbol: K
+  name: kinetic energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S15
+- symbol: U
+  name: potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S15
+- symbol: E
+  name: mechanical energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S15
+- symbol: E_\text{th}
+  name: thermal energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S15
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: S15
+- symbol: '\eta'
+  name: efficiency
+  dim: 1
+  unit: 1
+  home: S15
+- symbol: p
+  name: momentum
+  dim: M L T^-1
+  unit: kg m/s
+  home: S15/06-impulse-and-crashes
+  chapters: [S15/00-front, S15/07-momentum-is-conserved, S15/08-centre-of-mass-motion, S15/12-spin-and-angular-momentum, S15/99-back]
+- symbol: J
+  name: impulse
+  dim: M L T^-1
+  unit: N s
+  home: S15
+- symbol: e
+  name: coefficient of restitution
+  dim: 1
+  unit: 1
+  home: S15/07-momentum-is-conserved
+- symbol: M
+  name: total mass
+  dim: M
+  unit: kg
+  home: S15
+- symbol: x_\text{cm}
+  name: position of the centre of mass
+  dim: L
+  unit: m
+  home: S15
+- symbol: '\tau'
+  name: torque
+  dim: M L^2 T^-2
+  unit: N m
+  home: S15
+- symbol: r
+  name: distance from an axis
+  dim: L
+  unit: m
+  home: S15
+- symbol: r_\perp
+  name: lever arm
+  dim: L
+  unit: m
+  home: S15
+- symbol: '\omega'
+  name: angular velocity
+  dim: T^-1
+  unit: rad/s
+  home: S15
+- symbol: '\alpha'
+  name: angular acceleration
+  dim: T^-2
+  unit: rad/s^2
+  home: S15/10-turning-motion
+  chapters: [S15/11-rolling-and-inertia, S15/12-spin-and-angular-momentum]
+- symbol: I
+  name: moment of inertia
+  dim: M L^2
+  unit: kg m^2
+  home: S15
+- symbol: K_\text{rot}
+  name: rotational kinetic energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S15
+- symbol: L
+  name: length
+  dim: L
+  unit: m
+  home: S15
+- symbol: d
+  name: distance
+  dim: L
+  unit: m
+  home: S15
+- symbol: '\rho'
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: S15
+- symbol: F_B
+  name: buoyant force
+  dim: M L T^-2
+  unit: N
+  home: S15
+- symbol: '\alpha'
+  name: second angle
+  dim: 1
+  unit: rad
+  home: S15/01-forces-at-an-angle
+  chapters: [S15/02-work-done-by-a-force, S15/09-torque-and-balance]
+- symbol: b
+  name: drag factor
+  dim: M L^-1
+  unit: kg/m
+  home: S15/05-power-and-efficiency
+- symbol: c
+  name: chord of a swing
+  dim: L
+  unit: m
+  home: S15/07-momentum-is-conserved
+- symbol: f
+  name: fraction of the length
+  dim: 1
+  unit: 1
+  home: S15/09-torque-and-balance
+- symbol: T
+  name: period
+  dim: T
+  unit: s
+  home: S15/10-turning-motion
+- symbol: f
+  name: frequency
+  dim: T^-1
+  unit: Hz
+  home: S15/10-turning-motion
+- symbol: L
+  name: angular momentum
+  dim: M L^2 T^-1
+  unit: kg m^2/s
+  home: S15/12-spin-and-angular-momentum
+- symbol: B
+  name: moment of inertia of the two bottles
+  dim: M L^2
+  unit: kg m^2
+  home: S15/12-spin-and-angular-momentum
+- symbol: k_\text{b}
+  name: ratio of the angular velocities with bottles
+  dim: 1
+  unit: 1
+  home: S15/12-spin-and-angular-momentum
+- symbol: k_0
+  name: ratio of the angular velocities without bottles
+  dim: 1
+  unit: 1
+  home: S15/12-spin-and-angular-momentum
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: S15/13-fluids-in-motion
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: S15/13-fluids-in-motion
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: S15/13-fluids-in-motion
+- symbol: Q
+  name: volume flow rate
+  dim: L^3 T^-1
+  unit: m^3/s
+  home: S15/13-fluids-in-motion
 
 # F2 Measurement and Uncertainty
 
