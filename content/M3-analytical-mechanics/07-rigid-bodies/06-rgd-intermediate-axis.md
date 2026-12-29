@@ -70,7 +70,7 @@ The paths of @fig:rgd-ellipsoid now come with a speed. The small loops round axe
 
 In the moving version of @fig:rgd-ellipsoid, you keep $2K$ and set $L$. Below $L^2 = 2KI_2$ the path is a loop round axis 1, and above it a loop round axis 3. Close to the crossing curves the dot on the path lingers near the ends of axis 2 and then hurries along the curve.
 
-A real body can also lose energy, through a flexing part or a liquid inside. For a given $L$ it then slides from loop to loop toward axis 3, as @sec:rgd-kinetic-energy found. So for a body that flexes only axis 3 is stable, and the spin about axis 1 dies slowly as well. The middle axis is unstable for every body, rigid or not.
+A real body can also lose energy, through a flexing part or a liquid inside. For a given $L$ it then slides from loop to loop toward axis 3, as @sec:rgd-kinetic-energy found. So for a body that flexes only axis 3 is stable. A spin about axis 1 slowly goes over into a spin about axis 3. The middle axis is unstable for every body, rigid or not.
 
 ::: check chk:rgd-intermediate-axis
 1. The book of @ex:rgd-book is tossed at \qty{5.0}{rad/s} across its cover. Find $\lambda$, and the time in which a small wobble grows tenfold.

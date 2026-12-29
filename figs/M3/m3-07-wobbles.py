@@ -66,21 +66,28 @@ def panel(c, n, yb, title, tick=None):
 
 
 def names(c, f, n):
-    """Name each small part above its first peak."""
-    early = TT < 0.9
+    """Name each small part above its first peak clear of the vertical axis; when the two first peaks lie closer than
+    0.3 s, the second name moves on to the next peak of its curve, so that the names stand apart."""
+    at = {}
     for i in range(3):
         if i != n:
-            j = int(np.argmax(np.where(early, WS[:, n, i], -1.0)))
-            c.label(f(TT[j], WS[j, n, i]), rf"\omega_{i + 1}", pos="above", color=("series1", "series2", "series3")[i],
-                    size="small", gap=1)
+            y = WS[:, n, i]
+            top = [j for j in range(1, len(TT) - 1) if TT[j] > 0.15 and y[j] > y[j - 1] and y[j] >= y[j + 1]]
+            at[i] = top
+    i, m = sorted(at)
+    jm = at[m][0] if abs(TT[at[m][0]] - TT[at[i][0]]) >= 0.3 else at[m][1]
+    for q, j in ((i, at[i][0]), (m, jm)):
+        assert 0.15 < TT[j] < 1.55     # the name stays inside the panel, which ends at 1.65 s
+        c.label(f(TT[j], WS[j, n, q]), rf"\omega_{q + 1}", pos="above", color=("series1", "series2", "series3")[q],
+                size="small", gap=1)
 
 
 @figure("m3-07-wobbles", size=(FULL, 2.1), panels=3, share=False, alt=ALT)
 def wobbles(a, b, c):
-    fa = panel(a, 0, 0.28, "about axis 1: it swings", 0.2)
+    fa = panel(a, 0, 0.5, "about axis 1: it swings", 0.2)
     names(a, fa, 0)
-    a.arrow(fa(0.2, -0.2), fa(0.2 + P1, -0.2), color="ink", width=style.CTRL, both=True)
-    a.label(fa(0.2 + P1 / 2, -0.2), rf"{P1:.2f}\,\mathrm{{s}}", pos="below", size="small", gap=1)
+    a.arrow(fa(0.2, -0.25), fa(0.2 + P1, -0.25), color="ink", width=style.CTRL, both=True)
+    a.label(fa(0.2 + P1 / 2, -0.25), rf"{P1:.2f}\,\mathrm{{s}}", pos="below", size="small", gap=1)
     fb = panel(b, 1, YB, "about axis 2: it grows")
     t = np.linspace(0, 1.65, 400)
     for fn in (ETA1, ETA3):
@@ -90,7 +97,7 @@ def wobbles(a, b, c):
     b.label(fb(0.7, 0.6), rf"\lambda = {LAM:.2f}\,\mathrm{{s^{{-1}}}}", pos="right", size="small")
     b.label(fb(0.05, 0.25), r"\omega_3", pos="above right", color="series3", size="small", gap=1)
     b.label(fb(0.05, -0.05), r"\omega_1", pos="below right", color="series1", size="small", gap=1)
-    fc = panel(c, 2, 0.28, "about axis 3: it swings", 0.2)
+    fc = panel(c, 2, 0.5, "about axis 3: it swings", 0.2)
     names(c, fc, 2)
-    c.arrow(fc(0.2, -0.2), fc(0.2 + P3, -0.2), color="ink", width=style.CTRL, both=True)
-    c.label(fc(0.2 + P3 / 2, -0.2), rf"{P3:.2f}\,\mathrm{{s}}", pos="below", size="small", gap=1)
+    c.arrow(fc(0.2, -0.25), fc(0.2 + P3, -0.25), color="ink", width=style.CTRL, both=True)
+    c.label(fc(0.2 + P3 / 2, -0.25), rf"{P3:.2f}\,\mathrm{{s}}", pos="below", size="small", gap=1)

@@ -58,7 +58,7 @@ title: Solutions
 :::
 
 ::: answer chk:rgd-lab
-1. At \qty{10}{rad/s} the first flip comes after \qty{0.94}{s}, and a rise of half a metre gives a flight of only \qty{0.64}{s}. The time to the flip scales as $1/\Omega$, so it fits into the flight only above about \qty{20}{rad/s}.
+1. At \qty{10}{rad/s} the first flip comes after \qty{0.94}{s}, and a rise of half a metre gives a flight of only \qty{0.64}{s}. The time to the flip scales as $1/\Omega$, so it fits into the flight only above about \qty{15}{rad/s}. A spin of \qty{20}{rad/s} or more leaves room for a clean record.
 2. The gyroscope clipped. During the flip $\lvert\omega_y\rvert$ comes close to $\Omega$, so the spin was faster than about \qty{35}{rad/s}. Toss more slowly, below \qty{30}{rad/s}.
 3. Wrong moments, since a real phone is not a uniform box. Errors of the gyroscope in its scale or its zero. Samples from the throw or the landing inside the chosen flight. The drag of the air.
 :::
@@ -232,7 +232,7 @@ $$ \lambda^2 = \Omega^2\,\frac{(I_2 - I_1)\,I_1}{I_1(I_1 + I_2)} = \Omega^2\,\fr
 
 (c) $\Omega T/2\pi = 2.07$ turns. For any flat body the constant of @eq:rgd-flip-time is $\sqrt{I_3(I_3 - I_1)/\bigl(I_2(I_2 - I_1)\bigr)} = \sqrt{(I_2 + I_1)/(I_2 - I_1)} = \Omega/\lambda$. Write $x = \lambda/\Omega$, which is at most 1. The number of turns is
 $$ \frac{\Omega T}{2\pi} = \frac{1}{\pi x}\ln\frac{4x}{\varepsilon} . $$
-Its derivative in $x$ has the sign of $1 - \ln(4x/\varepsilon)$, which is negative for $\varepsilon = 0.01$. So the least number comes at $x = 1$, where it is $\ln(400)/\pi = 1.91$. The racket, with $x = 0.905$, comes close to this bound.
+Its derivative in $x$ has the sign of $1 - \ln(4x/\varepsilon)$, which is negative when $4x/\varepsilon > \mathrm{e}$. For $\varepsilon = 0.01$ that holds for every $x$ above 0.007. So the least number comes at $x = 1$, where it is $\ln(400)/\pi = 1.91$. The racket, with $x = 0.905$, comes close to this bound.
 :::
 
 ::: answer exr:rgd-wing-nut
@@ -274,7 +274,7 @@ $$ \frac{1}{1/365.25 - 1/433}\ \text{days} = 2334\ \text{days} = 6.39\ \text{yea
 
 (b) In step the radii add, to 204.8 mas. Out of step they almost cancel, to 0.2 mas. On the ground $1''$ is \qty{30.9}{m}, so 1 mas is \qty{30.9}{mm}. The pole swings between about \qty{6}{mm} and \qty{6.3}{m} from its mean place.
 
-(c) Now the distances are $99.8 - 34.3 = 65.5 mas$ and $99.8 + 34.3 = 134.1 mas$, or 2.0 and \qty{4.1}{m}. The yearly circle is now three times the free one, so the two can never cancel.
+(c) Now the distances are $99.8 - 34.3 = 65.5$ mas and $99.8 + 34.3 = 134.1$ mas, or 2.0 and \qty{4.1}{m}. The yearly circle is now three times the free one, so the two can never cancel.
 :::
 
 ::: answer exr:rgd-lab-plan

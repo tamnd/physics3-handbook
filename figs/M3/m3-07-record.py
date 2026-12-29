@@ -43,11 +43,11 @@ YB = 40
 ALT = ("(a) A graph of the three parts of the angular velocity in the axes of the phone, in radians per second, "
        "against time from 0 to 0.64 seconds, sampled every 10 milliseconds. Omega x starts at 25, stays there for "
        "about a fifth of a second and then falls through zero at 0.29 seconds to near minus 25. Meanwhile omega y "
-       "swings to near 25 and back, and omega z makes a smaller bump of about 20. Grey bands above 34.9 and below "
-       "minus 34.9 mark where the gyroscope clips; the curves stay inside. (b) A graph of the logarithms of the two "
-       "sums g plus and g minus against time. One rises and one falls along dashed straight lines of slope plus and "
-       "minus 19.4 per second until about 0.25 seconds, then they bend back, always mirror images of each other "
-       "about a flat line.")
+       "swings down to near minus 25 and back, and omega z makes a smaller dip to about minus 20. Grey bands above "
+       "34.9 and below minus 34.9 mark where the gyroscope clips; the curves stay inside. (b) A graph of the "
+       "logarithms of the two sums g plus and g minus against time. One rises and one falls along dashed straight "
+       "lines of slope plus and minus 19.4 per second until about 0.25 seconds, then they bend back, always mirror "
+       "images of each other about a flat line.")
 
 
 @figure("m3-07-record", size=(FULL, 2.5), panels=2, share=False, alt=ALT)

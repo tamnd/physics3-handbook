@@ -53,9 +53,12 @@ def chandler(a, b):
     f.axes("x", "y", "mas", "mas", xticks=[CX - 200, CX, CX + 200], yticks=[CY - 200, CY, CY + 200])
     f.curve((PATH[:, 0], PATH[:, 1]), color="accent", width=style.CTRL)
     f.point(*PATH[0], color="ink")
-    a.label(f(*PATH[0]), "2008", pos="left", size="small", gap=2)
+    # the years stand in the free corners above the loops, each joined to its point by a thin line
+    a.path([f(*PATH[0]), f(CX - 230, CY + 225)], color="muted", width=style.CONSTR)
+    a.label(f(CX - 230, CY + 225), "2008", pos="above", size="small", gap=1)
     f.point(*PATH[-1], color="ink")
-    a.label(f(*PATH[-1]), "2015", pos="right", size="small", gap=2)
+    a.path([f(*PATH[-1]), f(CX + 230, CY + 225)], color="muted", width=style.CONSTR)
+    a.label(f(CX + 230, CY + 225), "2015", pos="above", size="small", gap=1)
     a.caption = "the path of the pole, 2008 to 2014"
 
     g = ph.Frame(b, (250, 500), (0, 140), box=(0, 0, 3.4, 2.1))
@@ -69,5 +72,6 @@ def chandler(a, b):
     b.label(g(PER[i], PRO[i]), r"433\ \mathrm{d}", pos="above right", size="small", gap=2)
     j = int(np.argmax(np.where(PER < 400, PRO, 0)))
     b.label(g(PER[j], PRO[j]), r"365\ \mathrm{d}", pos="above left", size="small", gap=2)
-    b.label(g(255, 2), r"\text{the other way}", pos="above right", color="mutedtext", size="small", gap=2)
+    b.path([g(268, 1), g(268, 13)], color="muted", width=style.CONSTR)
+    b.label(g(258, 17), r"\text{the other way}", pos="above right", color="mutedtext", size="small", gap=1)
     b.caption = "the size of each period, 1962 to 2026"

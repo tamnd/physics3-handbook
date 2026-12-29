@@ -39,7 +39,7 @@ ALT = ("A graph of the time between two flips, in seconds, against the start wob
        "0.001 to 0.3, for a phone spun at 10 radians per second about axis 2. Two solid lines, for a wobble about "
        "axis 3 and about axis 1, fall almost straight from about 2.1 seconds at 0.001 to about 0.6 seconds at 0.3, "
        "the one for axis 1 a little higher. A dashed line, the formula, lies on the line for axis 3 and bends a "
-       "little above it at the right. A tenfold step in epsilon changes the time by 0.59 seconds, as marked.")
+       "little above it at the right. A tenfold step in epsilon, from 0.1 to 0.01, changes the time by 0.59 seconds, as marked.")
 
 
 @figure("m3-07-flip", size=(WIDE, 2.3), alt=ALT)
@@ -54,10 +54,10 @@ def flip(c):
     f.curve((xs, [FORM(10 ** v) for v in xs]), color="ink", width=style.CTRL, dash="dashed")
     c.label(f(-2.6, float(np.interp(-2.6, x, T1))), r"\text{axis 1}", pos="above right", color="series2",
             size="small", gap=2)
-    c.label(f(-1.6, float(np.interp(-1.6, x, T3))), r"\text{axis 3}", pos="below left", color="series1",
+    c.label(f(-0.75, float(np.interp(-0.75, x, T3))), r"\text{axis 3}", pos="below left", color="series1",
             size="small", gap=2)
-    # a tenfold step: from 0.01 to 0.001 along the line for axis 3
-    ta, tb = FORM(0.01), FORM(0.001)
-    c.path([f(-2, ta), f(-3 + 0.02, ta)], color="muted", width=style.CONSTR, dash="dashed")
-    c.arrow(f(-2.75, ta), f(-2.75, tb), color="ink", width=style.CTRL, both=True)
-    c.label(f(-2.75, 0.5 * (ta + tb)), r"0.59\,\mathrm{s}", pos="right", size="small", gap=2)
+    # a tenfold step: from 0.1 to 0.01 along the dashed formula, which ends on it at 0.01
+    ta, tb = FORM(0.1), FORM(0.01)
+    c.path([f(-1, ta), f(-2, ta)], color="muted", width=style.CONSTR, dash="dashed")
+    c.arrow(f(-2, ta), f(-2, tb), color="ink", width=style.CTRL, both=True)
+    c.label(f(-2, 0.5 * (ta + tb)), r"0.59\,\mathrm{s}", pos="left", size="small", gap=2)

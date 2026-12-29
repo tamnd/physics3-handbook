@@ -86,7 +86,7 @@ phbFigure("rgd-tennis-racket", (function () {
       });
       [["ω₁", "line"], ["ω₂", "path"], ["ω₃", "alt"]].forEach(function (n, i) {
         var x = X1 - 108 + 38 * i;
-        out.push(ln(n[1], x, YT + 2, x + 12, YT + 2), tx("lab", x + 15, YT + 5.5, '<tspan class="it">' + n[0] +
+        out.push(ln(n[1], x, YT - 9, x + 12, YT - 9), tx("lab", x + 15, YT - 5.5, '<tspan class="it">' + n[0] +
           "</tspan>", "start"));
       });
       out.push(ln("ref", PX(v.t), YT, PX(v.t), YB));

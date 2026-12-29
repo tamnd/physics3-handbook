@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/07-rigid-bodies/solutions.md
-source_hash: "91c1e83e"
+source_hash: "2f5d1e71"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -40,6 +40,31 @@ reviewed_by: ""
 2. Từ $L^2/2I_3 = \qty{6}{J}$ đến $L^2/2I_1 = \qty{18}{J}$.
 3. Quanh trục xuyên qua các trang, nơi năng lượng ứng với $L$ này nhỏ nhất, với tốc độ $L/I_3 = \qty{3.5}{rad/s}$.
 4. Khoảng cách là $2K/L$, và vật tự do giữ nguyên cả $K$ lẫn $L$.
+:::
+
+::: answer chk:rgd-euler-equations
+1. $I_1\dot\omega_1 = (I_2 - I_3)\,\omega_2\omega_3 = 0$, nên $\omega_1$ giữ nguyên.
+2. $I_3\dot\omega_3 = (I_1 - I_2)\,\omega_1\omega_2 = (1 - 2)\times3\times4 = -12$ theo các đơn vị này, nên $\dot\omega_3 = \qty{-3}{rad/s^2}$.
+3. $K$, vì $\mathrm{d}K/\mathrm{d}t = \boldsymbol\omega\cdot\boldsymbol\tau = 0$. Độ lớn của $\mathbf{L}$ chỉ giữ nguyên nếu $\boldsymbol\tau$ cũng vuông góc với $\mathbf{L}$.
+:::
+
+::: answer chk:rgd-intermediate-axis
+1. Theo đơn vị $M/12$ nhân \unit{m^2}, cuốn sách có $I_1 = 0{,}0298$, $I_2 = 0{,}0585$ và $I_3 = 0{,}0865$. Khi đó $\lambda = \qty{5.0}{rad/s}\times\sqrt{(0{,}0287)(0{,}0280)/\bigl((0{,}0298)(0{,}0865)\bigr)} = \qty{2.79}{s^-1}$. Dao động lắc tăng gấp mười sau $\ln 10/\lambda = \qty{0.825}{s}$.
+2. Sự quay quanh trục 3, với \qty{9.85}{rad/s} so với \qty{7.85}{rad/s} khi $\Omega = \qty{10}{rad/s}$.
+3. Các phương trình Euler giữ nguyên dạng nếu mọi $\omega_i$ tăng gấp đôi và thời gian giảm một nửa. Vậy các lần lật cách nhau $\qty{1.61}{s}/2 = \qty{0.80}{s}$.
+4. Với $\lambda = \qty{7.77}{s^-1}$, mỗi lần giảm mười lần thêm $2\ln 10/\lambda = \qty{0.59}{s}$ vào thời gian giữa hai lần lật, nên giảm trăm lần thêm \qty{1.18}{s}. Lần lật đầu tiên chỉ cần một lần tăng từ điều kiện đầu, nên nó đến muộn hơn $\ln 100/\lambda = \qty{0.59}{s}$.
+:::
+
+::: answer chk:rgd-free-top
+1. $\Omega_\mathrm{b} = -\omega_3$. Nhìn từ thanh, phần của $\boldsymbol\omega$ vuông góc với nó quay ngược lại nhanh đúng bằng tốc độ quay của thanh, nên trong phòng nó đứng yên. Quay quanh chính đường thẳng của nó không cho thanh mảnh mômen động lượng nào, và thanh chỉ đơn giản quay lộn đầu đuôi quanh $\mathbf{L}$.
+2. Đồng xu là một đĩa mỏng, nên $I_3 = 2I$ và $\Omega_\mathrm{s} = 2\omega_3/\cos\theta = 2\times\qty{30}{rad/s}/\cos 10^\circ = \qty{60.9}{rad/s}$.
+3. Họ tìm một chu kì mười tháng, còn chu kì thật là mười bốn tháng. Dao động lắc chỉ vài phần mười giây cung, lẫn với một vòng hằng năm cùng cỡ. Một phép tìm kiếm chỉnh theo chu kì sai thì không thấy gì.
+:::
+
+::: answer chk:rgd-lab
+1. Ở \qty{10}{rad/s}, lần lật đầu tiên đến sau \qty{0.94}{s}, còn bay lên nửa mét chỉ cho chuyến bay \qty{0.64}{s}. Thời gian đến lần lật tỉ lệ với $1/\Omega$, nên nó chỉ lọt vào chuyến bay khi quay nhanh hơn khoảng \qty{15}{rad/s}. Quay từ \qty{20}{rad/s} trở lên thì còn dư chỗ cho một bản ghi sạch.
+2. Con quay hồi chuyển đã bị cắt. Khi lật, $\lvert\omega_y\rvert$ tiến gần đến $\Omega$, nên sự quay đã nhanh hơn khoảng \qty{35}{rad/s}. Hãy tung chậm hơn, dưới \qty{30}{rad/s}.
+3. Các mômen sai, vì điện thoại thật không phải khối hộp đồng chất. Sai số của con quay hồi chuyển về thang đo hoặc điểm không. Các mẫu của cú ném hoặc lúc chạm giường lọt vào đoạn bay đã chọn. Lực cản của không khí.
 :::
 
 ## Bài tập
@@ -166,4 +191,104 @@ Lập luận như ở (a), với trục 1 và trục 3 đổi chỗ, cho thấy 
 (c) Năng lượng giảm từ $\tfrac12I_\parallel\omega^2 = \qty{121}{J}$ xuống $L^2/2I_\perp = \qty{1.0}{J}$. Phần còn lại là $I_\parallel/I_\perp = 0{,}0084$, nên 99,2 phần trăm bị mất.
 
 (d) Không. Với một vật rắn thật sự, sự quay quanh trục có mômen nhỏ nhất chỉ lắc nhẹ, vì $\mathbf{L}$ ở trên một vòng nhỏ. Nhưng một vật có thể mất năng lượng sẽ trượt từ vòng này sang vòng khác về phía trục có mômen lớn nhất. Chỉ sự quay quanh trục ấy là an toàn, và vì thế tàu vũ trụ quay được chế tạo dẹt, như một bánh xe.
+:::
+
+::: answer exr:rgd-euler-conserved
+(a) Tổng là $\mathrm{d}K/\mathrm{d}t = 0$. (b) Tổng là $\mathrm{d}(\tfrac12L^2)/\mathrm{d}t = 0$. (c) Cả ba vế phải đều bằng không, nên $\dot\omega_i = 0$.
+:::
+
+::: solution exr:rgd-euler-conserved
+(a) Với $\boldsymbol\tau = \mathbf{0}$, tổng của các $\omega_iI_i\dot\omega_i$ là
+$$ \frac{\mathrm{d}K}{\mathrm{d}t} = \omega_1\omega_2\omega_3\bigl[(I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2)\bigr] = 0 . $$
+
+(b) Tổng của các $I_i\omega_i\,I_i\dot\omega_i$ là $\mathrm{d}(\tfrac12L^2)/\mathrm{d}t$, vì $L^2 = \sum I_i^2\omega_i^2$. Nó bằng
+$$ \omega_1\omega_2\omega_3\bigl[I_1(I_2 - I_3) + I_2(I_3 - I_1) + I_3(I_1 - I_2)\bigr] = 0 . $$
+Đó là hai quy tắc của @eq:rgd-conserved khi không có mômen lực.
+
+(c) Với một khối lập phương, mọi hiệu $I_j - I_k$ đều bằng không, nên @eq:rgd-euler cho $\dot\omega_1 = \dot\omega_2 = \dot\omega_3 = 0$ trong hệ trục gắn với vật. Trong phòng, $\mathbf{L} = I\boldsymbol\omega$ giữ nguyên, nên $\boldsymbol\omega = \mathbf{L}/I$ cũng giữ nguyên ở đó. Một khối lập phương tự do quay đều quanh bất kì trục nào.
+:::
+
+::: answer exr:rgd-wobble-ellipse
+(c) $\lvert\eta_2\rvert$ lên tới \qty{0.161}{rad/s} và $\lvert\eta_3\rvert$ lên tới \qty{0.127}{rad/s}, với tỉ số 0,789.
+:::
+
+::: solution exr:rgd-wobble-ellipse
+(a) Thay $\boldsymbol\omega = (\Omega; \eta_2; \eta_3)$ vào @eq:rgd-euler không có mômen lực và giữ các số hạng bậc nhất:
+$$ I_2\dot\eta_2 = (I_3 - I_1)\,\Omega\,\eta_3 , \qquad I_3\dot\eta_3 = (I_1 - I_2)\,\Omega\,\eta_2 . $$
+Phương trình Euler thứ nhất cho $I_1\dot\Omega = (I_2 - I_3)\eta_2\eta_3$, là bậc hai, nên $\Omega$ giữ nguyên. Lấy đạo hàm theo thời gian của phương trình thứ nhất trong hai phương trình trên, rồi dùng phương trình thứ hai. Ta được $\ddot\eta_2 = -\Omega^2(I_1 - I_2)(I_1 - I_3)\,\eta_2/(I_2I_3)$, chính là @eq:rgd-wobble với $k = 1$. Với $\eta_3$ cũng vậy.
+
+(b) Đặt $\eta_2 = A\cos\nu t$. Phương trình thứ nhất cho $\eta_3 = I_2\dot\eta_2/\bigl((I_3 - I_1)\Omega\bigr) = -B\sin\nu t$, với
+$$ \frac{B}{A} = \frac{I_2\,\nu}{(I_3 - I_1)\,\Omega} = \sqrt{\frac{I_2(I_2 - I_1)}{I_3(I_3 - I_1)}} . $$
+Vậy $(\eta_2/A)^2 + (\eta_3/B)^2 = 1$, một elip với các bán trục $A$ và $B$.
+
+(c) Với chiếc điện thoại, $B/A = 0{,}789$. Lúc đầu, $(\eta_2/A)^2 + (\eta_3/B)^2 = 1$ cho $A^2 = 0{,}10^2 + (0{,}10/0{,}789)^2$, nên $A = \qty{0.161}{rad/s}$ và $B = \qty{0.127}{rad/s}$. Trong @fig:rgd-wobbles (a), $\omega_2$ dao động tới khoảng $\pm0{,}16$ và $\omega_3$ tới khoảng $\pm0{,}13$.
+:::
+
+::: answer exr:rgd-flat-body
+(b) $\lambda = \qty{11.4}{s^-1}$, và cứ \qty{1.04}{s} lật một lần. (c) 2,07 vòng.
+:::
+
+::: solution exr:rgd-flat-body
+(a) Với $I_3 = I_1 + I_2$ thì $I_3 - I_2 = I_1$. @eq:rgd-growth trở thành
+$$ \lambda^2 = \Omega^2\,\frac{(I_2 - I_1)\,I_1}{I_1(I_1 + I_2)} = \Omega^2\,\frac{I_2 - I_1}{I_2 + I_1} . $$
+
+(b) Với cây vợt, $\lambda/\Omega = \sqrt{0{,}0135/0{,}0165} = 0{,}905$, và $\Omega = 4\pi\,\unit{rad/s} = \qty{12.57}{rad/s}$. Vậy $\lambda = \qty{11.4}{s^-1}$. Hằng số của @eq:rgd-flip-time là $k' = 0{,}01\sqrt{(0{,}0165)(0{,}0150)/\bigl((0{,}0150)(0{,}0135)\bigr)} = 0{,}0111$. Khi đó $T = (2/\lambda)\ln(4/k') = \qty{1.04}{s}$. Giải số các phương trình Euler cũng cho đúng \qty{1.04}{s}.
+
+(c) $\Omega T/2\pi = 2{,}07$ vòng. Với mọi vật phẳng, hằng số của @eq:rgd-flip-time là $\sqrt{I_3(I_3 - I_1)/\bigl(I_2(I_2 - I_1)\bigr)} = \sqrt{(I_2 + I_1)/(I_2 - I_1)} = \Omega/\lambda$. Đặt $x = \lambda/\Omega$, không lớn hơn 1. Số vòng là
+$$ \frac{\Omega T}{2\pi} = \frac{1}{\pi x}\ln\frac{4x}{\varepsilon} . $$
+Đạo hàm của nó theo $x$ cùng dấu với $1 - \ln(4x/\varepsilon)$, là số âm khi $4x/\varepsilon > \mathrm{e}$. Với $\varepsilon = 0{,}01$, điều đó đúng với mọi $x$ lớn hơn 0,007. Vậy số vòng nhỏ nhất đạt tại $x = 1$, ở đó nó bằng $\ln(400)/\pi = 1{,}91$. Cây vợt, với $x = 0{,}905$, khá gần cận này.
+:::
+
+::: answer exr:rgd-wing-nut
+(a) \qty{126}{g mm^2} quanh $x$, \qty{1017}{g mm^2} quanh trục ren và \qty{1053}{g mm^2} quanh trục thứ ba. (b) $\lambda = \qty{6.20}{s^-1}$, và cứ \qty{1.92}{s} lật một lần. (c) 3,84 vòng, với mọi tốc độ quay.
+:::
+
+::: solution exr:rgd-wing-nut
+(a) Lấy $z$ dọc trục ren và $y$ vuông góc với cả hai. Một phần của tai ở khoảng cách $r$ tính từ trục ren đóng góp $\mathrm{d}m\,r^2$ quanh $z$. Phân bố đều từ $r_1$ đến $r_2$, một tai cho $m(r_1^2 + r_1r_2 + r_2^2)/3 = 2{,}5 \times 556/3 = \qty{463}{g mm^2}$. Ống cho $\tfrac12m(a^2 + b^2) = \qty{90}{g mm^2}$. Vậy $I_z = 90 + 2\times463 = \qty{1017}{g mm^2}$.
+
+Quanh $x$, hai tai chỉ đóng góp qua chiều cao của chúng, $2\times2{,}5\times12^2/12 = \qty{60}{g mm^2}$. Ống cho $m\bigl((a^2 + b^2)/4 + h^2/12\bigr) = \qty{66}{g mm^2}$, nên $I_x = \qty{126}{g mm^2}$. Quanh $y$, hai tai đóng góp qua cả chiều dài lẫn chiều cao, $2\times(463 + 30) = \qty{987}{g mm^2}$, nên $I_y = \qty{1053}{g mm^2}$. Thứ tự là $I_x < I_z < I_y$, và trục ren là trục giữa.
+
+(b) Với $\Omega = 4\pi\,\unit{rad/s}$, @eq:rgd-growth cho
+$$ \lambda = \qty{12.57}{rad/s}\times\sqrt{\frac{(1017 - 126)(1053 - 1017)}{126\times1053}} = \qty{6.20}{s^-1} . $$
+Hằng số của @eq:rgd-flip-time là $k' = 0{,}01\sqrt{1053\times927/(1017\times890)} = 0{,}0104$, nên $T = (2/\lambda)\ln(4/k') = \qty{1.92}{s}$.
+
+(c) $\Omega T/2\pi = 3{,}84$ vòng. Cả $\lambda$ lẫn $1/T$ đều tăng tỉ lệ với $\Omega$, nên số vòng chỉ phụ thuộc vào hình dạng và dao động lắc ban đầu. Một chiếc ốc quay ra nhanh hơn sẽ lật sớm hơn, nhưng sau cùng một số vòng.
+:::
+
+::: answer exr:rgd-spiral-pass
+(a) $\Omega_\mathrm{b} = \qty{-20}{rad/s}$ và $\Omega_\mathrm{s} = \qty{30.1}{rad/s}$. (b) $\theta_\omega = 2{,}40^\circ$. Nón vật có nửa góc ở đỉnh $2{,}40^\circ$, còn nón không gian $1{,}60^\circ$. (c) Sự quay quanh trục.
+:::
+
+::: solution exr:rgd-spiral-pass
+(a) @eq:rgd-body-wobble cho $\Omega_\mathrm{b} = (0{,}60 - 1)\times\qty{50}{rad/s} = \qty{-20}{rad/s}$. Dấu trừ nghĩa là trong quả bóng, dao động lắc chạy ngược chiều quay. Phần của $\mathbf{L}$ dọc trục là $L\cos\theta = I_3\omega_3$, nên @eq:rgd-space-wobble cho
+$$ \Omega_\mathrm{s} = \frac{L}{I} = \frac{0.60\,\omega_3}{\cos 4.0^\circ} = \qty{30.1}{rad/s} . $$
+
+(b) $\tan\theta_\omega = 0{,}60\tan 4{,}0^\circ$ cho $\theta_\omega = 2{,}40^\circ$. Nón vật quanh $\mathbf{e}_3$ có nửa góc ở đỉnh này. Với một vật dài, $\boldsymbol\omega$ nằm giữa $\mathbf{e}_3$ và $\mathbf{L}$, nên nón không gian có nửa góc ở đỉnh $4{,}0^\circ - 2{,}40^\circ = 1{,}60^\circ$.
+
+(c) Quả bóng quay \qty{50}{rad/s} quanh trục của nó, còn mũi bóng quay quanh $\mathbf{L}$ với \qty{30.1}{rad/s}. Vậy mũi bóng lắc 0,60 vòng sau mỗi vòng quay của quả bóng. Người xem thấy một dao động lắc chậm trên một sự quay nhanh.
+:::
+
+::: answer exr:rgd-earth-beat
+(a) 2334 ngày, tức 6,39 năm. (b) Từ gần bằng không đến \qty{6.3}{m}. (c) Từ 2,0 đến \qty{4.1}{m}.
+:::
+
+::: solution exr:rgd-earth-beat
+(a) Hai vòng trở lại cùng pha khi một vòng đi nhiều hơn vòng kia đúng một vòng:
+$$ \frac{1}{1/365.25 - 1/433}\ \text{days} = 2334\ \text{days} = 6.39\ \text{years} . $$
+
+(b) Khi cùng pha, các bán kính cộng lại, thành 204,8 mas. Khi ngược pha, chúng gần như triệt tiêu, còn 0,2 mas. Trên mặt đất $1''$ ứng với \qty{30.9}{m}, nên 1 mas ứng với \qty{30.9}{mm}. Cực dao động giữa khoảng \qty{6}{mm} và \qty{6.3}{m} tính từ vị trí trung bình của nó.
+
+(c) Bây giờ các khoảng cách là $99{,}8 - 34{,}3 = 65{,}5$ mas và $99{,}8 + 34{,}3 = 134{,}1$ mas, tức 2,0 và \qty{4.1}{m}. Vòng hằng năm giờ lớn gấp ba vòng tự do, nên hai vòng không bao giờ triệt tiêu được.
+:::
+
+::: answer exr:rgd-lab-plan
+(a) Khoảng \qty{17}{rad/s}. (b) Vào khoảng \qty{0.43}{s}. (c) Khoảng \qty{0.35}{m}. Có.
+:::
+
+::: solution exr:rgd-lab-plan
+(a) Thang đo là $1000^\circ$ mỗi giây, tức \qty{17.5}{rad/s}. Lúc buông tay $\omega_x = \Omega$, và khi lật $\lvert\omega_y\rvert$ đạt $0{,}99\,\Omega$. Vậy $\Omega$ phải giữ dưới khoảng \qty{17}{rad/s}.
+
+(b) Ở \qty{10}{rad/s}, đường cong năm phần trăm trong @fig:rgd-window cho \qty{0.74}{s}. Ở \qty{17}{rad/s}, thời gian là $\qty{0.74}{s}\times10/17 = \qty{0.43}{s}$.
+
+(c) Chuyến bay phải kéo dài \qty{0.53}{s}. Một chiếc điện thoại bay lên độ cao $h$ thì bay trong $2\sqrt{2h/g}$, nên $h = gt^2/8 = \qty{0.35}{m}$. Con số ấy dưới mức \qty{50}{cm} của quy tắc an toàn, nên bài thực hành vẫn an toàn. Dao động lắc lớn hơn lúc buông tay sẽ làm lần lật đến sớm hơn.
 :::

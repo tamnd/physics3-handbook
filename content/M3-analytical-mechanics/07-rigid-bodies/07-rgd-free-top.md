@@ -37,9 +37,9 @@ The free symmetric top. The axis $\mathbf{e}_3$ goes round the fixed $\mathbf{L}
 
 *Solution.* @eq:rgd-body-wobble gives $\Omega_\mathrm{b} = \qty{12}{rad/s}$. The part of $\mathbf{L}$ along the axis is $L\cos\theta = I_3\omega_3$, so $L = 2I\omega_3/\cos\theta$, and @eq:rgd-space-wobble gives
 $$ \Omega_\mathrm{s} = \frac{2\omega_3}{\cos 5.0^\circ} = \qty{24.09}{rad/s} . $$
-Seen from the room, the rim of the plate goes up and down about twice for each turn of the plate.
+Seen from the room, the tilt of the plate goes round about twice for each turn of the plate.
 
-*Check.* The two rates are not independent. In the room the plate turns about $\mathbf{e}_3$ at $\omega_3 - \Omega_\mathrm{b}$ relative to the turning plane of the three vectors, and that plane turns at $\Omega_\mathrm{s}$. Here $\omega_3 - \Omega_\mathrm{b} = 0$ for $I_3 = 2I$. So a mark on the rim keeps its place in the turning plane, and the wobble you see is $\Omega_\mathrm{s}$ itself.
+*Check.* The two rates are not independent. Relative to the turning plane of the three vectors, the plate turns about $\mathbf{e}_3$ at $\omega_3 - \Omega_\mathrm{s}\cos\theta = -\Omega_\mathrm{b}$, here \qty{-12}{rad/s}. That plane turns at $\Omega_\mathrm{s}$ about $\mathbf{L}$, which adds $\Omega_\mathrm{s}\cos\theta = \qty{24}{rad/s}$ about the axis. So a mark on the rim goes round at $24 - 12 = \qty{12}{rad/s}$, which is $\omega_3$, as it must be. The tilt goes round twice as fast as the mark.
 :::
 
 ## The free wobble of the Earth

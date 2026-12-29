@@ -16,7 +16,7 @@ Three limits decide what you can see. The first is the flight. A phone that rise
 
 The cure is to spin faster. By @eq:rgd-flip-time the time to a flip scales as $1/\Omega$. At \qty{25}{rad/s}, four turns a second, $\lambda = \qty{19.4}{s^-1}$. With a wobble of five percent about each of the other axes, the first flip comes \qty{0.29}{s} after the release. The next one would come \qty{0.48}{s} later.
 
-The third limit is the sensor. Many phone gyroscopes read up to $2000^\circ$ a second, \qty{34.9}{rad/s}, and clip anything faster to a flat top. During a flip almost the whole spin passes to axis 1, so $\lvert\omega_y\rvert$ comes close to $\Omega$, here to $0.99\,\Omega$. So keep $\Omega$ below about \qty{30}{rad/s}. The window of the lab is a spin of 20 to \qty{30}{rad/s} with a rise of about half a metre (@fig:rgd-window). That gives one flip in each flight, and sometimes a second.
+The third limit is the sensor. Many phone gyroscopes read up to $2000^\circ$ a second, \qty{34.9}{rad/s}, and clip anything faster to a flat top. During a flip the spin swings from axis 2 into the plane of axes 1 and 3, with $0.99\,\Omega$ about axis 1 and $0.79\,\Omega$ about axis 3. So $\lvert\omega_y\rvert$ comes close to $\Omega$. So keep $\Omega$ below about \qty{30}{rad/s}. The window of the lab is a spin of 20 to \qty{30}{rad/s} with a rise of about half a metre (@fig:rgd-window). That gives one flip in each flight, and sometimes a second.
 
 ::: figure fig:rgd-window {fig=m3-07-window width=0.8}
 What a tossed phone can show. The curves give the time from the release to the first flip against the rate $\Omega$ about axis 2, for wobbles of 2, 5 and 10 percent about axes 1 and 3. The flat lines are the flights of a phone that rises 0.3, 0.5 and \qty{0.8}{m}. Above \qty{34.9}{rad/s} a gyroscope with a range of $2000^\circ$ a second clips the record.
@@ -58,7 +58,7 @@ Toss only over a bed or thick cushions, from low down, and no higher than about 
 ## What to expect
 
 ::: figure fig:rgd-record {fig=m3-07-record width=1}
-A toss of the phone at \qty{25}{rad/s} with five percent of wobble, computed as phyphox would record it, sampled every \qty{10}{ms} over a flight of \qty{0.64}{s}. (a) The three parts in the axes of the phone. The spin $\omega_x$ falls through zero at \qty{0.29}{s}, while $\omega_y$ swings to nearly $\Omega$. The grey bands lie beyond $2000^\circ$ a second. (b) The two sums of @eq:rgd-lab-parts. Their logarithms fall on lines of slope $\pm\lambda$ until the flip, and their product stays the same.
+A toss of the phone at \qty{25}{rad/s} with five percent of wobble, computed as phyphox would record it, sampled every \qty{10}{ms} over a flight of \qty{0.64}{s}. (a) The three parts in the axes of the phone. The spin $\omega_x$ falls through zero at \qty{0.29}{s}, while $\omega_y$ swings to nearly $-\Omega$ and back. The grey bands lie beyond $2000^\circ$ a second. (b) The two sums of @eq:rgd-lab-parts. Their logarithms fall on lines of slope $\pm\lambda$ until the flip, and their product stays the same.
 :::
 
 Your record should look like @fig:rgd-record (a). If the toss was steady, the plateau of $\omega_x$ is followed by a fast swing through zero, and a burst of $\omega_y$ and $\omega_z$. The landing ends the record a few tenths of a second later. In panel (b) the two lines part from the start, with slopes of $\pm\qty{19.4}{s^-1}$ at this rate. The fit of step 6 should give $\lambda$ to within a few percent. A larger error usually comes from the moments.
@@ -68,7 +68,7 @@ The moments are the weak point. A real phone is not a uniform box. Its battery, 
 In step 7 the points should lie close to a straight line through zero. The start wobble differs from toss to toss, but @eq:rgd-flip-time depends on it only through a logarithm. In step 8 the small parts swing, and none of them grows. At \qty{25}{rad/s} the period is \qty{0.32}{s} about $y$ and \qty{0.26}{s} about $z$, so a flight shows two or three swings.
 
 ::: check chk:rgd-lab
-1. Why must the phone spin at more than \qty{20}{rad/s} in this lab, when the opening toss was at \qty{10}{rad/s}?
+1. Why does this lab ask for a spin of \qty{20}{rad/s} or more, when the opening toss was at \qty{10}{rad/s}?
 2. Your record shows $\omega_y$ flat at \qty{34.9}{rad/s} for \qty{40}{ms} during the flip. What happened, and what do you change?
 3. In a record both $2K$ and $L^2$ wander by five percent during the flight. Name two possible causes.
 :::
