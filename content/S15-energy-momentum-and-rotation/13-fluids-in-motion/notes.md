@@ -10,7 +10,7 @@ Archimedes wrote that a heavy solid weighs less in a fluid by the weight of the 
 
 A Pitot tube measures the speed of the air past an aircraft [@urone2022, Section 12.2]. Its centre tube points into the flow, while small holes in its side face across it. Bernoulli's equation turns the difference of the two pressures into the speed. Above the speed of sound, the conditions of the equation no longer hold [@nasa2025pitot].
 
-A phone camera turns the lab of @sec:flu-bottle-lab into a measurement. A video from above gives the landing point of each jet in the frame where the level passes the mark. The same reading frame by frame works for many motions that are too fast for the eye.
+A phone camera turns the lab of @sec:flu-bottle-lab into a measurement. A video from the side gives the landing point of each jet in the frame where the level passes the mark. The same reading frame by frame works for many motions that are too fast for the eye.
 
 ## What learners think
 

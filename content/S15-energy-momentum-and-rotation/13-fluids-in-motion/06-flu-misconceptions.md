@@ -13,7 +13,7 @@ A stone sinks and a leaf floats, so the weight seems to decide. In fact the dens
 :::
 
 ::: misconception mis:flu-equal-times (A wing lifts because the air over the top must meet the air below at the back edge)
-The top of a wing is curved and longer, so the air over it seems to need more speed to arrive in time. In fact nothing makes the two streams meet. Smoke in a wind tunnel shows that the air over the top reaches the back edge first [@babinsky2003, p. 498]. The wing lifts because it turns the air down, as @sec:flu-bernoulli explains. Quick test: a thin curved sail has two faces, each \qty{2.0}{m} long. Find the extra speed over the outer face that equal times would give, and the lift. Yet a sail does lift [@babinsky2003, p. 498].
+The top of a wing is curved and longer, so the air over it seems to need more speed to arrive in time. In fact nothing makes the two streams meet. Smoke in a wind tunnel shows that the air over the top reaches the back edge first [@babinsky2003, p. 498]. The wing lifts because it turns the air down, as @sec:flu-bernoulli explains. Quick test: a thin curved sail has two faces, each \qty{2.0}{m} long. Find the extra speed over the outer face that the story of equal times would give, and so the lift that it predicts. Yet a sail does lift, as every sailing boat shows.
 :::
 
 ::: misconception mis:flu-shape (The pressure under water depends on the shape of the vessel)
