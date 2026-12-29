@@ -223,7 +223,7 @@ Tỉ số $\beta_\mathrm{f} = v_3/v_\mathrm{out}$ là nghịch đảo của nó,
 
 (b) Khoảng hở hẹp nhất quanh điểm giữa, $\qty{2.5}{V}$ và $\qty{2.1}{V}$, cho $T = 0{,}357RC$ và $\qty{28.0}{kHz}$. Khoảng hở rộng nhất, $\qty{3.13}{V}$ và $\qty{1.03}{V}$, cho $T = 2{,}04RC$ và $\qty{4.90}{kHz}$.
 
-(c) Một biến trở tinh chỉnh có thể chỉnh tay từng vi mạch về $\qty{12}{kHz}$, nhưng nó phải chỉnh được trong khoảng gần sáu lần, và giá trị đã chỉnh chỉ đúng cho vi mạch đó. Mạch 555 lấy các ngưỡng từ một bộ chia gồm ba điện trở bằng nhau. Vì thế cùng các giá trị $R_\mathrm{A}$, $R_\mathrm{B}$ và $C$ cho cùng một tần số ở mọi vi mạch, trong phạm vi dung sai của linh kiện.
+(c) Một biến trở tinh chỉnh có thể chỉnh tay từng vi mạch về $\qty{12}{kHz}$, nhưng nó phải chỉnh được trong khoảng gần sáu lần, và giá trị đã chỉnh chỉ đúng cho vi mạch đó. Mạch 555 lấy các ngưỡng từ một cầu chia gồm ba điện trở bằng nhau. Vì thế cùng các giá trị $R_\mathrm{A}$, $R_\mathrm{B}$ và $C$ cho cùng một tần số ở mọi vi mạch, trong phạm vi dung sai của linh kiện.
 :::
 
 ::: answer exr:fbk-555-blink

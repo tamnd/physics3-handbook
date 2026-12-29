@@ -15,7 +15,7 @@ inputs:
   - key: gap
     label:
       en: "Gap between the thresholds, <var>V</var><sub>T+</sub> − <var>V</var><sub>T−</sub> (V)"
-      vi: "Khoảng cách giữa hai ngưỡng, <var>V</var><sub>T+</sub> − <var>V</var><sub>T−</sub> (V)"
+      vi: "Khoảng hở giữa hai ngưỡng, <var>V</var><sub>T+</sub> − <var>V</var><sub>T−</sub> (V)"
     min: 0
     max: 0.6
     step: 0.025
@@ -34,10 +34,10 @@ readout:
 say:
   clean:
     en: "The comparator changes {n0} times while the ramp passes its threshold. The Schmitt trigger changes once: the noise cannot span the gap."
-    vi: "Bộ so sánh đổi trạng thái {n0} lần khi đường dốc đi qua ngưỡng của nó. Trigơ Schmitt chỉ đổi một lần: nhiễu không vượt nổi khoảng cách giữa hai ngưỡng."
+    vi: "Bộ so sánh đổi trạng thái {n0} lần khi đường dốc đi qua ngưỡng của nó. Trigơ Schmitt chỉ đổi một lần: nhiễu không vượt nổi khoảng hở giữa hai ngưỡng."
   chatter:
     en: "The Schmitt trigger still changes {n1} times: the noise spans the gap between its thresholds. Widen the gap."
-    vi: "Trigơ Schmitt vẫn đổi trạng thái {n1} lần: nhiễu vượt qua khoảng cách giữa hai ngưỡng. Hãy nới rộng khoảng cách đó."
+    vi: "Trigơ Schmitt vẫn đổi trạng thái {n1} lần: nhiễu vượt qua khoảng hở giữa hai ngưỡng. Hãy nới rộng khoảng hở đó."
   calm:
     en: "With so little noise, even the comparator changes once."
     vi: "Khi nhiễu nhỏ như vậy, ngay cả bộ so sánh cũng chỉ đổi một lần."

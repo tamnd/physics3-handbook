@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một mạch dao động 555"
 source: content/E2-electronics/06-feedback-and-stability/06-fbk-555-lab.md
-source_hash: "74faf086"
+source_hash: "a0fff51a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 1. *Nguồn.* Một cục pin mới đo được khoảng $\qty{9.4}{V}$ khi không tải. NE555 chạy từ $\qty{4.5}{V}$ tới $\qty{16}{V}$, nên pin hợp với nó từ lúc mới tới lúc gần hết. Vi mạch lấy $\qty{3}{mA}$ ở $\qty{5}{V}$ và $\qty{10}{mA}$ ở $\qty{15}{V}$ khi đầu ra thấp, vậy khoảng $\qty{6}{mA}$ ở $\qty{9}{V}$. Khi khóa dẫn, $R_\mathrm{A}$ thêm $\qty{9}{mA}$, trong 47 % mỗi chu kì. Trung bình là khoảng $\qty{11}{mA}$. Ở $\qty{10}{mA}$, cục pin của Chương 1 cho khoảng $\qty{600}{mA h}$, nên nó đủ cho chừng năm mươi giờ thực hành.
 2. *Dự đoán.* Với các giá trị ghi trên linh kiện, @eq:fbk-555 cho $\qty{9863}{Hz}$, $\qty{986.3}{Hz}$ và $\qty{98.63}{Hz}$. Các thời gian là $t_\mathrm{H} = \qty{54.1}{\mu s}$, $\qty{541}{\mu s}$ và $\qty{5.41}{ms}$, còn $t_\mathrm{L} = \qty{47.1}{\mu s}$, $\qty{471}{\mu s}$ và $\qty{4.71}{ms}$. Cả ba tần số đều nằm trong dải nghe của card âm thanh và trong thang của đồng hồ.
-3. *Dung sai.* Các tụ màng chính xác tới 5 %, nên tần số của chúng phải rơi trong khoảng 5 % quanh dự đoán. Tụ hóa chỉ chính xác tới $\pm 20$ % [@nichicon2023uvr]. Tần số của nó có thể nằm bất cứ đâu từ $\qty{82}{Hz}$ tới $\qty{123}{Hz}$, và lệch 10 % không phải là lỗi. Dòng rò của nó nhiều nhất là $0{,}01CV$, tức $\qty{0.16}{\mu A}$ ở $\qty{16}{V}$ với $\qty{1}{\mu F}$, và còn nhỏ hơn ở mức $\qty{6}{V}$ mà nó chịu ở đây. Dòng nạp ít nhất là $\qty{0.38}{mA}$, nên dòng rò lấy chưa tới 0,05 % của dòng nạp.
+3. *Dung sai.* Các tụ màng chính xác tới 5 %, nên tần số của chúng phải rơi trong khoảng 5 % quanh dự đoán. Tụ hóa chỉ chính xác tới $\pm 20$ % [@nichicon2023uvr]. Tần số của nó có thể nằm bất cứ đâu từ $\qty{82}{Hz}$ tới $\qty{123}{Hz}$, và lệch 10 % không phải là lỗi. Sau hai phút, dòng rò của nó nhiều nhất là $0{,}01CV$, tức $\qty{0.16}{\mu A}$ ở $\qty{16}{V}$ với $\qty{1}{\mu F}$, và còn nhỏ hơn ở mức $\qty{6}{V}$ mà nó chịu ở đây. Dòng nạp ít nhất là $\qty{0.38}{mA}$, nên dòng rò lấy chưa tới 0,05 % của dòng nạp.
 4. *Cực tính.* Tụ điện nằm giữa chân 2, chân 6 và đất, và hiệu điện thế trên nó luôn ở giữa $\qty{3}{V}$ và $\qty{6}{V}$. Vậy tụ hóa được cắm với chân dương vào chân 2 và chân 6, còn chân âm, có vạch đánh dấu, xuống đất. Mức chịu $\qty{16}{V}$ của nó cao hơn hẳn hiệu điện thế của pin.
 5. *Đồng hồ đo linh kiện.* Đồng hồ đo điện trở với sai số 0,9 % cộng hai đơn vị đếm, nên $R_\mathrm{A}$ và $R_\mathrm{B}$ được biết tới khoảng 1 %. Thang $\qty{1000}{nF}$ của nó đo điện dung với sai số 1,9 % cộng hai đơn vị đếm $\qty{1}{nF}$ [@fluke2020]. Khi đó tụ $\qty{100}{nF}$ được biết tới khoảng $\pm\qty{4}{nF}$, còn tụ $\qty{1}{\mu F}$, ở thang $\qty{10}{\mu F}$, được biết tới khoảng $\pm\qty{0.04}{\mu F}$. Tụ $\qty{10}{nF}$ chỉ được biết tới $\pm\qty{2.2}{nF}$, kém hơn cả giá trị ghi trên nó. Đồng hồ đo từng linh kiện khi đã tháo ra khỏi mạch, không bao giờ đo ngay trong mạch.
 6. *Đồng hồ đo tần số.* Ở thang héc, đồng hồ đếm các chu kì của tín hiệu ở đầu vào đo vôn. Nó đo với sai số 0,1 % cộng hai đơn vị đếm, từ $\qty{5}{Hz}$ tới $\qty{50}{kHz}$, nên kiểm tra được cả ba tần số. Đầu vào vài megaôm của nó hầu như không làm tải đầu ra.
@@ -29,7 +29,7 @@ reviewed_by: ""
 
 1. Đo riêng cục pin bằng đồng hồ ở thang vôn một chiều. Đo $R_\mathrm{A}$, $R_\mathrm{B}$ và ba tụ điện trước khi cắm chúng lên bảng. Trước hết hãy cho mỗi tụ điện phóng hết bằng cách chạm hai chân của nó vào nhau.
 2. Lắp mạch của @fig:fbk-lab-setup khi chưa nối pin. Để ý khấc của NE555: nhìn từ trên xuống với khấc hướng lên, chân 1 nằm bên trái khấc. Cắm tụ gốm $\qty{100}{nF}$ từ chân 8 tới chân 1, càng sát vi mạch càng tốt. Cắm tụ $\qty{10}{nF}$ từ chân 5 xuống đất, và nối chân 4 với chân 8.
-3. Bắt đầu với tụ màng $\qty{100}{nF}$ từ chân 2 và chân 6 xuống đất. Lắp cầu chia từ chân 3, và kẹp dây cáp âm thanh ngang điện trở $\qty{1.0}{kΩ}$ của nó, đầu mũi giắc lên trên và vỏ giắc xuống đất.
+3. Bắt đầu với tụ màng $\qty{100}{nF}$ từ chân 2 và chân 6 xuống đất. Lắp cầu chia từ chân 3, và kẹp dây cáp âm thanh ngang điện trở $\qty{1.0}{kΩ}$ của nó, đầu mũi giắc vào đầu trên của điện trở và vỏ giắc xuống đất.
 4. Rút sạc của máy tính xách tay khỏi ổ điện, hoặc dùng một bộ chuyển đổi âm thanh USB. Rồi nối pin, và đo lại hiệu điện thế của nó, lần này khi có tải.
 
 ::: figure fig:fbk-lab-setup {fig=e2-06-lab-setup width=1}
@@ -39,7 +39,7 @@ Mạch của @lab:fbk-555. NE555 chạy bằng pin $\qty{9}{V}$, với tụ $\qt
 *Cách làm.*
 
 1. Trong chương trình dao động kí, ghi đầu vào âm thanh trong $\qty{2}{s}$ và lưu bản ghi thành một tệp mẫu.
-2. Cùng lúc đó, đặt đồng hồ ở thang héc và chạm hai que đo vào chân 3 và đất. Ghi lại số đọc.
+2. Ngay sau khi ghi xong, đặt đồng hồ ở thang héc và chạm hai que đo vào chân 3 và đất. Ghi lại số đọc.
 3. Tháo pin. Đổi tụ điện sang $\qty{10}{nF}$, nối lại pin, và làm lại bước 1 và 2. Làm như vậy với tụ hóa $\qty{1}{\mu F}$, vạch của nó xuống đất.
 4. Cuối cùng đo pin có tải thêm một lần nữa.
 
