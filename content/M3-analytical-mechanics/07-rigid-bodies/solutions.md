@@ -38,6 +38,31 @@ title: Solutions
 4. The distance is $2K/L$, and a free body keeps both $K$ and $L$.
 :::
 
+::: answer chk:rgd-euler-equations
+1. $I_1\dot\omega_1 = (I_2 - I_3)\,\omega_2\omega_3 = 0$, so $\omega_1$ stays the same.
+2. $I_3\dot\omega_3 = (I_1 - I_2)\,\omega_1\omega_2 = (1 - 2)\times3\times4 = -12$ in these units, so $\dot\omega_3 = \qty{-3}{rad/s^2}$.
+3. $K$, since $\mathrm{d}K/\mathrm{d}t = \boldsymbol\omega\cdot\boldsymbol\tau = 0$. The size of $\mathbf{L}$ stays the same only if $\boldsymbol\tau$ is also at right angles to $\mathbf{L}$.
+:::
+
+::: answer chk:rgd-intermediate-axis
+1. In units of $M/12$ times \unit{m^2}, the book has $I_1 = 0.0298$, $I_2 = 0.0585$ and $I_3 = 0.0865$. Then $\lambda = \qty{5.0}{rad/s}\times\sqrt{(0.0287)(0.0280)/\bigl((0.0298)(0.0865)\bigr)} = \qty{2.79}{s^-1}$. The wobble grows tenfold in $\ln 10/\lambda = \qty{0.825}{s}$.
+2. The one about axis 3, at \qty{9.85}{rad/s} against \qty{7.85}{rad/s} for $\Omega = \qty{10}{rad/s}$.
+3. Euler's equations keep their form if every $\omega_i$ is doubled and the time is halved. So the flips come every $\qty{1.61}{s}/2 = \qty{0.80}{s}$.
+4. With $\lambda = \qty{7.77}{s^-1}$, each tenfold drop adds $2\ln 10/\lambda = \qty{0.59}{s}$ to the time between flips, so a hundredfold drop adds \qty{1.18}{s}. The first flip needs only one growth from the start, so it comes $\ln 100/\lambda = \qty{0.59}{s}$ later.
+:::
+
+::: answer chk:rgd-free-top
+1. $\Omega_\mathrm{b} = -\omega_3$. Seen from the rod, the part of $\boldsymbol\omega$ across it turns back as fast as the rod spins, so in the room it stays put. A spin about its own line gives a thin rod no angular momentum, and the rod simply turns end over end about $\mathbf{L}$.
+2. A coin is a thin disc, so $I_3 = 2I$ and $\Omega_\mathrm{s} = 2\omega_3/\cos\theta = 2\times\qty{30}{rad/s}/\cos 10^\circ = \qty{60.9}{rad/s}$.
+3. They looked for a period of ten months, and the true one is fourteen. The wobble is only a few tenths of a second of arc, mixed with a yearly circle of the same size. A search tuned to the wrong period finds nothing.
+:::
+
+::: answer chk:rgd-lab
+1. At \qty{10}{rad/s} the first flip comes after \qty{0.94}{s}, and a rise of half a metre gives a flight of only \qty{0.64}{s}. The time to the flip scales as $1/\Omega$, so it fits into the flight only above about \qty{20}{rad/s}.
+2. The gyroscope clipped. During the flip $\lvert\omega_y\rvert$ comes close to $\Omega$, so the spin was faster than about \qty{35}{rad/s}. Toss more slowly, below \qty{30}{rad/s}.
+3. Wrong moments, since a real phone is not a uniform box. Errors of the gyroscope in its scale or its zero. Samples from the throw or the landing inside the chosen flight. The drag of the air.
+:::
+
 ## Exercises
 
 ::: answer exr:rgd-two-turns
@@ -162,4 +187,104 @@ The same argument as in (a), with axes 1 and 3 swapped, shows that $L_3$ cannot 
 (c) The energy falls from $\tfrac12I_\parallel\omega^2 = \qty{121}{J}$ to $L^2/2I_\perp = \qty{1.0}{J}$. The share kept is $I_\parallel/I_\perp = 0.0084$, so 99.2 percent is lost.
 
 (d) No. For a truly rigid body a spin about the axis of least moment only wobbles, since $\mathbf{L}$ stays on a small loop. But a body that can lose energy slides from loop to loop toward the axis of the greatest moment. Only the spin about that axis is safe, which is why spinning craft are built flat, like a wheel.
+:::
+
+::: answer exr:rgd-euler-conserved
+(a) The sum is $\mathrm{d}K/\mathrm{d}t = 0$. (b) The sum is $\mathrm{d}(\tfrac12L^2)/\mathrm{d}t = 0$. (c) All three right sides vanish, so $\dot\omega_i = 0$.
+:::
+
+::: solution exr:rgd-euler-conserved
+(a) With $\boldsymbol\tau = \mathbf{0}$, the sum of $\omega_iI_i\dot\omega_i$ is
+$$ \frac{\mathrm{d}K}{\mathrm{d}t} = \omega_1\omega_2\omega_3\bigl[(I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2)\bigr] = 0 . $$
+
+(b) The sum of $I_i\omega_i\,I_i\dot\omega_i$ is $\mathrm{d}(\tfrac12L^2)/\mathrm{d}t$, since $L^2 = \sum I_i^2\omega_i^2$. It is
+$$ \omega_1\omega_2\omega_3\bigl[I_1(I_2 - I_3) + I_2(I_3 - I_1) + I_3(I_1 - I_2)\bigr] = 0 . $$
+These are the two rules of @eq:rgd-conserved with no torque.
+
+(c) For a cube every difference $I_j - I_k$ is zero, so @eq:rgd-euler gives $\dot\omega_1 = \dot\omega_2 = \dot\omega_3 = 0$ in body axes. In the room $\mathbf{L} = I\boldsymbol\omega$ stays the same, so $\boldsymbol\omega = \mathbf{L}/I$ stays the same there too. A free cube turns steadily about any axis.
+:::
+
+::: answer exr:rgd-wobble-ellipse
+(c) $\lvert\eta_2\rvert$ up to \qty{0.161}{rad/s} and $\lvert\eta_3\rvert$ up to \qty{0.127}{rad/s}, with the ratio 0.789.
+:::
+
+::: solution exr:rgd-wobble-ellipse
+(a) Put $\boldsymbol\omega = (\Omega, \eta_2, \eta_3)$ into @eq:rgd-euler with no torque and keep the terms of first order:
+$$ I_2\dot\eta_2 = (I_3 - I_1)\,\Omega\,\eta_3 , \qquad I_3\dot\eta_3 = (I_1 - I_2)\,\Omega\,\eta_2 . $$
+The first equation gives $I_1\dot\Omega = (I_2 - I_3)\eta_2\eta_3$, of second order, so $\Omega$ stays the same. Take the time derivative of the first equation and use the second. This gives $\ddot\eta_2 = -\Omega^2(I_1 - I_2)(I_1 - I_3)\,\eta_2/(I_2I_3)$, which is @eq:rgd-wobble with $k = 1$. The same holds for $\eta_3$.
+
+(b) Let $\eta_2 = A\cos\nu t$. The first equation gives $\eta_3 = I_2\dot\eta_2/\bigl((I_3 - I_1)\Omega\bigr) = -B\sin\nu t$, with
+$$ \frac{B}{A} = \frac{I_2\,\nu}{(I_3 - I_1)\,\Omega} = \sqrt{\frac{I_2(I_2 - I_1)}{I_3(I_3 - I_1)}} . $$
+So $(\eta_2/A)^2 + (\eta_3/B)^2 = 1$, an ellipse with the half axes $A$ and $B$.
+
+(c) For the phone $B/A = 0.789$. At the start $(\eta_2/A)^2 + (\eta_3/B)^2 = 1$ gives $A^2 = 0.10^2 + (0.10/0.789)^2$, so $A = \qty{0.161}{rad/s}$ and $B = \qty{0.127}{rad/s}$. In @fig:rgd-wobbles (a), $\omega_2$ swings to about $\pm0.16$ and $\omega_3$ to about $\pm0.13$.
+:::
+
+::: answer exr:rgd-flat-body
+(b) $\lambda = \qty{11.4}{s^-1}$, and a flip every \qty{1.04}{s}. (c) 2.07 turns.
+:::
+
+::: solution exr:rgd-flat-body
+(a) With $I_3 = I_1 + I_2$, $I_3 - I_2 = I_1$. @eq:rgd-growth becomes
+$$ \lambda^2 = \Omega^2\,\frac{(I_2 - I_1)\,I_1}{I_1(I_1 + I_2)} = \Omega^2\,\frac{I_2 - I_1}{I_2 + I_1} . $$
+
+(b) For the racket $\lambda/\Omega = \sqrt{0.0135/0.0165} = 0.905$, and $\Omega = 4\pi\,\unit{rad/s} = \qty{12.57}{rad/s}$. So $\lambda = \qty{11.4}{s^-1}$. The constant of @eq:rgd-flip-time is $k' = 0.01\sqrt{(0.0165)(0.0150)/\bigl((0.0150)(0.0135)\bigr)} = 0.0111$. Then $T = (2/\lambda)\ln(4/k') = \qty{1.04}{s}$. A run of Euler's equations gives the same \qty{1.04}{s}.
+
+(c) $\Omega T/2\pi = 2.07$ turns. For any flat body the constant of @eq:rgd-flip-time is $\sqrt{I_3(I_3 - I_1)/\bigl(I_2(I_2 - I_1)\bigr)} = \sqrt{(I_2 + I_1)/(I_2 - I_1)} = \Omega/\lambda$. Write $x = \lambda/\Omega$, which is at most 1. The number of turns is
+$$ \frac{\Omega T}{2\pi} = \frac{1}{\pi x}\ln\frac{4x}{\varepsilon} . $$
+Its derivative in $x$ has the sign of $1 - \ln(4x/\varepsilon)$, which is negative for $\varepsilon = 0.01$. So the least number comes at $x = 1$, where it is $\ln(400)/\pi = 1.91$. The racket, with $x = 0.905$, comes close to this bound.
+:::
+
+::: answer exr:rgd-wing-nut
+(a) \qty{126}{g mm^2} about $x$, \qty{1017}{g mm^2} about the thread and \qty{1053}{g mm^2} about the third axis. (b) $\lambda = \qty{6.20}{s^-1}$, and a flip every \qty{1.92}{s}. (c) 3.84 turns, at any rate.
+:::
+
+::: solution exr:rgd-wing-nut
+(a) Take $z$ along the thread and $y$ across both. A part of a wing at the distance $r$ from the thread adds $\mathrm{d}m\,r^2$ about $z$. Spread evenly from $r_1$ to $r_2$, a wing gives $m(r_1^2 + r_1r_2 + r_2^2)/3 = 2.5 \times 556/3 = \qty{463}{g mm^2}$. The tube gives $\tfrac12m(a^2 + b^2) = \qty{90}{g mm^2}$. So $I_z = 90 + 2\times463 = \qty{1017}{g mm^2}$.
+
+About $x$ the wings count only through their height, $2\times2.5\times12^2/12 = \qty{60}{g mm^2}$. The tube gives $m\bigl((a^2 + b^2)/4 + h^2/12\bigr) = \qty{66}{g mm^2}$, so $I_x = \qty{126}{g mm^2}$. About $y$ the wings count with both their length and their height, $2\times(463 + 30) = \qty{987}{g mm^2}$, so $I_y = \qty{1053}{g mm^2}$. The order is $I_x < I_z < I_y$, and the thread is the middle axis.
+
+(b) With $\Omega = 4\pi\,\unit{rad/s}$, @eq:rgd-growth gives
+$$ \lambda = \qty{12.57}{rad/s}\times\sqrt{\frac{(1017 - 126)(1053 - 1017)}{126\times1053}} = \qty{6.20}{s^-1} . $$
+The constant of @eq:rgd-flip-time is $k' = 0.01\sqrt{1053\times927/(1017\times890)} = 0.0104$, so $T = (2/\lambda)\ln(4/k') = \qty{1.92}{s}$.
+
+(c) $\Omega T/2\pi = 3.84$ turns. Both $\lambda$ and $1/T$ grow in proportion to $\Omega$, so the number of turns depends only on the shape and on the start wobble. A nut that spins off faster flips sooner, but after the same number of turns.
+:::
+
+::: answer exr:rgd-spiral-pass
+(a) $\Omega_\mathrm{b} = \qty{-20}{rad/s}$ and $\Omega_\mathrm{s} = \qty{30.1}{rad/s}$. (b) $\theta_\omega = 2.40^\circ$. The body cone has the half angle $2.40^\circ$ and the space cone $1.60^\circ$. (c) The spin about the axis.
+:::
+
+::: solution exr:rgd-spiral-pass
+(a) @eq:rgd-body-wobble gives $\Omega_\mathrm{b} = (0.60 - 1)\times\qty{50}{rad/s} = \qty{-20}{rad/s}$. The minus sign means that in the ball the wobble runs against the spin. The part of $\mathbf{L}$ along the axis is $L\cos\theta = I_3\omega_3$, so @eq:rgd-space-wobble gives
+$$ \Omega_\mathrm{s} = \frac{L}{I} = \frac{0.60\,\omega_3}{\cos 4.0^\circ} = \qty{30.1}{rad/s} . $$
+
+(b) $\tan\theta_\omega = 0.60\tan 4.0^\circ$ gives $\theta_\omega = 2.40^\circ$. The body cone round $\mathbf{e}_3$ has this half angle. For a long body $\boldsymbol\omega$ lies between $\mathbf{e}_3$ and $\mathbf{L}$, so the space cone has the half angle $4.0^\circ - 2.40^\circ = 1.60^\circ$.
+
+(c) The ball spins at \qty{50}{rad/s} about its axis, and its nose goes round $\mathbf{L}$ at \qty{30.1}{rad/s}. So the nose makes 0.60 turns of wobble for each turn of the ball. A watcher sees a slow wobble on a fast spin.
+:::
+
+::: answer exr:rgd-earth-beat
+(a) 2334 days, or 6.39 years. (b) From almost zero to \qty{6.3}{m}. (c) From 2.0 to \qty{4.1}{m}.
+:::
+
+::: solution exr:rgd-earth-beat
+(a) The two circles come back into step when one has made one turn more than the other:
+$$ \frac{1}{1/365.25 - 1/433}\ \text{days} = 2334\ \text{days} = 6.39\ \text{years} . $$
+
+(b) In step the radii add, to \qty{204.8}{mas}. Out of step they almost cancel, to \qty{0.2}{mas}. On the ground $1''$ is \qty{30.9}{m}, so \qty{1}{mas} is \qty{30.9}{mm}. The pole swings between about \qty{6}{mm} and \qty{6.3}{m} from its mean place.
+
+(c) Now the distances are $99.8 - 34.3 = \qty{65.5}{mas}$ and $99.8 + 34.3 = \qty{134.1}{mas}$, or 2.0 and \qty{4.1}{m}. The yearly circle is now three times the free one, so the two can never cancel.
+:::
+
+::: answer exr:rgd-lab-plan
+(a) About \qty{17}{rad/s}. (b) At about \qty{0.43}{s}. (c) About \qty{0.35}{m}. Yes.
+:::
+
+::: solution exr:rgd-lab-plan
+(a) The range is $1000^\circ$ a second, or \qty{17.5}{rad/s}. At the release $\omega_x = \Omega$, and during the flip $\lvert\omega_y\rvert$ comes to $0.99\,\Omega$. So $\Omega$ must stay below about \qty{17}{rad/s}.
+
+(b) At \qty{10}{rad/s} the curve for five percent in @fig:rgd-window gives \qty{0.74}{s}. At \qty{17}{rad/s} the time is $\qty{0.74}{s}\times10/17 = \qty{0.43}{s}$.
+
+(c) The flight must last \qty{0.53}{s}. A phone that rises by $h$ flies for $2\sqrt{2h/g}$, so $h = gt^2/8 = \qty{0.35}{m}$. That is below the \qty{50}{cm} of the safety rules, so the lab stays safe. A larger wobble at the release would bring the flip earlier.
 :::
