@@ -6750,6 +6750,21 @@ entries:
     vi: hệ số giảm thang đo tiềm năng
     home: F6
     source: translation of the English term
+  - en: effective sample size
+    vi: cỡ mẫu hiệu dụng
+    home: F6
+    source: translation of the English term
+  - en: binning analysis
+    vi: phân tích chia khối
+    home: F6
+    source: translation of the English term
+    note: the error of a mean from the spread of the means of blocks of growing length
+  - en: bootstrap method
+    vi: phương pháp bootstrap
+    home: F6
+    source: translation of the English term
+    kept: true
+    note: the English word is kept, as in Vietnamese statistics texts
   - en: leapfrog
     vi: bước nhảy cóc
     home: F6

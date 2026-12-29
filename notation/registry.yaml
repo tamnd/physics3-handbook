@@ -501,6 +501,9 @@ symbols:
     meaning: the change of the exponent in 1/r^(2+epsilon)
     volume: E1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the error of the mean from blocks of $b$ steps'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the leapfrog step'
@@ -619,6 +622,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the window: the last lag summed into $\hat\tau$'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the variance within the chains'
@@ -763,6 +769,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'a statistic of the data'
       # M3 chapter 8, Tops and gyroscopes
       - scope: M3/08-tops-and-gyroscopes
         meaning: 'tilt'
@@ -2082,6 +2091,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the factor of Sokal''s window, $W \ge c\,\hat\tau(W)$'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the weight of $\omega_y$ in $g_\pm$'
@@ -6247,6 +6259,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the number of steps in a block'
       # Q2 chapter 11, Perturbation theory
       - scope: Q2/11-perturbation-theory
         meaning: 'the strength of the term with $x^4$'
@@ -7147,6 +7162,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the autocorrelation of points $k$ steps apart'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'the Rayleigh quotient, the estimate of an eigenvalue'
@@ -7940,6 +7958,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the correlation of neighbouring points of an AR(1) chain'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the momenta of Hamiltonian Monte Carlo'
@@ -8287,6 +8308,9 @@ symbols:
     meaning: the best angle of a throw
     volume: B1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the value of a statistic for a bootstrap sample'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the angle of a product to the motion of the parent, in the rest frame of the parent'
@@ -8993,6 +9017,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the number of bootstrap samples'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: '$n$ times the variance of the means of the chains'
@@ -11065,6 +11092,10 @@ symbols:
     macro: 'm_j'
     meaning: 'the number of its component along the field'
     volume: Q2
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the mean of block $j$'
   - latex: 'g_j'
     macro: 'g_j'
     meaning: 'the g-factor of a level'
@@ -12119,6 +12150,9 @@ symbols:
     meaning: 'the Laplace transform of $f(t)$'
     volume: F4
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: '$b$ times the variance of a block mean, for $\sigma = 1$'
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the fraction of the molecules that are faster than $uv_\mathrm{p}$'
@@ -15782,3 +15816,24 @@ symbols:
     macro: 'y_\mathrm{C}'
     meaning: '$1/(n_\mathrm{C}^2 - 1)$ for a glass'
     volume: E3
+  # F6 chapter 6, Monte Carlo errors
+  - latex: '\tau_\mathrm{int}'
+    macro: '\tau_\mathrm{int}'
+    meaning: 'the integrated autocorrelation time, in steps'
+    volume: F6
+  - latex: '\hat\rho(k)'
+    macro: '\hat\rho(k)'
+    meaning: 'the estimate of the autocorrelation at the lag $k$ from a chain'
+    volume: F6
+  - latex: '\hat\tau'
+    macro: '\hat\tau'
+    meaning: 'the estimate of the integrated autocorrelation time from a chain'
+    volume: F6
+  - latex: '\hat C(k)'
+    macro: '\hat C(k)'
+    meaning: 'the estimated covariance at the lag $k$'
+    volume: F6
+  - latex: 's_m'
+    macro: 's_m'
+    meaning: 'the standard deviation of the block means'
+    volume: F6
