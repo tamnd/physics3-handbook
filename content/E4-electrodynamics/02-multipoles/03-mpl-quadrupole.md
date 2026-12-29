@@ -10,7 +10,7 @@ The tensor $Q_{ij}$ of @eq:mpl-moments is real and symmetric. Under a turn of th
 $$ Q = \begin{pmatrix} Q_1 & 0 & 0 \\ 0 & Q_2 & 0 \\ 0 & 0 & Q_3 \end{pmatrix} , \qquad Q_1 + Q_2 + Q_3 = 0 . $$ {#eq:mpl-principal}
 The five numbers of $Q_{ij}$ are now three angles that place the axes and two principal values. A body with an axis of symmetry along $z$ has $Q_1 = Q_2 = -Q_3/2$, so one number, $Q_{zz}$, says all. If $Q_{zz} > 0$, the charge is stretched along the axis or the positive charge sits at its ends. If $Q_{zz} < 0$, the charge is squashed toward the plane $z = 0$ or the negative charge sits at the ends.
 
-The likeness to the inertia tensor is closer than a shared method. For a set of masses, $\sum m(3x_ix_j - r^2\delta_{ij}) = I_{kk}\delta_{ij} - 3I_{ij}$, as the definitions show in one line. So the mass quadrupole of a body has the axes of its inertia tensor. The flattening of the Earth, which gives the coefficient $J_2$ of F4 (@eq:lgd-j2), is a difference of two principal moments of inertia, and @sec:mpl-interaction meets it again as the source of a torque.
+The likeness to the inertia tensor is closer than a shared method. For a set of masses, $\sum m(3x_ix_j - r^2\delta_{ij}) = I_{kk}\delta_{ij} - 3I_{ij}$, as the definitions show in one line. So the mass quadrupole of a body has the axes of its inertia tensor. The flattening of the Earth, which gives the coefficient $J_2$ of F4 (@eq:lgd-j2), is a difference of two principal moments of inertia.
 
 @fig:mpl-quads shows two simple quadrupoles. The linear one has $q$ at $z = \pm d$ and $-2q$ at the origin, so $Q_{zz} = 2(qd^2 + qd^2) = 4qd^2$ and $Q_{xx} = Q_{yy} = -2qd^2$. The square one has $q$ at $(\pm a, 0, 0)$ and $-q$ at $(0, \pm a, 0)$. Then $Q_{xx} = 2q(3a^2 - a^2) - 2q(-a^2) = 6qa^2$, $Q_{yy} = -6qa^2$ and $Q_{zz} = 0$. It has no axis of symmetry, and its principal values are $6qa^2$, $-6qa^2$ and $0$. Turn the same square by $45°$ about $z$, and the tensor in the old axes has only $Q_{xy} = Q_{yx} = 6qa^2$. A tensor with only off-diagonal parts is a square quadrupole seen at an angle.
 
@@ -83,7 +83,7 @@ It changes when the axis of the quadrupole turns away from that of the gradient.
 ::: example ex:mpl-gradient (A deuteron near a charge)
 A deuteron sits \qty{0.1}{nm} from a point charge $e$, with its spin along the line between them. Find the field gradient, the energy of @eq:mpl-quad-energy, and the frequency $U/h$.
 
-*Estimate.* The gradient of the field of a charge is about $e/(4\pi\varepsilon_0a^3) = \qty{1.4e21}{V/m^2}$, and $eQ$ is about \qty{5e-50}{C.m^2}, and with the factor $1/2$ from $V_{zz}/4$ the energy should be a few times $10^{-29}$ J.
+*Estimate.* The gradient of the field of a charge is about $e/(4\pi\varepsilon_0a^3) = \qty{1.4e21}{V/m^2}$, and $eQ$ is about \qty{5e-50}{C.m^2}. With the factor $1/2$ from $V_{zz}/4$ the energy should be a few times $10^{-29}$ J.
 
 *Solution.* Along the line from the charge, $V_\mathrm{e} = e/(4\pi\varepsilon_0\lvert z - a\rvert)$, and at the deuteron $V_{zz} = 2e/(4\pi\varepsilon_0a^3) = \qty{2.88e21}{V/m^2}$. With $Q_{zz} = eQ = \qty{1.602e-19}{C} \times \qty{0.286e-30}{m^2}$,
 $$ U = \frac{eQ\,V_{zz}}{4} = \qty{3.3e-29}{J} , \qquad \frac{U}{h} = \qty{50}{kHz} . $$

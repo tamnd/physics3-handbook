@@ -18,7 +18,7 @@ A field line obeys $\mathrm{d}r/(r\,\mathrm{d}\theta) = E_r/E_\theta = 2\cot\the
 Field lines in a plane through the axis of a dipole. (a) A point dipole, $\mathbf{p}$ up: the lines $r = C\sin^2\theta$ (ink) for six values of $C$, and the equipotentials (grey). (b) A charge $+q$ and a charge $-q$ at the distance $d$, drawn to the same scale with $C$ from $1.5d$ up. Beyond a few times $d$ the lines are those of (a), and between the charges they run from $+q$ to $-q$, against $\mathbf{p}$.
 :::
 
-Between the two charges of a real dipole the field points from $+q$ to $-q$, against $\mathbf{p}$, and it is strong there. The point dipole hides this region in a point. @sec:mpl-magnetic finds what is left of it, a term at the origin with a sign that tells an electric dipole from a loop of current.
+Between the two charges of a real dipole the field points from $+q$ to $-q$, against $\mathbf{p}$, and it is strong there. The point dipole hides this region in a point.
 
 ## Torque, energy and force
 
@@ -50,7 +50,7 @@ Spread dipoles over a surface, all pointing along its normal $\hat{\mathbf{n}}$,
 $$ V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\mathcal{D}\,\frac{\hat{\mathbf{n}}\cdot(\mathbf{r} - \mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,\mathrm{d}A' = \frac{\mathcal{D}\,\Omega}{4\pi\varepsilon_0} \quad (\mathcal{D}\ \text{uniform}) . $$ {#eq:mpl-layer}
 The integrand is the solid angle that the patch fills as seen from $\mathbf{r}$, so $\Omega$ is the solid angle of the whole layer, counted positive when $\mathbf{r}$ faces the positive sheet (@fig:mpl-layer). Close in front of the layer it fills half the sky, $\Omega = 2\pi$. Close behind it, $\Omega = -2\pi$. The potential jumps across the layer by
 $$ \Delta V = \frac{\mathcal{D}}{\varepsilon_0} . $$ {#eq:mpl-layer-jump}
-The field between the sheets is $\sigma/\varepsilon_0$ over the small distance $t$, and its integral is the jump. Outside, the field of a large flat layer is zero. A closed layer is more striking: $\Omega = 4\pi$ at every point inside and zero outside, so there is no field anywhere off the layer, and the inside sits $\mathcal{D}/\varepsilon_0$ above the outside.
+The field between the sheets is $\sigma/\varepsilon_0$ over the small distance $t$, and its integral is the jump. Outside, the field of a large flat layer is zero. A closed layer is more striking. If its positive sheet faces in, $\Omega = 4\pi$ at every point inside and zero outside. So there is no field anywhere off the layer, and the inside sits $\mathcal{D}/\varepsilon_0$ above the outside. If the positive sheet faces out, $\Omega = -4\pi$ inside, and the inside sits that much below.
 
 ::: figure fig:mpl-layer {fig=e4-02-layer width=1}
 A dipole layer. (a) Two sheets $+\sigma$ and $-\sigma$ at the small distance $t$, and the potential along a line across them: flat, a steep rise of $\sigma t/\varepsilon_0$ between the sheets, flat again. (b) A finite layer seen from a point P: the potential at P is $\mathcal{D}\,\Omega/4\pi\varepsilon_0$, with $\Omega$ the solid angle of the layer seen from P (accent cone).
@@ -63,7 +63,7 @@ Dipole layers are common at surfaces. At the surface of a metal the electrons sp
 E1 drew the molecule of water to scale (@fig:efl-water) and quoted its moment, $p = \qty{1.855}{D} = \qty{6.19e-30}{C.m}$, from the shift of its microwave lines in a field [@clough1973]. The moment is a sum over all the electrons and nuclei, but a simple model gives a feel for it: a charge $+\delta$ on each hydrogen atom and $-2\delta$ on the oxygen atom (@fig:mpl-water).
 
 ::: figure fig:mpl-water {fig=e4-02-water width=0.8}
-A point-charge model of the water molecule: $-2\delta$ on the oxygen atom, $+\delta$ on each hydrogen atom, bonds of \qty{95.8}{pm} at $104.5°$ [@hoy1979]. Each bond carries a dipole $\delta b$ from H to O reversed, and the two add along the line that halves the angle. The moment $\mathbf{p}$ points from the oxygen toward the middle of the hydrogen atoms.
+A point-charge model of the water molecule: $-2\delta$ on the oxygen atom, $+\delta$ on each hydrogen atom, bonds of \qty{95.8}{pm} at $104.5°$ [@hoy1979]. Each bond carries a dipole $\delta b$ that points from the oxygen atom toward the hydrogen atom, and the two add along the line that halves the angle. The moment $\mathbf{p}$ points from the oxygen toward the middle of the hydrogen atoms.
 :::
 
 ::: example ex:mpl-water (The charges of a water molecule)

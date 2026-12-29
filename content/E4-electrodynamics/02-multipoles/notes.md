@@ -22,7 +22,7 @@ A molecule with no dipole is hard to measure, since a uniform field does not tur
 
 ## Where it goes
 
-The second half of this chapter finds the field of a loop of current as a magnetic dipole, and gives the energy of two dipoles and the torque of the tide. Chapter 3 adds up the dipoles of the molecules of a body into a polarization, and the steam of @exr:mpl-steam becomes a dielectric. The radiation of Chapter 9 is a series of the same kind, with the dipole first and the quadrupole next, and the selection rules of atoms in the quantum volumes count the same $2\ell + 1$ moments. The quadrupole of a nucleus returns in the nuclear volumes, where the shape of a nucleus fixes its rotational levels.
+Chapter 3 adds up the dipoles of the molecules of a body into a polarization, and the steam of @exr:mpl-steam becomes a dielectric. The radiation of Chapter 9 is a series of the same kind, with the dipole first and the quadrupole next, and the selection rules of atoms in the quantum volumes count the same $2\ell + 1$ moments. The quadrupole of a nucleus returns in the nuclear volumes, where the shape of a nucleus fixes its rotational levels.
 
 ## Data
 

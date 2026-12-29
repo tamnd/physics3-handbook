@@ -98,7 +98,7 @@ $$ \nabla^2(zr^{-3}) = z\,\nabla^2r^{-3} + 2\,\partial_zr^{-3} = 6zr^{-5} - 6zr^
 $$ \frac{P}{\varepsilon_0E} = \frac{np^2}{3\varepsilon_0k_\mathrm{B}T} = \num{5.5e-3} . $$
 The molecules turn little, but there are many of them.
 
-(d) The ratio does not hold the field, so doubling $E$ doubles $P$ and leaves the ratio as it is, while $pE$ stays small next to $k_\mathrm{B}T$. At fixed pressure $n$ goes as $1/T$, and the mean turn as $1/T$ too, so the ratio goes as $1/T^2$: it falls by $(373/473)^2 = 0.62$, to \num{3.4e-3}. The measured value for steam is a little larger, since the field also shifts the charges inside each molecule. Chapter 3 calls the ratio the susceptibility.
+(d) The field does not appear in the ratio, so doubling $E$ doubles $P$ and leaves the ratio as it is, while $pE$ stays small next to $k_\mathrm{B}T$. At fixed pressure $n$ goes as $1/T$, and the mean turn as $1/T$ too, so the ratio goes as $1/T^2$: it falls by $(373/473)^2 = 0.62$, to \num{3.4e-3}. The measured value for steam is a little larger, since the field also shifts the charges inside each molecule. Chapter 3 calls the ratio the susceptibility.
 :::
 
 ::: hint exr:mpl-steam
@@ -199,7 +199,7 @@ $P_4(x) = (35x^4 - 30x^2 + 3)/8$.
 :::
 
 ::: answer exr:mpl-magnet-pair
-(b) On the $x$ axis, $B_z = -3\mu_0ms/(4\pi x^4)$ for $x > 0$; on the $z$ axis, $B_x = -3\mu_0ms/(4\pi z^4)$, horizontal, from the disc with north up toward the one with south up. (c) Only $\ell = 2$, $m = \pm 1$. (d) \qty{7.3}{\micro T}, against \qty{48.7}{\micro T} above one disc.
+(b) On the $x$ axis, $B_z = -3\mu_0ms/(4\pi x^4)$ for $x > 0$; on the $z$ axis, $B_x = -3\mu_0ms/(4\pi z^4)$, horizontal, from the disc with north up toward the one with south up. (c) Only $\ell = 2$, $m = \pm 1$. (d) \qty{7.3}{\micro T}, against \qty{48.8}{\micro T} above one disc.
 :::
 
 ::: solution exr:mpl-magnet-pair
@@ -210,5 +210,5 @@ $$ \Phi = \frac{m}{4\pi}\left(\frac{z}{\lvert\mathbf{r} - \tfrac{s}{2}\hat{\math
 
 (c) $xz/r^2 = \sin\theta\cos\theta\cos\varphi$ is a combination of $Y_2^1$ and $Y_2^{-1}$ with nothing else, so the only moments are $q_{2,\pm 1}$. In Cartesian form the only part of the tensor that is not zero is $Q_{xz}$, as @tbl:mpl-dictionary pairs it.
 
-(d) $3\mu_0ms/(4\pi z^4) = 3 \times 10^{-7} \times 0.244 \times 0.01/10^{-4}\ \unit{T} = \qty{7.3}{\micro T}$ at \qty{10}{cm} above. One disc on its axis gives $2\mu_0m/(4\pi z^3) = \qty{48.7}{\micro T}$, which is $2r/3s = 6.7$ times more. On the $x$ axis at \qty{10}{cm}, (b) gives the same \qty{7.3}{\micro T}, and the exact sum of the two dipole fields gives the \qty{7.4}{\micro T} of the opening.
+(d) $3\mu_0ms/(4\pi z^4) = 3 \times 10^{-7} \times 0.244 \times 0.01/10^{-4}\ \unit{T} = \qty{7.3}{\micro T}$ at \qty{10}{cm} above. One disc on its axis gives $2\mu_0m/(4\pi z^3) = \qty{48.8}{\micro T}$, which is $2r/3s = 6.7$ times more. On the $x$ axis at \qty{10}{cm}, (b) gives the same \qty{7.3}{\micro T}, and the exact sum of the two dipole fields gives the \qty{7.4}{\micro T} of the opening.
 :::
