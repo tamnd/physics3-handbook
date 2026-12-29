@@ -223,6 +223,16 @@ assert [s(x * 100, ".1f") for x in TAL_MEAN] == ["33.2", "34.1", "27.0"]
 assert [s(x, ".2f") for x in TAL_RATIO] == ["0.96", "0.96", "0.95"]
 assert [s(x * 100, ".0f") for x in TAL_ERR] == ["3", "3", "5"]
 assert max(TAL_RTH) < LAB_TRAY
+# the printed parts of the errors of the taller bottle (bottom hole) and of the other problems
+assert s(0.5 / 33.2 * 100, ".1f") == "1.5" and s(0.3 / 23 * 100, ".1f") == "1.3"
+assert s(0.15 / 23 * 100, ".1f") == "0.7" and s(0.15 / 13 * 100, ".1f") == "1.2"
+assert s(RAT_V * RAT_T, ".3f") == "0.346" and s(1.72 * 0.202, ".3f") == "0.347"
+assert s(LVL_RATE, ".2e") == "3.17e-03" and s(0.020 / 3.17e-3, ".1f") == "6.3"
+assert s(math.sqrt(0.18 / 0.20), ".2f") == "0.95" and s(29.4 / 31.0, ".2f") == "0.95"
+assert s(area(0.020), ".2e") == "3.14e-04" and s(0.5 * RHO * 0.90 ** 2, ".0f") == "405"
+assert s(FLS_P, ".0f") == "1766" and s(FLS_F - FLS_WFLASK, ".1f") == "17.7" and s(35.3 - 17.7, ".1f") == "17.6"
+assert s(0.0349 * 1.125, ".3f") == "0.039" and s(33.8 * 1.039, ".1f") == "35.1" and s(33.3 / 34.6, ".2f") == "0.96"
+assert s(30.4 / 31.6, ".3f") == "0.962"
 
 # exr:flu-lab-tilt: 2 degrees, small-angle shares 3.9, 2.6 and 1.4 %, exact 3.9, 2.5 and 1.4 %; 2 degrees down
 assert [s(x * 100, ".1f") for x in TILT_SMALL2] == ["3.9", "2.6", "1.4"]

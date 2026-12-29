@@ -44,6 +44,14 @@ title: Solutions
 5. The flow is steady, the fluid has no friction (no viscosity), the fluid does not compress, and the two points lie on one streamline.
 :::
 
+::: answer chk:flu-bottle-lab
+1. With the cap on, the air above the water spreads out as the level falls, and its pressure drops below $p_0$. The jets then slow down and may stop. With the cap off, the surface stays at $p_0$, as the result $v = \sqrt{2gh}$ needs.
+2. By @eq:flu-torricelli, $v = \sqrt{2 \times \const{g} \times \qty{0.10}{m}} = \qty{1.40}{m/s}$. The range from theory is $R = 2\sqrt{\qty{0.10}{m} \times \qty{0.25}{m}} = \qty{0.316}{m}$, or \qty{31.6}{cm}.
+3. The ratio is $30.4/31.6 = 0.96$, so the jet falls about 4 per cent short.
+4. At the start $h = \qty{13}{cm}$, and $R = 2\sqrt{\qty{13}{cm} \times \qty{22}{cm}} = \qty{33.8}{cm}$. At the end $h = \qty{11}{cm}$, and $R = \qty{31.1}{cm}$. The range changes by \qty{2.7}{cm}, or 8 per cent. So read $R$ in the frame where the level passes the mark.
+5. For the top hole, \qty{3}{mm} is 6 per cent of its depth of \qty{5}{cm}. For the bottom hole, it is 1.6 per cent of \qty{19}{cm}. The range from theory changes by half of each share, 3 per cent against 0.8 per cent.
+:::
+
 ## Problems
 
 ::: answer exr:flu-heel
@@ -157,4 +165,95 @@ $$ (h + H)^2 - (h - H)^2 = (h^2 + 2hH + H^2) - (h^2 - 2hH + H^2) = 4hH . $$
 With $h + H = D$, this gives $4hH = D^2 - (h - H)^2$. The square $(h - H)^2$ is never negative, and it is zero only when $h = H$. So $4hH$ is largest, equal to $D^2$, when $h = H = D/2$. The range $R = \sqrt{4hH}$ is then $\sqrt{D^2} = D$. The hole at mid height throws its jet furthest, as far as the water is deep. In this tank that is the middle hole, with \qty{1.00}{m}.
 
 (c) A hole at the height $D - H$ lies at the depth $D - (D - H) = H$ below the surface. So the two holes swap the values of $h$ and $H$, and the product $hH$ and the range $R$ stay the same. The higher jet is slower, but it falls for longer.
+:::
+
+::: answer exr:flu-lab-ratio
+(a) The jet leaves at \qty{1.72}{m/s} and falls for \qty{0.202}{s}. (b) The range from theory is \qty{34.6}{cm}, and the product gives \qty{34.7}{cm}, the same within rounding. (c) The mean range is \qty{33.3}{cm}, and the ratio is 0.96.
+:::
+
+::: solution exr:flu-lab-ratio
+(a) By @eq:flu-torricelli, the jet leaves at $v = \sqrt{2 \times \const{g} \times \qty{0.15}{m}} = \qty{1.72}{m/s}$. It leaves level, so it falls \qty{0.20}{m} from rest. This takes the time $t = \sqrt{2 \times \qty{0.20}{m}/\const{g}} = \qty{0.202}{s}$.
+
+(b) The range from theory is $R = 2\sqrt{\qty{0.15}{m} \times \qty{0.20}{m}} = \qty{0.346}{m}$, or \qty{34.6}{cm}. As a check, $v t = \qty{1.72}{m/s} \times \qty{0.202}{s} = \qty{0.347}{m}$. The two results differ only because $v$ and $t$ are rounded.
+
+(c) The mean of the runs is $(\qty{33.0}{cm} + \qty{33.6}{cm} + \qty{33.2}{cm})/3 = \qty{33.3}{cm}$. Its ratio to the range from theory is $33.3/34.6 = 0.96$. The jet falls about 4 per cent short, as the jets of @sec:flu-bottle-lab do.
+:::
+
+::: answer exr:flu-lab-level
+(a) The jet leaves at \qty{1.98}{m/s}, and the flow rate is \qty{2.49e-5}{m^3/s}, or \qty{1.49}{L/min}. (b) The level falls at \qty{3.2}{mm/s}, so a fall of \qty{2.0}{cm} takes \qty{6.3}{s}. (c) The range from theory is \qty{31.0}{cm} at the start and \qty{29.4}{cm} after the fall. (d) The learner gets 0.95 and wrongly concludes that the jet loses 5 per cent of its range.
+:::
+
+::: solution exr:flu-lab-level
+(a) By @eq:flu-torricelli, the jet leaves at $v = \sqrt{2 \times \const{g} \times \qty{0.20}{m}} = \qty{1.98}{m/s}$. The hole has the area $\pi \times (\qty{0.0040}{m})^2/4 = \qty{1.26e-5}{m^2}$. So $Q = A v = \qty{1.26e-5}{m^2} \times \qty{1.98}{m/s} = \qty{2.49e-5}{m^3/s}$. Multiply by 1000 litres and by 60 seconds to get \qty{1.49}{L/min}.
+
+(b) The bottle has the area $\pi \times (\qty{0.100}{m})^2/4 = \qty{7.85e-3}{m^2}$. The water that leaves each second comes from the top. So the level falls at $Q/A = \qty{2.49e-5}{m^3/s}/\qty{7.85e-3}{m^2} = \qty{3.17e-3}{m/s}$, about \qty{3.2}{mm/s}. A fall of \qty{2.0}{cm} then takes $\qty{0.020}{m}/\qty{3.17e-3}{m/s} = \qty{6.3}{s}$.
+
+(c) At the start, $R = 2\sqrt{\qty{0.20}{m} \times \qty{0.12}{m}} = \qty{0.310}{m}$. After the fall, $h = \qty{0.18}{m}$, and $R = 2\sqrt{\qty{0.18}{m} \times \qty{0.12}{m}} = \qty{0.294}{m}$. The hole stays at the same height, so $H$ does not change.
+
+(d) The learner divides the range at the end by the range from theory at the start. For a jet with no loss, this gives $29.4/31.0 = 0.95$, which is also $\sqrt{0.18/0.20}$. The learner then concludes that the jet loses 5 per cent of its range at the hole. But this jet loses nothing, and the shortfall comes from the way of reading. So read $h$ and $R$ in the same frame of the video.
+:::
+
+::: answer exr:flu-lab-tall
+(a) The holes have $h = \qty{23}{cm}$, \qty{15}{cm} and \qty{7}{cm}, and $H = \qty{13}{cm}$, \qty{21}{cm} and \qty{29}{cm}. (b) The ranges from theory are \qty{34.6}{cm}, \qty{35.5}{cm} and \qty{28.5}{cm}, and the means are \qty{33.2}{cm}, \qty{34.1}{cm} and \qty{27.0}{cm}. (c) The ratios are 0.96, 0.96 and 0.95. (d) The errors are about 3, 3 and 5 per cent. The jets reach 95 to 96 per cent of the range from theory, within 3 to 5 per cent.
+:::
+
+::: solution exr:flu-lab-tall
+(a) The depth below the mark is $h = \qty{28}{cm}$ less the height of the hole in the bottle. The height above the tray is $H = \qty{8}{cm}$ plus that height. So the bottom hole has $h = \qty{23}{cm}$ and $H = \qty{13}{cm}$. The middle hole has \qty{15}{cm} and \qty{21}{cm}, and the top hole \qty{7}{cm} and \qty{29}{cm}.
+
+(b) For the bottom hole, $2\sqrt{hH} = 2\sqrt{\qty{23}{cm} \times \qty{13}{cm}} = \qty{34.6}{cm}$. The middle and top holes give \qty{35.5}{cm} and \qty{28.5}{cm}. The means of the runs are \qty{33.2}{cm}, \qty{34.1}{cm} and \qty{27.0}{cm}.
+
+(c) The ratios are $33.2/34.6 = 0.96$, $34.1/35.5 = 0.96$ and $27.0/28.5 = 0.95$.
+
+(d) As in @sec:flu-bottle-lab, add the shares. For the bottom hole, \qty{0.5}{cm} is 1.5 per cent of \qty{33.2}{cm}. An error of \qty{0.3}{cm} in $h$ is 1.3 per cent of \qty{23}{cm}, and $2\sqrt{hH}$ changes by half that, 0.7 per cent. In the same way, $H$ adds 1.2 per cent, so the total is about 3 per cent. The middle hole also gives about 3 per cent. The top hole gives about 5 per cent, because \qty{0.3}{cm} is a large share of its depth of \qty{7}{cm}. So the group can claim that the jets reach 95 to 96 per cent of the range from theory, within 3 to 5 per cent. All three holes fall short, as in @sec:flu-bottle-lab.
+:::
+
+::: answer exr:flu-lab-tilt
+(a) and (b) See the solution. (c) A slant of \qty{2}{°} lengthens the jets by about 3.9, 2.6 and 1.4 per cent. The bottom jet then reaches \qty{35.1}{cm}, as the exact range gives. (d) The bottom hole needs the most care.
+:::
+
+::: hint exr:flu-lab-tilt
+For (a), the height of the jet above the tray is $H + v\theta t - \frac{1}{2} g t^2$, and it is zero when the jet lands. Put $t = t_0 + \delta$, and drop the small terms in $\theta\delta$ and $\delta^2$. For (b), use $v t_0 = 2\sqrt{hH}$ and $v^2/g = 2h$.
+:::
+
+::: solution exr:flu-lab-tilt
+(a) The jet starts with the speed $v\theta$ upward and the speed $v$ across. Its height above the tray is $H + v\theta t - \frac{1}{2} g t^2$, which is zero when it lands. Put $t = t_0 + \delta$, where $\delta$ is small:
+$$ H + v\theta (t_0 + \delta) - \tfrac{1}{2} g \left( t_0^2 + 2 t_0 \delta + \delta^2 \right) = 0 . $$
+The level jet has $H = \frac{1}{2} g t_0^2$, so these two terms cancel. The terms $v\theta\delta$ and $\frac{1}{2} g \delta^2$ are products of two small numbers, so drop them. What is left is $v\theta t_0 - g t_0 \delta = 0$. So $\delta = v\theta/g$, and $t \approx t_0 + v\theta/g$.
+
+(b) Across, the jet moves at $v\cos\theta \approx v$, so $R \approx v t_0 + v^2\theta/g$. Here $v t_0 = \sqrt{2gh}\sqrt{2H/g} = 2\sqrt{hH}$, and $v^2/g = 2h$. So
+$$ R \approx 2\sqrt{hH} + 2h\theta = 2\sqrt{hH}\left(1 + \theta\sqrt{h/H}\right) . $$
+
+(c) In radians, \qty{2}{°} is $2 \times \pi/180 = 0.0349$. The factors $\sqrt{h/H}$ are 1.125, 0.739 and 0.415 for the bottom, middle and top holes. So the jets grow by $0.0349 \times 1.125 = 0.039$, by 0.026 and by 0.014. These are 3.9, 2.6 and 1.4 per cent. For the bottom hole, $\qty{33.8}{cm} \times 1.039 = \qty{35.1}{cm}$, the same as the exact range.
+
+(d) The bottom hole has the deepest water above it and the lowest place, so its factor $\sqrt{h/H}$ is largest. A slant of \qty{1}{°} up already lengthens its jet by 2 per cent. That is about as large as the error of a reading of $R$. So drill the bottom hole with the most care.
+:::
+
+::: answer exr:flu-mis-hose
+(a) The jet moves at \qty{7.35}{m/s}, and the flow rate is \qty{17.0}{L/min}. (b) The pressure in the hose is \qty{128}{kPa}. (c) The pressure at the middle of the patch is also about \qty{128}{kPa}. (d) The learner is right that the stopped water presses hard on the hand. The learner is wrong about the jet itself: it has the pressure of the air, lower than in the hose.
+:::
+
+::: solution exr:flu-mis-hose
+(a) By @eq:flu-continuity, the jet moves at $\qty{0.90}{m/s} \times (2.0/0.70)^2 = \qty{7.35}{m/s}$. The hose has the area $\pi \times (\qty{0.020}{m})^2/4 = \qty{3.14e-4}{m^2}$. So $Q = \qty{3.14e-4}{m^2} \times \qty{0.90}{m/s} = \qty{2.83e-4}{m^3/s}$, or \qty{17.0}{L/min}.
+
+(b) The nozzle is level, so the terms $\rho g h$ cancel. By @eq:flu-bernoulli, the pressure in the hose is larger than in the jet by
+$$ \tfrac{1}{2} \times \qty{1000}{kg/m^3} \times \left( (\qty{7.35}{m/s})^2 - (\qty{0.90}{m/s})^2 \right) = \qty{26.6}{kPa} . $$
+So the hose has $\qty{101}{kPa} + \qty{26.6}{kPa} = \qty{128}{kPa}$.
+
+(c) At the middle of the patch the water comes to rest. Bernoulli's equation from the jet to that point gives $p = p_0 + \frac{1}{2}\rho v^2 = \qty{101}{kPa} + \qty{27.0}{kPa} = \qty{128}{kPa}$. This is the pressure in the hose plus the small term $\frac{1}{2}\rho (\qty{0.90}{m/s})^2 = \qty{405}{Pa}$.
+
+(d) The learner is right that the water presses hard on the hand, with about \qty{27}{kPa} above the air pressure. But that pressure comes from stopping the water. The moving jet has the pressure of the air, \qty{101}{kPa}, which is lower than in the hose. The water in the hose speeds up only because the pressure behind it is higher.
+:::
+
+::: answer exr:flu-mis-flask
+(a) The water adds \qty{1.77}{kPa} at each bottom. (b) The force on each bottom is \qty{35.3}{N}. The water in the can weighs \qty{35.3}{N}, and the water in the flask weighs \qty{17.7}{N}. (c) The sloping walls of the flask push down on the water. (d) Each jet leaves at \qty{1.88}{m/s}.
+:::
+
+::: solution exr:flu-mis-flask
+(a) By @eq:flu-depth, the water adds $\rho g h = \qty{1000}{kg/m^3} \times \const{g} \times \qty{0.18}{m} = \qty{1766}{Pa}$, or \qty{1.77}{kPa}, at each bottom. The depth is the same, so the pressure is the same, whatever the shape.
+
+(b) By @eq:flu-pressure, the force on each bottom is $F = pA = \qty{1766}{Pa} \times \qty{0.020}{m^2} = \qty{35.3}{N}$. The can holds \qty{3.6}{kg} of water, which weighs $\qty{3.6}{kg} \times \const{g} = \qty{35.3}{N}$. The flask holds \qty{1.8}{kg}, which weighs \qty{17.7}{N}.
+
+(c) The water presses on the sloping walls at right angles to them. By the third law, the walls push back on the water, and this push has a part that points down. Together, these parts push down on the water with $\qty{35.3}{N} - \qty{17.7}{N} = \qty{17.6}{N}$. The bottom carries the weight of the water and this push. The walls of the can stand upright, so they push only across.
+
+(d) By @eq:flu-torricelli, each jet leaves at $v = \sqrt{2 \times \const{g} \times \qty{0.18}{m}} = \qty{1.88}{m/s}$. The speed depends on the depth and not on the shape, so the idea of the learner fails here too.
 :::

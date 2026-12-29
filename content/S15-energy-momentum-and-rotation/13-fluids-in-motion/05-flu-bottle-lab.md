@@ -6,7 +6,7 @@ Make three small holes up the side of a plastic bottle, fill it with water, and 
 
 ## What to measure
 
-Each of the three lengths has a clear start and end. The depth $h$ runs from the water level down to the centre of the hole. The height $H$ runs from the centre of the hole down to the floor of the tray, where the jet lands. The range $R$ runs along the tray, from the wall of the bottle below the hole to the centre of the splash.
+The depth $h$ runs from the water level down to the centre of the hole. The height $H$ runs from the centre of the hole down to the floor of the tray, where the jet lands. The range $R$ runs along the tray, from the wall of the bottle below the hole to the centre of the splash.
 
 Take a clear bottle of \qty{1.5}{L}, about \qty{9}{cm} across, with straight sides. The holes are \qty{3.5}{mm} across, at 5, 12 and \qty{19}{cm} above its bottom. A strip of tape marks the water level \qty{24}{cm} above the bottom. So $h$ is 19, 12 and \qty{5}{cm} for the bottom, middle and top holes. The bottle stands on a box \qty{10}{cm} high, so $H$ is 15, 22 and \qty{29}{cm}. Then $2\sqrt{hH}$ gives 33.8, 32.5 and \qty{24.1}{cm}, so every jet lands on a tray \qty{40}{cm} long.
 
@@ -14,7 +14,7 @@ Measure $h$ and $H$ before you fill the bottle. Read $R$ on the video, from a ru
 
 ## The level falls
 
-The cap stays off, so the air presses on the surface with $p_0$. As water leaves, the level falls. The bottom hole has an area of \qty{9.6}{mm^2}, and its jet starts at $\sqrt{2gh} = \qty{1.93}{m/s}$. By @sec:flu-continuity, it lets out at most $Q = Av = \qty{18.6}{cm^3/s}$. The bottle has an area of \qty{63.6}{cm^2}, so the level falls by about \qty{2.9}{mm} each second.
+The cap stays off, so the air presses on the surface with $p_0$, and the level falls as water leaves. The bottom hole has an area of \qty{9.6}{mm^2}, and its jet starts at $\sqrt{2gh} = \qty{1.93}{m/s}$. By @sec:flu-continuity, it lets out at most $Q = Av = \qty{18.6}{cm^3/s}$. The bottle has an area of \qty{63.6}{cm^2}, so the level falls by about \qty{2.9}{mm} each second.
 
 In \qty{5}{s} the level falls by \qty{1.5}{cm}, and $h$ falls from 19 to \qty{17.5}{cm}. The range goes as $\sqrt{h}$, so it falls to 0.96 of its first value. This loss of 4 per cent is as large as the effect that the lab tests. So fill the bottle a little above the mark, and read $R$ in the frame where the surface passes the mark. In that frame, $h$ is the depth that you measured. @fig:flu-torricelli shows this in its moving version: as the level falls, the jet lands closer.
 
@@ -77,12 +77,12 @@ The energy balance of @sec:flu-bernoulli explains the result. The water at the l
 
 Now look at the reading errors. An error of \qty{0.5}{cm} in $R$ is 1.5 per cent of the bottom range. An error of \qty{0.3}{cm} in $h$ is 1.6 per cent of \qty{19}{cm}, and $2\sqrt{hH}$ changes by half that share, 0.8 per cent. In the same way, \qty{0.3}{cm} in $H$ gives 1.0 per cent. Together, the ratio of the bottom hole is good to about 3 per cent, and that of the middle hole to about 4 per cent. The top hole is worst: \qty{0.3}{cm} is 6 per cent of its depth of \qty{5}{cm}, so its ratio is good only to about 6 per cent.
 
-So the lab can claim this: the jets reach 96 to 97 per cent of the range from theory, give or take 3 per cent. The shortfall is about as large as the errors, so one hole cannot prove it. All three holes fall short, though, and this points to a real loss at the holes. The result $R = 2\sqrt{hH}$ holds to within a few per cent.
+So the jets reach 96 to 97 per cent of the range from theory, give or take 3 to 6 per cent. The shortfall is about as large as the errors, so one hole cannot prove it. All three holes fall short, though, and this points to a real loss at the holes. The result $R = 2\sqrt{hH}$ holds to within a few per cent.
 
 ::: check chk:flu-bottle-lab
 1. Why do you take the cap off the bottle before you open a hole?
 2. A hole is \qty{10}{cm} below the water mark and \qty{25}{cm} above the tray. Find the speed of its jet and the range from theory.
 3. The jet of question 2 lands \qty{30.4}{cm} from the wall. Find the ratio of this range to the range from theory.
 4. In a run at the middle hole, $H = \qty{22}{cm}$, and the level falls from \qty{1}{cm} above the mark to \qty{1}{cm} below it. Find the range from theory at the start and at the end of the run.
-5. Why does an error of \qty{3}{mm} in $h$ matter more for the top hole than for the bottom hole?
+5. Explain why an error of \qty{3}{mm} in $h$ matters more for the top hole than for the bottom hole.
 :::

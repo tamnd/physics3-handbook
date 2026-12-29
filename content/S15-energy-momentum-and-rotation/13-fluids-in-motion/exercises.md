@@ -51,3 +51,39 @@ A wide tank stands on the floor and holds water \qty{1.00}{m} deep, @fig:flu-exr
 ::: figure fig:flu-exr-best-hole {fig=s15-13-exr-best-hole width=0.6}
 A wide tank on the floor with water \qty{1.00}{m} deep and three small holes in its side, drawn to scale. Look at the depth of each hole below the surface and at its height above the floor.
 :::
+
+## The lab
+
+::: exercise exr:flu-lab-ratio (One more hole) {level=1 kind=computation}
+In a bottle like that of @sec:flu-bottle-lab, a hole lies \qty{15}{cm} below the water mark and \qty{20}{cm} above the tray. (a) Find the speed of its jet and the time of fall to the tray. (b) Find the range from theory, and check it as the product of the speed and the time. (c) Three runs land \qty{33.0}{cm}, \qty{33.6}{cm} and \qty{33.2}{cm} from the wall. Find the mean range and its ratio to the range from theory.
+:::
+
+::: exercise exr:flu-lab-level (How fast the level falls) {level=2 kind=computation}
+A bottle \qty{10.0}{cm} across has a round hole \qty{4.0}{mm} across in its side, and its cap is off. The hole is \qty{20}{cm} below the water level and \qty{12}{cm} above the tray. (a) Find the speed of the jet and the volume flow rate, in cubic metres each second and in litres each minute. (b) Find how fast the level falls at the start. At that rate, find the time for a fall of \qty{2.0}{cm}. (c) Find the range from theory at the start and after the fall of \qty{2.0}{cm}. (d) A learner takes $h$ at the start of a run but reads $R$ at its end. Find the ratio of $R$ to $2\sqrt{hH}$ that the learner gets for a jet with no loss. Say what the learner wrongly concludes.
+:::
+
+::: exercise exr:flu-lab-tall (A taller bottle) {level=2 kind=data}
+A second group repeats the lab of @sec:flu-bottle-lab with a bottle of \qty{2}{L} on a box \qty{8}{cm} high. Its three holes are \qty{5}{cm}, \qty{13}{cm} and \qty{21}{cm} above the bottom of the bottle, and the mark is at \qty{28}{cm}. @tbl:flu-exr-tall gives the ranges. They are simulated readings, made with the same kind of model as @tbl:flu-lab-readings. (a) Find $h$ and $H$ for each hole. (b) Find the range from theory and the mean range for each hole. (c) Find the ratio of the two for each hole. (d) Each reading of $R$ may be off by \qty{0.5}{cm}, and each reading of $h$ and $H$ by \qty{0.3}{cm}. Estimate the error of each ratio, and state what the group can claim.
+
+| Hole | $R$ in three runs (cm) |
+| --- | --- |
+| bottom | 33.6, 33.2, 32.9 |
+| middle | 34.0, 33.8, 34.6 |
+| top | 27.1, 26.8, 27.1 |
+
+: The ranges of the three jets of the taller bottle. Simulated readings. {#tbl:flu-exr-tall}
+:::
+
+::: exercise exr:flu-lab-tilt (A hole drilled at a slant) {level=3 kind=derivation}
+A hole drilled at a slant gives a jet that leaves at a small angle $\theta$ above the horizontal, at the speed $v = \sqrt{2gh}$. The hole is at the height $H$ above the tray. Take $\theta$ in radians, so small that $\cos\theta \approx 1$ and $\sin\theta \approx \theta$. (a) Show that the jet falls to the tray in the time $t \approx t_0 + v\theta/g$, where $t_0 = \sqrt{2H/g}$ is the time for a level jet. (b) Show that the range is $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Find the share by which a slant of \qty{2}{°} up lengthens each jet of @sec:flu-bottle-lab. For the bottom hole, compare the result with the exact range of \qty{35.1}{cm}. (d) Say which hole needs the most care when you drill it.
+:::
+
+## Misconceptions
+
+::: exercise exr:flu-mis-hose (The jet that stings) {level=2 kind=context}
+A jet from a nozzle stings the hand. A learner concludes that its water has a higher pressure than the water in the hose. A garden hose \qty{2.0}{cm} across carries water at \qty{0.90}{m/s} to a level nozzle \qty{0.70}{cm} across. (a) Find the speed of the jet and the flow rate in litres each minute. (b) The jet moves in the open air, so its pressure is \qty{101}{kPa}. Use Bernoulli's equation to find the pressure in the hose. (c) The jet hits a hand and stops at the middle of the patch it hits. Find the pressure there. (d) Say what the learner gets right and what the learner gets wrong.
+:::
+
+::: exercise exr:flu-mis-flask (A can and a flask) {level=2 kind=context}
+A can with straight sides holds more water than a flask that narrows to the top. A learner concludes that the can presses harder on its bottom. Both have a flat bottom of \qty{0.020}{m^2} and hold water \qty{18}{cm} deep. The can holds \qty{3.6}{L}, and the flask holds \qty{1.8}{L}. (a) Find the pressure of the water at each bottom, above the air pressure. (b) Find the force of the water on each bottom and the weight of the water in each vessel. (c) The water in the flask weighs less than the force on its bottom. Explain where the rest of the force comes from. (d) A small hole opens in the side of each vessel, \qty{18}{cm} below the surface. Find the speed of each jet.
+:::
