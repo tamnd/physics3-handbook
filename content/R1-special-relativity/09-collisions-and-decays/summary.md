@@ -11,6 +11,10 @@ title: Summary
 - In flight the energy of a product is $E = \gamma(E^* + \beta p^* c\cos\theta^*)$. For parents of one energy and without spin the photons have a flat spread of energies, and their momenta end on an ellipse with a focus at the origin. A neutral pion of \qty{1}{GeV} gives photons from \qty{4.58}{MeV} to \qty{995.42}{MeV}.
 - On a target at rest a reaction needs the kinetic energy $K_\mathrm{th} = ((\sum m_f)^2 - (m_a + m_b)^2)c^2/2m_b$. The antiproton needs $6 m_\mathrm{p} c^2 = \qty{5.630}{GeV}$, and the Bevatron, at \qty{6.2}{GeV}, found it in 1955.
 - Two equal beams that collide head-on give $E_\mathrm{cm} = 2E$, while a beam on a fixed target gives only about $\sqrt{2E_a m_b c^2}$. The Large Hadron Collider of 2011 reached \qty{7}{TeV}; a fixed target would need $\qty{2.6e7}{GeV}$.
+- The norm of the electron after a Compton collision gives the shift in a few lines, $1/E' - 1/E = (1 - \cos\theta)/mc^2$, for any target of mass $m$ at rest. A gamma ray of caesium 137 keeps \qty{288.33}{keV} at $90°$, and at high energy a photon scattered straight back keeps about $mc^2/2 = \qty{255.5}{keV}$.
+- A particle that lives for the time $\tau$ has a peak of the width $\Gamma = \hbar/\tau$. The Z has $\Gamma = \qty{2.4955}{GeV}$ and lives \qty{2.64e-25}{s}. The J/ψ is \qty{92.6}{keV} wide, but the detector smears its peak to $\sigma = \qty{31}{MeV}$.
+- Fits to the CMS peaks put the centres 0.11 to 0.40 percent below the masses of the Review, because muons give off photons and the momenta are not calibrated. Differences of masses, as of the Υ(2S) and the Υ(1S), suffer less.
+- Two side bands as wide as the window estimate the background $N_\mathrm{b}$ under a peak, so the peak holds $N_\mathrm{s} = N - N_\mathrm{b}$ events. Its centre $\bar{M}_\mathrm{s}$ is known to $\sigma/\sqrt{N_\mathrm{s}}$. With all 100 000 masses the J/ψ lies at $\qty{3.0927}{GeV} \pm \qty{0.0004}{GeV}$, 11 uncertainties below the Review.
 
 ## Symbols
 
@@ -24,3 +28,11 @@ title: Summary
 | $\theta^*$ | the angle of a product to the motion of the parent, in its rest frame | @sec:cld-decays |
 | $K_\mathrm{th}$ | the threshold energy of a reaction on a target at rest | @sec:cld-thresholds |
 | $E_\mathrm{cm}$ | the energy in the centre-of-momentum frame | @sec:cld-thresholds |
+| $E'$ | the energy of the scattered photon | @sec:cld-compton |
+| $\Gamma$ | the natural width of a peak in energy, $\hbar/\tau$ | @sec:cld-peaks |
+| $\tau$ | the mean lifetime of a particle | @sec:cld-peaks |
+| $\sigma$ | the width of a peak in the data, the standard deviation of a bell curve | @sec:cld-peaks |
+| $N_\mathrm{b}$ | the number of background events under a peak, from the side bands | @sec:cld-dimuon-lab |
+| $N_\mathrm{s}$ | the number of events in a peak above the background | @sec:cld-dimuon-lab |
+| $M_\mathrm{c}$ | the middle of a window of masses | @sec:cld-dimuon-lab |
+| $\bar{M}_\mathrm{s}$ | the centre of a peak, the mean mass of its events after the background is taken off | @sec:cld-dimuon-lab |
