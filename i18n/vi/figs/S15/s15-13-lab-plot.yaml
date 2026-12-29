@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-13-lab-plot.py in Vietnamese.
+'$2\sqrt{hH}\;(\mathrm{cm})$': '$2\sqrt{hH}\;(\mathrm{cm})$'
+'$R\;(\mathrm{cm})$': '$R\;(\mathrm{cm})$'
+'measured = theory': 'đo được = lý thuyết'
+'bottom hole': 'lỗ dưới'
+'middle hole': 'lỗ giữa'
+'top hole': 'lỗ trên'
+'A graph of the measured range R in centimetres, from 20 to 36, against two times the square root of h H, also in centimetres from 20 to 36. A straight line, where the two ranges are equal, is marked measured equals theory. Three groups of small dots, the simulated runs, sit a little below the line: the top hole near 24 on the axis, and the middle and bottom holes near 32.5 and 34. A short bar marks the mean of each group: 23.4 for the top hole, 31.3 for the middle hole and 32.9 for the bottom hole.': 'Đồ thị của tầm xa đo được R, tính bằng xentimét, từ 20 đến 36, theo hai lần căn bậc hai của h H, cũng tính bằng xentimét, từ 20 đến 36. Một đường thẳng, nơi hai tầm xa bằng nhau, ghi đo được bằng lý thuyết. Ba nhóm chấm nhỏ, các số đọc mô phỏng, nằm hơi thấp hơn đường thẳng: lỗ trên gần 24 trên trục, còn lỗ giữa và lỗ dưới gần 32,5 và 34. Một vạch ngắn đánh dấu giá trị trung bình của mỗi nhóm: 23,4 cho lỗ trên, 31,3 cho lỗ giữa và 32,9 cho lỗ dưới.'

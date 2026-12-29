@@ -163,6 +163,89 @@ FLS_WFLASK = RHO * 1.8e-3 * G
 FLS_V = math.sqrt(2 * G * 0.18)
 
 
+# ------------------------------------------------------------------------------------------- the checks
+# the lab: depths, heights, ranges from theory, jet speeds (sec:flu-bottle-lab)
+assert LAB_H == (0.19, 0.12, 0.05) and LAB_HH == (0.15, 0.22, 0.29) and s(LAB_D, ".2f") == "0.34"
+assert [s(r * 100, ".1f") for r in LAB_RTH] == ["33.8", "32.5", "24.1"]
+assert max(LAB_RTH) < LAB_TRAY and max(LAB_RTH) < LAB_D
+assert [s(v, ".2f") for v in LAB_V] == ["1.93", "1.53", "0.99"]
+# the level falls: the hole of 9.6 mm^2, Q at the bottom hole, the rates, 5 s, the share of R left
+assert s(LAB_AH * 1e6, ".1f") == "9.6" and s(LAB_AB * 1e4, ".1f") == "63.6"
+assert s(LEV_Q[0], ".2e") == "1.86e-05" and s(LEV_Q[0] * 1e6, ".1f") == "18.6"
+assert [s(r * 1000, ".1f") for r in LEV_RATE] == ["2.9", "2.3", "1.5"]
+assert s(LEV_5S[0] * 100, ".1f") == "1.5" and s(LEV_R5, ".2f") == "0.96"
+assert s(1.86e-5 / 6.36e-3 * 1000, ".1f") == "2.9"                     # from the printed numbers
+assert s(math.sqrt((0.19 - 0.015) / 0.19), ".2f") == "0.96"
+# a tilt of 1 degree up: about 2 % for the bottom hole, under 1 % for the top hole; the small-angle share agrees
+assert [s(x * 100, ".0f") for x in TILT_1] == ["2", "1", "1"] and s(TILT_1[2] * 100, ".1f") == "0.7"
+assert all(abs(a - b) < 0.0006 for a, b in zip(TILT_1, TILT_SMALL))
+# the simulated readings, their means and ratios
+assert LAB_RUNS == ((0.329, 0.331, 0.327), (0.319, 0.308, 0.311), (0.232, 0.235, 0.235))
+assert [s(m * 100, ".1f") for m in LAB_MEAN] == ["32.9", "31.3", "23.4"]
+assert [s(x, ".2f") for x in LAB_RATIO] == ["0.97", "0.96", "0.97"]
+assert [s(m / t, ".2f") for m, t in ((32.9, 33.8), (31.3, 32.5), (23.4, 24.1))] == ["0.97", "0.96", "0.97"]
+assert [s(1 - x, ".3f") for x in LAB_RATIO] == ["0.026", "0.038", "0.028"]          # 3 to 4 % short
+# the errors: 1.5 + 0.8 + 1.0 = 3.3 % for the bottom hole, 3.5 % (middle), 5.7 % for the top hole (about 6 %)
+assert [s(x * 100, ".1f") for x in ERR_SR] == ["1.5", "1.6", "2.1"]
+assert [s(x * 100, ".1f") for x in ERR_SH] == ["0.8", "1.2", "3.0"]
+assert [s(x * 100, ".1f") for x in ERR_SHH] == ["1.0", "0.7", "0.5"]
+assert [s(x * 100, ".1f") for x in ERR_SUM] == ["3.3", "3.5", "5.7"]
+assert s(0.3 / 19 * 100, ".1f") == "1.6" and s(0.3 / 5 * 100, ".0f") == "6"
+
+# chk:flu-bottle-lab
+assert s(CHK_V2, ".2f") == "1.40" and s(CHK_R2 * 100, ".1f") == "31.6" and s(CHK_RATIO3, ".2f") == "0.96"
+assert [s(x * 100, ".1f") for x in CHK_R4] == ["33.8", "31.1"] and s(33.8 - 31.1, ".1f") == "2.7"
+assert s((1 - CHK_R4[1] / CHK_R4[0]) * 100, ".0f") == "8"
+assert s(CHK_S5[0] * 100, ".0f") == "6" and s(CHK_S5[1] * 100, ".1f") == "1.6"
+assert s(CHK_S5[0] * 50, ".0f") == "3" and s(CHK_S5[1] * 50, ".1f") == "0.8"
+
+# the misconceptions
+assert s(MIS_V2, ".1f") == "1.8" and s(MIS_DP, ".0f") == "1440" and s(MIS_P2 / 1e3, ".0f") == "119"
+assert MIS_OAK == 750.0 and MIS_MARBLE == 2500.0
+assert s(MIS_CAN / 1e3, ".2f") == "2.45" and s((P0 + MIS_CAN) / 1e3, ".0f") == "103"
+
+# exr:flu-lab-ratio
+assert s(RAT_V, ".2f") == "1.72" and s(RAT_T, ".3f") == "0.202" and s(RAT_R * 100, ".1f") == "34.6"
+assert s(1.72 * 0.202 * 100, ".1f") == "34.7"                    # from the rounded numbers: 34.6 within rounding
+assert s(RAT_MEAN * 100, ".1f") == "33.3" and s(RAT_RATIO, ".2f") == "0.96"
+
+# exr:flu-lab-level
+assert s(LVL_AB * 1e3, ".2f") == "7.85" and s(LVL_AH * 1e5, ".2f") == "1.26" and s(LVL_V, ".2f") == "1.98"
+assert s(LVL_Q, ".2e") == "2.49e-05" and s(LVL_Q * 6e4, ".2f") == "1.49"
+assert s(LVL_RATE * 1000, ".1f") == "3.2" and s(LVL_T, ".1f") == "6.3"
+assert [s(x * 100, ".1f") for x in LVL_R] == ["31.0", "29.4"] and s(LVL_SHARE, ".2f") == "0.95"
+assert s(math.sqrt(0.9), ".3f") == "0.949"
+
+# exr:flu-lab-tall (simulated)
+assert TAL_RUNS == ((0.336, 0.332, 0.329), (0.340, 0.338, 0.346), (0.271, 0.268, 0.271))
+assert [s(x * 100, ".1f") for x in TAL_RTH] == ["34.6", "35.5", "28.5"]
+assert [s(x * 100, ".1f") for x in TAL_MEAN] == ["33.2", "34.1", "27.0"]
+assert [s(x, ".2f") for x in TAL_RATIO] == ["0.96", "0.96", "0.95"]
+assert [s(x * 100, ".0f") for x in TAL_ERR] == ["3", "3", "5"]
+assert max(TAL_RTH) < LAB_TRAY
+
+# exr:flu-lab-tilt: 2 degrees, small-angle shares 3.9, 2.6 and 1.4 %, exact 3.9, 2.5 and 1.4 %; 2 degrees down
+assert [s(x * 100, ".1f") for x in TILT_SMALL2] == ["3.9", "2.6", "1.4"]
+assert [s(x * 100, ".1f") for x in TILT_2] == ["3.9", "2.5", "1.4"]
+assert [s(x * 100, ".1f") for x in TILT_M2] == ["-3.9", "-2.6", "-1.5"]
+# exr:flu-lab-tilt: the factors sqrt(h/H) of the three holes and 2 degrees in radians
+assert [s(math.sqrt(h / hh), ".3f") for h, hh in zip(LAB_H, LAB_HH)] == ["1.125", "0.739", "0.415"]
+assert s(math.radians(2.0), ".4f") == "0.0349"
+assert s(math.radians(2.0), ".4f") == "0.0349" and s(math.sqrt(0.19 / 0.15), ".3f") == "1.125"
+assert s(tilt_range(0.19, 0.15, 2.0) * 100, ".1f") == "35.1"
+
+# exr:flu-mis-hose
+assert s(HOS_VJ, ".2f") == "7.35" and s(HOS_Q, ".2e") == "2.83e-04" and s(HOS_Q * 6e4, ".1f") == "17.0"
+assert s(HOS_DP / 1e3, ".1f") == "26.6" and s((P0 + HOS_DP) / 1e3, ".0f") == "128"
+assert s(HOS_HAND / 1e3, ".1f") == "27.0" and s((P0 + HOS_HAND) / 1e3, ".0f") == "128"
+assert s(0.5 * RHO * 7.35 ** 2 / 1e3, ".1f") == "27.0" and s(0.5 * RHO * 0.90 ** 2, ".0f") == "405"
+
+# exr:flu-mis-flask
+assert s(FLS_P / 1e3, ".2f") == "1.77" and s(FLS_F, ".1f") == "35.3"
+assert s(FLS_WCAN, ".1f") == "35.3" and s(FLS_WFLASK, ".1f") == "17.7" and s(FLS_V, ".2f") == "1.88"
+assert abs(0.020 * 0.18 - 3.6e-3) < 1e-12
+
+
 def report():
     print("h", LAB_H, "H", LAB_HH, "D", s(LAB_D, ".2f"))
     print("Rth cm", [s(r * 100, ".1f") for r in LAB_RTH], "v", [s(v, ".2f") for v in LAB_V])
