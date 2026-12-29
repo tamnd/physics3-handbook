@@ -2,7 +2,7 @@
 title: Energy in a spin
 ---
 
-In @ex:amo-skater, the skater pulled the arms in and then turned 3.5 times faster, with the same angular momentum. It is the same body, but it now turns much faster. Nothing outside pushed on the skater, and the ice gave almost no grip. This section finds the kinetic energy of the spin before and after the pull, and the place where any new energy comes from.
+In @ex:amo-skater, the skater pulled the arms in and then turned 3.5 times as fast, with the same angular momentum. Nothing outside pushed on the skater, and the ice gave almost no grip. This section finds the kinetic energy of the spin before and after the pull, and the place where any new energy comes from.
 
 ## Kinetic energy at a fixed angular momentum
 
@@ -55,7 +55,7 @@ This answers the Predict of the opening. The skater gains kinetic energy when th
 ::: check chk:amo-spin-energy
 1. A wheel has an angular momentum of \qty{2.0}{kg m^2/s} and a moment of inertia of \qty{0.40}{kg m^2}. Find its rotational kinetic energy.
 2. With no outside torque, a body changes its shape, and its moment of inertia falls from \qty{4.0}{kg m^2} to \qty{2.0}{kg m^2}. By what factor does its rotational kinetic energy change?
-3. Two wheels have the same angular momentum. Wheel A has twice the moment of inertia of wheel B. Which wheel has more rotational kinetic energy, and how many times more?
+3. Two wheels have the same angular momentum. Wheel A has twice the moment of inertia of wheel B. Which wheel has more rotational kinetic energy, and how many times as much?
 4. The pull of the arms of a skater cannot change the angular momentum of the skater, but it changes the kinetic energy. Say why.
-5. A skater with the arms in has \qty{100}{J} of rotational kinetic energy. The skater lets the arms out, and the moment of inertia becomes three times larger. Find the new rotational kinetic energy and the work of the pull of the arms.
+5. A skater with the arms in has \qty{100}{J} of rotational kinetic energy. The skater lets the arms out, and the moment of inertia becomes three times as large. Find the new rotational kinetic energy and the work of the pull of the arms.
 :::

@@ -1,0 +1,96 @@
+# S15, chapter 12, fig:amo-skater (03-amo-spin-energy.md, ex:amo-skater-energy, eq:amo-krot; ex:amo-skater of
+# 02-amo-conservation.md). The skater spins on one skate, seen from above, with no outside net torque about the axis
+# of the spin. The reader sets the moment of inertia I itself (not a place of the arms), from 3.5 kg m^2 with the
+# arms out to 1.0 kg m^2 with the arms in, in steps of 0.1 kg m^2. The angular momentum stays the same at every
+# setting, L = 3.5 kg m^2 x 2 pi x 1.00 rad/s = 21.99 kg m^2/s, which the text rounds to 22.0 (SK_L of _s15_12b.py).
+# Then omega = L / I (eq:amo-conservation), the turns each second are omega / (2 pi), and K_rot = L^2 / (2 I)
+# (eq:amo-krot), so K_rot I = L^2 / 2 at every setting. The hands are drawn at the distance r from the axis of the
+# model I = ARM_IB + ARM_C r^2 of _s15_12b.py (0.78 m out, 0.20 m in). The play button turns the skater at the
+# current omega, at the true rate. The start is the still figs/S15/s15-12-skater.py, panel (a): 6.28 rad/s, 1.00 turn
+# each second, 22.0 kg m^2/s and 69.1 J; with the arms in, 22.0 rad/s, 3.50 turns each second and 242 J. The readout
+# gives omega to 2 decimals (21.99 rad/s with the arms in) and K_rot to 1 decimal (241.8 J); the bars in the drawing
+# give them to three figures, as the text does (22.0 rad/s, 242 J).
+inputs:
+  - key: I
+    label:
+      en: "Moment of inertia of the skater, <var>I</var> (kg m²): 3.5 with the arms out, 1.0 with the arms in"
+      vi: "Mômen quán tính của vận động viên, <var>I</var> (kg m²): 3,5 khi dang tay, 1,0 khi khép tay"
+    min: 1
+    max: 3.5
+    step: 0.1
+    start: 3.5
+readout:
+  - key: I
+    label:
+      en: "Moment of inertia, <var>I</var>"
+      vi: "Mômen quán tính, <var>I</var>"
+    unit: "kg m²"
+    digits: 1
+  - key: w
+    label:
+      en: "Angular velocity, <var>ω</var> = <var>L</var>/<var>I</var>"
+      vi: "Vận tốc góc, <var>ω</var> = <var>L</var>/<var>I</var>"
+    unit: "rad/s"
+    digits: 2
+  - key: n
+    label:
+      en: "Turns each second, <var>ω</var>/(2π)"
+      vi: "Số vòng mỗi giây, <var>ω</var>/(2π)"
+    unit: ""
+    digits: 2
+  - key: L
+    label:
+      en: "Angular momentum, the same at every setting: <var>L</var> = <var>I</var><var>ω</var>"
+      vi: "Mômen động lượng, như nhau ở mọi vị trí: <var>L</var> = <var>I</var><var>ω</var>"
+    unit: "kg m²/s"
+    digits: 1
+  - key: K
+    label:
+      en: "Rotational kinetic energy, <var>K</var><sub>rot</sub> = <var>L</var><sup>2</sup>/(2<var>I</var>)"
+      vi: "Động năng quay, <var>K</var><sub>rot</sub> = <var>L</var><sup>2</sup>/(2<var>I</var>)"
+    unit: "J"
+    digits: 1
+  - key: KI
+    label:
+      en: "The same at every setting: <var>K</var><sub>rot</sub> × <var>I</var> = <var>L</var><sup>2</sup>/2"
+      vi: "Như nhau ở mọi vị trí: <var>K</var><sub>rot</sub> × <var>I</var> = <var>L</var><sup>2</sup>/2"
+    unit: "J kg m²"
+    digits: 1
+  - key: f
+    label:
+      en: "Factor by which <var>I</var> fell from the arms out, 3.5 kg m²/<var>I</var>"
+      vi: "Số lần <var>I</var> giảm so với khi dang tay, 3,5 kg m²/<var>I</var>"
+    unit: ""
+    digits: 2
+  - key: r
+    label:
+      en: "Distance of each hand from the axis"
+      vi: "Khoảng cách từ mỗi bàn tay tới trục quay"
+    unit: "m"
+    digits: 2
+# The say tells three cases apart: the arms all the way out (I = 3.5 kg m^2), all the way in (I = 1.0 kg m^2), and
+# between. Every number in a say is a value of the model.
+say:
+  out:
+    en: "With the arms out, I = {I} kg m² and ω = {w} rad/s, {n} turn each second. Pull the arms in: I falls, ω grows by the same factor, and L stays {L} kg m²/s."
+    vi: "Khi dang tay, I = {I} kg m² và ω = {w} rad/s, tức {n} vòng mỗi giây. Hãy khép tay lại: I giảm, ω tăng lên đúng bấy nhiêu lần, còn L vẫn là {L} kg m²/s."
+  mid:
+    en: "The arms came in part of the way: I fell by a factor of {f}, and ω grew by the same factor, to {w} rad/s. L stays {L} kg m²/s. K_rot is {K} J, more than with the arms out, because the arms did work. Let the arms out, and the spin slows."
+    vi: "Hai tay đã khép vào một phần: I giảm {f} lần, và ω tăng đúng {f} lần, lên {w} rad/s. L vẫn là {L} kg m²/s. K_rot bằng {K} J, lớn hơn khi dang tay, vì hai tay đã thực hiện công. Hãy dang tay ra, và vận động viên quay chậm lại."
+  in:
+    en: "With the arms in, I fell by a factor of {f}, so ω grew by the same factor, to {w} rad/s, {n} turns each second. L stays {L} kg m²/s. K_rot grew to {K} J, because the arms did work. Let the arms out, and the spin slows."
+    vi: "Khi khép tay, I giảm {f} lần, nên ω tăng đúng {f} lần, lên {w} rad/s, tức {n} vòng mỗi giây. L vẫn là {L} kg m²/s. K_rot tăng lên {K} J, vì hai tay đã thực hiện công. Hãy dang tay ra, và vận động viên quay chậm lại."
+checks:
+  # the start, arms out, the still (a) and ex:amo-skater: 6.28 rad/s, 1.00 turn each second, L = 22.0, K = 69.1 J
+  - in: {}
+    out: {I: 3.5, w: 6.283185307179586, n: 1.0, L: 21.991148575128552, K: 69.0872308076255, KI: 241.80530782668927, f: 1.0, r: 0.78, say: out}
+  # arms in, the still (b), ex:amo-skater and ex:amo-skater-energy: 22.0 rad/s, 3.50 turns each second, 242 J
+  - in: {I: 1.0}
+    out: {I: 1.0, w: 21.991148575128552, n: 3.5, L: 21.991148575128552, K: 241.80530782668927, KI: 241.80530782668927, f: 3.5, r: 0.2, say: in}
+  # between: L and K_rot I stay the same at every setting; omega and K_rot grow by the factor by which I falls
+  - in: {I: 3.4}
+    out: {w: 6.46798487503781, n: 1.0294117647058825, L: 21.991148575128552, K: 71.11920818432037, KI: 241.80530782668927, f: 1.0294117647058825, say: mid}
+  - in: {I: 2.0}
+    out: {w: 10.995574287564276, n: 1.75, L: 21.991148575128552, K: 120.90265391334464, KI: 241.80530782668927, f: 1.75, r: 0.517068660817884, say: mid}
+  - in: {I: 1.1}
+    out: {w: 19.991953250116865, n: 3.1818181818181817, L: 21.991148575128552, K: 219.82300711517206, KI: 241.80530782668927, f: 3.1818181818181817, say: mid}

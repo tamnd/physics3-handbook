@@ -19,10 +19,11 @@ ALT = ("Two panels with a diver in the air seen from the side, drawn as a simple
        "is a small circle with a dot at the middle of the body. (a) Layout: the body is straight and the arms lie "
        "along the sides. A short curved arrow in colour, labelled omega 1, goes a little way round the axis. Under "
        "the body: I about 14 kilogram metres squared. (b) Tuck: the knees are pulled up to the chest and the hands "
-       "hold the shins. A curved arrow in colour, labelled omega 2, goes more than half way round the axis. Under "
+       "hold the shins, and the head is bent toward the knees. The arms are drawn thinner, in grey. A curved arrow in colour, labelled omega 2, goes more than half way round the axis. Under "
        "the body: I about 3.5 kilogram metres squared.")
 
-LIMB, TRUNK = 2.4, 5.0                           # widths in points: the arms and legs, the trunk
+LIMB, TRUNK, ARM = 2.4, 5.0, 1.6                 # widths in points: the legs, the trunk, the arms (muted grey)
+HEAD_TUCK = 28.0                                 # (b) the direction from the shoulders to the head, degrees
 TILT = 12.0                                      # (a) the tilt of the straight body, degrees
 SWEEP1 = 50.0                                    # degrees turned in the layout in the drawn time
 SWEEP2 = SWEEP1 * round(DV_I_LAYOUT / DV_I_TUCK)  # four times as far in the tuck
@@ -35,23 +36,37 @@ def rot(p, a):
     return tuple(p[0] * u + p[1] * n)
 
 
+def limb(c, pts, color, width):
+    """A polyline with round caps and round joins: a dot of the line's half width at every point."""
+    pts = [tuple(p) for p in pts]
+    for p, q in zip(pts, pts[1:]):                 # separate segments, so a sharp knee has no long mitre spike
+        c.segment(p, q, color=color, width=width)
+    for p in pts:
+        c.point(p, color=color, r=width / 2)
+
+
 def layout(c):
+    # The front of the body is on the clockwise side of the line from the hips to the shoulders, as in (b), where
+    # the knees come up on that side; so the arm lies on that side too, below the trunk.
     P = {k: rot(v, TILT) for k, v in dict(foot=(-0.86, 0.0), hip=(-0.08, 0.0), sh=(0.44, 0.0), head=(0.56, 0.0),
-                                           hand=(-0.12, 0.075), arm=(0.42, 0.03)).items()}
-    c.segment(P["foot"], P["hip"], color="ink", width=LIMB)
-    c.segment(P["hip"], P["sh"], color="ink", width=TRUNK)
-    c.segment(P["arm"], P["hand"], color="ink", width=LIMB * 0.8)
+                                           hand=(-0.12, -0.075), arm=(0.42, -0.03)).items()}
+    limb(c, [P["foot"], P["hip"]], "ink", LIMB)
+    limb(c, [P["hip"], P["sh"]], "ink", TRUNK)
+    limb(c, [P["arm"], P["hand"]], "muted", ARM)
     c.circle(P["head"], 0.10, color="ink", width=style.VECTOR, fill="white")
 
 
 def tuck(c):
     hip, sh = np.array([-0.12, -0.12]), np.array([0.06, 0.20])
     d = (sh - hip) / np.linalg.norm(sh - hip)
-    head = sh + 0.10 * d
-    knee, foot, hand = (0.24, 0.10), (0.08, -0.20), (0.17, -0.05)
-    c.path([tuple(hip), knee, foot], color="ink", width=LIMB)
-    c.segment(tuple(hip), tuple(sh), color="ink", width=TRUNK)
-    c.segment(tuple(sh - 0.02 * d), hand, color="ink", width=LIMB * 0.8)
+    head = sh + 0.115 * unit(HEAD_TUCK)             # the head bent forward, toward the knees
+    # the thighs folded up against the chest, the shins folded back down, the feet near the seat, the hands on
+    # the shins
+    knee, foot = (0.17, 0.09), (-0.01, -0.16)
+    hand = (foot[0] + 0.75 * (knee[0] - foot[0]), foot[1] + 0.75 * (knee[1] - foot[1]))  # near the knee, clear of the axis
+    limb(c, [hip, knee, foot], "ink", LIMB)
+    limb(c, [hip, sh], "ink", TRUNK)
+    limb(c, [sh - 0.02 * d, hand], "muted", ARM)
     c.circle(tuple(head), 0.09, color="ink", width=style.VECTOR, fill="white")
 
 

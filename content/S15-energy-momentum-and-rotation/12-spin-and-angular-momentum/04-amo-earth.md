@@ -2,7 +2,7 @@
 title: The spinning Earth
 ---
 
-The Earth is a turning body too, with a huge angular momentum. The tides slowly take it away, and the same law explains why a planet moves faster near the Sun.
+The Earth is a turning body too, with a huge angular momentum. The tides slowly pass some of it to the Moon, and the same law explains why a planet moves faster near the Sun.
 
 ## The spin of the Earth
 
@@ -74,7 +74,7 @@ In a short time $\Delta t$, the line from the Sun sweeps a thin triangle with th
 
 At the nearest and the furthest point, the velocity is at right angles to the line from the Sun, so $r_\perp = r$. The mass cancels from $m v_1 r_1 = m v_2 r_2$:
 $$ v_1 r_1 = v_2 r_2 . $$ {#eq:amo-kepler}
-Here $r_1$ and $r_2$ are the distances from the Sun at these points, and $v_1$ and $v_2$ are the speeds there. In @fig:amo-kepler, the planet is three times closer to the Sun at the nearest point, so it moves three times faster there.
+Here $r_1$ and $r_2$ are the distances from the Sun at these points, and $v_1$ and $v_2$ are the speeds there. In @fig:amo-kepler, the nearest point is a third as far from the Sun as the furthest, so the planet moves three times as fast there.
 
 ::: example ex:amo-earth-orbit (The Earth in January and July)
 The Earth is nearest the Sun in early January, at 147.1 million km, and furthest in early July, at 152.1 million km. Its speed at the nearest point is \qty{30.29}{km/s}. Find its speed at the furthest point.
@@ -93,12 +93,12 @@ Check: the NASA fact sheet gives both speeds, \qty{30.29}{km/s} and \qty{29.29}{
 
 ## A spinning wheel
 
-A bicycle wheel that spins fast is hard to tip over. Its angular momentum points along the axle, and a large $L$ needs a large torque to change its direction quickly. At university level, M1 Chapter 9 shows how such a wheel turns slowly sideways under its weight, and M1 Chapter 12 treats orbits.
+Angular momentum has a direction as well as a size: the direction of the axis of the turn. A bicycle wheel that spins fast is hard to tip over. Its angular momentum points along the axle, and a large $L$ needs a large torque to change its direction quickly. At university level, M1 Chapter 9 shows how such a wheel turns slowly sideways under its weight, and M1 Chapter 12 treats orbits.
 
 ::: check chk:amo-earth
 1. The Earth shrinks a little, so that its $I$ falls by 1 % while its $L$ stays the same. Does the day grow longer or shorter, and by about how much?
 2. The Moon moves away by \qty{38.3}{mm} each year. How far does it move in 1000 years?
 3. At \qty{1.8}{ms} per century, after how many years is the day \qty{9}{ms} longer?
 4. Why does the pull of the Sun not change the angular momentum of a planet about the Sun?
-5. A comet passes its nearest point, \qty{1.0e8}{km} from the Sun, at \qty{50}{km/s}. Its furthest point is \qty{5.0e9}{km} from the Sun. Find its speed there.
+5. A comet passes its nearest point, \qty{1.0e8}{km} from the Sun, at \qty{51}{km/s}. Its furthest point is \qty{5.0e9}{km} from the Sun. Find its speed there.
 :::

@@ -253,7 +253,7 @@ CHK_SE = {
     1: f"{2.0 ** 2 / (2 * 0.40):.1f}",                           # L = 2.0 kg m^2/s, I = 0.40 kg m^2: J
     2: f"{4.0 / 2.0:.0f}",                                       # I from 4.0 to 2.0 kg m^2: K_rot times 2
     3: f"{2.0:.0f}",                                             # same L, I_A = 2 I_B: K_B = 2 K_A
-    "5out": f"{100 / 3:.0f}",                                    # 100 J with the arms in, I three times larger
+    "5out": f"{100 / 3:.0f}",                                    # 100 J with the arms in, I three times as large
     "5work": f"{100 / 3 - 100:.0f}",                             # the work of the arms as they go out
 }
 assert abs(0.5 * 0.40 * (2.0 / 0.40) ** 2 - 5.0) < 1e-12
@@ -264,9 +264,11 @@ CHK_EA = {
     "1min": f"{0.01 * EAR_T / 60:.0f}",
     2: f"{MOON_RECEDE * 1000 / 1000:.1f}",                       # 1000 years at 38.3 mm a year, m
     3: f"{9 / 1.8 * 100:.0f}",                                   # 9 ms at 1.8 ms per century, years
-    5: f"{50 * 1.0e8 / 5.0e9:.1f}",                              # a comet: 50 km/s at 1.0e8 km; speed at 5.0e9 km
+    5: f"{51 * 1.0e8 / 5.0e9:.2f}",                              # a comet: 51 km/s at 1.0e8 km; speed at 5.0e9 km
 }
-assert CHK_EA == {1: "862", "1min": "14", 2: "38.3", 3: "500", 5: "1.0"}
+assert CHK_EA == {1: "862", "1min": "14", 2: "38.3", 3: "500", 5: "1.02"}
+# the comet's 51 km/s agrees with energy for these two distances: v1 = sqrt(2 GM r2 / (r1 (r1 + r2)))
+assert abs(math.sqrt(2 * 1.32712e20 * 5.0e12 / (1.0e11 * 5.1e12)) / 1e3 - 51.0) < 0.05
 
 
 # ------------------------------------------------------------------------------------------- shapes

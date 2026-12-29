@@ -1,0 +1,10 @@
+key: nasa2026pointing
+type: web
+authors: [NASA]
+title: Hubble Space Telescope, Pointing Control
+publisher: NASA
+url: https://science.nasa.gov/mission/hubble/observatory/design/pointing-control/
+year: 2026
+accessed: 2026-12-29
+open: true
+note: How the Hubble Space Telescope turns and holds its aim. Four reaction wheel assemblies of about 45 kg each change their speed of spin, and the telescope turns the other way; at its fastest it turns through 90 degrees in about 15 minutes. Gyroscopes that spin at 19 200 rpm sense its turns. S15 Chapter 12 takes from it the reaction wheels and the gyroscopes.
