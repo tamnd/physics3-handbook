@@ -17,7 +17,7 @@ CASES = (2.2, 2.5, 2.8)  # energies in units of hbar omega
 def phase(e, x):
     """The integral of p/hbar from the left turning point to x in the valley of a spring, x in units of x_0."""
     a = math.sqrt(2 * e)
-    return e * (math.asin(x / a) + math.pi / 2) + x * math.sqrt(2 * e - x * x) / 2
+    return e * (math.asin(x / a) + math.pi / 2) + x * math.sqrt(max(2 * e - x * x, 0)) / 2
 
 
 def wave(e, x, side):
