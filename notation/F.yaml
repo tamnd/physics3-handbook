@@ -3116,3 +3116,87 @@ symbols:
     concept: ""
     volume: F7/01-reading-the-past
     local: true
+  - latex: 'e'
+    macro: ""
+    meaning: 'the distance of the equant, and of the Earth or the Sun, from the centre of the circle, in units of its radius; for an ellipse, its eccentricity'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'M'
+    macro: ""
+    meaning: 'the angle of a planet about the equant, which grows at a uniform rate'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: '\pi'
+    macro: ""
+    meaning: 'the daily parallax of a body'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: 'the radius of the Earth'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'd'
+    macro: ""
+    meaning: 'the distance of a body from the centre of the Earth'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'z'
+    macro: ""
+    meaning: 'the zenith angle of a body'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: 'the semi-major axis of an ellipse'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: 'the semi-minor axis of an ellipse'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'x'
+    macro: ""
+    meaning: 'the distance of a moon east of Jupiter, in minutes of arc'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 't'
+    macro: ""
+    meaning: 'the time in days'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: 'the elongation period of a moon'
+    concept: elongation-period
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: 'the coefficient of the sine in the fit of the elongation'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 'B'
+    macro: ""
+    meaning: 'the coefficient of the cosine in the fit of the elongation'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: 'the scatter of the points about a fitted curve'
+    concept: ""
+    volume: F7/02-the-new-astronomy
+    local: true

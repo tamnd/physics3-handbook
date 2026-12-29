@@ -1536,6 +1536,38 @@
     en: [anachronisms]
   home: F7/01-reading-the-past/05-rdp-people
   prerequisites: []
+- id: equant
+  term:
+    en: equant
+    vi: điểm đẳng tốc
+  forms:
+    en: [equants]
+  home: F7/02-the-new-astronomy/01-nas-before-1600
+  prerequisites: [eccentricity]
+- id: tychonic-system
+  term:
+    en: Tychonic system
+    vi: hệ Tycho
+  home: F7/02-the-new-astronomy/01-nas-before-1600
+  prerequisites: []
+- id: vicarious-hypothesis
+  term:
+    en: vicarious hypothesis
+    vi: giả thuyết thay thế
+  home: F7/02-the-new-astronomy/02-nas-mars
+  prerequisites: [equant, opposition]
+- id: bisected-eccentricity
+  term:
+    en: bisected eccentricity
+    vi: tâm sai chia đôi
+  home: F7/02-the-new-astronomy/02-nas-mars
+  prerequisites: [equant, eccentricity]
+- id: elongation-period
+  term:
+    en: elongation period
+    vi: chu kì ly giác
+  home: F7/02-the-new-astronomy/03-nas-moons
+  prerequisites: [elongation]
 - id: marginalisation
   term:
     en: marginalisation
