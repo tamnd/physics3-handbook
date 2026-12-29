@@ -9,7 +9,7 @@ title: Summary
 - In a rocket of proper acceleration $g$, light sent up a height $h$ arrives lower in frequency by $gh/c^2$, and a clock at the top runs fast by the factor $1 + gh/c^2$. For a rocket that keeps its length the factor is exact.
 - On the Earth the same holds: light that climbs $h$ is shifted by $\Delta f/f = -gh/c^2$, and a clock higher by $h$ runs fast by $gh/c^2$. This is the gravitational redshift and the gravitational time dilation. Pound and Rebka measured $2.5 \times 10^{-15}$ over \qty{22.5}{m} in 1960, to about 10 per cent. Optical clocks see it over \qty{33}{cm}.
 - For larger heights $g$ changes, and a clock at $r$ runs fast against a clock at $R$ by $(GM_E/c^2)(1/R - 1/r)$. A clock in a circular orbit gains $(GM_E/c^2)(1/R - 3/(2r))$ against the ground, zero at a height of \qty{3186}{km}.
-- A GPS clock gains \qty{45.7}{\micro s} a day from its height and loses \qty{7.2}{\micro s} from its speed, \qty{38.5}{\micro s} a day in all; left alone the error would reach \qty{11.5}{km} a day. The rule $gh/c^2$ would give \qty{191}{\micro s}. The clocks are set to \qty{10.22999999543}{MHz} before launch, and the receivers correct the effect of the eccentric orbit.
+- A GPS clock gains \qty{45.7}{\micro s} a day from its height and loses \qty{7.2}{\micro s} from its speed, \qty{38.5}{\micro s} a day in all. Without the correction, the error would reach \qty{11.5}{km} a day. The rule $gh/c^2$ would give \qty{191}{\micro s}. The clocks are set to \qty{10.22999999543}{MHz} before launch, and the receivers correct the effect of the eccentric orbit.
 
 ## Symbols
 

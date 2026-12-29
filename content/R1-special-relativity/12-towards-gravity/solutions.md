@@ -134,7 +134,7 @@ title: Solutions
 :::
 
 ::: answer exr:eqv-long-rocket
-(a) $c^2/X_0$. (b) $X_0(\phi_2 - \phi_1)/c$. (c) The ratio of the clocks is $(c^2/g + h)/(c^2/g) = 1 + gh/c^2$. (d) It is less than $g$ by $1.1 \times 10^{-13}$ m/s².
+(a) $c^2/X_0$. (b) $X_0(\phi_2 - \phi_1)/c$. (c) The ratio of the clocks is $(c^2/g + h)/(c^2/g) = 1 + gh/c^2$. (d) It is less than $g$ by \qty{1.1e-13}{m/s^2}.
 :::
 
 ::: hint exr:eqv-long-rocket

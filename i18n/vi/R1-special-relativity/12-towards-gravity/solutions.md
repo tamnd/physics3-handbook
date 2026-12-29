@@ -1,0 +1,196 @@
+---
+title: Lời giải
+source: content/R1-special-relativity/12-towards-gravity/solutions.md
+source_hash: "ecd75006"
+translator: agent
+reviewed_by: ""
+---
+
+## Tự kiểm tra
+
+::: answer chk:eqv-ready
+1. Độ nhanh là $g\tau/c = 0{,}5/0{,}9684 = 0{,}516$. Theo @der:lrt-rocket, tốc độ là $\tanh 0{,}516 = 0{,}475$, tức $0{,}475c$.
+2. Theo @eq:dop-series, phần ấy là $v/c = 30/(2{,}998 \times 10^8) = 1{,}0 \times 10^{-7}$.
+3. Theo @eq:pst-gamma-small, nó chạy chậm đi một phần $v^2/(2c^2) = 3900^2/(2 \times 8{,}988 \times 10^{16}) = 8{,}5 \times 10^{-11}$.
+4. Trên bàn, nó chỉ $g$, khoảng \qty{9.8}{m/s^2}, hướng lên. Trong lúc rơi tự do, nó chỉ không.
+:::
+
+::: answer chk:eqv-acceleration
+1. Ở $0{,}6c$, $\gamma = 1{,}25$ và $\gamma^3 = 1{,}95$. Theo @eq:eqv-proper-acceleration, gia tốc riêng là \qty{1.95e15}{m/s^2}.
+2. Ở $0{,}8c$, $\gamma = 5/3$ và $\gamma^2 = 2{,}78$. Gia tốc kế chỉ \qty{2.78e17}{m/s^2}, hướng vào tâm.
+3. Sau một năm của Trái Đất, $gt/c = 1/0{,}9684 = 1{,}033$. Theo @eq:eqv-speed, $v/c = 1{,}033/\sqrt{1 + 1{,}033^2} = 0{,}718$, tức $0{,}718c$.
+4. Thông điệp cuối cùng rời Trái Đất ở thời điểm $c/(10g) = 0{,}09684$ năm sau lúc xuất phát, tức 35,4 ngày.
+:::
+
+::: answer chk:eqv-principle
+1. Cả hai đều chỉ $g$, khoảng \qty{9.8}{m/s^2}, hướng về phía trần. Không: theo nguyên lí tương đương, không phép đo nào trong một căn phòng nhỏ phân biệt được hai trường hợp.
+2. Ánh sáng cần $30/(2{,}998 \times 10^8) = \qty{1.0e-7}{s}$ để đi qua phòng. Trong thời gian đó, nó rơi $\frac{1}{2}gt^2 = 0{,}5 \times 9{,}81 \times (1{,}0 \times 10^{-7})^2 = \qty{4.9e-14}{m}$.
+3. Không. Cách khối tâm \qty{50}{m}, lực thủy triều gây gia tốc khoảng \qty{1.3e-4}{m/s^2}. Trong một giờ, nó sẽ đẩy cây bút đi $\frac{1}{2} \times 1{,}3 \times 10^{-4} \times 3600^2$, khoảng \qty{840}{m}. Từ rất lâu trước đó, cây bút đã trôi đi và va vào vách: nó di chuyển \qty{0.23}{m} ngay trong phút đầu tiên.
+4. Các hiệu ứng nhỏ lớn dần theo thời gian. Một độ trôi $\frac{1}{2}at^2$, do một gia tốc thủy triều nhỏ $a$, trở nên lớn nếu ta chờ đủ lâu, như ở câu 3.
+:::
+
+::: answer chk:eqv-clocks
+1. Ánh sáng đi xuống một độ cao $h = \qty{30}{m}$. Theo @eq:eqv-rocket-shift, sàn nhận nó với tần số cao hơn một phần $gh/c^2 = 9{,}81 \times 30/(8{,}988 \times 10^{16}) = 3{,}27 \times 10^{-15}$. Tức là cao hơn $4{,}74 \times 10^{14} \times 3{,}27 \times 10^{-15} = \qty{1.55}{Hz}$.
+2. Nhịp chênh nhau $9{,}81 \times 1{,}7/(8{,}988 \times 10^{16}) = 1{,}86 \times 10^{-16}$. Trong 80 năm, tức \qty{2.52e9}{s}, đồng hồ ở đầu nhanh hơn \qty{4.7e-7}{s}, khoảng nửa micrô giây.
+3. Nhịp chênh nhau $9{,}81 \times 300/(8{,}988 \times 10^{16}) = 3{,}27 \times 10^{-14}$. Trong 10 ngày, tức \qty{8.64e5}{s}, đồng hồ nhanh hơn \qty{2.8e-8}{s}, hay \qty{28}{ns}.
+4. Các tia leo lên tới nơi với tần số thấp hơn vạch của chất hấp thụ. Một nguồn chuyển động về phía chất hấp thụ làm tần số của chúng tăng lên nhờ hiệu ứng Doppler. Với tốc độ thích hợp, nó đưa các tia trở lại đúng vạch.
+:::
+
+::: answer chk:eqv-gps
+1. Theo @eq:eqv-shift, nhịp chênh nhau $9{,}81 \times 8800/(8{,}988 \times 10^{16}) = 9{,}6 \times 10^{-13}$. Trong một ngày dài \qty{86400}{s}, đồng hồ nhanh hơn \qty{83}{ns}.
+2. Độ cao cho \qty{47.2}{\micro s} và tốc độ lấy đi \qty{6.5}{\micro s}, nên phần nhanh hơn tổng cộng là \qty{40.7}{\micro s} mỗi ngày.
+3. Ở $r = R$, biểu thức trong ngoặc của @eq:eqv-orbit là $1/R - 3/(2R) = -1/(2R)$. Vậy nhịp là $-GM_E/(2Rc^2) = -4{,}435 \times 10^{-3}/(2 \times 6{,}371 \times 10^6) = -3{,}48 \times 10^{-10}$. Trong một ngày, con số ấy là \qty{-30}{\micro s}.
+4. Quy tắc $gh/c^2$ giả thiết $g$ như nhau ở mọi độ cao. Qua \qty{22.5}{m} của tòa tháp, $g$ thay đổi bảy phần triệu. Qua \qty{20200}{km} lên tới GPS, $g$ giảm xuống còn 0,06 lần giá trị trên mặt đất. Vì thế quy tắc cho phần nhanh hơn lớn gấp bốn lần giá trị đúng.
+:::
+
+## Bài tập
+
+::: answer exr:eqv-ring-electron
+(a) $\gamma = 5870$. (b) \qty{8.99e14}{m/s^2}. (c) \qty{3.10e22}{m/s^2}.
+:::
+
+::: solution exr:eqv-ring-electron
+(a) $\gamma = E/(mc^2) = 3000/0{,}511 = 5870$.
+
+(b) Electron chuyển động với tốc độ $c$, sai khác chưa tới một phần $10^7$. Gia tốc hướng tâm của nó là $v^2/r = (2{,}998 \times 10^8)^2/100 = \qty{8.99e14}{m/s^2}$.
+
+(c) Gia tốc vuông góc với chuyển động. Theo @eq:eqv-proper-acceleration, gia tốc riêng lớn hơn $\gamma^2 = 3{,}45 \times 10^7$ lần, tức \qty{3.10e22}{m/s^2}.
+:::
+
+::: answer exr:eqv-linac
+(a) \qty{3.52e18}{m/s^2}, khoảng $3{,}6 \times 10^{17}\,g$. (b) \qty{3.5e9}{m/s^2}. (c) Khoảng \qty{12}{m/s}.
+:::
+
+::: solution exr:eqv-linac
+(a) Trong hệ quy chiếu mà electron đứng yên ở một thời điểm, điện trường vẫn là \qty{20}{MV/m}. Ở đó lực là $eE$ và định luật Newton nghiệm đúng. Vậy gia tốc riêng là $eE/m = 1{,}602 \times 10^{-19} \times 2{,}0 \times 10^7/(9{,}109 \times 10^{-31}) = \qty{3.52e18}{m/s^2}$. Chia cho $g$, nó bằng $3{,}6 \times 10^{17}$.
+
+(b) Theo @eq:eqv-proper-acceleration, gia tốc trong phòng thí nghiệm bằng gia tốc riêng chia cho $\gamma^3 = 10^9$. Kết quả là \qty{3.5e9}{m/s^2}.
+
+(c) Electron đi qua \qty{1}{m} trong $1/c = \qty{3.34e-9}{s}$. Tốc độ của nó tăng thêm $3{,}5 \times 10^9 \times 3{,}34 \times 10^{-9}$, khoảng \qty{12}{m/s}. Năng lượng của nó tăng thêm \qty{20}{MeV} trên cùng mét ấy, gần như toàn bộ dưới dạng một $\gamma$ lớn hơn.
+:::
+
+::: answer exr:eqv-simultaneity
+(a) $v = c\tanh\phi = c\,ct/X$. (b) Đường thẳng đi qua sự kiện $X = 0$, $t = 0$. (c) Khoảng cách là $c^2/g$.
+:::
+
+::: solution exr:eqv-simultaneity
+(a) Theo @der:lrt-rocket, tốc độ là $c\tanh\phi$. Đường vũ trụ cho $\tanh\phi = \sinh\phi/\cosh\phi = ct/X$. Vậy $v = c\,ct/X$.
+
+(b) Cho tên lửa ở sự kiện $(X_1, ct_1)$. Trục không gian của hệ quy chiếu của nó là đường thẳng $ct - ct_1 = \beta(X - X_1)$, với $\beta = ct_1/X_1$ theo (a). Tại $X = 0$, ta được $ct = ct_1 - (ct_1/X_1)X_1 = 0$. Vậy đường thẳng đi qua sự kiện $X = 0$, $t = 0$.
+
+(c) Dọc theo đường thẳng này, thời gian trong hệ quy chiếu của tên lửa không đổi, nên khoảng cách trong hệ ấy là khoảng của @eq:std-interval. Từ sự kiện gốc tới tên lửa, khoảng ấy bằng $\sqrt{X_1^2 - c^2t_1^2} = c^2/g$ theo @eq:eqv-hyperbola. Điều này đúng ở mọi $\tau$.
+:::
+
+::: answer exr:eqv-andromeda
+(a) $\gamma = 1{,}29 \times 10^6$. (b) 28,6 năm. (c) Khoảng 2 500 002 năm.
+:::
+
+::: solution exr:eqv-andromeda
+(a) Năng lượng của tên lửa tăng thêm $mg$ trên mỗi mét, nên $\gamma = 1 + x/(c^2/g)$. Ở điểm giữa, $x = 1{,}25 \times 10^6$ năm ánh sáng, và $\gamma = 1 + 1{,}25 \times 10^6/0{,}9684 = 1{,}29 \times 10^6$.
+
+(b) Theo @der:lrt-rocket, $\gamma = \cosh(g\tau/c)$. Với $\gamma$ lớn, $g\tau/c = \ln(2\gamma) = \ln(2{,}58 \times 10^6) = 14{,}76$. Vậy nửa chuyến đi kéo dài $0{,}9684 \times 14{,}76 = 14{,}3$ năm theo phi hành đoàn, và cả chuyến đi kéo dài 28,6 năm.
+
+(c) Theo @eq:lrt-rocket, $t = (c/g)\sinh(g\tau/c)$, và với $\gamma$ lớn thì $\sinh$ gần bằng $\cosh$. Vậy nửa chuyến đi kéo dài $0{,}9684 \times 1{,}29 \times 10^6$ năm, tức $1{,}25 \times 10^6$ năm cộng thêm khoảng một năm. Cả chuyến đi kéo dài khoảng 2 500 002 năm. Tên lửa chuyển động với tốc độ gần bằng $c$ trong suốt thời gian, trừ năm đầu và năm cuối.
+:::
+
+::: answer exr:eqv-late-message
+(b) Với $t_e = 0{,}5$ năm: $t = 0{,}767$ năm, theo phi hành đoàn là 0,703 năm. Với $t_e = 0{,}9$ năm: $t = 6{,}82$ năm, theo phi hành đoàn là 2,57 năm. (c) Thời gian tăng lên không giới hạn.
+:::
+
+::: solution exr:eqv-late-message
+(a) Đặt $a = c/g$, đo khoảng cách bằng năm ánh sáng và thời gian bằng năm, để $c = 1$. Thông điệp rời $X = a$ ở thời điểm $t_e$, nên nó đi theo đường $X = a + t - t_e$. Nó gặp tên lửa ở nơi $(a + t - t_e)^2 - t^2 = a^2$. Khai triển, ta được $(a - t_e)^2 + 2t(a - t_e) = a^2$. Vậy $t = [a^2 - (a - t_e)^2]/[2(a - t_e)] = t_e(2a - t_e)/[2(a - t_e)]$.
+
+(b) Với $t_e = 0{,}5$, $t = 0{,}5 \times 1{,}437/(2 \times 0{,}468) = 0{,}767$ năm. Thời gian của phi hành đoàn là $a \operatorname{arsinh}(t/a) = 0{,}9684 \times \operatorname{arsinh} 0{,}792 = 0{,}703$ năm. Với $t_e = 0{,}9$, $t = 0{,}9 \times 1{,}037/(2 \times 0{,}068) = 6{,}82$ năm, và thời gian của phi hành đoàn là $0{,}9684 \times \operatorname{arsinh} 7{,}04 = 2{,}57$ năm.
+
+(c) Mẫu số $a - t_e$ tiến tới không, nên thông điệp tới càng lúc càng muộn. Một thông điệp gửi ở thời điểm $c/g$ hoặc sau đó không bao giờ tới: nó chạy dọc theo chân trời của @fig:eqv-hyperbola hoặc ở phía sau chân trời.
+:::
+
+::: answer exr:eqv-rocket-laser
+(a) Thấp hơn \qty{5.46}{Hz}, tức một phần $1{,}09 \times 10^{-14}$. (b) \qty{0.34}{\micro s}.
+:::
+
+::: solution exr:eqv-rocket-laser
+(a) Ánh sáng leo lên, nên máy dò thấy tần số thấp hơn. Phần ấy là $gh/c^2 = 9{,}81 \times 100/(8{,}988 \times 10^{16}) = 1{,}09 \times 10^{-14}$. Độ dịch là $5{,}0 \times 10^{14} \times 1{,}09 \times 10^{-14} = \qty{5.46}{Hz}$.
+
+(b) Theo @eq:eqv-clock-rate, đồng hồ ở đỉnh chạy nhanh hơn cùng một phần như vậy. Trong một năm, tức \qty{3.156e7}{s}, nó nhanh hơn \qty{3.4e-7}{s}.
+:::
+
+::: answer exr:eqv-tower-down
+(a) Cao hơn, một phần $2{,}46 \times 10^{-15}$. (b) Ra xa chất hấp thụ, với tốc độ \qty{0.74}{\micro m/s}.
+:::
+
+::: solution exr:eqv-tower-down
+(a) Các tia rơi xuống. Theo @eq:eqv-shift với $-h$ thay cho $h$, chúng tới nơi với tần số cao hơn một phần $gh/c^2 = 9{,}81 \times 22{,}5/(8{,}988 \times 10^{16}) = 2{,}46 \times 10^{-15}$.
+
+(b) Một nguồn chuyển động ra xa làm tần số giảm đi một phần $v/c$ (@eq:dop-series). Nó phải chuyển động với tốc độ $v = gh/c = 9{,}81 \times 22{,}5/(2{,}998 \times 10^8) = \qty{7.4e-7}{m/s}$.
+:::
+
+::: answer exr:eqv-sun
+(a) Thấp hơn một phần $2{,}12 \times 10^{-6}$. (b) \qty{636}{m/s}. (c) Dời \qty{1.11}{pm}, về phía bước sóng dài hơn.
+:::
+
+::: solution exr:eqv-sun
+(a) Ở xa Mặt Trời, $1/r$ bằng không. Vậy @eq:eqv-potential cho $GM_\odot/(Rc^2) = 1{,}327 \times 10^{20}/(6{,}957 \times 10^8 \times 8{,}988 \times 10^{16}) = 2{,}12 \times 10^{-6}$. Một đồng hồ trên Mặt Trời chạy chậm đi một phần như vậy, và ánh sáng từ đó tới nơi với tần số thấp hơn cùng một phần.
+
+(b) Độ dịch Doppler là $v/c$, nên $v = 2{,}12 \times 10^{-6} \times 2{,}998 \times 10^8 = \qty{636}{m/s}$.
+
+(c) Bước sóng tăng thêm cùng một phần, tức $525{,}0 \times 2{,}12 \times 10^{-6} = \qty{1.11e-3}{nm}$, hay \qty{1.11}{pm}. Chuyển động của khí ở bề mặt Mặt Trời làm các vạch dịch đi những lượng tương tự, nên phép đo rất khó.
+:::
+
+::: answer exr:eqv-long-rocket
+(a) $c^2/X_0$. (b) $X_0(\phi_2 - \phi_1)/c$. (c) Tỉ số của hai đồng hồ là $(c^2/g + h)/(c^2/g) = 1 + gh/c^2$. (d) Nó nhỏ hơn $g$ một lượng \qty{1.1e-13}{m/s^2}.
+:::
+
+::: hint exr:eqv-long-rocket
+Trong @eq:eqv-hyperbola, số ở vế phải là $(c^2/g)^2$; hãy đọc ra $g$ cho đường hypebol có $X_0$. Ở (b), hãy viết đường vũ trụ theo độ nhanh $\phi$ và tìm $d\tau$ từ khoảng.
+:::
+
+::: solution exr:eqv-long-rocket
+(a) @eq:eqv-hyperbola là đường vũ trụ của một vật có gia tốc riêng $g$, và vế phải của nó là $(c^2/g)^2$. Đường vũ trụ có $X_0$ thì có $X_0$ thay cho $c^2/g$. Vậy gia tốc riêng của nó là $c^2/X_0$.
+
+(b) Viết đường vũ trụ dưới dạng $X = X_0\cosh\phi$, $ct = X_0\sinh\phi$. Khi đó $dX = X_0\sinh\phi\,d\phi$ và $c\,dt = X_0\cosh\phi\,d\phi$. Thời gian của đồng hồ là $c\,d\tau = \sqrt{c^2dt^2 - dX^2} = X_0\,d\phi$. Vậy giữa hai độ nhanh $\phi_1$ và $\phi_2$, đồng hồ đếm được $X_0(\phi_2 - \phi_1)/c$.
+
+(c) Độ nhanh của hệ quy chiếu của tên lửa ở sàn và ở đỉnh là như nhau, vì cả hai nằm trên cùng một đường đồng thời. Sàn có $X_0 = c^2/g$, còn đỉnh có $X_0 = c^2/g + h$. Theo (b), giữa cùng hai đường ấy, hai đồng hồ đếm theo tỉ số $(c^2/g + h)/(c^2/g) = 1 + gh/c^2$. Điều này đúng với mọi $h$.
+
+(d) Theo (a), đỉnh có gia tốc riêng $c^2/(c^2/g + h) = g/(1 + gh/c^2)$. Với $h = \qty{100}{m}$, $gh/c^2 = 1{,}09 \times 10^{-14}$. Vậy gia tốc của đỉnh nhỏ hơn của sàn một lượng $1{,}09 \times 10^{-14} \times 9{,}81 = \qty{1.1e-13}{m/s^2}$.
+:::
+
+::: answer exr:eqv-geostationary
+(a) \qty{51.1}{\micro s}. (b) \qty{4.5}{\micro s}. (c) \qty{46.5}{\micro s}.
+:::
+
+::: solution exr:eqv-geostationary
+(a) Theo @eq:eqv-potential, phần nhanh hơn của nhịp là $4{,}435 \times 10^{-3} \times (1/6{,}371 \times 10^6 - 1/4{,}2164 \times 10^7) = 5{,}91 \times 10^{-10}$. Trong một ngày, con số ấy là \qty{51.1}{\micro s}.
+
+(b) Phần chậm đi của nhịp là $GM_E/(2rc^2) = 4{,}435 \times 10^{-3}/(2 \times 4{,}2164 \times 10^7) = 5{,}26 \times 10^{-11}$, tức \qty{4.5}{\micro s} mỗi ngày. Tốc độ là \qty{3.07}{km/s}.
+
+(c) Phần nhanh hơn tổng cộng là $51{,}1 - 4{,}5 = \qty{46.5}{\micro s}$ mỗi ngày.
+:::
+
+::: answer exr:eqv-orbit-far
+(a) $r = 3R/2$. (b) $3GM_E/(2rc^2)$. (c) $2{,}50 \times 10^{-10}$.
+:::
+
+::: solution exr:eqv-orbit-far
+(a) Biểu thức trong ngoặc của @eq:eqv-orbit, $1/R - 3/(2r)$, bằng không ở $r = 3R/2$.
+
+(b) Theo @eq:eqv-potential, với $r$ thay cho $R$ và đồng hồ ở xa đặt ở vô cùng, một đồng hồ đứng yên ở $r$ chạy chậm hơn đồng hồ ở xa một phần $GM_E/(rc^2)$. Tốc độ trên quỹ đạo, với $v^2 = GM_E/r$, lấy đi thêm $v^2/(2c^2) = GM_E/(2rc^2)$. Tổng là $3GM_E/(2rc^2)$.
+
+(c) Với GPS, $3 \times 4{,}435 \times 10^{-3}/(2 \times 2{,}656 \times 10^7) = 2{,}50 \times 10^{-10}$. Đồng hồ trên mặt đất chạy chậm hơn đồng hồ ở xa một phần $GM_E/(Rc^2) = 6{,}96 \times 10^{-10}$. Hiệu $6{,}96 \times 10^{-10} - 2{,}50 \times 10^{-10} = 4{,}46 \times 10^{-10}$ là nhịp của @eq:eqv-orbit, tức \qty{38.5}{\micro s} mỗi ngày.
+:::
+
+::: answer exr:eqv-thrown-clock
+(b) \qty{3.8e-16}{s}. (c) Đồng hồ được ném.
+:::
+
+::: hint exr:eqv-thrown-clock
+Với $h = ut - \frac{1}{2}gt^2$ và $v = u - gt$, hãy tính $\int_0^T h\,dt$ và $\int_0^T v^2\,dt$ với $T = 2u/g$.
+:::
+
+::: solution exr:eqv-thrown-clock
+(a) Ở độ cao $h$, đồng hồ được ném chạy nhanh hơn một phần $gh/c^2$ (@eq:eqv-clock-rate). Ở tốc độ $v$, nó chạy chậm đi một phần $v^2/(2c^2)$ (@eq:pst-gamma-small). Cả hai đều nhỏ, nên các nhịp cộng lại. Trong cả chuyến bay, nó nhanh hơn một lượng bằng tích phân của $(gh - \frac{1}{2}v^2)/c^2$.
+
+(b) Chuyến bay kéo dài $T = 2u/g$. Số hạng độ cao là $g\int_0^T (ut - \frac{1}{2}gt^2)\,dt = g(uT^2/2 - gT^3/6) = 2u^3/(3g)$. Số hạng tốc độ là $\frac{1}{2}\int_0^T (u - gt)^2\,dt = u^3/(3g)$. Phần nhanh hơn là $u^3/(3gc^2)$. Với $u = \qty{10}{m/s}$, nó bằng $1000/(3 \times 9{,}81 \times 8{,}988 \times 10^{16}) = \qty{3.8e-16}{s}$, trong một chuyến bay dài \qty{2.04}{s} lên cao \qty{5.10}{m}.
+
+(c) Đồng hồ được ném rơi tự do, nên theo nguyên lí tương đương nó là đồng hồ quán tính. Đồng hồ giữ ở độ cao của cú ném luôn bị một bàn tay đẩy lên. Cũng như với cặp sinh đôi của Chương 6, giữa hai sự kiện, đồng hồ quán tính đếm được nhiều thời gian nhất.
+:::

@@ -84,7 +84,7 @@ phbFigure("eqv-rocket", (function () {
           end = [Math.min(XM, TM - te), te + Math.min(XM, TM - te)];
         }
         out.push(arrow("line", "fill", px(0), py(te), px(end[0]), py(end[1])));
-        out.push(tx("lab", px(0) - 26, py(te) + 4, vi ? "tín hiệu" : "flash", "end"));
+        out.push(tx("lab", px(0) - 26, py(te) + 4, vi ? "chớp sáng" : "flash", "end"));
       }
       if (m.x <= XM && m.t <= TM) out.push(dot("dot-a", px(m.x), py(m.t), 4));
       out.push(tx("lab", px(0) + 6, py(TM) + 14, vi ? "Trái Đất" : "Earth", "start"));

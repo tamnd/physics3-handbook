@@ -18,7 +18,7 @@ $$
 $$ {#eq:eqv-potential}
 :::
 
-The right side is the difference of the gravitational potential $-GM_E/r$ of M1 between the two places, divided by $c^2$. For a small height $h = r - R$ it is $GM_E h/(R^2c^2) = gh/c^2$, the rule of @sec:eqv-clocks. For a large height it is smaller, because gravity weakens as the clock climbs. Far from the Earth the gain stops growing. A clock at rest very far away runs fast against the ground by $GM_E/(Rc^2) = 7.0 \times 10^{-10}$, which is \qty{60}{\micro s} a day.
+The right side is the difference of the gravitational potential $-GM_E/r$ of M1 between the two places, divided by $c^2$. For a small height $h = r - R$ it is $GM_E h/(R^2c^2) = gh/c^2$, the rule of @sec:eqv-clocks. For a large height it is smaller, because gravity weakens as the clock climbs. Far from the Earth the gain stops growing. A clock at rest at a great distance runs fast against the ground by $GM_E/(Rc^2) = 7.0 \times 10^{-10}$, which is \qty{60}{\micro s} a day.
 
 ## Speed and height together
 
