@@ -36,8 +36,12 @@ title: Summary
 | $f_0$ | the frequency of an oscillator | @sec:fbk-oscillators |
 | $K$ | the gain of the amplifier of an oscillator; for the howl, the loop gain at the peak of the speaker with the microphone at 1 m | @sec:fbk-oscillators |
 | $\tau$ | the delay once round a loop | @sec:fbk-oscillators |
-| $V_\mathrm{T+}$, $V_\mathrm{T-}$ | the upper and the lower threshold of a Schmitt trigger | @sec:fbk-schmitt |
-| $V_\mathrm{OH}$, $V_\mathrm{OL}$ | the high and the low level of an output | @sec:fbk-schmitt |
-| $R_\mathrm{A}$, $R_\mathrm{B}$ | the two timing resistors of a 555 oscillator | @sec:fbk-555 |
-| $t_\mathrm{H}$, $t_\mathrm{L}$ | the times for which the output of a 555 is high and low in each period | @sec:fbk-555 |
+| $V_\mathrm{T+}$ | the upper threshold of a Schmitt trigger | @sec:fbk-schmitt |
+| $V_\mathrm{T-}$ | the lower threshold of a Schmitt trigger | @sec:fbk-schmitt |
+| $V_\mathrm{OH}$ | the high level of an output | @sec:fbk-schmitt |
+| $V_\mathrm{OL}$ | the low level of an output | @sec:fbk-schmitt |
+| $R_\mathrm{A}$ | the upper timing resistor of a 555 oscillator, from the supply to pin 7 | @sec:fbk-555 |
+| $R_\mathrm{B}$ | the lower timing resistor of a 555 oscillator, from pin 7 to the capacitor | @sec:fbk-555 |
+| $t_\mathrm{H}$ | the time for which the output of a 555 is high in each period | @sec:fbk-555 |
+| $t_\mathrm{L}$ | the time for which the output of a 555 is low in each period | @sec:fbk-555 |
 | $V_\mathrm{d}$ | the voltage across the closed discharge switch of a 555 | @sec:fbk-555 |

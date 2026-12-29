@@ -8371,6 +8371,9 @@ symbols:
     meaning: the hidden volume of the bottle and the tube of a syringe
     volume: T1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the voltage across the closed discharge switch of a 555'
       - scope: E3/03-lenses-mirrors
         meaning: the Abbe number of a glass
   - latex: 'h_\mathrm{e}'
@@ -8413,6 +8416,10 @@ symbols:
     meaning: 'the Birge ratio, $\sqrt{\chi^2/(n - 1)}$'
     concept: birge-ratio
     volume: F2
+    local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the lower timing resistor of a 555 oscillator, from pin 7 to the capacitor'
   - latex: 'u_{12}'
     meaning: 'the covariance of two results, $u(x_1, x_2)$'
     volume: F2
@@ -13370,6 +13377,9 @@ symbols:
     meaning: 'the time at which the steps meet the ground'
     volume: F5
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the time for which the output of a 555 is low in each period'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the transmission of a thin lens'
@@ -14617,6 +14627,36 @@ symbols:
     macro: 'C_\mathrm{d}'
     meaning: 'the capacitance of a photodiode'
     concept: phase-margin
+    volume: E2
+  - latex: 'V_\mathrm{T+}'
+    macro: 'V_\mathrm{T+}'
+    meaning: 'the upper threshold of a Schmitt trigger'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'V_\mathrm{T-}'
+    macro: 'V_\mathrm{T-}'
+    meaning: 'the lower threshold of a Schmitt trigger'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'V_\mathrm{OH}'
+    macro: 'V_\mathrm{OH}'
+    meaning: 'the high level of an output'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'V_\mathrm{OL}'
+    macro: 'V_\mathrm{OL}'
+    meaning: 'the low level of an output'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'R_\mathrm{A}'
+    macro: 'R_\mathrm{A}'
+    meaning: 'the upper timing resistor of a 555 oscillator, from the supply to pin 7'
+    concept: timer-555
+    volume: E2
+  - latex: 't_\mathrm{H}'
+    macro: 't_\mathrm{H}'
+    meaning: 'the time for which the output of a 555 is high in each period'
+    concept: timer-555
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'

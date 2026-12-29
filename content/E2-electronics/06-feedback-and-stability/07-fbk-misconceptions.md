@@ -9,7 +9,7 @@ In everyday speech, feedback is the whine of a microphone near its speaker. In a
 :::
 
 ::: misconception mis:fbk-positive-bad (Positive feedback is bad)
-Positive feedback makes the howl, and it makes an amplifier ring when its phase margin is small. But many circuits need it. The Schmitt trigger uses it to switch firmly and to ignore noise. A noisy ramp that makes a plain comparator switch 27 times makes it switch once (@fig:fbk-chatter). Every oscillator of this chapter, from the Wien bridge to the 555, runs on positive feedback, set up on purpose. Positive feedback is harmful only where nobody planned it.
+Positive feedback makes the howl, and it makes an amplifier ring when its phase margin is small. But many circuits need it. The Schmitt trigger uses it to switch firmly and to ignore noise (@sec:fbk-schmitt). A noisy ramp that makes a plain comparator switch 27 times makes it switch once (@fig:fbk-chatter). Every oscillator of this chapter, from the Wien bridge to the 555, runs on positive feedback, set up on purpose. Positive feedback is harmful only where nobody planned it.
 :::
 
 ::: misconception mis:fbk-loudest (A howl is at the loudest pitch of the speaker)

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E2-electronics/06-feedback-and-stability/summary.md
-source_hash: "1f96ded8"
+source_hash: "61477056"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,8 +40,12 @@ reviewed_by: ""
 | $f_0$ | tần số của một mạch dao động | @sec:fbk-oscillators |
 | $K$ | hệ số khuếch đại của bộ khuếch đại trong một mạch dao động; với tiếng rú, hệ số khuếch đại vòng ở đỉnh của loa khi micrô ở 1 m | @sec:fbk-oscillators |
 | $\tau$ | thời gian trễ đi hết một vòng | @sec:fbk-oscillators |
-| $V_\mathrm{T+}$, $V_\mathrm{T-}$ | ngưỡng trên và ngưỡng dưới của một trigơ Schmitt | @sec:fbk-schmitt |
-| $V_\mathrm{OH}$, $V_\mathrm{OL}$ | mức cao và mức thấp của một đầu ra | @sec:fbk-schmitt |
-| $R_\mathrm{A}$, $R_\mathrm{B}$ | hai điện trở định thời của một mạch dao động 555 | @sec:fbk-555 |
-| $t_\mathrm{H}$, $t_\mathrm{L}$ | thời gian đầu ra của mạch 555 ở mức cao và ở mức thấp trong mỗi chu kì | @sec:fbk-555 |
+| $V_\mathrm{T+}$ | ngưỡng trên của một trigơ Schmitt | @sec:fbk-schmitt |
+| $V_\mathrm{T-}$ | ngưỡng dưới của một trigơ Schmitt | @sec:fbk-schmitt |
+| $V_\mathrm{OH}$ | mức cao của một đầu ra | @sec:fbk-schmitt |
+| $V_\mathrm{OL}$ | mức thấp của một đầu ra | @sec:fbk-schmitt |
+| $R_\mathrm{A}$ | điện trở định thời phía trên của một mạch dao động 555, từ nguồn tới chân 7 | @sec:fbk-555 |
+| $R_\mathrm{B}$ | điện trở định thời phía dưới của một mạch dao động 555, từ chân 7 tới tụ điện | @sec:fbk-555 |
+| $t_\mathrm{H}$ | thời gian đầu ra của mạch 555 ở mức cao trong mỗi chu kì | @sec:fbk-555 |
+| $t_\mathrm{L}$ | thời gian đầu ra của mạch 555 ở mức thấp trong mỗi chu kì | @sec:fbk-555 |
 | $V_\mathrm{d}$ | hiệu điện thế trên khóa xả của mạch 555 khi khóa đóng | @sec:fbk-555 |

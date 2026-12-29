@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/E2-electronics/06-feedback-and-stability/07-fbk-misconceptions.md
-source_hash: "99ec1878"
+source_hash: "c84de253"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Trong lời ăn tiếng nói hằng ngày, hồi tiếp là tiếng rít của m
 :::
 
 ::: misconception mis:fbk-positive-bad (Hồi tiếp dương là có hại)
-Hồi tiếp dương gây ra tiếng rú, và làm một bộ khuếch đại rung khi độ dự trữ pha của nó nhỏ. Nhưng nhiều mạch cần đến nó. Trigơ Schmitt dùng nó để lật dứt khoát và bỏ qua nhiễu. Một tín hiệu dốc có nhiễu làm bộ so sánh thường lật 27 lần thì chỉ làm trigơ lật một lần (@fig:fbk-chatter). Mọi mạch dao động trong chương này, từ cầu Wien tới 555, đều chạy bằng hồi tiếp dương được cố ý tạo ra. Hồi tiếp dương chỉ có hại ở chỗ không ai định có nó.
+Hồi tiếp dương gây ra tiếng rú, và làm một bộ khuếch đại rung khi độ dự trữ pha của nó nhỏ. Nhưng nhiều mạch cần đến nó. Trigơ Schmitt dùng nó để lật dứt khoát và bỏ qua nhiễu (@sec:fbk-schmitt). Một tín hiệu dốc có nhiễu làm bộ so sánh thường lật 27 lần thì chỉ làm trigơ lật một lần (@fig:fbk-chatter). Mọi mạch dao động trong chương này, từ cầu Wien tới 555, đều chạy bằng hồi tiếp dương được cố ý tạo ra. Hồi tiếp dương chỉ có hại ở chỗ không ai định có nó.
 :::
 
 ::: misconception mis:fbk-loudest (Tiếng rú nằm ở cao độ to nhất của loa)
