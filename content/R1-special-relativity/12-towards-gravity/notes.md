@@ -16,9 +16,13 @@ A shift of $2.5 \times 10^{-15}$ seemed far too small for any laboratory until 1
 The first caesium clock of the GPS program flew on the satellite NTS-2 in 1977. For its first 20 days the clock ran without the offset of @sec:eqv-gps, and its rate was measured from the ground. The gain came out at 442.5 parts in $10^{12}$, against 446.5 predicted for that orbit, and the offset was then switched on [@ashby2003].
 :::
 
+::: note {for=history}
+The expeditions of 1919 took three sets of plates [@dyson1920]. The lens of 4 inches at Sobral gave 1.98 arcseconds, and the plates of Principe, taken through cloud, gave 1.61. The large astrographic lens at Sobral gave 0.93. The Sun had warmed its mirror, and the images of its stars were blurred and changed in scale. Dyson, Eddington and Davidson gave those plates little weight. Without them, the two other sets lie near 1.75 arcseconds and far from the half value.
+:::
+
 ## Where it goes
 
-The equivalence principle also bends light, since a ray that crosses an accelerating rocket curves toward its floor. General relativity, in R2, joins the small freely falling frames of @sec:eqv-principle into one curved spacetime. There the rate of a clock follows from the shape of spacetime, for any field and any speed. GPS uses that rule with the shape and the turning of the Earth.
+General relativity, in R2, joins the small freely falling frames of @sec:eqv-principle into one curved spacetime, as @sec:eqv-r2 began to do. It gives the full bend of light, which the eclipse of 1919 measured. There the rate of a clock follows from the shape of spacetime, for any field and any speed. GPS uses that rule with the shape and the turning of the Earth.
 
 ## Other books
 

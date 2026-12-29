@@ -39,6 +39,20 @@ title: Solutions
 4. The rule $gh/c^2$ assumes that $g$ is the same at all heights. Over the \qty{22.5}{m} of the tower it changes by seven parts in a million. Over the \qty{20200}{km} up to GPS it falls to 0.06 of its value at the ground, so the rule overstates the gain by four times.
 :::
 
+::: answer chk:eqv-r2
+1. By @eq:eqv-light-tilt, $\alpha = 9.81 \times 30/(8.988 \times 10^{16}) = 3.27 \times 10^{-15}$ radian.
+2. The bend goes as $1/b$, so it is half the bend at the edge, $0.875/2 = 0.438$ arcsecond. General relativity gives twice that, 0.875 arcsecond.
+3. $\theta = 2 \times 1.327 \times 10^{20}/((8.988 \times 10^{16}) \times (6.371 \times 10^6)) = 4.635 \times 10^{-4}$ radian, which is 95.6 arcseconds. General relativity gives 191 arcseconds.
+4. Each ball falls toward the centre of the Earth, along its own line. A frame that falls with one ball keeps that ball at rest, but the other ball falls along a different line and moves toward it. No single frame follows both lines.
+:::
+
+::: answer chk:eqv-fall-lab
+1. $T = \sqrt{2 \times 0.60/9.81} = \qty{0.350}{s}$. At 200 readings a second, about 70 readings lie below $g/2$.
+2. Zero. The phone is at rest for a moment, so the air does not push it, and only gravity acts on it.
+3. $g = 2 \times 1.00/0.445^2 = \qty{10.1}{m/s^2}$, too high by 3 per cent. A crossing was found late at the start or early at the end.
+4. The air pushes with the force $\tfrac{1}{2}\rho C_\mathrm{d} A v^2$, which grows as the phone speeds up. The reading is this push for each kilogram, $kv^2$.
+:::
+
 ## Exercises
 
 ::: answer exr:eqv-ring-electron
@@ -189,4 +203,94 @@ With $h = ut - \frac{1}{2}gt^2$ and $v = u - gt$, compute $\int_0^T h\,dt$ and $
 (b) The flight lasts $T = 2u/g$. The height term is $g\int_0^T (ut - \frac{1}{2}gt^2)\,dt = g(uT^2/2 - gT^3/6) = 2u^3/(3g)$. The speed term is $\frac{1}{2}\int_0^T (u - gt)^2\,dt = u^3/(3g)$. The gain is $u^3/(3gc^2)$. For $u = \qty{10}{m/s}$, it is $1000/(3 \times 9.81 \times 8.988 \times 10^{16}) = \qty{3.8e-16}{s}$, in a flight of \qty{2.04}{s} that rises \qty{5.10}{m}.
 
 (c) The thrown clock falls freely, so by the equivalence principle it is the inertial one. The clock held at the height of the throw is pushed up by a hand all the time. As with the twins of Chapter 6, the inertial clock between two events counts the most time.
+:::
+
+::: answer exr:eqv-earth-light
+(a) $1.392 \times 10^{-9}$ radian. (b) $2.78 \times 10^{-9}$ radian.
+:::
+
+::: solution exr:eqv-earth-light
+(a) By @eq:eqv-sun-half with $M = M_E$ and $b = R$,
+
+$$
+\theta = \frac{2 \times 3.986 \times 10^{14}}{(8.988 \times 10^{16}) \times (6.371 \times 10^6)} = 1.392 \times 10^{-9} .
+$$
+
+The bend is $1.392 \times 10^{-9}$ radian, which is $2.87 \times 10^{-4}$ arcsecond.
+
+(b) General relativity gives twice as much, $2.78 \times 10^{-9}$ radian.
+:::
+
+::: answer exr:eqv-jupiter
+(a) $3.943 \times 10^{-8}$ radian. (b) 16.3 milliarcseconds. (c) \qty{7.49e10}{m}, which is 108 solar radii.
+:::
+
+::: solution exr:eqv-jupiter
+(a) By @eq:eqv-sun-half with $b$ the radius of Jupiter,
+
+$$
+\theta = \frac{2 \times 1.26687 \times 10^{17}}{(8.988 \times 10^{16}) \times (7.1492 \times 10^7)} = 3.943 \times 10^{-8} .
+$$
+
+(b) General relativity gives twice as much, $7.886 \times 10^{-8}$ radian. Times \num{206265} that is 0.0163 arcsecond, or 16.3 milliarcseconds.
+
+(c) The bend of general relativity by the Sun is $4GM_\odot/(c^2 b)$. With $GM_\odot/c^2 = \qty{1476}{m}$ it equals $7.886 \times 10^{-8}$ for $b = 4 \times 1476/(7.886 \times 10^{-8}) = \qty{7.49e10}{m}$. Divided by \qty{6.957e8}{m}, that is 108 solar radii. The bend goes as $M/b$, and the Sun has 1048 times the mass of Jupiter.
+:::
+
+::: answer exr:eqv-ball-pair
+(a) \qty{3.14}{\micro m}. (b) \qty{1.54e-6}{m/s^2}, and again \qty{3.14}{\micro m}.
+:::
+
+::: solution exr:eqv-ball-pair
+(a) The lines of the two balls meet at the centre of the Earth. So the gap is in proportion to the distance from the centre. After a fall of $h$ the gap is $d(R - h)/R$, smaller by $dh/R = 1.00 \times 20.0/(6.371 \times 10^6) = \qty{3.14e-6}{m}$.
+
+(b) Each ball is at the distance $d/2$ from the middle, and its pull $g$ points to the centre of the Earth. The part of the pull toward the middle is $g(d/2)/R$. So each ball moves toward the other at $gd/R = 9.81 \times 1.00/(6.371 \times 10^6) = \qty{1.54e-6}{m/s^2}$. The fall lasts $t = \sqrt{2h/g} = \qty{2.02}{s}$. In that time the gap shrinks by $\tfrac{1}{2}(gd/R)t^2 = 0.5 \times 1.54 \times 10^{-6} \times 4.08 = \qty{3.14e-6}{m}$.
+
+(c) With $t^2 = 2h/g$, the result of (b) is $\tfrac{1}{2}(gd/R)(2h/g) = dh/R$, the result of (a).
+:::
+
+::: answer exr:eqv-corpuscle
+(a) $p_\perp = 2GMm/(bc)$, and the bend is $p_\perp/(mc) = 2GM/(c^2 b)$. (b) No. (c) Faster than $c$ by 2.1 parts in a million, so yes.
+:::
+
+::: hint exr:eqv-corpuscle
+The part of the pull across the path is $GMmb/r^3$, with $r^2 = b^2 + x^2$ and $x = ct$. In the integral over $x$, put $x = b\tan u$.
+:::
+
+::: solution exr:eqv-corpuscle
+(a) Put the time zero at the point nearest the Sun, so that the particle is at $x = ct$. The part of the pull across the path is $GMmb/(b^2 + x^2)^{3/2}$. The sideways momentum is the integral of this force over the time. With $dt = dx/c$,
+
+$$
+p_\perp = \frac{GMmb}{c} \int_{-\infty}^{\infty} \frac{dx}{(b^2 + x^2)^{3/2}} .
+$$
+
+Put $x = b\tan u$, so that $dx = b\,du/\cos^2 u$ and $b^2 + x^2 = b^2/\cos^2 u$. The integrand becomes $\cos u\,du/b^2$, and $u$ runs from $-\pi/2$ to $\pi/2$. The integral is $2/b^2$, so $p_\perp = 2GMm/(bc)$. The momentum along the path is $mc$. So the bend is $p_\perp/(mc) = 2GM/(c^2 b)$.
+
+(b) The mass cancels, as for every body that falls by Newton's law. Light of any colour, or a particle of any mass, gets the same bend.
+
+(c) By energy, $\tfrac{1}{2}v^2 - GM/b = \tfrac{1}{2}c^2$ at the point nearest the Sun. So $v^2 = c^2(1 + 2GM/(c^2 b))$, and $v$ exceeds $c$ by the fraction $GM/(c^2 b) = 1476/(6.957 \times 10^8) = 2.1 \times 10^{-6}$. The change of speed alters the bend only by a part of this order, so the approximation is good. By Newton's mechanics the particle would move faster than light near the Sun, which relativity forbids. Johann von Soldner found the half value in this way in 1803 [@will2014].
+:::
+
+::: answer exr:eqv-fall-time
+(a) \qty{0.404}{s}. (b) About 81. (c) \qty{0.59}{m/s^2}.
+:::
+
+::: solution exr:eqv-fall-time
+(a) $T = \sqrt{2h/g} = \sqrt{2 \times 0.80/9.81} = \qty{0.404}{s}$.
+
+(b) At 200 a second there are $0.404 \times 200 = 80.8$ readings, so 80 or 81, about 81.
+
+(c) At the end of the fall $v^2 = 2gh = \qty{15.7}{m^2/s^2}$. The reading is $kv^2 = 0.0375 \times 15.7 = \qty{0.59}{m/s^2}$, 6 per cent of $g$.
+:::
+
+::: answer exr:eqv-toss
+(a) \qty{0.40}{s}. (b) \qty{1.98}{m/s}, reading \qty{0.15}{m/s^2}. (c) Only the air pushes the phone in the air. Its small push points down on the way up and up on the way down.
+:::
+
+::: solution exr:eqv-toss
+(a) The phone rises \qty{0.20}{m} in $\sqrt{2 \times 0.20/9.81} = \qty{0.202}{s}$, and falls back in the same time. It is in the air for \qty{0.404}{s}.
+
+(b) It leaves the hand at $v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 0.20} = \qty{1.98}{m/s}$. Then it reads $kv^2 = 0.0375 \times 1.98^2 = \qty{0.147}{m/s^2}$.
+
+(c) The accelerometer reads the push of everything but gravity, for each kilogram. Once the phone leaves the hand, only the air pushes it. The phone slows down on the way up because gravity pulls it, and gravity does not show in the reading. The air pushes against the motion, so down on the way up and up on the way down. The absolute value is about the same in both directions, at the same speed.
 :::
