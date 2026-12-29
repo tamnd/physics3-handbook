@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/11-hyd-misconceptions.md
-source_hash: "922d58b4"
+source_hash: "321285e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Không nguyên tử nào được vẽ nhiều như hiđrô. Phần lớn chỗ 
 Obitan là một hàm trong không gian, không phải là đường chạy. Trạng thái cơ bản có $l = 0$, nên không có gì đi vòng quanh, và một chùm tia trong nam châm cho thấy điều đó [@phipps1927]. Trong một trạng thái dừng, ngay cả mật độ cũng đứng yên. Electron có động năng, nhưng không có đường đi nào ứng với động năng ấy (@sec:hyd-orbitals).
 :::
 
-::: misconception mis:hyd-likely-place (Ở trạng thái cơ bản, vị trí dễ gặp electron nhất nằm cách proton một khoảng $a$)
+::: misconception mis:hyd-likely-place (Ở trạng thái cơ bản, vị trí dễ gặp nhất cách proton một khoảng $a$)
 *Khoảng cách* dễ gặp nhất là $a$. *Vị trí* dễ gặp nhất là ở proton, nơi mật độ lớn nhất. Một lớp vỏ ở khoảng cách $a$ có nhiều chỗ hơn một quả cầu tí hon ở tâm, và tất cả khác biệt nằm ở đó (@sec:hyd-radial).
 :::
 
@@ -24,7 +24,7 @@ Mặt ấy chứa 90 trên 100 phép đo vì có người đã chọn con số 9
 Với một trạng thái s, mật độ lớn nhất ở hạt nhân. Electron của hiđrô ở bên trong proton trong 5 trên $10^{15}$ phép đo. Như thế là ít, nhưng cũng đủ làm các mức dời đi, và với muon thì độ dời ấy đã đo được kích thước của proton. Chỉ với $l \ge 1$ thì mật độ ở tâm mới bằng không (@sec:hyd-relatives).
 :::
 
-::: misconception mis:hyd-cross-node (Ở trạng thái p, electron phải băng qua mặt phẳng không có mật độ để sang nửa bên kia)
+::: misconception mis:hyd-cross-node (Electron p phải băng qua mặt phẳng trống để sang nửa bên kia)
 Câu này hình dung một quả bóng nhỏ lúc nào cũng ở một vị trí. Trạng thái có cả hai nửa cùng một lúc. Phép đo tìm thấy electron ở một trong hai nửa, và trước đó không có vị trí nào mà electron phải rời đi. Với mặt cầu trống của 2s cũng thế (@sec:hyd-radial).
 :::
 

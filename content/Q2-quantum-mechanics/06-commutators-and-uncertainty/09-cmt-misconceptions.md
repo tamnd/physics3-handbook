@@ -24,7 +24,7 @@ This number belongs to pairs like $x$ and $p$ only. In general the limit is half
 There is no bank. $\hat{H}$ commutes with itself, so every energy keeps its probability at every moment (@sec:cmt-conserved). People say it about tunnelling: the particle borrows the energy for the wall. But its energy is the same before, in and behind the wall. Its wave is not zero in the wall, and it needs no loan for that. The time in @eq:cmt-energy-time tells how fast things change, and not for how long a law may be broken.
 :::
 
-::: misconception mis:cmt-same (If two quantities commute, they are the same thing or one causes the other)
+::: misconception mis:cmt-same (Quantities that commute are the same, or one causes the other)
 The place along $x$ and the momentum along $y$ commute, and they have nothing to do with each other. Commuting means only that one does not disturb the other: you can know both (@sec:cmt-compatible). In the four wells the two mirrors commute, and each of them tells something that the other one does not (@fig:cmt-labels).
 :::
 
