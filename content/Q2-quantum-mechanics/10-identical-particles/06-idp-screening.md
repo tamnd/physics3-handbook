@@ -10,7 +10,7 @@ The way out is an old trick of astronomers. The Earth feels the Sun and all othe
 
 There is a circle in this plan. To find the field, you need the clouds. To find the clouds, you need the field. The circle is solved by going round. Guess a field, find the states in it, and fill them from the bottom with two electrons for each function. Then find the new field of these clouds and begin again. After some ten rounds nothing changes any more. Douglas Hartree did this in 1928, with pencil and a hand calculator [@hartree1928].
 
-A cloud that is round is easy to handle. An electron at the distance $r$ feels only the charge that lies closer to the nucleus than itself. This follows from the law of Gauss (@law:gau-gauss). So the electron sees the nucleus with a part of its charge covered. This is called screening. Write its potential energy as $-Z(r)\,e^2/4\pi\varepsilon_0r$. Then $Z(r)$ is the charge that it feels, and @fig:idp-screened (a) shows it for an electron of sodium. Close to the nucleus it is nearly the full 11. At $r = a_0$ only 2.2 are left. Beyond $3a_0$ it is 1: ten electrons cover ten of the eleven protons.
+A cloud that is round is easy to handle. An electron at the distance $r$ feels only the charge that lies closer to the nucleus than itself. This follows from the law of Gauss (@law:gau-gauss). So the electron sees the nucleus with a part of its charge covered. This is called screening. Write its potential energy as $-Z(r)\,e^2/4\pi\varepsilon_0r$. Then $Z(r)$ is the charge that it feels, and @fig:idp-screened (a) shows it for an electron of sodium. Close to the nucleus it is nearly the full 11. At $r = a_0$ only 2.2 are left. Beyond $2a_0$ it is almost exactly 1: ten electrons cover ten of the eleven protons.
 
 ::: figure fig:idp-screened {fig=q2-10-screened width=1}
 Sodium in its own mean field, calculated with a correction for the electron's action on itself [@latter1955]. (a) The charge that an electron feels at the distance $r$, in units of $e$. (b) The probability density of the distance, for the last electron in 3s and in 3p. The shaded strip is the same in both pictures.
@@ -20,7 +20,7 @@ Sodium in its own mean field, calculated with a correction for the electron's ac
 
 In hydrogen the levels 2s and 2p have the same energy. This was an accident of the pure $1/r$ (@sec:hyd-counting). In a screened field the accident is over.
 
-Compare the two states of the last electron of lithium. The core has two electrons in 1s. An electron in 2s has a small inner bump. In 1.5 of 100 measurements you find it closer than $a_0$, and close to the nucleus it feels almost the full charge 3. An electron in 2p is kept out by its angular momentum. It is there in 0.8 of 100 cases, and within half of $a_0$ the ratio is twenty to one. So 2s gets more of the attraction. The measured levels are $\qty{-5.39}{eV}$ for 2s and $\qty{-3.54}{eV}$ for 2p. In hydrogen both lie at $\qty{-3.40}{eV}$.
+Compare the two states of the last electron of lithium. The core has two electrons in 1s. An electron in 2s has a small inner bump. By calculation, you find it closer than $a_0$ in a little more than 1 of 100 measurements. Close to the nucleus it feels almost the full charge 3. An electron in 2p is kept out by its angular momentum. You find it closer than $a_0$ only about half as often. Within half of $a_0$ the ratio is more than twenty to one. So 2s gets more of the attraction. The measured levels are $\qty{-5.39}{eV}$ for 2s and $\qty{-3.54}{eV}$ for 2p. In hydrogen both lie at $\qty{-3.40}{eV}$.
 
 The rule holds in every atom with more than one electron: for the same $n$ the level is lower if $l$ is smaller. The order is s, p, d, f.
 
@@ -49,7 +49,7 @@ In what order are they filled? You would expect the second shell after the first
 @fig:idp-order shows why. In the field of the potassium core the state 3d is kept out by the hill of its angular momentum. It sees one charge and lies at $\qty{-1.7}{eV}$, nearly as in hydrogen. The state 4s is farther out on average, but it dives in and lies at $\qty{-4.3}{eV}$. So 4s wins. The numbers are measured: they are levels of the potassium atom.
 
 ::: figure fig:idp-order {fig=q2-10-order width=1}
-The levels of the outer electrons against the atomic number, calculated in the mean field. The scale is logarithmic. Up to potassium 3d lies high and does not move, because it sees only one charge. Then it falls under 4s within two or three elements.
+The levels of the outer electrons against the atomic number, calculated in the mean field. The scale is logarithmic. Up to potassium 3d lies high and does not move, because it sees only one charge. Then it falls, and at calcium it lies under 4s.
 :::
 
 But look what happens next. With each proton the hill in front of 3d gets less important, and suddenly the state slips inside. There it feels a large charge and falls steeply. In the calculation it passes 4s already at calcium. In nature calcium still takes 4s, and scandium is the first element with an electron in 3d. After that ten elements in a row fill 3d. So "4s lies below 3d" is true for potassium and for calcium, and not for iron.

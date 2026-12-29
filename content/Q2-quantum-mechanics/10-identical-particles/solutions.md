@@ -387,7 +387,7 @@ Use the steps of @der:idp-pairs. The place of the start is now a direction in th
 :::
 
 ::: solution exr:idp-sea-pressure
-(a) Let $N(E) = N(E/E_\mathrm{F})^{3/2}$ be the number below $E$. Between $E$ and $E + \mathrm{d}E$ there are $\frac32N\,E^{1/2}\,\mathrm{d}E/E_\mathrm{F}^{3/2}$ electrons. The mean energy is
+(a) Let $M(E) = N(E/E_\mathrm{F})^{3/2}$ be the number of electrons below $E$. Between $E$ and $E + \mathrm{d}E$ there are $\frac32N\,E^{1/2}\,\mathrm{d}E/E_\mathrm{F}^{3/2}$ electrons. The mean energy is
 $$ \frac{3}{2E_\mathrm{F}^{3/2}}\int_0^{E_\mathrm{F}}E^{3/2}\,\mathrm{d}E = \frac32 \times \frac25\,E_\mathrm{F} = \frac35\,E_\mathrm{F} . $$
 
 (b) $E_\mathrm{F}$ contains $n_\mathrm{e}^{2/3}$, so $U$ goes like $V^{-2/3}$ for a fixed $N$. Then $-\mathrm{d}U/\mathrm{d}V = \frac23U/V = \frac23 \times \frac35n_\mathrm{e}E_\mathrm{F} = \frac25n_\mathrm{e}E_\mathrm{F}$.

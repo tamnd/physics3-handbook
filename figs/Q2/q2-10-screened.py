@@ -21,11 +21,11 @@ def at(v, r):
 
 
 assert near(E["3s"], -5.14, 0.01) and near(level(Z, 3, 1, FIELD), -3.05, 0.01) and near(level(Z, 3, 2, FIELD), -1.52, 0.01)
-assert near(at(FIELD, 1), 2.2, 0.06) and at(FIELD, 3.5) < 1.02
+assert near(at(FIELD, 1), 2.2, 0.06) and at(FIELD, 2) < 1.04
 assert SIZES[Z - 1] == f"{round(top(S), 2)}:3s"
 IN = [i for i in range(len(R)) if 0.02 <= R[i] <= 8.2]
 ALT = ("Picture a: the charge against the distance from 0 to 8 Bohr radii. It starts at 11, falls to 2.2 at 1 and is 1 from about "
-       "3 on. Picture b: the density of the distance. The red curve for 3s has its largest bump at 3.3 and two small ones "
+       "2 on. Picture b: the density of the distance. The red curve for 3s has its largest bump at 3.3 and two small ones "
        "inside, both within the strip from 0 to 1. The black curve for 3p has its largest bump at about 4.5 and one small one inside.")
 
 
