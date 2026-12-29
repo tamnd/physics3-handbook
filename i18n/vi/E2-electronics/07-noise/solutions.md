@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/07-noise/solutions.md
-source_hash: "d2d6d940"
+source_hash: 67a0e2cd
 translator: agent
 reviewed_by: ""
 ---
@@ -266,7 +266,7 @@ nhiễu Johnson của hai điện trở mắc song song.
 
 (b) $12{,}9\,\%/\sqrt{344} = 0{,}70$ %. Dải có một phần ba số khoảng tần số, nên bản ghi phải dài gấp ba lần, $\qty{180}{s}$.
 
-(c) Dưới khoảng $\qty{100}{Hz}$, nhiễu $1/f$ của vi mạch nâng mức nền lên, và các vạch tiếng ù đứng sát nhau. Trên vài kilôhéc, điện dung ở đầu vào cắt nhiễu của các điện trở lớn: với $\qty{1}{MΩ}$, nhiễu giảm còn một nửa ở gần $\qty{9.4}{kHz}$. Một dải rộng hơn sẽ cần hiệu chỉnh cho từng điều ấy, và độ tản mát giảm đi chẳng bao nhiêu: dải của bài thực hành đã chứa 1032 khoảng tần số.
+(c) Dưới khoảng $\qty{100}{Hz}$, nhiễu $1/f$ của vi mạch nâng mức nền lên, và các vạch tiếng ù đứng sát nhau. Trên vài kilôhéc, điện dung ở đầu vào cắt nhiễu của các điện trở lớn: với $\qty{1}{MΩ}$, nhiễu giảm còn một nửa ở gần $\qty{9.4}{kHz}$. Một dải rộng hơn sẽ cần hiệu chỉnh cho từng điều ấy. Cả dải, chừng 20 000 khoảng tần số, sẽ giảm độ tản mát của một bản ghi còn khoảng một phần tư, gần 0,1 %. Nhưng lợi ích ấy chẳng để làm gì: phép hiệu chuẩn đã cho 3,5 % trên $k_\mathrm{B}$, lớn hơn nhiều so với 0,40 % của một bản ghi.
 :::
 
 ::: answer exr:nse-capacitance
@@ -286,7 +286,7 @@ nhiễu Johnson của hai điện trở mắc song song.
 :::
 
 ::: solution exr:nse-hidden-errors
-(a) Một đồng hồ đọc cao 0,6 % làm $K$ lớn quá 0,6 %. Mỗi mật độ tỉ lệ với $K^2$, nên nó ra cao 1,2 %, và $k_\mathrm{B}$ cũng vậy: $1{,}391/1{,}012 = 1{,}374$. Nhiệt độ thật là $\qty{294.45}{K}$, và $k_\mathrm{B}$ là độ dốc chia cho $4T$. Điều đó bớt đi 0,1 %, còn 1,373. Điện dung $\qty{17}{pF}$ nâng độ dốc lên 0,3 %, thành 1,377, tất cả tính bằng đơn vị $\qty{e-23}{J/K}$.
+(a) Một đồng hồ đọc cao 0,6 % làm $K$ lớn quá 0,6 %. Mỗi mật độ tỉ lệ với $K^2$, nên nó ra cao 1,2 %, và $k_\mathrm{B}$ cũng vậy: $1{,}391/1{,}012 = 1{,}374$. Nhiệt độ thật là $\qty{294.45}{K}$, và $k_\mathrm{B}$ là độ dốc chia cho $4T$. Điều đó bớt đi 0,1 %, còn 1,373. Điện dung $\qty{17}{pF}$ nâng độ dốc lên 0,3 %, thành 1,377, tất cả tính bằng đơn vị $10^{-23}\ \mathrm{J/K}$.
 
 (b) Giá trị chính xác là $\qty{1.3806e-23}{J/K}$, nên còn lại 0,25 %. Mức ấy nằm trong độ tản mát của độ dốc. Sai số lớn nhất trong ba sai số là của đồng hồ, như danh sách sai số của bài thực hành đã dự đoán.
 :::

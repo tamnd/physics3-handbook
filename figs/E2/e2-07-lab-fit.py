@@ -41,7 +41,7 @@ ALT = ("Two graphs. (a) The excess noise over the floor, in thousands of nanovol
        "against the resistance from 0 to 1000 kilohms. Six dots at room temperature lie on a straight line through "
        "the origin that reaches about 16.3 at 1 megohm. Two open circles for ice water, at 470 kilohms and 1 megohm, "
        "lie on a second line through the origin, 7.5 percent lower. (b) Eight rows, one for each resistor, the last "
-       "two in ice, against Boltzmann's constant from 1.36 to 1.42 in units of ten to the minus 23 joules per "
+       "two in ice, against Boltzmann's constant from 1.34 to 1.42 in units of ten to the minus 23 joules per "
        "kelvin. Each row has a dot with a horizontal error bar of about 0.006 to 0.009. The dots lie between 1.383 "
        "and 1.407. A solid line at 1.391 marks the fit, and a dashed line at 1.381 the exact value.")
 
@@ -56,18 +56,18 @@ def lab_fit(a, b):
     for name, r, _, ex, _, _ in ROWS:
         f.point(r / 1e3, ex / 1e3, color="ink", hollow="ice" in name, r=1.8)
     a.text(f(700, 16.5), "room", pos="left", size="footnotesize", color="accent")
-    a.text(f(1000, 12.5), "ice", pos="below left", size="footnotesize")
+    a.text(f(1000, 10.5), "ice", pos="below left", size="footnotesize")
     a.caption = r"excess against $R$"
 
-    g = ph.Frame(b, (1.36, 1.42), (0.3, 8.7), box=(0, 0, 2.0, 2.1))
-    g.axes(r"k_\mathrm{B}", "", r"10^{-23}\ J/K", "", xticks=[1.36, 1.38, 1.40, 1.42],
-           xticklabels=["1.36", "1.38", "1.40", "1.42"], yticks=[], grid=False)
+    g = ph.Frame(b, (1.31, 1.42), (0.3, 8.7), box=(0, 0, 2.0, 2.1))
+    g.axes(r"k_\mathrm{B}", "", r"10^{-23}\ J/K", "", xticks=[1.34, 1.38, 1.42],
+           xticklabels=["1.34", "1.38", "1.42"], yticks=[], grid=False)
     b.segment(g(K_SI, 0.3), g(K_SI, 8.7), color="ink", width=style.CTRL, dash="dashed")
     b.segment(g(K_FIT, 0.3), g(K_FIT, 8.7), color="accent", width=style.CTRL)
     for i, ((name, _, _, _, k, e), tex) in enumerate(zip(ROWS, NAMES, strict=True)):
         y = 8 - i
         g.errorbars([k], [y], xerr=[e], color="ink", r=1.8)
-        b.label(g(1.36, y), tex + (r"\ \mathrm{ice}" if "ice" in name else ""), pos="left", size="footnotesize")
+        b.label(g(1.31, y), tex + (r"\ \mathrm{ice}" if "ice" in name else ""), pos="left", size="footnotesize")
     b.text(g(K_SI, 8.7), "exact", pos="above left", size="footnotesize")
     b.text(g(K_FIT, 8.7), "fit", pos="above right", size="footnotesize", color="accent")
     b.caption = r"$k_\mathrm{B}$ from each resistor"

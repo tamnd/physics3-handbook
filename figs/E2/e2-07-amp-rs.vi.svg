@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.91pt" height="147.49pt" viewBox="0 0 374.91 147.49">
-<!-- figure e2-07-amp-rs from figs/E2/e2-07-amp-rs.py, function amp_rs; no label -->
-<metadata id="m3-figure">{"name": "e2-07-amp-rs", "source": "figs/E2/e2-07-amp-rs.py", "function": "amp_rs", "labels": [], "sha256": "ff5d41463e3b9efa4ef54e23f4a7f8d2e546f3f50e4fe8b70d76f6864db37ce7", "sidecar": "12c97eeb51b5da228516a09e8f0ad6661840850d55703f235307de2611c3bbc8", "alt": "Two graphs of noise density against source resistance, both on logarithmic scales, the resistance from 10 ohms to 10 gigaohms. Each shows a flat line for the voltage noise of the amplifier, a steep rising line for its current noise times the resistance, a dashed line of half the slope for the Johnson noise of the source, and a thick curve for the total. For the OPA2134 the thick curve follows the flat line at 8 nanovolts per root hertz up to a few kilohms, then the dashed line up to about a gigohm. For the NE5534A it follows the flat line at 3.5 up to under a kilohm, the dashed line only to about 100 kilohms, and then the steep line."}</metadata>
+<!-- figure e2-07-amp-rs from figs/E2/e2-07-amp-rs.py, function amp_rs; fig:nse-amp-rs -->
+<metadata id="m3-figure">{"name": "e2-07-amp-rs", "source": "figs/E2/e2-07-amp-rs.py", "function": "amp_rs", "labels": ["fig:nse-amp-rs"], "sha256": "e2a50a107630d79ac78e93cf9375e5a6d53c1d6c54fdd38e4f418f2bac1148b8", "sidecar": "12c97eeb51b5da228516a09e8f0ad6661840850d55703f235307de2611c3bbc8", "alt": "Two graphs of noise density against source resistance, both on logarithmic scales, the resistance from 10 ohms to 10 gigaohms. Each shows a flat line for the voltage noise of the amplifier, a steep rising line for its current noise times the resistance, a dashed line of half the slope for the Johnson noise of the source, and a thick curve for the total. For the OPA2134 the thick curve follows the flat line at 8 nanovolts per root hertz up to a few kilohms, then the dashed line up to about a gigohm. For the NE5534A it follows the flat line at 3.5 up to under a kilohm, the dashed line only to about 100 kilohms, and then the steep line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -396,24 +396,24 @@
 <use xlink:href="#glyph-2-0" x="97.653" y="109.07"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="49.33" y="109.056"/>
+<use xlink:href="#glyph-1-1" x="48.031" y="109.79"/>
 </g>
-<path fill="none" stroke-width="0.359" stroke="#1f2328" stroke-miterlimit="10" d="M -70.79 77.1 L -45.4 77.1 " transform="matrix(0.997, 0, 0, -0.997, 125.821, 175.233)"/>
+<path fill="none" stroke-width="0.359" stroke="#1f2328" stroke-miterlimit="10" d="M -70.79 77.1 L -45.4 77.1 " transform="matrix(0.997, 0, 0, -0.997, 124.522, 175.968)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="55.272" y="106.457"/>
-<use xlink:href="#glyph-1-10" x="59.427" y="106.457"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="63.269" y="108.334"/>
+<use xlink:href="#glyph-1-9" x="53.973" y="107.191"/>
+<use xlink:href="#glyph-1-10" x="58.128" y="107.191"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="67.268" y="106.457"/>
+<use xlink:href="#glyph-2-2" x="61.97" y="109.068"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="72.496" y="106.457"/>
+<use xlink:href="#glyph-1-11" x="65.969" y="107.191"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="77.759" y="108.334"/>
+<use xlink:href="#glyph-1-0" x="71.196" y="107.191"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="76.459" y="109.068"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-4" x="35.686" y="29.856"/>

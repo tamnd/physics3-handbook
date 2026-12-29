@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.91pt" height="147.45pt" viewBox="0 0 374.91 147.45">
-<!-- figure e2-07-amp-rs from figs/E2/e2-07-amp-rs.py, function amp_rs; no label -->
-<metadata id="m3-figure">{"name": "e2-07-amp-rs", "source": "figs/E2/e2-07-amp-rs.py", "function": "amp_rs", "labels": [], "sha256": "ff5d41463e3b9efa4ef54e23f4a7f8d2e546f3f50e4fe8b70d76f6864db37ce7", "alt": "Two graphs of noise density against source resistance, both on logarithmic scales, the resistance from 10 ohms to 10 gigaohms. Each shows a flat line for the voltage noise of the amplifier, a steep rising line for its current noise times the resistance, a dashed line of half the slope for the Johnson noise of the source, and a thick curve for the total. For the OPA2134 the thick curve follows the flat line at 8 nanovolts per root hertz up to a few kilohms, then the dashed line up to about a gigohm. For the NE5534A it follows the flat line at 3.5 up to under a kilohm, the dashed line only to about 100 kilohms, and then the steep line."}</metadata>
+<!-- figure e2-07-amp-rs from figs/E2/e2-07-amp-rs.py, function amp_rs; fig:nse-amp-rs -->
+<metadata id="m3-figure">{"name": "e2-07-amp-rs", "source": "figs/E2/e2-07-amp-rs.py", "function": "amp_rs", "labels": ["fig:nse-amp-rs"], "sha256": "e2a50a107630d79ac78e93cf9375e5a6d53c1d6c54fdd38e4f418f2bac1148b8", "alt": "Two graphs of noise density against source resistance, both on logarithmic scales, the resistance from 10 ohms to 10 gigaohms. Each shows a flat line for the voltage noise of the amplifier, a steep rising line for its current noise times the resistance, a dashed line of half the slope for the Johnson noise of the source, and a thick curve for the total. For the OPA2134 the thick curve follows the flat line at 8 nanovolts per root hertz up to a few kilohms, then the dashed line up to about a gigohm. For the NE5534A it follows the flat line at 3.5 up to under a kilohm, the dashed line only to about 100 kilohms, and then the steep line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -378,24 +378,24 @@
 <use xlink:href="#glyph-2-0" x="97.678" y="109.036"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="49.367" y="109.022"/>
+<use xlink:href="#glyph-1-1" x="48.069" y="109.756"/>
 </g>
-<path fill="none" stroke-width="0.359" stroke="#1f2328" stroke-miterlimit="10" d="M -70.79 77.1 L -45.4 77.1 " transform="matrix(0.996, 0, 0, -0.996, 125.838, 175.182)"/>
+<path fill="none" stroke-width="0.359" stroke="#1f2328" stroke-miterlimit="10" d="M -70.79 77.1 L -45.4 77.1 " transform="matrix(0.996, 0, 0, -0.996, 124.539, 175.916)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="55.308" y="106.424"/>
-<use xlink:href="#glyph-1-10" x="59.462" y="106.424"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="63.303" y="108.3"/>
+<use xlink:href="#glyph-1-9" x="54.009" y="107.158"/>
+<use xlink:href="#glyph-1-10" x="58.163" y="107.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="67.301" y="106.424"/>
+<use xlink:href="#glyph-2-2" x="62.004" y="109.034"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="72.527" y="106.424"/>
+<use xlink:href="#glyph-1-11" x="66.002" y="107.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="77.788" y="108.3"/>
+<use xlink:href="#glyph-1-0" x="71.228" y="107.158"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="76.49" y="109.034"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-4" x="35.727" y="29.844"/>

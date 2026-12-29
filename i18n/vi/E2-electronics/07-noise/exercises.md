@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/07-noise/exercises.md
-source_hash: "3aeb0f60"
+source_hash: d48d7b90
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Một bộ khuếch đại nhỏ đặt ở anten có hệ số nhiễu 1,0 dB v
 ## Hai bài thực hành
 
 ::: exercise exr:nse-record-length {level=1 kind=computation}
-Trong @lab:nse-johnson-kb mỗi bản ghi có 60 đoạn dài $\qty{1}{s}$, và dải chứa 1032 khoảng tần số rộng $\qty{1}{Hz}$. (a) Một bản ghi phải dài bao lâu để giá trị trung bình theo dải tản mát 0,20 %? (b) Thu hẹp dải còn từ $\qty{400}{Hz}$ đến $\qty{800}{Hz}$. Bỏ đi các khoảng tần số gần tiếng ù, còn lại 344. Tìm độ tản mát của một bản ghi dài $\qty{60}{s}$, và độ dài đưa nó trở về 0,40 %. (c) Vì sao bài thực hành không dùng cả dải từ $\qty{20}{Hz}$ đến $\qty{20}{kHz}$?
+Trong @lab:nse-johnson-kb mỗi bản ghi có 60 đoạn dài $\qty{1}{s}$, cắt không dùng cửa sổ, và dải chứa 1032 khoảng tần số rộng $\qty{1}{Hz}$. (a) Một bản ghi phải dài bao lâu để giá trị trung bình theo dải tản mát 0,20 %? (b) Thu hẹp dải còn từ $\qty{400}{Hz}$ đến $\qty{800}{Hz}$. Bỏ đi các khoảng tần số gần tiếng ù, còn lại 344. Tìm độ tản mát của một bản ghi dài $\qty{60}{s}$, và độ dài đưa nó trở về 0,40 %. (c) Vì sao bài thực hành không dùng cả dải từ $\qty{20}{Hz}$ đến $\qty{20}{kHz}$?
 :::
 
 ::: exercise exr:nse-capacitance {level=2 kind=computation}

@@ -262,7 +262,7 @@ the Johnson noise of the two in parallel.
 
 (b) $12.9\,\%/\sqrt{344} = 0.70$ %. The band has a third of the bins, so the record must be three times as long, $\qty{180}{s}$.
 
-(c) Below about $\qty{100}{Hz}$ the $1/f$ noise of the chip raises the floor, and the lines of hum stand close together. Above some kilohertz the capacitance at the input cuts the noise of the large resistors: for $\qty{1}{MΩ}$ it falls to half near $\qty{9.4}{kHz}$. A wider band would need a correction for each, and the gain in scatter would be small: the band of the lab already holds 1032 bins.
+(c) Below about $\qty{100}{Hz}$ the $1/f$ noise of the chip raises the floor, and the lines of hum stand close together. Above some kilohertz the capacitance at the input cuts the noise of the large resistors: for $\qty{1}{MΩ}$ it falls to half near $\qty{9.4}{kHz}$. A wider band would need a correction for each. The whole band, some 20 000 bins, would cut the scatter of a record to about a quarter, near 0.1 %. But that gain would be of no use: the calibration already gives 3.5 % on $k_\mathrm{B}$, far above the 0.40 % of a record.
 :::
 
 ::: answer exr:nse-capacitance
@@ -282,7 +282,7 @@ the Johnson noise of the two in parallel.
 :::
 
 ::: solution exr:nse-hidden-errors
-(a) A meter that reads 0.6 % high makes $K$ 0.6 % too large. Each density goes as $K^2$, so it comes out 1.2 % high, and so does $k_\mathrm{B}$: $1.391/1.012 = 1.374$. The true temperature is $\qty{294.45}{K}$, and $k_\mathrm{B}$ is the slope divided by $4T$. That takes off 0.1 %, to 1.373. The capacitance of $\qty{17}{pF}$ raises the slope by 0.3 %, to 1.377, all in units of $\qty{e-23}{J/K}$.
+(a) A meter that reads 0.6 % high makes $K$ 0.6 % too large. Each density goes as $K^2$, so it comes out 1.2 % high, and so does $k_\mathrm{B}$: $1.391/1.012 = 1.374$. The true temperature is $\qty{294.45}{K}$, and $k_\mathrm{B}$ is the slope divided by $4T$. That takes off 0.1 %, to 1.373. The capacitance of $\qty{17}{pF}$ raises the slope by 0.3 %, to 1.377, all in units of $10^{-23}\ \mathrm{J/K}$.
 
 (b) The exact value is $\qty{1.3806e-23}{J/K}$, so 0.25 % remains. That is within the scatter of the slope. The largest of the three errors was the meter, as the error budget of the lab expected.
 :::

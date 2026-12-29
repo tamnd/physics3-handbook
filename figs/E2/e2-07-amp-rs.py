@@ -70,7 +70,7 @@ ALT = ("Two graphs of noise density against source resistance, both on logarithm
 
 @figure("e2-07-amp-rs", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
 def amp_rs(a, b):
-    panel(a, OPA, "OPA2134", 2.2, "below right")
+    panel(a, OPA, "OPA2134", 2.1, "below right")
     a.caption = "a field-effect input"
     panel(b, NE, "NE5534A", 8.5, "below")
     b.caption = "a bipolar input"

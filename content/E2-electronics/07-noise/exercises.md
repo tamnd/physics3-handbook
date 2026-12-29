@@ -85,7 +85,7 @@ A small amplifier at an antenna has a noise figure of 1.0 dB and a power gain of
 ## The two labs
 
 ::: exercise exr:nse-record-length {level=1 kind=computation}
-In @lab:nse-johnson-kb each record has 60 segments of $\qty{1}{s}$, and the band holds 1032 bins of $\qty{1}{Hz}$. (a) How long must a record be for a band mean that scatters by 0.20 %? (b) Narrow the band to $\qty{400}{Hz}$ to $\qty{800}{Hz}$. Leaving out the bins near the hum, 344 remain. Find the scatter of a record of $\qty{60}{s}$, and the length that brings it back to 0.40 %. (c) Why does the lab not use the whole band from $\qty{20}{Hz}$ to $\qty{20}{kHz}$?
+In @lab:nse-johnson-kb each record has 60 segments of $\qty{1}{s}$, cut without a window, and the band holds 1032 bins of $\qty{1}{Hz}$. (a) How long must a record be for a band mean that scatters by 0.20 %? (b) Narrow the band to $\qty{400}{Hz}$ to $\qty{800}{Hz}$. Leaving out the bins near the hum, 344 remain. Find the scatter of a record of $\qty{60}{s}$, and the length that brings it back to 0.40 %. (c) Why does the lab not use the whole band from $\qty{20}{Hz}$ to $\qty{20}{kHz}$?
 :::
 
 ::: exercise exr:nse-capacitance {level=2 kind=computation}
