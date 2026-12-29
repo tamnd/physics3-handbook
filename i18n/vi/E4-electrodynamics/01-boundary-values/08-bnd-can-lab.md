@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một lon trong khay nước"
 source: content/E4-electrodynamics/01-boundary-values/08-bnd-can-lab.md
-source_hash: "00000000"
+source_hash: "78144c01"
 translator: agent
 reviewed_by: ""
 ---

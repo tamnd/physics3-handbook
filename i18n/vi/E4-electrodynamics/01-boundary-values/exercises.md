@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E4-electrodynamics/01-boundary-values/exercises.md
-source_hash: "70209d27"
+source_hash: "4d4cd2c3"
 translator: agent
 reviewed_by: ""
 ---

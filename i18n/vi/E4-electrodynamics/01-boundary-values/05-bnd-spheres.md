@@ -1,7 +1,7 @@
 ---
 title: Quả cầu trong điện trường đều
 source: content/E4-electrodynamics/01-boundary-values/05-bnd-spheres.md
-source_hash: "00000000"
+source_hash: "45a42620"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Trường trong hộp, khe và ống
 source: content/E4-electrodynamics/01-boundary-values/04-bnd-slots.md
-source_hash: "f486d3c2"
+source_hash: "e57635e5"
 translator: agent
 reviewed_by: ""
 ---

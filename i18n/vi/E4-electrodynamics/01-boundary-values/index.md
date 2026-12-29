@@ -1,7 +1,7 @@
 ---
 title: Bài toán biên
 source: content/E4-electrodynamics/01-boundary-values/index.md
-source_hash: "7ced69c8"
+source_hash: "e7bdf3fc"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ảnh điện: góc và quả cầu"
 source: content/E4-electrodynamics/01-boundary-values/02-bnd-images.md
-source_hash: "fadee356"
+source_hash: "ee76d430"
 translator: agent
 reviewed_by: ""
 ---

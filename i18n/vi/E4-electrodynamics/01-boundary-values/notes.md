@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E4-electrodynamics/01-boundary-values/notes.md
-source_hash: "6790fc44"
+source_hash: "782deebc"
 translator: agent
 reviewed_by: ""
 ---

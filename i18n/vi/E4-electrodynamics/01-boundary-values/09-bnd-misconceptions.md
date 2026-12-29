@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E4-electrodynamics/01-boundary-values/09-bnd-misconceptions.md
-source_hash: "00000000"
+source_hash: "084388d2"
 translator: agent
 reviewed_by: ""
 ---

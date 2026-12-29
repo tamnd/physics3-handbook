@@ -1,7 +1,7 @@
 ---
 title: Hình trụ trong điện trường đều
 source: content/E4-electrodynamics/01-boundary-values/06-bnd-cylinders.md
-source_hash: "00000000"
+source_hash: "d3ff5df8"
 translator: agent
 reviewed_by: ""
 ---

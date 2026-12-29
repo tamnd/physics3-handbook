@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-electrodynamics/01-boundary-values/solutions.md
-source_hash: "d3b031fa"
+source_hash: "86191c63"
 translator: agent
 reviewed_by: ""
 ---

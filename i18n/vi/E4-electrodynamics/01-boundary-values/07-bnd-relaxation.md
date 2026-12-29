@@ -1,7 +1,7 @@
 ---
 title: Khay thật trên lưới
 source: content/E4-electrodynamics/01-boundary-values/07-bnd-relaxation.md
-source_hash: "00000000"
+source_hash: "2bc8f239"
 translator: agent
 reviewed_by: ""
 ---

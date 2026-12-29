@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E4-electrodynamics/01-boundary-values/summary.md
-source_hash: "23d789e2"
+source_hash: "c4fba984"
 translator: agent
 reviewed_by: ""
 ---
