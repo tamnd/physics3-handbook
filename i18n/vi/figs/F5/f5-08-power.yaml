@@ -1,0 +1,11 @@
+# The labels of figs/F5/f5-08-power.py in Vietnamese.
+'$\text{step}$': '$\text{bước}$'
+'$\log_{10}\text{error}$': '$\log_{10}\text{sai số}$'
+'carbon': 'cacbon'
+'pure chain': 'chuỗi tinh khiết'
+'change/step': 'thay đổi/bước'
+'tolerance': 'dung sai'
+'(a)~the convergence': '(a)~sự hội tụ'
+'silicon': 'silic'
+'(b)~the local mode': '(b)~mode định xứ'
+'Two plots side by side. Left, log10 of the error, from -16 to 0, against the step on a logarithmic scale from 1 to 10 to the 4. An accent curve, labelled carbon, falls steeply and ends near -13.6 at about 47 steps. A solid black curve, labelled pure chain, falls slowly and ends near -10.5 at about 14 000 steps. A dashed black curve, labelled change/step, lies below it and ends on a dotted horizontal line near -13.4, labelled tolerance. Right, u_n over u_0, from -1 to 1, against n from -10 to 10. An accent dot at 1 over n = 0 is labelled carbon. Black dots, labelled silicon, lie at about -0.27 at n = plus and minus 1, about 0.07 at plus and minus 2, and close to 0 further out, joined by thin lines. Two dashed grey curves, plus and minus 0.27 to the power of the distance from 0, enclose them.': 'Hai đồ thị đặt cạnh nhau. Bên trái, log10 của sai số, từ -16 đến 0, theo số bước trên thang lôgarit từ 1 đến 10 mũ 4. Một đường cong màu nhấn, ghi cacbon, đi xuống dốc và kết thúc gần -13,6 ở khoảng 47 bước. Một đường cong đen liền nét, ghi chuỗi tinh khiết, đi xuống chậm và kết thúc gần -10,5 ở khoảng 14 000 bước. Một đường cong đen nét đứt, ghi thay đổi/bước, nằm dưới nó và kết thúc trên một đường ngang chấm chấm gần -13,4, ghi dung sai. Bên phải, u_n chia cho u_0, từ -1 đến 1, theo n từ -10 đến 10. Một chấm màu nhấn ở 1, trên n = 0, ghi cacbon. Các chấm đen, ghi silic, nằm ở khoảng -0,27 tại n = cộng và trừ 1, khoảng 0,07 tại cộng và trừ 2, và gần 0 ở xa hơn, nối với nhau bằng các đường mảnh. Hai đường cong xám nét đứt, cộng và trừ 0,27 mũ khoảng cách đến 0, bao lấy chúng.'
