@@ -32,7 +32,8 @@ title: Summary
 | $\rho_\text{body}$ | the density of a body, in kg/m³ | @sec:flu-buoyancy |
 | $Q$ | the volume flow rate, in m³/s | @sec:flu-continuity |
 | $v$ | the mean speed of the flow, or the speed of a jet, in m/s | @sec:flu-continuity |
-| $A_1$, $v_1$; $A_2$, $v_2$ | the area of the cross section and the speed at two places of one pipe | @sec:flu-continuity |
+| $A_1$, $v_1$ | the area of the cross section and the speed at the first place of a pipe | @sec:flu-continuity |
+| $A_2$, $v_2$ | the area of the cross section and the speed at the second place of the same pipe | @sec:flu-continuity |
 | $d$ | the diameter of a round cross section, in m | @sec:flu-continuity |
 | $v_0$, $A_0$ | the speed and the area of a stream as it leaves a tap | @sec:flu-continuity |
 | $p_1$, $p_2$ | the pressures at two points of one streamline, in Pa | @sec:flu-bernoulli |
