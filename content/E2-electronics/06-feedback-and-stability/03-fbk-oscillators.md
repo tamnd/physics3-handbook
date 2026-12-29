@@ -63,7 +63,7 @@ Find the frequency of the oscillator and the resistor $R_\mathrm{f}$ that it nee
 $$ f_0 = \frac{1}{2\pi\sqrt{6}\,RC} = \frac{1}{2\pi \times 2.449 \times \qty{10}{kΩ} \times \qty{10}{nF}} = \qty{650}{Hz} . $$
 The third resistor feeds the inverting input, which stays at the reference, so the amplifier gives $-R_\mathrm{f}/R$. The loop gain is $(-R_\mathrm{f}/R)(-1/29) = 1$ for $R_\mathrm{f} = 29R = \qty{290}{kΩ}$.
 
-*Check.* Three sections lose a factor 29, much more than the factor 3 of the Wien network. That is the price of turning the phase with nothing but resistors and capacitors. @ex:fbk-ladder derives the ladder.
+*Check.* Three sections lose a factor 29, much more than the factor 3 of the Wien network. That is the price of turning the phase with nothing but resistors and capacitors. @exr:fbk-ladder derives the ladder.
 :::
 
 ## The howl
