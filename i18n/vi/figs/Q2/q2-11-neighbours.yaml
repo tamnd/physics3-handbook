@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-11-neighbours.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$0.19\,\psi_3$': '$0{,}19\,\psi_3$'
+'sum': 'tổng'
+'exact': 'chính xác'
+'(a)~the parts': '(a)~các phần'
+'(b)~the state with the bump': '(b)~trạng thái khi có cái gờ'
+'Two plots over a box from 0 to 1 nanometre, with a grey strip in the middle for the bump. Picture a: a black arch with the height 1.4, and a low red wave with three half waves, which is negative in the middle. Picture b: a red and a black curve with a dent in the middle, both about 1.2 there and 1.3 at the sides. The black one lies a little lower in the middle.': 'Hai đồ thị trên một cái hộp từ 0 đến 1 nanômét, có một dải xám ở giữa cho cái gờ. Hình a: một vòm đen cao 1,4 và một sóng đỏ thấp gồm ba nửa sóng, âm ở giữa. Hình b: một đường đỏ và một đường đen lõm xuống ở giữa, cả hai khoảng 1,2 ở đó và 1,3 ở hai bên. Ở giữa, đường đen nằm thấp hơn một chút.'

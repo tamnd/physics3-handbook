@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-11-lab-rests.py in Vietnamese.
+'step': 'bước'
+'(a)~the three steps': '(a)~ba bước'
+'(b)~the third step': '(b)~bước thứ ba'
+'Picture a: the rests in gigahertz of six lines after the steps 1, 2 and 3. They start between 2 and 13. After step 2 four of them, in black, lie between minus 3 and 7, and two red ones near minus 22. After step 3 all are close to zero. Picture b: the third step on a finer scale, from minus 2.5 to 1.5. The black dots A to D lie on zero, the red dots E and F at minus 1.04.': 'Hình a: phần dư, tính bằng gigahéc, của sáu vạch sau các bước 1, 2 và 3. Chúng bắt đầu ở giữa 2 và 13. Sau bước 2, bốn phần dư màu đen nằm giữa trừ 3 và 7, và hai phần dư màu đỏ ở gần trừ 22. Sau bước 3, tất cả đều gần không. Hình b: bước thứ ba trên thang nhỏ hơn, từ trừ 2,5 đến 1,5. Các chấm đen từ A đến D nằm ở không, hai chấm đỏ E và F ở trừ 1,04.'

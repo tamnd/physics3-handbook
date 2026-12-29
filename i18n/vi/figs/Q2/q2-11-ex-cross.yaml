@@ -1,0 +1,13 @@
+# The labels of figs/Q2/q2-11-ex-cross.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$0.6$': '$0{,}6$'
+'$0.0$': '$0{,}0$'
+'$1.6$': '$1{,}6$'
+'$3.2$': '$3{,}2$'
+'$-1.6$': '$-1{,}6$'
+'$-3.2$': '$-3{,}2$'
+'Two curves against the magnetic field from 0 to 0.6 tesla, in gigahertz. The upper one comes down from 3.0 to 0.4 at 0.3 tesla and goes up again. The lower one is its mirror image below zero, with its highest point at minus 0.4. Two dashed straight lines cross at 0.3 tesla at zero.': 'Hai đường cong theo từ trường từ 0 đến 0,6 tesla, tính bằng gigahéc. Đường trên hạ từ 3,0 xuống 0,4 tại 0,3 tesla rồi lại đi lên. Đường dưới là ảnh gương của nó ở phía dưới không, với điểm cao nhất ở trừ 0,4. Hai đường thẳng đứt nét cắt nhau ở mức không, tại 0,3 tesla.'

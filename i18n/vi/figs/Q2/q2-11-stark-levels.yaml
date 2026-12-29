@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-11-stark-levels.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'1 state': '1 trạng thái'
+'2 states': '2 trạng thái'
+'Picture a: the shift of the level n equal to 2 against the field from 0 to ten million volts per metre. One line rises to 1.59 milli-electronvolts, one stays at zero and is marked two states, one falls to minus 1.59. Picture b: the level n equal to 1. A curve starts level at zero and bends down to minus 23 nano-electronvolts.': 'Hình a: độ dịch của mức n bằng 2 theo điện trường từ 0 đến mười triệu vôn trên mét. Một đường tăng lên 1,59 milielectronvôn, một đường nằm yên ở không và được ghi hai trạng thái, một đường giảm xuống trừ 1,59. Hình b: mức n bằng 1. Một đường cong bắt đầu nằm ngang ở không và uốn xuống tới trừ 23 nanôelectronvôn.'

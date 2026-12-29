@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-11-step.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'with': 'có bậc'
+'without': 'không có bậc'
+'(a)~the levels': '(a)~các mức'
+'(b)~the lowest state': '(b)~trạng thái thấp nhất'
+'Picture a: a box from 0 to 1 nanometre whose floor is at 0 in the left half and at 1 electronvolt in the right half. Black lines for the levels at 0.71, 2.05 and 3.88 electronvolts, each a little above a grey dashed line at 0.38, 1.50 and 3.38. Picture b: two densities against the place. The grey one is a symmetric hill in the middle with the height 2. The red one is higher and its top lies left of the middle, at 0.38 nanometres.': 'Hình a: một cái hộp từ 0 đến 1 nanômét, đáy nằm ở 0 trong nửa trái và ở 1 electronvôn trong nửa phải. Các vạch đen là các mức ở 0,71, 2,05 và 3,88 electronvôn, mỗi vạch nằm cao hơn một chút so với một vạch đứt nét màu xám ở 0,38, 1,50 và 3,38. Hình b: hai mật độ theo vị trí. Đường xám là một quả đồi đối xứng ở giữa, cao 2. Đường đỏ cao hơn và đỉnh của nó nằm ở bên trái điểm giữa, tại 0,38 nanômét.'

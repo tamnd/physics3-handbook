@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-11-bump.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'0.198': '0,198'
+'0.007': '0,007'
+'0.186': '0,186'
+'Three densities in a box from 0 to 1 nanometre, with one, two and three hills of the height 2. A narrow strip in the middle marks the bump. The red area over the strip is large for the first and the third state, 0.198 and 0.186. For the second state it is a tiny notch at the bottom, 0.007.': 'Ba mật độ trong một cái hộp từ 0 đến 1 nanômét, có một, hai và ba quả đồi cao 2. Một dải hẹp ở giữa đánh dấu cái gờ. Diện tích màu đỏ trên dải ấy lớn với trạng thái thứ nhất và thứ ba, 0,198 và 0,186. Với trạng thái thứ hai, nó là một mẩu tí hon ở dưới đáy, 0,007.'
