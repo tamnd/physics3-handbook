@@ -67,7 +67,7 @@ A free number is a good thing, but it can only choose the best of a *family*. No
 
 ## Where is a guess wrong?
 
-What is wrong with the best Gaussian? @fig:vwk-gauss (b) shows two faults. The true state has a sharp tip at the proton, called a **cusp**. The Gaussian is round there, and its density at the proton is only 0.24 of the true one. And far outside the Gaussian falls off much too fast. The true electron is found beyond $5a_0$ in 28 of 10 000 cases, and the Gaussian gives 3 in a million.
+What is wrong with the best Gaussian? @fig:vwk-gauss (b) shows two faults. The true state has a sharp tip at the proton, called a *cusp*. The Gaussian is round there, and its density at the proton is only 0.24 of the true one. And far outside the Gaussian falls off much too fast. The true electron is found beyond $5a_0$ in 28 of 10 000 cases, and the Gaussian gives 3 in a million.
 
 Here you knew the truth. Can you also find the faults of a guess when nobody knows the true state? You can. A true state satisfies $\hat{H}\psi = E\psi$. So the fraction
 $$ E_\mathrm{loc}(\mathbf{r}) = \frac{\hat{H}\phi}{\phi} $$ {#eq:vwk-local}

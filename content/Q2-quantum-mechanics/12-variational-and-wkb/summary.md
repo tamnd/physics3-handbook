@@ -29,7 +29,8 @@ title: Summary
 | $\zeta$ | charge in the guess for an atom | @sec:vwk-helium |
 | $r_{12}$ | distance of the two electrons | @sec:vwk-helium |
 | $R$ | distance of the two protons | @sec:vwk-bond |
-| $\psi_+$, $\psi_-$ | the two molecular orbitals of two equal atoms | @sec:vwk-bond |
+| $\psi_+$ | the sum of the two atomic states of a molecule | @sec:vwk-bond |
+| $\psi_-$ | the difference of the two atomic states of a molecule | @sec:vwk-bond |
 | $S$ | overlap of the two atomic states | @sec:vwk-bond |
 | $p(x)$ | momentum at the place $x$ | @sec:vwk-wkb |
 | $x_1$, $x_2$ | turning points | @sec:vwk-levels |
