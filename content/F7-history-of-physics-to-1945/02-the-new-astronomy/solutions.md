@@ -216,6 +216,10 @@ The Gregorian date is the Julian date plus ten days in 1610. (a) 29 December plu
 (a) $7.4 \times 0.913 = 6.8$ and $13.2 \times 0.913 = 12.1$ diameters. The cut at 8 lies above Ganymede's reach, with a margin of 1.2 diameters for the scatter of 0.26, and well below Callisto's. (b) $7.4 \times 1.342 = 9.9$ and $13.2 \times 1.342 = 17.7$. A reading of Ganymede near its largest distance would now pass the cut at 8, and the fit would mix two moons. The cut must lie above 9.9 by a few times the scatter and well below 17.7, so that enough points of Callisto pass: about 10.5 to 14. A cut set in diameters is safe only for a known scale, and the scale is what we did not know in advance. (c) $9/14 = 0.64$ and $8/12.03 = 0.67$. Both cuts keep the outer third of the swing, which is why Galileo's rule and the lab's choose the same kind of points.
 :::
 
+::: hint exr:nas-lab-line
+Solve the relation for $\omega = 360°(1/T - 1/T_\mathrm{orb})$. Only $T$ is uncertain here, and a small error $\sigma_T$ changes $1/T$ by $\sigma_T/T^2$.
+:::
+
 ::: answer exr:nas-lab-line
 (a) $\omega = 0.125 \pm \qty{0.060}{°/d}$, 2.1 standard errors from zero. (b) $0.100 \pm \qty{0.207}{°/d}$, half a standard error. (c) $\qty{0.120}{°/d}$. (d) Only if your uncertainty of $T$ is well under 0.06 d.
 :::

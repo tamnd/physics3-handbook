@@ -1,0 +1,6 @@
+# The labels of figs/E4/e4-02-pairs.py in Vietnamese.
+'Four small drawings in two rows, each with two accent arrows, the dipoles, whose centres are a distance r apart, and a number for their energy. (a) The two arrows point the same way along the line that joins them, head to tail: minus 2, with grey arrows pulling them together. (b) They point at each other along the line, head to head: plus 2, with grey arrows pushing them apart. (c) Side by side, both pointing up: plus 1, pushed apart. (d) Side by side, one up and one down: minus 1, pulled together.': 'Bốn hình nhỏ xếp thành hai hàng, mỗi hình có hai mũi tên màu nhấn là hai lưỡng cực, tâm của chúng cách nhau một khoảng r, và một con số cho năng lượng của chúng. (a) Hai mũi tên cùng chỉ một chiều dọc theo đường nối chúng, đầu nối đuôi: âm 2, với các mũi tên xám kéo chúng lại gần nhau. (b) Chúng chỉ vào nhau dọc theo đường nối, đầu đối đầu: dương 2, với các mũi tên xám đẩy chúng ra xa nhau. (c) Đặt cạnh nhau, cả hai cùng chỉ lên: dương 1, bị đẩy ra xa. (d) Đặt cạnh nhau, một chỉ lên và một chỉ xuống: âm 1, bị kéo lại gần.'
+'(a)~head to tail': '(a)~đầu nối đuôi'
+'(b)~head to head': '(b)~đầu đối đầu'
+'(c)~side by side, the same way': '(c)~cạnh nhau, cùng chiều'
+'(d)~side by side, opposite ways': '(d)~cạnh nhau, ngược chiều'

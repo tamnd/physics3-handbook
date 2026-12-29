@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-history-of-physics-to-1945/02-the-new-astronomy/solutions.md
-source_hash: "6cc347dc"
+source_hash: "5ccb126f"
 translator: agent
 reviewed_by: ""
 ---
@@ -218,6 +218,10 @@ Năm 1610, ngày theo lịch Gregorius bằng ngày theo lịch Julius cộng m�
 
 ::: solution exr:nas-lab-cut
 (a) $7{,}4 \times 0{,}913 = 6{,}8$ và $13{,}2 \times 0{,}913 = 12{,}1$ đường kính. Ngưỡng 8 nằm trên tầm xa của Ganymede, với khoảng dư 1,2 đường kính cho độ tản mát 0,26, và thấp hơn hẳn tầm xa của Callisto. (b) $7{,}4 \times 1{,}342 = 9{,}9$ và $13{,}2 \times 1{,}342 = 17{,}7$. Một số đọc của Ganymede gần khoảng cách lớn nhất của nó giờ sẽ vượt ngưỡng 8, và phép khớp sẽ trộn hai mặt trăng. Ngưỡng phải nằm trên 9,9 vài lần độ tản mát và thấp hơn hẳn 17,7, để đủ điểm của Callisto vượt qua: khoảng 10,5 đến 14. Một ngưỡng đặt theo đường kính chỉ an toàn với một thang đo đã biết, mà thang đo lại là điều ta chưa biết trước. (c) $9/14 = 0{,}64$ và $8/12{,}03 = 0{,}67$. Cả hai ngưỡng đều giữ một phần ba bên ngoài của dao động, và vì thế quy tắc của Galileo và quy tắc của bài thực hành chọn cùng một loại điểm.
+:::
+
+::: hint exr:nas-lab-line
+Giải hệ thức để có $\omega = 360°(1/T - 1/T_\mathrm{orb})$. Ở đây chỉ $T$ có độ bất định, và một sai số nhỏ $\sigma_T$ làm $1/T$ thay đổi $\sigma_T/T^2$.
 :::
 
 ::: answer exr:nas-lab-line

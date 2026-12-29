@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/06-fresnel/notes.md
-source_hash: "40517a61"
+source_hash: "86279cdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Năm 1815, David Brewster đo góc phân cực của nhiều vật trong suốt,
 
 ## Đi tiếp đến đâu
 
-Góc Brewster làm phân cực ánh chói và giúp laser giữ lại một phân cực (@sec:frs-brewster). Pha của phản xạ toàn phần tạo nên khối thoi Fresnel. Sóng phù du trong phản xạ toàn phần chiếu sáng một lớp mỏng trong kính hiển vi (@sec:frs-tir). Chương 7 cộng các trường phản xạ từ hai mặt của màng mỏng. Khi đó cần tính đến sự đổi dấu của $r$ ở vật liệu chiết quang hơn. Điều này giải thích thấu kính có lớp phủ và bong bóng xà phòng. Chương 13 cho chiết suất thay đổi theo bước sóng và là số phức trong kim loại, nên gương phản xạ phần lớn ánh sáng. E4 dẫn ra điều kiện biên trong trường hợp tổng quát, khi có điện tích mặt và dòng điện mặt.
+Góc Brewster làm phân cực ánh chói và giúp laser giữ lại một phân cực (@sec:frs-brewster). Pha của phản xạ toàn phần tạo nên khối thoi Fresnel. Sóng phù du trong phản xạ toàn phần chiếu sáng một lớp mỏng trong kính hiển vi (@sec:frs-tir). Chương 7 cộng các trường phản xạ từ hai mặt của màng mỏng. Khi đó cần tính đến sự đổi dấu của $r$ ở vật liệu chiết quang hơn. Điều này giải thích thấu kính có lớp phủ và bong bóng xà phòng. Chương 13 cho chiết suất thay đổi theo bước sóng (@sec:lim-dispersion) và là số phức trong kim loại, nên gương phản xạ phần lớn ánh sáng (@sec:lim-metals). E4 dẫn ra điều kiện biên trong trường hợp tổng quát, khi có điện tích mặt và dòng điện mặt.
 
 ## Dữ liệu
 

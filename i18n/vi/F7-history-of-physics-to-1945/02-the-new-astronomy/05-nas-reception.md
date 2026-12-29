@@ -1,7 +1,7 @@
 ---
 title: Những người đọc đầu tiên
 source: content/F7-history-of-physics-to-1945/02-the-new-astronomy/05-nas-reception.md
-source_hash: "ee1bdde9"
+source_hash: "201f2164"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Electron gắn với lò xo
 source: content/E3-optics/13-light-in-matter/01-lim-lorentz.md
-source_hash: "b928b021"
+source_hash: "1ff2c88b"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Mỗi electron bị dời đi cùng với hạt nhân của nó tạo thành m�
 $$ \tilde{P} = -N_\mathrm{e}e\tilde{x} = \frac{N_\mathrm{e}e^2}{m_\mathrm{e}}\,\frac{\tilde{E}}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} . $$
 E1 đã viết vectơ phân cực của điện môi là $P = \varepsilon_0\chi E$ (@eq:cap-chi). So sánh hai biểu thức, ta được độ cảm điện của các electron
 $$ \chi(\omega) = \frac{\omega_\mathrm{p}^2}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} , \qquad \omega_\mathrm{p}^2 = \frac{N_\mathrm{e}e^2}{\varepsilon_0m_\mathrm{e}} . $$ {#eq:lim-chi}
-Hằng số $\omega_\mathrm{p}$ có đơn vị của tần số góc, như bạn có thể kiểm tra từ đơn vị của $N_\mathrm{e}$, $e$, $\varepsilon_0$ và $m_\mathrm{e}$. Nó tăng theo số electron, và nó cho biết vật đáp ứng trường mạnh đến đâu. Một mục sau, về kim loại, sẽ đặt tên cho nó là tần số plasma.
+Hằng số $\omega_\mathrm{p}$ có đơn vị của tần số góc, như bạn có thể kiểm tra từ đơn vị của $N_\mathrm{e}$, $e$, $\varepsilon_0$ và $m_\mathrm{e}$. Nó tăng theo số electron, và nó cho biết vật đáp ứng trường mạnh đến đâu. Mục về kim loại, @sec:lim-metals, sẽ đặt tên cho nó là tần số plasma.
 
 Bây giờ độ cảm điện là một hàm của tần số, và nói chung là một số phức. Pha của nó cho biết vectơ phân cực trễ so với trường bao nhiêu. @sec:lim-resonance xét trường hợp phức gần cộng hưởng. Ở đây ta xét các tần số cách xa cộng hưởng, nơi $\gamma\omega$ nhỏ so với $|\omega_0^2 - \omega^2|$. Khi đó $\chi$ là số thực.
 
@@ -165,7 +165,7 @@ Mô hình sai vì bốn lí do, và phần lớn trong số đó dẫn tới ph�
 - Trường tại một nguyên tử không phải là trường của sóng. Trong vật đặc, các lưỡng cực lân cận góp thêm trường của riêng chúng. Trường định xứ này làm thay đổi hệ thức giữa $N_\mathrm{e}$ và $n$, và E4, Chương 3, "Trường trong vật chất", sẽ dẫn ra nó.
 - Electron trong nguyên tử tuân theo cơ học lượng tử. Nguyên tử hấp thụ ở tần số của các bước chuyển giữa các mức năng lượng, và lí thuyết lượng tử gán cho mỗi bước chuyển một trọng số. Các trọng số này giải thích vì sao phép khớp chỉ cần 0,37 số electron lớp ngoài. Dù vậy, mô hình vẫn cho đúng dạng của $n(\omega)$, vì một lí do mà các tập về vật lí lượng tử sẽ trình bày.
 
-Như vậy mô hình là một chỉ dẫn tốt, nhưng là một bảng số kém. Một mục sau sẽ khớp công thức Sellmeier, một tổng gồm các số hạng như vậy, với chiết suất đo được.
+Như vậy mô hình là một chỉ dẫn tốt, nhưng là một bảng số kém. @sec:lim-dispersion khớp công thức Sellmeier, một tổng gồm các số hạng như vậy, với chiết suất đo được.
 
 ::: example ex:lim-sunlight (Ánh sáng Mặt Trời làm electron dịch chuyển bao xa)
 Ánh sáng Mặt Trời có độ rọi năng lượng $I = \qty{1000}{W/m^2}$ chiếu vào N-BK7. Coi toàn bộ độ rọi năng lượng đó ở một tần số của ánh sáng vàng, $\omega = \qty{3.20e15}{rad/s}$. Tìm biên độ của trường và biên độ dao động của electron, với cộng hưởng $\omega_0 = \qty{1.93e16}{rad/s}$ của @ex:lim-bk7-resonance.

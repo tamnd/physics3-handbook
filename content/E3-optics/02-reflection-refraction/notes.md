@@ -18,7 +18,7 @@ Daniel Colladon showed light trapped in a jet of water at Geneva in 1841. He wan
 
 ## Where it goes
 
-Chapter 3 applies Snell's law to curved surfaces and finds the images of lenses and curved mirrors. Chapter 6 finds how much light the surface reflects, from the fields of E1. It also shows that a totally reflected wave reaches a short way past the surface, so a second surface close behind it lets light through. Chapter 13 finds the speed of a pulse in glass, and with it the spread that remains in a fibre of one mode. That chapter also explains why the index, and so the deviation of a prism, depends on the colour. Outside this volume, F4 treats the principle of least time as a stationary path in the calculus of variations. Feynman's sum over paths comes back in Q3 as the path integral. E4 treats the fibre as a guide for waves, and B5 uses fibres to look inside the body.
+Chapter 3 applies Snell's law to curved surfaces and finds the images of lenses and curved mirrors. Chapter 6 finds how much light the surface reflects, from the fields of E1. It also shows that a totally reflected wave reaches a short way past the surface, so a second surface close behind it lets light through. Chapter 13 finds the speed of a pulse in glass, and with it the spread that remains in a fibre of one mode (@sec:lim-group). That chapter also explains why the index, and so the deviation of a prism, depends on the colour. Outside this volume, F4 treats the principle of least time as a stationary path in the calculus of variations. Feynman's sum over paths comes back in Q3 as the path integral. E4 treats the fibre as a guide for waves, and B5 uses fibres to look inside the body.
 
 ## Data
 

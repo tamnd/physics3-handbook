@@ -1,0 +1,12 @@
+key: friis1944
+type: article
+authors: [H. T. Friis]
+title: "Noise figures of radio receivers"
+journal: Proceedings of the IRE
+volume: 32
+number: "7"
+year: 1944
+pages: "419-422"
+doi: 10.1109/JRPROC.1944.232049
+open: false
+note: "Friis defines the noise figure of a receiver as the ratio of the signal-to-noise ratio of the source to that at the output, and shows how the noise figures of stages in a chain combine, with each later stage divided by the gain before it. E2 Chapter 7 cites it for the noise figure and the rule for two stages."

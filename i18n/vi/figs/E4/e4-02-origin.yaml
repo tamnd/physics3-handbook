@@ -1,0 +1,7 @@
+# The labels of figs/E4/e4-02-origin.py in Vietnamese.
+'Three small drawings. (a) A plus and a minus charge a distance b apart, and two origins O and O'' below them; thin arrows from each origin to the two charges, and the same arrow p from the minus to the plus charge. (b) A charge q and an origin O at the distance a from it: an arrow a from O to the charge, marked p = q a about O; and beside the charge, p = 0 about q. (c) A vertical line of charges q, q and -2q with the middle charge marked as one origin, where Q_zz = -2 q d^2, and an accent dot a sixth of the way down to -2q marked Q_zz = 0.': 'Ba hình nhỏ. (a) Một điện tích dương và một điện tích âm cách nhau một khoảng b, và hai gốc toạ độ O và O'' ở phía dưới; các đoạn mảnh nối mỗi gốc với hai điện tích, và cùng một mũi tên p đi từ điện tích âm tới điện tích dương. (b) Một điện tích q và một gốc toạ độ O cách nó một khoảng a: mũi tên a đi từ O tới điện tích, ghi p = q a đối với O; còn cạnh điện tích ghi p = 0 đối với q. (c) Ba điện tích q, q và -2q trên một đường thẳng đứng; lấy điện tích ở giữa làm gốc thì Q_zz = -2 q d^2, còn một chấm màu nhấn nằm ở một phần sáu quãng đường từ điện tích giữa xuống -2q ghi Q_zz = 0.'
+'(a)~neutral pair': '(a)~cặp trung hoà'
+'(b)~one charge': '(b)~một điện tích'
+'(c)~line of three': '(c)~ba điện tích thẳng hàng'
+'$\mathbf{p} = q\mathbf{a}\ \text{about}\ O$': '$\mathbf{p} = q\mathbf{a}\ \text{đối với}\ O$'
+'$\mathbf{p} = 0\ \text{about}\ q$': '$\mathbf{p} = 0\ \text{đối với}\ q$'

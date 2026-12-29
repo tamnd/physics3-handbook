@@ -1428,6 +1428,12 @@
     vi: nhiễu nhấp nháy
   home: E2/07-noise/04-nse-flicker
   prerequisites: [noise-spectral-density]
+- id: noise-figure
+  term:
+    en: noise figure
+    vi: hệ số nhiễu
+  home: E2/07-noise/05-nse-amplifiers
+  prerequisites: [johnson-noise, signal-to-noise-ratio, operational-amplifier]
 - id: schmitt-trigger
   term:
     en: Schmitt trigger
@@ -2262,7 +2268,7 @@
     vi: mômen tứ cực điện
   forms:
     en: [electric quadrupole moments, quadrupole moment, quadrupole moments]
-  home: E4/02-multipoles
+  home: E4/02-multipoles/01-mpl-expansion
   prerequisites: [electric-dipole, multipole-expansion-method]
 - id: polarizability
   term:

@@ -5,7 +5,7 @@ description: >-
 slug: computational-physics
 level: undergraduate
 year: 2
-budget: 542  # docs/plan/volumes/F5.md, section 2.3: 504 pages of chapters and 38 of apparatus; chapters 1, 2, 3, 4, 5, 6, 7 and 8 set from their drafts to 38, 34, 40, 42, 34, 46, 36 and 58 (#390)
+budget: 562  # docs/plan/volumes/F5.md, section 2.3: 524 pages of chapters and 38 of apparatus; chapters 1, 2, 3, 4, 5, 6, 7, 8 and 9 set from their drafts to 38, 34, 40, 42, 34, 46, 36, 58 and 48 (#390)
 prerequisites: [F3, M1]
 math3: [C1]
 units: SI

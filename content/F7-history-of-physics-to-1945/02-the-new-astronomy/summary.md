@@ -19,7 +19,7 @@ title: Summary
 | $R$ | the radius of the Earth | @sec:nas-before-1600 |
 | $d$ | the distance of a body from the centre of the Earth | @sec:nas-before-1600 |
 | $z$ | the zenith angle of a body | @sec:nas-before-1600 |
-| $a$ | the semi-major axis of an ellipse | @sec:nas-mars |
+| $a$ | the semi-major axis of an ellipse; for a moon of Jupiter, its largest or mean distance from Jupiter, in diameters of Jupiter | @sec:nas-mars, @sec:nas-marius |
 | $b$ | the semi-minor axis of an ellipse | @sec:nas-mars |
 | $x$ | the distance of a moon east of Jupiter, in minutes of arc | @sec:nas-moons |
 | $t$ | the time in days | @sec:nas-moons |
@@ -30,6 +30,6 @@ title: Summary
 | $T_\mathrm{sid}$ | the sidereal period of a moon, against the stars | @sec:nas-marius |
 | $T_\mathrm{syn}$ | the synodic period of a moon, against the line from the Sun through Jupiter | @sec:nas-marius |
 | $T_\mathrm{J}$ | the period of Jupiter round the Sun | @sec:nas-marius |
-| $a$ | for a moon of Jupiter, its largest or mean distance from Jupiter in diameters of Jupiter | @sec:nas-marius |
-| $C$, $k$ | the factor and the power in the law $T = C a^k$ | @sec:nas-marius |
+| $C$ | the factor in the law $T = C a^k$ | @sec:nas-marius |
+| $k$ | the power in the law $T = C a^k$ | @sec:nas-marius |
 | $u$ | the farthest point from Jupiter on a night of the lab, in diameters, east positive | @sec:nas-moons-lab |

@@ -3895,6 +3895,16 @@ entries:
     vi: tính tương đối của sự đồng thời
     home: R1
     source: university textbooks
+  - en: gravitational redshift
+    vi: dịch chuyển đỏ do hấp dẫn
+    home: R1
+    source: university textbooks
+    note: the lower frequency of light that climbs in a field of gravity, gh/c^2 over a small height
+  - en: gravitational time dilation
+    vi: sự giãn thời gian do hấp dẫn
+    home: R1
+    source: university textbooks
+    note: the slower rate of a clock lower in a field of gravity, against a clock higher up
   - en: fine-structure constant
     vi: hằng số cấu trúc tinh tế
     home: Q4
@@ -6808,6 +6818,10 @@ entries:
     vi: phương pháp bootstrap
     home: F6
     source: translation of the English term
+  - en: jackknife method
+    vi: phương pháp jackknife
+    home: F6
+    source: translation of the English term
     kept: true
     note: the English word is kept, as in Vietnamese statistics texts
   - en: leapfrog
@@ -7709,6 +7723,16 @@ entries:
     home: E2
     source: university textbooks
     note: lines of the mains frequency and its multiples in a spectrum
+  - en: noise figure
+    vi: hệ số nhiễu
+    home: E2
+    source: university textbooks
+    note: 10 log10 F in decibels; radio books also say hệ số tạp âm
+  - en: noise factor
+    vi: thừa số nhiễu
+    home: E2
+    source: university textbooks
+    note: the ratio F, the total noise at the input over the Johnson noise of the source at 290 K
   - en: old unit
     vi: đơn vị đo cổ
     home: F7

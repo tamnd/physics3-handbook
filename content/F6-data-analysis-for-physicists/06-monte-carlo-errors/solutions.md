@@ -29,6 +29,18 @@ title: Solutions
 3. By $\sqrt{2\tau_\mathrm{int}} = 10$.
 :::
 
+::: answer chk:mce-jackknife
+1. 40 values, each from 39 readings.
+2. $\sigma_\mathrm{J} = \sqrt{N - 1} \times 0.03 = 3 \times 0.03 = 0.09$.
+3. $b_\mathrm{J} = 19 \times 0.01 = 0.19$, so the corrected value is $5.00 - 0.19 = 4.81$.
+:::
+
+::: answer chk:mce-failures
+1. No. The blocks should hold at least $20\,\tau_\mathrm{int} = 400$ steps. Blocks of 50 steps cut through the correlation and give an error that is too small.
+2. The median of 14 values is the mean of the seventh and the eighth. Leaving out a reading below the median gives 2.03 s, and leaving out any other gives 2.015 s.
+3. $1 - (1 - 1/200)^{200} = 1 - 0.367 = 0.633$.
+:::
+
 ## Correlated samples
 
 ::: answer exr:mce-predict-check
@@ -157,4 +169,96 @@ Each bootstrap draw is at most $v$ with the probability $n_v/15$, where $n_v$ is
 
 ::: solution exr:mce-block-bootstrap
 (a) Resampling ignores the order of the points. By @exr:mce-boot-factor the bootstrap error of the mean is $\sqrt{(N - 1)/N}\, s/\sqrt{N}$, which for large $N$ is the naive $s/\sqrt{N}$. (b) For the timid chain, $3.58/\sqrt{10^6} = 0.0036$, against 0.079 from $\hat\tau$. The ratio is 22, close to $\sqrt{2 \times 241} = 21.9$. (c) The mean of the chain is the mean of the $n$ block means $m_j$. A sample of $n$ blocks drawn with replacement has a mean whose bootstrap variance is, by @exr:mce-boot-factor applied to the $m_j$, $(n - 1)s_m^2/n^2$. For blocks much longer than $\tau_\mathrm{int}$ the block means are nearly independent, and this is $\epsilon(b)^2$ of @eq:mce-blocks, up to the factor $(n - 1)/n$.
+:::
+
+## The jackknife
+
+::: answer exr:mce-jack-mean
+(a) Subtract $\bar x$ from $(N\bar x - x_i)/(N - 1)$. (b) The deviations $x_i - \bar x$ sum to zero. (c) $\sigma_\mathrm{J}^2 = \sum_i (x_i - \bar x)^2/(N(N - 1)) = s^2/N$.
+:::
+
+::: solution exr:mce-jack-mean
+(a) Without $x_i$ the sum of the readings is $N\bar x - x_i$, so $\bar x_{(i)} = (N\bar x - x_i)/(N - 1)$. Then $\bar x_{(i)} - \bar x = (N\bar x - x_i - (N - 1)\bar x)/(N - 1) = -(x_i - \bar x)/(N - 1)$. (b) Summed over $i$, the right side gives $-\sum_i (x_i - \bar x)/(N - 1) = 0$. So $\bar\theta_{(\cdot)} = \bar x = \theta$, and $b_\mathrm{J} = (N - 1)(\bar x - \bar x) = 0$. The mean has no bias, and the jackknife finds none. (c) By (a) and (b), $\theta_{(i)} - \bar\theta_{(\cdot)} = -(x_i - \bar x)/(N - 1)$. Then @eq:mce-jack-error gives $\sigma_\mathrm{J}^2 = \frac{N - 1}{N} \sum_i \frac{(x_i - \bar x)^2}{(N - 1)^2} = \frac{1}{N} \frac{\sum_i (x_i - \bar x)^2}{N - 1} = \frac{s^2}{N}$.
+:::
+
+::: hint exr:mce-jack-var
+Without $x_i$ the mean moves to $\bar x - d_i/(N - 1)$, and the other deviations sum to $-d_i$.
+:::
+
+::: answer exr:mce-jack-var
+(a) Expand the squares of $d_j + d_i/(N - 1)$ over $j \ne i$. (b) The mean is $S(N - 2)/(N - 1)^2$. (c) $\theta_\mathrm{J} = S/N + S/(N(N - 1)) = S/(N - 1)$, and $b_\mathrm{J} = -0.00018648$ s$^2$.
+:::
+
+::: solution exr:mce-jack-var
+(a) By @exr:mce-jack-mean the mean without $x_i$ is $\bar x - d_i/(N - 1)$. The other readings deviate from it by $d_j + d_i/(N - 1)$. The sum of their squares is $\sum_{j \ne i} d_j^2 + \frac{2 d_i}{N - 1}\sum_{j \ne i} d_j + \frac{d_i^2}{N - 1}$. The first sum is $S - d_i^2$ and the second is $-d_i$. The total is $S - d_i^2 - d_i^2/(N - 1) = S - N d_i^2/(N - 1)$. (b) The jackknife value is $\theta_{(i)} = [S - N d_i^2/(N - 1)]/(N - 1)$. The mean of $d_i^2$ over $i$ is $S/N$, so $\bar\theta_{(\cdot)} = [S - S/(N - 1)]/(N - 1) = S(N - 2)/(N - 1)^2$. Then $b_\mathrm{J} = (N - 1)[S(N - 2)/(N - 1)^2 - S/N] = S\,\frac{N(N - 2) - (N - 1)^2}{N(N - 1)} = -\frac{S}{N(N - 1)}$. (c) $\theta_\mathrm{J} = S/N + S/(N(N - 1)) = S/(N - 1) = s^2$. For the 15 periods $S = 15 \times 0.0026107 = 0.039161$ s$^2$, and $b_\mathrm{J} = -0.039161/210 = -0.00018648$ s$^2$.
+:::
+
+::: answer exr:mce-g-bias
+(a) $g'' = 6g/T^2$. (b) 0.00132 m/s$^2$ and 0.130 m/s$^2$, a ratio of 0.010. (c) 6.7 percent.
+:::
+
+::: solution exr:mce-g-bias
+(a) The derivatives are $g' = -8\pi^2 L/T^3 = -2g/T$ and $g'' = 24\pi^2 L/T^4 = 6g/T^2$. To second order, $g(\bar T) = g(\mu) + g'(\mu)(\bar T - \mu) + \tfrac12 g''(\mu)(\bar T - \mu)^2$. The linear term has the mean zero, and the square has the mean $\sigma_{\bar T}^2$. So the mean of $g(\bar T)$ exceeds $g(\mu)$ by $3g\,\sigma_{\bar T}^2/\mu^2$. (b) The ratio is $(3g\,\sigma_{\bar T}^2/\mu^2)/(2g\,\sigma_{\bar T}/\mu) = 1.5\,\sigma_{\bar T}/\mu$. With $g = 9.637$ m/s$^2$ and $\sigma_{\bar T}/\bar T = 0.006747$, the bias is $3 \times 9.637 \times 0.006747^2 = 0.00132$ m/s$^2$. The error is $2 \times 9.637 \times 0.006747 = 0.130$ m/s$^2$, and the ratio is 0.0101. (c) $1.5\,\sigma_{\bar T}/\mu = 0.1$ needs $\sigma_{\bar T}/\mu = 0.067$. A single period of the long pendulum scatters by only 2.6 percent. So the bias of $g$ from timed periods stays below a tenth of the error, even for one period.
+:::
+
+## When resampling fails
+
+::: answer exr:mce-block-jack
+(a) The chain without block $j$ sums to $b(n\bar x - m_j)$ over $b(n - 1)$ steps. (b) The jackknife error of the $n$ block means is $s_m/\sqrt n$. (c) 0.0078, the naive error, and 0.0335.
+:::
+
+::: solution exr:mce-block-jack
+(a) The chain sums to $N\bar x = b\sum_j m_j = bn\bar x$. Without block $j$ it sums to $b(n\bar x - m_j)$ over $b(n - 1)$ steps, and its mean is $(n\bar x - m_j)/(n - 1)$. (b) These are the jackknife means of the $n$ numbers $m_j$, whose mean is $\bar x$. By @exr:mce-jack-mean their jackknife error is $s_m/\sqrt n$, where $s_m$ is the standard deviation of the block means. With $n = N/b$ this is $\epsilon(b)$ of @eq:mce-blocks, exactly. (c) Single points are blocks of one step, so the jackknife gives $\epsilon(1) = 0.0078$, the naive error. Blocks of 256 steps give $\epsilon(256) = 0.0335$, close to the exact 0.0340. The jackknife of single points gives 1/4.4 of the exact error.
+:::
+
+::: answer exr:mce-boot-max
+(a) 0.636, against 0.632 from the samples. (b) 0.234, against 0.235. (c) The largest is at most $x$ when all $N$ readings are, with the probability $x^N$. For $N = 50$ the mean is 0.980 and the standard deviation 0.0192.
+:::
+
+::: solution exr:mce-boot-max
+(a) The largest value of a sample is $x_{[1]}$ when the sample holds $x_{[1]}$. By @exr:mce-boot-distinct, a sample leaves it out with the probability $(1 - 1/N)^N$. For $N = 50$, $1 - 0.98^{50} = 1 - 0.3642 = 0.6358$. The 6321 samples fall short of 6358 by 37, within the random error $\sqrt{10\,000 \times 0.636 \times 0.364} = 48$. (b) The largest value is $x_{[2]}$ when the sample lacks $x_{[1]}$ and holds $x_{[2]}$. It lacks $x_{[1]}$ with the probability $(1 - 1/N)^N$, and it lacks both with the probability $(1 - 2/N)^N$. The difference is the probability sought. For $N = 50$ it is $0.3642 - 0.96^{50} = 0.3642 - 0.1299 = 0.2343$. The bar holds 2348 samples, and the random error is 42. (c) The readings are independent, so all $N$ lie below $x$ with the probability $x^N$. Its derivative is the density $N x^{N-1}$. The mean is $\int_0^1 x \cdot N x^{N-1}\, dx = N/(N + 1)$, and the mean square is $N/(N + 2)$. The variance is $N/(N + 2) - N^2/(N + 1)^2 = N/((N + 1)^2 (N + 2))$. For $N = 50$ the mean is 0.9804 and the standard deviation 0.0192. The bootstrap gave 0.0170.
+:::
+
+::: answer exr:mce-coverage
+(a) 1.600 against 4.303: Student's interval is 2.69 times wider. (b) 1.927 against 2.045, only 6 percent wider. (c) 0.749 against 0.741, and 0.811 against 0.813.
+:::
+
+::: solution exr:mce-coverage
+(a) $1.96\sqrt{2/3} = 1.600$, and $4.303/1.600 = 2.69$. (b) $1.96\sqrt{29/30} = 1.927$, and $2.045/1.927 = 1.061$. (c) The percentile interval reaches about $\pm 1.600$ in units of $s/\sqrt N$. So it should hold the true mean with the probability 0.749, and the toys gave 0.741. The interval $\pm 1.96\,s/\sqrt N$ should hold it with the probability 0.811, and the toys gave 0.813. Both differ by less than the random error of 4000 samples, $\sqrt{0.75 \times 0.25/4000} = 0.007$. Most of the shortfall comes from a normal factor where Student's factor belongs.
+:::
+
+## Lab: a period from a phone
+
+::: answer exr:mce-lab-ends
+(a) $T_i$ and $T_{i+1}$ share the crossing $t_i$ with opposite signs. (b) The bracket of @eq:mce-var-mean is $1/N$. (c) $\sigma_t = 1.31$ ms, the error is 0.0168 ms, and 12 100 independent periods would match it.
+:::
+
+::: solution exr:mce-lab-ends
+(a) $T_i = t_i^0 - t_{i-1}^0 + e_i - e_{i-1}$, so $\operatorname{Var}(T_i) = \sigma_t^2 + \sigma_t^2 = 2\sigma_t^2$. Neighbours share $e_i$, with the sign $+$ in $T_i$ and $-$ in $T_{i+1}$. So $\operatorname{Cov}(T_i, T_{i+1}) = -\sigma_t^2$. Periods further apart share no crossing, and their covariance is zero. (b) The bracket is $1 + 2(1 - 1/N)(-\tfrac12) = 1/N$. With $\sigma^2 = 2\sigma_t^2$, $\operatorname{Var}(\bar T) = 2\sigma_t^2/N^2$. From the ends, $\operatorname{Var}((t_N - t_0)/N) = (\sigma_t^2 + \sigma_t^2)/N^2$, the same. (c) $\sigma_t = s/\sqrt2 = 1.31$ ms, and the error is $s/N = 1.85/110 = 0.0168$ ms. Independent periods give $s/\sqrt{N'}$, which equals $s/N$ for $N' = N^2 = 12\,100$. That is six hours of swinging.
+:::
+
+::: answer exr:mce-lab-amplitude
+(a) 1.79680 s and 1.79525 s, 1.55 ms apart. (b) 0.18 percent. (c) About 410 s.
+:::
+
+::: solution exr:mce-lab-amplitude
+(a) $1.79428 \times (1 + 0.150^2/16) = 1.79428 \times 1.001406 = 1.79680$ s, and $1.79428 \times (1 + 0.093^2/16) = 1.79428 \times 1.000541 = 1.79525$ s. They differ by 1.55 ms, the fall of the model line in @fig:mce-lab-periods. (b) $g$ goes as $1/T^2$, so the simple formula gives $g/1.00090^2 = 0.99820\,g$, which is 0.18 percent low. (c) $\tau_\mathrm{d} = 196/\ln(0.150/0.093) = 196/0.478 = 410$ s. That is 2.5 percent above 400 s. The amplitudes are read to about a percent, and an error of 1 percent in their ratio moves $\tau_\mathrm{d}$ by 2 percent.
+:::
+
+::: answer exr:mce-lab-data
+(a) Both give 1.795879 s, and $\hat\rho(1) = -0.485$. (b) 1.796255 s and 1.795504 s, with the errors 0.034 ms from the ends and 0.25 ms naive. (c) 16 errors by the ends and 2.1 by the naive error. The drift is real.
+:::
+
+::: solution exr:mce-lab-data
+(a) The mean of the periods is 1.7958793 s and $(198.6087 - 1.0620)/110 = 1.7958791$ s. They differ only by the rounding of the crossings in the file, since the sum of the periods is $t_{110} - t_0$. The correlation of neighbours is $\hat\rho(1) = -0.485$. (b) The first 55 periods have the mean 1.796255 s and the last 55 have 1.795504 s. The error from the ends is $1.85/55 = 0.034$ ms for each, and the naive error is $1.85/\sqrt{55} = 0.25$ ms. (c) The halves differ by 0.751 ms. The error of the difference is $\sqrt2 \times 0.034 = 0.048$ ms from the ends, so the difference is 16 errors. By the naive error, $\sqrt2 \times 0.25 = 0.35$ ms, it is only 2.1 errors. The drift is real, and the model of the amplitude explains it. The naive error would have hidden it.
+:::
+
+## Misconceptions
+
+::: answer exr:mce-thin
+(a) $\operatorname{Var}\big(\frac1k\sum_j \bar x_j\big) \le \big(\frac1k\sum_j \sigma_{\bar x_j}\big)^2$. (b) 1.035 and 0.500. (c) 0.00426, 0.00444 and 0.00977: the whole chain, $k = 1$, is best.
+:::
+
+::: solution exr:mce-thin
+(a) Take $N$ a multiple of $k$. Each step belongs to one thinned chain, and each thinned chain has $N/k$ steps. So the mean of the whole chain is $\frac1k\sum_j \bar x_j$. Its variance is $k^{-2}\sum_{j,l}\operatorname{Cov}(\bar x_j, \bar x_l)$. Each covariance is at most the common variance $\sigma_1^2$ of the thinned means, so the variance is at most $\sigma_1^2$. It equals $\sigma_1^2$ only if the $k$ means are perfectly correlated. (b) For $k = 10$, $0.9^{10} = 0.3487$ and $\tau_\mathrm{int} = 1.3487/(2 \times 0.6513) = 1.035$. For $k = 100$, $0.9^{100} = 0.00003$ and $\tau_\mathrm{int} = 0.500$. (c) The error is $\sqrt{2\tau_\mathrm{int}\,k/N}$. For $k = 1$, $\sqrt{19/1\,048\,576} = 0.00426$. For $k = 10$, $\sqrt{2.070/104\,858} = 0.00444$. For $k = 100$, $\sqrt{1.000/10\,486} = 0.00977$. The whole chain gives the smallest error, as (a) requires.
 :::

@@ -16,7 +16,7 @@ Ba cuốn sách có chung một thói quen. Mỗi cuốn dựa trên những con
 
 Các con số cũng cho thấy điều mà mỗi tác giả chưa thể phân xử. Hệ của Tycho và hệ của Copernicus cho cùng những hướng đến mọi hành tinh. Vòng tròn tốt nhất của Kepler khớp với mười hai lần xung đối trong phạm vi sai số của dụng cụ, vậy mà ông vẫn gọi nó là sai. Các khoảng cách của Galileo chứa một chu kì mà ông không tính ra.
 
-Mục 1 đọc các phản bác của Tycho đối với hệ của Ptolemy và hệ của Copernicus, hệ của chính ông, và phép đo sao chổi của ông (@sec:nas-before-1600). Mục 2 theo Kepler từ mười hai lần xung đối của Sao Hỏa đến elip (@sec:nas-mars). Mục 3 đọc phương pháp của Galileo và khớp các con số của ông cho mặt trăng ngoài cùng của Sao Mộc (@sec:nas-moons). Mục 4 đọc các chu kì và khoảng cách năm 1614 của Simon Marius, tìm ra định luật thứ ba của Kepler trong chúng, và kiểm tra cuộc tranh chấp về việc ai thấy các mặt trăng trước (@sec:nas-marius). Mục 5 theo những người đọc đầu tiên của cuốn sách của Galileo, từ lòng tin của Kepler và sự nghi ngờ của Horky đến các nhà thiên văn dòng Tên ở Roma (@sec:nas-reception). Bài thực hành theo dõi mặt trăng ngoài cùng bằng ống nhòm và xử lí bản ghi như bản ghi của Galileo đã được xử lí (@sec:nas-moons-lab). Mục cuối gom sáu quan niệm sai thường gặp (@sec:nas-misconceptions).
+Mục 1 đọc các phản bác của Tycho đối với hệ của Ptolemy và hệ của Copernicus, hệ của chính ông, và phép đo sao chổi của ông (@sec:nas-before-1600). Mục 2 theo Kepler từ mười hai lần xung đối của Sao Hỏa đến elip (@sec:nas-mars). Mục 3 đọc phương pháp của Galileo và khớp các con số của ông cho mặt trăng ngoài cùng của Sao Mộc (@sec:nas-moons). Mục 4 đọc các chu kì và khoảng cách năm 1614 của Simon Marius, tìm ra định luật thứ ba của Kepler trong chúng, và kiểm tra cuộc tranh chấp về việc ai thấy các mặt trăng trước (@sec:nas-marius). Mục 5 theo những người đọc đầu tiên của cuốn sách của Galileo, từ lòng tin của Kepler và sự nghi ngờ của Horky đến các nhà thiên văn Dòng Tên ở Roma (@sec:nas-reception). Bài thực hành theo dõi mặt trăng ngoài cùng bằng ống nhòm và xử lí bản ghi như bản ghi của Galileo đã được xử lí (@sec:nas-moons-lab). Mục cuối gom sáu quan niệm sai thường gặp (@sec:nas-misconceptions).
 
 ## Mục tiêu
 
@@ -28,7 +28,7 @@ Mục 1 đọc các phản bác của Tycho đối với hệ của Ptolemy và 
 - Tìm tâm sai của Sao Hỏa từ hình lưỡi liềm của Kepler.
 - Chọn ra mặt trăng ngoài cùng trong các con số của Galileo, khớp chu kì ly giác của nó, và cho độ bất định từ ma trận hiệp phương sai của phép khớp.
 - Phân biệt một sai số tỉ lệ chung với một độ tản mát, và nói mỗi loại làm thay đổi những kết quả nào.
-- Đổi một ngày theo lịch Julius sang lịch Gregorius, và kiểm tra một lời nhận đã thấy trước bằng bầu trời.
+- Đổi một ngày theo lịch Julius sang lịch Gregorius, và dùng bầu trời để kiểm tra lời của một người rằng mình đã thấy trước.
 - Phân biệt chu kì giao hội của một mặt trăng với chu kì thiên văn của nó, và chỉ ra người quan sát đếm chu kì nào.
 - Khớp định luật thứ ba của Kepler với bốn mặt trăng của Marius, với trọng số cho các khoảng cách làm tròn đến phút.
 - Kiểm tra một lập luận của những năm 1610 đến 1623 bằng các vị trí từ JPL Horizons, và nói phép thử phân xử được gì và không phân xử được gì.
