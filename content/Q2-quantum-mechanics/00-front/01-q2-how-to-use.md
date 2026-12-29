@@ -10,14 +10,14 @@ The chapters of this book in four parts. An arrow says that the lower chapter us
 
 ## Why read it
 
-Molecules hold together, and matter takes up room. Iron is a metal, and glass is clear. An alpha particle leaves a nucleus after a microsecond or after ten billion years. The clocks that keep the world's time count the swings of a caesium atom. Behind each of these facts stands the same equation, and this book solves it for the cases that matter most.
+Two hydrogen atoms hold together, and matter takes up room. The elements repeat their habits, row by row, in the periodic table. An alpha particle leaves a nucleus after a microsecond or after ten billion years. The clocks that keep the world's time count the swings of a caesium atom. Behind each of these facts stands the same equation, and this book solves it for the cases that matter most.
 
 When you finish the book, you can:
 
 - turn a wave function into expected counts, mean values and spreads, and say what each means in a real experiment;
 - solve the Schrödinger equation for a well, a step, a barrier and an oscillator by hand, and for any potential with a short program;
 - calculate how often a particle tunnels, and explain why the half-lives of alpha emitters span more than twenty powers of ten;
-- write a state as a vector, an observable as a Hermitian operator and a measurement as a projection, and change from one basis to another;
+- write a state as a vector and an observable as a Hermitian operator, describe a measurement as a projection, and change the basis;
 - prove the uncertainty relation for any two observables, and find the quantities that stay constant;
 - solve the hydrogen atom, with its levels, its states and their number;
 - describe a spin one half with Pauli matrices, and follow it through filters and magnetic fields;
@@ -47,7 +47,7 @@ This book does not derive again what an earlier book has shown. It recalls the r
 - the Schrödinger equation, Born's rule and the particle in a box, @sec:sch-equation, @sec:sch-born and @sec:sch-box, for Chapters 1 and 2;
 - the Bohr model with the reduced mass, @sec:bhr-bohr-model and @sec:bhr-reduced-mass, for Chapter 8;
 - the filters of Stern and Gerlach, @sec:stg-filters, for Chapters 5 and 9;
-- from M2, the block on a spring in complex form, @sec:sho-complex, the modes of a string, @sec:stw-string-modes, and coupled pendulums, @sec:cpl-beats, for Chapters 2, 4 and 13;
+- from M2, the block on a spring, @sec:sho-complex, the modes of a string, @sec:stw-string-modes, and coupled pendulums, @sec:cpl-beats, for Chapters 2, 4 and 13;
 - from M1, central forces and the effective potential, @sec:central-forces and @sec:effective-potential, for Chapters 7 and 8;
 - from E3, the polarization of light, @sec:pol-polarizers, for Chapter 5.
 
@@ -76,9 +76,9 @@ A few boxes state a theorem: a mathematical fact, with its proof beside it. A la
 
 The book has fourteen labs, one in each chapter and two in Chapter 4. Seven of them are home labs, in Chapters 1 to 5, 9 and 13. The other seven are data labs, in Chapter 4, 6 to 8 and 10 to 12. There you take published measurements and find a number or test a formula.
 
-An electron needs a vacuum and an atom needs a laboratory, so most home labs use a stand-in that obeys the same mathematics. Laser light behind two slits stands for electrons, sound in two joined pipes for an electron in two wells, light in a prism for a tunnelling particle, and pendulums for a molecule or an atom. Each lab says where the likeness holds, and where it ends.
+An electron needs a vacuum and an atom needs a laboratory, so most home labs use a stand-in that obeys the same mathematics. Laser light behind two slits stands for electrons, and sound in two joined pipes stands for an electron in two wells. Light in a prism tunnels like a particle, and pendulums play the part of a molecule or of an atom. Each lab says where the likeness holds, and where it ends.
 
-The home labs of Chapters 1 to 5 print a set of readings, so that you can follow the calculation before you start. These readings are simulated: they come from a computer model of the lab, and nobody took them with a real kit. The text marks them each time. Use your own readings in their place. The book of Chapter 13 prints calculated times, and says so. The numbers of the data labs are real, from the papers and databases that the labs name.
+The home labs of Chapters 1 to 5 print a set of readings, so that you can follow the calculation before you start. These readings are simulated: they come from a computer model of the lab, and nobody took them with a real kit. The text marks them each time. Use your own readings in their place. The lab of Chapter 13 prints calculated times, and says so. The numbers of the data labs are real, from the papers and databases that the labs name.
 
 ::: figure fig:q2-kit-map {fig=q2-front-kit-map width=1 alt="A grid with twelve items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone has dots in Chapters 1 to 5 and 13. Card, tape and rulers have dots in Chapters 1 to 5, 9 and 13. The calculator with squared paper has dots in Chapters 4, 6, 7, 8, 10, 11 and 12. Each other item has one to five dots."}
 The kit of the book and the chapters that use each item. Look at the last row: from Chapter 6 on, most labs need only a calculator and squared paper.
@@ -139,7 +139,7 @@ The book keeps these conventions from Chapter 1 to the end.
 - $a$ is the width of a well or of a barrier. Q1 called the width of the box $L$. In this book $L$ is an angular momentum.
 - A hat marks an operator, as in $\hat p$ and $\hat H$. A unit vector is bold and has a hat, as in $\hat{\mathbf{z}}$.
 - $\langle x\rangle$ is a mean value, and $\Delta x$ is the standard deviation. Other books write $\sigma_x$ for it, but here $\hat\sigma_x$ is a Pauli matrix.
-- In the inner product $\langle\phi|\psi\rangle$ a number comes out of the second place as it is, and out of the first place as its conjugate. Books on mathematics often do the reverse.
+- In the inner product $\langle\phi|\psi\rangle$ a number comes out of the second place as it is. Out of the first place it comes as its conjugate. Books on mathematics often do the reverse.
 - The quantum number of $\hat L_z$ is $m_l$, and that of $\hat S_z$ is $m_s$. The letter $m$ with no index is a mass.
 - A wavelength is the wavelength in vacuum, unless the text says "in air".
 
@@ -151,12 +151,12 @@ The table at the end of each chapter lists its new symbols. @sec:q2-table-of-qua
 
 *Part I, Waves,* is Chapters 1 to 4. It says what a wave function tells you, and solves the equation in one dimension: wells, steps, barriers and the oscillator. *Part II, States,* is Chapters 5 and 6. It rewrites the rules in the language of vectors and operators, which needs no wave at all, and proves the uncertainty relation. *Part III, Atoms,* is Chapters 7 to 10. It brings in angular momentum, hydrogen, spin and particles that nobody can tell apart, and ends with the periodic table. *Part IV, Approximations,* is Chapters 11 to 13. No exact solution exists for helium, for a molecule or for an atom in light. This part gives the methods for them and tests each one on data.
 
-Part II is the steepest part for most readers, since it is the most abstract. If you get stuck there, go back to a state with two components, as the light and the films of @sec:brk-three-films, and test the statement on it. Nearly all of the formalism can be seen in that one example.
+Part II is the steepest part for most readers, since it is the most abstract. If you get stuck there, go back to the light and the films of @sec:brk-three-films, a state with two components. Test the statement on it. Nearly all of the formalism can be seen in that one example.
 
 ## Reading paths
 
 You can read the book in order. The three paths below are shorter. Each path is closed: a chapter on it uses only chapters on the same path. Now and then an example mentions another chapter. You can pass over it.
 
 - *A course of one term:* Chapters 1, 2 and 4 to 8. The path ends with the hydrogen atom, the first half of the milestone.
-- *Two-state systems, for quantum computing:* Chapters 1, 2, 4 to 7 and 9, and then the first four sections of Chapter 13, up to @sec:tdp-pulses. This path leads to Q5.
-- *Chemistry:* Chapters 1, 2 and 4 to 11, and then the first four sections of Chapter 12, up to @sec:vwk-bond. The path goes from hydrogen through the periodic table to the chemical bond.
+- *Two-state systems, for quantum computing:* Chapters 1, 2, 4 to 7 and 9. Then come the first four sections of Chapter 13, up to @sec:tdp-pulses. This path leads to Q5.
+- *Chemistry:* Chapters 1, 2 and 4 to 11. Then come the first four sections of Chapter 12, up to @sec:vwk-bond. The path goes from hydrogen through the periodic table to the chemical bond.
