@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-09-ex-sources.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'Three curves against the angle beta from 0 to 180 degrees. All start at 0.25 and end there. Curve 1 rises to 0.5 at 90 degrees. Curve 2 stays at 0.25. Curve 3 falls to 0 at 90 degrees.': 'Ba đường cong theo góc beta từ 0 đến 180 độ. Tất cả bắt đầu và kết thúc ở 0,25. Đường 1 đi lên đến 0,5 tại 90 độ. Đường 2 giữ nguyên ở 0,25. Đường 3 đi xuống đến 0 tại 90 độ.'

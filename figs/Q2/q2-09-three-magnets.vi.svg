@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.78pt" height="138.61pt" viewBox="0 0 377.78 138.61">
 <!-- figure q2-09-three-magnets from figs/Q2/q2-09-three-magnets.py, function three; fig:spn-three-magnets -->
-<metadata id="m3-figure">{"name": "q2-09-three-magnets", "source": "figs/Q2/q2-09-three-magnets.py", "function": "three", "labels": ["fig:spn-three-magnets"], "sha256": "be5674f10c4eb5e9790e45488f5bf1f6538f375283966bb96fbabf652ecdaa2e", "sidecar": "9c0d569c66d36b10f5cae19601c648428d3d31501fcce17f297269d5d7971069", "alt": "Picture a: two clocks, the first with a hand of length 0.8 to the right, the second with a hand of length 0.6 straight up. Picture b: three pairs of bars. Along z they are 0.64 and 0.36, along x 0.50 and 0.50, along y 0.98 and 0.02."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-three-magnets", "source": "figs/Q2/q2-09-three-magnets.py", "function": "three", "labels": ["fig:spn-three-magnets"], "sha256": "1664ea455c718151455e6ae033df734ff9b23383b856828220c231385d4e3475", "sidecar": "9c0d569c66d36b10f5cae19601c648428d3d31501fcce17f297269d5d7971069", "alt": "Picture a: two clocks, the first with a hand of length 0.8 to the right, the second with a hand of length 0.6 straight up. Picture b: three pairs of bars. Along z they are 0.64 and 0.36, along x 0.50 and 0.50, along y 0.98 and 0.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.69pt" height="148.9pt" viewBox="0 0 300.69 148.9">
 <!-- figure q2-09-many from figs/Q2/q2-09-many.py, function many_figure; fig:spn-many -->
-<metadata id="m3-figure">{"name": "q2-09-many", "source": "figs/Q2/q2-09-many.py", "function": "many_figure", "labels": ["fig:spn-many"], "sha256": "dbf9c84b31d8f78708e111bee984bdd58534fe96f7d94a89d91e1d582b2152e6", "sidecar": "73b267e68bfbc4c9a54c7860c5345ccc59b6e71a8dc693772a9c74302b069447", "alt": "Dots against the number of steps from 1 to 40. The first is at 0, the second at 0.25, the third at 0.42. The sixth is at 0.66 and the eighteenth at 0.87. The last ones come close to a dashed line at 1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-many", "source": "figs/Q2/q2-09-many.py", "function": "many_figure", "labels": ["fig:spn-many"], "sha256": "53bf4440130ec466180a3287a8b1c406e547e9f374c39aac2bd4fa7f75050c69", "sidecar": "73b267e68bfbc4c9a54c7860c5345ccc59b6e71a8dc693772a9c74302b069447", "alt": "Dots against the number of steps from 1 to 40. The first is at 0, the second at 0.25, the third at 0.42. The sixth is at 0.66 and the eighteenth at 0.87. The last ones come close to a dashed line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

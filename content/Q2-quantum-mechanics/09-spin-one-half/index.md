@@ -16,6 +16,8 @@ So one full turn does something to a neutron, and a second full turn undoes it. 
 
 The start is small. A spin one half gives two answers in a magnet, so its state is a list of two numbers. Section 1 finds the lists for the three directions of space, and there the number $i$ must come in (@sec:spn-two-numbers). Section 2 finds the three tables that belong to the three components. They are the best known matrices of physics (@sec:spn-pauli). Section 3 turns the axis into any direction, and half of the angle appears (@sec:spn-directions). In Section 4 you send atoms through rows of filters, and you join beams that a magnet has split (@sec:spn-filters).
 
+Then the spin begins to move. Section 5 puts it into a magnetic field. The direction runs around the field, and you can turn a spin wherever you want it (@sec:spn-field). In Section 6 one part of a neutron wave makes a full turn, and the minus sign can be counted (@sec:spn-full-turn). Section 7 puts two spins together. There is a state in which the pair is certain and each of the two is open (@sec:spn-two-spins). Section 8 writes the spin and the place into one state, and asks when a magnet has measured something (@sec:spn-space-and-spin). In the lab you undo two twists of a belt, and you fail with one (@sec:spn-belt-lab). The last section collects common errors (@sec:spn-misconceptions).
+
 ## Goals
 
 After this chapter you can:
@@ -26,11 +28,15 @@ After this chapter you can:
 - find the state of a spin that points in a given direction, and the direction that belongs to a given state;
 - explain why half of the angle stands in the state;
 - calculate what comes out of any row of filters;
-- say when two beams give back the old state, and when they do not.
+- say when two beams give back the old state, and when they do not;
+- follow a spin in a magnetic field, and choose a field that turns it by a given angle;
+- explain how the sign after a full turn was measured;
+- write down the four states of two spins, and predict what two filters show for each angle;
+- describe an atom with two wave functions, and say what a magnet does with them.
 
 ## Prerequisites
 
-You need the experiments with magnets in a row from Q1 (@sec:stg-filters), and the spin of the electron with its two values (@eq:stg-sz). From Chapter 5 you need kets, brackets and the Born rule (@eq:brk-born), matrices and their eigenvalues (@sec:brk-observables), and the six rules (@law:brk-rules). The steps up and down the ladder come from Chapter 7 (@eq:agm-roots). You should be at home with complex numbers and with matrices of two rows (math3:A1, Chapter 3).
+You need the experiments with magnets in a row from Q1 (@sec:stg-filters), and the spin of the electron with its two values (@eq:stg-sz). From Chapter 5 you need kets, brackets and the Born rule (@eq:brk-born), matrices and their eigenvalues (@sec:brk-observables), and the six rules (@law:brk-rules). The steps up and down the ladder come from Chapter 7 (@eq:agm-roots). For the later sections you need the energy of a magnet in a field (@eq:mag-dipole-energy) and the motion of a state with two energies (@eq:brk-evolution). You should be at home with complex numbers and with matrices of two rows (math3:A1, Chapter 3).
 
 ## Predict
 
@@ -43,3 +49,6 @@ Before you read on, write down your answers. You check them in the chapter.
 5. A filter for $+z$ is followed by a filter for $-z$, and no atom comes through. You put some more filters in between. What is the largest part of the atoms that you can bring through?
 6. Atoms with the spin along $+z$ enter a magnet that splits them into $+x$ and $-x$. A second magnet joins the two beams again, and nobody looks. How many of 100 atoms then have the spin along $-z$?
 7. You turn a spin by $360°$. Is its state the same as before?
+8. A compass needle turns until it points along the field. An electron has its spin across a magnetic field. Does it do the same?
+9. The total spin of two particles is zero for sure. You measure one of them along $x$. What do you know about the result before, and what do you know about the other particle afterwards?
+10. You twist a belt two full times. Its ends may move, but they may not turn. Can you make the belt flat again?
