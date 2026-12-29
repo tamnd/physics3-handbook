@@ -39,8 +39,12 @@ def orbit(c):
     c.text(f(28, height_gain(28e3)), "height", pos="above left", gap=3)
     c.text(f(28, speed_loss(28e3)), "speed", pos="below", gap=3)
     c.text(f(10, orbit_gain(10e3)), "sum", pos="below right", gap=3, color="accent")
-    for h, name, pos in ((H_ISS, "space station", "right"), (H_GPS, "GPS", "below right"),
-                         (H_GEO, "geostationary", "below")):
+    for h, name, pos in ((H_GPS, "GPS", "below right"), (H_GEO, "geostationary", "below")):
         f.point(h / 1e3, orbit_gain(h), color="accent", r=2.2)
         c.text(f(h / 1e3, orbit_gain(h)), name, pos=pos, gap=4)
+    # the curve of the speed runs just below the space station and rises across the place to its right, so the
+    # label sits under that curve
+    f.point(H_ISS / 1e3, orbit_gain(H_ISS), color="accent", r=2.2)
+    assert speed_loss(1.4e3) > -31 + 5
+    c.text(f(1.2, -31), "space station", pos="right", gap=0)
     f.point(H_ZERO / 1e3, 0.0, r=1.9)

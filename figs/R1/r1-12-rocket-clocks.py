@@ -43,7 +43,7 @@ ALT = ("A spacetime diagram with g x over c squared across, from 0 to 1.8, and g
 @figure("r1-12-rocket-clocks", size=(WIDE, 3.0), aspect="auto", alt=ALT)
 def rocket_clocks(c):
     f = ph.Frame(c, (0, XM), (0, TM), box=(0, 0, 2.2, 2.8))
-    f.axes(r"gx/c^2", r"gt/c", xticks=[0, 0.5, 1.0, 1.5], yticks=[0, 0.5, 1.0, 1.5, 2.0])
+    f.axes(r"gx/c^2", r"gt/c", xticks=[0, 0.5, 1.0, 1.5], yticks=[0, 0.5, 1.0, 1.5, 2.0], grid=False)
     n = 200
     ph_f = [math.asinh(TM) * k / n for k in range(n + 1)]
     f.curve(([floor(p)[0] for p in ph_f], [floor(p)[1] for p in ph_f]), color="ink", width=style.CURVE)

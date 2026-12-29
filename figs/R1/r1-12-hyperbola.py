@@ -30,13 +30,14 @@ ALT = ("A spacetime diagram with x across from 0 to 3 light years and c t up fro
 @figure("r1-12-hyperbola", size=(WIDE, 3.0), aspect="auto", alt=ALT)
 def hyperbola(c):
     f = ph.Frame(c, (0, XM), (0, TM), box=(0, 0, 2.4, 3.2))
-    f.axes("x", "ct", "ly", "ly", xticks=[0, 1, 2, 3], yticks=[0, 1, 2, 3, 4])
+    f.axes("x", "ct", "ly", "ly", xticks=[0, 1, 2, 3], yticks=[0, 1, 2, 3, 4],
+           yticklabels=["0", "", "2", "3", "4"])
     c.path([f(0.0, CG), f(XM, XM + CG)], color="muted", width=style.CONSTR, dash="dashed")
-    c.text(f(2.15, 2.15 + CG), "horizon", pos="above left", gap=3)
+    c.text(f(1.75, 1.75 + CG), "horizon", pos="above left", gap=3)
     c.arrow(f(0.0, 0.5), f(T05 - 0.5, T05), color="ink", width=style.VECTOR)
-    c.text(f(0.0, 0.5), "flash", pos="above right", gap=5)
+    c.text(f(0.0, 0.5), "flash", pos="left", gap=5)
     taus = [2.25 * k / 300 for k in range(301)]
-    pts = [(rocket_x(s), rocket_t(s)) for s in taus if rocket_t(s) <= TM]
+    pts = [(rocket_x(s), rocket_t(s)) for s in taus if rocket_t(s) <= TM and rocket_x(s) <= XM]
     f.curve(([p[0] for p in pts], [p[1] for p in pts]), color="accent", width=style.CURVE)
     for s in DOTS:
         f.point(rocket_x(s), rocket_t(s), color="accent", r=2.2)

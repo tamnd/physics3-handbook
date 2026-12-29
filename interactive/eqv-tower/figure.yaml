@@ -1,0 +1,58 @@
+# R1, chapter 12, fig:eqv-tower. Gamma rays of 14.4 keV climb a tower of height h, as in the test of Pound and Rebka
+# (figs/R1/r1-12-tower.py). They arrive with the frequency lower by gh/c^2 (eq:eqv-shift), each ray with the energy
+# lower by 14.4 keV x gh/c^2, and the source must move up at gh/c to make up for it. A clock at the top gains gh/c^2
+# of each second, gh/c^2 x 3.15576e7 s in a year. Left, the tower drawn to the height of the slider; right, the
+# shift against h from 0 to 100 m, with a dot at the slider and a mark at the 22.5 m of the tower at Harvard. The
+# start is h = 22.5 m, ex:eqv-tower: 2.46e-15, 0.74 um/s and 3.5e-11 eV.
+inputs:
+  - key: h
+    label:
+      en: "Height of the tower, <var>h</var> (m)"
+      vi: "Độ cao của tháp, <var>h</var> (m)"
+    min: 0
+    max: 100
+    step: 0.5
+    start: 22.5
+readout:
+  - key: shift
+    label:
+      en: "Fractional shift of frequency, <var>gh</var>/<var>c</var>²"
+      vi: "Độ dịch tương đối của tần số, <var>gh</var>/<var>c</var>²"
+    unit: "× 10<sup>−15</sup>"
+    digits: 3
+  - key: speed
+    label:
+      en: "Speed of the source that undoes it, <var>gh</var>/<var>c</var>"
+      vi: "Tốc độ của nguồn để bù lại độ dịch, <var>gh</var>/<var>c</var>"
+    unit: "µm/s"
+    digits: 3
+  - key: energy
+    label:
+      en: "Energy lost by each ray"
+      vi: "Năng lượng mỗi tia mất đi"
+    unit: "× 10<sup>−11</sup> eV"
+    digits: 3
+  - key: year
+    label:
+      en: "Gain of a clock at the top in a year"
+      vi: "Phần đồng hồ ở đỉnh chạy nhanh hơn sau một năm"
+    unit: "ns"
+    digits: 1
+say:
+  none:
+    en: "Source and absorber at the same height: no shift, and the clocks keep the same rate."
+    vi: "Nguồn và bộ hấp thụ ở cùng độ cao: không có độ dịch, và hai đồng hồ chạy cùng nhịp."
+  shift:
+    en: "The rays lose {shift} parts in 10<sup>15</sup> of their frequency on the way up; the source must rise at {speed} µm/s to make up for it."
+    vi: "Trên đường đi lên, tần số của tia giảm {shift} phần 10<sup>15</sup>; nguồn phải đi lên với tốc độ {speed} µm/s để bù lại."
+checks:
+  # the start, computed in Python: ex:eqv-tower
+  - in: {}
+    out: {shift: 2.45589683622435, speed: 0.7362593491261211, energy: 3.536491444163064, year: 77.50220999883354, say: shift}
+  - in: {h: 0}
+    out: {shift: 0.0, speed: 0.0, energy: 0.0, year: 0.0, say: none}
+  # the ends of the slider: 100 m is exr:eqv-rocket-laser on the Earth, 0.34 us a year
+  - in: {h: 100}
+    out: {shift: 10.915097049885997, speed: 3.2722637738938714, energy: 15.717739751835834, year: 344.45426666148234, say: shift}
+  - in: {h: 1}
+    out: {shift: 0.10915097049885998, speed: 0.03272263773893872, year: 3.4445426666148236, say: shift}
