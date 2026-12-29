@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/solutions.md
-source_hash: "33f6c357"
+source_hash: "ea72a7ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,20 @@ reviewed_by: ""
 2. Không. Theo @eq:pwp-brayton, nó chỉ phụ thuộc vào $r_p$ và $\gamma$.
 3. $w_\mathrm{c}/w_\mathrm{t} = T_2/T_3 = \qty{600}{K}/\qty{1500}{K} = 0{,}40$.
 4. $r_p = 4^{1{,}4/0{,}8} = 4^{1{,}75} = 11{,}3$.
+:::
+
+::: answer chk:pwp-combined
+1. $\eta = 0{,}38 + 0{,}35 \times 0{,}62 = 0{,}597$.
+2. $\eta = 0{,}38 + 0{,}85 \times 0{,}35 \times 0{,}62 = 0{,}564$.
+3. Nhiệt chỉ đi từ nóng sang lạnh, nên ở mỗi điểm của lò hơi khí phải nóng hơn nước. Nơi nước bắt đầu sôi, khí vẫn phải nóng hơn điểm sôi. Dưới điểm đó khí chỉ đun nóng phần nước lỏng sẽ thành hơi này, và phần nước lỏng ấy nhận quá ít nhiệt để làm khí nguội tới nhiệt độ không khí.
+4. $\eta_\mathrm{C} = 1 - \qty{300}{K}/\qty{1800}{K} = 0{,}833$.
+:::
+
+::: answer chk:pwp-cooling
+1. $\eta = 3600/7200 = 0{,}50$.
+2. $\dot m = \qty{6.0e8}{W}/(\qty{4180}{J/(kg K)} \times \qty{10}{K}) = \qty{1.44e4}{kg/s}$.
+3. Nhà máy than. Với mỗi đơn vị điện, nó nhả ra $1/0{,}38 - 1 = 1{,}6$ đơn vị nhiệt, còn chu trình hỗn hợp chỉ $1/0{,}60 - 1 = 0{,}67$. Một phần trong đó lên ống khói của chu trình hỗn hợp, và chỉ chu trình hơi nước của nó có bình ngưng.
+4. Tuabin của nó dừng ở một áp suất cao hơn, nên hơi nhả nhiệt ở khoảng $\qty{100}{°C}$ thay vì $\qty{46}{°C}$. Một chu trình nhả nhiệt ở nhiệt độ cao hơn thì biến một phần nhỏ hơn của nhiệt thành công, theo @eq:pwp-mean-temp.
 :::
 
 ## Bài tập
@@ -148,4 +162,92 @@ Với câu (a), viết $T_2 = kT_1$ và $T_4 = T_3/k$, nên $w/c_p = T_3 - T_3/k
 
 ::: solution exr:pwp-exhaust-boiler
 (a) Mỗi mol cho $\qty{17.34}{kJ} - \qty{2.19}{kJ} = \qty{15.15}{kJ}$, tức $\qty{15.15}{kJ}/\qty{0.0280}{kg} = \qty{541}{kJ/kg}$. Với $\qty{724}{kg/s}$, đó là $\qty{392}{MW}$. (b) Một phần ba là $\qty{131}{MW}$. Cả cặp phát ra $\qty{329}{MW} + \qty{131}{MW} = \qty{460}{MW}$ từ $\qty{802}{MW}$ nhiên liệu, nên $\eta = 460/802 = 0{,}57$. Riêng tuabin khí chỉ đạt 0,41. Mục 4 đi theo ý tưởng này.
+:::
+
+::: answer exr:pwp-older-pair
+(a) 0,579. (b) Khoảng một phần ba, 0,326.
+:::
+
+::: solution exr:pwp-older-pair
+(a) Theo @eq:pwp-combined, $\eta = 0{,}39 + 0{,}86 \times 0{,}36 \times 0{,}61 = 0{,}39 + 0{,}189 = 0{,}579$. (b) Với cùng lượng điện, nhiên liệu giảm theo tỉ số $0{,}39/0{,}579 = 0{,}674$. Cặp máy tiết kiệm $1 - 0{,}674 = 0{,}326$ nhiên liệu, khoảng một phần ba.
+:::
+
+::: answer exr:pwp-hl-pair
+(a) Nhiên liệu $\qty{1379}{MW}$, khí thải $\qty{786}{MW}$. (b) $\qty{287}{MW}$ và 0,638. (c) $r\,\eta_2 = 0{,}365$, so với 0,330 của OGT5-4000F; $\eta_2 = 0{,}41$. (d) Khí thải nóng hơn tạo hơi nóng hơn.
+:::
+
+::: solution exr:pwp-hl-pair
+(a) Tuabin khí đốt nhiên liệu với công suất $\qty{593}{MW}/0{,}43 = \qty{1379}{MW}$. Khí thải của nó mang $\qty{1379}{MW} - \qty{593}{MW} = \qty{786}{MW}$. (b) Tuabin hơi cho $\qty{880}{MW} - \qty{593}{MW} = \qty{287}{MW}$, và cặp máy đạt $880/1379 = 0{,}638$, gần với 64 phần trăm của nhà chế tạo. (c) Tuabin hơi biến $287/786 = 0{,}365$ nhiệt của khí thải thành công. Trong @ex:pwp-combined nó biến $156/473 = 0{,}330$. Với $r = 0{,}88$, $\eta_2 = 0{,}365/0{,}88 = 0{,}41$. (d) Khí thải ra ở $\qty{670}{°C}$ thay vì $\qty{599}{°C}$. Khi đó hơi có thể nóng hơn, và nó nhận nhiệt ở một nhiệt độ trung bình cao hơn, nên theo @eq:pwp-mean-temp chu trình hơi nước hiệu quả hơn. Bản thân tuabin khí cũng tốt hơn, 43 phần trăm so với 41.
+:::
+
+::: answer exr:pwp-boiler-pressure
+(a) 0,587 ở $\qty{2}{MPa}$ và 0,600 ở $\qty{10}{MPa}$. (b) 0,81 và 0,75. (c) Hơi của nó nhận nhiệt ở một nhiệt độ trung bình thấp hơn.
+:::
+
+::: solution exr:pwp-boiler-pressure
+(a) Ở $\qty{2}{MPa}$ cặp máy cho $\qty{329}{MW} + \qty{142}{MW} = \qty{471}{MW}$, và $471/802 = 0{,}587$. Ở $\qty{10}{MPa}$ nó cho $\qty{481}{MW}$, và $481/802 = 0{,}600$. (b) $r = 384/473 = 0{,}81$ và $355/473 = 0{,}75$. (c) Ở $\qty{2}{MPa}$ nước sôi ở $\qty{212}{°C}$, và phần lớn nhiệt của nó vào ở gần nhiệt độ đó. Chu trình của nó chỉ biến 0,371 nhiệt ấy thành công, so với 0,429 ở $\qty{10}{MPa}$ (@eq:pwp-mean-temp). Phần nhiệt thêm 8 phần trăm không bù được hiệu suất thấp hơn 14 phần trăm. Các nhà máy thật đun sôi nước ở ba mức áp suất để lấy cả hai cái lợi.
+:::
+
+::: answer exr:pwp-brayton-means
+(a) $\bar T_\mathrm{c} = (T_4 - T_1)/\ln(T_4/T_1)$. (b) $\bar T_\mathrm{c}/\bar T_\mathrm{h} = T_1/T_2$. (c) $\bar T_\mathrm{h} = \qty{1091}{K}$, $\bar T_\mathrm{c} = \qty{463}{K}$, $\eta = 0{,}575$. (d) Cặp máy nhả nhiệt ở $\qty{306}{K}$ thay vì ở nhiệt độ trung bình $\qty{463}{K}$.
+:::
+
+::: hint exr:pwp-brayton-means
+(a) Ở áp suất không đổi, mỗi kilôgam nhận $\mathrm{d}q = c_p\,\mathrm{d}T$, và entropy của nó tăng $\mathrm{d}s = c_p\,\mathrm{d}T/T$. Vậy $q_\mathrm{in} = c_p(T_3 - T_2)$ và $\Delta s = c_p \ln(T_3/T_2)$. Nhiệt độ trung bình là $\bar T_\mathrm{h} = q_\mathrm{in}/\Delta s = (T_3 - T_2)/\ln(T_3/T_2)$. Tương tự, nhiệt nhả ra từ 4 tới 1 có $\bar T_\mathrm{c} = (T_4 - T_1)/\ln(T_4/T_1)$. (b) Cả hai bước đoạn nhiệt đều đổi nhiệt độ theo cùng thừa số $r_p^{(\gamma-1)/\gamma}$, nên $T_3/T_2 = T_4/T_1$, và hai lôgarit bằng nhau. Khi đó $\bar T_\mathrm{c}/\bar T_\mathrm{h} = (T_4 - T_1)/(T_3 - T_2)$. Với $T_4 = T_3 T_1/T_2$, tử số là $T_1(T_3 - T_2)/T_2$, nên $\bar T_\mathrm{c}/\bar T_\mathrm{h} = T_1/T_2 = r_p^{(1-\gamma)/\gamma}$, và $1 - \bar T_\mathrm{c}/\bar T_\mathrm{h}$ chính là @eq:pwp-brayton. (c) $T_2 = \qty{288.15}{K} \times 20^{0{,}2857} = \qty{678.2}{K}$ và $T_4 = \qty{1644}{K}/2{,}354 = \qty{698.5}{K}$. Khi đó $\bar T_\mathrm{h} = 965{,}8/\ln 2{,}424 = \qty{1091}{K}$ và $\bar T_\mathrm{c} = 410{,}4/\ln 2{,}424 = \qty{463}{K}$, nên $\eta = 1 - 463/1091 = 0{,}575$. (d) Tuabin khí nhả nhiệt ở nhiệt độ trung bình $\qty{463}{K}$, cao hơn hẳn không khí. Một chu trình hơi nước đặt trên đường khí thải nhận nhiệt đó và nhả nó ở $\qty{306}{K}$. Một cặp máy lí tưởng giữ nguyên $\bar T_\mathrm{h}$ sẽ đạt $1 - 306/1091 = 0{,}72$ (Mục 4).
+:::
+
+::: answer exr:pwp-heat-rates
+(a) $\qty{10900}{kJ/(kW h)}$, $\qty{7200}{kJ/(kW h)}$ và $\qty{5610}{kJ/(kW h)}$. (b) $\qty{39.3}{PJ}$ và $\qty{25.9}{PJ}$; nhà máy tốt hơn tiết kiệm $\qty{13.4}{PJ}$ mỗi năm.
+:::
+
+::: solution exr:pwp-heat-rates
+(a) Theo @eq:pwp-heat-rate, $3600/0{,}33 = 10900$, $3600/0{,}50 = 7200$ và $3600/0{,}6418 = 5610$, đều tính bằng kJ/(kW h). (b) Nhà máy làm ra $\qty{600}{MW} \times \qty{6000}{h} = \qty{3.6e9}{kW h}$ mỗi năm. Ở 0,33, lượng điện đó tốn $\qty{3.6e9}{kW h} \times \qty{10909}{kJ/(kW h)} = \qty{3.93e13}{kJ} = \qty{39.3}{PJ}$ nhiên liệu, và ở 0,50 nó tốn $\qty{25.9}{PJ}$. Nhà máy tốt hơn tiết kiệm $\qty{13.4}{PJ}$, một phần ba lượng nhiên liệu.
+:::
+
+::: answer exr:pwp-river-summer
+(a) $\qty{2.0}{K}$. (b) Khoảng $\qty{0.76}{GW}$. (c) Chẳng hạn một tháp giải nhiệt, hoặc bán nhiệt cho một thị trấn hay một nhà máy sản xuất.
+:::
+
+::: solution exr:pwp-river-summer
+(a) Dòng sông mang $\qty{1.5e5}{kg/s}$, nên theo @eq:pwp-cooling-flow nó ấm lên $\qty{1.24e9}{W}/(\qty{4180}{J/(kg K)} \times \qty{1.5e5}{kg/s}) = \qty{1.98}{K}$. (b) Để chỉ ấm lên $\qty{1.5}{K}$, bình ngưng được đưa đi nhiều nhất $\qty{4180}{J/(kg K)} \times \qty{1.5e5}{kg/s} \times \qty{1.5}{K} = \qty{0.94}{GW}$. Đó là $0{,}94/1{,}24 = 0{,}76$ nhiệt của nó khi chạy hết công suất, nên nhà máy được phát ra khoảng $\qty{0.76}{GW}$. (c) Nhà máy có thể đưa một phần nhiệt tới một tháp giải nhiệt, tháp này trao nó cho không khí. Nó cũng có thể bán nhiệt cho một thị trấn hay một nhà máy sản xuất, nếu có ở gần. Một nhà máy tốt hơn nhả ít nhiệt hơn cho mỗi đơn vị điện, nhưng việc đó không thể làm xong trong một mùa hè.
+:::
+
+::: answer exr:pwp-tower-water
+(a) $\qty{100}{kg/s}$. (b) $\qty{0.74}{kg}$ cho mỗi kilôoát giờ, so với khoảng $\qty{1.8}{kg}$ của nhà máy than.
+:::
+
+::: solution exr:pwp-tower-water
+(a) $\qty{2.43e8}{W}/\qty{2.43e6}{J/kg} = \qty{100}{kg/s}$. (b) Trong một giờ, tháp mất $\qty{3.6e5}{kg}$ và nhà máy phát ra $\qty{4.85e5}{kW h}$, nên nó mất $\qty{0.74}{kg/(kW h)}$. Nhà máy than của Mục 5 mất $\qty{512}{kg/s}$ cho $\qty{1.0}{GW}$, tức $\qty{1.8}{kg/(kW h)}$. Chu trình hỗn hợp mất khoảng 40 phần trăm của mức đó, vì nó hiệu quả hơn và chỉ chu trình hơi nước của nó có bình ngưng.
+:::
+
+::: answer exr:pwp-chp-town
+(a) $\qty{165}{MW}$ điện, $\qty{335}{MW}$ nhiệt, $\qty{568}{MW}$ nhiên liệu. (b) $\qty{839}{MW}$; nó tiết kiệm 0,32. (c) $\qty{461}{MW}$, ít hơn cả hai cách kia.
+:::
+
+::: solution exr:pwp-chp-town
+(a) Lượng điện là $0{,}330 \times \qty{500}{MW} = \qty{165}{MW}$ và nhiệt là $0{,}670 \times \qty{500}{MW} = \qty{335}{MW}$. Nhiên liệu là $\qty{500}{MW}/0{,}88 = \qty{568}{MW}$. (b) Nhà máy ngưng hơi cần $\qty{165}{MW}/0{,}402 = \qty{410}{MW}$ nhiệt trong hơi, tức $\qty{466}{MW}$ nhiên liệu. Lò đốt trong thị trấn cần $\qty{335}{MW}/0{,}90 = \qty{372}{MW}$. Cộng lại là $\qty{839}{MW}$, và nhà máy đồng phát nhiệt điện tiết kiệm $1 - 568/839 = 0{,}32$ lượng đó. (c) Bơm nhiệt cần $\qty{335}{MW}/3 = \qty{112}{MW}$ điện. Chu trình hỗn hợp làm ra $\qty{165}{MW} + \qty{112}{MW} = \qty{277}{MW}$ từ $\qty{277}{MW}/0{,}60 = \qty{461}{MW}$ nhiên liệu. Cách này thắng nhà máy đồng phát nhiệt điện, vì chu trình hỗn hợp nhận nhiệt ở nhiệt độ cao hơn nhiều và bơm nhiệt lấy phần lớn nhiệt từ bên ngoài. Nó cần một bơm nhiệt giữ được COP bằng 3 vào mùa đông.
+:::
+
+::: answer exr:pwp-two-units
+(a) 0,356. (b) 0,379. (c) $\qty{5088}{GJ}$. (d) Tổng nhiên liệu là $2H_0 + b(P_1 + P_2)$.
+:::
+
+::: solution exr:pwp-two-units
+(a) Hai tổ máy đốt $2 \times \qty{212}{GJ} + \qty{8.90}{GJ/(MW h)} \times \qty{350}{MW} = \qty{3539}{GJ}$ trong mỗi giờ, nên $\eta = 3{,}6 \times 350/3539 = 0{,}356$. Mỗi tổ chạy ở 44 phần trăm tải đầy đủ, nằm trong khoảng của dữ liệu. (b) Một tổ đốt $\qty{212}{GJ} + \qty{3115}{GJ} = \qty{3327}{GJ}$, nên $\eta = 1260/3327 = 0{,}379$. (c) Mỗi giờ tiết kiệm $H_0 = \qty{212}{GJ}$, và một ngày $24 \times \qty{212}{GJ} = \qty{5088}{GJ}$. Một tổ máy đứng yên thì nguội đi, và một lần khởi động cũng tốn nhiên liệu, nên khoản tiết kiệm nhỏ hơn nếu tổ máy sớm phải khởi động lại. (d) Hai tổ máy đang chạy đốt $(H_0 + bP_1) + (H_0 + bP_2) = 2H_0 + b(P_1 + P_2)$, chỉ phụ thuộc vào tổng tải. Chỉ có dừng một tổ máy mới tiết kiệm được $H_0$ của nó. Các đường nhiên liệu thật hơi cong, và người vận hành chia tải theo độ dốc của từng đường.
+:::
+
+::: answer exr:pwp-hot-air
+(a) $\qty{258.2}{MW}$ và 0,466 ở $\qty{5}{°C}$; $\qty{250.0}{MW}$ và 0,460 ở $\qty{46}{°C}$. (b) 13 phần trăm. (c) Xem lời giải.
+:::
+
+::: solution exr:pwp-hot-air
+(a) Ở $\qty{5}{°C}$, $P = 259{,}2 - 1{,}0 = \qty{258.2}{MW}$ và $\eta = 0{,}4672 - 0{,}0008 = 0{,}466$. Ở $\qty{46}{°C}$, $P = 259{,}2 - 9{,}2 = \qty{250.0}{MW}$ và $\eta = 0{,}4672 - 0{,}0074 = 0{,}460$. (b) Ở áp suất không đổi, khối lượng riêng tỉ lệ với $1/T$, nên khối lượng giảm theo tỉ số $278{,}15/319{,}15 = 0{,}872$, tức 13 phần trăm. (c) Một tuabin khí trần mất nhiều hơn phần khối lượng không khí của nó, vì mỗi kilôgam cũng cho ít công có ích hơn. Vậy vào những ngày mát, tổ máy không thể ở giới hạn của cỗ máy. Công suất của nó có thể bị giữ ở một mức trần, do máy phát, tuabin hơi hay người vận hành đặt ra, và mức trần ấy ở gần $\qty{259}{MW}$. Nhiều tuabin khí ở những nơi nóng cũng làm mát không khí ở cửa vào bằng cách phun nước vào đó, việc này lấy lại một phần khối lượng. Cuối cùng, đường khớp chỉ giữ các giờ ở $\qty{250}{MW}$ trở lên, nên nó bỏ đi những giờ nóng mà tổ máy không đạt tới mức đó. Vì những lí do ấy, đường khớp có thể cho thấy mức mất nhỏ hơn nhiều so với cỗ máy trần.
+:::
+
+::: answer exr:pwp-lab-heat-rate
+(a) $\qty{9420}{kJ/(kW h)}$ cho tổ máy than và $\qty{7740}{kJ/(kW h)}$ cho chu trình hỗn hợp. (b) 8930 và 7340 BTU cho mỗi kilôoát giờ. (c) $\qty{6920}{kJ/(kW h)}$.
+:::
+
+::: solution exr:pwp-lab-heat-rate
+(a) $3600/0{,}382 = 9420$ và $3600/0{,}465 = 7740$, tính bằng kJ/(kW h). (b) $3412/0{,}382 = 8930$ và $3412/0{,}465 = 7340$. (c) $3600/0{,}52 = 6920$. Như vậy cùng một nhà máy có hai suất tiêu hao nhiệt, $\qty{7740}{kJ/(kW h)}$ và $\qty{6920}{kJ/(kW h)}$, tùy theo nhiệt trị. Cả hai đều là số thô.
 :::
