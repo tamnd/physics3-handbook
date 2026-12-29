@@ -146,7 +146,7 @@ phbFigure("amo-kepler", (function () {
       function arrow(lc, hc, x1, y1, x2, y2, extra) {
         var L = Math.hypot(x2 - x1, y2 - y1);
         if (L < 0.5) return "";
-        var ux = (x2 - x1) / L, uy = (y2 - y1) / L, hl = Math.min(7, 0.6 * L), hw = hl * 0.5;
+        var ux = (x2 - x1) / L, uy = (y2 - y1) / L, hl = Math.min(7, Math.max(4.5, 0.6 * L), 0.85 * L), hw = hl * 0.5;
         return ln(lc, x1, y1, x2 - ux * hl, y2 - uy * hl, extra) +
           pg(hc, [[x2, y2], [x2 - ux * hl - uy * hw, y2 - uy * hl + ux * hw], [x2 - ux * hl + uy * hw, y2 - uy * hl - ux * hw]]);
       }
@@ -183,18 +183,20 @@ phbFigure("amo-kepler", (function () {
       var pp = P(m.x, m.y);
       out.push(ln("line", FX, CY, pp[0], pp[1], ' style="stroke-width:1"'));
       out.push(circ("body", FX, CY, 6, ' style="fill:var(--accent, #a1381b);stroke-width:1"'));
-      out.push(tx("lab", FX - 5, CY - 10, WORDS.sun[vi], "end"));
+      // the name of the Sun on the side of the long axis away from the planet
+      out.push(tx("lab", FX - 9, m.y > 0.02 ? CY + 19 : CY - 10, WORDS.sun[vi], "end"));
       var rl = Math.hypot(pp[0] - FX, pp[1] - CY);
       if (rl > 30) {
         var nx = -(pp[1] - CY) / rl, ny = (pp[0] - FX) / rl;
         if (ny > 0) { nx = -nx; ny = -ny; }
         out.push(tx("lab", (FX + pp[0]) / 2 + 9 * nx, (CY + pp[1]) / 2 + 9 * ny + 4, it("lab", "r")));
       }
-      var sv = Math.hypot(m.vx, m.vy), lv = VP * sv / v1, ex = pp[0] + lv * m.vx / sv, ey = pp[1] - lv * m.vy / sv;
-      out.push(arrow("vel", "vel head", pp[0], pp[1], ex, ey, ' style="stroke-width:2"'));
-      out.push(circ("planet", pp[0], pp[1], 5));
+      var sv = Math.hypot(m.vx, m.vy), lv = VP * sv / v1, ux = m.vx / sv, uy = -m.vy / sv;
+      var ex = pp[0] + (5 + lv) * ux, ey = pp[1] + (5 + lv) * uy;
       var apsis = Math.min(m.t, 1 - m.t, Math.abs(m.t - 0.5)) < 0.03;
-      if (!apsis && lv > 12) out.push(tx("lab vel", ex + 9 * m.vx / sv, ey - 9 * m.vy / sv + 4, it("lab", "v")));
+      if (!apsis) out.push(arrow("vel", "vel head", pp[0] + 5 * ux, pp[1] + 5 * uy, ex, ey, ' style="stroke-width:2"'));
+      out.push(circ("planet", pp[0], pp[1], 5));
+      if (!apsis && lv > 6) out.push(tx("lab vel", ex + 7 * m.vx / sv + 8 * (pp[0] - FX) / rl, ey - 7 * m.vy / sv + 8 * (pp[1] - CY) / rl + 4, it("lab", "v")));
       // the numbers on the right
       var y = 30, dy = 19;
       out.push(tx(A, PX, y, it(A, "e") + sp(A, " = " + t.num(e, 2) + ",  ") + it(A, "t") + sp(A, " = " + t.num(m.t, 3) + " ") +
@@ -210,7 +212,8 @@ phbFigure("amo-kepler", (function () {
       out.push(tx(A, PX + 8, y + 6.8 * dy, sp(A, WORDS.near[vi] + ": " + t.num(m.A1, 2) + " %"), "start", big));
       out.push(tx(A, PX + 8, y + 7.8 * dy, sp(A, WORDS.far[vi] + ": " + t.num(m.A2, 2) + " %"), "start", big));
       out.push(rect0(PX, y + 5.8 * dy - 9, "soft", ' style="fill:var(--accent, #a1381b);fill-opacity:0.35"'));
-      out.push(rect0(PX, y + 6.8 * dy - 9, "fill-grid", ""), rect0(PX, y + 7.8 * dy - 9, "fill-grid", ""));
+      out.push(rect0(PX, y + 6.8 * dy - 9, "fill-grid", ' style="stroke:var(--ink-3, #888);stroke-width:0.6"'),
+        rect0(PX, y + 7.8 * dy - 9, "fill-grid", ' style="stroke:var(--ink-3, #888);stroke-width:0.6"'));
       function rect0(x, y0, c, extra) {
         return '<rect class="' + c + '" x="' + f(x - 2) + '" y="' + f(y0 + 2) + '" width="6" height="6"' + extra + "/>";
       }

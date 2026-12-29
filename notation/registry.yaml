@@ -846,6 +846,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the distance of a small body from the axis, in m'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the distance of a particle from the axis, or the radius of a body, in m'
@@ -1318,6 +1321,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the moment of inertia of a body about an axis, in kg m²'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the moment of inertia of a body about an axis, in kg m²'
@@ -1624,6 +1630,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the mass of a body, in kg'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the number of the lower level of a line'
@@ -1976,6 +1985,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the angular velocity of a body about an axis, in rad/s'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the angular velocity of a body about its axis, in rad/s'
@@ -2643,6 +2655,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the angular momentum of a body about an axis, in kg m²/s'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the length of a rod or of a board, in m'
@@ -2856,6 +2871,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the mass of the Earth, in kg'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the mass of a wheel or a pulley, in kg'
@@ -5637,6 +5655,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the speed of a small body, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the speed of the centre of a rolling body, in m/s'
@@ -5950,6 +5971,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the length of a thin rod, in m'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the length of a piece of field on the path of a beam'
@@ -6243,11 +6267,19 @@ symbols:
     meaning: the angular frequency of the first normal mode
     concept: normal-mode
     volume: M2
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the angular velocity before a change of shape, in rad/s'
   - latex: '\omega_2'
     macro: '\omega_2'
     meaning: the angular frequency of the second normal mode
     concept: normal-mode
     volume: M2
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the angular velocity after a change of shape, in rad/s'
   - latex: 'E_{q_1}'
     macro: 'E_{q_1}'
     meaning: the energy of the first normal mode
@@ -7265,6 +7297,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the mean radius of the Earth, in m'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the radius of a wheel, a disc or a can, in m'
@@ -7495,6 +7530,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the angular acceleration, in rad/s²'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle by which a spin is turned'
@@ -8397,6 +8435,9 @@ symbols:
     meaning: the largest shortening of the leg
     volume: B1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the change of the angular momentum, in kg m²/s'
       # S14 chapter 12, Springs, ropes and materials
       - scope: S14/12-springs-and-materials
         meaning: 'the extension of a wire'
@@ -11207,6 +11248,9 @@ symbols:
     meaning: 'the speed of light on the side of the incident ray'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the speed at the nearest point of an orbit'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
@@ -11215,6 +11259,9 @@ symbols:
     meaning: 'the speed of light on the side of the refracted ray'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the speed at the furthest point of an orbit'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
@@ -11450,6 +11497,9 @@ symbols:
     meaning: 'the image made by the first lens'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the moment of inertia before a change of shape, in kg m²'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
@@ -12592,6 +12642,9 @@ symbols:
     meaning: 'the irradiance of the second beam by itself'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the moment of inertia after a change of shape, in kg m²'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
@@ -12821,6 +12874,9 @@ symbols:
     meaning: 'the field reflection of the input mirror'
     volume: E3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the distance from the Sun at the nearest point of an orbit'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distances of these weights from the pivot, in m'
@@ -14085,6 +14141,9 @@ symbols:
     concept: gamow-factor
     volume: Q2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the distance from the Sun at the furthest point of an orbit'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distances of these weights from the pivot, in m'
@@ -14652,6 +14711,10 @@ symbols:
     meaning: 'the lever arm, the distance from the axis to the line of the force, in metres (m)'
     concept: lever-arm-s15
     volume: S15
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 12
+      - scope: S15/12-spin-and-angular-momentum
+        meaning: 'the distance from the axis to the line of motion of a small body, in m'
   - latex: '\tau_\text{net}'
     macro: '\tau_\text{net}'
     meaning: 'the net force on a body, in N, and the net torque on it, in N m'
