@@ -31,7 +31,7 @@ Two states along the directions $\mathbf{n}$ and $\mathbf{m}$ have the probabili
 So for two states the theorem becomes a sentence about a ball, @fig:sym-ball. A change that keeps all angles is a turn, or it is a mirror followed by a turn. Turns are unitary, and mirrors are antiunitary.
 
 ::: figure fig:sym-ball {fig=q3-01-ball width=1 interactive=sym-maps}
-Two states on the ball of directions, and the three axes. (a) Before the change. (b) After a turn. (c) After a mirror that exchanges $y$ and $-y$. The angle between the two states is $60°$ in all three pictures, so their probability is 0.75. In (a) and (b) the axes $x$, $y$, $z$ are right-handed, and in (c) they are left-handed.
+Two states on the ball of directions, and the three axes. (a) Before the change. (b) After a turn. (c) After a mirror that exchanges $y$ and $-y$. The angle between the two states is $60°$ in all three pictures, so their probability is 0.75. In (a) and (b) the axes $x$, $y$, $z$ are right-handed, and in (c) they are left-handed. In the moving figure you choose the change and move one of the states.
 :::
 
 ::: example ex:sym-opposite (A device that reverses every spin)
@@ -47,7 +47,7 @@ The bracket of the old list with the new one is $-a^*b^* + b^*a^* = 0$. The new 
 
 *The device.* A device acts with a unitary operator, and this one is antiunitary. You cannot build it.
 
-*Read it.* A half turn around $y$ reverses the spins along $x$ and $z$. It leaves those along $y$ as they are. You can reverse any spin whose direction you know. A device for all of them does not exist, however clever you are.
+*Read it.* A half turn around $y$ reverses the spins along $x$ and $z$. It leaves those along $y$ as they are. (Try it in the moving figure of @fig:sym-ball.) You can reverse any spin whose direction you know. A device for all of them does not exist, however clever you are.
 :::
 
 ## Any number of states

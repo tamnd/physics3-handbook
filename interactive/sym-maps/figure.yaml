@@ -1,0 +1,77 @@
+# Q3, chapter 1, fig:sym-ball. A change of all states of a spin one half, shown on the ball of directions, before on the left and after on
+# the right. The black state stays at 40 degrees from z and 50 degrees around it, and the reader moves the red one.
+inputs:
+  - key: t
+    label:
+      en: "Red state: angle from z, in degrees"
+      vi: "Trạng thái đỏ: góc tính từ trục z, theo độ"
+    min: 0
+    max: 180
+    step: 5
+    start: 100
+  - key: p
+    label:
+      en: "Red state: angle around z, in degrees"
+      vi: "Trạng thái đỏ: góc quay quanh trục z, theo độ"
+    min: 0
+    max: 360
+    step: 5
+    start: 50
+  - key: m
+    label:
+      en: "Mirror that exchanges y and −y (0 = no, 1 = yes)"
+      vi: "Phép soi gương đổi y với −y (0 = không, 1 = có)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: r
+    label:
+      en: "After it a turn around y, in degrees"
+      vi: "Sau đó là phép quay quanh trục y, theo độ"
+    min: 0
+    max: 180
+    step: 10
+    start: 60
+readout:
+  - key: before
+    label:
+      en: "Probability of the two states before, in percent"
+      vi: "Xác suất của hai trạng thái lúc trước, tính bằng phần trăm"
+    digits: 1
+  - key: after
+    label:
+      en: "The same after the change, in percent"
+      vi: "Xác suất ấy sau phép biến đổi, tính bằng phần trăm"
+    digits: 1
+say:
+  none:
+    en: "Nothing has changed yet."
+    vi: "Chưa có gì thay đổi."
+  turn:
+    en: "A turn of the ball. The axes stay right-handed, and the operator is unitary."
+    vi: "Một phép quay của quả cầu. Ba trục vẫn theo quy tắc bàn tay phải, và toán tử là unita."
+  mirror:
+    en: "A mirror of the ball. The axes are left-handed now, and the operator is antiunitary. It is the star on both amplitudes."
+    vi: "Một phép soi gương của quả cầu. Bây giờ ba trục theo bàn tay trái, và toán tử là phản unita. Đó là phép lấy liên hợp phức cả hai biên độ."
+  both:
+    en: "A mirror and then a turn. The axes are left-handed, and the operator is antiunitary."
+    vi: "Soi gương rồi quay. Ba trục theo bàn tay trái, và toán tử là phản unita."
+  opposite:
+    en: "Every state has gone to its opposite. The operator is antiunitary, so no device can do this."
+    vi: "Mọi trạng thái đều đã thành trạng thái ngược với nó. Toán tử này là phản unita, nên không thiết bị nào làm được."
+checks:
+  - in: {}
+    out: {before: 75, after: 75, say: turn}
+  - in: {r: 0}
+    out: {before: 75, after: 75, say: none}
+  - in: {m: 1, r: 0}
+    out: {before: 75, after: 75, say: mirror}
+  - in: {m: 1, r: 180}
+    out: {before: 75, after: 75, say: opposite}
+  - in: {t: 40, p: 230, m: 1, r: 90}
+    out: {before: 58.682408883, after: 58.682408883, say: both}
+  - in: {t: 140, p: 230, r: 120}
+    out: {before: 0, after: 0, say: turn}
+  - in: {t: 0, m: 1, r: 30}
+    out: {before: 88.302222156, after: 88.302222156, say: both}
