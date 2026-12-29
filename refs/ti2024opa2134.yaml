@@ -1,0 +1,12 @@
+key: ti2024opa2134
+type: report
+authors: [Texas Instruments]
+last_names: [Texas Instruments]
+title: "OPAx134 high-performance, SoundPlus audio operational amplifiers, data sheet"
+publisher: Texas Instruments
+year: 2024
+number: SBOS058B
+url: "https://www.ti.com/lit/ds/symlink/opa2134.pdf"
+accessed: 2026-12-29
+open: true
+note: "The data sheet of the OPA134, OPA2134 and OPA4134, op-amps with a FET input stage for audio, revised in November 2024. At 25 °C and ±15 V: a supply from ±2.5 V to ±18 V, an input offset voltage of ±1 mV (typical, ±3.5 mV at most), an input bias current of ±5 pA (typical, ±100 pA at most), a common-mode input range from 2.5 V above the negative supply to 3.5 V below the positive one, a DC open-loop gain of 120 dB (typical, 104 dB at least), a supply rejection of 106 dB (typical), an output that swings to within 1.2 V of the positive supply and 0.5 V of the negative one with a load of 10 kilohms, a gain-bandwidth product of 8 MHz, a slew rate of 20 V/μs and a noise of 8 nV/√Hz at 1 kHz. E2 Chapter 5 compares it with the MCP6002."
