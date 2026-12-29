@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-12-ex-ions.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'The error in electronvolts against the nuclear charge from 2 to 8. The dots are at 1.52 for helium, 1.56, 1.60, 1.69, 1.86, 2.15 and 2.61 for the ion of oxygen. They rise slowly at first and faster later.': 'Sai số, tính bằng electronvôn, theo điện tích hạt nhân từ 2 đến 8. Các chấm nằm ở 1,52 với heli, rồi 1,56, 1,60, 1,69, 1,86, 2,15 và 2,61 với ion của oxi. Lúc đầu chúng tăng chậm, về sau nhanh hơn.'

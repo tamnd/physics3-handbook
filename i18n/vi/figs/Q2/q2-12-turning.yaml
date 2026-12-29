@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-12-turning.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'exact': 'chính xác'
+'A wave against the distance from the turning point, in units of the length l, from minus 8 to 4. The black exact wave swings on the left, has its last and highest hump of 0.54 near minus 1, and falls to zero on the right. The dashed red wave on the left lies on it up to about minus 1.5, then shoots up. The dashed red tail on the right shoots up toward zero too. A bar from minus 1 to 0 has the length l.': 'Một sóng theo khoảng cách đến điểm quay lui, tính bằng đơn vị là độ dài l, từ trừ 8 đến 4. Sóng chính xác màu đen dao động ở bên trái, có bướu cuối cùng và cao nhất, 0,54, ở gần trừ 1, rồi hạ về không ở bên phải. Sóng đứt nét màu đỏ ở bên trái nằm trùng với nó cho đến khoảng trừ 1,5, rồi vọt lên. Cái đuôi đứt nét màu đỏ ở bên phải cũng vọt lên khi đến gần không. Một thanh từ trừ 1 đến 0 có độ dài l.'

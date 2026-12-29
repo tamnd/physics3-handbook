@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-12-bond-states.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'(a)~the wave functions': '(a)~các hàm sóng'
+'(b)~the densities': '(b)~các mật độ'
+'Picture a: wave functions along the line through two protons at minus 1.25 and 1.25 Bohr radii. The red sum has two sharp tips and stays high between them. The black difference is positive at the left proton, zero in the middle and negative at the right one. Picture b: the densities. In the middle the red curve lies above the grey one, and the black curve is zero.': 'Hình a: các hàm sóng dọc theo đường thẳng qua hai proton ở trừ 1,25 và 1,25 bán kính Bohr. Tổng màu đỏ có hai đỉnh nhọn và vẫn cao ở giữa chúng. Hiệu màu đen dương tại proton bên trái, bằng không ở chính giữa và âm tại proton bên phải. Hình b: các mật độ. Ở chính giữa, đường đỏ nằm trên đường xám, còn đường đen bằng không.'
