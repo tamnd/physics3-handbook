@@ -89,5 +89,5 @@ The factor is the Doppler factor of @eq:dop-factor for an observer who recedes f
 ::: check chk:emr-invariants
 1. In $S$ there are the fields $E_y = \qty{3.0e8}{V/m}$ and $B_z = \qty{2.0}{T}$. Is there a frame with no electric field? If so, find its velocity and its magnetic field.
 2. In $S$ the fields $\mathbf{E}$ and $\mathbf{B}$ make an angle of $30°$. Can another frame see them at right angles?
-3. An observer moves at $0.6c$ along the direction of a plane wave of light. By what factor is the electric field of the wave smaller in the frame of the observer?
+3. An observer moves at $0.6c$ along the direction of a plane wave of light. In the frame of the observer, what fraction of its first value is the electric field of the wave?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Điều mà mọi người quan sát đều đồng ý
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/04-emr-invariants.md
-source_hash: "7698d4d3"
+source_hash: "1907cae8"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,5 +93,5 @@ Thừa số này là hệ số Doppler của @eq:dop-factor ứng với một ng
 ::: check chk:emr-invariants
 1. Trong $S$ có các trường $E_y = \qty{3.0e8}{V/m}$ và $B_z = \qty{2.0}{T}$. Có hệ nào không có điện trường không? Nếu có, hãy tìm vận tốc và từ trường của hệ ấy.
 2. Trong $S$, hai trường $\mathbf{E}$ và $\mathbf{B}$ tạo với nhau một góc $30°$. Một hệ khác có thể thấy chúng vuông góc với nhau không?
-3. Một người quan sát chuyển động với tốc độ $0{,}6c$ theo phương truyền của một sóng ánh sáng phẳng. Trong hệ của người quan sát, điện trường của sóng nhỏ đi bao nhiêu lần?
+3. Một người quan sát chuyển động với tốc độ $0{,}6c$ theo phương truyền của một sóng ánh sáng phẳng. Trong hệ của người quan sát, điện trường của sóng bằng bao nhiêu phần điện trường ban đầu?
 :::

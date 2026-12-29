@@ -32,7 +32,7 @@ title: Solutions
 ::: answer chk:emr-invariants
 1. Here $E/c = 3.0 \times 10^8/2.998 \times 10^8 = \qty{1.0}{T}$, less than $B$, so such a frame exists. By @eq:emr-drift-frame it moves at $E/B = \qty{1.5e8}{m/s}$, or $0.50c$, along $\mathbf{E} \times \mathbf{B}$, which is $+x$. Its field is $B/\gamma = 2.0 \times \sqrt{1 - 0.50^2} = \qty{1.73}{T}$.
 2. No. The product $\mathbf{E}\cdot\mathbf{B} = EB\cos 30°$ is not zero, and it is the same in every frame. Fields at right angles would give zero.
-3. By the factor $1/D = \sqrt{1.6/0.4} = 2$: the field is half as large.
+3. The factor is $D = \sqrt{0.4/1.6} = 1/2$: the field is half as large.
 :::
 
 ## Exercises
@@ -98,7 +98,7 @@ since $a^2 + \beta^2 = 1$. So $\Phi = 2\pi kq\,(1 - \beta^2) \times 2/(1 - \beta
 :::
 
 ::: solution exr:emr-beam-pair
-(a) In their own frame the electrons are at rest, and Coulomb's law gives $F' = ke^2/r^2 = 8.988 \times 10^9 \times (1.602 \times 10^{-19})^2/(1.0 \times 10^{-3})^2 = \qty{2.31e-22}{N}$. (b) At $0.6c$, $\gamma = 1.25$. Each electron is to the side of the other, where @eq:emr-moving-charge gives the field $\gamma ke/r^2$. The electric push is $\gamma F' = \qty{2.88e-22}{N}$. By @eq:emr-moving-b the magnetic field there has the size $vE/c^2$, at right angles to the velocity. The magnetic force on the other electron is $evB = \beta^2 eE = 0.36 \times 2.88 \times 10^{-22} = \qty{1.04e-22}{N}$, and it pulls the two together, as for two parallel currents. (c) The net push is $\gamma F'(1 - \beta^2) = F'/\gamma = 2.31 \times 10^{-22}/1.25 = \qty{1.85e-22}{N}$, as @eq:emr-force-transverse requires. In the frame of the beam the electrons push apart by Coulomb's law. In the laboratory the force is smaller by $\gamma$, and the spread follows the clocks of the beam, which run slow by $\gamma$. So a fast beam spreads more slowly.
+(a) In their own frame the electrons are at rest, and Coulomb's law gives $F' = ke^2/r^2 = 8.988 \times 10^9 \times (1.602 \times 10^{-19})^2/(1.0 \times 10^{-3})^2 = \qty{2.31e-22}{N}$. (b) At $0.6c$, $\gamma = 1.25$. Each electron is to the side of the other, where @eq:emr-moving-charge gives the field $\gamma ke/r^2$. The electric push is $\gamma F' = \qty{2.88e-22}{N}$. By @eq:emr-moving-b the magnetic field there has the size $vE/c^2$, at right angles to the velocity. The magnetic force on the other electron is $evB = \beta^2 eE = 0.36 \times 2.88 \times 10^{-22} = \qty{1.04e-22}{N}$, and it pulls the two together, as for two parallel currents. (c) The net push is $\gamma F'(1 - \beta^2) = F'/\gamma = 2.31 \times 10^{-22}/1.25 = \qty{1.85e-22}{N}$, as @eq:emr-force-transverse requires. In the frame of the beam the electrons push apart by Coulomb's law. In the laboratory the force is divided by $\gamma$, and the spread follows the clocks of the beam, which run slow by $\gamma$. So a fast beam spreads more slowly.
 :::
 
 ::: answer exr:emr-plane-wing

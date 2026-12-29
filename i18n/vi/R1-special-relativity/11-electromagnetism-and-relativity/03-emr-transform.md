@@ -1,7 +1,7 @@
 ---
 title: Các trường trong một hệ khác
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/03-emr-transform.md
-source_hash: "3350bff7"
+source_hash: "e65ba954"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ vì $\mu_0\sigma = \sigma/(\varepsilon_0 c^2) = E_y/c^2$. Hai cặp bản, một
 
 Hãy xoay các bản một góc vuông quanh trục $x$, để chúng song song với mặt phẳng $xy$. Khi đó cũng các bước ấy liên hệ $E_z$ với $B_y$, với các dấu do phép xoay mang lại: $E'_z = \gamma(E_z + vB_y)$ và $B'_y = \gamma(B_y + vE_z/c^2)$.
 
-Các thành phần dọc theo phép chuyển hệ không đổi. Với $E_x$, đây là trường hợp thứ hai của @der:emr-plates. Các bản vuông góc với $x$ giữ nguyên điện tích trên mỗi đơn vị diện tích ở mọi tốc độ. Khi chuyển động với mặt đi trước, chúng không tạo ra từ trường. Với $B_x$, hãy lấy một ống dây dài dọc theo $x$, với $B_x = \mu_0 nI$ (@eq:bsv-solenoid). Trong một hệ mà ở đó ống dây chuyển động dọc theo trục của nó, khoảng cách giữa các vòng dây co lại theo hệ số $\gamma$, nên $n$ tăng gấp $\gamma$ lần. Điện tích đi hết một vòng trong một giây theo đồng hồ của ống dây thì mất $\gamma$ giây trong hệ ấy (@eq:tdl-dilation), nên dòng điện giảm $\gamma$ lần. Tích $nI$ không đổi, và $B_x$ cũng vậy.
+Các thành phần dọc theo phép chuyển hệ không đổi. Với $E_x$, đây là trường hợp thứ hai của @der:emr-plates. Các bản vuông góc với $x$ giữ nguyên điện tích trên mỗi đơn vị diện tích ở mọi tốc độ. Khi chuyển động với mặt đi trước, chúng không tạo ra từ trường. Với $B_x$, hãy lấy một ống dây dài dọc theo $x$, với $B_x = \mu_0 nI$ (@eq:bsv-solenoid). Trong một hệ mà ở đó ống dây chuyển động dọc theo trục của nó, khoảng cách giữa các vòng dây bị chia cho $\gamma$, nên $n$ tăng gấp $\gamma$ lần. Điện tích đi hết một vòng trong một giây theo đồng hồ của ống dây thì mất $\gamma$ giây trong hệ ấy (@eq:tdl-dilation), nên dòng điện bị chia cho $\gamma$. Tích $nI$ không đổi, và $B_x$ cũng vậy.
 
 ## Quy tắc
 

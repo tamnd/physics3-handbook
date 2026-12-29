@@ -9,7 +9,7 @@ Coulomb's law gives the field of a charge at rest (@eq:chg-coulomb-vector). This
 Let two large parallel plates be at rest in the frame $S'$, with the charges $+\sigma'$ and $-\sigma'$ on each area. Between them the field is $\sigma'/\varepsilon_0$, at right angles to the plates (@eq:gau-plane). The frame $S'$ moves at the speed $v$ along the $x$ axis of the frame $S$. Two cases cover every direction of the field.
 
 ::: derivation der:emr-plates (The field of moving plates)
-Let the plates lie parallel to the $x$ axis, so that the field $E'_y$ points across the motion. In $S$ the plates move along their own surface. Their length along $x$ contracts by $\gamma$ (@eq:tdl-contraction), and their width along $z$ does not change. The charge of a plate is the same in both frames, and its area is smaller in $S$ by $\gamma$. So $\sigma = \gamma\sigma'$.
+Let the plates lie parallel to the $x$ axis, so that the field $E'_y$ points across the motion. In $S$ the plates move along their own surface. Their length along $x$ is divided by $\gamma$ (@eq:tdl-contraction), and their width along $z$ does not change. The charge of a plate is the same in both frames, and its area in $S$ is divided by $\gamma$. So $\sigma = \gamma\sigma'$.
 
 Gauss's law is one of Maxwell's equations, and by the principle of relativity it holds in $S$ too (@sec:pst-postulates). By symmetry the field of the moving plates is still at right angles to them, so Gauss's law gives it as $\sigma/\varepsilon_0$. Then
 
@@ -64,7 +64,7 @@ E = \frac{kq}{r^2} \, \frac{1 - \beta^2}{\left( 1 - \beta^2\sin^2\theta \right)^
 $$ {#eq:emr-moving-charge}
 :::
 
-This is the **field of a moving charge**. It points away from the place where the charge is at the same moment of $S$, along every direction. It is not the field of Coulomb's law, because its size depends on the direction. Along the line of motion, at $\theta = 0$ and $180°$, the sine is zero and the field is $kq/(\gamma^2 r^2)$, weaker than Coulomb's by $\gamma^2$. Across the line of motion, at $\theta = 90°$, the sine is one and the field is $\gamma kq/r^2$, stronger by $\gamma$. At a low speed both factors are close to 1, and Coulomb's law holds up to terms of the order $\beta^2$.
+This is the **field of a moving charge**. It points away from the place where the charge is at the same moment of $S$, along every direction. It is not the field of Coulomb's law, because its size depends on the direction. Along the line of motion, at $\theta = 0$ and $180°$, the sine is zero and the field is $kq/(\gamma^2 r^2)$, $1/\gamma^2$ times Coulomb's. Across the line of motion, at $\theta = 90°$, the sine is one and the field is $\gamma kq/r^2$, stronger by $\gamma$. At a low speed both factors are close to 1, and Coulomb's law holds up to terms of the order $\beta^2$.
 
 @fig:emr-pancake shows the field lines. In $S'$ they leave the charge evenly in all directions. In $S$ each line keeps its place across the motion and comes closer to the charge along it, so the lines bunch toward the plane at right angles to the motion. At $0.9c$ the field is 12 times stronger across the motion than along it. As $\beta \to 1$ the field squeezes into a thin disc that moves with the charge, like a pancake. By @eq:emr-moving-charge it falls to half its value at $90°$ about $0.77/\gamma$ rad away from the plane of the disc.
 

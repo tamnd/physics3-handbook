@@ -1,7 +1,7 @@
 ---
 title: Trường của một điện tích chuyển động
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/02-emr-moving-charge.md
-source_hash: "eddef6be"
+source_hash: "e2378430"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 Cho hai bản phẳng rộng, song song, đứng yên trong hệ $S'$, mang điện tích $+\sigma'$ và $-\sigma'$ trên mỗi đơn vị diện tích. Giữa hai bản, điện trường bằng $\sigma'/\varepsilon_0$ và vuông góc với các bản (@eq:gau-plane). Hệ $S'$ chuyển động với tốc độ $v$ dọc theo trục $x$ của hệ $S$. Hai trường hợp sau bao quát mọi phương của điện trường.
 
 ::: derivation der:emr-plates (Điện trường của các bản chuyển động)
-Đặt các bản song song với trục $x$, để điện trường $E'_y$ hướng ngang qua chuyển động. Trong $S$ các bản trượt dọc theo chính mặt của chúng. Chiều dài của chúng dọc theo $x$ co lại $\gamma$ lần (@eq:tdl-contraction), còn chiều rộng dọc theo $z$ không đổi. Điện tích của một bản như nhau trong cả hai hệ, còn diện tích của bản trong $S$ co lại theo hệ số $\gamma$. Vậy $\sigma = \gamma\sigma'$.
+Đặt các bản song song với trục $x$, để điện trường $E'_y$ hướng ngang qua chuyển động. Trong $S$ các bản trượt dọc theo chính mặt của chúng. Chiều dài của chúng dọc theo $x$ bị chia cho $\gamma$ (@eq:tdl-contraction), còn chiều rộng dọc theo $z$ không đổi. Điện tích của một bản như nhau trong cả hai hệ, còn diện tích của bản trong $S$ bị chia cho $\gamma$. Vậy $\sigma = \gamma\sigma'$.
 
 Định luật Gauss là một trong các phương trình Maxwell, và theo nguyên lí tương đối nó cũng đúng trong $S$ (@sec:pst-postulates). Do đối xứng, điện trường của các bản chuyển động vẫn vuông góc với các bản, nên định luật Gauss cho độ lớn của nó là $\sigma/\varepsilon_0$. Khi đó
 
@@ -68,7 +68,7 @@ E = \frac{kq}{r^2} \, \frac{1 - \beta^2}{\left( 1 - \beta^2\sin^2\theta \right)^
 $$ {#eq:emr-moving-charge}
 :::
 
-Đây là **trường của điện tích chuyển động**. Theo mọi phương, nó hướng ra xa vị trí của điện tích ở cùng thời điểm của $S$. Nó không phải điện trường của định luật Coulomb, vì độ lớn của nó phụ thuộc vào phương. Dọc theo đường chuyển động, ở $\theta = 0$ và $180°$, sin bằng không và điện trường bằng $kq/(\gamma^2 r^2)$, yếu hơn điện trường Coulomb $\gamma^2$ lần. Ngang qua đường chuyển động, ở $\theta = 90°$, sin bằng một. Ở đó điện trường bằng $\gamma kq/r^2$, mạnh gấp $\gamma$ lần. Ở tốc độ thấp, cả hai thừa số đều gần bằng 1, và định luật Coulomb đúng tới các số hạng cỡ $\beta^2$.
+Đây là **trường của điện tích chuyển động**. Theo mọi phương, nó hướng ra xa vị trí của điện tích ở cùng thời điểm của $S$. Nó không phải điện trường của định luật Coulomb, vì độ lớn của nó phụ thuộc vào phương. Dọc theo đường chuyển động, ở $\theta = 0$ và $180°$, sin bằng không và điện trường bằng $kq/(\gamma^2 r^2)$, bằng $1/\gamma^2$ lần điện trường Coulomb. Ngang qua đường chuyển động, ở $\theta = 90°$, sin bằng một. Ở đó điện trường bằng $\gamma kq/r^2$, mạnh gấp $\gamma$ lần. Ở tốc độ thấp, cả hai thừa số đều gần bằng 1, và định luật Coulomb đúng tới các số hạng cỡ $\beta^2$.
 
 @fig:emr-pancake cho thấy các đường sức điện. Trong $S'$ chúng rời điện tích đều nhau theo mọi phương. Trong $S$ mỗi đường giữ nguyên vị trí theo phương ngang qua chuyển động và xích lại gần điện tích theo phương dọc. Vì thế các đường dồn về phía mặt phẳng vuông góc với chuyển động. Ở tốc độ $0{,}9c$, điện trường theo phương ngang mạnh gấp 12 lần theo phương dọc. Khi $\beta \to 1$, điện trường bị ép thành một đĩa mỏng chuyển động cùng điện tích, giống một chiếc bánh kếp. Theo @eq:emr-moving-charge, nó giảm còn một nửa giá trị ở $90°$ tại góc khoảng $0{,}77/\gamma$ rad tính từ mặt phẳng của đĩa.
 

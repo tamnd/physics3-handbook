@@ -20,7 +20,7 @@ and the right-hand rule points it toward the wire. A charge that moves with the 
 
 Now take the frame $S'$ that moves with the charge, at $u$ along $+x$. In $S'$ the charge is at rest, so no magnetic force acts on it, whatever field is there. Yet the charge accelerates toward the wire in $S$, and a boost along $x$ does not change the $y$ coordinate, so it accelerates toward the wire in $S'$ too. The only force that acts on a charge at rest is electric. The wire must carry a net charge in $S'$.
 
-The charge of a particle is the same in every frame. Experiment shows it: in an atom the electrons move fast and the nucleus slowly, and atoms are neutral [@purcell2013]. So the charge on each length of a row changes only because its length changes. Let a row hold the charge $\lambda_0$ on each length in the frame in which the row is at rest. In a frame in which it moves at the speed $w$ along its length, its spacing is shorter by $\gamma_w$ (@eq:tdl-contraction), and it holds the charge $\gamma_w\lambda_0$ on each length.
+The charge of a particle is the same in every frame. Experiment shows it: in an atom the electrons move fast and the nucleus slowly, and atoms are neutral [@purcell2013]. So the charge on each length of a row changes only because its length changes. Let a row hold the charge $\lambda_0$ on each length in the frame in which the row is at rest. In a frame in which it moves at the speed $w$ along its length, its spacing is divided by $\gamma_w$ (@eq:tdl-contraction), and it holds the charge $\gamma_w\lambda_0$ on each length.
 
 ::: derivation der:emr-wire-charge (The charge of the wire in the frame of the charge)
 The ions are at rest in $S$ with the charge $\lambda$ on each length. In $S'$ they move at $u$ in the $-x$ direction, so their charge on each length is
@@ -64,7 +64,7 @@ The middle step uses $\varepsilon_0 c^2 = 1/\mu_0$, from $c = 1/\sqrt{\mu_0\vare
 
 ## Do the two frames agree?
 
-In $S$ the force is $quB$, and in $S'$ it is $\gamma_u quB$. The two differ by the factor $\gamma_u$, and they should. The force is at right angles to the boost. Let the charge gain the small momentum $\Delta p_y$ toward the wire. A boost along $x$ leaves the $y$ part of the momentum unchanged (@eq:fvc-boost), so both frames count the same $\Delta p_y$. In $S'$ the charge is at rest, and it gains $\Delta p_y$ in the time $\Delta t'$ of its own clock. In $S$ the same two events are $\Delta t = \gamma_u \Delta t'$ apart (@eq:tdl-dilation). So the force in $S$, $\Delta p_y/\Delta t$, is smaller by $\gamma_u$:
+In $S$ the force is $quB$, and in $S'$ it is $\gamma_u quB$. The two differ by the factor $\gamma_u$, and they should. The force is at right angles to the boost. Let the charge gain the small momentum $\Delta p_y$ toward the wire. A boost along $x$ leaves the $y$ part of the momentum unchanged (@eq:fvc-boost), so both frames count the same $\Delta p_y$. In $S'$ the charge is at rest, and it gains $\Delta p_y$ in the time $\Delta t'$ of its own clock. In $S$ the same two events are $\Delta t = \gamma_u \Delta t'$ apart (@eq:tdl-dilation). So the force in $S$, $\Delta p_y/\Delta t$, is the force in $S'$ divided by $\gamma_u$:
 
 $$
 F = \frac{F'}{\gamma_u} .
