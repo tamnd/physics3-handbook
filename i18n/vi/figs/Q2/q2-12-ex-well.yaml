@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-12-ex-well.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$w = 0.10$': '$w = 0{,}10$'
+'$w = 0.25$': '$w = 0{,}25$'
+'$w = 0.50$': '$w = 0{,}50$'
+'Three pictures of a guess between the walls of a box. The first one rises steeply within a tenth of the box, is flat, and falls steeply at the other wall. The second one rises over a quarter of the box and has a shorter roof. The third one is a tent with its tip in the middle. The tent is the highest.': 'Ba hình của một lời đoán giữa hai vách của một cái hộp. Lời đoán thứ nhất tăng dốc trong một phần mười của hộp, nằm ngang, rồi hạ dốc ở vách kia. Lời đoán thứ hai tăng trong một phần tư của hộp và có mái ngắn hơn. Lời đoán thứ ba là một cái lều có đỉnh nhọn ở chính giữa. Cái lều cao nhất.'

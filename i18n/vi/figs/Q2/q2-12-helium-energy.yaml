@@ -1,0 +1,12 @@
+# The labels of figs/Q2/q2-12-helium-energy.py in Vietnamese.
+'$1.4$': '$1{,}4$'
+'$1.6$': '$1{,}6$'
+'$1.8$': '$1{,}8$'
+'sum': 'tổng'
+'measured': 'đo được'
+'motion': 'chuyển động'
+'attraction': 'lực hút'
+'repulsion': 'lực đẩy'
+'(a)~three parts': '(a)~ba phần'
+'(b)~near the lowest point': '(b)~gần điểm thấp nhất'
+'Picture a: three energies against zeta from 0 to 2.5. The motion rises as a parabola to 170 electronvolts, the repulsion rises as a line to 43, the attraction falls as a line to minus 272. The red sum has a low point near minus 77. Picture b: the sum between zeta equal to 1.4 and 2.0. Its lowest point is minus 77.5 at 1.69. At 2 it is minus 74.8. A red line at minus 79.0 lies below it.': 'Hình a: ba năng lượng theo zeta từ 0 đến 2,5. Phần chuyển động tăng như một parabol đến 170 electronvôn, phần của lực đẩy tăng theo đường thẳng đến 43, phần của lực hút giảm theo đường thẳng xuống trừ 272. Tổng màu đỏ có một điểm thấp nhất ở gần trừ 77. Hình b: tổng khi zeta từ 1,4 đến 2,0. Điểm thấp nhất của nó là trừ 77,5 tại 1,69. Tại 2, nó là trừ 74,8. Một đường đỏ ở trừ 79,0 nằm bên dưới.'

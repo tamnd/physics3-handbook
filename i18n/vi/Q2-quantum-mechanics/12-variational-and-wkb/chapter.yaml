@@ -1,0 +1,11 @@
+source: content/Q2-quantum-mechanics/12-variational-and-wkb/chapter.yaml
+source_hash: "ac6d72b1"
+translator: agent
+reviewed_by: ""
+title: Phương pháp biến phân và phép gần đúng WKB
+budget: 42
+concepts: [variational-method, molecular-orbital, wkb-approximation]
+figures: [q2-12-opening, q2-12-balance, q2-12-bowl, q2-12-guesses, q2-12-gauss, q2-12-local, q2-12-helium-atom, q2-12-helium-energy, q2-12-avoid, q2-12-bond-states, q2-12-bond-curve, q2-12-filling, q2-12-ramp, q2-12-turning, q2-12-close, q2-12-levels, q2-12-area, q2-12-bouncer, q2-12-slit, q2-12-edges, q2-12-hill-rates, q2-12-counts, q2-12-counts-read, q2-12-ex-well, q2-12-ex-ions, q2-12-ex-wave, q2-12-ex-ladders, q2-12-ex-neutron, q2-12-ex-hills]
+sims: []
+data: [nesvizhevsky2005]
+sources: [kramida2026, ritz1909, hylleraas1929, nakashima2007, burrau1927, heitler1927, hellmann1933, huber1979, wentzel1926, kramers1926, jeffreys1925, nesvizhevsky2002, nesvizhevsky2005, cronenberg2018, cohentannoudji1977, griffiths2018, shankar1994]

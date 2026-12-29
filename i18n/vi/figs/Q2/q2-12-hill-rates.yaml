@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-12-hill-rates.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'(a)~the hill': '(a)~quả đồi'
+'(b)~the transmission': '(b)~phần truyền qua'
+'Picture a: a smooth hill, 2 electronvolts high, that is 0.5 nanometres wide at half of its height. Picture b: the transmission against the energy from 0 to 4 electronvolts. The black curve stays near zero up to 1, is 0.59 at 2 and close to 1 from 3 on. The red curve lies a little below it, with one half at 2. The dashed curve rises more and more steeply and reaches 1 at 2.': 'Hình a: một quả đồi trơn tru, cao 2 electronvôn, rộng 0,5 nanômét ở nửa độ cao của nó. Hình b: phần truyền qua theo năng lượng từ 0 đến 4 electronvôn. Đường đen ở sát không cho đến 1, bằng 0,59 tại 2 và gần 1 từ 3 trở đi. Đường đỏ nằm thấp hơn nó một chút, bằng một nửa tại 2. Đường đứt nét tăng càng lúc càng dốc và lên đến 1 tại 2.'

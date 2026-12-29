@@ -1,0 +1,10 @@
+# The labels of figs/Q2/q2-12-edges.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'$1.5$': '$1{,}5$'
+'sharp': 'sắc'
+'soft': 'mềm'
+'(a)~two edges': '(a)~hai loại mép'
+'(b)~the factor': '(b)~thừa số'
+'Picture a: two hills cut in half, with a red line for the energy at half of their height. The first one rises straight up like a wall, the second one rises along a slope. Dots mark the places where the red line meets them. Picture b: the factor s against the energy as a part of the height from 0 to 1. The red arch starts at zero, crosses 1 at 0.07, reaches 2 in the middle, and falls back the same way. A dashed line is at 1.': 'Hình a: hai quả đồi bị cắt đôi, với một đường đỏ cho năng lượng ở nửa độ cao của chúng. Quả thứ nhất dựng thẳng đứng như một bức tường, quả thứ hai đi lên theo một sườn dốc. Các chấm đánh dấu chỗ đường đỏ gặp chúng. Hình b: thừa số s theo năng lượng, tính bằng phần của độ cao, từ 0 đến 1. Cái vòm đỏ bắt đầu ở không, vượt qua 1 tại 0,07, lên đến 2 ở chính giữa, rồi hạ xuống theo cùng cách ấy. Một đường đứt nét nằm ở 1.'

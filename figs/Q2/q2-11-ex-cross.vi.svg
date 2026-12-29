@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.68pt" height="198.92pt" viewBox="0 0 318.68 198.92">
 <!-- figure q2-11-ex-cross from figs/Q2/q2-11-ex-cross.py, function cross; fig:ptb-ex-cross -->
-<metadata id="m3-figure">{"name": "q2-11-ex-cross", "source": "figs/Q2/q2-11-ex-cross.py", "function": "cross", "labels": ["fig:ptb-ex-cross"], "sha256": "96c8cbd5f2331aa138ff4c9e833ecec53b311a529e225f9a9d4b882a0b64c782", "sidecar": "49efa0a1acee05c7ff4bc66bcc341bb01e5ef9368ea888a689ae791e3afc6347", "alt": "Two curves against the magnetic field from 0 to 0.6 tesla, in gigahertz. The upper one comes down from 3.0 to 0.4 at 0.3 tesla and goes up again. The lower one is its mirror image below zero, with its highest point at minus 0.4. Two dashed straight lines cross at 0.3 tesla at zero."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-ex-cross", "source": "figs/Q2/q2-11-ex-cross.py", "function": "cross", "labels": ["fig:ptb-ex-cross"], "sha256": "95129530d5dcf826f5007b45282d97fc5bee8621fa3e9c4333712162a45a474d", "sidecar": "519aebe1ba0a40e60dbf4270191a493d93735cd124a30fc7f08a0d614d88d44a", "alt": "Two curves against the magnetic field from 0 to 0.6 tesla, in gigahertz. The upper one comes down from 3.0 to 0.4 at 0.3 tesla and goes up again. The lower one is its mirror image below zero, with its highest point at minus 0.4. Two dashed straight lines cross at 0.3 tesla at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -180,9 +180,7 @@
 <use xlink:href="#glyph-0-9" x="14.097" y="123.799"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="8.643" y="102.73"/>
-<use xlink:href="#glyph-0-1" x="12.345" y="102.73"/>
-<use xlink:href="#glyph-0-0" x="14.097" y="102.73"/>
+<use xlink:href="#glyph-0-0" x="14.097" y="103.22"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="8.643" y="81.633"/>

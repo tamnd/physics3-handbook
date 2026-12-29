@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-12-ex-hills.py in Vietnamese.
+'$0.4$': '$0{,}4$'
+'$0.8$': '$0{,}8$'
+'$1.2$': '$1{,}2$'
+'Three hills, all 3 electronvolts high, with a red line at 1 electronvolt that is 0.8 nanometres long inside each hill. A is a box from 0 to 0.8. B jumps up at 0 and falls evenly to zero at 1.2. C rises evenly from 0 to 0.6 and falls evenly to 1.2.': 'Ba quả đồi, đều cao 3 electronvôn, với một đường đỏ ở 1 electronvôn dài 0,8 nanômét bên trong mỗi quả đồi. A là một cái hộp từ 0 đến 0,8. B nhảy lên ở 0 rồi hạ đều xuống không tại 1,2. C tăng đều từ 0 đến 0,6 rồi hạ đều cho đến 1,2.'
