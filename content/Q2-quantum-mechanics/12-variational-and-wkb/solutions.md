@@ -157,6 +157,10 @@ So $E_\chi = (-11.55 + 13.02)/0.043 \approx \qty{34}{eV}$. The wrong share is on
 (d) Three electrons again: two in $\psi_+$ and one in $\psi_-$. So you expect a bond like that of $\mathrm{He_2^+}$, weaker than that of $\mathrm{H_2}$. The count does not ask whether the third electron stays. In fact this ion soon loses it, because $\mathrm{H_2}$ with a free electron has less energy.
 :::
 
+::: hint exr:vwk-stretch
+For (a) use the slopes of @eq:vwk-kinetic, and ask what happens to a slope and to $1/r$ if every length is divided by $s$. For (b) you have a parabola in $s$.
+:::
+
 ::: answer exr:vwk-stretch
 (b) $s = -U/2T$ and $E = -U^2/4T$. (d) $s = 0.844$, so $\zeta = 1.69$ and $E = -\qty{77.5}{eV}$. (e) $s = 1.24$, $E = -\qty{15.96}{eV}$, and the distance shrinks to $2.01a_0$.
 :::
@@ -208,6 +212,10 @@ $$ E = \frac{U^2}{4T} - \frac{U^2}{2T} = -\frac{U^2}{4T} . $$
 (d) The power goes to 2. For a huge $k$ the valley is flat inside and rises like a wall: a box. The true levels of the box go with $n^2$. The rule gives $(n - \frac12)^2$, because it takes the walls for soft ones. A wall that rises within a small part of a wavelength is a hard wall, and each of the two gives back $\frac14$.
 
 (e) The power is $-2/1 = -2$. So the energies go with 1 divided by a square, as in hydrogen. But the true levels go with $1/n^2$ and not with $1/(n - \frac12)^2$. At the nucleus the potential has no smooth turning point, so the rule for soft walls does not fit there. For large $n$ the difference does not matter.
+:::
+
+::: hint exr:vwk-average
+Look at how $p = \sqrt{2m(E - U - H')}$ changes if $E$ and $H'$ both change a little. Then use $\mathrm{d}t = \mathrm{d}x/v$. In (c) the energy of the spring fixes the largest distance, $A^2 = 2E/m\omega^2$, and $x_0^2 = \hbar/m\omega$.
 :::
 
 ::: answer exr:vwk-average

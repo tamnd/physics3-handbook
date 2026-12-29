@@ -56,10 +56,6 @@ The table shows three molecules [@huber1979].
 
 ::: exercise exr:vwk-stretch (The free number that every guess has) {level=3 kind=derivation}
 Take any guess for an atom, with the mean energies $T$ for the motion and $U$ for all electric terms. Now shrink it: divide all its lengths by a number $s$. (a) Show that the kinetic energy becomes $s^2T$ and the electric energy $sU$. (b) Find the best $s$ and the lowest energy. (c) Show that after this step the electric energy is exactly $-2$ times the kinetic energy. So this is true for every guess that has been stretched in the best way, also for a poor one. (d) Test it with the first guess for helium, $\zeta = 2$. It has $T = \qty{108.8}{eV}$ and $U = -\qty{183.7}{eV}$. (e) Do the same with the first row for $\psi_+$ in @tbl:vwk-bond-parts. What happens to the distance of the protons?
-
-::: hint
-For (a) use the slopes of @eq:vwk-kinetic, and ask what happens to a slope and to $1/r$ if every length is divided by $s$. For (b) you have a parabola in $s$.
-:::
 :::
 
 ## Waves with a changing length
@@ -86,10 +82,6 @@ The first levels of three valleys, counted from the floor. For @exr:vwk-ladders.
 Add a small smooth term $H'(x)$ to a valley with two soft walls. (a) The number of humps stays the same, so the integral in @eq:vwk-rule must stay the same too. Show that the level moves by
 $$ \Delta E = \frac1T\oint H'\,\mathrm{d}t , $$
 the mean of $H'$ over the *time* of one period $T$. (b) Compare this with the first order of Chapter 11 (@thm:ptb-first). Which density does the WKB wave have? (c) Apply it to the spring with the small term of @eq:ptb-quartic. You need the mean of $\cos^4$ over a period, $\frac38$. Show that $\Delta E = \frac32\,b\,\hbar\omega\,(n + \frac12)^2$, if you count $n$ from 0. (d) Compare this with @eq:ptb-quartic-first for $n = 0$, 2 and 10.
-
-::: hint
-Look at how $p = \sqrt{2m(E - U - H')}$ changes if $E$ and $H'$ both change a little. Then use $\mathrm{d}t = \mathrm{d}x/v$. In (c) the energy of the spring fixes the largest distance, $A^2 = 2E/m\omega^2$, and $x_0^2 = \hbar/m\omega$.
-:::
 :::
 
 ## Neutrons over a mirror

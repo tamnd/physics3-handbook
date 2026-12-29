@@ -22,10 +22,6 @@ The shifts of the first seven levels by a narrow bump. For @exr:ptb-find-bump.
 The proton is not a point. Suppose that its charge sits on a thin shell with the radius $r_\mathrm{p} = \qty{0.84}{fm}$. Inside the shell the potential is constant. (a) Write down the small term, that is, the difference to the potential of a point charge. (b) Inside the proton the function of the electron is nearly constant. Show that an s state moves up by
 $$ E^{(1)} = \frac{e^2}{6\varepsilon_0}\,|\psi(0)|^2\,r_\mathrm{p}^2 = \frac{4E_\mathrm{R}}{3n^3}\left(\frac{r_\mathrm{p}}{a_0}\right)^2 . $$
 (c) Calculate this for 1s, in electronvolts and in megahertz. Compare it with the rest of the ground state in the lab. (d) Now replace the electron by a muon. All lengths are only 1/186 as long, and all energies are 186 times as large. Find the shift of 2s. (e) Before 2010 most people took $\qty{0.88}{fm}$ for the radius. By how much does the shift in (d) change? Why did the muon decide the question?
-
-::: hint
-In (b) take $|\psi(0)|^2$ out of the integral, and add up shells of the volume $4\pi r^2\,\mathrm{d}r$ from the middle to $r_\mathrm{p}$. For the second form use $|\psi(0)|^2 = 1/\pi n^3a_0^3$. In (d) look at how the shift depends on $E_\mathrm{R}$ and on $a_0$.
-:::
 :::
 
 ## Second order
@@ -46,20 +42,12 @@ A constant force $F$ pulls at the particle on the spring of Chapter 4. The small
 The polarizability of hydrogen needs a sum over all states, also those of a free electron. There is a way around it. (a) In @eq:ptb-order-one the change of the state is an unknown function $\chi(\mathbf{r})$. For the ground state in a field the equation is $(\hat{H}_0 - E_1)\,\chi = -e\mathcal{E}z\,\psi_{1\mathrm{s}}$. Show that
 $$ \chi = -\frac{e\mathcal{E}}{2E_\mathrm{R}}\,z\left(1 + \frac{r}{2a_0}\right)\psi_{1\mathrm{s}} $$
 solves it. (b) Find the shift of second order as the mean $\langle1\mathrm{s}\rvert e\mathcal{E}z\lvert\chi\rangle$. You need $\langle z^2\rangle = a_0^2$ and $\langle r^3\rangle = 7.5\,a_0^3$. (c) Show that $\alpha_\mathrm{pol} = 4.5 \times 4\pi\varepsilon_0a_0^3$, and calculate its value. (d) What share of it comes from the state 2p?
-
-::: hint
-For (a) write $\chi = f\,\psi_{1\mathrm{s}}$. Then $\nabla^2(f\psi)$ has three terms, and the one with $\nabla^2\psi$ cancels against the potential and $E_1$. Use $\nabla^2z = 0$ and $\nabla^2(zr) = 4z/r$.
-:::
 :::
 
 ::: exercise exr:ptb-attraction (Two atoms that attract each other) {level=3 kind=estimation}
 Two hydrogen atoms in the ground state are at a distance $R$ that is much larger than $a_0$. The electric forces between their four charges give the small term
 $$ \hat{H}' = \frac{e^2}{4\pi\varepsilon_0R^3}\,(x_1x_2 + y_1y_2 - 2z_1z_2) , $$
 where the $z$ axis joins the atoms and each electron is counted from its own proton. (a) Show that the first order is zero. (b) Which states of the two atoms does $\hat{H}'$ connect with the ground state? How large is the smallest denominator? (c) Find an upper bound for the size of the second order, as in @ex:ptb-polarizability. (d) The exact result is $-13.0\,E_\mathrm{R}(a_0/R)^6$. Compare, and calculate it for $R = \qty{0.53}{nm}$. (e) Why is the force between two neutral atoms always an attraction at large distances?
-
-::: hint
-The square of $\hat{H}'$ has the mean value of a sum of products. All mixed terms such as $\langle x_1y_1\rangle$ vanish.
-:::
 :::
 
 ## How good is it?
