@@ -1,0 +1,10 @@
+# The labels of figs/Q2/q2-10-distance.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$\text{probability density}$': '$\text{mật độ xác suất}$'
+'bosons': 'boson'
+'fermions': 'fermion'
+'two that differ': 'hai hạt khác loại'
+'Three curves against the distance from 0 to 1 in units of the box. The red one, for bosons, starts at 4 and falls to nearly nothing at 0.5. The dashed one, for particles that differ, starts at 2 and falls slowly. The black one, for fermions, starts at 0, has its top of 2.5 at 0.37 and falls to 0 at 1.': 'Ba đường cong theo khoảng cách từ 0 đến 1, tính theo chiều dài hộp. Đường đỏ, cho boson, bắt đầu ở 4 và giảm xuống gần như không còn gì tại 0,5. Đường đứt nét, cho hai hạt khác loại, bắt đầu ở 2 và giảm chậm. Đường đen, cho fermion, bắt đầu ở 0, có đỉnh 2,5 tại 0,37 và giảm xuống 0 tại 1.'
