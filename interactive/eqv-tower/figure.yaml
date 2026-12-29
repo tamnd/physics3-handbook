@@ -41,7 +41,7 @@ readout:
 say:
   none:
     en: "Source and absorber at the same height: no shift, and the clocks keep the same rate."
-    vi: "Nguồn và bộ hấp thụ ở cùng độ cao: không có độ dịch, và hai đồng hồ chạy cùng nhịp."
+    vi: "Nguồn và chất hấp thụ ở cùng độ cao: không có độ dịch, và hai đồng hồ chạy cùng nhịp."
   shift:
     en: "The rays lose {shift} parts in 10<sup>15</sup> of their frequency on the way up; the source must rise at {speed} µm/s to make up for it."
     vi: "Trên đường đi lên, tần số của tia giảm {shift} phần 10<sup>15</sup>; nguồn phải đi lên với tốc độ {speed} µm/s để bù lại."

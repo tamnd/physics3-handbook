@@ -8,7 +8,7 @@ phbFigure("eqv-tower", (function () {
   var W = 460, H = 300;
   var C = 299792458, G = 9.81, YEAR = 3.15576e7;
   var GY = 262, TX0 = 46, TX1 = 92, TS = 2.1;           // the ground, the tower and its pixels per metre
-  var PX0 = 190, PX1 = 420, PY1 = 50, SM = 12;          // the plot: h 0..100 across, shift 0..12 up
+  var PX0 = 206, PX1 = 436, PY1 = 50, SM = 12;          // the plot: h 0..100 across, shift 0..12 up
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2, extra) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"' +
@@ -56,7 +56,7 @@ phbFigure("eqv-tower", (function () {
       out.push(dot("dot-a", mx, GY - 4, 3.5));
       out.push('<rect class="fill" x="' + f(mx - 9) + '" y="' + f(top - 4) + '" width="18" height="4"/>');
       out.push(tx("lab", TX1 + 6, GY - 6, vi ? "nguồn" : "source", "start"));
-      out.push(tx("lab", TX1 + 6, Math.min(top + 4, GY - 22), vi ? "bộ hấp thụ" : "absorber", "start"));
+      out.push(tx("lab", TX1 + 6, Math.min(top + 4, GY - 22), vi ? "chất hấp thụ" : "absorber", "start"));
       out.push(tx("lab", mx, GY + 16, it("h") + " = " + t.num(v.h, 1) + " m"));
       // the plot of the shift against the height
       out.push(ln("axis", px(0), py(0), px(100) + 10, py(0)), ln("axis", px(0), py(0), px(0), py(SM) - 10));
@@ -71,10 +71,13 @@ phbFigure("eqv-tower", (function () {
         "−15</tspan><tspan dy=\"4\">)</tspan>", "start"));
       var h0 = 22.5, s0 = model(h0).shift;
       out.push(ln("muted", px(h0), py(0), px(h0), py(s0), DOTTED));
-      out.push(tx("lab", px(h0) + 4, py(0) - 6, "22.5 m", "start"));
+      out.push(tx("lab", px(h0) + 4, py(0) - 6, t.num(h0, 1) + " m", "start"));
       out.push(ln("path a", px(0), py(0), px(100), py(model(100).shift)));
       out.push(dot("dot-a", px(v.h), py(m.shift), 4));
-      out.push(tx("lab a", px(v.h) - 8, py(m.shift) - 8, it("gh") + "/" + it("c") + "²", "end"));
+      // the name of the line, at its end; the halo of each run would cover the slanted letters before it, so the
+      // letters are drawn again on top
+      var gh = tx("lab a", px(100), py(model(100).shift) - 12, it("gh") + "/" + it("c") + "²", "end");
+      out.push(gh, gh.replace('<text class="lab a"', '<text class="lab a" style="stroke:none"'));
       return out.join("");
     },
   };

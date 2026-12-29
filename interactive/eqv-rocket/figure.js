@@ -7,7 +7,7 @@
    otherwise. The start is a = g, tau = 1 year. */
 phbFigure("eqv-rocket", (function () {
   var W = 460, H = 330;
-  var GX0 = 70, GY0 = 292, S = 62, XM = 3, TM = 4;
+  var GX0 = 96, GY0 = 292, S = 62, XM = 3, TM = 4;
   var CG = 299792458 / 9.81 / 3.15576e7;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2, extra) {
@@ -58,7 +58,9 @@ phbFigure("eqv-rocket", (function () {
       if (h < TM) {
         var hx = Math.min(XM, TM - h);
         out.push(ln("muted", px(0), py(h), px(hx), py(hx + h), DASHED));
-        out.push(tx("lab", px(hx) + 4, py(hx + h) + 4, vi ? "chân trời" : "horizon", "start"));
+        // the name sits beside the end of the dashed line: on the right edge, or above the top edge
+        out.push(tx("lab", px(hx) + (hx < XM ? 3 : 4), py(hx + h) + (hx < XM ? -6 : 4), vi ? "chân trời" : "horizon",
+          "start"));
       }
       // the world line
       var pts = [];
@@ -87,11 +89,11 @@ phbFigure("eqv-rocket", (function () {
         out.push(tx("lab", px(0) - 26, py(te) + 4, vi ? "chớp sáng" : "flash", "end"));
       }
       if (m.x <= XM && m.t <= TM) out.push(dot("dot-a", px(m.x), py(m.t), 4));
-      out.push(tx("lab", px(0) + 6, py(TM) + 14, vi ? "Trái Đất" : "Earth", "start"));
-      out.push(tx("lab a", 300, 80, vi ? "tên lửa" : "rocket", "start"));
-      out.push(tx("lab", 300, 100, it("β") + " = " + t.num(m.beta, 3), "start"));
-      out.push(tx("lab", 300, 120, it("t") + " = " + t.num(m.t, 3) + (vi ? " năm" : " years"), "start"));
-      out.push(tx("lab", 300, 140, it("x") + " = " + t.num(m.x, 3) + (vi ? " năm ánh sáng" : " ly"), "start"));
+      out.push(tx("lab", px(0) - 8, py(TM) - 12, vi ? "Trái Đất" : "Earth", "end"));
+      out.push(tx("lab a", 205, 210, vi ? "tên lửa" : "rocket", "start"));
+      out.push(tx("lab", 205, 230, it("β") + " = " + t.num(m.beta, 3), "start"));
+      out.push(tx("lab", 205, 250, it("t") + " = " + t.num(m.t, 3) + (vi ? " năm" : " years"), "start"));
+      out.push(tx("lab", 205, 270, it("x") + " = " + t.num(m.x, 3) + (vi ? " năm ánh sáng" : " ly"), "start"));
       return out.join("");
     },
   };
