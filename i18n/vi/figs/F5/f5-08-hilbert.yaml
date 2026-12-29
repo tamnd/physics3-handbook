@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-08-hilbert.py in Vietnamese.
+'$\text{digits lost}$': '$\text{số chữ số mất}$'
+'all 16 digits': 'cả 16 chữ số'
+'grid': 'lưới điện'
+'$\text{squares: } \log_{10}\kappa_\infty$': '$\text{ô vuông: } \log_{10}\kappa_\infty$'
+'$\text{dots: digits lost}$': '$\text{chấm: số chữ số mất}$'
+'A plot with the size N across from 2 to 13 and the digits lost up from 0 to 18. Hollow squares rise along a straight line from about 1.4 at N = 2 to about 17.7 at N = 13, and a dot sits under each square, a little lower, rising from about 0.8 to about 16.6. Two lines of text at the upper left read squares: log10 kappa and dots: digits lost. A dashed horizontal line at 16 is labelled all 16 digits; the last two squares and the last dot lie above it. At N = 13 there are also two accent triangles near the bottom, a hollow one at about 2.3 and a filled one at about 0.9, labelled grid.': 'Một đồ thị có trục ngang là cỡ N từ 2 đến 13 và trục đứng là số chữ số bị mất, từ 0 đến 18. Các ô vuông rỗng đi lên dọc theo một đường thẳng, từ khoảng 1,4 ở N = 2 tới khoảng 17,7 ở N = 13, và dưới mỗi ô vuông có một chấm, thấp hơn một chút, đi lên từ khoảng 0,8 tới khoảng 16,6. Hai dòng chữ ở góc trên bên trái ghi ô vuông: log10 kappa và chấm: số chữ số mất. Một đường nằm ngang nét đứt ở mức 16 có nhãn cả 16 chữ số; hai ô vuông cuối và chấm cuối nằm trên nó. Ở N = 13 còn có hai tam giác màu nhấn gần đáy, một tam giác rỗng ở khoảng 2,3 và một tam giác tô kín ở khoảng 0,9, có nhãn lưới điện.'
