@@ -736,6 +736,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the angle of a slope, in degrees'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle between a direction and the axis $z$'
@@ -837,6 +840,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the distance of a particle from the axis, or the radius of a body, in m'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the radius of a circle, or the distance of a point from the axis, in m'
@@ -1135,6 +1141,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the distance along a board, in m'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
@@ -1300,6 +1309,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the moment of inertia of a body about an axis, in kg m²'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the brightness of light through oil with pigment'
@@ -1741,6 +1753,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the natural width of a peak in energy, $\hbar/\tau$'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the full width of a line at half height'
@@ -1949,6 +1964,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the angular velocity of a body about its axis, in rad/s'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the angular velocity of a turning body, in rad/s'
@@ -2503,6 +2521,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the width of a peak in the data, the standard deviation of a bell curve'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the standard deviation of the random error'
@@ -2610,6 +2631,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the length of a rod or of a board, in m'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the length of the pendulum, from the hook to the centre of the phone'
@@ -2820,6 +2844,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the mass of a wheel or a pulley, in kg'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the invariant mass of a system of particles'
@@ -2965,6 +2992,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the mean lifetime of a particle'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the lifetime of a level'
@@ -3553,6 +3583,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the pitch of the screw axis'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the rate of precession in longitude; $\bar p$ its mean over a span of years'
@@ -5257,6 +5290,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the whole kinetic energy of a rolling body, in J'
       # R1 Special Relativity, chapter 8
       - scope: R1/08-energy-and-momentum
         meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
@@ -5340,6 +5376,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the acceleration of a hanging mass or of the centre of a rolling body, in m/s²'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the amplitude for the result $+\frac12\hbar$ along $z$'
@@ -5574,6 +5613,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the speed of the centre of a rolling body, in m/s'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the speed of the electron, as the root of the mean square'
@@ -5746,6 +5788,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the height a rolling body loses, in m'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the step in time'
@@ -7196,6 +7241,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the radius of a wheel, a disc or a can, in m'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the part of the wave function that depends on the distance'
@@ -7423,6 +7471,9 @@ symbols:
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle by which a spin is turned'
+      # S15 Energy, Momentum and Rotation, chapter 11
+      - scope: S15/11-rolling-and-inertia
+        meaning: 'the angular acceleration of a body about its axis, in rad/s²'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the angular acceleration, in rad/s²'
@@ -8055,6 +8106,10 @@ symbols:
   - latex: 'N_\mathrm{s}'
     meaning: 'the count with the source'
     volume: F2
+    local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the number of events in a peak above the background'
   - latex: 't_\mathrm{s}'
     meaning: 'the counting time with the source'
     volume: F2
@@ -8069,6 +8124,9 @@ symbols:
     meaning: 'the count of the background'
     volume: F2
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the number of background events under a peak, from the side bands'
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the number of heartbeats in a life'
@@ -10300,6 +10358,9 @@ symbols:
     meaning: the identity matrix
     volume: F3
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the inertia tensor'
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the dimension of electric current'
@@ -11350,6 +11411,9 @@ symbols:
     meaning: 'the image made by the first lens'
     volume: E3
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the irradiance of the first beam by itself'
@@ -12488,6 +12552,10 @@ symbols:
     macro: 'I_2'
     meaning: 'the irradiance of the second beam by itself'
     volume: E3
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
   - latex: '\Delta L_\mathrm{opt}'
     macro: '\Delta L_\mathrm{opt}'
     meaning: 'the difference of two optical path lengths'
@@ -13351,6 +13419,14 @@ symbols:
   - latex: '\mathbf{v}_\mathrm{cm}'
     macro: '\mathbf{v}_\mathrm{cm}'
     meaning: 'the velocity of the centre-of-momentum frame of a group of particles'
+    volume: R1
+  - latex: '\bar{M}_\mathrm{s}'
+    macro: '\bar{M}_\mathrm{s}'
+    meaning: 'the centre of a peak, the mean mass of its events after the background is taken off'
+    volume: R1
+  - latex: 'M_\mathrm{c}'
+    macro: 'M_\mathrm{c}'
+    meaning: 'the middle of a window of masses'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
@@ -14479,6 +14555,15 @@ symbols:
     macro: 'a_t'
     meaning: 'the tangential acceleration of a point of a turning body, in m/s²'
     volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 11
+  - latex: 'K_\text{rot}'
+    macro: 'K_\text{rot}'
+    meaning: 'the rotational kinetic energy of a turning body, in J'
+    volume: S15
+  - latex: 'F_A'
+    macro: 'F_A'
+    meaning: 'the force of the axle on a wheel, in N'
+    volume: S15
   # M3 Analytical Mechanics, chapter 6
   - latex: 'q^0'
     macro: 'q^0'
@@ -14681,6 +14766,22 @@ symbols:
     macro: '\mathsf{R}'
     meaning: 'the matrix that turns the axes, $R_{ij} = \hat{\mathbf{e}}''_i\cdot\hat{\mathbf{e}}_j$'
     volume: F4
+    local:
+      - scope: M3
+        meaning: the rotation matrix from body axes to room axes
+  # M3 Analytical Mechanics, chapter 7
+  - latex: '\mathbf{s}'
+    macro: '\mathbf{s}'
+    meaning: 'the fixed coordinates of a point of the body in body axes'
+    volume: M3
+  - latex: '\mathsf{W}'
+    macro: '\mathsf{W}'
+    meaning: 'the antisymmetric matrix $\dot{\mathsf{R}}\mathsf{R}^\mathsf{T}$'
+    volume: M3
+  - latex: '\boldsymbol\omega_\mathrm{rel}'
+    macro: '\boldsymbol\omega_\mathrm{rel}'
+    meaning: 'the angular velocity of a body relative to a turning frame'
+    volume: M3
   - latex: 'T_{ij}'
     macro: 'T_{ij}'
     meaning: 'the components of a tensor $\mathsf{T}$ of rank 2'
@@ -14693,6 +14794,28 @@ symbols:
     macro: 'I_{ij}'
     meaning: 'the inertia tensor $\mathsf{I}$'
     volume: F4
+    local:
+      - scope: M3
+        meaning: the entry of $\mathsf{I}$ in row $i$ and column $j$
+  - latex: '\mathsf{I}_\mathrm{b}'
+    macro: '\mathsf{I}_\mathrm{b}'
+    meaning: 'the inertia tensor in body axes'
+    concept: inertia-tensor
+    volume: M3
+  - latex: 'I_3'
+    macro: 'I_3'
+    meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
+    concept: principal-moments-of-inertia
+    volume: M3
+  - latex: '\mathbf{d}'
+    macro: '\mathbf{d}'
+    meaning: 'the place of the centre of mass seen from the point $O$'
+    volume: M3
+  - latex: 'I^O_{ij}'
+    macro: 'I^O_{ij}'
+    meaning: 'the entries of the inertia tensor about the point $O$'
+    concept: inertia-tensor
+    volume: M3
   - latex: 'I_{\hat{n}}'
     macro: 'I_{\hat{n}}'
     meaning: 'the moment of inertia about the line $\hat{\mathbf{n}}$'

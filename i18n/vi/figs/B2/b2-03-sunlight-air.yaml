@@ -1,0 +1,8 @@
+# The labels of figs/B2/b2-03-sunlight-air.py in Vietnamese.
+'above the air': 'trên khí quyển'
+'at the ground': 'ở mặt đất'
+'ozone': 'ôzôn'
+'oxygen': 'ôxi'
+'water': 'hơi nước'
+? 'A graph of the power of sunlight on each square metre for each nanometre, from 0 to 2.2, against the wavelength from 0.25 to 3 micrometres. The upper curve, labelled above the air, peaks near 0.45 micrometres at about 2.1 and falls smoothly to about 0.03 at 3. The lower curve, labelled at the ground, is lower everywhere and has deep dips. Labels mark ozone below 0.3, oxygen at 0.76, and water at 0.93, 1.13, 1.37, 1.87 and 2.67 micrometres, where the lower curve falls nearly to zero at the last three.'
+: 'Một đồ thị công suất ánh nắng trên mỗi mét vuông cho mỗi nanômét, từ 0 đến 2,2, theo bước sóng từ 0,25 đến 3 micrômét. Đường cong trên, ghi trên khí quyển, đạt đỉnh gần 0,45 micrômét ở khoảng 2,1 rồi giảm đều xuống khoảng 0,03 ở 3. Đường cong dưới, ghi ở mặt đất, thấp hơn ở mọi chỗ và có những chỗ trũng sâu. Các nhãn đánh dấu ôzôn dưới 0,3, ôxi ở 0,76, và hơi nước ở 0,93, 1,13, 1,37, 1,87 và 2,67 micrômét, trong đó ở ba chỗ cuối đường dưới tụt gần tới 0.'

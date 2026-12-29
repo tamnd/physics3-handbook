@@ -1,0 +1,78 @@
+# R1, chapter 9, fig:cld-peaks, moving. One region of the CMS spectrum of fig:cld-opening, from
+# data/R1/cms-dimuons/extract/masses.csv [mccauley2017], in bins whose width the reader chooses, with the fit of
+# figs/R1/r1-09-peaks.py scaled to that width. The reader chooses the peak (0 the J/psi, 1 the Upsilon states, 2 the Z)
+# and the width of the bins, 0 to 5: 1, 2, 5, 10, 20 or 50 MeV for the J/psi; 10, 20, 40, 80, 120 or 240 MeV for the
+# Upsilon states; 0.05, 0.1, 0.25, 0.5, 1.5 or 3 GeV for the Z. The message compares the width of a bin with the width
+# sigma of the first peak in the fit: 31.0 MeV, 101.7 MeV and 2.086 GeV. The start is the J/psi in bins of 10 MeV.
+inputs:
+  - key: pk
+    label:
+      en: "Peak: 0 J/<var>ψ</var>, 1 <var>Υ</var>, 2 Z"
+      vi: "Đỉnh: 0 J/<var>ψ</var>, 1 <var>Υ</var>, 2 Z"
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: bk
+    label:
+      en: "Width of the bins, from narrow to wide"
+      vi: "Độ rộng của các khoảng, từ hẹp tới rộng"
+    min: 0
+    max: 5
+    step: 1
+    start: 3
+readout:
+  - key: w
+    label:
+      en: "Width of a bin"
+      vi: "Độ rộng một khoảng"
+    unit: "GeV"
+    digits: 3
+  - key: nb
+    label:
+      en: "Number of bins"
+      vi: "Số khoảng"
+    digits: 0
+  - key: top
+    label:
+      en: "Events in the tallest bin"
+      vi: "Số sự kiện trong khoảng cao nhất"
+    digits: 0
+  - key: fit
+    label:
+      en: "The fit at the centre of the peak"
+      vi: "Đường khớp ở tâm của đỉnh"
+    digits: 0
+say:
+  narrow:
+    en: "The bins are narrower than a quarter of the width of the peak. Each holds few events, and the counts scatter by about their square root."
+    vi: "Các khoảng hẹp hơn một phần tư độ rộng của đỉnh. Mỗi khoảng chứa ít sự kiện, và số đếm dao động cỡ căn bậc hai của nó."
+  fair:
+    en: "The bins lie between a quarter of the width of the peak and the whole width. The peak keeps its shape, and each bin holds enough events."
+    vi: "Các khoảng rộng từ một phần tư tới trọn độ rộng của đỉnh. Đỉnh giữ được hình dạng, và mỗi khoảng chứa đủ sự kiện."
+  wide:
+    en: "The bins are wider than the peak. The tallest holds {top} events, fewer than the fit at the centre, {fit}: each bin averages the peak with its sides."
+    vi: "Các khoảng rộng hơn đỉnh. Khoảng cao nhất chứa {top} sự kiện, ít hơn đường khớp ở tâm là {fit}: mỗi khoảng lấy trung bình đỉnh cùng hai sườn của nó."
+checks:
+  # the start: the J/psi in bins of 10 MeV, as in fig:cld-peaks; computed in Python from the CSV
+  - in: {}
+    out: {w: 0.01, nb: 60, top: 971, fit: 869.892079184, say: fair}
+  # the J/psi at both ends of the widths
+  - in: {bk: 0}
+    out: {w: 0.001, nb: 600, top: 122, fit: 86.98920791839998, say: narrow}
+  - in: {bk: 5}
+    out: {w: 0.05, nb: 12, top: 3520, fit: 4349.460395919999, say: wide}
+  # the Upsilon states in bins of 40 MeV, as in fig:cld-peaks, and in bins of 80 and 120 MeV, either side of sigma
+  - in: {pk: 1, bk: 2}
+    out: {w: 0.04, nb: 60, top: 559, fit: 504.52761901155037, say: fair}
+  - in: {pk: 1, bk: 3}
+    out: {w: 0.08, nb: 30, top: 1066, say: fair}
+  - in: {pk: 1, bk: 4}
+    out: {w: 0.12, nb: 20, top: 1377, fit: 1513.582857034651, say: wide}
+  # the Z in bins of 0.5 GeV, as in fig:cld-peaks, and at the widest
+  - in: {pk: 2}
+    out: {w: 0.5, nb: 48, top: 451, fit: 405.813869644, say: narrow}
+  - in: {pk: 2, bk: 4}
+    out: {w: 1.5, nb: 16, top: 1209, say: fair}
+  - in: {pk: 2, bk: 5}
+    out: {w: 3.0, nb: 8, top: 1888, fit: 2434.883217864, say: wide}

@@ -1,0 +1,128 @@
+# S15, chapter 11, fig:moi-pulley (03-moi-second-law.md, ex:moi-pulley, eq:moi-pulley). A mass m hangs from a light
+# string wound on the rim of a wheel, a solid disc of mass M and radius R = 0.10 m on a fixed axle with no friction.
+# The reader sets M (0 to 5.0 kg), so that I = M R^2 / 2 and the extra mass I / R^2 = M / 2, and m (0.05 to 0.50 kg).
+# Newton's second law for the mass and for the wheel give a = m g / (m + I / R^2), F_T = m (g - a) and alpha = a / R,
+# with g = 9.81 m/s^2. Let go from rest, the mass falls with this steady a through 0.80 m to the floor, in the time
+# t_f = sqrt(2 (0.80 m) / a), and stops there. The time t (0 to 3.0 s) gives the distance fallen, a t^2 / 2, and the
+# speed, a t, up to the floor; a time within 0.005 s of t_f counts as t_f. The play button runs t at the true rate.
+# The start is ex:moi-pulley and the still figs/S15/s15-11-pulley.py (PUL_* of _s15_11b.py): m = 0.20 kg,
+# M = 1.0 kg, so a = 2.80 m/s^2, F_T = 1.40 N against m g = 1.96 N, and alpha = 28.0 rad/s^2.
+inputs:
+  - key: M
+    label:
+      en: "Mass of the wheel, a solid disc of radius 0.10 m, <var>M</var> (kg)"
+      vi: "Khối lượng bánh xe, một đĩa đặc bán kính 0,10 m, <var>M</var> (kg)"
+    min: 0
+    max: 5
+    step: 0.1
+    start: 1
+  - key: m
+    label:
+      en: "Hanging mass, <var>m</var> (kg)"
+      vi: "Khối lượng vật treo, <var>m</var> (kg)"
+    min: 0.05
+    max: 0.5
+    step: 0.01
+    start: 0.2
+  - key: t
+    label:
+      en: "Time from release, <var>t</var> (s)"
+      vi: "Thời gian kể từ lúc thả, <var>t</var> (s)"
+    min: 0
+    max: 3
+    step: 0.01
+    start: 0
+readout:
+  - key: I
+    label:
+      en: "Moment of inertia of the wheel, <var>I</var> = <var>M</var><var>R</var><sup>2</sup>/2"
+      vi: "Mômen quán tính của bánh xe, <var>I</var> = <var>M</var><var>R</var><sup>2</sup>/2"
+    unit: "kg m²"
+    digits: 4
+  - key: IR
+    label:
+      en: "Extra mass, <var>I</var>/<var>R</var><sup>2</sup>"
+      vi: "Khối lượng thêm, <var>I</var>/<var>R</var><sup>2</sup>"
+    unit: "kg"
+    digits: 2
+  - key: a
+    label:
+      en: "Acceleration of the hanging mass, <var>a</var> = <var>m</var><var>g</var>/(<var>m</var> + <var>I</var>/<var>R</var><sup>2</sup>)"
+      vi: "Gia tốc của vật treo, <var>a</var> = <var>m</var><var>g</var>/(<var>m</var> + <var>I</var>/<var>R</var><sup>2</sup>)"
+    unit: "m/s²"
+    digits: 2
+  - key: T
+    label:
+      en: "Tension, <var>F</var><sub>T</sub> = <var>m</var>(<var>g</var> − <var>a</var>)"
+      vi: "Lực căng, <var>F</var><sub>T</sub> = <var>m</var>(<var>g</var> − <var>a</var>)"
+    unit: "N"
+    digits: 2
+  - key: W
+    label:
+      en: "Weight of the hanging mass, <var>m</var><var>g</var>"
+      vi: "Trọng lượng của vật treo, <var>m</var><var>g</var>"
+    unit: "N"
+    digits: 2
+  - key: al
+    label:
+      en: "Angular acceleration of the wheel, <var>α</var> = <var>a</var>/<var>R</var>"
+      vi: "Gia tốc góc của bánh xe, <var>α</var> = <var>a</var>/<var>R</var>"
+    unit: "rad/s²"
+    digits: 1
+  - key: tf
+    label:
+      en: "Time to fall 0.80 m"
+      vi: "Thời gian rơi hết 0,80 m"
+    unit: "s"
+    digits: 2
+  - key: s
+    label:
+      en: "Distance fallen, <var>s</var>"
+      vi: "Quãng đường đã rơi, <var>s</var>"
+    unit: "m"
+    digits: 2
+  - key: v
+    label:
+      en: "Speed of the hanging mass, <var>v</var>"
+      vi: "Tốc độ của vật treo, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+# The say tells three cases apart: a wheel of no mass (M = 0); a wheel with mass while the mass falls; and after the
+# mass has reached the floor. Every number in a say is a value of the model.
+say:
+  light:
+    en: "With a wheel of no mass, I = 0 and the mass falls freely: a = {a} m/s², which is g. The tension is {T} N."
+    vi: "Với bánh xe không có khối lượng, I = 0 và vật treo rơi tự do: a = {a} m/s², đúng bằng g. Lực căng bằng {T} N."
+  fall:
+    en: "A wheel with more I lets the mass fall more slowly: here a = {a} m/s², less than g = {g} m/s². While the mass speeds up, the tension, {T} N, is less than its weight, {W} N."
+    vi: "Bánh xe có I càng lớn thì vật treo rơi càng chậm: ở đây a = {a} m/s², nhỏ hơn g = {g} m/s². Trong khi vật treo nhanh dần, lực căng {T} N nhỏ hơn trọng lượng {W} N của vật."
+  landed:
+    en: "The mass reached the floor after {tf} s, at {v} m/s. Until then it sped up, and the tension, {T} N, stayed less than its weight, {W} N."
+    vi: "Vật treo chạm sàn sau {tf} s, với tốc độ {v} m/s. Trước đó vật nhanh dần, và lực căng {T} N luôn nhỏ hơn trọng lượng {W} N của vật."
+checks:
+  # the start, ex:moi-pulley: a = 2.80 m/s^2, F_T = 1.40 N less than m g = 1.96 N, alpha = 28.0 rad/s^2
+  - in: {}
+    out: {I: 0.005000000000000001, IR: 0.5, a: 2.8028571428571434, T: 1.4014285714285715, W: 1.9620000000000002, al: 28.028571428571432, tf: 0.755543562895768, s: 0.0, v: 0.0, say: fall}
+  # a wheel of no mass: I -> 0 gives a -> g and no tension
+  - in: {M: 0}
+    out: {I: 0.0, a: 9.81, T: 0.0, al: 98.1, tf: 0.4038550218769218, say: light}
+  - in: {M: 0, m: 0.5}
+    out: {a: 9.81, T: 0.0, W: 4.905, say: light}
+  # a heavy wheel: a large I gives a small a, and the tension comes close to the weight
+  - in: {M: 5}
+    out: {IR: 2.4999999999999996, a: 0.7266666666666668, T: 1.8166666666666669, al: 7.2666666666666675, tf: 1.4838581004884936, say: fall}
+  - in: {M: 5, m: 0.05}
+    out: {a: 0.19235294117647064, T: 0.4808823529411765, W: 0.49050000000000005, tf: 2.8841017342416433, say: fall}
+  - in: {M: 5, m: 0.5}
+    out: {a: 1.6350000000000002, T: 4.0875, al: 16.35, tf: 0.9892387336589958}
+  # the fall: s = a t^2 / 2 and v = a t, up to the floor at 0.80 m
+  - in: {t: 0.5}
+    out: {t: 0.5, s: 0.3503571428571429, v: 1.4014285714285717, say: fall}
+  - in: {t: 0.752}
+    out: {t: 0.755543562895768, s: 0.8, v: 2.1176806720021384, say: landed}
+  - in: {t: 3}
+    out: {t: 0.755543562895768, s: 0.8, v: 2.1176806720021384, say: landed}
+  - in: {M: 5, m: 0.05, t: 3}
+    out: {t: 2.8841017342416433, s: 0.8, v: 0.5547654512335398, say: landed}
+  - in: {M: 0, t: 3}
+    out: {t: 0.4038550218769218, v: 3.961817764612603, say: light}

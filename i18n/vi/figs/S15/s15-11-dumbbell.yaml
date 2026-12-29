@@ -1,0 +1,9 @@
+# The labels of figs/S15/s15-11-dumbbell.py in Vietnamese.
+'(a)~about the middle': '(a)~trục quay ở giữa'
+'(b)~about one end': '(b)~trục quay ở một đầu'
+'$1.0\ \mathrm{kg}$': '$1{,}0\ \mathrm{kg}$'
+'$0.30\ \mathrm{m}$': '$0{,}30\ \mathrm{m}$'
+'$0.60\ \mathrm{m}$': '$0{,}60\ \mathrm{m}$'
+'$I = 0.18\ \mathrm{kg\,m^2}$': '$I = 0{,}18\ \mathrm{kg\,m^2}$'
+'$I = 0.36\ \mathrm{kg\,m^2}$': '$I = 0{,}36\ \mathrm{kg\,m^2}$'
+'Two panels, each with a straight rod and a round mass at each end, labelled 1.0 kg. The axis is a small circle with a dot. (a) About the middle: the axis is at the middle of the rod, with a curved arrow round it under the rod. A dimension line marks 0.30 m from the axis to the right mass. Under it: I = 0.18 kg m^2. (b) About one end: the axis is on the left mass, with a curved arrow round it under the rod. A dimension line marks 0.60 m from the axis to the right mass. Under it: I = 0.36 kg m^2.': 'Hai hình, mỗi hình có một thanh thẳng với một quả nặng tròn ở mỗi đầu, ghi 1,0 kg. Trục quay là một vòng tròn nhỏ có chấm ở giữa. (a) Trục quay ở giữa: trục quay nằm ở giữa thanh, có một mũi tên cong quanh nó ở dưới thanh. Một đường kích thước ghi 0,30 m từ trục quay đến quả nặng bên phải. Bên dưới: I = 0,18 kg m^2. (b) Trục quay ở một đầu: trục quay nằm trên quả nặng bên trái, có một mũi tên cong quanh nó ở dưới thanh. Một đường kích thước ghi 0,60 m từ trục quay đến quả nặng bên phải. Bên dưới: I = 0,36 kg m^2.'
