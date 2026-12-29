@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.43pt" height="134.71pt" viewBox="0 0 375.43 134.71">
 <!-- figure e2-06-growth from figs/E2/e2-06-growth.py, function growth; fig:fbk-growth -->
-<metadata id="m3-figure">{"name": "e2-06-growth", "source": "figs/E2/e2-06-growth.py", "function": "growth", "labels": ["fig:fbk-growth"], "sha256": "6607d4b1d74314b53dbb7dca76a7d8f4b82de53c382a10cc2c24e5080febdea4", "sidecar": "4c48389861551b9885df0afe649bb5c499cb9d1fdf3638bdb220e7db7c06bb2c", "alt": "Two graphs against time. The first gives the size of the output on a logarithmic scale from 1 microvolt to 10 volts over 20 milliseconds. It rises as a straight line, reaches 1 volt at 13.6 milliseconds and then stops at 2.5 volts. The second gives the output itself from 12 to 16 milliseconds: a sine that grows from about a tenth of a volt to 2.5 volts and then has flat tops and bottoms."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-growth", "source": "figs/E2/e2-06-growth.py", "function": "growth", "labels": ["fig:fbk-growth"], "sha256": "2c8603183a800b7b239c05d94ffc38f55552b3a61e4cb8762c106f16098d81c8", "sidecar": "4c48389861551b9885df0afe649bb5c499cb9d1fdf3638bdb220e7db7c06bb2c", "alt": "Two graphs against time. The first gives the size of the output on a logarithmic scale from 1 microvolt to 10 volts over 20 milliseconds. It rises as a straight line, reaches 1 volt at 13.6 milliseconds and then stops at 2.5 volts. The second gives the output itself from 12 to 16 milliseconds: a sine that grows from about a tenth of a volt to 2.5 volts and then has flat tops and bottoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

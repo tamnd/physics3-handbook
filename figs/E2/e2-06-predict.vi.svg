@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.51pt" height="83pt" viewBox="0 0 274.51 83">
 <!-- figure e2-06-predict from figs/E2/e2-06-predict.py, function predict; fig:fbk-predict -->
-<metadata id="m3-figure">{"name": "e2-06-predict", "source": "figs/E2/e2-06-predict.py", "function": "predict", "labels": ["fig:fbk-predict"], "sha256": "2e0600e2b06fb0e06962fe7d16242cc1c10e56f41990fedf6ea350af4f97a10b", "sidecar": "331affc9a4065499eede517ee84651eea104f2fef5ce7771f75072ec6a67025c", "alt": "Two drawings of a microphone on the left, facing a loudspeaker on the right. In the first the distance between them is marked 1.0 metre, the time 2.9 milliseconds, and the howl 2.4 kilohertz. In the second the microphone stands at half the distance, marked 0.50 metre and 1.5 milliseconds, and the pitch of the howl is a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-predict", "source": "figs/E2/e2-06-predict.py", "function": "predict", "labels": ["fig:fbk-predict"], "sha256": "9d32d8a91905bf5318683938ec95cd428374b33f5b0883dfe47bcf991dcddd78", "sidecar": "331affc9a4065499eede517ee84651eea104f2fef5ce7771f75072ec6a67025c", "alt": "Two drawings of a microphone on the left, facing a loudspeaker on the right. In the first the distance between them is marked 1.0 metre, the time 2.9 milliseconds, and the howl 2.4 kilohertz. In the second the microphone stands at half the distance, marked 0.50 metre and 1.5 milliseconds, and the pitch of the howl is a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
