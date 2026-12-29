@@ -64,7 +64,7 @@ $$ \beta_\mathrm{f} = \frac{1}{1 - 5x^2 - \mathrm{i}(6x - x^3)} . $$
 Tìm tần số của mạch dao động và điện trở $R_\mathrm{f}$ mà nó cần.
 
 *Lời giải.* Pha bằng $180^\circ$ ở chỗ $\beta_\mathrm{f}$ là một số thực âm, nên phần ảo phải triệt tiêu: $6x = x^3$, tức $x^2 = 6$. Khi đó $\beta_\mathrm{f} = 1/(1 - 30) = -1/29$. Tần số là
-$$ f_0 = \frac{1}{2\pi\sqrt{6}\,RC} = \frac{1}{2\pi \times 2{,}449 \times \qty{10}{kΩ} \times \qty{10}{nF}} = \qty{650}{Hz} . $$
+$$ f_0 = \frac{1}{2\pi\sqrt{6}\,RC} = \frac{1}{2\pi \times 2.449 \times \qty{10}{kΩ} \times \qty{10}{nF}} = \qty{650}{Hz} . $$
 Điện trở thứ ba cấp vào đầu vào đảo, vốn giữ ở mức tham chiếu, nên bộ khuếch đại cho $-R_\mathrm{f}/R$. Hệ số khuếch đại vòng là $(-R_\mathrm{f}/R)(-1/29) = 1$ khi $R_\mathrm{f} = 29R = \qty{290}{kΩ}$.
 
 *Kiểm tra.* Ba mắt làm mất một thừa số 29, lớn hơn nhiều so với thừa số 3 của mạch Wien. Đó là cái giá của việc quay pha chỉ bằng điện trở và tụ điện. @exr:fbk-ladder dẫn ra công thức của thang.
