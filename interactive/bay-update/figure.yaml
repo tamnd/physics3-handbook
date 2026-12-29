@@ -1,0 +1,79 @@
+# F6, chapter 4, fig:bay-update (sec:bay-priors). A gamma prior of a Poisson mean meets counts one interval at a
+# time. You set the mean m of the prior and the number n of intervals seen. The prior is the gamma density
+# of shape 4m and rate 4; the counts are the 20 of UpdateCounts in examples/F6/posterior, drawn with the true mean 6,
+# which add up to 122. After n intervals the posterior is the gamma density of shape 4m plus the sum of the counts
+# and rate 4 + n (GammaUpdate). The start, the prior of mean 4 after all 20 intervals, is the still
+# figs/F6/f6-04-update.py: the shape 138 and rate 24, the mean 5.75 and the standard deviation 0.489, as
+# TestUpdateCounts finds.
+inputs:
+  - key: m
+    label:
+      en: "Mean of the prior"
+      vi: "Trung bình của tiên nghiệm"
+    min: 2
+    max: 10
+    step: 0.5
+    start: 4
+  - key: n
+    label:
+      en: "Intervals seen, <var>n</var>"
+      vi: "Số khoảng đã thấy, <var>n</var>"
+    min: 0
+    max: 20
+    step: 1
+    start: 20
+readout:
+  - key: sum
+    label:
+      en: "Counts in all"
+      vi: "Tổng số đếm"
+    digits: 0
+  - key: mean
+    label:
+      en: "Mean of the posterior"
+      vi: "Trung bình của hậu nghiệm"
+    digits: 2
+  - key: sd
+    label:
+      en: "Standard deviation of the posterior"
+      vi: "Độ lệch chuẩn của hậu nghiệm"
+    digits: 3
+  - key: weight
+    label:
+      en: "Weight of the prior in the mean"
+      vi: "Trọng số của tiên nghiệm trong trung bình"
+    unit: "%"
+    digits: 0
+say:
+  prior:
+    en: "The prior still weighs more than the data: it counts as four intervals, and fewer have been seen."
+    vi: "Tiên nghiệm vẫn nặng hơn dữ liệu: nó được tính như bốn khoảng, mà số khoảng đã thấy còn ít hơn thế."
+  even:
+    en: "Four intervals seen: the data and the prior now weigh the same, half each."
+    vi: "Đã thấy bốn khoảng: dữ liệu và tiên nghiệm giờ nặng như nhau, mỗi bên một nửa."
+  data:
+    en: "The data weigh more than the prior, which keeps {weight} percent of the mean and fades with each interval."
+    vi: "Dữ liệu nặng hơn tiên nghiệm. Tiên nghiệm chỉ còn giữ {weight} phần trăm của trung bình, và nhạt dần sau mỗi khoảng."
+# The values, from node on server3 with the model of figure.js.
+checks:
+  # the start: the still, the prior of mean 4 after the 20 counts
+  - in: {}
+    out: {sum: 122, mean: 5.75, sd: 0.48947250518628044, weight: 16.666666666666668, say: data}
+  # no data: the posterior is the prior, mean 4 and standard deviation 1
+  - in: {n: 0}
+    out: {sum: 0, mean: 4, sd: 1, weight: 100, say: prior}
+  - in: {n: 1}
+    out: {sum: 5, mean: 4.2, sd: 0.916515138991168, weight: 80, say: prior}
+  # four intervals weigh as much as the prior
+  - in: {n: 4}
+    out: {sum: 24, mean: 5, sd: 0.7905694150420949, weight: 50, say: even}
+  # the five counts of exr:bay-update
+  - in: {n: 5}
+    out: {sum: 29, mean: 5, sd: 0.7453559924999299, weight: 44.44444444444444, say: data}
+  # a prior far too high or too low still leaves the posterior within two standard deviations of 6
+  - in: {m: 10}
+    out: {mean: 6.75, sd: 0.5303300858899106, say: data}
+  - in: {m: 2}
+    out: {mean: 5.416666666666667, sd: 0.47507309379130747, say: data}
+  - in: {m: 10, n: 0}
+    out: {mean: 10, sd: 1.5811388300841898, weight: 100, say: prior}

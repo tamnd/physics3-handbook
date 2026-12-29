@@ -1,7 +1,7 @@
 ---
 title: Gần hạt nhân và ở rất xa
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/02-hyd-ends.md
-source_hash: "e2aaffaf"
+source_hash: "42d839a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Gộp lại, theo các đơn vị $E_\mathrm{R}$ và $a$:
 $$ E(b) = \frac{1}{b^2} - \frac2b . $$ {#eq:hyd-size}
 
 ::: figure fig:hyd-size {fig=q2-08-size width=1}
-Năng lượng của một đám mây theo kích thước của nó. Động năng là đường màu nâu, năng lượng của lực hút là đường màu xanh, và đường màu đen là tổng của chúng. Chấm đánh dấu năng lượng toàn phần thấp nhất, ở kích thước $b = 1$. Một đám mây nhỏ bằng nửa thế có năng lượng toàn phần bằng không.
+Năng lượng của một đám mây theo kích thước của nó. Động năng là đường màu nâu, thế năng là đường màu xanh, và đường màu đen là tổng của chúng. Chấm đánh dấu năng lượng toàn phần thấp nhất, ở kích thước $b = 1$. Một đám mây nhỏ bằng nửa thế có năng lượng toàn phần bằng không.
 :::
 
 Khi đám mây co lại, cả hai số hạng đều lớn lên, nhưng không nhanh như nhau, @fig:hyd-size. Hãy làm cho đám mây nhỏ đi một nửa. Phần lợi nhờ lực hút tăng gấp đôi, từ 2 lên 4 đơn vị. Cái giá phải trả bằng động năng tăng gấp bốn, từ 1 lên 4 đơn vị. Chẳng còn lại gì, và một nguyên tử cỡ ấy sẽ rã ra. Hãy làm cho đám mây to gấp đôi, thì phần lực hút bị mất nhiều hơn phần chuyển động tiết kiệm được: năng lượng là $\frac14 - 1 = -\frac34$. Ở giữa, tại $b = 1$, là chỗ hời nhất.

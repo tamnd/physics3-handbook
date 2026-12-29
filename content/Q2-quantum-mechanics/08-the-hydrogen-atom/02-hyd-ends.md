@@ -76,7 +76,7 @@ Together, in units of $E_\mathrm{R}$ and $a$:
 $$ E(b) = \frac{1}{b^2} - \frac2b . $$ {#eq:hyd-size}
 
 ::: figure fig:hyd-size {fig=q2-08-size width=1}
-The energy of a cloud against its size. The kinetic energy is the brown curve, the energy of the attraction is the blue one, and the black one is their sum. The dot marks the lowest total energy, at the size $b = 1$. A cloud of half this size has the total energy zero.
+The energy of a cloud against its size. The kinetic energy is the brown curve, the potential energy is the blue one, and the black one is their sum. The dot marks the lowest total energy, at the size $b = 1$. A cloud of half this size has the total energy zero.
 :::
 
 Both terms get larger when the cloud shrinks, but not at the same rate, @fig:hyd-size. Make the cloud half as large. The gain from the attraction doubles, from 2 to 4 units. The price in kinetic energy goes up fourfold, from 1 to 4 units. Nothing is left, and an atom of this size would fall apart. Make the cloud twice as large, and you lose more attraction than you save in motion: the energy is $\frac14 - 1 = -\frac34$. In between, at $b = 1$, is the best bargain.

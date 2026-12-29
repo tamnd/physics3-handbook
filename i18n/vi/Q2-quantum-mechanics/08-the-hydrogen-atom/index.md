@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử hiđrô
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/index.md
-source_hash: "ffc749d9"
+source_hash: "613bb41e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,8 @@ Bây giờ hãy nhìn vào đường tròn nhỏ nhất. Mômen động lượng
 
 Bây giờ bạn làm được điều ông đã làm. Chương 7 đã cho bạn các góc, nên chỉ còn lại khoảng cách. Mục 1 biến hai hạt thành một và bỏ hết các đơn vị ra khỏi phương trình (@sec:hyd-one-particle). Mục 2 xem sóng ở sát proton và ở rất xa. Nối hai đầu ấy lại, bạn có trạng thái cơ bản (@sec:hyd-ends). Mục 3 tìm mọi trạng thái còn lại bằng một chuỗi, và ở đó số nguyên $n$ xuất hiện (@sec:hyd-series). Mục 4 đếm các trạng thái của từng mức. Nó hỏi vì sao ở hiđrô có nhiều trạng thái chung một mức đến thế, còn ở natri thì không (@sec:hyd-counting). Mục 5 hỏi electron ở cách proton bao xa, và cho bốn câu trả lời cho chính một câu hỏi ấy (@sec:hyd-radial).
 
+Sau đó bạn đem nguyên tử ra dùng. Mục 6 vẽ các trạng thái theo ba cách và nói mỗi bức hình giấu đi điều gì (@sec:hyd-orbitals). Mục 7 cho thấy năng lượng chia ra thế nào giữa lực hút và chuyển động (@sec:hyd-means). Mục 8 đi gặp họ hàng của hiđrô, từ một nguyên tử có muon đến một nguyên tử to bằng con vi khuẩn (@sec:hyd-relatives). Mục 9 hỏi về động lượng của electron và so câu trả lời với một thí nghiệm (@sec:hyd-momentum). Ở Mục 10, bạn thử các mức trên những vạch đã đo, và tìm thấy một chút dư nhỏ mà chương này không giải thích được (@sec:hyd-levels-lab).
+
 ## Mục tiêu
 
 Học xong chương này, bạn có thể:
@@ -32,7 +34,12 @@ Học xong chương này, bạn có thể:
 - đếm các trạng thái của một mức và tìm được $n^2$;
 - nói được lực tỉ lệ với $1/r^2$ có gì đặc biệt, và vì sao natri khác hiđrô;
 - phác hoạ sáu hàm đầu tiên của khoảng cách và đếm các nút của chúng;
-- phân biệt mật độ tại một điểm với xác suất trong một lớp vỏ, và tìm được phần nằm bên trong một quả cầu.
+- phân biệt mật độ tại một điểm với xác suất trong một lớp vỏ, và tìm được phần nằm bên trong một quả cầu;
+- đọc $n$ và $l$ từ hình của một obitan, và nói được hình ấy giấu đi điều gì;
+- dùng sự cân bằng giữa động năng và thế năng;
+- tìm kích thước và các năng lượng của mọi nguyên tử gồm hai hạt;
+- tính các động lượng ở trạng thái cơ bản, và nói được người ta đo chúng ra sao;
+- tìm các mức từ những vạch đã đo, và đánh giá một chút dư nhỏ.
 
 ## Kiến thức cần có
 
@@ -49,4 +56,5 @@ Trước khi đọc tiếp, hãy ghi lại các câu trả lời của bạn. B�
 5. Ở mức $n = 3$, số lượng tử mômen động lượng $l$ có thể là 0, 1 hoặc 2. Trạng thái nào trong đó có năng lượng thấp nhất?
 6. Có bao nhiêu trạng thái khác nhau mang năng lượng của mức $n = 3$, nếu không tính spin?
 7. Trong nguyên tử natri, một electron chuyển động bên ngoài một lõi nhỏ gồm mười electron. Trạng thái 3s nằm cao hơn 3p, thấp hơn, hay có cùng năng lượng?
-8. Trạng thái có $n = 2$ và $l = 0$ có một khoảng cách mà ở đó không bao giờ gặp electron. Làm sao electron đi từ phía này sang phía kia được?
+8. Bạn đo động lượng của electron trong nhiều nguyên tử hiđrô, tất cả ở trạng thái cơ bản. Với mỗi thành phần trong ba thành phần, kết quả nào hay gặp nhất: số không, hay động lượng trên đường tròn của Bohr?
+9. Trạng thái có $n = 2$ và $l = 0$ có một khoảng cách mà ở đó không bao giờ gặp electron. Làm sao electron đi từ phía này sang phía kia được?

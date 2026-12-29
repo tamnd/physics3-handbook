@@ -1,0 +1,9 @@
+key: phyphox-gyroscope
+type: web
+authors: [phyphox team, RWTH Aachen University]
+title: "Sensor: Gyroscope"
+url: https://phyphox.org/wiki/index.php?title=Sensor:_Gyroscope
+year: 2016
+accessed: 2026-12-29
+open: true
+note: The page of the phyphox wiki on the gyroscope, last edited 2 September 2016. The sensor reports the angular velocity of the phone in rad/s, and the experiment gives the raw data; most phones have one, but older phones and low-cost tablets may not. The experiment file gyroscope.phyphox of the phyphox-experiments repository, "Gyroscope (Rotation Rate)" in the group "Raw Sensors", shows the x, y and z components and the absolute value in rad/s. S15 Chapter 10 uses it in lab:rot-gyroscope.

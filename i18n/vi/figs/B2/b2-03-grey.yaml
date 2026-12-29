@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-03-grey.py in Vietnamese.
+'surface': 'bề mặt'
+'layer': 'lớp'
+? 'A graph of temperature in kelvin, from 200 to 320, against the absorptivity epsilon from 0 to 1. The upper curve, labelled surface, rises from 255 at epsilon 0 to 304 at epsilon 1, more steeply towards the right. The lower curve, labelled layer, rises from 215 to 255. Dashed lines from the temperature axis at 288 K and from the epsilon axis at 0.763 meet on the upper curve.'
+: 'Một đồ thị nhiệt độ theo kelvin, từ 200 đến 320, theo hệ số hấp thụ epsilon từ 0 đến 1. Đường cong trên, ghi bề mặt, tăng từ 255 khi epsilon bằng 0 lên 304 khi epsilon bằng 1, dốc dần về bên phải. Đường cong dưới, ghi lớp, tăng từ 215 lên 255. Các đường đứt nét đi từ trục nhiệt độ ở 288 K và từ trục epsilon ở 0,763 gặp nhau trên đường cong trên.'

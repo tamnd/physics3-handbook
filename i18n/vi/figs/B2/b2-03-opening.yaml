@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-03-opening.py in Vietnamese.
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
+'$x_{\mathrm{CO_2}}\;(\mu\mathrm{mol/mol})$': '$x_{\mathrm{CO_2}}\;(\mu\mathrm{mol/mol})$'
+'monthly mean': 'trung bình tháng'
+'seasons taken away': 'đã bỏ chu kì mùa'
+'mean cycle, 2015 to 2024': 'chu kì trung bình, 2015 đến 2024'
+'month': 'tháng'
+? 'A graph of the carbon dioxide in dry air at Mauna Loa in micromoles per mole, from 310 to 440, against the year from 1958 to 2025. A thin line, labelled monthly mean, swings up and down each year by a few units while it climbs from about 316 to about 427. A thick line, labelled seasons taken away, runs through the middle of the swings and curves upward, steeper at the end than at the start. An inset at the upper left shows the mean cycle of the seasons over 2015 to 2024 against the month: it is highest in May, at about plus 3, and lowest in September, at about minus 3.5.'
+: 'Một đồ thị lượng cacbon điôxit trong không khí khô ở Mauna Loa theo micromol trên mol, từ 310 đến 440, theo năm từ 1958 đến 2025. Một đường mảnh, ghi trung bình tháng, lên xuống mỗi năm vài đơn vị trong khi leo từ khoảng 316 lên khoảng 427. Một đường đậm, ghi đã bỏ chu kì mùa, chạy qua giữa các dao động và cong lên, ở cuối dốc hơn lúc đầu. Một hình nhỏ ở góc trên bên trái cho thấy chu kì trung bình của các mùa trong các năm 2015 đến 2024 theo tháng: cao nhất vào tháng 5, khoảng cộng 3, và thấp nhất vào tháng 9, khoảng trừ 3,5.'
