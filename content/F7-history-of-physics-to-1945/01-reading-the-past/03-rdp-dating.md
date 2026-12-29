@@ -49,7 +49,7 @@ Find the mean shift $\bar D$ of the 15 stars of @tbl:rdp-stars, its standard err
 
 *Solution.* The sum of the 15 shifts is $\qty{406.12}{°}$, so $\bar D = 406.12°/15 = \qty{27.075}{°}$. The standard deviation of the shifts is $s = \qty{0.179}{°}$ (@sec:rep-standard-deviation), and the standard error of the mean is $s/\sqrt{15} = \qty{0.046}{°}$ (@sec:rep-standard-error). With @eq:rdp-years,
 $$
-t = 2000 - \frac{27.075° × 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
+t = 2000 - \frac{27.075° \times 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
 $$
 and the standard error in years is $0.046 × 3600/50.08 = 3.3$ years. The numbers of the catalogue are right, on average, for AD $54 ± 3$.
 
@@ -76,7 +76,7 @@ $$
 $$ {#eq:rdp-mean-error}
 with a standard error of $0.04°$. All 15 stars are behind their true places: the errors run from $-0.94°$ for Pollux to $-1.54°$ for Regulus. @fig:rdp-stars shows the error of each star against its longitude.
 
-::: figure fig:rdp-stars {fig=f7-01-stars width=1 alt="A graph of the error of longitude in degrees, from minus 2.2 to 0, against Ptolemy's longitude from 0 to 360 degrees. Fifteen filled dots lie between minus 0.9 and minus 1.6. Six hollow dots for stars more than 15 degrees from the ecliptic lie between minus 0.6 and minus 2.0, with Vega lowest and Deneb highest. A solid horizontal line at minus 1.16 is labelled mean of 15. A dashed line at minus 1.00 is labelled Hipparchus plus 2 degrees 40 minutes. A line at 0 is labelled true at AD 137.5."}
+::: figure fig:rdp-stars {fig=f7-01-stars width=1 interactive=rdp-dating alt="A graph of the error of longitude in degrees, from minus 2.2 to 0, against Ptolemy's longitude from 0 to 360 degrees. Fifteen filled dots lie between minus 0.9 and minus 1.6. Six hollow dots for stars more than 15 degrees from the ecliptic lie between minus 0.6 and minus 2.0, with Vega lowest and Deneb highest. A solid horizontal line at minus 1.16 is labelled mean of 15. A dashed line at minus 1.00 is labelled Hipparchus plus 2 degrees 40 minutes. A line at 0 is labelled true at AD 137.5."}
 The error of each longitude of the catalogue at its epoch, AD 137.5, against the longitude. Filled dots: the 15 stars of @tbl:rdp-stars. Hollow dots: six bright stars more than $\qty{15}{°}$ from the ecliptic, not used. Lines: the mean of the 15, the error that reading (a) predicts, and zero. Data: [@peters1915] and [@hoffleit1991].
 :::
 
@@ -100,7 +100,7 @@ Ptolemy divides $360°$ by this year to get the mean motion of his Sun, $0;59,8,
 
 The true year of that time follows from the mean longitude of the Sun in Meeus [@meeus1998, ch. 25]. In AD 139 the mean Sun gained $\qty{36000.759}{°}$ in a century of 36 525 days, so the tropical year was
 $$
-\frac{360° × 36\,525\ \text{d}}{36\,000.759°} = \qty{365.24230}{d}.
+\frac{360° \times 36\,525\ \text{d}}{36\,000.759°} = \qty{365.24230}{d}.
 $$ {#eq:rdp-true-year}
 The year of Hipparchus is too long by $\qty{0.00436}{d}$. In that time the Sun moves $0.00436 × 0.98565° = 0.00430°$, or $\qty{15.5}{″}$. A Sun computed with this year falls behind the true Sun by $\qty{15.5}{″}$ every year.
 

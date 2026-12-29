@@ -1,0 +1,65 @@
+# M3, chapter 7, fig:rgd-ellipsoid. The energy ellipsoid of the book of ex:rgd-book (I1 = 1.99e-3, I2 = 3.90e-3,
+# I3 = 5.77e-3 kg m^2) for the energy of a spin of 5 rad/s about axis 2, with the path of the tip of L for the size
+# of L that the reader sets, in units of L2 = sqrt(2K I2), the size on the crossing curves. The path comes from
+# Euler's equations with no torque; the dot runs round it as the share p of one loop grows. Below 1 the path rings
+# axis 1, above 1 it rings axis 3; close to 1 the loop takes longer, since the tip lingers near the ends of axis 2.
+# The still picture is figs/M3/m3-07-ellipsoid.py.
+inputs:
+  - key: l
+    label:
+      en: "Size of the angular momentum, <var>L</var>/<var>L</var><sub>2</sub>"
+      vi: "Độ lớn của mômen động lượng, <var>L</var>/<var>L</var><sub>2</sub>"
+    min: 0.725
+    max: 1.215
+    step: 0.01
+    start: 0.905
+  - key: p
+    label:
+      en: "Share of one loop"
+      vi: "Phần của một vòng"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.3
+readout:
+  - key: T
+    label:
+      en: "One loop"
+      vi: "Một vòng"
+    unit: "s"
+    digits: 2
+  - key: l1
+    label: "<var>L</var><sub>1</sub>/<var>L</var>"
+    digits: 2
+  - key: l2
+    label: "<var>L</var><sub>2</sub>/<var>L</var>"
+    digits: 2
+  - key: l3
+    label: "<var>L</var><sub>3</sub>/<var>L</var>"
+    digits: 2
+say:
+  loop1:
+    en: "The sphere of this L meets the ellipsoid in two small loops round the ends of axis 1. The tip of L runs once round one of them in {T} s, so the book only wobbles about its spine."
+    vi: "Mặt cầu ứng với L này cắt mặt elipxoit theo hai vòng nhỏ quanh hai đầu trục 1. Đầu mút của L chạy hết một vòng trong {T} s, nên cuốn sách chỉ lắc quanh gáy."
+  loop3:
+    en: "The sphere of this L meets the ellipsoid in two loops round the ends of axis 3. The tip of L runs once round one of them in {T} s, so the book only wobbles about the axis through its pages."
+    vi: "Mặt cầu ứng với L này cắt mặt elipxoit theo hai vòng quanh hai đầu trục 3. Đầu mút của L chạy hết một vòng trong {T} s, nên cuốn sách chỉ lắc quanh trục xuyên qua các trang."
+  near:
+    en: "This path runs close to the crossing curves. The tip of L lingers near the ends of axis 2 and then hurries on, so one loop takes {T} s. Each time it passes axis 2 the book turns over."
+    vi: "Đường này chạy sát hai đường cắt nhau. Đầu mút của L nán lại gần hai đầu trục 2 rồi chạy vội đi, nên một vòng mất {T} s. Mỗi lần đi qua trục 2, cuốn sách lật một lần."
+# The periods agree with Landau's elliptic integral, 4K(m) over the rate of section 37, to 1e-6 s: 2.22135 s at 0.905,
+# 1.60168 s at 0.725, 4.27147 s at 0.995, 4.26861 s at 1.005, 2.09138 s at 1.105 and 1.60425 s at 1.215. At p = 0 the
+# tip starts on the plane L2 = 0, and at p = 1 it is back there.
+checks:
+  - in: {l: 0.905, p: 0.3}
+    out: {T: 2.2213501549867485, l1: 0.4933951415106107, l2: 0.8455119251955104, l3: -0.2041343153064468, say: loop1}
+  - in: {l: 0.725, p: 0}
+    out: {T: 1.6016788802663875, l1: 0.9761729079926602, l2: 0, l3: 0.21699413287265, say: loop1}
+  - in: {l: 0.995, p: 0.5}
+    out: {T: 4.27146995782574, say: near}
+  - in: {l: 1.005, p: 0.5}
+    out: {T: 4.268613239689244, say: near}
+  - in: {l: 1.105, p: 0.25}
+    out: {T: 2.091379729617856, say: loop3}
+  - in: {l: 1.215, p: 1}
+    out: {T: 1.6042534293412096, l2: 0, say: loop3}

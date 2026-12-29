@@ -1,0 +1,63 @@
+# E4, chapter 1, fig:bnd-corner. A point charge q in a grounded corner of two metal plates that meet at the angle
+# 180°/n, with n = 1 (a flat plate) to 6. The reader sets n and the place of the charge across the corner, as a
+# share of the angle from the lower plate; the charge sits at the distance rho from the edge. The images are the
+# 2n - 1 reflections of q in the two plates, on the circle of radius rho round the edge, with signs that alternate.
+# The pull on q is the sum of the forces of the images, in units of k q^2/rho^2. At n = 1 it is the 1/4 of one image
+# at the distance 2 rho.
+inputs:
+  - key: n
+    label:
+      en: "Angle of the corner 180°/<var>n</var>, with <var>n</var>"
+      vi: "Góc giữa hai tấm 180°/<var>n</var>, với <var>n</var>"
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: pos
+    label:
+      en: "Place of the charge across the corner (% of the angle)"
+      vi: "Vị trí của điện tích trong góc (% của góc)"
+    min: 10
+    max: 90
+    step: 5
+    start: 50
+readout:
+  - key: angle
+    label:
+      en: "angle of the corner"
+      vi: "góc giữa hai tấm"
+    unit: "°"
+    digits: 0
+  - key: images
+    label:
+      en: "images"
+      vi: "số điện tích ảnh"
+    unit: ""
+    digits: 0
+  - key: pull
+    label:
+      en: "pull of the plates on the charge"
+      vi: "lực hai tấm hút điện tích"
+    unit: "kq²/ρ²"
+    digits: 3
+say:
+  plane:
+    en: "Computed from the images. With n = 1 the plates are one flat sheet, and one image at the distance 2ρ pulls the charge with {pull} kq²/ρ², straight toward the sheet."
+    vi: "Tính từ các điện tích ảnh. Với n = 1, hai tấm là một tấm phẳng, và một điện tích ảnh ở khoảng cách 2ρ hút điện tích một lực {pull} kq²/ρ², vuông góc với tấm."
+  mid:
+    en: "Computed from the images. A corner of {angle}° needs {images} images on a circle round the edge, with signs that alternate. Together they make both plates an equipotential and pull the charge with {pull} kq²/ρ²."
+    vi: "Tính từ các điện tích ảnh. Một góc {angle}° cần {images} điện tích ảnh trên một đường tròn quanh mép, dấu xen kẽ nhau. Các điện tích ảnh ấy cùng làm cho hai tấm thành một mặt đẳng thế, và cùng hút điện tích một lực {pull} kq²/ρ²."
+  near:
+    en: "Computed from the images. Close to one plate the nearest image dominates, and the pull rises to {pull} kq²/ρ². Yet all {images} images still shape the field near the edge."
+    vi: "Tính từ các điện tích ảnh. Khi điện tích ở sát một tấm, điện tích ảnh gần nhất chiếm ưu thế, và lực hút tăng lên {pull} kq²/ρ². Tuy vậy, cả {images} điện tích ảnh vẫn quyết định điện trường gần mép."
+# The pull with the charge at unit distance from the edge (calc/movnums.py): n = 2 on the bisector, 1/2 + 1/2 less
+# the 1/4 of the far image along the bisector, |(-0.3232, -0.3232)| = 0.4571.
+checks:
+  - in: {n: 2, pos: 50}
+    out: {angle: 90, images: 3, pull: 0.45710678118654763, say: mid}
+  - in: {n: 1, pos: 50}
+    out: {angle: 180, images: 1, pull: 0.25, say: plane}
+  - in: {n: 4, pos: 20}
+    out: {angle: 45, images: 7, pull: 9.82500092913056, say: near}
+  - in: {n: 6, pos: 50}
+    out: {angle: 30, images: 11, pull: 1.329246254780101, say: mid}

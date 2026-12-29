@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/11-rolling-and-inertia/exercises.md
-source_hash: "5c3f1e16"
+source_hash: "f27ec2d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,32 @@ Một quả bóng bowling \qty{7.0}{kg}, bán kính \qty{0.11}{m}, bắt đầu 
 
 ::: exercise exr:moi-pipe-race (Trụ đặc và ống) {level=3 kind=derivation}
 (a) Dùng @eq:moi-slope-a để chứng tỏ rằng vật lăn không trượt không bao giờ có gia tốc xuống dốc lớn hơn $g\sin\theta$. Cho biết khi nào hai gia tốc bằng nhau. (b) Một tấm ván dài \qty{2.0}{m} nghiêng 8,0° so với phương ngang. Một trụ đặc và một ống thành mỏng cùng bắt đầu từ trạng thái nghỉ ở đỉnh ván. Cả hai lăn không trượt. Tìm gia tốc của mỗi vật, và thời gian mỗi vật lăn tới chân ván. (c) Tìm quãng đường ống đã lăn xuống dọc tấm ván khi trụ tới chân ván. (d) Viết đáp số của câu (c) dưới dạng tỉ lệ với chiều dài tấm ván. Chứng tỏ rằng tỉ lệ này không phụ thuộc vào chiều dài cũng như vào góc nghiêng.
+:::
+
+## Bài thực hành
+
+::: exercise exr:moi-lab-frames (Máy quay nhanh hơn) {level=1 kind=computation}
+Một số điện thoại quay được 120 khung hình mỗi giây, nhanh gấp bốn lần điện thoại ở @lab:moi-race. (a) Tìm thời gian của một khung hình. (b) Một lần chạy trên tấm ván kéo dài khoảng \qty{2.0}{s}. Tìm số khung hình mà video có trong lần chạy này. (c) Lúc xuất phát và lúc về đích đều có thể lệch một khung hình. Tìm một thời gian có thể lệch bao nhiêu, và cho biết mức lệch này bằng bao nhiêu phần trăm của \qty{2.0}{s}.
+:::
+
+::: exercise exr:moi-lab-hollow-ball (Quả bóng rỗng trên tấm ván) {level=2 kind=data}
+Một quả bóng nhựa rỗng thành mỏng có đường kính \qty{70}{mm} và khối lượng \qty{20}{g}. Nó lăn từ trạng thái nghỉ xuống tấm ván của @lab:moi-race, với $\sin\theta = 0{,}0867$ và $d = \qty{1.20}{m}$. Ba lần chạy cho các thời gian 2,20; 2,23 và \qty{2.17}{s}. Đây là các số đọc mô phỏng: máy tính tạo ra chúng để cho thấy một lần chạy như vậy cho kết quả gì. Mô hình của máy có lực cản lăn nhỏ và lực cản của không khí. (a) Quả bóng gần giống một quả cầu rỗng thành mỏng, nên hãy dùng @tbl:moi-shapes và @eq:moi-slope-a để dự đoán thời gian của nó. (b) Tìm thời gian trung bình, và giá trị $I/(m r^2)$ mà @eq:moi-lab-ratio cho từ thời gian đó. So sánh giá trị này với bảng, và cho biết vì sao nó lớn. (c) Quả bóng rỗng và quả cầu đặc cùng xuất phát. Dùng các gia tốc dự đoán để tìm quả bóng rỗng ở sau bao xa khi quả cầu đặc tới băng đích.
+:::
+
+::: exercise exr:moi-lab-tape (Cuộn băng dính mới và cũ) {level=2 kind=context}
+Hai cuộn băng dính có cùng bán kính trong \qty{38}{mm}. Cuộn mới có bán kính ngoài \qty{55}{mm}, còn cuộn cũ, gần hết băng, có bán kính ngoài \qty{41}{mm}. Coi mỗi cuộn là một vòng dày, và bỏ qua lõi bìa cứng. (a) Tìm $I/(m r^2)$ của mỗi cuộn theo cách ở @sec:moi-race-lab. (b) Dự đoán thời gian của mỗi cuộn trên tấm ván của @lab:moi-race, với $g\sin\theta = \qty{0.850}{m/s^2}$ và $d = \qty{1.20}{m}$. (c) Lon rỗng có $I/(m r^2) = 0{,}9$. Tìm thời gian dự đoán của nó. Cho biết video ở 30 khung hình mỗi giây có phân biệt được nó với cuộn cũ không.
+:::
+
+::: exercise exr:moi-lab-errors (Sai số làm kết quả thay đổi thế nào) {level=3 kind=derivation}
+Trong @eq:moi-lab-ratio, viết $k$ thay cho $I/(m r^2)$. (a) Thời gian $t$ tăng thêm một lượng nhỏ $\Delta t$. Chứng tỏ rằng khi đó $k$ tăng khoảng $(1 + k) \times 2\Delta t/t$. (b) Lon rỗng mất \qty{2.41}{s} trên tấm ván của @lab:moi-race, với $g\sin\theta = \qty{0.850}{m/s^2}$ và $d = \qty{1.20}{m}$. Tìm $k$, và lượng $k$ tăng khi thời gian dài hơn \qty{0.03}{s}. Rồi kiểm tra kết quả của câu (a). (c) Thật ra đầu trên của tấm ván cao \qty{132}{mm}, không phải \qty{130}{mm}. Tìm $k$ thay đổi bao nhiêu với cùng thời gian \qty{2.41}{s}. (d) Sai số 1 phần trăm ở thời gian và sai số 1 phần trăm ở độ cao không như nhau. Dùng câu (a) và (c) để cho biết sai số nào ảnh hưởng nhiều hơn, và gấp bao nhiêu lần.
+:::
+
+## Các quan niệm sai
+
+::: exercise exr:moi-mis-tyre (Điểm nhanh nhất của lốp xe) {level=2 kind=context}
+Một ô tô chạy với tốc độ \qty{20}{m/s}, và các lốp xe bán kính \qty{0.30}{m} lăn không trượt. Một hành khách nói rằng đáy của mỗi lốp chuyển động nhanh nhất, vì nó cọ xát với mặt đường. (a) Tìm vận tốc góc của lốp. (b) Dựa vào @fig:moi-rolling-wheel, tìm tốc độ của điểm ở đỉnh và của điểm ở đáy của lốp. (c) Điểm ở phía trước của lốp ngang với trục. Chuyển động quay cho nó \qty{20}{m/s} thẳng xuống, còn chuyển động của tâm cho nó \qty{20}{m/s} về phía trước. Tìm tốc độ của điểm này. (d) Xếp điểm ở đáy, điểm ở phía trước và điểm ở đỉnh theo tốc độ, rồi trả lời hành khách.
+:::
+
+::: exercise exr:moi-mis-energy (Quả cầu đang lăn lên cao bao nhiêu) {level=2 kind=context}
+Một quả cầu đặc \qty{0.20}{kg} lăn không trượt với tốc độ \qty{3.0}{m/s} trên sàn nằm ngang. Sau đó nó lăn lên một đường dốc cho tới khi dừng lại tức thời. Một học sinh chỉ dùng $\frac{1}{2} m v^2$ cho động năng của quả cầu. (a) Tìm động năng mà học sinh dùng, và động năng thật của quả cầu đang lăn. (b) Quả cầu vẫn lăn không trượt trên đường dốc, nên ma sát không lấy đi năng lượng. Tìm độ cao mà mỗi giá trị năng lượng cho. (c) Cho biết quả cầu lên tới độ cao nào, và năng lượng thêm đến từ đâu.
 :::

@@ -6,4 +6,4 @@ url: https://hpiers.obspm.fr/iers/eop/eopc04/eopc04.1962-now
 accessed: 2026-12-18
 year: 2026
 open: true
-note: The daily length of the day from 1962-01-01 to 2026-11-18, made by the Earth Orientation Centre of the IERS at Paris Observatory (SYRTE). The data set of the lab lab:length-of-day and of the figures of sec:length-of-the-day (data/M1/iers-lod). The method of the C04 series is in Bizouard, Lambert, Gattano, Becker and Richard, J. Geod. 93 (2019) 621-633, doi 10.1007/s00190-018-1186-3.
+note: The daily length of the day and the place of the pole from 1962-01-01 to now, made by the Earth Orientation Centre of the IERS at Paris Observatory (SYRTE). The data set of the lab lab:length-of-day and of the figures of sec:length-of-the-day (data/M1/iers-lod, read 2026-12-18, last day 2026-11-18). M3 Chapter 7 reads the place of the pole in sec:rgd-free-top and fig:rgd-chandler (data/M3/iers-eop, read 2026-12-29, last day 2026-11-28). The method of the C04 series is in Bizouard, Lambert, Gattano, Becker and Richard, J. Geod. 93 (2019) 621-633, doi 10.1007/s00190-018-1186-3.

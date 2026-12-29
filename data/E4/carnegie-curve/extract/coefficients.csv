@@ -1,0 +1,7 @@
+cruises,source,A0_V_per_m,A1_V_per_m,A2_V_per_m,A3_V_per_m,A4_V_per_m,p1_deg,p2_deg,p3_deg,p4_deg
+IV-VI,CIW175 Table 80,124,18.0,5.0,1.7,1.4,187,226,242,342
+IV-VI,Recalculated from CIW175 Table 76,123,18.1,5.1,1.9,1.8,184.9,224.7,235.7,337.7
+IV-VI,CIW568 Table 2,116,17.1,4.0,0.9,0.9,186,237,202,16
+VII,CIW568 Table 2,132,20.3,6.3,2.3,1.6,192,240,195,344
+VII,Recalculated from CIW568 data (Harrison 2013),132.2,20.4,6.1,2.2,1.6,191.2,239.2,193.7,344.1
+VII,Israel 1973 Table XVIII,138,20.6,6.5,2.2,1.7,191,237,196,335

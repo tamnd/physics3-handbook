@@ -1,0 +1,12 @@
+key: goodman2010
+type: article
+authors: [Jonathan Goodman, Jonathan Weare]
+title: "Ensemble samplers with affine invariance"
+journal: Communications in Applied Mathematics and Computational Science
+volume: 5
+number: 1
+year: 2010
+pages: 65-80
+doi: 10.2140/camcos.2010.5.65
+open: false
+note: Introduces ensemble samplers whose moves do not change under a linear map of the parameters, among them the stretch move with the density proportional to 1/sqrt(z) and the factor z^(d-1). F6 Chapter 5 runs the stretch move in a long, thin valley of the supernova posterior.
