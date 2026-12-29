@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/exercises.md
-source_hash: "9c3ee2b6"
+source_hash: "54ee89ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Lấy heli, không bớt gì mà chỉ thêm proton: Li⁺, Be²⁺ và cứ th�
 :::
 
 ::: figure fig:vwk-ex-ions {fig=q2-12-ex-ions width=0.85}
-Công thức với một điện tích tự do cho năng lượng cao hơn thực tế chừng này, với các ion có hai electron và điện tích hạt nhân $Z$. Tính từ các năng lượng ion hoá trong bảng của NIST [@kramida2026]. Dùng cho @exr:vwk-ions.
+Công thức với một điện tích tự do cho năng lượng cao hơn thực tế chừng này electronvôn, với các ion có hai electron và điện tích hạt nhân $Z$. Tính từ các năng lượng ion hoá trong bảng của NIST [@kramida2026]. Dùng cho @exr:vwk-ions.
 :::
 
 ::: exercise exr:vwk-sun (Vì sao ánh sáng Mặt Trời bắt đầu từ chỗ ấy) {level=1 kind=computation}
