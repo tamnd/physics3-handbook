@@ -243,6 +243,12 @@
     vi: quang sai tương đối tính
   home: R1/10-light-and-doppler/03-dop-aberration
   prerequisites: [aberration-of-starlight, four-momentum, velocity-addition]
+- id: superluminal-motion
+  term:
+    en: superluminal motion
+    vi: chuyển động siêu sáng
+  home: R1/10-light-and-doppler/05-dop-astronomy
+  prerequisites: [relativistic-doppler-effect]
 - id: field-of-a-moving-charge
   term:
     en: field of a moving charge

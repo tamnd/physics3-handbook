@@ -1,7 +1,7 @@
 ---
 title: Trường trong hộp, khe và ống
 source: content/E4-electrodynamics/01-boundary-values/04-bnd-slots.md
-source_hash: "f486d3c2"
+source_hash: "e57635e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Hình lập phương cạnh $a$ với mặt $z = a$ ở thế $V_0$ và các m�
 
 Giờ xét một khe dài rộng $w$ khoét vào một tấm dày nối đất, hai thành khe tại $x = 0$ và $x = w$, độ sâu theo trục $z$. Một điện trường bên ngoài chạm tới miệng khe, $z = 0$. Bên trong, phương trình Laplace với $V = 0$ trên cả hai thành cho các số hạng $\sin(n\pi x/w)\,e^{\pm n\pi z/w}$. Một điện trường lớn dần theo độ sâu thì không có nguồn, nên chỉ các số hạng tắt dần được phép:
 $$ V = \sum_{n=1}^{\infty} A_n\,\sin\frac{n\pi x}{w}\,e^{-n\pi z/w} . $$ {#eq:bnd-slot}
-Các hệ số phụ thuộc vào điện trường ở miệng khe, nhưng tốc độ tắt thì không. Vào sâu một chút, chỉ còn lại số hạng đầu, và điện trường tắt như $e^{-\pi z/w}$, cứ vào sâu thêm một bề rộng thì nhân với $e^{-\pi} = 0{,}043$. Để giảm một nghìn lần cần độ sâu $\ln 1000/\pi = 2{,}2$ bề rộng. Khe hẹp che chắn tốt hơn khe rộng, vì hai thành ở gần nhau hơn và tốc độ tắt tăng như $1/w$.
+Các hệ số phụ thuộc vào điện trường ở miệng khe, nhưng tốc độ tắt thì không. Vào sâu một chút, chỉ còn lại số hạng đầu, và điện trường tắt như $e^{-\pi z/w}$, cứ vào sâu thêm một bề rộng thì nhân với $e^{-\pi} = 0{,}043$. Để điện trường còn một phần nghìn cần độ sâu $\ln 1000/\pi = 2{,}2$ bề rộng. Khe hẹp che chắn tốt hơn khe rộng, vì hai thành ở gần nhau hơn và tốc độ tắt tăng như $1/w$.
 
 Nếu miệng khe được giữ ở cùng một thế $V_0$, như khi khe hướng về một điện cực lớn, thì tổng có dạng đóng
 $$ V = \frac{2V_0}{\pi}\arctan\frac{\sin(\pi x/w)}{\sinh(\pi z/w)} , $$
@@ -36,12 +36,12 @@ Một lỗ tròn trên thành dày là một ống ngắn. Trong một ống n�
 $$ E \propto e^{-2.405\,z/a} . $$ {#eq:bnd-pipe}
 Một ống đường kính $2a$ dập tắt điện trường nhanh hơn một khe rộng $2a$, vì $2{,}405/a$ lớn hơn $\pi/(2a)$: thành ống bao quanh điện trường từ mọi phía (@fig:bnd-leak (b)).
 
-::: figure fig:bnd-leak {fig=e4-01-leak width=1}
-Điện trường tắt dần trong một lỗ mở. (a) Một khe rộng $w$ trên một tấm nối đất, miệng khe ở thế $V_0$: các đường đẳng thế từ $0{,}1$ đến $0{,}9\,V_0$, tính từ dạng đóng của tổng @eq:bnd-slot. (b) Điện trường trên đường trục giữa theo độ sâu $z$ tính bằng milimét, trên thang lôgarit, cho một khe rộng \qty{10}{mm} (nét đứt) và một ống đường kính \qty{10}{mm} (màu mực, độ dốc $2{,}405/a$; đường mảnh, số hạng $m = 1$ với độ dốc $3{,}832/a$). Mức $10^{-3}$ đạt được ở \qty{22}{mm} trong khe và ở \qty{14}{mm} trong ống (chấm).
+::: figure fig:bnd-leak {fig=e4-01-leak width=1 interactive=bnd-leak}
+Điện trường tắt dần trong một lỗ mở. (a) Một khe rộng $w$ trên một tấm nối đất, miệng khe ở thế $V_0$: các đường đẳng thế từ $0{,}1$ đến $0{,}9\,V_0$, tính từ dạng đóng của tổng @eq:bnd-slot. (b) Điện trường trên đường trục giữa theo độ sâu $z$ tính bằng milimét, trên thang lôgarit, cho một khe rộng \qty{10}{mm} (nét đứt) và một ống đường kính \qty{10}{mm} (màu mực, độ dốc $2{,}405/a$; đường mảnh, số hạng $m = 1$ với độ dốc $3{,}832/a$). Mức $10^{-3}$ đạt được ở \qty{22}{mm} trong khe và ở \qty{14}{mm} trong ống (chấm). Trong hình động, thanh trượt đặt bề rộng; các đường đẳng thế và hai độ sâu thay đổi theo.
 :::
 
 ::: example ex:bnd-vent (Lỗ thông gió trên hộp kim loại)
-Một hộp kim loại có một lỗ tròn đường kính \qty{1.0}{cm} để thông gió. Nếu thành hộp là một tấm dày \qty{1}{mm}, ở độ sâu \qty{1}{mm} trong lỗ còn lại bao nhiêu phần điện trường tĩnh ở miệng lỗ? Lỗ phải dài bao nhiêu, dưới dạng một ống, để giảm điện trường một nghìn lần?
+Một hộp kim loại có một lỗ tròn đường kính \qty{1.0}{cm} để thông gió. Nếu thành hộp là một tấm dày \qty{1}{mm}, ở độ sâu \qty{1}{mm} trong lỗ còn lại bao nhiêu phần điện trường tĩnh ở miệng lỗ? Lỗ phải dài bao nhiêu, dưới dạng một ống, để điện trường giảm còn một phần nghìn?
 
 *Ước lượng.* Điện trường tắt trên một độ dài cỡ bán kính, \qty{5}{mm}. Một milimét chỉ là một phần nhỏ của độ dài đó, nên phần lớn điện trường lọt qua.
 

@@ -1257,3 +1257,27 @@
     en: [Slater determinants]
   home: Q2/10-identical-particles/03-idp-pauli
   prerequisites: [pauli-exclusion-principle]
+- id: exchange-interaction
+  term:
+    en: exchange interaction
+    vi: tương tác trao đổi
+  forms:
+    en: [exchange interactions]
+  home: Q2/10-identical-particles/05-idp-helium
+  prerequisites: [pauli-exclusion-principle]
+- id: effective-nuclear-charge
+  term:
+    en: effective nuclear charge
+    vi: điện tích hạt nhân hiệu dụng
+  forms:
+    en: [effective nuclear charges]
+  home: Q2/10-identical-particles/06-idp-screening
+  prerequisites: [pauli-exclusion-principle]
+- id: electron-configuration
+  term:
+    en: electron configuration
+    vi: cấu hình electron
+  forms:
+    en: [electron configurations]
+  home: Q2/10-identical-particles/06-idp-screening
+  prerequisites: [effective-nuclear-charge]

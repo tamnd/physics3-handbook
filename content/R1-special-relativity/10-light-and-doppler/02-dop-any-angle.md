@@ -48,7 +48,7 @@ $$
 \frac{f}{f_0} = 1 + \beta\cos\theta + \beta^2 \left( \cos^2\theta - \frac{1}{2} \right) + \dots
 $$ {#eq:dop-angle-series}
 
-The term of first order, $\beta\cos\theta$, is the shift of sound and of Newton's physics, with the part of the velocity along the path of the light. At $90°$ it vanishes, and the first term that remains is $-\beta^2/2$. At \qty{1000}{km/s} that is $5.6 \times 10^{-6}$, against $3.3 \times 10^{-3}$ for the first-order shift of light along the motion.
+The term of first order, $\beta\cos\theta$, is the shift of sound and of Newton's physics, with the part of the velocity along the path of the light. At $90°$ it vanishes, and the first term that remains is $-\beta^2/2$. At \qty{1000}{km/s} that is $5.6 \times 10^{-6}$, against $3.3 \times 10^{-3}$ for the first-order shift of light along the motion. @sec:dop-ives-stilwell shows how an experiment of 1938 separated the two.
 
 ## The view from the source
 
