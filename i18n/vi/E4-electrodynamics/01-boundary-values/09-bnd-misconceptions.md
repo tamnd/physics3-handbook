@@ -21,7 +21,7 @@ Nếu hai thế tuân theo cùng một phương trình trong một miền và th
 :::
 
 ::: misconception mis:bnd-neutral-no-force (Một vật dẫn trung hoà không chịu lực nào từ một điện tích)
-Điện tích trên một vật dẫn trung hoà có tổng bằng không, nhưng không phân bố đều. Điện tích $q$ hút điện tích trái dấu về phía gần và đẩy điện tích cùng dấu ra phía xa, và phần gần bị hút mạnh hơn phần xa bị đẩy. Với một quả cầu trung hoà, lực tổng hợp ở xa giảm theo $1/d^5$ (@eq:bnd-neutral-force), và nó luôn là lực hút. Vì thế một cái lược tích điện hút được những mẩu giấy nhôm vụn.
+Điện tích trên một vật dẫn trung hoà có tổng bằng không, nhưng không phân bố đều. Điện tích $q$ hút điện tích trái dấu về phía gần và đẩy điện tích cùng dấu ra phía xa, và phần gần bị hút mạnh hơn phần xa bị đẩy. Với một quả cầu trung hoà, lực tổng hợp ở xa giảm theo $1/d^5$ (@eq:bnd-neutral-force trong @sec:bnd-images), và nó luôn là lực hút. Vì thế một cái lược tích điện hút được những mẩu giấy nhôm vụn.
 :::
 
 ::: misconception mis:bnd-clever-shape (Muốn bẫy tĩnh một điện tích một cách bền vững, chỉ cần một hình dạng khéo léo)

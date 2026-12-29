@@ -17,7 +17,7 @@ If two potentials obey the same equation in a region and meet the same condition
 :::
 
 ::: misconception mis:bnd-neutral-no-force (A neutral conductor feels no force from a charge)
-The charge on a neutral conductor adds up to zero, but it does not sit evenly. The charge $q$ pulls charge of the other sign to the near side and pushes charge of its own sign to the far side, and the near part is pulled harder than the far part is pushed. For a neutral sphere the net force falls as $1/d^5$ far away (@eq:bnd-neutral-force), and it is always an attraction. This is why a charged comb picks up bits of foil.
+The charge on a neutral conductor adds up to zero, but it does not sit evenly. The charge $q$ pulls charge of the other sign to the near side and pushes charge of its own sign to the far side, and the near part is pulled harder than the far part is pushed. For a neutral sphere the net force falls as $1/d^5$ far away (@eq:bnd-neutral-force in @sec:bnd-images), and it is always an attraction. This is why a charged comb picks up bits of foil.
 :::
 
 ::: misconception mis:bnd-clever-shape (A stable static trap for a charge needs only a clever shape)

@@ -58,7 +58,7 @@ reviewed_by: ""
 ::: answer chk:bnd-relaxation
 1. Một ô vuông của lớp nước, cạnh $h$ và sâu $d$, có điện trở $h/(\sigma hd) = 1/(\sigma d)$, không phụ thuộc $h$.
 2. Hai nút lân cận dọc theo thành được tính một lần, còn nút lân cận phía trong được tính hai lần. Không có dòng điện đi qua thành, và điều đó tương đương với một ảnh gương của nút phía trong ở phía bên kia thành.
-3. Phương pháp hồi phục quá mức với $\omega$ tốt nhất cần khoảng $n/(2\pi) \approx 80$ lượt quét cho mỗi thừa số $e$. Phương pháp Jacobi cần khoảng $2n^2/\pi^2 \approx \num{50700}$ lượt.
+3. Phương pháp hồi phục quá mức với $\omega$ tốt nhất cần khoảng $n/(2\pi) \approx 80$ lượt quét để sai số giảm còn $1/e$. Phương pháp Jacobi cần khoảng $2n^2/\pi^2 \approx 50\,700$ lượt.
 4. Tăng lên, về phía giá trị khi chỉ có hai lá nhôm: điện trường ở mặt trước tăng từ $+3{,}2$ % lên nhiều nhất $+3{,}6$ %, thay đổi khoảng 0,4 %.
 :::
 
@@ -293,7 +293,7 @@ $$ F_z = \frac92\varepsilon_0E_0^2 \cdot 2\pi a^2\int_0^{\pi/2}\cos^3\theta\sin\
 ::: solution exr:bnd-carnegie-current
 (a) $Q = \qty{4516}{C} \times E$: \qty{7.050e5}{C} lúc 19,5 giờ, rồi \qty{6.873e5}{C}, \qty{6.517e5}{C} và \qty{6.070e5}{C} lúc 22,5 giờ.
 
-(b) Độ thay đổi qua mỗi giờ là $-1{,}76$; $-3{,}57$ và $-4{,}47$ theo đơn vị \qty{e4}{C}. Chia cho \qty{3600}{s} ta được $-4{,}9$; $-9{,}9$ và $-12{,}4$ A. Điện tích giảm nhanh nhất vào cuối buổi tối theo giờ Greenwich, khi các cơn dông trên châu Mỹ đã qua đỉnh.
+(b) Độ thay đổi qua mỗi giờ là $-1{,}76$; $-3{,}57$ và $-4{,}47$ theo đơn vị \qty{1e4}{C}. Chia cho \qty{3600}{s} ta được $-4{,}9$; $-9{,}9$ và $-12{,}4$ A. Điện tích giảm nhanh nhất vào cuối buổi tối theo giờ Greenwich, khi các cơn dông trên châu Mỹ đã qua đỉnh.
 
 (c) Lúc 19,5 giờ, dòng rò là $\qty{7.050e5}{C}/\qty{580}{s} = \qty{1216}{A}$; với tốc độ $-4{,}9$ A tới giờ sau, các cơn dông mang \qty{1211}{A}. Lúc 22,5 giờ, dòng rò là \qty{1047}{A}; với tốc độ $-12{,}4$ A từ giờ trước, các cơn dông mang \qty{1034}{A}.
 
@@ -303,17 +303,21 @@ $$ F_z = \frac92\varepsilon_0E_0^2 \cdot 2\pi a^2\int_0^{\pi/2}\cos^3\theta\sin\
 :::
 
 ::: answer exr:bnd-lightning-rod
-(a) $n_z = \num{6.60e-6}$, thừa số \num{1.51e5}. (b) \qty{10}{\micro m}. (c) 132. (d) \qty{20}{V/m} với khối phỏng cầu và \qty{23}{kV/m} với cột đầu tròn.
+(a) $n_z = 6{,}60\times 10^{-6}$, thừa số $1{,}51\times 10^{5}$. (b) \qty{10}{\micro m}. (c) 132. (d) \qty{20}{V/m} với khối phỏng cầu và \qty{23}{kV/m} với cột đầu tròn.
+:::
+
+::: hint exr:bnd-lightning-rod
+Thừa số ở đỉnh một khối phỏng cầu bằng $1/n_z$ (@sec:bnd-cylinders). Ở câu (c), điện trường ở mặt một thanh dài và mảnh có điện tích $\lambda$ trên mỗi đơn vị dài bằng $\lambda/(2\pi\varepsilon_0b)$, và $\lambda$ lớn nhất ở đỉnh thanh.
 :::
 
 ::: solution exr:bnd-lightning-rod
-(a) Với $c/b = 1000$, $n_z = 10^{-6}(\ln 2000 - 1) = 10^{-6}(7{,}601 - 1) = \num{6.60e-6}$, và thừa số là $1/n_z = \num{1.51e5}$.
+(a) Với $c/b = 1000$, $n_z = 10^{-6}(\ln 2000 - 1) = 10^{-6}(7{,}601 - 1) = 6{,}60\times 10^{-6}$, và thừa số là $1/n_z = 1{,}51\times 10^{5}$.
 
 (b) $b^2/c = (\qty{0.01}{m})^2/\qty{10}{m} = \qty{10}{\micro m}$. Khối phỏng cầu thon lại thành một mũi nhọn sắc gấp nghìn lần cột, và điện trường ở một đỉnh tăng khi bán kính của đỉnh giảm. Một cột thật giữ bán kính $b$ tới tận đầu, nên đỉnh của nó là một quả cầu bán kính $b$, chứ không phải một mũi nhọn bán kính $b^2/c$.
 
 (c) Ở đỉnh, điện tích trên mỗi đơn vị dài là $\lambda(h) = 2\pi\varepsilon_0E_0h/\ln(2h/b)$, và gần một đầu tròn bán kính $b$ nó cho điện trường $\lambda/(2\pi\varepsilon_0b) = E_0(h/b)/\ln(2h/b)$. Với $h/b = 1000$, thừa số là $1000/7{,}60 = 132$. Cũng như mô hình cơ thể người của @exr:bnd-person-under-line, ước lượng này đúng trong khoảng một thừa số hai.
 
-(d) Khối phỏng cầu sẽ phát sáng ở $E_0 = \qty{3}{MV/m}/\num{1.51e5} = \qty{20}{V/m}$, dưới điện trường \qty{130}{V/m} khi trời quang. Khi đó mọi mũi nhọn sẽ phát sáng vào mọi ngày đẹp trời; điều đó không xảy ra, vì không mũi nhọn thật nào sắc đến thế. Cột đầu tròn cần \qty{3}{MV/m}$/132 = \qty{23}{kV/m}$, lớn hơn \qty{10}{kV/m} dưới một cơn dông, khi điện trường ở đỉnh cột đạt \qty{1.3}{MV/m}. Cột chỉ bắt đầu phóng điện vầng quang khi một tia tiên đạo của sét tới gần và điện trường gần mặt đất tăng lên nhiều lần.
+(d) Khối phỏng cầu sẽ phát sáng ở $E_0 = \qty{3}{MV/m}/(1{,}51\times 10^{5}) = \qty{20}{V/m}$, dưới điện trường \qty{130}{V/m} khi trời quang. Khi đó mọi mũi nhọn sẽ phát sáng vào mọi ngày đẹp trời; điều đó không xảy ra, vì không mũi nhọn thật nào sắc đến thế. Cột đầu tròn cần $\qty{3}{MV/m}/132 = \qty{23}{kV/m}$, lớn hơn \qty{10}{kV/m} dưới một cơn dông, khi điện trường ở đỉnh cột đạt \qty{1.3}{MV/m}. Cột chỉ bắt đầu phóng điện vầng quang khi một tia tiên đạo của sét tới gần và điện trường gần mặt đất tăng lên nhiều lần.
 :::
 
 ## Hình trụ trong điện trường đều

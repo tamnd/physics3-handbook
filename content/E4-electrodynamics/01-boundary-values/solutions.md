@@ -54,7 +54,7 @@ title: Solutions
 ::: answer chk:bnd-relaxation
 1. A square of the sheet of side $h$ and depth $d$ has the resistance $h/(\sigma hd) = 1/(\sigma d)$, which does not depend on $h$.
 2. Its two neighbours along the wall count once and its inner neighbour counts twice. No current crosses the wall, which is the same as a mirror image of the inner node on the far side.
-3. Over-relaxation with the best $\omega$ needs about $n/(2\pi) \approx 80$ sweeps for each factor $e$. Jacobi's method needs about $2n^2/\pi^2 \approx \num{50700}$.
+3. Over-relaxation with the best $\omega$ needs about $n/(2\pi) \approx 80$ sweeps for each factor $e$. Jacobi's method needs about $2n^2/\pi^2 \approx 50\,700$.
 4. Up, toward the foils-only value: the field at the front rises from $+3.2$ % to at most $+3.6$ %, a change of about 0.4 %.
 :::
 
@@ -289,7 +289,7 @@ The pressure always pulls outward. On the lower half it pulls down by the same a
 ::: solution exr:bnd-carnegie-current
 (a) $Q = \qty{4516}{C} \times E$: \qty{7.050e5}{C} at 19.5 hours, \qty{6.873e5}{C}, \qty{6.517e5}{C} and \qty{6.070e5}{C} at 22.5 hours.
 
-(b) The changes over each hour are $-1.76$, $-3.57$ and $-4.47$ in units of \qty{e4}{C}. Divided by \qty{3600}{s} they give $-4.9$, $-9.9$ and $-12.4$ A. The charge falls fastest late in the evening of Greenwich time, after the storms over the Americas have passed their peak.
+(b) The changes over each hour are $-1.76$, $-3.57$ and $-4.47$ in units of \qty{1e4}{C}. Divided by \qty{3600}{s} they give $-4.9$, $-9.9$ and $-12.4$ A. The charge falls fastest late in the evening of Greenwich time, after the storms over the Americas have passed their peak.
 
 (c) At 19.5 hours the leak is $\qty{7.050e5}{C}/\qty{580}{s} = \qty{1216}{A}$; with the rate $-4.9$ A to the next hour the storms carry \qty{1211}{A}. At 22.5 hours the leak is \qty{1047}{A}; with the rate $-12.4$ A from the hour before, the storms carry \qty{1034}{A}.
 
@@ -299,17 +299,21 @@ The pressure always pulls outward. On the lower half it pulls down by the same a
 :::
 
 ::: answer exr:bnd-lightning-rod
-(a) $n_z = \num{6.60e-6}$, a factor of \num{1.51e5}. (b) \qty{10}{\micro m}. (c) 132. (d) \qty{20}{V/m} for the spheroid and \qty{23}{kV/m} for the round rod.
+(a) $n_z = 6.60\times 10^{-6}$, a factor of $1.51\times 10^{5}$. (b) \qty{10}{\micro m}. (c) 132. (d) \qty{20}{V/m} for the spheroid and \qty{23}{kV/m} for the round rod.
+:::
+
+::: hint exr:bnd-lightning-rod
+The factor at the tip of a spheroid is $1/n_z$ (@sec:bnd-cylinders). In (c), the field at the surface of a long thin rod with the charge $\lambda$ per length is $\lambda/(2\pi\varepsilon_0b)$, and $\lambda$ is largest at the top.
 :::
 
 ::: solution exr:bnd-lightning-rod
-(a) With $c/b = 1000$, $n_z = 10^{-6}(\ln 2000 - 1) = 10^{-6}(7.601 - 1) = \num{6.60e-6}$, and the factor is $1/n_z = \num{1.51e5}$.
+(a) With $c/b = 1000$, $n_z = 10^{-6}(\ln 2000 - 1) = 10^{-6}(7.601 - 1) = 6.60\times 10^{-6}$, and the factor is $1/n_z = 1.51\times 10^{5}$.
 
 (b) $b^2/c = (\qty{0.01}{m})^2/\qty{10}{m} = \qty{10}{\micro m}$. The spheroid tapers to a point a thousand times sharper than the rod, and the field at a tip grows as the radius of the tip shrinks. A real rod keeps its radius $b$ to the end, so its tip is a ball of radius $b$ and not a point of radius $b^2/c$.
 
 (c) At the top the charge per length is $\lambda(h) = 2\pi\varepsilon_0E_0h/\ln(2h/b)$, and near a round end of radius $b$ it gives the field $\lambda/(2\pi\varepsilon_0b) = E_0(h/b)/\ln(2h/b)$. With $h/b = 1000$ the factor is $1000/7.60 = 132$. Like the person of @exr:bnd-person-under-line, it is good to a factor of about two.
 
-(d) The spheroid would glow at $E_0 = \qty{3}{MV/m}/\num{1.51e5} = \qty{20}{V/m}$, below the fair-weather field of \qty{130}{V/m}: every sharp point would glow on every fine day, which does not happen because no real point is that sharp. The round rod needs \qty{3}{MV/m}$/132 = \qty{23}{kV/m}$, more than the \qty{10}{kV/m} under a storm, where it reaches \qty{1.3}{MV/m}. It starts corona only when a leader of the lightning comes close and the field near the ground grows several times.
+(d) The spheroid would glow at $E_0 = \qty{3}{MV/m}/(1.51\times 10^{5}) = \qty{20}{V/m}$, below the fair-weather field of \qty{130}{V/m}: every sharp point would glow on every fine day, which does not happen because no real point is that sharp. The round rod needs $\qty{3}{MV/m}/132 = \qty{23}{kV/m}$, more than the \qty{10}{kV/m} under a storm, where it reaches \qty{1.3}{MV/m}. It starts corona only when a leader of the lightning comes close and the field near the ground grows several times.
 :::
 
 ## A cylinder in a uniform field
