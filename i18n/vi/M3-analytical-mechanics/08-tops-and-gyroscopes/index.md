@@ -1,7 +1,7 @@
 ---
 title: Con quay và con quay hồi chuyển
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/index.md
-source_hash: "2ba4259f"
+source_hash: "6ccac742"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy quay một con quay trên bàn và thả nó ra với trục nghiêng. Tr�
 
 M1 đã tìm tốc độ của chuyển động vòng này cho con quay hồi chuyển quay nhanh, $\Omega = Mgd/(I\omega)$ (@eq:precession-rate). M1 chỉ giữ phần mômen động lượng của sự tự quay và bỏ qua phần còn lại. M1 cũng thấy sự gật trong một mô phỏng (@fig:nutation-path), nhưng không nói được nó từ đâu ra. Vì sao con quay không đổ, và cái gì quyết định độ lớn của sự gật? Chương này trả lời bằng toàn bộ chuyển động, kể cả khi con quay tự quay chậm và khi trục gật.
 
-Công cụ là những công cụ của tập sách này. Ba góc mô tả con quay bị xoay như thế nào, và hàm Lagrange của @sec:lag-from-dalembert cho chuyển động của nó. Hai trong ba góc là tọa độ cyclic, nên hai động lượng giữ nguyên, như ở @sec:noe-cyclic. Cùng với năng lượng, chúng chỉ để lại một tọa độ là độ nghiêng. Độ nghiêng chuyển động trong một thế năng hiệu dụng, giống bán kính của quỹ đạo ở @sec:orb-effective. Chương 7 đã cho các mômen quán tính của vật và con quay tự do (@sec:rgd-principal-axes, @sec:rgd-free-top). Ở đây trọng lực thêm vào một mômen lực.
+Công cụ là những công cụ của tập sách này. Ba góc mô tả con quay bị xoay như thế nào, và hàm Lagrange của @sec:lag-from-dalembert cho chuyển động của nó. Hai trong ba góc là tọa độ cyclic, nên hai động lượng giữ nguyên, như ở @sec:noe-cyclic. Cùng với năng lượng, chúng chỉ để lại một tọa độ là độ nghiêng. Độ nghiêng chuyển động trong một thế năng hiệu dụng, giống bán kính của quỹ đạo ở @sec:orb-effective. Chương 7 đã cho các mômen quán tính của vật và con quay tự do (@sec:rgd-principal-axes, @sec:rgd-free-top). Ở đây trọng lực thêm vào một mômen lực. Ở phần sau của chương, cũng các phương trình ấy, với lực kéo của Mặt Trời và Mặt Trăng thay cho trọng lượng, cho chuyển động quay vòng và sự gật của trục Trái Đất (@sec:gyr-earth). Sau đó một con quay hồi chuyển đồ chơi kiểm tra quy tắc của tuế sai chậm tại nhà (@sec:gyr-gyroscope-lab).
 
 ## Mục tiêu
 
@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 - viết hàm Lagrange của con quay đối xứng nặng, và tìm hai động lượng bảo toàn cùng năng lượng của nó;
 - đưa con quay về một tọa độ là độ nghiêng trong một thế năng hiệu dụng, và tìm các góc mà tại đó trục quay lui;
 - tính hai tốc độ tuế sai đều, tốc độ tuế sai của con quay nhanh, và tốc độ tự quay nhỏ nhất để con quay có thể ngủ thẳng đứng;
-- mô tả sự gật của trục, với các vòng xoắn, điểm nhọn và gợn sóng;
+- mô tả sự gật của trục, với các vòng xoắn, điểm lùi và đường lượn sóng;
 - tính tuế sai của trục Trái Đất từ lực hút của Mặt Trời và Mặt Trăng, và đọc nó trong số liệu IERS;
 - đo thời gian tuế sai của một con quay hồi chuyển đồ chơi theo tốc độ tự quay của nó.
 

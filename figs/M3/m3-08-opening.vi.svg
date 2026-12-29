@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="175.52pt" viewBox="0 0 377.37 175.52">
 <!-- figure m3-08-opening from figs/M3/m3-08-opening.py, function opening; fig:gyr-opening -->
-<metadata id="m3-figure">{"name": "m3-08-opening", "source": "figs/M3/m3-08-opening.py", "function": "opening", "labels": ["fig:gyr-opening"], "sha256": "ef742d46238ff42898b4ea7f6409768c86c45bd7142b8df62b64791bdbd1a534", "sidecar": "9927cbc493242a076a94b0a9b93409c2f8a91d805cef63c449d3e244976775f2", "alt": "(a) A spinning top on a table, its axis leaning about 30 degrees from the vertical, drawn as a disc on a thin spindle with its tip on the table. A curve traced by the top end of the spindle runs round the vertical line through the tip in a wide circle, with small scallops that point upward. (b) The same path seen from above: a ring between two dashed circles, labelled 30 degrees and 38.1 degrees. The path starts on the inner circle, swings out to the outer one and back in seven arches, and each return to the inner circle is a sharp cusp. An arrow shows that it goes round counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-opening", "source": "figs/M3/m3-08-opening.py", "function": "opening", "labels": ["fig:gyr-opening"], "sha256": "df399d4477117d9d3f9787572659fff7a0797f4fa334060e2a31003ee226f36b", "sidecar": "9927cbc493242a076a94b0a9b93409c2f8a91d805cef63c449d3e244976775f2", "alt": "(a) A spinning top on a table, its axis leaning about 30 degrees from the vertical, drawn as a disc on a thin spindle with its tip on the table. A curve traced by the top end of the spindle runs round the vertical line through the tip in a wide circle, with small scallops that point upward. (b) The same path seen from above: a ring between two dashed circles, labelled 30 degrees and 38.1 degrees. The path starts on the inner circle, swings out to the outer one and back in seven arches, and each return to the inner circle is a sharp cusp. An arrow shows that it goes round counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1437,11 +1437,11 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 111.37 -82.43 L 114.69 -84.33 " transform="matrix(0.997, 0, 0, -0.997, -1.91, 2.438)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 91.79 -92.18 L 92.07 -92.21 L 92.35 -92.21 L 92.61 -92.24 L 92.89 -92.27 L 93.18 -92.3 L 93.43 -92.33 L 93.71 -92.35 L 94 -92.38 L 94.25 -92.44 L 94.54 -92.47 L 94.79 -92.53 L 95.08 -92.58 L 95.33 -92.64 L 95.61 -92.69 L 95.87 -92.75 L 96.15 -92.83 L 96.41 -92.89 L 96.69 -92.98 L 96.94 -93.03 L 97.2 -93.12 L 97.48 -93.2 L 97.99 -93.38 L 98.25 -93.46 L 98.51 -93.57 L 98.76 -93.66 L 100.29 -94.34 L 100.55 -94.45 L 100.77 -94.59 L 101.03 -94.71 L 101.28 -94.85 L 101.51 -94.96 L 101.77 -95.1 L 101.99 -95.24 " transform="matrix(0.997, 0, 0, -0.997, -1.91, 2.438)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="81.052" y="92.111"/>
-<use xlink:href="#glyph-0-1" x="85.21" y="92.111"/>
+<use xlink:href="#glyph-0-0" x="74.493" y="98.083"/>
+<use xlink:href="#glyph-0-1" x="78.651" y="98.083"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="89.368" y="88.758"/>
+<use xlink:href="#glyph-1-0" x="82.809" y="94.729"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="28.589" y="167.617"/>

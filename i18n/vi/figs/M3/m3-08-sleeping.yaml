@@ -1,0 +1,10 @@
+# The labels of figs/M3/m3-08-sleeping.py in Vietnamese.
+'$20\ \mathrm{rev/s}$': '$20\ \text{vòng/s}$'
+'(a)~$V - mgl$ with $p_\phi = p_\psi$': '(a)~$V - mgl$ với $p_\phi = p_\psi$'
+'$\omega_3\;(\mathrm{\mathrm{rad/s}})$': '$\omega_3\;(\mathrm{rad/s})$'
+'$\text{rate (s}^{-1}\text{)}$': '$\text{tốc độ (s}^{-1}\text{)}$'
+'$\text{fast}$': '$\text{nhanh}$'
+'$\text{slow}$': '$\text{chậm}$'
+'$\text{growth}$': '$\text{lớn dần}$'
+'(b)~the rates near the vertical': '(b)~các tốc độ gần phương thẳng đứng'
+'(a) A graph of the effective potential less m g l, in millijoules, against the tilt from 0 to 60 degrees, for three spins. At 20 turns a second the curve rises steeply from zero, a well about the vertical. At 12.87 turns a second it stays flat near zero out to about 30 degrees and then rises slowly. At 10 turns a second it falls from zero, a hill. (b) A graph of rate against the spin from 40 to 200 radians per second. Above a marked spin of 80.86 two curves open out from one point at 16.2 radians per second: a slow rate that falls to about 3 and a fast rate that rises toward 80. Below the marked spin a dashed curve, the rate at which a small tilt grows, rises from zero to about 14 at 40 radians per second.': '(a) Đồ thị thế năng hiệu dụng trừ m g l, tính bằng milijun, theo độ nghiêng từ 0 đến 60 độ, cho ba tốc độ tự quay. Ở 20 vòng mỗi giây, đường cong đi lên dốc từ không, một hố quanh phương thẳng đứng. Ở 12,87 vòng mỗi giây, nó nằm phẳng gần không tới khoảng 30 độ rồi đi lên chậm. Ở 10 vòng mỗi giây, nó đi xuống từ không, một ngọn đồi. (b) Đồ thị tốc độ theo tốc độ tự quay từ 40 đến 200 rađian trên giây. Trên tốc độ tự quay được đánh dấu 80,86, hai đường cong tách ra từ một điểm ở 16,2 rađian trên giây: một tốc độ chậm giảm xuống khoảng 3 và một tốc độ nhanh tăng lên gần 80. Dưới tốc độ được đánh dấu, một đường cong nét đứt, tốc độ mà một độ nghiêng nhỏ lớn dần, tăng từ không lên khoảng 14 ở 40 rađian trên giây.'

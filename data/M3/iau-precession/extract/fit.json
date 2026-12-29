@@ -1,0 +1,381 @@
+{
+ "source": "IERS Conventions (2010), Chapter 5, Tables 5.2a (X) and 5.2b (Y)",
+ "units": "polynomials in uas, t in Julian centuries TT from J2000.0; terms in uas; amplitudes in arcsec",
+ "poly_x_uas": [
+  -16617.0,
+  2004191898.0,
+  -429782.9,
+  -198618.34,
+  7.578,
+  5.9285
+ ],
+ "poly_y_uas": [
+  -6951.0,
+  -25896.0,
+  -22407274.7,
+  1900.59,
+  1112.526,
+  0.1358
+ ],
+ "eps0_arcsec": 84381.406,
+ "x_rate_arcsec_cy": 2004.191898,
+ "precession_longitude_arcsec_cy": 5038.4815,
+ "precession_longitude_arcsec_yr": 50.3848,
+ "precession_period_yr": 25722,
+ "general_precession_pA_arcsec_cy": 5028.796195,
+ "general_precession_period_yr": 25772,
+ "argument_periods_d": {
+  "l": 27.5545,
+  "l'": 365.2596,
+  "F": 27.2122,
+  "D": 29.5306,
+  "Om": 6798.3835
+ },
+ "node_period_yr": 18.613,
+ "terms_j0": {
+  "x": 1306,
+  "y": 962
+ },
+ "lunisolar_terms_j0": {
+  "x": 650,
+  "y": 536
+ },
+ "top_x": [
+  {
+   "i": 1,
+   "arg": "Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "sin_uas": -6844318.44,
+   "cos_uas": 1328.67,
+   "amp_arcsec": 6.844319,
+   "period_d": 6798.38
+  },
+  {
+   "i": 2,
+   "arg": "2F-2D+2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    2,
+    -2,
+    2
+   ],
+   "sin_uas": -523908.04,
+   "cos_uas": -544.75,
+   "amp_arcsec": 0.523908,
+   "period_d": 182.62
+  },
+  {
+   "i": 3,
+   "arg": "2F+2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    2,
+    0,
+    2
+   ],
+   "sin_uas": -90552.22,
+   "cos_uas": 111.23,
+   "amp_arcsec": 0.090552,
+   "period_d": 13.66
+  },
+  {
+   "i": 4,
+   "arg": "2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sin_uas": 82168.76,
+   "cos_uas": -27.64,
+   "amp_arcsec": 0.082169,
+   "period_d": 3399.19
+  },
+  {
+   "i": 5,
+   "arg": "l'",
+   "mult_l_lp_F_D_Om": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "sin_uas": 58707.02,
+   "cos_uas": 470.05,
+   "amp_arcsec": 0.058709,
+   "period_d": 365.26
+  },
+  {
+   "i": 6,
+   "arg": "l",
+   "mult_l_lp_F_D_Om": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sin_uas": 28288.28,
+   "cos_uas": -34.69,
+   "amp_arcsec": 0.028288,
+   "period_d": 27.55
+  },
+  {
+   "i": 7,
+   "arg": "l'+2F-2D+2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    1,
+    2,
+    -2,
+    2
+   ],
+   "sin_uas": -20557.78,
+   "cos_uas": -20.84,
+   "amp_arcsec": 0.020558,
+   "period_d": 121.75
+  },
+  {
+   "i": 8,
+   "arg": "2F+Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    2,
+    0,
+    1
+   ],
+   "sin_uas": -15406.85,
+   "cos_uas": 15.12,
+   "amp_arcsec": 0.015407,
+   "period_d": 13.63
+  },
+  {
+   "i": 9,
+   "arg": "l+2F+2Om",
+   "mult_l_lp_F_D_Om": [
+    1,
+    0,
+    2,
+    0,
+    2
+   ],
+   "sin_uas": -11991.74,
+   "cos_uas": 32.46,
+   "amp_arcsec": 0.011992,
+   "period_d": 9.13
+  },
+  {
+   "i": 10,
+   "arg": "l'-2F+2D-2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    1,
+    -2,
+    2,
+    -2
+   ],
+   "sin_uas": -8584.95,
+   "cos_uas": 4.42,
+   "amp_arcsec": 0.008585,
+   "period_d": 365.22
+  }
+ ],
+ "top_y": [
+  {
+   "i": 1,
+   "arg": "Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "sin_uas": 1538.18,
+   "cos_uas": 9205236.26,
+   "amp_arcsec": 9.205236,
+   "period_d": 6798.38
+  },
+  {
+   "i": 2,
+   "arg": "2F-2D+2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    2,
+    -2,
+    2
+   ],
+   "sin_uas": -458.66,
+   "cos_uas": 573033.42,
+   "amp_arcsec": 0.573034,
+   "period_d": 182.62
+  },
+  {
+   "i": 3,
+   "arg": "2F+2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    2,
+    0,
+    2
+   ],
+   "sin_uas": 137.41,
+   "cos_uas": 97846.69,
+   "amp_arcsec": 0.097847,
+   "period_d": 13.66
+  },
+  {
+   "i": 4,
+   "arg": "2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sin_uas": -29.05,
+   "cos_uas": -89618.24,
+   "amp_arcsec": 0.089618,
+   "period_d": 3399.19
+  },
+  {
+   "i": 5,
+   "arg": "l'+2F-2D+2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    1,
+    2,
+    -2,
+    2
+   ],
+   "sin_uas": -17.4,
+   "cos_uas": 22438.42,
+   "amp_arcsec": 0.022438,
+   "period_d": 121.75
+  },
+  {
+   "i": 6,
+   "arg": "2F+Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    2,
+    0,
+    1
+   ],
+   "sin_uas": 31.8,
+   "cos_uas": 20069.5,
+   "amp_arcsec": 0.02007,
+   "period_d": 13.63
+  },
+  {
+   "i": 7,
+   "arg": "l+2F+2Om",
+   "mult_l_lp_F_D_Om": [
+    1,
+    0,
+    2,
+    0,
+    2
+   ],
+   "sin_uas": 36.7,
+   "cos_uas": 12902.66,
+   "amp_arcsec": 0.012903,
+   "period_d": 9.13
+  },
+  {
+   "i": 8,
+   "arg": "l'-2F+2D-2Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    1,
+    -2,
+    2,
+    -2
+   ],
+   "sin_uas": -13.2,
+   "cos_uas": -9592.72,
+   "amp_arcsec": 0.009593,
+   "period_d": 365.22
+  },
+  {
+   "i": 9,
+   "arg": "l'",
+   "mult_l_lp_F_D_Om": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "sin_uas": -192.4,
+   "cos_uas": 7387.02,
+   "amp_arcsec": 0.00739,
+   "period_d": 365.26
+  },
+  {
+   "i": 10,
+   "arg": "2F-2D+Om",
+   "mult_l_lp_F_D_Om": [
+    0,
+    0,
+    2,
+    -2,
+    1
+   ],
+   "sin_uas": 3.92,
+   "cos_uas": -6918.22,
+   "amp_arcsec": 0.006918,
+   "period_d": 177.84
+  }
+ ],
+ "ellipse_arcsec": {
+  "x": 6.844319,
+  "y": 9.205236
+ },
+ "nutation_longitude_arcsec": 17.2064,
+ "half_year": {
+  "x": {
+   "amp_arcsec": 0.523908,
+   "period_d": 182.62
+  },
+  "y": {
+   "amp_arcsec": 0.573034,
+   "period_d": 182.62
+  }
+ },
+ "two_week": {
+  "x": {
+   "amp_arcsec": 0.090552,
+   "period_d": 13.66
+  },
+  "y": {
+   "amp_arcsec": 0.097847,
+   "period_d": 13.66
+  }
+ },
+ "series_5day": {
+  "from_year": 2000.0,
+  "to_year": 2040.0,
+  "rows": 2923,
+  "x_min": -7.5257,
+  "x_max": 7.5109,
+  "y_min": -9.9429,
+  "y_max": 9.7798
+ }
+}

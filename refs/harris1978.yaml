@@ -1,0 +1,12 @@
+key: harris1978
+type: article
+authors: [Fredric J. Harris]
+title: "On the Use of Windows for Harmonic Analysis with the Discrete Fourier Transform"
+journal: Proceedings of the IEEE
+volume: 66
+number: 1
+year: 1978
+pages: 51-83
+doi: 10.1109/PROC.1978.10837
+open: false
+note: Compares the leakage and the width of the peak of dozens of windows for the discrete Fourier transform, the Hann window among them. F5 Chapter 10 cites it for leakage and the Hann window.

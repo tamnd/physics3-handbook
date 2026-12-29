@@ -165,6 +165,12 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the number of samples'
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the direction of the pole of the Moon''s orbit round the pole of the ecliptic'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the number of inner points of the grid'
@@ -342,6 +348,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the power in the law $T = C a^k$'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'for the cable, $w/T_\mathrm{H}$; for the pin, the conductivity; in @sec:bvp-eigen, the number of a level'
@@ -563,6 +572,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the rate of precession of the axis of the Earth'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the strength of a coupling between two states, $2/\hbar$ times its entry; the Rabi frequency'
@@ -643,6 +655,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: '$e^{-2\pi i/N}$, the base of the twiddle factors $W^k$'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the entry of a push $W\cos\omega t$ between two states'
@@ -1074,6 +1089,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the length of the recording, $N/f_\mathrm{s}$'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the elongation period of a moon'
@@ -1669,6 +1687,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the dynamical flattening $(C - A)/C$'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the height of a hole above the floor, in m'
@@ -1766,6 +1787,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'a whole number of turns in @eq:fft-alias; in @sec:fft-fast, the index of a pair of samples'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the mass of a body, in kg'
@@ -2480,6 +2504,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the farthest point from Jupiter on a night of the lab, in diameters, east positive'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the sideways motion of the beam'
@@ -2626,6 +2653,12 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the moment of the Earth about its axis'
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the factor in the law $T = C a^k$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'a constant of a potential energy'
@@ -3364,6 +3397,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the growth rate of the tilt of a top too slow to sleep'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the damping rate of a bound electron'
@@ -3468,6 +3504,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the slope of $\Omega$ against $1/\omega_3$'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the scatter of the points about a fitted curve'
@@ -3669,6 +3708,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the offsets of the celestial pole'
       # R1 chapter 12, Towards gravity
       - scope: R1/12-towards-gravity
         meaning: 'the distance from the event round which the world line of the rocket is a hyperbola'
@@ -4130,6 +4172,9 @@ symbols:
     concept: sidereal-day
     volume: A1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the sidereal period of a moon, against the stars'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the sidereal period of rotation of the Sun, against the stars'
@@ -4432,6 +4477,9 @@ symbols:
     meaning: the frequency of light
     volume: A1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the rate of that pole, once in 18.6 years'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'the wavenumber of a point of the spectrum, per cm'
@@ -4783,6 +4831,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the depth of the nod of a fast top in $u$'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the distance of the frequency below a line, $\omega_0 - \omega$'
@@ -4827,6 +4878,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the moment of the Earth about a line in its equator'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the coefficient of the sine in the fit of the elongation'
@@ -5323,6 +5377,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the temperature at the start of the integration'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the standard temperature of a noise figure, $\qty{290}{K}$'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -5479,6 +5536,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the place of a tone between the bins, in units of $\Delta f$'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the extinction index, minus the imaginary part of the complex index'
@@ -5570,6 +5630,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the sag of the axle below the level'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the clamp offset, the extra length the clamp adds'
@@ -5774,9 +5837,12 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the amplitude of a sine'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
-        meaning: 'the semi-major axis of an ellipse'
+        meaning: 'the semi-major axis of an ellipse; for a moon of Jupiter, its largest or mean distance from Jupiter, in diameters of Jupiter'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the radius of the sphere of positive charge of the Thomson atom'
@@ -6129,6 +6195,9 @@ symbols:
     meaning: Young's modulus
     volume: M2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the offsets of the celestial pole'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the part of the motion of the Sun along the axis to $\alpha = 90°$, $\delta = 0$, in the fit of Hubble'
@@ -6776,6 +6845,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the tilt of the axis of the Earth from the pole of the ecliptic'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the distance of the levels of a band'
@@ -7090,6 +7162,9 @@ symbols:
     meaning: the imaginary unit
     volume: F3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the tilt of the Moon''s orbit to the ecliptic'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the number of particles from each formula unit
@@ -7922,6 +7997,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: '$u_0 - u$, the drop of $\cos\theta$ below its start'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the distance of a moon east of Jupiter, in minutes of arc'
@@ -8331,6 +8409,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the spin in turns a second'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the frequency of a tone'
@@ -8669,6 +8750,9 @@ symbols:
     meaning: the step frequency
     volume: B1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the rate of sampling'
       - scope: F2
         meaning: a sampling rate
   - latex: 'q_k'
@@ -8711,6 +8795,9 @@ symbols:
     meaning: 'the probability of $k$ events in one interval'
     volume: F2
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the number of complex products of an FFT of $N$ samples, $P(N)$'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the share of the electrons that go the distance $x$ without a hit'
@@ -9456,6 +9543,9 @@ symbols:
       # F4 chapter 9, Legendre polynomials and spherical harmonics
       - scope: F4/09-legendre
         meaning: 'the strength of the field of the Earth'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the noise factor of an amplifier'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -9605,6 +9695,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the count rate of the salt with the background'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the resistance of the source at the input of an amplifier'
   - latex: 'V_\mathrm{b}'
     macro: 'V_\mathrm{b}'
     meaning: the voltage across a lamp
@@ -9784,6 +9877,9 @@ symbols:
       # E2 Electronics, chapter 1
       - scope: E2/01-circuits-as-models
         meaning: 'the resistance of a load'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the load resistor of a photodiode'
   - latex: '\sigma_{M_G}'
     macro: '\sigma_{M_G}'
     meaning: 'the error of $M_G$ from the error of the parallax'
@@ -9884,11 +9980,18 @@ symbols:
     macro: 'O_k'
     meaning: 'the observed number of intervals in the class $k$'
     volume: Q1
+    local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the transform of the odd samples'
   - latex: 'E_k'
     macro: 'E_k'
     meaning: 'the expected number of intervals in the class $k$'
     volume: Q1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the transform of the even samples'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the energy of the final state number $k$'
@@ -11211,6 +11314,9 @@ symbols:
     meaning: 'the response function, $\chi'' - i\chi''''$'
     volume: F4
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the angle from the axis of the Earth to the Sun or the Moon'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the electric susceptibility of a material, $\chi'' - \mathrm{i}\chi''''$'
@@ -12281,6 +12387,9 @@ symbols:
     meaning: 'the distance between the blue and the red focus'
     volume: E3
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the spacing of the bins, $f_\mathrm{s}/N$'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the full width of a resonance at half height; the distance of two fringes'
@@ -14080,6 +14189,9 @@ symbols:
     meaning: 'the number that measures the flattening of the Earth'
     volume: M3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: '$(C - A)/(M_\oplus R_\mathrm{e}^2)$, from the field of gravity'
       # F4 chapter 12, Cartesian tensors
       - scope: F4/12-tensors
         meaning: 'the second invariant of a tensor'
@@ -15449,6 +15561,21 @@ symbols:
     meaning: 'the white part of a spectral density with $1/f$ noise'
     concept: flicker-noise
     volume: E2
+  - latex: 'e_\mathrm{n}'
+    macro: 'e_\mathrm{n}'
+    meaning: 'the voltage noise density of an amplifier, referred to its input'
+    concept: noise-figure
+    volume: E2
+  - latex: 'i_\mathrm{n}'
+    macro: 'i_\mathrm{n}'
+    meaning: 'the current noise density of an amplifier, referred to its input'
+    concept: noise-figure
+    volume: E2
+  - latex: 'R_\mathrm{opt}'
+    macro: 'R_\mathrm{opt}'
+    meaning: 'the source resistance that gives an amplifier its least noise figure, $e_\mathrm{n}/i_\mathrm{n}$'
+    concept: noise-figure
+    volume: E2
   - latex: 'V_\mathrm{T+}'
     macro: 'V_\mathrm{T+}'
     meaning: 'the upper threshold of a Schmitt trigger'
@@ -16368,6 +16495,47 @@ symbols:
     macro: 'y_\mathrm{C}'
     meaning: '$1/(n_\mathrm{C}^2 - 1)$ for a glass'
     volume: E3
+  # M3 Analytical Mechanics, chapter 8, part 2
+  - latex: '\Omega_\odot'
+    macro: '\Omega_\odot'
+    meaning: 'the share of the Sun in $\Omega$'
+    volume: M3
+  - latex: '\Omega_\mathrm{m}'
+    macro: '\Omega_\mathrm{m}'
+    meaning: 'the share of the Moon in $\Omega$'
+    volume: M3
+  - latex: 'n_\odot'
+    macro: 'n_\odot'
+    meaning: 'the rate of the Sun round the Earth'
+    volume: M3
+  - latex: 'n_\mathrm{m}'
+    macro: 'n_\mathrm{m}'
+    meaning: 'the rate of the Moon round the Earth'
+    volume: M3
+  - latex: '\Delta\varepsilon'
+    macro: '\Delta\varepsilon'
+    meaning: 'the swing of the tilt of the Earth in the nod of 18.6 years'
+    volume: M3
+  - latex: '\Delta\phi'
+    macro: '\Delta\phi'
+    meaning: 'the swing of the turn round the pole of the ecliptic in that nod'
+    volume: M3
+  - latex: '\mathrm{d}X'
+    macro: '\mathrm{d}X'
+    meaning: 'the offsets of the measured pole from the IAU model'
+    volume: M3
+  - latex: '\mathrm{d}Y'
+    macro: '\mathrm{d}Y'
+    meaning: 'the offsets of the measured pole from the IAU model'
+    volume: M3
+  - latex: '\Omega_\mathrm{n}'
+    macro: '\Omega_\mathrm{n}'
+    meaning: 'the longitude of the node of the Moon''s orbit'
+    volume: M3
+  - latex: 'T_k'
+    macro: 'T_k'
+    meaning: 'the period of turn $k$ on the film'
+    volume: M3
   # F5 chapter 9, Boundary-value and eigenvalue problems
   - latex: '\varepsilon_n'
     macro: '\varepsilon_n'
@@ -16458,3 +16626,24 @@ symbols:
     macro: '\sigma_\mathrm{T}'
     meaning: 'the Thomson cross-section'
     volume: E3
+  # F5 chapter 10, The fast Fourier transform
+  - latex: 'x_j'
+    macro: 'x_j'
+    meaning: 'sample $j$ of a signal, taken at the time $j/f_\mathrm{s}$'
+    volume: F5
+  - latex: 'X_k'
+    macro: 'X_k'
+    meaning: 'bin $k$ of the discrete Fourier transform'
+    volume: F5
+  - latex: 'f_k'
+    macro: 'f_k'
+    meaning: 'the frequency of bin $k$ of a discrete Fourier transform'
+    volume: F5
+  - latex: 'f_\mathrm{alias}'
+    macro: 'f_\mathrm{alias}'
+    meaning: 'the frequency at which a sampled sine shows'
+    volume: F5
+  - latex: 'f_\mathrm{max}'
+    macro: 'f_\mathrm{max}'
+    meaning: 'the highest frequency in a signal'
+    volume: F5

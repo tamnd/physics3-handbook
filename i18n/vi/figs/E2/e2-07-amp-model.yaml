@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-07-amp-model.py in Vietnamese.
+'Two circuits. In the first, a noise source marked 4 k B T R s and a resistor R s stand in series from the ground up to a wire. The wire passes a second noise source in series, marked e n, and reaches a node. From the node a noise current source with an arrow, marked i n, goes down to the ground, and the wire goes on to the input of an amplifier marked noiseless. In the second, the input goes to the plus input of an op-amp. A resistor R f of 100 kilohms runs from the output back to the minus input, and a resistor R g of 1 kilohm goes from there to the ground. A note reads: R f parallel R g equals 990 ohms.': 'Hai mạch điện. Ở mạch thứ nhất, một nguồn nhiễu ghi 4 k B T R s và một điện trở R s mắc nối tiếp từ đất lên một dây dẫn. Dây dẫn đi qua một nguồn nhiễu thứ hai mắc nối tiếp, ghi e n, và tới một nút. Từ nút, một nguồn dòng nhiễu có một mũi tên, ghi i n, đi xuống đất, còn dây dẫn đi tiếp tới đầu vào của một bộ khuếch đại ghi không nhiễu. Ở mạch thứ hai, đầu vào đi tới đầu vào cộng của một bộ khuếch đại thuật toán. Một điện trở R f 100 kilôôm nối từ đầu ra về đầu vào trừ, và một điện trở R g 1 kilôôm đi từ đó xuống đất. Một ghi chú viết: R f song song R g bằng 990 ôm.'
+'noiseless': 'không nhiễu'
+'(a)~the noise model': '(a)~mô hình nhiễu'
+'$v_\mathrm{in}$': '$v_\text{vào}$'
+'$v_\mathrm{out}$': '$v_\text{ra}$'
+'(b)~a stage of gain 101': '(b)~một tầng có hệ số khuếch đại 101'

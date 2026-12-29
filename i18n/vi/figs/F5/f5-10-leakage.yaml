@@ -1,0 +1,8 @@
+# The labels of figs/F5/f5-10-leakage.py in Vietnamese.
+'$\text{amplitude}\;(\mathrm{dB})$': '$\text{biên độ}\;(\mathrm{dB})$'
+'no window': 'không có cửa sổ'
+'Hann': 'Hann'
+'(a)~one tone of 440 Hz': '(a)~một âm đơn 440 Hz'
+'$\text{amplitude}$': '$\text{biên độ}$'
+'(b)~tones of 440 and 446 Hz': '(b)~các âm đơn 440 và 446 Hz'
+'Two plots side by side. Left, the amplitude in decibels, from -150 to 0, against the frequency from 0 to 1400 Hz. Both curves peak near 440 Hz at about 0 dB. The black curve, without a window, falls slowly on both sides and is still near -50 dB at 1000 Hz. The accent curve, with the Hann window, falls much faster, below -100 dB from about 900 Hz on. Right, the amplitude from 0 to 0.75 against the frequency from 400 to 490 Hz. A few black dots and a smooth black curve through them make a single broad hump with its top near 443 Hz. An accent curve shows two narrow peaks, near 440 and 446 Hz.': 'Hai đồ thị đặt cạnh nhau. Bên trái, biên độ theo đêxiben, từ -150 đến 0, theo tần số từ 0 đến 1400 Hz. Cả hai đường cong đạt đỉnh gần 440 Hz ở khoảng 0 dB. Đường cong màu đen, không có cửa sổ, giảm chậm ở cả hai phía và vẫn ở gần -50 dB tại 1000 Hz. Đường cong màu nhấn, với cửa sổ Hann, giảm nhanh hơn nhiều, xuống dưới -100 dB từ khoảng 900 Hz trở đi. Bên phải, biên độ từ 0 đến 0,75 theo tần số từ 400 đến 490 Hz. Một vài chấm đen và một đường cong trơn màu đen đi qua chúng tạo thành một bướu rộng duy nhất với đỉnh gần 443 Hz. Một đường cong màu nhấn cho thấy hai đỉnh hẹp, gần 440 và 446 Hz.'
