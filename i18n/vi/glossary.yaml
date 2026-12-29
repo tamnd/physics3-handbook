@@ -6536,6 +6536,11 @@ entries:
     home: M3
     source: university textbooks
     note: precession at a fixed tilt and a constant rate
+  - en: sleeping top
+    vi: con quay ngủ
+    home: M3
+    source: university textbooks
+    note: a top that spins upright and stays so, its spin above the bound of the sleeping top
   # F5, chapter 1
   - en: time step
     vi: bước thời gian
@@ -7723,6 +7728,16 @@ entries:
     home: E2
     source: university textbooks
     note: lines of the mains frequency and its multiples in a spectrum
+  - en: noise figure
+    vi: hệ số nhiễu
+    home: E2
+    source: university textbooks
+    note: 10 log10 F in decibels; radio books also say hệ số tạp âm
+  - en: noise factor
+    vi: thừa số nhiễu
+    home: E2
+    source: university textbooks
+    note: the ratio F, the total noise at the input over the Johnson noise of the source at 290 K
   - en: old unit
     vi: đơn vị đo cổ
     home: F7

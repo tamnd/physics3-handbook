@@ -27,7 +27,7 @@ def heavy(c):
     c.segment3((0, 0, 0), (0, 0, 6.6), color="muted", width=style.CTRL, arrow=True)
     c.label((0, 0, 6.6), "z", pos="above", color="muted", gap=2)
     c.segment3(-4.0 * N, 4.0 * N, color="muted", width=style.CONSTR, dash="dashed")
-    c.label(-4.0 * N, "n", pos="left", color="muted", gap=2)
+    c.label(-3.5 * N, "n", pos="below", color="muted", gap=3)
     k.top(c, E3, r=1.5)
     c.segment3(5.6 * E3, 7.0 * E3, color="ink", width=style.VECTOR, arrow=True)
     c.label(7.0 * E3, r"\mathbf{e}_3", pos="right", gap=2)

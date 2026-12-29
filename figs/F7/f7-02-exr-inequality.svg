@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.16pt" height="171.55pt" viewBox="0 0 295.16 171.55">
 <!-- figure f7-02-exr-inequality from figs/F7/f7-02-exr-inequality.py, function exr_inequality; fig:exr-nas-inequality -->
-<metadata id="m3-figure">{"name": "f7-02-exr-inequality", "source": "figs/F7/f7-02-exr-inequality.py", "function": "exr_inequality", "labels": ["fig:exr-nas-inequality"], "sha256": "a96e34ae4b1787118acc839c2c7dd4c2b25d882dc830bccdfcc1c58104cda953", "alt": "A graph of true minus mean longitude in degrees, from minus 12 to plus 12, against the mean longitude from 0 to 360 degrees. Twelve hollow marks lie between minus 10 and plus 10.7 degrees. An accent sine curve of amplitude about 10.4 degrees passes near them. It crosses zero going up near 329 degrees and going down near 149 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-exr-inequality", "source": "figs/F7/f7-02-exr-inequality.py", "function": "exr_inequality", "labels": ["fig:exr-nas-inequality"], "sha256": "a602f3f1b3dbf4835e0be9e4c7d4e2a49a3349cd72ba86e2cca48f215ffeba3f", "alt": "A graph of true minus mean longitude in degrees, from minus 12 to plus 12, against the mean longitude from 0 to 360 degrees. Twelve hollow marks lie between minus 10 and plus 10.7 degrees. An accent sine curve of amplitude about 10.4 degrees passes near them. It crosses zero going up near 329 degrees and going down near 149 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

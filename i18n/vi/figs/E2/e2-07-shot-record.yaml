@@ -1,0 +1,8 @@
+# The labels of figs/E2/e2-07-shot-record.py in Vietnamese.
+'Two graphs against the photocurrent from 0 to 50 microamperes. (a) The noise density in nanovolts squared per hertz from 0 to 2000. Seven dots lie on a straight line that starts at 252 for the dark run and reaches about 1870 at 50 microamperes; a dashed level at 252 marks the dark run. (b) The residuals from the line, from minus 10 to plus 10 nanovolts squared per hertz. The seven dots lie within 4 of zero, with error bars that grow from about 1 at the left to 7.5 at the right.': 'Hai đồ thị theo dòng quang điện từ 0 đến 50 micrôampe. (a) Mật độ nhiễu tính bằng nanôvôn bình phương trên héc từ 0 đến 2000. Bảy chấm nằm trên một đường thẳng bắt đầu ở 252 cho lần đo tối và đạt khoảng 1870 ở 50 micrôampe; một mức nét đứt ở 252 đánh dấu lần đo tối. (b) Các phần dư so với đường thẳng, từ trừ 10 đến cộng 10 nanôvôn bình phương trên héc. Bảy chấm nằm trong khoảng 4 quanh không, với các thanh sai số tăng từ khoảng 1 ở bên trái tới 7,5 ở bên phải.'
+'$I\;(\mathrm{\text{µA}})$': '$I\;(\mathrm{\text{µA}})$'
+'dark': 'tối'
+'$\mathrm{slope}\ 2eR_\mathrm{L}^2$': '$\text{độ dốc}\ 2eR_\mathrm{L}^2$'
+'(a)~the band means': '(a)~các giá trị trung bình theo dải'
+'(b)~the residuals from the line': '(b)~các phần dư so với đường thẳng'
+'$\mathrm{residual}\;(\mathrm{nV^2/Hz})$': '$\text{phần dư}\;(\mathrm{nV^2/Hz})$'

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E2-electronics/07-noise/summary.md
-source_hash: "1180f2ef"
+source_hash: "5a570647"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,11 @@ reviewed_by: ""
 - Nhiễu bắn thuộc về các lớp chuyển tiếp, đèn điện tử và điốt quang. Trong một kim loại, các electron đẩy nhau, và một điện trở có dòng điện chạy qua hầu như không có nhiễu bắn.
 - Nhiều linh kiện thêm một nhiễu $1/f$, $S_V = S_\mathrm{w}(1 + f_\mathrm{c}/f)$, với tần số gãy $f_\mathrm{c}$. Mỗi đêcac chứa cùng một bình phương trung bình, nên lấy trung bình lâu hơn không làm giảm độ tản mát của giá trị trung bình, còn một bản ghi dài hơn thì trải rộng hơn. Cách chữa là đo ở một tần số cao hơn tần số gãy.
 - Tiếng ù là một tín hiệu từ điện lưới ở $\qty{50}{Hz}$ và các bội số của nó. Trong một phổ của giá trị hiệu dụng trong mỗi khoảng tần số, các khoảng tần số hẹp hơn để nguyên các vạch của nó và hạ nền xuống. Trong một mật độ, nền đứng yên và các vạch nhô cao lên. Nó lọt vào qua ghép từ, ghép điện và vòng đất; một vòng nhỏ, một màn chắn và một đường duy nhất xuống đất ngăn nó lại.
+- Một bộ khuếch đại được vẽ thành một bộ khuếch đại lí tưởng với một hiệu điện thế nhiễu $e_\mathrm{n}$ nối tiếp với đầu vào và một dòng điện nhiễu $i_\mathrm{n}$ xuống đất. Với một nguồn $R_\mathrm{s}$, mật độ ở đầu vào là $e_\mathrm{n}^2 + i_\mathrm{n}^2R_\mathrm{s}^2 + 4k_\mathrm{B}TR_\mathrm{s}$. Đầu vào lưỡng cực có $e_\mathrm{n}$ thấp hơn, còn đầu vào hiệu ứng trường có $i_\mathrm{n}$ thấp hơn nhiều.
+- Thừa số nhiễu $F$ là nhiễu tổng ở đầu vào chia cho nhiễu Johnson của nguồn ở $T_0 = \qty{290}{K}$; hệ số nhiễu là $10\log_{10}F$. Nó nhỏ nhất ở $R_\mathrm{opt} = e_\mathrm{n}/i_\mathrm{n}$, nơi $F_\mathrm{min} = 1 + e_\mathrm{n}i_\mathrm{n}/(2k_\mathrm{B}T_0)$.
+- Các điện trở của một tầng không đảo thêm nhiễu Johnson của $R_\mathrm{f}$ và $R_\mathrm{g}$ mắc song song. Trong một chuỗi, tầng thứ nhất quyết định nhiễu nếu hệ số khuếch đại của nó lớn: $F = F_1 + (F_2 - 1)/G_1$.
+- Nhiễu của các điện trở từ $\qty{10}{kΩ}$ tới $\qty{1}{MΩ}$, đo bằng một card âm thanh và một hệ số khuếch đại 1111, cho $k_\mathrm{B}$ trong phạm vi vài phần trăm. Phép hiệu chuẩn card quyết định sai số, và nước đá kiểm tra nhiệt độ.
+- Nhiễu bắn của một dòng quang điện trên một tải $R_\mathrm{L}$ cho $e$ từ độ dốc $2eR_\mathrm{L}^2$. So với nhiễu Johnson của cùng điện trở ấy, nó cho $e/k_\mathrm{B}$ mà không cần hiệu chuẩn gì cả.
 
 ## Kí hiệu
 
@@ -30,3 +35,10 @@ reviewed_by: ""
 | $k_\mathrm{B}$ | hằng số Boltzmann | @sec:nse-johnson |
 | $S_\mathrm{w}$ | phần trắng của một mật độ phổ có nhiễu $1/f$ | @sec:nse-flicker |
 | $f_\mathrm{c}$ | tần số gãy của một bộ lọc RC; với nhiễu $1/f$, tần số mà ở đó nó bằng nhiễu trắng | @sec:nse-flicker |
+| $e_\mathrm{n}$ | hiệu điện thế nhiễu của một bộ khuếch đại, quy về đầu vào | @sec:nse-amplifiers |
+| $i_\mathrm{n}$ | dòng điện nhiễu của một bộ khuếch đại, ở đầu vào | @sec:nse-amplifiers |
+| $R_\mathrm{s}$ | điện trở của nguồn ở đầu vào | @sec:nse-amplifiers |
+| $R_\mathrm{opt}$ | điện trở nguồn có hệ số nhiễu nhỏ nhất, $e_\mathrm{n}/i_\mathrm{n}$ | @sec:nse-amplifiers |
+| $F$ | thừa số nhiễu; $10\log_{10}F$ là hệ số nhiễu | @sec:nse-amplifiers |
+| $T_0$ | nhiệt độ chuẩn của hệ số nhiễu, $\qty{290}{K}$ | @sec:nse-amplifiers |
+| $R_\mathrm{L}$ | điện trở tải của điốt quang trong bài thực hành nhiễu bắn | @sec:nse-shot-lab |
