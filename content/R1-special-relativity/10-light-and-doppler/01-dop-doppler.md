@@ -22,7 +22,7 @@ $$
 \frac{\lambda}{\lambda_0} = \frac{f_0}{f} = \frac{1}{D} = \sqrt{\frac{1 - \beta}{1 + \beta}} .
 $$ {#eq:dop-wavelength}
 
-A source that recedes sends light of longer wavelength, toward the red end of the spectrum. A source that approaches sends light of shorter wavelength, toward the blue end.
+The source always gives the wavelength $\lambda_0$ in its own frame. The light of a source that recedes arrives with a longer wavelength, toward the red end of the spectrum. The light of a source that approaches arrives with a shorter wavelength, toward the blue end.
 
 Two facts follow at once. First, turn the direction round. A source that approaches at $\beta c$ has the factor $D(\beta)$, and one that recedes at the same speed has $D(-\beta)$. Their product is
 

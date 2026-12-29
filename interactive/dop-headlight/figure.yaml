@@ -1,7 +1,7 @@
 # R1, chapter 10, fig:dop-headlight. Twelve rays that a source sends 30 degrees apart in its own frame, drawn in the
 # frame in which the source moves to the right at beta c, as panel (b) of the still figure. Each ray turns by
 # eq:dop-aberration toward the motion. The two rays from 90 degrees lie at the half angle theta_h of
-# eq:dop-headlight, sin theta_h = 1/gamma, and the shaded cone between them holds the front half of the light. The
+# eq:dop-headlight, sin theta_h = 1/gamma, and the shaded cone between them holds half of the photons. The
 # reader sets beta from 0 to 0.99. Below, gamma, theta_h and the factors gamma (1 + beta) and gamma (1 - beta) of the
 # energy of a photon sent straight ahead and straight back (eq:dop-angle-source). The start value is the figure: 0.8c,
 # theta_h = 36.87 degrees, the factors 3 and 1/3.
@@ -41,11 +41,11 @@ readout:
     digits: 3
 say:
   rest:
-    en: "At rest the source sends its front half of the light into the front half of space, up to 90°."
-    vi: "Khi nguồn đứng yên, nửa trước của ánh sáng đi vào nửa không gian phía trước, tới góc 90°."
+    en: "At rest the source sends half of its photons into the front half of space, up to 90°."
+    vi: "Khi nguồn đứng yên, một nửa số photon của nó đi vào nửa không gian phía trước, tới góc 90°."
   moving:
-    en: "Half of the light now leaves within {thetaH}° of the motion, and a photon sent straight ahead has {ahead} times its energy."
-    vi: "Lúc này một nửa ánh sáng đi trong góc {thetaH}° quanh hướng chuyển động, và photon phát thẳng về phía trước có năng lượng gấp {ahead} lần."
+    en: "Half of the photons now leave within {thetaH}° of the motion, and a photon sent straight ahead has {ahead} times its energy."
+    vi: "Lúc này một nửa số photon đi trong góc {thetaH}° quanh hướng chuyển động, và photon phát thẳng về phía trước có năng lượng gấp {ahead} lần."
 checks:
   # the start, 0.8c, computed in Python: gamma = 5/3, sin theta_h = 0.6, the factors 3 and 1/3
   - in: {}

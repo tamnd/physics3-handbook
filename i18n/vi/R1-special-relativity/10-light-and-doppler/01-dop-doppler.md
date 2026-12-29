@@ -1,7 +1,7 @@
 ---
 title: Hệ số Doppler dọc theo đường thẳng
 source: content/R1-special-relativity/10-light-and-doppler/01-dop-doppler.md
-source_hash: "b557eb17"
+source_hash: "0d30e30e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$
 \frac{\lambda}{\lambda_0} = \frac{f_0}{f} = \frac{1}{D} = \sqrt{\frac{1 - \beta}{1 + \beta}} .
 $$ {#eq:dop-wavelength}
 
-Một nguồn lùi xa gửi tới ánh sáng có bước sóng dài hơn, về phía đầu đỏ của quang phổ. Một nguồn tiến lại gần gửi tới ánh sáng có bước sóng ngắn hơn, về phía đầu xanh.
+Trong hệ quy chiếu của mình, nguồn luôn phát bước sóng $\lambda_0$. Ánh sáng của một nguồn lùi xa tới nơi với bước sóng dài hơn, về phía đầu đỏ của quang phổ. Ánh sáng của một nguồn tiến lại gần tới nơi với bước sóng ngắn hơn, về phía đầu xanh.
 
 Ngay từ đây có hai điều. Thứ nhất, hãy đổi chiều chuyển động. Một nguồn tiến lại gần với tốc độ $\beta c$ có hệ số $D(\beta)$, còn một nguồn lùi xa với cùng tốc độ có hệ số $D(-\beta)$. Tích của chúng là
 

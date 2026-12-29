@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/10-light-and-doppler/summary.md
-source_hash: "10b9084d"
+source_hash: "02b89ebb"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - Ở $\theta = 90°$, tần số là $f_0/\gamma$, dù nguồn không tiến lại gần mà cũng không lùi xa. Hiệu ứng Doppler ngang này là sự giãn thời gian của nguồn. Nó là hiệu ứng bậc hai theo $\beta$: ở \qty{1000}{km/s}, nó bằng $5{,}6 \times 10^{-6}$.
 - Ánh sáng không bị dịch chuyển ở góc $\theta_0$ với $\cos\theta_0 = (1 - 1/\gamma)/\beta$. Góc này nằm trước $90°$ một chút ở tốc độ thấp, và bằng $70{,}5°$ ở $0{,}6c$.
 - Góc của một tia sáng thay đổi từ hệ quy chiếu này sang hệ quy chiếu khác: $\cos\theta = (\cos\theta' + \beta)/(1 + \beta\cos\theta')$. Với ánh sao, công thức này cho $\sin\alpha = \beta$. Với Trái Đất, nó cho cùng 20,5 giây cung như quy tắc Galilei, mà không cần ête.
-- Một nguồn phát sáng đều theo mọi hướng trong hệ quy chiếu của nó gửi một nửa ánh sáng vào một hình nón với $\sin\theta_\mathrm{h} = 1/\gamma$. Ở $0{,}99c$, nửa góc là $8{,}1°$, và các electron \qty{6}{GeV} gửi ánh sáng của chúng vào một hình nón \qty{85}{\micro rad}.
+- Một nguồn phát sáng đều theo mọi hướng trong hệ quy chiếu của nó gửi một nửa số photon của nó vào một hình nón với $\sin\theta_\mathrm{h} = 1/\gamma$. Ở $0{,}99c$, nửa góc là $8{,}1°$, và các electron \qty{6}{GeV} gửi ánh sáng của chúng vào một hình nón \qty{85}{\micro rad}.
 
 ## Kí hiệu
 
@@ -26,4 +26,4 @@ reviewed_by: ""
 | $\theta$ | góc giữa chuyển động của nguồn và đường đi của ánh sáng, trong hệ quy chiếu của máy thu | @sec:dop-any-angle |
 | $\theta'$ | cũng góc đó, trong hệ quy chiếu của nguồn | @sec:dop-any-angle |
 | $\theta_0$ | góc mà theo đó ánh sáng không có dịch chuyển Doppler | @sec:dop-any-angle |
-| $\theta_\mathrm{h}$ | nửa góc của hình nón chứa nửa trước của ánh sáng của một nguồn nhanh | @sec:dop-aberration |
+| $\theta_\mathrm{h}$ | nửa góc của hình nón chứa một nửa số photon của một nguồn nhanh | @sec:dop-aberration |

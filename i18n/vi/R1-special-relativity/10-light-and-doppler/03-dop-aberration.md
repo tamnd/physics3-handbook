@@ -1,7 +1,7 @@
 ---
 title: Quang sai và hiệu ứng đèn pha
 source: content/R1-special-relativity/10-light-and-doppler/03-dop-aberration.md
-source_hash: "b009c451"
+source_hash: "ebdfad5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,11 +62,11 @@ $$ {#eq:dop-starlight}
 
 Quy tắc Galilei cho $\tan\alpha = \beta$. Với Trái Đất, $\beta = 0{,}994 \times 10^{-4}$, và cả hai quy tắc đều cho 20,5 giây cung. Chúng chênh nhau khoảng $\beta^3/2$, tức $5 \times 10^{-13}$ rad, nhỏ hơn rất xa mức mà bất kì kính thiên văn nào đo được.
 
-Hai quy tắc cho cùng một con số, nhưng chúng không kể cùng một câu chuyện. Chương 1 cần một ête đứng yên trong khi Trái Đất chuyển động xuyên qua nó. Ở đây không có ête. Hướng của một tia sáng phụ thuộc vào hệ quy chiếu, cũng như tần số của nó, và phép biến đổi Lorentz xác định cả hai. Độ nghiêng chỉ phụ thuộc vào vận tốc của kính thiên văn đối với hệ quy chiếu trong đó ánh sáng rơi thẳng xuống. Trong một năm, vận tốc của Trái Đất thay đổi khoảng \qty{60}{km/s}, và ngôi sao vạch nên hình elip nhỏ mà Bradley đã thấy [@bradley1729].
+Hai quy tắc cho cùng một con số, nhưng chúng không kể cùng một câu chuyện. Ở Chương 1, ánh sáng là một sóng trong ête, và độ nghiêng đòi hỏi ête đó phải đứng yên trong khi Trái Đất chuyển động xuyên qua nó (@sec:gal-ways-out). Ở đây không có ête. Hướng của một tia sáng phụ thuộc vào hệ quy chiếu, cũng như tần số của nó, và phép biến đổi Lorentz xác định cả hai. Độ nghiêng chỉ phụ thuộc vào vận tốc của kính thiên văn đối với hệ quy chiếu trong đó ánh sáng rơi thẳng xuống. Trong một năm, vận tốc của Trái Đất thay đổi khoảng \qty{60}{km/s}, và ngôi sao vạch nên hình elip nhỏ mà Bradley đã thấy [@bradley1729].
 
 ## Hiệu ứng đèn pha
 
-Cho nguồn phát ánh sáng đều theo mọi hướng trong hệ quy chiếu $S'$ của nó. Khi đó một nửa ánh sáng rời đi với $\theta'$ nhỏ hơn $90°$, về phía trước. Trong $S$, theo @eq:dop-aberration, tia ở $\theta' = 90°$ đi với $\cos\theta = \beta$, và theo @eq:dop-aberration-sin, sin của góc đó là $1/\gamma$. Mọi tia của nửa phía trước trong $S'$ đều bị kéo lại gần trục hơn. Vì vậy trong $S$, một nửa ánh sáng của nguồn đi trong một hình nón quanh vận tốc của nó, với nửa góc $\theta_\mathrm{h}$ cho bởi
+Cho nguồn phát ánh sáng đều theo mọi hướng trong hệ quy chiếu $S'$ của nó. Khi đó một nửa số photon của nó rời đi với $\theta'$ nhỏ hơn $90°$, về phía trước. Trong $S$, theo @eq:dop-aberration, tia ở $\theta' = 90°$ đi với $\cos\theta = \beta$, và theo @eq:dop-aberration-sin, sin của góc đó là $1/\gamma$. Mọi tia của nửa phía trước trong $S'$ đều bị kéo lại gần trục hơn. Vì vậy trong $S$, một nửa số photon của nguồn đi trong một hình nón quanh vận tốc của nó, với nửa góc $\theta_\mathrm{h}$ cho bởi
 
 $$
 \sin\theta_\mathrm{h} = \frac{1}{\gamma} .
@@ -75,10 +75,10 @@ $$ {#eq:dop-headlight}
 Nửa góc đó là $53{,}1°$ ở $0{,}6c$, là $25{,}8°$ ở $0{,}9c$, và là $8{,}1°$ ở $0{,}99c$. Khi $\gamma$ lớn, $\theta_\mathrm{h} \approx 1/\gamma$ tính bằng radian. Ánh sáng của một nguồn nhanh bị hắt về phía trước như chùm sáng của đèn pha, và @fig:dop-headlight cho thấy các tia dồn về phía trước thế nào.
 
 ::: figure fig:dop-headlight {fig=r1-10-headlight width=1 interactive=dop-headlight}
-Mười hai tia sáng mà một nguồn phát cách nhau $30°$ trong hệ quy chiếu của nó, vẽ trong hai hệ quy chiếu. (a) Hệ quy chiếu của nguồn: các tia tỏa đều, và hai tia ở $90°$ so với trục $x$, vẽ bằng màu nhấn, chia ánh sáng thành nửa trước và nửa sau. (b) Hệ quy chiếu trong đó nguồn chuyển động sang phải với tốc độ $0{,}8c$: mỗi tia quay về phía chuyển động theo @eq:dop-aberration. Hai tia từ $90°$ bây giờ nằm ở $36{,}9°$ so với chuyển động, nơi $\sin\theta_\mathrm{h} = 1/\gamma = 0{,}6$, và hình nón tô màu giữa chúng chứa nửa trước của ánh sáng. Các tia ở $0°$ và $180°$ giữ nguyên hướng.
+Mười hai tia sáng mà một nguồn phát cách nhau $30°$ trong hệ quy chiếu của nó, vẽ trong hai hệ quy chiếu. (a) Hệ quy chiếu của nguồn: các tia tỏa đều, và hai tia ở $90°$ so với trục $x$, vẽ bằng màu nhấn, chia các photon thành nửa trước và nửa sau. (b) Hệ quy chiếu trong đó nguồn chuyển động sang phải với tốc độ $0{,}8c$: mỗi tia quay về phía chuyển động theo @eq:dop-aberration. Hai tia từ $90°$ bây giờ nằm ở $36{,}9°$ so với chuyển động, nơi $\sin\theta_\mathrm{h} = 1/\gamma = 0{,}6$, và hình nón tô màu giữa chúng chứa nửa trước của các photon. Các tia ở $0°$ và $180°$ giữ nguyên hướng.
 :::
 
-Chùm sáng còn sáng hơn so với số tia cho thấy. Theo @eq:dop-angle-source, ánh sáng phát về phía trước còn tới nơi với tần số cao hơn, nên mỗi photon trong hình nón mang nhiều năng lượng hơn so với trong $S'$. Ở $0{,}8c$, một photon phát thẳng về phía trước có năng lượng nhân lên $\gamma(1 + \beta) = 3$ lần, còn một photon phát thẳng về phía sau có năng lượng nhân với $1/3$.
+Chùm sáng còn sáng hơn so với số tia cho thấy. Theo @eq:dop-angle-source, ánh sáng phát về phía trước còn tới nơi với tần số cao hơn, nên mỗi photon trong hình nón mang nhiều năng lượng hơn so với trong $S'$. Ở $0{,}8c$, một photon phát thẳng về phía trước có năng lượng nhân lên $\gamma(1 + \beta) = 3$ lần, còn một photon phát thẳng về phía sau có năng lượng nhân với $1/3$. Trên nửa trước của $S'$, thừa số $1 + \beta\cos\theta'$ có giá trị trung bình $1 + \beta/2$, còn trên nửa sau là $1 - \beta/2$. Vì vậy các photon trong hình nón mang phần $(1 + \beta/2)/2$ của năng lượng: 70 phần trăm ở $0{,}8c$, và gần ba phần tư ở tốc độ cao.
 
 Cùng quy tắc đó tác động lên một người du hành nhìn ra ngoài. Cho các ngôi sao đứng yên trong $S$, và cho một con tàu đi qua giữa chúng với tốc độ $\beta c$. Một ngôi sao ở $90°$ trong $S$ gửi tới ánh sáng đi trong $S$ với $\cos\theta = 0$. Trong hệ quy chiếu của con tàu, ánh sáng đó có $\cos\theta' = -\beta$, nên nó đến từ một hướng có côsin bằng $+\beta$ về phía trước. Toàn bộ nửa bầu trời phía trước con tàu trong $S$ dồn vào hình nón của @eq:dop-headlight quanh hướng chuyển động. Ở $0{,}9c$, hình nón đó có nửa góc $25{,}8°$. Các ngôi sao trong đó cũng trông xanh hơn: theo hệ số $\gamma$ ở rìa hình nón, và theo hệ số của @eq:dop-factor ở thẳng phía trước.
 

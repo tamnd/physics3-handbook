@@ -23,7 +23,7 @@ After this chapter you can:
 - derive the Doppler factor of light along the line of motion, from the signals of Chapter 6 and from the four-momentum of a photon, and tell it from the shift of sound;
 - derive the Doppler factor at any angle, and compute the transverse Doppler effect as time dilation;
 - find the angle at which a moving source shows no shift;
-- derive the aberration of light, and compute the cone into which a fast source sends half of its light;
+- derive the aberration of light, and compute the cone into which a fast source sends half of its photons;
 - read the shifts of the lines in the experiment of Ives and Stilwell as a test of time dilation;
 - compute the apparent speed of a jet across the sky, and explain why it can exceed $c$;
 - read the Doppler shift of a navigation satellite from a phone, and compare it with the speed of the satellite.

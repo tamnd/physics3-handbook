@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng và hiệu ứng Doppler
 source: content/R1-special-relativity/10-light-and-doppler/index.md
-source_hash: "47cdf8f3"
+source_hash: "a8486332"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Sau chương này bạn có thể:
 - suy ra hệ số Doppler của ánh sáng dọc theo đường chuyển động, từ các tín hiệu ở Chương 6 và từ động lượng bốn chiều của một photon, và phân biệt nó với sự dịch chuyển của âm thanh;
 - suy ra hệ số Doppler ở một góc bất kì, và tính hiệu ứng Doppler ngang như một sự giãn thời gian;
 - tìm góc mà theo đó một nguồn chuyển động không cho dịch chuyển nào;
-- suy ra quang sai của ánh sáng, và tính hình nón mà một nguồn nhanh phát một nửa ánh sáng của nó vào trong;
+- suy ra quang sai của ánh sáng, và tính hình nón mà một nguồn nhanh phát một nửa số photon của nó vào trong;
 - đọc các dịch chuyển của các vạch trong thí nghiệm của Ives và Stilwell như một phép thử sự giãn thời gian;
 - tính tốc độ biểu kiến của một tia phụt trên bầu trời, và giải thích vì sao nó có thể vượt quá $c$;
 - đọc dịch chuyển Doppler của một vệ tinh dẫn đường từ điện thoại, và so sánh nó với tốc độ của vệ tinh.

@@ -2,7 +2,7 @@
    frame in which the source moves to the right at beta c, as panel (b) of figs/R1/r1-10-headlight.py. Each ray turns
    by eq:dop-aberration, cos theta = (cos theta' + beta)/(1 + beta cos theta'), with sin theta of the sign of
    sin theta'. The two rays from 90 degrees, in the accent colour, lie at the half angle theta_h of eq:dop-headlight,
-   sin theta_h = 1/gamma, and the shaded cone between them holds the front half of the light. The reader sets beta
+   sin theta_h = 1/gamma, and the shaded cone between them holds half of the photons. The reader sets beta
    from 0 to 0.99. Below, gamma, theta_h and the factors of the energy of a photon sent straight ahead and straight
    back, gamma (1 + beta) and gamma (1 - beta), by eq:dop-angle-source. The start value is the figure: 0.8c,
    theta_h = 36.87 degrees, the factors 3 and 1/3. */
@@ -43,7 +43,7 @@ phbFigure("dop-headlight", (function () {
       var out = [], k, vi = t.lang === "vi";
       var n = function (x, d) { return t.num(x, d); };    // every number here is positive
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      // the cone of the front half of the light
+      // the cone that holds half of the photons
       var th = m.thetaH * Math.PI / 180, cone = [[CX, CY]];
       for (k = 0; k <= 60; k++) {
         var a = -th + 2 * th * k / 60;

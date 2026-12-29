@@ -2,12 +2,12 @@
 two frames (eq:dop-aberration, eq:dop-aberration-sin, eq:dop-headlight).
 
 (a) The frame of the source: the rays at theta' = 0, 30, ..., 330 degrees. The two at 90 and 270 degrees, in the
-accent colour, split the light into a front half and a back half.
+accent colour, split the photons into a front half and a back half.
 (b) The frame S in which the source moves along +x at 0.8c (gamma = 5/3). Each ray turns to
 cos(theta) = (cos(theta') + beta)/(1 + beta cos(theta')), with sin(theta) of the sign of sin(theta'): the rays of
 0, 30, 60, 90, 120, 150 and 180 degrees go to 0, 10.2, 21.8, 36.9, 60.0, 102.4 and 180 degrees, and the lower half
 by symmetry. The rays from 90 degrees lie at 36.9 degrees, where sin(theta_h) = 1/gamma = 0.6, and the shaded cone
-between them holds the front half of the light.
+between them holds half of the photons.
 """
 
 import math
