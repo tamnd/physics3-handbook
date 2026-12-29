@@ -6455,6 +6455,32 @@ entries:
     home: M3
     source: translation of the English term
     note: H = (C − A)/C of the Earth, from its moments of inertia
+  # M3, chapter 8
+  - en: Euler angles
+    vi: góc Euler
+    home: M3
+    source: university textbooks
+    note: the precession, tilt and spin angles phi, theta, psi of a rigid body
+  - en: line of nodes
+    vi: đường nút
+    home: M3
+    source: university textbooks
+    note: the line where the plane of the body axes 1 and 2 cuts the level plane of the room
+  - en: heavy symmetric top
+    vi: con quay đối xứng nặng
+    home: M3
+    source: university textbooks
+    note: a symmetric top with a fixed point on its axis, turned by its weight
+  - en: Lagrange top
+    vi: con quay Lagrange
+    home: M3
+    source: university textbooks
+    note: another name of the heavy symmetric top
+  - en: steady precession
+    vi: tuế sai đều
+    home: M3
+    source: university textbooks
+    note: precession at a fixed tilt and a constant rate
   # F5, chapter 1
   - en: time step
     vi: bước thời gian
