@@ -153,6 +153,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the number of identical particles'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the number of equal steps in a row of filters'
@@ -1135,6 +1138,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the distance of two places on the detector'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
@@ -1464,6 +1470,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the time of the fall'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'a year of the common era; $t_\mathrm{e}$ the epoch of a catalogue'
@@ -3185,6 +3194,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the rms size of a cloud'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the length of an arc, in m'
@@ -5166,6 +5178,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the difference of the phases of two ways'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the quantum defect'
@@ -5340,6 +5355,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'a state of one particle, as a function of the place'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the amplitude for the result $+\frac12\hbar$ along $z$'
@@ -5881,6 +5899,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the width of the dip or of the bump'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the length of a piece of field on the path of a beam'
@@ -5988,6 +6009,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'a second state of one particle, as a function of the place'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the amplitude for the result $-\frac12\hbar$ along $z$'
@@ -6124,6 +6148,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the place of the first particle'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the positions of body 1 and body 2 along a line, in m'
@@ -6142,6 +6169,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the place of the second particle'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the positions of body 1 and body 2 along a line, in m'
@@ -6321,6 +6351,9 @@ symbols:
     concept: beats
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the lowest energy in a box'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the field behind a screen, such as a slit'
@@ -10545,10 +10578,18 @@ symbols:
     macro: '\psi_+'
     meaning: 'the wave function for the spin up along $z$'
     volume: Q2
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the symmetric state of a pair'
   - latex: '\psi_-'
     macro: '\psi_-'
     meaning: 'the wave function for the spin down along $z$'
     volume: Q2
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the antisymmetric state of a pair'
   - latex: '\lvert D_+\rangle'
     macro: '\lvert D_+\rangle'
     meaning: 'the state of a detector that has noted the upper path'
@@ -10560,6 +10601,24 @@ symbols:
   - latex: '\vartheta'
     macro: '\vartheta'
     meaning: 'the angle between two directions'
+    volume: Q2
+  # Q2 Quantum Mechanics, chapter 10
+  - latex: '\psi(x_1, x_2)'
+    macro: '\psi(x_1, x_2)'
+    meaning: 'the wave function of a pair'
+    concept: identical-particles
+    volume: Q2
+  - latex: '\langle x\rangle_a'
+    macro: '\langle x\rangle_a'
+    meaning: 'the mean place in the state $a$'
+    volume: Q2
+  - latex: 'x_{ab}'
+    macro: 'x_{ab}'
+    meaning: 'the integral of $a^*(x)\,x\,b(x)$'
+    volume: Q2
+  - latex: 'g(d)'
+    macro: 'g(d)'
+    meaning: 'the number of pairs at the distance $d$, divided by the number from chance'
     volume: Q2
   - latex: '\hat{P}_{\mathbf{n}}'
     macro: '\hat{P}_{\mathbf{n}}'

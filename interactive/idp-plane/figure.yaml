@@ -1,0 +1,69 @@
+# Q2, chapter 10, fig:idp-densities. Two particles in a box on the plane of their places. r is the root of the mean squared
+# distance in units of the box, p the chance to find both in the left half.
+inputs:
+  - key: a
+    label:
+      en: "State of one particle"
+      vi: "Trạng thái của một hạt"
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: b
+    label:
+      en: "State of the other particle"
+      vi: "Trạng thái của hạt kia"
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: s
+    label:
+      en: "Sign: 1 for bosons, −1 for fermions, 0 for two that differ"
+      vi: "Dấu: 1 cho boson, −1 cho fermion, 0 cho hai hạt khác loại"
+    min: -1
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: r
+    label:
+      en: "Root of the mean squared distance, in units of the box"
+      vi: "Căn của trung bình bình phương khoảng cách, tính theo độ dài hộp"
+    digits: 3
+  - key: p
+    label:
+      en: "Probability of both in the left half"
+      vi: "Xác suất cả hai ở nửa trái"
+    digits: 3
+say:
+  differ:
+    en: "Two particles that differ. If the states are not the same, the picture is not its own mirror image."
+    vi: "Hai hạt khác loại. Nếu hai trạng thái khác nhau, hình không trùng với ảnh gương của nó."
+  plus:
+    en: "Bosons. The dark places lie on the mirror line. The pair is often close together."
+    vi: "Boson. Các vùng tối nằm trên đường gương. Hai hạt thường ở gần nhau."
+  minus:
+    en: "Fermions. The mirror line is white. The pair is never at one place."
+    vi: "Fermion. Đường gương trắng. Hai hạt không bao giờ ở cùng một chỗ."
+  same:
+    en: "Both are in one state. This is open to bosons, and to particles that differ."
+    vi: "Cả hai ở cùng một trạng thái. Boson làm được điều này, hai hạt khác loại cũng vậy."
+  none:
+    en: "Two fermions are never in one state. There is no such pair, so the plane is empty."
+    vi: "Hai fermion không bao giờ ở cùng một trạng thái. Không có cặp nào như thế, nên mặt phẳng trống."
+checks:
+  - in: {}
+    out: {r: 0.19608615402130627, p: 0.43012654869748934, say: plus}
+  - in: {s: -1}
+    out: {r: 0.41016103420674116, p: 0.06987345130251066, say: minus}
+  - in: {s: 0}
+    out: {r: 0.3214668363769511, p: 0.25, say: differ}
+  - in: {a: 3, b: 3}
+    out: {r: 0.39421917428389197, p: 0.25, say: same}
+  - in: {a: 2, s: -1}
+    out: {r: 0, p: 0, say: none}
+  - in: {a: 4, b: 1, s: -1}
+    out: {r: 0.33653393766165585, p: 0.2211797522084017, say: minus}
+  - in: {b: 3}
+    out: {r: 0.33223052267770514, p: 0.25, say: plus}
