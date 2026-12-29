@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-05-hastings.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+'with $y/\mu$: mean 13': 'có $y/\mu$: trung bình 13'
+'without: mean 12': 'không có: trung bình 12'
+'A graph of density from 0 to 0.13 against mu from 0 to 30. Two step outlines of histograms, each with a smooth curve on it. The coloured one, with the Hastings factor, peaks at 12; the black one, without it, peaks at 11 and sits a little to the left of the coloured one.': 'Một đồ thị của mật độ từ 0 đến 0,13 theo mu từ 0 đến 30. Hai đường viền bậc thang của biểu đồ tần số, mỗi đường có một đường cong trơn trên đó. Đường màu, có hệ số Hastings, đạt đỉnh ở 12; đường đen, không có hệ số ấy, đạt đỉnh ở 11 và nằm hơi lệch sang trái so với đường màu.'

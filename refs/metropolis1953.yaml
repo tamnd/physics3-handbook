@@ -1,0 +1,12 @@
+key: metropolis1953
+type: article
+authors: [Nicholas Metropolis, Arianna W. Rosenbluth, Marshall N. Rosenbluth, Augusta H. Teller, Edward Teller]
+title: "Equation of State Calculations by Fast Computing Machines"
+journal: The Journal of Chemical Physics
+volume: 21
+number: 6
+year: 1953
+pages: 1087-1092
+doi: 10.1063/1.1699114
+open: false
+note: The paper of the Metropolis algorithm. It samples the configurations of hard disks with the weight of Boltzmann by moving one particle at a time and accepting each move with the ratio of the weights. F6 Chapter 5 uses the same rule with a posterior in place of the weight.
