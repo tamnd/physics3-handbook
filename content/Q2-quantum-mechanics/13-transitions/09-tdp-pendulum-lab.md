@@ -60,7 +60,7 @@ One centimetre makes $\qty{0.040}{rad/s}$. That is one part in a hundred.
 | 2 | 0.080 | 0.65 | 23 |
 | 3 | 0.118 | 0.46 | 20 |
 | 4 | 0.155 | 0.33 | 17 |
-| 5 | 0.191 | 0.25 | 14 |
+| 5 | 0.192 | 0.24 | 14 |
 
 : What the Rabi formula promises for the lab. {#tbl:tdp-lab}
 

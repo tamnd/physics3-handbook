@@ -15,7 +15,7 @@ import os
 from phb.figlib import style
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "Q2", "rabi1939", "extract")
-TURN, LIFT = math.radians(-25), math.radians(20)
+TURN, LIFT = math.radians(25), math.radians(20)
 
 
 def table(name):
@@ -73,15 +73,15 @@ def page(p, turn=TURN, lift=LIFT):
     return p[0] * math.sin(turn) + p[1] * math.cos(turn), p[2] * math.cos(lift) - x * math.sin(lift)
 
 
-def ball(c, names=True, at=(0, 0)):
+def ball(c, names=True, at=(0, 0), turn=TURN, lift=LIFT):
     """The ball with its equator, the axis between the poles and the names of the two states."""
     def put(p):
-        u = page(p)
+        u = page(p, turn, lift)
         return u[0] + at[0], u[1] + at[1]
     c.circle(at, 1.0, color="ink", width=style.AXIS)
     ring = [(math.cos(math.radians(k)), math.sin(math.radians(k)), 0) for k in range(0, 361, 5)]
     for p, q in zip(ring, ring[1:]):
-        front = deep(p) + deep(q) > 0
+        front = deep(p, turn) + deep(q, turn) > 0
         c.segment(put(p), put(q), color="muted", width=style.AXIS if front else style.GRID)
     c.segment(put((0, 0, -1)), put((0, 0, 1)), color="light", width=style.AXIS)
     for z, name, pos in ((1, "1", "above"), (-1, "2", "below")):
@@ -91,11 +91,11 @@ def ball(c, names=True, at=(0, 0)):
     return put
 
 
-def way(c, pts, put, color="ink", width=style.CURVE):
+def way(c, pts, put, color="ink", width=style.CURVE, turn=TURN):
     """A way on the ball: full in front, thin and dashed behind."""
     run, front = [pts[0]], None
     for p in pts[1:]:
-        f = deep(p) > -0.02
+        f = deep(p, turn) > -0.02
         if front is not None and f != front:
             c.path([put(q) for q in run], color=color, width=width if front else style.AXIS, dash="solid" if front else "dashed")
             run = [run[-1]]
