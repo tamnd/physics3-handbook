@@ -1,0 +1,7 @@
+title: Monte Carlo errors
+budget: 24  # the planned 24 pages; part 2 sets it from the draft count of the whole chapter
+concepts: [effective-sample-size, binning-analysis, bootstrap-method]
+figures: [f6-06-opening, f6-06-ar1, f6-06-acf, f6-06-window, f6-06-poisson-acf, f6-06-plateau, f6-06-blocks,
+  f6-06-resample, f6-06-boot-median, f6-06-boot-ratio]
+sims: [mce-blocks]
+sources: [sokal1997, madras1988, flyvbjerg1989, efron1979, efron1993]
