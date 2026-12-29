@@ -1,0 +1,7 @@
+# The labels of figs/F7/f7-02-residuals.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'$\text{computed} - \text{observed}\;(\mathrm{arcmin})$': '$\text{tính được} - \text{quan sát}\;(\mathrm{arcmin})$'
+'Tycho''s sextants, about 2′': 'các kính lục phân của Tycho, khoảng 2′'
+'2′12″': '2′12″'
+? 'A graph of computed minus observed longitude in minutes of arc, from minus 3 to plus 3, against the year from 1578 to 1606. Twelve hollow marks lie between minus 2 and plus 2.2 minutes; the highest, at 1589, is labelled 2 minutes 12 seconds. A shaded band runs from minus 2 to plus 2 minutes and is labelled Tycho''s sextants, about 2 minutes.'
+: 'Đồ thị hoàng kinh tính được trừ hoàng kinh quan sát, tính bằng phút cung, từ âm 3 đến dương 3, theo năm từ 1578 đến 1606. Mười hai dấu rỗng nằm giữa âm 2 và dương 2,2 phút; dấu cao nhất, năm 1589, ghi 2 phút 12 giây. Một dải tô bóng chạy từ âm 2 đến dương 2 phút và ghi các kính lục phân của Tycho, khoảng 2 phút.'

@@ -1,0 +1,8 @@
+# Rabi et al. (1939), Phys. Rev. 55, 526: numbers of the text
+quantity,value,unit,place
+magnet_A_length,52,cm,the first magnet, bends the beam
+magnet_B_length,58,cm,the last magnet, bends the beam back
+magnet_C_length,10,cm,the steady field in the middle
+loop_length,4,cm,two copper tubes inside the magnet C
+loop_field,2,gauss/ampere,the alternating field between the tubes, about
+frequency,5.585,MHz,figure 4

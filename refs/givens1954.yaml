@@ -1,0 +1,10 @@
+key: givens1954
+type: report
+authors: [Wallace Givens]
+title: Numerical computation of the characteristic values of a real symmetric matrix
+publisher: Oak Ridge National Laboratory
+address: Oak Ridge, TN
+number: ORNL-1574
+year: 1954
+open: false
+note: Brings a symmetric matrix to tridiagonal form by plane rotations and finds its eigenvalues by bisection with Sturm sequences. F5 Chapter 9 cites it in its history note.

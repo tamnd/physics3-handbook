@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-13-fringes.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$-0.1$': '$-0{,}1$'
+'$0.1$': '$0{,}1$'
+'(a)~the whole pattern': '(a)~cả hệ vân'
+'(b)~the middle, for two waits': '(b)~ở giữa, với hai khoảng chờ'
+'Two graphs of the probability of state 2 against the detuning in hertz times the length of a pulse. Picture a, from minus 1.5 to 1.5: more than ten narrow fringes stand under a hill. They reach 1 in the middle and get lower to both sides, until nearly nothing is left at 0.9. Picture b, from minus 0.15 to 0.15: a black curve with tops at zero and at plus and minus 0.09, and a red curve with twice as many fringes.': 'Hai đồ thị của xác suất của trạng thái 2 theo độ lệch tần số, tính bằng héc, nhân với độ dài của một xung. Hình a, từ trừ 1,5 đến 1,5: hơn mười vân hẹp đứng dưới một quả đồi. Chúng lên tới 1 ở giữa và thấp dần về hai phía, cho đến khi gần như không còn gì tại 0,9. Hình b, từ trừ 0,15 đến 0,15: một đường đen có đỉnh ở không và ở cộng trừ 0,09, và một đường đỏ có số vân gấp đôi.'

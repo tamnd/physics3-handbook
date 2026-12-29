@@ -1,0 +1,12 @@
+key: barth1967
+type: article
+authors: [W. Barth, R. S. Martin, J. H. Wilkinson]
+title: Calculation of the eigenvalues of a symmetric tridiagonal matrix by the method of bisection
+journal: Numerische Mathematik
+volume: 9
+number: 5
+pages: 386-393
+year: 1967
+doi: 10.1007/BF02162154
+open: false
+note: The bisection method for the eigenvalues of a symmetric tridiagonal matrix, by counting the negative pivots, with an analysis of its rounding errors and a program in ALGOL. F5 Chapter 9 finds its levels this way.

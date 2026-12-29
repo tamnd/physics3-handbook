@@ -1,0 +1,4 @@
+# The labels of figs/F7/f7-02-exr-equant.py in Vietnamese.
+'Earth': 'Trái Đất'
+? 'A circle of radius 1 with its centre C at the origin of x and y axes. A point marked Earth at minus 0.1 and a point marked Q at plus 0.1 on the x axis. A vertical line rises from Q to a point P on the circle, and the right angle at Q is marked 90 degrees. Thin lines join P to C and to the Earth.'
+: 'Một đường tròn bán kính 1 có tâm C tại gốc của các trục x và y. Một điểm ghi Trái Đất tại âm 0,1 và một điểm ghi Q tại dương 0,1 trên trục x. Một đường thẳng đứng đi lên từ Q đến một điểm P trên đường tròn, và góc vuông tại Q ghi 90 độ. Các đường mảnh nối P với C và với Trái Đất.'

@@ -38,7 +38,7 @@ Mỗi khi rào dày thêm $\qty{0.1}{nm}$, độ tách nhỏ đi 4,7 lần. Con 
 
 Hai giếng chỉ biết đến nhau qua các đuôi. Trong rào, mỗi cái đuôi giảm theo $e^{-\kappa x}$, với $\kappa = \sqrt{2m(U_0 - E)}/\hbar$. Khi rào rộng $b$, đuôi của giếng trái đến được giếng phải với thừa số $e^{-\kappa b}$. Độ tách giảm theo thừa số ấy:
 $$ \Delta \propto e^{-\kappa b} . $$ {#eq:sst-splitting}
-Ở đây $U_0 - E$ bằng $\qty{9.04}{eV}$, nên $1/\kappa = \qty{0.065}{nm}$. Với $\qty{0.1}{nm}$, ta được $e^{-1.54} = 1/4{,}7$, đúng như trong bảng. Trên thang lôgarit, độ tách là một đường thẳng, @fig:sst-splitting.
+Ở đây $U_0 - E$ bằng $\qty{9.04}{eV}$, nên $1/\kappa = \qty{0.065}{nm}$. Với $\qty{0.1}{nm}$, ta được $e^{-1{,}54} = 1/4{,}7$, đúng như trong bảng. Trên thang lôgarit, độ tách là một đường thẳng, @fig:sst-splitting.
 
 ::: figure fig:sst-splitting {fig=q2-02-splitting width=0.8}
 Độ tách theo bề rộng của rào, trên thang lôgarit. Các chấm: cặp mức thấp nhất của @tbl:sst-splitting. Các ô vuông: cặp thứ hai, nằm cao hơn trong giếng. Đuôi của nó dài hơn, nên nó tách ra nhiều hơn, và đường thẳng của nó ít dốc hơn.

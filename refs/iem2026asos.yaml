@@ -1,0 +1,9 @@
+key: iem2026asos
+type: web
+title: "ASOS-AWOS-METAR data download: Phoenix Sky Harbor (PHX), 2025"
+publisher: Iowa Environmental Mesonet, Iowa State University
+year: 2026
+url: "https://mesonet.agron.iastate.edu/request/download.phtml"
+accessed: 2026-12-29
+open: true
+note: "The routine weather reports of the airport of Phoenix, made by the Automated Surface Observing System of the US National Weather Service and the FAA. B2 Chapter 4, Section 6, takes the hourly air temperature, through the data set data/B2/campd-arizona."
