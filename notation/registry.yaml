@@ -1048,6 +1048,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the number of parameters'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
@@ -2924,6 +2927,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the width of a Gaussian step of a chain'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the power of the distance in another law of attraction'
@@ -4889,6 +4895,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the number of walkers of an ensemble'
       # R1 Special Relativity, chapter 8
       - scope: R1/08-energy-and-momentum
         meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
@@ -4972,6 +4981,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the largest stretch of the stretch move'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the unit of length of the hydrogen atom'
@@ -6105,6 +6117,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'a draw from $N(0, 1)$, or the factor of the stretch move'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the complex number $\langle f\vert g\rangle$ in the proof of the uncertainty relation'
@@ -6939,6 +6954,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the probability that a proposal is accepted'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the constant of a bell'
@@ -8049,6 +8067,9 @@ symbols:
     meaning: the density of modes, per unit volume and unit frequency
     volume: Q1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the density of the factor of the stretch move'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the model, with the parameters $\theta$'
@@ -10437,6 +10458,9 @@ symbols:
     meaning: 'the angle of the ray in the core, from the axis'
     volume: E3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'a point proposed by the chain'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the angle of a beam that leaves a telescope'
@@ -10763,6 +10787,9 @@ symbols:
     meaning: 'the amplitude that a screen lets through at the height $x$'
     volume: F4
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the acceptance rate on a Gaussian target'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the acceleration, $-V''(q)$'
@@ -13238,6 +13265,22 @@ symbols:
     volume: F6
   - latex: '\sigma_{\Delta \mid q_0}'
     meaning: 'the standard deviation of $\Delta$ on a slice at fixed $q_0$'
+    volume: F6
+  # F6 Data Analysis for Physicists, chapter 5
+  - latex: '\theta_t'
+    meaning: 'the point of a chain after $t$ steps'
+    volume: F6
+  - latex: 'q(\theta'' \mid \theta)'
+    meaning: 'the density of a proposal from $\theta$'
+    volume: F6
+  - latex: 'P_{ij}'
+    meaning: 'the probability of a step of a chain from state $i$ to state $j$'
+    volume: F6
+  - latex: '\pi_i'
+    meaning: 'the target probability of state $i$'
+    volume: F6
+  - latex: 'x_k'
+    meaning: 'a walker of an ensemble'
     volume: F6
   # E2 Electronics, chapter 4
   - latex: 'I_\mathrm{B}'

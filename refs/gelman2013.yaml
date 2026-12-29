@@ -1,0 +1,12 @@
+key: gelman2013
+type: book
+authors: [Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, Donald B. Rubin]
+title: "Bayesian Data Analysis"
+edition: 3rd
+publisher: CRC Press
+address: Boca Raton
+year: 2013
+isbn: 978-1-4398-4095-5
+url: https://sites.stat.columbia.edu/gelman/book/
+open: true
+note: The standard text of applied Bayesian statistics. Its chapters on Markov chain simulation treat the Metropolis algorithm, its tuning, the burn-in and the tests of convergence. The authors give a free PDF for non-commercial use.
