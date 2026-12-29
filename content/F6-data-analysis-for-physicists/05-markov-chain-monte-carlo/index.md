@@ -14,7 +14,7 @@ The program behind those dots never builds a grid. It walks through the space of
 
 F5 Chapter 13 uses the same algorithm in statistical mechanics, to sample the states of a spin model with the weights of Boltzmann. That is where Metropolis and his colleagues invented it, in 1953 [@metropolis1953]. Here the weights are a posterior, and the states are the values of the parameters. The physics differs, but the algorithm is the same.
 
-@sec:mcm-metropolis-hastings builds the Metropolis algorithm and tests it on the posterior of a Poisson mean, whose formula is known. It shows why the algorithm works on a space of three states. It then adds the factor of Hastings for steps that are not symmetric, and runs the chain on the supernovae of Chapter 4. @sec:mcm-tuning chooses the length of the step and derives the acceptance rate on a Gaussian target. It also finds how long the chain takes to forget its start. @sec:mcm-ensemble lets the jerk $j_0$ go free, which turns the posterior into a long, thin valley. There the stretch move of Goodman and Weare walks with 32 walkers at once and needs no step size. The code is the Go package `examples/F6/mcmc`, and the simulation `mcmc` writes the chains of the figures. The tests check each sampler on targets whose answers are known, then against the grid of Chapter 4.
+@sec:mcm-metropolis-hastings builds the Metropolis algorithm and tests it on the posterior of a Poisson mean, whose formula is known. It shows why the algorithm works on a space of three states. It then adds the factor of Hastings for steps that are not symmetric, and runs the chain on the supernovae of Chapter 4. @sec:mcm-tuning chooses the length of the step and derives the acceptance rate on a Gaussian target. It also finds how long the chain takes to forget its start. @sec:mcm-ensemble lets the jerk $j_0$ go free, which turns the posterior into a long, thin valley. There the stretch move of Goodman and Weare walks with 32 walkers at once and needs no step size. @sec:mcm-hamiltonian gives each parameter a momentum and moves the chain along the trajectories of the leapfrog of F5 Chapter 7. @sec:mcm-convergence runs chains on a posterior with false peaks and asks when a chain has converged. The statistic $\hat R$ of Gelman and Rubin compares several chains, and the section shows what it can see and what it cannot. The lab of @sec:mcm-supernova-lab fits the density of matter, $H_0$ and the absolute magnitude to DES-SN5YR with its systematic errors. The code is the Go package `examples/F6/mcmc`, and the simulation `mcmc` writes the chains of the figures. The tests check each sampler on targets whose answers are known, then against the grid of Chapter 4.
 
 ## Goals
 
@@ -26,19 +26,23 @@ After this chapter you can:
 - add the factor of Hastings for a proposal that is not symmetric, and say what goes wrong without it;
 - choose the step of a chain from its acceptance rate and its jumps, and recognise a timid chain and a bold one;
 - find the burn-in of a chain from its trace and from the log of the posterior;
-- run an ensemble of walkers with the stretch move, and say when it beats the Metropolis algorithm.
+- run an ensemble of walkers with the stretch move, and say when it beats the Metropolis algorithm;
+- run Hamiltonian Monte Carlo with the leapfrog, and choose its step from the limit of stability;
+- compute $\hat R$ from several chains, and say what it cannot detect;
+- fit a model with a full covariance matrix by MCMC, and report the posterior with a test of convergence.
 
 ## Are you ready?
 
-This chapter uses the posterior on a grid and the supernovae of Chapter 4 (@sec:bay-grid). It also uses the slice and the marginal of a correlated posterior (@sec:bay-marginal) and the change of variable of a density (@sec:prb-transform). Try the questions.
+This chapter uses the posterior on a grid and the supernovae of Chapter 4 (@sec:bay-grid). It also uses the slice and the marginal of a correlated posterior (@sec:bay-marginal) and the change of variable of a density (@sec:prb-transform). Its later sections use the leapfrog of F5 Chapter 7 (@sec:ham-leapfrog) and the false minima of Chapter 3 (@sec:nlf-traps). Try the questions.
 
 ::: check chk:mcm-ready
 1. With a flat prior, 12 counts give the posterior $\mu^{12} e^{-\mu}/12!$. What are its mean and its standard deviation? (@sec:bay-theorem)
 2. A grid of 100 cells per axis takes one microsecond per cell. How long does it take for 6 parameters? (@sec:bay-grid)
 3. A Gaussian posterior of two parameters has the standard deviations 1 and the correlation 0.9. What is the standard deviation of one of them on a slice at a fixed value of the other? (@sec:bay-marginal)
 4. A variable $u$ is uniform on $[1, 2]$. What is the density of $z = u^2$? (@sec:prb-transform)
+5. The leapfrog with the step $h$ follows an oscillator of angular frequency $\omega$. For which $h$ is it stable? (@sec:ham-energy)
 :::
 
 ## Predict
 
-Before you read on, write down your answers. (1) A chain accepts 93 percent of its proposed steps, and another accepts 21 percent. Which of the two explores the posterior faster? (2) A chain starts far from the posterior. Is its first point a sample of the posterior? (3) A posterior is a long, thin valley along a diagonal. Should the steps be as long as the valley, as wide as it, or somewhere between? @sec:mcm-tuning and @sec:mcm-ensemble give the answers, and @exr:mcm-predict-check asks you to check yours.
+Before you read on, write down your answers. (1) A chain accepts 93 percent of its proposed steps, and another accepts 21 percent. Which of the two explores the posterior faster? (2) A chain starts far from the posterior. Is its first point a sample of the posterior? (3) A posterior is a long, thin valley along a diagonal. Should the steps be as long as the valley, as wide as it, or somewhere between? (4) Four chains from the same start agree to three decimals. Have they found the posterior? @sec:mcm-tuning, @sec:mcm-ensemble and @sec:mcm-convergence give the answers, and @exr:mcm-predict-check asks you to check yours.

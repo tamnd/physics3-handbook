@@ -17,7 +17,7 @@ Cách bố trí, không theo tỉ lệ. (a) Một cuộn dây 300 vòng nằm �
 
 *Các bước.*
 
-1. Tìm cực bắc của nam châm: nó đẩy ra xa đầu kim la bàn chỉ về phía bắc. Dán nam châm vào một đầu que gỗ với cực bắc quay ra ngoài, và chờ keo khô.
+1. Tìm cực bắc của nam châm: nó đẩy đầu kim la bàn chỉ về phía bắc ra xa. Dán nam châm vào một đầu que gỗ với cực bắc quay ra ngoài, và chờ keo khô.
 2. Đánh dấu một đầu ống làm đầu trước bằng một mẩu băng dính. Quấn hai vòng băng dính quanh khoảng giữa ống, cách nhau \qty{5}{mm}. Giữa hai vòng ấy, quấn 300 vòng dây, khoảng mười lớp, luôn ngược chiều kim đồng hồ khi nhìn từ đầu trước. Gọi đầu dây lúc bắt đầu quấn là S, và đầu kia là E. Để thừa \qty{50}{cm} ở mỗi đầu, xoắn hai đầu thừa vào nhau, và chà sạch lớp men ở xentimét cuối cùng của chúng.
 3. Lắp mạch của @fig:emr-lab-setup(b). Nối hai điện trở \qty{10}{k\ohm} nối tiếp từ chân 5V tới GND, và nối tụ điện từ điểm giữa của chúng tới GND. Nối E vào điểm giữa ấy, và nối S vào A0 qua điện trở \qty{1}{k\ohm}.
 4. Lập trình cho bo mạch. Mỗi lần một kí tự được gửi từ cửa sổ serial monitor, bo đọc A0 mỗi mili giây trong \qty{3}{s}, và gửi mỗi số đọc thành một dòng ở tốc độ 115200 baud. Một số đọc là một số nguyên từ 0 tới 1023, và một bậc bằng $\qty{5.00}{V}/1023 = \qty{4.9}{mV}$. Khi không có nam châm ở gần, các số đọc nằm gần 512, lệch vài bậc nếu hai điện trở không bằng nhau. Phần phân tích tìm mức nghỉ này cho từng lần đo, nên độ lệch ấy không gây hại gì.
