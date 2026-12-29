@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Các mẫu có tương quan
 
 ::: exercise exr:mce-predict-check {level=1 kind=context}
-Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Với chuỗi có $\rho(k) = 0.9^k$, sai số của trung bình lớn hơn $\sigma/\sqrt{N}$ bao nhiêu lần? (b) Xem ô (a) của @fig:mce-plateau. Sai số từ các khối thay đổi thế nào khi $b$ tăng, và nó dừng ở đâu? (c) Một mẫu bootstrap cỡ 15 chứa trung bình bao nhiêu chu kì phân biệt, và ba mẫu của @fig:mce-resample chứa bao nhiêu?
+Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Với chuỗi có $\rho(k) = 0.9^k$, sai số của trung bình gấp bao nhiêu lần $\sigma/\sqrt{N}$? (b) Xem ô (a) của @fig:mce-plateau. Sai số từ các khối thay đổi thế nào khi $b$ tăng, và nó dừng ở đâu? (c) Một mẫu bootstrap cỡ 15 chứa trung bình bao nhiêu chu kì phân biệt, và ba mẫu của @fig:mce-resample chứa bao nhiêu?
 :::
 
 ::: exercise exr:mce-ch5-chain {level=1 kind=computation}
@@ -21,7 +21,7 @@ Chuỗi của @sec:mcm-metropolis-hastings, với các bước có độ rộng 
 :::
 
 ::: exercise exr:mce-negative {level=2 kind=derivation}
-Một chuỗi AR(1) có $\phi = -0.5$, nên mỗi điểm có xu hướng nằm ở phía bên kia trung bình so với điểm trước nó. (a) Hãy tính $\tau_\mathrm{int}$ từ @eq:mce-tau-ar1. (b) Sai số của trung bình nhỏ hơn $\sigma/\sqrt{N}$ bao nhiêu lần? Cỡ mẫu hiệu dụng của một chuỗi $N$ bước là bao nhiêu? (c) Một chuỗi Metropolis có thể hành xử như thế không? Hãy nghĩ tới một chuỗi có đề xuất là điểm đối xứng với điểm hiện tại qua trung bình.
+Một chuỗi AR(1) có $\phi = -0.5$, nên mỗi điểm có xu hướng nằm ở phía bên kia trung bình so với điểm trước nó. (a) Hãy tính $\tau_\mathrm{int}$ từ @eq:mce-tau-ar1. (b) Sai số của trung bình bằng bao nhiêu lần $\sigma/\sqrt{N}$? Cỡ mẫu hiệu dụng của một chuỗi $N$ bước là bao nhiêu? (c) Một chuỗi Metropolis có thể hành xử như thế không? Hãy nghĩ tới một chuỗi có đề xuất là điểm đối xứng với điểm hiện tại qua trung bình.
 :::
 
 ::: exercise exr:mce-window-tail {level=2 kind=computation}

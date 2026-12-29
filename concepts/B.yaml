@@ -481,6 +481,28 @@
     vi: chu trình Brayton
   home: B2/04-heat-engines-and-power-plants/03-pwp-brayton
   prerequisites: [adiabatic-process, ideal-gas, pressure-ratio]
+- id: combined-cycle
+  term:
+    en: combined cycle
+    vi: chu trình hỗn hợp
+  forms:
+    en: [combined cycles]
+  home: B2/04-heat-engines-and-power-plants/04-pwp-combined
+  prerequisites: [brayton-cycle, rankine-cycle, thermal-efficiency]
+- id: heat-rate
+  term:
+    en: heat rate
+    vi: suất tiêu hao nhiệt
+  forms:
+    en: [heat rates]
+  home: B2/04-heat-engines-and-power-plants/05-pwp-cooling
+  prerequisites: [thermal-efficiency, kilowatt-hour]
+- id: combined-heat-and-power
+  term:
+    en: combined heat and power
+    vi: đồng phát nhiệt điện
+  home: B2/04-heat-engines-and-power-plants/05-pwp-cooling
+  prerequisites: [heat-engine, thermal-efficiency]
 - id: betz-limit
   term:
     en: Betz limit

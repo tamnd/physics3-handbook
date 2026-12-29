@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/exercises.md
-source_hash: "8b7d2283"
+source_hash: "70c96442"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,4 +85,54 @@ Công có ích của mỗi kilôgam trong chu trình Brayton lí tưởng, tính
 
 ::: exercise exr:pwp-exhaust-boiler (Lò hơi đặt trên đường khí thải) {level=2 kind=estimation}
 Tuabin OGT5-4000F thải ra $\qty{724}{kg/s}$ khí ở $\qty{599}{°C}$ và đốt nhiên liệu với công suất $\qty{802}{MW}$ để phát ra $\qty{329}{MW}$ [@omterra2026ogt5]. Coi khí thải là nitơ, với $M = \qty{28.0}{g/mol}$. Các bảng JANAF cho entanpi của nó tính từ $\qty{298.15}{K}$ là $\qty{17.34}{kJ/mol}$ ở $\qty{872}{K}$ và $\qty{2.19}{kJ/mol}$ ở $\qty{373}{K}$ [@chase1998]. (a) Tìm nhiệt mà một lò hơi lấy từ khí thải nếu nó làm nguội khí xuống $\qty{100}{°C}$. (b) Một chu trình hơi biến một phần ba nhiệt ấy thành công, một giá trị mô hình. Tìm công đó, và hiệu suất của tuabin khí cùng chu trình hơi.
+:::
+
+## Chu trình hỗn hợp
+
+::: exercise exr:pwp-older-pair (Một chu trình hỗn hợp cũ hơn) {level=1 kind=computation}
+Một nhà máy chu trình hỗn hợp cũ hơn có tuabin khí 39 phần trăm và chu trình hơi nước 36 phần trăm. Lò hơi của nó nhận 86 phần trăm nhiệt của khí thải. (a) Tìm hiệu suất của cặp máy. (b) Cặp máy tiết kiệm được bao nhiêu phần nhiên liệu cho mỗi đơn vị điện, so với tuabin khí chạy riêng?
+:::
+
+::: exercise exr:pwp-hl-pair (Một tuabin khí nóng hơn) {level=2 kind=estimation}
+Nhà chế tạo cho riêng tuabin OGT5-9000HL là $\qty{593}{MW}$ với hiệu suất trên 43 phần trăm, và một nhà máy với một tuabin như thế và một tuabin hơi là $\qty{880}{MW}$ với hiệu suất trên 64 phần trăm [@omterra2026hl]. Lấy 43 phần trăm cho tuabin khí. (a) Tìm nhiệt của nhiên liệu và nhiệt của khí thải. (b) Tìm công của tuabin hơi và hiệu suất của cặp máy. (c) Tìm tích $r\,\eta_2$ và so sánh nó với tích của @ex:pwp-combined. Nếu lò hơi nhận 88 phần trăm nhiệt của khí thải, một giá trị mô hình, hãy tìm $\eta_2$. (d) Giải thích phần lợi bằng khí thải ở $\qty{670}{°C}$.
+:::
+
+::: exercise exr:pwp-boiler-pressure (Chọn áp suất nào cho lò hơi?) {level=2 kind=computation}
+Dùng @tbl:pwp-pressures. Tuabin khí cho $\qty{329}{MW}$ từ nhiên liệu $\qty{802}{MW}$, và khí thải của nó mang $\qty{473}{MW}$ không biến thành công. (a) Tìm hiệu suất của cặp máy với lò hơi ở $\qty{2}{MPa}$ và ở $\qty{10}{MPa}$. (b) Tìm phần $r$ của nhiệt khí thải mà mỗi lò hơi nhận vào. (c) Lò hơi ở $\qty{2}{MPa}$ nhận nhiều nhiệt hơn. Giải thích vì sao tuabin hơi của nó cho ít công hơn.
+:::
+
+::: exercise exr:pwp-brayton-means (Hai nhiệt độ trung bình của một tuabin khí) {level=3 kind=derivation}
+Một chu trình Brayton lí tưởng nhận nhiệt từ trạng thái 2 tới trạng thái 3 và nhả nhiệt từ trạng thái 4 tới trạng thái 1, cả hai ở áp suất không đổi, với $c_p$ không đổi. (a) Chứng minh rằng nhiệt độ trung bình của nhiệt nhận vào là $\bar T_\mathrm{h} = (T_3 - T_2)/\ln(T_3/T_2)$, và tìm nhiệt độ trung bình $\bar T_\mathrm{c}$ của nhiệt nhả ra. (b) Dùng $T_3/T_2 = T_4/T_1$ để chứng minh rằng $1 - \bar T_\mathrm{c}/\bar T_\mathrm{h}$ là hiệu suất của @eq:pwp-brayton. (c) Tìm $\bar T_\mathrm{h}$, $\bar T_\mathrm{c}$ và hiệu suất với không khí ở $\qty{288.15}{K}$, $r_p = 20$ và khí ở $\qty{1644}{K}$. (d) Một chu trình hơi nước đặt trên đường khí thải cho phép cặp máy nhả nhiệt ở bình ngưng, ở $\qty{306}{K}$. Dùng $\bar T_\mathrm{c}$ để giải thích vì sao điều đó lợi nhiều đến thế.
+:::
+
+## Suất tiêu hao nhiệt và làm mát
+
+::: exercise exr:pwp-heat-rates (Các suất tiêu hao nhiệt) {level=1 kind=computation}
+(a) Tìm suất tiêu hao nhiệt của một nhà máy có hiệu suất 0,33, như đội nhà máy than của Việt Nam năm 2023, 0,50 và 0,6418, như Keadby 2. (b) Một nhà máy $\qty{600}{MW}$ chạy 6000 giờ một năm. Tìm nhiên liệu nó đốt trong một năm ở 0,33 và ở 0,50, và lượng nhiên liệu mà nhà máy tốt hơn tiết kiệm được.
+:::
+
+::: exercise exr:pwp-river-summer (Dòng sông mùa hè) {level=2 kind=estimation}
+Nhà máy than của @ex:pwp-cooling phát ra $\qty{1.0}{GW}$ và đưa $\qty{1.24}{GW}$ vào nước làm mát chảy qua một lần. Vào một mùa hè khô, dòng sông của nó chỉ mang $\qty{150}{m^3/s}$, và quy định cho phép dòng sông sau khi hòa trộn ấm lên nhiều nhất $\qty{1.5}{K}$, một giá trị mô hình. (a) Dòng sông ấm lên bao nhiêu khi nhà máy chạy hết công suất? (b) Tìm công suất lớn nhất mà quy định cho phép, nếu nhiệt tới bình ngưng giảm tỉ lệ với công suất. (c) Nêu hai cách để nhà máy giữ được công suất.
+:::
+
+::: exercise exr:pwp-tower-water (Nước của một tháp giải nhiệt) {level=2 kind=computation}
+Nhà máy chu trình hỗn hợp của @ex:pwp-combined đưa $\qty{243}{MW}$ tới bình ngưng và $\qty{485}{MW}$ lên lưới điện. Nó làm mát nước trong một tháp. Coi toàn bộ nhiệt đi ra bằng bay hơi, với $\qty{2430}{kJ/kg}$. (a) Tìm lượng nước mà tháp mất mỗi giây. (b) Tìm lượng mất cho mỗi kilôoát giờ, và so sánh với nhà máy than của Mục 5.
+:::
+
+::: exercise exr:pwp-chp-town (Nhiệt cho một thị trấn) {level=2 kind=estimation}
+Một nhà máy hơi nước nhận $\qty{500}{MW}$ nhiệt trong hơi và cho tuabin dừng ở $\qty{0.1}{MPa}$, nên nó biến 0,330 nhiệt ấy thành công và nhả 0,670 dưới dạng nhiệt ở $\qty{100}{°C}$. Lò hơi của nó có hiệu suất 0,88. (a) Tìm lượng điện, nhiệt cho thị trấn và nhiên liệu. (b) Cùng lượng điện ấy có thể đến từ chu trình ngưng hơi 0,402 với cùng lò hơi, và nhiệt từ một lò đốt 0,90 trong thị trấn, các giá trị mô hình. Tìm nhiên liệu của cả hai cộng lại, và phần mà nhà máy đồng phát nhiệt điện tiết kiệm được. (c) Bây giờ cho một chu trình hỗn hợp 0,60 làm ra lượng điện ấy, cùng lượng điện cho một bơm nhiệt có COP bằng 3 làm ra nhiệt. Tìm nhiên liệu, và so sánh.
+:::
+
+## Nhà máy theo từng giờ
+
+::: exercise exr:pwp-two-units (Hai tổ máy hay một?) {level=2 kind=data}
+Hai tổ máy than giống Springerville 1, mỗi tổ đốt $H = \qty{212}{GJ} + \qty{8.90}{GJ/(MW h)} \times P$ trong mỗi giờ (@tbl:pwp-lab-fits). Cùng nhau chúng phải cho $\qty{350}{MW}$. (a) Tìm hiệu suất nếu cả hai chạy ở $\qty{175}{MW}$. (b) Tìm nó nếu một tổ chạy ở $\qty{350}{MW}$ còn tổ kia đứng yên. (c) Tìm lượng nhiên liệu tiết kiệm được trong một ngày nhờ cách (b). (d) Chứng minh rằng với một đường nhiên liệu thẳng, cách hai tổ máy đang chạy chia nhau một mức tải không làm thay đổi nhiên liệu của chúng.
+:::
+
+::: exercise exr:pwp-hot-air (Một buổi chiều nóng) {level=2 kind=data}
+Dùng các đường khớp của bài thực hành cho West Phoenix CC5B, $P = \qty{259.2}{MW} - \qty{0.200}{MW/K} \times T$ và $\eta = 0{,}4672 - \qty{1.6e-4}{K^{-1}} \times T$. (a) Tìm công suất và hiệu suất mà các đường khớp cho ở $\qty{5}{°C}$ và ở $\qty{46}{°C}$. (b) Một tuabin khí hút vào một thể tích không khí cố định. Khối lượng không khí giảm đi bao nhiêu phần từ $\qty{5}{°C}$ đến $\qty{46}{°C}$? (c) Công suất giảm ít hơn nhiều so với khối lượng không khí. Nêu hai lí do.
+:::
+
+::: exercise exr:pwp-lab-heat-rate (Suất tiêu hao nhiệt của hai tổ máy) {level=1 kind=data}
+(a) Tìm suất tiêu hao nhiệt tính bằng kJ/(kW h) của hai tổ máy trong @tbl:pwp-lab-fits ở tải đầy đủ. (b) Tìm nó theo BTU cho mỗi kilôoát giờ, với 3412 BTU trong một kilôoát giờ. (c) Tìm suất tiêu hao nhiệt của chu trình hỗn hợp theo nhiệt trị thấp, ở 0,52.
 :::

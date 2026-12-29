@@ -127,7 +127,7 @@ func ErrMean(x []float64, tau float64) float64 {
 
 Chuỗi có trung bình $-0.0030$ và độ lệch chuẩn 0,9976. Sai số tính từ $\hat\tau$ là 0,0042, so với giá trị chính xác $\sqrt{19/2^{20}} = 0.00426$. Trung bình nằm cách giá trị thật 0 một khoảng 0,7 sai số. Công thức $\sigma/\sqrt{N}$ sẽ cho 0,00097 và đặt trung bình thật cách xa ba lần sai số của nó.
 
-Sai số từ $\hat\tau$ có đứng vững hết chuỗi này đến chuỗi khác không? Phép kiểm thử `TestToys` chạy 400 chuỗi AR(1) gồm 16 384 bước với $\phi = 0.9$. Độ tản của 400 trung bình của chúng là 0,0340, tức sai số thật của một trung bình, và giá trị chính xác từ @eq:mce-var-mean cũng là 0,0340. Sai số từ $\hat\tau$, lấy trung bình trên các chuỗi, là 0,0339. Sai số ngây thơ $\sigma/\sqrt{N}$ là 0,0078, nhỏ hơn 4,4 lần.
+Sai số từ $\hat\tau$ có đứng vững hết chuỗi này đến chuỗi khác không? Phép kiểm thử `TestToys` chạy 400 chuỗi AR(1) gồm 16 384 bước với $\phi = 0.9$. Độ tản mát của 400 trung bình của chúng là 0,0340, tức sai số thật của một trung bình, và giá trị chính xác từ @eq:mce-var-mean cũng là 0,0340. Sai số từ $\hat\tau$, lấy trung bình trên các chuỗi, là 0,0339. Sai số ngây thơ $\sigma/\sqrt{N}$ là 0,0078, chỉ bằng 1/4,4 giá trị đó.
 
 ## Hai chuỗi ở phần mở đầu
 

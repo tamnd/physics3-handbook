@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:mce-bootstrap
 1. $(14/15)^{15} = 0.355$.
 2. Trung vị của một số lẻ giá trị là giá trị nằm giữa. Mỗi giá trị của một mẫu bootstrap là một trong các số đo.
-3. Nhỏ hơn $\sqrt{2\tau_\mathrm{int}} = 10$ lần.
+3. Gấp $\sqrt{2\tau_\mathrm{int}} = 10$ lần.
 :::
 
 ## Các mẫu có tương quan
@@ -156,7 +156,7 @@ Mỗi lần rút bootstrap không vượt quá $v$ với xác suất $n_v/15$, t
 :::
 
 ::: answer exr:mce-block-bootstrap
-(a) Nó bằng $\sqrt{(N - 1)/N}\, s/\sqrt{N}$. (b) 0,0036 so với 0,079, nhỏ hơn 22 lần. (c) Các trung bình khối thế chỗ các số đo.
+(a) Nó bằng $\sqrt{(N - 1)/N}\, s/\sqrt{N}$. (b) 0,0036 so với 0,079, chỉ bằng 1/22. (c) Các trung bình khối thế chỗ các số đo.
 :::
 
 ::: solution exr:mce-block-bootstrap
