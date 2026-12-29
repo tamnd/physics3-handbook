@@ -5,6 +5,6 @@ reviewed_by: ""
 title: Đa cực
 budget: 32
 concepts: [electric-quadrupole-moment]
-figures: [e4-02-opening, e4-02-predict, e4-02-far, e4-02-terms, e4-02-origin, e4-02-dipole, e4-02-torque, e4-02-layer, e4-02-water, e4-02-quads, e4-02-nuclei, e4-02-harmonics, e4-02-exr-layer, e4-02-exr-ion, e4-02-exr-spheroid]
+figures: [e4-02-opening, e4-02-predict, e4-02-far, e4-02-terms, e4-02-origin, e4-02-dipole, e4-02-torque, e4-02-layer, e4-02-water, e4-02-quads, e4-02-nuclei, e4-02-harmonics, e4-02-loop, e4-02-contact, e4-02-hydrogen, e4-02-pairs, e4-02-tide, e4-02-precession, e4-02-lab, e4-02-exr-layer, e4-02-exr-ion, e4-02-exr-spheroid, e4-02-exr-cube]
 sims: []
-sources: [jackson1999, griffiths2017, purcell2013, clough1973, hoy1979, jorgensen1983, buckingham1963, chetty2011, stone2021, krane1988, schuler1935, schuler1935b, debye1912b]
+sources: [jackson1999, griffiths2017, purcell2013, clough1973, hoy1979, jorgensen1983, buckingham1963, chetty2011, stone2021, krane1988, schuler1935, schuler1935b, debye1912b, gould1994, ewen1951, petit2010, capitaine2003, taylor1997, staacks2018, liu1999, vandehulst1945, muller1951]

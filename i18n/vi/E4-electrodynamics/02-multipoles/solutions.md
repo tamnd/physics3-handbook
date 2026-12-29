@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-electrodynamics/02-multipoles/solutions.md
-source_hash: "00000000"
+source_hash: "8c3bf85e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,18 @@ reviewed_by: ""
 1. $2\ell + 1 = 9$. Một tenxơ đối xứng hạng 4 trong ba chiều có 15 thành phần. Các vết của nó tạo thành một tenxơ đối xứng hạng 2, gồm sáu số, và $15 - 6 = 9$.
 2. $Q_{xz}$ và $Q_{yz}$, một trong hai hoặc cả hai. Các thành phần trên đường chéo và $Q_{xy}$ bằng không.
 3. Hình lập phương giữ nguyên qua phép nghịch đảo $\mathbf{r} \to -\mathbf{r}$, nên mọi $\ell$ lẻ đều mất. Số hạng $\ell = 2$ cũng mất, vì phép quay $90°$ quanh mỗi trục giữ nguyên hình lập phương, nên các đạo hàm bậc hai của $V$ đều bằng nhau, mà tổng của chúng bằng không. Số hạng đầu tiên sau hằng số là $\ell = 4$.
+:::
+
+::: answer chk:mpl-magnetic
+1. $m = IL^2 = \qty{1.2e-3}{A.m^2}$. Trên trục $B = 2\mu_0m/4\pi r^3 = \qty{1.92}{nT}$, còn trên mặt phẳng xích đạo bằng một nửa giá trị đó, \qty{0.96}{nT}, hướng ngược $\mathbf{m}$. Ở \qty{50}{cm}, vòng dây \qty{2}{cm} là nhỏ, và hình dạng của nó không quan trọng.
+2. Trên bàn, điện thoại nằm trên mặt phẳng xích đạo của đĩa. Trên trục, ở cùng khoảng cách, trường lưỡng cực lớn gấp đôi, \qty{48.8}{\micro T}, và hướng theo $\mathbf{m}$ thay vì ngược chiều với nó.
+3. Các đường sức của $\mathbf{E}$ bắt đầu ở điện tích dương và kết thúc ở điện tích âm, nên giữa hai điện tích, bên trong quả cầu, trường hướng từ $+q$ tới $-q$, ngược chiều $\mathbf{p}$. Các đường sức của $\mathbf{B}$ không có đầu mút. Chúng khép kín qua vòng dây, nên bên trong vòng dây trường hướng theo $\mathbf{m}$, còn từ thông quay về ở bên ngoài vòng dây trải mỏng ra trên một vùng rộng.
+:::
+
+::: answer chk:mpl-interaction
+1. Trong mặt phẳng của một đĩa nằm phẳng, trường của đĩa có phương thẳng đứng, \qty{3.05}{\micro T} hướng xuống, mà kim la bàn chỉ quay trong mặt phẳng nằm ngang. Kim không quay. Khi dựng đĩa đứng trên cạnh, cực bắc quay về phía đông, la bàn nằm trên trục, nơi trường bằng $2\mu_0m/4\pi r^3 = \qty{6.1}{\micro T}$ hướng về phía đông. Kim lệch về phía đông một góc $\arctan(6{,}1/40) = 8{,}7°$.
+2. $U = -2p^2/4\pi\varepsilon_0r^3 = \qty{-2.56e-20}{J}$, khoảng 6 lần $k_\mathrm{B}T = \qty{4.14e-21}{J}$. Vậy hai phân tử cạnh nhau xếp hàng được bất chấp chuyển động nhiệt. Ở \qty{0.3}{nm}, các phân tử không nhỏ so với khoảng cách giữa chúng, và lưỡng cực điểm chỉ là một chỉ dẫn thô.
+3. Chậm hơn, chỉ bằng một nửa. Mômen lực do chỗ phình quyết định và giữ nguyên, nhưng mômen động lượng $C\omega$ tăng gấp đôi, nên cùng mômen lực ấy làm nó quay với tốc độ bằng một nửa. Một Trái Đất thật quay nhanh hơn thì cũng có chỗ phình lớn hơn.
 :::
 
 ## Khai triển theo 1/r
@@ -215,4 +227,102 @@ $$ \Phi = \frac{m}{4\pi}\left(\frac{z}{\lvert\mathbf{r} - \tfrac{s}{2}\hat{\math
 (c) $xz/r^2 = \sin\theta\cos\theta\cos\varphi$ là một tổ hợp của $Y_2^1$ và $Y_2^{-1}$, không có gì khác, nên các mômen duy nhất là $q_{2,\pm 1}$. Ở dạng Descartes, thành phần duy nhất khác không của tenxơ là $Q_{xz}$, đúng như @tbl:mpl-dictionary ghép cặp.
 
 (d) $3\mu_0ms/(4\pi z^4) = 3 \times 10^{-7} \times 0{,}244 \times 0{,}01/10^{-4}\ \unit{T} = \qty{7.3}{\micro T}$ ở \qty{10}{cm} phía trên. Một đĩa trên trục của nó cho $2\mu_0m/(4\pi z^3) = \qty{48.8}{\micro T}$, gấp $2r/3s = 6{,}7$ lần. Trên trục $x$ ở \qty{10}{cm}, (b) cho cùng giá trị \qty{7.3}{\micro T}, còn tổng chính xác của hai trường lưỡng cực cho \qty{7.4}{\micro T} như ở phần mở đầu.
+:::
+
+## Mômen từ
+
+::: answer exr:mpl-earth-current
+(a) \qty{2.0e9}{A}. (b) \qty{4.5e16}{m^3}, một quả cầu bán kính \qty{221}{km}. (c) Nó nóng hơn nhiều so với nhiệt độ Curie.
+:::
+
+::: solution exr:mpl-earth-current
+(a) Một vòng bán kính $b$ có $m = I\pi b^2$, nên $I = \qty{7.69e22}{A.m^2}/(\pi \times (\qty{3.48e6}{m})^2) = \qty{2.0e9}{A}$, hai tỉ ampe.
+
+(b) $V = m/M = \qty{7.69e22}{A.m^2}/\qty{1.7e6}{A/m} = \qty{4.5e16}{m^3}$. Một quả cầu có thể tích đó có bán kính $(3V/4\pi)^{1/3} = \qty{221}{km}$, nhỏ so với nhân Trái Đất bán kính \qty{3480}{km}.
+
+(c) Sắt mất độ từ hoá khi ở trên nhiệt độ Curie của nó, \qty{770}{°C}, còn nhân Trái Đất nóng tới vài nghìn độ. Chỉ vài chục kilômét ngoài cùng của Trái Đất là đủ nguội để giữ được độ từ hoá, và đá ở đó chứa ít sắt hơn nhiều. Từ trường đến từ các dòng điện trong sắt lỏng của nhân ngoài, được duy trì nhờ dòng chảy của nó.
+:::
+
+::: answer exr:mpl-cube-loop
+(c) $\mathbf{a} = L^2(1, -1, 1)$. (d) $m = \qty{6.93e-4}{A.m^2}$ dọc theo $(1, -1, 1)/\sqrt{3}$, và \qty{0.139}{nT} ở cách \qty{1}{m} dọc theo hướng ấy.
+:::
+
+::: solution exr:mpl-cube-loop
+(a) Dời gốc toạ độ một đoạn $\mathbf{b}$, nên $\mathbf{r}'$ trở thành $\mathbf{r}' - \mathbf{b}$. Diện tích vectơ thay đổi một lượng $-\tfrac{1}{2}\mathbf{b}\times\oint\mathrm{d}\mathbf{l}'$, mà $\oint\mathrm{d}\mathbf{l}' = 0$ với một vòng kín.
+
+(b) Với một vòng phẳng, đặt gốc toạ độ trong mặt phẳng của nó. Khi đó $\tfrac{1}{2}\mathbf{r}'\times\mathrm{d}\mathbf{l}'$ bằng diện tích của tam giác mảnh nối gốc toạ độ với phần tử dây, nhân với pháp tuyến, và các tam giác cộng lại thành diện tích bên trong vòng.
+
+(c) Với các cạnh thẳng, $\mathbf{a} = \tfrac{1}{2}\sum\mathbf{r}_k\times\mathbf{r}_{k+1}$ lấy theo các đỉnh. Khi đặt gốc toạ độ ở đỉnh đầu tiên, các số hạng là $(0, 0, L^2)$, $(L^2, -L^2, 0)$, $(0, -L^2, L^2)$ và $(L^2, 0, 0)$, còn hai số hạng bằng không. Một nửa tổng là $L^2(1, -1, 1)$. Ba mặt ở $(L, 0, L)$ là $x = L$, $y = 0$ và $z = L$. Vòng dây là biên của chúng, và với các pháp tuyến mà chiều dòng điện cho theo quy tắc bàn tay phải, diện tích vectơ của chúng là $L^2\hat{\mathbf{x}}$, $-L^2\hat{\mathbf{y}}$ và $L^2\hat{\mathbf{z}}$. Tổng của chúng cũng bằng giá trị ấy. Theo định lí Stokes, mọi mặt nhận vòng dây làm biên đều cho cùng một diện tích vectơ.
+
+(d) $m = I\sqrt{3}L^2 = \qty{6.93e-4}{A.m^2}$, dọc theo đường chéo $(1, -1, 1)/\sqrt{3}$. Trên đường ấy, ở cách \qty{1}{m}, $B = 2\mu_0m/4\pi r^3 = \qty{1.39e-10}{T}$.
+:::
+
+::: answer exr:mpl-muonium
+(a) \qty{4464.2}{MHz}. (b) Cao hơn $1{,}9 \times 10^{-4}$. (c) Muon là một hạt điểm, không có phân bố điện tích hay mômen nào.
+:::
+
+::: solution exr:mpl-muonium
+(a) Trong @eq:mpl-hyperfine, đặt $\mu_\mu$ vào chỗ của $\mu_\mathrm{p}$. Khi đó $\Delta E/h = \qty{4529.3}{MHz}$. Thừa số của mật độ là $(1 + 1/206{,}768)^{-3} = 0{,}98563$, cho \qty{4464.2}{MHz}. Muon nhẹ hơn proton, nên thừa số này quan trọng hơn so với ở hiđro.
+
+(b) $(4464{,}2 - 4463{,}3)/4463{,}3 = 1{,}9 \times 10^{-4}$.
+
+(c) Proton là một vật cỡ \qty{0.84}{fm}, có điện tích và mômen trải ra, và đám mây electron chồng lên nó. Một phần độ lệch với hiđro đến từ cấu trúc đó, mà số hạng tiếp xúc bỏ qua. Theo những gì mọi thí nghiệm cho biết, muon là một hạt điểm. Độ lệch của nó chỉ đến từ các hiệu ứng tương đối tính nhỏ và từ các bổ chính bức xạ của điện động lực học lượng tử, những thứ tính được. Các bổ chính này có bậc $\alpha^2 = 5 \times 10^{-5}$ và $\alpha(m_\mathrm{e}/m_\mu)$, đúng cỡ của độ lệch.
+:::
+
+## Mômen trong trường ngoài
+
+::: answer exr:mpl-two-turn
+(b) Nối đuôi nhau, $U = -2p^2/4\pi\varepsilon_0r^3$, là cực tiểu; cạnh nhau và ngược chiều, $U = -p^2/4\pi\varepsilon_0r^3$, là một điểm yên ngựa. (d) \qty{-11.9}{mJ} khi nối đuôi nhau, \qty{-5.95}{mJ} khi nằm cạnh nhau.
+:::
+
+::: solution exr:mpl-two-turn
+(a) Với $\hat{\mathbf{r}} = \hat{\mathbf{x}}$, ta có $\mathbf{p}_1\cdot\mathbf{p}_2 = p^2\cos(\theta_1 - \theta_2) = p^2(\cos\theta_1\cos\theta_2 + \sin\theta_1\sin\theta_2)$ và $(\mathbf{p}_1\cdot\hat{\mathbf{r}})(\mathbf{p}_2\cdot\hat{\mathbf{r}}) = p^2\cos\theta_1\cos\theta_2$. @eq:mpl-two-dipoles cho kết quả.
+
+(b) Các mômen lực là $-\partial U/\partial\theta_1$ và $-\partial U/\partial\theta_2$. Cả hai bằng không khi các lưỡng cực nằm dọc theo đường nối hoặc vuông góc với nó: $\theta_1, \theta_2 \in \{0, 90°, 180°, 270°\}$, cả hai cùng dọc hoặc cả hai cùng vuông góc. Dọc theo đường nối và cùng chiều, $U = -2$ theo đơn vị $p^2/4\pi\varepsilon_0r^3$, giá trị thấp nhất mà biểu thức có thể đạt. Với trường hợp vuông góc và ngược chiều, đặt $\theta_1 = 90° + \alpha$ và $\theta_2 = -90° + \beta$. Tới bậc hai, $U = -1 + \tfrac{1}{2}(\alpha^2 + \beta^2) + 2\alpha\beta$. Ma trận các đạo hàm bậc hai của nó có các giá trị riêng 3 và $-1$, nên quay hai lưỡng cực những góc bằng nhau theo hai chiều ngược nhau, $\alpha = -\beta$, làm $U$ giảm: một điểm yên ngựa. Phép quay đó đưa cả hai về cùng một hướng dọc theo đường nối. Dọc theo đường nối và ngược chiều, $U = +2$, và vuông góc và cùng chiều, $U = +1$, lần lượt là một cực đại và một điểm yên ngựa.
+
+(c) Cạnh nhau và ngược chiều là một điểm yên ngựa, nên cặp đĩa có thể giảm năng lượng bằng cách quay cả hai đĩa về phía đường nối, dựng lên trên cạnh, và kết thúc ở cách nối đuôi nhau. Một cặp nhẹ làm được điều đó. Một cặp nặng hơn phải nâng khối tâm của nó lên mới dựng đứng được trên cạnh, và mặt bàn cùng trọng lượng giữ nó nằm phẳng.
+
+(d) $\mu_0m^2/4\pi r^3 = 10^{-7} \times 0{,}244^2/10^{-6}\ \unit{J} = \qty{5.95e-3}{J}$. Khi nối đuôi nhau, gấp đôi giá trị đó.
+:::
+
+::: answer exr:mpl-tide-height
+(c) \qty{0.54}{m} do Mặt Trăng, \qty{0.25}{m} do Mặt Trời. (d) Các lục địa, độ sâu của đại dương, và cộng hưởng trong các vịnh.
+:::
+
+::: solution exr:mpl-tide-height
+(a) Thế của $M'$ tại điểm $\mathbf{r}$ gần tâm là $-GM'/\lvert\mathbf{d} - \mathbf{r}\rvert = -(GM'/d)\sum(r/d)^\ell P_\ell(\cos\theta)$. Số hạng $\ell = 0$ là một hằng số. Số hạng $\ell = 1$ là một trường đều, làm cả Trái Đất chuyển động như một khối. Số hạng $\ell = 2$ là thủy triều.
+
+(b) Trên mặt nước, $gh + \Phi_\mathrm{t}(R)$ không đổi, nên $h = (GM'R^2/gd^3)P_2(\cos\theta) + \text{const} = (M'/M)(R^4/d^3)P_2(\cos\theta) + \text{const}$. Hằng số giữ cho thể tích nước không đổi.
+
+(c) $P_2$ chạy từ 1 ở ngay dưới thiên thể tới $-\tfrac{1}{2}$ ở góc vuông, nên biên độ thủy triều là $\tfrac{3}{2}(M'/M)(R^4/d^3)$. Với Mặt Trăng, $1{,}5 \times 0{,}0123 \times (\qty{6.371e6}{m})^4/(\qty{3.844e8}{m})^3 = \qty{0.54}{m}$. Với Mặt Trời, $M'/M = 332\,946$ và biên độ là \qty{0.25}{m}.
+
+(d) Chỗ phình phải chạy vòng quanh Trái Đất trong một ngày, với tốc độ khoảng \qty{460}{m/s} ở xích đạo. Một sóng dài trong một đại dương sâu \qty{4}{km} chỉ truyền với tốc độ $\sqrt{gH} \approx \qty{200}{m/s}$, và các lục địa chắn đường. Thủy triều thật là một tập hợp các sóng quay vòng quanh những điểm không có thủy triều trong mỗi đại dương. Ở nơi một vịnh có chu kì riêng gần \qty{12.4}{h}, thủy triều trong vịnh được khuếch đại nhờ cộng hưởng, như ở vịnh Fundy. Phần rắn của Trái Đất cũng biến dạng theo thủy triều, làm thủy triều đo so với mặt đất thấp đi.
+:::
+
+::: answer exr:mpl-mars
+(a) 7,5 giây cung mỗi năm, một vòng mất khoảng 173 000 năm. (b) $GM'/d^3 = \qty{8.6e-16}{s^{-2}}$, bằng 0,077 lần $n^2$.
+:::
+
+::: solution exr:mpl-mars
+(a) $\omega = 2\pi/\qty{88643}{s} = \qty{7.088e-5}{rad/s}$, và $n = 2\pi/\qty{5.935e7}{s} = \qty{1.0586e-7}{rad/s}$. Khi đó
+$$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{1.152e-12}{rad/s} , $$
+tức \qty{3.64e-5}{rad}, hay 7,5 giây cung, mỗi năm. Một vòng đầy đủ mất $1\,296\,000/7{,}5 = 173\,000$ năm. Sao Hoả không có vệ tinh lớn, nên tuế sai của nó chậm hơn của Trái Đất, dù chỗ phình của nó lớn hơn.
+
+(b) $GM'/d^3 = \qty{7.09e5}{m^3/s^2}/(\qty{9.376e6}{m})^3 = \qty{8.6e-16}{s^{-2}}$, bằng 0,077 lần $n^2 = \qty{1.12e-14}{s^{-2}}$. Nhưng mômen lực tỉ lệ với $\sin\beta\cos\beta$, với $\beta$ là góc giữa trục và đường nối tới thiên thể. Phobos quay gần như trong mặt phẳng xích đạo, nơi $\beta$ luôn gần $90°$, nên nó kéo chỗ phình gần như đều từ mọi phía, và mômen lực gần bằng không.
+:::
+
+## Bài thực hành
+
+::: answer exr:mpl-lab-offset
+(b) $-2{,}73$ ở \qty{3}{cm} và $-2{,}94$ ở \qty{15}{cm}. (c) Đường thẳng cắt trục $r$ tại $r = -\delta$. (d) Như nhau, tính theo tỉ lệ: $-4r/(r + \delta)$.
+:::
+
+::: solution exr:mpl-lab-offset
+(a) $|B_z| = C/(r + \delta)^3$, nên $\ln|B_z| = \ln C - 3\ln(r + \delta)$ và $\mathrm{d}\ln|B_z|/\mathrm{d}\ln r = -3r/(r + \delta)$.
+
+(b) $-3 \times 3/3{,}3 = -2{,}73$ và $-3 \times 15/15{,}3 = -2{,}94$. Độ dốc sai một tỉ lệ $\delta/r$, lớn nhất ở các điểm gần, và một phép khớp qua các điểm ấy mang theo sai số đó.
+
+(c) $|B_z|^{-1/3} = C^{-1/3}(r + \delta)$, một đường thẳng theo $r$. Độ dốc của nó cho $C$, do đó cho $m$, và nó cắt trục $r$ tại $r = -\delta$. Đồ thị của $|B_z|^{-1/3}$ theo $r$ cho thấy ngay độ lệch, và một phép khớp với $\delta$ tự do loại bỏ được nó.
+
+(d) Với cặp đĩa, độ dốc cục bộ là $-4r/(r + \delta)$, sai cùng một tỉ lệ $\delta/r$: $-3{,}64$ ở \qty{3}{cm}. Khi đo từ trung điểm, độ lệch của cặp chính là độ lệch của dấu, nên cả hai độ dốc cần cùng một hiệu chỉnh.
 :::

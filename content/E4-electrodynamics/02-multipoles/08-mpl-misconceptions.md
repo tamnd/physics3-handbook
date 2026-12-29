@@ -21,7 +21,7 @@ Two equal dipoles pointing opposite ways have no total dipole moment, but they a
 :::
 
 ::: misconception mis:mpl-quad-two-dipoles (A quadrupole is two dipoles and nothing more)
-Two opposite dipoles are one way to make a quadrupole, but the quadrupole moment is a symmetric tensor with no trace, with five independent components (@eq:mpl-moments), and most quadrupoles are not built of dipoles. A nucleus that is a little longer than it is wide, or the bulge of the Earth at its equator, has a quadrupole moment from a smooth spread of charge or mass (@eq:mpl-nuclear-q, @eq:mpl-gravity). And two real dipoles are more than a quadrupole: the pair of the lab has a term of $1/r^6$ as well, which adds 9.3 % to its field at \qty{3}{cm} (@eq:mpl-lab-pair). A quadrupole is the second term of a series, not a part list.
+Two opposite dipoles are one way to make a quadrupole, but the quadrupole moment is a symmetric tensor with no trace, with five independent components (@eq:mpl-moments), and most quadrupoles are not built of dipoles. A nucleus that is a little longer than it is wide, or the bulge of the Earth at its equator, has a quadrupole moment from a smooth spread of charge or mass (@eq:mpl-nuclear-q, @eq:mpl-gravity). And two real dipoles are more than a quadrupole: the pair of the lab has a term of $1/r^6$ as well, which adds 9.3 % to its field at \qty{3}{cm} (@eq:mpl-lab-pair). A quadrupole is the term of order 2 in a series, not a list of parts.
 :::
 
 ::: misconception mis:mpl-down-to-source (The dipole formula holds down to the source)

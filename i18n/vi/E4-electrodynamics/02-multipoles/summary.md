@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E4-electrodynamics/02-multipoles/summary.md
-source_hash: "00000000"
+source_hash: "f20d43ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,3 +18,9 @@ reviewed_by: ""
 - Một hạt nhân ở trạng thái spin của nó có tứ cực $Q = Q_{zz}/e$, tính bằng barn. Đơtêron có \qty{0.286}{fm^2}, con số cho thấy lực hạt nhân phụ thuộc vào hướng của các spin. Lutexi-175 có \qty{+3.49}{b}, một hạt nhân dài hơn bề ngang của nó khoảng một phần ba. Một đơtêron cách điện tích $e$ một khoảng \qty{0.1}{nm} có các mức bị dịch khoảng \qty{50}{kHz}.
 - Nhờ định lí cộng, chuỗi được viết thành $V = \sum q_{\ell m}Y_\ell^m/((2\ell + 1)\varepsilon_0r^{\ell + 1})$, với các mômen cầu $q_{\ell m} = \sum q_nr_n^\ell Y_\ell^{m*}$. Mỗi bậc có $2\ell + 1$ số thực, và năm số của bậc 2 chính là năm số của $Q_{ij}$. Gần một điểm không có điện tích, cũng định lí ấy cho một chuỗi theo $r^\ell Y_\ell^m$, và không số hạng nào của chuỗi có cực tiểu.
 - Một tứ cực thẳng chỉ có $q_{20}$, một tứ cực vuông chỉ có $q_{2,\pm 2}$, và cặp nam châm ở phần mở đầu chỉ có $q_{2,\pm 1}$. Một hạt nhân có spin $I$ chỉ có mômen tới bậc $\ell = 2I$, nên proton không có tứ cực.
+- Một vòng dòng điện là một lớp lưỡng cực từ: thế từ của nó là $I\Omega/4\pi$, và ở xa, trường của nó là trường lưỡng cực với $\mathbf{m} = I\mathbf{a}$, trong đó $\mathbf{a} = \tfrac{1}{2}\oint\mathbf{r}'\times\mathrm{d}\mathbf{l}'$. Một nam châm đĩa cho số đọc \qty{195}{\micro T} ở \qty{5}{cm} có $m = \qty{0.244}{A.m^2}$ và $\mu_0M = \qty{1.30}{T}$.
+- Bên trong nguồn, hai loại lưỡng cực khác nhau. Trường trung bình trên một quả cầu chứa chúng là $-\mathbf{p}/3\varepsilon_0V$ với các điện tích và $+2\mu_0\mathbf{m}/3V$ với một vòng dòng điện. Các số hạng tiếp xúc này cho vạch siêu tinh tế của hiđro: \qty{1420.49}{MHz} theo công thức so với \qty{1420.41}{MHz} đo được, ứng với bước sóng \qty{21}{cm}. Hai cực từ sẽ cho khoảng cách giữa hai mức chỉ bằng một nửa, với các mức theo thứ tự ngược lại.
+- Hai lưỡng cực có $U = (\mathbf{p}_1\cdot\mathbf{p}_2 - 3(\mathbf{p}_1\cdot\hat{\mathbf{r}})(\mathbf{p}_2\cdot\hat{\mathbf{r}}))/4\pi\varepsilon_0r^3$, thấp nhất khi nối đuôi nhau, và lực giữa chúng giảm theo $1/r^4$. Hai nam châm đĩa nằm cạnh nhau hút nhau với lực \qty{0.11}{N} ở \qty{2}{cm}, gấp sáu lần trọng lượng của một đĩa.
+- Hấp dẫn không có lưỡng cực đối với khối tâm, nên chuỗi của nó đi từ đơn cực tới tứ cực. Trái Đất dẹt có $Q_{zz} = -2(C - A)$. Trường thủy triều là gradien của lực kéo của Mặt Trăng, $2GM'R/d^3 = \qty{1.10e-6}{m/s^2}$ ở mặt đất, và Mặt Trời góp thêm 0,46 lần giá trị đó.
+- Mặt Trời và Mặt Trăng kéo chỗ phình của Trái Đất, và Trái Đất đang tự quay đáp lại bằng cách quay trục của nó quanh pháp tuyến của quỹ đạo với tốc độ $\tfrac{3}{2}(GM'/d^3)H\cos\varepsilon/\omega$. Mặt Trời góp 15,9 và Mặt Trăng 34,5 giây cung mỗi năm, tổng cộng 50,4 so với 50,29 đo được, một vòng mất khoảng 25 800 năm.
+- Trong bài thực hành, từ 5 tới \qty{15}{cm}, một đĩa cho độ dốc $-2{,}998(24)$ và cặp đĩa cho $-4{,}027(51)$, với $m = \qty{0.2431(16)}{A.m^2}$ và $s = \qty{1.02(3)}{cm}$. Ở \qty{3}{cm}, số đọc của cặp đĩa cao hơn số hạng tứ cực của nó \qty{10}{\%}, do số hạng tiếp theo của chuỗi.
