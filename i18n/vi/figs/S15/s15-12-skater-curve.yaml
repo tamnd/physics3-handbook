@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-12-skater-curve.py in Vietnamese.
+'$I\;(\mathrm{kg\,m^2})$': '$I\;(\mathrm{kg\,m^2})$'
+'$\omega\;(\mathrm{rad/s})$': '$\omega\;(\mathrm{rad/s})$'
+'$I\omega = 22.0$': '$I\omega = 22{,}0$'
+'arms out': 'dang tay'
+'arms in': 'khép tay'
+'A graph of the angular velocity omega in radians per second, from 0 to 25, against the moment of inertia I in kilogram metres squared, from 0 to 4. A curve in colour falls steeply at small I and flattens at large I. It is labelled I omega = 22.0. Two points on the curve: arms out at I = 3.5 and omega about 6.3, and arms in at I = 1.0 and omega = 22. A grey arrow beside the curve goes from the arms out point to the arms in point.': 'Một đồ thị của vận tốc góc omega, tính bằng radian trên giây, từ 0 tới 25, theo mômen quán tính I, tính bằng kilôgam mét bình phương, từ 0 tới 4. Một đường cong có màu đi xuống dốc ở I nhỏ và thoải dần ở I lớn. Đường cong được ghi I omega = 22,0. Hai điểm trên đường cong: dang tay ở I = 3,5 và omega khoảng 6,3; khép tay ở I = 1,0 và omega = 22. Một mũi tên xám bên cạnh đường cong đi từ điểm dang tay tới điểm khép tay.'
