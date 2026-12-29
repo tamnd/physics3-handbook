@@ -9,7 +9,7 @@ reviewed_by: ""
 Có bốn ý sai về nhiễu thường gặp. Mỗi ý dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:nse-bad-circuit (Nhiễu là dấu hiệu của một mạch làm kém)
-Có những nhiễu là lỗi: tiếng ù từ một vòng đất, hay can nhiễu từ một dây điện lưới (@sec:nse-flicker). Nhiễu Johnson và nhiễu bắn thì không. Một điện trở ở nhiệt độ $T$ tạo ra $4k_\mathrm{B}TR$ trong mỗi héc dù nó được làm tốt đến đâu, vì cùng chuyển động của các điện tích của nó tạo nên điện trở của nó (@sec:nse-johnson). Một dòng điện gồm từng êlectron riêng lẻ tạo ra $2eI$, vì điện tích đến theo từng hạt (@sec:nse-shot). Trong @lab:nse-johnson-kb, một điện trở kín trong một hộp thiếc đóng kín vẫn cho nhiễu mà công thức dự đoán, và chỉ nhỏ hơn khi được làm lạnh. Thiết kế tốt đưa một mạch xuống tới các giới hạn này. Không thiết kế nào xuống dưới được chúng.
+Có những nhiễu là lỗi: tiếng ù từ một vòng đất, hay can nhiễu từ một dây điện lưới (@sec:nse-flicker). Nhiễu Johnson và nhiễu bắn thì không. Một điện trở ở nhiệt độ $T$ tạo ra $4k_\mathrm{B}TR$ trong mỗi héc dù nó được làm tốt đến đâu, vì cùng chuyển động của các điện tích của nó tạo nên điện trở của nó (@sec:nse-johnson). Một dòng điện gồm từng electron riêng lẻ tạo ra $2eI$, vì điện tích đến theo từng hạt (@sec:nse-shot). Trong @lab:nse-johnson-kb, một điện trở kín trong một hộp thiếc đóng kín vẫn cho nhiễu mà công thức dự đoán, và chỉ nhỏ hơn khi được làm lạnh. Thiết kế tốt đưa một mạch xuống tới các giới hạn này. Không thiết kế nào xuống dưới được chúng.
 :::
 
 ::: misconception mis:nse-larger-noisier (Một điện trở lớn hơn luôn tạo ra nhiều nhiễu hơn)

@@ -53,7 +53,7 @@ $$ F = 1 + \frac{e_\mathrm{n}^2 + i_\mathrm{n}^2R_\mathrm{s}^2}{4k_\mathrm{B}T_0
 Tín hiệu và nhiễu của nguồn cùng đi qua bộ khuếch đại. Vậy $F$ cũng là tỉ số của tỉ số tín hiệu trên nhiễu của nguồn với tỉ số ấy ở đầu ra, theo bình phương trung bình. Một bộ khuếch đại lí tưởng có $F = 1$, tức 0 dB. Một hệ số nhiễu 3 dB nghĩa là bộ khuếch đại thêm vào lượng nhiễu bằng lượng nhiễu nguồn có. Nhiệt độ $\qty{290}{K}$ là một quy ước của các kĩ sư vô tuyến, để hệ số nhiễu của các hãng khác nhau so sánh được với nhau.
 
 Với một vi mạch cho trước, $F$ phụ thuộc vào nguồn qua $e_\mathrm{n}^2/R_\mathrm{s} + i_\mathrm{n}^2R_\mathrm{s}$. Phần thứ nhất giảm khi $R_\mathrm{s}$ tăng, còn phần thứ hai tăng. Tổng của chúng nhỏ nhất ở chỗ hai phần bằng nhau, tại $R_\mathrm{s} = e_\mathrm{n}/i_\mathrm{n}$. Ở đó
-$$ F_\mathrm{min} = 1 + \frac{e_\mathrm{n}i_\mathrm{n}}{2k_\mathrm{B}T_0} \quad \text{at} \quad R_\mathrm{opt} = \frac{e_\mathrm{n}}{i_\mathrm{n}} . $$ {#eq:nse-ropt}
+$$ F_\mathrm{min} = 1 + \frac{e_\mathrm{n}i_\mathrm{n}}{2k_\mathrm{B}T_0} \quad \text{tại} \quad R_\mathrm{opt} = \frac{e_\mathrm{n}}{i_\mathrm{n}} . $$ {#eq:nse-ropt}
 Với OPA2134, $F_\mathrm{min} = 1{,}003$, tức 0,013 dB, ở $\qty{2.7}{MΩ}$. Với NE5534A, $F_\mathrm{min} = 1{,}175$, tức 0,70 dB, ở $\qty{8.75}{kΩ}$. Tích $e_\mathrm{n}i_\mathrm{n}$ cho biết một vi mạch có thể ít nhiễu tới mức nào khi ở điều kiện tốt nhất. Tỉ số $e_\mathrm{n}/i_\mathrm{n}$ cho biết nó hợp với nguồn nào.
 
 ::: figure fig:nse-amp-nf {fig=e2-07-amp-nf width=1}

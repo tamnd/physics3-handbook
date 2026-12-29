@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.77pt" height="150.41pt" viewBox="0 0 342.77 150.41">
 <!-- figure f6-06-boot-ratio from figs/F6/f6-06-boot-ratio.py, function boot_ratio; fig:mce-boot-ratio -->
-<metadata id="m3-figure">{"name": "f6-06-boot-ratio", "source": "figs/F6/f6-06-boot-ratio.py", "function": "boot_ratio", "labels": ["fig:mce-boot-ratio"], "sha256": "aef00239786c43f9e8e2c37a2ceb7ba8861215b3c963e5421614101f952c93cf", "sidecar": "e4302fcd7734850fd9c80876b5fa5e7fc19a94652c3a2d5f8f01c99e4a15aa0d", "alt": "A histogram of 10000 bootstrap ratios against the ratio from 1.93 to 2.14, with counts up to 700. The bars form a hump that peaks near 2.03 at about 650 samples and spreads from 1.94 to 2.13. A smooth normal curve lies over the bars and follows them closely. A grey band covers 1.984 to 2.080, and a dashed line at 2 lies inside the band, left of the peak."}</metadata>
+<metadata id="m3-figure">{"name": "f6-06-boot-ratio", "source": "figs/F6/f6-06-boot-ratio.py", "function": "boot_ratio", "labels": ["fig:mce-boot-ratio"], "sha256": "8a16fa426154be6128a13de44e322411bc02e08080d4f1d9c49bb2abea857541", "sidecar": "e4302fcd7734850fd9c80876b5fa5e7fc19a94652c3a2d5f8f01c99e4a15aa0d", "alt": "A histogram of 10000 bootstrap ratios against the ratio from 1.93 to 2.14, with counts up to 700. The bars form a hump that peaks near 2.03 at about 650 samples and spreads from 1.94 to 2.13. A smooth normal curve lies over the bars and follows them closely. A grey band covers 1.984 to 2.080, and a dashed line at 2 lies inside the band, left of the peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

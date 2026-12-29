@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/09-fabry-perot/notes.md
-source_hash: "d44ddec6"
+source_hash: "dffc3235"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Năm 1958, Arthur Schawlow và Charles Townes đề xuất một maser cho ánh 
 
 ## Đi tiếp đến đâu
 
-Chương 12 đo phổ bằng cách tử. Nhiều khe của cách tử cộng nhiều chùm như etalon, với năng suất phân giải $mN$ thay cho $m\mathcal{F}$. Chương 13 giải thích chiết suất của vật liệu, đại lượng quyết định độ chênh chiết suất của chồng lớp. Chồng lớp một phần tư bước sóng là tinh thể quang tử đơn giản nhất. Đó là vật liệu có chiết suất lặp lại với chu kì gần bằng bước sóng. Q6 xét laser và các mode của nó bằng photon.
+Chương 12 đo phổ bằng cách tử. Nhiều khe của cách tử cộng nhiều chùm như etalon, với năng suất phân giải $mN$ thay cho $m\mathcal{F}$. Chương 13 giải thích chiết suất của vật liệu (@sec:lim-lorentz), đại lượng quyết định độ chênh chiết suất của chồng lớp. Chồng lớp một phần tư bước sóng là tinh thể quang tử đơn giản nhất. Đó là vật liệu có chiết suất lặp lại với chu kì gần bằng bước sóng. Q6 xét laser và các mode của nó bằng photon.
 
 ## Dữ liệu
 

@@ -1,7 +1,7 @@
 ---
 title: Sai số Monte Carlo
 source: content/F6-data-analysis-for-physicists/06-monte-carlo-errors/index.md
-source_hash: "8423116e"
+source_hash: "41a0b4d6"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mỗi trung bình đúng được mấy chữ số? Công thức của các lầ
 
 Hai sai số khác nhau vì các điểm của một chuỗi có tương quan với nhau. Mỗi điểm nằm gần điểm trước nó, và chuỗi rụt rè lặp lại gần như cùng một giá trị trong hàng trăm bước. Một triệu điểm như thế chỉ mang lượng thông tin của khoảng 2000 lần rút độc lập. Chương này đo sự mất mát ấy và biến nó thành một sai số.
 
-@sec:mce-autocorrelation đo tương quan của các điểm bằng hàm tự tương quan, rồi cộng nó lại thành thời gian tích phân $\tau_\mathrm{int}$. Khi đó sai số của một trung bình là $\sigma \sqrt{2\tau_\mathrm{int}/N}$. Chuỗi của quá trình AR(1), có $\tau_\mathrm{int}$ đã biết chính xác, dùng để thử phương pháp. @sec:mce-binning tìm cùng sai số ấy từ trung bình của các khối của chuỗi, không cần hàm tự tương quan. Sai số tăng theo độ dài của khối và dừng lại ở một vùng phẳng. @sec:mce-bootstrap chuyển sang những sai số không công thức nào cho được, như sai số của một trung vị hay của một tỉ số. Mục ấy tìm chúng bằng cách lấy mẫu lại dữ liệu. Mã nguồn là gói Go `examples/F6/mcerr`, và mô phỏng `bootstrap` ghi ra dữ liệu của các hình.
+@sec:mce-autocorrelation đo tương quan của các điểm bằng hàm tự tương quan, rồi cộng nó lại thành thời gian tích phân $\tau_\mathrm{int}$. Khi đó sai số của một trung bình là $\sigma \sqrt{2\tau_\mathrm{int}/N}$. Chuỗi của quá trình AR(1), có $\tau_\mathrm{int}$ đã biết chính xác, dùng để thử phương pháp. @sec:mce-binning tìm cùng sai số ấy từ trung bình của các khối của chuỗi, không cần hàm tự tương quan. Sai số tăng theo độ dài của khối và dừng lại ở một vùng phẳng. @sec:mce-bootstrap chuyển sang những sai số không công thức nào cho được, như sai số của một trung vị hay của một tỉ số. Mục ấy tìm chúng bằng cách lấy mẫu lại dữ liệu. @sec:mce-jackknife tìm sai số và độ chệch bằng cách bỏ đi từng số đo một. @sec:mce-failures làm các phương pháp thất bại trên các số đo có tương quan, trên các thống kê nhảy bậc và trên các mẫu nhỏ. Bài thực hành của @sec:mce-pendulum-lab đo chu kì của một chiếc điện thoại đung đưa như một con lắc. Ở đó các chu kì kéo ngược nhau, và cả bootstrap lẫn các khối đều không cho đúng sai số của trung bình của chúng. @sec:mce-misconceptions nêu ba ý nghĩ sai. Mã nguồn là gói Go `examples/F6/mcerr`, và mô phỏng `bootstrap` ghi ra dữ liệu của các hình.
 
 ## Mục tiêu
 
@@ -27,7 +27,10 @@ Sau chương này, bạn có thể:
 - biến thời gian tích phân thành một sai số và một cỡ mẫu hiệu dụng;
 - tìm sai số của một trung bình từ các khối, và đọc vùng phẳng của sai số theo độ dài của khối;
 - cho sai số của một trung vị hay một tỉ số bằng bootstrap, cùng khoảng phân vị của nó;
-- nói một sai số cần bao nhiêu mẫu bootstrap.
+- nói một sai số cần bao nhiêu mẫu bootstrap;
+- tìm sai số và độ chệch của một thống kê bằng phương pháp jackknife;
+- nhận ra khi nào bootstrap và jackknife thất bại, và dùng gì thay cho chúng;
+- đo chu kì của một con lắc bằng con quay hồi chuyển của điện thoại, và cho sai số của chu kì trung bình.
 
 ## Bạn đã sẵn sàng chưa?
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/06-monte-carlo-errors/solutions.md
-source_hash: "abcfd0a2"
+source_hash: "59edc2d7"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -31,6 +31,18 @@ reviewed_by: ""
 1. $(14/15)^{15} = 0.355$.
 2. Trung vị của một số lẻ giá trị là giá trị nằm giữa. Mỗi giá trị của một mẫu bootstrap là một trong các số đo.
 3. Gấp $\sqrt{2\tau_\mathrm{int}} = 10$ lần.
+:::
+
+::: answer chk:mce-jackknife
+1. Có 40 giá trị, mỗi giá trị tính từ 39 số đo.
+2. $\sigma_\mathrm{J} = \sqrt{N - 1} \times 0.03 = 3 \times 0.03 = 0.09$.
+3. $b_\mathrm{J} = 19 \times 0.01 = 0.19$, nên giá trị đã hiệu chỉnh là $5.00 - 0.19 = 4.81$.
+:::
+
+::: answer chk:mce-failures
+1. Không. Các khối phải chứa ít nhất $20\,\tau_\mathrm{int} = 400$ bước. Các khối 50 bước cắt ngang tương quan và cho một sai số quá nhỏ.
+2. Trung vị của 14 giá trị là trung bình của giá trị thứ bảy và giá trị thứ tám. Bỏ đi một số đo nằm dưới trung vị thì được 2,03 s, còn bỏ đi bất kì số đo nào khác thì được 2,015 s.
+3. $1 - (1 - 1/200)^{200} = 1 - 0.367 = 0.633$.
 :::
 
 ## Các mẫu có tương quan
@@ -161,4 +173,96 @@ Mỗi lần rút bootstrap không vượt quá $v$ với xác suất $n_v/15$, t
 
 ::: solution exr:mce-block-bootstrap
 (a) Việc lấy mẫu lại bỏ qua thứ tự của các điểm. Theo @exr:mce-boot-factor, sai số bootstrap của trung bình là $\sqrt{(N - 1)/N}\, s/\sqrt{N}$, và với $N$ lớn thì đó là sai số ngây thơ $s/\sqrt{N}$. (b) Với chuỗi rụt rè, $3.58/\sqrt{10^6} = 0.0036$, so với 0,079 tính từ $\hat\tau$. Tỉ số là 22, gần với $\sqrt{2 \times 241} = 21.9$. (c) Trung bình của chuỗi là trung bình của $n$ trung bình khối $m_j$. Một mẫu gồm $n$ khối rút có hoàn lại có trung bình với phương sai bootstrap bằng $(n - 1)s_m^2/n^2$, theo @exr:mce-boot-factor áp dụng cho các $m_j$. Với các khối dài hơn nhiều so với $\tau_\mathrm{int}$, các trung bình khối gần như độc lập, và đại lượng này là $\epsilon(b)^2$ của @eq:mce-blocks, sai khác một thừa số $(n - 1)/n$.
+:::
+
+## Phương pháp jackknife
+
+::: answer exr:mce-jack-mean
+(a) Hãy trừ $\bar x$ khỏi $(N\bar x - x_i)/(N - 1)$. (b) Các độ lệch $x_i - \bar x$ có tổng bằng không. (c) $\sigma_\mathrm{J}^2 = \sum_i (x_i - \bar x)^2/(N(N - 1)) = s^2/N$.
+:::
+
+::: solution exr:mce-jack-mean
+(a) Khi bỏ $x_i$, tổng các số đo là $N\bar x - x_i$, nên $\bar x_{(i)} = (N\bar x - x_i)/(N - 1)$. Khi đó $\bar x_{(i)} - \bar x = (N\bar x - x_i - (N - 1)\bar x)/(N - 1) = -(x_i - \bar x)/(N - 1)$. (b) Lấy tổng theo $i$, vế phải cho $-\sum_i (x_i - \bar x)/(N - 1) = 0$. Vậy $\bar\theta_{(\cdot)} = \bar x = \theta$, và $b_\mathrm{J} = (N - 1)(\bar x - \bar x) = 0$. Trung bình không có độ chệch, và phương pháp jackknife không tìm thấy độ chệch nào. (c) Theo (a) và (b), $\theta_{(i)} - \bar\theta_{(\cdot)} = -(x_i - \bar x)/(N - 1)$. Khi đó @eq:mce-jack-error cho $\sigma_\mathrm{J}^2 = \frac{N - 1}{N} \sum_i \frac{(x_i - \bar x)^2}{(N - 1)^2} = \frac{1}{N} \frac{\sum_i (x_i - \bar x)^2}{N - 1} = \frac{s^2}{N}$.
+:::
+
+::: hint exr:mce-jack-var
+Khi bỏ $x_i$, trung bình dời tới $\bar x - d_i/(N - 1)$, và các độ lệch còn lại có tổng $-d_i$.
+:::
+
+::: answer exr:mce-jack-var
+(a) Hãy khai triển bình phương của $d_j + d_i/(N - 1)$ rồi lấy tổng theo $j \ne i$. (b) Trung bình là $S(N - 2)/(N - 1)^2$. (c) $\theta_\mathrm{J} = S/N + S/(N(N - 1)) = S/(N - 1)$, và $b_\mathrm{J} = -0.00018648$ s$^2$.
+:::
+
+::: solution exr:mce-jack-var
+(a) Theo @exr:mce-jack-mean, trung bình khi bỏ $x_i$ là $\bar x - d_i/(N - 1)$. Các số đo còn lại lệch khỏi nó những lượng $d_j + d_i/(N - 1)$. Tổng bình phương của chúng là $\sum_{j \ne i} d_j^2 + \frac{2 d_i}{N - 1}\sum_{j \ne i} d_j + \frac{d_i^2}{N - 1}$. Tổng thứ nhất là $S - d_i^2$ và tổng thứ hai là $-d_i$. Kết quả là $S - d_i^2 - d_i^2/(N - 1) = S - N d_i^2/(N - 1)$. (b) Giá trị jackknife là $\theta_{(i)} = [S - N d_i^2/(N - 1)]/(N - 1)$. Trung bình của $d_i^2$ theo $i$ là $S/N$, nên $\bar\theta_{(\cdot)} = [S - S/(N - 1)]/(N - 1) = S(N - 2)/(N - 1)^2$. Khi đó $b_\mathrm{J} = (N - 1)[S(N - 2)/(N - 1)^2 - S/N] = S\,\frac{N(N - 2) - (N - 1)^2}{N(N - 1)} = -\frac{S}{N(N - 1)}$. (c) $\theta_\mathrm{J} = S/N + S/(N(N - 1)) = S/(N - 1) = s^2$. Với 15 chu kì, $S = 15 \times 0.0026107 = 0.039161$ s$^2$, và $b_\mathrm{J} = -0.039161/210 = -0.00018648$ s$^2$.
+:::
+
+::: answer exr:mce-g-bias
+(a) $g'' = 6g/T^2$. (b) 0,00132 m/s$^2$ và 0,130 m/s$^2$, tỉ số là 0,010. (c) 6,7 phần trăm.
+:::
+
+::: solution exr:mce-g-bias
+(a) Các đạo hàm là $g' = -8\pi^2 L/T^3 = -2g/T$ và $g'' = 24\pi^2 L/T^4 = 6g/T^2$. Tới bậc hai, $g(\bar T) = g(\mu) + g'(\mu)(\bar T - \mu) + \tfrac12 g''(\mu)(\bar T - \mu)^2$. Số hạng bậc nhất có trung bình bằng không, và bình phương có trung bình $\sigma_{\bar T}^2$. Vậy trung bình của $g(\bar T)$ vượt $g(\mu)$ một lượng $3g\,\sigma_{\bar T}^2/\mu^2$. (b) Tỉ số là $(3g\,\sigma_{\bar T}^2/\mu^2)/(2g\,\sigma_{\bar T}/\mu) = 1.5\,\sigma_{\bar T}/\mu$. Với $g = 9.637$ m/s$^2$ và $\sigma_{\bar T}/\bar T = 0.006747$, độ chệch là $3 \times 9.637 \times 0.006747^2 = 0.00132$ m/s$^2$. Sai số là $2 \times 9.637 \times 0.006747 = 0.130$ m/s$^2$, và tỉ số là 0,0101. (c) $1.5\,\sigma_{\bar T}/\mu = 0.1$ đòi hỏi $\sigma_{\bar T}/\mu = 0.067$. Độ tản mát của một chu kì riêng lẻ của con lắc dài chỉ là 2,6 phần trăm. Vì thế độ chệch của $g$ tính từ các chu kì bấm giờ vẫn nhỏ hơn một phần mười sai số, ngay cả với một chu kì.
+:::
+
+## Khi việc lấy mẫu lại thất bại
+
+::: answer exr:mce-block-jack
+(a) Chuỗi khi bỏ khối $j$ có tổng $b(n\bar x - m_j)$ trên $b(n - 1)$ bước. (b) Sai số jackknife của $n$ trung bình khối là $s_m/\sqrt n$. (c) 0,0078, tức sai số ngây thơ, và 0,0335.
+:::
+
+::: solution exr:mce-block-jack
+(a) Tổng của chuỗi là $N\bar x = b\sum_j m_j = bn\bar x$. Khi bỏ khối $j$, tổng còn lại là $b(n\bar x - m_j)$ trên $b(n - 1)$ bước, và trung bình là $(n\bar x - m_j)/(n - 1)$. (b) Đây là các trung bình jackknife của $n$ số $m_j$, có trung bình là $\bar x$. Theo @exr:mce-jack-mean, sai số jackknife của chúng là $s_m/\sqrt n$, trong đó $s_m$ là độ lệch chuẩn của các trung bình khối. Với $n = N/b$, đây đúng là $\epsilon(b)$ của @eq:mce-blocks. (c) Các điểm riêng lẻ là các khối một bước, nên phương pháp jackknife cho $\epsilon(1) = 0.0078$, tức sai số ngây thơ. Các khối 256 bước cho $\epsilon(256) = 0.0335$, gần với giá trị chính xác 0,0340. Sai số chính xác gấp 4,4 lần sai số jackknife theo từng điểm.
+:::
+
+::: answer exr:mce-boot-max
+(a) 0,636, so với 0,632 từ các mẫu. (b) 0,234, so với 0,235. (c) Số đo lớn nhất không vượt quá $x$ khi cả $N$ số đo đều như vậy, với xác suất $x^N$. Với $N = 50$, trung bình là 0,980 và độ lệch chuẩn là 0,0192.
+:::
+
+::: solution exr:mce-boot-max
+(a) Giá trị lớn nhất của một mẫu bằng $x_{[1]}$ khi mẫu chứa $x_{[1]}$. Theo @exr:mce-boot-distinct, một mẫu bỏ sót nó với xác suất $(1 - 1/N)^N$. Với $N = 50$, $1 - 0.98^{50} = 1 - 0.3642 = 0.6358$. Con số 6321 mẫu thấp hơn 6358 là 37, nằm trong sai số ngẫu nhiên $\sqrt{10\,000 \times 0.636 \times 0.364} = 48$. (b) Giá trị lớn nhất bằng $x_{[2]}$ khi mẫu không chứa $x_{[1]}$ nhưng chứa $x_{[2]}$. Mẫu không chứa $x_{[1]}$ với xác suất $(1 - 1/N)^N$, và không chứa cả hai với xác suất $(1 - 2/N)^N$. Hiệu của hai xác suất này là xác suất cần tìm. Với $N = 50$, nó bằng $0.3642 - 0.96^{50} = 0.3642 - 0.1299 = 0.2343$. Cột ấy chứa 2348 mẫu, và sai số ngẫu nhiên là 42. (c) Các số đo độc lập, nên cả $N$ số đo nằm dưới $x$ với xác suất $x^N$. Đạo hàm của nó là mật độ $N x^{N-1}$. Trung bình là $\int_0^1 x \cdot N x^{N-1}\, dx = N/(N + 1)$, và trung bình bình phương là $N/(N + 2)$. Phương sai là $N/(N + 2) - N^2/(N + 1)^2 = N/((N + 1)^2 (N + 2))$. Với $N = 50$, trung bình là 0,9804 và độ lệch chuẩn là 0,0192. Bootstrap cho 0,0170.
+:::
+
+::: answer exr:mce-coverage
+(a) 1,600 so với 4,303: khoảng Student rộng gấp 2,69 lần. (b) 1,927 so với 2,045, chỉ rộng hơn 6 phần trăm. (c) 0,749 so với 0,741, và 0,811 so với 0,813.
+:::
+
+::: solution exr:mce-coverage
+(a) $1.96\sqrt{2/3} = 1.600$, và $4.303/1.600 = 2.69$. (b) $1.96\sqrt{29/30} = 1.927$, và $2.045/1.927 = 1.061$. (c) Khoảng phân vị trải tới khoảng $\pm 1.600$ theo đơn vị $s/\sqrt N$. Vì thế nó phải chứa trung bình thật với xác suất 0,749, và các mẫu mô phỏng cho 0,741. Khoảng $\pm 1.96\,s/\sqrt N$ phải chứa trung bình thật với xác suất 0,811, và các mẫu mô phỏng cho 0,813. Cả hai chênh lệch đều nhỏ hơn sai số ngẫu nhiên của 4000 mẫu, $\sqrt{0.75 \times 0.25/4000} = 0.007$. Phần lớn sự thiếu hụt độ phủ đến từ việc dùng một hệ số của phân bố chuẩn ở chỗ lẽ ra phải dùng hệ số Student.
+:::
+
+## Thực hành: một chu kì đo bằng điện thoại
+
+::: answer exr:mce-lab-ends
+(a) $T_i$ và $T_{i+1}$ có chung lần cắt $t_i$ với dấu ngược nhau. (b) Biểu thức trong ngoặc của @eq:mce-var-mean bằng $1/N$. (c) $\sigma_t = 1.31$ ms, sai số là 0,0168 ms, và cần 12 100 chu kì độc lập để có cùng sai số ấy.
+:::
+
+::: solution exr:mce-lab-ends
+(a) $T_i = t_i^0 - t_{i-1}^0 + e_i - e_{i-1}$, nên $\operatorname{Var}(T_i) = \sigma_t^2 + \sigma_t^2 = 2\sigma_t^2$. Hai chu kì kề nhau có chung $e_i$, với dấu $+$ trong $T_i$ và dấu $-$ trong $T_{i+1}$. Vậy $\operatorname{Cov}(T_i, T_{i+1}) = -\sigma_t^2$. Các chu kì cách xa hơn không có chung lần cắt nào, và hiệp phương sai của chúng bằng không. (b) Biểu thức trong ngoặc là $1 + 2(1 - 1/N)(-\tfrac12) = 1/N$. Với $\sigma^2 = 2\sigma_t^2$, $\operatorname{Var}(\bar T) = 2\sigma_t^2/N^2$. Tính từ hai đầu, $\operatorname{Var}((t_N - t_0)/N) = (\sigma_t^2 + \sigma_t^2)/N^2$, cũng như vậy. (c) $\sigma_t = s/\sqrt2 = 1.31$ ms, và sai số là $s/N = 1.85/110 = 0.0168$ ms. Các chu kì độc lập cho $s/\sqrt{N'}$, bằng $s/N$ khi $N' = N^2 = 12\,100$. Đó là sáu giờ dao động.
+:::
+
+::: answer exr:mce-lab-amplitude
+(a) 1,79680 s và 1,79525 s, cách nhau 1,55 ms. (b) 0,18 phần trăm. (c) Khoảng 410 s.
+:::
+
+::: solution exr:mce-lab-amplitude
+(a) $1.79428 \times (1 + 0.150^2/16) = 1.79428 \times 1.001406 = 1.79680$ s, và $1.79428 \times (1 + 0.093^2/16) = 1.79428 \times 1.000541 = 1.79525$ s. Chúng chênh nhau 1,55 ms, đúng bằng độ tụt của đường mô hình trên @fig:mce-lab-periods. (b) $g$ tỉ lệ với $1/T^2$, nên công thức đơn giản cho $g/1.00090^2 = 0.99820\,g$, tức thấp hơn 0,18 phần trăm. (c) $\tau_\mathrm{d} = 196/\ln(0.150/0.093) = 196/0.478 = 410$ s. Giá trị đó cao hơn 400 s là 2,5 phần trăm. Các biên độ được đọc với độ chính xác cỡ 0,01, và một sai số 1 phần trăm trong tỉ số của chúng làm $\tau_\mathrm{d}$ dời đi 2 phần trăm.
+:::
+
+::: answer exr:mce-lab-data
+(a) Cả hai cách đều cho 1,795879 s, và $\hat\rho(1) = -0.485$. (b) 1,796255 s và 1,795504 s, với sai số 0,034 ms tính từ hai đầu và 0,25 ms theo sai số ngây thơ. (c) Cách nhau 16 sai số theo sai số từ hai đầu, và 2,1 sai số theo sai số ngây thơ. Sự trôi là có thật.
+:::
+
+::: solution exr:mce-lab-data
+(a) Trung bình của các chu kì là 1,7958793 s, còn $(198.6087 - 1.0620)/110 = 1.7958791$ s. Chúng chỉ chênh nhau do việc làm tròn các lần cắt trong tệp, vì tổng các chu kì bằng $t_{110} - t_0$. Tương quan giữa các chu kì kề nhau là $\hat\rho(1) = -0.485$. (b) Năm mươi lăm chu kì đầu có trung bình 1,796255 s, và 55 chu kì cuối có trung bình 1,795504 s. Sai số từ hai đầu là $1.85/55 = 0.034$ ms cho mỗi nửa, và sai số ngây thơ là $1.85/\sqrt{55} = 0.25$ ms. (c) Hai nửa chênh nhau 0,751 ms. Theo hai đầu, sai số của hiệu là $\sqrt2 \times 0.034 = 0.048$ ms, nên hiệu bằng 16 sai số. Theo sai số ngây thơ, $\sqrt2 \times 0.25 = 0.35$ ms, hiệu chỉ bằng 2,1 sai số. Sự trôi là có thật, và mô hình của biên độ giải thích được nó. Sai số ngây thơ lẽ ra đã che giấu nó.
+:::
+
+## Những quan niệm sai
+
+::: answer exr:mce-thin
+(a) $\operatorname{Var}\big(\frac1k\sum_j \bar x_j\big) \le \big(\frac1k\sum_j \sigma_{\bar x_j}\big)^2$. (b) 1,035 và 0,500. (c) 0,00426; 0,00444 và 0,00977: cả chuỗi, $k = 1$, là tốt nhất.
+:::
+
+::: solution exr:mce-thin
+(a) Lấy $N$ là một bội của $k$. Mỗi bước thuộc về một chuỗi đã tỉa, và mỗi chuỗi đã tỉa có $N/k$ bước. Vậy trung bình của cả chuỗi là $\frac1k\sum_j \bar x_j$. Phương sai của nó là $k^{-2}\sum_{j,l}\operatorname{Cov}(\bar x_j, \bar x_l)$. Mỗi hiệp phương sai không vượt quá phương sai chung $\sigma_1^2$ của các trung bình đã tỉa, nên phương sai không vượt quá $\sigma_1^2$. Nó chỉ bằng $\sigma_1^2$ khi $k$ trung bình tương quan hoàn toàn. (b) Khi $k = 10$, $0.9^{10} = 0.3487$ và $\tau_\mathrm{int} = 1.3487/(2 \times 0.6513) = 1.035$. Khi $k = 100$, $0.9^{100} = 0.00003$ và $\tau_\mathrm{int} = 0.500$. (c) Sai số là $\sqrt{2\tau_\mathrm{int}\,k/N}$. Khi $k = 1$, $\sqrt{19/1\,048\,576} = 0.00426$. Khi $k = 10$, $\sqrt{2.070/104\,858} = 0.00444$. Khi $k = 100$, $\sqrt{1.000/10\,486} = 0.00977$. Cả chuỗi cho sai số nhỏ nhất, đúng như (a) đòi hỏi.
 :::
