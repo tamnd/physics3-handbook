@@ -1,7 +1,7 @@
 ---
 title: Điện môi tuyến tính
 source: content/E4-electrodynamics/03-fields-in-matter/03-fim-linear.md
-source_hash: "ccdbb665"
+source_hash: "97aca115"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ trong đó $\mathbf{p} = 4\pi\varepsilon_0B\hat{\mathbf{z}}$ là mômen của s�
 
 Điện trường bên trong là đều, và vectơ phân cực cũng vậy, $\mathbf{P} = \varepsilon_0(\varepsilon_\mathrm{r} - 1)\mathbf{E}_\text{in}$. Kết quả này phù hợp với @sec:fim-polarization. Một quả cầu có $\mathbf{P}$ đều tạo ra điện trường $-\mathbf{P}/3\varepsilon_0$ bên trong, nên điện trường bên trong là $\mathbf{E}_0 - \mathbf{P}/3\varepsilon_0$, và với $\mathbf{P} = \varepsilon_0(\varepsilon_\mathrm{r} - 1)\mathbf{E}_\text{in}$, ta lại được @eq:fim-dielectric-sphere. Mômen bằng $\tfrac43\pi a^3\mathbf{P}$, đúng như @eq:fim-sphere-out đòi hỏi.
 
-Đây là câu trả lời cho câu hỏi ở phần mở đầu (@fig:fim-predict). Một quả cầu thuỷ tinh có $\varepsilon_\mathrm{r} = 6$ có điện trường $3E_0/8$ ở tâm, chứ không phải $E_0/6$. Một tấm vuông góc với điện trường mang toàn bộ điện tích liên kết trên hai mặt quay về phía điện trường, và triệt tiêu năm phần sáu điện trường. Một quả cầu mang điện tích liên kết dưới dạng $P\cos\theta$, yếu dần về phía xích đạo, nên triệt tiêu ít hơn. Khi $\varepsilon_\mathrm{r}$ tăng, điện trường bên trong giảm dần về không và mômen tăng dần tới $4\pi\varepsilon_0a^3E_0$, độ phân cực hoá của quả cầu dẫn điện ở @eq:bnd-polarizability (@fig:fim-dielectric-sphere). Một giọt nước, với $\varepsilon_\mathrm{r} = 78$, chỉ giữ lại 3,7 % điện trường bên trong, và về phương diện này gần như là một vật dẫn. Ở hai cực của giọt nước, điện trường bên ngoài bằng $3\varepsilon_\mathrm{r}E_0/(\varepsilon_\mathrm{r} + 2) = 2{,}93E_0$.
+Đây là câu trả lời cho câu hỏi ở phần mở đầu (@fig:fim-predict). Một quả cầu thuỷ tinh có $\varepsilon_\mathrm{r} = 6$ có điện trường $3E_0/8$ ở tâm, chứ không phải $E_0/6$. Một tấm vuông góc với điện trường mang toàn bộ điện tích liên kết trên hai mặt quay về phía điện trường, và triệt tiêu năm phần sáu điện trường. Một quả cầu mang điện tích liên kết dưới dạng $P\cos\theta$, yếu dần về phía xích đạo, nên triệt tiêu ít hơn. Khi $\varepsilon_\mathrm{r}$ tăng, điện trường bên trong giảm dần về không và mômen tăng dần tới $4\pi\varepsilon_0a^3E_0$, độ phân cực hoá của quả cầu dẫn điện ở @eq:bnd-polarizability (@fig:fim-dielectric-sphere). Một giọt nước, với $\varepsilon_\mathrm{r} = 78$, giữ lại chưa tới 4 % điện trường bên trong, và về phương diện này gần như là một vật dẫn. Ở hai cực của giọt nước, điện trường bên ngoài bằng $3\varepsilon_\mathrm{r}E_0/(\varepsilon_\mathrm{r} + 2) = 2{,}93E_0$.
 
 ::: figure fig:fim-dielectric-sphere {fig=e4-03-dielectric-sphere width=1}
 Một quả cầu điện môi trong điện trường đều $E_0$ hướng lên. (a) Các đường sức của $\mathbf{E}$ với $\varepsilon_\mathrm{r} = 6$: bên ngoài, chúng dồn về hai cực, còn bên trong, chúng chạy thẳng và thưa, với điện trường $3E_0/8$. (b) Điện trường bên trong, theo đơn vị $E_0$, theo $\varepsilon_\mathrm{r}$ trên thang logarit từ 1 đến 100, cho quả cầu, $3/(\varepsilon_\mathrm{r} + 2)$, hình trụ vuông góc với điện trường, $2/(\varepsilon_\mathrm{r} + 1)$, và tấm vuông góc với điện trường, $1/\varepsilon_\mathrm{r}$. Thuỷ tinh ($\varepsilon_\mathrm{r} = 6$) và nước (78) được đánh dấu.
@@ -70,10 +70,10 @@ Khi một pin giữ hiệu điện thế cố định $V$, tụ điện nhận t
 $$ F = \frac12 V^2\frac{\mathrm{d}C}{\mathrm{d}x} = \frac{\varepsilon_0(\varepsilon_\mathrm{r} - 1)\,wV^2}{2d} . $$ {#eq:fim-pull}
 Nếu thay vào đó giữ điện tích cố định, lực là $-\mathrm{d}(Q^2/2C)/\mathrm{d}x = (Q^2/2C^2)\,\mathrm{d}C/\mathrm{d}x$, bằng lực trên ở cùng hiệu điện thế.
 
-Lực không phụ thuộc vào $x$, và điện trường đều nằm sâu bên trong tụ điện hoàn toàn không thể đẩy tấm theo phương ngang. Lực tác dụng ở mép hai bản, nơi điện trường phình ra ngoài. Ở đó điện trường có một thành phần dọc theo chuyển động, và thành phần này kéo điện tích liên kết ở mép trước của tấm. Lập luận năng lượng cho lực đúng mà không cần biết điện trường ở mép, vì chỗ phình di chuyển theo mép tấm và không thay đổi.
+Lực không phụ thuộc vào $x$, và điện trường đều nằm sâu bên trong tụ điện hoàn toàn không thể đẩy tấm theo phương ngang. Lực tác dụng ở mép hai bản, nơi điện trường phình ra ngoài. Ở đó điện trường có một thành phần dọc theo chuyển động, và thành phần này kéo tấm bị phân cực ở chỗ tấm đi qua vùng phình. Mép trước của tấm, nằm sâu giữa hai bản, ở trong điện trường đều và không chịu lực theo phương ngang nào. Chỗ phình luôn nằm ở mép hai bản, và khi tấm trượt vào, phần tấm nằm trong chỗ phình lúc nào cũng như nhau. Vì vậy lập luận năng lượng cho lực đúng mà không cần biết điện trường ở đó.
 
 ::: figure fig:fim-pull {fig=e4-03-pull width=1}
-Một tấm có $\varepsilon_\mathrm{r} = 3$ nằm một phần trong một tụ điện có khe $d$, nhìn từ bên cạnh. Các đường sức phình ra ở mép phải của hai bản, và gần mép hai bản, chúng đi xiên qua đầu tấm. Các điện tích liên kết ở đầu tấm chịu tác dụng của thành phần điện trường dọc theo khe, và lực tổng hợp $F$ kéo tấm vào trong.
+Một tấm có $\varepsilon_\mathrm{r} = 3$ nằm một phần trong một tụ điện có khe $d$, nhìn từ bên cạnh. Các đường sức phình ra ở mép phải của hai bản, và gần mép hai bản, chúng đi xiên qua phần tấm nằm ngay bên ngoài hai bản. Các điện tích liên kết ở đó chịu tác dụng của thành phần điện trường dọc theo chuyển động, và lực tổng hợp $F$ kéo tấm vào trong.
 :::
 
 ::: example ex:fim-pull (Lực kéo một tấm ở 100 V)
@@ -92,7 +92,7 @@ Một chất lỏng cũng xử sự như tấm chất dẻo. Nhúng hai bản th
 $$ h = \frac{\varepsilon_0(\varepsilon_\mathrm{r} - 1)E^2}{2\rho g} . $$ {#eq:fim-rise}
 
 ::: figure fig:fim-rise {fig=e4-03-rise width=1}
-Hai bản thẳng đứng cách nhau \qty{2}{mm} nhúng vào một khay dầu. (a) Khi không có hiệu điện thế, dầu giữa hai bản đứng cao hơn bên ngoài một chút, do sức căng mặt ngoài kéo lên. (b) Ở \qty{1}{kV}, nó dâng thêm một đoạn $h$; độ cao được vẽ lớn hơn thực tế. Điện trường giữa hai bản là cùng một giá trị $E$ ở trên và ở dưới mặt dầu. Lực kéo tác dụng ở mặt dầu, nơi vectơ phân cực thay đổi từ không trong không khí thành $\mathbf{P}$ trong dầu.
+Hai bản thẳng đứng cách nhau \qty{2}{mm} nhúng vào một khay dầu. (a) Khi không có hiệu điện thế, dầu giữa hai bản đứng cao hơn bên ngoài một chút, do sức căng mặt ngoài kéo lên. (b) Ở \qty{1}{kV}, nó dâng thêm một đoạn $h$; độ cao được vẽ lớn hơn thực tế. Điện trường giữa hai bản là cùng một giá trị $E$ ở trên và ở dưới mặt dầu. Ở mặt thoáng, điện trường nằm dọc theo mặt và như nhau ở hai bên, nên nó không nâng dầu ở đó. Dầu bị kéo vào bởi điện trường phình ra ở mép dưới của hai bản, giống như tấm trong @fig:fim-pull.
 :::
 
 ::: example ex:fim-rise (Dầu ở 1 kV)

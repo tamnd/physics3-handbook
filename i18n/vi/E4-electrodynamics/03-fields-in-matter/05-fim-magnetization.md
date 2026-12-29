@@ -1,7 +1,7 @@
 ---
 title: Độ từ hoá và H
 source: content/E4-electrodynamics/03-fields-in-matter/05-fim-magnetization.md
-source_hash: "6a0f629b"
+source_hash: "9168af96"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Mặt phân cách giữa một miếng sắt có $\mu_r = 1000$ (bên dưới) v
 ::: example ex:fim-iron-surface (Từ trường đi ra khỏi sắt)
 Trong một miếng sắt non có $\mu_r = 1000$, từ trường bằng $B = \qty{1.0}{T}$ và hợp với pháp tuyến của mặt sắt góc $85°$, gần như dọc theo mặt. Tìm từ trường ngay bên ngoài, trong không khí, và hướng của nó.
 
-*Ước lượng.* Sắt nhân $H_\parallel$ lên một nghìn lần để được $B_\parallel$, nên ở bên ngoài, nơi $H_\parallel$ như cũ, $B_\parallel$ nhỏ hơn một nghìn lần. Thành phần pháp tuyến, cỡ một phần mười tesla, đi qua không đổi. Từ trường bên ngoài phải cỡ \qty{0.1}{T} và gần như vuông góc với mặt sắt.
+*Ước lượng.* Sắt nhân $H_\parallel$ lên một nghìn lần để được $B_\parallel$, nên ở bên ngoài, nơi $H_\parallel$ như cũ, $B_\parallel$ chỉ bằng một phần nghìn. Thành phần pháp tuyến, cỡ một phần mười tesla, đi qua không đổi. Từ trường bên ngoài phải cỡ \qty{0.1}{T} và gần như vuông góc với mặt sắt.
 
 *Lời giải.* Thành phần pháp tuyến là $B_\perp = \qty{1.0}{T} \times \cos 85° = \qty{0.0872}{T}$ ở cả hai phía. Trong sắt, thành phần dọc theo mặt là $H_\parallel = B\sin 85°/(\mu_0\mu_r) = \qty{793}{A/m}$, và trong không khí nó cũng như vậy, nên $B_\parallel = \mu_0H_\parallel = \qty{9.96e-4}{T}$. Từ trường bên ngoài bằng $\qty{0.0872}{T}$ và hợp với pháp tuyến góc $\arctan(\tan 85°/1000) = 0{,}65°$.
 

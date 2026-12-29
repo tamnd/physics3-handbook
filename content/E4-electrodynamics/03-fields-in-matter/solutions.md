@@ -79,7 +79,7 @@ title: Solutions
 
 (c) 0.950 for $L = R/10$, 0.293 for $L = 2R$, and 0.0194 for $L = 10R$. A thin disc has almost the field $P/\varepsilon_0$ of a slab, and a long bar almost none. A cylinder as long as it is wide, with 0.293, is close to the sphere's $\tfrac13$.
 
-(d) Here $L/2R = 0.1$, and the factor is $1 - 1/\sqrt{101} = 0.900$. The field at the centre is $0.900 \times \qty{10e-6}{C/m^2}/\varepsilon_0 = \qty{1.02e6}{V/m}$, against $\mathbf{P}$. $D = P - \varepsilon_0E = 0.0995P = \qty{9.95e-7}{C/m^2}$, along $\mathbf{P}$. A field of a third of the breakdown field of air sits just outside the faces, and ions from the air soon cover them.
+(d) Here $L/2R = 0.1$, and the factor is $1 - 1/\sqrt{101} = 0.900$. The field at the centre is $0.900 \times \qty{10e-6}{C/m^2}/\varepsilon_0 = \qty{1.02e6}{V/m}$, against $\mathbf{P}$. $D = P - \varepsilon_0E = 0.0995P = \qty{9.95e-7}{C/m^2}$, along $\mathbf{P}$. Just outside the middle of a face the field is much smaller, since the normal part of $\mathbf{D}$ is continuous: $E = D/\varepsilon_0 = \qty{1.1e5}{V/m}$. It is larger only near the rim. The bound charge of the faces stays, and ions of the air are drawn to the charged faces and soon cover them.
 :::
 
 ::: answer exr:fim-air-gap
@@ -233,7 +233,7 @@ A dipole $p\hat{\mathbf{z}}$ at $\mathbf{r}$ makes at the origin the part $p(3z^
 :::
 
 ::: answer exr:fim-spinning
-(a) $\mathbf{K} = (Q\omega/4\pi R)\sin\theta\,\hat{\boldsymbol{\phi}}$. (b) $M = Q\omega/4\pi R$. (c) $\mathbf{B} = \mu_0Q\boldsymbol{\omega}/6\pi R$, $\mathbf{m} = QR^2\boldsymbol{\omega}/3$. (d) \qty{8.4e-10}{T}.
+(a) $\mathbf{K} = (Q\omega/4\pi R)\sin\theta\,\hat{\boldsymbol{\phi}}$. (b) $M = Q\omega/4\pi R$. (c) $\mathbf{B} = \mu_0Q\boldsymbol{\omega}/6\pi R$, $\mathbf{m} = QR^2\boldsymbol{\omega}/3$. (d) \qty{8.4e-10}{T}, about 1/60 000 of the field of the Earth, \qty{50}{\micro T}.
 :::
 
 ::: hint exr:fim-spinning

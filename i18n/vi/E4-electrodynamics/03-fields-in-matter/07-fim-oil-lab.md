@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một tụ điện dầu"
 source: content/E4-electrodynamics/03-fields-in-matter/07-fim-oil-lab.md
-source_hash: "485b2fea"
+source_hash: "51129bb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,5 +63,5 @@ Tỉ số của hai số đọc ở hai đầu, sau khi trừ phần của dây 
 ::: check chk:fim-oil-lab
 1. Vì sao diện tích các bản không xuất hiện trong kết quả, và vì sao $C_\mathrm{L}$ vẫn quan trọng?
 2. Với các số đọc trong bảng, đồng hồ sẽ đọc bao nhiêu khi dầu ở mức \qty{9}{cm}?
-3. Một người bạn quên trừ $C_\mathrm{L}$. Giá trị $\varepsilon_\mathrm{r}$ của cô ấy lớn quá hay nhỏ quá, và lệch bao nhiêu?
+3. Có người quên trừ $C_\mathrm{L}$. Giá trị $\varepsilon_\mathrm{r}$ thu được lớn quá hay nhỏ quá, và lệch bao nhiêu?
 :::

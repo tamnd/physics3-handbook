@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-electrodynamics/03-fields-in-matter/solutions.md
-source_hash: "7cc15b1d"
+source_hash: "ab745b8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ reviewed_by: ""
 
 (c) 0,950 khi $L = R/10$, 0,293 khi $L = 2R$, và 0,0194 khi $L = 10R$. Một đĩa mỏng có trường gần bằng trường $P/\varepsilon_0$ của một tấm phẳng, còn một thanh dài gần như không có trường. Một hình trụ có chiều dài bằng đường kính, với 0,293, gần với giá trị $\tfrac13$ của quả cầu.
 
-(d) Ở đây $L/2R = 0{,}1$, và thừa số là $1 - 1/\sqrt{101} = 0{,}900$. Trường tại tâm là $0{,}900 \times \qty{10e-6}{C/m^2}/\varepsilon_0 = \qty{1.02e6}{V/m}$, ngược chiều $\mathbf{P}$. $D = P - \varepsilon_0E = 0{,}0995P = \qty{9.95e-7}{C/m^2}$, cùng chiều $\mathbf{P}$. Ngay bên ngoài hai mặt có một trường bằng một phần ba điện trường đánh thủng không khí, và các ion trong không khí sớm phủ kín chúng.
+(d) Ở đây $L/2R = 0{,}1$, và thừa số là $1 - 1/\sqrt{101} = 0{,}900$. Trường tại tâm là $0{,}900 \times \qty{10e-6}{C/m^2}/\varepsilon_0 = \qty{1.02e6}{V/m}$, ngược chiều $\mathbf{P}$. $D = P - \varepsilon_0E = 0{,}0995P = \qty{9.95e-7}{C/m^2}$, cùng chiều $\mathbf{P}$. Ngay bên ngoài giữa mỗi mặt, trường nhỏ hơn nhiều, vì thành phần pháp tuyến của $\mathbf{D}$ liên tục: $E = D/\varepsilon_0 = \qty{1.1e5}{V/m}$. Trường chỉ lớn hơn ở gần vành. Điện tích liên kết trên hai mặt vẫn còn, và các ion trong không khí bị hút về các mặt mang điện và sớm phủ kín chúng.
 :::
 
 ::: answer exr:fim-air-gap
@@ -237,7 +237,7 @@ Một lưỡng cực $p\hat{\mathbf{z}}$ tại $\mathbf{r}$ tạo ra tại gốc
 :::
 
 ::: answer exr:fim-spinning
-(a) $\mathbf{K} = (Q\omega/4\pi R)\sin\theta\,\hat{\boldsymbol{\phi}}$. (b) $M = Q\omega/4\pi R$. (c) $\mathbf{B} = \mu_0Q\boldsymbol{\omega}/6\pi R$, $\mathbf{m} = QR^2\boldsymbol{\omega}/3$. (d) \qty{8.4e-10}{T}.
+(a) $\mathbf{K} = (Q\omega/4\pi R)\sin\theta\,\hat{\boldsymbol{\phi}}$. (b) $M = Q\omega/4\pi R$. (c) $\mathbf{B} = \mu_0Q\boldsymbol{\omega}/6\pi R$, $\mathbf{m} = QR^2\boldsymbol{\omega}/3$. (d) \qty{8.4e-10}{T}, khoảng 1/60 000 từ trường của Trái Đất, \qty{50}{\micro T}.
 :::
 
 ::: hint exr:fim-spinning

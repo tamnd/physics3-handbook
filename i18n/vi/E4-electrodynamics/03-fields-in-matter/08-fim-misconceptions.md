@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E4-electrodynamics/03-fields-in-matter/08-fim-misconceptions.md
-source_hash: "717c7a5c"
+source_hash: "5020ac10"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Có sáu ý nghĩ sai hay gặp về trường trong vật chất. Mỗi ý dư�
 :::
 
 ::: misconception mis:fim-always-lowers (Điện môi luôn làm giảm điện trường)
-Một điện môi làm giảm điện trường bên trong nó khi điện tích liên kết của nó quay mặt về phía điện trường, và hình dạng quyết định giảm bao nhiêu (@sec:fim-linear). Một tấm đặt dọc theo điện trường hoàn toàn không làm thay đổi điện trường. Bên ngoài điện môi, điện trường có thể tăng lên: ở hai cực của một giọt nước trong điện trường $E_0$, điện trường bằng $2{,}93E_0$. Trong một hốc hình cầu trong điện môi, điện trường lớn hơn trong vật liệu xung quanh, tới hệ số $\tfrac32$ (@eq:fim-cavity). Và dầu bị kéo lên giữa hai bản của một tụ điện vì điện trường ở bề mặt của nó thực hiện công lên nó (@sec:fim-linear).
+Một điện môi làm giảm điện trường bên trong nó khi điện tích liên kết của nó quay mặt về phía điện trường, và hình dạng quyết định giảm bao nhiêu (@sec:fim-linear). Một tấm đặt dọc theo điện trường hoàn toàn không làm thay đổi điện trường. Bên ngoài điện môi, điện trường có thể tăng lên: ở hai cực của một giọt nước trong điện trường $E_0$, điện trường bằng $2{,}93E_0$. Trong một hốc hình cầu trong điện môi, điện trường lớn hơn trong vật liệu xung quanh, tới hệ số $\tfrac32$ (@eq:fim-cavity). Và dầu bị kéo lên giữa hai bản của một tụ điện bởi điện trường phình ra ở mép dưới của hai bản (@sec:fim-linear).
 :::
 
 ::: misconception mis:fim-inside-magnet (Từ trường bên trong nam châm cùng chiều với bên ngoài)

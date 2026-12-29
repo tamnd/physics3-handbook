@@ -1,7 +1,7 @@
 ---
 title: Vật bị từ hoá
 source: content/E4-electrodynamics/03-fields-in-matter/06-fim-demagnetization.md
-source_hash: "a04a0005"
+source_hash: "0de80cd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ $$ B = -\mu_0\,\frac{1 - N_\mathrm{d}}{N_\mathrm{d}}\,H . $$ {#eq:fim-load-line}
 Đây là một đường thẳng qua gốc toạ độ trong góc phần tư thứ hai, gọi là đường tải của nam châm. Độ dốc của nó do hình dạng quyết định. Nam châm làm việc ở giao điểm của đường tải với đường của vật liệu, @eq:fim-recoil (@fig:fim-working-point). Một thanh dài có đường tải dốc và làm việc gần $B_\mathrm{r}$. Một đĩa mỏng có đường tải thoải và làm việc ở rất thấp, với từ trường ngược lớn.
 
 ::: figure fig:fim-working-point {fig=e4-03-working-point width=1}
-Ba nam châm làm từ cùng một vật liệu, với $B_\mathrm{r} = \qty{1.3}{T}$ và $\mu_\text{rec} = 1{,}05$, và các điểm làm việc của chúng trên đường $B$ trong góc phần tư thứ hai. Các đường tải của @eq:fim-load-line đi qua gốc toạ độ. Chúng ứng với một thanh đường kính \qty{3}{mm}, dài \qty{30}{mm} ($N_\mathrm{c} = 0{,}0050$, $B = \qty{1.29}{T}$), một quả cầu ($N_\mathrm{d} = \tfrac13$, $B = \qty{0.852}{T}$) và một đĩa đường kính \qty{10}{mm}, dày \qty{3}{mm} ($N_\mathrm{c} = 0{,}713$, $B = \qty{0.361}{T}$). Chu trình $\mu_0M$ và chỗ gập của nó gần $H_\mathrm{cJ}$ được vẽ mờ để so sánh.
+Ba nam châm làm từ cùng một vật liệu, với $B_\mathrm{r} = \qty{1.3}{T}$ và $\mu_\text{rec} = 1{,}05$, và các điểm làm việc của chúng trên đường $B$ trong góc phần tư thứ hai. Các đường tải của @eq:fim-load-line đi qua gốc toạ độ. Với thanh và đĩa, chúng dùng $N_\mathrm{c}$, hệ số tại tâm theo @eq:fim-cylinder-centre. Chúng ứng với một thanh đường kính \qty{3}{mm}, dài \qty{30}{mm} ($N_\mathrm{c} = 0{,}0050$, $B = \qty{1.29}{T}$), một quả cầu ($N_\mathrm{d} = \tfrac13$, $B = \qty{0.852}{T}$) và một đĩa đường kính \qty{10}{mm}, dày \qty{3}{mm} ($N_\mathrm{c} = 0{,}713$, $B = \qty{0.361}{T}$). Chu trình $\mu_0M$ và chỗ gập của nó gần $H_\mathrm{cJ}$ được vẽ mờ để so sánh.
 :::
 
 ::: example ex:fim-disc-working-point (Điểm làm việc của một nam châm đĩa \qty{10}{mm} nhân \qty{3}{mm})
@@ -95,7 +95,7 @@ Một vỏ kín bằng sắt non đặt trong một từ trường đều ngăn 
 $$ \frac{1}{S} = \frac{9\mu_r}{(2\mu_r + 1)(\mu_r + 2) - 2(a/b)^3(\mu_r - 1)^2} \approx \frac{1}{1 + 2\mu_rt/3a} , $$ {#eq:fim-shield}
 trong đó dạng thứ hai đúng với thành mỏng $t = b - a$ và $\mu_r$ lớn. Hệ số chắn tăng theo $\mu_r t/a$. Sắt phải vừa dày vừa có độ từ thẩm lớn, và màn chắn phải nhỏ.
 
-Một quả cầu sắt có $\mu_r = 1000$, đường kính \qty{10}{cm}, thành dày \qty{1}{mm}, có $S = 13{,}8$ theo dạng chính xác. Thành dày \qty{2}{mm} cho $S = 25{,}6$. Từ trường của Trái Đất bên trong nó giảm từ khoảng \qty{50}{\micro T} xuống khoảng \qty{2}{\micro T}. Các phòng thí nghiệm cần từ trường dưới một nanôtesla dùng nhiều vỏ lồng vào nhau, làm bằng hợp kim niken và sắt có $\mu_r$ lớn hơn nhiều so với sắt.
+Một vỏ cầu sắt có $\mu_r = 1000$, đường kính trong \qty{10}{cm}, thành dày \qty{1}{mm}, có $S = 13{,}8$ theo dạng chính xác. Thành dày \qty{2}{mm} cho $S = 25{,}6$, và bên trong vỏ ấy từ trường của Trái Đất giảm từ khoảng \qty{50}{\micro T} xuống khoảng \qty{2}{\micro T}. Các phòng thí nghiệm cần từ trường dưới một nanôtesla dùng nhiều vỏ lồng vào nhau, làm bằng hợp kim niken và sắt có $\mu_r$ lớn hơn nhiều so với sắt.
 
 ::: figure fig:fim-shield {fig=e4-03-shield width=1}
 Một vỏ cầu bằng sắt non trong từ trường đều $B_0$ hướng lên. (a) Các đường sức của $\mathbf{B}$ với $\mu_r = 50$ và $a/b = 0{,}8$, để thấy được hiệu ứng: các đường sức dồn vào thành vỏ và chạy vòng theo nó, và chỉ một vài đường đi qua khoảng không gian bên trong. (b) Hệ số chắn $S$ theo bề dày của thành, cho một vỏ có bán kính trong \qty{5}{cm} và $\mu_r = 1000$, tính từ @eq:fim-shield, cùng với đường thành mỏng $1 + 2\mu_rt/3a$.

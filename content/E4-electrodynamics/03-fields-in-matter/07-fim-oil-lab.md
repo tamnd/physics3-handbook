@@ -59,5 +59,5 @@ The ratio of the two end readings, after the leads, gives the same number in one
 ::: check chk:fim-oil-lab
 1. Why does the area of the plates not appear in the result, and why does $C_\mathrm{L}$ still matter?
 2. With the readings of the table, what would the meter read with the oil at \qty{9}{cm}?
-3. A friend forgets to subtract $C_\mathrm{L}$. Does her value of $\varepsilon_\mathrm{r}$ come out too large or too small, and by how much?
+3. Someone forgets to subtract $C_\mathrm{L}$. Does the value of $\varepsilon_\mathrm{r}$ come out too large or too small, and by how much?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E4-electrodynamics/03-fields-in-matter/summary.md
-source_hash: "fa32ba5e"
+source_hash: "d1263a32"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,8 @@ reviewed_by: ""
 - Định luật Gauss cho vectơ cảm ứng điện là $\nabla\cdot\mathbf{D} = \rho_\mathrm{f}$. Tại một mặt, $D_\perp$ nhảy một lượng bằng điện tích tự do trên mặt, còn $\mathbf{E}_\parallel$ không nhảy. Khi không có điện tích tự do, các đường sức bị bẻ cong theo $\tan\theta_2/\tan\theta_1 = \varepsilon_2/\varepsilon_1$, nên một trường hợp với pháp tuyến góc $45°$ trong dầu đi ra không khí với góc $18{,}4°$.
 - Điện tích tự do chỉ xác định $\mathbf{D}$ khi có đủ tính đối xứng, vì $\mathbf{D}$ còn có rôta của $\mathbf{P}$. Một điện tích ở tâm một quả cầu có $\varepsilon_\mathrm{r} = 3$ trông như $q/3$ khi nhìn từ bên trong và như $q$ khi nhìn từ bên ngoài. Quả cầu phân cực không có điện tích tự do mà vẫn có $\mathbf{D} = \tfrac23\mathbf{P}$ bên trong.
 - Trong một môi trường tuyến tính, $\mathbf{D} = \varepsilon_0\varepsilon_\mathrm{r}\mathbf{E}$, điện tích liên kết đi theo điện tích tự do, và $V$ thoả mãn phương trình Laplace trong mỗi vật liệu, với $\varepsilon\,\partial V/\partial n$ liên tục tại các mặt.
-- Một quả cầu trong trường đều có trường $3E_0/(\varepsilon_\mathrm{r} + 2)$ bên trong và mômen $4\pi\varepsilon_0a^3(\varepsilon_\mathrm{r} - 1)E_0/(\varepsilon_\mathrm{r} + 2)$. Một quả cầu thuỷ tinh với $\varepsilon_\mathrm{r} = 6$ giữ lại $3E_0/8$, chứ không phải $E_0/6$. Một giọt nước giữ lại 3,7 %. Một lỗ hình cầu có $3\varepsilon_\mathrm{r}E_0/(2\varepsilon_\mathrm{r} + 1)$, một lỗ hình kim dọc theo trường có $\mathbf{E}$, và một khe mỏng vuông góc với trường có $\mathbf{D}/\varepsilon_0$.
-- Trong một môi trường tuyến tính, năng lượng là $\tfrac12\int\mathbf{D}\cdot\mathbf{E}\,\mathrm{d}V$. Một tụ điện kéo chất điện môi vào với lực $\varepsilon_0(\varepsilon_\mathrm{r} - 1)wV^2/2d$, bằng \qty{8.9e-6}{N} với một tấm rộng \qty{10}{cm} ở \qty{100}{V} qua khe \qty{1}{mm}. Lực kéo tác dụng lên điện tích liên kết nằm trong trường phình ra ở mép.
+- Một quả cầu trong trường đều có trường $3E_0/(\varepsilon_\mathrm{r} + 2)$ bên trong và mômen $4\pi\varepsilon_0a^3(\varepsilon_\mathrm{r} - 1)E_0/(\varepsilon_\mathrm{r} + 2)$. Một quả cầu thuỷ tinh với $\varepsilon_\mathrm{r} = 6$ giữ lại $3E_0/8$, chứ không phải $E_0/6$. Một giọt nước giữ lại chưa tới 4 %. Một lỗ hình cầu có $3\varepsilon_\mathrm{r}E_0/(2\varepsilon_\mathrm{r} + 1)$, một lỗ hình kim dọc theo trường có $\mathbf{E}$, và một khe mỏng vuông góc với trường có $\mathbf{D}/\varepsilon_0$.
+- Trong một môi trường tuyến tính, năng lượng là $\tfrac12\int\mathbf{D}\cdot\mathbf{E}\,\mathrm{d}V$. Một tụ điện kéo chất điện môi vào với lực $\varepsilon_0(\varepsilon_\mathrm{r} - 1)wV^2/2d$, bằng \qty{8.9e-6}{N} với một tấm rộng \qty{10}{cm} ở \qty{100}{V} qua khe \qty{1}{mm}. Lực kéo tác dụng lên điện tích liên kết nằm trong trường phình ra ở mép hai bản.
 - Dầu giữa hai bản cách nhau \qty{2}{mm} dâng lên \qty{0.245}{mm} ở \qty{1}{kV}, và \qty{8.8}{mm} ở điện trường đánh thủng không khí.
 - Độ phân cực hoá được định nghĩa qua $\mathbf{p} = \alpha\mathbf{E}_\text{loc}$. Một chất khí loãng có $\varepsilon_\mathrm{r} - 1 = n\alpha/\varepsilon_0$, cho \qty{0.2066e-30}{m^3} với heli và \qty{1.644e-30}{m^3} với argon, lệch khỏi các giá trị lí thuyết 0,7 % và 0,1 %.
 - Trong một vật liệu đặc, trường tại một phân tử là $\mathbf{E} + \mathbf{P}/3\varepsilon_0$, và điều này cho hệ thức Clausius-Mossotti $(\varepsilon_\mathrm{r} - 1)/(\varepsilon_\mathrm{r} + 2) = n\alpha/3\varepsilon_0$. Từ hơi của nó, cacbon tetraclorua lỏng phải có 2,235; giá trị đo được là 2,238, và không có trường định xứ thì kết quả sẽ là 1,875.

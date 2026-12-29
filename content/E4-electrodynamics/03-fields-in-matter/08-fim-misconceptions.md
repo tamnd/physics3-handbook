@@ -9,7 +9,7 @@ The law $\nabla\cdot\mathbf{D} = \rho_\mathrm{f}$ fixes the divergence of $\math
 :::
 
 ::: misconception mis:fim-always-lowers (A dielectric always lowers the field)
-A dielectric lowers the field inside itself when its bound charge faces the field, and the shape decides how much (@sec:fim-linear). A slab along the field does not change it at all. Outside the dielectric the field can grow: at the poles of a drop of water in a field $E_0$ the field is $2.93E_0$. In a spherical hole in a dielectric the field is larger than in the material around it, by up to a factor of $\tfrac32$ (@eq:fim-cavity). And oil is pulled up between the plates of a capacitor because the field at its surface does work on it (@sec:fim-linear).
+A dielectric lowers the field inside itself when its bound charge faces the field, and the shape decides how much (@sec:fim-linear). A slab along the field does not change it at all. Outside the dielectric the field can grow: at the poles of a drop of water in a field $E_0$ the field is $2.93E_0$. In a spherical hole in a dielectric the field is larger than in the material around it, by up to a factor of $\tfrac32$ (@eq:fim-cavity). And oil is pulled up between the plates of a capacitor by the bulging field at the lower edge of the plates (@sec:fim-linear).
 :::
 
 ::: misconception mis:fim-inside-magnet (The field inside a magnet points the same way as outside)

@@ -49,7 +49,7 @@ The surface of a piece of iron with $\mu_r = 1000$ (below) and air (above). (a) 
 ::: example ex:fim-iron-surface (A field that leaves iron)
 In a piece of soft iron with $\mu_r = 1000$, the field is $B = \qty{1.0}{T}$ at $85°$ to the normal of its surface, nearly along the surface. Find the field just outside in the air, and its direction.
 
-*Estimate.* The iron multiplies $H_\parallel$ by a thousand to make $B_\parallel$, so outside, where $H_\parallel$ is the same, $B_\parallel$ is a thousand times smaller. The normal part, about a tenth of a tesla, passes unchanged. The field outside should be about \qty{0.1}{T} and almost normal to the surface.
+*Estimate.* The iron multiplies $H_\parallel$ by a thousand to make $B_\parallel$, so outside, where $H_\parallel$ is the same, $B_\parallel$ is a thousandth of that. The normal part, about a tenth of a tesla, passes unchanged. The field outside should be about \qty{0.1}{T} and almost normal to the surface.
 
 *Solution.* The normal part is $B_\perp = \qty{1.0}{T} \times \cos 85° = \qty{0.0872}{T}$ on both sides. In the iron the part along the surface is $H_\parallel = B\sin 85°/(\mu_0\mu_r) = \qty{793}{A/m}$, and in the air it is the same, so $B_\parallel = \mu_0H_\parallel = \qty{9.96e-4}{T}$. The field outside is $\qty{0.0872}{T}$ at the angle $\arctan(\tan 85°/1000) = 0.65°$ from the normal.
 

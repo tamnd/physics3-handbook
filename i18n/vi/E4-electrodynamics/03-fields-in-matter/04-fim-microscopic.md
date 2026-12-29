@@ -1,7 +1,7 @@
 ---
 title: Phân tử và trường định xứ
 source: content/E4-electrodynamics/03-fields-in-matter/04-fim-microscopic.md
-source_hash: "6c198901"
+source_hash: "3c6fbc78"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vẽ một mặt cầu quanh phân tử được chọn, lớn so với khoảng
 $$ \mathbf{E}_\text{loc} = \mathbf{E} + \frac{\mathbf{P}}{3\varepsilon_0} . $$ {#eq:fim-local-field}
 :::
 
-Mặt cầu trong lập luận này chỉ được vẽ trong tưởng tượng, và vật liệu bên trong nó giữ nguyên sự phân cực. Nó không phải cái lỗ thật của @eq:fim-cavity, trong đó vật liệu quanh lỗ thay đổi sự phân cực của mình cho hợp với lỗ. Phân tử cảm nhận một trường lớn hơn trường trung bình. Các phân tử bên cạnh nằm dọc theo trường quay đầu dương về phía nó ở một bên và đầu âm ở bên kia, và cả hai đều đẩy nó theo cùng một chiều (@fig:fim-local).
+Mặt cầu trong lập luận này chỉ được vẽ trong tưởng tượng, và vật liệu bên trong nó giữ nguyên sự phân cực. Nó không phải cái lỗ thật của @eq:fim-cavity, trong đó vật liệu quanh lỗ thay đổi sự phân cực của mình cho hợp với lỗ. Phân tử cảm nhận một trường lớn hơn trường trung bình. Phần thêm $\mathbf{P}/3\varepsilon_0$ đến từ vật liệu bên ngoài mặt cầu tưởng tượng. Điện tích liên kết của nó trên thành mặt cầu là âm ở phía trên phân tử và dương ở phía dưới, và cả hai đều đẩy phân tử theo chiều của trường (@fig:fim-local).
 
 ::: figure fig:fim-local {fig=e4-03-local width=1}
 Một phân tử (màu nhấn) trong một vật liệu bị phân cực, với trường vĩ mô $\mathbf{E}$ hướng lên. (a) Mặt cầu tưởng tượng quanh phân tử, với điện tích liên kết trên thành của nó như vật liệu bên ngoài nhìn thấy. Điện tích này âm ở thành trên và dương ở thành dưới, nên trường của nó tại tâm, $\mathbf{P}/3\varepsilon_0$, hướng lên. (b) Các lưỡng cực bên trong mặt cầu trên một mạng lập phương: trường của chúng tại tâm triệt tiêu nhau.
@@ -50,7 +50,7 @@ Các nhà hoá học viết nó cho một mol. Nhân cả hai vế với thể t
 *Kiểm tra.* Heli cao hơn giá trị lí thuyết 0,7 %, trong khi $\varepsilon_\mathrm{r} - 1$ đo được chính xác tới khoảng 0,6 %. Argon khớp tới 0,1 %. Ở đây thừa số $\varepsilon_\mathrm{r} + 2$ thay cho 3 chỉ làm $\alpha$ thay đổi một phần $10^4$, nên trong chất khí trường định xứ không quan trọng.
 :::
 
-Chất lỏng là phép thử của trường định xứ. Các phân tử cacbon tetraclorua, $\mathrm{CCl_4}$, không có mômen lưỡng cực riêng. Trong hơi, độ phân cực mol của chúng là \qty{28.14}{cm^3/mol} [@maryott1953]. Chất lỏng ở \qty{20}{°C} có khối lượng riêng \qty{1.594}{g/cm^3} [@haynes2016] và khối lượng mol \qty{153.82}{g/mol}, nên thể tích mol của nó là \qty{96.50}{cm^3/mol}, và $n\alpha/3\varepsilon_0 = 28{,}14/96{,}50 = 0{,}2916$. Khi đó @eq:fim-clausius-mossotti cho $\varepsilon_\mathrm{r} = 2{,}235$. Giá trị đo được là 2,238 [@maryott1951]. Không có trường định xứ, $\varepsilon_\mathrm{r} - 1 = n\alpha/\varepsilon_0$ sẽ cho 1,875, sai xa (@fig:fim-clausius-mossotti). Trường định xứ làm sự phân cực của chất lỏng tăng thêm một nửa, và hệ thức cho kết quả đúng từ hơi tới chất lỏng, qua một thừa số 300 về khối lượng riêng.
+Chất lỏng là phép thử của trường định xứ. Các phân tử cacbon tetraclorua, $\mathrm{CCl_4}$, không có mômen lưỡng cực riêng. Trong hơi, độ phân cực mol của chúng là \qty{28.14}{cm^3/mol} [@maryott1953]. Chất lỏng ở \qty{20}{°C} có khối lượng riêng \qty{1.594}{g/cm^3} [@haynes2016] và khối lượng mol \qty{153.82}{g/mol}, nên thể tích mol của nó là \qty{96.50}{cm^3/mol}, và $n\alpha/3\varepsilon_0 = 28{,}14/96{,}50 = 0{,}2916$. Khi đó @eq:fim-clausius-mossotti cho $\varepsilon_\mathrm{r} = 2{,}235$. Giá trị đo được là 2,238 [@maryott1951]. Không có trường định xứ, $\varepsilon_\mathrm{r} - 1 = n\alpha/\varepsilon_0$ sẽ cho 1,875, sai xa (@fig:fim-clausius-mossotti). Trường định xứ làm sự phân cực của chất lỏng tăng thêm khoảng 40 %, và hệ thức cho kết quả đúng từ hơi tới chất lỏng, qua một thừa số khoảng 300 về khối lượng riêng tính từ hơi ở nhiệt độ sôi, \qty{77}{°C}, và một atmôtphe.
 
 ::: figure fig:fim-clausius-mossotti {fig=e4-03-clausius-mossotti width=1}
 $\varepsilon_\mathrm{r} - 1$ theo $x = n\alpha/3\varepsilon_0$, cả hai theo thang logarit. Đường đứt nét là quy tắc không có trường định xứ, $\varepsilon_\mathrm{r} - 1 = 3x$. Đường liền là hệ thức Clausius-Mossotti, $\varepsilon_\mathrm{r} - 1 = 3x/(1 - x)$, đường này đi theo quy tắc kia khi $x$ nhỏ và vọt lên vô cùng tại $x = 1$. Các điểm là khí heli và khí argon ở \qty{20}{°C} và áp suất một atmôtphe, lấy từ độ điện thẩm đo được và độ phân cực hoá lí thuyết của chúng, và cacbon tetraclorua lỏng, với $x$ lấy từ hơi của nó. Nước lỏng, với $x = 4{,}1$, nằm ngoài $x = 1$, nơi hệ thức không có nghiệm.
@@ -78,13 +78,13 @@ Chỗ sai nằm ở mặt cầu của @der:fim-local-field. Nó giả thiết r�
 
 Bộ dữ liệu `malmberg-water` cho độ điện thẩm của nước từ 0 tới \qty{100}{°C}, đo tại Cục Tiêu chuẩn Quốc gia Hoa Kỳ với độ bất định 0,05 [@malmberg1956]. Nó giảm từ 87,7 ở điểm đông đặc xuống 55,7 ở điểm sôi. Nếu chỉ có phần do quay, nó sẽ giảm theo $1/T$, và phép khớp $\varepsilon_\mathrm{r} = a + b/T$ với các số đo cho $b = \qty{32700}{K}$ và $a = -31{,}6$, không có điểm nào lệch khỏi đường cong quá 0,47 (@fig:fim-water). Phép khớp trông tốt, nhưng hằng số lại âm. Phần không quay phải dương, khoảng 1,8, nên phần do quay giảm nhanh hơn $1/T$.
 
-Tích $\varepsilon_\mathrm{r}T$ cho thấy điều đó. Một định luật thuần $1/T$ sẽ giữ tích này không đổi, nhưng nó giảm 13 % từ 0 tới \qty{99}{°C}. Khối lượng riêng giảm 4 % trong cùng khoảng ấy [@haynes2016]. Phần còn lại là do mạng lưới liên kết hiđrô, mạng này lỏng dần khi nước ấm lên, nên thừa số $g$ giảm. @exr:fim-water-fit đề nghị bạn tự khớp dữ liệu.
+Tích $\varepsilon_\mathrm{r}T$ cho thấy điều đó. Một định luật thuần $1/T$ sẽ giữ tích này không đổi, nhưng nó giảm 13 % từ \qty{0.1}{°C} tới \qty{99}{°C}, nhiệt độ đo đầu tiên và cuối cùng. Khối lượng riêng giảm 4 % trong cùng khoảng ấy [@haynes2016]. Phần còn lại là do mạng lưới liên kết hiđrô, mạng này lỏng dần khi nước ấm lên, nên thừa số $g$ giảm. @exr:fim-water-fit đề nghị bạn tự khớp dữ liệu.
 
 ::: figure fig:fim-water {fig=e4-03-water width=1}
-Độ điện thẩm tĩnh của nước từ 0 tới \qty{100}{°C} [@malmberg1956]. (a) Các điểm đo cách nhau \qty{5}{°C} và đường khớp $a + b/T$ với $a = -31{,}6$ và $b = \qty{32700}{K}$; độ lệch, nhiều nhất là 0,47, được vẽ phóng to mười lần ở bên dưới. (b) Tích $\varepsilon_\mathrm{r}T$, mà một phần do quay theo $1/T$ cùng một hằng số dương sẽ giữ gần như không đổi: nó giảm từ \qty{23960}{K} xuống \qty{20830}{K}.
+Độ điện thẩm tĩnh của nước từ 0 tới \qty{100}{°C} [@malmberg1956]. (a) Các điểm đo cách nhau \qty{5}{°C} và đường khớp $a + b/T$ với $a = -31{,}6$ và $b = \qty{32700}{K}$; độ lệch, nhiều nhất là 0,47, được vẽ phóng to mười lần ở bên dưới. (b) Tích $\varepsilon_\mathrm{r}T$, mà một phần do quay theo $1/T$ cùng một hằng số dương sẽ giữ gần như không đổi: nó giảm từ \qty{23960}{K} ở \qty{0.1}{°C} xuống \qty{20830}{K} ở \qty{99}{°C}, hai điểm đo đầu tiên và cuối cùng.
 :::
 
-Sự quay cần thời gian. Một phân tử nước cần khoảng mười picô giây để đi theo một trường, nên trên vài chục gigahec phần do quay mờ dần và chỉ còn các electron và các hạt nhân đi theo trường. Ở tần số của ánh sáng, độ điện thẩm của nước là $1{,}333^2 = 1{,}78$, bình phương chiết suất của nó. Chương 6 theo dõi độ điện thẩm từ giá trị tĩnh tới giá trị quang học, và lò vi sóng hoạt động ở khoảng giữa.
+Sự quay cần thời gian. Một phân tử nước cần khoảng mười picô giây để đi theo một trường, nên trên vài chục gigahéc phần do quay mờ dần và chỉ còn các electron và các hạt nhân đi theo trường. Ở tần số của ánh sáng, độ điện thẩm của nước là $1{,}333^2 = 1{,}78$, bình phương chiết suất của nó. Chương 6 theo dõi độ điện thẩm từ giá trị tĩnh tới giá trị quang học. Lò vi sóng, ở \qty{2.45}{GHz}, hoạt động dưới khoảng đó, nơi các phân tử vẫn theo kịp trường nhưng trễ sau nó một chút, và sự trễ này làm nóng nước.
 
 ::: check chk:fim-microscopic
 1. Nitơ ở \qty{20}{°C} và áp suất một atmôtphe có $\varepsilon_\mathrm{r} - 1 = 548{,}0 \times 10^{-6}$. Tìm $\alpha/4\pi\varepsilon_0$ của một phân tử.
