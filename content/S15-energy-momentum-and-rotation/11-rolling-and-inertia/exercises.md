@@ -59,7 +59,7 @@ Some phones can film at 120 frames per second, four times as fast as the phone i
 :::
 
 ::: exercise exr:moi-lab-hollow-ball (A hollow ball on the board) {level=2 kind=data}
-A thin hollow plastic ball rolls from rest down the board of @lab:moi-race, with $\sin\theta = 0.0867$ and $d = \qty{1.20}{m}$. Three runs give the times 2.20, 2.27 and \qty{2.17}{s}. These readings are simulated: a computer made them to show what such a run gives. (a) The ball is close to a thin hollow sphere, so use @tbl:moi-shapes and @eq:moi-slope-a to predict its time. (b) Find the mean time and the value of $I/(m r^2)$ that @eq:moi-lab-ratio gives from it, and compare this value with the table. (c) The hollow ball and the solid ball start together. Use the predicted accelerations to find how far the hollow ball is behind when the solid ball reaches the finish tape.
+A thin hollow plastic ball, \qty{70}{mm} across and of mass \qty{20}{g}, rolls from rest down the board of @lab:moi-race, with $\sin\theta = 0.0867$ and $d = \qty{1.20}{m}$. Three runs give the times 2.20, 2.23 and \qty{2.17}{s}. These readings are simulated: a computer made them to show what such a run gives. Its model has a small rolling loss and the drag of the air. (a) The ball is close to a thin hollow sphere, so use @tbl:moi-shapes and @eq:moi-slope-a to predict its time. (b) Find the mean time and the value of $I/(m r^2)$ that @eq:moi-lab-ratio gives from it, and compare this value with the table. Say why it comes out high. (c) The hollow ball and the solid ball start together. Use the predicted accelerations to find how far the hollow ball is behind when the solid ball reaches the finish tape.
 :::
 
 ::: exercise exr:moi-lab-tape (A new and an old roll of tape) {level=2 kind=context}
@@ -67,7 +67,7 @@ Two rolls of tape have the same inner radius of \qty{38}{mm}. The new roll has a
 :::
 
 ::: exercise exr:moi-lab-errors (How errors move the result) {level=3 kind=derivation}
-In @eq:moi-lab-ratio, write $k$ for $I/(m r^2)$. (a) The time $t$ grows by a small amount $\Delta t$. Show that $k$ then grows by about $(1 + k) \times 2\Delta t/t$. (b) The empty can took \qty{2.37}{s} on the board of @lab:moi-race, with $g\sin\theta = \qty{0.850}{m/s^2}$ and $d = \qty{1.20}{m}$. Find $k$ and the amount by which it grows when the time is \qty{0.03}{s} longer, and check the result of (a). (c) The height of the top end was in fact \qty{132}{mm}, not \qty{130}{mm}. Find how much $k$ changes for the same time of \qty{2.37}{s}. (d) An error of 1 % in the time and an error of 1 % in the height are not equal. Use (a) and (c) to say which one counts more, and by what factor.
+In @eq:moi-lab-ratio, write $k$ for $I/(m r^2)$. (a) The time $t$ grows by a small amount $\Delta t$. Show that $k$ then grows by about $(1 + k) \times 2\Delta t/t$. (b) The empty can took \qty{2.41}{s} on the board of @lab:moi-race, with $g\sin\theta = \qty{0.850}{m/s^2}$ and $d = \qty{1.20}{m}$. Find $k$ and the amount by which it grows when the time is \qty{0.03}{s} longer, and check the result of (a). (c) The height of the top end was in fact \qty{132}{mm}, not \qty{130}{mm}. Find how much $k$ changes for the same time of \qty{2.41}{s}. (d) An error of 1 % in the time and an error of 1 % in the height are not equal. Use (a) and (c) to say which one counts more, and by what factor.
 :::
 
 ## Misconceptions

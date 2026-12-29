@@ -49,7 +49,7 @@ title: Solutions
 2. By @eq:moi-lab-ratio, $I/(m r^2) = \qty{9.81}{m/s^2} \times 0.100 \times (\qty{1.95}{s})^2/(2 \times \qty{1.20}{m}) - 1 = 1.55 - 1 = 0.55$. This is a little above the 0.5 of a solid cylinder.
 3. One frame lasts $1/30$ of a second, or \qty{0.033}{s}. The start and the finish can each be off by one frame, so a time can be off by up to \qty{0.07}{s}.
 4. As for a thick ring, $I/(m r^2) = \frac{1}{2}(1 + (38/60)^2) = \frac{1}{2}(1 + 0.401) = 0.70$. This is less than the 0.9 of the empty can, so the roll of tape beats it.
-5. The body and the board squash a little where they touch, and the air drags on the body. Both losses make each time a little longer. In the cans, the drink also turns a little.
+5. The body and the board squash a little where they touch, and the air drags on the body, most on the light empty can. Both losses make each time a little longer. In the full can, the drink also turns a little.
 :::
 
 ## Problems
@@ -177,13 +177,13 @@ For (c) and (d), both bodies start together from rest. So at any moment they hav
 :::
 
 ::: answer exr:moi-lab-hollow-ball
-(a) \qty{2.17}{s}; (b) \qty{2.21}{s} and 0.73, a little above the 0.67 of the table; (c) about \qty{0.19}{m}.
+(a) \qty{2.17}{s}; (b) \qty{2.20}{s} and 0.71, a little above the 0.67 of the table; (c) about \qty{0.19}{m}.
 :::
 
 ::: solution exr:moi-lab-hollow-ball
 (a) A thin hollow sphere has $I/(m r^2) = 2/3$ in @tbl:moi-shapes. With $g\sin\theta = \qty{9.81}{m/s^2} \times 0.0867 = \qty{0.850}{m/s^2}$, @eq:moi-slope-a gives $a = 0.850/(1 + 2/3) = \qty{0.510}{m/s^2}$. From rest, $d = \frac{1}{2} a t^2$, so $t = \sqrt{2 \times \qty{1.20}{m}/\qty{0.510}{m/s^2}} = \qty{2.17}{s}$.
 
-(b) The mean time is $(2.20 + 2.27 + 2.17)/3 = \qty{2.21}{s}$. Then @eq:moi-lab-ratio gives $I/(m r^2) = 0.850 \times 2.21^2/(2 \times 1.20) - 1 = 0.73$. This is about 10 % above the 0.67 of the table. The simulated runs include small losses of rolling, as in @sec:moi-race-lab, so every time is a little long.
+(b) The mean time is $(2.20 + 2.23 + 2.17)/3 = \qty{2.20}{s}$. Then @eq:moi-lab-ratio gives $I/(m r^2) = 0.850 \times 2.20^2/(2 \times 1.20) - 1 = 0.71$. This is about 7 % above the 0.67 of the table. The ball has a mass of only \qty{20}{g}, so the drag of the air slows it, as it slows the empty can in @sec:moi-race-lab. The small rolling loss makes each time a little longer too.
 
 (c) The solid ball has $a = 0.850/1.4 = \qty{0.607}{m/s^2}$. Both balls roll for the same time, so their distances are in the ratio of their accelerations. When the solid ball has rolled \qty{1.20}{m}, the hollow ball has rolled $\qty{1.20}{m} \times 0.510/0.607 = \qty{1.01}{m}$. So it is about \qty{0.19}{m} behind.
 :::
@@ -201,7 +201,7 @@ For (c) and (d), both bodies start together from rest. So at any moment they hav
 :::
 
 ::: answer exr:moi-lab-errors
-(a) See the solution; (b) $k = 0.99$, and it grows by 0.051; (c) $k$ grows by 0.031. (d) The error of the time counts twice as much.
+(a) See the solution; (b) $k = 1.06$, and it grows by about 0.05; (c) $k$ grows by 0.032. (d) The error of the time counts twice as much.
 :::
 
 ::: hint exr:moi-lab-errors
@@ -211,9 +211,9 @@ Write @eq:moi-lab-ratio as $1 + k = g\sin\theta\, t^2/(2 d)$. A small change of 
 ::: solution exr:moi-lab-errors
 (a) From @eq:moi-lab-ratio, $1 + k = g\sin\theta\, t^2/(2 d)$, so $1 + k$ grows in proportion to $t^2$. When $t$ grows to $t + \Delta t$, the square grows to $t^2 + 2t\Delta t + (\Delta t)^2$. For a small $\Delta t$, the last term is tiny, so $t^2$ grows by the share $2\Delta t/t$. Then $1 + k$ grows by the same share, and $k$ grows by about $(1 + k) \times 2\Delta t/t$.
 
-(b) With \qty{2.37}{s}, $k = 0.850 \times 2.37^2/(2 \times 1.20) - 1 = 1.989 - 1 = 0.99$. With \qty{2.40}{s}, $k = 0.850 \times 2.40^2/2.40 - 1 = 1.040$. So $k$ grows by 0.051. The rule of (a) gives $1.99 \times 2 \times 0.03/2.37 = 0.050$, close to this.
+(b) With \qty{2.41}{s}, $k = 0.850 \times 2.41^2/(2 \times 1.20) - 1 = 2.057 - 1 = 1.06$. With \qty{2.44}{s}, $k = 0.850 \times 2.44^2/2.40 - 1 = 1.11$. So $k$ grows by about 0.05. The rule of (a) gives $2.06 \times 2 \times 0.03/2.41 = 0.05$, the same.
 
-(c) By $\sin\theta = h/L$, the value of $g\sin\theta$ grows in proportion to $h$. The height of \qty{132}{mm} is 1.5 % more than \qty{130}{mm}. So $1 + k$ grows from 1.989 to $1.989 \times 132/130 = 2.020$, and $k$ grows by 0.031, to 1.02.
+(c) By $\sin\theta = h/L$, the value of $g\sin\theta$ grows in proportion to $h$. The height of \qty{132}{mm} is 1.5 % more than \qty{130}{mm}. So $1 + k$ grows from 2.057 to $2.057 \times 132/130 = 2.089$, and $k$ grows by 0.032, to 1.09.
 
 (d) By (a), a share of 1 % in the time changes $1 + k$ by 2 %. By (c), a share of 1 % in the height changes $1 + k$ by only 1 %. So the error of the time counts twice as much, because the time enters as its square.
 :::
