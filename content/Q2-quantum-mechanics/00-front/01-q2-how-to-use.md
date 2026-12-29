@@ -145,7 +145,7 @@ The book keeps these conventions from Chapter 1 to the end.
 
 Three kinds of numbers stay apart in the words too. A detector gives *counts*. A wave function gives *probabilities*. A *mean* belongs to many systems, all prepared in the same way.
 
-The table at the end of each chapter lists its new symbols. @sec:q2-table-of-quantities at the back of the book gathers all of them.
+The table at the end of each chapter lists its new symbols. The appendix "Notation" at the back of the book gathers all of them. @sec:q2-table-of-quantities gives units and dimensions.
 
 ## The four parts
 

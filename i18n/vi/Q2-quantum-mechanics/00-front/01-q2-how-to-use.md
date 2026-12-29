@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/Q2-quantum-mechanics/00-front/01-q2-how-to-use.md
-source_hash: "cfa54acb"
+source_hash: "65f56310"
 translator: agent
 reviewed_by: ""
 ---
@@ -149,7 +149,7 @@ Cuốn sách giữ các quy ước sau từ Chương 1 đến hết.
 
 Ba loại con số cũng được phân biệt bằng lời. Máy đếm cho *số đếm*. Hàm sóng cho *xác suất*. Một *giá trị trung bình* thuộc về nhiều hệ, tất cả được chuẩn bị giống nhau.
 
-Bảng ở cuối mỗi chương liệt kê các kí hiệu mới của chương. @sec:q2-table-of-quantities ở cuối sách gom tất cả lại.
+Bảng ở cuối mỗi chương liệt kê các kí hiệu mới của chương. Phụ lục về kí hiệu ở cuối sách gom tất cả lại, còn @sec:q2-table-of-quantities ghi đơn vị và thứ nguyên.
 
 ## Bốn phần
 
