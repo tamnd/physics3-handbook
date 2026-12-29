@@ -42,7 +42,7 @@ The derivation used the first order, and a sum was replaced by an integral. Is t
 ::: example ex:tdp-band (A band of 200 levels)
 A state lies in the middle of a band of 200 levels with the distance $\varepsilon = \qty{0.10}{\micro eV}$. The coupling to each is $w = \qty{0.050}{\micro eV}$. (a) Find the rate and the lifetime. (b) After $\qty{4.0}{ns}$, how many levels lie under the peak?
 
-*(a)* $\varrho = 1/\varepsilon = \qty{e7}{eV^{-1}}$. So $\Gamma = 2\pi \times (\qty{5.0e-8}{eV})^2 \times \qty{e7}{eV^{-1}}/(\qty{6.58e-16}{eV.s}) = \qty{2.39e8}{s^{-1}}$. The lifetime is $1/\Gamma = \qty{4.19}{ns}$.
+*(a)* $\varrho = 1/\varepsilon = \qty{1.0e7}{eV^{-1}}$. So $\Gamma = 2\pi \times (\qty{5.0e-8}{eV})^2 \times \qty{1.0e7}{eV^{-1}}/(\qty{6.58e-16}{eV.s}) = \qty{2.39e8}{s^{-1}}$. The lifetime is $1/\Gamma = \qty{4.19}{ns}$.
 
 *(b)* The full width of the peak at half height is about $h/t$. For $\qty{4.0}{ns}$ this is $\qty{1.0}{\micro eV}$, or 10 levels. A sum over 10 levels is close to an integral.
 :::

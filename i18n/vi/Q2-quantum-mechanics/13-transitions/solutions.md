@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/13-transitions/solutions.md
-source_hash: "fe81c6fe"
+source_hash: "d951f3a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,7 +124,7 @@ Vậy số hạng thứ ba là $-P_2\hbar\omega_0$. Với $\omega_0 = \Omega$, $
 ::: solution exr:tdp-electron
 (a) $f = \qty{28.0}{GHz/T} \times \qty{0.35}{T} = \qty{9.8}{GHz}$. Sóng dài $c/f = \qty{3.1}{cm}$. Đó là vi sóng.
 
-(b) $\Omega/2\pi = \qty{28.0}{GHz/T} \times \qty{e-4}{T} = \qty{2.80}{MHz}$. Nửa chu kì là $\qty{0.18}{\micro s}$.
+(b) $\Omega/2\pi = \qty{28.0}{GHz/T} \times \qty{1.0e-4}{T} = \qty{2.80}{MHz}$. Nửa chu kì là $\qty{0.18}{\micro s}$.
 
 (c) $\qty{9.8}{GHz} \times \qty{0.179}{\micro s} = 1750$.
 

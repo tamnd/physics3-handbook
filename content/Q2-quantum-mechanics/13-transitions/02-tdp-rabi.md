@@ -51,7 +51,7 @@ The way of a spin from the upper to the lower pole, for $\delta = 0$. (a) In the
 ::: example ex:tdp-proton (A proton is turned over)
 A proton is in a field of $\qty{1.00}{T}$. A field of $\qty{10}{\micro T}$ turns with the right frequency. (a) How long does it take to turn the proton over? (b) What happens if the frequency is wrong by $\qty{426}{Hz}$? (c) What if it is wrong by $\qty{4}{kHz}$?
 
-*(a)* The proton has $\gamma/2\pi = \qty{42.58}{MHz/T}$ (@tbl:spn-gamma). So $\Omega/2\pi = \qty{42.58}{MHz/T} \times \qty{e-5}{T} = \qty{426}{Hz}$. Half a period of this takes $1/(2 \times \qty{426}{Hz}) = \qty{1.17}{ms}$. In this time the arrow runs 50 000 times around the strong field.
+*(a)* The proton has $\gamma/2\pi = \qty{42.58}{MHz/T}$ (@tbl:spn-gamma). So $\Omega/2\pi = \qty{42.58}{MHz/T} \times \qty{1.0e-5}{T} = \qty{426}{Hz}$. Half a period of this takes $1/(2 \times \qty{426}{Hz}) = \qty{1.17}{ms}$. In this time the arrow runs 50 000 times around the strong field.
 
 *(b)* Now $\delta = \Omega$. The fraction in front is $\frac12$. The proton never gets further than halfway.
 

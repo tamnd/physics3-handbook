@@ -120,7 +120,7 @@ So the third term is $-P_2\hbar\omega_0$. For $\omega_0 = \Omega$ the largest $P
 ::: solution exr:tdp-electron
 (a) $f = \qty{28.0}{GHz/T} \times \qty{0.35}{T} = \qty{9.8}{GHz}$. The wave is $c/f = \qty{3.1}{cm}$ long. These are microwaves.
 
-(b) $\Omega/2\pi = \qty{28.0}{GHz/T} \times \qty{e-4}{T} = \qty{2.80}{MHz}$. Half a period is $\qty{0.18}{\micro s}$.
+(b) $\Omega/2\pi = \qty{28.0}{GHz/T} \times \qty{1.0e-4}{T} = \qty{2.80}{MHz}$. Half a period is $\qty{0.18}{\micro s}$.
 
 (c) $\qty{9.8}{GHz} \times \qty{0.179}{\micro s} = 1750$.
 
