@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: một nam châm và hai nam châm"
 source: content/E4-electrodynamics/02-multipoles/07-mpl-magnet-lab.md
-source_hash: "134e6bf5"
+source_hash: "e656b2f3"
 translator: agent
 reviewed_by: ""
 ---
 
-Phần mở đầu đã hỏi từ trường của hai đĩa hướng ngược chiều nhau giảm theo khoảng cách như thế nào. Bài thực hành này đo điều đó. Điện thoại có một từ kế đọc được ba thành phần của từ trường, và ở cách vài xentimét, từ trường của một nam châm đĩa lớn gấp mười lần từ trường của Trái Đất. Một đĩa nằm phẳng là một lưỡng cực, và trong mặt phẳng chứa tâm của nó, từ trường giảm theo $1/r^3$ (@eq:mpl-dipole-field). Hai đĩa đặt cạnh nhau, một cái cực bắc hướng lên và một cái cực nam hướng lên, không có mômen lưỡng cực, và từ trường của chúng giảm theo $1/r^4$, đó là từ trường của một tứ cực. Bài thực hành đo cả hai độ dốc, mômen của một đĩa, và khoảng cách giữa hai lưỡng cực của cặp.
+Phần mở đầu đã hỏi từ trường của hai đĩa hướng ngược chiều nhau giảm theo khoảng cách như thế nào. Bài thực hành này đo điều đó. Điện thoại có một từ kế đọc được ba thành phần của từ trường, và ở cách vài xentimét, từ trường của một nam châm đĩa lớn gấp mười lần từ trường của Trái Đất. Một đĩa nằm phẳng là một lưỡng cực, và trong mặt phẳng chứa tâm của nó, từ trường giảm theo $1/r^3$ (@eq:mpl-dipole-field). Hai đĩa đặt cạnh nhau, một cái cực bắc hướng lên và một cái cực nam hướng lên, không có mômen lưỡng cực, và từ trường của chúng giảm theo $1/r^4$, đó là từ trường của một tứ cực. Bài thực hành đo cả hai độ dốc, mômen của một đĩa, và khoảng cách giữa hai lưỡng cực của cặp (@fig:mpl-lab).
 
 ::: lab lab:mpl-magnet-quadrupole (Một nam châm và hai nam châm) {kind=home kit=maker}
 *Mục tiêu.* Đo thành phần thẳng đứng của từ trường trong mặt phẳng của các nam châm, từ 3 tới \qty{15}{cm}, với một nam châm đĩa và với hai đĩa hướng ngược chiều nhau. Tìm độ dốc của mỗi trường hợp trên đồ thị log-log, mômen $m$ của một đĩa, và tích $ms$ của cặp.

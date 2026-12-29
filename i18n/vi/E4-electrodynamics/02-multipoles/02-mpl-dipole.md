@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực điện
 source: content/E4-electrodynamics/02-multipoles/02-mpl-dipole.md
-source_hash: "2e21279a"
+source_hash: "02c84906"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Tìm điện tích $\delta$ mà mômen đo được đòi hỏi trong mô hình 
 *Ước lượng.* Phân tử trung hoà, nên mômen của nó không phụ thuộc vào gốc toạ độ (@thm:mpl-first-moment). Đặt gốc ở nguyên tử oxi. Mỗi nguyên tử hiđro cách đó khoảng \qty{0.1}{nm}, nên $p \approx 2\delta \times \qty{0.1}{nm} \times \cos 52°$. Với $\delta = e$, giá trị đó khoảng \qty{2e-29}{C.m}, gấp ba giá trị đo được, nên $\delta$ phải gần $e/3$.
 
 *Lời giải.* Đối với nguyên tử oxi, chỉ hai nguyên tử hiđro đóng góp. Các thành phần vuông góc với đường phân giác triệt tiêu nhau, còn dọc theo đường phân giác mỗi nguyên tử cho $\delta\,b\cos(\alpha/2)$, với $b = \qty{95.8}{pm}$ và $\alpha = 104{,}5°$. Vậy $p = 2\delta b\cos(\alpha/2)$, và
-$$ \delta = \frac{p}{2b\cos(\alpha/2)} = \frac{\qty{6.19e-30}{C.m}}{2 \times \qty{95.8e-12}{m} \times 0.6122} = \qty{5.27e-20}{C} = 0.329\,e . $$
+$$ \delta = \frac{p}{2b\cos(\alpha/2)} = \frac{\qty{6.19e-30}{C.m}}{2 \times \qty{95.8e-12}{m} \times 0.6122} = \qty{5.28e-20}{C} = 0.329\,e . $$
 Mô hình nước lỏng cho $p = 2 \times 0{,}417\,e \times \qty{95.72}{pm} \times \cos 52{,}26° = \qty{7.83e-30}{C.m}$, tức 2,35 đơbai, lớn hơn mômen của một phân tử tự do khoảng một phần tư.
 
 *Kiểm tra.* Các electron được dùng chung, nên điện tích bằng một phần ba $e$ trên mỗi nguyên tử hiđro là một cách tóm tắt đám mây electron, chứ không phải số hạt đếm được. Trong chất lỏng, mỗi phân tử nằm trong trường của các phân tử bên cạnh, trường này kéo các electron của nó lệch thêm về phía oxi và làm mômen của nó tăng lên. Một mô hình với điện tích cố định phải gộp phần mômen thêm ấy vào $\delta$, và mô hình này đã làm như vậy.

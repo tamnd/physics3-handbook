@@ -72,7 +72,7 @@ Find the charge $\delta$ that the measured moment needs in the model of @fig:mpl
 *Estimate.* The molecule is neutral, so its moment does not depend on the origin (@thm:mpl-first-moment). Put the origin on the oxygen atom. Each hydrogen atom sits about \qty{0.1}{nm} away, so $p \approx 2\delta \times \qty{0.1}{nm} \times \cos 52°$. For $\delta = e$ that is about \qty{2e-29}{C.m}, three times the measured value, so $\delta$ should be near $e/3$.
 
 *Solution.* About the oxygen atom only the two hydrogen atoms count. Their parts across the halving line cancel, and along it each gives $\delta\,b\cos(\alpha/2)$, with $b = \qty{95.8}{pm}$ and $\alpha = 104.5°$. So $p = 2\delta b\cos(\alpha/2)$, and
-$$ \delta = \frac{p}{2b\cos(\alpha/2)} = \frac{\qty{6.19e-30}{C.m}}{2 \times \qty{95.8e-12}{m} \times 0.6122} = \qty{5.27e-20}{C} = 0.329\,e . $$
+$$ \delta = \frac{p}{2b\cos(\alpha/2)} = \frac{\qty{6.19e-30}{C.m}}{2 \times \qty{95.8e-12}{m} \times 0.6122} = \qty{5.28e-20}{C} = 0.329\,e . $$
 The model of liquid water gives $p = 2 \times 0.417\,e \times \qty{95.72}{pm} \times \cos 52.26° = \qty{7.83e-30}{C.m}$, or 2.35 debye, about a quarter more than the moment of a free molecule.
 
 *Check.* The electrons are shared, so a charge of a third of $e$ on each hydrogen atom is a summary of the cloud, not a count of particles. In the liquid each molecule sits in the field of its neighbours, which pulls its electrons further toward the oxygen and adds to its moment. A model with fixed charges must fold that extra moment into $\delta$, and it does.

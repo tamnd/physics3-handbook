@@ -152,7 +152,7 @@ and with the factor $1/6$ of @eq:mpl-energy-series, $U = -Q'\Theta/(8\pi\varepsi
 
 (c) $e/(4\pi\varepsilon_0R^3) = \qty{1.15e19}{V/m^2}$ at \qty{0.5}{nm}, so end on $U = \qty{-1.65e-20}{J} = \qty{-0.103}{eV}$, and side on half of it with the other sign, \qty{+0.051}{eV}. The difference, \qty{0.154}{eV}, is 6.0 times $k_\mathrm{B}T = \qty{0.0259}{eV}$. The ion is near the negative oxygen end in the first case and near the positive carbon atom in the second. So the molecule turns an end toward a positive ion, and the ion holds it there most of the time.
 
-(d) With $\delta = 0.332\,e$ at $b = \qty{116.0}{pm}$ the exact sums of three Coulomb energies are \qty{-0.109}{eV} end on and \qty{+0.049}{eV} side on, \qty{6}{\%} and \qty{4}{\%} from the quadrupole terms, since $b/R = 0.23$ is not small. A water molecule that points its oxygen at the ion has $U = -pe/(4\pi\varepsilon_0R^2) = \qty{-0.223}{eV}$, twice as much. Its energy also falls as $1/R^2$, not $1/R^3$.
+(d) With $\delta = 0.332\,e$ at $b = \qty{116.0}{pm}$ the exact sums of three Coulomb energies are \qty{-0.109}{eV} end on and \qty{+0.049}{eV} side on. These are \qty{6}{\%} and \qty{4}{\%} from the quadrupole terms, since $b/R = 0.23$ is not small. A water molecule that points its oxygen at the ion has $U = -pe/(4\pi\varepsilon_0R^2) = \qty{-0.223}{eV}$, twice as much. Its energy also falls as $1/R^2$, not $1/R^3$.
 :::
 
 ::: hint exr:mpl-ion-co2
@@ -254,13 +254,13 @@ $$ \Phi = \frac{m}{4\pi}\left(\frac{z}{\lvert\mathbf{r} - \tfrac{s}{2}\hat{\math
 :::
 
 ::: answer exr:mpl-muonium
-(a) \qty{4464.2}{MHz}. (b) $1.9 \times 10^{-4}$ too high. (c) The muon is a point, with no spread of charge or moment.
+(a) \qty{4464.2}{MHz}. (b) $2.0 \times 10^{-4}$ too high. (c) The muon is a point, with no spread of charge or moment.
 :::
 
 ::: solution exr:mpl-muonium
 (a) In @eq:mpl-hyperfine put $\mu_\mu$ for $\mu_\mathrm{p}$. Then $\Delta E/h = \qty{4529.3}{MHz}$. The factor for the density is $(1 + 1/206.768)^{-3} = 0.98563$, which gives \qty{4464.2}{MHz}. The muon is lighter than the proton, so this factor matters more than for hydrogen.
 
-(b) $(4464.2 - 4463.3)/4463.3 = 1.9 \times 10^{-4}$.
+(b) $(4464.2 - 4463.3)/4463.3 = 2.0 \times 10^{-4}$.
 
 (c) The proton is a body of about \qty{0.84}{fm} with its charge and its moment spread out, and the cloud of the electron overlaps it. Part of the miss for hydrogen comes from that structure, which the contact term leaves out. The muon is a point, as far as any experiment can tell. Its miss comes only from small effects of relativity and from the radiative corrections of quantum electrodynamics, which can be computed. Those corrections are of the order of $\alpha^2 = 5 \times 10^{-5}$ and $\alpha(m_\mathrm{e}/m_\mu)$, which gives the size of the miss.
 :::

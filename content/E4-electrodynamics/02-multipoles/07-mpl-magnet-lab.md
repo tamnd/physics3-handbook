@@ -2,7 +2,7 @@
 title: "Lab: one magnet and two"
 ---
 
-The opening asked how the field of two discs, pointing opposite ways, falls with distance. This lab measures it. A phone has a magnetometer that reads the three components of the field, and the field of one disc magnet at a few centimetres is ten times the field of the Earth. One disc lying flat is a dipole, and in the plane of its centre its field falls as $1/r^3$ (@eq:mpl-dipole-field). Two discs side by side, one with its north pole up and one with its south pole up, have no dipole moment, and their field falls as $1/r^4$, the field of a quadrupole. The lab measures both slopes, the moment of one disc, and the distance between the two dipoles of the pair.
+The opening asked how the field of two discs, pointing opposite ways, falls with distance. This lab measures it. A phone has a magnetometer that reads the three components of the field, and the field of one disc magnet at a few centimetres is ten times the field of the Earth. One disc lying flat is a dipole, and in the plane of its centre its field falls as $1/r^3$ (@eq:mpl-dipole-field). Two discs side by side, one with its north pole up and one with its south pole up, have no dipole moment, and their field falls as $1/r^4$, the field of a quadrupole. The lab measures both slopes, the moment of one disc, and the distance between the two dipoles of the pair (@fig:mpl-lab).
 
 ::: lab lab:mpl-magnet-quadrupole (One magnet and two) {kind=home kit=maker}
 *Goal.* Measure the vertical field in the plane of the magnets, from 3 to \qty{15}{cm}, of one disc magnet and of two discs pointing opposite ways. Find the slope of each on a log-log plot, the moment $m$ of one disc, and the product $ms$ of the pair.

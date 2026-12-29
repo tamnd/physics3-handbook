@@ -26,7 +26,7 @@ Steam at \qty{100}{°C} and one atmosphere sits in a field of \qty{1}{MV/m}. (a)
 A flat disc of radius $R$ carries a dipole layer of uniform $\mathcal{D}$, with its positive side facing $+z$ (@fig:mpl-exr-layer). (a) Use @eq:mpl-layer to show that on the axis $V = (\mathcal{D}/2\varepsilon_0)(1 - z/\sqrt{z^2 + R^2})$ for $z > 0$, and find $V$ for $z < 0$. (b) Show that $V$ jumps by $\mathcal{D}/\varepsilon_0$ across the disc. (c) Show that far away the disc is a dipole, and find its moment. (d) Take $\mathcal{D} = \qty{1e-12}{C/m}$ and $R = \qty{1}{cm}$. Find the jump, and $V$ at $z = \qty{1}{mm}$, \qty{1}{cm} and \qty{10}{cm}. Where does the far-field formula of (c) become good to \qty{1}{\%}?
 :::
 
-::: figure fig:mpl-exr-layer {fig=e4-02-exr-layer width=0.8}
+::: figure fig:mpl-exr-layer {fig=e4-02-exr-layer width=0.95}
 A disc of radius $R$ with a dipole layer, its positive side up, seen edge on. (a) A point on the axis at the height $z$ sees the disc in the cone of half angle $\alpha$, with $\cos\alpha = z/\sqrt{z^2 + R^2}$ (accent). (b) The potential on the axis against $z$, with its jump at $z = 0$.
 :::
 

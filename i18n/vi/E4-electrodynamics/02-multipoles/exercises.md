@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E4-electrodynamics/02-multipoles/exercises.md
-source_hash: "9701df8c"
+source_hash: "018c963d"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Hơi nước ở \qty{100}{°C} và áp suất một atmôtphe nằm trong đi�
 Một đĩa phẳng bán kính $R$ mang một lớp lưỡng cực $\mathcal{D}$ đều, với mặt dương quay về phía $+z$ (@fig:mpl-exr-layer). (a) Dùng @eq:mpl-layer để chứng tỏ rằng trên trục $V = (\mathcal{D}/2\varepsilon_0)(1 - z/\sqrt{z^2 + R^2})$ khi $z > 0$, và tìm $V$ khi $z < 0$. (b) Chứng tỏ rằng $V$ nhảy một lượng $\mathcal{D}/\varepsilon_0$ khi đi qua đĩa. (c) Chứng tỏ rằng ở xa đĩa là một lưỡng cực, và tìm mômen của nó. (d) Lấy $\mathcal{D} = \qty{1e-12}{C/m}$ và $R = \qty{1}{cm}$. Tìm bước nhảy, và $V$ tại $z = \qty{1}{mm}$, \qty{1}{cm} và \qty{10}{cm}. Từ đâu thì công thức trường xa ở (c) chính xác tới \qty{1}{\%}?
 :::
 
-::: figure fig:mpl-exr-layer {fig=e4-02-exr-layer width=0.8}
+::: figure fig:mpl-exr-layer {fig=e4-02-exr-layer width=0.95}
 Một đĩa bán kính $R$ mang lớp lưỡng cực, mặt dương hướng lên, nhìn từ cạnh. (a) Một điểm trên trục ở độ cao $z$ nhìn thấy đĩa trong hình nón có nửa góc ở đỉnh $\alpha$, với $\cos\alpha = z/\sqrt{z^2 + R^2}$ (màu nhấn). (b) Thế trên trục theo $z$, với bước nhảy tại $z = 0$.
 :::
 

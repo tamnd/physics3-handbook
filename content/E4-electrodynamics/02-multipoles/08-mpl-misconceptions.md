@@ -5,11 +5,11 @@ title: Misconceptions
 Six wrong ideas about multipoles are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:mpl-neutral-no-field (A neutral body has no field outside)
-A total charge of zero removes only the first term of @eq:mpl-expansion. Whatever the charges do not cancel in their moments still makes a field. A molecule of water has no net charge, but its dipole moment of \qty{6.2e-30}{C.m} makes a field that falls as $1/r^3$ and holds the molecules of liquid water together (@ex:mpl-water). A molecule of carbon dioxide has no dipole moment either, but its quadrupole moment, \qty{-14.3e-40}{C.m^2}, has been measured (@ex:mpl-co2). Only a body with every moment zero, such as a ball of charge with a spherical shell of the opposite charge around it, has no field outside, and that needs exact symmetry.
+A total charge of zero removes only the first term of @eq:mpl-expansion (@sec:mpl-expansion). Whatever the charges do not cancel in their moments still makes a field. A molecule of water has no net charge, but its dipole moment of \qty{6.2e-30}{C.m} makes a field that falls as $1/r^3$ and holds the molecules of liquid water together (@ex:mpl-water). A molecule of carbon dioxide has no dipole moment either, but its quadrupole moment, \qty{-14.3e-40}{C.m^2}, has been measured (@ex:mpl-co2). Only a body with every moment zero, such as a ball of charge with a spherical shell of the opposite charge around it, has no field outside, and that needs exact symmetry.
 :::
 
 ::: misconception mis:mpl-origin (The dipole moment of any body depends on the origin)
-Moving the origin by $\mathbf{a}$ changes the dipole moment by $-q\mathbf{a}$, where $q$ is the total charge (@eq:mpl-shift-p). For a neutral body the change is zero, and the dipole moment belongs to the body, not to the choice of origin (@thm:mpl-first-moment). The dipole moment of a molecule of water has one value, whatever point is taken as the origin. What depends on the origin is the dipole moment of a charged body, such as an ion. The same rule goes one step up: the quadrupole moment depends on the origin unless both the charge and the dipole moment are zero (@eq:mpl-shift-q).
+Moving the origin by $\mathbf{a}$ changes the dipole moment by $-q\mathbf{a}$, where $q$ is the total charge (@eq:mpl-shift-p, @sec:mpl-expansion). For a neutral body the change is zero, and the dipole moment belongs to the body, not to the choice of origin (@thm:mpl-first-moment). The dipole moment of a molecule of water has one value, whatever point is taken as the origin. What depends on the origin is the dipole moment of a charged body, such as an ion. The same rule goes one step up: the quadrupole moment depends on the origin unless both the charge and the dipole moment are zero (@eq:mpl-shift-q).
 :::
 
 ::: misconception mis:mpl-magnet-square (The field of a magnet falls as $1/r^2$)
@@ -21,7 +21,7 @@ Two equal dipoles pointing opposite ways have no total dipole moment, but they a
 :::
 
 ::: misconception mis:mpl-quad-two-dipoles (A quadrupole is two dipoles and nothing more)
-Two opposite dipoles are one way to make a quadrupole, but the quadrupole moment is a symmetric tensor with no trace, with five independent components (@eq:mpl-moments), and most quadrupoles are not built of dipoles. A nucleus that is a little longer than it is wide, or the bulge of the Earth at its equator, has a quadrupole moment from a smooth spread of charge or mass (@eq:mpl-nuclear-q, @eq:mpl-gravity). And two real dipoles are more than a quadrupole: the pair of the lab has a term of $1/r^6$ as well, which adds 9.3 % to its field at \qty{3}{cm} (@eq:mpl-lab-pair). A quadrupole is the term of order 2 in a series, not a list of parts.
+Two opposite dipoles are one way to make a quadrupole, but the quadrupole moment is a symmetric tensor with no trace, with five independent components (@eq:mpl-moments, @sec:mpl-quadrupole), and most quadrupoles are not built of dipoles. A nucleus that is a little longer than it is wide, or the bulge of the Earth at its equator, has a quadrupole moment from a smooth spread of charge or mass (@eq:mpl-nuclear-q, @eq:mpl-gravity). And two real dipoles are more than a quadrupole: the pair of the lab has a term of $1/r^6$ as well, which adds 9.3 % to its field at \qty{3}{cm} (@eq:mpl-lab-pair). A quadrupole is the term of order 2 in a series, not a list of parts.
 :::
 
 ::: misconception mis:mpl-down-to-source (The dipole formula holds down to the source)

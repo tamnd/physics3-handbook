@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-electrodynamics/02-multipoles/solutions.md
-source_hash: "8c3bf85e"
+source_hash: "942b3bfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -258,13 +258,13 @@ $$ \Phi = \frac{m}{4\pi}\left(\frac{z}{\lvert\mathbf{r} - \tfrac{s}{2}\hat{\math
 :::
 
 ::: answer exr:mpl-muonium
-(a) \qty{4464.2}{MHz}. (b) Cao hơn $1{,}9 \times 10^{-4}$. (c) Muon là một hạt điểm, không có phân bố điện tích hay mômen nào.
+(a) \qty{4464.2}{MHz}. (b) Cao hơn $2{,}0 \times 10^{-4}$. (c) Muon là một hạt điểm, không có phân bố điện tích hay mômen nào.
 :::
 
 ::: solution exr:mpl-muonium
 (a) Trong @eq:mpl-hyperfine, đặt $\mu_\mu$ vào chỗ của $\mu_\mathrm{p}$. Khi đó $\Delta E/h = \qty{4529.3}{MHz}$. Thừa số của mật độ là $(1 + 1/206{,}768)^{-3} = 0{,}98563$, cho \qty{4464.2}{MHz}. Muon nhẹ hơn proton, nên thừa số này quan trọng hơn so với ở hiđro.
 
-(b) $(4464{,}2 - 4463{,}3)/4463{,}3 = 1{,}9 \times 10^{-4}$.
+(b) $(4464{,}2 - 4463{,}3)/4463{,}3 = 2{,}0 \times 10^{-4}$.
 
 (c) Proton là một vật cỡ \qty{0.84}{fm}, có điện tích và mômen trải ra, và đám mây electron chồng lên nó. Một phần độ lệch với hiđro đến từ cấu trúc đó, mà số hạng tiếp xúc bỏ qua. Theo những gì mọi thí nghiệm cho biết, muon là một hạt điểm. Độ lệch của nó chỉ đến từ các hiệu ứng tương đối tính nhỏ và từ các bổ chính bức xạ của điện động lực học lượng tử, những thứ tính được. Các bổ chính này có bậc $\alpha^2 = 5 \times 10^{-5}$ và $\alpha(m_\mathrm{e}/m_\mu)$, đúng cỡ của độ lệch.
 :::
