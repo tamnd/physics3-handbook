@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-11-divergence.py in Vietnamese.
+'size of the term': 'độ lớn của số hạng'
+'$b = 0.1$': '$b = 0{,}1$'
+'$b = 0.05$': '$b = 0{,}05$'
+'$b = 0.02$': '$b = 0{,}02$'
+'$b = 0.01$': '$b = 0{,}01$'
+'Four rows of dots against the order from 0 to 40, on a logarithmic scale from ten to the minus 16 to 100. The red row for b equal to 0.1 falls for three orders and leaves the picture at the top near the order 8. The row for 0.05 has its lowest dot near the order 6 at about 0.001. The row for 0.02 has it near 16 at about ten to the minus 7, and the row for 0.01 near 33 at about ten to the minus 14.': 'Bốn dãy chấm theo bậc từ 0 đến 40, trên thang logarit từ mười mũ trừ 16 đến 100. Dãy đỏ ứng với b bằng 0,1 giảm trong ba bậc đầu và ra khỏi hình ở phía trên gần bậc 8. Dãy của 0,05 có chấm thấp nhất gần bậc 6, ở khoảng 0,001. Dãy của 0,02 có chấm thấp nhất gần bậc 16, ở khoảng mười mũ trừ 7, và dãy của 0,01 gần bậc 33, ở khoảng mười mũ trừ 14.'

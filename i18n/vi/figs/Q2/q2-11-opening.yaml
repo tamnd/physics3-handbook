@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-11-opening.py in Vietnamese.
+'$656.45$': '$656{,}45$'
+'$656.47$': '$656{,}47$'
+'$656.49$': '$656{,}49$'
+'light': 'ánh sáng'
+'(a)~a simple spectrometer': '(a)~một máy quang phổ đơn giản'
+'(b)~a hundred times sharper': '(b)~sắc nét gấp trăm lần'
+'Two plots of brightness against the wavelength. Picture a, from 655 to 658 nanometres: one broad red bell with its top at 656.46. Picture b, from 656.44 to 656.49: two red peaks, a lower one at 656.453 and a higher one at 656.467, with a valley between them that does not reach the bottom. A dashed line at 656.470 stands to the right of the higher peak.': 'Hai đồ thị của độ sáng theo bước sóng. Hình a, từ 655 đến 658 nanômét: một cái chuông rộng màu đỏ có đỉnh tại 656,46. Hình b, từ 656,44 đến 656,49: hai đỉnh màu đỏ, một đỉnh thấp hơn tại 656,453 và một đỉnh cao hơn tại 656,467, giữa chúng là một thung lũng không xuống tới đáy. Một đường đứt nét tại 656,470 đứng ở bên phải đỉnh cao hơn.'

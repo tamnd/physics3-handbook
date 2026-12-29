@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Sau đây là bảy câu mà nhiều người tin là đúng khi nói về dao động tử. Hãy tìm chỗ sai trong mỗi câu trước khi đọc phần viết ở dưới.
 
-::: misconception mis:qho-free-energy (Năng lượng điểm không là một kho chứa mà một cỗ máy khôn khéo có thể rút cạn)
+::: misconception mis:qho-free-energy (Một cỗ máy khôn khéo có thể rút cạn năng lượng điểm không)
 Muốn lấy năng lượng ra khỏi một vật, bạn phải để nó lại ở một trạng thái có ít năng lượng hơn. Trạng thái thấp nhất có năng lượng nhỏ nhất mà một sóng có thể có (@sec:qho-equation). Không còn chỗ nào thấp hơn để đi. Bạn có thể thay đổi chính chiếc lò xo và nhờ thế thay đổi $\frac12\hbar\omega$. Nhưng sau một vòng trọn vẹn của bất kì cỗ máy nào, lò xo lại là lò xo cũ, và chẳng thu được gì.
 :::
 
@@ -16,7 +16,7 @@ Muốn lấy năng lượng ra khỏi một vật, bạn phải để nó lại 
 Khi ấy cả vị trí lẫn động lượng của nó đều xác định hoàn toàn. Hãy đo vị trí ở nhiều phân tử trong trạng thái thấp nhất, và với cacbon monoxit bạn thấy một độ tản mạn $\qty{3.4}{pm}$. Một nửa năng lượng của nó, $\qty{0.067}{eV}$, là động năng (@sec:qho-means). Trung bình của $x$ bằng không. Điều đó không giống với nằm yên.
 :::
 
-::: misconception mis:qho-frequency (Mỗi trạng thái dao động với tần số riêng, do năng lượng của nó quyết định)
+::: misconception mis:qho-frequency (Mỗi trạng thái dao động với tần số riêng, tuỳ theo năng lượng)
 $E_n/h$ là nhịp quay pha của một trạng thái, và không phép đo nào cho thấy nó. Những gì bạn thấy được đều đến từ hiệu của các năng lượng (@sec:qho-states). Trên lò xo, hiệu của hai mức kề nhau lúc nào cũng là $\hbar\omega$, nên mọi thứ dao động với $\omega$, ở năng lượng nào cũng vậy. Ánh sáng mà phân tử nhận vào cũng có tần số ấy.
 :::
 
