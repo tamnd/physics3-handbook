@@ -1,0 +1,12 @@
+key: bender1969
+type: article
+authors: [Carl M. Bender, Tai Tsun Wu]
+title: Anharmonic Oscillator
+journal: Physical Review
+volume: 184
+number: 5
+year: 1969
+pages: 1231-1260
+doi: 10.1103/PhysRev.184.1231
+open: false
+note: "The coefficients of the perturbation series for the lowest level of a spring with an extra term x^4, and the proof that the series diverges for every strength of the term. Q2 Chapter 11 quotes the first coefficients, which we have calculated again."
