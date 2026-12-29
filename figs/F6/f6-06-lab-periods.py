@@ -33,7 +33,7 @@ ALT = ("Two graphs. (a) The period in seconds, from 1.790 to 1.802, against the 
        "dots scattered by about 2 milliseconds around 1.796, with a line through them that falls slowly from "
        "1.7968 to 1.7953. (b) The error of the mean period in milliseconds, from 0 to 0.3, against the block "
        "length b on a log scale from 1 to 36. The dots start at 0.18, dip to 0.11 at b equal to 3, and climb to "
-       "about 0.26 at b equal to 36. A dashed line runs at 0.176 and a dotted line near the bottom at 0.017.")
+       "about 0.26 at b equal to 36. A dashed line runs at 0.176 and a dotted line near the bottom at 0.017, each marked with its value.")
 
 
 @figure("f6-06-lab-periods", size=(FULL, 2.2), panels=2, share=False, alt=ALT)
@@ -53,6 +53,8 @@ def lab_periods(a, b):
               dash="dashed")
     b.segment(g(0, LAB["ends"] * 1000), g(top, LAB["ends"] * 1000), color="accent", width=style.CTRL,
               dash="dotted")
+    b.text(g(top, LAB["naive"] * 1000), "0.176", pos="below left", size="footnotesize")
+    b.text(g(top, LAB["ends"] * 1000), "0.0168", pos="above left", size="footnotesize")
     for bb, e in zip(BL["b"], BL["blocks"]):
         g.point(math.log10(bb), float(e) * 1000, r=1.4, color="ink")
     b.caption = "the error from blocks"

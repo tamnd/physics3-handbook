@@ -208,7 +208,7 @@ Without $x_i$ the mean moves to $\bar x - d_i/(N - 1)$, and the other deviations
 :::
 
 ::: solution exr:mce-block-jack
-(a) The chain sums to $N\bar x = b\sum_j m_j = bn\bar x$. Without block $j$ it sums to $b(n\bar x - m_j)$ over $b(n - 1)$ steps, and its mean is $(n\bar x - m_j)/(n - 1)$. (b) These are the jackknife means of the $n$ numbers $m_j$, whose mean is $\bar x$. By @exr:mce-jack-mean their jackknife error is $s_m/\sqrt n$, where $s_m$ is the standard deviation of the block means. With $n = N/b$ this is $\epsilon(b)$ of @eq:mce-blocks, exactly. (c) Single points are blocks of one step, so the jackknife gives $\epsilon(1) = 0.0078$, the naive error. Blocks of 256 steps give $\epsilon(256) = 0.0335$, close to the exact 0.0340. The jackknife of single points is 4.4 times too small.
+(a) The chain sums to $N\bar x = b\sum_j m_j = bn\bar x$. Without block $j$ it sums to $b(n\bar x - m_j)$ over $b(n - 1)$ steps, and its mean is $(n\bar x - m_j)/(n - 1)$. (b) These are the jackknife means of the $n$ numbers $m_j$, whose mean is $\bar x$. By @exr:mce-jack-mean their jackknife error is $s_m/\sqrt n$, where $s_m$ is the standard deviation of the block means. With $n = N/b$ this is $\epsilon(b)$ of @eq:mce-blocks, exactly. (c) Single points are blocks of one step, so the jackknife gives $\epsilon(1) = 0.0078$, the naive error. Blocks of 256 steps give $\epsilon(256) = 0.0335$, close to the exact 0.0340. The jackknife of single points gives 1/4.4 of the exact error.
 :::
 
 ::: answer exr:mce-boot-max

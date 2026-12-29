@@ -99,7 +99,7 @@ For large $B$ the 95 percent percentile interval of a mean is close to $\bar x \
 ## Lab: a period from a phone
 
 ::: exercise exr:mce-lab-ends {level=2 kind=derivation}
-The crossings come at the times $t_i = t_i^0 + e_i$. The $t_i^0$ are the times without noise, and the $e_i$ are independent, with the mean zero and the variance $\sigma_t^2$. (a) Show that the periods $T_i = t_i - t_{i-1}$ have the variance $2\sigma_t^2$, and that neighbours have the covariance $-\sigma_t^2$. (b) Put $\rho(1) = -1/2$ and $\rho(k) = 0$ for $k > 1$ into @eq:mce-var-mean. Show that $\operatorname{Var}(\bar T) = 2\sigma_t^2/N^2$, and check it against $\bar T = (t_N - t_0)/N$. (c) The lab gives $s = 1.85$ ms from 110 periods. Find $\sigma_t$ and the error of the mean period. How many independent periods would give the same error?
+The crossings come at the times $t_i = t_i^0 + e_i$. The $t_i^0$ are the times without noise, and the $e_i$ are independent, with the mean zero and the variance $\sigma_t^2$. (a) Show that the periods $T_i = t_i - t_{i-1}$ have the variance $2\sigma_t^2$, and that neighbours have the covariance $-\sigma_t^2$. (b) Put $\rho(1) = -1/2$ and $\rho(k) = 0$ for $k > 1$ into @eq:mce-var-mean. Show that $\operatorname{Var}(\bar T) = 2\sigma_t^2/N^2$, and check it against $\bar T = (t_N - t_0)/N$. (c) The lab gives $s = 1.85$ ms from 110 periods. Find $\sigma_t$ and the error of the mean period. How many independent periods would give the same error? Treat $\sigma_t$ as constant here, though it grows as the swing dies.
 :::
 
 ::: exercise exr:mce-lab-amplitude {level=1 kind=computation}
@@ -113,5 +113,5 @@ Read the crossings and the 110 periods from the file `lab-periods.csv` of the si
 ## Misconceptions
 
 ::: exercise exr:mce-thin {level=2 kind=derivation}
-A chain of $N$ steps is thinned by $k$: only every $k$th step is kept. (a) The chain holds $k$ thinned chains, which start at the steps $1, 2, \dots, k$. Their means have the same variance. Show that the mean of the whole chain is the average of their means. Show that its variance is at most that of one of them. (b) Thinning the AR(1) chain with $\phi = 0.9$ by $k$ gives the AR(1) chain with $\phi^k$. Compute $\tau_\mathrm{int}$ of the thinned chain for $k = 10$ and $k = 100$. (c) Take $N = 2^{20}$ and $\sigma = 1$. Compute the exact errors of the means for $k = 1$, 10 and 100 from @eq:mce-tauint. Which $k$ gives the smallest error?
+A chain of $N$ steps is thinned by $k$: only every $k$th step is kept. (a) The chain holds $k$ thinned chains, which start at the steps $1, 2, \dots, k$. Their means have the same variance. Show that the mean of the whole chain is the average of their means. Show that its variance is at most that of one of them. (b) Thinning the AR(1) chain with $\phi = 0.9$ by $k$ gives the AR(1) chain with $\phi^k$ and the same $\sigma$. Compute $\tau_\mathrm{int}$ of the thinned chain for $k = 10$ and $k = 100$. (c) Take $N = 2^{20}$ and $\sigma = 1$. Compute the exact errors of the means for $k = 1$, 10 and 100 from @eq:mce-tauint. Which $k$ gives the smallest error?
 :::

@@ -25,7 +25,7 @@ func BlockBoot(x []float64, b int, stat func([]float64) float64, nb int, rng *ra
 }
 ```
 
-@fig:mce-block-boot shows its error against $b$, beside the error from blocks of @sec:mce-binning. The two climb together and reach the plateau at $b = 256$, with 0.0346 and 0.0335. The chain has 64 blocks of that length. At $b = 1024$ only 16 blocks remain, and both errors drop to about 0.028 by chance. The block bootstrap needs the same chain as the blocks do, some $2000\,\tau_\mathrm{int}$ steps long. In return it gives the error of any statistic of the chain, not only of the mean.
+@fig:mce-block-boot shows its error against $b$, beside the error from blocks of @sec:mce-binning. The two climb together and reach the plateau at $b = 256$, with 0.0346 and 0.0335. The chain has 64 blocks of that length. At $b = 1024$ only 16 blocks remain, and both errors drop to about 0.028 by chance. The block bootstrap needs the same long chain as the blocks do. This chain, with $\tau_\mathrm{int} = 9.5$, runs for about $1700\,\tau_\mathrm{int}$, a little short of the $2000\,\tau_\mathrm{int}$ of @sec:mce-binning. So its plateau is short. In return it gives the error of any statistic of the chain, not only of the mean.
 
 ::: figure fig:mce-block-boot {fig=f6-06-block-boot width=1}
 The error of the mean of an AR(1) chain of 16 384 steps with $\phi = 0.9$, against the length $b$ of the blocks. Dots: the block bootstrap with 2000 samples. Rings: the error from blocks. The curve is the exact error from blocks of $b$ steps, and the dashed line the exact error of the mean, 0.0340. For $b = 1$ the two give 0.0076 and 0.0078, the naive error.

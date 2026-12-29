@@ -11,27 +11,27 @@ A phone holds a gyroscope that reads its rate of turn a hundred times a second o
 
 *Steps.*
 
-1. Put the phone in the bag, upright, and close it. Tie a cord through each upper corner of the bag, above the phone.
+1. Reinforce the two upper corners of the bag with tape, on both sides. Put the phone in the bag, upright, and close it. Tie a cord through each taped corner, above the phone, or tie each cord round the bag below its seal.
 2. Tie the free ends to the broom handle, about 30 cm apart. Seen from the side, the two cords make one line, so the phone swings to and fro below the handle and does not twist. Turn the bag so that the screen faces along the swing. The phone then turns about its $x$ axis, the axis across its screen.
 3. Measure the length $L$ from the top of the handle to the middle of the phone, along the vertical. Aim for about 0.80 m, and read it to 2 mm.
-4. Start the experiment. Pull the bag about 12 cm to one side, toward the screen, and let go without a push. That is an angle of about 0.15 rad.
-5. Record for 200 s, about 110 swings. Stop the experiment and export the data as a CSV file.
-6. Subtract the mean of the $x$ readings. Find each time at which the readings cross zero upward, on the straight line between the two readings on either side. Skip a crossing less than half a period after the one before. The differences of successive crossings are the periods.
+4. Start the experiment. A thin bag lets you touch the start button through the plastic. Or, before step 1, set a timed run in phyphox, which starts after a delay long enough for steps 1 to 3. Pull the bag about 12 cm to one side, toward the screen, and let go without a push. That is an angle of about 0.15 rad.
+5. Record for 200 s, about 110 swings. Stop the experiment and export the data as a CSV file. Cut off the readings before you let go and the first swing after it, which your hand disturbs.
+6. Subtract the mean of the $x$ readings. Find each time at which the readings cross zero upward. Interpolate it on the straight line between the two readings on either side, using their time stamps. The step between readings, 10 ms or less, is far longer than the error of a crossing, about 1 ms. Skip a crossing less than half a period after the one before. The differences of successive crossings are the periods.
 7. Find the mean and the standard deviation $s$ of the $N$ periods, and the correlation $\hat\rho(1)$ of neighbouring periods. Find the error of the mean by the bootstrap and from blocks of $b = 1$ to 32 periods.
 8. Find the amplitude $A$ of each swing, its largest reading times the period over $2\pi$.
 
 ::: safety
-Tie the knots firmly and test them with a bag of the same weight first. Keep the swing small and low over a cushion or a bed, and keep faces away from its path.
+Tape the corners of the bag, since a cord through bare plastic can tear it and drop the phone. Tie the knots firmly and test them with a bag of the same weight first. Keep the swing small and low over a cushion or a bed, and keep faces away from its path.
 :::
 :::
 
 ## Why the periods pull against each other
 
-Each period is the difference of two crossing times, $T_i = t_i - t_{i-1}$. The noise of the gyroscope moves each crossing by a small random time. These times have the same size $\sigma_t$ at each crossing, and they are independent from one to the next. A crossing that comes late makes one period long and the next one short. So each period has the variance $2\sigma_t^2$, and neighbours have the covariance $-\sigma_t^2$ (@exr:mce-lab-ends). Their correlation is $\rho(1) = -1/2$, and it is zero at larger lags. The integrated time of @eq:mce-tauint is then $\tfrac12 - \tfrac12 = 0$.
+Each period is the difference of two crossing times, $T_i = t_i - t_{i-1}$. The noise of the gyroscope moves each crossing by a small random time. These times have about the same size $\sigma_t$ at each crossing, and they are independent from one to the next. A crossing that comes late makes one period long and the next one short. So each period has the variance $2\sigma_t^2$, and neighbours have the covariance $-\sigma_t^2$ (@exr:mce-lab-ends). Their correlation is $\rho(1) = -1/2$, and it is zero at larger lags. The integrated time of @eq:mce-tauint is then $\tfrac12 - \tfrac12 = 0$.
 
 The sum of the periods shows what that means. Its terms cancel in pairs, and $\sum_i T_i = t_N - t_0$. So the mean period is $(t_N - t_0)/N$, and only the first and the last crossing carry noise. Its error is $\sqrt2\,\sigma_t/N = s/N$, since $s = \sqrt2\,\sigma_t$. It falls as $1/N$, not as $1/\sqrt N$.
 
-*Simulated readings.* The numbers and the figures of this lab come from simulated readings, not a measurement. The simulation `bootstrap` swings a point at $L = 0.800$ m with $g = 9.81$ m/s$^2$. The amplitude starts at 0.15 rad and dies away with the time 400 s. A swing of amplitude $A$ lasts $1 + A^2/16$ times the period of small swings [@nelson1986]. The gyroscope gives 100 readings a second, with the noise 0.002 rad/s and the offset 0.003 rad/s. Your own recording should take their place.
+*Simulated readings.* The numbers and the figures of this lab come from simulated readings, not a measurement. The simulation `bootstrap` swings a point at $L = 0.800$ m with $g = 9.81$ m/s$^2$. The amplitude starts at 0.15 rad and dies away with the time 400 s. A swing of amplitude $A$ lasts $1 + A^2/16$ times the period of small swings [@nelson1986]. The gyroscope gives 100 readings a second, with the noise 0.002 rad/s and the offset 0.003 rad/s. At a crossing the readings change with the slope $A\omega_0^2$, where $\omega_0 = 2\pi/T$. The noise over this slope gives $\sigma_t = 1.1$ ms at the start and 1.8 ms at the end, and a little less after the interpolation. So $\sigma_t$ grows as the swing dies, and this lab treats it as constant. Your own recording should take their place.
 
 ::: figure fig:mce-lab-trace {fig=f6-06-lab-trace width=1}
 (a) The set-up, seen from the side: the phone in its bag hangs on two cords from a broom handle and swings about the handle. Its $x$ axis points along the handle. (b) The first 6 s of the readings of the gyroscope about the $x$ axis, simulated readings, not a measurement. The open circles mark the upward crossings of the mean at 1.062 s, 2.857 s and 4.654 s. The noise of 0.002 rad/s is too small to see at this scale.
@@ -73,7 +73,7 @@ The 111 crossings give $N = 110$ periods, with the mean 1.795879 s and $s = 1.85
 | the first and the last crossing, $s/N$ | 0.0168 |
 | the spread of the means of 400 simulated runs | 0.0167 |
 
-The bootstrap gives the naive error, as it must for readings that it treats as independent. The error from blocks first falls, the opposite of the climb of a chain. Blocks of a few periods share their ends, and that removes most of the noise of the crossings inside them. Beyond 8 periods the error climbs again, because the period itself drifts. As the swing dies, its period shrinks: the first 20 periods have the mean 1.79660 s and the last 20 have 1.79541 s. Long blocks see that drift of 1.2 ms as scatter. No block length gives the error. The first and the last crossing give it, 0.0168 ms, ten times less than the naive error. The simulation can repeat the run 400 times, and the spread of the 400 means is 0.0167 ms.
+The bootstrap gives the naive error, as it must for readings that it treats as independent. The error from blocks first falls, the opposite of the climb of a chain. Blocks of a few periods share their ends, and that removes most of the noise of the crossings inside them. Beyond 8 periods the error climbs again, because the period itself drifts. As the swing dies, its period shrinks: the first 20 periods have the mean 1.79660 s and the last 20 have 1.79541 s. Long blocks see that drift of 1.2 ms as scatter. No block length gives the error. The first and the last crossing give it, 0.0168 ms, about a tenth of the naive error. The simulation can repeat the run 400 times, and the spread of the 400 means is 0.0167 ms.
 
 ::: figure fig:mce-lab-periods {fig=f6-06-lab-periods width=1}
 (a) The 110 periods against the number of the swing, simulated readings, not a measurement. The line is the period of the model, which shrinks by 1.6 ms as the amplitude falls from 0.150 rad to 0.093 rad. (b) The error of the mean period from blocks of $b$ periods. The dashed line is the naive error 0.176 ms, which the bootstrap gives too. The dotted line is the error from the first and the last crossing, 0.0168 ms.

@@ -33,7 +33,7 @@ func Jackknife(x []float64, stat func([]float64) float64) (loo []float64, est, e
 
 The factor comes from the mean. Leaving out $x_i$ gives $\bar x_{(i)} = (N\bar x - x_i)/(N - 1)$. That lies $(x_i - \bar x)/(N - 1)$ from $\bar x$, on the other side from $x_i$. So the jackknife means are the readings, reflected through their mean and shrunk by $N - 1$. Put into @eq:mce-jack-error, they give $\sigma_\mathrm{J} = s/\sqrt{N}$ exactly (@exr:mce-jack-mean). For the 15 periods of the long pendulum both are 0.013656 s. Unlike the bootstrap, the jackknife has no random error and no factor $\sqrt{(N - 1)/N}$.
 
-@fig:mce-jack-values shows the reflection. The readings spread over 0.18 s, from 1.92 s to 2.10 s. Their jackknife means spread over 0.0128 s, from 2.0186 s to 2.0314 s, which is 14 times less.
+@fig:mce-jack-values shows the reflection. The readings spread over 0.18 s, from 1.92 s to 2.10 s. Their jackknife means spread over 0.0128 s, from 2.0186 s to 2.0314 s, 1/14 of the spread of the readings.
 
 ::: figure fig:mce-jack-values {fig=f6-06-jack-values width=1}
 The 15 periods of the long pendulum (top scale) and their 15 jackknife means (bottom scale). Each line joins a reading to the mean of the other 14. The bottom scale is 14 times finer than the top one, and both are centred on the mean 2.024 s. All the lines then cross at one point, since each jackknife mean is its reading reflected through the mean and shrunk by 14. The longest period, 2.10 s, gives the smallest mean, 2.0186 s.
@@ -73,7 +73,7 @@ The long pendulum gives the 15 periods `Long` and the short one the 15 periods `
 
 *Solve.* `JackPairs(Long, Short, Ratio)` computes 30 ratios. The 15 values that leave out a long period run from 2.0253 to 2.0382. The 15 that leave out a short period run from 2.0197 to 2.0415. With @eq:mce-jack-error the first set gives the error 0.0137 and the second 0.0213. Added in quadrature they give 0.0253. The ratio is linear in the long mean, so the first set has no bias. The second gives the bias 0.00022 by @eq:mce-jack-bias. So the ratio is $2.0308 \pm 0.0253$, or 2.0305 after the correction of the bias.
 
-*Check.* Propagation gave 0.02532 in @sec:mce-bootstrap, and the jackknife gives 0.02531. The bootstrap gave 0.0247, which is $\sqrt{14/15}$ times smaller by @exr:mce-boot-factor, within its random error. The bias 0.00022 agrees with the estimate, and it is less than a hundredth of the error.
+*Check.* Propagation gave 0.02532 in @sec:mce-bootstrap, and the jackknife gives 0.02531. The bootstrap gave 0.0247. By @exr:mce-boot-factor it should give $\sqrt{14/15}$ of the propagated error, 0.0245, and the gap lies within its random error. The bias 0.00022 agrees with the estimate, and it is less than a hundredth of the error.
 :::
 
 For a smooth function of means, the jackknife and propagation agree to first order. The jackknife error is the bootstrap error of the linear part of the statistic [@efron1982]. The jackknife needs no derivative and no random numbers, and only $N$ evaluations of the statistic. It costs less than the bootstrap when each evaluation is a long computation. Young's notes for physicists use it in this way, for functions of means and their bias [@young2015]. Its weakness is the other side of its strength. It sees the statistic only through small changes, one reading at a time, so it needs a statistic that changes smoothly. @sec:mce-failures shows what happens when it does not.

@@ -20,7 +20,7 @@ title: Summary
 - The block bootstrap and the blocked jackknife resample blocks of a chain. On the AR(1) chain of 16 384 steps, blocks of 256 steps give 0.0346 and 0.0335, against the exact 0.0340.
 - The 15 jackknife medians take two values, and the corrected median, 2.142 s, lies above every reading. For the largest of 50 readings, 63.6 percent of the bootstrap samples return the largest reading, and none goes above it.
 - For three normal readings the 95 percent percentile interval holds the true mean 74 times in 100, and Student's interval 95 times.
-- In the lab the noise of the crossings gives neighbouring periods the correlation $-1/2$, and $\tau_\mathrm{int} = 0$. The mean period is $(t_N - t_0)/N$, with the error $s/N = 0.0168$ ms. That is ten times less than the naive and bootstrap error, 0.176 ms. Blocks find no plateau, since the period drifts by 1.6 ms as the swing dies.
+- In the lab the noise of the crossings gives neighbouring periods the correlation $-1/2$, and $\tau_\mathrm{int} = 0$. The mean period is $(t_N - t_0)/N$, with the error $s/N = 0.0168$ ms. That is about a tenth of the naive and bootstrap error, 0.176 ms. Blocks find no plateau, since the period drifts by 1.6 ms as the swing dies.
 - The amplitude moves $g$ from 9.7925 to 9.8102 m/s$^2$, and the length sets the error: $g = 9.810 \pm 0.025$ m/s$^2$.
 - Thinning a chain never lowers the error of its mean.
 
