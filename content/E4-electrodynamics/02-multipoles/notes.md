@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Peter Debye proposed in 1912 that some molecules carry a fixed dipole moment, and that this explains why the permittivity of some gases falls as they are heated, while that of others does not [@debye1912b]. The unit of molecular moments, the debye, $\qty{1}{D} = \qty{3.336e-30}{C.m}$, is named after him. The moment of water, \qty{1.855}{D}, was later measured from the shifts of its microwave lines in a field [@clough1973].
+Peter Debye proposed in 1912 that some molecules carry a fixed dipole moment, and that this explains why the permittivity of some gases falls as they are heated, while that of others does not [@debye1912b]. The unit of molecular moments, the debye, equal to \qty{3.336e-30}{C.m}, is named after him. The moment of water, 1.855 debye, was later measured from the shifts of its microwave lines in a field [@clough1973].
 :::
 
 ::: note {for=history}

@@ -26,11 +26,11 @@ $$ \frac{1}{\lvert\mathbf{r} - \mathbf{r}'\rvert} = \frac{1}{r} + \frac{x'_i\,x_
 Trong số hạng cuối, $x'_ix'_j\,r^2\delta_{ij} = r'^2r^2 = r'^2\delta_{ij}\,x_ix_j$, nên số hạng ấy cũng bằng $(3x'_ix'_j - r'^2\delta_{ij})\,x_ix_j/(2r^5)$. Nhân với $q_n/(4\pi\varepsilon_0)$ rồi lấy tổng theo các điện tích.
 :::
 
-Kết quả là **khai triển đa cực** dưới dạng Descartes,
+Kết quả là khai triển đa cực dưới dạng Descartes,
 $$ V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\left(\frac{q}{r} + \frac{p_i\,x_i}{r^3} + \frac{Q_{ij}\,x_ix_j}{2r^5} + \cdots\right) , $$ {#eq:mpl-expansion}
 với ba mômen của hệ điện tích:
 $$ q = \sum_n q_n , \qquad p_i = \sum_n q_n\,x'_{n,i} , \qquad Q_{ij} = \sum_n q_n\left(3x'_{n,i}x'_{n,j} - r'^2_n\,\delta_{ij}\right) . $$ {#eq:mpl-moments}
-Mômen thứ nhất là điện tích toàn phần, còn gọi là **mômen đơn cực**. Mômen thứ hai là **mômen lưỡng cực** $\mathbf{p}$ của E1 (@eq:efl-dipole-moment), nay cho một số điện tích bất kì. Mômen thứ ba là **mômen tứ cực**, một tenxơ đối xứng. Với một mật độ trơn $\rho(\mathbf{r}')$, mỗi tổng trở thành một tích phân, chẳng hạn $\mathbf{p} = \int\rho\,\mathbf{r}'\,\mathrm{d}V'$.
+Mômen thứ nhất là điện tích toàn phần, còn gọi là mômen đơn cực. Mômen thứ hai là mômen lưỡng cực $\mathbf{p}$ của E1 (@eq:efl-dipole-moment), nay cho một số điện tích bất kì. Mômen thứ ba là **mômen tứ cực điện**, gọi tắt là mômen tứ cực, một tenxơ đối xứng. Với một mật độ trơn $\rho(\mathbf{r}')$, mỗi tổng trở thành một tích phân, chẳng hạn $\mathbf{p} = \int\rho\,\mathbf{r}'\,\mathrm{d}V'$.
 
 Có hai điều về $Q_{ij}$ đáng thấy ngay. Nó đối xứng, $Q_{ij} = Q_{ji}$, nên có sáu con số. Nó cũng không có vết: $Q_{ii} = \sum_n q_n(3r'^2_n - 3r'^2_n) = 0$, nên chỉ năm trong sáu số là tự do. Ta bỏ được vết là vì $1/r$ thoả mãn phương trình Laplace ở ngoài gốc toạ độ, $\partial_i\partial_i(1/r) = 0$. Phần nào của mômen bậc hai tỉ lệ với $\delta_{ij}$, như $\sum q_n r'^2_n\,\delta_{ij}$, khi gặp $\partial_i\partial_j(1/r)$ đều cho kết quả không ở bên ngoài. Một vỏ cầu tích điện có mômen như thế và không có trường nào ngoài trường đơn cực. Năm cũng là số hàm điều hoà cầu bậc 2 (@ex:lgd-degree-two), và @sec:mpl-spherical chỉ ra rằng đó không phải là trùng hợp.
 
@@ -65,7 +65,7 @@ Với một vật tích điện, mômen lưỡng cực phụ thuộc vào gốc 
 Cùng một hệ điện tích nhìn từ hai gốc toạ độ. (a) Một phân tử trung hoà, gồm $+\delta$ và $-\delta$ cách nhau $b$: vectơ $\mathbf{p}$ từ hai gốc là như nhau. (b) Một điện tích $q$ đứng riêng: đối với một gốc cách nó $a$, mômen lưỡng cực của nó là $q\mathbf{a}$, và mômen này bằng không đối với chính điện tích. (c) Ba điện tích thẳng hàng của @fig:mpl-terms: đối với điện tích ở giữa, nó có $Q_{zz} = -2qd^2$, và đối với điểm $z = -d/6$ (màu nhấn) tứ cực của nó bằng không.
 :::
 
-Với một vật trung hoà có lưỡng cực, tứ cực phụ thuộc vào gốc toạ độ. Với các điện tích trên trục $z$, @eq:mpl-shift-q với $\mathbf{a} = a\hat{\mathbf{z}}$ cho $Q'_{zz} = Q_{zz} - 6pa + 2pa = Q_{zz} - 4pa$. Tứ cực trục bằng không đối với điểm $a = Q_{zz}/4p$. Điểm này là **tâm của lưỡng cực**, và đối với nó, riêng số hạng lưỡng cực đã tốt ngang với lưỡng cực cộng tứ cực đối với bất kì gốc nào khác. F4 đã gặp ý này ở Trái Đất, với lưỡng cực khớp nhất nằm cách tâm Trái Đất vài trăm kilômét (@sec:lgd-earth).
+Với một vật trung hoà có lưỡng cực, tứ cực phụ thuộc vào gốc toạ độ. Với các điện tích trên trục $z$, @eq:mpl-shift-q với $\mathbf{a} = a\hat{\mathbf{z}}$ cho $Q'_{zz} = Q_{zz} - 6pa + 2pa = Q_{zz} - 4pa$. Tứ cực trục bằng không đối với điểm $a = Q_{zz}/4p$. Điểm này là tâm của lưỡng cực, và đối với nó, riêng số hạng lưỡng cực đã tốt ngang với lưỡng cực cộng tứ cực đối với bất kì gốc nào khác. F4 đã gặp ý này ở Trái Đất, với lưỡng cực khớp nhất nằm cách tâm Trái Đất vài trăm kilômét (@sec:lgd-earth).
 
 ::: example ex:mpl-line (Tâm của một lưỡng cực)
 Lấy ba điện tích thẳng hàng của @fig:mpl-terms với $q = \qty{1}{nC}$ và $d = \qty{1}{cm}$. Tìm tâm lưỡng cực của chúng. Lấy ba điểm cách điện tích ở giữa \qty{5}{cm}: phía trên nó trên trục, phía dưới nó, và ở bên cạnh. So sánh thế tại đó với số hạng lưỡng cực tính đối với điện tích ở giữa và đối với tâm.

@@ -6,11 +6,11 @@ The Cartesian moments grow fast. A symmetric tensor of rank $\ell$ in three dime
 
 ## Moments from the spherical harmonics
 
-F4 wrote the series with one Legendre polynomial for each charge, $P_\ell(\cos\gamma_n)$, where $\gamma_n$ is the angle between the far point and the charge (@eq:lgd-multipole). The **addition theorem** of the spherical harmonics splits that polynomial into a part for the charge and a part for the far point [@jackson1999, Section 3.6]:
+F4 wrote the series with one Legendre polynomial for each charge, $P_\ell(\cos\gamma_n)$, where $\gamma_n$ is the angle between the far point and the charge (@eq:lgd-multipole). The addition theorem of the spherical harmonics splits that polynomial into a part for the charge and a part for the far point [@jackson1999, Section 3.6]:
 $$ P_\ell(\cos\gamma) = \frac{4\pi}{2\ell + 1}\sum_{m=-\ell}^{\ell}Y_\ell^{m*}(\theta', \varphi')\,Y_\ell^m(\theta, \varphi) , $$ {#eq:mpl-addition}
 with the functions $Y_\ell^m$ of @eq:lgd-ylm. Put it into @eq:lgd-multipole, and the potential outside a sphere that holds all the charges is
 $$ V(\mathbf{r}) = \frac{1}{\varepsilon_0}\sum_{\ell=0}^{\infty}\sum_{m=-\ell}^{\ell}\frac{q_{\ell m}}{2\ell + 1}\,\frac{Y_\ell^m(\theta, \varphi)}{r^{\ell+1}} , \qquad q_{\ell m} = \sum_n q_n\,r_n^\ell\,Y_\ell^{m*}(\theta_n, \varphi_n) . $$ {#eq:mpl-spherical}
-The numbers $q_{\ell m}$ are the **spherical moments**. For a smooth density the sum becomes $\int\rho\,r'^\ell\,Y_\ell^{m*}\,\mathrm{d}V'$. The potential is real, and $Y_\ell^{-m} = (-1)^mY_\ell^{m*}$, so $q_{\ell,-m} = (-1)^m q_{\ell m}^*$. For each $\ell$ the moment $q_{\ell 0}$ is real, and each pair $\pm m$ gives one complex number, two real ones. That makes $1 + 2\ell$ real numbers, the count of the Cartesian moments without their traces.
+The numbers $q_{\ell m}$ are the spherical moments. For a smooth density the sum becomes $\int\rho\,r'^\ell\,Y_\ell^{m*}\,\mathrm{d}V'$. The potential is real, and $Y_\ell^{-m} = (-1)^mY_\ell^{m*}$, so $q_{\ell,-m} = (-1)^m q_{\ell m}^*$. For each $\ell$ the moment $q_{\ell 0}$ is real, and each pair $\pm m$ gives one complex number, two real ones. That makes $1 + 2\ell$ real numbers, the count of the Cartesian moments without their traces.
 
 ## Inside and outside
 

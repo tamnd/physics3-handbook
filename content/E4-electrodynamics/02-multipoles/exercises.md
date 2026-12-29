@@ -19,7 +19,7 @@ A charge $2q$ sits at the origin and charges $-q$ at $(\pm a, 0, 0)$, with $q = 
 :::
 
 ::: exercise exr:mpl-steam {level=2 kind=computation}
-Steam at \qty{100}{°C} and one atmosphere sits in a field of \qty{1}{MV/m}. (a) Find the number of molecules in each cubic metre. (b) Find the mean moment of one molecule along the field, with $\langle\cos\theta\rangle = pE/(3k_\mathrm{B}T)$ and $p = \qty{6.19e-30}{C.m}$. (c) The dipole moment of each cubic metre is the **polarization** $P$. Find it, and the ratio $P/(\varepsilon_0E)$. (d) How does this ratio change if you double the field? If you heat the steam at fixed pressure from \qty{100}{°C} to \qty{200}{°C}?
+Steam at \qty{100}{°C} and one atmosphere sits in a field of \qty{1}{MV/m}. (a) Find the number of molecules in each cubic metre. (b) Find the mean moment of one molecule along the field, with $\langle\cos\theta\rangle = pE/(3k_\mathrm{B}T)$ and $p = \qty{6.19e-30}{C.m}$. (c) The dipole moment of each cubic metre is the polarization $P$. Find it, and the ratio $P/(\varepsilon_0E)$. (d) How does this ratio change if you double the field? If you heat the steam at fixed pressure from \qty{100}{°C} to \qty{200}{°C}?
 :::
 
 ::: exercise exr:mpl-disc-layer {level=2 kind=computation}

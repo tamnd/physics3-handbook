@@ -6,7 +6,7 @@ When the charge and the dipole are both zero, the third term of @eq:mpl-expansio
 
 ## The tensor and its axes
 
-The tensor $Q_{ij}$ of @eq:mpl-moments is real and symmetric. Under a turn of the axes its components change by the rule of F4, $Q'_{ij} = R_{ik}R_{jl}Q_{kl}$ (@eq:tns-tensor-rule), and the trace stays zero. Like the inertia tensor (@sec:tns-inertia), it has three **principal axes** at right angles, and in them it is diagonal:
+The tensor $Q_{ij}$ of @eq:mpl-moments is real and symmetric. Under a turn of the axes its components change by the rule of F4, $Q'_{ij} = R_{ik}R_{jl}Q_{kl}$ (@eq:tns-tensor-rule), and the trace stays zero. Like the inertia tensor (@sec:tns-inertia), it has three principal axes at right angles, and in them it is diagonal:
 $$ Q = \begin{pmatrix} Q_1 & 0 & 0 \\ 0 & Q_2 & 0 \\ 0 & 0 & Q_3 \end{pmatrix} , \qquad Q_1 + Q_2 + Q_3 = 0 . $$ {#eq:mpl-principal}
 The five numbers of $Q_{ij}$ are now three angles that place the axes and two principal values. A body with an axis of symmetry along $z$ has $Q_1 = Q_2 = -Q_3/2$, so one number, $Q_{zz}$, says all. If $Q_{zz} > 0$, the charge is stretched along the axis or the positive charge sits at its ends. If $Q_{zz} < 0$, the charge is squashed toward the plane $z = 0$ or the negative charge sits at the ends.
 
@@ -51,7 +51,7 @@ Model the molecule with $-\delta$ on each oxygen atom at $z = \pm b$ and $+2\del
 $$ \delta = \frac{\lvert\Theta\rvert}{2b^2} = \frac{\qty{14.31e-40}{C.m^2}}{2 \times (\qty{116.0e-12}{m})^2} = \qty{5.32e-20}{C} = 0.332\,e . $$
 On the axis, @eq:mpl-quad-field with $Q_{zz} = 2\Theta$ gives the size $3\lvert\Theta\rvert/(4\pi\varepsilon_0r^4) = \qty{3.9e7}{V/m}$ at \qty{1}{nm}, pointing in toward the molecule. A water molecule gives \qty{1.1e8}{V/m} at the same distance on its axis (@ex:efl-water-field), three times more, and its field falls one power more slowly.
 
-*Check.* The charges come out near a third of $e$, as for water in @ex:mpl-water. Buckingham's first value, $-4.1 \times 10^{-26}$ in the units of electrostatics, $\unit{esu.cm^2}$, is $\qty{-13.7e-40}{C.m^2}$, within the error of the recent one.
+*Check.* The charges come out near a third of $e$, as for water in @ex:mpl-water. Buckingham's first value, $-4.1 \times 10^{-26}$ in the old electrostatic units of charge times square centimetres, is $\qty{-13.7e-40}{C.m^2}$, within the error of the recent one.
 :::
 
 The quadrupole of carbon dioxide is why the gas sticks to some surfaces and not to others. A positive ion in the wall of a porous solid pulls on the negative ends of the molecule, and the molecule settles end on. @exr:mpl-ion-co2 finds the energy of the two ways for it to sit.

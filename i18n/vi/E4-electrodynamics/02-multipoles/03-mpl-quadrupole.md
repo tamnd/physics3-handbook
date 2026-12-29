@@ -10,7 +10,7 @@ Khi điện tích và lưỡng cực đều bằng không, số hạng thứ ba 
 
 ## Tenxơ và các trục của nó
 
-Tenxơ $Q_{ij}$ của @eq:mpl-moments là thực và đối xứng. Khi quay các trục, các thành phần của nó thay đổi theo quy tắc của F4, $Q'_{ij} = R_{ik}R_{jl}Q_{kl}$ (@eq:tns-tensor-rule), và vết vẫn bằng không. Giống tenxơ quán tính (@sec:tns-inertia), nó có ba **trục chính** vuông góc với nhau, và trong hệ trục ấy nó là ma trận chéo:
+Tenxơ $Q_{ij}$ của @eq:mpl-moments là thực và đối xứng. Khi quay các trục, các thành phần của nó thay đổi theo quy tắc của F4, $Q'_{ij} = R_{ik}R_{jl}Q_{kl}$ (@eq:tns-tensor-rule), và vết vẫn bằng không. Giống tenxơ quán tính (@sec:tns-inertia), nó có ba trục chính vuông góc với nhau, và trong hệ trục ấy nó là ma trận chéo:
 $$ Q = \begin{pmatrix} Q_1 & 0 & 0 \\ 0 & Q_2 & 0 \\ 0 & 0 & Q_3 \end{pmatrix} , \qquad Q_1 + Q_2 + Q_3 = 0 . $$ {#eq:mpl-principal}
 Năm con số của $Q_{ij}$ nay là ba góc xác định vị trí các trục và hai giá trị chính. Một vật có trục đối xứng dọc theo $z$ có $Q_1 = Q_2 = -Q_3/2$, nên chỉ một con số, $Q_{zz}$, là đủ nói hết. Nếu $Q_{zz} > 0$, điện tích bị kéo dài dọc theo trục, hoặc điện tích dương nằm ở hai đầu trục. Nếu $Q_{zz} < 0$, điện tích bị ép dẹt về phía mặt phẳng $z = 0$, hoặc điện tích âm nằm ở hai đầu.
 
@@ -55,7 +55,7 @@ Mô hình hoá phân tử bằng $-\delta$ trên mỗi nguyên tử oxi ở $z =
 $$ \delta = \frac{\lvert\Theta\rvert}{2b^2} = \frac{\qty{14.31e-40}{C.m^2}}{2 \times (\qty{116.0e-12}{m})^2} = \qty{5.32e-20}{C} = 0.332\,e . $$
 Trên trục, @eq:mpl-quad-field với $Q_{zz} = 2\Theta$ cho độ lớn $3\lvert\Theta\rvert/(4\pi\varepsilon_0r^4) = \qty{3.9e7}{V/m}$ ở \qty{1}{nm}, hướng vào phân tử. Một phân tử nước cho \qty{1.1e8}{V/m} ở cùng khoảng cách trên trục của nó (@ex:efl-water-field), gấp ba, và trường của nó giảm chậm hơn một bậc.
 
-*Kiểm tra.* Các điện tích tính ra gần một phần ba $e$, như với nước ở @ex:mpl-water. Giá trị đầu tiên của Buckingham, $-4{,}1 \times 10^{-26}$ trong hệ đơn vị tĩnh điện, $\unit{esu.cm^2}$, bằng $\qty{-13.7e-40}{C.m^2}$, nằm trong sai số của giá trị mới.
+*Kiểm tra.* Các điện tích tính ra gần một phần ba $e$, như với nước ở @ex:mpl-water. Giá trị đầu tiên của Buckingham, $-4{,}1 \times 10^{-26}$ theo đơn vị tĩnh điện cũ của điện tích nhân với xentimét vuông, bằng $\qty{-13.7e-40}{C.m^2}$, nằm trong sai số của giá trị mới.
 :::
 
 Tứ cực của cacbon đioxit là lí do khí này bám vào một số bề mặt mà không bám vào các bề mặt khác. Một ion dương trong thành của một chất rắn xốp hút các đầu âm của phân tử, và phân tử nằm yên với một đầu hướng vào ion. @exr:mpl-ion-co2 tìm năng lượng của hai cách nằm ấy.

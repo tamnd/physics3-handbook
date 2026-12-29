@@ -10,11 +10,11 @@ Các mômen Descartes tăng nhanh. Một tenxơ đối xứng hạng $\ell$ tron
 
 ## Mômen từ các hàm điều hoà cầu
 
-F4 đã viết chuỗi với một đa thức Legendre cho mỗi điện tích, $P_\ell(\cos\gamma_n)$, trong đó $\gamma_n$ là góc giữa điểm ở xa và điện tích (@eq:lgd-multipole). **Định lí cộng** của các hàm điều hoà cầu tách đa thức ấy thành một phần cho điện tích và một phần cho điểm ở xa [@jackson1999, Mục 3.6]:
+F4 đã viết chuỗi với một đa thức Legendre cho mỗi điện tích, $P_\ell(\cos\gamma_n)$, trong đó $\gamma_n$ là góc giữa điểm ở xa và điện tích (@eq:lgd-multipole). Định lí cộng của các hàm điều hoà cầu tách đa thức ấy thành một phần cho điện tích và một phần cho điểm ở xa [@jackson1999, Mục 3.6]:
 $$ P_\ell(\cos\gamma) = \frac{4\pi}{2\ell + 1}\sum_{m=-\ell}^{\ell}Y_\ell^{m*}(\theta', \varphi')\,Y_\ell^m(\theta, \varphi) , $$ {#eq:mpl-addition}
 với các hàm $Y_\ell^m$ của @eq:lgd-ylm. Thay vào @eq:lgd-multipole, thế bên ngoài một mặt cầu chứa mọi điện tích là
 $$ V(\mathbf{r}) = \frac{1}{\varepsilon_0}\sum_{\ell=0}^{\infty}\sum_{m=-\ell}^{\ell}\frac{q_{\ell m}}{2\ell + 1}\,\frac{Y_\ell^m(\theta, \varphi)}{r^{\ell+1}} , \qquad q_{\ell m} = \sum_n q_n\,r_n^\ell\,Y_\ell^{m*}(\theta_n, \varphi_n) . $$ {#eq:mpl-spherical}
-Các số $q_{\ell m}$ là các **mômen cầu**. Với một mật độ trơn, tổng trở thành $\int\rho\,r'^\ell\,Y_\ell^{m*}\,\mathrm{d}V'$. Thế là thực, và $Y_\ell^{-m} = (-1)^mY_\ell^{m*}$, nên $q_{\ell,-m} = (-1)^m q_{\ell m}^*$. Với mỗi $\ell$, mômen $q_{\ell 0}$ là thực, và mỗi cặp $\pm m$ cho một số phức, tức hai số thực. Tổng cộng là $1 + 2\ell$ số thực, đúng bằng số mômen Descartes sau khi bỏ vết.
+Các số $q_{\ell m}$ là các mômen cầu. Với một mật độ trơn, tổng trở thành $\int\rho\,r'^\ell\,Y_\ell^{m*}\,\mathrm{d}V'$. Thế là thực, và $Y_\ell^{-m} = (-1)^mY_\ell^{m*}$, nên $q_{\ell,-m} = (-1)^m q_{\ell m}^*$. Với mỗi $\ell$, mômen $q_{\ell 0}$ là thực, và mỗi cặp $\pm m$ cho một số phức, tức hai số thực. Tổng cộng là $1 + 2\ell$ số thực, đúng bằng số mômen Descartes sau khi bỏ vết.
 
 ## Bên trong và bên ngoài
 

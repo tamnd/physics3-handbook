@@ -90,19 +90,19 @@ $$ \nabla^2(zr^{-3}) = z\,\nabla^2r^{-3} + 2\,\partial_zr^{-3} = 6zr^{-5} - 6zr^
 :::
 
 ::: answer exr:mpl-steam
-(a) \qty{1.97e25}{m^{-3}}. (b) $\langle\cos\theta\rangle = \num{4.0e-4}$, nên \qty{2.5e-33}{C.m}. (c) $P = \qty{4.9e-8}{C/m^2}$ và $P/(\varepsilon_0E) = \num{5.5e-3}$. (d) Nó giữ nguyên; nó giảm còn \num{3.4e-3}.
+(a) \qty{1.97e25}{m^{-3}}. (b) $\langle\cos\theta\rangle = 4{,}0 \times 10^{-4}$, nên \qty{2.5e-33}{C.m}. (c) $P = \qty{4.9e-8}{C/m^2}$ và $P/(\varepsilon_0E) = 5{,}5 \times 10^{-3}$. (d) Nó giữ nguyên; nó giảm còn $3{,}4 \times 10^{-3}$.
 :::
 
 ::: solution exr:mpl-steam
 (a) $n = P/(k_\mathrm{B}T) = \qty{101325}{Pa}/(\qty{1.381e-23}{J/K} \times \qty{373.15}{K}) = \qty{1.97e25}{m^{-3}}$.
 
-(b) $pE = \qty{6.19e-24}{J}$ và $3k_\mathrm{B}T = \qty{1.55e-20}{J}$, nên $\langle\cos\theta\rangle = \num{4.0e-4}$. Trung bình mỗi phân tử góp $p\langle\cos\theta\rangle = \qty{2.5e-33}{C.m}$ dọc theo trường.
+(b) $pE = \qty{6.19e-24}{J}$ và $3k_\mathrm{B}T = \qty{1.55e-20}{J}$, nên $\langle\cos\theta\rangle = 4{,}0 \times 10^{-4}$. Trung bình mỗi phân tử góp $p\langle\cos\theta\rangle = \qty{2.5e-33}{C.m}$ dọc theo trường.
 
 (c) $P = n\,p\langle\cos\theta\rangle = \qty{4.9e-8}{C/m^2}$. Với $\varepsilon_0E = \qty{8.85e-6}{C/m^2}$, tỉ số là
-$$ \frac{P}{\varepsilon_0E} = \frac{np^2}{3\varepsilon_0k_\mathrm{B}T} = \num{5.5e-3} . $$
+$$ \frac{P}{\varepsilon_0E} = \frac{np^2}{3\varepsilon_0k_\mathrm{B}T} = 5.5 \times 10^{-3} . $$
 Các phân tử quay rất ít, nhưng chúng rất nhiều.
 
-(d) Điện trường không có mặt trong tỉ số, nên tăng $E$ gấp đôi thì $P$ tăng gấp đôi và tỉ số giữ nguyên, chừng nào $pE$ vẫn nhỏ so với $k_\mathrm{B}T$. Ở áp suất không đổi, $n$ tỉ lệ với $1/T$, và độ quay trung bình cũng tỉ lệ với $1/T$, nên tỉ số tỉ lệ với $1/T^2$: nó được nhân với $(373/473)^2 = 0{,}62$, còn \num{3.4e-3}. Giá trị đo được của hơi nước lớn hơn một chút, vì điện trường còn làm dịch các điện tích bên trong mỗi phân tử. Chương 3 gọi tỉ số này là độ cảm điện.
+(d) Điện trường không có mặt trong tỉ số, nên tăng $E$ gấp đôi thì $P$ tăng gấp đôi và tỉ số giữ nguyên, chừng nào $pE$ vẫn nhỏ so với $k_\mathrm{B}T$. Ở áp suất không đổi, $n$ tỉ lệ với $1/T$, và độ quay trung bình cũng tỉ lệ với $1/T$, nên tỉ số tỉ lệ với $1/T^2$: nó được nhân với $(373/473)^2 = 0{,}62$, còn $3{,}4 \times 10^{-3}$. Giá trị đo được của hơi nước lớn hơn một chút, vì điện trường còn làm dịch các điện tích bên trong mỗi phân tử. Chương 3 gọi tỉ số này là độ cảm điện.
 :::
 
 ::: hint exr:mpl-steam

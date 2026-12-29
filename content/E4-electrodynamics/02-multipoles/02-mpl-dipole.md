@@ -6,7 +6,7 @@ E1 found the field of a dipole on its axis and on its bisector, and quoted the f
 
 ## The field of a dipole
 
-A **point dipole** is the limit of a charge $q$ and a charge $-q$ at the distance $d$, with $d \to 0$ and $qd$ held fixed. All its moments vanish except $\mathbf{p}$, so its potential is the second term of @eq:mpl-expansion at every distance:
+A point dipole is the limit of a charge $q$ and a charge $-q$ at the distance $d$, with $d \to 0$ and $qd$ held fixed. All its moments vanish except $\mathbf{p}$, so its potential is the second term of @eq:mpl-expansion at every distance:
 $$ V = \frac{1}{4\pi\varepsilon_0}\,\frac{\mathbf{p}\cdot\mathbf{r}}{r^3} = \frac{1}{4\pi\varepsilon_0}\,\frac{p\cos\theta}{r^2} , $$ {#eq:mpl-dipole-potential}
 with $\theta$ measured from $\mathbf{p}$. Away from the origin this potential obeys Laplace's equation, since it is $-\mathbf{p}\cdot\nabla(1/r)$, a derivative of a harmonic function (@exr:mpl-dipole-lines). The field is minus its gradient. With $\partial_i(p_jx_j) = p_i$ and $\partial_i r^{-3} = -3x_i/r^5$,
 $$ E_i = -\frac{1}{4\pi\varepsilon_0}\left(\frac{p_i}{r^3} - \frac{3\,p_jx_j\,x_i}{r^5}\right) , \qquad \mathbf{E} = \frac{1}{4\pi\varepsilon_0}\,\frac{3(\mathbf{p}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{p}}{r^3} . $$ {#eq:mpl-dipole-field}
@@ -46,11 +46,11 @@ A molecule of water has the moment $p = \qty{6.2e-30}{C.m}$. Find the largest to
 
 ## The dipole layer
 
-Spread dipoles over a surface, all pointing along its normal $\hat{\mathbf{n}}$, with the moment $\mathcal{D}$ for each square metre. Such a **dipole layer** is two sheets of charge $\pm\sigma$ a small distance $t$ apart, with $\mathcal{D} = \sigma t$. The potential of a patch $\mathrm{d}A'$ at $\mathbf{r}'$ is @eq:mpl-dipole-potential with $\mathbf{p} = \mathcal{D}\hat{\mathbf{n}}\,\mathrm{d}A'$:
+Spread dipoles over a surface, all pointing along its normal $\hat{\mathbf{n}}$, with the moment $\mathcal{D}$ for each square metre. Such a dipole layer is two sheets of charge $\pm\sigma$ a small distance $t$ apart, with $\mathcal{D} = \sigma t$. The potential of a patch $\mathrm{d}A'$ at $\mathbf{r}'$ is @eq:mpl-dipole-potential with $\mathbf{p} = \mathcal{D}\hat{\mathbf{n}}\,\mathrm{d}A'$:
 $$ V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\mathcal{D}\,\frac{\hat{\mathbf{n}}\cdot(\mathbf{r} - \mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,\mathrm{d}A' = \frac{\mathcal{D}\,\Omega}{4\pi\varepsilon_0} \quad (\mathcal{D}\ \text{uniform}) . $$ {#eq:mpl-layer}
 The integrand is the solid angle that the patch fills as seen from $\mathbf{r}$, so $\Omega$ is the solid angle of the whole layer, counted positive when $\mathbf{r}$ faces the positive sheet (@fig:mpl-layer). Close in front of the layer it fills half the sky, $\Omega = 2\pi$. Close behind it, $\Omega = -2\pi$. The potential jumps across the layer by
 $$ \Delta V = \frac{\mathcal{D}}{\varepsilon_0} . $$ {#eq:mpl-layer-jump}
-The field between the sheets is $\sigma/\varepsilon_0$ over the small distance $t$, and its integral is the jump. Outside, the field of a large flat layer is zero. A closed layer is more striking. If its positive sheet faces in, $\Omega = 4\pi$ at every point inside and zero outside. So there is no field anywhere off the layer, and the inside sits $\mathcal{D}/\varepsilon_0$ above the outside. If the positive sheet faces out, $\Omega = -4\pi$ inside, and the inside sits that much below.
+The field between the sheets is $\sigma/\varepsilon_0$ over the small distance $t$, and its integral is the jump. Outside, the field of a large flat layer is zero. A closed layer goes one step further. If its positive sheet faces in, $\Omega = 4\pi$ at every point inside and zero outside. So there is no field anywhere off the layer, and the inside sits $\mathcal{D}/\varepsilon_0$ above the outside. If the positive sheet faces out, $\Omega = -4\pi$ inside, and the inside sits that much below.
 
 ::: figure fig:mpl-layer {fig=e4-02-layer width=1}
 A dipole layer. (a) Two sheets $+\sigma$ and $-\sigma$ at the small distance $t$, and the potential along a line across them: flat, a steep rise of $\sigma t/\varepsilon_0$ between the sheets, flat again. (b) A finite layer seen from a point P: the potential at P is $\mathcal{D}\,\Omega/4\pi\varepsilon_0$, with $\Omega$ the solid angle of the layer seen from P (accent cone).
@@ -60,7 +60,7 @@ Dipole layers are common at surfaces. At the surface of a metal the electrons sp
 
 ## The water molecule
 
-E1 drew the molecule of water to scale (@fig:efl-water) and quoted its moment, $p = \qty{1.855}{D} = \qty{6.19e-30}{C.m}$, from the shift of its microwave lines in a field [@clough1973]. The moment is a sum over all the electrons and nuclei, but a simple model gives a feel for it: a charge $+\delta$ on each hydrogen atom and $-2\delta$ on the oxygen atom (@fig:mpl-water).
+E1 drew the molecule of water to scale (@fig:efl-water) and quoted its moment, $p = \qty{6.19e-30}{C.m}$ or 1.855 debye, from the shift of its microwave lines in a field [@clough1973]. The moment is a sum over all the electrons and nuclei, but a simple model gives a feel for it: a charge $+\delta$ on each hydrogen atom and $-2\delta$ on the oxygen atom (@fig:mpl-water).
 
 ::: figure fig:mpl-water {fig=e4-02-water width=0.8}
 A point-charge model of the water molecule: $-2\delta$ on the oxygen atom, $+\delta$ on each hydrogen atom, bonds of \qty{95.8}{pm} at $104.5°$ [@hoy1979]. Each bond carries a dipole $\delta b$ that points from the oxygen atom toward the hydrogen atom, and the two add along the line that halves the angle. The moment $\mathbf{p}$ points from the oxygen toward the middle of the hydrogen atoms.
@@ -73,7 +73,7 @@ Find the charge $\delta$ that the measured moment needs in the model of @fig:mpl
 
 *Solution.* About the oxygen atom only the two hydrogen atoms count. Their parts across the halving line cancel, and along it each gives $\delta\,b\cos(\alpha/2)$, with $b = \qty{95.8}{pm}$ and $\alpha = 104.5°$. So $p = 2\delta b\cos(\alpha/2)$, and
 $$ \delta = \frac{p}{2b\cos(\alpha/2)} = \frac{\qty{6.19e-30}{C.m}}{2 \times \qty{95.8e-12}{m} \times 0.6122} = \qty{5.27e-20}{C} = 0.329\,e . $$
-The model of liquid water gives $p = 2 \times 0.417\,e \times \qty{95.72}{pm} \times \cos 52.26° = \qty{7.83e-30}{C.m} = \qty{2.35}{D}$, about a quarter more than the moment of a free molecule.
+The model of liquid water gives $p = 2 \times 0.417\,e \times \qty{95.72}{pm} \times \cos 52.26° = \qty{7.83e-30}{C.m}$, or 2.35 debye, about a quarter more than the moment of a free molecule.
 
 *Check.* The electrons are shared, so a charge of a third of $e$ on each hydrogen atom is a summary of the cloud, not a count of particles. In the liquid each molecule sits in the field of its neighbours, which pulls its electrons further toward the oxygen and adds to its moment. A model with fixed charges must fold that extra moment into $\delta$, and it does.
 :::

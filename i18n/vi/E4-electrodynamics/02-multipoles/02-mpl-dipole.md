@@ -10,7 +10,7 @@ E1 đã tìm trường của lưỡng cực trên trục và trên đường tru
 
 ## Trường của một lưỡng cực
 
-Một **lưỡng cực điểm** là giới hạn của một điện tích $q$ và một điện tích $-q$ cách nhau $d$, khi $d \to 0$ và $qd$ giữ không đổi. Mọi mômen của nó đều bằng không, trừ $\mathbf{p}$, nên ở mọi khoảng cách, thế của nó là số hạng thứ hai của @eq:mpl-expansion:
+Một lưỡng cực điểm là giới hạn của một điện tích $q$ và một điện tích $-q$ cách nhau $d$, khi $d \to 0$ và $qd$ giữ không đổi. Mọi mômen của nó đều bằng không, trừ $\mathbf{p}$, nên ở mọi khoảng cách, thế của nó là số hạng thứ hai của @eq:mpl-expansion:
 $$ V = \frac{1}{4\pi\varepsilon_0}\,\frac{\mathbf{p}\cdot\mathbf{r}}{r^3} = \frac{1}{4\pi\varepsilon_0}\,\frac{p\cos\theta}{r^2} , $$ {#eq:mpl-dipole-potential}
 với $\theta$ đo từ $\mathbf{p}$. Ở ngoài gốc toạ độ, thế này thoả mãn phương trình Laplace, vì nó bằng $-\mathbf{p}\cdot\nabla(1/r)$, một đạo hàm của hàm điều hoà (@exr:mpl-dipole-lines). Trường bằng trừ gradien của thế. Với $\partial_i(p_jx_j) = p_i$ và $\partial_i r^{-3} = -3x_i/r^5$,
 $$ E_i = -\frac{1}{4\pi\varepsilon_0}\left(\frac{p_i}{r^3} - \frac{3\,p_jx_j\,x_i}{r^5}\right) , \qquad \mathbf{E} = \frac{1}{4\pi\varepsilon_0}\,\frac{3(\mathbf{p}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{p}}{r^3} . $$ {#eq:mpl-dipole-field}
@@ -50,7 +50,7 @@ Một phân tử nước có mômen $p = \qty{6.2e-30}{C.m}$. Tìm mômen lực 
 
 ## Lớp lưỡng cực
 
-Rải các lưỡng cực lên một mặt, tất cả hướng theo pháp tuyến $\hat{\mathbf{n}}$ của mặt, với mômen $\mathcal{D}$ trên mỗi mét vuông. Một **lớp lưỡng cực** như thế là hai tấm điện tích $\pm\sigma$ cách nhau một khoảng nhỏ $t$, với $\mathcal{D} = \sigma t$. Thế của một mảnh $\mathrm{d}A'$ tại $\mathbf{r}'$ là @eq:mpl-dipole-potential với $\mathbf{p} = \mathcal{D}\hat{\mathbf{n}}\,\mathrm{d}A'$:
+Rải các lưỡng cực lên một mặt, tất cả hướng theo pháp tuyến $\hat{\mathbf{n}}$ của mặt, với mômen $\mathcal{D}$ trên mỗi mét vuông. Một lớp lưỡng cực như thế là hai tấm điện tích $\pm\sigma$ cách nhau một khoảng nhỏ $t$, với $\mathcal{D} = \sigma t$. Thế của một mảnh $\mathrm{d}A'$ tại $\mathbf{r}'$ là @eq:mpl-dipole-potential với $\mathbf{p} = \mathcal{D}\hat{\mathbf{n}}\,\mathrm{d}A'$:
 $$ V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\mathcal{D}\,\frac{\hat{\mathbf{n}}\cdot(\mathbf{r} - \mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,\mathrm{d}A' = \frac{\mathcal{D}\,\Omega}{4\pi\varepsilon_0} \quad (\mathcal{D}\ \text{đều}) . $$ {#eq:mpl-layer}
 Biểu thức dưới dấu tích phân là góc khối mà mảnh ấy chiếm khi nhìn từ $\mathbf{r}$, nên $\Omega$ là góc khối của cả lớp, lấy dương khi $\mathbf{r}$ nhìn vào tấm dương (@fig:mpl-layer). Sát phía trước lớp, nó chiếm nửa bầu trời, $\Omega = 2\pi$. Sát phía sau lớp, $\Omega = -2\pi$. Khi đi qua lớp, thế nhảy một lượng
 $$ \Delta V = \frac{\mathcal{D}}{\varepsilon_0} . $$ {#eq:mpl-layer-jump}
@@ -64,7 +64,7 @@ Lớp lưỡng cực thường gặp ở các bề mặt. Ở mặt một kim lo
 
 ## Phân tử nước
 
-E1 đã vẽ phân tử nước theo đúng tỉ lệ (@fig:efl-water) và cho mômen của nó, $p = \qty{1.855}{D} = \qty{6.19e-30}{C.m}$, đo từ độ dịch các vạch vi ba của nó trong điện trường [@clough1973]. Mômen là tổng theo mọi electron và hạt nhân, nhưng một mô hình đơn giản giúp ta hình dung nó: một điện tích $+\delta$ trên mỗi nguyên tử hiđro và $-2\delta$ trên nguyên tử oxi (@fig:mpl-water).
+E1 đã vẽ phân tử nước theo đúng tỉ lệ (@fig:efl-water) và cho mômen của nó, $p = \qty{6.19e-30}{C.m}$ hay 1,855 đơbai, đo từ độ dịch các vạch vi ba của nó trong điện trường [@clough1973]. Mômen là tổng theo mọi electron và hạt nhân, nhưng một mô hình đơn giản giúp ta hình dung nó: một điện tích $+\delta$ trên mỗi nguyên tử hiđro và $-2\delta$ trên nguyên tử oxi (@fig:mpl-water).
 
 ::: figure fig:mpl-water {fig=e4-02-water width=0.8}
 Mô hình điện tích điểm của phân tử nước: $-2\delta$ trên nguyên tử oxi, $+\delta$ trên mỗi nguyên tử hiđro, các liên kết dài \qty{95.8}{pm} hợp với nhau góc $104{,}5°$ [@hoy1979]. Mỗi liên kết mang một lưỡng cực $\delta b$ hướng từ nguyên tử oxi tới nguyên tử hiđro, và hai lưỡng cực cộng lại dọc theo đường phân giác của góc. Mômen $\mathbf{p}$ hướng từ nguyên tử oxi tới trung điểm của hai nguyên tử hiđro.
@@ -77,7 +77,7 @@ Tìm điện tích $\delta$ mà mômen đo được đòi hỏi trong mô hình 
 
 *Lời giải.* Đối với nguyên tử oxi, chỉ hai nguyên tử hiđro đóng góp. Các thành phần vuông góc với đường phân giác triệt tiêu nhau, còn dọc theo đường phân giác mỗi nguyên tử cho $\delta\,b\cos(\alpha/2)$, với $b = \qty{95.8}{pm}$ và $\alpha = 104{,}5°$. Vậy $p = 2\delta b\cos(\alpha/2)$, và
 $$ \delta = \frac{p}{2b\cos(\alpha/2)} = \frac{\qty{6.19e-30}{C.m}}{2 \times \qty{95.8e-12}{m} \times 0.6122} = \qty{5.27e-20}{C} = 0.329\,e . $$
-Mô hình nước lỏng cho $p = 2 \times 0{,}417\,e \times \qty{95.72}{pm} \times \cos 52{,}26° = \qty{7.83e-30}{C.m} = \qty{2.35}{D}$, lớn hơn mômen của một phân tử tự do khoảng một phần tư.
+Mô hình nước lỏng cho $p = 2 \times 0{,}417\,e \times \qty{95.72}{pm} \times \cos 52{,}26° = \qty{7.83e-30}{C.m}$, tức 2,35 đơbai, lớn hơn mômen của một phân tử tự do khoảng một phần tư.
 
 *Kiểm tra.* Các electron được dùng chung, nên điện tích bằng một phần ba $e$ trên mỗi nguyên tử hiđro là một cách tóm tắt đám mây electron, chứ không phải số hạt đếm được. Trong chất lỏng, mỗi phân tử nằm trong trường của các phân tử bên cạnh, trường này kéo các electron của nó lệch thêm về phía oxi và làm mômen của nó tăng lên. Một mô hình với điện tích cố định phải gộp phần mômen thêm ấy vào $\delta$, và mô hình này đã làm như vậy.
 :::

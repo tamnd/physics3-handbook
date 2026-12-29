@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Năm 1912, Peter Debye đưa ra ý tưởng rằng một số phân tử mang sẵn một mômen lưỡng cực cố định, và điều đó giải thích vì sao độ điện thẩm của một số chất khí giảm khi bị đun nóng, còn của các chất khí khác thì không [@debye1912b]. Đơn vị của mômen phân tử, đơbai, $\qty{1}{D} = \qty{3.336e-30}{C.m}$, được đặt theo tên ông. Mômen của nước, \qty{1.855}{D}, về sau được đo từ độ dịch các vạch vi ba của nó trong điện trường [@clough1973].
+Năm 1912, Peter Debye đưa ra ý tưởng rằng một số phân tử mang sẵn một mômen lưỡng cực cố định, và điều đó giải thích vì sao độ điện thẩm của một số chất khí giảm khi bị đun nóng, còn của các chất khí khác thì không [@debye1912b]. Đơn vị của mômen phân tử, đơbai, bằng \qty{3.336e-30}{C.m}, được đặt theo tên ông. Mômen của nước, 1,855 đơbai, về sau được đo từ độ dịch các vạch vi ba của nó trong điện trường [@clough1973].
 :::
 
 ::: note {for=history}

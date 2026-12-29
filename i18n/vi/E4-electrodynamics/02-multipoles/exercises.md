@@ -23,7 +23,7 @@ Một điện tích $2q$ đặt ở gốc toạ độ và hai điện tích $-q$
 :::
 
 ::: exercise exr:mpl-steam {level=2 kind=computation}
-Hơi nước ở \qty{100}{°C} và áp suất một atmôtphe nằm trong điện trường \qty{1}{MV/m}. (a) Tìm số phân tử trong mỗi mét khối. (b) Tìm mômen trung bình của một phân tử dọc theo trường, với $\langle\cos\theta\rangle = pE/(3k_\mathrm{B}T)$ và $p = \qty{6.19e-30}{C.m}$. (c) Mômen lưỡng cực của mỗi mét khối là độ lớn $P$ của **vectơ phân cực**. Tìm $P$, và tỉ số $P/(\varepsilon_0E)$. (d) Tỉ số này thay đổi thế nào nếu tăng điện trường gấp đôi? Nếu đun nóng hơi nước ở áp suất không đổi từ \qty{100}{°C} lên \qty{200}{°C}?
+Hơi nước ở \qty{100}{°C} và áp suất một atmôtphe nằm trong điện trường \qty{1}{MV/m}. (a) Tìm số phân tử trong mỗi mét khối. (b) Tìm mômen trung bình của một phân tử dọc theo trường, với $\langle\cos\theta\rangle = pE/(3k_\mathrm{B}T)$ và $p = \qty{6.19e-30}{C.m}$. (c) Mômen lưỡng cực của mỗi mét khối là độ lớn $P$ của vectơ phân cực. Tìm $P$, và tỉ số $P/(\varepsilon_0E)$. (d) Tỉ số này thay đổi thế nào nếu tăng điện trường gấp đôi? Nếu đun nóng hơi nước ở áp suất không đổi từ \qty{100}{°C} lên \qty{200}{°C}?
 :::
 
 ::: exercise exr:mpl-disc-layer {level=2 kind=computation}

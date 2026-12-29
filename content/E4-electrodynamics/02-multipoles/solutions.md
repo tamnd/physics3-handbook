@@ -86,19 +86,19 @@ $$ \nabla^2(zr^{-3}) = z\,\nabla^2r^{-3} + 2\,\partial_zr^{-3} = 6zr^{-5} - 6zr^
 :::
 
 ::: answer exr:mpl-steam
-(a) \qty{1.97e25}{m^{-3}}. (b) $\langle\cos\theta\rangle = \num{4.0e-4}$, so \qty{2.5e-33}{C.m}. (c) $P = \qty{4.9e-8}{C/m^2}$ and $P/(\varepsilon_0E) = \num{5.5e-3}$. (d) It stays the same; it falls to \num{3.4e-3}.
+(a) \qty{1.97e25}{m^{-3}}. (b) $\langle\cos\theta\rangle = 4.0 \times 10^{-4}$, so \qty{2.5e-33}{C.m}. (c) $P = \qty{4.9e-8}{C/m^2}$ and $P/(\varepsilon_0E) = 5.5 \times 10^{-3}$. (d) It stays the same; it falls to $3.4 \times 10^{-3}$.
 :::
 
 ::: solution exr:mpl-steam
 (a) $n = P/(k_\mathrm{B}T) = \qty{101325}{Pa}/(\qty{1.381e-23}{J/K} \times \qty{373.15}{K}) = \qty{1.97e25}{m^{-3}}$.
 
-(b) $pE = \qty{6.19e-24}{J}$ and $3k_\mathrm{B}T = \qty{1.55e-20}{J}$, so $\langle\cos\theta\rangle = \num{4.0e-4}$. Each molecule gives on average $p\langle\cos\theta\rangle = \qty{2.5e-33}{C.m}$ along the field.
+(b) $pE = \qty{6.19e-24}{J}$ and $3k_\mathrm{B}T = \qty{1.55e-20}{J}$, so $\langle\cos\theta\rangle = 4.0 \times 10^{-4}$. Each molecule gives on average $p\langle\cos\theta\rangle = \qty{2.5e-33}{C.m}$ along the field.
 
 (c) $P = n\,p\langle\cos\theta\rangle = \qty{4.9e-8}{C/m^2}$. With $\varepsilon_0E = \qty{8.85e-6}{C/m^2}$, the ratio is
-$$ \frac{P}{\varepsilon_0E} = \frac{np^2}{3\varepsilon_0k_\mathrm{B}T} = \num{5.5e-3} . $$
+$$ \frac{P}{\varepsilon_0E} = \frac{np^2}{3\varepsilon_0k_\mathrm{B}T} = 5.5 \times 10^{-3} . $$
 The molecules turn little, but there are many of them.
 
-(d) The field does not appear in the ratio, so doubling $E$ doubles $P$ and leaves the ratio as it is, while $pE$ stays small next to $k_\mathrm{B}T$. At fixed pressure $n$ goes as $1/T$, and the mean turn as $1/T$ too, so the ratio goes as $1/T^2$: it falls by $(373/473)^2 = 0.62$, to \num{3.4e-3}. The measured value for steam is a little larger, since the field also shifts the charges inside each molecule. Chapter 3 calls the ratio the susceptibility.
+(d) The field does not appear in the ratio, so doubling $E$ doubles $P$ and leaves the ratio as it is, while $pE$ stays small next to $k_\mathrm{B}T$. At fixed pressure $n$ goes as $1/T$, and the mean turn as $1/T$ too, so the ratio goes as $1/T^2$: it falls by $(373/473)^2 = 0.62$, to $3.4 \times 10^{-3}$. The measured value for steam is a little larger, since the field also shifts the charges inside each molecule. Chapter 3 calls the ratio the susceptibility.
 :::
 
 ::: hint exr:mpl-steam

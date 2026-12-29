@@ -22,11 +22,11 @@ $$ \frac{1}{\lvert\mathbf{r} - \mathbf{r}'\rvert} = \frac{1}{r} + \frac{x'_i\,x_
 In the last term, $x'_ix'_j\,r^2\delta_{ij} = r'^2r^2 = r'^2\delta_{ij}\,x_ix_j$, so the same term is $(3x'_ix'_j - r'^2\delta_{ij})\,x_ix_j/(2r^5)$. Multiply by $q_n/(4\pi\varepsilon_0)$ and sum over the charges.
 :::
 
-The result is the **multipole expansion** in Cartesian form,
+The result is the multipole expansion in Cartesian form,
 $$ V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\left(\frac{q}{r} + \frac{p_i\,x_i}{r^3} + \frac{Q_{ij}\,x_ix_j}{2r^5} + \cdots\right) , $$ {#eq:mpl-expansion}
 with three moments of the charges:
 $$ q = \sum_n q_n , \qquad p_i = \sum_n q_n\,x'_{n,i} , \qquad Q_{ij} = \sum_n q_n\left(3x'_{n,i}x'_{n,j} - r'^2_n\,\delta_{ij}\right) . $$ {#eq:mpl-moments}
-The first is the total charge, or **monopole moment**. The second is the **dipole moment** $\mathbf{p}$ of E1 (@eq:efl-dipole-moment), now for any number of charges. The third is the **quadrupole moment**, a symmetric tensor. For a smooth density $\rho(\mathbf{r}')$ each sum becomes an integral, as $\mathbf{p} = \int\rho\,\mathbf{r}'\,\mathrm{d}V'$.
+The first is the total charge, or monopole moment. The second is the dipole moment $\mathbf{p}$ of E1 (@eq:efl-dipole-moment), now for any number of charges. The third is the **electric quadrupole moment**, or quadrupole moment for short, a symmetric tensor. For a smooth density $\rho(\mathbf{r}')$ each sum becomes an integral, as $\mathbf{p} = \int\rho\,\mathbf{r}'\,\mathrm{d}V'$.
 
 Two things about $Q_{ij}$ are worth seeing at once. It is symmetric, $Q_{ij} = Q_{ji}$, so it has six numbers. It also has no trace: $Q_{ii} = \sum_n q_n(3r'^2_n - 3r'^2_n) = 0$, so only five of the six are free. The trace could be dropped because $1/r$ obeys Laplace's equation away from the origin, $\partial_i\partial_i(1/r) = 0$. A part of the second moment proportional to $\delta_{ij}$, such as $\sum q_n r'^2_n\,\delta_{ij}$, meets $\partial_i\partial_j(1/r)$ and gives nothing outside. A spherical shell of charge has such a moment and no field beyond its monopole. Five is the count of the spherical harmonics of degree 2 (@ex:lgd-degree-two), and @sec:mpl-spherical shows that this is no accident.
 
@@ -61,7 +61,7 @@ For a charged body, the dipole moment depends on the origin, and @eq:mpl-shift-p
 The same charges seen from two origins. (a) A neutral molecule, $+\delta$ and $-\delta$ at the distance $b$: the vector $\mathbf{p}$ from each origin is the same. (b) A charge $q$ by itself: about an origin at the distance $a$ its dipole moment is $q\mathbf{a}$, and it is zero about the charge. (c) The line of three charges of @fig:mpl-terms: about the middle charge it has $Q_{zz} = -2qd^2$, and about the point $z = -d/6$ (accent) its quadrupole is zero.
 :::
 
-For a neutral body with a dipole, the quadrupole depends on the origin. For charges on the $z$ axis, @eq:mpl-shift-q with $\mathbf{a} = a\hat{\mathbf{z}}$ gives $Q'_{zz} = Q_{zz} - 6pa + 2pa = Q_{zz} - 4pa$. The axial quadrupole is zero about the point $a = Q_{zz}/4p$. This point is the **centre of the dipole**, and about it the dipole term by itself is about as good as the dipole and the quadrupole together about any other origin. F4 met the same idea for the Earth, whose best dipole sits a few hundred kilometres from the centre of the Earth (@sec:lgd-earth).
+For a neutral body with a dipole, the quadrupole depends on the origin. For charges on the $z$ axis, @eq:mpl-shift-q with $\mathbf{a} = a\hat{\mathbf{z}}$ gives $Q'_{zz} = Q_{zz} - 6pa + 2pa = Q_{zz} - 4pa$. The axial quadrupole is zero about the point $a = Q_{zz}/4p$. This point is the centre of the dipole, and about it the dipole term by itself is about as good as the dipole and the quadrupole together about any other origin. F4 met the same idea for the Earth, whose best dipole sits a few hundred kilometres from the centre of the Earth (@sec:lgd-earth).
 
 ::: example ex:mpl-line (The centre of a dipole)
 Take the line of @fig:mpl-terms with $q = \qty{1}{nC}$ and $d = \qty{1}{cm}$. Find the centre of its dipole. Take three points \qty{5}{cm} from the middle charge: above it on the axis, below it, and to the side. Compare the potential there with the dipole term about the middle charge and about the centre.
