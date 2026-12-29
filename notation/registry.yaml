@@ -342,6 +342,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the power in the law $T = C a^k$'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'for the cable, $w/T_\mathrm{H}$; for the pin, the conductivity; in @sec:bvp-eigen, the number of a level'
@@ -2480,6 +2483,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the farthest point from Jupiter on a night of the lab, in diameters, east positive'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the sideways motion of the beam'
@@ -2626,6 +2632,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the factor in the law $T = C a^k$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'a constant of a potential energy'
@@ -4130,6 +4139,9 @@ symbols:
     concept: sidereal-day
     volume: A1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the sidereal period of a moon, against the stars'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the sidereal period of rotation of the Sun, against the stars'
@@ -5779,7 +5791,7 @@ symbols:
     local:
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
-        meaning: 'the semi-major axis of an ellipse'
+        meaning: 'the semi-major axis of an ellipse; for a moon of Jupiter, its largest or mean distance from Jupiter, in diameters of Jupiter'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the radius of the sphere of positive charge of the Thomson atom'
