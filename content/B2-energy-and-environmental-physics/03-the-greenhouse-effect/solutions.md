@@ -127,11 +127,11 @@ The planet still sends $\sigma T_\mathrm{a}^4 = F$ to space. The layer takes in 
 :::
 
 ::: answer exr:ghg-doublings
-(a) $\qty{-2.33}{W/m^2}$. (b) $\qty{335.1}{µmol/mol}$. (c) $\qty{0.0238}{W/m^2}$ and $\qty{0.0155}{W/m^2}$ for each $\mathrm{µmol/mol}$, a ratio of 1.54.
+(a) $\qty{-2.33}{W/m^2}$. (b) $\qty{335.1}{µmol/mol}$. (c) $\qty{0.0238}{W/m^2}$ and $\qty{0.0155}{W/m^2}$ for each µmol/mol, a ratio of 1.54.
 :::
 
 ::: solution exr:ghg-doublings
-(a) $\Delta F = \qty{5.35}{W/m^2} \times \ln(180/278) = \qty{5.35}{W/m^2} \times (-0.4347) = \qty{-2.33}{W/m^2}$. Less gas than in 1750 gives a negative forcing. (b) Solve $\ln(C/C_0) = 1.00/5.35 = 0.1869$. Then $C = \qty{278}{µmol/mol} \times e^{0.1869} = \qty{278}{µmol/mol} \times 1.2055 = \qty{335.1}{µmol/mol}$. (c) The first rise is $\qty{98}{µmol/mol}$ and gives $\qty{2.33}{W/m^2}$, so $\qty{0.0238}{W/m^2}$ for each $\mathrm{µmol/mol}$. The second is $\qty{146.61}{µmol/mol}$ and gives the $\qty{2.27}{W/m^2}$ of @ex:ghg-forcing-2024, so $\qty{0.0155}{W/m^2}$ for each. The ratio is $0.0238/0.0155 = 1.54$. The slope of @eq:ghg-forcing-log is $\qty{5.35}{W/m^2}/C$, so each molecule counts less when there are more.
+(a) $\Delta F = \qty{5.35}{W/m^2} \times \ln(180/278) = \qty{5.35}{W/m^2} \times (-0.4347) = \qty{-2.33}{W/m^2}$. Less gas than in 1750 gives a negative forcing. (b) Solve $\ln(C/C_0) = 1.00/5.35 = 0.1869$. Then $C = \qty{278}{µmol/mol} \times e^{0.1869} = \qty{278}{µmol/mol} \times 1.2055 = \qty{335.1}{µmol/mol}$. (c) The first rise is $\qty{98}{µmol/mol}$ and gives $\qty{2.33}{W/m^2}$, so $\qty{0.0238}{W/m^2}$ for each µmol/mol. The second is $\qty{146.61}{µmol/mol}$ and gives the $\qty{2.27}{W/m^2}$ of @ex:ghg-forcing-2024, so $\qty{0.0155}{W/m^2}$ for each. The ratio is $0.0238/0.0155 = 1.54$. The slope of @eq:ghg-forcing-log is $\qty{5.35}{W/m^2}/C$, so each molecule counts less when there are more.
 :::
 
 ::: answer exr:ghg-keeling-future
@@ -148,8 +148,8 @@ so the trend reaches $\qty{556}{µmol/mol}$ in 2067. (b) $\mathrm{d}C/\mathrm{d}
 (b) By $\sqrt 2 = 1.414$. (c) $\qty{3.42}{W/m^2}$ and $\qty{4.83}{W/m^2}$. (d) The exponential band gives $\qty{3.81}{W/m^2}$ for each doubling.
 :::
 
-::: solution exr:ghg-square-root
-(a) $\kappa\Sigma > 1$ means $\kappa_0\Sigma\gamma^2 > (\tilde\nu - \tilde\nu_0)^2$, or $|\tilde\nu - \tilde\nu_0| < \gamma\sqrt{\kappa_0\Sigma}$. The black part runs from $\tilde\nu_0 - \gamma\sqrt{\kappa_0\Sigma}$ to $\tilde\nu_0 + \gamma\sqrt{\kappa_0\Sigma}$, so $w = 2\gamma\sqrt{\kappa_0\Sigma}$. The edges lie far from the centre since $\kappa_0\Sigma \gg 1$, where the formula for the wings holds. (b) $\Sigma \to 2\Sigma$ multiplies $w$ by $\sqrt 2 = 1.414$. (c) The first doubling widens the band from $\qty{30}{cm^-1}$ to $\qty{42.43}{cm^-1}$, by $\qty{12.43}{cm^-1}$. It gives $\qty{12.43}{cm^-1} \times \qty{0.275}{W/(m^2.cm^-1)} = \qty{3.42}{W/m^2}$. The second widens it to $\qty{60}{cm^-1}$, by $\qty{17.57}{cm^-1}$, which gives $\qty{4.83}{W/m^2}$. (d) The band of @der:ghg-wings widens by $2\ell\ln 2 = \qty{13.86}{cm^-1}$ at each doubling, $\qty{3.81}{W/m^2}$ each time. With inverse-square wings each doubling counts $\sqrt 2$ times more than the one before, and the forcing grows as $\sqrt\Sigma$.
+::: hint exr:ghg-square-root
+For (a), the edges of the black part lie where $\kappa\Sigma = 1$. For (c), a doubling makes the black part $\sqrt 2$ times as wide; multiply the new black width by $\qty{0.275}{W/m^2}$ for each $\mathrm{cm^{-1}}$. For (d), the band of @der:ghg-wings widens by $2\ell\ln 2$ at each doubling.
 :::
 
 ::: answer exr:ghg-methane
@@ -157,7 +157,7 @@ so the trend reaches $\qty{556}{µmol/mol}$ in 2067. (b) $\mathrm{d}C/\mathrm{d}
 :::
 
 ::: solution exr:ghg-methane
-(a) $\Delta F = \qty{0.036}{W/m^2} \times (\sqrt{3490} - \sqrt{1745}) = \qty{0.036}{W/m^2} \times (59.076 - 41.773) = \qty{0.623}{W/m^2}$. This is $0.623/3.71 = 0.17$ of a doubling of carbon dioxide. (b) For methane, $\mathrm{d}\Delta F/\mathrm{d}M = \qty{0.036}{W/m^2}/(2\sqrt M) = \qty{0.036}{W/m^2}/(2 \times 41.773) = \qty{4.309e-4}{W/m^2}$ for each $\mathrm{nmol/mol}$. For carbon dioxide, $\mathrm{d}\Delta F/\mathrm{d}C = \qty{5.35}{W/m^2}/C = \qty{5.35}{W/m^2}/365 = \qty{0.01466}{W/m^2}$ for each $\mathrm{µmol/mol}$. That is $\qty{1.466e-5}{W/m^2}$ for each $\mathrm{nmol/mol}$. The ratio is $4.309/0.1466 = 29.4$, about 29. (c) There is far less methane. From 1750 to 1998 carbon dioxide rose by $\qty{87}{µmol/mol}$, or $87\,000$ $\mathrm{nmol/mol}$. Methane rose by $\qty{1045}{nmol/mol}$, 83 times less.
+(a) $\Delta F = \qty{0.036}{W/m^2} \times (\sqrt{3490} - \sqrt{1745}) = \qty{0.036}{W/m^2} \times (59.076 - 41.773) = \qty{0.623}{W/m^2}$. This is $0.623/3.71 = 0.17$ of a doubling of carbon dioxide. (b) For methane, $\mathrm{d}\Delta F/\mathrm{d}M = \qty{0.036}{W/m^2}/(2\sqrt M) = \qty{0.036}{W/m^2}/(2 \times 41.773) = \qty{4.309e-4}{W/m^2}$ for each $\mathrm{nmol/mol}$. For carbon dioxide, $\mathrm{d}\Delta F/\mathrm{d}C = \qty{5.35}{W/m^2}/C = \qty{5.35}{W/m^2}/365 = \qty{0.01466}{W/m^2}$ for each µmol/mol. That is $\qty{1.466e-5}{W/m^2}$ for each $\mathrm{nmol/mol}$. The ratio is $4.309/0.1466 = 29.4$, about 29. (c) There is far less methane. From 1750 to 1998 carbon dioxide rose by $\qty{87}{µmol/mol}$, or $87\,000$ $\mathrm{nmol/mol}$. Methane rose by $\qty{1045}{nmol/mol}$, one 83rd of that.
 :::
 
 ::: answer exr:ghg-clouds
@@ -165,23 +165,23 @@ so the trend reaches $\qty{556}{µmol/mol}$ in 2067. (b) $\mathrm{d}C/\mathrm{d}
 :::
 
 ::: solution exr:ghg-clouds
-(a) The ends of the range lie $\qty{0.52}{W/(m^2 K)}$ on each side of 0.42. A cloud feedback of $-0.10$ gives $\lambda_\mathrm{c} = 1.16 + 0.52 = \qty{1.68}{W/(m^2 K)}$ and an ECS of $3.93/1.68 = \qty{2.34}{K}$. A cloud feedback of 0.94 gives $\lambda_\mathrm{c} = 1.16 - 0.52 = \qty{0.64}{W/(m^2 K)}$ and $3.93/0.64 = \qty{6.14}{K}$. (b) The ECS lies $3.39 - 2.34 = \qty{1.05}{K}$ below the middle and $6.14 - 3.39 = \qty{2.75}{K}$ above it. The ECS grows as $1/\lambda_\mathrm{c}$, which rises steeply as $\lambda_\mathrm{c}$ gets small. So an even range of feedbacks gives a range of warming with a long tail on the warm side. (c) An ECS of $\qty{5}{K}$ needs $\lambda_\mathrm{c} = 3.93/5 = \qty{0.786}{W/(m^2 K)}$, which is $1.16 - 0.786 = 0.374$ less than the sum. The cloud feedback must be $0.42 + 0.374 = \qty{0.79}{W/(m^2 K)}$, inside its very likely range.
+(a) The ends of the range lie $\qty{0.52}{W/(m^2 K)}$ on each side of 0.42. A cloud feedback of $-0.10$ gives $\lambda_\mathrm{c} = 1.16 + 0.52 = \qty{1.68}{W/(m^2 K)}$ and an ECS of $3.93/1.68 = \qty{2.34}{K}$. A cloud feedback of 0.94 gives $\lambda_\mathrm{c} = 1.16 - 0.52 = \qty{0.64}{W/(m^2 K)}$ and $3.93/0.64 = \qty{6.14}{K}$. (b) The ECS lies $3.39 - 2.34 = \qty{1.05}{K}$ below the middle and $6.14 - 3.39 = \qty{2.75}{K}$ above it. The ECS grows as $1/\lambda_\mathrm{c}$, which rises steeply as $\lambda_\mathrm{c}$ gets small. So an even range of feedbacks gives a range of warming with a long tail on the warm side. (c) An ECS of $\qty{5}{K}$ needs $\lambda_\mathrm{c} = 3.93/5 = \qty{0.786}{W/(m^2 K)}$, which is $1.16 - 0.786 = 0.374$ less than the sum. The cloud feedback must be $0.42 + 0.374 = \qty{0.79}{W/(m^2 K)}$, inside its 90 percent range.
 :::
 
 ::: answer exr:ghg-ramp
 (c) $\qty{0.277}{K}$ a decade, and a lag of $\qty{0.221}{K}$. (d) $\qty{0.161}{K}$ a decade.
 :::
 
-::: solution exr:ghg-ramp
-(a) The slope of the trial solution is $\mathrm{d}\Delta T/\mathrm{d}t = (r/\lambda_\mathrm{c})(1 - e^{-t/\tau})$. With $c_\mathrm{a} = \lambda_\mathrm{c}\tau$, the left side of @eq:ghg-response is $r\tau(1 - e^{-t/\tau})$. The right side is $rt - r[t - \tau(1 - e^{-t/\tau})] = r\tau(1 - e^{-t/\tau})$, the same. At $t = 0$ the bracket is zero, so $\Delta T = 0$. (b) For $t \gg \tau$, $e^{-t/\tau}$ is near zero, and $\Delta T = (r/\lambda_\mathrm{c})(t - \tau)$. The equilibrium warming of the forcing $rt$ is $rt/\lambda_\mathrm{c}$, so $\Delta T$ lags it by $r\tau/\lambda_\mathrm{c}$. The planet stays at the equilibrium of the forcing of $\tau$ earlier. (c) The rate is $r/\lambda_\mathrm{c} = \qty{0.0321}{W/m^2}/\qty{1.16}{W/(m^2 K)} = \qty{0.0277}{K}$ a year, or $\qty{0.277}{K}$ a decade. The lag is $0.0321 \times 8.0/1.16 = \qty{0.221}{K}$. (d) In @eq:ghg-deep-ocean, $\lambda_\mathrm{c} + \kappa_\mathrm{o}$ takes the place of $\lambda_\mathrm{c}$. The rate is $0.0321/2.00 = \qty{0.0161}{K}$ a year, or $\qty{0.161}{K}$ a decade. Only the forcing of carbon dioxide is in $r$; the other forcings change the rate too.
+::: hint exr:ghg-ramp
+For (a), put the trial $\Delta T$ and its slope into both sides of @eq:ghg-response, with $c_\mathrm{a} = \lambda_\mathrm{c}\tau$, and check $t = 0$. For (b), let $e^{-t/\tau}$ go to zero. For (d), $\lambda_\mathrm{c} + \kappa_\mathrm{o}$ takes the place of $\lambda_\mathrm{c}$ in the rate.
 :::
 
 ::: answer exr:ghg-imbalance
-(a) $\lambda_\mathrm{c} = \qty{1.34}{W/(m^2 K)}$, ECS $\qty{2.93}{K}$. (b) $\lambda_\mathrm{c} = \qty{1.07}{W/(m^2 K)}$, ECS $\qty{3.67}{K}$.
+(a) $\lambda_\mathrm{c} = \qty{1.33}{W/(m^2 K)}$, ECS $\qty{2.95}{K}$. (b) $\lambda_\mathrm{c} = \qty{1.06}{W/(m^2 K)}$, ECS $\qty{3.71}{K}$.
 :::
 
 ::: solution exr:ghg-imbalance
-(a) $\lambda_\mathrm{c} = (\Delta F - N)/\Delta T = (2.43 - 1.05)/1.03 = \qty{1.34}{W/(m^2 K)}$. The ECS is $3.93/1.34 = \qty{2.93}{K}$. (b) $\lambda_\mathrm{c} = (2.43 - 1.33)/1.03 = \qty{1.07}{W/(m^2 K)}$, and the ECS is $3.93/1.07 = \qty{3.67}{K}$. (c) The imbalance is a mean over other years than the forcing and the warming. The answer changes a lot with the years chosen, as (a) and (b) show. The forcing of the aerosols is uncertain, and an error in $\Delta F$ goes straight into $\lambda_\mathrm{c}$. The feedbacks of the warming so far need not be those of the planet near its new equilibrium. Short records also hold natural swings of the ocean that are not a reply to the forcing.
+(a) $\lambda_\mathrm{c} = (\Delta F - N)/\Delta T = (2.42 - 1.05)/1.03 = \qty{1.33}{W/(m^2 K)}$. The ECS is $3.93/1.33 = \qty{2.95}{K}$. (b) $\lambda_\mathrm{c} = (2.42 - 1.33)/1.03 = \qty{1.06}{W/(m^2 K)}$, and the ECS is $3.93/1.06 = \qty{3.71}{K}$. (c) The imbalance is a mean over other years than the forcing and the warming. The answer changes a lot with the years chosen, as (a) and (b) show. The forcing of the aerosols is uncertain, and an error in $\Delta F$ goes straight into $\lambda_\mathrm{c}$. The feedbacks of the warming so far need not be those of the planet near its new equilibrium. Short records also hold natural swings of the ocean that are not a reply to the forcing.
 :::
 
 ::: answer exr:ghg-setting
@@ -196,8 +196,6 @@ so the trend reaches $\qty{556}{µmol/mol}$ in 2067. (b) $\mathrm{d}C/\mathrm{d}
 (c) 0.334, against 0.335 in the table. (d) $n = 1.58$.
 :::
 
-::: solution exr:ghg-hemisphere
-(a) With $t_\text{z} = 1$, $t_\text{F} = 2\int_0^1 \mu\,\mathrm{d}\mu = 2 \times \tfrac12 = 1$. A sky that lets all through straight up lets all through in every direction. (b) As $\mu \to 0$, $1/\mu$ grows without limit, so $t_\text{z}^{1/\mu} \to 0$. A line of sight along the ground passes through so much air that it is black. The weight $\mu$ also goes to zero there. (c) The values $f = 2\mu\,(0.5)^{1/\mu}$ at $\mu = 0$, 0.25, 0.5, 0.75 and 1 are 0, 0.03125, 0.25, 0.59528 and 1. Then
-$$ t_\text{F} \approx \frac{0.25}{3}\left[0 + 4 \times 0.03125 + 2 \times 0.25 + 4 \times 0.59528 + 1\right] = \frac{0.25}{3} \times 4.00612 = 0.334 . $$
-@tbl:ghg-lab-flux gives 0.335, which differs by 0.001. (d) $n = \ln 0.335/\ln 0.5 = 1.58$. The whole sky lets through as much as one slant line through 1.58 times the air straight up. That line lies at $\arccos(1/1.58) = \qty{51}{°}$ from straight up.
+::: hint exr:ghg-hemisphere
+For (a), use $\int_0^1 \mu\,\mathrm{d}\mu = 1/2$. For (b), look at both factors of the integrand as $\mu \to 0$. For (c), the integrand is $f = 2\mu\,(0.5)^{1/\mu}$, with $f = 0$ at $\mu = 0$. For (d), take the logarithm of both sides.
 :::

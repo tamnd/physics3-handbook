@@ -76,7 +76,7 @@ Take $T_\mathrm{e} = \qty{255.4}{K}$ and the emission height $z_\mathrm{e} = \qt
 :::
 
 ::: exercise exr:ghg-doublings (Low air and high air) {level=1 kind=computation}
-Use @eq:ghg-forcing-log with $C_0 = \qty{278}{µmol/mol}$. (a) Find the forcing for $C = \qty{180}{µmol/mol}$, a model value. (b) What amount of carbon dioxide gives a forcing of $\qty{1.00}{W/m^2}$? (c) The rise from 180 to $\qty{278}{µmol/mol}$ and the rise from 278 to $\qty{424.61}{µmol/mol}$ give nearly the same forcing. Find the forcing for each $\mathrm{µmol/mol}$ of each rise, and their ratio.
+Use @eq:ghg-forcing-log with $C_0 = \qty{278}{µmol/mol}$. (a) Find the forcing for $C = \qty{180}{µmol/mol}$, a model value. (b) What amount of carbon dioxide gives a forcing of $\qty{1.00}{W/m^2}$? (c) The rise from 180 to $\qty{278}{µmol/mol}$ and the rise from 278 to $\qty{424.61}{µmol/mol}$ give nearly the same forcing. Find the forcing for each µmol/mol of each rise, and their ratio.
 :::
 
 ::: exercise exr:ghg-keeling-future (When the trend reaches a doubling) {level=2 kind=data}
@@ -94,15 +94,15 @@ Use the root term of @eq:ghg-methane and leave out the overlap. (a) Find the for
 ## Warming
 
 ::: exercise exr:ghg-clouds (The range of the clouds) {level=2 kind=computation}
-The report of 2021 gives the cloud feedback as $\qty{0.42}{W/(m^2 K)}$, very likely between $-0.10$ and 0.94 (@sec:ghg-warming). Keep the other feedbacks of @eq:ghg-feedback-sum and the ERF of $\qty{3.93}{W/m^2}$. (a) Find $\lambda_\mathrm{c}$ and the ECS at each end of the range of the clouds. (b) The range of $\lambda_\mathrm{c}$ is the same on each side of 1.16. Is the range of the ECS the same on each side of $\qty{3.39}{K}$? Explain. (c) What cloud feedback would give an ECS of $\qty{5}{K}$?
+The report of 2021 gives the cloud feedback as $\qty{0.42}{W/(m^2 K)}$, with a 90 percent range of $-0.10$ to 0.94 (@sec:ghg-warming). Keep the other feedbacks of @eq:ghg-feedback-sum and the ERF of $\qty{3.93}{W/m^2}$. (a) Find $\lambda_\mathrm{c}$ and the ECS at each end of the range of the clouds. (b) The range of $\lambda_\mathrm{c}$ is the same on each side of 1.16. Is the range of the ECS the same on each side of $\qty{3.39}{K}$? Explain. (c) What cloud feedback would give an ECS of $\qty{5}{K}$?
 :::
 
 ::: exercise exr:ghg-ramp (A forcing that grows steadily) {level=3 kind=derivation}
-Let the forcing grow in a straight line, $\Delta F = rt$, from $\Delta T = 0$ at $t = 0$. (a) Show that $\Delta T = (r/\lambda_\mathrm{c})\left[t - \tau\left(1 - e^{-t/\tau}\right)\right]$ solves @eq:ghg-response, with $\tau = c_\mathrm{a}/\lambda_\mathrm{c}$. (b) For $t \gg \tau$, show that $\Delta T$ falls behind the equilibrium warming of the forcing of the moment by $r\tau/\lambda_\mathrm{c}$. (c) Take the rate of 2025 for carbon dioxide alone, $r = \qty{0.0321}{W/m^2}$ a year (@sec:ghg-forcing), with $\lambda_\mathrm{c} = \qty{1.16}{W/(m^2 K)}$ and $\tau = \qty{8.0}{yr}$. Find the rate of warming per decade at long times and the lag of (b). (d) Find the rate per decade with the deep ocean of @eq:ghg-deep-ocean, $\lambda_\mathrm{c} + \kappa = \qty{2.00}{W/(m^2 K)}$.
+Let the forcing grow in a straight line, $\Delta F = rt$, from $\Delta T = 0$ at $t = 0$. (a) Show that $\Delta T = (r/\lambda_\mathrm{c})\left[t - \tau\left(1 - e^{-t/\tau}\right)\right]$ solves @eq:ghg-response, with $\tau = c_\mathrm{a}/\lambda_\mathrm{c}$. (b) For $t \gg \tau$, show that $\Delta T$ falls behind the equilibrium warming of the forcing of the moment by $r\tau/\lambda_\mathrm{c}$. (c) Take the rate of 2025 for carbon dioxide only, $r = \qty{0.0321}{W/m^2}$ a year (@sec:ghg-forcing), with $\lambda_\mathrm{c} = \qty{1.16}{W/(m^2 K)}$ and $\tau = \qty{8.0}{yr}$. Find the rate of warming per decade at long times and the lag of (b). (d) Find the rate per decade with the deep ocean of @eq:ghg-deep-ocean, $\lambda_\mathrm{c} + \kappa_\mathrm{o} = \qty{2.00}{W/(m^2 K)}$.
 :::
 
 ::: exercise exr:ghg-imbalance (The feedback from the imbalance) {level=2 kind=data}
-At any time, the heat that still flows in is $N = \Delta F - \lambda_\mathrm{c}\Delta T$. Over 2010 to 2019 the forcing was $\qty{2.43}{W/m^2}$ and the warming $\qty{1.03}{K}$, both counted from 1880 to 1900 (@sec:ghg-warming). (a) Take $N = \qty{1.05}{W/m^2}$, the mean of CERES over 2001 to 2022. Find $\lambda_\mathrm{c}$ and the ECS for the ERF of $\qty{3.93}{W/m^2}$. (b) Do the same with $N = \qty{1.33}{W/m^2}$, the mean over 2012 to 2022. (c) Give two reasons why these values may differ from the $\qty{1.16}{W/(m^2 K)}$ of @eq:ghg-feedback-sum.
+At any time, the heat that still flows in is $N = \Delta F - \lambda_\mathrm{c}\Delta T$. Over 2010 to 2019 the forcing was $\qty{2.42}{W/m^2}$ and the warming $\qty{1.03}{K}$, both counted from 1880 to 1900 (@sec:ghg-warming). (a) Take $N = \qty{1.05}{W/m^2}$, the mean of CERES over 2001 to 2022. Find $\lambda_\mathrm{c}$ and the ECS for the ERF of $\qty{3.93}{W/m^2}$. (b) Do the same with $N = \qty{1.33}{W/m^2}$, the mean over 2012 to 2022. (c) Give two reasons why these values may differ from the $\qty{1.16}{W/(m^2 K)}$ of @eq:ghg-feedback-sum.
 :::
 
 ## The sky lab

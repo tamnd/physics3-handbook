@@ -5,7 +5,7 @@ title: Misconceptions about the greenhouse effect
 The greenhouse effect is often explained in a sentence, and the short versions breed wrong ideas. Each box below names one, says why it fails and points to the section that settles it.
 
 ::: misconception mis:ghg-glass (The air warms the Earth as the glass warms a greenhouse)
-"The air is a pane of glass over the Earth." A glass greenhouse stays warm mainly because its roof and walls shut in the warm air. The air inside cannot rise and mix with the cooler air outside. The air of the Earth does the opposite. It carries heat up from the ground as rising warm air and vapour, $\qty{111.5}{W/m^2}$ on average (@sec:ghg-layer-model). The greenhouse effect of the air works through infrared alone. Some of its gases let sunlight through and take in the infrared of the ground. The infrared then leaves to space from high, cold air (@sec:ghg-forcing). The name is old, and the mechanism is different.
+"The air is a pane of glass over the Earth." A glass greenhouse stays warm mainly because its roof and walls shut in the warm air. The air inside cannot rise and mix with the cooler air outside. The air of the Earth does the opposite. It carries heat up from the ground as rising warm air and vapour, $\qty{111.5}{W/m^2}$ on average (@sec:ghg-layer-model). The greenhouse effect of the air works only through infrared. Some of its gases let sunlight through and take in the infrared of the ground. The infrared then leaves to space from high, cold air (@sec:ghg-forcing). The name is old, and the mechanism is different.
 :::
 
 ::: misconception mis:ghg-blanket (Carbon dioxide traps heat like a blanket)

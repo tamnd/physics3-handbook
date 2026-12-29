@@ -1,7 +1,7 @@
 ---
 title: Mô hình lớp
 source: content/B2-energy-and-environmental-physics/03-the-greenhouse-effect/02-ghg-layer-model.md
-source_hash: "34957465"
+source_hash: "edb447a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Hai lớp đen cho Trái Đất một bề mặt ở $3^{1/4} \times \qty{255.4}
 Mô hình lớp cho đúng độ lớn của hiệu ứng chỉ với vài con số, nhưng nó bỏ qua nhiều điều của khí quyển thật.
 
 - **Đối lưu.** Không khí ấm bốc lên, nước bay hơi rồi ngưng tụ trong mây. Ở bề mặt thật, ánh nắng và hồng ngoại đi xuống mang tới $\qty{163.9}{W/m^2} + \qty{346.4}{W/m^2} = \qty{510.3}{W/m^2}$, còn hồng ngoại đi lên mang đi $\qty{398.8}{W/m^2}$. Ngoài mức mất cân bằng nhỏ của Chương 2, $\qty{111.5}{W/m^2}$ còn lại rời mặt đất dưới dạng không khí ấm và hơi nước bốc lên.
-- **Nhiệt độ giảm đều.** Không khí thật lạnh dần theo độ cao. Khí quyển chuẩn lạnh đi $\qty{6.5}{K}$ cho mỗi kilômét, tới độ cao $\qty{11}{km}$ [@ussa1976]. Nó không phải một chồng lớp mỏng, mỗi lớp có một nhiệt độ. Phần còn lại của chương dùng sự giảm nhiệt độ này.
+- **Nhiệt độ giảm đều.** Không khí thật lạnh dần theo độ cao. Khí quyển chuẩn lạnh đi $\qty{6.5}{K}$ cho mỗi kilômét, tới độ cao $\qty{11}{km}$ [@ussa1976]. Nó không phải một chồng lớp mỏng, mỗi lớp có một nhiệt độ. @sec:ghg-forcing dùng sự giảm nhiệt độ này.
 - **Ánh nắng trong khí quyển.** Khí quyển hấp thụ $\qty{77.6}{W/m^2}$ ánh nắng (@sec:ghg-two-spectra). Mô hình gửi toàn bộ lượng đó xuống mặt đất (@exr:ghg-sun-layer).
 - **Một giá trị ε duy nhất.** Khí quyển thật không xám, vì nó gần như đen ở một số bước sóng và gần như trong suốt ở những bước sóng khác (@sec:ghg-absorbing-gases).
 
