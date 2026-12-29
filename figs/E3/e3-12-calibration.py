@@ -73,7 +73,7 @@ ALT = ("Two graphs for a phone camera turned by 50 degrees to the first order of
        "with a focal length 3 percent short, stays within 0.14 nanometres of zero.")
 
 
-@figure("e3-12-calibration", size=(W(1.0), 2.3), panels=2, share=False, alt=ALT)
+@figure("e3-12-calibration", size=(W(0.96), 2.3), panels=2, share=False, alt=ALT)
 def calibration(a, b):
     # (a) the link from pixel to wavelength
     f = ph.Frame(a, XR, YR, box=BOX)

@@ -63,7 +63,7 @@ ALT = ("A simulated graph of the brightness of the pixels, from 0 to 255, along 
        "yellow marks on a glow of blue, green and orange red.")
 
 
-@figure("e3-12-lab-mercury", size=(W(1.0), 2.75), alt=ALT)
+@figure("e3-12-lab-mercury", size=(W(0.98), 2.75), alt=ALT)
 def lab_mercury(c):
     f = ph.Frame(c, (X0, X1), (0.0, YMAX), box=BOX)
     f.axes("", "", xticks=[1000, 1500, 2000, 2500, 3000], yticks=[0, 100, 200], grid=False, over=(0.15, 0.1))

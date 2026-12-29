@@ -46,7 +46,7 @@ ALT = ("A simulated graph of the brightness of the pixels, from 0 to 255, along 
        "band of all colours.")
 
 
-@figure("e3-12-exr-lamp", size=(W(0.9), 2.35), alt=ALT)
+@figure("e3-12-exr-lamp", size=(W(0.88), 2.35), alt=ALT)
 def exr_lamp(c):
     f = ph.Frame(c, (X0, X1), (0.0, YMAX), box=BOX)
     f.axes("", "", xticks=[1000, 1500, 2000, 2500, 3000], yticks=[0, 100, 200], grid=False, over=(0.15, 0.1))
