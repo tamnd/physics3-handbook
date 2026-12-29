@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/10-vwk-misconceptions.md
-source_hash: "15b75361"
+source_hash: "6f87a7be"
 translator: agent
 reviewed_by: ""
 ---
