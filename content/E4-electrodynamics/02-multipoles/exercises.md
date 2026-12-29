@@ -27,7 +27,7 @@ A flat disc of radius $R$ carries a dipole layer of uniform $\mathcal{D}$, with 
 :::
 
 ::: figure fig:mpl-exr-layer {fig=e4-02-exr-layer width=0.8}
-A disc of radius $R$ with a dipole layer, its positive side up, seen edge on. A point on the axis at the height $z$ sees the disc in the cone of half angle $\alpha$, with $\cos\alpha = z/\sqrt{z^2 + R^2}$ (accent). Right: the potential on the axis against $z$, with its jump at $z = 0$.
+A disc of radius $R$ with a dipole layer, its positive side up, seen edge on. (a) A point on the axis at the height $z$ sees the disc in the cone of half angle $\alpha$, with $\cos\alpha = z/\sqrt{z^2 + R^2}$ (accent). (b) The potential on the axis against $z$, with its jump at $z = 0$.
 :::
 
 ## The quadrupole

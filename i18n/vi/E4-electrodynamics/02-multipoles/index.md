@@ -41,7 +41,7 @@ Chương này dựa trên E1 và F4. Hãy thử trả lời các câu hỏi. N�
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho câu hỏi này về @fig:mpl-predict. Hai nam châm của cặp có tâm cách nhau \qty{1}{cm}, và điện thoại chỉ \qty{1.5}{\micro T} ở \qty{15}{cm}. Bạn gỡ băng dính, chèn một dải bìa rộng \qty{1}{cm} vào giữa hai mép nam châm để hai tâm cách nhau \qty{2}{cm}, rồi dán cố định lại. Điện thoại vẫn đặt cách điểm giữa \qty{15}{cm}. Số đọc giảm một nửa, giữ nguyên, tăng gấp đôi, hay tăng gấp bốn? @sec:mpl-quadrupole trả lời câu hỏi này.
+Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho câu hỏi này về @fig:mpl-predict. Hai nam châm của cặp có tâm cách nhau \qty{1}{cm}, và điện thoại chỉ \qty{1.45}{\micro T} ở \qty{15}{cm}. Bạn gỡ băng dính, chèn một dải bìa rộng \qty{1}{cm} vào giữa hai mép nam châm để hai tâm cách nhau \qty{2}{cm}, rồi dán cố định lại. Điện thoại vẫn đặt cách điểm giữa \qty{15}{cm}. Số đọc giảm một nửa, giữ nguyên, tăng gấp đôi, hay tăng gấp bốn? @sec:mpl-quadrupole trả lời câu hỏi này.
 
 ::: figure fig:mpl-predict {fig=e4-02-predict width=0.8}
 Cặp nam châm nhìn từ trên xuống, một cái cực bắc hướng lên và một cái cực nam hướng lên, với điện thoại nằm trên đường thẳng qua hai tâm, cách điểm giữa \qty{15}{cm}. (a) Hai tâm cách nhau \qty{1}{cm}. (b) Hai tâm cách nhau \qty{2}{cm}.

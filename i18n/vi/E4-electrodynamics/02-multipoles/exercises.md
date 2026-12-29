@@ -31,7 +31,7 @@ Một đĩa phẳng bán kính $R$ mang một lớp lưỡng cực $\mathcal{D}$
 :::
 
 ::: figure fig:mpl-exr-layer {fig=e4-02-exr-layer width=0.8}
-Một đĩa bán kính $R$ mang lớp lưỡng cực, mặt dương hướng lên, nhìn từ cạnh. Một điểm trên trục ở độ cao $z$ nhìn thấy đĩa trong hình nón có nửa góc ở đỉnh $\alpha$, với $\cos\alpha = z/\sqrt{z^2 + R^2}$ (màu nhấn). Bên phải: thế trên trục theo $z$, với bước nhảy tại $z = 0$.
+Một đĩa bán kính $R$ mang lớp lưỡng cực, mặt dương hướng lên, nhìn từ cạnh. (a) Một điểm trên trục ở độ cao $z$ nhìn thấy đĩa trong hình nón có nửa góc ở đỉnh $\alpha$, với $\cos\alpha = z/\sqrt{z^2 + R^2}$ (màu nhấn). (b) Thế trên trục theo $z$, với bước nhảy tại $z = 0$.
 :::
 
 ## Tứ cực

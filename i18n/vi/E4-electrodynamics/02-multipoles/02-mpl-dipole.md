@@ -19,7 +19,7 @@ $$ E_r = \frac{2p\cos\theta}{4\pi\varepsilon_0r^3} , \qquad E_\theta = \frac{p\s
 Một đường sức thoả mãn $\mathrm{d}r/(r\,\mathrm{d}\theta) = E_r/E_\theta = 2\cot\theta$, từ đó $r = C\sin^2\theta$. Mỗi đường sức rời lưỡng cực dọc theo trục của nó rồi quay về từ phía bên kia, và đường sức đi qua điểm cách lưỡng cực $C$ trên mặt phẳng xích đạo không đi xa hơn điểm ấy (@fig:mpl-dipole).
 
 ::: figure fig:mpl-dipole {fig=e4-02-dipole width=1}
-Các đường sức trong một mặt phẳng chứa trục của lưỡng cực. (a) Một lưỡng cực điểm, $\mathbf{p}$ hướng lên: các đường $r = C\sin^2\theta$ (màu mực) với sáu giá trị của $C$, và các đường đẳng thế (màu xám). (b) Một điện tích $+q$ và một điện tích $-q$ cách nhau $d$, vẽ cùng tỉ lệ, với $C$ từ $1{,}5d$ trở lên. Ở xa hơn vài lần $d$, các đường sức giống như ở (a), còn giữa hai điện tích chúng chạy từ $+q$ tới $-q$, ngược chiều $\mathbf{p}$.
+Các đường sức trong một mặt phẳng chứa trục của lưỡng cực. (a) Một lưỡng cực điểm, $\mathbf{p}$ hướng lên: các đường $r = C\sin^2\theta$ (màu mực) với sáu giá trị của $C$, và các đường đẳng thế (màu xám). (b) Một điện tích $+q$ và một điện tích $-q$ cách nhau $d$, vẽ cùng tỉ lệ với cùng sáu giá trị của $C$, thêm một đường với $C = 0{,}75d$, và đoạn trục giữa hai điện tích. Ở xa hơn vài lần $d$, các đường sức giống như ở (a), còn giữa hai điện tích chúng chạy từ $+q$ tới $-q$, ngược chiều $\mathbf{p}$.
 :::
 
 Giữa hai điện tích của một lưỡng cực thật, trường hướng từ $+q$ tới $-q$, ngược chiều $\mathbf{p}$, và ở đó trường rất mạnh. Lưỡng cực điểm giấu vùng này vào trong một điểm.

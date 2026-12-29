@@ -37,7 +37,7 @@ This chapter builds on E1 and F4. Try the questions. If an answer is wrong, read
 
 ## Predict
 
-Before you read on, write down your answer to this question about @fig:mpl-predict. The two discs of the pair sit with their centres \qty{1}{cm} apart, and the phone reads \qty{1.5}{\micro T} at \qty{15}{cm}. You take off the tape, set a strip of card \qty{1}{cm} wide between the edges of the discs, so that their centres are \qty{2}{cm} apart, and tape them down again. You keep the phone \qty{15}{cm} from the middle. Does the reading halve, stay the same, double, or grow four times? @sec:mpl-quadrupole answers it.
+Before you read on, write down your answer to this question about @fig:mpl-predict. The two discs of the pair sit with their centres \qty{1}{cm} apart, and the phone reads \qty{1.45}{\micro T} at \qty{15}{cm}. You take off the tape, set a strip of card \qty{1}{cm} wide between the edges of the discs, so that their centres are \qty{2}{cm} apart, and tape them down again. You keep the phone \qty{15}{cm} from the middle. Does the reading halve, stay the same, double, or grow four times? @sec:mpl-quadrupole answers it.
 
 ::: figure fig:mpl-predict {fig=e4-02-predict width=0.8}
 The pair of discs seen from above, one north up and one south up, with the phone on the line through their centres, \qty{15}{cm} from the middle. (a) The centres \qty{1}{cm} apart. (b) The centres \qty{2}{cm} apart.
