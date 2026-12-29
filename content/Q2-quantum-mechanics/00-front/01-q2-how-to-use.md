@@ -4,8 +4,8 @@ title: How to use this book
 
 Send electrons through one slit, and they land everywhere behind it. Open a second slit, and there are places where they stop landing. Put a sheet of polarizing film between two crossed sheets that let no light through, and light comes through all three. Turn a neutron once around, by 360 degrees, and it is not yet back as it was: it needs a second turn. Each of these facts was measured, and you can see the one with the films at home. One theory covers all three, and it needs only a few rules. This book teaches the rules, and how to calculate with them. @fig:q2-chapter-graph shows the thirteen chapters and how they depend on each other.
 
-::: figure fig:q2-chapter-graph {fig=q2-front-chapter-graph width=1 alt="Thirteen boxes, one for each chapter, in rows from top to bottom. The colour of a box and a label at the left tell its part. Arrows go from Chapter 1 to 2, from 2 to 3, 4 and 5, from 4 and 5 to 6, from 6 to 7, from 7 to 8 and 9, from 8 and 9 to 10 and 11, from 3, 10 and 11 to 12, and from 11 to 13."}
-The chapters of this book in four parts. An arrow says that the lower chapter uses the upper one. A chapter also uses all that lies further up along its arrows. Look at Chapter 3: only Chapter 12 needs it, so you may leave it for later.
+::: figure fig:q2-chapter-graph {fig=q2-front-chapter-graph width=1 alt="Thirteen boxes, one for each chapter, in eight rows from top to bottom. The colour of a box tells its part. Arrows go from Chapter 1 to 2, from 2 to 3, 4 and 5, from 4 and 5 to 6, from 6 to 7, from 7 to 8 and 9, from 8 and 9 to 10 and 11, from 3, 10 and 11 to 12, and from 11 to 13."}
+The chapters of this book in four parts. The colour of a box shows its part. An arrow says that the lower chapter uses the upper one. A chapter also uses what lies further up along the arrows. Look at Chapter 3: only Chapter 12 needs it, so you may leave it for later.
 :::
 
 ## Why read it
