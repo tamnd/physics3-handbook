@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-04-rankine-loop.py in Vietnamese.
+'boiler': 'nồi hơi'
+'$q_\mathrm{in}$': '$q_\mathrm{in}$'
+'turbine': 'tuabin'
+'condenser': 'bình ngưng'
+'$q_\mathrm{out}$': '$q_\mathrm{out}$'
+'pump': 'bơm'
+? 'A loop of pipe with four machines. On the left a tall box, the boiler, takes in the heat q in from below. A pipe leaves its top at point 3 and runs right to a turbine, drawn as a widening trapezoid, which gives out the work w t. The turbine sends its steam down at point 4 into a box at the lower right, the condenser, which gives out the heat q out. A pipe runs left from the condenser at point 1 to a round pump, which takes in the work w p, and the pump sends the water up into the boiler at point 2. Small arrows on the pipe show the flow going round.'
+: 'Một vòng ống với bốn thiết bị. Bên trái là một hộp cao, nồi hơi, nhận nhiệt q in từ phía dưới. Một ống rời đỉnh nồi hơi ở điểm 3 và chạy sang phải tới tuabin, vẽ thành một hình thang loe rộng dần, sinh ra công w t. Tuabin đưa hơi xuống ở điểm 4 vào một hộp ở góc dưới bên phải, bình ngưng, nơi nhả ra nhiệt q out. Một ống chạy sang trái từ bình ngưng ở điểm 1 tới chiếc bơm hình tròn, nhận công w p, và bơm đẩy nước lên nồi hơi ở điểm 2. Các mũi tên nhỏ trên ống cho thấy dòng chảy vòng quanh.'
