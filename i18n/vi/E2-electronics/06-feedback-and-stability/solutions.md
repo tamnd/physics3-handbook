@@ -31,7 +31,7 @@ reviewed_by: ""
 
 ::: answer chk:fbk-oscillators
 1. $f_0 = 1/(2\pi \times \qty{4.7}{kΩ} \times \qty{22}{nF}) = \qty{1539}{Hz}$, và $K = 3$ cần $R_\mathrm{f} = 2R_\mathrm{g} = \qty{20}{kΩ}$.
-2. Nó tắt dần. $\sigma = (2{,}9 - 3)/(2 \times \qty{0.10}{ms}) = \qty{-500}{s^{-1}}$, nên cứ mỗi $\qty{2}{ms}$ hàm sin lại giảm $\mathrm{e}$ lần.
+2. Nó tắt dần. $\sigma = (2{,}9 - 3)/(2 \times \qty{0.10}{ms}) = \qty{-500}{s^{-1}}$, nên cứ sau $\qty{2}{ms}$ hàm sin lại chỉ còn $1/\mathrm{e}$.
 3. $f_0 = 1/(2\pi\sqrt{6} \times \qty{10}{kΩ} \times \qty{22}{nF}) = \qty{295}{Hz}$, và $R_\mathrm{f} = 29R = \qty{290}{kΩ}$.
 4. $\tau = \qty{1.5}{m}/(\qty{343}{m/s}) = \qty{4.37}{ms}$, và các cao độ được phép cách nhau $1/\tau = \qty{229}{Hz}$.
 :::
@@ -73,7 +73,7 @@ reviewed_by: ""
 
 (c) Ở lần đi qua, đầu vào thay đổi với tốc độ $2\pi f \times \qty{1.0}{V}$. Trong $\qty{2}{\mu s}$, nó dịch $\qty{12.6}{mV}$ ở $\qty{1}{kHz}$ và $\qty{126}{mV}$ ở $\qty{10}{kHz}$. Trong lúc nhảy, đầu ra nằm yên ở mức giữa, nên đó là các sai số nhỏ nhất ở mỗi lần đi qua.
 
-Bộ khuếch đại thuật toán dịch đầu ra với tốc độ bằng $2\pi f_\mathrm{GBW}$ nhân sai lệch, nên một sai lệch nhỏ cho một cú nhảy chậm. Ở $\qty{1}{kHz}$, sai lệch không bao giờ lớn tới mức chạm tốc độ biến thiên, và cú nhảy mất $\qty{7.6}{\mu s}$. Trong thời gian đó đầu vào dịch $2\pi \times \qty{1}{kHz} \times \qty{7.6}{\mu s} \times \qty{1.0}{V} = \qty{48}{mV}$, và mô hình cho $\qty{0.05}{V}$. Ở $\qty{10}{kHz}$, sai lệch lớn lên nhanh gấp mười. Bộ khuếch đại thuật toán sớm chạm tốc độ biến thiên của nó, và cú nhảy mất $\qty{2.6}{\mu s}$, gần thời gian nhỏ nhất. Đầu vào dịch $\qty{163}{mV}$, và mô hình kết thúc gần $\qty{0.17}{V}$. Đầu vào chạy nhanh gấp mười, nhưng cú nhảy chỉ mất một phần ba thời gian, nên chỗ lỗi chỉ lớn lên khoảng 3,5 lần.
+Bộ khuếch đại thuật toán dịch đầu ra với tốc độ bằng $2\pi f_\mathrm{GBW}$ nhân sai lệch, nên một sai lệch nhỏ cho một cú nhảy chậm. Ở $\qty{1}{kHz}$, sai lệch không bao giờ lớn tới mức chạm tốc độ biến thiên, và cú nhảy mất $\qty{7.6}{\mu s}$. Trong thời gian đó đầu vào dịch $2\pi \times \qty{1}{kHz} \times \qty{7.6}{\mu s} \times \qty{1.0}{V} = \qty{48}{mV}$, và mô hình cho $\qty{0.05}{V}$. Ở $\qty{10}{kHz}$, sai lệch lớn lên nhanh gấp mười. Bộ khuếch đại thuật toán sớm chạm tốc độ biến thiên của nó, và cú nhảy mất $\qty{2.6}{\mu s}$, gần thời gian nhỏ nhất. Đầu vào dịch $\qty{163}{mV}$, và mô hình kết thúc gần $\qty{0.17}{V}$. Đầu vào chạy nhanh gấp mười, nhưng cú nhảy chỉ mất một phần ba thời gian, nên sai số chỉ lớn gấp khoảng 3,5 lần.
 
 (d) Khi cả hai tranzito ở ngưỡng dẫn, khoảng hở biến mất. Khi đó khối thuận chỉ hơi cong một chút gần mức giữa, và vòng chia chỗ cong ấy cho $1 + L$ như @eq:fbk-distortion cho biết. Bộ khuếch đại thuật toán không còn phải đưa đầu ra vượt qua $\qty{1.2}{V}$ nữa.
 :::

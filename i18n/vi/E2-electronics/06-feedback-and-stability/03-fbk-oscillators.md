@@ -29,7 +29,7 @@ Pha chọn tần số. Trong phần lớn các vòng, pha là một số nguyên
 @fig:fbk-wien (a) là mạch dao động mà William Hewlett dựng cho luận văn của ông năm 1939 [@hewlett1939]. Đó là một bộ khuếch đại không đảo có hệ số khuếch đại $K$, nhận đầu vào từ chính đầu ra của nó qua một mạng gồm hai điện trở và hai tụ điện.
 
 ::: derivation der:fbk-wien (Phần tín hiệu do mạch Wien đưa về) {lean="none: physics3-lean does not state the Wien network yet; it is asked for, with its frequency and its fraction of one third"}
-Phần nối tiếp có trở kháng $Z_\mathrm{s} = R + 1/(\mathrm{i}\omega C)$, và phần song song có $Z_\mathrm{p} = R/(1 + \mathrm{i}\omega RC)$. Mạng là một cầu chia, nên
+Phần nối tiếp có tổng trở $Z_\mathrm{s} = R + 1/(\mathrm{i}\omega C)$, và phần song song có $Z_\mathrm{p} = R/(1 + \mathrm{i}\omega RC)$. Mạng là một cầu chia, nên
 $$ \beta_\mathrm{f} = \frac{Z_\mathrm{p}}{Z_\mathrm{s} + Z_\mathrm{p}} = \frac{1}{1 + Z_\mathrm{s}/Z_\mathrm{p}} . $$
 Với $x = \omega RC$, tỉ số là $Z_\mathrm{s}/Z_\mathrm{p} = (1 + 1/(\mathrm{i}x))(1 + \mathrm{i}x) = 2 + \mathrm{i}(x - 1/x)$. Vậy
 $$ \beta_\mathrm{f} = \frac{1}{3 + \mathrm{i}(x - 1/x)} , \qquad f_0 = \frac{1}{2\pi RC} , \qquad \beta_\mathrm{f}(f_0) = \frac{1}{3} . $$ {#eq:fbk-wien}

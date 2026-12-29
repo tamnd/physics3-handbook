@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Một vòng hồi tiếp có một khối thuận với hệ số khuếch đại $A$, một nút làm phép trừ, và một khối hồi tiếp trả về phần $\beta_\mathrm{f}$ của đầu ra. Hệ số khuếch đại vòng kín là $G = A/(1 + L)$, với hệ số khuếch đại vòng $L = A\beta_\mathrm{f}$. Khi $L$ lớn lên, $G$ tiến tới $1/\beta_\mathrm{f}$.
 - Hồi tiếp là âm khi tín hiệu quay về chống lại sự thay đổi đã gây ra nó. Khi đó sai lệch bằng đầu vào chia cho $1 + L$. Một thay đổi của $A$, hay một sai số mà khối thuận thêm vào đầu ra của nó, cũng bị chia cho $1 + L$. Một thay đổi của khối hồi tiếp thì đi qua nguyên vẹn.
-- Khi vòng được khép quanh một cặp đẩy kéo, khoảng chết ở mỗi lần đi qua mức giữa co lại từ $\qty{0.2}{ms}$ còn vài micrô giây, là thời gian bộ khuếch đại thuật toán cần để nhảy qua khoảng hở.
+- Khi vòng được khép quanh một cặp đẩy kéo, vùng chết ở mỗi lần đi qua mức giữa co lại từ $\qty{0.2}{ms}$ còn vài micrô giây, là thời gian bộ khuếch đại thuật toán cần để nhảy qua khoảng hở.
 - Hồi tiếp đổi hệ số khuếch đại lấy dải thông: tần số gãy của khối thuận dời lên $1 + L$ lần, và hệ số khuếch đại giảm cũng chừng ấy lần.
 - Một hàm sin quay về với pha $-180^\circ$ sẽ cộng vào đầu vào, và hồi tiếp là dương. Trong một vòng có độ lớn chỉ giảm theo tần số, nó lớn lên sau mỗi lượt nếu ở đó $\lvert L\rvert > 1$.
 - Độ dự trữ pha $\varphi_\mathrm{m}$ bằng $180^\circ$ cộng pha của $L$ tại tần số cắt $f_\mathrm{x}$, nơi $\lvert L\rvert = 1$. Một vòng ổn định khi độ dự trữ dương, và êm khi nó vào khoảng $60^\circ$ trở lên.

@@ -37,12 +37,13 @@ ALT = ("Two graphs of the output voltage against time. The first runs from 0 to 
 
 @figure("e2-06-tia-ring", size=(FULL, 2.1), panels=2, share=False, alt=ALT)
 def tia_ring(a, b):
-    f = ph.Frame(a, (0, 200), (0, 3.2), box=(0, 0, 2.1, 1.5))
+    f = ph.Frame(a, (0, 200), (0, 3.4), box=(0, 0, 2.1, 1.5))
     f.axes("t", r"v_\mathrm{out}", "µs", "V", xticks=[0, 50, 100, 150, 200],
            xticklabels=["0", "50", "100", "150", "200"], yticks=[0, 1, 1.5, 2, 3],
            yticklabels=["0", "1", "1.5", "2", "3"], grid=True)
     a.path([f(t, v) for t, v in RUNS[0] if t <= 200], color="accent", width=style.CURVE)
-    a.label(f(10.5, 2.89), r"2.89\ \mathrm{V}", pos="right", size="footnotesize", gap=3)
+    # above right of the first peak, clear of the second one at 2.7 V
+    a.label(f(10.5, 2.89), r"2.89\ \mathrm{V}", pos="above right", size="footnotesize", gap=2)
     a.label(f(150, 3.0), r"C_\mathrm{f} = 0", pos="center", size="footnotesize")
     a.caption = "no capacitor"
     g = ph.Frame(b, (0, 60), (0, 2.2), box=(0, 0, 2.1, 1.5))
