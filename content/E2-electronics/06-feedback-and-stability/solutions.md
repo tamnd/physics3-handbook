@@ -76,6 +76,10 @@ title: Solutions
 (a) and (b) See the solution. (c) $f_\mathrm{x} = 0.972f_\mathrm{u}$ and $76^\circ$; $f_\mathrm{x} = 0.786f_\mathrm{u}$ and $52^\circ$. (d) See the solution.
 :::
 
+::: hint exr:fbk-margin-table
+For (a), square the size: $\lvert L\rvert^2 = 1$ is a quadratic equation in $f^2$, and only one of its roots is positive. For (b), the phase of $L$ is $-90^\circ - \arctan(f/f_2)$. For (d), expand the square root for a small or a large $f_\mathrm{u}/f_2$.
+:::
+
 ::: solution exr:fbk-margin-table
 (a) $\lvert L\rvert^2 = (f_\mathrm{u}/f)^2/(1 + f^2/f_2^2)$. Setting it to 1 gives $f^4/f_2^2 + f^2 - f_\mathrm{u}^2 = 0$, a quadratic in $f^2$. Its positive root is $f^2 = \tfrac{1}{2}f_2^2\left(\sqrt{1 + 4f_\mathrm{u}^2/f_2^2} - 1\right)$.
 
@@ -136,6 +140,10 @@ title: Solutions
 
 ::: answer exr:fbk-ladder
 (a) to (c) See the solution. (d) At $f_0 = 1/(2\pi\sqrt{6}\,RC)$, where $1/29$ of the output reaches the third resistor, upside down.
+:::
+
+::: hint exr:fbk-ladder
+Each step down the ladder does two things. The current through a capacitor raises the voltage by $Z$ times that current, and the resistor at the new node adds its own current $v/R$. Keep the voltage and the current of each node as a pair.
 :::
 
 ::: solution exr:fbk-ladder
