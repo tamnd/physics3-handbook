@@ -22,7 +22,7 @@ Một điểm đẳng tốc với $e = 0{,}1$. Đường nối từ $Q$ đã qua
 Coi quỹ đạo của Trái Đất và của Sao Hỏa quanh Mặt Trời là các vòng tròn bán kính 1 au và 1,52 au trong cùng một mặt phẳng. (a) Viết vị trí của Sao Hỏa nhìn từ Trái Đất trong hệ quy chiếu của Copernicus và trong hệ quy chiếu của Tycho. Chứng minh rằng chúng là cùng một vectơ. (b) Tìm khoảng cách nhỏ nhất và lớn nhất từ Trái Đất đến Sao Hỏa. (c) Trong hệ quy chiếu của Tycho, Mặt Trời đi quanh Trái Đất trên một vòng tròn bán kính 1 au. Sao Hỏa đi quanh Mặt Trời trên một vòng tròn bán kính 1,52 au, như trong @fig:exr-nas-frames. Chứng minh rằng vòng tròn của Sao Hỏa, vẽ quanh Mặt Trời tại một thời điểm, phải cắt vòng tròn của Mặt Trời.
 :::
 
-::: figure fig:exr-nas-frames {fig=f7-02-exr-frames width=0.63}
+::: figure fig:exr-nas-frames {fig=f7-02-exr-frames width=0.6}
 Hệ quy chiếu của Tycho: Mặt Trời trên một vòng tròn 1 au quanh Trái Đất, và Sao Hỏa trên một vòng tròn 1,52 au quanh Mặt Trời. Không ứng với một ngày cụ thể nào.
 :::
 
