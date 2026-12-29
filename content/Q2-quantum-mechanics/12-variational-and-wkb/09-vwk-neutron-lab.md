@@ -46,7 +46,7 @@ At the widest slit one neutron arrives in 16 seconds. At $\qty{15.5}{\micro m}$ 
 
 ## What you should see
 
-The last five rows give $c = 0.36$, in counts per 1000 seconds and $\mathrm{\micro m^{3/2}}$. @tbl:vwk-balls shows what balls would do.
+The last five rows give $c = 0.36$, in counts per 1000 seconds and $\unit{\micro m^{3/2}}$. @tbl:vwk-balls shows what balls would do.
 
 | $h$ (µm) | Balls | Measured, without background |
 | --- | --- | --- |
