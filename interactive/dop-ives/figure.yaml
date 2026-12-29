@@ -53,10 +53,10 @@ say:
     vi: "Với đồng hồ chậm của thuyết tương đối, trung bình của hai vạch nằm lệch {shift} pm về phía đỏ so với 486,13 nm."
   less:
     en: "This clock slows less than relativity says: the mean moves {shift} pm, against {rel} pm."
-    vi: "Đồng hồ này chậm ít hơn thuyết tương đối nói: trung bình dịch {shift} pm, so với {rel} pm."
+    vi: "Đồng hồ này chậm ít hơn mức mà thuyết tương đối cho: trung bình dịch {shift} pm, so với {rel} pm."
   more:
     en: "This clock slows more than relativity says: the mean moves {shift} pm, against {rel} pm."
-    vi: "Đồng hồ này chậm nhiều hơn thuyết tương đối nói: trung bình dịch {shift} pm, so với {rel} pm."
+    vi: "Đồng hồ này chậm nhiều hơn mức mà thuyết tương đối cho: trung bình dịch {shift} pm, so với {rel} pm."
   keep:
     en: "A clock that keeps its rate: the two lines move by the same amount, and their mean stays at 486.13 nm."
     vi: "Một đồng hồ giữ nguyên nhịp: hai vạch dịch đi như nhau, và trung bình của chúng vẫn ở 486,13 nm."

@@ -1,7 +1,7 @@
 ---
 title: Ở mọi góc, hiệu ứng ngang
 source: content/R1-special-relativity/10-light-and-doppler/02-dop-any-angle.md
-source_hash: "4a20148b"
+source_hash: "0569f740"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$
 \frac{f}{f_0} = 1 + \beta\cos\theta + \beta^2 \left( \cos^2\theta - \frac{1}{2} \right) + \dots
 $$ {#eq:dop-angle-series}
 
-Số hạng bậc nhất, $\beta\cos\theta$, là sự dịch chuyển của âm thanh và của vật lí Newton, với thành phần của vận tốc dọc theo đường đi của ánh sáng. Ở $90°$ nó bằng không, và số hạng đầu tiên còn lại là $-\beta^2/2$. Ở \qty{1000}{km/s}, số hạng đó là $5{,}6 \times 10^{-6}$, so với $3{,}3 \times 10^{-3}$ của sự dịch chuyển bậc nhất khi ánh sáng đi dọc theo chuyển động.
+Số hạng bậc nhất, $\beta\cos\theta$, là sự dịch chuyển của âm thanh và của vật lí Newton, với thành phần của vận tốc dọc theo đường đi của ánh sáng. Ở $90°$ nó bằng không, và số hạng đầu tiên còn lại là $-\beta^2/2$. Ở \qty{1000}{km/s}, số hạng đó là $5{,}6 \times 10^{-6}$, so với $3{,}3 \times 10^{-3}$ của sự dịch chuyển bậc nhất khi ánh sáng đi dọc theo chuyển động. @sec:dop-ives-stilwell cho thấy một thí nghiệm năm 1938 đã tách hai số hạng này ra như thế nào.
 
 ## Nhìn từ nguồn
 

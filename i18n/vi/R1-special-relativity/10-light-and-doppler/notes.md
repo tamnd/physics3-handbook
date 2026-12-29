@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/10-light-and-doppler/notes.md
-source_hash: "811a45ff"
+source_hash: "9c8704d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Einstein đã suy ra cả hai hiệu ứng của chương này trong Mục 7 c�
 
 ## Đi tiếp về đâu
 
-Chương 11 biến đổi điện trường và từ trường từ hệ quy chiếu này sang hệ quy chiếu khác, và sóng phẳng của Einstein là một trường hợp của quy tắc đó. Chương 12 tìm sự dịch chuyển của ánh sáng khi nó leo lên trong một trường hấp dẫn, như Pound và Rebka đã đo trên một tòa tháp. Chương đó còn cộng các dịch chuyển do tốc độ và do độ cao cho các đồng hồ của GPS. Tập A1 đọc các dịch chuyển của các vạch quang phổ của các ngôi sao, ở những tốc độ thấp tới mức chỉ bậc nhất của @eq:dop-series là đáng kể.
+Chương 11 biến đổi điện trường và từ trường từ hệ quy chiếu này sang hệ quy chiếu khác, và sóng phẳng của Einstein là một trường hợp của quy tắc đó. Chương 12 tìm sự dịch chuyển của ánh sáng khi nó leo lên trong một trường hấp dẫn, như Pound và Rebka đã đo trên một tòa tháp. Chương đó còn cộng các dịch chuyển do tốc độ và do độ cao cho các đồng hồ của GPS. Tập A1 đọc các dịch chuyển của các vạch quang phổ của các ngôi sao, ở những tốc độ thấp tới mức chỉ bậc nhất của @eq:dop-series là đáng kể. A1 Chương 12 tìm dịch chuyển đỏ của vũ trụ đang giãn nở, hiệu ứng làm dịch ánh sáng của các quasar trong @sec:dop-astronomy.
 
 ## Các sách khác
 

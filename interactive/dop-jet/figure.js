@@ -77,8 +77,10 @@ phbFigure("dop-jet", (function () {
       var c1 = 20, c2 = 225, sep = vi ? "; " : ", ";
       out.push(tx("lab", c1, 262, it("β") + " = " + n(v.beta, 2) + sep + it("θ") + " = " + v.theta + "°", "start"));
       out.push(tx("lab a", c2, 262, bapp + " = " + n(m.app, 3) + sep + it("D") + " = " + n(m.D, 3), "start"));
-      out.push(tx("lab", c1, 284, (vi ? "cực đại " : "largest ") + n(m.appmax, 3) + (vi ? " ở " : " at ") + n(m.thmax, 1) + "°",
-        "start"));
+      if (v.beta > 0) {
+        out.push(tx("lab", c1, 284, (vi ? "cực đại " : "largest ") + n(m.appmax, 3) + (vi ? " ở " : " at ") + n(m.thmax, 1) + "°",
+          "start"));
+      }
       out.push(tx("lab", c2, 284, (vi ? "tia đối diện: " : "counter-jet: ") + bapp + " = " + n(m.appc, 3) + sep + it("D") +
         " = " + n(m.Dc, 3), "start"));
       return out.join("");
