@@ -37,6 +37,6 @@ def step(a, b):
     b.segment(f(0.5, 0), f(0.5, 2.9), color="muted", width=style.CTRL, dash="dashed")
     b.path([f(i / 200, 2 * math.sin(math.pi * i / 200) ** 2) for i in range(201)], color="muted", width=style.CURVE)
     b.curve([f(i / 400, r) for i, r in enumerate(RHO)])
-    b.text(f(0.2, 2.35), "with", pos="left", color="accent")
+    b.text(f(0.52, 2.45), "with", pos="right", color="accent")
     b.text(f(0.76, 1.35), "without", pos="right", color="muted")
     a.caption, b.caption = "the levels", "the lowest state"
