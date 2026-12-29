@@ -1,0 +1,56 @@
+# Chapter 8, fig:lin-lines. Two lines through (1, 1): line 1 is y = 1, and line 2 makes the angle phi with it, the
+# row (-sin phi, cos phi) with the right side cos phi - sin phi (sec:lin-condition). Each right side may be off by up
+# to 0.15, so each line lies somewhere in a band of half-width 0.15, and the solution lies in the patch where the two
+# bands overlap. The slider turns line 2 from 6 to 90 degrees; it stops at 6 degrees, where the patch, 5.73 long, is
+# still inside the plot. The readout gives kappa_inf = max(1, sin phi + cos phi)(1 + cos phi)/sin phi to one decimal
+# and the length of the patch, 0.3/sin(phi/2), to two. The say is fine for kappa_inf below 5 (31 degrees and more),
+# mid from 5 to 12 (12 to 30 degrees) and coarse from 12 up (6 to 11 degrees). The check values come from the same
+# formulas in Python.
+inputs:
+  - key: phi
+    label:
+      en: "Angle between the lines, in degrees"
+      vi: "Góc giữa hai đường thẳng, tính bằng độ"
+    min: 6
+    max: 90
+    step: 1
+    start: 30
+readout:
+  - key: kappa
+    label:
+      en: "condition number κ<sub>∞</sub>"
+      vi: "số điều kiện κ<sub>∞</sub>"
+    digits: 1
+  - key: length
+    label:
+      en: "length of the patch"
+      vi: "chiều dài mảng giao"
+    digits: 2
+say:
+  coarse:
+    en: "The lines are nearly parallel. A shift of 0.15 in a right side moves the crossing a long way along the lines, so the patch is a long sliver and the solution is poorly fixed, even though both lines pass close to every point of it."
+    vi: "Hai đường thẳng gần như song song. Chỉ cần vế phải lệch 0,15 là giao điểm đã trượt rất xa dọc theo hai đường, nên mảng giao thành một dải dài và mảnh, và nghiệm bị xác định rất kém, dù mọi điểm của dải đều nằm sát cả hai đường."
+  mid:
+    en: "The patch has grown longer than it is wide. The crossing moves more than the lines do, by a factor that grows as the angle closes."
+    vi: "Mảng giao đã dài hơn bề rộng của nó. Giao điểm dịch chuyển nhiều hơn hai đường thẳng, và hệ số khuếch đại ấy tăng dần khi góc khép lại."
+  fine:
+    en: "The lines cross at a wide angle. The patch is a small diamond, and a shift of 0.15 in a right side moves the crossing by about as much."
+    vi: "Hai đường thẳng cắt nhau dưới một góc rộng. Mảng giao là một hình thoi nhỏ, và khi vế phải lệch 0,15 thì giao điểm cũng chỉ dịch chuyển cỡ chừng ấy."
+checks:
+  # the start, 30 degrees
+  - in: {}
+    out: {kappa: 5.1, length: 1.16, say: mid}
+  - in: {phi: 90}
+    out: {kappa: 1, length: 0.42, say: fine}
+  - in: {phi: 60}
+    out: {kappa: 2.4, length: 0.6, say: fine}
+  - in: {phi: 31}
+    out: {kappa: 4.9, length: 1.12, say: fine}
+  - in: {phi: 12}
+    out: {kappa: 11.3, length: 2.87, say: mid}
+  - in: {phi: 11}
+    out: {kappa: 12.2, length: 3.13, say: coarse}
+  - in: {phi: 8}
+    out: {kappa: 16.2, length: 4.3, say: coarse}
+  - in: {phi: 6}
+    out: {kappa: 21, length: 5.73, say: coarse}

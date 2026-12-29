@@ -1177,3 +1177,43 @@
     en: [atomic orbitals]
   home: Q2/08-the-hydrogen-atom/06-hyd-orbitals
   prerequisites: [principal-quantum-number, orbital-quantum-number]
+- id: spinor
+  term:
+    en: spinor
+    vi: spinơ
+  forms:
+    en: [spinors]
+  home: Q2/09-spin-one-half/01-spn-two-numbers
+  prerequisites: [state-vector, spin]
+- id: pauli-matrices
+  term:
+    en: Pauli matrices
+    vi: ma trận Pauli
+  forms:
+    en: [Pauli matrix]
+  home: Q2/09-spin-one-half/02-spn-pauli
+  prerequisites: [spinor, commutator-of-operators]
+- id: larmor-precession
+  term:
+    en: Larmor precession
+    vi: chuyển động tuế sai Larmor
+  forms:
+    en: [Larmor precessions]
+  home: Q2/09-spin-one-half/05-spn-field
+  prerequisites: [spinor, gyromagnetic-ratio]
+- id: triplet-state
+  term:
+    en: triplet state
+    vi: trạng thái triplet
+  forms:
+    en: [triplet states]
+  home: Q2/09-spin-one-half/07-spn-two-spins
+  prerequisites: [spinor, pauli-matrices]
+- id: singlet-state
+  term:
+    en: singlet state
+    vi: trạng thái singlet
+  forms:
+    en: [singlet states]
+  home: Q2/09-spin-one-half/07-spn-two-spins
+  prerequisites: [triplet-state]

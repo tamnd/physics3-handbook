@@ -1,0 +1,70 @@
+# Q2, chapter 9, fig:spn-paths. Single neutrons in a perfect crystal with a magnet on one path. 3.5 mT turn the spin once, as in the
+# magnet of 1975. first and second count the neutrons in the two detectors.
+inputs:
+  - key: b
+    label:
+      en: "Field of the magnet, in millitesla"
+      vi: "Từ trường của nam châm, tính bằng mili tesla"
+    min: 0
+    max: 14
+    step: 0.1
+    start: 1
+  - key: n
+    label:
+      en: "Neutrons sent so far"
+      vi: "Số neutron đã gửi"
+    min: 1
+    max: 300
+    step: 1
+    start: 100
+readout:
+  - key: angle
+    label:
+      en: "Angle by which the magnet turns the spin, in degrees"
+      vi: "Góc mà nam châm làm spin quay, tính bằng độ"
+    digits: 0
+  - key: share
+    label:
+      en: "Calculated share of detector 1, in percent"
+      vi: "Phần của máy đếm 1 theo tính toán, tính bằng phần trăm"
+    digits: 1
+  - key: first
+    label:
+      en: "Neutrons in detector 1"
+      vi: "Số neutron ở máy đếm 1"
+    digits: 0
+  - key: second
+    label:
+      en: "Neutrons in detector 2"
+      vi: "Số neutron ở máy đếm 2"
+    digits: 0
+say:
+  none:
+    en: "No field. Both hands point the same way, and all neutrons go to detector 1."
+    vi: "Không có từ trường. Hai kim cùng chiều, và mọi neutron đều đến máy đếm 1."
+  odd:
+    en: "An odd number of full turns. The direction is back, but the hands are opposite. All neutrons go to detector 2."
+    vi: "Số vòng là số lẻ. Hướng của spin đã trở về nhưng hai kim ngược nhau. Mọi neutron đều đến máy đếm 2."
+  even:
+    en: "An even number of full turns. Now the state is back too, and all neutrons go to detector 1 again."
+    vi: "Số vòng là số chẵn. Lúc này cả trạng thái cũng trở về, và mọi neutron lại đến máy đếm 1."
+  run:
+    en: "The hands stand at an angle, and both detectors count. No one can say where the next neutron goes."
+    vi: "Hai kim lệch nhau một góc, và cả hai máy đều đếm được neutron. Không ai nói trước được neutron tiếp theo đi đâu."
+checks:
+  - in: {}
+    out: {angle: 102.85714285714286, share: 81.17449009293668, first: 78, second: 22, say: run}
+  - in: {b: 0}
+    out: {angle: 0, share: 100, first: 100, second: 0, say: none}
+  - in: {b: 3.5}
+    out: {angle: 360, share: 0, first: 0, second: 100, say: odd}
+  - in: {b: 7}
+    out: {angle: 720, share: 100, first: 100, second: 0, say: even}
+  - in: {b: 1.8, n: 200}
+    out: {angle: 185.14285714285714, share: 47.75675848247426, first: 90, second: 110, say: run}
+  - in: {b: 10.5}
+    out: {angle: 1080, share: 0, first: 0, second: 100, say: odd}
+  - in: {b: 14, n: 300}
+    out: {angle: 1440, share: 100, first: 300, second: 0, say: even}
+  - in: {b: 3.4}
+    out: {angle: 349.7142857142857, share: 0.20128530023804658, first: 0, second: 100, say: run}

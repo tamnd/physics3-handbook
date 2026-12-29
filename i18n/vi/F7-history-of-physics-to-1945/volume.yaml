@@ -1,0 +1,33 @@
+source: content/F7-history-of-physics-to-1945/volume.yaml
+source_hash: "63d92372"
+translator: agent
+reviewed_by: ""
+code: F7
+title: Lịch sử vật lí đến năm 1945
+description: >-
+  Sách giáo khoa trình bày các kết quả của vật lí theo một trật tự gọn gàng, nhưng những người tìm ra chúng đã làm việc với những ý tưởng còn mơ hồ, những dụng cụ thô sơ và những phỏng đoán mà về sau bị thay thế. Trong cuốn sách này, bạn đọc chính những gì họ đã viết, qua bản dịch khi cần, và tự tính lại các kết quả chính của họ từ chính những con số của họ. Bạn định niên đại danh mục sao của Ptolemy từ các hoàng kinh, theo dõi từng đêm những ghi chép của Galileo về các mặt trăng của Sao Mộc, và làm lại các phép tính của Joule, Perrin, Millikan và Moseley từ các bảng số liệu của họ. Bạn thấy bằng chứng đã làm thay đổi suy nghĩ của con người ra sao, và vì sao có những ý tưởng mà nay ta chấp nhận lại phải mất hàng chục năm mới được thừa nhận. Bạn cũng học các phương pháp của nhà sử học: cách tìm và trích dẫn một tư liệu, cách đọc một con số trong một đơn vị cũ, và cách hiểu người xưa qua những lí do mà họ có vào thời của mình. Phần vật lí lấy từ các cuốn sách gốc của nó, và cuốn sách này dẫn đến đó chứ không dạy lại. Chương cuối bàn về bom nguyên tử như một vấn đề lịch sử và một câu hỏi đạo đức, không đi vào các chi tiết kĩ thuật của vũ khí.
+slug: history-of-physics-to-1945
+level: undergraduate
+year: 2
+budget: 588
+# The budget of the plan, docs/plan/volumes/F7.md: chapters of 494 pages and an apparatus of 94 pages, against the 400 pages of the roadmap. Q1 measured 679 pages against a roadmap of 450, so the plan starts from 32 to 38 pages a chapter. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [S22]
+math3: []
+units: SI
+status: draft
+# lean_lib: F7 has no Lean library; the derivations that it reproduces have their Lean boxes in their home volumes.
+chapters:
+  - 01-reading-the-past
+  - 02-the-new-astronomy
+  - 03-motion-and-the-principia
+  - 04-instruments-and-the-experimental-life
+  - 05-heat-and-energy
+  - 06-electricity-and-magnetism
+  - 07-light-and-waves
+  - 08-atoms-and-statistics
+  - 09-the-crisis-of-1895-to-1905
+  - 10-relativity
+  - 11-the-quantum
+  - 12-quantum-mechanics
+  - 13-the-nucleus
+  - 14-physics-and-war

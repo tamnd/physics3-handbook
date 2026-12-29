@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/10-turning-motion/solutions.md
-source_hash: "7542277d"
+source_hash: "4f2a73ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,14 @@ reviewed_by: ""
 3. Theo @eq:rot-omega-t, $\omega = 0 + \qty{4.0}{rad/s^2} \times \qty{5.0}{s} = \qty{20}{rad/s}$. Theo @eq:rot-theta-t, góc quay là $\frac{1}{2} \times \qty{4.0}{rad/s^2} \times (\qty{5.0}{s})^2 = \qty{50}{rad}$.
 4. Thời gian không biết và cũng không cần tìm, nên dùng @eq:rot-omega2 với $\omega = 0$. Khi đó $\alpha = (0 - (\qty{30}{rad/s})^2)/(2 \times \qty{60}{rad}) = \qty{-7.5}{rad/s^2}$. Gia tốc góc âm vì bánh xe chậm dần, trong khi chiều quay của nó được lấy là dương.
 5. Cả hai đều âm: chuyển động quay cùng chiều kim đồng hồ có $\omega < 0$, và khi quay nhanh dần thì $\alpha$ cùng dấu với $\omega$.
+:::
+
+::: answer chk:rot-gyroscope-lab
+1. Với điện thoại đặt ngửa, chuyển động quay cùng chiều kim đồng hồ khi nhìn từ trên xuống là âm. Theo @eq:rot-period, 45 rpm là $2\pi \times 45/\qty{60}{s} = \qty{4.71}{rad/s}$, nên $\omega_z = \qty{-4.71}{rad/s}$.
+2. Hai mươi vòng là $2\pi \times 20$ rad, nên $\omega = 2\pi \times 20/\qty{27.0}{s} = \qty{4.65}{rad/s}$.
+3. Điện thoại ở xa trục cần gia tốc hướng vào tâm, và ma sát có thể không đủ, nên điện thoại có thể trượt. Ở tâm, điện thoại hầu như không cần gia tốc nào. Con quay hồi chuyển đọc cùng một $\omega$ ở bất kì chỗ nào trên bàn xoay, nên ta không mất gì cả.
+4. Theo @eq:rot-alpha, $\alpha = (0 - \qty{3.6}{rad/s})/\qty{18}{s} = \qty{-0.20}{rad/s^2}$. Theo @eq:rot-theta-mean, $\Delta\theta = \frac{1}{2} \times \qty{3.6}{rad/s} \times \qty{18}{s} = \qty{32.4}{rad}$, tức là $32{,}4/2\pi = 5{,}2$ vòng.
+5. Đó là độ lệch của con quay hồi chuyển. Lấy trung bình các số đọc khi đứng yên, rồi lấy mọi số đọc của lần đo trừ đi trung bình đó.
 :::
 
 ## Bài tập
@@ -123,7 +131,7 @@ reviewed_by: ""
 
 (c) Theo @eq:rot-speed, lúc đầu đáy ống nghiệm có tốc độ $\qty{628.3}{rad/s} \times \qty{0.080}{m} = \qty{50.3}{m/s}$. Theo @eq:rot-tangential, gia tốc tiếp tuyến của nó là $\qty{-62.83}{rad/s^2} \times \qty{0.080}{m} = \qty{-5.03}{m/s^2}$.
 
-(d) Với $\omega = 0$, @eq:rot-omega2 cho góc quay tới khi dừng là $\omega_0^2/(2|\alpha|)$. Vậy góc này tăng theo bình phương của vận tốc góc lúc đầu. Tốc độ 600 rpm chỉ bằng 1/10 của 6000 rpm, nên rôto chỉ còn quay được 1/100 của góc, tức $500/100 = 5{,}00$ vòng. Thời gian tới khi dừng tăng tỉ lệ với vận tốc góc lúc đầu, nên số vòng này mất $\qty{10.0}{s}/10 = \qty{1.00}{s}$. Kiểm tra: 600 rpm là 10 vòng mỗi giây, và với vận tốc góc trung bình bằng một nửa, rôto quay được 5,00 vòng trong \qty{1.00}{s}.
+(d) Với $\omega = 0$, @eq:rot-omega2 cho góc quay tới khi dừng là $\omega_0^2/(2|\alpha|)$. Vậy góc này tăng theo bình phương của vận tốc góc lúc đầu. Tốc độ 600 rpm chỉ bằng 1/10 của 6000 rpm, nên rôto chỉ còn quay được 1/100 của góc, tức $500/100 = 5{,}00$ vòng. Thời gian tới khi dừng tăng tỉ lệ với vận tốc góc lúc đầu, nên số vòng này mất $\qty{10.0}{s}/10 = \qty{1.00}{s}$. Kiểm tra: 600 rpm là 10 vòng mỗi giây. Với vận tốc góc trung bình bằng một nửa, rôto quay được 5,00 vòng trong \qty{1.00}{s}.
 :::
 
 ::: answer exr:rot-spin-data
@@ -156,4 +164,86 @@ reviewed_by: ""
 (c) Trong phần tư cuối của khoảng thời gian, $\omega$ giảm từ $\omega_0/4$ về không trong thời gian $t/4$. Góc quay là $\frac{1}{2} \times \omega_0/4 \times t/4 = \omega_0 t/32$. Cả góc là $\omega_0 t/2$, nên phần tư cuối chứa $(\omega_0 t/32)/(\omega_0 t/2) = 1/16$ của cả góc. Với cái quạt, đó là $80/16 = 5{,}0$ vòng trong \qty{2.0}{s} cuối. Kiểm tra: tại \qty{6.0}{s}, quạt quay với tốc độ góc \qty{31.4}{rad/s}, và $\frac{1}{2} \times \qty{31.4}{rad/s} \times \qty{2.0}{s} = \qty{31.4}{rad}$, tức 5,0 vòng.
 
 (d) Ô tô hãm phanh đều cũng tuân theo các quy luật đó, với $x$ thay cho $\theta$ và $v$ thay cho $\omega$, @tbl:rot-twins. Vì vậy nó đi được ba phần tư quãng đường hãm phanh trong nửa đầu của thời gian hãm phanh. Trong nửa sau, xe đi chậm, và chỉ đi được một phần tư.
+:::
+
+::: answer exr:rot-chair-data
+(a) $\alpha = \qty{-0.500}{rad/s^2}$, nên ghế chậm dần. (b) Vào khoảng \qty{6.0}{s}. (c) Khoảng 1,44 vòng. (d) Độ giảm trong mỗi giây đều gần bằng \qty{0.5}{rad/s}.
+:::
+
+::: solution exr:rot-chair-data
+(a) Theo @eq:rot-alpha, $\alpha = (\qty{0.51}{rad/s} - \qty{3.01}{rad/s})/\qty{5.0}{s} = \qty{-0.500}{rad/s^2}$. Dấu của nó khác dấu của $\omega$, nên ghế chậm dần (@sec:rot-angular-acceleration).
+
+(b) Theo @eq:rot-omega-t với $\omega = 0$, ghế dừng tại $t = \qty{3.01}{rad/s}/\qty{0.500}{rad/s^2} = \qty{6.02}{s}$, khoảng \qty{6.0}{s}.
+
+(c) Theo @eq:rot-theta-mean, $\Delta\theta = \frac{1}{2} \times \qty{3.01}{rad/s} \times \qty{6.02}{s} = \qty{9.06}{rad}$. Chia cho $2\pi$, ta được 1,44 vòng.
+
+(d) Trong mỗi giây, $\omega$ giảm 0,55; 0,41; 0,54; 0,48 và \qty{0.52}{rad/s}. Các độ giảm này phân tán quanh một giá trị, nên các điểm nằm gần một đường thẳng. Đường thẳng khớp với cả sáu điểm cho \qty{-0.495}{rad/s^2}, \qty{3.00}{rad/s}, thời điểm dừng \qty{6.06}{s} và 1,45 vòng. Hai cách cho kết quả khớp nhau trong phạm vi độ phân tán.
+:::
+
+::: answer exr:rot-phone-grip
+(a) Có: đồng xu cần \qty{3.11}{m/s^2}, lớn hơn \qty{2.94}{m/s^2}. (b) Khoảng \qty{0.13}{m}. (c) Khoảng \qty{0.24}{m}, xa hơn mép đĩa hát ở \qty{0.15}{m}. (d) \qty{1.33}{m/s^2}, nhưng $\mu_s$ không chắc chắn và mâm đĩa bị giật.
+:::
+
+::: solution exr:rot-phone-grip
+(a) Theo @eq:rot-period, 45 rpm là \qty{4.71}{rad/s}, và $\omega^2 = \qty{22.2}{s^{-2}}$. Ở \qty{0.14}{m}, đồng xu cần $\qty{22.2}{s^{-2}} \times \qty{0.14}{m} = \qty{3.11}{m/s^2}$. Ma sát cho được nhiều nhất $0{,}30 \times \qty{9.81}{m/s^2} = \qty{2.94}{m/s^2}$. Vì vậy đồng xu trượt.
+
+(b) Đồng xu nằm yên khi $\omega^2 d \le \mu_s \const{g}$. Vậy $d \le \qty{2.94}{m/s^2}/\qty{22.2}{s^{-2}} = \qty{0.13}{m}$.
+
+(c) Ở $33\frac13$ rpm, $\omega = \qty{3.49}{rad/s}$ và $\omega^2 = \qty{12.2}{s^{-2}}$. Khi đó $d \le \qty{2.94}{m/s^2}/\qty{12.2}{s^{-2}} = \qty{0.24}{m}$. Giá trị này lớn hơn \qty{0.15}{m}, nên đồng xu nằm yên ở bất kì chỗ nào trên đĩa hát.
+
+(d) Ở \qty{0.06}{m}, điện thoại cần $\qty{22.2}{s^{-2}} \times \qty{0.06}{m} = \qty{1.33}{m/s^2}$, nhỏ hơn nhiều so với \qty{2.94}{m/s^2}. Dù vậy vẫn phải dán điện thoại. Giá trị của $\mu_s$ không chắc chắn, vì bụi hay một ốp lưng trơn có thể làm nó nhỏ đi. Mâm đĩa cũng bị giật khi khởi động. Điện thoại bị trượt sẽ cho số đọc sai.
+:::
+
+::: answer exr:rot-slow-record
+(a) 43,9 rpm. (b) 2,4 phần trăm. (c) \qty{27.32}{s} và \qty{26.67}{s}. Có, chênh lệch \qty{0.65}{s} lớn gấp khoảng ba lần sai số khoảng \qty{0.2}{s}.
+:::
+
+::: solution exr:rot-slow-record
+(a) Số đọc âm vì nhìn từ trên xuống, máy hát quay cùng chiều kim đồng hồ. Tốc độ quay là $\qty{4.60}{rad/s} \times \qty{60}{s}/2\pi = 43{,}9$ vòng mỗi phút, tức 43,9 rpm.
+
+(b) Máy hát chậm đi $(45 - 43{,}9)/45$, tức 2,4 phần trăm.
+
+(c) Hai mươi vòng là $2\pi \times 20$ rad. Ở \qty{4.60}{rad/s}, chúng mất $2\pi \times 20/\qty{4.60}{rad/s} = \qty{27.32}{s}$. Ở 45 rpm, chúng mất $20 \times \qty{60}{s}/45 = \qty{26.67}{s}$. Chênh lệch là \qty{0.65}{s}. Bấm đồng hồ muộn lúc đầu và sớm lúc cuối, mỗi lần khoảng \qty{0.1}{s}, làm khoảng thời gian sai khoảng \qty{0.2}{s}. Chênh lệch lớn gấp khoảng ba lần sai số này, nên đồng hồ bấm giờ cho thấy được nó.
+:::
+
+::: answer exr:rot-offset
+(a) Mọi số đọc đều tăng thêm cùng một lượng, nên độ dốc giữ nguyên. (b) Muộn hơn \qty{0.25}{s}, tại \qty{21.25}{s}. (c) 7,19 vòng, nhiều quá khoảng 2,4 phần trăm. (d) Chúng nằm ngang ở \qty{0.05}{rad/s}, không phải ở không.
+:::
+
+::: hint exr:rot-offset
+Viết mỗi số đọc thô bằng số đọc thật cộng \qty{0.05}{rad/s}, rồi thay vào @eq:rot-omega-t.
+:::
+
+::: solution exr:rot-offset
+(a) Các số đọc thật tuân theo $\omega = \omega_0 + \alpha t$. Mỗi số đọc thô bằng $\omega_0 + \alpha t + \qty{0.05}{rad/s}$. Đây là một đường thẳng có cùng độ dốc $\alpha$, với giá trị lúc đầu là $\omega_0 + \qty{0.05}{rad/s}$. Vì vậy phép khớp cho cùng giá trị $\alpha = \qty{-0.200}{rad/s^2}$.
+
+(b) Đường thẳng mới bắt đầu ở \qty{4.25}{rad/s}. Nó về tới không tại $t = \qty{4.25}{rad/s}/\qty{0.200}{rad/s^2} = \qty{21.25}{s}$. Đường thẳng thật về tới không tại \qty{21.0}{s}. Chênh lệch là $\qty{0.05}{rad/s}/\qty{0.200}{rad/s^2} = \qty{0.25}{s}$, bằng độ lệch chia cho độ lớn của $\alpha$.
+
+(c) Theo @eq:rot-theta-mean, góc quay mới là $\frac{1}{2} \times \qty{4.25}{rad/s} \times \qty{21.25}{s} = \qty{45.2}{rad}$, tức 7,19 vòng. Góc thật là \qty{44.1}{rad}, tức 7,02 vòng. Độ lệch làm góc tăng thêm khoảng 2,4 phần trăm.
+
+(d) Sau thời điểm dừng thật, các số đọc thô giữ ở \qty{0.05}{rad/s}. Đồ thị nằm ngang phía trên không và không bao giờ về tới không. Đoạn nằm ngang này cho thấy độ lệch, và nó cho một cách thứ hai để tìm độ lệch.
+:::
+
+::: answer exr:rot-mis-speeds
+(a) Cả hai đều \qty{3.0}{rad/s}. (b) \qty{0.30}{m/s} và \qty{0.60}{m/s}. (c) \qty{2.09}{s}, với \qty{0.628}{m} và \qty{1.26}{m}.
+:::
+
+::: solution exr:rot-mis-speeds
+(a) Mâm xoay quay như một vật, nên cả hai cốc đều có vận tốc góc của mâm, \qty{3.0}{rad/s} (@sec:rot-angular-velocity).
+
+(b) Theo @eq:rot-speed, cốc ở gần chuyển động với tốc độ $\qty{3.0}{rad/s} \times \qty{0.10}{m} = \qty{0.30}{m/s}$. Cốc ở xa chuyển động với tốc độ $\qty{3.0}{rad/s} \times \qty{0.20}{m} = \qty{0.60}{m/s}$.
+
+(c) Theo @eq:rot-period, một vòng mất $T = 2\pi/\qty{3.0}{rad/s} = \qty{2.09}{s}$. Trong thời gian đó, cốc ở gần đi được $2\pi \times \qty{0.10}{m} = \qty{0.628}{m}$, còn cốc ở xa đi được \qty{1.26}{m}. Người bạn nói đúng rằng hai cốc cùng nhau quay tròn, với một vận tốc góc và một chu kì. Nhưng cốc ở xa đi được quãng đường gấp đôi trong cùng thời gian, nên nó chuyển động nhanh gấp đôi.
+:::
+
+::: answer exr:rot-mis-radian
+(a) Cả hai đều là \qty{1.5}{rad}, tức \qty{85.9}{°}. (b) Vẫn là \qty{1.5}{rad}. (c) \qty{3.5}{m}, tức \qty{350}{cm}.
+:::
+
+::: solution exr:rot-mis-radian
+(a) Theo @eq:rot-radian, cái vòng cho $\theta = \qty{1.5}{m}/\qty{1.0}{m} = \qty{1.5}{rad}$. Đường tròn lớn cho $\qty{1.5}{km}/\qty{1.0}{km} = \qty{1.5}{rad}$. Theo độ, dùng @eq:rot-turn, mỗi góc là $1{,}5 \times \qty{180}{°}/\pi = \qty{85.9}{°}$.
+
+(b) Cái vòng có cung \qty{0.0015}{km} và bán kính \qty{0.0010}{km}. Tỉ số của chúng vẫn là 1,5, nên góc là \qty{1.5}{rad}. Radian là một độ dài chia cho một độ dài, nên đơn vị độ dài bị triệt tiêu.
+
+(c) Theo @eq:rot-arc, $s = \qty{0.35}{m} \times 10 = \qty{3.5}{m}$. Theo xentimét, $s = \qty{35}{cm} \times 10 = \qty{350}{cm}$. Radian là một tỉ số, nên cung mang đơn vị của bán kính. Cung lớn hơn mà người bạn thấy đến từ bán kính lớn hơn, không phải từ một radian lớn hơn.
 :::
