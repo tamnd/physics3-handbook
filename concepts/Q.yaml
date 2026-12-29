@@ -1313,3 +1313,27 @@
     en: [fine structures]
   home: Q2/11-perturbation-theory/07-ptb-fine
   prerequisites: [spin-orbit-coupling]
+- id: variational-method
+  term:
+    en: variational method
+    vi: phương pháp biến phân
+  forms:
+    en: [variational methods]
+  home: Q2/12-variational-and-wkb/01-vwk-bound
+  prerequisites: [stationary-state]
+- id: molecular-orbital
+  term:
+    en: molecular orbital
+    vi: orbital phân tử
+  forms:
+    en: [molecular orbitals]
+  home: Q2/12-variational-and-wkb/04-vwk-bond
+  prerequisites: [variational-method]
+- id: wkb-approximation
+  term:
+    en: WKB approximation
+    vi: phép gần đúng WKB
+  forms:
+    en: [WKB approximations]
+  home: Q2/12-variational-and-wkb/05-vwk-wkb
+  prerequisites: [stationary-state]

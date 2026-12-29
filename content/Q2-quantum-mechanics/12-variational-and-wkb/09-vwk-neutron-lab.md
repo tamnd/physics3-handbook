@@ -59,7 +59,7 @@ The last five rows give $c = 0.36$, in counts per 1000 seconds and $\mathrm{\mic
 At $\qty{12.4}{\micro m}$ balls would give about 16 counts in 1000 seconds. There is nothing but background. The distance is more than 20 times the error. So neutrons are not balls. The slit is thousands of millions of times as high as a neutron is large, and still it is closed.
 
 ::: figure fig:vwk-counts {fig=q2-12-counts width=1}
-The rate behind the slit against its height. The grey curve is @eq:vwk-balls, and the red one is @eq:vwk-gap with $X = \qty{13}{\micro m}$. The dotted lines show the first two levels of @ex:vwk-neutron.
+The rate behind the slit against its height, without the background. The grey curve is @eq:vwk-balls, and the red one is @eq:vwk-gap with $X = \qty{13}{\micro m}$. The dotted lines show the first two levels of @ex:vwk-neutron.
 :::
 
 The straight line of step 5 meets the axis near $\qty{13}{\micro m}$, @fig:vwk-counts-read. Lines between 12 and $\qty{14}{\micro m}$ still look good. So

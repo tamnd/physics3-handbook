@@ -1,0 +1,49 @@
+# Q2, chapter 12, fig:vwk-bond-curve. The ion H2+ with the simple guess. p and m are the energies of the sum and of the difference,
+# counted from a hydrogen atom and a free proton, and s is the overlap of the two atomic states.
+inputs:
+  - key: r
+    label:
+      en: "Distance R of the protons, in Bohr radii"
+      vi: "Khoảng cách R giữa hai proton, tính bằng bán kính Bohr"
+    min: 1
+    max: 8
+    step: 0.1
+    start: 4
+readout:
+  - key: p
+    label:
+      en: "Energy of the sum, in electronvolts"
+      vi: "Năng lượng của tổng, tính bằng electronvôn"
+    digits: 2
+  - key: m
+    label:
+      en: "Energy of the difference, in electronvolts"
+      vi: "Năng lượng của hiệu, tính bằng electronvôn"
+    digits: 2
+  - key: s
+    label:
+      en: "Overlap S"
+      vi: "Độ chồng phủ S"
+    digits: 2
+say:
+  far:
+    en: "The protons hardly notice each other. Both energies are close to zero."
+    vi: "Hai proton hầu như không cảm thấy nhau. Cả hai năng lượng đều gần bằng không."
+  pull:
+    en: "The sum pulls the protons together. The difference drives them apart."
+    vi: "Trạng thái tổng kéo hai proton lại gần nhau. Trạng thái hiệu đẩy chúng ra xa."
+  well:
+    en: "Here the sum has its lowest energy. The protons stay at this distance."
+    vi: "Ở đây trạng thái tổng có năng lượng thấp nhất. Hai proton dừng lại ở khoảng cách này."
+  push:
+    en: "The repulsion of the protons wins. Both states drive them apart."
+    vi: "Lực đẩy giữa hai proton thắng thế. Cả hai trạng thái đều đẩy chúng ra xa."
+checks:
+  - in: {}
+    out: {p: -1.0031788469334622, m: 1.4996984287452861, s: 0.18926160185025315, say: pull}
+  - in: {r: 1}
+    out: {p: 5.7588503846618835, m: 28.446825284360198, s: 0.8583853627333655, say: push}
+  - in: {r: 2.5}
+    out: {p: -1.7640983439975741, m: 5.696918484084773, s: 0.45830790898343504, say: well}
+  - in: {r: 8}
+    out: {p: -0.04706146205419018, m: 0.04803603567375211, s: 0.010175699713042859, say: far}

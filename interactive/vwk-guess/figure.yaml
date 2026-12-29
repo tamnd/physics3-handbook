@@ -1,0 +1,53 @@
+# Q2, chapter 12, fig:vwk-gauss. The guess exp(-(r/s)^q) for hydrogen. e is its mean energy and b the lowest one with this shape.
+inputs:
+  - key: s
+    label:
+      en: "Length s of the guess, in Bohr radii"
+      vi: "Độ dài s của hàm phỏng đoán, tính bằng bán kính Bohr"
+    min: 0.5
+    max: 3
+    step: 0.05
+    start: 1
+  - key: q
+    label:
+      en: "Shape q: 1 has a sharp tip, 2 is the Gaussian"
+      vi: "Hình dạng q: 1 có đỉnh nhọn, 2 là hàm Gauss"
+    min: 0.7
+    max: 3
+    step: 0.1
+    start: 2
+readout:
+  - key: e
+    label:
+      en: "Mean energy, in electronvolts"
+      vi: "Năng lượng trung bình, tính bằng electronvôn"
+    digits: 2
+  - key: b
+    label:
+      en: "Lowest energy with this shape, in electronvolts"
+      vi: "Năng lượng thấp nhất với hình dạng này, tính bằng electronvôn"
+    digits: 2
+say:
+  exact:
+    en: "This is the true ground state. No guess comes lower."
+    vi: "Đây chính là trạng thái cơ bản đúng. Không hàm phỏng đoán nào xuống thấp hơn."
+  best:
+    en: "This is the best length for this shape. Only another shape can come lower."
+    vi: "Đây là độ dài tốt nhất cho hình dạng này. Muốn xuống thấp hơn nữa phải đổi hình dạng."
+  tight:
+    en: "The wave is squeezed too much. It pays with kinetic energy."
+    vi: "Sóng bị ép quá chặt. Cái giá phải trả là động năng."
+  wide:
+    en: "The wave is too wide. The electron is too far from the proton."
+    vi: "Sóng quá rộng. Electron ở quá xa proton."
+checks:
+  - in: {}
+    out: {e: -2.606012032709478, b: -11.548876932739212, say: tight}
+  - in: {s: 1.9}
+    out: {e: -11.547593590622716, b: -11.548876932739212, say: best}
+  - in: {q: 1}
+    out: {e: -13.6057, b: -13.6057, say: exact}
+  - in: {s: 0.5, q: 0.7}
+    out: {e: -12.587688926656902, b: -12.884525021208578, say: tight}
+  - in: {s: 3, q: 3}
+    out: {e: -9.046188489856652, b: -9.312603699324244, say: wide}

@@ -3260,6 +3260,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the front factor of one edge; in the sections before, a length in a guess or a distance in units of $\ell$'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the rms size of a cloud'
@@ -3449,6 +3452,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the least height of the slit in the lab'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the place of the centre of mass'
@@ -4783,6 +4789,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the overlap of the two atomic states'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the length of the spin of a particle'
@@ -5274,6 +5283,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the amplitude of the error of a guess'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the difference of the phases of two ways'
@@ -6022,6 +6034,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the length of a soft wall'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the width of the dip or of the bump'
@@ -6274,6 +6289,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the left turning point'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the place of the first particle'
@@ -6295,6 +6313,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the right turning point'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the place of the second particle'
@@ -6397,6 +6418,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the energy divided by the height of a sharp edge'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the energy in units of $E_\mathrm{R}$'
@@ -6928,6 +6952,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the exponent of the tunnelling rate'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the gradient of the field along $z$'
@@ -7057,6 +7084,9 @@ symbols:
     meaning: the normal distribution
     volume: F3
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the momentum at the place $x$'
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: a probability density
@@ -7361,6 +7391,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the distance of the two protons'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the radius of a wheel, a disc or a can, in m'
@@ -7777,6 +7810,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'a guess for a wave function'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle between the two hands; the angle of a direction around $z$'
@@ -7835,6 +7871,9 @@ symbols:
     meaning: the relative vorticity, the vertical curl of a current
     volume: F3
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the charge in the guess for an atom'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'half of the width of a well in units of its tail length'
@@ -10770,6 +10809,9 @@ symbols:
     meaning: 'the wave function for the spin up along $z$'
     volume: Q2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the sum of the two atomic states of a molecule'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the symmetric state of a pair'
@@ -10778,6 +10820,9 @@ symbols:
     meaning: 'the wave function for the spin down along $z$'
     volume: Q2
     local:
+      # Q2 chapter 12, The variational method and the WKB approximation
+      - scope: Q2/12-variational-and-wkb
+        meaning: 'the difference of the two atomic states of a molecule'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the antisymmetric state of a pair'
@@ -10792,6 +10837,19 @@ symbols:
   - latex: '\vartheta'
     macro: '\vartheta'
     meaning: 'the angle between two directions'
+    volume: Q2
+  # Q2 Quantum Mechanics, chapter 12
+  - latex: 'E_\mathrm{loc}'
+    macro: 'E_\mathrm{loc}'
+    meaning: 'the local energy of a guess'
+    volume: Q2
+  - latex: 'r_{12}'
+    macro: 'r_{12}'
+    meaning: 'the distance of the two electrons'
+    volume: Q2
+  - latex: 'h_n'
+    macro: 'h_n'
+    meaning: 'the height of the bounce number $n$'
     volume: Q2
   # Q2 Quantum Mechanics, chapter 11
   - latex: '\hat{H}_0'

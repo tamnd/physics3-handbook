@@ -42,7 +42,7 @@ Here $n$ is the number of humps, as in Chapter 2. The rule holds for two soft wa
 : The condition for a level. Each soft wall takes $\frac14\pi$ off. {#tbl:vwk-walls}
 
 ::: figure fig:vwk-close {fig=q2-12-close width=1 interactive=vwk-phase}
-The WKB wave from the left end (black) and from the right end (red) of one valley, at three energies. (a) Below the third level the two waves do not meet. (b) At the level they are one wave. (c) Above it they miss each other again. On the web page you choose the energy and the shape of the valley.
+The WKB wave from the left end (black) and from the right end (red) of one valley, at three energies. (a) Below the third level the two waves do not fit together. (b) At the level they are one wave. (c) Above it they miss each other again. On the web page you choose the energy and the shape of the valley.
 :::
 
 ## An electron in a wedge

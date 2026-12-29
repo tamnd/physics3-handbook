@@ -1,0 +1,51 @@
+# Q2, chapter 12, fig:vwk-close. The WKB waves from both ends of the valley U = |x|^k, in units with hbar^2/2m = 1. a is the phase
+# between the turning points in units of pi. There is a level when n = a + 1/2 is a whole number.
+inputs:
+  - key: e
+    label:
+      en: "Energy E"
+      vi: "Năng lượng E"
+    min: 1
+    max: 8
+    step: 0.02
+    start: 4.4
+  - key: k
+    label:
+      en: "Shape of the valley: 1 is the wedge, 2 the spring"
+      vi: "Hình dạng thung lũng: 1 là cái nêm, 2 là lò xo"
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: a
+    label:
+      en: "Phase between the ends, in units of π"
+      vi: "Pha giữa hai đầu, tính theo đơn vị π"
+    digits: 2
+  - key: n
+    label:
+      en: "The same plus one half"
+      vi: "Pha đó cộng thêm một nửa"
+    digits: 2
+say:
+  level:
+    en: "The two waves are one wave. This energy is a level of the WKB rule."
+    vi: "Hai sóng là một. Năng lượng này là một mức theo quy tắc WKB."
+  near:
+    en: "The two waves nearly fit. Move the energy a little."
+    vi: "Hai sóng gần khớp nhau. Hãy dịch năng lượng một chút."
+  off:
+    en: "The two waves do not fit together. There is no level at this energy."
+    vi: "Hai sóng không khớp nhau. Ở năng lượng này không có mức nào."
+checks:
+  - in: {}
+    out: {a: 2.200000000000001, n: 2.700000000000001, say: "off"}
+  - in: {e: 5}
+    out: {a: 2.5000000000000013, n: 3.0000000000000013, say: level}
+  - in: {e: 2.32, k: 1}
+    out: {a: 1.4997522879788852, n: 1.9997522879788852, say: level}
+  - in: {e: 8, k: 1}
+    out: {a: 9.603345113725739, n: 10.103345113725739, say: near}
+  - in: {e: 8, k: 3}
+    out: {a: 3.0297778264772464, n: 3.5297778264772464, say: "off"}
