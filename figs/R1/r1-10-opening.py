@@ -44,7 +44,7 @@ def colour(nm):
     else:
         r = 1.0
     k = [round(205 * min(1.0, max(0.0, v))) for v in (r, g, b)]
-    return "".join(f"{v:02X}" for v in k)
+    return "#" + "".join(f"{v:02X}" for v in k)
 
 
 XS = [-XE + 0.25 * i for i in range(37)]
