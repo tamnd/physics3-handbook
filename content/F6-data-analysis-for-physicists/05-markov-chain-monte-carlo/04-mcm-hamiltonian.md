@@ -27,6 +27,49 @@ The exact motion would give $\Delta H = 0$, and every step would be accepted. Th
 The function `HMC` follows the three steps. It measures the coordinate $i$ in units of `scale[i]`, an estimate of its standard deviation, so that one step size suits all of them:
 
 ```go file=examples/F6/mcmc/hmc.go region=hmc
+// HMC runs n steps of Hamiltonian Monte Carlo on logPost, whose gradient is grad. The coordinate i is
+// measured in units of scale[i]. Each step draws a momentum from N(0, 1) for each coordinate and follows
+// the motion with the energy H = -ln p(x) + |p|^2/2 by l leapfrog steps of the length eps. It accepts the
+// end of the trajectory with the probability min(1, exp(-dH)), where dH is the error of the energy. It
+// returns the chain, the number of trajectories accepted and the error dH of each.
+func HMC(logPost LogPost, grad Grad, x0, scale []float64, eps float64, l, n int,
+    rng *rand.Rand) ([][]float64, int, []float64) {
+    d := len(x0)
+    x := append([]float64(nil), x0...)
+    lp, g := logPost(x), grad(x)
+    chain, dH, acc := make([][]float64, n), make([]float64, n), 0
+    for t := range chain {
+        p := make([]float64, d)
+        h0 := -lp
+        for i := range p {
+            p[i] = rng.NormFloat64()
+            h0 += p[i] * p[i] / 2
+        }
+        y, gy := append([]float64(nil), x...), g
+        for s := 0; s < l; s++ { // the leapfrog: a half kick, a drift, a half kick
+            for i := range p {
+                p[i] += eps / 2 * scale[i] * gy[i]
+                y[i] += eps * scale[i] * p[i]
+            }
+            gy = grad(y)
+            for i := range p {
+                p[i] += eps / 2 * scale[i] * gy[i]
+            }
+        }
+        ly := logPost(y)
+        h1 := -ly
+        for i := range p {
+            h1 += p[i] * p[i] / 2
+        }
+        dH[t] = h1 - h0
+        if math.Log(rng.Float64()) < -dH[t] { // a trajectory with dH <= 0 is always accepted
+            x, lp, g = y, ly, gy
+            acc++
+        }
+        chain[t] = x
+    }
+    return chain, acc, dH
+}
 ```
 
 Each leapfrog step needs one gradient, so a trajectory of $L$ steps costs $L$ gradients and gives one point of the chain. For the posteriors of this chapter a gradient costs about as much as one evaluation of the posterior. The cost of a sampler is then its count of evaluations or gradients. For a large model a program differentiates the code of the posterior automatically, at a few times the cost of one evaluation.

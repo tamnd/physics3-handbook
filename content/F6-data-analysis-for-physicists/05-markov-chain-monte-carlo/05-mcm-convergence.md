@@ -32,6 +32,34 @@ $$ W = \frac{1}{m} \sum_j s_j^2 , \qquad B = \frac{n}{m - 1} \sum_j \left(\bar\t
 where $\bar\theta$ is the mean of the $m$ chain means. $W$ is the variance within the chains, and $B/n$ is the variance of their means. If all the chains sample the same posterior, $B/n$ is about $W/n$, and the numerator is close to $W$. Then $\hat R$ is close to 1. If the chains sit in different places, $B$ is large and $\hat R$ is large. The square of $\hat R$ estimates how much the variance would fall if the chains ran forever, so $\hat R$ is the **potential scale reduction**:
 
 ```go file=examples/F6/mcmc/hmc.go region=rhat
+// RHat returns the potential scale reduction of Gelman and Rubin for coordinate i of m chains of n
+// points each: W is the mean of the variances within the chains, B/n the variance of their means, and
+// R = sqrt(((n-1)/n W + B/n)/W). It is near 1 when the chains agree.
+func RHat(chains [][][]float64, i int) float64 {
+    m, n := len(chains), len(chains[0])
+    means, w := make([]float64, m), 0.0
+    for c, ch := range chains {
+        for _, p := range ch {
+            means[c] += p[i]
+        }
+        means[c] /= float64(n)
+        s := 0.0
+        for _, p := range ch {
+            s += (p[i] - means[c]) * (p[i] - means[c])
+        }
+        w += s / float64(n-1) / float64(m)
+    }
+    mm := 0.0
+    for _, v := range means {
+        mm += v / float64(m)
+    }
+    b := 0.0
+    for _, v := range means {
+        b += (v - mm) * (v - mm) * float64(n) / float64(m-1)
+    }
+    v := float64(n-1)/float64(n)*w + b/float64(n)
+    return math.Sqrt(v / w)
+}
 ```
 
 For the four chains of the damped sine, $\hat R = 24.1$ for $A$ and $33.1$ for $f$. An older rule runs on until $\hat R$ falls below 1.1. Vehtari and colleagues asked for 1.01 in 2021, from a refined version of the statistic [@vehtari2021]. The four chains fail by a wide margin, and they fail at once: the statistic needs no knowledge of where the truth lies.

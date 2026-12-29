@@ -24,6 +24,26 @@ $$ \mu(z) = 5 \log_{10} \frac{d_L}{\qty{1}{Mpc}} + 25 , \qquad d_L = (1 + z) \fr
 For small $z$ it agrees with the expansion of @eq:bay-dl, with $q_0 = \tfrac32 \Omega_m - 1$. At $z = 1.12$, the farthest node, the expansion fails, and the integral must be done. `MuFlat` does it by Simpson's rule, with 8 slices between each redshift and the one before:
 
 ```go file=examples/F6/mcmc/lab.go region=flat
+// MuFlat returns the distance moduli at the rising redshifts z in a flat universe of matter and a
+// cosmological constant, with the matter density om and H0 = 70 km/s/Mpc: mu = 5 log10(D_L/10 pc), with
+// D_L = (1+z) (c/H0) int_0^z dz'/E(z') and E(z) = sqrt(om (1+z)^3 + 1 - om). The integral runs by
+// Simpson's rule on 8 slices between each redshift and the one before.
+func MuFlat(z []float64, om float64) []float64 {
+    e := func(x float64) float64 { return 1 / math.Sqrt(om*(1+x)*(1+x)*(1+x)+1-om) }
+    mu := make([]float64, len(z))
+    dc, prev := 0.0, 0.0
+    for k, zk := range z {
+        h := (zk - prev) / 8
+        s := e(prev) + e(zk)
+        for i := 1; i < 8; i++ {
+            s += float64(2+2*(i%2)) * e(prev+float64(i)*h)
+        }
+        dc += s * h / 3
+        prev = zk
+        mu[k] = 5*math.Log10((1+zk)*posterior.C/70*dc) + 25
+    }
+    return mu
+}
 ```
 
 ## The covariance and the nodes
@@ -35,6 +55,40 @@ where $C$ is the covariance of the moduli. The supernovae fix only the bracket, 
 With all 1829 supernovae, each evaluation of the sum would take $1829^2 = 3.3 \times 10^6$ products. Betoule and colleagues showed how to compress a Hubble diagram with its covariance [@betoule2014]. The script that made the extract fits the 1829 moduli, with their full covariance, by a curve that is linear in $\ln z$ between 20 nodes. The nodes are evenly spaced in $\ln z$ from 0.025 to 1.121. Before the fit, the script moves each modulus by $-5 \log_{10}[(1 + z_\text{hel})/(1 + z)]$, where $z_\text{hel}$ is the redshift seen from the Sun. Then one redshift serves both factors of @eq:mcm-lcdm. The fitted moduli at the nodes and their covariance carry nearly all the information of the diagram for any smooth model. Their standard deviations run from 0.012 to 0.106. The sum over the nodes takes 400 products. The script checks the compression: flat $\Lambda$CDM gives $\Omega_m = 0.3526 \pm 0.0169$ from the full matrix and $0.3528 \pm 0.0169$ from the nodes. `LabPost` is @eq:mcm-lab-post on the nodes:
 
 ```go file=examples/F6/mcmc/lab.go region=labpost
+// LabPost is the posterior of the matter density, H0 and the absolute magnitude M of a type Ia supernova:
+// x = (om, H0, M). The moduli of the data were made with M = M70, which gives H0 = 70; a supernova with the
+// true magnitude M has the modulus mu + M70 - M, which must equal MuFlat(z, om) - 5 log10(H0/70). The
+// residuals are weighted by the inverse of the covariance. The priors are flat in om between 0 and 1 and
+// in H0 between 50 and 100, and Gaussian in M, -19.253 +- 0.027, from the Cepheids of SH0ES.
+func LabPost(h HubbleData) (LogPost, error) {
+    ci, err := nlfit.Inverse(h.Cov)
+    if err != nil {
+        return nil, err
+    }
+    n := len(h.Z)
+    r := make([]float64, n)
+    return func(x []float64) float64 {
+        om, h0, m := x[0], x[1], x[2]
+        if om <= 0 || om >= 1 || h0 <= 50 || h0 >= 100 {
+            return math.Inf(-1)
+        }
+        mf := MuFlat(h.Z, om)
+        shift := m - posterior.M70 - 5*math.Log10(h0/70)
+        for k := range r {
+            r[k] = h.Mu[k] - mf[k] - shift
+        }
+        chi2 := 0.0
+        for i := range r {
+            s := 0.0
+            for j := range r {
+                s += ci[i][j] * r[j]
+            }
+            chi2 += r[i] * s
+        }
+        pm := (m - posterior.MSH0ES) / posterior.USH0ES
+        return -(chi2 + pm*pm) / 2
+    }, nil
+}
 ```
 
 ## What you should find
