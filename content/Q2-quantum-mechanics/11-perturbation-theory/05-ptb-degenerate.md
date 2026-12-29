@@ -49,7 +49,7 @@ $$ \begin{pmatrix} H'_{11} & H'_{12} \\ H'_{21} & H'_{22} \end{pmatrix}\begin{pm
 For $g$ states the table has $g$ rows, and there are $g$ shifts.
 
 ::: figure fig:ptb-block {fig=q2-11-block width=1}
-The full table of $\hat{H}_0 + \hat{H}'$. (a) Two states share a level, so the red block must be solved exactly. (b) In the right states the block has numbers on the diagonal only. The grey entries outside the block connect different levels. They are divided by a distance and matter in second order.
+The full table of $\hat{H}_0 + \hat{H}'$ for four states. The two in the middle share a level, and in their red block only the small term is written. (a) For any two states of this level the block must be solved exactly. (b) In the right states the block has numbers on the diagonal only. The grey entries outside the block connect different levels. They are divided by a distance and matter in second order.
 :::
 
 What about the connections to all other levels? They have a denominator that is not zero, and they come in with the second order as before, @fig:ptb-block.

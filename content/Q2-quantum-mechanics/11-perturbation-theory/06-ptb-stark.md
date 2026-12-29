@@ -29,7 +29,7 @@ $$ E^{(1)} = \pm3\,e\,a_0\,\mathcal{E} . $$ {#eq:ptb-stark}
 The level splits into three, with the distances $3ea_0\mathcal{E}$, @fig:ptb-stark-levels. The splitting of the lines of an atom in an electric field is the **Stark effect**.
 
 ::: figure fig:ptb-stark-levels {fig=q2-11-stark-levels width=1}
-The levels of hydrogen against the electric field. (a) $n = 2$ splits into three, and two states stay together in the middle. (b) $n = 1$ goes down with the square of the field. Its scale is 50 000 times finer. The fine structure is left out.
+The levels of hydrogen against the electric field. (a) $n = 2$ splits into three, and two states stay together in the middle. (b) $n = 1$ goes down with the square of the field. Its scale is 100 000 times finer. The fine structure is left out.
 :::
 
 ## Lopsided clouds

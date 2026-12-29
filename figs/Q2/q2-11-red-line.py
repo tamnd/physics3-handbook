@@ -10,7 +10,7 @@ from phb.figlib import physics as ph
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _q2_11 import HEAT, LINES, PARTS, light, near  # noqa: E402
 
-COL = {0: 0.0, 1: 1.9, 2: 3.8}
+COL = {0: 0.0, 1: 2.2, 2: 4.2}
 LOW, HIGH = {0.5: 0.0, 1.5: 0.75}, {0.5: 3.6, 1.5: 4.15, 2.5: 4.5}
 NAME = {0.5: "1/2", 1.5: "3/2", 2.5: "5/2"}
 SPOTS = {}  # the feet and the tops of the arrows, side by side on each level
@@ -23,7 +23,7 @@ ALT = ("Picture a: levels in three columns s, p and d. At the bottom two levels 
 
 @figure("q2-11-red-line", size=(FULL, 2.9), panels=2, share=False, alt=ALT)
 def red(a, b):
-    a.view(-1.1, 5.3, -0.6, 5.4)
+    a.view(-1.1, 5.9, -0.6, 5.4)
     for l, x in COL.items():
         a.label((x + 0.6, 5.05), r"\mathrm{" + "spd"[l] + "}", pos="center")
         for ys, js in ((LOW, (0.5, 1.5) if l == 1 else (0.5,) if l == 0 else ()), (HIGH, {0: (0.5,), 1: (0.5, 1.5), 2: (1.5, 2.5)}[l])):

@@ -25,10 +25,11 @@ def divergence(c):
     marks = range(-16, 3, 4)
     g.axes("k", "", "", "", xticks=range(0, 41, 10), yticks=marks, yticklabels=[f"10^{{{m}}}" if m else "1" for m in marks], over=(0.3, 0.2))
     c.text(g(0, 2), "size of the term", pos="above right", gap=5)
-    for b, k in BEST.items():
+    for b in BEST:
         row = [g(i, math.log10(term(i, b))) for i in range(LAST + 1) if term(i, b) < 100]
         color = "accent" if b == 0.1 else "ink"
         c.path(row, color=color, width=style.AXIS)
         for q in row:
             c.point(q, color=color, r=1.5)
-        c.label(g(k, math.log10(term(k, b))), f"b = {b}", pos="below", color=color, gap=6)
+        i, side = {0.1: (12, "right"), 0.05: (22, "right"), 0.02: (30, "above left"), 0.01: (30, "above")}[b]
+        c.label(g(i, math.log10(term(i, b))), f"b = {b}", pos=side, color=color, gap=6)

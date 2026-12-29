@@ -1,0 +1,66 @@
+# Q2, chapter 11, fig:ptb-bump. A bump of the width 0.10 nm in a box of 1 nm. a is the shift of the level n in first order and
+# e the exact one.
+inputs:
+  - key: x
+    label:
+      en: "Place of the bump, in nanometres"
+      vi: "Vị trí của gờ, tính bằng nanômét"
+    min: 0.05
+    max: 0.95
+    step: 0.05
+    start: 0.5
+  - key: v
+    label:
+      en: "Height V of the bump, in electronvolts"
+      vi: "Chiều cao V của gờ, tính bằng electronvôn"
+    min: 0.1
+    max: 3
+    step: 0.1
+    start: 0.2
+  - key: n
+    label:
+      en: "Level n"
+      vi: "Mức n"
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: a
+    label:
+      en: "Shift in first order, in millielectronvolts"
+      vi: "Độ dịch bậc một, tính bằng milielectronvôn"
+    digits: 1
+  - key: e
+    label:
+      en: "Exact shift, in millielectronvolts"
+      vi: "Độ dịch chính xác, tính bằng milielectronvôn"
+    digits: 1
+say:
+  node:
+    en: "The electron is hardly ever at this place, so the level hardly moves."
+    vi: "Electron hầu như không bao giờ ở vị trí này, nên mức hầu như không dịch."
+  top:
+    en: "The bump stands under a top of the density. The level moves as much as it can."
+    vi: "Cái gờ nằm ngay dưới một đỉnh của mật độ. Mức này dịch nhiều nhất có thể."
+  mid:
+    en: "The bump is small, and the first order is close to the exact shift."
+    vi: "Cái gờ còn nhỏ, và bậc một gần với độ dịch chính xác."
+  far:
+    en: "For this level the bump is not small any more. The first order misses by more than a tenth."
+    vi: "Với mức này cái gờ không còn nhỏ nữa. Bậc một sai hơn một phần mười."
+checks:
+  - in: {}
+    out: {a: 39.67263286166932, e: 38.9432234398554, say: top}
+  - in: {n: 2}
+    out: {a: 1.2902143242272208, e: 1.2845509278121003, say: node}
+  - in: {n: 3}
+    out: {a: 37.16787382668279, e: 37.33580361003996, say: top}
+  - in: {v: 3}
+    out: {a: 595.0894929250398, e: 452.85648046410626, say: far}
+  - in: {x: 0.35, v: 1, n: 3}
+    out: {a: 18.361908631001565, e: 18.064496485748816, say: node}
+  - in: {x: 0.05, v: 3}
+    out: {a: 19.353214863408354, e: 15.302102750865687, say: node}
+  - in: {x: 0.95, v: 0.5, n: 4}
+    out: {a: 38.30638395264205, e: 37.48466445540544, say: mid}

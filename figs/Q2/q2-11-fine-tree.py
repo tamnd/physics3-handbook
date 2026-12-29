@@ -18,7 +18,7 @@ def shift(n, x):
 TREES = {1: ([(2, 2)], [(1, 2)], [(0, 0)]), 2: ([(2, 2), (2 / 3, 6)], [(1, 4), (0.5, 4)], [(0, 0), (1, 0), (1, 1)]),
          3: ([(2, 2), (2 / 3, 6), (0.4, 10)], [(1, 4), (0.5, 8), (1 / 3, 6)], [(0, 0), (1, 0), (1, 1), (2, 1), (2, 2)])}
 assert near(shift(2, 2), -147.1, 0.06) and near(shift(2, 2 / 3), -26.4, 0.06) and near(shift(2, 1), -56.6, 0.06) and near(shift(2, 0.5), -11.3, 0.06)
-RANGE = {1: (-1000, [0, -200, -400, -600, -800, -1000]), 2: (-160, [0, -40, -80, -120, -160]), 3: (-50, [0, -10, -20, -30, -40, -50])}
+RANGE = {1: (-1000, [0, -200, -400, -600, -800, -1000]), 2: (-200, [0, -40, -80, -120, -160, -200]), 3: (-60, [0, -10, -20, -30, -40, -50, -60])}
 ALT = ("Three plots of the shift of a level, for n equal to 1, 2 and 3, each with three columns. n equal to 1: from 0 down to minus 906 micro-electronvolts, and back up to minus 181. n equal "
        "to 2: 8 states at 0, then 2 states at minus 147 and 6 at minus 26, then 4 states at minus 57 and 4 at minus 11. "
        "n equal to 3: 18 states at 0, then 2, 6 and 10 states at minus 47, minus 11 and minus 4, then 4, 8 and 6 states at minus 20, minus 7 and minus 2. "

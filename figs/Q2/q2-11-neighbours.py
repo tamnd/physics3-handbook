@@ -32,12 +32,13 @@ def neighbours(a, b):
     for p in (a, b):
         g = ph.Frame(p, (0, 1), (-0.4, 1.6), box=(0, 0, 4.4, 3.0))
         p.region([g(0.45, -0.4), g(0.55, -0.4), g(0.55, 1.6), g(0.45, 1.6)], color="ink", k=0.9)
-        g.axes("x", r"\psi" if p is a else "", "nm", "", xticks=(0, 0.5, 1), yticks=(0, 0.5, 1, 1.5), over=(0.2, 0.15), xat=0, grid=False)
+        g.axes("x", r"\psi" if p is a else "", "nm", "", xticks=(0, 0.5, 1), yticks=(0, 0.5, 1, 1.5), over=(0.2, 0.15), grid=False)
+        p.segment(g(0, 0), g(1, 0), color="muted", width=style.AXIS)
         if p is a:
             p.path(g.fn(lambda x: psi(1, x)), color="ink", width=style.CURVE)
             p.curve(g.fn(lambda x: PART * psi(3, x)))
             p.label(g(0.2, 1.1), r"\psi_1", pos="left", gap=5)
-            p.label(g(0.78, 0.4), r"0.19\,\psi_3", pos="above", color="accent", gap=2)
+            p.label(g(0.74, 0.45), r"0.19\,\psi_3", pos="center", color="accent")
         else:
             p.path([g(i / 400, u) for i, u in enumerate(EXACT)], color="ink", width=style.CURVE)
             p.curve(g.fn(lambda x: psi(1, x) + PART * psi(3, x)))

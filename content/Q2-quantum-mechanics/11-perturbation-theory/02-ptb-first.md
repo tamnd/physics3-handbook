@@ -14,7 +14,7 @@ $$ \lvert\psi_n\rangle = \lvert n\rangle + \eta\,\lvert n^{(1)}\rangle + \eta^2\
 Here $\lvert n\rangle$ is the state of the solved problem. The numbers in brackets count the order. $E_n^{(1)}$ is the change of first order, $E_n^{(2)}$ that of second order. This way of solving a problem by orders is **perturbation theory**. The word "perturbation" is an old one from astronomy. The planets disturb each other a little on their paths around the Sun, and their orbits were calculated in the same way.
 
 ::: figure fig:ptb-orders {fig=q2-11-orders width=1}
-The equation $\hat{H}\lvert\psi_n\rangle = E_n\lvert\psi_n\rangle$, sorted by powers of $\eta$. Each layer holds for itself. The layer with $\eta^0$ is the solved problem. Each new layer needs only the results of the layers above it.
+The equation $\hat{H}\lvert\psi_n\rangle = E_n\lvert\psi_n\rangle$, sorted by powers of $\eta$. Each layer holds for itself. The layer with $\eta^0$ is the solved problem. Red marks the terms with the new state and the new level of a layer, and the layers above it give all the rest.
 :::
 
 Put both series into $\hat{H}\lvert\psi_n\rangle = E_n\lvert\psi_n\rangle$ and multiply out. The two sides must agree for every small $\eta$, so they must agree for each power of $\eta$ separately, @fig:ptb-orders. The terms with $\eta$ to the first power give

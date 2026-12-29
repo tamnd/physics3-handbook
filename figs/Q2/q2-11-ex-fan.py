@@ -20,6 +20,6 @@ ALT = ("Seven straight lines that start together at zero and spread out evenly a
 def fan(c):
     g = ph.Frame(c, (0, 1), (-10, 10), box=(0, 0, 6.6, 4.4))
     g.axes(r"\mathcal{E}\ (10^7\ \mathrm{V/m})", r"\Delta E", "", "meV", xticks=(0, 0.2, 0.4, 0.6, 0.8, 1), xticklabels=["0", "0.2", "0.4", "0.6", "0.8", "1"],
-           yticks=range(-10, 11, 2), yticklabels=[str(y) if y % 4 == 2 or y == 0 else "" for y in range(-10, 11, 2)], over=(0.2, 0.25))
+           yticks=range(-10, 11, 2), yticklabels=[str(y) if y % 4 == 0 else "" for y in range(-10, 11, 2)], over=(0.2, 0.25))
     for k in range(-3, 4):
         c.segment(g(0, 0), g(1, k * STEP), color="accent", width=style.CURVE)

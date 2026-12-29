@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The method is older than quantum mechanics. Astronomers used it for the planets. The Sun decides where a planet goes, and the other planets disturb it a little. In 1846 Urbain Le Verrier turned the question round. From the small faults in the path of Uranus he calculated where an unknown planet must be, and Neptune was found there in the first night of the search.
+The method is older than quantum mechanics. Astronomers used it for the planets. The Sun decides where a planet goes, and the other planets disturb it a little. In 1846 Urbain Le Verrier turned the question round. The path of Uranus had small faults, and from them he calculated where an unknown planet must be. Neptune was found there in the first night of the search.
 
 Lord Rayleigh used the same idea for strings with an uneven thickness, in his book on sound. In 1926 Erwin Schrödinger carried it over to his new equation, in the third of four papers of that year [@schrodinger1926d]. He wanted the Stark effect, and he got it. This is why the method is often called after Rayleigh and Schrödinger. The Stark effect had a history of its own by then. Paul Epstein and Karl Schwarzschild had both explained it in 1916 with the old orbits. Schwarzschild did this work when he was mortally ill, and he died in May of that year.
 
