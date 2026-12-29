@@ -51,7 +51,7 @@ The box has the length $\qty{1.00}{nm}$. The bump is $\qty{0.10}{nm}$ wide and $
 
 *First level.* With $b/L = 0.1$ the sine is $\sin 18° = 0.309$, and $0.309/\pi = 0.0984$. The bracket is $0.1984$, and the shift is $\qty{39.7}{meV}$. If the electron were everywhere equally often, the bracket would be $0.1$. In the lowest state it is in the middle twice as often.
 
-*Second level.* The sine is $\sin 36° = 0.588$, and $0.588/2\pi = 0.0935$. The bracket is $0.1 - 0.0935 = 0.0065$, and the shift is $\qty{1.3}{meV}$. This is thirty times smaller, because the state 2 has a node in the middle.
+*Second level.* The sine is $\sin 36° = 0.588$, and $0.588/2\pi = 0.0935$. The bracket is $0.1 - 0.0935 = 0.0065$, and the shift is $\qty{1.3}{meV}$. This is about one thirtieth of the first shift, because the state 2 has a node in the middle.
 
 *Third level.* The bracket is $0.1 + 0.0858 = 0.1858$, and the shift is $\qty{37.2}{meV}$.
 
@@ -103,7 +103,7 @@ For $Z = 2$ this is $\qty{34.0}{eV}$.
 
 *Result.* The energy is $-108.8 + 34.0 = -\qty{74.8}{eV}$. The measured value is the energy that removes both electrons, $24.6 + 54.4 = \qty{79.0}{eV}$, with a minus sign [@kramida2026].
 
-*Read it.* The repulsion is a third of the whole energy, so it is not small. Even so, one step brings us within 5 percent. And the result lies *above* the true value, as it did for the box with a step. In Chapter 12 you will see why this must be so, and how to come closer.
+*Read it.* The repulsion is a third of the whole energy, so it is not small. Even so, one step brings us to about 5 percent of the true value. And the result lies *above* the true value, as it did for the box with a step. In Chapter 12 you will see why this must be so, and how to come closer.
 :::
 
 ::: check chk:ptb-first

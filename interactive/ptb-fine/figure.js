@@ -25,8 +25,8 @@ phbFigure("ptb-fine", (function () {
     model: function (v) {
       var c = 0;
       SET[v.n].m.forEach(function (q) { c = Math.max(c, Math.abs(shift(v.n, q[0], q[1], v.a, v.b) - q[2])); });
-      return { c: c, say: !v.a && !v.b ? "none" : v.a === 1 && v.b === 1 ? (v.n === 1 ? "lone" : "all") :
-        v.a === 1 && !v.b ? "speed" : !v.a && v.b === 1 ? "spin" : "mid" };
+      return { c: c, say: (v.n === 1 ? "one-" : "") + (!v.a && !v.b ? "none" : v.a === 1 && v.b === 1 ? "all" :
+        v.a === 1 && !v.b ? "speed" : !v.a && v.b === 1 ? "spin" : "mid") };
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + HT + '"/>'], vi = t.lang === "vi";

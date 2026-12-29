@@ -49,15 +49,15 @@ $$ \frac{E_0}{\hbar\omega} = \frac12 + \frac34b - \frac{21}{8}b^2 + \frac{333}{1
 
 : The lowest level in units of $\hbar\omega$, with more and more orders. {#tbl:ptb-orders}
 
-For $b = 0.01$ all is well. After four orders six digits are right. For $b = 0.1$ something strange happens. The sums jump up and down around the true value. They come closer until the third order, and then they move away again. The sixth order is worse than the first one. After twelve orders the error is 22, and the level itself is 0.56.
+For $b = 0.01$ all is well. After four orders six digits are right. For $b = 0.1$ something strange happens. The sums jump up and down around the true value. The orders 2 and 3 come closest, and then the sums move away again. The sixth order is worse than the first one. After twelve orders the error is 22, and the level itself is 0.56.
 
-The reason stands in the coefficients of @eq:ptb-bender. They are 0.75, 2.6, 21, 241 and 3581, and they grow faster and faster. The powers $b^k$ get smaller, but only by the same factor each time. At some order the coefficients win. For $b = 0.1$ this happens at once. For $b = 0.01$ it happens after about thirty orders, @fig:ptb-divergence.
+The reason stands in the coefficients of @eq:ptb-bender. They are 0.75, 2.6, 21, 241 and 3581, and they grow faster and faster. The powers $b^k$ get smaller, but only by the same factor each time. At some order the coefficients win. For $b = 0.1$ this happens after three orders. For $b = 0.01$ it happens after about thirty orders, @fig:ptb-divergence.
 
 ::: figure fig:ptb-divergence {fig=q2-11-divergence width=1}
 The size of the term of each order in @eq:ptb-bender, for four values of $b$. The scale is logarithmic. Every row of terms goes down first and comes up again later. Red: the case $b = 0.1$ of the table.
 :::
 
-So the series never converges, however small $b$ is. This sounds like a disaster, and yet there is a deep reason for it. Imagine a negative $b$, no matter how small. The potential then bends down far outside, and the particle can tunnel out. There is no lowest level at all. A series that converged for a small positive $b$ would also converge for $-b$. It would give a level that does not exist. So it must fail. Freeman Dyson used this argument in 1952 for the theory of light and electrons [@dyson1952].
+So the series never converges, however small $b$ is. This sounds like a disaster, and yet there is a good reason for it. Imagine a negative $b$, no matter how small. The potential then bends down far outside, and the particle can tunnel out. There is no lowest level at all. A series that converged for a small positive $b$ would also converge for $-b$. It would give a level that does not exist. So it must fail. Freeman Dyson used this argument in 1952 for the theory of light and electrons [@dyson1952].
 
 ## How to use a series that fails
 

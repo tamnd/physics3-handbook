@@ -35,7 +35,7 @@ The last term is the mean value of the coupling, now the smaller partner. A stat
 In between neither term is small beside the other. But $\hat{J}_z$ commutes with both, so only states with the same $m_j$ can mix. The table of six rows falls into blocks of one and two rows, and you can solve it exactly. @fig:ptb-zeeman shows the result.
 
 ::: figure fig:ptb-zeeman {fig=q2-11-zeeman width=1}
-The six states of 2p in hydrogen against the magnetic field. The red lines are the approximation for a weak field on the left and the one for a strong field on the right. The dashed line marks the field $\qty{0.52}{T}$.
+The six states of 2p in hydrogen against the magnetic field. The red dashed lines are the approximation for a weak field on the left and the one for a strong field on the right. The vertical dashed line marks the field $\qty{0.52}{T}$.
 :::
 
 Where does the change happen? Set $\mu_\mathrm{B}B = \xi$, and you get $B = \qty{0.52}{T}$. This is the inner field of the last section. It makes sense: the outer field wins when it is stronger than the field of the proton's current. In heavy atoms the inner field is much stronger, since the electron dives close to a large charge. For the level 3p of sodium it is about $\qty{25}{T}$. So in every normal magnet sodium is in a weak field, while hydrogen is in between.

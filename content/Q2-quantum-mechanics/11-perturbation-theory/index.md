@@ -6,11 +6,11 @@ title: Time-independent perturbation theory
 The red line of hydrogen, calculated for a lamp at room temperature. (a) Seen with a simple spectrometer. (b) Seen with an instrument that is a hundred times sharper. The dashed line shows where the theory of Chapter 8 puts it.
 :::
 
-Look at a hydrogen lamp through a grating, and you see a red line. Look again with a good instrument, and it is two lines, close together, @fig:ptb-opening. They lie only $\qty{0.014}{nm}$ apart, which is one part in 46 000 of the wavelength. In the 1890s Albert Michelson noticed that the red light of hydrogen cannot be a single wave [@michelson1892].
+Look at a hydrogen lamp through a grating, and you see a red line. Look again with a good instrument, and it is two lines, close together, @fig:ptb-opening. They lie only $\qty{0.014}{nm}$ apart, which is one part in 46 000 of the wavelength. In 1887 Albert Michelson and Edward Morley noticed that the red light of hydrogen cannot be a single wave [@michelson1887b].
 
 Chapter 8 solved the hydrogen atom exactly. The solution gives one line here and not two. It also puts this line at the wrong place, by about one part in 100 000. In the lab of Chapter 8 you found the same fault in the levels (@lab:hyd-levels). In Q1 it was left over at the end of the milestone (@tbl:bhr-milestone). A calculation without a mistake gives a wrong answer. So the equation that we solved must have left something out.
 
-The missing piece is small. It is a term in the energy that we did not write down, about 100 000 times smaller than the others. With it the equation has no neat solution any more. Do you have to start again from the beginning, with a new and harder equation?
+The missing piece is small. It is a term in the energy that we did not write down, about a hundred-thousandth of the others. With it the equation has no neat solution any more. Do you have to start again from the beginning, with a new and harder equation?
 
 You do not. A small term changes the answer by a small amount, and you can calculate this amount from the old answer. The method is called perturbation theory. Nearly everything that physicists calculate about real atoms, molecules and crystals uses it in some form. For only a handful of problems can the exact solution be written down. All others are neighbours of these few.
 

@@ -44,12 +44,24 @@ say:
   all:
     en: "Both terms are on. The p states lie on the measured levels. The s state is still a little too low, and this rest is the shift that Lamb found."
     vi: "Cả hai số hạng đều bật. Các trạng thái p nằm trên các mức đo được. Trạng thái s vẫn hơi thấp quá, và phần còn lại này là độ dịch mà Lamb tìm ra."
-  lone:
+  one-all:
     en: "Both terms are on. The state 1s is still too low. The shift that Lamb found is largest for this state."
     vi: "Cả hai số hạng đều bật. Trạng thái 1s vẫn thấp quá. Độ dịch mà Lamb tìm ra lớn nhất ở trạng thái này."
   mid:
     en: "The terms are partly on. Watch which levels move together and which ones part."
     vi: "Các số hạng mới bật một phần. Hãy xem mức nào đi cùng nhau và mức nào tách ra."
+  one-none:
+    en: "This is Chapter 8. The level n = 1 has one kind of state, 1s, and the measured level lies below it."
+    vi: "Đây là Chương 8. Mức n = 1 chỉ có một loại trạng thái là 1s, và mức đo được nằm dưới nó."
+  one-speed:
+    en: "Only the speed is on. The state 1s goes down about six times as far as the measured level."
+    vi: "Chỉ có tốc độ được bật. Trạng thái 1s đi xuống xa gấp khoảng sáu lần mức đo được."
+  one-spin:
+    en: "Only the spin and the blur are on. In 1s the electron has no angular momentum for the spin to feel, so only the blur works, and it lifts the state."
+    vi: "Chỉ có spin và độ nhoè được bật. Ở 1s electron không có mômen động lượng quỹ đạo để spin cảm thấy, nên chỉ có độ nhoè tác dụng, và nó nâng trạng thái lên."
+  one-mid:
+    en: "The terms are partly on. The speed pulls the state 1s down, and the blur lifts it."
+    vi: "Các số hạng mới bật một phần. Tốc độ kéo trạng thái 1s xuống, còn độ nhoè nâng nó lên."
 checks:
   - in: {}
     out: {c: 56.63, say: none}
@@ -60,12 +72,18 @@ checks:
   - in: {a: 1, b: 1}
     out: {c: 4.312656250000003, say: all}
   - in: {n: 1, a: 1, b: 1}
-    out: {c: 33.692499999999995, say: lone}
+    out: {c: 33.692499999999995, say: one-all}
   - in: {n: 3, a: 1, b: 1}
     out: {c: 1.284722222222225, say: all}
   - in: {n: 3, a: 1}
     out: {c: 28.10435185185186, say: speed}
   - in: {n: 1}
-    out: {c: 147.34, say: none}
+    out: {c: 147.34, say: one-none}
+  - in: {n: 1, a: 1}
+    out: {c: 757.8225, say: one-speed}
+  - in: {n: 1, b: 1}
+    out: {c: 871.47, say: one-spin}
+  - in: {n: 1, a: 0.5, b: 0.5}
+    out: {c: 56.823750000000004, say: one-mid}
   - in: {a: 0.5, b: 0.5}
     out: {c: 28.343671875000002, say: mid}

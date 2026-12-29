@@ -239,7 +239,7 @@ $$ \begin{pmatrix} 0 & -W & -W \\ -W & 0 & -W \\ -W & -W & 0 \end{pmatrix}\begin
 :::
 
 ::: answer exr:ptb-large-atoms
-(a) $\qty{47}{MHz}$. (b) $\qty{0.04}{MHz}$. (c) $\qty{0.21}{meV}$; at about $\qty{530}{V/m}$. (d) The levels move by hundreds of megahertz.
+(a) $\qty{47}{MHz}$. (b) $\qty{0.04}{MHz}$. (c) $\qty{0.21}{meV}$; at about $\qty{530}{V/m}$. (d) By about $\qty{5}{GHz}$. The atoms need metal walls around them.
 :::
 
 ::: solution exr:ptb-large-atoms
@@ -249,7 +249,7 @@ $$ \begin{pmatrix} 0 & -W & -W \\ -W & 0 & -W \\ -W & -W & 0 \end{pmatrix}\begin
 
 (c) $\qty{13.6}{eV} \times (1/2500 - 1/2601) = \qty{0.21}{meV}$. The highest state of $n = 50$ goes up with the factor 3675, and the lowest one of $n = 51$ goes down with $\frac32 \times 51 \times 50 = 3825$. They meet at $\mathcal{E} = \qty{0.21}{meV}/(7500\,ea_0) = \qty{530}{V/m}$. Above this field it makes no sense to treat $n$ as separate.
 
-(d) The levels would move by about $\qty{500}{MHz}$, and lasers can measure less than $\qty{1}{MHz}$. So stray fields must be kept away with metal walls. The other side of the coin is that such an atom is an excellent sensor for fields.
+(d) The level would move by $100 \times \qty{47}{MHz} = \qty{4.7}{GHz}$, and lasers can measure less than $\qty{1}{MHz}$. So even weak stray fields must be kept away with metal walls. The other side of the coin is that such an atom is an excellent sensor for fields.
 :::
 
 ::: answer exr:ptb-deuterium
@@ -271,9 +271,9 @@ $$ \begin{pmatrix} 0 & -W & -W \\ -W & 0 & -W \\ -W & -W & 0 \end{pmatrix}\begin
 ::: solution exr:ptb-which-line
 (a) The atom comes from a p level, because $l$ must change by 1. This level has the two parts $j = \frac32$ and $j = \frac12$. There are 4 states with $j = \frac32$ and 2 with $j = \frac12$, so the first part is twice as strong.
 
-(b) In A the parts are $\qty{3.2}{GHz}$ apart, in B $\qty{1.4}{GHz}$.
+(b) In the left plot the parts are $\qty{3.2}{GHz}$ apart, in the right one $\qty{1.4}{GHz}$.
 
-(c) By @eq:ptb-fine the distance of $j = \frac12$ and $j = \frac32$ is $\alpha^2E_\mathrm{R}/2n^3$. For $n = 2$ this is $\qty{10.95}{GHz}$. For $n = 3$ you get $10.95 \times \frac{8}{27} = \qty{3.24}{GHz}$, and for $n = 4$ $10.95 \times \frac18 = \qty{1.37}{GHz}$. So A comes from 3p and B from 4p.
+(c) By @eq:ptb-fine the distance of $j = \frac12$ and $j = \frac32$ is $\alpha^2E_\mathrm{R}/2n^3$. For $n = 2$ this is $\qty{10.95}{GHz}$. For $n = 3$ you get $10.95 \times \frac{8}{27} = \qty{3.24}{GHz}$, and for $n = 4$ $10.95 \times \frac18 = \qty{1.37}{GHz}$. So the line on the left comes from 3p and the line on the right from 4p.
 
 (d) The level with $j = \frac12$ is deeper, so its photon has less energy.
 :::
@@ -337,7 +337,7 @@ $$ \frac{2l + 2}{(l + 1)(2l + 1)} - \frac{2l}{l\,(2l + 1)} = \frac{2 - 2}{2l + 1
 :::
 
 ::: answer exr:ptb-sodium
-(a) $\pm\frac23$ and $\pm\frac43$; $\pm\frac13$, $\pm1$ and $\pm\frac53$. (b) A belongs to $3\mathrm{p}_{1/2}$ and B to $3\mathrm{p}_{3/2}$. (c) $\qty{1.5}{T}$. (d) Yes.
+(a) $\pm\frac23$ and $\pm\frac43$; $\pm\frac13$, $\pm1$ and $\pm\frac53$. (b) The left one belongs to $3\mathrm{p}_{1/2}$ and the right one to $3\mathrm{p}_{3/2}$. (c) $\qty{1.5}{T}$. (d) Yes.
 :::
 
 ::: solution exr:ptb-sodium
@@ -347,9 +347,9 @@ From $3\mathrm{p}_{1/2}$ the upper states are at $\pm\frac13$. Minus $\pm1$ this
 
 From $3\mathrm{p}_{3/2}$ the upper states are at $\pm2$ and $\pm\frac23$. From $+2$ only the step to $+1$ is allowed, which gives $+1$. From $+\frac23$ you get $-\frac13$ and $+\frac53$. The same with the other signs makes six parts.
 
-(b) A has four parts and B has six.
+(b) The left pattern has four parts and the right one has six. So the left one is the line from $3\mathrm{p}_{1/2}$.
 
-(c) In A the outer parts lie at $\pm\qty{28}{GHz}$, and this is $\frac43\mu_\mathrm{B}B/h$. So $\mu_\mathrm{B}B/h = \qty{21}{GHz}$. With $\qty{14.0}{GHz}$ for each tesla the field is $\qty{1.5}{T}$. In B the outer parts at $\pm\qty{35}{GHz}$ give the same.
+(c) In the left pattern the outer parts lie at $\pm\qty{28}{GHz}$, and this is $\frac43\mu_\mathrm{B}B/h$. So $\mu_\mathrm{B}B/h = \qty{21}{GHz}$. With $\qty{14.0}{GHz}$ for each tesla the field is $\qty{1.5}{T}$. In the right pattern the outer parts at $\pm\qty{35}{GHz}$ give the same.
 
-(d) $\qty{21}{GHz}$ is 25 times smaller than $\qty{515}{GHz}$. So the field is weak, though it is as strong as in a hospital scanner.
+(d) $\qty{21}{GHz}$ is about one twenty-fifth of $\qty{515}{GHz}$. So the field is weak, though it is as strong as in a hospital scanner.
 :::

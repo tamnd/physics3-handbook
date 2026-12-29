@@ -12,7 +12,7 @@ Lord Rayleigh used the same idea for strings with an uneven thickness, in his bo
 Llewellyn Thomas was 22 years old and on a visit to Copenhagen when he found the missing factor of one half. Uhlenbeck and Goudsmit had proposed the spin, and the splitting came out twice too large. Pauli took this as a sign that the whole idea was wrong. Thomas saw that the axes of a body on a curved path turn slowly by themselves, as relativity demands. At first nobody believed that relativity could change anything by a factor of two. Pauli gave in after a few weeks.
 :::
 
-The fine structure itself was measured long before it was understood. Around 1890 Michelson saw that the red line of hydrogen is double. Sommerfeld's formula of 1916 fitted, and the agreement was celebrated as a proof of the elliptic orbits. In 1928 Dirac's equation gave the same formula for a completely different reason. The story is a warning. A formula can fit to many digits, and the picture behind it can still be wrong.
+The fine structure itself was measured long before it was understood. In 1887 Michelson and Morley saw from their fringes that the red line of hydrogen is double [@michelson1887b]. Sommerfeld's formula of 1916 fitted, and the agreement was celebrated as a proof of the elliptic orbits. In 1928 Dirac's equation gave the same formula for a completely different reason. The story is a warning. A formula can fit to many digits, and the picture behind it can still be wrong.
 
 ## Uses today
 

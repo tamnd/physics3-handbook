@@ -92,7 +92,7 @@ So the energy depends on $n$ and $j$ only. The states 2s and 2p that shared a le
 The seven parts of the red line of hydrogen. (a) The steps between the levels, drawn as arrows. A step changes $l$ by 1 and $j$ by 0 or 1. (b) The parts at their wavelengths. The height shows the strength. The curve is the sum when each part is as broad as in a lamp at room temperature.
 :::
 
-Look back at the size. The fine structure is smaller than the levels by the factor $\alpha^2 = 5 \times 10^{-5}$. This is where $\alpha$ got its name. Sommerfeld found the same formula in 1916 from ellipses and relativity, without any spin [@sommerfeld1916]. He knew neither the waves nor the spin, and it was a lucky hit. And it is not the end. In 1947 Willis Lamb and Robert Retherford found that $2\mathrm{s}_{1/2}$ lies $\qty{1.06}{GHz}$ above $2\mathrm{p}_{1/2}$ [@lamb1947]. You will see this in the lab. It needs a theory in which the electric field itself obeys quantum mechanics, and that is Volume Q4.
+Look back at the size. The fine structure is smaller than the levels by the factor $\alpha^2 = 5 \times 10^{-5}$. This is where $\alpha$ got its name. Sommerfeld found the same formula in 1916 from ellipses and relativity, without any spin [@sommerfeld1916]. He knew neither the waves nor the spin, and it was a lucky hit. And it is not the end. In 1947 Willis Lamb and Robert Retherford found that $2\mathrm{s}_{1/2}$ lies about $\qty{1}{GHz}$ above $2\mathrm{p}_{1/2}$ [@lamb1947]. Today's value is $\qty{1.058}{GHz}$. You will see this in the lab. It needs a theory in which the electric field itself obeys quantum mechanics, and that is Volume Q4.
 
 ::: check chk:ptb-fine
 1. Which values of $j$ does an electron with $l = 3$ have? How many states belong to each value? Test the sum.

@@ -99,7 +99,7 @@ The shifts of one level of hydrogen against the electric field. For @exr:ptb-fan
 :::
 
 ::: exercise exr:ptb-large-atoms (Atoms as sensors) {level=2 kind=estimation}
-Take hydrogen with $n = 50$. (a) By how much does the highest of its states move in a field of $\qty{1}{V/m}$? Give it in megahertz. (b) Compare with $n = 2$ in the same field. (c) How far is it from $n = 50$ to $n = 51$? At which field does the highest state of $n = 50$ meet the lowest state of $n = 51$? (d) A mobile phone makes a field of about $\qty{10}{V/m}$ close by. What do you conclude for an experiment with such atoms?
+Take hydrogen with $n = 50$. (a) By how much does the highest of its states move in a field of $\qty{1}{V/m}$? Give it in megahertz. (b) Compare with $n = 2$ in the same field. (c) How far is it from $n = 50$ to $n = 51$? At which field does the highest state of $n = 50$ meet the lowest state of $n = 51$? (d) Outdoors, in fair weather, the air holds an electric field of about $\qty{100}{V/m}$. How far would it move the level? What do you conclude for an experiment with such atoms?
 :::
 
 ## Fine structure
