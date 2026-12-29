@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/02-reflection-refraction/notes.md
-source_hash: "6dfe82fc"
+source_hash: "39af1337"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Daniel Colladon cho thấy ánh sáng bị giam trong tia nước ở Geneva nă
 
 ## Đi tiếp đến đâu
 
-Chương 3 áp dụng định luật Snell cho các mặt cong và tìm ảnh của thấu kính và gương cong. Chương 6 tìm xem bề mặt phản xạ bao nhiêu ánh sáng, từ các trường của E1. Chương này cũng cho thấy sóng phản xạ toàn phần lan qua bề mặt một đoạn ngắn. Vì vậy mặt thứ hai đặt sát phía sau sẽ cho ánh sáng đi qua. Chương 13 tìm tốc độ của xung trong thủy tinh, và từ đó tìm độ giãn còn lại trong sợi quang đơn mode. Chương đó cũng giải thích vì sao chiết suất, và do đó góc lệch của lăng kính, phụ thuộc vào màu. Ngoài tập này, F4 xem nguyên lí thời gian ngắn nhất như một đường dừng trong phép tính biến phân. Tổng theo các đường đi của Feynman trở lại trong Q3 dưới dạng tích phân đường. E4 xem sợi quang như ống dẫn sóng, còn B5 dùng sợi quang để nhìn vào bên trong cơ thể.
+Chương 3 áp dụng định luật Snell cho các mặt cong và tìm ảnh của thấu kính và gương cong. Chương 6 tìm xem bề mặt phản xạ bao nhiêu ánh sáng, từ các trường của E1. Chương này cũng cho thấy sóng phản xạ toàn phần lan qua bề mặt một đoạn ngắn. Vì vậy mặt thứ hai đặt sát phía sau sẽ cho ánh sáng đi qua. Chương 13 tìm tốc độ của xung trong thủy tinh, và từ đó tìm độ giãn còn lại trong sợi quang đơn mode (@sec:lim-group). Chương đó cũng giải thích vì sao chiết suất, và do đó góc lệch của lăng kính, phụ thuộc vào màu. Ngoài tập này, F4 xem nguyên lí thời gian ngắn nhất như một đường dừng trong phép tính biến phân. Tổng theo các đường đi của Feynman trở lại trong Q3 dưới dạng tích phân đường. E4 xem sợi quang như ống dẫn sóng, còn B5 dùng sợi quang để nhìn vào bên trong cơ thể.
 
 ## Dữ liệu
 

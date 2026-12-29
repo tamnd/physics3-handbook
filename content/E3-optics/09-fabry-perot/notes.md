@@ -18,7 +18,7 @@ In 1958 Arthur Schawlow and Charles Townes proposed a maser for light built betw
 
 ## Where it goes
 
-Chapter 12 measures spectra with gratings. Their many slits add many beams as an etalon does, with the resolving power $mN$ instead of $m\mathcal{F}$. Chapter 13 explains the index of a material, which sets the contrast of a stack. A quarter-wave stack is the simplest photonic crystal, a material whose index repeats with a period near the wavelength. Q6 treats the laser and its modes with photons.
+Chapter 12 measures spectra with gratings. Their many slits add many beams as an etalon does, with the resolving power $mN$ instead of $m\mathcal{F}$. Chapter 13 explains the index of a material (@sec:lim-lorentz), which sets the contrast of a stack. A quarter-wave stack is the simplest photonic crystal, a material whose index repeats with a period near the wavelength. Q6 treats the laser and its modes with photons.
 
 ## Data
 

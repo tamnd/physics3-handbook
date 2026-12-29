@@ -1,0 +1,9 @@
+# The labels of figs/R1/r1-12-orbit.py in Vietnamese.
+'space station': 'trạm vũ trụ'
+'sum': 'tổng'
+'height': 'độ cao'
+'speed': 'tốc độ'
+'geostationary': 'địa tĩnh'
+'$\text{gain}\;(\mu\mathrm{s/day})$': '$\text{nhanh hơn}\;(\mu\mathrm{s}/\text{ngày})$'
+? 'A graph of the gain of an orbiting clock in microseconds a day against the height of the orbit in thousands of kilometres, from 0 to 40 across and from minus 40 to 70 up. The upper curve, the gain from the height, rises from 0 and levels off toward a dotted line at 60. The lower curve, the loss from the speed, starts at minus 30 and rises toward 0. The accent curve, their sum, starts at minus 30, crosses 0 at about 3.2 and levels off near 50. Dots on it mark the space station near minus 25, GPS at 38.5 and the geostationary orbit at 46.5.'
+: 'Một đồ thị của phần nhanh hơn của một đồng hồ trên quỹ đạo, tính bằng micrô giây mỗi ngày, theo độ cao của quỹ đạo tính bằng nghìn kilômét, từ 0 tới 40 theo phương ngang và từ âm 40 tới 70 theo phương đứng. Đường cong phía trên, phần nhanh hơn do độ cao, tăng từ 0 rồi chững lại, tiến về một đường chấm chấm ở mức 60. Đường cong phía dưới, phần chậm đi do tốc độ, bắt đầu từ âm 30 rồi tăng dần về 0. Đường cong màu nhấn, tổng của chúng, bắt đầu từ âm 30, cắt 0 ở khoảng 3,2 rồi chững lại gần 50. Các chấm trên đường này đánh dấu trạm vũ trụ ở gần âm 25, GPS ở 38,5 và quỹ đạo địa tĩnh ở 46,5.'

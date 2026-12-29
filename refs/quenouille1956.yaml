@@ -1,0 +1,12 @@
+key: quenouille1956
+type: article
+authors: [M. H. Quenouille]
+title: "Notes on Bias in Estimation"
+journal: Biometrika
+volume: 43
+number: 3-4
+year: 1956
+pages: 353-360
+doi: 10.1093/biomet/43.3-4.353
+open: false
+note: Gives the correction of bias by leaving out one observation at a time, which removes the term of order 1/N from the bias of an estimate. F6 Chapter 6 uses it for the jackknife bias in sec:mce-jackknife.

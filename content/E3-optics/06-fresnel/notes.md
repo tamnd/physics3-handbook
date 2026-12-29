@@ -14,7 +14,7 @@ In 1815 David Brewster measured the polarizing angle of many transparent bodies 
 
 ## Where it goes
 
-Brewster's angle polarizes glare and lets a laser keep one polarization (@sec:frs-brewster). The phase of total internal reflection makes the Fresnel rhomb, and its evanescent wave lights a thin layer in microscopes (@sec:frs-tir). Chapter 7 adds the fields reflected by the two faces of a thin film, with the change of sign of $r$ at a denser material. This explains coated lenses and soap bubbles. Chapter 13 lets the index change with the wavelength and become complex in a metal, so that a mirror reflects most of the light. E4 derives the boundary conditions in general, with surface charges and currents.
+Brewster's angle polarizes glare and lets a laser keep one polarization (@sec:frs-brewster). The phase of total internal reflection makes the Fresnel rhomb, and its evanescent wave lights a thin layer in microscopes (@sec:frs-tir). Chapter 7 adds the fields reflected by the two faces of a thin film, with the change of sign of $r$ at a denser material. This explains coated lenses and soap bubbles. Chapter 13 lets the index change with the wavelength (@sec:lim-dispersion) and become complex in a metal, so that a mirror reflects most of the light (@sec:lim-metals). E4 derives the boundary conditions in general, with surface charges and currents.
 
 ## Data
 

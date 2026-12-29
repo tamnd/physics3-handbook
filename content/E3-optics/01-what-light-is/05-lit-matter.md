@@ -11,7 +11,7 @@ The **refractive index** $n$ of a transparent material is the ratio of the speed
 $$ n = \frac{c}{v} . $$ {#eq:lit-index}
 :::
 
-The index has no unit. It is 1 for vacuum, and more than 1 for all common transparent materials. The table gives some values for yellow light. For air the index is so close to 1 that, for most work, light in air moves at $c$. Chapter 2 shows that the index also sets how much a ray bends at a surface, and Chapter 13 shows that it changes a little with the wavelength.
+The index has no unit. It is 1 for vacuum, and more than 1 for all common transparent materials. The table gives some values for yellow light. For air the index is so close to 1 that, for most work, light in air moves at $c$. Chapter 2 shows that the index also sets how much a ray bends at a surface, and Chapter 13 shows that it changes a little with the wavelength (@sec:lim-dispersion).
 
 The table gives the index for yellow light of \qty{589}{nm}, near \qty{20}{°C}, and the speed of light in each material [@haynes2016; @hecht2017].
 
@@ -73,7 +73,7 @@ For air, @eq:lit-maxwell-index works well. The dielectric constant of air at \qt
 The refractive index $n$ of yellow light at \qty{20}{°C} [@haynes2016] against the square root of the dielectric constant $\kappa$ at low frequency and \qty{25}{°C} [@maryott1951], for eleven liquids. The line is $n = \sqrt{\kappa}$. The three liquids with no dipole lie near the line. The polar liquids lie far to the right of it, and water is the farthest.
 :::
 
-The cause is the frequency. E1 measures $\kappa$ in a capacitor, where the field changes slowly or not at all. In a slow field the dipoles of water molecules turn to follow the field, and they give the large $\kappa$. Light changes its field $10^{15}$ times in each second, and the molecules are too heavy to turn so fast. Only the electrons follow, and they give the index. So the index depends on the frequency of the light. Chapter 13 builds this dependence from a model of electrons on springs and shows how it gives the colours of a prism.
+The cause is the frequency. E1 measures $\kappa$ in a capacitor, where the field changes slowly or not at all. In a slow field the dipoles of water molecules turn to follow the field, and they give the large $\kappa$. Light changes its field $10^{15}$ times in each second, and the molecules are too heavy to turn so fast. Only the electrons follow, and they give the index. So the index depends on the frequency of the light. Chapter 13 builds this dependence from a model of electrons on springs (@sec:lim-lorentz) and shows how it gives the colours of a prism (@sec:lim-dispersion).
 
 ::: check chk:lit-matter
 1. Find the speed of light in diamond, with $n = 2.417$.

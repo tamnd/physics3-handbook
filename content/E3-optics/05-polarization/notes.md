@@ -30,7 +30,7 @@ François Arago found in 1809 that the light of the blue sky is polarized. Lord 
 
 ## Where it goes
 
-Chapter 6 derives the Fresnel equations and shows why the glare from a lake is horizontal: at Brewster's angle the reflection of one polarization vanishes. Chapter 13 explains why the sky of @sec:pol-nature is blue, and E4 derives its polarization from the field of a dipole. E4 derives $n_\mathrm{o}$ and $n_\mathrm{e}$ from the dielectric tensor of a crystal. Q6 treats the polarization of a single photon as a state with two levels, written with the same vectors as @tbl:pol-jones-vectors.
+Chapter 6 derives the Fresnel equations and shows why the glare from a lake is horizontal: at Brewster's angle the reflection of one polarization vanishes. Chapter 13 explains why the sky of @sec:pol-nature is blue (@sec:lim-scattering), and E4 derives its polarization from the field of a dipole. E4 derives $n_\mathrm{o}$ and $n_\mathrm{e}$ from the dielectric tensor of a crystal. Q6 treats the polarization of a single photon as a state with two levels, written with the same vectors as @tbl:pol-jones-vectors.
 
 ## Data
 
