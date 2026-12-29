@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng
 source: content/S15-energy-momentum-and-rotation/12-spin-and-angular-momentum/01-amo-angular-momentum.md
-source_hash: "00000000"
+source_hash: "4c2c4d76"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lật ngược một chiếc xe đạp, lấy tay quay bánh trước rồi buô
 
 ## Động lượng của chuyển động quay
 
-Ở Chương 6, động lượng $p = m v$ của một vật, @eq:imp-momentum, cho biết chuyển động của vật khó dừng tới mức nào. Khối lượng lớn hoặc tốc độ lớn cho động lượng lớn. Chuyển động quay cũng có hai phần như vậy. Mômen quán tính $I$ cho biết vật khó quay tới mức nào, còn vận tốc góc $\omega$ cho biết vật quay nhanh tới mức nào. Tích của chúng là **mômen động lượng** của vật quay quanh một trục cố định [@urone2022, Section 10.5]:
+Ở Chương 6, động lượng $p = m v$ của một vật, @eq:imp-momentum, cho biết chuyển động của vật khó dừng tới mức nào. Khối lượng lớn hoặc tốc độ lớn cho động lượng lớn. Chuyển động quay cũng có hai phần như vậy. Mômen quán tính $I$ cho biết khó làm cho vật quay nhanh lên hay chậm lại tới mức nào, còn vận tốc góc $\omega$ cho biết vật quay nhanh tới mức nào. Tích của chúng là **mômen động lượng** của vật quay quanh một trục cố định [@urone2022, Section 10.5]:
 $$ L = I\omega . $$ {#eq:amo-l}
 Mỗi thừa số thay cho một thừa số trong $p = m v$: $I$ thay cho $m$, còn $\omega$ thay cho $v$.
 

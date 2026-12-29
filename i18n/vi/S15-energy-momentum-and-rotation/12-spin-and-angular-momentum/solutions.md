@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/12-spin-and-angular-momentum/solutions.md
-source_hash: "00000000"
+source_hash: "cda49e9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:amo-ready
 1. Lực tác dụng vuông góc, nên cánh tay đòn của nó là cả đoạn \qty{0.40}{m}. Theo @eq:trq-torque, $\tau = \qty{20}{N} \times \qty{0.40}{m} = \qty{8.0}{N m}$.
-2. 60 vòng/phút là một vòng mỗi giây, và một vòng là $2\pi$ rad. Vậy $\omega = 2\pi \times \qty{1}{s^{-1}} = \qty{6.28}{rad/s}$, @eq:rot-period.
+2. 60 rpm là một vòng mỗi giây, và một vòng là $2\pi$ rad. Vậy $\omega = 2\pi \times \qty{1}{s^{-1}} = \qty{6.28}{rad/s}$, @eq:rot-period.
 3. Theo @tbl:moi-shapes, $I = \frac{1}{2} \times \qty{4.0}{kg} \times (\qty{0.10}{m})^2 = \qty{0.020}{kg m^2}$. Theo @eq:moi-krot, $K_\text{rot} = \frac{1}{2} \times \qty{0.020}{kg m^2} \times (\qty{10}{rad/s})^2 = \qty{1.0}{J}$.
 4. Theo @eq:imp-momentum, $p = \qty{0.50}{kg} \times \qty{2.0}{m/s} = \qty{1.0}{kg m/s}$. Hai xe giữ nguyên động lượng này, nên tốc độ của chúng là $\qty{1.0}{kg m/s}/\qty{1.00}{kg} = \qty{1.0}{m/s}$.
 5. Lực tác dụng dọc theo chuyển động, nên $W = \qty{30}{N} \times \qty{0.40}{m} = \qty{12}{J}$.
@@ -48,6 +48,14 @@ reviewed_by: ""
 5. Theo @eq:amo-kepler, $v_2 = \qty{51}{km/s} \times \qty{1.0e8}{km}/\qty{5.0e9}{km} = \qty{1.02}{km/s}$, khoảng \qty{1.0}{km/s}.
 :::
 
+::: answer chk:amo-chair-lab
+1. Mọi phần của vật rắn đều quay với cùng một vận tốc góc. Vì vậy con quay hồi chuyển đọc được cùng một tốc độ quay theo rad/s, dù nó nằm ở chỗ nào trên vật. Điện thoại phải nằm phẳng, với trục z dọc theo trục quay của ghế.
+2. Tỉ số là $2{,}20/1{,}48 = 1{,}49$. $L$ không đổi, nên $I$ chỉ còn $1{,}48/2{,}20 = 0{,}673$ giá trị lúc đầu, khoảng hai phần ba.
+3. $B_\text{out} - B_\text{in} = 2 \times \qty{0.52}{kg} \times \left((\qty{0.70}{m})^2 - (\qty{0.20}{m})^2\right) = \qty{0.47}{kg m^2}$.
+4. Ma sát luôn lấy đi $L$, nên khoảng cách thời gian dài hơn cho số đọc thứ hai thấp hơn và tỉ số thấp hơn. Trong mô hình, ma sát lấy đi \qty{0.10}{kg m^2/s} mỗi giây. Trong \qty{0.8}{s}, lượng này khoảng 1 % của $L$.
+5. Theo @eq:amo-krot, $K_\text{rot} = L^2/(2I) = \frac{1}{2}L\omega$. $L$ không đổi, nên $K_\text{rot}$ tăng tỉ lệ với $\omega$, gấp $2{,}3/1{,}5 = 1{,}53$ lần.
+:::
+
 ## Bài tập
 
 ::: answer exr:amo-car-post
@@ -75,7 +83,7 @@ tức khoảng \qty{1.4e5}{kg m^2/s}. Ô tô đi qua cột đèn ngược chiề
 $$ \Delta t = \frac{\qty{3.0}{kg m^2/s}}{\qty{0.60}{N m}} = \qty{5.0}{s} . $$
 Kiểm tra: theo @eq:moi-second-law, $\alpha = \qty{0.60}{N m}/\qty{0.010}{kg m^2} = \qty{60}{rad/s^2}$. Với gia tốc góc này, cần $300/60 = \qty{5.0}{s}$ để đạt \qty{300}{rad/s}, đúng bằng thời gian ở trên.
 
-(c) Bây giờ mômen lực tổng hợp là $-\qty{0.050}{N m}$, và $\Delta L = 0 - \qty{3.0}{kg m^2/s}$. Vậy $\Delta t = \qty{3.0}{kg m^2/s}/\qty{0.050}{N m} = \qty{60}{s}$. Mômen của lực ma sát chỉ bằng 1/12 mômen lực của động cơ, nên thời gian dừng gấp 12 lần thời gian khởi động.
+(c) Bây giờ mômen lực tổng hợp là $-\qty{0.050}{N m}$, và $\Delta L = 0 - \qty{3.0}{kg m^2/s}$. Vậy $\Delta t = \qty{3.0}{kg m^2/s}/\qty{0.050}{N m} = \qty{60}{s}$. Mômen của lực ma sát chỉ bằng 1/12 mômen lực tổng hợp trong lúc khởi động, nên thời gian dừng gấp 12 lần thời gian khởi động.
 :::
 
 ::: answer exr:amo-merry-go-round
@@ -170,4 +178,99 @@ $$ \frac{1}{2} \times \qty{2.07e11}{m} \times \qty{2.29e9}{m} = \qty{2.37e20}{m^
 (d) Trong cùng thời gian $\Delta t$, hai góc là $v_1\,\Delta t/r_1$ và $v_2\,\Delta t/r_2$. Tỉ số của chúng là
 $$ \frac{v_1\,\Delta t/r_1}{v_2\,\Delta t/r_2} = \frac{v_1}{v_2} \times \frac{r_2}{r_1} . $$
 Theo @eq:amo-kepler, $v_1/v_2 = r_2/r_1$, nên tỉ số bằng $(r_2/r_1)^2$. Với Sao Hoả, $(2{,}49/2{,}07)^2 = 1{,}45$, như ở câu (c). Kiểm tra: tốc độ cho một thừa số $r_2/r_1$, còn khoảng cách ngắn hơn cho thừa số thứ hai.
+:::
+
+::: answer exr:amo-lab-tilt
+(a) \qty{1.93}{rad/s}; (b) \qty{1.50}{rad/s} và \qty{2.17}{rad/s}; (c) 1,45 trong cả hai trường hợp.
+:::
+
+::: solution exr:amo-lab-tilt
+(a) Số đọc là $\qty{2.0}{rad/s} \times \cos 15° = \qty{2.0}{rad/s} \times 0{,}966 = \qty{1.93}{rad/s}$, thấp đi khoảng 3 %.
+
+(b) Mỗi tốc độ quay thật bằng số đọc chia cho $\cos 15°$. Vậy các tốc độ quay thật là $\qty{1.45}{rad/s}/0{,}966 = \qty{1.50}{rad/s}$ và $\qty{2.10}{rad/s}/0{,}966 = \qty{2.17}{rad/s}$.
+
+(c) Hai số đọc cho $2{,}10/1{,}45 = 1{,}45$, và hai tốc độ quay thật cho $2{,}17/1{,}50 = 1{,}45$. Cả hai số đọc đều mang cùng thừa số $\cos 15°$, và thừa số này triệt tiêu trong tỉ số. Bài thực hành chỉ dùng tỉ số, nên một độ nghiêng nhỏ không gây hại, nếu điện thoại không xê dịch trên đùi.
+:::
+
+::: answer exr:amo-lab-friction
+(a) \qty{6.40}{kg m^2/s}; \qty{2.46}{rad/s}; 1,54; (b) \qty{6.64}{kg m^2/s} và \qty{1.66}{rad/s}; \qty{6.10}{kg m^2/s} và \qty{2.35}{rad/s}; (c) 1,41, thấp đi khoảng 8 %; (d) 1,52, thấp đi khoảng 1,3 %.
+:::
+
+::: solution exr:amo-lab-friction
+(a) Theo @eq:amo-l, $L = \qty{4.0}{kg m^2} \times \qty{1.60}{rad/s} = \qty{6.40}{kg m^2/s}$. Khi không có ma sát, $L$ không đổi, nên tốc độ quay khi khép tay là $\qty{6.40}{kg m^2/s}/\qty{2.6}{kg m^2} = \qty{2.46}{rad/s}$. Tỉ số là $4{,}0/2{,}6 = 1{,}54$.
+
+(b) Theo @eq:amo-torque, mômen lực ma sát làm $L$ thay đổi một lượng $\tau\,\Delta t$. Trong \qty{2.0}{s} trước khi khép tay, ma sát lấy đi $\qty{0.12}{N m} \times \qty{2.0}{s} = \qty{0.24}{kg m^2/s}$. Vậy ở số đọc thứ nhất, $L$ là \qty{6.64}{kg m^2/s}, và số đọc là $6{,}64/4{,}0 = \qty{1.66}{rad/s}$. Số đọc thứ hai được lấy \qty{2.5}{s} sau khi bắt đầu khép tay. Trong thời gian này, ma sát lấy đi \qty{0.30}{kg m^2/s}, nên $L = \qty{6.10}{kg m^2/s}$, và số đọc là $6{,}10/2{,}6 = \qty{2.35}{rad/s}$.
+
+(c) Tỉ số là
+$$ \frac{6.10/2.6}{6.64/4.0} = \frac{6.10}{6.64} \times \frac{4.0}{2.6} = 0.919 \times 1.54 = 1.41 . $$
+Phần $L$ bị mất làm tỉ số thấp đi khoảng 8 %.
+
+(d) Lúc này $L$ là \qty{6.412}{kg m^2/s} ở số đọc thứ nhất và \qty{6.328}{kg m^2/s} ở số đọc thứ hai, nên hai số đọc là \qty{1.60}{rad/s} và \qty{2.43}{rad/s}. Tỉ số là $0{,}987 \times 1{,}54 = 1{,}52$, chỉ thấp đi khoảng 1,3 %. Đó là lí do bài thực hành lấy các số đọc ngay trước và ngay sau khi khép tay.
+:::
+
+::: answer exr:amo-lab-second
+(a) \qty{0.44}{kg m^2} và \qty{0.042}{kg m^2}; (b) 1,53; 1,56; 1,65; 1,38; 1,39; 1,51; $k_\text{b} = 1{,}58$, $k_0 = 1{,}43$; (c) \qty{2.5}{kg m^2}; (d) từ khoảng 1,9 đến \qty{3.7}{kg m^2}; (e) \qty{0.64}{kg m^2}.
+:::
+
+::: solution exr:amo-lab-second
+(a) $B_\text{out} = 2 \times \qty{0.52}{kg} \times (\qty{0.65}{m})^2 = \qty{0.44}{kg m^2}$, và $B_\text{in} = 2 \times \qty{0.52}{kg} \times (\qty{0.20}{m})^2 = \qty{0.042}{kg m^2}$.
+
+(b) Các tỉ số của những lần đo có chai là 1,53; 1,56 và 1,65, với trung bình $k_\text{b} = 1{,}58$. Các tỉ số khi không có chai là 1,38; 1,39 và 1,51, với trung bình $k_0 = 1{,}43$.
+
+(c) Theo @eq:amo-chair-i,
+$$ I = \frac{B_\text{out} - k_\text{b} B_\text{in}}{k_\text{b} - k_0} = \frac{0.44 - 1.58 \times 0.042}{1.58 - 1.43}\ \unit{kg m^2} = \frac{0.37}{0.15}\ \unit{kg m^2} = \qty{2.5}{kg m^2} . $$
+
+(d) Hiệu 0,15 có sai số khoảng 0,05, nên nó có thể nằm ở bất kì đâu từ 0,10 đến 0,20. Khi đó $I$ có thể nằm ở bất kì đâu từ $0{,}37/0{,}20$ đến $0{,}37/0{,}10$, tức từ khoảng 1,9 đến \qty{3.7}{kg m^2}. Khoảng này không cân đối quanh 2,5, vì khi mẫu số nhỏ, phân số tăng rất nhanh. Mô hình dùng để mô phỏng lấy \qty{2.4}{kg m^2}, nằm trong khoảng này.
+
+(e) Cách làm bỏ qua hai cánh tay giải $I + B_\text{out} = k_\text{b}(I + B_\text{in})$. Nó cho $I = 0{,}37/(1{,}58 - 1)\ \unit{kg m^2} = \qty{0.64}{kg m^2}$. Cách này gán toàn bộ phần tăng của tốc độ quay cho hai chai. Phần lớn phần tăng đến từ hai cánh tay, nên cách này cho $I$ quá nhỏ.
+:::
+
+::: answer exr:amo-lab-one-bottle
+(a) Xem lời giải; (b) 0,148 với hai chai và 0,075 với một chai; (c) 0,34 và 0,67; (d) \qty{1.8}{kg}.
+:::
+
+::: hint exr:amo-lab-one-bottle
+Với câu (a), lấy cả hai vế trừ đi $k_0(I + B_\text{in})$. Với câu (d), viết $B_\text{out} = 2m \times (\qty{0.70}{m})^2$ và $B_\text{in} = 2m \times (\qty{0.20}{m})^2$, rồi giải ra $m$.
+:::
+
+::: solution exr:amo-lab-one-bottle
+(a) Lấy cả hai vế của $k_0 I + B_\text{out} = k_\text{b}(I + B_\text{in})$ trừ đi $k_0(I + B_\text{in})$. Ta được
+$$ (k_\text{b} - k_0)(I + B_\text{in}) = B_\text{out} - k_0 B_\text{in} . $$
+Chia cả hai vế cho $I + B_\text{in}$.
+
+(b) Với hai chai, $k_\text{b} - k_0 = (0{,}51 - 1{,}40 \times 0{,}042)/(3{,}0 + 0{,}042) = 0{,}451/3{,}04 = 0{,}148$. Một chai có mômen quán tính bằng một nửa, nên $B_\text{out} = \qty{0.255}{kg m^2}$ và $B_\text{in} = \qty{0.021}{kg m^2}$. Khi đó $k_\text{b} - k_0 = 0{,}226/3{,}02 = 0{,}075$, khoảng một nửa giá trị với hai chai.
+
+(c) Phần đó là $0{,}05/0{,}148 = 0{,}34$ với hai chai và $0{,}05/0{,}075 = 0{,}67$ với một chai, khoảng một phần ba và hai phần ba. Với một chai, sai số của kết quả lớn gấp đôi.
+
+(d) Thay $k_\text{b} - k_0 = 0{,}50$ vào kết quả của câu (a):
+$$ 2m\left(0.70^2 - 1.40 \times 0.20^2\right) = 0.50\left(3.0 + 2m \times 0.20^2\right) . $$
+Ta được $0{,}868\,m = 1{,}5 + 0{,}040\,m$, nên $0{,}828\,m = 1{,}5$ và $m = \qty{1.8}{kg}$. Khi đó $k_\text{b} = 1{,}90$. Bắt đầu ở \qty{1.5}{rad/s}, ghế quay với $1{,}5 \times 1{,}90 = \qty{2.85}{rad/s}$ khi khép tay. Giá trị này gần một vòng trong \qty{2}{s}, tức \qty{3.14}{rad/s}, tốc độ quay lớn nhất trong các quy tắc an toàn. Chai \qty{1.8}{kg} cũng khó giữ ở tầm tay dang thẳng trong suốt một lần đo.
+:::
+
+::: answer exr:amo-mis-skaters
+(a) Bằng không; (b) mỗi người \qty{90}{kg m^2/s}, tổng cộng \qty{180}{kg m^2/s}; (c) \qty{2.67}{rad/s}; (d) \qty{6.0}{rad/s}; \qty{240}{J} và \qty{540}{J}.
+:::
+
+::: solution exr:amo-mis-skaters
+(a) Hai động lượng có cùng độ lớn và ngược hướng, nên động lượng tổng bằng không.
+
+(b) Mỗi người cách trục \qty{0.75}{m}, và đó là cánh tay đòn. Theo @eq:amo-point, mỗi người có $L = \qty{60}{kg} \times \qty{2.0}{m/s} \times \qty{0.75}{m} = \qty{90}{kg m^2/s}$. Cả hai người đi qua trục theo cùng một chiều quay, nên hai giá trị cộng lại thành \qty{180}{kg m^2/s}. Các vật đi trên đường thẳng có thể có mômen động lượng, kể cả khi động lượng tổng bằng không.
+
+(c) Không có mômen lực từ bên ngoài, nên $L$ vẫn là \qty{180}{kg m^2/s}. Mỗi người giữ tốc độ \qty{2.0}{m/s} ở cách trục \qty{0.75}{m}, nên $\omega = 2{,}0/0{,}75 = \qty{2.67}{rad/s}$. Kiểm tra: $I = 2 \times \qty{60}{kg} \times (\qty{0.75}{m})^2 = \qty{67.5}{kg m^2}$, và $I\omega = 67{,}5 \times 2{,}67 = \qty{180}{kg m^2/s}$.
+
+(d) Lúc này $I = 2 \times \qty{60}{kg} \times (\qty{0.50}{m})^2 = \qty{30}{kg m^2}$, và theo @eq:amo-conservation, $\omega = 180/30 = \qty{6.0}{rad/s}$. Trước khi kéo vào, $K = 2 \times \frac{1}{2} \times \qty{60}{kg} \times (\qty{2.0}{m/s})^2 = \qty{240}{J}$. Sau đó, theo @eq:amo-krot, $K_\text{rot} = 180^2/(2 \times 30)\ \unit{J} = \qty{540}{J}$. Cánh tay của hai người thực hiện công \qty{300}{J}.
+:::
+
+::: answer exr:amo-mis-wheel
+(a) \qty{1.2}{kg m^2/s}; \qty{-0.013}{N m}; (b) \qty{0.80}{kg m^2/s} và \qty{8.0}{rad/s}; (c) \qty{0.013}{N m}; bằng không; (d) xem lời giải.
+:::
+
+::: solution exr:amo-mis-wheel
+(a) Theo @eq:amo-l, $L = \qty{0.10}{kg m^2} \times \qty{12}{rad/s} = \qty{1.2}{kg m^2/s}$. Theo @eq:amo-torque, mômen của lực ma sát là $\Delta L/\Delta t = -\qty{1.2}{kg m^2/s}/\qty{90}{s} = -\qty{0.0133}{N m}$, khoảng \qty{-0.013}{N m}.
+
+(b) Trong \qty{30}{s}, ma sát lấy đi $\qty{0.0133}{N m} \times \qty{30}{s} = \qty{0.40}{kg m^2/s}$. Vậy $L = \qty{0.80}{kg m^2/s}$, và $\omega = 0{,}80/0{,}10 = \qty{8.0}{rad/s}$.
+
+(c) Khi bánh xe quay đều, $L$ không thay đổi, nên mômen lực tổng hợp bằng không. Động cơ phải cho $+\qty{0.013}{N m}$ để triệt tiêu mômen của lực ma sát.
+
+(d) Mômen lực của động cơ không giữ cho bánh xe quay, vì nó chỉ triệt tiêu mômen của lực ma sát. Khi không có ma sát, bánh xe không cần mômen lực nào và vẫn tiếp tục quay. Mômen lực làm thay đổi $L$; muốn giữ nguyên $L$ thì không cần mômen lực.
 :::

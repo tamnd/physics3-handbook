@@ -1,7 +1,7 @@
 ---
 title: Sự bảo toàn
 source: content/S15-energy-momentum-and-rotation/12-spin-and-angular-momentum/02-amo-conservation.md
-source_hash: "00000000"
+source_hash: "251dea68"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Trên mặt băng, điều kiện này được thoả mãn tới mức nào? Ma
 
 ## Vận động viên nhảy cầu và con mèo
 
-Vận động viên nhảy cầu ở phần mở đầu dùng cùng định luật đó, @fig:amo-diver. Trên không, trọng lượng không gây ra mômen lực đối với khối tâm, nên mômen động lượng của vận động viên giữ nguyên. Một ước lượng thô với các giá trị làm tròn cho thấy độ lớn của hiệu ứng. Lấy vận động viên \qty{60}{kg}, cao \qty{1.7}{m}. Ở tư thế duỗi thẳng, thân thẳng, hãy coi vận động viên là một thanh mỏng quay quanh trung điểm. Gọi chiều dài thanh là $\ell$, vì giờ đây $L$ là mômen động lượng. Theo @tbl:moi-shapes, $I = \frac{1}{12} m \ell^2 = \frac{1}{12} \times \qty{60}{kg} \times (\qty{1.7}{m})^2 \approx \qty{14}{kg m^2}$. Ở tư thế bó gối, hãy coi vận động viên là một quả cầu đặc bán kính \qty{0.38}{m}, cỡ thân người khi bó gối. Khi đó $I = \frac{2}{5} m r^2 \approx \qty{3.5}{kg m^2}$. Tư thế bó gối làm $I$ chỉ còn khoảng 1/4, nên vận động viên quay nhanh gấp khoảng bốn lần. Tốc độ quay \qty{2}{rad/s} ở tư thế duỗi thẳng trở thành khoảng \qty{8}{rad/s}, hơn một vòng mỗi giây. Trước khi chạm nước, vận động viên duỗi người ra, $I$ lại tăng, và chuyển động quay chậm lại.
+Vận động viên nhảy cầu ở phần mở đầu dùng cùng định luật đó, @fig:amo-diver. Trên không, trọng lượng không gây ra mômen lực đối với khối tâm, nên mômen động lượng của vận động viên giữ nguyên. Một ước lượng thô với các giá trị làm tròn cho thấy độ lớn của hiệu ứng. Lấy vận động viên \qty{60}{kg}, cao \qty{1.7}{m}. Ở tư thế duỗi thẳng, hãy coi vận động viên là một thanh mỏng quay quanh trung điểm. Gọi chiều dài thanh là $\ell$, vì giờ đây $L$ là mômen động lượng. Theo @tbl:moi-shapes, $I = \frac{1}{12} m \ell^2 = \frac{1}{12} \times \qty{60}{kg} \times (\qty{1.7}{m})^2 \approx \qty{14}{kg m^2}$. Ở tư thế bó gối, hãy coi vận động viên là một quả cầu đặc bán kính \qty{0.38}{m}, cỡ thân người khi bó gối. Khi đó $I = \frac{2}{5} m r^2 \approx \qty{3.5}{kg m^2}$. Tư thế bó gối làm $I$ chỉ còn khoảng 1/4, nên vận động viên quay nhanh gấp khoảng bốn lần. Tốc độ quay \qty{2}{rad/s} ở tư thế duỗi thẳng trở thành khoảng \qty{8}{rad/s}, hơn một vòng mỗi giây. Trước khi chạm nước, vận động viên duỗi người ra, $I$ lại tăng, và chuyển động quay chậm lại.
 
 ::: figure fig:amo-diver {fig=s15-12-diver width=0.85}
 Vận động viên nhảy cầu trên không, với trục quay đi qua giữa thân. (a) Ở tư thế duỗi thẳng, phần lớn khối lượng ở xa trục quay. (b) Ở tư thế bó gối, khối lượng ở gần trục quay. Mỗi mũi tên cong cho biết góc quay được trong cùng một khoảng thời gian ngắn. Hãy nhìn xem ở tư thế bó gối, vận động viên quay được xa hơn bao nhiêu.

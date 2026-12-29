@@ -28,7 +28,7 @@ The bottom of this fraction, $k_\text{b} - k_0$, is small: about 0.15 in the mod
 
 *Kit.* A swivel chair that turns freely, and two bottles of \qty{0.5}{L} of water with closed caps, about \qty{0.52}{kg} each. A phone with phyphox, a tape measure, a helper, and a clear floor at least \qty{2}{m} round the chair.
 
-*Set-up.* Sit upright on the chair, and lay the phone flat on your knee with its screen up, as in @fig:amo-chair. Measure $r$ from the column of the chair to the middle of a bottle, with your arms out and with the bottles at your chest.
+*Set-up.* Sit upright on the chair, and lay the phone flat on your knee with its screen up, as in @fig:amo-chair. Put a cloth or a non-slip mat under the phone, or tuck it under a band round the leg, so that it cannot slide but still lies flat. Keep your legs still during a run, because they change $I$ too. Measure $r$ from the column of the chair to the middle of a bottle, with your arms out and with the bottles at your chest.
 
 ::: figure fig:amo-chair {fig=s15-12-chair width=0.9 interactive=amo-chair}
 A person on a swivel chair, with a bottle in each hand (not to scale). (a) Arms out: each bottle is \qty{0.70}{m} from the axis. (b) Arms in: each bottle is \qty{0.20}{m} from the axis. Look at the phone: it lies flat on a knee, away from the axis, with its $z$ axis up.
@@ -38,8 +38,8 @@ A person on a swivel chair, with a bottle in each hand (not to scale). (a) Arms 
 
 1. Write down your prediction. How much faster does the chair turn with your arms in, with bottles and without?
 2. In phyphox, open "Gyroscope (Rotation Rate)". Turn the chair slowly counterclockwise by hand, seen from above, and check that $\omega_z$ is positive.
-3. Hold the bottles with your arms out. The helper turns the chair to about one turn in \qty{4}{s} and lets go, and you lift your feet.
-4. Start the recording. After \qty{3}{s}, pull the bottles to your chest in about half a second, and hold them there for \qty{4}{s}. Then push them out again and hold for \qty{4}{s}, and the helper stops the chair.
+3. Start the recording, or let the helper start it. Then take the bottles and hold them with your arms out. The helper turns the chair to about one turn in \qty{4}{s} and lets go, and you lift your feet.
+4. After \qty{3}{s} of turning, pull the bottles to your chest in about half a second, and hold them there for \qty{4}{s}. Then push them out again and hold for \qty{4}{s}. The helper stops the chair, and the recording is stopped after the chair stands still.
 5. Do steps 3 and 4 three times. Then do them three times without bottles, with the same arm motion and closed fists.
 6. On each trace, read $\omega_\text{out}$ immediately before the jump and $\omega_\text{in}$ immediately after it, and find the ratio $\omega_\text{in}/\omega_\text{out}$.
 7. Find the mean ratio $k_\text{b}$ with bottles and the mean ratio $k_0$ without bottles. Put them in @eq:amo-chair-i.
@@ -74,9 +74,9 @@ The simulated trace of run 1 of @tbl:amo-lab-readings, one reading every \qty{0.
 
 The chair turns faster each time the bottles come in, and slower each time they go out. Most of the jump comes from the arms: without bottles the ratio is already 1.40, and the bottles add only 0.10 to it.
 
-The difference of 0.10 is good to about 0.05, so $I = \qty{4.5}{kg m^2}$ is good only to about a half. It lies anywhere from about 2 to \qty{7}{kg m^2}, and the model value of \qty{3.0}{kg m^2} lies inside this range. The method that leaves out the arms gives \qty{0.89}{kg m^2}, far below the range.
+The difference of 0.10 is good to about 0.05, so it lies anywhere from 0.05 to 0.15. The top of the fraction is \qty{0.447}{kg m^2}, so $I$ lies anywhere from $0.447/0.15$ to $0.447/0.05$, or from about 3 to \qty{9}{kg m^2}. The range is not even about 4.5: as the bottom of a fraction comes near zero, the fraction grows fast, so the upper end of the range is long. The model value of \qty{3.0}{kg m^2} lies just at the lower end of this range. The method that leaves out the arms gives \qty{0.89}{kg m^2}, far below it.
 
-Arms that do not go fully out or fully in lower the ratio. So does a body that leans away from the axis during the pull, and so do feet that touch the floor. If a fault lowers only $k_\text{b}$, the value of $I$ comes out too large. If it lowers $k_0$ by the same amount, it cancels in the difference. A phone that is not flat reads low by the same share before and after the pull, so the ratio does not change.
+Arms that do not go fully out or fully in lower the ratio. So does a body that leans away from the axis during the pull, and so do feet that touch the floor. If a fault lowers only $k_\text{b}$, the value of $I$ comes out too large. If it lowers both ratios by the same amount, it cancels in the difference. A phone that is not flat reads low by the same share before and after the pull, so the ratio does not change.
 
 The energy grows too. In the model at \qty{1.50}{rad/s}, $I$ falls from 4.71 to \qty{3.04}{kg m^2}, and $L = \qty{7.06}{kg m^2/s}$. By @eq:amo-krot, $K_\text{rot}$ rises from \qty{5.3}{J} to \qty{8.2}{J}, and the arms do \qty{2.9}{J} of work, as in @sec:amo-spin-energy.
 

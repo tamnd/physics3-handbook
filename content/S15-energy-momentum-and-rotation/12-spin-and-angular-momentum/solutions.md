@@ -79,7 +79,7 @@ or about \qty{1.4e5}{kg m^2/s}. The car passes the post counterclockwise, so $L$
 $$ \Delta t = \frac{\qty{3.0}{kg m^2/s}}{\qty{0.60}{N m}} = \qty{5.0}{s} . $$
 Check: by @eq:moi-second-law, $\alpha = \qty{0.60}{N m}/\qty{0.010}{kg m^2} = \qty{60}{rad/s^2}$. At this rate, \qty{300}{rad/s} takes $300/60 = \qty{5.0}{s}$, the same time.
 
-(c) Now the net torque is $-\qty{0.050}{N m}$, and $\Delta L = 0 - \qty{3.0}{kg m^2/s}$. So $\Delta t = \qty{3.0}{kg m^2/s}/\qty{0.050}{N m} = \qty{60}{s}$. The friction torque is a twelfth of the torque of the motor, so the stop takes twelve times as long as the start.
+(c) Now the net torque is $-\qty{0.050}{N m}$, and $\Delta L = 0 - \qty{3.0}{kg m^2/s}$. So $\Delta t = \qty{3.0}{kg m^2/s}/\qty{0.050}{N m} = \qty{60}{s}$. The friction torque is only 1/12 of the net torque during the start, so the stop takes 12 times as long as the start.
 :::
 
 ::: answer exr:amo-merry-go-round
@@ -205,7 +205,7 @@ The loss of $L$ makes the ratio about 8 % low.
 :::
 
 ::: answer exr:amo-lab-second
-(a) \qty{0.44}{kg m^2} and \qty{0.042}{kg m^2}; (b) 1.53, 1.56, 1.65, 1.38, 1.39, 1.51; $k_\text{b} = 1.58$, $k_0 = 1.43$; (c) \qty{2.5}{kg m^2}; (d) to about a third, from about 1.7 to \qty{3.3}{kg m^2}; (e) \qty{0.64}{kg m^2}.
+(a) \qty{0.44}{kg m^2} and \qty{0.042}{kg m^2}; (b) 1.53, 1.56, 1.65, 1.38, 1.39, 1.51; $k_\text{b} = 1.58$, $k_0 = 1.43$; (c) \qty{2.5}{kg m^2}; (d) from about 1.9 to \qty{3.7}{kg m^2}; (e) \qty{0.64}{kg m^2}.
 :::
 
 ::: solution exr:amo-lab-second
@@ -216,7 +216,7 @@ The loss of $L$ makes the ratio about 8 % low.
 (c) By @eq:amo-chair-i,
 $$ I = \frac{B_\text{out} - k_\text{b} B_\text{in}}{k_\text{b} - k_0} = \frac{0.44 - 1.58 \times 0.042}{1.58 - 1.43}\ \unit{kg m^2} = \frac{0.37}{0.15}\ \unit{kg m^2} = \qty{2.5}{kg m^2} . $$
 
-(d) The difference 0.15 is good to about 0.05, a third of its value. So $I$ is good to about a third too, about \qty{0.8}{kg m^2}, and lies from about 1.7 to \qty{3.3}{kg m^2}. The model behind the simulation used \qty{2.4}{kg m^2}, inside this range.
+(d) The difference 0.15 is good to about 0.05, so it lies anywhere from 0.10 to 0.20. Then $I$ lies anywhere from $0.37/0.20$ to $0.37/0.10$, or from about 1.9 to \qty{3.7}{kg m^2}. The range is not even about 2.5, because a small bottom makes the fraction grow fast. The model behind the simulation used \qty{2.4}{kg m^2}, inside this range.
 
 (e) The method that leaves out the arms solves $I + B_\text{out} = k_\text{b}(I + B_\text{in})$. It gives $I = 0.37/(1.58 - 1)\ \unit{kg m^2} = \qty{0.64}{kg m^2}$. This method gives all of the rise in the rate to the bottles. Most of the rise comes from the arms, so the method finds $I$ far too small.
 :::

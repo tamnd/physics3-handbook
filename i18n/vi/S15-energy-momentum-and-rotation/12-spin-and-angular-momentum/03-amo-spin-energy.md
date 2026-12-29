@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của vòng xoay
 source: content/S15-energy-momentum-and-rotation/12-spin-and-angular-momentum/03-amo-spin-energy.md
-source_hash: "00000000"
+source_hash: "12868a52"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Vật quay quanh một trục cố định có động năng quay như ở @eq:m
 $$ K_\text{rot} = \frac{1}{2} I\omega^2 = \frac{1}{2} I \left(\frac{L}{I}\right)^2 = \frac{L^2}{2I} . $$ {#eq:amo-krot}
 Ở đây $I$ và $L$ được lấy đối với cùng một trục.
 
-Khi không có mômen lực tổng hợp từ bên ngoài, $L$ không đổi, theo @eq:amo-conservation. Khi đó tử số của phân số trong @eq:amo-krot không đổi, và chỉ có $I$ ở mẫu số thay đổi. $I$ giảm đi bao nhiêu lần thì $K_\text{rot}$ tăng lên bấy nhiêu lần. Vậy mômen động lượng được bảo toàn, nhưng động năng quay thì không. Chương 7 đã gặp một sự khác biệt cùng loại: trong va chạm mềm, động lượng không đổi, còn động năng bị mất đi, @sec:mom-sticky. Trong vòng xoay, động năng lại tăng thêm.
+Khi không có mômen lực tổng hợp từ bên ngoài, $L$ không đổi, theo @eq:amo-conservation. Khi đó tử số của phân số trong @eq:amo-krot không đổi, và chỉ có $I$ ở mẫu số thay đổi. Khi $I$ chỉ còn $1/n$ giá trị lúc đầu, $K_\text{rot}$ tăng gấp $n$ lần. Chẳng hạn, $I$ chỉ còn 1/3,5 thì $K_\text{rot}$ tăng gấp 3,5 lần. Vậy mômen động lượng được bảo toàn, nhưng động năng quay thì không. Chương 7 đã gặp một sự khác biệt cùng loại: trong va chạm mềm, động lượng không đổi, còn động năng bị mất đi, @sec:mom-sticky. Trong vòng xoay, động năng lại tăng thêm.
 
 ::: example ex:amo-skater-energy (Năng lượng của vận động viên trượt băng)
 Vận động viên trượt băng ở @ex:amo-skater khép tay lại. Không có mômen lực tổng hợp từ bên ngoài đối với trục của vòng xoay. Tìm động năng quay khi dang tay và khi khép tay.
@@ -39,7 +39,7 @@ Kiểm tra: @eq:moi-krot với $\omega_2 = \qty{22.0}{rad/s}$ cũng cho $\frac{1
 @fig:amo-skater đặt bốn đại lượng cạnh nhau. Hai thanh của $L$ dài bằng nhau, còn các thanh của $\omega$ và $K_\text{rot}$ dài ra gấp 3,5 lần. Trong hình động, bạn khép tay vào và dang tay ra, và $I$, $\omega$, $L$, $K_\text{rot}$ thay đổi theo.
 
 ::: figure fig:amo-skater {fig=s15-12-skater width=0.9 interactive=amo-skater}
-Vận động viên trượt băng ở @ex:amo-skater-energy nhìn từ trên xuống, (a) khi dang tay và (b) khi khép tay. Dưới mỗi hình có các thanh $I$, $\omega$, $L$ và $K_\text{rot}$. Hãy nhìn các thanh của $L$: chúng như nhau. Thanh của $I$ ngắn đi bao nhiêu lần thì các thanh của $\omega$ và $K_\text{rot}$ dài ra bấy nhiêu lần.
+Vận động viên trượt băng ở @ex:amo-skater-energy nhìn từ trên xuống, (a) khi dang tay và (b) khi khép tay. Dưới mỗi hình có các thanh $I$, $\omega$, $L$ và $K_\text{rot}$. Hãy nhìn các thanh của $L$: chúng như nhau. Thanh của $I$ chỉ còn 1/3,5, còn các thanh của $\omega$ và $K_\text{rot}$ dài ra gấp 3,5 lần.
 :::
 
 ## Công của hai cánh tay

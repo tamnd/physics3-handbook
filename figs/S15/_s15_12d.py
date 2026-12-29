@@ -185,10 +185,13 @@ assert (s(LAB_K1, ".2f"), s(LAB_K0, ".2f"), s(LAB_K1 - LAB_K0, ".2f")) == ("1.50
 assert s(LAB_I, ".1f") == "4.5" and s((0.51 - 1.50 * 0.042) / 0.10, ".1f") == "4.5"
 assert s(LAB_NAIVE, ".2f") == "0.89" and s((0.51 - 1.50 * 0.042) / 0.50, ".2f") == "0.89"
 assert min(LAB_W0S) >= 1.4 and max(LAB_W0S) <= 1.6
-# "What the lab shows": the difference 0.10 good to 0.05, I good to about a half: 4.5 +- 2.2, about 2 to 7
+# "What the lab shows": the difference 0.10 good to 0.05, so 0.05 to 0.15; I = 0.447/difference, about 3 to 9
 LAB_SHARE = MTH_ERRD / (LAB_K1 - LAB_K0)
-assert abs(LAB_SHARE - 0.5) < 0.03 and round(LAB_I * (1 - LAB_SHARE)) == 2 and round(LAB_I * (1 + LAB_SHARE)) == 7
-assert LAB_I * (1 - LAB_SHARE) < CH_I0 < LAB_I * (1 + LAB_SHARE) and LAB_NAIVE < LAB_I * (1 - LAB_SHARE)
+assert abs(LAB_SHARE - 0.5) < 0.03
+assert s(0.51 - 1.50 * 0.042, ".3f") == "0.447" and round(0.447 / 0.15) == 3 and round(0.447 / 0.05) == 9
+_lab_lo = LAB_I * (LAB_K1 - LAB_K0) / (LAB_K1 - LAB_K0 + MTH_ERRD)
+_lab_hi = LAB_I * (LAB_K1 - LAB_K0) / (LAB_K1 - LAB_K0 - MTH_ERRD)
+assert round(_lab_lo) == 3 and round(_lab_hi) == 9 and abs(_lab_lo - CH_I0) < 0.1 and LAB_NAIVE < _lab_lo
 # friction lowers each ratio by about LAB_FRIC, and the difference by far less
 _f1 = CH_TAU_F * (CH_PULL + 0.2)
 _bias1 = CH_K1 * _f1 / (CH_I_OUT * CH_W0)
@@ -310,8 +313,9 @@ assert abs(SC_I - SC_I0) < 0.05 / 0.15 * SC_I
 # numbers printed only in the solutions of the lab and misconception problems
 assert (s(FR_TAU * 2.0, ".2f"), s(FR_TAU * (FR_PULL + 2.0), ".2f"), s(FR_LB1 / FR_I1, ".2f"),
         s(FR_LA1 / FR_I2, ".2f")) == ("0.24", "0.30", "1.60", "2.43")
-assert (s(0.44 - 1.58 * 0.042, ".2f"), s((0.44 - 1.58 * 0.042) / 0.15, ".1f"), s(2.5 - 0.8, ".1f"),
-        s(2.5 + 0.8, ".1f"), s(0.37 / 0.58, ".2f")) == ("0.37", "2.5", "1.7", "3.3", "0.64")
+assert (s(0.44 - 1.58 * 0.042, ".2f"), s((0.44 - 1.58 * 0.042) / 0.15, ".1f"), s((0.44 - 1.58 * 0.042) / 0.20, ".1f"),
+        s((0.44 - 1.58 * 0.042) / 0.10, ".1f"), s(0.37 / 0.58, ".2f")) == ("0.37", "2.5", "1.9", "3.7", "0.64")
+assert (SC_BO_T - SC_MK1 * 0.042) / 0.20 < SC_I0 < (SC_BO_T - SC_MK1 * 0.042) / 0.10
 assert (s(0.51 - 1.40 * 0.042, ".3f"), s(0.255 - 1.40 * 0.021, ".3f")) == ("0.451", "0.226")
 assert (s(2 * (0.70 ** 2 - 1.40 * 0.20 ** 2), ".3f"), s(2 * (0.70 ** 2 - 1.40 * 0.20 ** 2) - 0.50 * 2 * 0.20 ** 2, ".3f"),
         s(2 * math.pi / 2, ".2f")) == ("0.868", "0.828", "3.14")
