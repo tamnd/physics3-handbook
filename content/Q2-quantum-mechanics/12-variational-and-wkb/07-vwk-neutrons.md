@@ -34,7 +34,7 @@ A neutron over a mirror. The black line is its weight, $U = mgz$. For the first 
 
 The energies are tiny. A neutron has $mg = \qty{0.103}{peV}$ for each micrometre, so the lowest level is at $\qty{1.4}{peV}$. That is a millionth of a millionth of an electronvolt. The neutron meets the mirror with $\qty{1.6}{cm/s}$, about 300 times a second.
 
-::: note {for=why}
+::: note {for=history}
 Why a neutron? An electron would be lighter, and its lowest bounce would be $\qty{2}{mm}$ high. But an electron has a charge. A field of $\qty{6e-11}{V/m}$ pulls it as strongly as its weight, and no box is that free of fields. An atom has no charge, but it sticks to the surface. A neutron has no charge, and it hardly feels the surface before it touches it. A heavy body does not work either. The heights go with $m^{-2/3}$. For a ball of 1 gram the lowest bounce is $\qty{2e-21}{m}$ high.
 :::
 

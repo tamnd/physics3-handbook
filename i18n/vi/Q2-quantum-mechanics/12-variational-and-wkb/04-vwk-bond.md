@@ -1,7 +1,7 @@
 ---
 title: Một electron, hai proton
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/04-vwk-bond.md
-source_hash: "77985d60"
+source_hash: "8250ecf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Vậy cả hai câu trả lời đều có chỗ của mình. Việc dùng chung
 
 Phân tử trung hoà $\mathrm{H_2}$ có electron thứ hai. Nó vào được cùng orbital $\psi_+$, nếu spin của nó ngược lại. Hai electron giữ tốt hơn một, dù chúng đẩy nhau. Liên kết ngắn hơn, chỉ $\qty{0.074}{nm}$, và cần $\qty{4.48}{eV}$ để phá vỡ nó [@huber1979].
 
-::: figure fig:vwk-filling {fig=q2-12-filling width=0.9}
+::: figure fig:vwk-filling {fig=q2-12-filling width=1}
 Hai orbital của một phân tử có hai nguyên tử giống nhau, chứa từ một đến bốn electron. Các mũi tên chỉ spin. Một electron ở orbital dưới thì liên kết, còn ở orbital trên thì xua hai nguyên tử ra xa.
 :::
 
