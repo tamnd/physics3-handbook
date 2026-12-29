@@ -36,7 +36,7 @@ Its root is $\qty{12.7}{nV/\sqrt{Hz}}$, so a band of $\qty{1}{Hz}$ holds $\qty{1
 *Check.* The units: $\mathrm{J} = \mathrm{V\,A\,s}$ and $\mathrm{Ω} = \mathrm{V/A}$, so $\mathrm{J\,Ω} = \mathrm{V^2\,s} = \mathrm{V^2/Hz}$. The band grew ten thousand times, but the rms value only a hundred times, as for any white noise.
 :::
 
-Cooling helps less than you might hope. In melting ice, at $\qty{273}{K}$, the same resistor gives $\qty{12.3}{nV/\sqrt{Hz}}$, only 3.5 % less in rms. In liquid nitrogen, at $\qty{77}{K}$, it gives $\qty{6.5}{nV/\sqrt{Hz}}$, half the value at room temperature. The lab of this chapter uses the ice: a change of 7 % in the mean square is small, but it is enough to show that the noise follows the temperature.
+Does cooling help much? It helps less than you might hope. In melting ice, at $\qty{273}{K}$, the same resistor gives $\qty{12.3}{nV/\sqrt{Hz}}$, only 3.5 % less in rms. In liquid nitrogen, at $\qty{77}{K}$, it gives $\qty{6.5}{nV/\sqrt{Hz}}$, half the value at room temperature. The lab of this chapter uses the ice: a change of 7 % in the mean square is small, but it is enough to show that the noise follows the temperature.
 
 ## A model of a noisy resistor
 
@@ -46,7 +46,7 @@ For a circuit, a noisy resistor is a noiseless resistor with a source of noise i
 (a) A real resistor, noisy. (b) Thévenin's model: a noiseless $R$ in series with a noise voltage of spectral density $4k_\mathrm{B}TR$. (c) Norton's model: a noiseless $R$ in parallel with a noise current of spectral density $4k_\mathrm{B}T/R$. For $\qty{10}{kΩ}$ at $\qty{20}{°C}$ the sources are $\qty{12.7}{nV/\sqrt{Hz}}$ and $\qty{1.27}{pA/\sqrt{Hz}}$.
 :::
 
-The current form shows something the voltage form hides. A larger resistor has a larger noise voltage but a smaller noise current. A circuit that reads a current, like the photodiode amplifier of @sec:opa-transimpedance, wants its resistor large, not small.
+Which form should you use? The current form shows something the voltage form hides. A larger resistor has a larger noise voltage but a smaller noise current. A circuit that reads a current, like the photodiode amplifier of @sec:opa-transimpedance, wants its resistor large, not small.
 
 Two resistors in series have independent sources, so their mean squares add by @eq:nse-quadrature: $4k_\mathrm{B}T(R_1 + R_2)$. That is the noise of one resistor of $R_1 + R_2$, as it must be. Two resistors in parallel give the noise of their parallel value: two of $\qty{10}{kΩ}$ make $\qty{9.0}{nV/\sqrt{Hz}}$, the noise of $\qty{5}{kΩ}$. Only the resistance at the terminals counts, not the parts it is made of.
 

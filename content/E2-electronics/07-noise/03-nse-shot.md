@@ -23,7 +23,7 @@ $$ S_I = 2eI , \qquad i_\mathrm{rms} = \sqrt{2eI\,\Delta f} . $$ {#eq:nse-shot}
 The **shot noise** of a current $I$ made of charges $e$ that cross a barrier independently is a white noise with the spectral density $S_I = 2eI$.
 :::
 
-The noise grows as the square root of the current, and so its share of the current falls. In a band $\Delta f$ the relative noise is $\sqrt{2e\,\Delta f/I}$. A current of $\qty{1}{nA}$ in $\qty{20}{kHz}$ carries 0.25 % of noise. A current of $\qty{1}{pA}$ carries 8 %.
+How large is it beside the current itself? The noise grows as the square root of the current, and so its share of the current falls. In a band $\Delta f$ the relative noise is $\sqrt{2e\,\Delta f/I}$. A current of $\qty{1}{nA}$ in $\qty{20}{kHz}$ carries 0.25 % of noise. A current of $\qty{1}{pA}$ carries 8 %.
 
 ::: example ex:nse-shot-microamp (The shot noise of a photodiode current)
 *Problem.* A photodiode in light gives a current of $\qty{1.0}{\mu A}$. A transimpedance amplifier turns it into a voltage with a resistor of $R = \qty{1.0}{MΩ}$ (@sec:opa-transimpedance). Find the shot noise of the current in a band of $\qty{20}{kHz}$, and compare it with the Johnson noise of the resistor at $\qty{20}{°C}$.

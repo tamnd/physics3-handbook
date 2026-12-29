@@ -16,7 +16,7 @@ For a voltage whose mean is zero, the rms value is the standard deviation $\sigm
 
 The histogram in @fig:nse-trace (b) has the shape of a bell. The noise of a resistor is the sum of a vast number of small pushes by single electrons, each one independent of the others. A sum of many small independent parts always gives that shape, the normal distribution, the bell curve of repeated measurements in F2. So 68 % of the samples lie within $\pm\sigma$, 95 % within $\pm 2\sigma$, and 99.7 % within $\pm 3\sigma$.
 
-That gives a rule for the screen of an oscilloscope. The trace looks about $6\sigma$ tall from top to bottom, since larger swings are rare. A noise of $\qty{18}{mV}$ rms looks like a band about $\qty{110}{mV}$ high. The rule works in reverse too: a noisy trace about $\qty{60}{mV}$ high has an rms value near $\qty{10}{mV}$. It is a rough rule, since a longer look finds rarer and larger peaks.
+How tall does such a noise look on the screen of an oscilloscope? The trace looks about $6\sigma$ tall from top to bottom, since larger swings are rare. A noise of $\qty{18}{mV}$ rms looks like a band about $\qty{110}{mV}$ high. The rule works in reverse too: a noisy trace about $\qty{60}{mV}$ high has an rms value near $\qty{10}{mV}$. It is a rough rule, since a longer look finds rarer and larger peaks.
 
 ## Adding noises
 
@@ -102,7 +102,7 @@ A sound card can record noise for a few seconds, and a program turns the record 
 The spectral density of a white noise of $\qty{12.7}{nV/\sqrt{Hz}}$, found from a simulated record in segments of $\qty{0.1}{s}$, with bins of $\qty{10}{Hz}$. (a) One segment: the values scatter by about their own size. (b) The mean of 20 segments, a record of $\qty{2}{s}$: the scatter falls to about 22 %. (c) The mean of 400 segments: about 5 %. The dashed line is the true density. In the moving figure you set the number of segments and their length.
 :::
 
-The spectrum of one segment is a poor estimate. @fig:nse-welch (a) shows why: each bin of a noise scatters by about its own size, however long the segment. A longer segment gives narrower bins, not steadier ones. What helps is to average the spectra of many segments. The scatter of the mean of $M$ segments falls as $1/\sqrt{M}$: 22 % for 20 segments and 5 % for 400. This is Welch's method, and every program that shows a noise spectrum uses it. The lab of this chapter finds Boltzmann's constant from such a mean.
+How good is the spectrum of one segment? @fig:nse-welch (a) shows that it is poor: each bin of a noise scatters by about its own size, however long the segment. A longer segment gives narrower bins, not steadier ones. What helps is to average the spectra of many segments. The scatter of the mean of $M$ segments falls as $1/\sqrt{M}$: 22 % for 20 segments and 5 % for 400. This is Welch's method, and every program that shows a noise spectrum uses it. The lab of this chapter finds Boltzmann's constant from such a mean.
 
 ::: check chk:nse-describing
 1. A noise looks about $\qty{30}{mV}$ high on an oscilloscope. Estimate its rms value.

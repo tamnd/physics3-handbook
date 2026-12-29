@@ -30,7 +30,7 @@ In the band of hearing it hardly counts. For the amplifier of @fig:nse-flicker, 
 
 For slow signals it rules. A thermometer, a strain gauge or a scale is read below $\qty{10}{Hz}$. From $\qty{0.1}{Hz}$ to $\qty{10}{Hz}$ the white part of the same amplifier gives $\qty{25}{nV}$, but the $1/f$ part gives $\qty{171}{nV}$. Data sheets quote the noise of this band for that reason.
 
-Waiting longer does not help. A white noise falls as you average over a longer time, since the band shrinks. A longer record of a $1/f$ noise reaches down to lower frequencies, and each new decade brings its full share. Ten times longer adds one more decade. This is why a reading of a steady voltage drifts, however long you average it.
+Does waiting longer help? It does not. A white noise falls as you average over a longer time, since the band shrinks. A longer record of a $1/f$ noise reaches down to lower frequencies, and each new decade brings its full share. Ten times longer adds one more decade. This is why a reading of a steady voltage drifts, however long you average it.
 
 The cure is to move the signal. Switch it on and off, or let it drive a sine, at a frequency well above the corner, and measure it there. The noise at that frequency is white. That is the idea of the lock-in amplifier of Chapter 11.
 
@@ -42,7 +42,7 @@ A spectrum of the noise at the input of a sound card, simulated, with lines of h
 
 The second thing in a real spectrum is a set of narrow lines at $\qty{50}{Hz}$ and its multiples, as in @fig:nse-hum. This is *hum*, picked up from the mains wiring around the circuit. It is not noise in the strict sense: it is a signal from outside, at frequencies you know in advance. Two lines of hum from the same source are not independent, and they do not add in quadrature.
 
-A line looks different from noise in a spectrum. A noise spreads over all bins, so a narrower bin holds less of it. A sine of $\qty{50}{Hz}$ sits in one bin with its full power, whatever the width. Narrower bins push the floor down and leave the lines where they are. That tells you at once which is which.
+How do you tell a line from noise in a spectrum? Change the width of the bins. A noise spreads over all bins, so a narrower bin holds less of it. A sine of $\qty{50}{Hz}$ sits in one bin with its full power, whatever the width. Narrower bins push the floor down and leave the lines where they are. That tells you at once which is which.
 
 Hum gets in by three paths.
 
