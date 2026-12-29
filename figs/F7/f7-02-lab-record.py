@@ -3,7 +3,7 @@ lab:nas-moons (_f7_02.LAB): the farthest point from Jupiter on each of 28 clear 
 2027 at 15 h UT, in diameters of Jupiter, east positive, against the time t in days from 1 February 2027 at 0 h UT.
 Filled accent marks: the 16 points at 8 diameters or more, taken as the outer moon. Hollow marks: the other points.
 Accent: the sine of eq:nas-elongation fitted to the 16, T = 16.594 d. Dashed: Callisto from JPL Horizons at 15 h UT
-(data/A1/horizons-sky), joined by straight lines. Dotted: the cut at 8 diameters on either side."""
+(data/A1/horizons-sky), a Catmull-Rom spline through the daily positions. Dotted: the cut at 8 diameters on either side."""
 
 import os
 import sys
@@ -19,6 +19,19 @@ import math  # noqa: E402
 T0, T1 = -13, 33            # 19 January and 6 March 2027
 assert all(T0 < d < T1 for d, _, _ in LAB) and all(abs(u) < 14 for _, u, _ in LAB)
 assert round(FIT_RULE["T"], 3) == 16.594 and max(abs(u) for _, u in CAL27) < 14
+
+
+def smooth(pts: list[tuple[float, float]], n: int = 12) -> list[tuple[float, float]]:
+    """A Catmull-Rom spline through the points, n steps between neighbours; it passes through every point."""
+    out = []
+    for i in range(len(pts) - 1):
+        p0, p1, p2, p3 = pts[max(i - 1, 0)], pts[i], pts[i + 1], pts[min(i + 2, len(pts) - 1)]
+        for k in range(n):
+            s = k / n
+            out.append(tuple(0.5 * (2 * p1[j] + (-p0[j] + p2[j]) * s + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * s * s
+                                + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * s ** 3) for j in (0, 1)))
+    out.append(pts[-1])
+    return out
 
 
 def model(t: float) -> float:
@@ -46,7 +59,7 @@ def lab_record(c):
     for y in (LAB_CUT, -LAB_CUT):
         c.segment((T0, y), (T1, y), color="muted", width=0.6, dash="dotted")
     c.text((T1 - 0.5, -LAB_CUT), "8 diameters", pos="above left", gap=2)
-    c.polyline(CAL27, color="ink", width=0.7, dash="dashed")
+    c.curve(smooth(CAL27), color="ink", width=0.7, dash="dashed")
     c.curve([(T0 + k * (T1 - T0) / 400, model(T0 + k * (T1 - T0) / 400)) for k in range(401)], color="accent",
             width=1.1)
     for d, u, _ in LAB:

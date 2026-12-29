@@ -14,7 +14,7 @@ Galileo's book also tells its readers how to check the instrument before they tr
 
 Marius's *Mundus Iovialis* has no page numbers. Printers of the time marked the sheets with letters, the signatures, so that the binder could fold and gather them in order. A leaf is cited by its signature and side, as E1v for the back of the first leaf of gathering E [@marius1614, leaf E1v, scan p. 63]. The scan of the Biblioteca Nazionale Centrale di Firenze numbers its pages, so we give that page too. Chapter 1 shows how to cite a source so that a reader can find the same words (@sec:rdp-sources).
 
-Kepler printed his letter to Galileo within weeks, and his own observations of September 1610 the next year, with the *Dissertatio* reprinted beside them [@kepler1859, pp. 487 and 509]. Horky's letter to Kepler of 27 April 1610 survives in Vienna, and Favaro prints it with the other letters of that spring [@galilei1900, pp. 342 to 343]. The letters let us set what a man wrote at once beside what he printed later.
+Kepler printed his letter to Galileo within weeks, and his own observations of September 1610 the next year, with the *Dissertatio* reprinted beside them [@kepler1859, pp. 487 and 509]. Horky's letter to Kepler of 27 April 1610 survives in Vienna, and Favaro prints it with the other letters of that spring [@galilei1900, pp. 342 to 343]. The letters let us set what a writer said at once beside what was printed later.
 
 ## Uses today
 

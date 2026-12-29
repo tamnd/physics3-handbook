@@ -40,22 +40,20 @@ The ruler has a second merit. A distance in diameters is the radius of the orbit
 
 | Date | $u$ | Callisto | Date | $u$ | Callisto |
 | --- | --- | --- | --- | --- | --- |
-| 21 Jan | $-3.6$ | $-3.6$ | 7 Feb | $-6.4$ | $-1.4$ |
-| 22 Jan | 4.5 | 1.2 | 8 Feb | $-2.3$ | 2.3 |
-| 23 Jan | $-6.9$ | 5.4 | 9 Feb | 7.2 | 7.2 |
-| 24 Jan | 9.2 | 9.2 | 10 Feb | 10.2 | 10.2 |
-| 26 Jan | 12.0 | 12.0 | 11 Feb | 11.9 | 11.9 |
-| 27 Jan | 11.2 | 11.2 | 12 Feb | 11.7 | 11.7 |
-| 28 Jan | 8.9 | 8.9 | 13 Feb | 10.7 | 10.7 |
-| 29 Jan | 5.1 | 5.1 | 15 Feb | $-2.7$ | 2.6 |
-| 2 Feb | $-10.5$ | $-10.5$ | 16 Feb | 4.6 | $-1.4$ |
-| 3 Feb | $-12.1$ | $-12.1$ | 17 Feb | 6.9 | $-5.1$ |
-| 4 Feb | $-11.1$ | $-11.1$ | 20 Feb | $-11.9$ | $-11.9$ |
-| 6 Feb | $-6.3$ | $-6.2$ | 21 Feb | $-10.7$ | $-10.7$ |
-|  |  |  | 28 Feb | 11.9 | 11.9 |
-|  |  |  | 1 Mar | 11.1 | 11.1 |
-|  |  |  | 2 Mar | 9.3 | 9.3 |
-|  |  |  | 4 Mar | 6.0 | 1.8 |
+| 21 Jan | $-3.6$ | $-3.6$ | 9 Feb | 7.2 | 7.2 |
+| 22 Jan | 4.5 | 1.2 | 10 Feb | 10.2 | 10.2 |
+| 23 Jan | $-6.9$ | 5.4 | 11 Feb | 11.9 | 11.9 |
+| 24 Jan | 9.2 | 9.2 | 12 Feb | 11.7 | 11.7 |
+| 26 Jan | 12.0 | 12.0 | 13 Feb | 10.7 | 10.7 |
+| 27 Jan | 11.2 | 11.2 | 15 Feb | $-2.7$ | 2.6 |
+| 28 Jan | 8.9 | 8.9 | 16 Feb | 4.6 | $-1.4$ |
+| 29 Jan | 5.1 | 5.1 | 17 Feb | 6.9 | $-5.1$ |
+| 2 Feb | $-10.5$ | $-10.5$ | 20 Feb | $-11.9$ | $-11.9$ |
+| 3 Feb | $-12.1$ | $-12.1$ | 21 Feb | $-10.7$ | $-10.7$ |
+| 4 Feb | $-11.1$ | $-11.1$ | 28 Feb | 11.9 | 11.9 |
+| 6 Feb | $-6.3$ | $-6.2$ | 1 Mar | 11.1 | 11.1 |
+| 7 Feb | $-6.4$ | $-1.4$ | 2 Mar | 9.3 | 9.3 |
+| 8 Feb | $-2.3$ | 2.3 | 4 Mar | 6.0 | 1.8 |
 
 : A simulated record of 2027 at 15 h UT, not a measurement. $u$: the farthest point from Jupiter, in diameters of Jupiter, east positive. Callisto: the distance of Callisto on the same night, named with a sky chart. {#tbl:nas-lab}
 

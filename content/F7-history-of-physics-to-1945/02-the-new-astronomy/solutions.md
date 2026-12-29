@@ -205,11 +205,11 @@ The Gregorian date is the Julian date plus ten days in 1610. (a) 29 December plu
 :::
 
 ::: solution exr:nas-chalk
-(a) If one observer speaks first, the other may see what he is told to see. Drawings made apart keep the two judgements independent, so their agreement means more. (b) Both men looked through the same tube. The Elector complained that it showed stars as squares, and Kepler saw Jupiter, Mars, Mercury and Sirius square too [@kepler1859, pp. 510 to 511]. A fault of the instrument appears in both drawings, and agreement cannot reveal it. (c) Kepler asks the reader to compare his observations with Galileo's of the same days, and he stresses that he had sent his own to no one and seen none of Galileo's [@kepler1859, p. 510]. Another instrument and another observer at another place share neither the fault of the tube nor the expectations of the room.
+(a) If one observer speaks first, the other may see what they are told to see. Drawings made apart keep the two judgements independent, so their agreement means more. (b) Both men looked through the same tube. The Elector complained that it showed stars as squares, and Kepler saw Jupiter, Mars, Mercury and Sirius square too [@kepler1859, pp. 510 to 511]. A fault of the instrument appears in both drawings, and agreement cannot reveal it. (c) Kepler asks the reader to compare his observations with Galileo's of the same days, and he stresses that he had sent his own to no one and seen none of Galileo's [@kepler1859, p. 510]. Another instrument and another observer at another place share neither the fault of the tube nor the expectations of the room.
 :::
 
 ::: answer exr:nas-lab-cut
-(a) 6.8 and 12.1 diameters; yes. (b) No: Ganymede would reach 9.9; a cut from about 10 to well below 17.7 would be safe. (c) 0.64 and 0.67.
+(a) 6.8 and 12.1 diameters; yes. (b) No: Ganymede would reach 9.9; a cut from about 10.5 to 14 would be safe. (c) 0.64 and 0.67.
 :::
 
 ::: solution exr:nas-lab-cut
