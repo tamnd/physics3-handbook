@@ -228,6 +228,51 @@ entries:
     home: S15
     source: university textbooks
     note: the net torque on a body about a fixed axis equals its moment of inertia times its angular acceleration
+  - en: pressure
+    vi: áp suất
+    home: S15
+    source: GDPT 2018
+    note: the normal force on a surface divided by its area, p = F/A; T1 uses the same term for a gas
+  - en: pascal
+    vi: paxcan
+    home: S15
+    source: GDPT 2018
+    note: the unit of pressure, Pa; 1 Pa = 1 N/m^2
+  - en: pressure in a liquid
+    vi: áp suất chất lỏng
+    home: S15
+    source: GDPT 2018
+    note: p = p_0 + ρgh at the depth h below the surface
+  - en: atmospheric pressure
+    vi: áp suất khí quyển
+    home: S15
+    source: GDPT 2018
+    note: the pressure of the air, about 101 kPa at sea level
+  - en: buoyant force
+    vi: lực đẩy Archimedes
+    home: S15
+    source: GDPT 2018
+    note: the upward force of a fluid on a body in it, equal to the weight of the fluid it pushes aside; also lực đẩy của chất lỏng
+  - en: "Archimedes' principle"
+    vi: định luật Archimedes
+    home: S15
+    source: GDPT 2018
+    note: the buoyant force equals the weight of the fluid that the body pushes aside
+  - en: fluid
+    vi: chất lưu
+    home: S15
+    source: GDPT 2018
+    note: a liquid or a gas, a substance that flows
+  - en: volume flow rate
+    vi: lưu lượng
+    home: S15
+    source: university textbooks
+    note: the volume that passes a cross section each second, Q = Av, in m^3/s
+  - en: "Bernoulli's equation"
+    vi: phương trình Bernoulli
+    home: S15
+    source: university textbooks
+    note: p + ρv^2/2 + ρgh is the same along a streamline of a steady flow without friction
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -6760,6 +6805,21 @@ entries:
     vi: hệ số giảm thang đo tiềm năng
     home: F6
     source: translation of the English term
+  - en: effective sample size
+    vi: cỡ mẫu hiệu dụng
+    home: F6
+    source: translation of the English term
+  - en: binning analysis
+    vi: phân tích chia khối
+    home: F6
+    source: translation of the English term
+    note: the error of a mean from the spread of the means of blocks of growing length
+  - en: bootstrap method
+    vi: phương pháp bootstrap
+    home: F6
+    source: translation of the English term
+    kept: true
+    note: the English word is kept, as in Vietnamese statistics texts
   - en: leapfrog
     vi: bước nhảy cóc
     home: F6
@@ -7671,3 +7731,28 @@ entries:
     vi: lỗi lệch thời đại
     home: F7
     source: common use
+  - en: equant
+    vi: điểm đẳng tốc
+    home: F7
+    source: translation of the English term
+    note: the point off the centre of a planet's circle about which its angle grows at a uniform rate
+  - en: Tychonic system
+    vi: hệ Tycho
+    home: F7
+    source: common use
+    note: the Earth at rest, the Sun and the Moon going round it, the five planets going round the Sun
+  - en: vicarious hypothesis
+    vi: giả thuyết thay thế
+    home: F7
+    source: translation of the English term
+    note: Kepler's stand-in circle for Mars, with the Sun and the equant at unequal distances from the centre
+  - en: bisected eccentricity
+    vi: tâm sai chia đôi
+    home: F7
+    source: translation of the English term
+    note: the centre of the circle halfway between the Sun and the equant
+  - en: elongation period
+    vi: chu kì ly giác
+    home: F7
+    source: translation of the English term
+    note: the time between two greatest elongations of a moon on the same side of its planet

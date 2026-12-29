@@ -1,0 +1,10 @@
+key: efron1993
+type: book
+authors: [Bradley Efron, Robert J. Tibshirani]
+title: An Introduction to the Bootstrap
+publisher: Chapman and Hall
+address: New York
+year: 1993
+isbn: 978-0-412-04231-7
+open: false
+note: A textbook of the bootstrap, with the standard error, the percentile interval and its refinements, the jackknife, and the number of bootstrap samples, of which 200 are seldom too few for a standard error and about 1000 suit a percentile interval. F6 Chapter 6 uses it in sec:mce-bootstrap.

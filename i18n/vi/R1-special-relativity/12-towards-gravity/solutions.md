@@ -54,7 +54,7 @@ reviewed_by: ""
 
 (b) Electron chuyển động với tốc độ $c$, sai khác chưa tới một phần $10^7$. Gia tốc hướng tâm của nó là $v^2/r = (2{,}998 \times 10^8)^2/100 = \qty{8.99e14}{m/s^2}$.
 
-(c) Gia tốc vuông góc với chuyển động. Theo @eq:eqv-proper-acceleration, gia tốc riêng lớn hơn $\gamma^2 = 3{,}45 \times 10^7$ lần, tức \qty{3.10e22}{m/s^2}.
+(c) Gia tốc vuông góc với chuyển động. Theo @eq:eqv-proper-acceleration, gia tốc riêng gấp $\gamma^2 = 3{,}45 \times 10^7$ lần, tức \qty{3.10e22}{m/s^2}.
 :::
 
 ::: answer exr:eqv-linac

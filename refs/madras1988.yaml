@@ -1,0 +1,12 @@
+key: madras1988
+type: article
+authors: [Neal Madras, Alan D. Sokal]
+title: "The pivot algorithm: a highly efficient Monte Carlo method for the self-avoiding walk"
+journal: Journal of Statistical Physics
+volume: 50
+number: 1-2
+year: 1988
+pages: 109-186
+doi: 10.1007/BF01022990
+open: false
+note: Its part on the statistical analysis of a Monte Carlo time series gives the variance of the windowed estimate of the integrated autocorrelation time, about $2(2W + 1)\tau_\mathrm{int}^2/N$. F6 Chapter 6 uses it for the error of $\hat\tau$.
