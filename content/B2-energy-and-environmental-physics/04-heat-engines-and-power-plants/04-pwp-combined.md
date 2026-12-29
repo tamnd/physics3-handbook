@@ -4,8 +4,8 @@ title: Combined cycles
 
 The gas turbine of Section 3 throws away its exhaust at $\qty{599}{°C}$, as hot as the steam of a coal plant. A combined-cycle plant sends that exhaust through a boiler, the heat recovery steam generator. There it raises steam for a Rankine cycle like the one of Section 2. The steam cycle burns no fuel of its own. Its work comes from heat that the gas turbine would have thrown away.
 
-::: figure fig:pwp-combined {fig=b2-04-combined width=1}
-A combined-cycle plant with one OGT5-4000F, with the flows in megawatts. The gas turbine burns fuel at $\qty{802}{MW}$ and gives $\qty{329}{MW}$ of work. Its exhaust passes through the heat recovery steam generator, which cools it to about $\qty{90}{°C}$, an assumed value, and takes in about $\qty{399}{MW}$. The steam turbine gives $\qty{156}{MW}$ and sends the rest to the condenser. The outputs are those of the maker [@omterra2026ogt5]. The other flows are found in the text.
+::: figure fig:pwp-combined {fig=b2-04-combined width=1 interactive=pwp-combined}
+A combined-cycle plant with one OGT5-4000F, with the flows in megawatts. The gas turbine burns fuel at $\qty{802}{MW}$ and gives $\qty{329}{MW}$ of work. Its exhaust passes through the heat recovery steam generator, which cools it to about $\qty{90}{°C}$, an assumed value, and takes in about $\qty{399}{MW}$. The steam turbine gives $\qty{156}{MW}$ and sends the rest to the condenser. The outputs are those of the maker [@omterra2026ogt5]. The other flows are found in the text. In the moving figure the reader sets the efficiency of the gas turbine, the share of the heat of the exhaust that the boiler takes and the efficiency of the steam cycle.
 :::
 
 ## The efficiency of the pair
@@ -74,7 +74,7 @@ The endoreversible efficiency of Section 1 gives $1 - \sqrt{306/1644} = 0.569$ f
 
 The highest efficiency of a combined cycle on record that we found, as of 2026, is that of Keadby 2, in the north of England. It has one OGT5-9000HL gas turbine, which squeezes its air to 24 times the pressure of the air outside and sends out its exhaust at $\qty{670}{°C}$ [@omterra2026hl]. The plant gave $\qty{849.45}{MW}$ at 64.18 percent, a record verified in May 2024 [@omterra2024keadby]. The maker does not say whether the output is gross or net. Makers of gas turbines quote their efficiency against the lower heating value of the gas, so the figure is likely on that basis. The plant burns gas at $\qty{849.45}{MW}/0.6418 = \qty{1324}{MW}$. A gas turbine that runs hotter gives more of the heat as work in the first engine, and leaves a hotter exhaust for better steam.
 
-The gas plants of Vietnam stand near the coast in the south, where the pipes from the gas fields at sea come ashore. The largest group is at Phú Mỹ, south-east of the centre of Ho Chi Minh City. Phú Mỹ has been part of the city since July 2025, when the city took in the province of Bà Rịa–Vũng Tàu. In 2023 the power plants of Vietnam burnt $\qty{190374}{TJ}$ of natural gas [@unsd2025balances, p. 349] and made $\qty{26.36}{TW h}$ of electricity from gas [@owid2026energy]. That is $\qty{94896}{TJ}$, so
+The gas plants of Vietnam stand near the coast in the south, where the pipes from the gas fields at sea come ashore. The largest group is at Phú Mỹ, south-east of the centre of Ho Chi Minh City. Phú Mỹ has been part of the city since July 2025, when the city took in the province of Bà Rịa-Vũng Tàu. In 2023 the power plants of Vietnam burnt $\qty{190374}{TJ}$ of natural gas [@unsd2025balances, p. 349] and made $\qty{26.36}{TW h}$ of electricity from gas [@owid2026energy]. That is $\qty{94896}{TJ}$, so
 $$ \frac{\qty{94896}{TJ}}{\qty{190374}{TJ}} = 0.50 . $$
 This is a rough figure, against the lower heating value, and it is far below the record. Most of the plants are older, many run below full load, and the air of the south is hot. Section 6 measures two of these effects, the load and the heat of the air, in the data of real plants.
 
