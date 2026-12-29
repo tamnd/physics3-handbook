@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.95pt" height="133.24pt" viewBox="0 0 374.95 133.24">
 <!-- figure m3-08-sleeping from figs/M3/m3-08-sleeping.py, function sleeping; fig:gyr-sleeping -->
-<metadata id="m3-figure">{"name": "m3-08-sleeping", "source": "figs/M3/m3-08-sleeping.py", "function": "sleeping", "labels": ["fig:gyr-sleeping"], "sha256": "006d41b8480073f10e02d1648c211e37f418675e544193ddc6442e37304f9ba0", "alt": "(a) A graph of the effective potential less m g l, in millijoules, against the tilt from 0 to 60 degrees, for three spins. At 20 turns a second the curve rises steeply from zero, a well about the vertical. At 12.87 turns a second it stays flat near zero out to about 30 degrees and then rises slowly. At 10 turns a second it falls from zero, a hill. (b) A graph of rate against the spin from 40 to 200 radians per second. Above a marked spin of 80.86 two curves open out from one point at 16.2 radians per second: a slow rate that falls to about 3 and a fast rate that rises toward 80. Below the marked spin a dashed curve, the rate at which a small tilt grows, rises from zero to about 14 at 40 radians per second."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-sleeping", "source": "figs/M3/m3-08-sleeping.py", "function": "sleeping", "labels": ["fig:gyr-sleeping"], "sha256": "e289b736adf402d61669fb690961a7b0292d1e22af1348a36db5398aa4321c9d", "alt": "(a) A graph of the effective potential less m g l, in millijoules, against the tilt from 0 to 60 degrees, for three spins. At 20 turns a second the curve rises steeply from zero, a well about the vertical. At 12.87 turns a second it stays flat near zero out to about 30 degrees and then rises slowly. At 10 turns a second it falls from zero, a hill. (b) A graph of rate against the spin from 40 to 200 radians per second. Above a marked spin of 80.86 two curves open out from one point at 16.2 radians per second: a slow rate that falls to about 3 and a fast rate that rises toward 80. Below the marked spin a dashed curve, the rate at which a small tilt grows, rises from zero to about 14 at 40 radians per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -470,16 +470,16 @@
 <use xlink:href="#glyph-3-9" x="310.379" y="83.133"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-17" x="214.47" y="91.056"/>
-<use xlink:href="#glyph-3-2" x="218.927" y="91.056"/>
+<use xlink:href="#glyph-3-17" x="217.463" y="65.582"/>
+<use xlink:href="#glyph-3-2" x="221.921" y="65.582"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-16" x="222.182" y="91.056"/>
+<use xlink:href="#glyph-3-16" x="225.175" y="65.582"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-9" x="226.604" y="91.056"/>
-<use xlink:href="#glyph-3-11" x="233.264" y="91.056"/>
-<use xlink:href="#glyph-3-12" x="236.081" y="91.056"/>
+<use xlink:href="#glyph-3-9" x="229.597" y="65.582"/>
+<use xlink:href="#glyph-3-11" x="236.257" y="65.582"/>
+<use xlink:href="#glyph-3-12" x="239.075" y="65.582"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-13" x="245.114" y="89.741"/>

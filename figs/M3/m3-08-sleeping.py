@@ -84,7 +84,7 @@ def sleeping(a, b):
     b.label(g(200, float(lo[-1])), r"\text{slow}", pos="above left", gap=2, size="small")
     v = np.linspace(40, WS, 200)
     g.curve((v, growth(v)), color="series2", dash="dashed")
-    b.label(g(46, float(growth(46.0))), r"\text{growth}", pos="above right", gap=2, size="small", color="series2")
+    b.label(g(40.5, 31.0), r"\text{growth}", pos="right", gap=1, size="small", color="series2")
     b.path([g(WS, 0), g(WS, float(roots(WS)[0]))], color="muted", width=style.CONSTR, dash="dashed")
     b.point(g(WS, float(roots(WS)[0])), r=1.8)
     b.label(g(WS, 2.5), r"80.86", pos="right", gap=2, size="small")
