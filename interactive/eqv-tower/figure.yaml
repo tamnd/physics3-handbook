@@ -17,7 +17,7 @@ readout:
   - key: shift
     label:
       en: "Fractional shift of frequency, <var>gh</var>/<var>c</var>²"
-      vi: "Độ dịch tương đối của tần số, <var>gh</var>/<var>c</var>²"
+      vi: "Độ dịch tỉ đối của tần số, <var>gh</var>/<var>c</var>²"
     unit: "× 10<sup>−15</sup>"
     digits: 3
   - key: speed

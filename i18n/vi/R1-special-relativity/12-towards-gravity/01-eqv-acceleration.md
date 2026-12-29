@@ -68,7 +68,7 @@ $$
 X^2 - c^2t^2 = \left( \frac{c^2}{g} \right)^2 .
 $$ {#eq:eqv-hyperbola}
 
-Đường vũ trụ là một đường hypebol trong mặt phẳng của $X$ và $ct$, chính là đường mà Chương 4 tìm được bằng độ nhanh (@eq:lrt-rocket). Nó là một trong các đường hypebol của @fig:std-hyperbolas, vẽ quanh biến cố $X = 0$, $t = 0$. Đó là đường cong đi qua các vạch ở khoảng cách $c^2/g$ trên trục không gian của mọi hệ có gốc tại biến cố ấy. Một tên lửa có $g = \qty{9.81}{m/s^2}$ thì có $c/g = 0{,}9684$ năm và $c^2/g = 0{,}9684$ năm ánh sáng.
+Đường vũ trụ là một đường hypebol trong mặt phẳng của $X$ và $ct$, chính là đường mà Chương 4 tìm được bằng độ nhanh (@eq:lrt-rocket). Nó là một trong các đường hypebol của @fig:std-hyperbolas, vẽ quanh sự kiện $X = 0$, $t = 0$. Đó là đường cong đi qua các vạch ở khoảng cách $c^2/g$ trên trục không gian của mọi hệ có gốc tại sự kiện ấy. Một tên lửa có $g = \qty{9.81}{m/s^2}$ thì có $c/g = 0{,}9684$ năm và $c^2/g = 0{,}9684$ năm ánh sáng.
 
 ::: example ex:eqv-09c (Thời gian để đạt tới 0,9c)
 *Bài toán.* Một tên lửa xuất phát từ trạng thái đứng yên và giữ gia tốc riêng $g = \qty{9.81}{m/s^2}$. (a) Theo đồng hồ của Trái Đất, nó cần bao lâu để đạt tới $0{,}9c$? (b) Lúc đó nó cách Trái Đất bao xa? (c) Theo đồng hồ của phi hành đoàn, nó cần bao lâu?
@@ -86,19 +86,19 @@ Cùng quy tắc ấy đưa một phi hành đoàn đi rất xa. Cho một tên l
 
 ## Chân trời
 
-@fig:eqv-hyperbola vẽ đường vũ trụ của tên lửa. Ở thời gian lớn, nó tiến gần tới đường $X = ct$, đường đi của một chớp sáng xuất phát tại biến cố $X = 0$, $t = 0$. Tên lửa không bao giờ chạm tới đường ấy, nhưng nó luôn đi trước mọi chớp sáng xuất phát trên đường ấy hoặc phía sau nó. Một chớp sáng như thế chạy song song với đường ấy và cũng không bao giờ đuổi kịp tên lửa. Vậy không biến cố nào trên đường $X = ct$ hoặc ở bên trái nó gửi được tín hiệu tới tên lửa. Đường ấy là chân trời của tên lửa.
+@fig:eqv-hyperbola vẽ đường vũ trụ của tên lửa. Ở thời gian lớn, nó tiến gần tới đường $X = ct$, đường đi của một chớp sáng xuất phát tại sự kiện $X = 0$, $t = 0$. Tên lửa không bao giờ chạm tới đường ấy, nhưng nó luôn đi trước mọi chớp sáng xuất phát trên đường ấy hoặc phía sau nó. Một chớp sáng như thế chạy song song với đường ấy và cũng không bao giờ đuổi kịp tên lửa. Vậy không sự kiện nào trên đường $X = ct$ hoặc ở bên trái nó gửi được tín hiệu tới tên lửa. Đường ấy là chân trời của tên lửa.
 
 ::: figure fig:eqv-hyperbola {fig=r1-12-hyperbola width=1 interactive=eqv-rocket}
 Đường vũ trụ của một tên lửa có gia tốc riêng không đổi $g$, trong hệ quy chiếu của Trái Đất, với $x$ và $ct$ tính bằng năm ánh sáng. Tên lửa xuất phát từ trạng thái đứng yên tại Trái Đất, ở thời điểm không. Đường vũ trụ của nó (màu nhấn) là một đường hypebol tiến gần tới đường nét đứt $x = ct - c^2/g$, chân trời của nó. Đường vũ trụ của Trái Đất là trục thẳng đứng. Một chớp sáng gửi từ Trái Đất lúc $0{,}5$ năm tới được tên lửa. Một chớp sáng gửi lúc $c/g = 0{,}968$ năm chạy dọc theo chân trời và không bao giờ tới được tên lửa. Các chấm trên đường vũ trụ của tên lửa đánh dấu mỗi nửa năm theo đồng hồ của chính nó.
 :::
 
-Chân trời cắt đường vũ trụ của Trái Đất tại $x = 0$, $ct = c^2/g$, tức là lúc $c/g = 0{,}968$ năm sau khi xuất phát. Một tin gửi từ Trái Đất trước thời điểm ấy tới được tên lửa, mỗi lúc một muộn hơn. Một tin gửi sau thời điểm ấy thì không bao giờ tới, dù lúc đó tên lửa chỉ cách xa 0,40 năm ánh sáng và chuyển động với tốc độ $0{,}71c$. Tên lửa vẫn nhìn thấy Trái Đất, nhờ ánh sáng mà Trái Đất phát ra trước thời điểm ấy. Nó thấy đồng hồ của Trái Đất chậm dần rồi đứng lại ở 0,968 năm.
+Chân trời cắt đường vũ trụ của Trái Đất tại $x = 0$, $ct = c^2/g$, tức là lúc $c/g = 0{,}968$ năm sau khi xuất phát. Một thông điệp gửi từ Trái Đất trước thời điểm ấy tới được tên lửa, mỗi lúc một muộn hơn. Một thông điệp gửi sau thời điểm ấy thì không bao giờ tới, dù lúc đó tên lửa chỉ cách xa 0,40 năm ánh sáng và chuyển động với tốc độ $0{,}71c$. Tên lửa vẫn nhìn thấy Trái Đất, nhờ ánh sáng mà Trái Đất phát ra trước thời điểm ấy. Nó thấy đồng hồ của Trái Đất chậm dần rồi đứng lại ở 0,968 năm.
 
-Chân trời cũng có một vị trí trong hệ của tên lửa. Ở mỗi thời điểm $\tau$ trên đồng hồ của nó, đường gồm các biến cố mà tên lửa coi là đồng thời với thời điểm ấy đi qua biến cố $X = 0$, $t = 0$. Lúc đó, trong hệ của chính nó, tên lửa cách biến cố ấy một khoảng $c^2/g$. Vậy theo thước của tên lửa, chân trời luôn ở sau một tên lửa có gia tốc $g$ một khoảng 0,97 năm ánh sáng. @exr:eqv-simultaneity chứng minh điều này, và @sec:eqv-clocks dùng chính biến cố ấy để xác định nhịp của các đồng hồ ở hai đầu một tên lửa.
+Chân trời cũng có một vị trí trong hệ của tên lửa. Ở mỗi thời điểm $\tau$ trên đồng hồ của nó, đường gồm các sự kiện mà tên lửa coi là đồng thời với thời điểm ấy đi qua sự kiện $X = 0$, $t = 0$. Lúc đó, trong hệ của chính nó, tên lửa cách sự kiện ấy một khoảng $c^2/g$. Vậy theo thước của tên lửa, chân trời luôn ở sau một tên lửa có gia tốc $g$ một khoảng 0,97 năm ánh sáng. @exr:eqv-simultaneity chứng minh điều này, và @sec:eqv-clocks dùng chính sự kiện ấy để xác định nhịp của các đồng hồ ở hai đầu một tên lửa.
 
 ::: check chk:eqv-acceleration
 1. Một proton chuyển động với tốc độ $0{,}6c$ và tăng tốc theo phương chuyển động với gia tốc \qty{1.0e15}{m/s^2} trong phòng thí nghiệm. Gia tốc riêng của nó bằng bao nhiêu?
 2. Một electron chuyển động trên một đường tròn với tốc độ $0{,}8c$, có gia tốc \qty{1.0e17}{m/s^2} hướng vào tâm trong phòng thí nghiệm. Một gia tốc kế chuyển động cùng nó chỉ bao nhiêu?
 3. Trong @ex:eqv-09c, hãy tìm tốc độ của tên lửa sau một năm theo đồng hồ của Trái Đất.
-4. Một tên lửa giữ gia tốc riêng $10g$. Bao lâu sau khi xuất phát thì Trái Đất mất cơ hội gửi tin cho nó?
+4. Một tên lửa giữ gia tốc riêng $10g$. Bao lâu sau khi xuất phát thì Trái Đất mất cơ hội gửi thông điệp cho nó?
 :::

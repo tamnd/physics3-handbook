@@ -26,7 +26,7 @@ readout:
   - key: horizon
     label:
       en: "Last time a message from the Earth can leave, <var>c</var>/<var>a</var>"
-      vi: "Lúc muộn nhất một tin từ Trái Đất còn tới được, <var>c</var>/<var>a</var>"
+      vi: "Lúc muộn nhất một thông điệp từ Trái Đất còn tới được, <var>c</var>/<var>a</var>"
     unit:
       en: "years"
       vi: "năm"
@@ -62,10 +62,10 @@ readout:
 say:
   reach:
     en: "A message that the Earth sends at the time {t} years still reaches the rocket."
-    vi: "Một tin mà Trái Đất gửi đi vào lúc {t} năm vẫn tới được tên lửa."
+    vi: "Một thông điệp mà Trái Đất gửi đi vào lúc {t} năm vẫn tới được tên lửa."
   lost:
     en: "A message that the Earth sends at the time {t} years never reaches the rocket: it leaves after the horizon time {horizon} years."
-    vi: "Một tin mà Trái Đất gửi đi vào lúc {t} năm không bao giờ tới được tên lửa: nó rời đi sau thời điểm chân trời {horizon} năm."
+    vi: "Một thông điệp mà Trái Đất gửi đi vào lúc {t} năm không bao giờ tới được tên lửa: nó rời đi sau thời điểm chân trời {horizon} năm."
 checks:
   # the start, computed in Python with c/g = 0.968384 year: ex:lrt-rocket-year
   - in: {}
