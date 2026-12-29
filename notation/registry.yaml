@@ -7958,15 +7958,12 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
-<<<<<<< HEAD
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'a guess for a wave function'
-=======
       # M3 chapter 8, Tops and gyroscopes
       - scope: M3/08-tops-and-gyroscopes
         meaning: 'the Euler angles: precession'
->>>>>>> 0c09ba3a3e382bc9e5b8428499323e15d906ced5^
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle between the two hands; the angle of a direction around $z$'
