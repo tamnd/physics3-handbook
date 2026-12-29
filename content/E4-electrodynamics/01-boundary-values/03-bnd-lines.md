@@ -27,7 +27,7 @@ $$ C' = \frac{\pi\varepsilon_0}{\operatorname{arccosh}(D/2a)} \approx \frac{\pi\
 A wire of radius $a$ with its axis at the height $h$ over a grounded plane is half of this picture, since the plane $x = 0$ is the equipotential $V = 0$. It holds the same $\lambda$ at half the voltage, so
 $$ C' = \frac{2\pi\varepsilon_0}{\operatorname{arccosh}(h/a)} . $$ {#eq:bnd-wire-ground}
 
-::: example ex:bnd-wires (Two wires of a cable)
+::: example ex:bnd-wires (Two parallel wires)
 Two wires of radius $a = \qty{1.0}{mm}$ run parallel, with $D = \qty{10}{cm}$ between their axes. Find their capacitance per metre, and where the line charges of @eq:bnd-apollonius sit.
 
 *Estimate.* A coaxial cable has about \qty{100}{pF/m}, with its conductors a few millimetres apart and a plastic between them. Wires far apart in air hold much less charge per volt, so a few picofarads per metre is the guess.

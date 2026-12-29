@@ -87,10 +87,10 @@ A trap of four rods with $r_0 = \qty{1.00}{mm}$ carries $V_0 = \qty{300}{V}$ at 
 $$ q_\mathrm{M} = \frac{2 \times \qty{1.602e-19}{C} \times \qty{300}{V}}{\qty{6.64e-26}{kg} \times (\qty{1.00e-3}{m})^2 \times (2\pi \times \qty{1.00e7}{s^{-1}})^2} = 0.367 , $$
 and $\omega/2\pi = 0.367 \times \qty{10.0}{MHz}/(2\sqrt{2}) = \qty{1.30}{MHz}$. At the rods, $r = r_0$, @eq:bnd-pseudo gives $U_\mathrm{eff} = e^2V_0^2/(4m\Omega^2r_0^2) = q_\mathrm{M}\,eV_0/8 = \qty{13.8}{eV}$.
 
-*Check.* The wobble is $q_\mathrm{M}/2 = 0.18$ of the distance from the axis, small enough for the average, and @fig:bnd-paul (b) agrees with the exact motion. An ion at room temperature has a thermal energy near \qty{0.025}{eV}, five hundred times less than the depth, so it stays for days. Real traps cool the ion with lasers until it sits within a micrometre of the axis.
+*Check.* The wobble is $q_\mathrm{M}/2 = 0.18$ of the distance from the axis, small enough for the average, and @fig:bnd-paul (b) agrees with the exact motion. An ion at room temperature has a thermal energy near \qty{0.025}{eV}, five hundred times less than the depth, so in a good vacuum it stays for days. Real traps cool the ion with lasers until it sits within a micrometre of the axis.
 :::
 
-The Penning trap holds a charge with a static saddle and a strong uniform magnetic field along the axis. The magnetic force bends the outward drift into a circle, so again it is not electrostatics only. Both traps hold single ions and electrons for weeks, and the most precise measurements of the magnetic moment of the electron were made in a Penning trap.
+The Penning trap holds a charge with a static saddle and a strong uniform magnetic field along the axis. The magnetic force bends the outward drift into a circle, so again it is not electrostatics only. Traps of both kinds hold single ions and single electrons, and the most precise measurements of the magnetic moment of the electron were made in a Penning trap.
 
 ::: check chk:bnd-uniqueness
 1. A metal sphere carries the charge $Q$ and nothing else is near. Without any calculation, why must its charge spread evenly?

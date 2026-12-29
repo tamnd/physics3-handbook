@@ -3,6 +3,7 @@
 EPS0, K              the constants of constants.yaml (CODATA 2022) that the figures need.
 pot(charges, x, y)   the potential sum q / r of point charges [(q, x0, y0), ...] in the plane z = 0, in units of
                      1/(4 pi eps0); charges in the plane, so the field is that of point charges, not of lines.
+                     It is inf on a charge, so that the contour leaves that cell out.
 keep(lines, inside)  cut polylines (from physics.contour) to the parts where inside(x, y) is true.
 box_series(x, y, z)  the potential of a cube of side 1 with the face z = 1 at V0 = 1 and the others grounded,
                      eq:bnd-box, summed over odd n, m up to NMAX; sinh(g z)/sinh(g) is written with exponentials.
@@ -22,7 +23,8 @@ NMAX = 79
 
 
 def pot(charges, x, y):
-    return sum(q / math.hypot(x - x0, y - y0) for q, x0, y0 in charges)
+    rs = [(q, math.hypot(x - x0, y - y0)) for q, x0, y0 in charges]
+    return math.inf if min(r for _, r in rs) == 0 else sum(q / r for q, r in rs)
 
 
 def keep(lines, inside):

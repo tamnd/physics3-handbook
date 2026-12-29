@@ -1,6 +1,6 @@
 """E4, Chapter 1, fig:bnd-wires. Two long wires: circles of Apollonius, and the capacitance per metre.
 
-(a) Units with c = 1. Line charges +lambda at x = -c and -lambda at x = +c; the potential is proportional to
+(a) Units with c = 1. Line charges -lambda at x = -c and +lambda at x = +c; the potential is proportional to
 u = ln(r2/r1), with r1 and r2 the distances to -c and +c. The equipotential u is the
 circle with centre x = -c coth u and radius c/|sinh u| (eq:bnd-apollonius). The wires are the circles u = +-ln 3:
 centres at h = 1.25 c, radius a = 0.75 c, and h^2 - a^2 = c^2 (asserted). Thin grey circles u = +-0.3, +-0.65,
@@ -64,7 +64,7 @@ def clip(pts):
 
 
 ALT = ("(a) Two grey discs, the wires, sit left and right of the centre. A dot inside each, off its centre toward "
-       "the middle, marks the line charges plus lambda on the left and minus lambda on the right. Thin grey circles "
+       "the middle, marks the line charges minus lambda on the left and plus lambda on the right. Thin grey circles "
        "round each wire are the equipotentials, bigger and further out the weaker they are. Ink circles pass through "
        "both dots and cross the grey circles at right angles; the horizontal axis is one of them. (b) The "
        "capacitance per metre against D over 2a on a log axis from 1.2 to 100. The exact curve starts near 45 "
@@ -86,8 +86,8 @@ def wires(a, b):
         a.path(p, color="ink", width=style.VECTOR)
     for s in (1, -1):
         a.circle((s * H, 0.0), A, color="ink", width=style.CURVE, fill=tint("muted", 0.75))
-    a.point((-C, 0.0), "+\\lambda", pos="above left", color="accent")
-    a.point((C, 0.0), "-\\lambda", pos="above right")
+    a.point((C, 0.0), "+\\lambda", pos="above right", color="accent")
+    a.point((-C, 0.0), "-\\lambda", pos="above left")
     a.caption = "equipotentials and field lines"
 
     lg = math.log10

@@ -10,11 +10,11 @@ from _e4_01 import X_PHASE, power_line, power_line_one
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-XS = [i * 0.01 for i in range(0, 3001)]
+XS = [i * 0.001 for i in range(0, 30001)]
 PEAK = max(XS, key=power_line)
 assert abs(power_line_one(0) / 1e3 - 8.1) < 0.05
 assert abs(power_line(0) / 1e3 - 2.73) < 0.005
-assert abs(PEAK - 10.2) < 0.05 and abs(power_line(PEAK) / 1e3 - 5.47) < 0.005
+assert round(PEAK, 1) == 10.2 and abs(power_line(PEAK) / 1e3 - 5.47) < 0.005
 assert abs(power_line(30) / 1e3 - 1.18) < 0.005
 assert abs(power_line(-PEAK) - power_line(PEAK)) < 1e-6
 

@@ -27,7 +27,7 @@ def predict(a):
     a.segment((L - 0.4, 1.0), (L - 0.4, W - 1.0), color="accent", width=style.CURVE * 2.5)
     a.label((0.4, W - 1.0), "+", pos="left")
     a.label((L - 0.4, W - 1.0), "-", pos="right")
-    a.text((0.4, 1.0), "foil", pos="below right", size="small")
+    a.text((1.0, 1.2), "foil", pos="above right", size="small")
     a.arrow((14.0, 27.0), (22.0, 27.0), color="ink", label="E_0", pos="above")
     for x, y, r in (BIG, SMALL):
         a.circle((x, y), r, color="ink", width=style.CURVE, fill=tint("ink", 0.6))
