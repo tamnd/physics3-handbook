@@ -74,7 +74,7 @@ A few boxes state a theorem: a mathematical fact, with its proof beside it. A la
 
 ## The labs and the kit
 
-The book has fourteen labs, one in each chapter and two in Chapter 4. Seven of them are home labs, in Chapters 1 to 5, 9 and 13. The other seven are data labs, in Chapter 4, 6 to 8 and 10 to 12. There you take published measurements and find a number or test a formula.
+The book has fourteen labs, one in each chapter and two in Chapter 4. Seven of them are home labs, in Chapters 1 to 5, 9 and 13. The other seven are data labs, in Chapters 4, 6 to 8 and 10 to 12. There you take published measurements and find a number or test a formula.
 
 An electron needs a vacuum and an atom needs a laboratory, so most home labs use a stand-in that obeys the same mathematics. Laser light behind two slits stands for electrons, and sound in two joined pipes stands for an electron in two wells. Light in a prism tunnels like a particle, and pendulums play the part of a molecule or of an atom. Each lab says where the likeness holds, and where it ends.
 
@@ -155,7 +155,7 @@ Part II is the steepest part for most readers, since it is the most abstract. If
 
 ## Reading paths
 
-You can read the book in order. The three paths below are shorter. Each path is closed: a chapter on it uses only chapters on the same path. Now and then an example mentions another chapter. You can pass over it.
+You can read the book in order. The three paths below are shorter. Each path is closed: a chapter on it uses only chapters on the same path. Two paths end with half a chapter, and @fig:q2-chapter-graph shows arrows into these chapters from outside the path. Those arrows belong to the later sections. The first four sections of Chapter 13 do not use Chapter 11, and the first four of Chapter 12 do not use Chapter 3. Now and then an example mentions another chapter. You can pass over it.
 
 - *A course of one term:* Chapters 1, 2 and 4 to 8. The path ends with the hydrogen atom, the first half of the milestone.
 - *Two-state systems, for quantum computing:* Chapters 1, 2, 4 to 7 and 9. Then come the first four sections of Chapter 13, up to @sec:tdp-pulses. This path leads to Q5.
