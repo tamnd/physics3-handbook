@@ -13,7 +13,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 3. Two skaters stand on smooth ice. Ana, of \qty{60}{kg}, pushes Ben, of \qty{40}{kg}, with a force of \qty{120}{N}. Find the force on each skater and the acceleration of each while they push.
 4. A car speeds up steadily from \qty{5.0}{m/s} to \qty{15}{m/s} over a distance of \qty{50}{m}. Find its acceleration and the time that it takes.
 5. A ball rolls off a table \qty{0.80}{m} high at \qty{2.0}{m/s}. Drag is too small to count. Find the time that it takes to reach the floor, and how far from the foot of the table it lands.
-6. A box of \qty{3.0}{kg} rests on a smooth slope \qty{2.0}{m} long that rises \qty{0.50}{m}. Find the parts of its weight along the slope and across it.
+6. A box of \qty{3.0}{kg} rests on a rough slope \qty{2.0}{m} long that rises \qty{0.50}{m}. Find the parts of its weight along the slope and across it.
 7. A spring stretches \qty{4.0}{cm} when a load of \qty{6.0}{N} hangs from it. Find its stiffness. How far does it stretch when a mass of \qty{0.25}{kg} hangs from it?
 
 ## Mathematics

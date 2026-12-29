@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/S15-energy-momentum-and-rotation/00-front/03-s15-are-you-ready.md
-source_hash: "a2dec5d6"
+source_hash: "c341da1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 3. Hai người trượt băng đứng trên mặt băng nhẵn. Ana, khối lượng \qty{60}{kg}, đẩy Ben, khối lượng \qty{40}{kg}, với lực \qty{120}{N}. Hãy tìm lực lên mỗi người và gia tốc của mỗi người trong khi họ đẩy.
 4. Một ô tô tăng tốc đều từ \qty{5.0}{m/s} lên \qty{15}{m/s} trên quãng đường \qty{50}{m}. Hãy tìm gia tốc của ô tô và thời gian tăng tốc.
 5. Một quả bóng lăn ra khỏi mép bàn cao \qty{0.80}{m} với tốc độ \qty{2.0}{m/s}. Lực cản nhỏ đến mức có thể bỏ qua. Hãy tìm thời gian để bóng chạm sàn, và chỗ bóng rơi cách chân bàn bao xa.
-6. Một cái hộp \qty{3.0}{kg} nằm yên trên mặt dốc nhẵn dài \qty{2.0}{m} và cao \qty{0.50}{m}. Hãy tìm các phần của trọng lượng dọc theo mặt dốc và vuông góc với mặt dốc.
+6. Một cái hộp \qty{3.0}{kg} nằm yên trên mặt dốc nhám dài \qty{2.0}{m} và cao \qty{0.50}{m}. Hãy tìm các phần của trọng lượng dọc theo mặt dốc và vuông góc với mặt dốc.
 7. Một lò xo dãn \qty{4.0}{cm} khi treo vật nặng \qty{6.0}{N} vào nó. Hãy tìm độ cứng của lò xo. Lò xo dãn bao nhiêu khi treo vật có khối lượng \qty{0.25}{kg}?
 
 ## Toán
