@@ -8,9 +8,13 @@
    with CH_I0 = 3.0 kg m^2 (person and chair, arms in, no bottles), CH_DI_ARMS = 1.2 kg m^2 more with the arms out, and
    CH_M = 0.52 kg for each bottle (the term is left out with no bottles). What is modelled: the arm term is a simple
    interpolation in step with r^2, 0 at r_in and 1.2 kg m^2 at r_out, and friction in the bearing of the chair is left
-   out, so L is exactly the same at every r. Each setting of the switch is its own run, which starts at
+   out, so L is exactly the same at every r. (The text estimates Delta I = 1.2 kg m^2 with a rod model of each arm;
+   between the two ends the figure uses the simple r^2 interpolation of chair_i.) Each setting of the switch is its
+   own run, as the runs with and without bottles of tbl:amo-lab-readings, and starts at
    CH_W0 = 1.50 rad/s with the arms out: L = I(r_out) x 1.50 rad/s, 7.0644 kg m^2/s with bottles and 6.30 without.
-   Then omega = L / I (eq:amo-conservation) and K_rot = L^2 / (2 I) (eq:amo-krot), so K_rot I = L^2 / 2 at every r.
+   Then omega = L / I (eq:amo-conservation) and K_rot = L^2 / (2 I) (eq:amo-krot), so K_rot I = L^2 / 2 at every r;
+   the work of the arms is K_rot less its value with the arms out (2.9 J with bottles, as the text says). With the
+   arms in, omega / 1.50 rad/s is the ratio k_b (1.55, with bottles) or k_0 (1.40, without) of eq:amo-chair-i.
    The drawing: on the left the person and the chair seen from the front, as in the still (145 px for each metre),
    with the arms and bottles at r and the marked distance r; in the middle the same seen from above (100 px for each
    metre), with the dashed circle of radius r on which the bottles go round, and a fixed curved arrow for the
@@ -131,7 +135,8 @@ phbFigure("amo-chair", (function () {
     model: function (v) {
       var r = Math.min(R_OUT, Math.max(R_IN, v.r)), b = v.b > 0.5 ? 1 : 0;
       var L = Lof(b), I = chairI(r, b), w = L / I, Kr = L * L / (2 * I);
-      var m = { r: r, Ia: arms(r), Ib: bott(r, b), I: I, w: w, f: w / W0, L: I * w, K: Kr, KI: Kr * I, b: b };
+      var m = { r: r, Ia: arms(r), Ib: bott(r, b), I: I, w: w, f: w / W0, L: I * w, K: Kr, KI: Kr * I, b: b,
+        Wk: Kr - L * L / (2 * chairI(R_OUT, b)) };
       m.say = (r > R_OUT - TOL ? "out" : (r < R_IN + TOL ? "in" : "mid")) + (b ? "" : "0");
       return m;
     },

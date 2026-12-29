@@ -44,6 +44,14 @@ title: Solutions
 5. By @eq:amo-kepler, $v_2 = \qty{51}{km/s} \times \qty{1.0e8}{km}/\qty{5.0e9}{km} = \qty{1.02}{km/s}$, about \qty{1.0}{km/s}.
 :::
 
+::: answer chk:amo-chair-lab
+1. Every part of a rigid body turns with the same angular velocity. So the gyroscope reads the same rate in rad/s wherever it lies on the body. It must lie flat, with its z axis along the axis of the chair.
+2. The ratio is $2.20/1.48 = 1.49$, and $L$ stays the same, so $I$ falls to $1.48/2.20 = 0.673$ of its value, about two thirds.
+3. $B_\text{out} - B_\text{in} = 2 \times \qty{0.52}{kg} \times \left((\qty{0.70}{m})^2 - (\qty{0.20}{m})^2\right) = \qty{0.47}{kg m^2}$.
+4. Friction takes $L$ away all the time, so a longer gap gives a lower second reading and a lower ratio. In the model, friction takes \qty{0.10}{kg m^2/s} each second. In \qty{0.8}{s} this is about 1 % of $L$.
+5. By @eq:amo-krot, $K_\text{rot} = L^2/(2I) = \frac{1}{2}L\omega$. $L$ stays the same, so $K_\text{rot}$ grows in step with $\omega$, by a factor of $2.3/1.5 = 1.53$.
+:::
+
 ## Problems
 
 ::: answer exr:amo-car-post
@@ -166,4 +174,99 @@ At the furthest point, Mars moves $\qty{22.0e3}{m/s} \times \qty{86400}{s} = \qt
 (d) In the same time $\Delta t$, the two angles are $v_1\,\Delta t/r_1$ and $v_2\,\Delta t/r_2$. Their ratio is
 $$ \frac{v_1\,\Delta t/r_1}{v_2\,\Delta t/r_2} = \frac{v_1}{v_2} \times \frac{r_2}{r_1} . $$
 By @eq:amo-kepler, $v_1/v_2 = r_2/r_1$, so the ratio is $(r_2/r_1)^2$. For Mars, $(2.49/2.07)^2 = 1.45$, as in (c). Check: the speed gains one factor $r_2/r_1$, and the shorter distance gives the second factor.
+:::
+
+::: answer exr:amo-lab-tilt
+(a) \qty{1.93}{rad/s}; (b) \qty{1.50}{rad/s} and \qty{2.17}{rad/s}; (c) 1.45 in both cases.
+:::
+
+::: solution exr:amo-lab-tilt
+(a) The reading is $\qty{2.0}{rad/s} \times \cos 15° = \qty{2.0}{rad/s} \times 0.966 = \qty{1.93}{rad/s}$, about 3 % low.
+
+(b) Each true rate is the reading divided by $\cos 15°$. So the rates are $\qty{1.45}{rad/s}/0.966 = \qty{1.50}{rad/s}$ and $\qty{2.10}{rad/s}/0.966 = \qty{2.17}{rad/s}$.
+
+(c) The readings give $2.10/1.45 = 1.45$, and the true rates give $2.17/1.50 = 1.45$. Both readings carry the same factor $\cos 15°$, and it cancels in the ratio. The lab uses only ratios, so a small tilt does no harm if the phone does not move on the lap.
+:::
+
+::: answer exr:amo-lab-friction
+(a) \qty{6.40}{kg m^2/s}; \qty{2.46}{rad/s}; 1.54; (b) \qty{6.64}{kg m^2/s} and \qty{1.66}{rad/s}; \qty{6.10}{kg m^2/s} and \qty{2.35}{rad/s}; (c) 1.41, about 8 % low; (d) 1.52, about 1.3 % low.
+:::
+
+::: solution exr:amo-lab-friction
+(a) By @eq:amo-l, $L = \qty{4.0}{kg m^2} \times \qty{1.60}{rad/s} = \qty{6.40}{kg m^2/s}$. With no friction, $L$ stays the same, so the rate with the arms in is $\qty{6.40}{kg m^2/s}/\qty{2.6}{kg m^2} = \qty{2.46}{rad/s}$. The ratio is $4.0/2.6 = 1.54$.
+
+(b) By @eq:amo-torque, the friction torque changes $L$ by $\tau\,\Delta t$. In the \qty{2.0}{s} before the pull, friction takes away $\qty{0.12}{N m} \times \qty{2.0}{s} = \qty{0.24}{kg m^2/s}$. So $L$ is \qty{6.64}{kg m^2/s} at the first reading, and the reading is $6.64/4.0 = \qty{1.66}{rad/s}$. The second reading comes \qty{2.5}{s} after the pull starts. Friction takes away \qty{0.30}{kg m^2/s} in this time, so $L = \qty{6.10}{kg m^2/s}$, and the reading is $6.10/2.6 = \qty{2.35}{rad/s}$.
+
+(c) The ratio is
+$$ \frac{6.10/2.6}{6.64/4.0} = \frac{6.10}{6.64} \times \frac{4.0}{2.6} = 0.919 \times 1.54 = 1.41 . $$
+The loss of $L$ makes the ratio about 8 % low.
+
+(d) Now $L$ is \qty{6.412}{kg m^2/s} at the first reading and \qty{6.328}{kg m^2/s} at the second, so the readings are \qty{1.60}{rad/s} and \qty{2.43}{rad/s}. The ratio is $0.987 \times 1.54 = 1.52$, only about 1.3 % low. This is why the lab takes readings immediately before and after the pull.
+:::
+
+::: answer exr:amo-lab-second
+(a) \qty{0.44}{kg m^2} and \qty{0.042}{kg m^2}; (b) 1.53, 1.56, 1.65, 1.38, 1.39, 1.51; $k_\text{b} = 1.58$, $k_0 = 1.43$; (c) \qty{2.5}{kg m^2}; (d) to about a third, from about 1.7 to \qty{3.3}{kg m^2}; (e) \qty{0.64}{kg m^2}.
+:::
+
+::: solution exr:amo-lab-second
+(a) $B_\text{out} = 2 \times \qty{0.52}{kg} \times (\qty{0.65}{m})^2 = \qty{0.44}{kg m^2}$, and $B_\text{in} = 2 \times \qty{0.52}{kg} \times (\qty{0.20}{m})^2 = \qty{0.042}{kg m^2}$.
+
+(b) The ratios of the runs with bottles are 1.53, 1.56 and 1.65, with a mean $k_\text{b} = 1.58$. The ratios without bottles are 1.38, 1.39 and 1.51, with a mean $k_0 = 1.43$.
+
+(c) By @eq:amo-chair-i,
+$$ I = \frac{B_\text{out} - k_\text{b} B_\text{in}}{k_\text{b} - k_0} = \frac{0.44 - 1.58 \times 0.042}{1.58 - 1.43}\ \unit{kg m^2} = \frac{0.37}{0.15}\ \unit{kg m^2} = \qty{2.5}{kg m^2} . $$
+
+(d) The difference 0.15 is good to about 0.05, a third of its value. So $I$ is good to about a third too, about \qty{0.8}{kg m^2}, and lies from about 1.7 to \qty{3.3}{kg m^2}. The model behind the simulation used \qty{2.4}{kg m^2}, inside this range.
+
+(e) The method that leaves out the arms solves $I + B_\text{out} = k_\text{b}(I + B_\text{in})$. It gives $I = 0.37/(1.58 - 1)\ \unit{kg m^2} = \qty{0.64}{kg m^2}$. This method gives all of the rise in the rate to the bottles. Most of the rise comes from the arms, so the method finds $I$ far too small.
+:::
+
+::: answer exr:amo-lab-one-bottle
+(a) See the solution; (b) 0.148 for two bottles and 0.075 for one; (c) 0.34 and 0.67; (d) \qty{1.8}{kg}.
+:::
+
+::: hint exr:amo-lab-one-bottle
+For (a), take $k_0(I + B_\text{in})$ away from both sides. For (d), write $B_\text{out} = 2m \times (\qty{0.70}{m})^2$ and $B_\text{in} = 2m \times (\qty{0.20}{m})^2$, and solve for $m$.
+:::
+
+::: solution exr:amo-lab-one-bottle
+(a) Take $k_0(I + B_\text{in})$ away from both sides of $k_0 I + B_\text{out} = k_\text{b}(I + B_\text{in})$. This gives
+$$ (k_\text{b} - k_0)(I + B_\text{in}) = B_\text{out} - k_0 B_\text{in} . $$
+Divide both sides by $I + B_\text{in}$.
+
+(b) For two bottles, $k_\text{b} - k_0 = (0.51 - 1.40 \times 0.042)/(3.0 + 0.042) = 0.451/3.04 = 0.148$. One bottle has half the moment of inertia, so $B_\text{out} = \qty{0.255}{kg m^2}$ and $B_\text{in} = \qty{0.021}{kg m^2}$. Then $k_\text{b} - k_0 = 0.226/3.02 = 0.075$, about half as large.
+
+(c) The share is $0.05/0.148 = 0.34$ with two bottles and $0.05/0.075 = 0.67$ with one, about a third and two thirds. One bottle makes the result twice as uncertain.
+
+(d) Put $k_\text{b} - k_0 = 0.50$ into the result of (a):
+$$ 2m\left(0.70^2 - 1.40 \times 0.20^2\right) = 0.50\left(3.0 + 2m \times 0.20^2\right) . $$
+This gives $0.868\,m = 1.5 + 0.040\,m$, so $0.828\,m = 1.5$ and $m = \qty{1.8}{kg}$. Then $k_\text{b} = 1.90$, and a start at \qty{1.5}{rad/s} gives $1.5 \times 1.90 = \qty{2.85}{rad/s}$ with the arms in. This is close to one turn in \qty{2}{s}, or \qty{3.14}{rad/s}, the top rate in the safety rules. Bottles of \qty{1.8}{kg} are also hard to hold out at arm's length for a whole run.
+:::
+
+::: answer exr:amo-mis-skaters
+(a) Zero; (b) \qty{90}{kg m^2/s} each, \qty{180}{kg m^2/s} in total; (c) \qty{2.67}{rad/s}; (d) \qty{6.0}{rad/s}; \qty{240}{J} and \qty{540}{J}.
+:::
+
+::: solution exr:amo-mis-skaters
+(a) The two momenta have the same size and opposite directions, so the total momentum is zero.
+
+(b) Each skater is \qty{0.75}{m} from the axis, and this is the lever arm. By @eq:amo-point, each has $L = \qty{60}{kg} \times \qty{2.0}{m/s} \times \qty{0.75}{m} = \qty{90}{kg m^2/s}$. Both skaters pass the axis in the same sense of turn, so the two values add to \qty{180}{kg m^2/s}. Bodies on straight lines can have angular momentum, even with a total momentum of zero.
+
+(c) No outside torque acts, so $L$ stays \qty{180}{kg m^2/s}. Each skater keeps the speed \qty{2.0}{m/s} at \qty{0.75}{m} from the axis, so $\omega = 2.0/0.75 = \qty{2.67}{rad/s}$. Check: $I = 2 \times \qty{60}{kg} \times (\qty{0.75}{m})^2 = \qty{67.5}{kg m^2}$, and $I\omega = 67.5 \times 2.67 = \qty{180}{kg m^2/s}$.
+
+(d) Now $I = 2 \times \qty{60}{kg} \times (\qty{0.50}{m})^2 = \qty{30}{kg m^2}$, and by @eq:amo-conservation, $\omega = 180/30 = \qty{6.0}{rad/s}$. Before the pull, $K = 2 \times \frac{1}{2} \times \qty{60}{kg} \times (\qty{2.0}{m/s})^2 = \qty{240}{J}$. After it, by @eq:amo-krot, $K_\text{rot} = 180^2/(2 \times 30)\ \unit{J} = \qty{540}{J}$. The arms of the skaters do \qty{300}{J} of work.
+:::
+
+::: answer exr:amo-mis-wheel
+(a) \qty{1.2}{kg m^2/s}; \qty{-0.013}{N m}; (b) \qty{0.80}{kg m^2/s} and \qty{8.0}{rad/s}; (c) \qty{0.013}{N m}; zero; (d) see the solution.
+:::
+
+::: solution exr:amo-mis-wheel
+(a) By @eq:amo-l, $L = \qty{0.10}{kg m^2} \times \qty{12}{rad/s} = \qty{1.2}{kg m^2/s}$. By @eq:amo-torque, the friction torque is $\Delta L/\Delta t = -\qty{1.2}{kg m^2/s}/\qty{90}{s} = -\qty{0.0133}{N m}$, about \qty{-0.013}{N m}.
+
+(b) In \qty{30}{s}, friction takes away $\qty{0.0133}{N m} \times \qty{30}{s} = \qty{0.40}{kg m^2/s}$. So $L = \qty{0.80}{kg m^2/s}$, and $\omega = 0.80/0.10 = \qty{8.0}{rad/s}$.
+
+(c) At a steady rate, $L$ does not change, so the net torque is zero. The motor must give $+\qty{0.013}{N m}$ to cancel the friction torque.
+
+(d) The torque of the motor does not keep the wheel turning, because it only cancels the friction torque. With no friction, the wheel needs no torque at all and keeps its spin. A torque changes $L$; it is not needed to keep $L$.
 :::

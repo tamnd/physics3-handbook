@@ -12,9 +12,13 @@ The Hubble Space Telescope carries four reaction wheels of about \qty{45}{kg} ea
 
 The IERS follows the turn of the Earth against atomic clocks [@iers-eop20c04]. When the difference comes near \qty{0.9}{s}, clocks add a leap second. In 2022, the General Conference on Weights and Measures decided to allow a larger difference in or before 2035 [@cgpm2022res4].
 
+The lab of @sec:amo-chair-lab needs only a phone with a gyroscope. Most phones have one, but old models and low-cost tablets may not [@phyphox-gyroscope]. Phyphox also has a remote control: a second device on the same network shows the experiment in a web browser [@phyphox-remote]. So the helper can start and stop the recording and watch the trace while the chair turns. The person on the chair then keeps both hands on the bottles.
+
 ## What learners think
 
 Many learners think that a spin needs a push to keep going. Many also think that a faster spin needs energy from outside. The first idea mixes up force and torque. Rimoldini and Singh found that many students used force where torque belongs [@rimoldini2005]. @sec:amo-conservation shows that only an outside torque changes $L$. @sec:amo-spin-energy shows that the extra energy of the skater comes from the muscles. The Predict of the opening asks for a choice before any theory. This follows the interactive lecture demonstrations of Sokoloff and Thornton [@sokoloff1997].
+
+@sec:amo-misconceptions takes up four common ideas. A spin does not need a torque to keep going, and a body need not be rigid to keep its $L$. The kinetic energy of a spin changes when $I$ changes, and a body that moves in a straight line has angular momentum too.
 
 ## Other books
 

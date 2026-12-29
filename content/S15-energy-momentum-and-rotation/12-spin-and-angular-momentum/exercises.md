@@ -55,3 +55,42 @@ Kepler found his second law from the places of Mars. Mars is nearest the Sun at 
 ::: figure fig:amo-exr-mars-areas {fig=s15-12-exr-mars-areas width=0.5}
 The orbit of Mars about the Sun to scale, for @exr:amo-mars-areas. It is almost a circle, but the Sun is not at its centre. The two thin triangles are swept in the same time, here 40 days so that they show. Look at their shapes: the near one is short and wide, the far one long and narrow, and their areas are equal.
 :::
+
+## The lab
+
+::: exercise exr:amo-lab-tilt (A phone that does not lie flat) {level=1 kind=computation}
+A phone on a lap lies at a tilt of \qty{15}{°}, so it reads only $\omega\cos 15°$ of the angular velocity of the chair. (a) Find the reading when the chair turns at \qty{2.0}{rad/s}. (b) In a run at this tilt, the phone reads \qty{1.45}{rad/s} immediately before a pull and \qty{2.10}{rad/s} immediately after it, and find the true rates. (c) Find the ratio of the readings and the ratio of the true rates. Say why the tilt does not change the ratio, as long as it stays the same.
+:::
+
+::: exercise exr:amo-lab-friction (Readings taken too late) {level=2 kind=computation}
+A person and a chair with bottles have $I = \qty{4.0}{kg m^2}$ with the arms out and \qty{2.6}{kg m^2} with the arms in. The chair turns at \qty{1.60}{rad/s} immediately before a pull that takes \qty{0.50}{s}. Friction gives a steady torque of \qty{0.12}{N m} against the turn. (a) Find $L$ at the start of the pull, and the rate with the arms in if there were no friction. Find the ratio of the two rates. (b) A student reads the rate \qty{2.0}{s} before the pull starts and \qty{2.0}{s} after it ends. Find $L$ at each reading and the two readings. (c) Find the ratio of these readings, and by how many per cent friction lowers it. (d) Do the same for readings \qty{0.1}{s} before and after the pull.
+:::
+
+::: exercise exr:amo-lab-second (A second person on the chair) {level=2 kind=data}
+The readings below are simulated: a computer made them for a second person on the chair. The bottles of \qty{0.52}{kg} each move from \qty{0.65}{m} to \qty{0.20}{m}, and the arm motion is the same in all six runs.
+
+| Run | Bottles | $\omega_\text{out}$ (rad/s) | $\omega_\text{in}$ (rad/s) |
+| --- | --- | --- | --- |
+| 1 | yes | 1.60 | 2.45 |
+| 2 | yes | 1.51 | 2.36 |
+| 3 | yes | 1.44 | 2.38 |
+| 4 | no | 1.57 | 2.17 |
+| 5 | no | 1.49 | 2.07 |
+| 6 | no | 1.41 | 2.13 |
+
+(a) Find $B_\text{out}$ and $B_\text{in}$ for the two bottles. (b) Find the ratio $\omega_\text{in}/\omega_\text{out}$ of each run, and the mean ratios $k_\text{b}$ and $k_0$. (c) Use @eq:amo-chair-i to find $I$ of the person and chair with the arms in. (d) The difference of the mean ratios is good to about 0.05. Find how well $I$ is known. (e) Find $I$ by the method that leaves out the arms, and say why it is far too small.
+:::
+
+::: exercise exr:amo-lab-one-bottle (One bottle or two) {level=3 kind=derivation}
+In the lab, $k_0 I + B_\text{out} = k_\text{b}(I + B_\text{in})$. (a) Show that $k_\text{b} - k_0 = (B_\text{out} - k_0 B_\text{in})/(I + B_\text{in})$. (b) Take the model of @sec:amo-chair-lab, with $I = \qty{3.0}{kg m^2}$ and $k_0 = 1.40$. Two bottles give $B_\text{out} = \qty{0.51}{kg m^2}$ and $B_\text{in} = \qty{0.042}{kg m^2}$. Find $k_\text{b} - k_0$ for two bottles and for one; the column of the chair keeps the axis in place. (c) The difference is good to about 0.05. Find the share of $I$ that this gives in each case. (d) Find the mass of each of two bottles that makes $k_\text{b} - k_0 = 0.50$, so that $I$ is good to about a tenth. Start at \qty{1.5}{rad/s}, and say why such bottles are a poor choice.
+:::
+
+## Misconceptions
+
+::: exercise exr:amo-mis-skaters (Two skaters on straight lines) {level=2 kind=context}
+Two skaters of \qty{60}{kg} each glide at \qty{2.0}{m/s} in opposite directions, on two straight parallel lines \qty{1.5}{m} apart. Treat each skater as a small body, and take a vertical axis through the point midway between the lines. (a) Find their total momentum. (b) Find the angular momentum of each skater about the axis, and their total. (c) As they pass, they join hands and turn about the axis, each \qty{0.75}{m} from it. Find their angular velocity, and check that $I\omega$ gives the same $L$. (d) They pull in to \qty{0.50}{m} from the axis. Find the new angular velocity, and the rotational kinetic energy before and after the pull.
+:::
+
+::: exercise exr:amo-mis-wheel (A wheel on a stand) {level=2 kind=context}
+A bicycle wheel on a stand has $I = \qty{0.10}{kg m^2}$ about its axle. Spun to \qty{12}{rad/s} and let go, it slows steadily and stops after \qty{90}{s}. (a) Find its angular momentum at the start and the torque of the friction. (b) Find the angular momentum and the angular velocity \qty{30}{s} after the let-go. (c) Find the torque of a small motor that keeps the wheel at a steady \qty{12}{rad/s}, and the net torque on the wheel. (d) Say what the torque of the motor does, and what torque the wheel would need with no friction at all.
+:::

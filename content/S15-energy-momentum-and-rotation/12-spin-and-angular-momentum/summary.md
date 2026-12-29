@@ -11,6 +11,8 @@ title: Summary
 - The spinning Earth. The Earth has $I = 0.3308\,M R^2 = \qty{8.02e37}{kg m^2}$ and $L = \qty{5.85e33}{kg m^2/s}$ (@sec:amo-earth). The tides give a torque against its spin and pass angular momentum to the orbit of the Moon. The Moon moves away by \qty{38.3}{mm} each year.
 - The length of the day. The IERS record from 1962 to 2026 shows swings of a few milliseconds over decades, not the slow growth over centuries. The core, the oceans and the air trade angular momentum with the solid Earth. Records of eclipses show that the day grows longer by \qty{1.8}{ms} per century on average.
 - Kepler's second law. The pull of the Sun has no lever arm about the Sun, so the angular momentum of a planet about the Sun stays the same. So the line from the Sun sweeps equal areas in equal times. At the nearest and the furthest point, $v_1 r_1 = v_2 r_2$ (@eq:amo-kepler). The Earth moves at \qty{30.29}{km/s} in January and at \qty{29.29}{km/s} in July.
+- The lab. A phone on the lap of a person on a swivel chair reads the angular velocity $\omega_z$ (@sec:amo-chair-lab). A pull of the arms raises the rate by the ratio $\omega_\text{in}/\omega_\text{out}$, so $I$ falls by the same factor. The arms move too, so runs with bottles and without give $I = (B_\text{out} - k_\text{b} B_\text{in})/(k_\text{b} - k_0)$ (@eq:amo-chair-i). The simulated runs give mean ratios of 1.50 and 1.40 and $I = \qty{4.5}{kg m^2}$, good only to about a half.
+- Misconceptions. A spin needs no torque to keep going; a torque changes $L$ (@sec:amo-misconceptions). A body need not be rigid to keep its angular momentum. With $L$ fixed, $K_\text{rot}$ changes when $I$ changes. A body that moves in a straight line past an axis has angular momentum about it.
 
 ## Symbols
 
@@ -29,3 +31,8 @@ title: Summary
 | $K_\text{rot}$ | the rotational kinetic energy, in J | @sec:amo-spin-energy |
 | $M$, $R$ | the mass of the Earth, in kg, and its mean radius, in m | @sec:amo-earth |
 | $r_1$, $v_1$; $r_2$, $v_2$ | the distance from the Sun and the speed at the nearest and at the furthest point of an orbit | @sec:amo-earth |
+| $\omega_z$ | the reading of the phone gyroscope about its z axis, in rad/s | @sec:amo-chair-lab |
+| $\omega_\text{out}$, $\omega_\text{in}$ | the readings immediately before and after a pull of the arms, in rad/s | @sec:amo-chair-lab |
+| $k_\text{b}$, $k_0$ | the mean ratio $\omega_\text{in}/\omega_\text{out}$ of the runs with bottles and without | @sec:amo-chair-lab |
+| $B_\text{out}$, $B_\text{in}$ | the moment of inertia $2mr^2$ of the two bottles with the arms out and in, in kg m² | @sec:amo-chair-lab |
+| $\Delta I$ | the extra moment of inertia of the arms when they are out, in kg m² | @sec:amo-chair-lab |

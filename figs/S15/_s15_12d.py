@@ -218,6 +218,107 @@ MIS = {
 assert MIS == {"torque": ("2.0", 0.0), "star": "259", "wheels": ("36", "9.0"), "pellet": "0.24"}
 
 
+# ------------------------------------------------------------------------------------------- the problems
+# exr:amo-lab-tilt: the phone at a tilt of 15 degrees reads omega cos 15 deg
+_c15 = math.cos(math.radians(15))
+EXR_TILT = (s(2.0 * _c15, ".2f"), s(1.45 / _c15, ".2f"), s(2.10 / _c15, ".2f"), s(2.10 / 1.45, ".2f"),
+            s(2.17 / 1.50, ".2f"))
+assert EXR_TILT == ("1.93", "1.50", "2.17", "1.45", "1.45")
+
+# exr:amo-lab-friction: I 4.0 -> 2.6 kg m^2, 1.60 rad/s immediately before a pull of 0.50 s, friction 0.12 N m
+FR_I1, FR_I2, FR_W, FR_TAU, FR_PULL = 4.0, 2.6, 1.60, 0.12, 0.50
+FR_L = FR_I1 * FR_W
+FR_LB = FR_L + FR_TAU * 2.0                       # 2.0 s before the pull
+FR_LA = FR_L - FR_TAU * (FR_PULL + 2.0)           # 2.0 s after it
+FR_R2 = (FR_LA / FR_LB) * (FR_I1 / FR_I2)
+FR_LB1 = FR_L + FR_TAU * 0.1
+FR_LA1 = FR_L - FR_TAU * (FR_PULL + 0.1)
+FR_R1 = (FR_LA1 / FR_LB1) * (FR_I1 / FR_I2)
+assert (s(FR_L, ".2f"), s(FR_L / FR_I2, ".2f"), s(FR_I1 / FR_I2, ".2f")) == ("6.40", "2.46", "1.54")
+assert (s(FR_LB, ".2f"), s(FR_LB / FR_I1, ".2f"), s(FR_LA, ".2f"), s(FR_LA / FR_I2, ".2f")) == ("6.64", "1.66",
+                                                                                                 "6.10", "2.35")
+assert (s(FR_LA / FR_LB, ".3f"), s(FR_R2, ".2f"), s(100 * (1 - FR_LA / FR_LB), ".0f")) == ("0.919", "1.41", "8")
+assert (s(FR_LB1, ".3f"), s(FR_LA1, ".3f"), s(FR_LA1 / FR_LB1, ".3f"), s(FR_R1, ".2f"),
+        s(100 * (1 - FR_LA1 / FR_LB1), ".1f")) == ("6.412", "6.328", "0.987", "1.52", "1.3")
+
+# exr:amo-lab-second: simulated readings for another person (said so in the problem): I 2.4 kg m^2 with the
+# arms in, 1.0 kg m^2 more with the arms out, the same bottles at 0.65 m and 0.20 m; no friction; scatter 0.04
+SC_I0, SC_DI, SC_RO, SC_RI, SC_SEED = 2.4, 1.0, 0.65, 0.20, 12052
+SC_BO, SC_BI = 2 * CH_M * SC_RO ** 2, 2 * CH_M * SC_RI ** 2
+SC_K1 = (SC_I0 + SC_DI + SC_BO) / (SC_I0 + SC_BI)
+SC_K0 = (SC_I0 + SC_DI) / SC_I0
+
+
+def simulate_second(seed):
+    rng = random.Random(seed)
+    rows = []
+    for k in (SC_K1, SC_K1, SC_K1, SC_K0, SC_K0, SC_K0):
+        w0 = round(rng.uniform(1.4, 1.6), 2)
+        rows.append((round(w0 + rng.gauss(0, LAB_SIGMA), 2), round(w0 * k + rng.gauss(0, LAB_SIGMA), 2)))
+    return tuple(rows)
+
+
+SC_ROWS = simulate_second(SC_SEED)
+SC_R = tuple(float(ratio_txt(a, b)) for a, b in SC_ROWS)
+SC_MK1 = float(s(sum(SC_R[:3]) / 3, ".2f"))
+SC_MK0 = float(s(sum(SC_R[3:]) / 3, ".2f"))
+SC_BO_T, SC_BI_T = float(s(SC_BO, ".2f")), float(s(SC_BI, ".3f"))
+SC_I = (SC_BO_T - SC_MK1 * SC_BI_T) / (SC_MK1 - SC_MK0)
+SC_NAIVE = (SC_BO_T - SC_MK1 * SC_BI_T) / (SC_MK1 - 1)
+
+# exr:amo-lab-one-bottle: k_b - k_0 = (B_out - k_0 B_in)/(I + B_in), the model I = 3.0, k_0 = 1.40
+def kdiff(b_out, b_in, i=CH_I0, k0=CH_K0):
+    return (b_out - k0 * b_in) / (i + b_in)
+
+
+assert abs(kdiff(CH_B_OUT, CH_B_IN) - (CH_K1 - CH_K0)) < 1e-12
+OB_TWO = (0.51 - 1.40 * 0.042) / (3.0 + 0.042)
+OB_ONE = (0.255 - 1.40 * 0.021) / (3.0 + 0.021)
+assert (s(OB_TWO, ".3f"), s(OB_ONE, ".3f"), s(CH_B_OUT / 2, ".3f"), s(CH_B_IN / 2, ".3f")) == ("0.148", "0.075",
+                                                                                                "0.255", "0.021")
+assert (s(0.05 / 0.148, ".2f"), s(0.05 / 0.075, ".2f")) == ("0.34", "0.67")
+# a share of a tenth needs k_b - k_0 = 0.50: 2 m (0.70^2 - 1.40 x 0.20^2) = 0.50 (3.0 + 2 m 0.20^2)
+OB_M = 0.50 * 3.0 / (2 * (0.70 ** 2 - 1.40 * 0.20 ** 2) - 0.50 * 2 * 0.20 ** 2)
+assert s(OB_M, ".1f") == "1.8" and abs(kdiff(2 * OB_M * 0.49, 2 * OB_M * 0.04) - 0.50) < 1e-9
+assert s(1.5 * (1.40 + 0.50), ".2f") == "2.85" and 1.5 * 1.90 < 2 * math.pi / 2
+
+# exr:amo-mis-skaters: two skaters of 60 kg pass at 2.0 m/s on lines 1.5 m apart, join hands, pull in to 0.50 m
+SKP = {
+    "L": s(2 * 60 * 2.0 * 0.75, ".0f"),
+    "w1": s(2.0 / 0.75, ".2f"), "I1": s(2 * 60 * 0.75 ** 2, ".1f"),
+    "I2": s(2 * 60 * 0.50 ** 2, ".0f"), "w2": s(180 / (2 * 60 * 0.50 ** 2), ".1f"),
+    "K1": s(2 * 0.5 * 60 * 2.0 ** 2, ".0f"), "K2": s(180 ** 2 / (2 * 30), ".0f"),
+}
+assert SKP == {"L": "180", "w1": "2.67", "I1": "67.5", "I2": "30", "w2": "6.0", "K1": "240", "K2": "540"}
+assert s(67.5 * 2.67, ".0f") == "180"
+
+# exr:amo-mis-wheel: a wheel of 0.10 kg m^2 on a stand runs down steadily from 12 rad/s to rest in 90 s
+WH = {"L": s(0.10 * 12, ".1f"), "tau": s(1.2 / 90, ".4f"), "L30": s(1.2 - 1.2 / 90 * 30, ".2f"),
+      "w30": s((1.2 - 1.2 / 90 * 30) / 0.10, ".1f")}
+assert WH == {"L": "1.2", "tau": "0.0133", "L30": "0.80", "w30": "8.0"}
+
+
+SC_TABLE = (("1.60", "2.45", "1.53"), ("1.51", "2.36", "1.56"), ("1.44", "2.38", "1.65"),
+            ("1.57", "2.17", "1.38"), ("1.49", "2.07", "1.39"), ("1.41", "2.13", "1.51"))
+assert tuple((s(a, ".2f"), s(b, ".2f"), ratio_txt(a, b)) for a, b in SC_ROWS) == SC_TABLE
+assert (s(SC_MK1, ".2f"), s(SC_MK0, ".2f"), s(SC_MK1 - SC_MK0, ".2f"), s(SC_BO_T, ".2f")) == ("1.58", "1.43",
+                                                                                               "0.15", "0.44")
+assert s(SC_I, ".1f") == "2.5" and s(SC_NAIVE, ".2f") == "0.64" and s(0.05 / 0.15 * 2.5, ".1f") == "0.8"
+assert abs(SC_I - SC_I0) < 0.05 / 0.15 * SC_I
+
+
+# numbers printed only in the solutions of the lab and misconception problems
+assert (s(FR_TAU * 2.0, ".2f"), s(FR_TAU * (FR_PULL + 2.0), ".2f"), s(FR_LB1 / FR_I1, ".2f"),
+        s(FR_LA1 / FR_I2, ".2f")) == ("0.24", "0.30", "1.60", "2.43")
+assert (s(0.44 - 1.58 * 0.042, ".2f"), s((0.44 - 1.58 * 0.042) / 0.15, ".1f"), s(2.5 - 0.8, ".1f"),
+        s(2.5 + 0.8, ".1f"), s(0.37 / 0.58, ".2f")) == ("0.37", "2.5", "1.7", "3.3", "0.64")
+assert (s(0.51 - 1.40 * 0.042, ".3f"), s(0.255 - 1.40 * 0.021, ".3f")) == ("0.451", "0.226")
+assert (s(2 * (0.70 ** 2 - 1.40 * 0.20 ** 2), ".3f"), s(2 * (0.70 ** 2 - 1.40 * 0.20 ** 2) - 0.50 * 2 * 0.20 ** 2, ".3f"),
+        s(2 * math.pi / 2, ".2f")) == ("0.868", "0.828", "3.14")
+assert s(60 * 2.0 * 0.75, ".0f") == "90" and s(540 - 240, ".0f") == "300"
+assert s(1.2 / 90 * 30, ".2f") == "0.40"
+assert s(_c15, ".3f") == "0.966" and s(100 * (1 - _c15), ".0f") == "3" and s(FR_PULL + 2.0, ".1f") == "2.5"
+assert s(180 ** 2 / (2 * 30), ".0f") == "540" and s(2.0 / 0.75, ".2f") == "2.67"
 if __name__ == "__main__":
     print(f"model: B_out {CH_B_OUT:.4f}, B_in {CH_B_IN:.4f}, I_out {CH_I_OUT:.4f}, I_in {CH_I_IN:.4f}, "
           f"L {CH_L:.4f}, w_in {CH_W_IN:.4f}, K {CH_K_OUT:.3f} -> {CH_K_IN:.3f} J, work {CH_WORK:.3f} J")
@@ -229,3 +330,7 @@ if __name__ == "__main__":
           f"{LAB_R0} mean {LAB_K0}")
     print(f"lab: I {LAB_I:.3f}, naive {LAB_NAIVE:.3f}, trace max {LAB_WMAX}, friction share {LAB_FRIC:.4f}")
     print("trace at 0, 3.9, 4.7, 8.9, 9.7, 14:", [LAB_TRACE[LAB_TS.index(t)] for t in (0.0, 3.9, 4.7, 8.9, 9.7, 14.0)])
+    print(f"second: rows {SC_ROWS}, ratios {SC_R}, means {SC_MK1} {SC_MK0}, B {SC_BO_T} {SC_BI_T}, I {SC_I:.3f}, "
+          f"naive {SC_NAIVE:.3f}; true k1 {SC_K1:.4f} k0 {SC_K0:.4f}")
+    print(f"one bottle: two {OB_TWO:.4f}, one {OB_ONE:.4f}, mass for a tenth {OB_M:.3f} kg")
+    print("chk lab", CHK_LAB, "mis", MIS)
