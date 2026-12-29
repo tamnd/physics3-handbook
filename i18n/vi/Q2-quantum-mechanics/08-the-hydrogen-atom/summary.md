@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/summary.md
-source_hash: "da2cf5ac"
+source_hash: "ee5cb98b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,13 @@ reviewed_by: ""
 - Mật độ tại một điểm lớn nhất ở proton. Khả năng trong một lớp vỏ lớn nhất ở $r = a$ (@eq:hyd-shell). Ở trạng thái cơ bản, electron ở bên trong $a$ trong 32 trên 100 phép đo (@eq:hyd-share).
 - Kích thước của các trạng thái tăng như $n^2$ (@eq:hyd-mean-r). Với $l = n - 1$, khoảng cách dễ gặp nhất là bán kính Bohr $n^2a$.
 - So với các electron khác cùng mức, người ta gặp electron s cả ở xa hơn lẫn ở gần hơn (@fig:hyd-shells).
+- Obitan nguyên tử là hàm sóng của một electron. Một lát cắt cho thấy $n - 1$ ranh giới mà ở đó $\psi$ bằng không: $n - l - 1$ đường tròn và $l$ đường thẳng (@fig:hyd-cuts).
+- Lát cắt giấu những gì nằm ngoài nó, đám chấm giấu dấu cộng trừ, còn mặt thì giấu các nút ở bên trong (@tbl:hyd-pictures). Mép của một mặt là do người vẽ chọn.
+- Ở mọi trạng thái có năng lượng xác định, lực hút cho gấp đôi năng lượng của mức, và chuyển động lấy lại một nửa: $\langle U\rangle = -2\langle T\rangle$ (@eq:hyd-balance).
+- Trung bình của $1/\rho$ là $1/n^2$. Trung bình của $1/\rho^2$ là $2/n^3(2l + 1)$ (@eq:hyd-one-over-square).
+- Mọi nguyên tử gồm hai hạt có cùng một bức hình. Chỉ thang độ dài và thang năng lượng là khác nhau (@eq:hyd-scales). Với các điện tích $\pm e$, kích thước nhân năng lượng liên kết là $\qty{0.72}{eV.nm}$ (@eq:hyd-size-energy).
+- Các động lượng ở trạng thái cơ bản có mật độ $\propto 1/(1 + q^2)^4$ (@eq:hyd-momentum). Những thí nghiệm đánh bật electron ra xác nhận đường cong này (@fig:hyd-momentum). Mật độ cao nhất ở động lượng bằng không. Độ lớn dễ gặp nhất là $0{,}58\,\hbar/a$, còn động lượng của Bohr $\hbar/a$ là căn trung bình bình phương.
+- Các mức đo được khớp với $1/n^2$ đến chừng một phần $10^5$. Chúng nằm sâu hơn một chút, và độ lệch giảm gần như $1/n^3$ (@tbl:hyd-lab-result). Nguyên nhân có lẽ là tốc độ của electron.
 
 ## Kí hiệu
 
@@ -55,3 +62,16 @@ reviewed_by: ""
 | $\delta$ | độ hụt lượng tử | @sec:hyd-counting |
 | $P$ | xác suất gặp electron ở trong một quả cầu | @sec:hyd-radial |
 | $R$ | phần của hàm sóng phụ thuộc vào khoảng cách | @sec:hyd-radial |
+| $T$ | động năng; $\langle T\rangle$ là trung bình của nó | @sec:hyd-means |
+| $U$ | thế năng; $\langle U\rangle$ là trung bình của nó | @sec:hyd-means |
+| $v$ | tốc độ của electron, tính là căn trung bình bình phương | @sec:hyd-means |
+| $\alpha$ | hằng số cấu trúc tinh tế trong $v = \alpha c$; ở @exr:hyd-bell là hằng số của một hình chuông | @sec:hyd-means |
+| $Z$ | điện tích của hạt nhân theo đơn vị $e$ | @sec:hyd-relatives |
+| $\Phi$ | hàm sóng của động lượng | @sec:hyd-momentum |
+| $q$ | động lượng theo đơn vị $\hbar/a$ | @sec:hyd-momentum |
+| $p_0$ | động lượng của một electron trong chùm tia | @sec:hyd-momentum |
+| $\varphi$ | góc xoay một máy đếm quanh chùm tia | @sec:hyd-momentum |
+| $T_n$ | độ sâu của mức $n$, tính bằng số sóng | @sec:hyd-levels-lab |
+| $R_\mathrm{H}$, $R_\mathrm{D}$ | hằng số Rydberg của hiđrô và của đơteri | @sec:hyd-levels-lab |
+| $m$ | số của mức dưới của một vạch | @sec:hyd-levels-lab |
+| $G_m$ | độ lệch giữa độ sâu đo được và độ sâu tính được của mức $m$ | @sec:hyd-levels-lab |

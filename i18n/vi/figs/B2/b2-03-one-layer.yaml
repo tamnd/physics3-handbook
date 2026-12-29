@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-03-one-layer.py in Vietnamese.
+'surface': 'bề mặt'
+'layer': 'lớp'
+'space': 'vũ trụ'
+? 'A diagram of a shaded strip, the surface, at the bottom and a tinted strip, the layer, above it, with space at the top. An arrow of sunlight F equals 241.2 goes from space through the layer down to the surface. An arrow sigma T s to the fourth equals 482.5 goes up from the surface and ends at the layer. Two arrows leave the layer, sigma T a to the fourth equals 241.2 up to space and the same down to the surface. The surface is marked T s equals 303.7 K and the layer T a equals 255.4 K.'
+: 'Một sơ đồ gồm một dải tô xám ở dưới cùng là bề mặt, một dải tô màu phía trên là lớp, và vũ trụ ở trên cùng. Một mũi tên ánh nắng F bằng 241,2 đi từ vũ trụ qua lớp xuống bề mặt. Một mũi tên sigma T s mũ bốn bằng 482,5 đi lên từ bề mặt và dừng ở lớp. Hai mũi tên rời khỏi lớp, sigma T a mũ bốn bằng 241,2 đi lên vũ trụ và một mũi tên bằng thế đi xuống bề mặt. Bề mặt được ghi T s bằng 303,7 K và lớp ghi T a bằng 255,4 K.'

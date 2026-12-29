@@ -44,7 +44,7 @@ Bây giờ bạn gom được các câu trả lời:
 | Câu hỏi | Trả lời cho trạng thái cơ bản |
 | --- | --- |
 | Mật độ lớn nhất ở chỗ nào? | ở proton, $r = 0$ |
-| Khoảng cách nào hay gặp nhất? | $r = a$ |
+| Khoảng cách nào dễ gặp nhất? | $r = a$ |
 | Một nửa số phép đo nằm trong khoảng cách nào? | $r = 1{,}34\,a$ |
 | Trung bình của mọi khoảng cách là bao nhiêu? | $r = 1{,}5\,a$ |
 

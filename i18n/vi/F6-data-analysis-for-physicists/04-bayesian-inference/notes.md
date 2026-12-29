@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/notes.md
-source_hash: "797fe378"
+source_hash: "678c9c20"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Giản đồ năm 1929 của Hubble dùng 24 thiên hà, với khoảng cách l�
 
 ## Đi tiếp về đâu
 
-Ở phần sau của chương này, một hậu nghiệm hai tham số được rút về một tham số bằng cách lấy tích phân bỏ đi tham số kia. Trung bình, trung vị và mốt được so sánh như những cách tóm tắt. Khoảng khả tín được đặt cạnh khoảng tin cậy của Chương 2. Phần thực hành tìm $H_0$ từ các siêu tân tinh với cấp sao tuyệt đối của các sao Cepheid. Chương 5 lấy mẫu hậu nghiệm trong nhiều chiều bằng chuỗi Markov, và khớp $H_0$ cùng mật độ vật chất từ DES-SN5YR với ma trận hiệp phương sai của nó. Chương 10 so sánh các mô hình qua bằng chứng của chúng.
+Chương 5 lấy mẫu hậu nghiệm trong nhiều chiều bằng chuỗi Markov, và khớp $H_0$ cùng mật độ vật chất từ DES-SN5YR với ma trận hiệp phương sai của nó. Chương 8 đặt hàm hợp lí profile cạnh hậu nghiệm biên, và dựng các giới hạn trên cổ điển cùng độ phủ của chúng. Chương 10 so sánh các mô hình qua bằng chứng của chúng. Chương 13 đo độ căng giữa giá trị $H_0$ từ thang khoảng cách Cepheid và từ bức xạ nền vi sóng.
 
 Thống kê Bayes, các mật độ gamma của chương này và những tiên nghiệm không đổi theo biến được trình bày như toán học ở math3:P2 và math3:P7.
 

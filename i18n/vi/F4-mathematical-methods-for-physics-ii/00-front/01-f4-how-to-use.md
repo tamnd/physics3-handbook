@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F4-mathematical-methods-for-physics-ii/00-front/01-f4-how-to-use.md
-source_hash: "717dda16"
+source_hash: "d4df7df0"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Các bài thực hành dùng điện thoại và bộ dụng cụ của F3, vài
 | Một trống khung, một trống tom, hoặc một quả bóng bay căng trên một lon thiếc | 10 | 10 |
 | Một sợi chun mũ hoặc một dây chun dài, các túi nhỏ đựng tiền xu, hai cái đinh hoặc kẹp | 11 | 2 |
 | Chỉ, băng dính và một cuốn sách | 12 | 1 |
-| Ống xốp bọc ống nước xẻ đôi theo chiều dài, hoặc bìa cứng, và hai viên bi giống nhau | 13 | 4 |
+| Một ống xốp bọc ống nước cỡ 22 mm, hai tấm bìa cứng, một dao rọc giấy và hai viên bi giống nhau | 13 | 4 |
 
 : Bộ dụng cụ của cuốn sách. Các món mới tốn khoảng 46 đô la Mỹ năm 2026; các món của F3 tốn khoảng 30. {#tbl:f4-kit}
 

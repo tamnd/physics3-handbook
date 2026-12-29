@@ -1,0 +1,6 @@
+# invmass -out R1/invmass/out
+file,peak,lo_GeV,hi_GeV,bin_GeV,events,centre_GeV,centre_error_GeV,sigma_GeV,sigma_error_GeV,deviance,ndf,pdg_GeV,errors_from_pdg
+events.csv,J/psi,2.8,3.4,0.02,214,3.09478,0.0026,0.03017,0.0021,26.2,25,3.0969,-0.82
+masses.csv,J/psi,2.8,3.4,0.02,8631,3.09338,0.00044,0.03181,0.00037,103.0,25,3.0969,-7.98
+events.csv,Z,76,106,1,195,91.0341,0.2,2.196,0.17,37.6,25,91.188,-0.77
+masses.csv,Z,76,106,1,5454,90.8059,0.04,2.24,0.035,154.7,25,91.188,-9.52

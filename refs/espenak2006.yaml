@@ -1,0 +1,10 @@
+key: espenak2006
+type: web
+authors: [Fred Espenak, Jean Meeus]
+title: "Polynomial Expressions for Delta T"
+publisher: NASA Goddard Space Flight Center
+year: 2006
+url: https://eclipse.gsfc.nasa.gov/SEhelp/deltatpoly2004.html
+accessed: 2026-12-29
+open: true
+note: Polynomials for the difference Delta T between Terrestrial Time and Universal Time over five millennia, adapted from the Five Millennium Canon of Solar Eclipses. They reproduce the table of Delta T on the same site, which cites Morrison and Stephenson (2004). F7 Chapter 1 takes Delta T for AD 139 from the polynomial for the years -500 to +500.

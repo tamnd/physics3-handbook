@@ -19,3 +19,38 @@ title: Summary
 - A Green's function is a sum over modes, $\sum_n X_n(x)X_n(x')/(N_n\lambda_n)$, symmetric at a glance. The first mode gives \qty{81}{\%} of the tent at the middle of the cord; a bag near a post needs many more.
 - Shaken at $\omega = ck$, each term gets the denominator $(n\pi/L)^2 - k^2$, with a pole at the frequency of its mode. A force of \qty{0.10}{N} at the middle of the cord swings it by \qty{5.0}{mm} when slow, \qty{6.37}{mm} at half of $f_1 = \qty{13.2}{Hz}$, without bound at $f_1$, and not at all at $2f_1$.
 - One dip of a bag at the middle gives the tension, $F_\mathrm{T} = FL/(4d)$, and then every other dip is a prediction. An elastic cord keeps its tension under the bags and stays linear; a steel wire does not.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $L$ | the length of the cord or of a wire | @sec:grn-string |
+| $F_\mathrm{T}$ | the tension of the cord | @sec:grn-string |
+| $u$ | the dip of the cord below the line of its posts | @sec:grn-string |
+| $x'$ | the place of the point load | @sec:grn-string |
+| $F$ | the weight of a bag, or the force of the image | @sec:grn-string |
+| $d$ | the depth of the cord under the bag | @sec:grn-string |
+| $w$ | the load per length of the cord | @sec:grn-string |
+| $G(x, x')$ | the Green's function, the response to a unit point load | @sec:grn-string |
+| $x_<$ | the smaller of $x$ and $x'$ | @sec:grn-string |
+| $x_>$ | the larger of $x$ and $x'$ | @sec:grn-string |
+| $f(x)$ | the load of the general equation | @sec:grn-construction |
+| $p(x)$ | the coefficient of the derivative term in the form of Chapter 8 | @sec:grn-construction |
+| $q(x)$ | the coefficient of the undifferentiated term | @sec:grn-construction |
+| $u_1$ | the free solution that meets the left condition | @sec:grn-construction |
+| $u_2$ | the free solution that meets the right condition | @sec:grn-construction |
+| $C$ | the constant $p(u_1'u_2 - u_1u_2')$ of the recipe | @sec:grn-construction |
+| $\theta$ | the temperature of the wire above the room | @sec:grn-construction |
+| $k$ | the thermal conductivity, a spring stiffness, or the wavenumber $\omega/c$ | @sec:grn-construction |
+| $m$ | the inverse heat length $\sqrt{hP/kA}$ of a wire, or a mass | @sec:grn-construction |
+| $\mathcal{L}$ | the operator $-(pu')' + qu$ | @sec:grn-construction |
+| $\rho$ | the density of copper, or the charge density | @sec:grn-construction |
+| $G(t, t')$ | the causal Green's function, the impulse response | @sec:grn-oscillator |
+| $\phi$ | the electric potential | @sec:grn-poisson |
+| $q$ | the point charge above the sheet | @sec:grn-poisson |
+| $z_0$ | the height of the charge above the sheet | @sec:grn-poisson |
+| $\sigma$ | the charge on each square metre of the sheet | @sec:grn-poisson |
+| $D$ | the diffusivity $k/\rho c_p$ | @sec:grn-heat-wave |
+| $\mu$ | the mass per length of the cord | @sec:grn-heat-wave |
+| $c$ | the speed of waves on the cord or of sound | @sec:grn-heat-wave |
+| $G_\omega(x, x')$ | the Green's function of the cord shaken at $\omega$ | @sec:grn-modes |
