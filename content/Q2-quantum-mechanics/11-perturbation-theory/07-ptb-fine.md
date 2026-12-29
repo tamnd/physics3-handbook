@@ -6,7 +6,7 @@ What did Chapter 8 leave out? Two things that you know already. The electron mov
 
 ## The speed
 
-For a fast particle the kinetic energy is not $p^2/2m$. Relativity gives (Q1 used this for fast electrons)
+For a fast particle the kinetic energy is not $p^2/2m$. Relativity has $E^2 = p^2c^2 + m^2c^4$ for the energy with the rest energy $mc^2$ (@exr:dbw-fast-limit). So the kinetic energy is
 $$ T = \sqrt{p^2c^2 + m^2c^4} - mc^2 = \frac{p^2}{2m} - \frac{p^4}{8m^3c^2} + \dots $$ {#eq:ptb-kinetic}
 Here $m$ is the mass of the electron. The second term is our small term. It is always negative, so it pulls every level down.
 

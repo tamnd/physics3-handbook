@@ -2,7 +2,7 @@
 title: Hydrogen in an electric field
 ---
 
-In 1913 Johannes Stark sent hydrogen through a strong electric field and photographed its blue line. It had split into several parts [@stark1913]. The splitting grew in proportion to the field. But the field first has to pull the atom into a dipole. So the shift should grow with the *square* of the field, as you saw in Section 3. Who is right?
+In 1913 Johannes Stark sent hydrogen through a strong electric field and photographed its blue-green line. It had split into several parts [@stark1913]. The splitting grew in proportion to the field. But the field first has to pull the atom into a dipole. So the shift should grow with the *square* of the field, as you saw in Section 3. Who is right?
 
 ## Four states, one table
 
@@ -56,7 +56,7 @@ A hydrogen atom is in a field of $\qty{e7}{V/m}$, as in Stark's experiment. Comp
 *Look at the light.* The line from $n = 2$ to $n = 1$ lies at $\qty{10.2}{eV}$. It splits into three lines, $\qty{1.59}{meV}$ apart. In wavelength this is $\qty{0.019}{nm}$.
 :::
 
-For the higher levels the result is similar. The shifts are $\frac32\,n\,k\,ea_0\mathcal{E}$, where $k$ runs from $-(n - 1)$ to $n - 1$ [@schrodinger1926d]. For $n = 4$ the outer states move by $18\,ea_0\mathcal{E}$, six times more than for $n = 2$. So Stark's blue line, from $n = 4$ to $n = 2$, splits into many parts. Erwin Schrödinger invented his perturbation theory in 1926 to calculate exactly this. Large atoms with $n = 50$ feel fields of a few volts per metre, and they are used today as sensors.
+For the higher levels the result is similar. The shifts are $\frac32\,n\,k\,ea_0\mathcal{E}$, where $k$ runs from $-(n - 1)$ to $n - 1$ [@schrodinger1926d]. For $n = 4$ the outer states move by $18\,ea_0\mathcal{E}$, six times more than for $n = 2$. So Stark's blue-green line, from $n = 4$ to $n = 2$, splits into many parts. Erwin Schrödinger invented his perturbation theory in 1926 to calculate exactly this. Large atoms with $n = 50$ feel fields of a few volts per metre, and they are used today as sensors.
 
 There is a limit from below, too. The four states share a level only as long as you do not look too closely. The next section shows that they are split by up to $\qty{45}{\micro eV}$. The field must do much more than this, so it has to be well above $\qty{3e5}{V/m}$. In a weaker field you must first take the finer splitting into account.
 
