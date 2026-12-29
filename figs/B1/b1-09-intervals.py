@@ -15,7 +15,7 @@ ALT = ("Four rows of short vertical ticks along a frequency axis from 0 to 1000 
        "the E3 row, at 330, 660 and 990, and all four on the A3 row.")
 
 F0 = 110
-ROWS = [("A2", Fraction(1), None), ("D3", Fraction(4, 3), "fourth, 4/3"), ("E3", Fraction(3, 2), "fifth, 3/2"),
+ROWS = [("A2", Fraction(1), None), ("D3", Fraction(4, 3), "fourth, 4/3"), (f"E{3}", Fraction(3, 2), "fifth, 3/2"),
         ("A3", Fraction(2), "octave, 2")]
 
 

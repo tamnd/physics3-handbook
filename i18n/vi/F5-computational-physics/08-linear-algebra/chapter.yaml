@@ -1,11 +1,11 @@
 source: content/F5-computational-physics/08-linear-algebra/chapter.yaml
-source_hash: "67b07970"
+source_hash: "40ac1b93"
 translator: agent
 reviewed_by: ""
 title: Đại số tuyến tính
-budget: 30
+budget: 58
 concepts: [partial-pivoting, lu-factorization, condition-number]
-figures: [f5-08-opening, f5-08-elim, f5-08-time, f5-08-lines, f5-08-hilbert]
+figures: [f5-08-opening, f5-08-elim, f5-08-time, f5-08-lines, f5-08-hilbert, f5-08-lsq, f5-08-power, f5-08-lab]
 sims: [lin-condition]
-data: [ieee14-grid]
-sources: [christie1993, zimmerman2011, stott2009, josz2016, kirchhoff1847, grcar2011, vonneumann1947, turing1948, wilkinson1961, trefethen1997, golub2013, higham2002, hilbert1894, newman2013]
+data: [ieee14-grid, cobe-firas]
+sources: [christie1993, zimmerman2011, stott2009, josz2016, kirchhoff1847, grcar2011, vonneumann1947, turing1948, wilkinson1961, trefethen1997, golub2013, higham2002, hilbert1894, newman2013, fixsen1996, lauchli1961, householder1958, golub1965, newman1965, parker1967, vonmises1929, jacobi1846]

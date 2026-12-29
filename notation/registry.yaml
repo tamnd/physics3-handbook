@@ -2180,6 +2180,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'an eigenvalue, the square of a frequency in units of $k/M$'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the growth rate of a wobble about the middle axis'
@@ -3047,6 +3050,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the time by which a wave is delayed'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the delay once round a loop'
@@ -3152,6 +3158,9 @@ symbols:
     concept: lc-circuit
     volume: E1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the natural angular frequency of a bound electron'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the angular velocity at the start, in rad/s'
@@ -3172,6 +3181,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the damping rate of a bound electron'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the gyromagnetic ratio of a particle, with its sign'
@@ -3273,6 +3285,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the shift of inverse iteration'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the rms size of a cloud'
@@ -4194,6 +4209,9 @@ symbols:
     meaning: the frequency of light
     volume: A1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the wavenumber of a point of the spectrum, per cm'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the frequency of a matter wave, $E/h$'
@@ -4542,6 +4560,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the distance of the frequency below a line, $\omega_0 - \omega$'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the tunnel splitting'
@@ -4875,6 +4896,9 @@ symbols:
     meaning: the position at t = 0
     volume: M2
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the amplitude of the swing of a bound electron'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the length of the oscillator'
@@ -5199,6 +5223,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the extinction index, minus the imaginary part of the complex index'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the constant of the tail, $\sqrt{-\varepsilon}$'
@@ -5287,6 +5314,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the amount by which the index for X-rays falls below 1'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the difference of the phases of two ways'
@@ -5476,6 +5506,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the radius of the sphere of positive charge of the Thomson atom'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'a state of one particle, as a function of the place'
@@ -5803,6 +5836,9 @@ symbols:
     meaning: the spring constant of a whole spring
     volume: M2
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the spring constant that binds an electron'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the stiffness of a spring'
@@ -6720,6 +6756,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the factor by which the shifts of the local mode fall from atom to atom'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'a draw from $N(0, 1)$, or the factor of the stretch move'
@@ -6945,6 +6984,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the conductance $1/R$ of a resistor'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the gradient of the field along $z$'
@@ -7019,6 +7061,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the Rayleigh quotient, the estimate of an eigenvalue'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the distance from the proton in units of $a$'
@@ -7378,6 +7423,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the reflectance at normal incidence'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the radius of a wheel, a disc or a can, in m'
@@ -7487,6 +7535,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the shifted and scaled variable $(\nu - 11.80)/9.53$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the difference of the places of two particles'
@@ -8362,6 +8413,9 @@ symbols:
     meaning: 'the column of sensitivity coefficients'
     volume: F2
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the coefficients of the fitted polynomial'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the arrow in the table of a system with two states'
@@ -8828,6 +8882,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the strength of a resonance in the index of a glass, $\omega_\mathrm{p}^2/\omega_0^2$'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the size of the magnetic field'
@@ -9132,6 +9189,9 @@ symbols:
     meaning: 'the threshold wavelength of a metal, $hc/\phi$'
     volume: Q1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the wavelength in vacuum of a resonance'
       - scope: A1
         meaning: the wavelength of a line at rest
       # Q1 chapter 5, X-rays and the Compton effect
@@ -9665,6 +9725,10 @@ symbols:
     macro: 'V_k'
     meaning: 'the accelerating voltage of the peak or dip $k$'
     volume: Q1
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the voltage of node $k$ of the lab against g, for $k$ = a, b, c, d'
   - latex: '\delta_k'
     macro: '\delta_k'
     meaning: 'the energy gained over one mean free path at the dip $k$'
@@ -10226,6 +10290,10 @@ symbols:
     meaning: 'the Compton wavelength of the electron, $h/(m_\mathrm{e}c)$'
     concept: compton-wavelength
     volume: Q1
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the wavelength of the red hydrogen line C, 656.3 nm'
   - latex: '\mathbf{p}'
     macro: '\mathbf{p}'
     meaning: 'the momentum of the photon before the collision'
@@ -10573,6 +10641,10 @@ symbols:
     macro: '\mathsf{Q}'
     meaning: the orthogonal matrix of the unit eigenvectors
     volume: F3
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the orthogonal factor of QR, the product of the reflections'
   - latex: '\mathsf{\Lambda}'
     macro: '\mathsf{\Lambda}'
     meaning: the diagonal matrix of the eigenvalues
@@ -10631,6 +10703,9 @@ symbols:
     meaning: 'the response function, $\chi'' - i\chi''''$'
     volume: F4
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the electric susceptibility of a material, $\chi'' - \mathrm{i}\chi''''$'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the anharmonicity of a molecule'
@@ -10641,10 +10716,18 @@ symbols:
     macro: '\chi'''
     meaning: 'the in-phase part of $\chi$'
     volume: F4
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the real part of $\chi$'
   - latex: '\chi'''''
     macro: '\chi'''''
     meaning: 'the absorbing part of $\chi$'
     volume: F4
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'minus the imaginary part of $\chi$'
   - latex: '\mathrm{P}\!\int'
     macro: '\mathrm{P}\!\int'
     meaning: 'the principal value of an integral'
@@ -12517,6 +12600,10 @@ symbols:
     macro: '\Delta z'
     meaning: the dip of the surface of a stirred cup
     volume: B1
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the thickness of a thin sheet of material'
   # B1 chapter 10, Colour and light
   - latex: 'P_0'
     macro: 'P_0'
@@ -12712,6 +12799,10 @@ symbols:
     macro: '\sigma_i'
     meaning: 'the spread of the velocity of galaxy $i$ about the line of a fit'
     volume: A1
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the standard uncertainty of point $i$'
   - latex: '\sigma_{v,i}'
     macro: '\sigma_{v,i}'
     meaning: 'the error of the measured velocity of galaxy $i$'
@@ -12746,6 +12837,9 @@ symbols:
     meaning: 'the wavenumber in vacuum, 2 pi over the wavelength'
     volume: E3
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the wave number in vacuum, $2\pi/\lambda$'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the mean wave number of a packet'
@@ -12785,6 +12879,10 @@ symbols:
     macro: '\theta_\mathrm{t}'
     meaning: 'the angle of the light inside a film'
     volume: E3
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the angle of the transmitted ray from the surface'
   - latex: 'r_m'
     macro: 'r_m'
     meaning: 'the radius of the dark ring of Newton of order m'
@@ -13809,6 +13907,15 @@ symbols:
     meaning: 'the shadow Hamiltonian'
     volume: F5
   # F5 chapter 8, Linear algebra
+  - latex: 'u_n'
+    macro: 'u_n'
+    meaning: 'the shift of atom $n$ in a mode'
+    volume: F5
+  - latex: 'R_\mathrm{m}'
+    macro: 'R_\mathrm{m}'
+    meaning: 'the input resistance of a voltmeter'
+    volume: F5
+  # F5 chapter 8, Linear algebra
   - latex: '\theta_i'
     macro: '\theta_i'
     meaning: 'the phase angle of the voltage at bus $i$, in radians'
@@ -14402,7 +14509,7 @@ symbols:
     local:
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
-        meaning: 'the Hilbert matrix, with the entries $1/(i + j - 1)$'
+        meaning: 'the Hilbert matrix, with the entries $1/(i + j - 1)$; in @sec:lin-least-squares, a Householder reflection'
   - latex: 'V_\mathrm{Z}'
     macro: 'V_\mathrm{Z}'
     meaning: 'the Zener voltage, the voltage of a Zener diode in breakdown'
@@ -15102,6 +15209,9 @@ symbols:
     meaning: 'the matrix that turns the axes, $R_{ij} = \hat{\mathbf{e}}''_i\cdot\hat{\mathbf{e}}_j$'
     volume: F4
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the upper triangular factor of QR'
       - scope: M3
         meaning: the rotation matrix from body axes to room axes
   # M3 Analytical Mechanics, chapter 7
@@ -15290,3 +15400,39 @@ symbols:
     macro: 'm_\mathrm{nut}'
     meaning: 'the mass of one locked pair of nuts'
     volume: M3
+  - latex: '\kappa_\mathrm{max}'
+    macro: '\kappa_\mathrm{max}'
+    meaning: 'the extinction index at the centre of a line'
+    volume: E3
+  - latex: '\tilde{n}'
+    macro: '\tilde{n}'
+    meaning: 'the complex refractive index, $n - \mathrm{i}\kappa$'
+    volume: E3
+  - latex: 'n_\mathrm{one}'
+    macro: 'n_\mathrm{one}'
+    meaning: 'the index of the one-resonance model of a glass'
+    volume: E3
+  - latex: '\alpha_\mathrm{a}'
+    macro: '\alpha_\mathrm{a}'
+    meaning: 'the absorption coefficient, the rate at which the irradiance falls with depth'
+    volume: E3
+  - latex: '\tilde{E}'
+    macro: '\tilde{E}'
+    meaning: 'the complex amplitude of the electric field'
+    volume: E3
+  - latex: '\tilde{P}'
+    macro: '\tilde{P}'
+    meaning: 'the complex amplitude of the polarization'
+    volume: E3
+  - latex: '\lambda_\mathrm{F}'
+    macro: '\lambda_\mathrm{F}'
+    meaning: 'the wavelength of the blue hydrogen line F, 486.1 nm'
+    volume: E3
+  - latex: 'y_\mathrm{F}'
+    macro: 'y_\mathrm{F}'
+    meaning: '$1/(n_\mathrm{F}^2 - 1)$ for a glass'
+    volume: E3
+  - latex: 'y_\mathrm{C}'
+    macro: 'y_\mathrm{C}'
+    meaning: '$1/(n_\mathrm{C}^2 - 1)$ for a glass'
+    volume: E3
