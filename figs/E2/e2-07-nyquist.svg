@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.8pt" height="125.23pt" viewBox="0 0 333.8 125.23">
-<!-- figure e2-07-nyquist from figs/E2/e2-07-nyquist.py, function nyquist; no label -->
-<metadata id="m3-figure">{"name": "e2-07-nyquist", "source": "figs/E2/e2-07-nyquist.py", "function": "nyquist", "labels": [], "sha256": "8b644f1b5304b8a0d525184f1fa6b8a72366566b6289ff7f4aef58c8f7c6d760", "alt": "Two circuits. In the first, two resistors, each marked R and T, stand side by side and are joined by a wire at the top and a wire at the bottom. Two arrows along the top wire point opposite ways, each marked k B T delta f. In the second, the left resistor is drawn as a source of noise v in series with a resistor R, joined in a loop to the right resistor R. An arrow beside the top wire gives the current v over 2 R, and the right resistor is marked with the power v squared over 4 R."}</metadata>
+<!-- figure e2-07-nyquist from figs/E2/e2-07-nyquist.py, function nyquist; fig:nse-nyquist -->
+<metadata id="m3-figure">{"name": "e2-07-nyquist", "source": "figs/E2/e2-07-nyquist.py", "function": "nyquist", "labels": ["fig:nse-nyquist"], "sha256": "8b644f1b5304b8a0d525184f1fa6b8a72366566b6289ff7f4aef58c8f7c6d760", "alt": "Two circuits. In the first, two resistors, each marked R and T, stand side by side and are joined by a wire at the top and a wire at the bottom. Two arrows along the top wire point opposite ways, each marked k B T delta f. In the second, the left resistor is drawn as a source of noise v in series with a resistor R, joined in a loop to the right resistor R. An arrow beside the top wire gives the current v over 2 R, and the right resistor is marked with the power v squared over 4 R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.11pt" height="151.51pt" viewBox="0 0 331.11 151.51">
-<!-- figure e2-07-hum from figs/E2/e2-07-hum.py, function hum; no label -->
-<metadata id="m3-figure">{"name": "e2-07-hum", "source": "figs/E2/e2-07-hum.py", "function": "hum", "labels": [], "sha256": "cf859bee44c3e6d240aab46485887723102b22ab3e17c3aa7e905b7531a380dd", "alt": "A graph of the noise density at the input of a sound card, in nanovolts per root hertz on a logarithmic scale from 1 to 1000, against the frequency from 0 to 300 hertz. Two ragged curves lie along a floor near 20 nanovolts per root hertz. Narrow peaks stand up from both at 50, 100, 150, 200 and 250 hertz, tallest at 50 and next at 150. The curve made with bins of 2.5 hertz has peaks twice as tall as the curve made with bins of 10 hertz, while its floor is at the same height."}</metadata>
+<!-- figure e2-07-hum from figs/E2/e2-07-hum.py, function hum; fig:nse-hum -->
+<metadata id="m3-figure">{"name": "e2-07-hum", "source": "figs/E2/e2-07-hum.py", "function": "hum", "labels": ["fig:nse-hum"], "sha256": "cf859bee44c3e6d240aab46485887723102b22ab3e17c3aa7e905b7531a380dd", "alt": "A graph of the noise density at the input of a sound card, in nanovolts per root hertz on a logarithmic scale from 1 to 1000, against the frequency from 0 to 300 hertz. Two ragged curves lie along a floor near 20 nanovolts per root hertz. Narrow peaks stand up from both at 50, 100, 150, 200 and 250 hertz, tallest at 50 and next at 150. The curve made with bins of 2.5 hertz has peaks twice as tall as the curve made with bins of 10 hertz, while its floor is at the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

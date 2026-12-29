@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.55pt" height="128.66pt" viewBox="0 0 324.55 128.66">
-<!-- figure e2-07-johnson-data from figs/E2/e2-07-johnson-data.py, function johnson_data; no label -->
-<metadata id="m3-figure">{"name": "e2-07-johnson-data", "source": "figs/E2/e2-07-johnson-data.py", "function": "johnson_data", "labels": [], "sha256": "730caca429233bedd3b50ab1f4b0a66488597b6796d183b57026ab98f26dcf92", "alt": "A graph of 23 points, the value of Boltzmann's constant from each run of Johnson's Table I, against the number of the run from 1 to 23, on a scale from 0.8 to 1.8 times 10 to the minus 23 joules per kelvin. The points scatter between 0.95 and 1.70. A solid line marks their mean, 1.27, and a dashed line higher up marks the exact value of today, 1.38."}</metadata>
+<!-- figure e2-07-johnson-data from figs/E2/e2-07-johnson-data.py, function johnson_data; fig:nse-johnson-data -->
+<metadata id="m3-figure">{"name": "e2-07-johnson-data", "source": "figs/E2/e2-07-johnson-data.py", "function": "johnson_data", "labels": ["fig:nse-johnson-data"], "sha256": "730caca429233bedd3b50ab1f4b0a66488597b6796d183b57026ab98f26dcf92", "alt": "A graph of 23 points, the value of Boltzmann's constant from each run of Johnson's Table I, against the number of the run from 1 to 23, on a scale from 0.8 to 1.8 times 10 to the minus 23 joules per kelvin. The points scatter between 0.95 and 1.70. A solid line marks their mean, 1.27, and a dashed line higher up marks the exact value of today, 1.38."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

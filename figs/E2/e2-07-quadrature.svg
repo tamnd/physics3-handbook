@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.18pt" height="162.65pt" viewBox="0 0 375.18 162.65">
-<!-- figure e2-07-quadrature from figs/E2/e2-07-quadrature.py, function quadrature; no label -->
-<metadata id="m3-figure">{"name": "e2-07-quadrature", "source": "figs/E2/e2-07-quadrature.py", "function": "quadrature", "labels": [], "sha256": "8a44c88167db671b711fde3ee2b26b65f23bc693edb944f53c0773fc4961f0e6", "alt": "Two drawings. The first shows three ragged noise traces over 2 milliseconds, one above the other: v 1 of 3 microvolts rms, v 2 of 4 microvolts rms, and at the bottom their sum, v 1 plus v 2, of 5 microvolts rms, which is larger than each but smaller than 7. The second is a right triangle with the short sides 3 and 4 and the long side 5, in microvolts."}</metadata>
+<!-- figure e2-07-quadrature from figs/E2/e2-07-quadrature.py, function quadrature; fig:nse-quadrature -->
+<metadata id="m3-figure">{"name": "e2-07-quadrature", "source": "figs/E2/e2-07-quadrature.py", "function": "quadrature", "labels": ["fig:nse-quadrature"], "sha256": "8a44c88167db671b711fde3ee2b26b65f23bc693edb944f53c0773fc4961f0e6", "alt": "Two drawings. The first shows three ragged noise traces over 2 milliseconds, one above the other: v 1 of 3 microvolts rms, v 2 of 4 microvolts rms, and at the bottom their sum, v 1 plus v 2, of 5 microvolts rms, which is larger than each but smaller than 7. The second is a right triangle with the short sides 3 and 4 and the long side 5, in microvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

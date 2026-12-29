@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.68pt" height="109.12pt" viewBox="0 0 260.68 109.12">
-<!-- figure e2-07-predict from figs/E2/e2-07-predict.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "e2-07-predict", "source": "figs/E2/e2-07-predict.py", "function": "predict", "labels": [], "sha256": "9b330b42c8b5c18a0ed0acd89ac96895cf8349e7272699c7c96bdc5ed3b0cd29", "alt": "A resistor of 10 kilohms at 20 degrees Celsius, drawn on its own, with a voltmeter joined across its two leads. The voltmeter is marked band 1 hertz. Beside it, four boxes give the choices: 13 picovolts, 13 nanovolts, 13 microvolts and 13 millivolts, each with a question mark."}</metadata>
+<!-- figure e2-07-predict from figs/E2/e2-07-predict.py, function predict; fig:nse-predict -->
+<metadata id="m3-figure">{"name": "e2-07-predict", "source": "figs/E2/e2-07-predict.py", "function": "predict", "labels": ["fig:nse-predict"], "sha256": "9b330b42c8b5c18a0ed0acd89ac96895cf8349e7272699c7c96bdc5ed3b0cd29", "alt": "A resistor of 10 kilohms at 20 degrees Celsius, drawn on its own, with a voltmeter joined across its two leads. The voltmeter is marked band 1 hertz. Beside it, four boxes give the choices: 13 picovolts, 13 nanovolts, 13 microvolts and 13 millivolts, each with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

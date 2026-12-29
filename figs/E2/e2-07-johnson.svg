@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.61pt" height="134.5pt" viewBox="0 0 378.61 134.5">
-<!-- figure e2-07-johnson from figs/E2/e2-07-johnson.py, function johnson_fig; no label -->
-<metadata id="m3-figure">{"name": "e2-07-johnson", "source": "figs/E2/e2-07-johnson.py", "function": "johnson_fig", "labels": [], "sha256": "95af9d516ed4845356a1d2b9f14898a6fe2e4b9506c9662d46dd7945c124b06f", "alt": "Two graphs. The first shows a ragged noise voltage against time from 0 to 5 milliseconds, on a scale from minus 20 to 20 microvolts, marked 5.7 microvolts rms. The second shows the root of its spectral density against the frequency from 0 to 24 kilohertz: a jagged line that scatters about a flat dashed level at 40 nanovolts per root hertz up to 20 kilohertz, the edge of the band, and drops to zero above it."}</metadata>
+<!-- figure e2-07-johnson from figs/E2/e2-07-johnson.py, function johnson_fig; fig:nse-johnson -->
+<metadata id="m3-figure">{"name": "e2-07-johnson", "source": "figs/E2/e2-07-johnson.py", "function": "johnson_fig", "labels": ["fig:nse-johnson"], "sha256": "95af9d516ed4845356a1d2b9f14898a6fe2e4b9506c9662d46dd7945c124b06f", "alt": "Two graphs. The first shows a ragged noise voltage against time from 0 to 5 milliseconds, on a scale from minus 20 to 20 microvolts, marked 5.7 microvolts rms. The second shows the root of its spectral density against the frequency from 0 to 24 kilohertz: a jagged line that scatters about a flat dashed level at 40 nanovolts per root hertz up to 20 kilohertz, the edge of the band, and drops to zero above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

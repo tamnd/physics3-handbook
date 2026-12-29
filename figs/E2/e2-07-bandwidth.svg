@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.5pt" height="128.54pt" viewBox="0 0 316.5 128.54">
-<!-- figure e2-07-bandwidth from figs/E2/e2-07-bandwidth.py, function bandwidth; no label -->
-<metadata id="m3-figure">{"name": "e2-07-bandwidth", "source": "figs/E2/e2-07-bandwidth.py", "function": "bandwidth", "labels": [], "sha256": "ab44e9e11025d189694b217653ca719aa5150662f400baef68eaea0bae379011", "alt": "A graph of the power gain of an RC low-pass against the frequency, from 0 to 8 kilohertz on a linear scale. The curve starts at 1, passes one half at the corner f c, 1.59 kilohertz, and falls slowly towards zero, with a long tail. The area under it is shaded. A dashed rectangle of height 1 ends at B n, 2.50 kilohertz, which is pi over 2 times f c: it has the same area as the curve."}</metadata>
+<!-- figure e2-07-bandwidth from figs/E2/e2-07-bandwidth.py, function bandwidth; fig:nse-bandwidth -->
+<metadata id="m3-figure">{"name": "e2-07-bandwidth", "source": "figs/E2/e2-07-bandwidth.py", "function": "bandwidth", "labels": ["fig:nse-bandwidth"], "sha256": "ab44e9e11025d189694b217653ca719aa5150662f400baef68eaea0bae379011", "alt": "A graph of the power gain of an RC low-pass against the frequency, from 0 to 8 kilohertz on a linear scale. The curve starts at 1, passes one half at the corner f c, 1.59 kilohertz, and falls slowly towards zero, with a long tail. The area under it is shaded. A dashed rectangle of height 1 ends at B n, 2.50 kilohertz, which is pi over 2 times f c: it has the same area as the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

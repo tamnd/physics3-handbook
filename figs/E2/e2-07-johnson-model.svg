@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.59pt" height="126.65pt" viewBox="0 0 369.59 126.65">
-<!-- figure e2-07-johnson-model from figs/E2/e2-07-johnson-model.py, function model; no label -->
-<metadata id="m3-figure">{"name": "e2-07-johnson-model", "source": "figs/E2/e2-07-johnson-model.py", "function": "model", "labels": [], "sha256": "940d1dbd00fef878b6017eafc8956a3fe412930476cd5ed358176f058b7dd6c2", "alt": "Three small circuits, each between two terminals at the top and the bottom. The first is a resistor R at the temperature T, marked noisy. The second is a source of noise, a circle with a ragged line, marked 4 k B T R, in series with a resistor R. The third is a noise current source with an arrow, marked 4 k B T over R, in parallel with a resistor R."}</metadata>
+<!-- figure e2-07-johnson-model from figs/E2/e2-07-johnson-model.py, function model; fig:nse-johnson-model -->
+<metadata id="m3-figure">{"name": "e2-07-johnson-model", "source": "figs/E2/e2-07-johnson-model.py", "function": "model", "labels": ["fig:nse-johnson-model"], "sha256": "940d1dbd00fef878b6017eafc8956a3fe412930476cd5ed358176f058b7dd6c2", "alt": "Three small circuits, each between two terminals at the top and the bottom. The first is a resistor R at the temperature T, marked noisy. The second is a source of noise, a circle with a ragged line, marked 4 k B T R, in series with a resistor R. The third is a noise current source with an arrow, marked 4 k B T over R, in parallel with a resistor R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
