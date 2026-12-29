@@ -38,7 +38,8 @@ ALT = ("A graph with the speed of approach beta across, from minus 0.9 to 0.9, a
        "a logarithmic scale from 0.1 to 10. Three rising curves pass through the point beta 0, factor 1, where they "
        "touch. The solid curve for light runs from 0.23 at the left to 4.4 at the right and has the same shape above "
        "and below 1. The dashed curve for a moving source of sound runs from 0.53 to 10, and the dotted curve for a "
-       "moving listener runs from 0.1 to 1.9. The curve of light lies between the other two on both sides.")
+       "moving listener runs from 0.1 to 1.9. The curve of light lies between the other two on both sides. A key at "
+       "the upper left names the three curves.")
 
 
 @figure("r1-10-factor", size=(FULL, 2.7), aspect="auto", alt=ALT)
@@ -53,6 +54,10 @@ def factor(c):
     f.curve((bs, [math.log10(light(b)) for b in bs]), color="accent")
     f.curve((bs, [math.log10(source(b)) for b in bs]), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((bs, [math.log10(listener(b)) for b in bs]), color="ink", width=style.VECTOR, dash="dotted")
-    c.text(f(0.75, math.log10(light(0.75))), "light", pos="below right", gap=3, color="accent")
-    c.text(f(-0.5, math.log10(source(-0.5))), "moving source", pos="above left", gap=3)
-    c.text(f(-0.7, math.log10(listener(-0.7))), "moving listener", pos="below right", gap=3)
+    # a key in the empty upper left, so that no name sits between two curves that run close together
+    key = [("light", "accent", style.CURVE, "solid"), ("moving source", "ink", style.VECTOR, "dashed"),
+           ("moving listener", "ink", style.VECTOR, "dotted")]
+    for i, (name, col, w, dash) in enumerate(key):
+        y = 0.88 - 0.2 * i
+        c.path([f(-0.84, y), f(-0.70, y)], color=col, width=w, dash=dash)
+        c.text(f(-0.67, y), name, pos="right", gap=0, color=col)
