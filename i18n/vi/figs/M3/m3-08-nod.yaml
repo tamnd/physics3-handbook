@@ -1,0 +1,8 @@
+# The labels of figs/M3/m3-08-nod.py in Vietnamese.
+'$X\;(\mathrm{arcsec})$': '$X\;(\text{giây cung})$'
+'$Y\;(\mathrm{arcsec})$': '$Y\;(\text{giây cung})$'
+'(a)~the model, 2000 to 2018.6': '(a)~mô hình, 2000 đến 2018,6'
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
+'$\text{offset (mas)}$': '$\text{độ lệch (mas)}$'
+'(b)~the measured pole less the model': '(b)~cực đo được trừ đi mô hình'
+'(a) The path of the pole of the Earth in the sky from 2000 to 2018.6, with X across and Y up in arcseconds: an upright ellipse about 6.8 arcseconds across in X and 9.2 in Y, about a dashed ellipse of the same size, with a small loop on it twice a year. Dots mark 2000, 2005, 2010 and 2015, going round clockwise. (b) A graph against the years 2000 to 2026 of dX and dY, the offsets of the measured pole from the model, in milliseconds of arc: two noisy lines about zero, mostly within 0.5 and never past 1.3.': '(a) Đường đi của cực Trái Đất trên bầu trời từ 2000 đến 2018,6, với X theo chiều ngang và Y hướng lên, tính bằng giây cung: một elip dựng đứng rộng khoảng 6,8 giây cung theo X và 9,2 theo Y, quanh một elip nét đứt cùng cỡ, với một vòng nhỏ trên đó hai lần mỗi năm. Các chấm đánh dấu 2000, 2005, 2010 và 2015, đi theo chiều kim đồng hồ. (b) Đồ thị theo các năm từ 2000 đến 2026 của dX và dY, độ lệch của cực đo được so với mô hình, tính bằng mili giây cung: hai đường nhiễu quanh không, phần lớn nằm trong 0,5 và không bao giờ vượt quá 1,3.'

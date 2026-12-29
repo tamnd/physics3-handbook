@@ -6,7 +6,7 @@
     of the paper, since from above it lies under the pattern); these and the wall are named at its right. A phone on
     a stack of books stands beside the beam, below it in the drawing, and looks at the paper (two dotted lines of
     sight). A dimension L runs from the slit to the wall above the drawing.
-(b) The mesh, from the side. The beam comes from the left; the gauze of a tea strainer (a dotted line) lies flat
+(b) The mesh, from the side. The beam comes from the left; the mesh of a tea strainer (a dotted line) lies flat
     against one lens of a pair of reading glasses (a biconvex outline); the lens brings the beam together on a
     sheet of paper (a line, edge on) a distance f behind it. Beside it the paper is drawn face on, joined to it by
     two dotted lines, with a small square grid of dots, the middle one the largest. A dimension f runs under it.
@@ -24,7 +24,7 @@ XL, XP = 1.6, 3.6                  # the lens and the paper in (b)
 ALT = ("Two sketches, not to scale. (a) Seen from above: a laser pointer at the left sends its beam to a card with "
        "a slit between two razor blades; behind the slit the light spreads in a fan to a sheet of paper on a wall at "
        "the right, a distance L away, with a ruler taped below the pattern. A phone on a stack of books stands "
-       "beside the beam and looks at the paper. (b) From the side: the beam comes from the left through the gauze "
+       "beside the beam and looks at the paper. (b) From the side: the beam comes from the left through the mesh "
        "of a tea strainer, which lies flat against one lens of a pair of reading glasses; the lens brings the beam "
        "together on a sheet of paper a distance f behind it. The paper, drawn again face on, shows a small square "
        "grid of dots.")
@@ -72,7 +72,7 @@ def setup(a, b):
         b.path([(XL, y), (XP, 0.0)], color="accent", width=style.CURVE)
     b.text((0.45, -0.25), "beam", pos="below", gap=2)
     b.segment((XL - 0.2, -0.6), (XL - 0.2, 0.6), color="ink", width=style.CURVE, dash="dotted")
-    b.text((XL - 0.2, 0.6), "gauze", pos="above left", gap=1)
+    b.text((XL - 0.2, 0.6), "mesh", pos="above left", gap=1)
     lens_outline(b, XL, 0.7)
     b.text((XL, -0.7), "reading glasses", pos="below", gap=2)
     b.segment((XP, -0.8), (XP, 0.8), color="ink", width=style.CTRL)

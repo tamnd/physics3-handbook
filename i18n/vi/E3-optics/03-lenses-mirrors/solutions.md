@@ -160,7 +160,7 @@ Mặt trước có $R = D/2$ và tạo ảnh tại $nD/\big(2(n - 1)\big)$. Vớ
 ::: solution exr:lns-water-lens
 (a) Trong không khí, thấu kính có $(n - 1) = 0{,}52$. Dưới nước, thừa số là $1{,}52/1{,}333 - 1 = 0{,}140$. Các bán kính giữ nguyên, nên $f$ tăng $0{,}52/0{,}140$ lần: $f = 100 \times 0{,}52/0{,}140 = \qty{371}{mm}$.
 
-(b) Mắt hội tụ phần lớn ở mặt trước, giữa không khí và mắt. Chiết suất của mắt gần bằng chiết suất của nước. Vì vậy dưới nước, mặt này hầu như không bẻ ánh sáng. Mắt mất phần lớn độ tụ, và ảnh rơi xa phía sau võng mạc. Kính lặn giữ không khí ở trước mắt. Mặt kính phẳng không hội tụ, nên mắt làm việc như trong không khí.
+(b) Mắt hội tụ phần lớn ở mặt trước, giữa không khí và mắt. Chiết suất của mắt gần bằng chiết suất của nước. Vì vậy dưới nước, mặt này hầu như không bẻ ánh sáng. Mắt mất phần lớn độ tụ, và ảnh rơi xa phía sau màng lưới. Kính lặn giữ không khí ở trước mắt. Mặt kính phẳng không hội tụ, nên mắt làm việc như trong không khí.
 :::
 
 ::: answer exr:lns-newton

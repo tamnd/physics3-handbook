@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-history-of-physics-to-1945/02-the-new-astronomy/solutions.md
-source_hash: "608c0a76"
+source_hash: "5ccb126f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,18 @@ reviewed_by: ""
 1. Khoảng cách lớn nhất của Galileo là 14′, và trong mọi lần quan sát, ngôi sao thứ hai tính từ Sao Mộc cách nó không quá 8′. Vậy một ngôi sao cách từ 9′ trở lên chỉ có thể là mặt trăng ngoài cùng. Điều kiện là mỗi mặt trăng giữ một khoảng cách lớn nhất cố định, để các mặt trăng trong ở trong phạm vi 8′.
 2. Biên độ, $A$, $B$ và độ tản mát đều sẽ lớn gấp 1,34 lần. Chu kì, và độ bất định của nó, sẽ không thay đổi.
 3. Các ly giác được đo từ đường nối Trái Đất với Sao Mộc, và đường ấy quay khi Trái Đất và Sao Mộc chuyển động. Chu kì quỹ đạo được đo so với các hướng cố định.
+:::
+
+::: answer chk:nas-marius
+1. Đêm của Galileo. Ngày 29 tháng 12 năm 1609 của Marius theo lịch Julius, lịch chậm hơn mười ngày, nên đó là ngày 8 tháng 1 năm 1610 theo lịch của Galileo, đêm sau đêm đầu tiên của Galileo.
+2. Họ đếm những lần mỗi mặt trăng trở lại đường thẳng từ Trái Đất qua Sao Mộc, qua nhiều tháng và nhiều năm. Qua nhiều năm, đường thẳng ấy đi theo đường nối từ Mặt Trời đến Sao Mộc, đường này quay một vòng trong một chu kì của Sao Mộc. Những lần trở lại một đường thẳng quay diễn ra mỗi chu kì giao hội một lần.
+3. Làm tròn đến một phút nguyên cho cùng một sai số, với độ lệch chuẩn 0,29, ở mọi khoảng cách. Sai số tương đối $0{,}29/a$ vào khoảng 10 phần trăm ở 3 và 2 phần trăm ở 13, nên trên thang logarit, khoảng cách của mặt trăng trong cùng là kém chắc chắn nhất.
+:::
+
+::: answer chk:nas-reception
+1. Lời trong sách của ông rằng ông đã thấy bốn đốm cạnh Sao Mộc. Horizons đặt bốn mặt trăng cách Sao Mộc từ 1,1′ đến 5,7′ vào tối hôm ấy, một ở phía đông và ba ở phía tây, tất cả đều nằm ngoài đĩa. Theo dõi các đốm trong vài đêm đã có thể giải quyết vấn đề: các mặt trăng đi cùng Sao Mộc và đổi phía, còn các ảnh phản xạ thì không.
+2. Để không ai bị dẫn dắt bởi điều người kia vẽ hay nói. Khi hai hình vẽ làm riêng rẽ khớp nhau, chúng được tính là hai nhân chứng chứ không phải một.
+3. Trong hệ của Tycho, các hành tinh quay quanh Mặt Trời và Mặt Trời quay quanh một Trái Đất đứng yên, nên các mặt trăng quanh Sao Mộc và các pha của Sao Kim cũng xảy ra ở đó. Hai hệ cho cùng những hướng nhìn từ Trái Đất (@sec:nas-before-1600).
 :::
 
 ## Bài tập
@@ -142,4 +154,80 @@ Từ ngày 25 tháng 1 đến ngày 2 tháng 2 là 8 ngày, nên chu kì khoản
 
 ::: solution exr:nas-callisto-radius
 (a) $1\,882\,700/(4{,}5641213 \times 149\,597\,870{,}7) = 0{,}0027574$ rad, tức là $0{,}0027574 \times 3437{,}75' = 9{,}479'$. (b) $9{,}479 \times 60/43{,}195 = 13{,}17$ lần đường kính. (c) Góc tỉ lệ với bán kính, nên $1\,882\,700 \times 11{,}971/9{,}479 = \qty{2.378e6}{km}$. Đó là bán kính quỹ đạo mà các phút của Galileo sẽ ngụ ý nếu chúng không có sai số tỉ lệ. (d) Dao động tỉ lệ với $1/\Delta$, nên nó co lại theo thừa số $4{,}275/5{,}030 = 0{,}850$, tức là 15,0 phần trăm.
+:::
+
+::: answer exr:nas-calendars
+(a) Ngày 8 tháng 1 năm 1610. (b) Ngày 28 tháng 12 năm 1609. (c) Ngày 20 tháng 8 năm 1610.
+:::
+
+::: solution exr:nas-calendars
+Năm 1610, ngày theo lịch Gregorius bằng ngày theo lịch Julius cộng mười ngày. (a) Ngày 29 tháng 12 cộng mười ngày vượt qua ngày 31 tám ngày, nên là ngày 8 tháng 1 năm 1610. (b) Ngày 7 tháng 1 trừ mười ngày là ngày 28 tháng 12 năm 1609. (c) Ngày 30 tháng 8 trừ mười ngày là ngày 20 tháng 8 năm 1610. Một ngày tháng trong một bức thư thời ấy chưa xác định được cho đến khi ta biết người viết dùng lịch nào, và vì thế Kepler viết "theo lịch mới".
+:::
+
+::: answer exr:nas-synodic-io
+(a) $\qty{1.76986}{d}$ và $\qty{16.75354}{d}$. (b) 1,0 phút và 93 phút. (c) Chu kì của Io theo ông khớp với chu kì giao hội đến 0,1 phút, sát hơn mười lần so với khoảng cách giữa hai chu kì; với Callisto, khoảng cách ấy gấp 22 lần sai số của ông.
+:::
+
+::: solution exr:nas-synodic-io
+(a) Với Io, $1/T_\mathrm{syn} = 1/1{,}769138 - 1/4332{,}589 = 0{,}565247 - 0{,}000231 = 0{,}565016$, nên $T_\mathrm{syn} = \qty{1.76986}{d}$. Với Callisto, $1/16{,}689003 - 1/4332{,}589 = 0{,}0596891$, nên $T_\mathrm{syn} = \qty{16.75354}{d}$. (b) Các hiệu số là $0{,}000723 \times 1440 = 1{,}0$ phút với Io và $0{,}06453 \times 1440 = 93$ phút với Callisto. Hiệu số tăng gần đúng theo $T_\mathrm{sid}^2/T_\mathrm{J}$, nên mặt trăng chậm cho thấy nó rõ nhất. (c) Marius không có từ nào cho hai chu kì, nhưng các con số của ông quyết định ông đã đo chu kì nào. Chu kì Io của ông sai khác chu kì giao hội 0,1 phút và sai khác chu kì thiên văn 1,1 phút. Chu kì Callisto của ông sai khác chu kì giao hội 4,2 phút và sai khác chu kì thiên văn 97 phút.
+:::
+
+::: answer exr:nas-modern-law
+(a) $k = 1{,}5001$. (b) $\qty{16.6861}{d}$, ngắn hơn 4,1 phút. (c) Các khoảng cách hiện đại được biết chính xác hơn một phần nghìn, còn các khoảng cách của Marius chỉ đến đường kính nguyên gần nhất.
+:::
+
+::: solution exr:nas-modern-law
+(a) $k = \ln(16{,}689003/1{,}769138)/\ln(1\,882\,799/421\,769) = \ln 9{,}43342/\ln 4{,}46405 = 2{,}24426/1{,}49606 = 1{,}5001$. (b) $T = 1{,}769138 \times 4{,}46405^{1{,}5} = 1{,}769138 \times 9{,}43180 = \qty{16.6861}{d}$. Kết quả ngắn hơn chu kì thật $\qty{0.0029}{d}$, tức 4,1 phút, 2 phần 10 000. (c) Trong @ex:nas-two-moons, dời khoảng cách trong đi nửa phút làm $k$ chạy từ 1,36 đến 1,71. Ở đây các khoảng cách được biết tốt đến mức $k$ cố định đến chữ số thập phân thứ tư. Định luật không thay đổi; các phép đo khoảng cách thì có.
+:::
+
+::: answer exr:nas-lean
+(a) Callisto 0,457 đường kính năm 1610, Ganymede 0,352, Callisto 0,614 ở phía bên kia năm 1614. (b) 19,7″. (c) Trái Đất đi qua mặt phẳng của các quỹ đạo vào tháng 8 và tháng 9 năm 1611.
+:::
+
+::: solution exr:nas-lean
+(a) Nhìn từ độ cao $\beta$ trên mặt phẳng của một đường tròn bán kính $a$, đường tròn trông như một elip có bán trục nhỏ $a\sin\beta$. Một mặt trăng ở phía trước hay phía sau Sao Mộc cách đường thẳng chừng ấy. Với Callisto năm 1610, $13{,}17 \sin 1{,}99° = 0{,}457$ đường kính. Với Ganymede, $7{,}49 \sin 2{,}69° = 0{,}352$. Với Callisto năm 1614, $13{,}17 \sin 2{,}67° = 0{,}614$, ở phía bên kia. (b) $0{,}457 \times 43{,}2'' = 19{,}7''$, chưa bằng một nửa đĩa, nhưng dễ thấy bên cạnh một đường thẳng qua các mặt trăng. (c) Phía của độ nghiêng phụ thuộc vào việc Trái Đất ở phía bắc hay phía nam mặt phẳng của các quỹ đạo, và Trái Đất đi qua mặt phẳng ấy vào tháng 8 năm 1611 với Callisto và tháng 9 năm 1611 với Ganymede (@sec:nas-marius). Galileo cho rằng các quỹ đạo song song với hoàng đạo, nên ông đọc độ nghiêng từ hoàng vĩ của Sao Mộc. Điều đó cho các ngày đổi phía sai.
+:::
+
+::: answer exr:nas-thirty-times
+(a) $3^2 = 9$ và $30^2 = 900$. (b) Khoảng 8 lần. (c) Khoảng 22′, bằng hai phần ba Mặt Trăng.
+:::
+
+::: solution exr:nas-thirty-times
+(a) "Gần hơn" là một tỉ số độ dài, còn "lớn hơn" là một tỉ số diện tích, và diện tích tăng theo bình phương của độ dài. Vậy gần hơn ba lần là lớn hơn chín lần, và gần hơn ba mươi lần là lớn hơn 900 lần, "gần một nghìn". (b) $\sqrt{60} = 7{,}7$, nên "lớn hơn trên sáu mươi lần" là gần hơn khoảng tám lần. (c) $43{,}2'' \times 30 = 1296'' = 21{,}6'$. Trong kính thiên văn, Sao Mộc trông rộng khoảng hai phần ba Mặt Trăng khi nhìn bằng mắt, một đĩa nhỏ chứ không phải một điểm, với các mặt trăng ở xa đến khoảng 14 đường kính.
+:::
+
+::: answer exr:nas-horky-night
+(a) 2,49 và 9,81 đường kính. (b) Khoảng 8,7″ mỗi giờ, về phía Sao Mộc, từ phía đông. (c) $\varphi = 32{,}5°$, và 24 h sau Io sẽ ở cách 56″ về phía tây, 1,65 đường kính.
+:::
+
+::: solution exr:nas-horky-night
+(a) $84/33{,}9 = 2{,}49$ và $332/33{,}9 = 9{,}81$ đường kính. (b) Nó giảm $91 - 65 = 26''$ trong 3 h, nên khoảng $8{,}7''$ mỗi giờ. Theo từng giờ, các mức giảm là 6,9″; 8,7″ và 10,4″: Io tăng tốc khi đi vào phía đĩa, như một điểm đi trên đường tròn khi nó rời khoảng cách lớn nhất. (c) $\cos\varphi = 84/100$, nên $\varphi = 32{,}5°$. Một ngày sau, $\varphi = 32{,}5° + 203{,}4° = 235{,}9°$, và khoảng cách về phía đông là $100'' \cos 235{,}9° = -56''$: cách 56″ về phía tây, tức 1,65 đường kính. Một mặt trăng đổi phía, và hình dạng của bốn đốm đổi từ đêm này sang đêm khác trong khi nó vẫn đi cùng Sao Mộc. Các ảnh phản xạ trong mặt kính sẽ giữ cùng một hình dạng quanh đĩa sáng mỗi đêm. Tối hôm sau đã có thể cho Horky biết ông đã thấy cái nào.
+:::
+
+::: answer exr:nas-chalk
+(a) Một người quan sát bị người kia dẫn dắt. (b) Một lỗi của kính thiên văn mà cả hai cùng chịu, chẳng hạn các ngôi sao hiện thành hình vuông. (c) Việc so với các ghi chép của Galileo trong cùng những ngày ấy, làm bằng một dụng cụ khác.
+:::
+
+::: solution exr:nas-chalk
+(a) Nếu một người nói trước, người kia có thể thấy điều mình được bảo là sẽ thấy. Các hình vẽ làm riêng rẽ giữ cho hai phán đoán độc lập, nên việc chúng khớp nhau có ý nghĩa hơn. (b) Cả hai người nhìn qua cùng một ống kính. Tuyển hầu than phiền rằng nó cho thấy các ngôi sao thành hình vuông, và Kepler cũng thấy Sao Mộc, Sao Hỏa, Sao Thủy và Sirius vuông [@kepler1859, pp. 510 to 511]. Một lỗi của dụng cụ hiện ra trong cả hai hình vẽ, và sự khớp nhau không thể làm lộ nó. (c) Kepler đề nghị người đọc so các quan sát của ông với các quan sát của Galileo trong cùng những ngày ấy, và ông nhấn mạnh rằng ông chưa gửi các quan sát của mình cho ai và chưa thấy quan sát nào của Galileo [@kepler1859, p. 510]. Một dụng cụ khác và một người quan sát khác ở một nơi khác không chung lỗi của ống kính, cũng không chung những điều chờ đợi của căn phòng.
+:::
+
+::: answer exr:nas-lab-cut
+(a) 6,8 và 12,1 đường kính; có. (b) Không: Ganymede sẽ ra đến 9,9; một ngưỡng từ khoảng 10,5 đến 14 sẽ an toàn. (c) 0,64 và 0,67.
+:::
+
+::: solution exr:nas-lab-cut
+(a) $7{,}4 \times 0{,}913 = 6{,}8$ và $13{,}2 \times 0{,}913 = 12{,}1$ đường kính. Ngưỡng 8 nằm trên tầm xa của Ganymede, với khoảng dư 1,2 đường kính cho độ tản mát 0,26, và thấp hơn hẳn tầm xa của Callisto. (b) $7{,}4 \times 1{,}342 = 9{,}9$ và $13{,}2 \times 1{,}342 = 17{,}7$. Một số đọc của Ganymede gần khoảng cách lớn nhất của nó giờ sẽ vượt ngưỡng 8, và phép khớp sẽ trộn hai mặt trăng. Ngưỡng phải nằm trên 9,9 vài lần độ tản mát và thấp hơn hẳn 17,7, để đủ điểm của Callisto vượt qua: khoảng 10,5 đến 14. Một ngưỡng đặt theo đường kính chỉ an toàn với một thang đo đã biết, mà thang đo lại là điều ta chưa biết trước. (c) $9/14 = 0{,}64$ và $8/12{,}03 = 0{,}67$. Cả hai ngưỡng đều giữ một phần ba bên ngoài của dao động, và vì thế quy tắc của Galileo và quy tắc của bài thực hành chọn cùng một loại điểm.
+:::
+
+::: hint exr:nas-lab-line
+Giải hệ thức để có $\omega = 360°(1/T - 1/T_\mathrm{orb})$. Ở đây chỉ $T$ có độ bất định, và một sai số nhỏ $\sigma_T$ làm $1/T$ thay đổi $\sigma_T/T^2$.
+:::
+
+::: answer exr:nas-lab-line
+(a) $\omega = 0{,}125 \pm \qty{0.060}{°/d}$, cách số không 2,1 sai số chuẩn. (b) $0{,}100 \pm \qty{0.207}{°/d}$, nửa sai số chuẩn. (c) $\qty{0.120}{°/d}$. (d) Chỉ khi độ bất định của $T$ của bạn nhỏ hơn hẳn 0,06 d.
+:::
+
+::: solution exr:nas-lab-line
+(a) $\omega = 360(1/16{,}594 - 1/16{,}690) = 360 \times 0{,}000347 = \qty{0.125}{°/d}$. Độ bất định của nó là $360\,\sigma_T/T^2 = 360 \times 0{,}046/16{,}594^2 = \qty{0.060}{°/d}$. Vậy $\omega$ cách số không $0{,}125/0{,}060 = 2{,}1$ sai số chuẩn: một dấu hiệu của đường thẳng quay, chưa phải một phép đo chắc chắn. (b) $360(1/16{,}613 - 1/16{,}690) = \qty{0.100}{°/d}$, với $360 \times 0{,}159/16{,}613^2 = \qty{0.207}{°/d}$. Các con số của Galileo phù hợp với việc không quay chút nào. (c) $360(1/16{,}598 - 1/16{,}690) = \qty{0.120}{°/d}$. Giá trị mô phỏng khớp với nó trong phạm vi một phần mười độ bất định của nó. (d) Độ bất định của $T$ tăng theo độ tản mát chia cho biên độ. Nếu độ tản mát của bạn gần 0,26 đường kính của mô hình, bạn đạt khoảng hai sai số chuẩn. Nếu nó lớn gấp năm lần, khoảng 1′ như của Galileo, thì $\sigma_T$ gần 0,23 d và sự quay bị che khuất, như năm 1610. Một đợt quan sát dài hơn giúp nhiều hơn là thêm điểm, vì $\sigma_T$ giảm gần đúng theo độ dài của đợt mũ 3/2.
 :::

@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-10-butterfly.py in Vietnamese.
+'level 1': 'tầng 1'
+'level 2': 'tầng 2'
+'level 3': 'tầng 3'
+'A diagram of four columns of eight dots. On the left the inputs x_0, x_4, x_2, x_6, x_1, x_5, x_3, x_7 from top to bottom; on the right the outputs X_0 to X_7. Between each pair of columns, lines join each dot to the dot straight across and to its partner, so that pairs of lines cross like the wings of a butterfly. In the first gap the partners are neighbours, in the second they are two rows apart, in the third four rows apart. Small labels W^0, W^1, W^2, W^3 sit on the lower input of each butterfly.': 'Một sơ đồ gồm bốn cột, mỗi cột tám chấm. Bên trái là các đầu vào x_0, x_4, x_2, x_6, x_1, x_5, x_3, x_7 từ trên xuống dưới; bên phải là các đầu ra X_0 đến X_7. Giữa mỗi cặp cột, các đường nối mỗi chấm với chấm nằm thẳng ngang và với chấm đồng hành của nó, để các cặp đường cắt nhau như đôi cánh của một con bướm. Ở khoảng trống thứ nhất các chấm đồng hành nằm kề nhau, ở khoảng thứ hai chúng cách nhau hai hàng, ở khoảng thứ ba cách nhau bốn hàng. Các nhãn nhỏ W^0, W^1, W^2, W^3 nằm trên đầu vào phía dưới của mỗi phép bướm.'

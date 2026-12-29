@@ -37,7 +37,7 @@ Một thấu kính có $n = 1{,}50$, $R_1 = +\qty{40}{mm}$ và $R_2 = -\qty{60}{
 :::
 
 ::: exercise exr:lns-reading-glasses {level=1 kind=context}
-Kính đọc sách có độ tụ $+2{,}5\ \mathrm{D}$. (a) Tìm tiêu cự. (b) Người đọc cầm sách cách kính \qty{0.25}{m}. Ảnh của trang sách ở đâu, và là ảnh thật hay ảo? (c) Mắt người này không nhìn rõ được vật gần hơn khoảng \qty{0.6}{m}. Hãy giải thích kính giúp như thế nào.
+Kính lão có độ tụ $+2{,}5\ \mathrm{D}$. (a) Tìm tiêu cự. (b) Người đọc cầm sách cách kính \qty{0.25}{m}. Ảnh của trang sách ở đâu, và là ảnh thật hay ảo? (c) Mắt người này không nhìn rõ được vật gần hơn khoảng \qty{0.6}{m}. Hãy giải thích kính giúp như thế nào.
 :::
 
 ::: exercise exr:lns-water-lens {level=2 kind=computation}

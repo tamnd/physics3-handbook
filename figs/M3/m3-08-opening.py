@@ -36,7 +36,7 @@ def opening(a, b):
     for p, q in zip(pts[:-1], pts[1:]):
         a.segment3(p, q, color="accent", width=style.VECTOR)
     m = k.arc3(a, (0, 0, 0), (0, 0, 1), e3, 1.4)
-    a.label(m, r"30^\circ", pos="above left", gap=2)
+    a.label(m, r"30^\circ", pos="left", gap=8)
     a.caption = "a top let go at a tilt of $30^\\circ$"
 
     t = np.linspace(0, 2 * math.pi, 181)

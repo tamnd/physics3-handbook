@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/13-light-in-matter/solutions.md
-source_hash: "590b3a65"
+source_hash: "4d390945"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ reviewed_by: ""
 
 (b) $\hbar\omega_0 = \qty{4.36e-18}{J}$, tức là \qty{27.2}{eV}. Giá trị này gấp đôi năng lượng cần để giải phóng electron, \qty{13.6}{eV}.
 
-(c) Vạch Lyman $\alpha$ có năng lượng photon $hc/\lambda = \qty{10.2}{eV}$. Mô hình đặt cộng hưởng ở tần số gấp 2,67 lần. Quả cầu Thomson là bức tranh sai về nguyên tử hydro, vì electron của nó không nằm trong một đám mây điện tích dương. Dù vậy, mô hình vẫn cho đúng bậc độ lớn và đúng vùng tử ngoại xa.
+(c) Vạch Lyman $\alpha$ có năng lượng photon $hc/\lambda = \qty{10.2}{eV}$. Mô hình đặt cộng hưởng ở tần số gấp 2,67 lần. Quả cầu Thomson là bức tranh sai về nguyên tử hiđrô, vì electron của nó không nằm trong một đám mây điện tích dương. Dù vậy, mô hình vẫn cho đúng bậc độ lớn và đúng vùng tử ngoại xa.
 :::
 
 ::: answer exr:lim-water-resonance
@@ -217,7 +217,7 @@ Viết $\mathrm{d}\omega = -\mathrm{d}\Delta$, rồi đổi sang biến $u = 2\D
 
 (b) $c = A_{10}/(\varepsilon_\mathrm{m}\ell) = 1/(1{,}0 \times 10^5 \times 1)\ \mathrm{mol/L} = 1{,}0 \times 10^{-5}\ \mathrm{mol/L}$. Đó là $\qty{1.0e-2}{mol/m^3}$, hay $N = 6{,}0 \times 10^{21}\ \mathrm{m^{-3}}$. Nước có $3{,}34 \times 10^{28}$ phân tử trong một mét khối, nên chất nhuộm chiếm $1{,}8 \times 10^{-7}$ số đó.
 
-(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. Phân tử có diện tích khoảng $10^{-18}\ \mathrm{m^2}$, nên ở đỉnh dải hấp thụ nó bắt ánh sáng chiếu vào khoảng \qty{4}{\%} diện tích của nó. Ở một dải mạnh của các electron, tiết diện bằng vài phần trăm diện tích của phân tử; ở một họa âm của một dao động phân tử, nó chỉ bằng khoảng một phần hai tỉ giá trị đó.
+(c) $\sigma/\qty{1.9e-29}{m^2} = 2 \times 10^9$. Phân tử có diện tích khoảng $10^{-18}\ \mathrm{m^2}$, nên ở đỉnh dải hấp thụ nó bắt ánh sáng chiếu vào khoảng \qty{4}{\%} diện tích của nó. Ở một dải mạnh của các electron, tiết diện bằng vài phần trăm diện tích của phân tử. Ở một họa âm của một dao động phân tử, nó chỉ bằng khoảng một phần hai tỉ giá trị đó.
 :::
 
 ::: answer exr:lim-diver

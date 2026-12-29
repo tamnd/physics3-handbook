@@ -201,7 +201,7 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 
 (b) $\delta \approx 0{,}52 \times 5^\circ = 2{,}6^\circ$. Góc lệch cực tiểu chính xác, $2{,}60^\circ$, sai khác chưa tới 0,2 phần trăm.
 
-(c) $100 \times \tan 2{,}60^\circ = \qty{4.5}{cm}$ ở khoảng cách \qty{1}{m}, nên độ tụ là 4,5 điôp lăng kính. Lăng kính quay ánh sáng từ vật một góc cố định. Vì vậy ảnh rơi vào giữa võng mạc của con mắt hơi lệch sang một bên.
+(c) $100 \times \tan 2{,}60^\circ = \qty{4.5}{cm}$ ở khoảng cách \qty{1}{m}, nên độ tụ là 4,5 điôp lăng kính. Lăng kính quay ánh sáng từ vật một góc cố định. Vì vậy ảnh rơi vào giữa màng lưới của con mắt hơi lệch sang một bên.
 :::
 
 ::: answer exr:rfr-prism-index

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Kính đọc sách ra đời rất lâu trước khi có lí thuyết về thấu kính. Năm 1306, trong một bài giảng ở Florence, thầy dòng Giordano da Pisa nói rằng nghề làm kính mới có chưa đầy hai mươi năm. Những chiếc kính đầu tiên là hai thấu kính lồi lắp trong khung. Chúng dành cho người lớn tuổi không còn đọc được ở gần. Thấu kính cho người cận thị, là thấu kính lõm, ra đời sau đó hơn một thế kỉ [@ilardi2007].
+Kính lão ra đời rất lâu trước khi có lí thuyết về thấu kính. Năm 1306, trong một bài giảng ở Florence, thầy dòng Giordano da Pisa nói rằng nghề làm kính mới có chưa đầy hai mươi năm. Những chiếc kính đầu tiên là hai thấu kính lồi lắp trong khung. Chúng dành cho người lớn tuổi không còn đọc được ở gần. Thấu kính cho người cận thị, là thấu kính lõm, ra đời sau đó hơn một thế kỉ [@ilardi2007].
 :::
 
 ::: note {for=history}

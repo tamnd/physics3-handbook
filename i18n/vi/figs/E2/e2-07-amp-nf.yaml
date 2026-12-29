@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-07-amp-nf.py in Vietnamese.
+'A graph of the noise figure in decibels, from 0 to 20, against the source resistance from 10 ohms to 1 gigohm on a logarithmic scale. Two U-shaped curves. The curve of the NE5534A has its bottom at 0.7 decibels near 9 kilohms and rises steeply on both sides, to 19 decibels at 10 ohms and 20 decibels at 10 megohms. The curve of the OPA2134 lies to the right: it falls from 20 decibels near 30 ohms to almost zero near 3 megohms, and rises again to 2 decibels at 1 gigohm. A dot on it marks 1.46 decibels at 10 kilohms.': 'Một đồ thị của hệ số nhiễu tính bằng đêxiben, từ 0 đến 20, theo điện trở nguồn từ 10 ôm đến 1 gigaôm trên thang logarit. Hai đường cong hình chữ U. Đường cong của NE5534A có đáy ở 0,7 đêxiben gần 9 kilôôm và đi lên dốc ở cả hai phía, tới 19 đêxiben tại 10 ôm và 20 đêxiben tại 10 megaôm. Đường cong của OPA2134 nằm bên phải: nó giảm từ 20 đêxiben gần 30 ôm tới gần không ở gần 3 megaôm, rồi lại đi lên tới 2 đêxiben tại 1 gigaôm. Một chấm trên nó đánh dấu 1,46 đêxiben tại 10 kilôôm.'
+'NE5534A': 'NE5534A'
+'least 0.70 dB': 'nhỏ nhất 0,70 dB'
+'OPA2134': 'OPA2134'
+'least 0.013 dB': 'nhỏ nhất 0,013 dB'

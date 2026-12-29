@@ -7,4 +7,4 @@ address: Scotts Valley, CA
 year: 2013
 isbn: 978-1-4801-4551-1
 open: false
-note: The revised and expanded edition. An undergraduate course of computational physics in Python, from integrals and derivatives through linear and nonlinear equations, Fourier transforms and ordinary and partial differential equations to random processes and Monte Carlo methods. F5 Chapter 1 cites it as the Python counterpart of this volume.
+note: The revised and expanded edition. An undergraduate course of computational physics in Python, from integrals and derivatives through linear and nonlinear equations, Fourier transforms and ordinary and partial differential equations to random processes and Monte Carlo methods. F5 Chapter 1 cites it as the Python counterpart of this volume. F5 Chapter 10 points to its Chapter 7 on Fourier transforms.

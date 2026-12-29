@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/01-what-light-is/notes.md
-source_hash: "fd87ad87"
+source_hash: "c46d5681"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Taylor là một sinh viên 23 tuổi khi ông làm thí nghiệm năm 1909 [@ta
 
 ## Đi tiếp đến đâu
 
-Chương 2 bẻ cong các tia sáng ở một mặt phân cách bằng định luật khúc xạ ánh sáng, và tìm ra định luật này từ tốc độ $c/n$ của chương này. Các Chương 3 và 4 dựng thấu kính và dụng cụ quang học từ các tia sáng. Chương 5 quay lại với trường ngang và sự phân cực của nó, và Chương 6 tìm xem một bề mặt phản xạ bao nhiêu ánh sáng từ các trường của E1. Chương 7 cộng hai sóng và dùng quang lộ để đếm pha của chúng, và Chương 10 suy ra các vân của @fig:lit-edge-fringes và số Fresnel từ tổng của các sóng đi ra từ một lỗ. Chương 13 giải thích vì sao chiết suất phụ thuộc vào tần số và vì sao nước có $n^2 \ne \kappa$. Ngoài tập này, quang sai của ánh sáng sao nằm trong A1, lịch sử các phép đo $c$ nằm trong E1, các photon nằm trong Q1, Chương 4, và lí thuyết lượng tử của ánh sáng yếu nằm trong Q6.
+Chương 2 bẻ cong các tia sáng ở một mặt phân cách bằng định luật khúc xạ ánh sáng, và tìm ra định luật này từ tốc độ $c/n$ của chương này. Các Chương 3 và 4 dựng thấu kính và dụng cụ quang học từ các tia sáng. Chương 5 quay lại với trường ngang và sự phân cực của nó, và Chương 6 tìm xem một bề mặt phản xạ bao nhiêu ánh sáng từ các trường của E1. Chương 7 cộng hai sóng và dùng quang lộ để đếm pha của chúng, và Chương 10 suy ra các vân của @fig:lit-edge-fringes và số Fresnel từ tổng của các sóng đi ra từ một lỗ. Chương 13 giải thích vì sao chiết suất phụ thuộc vào tần số (@sec:lim-lorentz), và @exr:lim-water-resonance cho thấy vì sao nước có $n^2 \ne \kappa$. Ngoài tập này, quang sai của ánh sáng sao nằm trong A1, lịch sử các phép đo $c$ nằm trong E1, các photon nằm trong Q1, Chương 4, và lí thuyết lượng tử của ánh sáng yếu nằm trong Q6.
 
 ## Dữ liệu
 

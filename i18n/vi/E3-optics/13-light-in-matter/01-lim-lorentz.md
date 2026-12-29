@@ -1,7 +1,7 @@
 ---
 title: Electron gắn với lò xo
 source: content/E3-optics/13-light-in-matter/01-lim-lorentz.md
-source_hash: "b928b021"
+source_hash: "c924ba8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,11 +77,11 @@ Mỗi electron bị dời đi cùng với hạt nhân của nó tạo thành m�
 $$ \tilde{P} = -N_\mathrm{e}e\tilde{x} = \frac{N_\mathrm{e}e^2}{m_\mathrm{e}}\,\frac{\tilde{E}}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} . $$
 E1 đã viết vectơ phân cực của điện môi là $P = \varepsilon_0\chi E$ (@eq:cap-chi). So sánh hai biểu thức, ta được độ cảm điện của các electron
 $$ \chi(\omega) = \frac{\omega_\mathrm{p}^2}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} , \qquad \omega_\mathrm{p}^2 = \frac{N_\mathrm{e}e^2}{\varepsilon_0m_\mathrm{e}} . $$ {#eq:lim-chi}
-Hằng số $\omega_\mathrm{p}$ có đơn vị của tần số góc, như bạn có thể kiểm tra từ đơn vị của $N_\mathrm{e}$, $e$, $\varepsilon_0$ và $m_\mathrm{e}$. Nó tăng theo số electron, và nó cho biết vật đáp ứng trường mạnh đến đâu. Một mục sau, về kim loại, sẽ đặt tên cho nó là tần số plasma.
+Hằng số $\omega_\mathrm{p}$ có đơn vị của tần số góc, như bạn có thể kiểm tra từ đơn vị của $N_\mathrm{e}$, $e$, $\varepsilon_0$ và $m_\mathrm{e}$. Nó tăng theo số electron, và nó cho biết vật đáp ứng trường mạnh đến đâu. Mục về kim loại, @sec:lim-metals, sẽ đặt tên cho nó là tần số plasma.
 
 Bây giờ độ cảm điện là một hàm của tần số, và nói chung là một số phức. Pha của nó cho biết vectơ phân cực trễ so với trường bao nhiêu. @sec:lim-resonance xét trường hợp phức gần cộng hưởng. Ở đây ta xét các tần số cách xa cộng hưởng, nơi $\gamma\omega$ nhỏ so với $|\omega_0^2 - \omega^2|$. Khi đó $\chi$ là số thực.
 
-Chương 1 đã tìm ra $n = \sqrt{\kappa}$, với $\kappa = 1 + \chi$ là hằng số điện môi (@eq:lit-maxwell-index). Chương này viết đầy đủ $1 + \chi$, vì mục sau cần dùng chữ $\kappa$ cho một đại lượng khác. Chiết suất của các electron gắn với lò xo khi đó được cho bởi
+Chương 1 đã tìm ra $n = \sqrt{\kappa}$, với $\kappa = 1 + \chi$ là hằng số điện môi (@eq:lit-maxwell-index). Chương này viết đầy đủ $1 + \chi$, vì @sec:lim-resonance cần dùng chữ $\kappa$ cho một đại lượng khác. Chiết suất của các electron gắn với lò xo khi đó được cho bởi
 $$ n^2 = 1 + \frac{\omega_\mathrm{p}^2}{\omega_0^2 - \omega^2} . $$ {#eq:lim-index}
 Đây là câu trả lời cho câu hỏi của Chương 1. Chiết suất phụ thuộc vào tần số, vì dao động của các electron phụ thuộc vào tần số.
 
@@ -93,7 +93,7 @@ Với $\omega > 0$, vế phải dương. Vậy $n^2$, và cùng với nó là $n
 
 Ánh sáng lam có tần số cao hơn ánh sáng đỏ. Vì vậy dưới tần số cộng hưởng, chiết suất đối với ánh sáng lam lớn hơn, và lăng kính làm lệch ánh sáng lam nhiều hơn. Đó là thứ tự các màu trong @fig:lim-opening (a). Chiết suất tăng nhanh hơn khi gần cộng hưởng, vì mẫu số của đạo hàm tiến tới không ở đó. Đó là lí do đường cong của @fig:lim-opening (b) đi lên nhanh hơn khi tiến về vùng tử ngoại.
 
-@fig:lim-n-squared vẽ @eq:lim-index trên một khoảng tần số rộng. Đồ thị có ba phần. Dưới $\omega_0$, chiết suất lớn hơn 1 và tăng dần. Giữa $\omega_0$ và $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, giá trị của $n^2$ âm. Ở đó không có chiết suất thực nào, và không sóng nào truyền được vào trong vật. Ánh sáng bị phản xạ, như @sec:lim-resonance sẽ chỉ ra. Trên $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, chiết suất lại là số thực, nhưng nhỏ hơn 1. Đó là trường hợp của tia X trong thủy tinh. Khi đó pha của sóng chuyển động nhanh hơn $c$. Không tín hiệu nào làm được như vậy, như mục sau về chiết suất nhóm sẽ chỉ ra.
+@fig:lim-n-squared vẽ @eq:lim-index trên một khoảng tần số rộng. Đồ thị có ba phần. Dưới $\omega_0$, chiết suất lớn hơn 1 và tăng dần. Giữa $\omega_0$ và $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, giá trị của $n^2$ âm. Ở đó không có chiết suất thực nào, và không sóng nào truyền được vào trong vật. Ánh sáng bị phản xạ, như @sec:lim-resonance sẽ chỉ ra. Trên $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, chiết suất lại là số thực, nhưng nhỏ hơn 1. Đó là trường hợp của tia X trong thủy tinh. Khi đó pha của sóng chuyển động nhanh hơn $c$. Không tín hiệu nào làm được như vậy, như @sec:lim-group chỉ ra.
 
 ::: figure fig:lim-n-squared {fig=e3-13-n-squared width=1}
 Bình phương chiết suất theo @eq:lim-index, khi không có tắt dần và với $\omega_\mathrm{p} = \omega_0$. Dưới $\omega_0$, $n^2 > 1$ và tăng dần về phía cộng hưởng. Từ $\omega_0$ đến $\sqrt{2}\,\omega_0$, $n^2 < 0$: không sóng nào truyền được vào trong vật, và ánh sáng bị phản xạ (dải xám). Trên $\sqrt{2}\,\omega_0$, $0 < n^2 < 1$, nên $n < 1$. Ở tần số cao, $n^2$ tiến tới 1, và vật giống như chân không.
@@ -131,7 +131,7 @@ $$ \frac{1}{n^2 - 1} = \frac{1}{B} - \frac{\lambda_0^2}{B}\,\frac{1}{\lambda^2} 
 Vẽ $1/(n^2 - 1)$ theo $1/\lambda^2$, mô hình cho một đường thẳng. Đường thẳng cắt trục tung tại $1/B$, và có hệ số góc $-\lambda_0^2/B$. Hai chiết suất đo được xác định đường thẳng, và do đó xác định $B$ và $\lambda_0$.
 
 ::: example ex:lim-bk7-resonance (Cộng hưởng của N-BK7)
-SCHOTT cho chiết suất của thủy tinh crown N-BK7 tại hai vạch của hydro [@schott2014nbk7]: $n_\mathrm{F} = 1{,}52238$ ở $\lambda_\mathrm{F} = \qty{486.13}{nm}$, và $n_\mathrm{C} = 1{,}51432$ ở $\lambda_\mathrm{C} = \qty{656.27}{nm}$. Tìm $B$ và $\lambda_0$, rồi dự đoán $n_\mathrm{d}$ ở \qty{587.56}{nm}.
+SCHOTT cho chiết suất của thủy tinh crown N-BK7 tại hai vạch của hiđrô [@schott2014nbk7]: $n_\mathrm{F} = 1{,}52238$ ở $\lambda_\mathrm{F} = \qty{486.13}{nm}$, và $n_\mathrm{C} = 1{,}51432$ ở $\lambda_\mathrm{C} = \qty{656.27}{nm}$. Tìm $B$ và $\lambda_0$, rồi dự đoán $n_\mathrm{d}$ ở \qty{587.56}{nm}.
 
 *Ước lượng.* Chiết suất vào khoảng 1,5 gần \qty{600}{nm}, nên $n^2 - 1 \approx 1{,}3$, và $B$ nhỏ hơn 1,3 một chút.
 
@@ -148,7 +148,7 @@ nên $n_\mathrm{d} = 1{,}51672$.
 
 Cộng hưởng của N-BK7 nằm ở $\omega_0 = 2\pi c/\lambda_0 = \qty{1.93e16}{rad/s}$, ứng với năng lượng photon $\hbar\omega_0$ bằng \qty{12.7}{eV}. Từ độ mạnh của cộng hưởng ta có $\omega_\mathrm{p} = \sqrt{B}\,\omega_0 = \qty{2.17e16}{rad/s}$. Theo @eq:lim-chi, $N_\mathrm{e} = \varepsilon_0m_\mathrm{e}\omega_\mathrm{p}^2/e^2 = \qty{1.48e29}{m^{-3}}$.
 
-Số electron đó có hợp lí không? Coi N-BK7 như silica, $\mathrm{SiO_2}$, có khối lượng riêng \qty{2510}{kg/m^3}. Khi đó một mét khối chứa $2{,}52 \times 10^{28}$ đơn vị $\mathrm{SiO_2}$. Mỗi đơn vị có 16 electron lớp ngoài, 4 từ silic và 6 từ mỗi nguyên tử oxy, nên có $4{,}0 \times 10^{29}$ electron trong một mét khối. Mô hình cần 0,37 số electron đó. Bậc độ lớn đúng, một dấu hiệu tốt cho một mô hình đơn sơ như vậy.
+Số electron đó có hợp lí không? Coi N-BK7 như silica, $\mathrm{SiO_2}$, có khối lượng riêng \qty{2510}{kg/m^3}. Khi đó một mét khối chứa $2{,}52 \times 10^{28}$ đơn vị $\mathrm{SiO_2}$. Mỗi đơn vị có 16 electron lớp ngoài, 4 từ silic và 6 từ mỗi nguyên tử ôxi, nên có $4{,}0 \times 10^{29}$ electron trong một mét khối. Mô hình cần 0,37 số electron đó. Bậc độ lớn đúng, một dấu hiệu tốt cho một mô hình đơn sơ như vậy.
 
 ## Một cộng hưởng tốt đến đâu?
 
@@ -165,7 +165,7 @@ Mô hình sai vì bốn lí do, và phần lớn trong số đó dẫn tới ph�
 - Trường tại một nguyên tử không phải là trường của sóng. Trong vật đặc, các lưỡng cực lân cận góp thêm trường của riêng chúng. Trường định xứ này làm thay đổi hệ thức giữa $N_\mathrm{e}$ và $n$, và E4, Chương 3, "Trường trong vật chất", sẽ dẫn ra nó.
 - Electron trong nguyên tử tuân theo cơ học lượng tử. Nguyên tử hấp thụ ở tần số của các bước chuyển giữa các mức năng lượng, và lí thuyết lượng tử gán cho mỗi bước chuyển một trọng số. Các trọng số này giải thích vì sao phép khớp chỉ cần 0,37 số electron lớp ngoài. Dù vậy, mô hình vẫn cho đúng dạng của $n(\omega)$, vì một lí do mà các tập về vật lí lượng tử sẽ trình bày.
 
-Như vậy mô hình là một chỉ dẫn tốt, nhưng là một bảng số kém. Một mục sau sẽ khớp công thức Sellmeier, một tổng gồm các số hạng như vậy, với chiết suất đo được.
+Như vậy mô hình là một chỉ dẫn tốt, nhưng là một bảng số kém. @sec:lim-dispersion khớp công thức Sellmeier, một tổng gồm các số hạng như vậy, với chiết suất đo được.
 
 ::: example ex:lim-sunlight (Ánh sáng Mặt Trời làm electron dịch chuyển bao xa)
 Ánh sáng Mặt Trời có độ rọi năng lượng $I = \qty{1000}{W/m^2}$ chiếu vào N-BK7. Coi toàn bộ độ rọi năng lượng đó ở một tần số của ánh sáng vàng, $\omega = \qty{3.20e15}{rad/s}$. Tìm biên độ của trường và biên độ dao động của electron, với cộng hưởng $\omega_0 = \qty{1.93e16}{rad/s}$ của @ex:lim-bk7-resonance.

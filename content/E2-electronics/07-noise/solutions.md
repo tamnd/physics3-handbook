@@ -200,3 +200,113 @@ An average over $\qty{1}{ms}$ has a noise bandwidth of $\qty{500}{Hz}$.
 
 (c) The current is $2\pi fCV = 2\pi \times \qty{50}{Hz} \times \qty{0.1}{pF} \times \qty{230}{V} = \qty{7.2}{nA}$, and into $\qty{1}{MΩ}$ it gives $\qty{7.2}{mV}$. Twisting does not help, since this path needs no loop. A shield or a lower impedance does.
 :::
+
+::: answer exr:nse-feedback-noise
+(a), (b) and (c) See the solution. (d) $\qty{8.0}{nV/Hz^{1/2}}$ from the chip, $\qty{4.0}{nV/Hz^{1/2}}$ from the resistors, $\qty{3.0}{pV/Hz^{1/2}}$ from the current noise; $\qty{8.9}{nV/Hz^{1/2}}$ in all.
+:::
+
+::: solution exr:nse-feedback-noise
+(a) With the input grounded, the feedback holds the inverting input at 0 V. Both ends of $R_\mathrm{g}$ then sit at 0 V, so no current flows in it. No current flows in $R_\mathrm{f}$ either, since the input takes none. A source in series with $R_\mathrm{f}$ then appears whole at the output: the gain is 1.
+
+(b) The source $e_\mathrm{g}$ in series with $R_\mathrm{g}$ drives a current $e_\mathrm{g}/R_\mathrm{g}$ through it. That current goes on through $R_\mathrm{f}$, and the output moves by $e_\mathrm{g}R_\mathrm{f}/R_\mathrm{g}$.
+
+(c) At the input the two become $e_\mathrm{f}/G = e_\mathrm{f}R_\mathrm{g}/(R_\mathrm{f} + R_\mathrm{g})$ and $e_\mathrm{g}R_\mathrm{f}/(R_\mathrm{g}G) = e_\mathrm{g}R_\mathrm{f}/(R_\mathrm{f} + R_\mathrm{g})$. With $e_\mathrm{f}^2 = 4k_\mathrm{B}TR_\mathrm{f}$ and $e_\mathrm{g}^2 = 4k_\mathrm{B}TR_\mathrm{g}$ in each hertz, the mean squares add to
+$$ 4k_\mathrm{B}T\,\frac{R_\mathrm{f}R_\mathrm{g}^2 + R_\mathrm{g}R_\mathrm{f}^2}{(R_\mathrm{f} + R_\mathrm{g})^2} = 4k_\mathrm{B}T\,\frac{R_\mathrm{f}R_\mathrm{g}}{R_\mathrm{f} + R_\mathrm{g}} , $$
+the Johnson noise of the two in parallel.
+
+(d) The current $i_\mathrm{n}$ cannot flow in $R_\mathrm{g}$, which has 0 V across it, so it flows in $R_\mathrm{f}$. The output moves by $i_\mathrm{n}R_\mathrm{f}$, and at the input that is $i_\mathrm{n}R_\mathrm{f}/G = i_\mathrm{n}R_\mathrm{f}R_\mathrm{g}/(R_\mathrm{f} + R_\mathrm{g})$. For the stage, $R_\mathrm{f}R_\mathrm{g}/(R_\mathrm{f} + R_\mathrm{g}) = \qty{990}{Ω}$. The resistors give $\sqrt{\qty{1.62e-20}{J} \times \qty{990}{Ω}} = \qty{4.0}{nV/Hz^{1/2}}$, and the current noise $\qty{3}{fA/Hz^{1/2}} \times \qty{990}{Ω} = \qty{3.0}{pV/Hz^{1/2}}$, far too small to count. With the $\qty{8.0}{nV/Hz^{1/2}}$ of the chip, $\sqrt{64 + 16} = \qty{8.9}{nV/Hz^{1/2}}$.
+:::
+
+::: answer exr:nse-ropt-chip
+(a) $\qty{667}{Ω}$; $F_\mathrm{min} = 1.19$, or 0.75 dB. (b) 1.27 dB at $\qty{200}{Ω}$, 2.34 dB at $\qty{5}{kΩ}$. (c) 5.5 dB better.
+:::
+
+::: solution exr:nse-ropt-chip
+(a) By @eq:nse-ropt, $R_\mathrm{opt} = \qty{1.0}{nV/Hz^{1/2}}/\qty{1.5}{pA/Hz^{1/2}} = \qty{667}{Ω}$. With $2k_\mathrm{B}T_0 = \qty{8.01e-21}{J}$, $F_\mathrm{min} = 1 + \qty{1.5e-21}{W/Hz}/\qty{8.01e-21}{J} = 1.19$, and $10\log_{10}1.19 = 0.75$ dB.
+
+(b) At $\qty{200}{Ω}$, $4k_\mathrm{B}T_0R_\mathrm{s} = \qty{3.20}{nV^2/Hz}$. The chip gives $1.0^2 + 0.30^2 = 1.09$ in the same units, so $F = 1 + 1.09/3.20 = 1.34$, or 1.27 dB. At $\qty{5}{kΩ}$, the source gives $\qty{80.1}{nV^2/Hz}$, and the chip $1.0 + 7.5^2 = 57.3$. So $F = 1.72$, or 2.34 dB.
+
+(c) The NE5534A has a voltage noise of $\qty{3.5}{nV/Hz^{1/2}}$, far above the $\qty{1.8}{nV/Hz^{1/2}}$ of the source. The new chip, with $\qty{1.0}{nV/Hz^{1/2}}$, is 5.5 dB better there. It pays for that in current noise, and at $\qty{5}{kΩ}$ it is the worse of the two: the NE5534A has 0.80 dB there.
+:::
+
+::: answer exr:nse-microphone
+(a) $\qty{8.20}{nV/Hz^{1/2}}$ and $\qty{1.16}{\mu V}$ for the OPA2134; $\qty{3.94}{nV/Hz^{1/2}}$ and $\qty{0.56}{\mu V}$ for the NE5534A. (b) 13.2 dB and 6.8 dB. (c) $n = 6.6$; 0.70 dB.
+:::
+
+::: solution exr:nse-microphone
+(a) The source gives $\qty{1.62e-20}{J} \times \qty{200}{Ω} = \qty{3.24}{nV^2/Hz}$, or $\qty{1.80}{nV/Hz^{1/2}}$. For the OPA2134, $64 + 3.24 = 67.2$, whose root is $\qty{8.20}{nV/Hz^{1/2}}$; its current noise gives less than a picovolt. In $\qty{20}{kHz}$ that is $\qty{8.20}{nV/Hz^{1/2}} \times 141 = \qty{1.16}{\mu V}$. For the NE5534A, $i_\mathrm{n}R_\mathrm{s} = \qty{0.08}{nV/Hz^{1/2}}$, and $12.25 + 0.01 + 3.24 = 15.5$ gives $\qty{3.94}{nV/Hz^{1/2}}$ and $\qty{0.56}{\mu V}$.
+
+(b) At $T_0$ the source gives $\qty{3.20}{nV^2/Hz}$. So $F = 1 + 64/3.20 = 21.0$ for the OPA2134, or 13.2 dB. For the NE5534A, $F = 1 + 12.26/3.20 = 4.83$, or 6.8 dB.
+
+(c) The best source is $R_\mathrm{opt} = \qty{8.75}{kΩ}$, so $n^2 = 8750/200 = 43.75$ and $n = 6.6$. The transformer raises the signal and the Johnson noise of the source by the same factor, so the signal-to-noise ratio of the source stays the same. But the amplifier now sees its best source, and @eq:nse-ropt gives $F_\mathrm{min} = 1.175$, or 0.70 dB. A real transformer adds some loss and some noise of its own.
+:::
+
+::: answer exr:nse-friis
+(a) 1.18 dB. (b) 8.0 dB. (c) 2.53 dB.
+:::
+
+::: solution exr:nse-friis
+(a) In ratios, $F_1 = 10^{0.1} = 1.259$, $G_1 = 100$ and $F_2 = 10^{0.8} = 6.31$. So $F = 1.259 + 5.31/100 = 1.312$, or 1.18 dB.
+
+(b) Now $F = 6.31 + 0.259/100 = 6.31$, or 8.0 dB. The quiet stage comes too late to help.
+
+(c) $F = 1.259 + 5.31/10 = 1.79$, or 2.53 dB. The first stage sets the noise of the chain only if it is quiet and its gain is large. With 20 dB, the receiver adds 0.18 dB; with 10 dB, it adds 1.5 dB.
+:::
+
+::: answer exr:nse-record-length
+(a) $\qty{242}{s}$, about 4 minutes. (b) 0.70 %; $\qty{180}{s}$. (c) See the solution.
+:::
+
+::: solution exr:nse-record-length
+(a) A record of length $T$ has $T/\qty{1}{s}$ segments. The band mean scatters by $1/\sqrt{(T/\qty{1}{s}) \times 1032}$. Setting that to 0.0020 gives $T/\qty{1}{s} = 1/(0.0020^2 \times 1032) = 242$.
+
+(b) $12.9\,\%/\sqrt{344} = 0.70$ %. The band has a third of the bins, so the record must be three times as long, $\qty{180}{s}$.
+
+(c) Below about $\qty{100}{Hz}$ the $1/f$ noise of the chip raises the floor, and the lines of hum stand close together. Above some kilohertz the capacitance at the input cuts the noise of the large resistors: for $\qty{1}{MΩ}$ it falls to half near $\qty{9.4}{kHz}$. A wider band would need a correction for each. The whole band, some 20 000 bins, would cut the scatter of a record to about a quarter, near 0.1 %. But that gain would be of no use: the calibration already gives 3.5 % on $k_\mathrm{B}$, far above the 0.40 % of a record.
+:::
+
+::: answer exr:nse-capacitance
+(a) $f_\mathrm{c} = \qty{10.6}{kHz}$; the mean is 0.990. (b) $f_\mathrm{c} = \qty{1.06}{kHz}$; the mean is 0.552. (c) About 0.4 % for $\qty{1}{MΩ}$; from 15 % low to 17 % high for $\qty{10}{MΩ}$.
+:::
+
+::: solution exr:nse-capacitance
+(a) The mean is $\int_{f_1}^{f_2}\mathrm{d}f/(1 + f^2/f_\mathrm{c}^2)$ divided by $f_2 - f_1$. With $x = f/f_\mathrm{c}$ the integral is $f_\mathrm{c}\int\mathrm{d}x/(1 + x^2) = f_\mathrm{c}\arctan x$ between its limits. For $\qty{1}{MΩ}$ and $\qty{15}{pF}$, $f_\mathrm{c} = 1/(2\pi RC) = \qty{10.6}{kHz}$. Then $\arctan 0.1508 - \arctan 0.0377 = 0.1120$, and the mean is $0.1120 \times 10\,610/1200 = 0.990$.
+
+(b) Now $f_\mathrm{c} = \qty{1.06}{kHz}$, and the band lies across the corner. The mean is $(\arctan 1.508 - \arctan 0.377) \times 1061/1200 = 0.552$.
+
+(c) Each value of $k_\mathrm{B}$ is the excess divided by the mean. For $\qty{1}{MΩ}$, $\qty{12}{pF}$ gives 0.994 and $\qty{18}{pF}$ gives 0.986, so $k_\mathrm{B}$ moves by about 0.4 % either way. For $\qty{10}{MΩ}$ the means are 0.647 and 0.472. So $k_\mathrm{B}$ would be 15 % low or 17 % high. A resistor of $\qty{10}{MΩ}$ would need the capacitance known far better than the lab can know it.
+:::
+
+::: answer exr:nse-hidden-errors
+(a) $\qty{1.374e-23}{J/K}$, then 1.373 and 1.377 in the same unit. (b) 0.25 % below the exact value; yes.
+:::
+
+::: solution exr:nse-hidden-errors
+(a) A meter that reads 0.6 % high makes $K$ 0.6 % too large. Each density goes as $K^2$, so it comes out 1.2 % high, and so does $k_\mathrm{B}$: $1.391/1.012 = 1.374$. The true temperature is $\qty{294.45}{K}$, and $k_\mathrm{B}$ is the slope divided by $4T$. That takes off 0.1 %, to 1.373. The capacitance of $\qty{17}{pF}$ raises the slope by 0.3 %, to 1.377, all in units of $10^{-23}\ \mathrm{J/K}$.
+
+(b) The exact value is $\qty{1.3806e-23}{J/K}$, so 0.25 % remains. That is within the scatter of the slope. The largest of the three errors was the meter, as the error budget of the lab expected.
+:::
+
+::: answer exr:nse-shot-load
+(a) See the solution. (b) $\qty{500}{\mu A}$, 1.8 times, $\qty{4.0}{MHz}$; $\qty{50}{\mu A}$, 18 times, $\qty{400}{kHz}$; $\qty{0.50}{\mu A}$, 1800 times, $\qty{4.0}{kHz}$. (c) See the solution.
+:::
+
+::: solution exr:nse-shot-load
+(a) The shot noise adds $2eIR_\mathrm{L}^2 = 2eVR_\mathrm{L}$ to the density at the input, and the Johnson noise is $4k_\mathrm{B}TR_\mathrm{L}$. Their ratio is $eV/(2k_\mathrm{B}T)$, in which $R_\mathrm{L}$ does not appear. At $\qty{0.50}{V}$ it is 9.9.
+
+(b) The shot noise is $2eVR_\mathrm{L}$, with $2eV = \qty{1.60e-19}{J}$. For $\qty{1}{kΩ}$ that is $\qty{160}{nV^2/Hz}$, 1.8 times the floor, at a current of $\qty{500}{\mu A}$. For $\qty{10}{kΩ}$ it is $\qty{1600}{nV^2/Hz}$, 18 times the floor, at $\qty{50}{\mu A}$. For $\qty{1}{MΩ}$ it is 1800 times the floor, at $\qty{0.50}{\mu A}$. The corner $1/(2\pi R_\mathrm{L} \times \qty{40}{pF})$ is $\qty{4.0}{MHz}$, $\qty{400}{kHz}$ and $\qty{4.0}{kHz}$.
+
+(c) With $\qty{1}{kΩ}$ the shot noise stands less than twice above the floor, so the scatter of the floor enters the slope. The LED would also need to give ten times the light. With $\qty{1}{MΩ}$ the corner of $\qty{4.0}{kHz}$ lies close to the band: the mean of $|H|^2$ is 0.94, and a capacitance known to $\pm\qty{5}{pF}$ moves the slope by about 1.6 %. With $\qty{10}{kΩ}$ the shot noise is well above the floor, and the corner far above the band.
+:::
+
+::: answer exr:nse-ek-ratio
+(a) See the solution. (b) $\qty{1.168e4}{K/V}$. (c) Both make it low: 0.5 % for the meter, 0.34 % for the thermometer.
+:::
+
+::: solution exr:nse-ek-ratio
+(a) The card records $\bar{S}/K^2$, with $\bar{S} = S_0 + 4k_\mathrm{B}TR_\mathrm{L} + 2eR_\mathrm{L}V$. The slope against $V$ is $2eR_\mathrm{L}/K^2$, and the dark run less the floor is $4k_\mathrm{B}TR_\mathrm{L}/K^2$. In their ratio, $e/(2k_\mathrm{B}T)$, both $K^2$ and $R_\mathrm{L}$ cancel. The floor $S_0$ comes from a record with the same setting of the card.
+
+(b) $e/k_\mathrm{B} = 2T \times (\mathrm{d}\bar{S}/\mathrm{d}V)/S_\mathrm{J} = 2 \times \qty{294.15}{K} \times \qty{3.247e-15}{V/Hz}/\qty{1.636e-16}{V^2/Hz} = \qty{1.168e4}{K/V}$.
+
+(c) A meter that reads 0.5 % high stretches each $V$, so the slope against $V$ comes out 0.5 % low, and so does $e/k_\mathrm{B}$. A thermometer that reads $\qty{1}{K}$ low puts $T$ too low by $1/294$, so $e/k_\mathrm{B}$ comes out 0.34 % low.
+:::

@@ -109,7 +109,7 @@ The bootstrap error comes from $B$ random samples, so it has a random error of i
 
 More samples cannot make up for a small sample of data. The bootstrap error of the mean of 15 periods is itself uncertain by about $1/\sqrt{2 \times 14} = 19$ percent, because $s$ is. That uncertainty belongs to the data, and no value of $B$ removes it. Efron and Tibshirani find that 200 samples are seldom too few for an error, and they advise about 1000 for an interval [@efron1993].
 
-The bootstrap assumes independent readings. Resampling single points of a Markov chain breaks the correlation from step to step. The bootstrap then returns the naive error $\sigma/\sqrt{N}$ of the uncorrelated case. The fix joins this section to the one before it. Resample whole blocks of the chain, with blocks much longer than $\tau_\mathrm{int}$, so that each block carries its own correlation. This block bootstrap does for any statistic of a chain what the method of blocks does for its mean.
+The bootstrap assumes independent readings. Resampling single points of a Markov chain breaks the correlation from step to step. The bootstrap then returns the naive error $\sigma/\sqrt{N}$ of the uncorrelated case. The fix joins this section to the one before it. Resample whole blocks of the chain, with blocks much longer than $\tau_\mathrm{int}$, so that each block carries its own correlation. This block bootstrap does for any statistic of a chain what the method of blocks does for its mean. @sec:mce-failures tests it on the AR(1) chain.
 
 ::: check chk:mce-bootstrap
 1. A bootstrap sample of 15 readings is drawn. What is the chance that a given reading is left out?

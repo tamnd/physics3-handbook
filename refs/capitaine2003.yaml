@@ -8,4 +8,4 @@ pages: "567-586"
 year: 2003
 doi: 10.1051/0004-6361:20031539
 open: true
-note: The precession model P03, adopted by the IAU in 2006. Its general precession in longitude is p_A = 5028.796195 arcsec per Julian century at J2000.0, or 50.288 arcsec per year. Chapter 9 of M1 uses it for the period of the precession of the Earth's axis, about 25 800 years.
+note: The precession model P03, adopted by the IAU in 2006. Its general precession in longitude is p_A = 5028.796195 arcsec per Julian century at J2000.0, or 50.288 arcsec per year. Chapter 9 of M1 uses it for the period of the precession of the Earth's axis, about 25 800 years. Its precession in longitude along the ecliptic of the date, psi_A, is 5038.481507 arcsec per century, or 50.385 arcsec per year, which M3 Chapter 8 compares with the rate of the Earth as a top in ex:gyr-earth-rate.

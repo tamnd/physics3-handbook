@@ -48,7 +48,7 @@ The pulses must leave at least about \qty{67.6}{ns} apart. That gives $1/(\qty{6
 
 The spread comes from the different lengths of the paths, and a graded fibre makes up for them. In it the index is highest on the axis and falls smoothly towards the cladding. By the rule of @sec:rfr-least-time, a ray bends towards the higher index. So a ray that leaves the axis curves back to it, and it follows a wave-like path along the fibre (@fig:rfr-pulse c). The ray that goes far from the axis has the longer path, but it goes through glass of lower index, where the light is faster. If the index falls with the square of the distance from the axis, the longer paths take almost the same time as the axis. With the best profile, the spread is smaller than in @eq:rfr-pulse-spread by a factor of about $8n_1/(n_1 - n_2)$ [@gloge1973]. For the indices of @ex:rfr-fibre-1km this factor is about 600.
 
-The long links of the internet go further. Their fibres have a core only about \qty{9}{\micro m} across. In such a thin core the rays of this section are no longer a good model. The light travels in one pattern of the wave only. Then the paths of different length disappear. E4 treats the fibre as a guide for waves, and Chapter 13 finds the smaller spread that remains, because the index depends on the colour.
+The long links of the internet go further. Their fibres have a core only about \qty{9}{\micro m} across. In such a thin core the rays of this section are no longer a good model. The light travels in one pattern of the wave only. Then the paths of different length disappear. E4 treats the fibre as a guide for waves, and Chapter 13 finds the smaller spread that remains, because the index depends on the colour (@sec:lim-group).
 
 ## Losses
 

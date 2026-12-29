@@ -13,7 +13,7 @@ Ernst Abbe designed microscopes with Carl Zeiss in Jena. In 1873 he argued that 
 :::
 
 ::: note {for=history}
-A. B. Porter described simple experiments on the theory of Abbe in 1906 [@porter1906]. He lit a wire gauze, with about 30 wires to the centimetre, by an arc lamp. A lens formed the pattern of the gauze, and cards with holes chose parts of it. Experiments of this kind are now often named after Abbe and Porter.
+A. B. Porter described simple experiments on the theory of Abbe in 1906 [@porter1906]. He lit a wire mesh, with about 30 wires to the centimetre, by an arc lamp. A lens formed the pattern of the mesh, and cards with holes chose parts of it. Experiments of this kind are now often named after Abbe and Porter.
 :::
 
 ## Where it goes

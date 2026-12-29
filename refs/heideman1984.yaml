@@ -1,0 +1,12 @@
+key: heideman1984
+type: article
+authors: [Michael T. Heideman, Don H. Johnson, C. Sidney Burrus]
+title: "Gauss and the History of the Fast Fourier Transform"
+journal: IEEE ASSP Magazine
+volume: 1
+number: 4
+year: 1984
+pages: 14-21
+doi: 10.1109/MASSP.1984.1162257
+open: false
+note: Shows that Gauss split a trigonometric interpolation into shorter ones, the idea of the fast Fourier transform, in a manuscript of about 1805 on the orbits of asteroids, and traces the later rediscoveries up to Cooley and Tukey. F5 Chapter 10 cites it for the history of the FFT.

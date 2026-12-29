@@ -58,7 +58,7 @@ Một mắt cận thị chỉ nhìn rõ tới \qty{0.50}{m}. Tìm độ tụ c�
 *Kiểm tra.* Mắt có điểm cực viễn ở \qty{0.50}{m} thừa $1/0{,}50 = 2{,}0\ \mathrm{D}$ độ tụ đối với vật ở xa. Kính áp tròng bớt đi đúng $2{,}0\ \mathrm{D}$ này, vì độ tụ của các thấu kính mỏng ghép sát nhau thì cộng lại (@eq:lns-contact).
 :::
 
-Mắt viễn thị có độ tụ quá nhỏ so với độ dài của mắt. Khi nghỉ, mắt hội tụ các tia song song ở sau màng lưới. Mắt trẻ có thể bù phần thiếu bằng điều tiết. Nhưng khi đó phần điều tiết còn lại cho vật ở gần ít đi, và điểm cực cận lùi ra xa. Thấu kính hội tụ giúp được, chẳng hạn với điểm cực cận ở \qty{1.0}{m} và cuốn sách ở \qty{0.25}{m}. Thấu kính phải tạo ảnh ảo của trang sách ở \qty{1.0}{m}, với $s_\mathrm{i} = -\qty{1.0}{m}$. Công thức thấu kính mỏng cho $P = 1/0{,}25 - 1/1{,}0 = +3{,}0\ \mathrm{D}$. Kính đọc sách cho người lão thị cũng hoạt động như vậy.
+Mắt viễn thị có độ tụ quá nhỏ so với độ dài của mắt. Khi nghỉ, mắt hội tụ các tia song song ở sau màng lưới. Mắt trẻ có thể bù phần thiếu bằng điều tiết. Nhưng khi đó phần điều tiết còn lại cho vật ở gần ít đi, và điểm cực cận lùi ra xa. Thấu kính hội tụ giúp được, chẳng hạn với điểm cực cận ở \qty{1.0}{m} và cuốn sách ở \qty{0.25}{m}. Thấu kính phải tạo ảnh ảo của trang sách ở \qty{1.0}{m}, với $s_\mathrm{i} = -\qty{1.0}{m}$. Công thức thấu kính mỏng cho $P = 1/0{,}25 - 1/1{,}0 = +3{,}0\ \mathrm{D}$. Kính lão cho người lão thị cũng hoạt động như vậy.
 
 Giác mạc cong theo một phương nhiều hơn theo phương kia gây ra loạn thị. Các đường theo một phương trông rõ nét, còn các đường vuông góc với chúng trông mờ. Thấu kính có một mặt trụ, chỉ cong theo một phương, sửa được tật này.
 
