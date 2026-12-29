@@ -1,0 +1,10 @@
+key: lambert1760
+type: book
+authors: [Johann Heinrich Lambert]
+title: "Photometria sive de mensura et gradibus luminis, colorum et umbrae"
+publisher: Eberhard Klett
+address: Augsburg
+year: 1760
+doi: 10.3931/e-rara-9488
+open: true
+note: The founding book of photometry. Lambert states that each thin layer of an absorbing medium takes out the same fraction of the light, so the light falls off exponentially with the thickness. E3 Chapter 13 cites it for the Beer-Lambert law.
