@@ -1,7 +1,7 @@
 ---
 title: Hai họ hạt
 source: content/Q2-quantum-mechanics/10-identical-particles/02-idp-two-signs.md
-source_hash: "be3e1122"
+source_hash: "311c2474"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Nguyên tử trung hoà có số electron bằng số proton. Cộng lại, chú
 
 : Nguyên tử là boson hay fermion, và số neutron của nó quyết định. {#tbl:idp-atoms}
 
-Nguyên tử có bận tâm đến chuyện này không? Hai loại heli trả lời ngay. Về hoá học, chúng là hai anh em sinh đôi, và thêm hay bớt một neutron không làm thay đổi liên kết nào. Nhưng hãy làm lạnh chúng. Heli 4 lỏng bắt đầu chảy mà không có chút ma sát nào ở $\qty{2.17}{K}$. Ở đó, heli 3 lỏng không làm gì như thế. Bạn phải làm lạnh nó thêm gần một nghìn lần nữa, đến khoảng $\qty{2.5}{mK}$ dưới áp suất, thì nó mới tìm được một cách khác để làm điều ấy. Tập T2 kể cả hai câu chuyện.
+Nguyên tử có bận tâm đến chuyện này không? Hai loại heli trả lời ngay. Về hoá học, chúng là hai anh em sinh đôi, và thêm hay bớt một neutron không làm thay đổi liên kết nào. Nhưng hãy làm lạnh chúng. Heli 4 lỏng bắt đầu chảy mà không có chút ma sát nào ở $\qty{2.17}{K}$. Ở đó, heli 3 lỏng không làm gì như thế. Bạn phải làm lạnh nó đến khoảng $\qty{2.5}{mK}$ dưới áp suất, gần bằng một phần nghìn nhiệt độ ấy, thì nó mới tìm được một cách khác để làm điều ấy. Tập T2 kể cả hai câu chuyện.
 
 Cách đếm này có một giới hạn. Nguyên tử chỉ xử sự như một boson hay một fermion chừng nào nó còn nguyên vẹn. Nếu hai nguyên tử lại gần nhau đến mức các electron của chúng trộn lẫn, bạn phải quay lại đếm từng electron.
 

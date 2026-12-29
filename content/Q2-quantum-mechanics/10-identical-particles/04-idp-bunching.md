@@ -53,7 +53,7 @@ When may you forget the sign? Look at $x_{ab}$. If the waves $a$ and $b$ do not 
 Can you see the effect with free particles, without a box? A group in Amsterdam and Orsay did it in 2007 with the two kinds of helium [@jeltes2007]. The two gases had almost the same temperature and the same size. Only the family was different.
 
 ::: experiment xp:idp-falling (Pairs of falling atoms)
-A magnetic trap holds a cloud of about 70 000 helium atoms at half a millionth of a kelvin. The cloud is long and thin, and from top to bottom its rms size is only $s = \qty{12}{\micro m}$. The trap is switched off, and the atoms fall. On a detector $\qty{63}{cm}$ below, each atom that is counted gives its place and its time. The cloud arrives as a big soft ball of a few centimetres. The physicists took all pairs of atoms and measured how far apart the two landed. Then they compared the number of pairs with the number that chance would give. They did this with about 1000 clouds of helium 4 and 1000 clouds of helium 3.
+A magnetic trap holds a cloud of about 70 000 helium atoms at half a millionth of a kelvin. The cloud is long and thin, and from top to bottom its rms size is only $s = \qty{12}{\micro m}$. The trap is switched off, and the atoms fall. On a detector $\qty{63}{cm}$ below, each atom that is counted gives its place and its time. The cloud arrives as a big soft ball of a few centimetres. The physicists took all pairs of atoms and measured how far apart the two landed. Then they compared the number of pairs with the number that chance would give. They did this with about 1000 clouds of helium 4 and 1000 clouds of helium 3 [@jeltes2007].
 :::
 
 ::: figure fig:idp-falling {fig=q2-10-falling width=1}
@@ -98,7 +98,7 @@ The atoms fall $\qty{63}{cm}$. Calculate $\ell$ for both kinds of helium with $s
 *Compare.* The measured widths are $0.75 \pm 0.07$ and $0.56 \pm 0.08$ millimetres. Both are a little larger than calculated. The size of the cloud drops out of their ratio. It should be the inverse ratio of the masses, 1.33, and the measured one is $1.3 \pm 0.2$.
 :::
 
-Why does the measured curve rise only to 1.03 and not to 2? The cloud is $\qty{110}{\micro m}$ long, nine times its thickness. So by @eq:idp-pairs the pattern in this direction is nine times narrower, less than a tenth of a millimetre. The detector blurs the distances there by half a millimetre. So most of the pairs that it calls close are not close enough. The blurring takes away most of the contrast, and it does so for both kinds.
+Why does the measured curve rise only to 1.03 and not to 2? The cloud is $\qty{110}{\micro m}$ long, nine times its thickness. So by @eq:idp-pairs the pattern in this direction is only one ninth as wide, less than a tenth of a millimetre. The detector blurs the distances there by half a millimetre. So most of the pairs that it calls close are not close enough. The blurring takes away most of the contrast, and it does so for both kinds.
 
 The numbers are small, but the message is strong. Neutral atoms, far apart and without any force between them, land in pairs or avoid each other. One neutron in the nucleus decides which of the two they do.
 
