@@ -3,7 +3,7 @@
 The files of `extract/` are **measurements**, not a simulation. They hold the hourly gross load and heat input of two units that report to the Clean Air Markets Program Data (CAMPD) of the US Environmental Protection Agency (EPA), and for one of them the air temperature at Phoenix Sky Harbor airport. `fetch.py` read them on 29 December 2026. LICENSE.md gives the terms, and CITATION.md says how to cite them.
 
 - `extract/springerville-1-2025.csv`: Springerville Generating Station, unit 1 (CAMPD facility 8223), a coal unit of about 400 MW in eastern Arizona. 336 hours, 30 July to 12 August 2025.
-- `extract/west-phoenix-cc5b-2025.csv`: APS West Phoenix Power Plant, unit CC5B (CAMPD facility 117), a gas turbine of a combined-cycle block in Phoenix. 329 hours, 21 to 27 January and 6 to 12 June 2025, so that the air spans about 3 to 45 °C.
+- `extract/west-phoenix-cc5b-2025.csv`: APS West Phoenix Power Plant, unit CC5B (CAMPD facility 117), a gas turbine of a combined-cycle block in Phoenix. 329 hours, 21 to 27 January and 6 to 12 June 2025, so that the air spans about 3 to 42 °C.
 
 The columns are `time` (the start of the hour, local standard time; Arizona keeps UTC−7 all year), `gross_load_MW` (the gross electric output, in MW), `heat_input_GJ` (the heat of the fuel burnt in the hour on the higher heating value, in GJ, turned from mmBtu with 1 mmBtu = 1.055056 GJ) and, for West Phoenix, `air_temp_C` (the mean of the routine weather reports at the airport inside the hour, in °C; empty for one hour with no report). Only the hours in which the unit ran for the whole hour with a load and a heat input above zero are kept. Since the load is in MW and the hour is one hour, the efficiency of each row is 3.6 × `gross_load_MW` / `heat_input_GJ`.
 

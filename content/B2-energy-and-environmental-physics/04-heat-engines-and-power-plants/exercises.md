@@ -122,11 +122,11 @@ A steam plant takes in $\qty{500}{MW}$ of heat in its steam and stops its turbin
 ## Plants hour by hour
 
 ::: exercise exr:pwp-two-units (Two units or one?) {level=2 kind=data}
-Two coal units like Springerville 1 each burn $H = \qty{148}{GJ} + \qty{9.07}{GJ/(MW h)} \times P$ in each hour (@tbl:pwp-lab-fits). Together they must give $\qty{350}{MW}$. (a) Find the efficiency if both run at $\qty{175}{MW}$. (b) Find it if one runs at $\qty{350}{MW}$ and the other stands still. (c) Find the fuel saved in a day by (b). (d) Show that with a straight fuel line, the way in which two running units share a load does not change their fuel.
+Two coal units like Springerville 1 each burn $H = \qty{212}{GJ} + \qty{8.90}{GJ/(MW h)} \times P$ in each hour (@tbl:pwp-lab-fits). Together they must give $\qty{350}{MW}$. (a) Find the efficiency if both run at $\qty{175}{MW}$. (b) Find it if one runs at $\qty{350}{MW}$ and the other stands still. (c) Find the fuel saved in a day by (b). (d) Show that with a straight fuel line, the way in which two running units share a load does not change their fuel.
 :::
 
 ::: exercise exr:pwp-hot-air (A hot afternoon) {level=2 kind=data}
-Use the fits of the lab for West Phoenix CC5B, $P = \qty{259.2}{MW} - \qty{0.200}{MW/K} \times T$ and $\eta = 0.4672 - \qty{1.6e-4}{K^{-1}} \times T$. (a) Find the top output and the efficiency at $\qty{5}{°C}$ and at $\qty{46}{°C}$. (b) A gas turbine takes in a fixed volume of air. By what share does the mass of air fall from $\qty{5}{°C}$ to $\qty{46}{°C}$? (c) The output falls far less than the mass of the air. Give two reasons.
+Use the fits of the lab for West Phoenix CC5B, $P = \qty{259.2}{MW} - \qty{0.200}{MW/K} \times T$ and $\eta = 0.4672 - \qty{1.6e-4}{K^{-1}} \times T$. (a) Find the output and the efficiency that the fits give at $\qty{5}{°C}$ and at $\qty{46}{°C}$. (b) A gas turbine takes in a fixed volume of air. By what share does the mass of air fall from $\qty{5}{°C}$ to $\qty{46}{°C}$? (c) The output falls far less than the mass of the air. Give two reasons.
 :::
 
 ::: exercise exr:pwp-lab-heat-rate (The heat rate of the two units) {level=1 kind=data}

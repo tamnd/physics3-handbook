@@ -34,7 +34,7 @@ title: Notes
 - **The endoreversible engine.** The model of Curzon and Ahlborn takes heat flows in proportion to the differences of temperature, and nothing else lost. It gives a fair guess for a plant, not a bound.
 - **A fleet.** The ratios for Vietnam mix a heat without the water in the smoke with an electricity that includes the plants' own use.
 - **The exhaust.** Section 4 takes the exhaust of the gas turbine as nitrogen. Real exhaust also holds oxygen, water and carbon dioxide, and its heat capacity is a little higher. The stack at $\qty{90}{°C}$ and the boiler with one pressure of @tbl:pwp-pressures are model values.
-- **The cooling water.** The cooling of Section 5 sends the whole 48 percent of the design plant to the condenser, and the tower takes all its heat away by evaporation. A real tower also warms the air, and loses some water as drops and as blowdown.
+- **The cooling water.** The cooling of Section 5 sends the whole 48 percent of the design plant to the condenser, and the tower takes all its heat away by evaporation. A real tower also warms the air, and loses some water as drops. It also lets out some of its water on purpose, the blowdown, so that the salts left behind by the evaporation do not build up.
 - **The worth of heat.** Section 5 counts heat by the work that a Carnot engine could get from it down to $\qty{288}{K}$. A town that needs heat at $\qty{70}{°C}$ does not care about the rest, and other counts are in use.
 - **The lab.** The loads are gross, at the generator. The fuel of the coal unit comes from the flow and the carbon dioxide of the smoke in the stack, and its error may reach several percent. CAMPD does not say how the steam turbine of West Phoenix is shared between its units, and the efficiency suggests that CC5B carries part of it. The air is read at the airport, about $\qty{10}{km}$ away, not at the inlet of the machine. Two weeks of each unit do not show the whole year.
 
@@ -57,7 +57,7 @@ title: Notes
 6. Two plants quote 38 percent and 40 percent. Discuss what you must know before you call one better.
 7. A friend says that a combined cycle is only a gas turbine with a boiler, so it cannot beat the Carnot limit of its steam. Answer with @sec:pwp-combined.
 8. Discuss why a river plant may have to cut its output in a hot summer, when the grid needs it most.
-9. The lab finds that the coal unit runs at half load each morning. Discuss what this costs, and who pays for it.
+9. The lab finds that the coal unit runs below half load each morning. Discuss what this costs, and who pays for it.
 
 Show a friend: blow up a bicycle tyre with a hand pump and feel the end of the pump. Explain why it warms, and what this says about the compressor of a gas turbine.
 

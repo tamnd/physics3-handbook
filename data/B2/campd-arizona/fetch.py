@@ -53,7 +53,7 @@ METAR_URL = ("https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=
 CAMPD, METAR = "emissions-hourly-2025-az.csv", "phx-metar-2025.csv"
 UNITS = {("8223", "1"): "springerville-1-2025.csv", ("117", "CC5B"): "west-phoenix-cc5b-2025.csv"}
 # The weeks kept, as [first day, day after the last) in local standard time: two weeks of summer for the coal unit,
-# and a week of winter and a week of summer for the combined cycle, so that its air spans 3 to 45 degrees Celsius.
+# and a week of winter and a week of summer for the combined cycle, so that its air spans 3 to 42 degrees Celsius.
 WEEKS = {
     "springerville-1-2025.csv": [(dt.datetime(2025, 7, 30), dt.datetime(2025, 8, 13))],
     "west-phoenix-cc5b-2025.csv": [(dt.datetime(2025, 1, 21), dt.datetime(2025, 1, 28)),

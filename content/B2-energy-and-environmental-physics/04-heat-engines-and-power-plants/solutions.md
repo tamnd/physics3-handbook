@@ -201,7 +201,7 @@ For (a), write $T_2 = kT_1$ and $T_4 = T_3/k$, so $w/c_p = T_3 - T_3/k - kT_1 + 
 :::
 
 ::: answer exr:pwp-river-summer
-(a) $\qty{2.0}{K}$. (b) About $\qty{0.76}{GW}$. (c) For example a cooling tower, or a second outlet that sends warm water further downstream.
+(a) $\qty{2.0}{K}$. (b) About $\qty{0.76}{GW}$. (c) For example a cooling tower, or heat sold to a town or a factory.
 :::
 
 ::: solution exr:pwp-river-summer
@@ -225,11 +225,11 @@ For (a), write $T_2 = kT_1$ and $T_4 = T_3/k$, so $w/c_p = T_3 - T_3/k - kT_1 + 
 :::
 
 ::: answer exr:pwp-two-units
-(a) 0.363. (b) 0.379. (c) $\qty{3552}{GJ}$. (d) The sum of the fuel is $2H_0 + b(P_1 + P_2)$.
+(a) 0.356. (b) 0.379. (c) $\qty{5088}{GJ}$. (d) The sum of the fuel is $2H_0 + b(P_1 + P_2)$.
 :::
 
 ::: solution exr:pwp-two-units
-(a) Both units burn $2 \times \qty{148}{GJ} + \qty{9.07}{GJ/(MW h)} \times \qty{350}{MW} = \qty{3470}{GJ}$ in each hour, so $\eta = 3.6 \times 350/3470 = 0.363$. Each unit runs at 44 percent of its full load, inside the range of the fit. (b) One unit burns $\qty{148}{GJ} + \qty{3174}{GJ} = \qty{3322}{GJ}$, so $\eta = 1260/3322 = 0.379$. (c) Each hour saves $H_0 = \qty{148}{GJ}$, and a day $24 \times \qty{148}{GJ} = \qty{3552}{GJ}$. A unit that stands still cools down, and a start costs fuel too, so the saving is smaller if the unit must start again soon. (d) Two running units burn $(H_0 + bP_1) + (H_0 + bP_2) = 2H_0 + b(P_1 + P_2)$, which depends only on the total load. Only stopping a unit saves its $H_0$. Real fuel lines bend a little, and operators share the load by the slope of each line.
+(a) Both units burn $2 \times \qty{212}{GJ} + \qty{8.90}{GJ/(MW h)} \times \qty{350}{MW} = \qty{3539}{GJ}$ in each hour, so $\eta = 3.6 \times 350/3539 = 0.356$. Each unit runs at 44 percent of its full load, inside the range of the data. (b) One unit burns $\qty{212}{GJ} + \qty{3115}{GJ} = \qty{3327}{GJ}$, so $\eta = 1260/3327 = 0.379$. (c) Each hour saves $H_0 = \qty{212}{GJ}$, and a day $24 \times \qty{212}{GJ} = \qty{5088}{GJ}$. A unit that stands still cools down, and a start costs fuel too, so the saving is smaller if the unit must start again soon. (d) Two running units burn $(H_0 + bP_1) + (H_0 + bP_2) = 2H_0 + b(P_1 + P_2)$, which depends only on the total load. Only stopping a unit saves its $H_0$. Real fuel lines bend a little, and operators share the load by the slope of each line.
 :::
 
 ::: answer exr:pwp-hot-air
@@ -241,9 +241,9 @@ For (a), write $T_2 = kT_1$ and $T_4 = T_3/k$, so $w/c_p = T_3 - T_3/k - kT_1 + 
 :::
 
 ::: answer exr:pwp-lab-heat-rate
-(a) $\qty{9450}{kJ/(kW h)}$ for the coal unit and $\qty{7710}{kJ/(kW h)}$ for the combined cycle. (b) 8960 and 7310 British thermal units for each kilowatt hour. (c) $\qty{6920}{kJ/(kW h)}$.
+(a) $\qty{9420}{kJ/(kW h)}$ for the coal unit and $\qty{7740}{kJ/(kW h)}$ for the combined cycle. (b) 8930 and 7340 British thermal units for each kilowatt hour. (c) $\qty{6920}{kJ/(kW h)}$.
 :::
 
 ::: solution exr:pwp-lab-heat-rate
-(a) $3600/0.381 = 9450$ and $3600/0.467 = 7710$, in kJ/(kW h). (b) $3412/0.381 = 8960$ and $3412/0.467 = 7310$. (c) $3600/0.52 = 6920$. The same plant thus has two heat rates, $\qty{7710}{kJ/(kW h)}$ and $\qty{6920}{kJ/(kW h)}$, by the heating value. Both are gross.
+(a) $3600/0.382 = 9420$ and $3600/0.465 = 7740$, in kJ/(kW h). (b) $3412/0.382 = 8930$ and $3412/0.465 = 7340$. (c) $3600/0.52 = 6920$. The same plant thus has two heat rates, $\qty{7740}{kJ/(kW h)}$ and $\qty{6920}{kJ/(kW h)}$, by the heating value. Both are gross.
 :::

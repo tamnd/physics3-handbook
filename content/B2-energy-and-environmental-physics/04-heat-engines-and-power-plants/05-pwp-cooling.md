@@ -57,7 +57,7 @@ of water, about $\qty{1.8}{kg}$ for each kilowatt hour. In practice a part of th
 Two ways to get rid of the heat of a condenser of $\qty{1.24}{GW}$. Left: once through, with $\qty{37}{t/s}$ of river water warmed by $\qty{8}{K}$. Right: a cooling tower, where about $\qty{0.5}{t/s}$ of water evaporates and carries off the heat. The water that the tower loses must be made up from a river or a well.
 :::
 
-A tower takes far less water than a plant that is cooled once through, about $\qty{0.5}{t/s}$ against $\qty{37}{t/s}$. But the plant that is cooled once through sends almost all of its water back, and the tower does not. A tower also works with the wet-bulb temperature of the air, not the temperature of a river. On a hot, humid day the water comes back warmer, the condenser runs hotter, and by @eq:pwp-mean-temp the plant loses efficiency.
+A tower takes far less water than a plant that is cooled once through, about $\qty{0.5}{t/s}$ against $\qty{37}{t/s}$. But the plant that is cooled once through sends almost all of its water back, and the tower does not. A tower also works with the wet-bulb temperature of the air, not the temperature of a river. That is the temperature to which water cools when it evaporates into the air. In dry air it lies far below the temperature of the air, and in humid air close to it. On a hot, humid day the water comes back warmer, the condenser runs hotter, and by @eq:pwp-mean-temp the plant loses efficiency.
 
 ## Combined heat and power
 
