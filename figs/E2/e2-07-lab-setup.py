@@ -52,7 +52,7 @@ def stage(c, x, y, rf: str, xj: float, yj: float, xo: float):
     ph.wire(c, [(xo - 0.25, yj), (xo, yj), (xo, y)])
     ph.junction(c, (xo, y))
     ph.wire(c, [(xj, yj), (xj, yj - 0.2)])
-    ph.resistor(c, (xj, yj - 0.2), (xj, yj - 0.65), r"1\ \mathrm{k}\Omega", size=0.3, side=1)
+    ph.resistor(c, (xj, yj - 0.2), (xj, yj - 0.65), r"1\ \mathrm{k}\Omega", size=0.3, side=-1)
     ph.capacitor(c, (xj, yj - 0.65), (xj, yj - 1.0), r"100\ \mu\mathrm{F}", side=1)
     plus(c, (xj - 0.3, yj - 0.67))
     ground(c, (xj, yj - 1.0))
@@ -65,7 +65,7 @@ def stage(c, x, y, rf: str, xj: float, yj: float, xo: float):
 def lab_setup(a, b):
     # the resistor in its cup
     y1 = 1.4
-    p1 = stage(a, 0.7, y1, r"100\ \mathrm{k}\Omega", 0.45, 0.75, 1.65)
+    p1 = stage(a, 0.7, y1, r"100\ \mathrm{k}\Omega", 0.45, 0.75, 1.8)
     yp = p1["+"][1]
     ph.wire(a, [(0.0, yp), p1["+"]])
     ph.resistor(a, (0.0, yp), (0.0, 0.85), "R", size=0.35, side=-1)
@@ -74,15 +74,15 @@ def lab_setup(a, b):
            closed=True)
     a.text((-0.3, 1.22), "in water", pos="left", size="scriptsize", color="muted")
     # the second stage: its + input on the level of the first output
-    p2 = stage(a, 2.45, 1.2, r"10\ \mathrm{k}\Omega", 2.15, 0.55, 3.5)
+    p2 = stage(a, 2.5, 1.2, r"10\ \mathrm{k}\Omega", 2.2, 0.55, 3.65)
     ph.wire(a, [p1["out"], p2["+"]])
     # the coupling capacitor and the card
-    ph.wire(a, [p2["out"], (3.65, 1.2)])
-    ph.capacitor(a, (3.65, 1.2), (4.0, 1.2), r"10\ \mu\mathrm{F}", side=1)
-    plus(a, (3.65, 0.98))
-    ph.wire(a, [(4.0, 1.2), (4.2, 1.2)])
-    terminal(a, (4.2, 1.2))
-    a.text((4.2, 1.2), "card", pos="below", size="scriptsize")
+    ph.wire(a, [p2["out"], (3.8, 1.2)])
+    ph.capacitor(a, (3.8, 1.2), (4.15, 1.2), r"10\ \mu\mathrm{F}", side=1)
+    plus(a, (3.8, 0.98))
+    ph.wire(a, [(4.15, 1.2), (4.35, 1.2)])
+    terminal(a, (4.35, 1.2))
+    a.text((4.35, 1.2), "card", pos="below", size="scriptsize")
     # the split supply
     yt, ym, yb = -0.95, -1.45, -1.95
     ph.battery(a, (0.0, yb), (0.0, yt), r"9\ \mathrm{V}", size=0.14, plate=0.24, side=1)
