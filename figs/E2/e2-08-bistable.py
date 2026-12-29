@@ -52,5 +52,5 @@ def bistable(a, b):
     b.text(f(4.1, 0.1), "stable", pos="above", size="footnotesize")
     b.text(f(2.8, 2.8), "unstable", pos="right", size="footnotesize")
     b.label(f(2.75, 4.3), r"v_2 = F(v_1)", pos="right", size="footnotesize", color="accent")
-    b.label(f(3.0, 1.7), r"v_1 = F(v_2)", pos="right", size="footnotesize")
+    b.label(f(0.15, 1.3), r"v_1 = F(v_2)", pos="right", size="footnotesize")
     b.caption = "two curves"
