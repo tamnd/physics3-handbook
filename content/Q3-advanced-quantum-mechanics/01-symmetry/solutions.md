@@ -185,7 +185,7 @@ Test it with $(1, 1)/\sqrt2$. It gives $(1, 0)$, as it must.
 :::
 
 ::: solution exr:sym-coil
-(a) The mirror is parallel to the axis. The front of the ring stays in front in the image, but left and right are exchanged. So a current that runs to the left in front runs to the right in the image.
+(a) The mirror is parallel to the axis. The front of the ring stays in front in the image, but left and right are exchanged. So a current that runs to the right in front runs to the left in the image.
 
 (b) An arrow parallel to the mirror has an image that points the same way.
 

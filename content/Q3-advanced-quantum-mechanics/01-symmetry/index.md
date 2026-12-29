@@ -3,7 +3,7 @@ title: Symmetry in quantum mechanics
 ---
 
 ::: figure fig:sym-opening {fig=q3-01-opening width=1}
-A decay and its mirror image. (a) Nuclei of cobalt that spin in one sense, seen from the side. The length of each thin arrow shows how many electrons leave in this direction. Most of them leave against the spin $\mathbf{I}$. (b) The image in a mirror (double line) spins in the other sense, so its spin points the other way. In the image most electrons leave along the spin. No one has ever seen cobalt decay like (b). The lengths are calculated for electrons with 0.6 times the speed of light.
+A decay and its mirror image. (a) Nuclei of cobalt that spin in one sense, drawn as one ball and seen from the side. The length of each thin arrow shows how many electrons leave in this direction. Most of them leave against the spin $\mathbf{I}$. (b) The image in a mirror (double line) spins in the other sense, so its spin points the other way. In the image most electrons leave along the spin. No one has ever seen cobalt decay like (b). The lengths are calculated for electrons with 0.6 times the speed of light.
 :::
 
 A friend shows you a film of a swinging pendulum. "I may have played a trick," they say. "Perhaps I filmed it in a mirror, or perhaps the film runs backwards. Can you tell?" You look at every detail, and you cannot. A pendulum in a mirror moves as a pendulum may move, and so does a pendulum in a film that runs backwards.
