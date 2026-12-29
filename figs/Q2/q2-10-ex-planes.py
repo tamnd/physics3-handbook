@@ -21,5 +21,6 @@ ALT = ("Four shaded squares with a dashed diagonal. A: a dark spot in the middle
 @figure("q2-10-ex-planes", size=(FULL, 1.75), alt=ALT)
 def planes(c):
     for k, (rho, name) in enumerate(zip((A, B, C, D), "ABCD")):
-        f = plane(c, rho, x=3.0 * k, line="dashed", steps=8, top=max(rho(i / 60, j / 60) for i in range(61) for j in range(61)))
-        c.text(f(0.5, 1), name, pos="above", gap=12)
+        f = plane(c, rho, x=3.0 * k, line="dashed", steps=8, top=max(rho(i / 60, j / 60) for i in range(61) for j in range(61)),
+                  names=(k == 3, k == 0))
+        c.text(f(0.5, 1), name, pos="above", gap=5)

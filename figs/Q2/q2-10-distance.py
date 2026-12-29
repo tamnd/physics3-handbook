@@ -32,5 +32,4 @@ def distance(c):
     g.curve(FERMI, color="ink", width=style.CURVE)
     c.text(g(0.13, 3.25), "bosons", pos="right", size="footnotesize", gap=6, color="accent")
     c.text(g(0.5, 2.3), "fermions", pos="right", size="footnotesize", gap=6)
-    c.segment(g(0.72, 1.55), g(0.63, 0.86), color="muted", width=style.CTRL)
-    c.text(g(0.72, 1.6), "two that differ", pos="above right", size="footnotesize", gap=1)
+    c.text(g(0.0, 1.95), "two that differ", pos="below right", size="footnotesize", gap=3)
