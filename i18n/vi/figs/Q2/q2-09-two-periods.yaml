@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-09-two-periods.py in Vietnamese.
+'(a)~back after one turn': '(a)~trở lại sau một vòng'
+'(b)~back after two turns': '(b)~trở lại sau hai vòng'
+'Two pictures with the same thirty dots against the angle of the turn, from minus 120 to 1800 degrees. The dots are low at 0, high at 360, low at 720, high near 1000, low near 1150 and high near 1650. Picture a: a dashed curve that repeats every 360 degrees is low at 360, where the dots are high. Picture b: a curve that repeats every 720 degrees goes with the dots, and drifts away from them a little to the right.': 'Hai hình có cùng ba mươi chấm theo góc quay, từ trừ 120 đến 1800 độ. Các chấm thấp ở 0, cao ở 360, thấp ở 720, cao gần 1000, thấp gần 1150 và cao gần 1650. Hình a: một đường cong đứt nét lặp lại sau mỗi 360 độ thì thấp ở 360, nơi các chấm lên cao. Hình b: một đường cong lặp lại sau mỗi 720 độ đi theo các chấm, và về phía bên phải thì lệch dần khỏi chúng một chút.'

@@ -1,7 +1,7 @@
 title: Spin one half
 budget: 44
-concepts: [spinor, pauli-matrices]
-figures: [q2-09-opening, q2-09-six, q2-09-three-magnets, q2-09-pauli, q2-09-arrow, q2-09-half, q2-09-ball, q2-09-rows, q2-09-many, q2-09-joined, q2-09-ex-bars, q2-09-ex-levels, q2-09-ex-rows]
+concepts: [spinor, pauli-matrices, larmor-precession, triplet-state, singlet-state]
+figures: [q2-09-opening, q2-09-six, q2-09-three-magnets, q2-09-pauli, q2-09-arrow, q2-09-half, q2-09-ball, q2-09-rows, q2-09-many, q2-09-joined, q2-09-levels, q2-09-precession, q2-09-two-turns, q2-09-paths, q2-09-two-periods, q2-09-two-arrows, q2-09-two-filters, q2-09-magnet-waves, q2-09-fan, q2-09-lab-steps, q2-09-lab-ladder, q2-09-ex-bars, q2-09-ex-levels, q2-09-ex-rows, q2-09-ex-precession, q2-09-ex-neutron, q2-09-ex-sources]
 sims: []
 data: [werner1975]
-sources: [werner1975, rauch1975, rauch1974, pauli1927, bernstein1967, aharonov1967, margalit2021, feynman1965, griffiths2018, shankar1994]
+sources: [werner1975, rauch1975, rauch1974, pauli1927, bernstein1967, aharonov1967, margalit2021, mohr2025, ewen1951, feynman1965, griffiths2018, shankar1994]

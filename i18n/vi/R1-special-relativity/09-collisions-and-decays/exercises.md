@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/09-collisions-and-decays/exercises.md
-source_hash: "49eeb8b6"
+source_hash: "e1c99210"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,34 @@ Máy Tevatron gần Chicago cho các proton và phản proton va chạm nhau, m�
 
 ::: exercise exr:cld-gzk {level=3 kind=estimation}
 Không gian chứa đầy các photon của bức xạ phông vi sóng vũ trụ, với năng lượng điển hình $\qty{6.3e-4}{eV}$. Một proton có năng lượng cực lớn gặp trực diện một photon như thế có thể tạo ra một pion, $\mathrm{p} + \gamma \to \mathrm{p} + \pi^0$. (a) Tìm năng lượng nhỏ nhất của proton để phản ứng này xảy ra. (b) Điều này có ý nghĩa gì với các proton có năng lượng cao hơn đến từ những nơi rất xa?
+:::
+
+## Tán xạ Compton
+
+::: exercise exr:cld-cobalt-back {level=1 kind=computation}
+Cobalt 60 phát ra các tia gamma \qty{1173.228}{keV}. Tìm năng lượng của một photon như thế sau khi nó bị một electron tự do đứng yên tán xạ ngược thẳng trở lại.
+:::
+
+::: exercise exr:cld-compton-edge {level=2 kind=computation}
+Một máy dò tia gamma ghi lại năng lượng mà mỗi photon để lại trong nó. Khi một photon \qty{661.657}{keV} tán xạ một lần rồi thoát ra ngoài, máy dò ghi lại động năng của electron. (a) Tìm năng lượng lớn nhất mà máy dò có thể ghi theo cách này. (b) Khi đó photon bay ra theo góc nào?
+:::
+
+::: exercise exr:cld-inverse-compton {level=3 kind=derivation}
+Một electron có năng lượng $E$ và tốc độ $\beta c$ gặp trực diện một photon có năng lượng $\varepsilon$. (a) Dùng động lượng bốn chiều, hãy chứng tỏ rằng một photon tán xạ thẳng về phía trước, dọc theo electron, có năng lượng
+$$ \varepsilon' = \frac{\varepsilon E (1 + \beta)}{E(1 - \beta) + 2\varepsilon} . $$
+(b) Với $E \gg mc^2$, hãy chứng tỏ rằng $\varepsilon' \approx E x/(1 + x)$ với $x = 4\varepsilon E/(mc^2)^2$. (c) Ánh sáng laser xanh lục \qty{2.33}{eV} gặp các electron \qty{10}{GeV}. Tìm $\varepsilon'$.
+:::
+
+## Các đỉnh
+
+::: exercise exr:cld-z-lifetime {level=1 kind=computation}
+Hạt Z có độ rộng $\Gamma = \qty{2.4955}{GeV}$. (a) Tìm thời gian sống của nó. (b) Ánh sáng đi được bao xa trong thời gian đó? Hãy so với bán kính của proton, khoảng \qty{0.84}{fm}.
+:::
+
+::: exercise exr:cld-upsilon-gaps {level=2 kind=computation}
+Phép khớp ở @fig:cld-peaks đặt ba trạng thái Υ tại \qty{9.447}{GeV}, \qty{10.003}{GeV} và \qty{10.343}{GeV}. (a) Tìm khoảng cách giữa 2S và 1S, giữa 3S và 1S, rồi so với giá trị của Nhóm Dữ liệu Hạt. (b) Giả sử mọi động lượng trong tệp đều nhỏ hơn giá trị thật cùng một tỉ lệ $f$. Hãy chứng tỏ rằng khi đó mọi khối lượng đều nhỏ đi khoảng $f$, và tìm $f$ từ Υ(1S). (c) Hiệu chỉnh các khoảng cách bằng $f$ này. Việc hiệu chỉnh có đáng kể không?
+:::
+
+::: exercise exr:cld-side-bands {level=2 kind=computation}
+Trong `masses.csv`, cửa sổ từ \qty{9.30}{GeV} đến \qty{9.60}{GeV} quanh Υ(1S) chứa 3025 sự kiện. Dải bên từ \qty{9.00}{GeV} đến \qty{9.15}{GeV} chứa 481 sự kiện, dải bên từ \qty{9.75}{GeV} đến \qty{9.90}{GeV} chứa 725 sự kiện. Đỉnh có độ rộng $\sigma = \qty{0.102}{GeV}$. (a) Ước lượng số sự kiện $N_\mathrm{s}$ của Υ(1S) trong cửa sổ, như ở @lab:cld-dimuons. Đó là số sự kiện trong cửa sổ, không phải của cả đỉnh. (b) Tìm độ bất định của tâm. (c) Trong tệp này Υ(2S) nằm ở \qty{10.003}{GeV}, nên dải bên phía trên kết thúc ở dưới nó \qty{0.10}{GeV}. Điều đó ảnh hưởng thế nào đến câu trả lời của bạn ở (a)? (d) Cửa sổ trải ra $1{,}5\sigma$ về mỗi phía của tâm và chứa 86 phần trăm của một đường hình chuông. Hãy dùng điều này để ước lượng số sự kiện của cả đỉnh, rồi so với @sec:cld-peaks.
 :::

@@ -59,6 +59,14 @@ def many(n):
     return row([180 * i / n for i in range(n + 1)])
 
 
+def page(p, turn=-25, lift=20):
+    """A point of space on the page: x comes to the reader, y goes to the right, z up. turn and lift place the eye."""
+    turn, lift = math.radians(turn), math.radians(lift)
+    x = p[0] * math.cos(turn) - p[1] * math.sin(turn)
+    y = p[0] * math.sin(turn) + p[1] * math.cos(turn)
+    return y, p[2] * math.cos(lift) - x * math.sin(lift)
+
+
 def clock(c, p, z, r=0.6, color="accent"):
     c.circle(p, r, color="muted", width=style.AXIS)
     z = complex(z)

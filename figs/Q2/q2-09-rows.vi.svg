@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348pt" height="255.67pt" viewBox="0 0 348 255.67">
 <!-- figure q2-09-rows from figs/Q2/q2-09-rows.py, function rows; fig:spn-rows -->
-<metadata id="m3-figure">{"name": "q2-09-rows", "source": "figs/Q2/q2-09-rows.py", "function": "rows", "labels": ["fig:spn-rows"], "sha256": "bbecb1c2fe3e0d4883252e5ef3ea07d92882cb56446262181a1e9bf5c1aa706c", "sidecar": "c5717d612af91806bffcf87d03bc217915711a3afca2579c366057bfadbd751c", "alt": "Four rows of boxes, each with an arrow, and a bar with a number behind each box. Row 1: up, 100, then right, 50. Row 2: up, 100, then halfway to the right, 85, then right, 73. Row 3: up, 100, then down, 0. Row 4: up, 100, then right, 50, then down, 25."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-rows", "source": "figs/Q2/q2-09-rows.py", "function": "rows", "labels": ["fig:spn-rows"], "sha256": "048fd7a1d5f10eb4f7f994e56078132bc63bbfad199da5ce37c5f18c44fa5fad", "sidecar": "c5717d612af91806bffcf87d03bc217915711a3afca2579c366057bfadbd751c", "alt": "Four rows of boxes, each with an arrow, and a bar with a number behind each box. Row 1: up, 100, then right, 50. Row 2: up, 100, then halfway to the right, 85, then right, 73. Row 3: up, 100, then down, 0. Row 4: up, 100, then right, 50, then down, 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

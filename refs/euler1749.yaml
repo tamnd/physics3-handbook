@@ -1,0 +1,9 @@
+key: euler1749
+type: book
+authors: [Leonhard Euler]
+title: "Scientia navalis seu tractatus de construendis ac dirigendis navibus, pars prior"
+publisher: Imperial Academy of Sciences, St. Petersburg
+year: 1749
+url: https://scholarlycommons.pacific.edu/euler-works/110/
+open: true
+note: "Euler's book on ships, volume 1 (E110 of the Euler Archive), in Latin, written in 1738. In chapter 2, Definition 165 defines the sum of all the particles of a body, each times the square of its distance from an axis. Historians differ on whether the name momentum inertiae is already here or first in E289 (1765). Corollaries 166 and 167 say that the angular acceleration is the sum of the moments of the forces divided by this moment of inertia, and that the axis must be named. An English translation of chapter 2 by Ian Bruce is free on the web (17centurymaths.com)."
