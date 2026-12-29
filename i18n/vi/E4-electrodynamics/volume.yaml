@@ -1,0 +1,30 @@
+source: content/E4-electrodynamics/volume.yaml
+source_hash: "ad558ed0"
+translator: agent
+reviewed_by: ""
+code: E4
+title: Điện động lực học
+description: >-
+  Ở E1, các trường được đo; ở đây chúng trở thành một đối tượng tương đối tính duy nhất, mang năng lượng, mang động lượng và bức xạ. Một lon sắt tây đặt trong khay nước máy cho thấy vì sao trường ở một vật dẫn do hình dạng của vật quyết định, và hai viên nam châm đặt cạnh nhau cho thấy còn lại gì khi các lưỡng cực của chúng triệt tiêu nhau. Dầu ăn trong một tụ điện và một quả cầu nam châm dẫn vào trường bên trong vật chất và thế vectơ. Ánh nắng chiếu lên một lon sơn đen vừa mang năng lượng vừa đẩy lon, hai tấm nhôm đo xem trường đi sâu vào kim loại được bao xa, và các điểm nóng trong lò vi sóng chính là các mode của một hốc cộng hưởng. Thế trễ cho biết khi nào trường biết rằng nguồn của nó đã dịch chuyển, và trường của một điện tích dao động cho công thức Larmor, giản đồ bức xạ của anten và màu xanh của bầu trời. Phần cuối viết các trường thành một tenxơ duy nhất, giải thích đĩa Faraday trong hai hệ quy chiếu, và theo dõi các electron nhanh trong tinh vân Con Cua. Mỗi chương xây trên E1, E3, F4 và R1 mà không dạy lại chúng, và kết thúc bằng một con số mà bạn kiểm tra được. Cuối sách, bạn tính trường của một điện tích chuyển động và giản đồ bức xạ của anten lưỡng cực nửa sóng, rồi đo giản đồ đó trên một bãi cỏ ở tần số 433 MHz.
+slug: electrodynamics
+level: undergraduate
+year: 3
+budget: 488
+prerequisites: [E3, F4, R1]
+math3: [N9, N23]
+units: SI
+status: draft
+chapters:
+  - 01-boundary-values
+  - 02-multipoles
+  - 03-fields-in-matter
+  - 04-vector-potential
+  - 05-conservation
+  - 06-waves-in-media
+  - 07-waveguides
+  - 08-retarded-potentials
+  - 09-radiation
+  - 10-antennas
+  - 11-scattering
+  - 12-covariant
+  - 13-relativistic-charges

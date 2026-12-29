@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-10-ex-exchange.py in Vietnamese.
+'$0.0001$': '$0{,}0001$'
+'$0.001$': '$0{,}001$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'Two logarithmic scales, n from 2 to 5 and the energy from 0.0001 to 1 electronvolt. The points for s lie at 0.80, 0.20 and 0.080 for n equal to 2, 3 and 4. The points for p lie at 0.25, 0.080 and 0.034. The points for d, far below, lie at 0.00042 and 0.00024 for n equal to 3 and 4.': 'Hai thang logarit, n từ 2 đến 5 và năng lượng từ 0,0001 đến 1 electronvôn. Các điểm của s nằm ở 0,80, 0,20 và 0,080 với n bằng 2, 3 và 4. Các điểm của p nằm ở 0,25, 0,080 và 0,034. Các điểm của d, thấp hơn nhiều, nằm ở 0,00042 và 0,00024 với n bằng 3 và 4.'
