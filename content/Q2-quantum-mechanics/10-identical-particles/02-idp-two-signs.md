@@ -58,7 +58,7 @@ A neutral atom has as many electrons as protons. Together they are an even numbe
 
 : Atoms are bosons or fermions, and the number of their neutrons decides. {#tbl:idp-atoms}
 
-Does an atom care about it? The two kinds of helium answer at once. Chemically they are twins, and one neutron more or less changes no bond. But cool them down. Liquid helium 4 begins to flow without any friction at $\qty{2.17}{K}$. Liquid helium 3 does nothing of the kind there. You have to cool it nearly a thousand times further, to about $\qty{2.5}{mK}$ under pressure, before it finds another way to do it. Volume T2 tells both stories.
+Does an atom care about it? The two kinds of helium answer at once. Chemically they are twins, and one neutron more or less changes no bond. But cool them down. Liquid helium 4 begins to flow without any friction at $\qty{2.17}{K}$. Liquid helium 3 does nothing of the kind there. You have to cool it to about $\qty{2.5}{mK}$ under pressure, nearly a thousandth of that temperature, before it finds another way to do it. Volume T2 tells both stories.
 
 There is a limit to this counting. An atom behaves as one boson or one fermion only as long as it stays whole. If two atoms come so close that their electrons mix, you have to count electrons again.
 
