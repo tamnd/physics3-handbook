@@ -61,5 +61,5 @@ Show that the stretch move has detailed balance with the factor $z^{d-1}$. Let $
 :::
 
 ::: exercise exr:mcm-per-eval {level=1 kind=computation}
-Use the numbers of @sec:mcm-ensemble. (a) The variance of $j_0$ is $0.78^2$. How many evaluations does the best Metropolis chain need, on average, to move this far in the mean square? How many does the ensemble need? (b) The ensemble ran 2000 sweeps of 32 walkers, and discarded 250 sweeps. How many points remain, and how many are drawn in panel (a) of @fig:mcm-valley, which keeps every tenth sweep?
+Use the numbers of @sec:mcm-ensemble. (a) The variance of $j_0$ is $0.78^2$. How many evaluations does the best Metropolis chain need, on average, to move this far in the mean square? How many sweeps does a walker of the ensemble need, how many evaluations is that, and what does it cost for each walker? (b) The ensemble ran 2000 sweeps of 32 walkers, and discarded 250 sweeps. How many points remain, and how many are drawn in panel (a) of @fig:mcm-valley, which keeps every tenth sweep?
 :::

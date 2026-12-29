@@ -82,9 +82,9 @@ phbFigure("mcm-chain", (function () {
         }
         out.push('<path class="ref" d="' + p.join("") + '"/>');
       });
-      for (i = 0; i < N; i++) {
-        out.push('<circle class="dot" cx="' + f(CX + S * clip(m.xs[i])) + '" cy="' + f(CY - S * clip(m.ys[i])) +
-          '" r="1.1"/>');
+      for (i = 0; i < N; i++) {                   // points outside the axes are left out
+        if (Math.abs(m.xs[i]) > 3.5 || Math.abs(m.ys[i]) > 3.5) continue;
+        out.push('<circle class="dot" cx="' + f(CX + S * m.xs[i]) + '" cy="' + f(CY - S * m.ys[i]) + '" r="1.1"/>');
       }
       var p = ["M" + f(CX) + "," + f(CY)];
       for (i = 0; i < LINK; i++) p.push("L" + f(CX + S * clip(m.xs[i])) + "," + f(CY - S * clip(m.ys[i])));

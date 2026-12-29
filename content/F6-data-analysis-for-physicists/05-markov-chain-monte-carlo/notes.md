@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The algorithm of @sec:mcm-metropolis-hastings was born in Los Alamos. In 1953 Nicholas Metropolis and four colleagues computed the equation of state of a liquid of hard disks on the MANIAC computer [@metropolis1953]. The four were Arianna and Marshall Rosenbluth and Augusta and Edward Teller. They moved one particle at a time and accepted the move with the weight of Boltzmann. F5 Chapter 13 uses the same rule for spin models. Marshall Rosenbluth later recalled that he and Arianna did most of the work. The name of the method comes from its first author.
+The algorithm of @sec:mcm-metropolis-hastings was born in Los Alamos. In 1953 Nicholas Metropolis and four colleagues computed the equation of state of a liquid of hard disks on the MANIAC computer [@metropolis1953]. The four were Arianna and Marshall Rosenbluth and Augusta and Edward Teller. They moved one particle at a time and accepted the move with the weight of Boltzmann. F5 Chapter 13 uses the same rule for spin models. The name of the method comes from its first author.
 :::
 
 ::: note {for=history}
@@ -18,7 +18,7 @@ Jonathan Goodman and Jonathan Weare, at the Courant Institute in New York, propo
 
 ## Where it goes
 
-Part 2 of this chapter gives each parameter a momentum and moves the chain with the leapfrog steps of F5 Chapter 7. This is Hamiltonian Monte Carlo. It tests whether several chains agree, and its lab fits $H_0$ and the density of matter from DES-SN5YR with the full covariance of the supernovae. Chapter 6 gives the error of a mean from a chain whose points are correlated. F5 Chapter 13 uses the Metropolis algorithm to sample the states of a spin model at a temperature. Chapter 10 needs the evidence, which a chain does not give, and computes it in other ways.
+A later section of this chapter gives each parameter a momentum and moves the chain with the leapfrog steps of F5 Chapter 7. This is Hamiltonian Monte Carlo. Later sections also test whether several chains agree. The lab of the chapter fits $H_0$ and the density of matter from DES-SN5YR with the full covariance of the supernovae. Chapter 6 gives the error of a mean from a chain whose points are correlated. F5 Chapter 13 uses the Metropolis algorithm to sample the states of a spin model at a temperature. Chapter 10 needs the evidence, which a chain does not give, and computes it in other ways.
 
 Markov chains and their convergence are treated as mathematics in math3:C13.
 

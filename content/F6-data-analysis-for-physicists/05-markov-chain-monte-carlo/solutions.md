@@ -92,7 +92,7 @@ The flows are $0.7 \times 3/7 = 0.3$ and $0.3 \times 1 = 0.3$, equal.
 :::
 
 ::: solution exr:mcm-cost
-(a) The grid needs $100^2 = 10^4$ evaluations and the chain $10^5$, ten times as many. For the supernovae the grid of Chapter 4 had 15 360 cells, against 100 000 steps of the chain. (b) For $d = 3$ the grid needs $10^6$ and the chain $1.5 \times 10^5$. The grid grows by 100 with each parameter and the chain by $50\,000$, so the chain stays ahead. (c) The grid needs $10^{40}$ evaluations, $10^{34}$ s, $2 \times 10^{16}$ times the age of the universe. The chain needs $10^6$, one second.
+(a) The grid needs $100^2 = 10^4$ evaluations and the chain $10^5$, ten times as many. For the supernovae the grid of Chapter 4 had 15 360 cells, against 100 000 steps of the chain. (b) For $d = 3$ the grid needs $10^6$ and the chain $1.5 \times 10^5$. With each new parameter the grid is multiplied by 100, while the chain adds $50\,000$ steps, so the chain stays ahead. (c) The grid needs $10^{40}$ evaluations, $10^{34}$ s, $2 \times 10^{16}$ times the age of the universe. The chain needs $10^6$, one second.
 :::
 
 ## Tuning a chain
@@ -178,7 +178,7 @@ For (a), the factor $z$ fixes the distance $\rho = zr$, so $\mathrm{d}\rho = r\,
 :::
 
 ::: answer exr:mcm-line
-(a) A proposal is a combination of two points of the plane. (b) The ensemble grows by a factor of up to $a$ each sweep. (c) $d + 1$ walkers can span the space; more keep the ensemble from collapsing.
+(a) A proposal is a combination of two points of the plane. (b) The ensemble grows by a factor of up to $a$ each sweep. (c) $d + 1$ walkers can span the space; more keep the ensemble from collapsing, and after the burn-in they cost nothing per evaluation.
 :::
 
 ::: solution exr:mcm-line
@@ -186,13 +186,13 @@ For (a), the factor $z$ fixes the distance $\rho = zr$, so $\mathrm{d}\rho = r\,
 
 (b) The cloud is small, but it has a spread in every direction, so the walkers span the space. Each move can stretch the distance between two walkers by up to $a = 2$. The cloud grows to the size of the posterior during the burn-in of 250 sweeps. By affine invariance a small cloud is no harder than a large one of the same shape.
 
-(c) Lines between $d + 1$ points that do not lie in one plane reach every direction of a space of $d$ dimensions. With so few walkers, though, each moves along lines through a handful of others. The ensemble can then come close to a lower-dimensional set and stay near it for a long time. Twice the number of parameters is the usual minimum, and more walkers cost nothing per evaluation.
+(c) Lines between $d + 1$ points that do not lie in one plane reach every direction of a space of $d$ dimensions. With so few walkers, though, each moves along lines through a handful of others. The ensemble can then come close to a lower-dimensional set and stay near it for a long time. Twice the number of parameters is the usual minimum. Once the walkers are in the posterior, more of them cost nothing per evaluation. Every walker pays its own burn-in, though. The 250 sweeps of `TestJerk` cost $250 \times 32 = 8000$ evaluations, and twice the walkers would cost about twice as many.
 :::
 
 ::: answer exr:mcm-per-eval
-(a) About 30 for the best Metropolis chain and 9 for the ensemble. (b) 56 000 points; 5600 are drawn.
+(a) About 30 evaluations for the best Metropolis chain. A walker of the ensemble needs 9 sweeps, 288 evaluations, but in them all 32 walkers move: 9 evaluations for each. (b) 56 000 points; 5600 are drawn.
 :::
 
 ::: solution exr:mcm-per-eval
-(a) The variance is $0.78^2 = 0.61$. The best Metropolis chain jumps 0.0205 in the mean square per evaluation, so it needs $0.61/0.0205 = 30$ evaluations. The ensemble jumps 0.0675, and needs $0.61/0.0675 = 9$. (b) After the burn-in 1750 sweeps remain, $1750 \times 32 = 56\,000$ points. Every tenth sweep from 250 on gives 175 sweeps, $175 \times 32 = 5600$ points.
+(a) The variance is $0.78^2 = 0.61$. The best Metropolis chain jumps 0.0205 in the mean square per evaluation, so it needs $0.61/0.0205 = 30$ evaluations. A walker of the ensemble jumps 0.0675 in each sweep, so it needs $0.61/0.0675 = 9$ sweeps, or $9 \times 32 = 288$ evaluations. In those sweeps every one of the 32 walkers moves as far, so the cost is $288/32 = 9$ evaluations for each walker. (b) After the burn-in 1750 sweeps remain, $1750 \times 32 = 56\,000$ points. Every tenth sweep from 250 on gives 175 sweeps, $175 \times 32 = 5600$ points.
 :::

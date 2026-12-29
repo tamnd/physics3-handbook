@@ -34,7 +34,7 @@ def burnin(a, b):
         a.path(f.pts(B["delta_" + key][:151], B["q0_" + key][:151]), color=color, width=style.CTRL)
         f.point(float(B["delta_" + key][0]), float(B["q0_" + key][0]), r=1.8, color=color)
     a.caption = "the first 150 steps"
-    g = ph.Frame(b, (0, 150), (-1400, 0), box=(0, 0, 2.3, 1.8))
+    g = ph.Frame(b, (0, 150), (-1400, 200), box=(0, 0, 2.3, 1.8))
     g.axes("\\text{step}", "\\ln p - \\ln p_{\\max}", "", "", xticks=[0, 50, 100, 150], yticks=[-1200, -600, 0],
            grid=False, over=0.1)
     for key, color, k in (("a", "accent", 94), ("b", "ink", 66)):
