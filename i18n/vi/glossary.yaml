@@ -223,6 +223,11 @@ entries:
     home: S15
     source: university textbooks
     note: the part of the acceleration of a point of a turning body along its path, the radius times the angular acceleration
+  - en: "Newton's second law for rotation"
+    vi: định luật 2 Newton cho chuyển động quay
+    home: S15
+    source: university textbooks
+    note: the net torque on a body about a fixed axis equals its moment of inertia times its angular acceleration
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
