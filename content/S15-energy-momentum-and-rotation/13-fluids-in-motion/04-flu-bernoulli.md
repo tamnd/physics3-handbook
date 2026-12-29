@@ -18,7 +18,7 @@ $$ p_1 + \frac{1}{2}\rho v_1^2 + \rho g h_1 = p_2 + \frac{1}{2}\rho v_2^2 + \rho
 So the sum $p + \frac{1}{2}\rho v^2 + \rho g h$ is the same at every point of one streamline, the path that a small piece of the fluid follows. Four conditions must hold: a steady flow, no friction in the fluid (no viscosity), a fluid that does not compress, and points on one streamline. The equation is the energy balance of @sec:cen-mechanical-energy, written for each cubic metre of a moving fluid [@urone2022, Section 12.2]. For a fluid at rest, $v_1 = v_2 = 0$, and it gives @eq:flu-depth again.
 
 ::: figure fig:flu-bars {fig=s15-13-bars width=0.9}
-Water flows through a pipe that narrows to half its area and then climbs to its first width. At each of three places, a bar shows the three terms of Bernoulli's equation: the pressure above the pressure of the air, $\frac{1}{2}\rho v^2$ and $\rho g h$. The bars have the same height.
+Water flows through a pipe that narrows to half its area, widens again to its first area, and climbs. At each of three places, a bar shows the three terms of Bernoulli's equation: the pressure above the pressure of the air, $\frac{1}{2}\rho v^2$ and $\rho g h$. The bars have the same height.
 :::
 
 In @fig:flu-bars, the kinetic term grows in the narrow part, and the pressure falls by the same amount. Where the pipe climbs, the potential term grows, and the pressure falls again. The sum stays the same, so the bars keep one height.

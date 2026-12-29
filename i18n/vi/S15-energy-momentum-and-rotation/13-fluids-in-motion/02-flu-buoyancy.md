@@ -65,7 +65,7 @@ Hòn đá của @ex:flu-buoyancy treo vào lực kế, trong không khí và khi
 
 Hai số chỉ này cũng cho biết khối lượng riêng của hòn đá. Trong không khí, lực kế chỉ trọng lượng, $F_g = \rho_\text{body} V g$. Độ giảm số chỉ là $F_B = \rho V g$, với $\rho$ là khối lượng riêng của nước. Chia số này cho số kia, $V g$ bị triệt tiêu:
 $$ \frac{\rho_\text{body}}{\rho} = \frac{F_g}{F_B} . $$
-Vậy hòn đá có khối lượng riêng bao nhiêu? Khối lượng riêng của nó là $\qty{1000}{kg/m^3} \times \qty{14.7}{N} / \qty{4.9}{N} = \qty{3000}{kg/m^3}$, gấp 3 lần của nước, đúng như $m/V = \qty{1.5}{kg} / \qty{5.0e-4}{m^3}$ cũng cho. Cách này không cần đo thể tích, nên dùng được cho vật có hình dạng bất kì [@ling2016, Section 14.4]. Về sau, nhà văn La Mã Vitruvius kể một câu chuyện, trong đó Archimedes kiểm tra một chiếc vương miện bằng vàng. Heath cho rằng Archimedes đã dùng một phép cân trong nước kiểu này [@heath1897, On Floating Bodies I, note after Proposition 7].
+Vậy hòn đá có khối lượng riêng bao nhiêu? Khối lượng riêng của nó là $\qty{1000}{kg/m^3} \times \qty{14.7}{N} / \qty{4.9}{N} = \qty{3000}{kg/m^3}$, gấp 3 lần của nước, đúng như $m/V = \qty{1.5}{kg} / \qty{5.0e-4}{m^3}$ cũng cho. Cách này không cần đo thể tích, nên dùng được cho vật có hình dạng bất kì [@ling2016, Section 14.4]. Nhà văn La Mã Vitruvius, sống sau Archimedes hai thế kỉ, kể một câu chuyện, trong đó Archimedes kiểm tra một chiếc vương miện bằng vàng. Heath cho rằng Archimedes đã dùng một phép cân trong nước kiểu này [@heath1897, On Floating Bodies I, note after Proposition 7].
 
 ::: check chk:flu-buoyancy
 1. Một chai kín \qty{2.0}{L} được giữ ngập hoàn toàn trong nước ngọt. Tìm lực đẩy Archimedes tác dụng lên chai.

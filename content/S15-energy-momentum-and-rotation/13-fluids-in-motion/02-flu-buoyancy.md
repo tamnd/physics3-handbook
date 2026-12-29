@@ -61,7 +61,7 @@ The stone of @ex:flu-buoyancy on a spring scale, in air and fully under water. L
 
 The two readings also give the density of the stone. In air the scale reads the weight, $F_g = \rho_\text{body} V g$, and the drop in the reading is $F_B = \rho V g$, with the density of the water. Divide one by the other, and $V g$ cancels:
 $$ \frac{\rho_\text{body}}{\rho} = \frac{F_g}{F_B} . $$
-How dense is the stone, then? Its density is $\qty{1000}{kg/m^3} \times \qty{14.7}{N} / \qty{4.9}{N} = \qty{3000}{kg/m^3}$, three times that of water, as $m/V = \qty{1.5}{kg} / \qty{5.0e-4}{m^3}$ also gives. The method needs no measure of the volume, so it works for a body of any shape [@ling2016, Section 14.4]. The Roman writer Vitruvius tells a later story in which Archimedes tested a crown of gold. Heath judged that Archimedes used a weighing in water of this kind [@heath1897, On Floating Bodies I, note after Proposition 7].
+How dense is the stone, then? Its density is $\qty{1000}{kg/m^3} \times \qty{14.7}{N} / \qty{4.9}{N} = \qty{3000}{kg/m^3}$, three times that of water, as $m/V = \qty{1.5}{kg} / \qty{5.0e-4}{m^3}$ also gives. The method needs no measure of the volume, so it works for a body of any shape [@ling2016, Section 14.4]. The Roman writer Vitruvius, two centuries after Archimedes, tells a story in which Archimedes tested a crown of gold. Heath judged that Archimedes used a weighing in water of this kind [@heath1897, On Floating Bodies I, note after Proposition 7].
 
 ::: check chk:flu-buoyancy
 1. A closed bottle of \qty{2.0}{L} is held fully under fresh water. Find the buoyant force on it.
