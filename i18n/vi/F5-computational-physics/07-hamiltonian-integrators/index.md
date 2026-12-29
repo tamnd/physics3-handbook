@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp tích phân Hamilton
 source: content/F5-computational-physics/07-hamiltonian-integrators/index.md
-source_hash: "9feb29f3"
+source_hash: "c80ac4d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Chương này so sánh hai kiểu bước như vậy trên Trái Đất, với M
 
 Vậy chương này đặt câu hỏi: vì sao RK4 làm Trái Đất văng khỏi quỹ đạo, trong khi một phương pháp đơn giản hơn lại giữ được nó? Câu trả lời không nằm ở độ lớn sai số của một bước. Nó nằm ở việc bước tính làm gì với cả một mảng trạng thái. Phương trình Hamilton chi phối mọi hệ cơ học không có ma sát, và chúng dời một mảng trạng thái đi mà không làm thay đổi diện tích của nó. Phương pháp nhảy cóc cũng giữ diện tích đó, còn RK4 thì không.
 
-@sec:ham-phase-space vẽ chuyển động trong mặt phẳng của vị trí và động lượng, và chứng tỏ rằng chuyển động thật giữ nguyên diện tích trong mặt phẳng ấy. @sec:ham-leapfrog dựng phương pháp nhảy cóc từ các cú hích và các bước trôi, rồi tính ma trận của một bước. @sec:ham-energy theo dõi năng lượng qua một triệu chu kì. Mục ấy tìm ra một năng lượng ở gần mà phương pháp nhảy cóc giữ gần như đúng tuyệt đối, gọi là hàm Hamilton bóng. Các mục sau quay lại quỹ đạo của Trái Đất, cho phương pháp nhảy cóc chạy ngược thời gian, và thử nó trên một con lắc thả từ góc 90 độ. Chương khép lại với ba ý nghĩ sai về những lần chạy dài.
+@sec:ham-phase-space vẽ chuyển động trong mặt phẳng của vị trí và động lượng, và chứng tỏ rằng chuyển động thật giữ nguyên diện tích trong mặt phẳng ấy. @sec:ham-leapfrog dựng phương pháp nhảy cóc từ các cú hích và các bước trôi, rồi tính ma trận của một bước. @sec:ham-energy theo dõi năng lượng qua một triệu chu kì. Mục ấy tìm ra một năng lượng ở gần mà phương pháp nhảy cóc giữ gần như đúng tuyệt đối, gọi là hàm Hamilton bóng. @sec:ham-orbits quay lại quỹ đạo của Trái Đất, đo độ quay của điểm cận nhật trên quỹ đạo tính được, và thử một bước thay đổi dọc theo quỹ đạo. @sec:ham-reversal cho phương pháp nhảy cóc chạy ngược thời gian và biến điều đó thành một phép kiểm tra. Ở @sec:ham-pendulum-lab, một chiếc điện thoại thả từ góc 90 độ được dùng để kiểm tra chu kì mà phương pháp nhảy cóc tính ra. Chương khép lại với bốn ý nghĩ sai về những lần chạy dài.
 
 ## Mục tiêu
 
@@ -31,7 +31,10 @@ Sau chương này, bạn có thể:
 - dựng phương pháp nhảy cóc từ các cú hích và các bước trôi, dưới ba dạng tương đương của nó, và nêu bậc cùng chi phí của nó;
 - tính ma trận của một bước của một phương pháp trên dao động tử, và từ đó tìm bước ổn định lớn nhất;
 - phân biệt sự trôi của năng lượng với một sai số bị chặn, và dự đoán từng loại qua một lần chạy dài;
-- tìm hàm Hamilton bóng của phương pháp nhảy cóc trên dao động tử, và nêu khi nào các hệ khác có hàm Hamilton bóng.
+- tìm hàm Hamilton bóng của phương pháp nhảy cóc trên dao động tử, và nêu khi nào các hệ khác có hàm Hamilton bóng;
+- đo độ quay của điểm cận nhật trên một quỹ đạo tính được, và chọn bước giữ độ quay ấy dưới một giới hạn;
+- kiểm tra một chương trình bằng cách chạy tới rồi chạy lui, và giải thích vì sao một bước chọn theo trạng thái làm hỏng phép kiểm tra;
+- tìm chu kì và biên độ của một dao động lớn từ bản ghi của con quay hồi chuyển, và so chúng với phương pháp nhảy cóc.
 
 ## Bạn đã sẵn sàng chưa?
 

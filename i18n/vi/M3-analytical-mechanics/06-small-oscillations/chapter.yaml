@@ -1,12 +1,12 @@
 source: content/M3-analytical-mechanics/06-small-oscillations/chapter.yaml
-source_hash: "c07a87c7"
+source_hash: "83aa8e01"
 translator: agent
 reviewed_by: ""
 title: Dao động nhỏ
-budget: 36
+budget: 38
 concepts: [mass-matrix, small-oscillation-approximation, vibrational-mode-count]
-figures: [m3-06-opening, m3-06-predict, m3-06-parabola, m3-06-couplings, m3-06-pendulums, m3-06-start, m3-06-count, m3-06-bend, m3-06-dipole]
-interactive: []
+figures: [m3-06-opening, m3-06-predict, m3-06-parabola, m3-06-couplings, m3-06-pendulums, m3-06-start, m3-06-count, m3-06-bend, m3-06-dipole, m3-06-cart, m3-06-runaway, m3-06-fork, m3-06-wilberforce, m3-06-exchange, m3-06-exr-ring, m3-06-exr-balances]
+interactive: [sml-modes, sml-co2, sml-wilberforce]
 sims: []
 data: [co2-vibrations]
-sources: [lagrange1788, rayleigh1877, tyndall1861, herzberg1945, cccbdb2022, nielsen1938, shimanouchi1972, fermi1931, pierrehumbert2011, goldstein2002classical, landau1976, taylor2005]
+sources: [lagrange1788, rayleigh1877, tyndall1861, herzberg1945, cccbdb2022, nielsen1938, shimanouchi1972, fermi1931, pierrehumbert2011, goldstein2002classical, landau1976, taylor2005, wilberforce1894]

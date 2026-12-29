@@ -1,0 +1,3 @@
+# The labels of figs/Q2/q2-09-two-turns.py in Vietnamese.
+'direction': 'hướng'
+'Three rows of five clocks each, for turns by 0, 180, 360, 540 and 720 degrees. Upper row, the direction of the spin: right, left, right, left, right. Middle row, the amplitude of plus z: right, down, left, up, right. Lower row, the amplitude of minus z: right, up, left, down, right.': 'Ba hàng, mỗi hàng năm đồng hồ, cho các góc quay 0, 180, 360, 540 và 720 độ. Hàng trên, hướng của spin: phải, trái, phải, trái, phải. Hàng giữa, biên độ của cộng z: phải, xuống, trái, lên, phải. Hàng dưới, biên độ của trừ z: phải, lên, trái, xuống, phải.'

@@ -16,7 +16,7 @@ The chapter compares two such steps on the Earth, with a fixed Sun and no other 
 
 So the chapter asks: why does RK4 lose the Earth from its orbit while a simpler method keeps it? The answer is not the size of the error of one step. It lies in what the step does to a whole patch of states. Hamilton's equations, which govern every mechanical system without friction, move a patch of states without changing its area. The leapfrog keeps that area too, and RK4 does not.
 
-@sec:ham-phase-space draws the motion in the plane of position and momentum, and shows that the true motion keeps areas there. @sec:ham-leapfrog builds the leapfrog from kicks and drifts, and computes the matrix of one step. @sec:ham-energy follows the energy over a million periods. It finds a nearby energy that the leapfrog keeps almost exactly, the shadow Hamiltonian. Later sections return to the orbit of the Earth, run the leapfrog backwards, and test it on a pendulum swung from 90 degrees. The chapter closes with three wrong ideas about long runs.
+@sec:ham-phase-space draws the motion in the plane of position and momentum, and shows that the true motion keeps areas there. @sec:ham-leapfrog builds the leapfrog from kicks and drifts, and computes the matrix of one step. @sec:ham-energy follows the energy over a million periods. It finds a nearby energy that the leapfrog keeps almost exactly, the shadow Hamiltonian. @sec:ham-orbits returns to the orbit of the Earth, measures the turn of a computed perihelion, and tries a step that changes along the orbit. @sec:ham-reversal runs the leapfrog backwards and makes a test of it. In @sec:ham-pendulum-lab a phone swung from 90 degrees tests the leapfrog against its period. The chapter closes with four wrong ideas about long runs.
 
 ## Goals
 
@@ -27,7 +27,10 @@ After this chapter you can:
 - build the leapfrog from kicks and drifts, in its three equal forms, and give its order and its cost;
 - compute the matrix of one step of a method on the oscillator, and find from it the largest stable step;
 - tell a drift of the energy from a bounded error, and predict each over a long run;
-- find the shadow Hamiltonian of the leapfrog on the oscillator, and state when a shadow exists for other systems.
+- find the shadow Hamiltonian of the leapfrog on the oscillator, and state when a shadow exists for other systems;
+- measure the turn of the perihelion of a computed orbit, and choose the step that keeps it below a limit;
+- test a code by running it forward and back, and explain why a step chosen from the state breaks the test;
+- find the period and the amplitude of a large swing from the record of a gyroscope, and compare them with the leapfrog.
 
 ## Are you ready?
 

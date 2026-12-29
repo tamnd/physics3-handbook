@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-09-ex-precession.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'$1.5$': '$1{,}5$'
+'Simulated dots of a wave against the time from 0 to 2 microseconds. The first dot is at 0.66, and the dots fall at first. They go between 0.18 and 0.82. The lowest places are at about 0.25, 0.98 and 1.72 microseconds, and the highest at 0.61 and 1.35.': 'Các chấm mô phỏng của một sóng theo thời gian từ 0 đến 2 micrô giây. Chấm đầu tiên ở 0,66, và lúc đầu các chấm đi xuống. Chúng nằm giữa 0,18 và 0,82. Các chỗ thấp nhất ở khoảng 0,25, 0,98 và 1,72 micrô giây, các chỗ cao nhất ở 0,61 và 1,35.'

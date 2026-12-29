@@ -1,0 +1,149 @@
+# S15, chapter 10, fig:rot-disc (02-rot-angular-velocity.md, ex:rot-record, eq:rot-period, eq:rot-speed). A record of
+# radius 12 cm seen from above, turning clockwise at the rate n the reader sets (0 to 45 rpm, in steps of a third, so
+# that 33 1/3 rpm is exact). Its angular velocity is omega = -2 pi n / 60, negative because the turn is clockwise seen
+# from above. Three points A, B and C sit at distances r the reader sets (0 to 12 cm); each moves along its tangent at
+# v = omega r, with omega the angular speed. The time t (0 to 10 s) gives the angle turned, Delta theta = omega t, the
+# same for every point; the play button runs t at the true rate. The start is the still figs/S15/s15-10-disc.py
+# (REC_RPM, REC_R and REC_RADII of _s15_10b.py): 3.49 rad/s, and 0.14, 0.28 and 0.42 m/s at 4, 8 and 12 cm.
+inputs:
+  - key: rpm
+    label:
+      en: "Rate of the disc (rpm)"
+      vi: "Tốc độ quay của đĩa (vòng/phút)"
+    min: 0
+    max: 45
+    step: 0.3333333333333333
+    start: 33.333333333333336
+  - key: rA
+    label:
+      en: "Distance of point A from the axis, <var>r</var><sub>A</sub> (cm)"
+      vi: "Khoảng cách từ điểm A tới trục quay, <var>r</var><sub>A</sub> (cm)"
+    min: 0
+    max: 12
+    step: 1
+    start: 4
+  - key: rB
+    label:
+      en: "Distance of point B from the axis, <var>r</var><sub>B</sub> (cm)"
+      vi: "Khoảng cách từ điểm B tới trục quay, <var>r</var><sub>B</sub> (cm)"
+    min: 0
+    max: 12
+    step: 1
+    start: 8
+  - key: rC
+    label:
+      en: "Distance of point C from the axis, <var>r</var><sub>C</sub> (cm)"
+      vi: "Khoảng cách từ điểm C tới trục quay, <var>r</var><sub>C</sub> (cm)"
+    min: 0
+    max: 12
+    step: 1
+    start: 12
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 10
+    step: 0.01
+    start: 0
+readout:
+  - key: rpm
+    label:
+      en: "Rate of the disc"
+      vi: "Tốc độ quay của đĩa"
+    unit:
+      en: "rpm"
+      vi: "vòng/phút"
+    digits: 1
+  - key: w
+    label:
+      en: "Angular velocity, <var>ω</var> (counterclockwise seen from above is positive)"
+      vi: "Vận tốc góc, <var>ω</var> (dương khi quay ngược chiều kim đồng hồ, nhìn từ trên xuống)"
+    unit: "rad/s"
+    digits: 2
+  - key: vA
+    label:
+      en: "Speed of point A, <var>v</var><sub>A</sub>"
+      vi: "Tốc độ của điểm A, <var>v</var><sub>A</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: vB
+    label:
+      en: "Speed of point B, <var>v</var><sub>B</sub>"
+      vi: "Tốc độ của điểm B, <var>v</var><sub>B</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: vC
+    label:
+      en: "Speed of point C, <var>v</var><sub>C</sub>"
+      vi: "Tốc độ của điểm C, <var>v</var><sub>C</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: dth
+    label:
+      en: "Angle turned by every point, Δ<var>θ</var>"
+      vi: "Góc quay của mọi điểm, Δ<var>θ</var>"
+    unit: "rad"
+    digits: 2
+# The say tells five cases apart: the disc at rest; a point on the axis; speeds so small that they show as 0.00 m/s;
+# one point twice as far from the axis as another (with the nearer one at 0.05 m/s or more, so that the two speeds to
+# two decimals show the ratio 2); and any other setting. Every number in a say is a value of the model.
+say:
+  rest:
+    en: "The disc is at rest, so ω = 0 and every point has zero speed, however far it is from the axis."
+    vi: "Đĩa đứng yên, nên ω = 0 và mọi điểm đều có tốc độ bằng không, dù ở xa trục quay bao nhiêu."
+  axis:
+    en: "Point {ax} sits on the axis, so it does not move. Every other point turns round the axis through the same angle, at the speed v = ωr."
+    vi: "Điểm {ax} nằm trên trục quay, nên không chuyển động. Mọi điểm khác quay quanh trục một góc như nhau, với tốc độ v = ωr."
+  slow:
+    en: "At {rpm} rpm the disc turns slowly, and even the fastest point moves less than a centimetre each second. Each speed is still v = ωr."
+    vi: "Ở {rpm} vòng/phút, đĩa quay chậm, và ngay cả điểm nhanh nhất cũng đi chưa tới một xentimét mỗi giây. Tốc độ mỗi điểm vẫn là v = ωr."
+  double:
+    en: "All points turn through the same angle. Point {pf} is twice as far from the axis as point {pn}, so it moves twice as fast: {vfar} m/s against {vn} m/s."
+    vi: "Mọi điểm quay cùng một góc. Điểm {pf} ở xa trục gấp đôi điểm {pn}, nên chuyển động nhanh gấp đôi: {vfar} m/s so với {vn} m/s."
+  other:
+    en: "All points turn through the same angle and share one ω. Each speed is v = ωr, so a point further from the axis moves faster, here up to {vf} m/s."
+    vi: "Mọi điểm quay cùng một góc và có chung một ω. Tốc độ mỗi điểm là v = ωr, nên điểm càng xa trục càng nhanh, ở đây tới {vf} m/s."
+checks:
+  # the start, the still and ex:rot-record: 33 1/3 rpm clockwise, -3.49 rad/s; 0.14, 0.28 and 0.42 m/s
+  - in: {}
+    out: {rpm: 33.333333333333336, w: -3.4906585039886595, vA: 0.1396263401595464, vB: 0.2792526803190928, vC: 0.4188790204786392, dth: 0.0, say: double, pn: A, pf: B, vn: 0.1396263401595464, vfar: 0.2792526803190928}
+  # the ends of the rate: at rest, and 45 rpm
+  - in: {rpm: 0}
+    out: {rpm: 0.0, w: 0.0, vA: 0.0, vB: 0.0, vC: 0.0, say: rest}
+  - in: {rpm: 0, rA: 0}
+    out: {w: 0.0, say: rest}
+  - in: {rpm: 45}
+    out: {rpm: 45.0, w: -4.71238898038469, vA: 0.18849555921538758, vB: 0.37699111843077515, vC: 0.5654866776461628, say: double}
+  # the smallest rate above 0: every speed below 0.005 m/s
+  - in: {rpm: 0.3333333333333333}
+    out: {rpm: 0.3333333333333333, w: -0.03490658503988659, vC: 0.004188790204786391, say: slow}
+  - in: {rpm: 1.3333333333333333}
+    out: {vA: 0.005585053606381855, vC: 0.016755160819145565, say: other}
+  # the switch of the case double: the nearer point at 0.05 m/s needs 11.94 rpm at 4 cm
+  - in: {rpm: 11.666666666666666}
+    out: {rpm: 11.666666666666666, vA: 0.048869219055841226, say: other}
+  - in: {rpm: 12}
+    out: {rpm: 12.0, vA: 0.05026548245743669, say: double}
+  # a point half way out moves at half the speed of the rim
+  - in: {rB: 6}
+    out: {vB: 0.2094395102393196, vC: 0.4188790204786392, say: double, pn: B, pf: C}
+  # the ends of the distances: a point on the axis, all points on the rim
+  - in: {rA: 0}
+    out: {vA: 0.0, vB: 0.2792526803190928, say: axis, ax: A}
+  - in: {rC: 0}
+    out: {vC: 0.0, say: axis, ax: C}
+  - in: {rA: 12, rB: 12, rC: 12}
+    out: {vA: 0.4188790204786392, vB: 0.4188790204786392, vC: 0.4188790204786392, vf: 0.4188790204786392, say: other}
+  - in: {rA: 1, rB: 3, rC: 5}
+    out: {vA: 0.0349065850398866, vB: 0.1047197551196598, vC: 0.17453292519943298, vf: 0.17453292519943298, say: other}
+  # one point twice as far as another, with the nearer at 2 cm
+  - in: {rA: 2, rB: 4, rC: 5}
+    out: {say: double, pn: A, pf: B, vn: 0.0698131700797732, vfar: 0.1396263401595464}
+  # the angle turned, the same for every point: one full turn clockwise in 1.8 s at 33 1/3 rpm
+  - in: {t: 1.8}
+    out: {t: 1.8, dth: -6.283185307179587}
+  - in: {t: 10}
+    out: {dth: -34.90658503988659}
+  - in: {rpm: 45, t: 10}
+    out: {dth: -47.12388980384689}

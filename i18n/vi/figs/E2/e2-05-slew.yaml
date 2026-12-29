@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-05-slew.py in Vietnamese.
+'A graph of voltage about V ref against time from 0 to 20 microseconds, the voltage from minus 2.5 to plus 2.5 volts. A dashed sine of plus and minus 2.0 volts runs through two periods of 10 microseconds. A solid line, the output, runs in straight rising and falling lines between plus and minus 1.46 volts, a triangle that peaks a little after the sine does.': 'Một đồ thị của hiệu điện thế so với V ref theo thời gian, từ 0 đến 20 micrô giây, hiệu điện thế từ trừ 2,5 đến cộng 2,5 vôn. Một hàm sin nét đứt, cộng và trừ 2,0 vôn, chạy qua hai chu kì 10 micrô giây. Một đường liền, đầu ra, chạy theo những đoạn thẳng đi lên và đi xuống giữa cộng và trừ 1,46 vôn, thành một sóng tam giác đạt đỉnh hơi sau hàm sin.'
+'$\mathrm{asked}$': '$\text{yêu cầu}$'
+'$\mathrm{output}$': '$\text{đầu ra}$'

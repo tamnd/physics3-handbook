@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/summary.md
-source_hash: "419525d0"
+source_hash: "0bf4f73f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,3 +24,37 @@ reviewed_by: ""
 - Trên mặt đường \qty{45}{°C} dưới không khí \qty{25}{°C}, chiết suất chênh nhau $\Delta n = 1{,}69\times 10^{-5}$ qua lớp dày \qty{20}{cm}. Trong lớp ấy các tia là những parabol. Tia nào đi xuống thoải hơn $\sqrt{2\Delta n} = 0{,}333^\circ$ sẽ ngoặt lên trước khi chạm mặt đường, nên với mắt ở độ cao \qty{1.5}{m}, vũng nước bắt đầu cách khoảng \qty{290}{m} phía trước.
 - Con lắc \qty{0.200}{kg}, dài \qty{1.00}{m}, quay từ $0$ tới $0{,}50$ trong \qty{0.40}{s} có tác dụng $S = \int(T - V)\,\mathrm{d}t = \qty{26.35}{mJ.s}$. Quay đều thì được \qty{30.21}{mJ.s}. Phương trình Euler-Lagrange của $S$ là định luật Newton, và tích phân đầu của nó là năng lượng.
 - Trên hai máng bìa các-tông tới điểm cuối thấp hơn \qty{0.40}{m} và cách \qty{0.80}{m} theo phương ngang, viên bi lăn mất \qty{0.603}{s} trên đường cycloid và \qty{0.756}{s} trên máng thẳng. Tỉ số $1{,}253$ không phụ thuộc vào $g$ lẫn vào sự lăn. Các số đo mô phỏng, bấm giờ bằng điện thoại, cho $1{,}259$.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $y(x)$ | đường đi, như độ sâu $y(x)$ của máng dưới điểm xuất phát | @sec:var-functionals |
+| $J[y]$ | phiếm hàm, một con số cho mỗi đường đi | @sec:var-functionals |
+| $F(x, y, y')$ | biểu thức dưới dấu tích phân của phiếm hàm $J[y]$ | @sec:var-functionals |
+| $y'$ | độ dốc của đường đi | @sec:var-functionals |
+| $L[y]$ | độ dài của một đường cong | @sec:var-functionals |
+| $z(x)$ | độ cao của sợi xích treo | @sec:var-functionals |
+| $\mu$ | khối lượng trên một đơn vị dài của sợi xích | @sec:var-functionals |
+| $U[z]$ | thế năng của sợi xích treo | @sec:var-functionals |
+| $T[y]$ | thời gian đi theo một đường, của hạt hoặc của ánh sáng | @sec:var-functionals |
+| $a$ | độ võng của máng thử, hoặc hằng số của đường dây xích | @sec:var-functionals |
+| $\eta(x)$ | thay đổi của đường đi, bằng không ở hai đầu | @sec:var-functionals |
+| $\varepsilon$ | độ lớn của thay đổi $\varepsilon\eta$ | @sec:var-functionals |
+| $\delta J$ | biến phân bậc nhất của $J$ | @sec:var-euler-lagrange |
+| $C$ | hằng số của một tích phân đầu | @sec:var-euler-lagrange |
+| $R$ | bán kính của bánh xe lăn tạo ra đường cycloid | @sec:var-brachistochrone |
+| $\phi$ | góc mà bánh xe đã quay được | @sec:var-brachistochrone |
+| $\lambda$ | nhân tử Lagrange | @sec:var-constraints |
+| $K[y]$ | phiếm hàm ràng buộc, giữ ở giá trị cố định $K_0$ | @sec:var-constraints |
+| $G(x, y, y')$ | biểu thức dưới dấu tích phân của phiếm hàm ràng buộc $K[y]$ | @sec:var-constraints |
+| $Z$ | độ cao của sợi xích đo từ mức đã dời, $z - \lambda/(\mu g)$ | @sec:var-constraints |
+| $\ell$ | chiều dài của sợi xích, vòng chỉ hoặc con lắc | @sec:var-constraints |
+| $\gamma$ | sức căng mặt ngoài của màng xà phòng | @sec:var-constraints |
+| $n$ | chiết suất | @sec:var-fermat |
+| $\theta_1$ | góc của tia sáng so với pháp tuyến trong môi trường thứ nhất | @sec:var-fermat |
+| $\theta_2$ | góc của tia sáng so với pháp tuyến trong môi trường thứ hai | @sec:var-fermat |
+| $\alpha$ | góc của tia sáng so với phương ngang, hướng lên hay hướng xuống | @sec:var-fermat |
+| $S[\theta]$ | tác dụng $\int (T - V)\,\mathrm{d}t$ của một chuyển động | @sec:var-action |
+| $L$ | hàm Lagrange $T - V$ | @sec:var-action |
+| $\theta$ | góc của con lắc so với phương thẳng đứng | @sec:var-action |
