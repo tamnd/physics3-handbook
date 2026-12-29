@@ -14,7 +14,7 @@ You know the cure from a swing. A child pushes at random, and little comes of it
 The spin and the weak field, seen from above, at four moments of one turn. Black: the part of the spin across the strong field. Red: the weak field. (a) The weak field stands still. The angle between the two changes, and the pushes cancel. (b) The weak field turns with the spin. The angle stays the same, and the pushes add up.
 :::
 
-A field that turns with the angular frequency $\omega$ has the components $B_1\cos\omega t$ and $\mp B_1\sin\omega t$. In the table it stands beside the diagonal as a number of fixed size with a hand that turns:
+A field that turns with the angular frequency $\omega$ has the components $B_1\cos\omega t$ and $\mp B_1\sin\omega t$. In the table it stands beside the diagonal. The size of this number is fixed, and its hand turns:
 $$ i\hbar\,\frac{\mathrm{d}c_1}{\mathrm{d}t} = E_1c_1 + \tfrac12\hbar\Omega\,e^{i\omega t}c_2 , \qquad i\hbar\,\frac{\mathrm{d}c_2}{\mathrm{d}t} = \tfrac12\hbar\Omega\,e^{-i\omega t}c_1 + E_2c_2 . $$ {#eq:tdp-push}
 For a spin one half the strength is $\Omega = |\gamma|B_1$.
 

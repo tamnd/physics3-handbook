@@ -10,7 +10,7 @@ Một nguyên tử hiđrô ở trạng thái 2p phát ra ánh sáng tử ngoại
 
 ## Ánh sáng đẩy một nguyên tử ra sao
 
-Điện trường của một sóng ánh sáng tại chỗ của nguyên tử là $\mathcal{E}_0\cos\omega t$. Nguyên tử rộng chừng $\qty{0.1}{nm}$, còn sóng dài hàng trăm nanomét. Vậy điện trường như nhau ở mọi nơi trong nguyên tử, và chỉ có thời gian là đáng kể. Nếu nó hướng dọc theo $z$, năng lượng của electron trong đó là $e\,\mathcal{E}_0z\cos\omega t$ (@eq:ptb-field). Đây là một cú đẩy theo đường thẳng với độ mạnh $W = e\,\mathcal{E}_0\,z_{21}$. Theo @eq:tdp-strength,
+Điện trường của một sóng ánh sáng tại chỗ của nguyên tử là $\mathcal{E}_0\cos\omega t$. Nguyên tử rộng chừng $\qty{0.1}{nm}$, còn sóng dài hàng trăm nanômét. Vậy điện trường như nhau ở mọi nơi trong nguyên tử, và chỉ có thời gian là đáng kể. Nếu nó hướng dọc theo $z$, năng lượng của electron trong đó là $e\,\mathcal{E}_0z\cos\omega t$ (@eq:ptb-field). Đây là một cú đẩy theo đường thẳng với độ mạnh $W = e\,\mathcal{E}_0\,z_{21}$. Theo @eq:tdp-strength,
 $$ \Omega = \frac{e\,\mathcal{E}_0\,|z_{21}|}{\hbar} , \qquad z_{21} = \langle2\rvert z\lvert1\rangle . $$ {#eq:tdp-dipole}
 Nguyên tử chỉ góp vào một độ dài, $z_{21}$. Trong tổng của hai trạng thái, đám mây electron đung đưa dọc theo $z$, và $z_{21}$ cho biết nó đi xa đến đâu. Nếu đám mây không đung đưa, ánh sáng không có chỗ để nắm lấy nó.
 
