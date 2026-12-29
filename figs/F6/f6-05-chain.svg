@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.19pt" height="153.19pt" viewBox="0 0 355.19 153.19">
 <!-- figure f6-05-chain from figs/F6/f6-05-chain.py, function chain; fig:mcm-chain -->
-<metadata id="m3-figure">{"name": "f6-05-chain", "source": "figs/F6/f6-05-chain.py", "function": "chain", "labels": ["fig:mcm-chain"], "sha256": "3220719742fc7ff55996604f0fe4da91871914040bf6ee26ef3b715f8791eba7", "alt": "Two graphs. (a) A map of y against x, both from -3.5 to 3.5, with two dashed ellipses tilted at 45 degrees and a cloud of 1000 dots along them; a coloured path joins the first 100 points near the centre. (b) The trace of x, from -3.5 to 3.5, against the step from 0 to 1000: a jagged line with flat stretches that wanders between about -2 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-chain", "source": "figs/F6/f6-05-chain.py", "function": "chain", "labels": ["fig:mcm-chain"], "sha256": "af7f4963ac2369066ad4c566ae791b09f868748f275f1a2aa3bee25631da6589", "alt": "Two graphs. (a) A map of y against x, both from -3.5 to 3.5, with two dashed ellipses tilted at 45 degrees and a cloud of 1000 dots along them; a coloured path joins the first 100 points near the centre. (b) The trace of x, from -3.5 to 3.5, against the step from 0 to 1000: a jagged line with flat stretches that wanders between about -2 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

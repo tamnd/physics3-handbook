@@ -1,7 +1,7 @@
 # The labels of figs/F6/f6-05-accept.py in Vietnamese.
-'acceptance': 'chấp nhận'
-'rate': 'tỉ lệ'
-'mean squared jump': 'bước nhảy bình phương trung bình'
+'acceptance': 'tỉ lệ'
+'rate': 'chấp nhận'
+'mean squared jump': 'bước nhảy bình phương'
 '(a)~one dimension': '(a)~một chiều'
 '$\text{acceptance}$': '$\text{tỉ lệ chấp nhận}$'
 '(b)~$d$ dimensions, step $2.38/\sqrt{d}$': '(b)~$d$ chiều, bước $2.38/\sqrt{d}$'

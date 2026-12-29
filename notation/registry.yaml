@@ -13612,6 +13612,10 @@ symbols:
     macro: 'P_{ij}'
     meaning: 'the real power from bus $i$ to bus $j$, in per-unit'
     volume: F5
+    local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the kernel: the probability of a step from state $i$ to state $j$'
   - latex: 'P_i'
     macro: 'P_i'
     meaning: 'the net power into bus $i$, generation minus load'
@@ -14236,12 +14240,6 @@ symbols:
   - latex: '\theta_t'
     meaning: 'the point of a chain after $t$ steps'
     volume: F6
-  - latex: 'q(\theta'' \mid \theta)'
-    meaning: 'the density of a proposal from $\theta$'
-    volume: F6
-  - latex: 'P_{ij}'
-    meaning: 'the probability of a step of a chain from state $i$ to state $j$'
-    volume: F6
   - latex: '\pi_i'
     meaning: 'the target probability of state $i$'
     volume: F6
@@ -14764,6 +14762,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the coefficient of the undifferentiated term'
+      # F6 chapter 5: q(\theta' \mid \theta)
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the density of a proposal from $\theta$'
   - latex: 'N_n'
     macro: 'N_n'
     meaning: 'the norm of mode $n$'
