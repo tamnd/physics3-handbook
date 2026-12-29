@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/solutions.md
-source_hash: "fd52aebc"
+source_hash: "c9bfb08b"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,12 @@ reviewed_by: ""
 1. Ở đây $E/c = 3{,}0 \times 10^8/2{,}998 \times 10^8 = \qty{1.0}{T}$, nhỏ hơn $B$, nên có một hệ như vậy. Theo @eq:emr-drift-frame, hệ ấy chuyển động với tốc độ $E/B = \qty{1.5e8}{m/s}$, tức là $0{,}50c$, dọc theo $\mathbf{E} \times \mathbf{B}$, tức là theo chiều $+x$. Từ trường của nó bằng $B/\gamma = 2{,}0 \times \sqrt{1 - 0{,}50^2} = \qty{1.73}{T}$.
 2. Không. Tích $\mathbf{E}\cdot\mathbf{B} = EB\cos 30°$ khác không, và nó như nhau trong mọi hệ. Hai trường vuông góc với nhau sẽ cho tích bằng không.
 3. Hệ số là $D = \sqrt{0{,}4/1{,}6} = 1/2$: điện trường chỉ còn một nửa.
+:::
+
+::: answer chk:emr-coil-lab
+1. Theo @eq:far-pulse, diện tích của một thùy bằng $N$ lần độ biến thiên của từ thông qua một vòng dây. Từ thông ấy đi từ giá trị khi nam châm ở xa tới giá trị khi nam châm ở giữa cuộn dây. Nó phụ thuộc vào chỗ nam châm bắt đầu và dừng lại, chứ không phụ thuộc vào thời gian nam châm đi hết quãng ấy.
+2. Ở \qty{2}{m/s}, đỉnh sẽ vào khoảng \qty{2.8}{V}, lớn hơn \qty{2.5}{V} giữa mức nghỉ và mỗi đầu của thang đo, nên các số đọc sẽ dừng lại ở 0 và ở 1023. Hai đỉnh cũng chỉ còn cách nhau khoảng \qty{6}{ms}, nên rất ít số đọc rơi vào gần mỗi đỉnh.
+3. Trong hệ của nam châm, đó là lực từ $q\mathbf{v} \times \mathbf{B}$ lên các điện tích, vốn chuyển động cùng cuộn dây. Trong hệ của cuộn dây, đó là điện trường của nam châm chuyển động, $\mathbf{E}' = \mathbf{v} \times \mathbf{B}$ theo @eq:emr-transform-slow, với $\mathbf{v}$ là vận tốc của cuộn dây so với nam châm.
 :::
 
 ## Bài tập
@@ -161,4 +167,32 @@ $$
 $$
 
 (b) Khi $\mathbf{E}$ vuông góc với $\mathbf{B}$ thì $|\mathbf{E} \times \mathbf{B}| = EB$. Thử $v = E/B$: vế trái bằng $(E/B)/(1 + E^2/(c^2B^2)) = EB/(B^2 + E^2/c^2)$, đúng bằng vế phải. Đây là hệ của @eq:emr-drift-frame, trong đó $\mathbf{E}' = 0$, song song với mọi vectơ. (c) Hãy tính $E/c$ theo tesla: $E_y/c = \qty{1.0}{T}$. Khi đó $|\mathbf{E} \times \mathbf{B}|/c = (E_y/c)B_z = \qty{0.866}{T^2}$ và $B^2 + E^2/c^2 = 1{,}0 + 1{,}0 = \qty{2.0}{T^2}$. Với $\beta = v/c$, điều kiện là $\beta/(1 + \beta^2) = 0{,}433$, tức là $\beta^2 - 2{,}309\beta + 1 = 0$. Nghiệm nhỏ hơn 1 là $\beta = (2{,}309 - \sqrt{2{,}309^2 - 4})/2 = 0{,}577$, nên $v = c/\sqrt{3}$ và $\gamma = 1{,}225$. Khi đó $E'_y/c = \gamma(1{,}0 - 0{,}577 \times 0{,}866) = \qty{0.612}{T}$, $E'_z/c = \gamma \times 0{,}577 \times 0{,}50 = \qty{0.354}{T}$, $B'_y = \gamma \times 0{,}50 = \qty{0.612}{T}$ và $B'_z = \gamma(0{,}866 - 0{,}577 \times 1{,}0) = \qty{0.354}{T}$. Hai trường song song với nhau, và ở đây còn bằng nhau, vì trong $S$ bất biến $E^2 - c^2B^2$ bằng không.
+:::
+
+::: answer exr:emr-lab-run
+(a) \qty{0.697}{V}. (b) \qty{0.50}{m/s}. (c) \qty{15.4}{mV s}, như mô hình. (d) \qty{16.0}{mV s}, gần với độ dốc \qty{16.2}{mV s}.
+:::
+
+::: solution exr:emr-lab-run
+(a) Một bậc bằng $\qty{5.00}{V}/1023 = \qty{4.888}{mV}$. Một nửa hiệu của hai số đọc cực trị là $(654 - 369)/2 = 142{,}5$ bậc, nên $V_\mathrm{p} = 142{,}5 \times \qty{4.888}{mV} = \qty{0.697}{V}$. (b) Giữa hai đỉnh, nam châm đi được $2 \times \qty{5.7}{mm} = \qty{11.4}{mm}$, nên $v = \qty{11.4}{mm}/\qty{23}{ms} = \qty{0.50}{m/s}$. (c) Mỗi số đọc kéo dài \qty{1}{ms}, nên diện tích là $3160 \times \qty{4.888}{mV} \times \qty{1}{ms} = \qty{15.4}{mV s}$. Mô hình cho \qty{15.5}{mV s} với mỗi thùy, và các lần đo mô phỏng của nó cho \qty{15.44}{mV s} và \qty{15.45}{mV s}. (d) $V_\mathrm{p}\,\Delta t_\mathrm{pp} = 0{,}697 \times 0{,}023 = \qty{16.0}{mV s}$. Điểm của lần đo này nằm cách đường thẳng chưa tới khoảng 1 phần trăm, ở $1/\Delta t_\mathrm{pp} = \qty{43.5}{1/s}$.
+:::
+
+::: answer exr:emr-lab-frames
+(a) $2\pi auB_\rho$. (b) Xem lời giải. (c) Vẫn như vậy, $2\pi auB_\rho$.
+:::
+
+::: solution exr:emr-lab-frames
+(a) Cho vòng dây chuyển động theo chiều $+z$, với vận tốc $u\hat{\mathbf{z}}$, và lấy chiều quanh vòng dây là $\hat{\boldsymbol{\varphi}}$, theo quy tắc bàn tay phải quanh $+z$. Một điện tích $q$ của dây chuyển động cùng vòng dây và chịu lực $qu\hat{\mathbf{z}} \times \mathbf{B}$. Thành phần $B_z$ không cho gì, và $\hat{\mathbf{z}} \times \hat{\boldsymbol{\rho}} = \hat{\boldsymbol{\varphi}}$, nên lực lên mỗi điện tích bằng $quB_\rho$ dọc theo dây. Tính đối xứng của từ trường quanh trục làm lực ấy như nhau ở mọi điểm của vòng dây. Công làm trên một đơn vị điện tích quanh vòng dây là
+
+$$
+\mathcal{E} = 2\pi auB_\rho .
+$$
+
+(b) Gọi $\Phi$ là từ thông qua vòng dây theo chiều $+z$. Trong thời gian $\mathrm{d}t$, vòng dây đi được $u\,\mathrm{d}t$. Đĩa của vòng dây lúc $t$, đĩa lúc $t + \mathrm{d}t$, và dải mặt trụ giữa chúng tạo thành một mặt kín. Từ thông đi ra qua đĩa mới là $\Phi(t + \mathrm{d}t)$, và đi ra qua đĩa cũ là $-\Phi(t)$. Từ thông đi ra qua dải là $B_\rho \times 2\pi a \times u\,\mathrm{d}t$. Tổng của chúng bằng không:
+
+$$
+\Phi(t + \mathrm{d}t) - \Phi(t) + 2\pi auB_\rho\,\mathrm{d}t = 0 , \qquad \frac{\mathrm{d}\Phi}{\mathrm{d}t} = -2\pi auB_\rho .
+$$
+
+Vậy $\mathcal{E} = -\mathrm{d}\Phi/\mathrm{d}t$, đó là @eq:far-faraday cho vòng dây chuyển động. (c) Hệ của vòng dây chuyển động với vận tốc $u\hat{\mathbf{z}}$ so với nam châm. Theo @eq:emr-transform-slow, hệ ấy có $\mathbf{E}' = u\hat{\mathbf{z}} \times \mathbf{B}$, tức điện trường $uB_\rho$ theo $\hat{\boldsymbol{\varphi}}$. Quanh vòng dây, nó lại cho $2\pi auB_\rho$. Một hệ gọi nguyên nhân là lực từ, còn hệ kia gọi nó là điện trường.
 :::

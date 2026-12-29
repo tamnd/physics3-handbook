@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/exercises.md
-source_hash: "24f83490"
+source_hash: "ceed5e11"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,4 +58,14 @@ $$
 $$
 
 (b) Kiểm tra kết quả khi $\mathbf{E}$ vuông góc với $\mathbf{B}$ và $E < cB$. (c) Cho $E_y = \qty{2.998e8}{V/m}$, $B_y = \qty{0.50}{T}$ và $B_z = \qty{0.866}{T}$. Tìm $v$, và các trường trong $S'$.
+:::
+
+## Bài thực hành
+
+::: exercise exr:emr-lab-run {level=1 kind=computation}
+Một lần đo của @lab:emr-coil có mức nghỉ $N_0 = 511{,}5$. Số đọc thấp nhất là 369, và số đọc cao nhất là 654, xuất hiện sau đó \qty{23}{ms}. Trong mô hình của @fig:emr-lab-runs, hai đỉnh xuất hiện khi nam châm ở trước và ở sau điểm giữa của cuộn dây \qty{5.7}{mm}. (a) Tìm $V_\mathrm{p}$. (b) Tìm tốc độ của nam châm. (c) Các số đọc của thùy tụt xuống cộng lại thấp hơn mức nghỉ 3160 bậc. Tìm diện tích của thùy ấy, và so sánh nó với mô hình. (d) Tìm $V_\mathrm{p}\,\Delta t_\mathrm{pp}$, và so sánh nó với độ dốc của đường thẳng trong @fig:emr-lab-runs(b).
+:::
+
+::: exercise exr:emr-lab-frames {level=2 kind=derivation}
+Một vòng dây bán kính $a$ chuyển động với tốc độ $u$ dọc theo trục $z$ của nó, trong từ trường của một nam châm đứng yên. Ở chỗ dây, từ trường có thành phần $B_\rho$ theo bán kính của vòng dây. (a) Tìm suất điện động quanh vòng dây từ lực từ lên các điện tích của nó. (b) Vòng dây quét qua một dải của một mặt trụ. Không có từ thông tổng nào đi ra khỏi một mặt kín. Dùng điều đó, hãy chứng tỏ rằng từ thông qua vòng dây thay đổi với tốc độ $-2\pi auB_\rho$, để câu (a) khớp với @eq:far-faraday. (c) Tìm lại suất điện động trong hệ của vòng dây, trong đó nam châm chuyển động, bằng @eq:emr-transform-slow.
 :::
