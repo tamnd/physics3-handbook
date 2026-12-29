@@ -1,0 +1,11 @@
+key: jorgensen1983
+type: article
+authors: [William L. Jorgensen, Jayaraman Chandrasekhar, Jeffry D. Madura, Roger W. Impey, Michael L. Klein]
+title: Comparison of simple potential functions for simulating liquid water
+journal: The Journal of Chemical Physics
+volume: 79
+pages: 926-935
+year: 1983
+doi: 10.1063/1.445869
+open: false
+note: Compares simple models of the water molecule for computer simulations of the liquid, among them TIP3P, with point charges on the three atoms. The TIP3P charges give a dipole moment of 2.35 D, larger than the 1.85 D of the free molecule because the model stands in for the polarized molecule in the liquid. E4 Chapter 2 compares it with the moment of the free molecule.

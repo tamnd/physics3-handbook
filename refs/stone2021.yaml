@@ -1,0 +1,11 @@
+key: stone2021
+type: report
+authors: [N. J. Stone]
+title: Table of nuclear electric quadrupole moments
+publisher: International Atomic Energy Agency, Nuclear Data Section
+year: 2021
+number: INDC(NDS)-0833
+url: https://www-nds.iaea.org/publications/indc/indc-nds-0833.pdf
+accessed: 2026-12-29
+open: true
+note: A table of the measured quadrupole moments of the ground states and the excited states of nuclei, with their errors and sources. It gives +3.49(2) b for the ground state of lutetium-175. E4 Chapter 2 uses it for the shape of that nucleus.
