@@ -1,7 +1,7 @@
 ---
 title: Biến đổi Fourier nhanh
 source: content/F5-computational-physics/10-fast-fourier-transform/index.md
-source_hash: "7ec3bcdb"
+source_hash: "807854da"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Mô hình dây La buông của đàn guitar, 110 Hz, được gảy ở một phần năm chiều dài. Âm thành phần $n$ bắt đầu với biên độ $\sin(n\pi/5)/n^2$, so với âm thứ nhất, và tắt dần trong $1{,}2/n$ s. (a) 40 ms đầu của âm thanh, lấy mẫu ở 48 kHz. (b) Phổ của nó, tính từ 32768 mẫu đầu, tức 0,68 s, với cửa sổ Hann của @sec:fft-sampling, theo đêxiben dưới âm thành phần thứ nhất. Các đỉnh nằm ở những bội nguyên của 110 Hz. Đỉnh thứ năm và thứ mười vắng mặt, vì dây được gảy đúng ở một nút của chúng.
 :::
 
-Gảy dây La buông của đàn guitar, nó phát ra một nốt 110 Hz. Âm thanh ấy không phải là một hàm sin. Dây dao động theo mode thứ nhất, 110 lần mỗi giây, đồng thời theo mode thứ hai ở 220 Hz, mode thứ ba ở 330 Hz, và cứ thế. Mỗi mode là một *âm thành phần* của nốt, và tai nghe hỗn hợp của chúng thành màu âm của đàn guitar. Hình (a) của @fig:fft-opening vẽ âm thanh của một dây mô hình. Nó gần như lặp lại sau mỗi 9,1 ms, chu kì của 110 Hz, nhưng trong một chu kì nó có nhiều chỗ uốn lượn.
+Gảy dây La buông của đàn guitar, nó phát ra một nốt 110 Hz. Âm thanh ấy không phải là một hàm sin. Dây dao động theo mode thứ nhất, 110 lần mỗi giây, đồng thời theo mode thứ hai ở 220 Hz, mode thứ ba ở 330 Hz, và cứ thế. Mỗi mode là một *âm thành phần* của nốt, và tai nghe hỗn hợp của chúng thành màu âm của đàn guitar. Hình (a) của @fig:fft-opening vẽ âm thanh của một dây mô hình. Nó gần như lặp lại sau mỗi 9,1 ms, chu kì của 110 Hz, nhưng trong mỗi chu kì nó tăng nhanh rồi giảm chậm, điều mà không một hàm sin đơn lẻ nào làm được.
 
 Những âm thành phần nào có trong âm thanh, và mỗi âm mạnh bao nhiêu? Hình (b) trả lời. Nó tách âm thanh thành các hàm sin và vẽ độ lớn của mỗi hàm theo tần số của nó. Các đỉnh nằm ở 110, 220, 330 Hz và cao hơn nữa. Âm thành phần thứ năm, ở 550 Hz, vắng mặt, và âm thứ mười cũng vậy. Dây mô hình được gảy ở một phần năm chiều dài. Mode thứ năm có một nút ở đó, nên cú gảy không kích thích nó. Thomas Young đã chỉ ra điều này năm 1800 [@young1800], và người chơi guitar gảy gần ngựa đàn hay gần giữa dây chính là dùng nó để đổi màu âm.
 

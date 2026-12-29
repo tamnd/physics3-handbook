@@ -2,7 +2,7 @@
 title: The fast algorithm
 ---
 
-The direct sum @eq:fft-dft costs $N$ complex products for each of the $N$ bins, $N^2$ in all. For a million samples that is $10^{12}$ products, which a laptop needs many minutes for. The fast Fourier transform, the FFT, gives the same numbers in about $\frac12 N\log_2 N$ products, $10^7$ for a million samples. This section builds it from one idea.
+The direct sum @eq:fft-dft costs $N$ complex products for each of the $N$ bins, $N^2$ in all. For a million samples that is $10^{12}$ products, which a laptop needs hours for. The fast Fourier transform, the FFT, gives the same numbers in about $\frac12 N\log_2 N$ products, $10^7$ for a million samples. This section builds it from one idea.
 
 ## Even and odd samples
 
@@ -42,7 +42,7 @@ func Recursive(x []complex128) ([]complex128, error) {
 
 Count the products. Let $P(N)$ be the number of complex products for $N$ samples. The butterflies cost $N/2$, so $P(N) = 2P(N/2) + N/2$, with $P(1) = 0$. For $N = 2^n$ that gives
 $$ P(N) = \frac{N}{2}\log_2 N , $$ {#eq:fft-cost}
-as you can check by putting it in: $2 \cdot \frac{N}{4}(n - 1) + \frac{N}{2} = \frac{N}{2}n$. Each of the $\log_2 N$ levels of the splitting costs $N/2$ products. For $N = 4096$ that is 24576 products against the $1.7 \times 10^7$ of the direct sum, 683 times fewer.
+as you can check by putting it in: $2 \cdot \frac{N}{4}(n - 1) + \frac{N}{2} = \frac{N}{2}n$. Each of the $\log_2 N$ levels of the splitting costs $N/2$ products. For $N = 4096$ that is 24576 products against the $1.7 \times 10^7$ of the direct sum, 1/683 of them.
 
 ## The butterflies in place
 
@@ -184,7 +184,7 @@ The largest bin is 80.7, and the two fast transforms differ from the direct sum 
 
 ## How fast?
 
-@fig:fft-cost shows the time of one transform on the writer's computer, against $N$. The direct sum follows $N^2$ and the FFT $N\log_2 N$. From 1024 to 2048 samples the time of the direct sum grows 11 times, not 4, probably because its arrays then stop fitting in the fastest memory of the processor. At $N = 4096$ the direct sum takes 0.26 s and the FFT 0.20 ms, 1260 times less. The count @eq:fft-cost promised 683. The direct sum does worse than its count because its factors $W^{jk \bmod N}$ jump about in memory.
+@fig:fft-cost shows the time of one transform on the writer's computer, against $N$. The direct sum follows $N^2$ and the FFT $N\log_2 N$. From 1024 to 2048 samples the time of the direct sum grows 11 times, not 4, probably because its arrays then stop fitting in the fastest memory of the processor. At $N = 4096$ the direct sum takes 0.26 s and the FFT 0.20 ms, so the direct sum takes 1260 times as long. The count @eq:fft-cost promised 683. The direct sum does worse than its count because its factors $W^{jk \bmod N}$ jump about in memory.
 
 To time it on your own computer, run the benchmarks:
 
@@ -192,7 +192,7 @@ To time it on your own computer, run the benchmarks:
 go test -bench . ./F5/fft
 ```
 
-The numbers will differ from those of @fig:fft-cost, but the ratio of the two methods should not differ much. A phone that records 4096 samples, 85 ms of sound, transforms them in a fraction of a millisecond. That is how a tuner app keeps up with the music.
+The numbers will differ from those of @fig:fft-cost, and the jump may come at another $N$, but the FFT should win by a factor of several hundred at $N = 4096$. A phone that records 4096 samples, 85 ms of sound, transforms them in a fraction of a millisecond. That is how a tuner app keeps up with the music.
 
 ::: figure fig:fft-cost {fig=f5-10-cost width=0.8}
 The time of one transform against the number of samples $N$, on one core of the writer's computer, the fastest of many runs: the direct sum `DFT` (black) and the in-place FFT `Transform` (accent). The thin lines are proportional to $N^2$ and to $N\log_2 N$. At $N = 4096$ the direct sum takes 0.26 s and the FFT 0.20 ms.

@@ -59,7 +59,7 @@ def leakage_fig(a, b):
     g.curve(([k * DF for k in KS], [db(PLAIN[k]) for k in KS]), color="ink", width=style.CTRL)
     g.curve(([k * DF for k in KS], [db(HANN[k]) for k in KS]), color="accent", width=style.CTRL)
     a.text(g(1000, -40), "no window", pos="above")
-    a.text(g(1000, -125), "Hann", pos="above", color="accent")
+    a.text(g(1000, -128), "Hann", pos="below", color="accent")
     a.caption = "one tone of 440 Hz"
     h = ph.Frame(b, (398, 492), (0, 0.8), box=(0, 0, 2.3, 1.8))
     h.axes("f", "\\text{amplitude}", "Hz", "", xticks=[400, 420, 440, 460, 480], yticks=[0, 0.25, 0.5, 0.75], grid=False)

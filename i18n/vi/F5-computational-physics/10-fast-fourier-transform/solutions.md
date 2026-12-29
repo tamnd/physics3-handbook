@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/10-fast-fourier-transform/solutions.md
-source_hash: "c8a905d7"
+source_hash: "72643da1"
 translator: agent
 reviewed_by: ""
 ---
@@ -126,21 +126,21 @@ func twoReal(x, y []float64) (X, Y []complex128, err error) {
 :::
 
 ::: solution exr:fft-pad-cost
-(a) $48000^2 = 2{,}30 \times 10^9$. (b) $\frac{65536}{2} \times 16 = 524288$, ít hơn 4400 lần. (c) $T = 0{,}683$ s, nên $\Delta f = 1{,}465$ Hz, và phép biến đổi tốn $16384 \times 15 = 245760$ phép nhân. (d) Nhân 0,26 s của 4096 mẫu với $(48000/4096)^2 = 137$: khoảng 35 s, lâu hơn nếu các mảng không còn nằm vừa trong bộ nhớ nhanh hơn.
+(a) $48000^2 = 2{,}30 \times 10^9$. (b) $\frac{65536}{2} \times 16 = 524288$, tức tổng trực tiếp cần gấp 4400 lần. (c) $T = 0{,}683$ s, nên $\Delta f = 1{,}465$ Hz, và phép biến đổi tốn $16384 \times 15 = 245760$ phép nhân. (d) Nhân 0,26 s của 4096 mẫu với $(48000/4096)^2 = 137$: khoảng 35 s, lâu hơn nếu các mảng không còn nằm vừa trong bộ nhớ nhanh hơn.
 :::
 
 ## Lấy mẫu và cửa sổ
 
 ::: answer exr:fft-leak-formula
-(c) Âm đơn ở $-\kappa$ thêm vào $2{,}57 \times 10^{-3}$ với pha gần như ngược lại, nên còn lại khoảng $4{,}07 \times 10^{-3}$.
+(c) Âm đơn ở $-\kappa$ thêm vào $2{,}57 \times 10^{-3}$ với pha lệch $16{,}8^\circ$ so với pha ngược lại, nên còn lại khoảng $4{,}2 \times 10^{-3}$.
 :::
 
 ::: solution exr:fft-leak-formula
-(a) $X_k = \sum_j q^j$ với $q = e^{2\pi i(\kappa - k)/N}$, nên $X_k = (1 - q^N)/(1 - q)$. Viết $1 - e^{i\phi} = -2i\,e^{i\phi/2}\sin(\phi/2)$ cho tử số và mẫu số: $|X_k| = |\sin\pi(\kappa - k)|/|\sin(\pi(\kappa - k)/N)|$. (b) Với một góc nhỏ $\sin(\pi u/N) \approx \pi u/N$, điều này cho $|X_k|/N \approx |\sin\pi u|/(\pi|u|)$ với $u = k - \kappa$. Một hàm sin thực biên độ 1 là $(e^{i\theta} - e^{-i\theta})/2i$, nên mỗi âm đơn mang một nửa, và biên độ $2|X_k|/N$ của @sec:fft-dft cho @eq:fft-leak. (c) Âm đơn ở $-\kappa$ được nhìn từ ô $k$ ở khoảng cách $k + \kappa = 122{,}5$ ô, và cho $|\sin\pi u|/(\pi u) = 2{,}57 \times 10^{-3}$. Âm đơn ở $+\kappa$ cho $6{,}64 \times 10^{-3}$. Hai tử số là $\sin\pi(k - \kappa)$ và $\sin\pi(k + \kappa)$, ở đây trái dấu nhau, nên hai phần gần như triệt tiêu nhau: $6{,}64 - 2{,}57 = 4{,}07$, gần với 4,2 được in ra. Phần còn lại đến từ các pha, vốn không ngược nhau hoàn toàn.
+(a) $X_k = \sum_j q^j$ với $q = e^{2\pi i(\kappa - k)/N}$, nên $X_k = (1 - q^N)/(1 - q)$. Viết $1 - e^{i\phi} = -2i\,e^{i\phi/2}\sin(\phi/2)$ cho tử số và mẫu số: $|X_k| = |\sin\pi(\kappa - k)|/|\sin(\pi(\kappa - k)/N)|$. (b) Với một góc nhỏ $\sin(\pi u/N) \approx \pi u/N$, điều này cho $|X_k|/N \approx |\sin\pi u|/(\pi|u|)$ với $u = k - \kappa$. Một hàm sin thực biên độ 1 là $(e^{i\theta} - e^{-i\theta})/2i$, nên mỗi âm đơn mang một nửa, và biên độ $2|X_k|/N$ của @sec:fft-dft cho @eq:fft-leak. (c) Âm đơn ở $-\kappa$ được nhìn từ ô $k$ ở khoảng cách $k + \kappa = 122{,}5$ ô, và cho $|\sin\pi u|/(\pi u) = 2{,}57 \times 10^{-3}$. Âm đơn ở $+\kappa$ cho $6{,}64 \times 10^{-3}$. Để cộng chúng, phải giữ các pha. Hàm sin thực cho $X_k = (S_+ - S_-)/(2i)$, với $S_\pm = (1 - e^{\pm 2\pi i\kappa})/(1 - q_\pm)$ và $q_\pm = e^{2\pi i(\pm\kappa - k)/N}$. Cả hai mẫu số đều gần $2\pi i(k \mp \kappa)/N$, cùng dấu. Tử số của $S_-$ bằng $-e^{-2\pi i\kappa}$ nhân với tử số của $S_+$, nên phần thứ hai là phần thứ nhất được quay đi một góc $e^{-2\pi i\kappa}$ và thu nhỏ lại. Ở đây $\kappa = 37{,}547$, và góc quay là 0,547 vòng, tức $196{,}8^\circ$, lệch $16{,}8^\circ$ so với ngược nhau. Hai phần gần như triệt tiêu nhau: $\sqrt{6{,}64^2 + 2{,}57^2 - 2 \times 6{,}64 \times 2{,}57\cos 16{,}8^\circ} = 4{,}24$, theo đơn vị $10^{-3}$. Các mẫu số cũng mang những pha nhỏ, $-2{,}1^\circ$ và $-5{,}4^\circ$. Chúng đưa hai phần lại gần ngược nhau thêm $3{,}3^\circ$ và cho giá trị chính xác $4{,}18 \times 10^{-3}$, tức 4,2 được in ra.
 :::
 
 ::: hint exr:fft-leak-formula
-Tổng $\sum_{j=0}^{N-1} q^j$ bằng $(1 - q^N)/(1 - q)$, và $q^N = e^{2\pi i(\kappa - k)}$. Ở câu (c), viết hàm sin thực thành $(e^{i\theta} - e^{-i\theta})/(2i)$ và để ý dấu của $\sin\pi(k \mp \kappa)$.
+Tổng $\sum_{j=0}^{N-1} q^j$ bằng $(1 - q^N)/(1 - q)$, và $q^N = e^{2\pi i(\kappa - k)}$. Ở câu (c), viết hàm sin thực thành $(e^{i\theta} - e^{-i\theta})/(2i)$ và để ý thừa số pha mà $q^N$ cho mỗi phần, chứ không chỉ dấu của nó.
 :::
 
 ::: answer exr:fft-alias-bat

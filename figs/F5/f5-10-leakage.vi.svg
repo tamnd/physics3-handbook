@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.24pt" height="141.07pt" viewBox="0 0 378.24 141.07">
 <!-- figure f5-10-leakage from figs/F5/f5-10-leakage.py, function leakage_fig; fig:fft-leakage -->
-<metadata id="m3-figure">{"name": "f5-10-leakage", "source": "figs/F5/f5-10-leakage.py", "function": "leakage_fig", "labels": ["fig:fft-leakage"], "sha256": "d0df9652b507a8b729e986e0042790cc6e155ca752b6e13d83d09231d36d98bb", "sidecar": "debdfb94cfa751a07588e92527db4bc6889ac6d3c1ba74d8d2322e672c902fe0", "alt": "Two plots side by side. Left, the amplitude in decibels, from -150 to 0, against the frequency from 0 to 1400 Hz. Both curves peak near 440 Hz at about 0 dB. The black curve, without a window, falls slowly on both sides and is still near -50 dB at 1000 Hz. The accent curve, with the Hann window, falls much faster, below -100 dB from about 900 Hz on. Right, the amplitude from 0 to 0.75 against the frequency from 400 to 490 Hz. A few black dots and a smooth black curve through them make a single broad hump with its top near 443 Hz. An accent curve shows two narrow peaks, near 440 and 446 Hz."}</metadata>
+<metadata id="m3-figure">{"name": "f5-10-leakage", "source": "figs/F5/f5-10-leakage.py", "function": "leakage_fig", "labels": ["fig:fft-leakage"], "sha256": "7cf4e6e86c6ce226372175954880e1203cf6af3db895952ff0fe5caaf44e639c", "sidecar": "debdfb94cfa751a07588e92527db4bc6889ac6d3c1ba74d8d2322e672c902fe0", "alt": "Two plots side by side. Left, the amplitude in decibels, from -150 to 0, against the frequency from 0 to 1400 Hz. Both curves peak near 440 Hz at about 0 dB. The black curve, without a window, falls slowly on both sides and is still near -50 dB at 1000 Hz. The accent curve, with the Hann window, falls much faster, below -100 dB from about 900 Hz on. Right, the amplitude from 0 to 0.75 against the frequency from 400 to 490 Hz. A few black dots and a smooth black curve through them make a single broad hump with its top near 443 Hz. An accent curve shows two narrow peaks, near 440 and 446 Hz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -242,10 +242,10 @@
 <use xlink:href="#glyph-2-19" x="125.916" y="39.211"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="90.949" y="86.413"/>
-<use xlink:href="#glyph-2-17" x="97.451" y="86.413"/>
-<use xlink:href="#glyph-2-5" x="101.522" y="86.413"/>
-<use xlink:href="#glyph-2-5" x="106.35" y="86.413"/>
+<use xlink:href="#glyph-2-0" x="90.949" y="101.572"/>
+<use xlink:href="#glyph-2-17" x="97.451" y="101.572"/>
+<use xlink:href="#glyph-2-5" x="101.522" y="101.572"/>
+<use xlink:href="#glyph-2-5" x="106.35" y="101.572"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-20" x="48.45" y="133.017"/>

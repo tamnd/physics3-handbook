@@ -15,7 +15,7 @@ inputs:
   - key: fs
     label:
       en: "Sampling rate (Hz)"
-      vi: "Tốc độ lấy mẫu (Hz)"
+      vi: "Tần số lấy mẫu (Hz)"
     min: 2
     max: 20
     step: 0.5

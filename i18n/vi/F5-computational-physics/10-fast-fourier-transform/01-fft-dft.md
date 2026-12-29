@@ -1,7 +1,7 @@
 ---
 title: Biến đổi Fourier rời rạc
 source: content/F5-computational-physics/10-fast-fourier-transform/01-fft-dft.md
-source_hash: "0c6b1eed"
+source_hash: "f20865e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ func direct(x []complex128, sign float64) []complex128 {
 }
 ```
 
-Việc lấy mod $N$ không chỉ để tiết kiệm. Nếu không có nó, góc $2\pi jk/N$ sẽ tăng tới gần $2\pi N$. Một số thực dấu phẩy động cỡ đó mang sai số tuyệt đối lớn hơn khoảng $N$ lần so với một số dưới $2\pi$, như @sec:flt-floats đã chỉ ra, và hàm sin sẽ thừa hưởng sai số ấy.
+Việc lấy mod $N$ không chỉ để tiết kiệm. Nếu không có nó, góc $2\pi jk/N$ sẽ tăng tới gần $2\pi N$. Một số thực dấu phẩy động cỡ đó mang sai số tuyệt đối gấp khoảng $N$ lần sai số của một số dưới $2\pi$, như @sec:flt-floats đã chỉ ra, và hàm sin sẽ thừa hưởng sai số ấy.
 
 ## Các tần số
 
@@ -106,7 +106,7 @@ $$ 3,\; 2 + \sqrt2,\; 1,\; -\sqrt2,\; -1,\; 2 - \sqrt2,\; 1,\; \sqrt2 . $$
 Hình (a) của @fig:fft-sines vẽ chúng trên đường cong.
 
 $X_0$ chỉ là tổng, bằng 8. Với $X_2$, các thừa số là $e^{-2\pi i\,2j/8} = (-i)^j$, lần lượt là $1, -i, -1, i$ rồi lặp lại:
-$$ X_2 = 3 - (2 + \sqrt2)\,i - 1 - \sqrt2\,i + 1 - (2 - \sqrt2)\,i - 1 + \sqrt2\,i = -4i . $$
+$$ X_2 = 3 - (2 + \sqrt2)\,i - 1 - \sqrt2\,i - 1 - (2 - \sqrt2)\,i - 1 + \sqrt2\,i = -4i . $$
 Làm như thế cho các ô khác thì dài, và các hàm côsin của từng phần làm nhanh hơn. Hằng số 1 cho $N = 8$ tại $k = 0$. Hàm côsin 1 Hz cho $2 \times 8/2 = 8$ tại $k = 1$ và tại $k = 7$. Hàm sin 2 Hz bằng $(\omega^{2j} - \omega^{-2j})/2i$, nên nó cho $8/2i = -4i$ tại $k = 2$ và $+4i$ tại $k = 6$. Mọi ô khác bằng 0. `Example_eight` tính tổng:
 
 ```go file=examples/F5/fft/dft_test.go region=eight

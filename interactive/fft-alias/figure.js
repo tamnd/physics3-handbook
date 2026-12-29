@@ -5,7 +5,7 @@
    |f - m fs| (eq:fft-alias), against f from 0 to 20 Hz, with the present f as a dot and the Nyquist frequency fs/2
    dashed. */
 phbFigure("fft-alias", (function () {
-  var W = 400, H = 300, X0 = 34, X1 = 386, YT = 72, AT = 34, YB = 258, SB = 9.5;
+  var W = 400, H = 300, X0 = 34, X1 = 386, YT = 72, AT = 34, YB = 258, SB = 8.5;
   function f(x) { return Number(x).toFixed(2); }
   function tx(c, x, y, s, anchor) {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
@@ -56,7 +56,7 @@ phbFigure("fft-alias", (function () {
         t.num(m.fs, 1) + " Hz,   " + (vi ? "hiện ra: " : "shown: ") + t.num(m.alias, 2) + " Hz", "start"));
       // the frequency shown against f
       out.push(ln("axis", X0, YB, X1 + 6, YB));
-      out.push(ln("axis", X0, YB, X0, pfy(10.6)));
+      out.push(ln("axis", X0, YB, X0, pfy(12.6)));
       for (k = 0; k <= 20; k += 4) {
         out.push(ln("tick", pfx(k), YB - 3, pfx(k), YB + 3));
         out.push(tx("num", pfx(k), YB + 14, t.num(k, 0)));
@@ -66,7 +66,7 @@ phbFigure("fft-alias", (function () {
         out.push(tx("num", X0 - 6, pfy(k) + 3, t.num(k, 0), "end"));
       }
       out.push(tx("lab", X1 + 8, YB + 4, it("f") + " (Hz)", "start"));
-      out.push(tx("lab", X0 + 8, pfy(10.6) + 4, (vi ? "tần số hiện ra (Hz)" : "frequency shown (Hz)"), "start"));
+      out.push(tx("lab", X0 + 8, pfy(12.6) + 4, (vi ? "tần số hiện ra (Hz)" : "frequency shown (Hz)"), "start"));
       out.push(ln("ref", X0, pfy(m.nyquist), X1, pfy(m.nyquist)));
       out.push(tx("num", X1, pfy(m.nyquist) - 4, it("f") + sub("s") + "/2", "end"));
       for (k = 0; k * m.fs / 2 <= 20; k++) {

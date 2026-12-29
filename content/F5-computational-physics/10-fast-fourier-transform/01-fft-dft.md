@@ -102,7 +102,7 @@ $$ 3,\; 2 + \sqrt2,\; 1,\; -\sqrt2,\; -1,\; 2 - \sqrt2,\; 1,\; \sqrt2 . $$
 Panel (a) of @fig:fft-sines shows them on the curve.
 
 $X_0$ is the plain sum, 8. For $X_2$ the factors are $e^{-2\pi i\,2j/8} = (-i)^j$, which run through $1, -i, -1, i$ and repeat:
-$$ X_2 = 3 - (2 + \sqrt2)\,i - 1 - \sqrt2\,i + 1 - (2 - \sqrt2)\,i - 1 + \sqrt2\,i = -4i . $$
+$$ X_2 = 3 - (2 + \sqrt2)\,i - 1 - \sqrt2\,i - 1 - (2 - \sqrt2)\,i - 1 + \sqrt2\,i = -4i . $$
 The same work for the other bins is long, and the cosines of the parts do it faster. The constant 1 gives $N = 8$ at $k = 0$. The cosine of 1 Hz gives $2 \times 8/2 = 8$ at $k = 1$ and at $k = 7$. The sine of 2 Hz is $(\omega^{2j} - \omega^{-2j})/2i$, so it gives $8/2i = -4i$ at $k = 2$ and $+4i$ at $k = 6$. Every other bin is 0. `Example_eight` computes the sum:
 
 ```go file=examples/F5/fft/dft_test.go region=eight

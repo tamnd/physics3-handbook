@@ -1,12 +1,12 @@
 ---
 title: Thuật toán nhanh
 source: content/F5-computational-physics/10-fast-fourier-transform/02-fft-fast.md
-source_hash: "d1e9ef72"
+source_hash: "5c9970b0"
 translator: agent
 reviewed_by: ""
 ---
 
-Tổng trực tiếp @eq:fft-dft tốn $N$ phép nhân phức cho mỗi ô trong $N$ ô, tổng cộng $N^2$. Với một triệu mẫu, đó là $10^{12}$ phép nhân, mà một máy tính xách tay cần nhiều phút. Biến đổi Fourier nhanh, FFT, cho cùng các con số ấy trong khoảng $\frac12 N\log_2 N$ phép nhân, $10^7$ với một triệu mẫu. Mục này dựng nó từ một ý tưởng duy nhất.
+Tổng trực tiếp @eq:fft-dft tốn $N$ phép nhân phức cho mỗi ô trong $N$ ô, tổng cộng $N^2$. Với một triệu mẫu, đó là $10^{12}$ phép nhân, mà một máy tính xách tay cần nhiều giờ. Biến đổi Fourier nhanh, FFT, cho cùng các con số ấy trong khoảng $\frac12 N\log_2 N$ phép nhân, $10^7$ với một triệu mẫu. Mục này dựng nó từ một ý tưởng duy nhất.
 
 ## Mẫu chẵn và mẫu lẻ
 
@@ -46,7 +46,7 @@ func Recursive(x []complex128) ([]complex128, error) {
 
 Hãy đếm các phép nhân. Gọi $P(N)$ là số phép nhân phức cho $N$ mẫu. Các phép bướm tốn $N/2$, nên $P(N) = 2P(N/2) + N/2$, với $P(1) = 0$. Với $N = 2^n$, điều đó cho
 $$ P(N) = \frac{N}{2}\log_2 N , $$ {#eq:fft-cost}
-như bạn có thể kiểm tra bằng cách thay vào: $2 \cdot \frac{N}{4}(n - 1) + \frac{N}{2} = \frac{N}{2}n$. Mỗi tầng trong $\log_2 N$ tầng của việc tách tốn $N/2$ phép nhân. Với $N = 4096$, đó là 24576 phép nhân so với $1{,}7 \times 10^7$ của tổng trực tiếp, ít hơn 683 lần.
+như bạn có thể kiểm tra bằng cách thay vào: $2 \cdot \frac{N}{4}(n - 1) + \frac{N}{2} = \frac{N}{2}n$. Mỗi tầng trong $\log_2 N$ tầng của việc tách tốn $N/2$ phép nhân. Với $N = 4096$, đó là 24576 phép nhân so với $1{,}7 \times 10^7$ của tổng trực tiếp; tổng trực tiếp cần gấp 683 lần.
 
 ## Các phép bướm tại chỗ
 
@@ -188,7 +188,7 @@ func maxAbs(a, b []complex128) float64 {
 
 ## Nhanh đến đâu?
 
-@fig:fft-cost cho thấy thời gian của một phép biến đổi trên máy tính của người viết, theo $N$. Tổng trực tiếp đi theo $N^2$ và FFT theo $N\log_2 N$. Từ 1024 đến 2048 mẫu, thời gian của tổng trực tiếp tăng 11 lần, không phải 4, có lẽ vì khi đó các mảng của nó không còn vừa trong bộ nhớ nhanh nhất của bộ xử lí. Với $N = 4096$, tổng trực tiếp mất 0,26 s và FFT mất 0,20 ms, ít hơn 1260 lần. Phép đếm @eq:fft-cost hứa hẹn 683. Tổng trực tiếp làm kém hơn phép đếm của nó vì các thừa số $W^{jk \bmod N}$ của nó nhảy lung tung trong bộ nhớ.
+@fig:fft-cost cho thấy thời gian của một phép biến đổi trên máy tính của người viết, theo $N$. Tổng trực tiếp đi theo $N^2$ và FFT theo $N\log_2 N$. Từ 1024 đến 2048 mẫu, thời gian của tổng trực tiếp tăng 11 lần, không phải 4, có lẽ vì khi đó các mảng của nó không còn vừa trong bộ nhớ nhanh nhất của bộ xử lí. Với $N = 4096$, tổng trực tiếp mất 0,26 s và FFT mất 0,20 ms, tức tổng trực tiếp mất gấp 1260 lần. Phép đếm @eq:fft-cost hứa hẹn 683. Tổng trực tiếp làm kém hơn phép đếm của nó vì các thừa số $W^{jk \bmod N}$ của nó nhảy lung tung trong bộ nhớ.
 
 Để đo thời gian trên máy tính của bạn, hãy chạy các phép đo hiệu năng:
 
@@ -196,7 +196,7 @@ func maxAbs(a, b []complex128) float64 {
 go test -bench . ./F5/fft
 ```
 
-Các con số sẽ khác những con số của @fig:fft-cost, nhưng tỉ số giữa hai phương pháp hẳn không khác nhiều. Một chiếc điện thoại ghi 4096 mẫu, tức 85 ms âm thanh, biến đổi chúng trong một phần nhỏ của một phần nghìn giây. Đó là cách một ứng dụng lên dây đàn theo kịp tiếng nhạc.
+Các con số sẽ khác những con số của @fig:fft-cost, và bước nhảy có thể đến ở một $N$ khác, nhưng FFT hẳn vẫn nhanh hơn vài trăm lần ở $N = 4096$. Một chiếc điện thoại ghi 4096 mẫu, tức 85 ms âm thanh, biến đổi chúng trong một phần nhỏ của một phần nghìn giây. Đó là cách một ứng dụng lên dây đàn theo kịp tiếng nhạc.
 
 ::: figure fig:fft-cost {fig=f5-10-cost width=0.8}
 Thời gian của một phép biến đổi theo số mẫu $N$, trên một lõi của máy tính của người viết, lấy lần chạy nhanh nhất trong nhiều lần: tổng trực tiếp `DFT` (màu đen) và FFT tại chỗ `Transform` (màu nhấn). Các đường mảnh tỉ lệ với $N^2$ và với $N\log_2 N$. Với $N = 4096$, tổng trực tiếp mất 0,26 s và FFT mất 0,20 ms.

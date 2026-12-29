@@ -1,7 +1,7 @@
 ---
 title: Lấy mẫu và cửa sổ
 source: content/F5-computational-physics/10-fast-fourier-transform/03-fft-sampling.md
-source_hash: "5d6e32fc"
+source_hash: "97fff7a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,8 +58,8 @@ func peak(a []float64, lo, hi int) int {
 ```
 
 Âm đơn 30 kHz hiện ra ở 18 kHz, với đủ biên độ của nó. Nói chung, một hàm sin tần số $f$ cho cùng các mẫu như một hàm sin tần số $f - m f_\mathrm{s}$, với mọi số nguyên $m$, vì hiệu giữa chúng thêm một số nguyên vòng ở mỗi mẫu. Trong tất cả các tần số đó, phép biến đổi cho thấy tần số nằm giữa $-f_\mathrm{s}/2$ và $f_\mathrm{s}/2$. Vậy một hàm sin thực hiện ra ở
-$$ f_\mathrm{alias} = |f - m f_\mathrm{s}| , \qquad m \text{ là số nguyên gần } f/f_\mathrm{s} \text{ nhất} . $$ {#eq:fft-alias}
-Với $f = 30$ kHz và $f_\mathrm{s} = 48$ kHz, $m = 1$ và $f_\mathrm{alias} = 18$ kHz. Khi $f$ tăng từ 0, tần số hiện ra tăng theo tới $f_\mathrm{s}/2$, rồi giảm về 0 tại $f_\mathrm{s}$, lại tăng, và cứ thế. Hình (b) của @fig:fft-alias vẽ đường gấp khúc này.
+$$ f_\mathrm{alias} = |f - m f_\mathrm{s}| , $$ {#eq:fft-alias}
+trong đó $m$ là số nguyên gần $f/f_\mathrm{s}$ nhất. Với $f = 30$ kHz và $f_\mathrm{s} = 48$ kHz, $m = 1$ và $f_\mathrm{alias} = 18$ kHz. Khi $f$ tăng từ 0, tần số hiện ra tăng theo tới $f_\mathrm{s}/2$, rồi giảm về 0 tại $f_\mathrm{s}$, lại tăng, và cứ thế. Hình (b) của @fig:fft-alias vẽ đường gấp khúc này.
 
 Vậy các mẫu chỉ phân biệt được các tần số dưới một nửa tần số lấy mẫu, $f_\mathrm{s}/2$, gọi là tần số Nyquist. Một âm thanh không có tần số nào trên $f_\mathrm{max}$ cần nhiều hơn $2f_\mathrm{max}$ mẫu mỗi giây; $2f_\mathrm{max}$ là tốc độ Nyquist. Năm 1949, Claude Shannon chứng minh rằng khi đó âm thanh ấy được xác định hoàn toàn bởi các mẫu của nó [@shannon1949]: các mẫu không làm mất phần âm thanh nằm giữa chúng, nếu trong âm thanh không có gì nhanh hơn $f_\mathrm{s}/2$. Tai người nghe tới khoảng 20 kHz, và đó là lí do âm thanh được lấy mẫu ở 44,1 hay 48 kHz. Quy tắc này còn nửa thứ hai. Bất kì âm thanh nào trên $f_\mathrm{s}/2$ đến được bộ chuyển đổi đều gập xuống vùng nghe được, và không chương trình nào gỡ được nó về sau. Vì vậy một máy ghi âm đặt một bộ lọc thông thấp trước bộ chuyển đổi, để bỏ đi phần nằm trên $f_\mathrm{s}/2$ trước khi lấy mẫu.
 
@@ -110,7 +110,7 @@ như @exr:fft-leak-formula đề nghị bạn suy ra từ cấp số nhân. Khi 
 
 ## Cửa sổ Hann
 
-Cách chữa là bỏ bước nhảy đi. Nhân các mẫu với một *cửa sổ*, một trọng số bằng 1 ở giữa và giảm êm về 0 ở cả hai đầu của chu kỳ, tại $j = 0$ và tại $j = N$, mẫu đầu tiên của lần lặp sau. Khi đó âm thanh lặp lại không có bước nhảy, thậm chí không có cả chỗ gãy. Cửa sổ Hann, mang tên nhà khí tượng học người Áo Julius von Hann, là
+Cách chữa là bỏ bước nhảy đi. Nhân các mẫu với một *cửa sổ*, một trọng số bằng 1 ở giữa và giảm êm về 0 ở cả hai đầu của chu kì, tại $j = 0$ và tại $j = N$, mẫu đầu tiên của lần lặp sau. Khi đó âm thanh lặp lại không có bước nhảy, thậm chí không có cả chỗ gãy. Cửa sổ Hann, mang tên nhà khí tượng học người Áo Julius von Hann, là
 $$ w_j = \sin^2\frac{\pi j}{N} = \frac{1}{2}\left(1 - \cos\frac{2\pi j}{N}\right) . $$ {#eq:fft-hann}
 Trong mã, nó chỉ là một dòng:
 
@@ -126,7 +126,7 @@ func Hann(n int) []float64 {
 }
 ```
 
-Cửa sổ có giá trị trung bình $1/2$, nên nó làm mọi biên độ giảm một nửa, và `Example_leakage` nhân với 2 để bù lại. Bây giờ hãy nhìn cột "Hann". Phần rò rỉ ở ô 85 giảm từ $4{,}2 \times 10^{-3}$ xuống $2{,}8 \times 10^{-6}$, và ở ô 170 xuống $10^{-7}$. Với cửa sổ, nó giảm như $1/|k - \kappa|^3$. Ô đỉnh chỉ 0,87 thay vì 0,69. Bù lại, đỉnh rộng hơn: với cửa sổ, một âm đơn chiếm bốn ô thay vì hai, nên hai âm đơn cần cách nhau xa hơn mới được thấy là hai. @fig:fft-leakage cho thấy cả hai phổ. Năm 1978, Fredric Harris đã so sánh hàng chục cửa sổ [@harris1978], và cửa sổ Hann vẫn là lựa chọn thông dụng cho cái nhìn đầu tiên vào một phổ. @fig:fft-opening đã dùng nó.
+Cửa sổ có giá trị trung bình $1/2$, nên nó làm mọi biên độ giảm một nửa, và `Example_leakage` nhân với 2 để bù lại. Bây giờ hãy nhìn cột "Hann". Phần rò rỉ ở ô 85 giảm từ $4{,}2 \times 10^{-3}$ xuống $2{,}8 \times 10^{-6}$, và ở ô 170 xuống $10^{-7}$. Với cửa sổ, nó giảm như $1/|k - \kappa|^3$. Ô đỉnh cho 0,87 thay vì 0,69. Bù lại, đỉnh rộng hơn: với cửa sổ, một âm đơn chiếm bốn ô thay vì hai, nên hai âm đơn cần cách nhau xa hơn mới được thấy là hai. @fig:fft-leakage cho thấy cả hai phổ. Năm 1978, Fredric Harris đã so sánh hàng chục cửa sổ [@harris1978], và cửa sổ Hann vẫn là lựa chọn thông dụng cho cái nhìn đầu tiên vào một phổ. @fig:fft-opening đã dùng nó.
 
 ::: figure fig:fft-leakage {fig=f5-10-leakage width=1}
 Rò rỉ phổ. (a) Phổ của một âm đơn 440 Hz biên độ 1, 4096 mẫu ở 48 kHz, theo đêxiben, không có cửa sổ (màu đen) và với cửa sổ Hann (màu nhấn). Âm đơn nằm giữa ô 37 và ô 38. Không có cửa sổ, phần rò rỉ giảm như $1/|k - \kappa|$; có cửa sổ, như $1/|k - \kappa|^3$. (b) Hai âm đơn 440 và 446 Hz với cửa sổ Hann: 4096 mẫu (các chấm đen), cùng các mẫu đó được thêm số 0 tới 65536 (đường đen, nhân với 65536/4096 để nó đi qua các chấm), và 32768 mẫu (màu nhấn). Chỉ bản ghi dài hơn cho thấy hai đỉnh.
@@ -177,7 +177,7 @@ func Example_padding() {
 
 Với 4096 mẫu, tức 0,085 s, các ô cách nhau 11,7 Hz và chỉ có một đỉnh. Thêm số 0 tới 65536 làm các ô cách nhau 0,73 Hz, nhưng vẫn chỉ có một đỉnh, ở 443,1 Hz, chính giữa hai âm đơn. Chỉ bản ghi dài hơn, 0,68 s, tách được chúng, ở 439,5 và 445,3 Hz, cách các tần số thật chưa tới một ô.
 
-Việc thêm số 0 không thêm thông tin nào: các số 0 không nói gì về âm thanh. Phép biến đổi của danh sách đã thêm số 0 vẫn là đường cong trơn như trước, chỉ được lấy mẫu ở nhiều điểm hơn. Nó vẽ hình dạng của một đỉnh trơn hơn, và nó có thể định vị một đỉnh đơn lẻ chính xác hơn giữa các ô. Nhưng độ rộng của mỗi đỉnh vẫn vào khoảng $1/T$, với $T$ là độ dài của chính bản ghi, và gấp đôi như thế với cửa sổ Hann. Để phân biệt hai âm đơn cách nhau $\delta f$, hãy ghi lâu hơn khoảng $2/\delta f$. Với 6 Hz, đó là 0,33 s, lâu hơn 0,085 s của 4096 mẫu. Đó là câu trả lời cho câu hỏi (3) ở đầu chương. Một máy lên dây chỉ đọc các ô sẽ cần một phần ba giây để phân biệt những nốt thấp nhất của đàn guitar với các nốt bên cạnh, dù bản thân phép biến đổi chỉ mất một phần nhỏ của một phần nghìn giây.
+Việc thêm số 0 không thêm thông tin nào: các số 0 không nói gì về âm thanh. Phép biến đổi của danh sách đã thêm số 0 vẫn là đường cong trơn như trước, chỉ được lấy mẫu ở nhiều điểm hơn. Nó vẽ hình dạng của một đỉnh trơn hơn, và nó có thể định vị một đỉnh đơn lẻ chính xác hơn giữa các ô. Nhưng độ rộng của mỗi đỉnh vẫn vào khoảng $1/T$, với $T$ là độ dài của chính bản ghi, và gấp đôi như thế với cửa sổ Hann. Để phân biệt hai âm đơn cách nhau $\delta f$, hãy ghi lâu hơn khoảng $2/\delta f$. Với 6 Hz, đó là 0,33 s, lâu hơn 0,085 s của 4096 mẫu. Đó là câu trả lời cho câu hỏi (3) ở đầu chương. Một máy lên dây chỉ đọc các ô sẽ cần khoảng 0,4 s để phân biệt những nốt thấp nhất của đàn guitar với các nốt bên cạnh, dù bản thân phép biến đổi chỉ mất một phần nhỏ của một phần nghìn giây.
 
 ::: check chk:fft-sampling
 1. Một bánh xe quay 23 vòng mỗi giây và được quay phim ở 24 khung hình mỗi giây. Nó có vẻ quay nhanh đến đâu, và theo chiều nào?

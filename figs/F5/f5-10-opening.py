@@ -38,8 +38,8 @@ KS = range(int(1250 / DF) + 1)
 SPEC = [max(-100.0, db(A[k], REF)) for k in KS]
 
 ALT = ("Two plots side by side. Left, the sound pressure in arbitrary units, from about -1.5 to 1.5, against the time "
-       "from 0 to 40 ms. The wave repeats about every 9 ms, with a tall sharp peak and smaller wiggles in each "
-       "period, and slowly grows smaller. Right, the level in decibels, from -100 to 0, against the frequency from 0 "
+       "from 0 to 40 ms. The wave repeats about every 9 ms, rising fast and falling slowly in each period, "
+       "and slowly grows smaller. Right, the level in decibels, from -100 to 0, against the frequency from 0 "
        "to 1250 Hz. Narrow peaks rise at 110, 220, 330 and 440 Hz, each lower than the one before, from 0 to about "
        "-30 dB. There is no peak at 550 Hz, marked n = 5. Peaks follow at 660, 770, 880 and 990 Hz, near -40 to -55 "
        "dB, and there is none at 1100 Hz, marked n = 10.")
@@ -55,6 +55,6 @@ def opening_fig(a, b):
     h.axes("f", "\\text{level}", "Hz", "dB", xticks=[0, 250, 500, 750, 1000, 1250],
            xticklabels=["0", "", "500", "", "1000", ""], yticks=[-100, -80, -60, -40, -20, 0], grid=False)
     h.curve(([k * DF for k in KS], SPEC), color="accent", width=style.CTRL)
-    b.label(h(550, -96), "n = 5", pos="above")
-    b.label(h(1100, -96), "n = 10", pos="above")
+    b.label(h(550, -28), "n = 5", pos="above")
+    b.label(h(1100, -48), "n = 10", pos="above")
     b.caption = "its spectrum, with the Hann window"

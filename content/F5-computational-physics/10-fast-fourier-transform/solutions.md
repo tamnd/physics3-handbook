@@ -122,21 +122,21 @@ Apply @eq:fft-real to $X$ and to $Y$: $X_{N-k}^* = X_k$ and $Y_{N-k}^* = Y_k$. T
 :::
 
 ::: solution exr:fft-pad-cost
-(a) $48000^2 = 2.30 \times 10^9$. (b) $\frac{65536}{2} \times 16 = 524288$, 4400 times fewer. (c) $T = 0.683$ s, so $\Delta f = 1.465$ Hz, and the transform costs $16384 \times 15 = 245760$ products. (d) Scale the 0.26 s of 4096 samples by $(48000/4096)^2 = 137$: about 35 s, more if the arrays leave the faster memory.
+(a) $48000^2 = 2.30 \times 10^9$. (b) $\frac{65536}{2} \times 16 = 524288$, so the direct sum needs 4400 times as many. (c) $T = 0.683$ s, so $\Delta f = 1.465$ Hz, and the transform costs $16384 \times 15 = 245760$ products. (d) Scale the 0.26 s of 4096 samples by $(48000/4096)^2 = 137$: about 35 s, more if the arrays leave the faster memory.
 :::
 
 ## Sampling and windows
 
 ::: answer exr:fft-leak-formula
-(c) The tone at $-\kappa$ adds $2.57 \times 10^{-3}$ with nearly the opposite phase, which leaves about $4.07 \times 10^{-3}$.
+(c) The tone at $-\kappa$ adds $2.57 \times 10^{-3}$ at a phase $16.8^\circ$ away from the opposite one, which leaves about $4.2 \times 10^{-3}$.
 :::
 
 ::: solution exr:fft-leak-formula
-(a) $X_k = \sum_j q^j$ with $q = e^{2\pi i(\kappa - k)/N}$, so $X_k = (1 - q^N)/(1 - q)$. Write $1 - e^{i\phi} = -2i\,e^{i\phi/2}\sin(\phi/2)$ for the top and the bottom: $|X_k| = |\sin\pi(\kappa - k)|/|\sin(\pi(\kappa - k)/N)|$. (b) For a small angle $\sin(\pi u/N) \approx \pi u/N$, which gives $|X_k|/N \approx |\sin\pi u|/(\pi|u|)$ with $u = k - \kappa$. A real sine of amplitude 1 is $(e^{i\theta} - e^{-i\theta})/2i$, so each tone carries half, and the amplitude $2|X_k|/N$ of @sec:fft-dft gives @eq:fft-leak. (c) The tone at $-\kappa$ is seen from bin $k$ at the distance $k + \kappa = 122.5$ bins, and gives $|\sin\pi u|/(\pi u) = 2.57 \times 10^{-3}$. The tone at $+\kappa$ gives $6.64 \times 10^{-3}$. The two numerators are $\sin\pi(k - \kappa)$ and $\sin\pi(k + \kappa)$, which have opposite signs here, so the two parts nearly cancel: $6.64 - 2.57 = 4.07$, close to the 4.2 printed. The rest comes from the phases, which are not exactly opposite.
+(a) $X_k = \sum_j q^j$ with $q = e^{2\pi i(\kappa - k)/N}$, so $X_k = (1 - q^N)/(1 - q)$. Write $1 - e^{i\phi} = -2i\,e^{i\phi/2}\sin(\phi/2)$ for the top and the bottom: $|X_k| = |\sin\pi(\kappa - k)|/|\sin(\pi(\kappa - k)/N)|$. (b) For a small angle $\sin(\pi u/N) \approx \pi u/N$, which gives $|X_k|/N \approx |\sin\pi u|/(\pi|u|)$ with $u = k - \kappa$. A real sine of amplitude 1 is $(e^{i\theta} - e^{-i\theta})/2i$, so each tone carries half, and the amplitude $2|X_k|/N$ of @sec:fft-dft gives @eq:fft-leak. (c) The tone at $-\kappa$ is seen from bin $k$ at the distance $k + \kappa = 122.5$ bins, and gives $|\sin\pi u|/(\pi u) = 2.57 \times 10^{-3}$. The tone at $+\kappa$ gives $6.64 \times 10^{-3}$. To add them, keep the phases. The real sine gives $X_k = (S_+ - S_-)/(2i)$, with $S_\pm = (1 - e^{\pm 2\pi i\kappa})/(1 - q_\pm)$ and $q_\pm = e^{2\pi i(\pm\kappa - k)/N}$. Both bottoms are close to $2\pi i(k \mp \kappa)/N$, with the same sign. The top of $S_-$ is $-e^{-2\pi i\kappa}$ times the top of $S_+$, so the second part is the first turned by $e^{-2\pi i\kappa}$ and scaled down. Here $\kappa = 37.547$, and the turn is 0.547 of a circle, $196.8^\circ$, which is $16.8^\circ$ away from opposite. The two parts nearly cancel: $\sqrt{6.64^2 + 2.57^2 - 2 \times 6.64 \times 2.57\cos 16.8^\circ} = 4.24$, in units of $10^{-3}$. The bottoms carry small phases too, $-2.1^\circ$ and $-5.4^\circ$. They bring the two parts $3.3^\circ$ closer to opposite and give the exact $4.18 \times 10^{-3}$, the 4.2 printed.
 :::
 
 ::: hint exr:fft-leak-formula
-The sum $\sum_{j=0}^{N-1} q^j$ is $(1 - q^N)/(1 - q)$, and $q^N = e^{2\pi i(\kappa - k)}$. For (c), write the real sine as $(e^{i\theta} - e^{-i\theta})/(2i)$ and keep track of the sign of $\sin\pi(k \mp \kappa)$.
+The sum $\sum_{j=0}^{N-1} q^j$ is $(1 - q^N)/(1 - q)$, and $q^N = e^{2\pi i(\kappa - k)}$. For (c), write the real sine as $(e^{i\theta} - e^{-i\theta})/(2i)$ and keep track of the phase factor that $q^N$ gives each part, not only its sign.
 :::
 
 ::: answer exr:fft-alias-bat
