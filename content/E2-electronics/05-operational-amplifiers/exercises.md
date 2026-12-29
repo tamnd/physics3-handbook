@@ -35,7 +35,7 @@ $$ v_\mathrm{out} = \frac{R_4}{R_3 + R_4}\left(1 + \frac{R_2}{R_1}\right)v_2 - \
 :::
 
 ::: exercise exr:opa-psrr {level=2 kind=data}
-The supply of $\qty{5.0}{V}$ from USB carries a ripple of $\qty{50}{mV}$ in amplitude at $\qty{1}{kHz}$. The data sheet gives the MCP6002 a power supply rejection of 86 dB at low frequencies, and its plot against the frequency falls to about 66 dB at $\qty{1}{kHz}$ [@microchip2020mcp6002]. At $\qty{1}{kHz}$ a change of the supply then acts like a change at the input $10^{66/20}$ times smaller. (a) Find the ripple at the input, and at the output of the amplifier of @ex:opa-sixteen, of gain 11. (b) In @fig:opa-single-supply leave out the capacitor across the lower resistor of the reference. What ripple reaches $V_\mathrm{ref}$, and what reaches the output, at the gain $1 + R_\mathrm{f}/R_\mathrm{in}$ that the reference sees? (c) Find the ripple at the output with the capacitor of $\qty{10}{\mu F}$. Compare each answer with a step of the converter of an Arduino board, $\qty{4.9}{mV}$.
+The supply of $\qty{5.0}{V}$ from USB carries a ripple of $\qty{50}{mV}$ in amplitude at $\qty{1}{kHz}$. The data sheet gives the MCP6002 a power supply rejection of 86 dB at low frequencies [@microchip2020mcp6002]. Read off its plot against the frequency, the rejection falls to about 66 dB at $\qty{1}{kHz}$. At $\qty{1}{kHz}$ a change of the supply then acts like a change at the input $10^{66/20}$ times smaller. (a) Find the ripple at the input, and at the output of the amplifier of @ex:opa-sixteen, of gain 11. (b) In @fig:opa-single-supply leave out the capacitor across the lower resistor of the reference. What ripple reaches $V_\mathrm{ref}$, and what reaches the output, at the gain $1 + R_\mathrm{f}/R_\mathrm{in}$ that the reference sees? (c) Find the ripple at the output with the capacitor of $\qty{10}{\mu F}$. Compare each answer with a step of the converter of an Arduino board, $\qty{4.9}{mV}$.
 :::
 
 ## Current to voltage
@@ -52,4 +52,32 @@ A bare lamp of $\qty{800}{lm}$ hangs $\qty{2.0}{m}$ above a desk and shines abou
 An inverting amplifier has a finite open-loop gain $A_0$. (a) Write Kirchhoff's current law at the inverting input, with $v_\mathrm{out} = -A_0v_-$, and show that
 $$ G = -\frac{R_\mathrm{f}/R_\mathrm{in}}{1 + (1 + R_\mathrm{f}/R_\mathrm{in})/A_0} . $$
 (b) Show that this is @eq:opa-loop times $-R_\mathrm{f}/(R_\mathrm{f} + R_\mathrm{in})$, with the $\beta_\mathrm{f}$ of the divider from the output to the input. (c) Show that the node at the inverting input acts, for the current from $R_\mathrm{in}$, as a resistance $R_\mathrm{f}/(1 + A_0)$ to the ground. (d) For $R_\mathrm{in} = \qty{10}{kΩ}$, $R_\mathrm{f} = \qty{100}{kΩ}$ and the worst MCP6002, find $G$ and that resistance. How far from the reference is the inverting input when the output is $\qty{2.0}{V}$ from it?
+:::
+
+## Integrators and filters
+
+::: exercise exr:opa-charge {level=1 kind=computation}
+An integrator with $R = \qty{100}{kΩ}$ and $C = \qty{1.0}{\mu F}$ has a switch across its capacitor, which empties it at $t = 0$. It has no $R_\mathrm{p}$. (a) A steady $\qty{50}{mV}$ above $V_\mathrm{ref}$ arrives at the input for $\qty{2.0}{s}$. Find the output at the end, measured from $V_\mathrm{ref}$. (b) How long could the input last before the output stops at the supply? (c) Find the error at the end of (a) from the worst offset of the MCP6002, $\qty{4.5}{mV}$. (d) Why would $R_\mathrm{p} = \qty{1}{MΩ}$ spoil this measurement?
+:::
+
+::: exercise exr:opa-lab-capacitor {level=2 kind=data}
+Use your record of @lab:opa-integrator, or the sample record, which gives a mean slope of $\qty{252.5}{V/s}$ at the three frequencies, with $V_\mathrm{CC} = \qty{4.950}{V}$ and $R = \qty{99.6}{kΩ}$. (a) Find $C$. (b) With that $C$, predict the triangle from peak to peak at $\qty{500}{Hz}$. How many steps of the input A0 is that? (c) At low frequencies the leak through $R_\mathrm{p}$ matters. The triangle then has $2K\tanh(T/4\tau)$ from peak to peak, with $K = (R_\mathrm{p}/R)V_\mathrm{CC}/2$, $\tau = R_\mathrm{p}C$ and the period $T$ (@exr:opa-leak). Find the lowest frequency at which the triangle still fits inside the range of the output, with its middle at $V_\mathrm{ref}$. The command `tone()` of an Uno cannot play below about $\qty{31}{Hz}$. Can any frequency it plays clip the triangle? (d) The height of the middle above $V_\mathrm{ref}$, read by the same converter, is known to about half a step, $\pm\qty{2.4}{mV}$, and $\delta$ to $\pm\qty{0.1}{mV}$. How well is $V_\mathrm{OS}$ known?
+:::
+
+::: exercise exr:opa-woofer {level=2 kind=context}
+A small active speaker sends the sound below about $\qty{100}{Hz}$ to its woofer, through a Sallen-Key low-pass with $C_2 = \qty{100}{nF}$. (a) Choose $C_1$ from the E12 values of @exr:opa-inverting-design for a response near Butterworth, and find $Q$. (b) Choose $R_1 = R_2$ from the E12 values for a corner close to $\qty{100}{Hz}$, and find $f_0$. (c) Find the gain at $\qty{1}{kHz}$ in dB, and compare it with an RC low-pass of the same corner. (d) What coil would a passive filter of @sec:sig-second-order need with $\qty{100}{nF}$, for the same corner?
+:::
+
+::: exercise exr:opa-leak {level=3 kind=derivation}
+An integrator with $R$, $C$ and $R_\mathrm{p}$ is driven by a square wave of $\pm V$ about $V_\mathrm{ref}$, with the period $T$. It has run long enough to reach a steady state. Write $\tau = R_\mathrm{p}C$ and $K = (R_\mathrm{p}/R)V$. (a) Show that while the input is $+V$, the output relaxes towards $-K$ as $\mathrm{e}^{-t/\tau}$. (b) Show that the output runs from $-A$ to $+A$, with $A = K\tanh(T/4\tau)$. (c) Show that for $T \ll \tau$ this tends to the ideal triangle of $VT/(2RC)$ from peak to peak. Show that it falls short by a fraction of about $(T/4\tau)^2/3$. (d) For @lab:opa-integrator at $\qty{50}{Hz}$, with $R = \qty{100}{kΩ}$, $C = \qty{100}{nF}$, $R_\mathrm{p} = \qty{1}{MΩ}$ and $V = \qty{2.475}{V}$, find that shortfall. Compare it with the current through $R_\mathrm{p}$ at the tips, as a fraction of the input current. (e) The output starts $\qty{2.475}{V}$ away from its steady middle. How long must the program of the lab wait until that is less than one step, $\qty{4.83}{mV}$?
+:::
+
+## A real op-amp
+
+::: exercise exr:opa-gain-1000 {level=2 kind=computation}
+A preamplifier needs a gain of 1000 up to $\qty{20}{kHz}$, within 1 dB. (a) Find the gain at $\qty{20}{kHz}$ of one non-inverting MCP6002 stage of 1000, of two equal stages, and of three. How many stages are needed? (b) Do the same for the OPA2134, with $f_\mathrm{GBW} = \qty{8}{MHz}$. (c) The output must reach $\qty{1}{V}$ in amplitude at $\qty{20}{kHz}$. Does the slew rate of the MCP6002 allow it? (d) Three stages of 10 are joined directly, each on $V_\mathrm{ref}$. Where can the worst offset of the first stage put the output? What cures it?
+:::
+
+::: exercise exr:opa-slew-step {level=1 kind=estimation}
+A follower of the MCP6002 runs on $\qty{5}{V}$. (a) Its input jumps from $\qty{1.0}{V}$ to $\qty{4.0}{V}$. Estimate how long the output takes to follow, and compare it with one reading of the input A0 of the board, about $\qty{112}{\mu s}$. (b) Estimate the highest frequency at which it passes a sine of $\qty{1}{V}$ in amplitude, and one of $\qty{0.1}{V}$. Which limit bites in each case? (c) A square wave of $\pm\qty{1}{V}$ at $\qty{1}{kHz}$ arrives at its input. Does it stay square?
 :::

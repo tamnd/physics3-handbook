@@ -205,3 +205,23 @@
     vi: hệ số Lorentz
   home: R1/02-the-two-postulates/05-pst-light-clock
   prerequisites: [speed-of-light]
+- id: invariant-mass
+  term:
+    en: invariant mass
+    vi: khối lượng bất biến
+  home: R1/09-collisions-and-decays/01-cld-invariant-mass
+  prerequisites: [invariant-mass-of-a-particle, four-momentum]
+- id: two-body-decay
+  term:
+    en: two-body decay
+    vi: phân rã hai hạt
+  forms:
+    en: [two-body decays]
+  home: R1/09-collisions-and-decays/02-cld-decays
+  prerequisites: [invariant-mass, energy-momentum-relation]
+- id: threshold-energy
+  term:
+    en: threshold energy
+    vi: năng lượng ngưỡng
+  home: R1/09-collisions-and-decays/03-cld-thresholds
+  prerequisites: [invariant-mass]

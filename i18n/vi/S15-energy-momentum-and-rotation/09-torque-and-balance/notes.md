@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/notes.md
-source_hash: "ad1d9e98"
+source_hash: "70b5a726"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Archimedes ở Syracuse chứng minh định luật đòn bẩy bằng hình h�
 
 Nhiều dụng cụ cầm tay dùng để vặn hay xoay một vật đều đặt bàn tay ở xa trục quay. Cờ lê, cán dài của kéo tỉa cây và tay cầm của xe cút kít cho mômen lực lớn với lực đẩy nhỏ. Cần cẩu tháp mang một đối trọng nặng trên cần ngắn. Mômen của đối trọng đối với tháp triệt tiêu phần lớn mômen của hàng treo trên cần dài. Trong cơ thể bạn, cẳng tay là đòn bẩy loại thứ ba. Các cơ bám vào xương ở gần khớp và kéo với lực gấp nhiều lần vật nặng. Đổi lại, bàn tay đi xa và nhanh.
 
-Các quy định về thang ở nơi làm việc dùng kết quả của @sec:trq-ladder. Quy tắc 75 độ đặt chân thang ra xa tường một đơn vị cho mỗi bốn đơn vị chiều cao [@osha1990]. Ở góc này, thang không mang tải chỉ cần hệ số ma sát nghỉ 0,13 ở sàn. Ở Anh, xe buýt mới không được lật khi đặt trên bệ nghiêng. Góc thử là \qty{28}{°} với xe buýt hai tầng và \qty{35}{°} với xe buýt một tầng [@ukpsv1981]. Xe buýt của @sec:trq-stability qua phép thử này với khoảng dư khá rộng.
+Các quy định về thang ở nơi làm việc dùng kết quả của @sec:trq-ladder. Quy tắc 75 độ đặt chân thang ra xa tường khoảng một phần tư chiều dài thang [@osha1990]. Ở góc này, thang không mang tải chỉ cần hệ số ma sát nghỉ 0,13 ở sàn. Ở Anh, xe buýt mới không được lật khi đặt trên bệ nghiêng. Góc thử là \qty{28}{°} với xe buýt hai tầng và \qty{35}{°} với xe buýt một tầng [@ukpsv1981]. Xe buýt của @sec:trq-stability qua phép thử này với khoảng dư khá rộng.
 
 ## Học sinh nghĩ gì
 

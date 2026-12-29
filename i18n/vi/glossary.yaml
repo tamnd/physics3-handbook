@@ -208,6 +208,21 @@ entries:
     home: S15
     source: GDPT 2018
     note: a rigid bar that turns about a fixed point, the fulcrum (điểm tựa)
+  - en: radian
+    vi: radian
+    home: S15
+    source: TCVN
+    note: the SI unit of angle, symbol rad; an angle in radians is the arc over the radius
+  - en: angular displacement
+    vi: độ dịch chuyển góc
+    home: S15
+    source: GDPT 2018
+    note: the angle through which a body turns about an axis; also góc quay
+  - en: tangential acceleration
+    vi: gia tốc tiếp tuyến
+    home: S15
+    source: university textbooks
+    note: the part of the acceleration of a point of a turning body along its path, the radius times the angular acceleration
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -2545,7 +2560,7 @@ entries:
     home: Q1
     source: university textbooks
   - en: annihilation
-    vi: sự huỷ cặp
+    vi: sự hủy cặp
     home: Q1
     source: university textbooks
   - en: positron
@@ -3798,6 +3813,21 @@ entries:
     home: R1
     source: university textbooks
     note: the mass of a body is its rest energy divided by c^2, m = E_0/c^2
+  - en: invariant mass
+    vi: khối lượng bất biến
+    home: R1
+    source: university textbooks
+    note: of a system of particles, from the norm of the total four-momentum; the same in every frame and conserved, and at least the sum of the masses
+  - en: two-body decay
+    vi: phân rã hai hạt
+    home: R1
+    source: university textbooks
+    note: a decay into exactly two particles, whose energies are fixed in the rest frame of the parent
+  - en: threshold energy
+    vi: năng lượng ngưỡng
+    home: R1
+    source: university textbooks
+    note: the least kinetic energy of the moving particle for which a reaction on a target at rest can happen
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
@@ -6579,6 +6609,14 @@ entries:
     vi: phân bố tiên nghiệm
     home: F6
     source: translation of the English term
+  - en: marginalisation
+    vi: biên hoá
+    home: F6
+    source: translation of the English term
+  - en: credible interval
+    vi: khoảng khả tín
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -7163,3 +7201,36 @@ entries:
     vi: bộ khuếch đại hiệu
     home: E2
     source: university textbooks
+  - en: primary source
+    vi: tư liệu gốc
+    home: F7
+    source: GDPT 2018
+    note: the term of the history textbooks, Lịch sử 6
+  - en: secondary source
+    vi: tư liệu phái sinh
+    home: F7
+    source: common use
+    note: a later account built from primary sources; also tư liệu thứ cấp
+  - en: critical edition
+    vi: ấn bản phê bình
+    home: F7
+    source: common use
+    note: an edition that compares the manuscripts and records their readings
+  - en: ecliptic longitude
+    vi: hoàng kinh
+    home: F7
+    source: university textbooks
+    note: the angle along the ecliptic, east from the vernal equinox
+  - en: star catalogue
+    vi: danh mục sao
+    home: F7
+    source: common use
+  - en: catalogue epoch
+    vi: kỉ nguyên của danh mục
+    home: F7
+    source: common use
+    note: the date for which the positions of a catalogue hold
+  - en: dating by precession
+    vi: định niên đại bằng tuế sai
+    home: F7
+    source: common use

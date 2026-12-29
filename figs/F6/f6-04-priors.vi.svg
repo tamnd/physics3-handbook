@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.08pt" height="146.73pt" viewBox="0 0 371.08 146.73">
 <!-- figure f6-04-priors from figs/F6/f6-04-priors.py, function priors; fig:bay-priors -->
-<metadata id="m3-figure">{"name": "f6-04-priors", "source": "figs/F6/f6-04-priors.py", "function": "priors", "labels": ["fig:bay-priors"], "sha256": "f8dd2fe67f025ba3dda1782b68fe0519dc2fe61b8090bd033fbc335f12c1887b", "sidecar": "55645cf7d9fccf35beec75bb2f3559900447f714d2be0c5f616307c3cae99583", "alt": "Two graphs of probability density against the mean mu. (a) For 3 counts, mu from 0 to 12: three skewed curves, solid, dashed and dotted, peak at 3, 2.5 and 2 with heights of about 0.22, 0.24 and 0.27; they stand apart. (b) For 300 counts, mu from 240 to 360: three bell-shaped curves peak near 300 with a height of 0.023 and lie almost on top of each other."}</metadata>
+<metadata id="m3-figure">{"name": "f6-04-priors", "source": "figs/F6/f6-04-priors.py", "function": "priors", "labels": ["fig:bay-priors"], "sha256": "1529e6c93327060c8712b90a2917269ba86f45785be1d2c16c572969c560707e", "sidecar": "55645cf7d9fccf35beec75bb2f3559900447f714d2be0c5f616307c3cae99583", "alt": "Two graphs of probability density against the mean mu. (a) For 3 counts, mu from 0 to 12: three skewed curves, solid, dashed and dotted, peak at 3, 2.5 and 2 with heights of about 0.22, 0.24 and 0.27; they stand apart. (b) For 300 counts, mu from 240 to 360: three bell-shaped curves peak near 300 with a height of 0.023 and lie almost on top of each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

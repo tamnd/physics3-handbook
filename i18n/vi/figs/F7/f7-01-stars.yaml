@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-01-stars.py in Vietnamese.
+'true at AD 137.5': 'thực, năm 137,5'
+'Hipparchus + 2°40′': 'Hipparchus + 2°40′'
+'mean of 15': 'trung bình của 15 sao'
+'Vega': 'Vega'
+'Deneb': 'Deneb'
+'Regulus': 'Regulus'
+? 'A graph of the error of longitude in degrees, from minus 2.2 to 0, against Ptolemy''s longitude from 0 to 360 degrees. Fifteen filled dots lie between minus 0.9 and minus 1.6. Six hollow dots for stars more than 15 degrees from the ecliptic lie between minus 0.6 and minus 2.0, with Vega lowest and Deneb highest. A solid horizontal line at minus 1.16 is labelled mean of 15. A dashed line at minus 1.00 is labelled Hipparchus plus 2 degrees 40 minutes. A line at 0 is labelled true at AD 137.5.'
+: 'Đồ thị sai số của hoàng kinh tính bằng độ, từ âm 2,2 đến 0, theo hoàng kinh của Ptolemy từ 0 đến 360 độ. Mười lăm chấm đặc nằm giữa âm 0,9 và âm 1,6. Sáu chấm rỗng cho các sao cách hoàng đạo hơn 15 độ nằm giữa âm 0,6 và âm 2,0, Vega thấp nhất và Deneb cao nhất. Một đường nằm ngang liền tại âm 1,16 ghi trung bình của 15 sao. Một đường nét đứt tại âm 1,00 ghi Hipparchus cộng 2 độ 40 phút. Một đường tại 0 ghi thực, năm 137,5.'

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/summary.md
-source_hash: "5d5cbb69"
+source_hash: "5d596e66"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,3 +28,38 @@ reviewed_by: ""
 - Công suất của bậc $n$ là $R_n = (n + 1)\sum\left[(g_n^m)^2 + (h_n^m)^2\right]$. Ở mặt đất lưỡng cực chiếm \qty{92.9}{\%}; tại mặt trên của lõi, các bậc từ 2 tới 13 mang công suất xấp xỉ nhau.
 - Chỗ phình của Trái Đất là số hạng đới $J_2 = \qty{1.0826e-3}{}$. Nó làm mặt phẳng quỹ đạo quay với $\dot\Omega = -\tfrac{3}{2}nJ_2(R/a)^2\cos i$, và quỹ đạo ở độ cao \qty{800}{km} giữ nhịp với Mặt Trời khi $i = \qty{98.60}{°}$.
 - Tại Hà Nội cuối năm 2026, mô hình cho $F = \qty{45.70}{\mu T}$ và $I = \qty{31.93}{°}$, còn riêng lưỡng cực cho \qty{31.4}{\mu T}. Ba tư thế của điện thoại khử được độ lệch của con chip, và tấm ván nghiêng làm dịch $H$ và $Z$ nhưng không dịch $F$.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $a$ | bán kính của mặt cầu, của Trái Đất hay của quỹ đạo | @sec:lgd-spherical |
+| $r$ | khoảng cách tới tâm | @sec:lgd-spherical |
+| $\theta$ | góc tính từ trục, góc cực | @sec:lgd-spherical |
+| $\varphi$ | góc quay quanh trục, kinh độ đông | @sec:lgd-spherical |
+| $V$ | thế, điện thế hay thế từ | @sec:lgd-spherical |
+| $x$ | biến $\cos\theta$ | @sec:lgd-spherical |
+| $\ell$ | bậc của đa thức Legendre hay hàm điều hòa | @sec:lgd-spherical |
+| $P_\ell$ | đa thức Legendre bậc $\ell$ | @sec:lgd-spherical |
+| $p$ | mômen lưỡng cực điện | @sec:lgd-spherical |
+| $\sigma$ | mật độ điện tích mặt | @sec:lgd-spherical |
+| $f(\theta)$ | hình trên mặt cầu | @sec:lgd-polynomials |
+| $c_\ell$ | trọng số của $P_\ell$ trong một hình | @sec:lgd-polynomials |
+| $Q_\ell$ | mômen trục $\sum_i q_i z_i^\ell$ | @sec:lgd-multipoles |
+| $E_0$ | điện trường đều đặt quả cầu vào | @sec:lgd-spheres |
+| $m$ | cấp của hàm điều hòa, số lần lặp quanh trục | @sec:lgd-harmonics |
+| $P_\ell^m$ | hàm Legendre liên kết | @sec:lgd-harmonics |
+| $S_\ell^m$ | hàm bán chuẩn hóa Schmidt | @sec:lgd-harmonics |
+| $Y_\ell^m$ | hàm điều hòa cầu phức của cơ học lượng tử | @sec:lgd-harmonics |
+| $n$ | bậc trong các bảng IGRF, hay tốc độ góc của vệ tinh | @sec:lgd-earth |
+| $g_n^m$ | hệ số Gauss của số hạng cosin | @sec:lgd-earth |
+| $h_n^m$ | hệ số Gauss của số hạng sin | @sec:lgd-earth |
+| $X$ | thành phần hướng bắc của từ trường Trái Đất | @sec:lgd-earth |
+| $Y$ | thành phần hướng đông của từ trường Trái Đất | @sec:lgd-earth |
+| $Z$ | thành phần hướng xuống của từ trường Trái Đất | @sec:lgd-earth |
+| $F$ | độ lớn của từ trường Trái Đất | @sec:lgd-earth |
+| $H$ | thành phần nằm ngang của từ trường Trái Đất | @sec:lgd-earth |
+| $D$ | góc từ thiên, góc của $H$ lệch về phía đông so với hướng bắc thật | @sec:lgd-earth |
+| $I$ | góc từ khuynh, góc của từ trường dưới mặt phẳng ngang | @sec:lgd-earth |
+| $J_2$ | hệ số đới đo độ dẹt của Trái Đất | @sec:lgd-earth |
+| $\dot\Omega$ | tốc độ quay của nút quỹ đạo | @sec:lgd-earth |

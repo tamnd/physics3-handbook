@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: cuộc đua viên bi"
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/07-var-race-lab.md
-source_hash: "fc39c2d2"
+source_hash: "7a5c3644"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Cắt xốp và bìa trên một tấm kê, đưa lưỡi dao theo hướng ra x
 
 Các số đọc trong mục này là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy bài thí nghiệm kiểu này cho kết quả ra sao. Máy tính dùng thời gian lăn của mục này, kéo dài thêm \qty{3}{\%} do lớp xốp mềm, và cho mỗi thời gian sai lệch ngẫu nhiên cỡ \qty{8}{ms}. Năm lần chạy trên đường cycloid cho \qty{0.620}{s}, \qty{0.633}{s}, \qty{0.615}{s}, \qty{0.607}{s} và \qty{0.623}{s}, giá trị trung bình là \qty{0.620}{s}. Năm lần chạy trên máng thẳng cho \qty{0.784}{s}, \qty{0.782}{s}, \qty{0.783}{s}, \qty{0.778}{s} và \qty{0.774}{s}, giá trị trung bình là \qty{0.780}{s} (@fig:var-lab-expect).
 
-Tỉ số hai giá trị trung bình là $0{,}780/0{,}620 = 1{,}259$, so với giá trị tính được $1{,}253$. Độ tản của giá trị trung bình là \qty{4}{ms} trên đường cycloid và \qty{2}{ms} trên máng thẳng. Vì thế tỉ số chính xác đến khoảng $0{,}01$, và hai giá trị khớp nhau. Các giá trị trung bình dài hơn thời gian lăn \qty{2.8}{\%} và \qty{3.3}{\%}, cùng một tỉ lệ trong phạm vi sai lệch ngẫu nhiên. So với thời gian trượt, chúng dài hơn \qty{22}{\%}. Thời gian của bạn sẽ khác, tùy lớp xốp và viên bi của bạn. Điều phải giữ nguyên là tỉ số, và phần thời gian dôi ra chiếm cùng một tỉ lệ trên cả hai máng.
+Tỉ số hai giá trị trung bình là $0{,}780/0{,}620 = 1{,}259$, so với giá trị tính được $1{,}253$. Độ tản của giá trị trung bình là \qty{4}{ms} trên đường cycloid và \qty{2}{ms} trên máng thẳng. Vì thế tỉ số chính xác đến khoảng $0{,}01$, và hai giá trị khớp nhau. Các giá trị trung bình dài hơn thời gian lăn \qty{2.8}{\%} và \qty{3.3}{\%}, cùng một tỉ lệ trong phạm vi sai lệch ngẫu nhiên. So với thời gian trượt, chúng dài hơn \qty{22}{\%}. Thời gian của bạn sẽ khác, tùy lớp xốp và viên bi của bạn. Gần đỉnh, đường cycloid gần như thẳng đứng, lớp xốp ở đó không bám bi đủ chặt để bi lăn, nên lúc đầu bi vừa trượt vừa quay nhanh dần. Với hệ số ma sát giữa thủy tinh và xốp từ $0{,}4$ đến $1{,}0$, bi bắt đầu lăn không trượt sau \qty{0.10}{s} đến \qty{0.24}{s}. Bi về đích sớm hơn nhiều nhất \qty{2}{ms}, tức \qty{0.3}{\%} thời gian, vẫn nằm gọn trong độ tản. Điều phải giữ nguyên là tỉ số, và phần thời gian dôi ra chiếm cùng một tỉ lệ trên cả hai máng.
 
 ::: figure fig:var-lab-expect {fig=f4-13-lab-expect width=1}
 Kết quả bài thí nghiệm nên cho. (a) Quãng đường theo phương ngang theo thời gian của viên bi lăn trên đường cycloid (màu nhấn) và trên máng thẳng (màu mực), theo tính toán. Viên bi trên đường cycloid về đích lúc \qty{0.603}{s}, sớm hơn \qty{0.153}{s}. (b) Năm thời gian mô phỏng trên mỗi máng (chấm), so với thời gian tính được cho viên bi lăn (nét liền) và cho hạt trượt (nét đứt). Trên cả hai máng, các thời gian mô phỏng cao hơn thời gian lăn khoảng \qty{3}{\%}, và cao hơn hẳn thời gian trượt.
