@@ -9,7 +9,7 @@ The energy is forgiving. An error $\delta$ in the state gives an error $\delta^2
 :::
 
 ::: misconception mis:vwk-lucky (With luck a guess can lie below the true energy)
-It cannot. The mean energy is a mean over the true levels, and no mean lies below its lowest member (@thm:vwk-bound). If your result is lower than the measured value, look for an error. Perhaps an integral is wrong, or the guess has a jump. Or the energy operator leaves something out. Then its own lowest level is not the measured one.
+It cannot. The mean energy is a mean over the true levels, and no mean lies below its lowest member (@thm:vwk-bound in @sec:vwk-bound). If your result is lower than the measured value, look for an error. Perhaps an integral is wrong, or the guess has a jump. Or the energy operator leaves something out. Then its own lowest level is not the measured one.
 :::
 
 ::: misconception mis:vwk-real-charge (The nucleus of helium has the charge 1.69 for its electrons)
