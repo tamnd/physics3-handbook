@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/E3-optics/00-front/01-e3-how-to-use.md
-source_hash: "696635b4"
+source_hash: "68ac41b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,24 +61,26 @@ Một số hình có dạng chuyển động trên trang web của cuốn sách.
 
 ## Các bài thực hành và bộ dụng cụ
 
-Các bài thực hành dùng một điện thoại, một máy tính xách tay có màn hình tinh thể lỏng, một bút laser đỏ và các dụng cụ quang học rẻ tiền, cùng đồ dùng trong bếp. Điện thoại chạy ứng dụng miễn phí phyphox, ứng dụng này đọc cảm biến ánh sáng, ghi âm và lấy dữ liệu của camera. @tbl:e3-kit liệt kê các món.
+Các bài thực hành dùng một điện thoại, một máy tính xách tay có màn hình tinh thể lỏng, một bút laser đỏ và các dụng cụ quang học rẻ tiền, cùng đồ dùng trong bếp. Điện thoại chạy ứng dụng miễn phí phyphox, ứng dụng này đọc cảm biến ánh sáng, ghi âm và lấy dữ liệu của camera. @tbl:e3-kit liệt kê các món, và @sec:e3-labs-and-kit ở cuối sách liệt kê những gì mỗi bài thực hành cần.
 
 | Món | Các chương | Giá theo đô la Mỹ, 2026 |
 | --- | --- | --- |
-| Một điện thoại có phyphox, và một điện thoại thứ hai hoặc một đèn pin LED nhỏ | 1, 3, 5, 6, 12 | điện thoại của người đọc |
+| Một điện thoại có phyphox và camera khóa được độ phơi sáng và tiêu điểm, và một điện thoại thứ hai hoặc một đèn pin LED nhỏ | 1, 3, 5 đến 8, 11 đến 13 | điện thoại của người đọc |
 | Một máy tính xách tay hoặc một màn hình máy tính có màn tinh thể lỏng | 5, 6 | máy tính xách tay của người đọc |
-| Một bút laser đỏ cấp 2, dưới \qty{1}{mW}, có kẹp giữ | 2, 7, 8, 9, 10, 11, 12 | 6 |
+| Một bút laser đỏ cấp 2, dưới \qty{1}{mW}, có kẹp giữ | 2, 7 đến 11 | 6 |
 | Một hộp nhựa trong, sữa, một thước đo góc in trên giấy, một chai nhựa | 2 | 4 |
-| Hai thấu kính khoảng \qty{100}{mm} và \qty{25}{mm}, một gương lõm nhỏ, một thước kẻ, bìa trắng | 3, 4, 11 | 8 |
-| Hai miếng màng phân cực thẳng, băng dính trong, một thước nhựa trong | 5 | 5 |
-| Một tấm kính lấy từ khung ảnh | 6 | 2 |
-| Một bộ giao thoa kế Michelson, hoặc một tấm kính và hai gương nhỏ trên một tấm ván nặng; một thanh nhôm và một cái cốc | 7, 8 | 60 cho một bộ, 10 nếu tự làm |
-| Một đèn LED trắng với một pin cúc áo, một lam kính hiển vi | 8, 9 | 2 |
-| Hai lưỡi dao cạo, một sợi tóc, một sợi dây mảnh, một cái lọc trà | 10, 11 | 2 |
-| Một đĩa CD, một đĩa DVD, một chiếc hộp, bìa đen | 12 | 2 |
-| Một lăng kính thủy tinh, hoặc hai lam kính hiển vi và keo dán để làm một lăng kính nước | 13 | 2 |
+| Ba thấu kính khoảng \qty{100}{mm}, \qty{25}{mm} và \qty{12}{mm}, đất nặn, giấy bạc nhà bếp và một cái ghim, một thước kẻ, bìa trắng | 3, 4, 7, 8, 9 | 9 |
+| Hai miếng màng phân cực thẳng, băng dính trong, một thước nhựa trong, một cái nĩa nhựa | 5, 6 | 5 |
+| Một tấm kính lấy từ khung ảnh, một tấm vải tối màu | 6, 10 | 2 |
+| Một bộ giao thoa kế Michelson, hoặc một lam kính hiển vi và hai gương nhỏ trên một tấm ván nặng; một thanh nhôm, một cái cốc và một nhiệt kế nhà bếp | 7, 8 | 60 cho một bộ, 10 nếu tự làm |
+| Một LED đỏ và một LED trắng \qty{5}{mm} loại vỏ trong, một đế cho ba pin AA, một điện trở \qty{150}{\ohm} | 8 | 3 |
+| Một tấm kính cửa sổ khoảng \qty{15}{cm} mỗi cạnh, dày \qty{4}{mm}, một thước kẹp đọc tới \qty{0.01}{mm} | 9 | 12 |
+| Hai lưỡi dao cạo, một sợi tóc, một cái lọc trà | 10, 11, 12 | 2 |
+| Một tấm cách tử 100 vạch trên milimét, kính lão $+2{,}0$ và $+3$ điôp | 11, 12 | 6 |
+| Một đĩa DVD ghi được, bìa đen, băng dính đen, một đèn huỳnh quang compact | 12, 13 | 6 |
+| Ba lam kính hiển vi, một miếng nhựa trong, keo silicon dùng cho bể cá hoặc một súng bắn keo nến | 13 | 4 |
 
-: Bộ dụng cụ của cuốn sách. Các món tốn khoảng 35 đô la Mỹ năm 2026, hoặc khoảng 85 nếu có bộ Michelson. {#tbl:e3-kit}
+: Bộ dụng cụ của cuốn sách. Các món tốn khoảng 60 đô la Mỹ năm 2026, hoặc khoảng 120 nếu có bộ Michelson. {#tbl:e3-kit}
 
 Bốn bài thực hành còn dùng cả dữ liệu đã công bố: hiệu suất phát sáng của mắt ở Chương 1, chiết suất của nước và thủy tinh ở các Chương 2 và 13, các số đo của Michelson và Morley ở Chương 7, và phổ Mặt Trời cùng bảng các vạch nguyên tử ở Chương 12.
 
@@ -104,7 +106,7 @@ Cuốn sách giữ kí hiệu của M2 và E1, với $i$ cho $\sqrt{-1}$, và th
 - Trong hình vẽ một thấu kính hoặc một gương, ánh sáng đi từ trái sang phải. Khoảng cách của vật thật và ảnh thật là dương, như Chương 3 giải thích.
 - Chiều của phân cực tròn được gọi tên theo cách người nhận thấy nó, khi nhìn ngược vào chùm tia. Các kĩ sư gọi tên theo chiều ngược lại, như Chương 5 nói.
 
-Bảng kí hiệu ở cuối mỗi chương liệt kê các kí hiệu mà chương đưa vào, và bảng kí hiệu ở cuối sách liệt kê tất cả.
+Bảng kí hiệu ở cuối mỗi chương liệt kê các kí hiệu mà chương đưa vào, và bảng kí hiệu ở cuối sách liệt kê tất cả. @sec:e3-table-of-quantities cho đơn vị và thứ nguyên của mỗi đại lượng.
 
 ## Năm phần
 

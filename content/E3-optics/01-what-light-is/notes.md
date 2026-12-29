@@ -18,7 +18,7 @@ Taylor was a student of 23 when he did the experiment of 1909 [@taylor1909]. J. 
 
 ## Where it goes
 
-Chapter 2 bends rays at a boundary with Snell's law, and finds the law from the speed $c/n$ of this chapter. Chapters 3 and 4 build lenses and instruments from rays. Chapter 5 returns to the transverse field and its polarization, and Chapter 6 finds how much light a surface reflects from the fields of E1. Chapter 7 adds two waves and uses the optical path to count their phase, and Chapter 10 derives the fringes of @fig:lit-edge-fringes and the Fresnel number from the sum of the waves from an opening. Chapter 13 explains why the index depends on the frequency and why water has $n^2 \ne \kappa$. Outside this volume, the aberration of starlight is in A1, the history of the measured $c$ is in E1, the photons are in Q1, Chapter 4, and the quantum theory of weak light is in Q6.
+Chapter 2 bends rays at a boundary with Snell's law, and finds the law from the speed $c/n$ of this chapter. Chapters 3 and 4 build lenses and instruments from rays. Chapter 5 returns to the transverse field and its polarization, and Chapter 6 finds how much light a surface reflects from the fields of E1. Chapter 7 adds two waves and uses the optical path to count their phase, and Chapter 10 derives the fringes of @fig:lit-edge-fringes and the Fresnel number from the sum of the waves from an opening. Chapter 13 explains why the index depends on the frequency (@sec:lim-lorentz), and @exr:lim-water-resonance shows why water has $n^2 \ne \kappa$. Outside this volume, the aberration of starlight is in A1, the history of the measured $c$ is in E1, the photons are in Q1, Chapter 4, and the quantum theory of weak light is in Q6.
 
 ## Data
 
