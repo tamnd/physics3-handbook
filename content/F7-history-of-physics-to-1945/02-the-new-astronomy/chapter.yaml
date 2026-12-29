@@ -1,0 +1,7 @@
+title: The new astronomy
+budget: 36  # kept as planned until the last PR of the chapter sets it from a draft build (#390)
+concepts: [equant, tychonic-system, vicarious-hypothesis, bisected-eccentricity, elongation-period]
+figures: [f7-02-opening, f7-02-equant, f7-02-systems, f7-02-comet, f7-02-oppositions, f7-02-residuals, f7-02-eight-minutes, f7-02-lunula, f7-02-nights, f7-02-outer-moon, f7-02-scale, f7-02-exr-equant, f7-02-exr-frames, f7-02-exr-parallax, f7-02-exr-inequality, f7-02-exr-sunset]
+sims: []
+data: [sidereus-1610, tycho-mars]
+sources: [brahe1922, kepler1609, kepler1860, galilei1892, galilei1880, meeus1998, jplsatelem2026, horizons2026, standish2026]

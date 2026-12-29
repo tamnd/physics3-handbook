@@ -131,6 +131,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the distance of the equant, and of the Earth or the Sun, from the centre of the circle, in units of its radius; for an ellipse, its eccentricity'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the eccentricity of an orbit'
@@ -1068,6 +1071,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the elongation period of a moon'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the wait between two pulses'
@@ -1231,6 +1237,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the distance of a body from the centre of the Earth'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the diameter of a round cross section, in m'
@@ -1597,6 +1606,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the time in days'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the time of fall of a jet, in s'
@@ -3046,6 +3058,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the angle of a planet about the equant, which grows at a uniform rate'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the absolute magnitude of a type Ia supernova'
@@ -3444,6 +3459,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the scatter of the points about a fitted curve'
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the front factor of one edge; in the sections before, a length in a guess or a distance in units of $\ell$'
@@ -4797,6 +4815,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the coefficient of the sine in the fit of the elongation'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the area that a force acts on, or the area of a cross section of a pipe, in m²'
@@ -5732,6 +5753,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the semi-major axis of an ellipse'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the radius of the sphere of positive charge of the Thomson atom'
@@ -6434,6 +6458,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the semi-minor axis of an ellipse'
       # F6 chapter 6, Monte Carlo errors
       - scope: F6/06-monte-carlo-errors
         meaning: 'the number of steps in a block'
@@ -7047,6 +7074,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the zenith angle of a body'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'the factor by which the shifts of the local mode fall from atom to atom'
@@ -7732,6 +7762,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the radius of the Earth'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the distance from a hole at which its jet reaches the floor, in m'
@@ -7856,6 +7889,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the distance of a moon east of Jupiter, in minutes of arc'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'the shifted and scaled variable $(\nu - 11.80)/9.53$'
@@ -9249,6 +9285,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the coefficient of the cosine in the fit of the elongation'
       # F6 chapter 6, Monte Carlo errors
       - scope: F6/06-monte-carlo-errors
         meaning: 'the number of bootstrap samples'
@@ -16169,6 +16208,14 @@ symbols:
     macro: 'm_\mathrm{nut}'
     meaning: 'the mass of one locked pair of nuts'
     volume: M3
+  # S14 Motion and Newton's Laws, the circle constant
+  - latex: '\pi'
+    meaning: 'the ratio of the circumference of a circle to its diameter'
+    volume: S14
+    local:
+      # F7 chapter 2, The new astronomy
+      - scope: F7/02-the-new-astronomy
+        meaning: 'the daily parallax of a body'
   # M3 Analytical Mechanics, chapter 8
   - latex: '\mathsf{R}_z'
     macro: '\mathsf{R}_z'
