@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: các âm của một cây thước"
 source: content/F5-computational-physics/09-boundary-value-problems/06-bvp-ruler-lab.md
-source_hash: "907a1cd4"
+source_hash: "9f6d002f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 3. Đặt thước nằm phẳng trên bàn với vạch 5 cm nằm đúng trên mép bàn. Ấn mạnh phần nằm trên bàn xuống, sát mép bàn, bằng cái kẹp, hoặc bằng cuốn sách và một bàn tay. Tay kia gảy thước, nên hãy cho điện thoại chạy (bước 4) trước khi gảy.
 4. Làm trong một căn phòng yên tĩnh. Trong phyphox, mở mục "Audio Autocorrelation", mục này cho tần số của một âm đều, và bắt đầu ghi. Cầm hoặc dựng điện thoại sao cho micrô của nó ở gần đầu tự do, lệch sang một bên 2 đến 5 cm, chứ không ở bên dưới, nơi thước có thể đập vào.
 5. Ấn đầu tự do xuống rồi thả ra: nhiều nhất 2 mm với chiều dài từ 5 đến 7 cm, và tới 5 mm với chiều dài từ 8 đến 12 cm. Âm tắt trong khoảng một giây, và phép tự tương quan cần vài chu kì nằm trong cửa sổ của nó, nên hãy đọc tần số ngay, hoặc tạm dừng đồ thị ngay sau khi gảy rồi mới đọc. Mục "Audio Scope" ghi lại chính âm thanh, và bạn có thể đếm các chu kì trên đó. Làm như vậy ba lần, và lấy trung bình. Nếu ba số đọc chênh nhau hơn 2 phần trăm, hãy ấn chỗ kẹp mạnh hơn và làm lại.
-6. Kiểm tra từng số đọc. Một dải mỏng phát các âm trầm rất yếu, và micrô của điện thoại thu được rất ít dưới khoảng 100 Hz, nên ở các đoạn dài điện thoại có thể đọc tiếng thước đập vào bàn hoặc mode thứ hai. Một số đọc cao gấp khoảng 6 lần là mode thứ hai. Một số đọc 50 hay 60 Hz vẫn còn khi thước đứng yên là tiếng ù của điện lưới. Nếu bạn không thu được âm ở 11 và 12 cm, hãy dùng các chiều dài từ 4 đến 10 cm, và ở 4 cm chỉ ấn đầu thước xuống nhiều nhất 1 mm.
+6. Kiểm tra từng số đọc. Một dải mỏng phát các âm trầm rất yếu, và micrô của điện thoại thu được rất ít dưới khoảng 100 Hz, nên ở các đoạn dài điện thoại có thể đọc tiếng thước đập vào bàn hoặc mode thứ hai. Một số đọc cao gấp khoảng 6 lần là mode thứ hai. Một số đọc 50 hay 60 Hz vẫn còn khi thước đứng yên là tiếng ù của tủ lạnh, quạt hay đèn gần đó, không phải của thước. Nếu bạn không thu được âm ở 11 và 12 cm, hãy dùng các chiều dài từ 4 đến 10 cm, và ở 4 cm chỉ ấn đầu thước xuống nhiều nhất 1 mm.
 7. Lặp lại các bước 3 đến 6 cho các vạch khác.
 8. Chạy `TestMyRuler` với các chiều dài và các âm của bạn, như mô tả bên dưới.
 
