@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/10-identical-particles/summary.md
-source_hash: "560dd5ff"
+source_hash: "bffd9a77"
 translator: agent
 reviewed_by: ""
 ---

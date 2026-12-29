@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/10-identical-particles/notes.md
-source_hash: "96693fca"
+source_hash: "fd8c5f2f"
 translator: agent
 reviewed_by: ""
 ---

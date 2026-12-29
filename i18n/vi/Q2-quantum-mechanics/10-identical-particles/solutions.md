@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/10-identical-particles/solutions.md
-source_hash: "33673880"
+source_hash: "276edade"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/10-identical-particles/exercises.md
-source_hash: "4e0da7b8"
+source_hash: "3f72ef2c"
 translator: agent
 reviewed_by: ""
 ---
