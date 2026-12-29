@@ -1386,6 +1386,66 @@
     vi: mạch dao động cầu Wien
   home: E2/06-feedback-and-stability/03-fbk-oscillators
   prerequisites: [barkhausen-criterion, band-pass-filter]
+- id: noise-spectral-density
+  term:
+    en: noise spectral density
+    vi: mật độ phổ nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [rms-value, frequency-response]
+- id: white-noise
+  term:
+    en: white noise
+    vi: nhiễu trắng
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [noise-spectral-density]
+- id: noise-bandwidth
+  term:
+    en: noise bandwidth
+    vi: băng thông nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [noise-spectral-density, low-pass-filter]
+- id: signal-to-noise-ratio
+  term:
+    en: signal-to-noise ratio
+    vi: tỉ số tín hiệu trên nhiễu
+  home: E2/07-noise/01-nse-describing
+  prerequisites: [rms-value, decibel-gain]
+- id: johnson-noise
+  term:
+    en: Johnson noise
+    vi: nhiễu Johnson
+  home: E2/07-noise/02-nse-johnson
+  prerequisites: [white-noise, temperature, thevenins-theorem]
+- id: shot-noise
+  term:
+    en: shot noise
+    vi: nhiễu bắn
+  home: E2/07-noise/03-nse-shot
+  prerequisites: [white-noise, elementary-charge, poisson-counting]
+- id: flicker-noise
+  term:
+    en: flicker noise
+    vi: nhiễu nhấp nháy
+  home: E2/07-noise/04-nse-flicker
+  prerequisites: [noise-spectral-density]
+- id: schmitt-trigger
+  term:
+    en: Schmitt trigger
+    vi: trigơ Schmitt
+  home: E2/06-feedback-and-stability/04-fbk-schmitt
+  prerequisites: [positive-feedback, operational-amplifier, hysteresis]
+- id: relaxation-oscillator
+  term:
+    en: relaxation oscillator
+    vi: mạch dao động tích thoát
+  home: E2/06-feedback-and-stability/04-fbk-schmitt
+  prerequisites: [schmitt-trigger, time-constant]
+- id: timer-555
+  term:
+    en: 555 timer
+    vi: mạch định thời 555
+  home: E2/06-feedback-and-stability/05-fbk-555
+  prerequisites: [relaxation-oscillator, schmitt-trigger]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).

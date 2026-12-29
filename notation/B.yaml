@@ -575,3 +575,51 @@ symbols:
     concept: ""
     volume: B2/03-the-greenhouse-effect
     local: true
+  - latex: 'x'
+    macro: ""
+    meaning: share of vapour in wet steam, by mass
+    concept: rankine-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: 'w_\mathrm{p}'
+    macro: ""
+    meaning: work of the pump per kilogram of water, in J/kg
+    concept: rankine-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: '\bar T_\mathrm{h}'
+    macro: ""
+    meaning: mean temperature of the heat input of a cycle, in K
+    concept: rankine-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: 'r_p'
+    macro: ""
+    meaning: pressure ratio of a compressor, p_2/p_1
+    concept: pressure-ratio
+    volume: B2/04-heat-engines-and-power-plants
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: share of the heat of the exhaust of a gas turbine that the heat recovery steam generator takes in
+    concept: combined-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: '\mathrm{HR}'
+    macro: ""
+    meaning: heat rate, the heat of the fuel for each unit of electricity, in kJ/(kW h)
+    concept: heat-rate
+    volume: B2/04-heat-engines-and-power-plants
+    local: false
+  - latex: 'H_0'
+    macro: ""
+    meaning: fuel of one hour of a power unit at zero load, from its fuel line, in GJ
+    concept: heat-rate
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: slope of the fuel line of a power unit, extra fuel for each megawatt hour, in GJ/(MW h)
+    concept: heat-rate
+    volume: B2/04-heat-engines-and-power-plants
+    local: true

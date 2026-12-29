@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-07-quadrature.py in Vietnamese.
+'Two drawings. The first shows three ragged noise traces over 2 milliseconds, one above the other: v 1 of 3 microvolts rms, v 2 of 4 microvolts rms, and at the bottom their sum, v 1 plus v 2, of 5 microvolts rms, which is larger than each but smaller than 7. The second is a right triangle with the short sides 3 and 4 and the long side 5, in microvolts.': 'Hai hình. Hình thứ nhất cho ba vết nhiễu lởm chởm trong 2 mili giây, đường này trên đường kia: v 1 có 3 micrôvôn hiệu dụng, v 2 có 4 micrôvôn hiệu dụng, và ở dưới cùng là tổng của chúng, v 1 cộng v 2, có 5 micrôvôn hiệu dụng, lớn hơn mỗi số hạng nhưng nhỏ hơn 7. Hình thứ hai là một tam giác vuông có hai cạnh góc vuông 3 và 4 và cạnh huyền 5, tính bằng micrôvôn.'
+'(a)~two noises and their sum': '(a)~hai nhiễu và tổng của chúng'
+'rms values in microvolts': 'giá trị hiệu dụng tính bằng micrôvôn'
+'(b)~in quadrature': '(b)~cộng bình phương'
