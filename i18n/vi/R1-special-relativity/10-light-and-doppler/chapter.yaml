@@ -1,9 +1,9 @@
 source: content/R1-special-relativity/10-light-and-doppler/chapter.yaml
-source_hash: "a93d952c"
+source_hash: "8113ffaf"
 translator: agent
 reviewed_by: ""
 title: Ánh sáng và hiệu ứng Doppler
-budget: 26
+budget: 30
 concepts: [relativistic-doppler-effect, transverse-doppler-effect, relativistic-aberration, superluminal-motion]
 figures: [r1-10-opening, r1-10-factor, r1-10-angle, r1-10-headlight, r1-10-ives, r1-10-jet, r1-10-gnss]
 sims: [doppler]
