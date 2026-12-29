@@ -1,0 +1,12 @@
+key: nyquist1928
+type: article
+authors: [H. Nyquist]
+title: "Thermal agitation of electric charge in conductors"
+journal: Physical Review
+volume: 32
+number: "1"
+year: 1928
+pages: "110-113"
+doi: 10.1103/PhysRev.32.110
+open: false
+note: "Nyquist's derivation of the noise of a resistor from the second law of thermodynamics and the equipartition of energy along a line that joins two resistors, with the quantum correction at high frequencies. E2 Chapter 7 cites it for the formula 4 k_B T R and for the argument in words."

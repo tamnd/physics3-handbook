@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/summary.md
-source_hash: "85342588"
+source_hash: "e738c6ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,13 @@ reviewed_by: ""
 - Chu trình Brayton. Một tuabin khí nén không khí theo tỉ số áp suất $r_p$, đốt nhiên liệu trong đó ở áp suất không đổi rồi cho khí nóng giãn nở. Chu trình lí tưởng cho $\eta = 1 - r_p^{(1-\gamma)/\gamma}$ (@eq:pwp-brayton), bằng 0,575 với $r_p = 20$ và $\gamma = 1{,}4$ (@ex:pwp-brayton). Một cỗ máy thật với $r_p = 20{,}1$ đạt 41 phần trăm.
 - Khí nóng. Máy nén tốn phần $T_2/T_3$ công của tuabin, 41 phần trăm với $r_p = 20$ và khí ở $\qty{1644}{K}$. Nếu mỗi cỗ máy mất 10 phần trăm, hiệu suất giảm xuống 0,453. Công có ích của mỗi kilôgam lớn nhất ở $r_p = (T_3/T_1)^{\gamma/(2(\gamma - 1))}$ (@eq:pwp-best-ratio), nên khí nóng hơn cho phép tỉ số cao hơn.
 - Khí thải. Một tuabin khí $\qty{329}{MW}$ đạt 41 phần trăm thải ra khoảng $\qty{455}{MW}$ theo khí thải. Ở $\qty{599}{°C}$, khí thải nóng ngang hơi của một nhà máy than.
+- Chu trình hỗn hợp. Một lò hơi đặt trên đường khí thải của tuabin khí tạo hơi cho một chu trình hơi nước, chu trình này không đốt nhiên liệu riêng. Với phần $r$ của nhiệt khí thải được nhận vào, $\eta = \eta_1 + r\,\eta_2\,(1 - \eta_1)$ (@eq:pwp-combined). Một tuabin OGT5-4000F cho $\qty{329}{MW}$, và hơi của nó thêm $\qty{156}{MW}$, nên cặp máy đạt 0,604 với $r = 0{,}84$ và $\eta_2 = 0{,}39$ (@ex:pwp-combined).
+- Điểm thắt. Nước sôi ở một nhiệt độ, và khí phải nóng hơn nước ở mọi điểm của lò hơi. Với một mức áp suất $\qty{10}{MPa}$, khí ra ở $\qty{149}{°C}$. Áp suất thấp hơn nhận nhiều nhiệt hơn nhưng tạo hơi kém hơn (@tbl:pwp-pressures), nên các nhà máy thật đun sôi nước ở ba mức áp suất.
+- Giới hạn của cặp máy. Khí ở $\qty{1644}{K}$ và bình ngưng ở $\qty{306}{K}$ cho phép 0,814. Buồng đốt nhận nhiệt ở nhiệt độ trung bình $\qty{1091}{K}$, cho phép 0,72. Kỉ lục là Keadby 2 với 64,18 phần trăm. Năm 2023, các nhà máy điện khí của Việt Nam biến khoảng 0,50 nhiệt của khí thành điện, một con số gần đúng.
+- Suất tiêu hao nhiệt. Nhiên liệu cho mỗi kilôoát giờ là $\mathrm{HR} = \qty{3600}{kJ/(kW h)}/\eta$ (@eq:pwp-heat-rate), bằng $\qty{9000}{kJ/(kW h)}$ với 0,40. Chỉ so sánh các suất tiêu hao nhiệt trên cùng một nhiệt trị, và thô với thô hay tịnh với tịnh.
+- Nước làm mát. Một nhà máy than $\qty{1.0}{GW}$ với hiệu suất 38,6 phần trăm đưa $\qty{1.24}{GW}$ tới bình ngưng. Nếu nước chảy qua một lần và ấm lên $\qty{8}{K}$, nó cần $\dot m = \dot Q/(c\,\Delta T) = \qty{3.72e4}{kg/s}$ (@eq:pwp-cooling-flow), và một dòng sông $\qty{500}{m^3/s}$ ấm lên $\qty{0.59}{K}$ (@ex:pwp-cooling). Một tháp giải nhiệt thì làm bay hơi khoảng $\qty{0.5}{t/s}$, $\qty{1.8}{kg}$ cho mỗi kilôoát giờ, và không trả lại lượng nước đó.
+- Đồng phát nhiệt điện. Một tuabin dừng ở $\qty{0.1}{MPa}$ nhả nhiệt ở $\qty{100}{°C}$, nơi một thị trấn có thể dùng nó. Khi đó chu trình lí tưởng biến 0,330 nhiệt của nó thành công thay vì 0,402. Nếu tính cả phần công mà nhiệt còn có thể cho, nó đạt 0,48 so với 0,46.
+- Nhà máy theo từng giờ. Hiệu suất của mỗi giờ là $\eta = 3{,}6P/H$ với $P$ tính bằng MW và $H$ tính bằng GJ (@eq:pwp-lab-eta). Nhiên liệu nằm trên một đường thẳng $H = H_0 + bP$ (@eq:pwp-fuel-line), nên hiệu suất giảm khi non tải. Tổ máy than Springerville 1 đạt 0,382 ở tải đầy đủ và 0,361 ở nửa tải, chu trình hỗn hợp West Phoenix CC5B đạt 0,465 và 0,430, theo các đường thẳng và theo nhiệt trị cao (@tbl:pwp-lab-fits). Trong các giờ ở $\qty{250}{MW}$ trở lên, công suất của CC5B giảm $\qty{0.200}{MW}$ cho mỗi kelvin của không khí, ít hơn nhiều so với mức mà riêng khối lượng riêng của không khí sẽ cho.
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -39,3 +46,9 @@ reviewed_by: ""
 | hiệu suất của chu trình Brayton | $\eta$ | $1 - r_p^{(1-\gamma)/\gamma}$ | 1 |
 | công nén của chu trình Brayton | $w_\mathrm{c}/w_\mathrm{t}$ | $T_2/T_3$ | 1 |
 | tỉ số áp suất tốt nhất | $r_p$ | $(T_3/T_1)^{\gamma/(2(\gamma-1))}$ | 1 |
+| hiệu suất của chu trình hỗn hợp | $\eta$ | $\eta_1 + r\,\eta_2\,(1 - \eta_1)$ | 1 |
+| nhiệt độ trung bình khi $c_p$ không đổi | $\bar T_\mathrm{h}$ | $(T_3 - T_2)/\ln(T_3/T_2)$ | $\mathrm{K}$ |
+| suất tiêu hao nhiệt | $\mathrm{HR}$ | $\qty{3600}{kJ/(kW h)}/\eta$ | $\mathrm{kJ/(kW\,h)}$ |
+| lưu lượng nước làm mát | $\dot m$ | $\dot Q/(c\,\Delta T)$ | $\mathrm{kg/s}$ |
+| hiệu suất của một giờ | $\eta$ | $3{,}6\,P/H$, $P$ tính bằng MW, $H$ tính bằng GJ | 1 |
+| đường nhiên liệu | $H$ | $H_0 + b\,P$ | $\mathrm{GJ}$ |

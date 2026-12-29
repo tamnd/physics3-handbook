@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-13-exr-slant.py in Vietnamese.
+'sender': 'máy phát'
+'receiver': 'máy thu'
+'ionosphere': 'tầng điện li'
+'A sketch, not to scale. A sender on flat ground sends a radio wave up at a slant, at the angle theta 0 from the vertical. The wave goes straight up to the bottom of a shaded layer, the ionosphere. In the layer it bends away from the vertical, turns over at its highest point and comes back down along a mirror path to a receiver far from the sender.': 'Hình phác, không theo tỉ lệ. Một máy phát trên mặt đất phẳng phát một sóng vô tuyến lên xiên, dưới góc theta 0 so với phương thẳng đứng. Sóng đi thẳng lên tới đáy của một lớp được tô màu, tầng điện li. Trong lớp này sóng lệch xa phương thẳng đứng, quay lại ở điểm cao nhất và đi xuống theo một đường đối xứng tới một máy thu ở xa máy phát.'

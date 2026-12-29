@@ -1,0 +1,81 @@
+# E3, chapter 13, fig:lim-prism-spread. A prism of 60 degrees in one of the 26 glasses of SCHOTT of the data set
+# refractive-index (extract/glasses.csv), from their Sellmeier coefficients (eq:lim-sellmeier), computed, not
+# simulated. The reader picks the glass by its number, from the largest Abbe number (1, N-FK51A) to the smallest
+# (26, N-SF66). The ray comes in at the angle of minimum deviation for the d line, theta_1 = asin(n_d sin 30 deg), and
+# the rays of C, d and F leave at their deviations for that incidence; the fan is drawn up to ten times wider, less
+# where it would be too wide (the sentence gives the factor). The readouts give the minimum deviation of d,
+# delta_m = 2 theta_1 - A, and the spread as the text defines it, the difference of the minimum deviations of the F
+# and C lines. The plot below is the spread against V_d of the 26 glasses, with the chosen one marked. The sentence
+# says grazing where the F ray leaves more than 80 degrees from the normal of the face (N-SF66 only), crown where
+# V_d >= 50 and flint elsewhere. At the start, N-BK7 (number 4), the drawing and the plot are the still figure
+# e3-13-prism-spread: theta_1 = 49.32 deg, delta_m = 38.65 deg, spread 0.709 deg, fan drawn ten times wider.
+inputs:
+  - key: g
+    label:
+      en: "Glass, from 1 (N-FK51A, largest <var>V</var><sub>d</sub>) to 26 (N-SF66, smallest)"
+      vi: "Thủy tinh, từ 1 (N-FK51A, <var>V</var><sub>d</sub> lớn nhất) đến 26 (N-SF66, nhỏ nhất)"
+    min: 1
+    max: 26
+    step: 1
+    start: 4
+readout:
+  - key: nd
+    label:
+      en: "index <var>n</var><sub>d</sub>"
+      vi: "chiết suất <var>n</var><sub>d</sub>"
+    unit: ""
+    digits: 5
+  - key: Vd
+    label:
+      en: "Abbe number <var>V</var><sub>d</sub>"
+      vi: "số Abbe <var>V</var><sub>d</sub>"
+    unit: ""
+    digits: 2
+  - key: th1
+    label:
+      en: "angle of incidence <var>θ</var><sub>1</sub>"
+      vi: "góc tới <var>θ</var><sub>1</sub>"
+    unit: "°"
+    digits: 2
+  - key: dev
+    label:
+      en: "minimum deviation of yellow light, <var>δ</var><sub>m</sub>"
+      vi: "góc lệch cực tiểu của ánh sáng vàng, <var>δ</var><sub>m</sub>"
+    unit: "°"
+    digits: 2
+  - key: spread
+    label:
+      en: "spread <var>δ</var><sub>F</sub> − <var>δ</var><sub>C</sub>"
+      vi: "độ tán <var>δ</var><sub>F</sub> − <var>δ</var><sub>C</sub>"
+    unit: "°"
+    digits: 3
+say:
+  crown:
+    en: "{name} lies on the crown side of the line V_d = 50, with V_d = {vdE}. Yellow light is turned by {devE}°, and the F and C rays leave {sprE}° apart. The fan is drawn {gainS} times wider than it is."
+    vi: "{name} nằm ở phía crown của đường V_d = 50, với V_d = {vdV}. Ánh sáng vàng bị lệch {devV}°, và các tia F và C ló ra cách nhau {sprV}°. Chùm tia được vẽ rộng gấp {gainS} lần thực tế."
+  flint:
+    en: "{name} lies on the flint side of the line V_d = 50, with V_d = {vdE}. Yellow light is turned by {devE}°, and the F and C rays leave {sprE}° apart. The fan is drawn {gainS} times wider than it is."
+    vi: "{name} nằm ở phía flint của đường V_d = 50, với V_d = {vdV}. Ánh sáng vàng bị lệch {devV}°, và các tia F và C ló ra cách nhau {sprV}°. Chùm tia được vẽ rộng gấp {gainS} lần thực tế."
+  grazing:
+    en: "{name} turns yellow light by {devE}°. At this incidence the F ray leaves {th4E}° from the normal, nearly along the face of the prism. The minimum deviations of F and C differ by {sprE}°, and the fan is drawn at its true width."
+    vi: "{name} làm ánh sáng vàng lệch {devV}°. Với góc tới này, tia F ló ra lệch {th4V}° so với pháp tuyến, gần như dọc theo mặt lăng kính. Góc lệch cực tiểu của F và C khác nhau {sprV}°, và chùm tia được vẽ đúng độ rộng thật."
+# The values come from the formulas above, computed with Python apart from the JS (~/physics3/m1ch13/f3/limprism_ref.py
+# on server3, which reads glasses.csv itself and also runs figure.js for all 26 glasses: the largest difference is
+# 2e-13). Section 03 and figs/E3/e3-13-prism-spread.py: N-BK7 theta_1 = 49.32 deg, delta_m = 38.65 deg, spread
+# 0.709 deg; N-SF11 3.94 deg; N-FK51A 0.49 deg; N-SF66 9.97 deg, almost 10. The fan is drawn 10 times wider for
+# N-BK7, 7 for N-SF11, 4 for N-SF57 and 1 for N-SF66.
+checks:
+  - in: {}
+    out: {name: N-BK7, nd: 1.5168, Vd: 64.17, n: 1.5168000345005883, th1: 49.32334925264319, dev: 38.64669850528638, spread: 0.7089720320360726, fix: 0.7097334093869492, th4F: 49.815700560541686, gain: 10, gainS: "10", devE: "38.65", devV: "38,65", sprE: "0.709", sprV: "0,709", vdE: "64.17", say: crown}
+  - in: {g: 1}
+    out: {name: N-FK51A, n: 1.4865610802032982, th1: 48.01162217233822, dev: 36.02324434467644, spread: 0.4938095097478765, gain: 10, sprE: "0.494", say: crown}
+  - in: {g: 13}
+    out: {name: N-SSK8, Vd: 49.83, dev: 47.970198439450684, spread: 1.2115489171031584, gain: 10, sprE: "1.21", say: flint}
+  - in: {g: 14}
+    out: {name: N-LAF21, dev: 66.76054861514137, spread: 2.1380051683998005, gain: 10, say: flint}
+  - in: {g: 23}
+    out: {name: N-SF11, n: 1.78471994231005, th1: 63.17131441067606, dev: 66.34262882135212, spread: 3.938525262139322, fix: 4.0012791604908315, gain: 7, gainS: "7", sprE: "3.94", sprV: "3,94", say: flint}
+  - in: {g: 25}
+    out: {name: N-SF57, dev: 74.83572179586966, spread: 5.454328432249582, fix: 5.6250773762880755, gain: 4, say: flint}
+  - in: {g: 26}
+    out: {name: N-SF66, n: 1.922860088411306, th1: 74.03503131932877, dev: 88.07006263865753, spread: 9.966277892337928, fix: 11.638754001899855, th4F: 83.2510008300614, gain: 1, sprE: "9.97", th4E: "83.3", th4V: "83,3", say: grazing}

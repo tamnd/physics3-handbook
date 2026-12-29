@@ -1,0 +1,91 @@
+# E3, chapter 13, fig:lim-sky. The colours of the sky overhead and of the disc of the Sun in a model of clean air
+# (figs/E3/_e3_13d.py), computed, not simulated: one scattering, eq:lim-zenith, the optical depth of der:lim-air
+# with Edlen's index and the factor 1.05 (tau = 0.097 at 550 nm), the air mass m of Kasten and Young, the Sun as a
+# black body at 5772 K; no ozone, dust or multiple scattering. The reader sets the height h of the Sun, 0 to 90
+# degrees. (a) The spectrum of the sky overhead at h (solid) and at 5 degrees (dashed), each scaled to 1 at its top;
+# (b) the squares of the sky overhead and of the Sun for 90, 60, 45, 30, 20, 10, 5, 2 and 0 degrees, sunlight above
+# the air as white and the largest channel 1, with a pair of squares edged in the accent for the colours at h. The
+# readout gives m, the shares t450 and t700 of the sunlight at 450 and 700 nm that reach the ground, e^(-tau m), the
+# top of the spectrum of the sky (1 nm grid) and the brightness Y of the sky overhead relative to the Sun at 90
+# degrees, which falls to 0.33 at 5 degrees and 0.14 at 0: the sky darkens as it pales. The sentence: high for
+# h >= 20, low for 4 <= h < 20, horizon below 4. At the start value h = 60 the plots are the still figure e3-13-sky.
+inputs:
+  - key: h
+    label:
+      en: "Height of the Sun above the horizon, <var>h</var> (°)"
+      vi: "Độ cao của Mặt Trời trên đường chân trời, <var>h</var> (°)"
+    min: 0
+    max: 90
+    step: 0.5
+    start: 60
+readout:
+  - key: m
+    label:
+      en: "air mass <var>m</var>"
+      vi: "khối lượng không khí <var>m</var>"
+    unit: ""
+    digits: 2
+  - key: t450
+    label:
+      en: "share of the sunlight of 450 nm that reaches the ground"
+      vi: "phần ánh sáng Mặt Trời 450 nm tới được mặt đất"
+    unit: ""
+    digits: 3
+  - key: t700
+    label:
+      en: "share of the sunlight of 700 nm that reaches the ground"
+      vi: "phần ánh sáng Mặt Trời 700 nm tới được mặt đất"
+    unit: ""
+    digits: 3
+  - key: peak
+    label:
+      en: "top of the spectrum of the sky overhead"
+      vi: "đỉnh phổ của bầu trời trên đỉnh đầu"
+    unit: "nm"
+    digits: 0
+  - key: bright
+    label:
+      en: "brightness of the sky overhead, relative to the Sun at 90°"
+      vi: "độ sáng của bầu trời trên đỉnh đầu, so với khi Mặt Trời ở 90°"
+    unit: ""
+    digits: 2
+say:
+  high:
+    en: "The Sun is high, and its light crosses little air. The sky overhead is blue, and the disc of the Sun is nearly white."
+    vi: "Mặt Trời ở cao, và ánh sáng của nó đi qua ít không khí. Bầu trời trên đỉnh đầu có màu xanh lam, và đĩa Mặt Trời gần như trắng."
+  low:
+    en: "The sunlight now crosses several air masses and loses much of its blue on the way. The Sun turns yellow and then orange, and the sky overhead grows paler and darker."
+    vi: "Ánh sáng Mặt Trời giờ đi qua vài khối lượng không khí và mất nhiều ánh sáng xanh lam trên đường đi. Mặt Trời ngả sang vàng rồi cam, và bầu trời trên đỉnh đầu nhạt dần và tối dần."
+  horizon:
+    en: "Near the horizon the sunlight crosses more than ten air masses and keeps little of its blue. The Sun is orange red. In this model the sky overhead fades nearly to white; in real air ozone keeps it blue."
+    vi: "Gần đường chân trời, ánh sáng Mặt Trời đi qua hơn mười khối lượng không khí và còn lại rất ít ánh sáng xanh lam. Mặt Trời có màu đỏ cam. Trong mô hình này bầu trời trên đỉnh đầu nhạt gần thành trắng; trong không khí thật, ôzôn giữ cho nó vẫn xanh."
+# The values come from the formulas above, computed with Python apart from the JS (limsky_ref.py, plain math, in
+# ~/physics3/m1ch13/f3 on server3), and checked there against figs/E3/_e3_13d.py: the colours equal its hexcol at the
+# nine heights of the still figure, m its airmass, the top its argmax.
+checks:
+  - in: {}
+    out: {m: 1.153992233363676, t450: 0.7750141170621149, t700: 0.9587979285282066, peak: 380, bright: 0.8679543271249347, sky: "#8BB9FF", sun: "#FFF9E8", say: "high"}
+  - in: {h: 90.0}
+    out: {m: 0.9997119918558381, t450: 0.8018776349543971, t700: 0.964206468378467, peak: 380, bright: 1.0, sky: "#8BB8FF", sun: "#FFFAEB", say: "high"}
+  - in: {h: 75.5}
+    out: {m: 1.0324987591341017, t450: 0.796091908329594, t700: 0.9630545288779983, peak: 380, bright: 0.9670010407616332, sky: "#8BB8FF", sun: "#FFF9EA", say: "high"}
+  - in: {h: 30.0}
+    out: {m: 1.9942928525292503, t450: 0.6437368599738098, t700: 0.9298680596490619, peak: 382, bright: 0.5935381079855702, sky: "#90BEFF", sun: "#FFF4D8", say: "high"}
+  - in: {h: 20.0}
+    out: {m: 2.9031466488031006, t450: 0.5266614773142336, t700: 0.8995598570549742, peak: 396, bright: 0.506482666055348, sky: "#96C3FF", sun: "#FFEFC8", say: "high"}
+  - in: {h: 19.5}
+    out: {m: 2.973368615502722, t450: 0.5185562766246254, t700: 0.8972596454201186, peak: 397, bright: 0.5021958542226418, sky: "#96C3FF", sun: "#FFEFC7", say: "low"}
+  - in: {h: 10.0}
+    out: {m: 5.586035879851202, t450: 0.2911991432532454, t700: 0.8157325721029978, peak: 425, bright: 0.410100628827861, sky: "#A5D1FF", sun: "#FFE29F", say: "low"}
+  - in: {h: 5.0}
+    out: {m: 10.305791327930303, t450: 0.10267705250973629, t700: 0.6867722564648423, peak: 456, bright: 0.3253099505413018, sky: "#BEE4FF", sun: "#FFCB64", say: "low"}
+  - in: {h: 4.0}
+    out: {m: 12.30208325139152, t450: 0.06606782663095198, t700: 0.6385610411824979, peak: 466, bright: 0.2989364896741365, sky: "#C7EBFF", sun: "#FFC24F", say: "low"}
+  - in: {h: 3.5}
+    out: {m: 13.590619621241265, t450: 0.04970433002151975, t700: 0.6092549464430378, peak: 472, bright: 0.28379219476367523, sky: "#CCEFFF", sun: "#FFBD42", say: "horizon"}
+  - in: {h: 2.0}
+    out: {m: 19.43324510757205, t450: 0.013676417938693584, t700: 0.49236128288185477, peak: 492, bright: 0.22879368342321987, sky: "#E2FCFF", sun: "#FFA700", say: "horizon"}
+  - in: {h: 1.0}
+    out: {m: 26.310555068385327, t450: 0.0029943603308016375, t700: 0.3831642603854893, peak: 509, bright: 0.18376191891857807, sky: "#EEFFF9", sun: "#FF9200", say: "horizon"}
+  - in: {h: 0.0}
+    out: {m: 37.91960837783633, t450: 0.00023055215384654648, t700: 0.25093498164448946, peak: 527, bright: 0.13532701018427976, sky: "#F8FFF3", sun: "#FF7400", say: "horizon"}

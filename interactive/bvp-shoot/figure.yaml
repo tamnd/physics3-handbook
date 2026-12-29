@@ -1,0 +1,60 @@
+# Chapter 9, fig:bvp-shoot. Shooting on the energy of the harmonic well psi'' = (x^2 - eps) psi, from x = -6 with
+# psi = 0 and the slope 1e-6, to x = 6 in 1200 RK4 steps, as Example_harmonicShoot (sec:bvp-shooting). The slider
+# sets eps from 0.5 to 7.5 in steps of 0.01. The readout gives log10 |psi(6)| to one decimal and the number of
+# times the shot crosses the axis. The say is fine where |psi(6)| < 10, which on this grid happens only at eps = 1,
+# 3, 5 and 7, mid where psi(6) is large and positive, and coarse where it is large and negative. The check values
+# come from the same RK4 in Python (shoot_path of figs/F5/_f5_09.py).
+inputs:
+  - key: eps
+    label:
+      en: "Energy ε"
+      vi: "Năng lượng ε"
+    min: 0.5
+    max: 7.5
+    step: 0.01
+    start: 1.5
+readout:
+  - key: lgmiss
+    label:
+      en: "log<sub>10</sub> |ψ(6)|"
+      vi: "log<sub>10</sub> |ψ(6)|"
+    digits: 1
+  - key: zeros
+    label:
+      en: "crossings of the axis"
+      vi: "số lần cắt trục"
+    digits: 0
+say:
+  coarse:
+    en: "Beyond the turning point the shot runs off to large negative values. The growing solution has taken over, and its size tells how far the energy is from a level. With k crossings the energy lies between the levels k − 1 and k, counted from 0."
+    vi: "Sau điểm quay lui, phát bắn lao xuống những giá trị âm rất lớn. Nghiệm tăng nhanh đã chiếm ưu thế, và độ lớn của nó cho biết năng lượng còn cách một mức bao xa. Khi phát bắn cắt trục k lần, năng lượng nằm giữa mức k − 1 và mức k, đếm từ 0."
+  mid:
+    en: "Beyond the turning point the shot runs off to large positive values. That does not mean the method has failed: the sign of ψ(6) flips at every level, so an energy where it flips brackets a level."
+    vi: "Sau điểm quay lui, phát bắn vọt lên những giá trị dương rất lớn. Điều đó không có nghĩa là phương pháp đã hỏng: dấu của ψ(6) đổi ở mỗi mức, nên chỗ nào dấu đổi thì chỗ đó kẹp được một mức."
+  fine:
+    en: "The shot falls back to zero at the far wall: the energy is a level. The number of crossings is the number of the level, counted from 0."
+    vi: "Phát bắn quay về 0 ở bức tường bên kia: năng lượng này là một mức. Số lần cắt trục chính là số thứ tự của mức, đếm từ 0."
+checks:
+  # the start, 1.5
+  - in: {}
+    out: {lgmiss: 6.9, zeros: 1, say: coarse}
+  - in: {eps: 0.5}
+    out: {lgmiss: 7.9, zeros: 0, say: mid}
+  - in: {eps: 0.99}
+    out: {lgmiss: 5.7, zeros: 0, say: mid}
+  - in: {eps: 1}
+    out: {lgmiss: -2.2, zeros: 0, say: fine}
+  - in: {eps: 1.01}
+    out: {lgmiss: 5.7, zeros: 1, say: coarse}
+  - in: {eps: 3}
+    out: {lgmiss: -2.9, zeros: 1, say: fine}
+  - in: {eps: 3.01}
+    out: {lgmiss: 3.9, zeros: 2, say: mid}
+  - in: {eps: 5}
+    out: {lgmiss: -3.8, zeros: 2, say: fine}
+  - in: {eps: 6.99}
+    out: {lgmiss: 1.1, zeros: 3, say: coarse}
+  - in: {eps: 7}
+    out: {lgmiss: -4.7, zeros: 3, say: fine}
+  - in: {eps: 7.5}
+    out: {lgmiss: 2.4, zeros: 4, say: mid}
