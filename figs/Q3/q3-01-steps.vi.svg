@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="196.49pt" viewBox="0 0 301.76 196.49">
 <!-- figure q3-01-steps from figs/Q3/q3-01-steps.py, function steps; fig:sym-steps -->
-<metadata id="m3-figure">{"name": "q3-01-steps", "source": "figs/Q3/q3-01-steps.py", "function": "steps", "labels": ["fig:sym-steps"], "sha256": "2d37e219d4ef338a279848689154446d6fbeb327d092fa4cd2d0a6813d74bef7", "sidecar": "8db42717bbbbfe4a9bd0f94641230ec58c28a7481c0a1e782d50d2cdab170b15", "alt": "An arrow of length 1 points to the right from the centre. From its tip three paths lead downwards. One long straight step ends far below, at a distance of 1.86 from the centre. Three steps bend and end at 1.44. Ten small steps follow a thin quarter circle closely and end at 1.13, a little left of straight below. Thin lines join the centre with the three ends, marked N = 1, N = 3 and N = 10."}</metadata>
+<metadata id="m3-figure">{"name": "q3-01-steps", "source": "figs/Q3/q3-01-steps.py", "function": "steps", "labels": ["fig:sym-steps"], "sha256": "80878bc66adc829c7f354f19016b25ca891e63ed91a79097032db7b58a348f29", "sidecar": "017b5c52efc817f719e327ff410d9a1d9e4e01fc474835d647f105cedbdba2b6", "alt": "An arrow of length 1 points to the right from the centre. From its tip three paths lead downwards. One long straight step ends far below, at a distance of 1.86 from the centre. Three steps bend and end at 1.44. Ten small steps follow a thin quarter circle closely and end at 1.13, almost straight below. Thin lines join the centre with the three ends, marked N = 1, N = 3 and N = 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -68,13 +68,13 @@
 <use xlink:href="#glyph-0-3" x="112.628" y="175.064"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="76.914" y="146.65"/>
+<use xlink:href="#glyph-0-1" x="57.059" y="137.046"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="86.689" y="146.65"/>
+<use xlink:href="#glyph-0-2" x="66.834" y="137.046"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="94.97" y="146.65"/>
-<use xlink:href="#glyph-0-4" x="99.129" y="146.65"/>
+<use xlink:href="#glyph-0-0" x="75.116" y="137.046"/>
+<use xlink:href="#glyph-0-4" x="79.274" y="137.046"/>
 </g>
 </svg>
