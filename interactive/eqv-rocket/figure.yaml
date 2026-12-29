@@ -1,0 +1,86 @@
+# R1, chapter 12, fig:eqv-hyperbola. A rocket keeps the proper acceleration a from rest at the Earth, as
+# figs/R1/r1-12-hyperbola.py. With h = c/a in years (and c^2/a in light years), after the time tau of its clock the
+# rocket has the speed beta = tanh(tau/h), the Lorentz factor cosh(tau/h), and in the frame of the Earth the time
+# t = h sinh(tau/h) and the distance x = h (cosh(tau/h) - 1), eq:lrt-rocket. Its world line nears the horizon
+# x = ct - c^2/a: a message sent from the Earth at the time c/a or later never reaches it. The reader sets a in
+# units of g = 9.81 m/s^2 and tau in years. The start, a = g and tau = 1 year, is ex:lrt-rocket-year: 0.775c,
+# 1.187 years and 0.564 light year, past the horizon time 0.968 year.
+inputs:
+  - key: a
+    label:
+      en: "Proper acceleration, <var>a</var>/<var>g</var>"
+      vi: "Gia tốc riêng, <var>a</var>/<var>g</var>"
+    min: 0.5
+    max: 5
+    step: 0.1
+    start: 1
+  - key: tau
+    label:
+      en: "Time of the rocket's clock, <var>τ</var> (years)"
+      vi: "Thời gian theo đồng hồ của tên lửa, <var>τ</var> (năm)"
+    min: 0
+    max: 3
+    step: 0.05
+    start: 1
+readout:
+  - key: horizon
+    label:
+      en: "Last time a message from the Earth can leave, <var>c</var>/<var>a</var>"
+      vi: "Lúc muộn nhất một thông điệp từ Trái Đất còn tới được, <var>c</var>/<var>a</var>"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 3
+  - key: beta
+    label:
+      en: "Speed of the rocket, <var>β</var>"
+      vi: "Tốc độ của tên lửa, <var>β</var>"
+    unit: ""
+    digits: 3
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: t
+    label:
+      en: "Time on the Earth, <var>t</var>"
+      vi: "Thời gian trên Trái Đất, <var>t</var>"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 3
+  - key: x
+    label:
+      en: "Distance from the Earth, <var>x</var>"
+      vi: "Khoảng cách tới Trái Đất, <var>x</var>"
+    unit:
+      en: "light years"
+      vi: "năm ánh sáng"
+    digits: 3
+say:
+  reach:
+    en: "A message that the Earth sends at the time {t} years still reaches the rocket."
+    vi: "Một thông điệp mà Trái Đất gửi đi vào lúc {t} năm vẫn tới được tên lửa."
+  lost:
+    en: "A message that the Earth sends at the time {t} years never reaches the rocket: it leaves after the horizon time {horizon} years."
+    vi: "Một thông điệp mà Trái Đất gửi đi vào lúc {t} năm không bao giờ tới được tên lửa: nó rời đi sau thời điểm chân trời {horizon} năm."
+checks:
+  # the start, computed in Python with c/g = 0.968384 year: ex:lrt-rocket-year
+  - in: {}
+    out: {horizon: 0.968384274728602, beta: 0.7749681530108695, gamma: 1.5822777643582953, t: 1.18744720393279, x: 0.5638686305286996, say: lost}
+  # half a year of the crew, chk:eqv-ready: 0.475c, and the Earth can still reach it
+  - in: {tau: 0.5}
+    out: {beta: 0.4748578536049295, t: 0.5225138825030129, x: 0.13197424000648791, say: reach}
+  # twice the acceleration: the horizon time is halved
+  - in: {a: 2, tau: 1}
+    out: {horizon: 0.484192137364301, beta: 0.9683617999978515, gamma: 4.00720584716537, t: 1.8788713071322836, x: 1.4560654266334239, say: lost}
+  # the same rapidity gives the same speed
+  - in: {a: 5, tau: 0.1}
+    out: {horizon: 0.1936768549457204, beta: 0.4748578536049295, t: 0.10450277650060258, say: reach}
+  # the ends of the sliders
+  - in: {a: 0.5, tau: 3}
+    out: {horizon: 1.936768549457204, beta: 0.913615693082933, t: 4.352076156418187, x: 2.826805663823225, say: lost}
+  - in: {tau: 0}
+    out: {beta: 0.0, gamma: 1.0, t: 0.0, x: 0.0, say: reach}

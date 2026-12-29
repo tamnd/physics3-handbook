@@ -1,0 +1,7 @@
+# The labels of figs/F7/f7-02-comet.py in Vietnamese.
+'$\text{hold-back}\;(\mathrm{arcmin})$': '$\text{độ tụt lại}\;(\mathrm{arcmin})$'
+'observed 3′12″': 'quan sát 3′12″'
+'Tycho''s bound': 'giới hạn của Tycho'
+'a quarter degree at the Moon': 'một phần tư độ ở Mặt Trăng'
+? 'A graph of the hold-back of the comet in minutes of arc, from 0 to 20, against the distance from the Earth in radii of the Earth, from 30 to 1000 on a logarithmic scale. An accent curve falls from left to right through a hollow mark at 52 radii and 15 minutes, labelled a quarter degree at the Moon. A dashed horizontal line at 3.2 minutes is labelled observed 3 minutes 12 seconds. The accent curve meets it at an accent mark at 244 radii. A thin vertical line at 300 radii is labelled Tycho''s bound.'
+: 'Đồ thị độ tụt lại của sao chổi tính bằng phút cung, từ 0 đến 20, theo khoảng cách đến Trái Đất tính bằng bán kính Trái Đất, từ 30 đến 1000 trên thang logarit. Một đường cong màu nhấn đi xuống từ trái sang phải qua một dấu rỗng tại 52 bán kính và 15 phút, ghi một phần tư độ ở Mặt Trăng. Một đường nằm ngang đứt nét tại 3,2 phút ghi quan sát 3 phút 12 giây. Đường cong màu nhấn cắt nó tại một dấu màu nhấn ở 244 bán kính. Một đường thẳng đứng mảnh tại 300 bán kính ghi giới hạn của Tycho.'
