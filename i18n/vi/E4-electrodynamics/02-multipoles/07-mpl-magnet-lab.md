@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một nam châm và hai nam châm"
 source: content/E4-electrodynamics/02-multipoles/07-mpl-magnet-lab.md
-source_hash: "e656b2f3"
+source_hash: "1e913ef2"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,8 +54,8 @@ Hai đĩa neodymi hút nhau sập lại từ cách vài xentimét với lực t�
 $$ \text{one disc:}\quad -2.998(24) ; \qquad \text{pair:}\quad -4.027(51) . $$
 Khi tính cả các điểm ở 3 và \qty{4}{cm}, độ dốc là $-3{,}012(17)$ và $-4{,}06(3)$. Ở \qty{3}{cm} một đĩa vẫn là một lưỡng cực, nhưng cặp đĩa chưa phải là một tứ cực thuần tuý.
 
-*Các mômen.* Khi cố định độ dốc ở $-3$, @eq:mpl-dipole-field trong mặt phẳng của đĩa cho $|B_z| = \mu_0m/4\pi r^3$, và phép khớp từ 5 tới \qty{15}{cm} cho $m = \qty{0.2431(16)}{A.m^2}$. Với một đĩa có thể tích \qty{2.36e-7}{m^3}, giá trị đó ứng với $\mu_0M = \qty{1.30}{T}$, một giá trị bình thường với loại nam châm này. Cặp đĩa là hai lưỡng cực $\pm m$ cách nhau $s$. Trong mặt phẳng, dọc theo đường thẳng đi qua cả hai, hai từ trường $\mu_0m/4\pi(r \mp s/2)^3$ ngược dấu nhau, và hiệu của chúng là
+*Các mômen.* Khi cố định độ dốc ở $-3$, @eq:mpl-dipole-field trong mặt phẳng của đĩa cho $|B_z| = \mu_0m/4\pi r^3$, và phép khớp từ 5 tới \qty{15}{cm} cho $m = \qty{0.2431(15)}{A.m^2}$. Với một đĩa có thể tích \qty{2.36e-7}{m^3}, giá trị đó ứng với $\mu_0M = \qty{1.30}{T}$, một giá trị bình thường với loại nam châm này. Cặp đĩa là hai lưỡng cực $\pm m$ cách nhau $s$. Trong mặt phẳng, dọc theo đường thẳng đi qua cả hai, hai từ trường $\mu_0m/4\pi(r \mp s/2)^3$ ngược dấu nhau, và hiệu của chúng là
 $$ |B_z| = \frac{3\mu_0ms}{4\pi r^4}\left(1 + \frac{5}{6}\,\frac{s^2}{r^2} + \cdots\right) . $$ {#eq:mpl-lab-pair}
-Khớp số hạng đầu với độ dốc cố định ở $-4$ cho $ms = \qty{2.49(7)e-3}{A.m^3}$, và kết hợp với mômen của một đĩa cho $s = \qty{1.02(3)}{cm}$. Hai đĩa chạm nhau, nên tâm của chúng cách nhau \qty{1.0}{cm}.
+Khớp số hạng đầu với độ dốc cố định ở $-4$ cho $ms = \qty{2.49(3)e-3}{A.m^3}$, và kết hợp với mômen của một đĩa cho $s = \qty{1.02(1)}{cm}$. Phép khớp ấy bỏ qua số hạng tiếp theo của @eq:mpl-lab-pair, bằng 3,3 % ở \qty{5}{cm}. Khi tính cả số hạng đó, phép khớp cho $ms = \qty{2.44(3)e-3}{A.m^3}$ và $s = \qty{1.00(1)}{cm}$. Hai đĩa chạm nhau, nên tâm của chúng cách nhau \qty{1.0}{cm}.
 
 *Bài thực hành cho thấy gì.* Từ 3 tới \qty{15}{cm}, một đĩa là một lưỡng cực, còn cặp đĩa là một tứ cực. Như @sec:mpl-expansion đã nói, mômen dẫn đầu quyết định luỹ thừa, và độ dốc chuyển từ $-3$ sang $-4$ khi mômen lưỡng cực bị triệt tiêu. Với $m$ đo được và $s = \qty{1.0}{cm}$, số hạng đầu của @eq:mpl-lab-pair cho 116,7, 7,29 và \qty{1.44}{\micro T} ở 5, 10 và \qty{15}{cm}, so với các số đọc 119,1, 7,4 và 1,2. Ở \qty{3}{cm} nó cho \qty{900}{\micro T}, còn cặp đĩa cho số đọc 992,6, cao hơn 10 %. Số hạng tiếp theo của @eq:mpl-lab-pair, $\tfrac{5}{6}(s/r)^2$, bằng 9,3 % ở \qty{3}{cm}: các mômen bậc cao của cặp đĩa hiện ra ở gần và tắt nhanh. Ở \qty{6.3}{cm} cặp đĩa tạo ra \qty{45.8}{\micro T}, bằng từ trường của Trái Đất ở Hà Nội. Một đĩa làm được điều đó ở \qty{8.1}{cm}. Một cặp có tầm với ngắn. Đó là lí do một nam châm tủ lạnh dẻo được từ hoá thành những dải hẹp ngược dấu nhau: nó bám chặt vào cửa tủ mà hầu như không hút một cái ghim ở cách một xentimét. Trong phần mở rộng, từ trường chính xác của một đĩa ở ngang độ cao tâm của nó bằng 1,113 lần từ trường lưỡng cực ở \qty{1.5}{cm}. Nó bằng 1,062 lần ở \qty{2}{cm} và 1,027 lần ở \qty{3}{cm}. Ở đó kích thước của đĩa, \qty{1}{cm}, không còn nhỏ so với khoảng cách (@sec:mpl-magnetic). Ở \qty{1.5}{cm} phần vượt là \qty{0.8}{mT}, bằng hai bước của Arduino với một cảm biến \qty{14}{mV/mT}, nên cần lấy trung bình nhiều số đọc mới thấy được.

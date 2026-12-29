@@ -41,7 +41,7 @@ A flattened Earth has $C > A$ and $Q_{zz} < 0$, like the oblate nuclei of @sec:m
 The Moon, of mass $M'$ at the distance $d$, pulls on each part of the Earth. Expand its potential about the centre of the Earth. The first term that varies is a uniform field $GM'/d^2$ toward the Moon, \qty{3.32e-5}{m/s^2}. It pulls every part of the Earth alike, so the Earth falls round the common centre of mass, and a body on the Earth does not feel it. What is left is the gradient of the field, the tidal field. At the distance $R$ from the centre of the Earth, on the line to the Moon, it is $2GM'R/d^3$, pointing away from the centre on both sides. Across that line it is $GM'R/d^3$, pointing in (@fig:mpl-tide). This pattern is the field of a quadrupole, the second derivatives of the potential of the Moon. At the surface it is \qty{1.10e-6}{m/s^2} along the line, a thirtieth of the uniform pull.
 
 ::: figure fig:mpl-tide {fig=e4-02-tide width=1}
-The tidal field of the Moon across the Earth, seen from above the pole. (a) The pull of the Moon at points of the Earth (grey arrows), stronger on the near side. (b) The same with the pull at the centre taken away: the tidal field, out along the line to the Moon on both sides and in across it. The stretched ocean is drawn far too large (accent). The Earth turns under the two bulges, and a coast meets two high waters in each turn.
+The tidal field of the Moon across the Earth, seen from above the pole. (a) The pull of the Moon at points of the Earth (grey arrows), stronger on the near side, with the Moon drawn far too close. (b) The same with the pull at the centre taken away: the tidal field, out along the line to the Moon on both sides and in across it. The stretched ocean is drawn far too large (accent). The Earth turns under the two bulges, and a coast meets two high waters in each turn.
 :::
 
 The tidal field stretches the oceans along the line to the Moon into two bulges. The Earth turns under them once a day while the Moon moves on, so most coasts see two high waters about every 24 hours and 50 minutes. The Sun makes a tidal field too, \qty{5.05e-7}{m/s^2}, 0.46 of the Moon's. Its mass is far larger, but it is far farther away, and the tidal field falls as $1/d^3$. At new and full moon the two fields line up and the tides are large; at the quarters they are at right angles and the tides are small.
@@ -57,7 +57,7 @@ $$ \Omega_\mathrm{p} = \frac{\text{torque}}{C\omega\sin\varepsilon} = \frac{3}{2
 The points where the equator crosses the path of the Sun, the equinoxes, move round with it, and so this turn is called the precession of the equinoxes.
 
 ::: figure fig:mpl-precession {fig=e4-02-precession width=1}
-The precession of the equinoxes. (a) The Earth with its bulge drawn far too large, tilted by $\varepsilon$ from the normal of its orbit. The Sun pulls harder on the near half of the bulge, and the torque tries to turn the equator into the plane of the orbit. (b) The angular momentum $C\omega$ turns round the normal of the orbit on a cone of half-angle $\varepsilon$, once in about 25 800 years.
+The precession of the equinoxes. (a) The Earth with its bulge drawn far too large and the Sun far too close, tilted by $\varepsilon$ from the normal of its orbit. The Sun pulls harder on the near half of the bulge, and the torque tries to turn the equator into the plane of the orbit. (b) The angular momentum $C\omega$ turns round the normal of the orbit on a cone of half-angle $\varepsilon$, once in about 25 800 years.
 :::
 
 ::: example ex:mpl-equinoxes (The precession of the equinoxes)
@@ -67,7 +67,7 @@ Find the rate of @eq:mpl-precession caused by the Sun, and then by the Moon, in 
 
 *Solution.* For the Sun,
 $$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{2.449e-12}{rad/s} . $$
-In a year of \qty{3.156e7}{s} that is \qty{7.73e-5}{rad}, or 15.9 arcseconds. For the Moon, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, which is 2.18 times $n^2$. The Moon is small, but it is close. Its rate is 2.18 times that of the Sun, 34.7 arcseconds a year. The orbit of the Moon is tilted by \qty{5.1}{°} from that of the Earth, which lowers its part by about 1 %, to 34.5 arcseconds. Together they give 50.4 arcseconds a year.
+In a year of \qty{3.156e7}{s} that is \qty{7.73e-5}{rad}, or 15.9 arcseconds. For the Moon, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, which is 2.18 times $n^2$. The Moon is small, but it is close. Its rate is 2.18 times that of the Sun, 34.7 arcseconds a year. The orbit of the Moon is tilted by \qty{5.1}{°} from that of the Earth, which lowers its part by 1.2 %, and it is not quite a circle, which raises it by 0.5 %, to 34.5 arcseconds. Together they give 50.4 arcseconds a year.
 
 *Check.* The measured precession is 50.29 arcseconds a year [@capitaine2003], and the pulls of the planets account for a tenth of an arcsecond of the difference. A full turn of 1 296 000 arcseconds takes about 25 800 years. Hipparchus found the shift of the stars against the equinoxes some 2100 years ago, by comparing his positions with those of astronomers 150 years before him, a shift of about two degrees.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Các mômen trong trường
 source: content/E4-electrodynamics/02-multipoles/06-mpl-interaction.md
-source_hash: "dd600415"
+source_hash: "dadaf666"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Trái Đất dẹt có $C > A$ và $Q_{zz} < 0$, giống các hạt nhân dạng
 Mặt Trăng, có khối lượng $M'$ và ở khoảng cách $d$, kéo từng phần của Trái Đất. Khai triển thế của nó quanh tâm Trái Đất. Số hạng biến thiên đầu tiên là một trường đều $GM'/d^2$ hướng về Mặt Trăng, bằng \qty{3.32e-5}{m/s^2}. Trường này kéo mọi phần của Trái Đất như nhau, nên Trái Đất rơi quanh khối tâm chung, và một vật trên Trái Đất không cảm nhận được nó. Phần còn lại là gradien của trường, tức trường thủy triều. Ở khoảng cách $R$ tính từ tâm Trái Đất, trên đường thẳng tới Mặt Trăng, trường này bằng $2GM'R/d^3$, hướng ra xa tâm ở cả hai phía. Theo phương vuông góc với đường thẳng đó, nó bằng $GM'R/d^3$, hướng vào trong (@fig:mpl-tide). Dạng này là trường của một tứ cực, tức các đạo hàm bậc hai của thế của Mặt Trăng. Ở mặt đất, nó bằng \qty{1.10e-6}{m/s^2} dọc theo đường thẳng, bằng một phần ba mươi trường kéo đều.
 
 ::: figure fig:mpl-tide {fig=e4-02-tide width=1}
-Trường thủy triều của Mặt Trăng trên Trái Đất, nhìn từ phía trên cực. (a) Lực kéo của Mặt Trăng tại các điểm của Trái Đất (mũi tên màu xám), mạnh hơn ở phía gần. (b) Như (a), nhưng đã trừ đi lực kéo tại tâm: đó là trường thủy triều, hướng ra ngoài dọc theo đường thẳng tới Mặt Trăng ở cả hai phía và hướng vào trong theo phương vuông góc. Đại dương bị kéo dài được vẽ phóng đại rất nhiều (màu nhấn). Trái Đất quay bên dưới hai chỗ phình, và một bờ biển gặp hai lần nước lớn trong mỗi vòng quay.
+Trường thủy triều của Mặt Trăng trên Trái Đất, nhìn từ phía trên cực. (a) Lực kéo của Mặt Trăng tại các điểm của Trái Đất (mũi tên màu xám), mạnh hơn ở phía gần, với Mặt Trăng được vẽ gần hơn thực tế rất nhiều. (b) Như (a), nhưng đã trừ đi lực kéo tại tâm: đó là trường thủy triều, hướng ra ngoài dọc theo đường thẳng tới Mặt Trăng ở cả hai phía và hướng vào trong theo phương vuông góc. Đại dương bị kéo dài được vẽ phóng đại rất nhiều (màu nhấn). Trái Đất quay bên dưới hai chỗ phình, và một bờ biển gặp hai lần nước lớn trong mỗi vòng quay.
 :::
 
 Trường thủy triều kéo dài các đại dương dọc theo đường thẳng tới Mặt Trăng thành hai chỗ phình. Trái Đất quay bên dưới chúng mỗi ngày một vòng trong khi Mặt Trăng tiếp tục di chuyển, nên phần lớn các bờ biển có hai lần nước lớn trong khoảng 24 giờ 50 phút. Mặt Trời cũng tạo ra một trường thủy triều, \qty{5.05e-7}{m/s^2}, bằng 0,46 lần trường của Mặt Trăng. Khối lượng của Mặt Trời lớn hơn nhiều, nhưng nó ở xa hơn nhiều, và trường thủy triều giảm theo $1/d^3$. Vào lúc trăng non và trăng tròn, hai trường cùng phương và thủy triều lớn; vào lúc trăng thượng huyền và hạ huyền, chúng vuông góc với nhau và thủy triều nhỏ.
@@ -61,7 +61,7 @@ $$ \Omega_\mathrm{p} = \frac{\text{mômen lực}}{C\omega\sin\varepsilon} = \fra
 Các điểm mà xích đạo cắt đường đi của Mặt Trời, tức các điểm phân, quay theo trục, nên chuyển động quay này được gọi là tuế sai của các điểm phân.
 
 ::: figure fig:mpl-precession {fig=e4-02-precession width=1}
-Tuế sai của các điểm phân. (a) Trái Đất với chỗ phình được vẽ phóng đại rất nhiều, nghiêng một góc $\varepsilon$ so với pháp tuyến của quỹ đạo. Mặt Trời kéo nửa gần của chỗ phình mạnh hơn, và mômen lực tìm cách quay xích đạo về trùng với mặt phẳng quỹ đạo. (b) Mômen động lượng $C\omega$ quay quanh pháp tuyến của quỹ đạo trên một mặt nón có nửa góc ở đỉnh bằng $\varepsilon$, mỗi vòng mất khoảng 25 800 năm.
+Tuế sai của các điểm phân. (a) Trái Đất với chỗ phình được vẽ phóng đại rất nhiều và Mặt Trời được vẽ gần hơn thực tế rất nhiều, nghiêng một góc $\varepsilon$ so với pháp tuyến của quỹ đạo. Mặt Trời kéo nửa gần của chỗ phình mạnh hơn, và mômen lực tìm cách quay xích đạo về trùng với mặt phẳng quỹ đạo. (b) Mômen động lượng $C\omega$ quay quanh pháp tuyến của quỹ đạo trên một mặt nón có nửa góc ở đỉnh bằng $\varepsilon$, mỗi vòng mất khoảng 25 800 năm.
 :::
 
 ::: example ex:mpl-equinoxes (Tuế sai của các điểm phân)
@@ -71,7 +71,7 @@ Tìm tốc độ theo @eq:mpl-precession do Mặt Trời gây ra, rồi do Mặt
 
 *Lời giải.* Với Mặt Trời,
 $$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{2.449e-12}{rad/s} . $$
-Trong một năm dài \qty{3.156e7}{s}, con số đó là \qty{7.73e-5}{rad}, tức 15,9 giây cung. Với Mặt Trăng, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, bằng 2,18 lần $n^2$. Mặt Trăng nhỏ, nhưng nó ở gần. Tốc độ do nó gây ra bằng 2,18 lần tốc độ do Mặt Trời gây ra, tức 34,7 giây cung mỗi năm. Quỹ đạo của Mặt Trăng nghiêng \qty{5.1}{°} so với quỹ đạo của Trái Đất, nên phần của nó giảm khoảng 1 %, còn 34,5 giây cung. Cộng lại, hai thiên thể cho 50,4 giây cung mỗi năm.
+Trong một năm dài \qty{3.156e7}{s}, con số đó là \qty{7.73e-5}{rad}, tức 15,9 giây cung. Với Mặt Trăng, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, bằng 2,18 lần $n^2$. Mặt Trăng nhỏ, nhưng nó ở gần. Tốc độ do nó gây ra bằng 2,18 lần tốc độ do Mặt Trời gây ra, tức 34,7 giây cung mỗi năm. Quỹ đạo của Mặt Trăng nghiêng \qty{5.1}{°} so với quỹ đạo của Trái Đất, làm phần của nó giảm 1,2 %, và quỹ đạo ấy không hẳn là một đường tròn, làm phần ấy tăng 0,5 %, còn 34,5 giây cung. Cộng lại, hai thiên thể cho 50,4 giây cung mỗi năm.
 
 *Kiểm tra.* Tuế sai đo được là 50,29 giây cung mỗi năm [@capitaine2003], và lực kéo của các hành tinh giải thích một phần mười giây cung trong độ chênh lệch. Một vòng trọn 1 296 000 giây cung mất khoảng 25 800 năm. Hipparchus đã phát hiện sự dịch chuyển của các ngôi sao so với các điểm phân cách đây khoảng 2100 năm, một độ dịch khoảng hai độ. Ông tìm ra nó bằng cách so các vị trí ông đo với vị trí do các nhà thiên văn 150 năm trước ông ghi lại.
 :::
