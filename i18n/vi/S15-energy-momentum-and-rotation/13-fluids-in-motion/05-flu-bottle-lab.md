@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: nước chảy từ chai"
 source: content/S15-energy-momentum-and-rotation/13-fluids-in-motion/05-flu-bottle-lab.md
-source_hash: "00000000"
+source_hash: "de8c8f56"
 translator: agent
 reviewed_by: ""
 ---

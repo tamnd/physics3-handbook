@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/13-fluids-in-motion/summary.md
-source_hash: "00000000"
+source_hash: "898765a9"
 translator: agent
 reviewed_by: ""
 ---

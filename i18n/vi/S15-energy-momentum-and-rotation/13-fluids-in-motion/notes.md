@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/13-fluids-in-motion/notes.md
-source_hash: "00000000"
+source_hash: "dd6b27d7"
 translator: agent
 reviewed_by: ""
 ---

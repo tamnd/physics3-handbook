@@ -74,8 +74,8 @@ A second group repeats the lab of @sec:flu-bottle-lab with a bottle of \qty{2}{L
 : The ranges of the three jets of the taller bottle. Simulated readings. {#tbl:flu-exr-tall}
 :::
 
-::: exercise exr:flu-lab-tilt (A hole drilled at a slant) {level=3 kind=derivation}
-A hole drilled at a slant gives a jet that leaves at a small angle $\theta$ above the horizontal, at the speed $v = \sqrt{2gh}$. The hole is at the height $H$ above the tray. Take $\theta$ in radians, so small that $\cos\theta \approx 1$ and $\sin\theta \approx \theta$. (a) Show that the jet falls to the tray in the time $t \approx t_0 + v\theta/g$, where $t_0 = \sqrt{2H/g}$ is the time for a level jet. (b) Show that the range is $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Find the share by which a slant of \qty{2}{°} up lengthens each jet of @sec:flu-bottle-lab. For the bottom hole, compare the result with the exact range of \qty{35.1}{cm}. (d) Say which hole needs the most care when you drill it.
+::: exercise exr:flu-lab-tilt (A slanted hole) {level=3 kind=derivation}
+A hole made at a slant gives a jet that leaves at a small angle $\theta$ above the horizontal, at the speed $v = \sqrt{2gh}$. The hole is at the height $H$ above the tray. Take $\theta$ in radians, so small that $\cos\theta \approx 1$ and $\sin\theta \approx \theta$. (a) Show that the jet falls to the tray in the time $t \approx t_0 + v\theta/g$, where $t_0 = \sqrt{2H/g}$ is the time for a level jet. (b) Show that the range is $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Find the share by which a slant of \qty{2}{°} up lengthens each jet of @sec:flu-bottle-lab. For the bottom hole, compare the result with the exact range of \qty{35.1}{cm}. (d) Say which hole needs the most care when you make it.
 :::
 
 ## Misconceptions

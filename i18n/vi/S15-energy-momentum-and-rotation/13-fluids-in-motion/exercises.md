@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/13-fluids-in-motion/exercises.md
-source_hash: "00000000"
+source_hash: "cee47977"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,8 +78,8 @@ Một nhóm thứ hai làm lại bài thực hành ở @sec:flu-bottle-lab với
 : Tầm xa của ba tia nước từ chai cao hơn. Số đọc mô phỏng. {#tbl:flu-exr-tall}
 :::
 
-::: exercise exr:flu-lab-tilt (Lỗ khoan nghiêng) {level=3 kind=derivation}
-Một lỗ khoan nghiêng cho tia nước ra khỏi lỗ theo một góc nhỏ $\theta$ phía trên phương ngang, với tốc độ $v = \sqrt{2gh}$. Lỗ ở độ cao $H$ trên khay. Lấy $\theta$ theo radian, nhỏ tới mức $\cos\theta \approx 1$ và $\sin\theta \approx \theta$. (a) Chứng tỏ rằng tia nước rơi xuống khay trong thời gian $t \approx t_0 + v\theta/g$, trong đó $t_0 = \sqrt{2H/g}$ là thời gian rơi của tia nước nằm ngang. (b) Chứng tỏ rằng tầm xa là $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Lỗ nghiêng chếch lên \qty{2}{°}. Tìm xem khi đó mỗi tia nước ở @sec:flu-bottle-lab dài thêm bao nhiêu phần. Với lỗ dưới, so sánh kết quả với tầm xa chính xác \qty{35.1}{cm}. (d) Cho biết lỗ nào cần khoan cẩn thận nhất.
+::: exercise exr:flu-lab-tilt (Lỗ dùi nghiêng) {level=3 kind=derivation}
+Một lỗ dùi nghiêng cho tia nước ra khỏi lỗ theo một góc nhỏ $\theta$ phía trên phương ngang, với tốc độ $v = \sqrt{2gh}$. Lỗ ở độ cao $H$ trên khay. Lấy $\theta$ theo radian, nhỏ tới mức $\cos\theta \approx 1$ và $\sin\theta \approx \theta$. (a) Chứng tỏ rằng tia nước rơi xuống khay trong thời gian $t \approx t_0 + v\theta/g$, trong đó $t_0 = \sqrt{2H/g}$ là thời gian rơi của tia nước nằm ngang. (b) Chứng tỏ rằng tầm xa là $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Lỗ nghiêng chếch lên \qty{2}{°}. Tìm xem khi đó mỗi tia nước ở @sec:flu-bottle-lab dài thêm bao nhiêu phần. Với lỗ dưới, so sánh kết quả với tầm xa chính xác \qty{35.1}{cm}. (d) Cho biết lỗ nào cần dùi cẩn thận nhất.
 :::
 
 ## Các quan niệm sai
