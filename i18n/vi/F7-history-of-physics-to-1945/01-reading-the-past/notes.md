@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/notes.md
-source_hash: "0522ef69"
+source_hash: "8dd3a752"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Các ghi chép cổ vẫn được dùng trong vật lí. Stephenson, Morrison v
 
 ## Sách đọc thêm
 
-Bản dịch của Toomer là văn bản tiếng Anh của toàn bộ Almagest [@ptolemy1998]. Ấn bản của Peters và Knobel, với các bảng đối chiếu bản chép tay, thuộc phạm vi công cộng và có thể đọc trực tuyến [@peters1915]. Ấn bản tiếng Hy Lạp và tiếng Pháp của Halma cũng vậy [@ptolemy1816].
+Bản dịch của Toomer là văn bản tiếng Anh của toàn bộ Almagest [@ptolemy1998]. Ấn bản của Peters và Knobel, với các bảng đối chiếu bản chép tay, thuộc phạm vi công cộng và có thể đọc trực tuyến [@peters1915]. Ấn bản tiếng Hy Lạp và tiếng Pháp của Halma cũng vậy [@ptolemy1816]. Tập thứ ba của bộ *Base du système métrique décimal* của Delambre cũng thuộc phạm vi công cộng [@delambre1810]. Nó chứa các báo cáo của uỷ ban về mét mà @sec:rdp-old-numbers đọc.
 
 ## Thảo luận
 
@@ -30,6 +30,9 @@ Bản dịch của Toomer là văn bản tiếng Anh của toàn bộ Almagest [
 - Một nhà sử học thấy mọi hoàng kinh của một danh mục đều lệch gần như cùng một lượng. Hãy nêu ba nguyên nhân khác nhau có thể gây ra điều này, và cho biết bằng chứng nào sẽ phân biệt được chúng.
 - Gọi một danh mục là "chép lại" có công bằng không, nếu tác giả của nó đã dịch các vị trí cũ theo một tốc độ mà ông tin là đúng? Bạn cần biết những gì để quyết định?
 - Bạn sẽ tin nguồn nào hơn về thời điểm của một sự kiện trong quá khứ: một lá thư viết ngay tuần đó, hay một cuốn sử cẩn thận viết năm mươi năm sau? Câu trả lời có phụ thuộc vào sự kiện không?
+- Lập luận của Ptolemy chống một Trái Đất quay là hợp lí với các tiền đề của thời ông. Hãy nêu một quan điểm của ngày nay dựa trên một tiền đề mà một thời đại sau có thể thay đổi. Bằng chứng nào sẽ thay đổi nó?
+- Uỷ ban in khối lượng của một pied khối nước đến từng grain, dù họ đã tính ra khối lượng ấy. Khi nào thì in một con số tính được với nhiều chữ số hơn mọi phép đo có thể cho là công bằng?
+- Hãy nghĩ về một phép đo mà bạn biết câu chuyện của nó. Ai đã làm các dụng cụ, chép các con số hay làm các phép tính? Bạn sẽ tìm tên họ ở đâu?
 
 ## Đi tiếp đến đâu
 

@@ -1,0 +1,7 @@
+title: Boundary value problems
+budget: 38
+concepts: [uniqueness-theorem, earnshaw-theorem]
+figures: [e4-01-opening, e4-01-predict, e4-01-paul, e4-01-corner, e4-01-sphere, e4-01-wires, e4-01-power-line, e4-01-box, e4-01-leak, e4-01-exr-ring, e4-01-exr-shell, e4-01-exr-spark]
+sims: []
+data: []
+sources: [griffiths2017, jackson1999, purcell2013, earnshaw1842, paul1990, icnirp2010, green1828, thomson1845, faraday1843, peek1929]

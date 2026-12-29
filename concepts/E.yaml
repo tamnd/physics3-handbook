@@ -2082,7 +2082,7 @@
   term:
     en: spectrometer calibration
     vi: hiệu chuẩn máy quang phổ
-  home: E3/12-gratings
+  home: E3/12-gratings/04-grt-spectrometer
   prerequisites: [grating-equation]
 - id: lorentz-oscillator-model
   term:
@@ -2140,3 +2140,307 @@
     vi: tần số plasma
   home: E3/13-light-in-matter
   prerequisites: [lorentz-oscillator-model]
+# E4 Electrodynamics
+# The ideas of E4 (docs/plan/volumes/E4.md). Each home is a chapter folder until the chapter is written. E1 keeps the
+# fields in matter, the method of images and the Poynting vector, E3 the optics of media, F4 the methods, M2 the
+# cut-off frequency and the quality factor, Q1 Larmor's formula and the cross section, and R1 the four-vectors.
+- id: uniqueness-theorem
+  term:
+    en: uniqueness theorem
+    vi: định lí duy nhất
+  forms:
+    en: [uniqueness theorems]
+  home: E4/01-boundary-values/01-bnd-uniqueness
+  prerequisites: [laplace-equation, poisson-equation, conductor]
+- id: earnshaw-theorem
+  term:
+    en: "Earnshaw's theorem"
+    vi: định lí Earnshaw
+  forms:
+    en: [Earnshaw theorem]
+  home: E4/01-boundary-values/01-bnd-uniqueness
+  prerequisites: [laplace-equation, stable-equilibrium]
+- id: electric-quadrupole-moment
+  term:
+    en: electric quadrupole moment
+    vi: mômen tứ cực điện
+  forms:
+    en: [electric quadrupole moments, quadrupole moment, quadrupole moments]
+  home: E4/02-multipoles
+  prerequisites: [electric-dipole, multipole-expansion-method]
+- id: polarizability
+  term:
+    en: polarizability
+    vi: độ phân cực hoá
+  forms:
+    en: [polarizabilities]
+  home: E4/03-fields-in-matter
+  prerequisites: [electric-dipole, polarization-density]
+- id: linear-medium
+  term:
+    en: linear medium
+    vi: môi trường tuyến tính
+  forms:
+    en: [linear media, linear dielectric]
+  home: E4/03-fields-in-matter
+  prerequisites: [electric-susceptibility, polarization-density]
+- id: clausius-mossotti-relation
+  term:
+    en: Clausius-Mossotti relation
+    vi: hệ thức Clausius-Mossotti
+  home: E4/03-fields-in-matter
+  prerequisites: [polarizability, dielectric-constant]
+- id: demagnetizing-factor
+  term:
+    en: demagnetizing factor
+    vi: hệ số khử từ
+  forms:
+    en: [demagnetizing factors]
+  home: E4/03-fields-in-matter
+  prerequisites: [magnetization, magnetic-field-strength]
+- id: vector-potential
+  term:
+    en: vector potential
+    vi: thế vectơ
+  forms:
+    en: [vector potentials]
+  home: E4/04-vector-potential
+  prerequisites: [magnetic-field, current-density]
+- id: gauge-transformation
+  term:
+    en: gauge transformation
+    vi: phép biến đổi chuẩn
+  forms:
+    en: [gauge transformations]
+  home: E4/04-vector-potential
+  prerequisites: [vector-potential, electric-potential]
+- id: coulomb-gauge
+  term:
+    en: Coulomb gauge
+    vi: chuẩn Coulomb
+  home: E4/04-vector-potential
+  prerequisites: [gauge-transformation]
+- id: magnetic-scalar-potential
+  term:
+    en: magnetic scalar potential
+    vi: thế vô hướng từ
+  home: E4/04-vector-potential
+  prerequisites: [magnetic-field-strength]
+- id: surface-current
+  term:
+    en: surface current
+    vi: dòng điện mặt
+  forms:
+    en: [surface currents, surface current density]
+  home: E4/04-vector-potential
+  prerequisites: [current-density]
+- id: maxwell-stress-tensor
+  term:
+    en: Maxwell stress tensor
+    vi: tenxơ ứng suất Maxwell
+  home: E4/05-conservation
+  prerequisites: [stress, electric-field, magnetic-field]
+- id: field-momentum
+  term:
+    en: momentum of the field
+    vi: động lượng của trường
+  forms:
+    en: [field momentum]
+  home: E4/05-conservation
+  prerequisites: [momentum, poynting-vector]
+- id: field-angular-momentum
+  term:
+    en: angular momentum of the field
+    vi: mômen động lượng của trường
+  forms:
+    en: [field angular momentum]
+  home: E4/05-conservation
+  prerequisites: [angular-momentum, field-momentum]
+- id: hidden-momentum
+  term:
+    en: hidden momentum
+    vi: động lượng ẩn
+  home: E4/05-conservation
+  prerequisites: [field-momentum, magnetic-dipole-moment]
+- id: skin-depth
+  term:
+    en: skin depth
+    vi: độ sâu thấm
+  forms:
+    en: [skin depths]
+  home: E4/06-waves-in-media
+  prerequisites: [conductivity, electromagnetic-wave]
+- id: waveguide-mode
+  term:
+    en: waveguide mode
+    vi: mode của ống dẫn sóng
+  forms:
+    en: [waveguide modes]
+  home: E4/07-waveguides
+  prerequisites: [electromagnetic-wave, normal-mode]
+- id: transverse-electric-mode
+  term:
+    en: transverse electric mode
+    vi: mode điện ngang
+  forms:
+    en: [TE mode, TE modes]
+  home: E4/07-waveguides
+  prerequisites: [waveguide-mode]
+- id: transverse-magnetic-mode
+  term:
+    en: transverse magnetic mode
+    vi: mode từ ngang
+  forms:
+    en: [TM mode, TM modes]
+  home: E4/07-waveguides
+  prerequisites: [waveguide-mode]
+- id: cavity-resonance
+  term:
+    en: cavity resonance
+    vi: cộng hưởng hốc
+  forms:
+    en: [cavity resonances]
+  home: E4/07-waveguides
+  prerequisites: [waveguide-mode, resonance]
+- id: transmission-line
+  term:
+    en: transmission line
+    vi: đường truyền
+  forms:
+    en: [transmission lines]
+  home: E4/07-waveguides
+  prerequisites: [capacitance, inductance, electromagnetic-wave]
+- id: characteristic-impedance
+  term:
+    en: characteristic impedance
+    vi: tổng trở đặc trưng
+  home: E4/07-waveguides
+  prerequisites: [transmission-line, impedance]
+- id: lorenz-gauge
+  term:
+    en: Lorenz gauge
+    vi: chuẩn Lorenz
+  home: E4/08-retarded-potentials
+  prerequisites: [gauge-transformation]
+- id: retarded-time
+  term:
+    en: retarded time
+    vi: thời điểm trễ
+  home: E4/08-retarded-potentials
+  prerequisites: [speed-of-light]
+- id: retarded-potential
+  term:
+    en: retarded potential
+    vi: thế trễ
+  forms:
+    en: [retarded potentials]
+  home: E4/08-retarded-potentials
+  prerequisites: [retarded-time, lorenz-gauge, retarded-response]
+- id: jefimenko-equations
+  term:
+    en: "Jefimenko's equations"
+    vi: phương trình Jefimenko
+  forms:
+    en: [Jefimenko equations]
+  home: E4/08-retarded-potentials
+  prerequisites: [retarded-potential]
+- id: lienard-wiechert-potential
+  term:
+    en: Liénard-Wiechert potential
+    vi: thế Liénard-Wiechert
+  forms:
+    en: [Liénard-Wiechert potentials]
+  home: E4/08-retarded-potentials
+  prerequisites: [retarded-potential]
+- id: electric-dipole-radiation
+  term:
+    en: electric dipole radiation
+    vi: bức xạ lưỡng cực điện
+  home: E4/09-radiation
+  prerequisites: [electric-dipole, larmor-formula]
+- id: magnetic-dipole-radiation
+  term:
+    en: magnetic dipole radiation
+    vi: bức xạ lưỡng cực từ
+  home: E4/09-radiation
+  prerequisites: [magnetic-dipole-moment, electric-dipole-radiation]
+- id: radiation-resistance
+  term:
+    en: radiation resistance
+    vi: điện trở bức xạ
+  home: E4/09-radiation
+  prerequisites: [electric-dipole-radiation, resistance]
+- id: directivity
+  term:
+    en: directivity
+    vi: độ định hướng
+  home: E4/10-antennas
+  prerequisites: [electric-dipole-radiation]
+- id: antenna-gain
+  term:
+    en: antenna gain
+    vi: độ lợi anten
+  forms:
+    en: [gain of an antenna]
+  home: E4/10-antennas
+  prerequisites: [directivity]
+- id: half-wave-dipole
+  term:
+    en: half-wave dipole
+    vi: anten lưỡng cực nửa sóng
+  forms:
+    en: [half-wave dipoles]
+  home: E4/10-antennas
+  prerequisites: [electric-dipole-radiation, radiation-resistance]
+- id: array-factor
+  term:
+    en: array factor
+    vi: hệ số mảng
+  home: E4/10-antennas
+  prerequisites: [half-wave-dipole]
+- id: thomson-scattering
+  term:
+    en: Thomson scattering
+    vi: tán xạ Thomson
+  home: E4/11-scattering
+  prerequisites: [electric-dipole-radiation, cross-section]
+- id: rayleigh-scattering
+  term:
+    en: Rayleigh scattering
+    vi: tán xạ Rayleigh
+  home: E4/11-scattering
+  prerequisites: [electric-dipole-radiation, polarizability, cross-section]
+- id: electromagnetic-field-tensor
+  term:
+    en: electromagnetic field tensor
+    vi: tenxơ trường điện từ
+  forms:
+    en: [field tensor, field-strength tensor]
+  home: E4/12-covariant
+  prerequisites: [four-vector, tensor-transformation-rule, electric-field, magnetic-field]
+- id: four-current
+  term:
+    en: four-current
+    vi: dòng bốn chiều
+  forms:
+    en: [four-current density]
+  home: E4/12-covariant
+  prerequisites: [four-vector, current-density, charge-density]
+- id: four-potential
+  term:
+    en: four-potential
+    vi: thế bốn chiều
+  home: E4/12-covariant
+  prerequisites: [four-vector, vector-potential, electric-potential]
+- id: dual-field-tensor
+  term:
+    en: dual field tensor
+    vi: tenxơ trường đối ngẫu
+  home: E4/12-covariant
+  prerequisites: [electromagnetic-field-tensor]
+- id: relativistic-beaming
+  term:
+    en: relativistic beaming
+    vi: hiệu ứng chùm tia tương đối tính
+  home: E4/13-relativistic-charges
+  prerequisites: [lorentz-factor, larmor-formula]
