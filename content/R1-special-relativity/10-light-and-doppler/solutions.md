@@ -29,6 +29,24 @@ title: Solutions
 3. The tilt follows from the Lorentz transformation of the direction of the light, @eq:dop-starlight. It depends on the velocity of the telescope relative to the frame in which the light falls straight down, and it needs no ether. The yearly ellipse comes from the change of the velocity of the Earth over the year.
 :::
 
+::: answer chk:dop-ives-stilwell
+1. By @eq:dop-mean-shift the mean moves by $\beta^2/2 = 4.5 \times 10^{-6}$ of $\lambda_0$, toward the red.
+2. The mean of the two lines is $\gamma\lambda_0$ for every angle $\theta$, as long as the two lines come from opposite directions. The mirror sends the light back along its own path, so the angles stay opposite when the spectrograph is tilted.
+3. The factors for receding and for approaching at one speed multiply to 1, so $\beta$ drops out of @eq:dop-ring-product. The four frequencies test the rule. Without time dilation the product would carry the factor $1 - \beta^2$.
+:::
+
+::: answer chk:dop-astronomy
+1. $1 + z = 721.9/656.3 = 1.1000$, so $z = 0.100$. Then $(1 + z)^2 = 1.21$ and $\beta = 0.21/2.21 = 0.0950$, or \qty{28500}{km/s}.
+2. Any two of: motion across the line of sight (the transverse effect), light that climbs out of a field of gravity, and the expansion of the universe.
+3. No. At $0.6c$, $\gamma\beta = 1.25 \times 0.6 = 0.75$, so by @eq:dop-apparent-max the largest apparent speed is $0.75c$, at $\cos\theta = 0.6$, or $53.1°$.
+:::
+
+::: answer chk:dop-gnss-lab
+1. A negative rate means that the distance shrinks, so the satellite comes closer. Its shift is $+500 \times 1.57542 \times 10^9/2.998 \times 10^8 = +\qty{2628}{Hz}$.
+2. The drift adds the same amount to every rate, \qty{300}{m/s} for one part in a million. Left in, it would raise or lower the largest rate by as much as the effect of the turning of the Earth, or more.
+3. Overhead, the velocity of the satellite is at right angles to the line of sight. It comes no closer, so the term $\beta\cos\theta$ of @eq:dop-angle-series vanishes.
+:::
+
 ## Exercises
 
 ::: answer exr:dop-radar
@@ -127,4 +145,78 @@ $$
 $$
 
 so $\theta = 25.2°$. This is the angle of no shift of @eq:dop-no-shift, since $(1 - 1/\gamma)/\beta = 0.9/0.99499 = 0.90453$. The ray that keeps its energy leaves the source toward the back, and the boost turns it forward to $25.2°$.
+:::
+
+::: answer exr:dop-is-h3
+(a) $\beta = 3.108 \times 10^{-3}$, \qty{932}{km/s}. (b) \qty{1.511}{nm} and \qty{2.35}{pm}. (c) 0.92.
+:::
+
+::: solution exr:dop-is-h3
+(a) At the same kinetic energy, $\frac{1}{2}Mv^2$ is the same for both ions, so $v^2$ goes as $1/M$. The ion $\mathrm{H_3^+}$ has $3/2$ of the mass of $\mathrm{H_2^+}$, and its atoms move slower by $\sqrt{3/2} = 1.2247$. So $\beta = 3.806 \times 10^{-3}/1.2247 = 3.108 \times 10^{-3}$, and $v = 3.108 \times 10^{-3} \times \qty{2.998e5}{km/s} = \qty{932}{km/s}$. (b) The first-order shift is $\beta\lambda_0 = 3.108 \times 10^{-3} \times \qty{486.1}{nm} = \qty{1.511}{nm}$. By @eq:dop-mean-shift the mean moves by $\frac{1}{2}\beta^2\lambda_0 = 4.829 \times 10^{-6} \times \qty{486.1}{nm} = \qty{2.35}{pm}$. (c) $2.15/2.35 = 0.92$, the lowest point but one of @fig:dop-ives.
+:::
+
+::: answer exr:dop-ring-lasers
+(a) $\beta = 0.33838$. (b) \qty{385.73}{nm} and \qty{780.25}{nm}. (c) $1.5 \times 10^{-9}$, smaller than the error.
+:::
+
+::: solution exr:dop-ring-lasers
+(a) The two conditions of @sec:dop-ives-stilwell give $\nu_\mathrm{p}/\nu_1 = \sqrt{(1 + \beta)/(1 - \beta)}$ and $\nu_2/\nu_\mathrm{a} = \sqrt{(1 + \beta)/(1 - \beta)}$. Their product is $\nu_\mathrm{p}\nu_2/(\nu_\mathrm{a}\nu_1) = (1 + \beta)/(1 - \beta)$. With the numbers,
+
+$$
+\frac{\nu_\mathrm{p}\nu_2}{\nu_\mathrm{a}\nu_1} = 2.022797 \times 1.0000363 = 2.022870 ,
+\qquad
+\beta = \frac{2.022870 - 1}{2.022870 + 1} = 0.33838 .
+$$
+
+(b) $\lambda = c/\nu$, so $\lambda_\mathrm{p} = 2.99792458 \times 10^{8}/7.7721033 \times 10^{14} = \qty{385.73}{nm}$ and $\lambda_\mathrm{a} = 2.99792458 \times 10^{8}/3.8422553 \times 10^{14} = \qty{780.25}{nm}$. (c) The products are $\nu_\mathrm{a}\nu_\mathrm{p} = 2.9862405 \times 10^{17}\ \mathrm{MHz^2}$ and $\nu_1\nu_2$ smaller by $2.95 \times 10^{-9}$ of it. The square root halves this, $1.5 \times 10^{-9}$, the value that the experiment gives. It is smaller than its error of $2.3 \times 10^{-9}$, so the clocks of the ions agree with the factor $\gamma$. This part needs twelve significant digits, and ordinary double precision keeps about sixteen.
+:::
+
+::: answer exr:dop-z-large
+(a) $0.8c$ and $0.96c$. (b) Their redshifts come from the expansion of the universe, whose rule is not @eq:dop-z-beta.
+:::
+
+::: solution exr:dop-z-large
+(a) At $z = 2$, $(1 + z)^2 = 9$, and $\beta = 8/10 = 0.8$. At $z = 6$, $(1 + z)^2 = 49$, and $\beta = 48/50 = 0.96$. (b) @eq:dop-z-beta holds for a source that moves away in the same inertial frame as the receiver. The light of a distant quasar crosses an expanding universe, and the stretch of space on the way gives most of its redshift (@sec:dop-astronomy). No inertial frame holds both the quasar and us, so the formula of this chapter does not give their speed apart.
+:::
+
+::: answer exr:dop-jet-five
+(a) $\gamma \ge 5.10$, and $\theta \le 22.6°$. (b) $3.4°$ and $19.2°$; the largest, $7.02c$, at $8.1°$.
+:::
+
+::: solution exr:dop-jet-five
+(a) By @eq:dop-apparent-max the apparent speed is at most $\gamma\beta$. So $\gamma\beta \ge 5$, and with $\gamma^2 = 1 + \gamma^2\beta^2$ this gives $\gamma \ge \sqrt{26} = 5.10$. For $\beta \to 1$, @eq:dop-apparent becomes $\sin\theta/(1 - \cos\theta) = \cot(\theta/2)$, and it falls as $\theta$ grows. A slower blob has a smaller apparent speed at every angle. So $\cot(\theta/2) \ge 5$, and $\theta \le 2\arctan(1/5) = 22.6°$. (b) Solve $0.99\sin\theta = 5\,(1 - 0.99\cos\theta)$ by trying angles: the two roots are $\theta = 3.4°$ and $\theta = 19.2°$. At $0.99c$, $\gamma = 7.09$, and the largest apparent speed is $\gamma\beta = 7.02$, at $\cos\theta = 0.99$, or $8.1°$. It lies between the two roots.
+:::
+
+::: answer exr:dop-jet-clock
+(a) $\tau/D$. (b) \qty{0.309}{yr}, or 113 days. (c) \qty{6.10}{yr}.
+:::
+
+::: hint exr:dop-jet-clock
+In the frame of the quasar the ticks are $\gamma\tau$ apart. Then use the delay of @der:dop-apparent.
+:::
+
+::: solution exr:dop-jet-clock
+(a) The clock moves at $\beta c$, so in the frame of the quasar two ticks are $t = \gamma\tau$ apart (@eq:tdl-dilation). By @der:dop-apparent they arrive $t\,(1 - \beta\cos\theta) = \gamma\,(1 - \beta\cos\theta)\,\tau$ apart. By @eq:dop-angle this is $\tau/D$. The ticks of the clock are crests of a slow wave, and they obey the same factor as the light. (b) In @ex:dop-jet, $D = 3.236$, so a year of the blob reaches us in $1/3.236 = \qty{0.309}{yr}$, or 113 days. (c) For the blob that recedes, $D = 0.1640$, and its year takes $1/0.1640 = \qty{6.10}{yr}$ to reach us. The two blobs age at the same rate, yet we watch one age twenty times faster than the other.
+:::
+
+::: answer exr:dop-gnss-drift
+(a) \qty{240}{m/s}. (b) \qty{1260}{Hz}. (c) About a quarter of the largest rate and shift.
+:::
+
+::: solution exr:dop-gnss-drift
+(a) A clock fast by the fraction $8 \times 10^{-7}$ adds $c$ times that fraction to every rate: $8 \times 10^{-7} \times \qty{2.998e8}{m/s} = \qty{240}{m/s}$. (b) The shift changes by the same fraction of the frequency: $8 \times 10^{-7} \times \qty{1575.42e6}{Hz} = \qty{1260}{Hz}$. (c) The largest rate on an Earth that does not turn is \qty{929}{m/s} and the largest shift \qty{4883}{Hz}. The drift is about a quarter of each, which is why step 5 of @lab:dop-gnss takes it off.
+:::
+
+::: answer exr:dop-gnss-elevation
+(b) $\varphi = 35.24°$, $\rho = \qty{21672}{km}$, \qty{657}{m/s} and \qty{3453}{Hz}. (c) Zero.
+:::
+
+::: solution exr:dop-gnss-elevation
+(a) In the triangle of the centre $C$, the observer $O$ and the satellite $S$, the angle at $O$ is $90° + e$, because the zenith lies along $CO$. By the rule of sines, $\sin S/R = \sin(90° + e)/a = \cos e/a$, so the angle at $S$ is $\arcsin(R\cos e/a)$. The three angles add up to $180°$, which gives $\varphi = 90° - e - \arcsin(R\cos e/a)$. (b) At $e = 45°$, $R\cos e/a = 6371 \times 0.7071/26\,562 = 0.1696$, whose arcsine is $9.76°$. So $\varphi = 35.24°$. Then
+
+$$
+\rho = \sqrt{a^2 + R^2 - 2aR\cos\varphi} = \sqrt{26\,562^2 + 6371^2 - 2 \times 26\,562 \times 6371 \times 0.8167} = \qty{21672}{km} .
+$$
+
+The rate is $vR\sin\varphi/\rho = 3874 \times 6371 \times 0.5770/21\,672 = \qty{657}{m/s}$, and the shift is $657 \times 5.255 = \qty{3453}{Hz}$. (c) At $e = 90°$, $\varphi = 0$, so $\sin\varphi = 0$, and the rate and the shift vanish.
 :::
