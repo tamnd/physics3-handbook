@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="122.38pt" viewBox="0 0 376.68 122.38">
 <!-- figure q2-09-paths from figs/Q2/q2-09-paths.py, function paths; fig:spn-paths -->
-<metadata id="m3-figure">{"name": "q2-09-paths", "source": "figs/Q2/q2-09-paths.py", "function": "paths", "labels": ["fig:spn-paths"], "sha256": "e0b5597414eafb4ddaec84f958f3fca71359e2c1dca2b4375045637038dbb21d", "alt": "Picture a: four sums of two hands, drawn tip to tail. At 0 degrees both hands point to the right, and the sum is two hands long. At 180 degrees the red hand points down, and the sum is a slanted arrow. At 360 degrees the red hand points back to the left, and nothing is left. At 720 degrees it is as at 0. Picture b: the share of detector 1 falls from 1 at 0 degrees to 0 at 360 and is back at 1 at 720. The share of detector 2 does the opposite."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-paths", "source": "figs/Q2/q2-09-paths.py", "function": "paths", "labels": ["fig:spn-paths"], "sha256": "b27f15fae87527478b5e1ce9f59597cf09f4fda8842f80405375cc53aaa7ddb9", "alt": "Picture a: four sums of two hands, drawn tip to tail. At 0 degrees both hands point to the right, and the sum is two hands long. At 180 degrees the red hand points down, and the sum is a slanted arrow. At 360 degrees the red hand points back to the left, and nothing is left. At 720 degrees it is as at 0. Picture b: the share of detector 1 falls from 1 at 0 degrees to 0 at 360 and is back at 1 at 720. The share of detector 2 does the opposite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -317,16 +317,16 @@
 <use xlink:href="#glyph-0-10" x="223.912" y="9.306"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-10" x="242.048" y="27.562"/>
+<use xlink:href="#glyph-0-10" x="219.844" y="41.445"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="246.535" y="29.436"/>
+<use xlink:href="#glyph-1-1" x="224.332" y="43.318"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="252.11" y="18.593"/>
+<use xlink:href="#glyph-0-10" x="273.971" y="31.686"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="256.597" y="20.467"/>
+<use xlink:href="#glyph-1-2" x="278.458" y="33.56"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="256.659" y="114.391"/>

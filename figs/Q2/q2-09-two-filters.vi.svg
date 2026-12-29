@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.56pt" height="120.33pt" viewBox="0 0 376.56 120.33">
 <!-- figure q2-09-two-filters from figs/Q2/q2-09-two-filters.py, function two_filters; fig:spn-two-filters -->
-<metadata id="m3-figure">{"name": "q2-09-two-filters", "source": "figs/Q2/q2-09-two-filters.py", "function": "two_filters", "labels": ["fig:spn-two-filters"], "sha256": "c6bec2ab325b0f1978c57f97745aadadcb2e270b4f035402f32e392f7ddc95f0", "sidecar": "22ed945834a269c50af4f8df5d3a006ea14e32748925086980f0e90f7a3a42c6", "alt": "Picture a: a source in the middle sends one arrow to the left and one to the right. On each side stands a box with an arrow in it. The arrow n in the left box points up, and the arrow m in the right box is tilted by an angle. Picture b: two curves against the angle from 0 to 180 degrees. The red one rises from 0 to 0.5, the black one falls from 0.5 to 0. They meet at 0.25 at 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-two-filters", "source": "figs/Q2/q2-09-two-filters.py", "function": "two_filters", "labels": ["fig:spn-two-filters"], "sha256": "df41c4df4ef51777513822c30b6a3b7341976068a4d9dfa23ffe6679d513b882", "sidecar": "22ed945834a269c50af4f8df5d3a006ea14e32748925086980f0e90f7a3a42c6", "alt": "Picture a: a source in the middle sends one arrow to the left and one to the right. On each side stands a box with an arrow in it. The arrow n in the left box points up, and the arrow m in the right box is tilted by an angle. Picture b: two curves against the angle from 0 to 180 degrees. The red one rises from 0 to 0.5, the black one falls from 0.5 to 0. They meet at 0.25 at 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,18 +264,18 @@
 <use xlink:href="#glyph-3-3" x="227.979" y="9.299"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-3" x="290.124" y="18.154"/>
+<use xlink:href="#glyph-3-3" x="316.748" y="40.265"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-4-0" x="294.609" y="20.027"/>
-<use xlink:href="#glyph-4-0" x="298.461" y="20.027"/>
+<use xlink:href="#glyph-4-0" x="321.234" y="42.138"/>
+<use xlink:href="#glyph-4-0" x="325.086" y="42.138"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="252.927" y="17.477"/>
+<use xlink:href="#glyph-3-3" x="230.108" y="40.265"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="257.412" y="19.35"/>
-<use xlink:href="#glyph-4-1" x="261.264" y="19.35"/>
+<use xlink:href="#glyph-4-0" x="234.593" y="42.138"/>
+<use xlink:href="#glyph-4-1" x="238.445" y="42.138"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="259.717" y="112.527"/>
