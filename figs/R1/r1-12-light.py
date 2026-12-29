@@ -101,7 +101,7 @@ def light(a, b):
     b.path([(XE, YE), (-XL, Y_SEEN)], color="ink", width=style.CONSTR, dash="dashed")
     b.path([(-XL, Y_IN), (XE, Y_ON)], color="muted", width=style.CONSTR, dash="dotted")
     star(b, (-XL, Y_SEEN), hollow=True)
-    b.text((-XL, Y_IN), "from a distant star", pos="below right", gap=13)
+    b.text((-XL, -0.38), "from a distant star", pos="right", gap=0)
     b.text((-XL, Y_SEEN), "seen in this direction", pos="above right", gap=4)
     b.point((XE, YE), r=2.6, color="ink")
     b.text((XE, YE), "Earth", pos="below", gap=5)
