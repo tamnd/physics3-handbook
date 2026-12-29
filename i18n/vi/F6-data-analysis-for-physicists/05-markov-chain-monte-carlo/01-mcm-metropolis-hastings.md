@@ -18,7 +18,7 @@ Gọi $p(\theta)$ là một hậu nghiệm đã biết sai khác một hằng s�
 $$ \alpha = \min\!\left(1, \frac{p(\theta')}{p(\theta_t)}\right) , $$ {#eq:mcm-accept}
 và nếu không thì đứng yên. Điểm tiếp theo $\theta_{t+1}$ là $\theta'$ sau một lần chuyển, và là $\theta_t$ sau một lần từ chối.
 
-Bước lên dốc luôn được nhận. Bước xuống dốc thỉnh thoảng mới được nhận: một điểm có hậu nghiệm bằng một nửa được chấp nhận trong một nửa số lần. Vì thế chuỗi leo về phía đỉnh, nhưng không ở lì trên đỉnh. Nó lang thang khắp vùng hậu nghiệm lớn, và xuống các đuôi đúng thường xuyên như xác suất của chúng đòi hỏi.
+Bước lên dốc luôn được nhận. Bước xuống dốc thỉnh thoảng mới được nhận: một điểm có hậu nghiệm bằng một nửa được chấp nhận trong một nửa số lần. Vì thế chuỗi leo về phía đỉnh, nhưng không ở lì trên đỉnh. Nó lang thang khắp vùng hậu nghiệm lớn, và xuống các đuôi với tần suất đúng như xác suất của chúng.
 
 Tỉ số trong @eq:mcm-accept chứa hậu nghiệm hai lần, nên bằng chứng triệt tiêu. Chính sự triệt tiêu ấy làm MCMC có ích. Bằng chứng là tích phân trên mọi tham số, tức là cái tổng mà lưới của @sec:bay-grid không kham nổi. Chuỗi chỉ cần hàm hợp lí nhân tiên nghiệm, mỗi lần tại một điểm.
 

@@ -36,7 +36,7 @@ reviewed_by: ""
 ## Thuật toán Metropolis-Hastings
 
 ::: answer exr:mcm-predict-check
-(a) Chuỗi chấp nhận 21,4 phần trăm, xa hơn 36 lần. (b) Không. (c) Nó thôi tăng, ở gần 0,02. Một bước dài dọc theo thung lũng và ngắn theo chiều ngang.
+(a) Chuỗi chấp nhận 21,4 phần trăm, xa gấp 36 lần. (b) Không. (c) Nó thôi tăng, ở gần 0,02. Một bước dài dọc theo thung lũng và ngắn theo chiều ngang.
 :::
 
 ::: solution exr:mcm-predict-check
@@ -72,7 +72,7 @@ reviewed_by: ""
 $$ P = \begin{pmatrix} 4/7 & 3/7 \\ 1 & 0 \end{pmatrix} . $$
 Các dòng chảy là $0.7 \times 3/7 = 0.3$ và $0.3 \times 1 = 0.3$, bằng nhau.
 
-(b) Gọi $f$ là xác suất của trạng thái 1. Sau một bước, nó bằng $f' = f(1 - P_{12}) + (1 - f) P_{21}$. Phân bố đích thỏa mãn cùng phương trình ấy, $\pi_1 = \pi_1(1 - P_{12}) + \pi_2 P_{21}$. Trừ hai vế cho nhau: $f' - \pi_1 = (f - \pi_1)(1 - P_{12} - P_{21})$. Thừa số là $1 - 3/7 - 1 = -3/7$. Hiệu đổi dấu và co lại theo thừa số 0,429 ở mỗi bước, nên sau 10 bước nó còn $2 \times 10^{-4}$ lần giá trị ban đầu.
+(b) Gọi $f$ là xác suất của trạng thái 1. Sau một bước, nó bằng $f' = f(1 - P_{12}) + (1 - f) P_{21}$. Phân bố đích thỏa mãn cùng phương trình ấy, $\pi_1 = \pi_1(1 - P_{12}) + \pi_2 P_{21}$. Trừ hai vế cho nhau: $f' - \pi_1 = (f - \pi_1)(1 - P_{12} - P_{21})$. Thừa số là $1 - 3/7 - 1 = -3/7$. Ở mỗi bước, hiệu đổi dấu và độ lớn của nó được nhân với 0,429, nên sau 10 bước nó còn $2 \times 10^{-4}$ lần giá trị ban đầu.
 
 (c) Với $\pi = (0.5, 0.5)$, mọi bước đều được chấp nhận, và $P = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. Chuỗi đi 1, 2, 1, 2 và cứ thế. Phân bố đích là dừng, vì $(0.5, 0.5)\,P = (0.5, 0.5)$. Nhưng thừa số của (b) bằng $-1$, và một chuỗi từ trạng thái 1 không bao giờ quên điểm xuất phát. Đây là chuỗi tuần hoàn mà @sec:mcm-metropolis-hastings loại ra. Trung bình theo thời gian của nó vẫn là $(0.5, 0.5)$.
 :::
@@ -92,7 +92,7 @@ Các dòng chảy là $0.7 \times 3/7 = 0.3$ và $0.3 \times 1 = 0.3$, bằng nh
 :::
 
 ::: answer exr:mcm-cost
-(a) Lưới rẻ hơn, 10 lần. (b) Từ $d = 3$. (c) Lưới mất $10^{34}$ s; chuỗi mất 1 s.
+(a) Lưới rẻ hơn: chi phí của nó bằng một phần mười. (b) Từ $d = 3$. (c) Lưới mất $10^{34}$ s; chuỗi mất 1 s.
 :::
 
 ::: solution exr:mcm-cost
@@ -126,7 +126,7 @@ Chia mặt phẳng thành phần $|\theta'| > |\theta|$ và phần $|\theta'| < 
 ::: solution exr:mcm-tilt
 (a) Số mũ của phân bố đích là $-\tfrac12 (\theta - m)^\mathsf{T} \Sigma^{-1} (\theta - m)$. Với $\theta - m = L u$ và $\Sigma^{-1} = (L^\mathsf{T})^{-1} L^{-1}$, nó bằng $-\tfrac12 u^\mathsf{T} u$, phân bố chuẩn tắc ở mỗi tọa độ. Đề xuất $\theta' = \theta + s L z$ trở thành $L u' = L u + s L z$, nên $u' = u + s z$.
 
-(b) Tỉ số $p(\theta')/p(\theta)$ như nhau trong cả hai bộ biến, nên mỗi lần chấp nhận là cùng một biến cố. Chuỗi theo $\theta$ chấp nhận đúng thường xuyên như chuỗi trên một phân bố đích tròn theo $u$, dù $\Sigma$ là gì.
+(b) Tỉ số $p(\theta')/p(\theta)$ như nhau trong cả hai bộ biến, nên mỗi lần chấp nhận là cùng một biến cố. Chuỗi theo $\theta$ chấp nhận với tần suất đúng như chuỗi trên một phân bố đích tròn theo $u$, dù $\Sigma$ là gì.
 
 (c) Ô (b) của @fig:mcm-accept cho 0,355 với $d = 2$. Hậu nghiệm của các siêu tân tinh gần với Gauss, nên một bước rút từ ma trận hiệp phương sai của nó sẽ chấp nhận khoảng 35 phần trăm. Các bước dọc theo trục chấp nhận 21,4 phần trăm, vì chúng cắt ngang bề rộng hẹp của hình bầu dục nằm nghiêng.
 :::

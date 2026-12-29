@@ -58,7 +58,7 @@ Tỉ lệ chấp nhận và độ dài của các bước nhảy. (a) Một chu�
 
 Trong $d$ chiều, mỗi bước thay đổi mọi tọa độ, và các khả năng bị từ chối cộng dồn lại. Roberts, Gelman và Gilks đã tìm ra bước tốt nhất cho một phân bố đích gồm $d$ tham số Gauss độc lập, khi $d$ lớn dần [@roberts1997]. Bước ấy bằng $2.38/\sqrt{d}$ lần độ lệch chuẩn theo mỗi tọa độ, và khi đó chuỗi chấp nhận 23,4 phần trăm số bước. Ô (b) của @fig:mcm-accept vẽ tỉ lệ với bước này. Nó bằng 0,355 khi $d = 2$, 0,247 khi $d = 20$ và 0,238 khi $d = 100$. Từ đó mà có quy tắc kinh nghiệm quen thuộc: một tỉ lệ trong khoảng 20 đến 50 phần trăm.
 
-Bước giảm theo $1/\sqrt{d}$, nên mỗi tọa độ đi được ít hơn sau mỗi bước khi $d$ tăng. Một chuỗi cần khoảng $d$ lần nhiều bước hơn để băng qua hậu nghiệm. Đó là sự tăng tuyến tính đã nêu ở cuối @sec:mcm-metropolis-hastings. Nó chậm so với lưới, vì chi phí của lưới nhân lên 100 lần với mỗi tham số mới.
+Bước giảm theo $1/\sqrt{d}$, nên mỗi tọa độ đi được ít hơn sau mỗi bước khi $d$ tăng. Một chuỗi cần số bước gấp khoảng $d$ lần để băng qua hậu nghiệm. Đó là sự tăng tuyến tính đã nêu ở cuối @sec:mcm-metropolis-hastings. Nó chậm so với lưới, vì chi phí của lưới nhân lên 100 lần với mỗi tham số mới.
 
 Chuỗi trên các siêu tân tinh dùng bước bằng $2.38/\sqrt{2}$ lần các độ lệch chuẩn, vậy mà nó chấp nhận 21,4 phần trăm chứ không phải 35,5. Hai tham số có hệ số tương quan 0,835, và hình bầu dục của @fig:mcm-path nằm nghiêng. Theo chiều ngang qua hình bầu dục, nó hẹp hơn cả hai độ lệch chuẩn, theo thừa số $\sqrt{1 - r^2} = 0.55$ của @eq:bay-slice. Các bước dọc theo trục băng qua bề rộng hẹp ấy thường xuyên hơn so với trên một phân bố đích tròn, và bị từ chối nhiều hơn. Một bước rút từ ma trận hiệp phương sai của hậu nghiệm sẽ đi theo độ nghiêng (@exr:mcm-tilt).
 
