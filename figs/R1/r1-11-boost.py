@@ -39,6 +39,6 @@ def boost(c):
     f.point(0.6, 1.25)
     f.point(0.6, 0.75, color="accent")
     c.text(f(0.6, 1.25), "1.25", pos="above left", gap=3)
-    c.text(f(0.6, 0.75), "0.75", pos="right", gap=4, color="accent")
+    c.text(f(0.6, 0.75), "0.75", pos="below right", gap=3, color="accent")
     c.label(f(0.88, gam(0.88)), "B'", pos="left", gap=4)
     c.label(f(0.93, 0.93 * gam(0.93)), "E'/c", pos="right", gap=4, color="accent")
