@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một mạng điện trở"
 source: content/F5-computational-physics/08-linear-algebra/06-lin-network-lab.md
-source_hash: "a1f5fa1a"
+source_hash: "2e6f9181"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $$ \begin{pmatrix} G_{ab} + G_{bc} + G_{bd} & -G_{bc} & -G_{bd} \\ -G_{bc} & G_{
 
 ```go file=examples/F5/linsolve/lab_test.go region=labsolve
 // network gives the three balances of current at b, c and d, as a matrix of conductances and a right side, for the
-// resistances r (ohms) and the voltage va of node a. A meter of input resistance rm on node k (0, 1, 2 for b, c, d)
+// resistances r in Ω and the voltage va of node a. A meter of input resistance rm on node k (0, 1, 2 for b, c, d)
 // adds a path to the ground there; pass k = -1 for none. The burden rs of an ammeter in series with the resistor
 // d-g adds to it.
 func network(r []float64, va float64, k int, rm, rs float64) ([][]float64, []float64) {

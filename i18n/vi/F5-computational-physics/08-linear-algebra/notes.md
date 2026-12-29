@@ -33,7 +33,7 @@ Năm 1929, Richard von Mises và Hilda Pollaczek-Geiringer mô tả phương ph�
 :::
 
 ::: note {for=teachers}
-Vạch cacbon ở @sec:lin-eigen không chỉ là phép thử cho một mô hình. Cường độ của vạch gần 607 sóng trên mỗi centimét là cách chuẩn để đo lượng cacbon chứa trong một tấm silic. Newman và Willis đã dùng nó theo cách ấy [@newman1965]. Cả lớp có thể so sánh mode định xứ của chuỗi với vạch đo được. Sau đó có thể hỏi xem 5 phần trăm còn lệch nói gì về các lò xo.
+Vạch cacbon ở @sec:lin-eigen không chỉ là phép thử cho một mô hình. Cường độ của vạch gần 607 sóng trên mỗi xentimét là cách chuẩn để đo lượng cacbon chứa trong một tấm silic. Newman và Willis đã dùng nó theo cách ấy [@newman1965]. Cả lớp có thể so sánh mode định xứ của chuỗi với vạch đo được. Sau đó có thể hỏi xem 5 phần trăm còn lệch nói gì về các lò xo.
 :::
 
 ::: note {for=teachers}

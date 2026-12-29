@@ -16,7 +16,7 @@ var labNominal = []float64{1000, 2200, 4700, 3300, 1500, 1000} // ohms: a-b, a-c
 
 // region labsolve
 // network gives the three balances of current at b, c and d, as a matrix of conductances and a right side, for the
-// resistances r (ohms) and the voltage va of node a. A meter of input resistance rm on node k (0, 1, 2 for b, c, d)
+// resistances r in Ω and the voltage va of node a. A meter of input resistance rm on node k (0, 1, 2 for b, c, d)
 // adds a path to the ground there; pass k = -1 for none. The burden rs of an ammeter in series with the resistor
 // d-g adds to it.
 func network(r []float64, va float64, k int, rm, rs float64) ([][]float64, []float64) {

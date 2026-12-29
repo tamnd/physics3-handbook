@@ -42,7 +42,7 @@ reviewed_by: ""
 ::: answer chk:lin-eigen
 1. Sau mỗi bước, sai số của ước lượng được nhân với $(9/10)^2 = 0{,}81$. Một chữ số cần $0{,}81^k = 0{,}1$, nên $k = \ln 0{,}1/\ln 0{,}81 \approx 11$ bước.
 2. Theo @eq:lin-local-shape, mode cần $z = \mu/(2 - \mu) < 1$. Với $\mu > 1$, $z$ lớn hơn 1 hoặc âm, và các độ dịch chuyển không tắt dần khi đi xa nguyên tử. Một nguyên tử nặng hơn chỉ dao động chậm hơn, bên trong dải.
-3. Độ dịch 4,5 cách đỉnh dải, 3,99621, một khoảng 0,504, và cách mode định xứ 1,453. Vậy nó tìm ra đỉnh dải. Giá trị riêng kế tiếp, 3,99607, gần như cũng gần ngang thế. Sau mỗi bước sai số được nhân với 0,9997, và mỗi chữ số cần khoảng 4000 bước.
+3. Độ dịch 4,5 cách đỉnh dải, 3,99621, một khoảng 0,504, và cách mode định xứ 1,453. Vậy nó tìm ra đỉnh dải. Giá trị riêng kế tiếp, 3,99607, cũng gần bằng như vậy. Sau mỗi bước sai số được nhân với 0,9997, và mỗi chữ số cần khoảng 4000 bước.
 :::
 
 ## Phép khử

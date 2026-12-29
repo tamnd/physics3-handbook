@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Năm 1990, thiết bị FIRAS trên vệ tinh COBE đo phổ của bức xạ phông vi sóng vũ trụ. Phổ cuối cùng có 43 điểm, từ 2,27 đến 21,33 sóng trên mỗi centimét [@fixsen1996]. Đỉnh phổ cao 383 MJy/sr, còn độ bất định chuẩn nhỏ nhất là 10 kJy/sr, cỡ $3 \times 10^{-5}$ của đỉnh. Một vật đen chỉ có một số tự do là nhiệt độ của nó. Khớp với 43 điểm, nó cho $T = 2{,}725$ K và $\chi^2 = 45{,}1$ với 42 bậc tự do. Mục @sec:bbg-firas-lab của Tập A1 làm phép khớp này.
+Năm 1990, thiết bị FIRAS trên vệ tinh COBE đo phổ của bức xạ phông vi sóng vũ trụ. Phổ cuối cùng có 43 điểm, từ 2,27 đến 21,33 sóng trên mỗi xentimét [@fixsen1996]. Đỉnh phổ cao 383 MJy/sr, còn độ bất định chuẩn nhỏ nhất là 10 kJy/sr, cỡ $3 \times 10^{-5}$ của đỉnh. Một vật đen chỉ có một số tự do là nhiệt độ của nó. Khớp với 43 điểm, nó cho $T = 2{,}725$ K và $\chi^2 = 45{,}1$ với 42 bậc tự do. Mục @sec:bbg-firas-lab của Tập A1 làm phép khớp này.
 
 Bây giờ ta đặt một câu hỏi khác. Giả sử ta không biết định luật bức xạ của vật đen. Cần một đa thức có bao nhiêu số hạng để mô tả phổ tốt như thế? Đây là một phép thử công bằng xem định luật ấy nói được bao nhiêu. Đây cũng là một cái bẫy tính toán, và mục này chỉ ra cái bẫy nằm ở đâu.
 

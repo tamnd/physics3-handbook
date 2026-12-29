@@ -26,7 +26,7 @@ reviewed_by: ""
 - Khi có cả 14 nút, phép khử $\mathsf{B}$ bằng float64 kết thúc ở phần tử trụ $9{,}8 \times 10^{-15}$ thay vì 0, không báo lỗi, và cho $\kappa \approx 10^{17}$, lớn hơn $1/\epsilon_\mathrm{m}$. Một chương trình phải kiểm tra $\kappa$, chứ không chỉ tìm phần tử trụ bằng 0.
 - Hai đường thẳng, mỗi đường có một dải sai số, cắt nhau thành một mảng giao. Mảng giao nhỏ khi hai đường cắt nhau dưới góc rộng, và dài, hẹp khi chúng gần song song, tức khi $\kappa$ lớn.
 
-- Phổ FIRAS của bức xạ nền vi sóng vũ trụ có 43 điểm, từ 2,27 đến 21,33 sóng trên mỗi cm. Một vật đen khớp với nó chỉ bằng một con số, $T = 2{,}725$ K, với $\chi^2 = 45{,}1$ cho 42 bậc tự do.
+- Phổ FIRAS của bức xạ phông vi sóng vũ trụ có 43 điểm, từ 2,27 đến 21,33 sóng trên mỗi cm. Một vật đen khớp với nó chỉ bằng một con số, $T = 2{,}725$ K, với $\chi^2 = 45{,}1$ cho 42 bậc tự do.
 - Một phép khớp có nhiều phương trình hơn số ẩn tìm $\mathbf{c}$ làm $\lVert\mathsf{A}\mathbf{c} - \mathbf{y}\rVert$ nhỏ nhất. Khi mỗi hàng được chia cho $\sigma_i$ của nó, bình phương độ dài chính là chi bình phương @eq:lin-chi2.
 - Hệ phương trình chuẩn @eq:lin-normal bình phương số điều kiện, @eq:lin-kappa-square. Trong ma trận Läuchli với $\delta = 10^{-8}$, $1 + \delta^2$ được làm tròn thành 1, và $\mathsf{A}^\mathsf{T}\mathsf{A}$ đã suy biến trước khi bắt đầu giải.
 - Các phép phản xạ Householder @eq:lin-householder giữ nguyên mọi độ dài và biến $\mathsf{A}$ thành $\mathsf{R}$ với $\kappa(\mathsf{R}) = \kappa(\mathsf{A})$. Chi bình phương nhỏ nhất là $\lVert\mathbf{y}_2\rVert^2$, @eq:lin-qr-split. Với một ma trận nhiều hàng, QR tốn gấp khoảng hai lần hệ phương trình chuẩn.

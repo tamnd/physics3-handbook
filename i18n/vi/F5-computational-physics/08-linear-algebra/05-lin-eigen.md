@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Silic dùng làm chip được nuôi từ một khối nóng chảy, và vài nguyên tử cacbon từ các bộ phận bằng than chì của lò lọt vào tinh thể. Mỗi nguyên tử cacbon chiếm chỗ của một nguyên tử silic. Năm 1965, Newman và Willis chiếu ánh sáng hồng ngoại qua những tinh thể như thế và thấy một vạch hấp thụ sắc nét ở 607 sóng trên mỗi centimét [@newman1965]. Silic tinh khiết không có dao động nào nhanh như vậy. Dao động nhanh nhất của nó, đo bằng tán xạ Raman, ở 520,2 sóng trên mỗi centimét [@parker1967]. Một dao động cao hơn mọi dao động của tinh thể thì không thể lan truyền qua tinh thể. Vì vậy nguyên tử cacbon nhẹ dao động một mình, còn các nguyên tử lân cận hầu như không dao động theo. Đó là một *mode định xứ*.
+Silic dùng làm chip được nuôi từ một khối nóng chảy, và vài nguyên tử cacbon từ các bộ phận bằng than chì của lò lọt vào tinh thể. Mỗi nguyên tử cacbon chiếm chỗ của một nguyên tử silic. Năm 1965, Newman và Willis chiếu ánh sáng hồng ngoại qua những tinh thể như thế và thấy một vạch hấp thụ sắc nét ở 607 sóng trên mỗi xentimét [@newman1965]. Silic tinh khiết không có dao động nào nhanh như vậy. Dao động nhanh nhất của nó, đo bằng tán xạ Raman, ở 520,2 sóng trên mỗi xentimét [@parker1967]. Một dao động cao hơn mọi dao động của tinh thể thì không thể lan truyền qua tinh thể. Vì vậy nguyên tử cacbon nhẹ dao động một mình, còn các nguyên tử lân cận hầu như không dao động theo. Đó là một *mode định xứ*.
 
 Phần vật lí nằm ở Tập F3. Một hệ các vật nặng nối với nhau bằng lò xo có các mode dao động. Tần số của chúng là các giá trị riêng của một ma trận, như ở @sec:eig-tower. Một mô hình tinh thể quanh nguyên tử cacbon cần nhiều nguyên tử, nên ma trận lớn. Ta chỉ cần một giá trị riêng của nó, giá trị lớn nhất. Mục này cho thấy một chương trình tìm giá trị ấy như thế nào mà không phải giải ra các giá trị còn lại. Nó cũng cho thấy một chương trình như thế có thể dừng quá sớm ra sao.
 
@@ -18,7 +18,7 @@ với $m_n = 1$ cho silic và $m_n = \mu$ cho cacbon. Các giá trị riêng $\l
 
 Khi không có nguyên tử cacbon, mọi $m_n = 1$, và ta biết chính xác các mode. Thay $x_n = \sin(nj\pi/102)$ vào hàng $n$ của $\mathsf{A}\mathbf{x} = \lambda\mathbf{x}$. Hằng đẳng thức $\sin(\theta - \phi) + \sin(\theta + \phi) = 2\sin\theta\cos\phi$ biến hàng ấy thành $\lambda = 2 - 2\cos(j\pi/102)$. Điều kiện ở hai bức tường được thỏa mãn, vì $x_0 = x_{102} = 0$. Vậy chuỗi tinh khiết có
 $$ \lambda_j = 2 - 2\cos\frac{j\pi}{102} , \qquad j = 1, \dots, 101 . $$ {#eq:lin-band}
-Các giá trị này nằm giữa 0 và 4. Với một chuỗi dài, chúng lấp kín dải từ 0 đến 4. Ta đặt đỉnh của dải, $\omega = 2\sqrt{k/M}$, bằng 520,2 sóng trên mỗi centimét của silic. Điều đó xác định $k$.
+Các giá trị này nằm giữa 0 và 4. Với một chuỗi dài, chúng lấp kín dải từ 0 đến 4. Ta đặt đỉnh của dải, $\omega = 2\sqrt{k/M}$, bằng 520,2 sóng trên mỗi xentimét của silic. Điều đó xác định $k$.
 
 ## Mode nằm trên dải
 
@@ -34,7 +34,7 @@ Với nguyên tử cacbon, cả hai nguyên tử lân cận đều có $u_{\pm1}
 $$ \lambda_\mathrm{L} = \frac{(1 + z)^2}{z} = \frac{4}{\mu(2 - \mu)} . $$ {#eq:lin-local}
 Mode này chỉ tồn tại khi $z < 1$, tức là khi $\mu < 1$. Một nguyên tử nặng hơn không có mode nào nằm trên dải.
 
-Với cacbon-12, $z = 0{,}2717$ và $\lambda_\mathrm{L} = 5{,}9526$. Mỗi nguyên tử lân cận dịch chuyển chỉ bằng khoảng 1/4 nguyên tử đứng trước nó. Vì vậy dao động chỉ trải ra hai, ba nguyên tử quanh cacbon. Tần số là $520{,}2\sqrt{\lambda_\mathrm{L}/4} = 635$ sóng trên mỗi centimét. Vạch đo được ở 607. Một chuỗi lò xo không phải là tinh thể, nên sai lệch 5 phần trăm là một kết quả khá tốt. Mô hình còn đặt vạch đúng chỗ của nó, trên dải, và xếp các đồng vị theo đúng thứ tự, như ta sẽ thấy.
+Với cacbon-12, $z = 0{,}2717$ và $\lambda_\mathrm{L} = 5{,}9526$. Mỗi nguyên tử lân cận dịch chuyển chỉ bằng khoảng 1/4 nguyên tử đứng trước nó. Vì vậy dao động chỉ trải ra hai, ba nguyên tử quanh cacbon. Tần số là $520{,}2\sqrt{\lambda_\mathrm{L}/4} = 635$ sóng trên mỗi xentimét. Vạch đo được ở 607. Một chuỗi lò xo không phải là tinh thể, nên sai lệch 5 phần trăm là một kết quả khá tốt. Mô hình còn đặt vạch đúng chỗ của nó, trên dải, và xếp các đồng vị theo đúng thứ tự, như ta sẽ thấy.
 
 ## Phương pháp lũy thừa
 
@@ -180,7 +180,7 @@ func Example_localMode() {
 }
 ```
 
-Với cacbon, sau 47 bước phương pháp trùng với @eq:lin-local đến cả 12 chữ số được in ra. Hai bức tường cách 50 nguyên tử không làm thay đổi gì, vì $0{,}27^{50}$ nhỏ hơn rất nhiều so với sai số làm tròn. Ba đồng vị cho 635, 617 và 601 sóng trên mỗi centimét, so với 607, 586 và 572 đo được [@newman1965]. Với mỗi đồng vị, mô hình cao hơn khoảng 5 phần trăm. Tỉ số của nó giữa cacbon-12 và cacbon-13 là $635/617 = 1{,}029$, còn tỉ số đo được là $607/586 = 1{,}036$. Một nguyên tử cacbon gắn vào các lò xo có đầu kia giữ cố định sẽ cho $\sqrt{13{,}0034/12} = 1{,}041$. Các nguyên tử lân cận thật có dịch chuyển một chút, nên độ dịch tần số bé hơn giá trị đó, nhưng không bé như trong chuỗi.
+Với cacbon, sau 47 bước phương pháp trùng với @eq:lin-local đến cả 12 chữ số được in ra. Hai bức tường cách 50 nguyên tử không làm thay đổi gì, vì $0{,}27^{50}$ nhỏ hơn rất nhiều so với sai số làm tròn. Ba đồng vị cho 635, 617 và 601 sóng trên mỗi xentimét, so với 607, 586 và 572 đo được [@newman1965]. Với mỗi đồng vị, mô hình cao hơn khoảng 5 phần trăm. Tỉ số của nó giữa cacbon-12 và cacbon-13 là $635/617 = 1{,}029$, còn tỉ số đo được là $607/586 = 1{,}036$. Một nguyên tử cacbon gắn vào các lò xo có đầu kia giữ cố định sẽ cho $\sqrt{13{,}0034/12} = 1{,}041$. Các nguyên tử lân cận thật có dịch chuyển một chút, nên độ dịch tần số bé hơn giá trị đó, nhưng không bé như trong chuỗi.
 
 Chuỗi tinh khiết là lời cảnh báo. Phương pháp chạy 13 839 bước, và dừng với chữ số thứ mười một sai: $3{,}999051439396$ thay vì $3{,}999051439427$ theo @eq:lin-band. Cả hai hiện tượng đều đến từ tỉ số của hai giá trị riêng lớn nhất. Với cacbon, tỉ số ấy là $3{,}996/5{,}953 = 0{,}671$, và sau mỗi bước sai số được nhân với $0{,}671^2 = 0{,}45$. Trong chuỗi tinh khiết, tỉ số là 0,9993, và sau mỗi bước sai số được nhân với $0{,}9986$.
 
