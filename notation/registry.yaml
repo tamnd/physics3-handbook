@@ -498,6 +498,9 @@ symbols:
     meaning: the change of the exponent in 1/r^(2+epsilon)
     volume: E1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the leapfrog step'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the shift of a line of deuterium over the wavelength of hydrogen'
@@ -610,6 +613,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the variance within the chains'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the width of the beam in the lab; elsewhere half of a window of energy'
@@ -1554,6 +1560,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the energy of Hamiltonian Monte Carlo, $U + \tfrac12 \sum \phi_i^2$'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the Hamiltonian, the energy as a function of $q$ and $p$'
@@ -2661,6 +2670,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the number of leapfrog steps in a trajectory'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the loop gain, $A\beta_\mathrm{f}$, the gain once round a loop'
@@ -2877,6 +2889,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the absolute magnitude of a type Ia supernova'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the mass of a wheel or a pulley, in kg'
@@ -7753,6 +7768,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the momenta of Hamiltonian Monte Carlo'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle between the two hands; the angle of a direction around $z$'
@@ -8787,6 +8805,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: '$n$ times the variance of the means of the chains'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the size of the magnetic field'
@@ -14625,6 +14646,14 @@ symbols:
     meaning: 'the matrix that stretches a drawing'
     concept: commutator-of-operators
     volume: Q2
+  - latex: '\hat R'
+    macro: '\hat R'
+    meaning: 'the potential scale reduction of Gelman and Rubin'
+    volume: F6
+  - latex: '\Omega_m'
+    macro: '\Omega_m'
+    meaning: 'the density of matter, as a fraction of the critical density'
+    volume: F6
   - latex: '\hat{R}'
     macro: '\hat{R}'
     meaning: 'the matrix of a quarter turn'
