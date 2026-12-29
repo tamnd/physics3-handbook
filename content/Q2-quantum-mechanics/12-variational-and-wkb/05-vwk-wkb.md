@@ -69,6 +69,6 @@ A wave that runs up an even slope and turns back at $x_2$. Black: the exact wave
 
 ::: check chk:vwk-wkb
 1. An electron runs over a shallow valley. In the valley its kinetic energy is four times as large as outside. How do the wavelength and the density change there?
-2. A marble rolls in a wide bowl. Its wavelength is about $\qty{e-32}{m}$. What does @eq:vwk-slow say about the bowl?
+2. A marble rolls in a wide bowl. Its wavelength is about $10^{-32}\ \unit{m}$. What does @eq:vwk-slow say about the bowl?
 3. Why is there no reflected wave in @eq:vwk-wkb, although the potential changes?
 :::

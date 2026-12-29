@@ -29,6 +29,6 @@ def bowl(c):
     top = 0.333
     c.path([f(-top + 2 * top * i / 120, mean(-top + 2 * top * i / 120, 3)) for i in range(121)], color="muted", width=style.CURVE)
     c.path(f.fn(lambda d: mean(d, 2)), color="ink", width=style.CURVE)
-    c.label(f(0.3, mean(0.3, 2)), r"\psi_1 + \delta\,\psi_2", pos="below right", gap=5)
+    c.label(f(0.25, mean(0.25, 2)), r"\psi_1 + \delta\,\psi_2", pos="below right", gap=5)
     c.label(f(-0.3, mean(0.3, 3)), r"\psi_1 + \delta\,\psi_3", pos="above right", color="muted", gap=8)
     c.text(f(-0.3, 1), "the true level", pos="below", color="accent", gap=4)

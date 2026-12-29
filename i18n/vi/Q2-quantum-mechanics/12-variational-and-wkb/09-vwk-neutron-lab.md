@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: lần nảy thấp nhất"
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/09-vwk-neutron-lab.md
-source_hash: "db1afabf"
+source_hash: "1ec8cb0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Tốc độ đếm sau khe theo độ cao của khe, đã trừ nền. Đường
 :::
 
 Đường thẳng ở bước 5 gặp trục ở gần $\qty{13}{\micro m}$, @fig:vwk-counts-read. Những đường nằm giữa 12 và $\qty{14}{\micro m}$ trông vẫn ổn. Vậy
-$$ X = \qty{13 \pm 1}{\micro m} , $$
+$$ X = (13 \pm 1)\ \unit{\micro m} , $$
 và mức thứ nhất ở $\qty{13.7}{\micro m}$ nằm trong phạm vi sai số. Với những quả bóng, đường thẳng phải đi qua điểm không.
 
 ::: figure fig:vwk-counts-read {fig=q2-12-counts-read width=1}

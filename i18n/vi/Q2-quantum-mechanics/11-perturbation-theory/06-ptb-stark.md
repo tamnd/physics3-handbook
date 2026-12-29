@@ -1,7 +1,7 @@
 ---
 title: Hiđrô trong điện trường
 source: content/Q2-quantum-mechanics/11-perturbation-theory/06-ptb-stark.md
-source_hash: "c0d82f57"
+source_hash: "65b492a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,9 +49,9 @@ Một đám mây như thế là một lưỡng cực có độ lớn $3ea_0$, v�
 Điều này có nghĩa là nguyên tử hiđrô có mômen lưỡng cực không? Ở trạng thái cơ bản thì không. Với $n = 2$, bạn dựng được một trạng thái có mômen ấy. Nhưng nếu bạn tạo ra một nguyên tử có $n = 2$ khi không có trường, không hướng nào được ưu tiên, và tính trung bình thì không có lưỡng cực nào.
 
 ::: example ex:ptb-stark (Hai độ dịch trong cùng một trường)
-Một nguyên tử hiđrô nằm trong trường $\qty{e7}{V/m}$, như trong thí nghiệm của Stark. Hãy so độ dịch của $n = 2$ và $n = 1$.
+Một nguyên tử hiđrô nằm trong trường $\qty{1.0e7}{V/m}$, như trong thí nghiệm của Stark. Hãy so độ dịch của $n = 2$ và $n = 1$.
 
-*$n = 2$.* $3ea_0\mathcal{E} = 3 \times \qty{5.29e-11}{m} \times \qty{e7}{V/m} \times e = \qty{1.59}{meV}$.
+*$n = 2$.* $3ea_0\mathcal{E} = 3 \times \qty{5.29e-11}{m} \times \qty{1.0e7}{V/m} \times e = \qty{1.59}{meV}$.
 
 *$n = 1$.* Theo Mục 3, trạng thái cơ bản đi xuống $\qty{23}{neV}$.
 

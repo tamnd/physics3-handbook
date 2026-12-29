@@ -1,7 +1,7 @@
 ---
 title: Bậc hai
 source: content/Q2-quantum-mechanics/11-perturbation-theory/03-ptb-second.md
-source_hash: "cb1e8cc7"
+source_hash: "fe6ea88f"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ $$ \alpha_\mathrm{pol} = 2e^2\sum_m\frac{|\langle m\rvert z\lvert1\mathrm{s}\ran
 
 *Giá trị thật.* Tổng chính xác cho $4{,}5 \times 4\pi\varepsilon_0a_0^3 = \qty{7.42e-41}{C.m^2/V}$. Bạn sẽ tìm ra nó trong @exr:ptb-exact-cloud.
 
-*Các con số.* Một trường mạnh trong phòng thí nghiệm là $\qty{e7}{V/m}$. Nó hạ trạng thái cơ bản xuống $\qty{23}{neV}$. Đám mây dời đi $\alpha_\mathrm{pol}\mathcal{E}/e = \qty{4.6e-15}{m}$. Đó là kích thước của một hạt nhân, bằng một phần 11 000 kích thước của nguyên tử.
+*Các con số.* Một trường mạnh trong phòng thí nghiệm là $\qty{1.0e7}{V/m}$. Nó hạ trạng thái cơ bản xuống $\qty{23}{neV}$. Đám mây dời đi $\alpha_\mathrm{pol}\mathcal{E}/e = \qty{4.6e-15}{m}$. Đó là kích thước của một hạt nhân, bằng một phần 11 000 kích thước của nguyên tử.
 :::
 
 Độ phân cực hoá có cỡ của một thể tích, nếu không kể thừa số $4\pi\varepsilon_0$. Nguyên tử lớn thì mềm, nguyên tử nhỏ thì cứng. Con số nhỏ này quyết định vì sao ánh sáng đi trong thuỷ tinh chậm hơn, và vì sao hai nguyên tử trung hoà hút nhau.
