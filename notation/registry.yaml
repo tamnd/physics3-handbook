@@ -153,6 +153,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the number of unknowns'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the number of equal steps in a row of filters'
@@ -443,6 +446,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the wavenumber, $2\pi/\lambda$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the step in wavelength across one pixel near a line'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the thermal conductivity'
@@ -1126,6 +1132,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the cut-off spatial frequency of a filter or of a lens'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the focal length of the collimator'
       # E2 chapter 5, Operational amplifiers
       - scope: E2/05-operational-amplifiers
         meaning: 'the corner of a closed loop'
@@ -1463,6 +1472,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the radius of a Gaussian beam, where its irradiance falls to $1/e^2$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the width of the slit'
       # F4 chapter 7, Separation of variables
       - scope: F4/07-separation
         meaning: 'the transient $T - T_\mathrm{s}$'
@@ -2827,7 +2839,7 @@ symbols:
         meaning: 'the Lagrangian $T - V$'
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
-        meaning: 'the distance from the disc to the card'
+        meaning: 'the distance from the disc to the card, or from the slit to the grating'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -3365,6 +3377,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the factor by which a mask is made wider'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the standard deviation of the residuals of a fit'
       # F4 chapter 8, Sturm-Liouville problems
       - scope: F4/08-sturm-liouville
         meaning: 'the stiffness per length of a bed of springs'
@@ -3689,6 +3704,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the value of a pixel of a photo, from 0 to 255'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the size of a pixel'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the small change of pressure, or the heat released per volume and time'
@@ -3897,6 +3915,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 1
       - scope: M3/01-constraints
         meaning: 'the heading of a rolling coin or of a car'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of a pixel from the axis of the camera'
   - latex: 'T_\mathrm{syn}'
     macro: 'T_\mathrm{syn}'
     meaning: the synodic month
@@ -4816,6 +4837,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance by which a mask moves sideways'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the pixel of the axis of the camera'
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -7460,6 +7484,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the place on the screen of a 4f system, or in an image'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the position of a pixel along a row of the photo'
       # F4 chapter 9, Legendre polynomials and spherical harmonics
       - scope: F4/09-legendre
         meaning: 'the variable $\cos\theta$'
@@ -7815,6 +7842,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the focal length of a lens'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the focal length of the camera, in length or in pixels'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the source of Poisson''s equation'
@@ -10199,6 +10229,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the diameter of a round hole, an iris or a pupil'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the diameter of the pupil of the camera'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the diffusivity, thermal or of a solute'
@@ -10736,6 +10769,9 @@ symbols:
     meaning: 'the dimension of length'
     volume: F1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the lower triangular factor, with 1 on its diagonal'
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the matrix of a thin lens'
@@ -11212,6 +11248,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the critical angle
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of the axis of the camera from the normal of the grating'
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
@@ -12733,6 +12772,18 @@ symbols:
     macro: '\Delta\lambda_\mathrm{FSR}'
     meaning: 'the free spectral range in wavelength'
     volume: E3
+  - latex: '\Delta\lambda_\mathrm{s}'
+    macro: '\Delta\lambda_\mathrm{s}'
+    meaning: 'the range of wavelengths that the image of the slit covers'
+    volume: E3
+  - latex: '\delta\lambda_\mathrm{px}'
+    macro: '\delta\lambda_\mathrm{px}'
+    meaning: 'the step in wavelength from one pixel to the next'
+    volume: E3
+  - latex: 'L_\mathrm{a}'
+    macro: 'L_\mathrm{a}'
+    meaning: 'the distance from which a diffracted beam seems to come'
+    volume: E3
   - latex: '\delta\nu'
     macro: '\delta\nu'
     meaning: 'the full width of a peak in frequency'
@@ -13087,6 +13138,10 @@ symbols:
     macro: '\epsilon_\mathrm{m}'
     meaning: 'the machine epsilon, the gap above 1'
     volume: F5
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the machine epsilon of float64, $2^{-52}$'
   - latex: '\operatorname{gap}(x)'
     macro: '\operatorname{gap}(x)'
     meaning: 'the gap from $\lvert x \rvert$ to the next float above it'
@@ -13562,6 +13617,55 @@ symbols:
     macro: '\tilde H'
     meaning: 'the shadow Hamiltonian'
     volume: F5
+  # F5 chapter 8, Linear algebra
+  - latex: '\theta_i'
+    macro: '\theta_i'
+    meaning: 'the phase angle of the voltage at bus $i$, in radians'
+    volume: F5
+  - latex: 'x_{ij}'
+    macro: 'x_{ij}'
+    meaning: 'the reactance of the line from bus $i$ to bus $j$, in per-unit'
+    volume: F5
+  - latex: 'P_{ij}'
+    macro: 'P_{ij}'
+    meaning: 'the real power from bus $i$ to bus $j$, in per-unit'
+    volume: F5
+  - latex: 'P_i'
+    macro: 'P_i'
+    meaning: 'the net power into bus $i$, generation minus load'
+    volume: F5
+  - latex: '\mathsf{B}'
+    macro: '\mathsf{B}'
+    meaning: 'the matrix of the DC model, with $\sum_j 1/x_{ij}$ on the diagonal'
+    volume: F5
+  - latex: 'l_{ik}'
+    macro: 'l_{ik}'
+    meaning: 'the multiplier that clears entry $(i, k)$'
+    volume: F5
+  - latex: '\mathsf{U}'
+    macro: '\mathsf{U}'
+    meaning: 'the upper triangular factor'
+    volume: F5
+  - latex: '\mathsf{P}'
+    macro: '\mathsf{P}'
+    meaning: 'the permutation matrix of the row swaps'
+    volume: F5
+  - latex: 'v_i'
+    macro: 'v_i'
+    meaning: 'the voltage of node $i$ of the ladder, for a source of 1 V'
+    volume: F5
+  - latex: '\lVert\mathbf{x}\rVert_\infty'
+    macro: '\lVert\mathbf{x}\rVert_\infty'
+    meaning: 'the largest size of a part of $\mathbf{x}$'
+    volume: F5
+  - latex: '\lVert\mathsf{A}\rVert_\infty'
+    macro: '\lVert\mathsf{A}\rVert_\infty'
+    meaning: 'the largest row sum of sizes of $\mathsf{A}$'
+    volume: F5
+  - latex: '\kappa_\infty'
+    macro: '\kappa_\infty'
+    meaning: 'the condition number $\lVert\mathsf{A}\rVert_\infty\lVert\mathsf{A}^{-1}\rVert_\infty$'
+    volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'
     macro: '\Psi'
@@ -13939,6 +14043,10 @@ symbols:
     meaning: 'the input resistance of a meter or a stage'
     concept: input-resistance
     volume: E2
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the input resistance of the ladder'
   # Q2 chapter 3, Scattering and tunnelling in one dimension
   - latex: '\psi_a'
     macro: '\psi_a'
@@ -14096,6 +14204,10 @@ symbols:
     meaning: 'the matrix of second derivatives of $-\ln L$ at its minimum'
     concept: curvature-covariance
     volume: F6
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the Hilbert matrix, with the entries $1/(i + j - 1)$'
   - latex: 'V_\mathrm{Z}'
     macro: 'V_\mathrm{Z}'
     meaning: 'the Zener voltage, the voltage of a Zener diode in breakdown'

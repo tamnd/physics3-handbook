@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/11-rolling-and-inertia/summary.md
-source_hash: "1e754bb1"
+source_hash: "462c447a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,8 @@ reviewed_by: ""
 - Chuyển động lăn. Vật lăn không trượt khi $v = \omega r$, và khi đó điểm ở đáy của vật đứng yên tức thời (@sec:moi-rolling, @eq:moi-rolling). Vật đang quay có $K_\text{rot} = \frac{1}{2} I\omega^2$ (@eq:moi-krot), còn vật đang lăn có $K = \frac{1}{2} m v^2 (1 + I/(m r^2))$.
 - Tốc độ ở chân ván. Lăn từ trạng thái nghỉ xuống một độ cao $h$, vật đạt tốc độ $v = \sqrt{2 g h/(1 + I/(m r^2))}$ (@der:moi-rolling-speed, @eq:moi-rolling-speed). Khối lượng và bán kính triệt tiêu, chỉ còn lại $I/(m r^2)$. Trên mặt dốc nghiêng góc $\theta$, $a = g\sin\theta/(1 + I/(m r^2))$ (@eq:moi-slope-a).
 - Cuộc đua. Vật có $I/(m r^2)$ nhỏ nhất thắng. Lon đầy về nhất, quả cầu đặc về nhì, còn lon rỗng và vòng về cuối, sát nhau. Hai lon có khối lượng phân bố theo cùng một cách thì về đích cùng lúc, dù khối lượng của chúng thế nào.
+- Bài thực hành. Cho các vật đua từng cặp xuống tấm ván, và đo thời gian từ video. Các vật về đích theo thứ tự của $I/(m r^2)$, chứ không theo khối lượng (@sec:moi-race-lab, @lab:moi-race). Từ thời gian $t$ trên quãng đường $d$, @eq:moi-lab-ratio cho $I/(m r^2) = g\sin\theta\, t^2/(2 d) - 1$. Ở 30 khung hình mỗi giây, một khung hình kéo dài \qty{0.033}{s}. Lực cản lăn nhỏ và lực cản của không khí làm mọi giá trị đo được đều lớn. Lon rỗng nhẹ còn cho giá trị lớn hơn 1.
+- Quan niệm sai. Vật nặng hơn không lăn nhanh hơn, và hai vật cùng khối lượng có thể có $I$ khác nhau (@sec:moi-misconceptions). Vật đang lăn còn có động năng của chuyển động quay, và điểm ở đáy của bánh xe đang lăn đứng yên tức thời.
 
 ## Kí hiệu
 
@@ -32,3 +34,5 @@ reviewed_by: ""
 | $v$, $\omega$ | tốc độ của tâm vật đang lăn, tính bằng m/s, và vận tốc góc của vật, tính bằng rad/s | @sec:moi-rolling |
 | $K_\text{rot}$, $K$ | động năng quay, và toàn bộ động năng của vật đang lăn, tính bằng J | @sec:moi-rolling |
 | $h$, $\theta$ | độ cao mà vật mất đi, tính bằng m, và góc của mặt dốc so với phương ngang | @sec:moi-rolling |
+| $d$ | quãng đường mà vật lăn dọc theo tấm ván, tính bằng m | @sec:moi-rolling |
+| $t$ | thời gian vật lăn hết quãng đường $d$ từ trạng thái nghỉ, tính bằng s | @sec:moi-race-lab |
