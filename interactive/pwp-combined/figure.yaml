@@ -1,0 +1,77 @@
+# B2, chapter 4, fig:pwp-combined (04-pwp-combined.md). A combined-cycle plant whose gas turbine gives 329 MW of
+# work, as the OGT5-4000F. The reader sets the efficiency of the gas turbine, the share of the heat of the exhaust
+# that the boiler takes and the efficiency of the steam cycle. The flows are drawn to scale in MW; the readout gives
+# the gas burnt, the work of the steam turbine, the work of the plant and its efficiency, eta1 + r eta2 (1 - eta1)
+# (eq:pwp-combined).
+inputs:
+  - key: e1
+    label:
+      en: "Efficiency of the gas turbine, <var>η</var><sub>1</sub> (%)"
+      vi: "Hiệu suất của tuabin khí, <var>η</var><sub>1</sub> (%)"
+    min: 30
+    max: 45
+    step: 0.5
+    start: 41
+  - key: r
+    label:
+      en: "Share of the heat of the exhaust that the boiler takes, <var>r</var> (%)"
+      vi: "Phần nhiệt của khí thải mà lò hơi nhận, <var>r</var> (%)"
+    min: 50
+    max: 95
+    step: 0.1
+    start: 84.3
+  - key: e2
+    label:
+      en: "Efficiency of the steam cycle, <var>η</var><sub>2</sub> (%)"
+      vi: "Hiệu suất của chu trình hơi, <var>η</var><sub>2</sub> (%)"
+    min: 25
+    max: 45
+    step: 0.1
+    start: 39.1
+readout:
+  - key: fuel
+    label:
+      en: "gas burnt"
+      vi: "khí đốt tiêu thụ"
+    unit: "MW"
+    digits: 0
+  - key: st
+    label:
+      en: "work of the steam turbine"
+      vi: "công của tuabin hơi"
+    unit: "MW"
+    digits: 0
+  - key: total
+    label:
+      en: "work of the plant"
+      vi: "công của nhà máy"
+    unit: "MW"
+    digits: 0
+  - key: eta
+    label:
+      en: "efficiency of the plant, <var>η</var>"
+      vi: "hiệu suất của nhà máy, <var>η</var>"
+    unit: ""
+    digits: 3
+say:
+  high:
+    en: "Above 60 percent, as the best combined cycles of today."
+    vi: "Trên 60 phần trăm, như các nhà máy chu trình hỗn hợp tốt nhất hiện nay."
+  mid:
+    en: "The steam turbine adds work from heat that the gas turbine would send up the stack."
+    vi: "Tuabin hơi sinh thêm công từ phần nhiệt mà tuabin khí lẽ ra thải lên ống khói."
+  low:
+    en: "Below 50 percent: the boiler takes too little of the exhaust, or the steam cycle is poor."
+    vi: "Dưới 50 phần trăm: lò hơi nhận quá ít nhiệt của khí thải, hoặc chu trình hơi kém."
+# ex:pwp-combined: at 0.41, 0.843 and 0.391 the gas is 802 MW, the steam turbine gives 156 MW and the plant 485 MW,
+# 0.604. A gas turbine of 0.45 with r = 0.90 and eta2 = 0.40 gives 0.648. A poor pair, 0.30, 0.50 and 0.25, gives
+# 0.3875.
+checks:
+  - in: {e1: 41, r: 84.3, e2: 39.1}
+    out: {fuel: 802.439024390244, st: 156.05165714634148, total: 485.0516571463415, eta: 0.60447167, say: high}
+  - in: {e1: 45, r: 90, e2: 40}
+    out: {fuel: 731.1111111111111, st: 144.76, total: 473.76, eta: 0.648, say: high}
+  - in: {e1: 30, r: 50, e2: 25}
+    out: {st: 95.95833333333334, eta: 0.3875, say: low}
+  - in: {e1: 41, r: 70, e2: 30}
+    out: {eta: 0.5338999999999999, say: mid}

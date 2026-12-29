@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-06-ar1.py in Vietnamese.
+'$\phi = 0,\ \tau_\mathrm{int} = 0.5$': '$\phi = 0,\ \tau_\mathrm{int} = 0.5$'
+'$\phi = 0.9,\ \tau_\mathrm{int} = 9.5$': '$\phi = 0.9,\ \tau_\mathrm{int} = 9.5$'
+'$\text{step}$': '$\text{bước}$'
+'$\phi = 0.99,\ \tau_\mathrm{int} = 99.5$': '$\phi = 0.99,\ \tau_\mathrm{int} = 99.5$'
+'Three traces, each from -3.5 to 3.5, against the step from 0 to 500, stacked, with dashed lines at 0 and at plus and minus 2. Top, phi = 0: a dense band of independent points. Middle, phi = 0.9: a jagged line with swings of about ten steps. Bottom, phi = 0.99: a smooth line that stays on one side of zero for stretches of a hundred steps or more.': 'Ba vết, mỗi vết từ -3,5 đến 3,5, theo số bước từ 0 đến 500, xếp chồng lên nhau, với các đường nét đứt ở 0 và ở cộng trừ 2. Trên cùng, phi = 0: một dải dày đặc các điểm độc lập. Ở giữa, phi = 0,9: một đường răng cưa với những dao động dài khoảng mười bước. Dưới cùng, phi = 0,99: một đường trơn nằm ở một phía của số không trong những đoạn dài từ một trăm bước trở lên.'

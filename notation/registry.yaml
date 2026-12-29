@@ -513,6 +513,9 @@ symbols:
     meaning: the change of the exponent in 1/r^(2+epsilon)
     volume: E1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the error of the mean from blocks of $b$ steps'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the leapfrog step'
@@ -637,6 +640,9 @@ symbols:
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the entry of a push $W\cos\omega t$ between two states'
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the window: the last lag summed into $\hat\tau$'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the variance within the chains'
@@ -787,6 +793,9 @@ symbols:
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the angle of a pulse'
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'a statistic of the data'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the temperature of the pin above the air'
@@ -1201,6 +1210,9 @@ symbols:
       # E2 chapter 5, Operational amplifiers
       - scope: E2/05-operational-amplifiers
         meaning: 'the corner of a closed loop'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the corner of an RC filter; for $1/f$ noise, the frequency where it equals the white noise'
   - latex: 'v_\parallel'
     macro: 'v_\parallel'
     meaning: the part of the velocity along the magnetic field
@@ -1721,6 +1733,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the air mass'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the miss, the value at the far end as a function of the guess'
@@ -2130,6 +2145,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the factor of Sokal''s window, $W \ge c\,\hat\tau(W)$'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: '$\hbar^2/2m$, in eV nm$^2$'
@@ -2672,6 +2690,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the absorption cross-section'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the width of a peak in the data, the standard deviation of a bell curve'
@@ -3169,7 +3190,7 @@ symbols:
         meaning: 'the length of a push; the lifetime of a state'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
-        meaning: 'the time by which a wave is delayed'
+        meaning: 'the time by which a wave is delayed, and the optical depth'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the delay once round a loop'
@@ -4748,6 +4769,9 @@ symbols:
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the rate of spontaneous emission'
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the constant term of Cauchy''s formula, and the apex angle of a prism'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the gain of the forward part of a loop, which may change with the frequency'
@@ -6367,6 +6391,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the number of steps in a block'
       # Q2 chapter 11, Perturbation theory
       - scope: Q2/11-perturbation-theory
         meaning: 'the strength of the term with $x^4$'
@@ -7285,6 +7312,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the autocorrelation of points $k$ steps apart'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'the Rayleigh quotient, the estimate of an eigenvalue'
@@ -8090,6 +8120,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the correlation of neighbouring points of an AR(1) chain'
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'a guess for a wave function'
@@ -8443,6 +8476,9 @@ symbols:
     meaning: the best angle of a throw
     volume: B1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the value of a statistic for a bootstrap sample'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the angle of a product to the motion of the parent, in the rest frame of the parent'
@@ -8649,6 +8685,9 @@ symbols:
     meaning: the hidden volume of the bottle and the tube of a syringe
     volume: T1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the Abbe number'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the voltage across the closed discharge switch of a 555'
@@ -9152,6 +9191,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the number of bootstrap samples'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: '$n$ times the variance of the means of the chains'
@@ -10152,6 +10194,10 @@ symbols:
     macro: 'v_\mathrm{g}'
     meaning: 'the group velocity of a matter wave'
     volume: Q1
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the group velocity'
   - latex: '\mathrm{d}P'
     macro: '\mathrm{d}P'
     meaning: 'the probability of finding the particle in the small volume $\mathrm{d}V$'
@@ -10656,6 +10702,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the denominator $(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2$, and the dispersion parameter of a fibre'
       # Q2 chapter 11, Perturbation theory
       - scope: Q2/11-perturbation-theory
         meaning: 'the distance of two levels'
@@ -11299,6 +11348,10 @@ symbols:
     macro: 'm_j'
     meaning: 'the number of its component along the field'
     volume: Q2
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the mean of block $j$'
   - latex: 'g_j'
     macro: 'g_j'
     meaning: 'the g-factor of a level'
@@ -12075,6 +12128,9 @@ symbols:
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the spacing of the Zeeman lines in frequency'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the bandwidth of a measurement of noise'
   - latex: 'P_1'
     macro: 'P_1'
     meaning: 'the power of the crown lens of an achromat'
@@ -12365,6 +12421,9 @@ symbols:
     meaning: 'the Laplace transform of $f(t)$'
     volume: F4
     local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: '$b$ times the variance of a block mean, for $\sigma = 1$'
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the fraction of the molecules that are faster than $uv_\mathrm{p}$'
@@ -13352,6 +13411,10 @@ symbols:
     macro: 'n_\mathrm{g}'
     meaning: 'the index of the glass under a coating'
     volume: E3
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the group index'
   # S15 Energy, Momentum and Rotation, chapter 1
   - latex: '\sin\theta'
     macro: '\sin\theta'
@@ -14923,6 +14986,10 @@ symbols:
     meaning: 'the bond length of a molecule'
     concept: quantum-harmonic-oscillator
     volume: Q2
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the classical radius of the electron'
   - latex: 'a_j'
     macro: 'a_j'
     meaning: 'the coefficient of $\xi^j$ in the polynomial of a state'
@@ -15165,6 +15232,27 @@ symbols:
     macro: 'C_\mathrm{d}'
     meaning: 'the capacitance of a photodiode'
     concept: phase-margin
+    volume: E2
+  # E2 chapter 7, Noise
+  - latex: 'S_V'
+    macro: 'S_V'
+    meaning: 'the one-sided spectral density of a noise voltage'
+    concept: noise-spectral-density
+    volume: E2
+  - latex: 'S_I'
+    macro: 'S_I'
+    meaning: 'the one-sided spectral density of a noise current'
+    concept: noise-spectral-density
+    volume: E2
+  - latex: 'B_\mathrm{n}'
+    macro: 'B_\mathrm{n}'
+    meaning: 'the noise bandwidth of a filter'
+    concept: noise-bandwidth
+    volume: E2
+  - latex: 'S_\mathrm{w}'
+    macro: 'S_\mathrm{w}'
+    meaning: 'the white part of a spectral density with $1/f$ noise'
+    concept: flicker-noise
     volume: E2
   - latex: 'V_\mathrm{T+}'
     macro: 'V_\mathrm{T+}'
@@ -16051,4 +16139,69 @@ symbols:
   - latex: 'y_\mathrm{C}'
     macro: 'y_\mathrm{C}'
     meaning: '$1/(n_\mathrm{C}^2 - 1)$ for a glass'
+    volume: E3
+  # F6 chapter 6, Monte Carlo errors
+  - latex: '\tau_\mathrm{int}'
+    macro: '\tau_\mathrm{int}'
+    meaning: 'the integrated autocorrelation time, in steps'
+    volume: F6
+  - latex: '\hat\rho(k)'
+    macro: '\hat\rho(k)'
+    meaning: 'the estimate of the autocorrelation at the lag $k$ from a chain'
+    volume: F6
+  - latex: '\hat\tau'
+    macro: '\hat\tau'
+    meaning: 'the estimate of the integrated autocorrelation time from a chain'
+    volume: F6
+  - latex: '\hat C(k)'
+    macro: '\hat C(k)'
+    meaning: 'the estimated covariance at the lag $k$'
+    volume: F6
+  - latex: 's_m'
+    macro: 's_m'
+    meaning: 'the standard deviation of the block means'
+    volume: F6
+  - latex: 'B_\mathrm{c}'
+    macro: 'B_\mathrm{c}'
+    meaning: 'the constant of the $1/\lambda^2$ term of Cauchy''s formula'
+    volume: E3
+  - latex: 'B_i'
+    macro: 'B_i'
+    meaning: 'the strength of a term of the Sellmeier equation'
+    volume: E3
+  - latex: 'C_i'
+    macro: 'C_i'
+    meaning: 'the constant $\lambda_i^2$ of a term of the Sellmeier equation'
+    volume: E3
+  - latex: '\Delta_\mathrm{FC}'
+    macro: '\Delta_\mathrm{FC}'
+    meaning: '$1/\lambda_\mathrm{F}^2 - 1/\lambda_\mathrm{C}^2$'
+    volume: E3
+  - latex: 'A_{10}'
+    macro: 'A_{10}'
+    meaning: 'the absorbance, $\log_{10}(I_0/I)$'
+    volume: E3
+  - latex: '\varepsilon_\mathrm{m}'
+    macro: '\varepsilon_\mathrm{m}'
+    meaning: 'the molar absorption coefficient'
+    volume: E3
+  - latex: 'f_\mathrm{p}'
+    macro: 'f_\mathrm{p}'
+    meaning: 'the plasma frequency in hertz, $\omega_\mathrm{p}/(2\pi)$'
+    volume: E3
+  - latex: '\lambda_\mathrm{p}'
+    macro: '\lambda_\mathrm{p}'
+    meaning: 'the vacuum wavelength of the plasma frequency'
+    volume: E3
+  - latex: '\mathrm{TEC}'
+    macro: '\mathrm{TEC}'
+    meaning: 'the total electron content of a column of $\qty{1}{m^2}$'
+    volume: E3
+  - latex: '\sigma_\mathrm{s}'
+    macro: '\sigma_\mathrm{s}'
+    meaning: 'the scattering cross-section'
+    volume: E3
+  - latex: '\sigma_\mathrm{T}'
+    macro: '\sigma_\mathrm{T}'
+    meaning: 'the Thomson cross-section'
     volume: E3

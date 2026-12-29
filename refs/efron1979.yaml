@@ -1,0 +1,12 @@
+key: efron1979
+type: article
+authors: [B. Efron]
+title: "Bootstrap methods: another look at the jackknife"
+journal: The Annals of Statistics
+volume: 7
+number: 1
+year: 1979
+pages: 1-26
+doi: 10.1214/aos/1176344552
+open: true
+note: The paper that introduced the bootstrap. The error of a statistic is found by drawing new samples, with replacement, from the data, and the paper compares the method with the jackknife of Quenouille and Tukey. F6 Chapter 6 uses it in sec:mce-bootstrap.

@@ -1592,3 +1592,25 @@
     vi: hệ số giảm thang đo tiềm năng
   home: F6/05-markov-chain-monte-carlo/05-mcm-convergence
   prerequisites: [markov-chain-monte-carlo]
+- id: effective-sample-size
+  term:
+    en: effective sample size
+    vi: cỡ mẫu hiệu dụng
+  forms:
+    en: [effective sample sizes]
+  home: F6/06-monte-carlo-errors/01-mce-autocorrelation
+  prerequisites: [markov-chain-monte-carlo, standard-error]
+- id: binning-analysis
+  term:
+    en: binning analysis
+    vi: phân tích chia khối
+  home: F6/06-monte-carlo-errors/02-mce-binning
+  prerequisites: [effective-sample-size]
+- id: bootstrap-method
+  term:
+    en: bootstrap method
+    vi: phương pháp bootstrap
+  forms:
+    en: [bootstrap]
+  home: F6/06-monte-carlo-errors/03-mce-bootstrap
+  prerequisites: [standard-error, monte-carlo-propagation]
