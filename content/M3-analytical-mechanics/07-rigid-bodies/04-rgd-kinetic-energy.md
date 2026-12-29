@@ -48,7 +48,7 @@ So the spin with the most energy is also the fastest one, the answer to the ques
 
 Now let the body fly freely. Its angular momentum $\mathbf{L}$ stays the same in the room. Its energy stays the same too, since no force does work on the turn. How does $\mathbf{L}$ look from the body? It moves, because the body turns under it. Two rules hold for its parts in body axes. The length of $\mathbf{L}$ is the same in any axes, so $L_1^2 + L_2^2 + L_3^2 = L^2$, a sphere. By @eq:rgd-energy-l, $\mathbf{L}$ also lies on an ellipsoid with the half axes $\sqrt{2KI_1}$, $\sqrt{2KI_2}$ and $\sqrt{2KI_3}$. So the tip of $\mathbf{L}$ runs along a curve where the sphere and the ellipsoid cross (@fig:rgd-ellipsoid).
 
-::: figure fig:rgd-ellipsoid {fig=m3-07-ellipsoid width=0.8}
+::: figure fig:rgd-ellipsoid {fig=m3-07-ellipsoid interactive=rgd-ellipsoid width=0.8}
 The energy ellipsoid of the book in the space of $\mathbf{L}$. On it lie the curves on which the tip of $\mathbf{L}$ can run, one for each size of $L$. Near the axis of the least moment (1) and near the axis of the greatest moment (3) the curves are small loops. Through the middle axis (2) run two curves that cross there, in two planes $59.9^\circ$ from axis 1. They split the loops round axis 1 from the loops round axis 3. The dashed parts of the crossing curves lie on the far side of the ellipsoid.
 :::
 
@@ -58,7 +58,7 @@ $$ L_1^2\Bigl(\frac{1}{I_1} - \frac{1}{I_2}\Bigr) - L_3^2\Bigl(\frac{1}{I_2} - \
 
 When the right side is zero, the left side splits into two factors of the first degree. The crossing is then two planes through axis 2, which cut the sphere along two great circles. For the book they lie at $\arctan 1.72 = 59.9^\circ$ from axis 1.
 
-The paths tell a story before any equation of motion. A spin close to axis 1 or axis 3 keeps $\mathbf{L}$ on a small loop, so the body only wobbles. A spin close to axis 2 puts $\mathbf{L}$ on a path near the crossing curves. Those curves lead from one end of axis 2 to the other end, so the body turns over. That is the phone of @fig:rgd-opening. Spun at \qty{10}{rad/s} about axis 2 only, it has $L = \qty{3.113e-3}{kg m^2/s}$ and $2K = L^2/I_2 = \qty{0.0311}{J}$. The bounds for this $L$ run from $L^2/I_3 = \qty{0.0253}{J}$ to $L^2/I_1 = \qty{0.131}{J}$, and the toss sits on the curves that cross. How fast it leaves axis 2 needs the equations of motion, which come later in this chapter.
+The paths tell a story before any equation of motion. A spin close to axis 1 or axis 3 keeps $\mathbf{L}$ on a small loop, so the body only wobbles. A spin close to axis 2 puts $\mathbf{L}$ on a path near the crossing curves. Those curves lead from one end of axis 2 to the other end, so the body turns over. That is the phone of @fig:rgd-opening. Spun at \qty{10}{rad/s} about axis 2 only, it has $L = \qty{3.113e-3}{kg m^2/s}$ and $2K = L^2/I_2 = \qty{0.0311}{J}$. The bounds for this $L$ run from $L^2/I_3 = \qty{0.0253}{J}$ to $L^2/I_1 = \qty{0.131}{J}$, and the toss sits on the curves that cross. How fast it leaves axis 2 needs the equations of motion of @sec:rgd-euler-equations, and @sec:rgd-intermediate-axis works it out.
 
 ## Poinsot's picture
 

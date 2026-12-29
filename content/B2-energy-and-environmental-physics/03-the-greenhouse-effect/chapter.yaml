@@ -1,7 +1,7 @@
 title: The greenhouse effect
-budget: 40
-concepts: [greenhouse-effect, layer-model, infrared-active-gas]
-figures: [b2-03-opening, b2-03-two-spectra, b2-03-sunlight-air, b2-03-one-layer, b2-03-grey-flows, b2-03-grey, b2-03-layers, b2-03-modes, b2-03-bands, b2-03-cris, b2-03-ex-half, b2-03-ex-cell, b2-03-ex-bt]
+budget: 50
+concepts: [greenhouse-effect, layer-model, infrared-active-gas, emission-height, radiative-forcing, keeling-curve, planck-response, climate-feedback, climate-feedback-parameter, equilibrium-climate-sensitivity, transient-climate-response]
+figures: [b2-03-opening, b2-03-two-spectra, b2-03-sunlight-air, b2-03-one-layer, b2-03-grey-flows, b2-03-grey, b2-03-layers, b2-03-modes, b2-03-bands, b2-03-cris, b2-03-ex-half, b2-03-ex-cell, b2-03-ex-bt, b2-03-emission-height, b2-03-forcing-log, b2-03-wings, b2-03-keeling-fit, b2-03-ice-cores, b2-03-forcings, b2-03-feedbacks, b2-03-gistemp, b2-03-lab-kit, b2-03-lab-sky]
 sims: []
-data: [keeling-curve, olr-spectrum, solar-g173]
-sources: [noaagml2026, keeling1976, ramaswamy2001, astm2003, loeb2018, kato2018, williams2024earth, williams2024venus, ussa1976, pierrehumbert2010, pierrehumbert2011, herzberg1945, cccbdb2022, han2012cris, tyndall1861]
+data: [keeling-curve, olr-spectrum, solar-g173, ar6-erf, gistemp]
+sources: [noaagml2026, keeling1976, ramaswamy2001, astm2003, loeb2018, kato2018, williams2024earth, williams2024venus, ussa1976, pierrehumbert2010, pierrehumbert2011, herzberg1945, cccbdb2022, han2012cris, tyndall1861, forster2021, smith2021, etheridge1996, etheridge2001, gistemp2026, lenssen2024, fluke2013]

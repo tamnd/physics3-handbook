@@ -1,0 +1,103 @@
+# E3, chapter 13, fig:lim-complex-index. A dense material with one Lorentz resonance (eq:lim-chi, eq:lim-dense):
+# chi = omega_p^2 / (omega_0^2 - omega^2 + i gamma omega), n - i kappa = sqrt(1 + chi), computed, not simulated.
+# All in units of omega_0. The reader sets omega_p / omega_0 (0.10 to 1.50), gamma / omega_0 (0.01 to 0.50) and the
+# place omega / omega_0 of a marker (0 to 2). The plots show n and kappa (cut at 3) and the reflectance R at normal
+# incidence from air, R = ((n - 1)^2 + kappa^2) / ((n + 1)^2 + kappa^2). edge = sqrt(1 + (omega_p / omega_0)^2) is the
+# top of the band of reflection without damping (fig:lim-n-squared); the sentences take it as text with two decimals
+# (edgeE, and edgeV with a decimal comma). The sentence says band where 1 + chi' < 0 (there kappa > n, from
+# eq:lim-n-kappa), anomalous where n falls as the frequency rises, normal below the resonance and above elsewhere.
+# On a grid of the inputs (steps 0.05, 0.01 and 0.005), n > 1 wherever it says normal and n < 1 wherever it says
+# above. At the start values, omega_p = 0.6 omega_0 and gamma = 0.1 omega_0, the plots are the still figure
+# e3-13-complex-index.
+inputs:
+  - key: p
+    label:
+      en: "Strength of the resonance, <var>ω</var><sub>p</sub>/<var>ω</var><sub>0</sub>"
+      vi: "Độ mạnh của cộng hưởng, <var>ω</var><sub>p</sub>/<var>ω</var><sub>0</sub>"
+    min: 0.1
+    max: 1.5
+    step: 0.01
+    start: 0.6
+  - key: g
+    label:
+      en: "Damping, <var>γ</var>/<var>ω</var><sub>0</sub>"
+      vi: "Hệ số tắt dần, <var>γ</var>/<var>ω</var><sub>0</sub>"
+    min: 0.01
+    max: 0.5
+    step: 0.01
+    start: 0.1
+  - key: w
+    label:
+      en: "Marker at the frequency <var>ω</var>/<var>ω</var><sub>0</sub>"
+      vi: "Vạch đánh dấu tại tần số <var>ω</var>/<var>ω</var><sub>0</sub>"
+    min: 0
+    max: 2
+    step: 0.001
+    start: 0.5
+readout:
+  - key: n
+    label:
+      en: "index <var>n</var>"
+      vi: "chiết suất <var>n</var>"
+    unit: ""
+    digits: 3
+  - key: k
+    label:
+      en: "extinction index <var>κ</var>"
+      vi: "hệ số tắt <var>κ</var>"
+    unit: ""
+    digits: 3
+  - key: R
+    label:
+      en: "reflectance <var>R</var> at normal incidence"
+      vi: "độ phản xạ <var>R</var> khi chiếu vuông góc"
+    unit: ""
+    digits: 3
+  - key: chi1
+    label:
+      en: "real part of the susceptibility, <var>χ</var>′"
+      vi: "phần thực của độ cảm, <var>χ</var>′"
+    unit: ""
+    digits: 3
+say:
+  normal:
+    en: "Below the resonance n is above 1 and rises with the frequency. This is normal dispersion, as in glass in the visible. The extinction index grows as the marker nears the resonance."
+    vi: "Dưới tần số cộng hưởng, n lớn hơn 1 và tăng theo tần số. Đó là tán sắc thường, như của thủy tinh trong vùng nhìn thấy. Hệ số tắt tăng dần khi vạch đánh dấu tiến lại gần cộng hưởng."
+  anomalous:
+    en: "Here n falls as the frequency rises. This is anomalous dispersion. It lies where the extinction index is near its top, so the material absorbs the light that enters."
+    vi: "Ở đây n giảm khi tần số tăng. Đó là tán sắc dị thường. Nó nằm ở nơi hệ số tắt gần cực đại, nên vật hấp thụ ánh sáng đi vào nó."
+  band:
+    en: "Here 1 + χ′ is negative, so κ is larger than n and the wave cannot run through the material. The reflectance rises. Without damping, this band of reflection runs from ω0 to {edgeE} ω0, and there R = 1."
+    vi: "Ở đây 1 + χ′ âm, nên κ lớn hơn n và sóng không thể truyền qua vật. Độ phản xạ tăng lên. Khi không có tắt dần, dải phản xạ này trải từ ω0 đến {edgeV} ω0, và ở đó R = 1."
+  above:
+    en: "Above the resonance n is below 1 and climbs back toward 1 as the frequency rises. The extinction index is small, so the material is clear again. An index below 1 gives a phase speed above c, but no signal goes faster than light."
+    vi: "Trên tần số cộng hưởng, n nhỏ hơn 1 và tăng dần về 1 khi tần số tăng. Hệ số tắt nhỏ, nên vật lại trong suốt. Chiết suất nhỏ hơn 1 cho tốc độ pha lớn hơn c, nhưng không tín hiệu nào đi nhanh hơn ánh sáng."
+# The values come from the formulas above, computed with Python apart from the JS
+# (~/physics3/m1ch13/ref13.py on server3, which also checks the closed form of n and kappa against the complex square
+# root). With omega_p = 0.6 omega_0 and gamma = 0.1 omega_0 (fig:lim-complex-index): n = sqrt(1.36) = 1.166 at
+# omega = 0, n = 1.799 at 0.964 omega_0, kappa = 1.278 at 1.02 omega_0, R = 0.320 at 1.0775 omega_0.
+checks:
+  - in: {}
+    out: {n: 1.215749883103936, k: 0.013102368966842172, chi1: 0.47787610619469034, chi2: 0.03185840707964602, R: 0.009515754785821952, edge: 1.16619037896906, edgeE: "1.17", edgeV: "1,17", say: normal}
+  - in: {w: 0}
+    out: {n: 1.16619037896906, k: 0, chi1: 0.36, R: 0.005885976327721528, say: normal}
+  - in: {w: 0.964}
+    out: {n: 1.7990033516010873, k: 0.6748761561740083, R: 0.13195178944095667, say: normal}
+  - in: {w: 1}
+    out: {n: 1.5388808170962884, k: 1.1696812254742486, chi1: 0, chi2: 3.6, R: 0.2122513248623482, say: anomalous}
+  - in: {w: 1.02}
+    out: {n: 1.1936404148196857, k: 1.277942194312303, R: 0.2592059644861821, say: band}
+  - in: {w: 1.0775}
+    out: {n: 0.5584620425485313, k: 0.9252987520723641, R: 0.3199815519486896, say: band}
+  - in: {w: 1.1}
+    out: {n: 0.468744745124137, k: 0.7516098493359823, R: 0.3112084951014372, say: band}
+  - in: {w: 1.5}
+    out: {n: 0.8464592900862121, k: 0.020124653973284907, R: 0.007032562721034291, say: above}
+  - in: {w: 2}
+    out: {n: 0.9383757155260197, k: 0.004243823469710549, R: 0.0010155014942604958, say: above}
+  - in: {p: 1.5, g: 0.01, w: 1.5}
+    out: {n: 0.01207388420851538, k: 0.8943638051705605, R: 0.9735247988049096, edge: 1.8027756377319946, edgeE: "1.80", edgeV: "1,80", say: band}
+  - in: {p: 0.1, g: 0.01, w: 0.99}
+    out: {n: 1.1874082597570756, k: 0.08438409596041012, R: 0.008815448325963844, edgeE: "1.00", say: normal}
+  - in: {p: 0.1, g: 0.5, w: 1.9}
+    out: {n: 0.998307159592239, k: 0.0006167597318247414, say: above}
