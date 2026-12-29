@@ -1,0 +1,12 @@
+key: gelman1992
+type: article
+authors: [Andrew Gelman, Donald B. Rubin]
+title: "Inference from Iterative Simulation Using Multiple Sequences"
+journal: Statistical Science
+volume: 7
+number: 4
+year: 1992
+pages: 457-472
+doi: 10.1214/ss/1177011136
+open: false
+note: Runs several chains from starts spread over the target and compares the variance between them with the variance within them, the potential scale reduction factor R-hat. F6 Chapter 5 uses it in sec:mcm-convergence.

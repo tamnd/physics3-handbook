@@ -1,0 +1,13 @@
+key: neal2011
+type: chapter
+authors: [Radford M. Neal]
+title: "MCMC Using Hamiltonian Dynamics"
+booktitle: Handbook of Markov Chain Monte Carlo
+publisher: Chapman and Hall/CRC
+address: Boca Raton
+year: 2011
+pages: 113-162
+doi: 10.1201/b10905-6
+url: "https://arxiv.org/abs/1206.1901"
+open: true
+note: The book is edited by Steve Brooks, Andrew Gelman, Galin L. Jones and Xiao-Li Meng. The chapter explains Hamiltonian Monte Carlo for statistics, the leapfrog method, its limit of stability, the choice of the step and the number of steps, and the cost in many dimensions. F6 Chapter 5 follows it in sec:mcm-hamiltonian.

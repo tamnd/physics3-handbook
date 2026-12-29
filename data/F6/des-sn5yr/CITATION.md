@@ -18,4 +18,4 @@ The uncertainty. `MUERR_FINAL` is the statistical uncertainty of each modulus, w
 
 - `extract/nodes.csv` and `extract/nodes-cov.csv`: `fetch.py` adds `MUERR_FINAL` squared to the diagonal of `STAT+SYS.txt.gz`, as the likelihood of the release does. It moves each modulus by $-5\log_{10}[(1 + z_\mathrm{HEL})/(1 + z_\mathrm{HD})]$, and fits the 1829 moduli with a curve that is linear in $\ln z$ between 20 nodes, evenly spaced in $\ln z$ from the smallest `zHD` to the largest. This is the compression of M. Betoule and others, Astronomy & Astrophysics 568, A22 (2014), doi:10.1051/0004-6361/201423413. `nodes.csv` (header `z,mu`) gives the redshift and the fitted modulus of each node, and `nodes-cov.csv` their covariance, 20 rows of 20 numbers without a header. These two files are our own calculation from the release, not files of it. `conditions.json` records the check: flat Lambda-CDM gives the density of matter 0.3526 ± 0.0169 from the full covariance and 0.3528 ± 0.0169 from the nodes.
 
-In the book: `refs/sanchez2024.yaml` and `refs/des2024.yaml`.
+In the book: `refs/sanchez2024.yaml`, `refs/des2024.yaml` and `refs/betoule2014.yaml`.

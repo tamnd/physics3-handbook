@@ -1,0 +1,13 @@
+key: vehtari2021
+type: article
+authors: [Aki Vehtari, Andrew Gelman, Daniel Simpson, Bob Carpenter, Paul-Christian Bürkner]
+title: "Rank-Normalization, Folding, and Localization: An Improved R-hat for Assessing Convergence of MCMC (with Discussion)"
+journal: Bayesian Analysis
+volume: 16
+number: 2
+year: 2021
+pages: 667-718
+doi: 10.1214/20-BA1221
+url: "https://arxiv.org/abs/1903.08008"
+open: true
+note: Splits each chain in two, works on ranks, and recommends to run on until R-hat is below 1.01, in place of the older 1.1. F6 Chapter 5 uses its rule in sec:mcm-convergence.

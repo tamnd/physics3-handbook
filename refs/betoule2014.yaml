@@ -1,0 +1,12 @@
+key: betoule2014
+type: article
+authors: [M. Betoule, R. Kessler, J. Guy, J. Mosher, D. Hardin, others]
+title: "Improved cosmological constraints from a joint analysis of the SDSS-II and SNLS supernova samples"
+journal: Astronomy and Astrophysics
+volume: 568
+year: 2014
+pages: A22
+doi: 10.1051/0004-6361/201423413
+url: "https://arxiv.org/abs/1401.4064"
+open: true
+note: The joint light-curve analysis of 740 supernovae. The paper also compresses the Hubble diagram into the distance moduli at a few dozen nodes in log z with their covariance, which keeps the cosmology of the full sample. F6 Chapter 5 compresses the DES-SN5YR diagram in the same way for its lab.
