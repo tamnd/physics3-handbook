@@ -599,3 +599,27 @@ symbols:
     concept: pressure-ratio
     volume: B2/04-heat-engines-and-power-plants
     local: false
+  - latex: 'r'
+    macro: ""
+    meaning: share of the heat of the exhaust of a gas turbine that the heat recovery steam generator takes in
+    concept: combined-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: '\mathrm{HR}'
+    macro: ""
+    meaning: heat rate, the heat of the fuel for each unit of electricity, in kJ/(kW h)
+    concept: heat-rate
+    volume: B2/04-heat-engines-and-power-plants
+    local: false
+  - latex: 'H_0'
+    macro: ""
+    meaning: fuel of one hour of a power unit at zero load, from its fuel line, in GJ
+    concept: heat-rate
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: slope of the fuel line of a power unit, extra fuel for each megawatt hour, in GJ/(MW h)
+    concept: heat-rate
+    volume: B2/04-heat-engines-and-power-plants
+    local: true

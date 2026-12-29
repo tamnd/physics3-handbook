@@ -10,7 +10,7 @@ Sai số của một trung bình có công thức $s/\sqrt{N}$, và các mục t
 
 ## Lấy mẫu lại dữ liệu
 
-Lấy $N$ số đo độc lập $x_1, \dots, x_N$ và một thống kê $\theta(x_1, \dots, x_N)$, chẳng hạn trung vị của chúng. Nếu biết mật độ của các số đo, ta có thể rút từ nó nhiều mẫu cỡ $N$, tính $\theta$ cho mỗi mẫu, rồi lấy độ phân tán. Độ phân tán ấy là sai số của $\theta$. Ta không biết mật độ ấy. Bootstrap dùng mẫu thay cho nó, và đặt trọng số $1/N$ lên mỗi số đo.
+Lấy $N$ số đo độc lập $x_1, \dots, x_N$ và một thống kê $\theta(x_1, \dots, x_N)$, chẳng hạn trung vị của chúng. Nếu biết mật độ của các số đo, ta có thể rút từ nó nhiều mẫu cỡ $N$, tính $\theta$ cho mỗi mẫu, rồi lấy độ tản mát. Độ tản mát ấy là sai số của $\theta$. Ta không biết mật độ ấy. Bootstrap dùng mẫu thay cho nó, và đặt trọng số $1/N$ lên mỗi số đo.
 
 Một mẫu cỡ $N$ rút từ mẫu có trọng số này là một danh sách $N$ số đo được chọn ngẫu nhiên, có hoàn lại, trong $N$ số đo. Có số đo xuất hiện hai lần hoặc hơn, có số đo không xuất hiện lần nào. Hãy tính $\theta^*$ cho mỗi mẫu trong $B$ mẫu như thế. Độ lệch chuẩn của $B$ giá trị $\theta^*$ là sai số bootstrap của $\theta$:
 
@@ -109,7 +109,7 @@ Tỉ số các chu kì trung bình của hai con lắc cho 10 000 mẫu bootstra
 
 ## Chọn số mẫu
 
-Sai số bootstrap đến từ $B$ mẫu ngẫu nhiên, nên chính nó cũng có sai số ngẫu nhiên. Với một độ lệch chuẩn tính từ $B$ giá trị, sai số ấy vào khoảng $1/\sqrt{2B}$ lần kết quả, giống như với độ phân tán của các trung bình khối. Mười nghìn mẫu xác định sai số bootstrap tới 0,7 phần trăm, và một nghìn mẫu tới 2 phần trăm. Một khoảng phân vị cần nhiều mẫu hơn, vì chỉ 2,5 phần trăm số mẫu rơi ra ngoài mỗi đầu. Với $B = 10\,000$, mỗi đầu dựa trên 250 giá trị.
+Sai số bootstrap đến từ $B$ mẫu ngẫu nhiên, nên chính nó cũng có sai số ngẫu nhiên. Với một độ lệch chuẩn tính từ $B$ giá trị, sai số ấy vào khoảng $1/\sqrt{2B}$ lần kết quả, giống như với độ tản mát của các trung bình khối. Mười nghìn mẫu xác định sai số bootstrap tới 0,7 phần trăm, và một nghìn mẫu tới 2 phần trăm. Một khoảng phân vị cần nhiều mẫu hơn, vì chỉ 2,5 phần trăm số mẫu rơi ra ngoài mỗi đầu. Với $B = 10\,000$, mỗi đầu dựa trên 250 giá trị.
 
 Thêm mẫu không bù được cho một mẫu dữ liệu nhỏ. Sai số bootstrap của trung bình của 15 chu kì tự nó đã bất định khoảng $1/\sqrt{2 \times 14} = 19$ phần trăm, vì $s$ cũng bất định như thế. Độ bất định ấy thuộc về dữ liệu, và không giá trị nào của $B$ xóa được nó. Efron và Tibshirani nhận thấy 200 mẫu hiếm khi là quá ít cho một sai số, và họ khuyên dùng khoảng 1000 mẫu cho một khoảng [@efron1993].
 
@@ -118,5 +118,5 @@ Bootstrap giả định các số đo độc lập. Lấy mẫu lại từng đi
 ::: check chk:mce-bootstrap
 1. Rút một mẫu bootstrap gồm 15 số đo. Xác suất để một số đo cho trước bị bỏ sót là bao nhiêu?
 2. Vì sao một trung vị bootstrap của 15 số đo chỉ có thể nhận các giá trị của các số đo?
-3. Một chuỗi Markov với $\tau_\mathrm{int} = 50$ được lấy mẫu lại từng điểm một. Sai số bootstrap của trung bình của nó nhỏ hơn thực tế bao nhiêu lần?
+3. Một chuỗi Markov với $\tau_\mathrm{int} = 50$ được lấy mẫu lại từng điểm một. Sai số thật của trung bình của nó gấp bao nhiêu lần sai số bootstrap ấy?
 :::

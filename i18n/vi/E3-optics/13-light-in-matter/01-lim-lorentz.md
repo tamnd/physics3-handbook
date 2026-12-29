@@ -131,7 +131,7 @@ $$ \frac{1}{n^2 - 1} = \frac{1}{B} - \frac{\lambda_0^2}{B}\,\frac{1}{\lambda^2} 
 Vẽ $1/(n^2 - 1)$ theo $1/\lambda^2$, mô hình cho một đường thẳng. Đường thẳng cắt trục tung tại $1/B$, và có hệ số góc $-\lambda_0^2/B$. Hai chiết suất đo được xác định đường thẳng, và do đó xác định $B$ và $\lambda_0$.
 
 ::: example ex:lim-bk7-resonance (Cộng hưởng của N-BK7)
-SCHOTT cho chiết suất của thủy tinh crown N-BK7 tại hai vạch của hiđrô [@schott2014nbk7]: $n_\mathrm{F} = 1{,}52238$ ở $\lambda_\mathrm{F} = \qty{486.13}{nm}$, và $n_\mathrm{C} = 1{,}51432$ ở $\lambda_\mathrm{C} = \qty{656.27}{nm}$. Tìm $B$ và $\lambda_0$, rồi dự đoán $n_\mathrm{d}$ ở \qty{587.56}{nm}.
+SCHOTT cho chiết suất của thủy tinh crown N-BK7 tại hai vạch của hydro [@schott2014nbk7]: $n_\mathrm{F} = 1{,}52238$ ở $\lambda_\mathrm{F} = \qty{486.13}{nm}$, và $n_\mathrm{C} = 1{,}51432$ ở $\lambda_\mathrm{C} = \qty{656.27}{nm}$. Tìm $B$ và $\lambda_0$, rồi dự đoán $n_\mathrm{d}$ ở \qty{587.56}{nm}.
 
 *Ước lượng.* Chiết suất vào khoảng 1,5 gần \qty{600}{nm}, nên $n^2 - 1 \approx 1{,}3$, và $B$ nhỏ hơn 1,3 một chút.
 
@@ -148,7 +148,7 @@ nên $n_\mathrm{d} = 1{,}51672$.
 
 Cộng hưởng của N-BK7 nằm ở $\omega_0 = 2\pi c/\lambda_0 = \qty{1.93e16}{rad/s}$, ứng với năng lượng photon $\hbar\omega_0$ bằng \qty{12.7}{eV}. Từ độ mạnh của cộng hưởng ta có $\omega_\mathrm{p} = \sqrt{B}\,\omega_0 = \qty{2.17e16}{rad/s}$. Theo @eq:lim-chi, $N_\mathrm{e} = \varepsilon_0m_\mathrm{e}\omega_\mathrm{p}^2/e^2 = \qty{1.48e29}{m^{-3}}$.
 
-Số electron đó có hợp lí không? Coi N-BK7 như silica, $\mathrm{SiO_2}$, có khối lượng riêng \qty{2510}{kg/m^3}. Khi đó một mét khối chứa $2{,}52 \times 10^{28}$ đơn vị $\mathrm{SiO_2}$. Mỗi đơn vị có 16 electron lớp ngoài, 4 từ silic và 6 từ mỗi nguyên tử ôxi, nên có $4{,}0 \times 10^{29}$ electron trong một mét khối. Mô hình cần 0,37 số electron đó. Bậc độ lớn đúng, một dấu hiệu tốt cho một mô hình đơn sơ như vậy.
+Số electron đó có hợp lí không? Coi N-BK7 như silica, $\mathrm{SiO_2}$, có khối lượng riêng \qty{2510}{kg/m^3}. Khi đó một mét khối chứa $2{,}52 \times 10^{28}$ đơn vị $\mathrm{SiO_2}$. Mỗi đơn vị có 16 electron lớp ngoài, 4 từ silic và 6 từ mỗi nguyên tử oxy, nên có $4{,}0 \times 10^{29}$ electron trong một mét khối. Mô hình cần 0,37 số electron đó. Bậc độ lớn đúng, một dấu hiệu tốt cho một mô hình đơn sơ như vậy.
 
 ## Một cộng hưởng tốt đến đâu?
 

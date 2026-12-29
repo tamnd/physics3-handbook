@@ -10,7 +10,7 @@ Thời gian tích phân cần hàm tự tương quan và một cửa sổ để 
 
 ## Các khối dài dần
 
-Cắt chuỗi $N$ bước thành $N/b$ khối, mỗi khối $b$ bước, và gọi $m_j$ là trung bình của khối $j$. Trung bình của các trung bình khối chính là trung bình của chuỗi. Độ tản của chúng cho một sai số của trung bình ấy, như thể chúng độc lập:
+Cắt chuỗi $N$ bước thành $N/b$ khối, mỗi khối $b$ bước, và gọi $m_j$ là trung bình của khối $j$. Trung bình của các trung bình khối chính là trung bình của chuỗi. Độ tản mát của chúng cho một sai số của trung bình ấy, như thể chúng độc lập:
 $$ \epsilon(b) = \frac{s_m}{\sqrt{N/b}} , $$ {#eq:mce-blocks}
 trong đó $s_m$ là độ lệch chuẩn của $N/b$ trung bình khối. Với $b = 1$, các khối chính là các điểm, và $\epsilon(1)$ là sai số ngây thơ $\sigma/\sqrt{N}$. Hàm `Blocks` tính $\epsilon(b)$, và nó bỏ đi các bước còn thừa ở cuối:
 
@@ -28,7 +28,7 @@ func Blocks(x []float64, b int) float64 {
 }
 ```
 
-Các khối ngắn cho sai số quá nhỏ, vì các trung bình khối kề nhau tương quan với nhau mạnh như các điểm. Các khối dài sửa được điều này. Theo @eq:mce-tauint, một khối gồm $b \gg \tau_\mathrm{int}$ bước có trung bình với phương sai $2\tau_\mathrm{int}\sigma^2/b$. Hai trung bình khối như vậy chỉ chung nhau vài bước gần biên chung của chúng, nên gần như độc lập. Khi đó độ tản của các trung bình khối cho $\epsilon(b) = \sigma\sqrt{2\tau_\mathrm{int}/N}$, tức sai số thật, dù $b$ bằng bao nhiêu. Vậy $\epsilon(b)$ leo lên khi $b$ tăng, rồi dừng lại ở một vùng phẳng. Độ cao của vùng phẳng là sai số của trung bình.
+Các khối ngắn cho sai số quá nhỏ, vì các trung bình khối kề nhau tương quan với nhau mạnh như các điểm. Các khối dài sửa được điều này. Theo @eq:mce-tauint, một khối gồm $b \gg \tau_\mathrm{int}$ bước có trung bình với phương sai $2\tau_\mathrm{int}\sigma^2/b$. Hai trung bình khối như vậy chỉ chung nhau vài bước gần biên chung của chúng, nên gần như độc lập. Khi đó độ tản mát của các trung bình khối cho $\epsilon(b) = \sigma\sqrt{2\tau_\mathrm{int}/N}$, tức sai số thật, dù $b$ bằng bao nhiêu. Vậy $\epsilon(b)$ leo lên khi $b$ tăng, rồi dừng lại ở một vùng phẳng. Độ cao của vùng phẳng là sai số của trung bình.
 
 Với chuỗi AR(1), đoạn leo lên này được biết chính xác. Áp dụng @eq:mce-var-mean cho một khối $b$ bước, với $\rho(k) = \phi^k$. Tổng lại là một cấp số nhân, và $b$ lần phương sai của một trung bình khối là
 $$ F(b) = 1 + 2 \sum_{k=1}^{b-1} \left(1 - \frac{k}{b}\right) \phi^k = 2\tau_\mathrm{int} - \frac{2\phi\,(1 - \phi^b)}{b\,(1 - \phi)^2} . $$ {#eq:mce-block-ar1}
@@ -44,12 +44,12 @@ Sai số từ các khối $b$ bước là $\sigma\sqrt{F(b)/N}$, chạy từ $\s
 | $\epsilon(b)$ | 0,00097 | 0,00305 | 0,00391 | 0,00414 | 0,00417 | 0,00416 | 0,00438 | 0,00371 |
 | $\sqrt{F(b)/N}$, $\sigma = 1$ | 0,00098 | 0,00306 | 0,00393 | 0,00418 | 0,00422 | 0,00424 | 0,00425 | 0,00426 |
 
-Các sai số đo được bám theo đường cong chính xác tới $b = 1024$, và nằm gần 0,0042 từ $b = 256$ trở đi. Đó chính là sai số 0,0042 mà thời gian tích phân đã cho. Quá $b = 4096$, các điểm tản mát. Bản thân độ tản của chỉ 64 trung bình khối cũng bất định, chừng $1/\sqrt{2 \times 63} = 9$ phần trăm. Sai số tại $b = 16\,384$ thấp hơn 13 phần trăm, một thăng giáng bằng 1,5 lần độ bất định ấy.
+Các sai số đo được bám theo đường cong chính xác tới $b = 1024$, và nằm gần 0,0042 từ $b = 256$ trở đi. Đó chính là sai số 0,0042 mà thời gian tích phân đã cho. Quá $b = 4096$, các điểm tản mát. Bản thân độ tản mát của chỉ 64 trung bình khối cũng bất định, chừng $1/\sqrt{2 \times 63} = 9$ phần trăm. Sai số tại $b = 16\,384$ thấp hơn 13 phần trăm, một thăng giáng bằng 1,5 lần độ bất định ấy.
 
 Vậy vùng phẳng có hai đầu. Ở bên trái, các khối ngắn hơn khoảng $20\tau_\mathrm{int}$ cho sai số quá nhỏ. Ở bên phải, một vài khối dài cho sai số nhiều nhiễu. Một chuỗi cần đủ chỗ giữa hai đầu ấy: các khối dài ít nhất $20\tau_\mathrm{int}$ bước, và ít nhất khoảng một trăm khối như vậy. Do đó chuỗi phải chạy cỡ $2000\,\tau_\mathrm{int}$ bước. Độ cao của vùng phẳng cũng cho thời gian. Từ $b = 512$, ta có $\tau_\mathrm{int} = \tfrac12 \left[\epsilon(512)/\epsilon(1)\right]^2 = 9.15$, gần với 9,28 của cửa sổ Sokal.
 
 ::: figure fig:mce-plateau {fig=f6-06-plateau width=1}
-Sai số của trung bình từ các khối $b$ bước, với $b$ từ 1 đến 65 536 theo các lũy thừa của 2. (a) Chuỗi AR(1) gồm $2^{20}$ bước với $\phi = 0.9$. Các chấm là $\epsilon(b)$, với các thanh $\epsilon/\sqrt{2(N/b - 1)}$ cho độ bất định của độ tản của $N/b$ trung bình khối. Đường liền là giá trị chính xác $\sqrt{F(b)/N}$ với $\sigma = 1$ thật, và đường nét đứt là vùng phẳng $\sqrt{19/N} = 0.00426$ của nó. (b) Hai chuỗi của @fig:mce-opening, tính theo đơn vị sai số từ $\hat\tau$, lần lượt là 0,0079 và 0,079. Chuỗi đã chỉnh tới vùng phẳng gần $b = 64$. Chuỗi rụt rè còn leo lên cho tới $b = 8192$.
+Sai số của trung bình từ các khối $b$ bước, với $b$ từ 1 đến 65 536 theo các lũy thừa của 2. (a) Chuỗi AR(1) gồm $2^{20}$ bước với $\phi = 0.9$. Các chấm là $\epsilon(b)$, với các thanh $\epsilon/\sqrt{2(N/b - 1)}$ cho độ bất định của độ tản mát của $N/b$ trung bình khối. Đường liền là giá trị chính xác $\sqrt{F(b)/N}$ với $\sigma = 1$ thật, và đường nét đứt là vùng phẳng $\sqrt{19/N} = 0.00426$ của nó. (b) Hai chuỗi của @fig:mce-opening, tính theo đơn vị sai số từ $\hat\tau$, lần lượt là 0,0079 và 0,079. Chuỗi đã chỉnh tới vùng phẳng gần $b = 64$. Chuỗi rụt rè còn leo lên cho tới $b = 8192$.
 :::
 
 Ô (b) áp dụng phương pháp cho hai chuỗi của @fig:mce-opening. Các sai số được vẽ theo đơn vị sai số từ $\hat\tau$, để mỗi vùng phẳng đều phải nằm ở 1. Chuỗi đã chỉnh, với $\hat\tau = 2.39$, tới vùng phẳng khi $b = 64$, và giữ trong khoảng từ 0,98 đến 1,00 lần sai số 0,0079 cho tới $b = 2048$. Chuỗi rụt rè, với $\hat\tau = 241$, leo lâu hơn nhiều. Sai số của nó là 0,068 khi $b = 1024$ và 0,076 khi $b = 4096$, rồi chững lại ở 0,0805 với $b = 8192$ và 16 384. Các khối ấy dài gấp 34 và 68 lần $\tau_\mathrm{int}$, và chỉ có 122 và 61 khối. Vùng phẳng của chuỗi rụt rè chỉ vừa đủ hiện ra, đúng như quy tắc $2000\,\tau_\mathrm{int}$ bước dự đoán cho một chuỗi dài $4150\,\tau_\mathrm{int}$.
@@ -58,7 +58,7 @@ Nhân đôi độ dài khối cũng giống như thay mỗi cặp điểm kề n
 
 ## Các khối trong một hình động
 
-@fig:mce-blocks là một chuỗi AR(1) gồm 4096 bước với $\phi = 0.9$. Ô (a) vẽ 256 bước đầu tiên của nó cùng trung bình của các khối 16 bước. Ô (b) vẽ sai số từ các khối có mọi độ dài từ 1 đến 512 bước, theo đơn vị sai số thật $\sqrt{19/4096} = 0.068$. Các khối 16 bước cho 0,047, tức 0,69 lần sai số thật. Chuỗi có 256 khối như vậy, và độ tản của chúng chính xác, nhưng nó đo sai thứ cần đo.
+@fig:mce-blocks là một chuỗi AR(1) gồm 4096 bước với $\phi = 0.9$. Ô (a) vẽ 256 bước đầu tiên của nó cùng trung bình của các khối 16 bước. Ô (b) vẽ sai số từ các khối có mọi độ dài từ 1 đến 512 bước, theo đơn vị sai số thật $\sqrt{19/4096} = 0.068$. Các khối 16 bước cho 0,047, tức 0,69 lần sai số thật. Chuỗi có 256 khối như vậy, và độ tản mát của chúng chính xác, nhưng nó đo sai thứ cần đo.
 
 Trong hình động, bạn chọn độ tương quan và độ dài của các khối. Với các khối 128 bước, sai số đạt 0,95 lần sai số thật, từ 32 khối. Với các khối 512 bước, chỉ còn lại 8 khối, và sai số tụt xuống 0,77 do tình cờ. Với $\phi = 0$, mọi độ dài khối tới 256 bước đều cho sai số thật trong phạm vi khoảng 5 phần trăm. Với $\phi = 0.99$, chuỗi 4096 bước quá ngắn để có vùng phẳng nào, vì $\tau_\mathrm{int} = 99.5$. Ngay cả các khối 512 bước cũng chỉ cho 0,70 lần sai số thật.
 
