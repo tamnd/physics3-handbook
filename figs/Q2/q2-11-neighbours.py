@@ -43,6 +43,6 @@ def neighbours(a, b):
             p.path([g(i / 400, u) for i, u in enumerate(EXACT)], color="ink", width=style.CURVE)
             p.curve(g.fn(lambda x: psi(1, x) + PART * psi(3, x)))
             p.text(g(0.05, 1.3), "sum", pos="right", color="accent", gap=2)
-            p.text(g(0.6, 0.85), "exact", pos="right", gap=4)
-            p.segment(g(0.62, 0.92), g(0.535, EXACT[214] - 0.03), color="muted", width=style.CTRL)
+            p.text(g(0.6, 0.4), "exact", pos="right", gap=0)
+            p.segment(g(0.62, 0.54), g(0.535, EXACT[214] - 0.03), color="muted", width=style.CTRL)
     a.caption, b.caption = "the parts", "the state with the bump"

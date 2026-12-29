@@ -1,7 +1,7 @@
 title: Gratings and spectroscopy
-budget: 29  # the budget of the plan, until the draft build of part 2
+budget: 46
 concepts: [diffraction-grating, grating-equation, diffraction-order, angular-dispersion, chromatic-resolving-power, blazed-grating, spectrometer-calibration]
-figures: [e3-12-opening, e3-12-predict, e3-12-phasors, e3-12-n-slits, e3-12-oblique, e3-12-orders, e3-12-resolve, e3-12-overlap, e3-12-blaze, e3-12-tracks, e3-12-disc-laser, e3-12-disc-colours, e3-12-exr-wall, e3-12-exr-echelle, e3-12-exr-disc]
+figures: [e3-12-opening, e3-12-predict, e3-12-phasors, e3-12-n-slits, e3-12-oblique, e3-12-orders, e3-12-resolve, e3-12-overlap, e3-12-blaze, e3-12-tracks, e3-12-disc-laser, e3-12-disc-colours, e3-12-spectrometer, e3-12-calibration, e3-12-lamp-lines, e3-12-solar-d, e3-12-lab-setup, e3-12-lab-mercury, e3-12-lab-sodium, e3-12-exr-wall, e3-12-exr-echelle, e3-12-exr-disc, e3-12-exr-lamp, e3-12-exr-wedge, e3-12-exr-littrow]
 sims: []
-data: []
-sources: [kramida2026, fraunhofer1817, rayleigh1879, ecma130, ecma267, hecht2017, pedrotti2017, saleh2019]
+data: [nist-hg-lines, nist-h-lines, nist-lines, solar-spectrum]
+sources: [kramida2026, fraunhofer1817, rayleigh1879, ecma130, ecma267, kurucz2005, edlen1966, nijdam2022, hecht2017, pedrotti2017, saleh2019]
