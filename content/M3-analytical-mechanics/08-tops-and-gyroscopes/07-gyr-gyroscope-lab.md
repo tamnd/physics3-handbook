@@ -26,7 +26,7 @@ Take a toy of \qty{60}{g}, with its centre of mass $l = \qty{3.5}{cm}$ from the 
 | 30 | 4.55 | 1.38 | $11^\circ$ |
 | 25 | 5.46 | 1.15 | $16^\circ$ |
 
-The nod of a fast toy is fast, at $I_3\omega_3/(2\pi I_1) = 20$ times a second at 80 turns, and small. The friction at the tip damps it within a few seconds. As the spin falls, the dip grows as $1/\omega_3^2$, and below about 30 turns a second the axle sags and nods visibly. End the record there.
+The nod of a fast toy is fast, at $I_3\omega_3/(2\pi I_1) = 20$ times a second at 80 turns, and small. The friction at the tip damps it within a few seconds. As the spin falls, the dip that a small knock can set off grows as $1/\omega_3^2$, and below about 25 turns a second the axle sags and nods visibly. End the record there.
 
 ::: figure fig:gyr-lab {fig=m3-08-lab width=0.8}
 The set-up, seen from the side. A toy gyroscope rests by one end of its level axle on the top of its tower, at O. Its centre of mass C is $l = \qty{3.5}{cm}$ from O. The weight $mg$ acts at C, the rotor spins at $\omega_3$, and the axle goes round the vertical through O at $\Omega$. A phone on a stand films the turns from above, and a second phone beside the tower records the hum.

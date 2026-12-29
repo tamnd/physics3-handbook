@@ -201,7 +201,7 @@ For (a), the substitution turns the square root into $(u_0 - u_2)\sin s\cos s$. 
 
 (b) $s = l\sin\theta_0\,\phi = (l\beta\sin\theta_0/2a^2)(at - \sin at)$. By @eq:gyr-fast-nod, $x = (\Delta/2)(1 - \cos at)$ with $\Delta = \beta\sin^2\theta_0/a^2$, so $y = l\,x/\sin\theta_0 = (l\beta\sin\theta_0/2a^2)(1 - \cos at)$. Both have the same $r$, and $(s, y) = r(at - \sin at, 1 - \cos at)$ is the path of a point on the rim of a wheel of radius $r$ that rolls along the circle. The cusps lie on the upper circle, where $y = 0$.
 
-(c) $\beta = 2mgl/I_1 = \qty{523.0}{s^-2}$ and $l = \qty{3.0}{cm}$. At 100 turns a second $a = \qty{251.3}{rad/s}$, so $r/l = 523.0 \times 0.5/(2 \times 251.3^2) = \num{2.07e-3}$ and $r = \qty{0.062}{mm}$. The height $2r$ over $l$ is the dip $0.237^\circ$. At 20 turns a second $a$ is five times smaller and $r$ 25 times larger. There the dip of $5.9^\circ$ is not small, the exact dip is $8.1^\circ$, and the cycloid is only a rough guide to the arches of @fig:gyr-paths (b).
+(c) $\beta = 2mgl/I_1 = \qty{523.0}{s^-2}$ and $l = \qty{3.0}{cm}$. At 100 turns a second $a = \qty{251.3}{rad/s}$, so $r/l = 523.0 \times 0.5/(2 \times 251.3^2) = \num{2.07e-3}$ and $r = \qty{0.062}{mm}$. The height $2r$ over $l$ is the dip $0.237^\circ$. At 20 turns a second $a$ is a fifth of that and $r$ 25 times as large. There the dip of $5.9^\circ$ is not small, the exact dip is $8.1^\circ$, and the cycloid is only a rough guide to the arches of @fig:gyr-paths (b).
 :::
 
 ::: answer exr:gyr-sleeping-cone
@@ -227,7 +227,7 @@ With $p_\psi = I_3(\dot\psi + \dot\phi\cos\theta)$, the function $R$ is $\tfrac1
 ::: solution exr:gyr-near-vertical
 (a) The hint gives $R$. For small $\theta$, $\sin^2\theta \approx \theta^2$ and $\cos\theta \approx 1 - \theta^2/2$. The term $p_\psi\dot\phi$ is a total derivative, and $p_\psi^2/2I_3$ and $mgl$ are constants, so all three drop out of the equations. What is left is the $R$ of the exercise. Lagrange's equation for $x$ is $I_1\ddot x + p_\psi\dot y - mgl\,x = 0$, and for $y$ it is $I_1\ddot y - p_\psi\dot x - mgl\,y = 0$. Add $\mathrm{i}$ times the second to the first. Since $\dot y - \mathrm{i}\dot x = -\mathrm{i}\dot\zeta$, this is $I_1\ddot\zeta - \mathrm{i}p_\psi\dot\zeta - mgl\,\zeta = 0$, with $p_\psi = I_3\omega_3$.
 
-(b) With $\zeta = \mathrm{e}^{\mathrm{i}\Omega t}$ the equation becomes $-I_1\Omega^2 + I_3\omega_3\Omega - mgl = 0$. These are the rates of @eq:gyr-two-rates at $\theta = 0$. Both roots are real when $I_3^2\omega_3^2 \ge 4I_1\,mgl$, the condition @eq:gyr-sleeping. A small motion near the vertical is then a sum of two circles, gone round at the two rates, and it stays small.
+(b) With $\zeta = \mathrm{e}^{\mathrm{i}\Omega t}$ the equation becomes $-I_1\Omega^2 + I_3\omega_3\Omega - mgl = 0$. These are the rates of @eq:gyr-two-rates at $\theta = 0$. Both roots are real when $I_3^2\omega_3^2 \ge 4I_1\,mgl$. When the inequality is strict, as in @eq:gyr-sleeping, the roots differ, and a small motion near the vertical is a sum of two circles, gone round at the two rates, that stays small. At equality the root is double, and a part of the motion grows in proportion to $t$.
 
 (c) At 15 turns a second, $I_3\omega_3 = \qty{2.121e-3}{kg m^2/s}$, and the roots are \qty{9.16}{rad/s} and \qty{28.53}{rad/s}. At 12 turns a second, $I_3^2\omega_3^2 = \qty{2.878e-6}{kg^2 m^4/s^2}$ is below $4I_1\,mgl = \qty{3.310e-6}{kg^2 m^4/s^2}$. The roots are $\Omega = I_3\omega_3/2I_1 \pm \mathrm{i}\gamma$, with the real part \qty{15.08}{rad/s} and $\gamma = \qty{5.84}{s^-1}$. One of the two solutions grows as $\mathrm{e}^{\gamma t}$, and the axis spirals out.
 :::
@@ -251,13 +251,13 @@ With $p_\psi = I_3(\dot\psi + \dot\phi\cos\theta)$, the function $R$ is $\tfrac1
 ::: solution exr:gyr-earth-moment
 (a) $C/(M_\oplus R_\mathrm{e}^2) = J_2/H = 1.0826359/3.273795 = 0.3307$.
 
-(b) Write $k = 0.546$ and $\bar\rho = \qty{5513}{kg/m^3}$. The mass gives $\rho_\mathrm{m} + (\rho_\mathrm{c} - \rho_\mathrm{m})k^3 = \bar\rho$. The moment of a ball is $\tfrac25$ of its mass times the square of its radius, so the moment gives $\tfrac25\left[\rho_\mathrm{m} + (\rho_\mathrm{c} - \rho_\mathrm{m})k^5\right] = 0.3307\,\bar\rho$. With $k^3 = 0.1630$ and $k^5 = 0.0486$, subtract the two: $(\rho_\mathrm{c} - \rho_\mathrm{m})(k^3 - k^5) = (1 - 0.3307/0.4)\,\bar\rho$, so $\rho_\mathrm{c} - \rho_\mathrm{m} = \qty{8350}{kg/m^3}$. Then $\rho_\mathrm{m} = \qty{4150}{kg/m^3}$ and $\rho_\mathrm{c} = \qty{12500}{kg/m^3}$. The real core and mantle are not uniform, but the model shows that a value well below $0.4$ needs a core about three times as dense as the mantle.
+(b) Write $k = 0.546$ and $\bar\rho = \qty{5513}{kg/m^3}$. The mass gives $\rho_\mathrm{m} + (\rho_\mathrm{c} - \rho_\mathrm{m})k^3 = \bar\rho$. The moment of a ball is $\tfrac25$ of its mass times the square of its radius, so the moment gives $\tfrac25\left[\rho_\mathrm{m} + (\rho_\mathrm{c} - \rho_\mathrm{m})k^5\right] = 0.3307\,\bar\rho$. With $k^3 = 0.1628$ and $k^5 = 0.0485$, subtract the two: $(\rho_\mathrm{c} - \rho_\mathrm{m})(k^3 - k^5) = (1 - 0.3307/0.4)\,\bar\rho$, so $\rho_\mathrm{c} - \rho_\mathrm{m} = \qty{8360}{kg/m^3}$. Then $\rho_\mathrm{m} = \qty{4150}{kg/m^3}$ and $\rho_\mathrm{c} = \qty{12500}{kg/m^3}$. The real core and mantle are not uniform, but the model shows that a value well below $0.4$ needs a core about three times as dense as the mantle.
 
 (c) $M_\oplus R_\mathrm{e}^2 = \qty{2.430e38}{kg m^2}$, so $C = \qty{8.03e37}{kg m^2}$ and $C\omega = \qty{5.86e33}{kg m^2/s}$. The rate \qty{50.385}{″/yr} is \qty{7.74e-12}{rad/s}, and the torque is $C\omega\,\Omega\sin\varepsilon = \qty{1.80e22}{N m}$. M1 found the same torque from the same rate.
 :::
 
 ::: answer exr:gyr-moon-nod
-(c) $\Delta\varepsilon = \Omega_\mathrm{m} i/\nu = \qty{9.13}{″}$ and $\Delta\phi = 2\Delta\varepsilon\cot2\varepsilon = \qty{17.09}{″}$.
+(c) $\Delta\varepsilon = \Omega_\mathrm{m}\sin i/\nu = \qty{9.13}{″}$ and $\Delta\phi = 2\Delta\varepsilon\cot2\varepsilon = \qty{17.09}{″}$.
 :::
 
 ::: hint exr:gyr-moon-nod
@@ -269,7 +269,7 @@ In (b) the first-order part of $\dot{\mathbf{s}}$ is $-\kappa\left[(\boldsymbol\
 
 (b) Here $\boldsymbol\delta\cdot\mathbf{s} = -i\sin\varepsilon\sin N$ and $\boldsymbol\delta\times\mathbf{s} = i(\cos\varepsilon\sin N, -\cos\varepsilon\cos N, -\sin\varepsilon\cos N)$. The first-order part of $\dot{\mathbf{s}}$ of the hint has the $x$ part $-\kappa i\sin N(\cos^2\varepsilon - \sin^2\varepsilon) = -\kappa i\cos2\varepsilon\sin N$. Its $y$ and $z$ parts are $-\kappa i\cos\varepsilon\cos N\,(-\cos\varepsilon, -\sin\varepsilon)$, which is $-\kappa i\cos\varepsilon\cos N$ times $\partial\mathbf{s}/\partial\varepsilon$. So $\dot\varepsilon = -\Omega_\mathrm{m} i\cos N$. A turn by $\mathrm{d}\phi$ about $\hat{\mathbf{z}}$ moves $\mathbf{s}$ by $\sin\varepsilon\,\mathrm{d}\phi$ along $x$, so $\dot\phi = -\kappa i\cos2\varepsilon\sin N/\sin\varepsilon = -2\Omega_\mathrm{m} i\cot2\varepsilon\sin N$.
 
-(c) With $N = N_0 - \nu t$, $\int\cos N\,\mathrm{d}t = -\sin N/\nu$ and $\int\sin N\,\mathrm{d}t = \cos N/\nu$. So $\varepsilon$ swings as $(\Omega_\mathrm{m} i/\nu)\sin N$ and $\phi$ as $-(2\Omega_\mathrm{m} i\cot2\varepsilon/\nu)\cos N$, which is @eq:gyr-earth-nod. With $\Omega_\mathrm{m} = \qty{34.36}{″/yr}$, $i = \qty{0.0898}{rad}$ and $\nu = \qty{0.3376}{rad/yr}$, $\Delta\varepsilon = \qty{9.13}{″}$, and with $2\cot2\varepsilon = 1.869$, $\Delta\phi = \qty{17.09}{″}$.
+(c) With $N = N_0 - \nu t$, $\int\cos N\,\mathrm{d}t = -\sin N/\nu$ and $\int\sin N\,\mathrm{d}t = \cos N/\nu$. So $\varepsilon$ swings as $(\Omega_\mathrm{m} i/\nu)\sin N$ and $\phi$ as $-(2\Omega_\mathrm{m} i\cot2\varepsilon/\nu)\cos N$, which is @eq:gyr-earth-nod. With $\Omega_\mathrm{m} = \qty{34.36}{″/yr}$, $\sin i = 0.0897$ (to the first order $i$ and $\sin i$ agree, and @eq:gyr-earth-nod writes $\sin i$) and $\nu = \qty{0.3376}{rad/yr}$, $\Delta\varepsilon = \qty{9.13}{″}$, and with $2\cot2\varepsilon = 1.869$, $\Delta\phi = \qty{17.09}{″}$.
 :::
 
 ::: answer exr:gyr-hum

@@ -17,9 +17,9 @@ A spinning gyroscope weighs the same as one at rest. Its tower pushes up on it w
 :::
 
 ::: misconception mis:gyr-friction-nod (Nutation comes from friction)
-The nod comes from the start. A top let go at rest has $\dot\phi = 0$, which is not the steady rate, so it must nod (@sec:gyr-nutation). A top with no friction at all nods for ever, between the turning points of @fig:gyr-potential. Friction does the opposite. It damps the nod within a few seconds, so that only the steady precession is left. A started top that already moves at the steady rate never nods at all.
+The nod comes from the start. A top let go at rest has $\dot\phi = 0$, which is not the steady rate, so it must nod (@sec:gyr-nutation). A top with no friction at all nods for ever, between the turning points of @fig:gyr-potential. Friction does the opposite. It damps the nod within a few seconds, so that only the steady precession is left. A top started at the steady rate never nods at all.
 :::
 
-::: misconception mis:gyr-seasons (The precession of the Earth changes the seasons by tilting its axis)
+::: misconception mis:gyr-seasons (Precession changes the tilt of the axis)
 The precession turns the axis round the pole of the ecliptic at a fixed tilt of about $23.4^\circ$ (@sec:gyr-earth). It does not change the tilt, which sets the seasons. The nod of 18.6 years changes the tilt, but only by \qty{9.2}{″} each way. What the precession does change is the time of the year at which the Earth is nearest the Sun. Today that comes in early January, in the northern winter. The axis turns, and the long axis of the orbit turns slowly the other way, so in about 11 000 years the nearest point will come in the northern summer. The tilt itself swings between about $22.1^\circ$ and $24.5^\circ$ over 41 000 years, for another reason: the pull of the planets on the orbit of the Earth.
 :::

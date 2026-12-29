@@ -60,7 +60,7 @@ This is @eq:gyr-least-spin at $\theta = 0$. A top that spins fast enough sleeps,
 The sleeping top. (a) The effective potential $V - mgl$ of the model top with $p_\phi = p_\psi$, at 20, 12.87 and 10 turns a second. At 20 turns the upright place is the bottom of a well. At 12.87 turns it is flat near $\theta = 0$, and at 10 turns it is the top of a hill. (b) The two rates at which the axis of the upright top circles after a small push, against the spin. They meet at \qty{80.86}{rad/s}. Below that spin there is no circling at a fixed size, and the dashed line gives the rate at which the tilt grows.
 :::
 
-Near the vertical a push sets the axis circling, at one of the two roots of $I_1\dot\phi^2 - I_3\omega_3\dot\phi + mgl = 0$, the rates of @eq:gyr-two-rates at $\theta = 0$. When the spin falls below the limit, the roots become complex. The axis then circles at $I_3\omega_3/2I_1$, and the tilt grows as $\mathrm{e}^{\gamma t}$, with
+Near the vertical a push sets the axis circling. In general the motion is a sum of two circles, gone round at the two roots of $I_1\dot\phi^2 - I_3\omega_3\dot\phi + mgl = 0$, the rates of @eq:gyr-two-rates at $\theta = 0$. When the spin falls below the limit, the roots become complex. The axis then circles at $I_3\omega_3/2I_1$, and the tilt grows as $\mathrm{e}^{\gamma t}$, with
 
 $$ \gamma = \frac{\sqrt{4I_1\,mgl - I_3^2\omega_3^2}}{2I_1} . $$
 
