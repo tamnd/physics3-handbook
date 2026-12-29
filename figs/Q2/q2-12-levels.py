@@ -48,7 +48,7 @@ ALT = ("The error of the levels in percent against the number of humps from 1 to
 @figure("q2-12-levels", size=(FULL, 2.6), alt=ALT)
 def levels(c):
     f = ph.Frame(c, (0.5, 8.5), (-20, 12), box=(0, 0, 9.0, 4.0))
-    f.axes("n", "", "", "", xticks=N, yticks=(-20, -10, 0, 10), yticklabels=["-20 %", "-10 %", "0", "10 %"], over=(0.25, 0.2))
+    f.axes("n", "", "", "", xticks=N, yticks=(-20, -10, 0, 10), yticklabels=[r"-20\,\%", r"-10\,\%", "0", r"10\,\%"], over=(0.25, 0.2))
     for k, color in ((1, "ink"), (4, "accent")):
         c.path([f(n, e) for n, e in zip(N, ERR[k], strict=True)], color=color, width=style.CTRL)
         for n, e in zip(N, ERR[k], strict=True):
