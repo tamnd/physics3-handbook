@@ -1,7 +1,7 @@
 ---
 title: Cùng nhau hay tránh nhau
 source: content/Q2-quantum-mechanics/10-identical-particles/04-idp-bunching.md
-source_hash: "d83dc31f"
+source_hash: "58e27192"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Các nguyên tử rơi $\qty{63}{cm}$. Hãy tính $\ell$ cho cả hai loại hel
 *So sánh.* Các bề rộng đo được là $0{,}75 \pm 0{,}07$ và $0{,}56 \pm 0{,}08$ milimét. Cả hai đều lớn hơn giá trị tính được một chút. Trong tỉ số của chúng, kích thước của đám mây tự triệt tiêu. Tỉ số ấy phải bằng nghịch đảo tỉ số các khối lượng, tức là 1,33, và giá trị đo được là $1{,}3 \pm 0{,}2$.
 :::
 
-Vì sao đường cong đo được chỉ lên đến 1,03 mà không lên đến 2? Đám mây dài $\qty{110}{\micro m}$, gấp chín lần bề dày của nó. Vậy theo @eq:idp-pairs, hình ảnh theo phương này hẹp hơn chín lần, chưa đến một phần mười milimét. Theo phương ấy, máy đếm làm nhoè các khoảng cách đi nửa milimét. Vì thế, phần lớn các cặp mà nó coi là gần thì chưa đủ gần. Độ nhoè lấy đi phần lớn độ tương phản, và nó làm như vậy với cả hai loại.
+Vì sao đường cong đo được chỉ lên đến 1,03 mà không lên đến 2? Đám mây dài $\qty{110}{\micro m}$, gấp chín lần bề dày của nó. Vậy theo @eq:idp-pairs, hình ảnh theo phương này chỉ rộng bằng một phần chín, chưa đến một phần mười milimét. Theo phương ấy, máy đếm làm nhoè các khoảng cách đi nửa milimét. Vì thế, phần lớn các cặp mà nó coi là gần thì chưa đủ gần. Độ nhoè lấy đi phần lớn độ tương phản, và nó làm như vậy với cả hai loại.
 
 Các con số thì nhỏ, nhưng điều chúng nói lên thì mạnh. Những nguyên tử trung hoà, ở xa nhau và không có lực nào giữa chúng, đến nơi theo cặp hoặc tránh nhau. Một neutron trong hạt nhân quyết định chúng làm điều nào.
 

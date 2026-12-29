@@ -98,7 +98,7 @@ The atoms fall $\qty{63}{cm}$. Calculate $\ell$ for both kinds of helium with $s
 *Compare.* The measured widths are $0.75 \pm 0.07$ and $0.56 \pm 0.08$ millimetres. Both are a little larger than calculated. The size of the cloud drops out of their ratio. It should be the inverse ratio of the masses, 1.33, and the measured one is $1.3 \pm 0.2$.
 :::
 
-Why does the measured curve rise only to 1.03 and not to 2? The cloud is $\qty{110}{\micro m}$ long, nine times its thickness. So by @eq:idp-pairs the pattern in this direction is nine times narrower, less than a tenth of a millimetre. The detector blurs the distances there by half a millimetre. So most of the pairs that it calls close are not close enough. The blurring takes away most of the contrast, and it does so for both kinds.
+Why does the measured curve rise only to 1.03 and not to 2? The cloud is $\qty{110}{\micro m}$ long, nine times its thickness. So by @eq:idp-pairs the pattern in this direction is only one ninth as wide, less than a tenth of a millimetre. The detector blurs the distances there by half a millimetre. So most of the pairs that it calls close are not close enough. The blurring takes away most of the contrast, and it does so for both kinds.
 
 The numbers are small, but the message is strong. Neutral atoms, far apart and without any force between them, land in pairs or avoid each other. One neutron in the nucleus decides which of the two they do.
 
