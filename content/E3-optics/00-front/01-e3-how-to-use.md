@@ -76,7 +76,7 @@ The labs use a phone, a laptop with a liquid-crystal screen, a red laser pointer
 | A recordable DVD, black card, black tape, a compact fluorescent lamp | 12, 13 | 6 |
 | Three microscope slides, a piece of clear plastic, aquarium silicone or a hot glue gun | 13 | 4 |
 
-: The kit of the book. The items cost about 60 US dollars in 2026, or about 120 with a Michelson kit. {#tbl:e3-kit}
+: The kit of the book. With the home-built Michelson the items cost about 70 US dollars in 2026, and with a Michelson kit about 120. {#tbl:e3-kit}
 
 Four labs use published data as well: the luminous efficiency of the eye in Chapter 1, the refractive index of water and glass in Chapters 2 and 13, the readings of Michelson and Morley in Chapter 7, and the solar spectrum with the table of atomic lines in Chapter 12.
 

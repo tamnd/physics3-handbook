@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/E3-optics/99-back/01-e3-answers.md
-source_hash: "be7cb02f"
+source_hash: "9e7562e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 2. Trong không khí $\lambda = v/f = 343/440 = \qty{0.780}{m}$, và trong nước $\lambda = 1480/440 = \qty{3.36}{m}$. Tần số giữ nguyên, vì hai bên của mặt phân cách chuyển động cùng nhau, nên mỗi dao động ở một bên làm ra đúng một dao động ở bên kia. Tốc độ và bước sóng thay đổi. (M2, Chương 7, Phản xạ và truyền qua.)
 3. $\mathcal{R} = (Z_1 - 3Z_1)/(Z_1 + 3Z_1) = -2/4 = -0{,}50$. Công suất phản xạ tỉ lệ với bình phương biên độ, nên chỗ nối phản xạ phần $\mathcal{R}^2 = 0{,}25$ của công suất, và cho đi qua phần $0{,}75$ còn lại. Dấu trừ cho bạn biết sóng phản xạ bị lật ngược. (M2, Chương 7, Phản xạ và truyền qua.)
 4. $k = 2\pi/10 = \qty{0.6283}{rad/m}$ và $\omega = \sqrt{9{,}80665 \times 0{,}6283} = \qty{2.482}{rad/s}$. Vận tốc pha là $\omega/k = \qty{3.95}{m/s}$. Vì $\omega \propto k^{1/2}$, vận tốc nhóm $\mathrm{d}\omega/\mathrm{d}k$ bằng một nửa giá trị đó, $\qty{1.98}{m/s}$. (M2, Chương 10, Vận tốc pha và vận tốc nhóm.)
-5. Công suất trải ra trên một mặt cầu có diện tích $4\pi r^2$. Ở \qty{2.0}{m} cường độ là $1{,}0/(4\pi \times 4{,}0) = \qty{0.0199}{W/m^2}$. Ở \qty{4.0}{m} nó nhỏ hơn bốn lần, $\qty{0.00497}{W/m^2}$. (M2, Chương 11, Sóng phẳng và sóng cầu.)
+5. Công suất trải ra trên một mặt cầu có diện tích $4\pi r^2$. Ở \qty{2.0}{m} cường độ là $1{,}0/(4\pi \times 4{,}0) = \qty{0.0199}{W/m^2}$. Ở \qty{4.0}{m} nó bằng 1/4 giá trị đó, $\qty{0.00497}{W/m^2}$. (M2, Chương 11, Sóng phẳng và sóng cầu.)
 6. Bước sóng là $340/1000 = \qty{0.340}{m}$. Hai đường đi chênh nhau $3{,}51 - 3{,}00 = \qty{0.51}{m}$, tức là $1{,}5$ bước sóng. Một hiệu bằng một số bán nguyên lần bước sóng làm hai sóng triệt tiêu nhau, nên chỗ đó yên lặng. (M2, Chương 12, Hai nguồn.)
 7. Với góc nhỏ, các chỗ âm to liền kề cách nhau $\lambda L/d$: $0{,}034 \times 5{,}0/0{,}20 = \qty{0.85}{m}$. (M2, Chương 12, Hai nguồn.)
 8. Hướng im lặng thứ nhất của một khe có độ rộng $a$ ở $\sin\theta = \lambda/a = 0{,}343/0{,}90 = 0{,}381$, nên $\theta = 22{,}4^\circ$. (M2, Chương 12, Nhiễu xạ.)

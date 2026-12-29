@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/E3-optics/00-front/01-e3-how-to-use.md
-source_hash: "68ac41b2"
+source_hash: "01ed3bcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Các bài thực hành dùng một điện thoại, một máy tính xách tay c
 | Một đĩa DVD ghi được, bìa đen, băng dính đen, một đèn huỳnh quang compact | 12, 13 | 6 |
 | Ba lam kính hiển vi, một miếng nhựa trong, keo silicon dùng cho bể cá hoặc một súng bắn keo nến | 13 | 4 |
 
-: Bộ dụng cụ của cuốn sách. Các món tốn khoảng 60 đô la Mỹ năm 2026, hoặc khoảng 120 nếu có bộ Michelson. {#tbl:e3-kit}
+: Bộ dụng cụ của cuốn sách. Với giao thoa kế Michelson tự làm, các món tốn khoảng 70 đô la Mỹ năm 2026, và khoảng 120 nếu dùng bộ Michelson. {#tbl:e3-kit}
 
 Bốn bài thực hành còn dùng cả dữ liệu đã công bố: hiệu suất phát sáng của mắt ở Chương 1, chiết suất của nước và thủy tinh ở các Chương 2 và 13, các số đo của Michelson và Morley ở Chương 7, và phổ Mặt Trời cùng bảng các vạch nguyên tử ở Chương 12.
 

@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra cột mốc
 source: content/E3-optics/99-back/05-e3-milestone-check.md
-source_hash: "19738233"
+source_hash: "b4f86094"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cột mốc của cuốn sách có hai phần. Ở phần thứ nhất bạn ch�
 
 : Các bề rộng trong bản ghi mô phỏng của @sec:dif-hair-lab, từ các khoảng tối của @tbl:dif-lab-gaps, với tường ở $L = \qty{2.00}{m}$ và ánh sáng \qty{650}{nm}. {#tbl:e3-ms-widths}
 
-Phép khớp cho hệ số góc tới 0,3 phần trăm, và nhãn của bút laser thêm 0,8 phần trăm, nên bề rộng đúng tới khoảng 1 phần trăm. Một panme đọc tới \qty{0.01}{mm} cho 0,07 hoặc \qty{0.08}{mm}, kém sắc nét mười lần. Sợi tóc và khe cho cùng một quy luật, vì theo nguyên lí Babinet một dải chắn và một khe cùng bề rộng có cùng ảnh nhiễu xạ bên ngoài phần trung tâm (@sec:dif-babinet).
+Phép khớp cho hệ số góc tới 0,3 phần trăm, và nhãn của bút laser thêm 0,8 phần trăm, nên bề rộng đúng tới khoảng 1 phần trăm. Một panme đọc tới \qty{0.01}{mm} cho 0,07 hoặc \qty{0.08}{mm}, thô gấp khoảng mười lần. Sợi tóc và khe cho cùng một quy luật, vì theo nguyên lí Babinet một dải chắn và một khe cùng bề rộng có cùng ảnh nhiễu xạ bên ngoài phần trung tâm (@sec:dif-babinet).
 
 ## Ảnh nhiễu xạ so với biến đổi Fourier
 
@@ -58,18 +58,18 @@ Hãy giải mỗi bài trên giấy trước khi đọc đáp số. Đáp số c
 
 ### Đáp số
 
-1. Ảnh có đường kính $f_\mathrm{o}\alpha_\odot = \qty{101.8}{mm} \times 9{,}30 \times 10^{-3} = \qty{0.947}{mm}$. Thấu kính thu ánh sáng của một diện tích lớn gấp $(D/d)^2 = (40{,}0/0{,}947)^2 = 1785$ lần diện tích của ảnh, và cho qua $0{,}96^2 = 0{,}92$ phần của nó. Vậy tấm bìa nhận độ rọi năng lượng khoảng 1650 lần ánh nắng, khoảng \qty{1.6}{MW/m^2}. Đó là lí do một thấu kính để dưới nắng có thể gây cháy. Thấu kính có $N = 101{,}8/40{,}0 = 2{,}55$, nên $r_\mathrm{A} = 1{,}22 \times \qty{550}{nm} \times 2{,}55 = \qty{1.7}{\micro m}$. Ảnh có bán kính \qty{473}{\micro m}, lớn hơn 280 lần, nên kích thước của Mặt Trời quyết định nó. Ảnh là một bức hình của đĩa Mặt Trời.
+1. Ảnh có đường kính $f_\mathrm{o}\alpha_\odot = \qty{101.8}{mm} \times 9{,}30 \times 10^{-3} = \qty{0.947}{mm}$. Thấu kính thu ánh sáng của một diện tích lớn gấp $(D/d)^2 = (40{,}0/0{,}947)^2 = 1785$ lần diện tích của ảnh, và cho qua $0{,}96^2 = 0{,}92$ phần của nó. Vậy tấm bìa nhận độ rọi năng lượng khoảng 1650 lần ánh nắng, khoảng \qty{1.6}{MW/m^2}. Đó là lí do một thấu kính để dưới nắng có thể gây cháy. Thấu kính có $N = 101{,}8/40{,}0 = 2{,}55$, nên $r_\mathrm{A} = 1{,}22 \times \qty{550}{nm} \times 2{,}55 = \qty{1.7}{\micro m}$. Ảnh có bán kính \qty{473}{\micro m}, lớn gấp 280 lần, nên kích thước của Mặt Trời quyết định nó. Ảnh là một bức hình của đĩa Mặt Trời.
 2. Vật kính phân giải $\theta_\mathrm{R} = 1{,}22 \times \qty{550}{nm}/\qty{40.0}{mm} = 1{,}68 \times 10^{-5}$ rad. Số bội giác là $f_\mathrm{o}/f_\mathrm{e} = 3{,}93$. Mắt phân giải $1' = 2{,}91 \times 10^{-4}$ rad, và qua kính thiên văn là $2{,}91 \times 10^{-4}/3{,}93 = 7{,}40 \times 10^{-5}$ rad, lớn gấp 4,4 lần của vật kính. Vậy mắt là giới hạn. Trên bức tường, kính cho thấy các chi tiết $\qty{25}{m} \times 7{,}40 \times 10^{-5} = \qty{1.85}{mm}$, trong khi giới hạn của vật kính là \qty{0.42}{mm}. Hai giới hạn bằng nhau ở số bội giác $2{,}91 \times 10^{-4}/1{,}68 \times 10^{-5} = 17{,}3$, với $f_\mathrm{e} = \qty{101.8}{mm}/17{,}3 = \qty{5.9}{mm}$. Một thị kính mạnh hơn làm ảnh lớn hơn nhưng không cho thấy chi tiết mới.
 
 ## Phần II: ánh sáng là sóng vectơ
 
 3. Ánh nắng chiếu xuống một mặt hồ phẳng lặng, $n = 1{,}333$, dưới góc Brewster. Tìm góc tới (@eq:frs-brewster), góc khúc xạ, và phần ánh nắng mà mặt hồ phản xạ (@eq:frs-sine-forms). Trường của ánh sáng phản xạ hướng theo phương nào? Một cặp kính râm phân cực, coi như các tấm lí tưởng, có trục nghiêng $10^\circ$ so với phương thẳng đứng. Tìm phần ánh nắng đến mắt sau mặt hồ và kính (@eq:pol-malus-real). (Các Chương 5 và 6)
-4. Một lăng kính vuông góc bằng N-BK7, $n = 1{,}5168$, gửi ánh sáng trở lại theo đường cũ. Ánh sáng đi vào mặt dài của nó theo phương vuông góc, và phản xạ ở hai mặt ngắn, mỗi lần dưới góc $45^\circ$. Chứng tỏ rằng cả hai lần phản xạ đều là phản xạ toàn phần. Tìm hiệu pha $\Delta$ giữa p và s ở một lần phản xạ (@eq:frs-tir-delta) và sau cả hai lần. Ánh sáng phân cực thẳng đi vào ở góc $45^\circ$ so với mặt phẳng tới. Mô tả ánh sáng đi ra (@sec:pol-states). Những trạng thái phân cực thẳng nào đi ra không đổi? (Các Chương 5 và 6)
+4. Một lăng kính vuông góc bằng N-BK7, $n = 1{,}5168$, gửi ánh sáng trở lại theo đường cũ. Ánh sáng đi vào mặt dài của nó theo phương vuông góc, và phản xạ ở hai mặt ngắn, mỗi lần dưới góc $45^\circ$. Chứng tỏ rằng cả hai lần phản xạ đều là phản xạ toàn phần. Tìm hiệu pha $\Delta$ giữa p và s ở một lần phản xạ (@eq:frs-tir-delta) và sau cả hai lần. Ánh sáng phân cực thẳng đi vào ở góc $45^\circ$ so với mặt phẳng tới. Mô tả ánh sáng đi ra (@sec:pol-states), cùng phương của trục dài theo các trục cố định. Những trạng thái phân cực thẳng nào đi ra không đổi? (Các Chương 5 và 6)
 
 ### Đáp số
 
 3. $\tan\theta_\mathrm{B} = 1{,}333$, nên $\theta_\mathrm{B} = 53{,}1^\circ$. Ở góc Brewster tia phản xạ và tia khúc xạ vuông góc với nhau, nên $\theta_2 = 36{,}9^\circ$. Khi đó $R_\mathrm{s} = \sin^2(\theta_1 - \theta_2)/\sin^2(\theta_1 + \theta_2) = \sin^2 16{,}2^\circ = 0{,}078$, và $R_\mathrm{p} = 0$. Một nửa ánh nắng không phân cực là s, nên mặt hồ phản xạ 0,039 của nó, toàn bộ có trường vuông góc với mặt phẳng tới, tức là nằm ngang. Trục của kính hợp với trường đó góc $80^\circ$ và cho qua $\cos^2 80^\circ = 0{,}030$ của nó. Vậy $0{,}030 \times 0{,}039 = 0{,}0012$ của ánh nắng đến mắt, 3 phần trăm của ánh chói. Với trục thẳng đứng, không có gì qua được.
-4. Góc giới hạn là $\arcsin(1/1{,}5168) = 41{,}2^\circ$, nhỏ hơn $45^\circ$, nên cả hai lần phản xạ đều là phản xạ toàn phần. Với $n = 1/1{,}5168$, $\tan(\Delta/2) = \cos 45^\circ\sqrt{0{,}5 - 0{,}4347}/0{,}5 = 0{,}362$, nên $\Delta = 39{,}8^\circ$ ở mỗi lần phản xạ. Hai lần phản xạ có chung một mặt phẳng tới, nên các pha cộng lại thành $79{,}5^\circ$. Các mặt mà ánh sáng đi qua theo phương vuông góc không đổi pha. Hai thành phần s và p bằng nhau và lệch nhau $79{,}5^\circ$, nên ánh sáng ra phân cực elip, với trục dài theo phương phân cực ban đầu và tỉ số hai trục $\tan 39{,}8^\circ = 0{,}83$. Ánh sáng phân cực thẳng nằm trong mặt phẳng tới hoặc vuông góc với nó chỉ có một thành phần và đi ra vẫn phân cực thẳng.
+4. Góc giới hạn là $\arcsin(1/1{,}5168) = 41{,}2^\circ$, nhỏ hơn $45^\circ$, nên cả hai lần phản xạ đều là phản xạ toàn phần. Với $n = 1/1{,}5168$, $\tan(\Delta/2) = \cos 45^\circ\sqrt{0{,}5 - 0{,}4347}/0{,}5 = 0{,}362$, nên $\Delta = 39{,}8^\circ$ ở mỗi lần phản xạ. Hai lần phản xạ có chung một mặt phẳng tới, nên các pha cộng lại thành $79{,}5^\circ$. Các mặt mà ánh sáng đi qua theo phương vuông góc không đổi pha. Elip hướng theo phương nào? Lấy các trục cố định, $x$ nằm trong mặt phẳng tới và $y$ vuông góc với nó. Với các mũi tên quy chiếu của @sec:frs-coefficients, $r_\mathrm{s} = \mathrm{e}^{\mathrm{i}\delta_\mathrm{s}}$ và $r_\mathrm{p} = -\mathrm{e}^{\mathrm{i}\delta_\mathrm{p}}$ (@sec:frs-tir). Theo dõi các mũi tên qua cả hai mặt: thành phần $y$ quay lại nhân với $\mathrm{e}^{2\mathrm{i}\delta_\mathrm{s}}$, còn thành phần $x$ nhân với $-\mathrm{e}^{2\mathrm{i}\delta_\mathrm{p}}$. Nếu không có các độ lệch pha, một đường thẳng hợp $45^\circ$ với mặt phẳng tới sẽ quay lại thành đường thẳng hợp $45^\circ$ ở phía bên kia, vuông góc với đường thẳng lúc đi vào. Độ lệch pha $79{,}5^\circ$ mở đường thẳng đó thành một elip. Trục dài của elip nằm theo đường thẳng đối xứng đó, và tỉ số hai trục là $\tan 39{,}8^\circ = 0{,}83$. Ánh sáng phân cực thẳng nằm trong mặt phẳng tới hoặc vuông góc với nó chỉ có một thành phần và đi ra vẫn phân cực thẳng.
 
 ## Phần III: giao thoa
 
