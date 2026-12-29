@@ -29,7 +29,7 @@ def opening(c):
     xa0, xa1 = 1.75, 2.25
     ph.wire(c, [lead_m, (lead_m[0], ya), (xa0, ya)])
     c.path([(xa0, ya + 0.25), (xa1, ya), (xa0, ya - 0.25)], color="ink", width=PART, closed=True)
-    c.text((xa0 + 0.17, ya), "gain", pos="center", size="scriptsize")
+    c.text(((xa0 + xa1) / 2, ya + 0.27), "gain", pos="above", size="footnotesize")
     ph.wire(c, [(xa1, ya), (lead_s[0], ya), lead_s])
     c.arrow((1.0, ya - 0.42), (3.0, ya - 0.42), width=style.VECTOR, color="muted")
     c.label((2.0, ya - 0.42), r"\mathrm{signal,\ at\ once}", pos="below", size="footnotesize", color="muted", gap=2)
@@ -40,5 +40,5 @@ def opening(c):
     c.arrow((3.0, ym + 0.5), (1.0, ym + 0.5), width=style.VECTOR, color="accent")
     c.label((2.0, ym + 0.5), r"\mathrm{sound},\ 1.0\ \mathrm{m\ in}\ 2.9\ \mathrm{ms}", pos="above",
             size="footnotesize", color="accent", gap=2)
-    c.text((xm, ym - 0.32), "microphone", pos="center", size="footnotesize")
-    c.text((xs, ym - 0.4), "speaker", pos="center", size="footnotesize")
+    c.text((xm, ym + 0.2), "microphone", pos="above", size="footnotesize")
+    c.text((xs, ym + 0.3), "speaker", pos="above", size="footnotesize")

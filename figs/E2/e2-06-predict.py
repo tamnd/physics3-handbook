@@ -29,7 +29,7 @@ def predict(a, b):
         microphone(c, (xm, 0.6), s=0.24, face=1)
         speaker(c, (xs, 0.6), s=0.4, face=-1)
         ph.dimension(c, (xm, 0.2), (xs, 0.2), dist)
-        c.label(((xm + xs) / 2, 0.6), t, pos="above", size="footnotesize", gap=8)
+        c.label(((xm + 0.12 + xs - 0.25) / 2, 0.6), t, pos="center", size="footnotesize")
         c.label(((xm + xs) / 2, 1.05), pitch, pos="above", size="footnotesize", color="accent", gap=2)
     a.caption = "at 1.0 m"
     b.caption = "at 0.50 m"

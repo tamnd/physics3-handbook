@@ -70,7 +70,7 @@ def crossover(a, b):
     ph.wire(a, [(2.85, 1.0), (xs, 1.0)])
     ph.resistor(a, (xs, 1.0), (xs, 0.0), r"8\ \Omega", size=0.45, side=1)
     ground(a, (xs, 0.0))
-    a.text((xs, -0.25), "speaker", pos="center", size="footnotesize")
+    a.text((xs, -0.42), "speaker", pos="center", size="footnotesize")
     yb, xl = -0.4, 0.2
     ph.wire(a, [(xf, 1.0), (xf, yb), (xl, yb), (xl, p["-"][1]), p["-"]], color="accent")
     a.text((1.25, yb), "feedback", pos="below", size="footnotesize", color="accent")
