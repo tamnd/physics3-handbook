@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Euler needed a way to fix the place of a turning body by a few numbers. In his *Theoria motus corporum solidorum seu rigidorum* of 1765 he gave it by the arcs from a fixed direction to the three principal axes of the body and by the azimuths of those axes [@euler1765, Chapter 15, §809]. The three angles of @sec:gyr-euler-angles came in a memoir for the Berlin Academy, printed in 1767 [@euler1767, §1]. One angle is the azimuth of the axis of the body, one its distance from the zenith, and one the turn of the body about that axis. He also wrote the size of the angular velocity through their rates [@euler1767, §11], which @eq:gyr-omega gives as well. His signs and his order of the turns are not the ones every book uses today, and authors still choose different orders.
+Euler needed a way to fix the place of a turning body by a few numbers. His book of 1765, *Theoria motus corporum solidorum seu rigidorum*, did it with the principal axes of the body [@euler1765, Chapter 15, §809]. It gave the arc from a fixed direction to each axis and the azimuth of each axis. The three angles of @sec:gyr-euler-angles came in a memoir for the Berlin Academy, printed in 1767 [@euler1767, §1]. One angle is the azimuth of the axis of the body and one its distance from the zenith. The third is the turn of the body about that axis. He also wrote the size of the angular velocity through their rates [@euler1767, §11], which @eq:gyr-omega gives as well. His signs and his order of the turns are not the ones every book uses today, and authors still choose different orders.
 :::
 
 ::: note {for=history}

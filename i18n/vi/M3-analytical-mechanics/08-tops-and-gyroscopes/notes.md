@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/notes.md
-source_hash: "8f240660"
+source_hash: "0d88ce01"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Euler cần một cách xác định vị trí của một vật đang quay bằng một vài con số. Trong cuốn *Theoria motus corporum solidorum seu rigidorum* năm 1765, ông xác định nó bằng các cung từ một phương cố định đến ba trục chính của vật và bằng các góc phương vị của những trục ấy [@euler1765, Chapter 15, §809]. Ba góc của @sec:gyr-euler-angles xuất hiện trong một bài viết cho Viện Hàn lâm Berlin, in năm 1767 [@euler1767, §1]. Một góc là phương vị của trục của vật, một góc là khoảng cách của trục đến thiên đỉnh, và góc còn lại là phép quay của vật quanh trục ấy. Ông cũng viết độ lớn của vận tốc góc qua các tốc độ biến thiên của chúng [@euler1767, §11], điều mà @eq:gyr-omega cũng cho. Các quy ước dấu và thứ tự các phép quay của ông không phải là những thứ mà mọi sách ngày nay đều dùng, và các tác giả vẫn chọn những thứ tự khác nhau.
+Euler cần một cách xác định vị trí của một vật đang quay bằng một vài con số. Cuốn sách năm 1765 của ông, *Theoria motus corporum solidorum seu rigidorum*, làm việc đó bằng các trục chính của vật [@euler1765, Chapter 15, §809]. Sách cho cung từ một phương cố định đến mỗi trục và góc phương vị của mỗi trục. Ba góc của @sec:gyr-euler-angles xuất hiện trong một bài viết cho Viện Hàn lâm Berlin, in năm 1767 [@euler1767, §1]. Một góc là phương vị của trục của vật, một góc là khoảng cách của trục đến thiên đỉnh. Góc thứ ba là phép quay của vật quanh trục ấy. Ông cũng viết độ lớn của vận tốc góc qua các tốc độ biến thiên của chúng [@euler1767, §11], điều mà @eq:gyr-omega cũng cho. Các quy ước dấu và thứ tự các phép quay của ông không phải là những thứ mà mọi sách ngày nay đều dùng, và các tác giả vẫn chọn những thứ tự khác nhau.
 :::
 
 ::: note {for=history}
