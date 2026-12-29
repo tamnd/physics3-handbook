@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/08-linear-algebra/exercises.md
-source_hash: "0ea0890f"
+source_hash: "8adea41a"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,4 +70,50 @@ Cho $\mathsf{A}$ có các hàng $(10^6, 10^6)$ và $(1, 2)$. (a) Tìm $\kappa_\i
 
 ::: exercise exr:lin-grid-kappa {level=2 kind=computation}
 (a) Sửa `Example_gridRounding` để nó dịch ngẫu nhiên mỗi phụ tải và mỗi công suất phát đi tới 0,05 MW. Đó là nửa đơn vị ở chữ số thập phân cuối của tệp dữ liệu. Tìm độ thay đổi lớn nhất của một dòng công suất. (b) So sánh nó với cận trên của @eq:lin-cond, với $\kappa_\infty = 180$. (c) Bây giờ dịch mỗi điện kháng đi 1 phần trăm. Độ thay đổi lớn nhất của một dòng công suất có còn nhỏ so với 9 MW mà mô hình DC bị lệch không?
+:::
+
+## Bình phương tối thiểu
+
+::: exercise exr:lin-reflect {level=1 kind=computation}
+Cho cột $\mathbf{a}_1 = (3, 4)$. (a) Tìm $\lVert\mathbf{a}_1\rVert$. (b) Với $\alpha = -5$, lập $\mathbf{v} = \mathbf{a}_1 - \alpha\mathbf{e}_1$ và phép phản xạ @eq:lin-householder. Kiểm tra rằng $\mathsf{H}\mathbf{a}_1 = (-5, 0)$. (c) Kiểm tra rằng $\mathsf{H}$ giữ nguyên độ dài của $(1, 2)$. (d) Trên giấy, chọn $\alpha = +5$ cũng được. Vì sao chương trình chọn dấu của $\alpha$ ngược với dấu của phần tử đầu tiên của $\mathbf{a}_1$? Hãy nghĩ đến một cột như $(1, 10^{-9})$.
+:::
+
+::: exercise exr:lin-lauchli-digits {level=2 kind=derivation}
+Cho ma trận Läuchli @eq:lin-lauchli với $\delta = 10^{-7}$. (a) Gần 1, các số float64 cách nhau $2{,}2 \times 10^{-16}$. Trong số $1 + \delta^2$ được lưu, còn lại bao nhiêu chữ số có nghĩa của $\delta^2$? (b) Dùng @eq:lin-kappa-square để ước lượng số chữ số mà một lần giải hệ phương trình chuẩn đánh mất, với $\kappa(\mathsf{A}) \approx \sqrt 2/\delta$. So sánh với câu (a). (c) Với cùng ma trận ấy, QR mất khoảng bao nhiêu chữ số khi phép khớp tốt? (d) Với $\delta$ nào thì hệ phương trình chuẩn không cho chữ số đúng nào, còn QR vẫn cho khoảng 8 chữ số?
+:::
+
+::: exercise exr:lin-firas-columns {level=2 kind=computation}
+Sửa `Example_firas` để nó chia mỗi cột của $\mathsf{A}$ cho độ dài của cột trước khi khớp, với cơ sở là các lũy thừa của $\nu$. Sau đó nhân trả lại các hệ số. (a) In ra $\kappa(\mathsf{R})$ với các bậc từ 6 đến 16, và so sánh với bảng thứ nhất của @sec:lin-least-squares. (b) Số chữ số mà QR đánh mất có thay đổi không? Còn của hệ phương trình chuẩn thì sao? (c) Giải thích kết quả bằng phép co giãn cột ở @sec:lin-least-squares. Vì sao việc chuyển sang $x$ từ -1 đến 1 có tác dụng mạnh hơn phép co giãn?
+:::
+
+::: exercise exr:lin-chi2-down {level=3 kind=derivation}
+(a) Dùng @eq:lin-qr-split để chứng tỏ rằng giá trị chi bình phương nhỏ nhất là $\lVert\mathbf{y}_2\rVert^2$. (b) Thêm một cột vào $\mathsf{A}$, là lũy thừa kế tiếp. Chứng tỏ rằng chi bình phương nhỏ nhất không thể tăng. (c) Chứng tỏ rằng lượng giảm bằng bình phương của một con số mà QR vốn đã tính. (d) Với các phép khớp FIRAS, chi bình phương giảm từ 39,87 ở bậc 12 xuống 36,99 ở bậc 14. Bạn sẽ quyết định thế nào xem hai số hạng thêm vào có đáng giữ hay không?
+:::
+
+## Giá trị riêng
+
+::: exercise exr:lin-power-hand {level=1 kind=computation}
+Cho $\mathsf{A}$ có các hàng $(2, 1)$ và $(1, 2)$. Các giá trị riêng của nó là 3 và 1. (a) Chạy phương pháp lũy thừa bằng tay từ $\mathbf{x}_0 = (1, 0)$ trong ba bước. Tìm thương Rayleigh sau mỗi bước. (b) Chứng tỏ rằng sau mỗi bước, sai số của ước lượng được nhân với khoảng $(1/3)^2$. (c) Thay vào đó, bắt đầu từ $(1, -1)$. Điều gì xảy ra? Vì sao trong thực tế một vectơ ban đầu như thế không đáng lo?
+:::
+
+::: exercise exr:lin-boron {level=2 kind=computation}
+Bo là nguyên tố nhẹ hơn đứng cạnh cacbon trong bảng tuần hoàn, và nó cũng có thể chiếm chỗ của một nguyên tử silic. (a) Dùng @eq:lin-local với $\mu = 11/28{,}0855$ và $\mu = 10/28{,}0855$ để tìm $\lambda_\mathrm{L}$ của bo-11 và bo-10. Đổi chúng ra số sóng, như đã làm với cacbon. (b) Tìm $z$ cho mỗi đồng vị, và số nguyên tử lân cận ở mỗi bên dịch chuyển hơn 1 phần trăm của $u_0$. (c) Tìm tỉ số của hai số sóng. Vì sao mô hình có thể cho tỉ số chính xác hơn bản thân các số sóng?
+:::
+
+::: exercise exr:lin-stop-cost {level=2 kind=derivation}
+Sau mỗi bước, sai số của một phép lặp được nhân với $r$, tức $e_{k+1} = re_k$. (a) Chứng tỏ rằng một phép kiểm tra dừng khi độ thay đổi sau mỗi bước xuống dưới $\tau$ sẽ để lại sai số $\tau/(1 - r)$. (b) Với chuỗi tinh khiết, $r = 0{,}9986$ và $\tau = 4 \times 10^{-14}$. Tìm sai số còn lại. (c) Cần thêm bao nhiêu bước để sai số giảm xuống bằng chính $\tau$? (d) Phép lặp nghịch đảo với độ dịch 6 có $r = 0{,}024^2$ trên chuỗi có cacbon. Cùng phép kiểm tra ấy để lại sai số bao nhiêu ở đó?
+:::
+
+::: exercise exr:lin-jacobi-two {level=3 kind=derivation}
+Một phép quay Jacobi trong mặt phẳng $(p, q)$, với góc có tang $t$, đưa $b_{pq}$ về không khi $t^2 + 2\theta t - 1 = 0$, với $\theta = (b_{qq} - b_{pp})/(2b_{pq})$. (a) Chứng minh điều đó cho ma trận có các hàng $(a, b)$ và $(b, d)$. (b) Với các hàng $(2, 1)$ và $(1, 2)$, tìm $t$, góc quay và hai giá trị riêng. (c) Với các hàng $(3, 1)$ và $(1, 1)$, tìm hai nghiệm $t$, và góc ứng với nghiệm có độ lớn nhỏ hơn. Kiểm tra rằng các phần tử đường chéo mới là $2 \pm \sqrt 2$. (d) Vì sao chương trình lấy nghiệm có độ lớn nhỏ hơn?
+:::
+
+## Bài thực hành
+
+::: exercise exr:lin-lab-scale {level=1 kind=derivation}
+(a) Nhân mọi điện trở của @eq:lin-network với cùng một hệ số $s$. Chứng tỏ rằng $V_b$, $V_c$ và $V_d$ không đổi. (b) Một đồng hồ 10 MΩ đặt ở nút b cộng thêm $10^{-7}$ S vào một phần tử đường chéo. Giải thích vì sao ảnh hưởng của nó tăng gần như tỉ lệ với $s$. (c) Sai số do tải ở b là 0,18 mV khi $s = 1$. Ước lượng nó khi $s = 100$ và $s = 1000$. Vì sao ước lượng cho $s = 1000$ hơi quá lớn?
+:::
+
+::: exercise exr:lin-lab-bridge {level=3 kind=derivation}
+Mạng của bài thực hành chứa một mạch cầu. Điện trở b-c nối hai lối đi từ a đến d, một lối qua b và một lối qua c. (a) Chứng tỏ rằng không có dòng điện chạy trong b-c khi $V_b = V_c$. (b) Chứng tỏ rằng điều này xảy ra, với mọi $R_{bc}$, khi $R_{ab}/R_{bd} = R_{ac}/R_{cd}$. (c) Giữ nguyên các giá trị danh định khác, tìm $R_{ac}$ làm cân bằng mạch cầu. (d) Với $R_{ac}$ ấy, nghiệm của @eq:lin-network không phụ thuộc vào $R_{bc}$. Điều đó nói gì về việc tìm $R_{bc}$ từ các điện thế nút?
 :::

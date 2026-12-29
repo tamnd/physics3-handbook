@@ -34,7 +34,7 @@ The largest gaps sit next to the generators. The DC model has no losses, so bus 
 
 The fourteen buses are a toy. MATPOWER also holds a case of 13,659 buses with the size and complexity of the European high-voltage grid, though its numbers are made up [@josz2016]. So the chapter asks: how does a computer solve $\mathsf{A}\mathbf{x} = \mathbf{b}$ for many unknowns, what does it cost, and when can you trust the answer?
 
-Volume F3 solved small systems by elimination (@sec:mtx-elimination) and met systems that are fragile (@sec:mtx-ill-conditioned). This chapter looks at what happens when a computer does the work, with 16 digits and many unknowns. @sec:lin-elimination shows why a tiny pivot spoils the digits and how a row swap saves them. It counts the cost, $2N^3/3$ operations for $N$ unknowns, and times it. @sec:lin-lu keeps the work of elimination for many right sides, and solves a chain of $N$ unknowns in $O(N)$ operations. @sec:lin-condition asks how many digits of an answer are right. It meets a matrix that loses all sixteen, and comes back to the singular matrix of the grid. Later sections fit data by least squares and find the modes of coupled masses from eigenvalues. They also test the methods on a network of resistors built on a breadboard.
+Volume F3 solved small systems by elimination (@sec:mtx-elimination) and met systems that are fragile (@sec:mtx-ill-conditioned). This chapter looks at what happens when a computer does the work, with 16 digits and many unknowns. @sec:lin-elimination shows why a tiny pivot spoils the digits and how a row swap saves them. It counts the cost, $2N^3/3$ operations for $N$ unknowns, and times it. @sec:lin-lu keeps the work of elimination for many right sides, and solves a chain of $N$ unknowns in $O(N)$ operations. @sec:lin-condition asks how many digits of an answer are right. It meets a matrix that loses all sixteen, and comes back to the singular matrix of the grid. @sec:lin-least-squares fits a polynomial to the spectrum of the cosmic microwave background. It shows why the normal equations can lose twice as many digits as QR. @sec:lin-eigen finds the vibration of a carbon atom in silicon from the eigenvalues of a chain of masses. @sec:lin-network-lab tests the whole chain of reasoning on a network of resistors built on a breadboard.
 
 ## Goals
 
@@ -49,6 +49,12 @@ After this chapter you can:
 - solve a tridiagonal system in $O(N)$ operations;
 - compute the norm of a vector and of a matrix, and the condition number $\kappa(\mathsf{A})$;
 - tell the residual of an answer from its error, and estimate the digits lost from $\kappa$.
+- fit a model with more equations than unknowns by QR, and say why the normal equations square the condition number;
+- choose the variable of a polynomial fit so that its matrix is well conditioned;
+- find the largest eigenvalue by the power method, and one near a shift by inverse iteration;
+- stop an iteration on the residual, not on the change from one step to the next;
+- find every eigenvalue of a small symmetric matrix by Jacobi's rotations, and count the cost;
+- work out before a measurement how far each cause can move the result, and then check the prediction against the readings.
 
 ## Are you ready?
 
