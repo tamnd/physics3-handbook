@@ -77,7 +77,7 @@ def resistor(c, p, q, horizontal=False):
         rect(c, x0 - d, y0, x1 + d, y1, "white")
 
 
-@figure("r1-11-lab-setup", size=(FULL, 3.9), panels=2, cols=1, alt=ALT)
+@figure("r1-11-lab-setup", size=(FULL, 3.5), panels=2, cols=1, alt=ALT)
 def lab_setup(a, b):
     for c in (a, b):
         c.view(-0.05, 5.4, -0.12, 1.78)

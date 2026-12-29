@@ -161,8 +161,8 @@ def lab_runs(a, b):
         r = SHOW[kd]
         for i in range(r["zc"] - 40, r["zc"] + 41):
             f.point(i - r["zc"], r["v"][i], color="ink" if hollow else "accent", r=1.0, hollow=hollow)
-    a.text(f(-38, 0.62), "magnet moves", pos="right", gap=2, color="accent")
-    a.text(f(-38, 0.44), "coil moves", pos="right", gap=2)
+    a.text(f(4, -0.48), "magnet moves", pos="right", gap=2, color="accent")
+    a.text(f(4, -0.64), "coil moves", pos="right", gap=2)
     a.caption = "two runs near 0.5 m/s"
     g = ph.Frame(b, (0, 80), (0, 1.4), box=(0, 0, 2.2, 1.8))
     g.axes(r"1/\Delta t_\mathrm{pp}", r"V_\mathrm{p}", "1/s", "V", xticks=[0, 20, 40, 60, 80],
