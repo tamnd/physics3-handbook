@@ -1,0 +1,26 @@
+code: E4
+title: Electrodynamics
+description: >-
+  In E1 the fields were measured; here they become one relativistic object that carries energy and momentum and radiates. A tin in a tray of tap water shows why the field at a conductor is fixed by its shape, and two magnets side by side show what is left when their dipoles cancel. Oil in a capacitor and a magnetic sphere bring in the fields inside matter and the vector potential. Sunlight on a black can carries energy and pushes, two sheets of aluminium measure how far a field gets into a metal, and the hot spots in a microwave oven are the modes of a cavity. The retarded potentials say when a field learns that its source has moved, and the fields of a shaking charge give Larmor's formula, the pattern of an antenna and the blue of the sky. The last part writes the fields as one tensor, explains a Faraday disc in two frames, and follows fast electrons in the Crab Nebula. Each chapter builds on E1, E3, F4 and R1 without teaching them again, and ends with a number that you can check. At the end you compute the fields of a moving charge and the pattern of a half-wave dipole, and you measure that pattern on a lawn at 433 MHz.
+slug: electrodynamics
+level: undergraduate
+year: 3
+budget: 480
+prerequisites: [E3, F4, R1]
+math3: [N9, N23]
+units: SI
+status: draft
+chapters:
+  - 01-boundary-values
+  - 02-multipoles
+  - 03-fields-in-matter
+  - 04-vector-potential
+  - 05-conservation
+  - 06-waves-in-media
+  - 07-waveguides
+  - 08-retarded-potentials
+  - 09-radiation
+  - 10-antennas
+  - 11-scattering
+  - 12-covariant
+  - 13-relativistic-charges

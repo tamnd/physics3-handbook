@@ -1,0 +1,78 @@
+# F7, chapter 1, fig:rdp-stars. Dating Ptolemy's catalogue by precession from the stars within the latitude b of the
+# ecliptic, in the model of the still program figs/F7/f7-01-stars.py and of Section 3. The 21 stars of
+# data/F7/almagest-stars. The mean shift D and its standard error give the year 2000 - D / p with p = 50.08 seconds
+# of arc a year. The mean error is that of the longitudes at the epoch AD 137.5. The start value 15 uses the 15 stars
+# of Section 3, as the still picture does.
+inputs:
+  - key: b
+    label:
+      en: "Largest latitude of the stars used, <var>b</var> (°)"
+      vi: "Hoàng vĩ lớn nhất của các sao được dùng, <var>b</var> (°)"
+    min: 3
+    max: 65
+    step: 1
+    start: 15
+readout:
+  - key: n
+    label:
+      en: "Stars, <var>n</var>"
+      vi: "Số sao, <var>n</var>"
+    unit: ""
+    digits: 0
+  - key: D
+    label:
+      en: "Mean shift"
+      vi: "Độ dời trung bình"
+    unit: "°"
+    digits: 3
+  - key: se
+    label:
+      en: "Its standard error"
+      vi: "Sai số chuẩn của nó"
+    unit: "°"
+    digits: 3
+  - key: yr
+    label:
+      en: "Year, <var>t</var>"
+      vi: "Năm, <var>t</var>"
+    unit: ""
+    digits: 0
+  - key: syr
+    label:
+      en: "Standard error of the year"
+      vi: "Sai số chuẩn của năm"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 1
+  - key: me
+    label:
+      en: "Mean error at AD 137.5"
+      vi: "Sai số trung bình tại năm 137,5"
+    unit: "°"
+    digits: 2
+say:
+  table:
+    en: "These are the 15 stars of the table. Their longitudes are right, on average, for AD {yr} with a standard error of {syr} years."
+    vi: "Đây là 15 sao của bảng. Trung bình, hoàng kinh của chúng đúng cho năm {yr}, với sai số chuẩn {syr} năm."
+  few:
+    en: "Only {n} stars are left. Their longitudes give AD {yr} with a standard error of {syr} years."
+    vi: "Chỉ còn {n} sao. Hoàng kinh của chúng cho năm {yr}, với sai số chuẩn {syr} năm."
+  high:
+    en: "Stars more than 15° from the ecliptic in the mean: {hi} of {n}. There precession moves the longitudes by different amounts. The mean gives AD {yr} with a standard error of {syr} years."
+    vi: "Số sao cách hoàng đạo hơn 15° trong giá trị trung bình: {hi} trên {n}. Ở đó tuế sai dời các hoàng kinh những lượng khác nhau. Giá trị trung bình cho năm {yr}, với sai số chuẩn {syr} năm."
+checks:
+  # the start value, the still picture: the 15 stars of Section 3, mean shift 27.075, standard error 0.046, AD 54,
+  # 3.3 years, mean error -1.164
+  - in: {b: 15}
+    out: {n: 15, D: 27.07486666666666, se: 0.04621573290832761, yr: 53.72364217252448, syr: 3.322217221844636,
+          me: -1.164, say: table}
+  # Section 3: all 21 stars of the data set give AD 57 with a standard error of 5 years
+  - in: {b: 65}
+    out: {n: 21, D: 27.033952380952375, yr: 56.66476494751282, syr: 5.032637063011155, me: -1.1409047619047619,
+          say: high}
+  # Procyon, at 16.2 degrees, is the first star beyond 15 degrees
+  - in: {b: 17}
+    out: {n: 16, yr: 54.51827076677364, say: high}
+  - in: {b: 5}
+    out: {n: 6, yr: 48.885782747604935, syr: 5.567673900835612, say: few}
