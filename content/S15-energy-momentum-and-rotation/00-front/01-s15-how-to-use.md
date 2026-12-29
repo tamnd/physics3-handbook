@@ -28,7 +28,7 @@ When you finish the book, you can:
 - use pressure, buoyancy, the continuity equation and Bernoulli's equation for water in a pipe and from a hole;
 - choose between forces, energy, momentum and torque for a problem of mechanics, and say why.
 
-The last item is the milestone of the book. @sec:cen-choosing asks the question first, for forces and energy. Each later chapter adds a tool to the choice. @sec:s15-milestone-check at the back of the book gives three problems, one for energy, one for momentum and one for torque. Each solution starts with the choice of method and its reason.
+The last item is the milestone of the book. @sec:cen-choosing asks the question first, for forces and energy. Each later chapter adds a tool to the choice. @sec:s15-milestone-check at the back of the book gives three problems, one for energy, one for momentum and one for angular momentum. Each solution starts with the choice of method and its reason.
 
 ## Who this book is for
 

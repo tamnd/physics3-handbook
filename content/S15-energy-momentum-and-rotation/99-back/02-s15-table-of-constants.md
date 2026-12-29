@@ -2,7 +2,7 @@
 title: The constants
 ---
 
-This table gives the constants that the book uses, with all their digits. The values come from `constants.yaml`, the same file that gives the values in the text. The book uses the typical value $g$ of the acceleration of free fall in almost every chapter. The standard value $g_\mathrm{n}$ is in the table because Chapter 5 uses it for the definition of the metric horsepower. The two radii of the Earth come in Chapters 8, 10 and 12. All four values are exact, because people chose them: they are not measurements.
+This table gives the constants that the book uses, with all their digits. The values come from `constants.yaml`, the same file that gives the values in the text. The book uses the typical value $g$ of the acceleration of free fall in almost every chapter. The standard value $g_\mathrm{n}$ is in the table because Chapter 5 uses it for the definition of the metric horsepower. The two radii of the Earth come in Chapters 8, 10 and 12. The first three values are exact, because people chose them: they are not measurements. The mean radius is calculated from a reference shape of the Earth that people agreed on.
 
 | Constant | Symbol | Value | Source |
 | --- | --- | --- | --- |

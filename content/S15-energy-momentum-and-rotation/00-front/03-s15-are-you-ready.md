@@ -22,7 +22,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 9. A ladder \qty{2.5}{m} long leans against a wall, with its foot \qty{0.70}{m} from the wall. How high up the wall does it reach?
 10. Solve $v^2 = 2 \times 9.81 \times 1.8$ for $v$, where $v$ is positive.
 11. Make $h$ the subject of $v^2 = 2gh$. Then find $h$ for $v = \qty{7.0}{m/s}$.
-12. Solve the pair of equations $0.40\,x + 0.60\,y = 1.2$ and $y - x = 2.0$.
+12. Solve the pair of equations $0.40\,x + 0.60\,y = 2.2$ and $y - x = 2.0$.
 13. A graph of a force $F$ in newtons against a stretch $x$ in metres is a straight line through the points (0.10, 1.5) and (0.40, 6.0). Find its slope, with its unit, and the value of $F$ where the line crosses the $F$ axis.
 14. A graph of a force against a distance is a straight line from (\qty{0}{m}, \qty{4.0}{N}) to (\qty{3.0}{m}, \qty{10.0}{N}). Find the area between the line and the distance axis, with its unit.
 15. Write 0.000 35 and 6 370 000 in scientific notation. Then find $(6.0 \times 10^{24}) \times (3.0 \times 10^{4})$.

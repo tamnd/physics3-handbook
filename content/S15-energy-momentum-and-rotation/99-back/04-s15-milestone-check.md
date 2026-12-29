@@ -15,14 +15,14 @@ A child of \qty{25}{kg} starts down a curved water slide at \qty{1.0}{m/s}. The 
 
 Inputs: $m = \qty{25}{kg}$; $v_0 = \qty{1.0}{m/s}$; $h = \qty{3.2}{m}$; $g = \const{g}$.
 
-Estimate: with $g \approx \qty{10}{m/s^2}$ and $h \approx \qty{3}{m}$, $v^2 \approx \qty{60}{m^2/s^2}$, so $v$ is about \qty{8}{m/s}.
+Estimate: take \qty{10}{m/s^2} for the gravitational field and \qty{3}{m} for the drop. Twice their product is \qty{60}{m^2/s^2}, and the start speed adds little, so the speed at the bottom is about \qty{8}{m/s}.
 
 *The energy.* The kinetic energy at the bottom is the kinetic energy at the top plus the loss of gravitational potential energy: $\tfrac12 m v^2 = \tfrac12 m v_0^2 + m g h$. The mass cancels, so
 $$ v = \sqrt{v_0^2 + 2 g h} = \sqrt{(\qty{1.0}{m/s})^2 + 2 \times \const{g} \times \qty{3.2}{m}} = \sqrt{\qty{63.784}{m^2/s^2}} = \qty{7.9865}{m/s} \approx \qty{8.0}{m/s} . $$
 
 Units: $\mathrm{m/s^2}$ times a metre is $\mathrm{m^2/s^2}$, and its square root is a speed in m/s.
 
-Check: the result is close to the estimate. On a dry slide the same child reaches only \qty{6.0}{m/s}. Then the energy at the top, $\qty{12.5}{J} + \qty{784.8}{J} = \qty{797.3}{J}$, is more than the kinetic energy at the bottom, \qty{450}{J}. Friction turned the difference, $E_\text{th} = \qty{347.3}{J} \approx \qty{350}{J}$, into thermal energy (@sec:cen-friction). Forces could give neither speed without the shape of the slide.
+Check: the result is close to the estimate. On a dry slide the same child reaches only \qty{6.0}{m/s}. Then the energy at the top, $\qty{12.5}{J} + \qty{784.8}{J} = \qty{797.3}{J}$, is more than the kinetic energy at the bottom, \qty{450}{J}. Friction turned the difference, \qty{347.3}{J} or about \qty{350}{J}, into thermal energy $E_\text{th}$ (@sec:cen-friction). Forces could give neither speed without the shape of the slide.
 :::
 
 ## A speed after a collision
@@ -71,7 +71,7 @@ Check: the result is the estimate. The kinetic energy grows from $\tfrac12 \time
 For each problem, choose forces, energy, momentum or torque, and say why. Do not solve it.
 
 1. A stone is thrown from a cliff at \qty{12}{m/s}, at an angle above the horizontal, and falls into the sea \qty{20}{m} below. Find its speed when it reaches the water.
-2. A skater pushes off from a wall and glides on the ice. Find the time that she takes to stop.
+2. A skater pushes off from a wall and glides on the ice. Find the time until the skater stops.
 3. A girl on skates throws a heavy ball forward while she stands still on the ice. Find her speed after the throw.
 4. A painter stands on a plank that rests on two trestles. Find the force of each trestle on the plank.
 

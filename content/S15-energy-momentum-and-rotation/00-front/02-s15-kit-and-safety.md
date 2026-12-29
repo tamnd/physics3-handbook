@@ -58,8 +58,8 @@ Read these rules before the first lab. Each lab repeats the rules that it needs 
 - The ladder of Chapter 9 is a ruler against a box. Nobody climbs a real ladder for the lab. A ladder that slips hurts its climber.
 - Nobody sits on a chair that spins in Chapter 10; you turn it by a hand on its seat. In Chapter 12 one person sits, and a second person stands by to steady the chair and to stop it. Keep a clear floor of at least 2 m round the chair, turn no faster than one turn in 2 s, keep the caps of the bottles closed, and stop at once if you feel dizzy. A chair that tips or a bottle that flies hurts people.
 - Work with water over a sink or a tray, or outside, with towels on the floor and no sockets, chargers or cables nearby. A wet floor makes people slip, and water near mains electricity can kill.
-- An adult makes the holes in the bottle. A nail that slips cuts. If the adult heats the nail, they hold it with pliers, in a room with fresh air, because melted plastic gives off fumes.
-- The labs use no laser pointer and no flame. One item runs on mains power: the record player of Chapter 10, which is only a check and is not needed. Keep the phone and its cable clear of the tone arm.
+- An adult makes the holes in the bottle. A nail that slips cuts. A cold nail goes through the thin plastic if the adult turns it while they push. If the adult heats the tip of the nail instead, they hold it with pliers over a candle or a gas hob, in a room with fresh air, because melted plastic gives off fumes. Keep hair, towels and paper away from the flame.
+- That flame is the only one in the labs, and the labs use no laser pointer. One item runs on mains power: the record player of Chapter 10, which is only a check and is not needed. Keep the phone and its cable clear of the tone arm.
 
 ## Numbers, units and constants
 
