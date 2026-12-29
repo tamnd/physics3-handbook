@@ -34,4 +34,4 @@ def order(c):
         c.path([g(*p) for p in pts], color=color, width=style.CURVE)
         for p in pts:
             g.point(*p, color=color, r=2.0)
-        c.text(g(*pts[-1]), k, pos="right", color=color, gap=6)
+        c.text(g(*pts[-1]), k, pos="above right" if k == "3p" else "right", color=color, gap=4 if k == "3p" else 6)

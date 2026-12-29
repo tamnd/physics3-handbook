@@ -28,6 +28,11 @@ def table(c):
         box = [(x * W, y), ((x + n) * W, y), ((x + n) * W, y + H), (x * W, y + H)]
         c.region(box, color="accent" if block == "s" else "ink", k=SHADE[block])
         c.path(box, color="ink", width=style.CTRL, closed=True)
+        if block == "s":
+            for i in range(n):
+                c.path([(x * W + i * W, y), (x * W + i * W, y + H)], color="ink", width=style.CTRL)
+                c.text(((x + i + 0.5) * W, y + H / 2), str(first + i), pos="center", size="footnotesize", tick=True)
+            return
         c.text((x * W, y + H / 2), str(first), pos="right", gap=1.2)
         if n > 1:
             c.text(((x + n) * W, y + H / 2), str(first + n - 1), pos="left", gap=1.2)
@@ -42,4 +47,4 @@ def table(c):
                 cells(row, AT[b], PLACES[b], b, z)
             z += PLACES[b]
     for b, row in (("s", 2), ("f", 6), ("d", 4), ("p", 2)):
-        c.text(((AT[b] + PLACES[b] / 2) * W, (1 - row) * H), b, pos="above", gap=3)
+        c.text(((AT[b] + PLACES[b] / 2) * W + (0.35 if b == "s" else 0), (1 - row) * H), b, pos="above", gap=3)

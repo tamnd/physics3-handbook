@@ -40,6 +40,6 @@ def screened(a, b):
     g.axes("r/a_0", "u^2", "", "", xticks=range(0, 9, 2), yticks=(0, 0.1, 0.2, 0.3), over=(0.12, 0.3))
     for u, color, name in ((P, "ink", "3p"), (S, "accent", "3s")):
         b.path([g(R[i], u[i] ** 2) for i in IN], color=color, width=style.CURVE)
-        k = max(range(len(R)), key=lambda i: u[i] ** 2)
-        b.text(g(R[k], u[k] ** 2), name, pos="above", color=color, gap=3)
+        k = max(range(len(R)), key=lambda i: u[i] ** 2) if name == "3s" else min(range(len(R)), key=lambda i: abs(R[i] - 6.4))
+        b.text(g(R[k], u[k] ** 2), name, pos="above" if name == "3s" else "above right", color=color, gap=3)
     a.caption, b.caption = "the charge", "two states"
