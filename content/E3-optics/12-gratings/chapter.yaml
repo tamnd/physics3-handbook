@@ -1,0 +1,7 @@
+title: Gratings and spectroscopy
+budget: 29  # the budget of the plan, until the draft build of part 2
+concepts: [diffraction-grating, grating-equation, diffraction-order, angular-dispersion, chromatic-resolving-power, blazed-grating, spectrometer-calibration]
+figures: [e3-12-opening, e3-12-predict, e3-12-phasors, e3-12-n-slits, e3-12-oblique, e3-12-orders, e3-12-resolve, e3-12-overlap, e3-12-blaze, e3-12-tracks, e3-12-disc-laser, e3-12-disc-colours, e3-12-exr-wall, e3-12-exr-echelle, e3-12-exr-disc]
+sims: []
+data: []
+sources: [kramida2026, fraunhofer1817, rayleigh1879, ecma130, ecma267, hecht2017, pedrotti2017, saleh2019]

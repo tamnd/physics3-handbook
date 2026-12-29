@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-06-exchange.py in Vietnamese.
+'tuned': 'chỉnh khớp'
+'(a)~the size of the bounce': '(a)~độ lớn của dao động nảy'
+'share': 'tỉ phần'
+'(b)~against the tuning': '(b)~theo độ chỉnh'
+'Two graphs. (a) The size of the bounce, from 0 to 1, against time from 0 to 40 seconds. The tuned curve falls from 1 to zero at 10 seconds, rises to 1 at 20, falls to zero at 30 and rises again. The detuned curve dips only to 0.41, at about 9 and 27 seconds. (b) Two curves against omega theta over omega z from 0.94 to 1.06, both with a flat peak of 1 at the middle: the beat period over 20 seconds, which falls to about 0.6 at the ends, and the share of the energy that reaches the turn, which falls to one half at about 0.955 and 1.044, where dots sit, and to under 0.4 at the ends.': 'Hai đồ thị. (a) Độ lớn của dao động nảy, từ 0 đến 1, theo thời gian từ 0 đến 40 giây. Đường đã chỉnh khớp giảm từ 1 về 0 tại 10 giây, lên 1 tại 20, về 0 tại 30 rồi lại lên. Đường lệch khỏi điểm chỉnh khớp chỉ hạ xuống 0,41, vào khoảng 9 và 27 giây. (b) Hai đường cong theo omega theta trên omega z từ 0,94 đến 1,06, cả hai có đỉnh phẳng bằng 1 ở giữa: chu kì phách chia cho 20 giây, giảm còn khoảng 0,6 ở hai đầu, và tỉ phần năng lượng đến được chuyển động quay, giảm còn một nửa tại khoảng 0,955 và 1,044, nơi có chấm, và xuống dưới 0,4 ở hai đầu.'

@@ -1,0 +1,11 @@
+title: Đọc quá khứ
+budget: 36
+concepts: [primary-source, secondary-source, critical-edition, ecliptic-longitude, star-catalogue, catalogue-epoch, dating-by-precession]
+figures: [f7-01-opening, f7-01-chain, f7-01-numerals, f7-01-signs, f7-01-sphere, f7-01-regulus-chain, f7-01-regulus-time, f7-01-stars, f7-01-readings]
+sims: []
+data: [almagest-stars]
+sources: [ptolemy1998, ptolemy1816, peters1915, hoffleit1991, capitaine2003, meeus1998]
+source: content/F7-history-of-physics-to-1945/01-reading-the-past/chapter.yaml
+source_hash: "512a08eb"
+translator: agent
+reviewed_by: ""

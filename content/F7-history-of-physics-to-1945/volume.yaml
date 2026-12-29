@@ -1,0 +1,29 @@
+code: F7
+title: History of Physics to 1945
+description: >-
+  Textbooks give the results of physics in a clean order, but the people who found them worked with unclear ideas, rough instruments and guesses that later work replaced. In this volume you read what they wrote, in translation where needed, and you work out their main results from their own numbers. You date Ptolemy's star catalogue from its longitudes, follow Galileo's notes on the moons of Jupiter night by night, and redo the sums of Joule, Perrin, Millikan and Moseley from their tables. You see how evidence changed minds, and why some ideas that we now accept took decades to win. You also learn the methods of the historian: how to find and cite a source, how to read a number in an old unit, and how to understand people of the past by the reasons they had at the time. The physics comes from the home volumes, and this one links to them instead of teaching it again. The last chapter treats the bomb as history and as a moral question, without the technical details of weapons.
+slug: history-of-physics-to-1945
+level: undergraduate
+year: 2
+budget: 588
+# The budget of the plan, docs/plan/volumes/F7.md: chapters of 494 pages and an apparatus of 94 pages, against the 400 pages of the roadmap. Q1 measured 679 pages against a roadmap of 450, so the plan starts from 32 to 38 pages a chapter. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [S22]
+math3: []
+units: SI
+status: draft
+# lean_lib: F7 has no Lean library; the derivations that it reproduces have their Lean boxes in their home volumes.
+chapters:
+  - 01-reading-the-past
+  - 02-the-new-astronomy
+  - 03-motion-and-the-principia
+  - 04-instruments-and-the-experimental-life
+  - 05-heat-and-energy
+  - 06-electricity-and-magnetism
+  - 07-light-and-waves
+  - 08-atoms-and-statistics
+  - 09-the-crisis-of-1895-to-1905
+  - 10-relativity
+  - 11-the-quantum
+  - 12-quantum-mechanics
+  - 13-the-nucleus
+  - 14-physics-and-war

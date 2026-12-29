@@ -1,5 +1,5 @@
 ---
-title: Thực hành: thử các mức trên những vạch thật
+title: "Thực hành: thử các mức trên những vạch thật"
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/10-hyd-levels-lab.md
 source_hash: "9c3fd104"
 translator: agent

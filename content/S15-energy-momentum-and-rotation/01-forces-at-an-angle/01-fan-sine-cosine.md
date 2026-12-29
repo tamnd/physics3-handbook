@@ -32,7 +32,7 @@ where $\sin^2\theta$ means $(\sin\theta)^2$. Last, $h/L$ divided by $d/L$ is $h/
 
 ## A calculator in degree mode
 
-In this volume, angles are in degrees. Radians come in S17, with circular motion. A scientific calculator has the buttons sin, cos and tan. It uses degrees only in degree mode, often marked D or DEG on the screen. Test it before you start: $\sin\qty{30}{°}$ must give 0.5. If it gives $-0.988$, the calculator is in radian mode, and you must change the mode. The calculator of a phone has a switch between deg and rad.
+In this volume, angles are in degrees. Radians come in Chapter 10, with turning motion. A scientific calculator has the buttons sin, cos and tan. It uses degrees only in degree mode, often marked D or DEG on the screen. Test it before you start: $\sin\qty{30}{°}$ must give 0.5. If it gives $-0.988$, the calculator is in radian mode, and you must change the mode. The calculator of a phone has a switch between deg and rad.
 
 ## The two set squares
 
