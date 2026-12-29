@@ -1,0 +1,7 @@
+title: Time-dependent perturbation theory
+budget: 42
+concepts: [rabi-oscillation, magnetic-resonance, atomic-clock, fermis-golden-rule, density-of-states, selection-rule, stimulated-emission]
+figures: [q2-13-opening, q2-13-axis, q2-13-exchange, q2-13-turning, q2-13-spiral, q2-13-wrong-way, q2-13-map, q2-13-peaks, q2-13-measured, q2-13-pulses, q2-13-ramsey, q2-13-fringes, q2-13-clock, q2-13-kick, q2-13-sinc, q2-13-small, q2-13-band-levels, q2-13-band-decay, q2-13-allowed, q2-13-emission, q2-13-early, q2-13-pendulums, q2-13-lab-traces, q2-13-lab-share, q2-13-ex-curves, q2-13-ex-nuclei, q2-13-ex-fringes, q2-13-ex-echo, q2-13-ex-shapes, q2-13-ex-band]
+sims: []
+data: [rabi1939]
+sources: [rabi1938, rabi1939, ramsey1950, purcell1946, bloch1946, essen1955, bipm2019, dirac1927b, hahn1950, goldman1981, wilkinson1997, kramida2026, cohentannoudji1977, griffiths2018, shankar1994]
