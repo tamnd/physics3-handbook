@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Phương pháp này già hơn cơ học lượng tử. Các nhà thiên văn đã dùng nó cho các hành tinh. Mặt Trời quyết định một hành tinh đi đâu, còn các hành tinh khác làm nó lệch đi chút ít. Năm 1846, Urbain Le Verrier lật ngược câu hỏi. Đường đi của sao Thiên Vương có những sai lệch nhỏ, và từ đó ông tính ra một hành tinh chưa biết phải nằm ở đâu. Người ta tìm thấy sao Hải Vương ở đó ngay trong đêm đầu tiên.
+Phương pháp này già hơn cơ học lượng tử. Các nhà thiên văn đã dùng nó cho các hành tinh. Mặt Trời quyết định một hành tinh đi đâu, còn các hành tinh khác làm nó lệch đi chút ít. Năm 1846, Urbain Le Verrier lật ngược câu hỏi. Đường đi của Sao Thiên Vương có những sai lệch nhỏ, và từ đó ông tính ra một hành tinh chưa biết phải nằm ở đâu. Người ta tìm thấy Sao Hải Vương ở đó ngay trong đêm đầu tiên.
 
 Trong cuốn sách của mình về âm thanh, Rayleigh dùng cùng ý tưởng ấy cho các sợi dây có bề dày không đều. Năm 1926, Erwin Schrödinger đưa nó sang phương trình mới của mình, trong bài thứ ba của bốn bài báo năm ấy [@schrodinger1926d]. Ông muốn có hiệu ứng Stark, và ông đã có nó. Vì thế phương pháp này thường mang tên Rayleigh và Schrödinger. Lúc đó hiệu ứng Stark đã có một lịch sử riêng. Paul Epstein và Karl Schwarzschild đều đã giải thích nó năm 1916 bằng các quỹ đạo cũ. Schwarzschild làm công việc này khi đang mắc bệnh nặng không qua khỏi, và ông mất vào tháng 5 năm ấy.
 

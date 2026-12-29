@@ -21,7 +21,7 @@ The shifts of the first seven levels by a narrow bump. For @exr:ptb-find-bump.
 ::: exercise exr:ptb-nucleus (The size of the proton) {level=3 kind=derivation}
 The proton is not a point. Suppose that its charge sits on a thin shell with the radius $r_\mathrm{p} = \qty{0.84}{fm}$. Inside the shell the potential is constant. (a) Write down the small term, that is, the difference to the potential of a point charge. (b) Inside the proton the function of the electron is nearly constant. Show that an s state moves up by
 $$ E^{(1)} = \frac{e^2}{6\varepsilon_0}\,|\psi(0)|^2\,r_\mathrm{p}^2 = \frac{4E_\mathrm{R}}{3n^3}\left(\frac{r_\mathrm{p}}{a_0}\right)^2 . $$
-(c) Calculate this for 1s, in electronvolts and in megahertz. Compare it with the rest of the ground state in the lab. (d) Now replace the electron by a muon. All lengths shrink by the factor 186, and all energies grow by the same factor. Find the shift of 2s. (e) Before 2010 most people took $\qty{0.88}{fm}$ for the radius. By how much does the shift in (d) change? Why did the muon decide the question?
+(c) Calculate this for 1s, in electronvolts and in megahertz. Compare it with the rest of the ground state in the lab. (d) Now replace the electron by a muon. All lengths are only 1/186 as long, and all energies are 186 times as large. Find the shift of 2s. (e) Before 2010 most people took $\qty{0.88}{fm}$ for the radius. By how much does the shift in (d) change? Why did the muon decide the question?
 
 ::: hint
 In (b) take $|\psi(0)|^2$ out of the integral, and add up shells of the volume $4\pi r^2\,\mathrm{d}r$ from the middle to $r_\mathrm{p}$. For the second form use $|\psi(0)|^2 = 1/\pi n^3a_0^3$. In (d) look at how the shift depends on $E_\mathrm{R}$ and on $a_0$.

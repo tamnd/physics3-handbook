@@ -37,7 +37,7 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần cái hộp và các trạng thái của nó (@eq:sst-box), và tổng theo các trạng thái với các tích phân chồng lên nhau (@eq:sst-overlap). Từ Chương 4, bạn cần cái thang của dao động tử (@eq:qho-neighbours) và trung bình của $x^4$ (@eq:qho-x4). Chương 5 đã cho bạn các dấu ngoặc, các bảng số và giá trị riêng của chúng (@eq:brk-elements, @eq:brk-det). Từ Chương 7, bạn cần các giá trị của mômen động lượng (@eq:agm-values). Từ Chương 8, bạn cần các mức của hiđrô và các giá trị trung bình của $1/r$ và $1/r^2$ (@eq:hyd-levels, @eq:hyd-one-over-square). Với các mục cuối, bạn cần spin (@eq:spn-larmor, @eq:spn-scalar). Chuỗi luỹ thừa có trong math3:N1, và giá trị riêng của ma trận khối có trong math3:A1.
+Bạn cần cái hộp và các trạng thái của nó (@eq:sst-box), và cách viết một trạng thái thành tổng của chúng. Trong tổng ấy, mỗi biên độ là một độ chồng phủ, tính bằng một tích phân (@eq:sst-overlap). Từ Chương 4, bạn cần cái thang của dao động tử (@eq:qho-neighbours) và trung bình của $x^4$ (@eq:qho-x4). Chương 5 đã cho bạn các dấu ngoặc, các bảng số và giá trị riêng của chúng (@eq:brk-elements, @eq:brk-det). Từ Chương 7, bạn cần các giá trị của mômen động lượng (@eq:agm-values). Từ Chương 8, bạn cần các mức của hiđrô và các giá trị trung bình của $1/r$ và $1/r^2$ (@eq:hyd-levels, @eq:hyd-one-over-square). Với các mục cuối, bạn cần spin (@eq:spn-larmor, @eq:spn-scalar). Chuỗi luỹ thừa có trong math3:N1, và giá trị riêng của ma trận khối có trong math3:A1.
 
 ## Dự đoán
 

@@ -54,7 +54,7 @@ Start with the size. The red line has the frequency $\qty{457000}{GHz}$. The fir
 
 The second step does not close the gap. It makes some lines better and others worse, and for the lines E and F it goes far beyond the goal. A 2s electron comes close to the proton, so the speed changes its level most. If you stopped here, you would say that relativity is not the answer. This is a good lesson about half a correction.
 
-With the third step the lines A to D fall into place. The rest is 0.01 of 457 000, or two to three parts in a hundred million. Two constants of nature and no fit give more than seven right digits, @fig:ptb-lab-rests.
+With the third step the lines A to D fall into place. The rest is $\qty{0.01}{GHz}$ of $\qty{457000}{GHz}$, or two to three parts in a hundred million. Two constants of nature and no fit give more than seven right digits, @fig:ptb-lab-rests.
 
 ::: figure fig:ptb-lab-rests {fig=q2-11-lab-rests width=1}
 The rests of the six lines after each step of the calculation. (a) All three steps. (b) Only the third step, on a scale that is ten times finer. The red dots are the lines that start in 2s.

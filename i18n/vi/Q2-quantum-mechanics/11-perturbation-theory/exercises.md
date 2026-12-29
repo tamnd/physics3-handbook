@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/11-perturbation-theory/exercises.md
-source_hash: "69f01e2e"
+source_hash: "3027a433"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Một cái gờ hẹp nằm ở đâu đó trong một cái hộp có chiều d�
 ::: exercise exr:ptb-nucleus (Độ lớn của proton) {level=3 kind=derivation}
 Proton không phải là một điểm. Giả sử điện tích của nó nằm trên một vỏ cầu mỏng có bán kính $r_\mathrm{p} = \qty{0.84}{fm}$. Bên trong vỏ, thế năng không đổi. (a) Viết số hạng nhỏ, tức là hiệu so với thế năng của một điện tích điểm. (b) Bên trong proton, hàm sóng của electron gần như không đổi. Hãy chứng tỏ rằng một trạng thái s đi lên
 $$ E^{(1)} = \frac{e^2}{6\varepsilon_0}\,|\psi(0)|^2\,r_\mathrm{p}^2 = \frac{4E_\mathrm{R}}{3n^3}\left(\frac{r_\mathrm{p}}{a_0}\right)^2 . $$
-(c) Tính độ dịch này cho 1s, theo electronvôn và theo megahéc. So nó với phần dư của trạng thái cơ bản trong bài thực hành. (d) Bây giờ thay electron bằng một muon. Mọi độ dài co lại 186 lần, và mọi năng lượng tăng lên theo cùng thừa số ấy. Tìm độ dịch của 2s. (e) Trước năm 2010, phần lớn mọi người lấy bán kính là $\qty{0.88}{fm}$. Độ dịch ở câu (d) thay đổi bao nhiêu? Vì sao muon đã phân định được câu hỏi này?
+(c) Tính độ dịch này cho 1s, theo electronvôn và theo megahéc. So nó với phần dư của trạng thái cơ bản trong bài thực hành. (d) Bây giờ thay electron bằng một muon. Mọi độ dài chỉ còn bằng 1/186, và mọi năng lượng tăng lên 186 lần. Tìm độ dịch của 2s. (e) Trước năm 2010, phần lớn mọi người lấy bán kính là $\qty{0.88}{fm}$. Độ dịch ở câu (d) thay đổi bao nhiêu? Vì sao muon đã phân định được câu hỏi này?
 
 ::: hint
 Ở câu (b), hãy đưa $|\psi(0)|^2$ ra ngoài tích phân, rồi cộng các vỏ có thể tích $4\pi r^2\,\mathrm{d}r$ từ tâm đến $r_\mathrm{p}$. Để có dạng thứ hai, dùng $|\psi(0)|^2 = 1/\pi n^3a_0^3$. Ở câu (d), hãy xem độ dịch phụ thuộc vào $E_\mathrm{R}$ và vào $a_0$ như thế nào.

@@ -45,7 +45,7 @@ The push is mutual. The level 2 moves the level 1 by some amount, and the level 
 For the lowest level $E_1^{(2)} \le 0$, whatever the small term is.
 :::
 
-For the other levels both directions are possible. In the box with a step the level 2 has the sum $+\frac{3}{64}V^2/E_1$. It is pushed up from below by the level 1 more strongly than it is pushed down from above. This is why the guess in @ex:ptb-step was too high for one level and too low for the other.
+For the other levels both directions are possible. In the box with a step the level 2 has the sum $+\frac{3}{64}V^2/E_1$. It is pushed up from below by the level 1 more strongly than it is pushed down from above. This is why the guess in @ex:ptb-step was too high for level 1 and too low for level 2.
 
 You can test the rule on a problem with only two states, where the exact answer is known. Let the levels be 0 and $D$, and let the small term connect the states with the real number $W$. The table is
 $$ \begin{pmatrix} 0 & W \\ W & D \end{pmatrix} , \qquad E_\pm = \frac D2 \pm \sqrt{\frac{D^2}{4} + W^2} . $$ {#eq:ptb-two-levels}

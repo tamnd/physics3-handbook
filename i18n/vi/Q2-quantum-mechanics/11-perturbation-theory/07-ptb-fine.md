@@ -1,7 +1,7 @@
 ---
 title: Cấu trúc tinh tế của hiđrô
 source: content/Q2-quantum-mechanics/11-perturbation-theory/07-ptb-fine.md
-source_hash: "d7582b52"
+source_hash: "81295791"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Hãy tìm độ dịch của 2s và 2p. Ở đây $\alpha^2E_\mathrm{R}/n^3 = \q
 :::
 
 ::: figure fig:ptb-fine-tree {fig=q2-11-fine-tree width=1 interactive=ptb-fine}
-Các mức $n = 1$, 2 và 3 của hiđrô sau mỗi bước của lí thuyết. Từ trái sang phải: Chương 8, thêm tốc độ, thêm tương tác spin-quỹ đạo và độ nhoè. Mỗi mức có thang riêng. Số trạng thái được ghi ở mỗi vạch. Trên trang web, bạn bật và tắt từng bước, và các vạch dời đến các vạch đo được.
+Các mức $n = 1$, 2 và 3 của hiđrô sau mỗi bước của lí thuyết. Từ trái sang phải: Chương 8, thêm tốc độ, thêm tương tác spin-quỹ đạo và độ nhoè. Mỗi mức có thang riêng. Số trạng thái được ghi ở mỗi mức. Trên trang web, bạn bật và tắt từng bước, và các mức dời đến các mức đo được.
 :::
 
 Vậy năng lượng chỉ phụ thuộc vào $n$ và $j$. Các trạng thái 2s và 2p chung một mức ở Chương 8 thì vẫn chung mức, nếu chúng có cùng $j$. Vì vậy vạch đỏ trông như vạch đôi. Hai phần mạnh của nó kết thúc ở $2\mathrm{p}_{3/2}$ và ở $2\mathrm{p}_{1/2}$.
@@ -96,7 +96,7 @@ Vậy năng lượng chỉ phụ thuộc vào $n$ và $j$. Các trạng thái 2s
 Bảy phần của vạch đỏ của hiđrô. (a) Các bước nhảy giữa các mức, vẽ thành mũi tên. Một bước nhảy làm $l$ đổi 1 và $j$ đổi 0 hoặc 1. (b) Các phần ở đúng bước sóng của chúng. Độ cao cho biết độ mạnh. Đường cong là tổng, khi mỗi phần rộng như trong một ngọn đèn ở nhiệt độ phòng.
 :::
 
-Hãy nhìn lại độ lớn. Cấu trúc tinh tế nhỏ hơn các mức, theo thừa số $\alpha^2 = 5 \times 10^{-5}$. Tên của $\alpha$ có từ đây. Năm 1916, Sommerfeld tìm ra chính công thức này từ các hình elip và thuyết tương đối, mà không có spin nào [@sommerfeld1916]. Ông không biết đến sóng, cũng không biết đến spin, và đó là một cú trúng may mắn. Và câu chuyện chưa hết. Năm 1947, Willis Lamb và Robert Retherford thấy $2\mathrm{s}_{1/2}$ nằm trên $2\mathrm{p}_{1/2}$ khoảng $\qty{1}{GHz}$ [@lamb1947]. Giá trị ngày nay là $\qty{1.058}{GHz}$. Bạn sẽ thấy điều này trong bài thực hành. Muốn giải thích nó, cần một lí thuyết trong đó chính điện trường cũng tuân theo cơ học lượng tử, và đó là Tập Q4.
+Hãy nhìn lại độ lớn. Cấu trúc tinh tế chỉ bằng cỡ $\alpha^2 = 5 \times 10^{-5}$ lần năng lượng của các mức. Tên của $\alpha$ có từ đây. Năm 1916, Sommerfeld tìm ra chính công thức này từ các hình elip và thuyết tương đối, mà không có spin nào [@sommerfeld1916]. Ông không biết đến sóng, cũng không biết đến spin, và đó là một cú trúng may mắn. Và câu chuyện chưa hết. Năm 1947, Willis Lamb và Robert Retherford thấy $2\mathrm{s}_{1/2}$ nằm trên $2\mathrm{p}_{1/2}$ khoảng $\qty{1}{GHz}$ [@lamb1947]. Giá trị ngày nay là $\qty{1.058}{GHz}$. Bạn sẽ thấy điều này trong bài thực hành. Muốn giải thích nó, cần một lí thuyết trong đó chính điện trường cũng tuân theo cơ học lượng tử, và đó là Tập Q4.
 
 ::: check chk:ptb-fine
 1. Một electron có $l = 3$ có những giá trị $j$ nào? Mỗi giá trị có bao nhiêu trạng thái? Hãy kiểm tra tổng.
