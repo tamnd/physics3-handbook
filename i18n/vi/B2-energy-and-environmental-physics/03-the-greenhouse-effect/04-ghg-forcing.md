@@ -1,7 +1,7 @@
 ---
 title: Cưỡng bức và hàm lôgarit
 source: content/B2-energy-and-environmental-physics/03-the-greenhouse-effect/04-ghg-forcing.md
-source_hash: "c33de75e"
+source_hash: "53ad49e3"
 translator: agent
 reviewed_by: ""
 ---

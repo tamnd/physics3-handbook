@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B2-energy-and-environmental-physics/03-the-greenhouse-effect/exercises.md
-source_hash: "9c332392"
+source_hash: "bb76961d"
 translator: agent
 reviewed_by: ""
 ---

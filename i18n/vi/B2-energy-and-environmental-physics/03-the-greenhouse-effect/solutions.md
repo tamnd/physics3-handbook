@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B2-energy-and-environmental-physics/03-the-greenhouse-effect/solutions.md
-source_hash: "d2337ba6"
+source_hash: "efa135c6"
 translator: agent
 reviewed_by: ""
 ---

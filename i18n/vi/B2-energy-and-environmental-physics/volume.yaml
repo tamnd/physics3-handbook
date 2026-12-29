@@ -1,5 +1,5 @@
 source: content/B2-energy-and-environmental-physics/volume.yaml
-source_hash: "b750e779"
+source_hash: "1bec90f0"
 translator: agent
 reviewed_by: ""
 code: B2
@@ -15,6 +15,7 @@ prerequisites: [T1, E1]
 math3: []
 units: SI
 status: draft
+# lean_lib: B2 has no Lean library yet; the Lean targets of each chapter are in the plan.
 chapters:
   - 01-energy-in-numbers
   - 02-the-earths-energy-balance
