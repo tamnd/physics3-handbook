@@ -44,10 +44,10 @@ def transfer(a, b):
            xticklabels=["0", r"V_\mathrm{IL}", "", r"V_\mathrm{IH}", "5"], yticks=[0, 2.5, 5], grid=False)
     f.curve((VS, OUT), color="accent", width=style.CURVE)
     a.caption = "the transfer curve"
-    g1 = ph.Frame(b, (0, T_END), (-0.5, 5.5), box=(0, 1.0, 2.3, 1.7))
+    g1 = ph.Frame(b, (0, T_END), (-0.5, 5.5), box=(0, 1.15, 2.3, 1.85))
     g1.axes("", r"v_\mathrm{in}", "", "V", xticks=[], yticks=[0, 5], grid=False)
     g1.curve((TS, VIN), color="ink", width=style.CTRL)
-    g2 = ph.Frame(b, (0, T_END), (-0.5, 5.5), box=(0, 0, 2.3, 0.7))
+    g2 = ph.Frame(b, (0, T_END), (-0.5, 5.5), box=(0, 0, 2.3, 0.75))
     g2.axes(r"t\ (\mu\mathrm{s})", r"v_\mathrm{out}", "", "V", xticks=[0, 2, 4, 6, 8], yticks=[0, 5], grid=False)
     g2.curve((TS, VOUT), color="accent", width=style.CURVE)
     b.caption = "a noisy input"

@@ -32,7 +32,7 @@ def levels(c):
         c.tick((0.0, K * v), direction=(1, 0), length=2.5)
         c.label((0.0, K * v), f"{v:g}", pos="left", size="footnotesize")
     c.label((0.0, K * V_CC45 + 0.15), r"V\ (\mathrm{V})", pos="above", size="footnotesize")
-    xo0, xo1, xi0, xi1 = 0.9, 1.7, 3.0, 3.8
+    xo0, xo1, xi0, xi1 = 0.55, 1.2, 3.0, 3.8
     dark, light = tint("accent", 0.35), tint("accent", 0.85)
     # the output
     c.path([(xo0, 0), (xo1, 0), (xo1, K * V_CC45), (xo0, K * V_CC45)], color="muted", width=0.5, closed=True)

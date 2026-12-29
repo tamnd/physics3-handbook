@@ -54,7 +54,7 @@ def latch_box(c, x0, y0, x1, y1, names):
         c.label((x + (0.03 if side == "left" else -0.03), y), n, pos="right" if side == "left" else "left", size=SZ)
 
 
-@figure("e2-08-flipflop", size=(FULL, 2.0), panels=3, ratios=(2.6, 2.4, 1.3), share=False, alt=ALT)
+@figure("e2-08-flipflop", size=(FULL, 2.0), panels=3, ratios=(2.6, 2.6, 1.1), share=False, alt=ALT)
 def flipflop(a, b, c):
     s = 0.44
     g1 = gate(a, "NAND", (0.75, 1.25), s=s)
@@ -82,25 +82,24 @@ def flipflop(a, b, c):
     ph.wire(a, [(x0 + 0.55, 0.45), (x0 + 0.72, 0.45)])
     a.caption = "the gated D latch"
     # the master and the slave
-    yd, yen, bw = 1.05, 0.6, 0.55
-    for x0, word in ((0.45, "master"), (1.3, "slave")):
+    yd, yen, bw = 1.05, 0.6, 0.7
+    for x0, word in ((0.45, "master"), (1.45, "slave")):
         latch_box(b, x0, 0.4, x0 + bw, 1.25, ((x0, yd, "D", "left"), (x0, yen, "E", "left"),
                                                (x0 + bw, yd, "Q", "right")))
         b.text((x0 + bw / 2, 1.27), word, pos="above", size=SZ)
     ph.wire(b, [(-0.2, yd), (0.45, yd)])
     b.label((-0.2, yd), "D", pos="left", size=SZ)
-    ph.wire(b, [(0.45 + bw, yd), (1.3, yd)])
-    ph.wire(b, [(1.3 + bw, yd), (2.05, yd)])
-    b.label((2.05, yd), "Q", pos="right", size=SZ)
+    ph.wire(b, [(0.45 + bw, yd), (1.45, yd)])
+    ph.wire(b, [(1.45 + bw, yd), (2.35, yd)])
+    b.label((2.35, yd), "Q", pos="right", size=SZ)
     inv = gate(b, "NOT", (-0.03, yen), s=0.3, lead=0.08)
     yc, xj = 0.2, inv["A"][0]
-    ph.wire(b, [(-0.2, yc), (1.15, yc), (1.15, yen), (1.3, yen)])
+    ph.wire(b, [(-0.2, yc), (1.3, yc), (1.3, yen), (1.45, yen)])
     ph.junction(b, (xj, yc))
     ph.wire(b, [(xj, yc), inv["A"]])
     ph.wire(b, [inv["Y"], (0.45, yen)])
     terminal(b, (-0.2, yc), r"\mathrm{clock}", pos="below")
     b.caption = "the D flip-flop"
-    p = dff(c, (0.0, 0.4), w=0.55, h=0.85)
+    p = dff(c, (0.0, 0.4), w=0.75, h=0.85)
     c.label(p["D"], "D", pos="left", size=SZ)
-    c.label(p["C"], r"\mathrm{clock}", pos="left", size=SZ)
     c.caption = "its symbol"
