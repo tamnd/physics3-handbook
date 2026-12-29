@@ -44,7 +44,7 @@ Where does the extra \qty{173}{J} come from? Nothing outside does work on the sk
 
 Look at one hand. While the skater spins, the hand goes round on a circle, and the arm must pull it toward the axis to keep it there. The skater feels this pull as a tug in the shoulder. To bring the arms in, the muscles pull harder, and each hand moves inward while it goes round. Its path becomes a spiral, @fig:amo-arms-work. The velocity of the hand now has a part toward the axis, along the pull. So the angle between the pull and the motion is less than 90°, and the pull does positive work, by @eq:wrk-angle. The muscles supply this work from the energy that the body stores, and it becomes the extra rotational kinetic energy.
 
-::: figure fig:amo-arms-work {fig=s15-12-arms-work width=0.55}
+::: figure fig:amo-arms-work {fig=s15-12-arms-work width=0.5}
 One hand of the skater seen from above while the arm pulls it in, not to scale. The hand goes round the axis and moves inward along a spiral. Look at the angle between the pull of the arm, toward the axis, and the velocity $v$ of the hand: it is less than 90°.
 :::
 

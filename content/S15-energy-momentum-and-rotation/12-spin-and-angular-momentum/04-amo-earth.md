@@ -18,7 +18,7 @@ Seen from above the North Pole, the Earth turns counterclockwise, so this $L$ is
 
 The Moon pulls harder on the near side of the Earth than on its centre, and harder on the centre than on the far side. So the oceans rise in two bulges, one toward the Moon and one away from it. The Earth turns under these tidal bulges once a day, much faster than the Moon goes round. Friction drags the bulges forward, a little ahead of the line to the Moon, @fig:amo-tides.
 
-::: figure fig:amo-tides {fig=s15-12-tides width=0.85}
+::: figure fig:amo-tides {fig=s15-12-tides width=0.9}
 The Earth and the Moon seen from above the North Pole, not to scale. The Earth turns counterclockwise, faster than the Moon goes round it. The tidal bulges are carried ahead of the line to the Moon; the figure draws this angle much larger than it is. The Moon pulls harder on the near bulge than on the far bulge, so the net torque slows the spin.
 :::
 
@@ -64,7 +64,7 @@ Check: zero years give no change, and the change grows in proportion to the time
 
 A planet moves round the Sun on an ellipse. From the measured places of Mars, Kepler found that the line from the Sun to a planet sweeps out equal areas in equal times [@kepler1609]. This is **Kepler's second law**. Near the Sun the line is short, so the planet must move faster, @fig:amo-kepler.
 
-::: figure fig:amo-kepler {fig=s15-12-kepler width=0.9 interactive=amo-kepler}
+::: figure fig:amo-kepler {fig=s15-12-kepler width=0.5 interactive=amo-kepler}
 A planet on an ellipse round the Sun, drawn far more stretched than the orbit of the Earth. The two shaded areas are swept in equal times, and they are equal. Look at the arrows of the velocity at the nearest and at the furthest point.
 :::
 
