@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-history-of-physics-to-1945/02-the-new-astronomy/exercises.md
-source_hash: "f66693fd"
+source_hash: "5ac1467f"
 translator: agent
 reviewed_by: ""
 ---
