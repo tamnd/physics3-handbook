@@ -56,8 +56,9 @@ def lab_setup(c):
         ph.junction(c, p)
     ph.capacitor(c, (xa, y6), (xa, 0.75), "C", side=-1, size=0.12, plate=0.16)
     ground(c, (xa, 0.75))
-    c.label((0.9 * xa + 0.1 * XL, y7), r"R_\mathrm{A}", pos="above right", size="scriptsize", gap=1)
-    c.label((0.9 * xa + 0.1 * XL, y6), r"R_\mathrm{B}", pos="above right", size="scriptsize", gap=1)
+    # the names beside their zigzags, on the side away from the values (half-width 0.24 * size)
+    c.label((xa + 0.24 * 0.5 + 0.05, (YV + y7) / 2), r"R_\mathrm{A}", pos="right", gap=1)
+    c.label((xa + 0.24 * 0.35 + 0.05, (y7 + y6) / 2), r"R_\mathrm{B}", pos="right", gap=1)
     # pins 1 and 5 at the bottom
     x1, x5 = 1.7, 2.3
     ph.wire(c, [(x1, YB), (x1, 0.3)])

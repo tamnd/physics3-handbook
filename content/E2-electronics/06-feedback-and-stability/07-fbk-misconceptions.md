@@ -5,7 +5,7 @@ title: Misconceptions
 Four wrong ideas about feedback are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:fbk-sound-only (Feedback means a sound loop)
-In everyday speech, feedback is the whine of a microphone near its speaker. In a circuit it is any path that brings part of an output back to an input. Every amplifier of Chapter 5 sets its gain that way, with two resistors and no sound at all (@sec:fbk-loop). The lamp of Hewlett's oscillator is a second, slow loop that holds the size of the sine (@sec:fbk-oscillators). Inside a 555, the flip-flop holds its state because its own output feeds its input (@sec:fbk-555). The howl is one loop among many, and the only one that runs through the air.
+In everyday speech, feedback is the whine of a microphone near its speaker. In a circuit it is any path that brings part of an output back to an input. Every amplifier of Chapter 5 sets its gain that way, with two resistors and no sound at all (@sec:fbk-loop). The lamp of Hewlett's oscillator is a second, slow loop that holds the size of the sine (@sec:fbk-oscillators). Inside a 555, the flip-flop holds its state because its own output feeds its input (@sec:fbk-555). The howl is one loop among many, and the one of them that runs through the air.
 :::
 
 ::: misconception mis:fbk-positive-bad (Positive feedback is bad)

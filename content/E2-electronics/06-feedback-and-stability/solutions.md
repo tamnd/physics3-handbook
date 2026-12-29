@@ -207,7 +207,7 @@ The fraction $\beta_\mathrm{f} = v_3/v_\mathrm{out}$ is the inverse, as in @ex:f
 
 (b) While the output is high, $C$ charges towards $\qty{4.975}{V}$ from $V_\mathrm{T-}$ to $V_\mathrm{T+}$: $t_1 = RC\ln(3.9625/1.4875) = 0.980RC$. While it is low, $C$ discharges towards $\qty{0.025}{V}$ from $V_\mathrm{T+}$ to $V_\mathrm{T-}$: $t_2 = RC\ln(3.4625/0.9875) = 1.255RC$.
 
-(c) $T = 2.234RC = \qty{2.234}{ms}$, so $f = \qty{448}{Hz}$, and the output is high for $0.980/2.234 = 44$ % of each period. @eq:fbk-relaxation assumed that the output swings equally about the reference. Here it swings $\qty{2.975}{V}$ up and $\qty{1.975}{V}$ down, so the capacitor has less far to go towards the high output, and charges faster. The frequency moved by only 1.7 %, but the square wave is no longer even.
+(c) $T = 2.234RC = \qty{2.234}{ms}$, so $f = \qty{448}{Hz}$, and the output is high for $0.980/2.234 = 44$ % of each period. @eq:fbk-relaxation assumed that the output swings equally about the reference. Here the capacitor moves by the same $\qty{2.475}{V}$ each way. But the high output lies $\qty{1.49}{V}$ beyond the upper threshold, and the low output only $\qty{0.99}{V}$ beyond the lower one. So the charge ends on a steeper part of its arc than the discharge, and takes less time. The frequency moved by only 1.7 %, but the square wave is no longer even.
 :::
 
 ::: answer exr:fbk-hc14-spread
