@@ -84,7 +84,7 @@ $$ H = -\frac{B_\mathrm{r}}{\mu_0(0.403 + \mu_\text{rec})} = \qty{-7.12e5}{A/m} 
 Trên trục, tại một mặt, các điện tích của mặt gần cho $\tfrac12M$, và các điện tích của mặt xa, ở khoảng cách $h$, lấy đi một phần của giá trị đó. Từ trường ngay bên ngoài là
 $$ B_\text{face} = \frac{\mu_0M}{2}\,\frac{h}{\sqrt{h^2 + a^2}} = \qty{0.323}{T} . $$
 
-*Kiểm tra.* $B_\perp$ liên tục tại mặt, nên \qty{0.323}{T} cũng là từ trường ngay bên trong mặt, nhỏ hơn \qty{0.361}{T} ở tâm. Từ trường ngược tăng dần về phía hai mặt, đúng như phải thế. Từ trường ngược $\qty{7.1e5}{A/m}$ còn nằm trong giới hạn $H_\mathrm{cJ}$ của vật liệu, nhưng không cách xa bao nhiêu. Hơ nóng đĩa trong nước sôi thì $H_\mathrm{cJ}$ giảm xuống gần giá trị đó, và một nam châm mỏng thuộc loại kém sẽ mất một phần độ từ hoá.
+*Kiểm tra.* $B_\perp$ liên tục tại mặt, nên \qty{0.323}{T} cũng là từ trường ngay bên trong mặt, nhỏ hơn \qty{0.361}{T} ở tâm. Từ trường ngược tăng dần về phía hai mặt, đúng như phải thế. Từ trường ngược $\qty{7.1e5}{A/m}$ còn nằm trong giới hạn $H_\mathrm{cJ}$ của vật liệu, nhưng không cách xa bao nhiêu. Nhúng đĩa vào nước sôi thì $H_\mathrm{cJ}$ giảm xuống gần giá trị đó, và một nam châm mỏng thuộc loại kém sẽ mất một phần độ từ hoá.
 :::
 
 Nam châm không làm việc ở cảm ứng từ dư của nó, trừ khi đường tải của nó thẳng đứng, tức là trừ khi $N_\mathrm{d}$ của nó bằng không. Một nam châm nằm trong một vòng khép kín bằng sắt non gần đạt được điều đó. Cắt một khe trên vòng, và khe tác dụng như một nam châm ngắn hơn, với đường tải do chiều dài của nam châm và của khe quyết định (@exr:fim-magnet-gap).

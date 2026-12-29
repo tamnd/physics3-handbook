@@ -44,7 +44,7 @@ Chương này dựa trên E1 và trên Chương 1 và Chương 2. Hãy thử tr�
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho câu hỏi này về @fig:fim-predict. Một quả cầu thuỷ tinh có $\varepsilon_\mathrm{r} = 6$ nằm trong điện trường đều $E_0$, xa mọi vật khác. Thuỷ tinh làm điện trường trong tụ điện giảm sáu lần. Điện trường ở tâm quả cầu bằng bao nhiêu: bằng không, $E_0/6$, $3E_0/8$, hay $E_0$? @sec:fim-linear trả lời câu hỏi này.
+Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho câu hỏi này về @fig:fim-predict. Một quả cầu thuỷ tinh có $\varepsilon_\mathrm{r} = 6$ nằm trong điện trường đều $E_0$, xa mọi vật khác. Thuỷ tinh làm điện trường trong tụ điện chỉ còn một phần sáu. Điện trường ở tâm quả cầu bằng bao nhiêu: bằng không, $E_0/6$, $3E_0/8$, hay $E_0$? @sec:fim-linear trả lời câu hỏi này.
 
 ::: figure fig:fim-predict {fig=e4-03-predict width=0.8}
 (a) Một tấm thuỷ tinh có $\varepsilon_\mathrm{r} = 6$ lấp đầy khe của một tụ điện, và điện trường trong tấm bằng $E_0/6$. (b) Một quả cầu làm bằng cùng loại thuỷ tinh đó nằm trong điện trường đều $E_0$, với một dấu hỏi ở tâm.

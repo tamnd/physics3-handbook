@@ -1,9 +1,9 @@
 source: content/E4-electrodynamics/03-fields-in-matter/chapter.yaml
-source_hash: "56c64f39"
+source_hash: "8debbed6"
 translator: agent
 reviewed_by: ""
 title: Trường trong vật chất
-budget: 34
+budget: 46
 concepts: [linear-medium, polarizability, clausius-mossotti-relation, demagnetizing-factor]
 figures: [e4-03-opening, e4-03-predict, e4-03-bound, e4-03-sphere, e4-03-pillbox, e4-03-refraction, e4-03-dielectric-sphere, e4-03-cavity, e4-03-pull, e4-03-rise, e4-03-local, e4-03-clausius-mossotti, e4-03-water, e4-03-bound-current, e4-03-magnetic-surface, e4-03-second-quadrant, e4-03-magnetized-sphere, e4-03-demag-factor, e4-03-working-point, e4-03-shield, e4-03-lab, e4-03-exr-bar, e4-03-exr-cable, e4-03-exr-cubic, e4-03-exr-gap, e4-03-exr-shield-pipe, e4-03-exr-spinning]
 sims: []

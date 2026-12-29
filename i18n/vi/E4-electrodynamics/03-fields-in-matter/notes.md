@@ -26,7 +26,7 @@ Vào những năm 1820, Ampère hình dung từ tính của sắt như những d
 
 ## Đi tiếp đến đâu
 
-Chương 4 tìm $\mathbf{B}$ từ thế vectơ, cách này cho trường của các dòng điện liên kết của một nam châm bất kì dưới dạng một tổng trên khối và trên mặt của nó. Chương 6 cho trường biến thiên theo thời gian, và độ phân cực hoá trở thành một đáp ứng phụ thuộc vào tần số, nên giá trị tĩnh 78 của nước giảm xuống giá trị quang học 1,78. Độ từ thẩm của một kim loại cũng giảm theo cách ấy, và ở tần số cao một màn chắn từ bằng sắt trở thành một màn chắn bằng đồng. Chương 11 dùng độ phân cực hoá của một quả cầu nhỏ cho sự tán xạ ánh sáng, và giải thích màu xanh của bầu trời. Nguồn gốc độ từ hoá của sắt, tương tác trao đổi giữa các spin của các electron trong nó, cần đến cơ học lượng tử và thuộc về C1, tập sách về vật lý chất rắn.
+Chương 4 tìm $\mathbf{B}$ từ thế vectơ, cách này cho trường của các dòng điện liên kết của một nam châm bất kì dưới dạng một tổng trên khối và trên mặt của nó. Chương 6 cho trường biến thiên theo thời gian, và độ phân cực hoá trở thành một đáp ứng phụ thuộc vào tần số, nên giá trị tĩnh 78 của nước giảm xuống giá trị quang học 1,78. Độ từ thẩm của một kim loại cũng giảm theo cách ấy, và ở tần số cao một màn chắn từ bằng sắt trở thành một màn chắn bằng đồng. Chương 11 dùng độ phân cực hoá của một quả cầu nhỏ cho sự tán xạ ánh sáng, và giải thích màu xanh của bầu trời. Nguồn gốc độ từ hoá của sắt, tương tác trao đổi giữa các spin của các electron trong nó, cần đến cơ học lượng tử và thuộc về C1, tập sách về vật lí chất rắn.
 
 ## Dữ liệu
 

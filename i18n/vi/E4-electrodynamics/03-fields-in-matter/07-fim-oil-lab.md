@@ -11,7 +11,7 @@ $$ C(f) = C_\mathrm{L} + C_\mathrm{a}\left[1 + (\varepsilon_\mathrm{r} - 1)f\rig
 trong đó $C_\mathrm{a}$ là điện dung của các bản trong không khí và $C_\mathrm{L}$ là điện dung của đồng hồ cùng dây nối của nó. Đồ thị của $C$ theo $f$ là một đường thẳng. Độ dốc của nó chia cho tung độ gốc trừ đi $C_\mathrm{L}$ bằng $\varepsilon_\mathrm{r} - 1$, và diện tích các bản cùng khoảng cách giữa chúng triệt tiêu.
 
 ::: lab lab:fim-oil-capacitor (Độ điện thẩm của dầu ăn) {kind=home kit=maker}
-*Mục tiêu.* Đo điện dung của ba bản giấy nhôm xen kẽ nhau khi dầu ăn dâng lên giữa chúng, và tìm độ điện thẩm tỉ đối của dầu cùng độ bất định của nó.
+*Mục tiêu.* Đo điện dung của ba bản giấy nhôm xen kẽ nhau khi dầu ăn dâng lên giữa chúng, và tìm độ điện thẩm tương đối của dầu cùng độ bất định của nó.
 
 *Dụng cụ.* Giấy nhôm nhà bếp và băng dính trong. Hai tấm nhựa cứng hình vuông cạnh khoảng \qty{17}{cm}, chẳng hạn nắp hộp đựng thức ăn, và một tấm thứ ba mỏng, chẳng hạn một bìa đựng tài liệu. Ống hút cocktail loại mảnh, đường kính khoảng \qty{2}{mm}. Một hộp nhựa hẹp cao ít nhất \qty{18}{cm} và dài ít nhất \qty{18}{cm}, hoặc một bình cao có thành phẳng. Khoảng \qty{1.5}{L} dầu ngô hoặc dầu hướng dương, ở nhiệt độ phòng. Một cây thước, một bút dạ, và đồng hồ vạn năng của bộ dụng cụ maker, có thang điện dung đọc tới \qty{1}{pF}, kèm hai dây nối có kẹp cá sấu.
 
@@ -50,7 +50,7 @@ Khi hộp rỗng, $C - C_\mathrm{L} = \qty{206}{pF}$, so với ước lượng \
 
 *Phép khớp.* Mỗi số đọc có một sai số do \qty{1}{pF} của đồng hồ và do \qty{1}{mm} của mức dầu, phần sau cho $\qty{1}{mm}/\qty{150}{mm}$ của độ dốc, khoảng \qty{2.7}{pF}. Gộp lại, chúng cho \qty{2.9}{pF} ở mỗi điểm. Đường bình phương tối thiểu có trọng số [@taylor1997] có
 $$ C(0) = \qty{220.5(20)}{pF} , \qquad \text{slope} = \qty{405.9(33)}{pF} , $$
-và $\chi^2 = 3{,}2$ với 5 bậc tự do. Độ tản mạn có cỡ đúng như các thanh sai số dự đoán, và đường là thẳng: dầu thêm cùng một điện dung cho mỗi xentimét nó dâng lên, như @eq:fim-lab-line nói.
+và $\chi^2 = 3{,}2$ với 5 bậc tự do. Độ tản mát có cỡ đúng như các thanh sai số dự đoán, và đường là thẳng: dầu thêm cùng một điện dung cho mỗi xentimét nó dâng lên, như @eq:fim-lab-line nói.
 
 *Độ điện thẩm.* Từ @eq:fim-lab-line, $\varepsilon_\mathrm{r} - 1$ là độ dốc chia cho $C(0) - C_\mathrm{L} = \qty{206.5}{pF}$:
 $$ \varepsilon_\mathrm{r} = 1 + \frac{\qty{405.9}{pF}}{\qty{206.5}{pF}} = 2.97 \pm 0.03 . $$

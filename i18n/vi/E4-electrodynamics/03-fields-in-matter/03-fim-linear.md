@@ -48,7 +48,7 @@ Một quả cầu điện môi trong điện trường đều $E_0$ hướng lê
 
 Lộn ngược bài toán. Một lỗ hình cầu trong một khối lớn bằng chất tuyến tính, với điện trường $\mathbf{E}_0$ trong chất ở xa lỗ, là bài toán quả cầu với vai trò đổi chỗ cho nhau. Các điều kiện vẫn như cũ khi thay $\varepsilon_\mathrm{r}$ bằng $1/\varepsilon_\mathrm{r}$, và ta được điện trường trong lỗ
 $$ \mathbf{E}_\text{cav} = \frac{3\varepsilon_\mathrm{r}}{2\varepsilon_\mathrm{r} + 1}\,\mathbf{E}_0 . $$ {#eq:fim-cavity}
-Điện trường trong lỗ lớn hơn trong chất, tới tối đa $3/2$ lần: 1,38 lần với thuỷ tinh và 1,49 lần với nước. Điện tích liên kết trên thành lỗ ngược với điện tích trên một quả cầu. Khi điện trường hướng lên, nó âm trên thành trên và dương trên thành dưới, và điện trường của nó bên trong cộng thêm vào $\mathbf{E}_0$.
+Điện trường trong lỗ gấp tối đa $3/2$ lần trường trong chất: 1,38 lần với thuỷ tinh và 1,49 lần với nước. Điện tích liên kết trên thành lỗ ngược với điện tích trên một quả cầu. Khi điện trường hướng lên, nó âm trên thành trên và dương trên thành dưới, và điện trường của nó bên trong cộng thêm vào $\mathbf{E}_0$.
 
 Hai lỗ khác cho $\mathbf{E}$ và $\mathbf{D}$ một ý nghĩa mà ta có thể đo được (@fig:fim-cavity). Trong một lỗ mảnh hình kim dọc theo điện trường, các thành lỗ song song với $\mathbf{E}$, và $E_\parallel$ liên tục, nên điện trường trong lỗ là $\mathbf{E}$ của chất. Trong một lỗ phẳng mỏng vuông góc với điện trường, các mặt lỗ vuông góc với điện trường, và $D_\perp$ liên tục, nên điện trường trong lỗ là $\mathbf{D}/\varepsilon_0 = \varepsilon_\mathrm{r}\mathbf{E}$. Mỗi đại lượng $\mathbf{E}$ và $\mathbf{D}/\varepsilon_0$ là điện trường mà một đầu dò nhỏ cảm nhận được trong một lỗ có hình dạng phù hợp. Phần thứ hai của chương này dùng chính hai lỗ ấy trong một nam châm.
 
@@ -60,7 +60,7 @@ Các lỗ trong một khối điện môi có $\varepsilon_\mathrm{r} = 3$, tron
 
 Để tích điện cho một hệ, ta mang từng lượng nhỏ điện tích tự do $\delta\rho_\mathrm{f}$ từ xa tới các điểm có thế $V$. Công là $\delta W = \int V\,\delta\rho_\mathrm{f}\,\mathrm{d}V$. Với $\delta\rho_\mathrm{f} = \nabla\cdot\delta\mathbf{D}$, một phép tích phân từng phần trên toàn không gian, và $-\nabla V = \mathbf{E}$, công này trở thành
 $$ \delta W = \int \mathbf{E}\cdot\delta\mathbf{D}\,\mathrm{d}V , \qquad W = \frac12\int \mathbf{D}\cdot\mathbf{E}\,\mathrm{d}V \quad \text{(môi trường tuyến tính)} . $$ {#eq:fim-energy}
-Dạng thứ hai đúng khi $\mathbf{D} = \varepsilon\mathbf{E}$, vì khi đó $\mathbf{E}\cdot\delta\mathbf{D} = \tfrac12\delta(\mathbf{D}\cdot\mathbf{E})$. Trong chân không, nó là $\tfrac12\varepsilon_0E^2$ của E1. Trong một điện môi, ở cùng điện trường, nó lớn hơn $\varepsilon_\mathrm{r}$ lần. Phần thêm ấy là công để kéo giãn các phân tử hoặc để quay chúng ngược lại chuyển động nhiệt, và nó được trả lại khi bỏ điện trường đi.
+Dạng thứ hai đúng khi $\mathbf{D} = \varepsilon\mathbf{E}$, vì khi đó $\mathbf{E}\cdot\delta\mathbf{D} = \tfrac12\delta(\mathbf{D}\cdot\mathbf{E})$. Trong chân không, nó là $\tfrac12\varepsilon_0E^2$ của E1. Trong một điện môi, ở cùng điện trường, nó gấp $\varepsilon_\mathrm{r}$ lần. Phần thêm ấy là công để kéo giãn các phân tử hoặc để quay chúng ngược lại chuyển động nhiệt, và nó được trả lại khi bỏ điện trường đi.
 
 ## Lực kéo điện môi
 
