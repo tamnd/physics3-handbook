@@ -1,0 +1,47 @@
+# E4, chapter 1, fig:bnd-shape. A conducting elliptic cylinder along a uniform field E0, by the map
+# z = zeta + k/zeta of exr:bnd-ellipse. The reader sets the ratio of the half axes a_x/a_y from 1 to 10. The field at
+# its tips is (1 + a_x/a_y) E0 (eq:bnd-ellipse); a prolate spheroid of metal with the same ratio c/b has 1/n_z at its
+# tips, n_z = (1 - e^2)/e^3 (artanh e - e) with e^2 = 1 - (b/c)^2. At the start, 3, it is the still picture
+# figs/E4/e4-01-shape.py.
+inputs:
+  - key: ratio
+    label:
+      en: "Ratio of the axes <var>a</var><sub>x</sub>/<var>a</var><sub>y</sub>"
+      vi: "Tỉ số hai bán trục <var>a</var><sub>x</sub>/<var>a</var><sub>y</sub>"
+    min: 1
+    max: 10
+    step: 0.1
+    start: 3
+readout:
+  - key: tip
+    label:
+      en: "field at the tip of the cylinder"
+      vi: "điện trường ở đầu mút của hình trụ"
+    unit: "E₀"
+    digits: 2
+  - key: ball
+    label:
+      en: "field at the tip of a spheroid of the same ratio"
+      vi: "điện trường ở đầu mút của khối phỏng cầu thuôn có cùng tỉ số"
+    unit: "E₀"
+    digits: 2
+say:
+  round:
+    en: "Computed from the map of the circle. Near the ratio 1 the body is nearly a round tin: the field at its tips is {tip} E₀, close to the 2 of a circle, and a spheroid gives {ball} E₀, close to the 3 of a ball."
+    vi: "Tính từ phép biến hình của đường tròn. Khi tỉ số gần bằng 1, vật gần như một lon tròn: điện trường ở hai đầu mút là {tip} E₀, gần với giá trị 2 của hình tròn, còn khối phỏng cầu cho {ball} E₀, gần với giá trị 3 của quả cầu."
+  mid:
+    en: "Computed from the map of the circle. The equipotentials crowd at the two tips, where the field is {tip} E₀. A spheroid of metal with the same ratio has {ball} E₀ at its tips, since the field can also spread round it in the third direction."
+    vi: "Tính từ phép biến hình của đường tròn. Các đường đẳng thế dồn lại ở hai đầu mút, nơi điện trường bằng {tip} E₀. Một khối phỏng cầu kim loại có cùng tỉ số cho {ball} E₀ ở đầu mút, vì điện trường còn trải ra quanh nó theo chiều thứ ba."
+  thin:
+    en: "Computed from the map of the circle. A long thin body draws the field to its ends: {tip} E₀ at the tips of the cylinder and {ball} E₀ at the tips of the spheroid. This is why a rod or the end of a wire is where a spark starts."
+    vi: "Tính từ phép biến hình của đường tròn. Một vật dài và mảnh kéo điện trường dồn về hai đầu: {tip} E₀ ở đầu mút hình trụ và {ball} E₀ ở đầu mút khối phỏng cầu. Vì thế tia lửa điện bắt đầu ở đầu một thanh kim loại hay đầu một sợi dây."
+# 1 + r at 1, 3, 6.5 and 10: 2, 4, 7.5, 11; the spheroid: 3, 9.199, 25.95, 49.30 (calc/movnums.py).
+checks:
+  - in: {ratio: 3}
+    out: {tip: 4, ball: 9.19883102650046, say: mid}
+  - in: {ratio: 1}
+    out: {tip: 2, ball: 3, say: round}
+  - in: {ratio: 6.5}
+    out: {tip: 7.5, ball: 25.94647779864316, say: thin}
+  - in: {ratio: 10}
+    out: {tip: 11, ball: 49.295371220489216, say: thin}
