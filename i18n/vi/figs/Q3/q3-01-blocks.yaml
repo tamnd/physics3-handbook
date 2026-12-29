@@ -1,0 +1,4 @@
+# The labels of figs/Q3/q3-01-blocks.py in Vietnamese.
+'(a)~by energy': '(a)~theo năng lượng'
+'(b)~by parity': '(b)~theo tính chẵn lẻ'
+'Two square tables with 8 rows and 8 columns of circles. Picture a: the numbers 1 to 8 stand above and on the left. Red and grey circles fill every other place, like a chess board, and the largest red ones lie on the diagonal. Picture b: the order is 1, 3, 5, 7, 2, 4, 6, 8. All circles lie in two square blocks with a frame, one at the upper left and one at the lower right. The two other corners are empty.': 'Hai bảng vuông có 8 hàng và 8 cột vòng tròn. Hình a: các số từ 1 đến 8 đứng ở phía trên và bên trái. Những vòng tròn đỏ và xám lấp cứ hai chỗ một, như bàn cờ, và những vòng đỏ lớn nhất nằm trên đường chéo. Hình b: thứ tự là 1, 3, 5, 7, 2, 4, 6, 8. Mọi vòng tròn nằm trong hai khối vuông có khung, một khối ở trên bên trái và một khối ở dưới bên phải. Hai góc kia trống.'

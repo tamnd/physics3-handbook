@@ -1,0 +1,4 @@
+# The labels of figs/Q3/q3-01-ex-map.py in Vietnamese.
+'(a)~change A': '(a)~phép A'
+'(b)~change B': '(b)~phép B'
+'Two bar charts, A and B, with three groups of three bars, for the start along x, y and z. The bars are light grey for x, dark grey for y and red for z. A: in the first group the red bar is near plus 1, in the second the dark one is near plus 1, in the third the light one is near minus 1. B: the same, but in the third group the light bar is near plus 1. All other bars are near zero.': 'Hai biểu đồ cột, A và B, mỗi biểu đồ có ba nhóm ba cột, ứng với lúc đầu dọc theo x, y và z. Cột xám nhạt cho x, xám đậm cho y và đỏ cho z. A: trong nhóm thứ nhất, cột đỏ gần cộng 1, trong nhóm thứ hai, cột xám đậm gần cộng 1, trong nhóm thứ ba, cột xám nhạt gần trừ 1. B: cũng như thế, nhưng trong nhóm thứ ba, cột xám nhạt gần cộng 1. Mọi cột khác đều gần không.'

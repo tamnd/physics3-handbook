@@ -1,0 +1,5 @@
+# The labels of figs/Q3/q3-01-integrals.py in Vietnamese.
+'(a)~zero': '(a)~bằng không'
+'(b)~not zero': '(b)~khác không'
+'(c)~zero': '(c)~bằng không'
+'Three pictures of a filled curve against x from minus 3 to 3. Picture a: a grey valley on the left and a red hill of the same shape on the right. Picture b: two red hills of the same shape, left and right, with zero in the middle. Picture c: a grey valley on the left and a red hill on the right, both a little further out than in a.': 'Ba hình của một đường cong tô màu theo x, từ trừ 3 đến 3. Hình a: một thung lũng màu xám ở bên trái và một quả đồi màu đỏ cùng hình dạng ở bên phải. Hình b: hai quả đồi màu đỏ cùng hình dạng, bên trái và bên phải, ở giữa bằng không. Hình c: một thung lũng màu xám ở bên trái và một quả đồi màu đỏ ở bên phải, cả hai hơi xa giữa hơn so với ở a.'

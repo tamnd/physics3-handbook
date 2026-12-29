@@ -1,0 +1,6 @@
+# The labels of figs/Q3/q3-01-ring.py in Vietnamese.
+'as it was': 'như lúc đầu'
+'turned by 120°': 'quay 120°'
+'turned by 240°': 'quay 240°'
+'mirror': 'gương'
+'Six triangles in two rows. Each has a numbered atom at each corner. The upper row: 1 at the top, 2 at the lower left and 3 at the lower right. Then 3 at the top, 1 lower left, 2 lower right. Then 2 at the top, 3 lower left, 1 lower right. The lower row: three triangles with a dashed line through one corner. The atom on the line has kept its place, and the other two are exchanged. The first line runs through the top, the second one through the lower left corner, the third one through the lower right corner.': 'Sáu tam giác xếp thành hai hàng. Mỗi đỉnh có một nguyên tử mang số. Hàng trên: 1 ở trên, 2 ở dưới bên trái và 3 ở dưới bên phải. Rồi 3 ở trên, 1 dưới trái, 2 dưới phải. Rồi 2 ở trên, 3 dưới trái, 1 dưới phải. Hàng dưới: ba tam giác, mỗi tam giác có một đường đứt nét qua một đỉnh. Nguyên tử nằm trên đường ấy đã giữ chỗ của mình, còn hai nguyên tử kia đổi chỗ. Đường thứ nhất đi qua đỉnh trên, đường thứ hai qua đỉnh dưới bên trái, đường thứ ba qua đỉnh dưới bên phải.'
