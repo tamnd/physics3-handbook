@@ -119,11 +119,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:pwp-ratio-10
-(a) $T_2 = \qty{556.3}{K}$, $T_4 = \qty{851.6}{K}$. (b) 0,482. (c) 0,338.
+(a) $T_2 = \qty{556.3}{K}$, $T_4 = \qty{851.5}{K}$. (b) 0,482. (c) 0,338.
 :::
 
 ::: solution exr:pwp-ratio-10
-(a) $r_p^{0{,}2857} = 10^{0{,}2857} = 1{,}9307$, nên $T_2 = \qty{288.15}{K} \times 1{,}9307 = \qty{556.3}{K}$ và $T_4 = \qty{1644}{K}/1{,}9307 = \qty{851.6}{K}$. (b) $\eta = 1 - 1/1{,}9307 = 0{,}482$. (c) $w_\mathrm{c}/w_\mathrm{t} = T_2/T_3 = 556{,}3/1644 = 0{,}338$. Tỉ số thấp hơn làm mất hiệu suất, nhưng máy nén tốn ít công hơn so với khi $r_p = 20$, lúc đó nó tốn 0,41.
+(a) $r_p^{0{,}2857} = 10^{0{,}2857} = 1{,}9307$, nên $T_2 = \qty{288.15}{K} \times 1{,}9307 = \qty{556.3}{K}$ và $T_4 = \qty{1644}{K}/1{,}9307 = \qty{851.5}{K}$. (b) $\eta = 1 - 1/1{,}9307 = 0{,}482$. (c) $w_\mathrm{c}/w_\mathrm{t} = T_2/T_3 = 556{,}3/1644 = 0{,}338$. Tỉ số thấp hơn làm mất hiệu suất, nhưng máy nén tốn ít công hơn so với khi $r_p = 20$, lúc đó nó tốn 0,41.
 :::
 
 ::: answer exr:pwp-cool-gas

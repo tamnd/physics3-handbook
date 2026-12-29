@@ -115,11 +115,11 @@ title: Solutions
 :::
 
 ::: answer exr:pwp-ratio-10
-(a) $T_2 = \qty{556.3}{K}$, $T_4 = \qty{851.6}{K}$. (b) 0.482. (c) 0.338.
+(a) $T_2 = \qty{556.3}{K}$, $T_4 = \qty{851.5}{K}$. (b) 0.482. (c) 0.338.
 :::
 
 ::: solution exr:pwp-ratio-10
-(a) $r_p^{0.2857} = 10^{0.2857} = 1.9307$, so $T_2 = \qty{288.15}{K} \times 1.9307 = \qty{556.3}{K}$ and $T_4 = \qty{1644}{K}/1.9307 = \qty{851.6}{K}$. (b) $\eta = 1 - 1/1.9307 = 0.482$. (c) $w_\mathrm{c}/w_\mathrm{t} = T_2/T_3 = 556.3/1644 = 0.338$. The lower ratio costs efficiency, but the compressor takes less of the work than at $r_p = 20$, where it took 0.41.
+(a) $r_p^{0.2857} = 10^{0.2857} = 1.9307$, so $T_2 = \qty{288.15}{K} \times 1.9307 = \qty{556.3}{K}$ and $T_4 = \qty{1644}{K}/1.9307 = \qty{851.5}{K}$. (b) $\eta = 1 - 1/1.9307 = 0.482$. (c) $w_\mathrm{c}/w_\mathrm{t} = T_2/T_3 = 556.3/1644 = 0.338$. The lower ratio costs efficiency, but the compressor takes less of the work than at $r_p = 20$, where it took 0.41.
 :::
 
 ::: answer exr:pwp-cool-gas
