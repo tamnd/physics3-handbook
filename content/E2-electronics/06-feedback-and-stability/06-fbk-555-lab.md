@@ -59,7 +59,7 @@ The circuit of @lab:fbk-555. The NE555 runs from a battery of $\qty{9}{V}$, with
 | difference | $-4.3$ % | $+0.1$ % | $-11.9$ % |
 
 ::: figure fig:fbk-lab-record {fig=e2-06-lab-record width=1}
-The sample record of @lab:fbk-555, simulated. (a) The sound card on the output with $\qty{1}{\mu F}$, over $\qty{35}{ms}$. The flat parts tilt towards zero, since the input is AC-coupled, but the edges stay sharp and in place. (b) The frequency against the capacitor found from $t_\mathrm{H}$, on log scales. The line is @eq:fbk-555 for the measured resistors; the dashed line adds the switch of $\qty{0.15}{V}$, and the points sit on it, 1.7 % below the first.
+The sample record of @lab:fbk-555, simulated. (a) The sound card on the output with $\qty{1}{\mu F}$, over $\qty{35}{ms}$. The flat parts tilt towards zero, since the input is AC-coupled, but the edges stay sharp and in place. (b) Each frequency divided by that of @eq:fbk-555 for the measured resistors and the capacitor found in the analysis, against that capacitor on a log scale. The ideal chip gives 1. The dashed line adds the switch of $\qty{0.15}{V}$, 1.7 % lower, and the three points sit on it.
 :::
 
 The film capacitor of $\qty{100}{nF}$ lands within 0.1 % of @eq:fbk-555 with its marked value. That is luck. Its true value is 1.6 % low, which raises the frequency, and the switch lowers it by 1.7 %. The rounded 1.44 adds 0.2 %. The capacitor from $t_\mathrm{H}$ is $\qty{531.0}{\mu s}/(\qty{7.786}{kΩ} \times 0.6931) = \qty{98.4}{nF}$, inside the $\pm\qty{4}{nF}$ of the meter. For the electrolytic, $t_\mathrm{H}$ gives $\qty{1.118}{\mu F}$, and its frequency is 11.9 % below the prediction. That is large, but it is inside the 20 % of its tolerance, and the meter agrees.

@@ -1,0 +1,71 @@
+# E2, chapter 6, fig:fbk-chatter. A ramp from 2.1 V at 10 V/s over 80 ms, sampled each 0.1 ms, with a noise that is
+# the same on every run (figs/E2/_e2_06.noise), at the inverting input of a comparator (threshold 2.5 V) and of a
+# Schmitt trigger (thresholds 2.5 V plus and minus half the gap), as figs/E2/e2-06-chatter.py. The reader sets the
+# noise and the gap; the changes of the two outputs are read out. The start is the case of the text: 20 mV rms and
+# 0.45 V, 27 changes against 1.
+inputs:
+  - key: sig
+    label:
+      en: "Noise on the ramp, rms (V)"
+      vi: "Nhiễu trên đường dốc, giá trị hiệu dụng (V)"
+    min: 0
+    max: 0.1
+    step: 0.005
+    start: 0.02
+  - key: gap
+    label:
+      en: "Gap between the thresholds, <var>V</var><sub>T+</sub> − <var>V</var><sub>T−</sub> (V)"
+      vi: "Khoảng cách giữa hai ngưỡng, <var>V</var><sub>T+</sub> − <var>V</var><sub>T−</sub> (V)"
+    min: 0
+    max: 0.6
+    step: 0.025
+    start: 0.45
+readout:
+  - key: n0
+    label:
+      en: "Changes of the comparator"
+      vi: "Số lần đổi của bộ so sánh"
+    digits: 0
+  - key: n1
+    label:
+      en: "Changes of the Schmitt trigger"
+      vi: "Số lần đổi của trigơ Schmitt"
+    digits: 0
+say:
+  clean:
+    en: "The comparator changes {n0} times while the ramp passes its threshold. The Schmitt trigger changes once: the noise cannot span the gap."
+    vi: "Bộ so sánh đổi trạng thái {n0} lần khi đường dốc đi qua ngưỡng của nó. Trigơ Schmitt chỉ đổi một lần: nhiễu không vượt nổi khoảng cách giữa hai ngưỡng."
+  chatter:
+    en: "The Schmitt trigger still changes {n1} times: the noise spans the gap between its thresholds. Widen the gap."
+    vi: "Trigơ Schmitt vẫn đổi trạng thái {n1} lần: nhiễu vượt qua khoảng cách giữa hai ngưỡng. Hãy nới rộng khoảng cách đó."
+  calm:
+    en: "With so little noise, even the comparator changes once."
+    vi: "Khi nhiễu nhỏ như vậy, ngay cả bộ so sánh cũng chỉ đổi một lần."
+checks:
+  # the start, the case of the text: 27 changes against 1
+  - in: {}
+    out: {n0: 27, n1: 1, say: clean}
+  # no gap: the trigger is a comparator
+  - in: {gap: 0}
+    out: {n0: 27, n1: 27, say: chatter}
+  # the check: 0.10 V of noise across a gap of 0.20 V
+  - in: {sig: 0.1, gap: 0.2}
+    out: {n0: 119, n1: 37, say: chatter}
+  # the same noise across 0.45 V
+  - in: {sig: 0.1}
+    out: {n0: 119, n1: 1, say: clean}
+  # a gap of 0.10 V against 50 mV
+  - in: {sig: 0.05, gap: 0.1}
+    out: {n0: 53, n1: 21, say: chatter}
+  # 0.20 V is enough for 50 mV
+  - in: {sig: 0.05, gap: 0.2}
+    out: {n0: 53, n1: 1, say: clean}
+  # no noise
+  - in: {sig: 0}
+    out: {n0: 1, n1: 1, say: calm}
+  # a narrow gap
+  - in: {sig: 0.02, gap: 0.05}
+    out: {n0: 27, n1: 3, say: chatter}
+  # the widest gap with the most noise
+  - in: {sig: 0.1, gap: 0.6}
+    out: {n0: 119, n1: 1, say: clean}

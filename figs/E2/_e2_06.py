@@ -201,6 +201,163 @@ def winner(d: float, k: float = K_HOWL, sign: int = 1) -> tuple[float, float]:
     return f, abs(howl_loop(f, d, k, sign))
 
 
+# ---------------------------------------------------------------------------------------------- two thresholds
+V_OL5, V_OH5, V_MID = 0.025, 4.975, 2.5      # the swing of the MCP6002 on 5.0 V and its reference (V)
+N_CH, DT_CH = 800, 1e-4                      # the ramp of fig:fbk-chatter: 800 samples, one each 0.1 ms
+V0_CH, SLOPE_CH, SIG_CH = 2.1, 10.0, 0.02    # from 2.1 V at 10 V/s, with a noise of 20 mV rms
+BETA_S = 10e3 / (10e3 + 100e3)               # R_1 = 10 kohm, R_2 = 100 kohm: 1/11
+
+
+def noise(n: int) -> list[float]:
+    """n numbers of unit spread, the same on every run: each is the sum of 12 uniform numbers less 6, from the
+    linear congruential generator s -> (1664525 s + 1013904223) mod 2^32, started at 12345. The moving figure
+    fbk-schmitt makes the same numbers."""
+    s, out = 12345, []
+    for _ in range(n):
+        acc = 0.0
+        for _ in range(12):
+            s = (1664525 * s + 1013904223) % 4294967296
+            acc += (s + 0.5) / 4294967296
+        out.append(acc - 6.0)
+    return out
+
+
+Z_CH = noise(N_CH)
+
+
+def ramp(k: int, sig: float = SIG_CH) -> float:
+    """The input of fig:fbk-chatter at the sample k: the ramp plus sig times the noise."""
+    return V0_CH + SLOPE_CH * DT_CH * k + sig * Z_CH[k]
+
+
+def chatter(sig: float, gap: float) -> tuple[list[bool], int, float | None]:
+    """The output (True for high) of a comparator (gap 0) or of a Schmitt trigger with thresholds V_MID +- gap/2,
+    the input at the inverting input, sample by sample; the number of changes and the time of the first (ms)."""
+    hi, outs, flips, first = True, [], 0, None
+    for k in range(N_CH):
+        v = ramp(k, sig)
+        new = (v < V_MID) if gap <= 0 else ((v < V_MID + gap / 2) if hi else (v < V_MID - gap / 2))
+        if new != hi:
+            flips += 1
+            first = k * DT_CH * 1e3 if first is None else first
+            hi = new
+        outs.append(hi)
+    return outs, flips, first
+
+
+def thresholds(beta: float, vh: float = V_OH5, vl: float = V_OL5, vref: float = V_MID) -> tuple[float, float]:
+    """The two thresholds V_T+ and V_T- of a Schmitt trigger, der:fbk-schmitt."""
+    return vref + beta * (vh - vref), vref - beta * (vref - vl)
+
+
+def relaxation(r: float, c: float, beta: float, t_end: float, n: int = 600):
+    """The relaxation oscillator of ex:fbk-relaxation in its steady cycle: (t in ms, v_C, v_out), starting as the
+    capacitor reaches V_T- and the output rises."""
+    tp, tm = thresholds(beta)
+    th = r * c * math.log((V_OH5 - tm) / (V_OH5 - tp))
+    tl = r * c * math.log((tp - V_OL5) / (tm - V_OL5))
+    pts = []
+    for i in range(n + 1):
+        t = t_end * i / n
+        u = t % (th + tl)
+        if u < th:
+            pts.append((t * 1e3, V_OH5 - (V_OH5 - tm) * math.exp(-u / (r * c)), V_OH5))
+        else:
+            pts.append((t * 1e3, V_OL5 + (tp - V_OL5) * math.exp(-(u - th) / (r * c)), V_OL5))
+    return pts, th, tl
+
+
+# ---------------------------------------------------------------------------------------------- the 555
+L2 = math.log(2)
+RA_EX, RB_EX, C_EX, VCC_EX = 1.0e3, 6.8e3, 100e-9, 9.0   # ex:fbk-555 on 9.0 V
+V_D = 0.15                                   # the closed discharge switch at 8 mA (V) [ti2026ne555]
+
+
+def astable(ra: float, rb: float, c: float, vcc: float = VCC_EX, vd: float = 0.0) -> tuple[float, float]:
+    """The times t_H and t_L (s) of a 555 oscillator, eq:fbk-555, with the switch of vd, eq:fbk-555-switch."""
+    return (ra + rb) * c * L2, rb * c * math.log((2 * vcc / 3 - vd) / (vcc / 3 - vd))
+
+
+def vc_555(t: float, ra: float, rb: float, c: float, vcc: float = VCC_EX) -> tuple[float, bool]:
+    """The voltage on C and the state of the output (True high) at the time t (s) of the steady cycle, which
+    starts as C reaches V_CC/3 and the output rises."""
+    th, tl = astable(ra, rb, c, vcc)
+    u = t % (th + tl)
+    if u < th:
+        return vcc - 2 * vcc / 3 * math.exp(-u / ((ra + rb) * c)), True
+    return 2 * vcc / 3 * math.exp(-(u - th) / (rb * c)), False
+
+
+# ---------------------------------------------------------------------------------------------- the lab
+RA_LAB, RB_LAB, VCC_LAB = 0.996e3, 6.79e3, 9.30   # the measured resistors and the battery with the load
+C_TRUE = (10.3e-9, 98.4e-9, 1.118e-6)        # the true capacitors of the simulated record
+C_MARK = (10e-9, 100e-9, 1e-6)
+F_CARD = (9450.0, 989.2, 87.06)              # the record, as the table of lab:fbk-555 prints it (Hz)
+T_REC = {1: (531.0e-6, 479.9e-6), 2: (6033.7e-6, 5452.4e-6)}   # t_H and t_L (s) for 100 nF and 1 uF
+V_HI_LAB, V_LO_LAB = 7.6, 0.1                # the output levels of the 555 on 9.3 V
+K_DIV = (1e3 * 20e3 / 21e3) / (10e3 + 1e3 * 20e3 / 21e3)   # 10 kohm over 1.0 kohm || the 20 kohm of the card
+TAU_CARD, FS_CARD = 20e-3, 48000.0           # the coupling of the sound input and its rate
+
+
+def card_trace(th: float, tl: float, t_end: float, settle: float = 0.3):
+    """What the AC-coupled sound card records from the divider on the output: a square wave between
+    K_DIV V_LO_LAB and K_DIV V_HI_LAB through a high pass of TAU_CARD, sampled at FS_CARD. The record starts at a
+    rising edge after `settle` seconds, when the coupling has forgotten how it began. Gives (t in ms, y in V)."""
+    lo, hi = K_DIV * V_LO_LAB, K_DIV * V_HI_LAB
+    dt = 1 / FS_CARD
+    y, x_prev, out, t = 0.0, lo, [], 0.0
+    t0 = math.ceil(settle / (th + tl)) * (th + tl)
+    n = int((t0 + t_end) / dt)
+    for k in range(n + 1):
+        t = k * dt
+        x = hi if (t % (th + tl)) < th else lo
+        y = y * math.exp(-dt / TAU_CARD) + (x - x_prev)
+        x_prev = x
+        if t >= t0:
+            out.append(((t - t0) * 1e3, y))
+    return out
+
+
+def c_found() -> tuple[float, float, float]:
+    """The capacitors of the record: from t_H for 100 nF and 1 uF (step 3 of the analysis), and for 10 nF from its
+    frequency with the mean ratio t_L/t_H of the other two (step 5)."""
+    c1 = T_REC[1][0] / ((RA_LAB + RB_LAB) * L2)
+    c2 = T_REC[2][0] / ((RA_LAB + RB_LAB) * L2)
+    ratio = (T_REC[1][1] / T_REC[1][0] + T_REC[2][1] / T_REC[2][0]) / 2
+    c0 = 1 / (F_CARD[0] * (RA_LAB + RB_LAB) * L2 * (1 + ratio))
+    return c0, c1, c2
+
+
+def f_ideal(c: float, ra: float = RA_LAB, rb: float = RB_LAB) -> float:
+    """eq:fbk-555 with ln 2, the ideal chip."""
+    return 1 / ((ra + 2 * rb) * c * L2)
+
+
+assert abs(BETA_S - 1 / 11) < 1e-15 and all(abs(a - b) < 1e-9 for a, b in zip(thresholds(BETA_S), (2.725, 2.275)))
+_o0, _n0, _f0 = chatter(SIG_CH, 0.0)
+_o1, _n1, _f1 = chatter(SIG_CH, 0.45)
+assert _n0 == 27 and abs(_f0 - 36.5) < 1e-9 and _n1 == 1 and abs(_f1 - 60.6) < 1e-9
+assert max(k for k in range(1, N_CH) if _o0[k] != _o0[k - 1]) * DT_CH * 1e3 - 42.5 < 1e-9
+assert chatter(0.1, 0.2)[1] > 1 and chatter(0.1, 0.45)[1] == 1
+_rx, _th, _tl = relaxation(10e3, 100e-9, 0.5, 4e-3)
+assert all(abs(a - b) < 1e-4 for a, b in zip(thresholds(0.5), (3.7375, 1.2625)))
+assert abs(_th - 10e3 * 100e-9 * math.log(3)) < 1e-12 and abs(1 / (_th + _tl) - 455) < 0.5
+_tH, _tL = astable(RA_EX, RB_EX, C_EX)
+assert abs(_tH - 0.541e-3) < 0.5e-6 and abs(_tL - 0.471e-3) < 0.5e-6 and abs(1 / (_tH + _tL) - 988) < 0.5
+assert abs(1.44 / ((RA_EX + 2 * RB_EX) * C_EX) - 986) < 0.5 and abs(_tH / (_tH + _tL) - 0.53) < 0.005
+assert abs(astable(RA_EX, RB_EX, C_EX, vd=V_D)[1] / _tL - 1.037) < 0.0005
+for _i, _c in enumerate(C_TRUE):
+    _a, _b = astable(RA_LAB, RB_LAB, _c, VCC_LAB, V_D)
+    assert abs(1 / (_a + _b) - F_CARD[_i]) < 0.05 * 10 ** (_i == 0)
+    if _i:
+        assert abs(_a - T_REC[_i][0]) < 0.05e-6 * 10 ** (_i - 1) and abs(_b - T_REC[_i][1]) < 0.05e-6 * 10 ** (_i - 1)
+assert abs(K_DIV * V_HI_LAB - 0.661) < 0.0005 and abs(V_HI_LAB / 11e3 - 0.69e-3) < 0.01e-3
+_cf = c_found()
+assert abs(_cf[0] - 10.3e-9) < 0.05e-9 and abs(_cf[1] - 98.4e-9) < 0.05e-9 and abs(_cf[2] - 1.118e-6) < 0.0005e-6
+for _i in range(3):
+    assert abs(F_CARD[_i] / f_ideal(_cf[_i]) - 0.983) < 0.001
+
+
 # The numbers that the text prints, checked here
 assert abs(closed(A_EX, B_EX) - 99.90) < 0.005 and abs(closed(0.9 * A_EX, B_EX) - 99.889) < 0.0005
 assert abs(closed(0.5 * A_EX, B_EX) - 99.80) < 0.005 and abs(1 + A_EX * B_EX - 1001) < 1e-9
