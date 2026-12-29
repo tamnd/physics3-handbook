@@ -1,0 +1,5 @@
+# The labels of figs/F7/f7-02-scale.py in Vietnamese.
+'equal': 'bằng nhau'
+'mean ratio 1.342': 'tỉ số trung bình 1,342'
+? 'A graph of Galileo''s distance in minutes of arc, from 0 to 15, against the distance of Callisto from Horizons in minutes of arc, from 0 to 12, both taken without sign. Twenty-seven hollow marks lie between about 5.5 and 10 minutes on the horizontal axis and between 9 and 14 on the vertical axis. A dashed line through the origin with slope 1 is labelled equal. A solid accent line through the origin with slope 1.342 is labelled mean ratio 1.342. The marks lie around the accent line and above the dashed line.'
+: 'Đồ thị khoảng cách của Galileo tính bằng phút cung, từ 0 đến 15, theo khoảng cách của Callisto lấy từ Horizons tính bằng phút cung, từ 0 đến 12, cả hai đều không lấy dấu. Hai mươi bảy dấu rỗng nằm giữa khoảng 5,5 và 10 phút trên trục nằm ngang và giữa 9 và 14 trên trục thẳng đứng. Một đường đứt nét qua gốc toạ độ với hệ số góc 1 ghi bằng nhau. Một đường liền màu nhấn qua gốc toạ độ với hệ số góc 1,342 ghi tỉ số trung bình 1,342. Các dấu nằm quanh đường màu nhấn và phía trên đường đứt nét.'

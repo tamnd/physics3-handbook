@@ -261,3 +261,15 @@
     vi: phép biến đổi trường
   home: R1/11-electromagnetism-and-relativity/03-emr-transform
   prerequisites: [electric-field, magnetic-field, lorentz-force, lorentz-transformation]
+- id: gravitational-redshift
+  term:
+    en: gravitational redshift
+    vi: dịch chuyển đỏ do hấp dẫn
+  home: R1/12-towards-gravity/03-eqv-clocks
+  prerequisites: [equivalence-principle, proper-acceleration, doppler-effect]
+- id: gravitational-time-dilation
+  term:
+    en: gravitational time dilation
+    vi: sự giãn thời gian do hấp dẫn
+  home: R1/12-towards-gravity/03-eqv-clocks
+  prerequisites: [equivalence-principle, gravitational-redshift, time-dilation]

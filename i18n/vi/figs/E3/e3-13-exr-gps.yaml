@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-13-exr-gps.py in Vietnamese.
+'satellite': 'vệ tinh'
+'receiver': 'máy thu'
+'ionosphere': 'tầng điện li'
+'A sketch, not to scale. A satellite at the upper right sends two signals, of the frequencies f 1 and f 2, along the same slanted path to a receiver on the ground at the lower left. On the way both cross a shaded band, the ionosphere.': 'Hình phác, không theo tỉ lệ. Một vệ tinh ở phía trên bên phải gửi hai tín hiệu, có tần số f 1 và f 2, theo cùng một đường xiên tới một máy thu trên mặt đất ở phía dưới bên trái. Trên đường đi cả hai cắt qua một dải được tô màu, tầng điện li.'

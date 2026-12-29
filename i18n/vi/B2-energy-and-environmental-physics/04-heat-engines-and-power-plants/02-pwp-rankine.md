@@ -1,7 +1,7 @@
 ---
 title: Chu trình Rankine
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/02-pwp-rankine.md
-source_hash: "912ba54d"
+source_hash: "ba6471d4"
 translator: agent
 reviewed_by: ""
 ---
