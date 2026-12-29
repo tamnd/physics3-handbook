@@ -3,7 +3,10 @@
 solve, factor, lu_solve, cond, hilbert, mat_vec, dc_matrix, dc_flow and ac_flow repeat Solve, Factor, (*LU).Solve,
 Cond, Hilbert, MatVec, DCMatrix, DCFlow and ACFlow of linsolve.go, and read_grid and reduce repeat readGrid and
 reduce of grid_test.go on the IEEE 14-bus case of data/F5/ieee14-grid. Each loop adds in the order of the Go code,
-so the numbers agree with the Go output to the digits it prints. fill gives the pattern of the factors of a sparse
+so the numbers agree with the Go output to the digits it prints. go_pow, read_firas, design, normal_equations and
+qr_solve repeat math.Pow of Go, readFIRAS and design of lsq_test.go, and NormalEquations and QRSolve of lsqeig.go,
+on the FIRAS spectrum of data/A1/cobe-firas. chain and power repeat chain of eigen_test.go and Power of
+lsqeig.go, on the rows of a tridiagonal matrix. fill gives the pattern of the factors of a sparse
 matrix, and min_degree the order of the greedy minimum degree rule, ties broken by the lower index.
 """
 
@@ -232,3 +235,141 @@ def fit_loglog(pts):
     mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
     s = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
     return s, my - s * mx
+
+
+def go_pow(x, n):
+    """x to the whole power n >= 0 as math.Pow of Go computes it, by squaring the mantissa from frexp, so that the
+    design matrices agree with the Go ones to the last bit."""
+    if n == 0:
+        return 1.0
+    if n == 1 or x == 0:
+        return x if n == 1 else 0.0
+    a1, ae = 1.0, 0
+    x1, xe = math.frexp(x)
+    i = n
+    while i != 0:
+        if i & 1:
+            a1 *= x1
+            ae += xe
+        x1 *= x1
+        xe <<= 1
+        if x1 < 0.5:
+            x1 += x1
+            xe -= 1
+        i >>= 1
+    return math.ldexp(a1, ae)
+
+
+def read_firas():
+    """The wave numbers (per cm), intensities (MJy/sr) and uncertainties (MJy/sr) of the 43 FIRAS points, as readFIRAS
+    of lsq_test.go."""
+    path = ROOT / "data/A1/cobe-firas/extract/firas-monopole.csv"
+    with open(path, newline="") as fh:
+        rows = list(csv.reader(line for line in fh if not line.startswith("#")))
+    nu = [float(r[0]) for r in rows[1:]]
+    return nu, [float(r[1]) for r in rows[1:]], [float(r[3]) / 1000 for r in rows[1:]]
+
+
+def design(x, y, sig, p):
+    """The rows (x^0, ..., x^p)/sigma and the right side y/sigma, as design of lsq_test.go."""
+    return [[go_pow(t, j) / s for j in range(p + 1)] for t, s in zip(x, sig)], [v / s for v, s in zip(y, sig)]
+
+
+def normal_equations(a, y):
+    """Solve A^T A c = A^T y, as NormalEquations of lsqeig.go."""
+    n = len(a[0])
+    g, h = [[0.0] * n for _ in range(n)], [0.0] * n
+    for j in range(n):
+        for k in range(n):
+            for row in a:
+                g[j][k] += row[j] * row[k]
+        for row, v in zip(a, y):
+            h[j] += row[j] * v
+    return solve(g, h)
+
+
+def qr_solve(a, y):
+    """Least squares by Householder reflections, as QRSolve of lsqeig.go: returns c and the square R."""
+    m, n = len(a), len(a[0])
+    r, b = [row[:] for row in a], list(y)
+    v = [0.0] * m
+    for k in range(n):
+        s = 0.0
+        for i in range(k, m):
+            s += r[i][k] * r[i][k]
+        alpha = -math.copysign(math.sqrt(s), r[k][k])
+        for i in range(k, m):
+            v[i] = r[i][k]
+        v[k] -= alpha
+        vv = s - r[k][k] * r[k][k] + v[k] * v[k]
+        cols = [[r[i][j] for i in range(m)] for j in range(k, n)] + [b]
+        for col in cols:
+            d = 0.0
+            for i in range(k, m):
+                d += v[i] * col[i]
+            d *= 2 / vv
+            for i in range(k, m):
+                col[i] -= d * v[i]
+        for j in range(k, n):
+            for i in range(m):
+                r[i][j] = cols[j - k][i]
+    c = [0.0] * n
+    for i in range(n - 1, -1, -1):
+        s = b[i]
+        for j in range(i + 1, n):
+            s -= r[i][j] * c[j]
+        c[i] = s / r[i][i]
+    return c, r[:n]
+
+
+def chain(n, mu):
+    """The tridiagonal M^(-1/2) K M^(-1/2) of n masses between two walls, in units of k/M, with the mass mu M in
+    the middle, as chain of eigen_test.go: the rows as (below, diagonal, above)."""
+    m = [1.0] * n
+    m[n // 2] = mu
+    rows = []
+    for i in range(n):
+        lo = -1 / math.sqrt(m[i] * m[i - 1]) if i > 0 else 0.0
+        hi = -1 / math.sqrt(m[i] * m[i + 1]) if i < n - 1 else 0.0
+        rows.append((lo, 2 / m[i], hi))
+    return rows
+
+
+def band_vec(rows, x):
+    """MatVec of the tridiagonal matrix: the zeros that MatVec adds change nothing, so the sums agree bit for bit."""
+    n = len(x)
+    y = [0.0] * n
+    for i, (lo, d, hi) in enumerate(rows):
+        if i > 0:
+            y[i] += lo * x[i - 1]
+        y[i] += d * x[i]
+        if i < n - 1:
+            y[i] += hi * x[i + 1]
+    return y
+
+
+def dot(x, y):
+    s = 0.0
+    for a, b in zip(x, y):
+        s += a * b
+    return s
+
+
+def unit(x):
+    n = math.sqrt(dot(x, x))
+    return [v / n for v in x]
+
+
+def power(rows, x, tol, most):
+    """Power of lsqeig.go on a tridiagonal matrix: the estimate, the vector, the steps and every estimate."""
+    x = unit(x)
+    lam, seen = math.inf, []
+    for k in range(1, most + 1):
+        y = band_vec(rows, x)
+        est = dot(x, y)
+        seen.append(est)
+        x = unit(y)
+        if abs(est - lam) <= tol * abs(est):
+            return est, x, k, seen
+        lam = est
+    return lam, x, most, seen

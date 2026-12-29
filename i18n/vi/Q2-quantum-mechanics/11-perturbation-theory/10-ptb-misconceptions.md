@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/11-perturbation-theory/10-ptb-misconceptions.md
-source_hash: "a59c4440"
+source_hash: "4d96e25b"
 translator: agent
 reviewed_by: ""
 ---
