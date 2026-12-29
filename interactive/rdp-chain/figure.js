@@ -67,7 +67,7 @@ phbFigure("rdp-chain", (function () {
       out.push('<circle class="body" cx="' + f(xr) + '" cy="' + f(Y0) + '" r="3.6"/>');
       [[xs, (vi ? "Mặt Trời, " : "Sun, ") + t.num(m.sun, 2) + "°", -14, "start"],
        [xm, (vi ? "Mặt Trăng, " : "Moon, ") + t.num(m.moon, 2) + "°", 0, "middle"],
-       [xr, "Regulus, " + t.num(m.reg, 2) + "°", 14, "end"]].forEach(function (k) {
+       [xr, "Regulus, " + t.num(m.reg, 2) + "°", -4, "end"]].forEach(function (k) {
         out.push(ln("muted", k[0], Y0 + 6, k[0], Y0 + 40), tx("lab", k[0] + k[2], Y0 + 54, k[1], k[3]));
       });
       out.push(tx("lab", xm, Y0 + 72, (vi ? "sau đó " : "then ") + t.num(m.moon2, 2) + "°: +¼°, −1/12°"));

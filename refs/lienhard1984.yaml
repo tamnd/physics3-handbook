@@ -1,0 +1,14 @@
+key: lienhard1984
+type: article
+authors: [John H. Lienhard V, John H. Lienhard IV]
+title: "Velocity coefficients for free jets from sharp-edged orifices"
+journal: Journal of Fluids Engineering
+volume: 106
+number: 1
+year: 1984
+pages: 13-17
+doi: 10.1115/1.3242391
+url: https://www.uh.edu/engines/VelocityCoefficients.pdf
+accessed: 2026-12-29
+open: true
+note: "A research paper on the speed of a free jet of liquid from a sharp-edged hole, as a share of sqrt(2 g h), the velocity coefficient. On p. 13 it says that textbooks give this coefficient as about 0.98, and that it was often assumed to be 0.97 or 0.98; careful measurements by Judd and King in 1908, for holes 2 in or more across under heads above 10 ft, gave values above 0.9995. The paper computes the loss of energy in the boundary layer on the back of the plate and finds coefficients much closer to 1 for large holes than is generally assumed. Its conclusions on p. 17: surface tension does not slow a jet unless it stops the flow completely, but it slows the drops after the jet breaks up; the coefficient is 1 within 0.1 percent for almost any hole with a Reynolds number above 10 000. S15 Chapter 13 cites it in sec:flu-bottle-lab for the drops and in notes.md for the history of the coefficient."

@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-13-band-levels.py in Vietnamese.
+'$0.02$': '$0{,}02$'
+'$0.04$': '$0{,}04$'
+'(a)~the levels': '(a)~các mức'
+'(b)~the final states': '(b)~các trạng thái cuối'
+'Picture a: on the left one level, the start state. On the right a stack of many levels close together, below and above it. Thin red lines go from the start state to some of them, with the letter w. The letter epsilon marks the distance of two neighbours. Picture b: the probability of each final state against its energy from minus 4 to 4 micro-electronvolts. The black dots, after 1 nanosecond, form a low wide hill. The red dots, after 3 nanoseconds, form a peak in the middle that is nine times as high and a third as wide.': 'Hình a: bên trái có một mức, trạng thái đầu. Bên phải là một chồng nhiều mức sát nhau, ở cả phía dưới lẫn phía trên nó. Những đường đỏ mảnh đi từ trạng thái đầu tới vài mức trong số đó, có ghi chữ w. Chữ epsilon đánh dấu khoảng cách giữa hai mức cạnh nhau. Hình b: xác suất của mỗi trạng thái cuối theo năng lượng của nó, từ trừ 4 đến 4 micrôelectronvôn. Các chấm đen, sau 1 nanogiây, làm thành một quả đồi thấp và rộng. Các chấm đỏ, sau 3 nanogiây, làm thành một đỉnh ở giữa, cao gấp chín lần và chỉ rộng bằng một phần ba.'

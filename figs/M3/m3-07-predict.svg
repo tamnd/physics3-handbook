@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.01pt" height="164.75pt" viewBox="0 0 297.01 164.75">
 <!-- figure m3-07-predict from figs/M3/m3-07-predict.py, function predict; fig:rgd-predict -->
-<metadata id="m3-figure">{"name": "m3-07-predict", "source": "figs/M3/m3-07-predict.py", "function": "predict", "labels": ["fig:rgd-predict"], "sha256": "4d62f414606f3dd6170724a52a6b6fd2ec8513cca0132bcff470ee36e8043735", "alt": "A closed hardback book drawn in space, a rubber band round it. Three arrows run from its centre: 1 along the spine, 2 across the cover, and 3 up through the pages. Near the tip of each arrow a curved arrow marked L goes round it, the same on all three."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-predict", "source": "figs/M3/m3-07-predict.py", "function": "predict", "labels": ["fig:rgd-predict"], "sha256": "512f82ddd631a11f090b83e5b087f5b97ee5e75ce881d36003455903b4e56a8e", "alt": "A closed hardback book drawn in space, a rubber band round it. Three arrows run from its centre: 1 along the spine, 2 across the cover, and 3 up through the pages. Near the tip of each arrow a curved arrow marked L goes round it, the same on all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

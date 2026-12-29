@@ -1,0 +1,13 @@
+key: foremanmackey2013
+type: article
+authors: [Daniel Foreman-Mackey, David W. Hogg, Dustin Lang, Jonathan Goodman]
+title: "emcee: The MCMC Hammer"
+journal: Publications of the Astronomical Society of the Pacific
+volume: 125
+number: 925
+year: 2013
+pages: 306-312
+doi: 10.1086/670067
+url: https://arxiv.org/abs/1202.3665
+open: true
+note: Describes emcee, a Python implementation of the stretch move of Goodman and Weare, with advice on the number of walkers, their start and the acceptance rate. The arXiv version is free.

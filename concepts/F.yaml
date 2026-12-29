@@ -1582,3 +1582,67 @@
     en: [credible intervals]
   home: F6/04-bayesian-inference/05-bay-intervals
   prerequisites: [posterior-distribution, likelihood-interval]
+- id: markov-chain-monte-carlo
+  term:
+    en: Markov chain Monte Carlo
+    vi: Monte Carlo chuỗi Markov
+  forms:
+    en: [MCMC]
+  home: F6/05-markov-chain-monte-carlo/01-mcm-metropolis-hastings
+  prerequisites: [posterior-distribution]
+- id: metropolis-hastings-algorithm
+  term:
+    en: Metropolis-Hastings algorithm
+    vi: thuật toán Metropolis-Hastings
+  forms:
+    en: [Metropolis algorithm]
+  home: F6/05-markov-chain-monte-carlo/01-mcm-metropolis-hastings
+  prerequisites: [markov-chain-monte-carlo]
+- id: burn-in
+  term:
+    en: burn-in
+    vi: giai đoạn khởi động
+  home: F6/05-markov-chain-monte-carlo/02-mcm-tuning
+  prerequisites: [markov-chain-monte-carlo]
+- id: ensemble-sampler
+  term:
+    en: ensemble sampler
+    vi: bộ lấy mẫu tập hợp
+  forms:
+    en: [ensemble samplers]
+  home: F6/05-markov-chain-monte-carlo/03-mcm-ensemble
+  prerequisites: [metropolis-hastings-algorithm]
+- id: hamiltonian-monte-carlo
+  term:
+    en: Hamiltonian Monte Carlo
+    vi: Monte Carlo Hamilton
+  home: F6/05-markov-chain-monte-carlo/04-mcm-hamiltonian
+  prerequisites: [metropolis-hastings-algorithm]
+- id: gelman-rubin-statistic
+  term:
+    en: potential scale reduction
+    vi: hệ số giảm thang đo tiềm năng
+  home: F6/05-markov-chain-monte-carlo/05-mcm-convergence
+  prerequisites: [markov-chain-monte-carlo]
+- id: effective-sample-size
+  term:
+    en: effective sample size
+    vi: cỡ mẫu hiệu dụng
+  forms:
+    en: [effective sample sizes]
+  home: F6/06-monte-carlo-errors/01-mce-autocorrelation
+  prerequisites: [markov-chain-monte-carlo, standard-error]
+- id: binning-analysis
+  term:
+    en: binning analysis
+    vi: phân tích chia khối
+  home: F6/06-monte-carlo-errors/02-mce-binning
+  prerequisites: [effective-sample-size]
+- id: bootstrap-method
+  term:
+    en: bootstrap method
+    vi: phương pháp bootstrap
+  forms:
+    en: [bootstrap]
+  home: F6/06-monte-carlo-errors/03-mce-bootstrap
+  prerequisites: [standard-error, monte-carlo-propagation]

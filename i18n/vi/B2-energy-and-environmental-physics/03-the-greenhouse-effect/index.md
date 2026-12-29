@@ -1,7 +1,7 @@
 ---
 title: Hiệu ứng nhà kính
 source: content/B2-energy-and-environmental-physics/03-the-greenhouse-effect/index.md
-source_hash: "fe0420b8"
+source_hash: "38393614"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Tháng 3 năm 1958, Charles David Keeling của Viện Hải dương học Scrip
 
 Bốn phân tử trong mười nghìn có vẻ quá ít để đáng kể. Thế nhưng Chương 2 đã thấy rằng bề mặt Trái Đất, ở $\qty{288}{K}$, ấm hơn nhiệt độ phát xạ $\qty{255}{K}$ của nó tới $\qty{33}{K}$. Chương đó cũng thấy rằng điều quan trọng không phải là toàn bộ không khí, mà là vài chất khí trong đó hấp thụ hồng ngoại. Chương này giải thích chúng làm điều đó như thế nào.
 
-Ta bắt đầu với hai phổ, phổ của ánh nắng và phổ hồng ngoại của Trái Đất, và thấy rằng chúng gần như không chồng lên nhau. Sau đó ta dựng một mô hình khí quyển gồm các lớp cho ánh nắng đi qua và hấp thụ hồng ngoại. Chỉ một lớp như thế đã biến $\qty{255}{K}$ của Chương 2 thành một bề mặt ấm. Một lớp hấp thụ ba phần tư lượng hồng ngoại trả lại đúng $\qty{288}{K}$ của Trái Đất thật. Cuối cùng ta hỏi vì sao cacbon điôxit và hơi nước hấp thụ hồng ngoại còn nitơ và ôxi thì không. Rồi ta đọc các dải hấp thụ của chúng trong một phổ của Trái Đất đo từ vũ trụ.
+Ta bắt đầu với hai phổ, phổ của ánh nắng và phổ hồng ngoại của Trái Đất, và thấy rằng chúng gần như không chồng lên nhau. Sau đó ta dựng một mô hình khí quyển gồm các lớp cho ánh nắng đi qua và hấp thụ hồng ngoại. Chỉ một lớp như thế đã biến $\qty{255}{K}$ của Chương 2 thành một bề mặt ấm. Một lớp hấp thụ ba phần tư lượng hồng ngoại trả lại đúng $\qty{288}{K}$ của Trái Đất thật. Tiếp đó ta hỏi vì sao cacbon điôxit và hơi nước hấp thụ hồng ngoại còn nitơ và ôxi thì không. Ta đọc các dải hấp thụ của chúng trong một phổ của Trái Đất đo từ vũ trụ. Sau đó ta tìm hiểu vì sao thêm cacbon điôxit vẫn có tác dụng khi phần giữa dải của nó đã đen, và vì sao tác động của nó tăng theo hàm lôgarit. Rồi đến lượt hành tinh đáp lại: không khí, băng và mây của nó thay đổi khi nó nóng lên, còn đại dương làm sự nóng lên chậm lại. Ta so sánh kết quả với sự nóng lên đo được. Một thí nghiệm với nhiệt kế hồng ngoại đo xem bầu trời quang khép lại bao nhiêu phần của cửa sổ.
 
 ## Mục tiêu
 
@@ -29,7 +29,13 @@ Sau chương này bạn có thể:
 - mở rộng mô hình cho $n$ lớp, và nói nó bỏ qua những gì;
 - giải thích vì sao các phân tử có lưỡng cực điện thay đổi khi dao động thì hấp thụ hồng ngoại, và vì sao nitơ và ôxi thì không;
 - tìm cách một chùm hồng ngoại yếu dần khi đi trong một chất khí;
-- đọc các dải của cacbon điôxit, ôzôn và hơi nước trong một phổ đo từ vũ trụ.
+- đọc các dải của cacbon điôxit, ôzôn và hơi nước trong một phổ đo từ vũ trụ;
+- tìm độ cao phát xạ, và giải thích vì sao một dải đã đen ở phần giữa vẫn gây ra cưỡng bức;
+- tìm cưỡng bức của cacbon điôxit từ lượng của nó, và giải thích vì sao mỗi lần nhân đôi thêm cùng một lượng;
+- khớp đường cong Keeling bằng một xu hướng và một chu kì năm, và tìm tốc độ tăng của cưỡng bức;
+- cộng phản ứng Planck với các phản hồi thành tham số phản hồi khí hậu, và tìm độ nóng lên cân bằng;
+- phân biệt độ nóng lên cân bằng với độ nóng lên hiện tại, và mô hình hoá tốc độ nóng lên của hành tinh;
+- đo hồng ngoại của bầu trời quang bằng nhiệt kế hồng ngoại, và tìm xem bầu trời khép lại bao nhiêu phần của cửa sổ.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -44,4 +50,4 @@ Chương này dùng định luật Stefan-Boltzmann và nhiệt độ phát xạ
 
 ## Dự đoán
 
-Các tính toán về khí quyển cho thấy khi lượng cacbon điôxit tăng gấp đôi, lượng hồng ngoại rời Trái Đất giảm khoảng $\qty{3.7}{W/m^2}$ [@ramaswamy2001]. Đây là mức giảm lúc đầu, trước khi Trái Đất nóng lên để đáp lại. Trước khi đọc tiếp, bạn hãy đoán xem lần tăng gấp đôi thứ hai, lên bốn lần giá trị ban đầu, sẽ gây ra điều gì. Nó làm hồng ngoại giảm thêm đúng $\qty{3.7}{W/m^2}$, nhiều hơn thế, hay ít hơn? Bạn hãy ghi ra dự đoán của mình kèm một lí do. Mục 3 cho một gợi ý đầu tiên, và phần sau của chương sẽ trả lời câu hỏi này.
+Các tính toán về khí quyển cho thấy khi lượng cacbon điôxit tăng gấp đôi, lượng hồng ngoại rời Trái Đất giảm khoảng $\qty{3.7}{W/m^2}$ [@ramaswamy2001]. Đây là mức giảm lúc đầu, trước khi Trái Đất nóng lên để đáp lại. Trước khi đọc tiếp, bạn hãy đoán xem lần tăng gấp đôi thứ hai, lên bốn lần giá trị ban đầu, sẽ gây ra điều gì. Nó làm hồng ngoại giảm thêm đúng $\qty{3.7}{W/m^2}$, nhiều hơn thế, hay ít hơn? Bạn hãy ghi ra dự đoán của mình kèm một lí do. Mục 3 cho một gợi ý đầu tiên, và Mục 4 sẽ trả lời câu hỏi này.

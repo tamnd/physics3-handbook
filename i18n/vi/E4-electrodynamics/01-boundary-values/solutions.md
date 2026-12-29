@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-electrodynamics/01-boundary-values/solutions.md
-source_hash: "d3b031fa"
+source_hash: "86191c63"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,27 @@ reviewed_by: ""
 1. Số hạng $n = m = 1$, số hạng tắt chậm nhất khi đi xa mặt nóng.
 2. Tốc độ tắt tỉ lệ với $1/w$, nên độ sâu cần thiết giảm một nửa.
 3. Ống, với $a = \qty{2}{mm}$, giữ lại $e^{-2{,}405 \times 2} = 0{,}0081$. Khe giữ lại $e^{-\pi} = 0{,}043$. Ống che chắn tốt hơn $e^{4{,}81 - 3{,}14} = 5{,}3$ lần.
+:::
+
+::: answer chk:bnd-spheres
+1. $p = 4\pi\varepsilon_0a^3E_0 = 4\pi \times 8{,}854\times 10^{-12} \times 10^{-6} \times 10^3\ \unit{C\,m} = \qty{1.11e-13}{C\,m}$.
+2. Điện trường ở đỉnh bằng $3E_0 = \qty{3}{MV/m}$, đủ để gây tia lửa điện trong không khí. Nó không phụ thuộc bán kính: thừa số 3 đến từ hình dạng, và chỗ lồi cỡ nào cũng co giãn về cùng một đáp số.
+3. Ở cực nơi điện trường đi vào quả cầu, mật độ điện tích mặt là $Q/(4\pi a^2) - 3\varepsilon_0E_0$. Nó giữ dấu của $Q$ khi $|Q| \geq 12\pi\varepsilon_0a^2E_0$.
+4. Nếu không khí không mang điện tích, định luật Gauss áp dụng cho một lớp mỏng cho thấy điện trường như nhau ở mọi độ cao. Khi đó ở \qty{10}{km} nó cũng bằng \qty{130}{V/m} (bớt đi 0,3 % do độ cong của Trái Đất). Điện trường đo được ở đó chỉ vài vôn trên mét, và nhờ đó ta biết không khí mang điện tích dương.
+:::
+
+::: answer chk:bnd-cylinders
+1. Ở mặt trước bằng $2E_0 = \qty{4}{V/m}$, ở bên sườn bằng 0. Trên trục tại $s = 2a$, điện trường bằng $E_0(1 + a^2/s^2) = 2(1 + 1/4) = \qty{2.5}{V/m}$.
+2. Ở xa, thế bằng $-E_0s\cos\phi$, chỉ chứa số hạng $n = 1$. Trên biên tròn, mỗi hàm điều hoà phải thoả điều kiện riêng của nó và các điều kiện không trộn chúng với nhau. Vậy một số hạng $\cos 3\phi$ phải bằng không ở xa và ở mặt lon, nên nó bằng không.
+3. Ở hai bên sườn, nơi dòng điện chạy vòng qua lon, với điện trường $2E_0$. Ở mặt trước và mặt sau, điện trường bằng không.
+4. Lớp kép ở mặt kim loại là một tụ điện. Dòng điện không đổi không đi qua được nó, và ở hiệu điện thế nhỏ cũng không có phản ứng hoá học nào mang dòng điện qua nó. Vậy kim loại không nhận dòng điện nào và đóng vai một vật cách điện.
+:::
+
+::: answer chk:bnd-relaxation
+1. Một ô vuông của lớp nước, cạnh $h$ và sâu $d$, có điện trở $h/(\sigma hd) = 1/(\sigma d)$, không phụ thuộc $h$.
+2. Hai nút lân cận dọc theo thành được tính một lần, còn nút lân cận phía trong được tính hai lần. Không có dòng điện đi qua thành, và điều đó tương đương với một ảnh gương của nút phía trong ở phía bên kia thành.
+3. Phương pháp hồi phục quá mức với $\omega$ tốt nhất cần khoảng $n/(2\pi) \approx 80$ lượt quét để sai số giảm còn $1/e$. Phương pháp Jacobi cần khoảng $2n^2/\pi^2 \approx 50\,700$ lượt.
+4. Tăng lên, về phía giá trị khi chỉ có hai lá nhôm: điện trường ở mặt trước tăng từ $+3{,}2$ % lên nhiều nhất $+3{,}6$ %, thay đổi khoảng 0,4 %.
 :::
 
 ## Hai định lí duy nhất
@@ -239,4 +260,131 @@ Thanh được nối đất, nên ở mỗi độ cao, điện tích của chín
 (c) Tốc độ tắt trở thành số ảo khi $k > j'_{11}/a$, tức là khi $\lambda < 2\pi a/j'_{11} = 2\pi \times \qty{5}{mm}/1{,}841 = \qty{17.1}{mm}$. Ống che chắn ở mọi tần số dưới $c/\qty{17.1}{mm} = \qty{17.6}{GHz}$.
 
 (d) Sóng của lò truyền qua được khi $2\pi a/j'_{11} > \qty{12.24}{cm}$, tức là khi $2a > 1{,}841 \times \qty{12.24}{cm}/\pi = \qty{7.2}{cm}$. Khi lỗ nhỏ hơn thế nhiều thì sóng tắt nhanh. Một lỗ cỡ vài xentimét vẫn để lọt phần lớn điện trường qua một cửa mỏng, vì vậy các lỗ được giữ ở cỡ milimét.
+:::
+
+## Quả cầu trong điện trường đều
+
+::: answer exr:bnd-charged-ball-force
+(a) $QE_0$. (b) $\tfrac94\pi\varepsilon_0a^2E_0^2$, hướng lên ở nửa trên và hướng xuống ở nửa dưới. (c) \qty{6.3e-7}{N} so với \qty{4.5e-4}{N}, tỉ số $1{,}4\times 10^{-3}$.
+:::
+
+::: hint exr:bnd-charged-ball-force
+Vành có diện tích $2\pi a^2\sin\theta\,\mathrm{d}\theta$, và thành phần $z$ của pháp tuyến hướng ra ngoài là $\cos\theta$. Trên cả quả cầu, $\int_0^\pi\cos\theta\sin\theta\,\mathrm{d}\theta = 0$ và $\int_0^\pi\cos^3\theta\sin\theta\,\mathrm{d}\theta = 0$.
+:::
+
+::: solution exr:bnd-charged-ball-force
+(a) Mật độ điện tích mặt là $\sigma = Q/(4\pi a^2) + 3\varepsilon_0E_0\cos\theta$. Thành phần $z$ của lực kéo lên vành là
+$$ \mathrm{d}F_z = \frac{\sigma^2}{2\varepsilon_0}\cos\theta\,2\pi a^2\sin\theta\,\mathrm{d}\theta . $$
+Trong $\sigma^2$, bình phương của số hạng thứ nhất và bình phương của số hạng thứ hai đi kèm với $\cos\theta$ và $\cos^3\theta$, nên tích phân của chúng trên quả cầu bằng không. Số hạng chéo là $2 \times Q/(4\pi a^2) \times 3\varepsilon_0E_0\cos\theta$, và với $\int_0^\pi\cos^2\theta\sin\theta\,\mathrm{d}\theta = 2/3$,
+$$ F_z = \frac{1}{2\varepsilon_0} \cdot \frac{6\varepsilon_0E_0Q}{4\pi a^2} \cdot 2\pi a^2 \cdot \frac23 = QE_0 . $$
+Điện trường của điện tích cảm ứng không đẩy quả cầu về phía nào cả. Quả cầu chịu lực của điện trường mà nó được đặt vào, tác dụng lên điện tích của chính nó.
+
+(b) Với $Q = 0$, áp suất bằng $\tfrac92\varepsilon_0E_0^2\cos^2\theta$, và trên nửa trên
+$$ F_z = \frac92\varepsilon_0E_0^2 \cdot 2\pi a^2\int_0^{\pi/2}\cos^3\theta\sin\theta\,\mathrm{d}\theta = \frac94\pi\varepsilon_0a^2E_0^2 . $$
+Áp suất luôn kéo ra ngoài. Ở nửa dưới nó kéo xuống một lượng bằng thế, nên hai nửa bị kéo tách khỏi nhau, còn cả quả cầu không chịu lực nào.
+
+(c) $\tfrac94\pi \times 8{,}854\times 10^{-12} \times (10^{-3})^2 \times (10^5)^2\ \unit{N} = \qty{6.3e-7}{N}$. Sức căng mặt ngoài giữ hai nửa dính nhau dọc theo đường xích đạo với lực $2\pi a\gamma = 2\pi \times 10^{-3} \times 0{,}072\ \unit{N} = \qty{4.5e-4}{N}$, gấp khoảng 700 lần. Điện trường kéo giọt nước với lực chỉ bằng khoảng một phần nghìn lực giữ cho nó tròn. Hai lực sẽ bằng nhau ở gần $E_0 = \qty{2.7}{MV/m}$. Một giọt nước thật vỡ ra ở điện trường thấp hơn, vì nó bị kéo dài, điện trường ở hai đầu nó khi đó tăng lên, và nó phun thành tia từ các đầu nhọn.
+:::
+
+::: answer exr:bnd-carnegie-current
+(a) \qty{7.050e5}{C}, \qty{6.873e5}{C}, \qty{6.517e5}{C}, \qty{6.070e5}{C}. (b) $-4{,}9$; $-9{,}9$ và $-12{,}4$ A; lớn nhất là $-12{,}4$ A, giữa 21,5 và 22,5 giờ. (c) Dòng rò \qty{1216}{A} và \qty{1047}{A}; dòng dông \qty{1211}{A} và \qty{1034}{A}. (d) Trong khoảng 1 %. (e) Nhỏ nhất \qty{866}{A} lúc 2,5 giờ, lớn nhất \qty{1215}{A} lúc 18,5 giờ UT.
+:::
+
+::: solution exr:bnd-carnegie-current
+(a) $Q = \qty{4516}{C} \times E$: \qty{7.050e5}{C} lúc 19,5 giờ, rồi \qty{6.873e5}{C}, \qty{6.517e5}{C} và \qty{6.070e5}{C} lúc 22,5 giờ.
+
+(b) Độ thay đổi qua mỗi giờ là $-1{,}76$; $-3{,}57$ và $-4{,}47$ theo đơn vị \qty{1e4}{C}. Chia cho \qty{3600}{s} ta được $-4{,}9$; $-9{,}9$ và $-12{,}4$ A. Điện tích giảm nhanh nhất vào cuối buổi tối theo giờ Greenwich, khi các cơn dông trên châu Mỹ đã qua đỉnh.
+
+(c) Lúc 19,5 giờ, dòng rò là $\qty{7.050e5}{C}/\qty{580}{s} = \qty{1216}{A}$; với tốc độ $-4{,}9$ A tới giờ sau, các cơn dông mang \qty{1211}{A}. Lúc 22,5 giờ, dòng rò là \qty{1047}{A}; với tốc độ $-12{,}4$ A từ giờ trước, các cơn dông mang \qty{1034}{A}.
+
+(d) Tốc độ biến thiên chỉ vào khoảng 1 % dòng rò. Điện tích hồi phục trong $\tau \approx 10$ phút, ngắn hơn nhiều so với một ngày, khoảng thời gian mà các cơn dông thay đổi. Vậy điện tích bám theo các cơn dông gần như tức thì: $I_\mathrm{s} \approx Q/\tau$, và đường cong Carnegie là bản ghi dòng điện của mọi cơn dông trên thế giới. Một độ trễ 10 phút không thể hiện ra trong các giá trị trung bình theo giờ.
+
+(e) Với tốc độ lấy đối xứng quanh mỗi giờ, dòng dông nhỏ nhất, \qty{866}{A}, lúc 2,5 giờ UT, và lớn nhất, \qty{1215}{A}, lúc 18,5 giờ UT, lớn hơn 40 %. Suốt cả ngày, $|\mathrm{d}Q/\mathrm{d}t|$ luôn dưới 1,2 % của $Q/\tau$. Dòng lớn nhất xuất hiện khi buổi chiều đang ở trên châu Mỹ, và nhỏ nhất khi buổi chiều ở giữa Thái Bình Dương, nơi có ít đất liền để dông hình thành.
+:::
+
+::: answer exr:bnd-lightning-rod
+(a) $n_z = 6{,}60\times 10^{-6}$, thừa số $1{,}51\times 10^{5}$. (b) \qty{10}{\micro m}. (c) 132. (d) \qty{20}{V/m} với khối phỏng cầu và \qty{23}{kV/m} với cột đầu tròn.
+:::
+
+::: hint exr:bnd-lightning-rod
+Thừa số ở đỉnh một khối phỏng cầu bằng $1/n_z$ (@sec:bnd-cylinders). Ở câu (c), điện trường ở mặt một thanh dài và mảnh có điện tích $\lambda$ trên mỗi đơn vị dài bằng $\lambda/(2\pi\varepsilon_0b)$, và $\lambda$ lớn nhất ở đỉnh thanh.
+:::
+
+::: solution exr:bnd-lightning-rod
+(a) Với $c/b = 1000$, $n_z = 10^{-6}(\ln 2000 - 1) = 10^{-6}(7{,}601 - 1) = 6{,}60\times 10^{-6}$, và thừa số là $1/n_z = 1{,}51\times 10^{5}$.
+
+(b) $b^2/c = (\qty{0.01}{m})^2/\qty{10}{m} = \qty{10}{\micro m}$. Khối phỏng cầu thon lại thành một mũi nhọn sắc gấp nghìn lần cột, và điện trường ở một đỉnh tăng khi bán kính của đỉnh giảm. Một cột thật giữ bán kính $b$ tới tận đầu, nên đỉnh của nó là một quả cầu bán kính $b$, chứ không phải một mũi nhọn bán kính $b^2/c$.
+
+(c) Ở đỉnh, điện tích trên mỗi đơn vị dài là $\lambda(h) = 2\pi\varepsilon_0E_0h/\ln(2h/b)$, và gần một đầu tròn bán kính $b$ nó cho điện trường $\lambda/(2\pi\varepsilon_0b) = E_0(h/b)/\ln(2h/b)$. Với $h/b = 1000$, thừa số là $1000/7{,}60 = 132$. Cũng như mô hình cơ thể người của @exr:bnd-person-under-line, ước lượng này đúng trong khoảng một thừa số hai.
+
+(d) Khối phỏng cầu sẽ phát sáng ở $E_0 = \qty{3}{MV/m}/(1{,}51\times 10^{5}) = \qty{20}{V/m}$, dưới điện trường \qty{130}{V/m} khi trời quang. Khi đó mọi mũi nhọn sẽ phát sáng vào mọi ngày đẹp trời; điều đó không xảy ra, vì không mũi nhọn thật nào sắc đến thế. Cột đầu tròn cần $\qty{3}{MV/m}/132 = \qty{23}{kV/m}$, lớn hơn \qty{10}{kV/m} dưới một cơn dông, khi điện trường ở đỉnh cột đạt \qty{1.3}{MV/m}. Cột chỉ bắt đầu phóng điện vầng quang khi một tia tiên đạo của sét tới gần và điện trường gần mặt đất tăng lên nhiều lần.
+:::
+
+## Hình trụ trong điện trường đều
+
+::: answer exr:bnd-ellipse
+(c) $(1 + a_x/a_y)E_0$. (d) $(1 + a_y/a_x)E_0$ ở hai bên sườn $z = \pm\mathrm{i}a_y$.
+:::
+
+::: hint exr:bnd-ellipse
+Trên đường tròn, $\zeta = Re^{\mathrm{i}\phi}$ và $R^2/\zeta = Re^{-\mathrm{i}\phi} = \bar\zeta$.
+:::
+
+::: solution exr:bnd-ellipse
+(a) Trên đường tròn, $z = Re^{\mathrm{i}\phi} + (k/R)e^{-\mathrm{i}\phi} = (R + k/R)\cos\phi + \mathrm{i}(R - k/R)\sin\phi$. Đó là một elip có các bán trục $a_x = R + k/R$ và $a_y = R - k/R$. Tổng của chúng bằng $2R$, hiệu của chúng bằng $2k/R$, nên $k = R(a_x - a_y)/2$.
+
+(b) Trên đường tròn, $\zeta - R^2/\zeta = \zeta - \bar\zeta = 2\mathrm{i}R\sin\phi$ là số ảo, nên $\operatorname{Re}F = 0$. Ở xa, $k/\zeta$ và $R^2/\zeta$ tắt dần, $\zeta \approx z$ và $F \approx -E_0z$, có phần thực là $-E_0x$. Phần thực của một hàm giải tích thoả mãn phương trình Laplace, và theo @thm:bnd-first đây chính là thế cần tìm.
+
+(c) Tại $\zeta = R$, $\mathrm{d}F/\mathrm{d}\zeta = -E_0(1 + R^2/\zeta^2) = -2E_0$ và $\mathrm{d}z/\mathrm{d}\zeta = 1 - k/R^2 = a_y/R$. Vậy
+$$ |E| = \frac{2E_0R}{a_y} = \frac{(a_x + a_y)E_0}{a_y} = \Bigl(1 + \frac{a_x}{a_y}\Bigr)E_0 . $$
+
+(d) Trên đường tròn, $\zeta + R^2/\zeta = 2R\cos\phi$ là số thực, nên ở đó $\operatorname{Im}F = 0$: elip là một đường dòng và không có dòng điện nào đi qua nó. Tại bên sườn $\zeta = \mathrm{i}R$, $\mathrm{d}F/\mathrm{d}\zeta = -E_0(1 - R^2/\zeta^2) = -2E_0$ và $\mathrm{d}z/\mathrm{d}\zeta = 1 + k/R^2 = a_x/R$, nên $|E| = 2E_0R/a_x = (1 + a_y/a_x)E_0$. Điểm $\zeta = \mathrm{i}R$ đi tới $z = \mathrm{i}a_y$. Một vật cách điện dẹt nằm chắn ngang dòng ($a_y \gg a_x$) có điện trường lớn ở hai mép; một vật nằm dọc theo dòng thì hầu như không làm dòng thay đổi.
+:::
+
+::: answer exr:bnd-tin-frequency
+(a) Bên sườn: $2(\ell_0/a)/\sqrt{1 + (\ell_0/a)^2}$. (b) \qty{48.4}{Hz} và \qty{9.19}{Hz}. (c) Có: thừa số ở mặt trước bằng $1{,}99995$. (d) $1{,}06E_0$; card âm thanh thấy được độ lệch pha, $58°$.
+:::
+
+::: solution exr:bnd-tin-frequency
+(a) Với $\ell = -\mathrm{i}\ell_0$, $1 + K = 2a/(a + \ell) = 2a/(a - \mathrm{i}\ell_0)$, có độ lớn $2/\sqrt{1 + (\ell_0/a)^2}$. Ở bên sườn, $1 - K = 2\ell/(a + \ell)$, có độ lớn $2(\ell_0/a)/\sqrt{1 + (\ell_0/a)^2}$. Ở tần số thấp, $\ell_0$ tăng không giới hạn, thừa số ở mặt trước tiến tới 0 và ở bên sườn tiến tới 2: lon trở thành một vật cách điện.
+
+(b) Thừa số 1,9 cần $(\ell_0/a)^2 = (2/1{,}9)^2 - 1 = 0{,}108$, nên $\ell_0 = 0{,}329a = \qty{1.64}{mm}$ với $a = \qty{5}{mm}$. Khi đó $\omega = \sigma/(C\ell_0) = 0{,}05/(0{,}1 \times 0{,}00164)\ \unit{s^{-1}} = \qty{304}{s^{-1}}$, và $f = \qty{48.4}{Hz}$. Thừa số 1 cần $\ell_0/a = \sqrt3$, tức là $\ell_0 = \qty{8.66}{mm}$, và $f = \qty{9.19}{Hz}$.
+
+(c) Ở \qty{300}{Hz}, $\ell_0 = 0{,}05/(0{,}1 \times 2\pi \times 300)\ \unit{m} = \qty{0.27}{mm}$, và với lon lớn $\ell_0/a = 0{,}0073$. Thừa số ở mặt trước bằng $2/\sqrt{1 + 5{,}3\times 10^{-5}} = 1{,}99995$, và điện trường ở bên sườn bằng $0{,}015E_0$. Ảnh hưởng của lớp kép nhỏ hơn rất xa mức bài thực hành có thể thấy. Một đồng hồ đo đúng ở \qty{300}{Hz} là đủ tốt.
+
+(d) Ở \qty{10}{Hz}, $\ell_0 = \qty{7.96}{mm}$ và $\ell_0/a = 1{,}59$. Ở mặt trước đồng hồ chỉ $2/\sqrt{1 + 2{,}53}\,E_0 = 1{,}06E_0$, còn ở bên sườn chỉ $1{,}69E_0$: lon nhỏ gần với một vật cách điện hơn là một vật dẫn. Điện trường ở mặt trước còn lệch pha $\arctan 1{,}59 = 58°$ so với hiệu điện thế trên hai lá nhôm. Đồng hồ chỉ cho biết độ lớn; một card âm thanh ghi cả điện áp nuôi lẫn tín hiệu của đầu dò thì thấy được cả độ lệch pha.
+:::
+
+## Khay thật trên lưới
+
+::: answer exr:bnd-tray-length
+(a) Khoảng $-4{,}8 + 2{,}87/L$, tính bằng phần trăm với $L$ tính bằng mét; đường thẳng cắt trục tại $-4{,}8$ %. (c) $2{,}87$ so với $2{,}79$ %·m. (d) Khoảng 2 đến 3 m.
+:::
+
+::: solution exr:bnd-tray-length
+(a) Các giá trị của $1/L$ là 2,78; 2,22; 1,85; 1,39 và \qty{1.11}{m^{-1}}. Một đường thẳng qua năm điểm là $-4{,}84 + 2{,}87/L$, và nó đi qua mỗi điểm với sai lệch không quá 0,05 %. Tại $1/L = 0$ nó cho $-4{,}8$ %, gần với $-4{,}5$ % khi chỉ có các thành. Hai điểm cuối cho độ dốc 2,72 và tung độ gốc $-4{,}6$ %: các điểm hơi cong, và một khay dài vô hạn đạt tới $-4{,}5$ %.
+
+(b) Lon là một vật dẫn, và dòng điện dồn qua nó, nên dải có lon cho nhiều dòng điện đi qua hơn dải không có lon. Một lớp mỏng trong đó các đĩa dẫn điện chiếm một phần nhỏ $f$ của diện tích có độ dẫn điện $\sigma(1 + 2f)$; đó là quy tắc của Maxwell cho một hỗn hợp hai chiều. Một đĩa trong dải chiếm $f = A/(LW)$, nên điện dẫn tăng thêm phần $2A/(LW)$. Khi hiệu điện thế giữa hai lá nhôm được giữ cố định, dòng điện tăng thêm cùng phần đó. Mật độ dòng điện ở xa lon đặt ra điện trường $E_0$ mà lon chịu, và điện trường ở mặt lon bằng $2E_0$, nên nó cũng tăng thêm phần đó.
+
+(c) Với lon \qty{73}{mm}, $2\pi a^2/W = 2\pi \times 0{,}0365^2/0{,}30\ \unit{m} = \qty{0.0279}{m}$, tức là 2,79 %·m. Hệ số góc khớp được là 2,87, sai khác trong vòng 3 %. Phần lớn sự thay đổi theo chiều dài đến từ số hạng $2A/(LW)$ này; phần còn lại là dãy ảnh của các lá nhôm, tắt dần theo $e^{-2\pi s/L}$ và mất đi trong các khay dài.
+
+(d) Điện trường ở mặt trước phải xuống dưới $-3{,}5$ %. Đường thẳng khớp được đạt tới giá trị đó tại $L = 2{,}87/(4{,}84 - 3{,}51)\ \unit{m} = \qty{2.2}{m}$, còn riêng số hạng $2A/(LW)$, $2{,}79/L = 1$, cho \qty{2.8}{m}. Muốn có giá trị khi chỉ có các thành, khay phải dài vài mét, gấp mười lần bề rộng.
+:::
+
+## Bài thực hành
+
+::: answer exr:bnd-probe-length
+(c) $+0{,}16$ % trên trục và $-0{,}16$ % ở bên sườn. (d) Khoảng \qty{11}{mm} tính từ mặt lon.
+:::
+
+::: solution exr:bnd-probe-length
+(a) Gọi $r$ là khoảng cách tới trục lon. Trên đường thẳng qua tâm dọc theo điện trường, @eq:bnd-cyl-conductor cho $V = -E_0(r - a^2/r)$ ở phía sau lon, nơi $\cos\phi = 1$. Ở phía trước, $V$ đổi dấu, còn độ lớn của số đọc vẫn như vậy. Hai ghim nằm tại $r = s \pm \delta$, và
+$$ V(s + \delta) - V(s - \delta) = -E_0\Bigl[2\delta + a^2\Bigl(\frac{1}{s - \delta} - \frac{1}{s + \delta}\Bigr)\Bigr] = -2\delta E_0\Bigl[1 + \frac{a^2}{s^2 - \delta^2}\Bigr] . $$
+Chia cho $-2\delta$ ta được số đọc đã nêu. Điện trường tại tâm đầu dò là $E_0(1 + a^2/s^2)$, nên đầu dò đọc hơi cao.
+
+(b) Ở bên sườn lon quấn băng dính, @eq:bnd-cyl-insulator cho $V = -E_0x(1 + a^2/(x^2 + y^2))$. Với hai ghim tại $(\pm\delta, s)$, ở cả hai ghim $x^2 + y^2 = s^2 + \delta^2$, và hiệu thế chia cho $-2\delta$ bằng $E_0[1 + a^2/(s^2 + \delta^2)]$. Điện trường tại tâm vẫn là $E_0(1 + a^2/s^2)$, nên đầu dò đọc hơi thấp.
+
+(c) Với $s = \qty{41.5}{mm}$, điện trường tại tâm đầu dò là $1{,}7736E_0$. Cặp ghim trên trục đọc $1 + 1332{,}25/1716 = 1{,}7764$, cao hơn 0,16 %; ở bên sườn nó đọc $1 + 1332{,}25/1728{,}5 = 1{,}7708$, thấp hơn 0,16 %. Các sai khác này nhỏ hơn độ tản mát của các số đọc trong @sec:bnd-can-lab, khoảng 0,5 %.
+
+(d) Phần sai khác vào cỡ $(a^2/s^2)(\delta^2/s^2)/(1 + a^2/s^2)$. Nó giảm còn 0,1 % tại $s = \qty{48}{mm}$, khoảng \qty{11}{mm} tính từ mặt lon. Ở gần hơn thế, cần một đầu dò có ghim ngắn hơn, hoặc một phép khớp có tính đến chiều dài của đầu dò.
 :::

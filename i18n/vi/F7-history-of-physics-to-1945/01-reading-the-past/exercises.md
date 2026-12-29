@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/exercises.md
-source_hash: "7e51601b"
+source_hash: "7a1d4369"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,5 +117,5 @@ Tấm bìa của gậy chữ thập nhìn từ trên xuống, xoay một góc $\
 :::
 
 ::: exercise exr:rdp-longer-staff (Một gậy chữ thập tốt hơn) {level=3 kind=estimation}
-Trong bản ghi mô phỏng của @sec:rdp-cross-staff-lab, góc giữa Castor và Pollux có độ bất định $\qty{0.116}{°}$. Phần lớn đến từ bề rộng hiệu dụng của tấm bìa. Cây gậy dài 1 m. Hãy chọn một tấm bìa và một khoảng cách $x + x_0$ làm độ bất định này nhỏ nhất có thể, và ước lượng độ bất định mới. Giữ quy tắc "tắt", với cùng các phần chùm còn lại 1,18 mm và 1,26 mm và độ bất định $\qty{0.7}{mm}$ của bề rộng hiệu dụng. Giữ $\qty{1}{mm}$ cho $x_0$ và mười lần chỉnh, mỗi lần tản mát $\qty{0.067}{°}$ trong góc.
+Trong bản ghi mô phỏng của @sec:rdp-cross-staff-lab, góc giữa Castor và Pollux có độ bất định $\qty{0.116}{°}$. Phần lớn đến từ bề rộng hiệu dụng của tấm bìa. Cây gậy dài 1 m. Hãy chọn một tấm bìa và một khoảng cách $x + x_0$ làm độ bất định này nhỏ nhất có thể, và ước lượng độ bất định mới. Giữ quy tắc "tắt", với cùng các khoảng vượt quá 1,18 mm và 1,26 mm của mép và độ bất định $\qty{0.7}{mm}$ của bề rộng hiệu dụng. Giữ $\qty{1}{mm}$ cho $x_0$ và mười lần chỉnh, mỗi lần tản mát $\qty{0.067}{°}$ trong góc.
 :::

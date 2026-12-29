@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/09-cmt-misconceptions.md
-source_hash: "38d4b434"
+source_hash: "478b95cc"
 translator: agent
 reviewed_by: ""
 ---

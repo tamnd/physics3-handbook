@@ -1,0 +1,7 @@
+title: Boundary-value and eigenvalue problems
+budget: 28
+concepts: []
+figures: [f5-09-opening, f5-09-cable, f5-09-shoot, f5-09-fin, f5-09-box]
+sims: [bvp-shoot]
+data: []
+sources: [nakamura1995, takeuchi1998, vurgaftman2003, barth1967, hartree1928, sturm1836, sylvester1852, givens1954, thomas1949, lienhard2024, newman2013, press2007, golub2013]

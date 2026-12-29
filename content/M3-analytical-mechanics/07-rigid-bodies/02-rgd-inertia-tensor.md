@@ -34,7 +34,7 @@ The entries of $\mathsf{I}$ depend on the axes in which you write them. Which ax
 
 $$ \mathsf{I}(t) = \mathsf{R}(t)\,\mathsf{I}_\mathrm{b}\,\mathsf{R}(t)^\mathsf{T} , $$ {#eq:rgd-room}
 
-which is the tensor rule of F4 (@eq:tns-tensor-rule) with the turn of the body as the change of axes. This is why we will work in body axes from now on. The price is that the body axes turn, and Euler's equations, later in this chapter, deal with that.
+which is the tensor rule of F4 (@eq:tns-tensor-rule) with the turn of the body as the change of axes. This is why we will work in body axes from now on. The price is that the body axes turn, and Euler's equations of @sec:rgd-euler-equations deal with that.
 
 The tilted dumbbell of M1 (@ex:tilted-dumbbell) shows the rule at work. The rod turns round a fixed axle, so in room axes the table turns with it, and so does $\mathbf{L}$. The bearings must give the torque $\mathrm{d}\mathbf{L}/\mathrm{d}t$ that turns it. A body set a little crooked on its axle does the same, and the push can be large (@fig:rgd-disc).
 

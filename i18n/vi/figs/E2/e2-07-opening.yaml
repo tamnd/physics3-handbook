@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-07-opening.py in Vietnamese.
+'Two drawings. The first is a circuit: a resistor of 1 megohm goes from the input of an amplifier down to the ground, and nothing else is joined to it. The amplifier is a triangle marked gain 1000, 20 hertz to 20 kilohertz, and its output goes to a terminal marked v out. The second is a graph of the output voltage against time from 0 to 5 milliseconds, on a scale from minus 60 to 60 millivolts: a ragged line that jumps up and down with no pattern about zero, marked 18 millivolts rms.': 'Hai hình. Hình thứ nhất là một mạch điện: một điện trở 1 megaôm đi từ đầu vào của một bộ khuếch đại xuống đất, và không có gì khác nối vào. Bộ khuếch đại là một hình tam giác ghi hệ số khuếch đại 1000, từ 20 héc đến 20 kilôhéc, và đầu ra của nó đi tới một cực ghi v ra. Hình thứ hai là đồ thị của hiệu điện thế ra theo thời gian từ 0 đến 5 mili giây, trên thang từ trừ 60 đến 60 milivôn: một đường lởm chởm nhảy lên xuống quanh số không, không theo khuôn mẫu nào, ghi 18 milivôn hiệu dụng.'
+'20 Hz to 20 kHz': 'từ 20 Hz đến 20 kHz'
+'$v_\mathrm{out}$': '$v_\text{ra}$'
+'(a)~the circuit': '(a)~mạch điện'
+'$v_\mathrm{out}\;(\mathrm{mV})$': '$v_\text{ra}\;(\mathrm{mV})$'
+'(b)~the output, simulated': '(b)~đầu ra, mô phỏng'

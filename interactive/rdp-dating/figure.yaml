@@ -22,7 +22,7 @@ readout:
   - key: D
     label:
       en: "Mean shift"
-      vi: "Độ dời trung bình"
+      vi: "Độ dịch trung bình"
     unit: "°"
     digits: 3
   - key: se
@@ -60,7 +60,7 @@ say:
     vi: "Chỉ còn {n} sao. Hoàng kinh của chúng cho năm {yr}, với sai số chuẩn {syr} năm."
   high:
     en: "Stars more than 15° from the ecliptic in the mean: {hi} of {n}. There precession moves the longitudes by different amounts. The mean gives AD {yr} with a standard error of {syr} years."
-    vi: "Số sao cách hoàng đạo hơn 15° trong giá trị trung bình: {hi} trên {n}. Ở đó tuế sai dời các hoàng kinh những lượng khác nhau. Giá trị trung bình cho năm {yr}, với sai số chuẩn {syr} năm."
+    vi: "Số sao cách hoàng đạo hơn 15° trong giá trị trung bình: {hi} trên {n}. Ở đó tuế sai dịch các hoàng kinh những lượng khác nhau. Giá trị trung bình cho năm {yr}, với sai số chuẩn {syr} năm."
 checks:
   # the start value, the still picture: the 15 stars of Section 3, mean shift 27.075, standard error 0.046, AD 54,
   # 3.3 years, mean error -1.164

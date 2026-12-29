@@ -10,7 +10,7 @@ S = 1.5 / FOOT                     # inches for a millimetre: the foot is 1.5 in
 A, B = 0.45, 0.32                  # the oblique view: depth goes up and to the right
 
 ALT = ("Two cubes in an oblique view, drawn to the same scale. The large cube at the left has its edge marked one "
-       "foot. The small cube at the right, a little more than three times smaller in each edge, has its edge marked "
+       "foot. The small cube at the right, with edges a little under a third as long, has its edge marked "
        "one decimetre, and its faces are shaded.")
 
 

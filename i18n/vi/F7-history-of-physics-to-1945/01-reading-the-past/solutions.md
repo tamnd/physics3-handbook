@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/solutions.md
-source_hash: "09234ae4"
+source_hash: "f49c8adc"
 translator: agent
 reviewed_by: ""
 ---
@@ -143,7 +143,7 @@ Viết mỗi hoàng kinh của Ptolemy thành hoàng kinh của Hipparchus cộn
 :::
 
 ::: solution exr:rdp-cubic-foot
-(a) Một pied $L(1 + \varepsilon)$ cho một khối lập phương có thể tích $L^3(1 + \varepsilon)^3 = L^3(1 + 3\varepsilon + 3\varepsilon^2 + \varepsilon^3)$. Khi $\varepsilon$ nhỏ, $3\varepsilon^2$ và $\varepsilon^3$ nhỏ hơn $3\varepsilon$ cỡ $\varepsilon$ lần. Vậy độ thay đổi tương đối của thể tích gần bằng $3\varepsilon$. Khối lượng nước tăng theo cùng tỉ lệ. (b) $\varepsilon = 0{,}01/324{,}839 = 3{,}0785 × 10^{-5}$, nên $3\varepsilon = 9{,}2355 × 10^{-5}$. Khối lượng đổi $9{,}2355 × 10^{-5} × 645\,343 = 59{,}60$ grain, khoảng 60. (c) Một grain là $1/645\,343 = 1{,}5496 × 10^{-6}$ khối lượng. Theo (a), đó là độ đổi khối lượng ứng với $\varepsilon = 1{,}5496 × 10^{-6}/3 = 5{,}165 × 10^{-7}$, tức $5{,}165 × 10^{-7} × \qty{324.839}{mm} = \qty{0.000168}{mm}$ trên pied. Chữ số cuối của mét, một phần nghìn ligne hay $\qty{0.0023}{mm}$, thô hơn khoảng 13 lần. Khối lượng được tìm bằng tính toán, không phải bằng cân một khối lập phương chính xác đến thế, như chữ "do đó" của uỷ ban cho thấy.
+(a) Một pied $L(1 + \varepsilon)$ cho một khối lập phương có thể tích $L^3(1 + \varepsilon)^3 = L^3(1 + 3\varepsilon + 3\varepsilon^2 + \varepsilon^3)$. Khi $\varepsilon$ nhỏ, $3\varepsilon^2$ và $\varepsilon^3$ chỉ bằng cỡ $\varepsilon$ lần $3\varepsilon$. Vậy độ thay đổi tương đối của thể tích gần bằng $3\varepsilon$. Khối lượng nước tăng theo cùng tỉ lệ. (b) $\varepsilon = 0{,}01/324{,}839 = 3{,}0785 × 10^{-5}$, nên $3\varepsilon = 9{,}2355 × 10^{-5}$. Khối lượng đổi $9{,}2355 × 10^{-5} × 645\,343 = 59{,}60$ grain, khoảng 60. (c) Một grain là $1/645\,343 = 1{,}5496 × 10^{-6}$ khối lượng. Theo (a), đó là độ đổi khối lượng ứng với $\varepsilon = 1{,}5496 × 10^{-6}/3 = 5{,}165 × 10^{-7}$, tức $5{,}165 × 10^{-7} × \qty{324.839}{mm} = \qty{0.000168}{mm}$ trên pied. Chữ số cuối của mét, một phần nghìn ligne hay $\qty{0.0023}{mm}$, thô hơn khoảng 13 lần. Khối lượng được tìm bằng tính toán, không phải bằng cân một khối lập phương chính xác đến thế, như chữ "do đó" của uỷ ban cho thấy.
 :::
 
 ::: answer exr:rdp-floreal
@@ -151,7 +151,7 @@ Viết mỗi hoàng kinh của Ptolemy thành hoàng kinh của Hipparchus cộn
 :::
 
 ::: solution exr:rdp-floreal
-(a) Từ ngày 11 tháng floréal đến hết tháng floréal là $30 - 11 = 19$ ngày. Tháng prairial thêm 30 ngày, và thêm 4 ngày nữa là đến ngày 4 tháng messidor. Vậy hai ngày cách nhau $19 + 30 + 4 = 53$ ngày. (b) Lùi 22 ngày từ ngày 22 tháng 6 năm 1799 là đến ngày 31 tháng 5. Tháng 5 có 31 ngày, nên lùi thêm 31 ngày còn lại là đến ngày 30 tháng 4 năm 1799. (c) Giá trị 443,296 ligne đến từ báo cáo ngày 11 tháng floréal năm 7 [@delambre1810, p. 433]. Vậy một trang dùng nó được viết vào ngày 30 tháng 4 năm 1799 hoặc muộn hơn. Đây là một mốc "không trước" chắc chắn (@sec:rdp-old-numbers). Vậy niên đại của nét chữ về sau là sai.
+(a) Từ ngày 11 tháng floréal đến hết tháng floréal là $30 - 11 = 19$ ngày. Tháng prairial thêm 30 ngày, và thêm 4 ngày nữa là đến ngày 4 tháng messidor. Vậy hai ngày cách nhau $19 + 30 + 4 = 53$ ngày. (b) Lùi 22 ngày từ ngày 22 tháng 6 năm 1799 là đến ngày 31 tháng 5. Tháng 5 có 31 ngày, nên lùi thêm 31 ngày còn lại là đến ngày 30 tháng 4 năm 1799. (c) Giá trị 443,296 ligne đến từ báo cáo ngày 11 tháng floréal năm 7 [@delambre1810, p. 433]. Vậy một trang dùng nó được viết vào ngày 30 tháng 4 năm 1799 hoặc muộn hơn. Đây là một mốc "không sớm hơn" chắc chắn (@sec:rdp-old-numbers). Vậy niên đại của nét chữ về sau là sai.
 :::
 
 ::: answer exr:rdp-thrown-stone
@@ -191,9 +191,9 @@ Một tấm bìa rộng khoảng 81 mm ở đầu gậy, $x + x_0 \approx \qty{1
 :::
 
 ::: hint exr:rdp-longer-staff
-Với góc nhỏ, $\theta \approx w/(x + x_0)$. Các phần chùm còn lại, và do đó độ bất định của bề rộng hiệu dụng, không tăng theo tấm bìa. Khoảng cách nào làm $\delta w/(x + x_0)$ nhỏ nhất, và khi đó tấm bìa nào che được hai ngôi sao?
+Với góc nhỏ, $\theta \approx w/(x + x_0)$. Các khoảng vượt quá của mép, và do đó độ bất định của bề rộng hiệu dụng, không tăng theo tấm bìa. Khoảng cách nào làm $\delta w/(x + x_0)$ nhỏ nhất, và khi đó tấm bìa nào che được hai ngôi sao?
 :::
 
 ::: solution exr:rdp-longer-staff
-Theo gợi ý, một sai số $\delta w$ của bề rộng hiệu dụng dời góc khoảng $\delta w/(x + x_0)$. Vậy tấm bìa nên đứng xa nhất mà gậy cho phép, ở $x + x_0 \approx \qty{1000}{mm}$. Ở đó bề rộng hiệu dụng che được $\qty{4.505}{°}$ là $2 × \qty{1000}{mm} × \tan 2{,}2525° = \qty{78.68}{mm}$. Tấm bìa phải rộng hơn thêm hai phần chùm còn lại, $78{,}68 + 1{,}18 + 1{,}26 = \qty{81.12}{mm}$, khoảng 81 mm. Khi đó bề rộng góp $0{,}7/1000 = 7{,}0 × 10^{-4}$ rad, tức $\qty{0.0400}{°}$. Độ lệch của lỗ góp $\theta × \qty{1}{mm}/\qty{1000}{mm} = 0{,}0786\ \text{rad} × 10^{-3} = \qty{0.0045}{°}$. Mười lần chỉnh góp $0{,}067°/\sqrt{10} = \qty{0.0212}{°}$. Ba phần độc lập với nhau, nên chúng cộng theo bình phương: $\sqrt{0{,}0400^2 + 0{,}0045^2 + 0{,}0212^2} = \qty{0.0455}{°}$. Giá trị này nhỏ hơn $\qty{0.116}{°}$ khoảng 2,5 lần, và bằng khoảng một phần tư bước $\qty{0.167}{°}$ của Ptolemy. Ước lượng này giả định rằng một lần chỉnh vẫn tản mát $\qty{0.067}{°}$ trong góc. Nó cũng giả định rằng một tấm bìa 81 mm ở đầu gậy có thể giữ vuông góc. Sai số chung của bề rộng vẫn còn, nhưng giờ nhỏ hơn.
+Theo gợi ý, một sai số $\delta w$ của bề rộng hiệu dụng dời góc khoảng $\delta w/(x + x_0)$. Vậy tấm bìa nên đứng xa nhất mà gậy cho phép, ở $x + x_0 \approx \qty{1000}{mm}$. Ở đó bề rộng hiệu dụng che được $\qty{4.505}{°}$ là $2 × \qty{1000}{mm} × \tan 2{,}2525° = \qty{78.68}{mm}$. Tấm bìa phải rộng hơn thêm hai khoảng vượt quá của mép, $78{,}68 + 1{,}18 + 1{,}26 = \qty{81.12}{mm}$, khoảng 81 mm. Khi đó bề rộng góp $0{,}7/1000 = 7{,}0 × 10^{-4}$ rad, tức $\qty{0.0400}{°}$. Độ lệch của lỗ góp $\theta × \qty{1}{mm}/\qty{1000}{mm} = 0{,}0786\ \text{rad} × 10^{-3} = \qty{0.0045}{°}$. Mười lần chỉnh góp $0{,}067°/\sqrt{10} = \qty{0.0212}{°}$. Ba phần độc lập với nhau, nên chúng cộng theo bình phương: $\sqrt{0{,}0400^2 + 0{,}0045^2 + 0{,}0212^2} = \qty{0.0455}{°}$. Giá trị này chỉ bằng khoảng hai phần năm của $\qty{0.116}{°}$, và bằng khoảng một phần tư bước $\qty{0.167}{°}$ của Ptolemy. Ước lượng này giả định rằng một lần chỉnh vẫn tản mát $\qty{0.067}{°}$ trong góc. Nó cũng giả định rằng một tấm bìa 81 mm ở đầu gậy có thể giữ vuông góc. Sai số chung của bề rộng vẫn còn, nhưng giờ nhỏ hơn.
 :::

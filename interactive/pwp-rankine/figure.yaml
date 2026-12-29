@@ -1,0 +1,74 @@
+# B2, chapter 4, fig:pwp-ts. The ideal Rankine cycle on a temperature-entropy diagram, as in figs/B2/b2-04-ts.py,
+# from the steam tables of the handbook (data/B2/steam-tables, data/T1/nist-webbook-fluids). The reader sets the
+# pressure of the boiler, the temperature of the steam and the temperature of the condenser. The readout gives the
+# efficiency of ex:pwp-rankine, the Carnot limit between the same two temperatures, the share of vapour x_4 at the
+# exit of the turbine (eq:pwp-mix-state) and the mean temperature of the heat input (eq:pwp-mean-temp).
+inputs:
+  - key: p
+    label:
+      en: "Pressure of the boiler, <var>p</var> (MPa)"
+      vi: "Áp suất của nồi hơi, <var>p</var> (MPa)"
+    min: 2
+    max: 25
+    step: 1
+    start: 10
+  - key: t
+    label:
+      en: "Temperature of the steam, <var>t</var><sub>3</sub> (°C)"
+      vi: "Nhiệt độ của hơi nước, <var>t</var><sub>3</sub> (°C)"
+    min: 400
+    max: 650
+    step: 5
+    start: 500
+  - key: tc
+    label:
+      en: "Temperature of the condenser, <var>t</var><sub>c</sub> (°C)"
+      vi: "Nhiệt độ của bình ngưng, <var>t</var><sub>c</sub> (°C)"
+    min: 20
+    max: 60
+    step: 1
+    start: 46
+readout:
+  - key: eta
+    label:
+      en: "efficiency of the ideal cycle, <var>η</var>"
+      vi: "hiệu suất của chu trình lí tưởng, <var>η</var>"
+    unit: ""
+    digits: 3
+  - key: carnot
+    label:
+      en: "Carnot limit, 1 − <var>T</var><sub>c</sub>/<var>T</var><sub>3</sub>"
+      vi: "giới hạn Carnot, 1 − <var>T</var><sub>c</sub>/<var>T</var><sub>3</sub>"
+    unit: ""
+    digits: 3
+  - key: x4
+    label:
+      en: "share of vapour leaving the turbine, <var>x</var><sub>4</sub>"
+      vi: "phần hơi khi ra khỏi tuabin, <var>x</var><sub>4</sub>"
+    unit: ""
+    digits: 3
+  - key: tm
+    label:
+      en: "mean temperature of the heat input, <var>T̄</var><sub>h</sub>"
+      vi: "nhiệt độ trung bình của nhiệt cấp vào, <var>T̄</var><sub>h</sub>"
+    unit: "K"
+    digits: 0
+say:
+  sub:
+    en: "Below 22.064 MPa the water boils at one temperature: the flat step across the dome."
+    vi: "Dưới 22,064 MPa nước sôi ở một nhiệt độ: đó là đoạn nằm ngang băng qua vòm."
+  super:
+    en: "Above 22.064 MPa the water does not boil: the line from 2 to 3 has no flat step."
+    vi: "Trên 22,064 MPa nước không sôi: đường từ 2 đến 3 không có đoạn nằm ngang."
+# tbl:pwp-improve, with the condenser at 46 °C for 10 kPa (45.81 °C) and at 33 °C for 5 kPa (32.88 °C): 0.402 for
+# 10 MPa and 500 °C, 0.417 for 600 °C, 0.443 for 25 MPa and 600 °C (0.444 at 45.81 °C), and 0.419 with the colder
+# condenser. x_4 is 0.794, 0.834, 0.762 and 0.774.
+checks:
+  - in: {p: 10, t: 500, tc: 46}
+    out: {eta: 0.4016376518536544, carnot: 0.5872081743516782, x4: 0.7937164795951729, tm: 533.374055155058, say: sub}
+  - in: {p: 10, t: 600, tc: 46}
+    out: {eta: 0.4170238843806057, carnot: 0.6344843383152952, x4: 0.8344180410672082, tm: 547.4511622896093, say: sub}
+  - in: {p: 25, t: 600, tc: 46}
+    out: {eta: 0.4434717748277919, x4: 0.7622495019063009, tm: 573.4676834839119, say: super}
+  - in: {p: 10, t: 500, tc: 33}
+    out: {eta: 0.41918606694239813, carnot: 0.6040225053353165, x4: 0.7735733656162096, say: sub}

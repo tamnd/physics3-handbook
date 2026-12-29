@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-05-burnin.py in Vietnamese.
+'(a)~the first 150 steps': '(a)~150 bước đầu tiên'
+'$\text{step}$': '$\text{bước}$'
+'(b)~the log of the posterior': '(b)~log của hậu nghiệm'
+'Two graphs. (a) A map of q0, from -1.6 to 0.8, against delta, from -0.25 to 0.35, with a small oval near delta = 0.03, q0 = -0.45. Two paths of short steps, one from the upper right at (0.3, 0.5) and one from the lower left at (-0.2, -1.5), both end inside the oval. (b) The log of the posterior, from -1400 to 0, against the step from 0 to 150: two curves climb from -461 and -1302 to near 0, reaching it near steps 94 and 66.': 'Hai đồ thị. (a) Một bản đồ của q0, từ -1,6 đến 0,8, theo delta, từ -0,25 đến 0,35, với một hình bầu dục nhỏ ở gần delta = 0,03, q0 = -0,45. Hai đường đi gồm những bước ngắn, một từ phía trên bên phải ở (0,3; 0,5) và một từ phía dưới bên trái ở (-0,2; -1,5), cả hai đều kết thúc bên trong hình bầu dục. (b) Log của hậu nghiệm, từ -1400 đến 0, theo số bước từ 0 đến 150: hai đường cong leo từ -461 và -1302 lên gần 0, tới đó ở gần bước 94 và 66.'

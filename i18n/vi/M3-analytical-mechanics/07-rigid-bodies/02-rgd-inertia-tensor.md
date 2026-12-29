@@ -1,7 +1,7 @@
 ---
 title: Tenxơ quán tính
 source: content/M3-analytical-mechanics/07-rigid-bodies/02-rgd-inertia-tensor.md
-source_hash: "72593fef"
+source_hash: "0a9b1084"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các phần tử của $\mathsf{I}$ phụ thuộc vào hệ trục dùng để v
 
 $$ \mathsf{I}(t) = \mathsf{R}(t)\,\mathsf{I}_\mathrm{b}\,\mathsf{R}(t)^\mathsf{T} , $$ {#eq:rgd-room}
 
-đó là quy tắc biến đổi tenxơ của F4 (@eq:tns-tensor-rule), với phép quay của vật đóng vai phép đổi trục. Đó là lí do từ đây ta làm việc trong hệ trục gắn với vật. Cái giá phải trả là các trục ấy quay, và các phương trình Euler ở phần sau của chương sẽ xử lí điều đó.
+đó là quy tắc biến đổi tenxơ của F4 (@eq:tns-tensor-rule), với phép quay của vật đóng vai phép đổi trục. Đó là lí do từ đây ta làm việc trong hệ trục gắn với vật. Cái giá phải trả là các trục ấy quay, và các phương trình Euler của @sec:rgd-euler-equations sẽ xử lí điều đó.
 
 Quả tạ đôi nghiêng của M1 (@ex:tilted-dumbbell) cho thấy quy tắc này hoạt động. Thanh quay quanh một trục cố định, nên trong hệ trục của phòng bảng quay theo thanh, và $\mathbf{L}$ cũng vậy. Các ổ trục phải cung cấp mômen lực $\mathrm{d}\mathbf{L}/\mathrm{d}t$ để quay nó. Một vật lắp hơi lệch trên trục cũng thế, và lực đẩy có thể lớn (@fig:rgd-disc).
 

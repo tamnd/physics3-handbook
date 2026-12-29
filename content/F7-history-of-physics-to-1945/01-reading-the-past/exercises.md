@@ -72,7 +72,7 @@ The two readings of Borda and Brisson for the provisional metre, on the scales o
 The commission found that a cubic foot of water weighs 645 343 grains [@delambre1810, p. 579]. @fig:exr-rdp-cube draws the cubic foot beside the cubic decimetre. (a) Show that a small relative error $\varepsilon$ in the foot gives a relative error close to $3\varepsilon$ in the volume of the cube. (b) By how many grains does the weight of the cubic foot change if the foot is $\qty{0.01}{mm}$ longer? (c) The weight is written to one grain. If the kilogram is exact, how finely does that digit fix the foot?
 :::
 
-::: figure fig:exr-rdp-cube {fig=f7-01-exr-cube width=0.7 alt="Two cubes in an oblique view, drawn to the same scale. The large cube at the left has its edge marked one foot. The small cube at the right, a little more than three times smaller in each edge, has its edge marked one decimetre, and its faces are shaded."}
+::: figure fig:exr-rdp-cube {fig=f7-01-exr-cube width=0.7 alt="Two cubes in an oblique view, drawn to the same scale. The large cube at the left has its edge marked one foot. The small cube at the right, with edges a little under a third as long, has its edge marked one decimetre, and its faces are shaded."}
 A cubic foot, of edge 144 lines, and a cubic decimetre, drawn to the same scale. The kilogram of the commission is the weight of a cubic decimetre of water [@delambre1810, p. 579].
 :::
 
@@ -113,5 +113,5 @@ The card of the cross-staff seen from above, turned by $\alpha$ about its middle
 :::
 
 ::: exercise exr:rdp-longer-staff (A better cross-staff) {level=3 kind=estimation}
-In the simulated record of @sec:rdp-cross-staff-lab, the angle between Castor and Pollux is uncertain by $\qty{0.116}{°}$. Most of it comes from the effective width of the card. The stick is 1 m long. Choose a card and a distance $x + x_0$ that make this uncertainty as small as you can, and estimate the new uncertainty. Keep the rule for "going out", with the same remnants of 1.18 mm and 1.26 mm and an uncertainty of $\qty{0.7}{mm}$ in the effective width. Keep $\qty{1}{mm}$ for $x_0$ and ten settings, each with a scatter of $\qty{0.067}{°}$ in the angle.
+In the simulated record of @sec:rdp-cross-staff-lab, the angle between Castor and Pollux is uncertain by $\qty{0.116}{°}$. Most of it comes from the effective width of the card. The stick is 1 m long. Choose a card and a distance $x + x_0$ that make this uncertainty as small as you can, and estimate the new uncertainty. Keep the rule for "going out", with the same overshoots of the edges, 1.18 mm and 1.26 mm and an uncertainty of $\qty{0.7}{mm}$ in the effective width. Keep $\qty{1}{mm}$ for $x_0$ and ten settings, each with a scatter of $\qty{0.067}{°}$ in the angle.
 :::

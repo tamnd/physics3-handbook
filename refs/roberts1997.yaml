@@ -1,0 +1,12 @@
+key: roberts1997
+type: article
+authors: [G. O. Roberts, A. Gelman, W. R. Gilks]
+title: "Weak convergence and optimal scaling of random walk Metropolis algorithms"
+journal: The Annals of Applied Probability
+volume: 7
+number: 1
+year: 1997
+pages: 110-120
+doi: 10.1214/aoap/1034625254
+open: false
+note: Shows that for a target of many independent coordinates the best Gaussian step is 2.38/sqrt(d) standard deviations, with the acceptance rate 0.234, and that the chain then needs a count of steps proportional to d. F6 Chapter 5 checks the rate in 2 to 100 dimensions.

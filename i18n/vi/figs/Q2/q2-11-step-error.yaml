@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-11-step-error.py in Vietnamese.
+'the level of a box of half the length': 'mức của một cái hộp dài bằng một nửa'
+'the guess': 'lời đoán'
+'with the correction': 'có hiệu chỉnh'
+'exact': 'chính xác'
+'The lowest level against the height of the step, from 0 to 12, both in units of the level without a step. All three curves start at 1. The dashed line rises straight to 7. The black curve bends away from it and goes toward the grey line at 4. The red curve stays close to the black one up to about 2, reaches 2 at the height 4 and falls back to 1 at 8.': 'Mức thấp nhất theo chiều cao của cái bậc, từ 0 đến 12, cả hai tính bằng đơn vị là mức khi không có bậc. Cả ba đường đều bắt đầu ở 1. Đường đứt nét đi thẳng lên đến 7. Đường đen cong ra khỏi nó và tiến về đường xám ở 4. Đường đỏ đi sát đường đen cho đến khoảng 2, đạt tới 2 tại chiều cao 4 và hạ xuống lại 1 tại 8.'
