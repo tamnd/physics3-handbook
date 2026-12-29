@@ -1,7 +1,7 @@
 ---
 title: Tính chẵn lẻ
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/05-sym-parity.md
-source_hash: "687145c3"
+source_hash: "ec95bcd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Hãy nhớ lập luận này. Đoạn phim chạy ngược chỉ đổi dấu c�
 
 ## Những mũi tên không quay ngược
 
-Phép nghịch đảo làm gì với mômen động lượng? Trong $\mathbf{L} = \mathbf{r}\times\mathbf{p}$, cả hai thừa số đều đổi dấu. Vậy $\mathbf{L}$ giữ nguyên:
+Bây giờ hãy lấy mômen động lượng. Trong $\mathbf{L} = \mathbf{r}\times\mathbf{p}$, cả hai thừa số đều đổi dấu. Vậy $\mathbf{L}$ giữ nguyên:
 $$ \hat{\Pi}^\dagger\,\hat{\mathbf{L}}\,\hat{\Pi} = +\hat{\mathbf{L}} . $$ {#eq:sym-parity-l}
 @fig:sym-vectors cho thấy vì sao. Hạt nhảy sang phía bên kia vòng tròn của nó, và ở đó nó chạy theo hướng ngược lại. Vậy nó vẫn đi vòng theo chiều cũ.
 

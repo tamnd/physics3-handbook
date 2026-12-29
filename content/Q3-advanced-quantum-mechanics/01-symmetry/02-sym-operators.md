@@ -8,7 +8,7 @@ A change of states gives a new state for each old one. We want to calculate with
 
 A turn, a shift and a step in time are done by unitary operators. They keep not only the size of each bracket but the bracket itself (@eq:brk-unitary):
 $$ \langle\phi'\vert\psi'\rangle = \langle\phi\vert\psi\rangle . $$ {#eq:sym-unitary}
-How do you see from a table of numbers that it is unitary? Look at its columns. Column $k$ is the list that comes out when the basis state $k$ goes in. The basis states have the length 1 and exclude each other, and this must still be true for what comes out. So a unitary table has two marks:
+You can see from a table of numbers whether it is unitary. Look at its columns. Column $k$ is the list that comes out when the basis state $k$ goes in. The basis states have the length 1 and exclude each other, and this must still be true for what comes out. So a unitary table has two marks:
 
 - *Lengths.* In each column the squares of the sizes add up to 1.
 - *Right angles.* Take two different columns, put a star on the numbers of the first one, and multiply number by number. The products add up to zero.
@@ -41,7 +41,7 @@ Two unitary operators in a row are unitary again, since each of them keeps all b
 
 Here is another change. Write a state as a list in some basis, and put a star on every number. We call this operator $\hat{K}$, and it is called *complex conjugation*:
 $$ \hat{K}\,(\psi_1, \psi_2, \ldots) = (\psi_1^*, \psi_2^*, \ldots) . $$ {#eq:sym-star}
-What does it do to a bracket? In $\sum_k\phi_k^*\psi_k$ each number gets its star, so the bracket gets its star:
+Now look at a bracket. In $\sum_k\phi_k^*\psi_k$ each number gets its star, so the bracket gets its star:
 $$ \langle\phi'\vert\psi'\rangle = \langle\phi\vert\psi\rangle^* . $$ {#eq:sym-antiunitary}
 A number and its star have the same size. So every probability stays, and $\hat{K}$ passes the first test.
 

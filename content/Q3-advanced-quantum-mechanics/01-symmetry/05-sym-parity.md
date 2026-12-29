@@ -18,7 +18,7 @@ Keep this argument in mind. The film that runs backwards changes only the sign o
 
 ## Arrows that do not turn round
 
-What does the inversion do to the angular momentum? In $\mathbf{L} = \mathbf{r}\times\mathbf{p}$ both factors change their sign. So $\mathbf{L}$ stays as it is:
+Now take the angular momentum. In $\mathbf{L} = \mathbf{r}\times\mathbf{p}$ both factors change their sign. So $\mathbf{L}$ stays as it is:
 $$ \hat{\Pi}^\dagger\,\hat{\mathbf{L}}\,\hat{\Pi} = +\hat{\mathbf{L}} . $$ {#eq:sym-parity-l}
 @fig:sym-vectors shows why. The particle jumps to the other side of its circle, and there it runs the other way. So it goes around in the same sense as before.
 

@@ -1,7 +1,7 @@
 ---
 title: Định lí Wigner
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/03-sym-wigner.md
-source_hash: "a86ba287"
+source_hash: "74855e38"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Tích trong của danh sách cũ với danh sách mới là $-a^*b^* + b^*a^* = 
 
 ## Số trạng thái bất kì
 
-Nếu hệ có ba trạng thái, hoặc vô số trạng thái, thì có gì thay đổi? Hình ảnh quả cầu không còn, nhưng chỉ với cả hệ thôi. *Hai* trạng thái bất kì loại trừ nhau, cùng với mọi tổng của chúng, làm thành một hệ có hai trạng thái. Hệ ấy có quả cầu của riêng nó. Trên quả cầu này, phép biến đổi là một phép quay hoặc một cái gương.
+Bây giờ cho hệ có ba trạng thái, hoặc vô số trạng thái. Hình ảnh quả cầu không còn, nhưng chỉ với cả hệ thôi. *Hai* trạng thái bất kì loại trừ nhau, cùng với mọi tổng của chúng, làm thành một hệ có hai trạng thái. Hệ ấy có quả cầu của riêng nó. Trên quả cầu này, phép biến đổi là một phép quay hoặc một cái gương.
 
 Vậy câu hỏi duy nhất là mọi quả cầu ấy có đồng ý với nhau không. Phép biến đổi có thể quay quả này mà soi gương quả kia không? Hãy lấy ba trạng thái, với ảnh của cơ sở được chọn theo cách tốt nhất, sao cho mọi danh sách thực giữ nguyên. Giả sử cặp 1 và 2 được quay, còn cặp 1 và 3 bị soi gương. Khi đó trong danh sách $(1, i, i)$, số thứ hai giữ nguyên là $i$, còn số thứ ba thành $-i$. Bây giờ hãy nhìn xác suất tìm thấy trạng thái này ở $(0, 1, 1)$. Trước phép biến đổi, tích trong tỉ lệ với $i + i = 2i$. Sau đó, nó là $i - i = 0$. Một xác suất đã thay đổi, và điều này bị cấm. Vậy một cái gương nghĩa là đâu cũng là gương, và một phép quay nghĩa là đâu cũng là phép quay.
 
@@ -64,7 +64,7 @@ Vậy câu hỏi duy nhất là mọi quả cầu ấy có đồng ý với nhau
 
 ## Loại nào trong hai loại?
 
-Cho một phép biến đổi, làm sao tìm ra loại của nó? Với phép dời và phép quay thì có câu trả lời nhanh. Bạn có thể làm nửa phép dời, rồi làm nửa còn lại. Vậy toán tử ấy là một việc được làm hai lần. Hai toán tử unita làm liên tiếp là unita, và hai toán tử phản unita làm liên tiếp cũng là unita. Vậy toán tử của một phép dời hay một phép quay luôn là unita. Điều đó đúng với mọi phép biến đổi mà bạn cắt được thành hai nửa bằng nhau.
+Muốn tìm loại của một phép biến đổi, bạn không cần liệt kê các trạng thái. Với phép dời và phép quay thì có câu trả lời nhanh. Bạn có thể làm nửa phép dời, rồi làm nửa còn lại. Vậy toán tử ấy là một việc được làm hai lần. Hai toán tử unita làm liên tiếp là unita, và hai toán tử phản unita làm liên tiếp cũng là unita. Vậy toán tử của một phép dời hay một phép quay luôn là unita. Điều đó đúng với mọi phép biến đổi mà bạn cắt được thành hai nửa bằng nhau.
 
 Câu trả lời nhanh này không dùng được cho những phép biến đổi không có một nửa. Không có nửa cái gương nào cả. Khi ấy bạn phải nhìn vào một hệ thức có chứa số $i$. Một toán tử phản unita biến $i$ này thành $-i$, và hệ thức cho bạn biết tự nhiên có cho phép điều đó không. Bạn sẽ làm như thế với cái gương của không gian ở Mục 5.
 

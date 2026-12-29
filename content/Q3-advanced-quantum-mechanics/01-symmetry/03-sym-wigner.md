@@ -52,7 +52,7 @@ The bracket of the old list with the new one is $-a^*b^* + b^*a^* = 0$. The new 
 
 ## Any number of states
 
-What changes if the system has three states, or infinitely many? The picture of the ball is lost, but only for the whole system. Any *two* states that exclude each other, together with all their sums, form a system with two states. It has a ball of its own. On this ball the change is a turn or a mirror.
+Now let the system have three states, or infinitely many. The picture of the ball is lost, but only for the whole system. Any *two* states that exclude each other, together with all their sums, form a system with two states. It has a ball of its own. On this ball the change is a turn or a mirror.
 
 So the only question is whether all these balls agree. Could the change turn one of them and mirror another? Take three states with the images of the basis chosen in the best way, so that all real lists stay as they are. Suppose that the pair 1 and 2 is turned, and the pair 1 and 3 is mirrored. Then in the list $(1, i, i)$ the second $i$ would stay, and the third one would become $-i$. Now look at the probability to find this state as $(0, 1, 1)$. Before the change the bracket is proportional to $i + i = 2i$. Afterwards it is $i - i = 0$. A probability has changed, and this is forbidden. So one mirror means mirrors everywhere, and one turn means turns everywhere.
 
@@ -60,7 +60,7 @@ This is the idea, not the full proof. The step "chosen in the best way" needs so
 
 ## Which of the two?
 
-Given a change, how do you find its kind? For shifts and turns there is a quick answer. You can do half of the shift, and then the other half. So the operator is something done twice. Two unitary operators in a row are unitary, and two antiunitary ones in a row are unitary too. So the operator of a shift or a turn is unitary in any case. The same holds for every change that you can cut into two equal halves.
+To find the kind of a given change you need no list of states. For shifts and turns there is a quick answer. You can do half of the shift, and then the other half. So the operator is something done twice. Two unitary operators in a row are unitary, and two antiunitary ones in a row are unitary too. So the operator of a shift or a turn is unitary in any case. The same holds for every change that you can cut into two equal halves.
 
 This quick answer does not work for changes without halves. There is no half of a mirror. Then you must look at one relation that contains the number $i$. An antiunitary operator turns this $i$ into $-i$, and the relation tells you whether nature allows it. You will do this for the mirror of space in Section 5.
 

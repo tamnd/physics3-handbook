@@ -1,7 +1,7 @@
 ---
 title: Hai loại toán tử
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/02-sym-operators.md
-source_hash: "04256d87"
+source_hash: "52c7fda2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một phép biến đổi trạng thái cho một trạng thái mới ứng vớ
 
 Phép quay, phép dời và bước thời gian được làm bằng các toán tử unita. Chúng không chỉ giữ độ lớn của mỗi tích trong mà giữ nguyên cả tích trong (@eq:brk-unitary):
 $$ \langle\phi'\vert\psi'\rangle = \langle\phi\vert\psi\rangle . $$ {#eq:sym-unitary}
-Nhìn vào một bảng số, làm sao biết nó là unita? Hãy nhìn các cột. Cột $k$ là danh sách đi ra khi trạng thái cơ sở $k$ đi vào. Các trạng thái cơ sở có độ dài 1 và loại trừ nhau, và những gì đi ra cũng phải như vậy. Vậy một bảng unita có hai dấu hiệu:
+Nhìn vào một bảng số, bạn biết được nó có unita hay không. Hãy nhìn các cột. Cột $k$ là danh sách đi ra khi trạng thái cơ sở $k$ đi vào. Các trạng thái cơ sở có độ dài 1 và loại trừ nhau, và những gì đi ra cũng phải như vậy. Vậy một bảng unita có hai dấu hiệu:
 
 - *Độ dài.* Trong mỗi cột, tổng bình phương các độ lớn bằng 1.
 - *Góc vuông.* Lấy hai cột khác nhau, đặt dấu sao vào các số của cột thứ nhất, rồi nhân từng số với nhau. Tổng các tích bằng không.
@@ -45,7 +45,7 @@ Hai toán tử unita làm liên tiếp lại là unita, vì mỗi toán tử đ�
 
 Đây là một phép biến đổi khác. Hãy viết trạng thái thành một danh sách trong một cơ sở nào đó, rồi đặt dấu sao vào mọi con số. Ta gọi toán tử này là $\hat{K}$, và tên của nó là *phép liên hợp phức*:
 $$ \hat{K}\,(\psi_1, \psi_2, \ldots) = (\psi_1^*, \psi_2^*, \ldots) . $$ {#eq:sym-star}
-Nó làm gì với một tích trong? Trong $\sum_k\phi_k^*\psi_k$, mỗi số nhận dấu sao của mình, nên cả tích trong cũng nhận dấu sao:
+Bây giờ hãy nhìn một tích trong. Trong $\sum_k\phi_k^*\psi_k$, mỗi số nhận dấu sao của mình, nên cả tích trong cũng nhận dấu sao:
 $$ \langle\phi'\vert\psi'\rangle = \langle\phi\vert\psi\rangle^* . $$ {#eq:sym-antiunitary}
 Một số và liên hợp của nó có cùng độ lớn. Vậy mọi xác suất giữ nguyên, và $\hat{K}$ vượt qua phép thử thứ nhất.
 
