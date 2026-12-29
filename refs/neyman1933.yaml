@@ -1,0 +1,12 @@
+key: neyman1933
+type: article
+authors: [J. Neyman, E. S. Pearson]
+title: "IX. On the problem of the most efficient tests of statistical hypotheses"
+journal: Philosophical Transactions of the Royal Society of London, Series A
+volume: 231
+number: 694-706
+year: 1933
+pages: 289-337
+doi: 10.1098/rsta.1933.0009
+open: true
+note: The paper of the lemma that the likelihood ratio gives the most powerful test of one simple hypothesis against another. It sets the hypothesis to be tested against an alternative and weighs the two kinds of error. F6 Chapter 7 cites it for the lemma and the power of a test.

@@ -6781,6 +6781,53 @@ entries:
     vi: tính bất biến afin
     home: F6
     source: translation of the English term
+  - en: hypothesis test
+    vi: kiểm định giả thuyết
+    home: F6
+    source: university textbooks
+  - en: null hypothesis
+    vi: giả thuyết không
+    home: F6
+    source: university textbooks
+  - en: alternative hypothesis
+    vi: giả thuyết đối
+    home: F6
+    source: university textbooks
+  - en: test statistic
+    vi: thống kê kiểm định
+    home: F6
+    source: university textbooks
+  - en: critical region
+    vi: miền bác bỏ
+    home: F6
+    source: university textbooks
+    note: the set of values of the statistic that reject the null hypothesis; also called miền tới hạn
+  - en: likelihood ratio
+    vi: tỉ số hợp lí
+    home: F6
+    source: translation of the English term
+  - en: p-value
+    vi: giá trị p
+    home: F6
+    source: university textbooks
+  - en: statistical significance
+    vi: độ ý nghĩa thống kê
+    home: F6
+    source: translation of the English term
+    note: the significance Z in standard deviations; the level alpha of a test is mức ý nghĩa
+  - en: error of the first kind
+    vi: sai lầm loại một
+    home: F6
+    source: university textbooks
+  - en: error of the second kind
+    vi: sai lầm loại hai
+    home: F6
+    source: university textbooks
+  - en: statistical power
+    vi: lực kiểm định
+    home: F6
+    source: university textbooks
+    note: the probability that a test rejects the null hypothesis when the alternative is true
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2

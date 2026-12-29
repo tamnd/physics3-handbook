@@ -1,0 +1,7 @@
+title: Hypothesis tests
+budget: 26  # the planned 26 pages; part 2 sets it from the draft count of the whole chapter
+concepts: [hypothesis-test, test-statistic, p-value, statistical-significance, statistical-power]
+figures: [f6-07-opening, f6-07-counts, f6-07-ratio, f6-07-p-cdf, f6-07-toys, f6-07-p-area, f6-07-z-of-p,
+  f6-07-alpha-beta, f6-07-power, f6-07-gauss-errors]
+sims: [hyp-power]
+sources: [aad2012, chatrchyan2012, mccauley2019, neyman1933, fisher1925, cowan1998, navas2024, behnke2013]

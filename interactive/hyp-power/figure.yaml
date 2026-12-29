@@ -1,0 +1,83 @@
+# F6, chapter 7, fig:hyp-alpha-beta (sec:hyp-errors). The two errors of a count test on the background b = 4.2.
+# You set the signal s and the critical count c; the test rejects the background when n >= c. The start, s = 8 and
+# c = 9, is the still figs/F6/f6-07-alpha-beta.py: the test at the level 0.05 has the size 0.028 and the power
+# 0.858 against eight signal events.
+inputs:
+  - key: s
+    label:
+      en: "Mean signal, <var>s</var>"
+      vi: "Tín hiệu trung bình, <var>s</var>"
+    min: 0
+    max: 20
+    step: 0.5
+    start: 8
+  - key: c
+    label:
+      en: "Critical count, <var>c</var>: reject the background when <var>n</var> ≥ <var>c</var>"
+      vi: "Số đếm tới hạn, <var>c</var>: bác bỏ giả thuyết chỉ có nền khi <var>n</var> ≥ <var>c</var>"
+    min: 1
+    max: 25
+    step: 1
+    start: 9
+readout:
+  - key: alpha
+    label:
+      en: "Size, <var>α</var>"
+      vi: "Kích thước, <var>α</var>"
+    digits: 4
+  - key: beta
+    label:
+      en: "Error of the second kind, <var>β</var>"
+      vi: "Sai lầm loại hai, <var>β</var>"
+    digits: 3
+  - key: power
+    label:
+      en: "Power, 1 − <var>β</var>"
+      vi: "Lực kiểm định, 1 − <var>β</var>"
+    digits: 3
+  - key: z
+    label:
+      en: "Significance of the cut, <var>Z</var>"
+      vi: "Độ ý nghĩa của ngưỡng cắt, <var>Z</var>"
+    digits: 2
+say:
+  loose:
+    en: "The cut is loose: the background by itself passes it more than 5 times in 100."
+    vi: "Ngưỡng cắt quá lỏng: riêng nền đã vượt qua nó nhiều hơn 5 lần trong 100."
+  miss:
+    en: "The test misses the signal more often than it finds it."
+    vi: "Phép kiểm định bỏ sót tín hiệu nhiều hơn là tìm thấy nó."
+  finds:
+    en: "The test finds the signal in most experiments, at a small risk of a false signal."
+    vi: "Phép kiểm định tìm thấy tín hiệu trong đa số thí nghiệm, với rủi ro nhỏ báo nhầm tín hiệu."
+  five:
+    en: "The cut lies beyond five sigma, and the test still finds the signal in most experiments."
+    vi: "Ngưỡng cắt nằm ngoài năm sigma, mà phép kiểm định vẫn tìm thấy tín hiệu trong đa số thí nghiệm."
+# The values, from node on server3 with the model of figure.js.
+checks:
+  # the start: the still, the test at the level 0.05
+  - in: {}
+    out: {alpha: 0.027932190958024267, beta: 0.14235497695986665, power: 0.8576450230401333, z: 1.9120920645127475, say: finds}
+  # the test at three sigma
+  - in: {c: 13}
+    out: {alpha: 0.0004306294174064478, beta: 0.5531042619330029, power: 0.44689573806699706, z: 3.332317694191712, say: miss}
+  # the test at five sigma
+  - in: {c: 19}
+    out: {alpha: 1.0804187467628977e-7, beta: 0.9572138663358258, power: 0.042786133664174136, z: 5.184940572449884, say: miss}
+  - in: {s: 20, c: 19}
+    out: {alpha: 1.0804187467628977e-7, beta: 0.12025226872516281, power: 0.8797477312748372, z: 5.184940572449884, say: five}
+  # no signal: the power is the size
+  - in: {s: 0}
+    out: {alpha: 0.027932190958024267, beta: 0.9720678090419758, power: 0.027932190958024267, z: 1.9120920645127475, say: miss}
+  # one count lower: the size passes 0.05
+  - in: {c: 8}
+    out: {alpha: 0.06394333972742108, beta: 0.08112481012866402, power: 0.918875189871336, z: 1.5224886830104754, say: loose}
+  - in: {c: 1}
+    out: {alpha: 0.9850044231795223, beta: 0.000005030455607180073, power: 0.9999949695443928, z: -2.170207153457869, say: loose}
+  # the observed 12 as the cut: its p-value is alpha
+  - in: {c: 12}
+    out: {alpha: 0.001373859615900867, beta: 0.43892471252582377, power: 0.5610752874741762, z: 2.9946366837905263, say: finds}
+  - in: {s: 15, c: 13}
+    out: {alpha: 0.0004306294174064478, beta: 0.055570859813208195, power: 0.9444291401867918, z: 3.332317694191712, say: finds}
+  - in: {s: 20, c: 25}
+    out: {alpha: 4.390228120930224e-12, beta: 0.5377754111781611, power: 0.4622245888218389, z: 6.825197274796155, say: miss}

@@ -1,0 +1,10 @@
+key: fisher1925
+type: book
+authors: [R. A. Fisher]
+title: Statistical Methods for Research Workers
+publisher: Oliver and Boyd
+address: Edinburgh
+year: 1925
+url: https://psychclassics.yorku.ca/Fisher/Methods/
+open: true
+note: Fisher's handbook for workers in biology and agriculture, with tables of the levels of the Gaussian, Student and chi-square distributions. It calls the level 0.05, about two standard deviations, a convenient limit for judging a deviation significant. F6 Chapter 7 cites it for the history of the p-value.

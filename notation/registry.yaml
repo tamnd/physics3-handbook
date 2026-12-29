@@ -485,6 +485,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the thermal conductivity, a spring stiffness, or the wavenumber $\omega/c$'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the cut on $\lambda$ of the test of Neyman and Pearson'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -1609,6 +1612,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the transmission of a mask'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'a test statistic'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -2201,6 +2207,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the speed of waves on the cord or of sound'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the critical value: the test rejects $H_0$ when $t \ge c$'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -2405,6 +2414,9 @@ symbols:
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
         meaning: 'the wavelength of the light'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the likelihood ratio $L(H_1)/L(H_0)$'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -3567,6 +3579,9 @@ symbols:
       # F6 chapter 4, Bayesian inference
       - scope: F6/04-bayesian-inference
         meaning: 'the mean of a signal'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the mean signal in the window'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -3699,6 +3714,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the height of a chain above a shifted level, $z - \lambda/(\mu g)$'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the significance, in standard deviations'
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -3906,6 +3924,9 @@ symbols:
       # F4 chapter 12, Cartesian tensors
       - scope: F4/12-tensors
         meaning: 'the pressure'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the p-value'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -4034,6 +4055,9 @@ symbols:
       # F6 chapter 4, Bayesian inference
       - scope: F6/04-bayesian-inference
         meaning: 'the Hubble constant'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the null hypothesis'
   - latex: 'T_\mathrm{sid}'
     macro: 'T_\mathrm{sid}'
     meaning: the length of the sidereal day
@@ -5309,6 +5333,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the mass per unit length of a chain'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the mean of a Gaussian statistic of width 1, the expected significance'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -6476,6 +6503,9 @@ symbols:
       - scope: F6/04-bayesian-inference
         meaning: 'the known mean of a background'
   # M2 Oscillations and Waves, chapter 4
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the mean background in the window'
   - latex: 'x_1'
     macro: 'x_1'
     meaning: the displacement of the first oscillator from equilibrium
@@ -7109,6 +7139,9 @@ symbols:
       - scope: E3/12-gratings
         meaning: 'the phase of the slit envelope, $\pi a\sin\theta/\lambda$'
   # F3 Mathematical Methods for Physics I, chapter 2
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the probability of an error of the second kind; the power is $1 - \beta$'
   - latex: 'R_n'
     macro: 'R_n'
     meaning: the remainder of a Taylor series after the term of order $n$
@@ -7980,6 +8013,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the angle of a ray above or below the horizontal'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the level of a test, a bound on its size'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -8296,6 +8332,9 @@ symbols:
       # F4 chapter 10, Bessel functions
       - scope: F4/10-bessel
         meaning: 'the angle part of a mode'
+      # F6 chapter 7, Hypothesis tests
+      - scope: F6/07-hypothesis-tests
+        meaning: 'the distribution function of the standard Gaussian'
   - latex: '\mathrm{d}\mathbf{A}'
     macro: '\mathrm{d}\mathbf{A}'
     meaning: the vector area element of a surface
@@ -16007,6 +16046,22 @@ symbols:
     meaning: '$1/(n_\mathrm{C}^2 - 1)$ for a glass'
     volume: E3
   # F6 chapter 6, Monte Carlo errors
+  - latex: 'H_1'
+    macro: 'H_1'
+    meaning: 'the alternative hypothesis'
+    volume: F6
+  - latex: 'f_s'
+    macro: 'f_s'
+    meaning: 'the density of the signal in the mass'
+    volume: F6
+  - latex: 'f_b'
+    macro: 'f_b'
+    meaning: 'the density of the background in the mass'
+    volume: F6
+  - latex: 'z_\alpha'
+    macro: 'z_\alpha'
+    meaning: 'the cut of a Gaussian test at the level $\alpha$, $\Phi^{-1}(1 - \alpha)$'
+    volume: F6
   - latex: '\tau_\mathrm{int}'
     macro: '\tau_\mathrm{int}'
     meaning: 'the integrated autocorrelation time, in steps'

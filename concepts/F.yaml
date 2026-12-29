@@ -1614,3 +1614,41 @@
     en: [bootstrap]
   home: F6/06-monte-carlo-errors/03-mce-bootstrap
   prerequisites: [standard-error, monte-carlo-propagation]
+- id: hypothesis-test
+  term:
+    en: hypothesis test
+    vi: kiểm định giả thuyết
+  forms:
+    en: [hypothesis tests]
+  home: F6/07-hypothesis-tests/01-hyp-tests
+  prerequisites: [likelihood-function, tail-probability]
+- id: test-statistic
+  term:
+    en: test statistic
+    vi: thống kê kiểm định
+  forms:
+    en: [test statistics]
+  home: F6/07-hypothesis-tests/01-hyp-tests
+  prerequisites: [hypothesis-test]
+- id: p-value
+  term:
+    en: p-value
+    vi: giá trị p
+  forms:
+    en: [p-values]
+  home: F6/07-hypothesis-tests/02-hyp-p-values
+  prerequisites: [test-statistic, tail-probability]
+- id: statistical-significance
+  term:
+    en: statistical significance
+    vi: độ ý nghĩa thống kê
+  forms:
+    en: [significance]
+  home: F6/07-hypothesis-tests/02-hyp-p-values
+  prerequisites: [p-value]
+- id: statistical-power
+  term:
+    en: statistical power
+    vi: lực kiểm định
+  home: F6/07-hypothesis-tests/03-hyp-errors
+  prerequisites: [hypothesis-test]
