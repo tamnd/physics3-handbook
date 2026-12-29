@@ -1257,3 +1257,59 @@
     en: [Slater determinants]
   home: Q2/10-identical-particles/03-idp-pauli
   prerequisites: [pauli-exclusion-principle]
+- id: exchange-interaction
+  term:
+    en: exchange interaction
+    vi: tương tác trao đổi
+  forms:
+    en: [exchange interactions]
+  home: Q2/10-identical-particles/05-idp-helium
+  prerequisites: [pauli-exclusion-principle]
+- id: effective-nuclear-charge
+  term:
+    en: effective nuclear charge
+    vi: điện tích hạt nhân hiệu dụng
+  forms:
+    en: [effective nuclear charges]
+  home: Q2/10-identical-particles/06-idp-screening
+  prerequisites: [pauli-exclusion-principle]
+- id: electron-configuration
+  term:
+    en: electron configuration
+    vi: cấu hình electron
+  forms:
+    en: [electron configurations]
+  home: Q2/10-identical-particles/06-idp-screening
+  prerequisites: [effective-nuclear-charge]
+- id: perturbation-theory
+  term:
+    en: perturbation theory
+    vi: lí thuyết nhiễu loạn
+  forms:
+    en: [perturbation theories]
+  home: Q2/11-perturbation-theory/02-ptb-first
+  prerequisites: [stationary-state]
+- id: stark-effect
+  term:
+    en: Stark effect
+    vi: hiệu ứng Stark
+  forms:
+    en: [Stark effects]
+  home: Q2/11-perturbation-theory/06-ptb-stark
+  prerequisites: [perturbation-theory]
+- id: spin-orbit-coupling
+  term:
+    en: spin-orbit coupling
+    vi: tương tác spin-quỹ đạo
+  forms:
+    en: [spin-orbit couplings]
+  home: Q2/11-perturbation-theory/07-ptb-fine
+  prerequisites: [perturbation-theory]
+- id: fine-structure
+  term:
+    en: fine structure
+    vi: cấu trúc tinh tế
+  forms:
+    en: [fine structures]
+  home: Q2/11-perturbation-theory/07-ptb-fine
+  prerequisites: [spin-orbit-coupling]

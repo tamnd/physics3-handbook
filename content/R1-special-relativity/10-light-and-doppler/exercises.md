@@ -43,3 +43,37 @@ A ship moves at $0.5c$ through a field of stars at rest. A star lies at $90°$ t
 ::: exercise exr:dop-cone-energy {level=3 kind=computation}
 A source moves with $\gamma = 10$ and sends light equally in all directions in its own frame. (a) Find $\beta$ and the half angle of the headlight cone. (b) Find the energy of a photon in the laboratory, in units of its energy in the frame of the source, for $\theta' = 0$, $90°$ and $180°$. (c) One ray keeps its energy. Find its angle in the frame of the source and in the laboratory, and compare the second with @eq:dop-no-shift.
 :::
+
+## Ives and Stilwell
+
+::: exercise exr:dop-is-h3 {level=1 kind=computation}
+On the plate of @ex:dop-hbeta the ions $\mathrm{H_3^+}$ had the same energy as the ions $\mathrm{H_2^+}$, whose atoms moved at $\beta = 3.806 \times 10^{-3}$. (a) Find the speed of the atoms from $\mathrm{H_3^+}$. (b) Find the first-order shift $\beta\lambda_0$ of H-beta, \qty{486.1}{nm}, and the shift of the mean of the two lines. (c) Ives and Stilwell measured \qty{2.15}{pm} for these atoms. What fraction of the prediction is that?
+:::
+
+::: exercise exr:dop-ring-lasers {level=2 kind=computation}
+In the storage ring of @sec:dop-ives-stilwell the two lines of the ions $^7\mathrm{Li}^+$ have $\nu_1 = \qty{546455143.0}{MHz}$ and $\nu_2 = \qty{546474960.7}{MHz}$ at rest. The ions absorbed the parallel laser at $\nu_\mathrm{p} = \qty{777210326.98}{MHz}$ and the antiparallel one at $\nu_\mathrm{a} = \qty{384225534.98}{MHz}$ [@botermann2014]. (a) Show that $\nu_\mathrm{p}\nu_2/(\nu_\mathrm{a}\nu_1) = (1 + \beta)/(1 - \beta)$, and find $\beta$. (b) Find the wavelengths of the two lasers. (c) Compute $\sqrt{\nu_\mathrm{a}\nu_\mathrm{p}/(\nu_1\nu_2)} - 1$, and compare it with the error $2.3 \times 10^{-9}$.
+:::
+
+## Redshifts and jets
+
+::: exercise exr:dop-z-large {level=1 kind=computation}
+Two quasars have $z = 2$ and $z = 6$. (a) Find the speeds that @eq:dop-z-beta gives. (b) Why are these not the speeds at which the quasars move away from us?
+:::
+
+::: exercise exr:dop-jet-five {level=2 kind=computation}
+A blob in a jet seems to cross the sky at $5c$. (a) Find the least $\gamma$ that it can have, and the largest angle between its motion and the line toward us. (b) Let the blob have $\beta = 0.99$. Find the two angles at which it seems to move at $5c$, and the angle at which its apparent speed is largest.
+:::
+
+::: exercise exr:dop-jet-clock {level=3 kind=derivation}
+A blob in a jet carries a clock, which ticks once in the proper time $\tau$. (a) Show that the ticks reach us $\tau/D$ apart, with $D$ the Doppler factor of @eq:dop-angle. (b) The blob of @ex:dop-jet ages one year. How long do we watch it age? (c) Answer the same for the blob of the jet that recedes.
+:::
+
+## The lab
+
+::: exercise exr:dop-gnss-drift {level=1 kind=computation}
+The clock of a phone runs fast by 0.8 parts in a million. (a) By how much does that change every rate in the log, in metres per second? (b) By how much does it change every Doppler shift at \qty{1575.42}{MHz}? (c) Compare both with @ex:dop-gps-shift.
+:::
+
+::: exercise exr:dop-gnss-elevation {level=2 kind=computation}
+A satellite of GPS passes overhead on an Earth that does not turn, with the numbers of @ex:dop-gps-shift. (a) Show that the angle $\varphi$ at the centre between you and the satellite, at the elevation $e$ above the horizon, has $\varphi = 90° - e - \arcsin(R\cos e/a)$. (b) Find the rate and the Doppler shift at $e = 45°$, with $\dot\rho = vR\sin\varphi/\rho$. (c) Find them at $e = 90°$.
+:::

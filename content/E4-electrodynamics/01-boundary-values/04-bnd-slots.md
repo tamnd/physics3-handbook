@@ -32,8 +32,8 @@ A round hole in a thick wall is a short pipe. In a grounded pipe of radius $a$ a
 $$ E \propto e^{-2.405\,z/a} . $$ {#eq:bnd-pipe}
 A pipe of diameter $2a$ kills the field faster than a slot of width $2a$, since $2.405/a$ is larger than $\pi/(2a)$: the wall surrounds the field on all sides (@fig:bnd-leak (b)).
 
-::: figure fig:bnd-leak {fig=e4-01-leak width=1}
-How a field dies in an opening. (a) A slot of width $w$ in a grounded plate, with its mouth at $V_0$: the equipotentials $0.1$ to $0.9\,V_0$, from the closed form of the sum @eq:bnd-slot. (b) The field on the centre line against the depth $z$ in millimetres, on a log scale, for a slot \qty{10}{mm} wide (dashed) and a pipe \qty{10}{mm} across (ink, slope $2.405/a$; thin, the term $m = 1$ with slope $3.832/a$). The level $10^{-3}$ is reached at \qty{22}{mm} in the slot and at \qty{14}{mm} in the pipe (dots).
+::: figure fig:bnd-leak {fig=e4-01-leak width=1 interactive=bnd-leak}
+How a field dies in an opening. (a) A slot of width $w$ in a grounded plate, with its mouth at $V_0$: the equipotentials $0.1$ to $0.9\,V_0$, from the closed form of the sum @eq:bnd-slot. (b) The field on the centre line against the depth $z$ in millimetres, on a log scale, for a slot \qty{10}{mm} wide (dashed) and a pipe \qty{10}{mm} across (ink, slope $2.405/a$; thin, the term $m = 1$ with slope $3.832/a$). The level $10^{-3}$ is reached at \qty{22}{mm} in the slot and at \qty{14}{mm} in the pipe (dots). In the moving figure, the slider sets the width, and the equipotentials and the two depths follow.
 :::
 
 ::: example ex:bnd-vent (A vent in a metal box)

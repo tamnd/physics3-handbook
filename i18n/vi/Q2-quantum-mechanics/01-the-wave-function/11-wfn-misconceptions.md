@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q2-quantum-mechanics/01-the-wave-function/11-wfn-misconceptions.md
-source_hash: "cf137c6e"
+source_hash: "56cc04bc"
 translator: agent
 reviewed_by: ""
 ---

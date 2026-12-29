@@ -3,7 +3,8 @@
 The phone of F4 as a uniform box (171 g, 147.6 mm by 71.6 mm by 7.8 mm) and its tensor about a corner of the face
 (ex:rgd-phone-corner); the book of ex:rgd-book (0.80 kg, 24 cm by 17 cm by 3.0 cm) and the planes of the curves that
 cross on its energy ellipsoid; the free spin of the phone from Euler's equations, solved by RK4, for the toss of the
-opening; and the faces of a box drawn in space through the camera of a canvas."""
+opening; for part 2, many free spins at once, the growth rate about the middle axis and the sums of the lab; and the
+faces of a box drawn in space through the camera of a canvas."""
 
 import math
 
@@ -67,6 +68,49 @@ assert len(CROSS) == 4 and round(FLIP, 2) == 1.61 and np.ptp(np.diff(CROSS)) < 2
 _K = I1 * WW[:, 0] ** 2 + I2 * WW[:, 1] ** 2 + I3 * WW[:, 2] ** 2
 _L = (I1 * WW[:, 0]) ** 2 + (I2 * WW[:, 1]) ** 2 + (I3 * WW[:, 2]) ** 2
 assert np.ptp(_K) / _K[0] < 1e-8 and np.ptp(_L) / _L[0] < 1e-8
+
+
+# part 2: free spins of any body, many at once, by RK4 (rows of w are separate spins)
+def euler_rows(w, m=(I1, I2, I3)):
+    a, b, c = m
+    return np.stack([(b - c) / a * w[:, 1] * w[:, 2], (c - a) / b * w[:, 2] * w[:, 0], (a - b) / c * w[:, 0] * w[:, 1]],
+                    axis=1)
+
+
+def spins(w0, t1, h=1e-3, m=(I1, I2, I3)):
+    """The times and omega (n_times x n_spins x 3, rad/s) of the free spins that start at the rows of w0."""
+    n = int(round(t1 / h))
+    w = np.array(w0, dtype=float).reshape(-1, 3)
+    out = [w]
+    for _ in range(n):
+        k1 = euler_rows(w, m)
+        k2 = euler_rows(w + h / 2 * k1, m)
+        k3 = euler_rows(w + h / 2 * k2, m)
+        k4 = euler_rows(w + h * k3, m)
+        w = w + h / 6 * (k1 + 2 * k2 + 2 * k3 + k4)
+        out.append(w)
+    return np.linspace(0, n * h, n + 1), np.array(out)
+
+
+def zeros(t, y):
+    """The times where the samples y change sign, by linear interpolation."""
+    s = np.nonzero(y[:-1] * y[1:] < 0)[0]
+    return t[s] - y[s] * (t[s + 1] - t[s]) / (y[s + 1] - y[s])
+
+
+def growth(m=(I1, I2, I3)):
+    """lambda / Omega about the middle axis (eq:rgd-growth)."""
+    a, b, c = m
+    return math.sqrt((b - a) * (c - b) / (a * c))
+
+
+LAM10 = 10 * growth()
+assert round(LAM10, 2) == 7.77
+# the phone axes of phyphox: y = 1, x = 2, z = -3 (the order y, x, z is left-handed); the sums of eq:rgd-lab-parts
+CLAB = math.sqrt(I1 * (I2 - I1) / (I3 * (I3 - I2)))
+assert round(CLAB, 2) == 0.80
+GYRO = math.radians(2000)       # the range of many phone gyroscopes, 2000 degrees a second
+assert round(GYRO, 1) == 34.9
 
 
 # drawing in space

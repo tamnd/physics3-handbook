@@ -1,0 +1,12 @@
+key: smith2021
+type: report
+authors: [Christopher J. Smith, Piers M. Forster, Sophie Berger, William Collins, Bradley Hall, Daniel Lunt, Matthew D. Palmer, Masahiro Watanabe, Michelle Cain, Glen Harris, Nicholas J. Leach, Mark Ringer, Mark Zelinka]
+title: "Figure and data generation for Chapter 7 of the IPCC's Sixth Assessment Report, Working Group 1 (plus assorted other contributions)"
+publisher: Zenodo
+year: 2021
+number: Version 1.0
+doi: 10.5281/zenodo.5211357
+url: https://github.com/IPCC-WG1/Chapter-7
+accessed: 2026-12-29
+open: true
+note: "The code and data of Chapter 7 of the Sixth Assessment Report, under the MIT licence. B2 Chapter 3 uses the yearly effective radiative forcing of each cause from 1750 to 2019, with its 5th and 95th percentiles (data_output/AR6_ERF_1750-2019.csv and the files _pc05 and _pc95), from the data set ar6-erf."

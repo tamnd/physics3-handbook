@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-08-lab.py in Vietnamese.
+'(a)~the network (kΩ)': '(a)~mạng điện trở (kΩ)'
+'$\text{node}$': '$\text{nút}$'
+'$V_\text{pred} - V_\text{meas}\;(\mathrm{mV})$': '$V_\text{dự đoán} - V_\text{đo}\;(\mathrm{mV})$'
+'nominal R': 'R danh định'
+'measured R': 'R đo được'
+'5 percent: ±53 to ±76 mV': '5 phần trăm: ±53 đến ±76 mV'
+'(b)~simulated readings': '(b)~số liệu mô phỏng'
+'Two panels. Left, a circuit. A battery stands on the left between the bottom wire, the node g, and the node a. From a, a resistor of 1.0 goes up to the node b and one of 2.2 goes down to the node c. A resistor of 4.7 joins b and c. From b a resistor of 3.3 and from c one of 1.5 go to the node d on the right. From d a resistor of 1.0 and an ammeter, a circle with the letter A, go down to the bottom wire. Right, the predicted minus the measured voltage in mV at the nodes b, c and d, on a scale from -10 to 3. Hollow circles, labelled nominal R, lie at -0.5, -3.2 and -8.6. Dots, labelled measured R, lie at 0.0, 0.5 and 0.9, each inside a grey bar that reaches from about minus to plus 1.0, 1.5 and 1.4. A note says that the bands for 5 percent resistors, 53 to 76 mV, are off the scale.': 'Hai hình. Bên trái, một mạch điện. Một bộ pin đứng ở bên trái, giữa dây dưới cùng, tức nút g, và nút a. Từ a, một điện trở 1,0 đi lên nút b và một điện trở 2,2 đi xuống nút c. Một điện trở 4,7 nối b với c. Từ b một điện trở 3,3 và từ c một điện trở 1,5 đi tới nút d ở bên phải. Từ d một điện trở 1,0 và một ampe kế, là một vòng tròn có chữ A, đi xuống dây dưới cùng. Bên phải, điện thế dự đoán trừ điện thế đo được, tính bằng mV, ở các nút b, c và d, trên thang từ -10 đến 3. Các vòng tròn rỗng, ghi R danh định, nằm ở -0,5, -3,2 và -8,6. Các chấm đặc, ghi R đo được, nằm ở 0,0, 0,5 và 0,9, mỗi chấm nằm trong một thanh xám trải từ khoảng trừ đến cộng 1,0, 1,5 và 1,4. Một dòng ghi chú nói rằng các dải ứng với điện trở 5 phần trăm, từ 53 đến 76 mV, nằm ngoài thang.'

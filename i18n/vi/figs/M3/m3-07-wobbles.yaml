@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-07-wobbles.py in Vietnamese.
+'$\omega_i\;(\mathrm{rad/s})$': '$\omega_i\;(\mathrm{rad/s})$'
+'(a)~about axis 1: it swings': '(a)~quanh trục 1: dao động'
+'(b)~about axis 2: it grows': '(b)~quanh trục 2: lớn dần'
+'(c)~about axis 3: it swings': '(c)~quanh trục 3: dao động'
+'Three graphs of the two small parts of the angular velocity, in radians per second, against time from 0 to 1.6 seconds, for a phone spun at 10 radians per second about axis 1, axis 2 and axis 3. (a) About axis 1 the two parts swing up and down by about 0.1 with a period of 0.80 seconds. (b) About axis 2 they start at 0.1, one falls and one rises, and after half a second they shoot off the graph past 1, close to two dashed curves that grow as e to the lambda t. (c) About axis 3 they swing by about 0.1 with a period of 0.64 seconds.': 'Ba đồ thị hai thành phần nhỏ của vận tốc góc, tính bằng rađian trên giây, theo thời gian từ 0 đến 1,6 giây, cho một chiếc điện thoại quay 10 rađian trên giây quanh trục 1, trục 2 và trục 3. (a) Quanh trục 1, hai thành phần dao động lên xuống khoảng 0,1 với chu kì 0,80 giây. (b) Quanh trục 2, chúng bắt đầu ở 0,1, một giảm và một tăng, và sau nửa giây chúng vọt ra khỏi đồ thị, vượt quá 1, sát hai đường cong nét đứt lớn lên như e mũ lambda t. (c) Quanh trục 3, chúng dao động khoảng 0,1 với chu kì 0,64 giây.'

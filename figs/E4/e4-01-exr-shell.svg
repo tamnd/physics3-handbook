@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.81pt" height="133.27pt" viewBox="0 0 194.81 133.27">
 <!-- figure e4-01-exr-shell from figs/E4/e4-01-exr-shell.py, function shell; fig:bnd-exr-shell -->
-<metadata id="m3-figure">{"name": "e4-01-exr-shell", "source": "figs/E4/e4-01-exr-shell.py", "function": "shell", "labels": ["fig:bnd-exr-shell"], "sha256": "efad1a25e610d0d253c8d76b710aa8e10e2a6c2465c7f680f72cbac13084883c", "alt": "A circle, the grounded sphere, with a charge q inside it, halfway from the centre to the right wall. Closed equipotentials ring the charge; the outer ones are pushed out of round toward the left, where there is more room. Outside the circle on the right, at twice the radius, an open circle marks the image minus 2q, joined to the centre by a dashed line. A short arrow on the charge points right, toward the near wall."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-exr-shell", "source": "figs/E4/e4-01-exr-shell.py", "function": "shell", "labels": ["fig:bnd-exr-shell"], "sha256": "f044013e0a5f65ae7bb339ba2e48a19ee33249f756f8b82ce0d9b3c02d11508a", "alt": "A circle, the grounded sphere, with a charge q inside it, halfway from the centre to the right wall. Closed equipotentials ring the charge; the outer ones are pushed out of round toward the left, where there is more room. Outside the circle on the right, at twice the radius, an open circle marks the image minus 2q, joined to the centre by a dashed line. A short arrow on the charge points right, toward the near wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

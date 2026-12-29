@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.21pt" height="149.12pt" viewBox="0 0 302.21 149.12">
 <!-- figure m3-07-axes from figs/M3/m3-07-axes.py, function axes; fig:rgd-axes -->
-<metadata id="m3-figure">{"name": "m3-07-axes", "source": "figs/M3/m3-07-axes.py", "function": "axes", "labels": ["fig:rgd-axes"], "sha256": "b5ecbe159589a965feee6300fc3efcf2ddb70fa86003b869883217a6ca15a734", "alt": "The face of a phone with its lower left corner O at the origin and its long edge to the right. From O an arrow 1 runs up to the right at 21.8 degrees from the long edge, just below the dashed diagonal of the face at 25.9 degrees. Arrow 2 runs from O at right angles to arrow 1, up and to the left. A dot in a circle at O marks axis 3, out of the page. A long thin ellipse centred on O lies along arrow 1, reaching across part of the phone on one side and out past the corner on the other."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-axes", "source": "figs/M3/m3-07-axes.py", "function": "axes", "labels": ["fig:rgd-axes"], "sha256": "fb0855544cfc69cc31295716c9586b839fc3beb51bd2bd5d53f066393bc10035", "alt": "The face of a phone with its lower left corner O at the origin and its long edge to the right. From O an arrow 1 runs up to the right at 21.8 degrees from the long edge, just below the dashed diagonal of the face at 25.9 degrees. Arrow 2 runs from O at right angles to arrow 1, up and to the left. A dot in a circle at O marks axis 3, out of the page. A long thin ellipse centred on O lies along arrow 1, reaching across part of the phone on one side and out past the corner on the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
