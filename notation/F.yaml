@@ -3074,3 +3074,45 @@ symbols:
     concept: ""
     volume: F6/03-fitting-nonlinear-models
     local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'the ecliptic longitude of a star or of the Sun'
+    concept: ecliptic-longitude
+    volume: F7/01-reading-the-past
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: 'the ecliptic latitude of a star'
+    concept: ""
+    volume: F7/01-reading-the-past
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: 'the rate of the general precession in longitude, in arcseconds a year'
+    concept: ""
+    volume: F7/01-reading-the-past
+    local: true
+  - latex: 't_\mathrm{e}'
+    macro: ""
+    meaning: 'the epoch of a star catalogue, as a year of the common era'
+    concept: catalogue-epoch
+    volume: F7/01-reading-the-past
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: 'the shift of a longitude to J2000, $\lambda_{2000} - \lambda$'
+    concept: dating-by-precession
+    volume: F7/01-reading-the-past
+    local: true
+  - latex: '\Delta\lambda'
+    macro: ""
+    meaning: 'the error of a longitude, the value of the source minus the true value'
+    concept: ""
+    volume: F7/01-reading-the-past
+    local: true
+  - latex: 't'
+    macro: ""
+    meaning: 'a year of the common era'
+    concept: ""
+    volume: F7/01-reading-the-past
+    local: true

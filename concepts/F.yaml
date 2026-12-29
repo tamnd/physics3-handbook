@@ -1441,6 +1441,59 @@
     en: [prior distributions]
   home: F6/04-bayesian-inference/02-bay-priors
   prerequisites: [posterior-distribution]
+# F7 History of Physics to 1945
+- id: primary-source
+  term:
+    en: primary source
+    vi: tư liệu gốc
+  forms:
+    en: [primary sources]
+  home: F7/01-reading-the-past/01-rdp-sources
+  prerequisites: []
+- id: secondary-source
+  term:
+    en: secondary source
+    vi: tư liệu phái sinh
+  forms:
+    en: [secondary sources]
+  home: F7/01-reading-the-past/01-rdp-sources
+  prerequisites: [primary-source]
+- id: critical-edition
+  term:
+    en: critical edition
+    vi: ấn bản phê bình
+  forms:
+    en: [critical editions]
+  home: F7/01-reading-the-past/01-rdp-sources
+  prerequisites: [primary-source]
+- id: ecliptic-longitude
+  term:
+    en: ecliptic longitude
+    vi: hoàng kinh
+  forms:
+    en: [ecliptic longitudes]
+  home: F7/01-reading-the-past/02-rdp-old-table
+  prerequisites: []
+- id: star-catalogue
+  term:
+    en: star catalogue
+    vi: danh mục sao
+  forms:
+    en: [star catalogues]
+  home: F7/01-reading-the-past/02-rdp-old-table
+  prerequisites: [ecliptic-longitude]
+- id: catalogue-epoch
+  term:
+    en: catalogue epoch
+    vi: kỉ nguyên của danh mục
+  home: F7/01-reading-the-past/02-rdp-old-table
+  prerequisites: [star-catalogue]
+- id: dating-by-precession
+  term:
+    en: dating by precession
+    vi: định niên đại bằng tuế sai
+  home: F7/01-reading-the-past/03-rdp-dating
+  prerequisites: [catalogue-epoch, ecliptic-longitude]
 - id: marginalisation
   term:
     en: marginalisation
