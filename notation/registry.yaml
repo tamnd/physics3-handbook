@@ -195,6 +195,9 @@ symbols:
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the number of particles at the start and after a time $t$'
+      # R1 Special Relativity, chapter 11
+      - scope: R1/11-electromagnetism-and-relativity
+        meaning: 'the number of turns of the coil'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the number of electrons, or the factor that normalizes a wave function'
@@ -13852,6 +13855,14 @@ symbols:
   - latex: '\mathbf{B}'''
     macro: '\mathbf{B}'''
     meaning: 'the magnetic field in the frame $S''$'
+    volume: R1
+  - latex: '\Phi_0'
+    macro: '\Phi_0'
+    meaning: 'the flux of a magnet through one turn of a coil, with the magnet at the middle of the coil'
+    volume: R1
+  - latex: '\Delta t_\mathrm{pp}'
+    macro: '\Delta t_\mathrm{pp}'
+    meaning: 'the time between the lowest and the highest value of a pulse'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
