@@ -1,9 +1,9 @@
 source: content/E2-electronics/07-noise/chapter.yaml
-source_hash: "f843de0a"
+source_hash: "4fd80c9a"
 translator: agent
 reviewed_by: ""
 title: Nhiễu
-budget: 36
+budget: 44
 concepts: [noise-spectral-density, white-noise, noise-bandwidth, signal-to-noise-ratio, johnson-noise, shot-noise, flicker-noise, noise-figure]
 figures: [e2-07-opening, e2-07-predict, e2-07-trace, e2-07-quadrature, e2-07-bandwidth, e2-07-welch, e2-07-johnson-data, e2-07-johnson-model, e2-07-nyquist, e2-07-ktc, e2-07-johnson, e2-07-shot-pulses, e2-07-shot, e2-07-flicker, e2-07-hum, e2-07-amp-model, e2-07-amp-density, e2-07-amp-rs, e2-07-amp-nf, e2-07-lab-setup, e2-07-lab-spectra, e2-07-lab-fit, e2-07-shot-setup, e2-07-shot-record]
 sims: []
