@@ -24,7 +24,7 @@ def devices(*cs):
         c.circle((0, 0), 1.0, color="muted", width=style.AXIS)
         for t, old, name, color in ((a, 90, "1", "ink"), (b, 30, "2", "accent")):
             if t != old:
-                c.segment((0, 0), polar(0.95, old), color="muted", width=style.AXIS, dash="dashed")
+                c.segment(polar(0.82, old), polar(1.0, old), color="muted", width=style.CTRL)
             c.arrow((0, 0), polar(0.95, t), color=color, width=style.CURVE)
             c.label(polar(1.22, t), name, pos="center", color=color, size="footnotesize")
         c.path([polar(0.27, b + i * (a - b) / 20) for i in range(21)], color="ink", width=style.AXIS)

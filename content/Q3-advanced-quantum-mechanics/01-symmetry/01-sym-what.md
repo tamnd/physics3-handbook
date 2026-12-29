@@ -17,7 +17,7 @@ $$ |\langle\phi'\vert\psi'\rangle|^2 = |\langle\phi\vert\psi\rangle|^2 . $$ {#eq
 This must hold for every pair of states. @fig:sym-devices shows it for spins. Turn both magnets, and the same share of the atoms passes. Turn only one of them, and the share changes. That is no wonder, because then something has been left behind.
 
 ::: figure fig:sym-devices {fig=q3-01-devices width=1}
-Two magnets in a row, seen along the beam. Atoms leave the first one with their spin along its arrow. The bar shows the share that also passes the second one. (a) The arrows make an angle of $60°$. (b) Both magnets are turned by $40°$. (c) Only the second magnet is turned by $40°$.
+Two magnets in a row, seen along the beam. Atoms leave the first one with their spin along its arrow. The bar shows the share that also passes the second one. (a) The arrows make an angle of $60°$. (b) Both magnets are turned by $40°$. (c) Only the second magnet is turned by $40°$. Short lines mark the old directions.
 :::
 
 ## The second test: the law

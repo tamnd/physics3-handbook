@@ -1,7 +1,7 @@
 ---
 title: Đối xứng là gì
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/01-sym-what.md
-source_hash: "3f45ee8a"
+source_hash: "f00f2996"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ |\langle\phi'\vert\psi'\rangle|^2 = |\langle\phi\vert\psi\rangle|^2 . $$ {#eq
 Điều này phải đúng với mọi cặp trạng thái. @fig:sym-devices minh hoạ nó với spin. Xoay cả hai nam châm, và phần nguyên tử đi qua vẫn như cũ. Chỉ xoay một nam châm, và phần ấy thay đổi. Chẳng có gì lạ, vì khi đó có thứ đã bị bỏ lại.
 
 ::: figure fig:sym-devices {fig=q3-01-devices width=1}
-Hai nam châm nối tiếp nhau, nhìn dọc theo chùm. Nguyên tử ra khỏi nam châm thứ nhất với spin dọc theo mũi tên của nó. Cột bên cạnh cho biết phần nguyên tử qua được cả nam châm thứ hai. (a) Hai mũi tên làm thành góc $60°$. (b) Cả hai nam châm được xoay đi $40°$. (c) Chỉ nam châm thứ hai được xoay đi $40°$.
+Hai nam châm nối tiếp nhau, nhìn dọc theo chùm. Nguyên tử ra khỏi nam châm thứ nhất với spin dọc theo mũi tên của nó. Cột bên cạnh cho biết phần nguyên tử qua được cả nam châm thứ hai. (a) Hai mũi tên làm thành góc $60°$. (b) Cả hai nam châm được xoay đi $40°$. (c) Chỉ nam châm thứ hai được xoay đi $40°$. Các vạch ngắn đánh dấu hướng cũ.
 :::
 
 ## Phép thử thứ hai: định luật
