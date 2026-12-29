@@ -1,7 +1,7 @@
 ---
 title: Cấu trúc tinh tế của hiđrô
 source: content/Q2-quantum-mechanics/11-perturbation-theory/07-ptb-fine.md
-source_hash: "00000000"
+source_hash: "d7582b52"
 translator: agent
 reviewed_by: ""
 ---

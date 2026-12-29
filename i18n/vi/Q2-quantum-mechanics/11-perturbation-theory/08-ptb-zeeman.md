@@ -1,7 +1,7 @@
 ---
 title: Từ trường yếu và từ trường mạnh
 source: content/Q2-quantum-mechanics/11-perturbation-theory/08-ptb-zeeman.md
-source_hash: "00000000"
+source_hash: "3e880e80"
 translator: agent
 reviewed_by: ""
 ---
