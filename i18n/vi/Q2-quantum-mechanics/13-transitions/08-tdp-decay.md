@@ -33,7 +33,7 @@ Hàm mũ không thể đúng ngay từ khoảnh khắc đầu tiên. Tại $t = 
 Những khoảnh khắc đầu của sự phân rã vào dải 200 mức. Đen: máy tính. Đỏ: $e^{-\Gamma t}$. Đường cong chính xác khởi đầu nằm ngang, như một parabol. Về sau nó chạy bên cạnh hàm mũ.
 :::
 
-Đoạn nằm ngang lúc đầu kéo dài khoảng $\hbar$ chia cho độ rộng của dải. Với ánh sáng của một nguyên tử, thời gian này quá ngắn để nhìn thấy. Nhưng năm 1997, một nhóm ở Texas nhốt các nguyên tử natri trong một sóng ánh sáng rồi cho sóng ấy tăng tốc. Các nguyên tử rò ra khỏi các thung lũng của nó nhờ hiệu ứng đường hầm. Trong những micrôgiây đầu tiên, số nguyên tử không giảm theo hàm mũ [@wilkinson1997].
+Đoạn nằm ngang lúc đầu kéo dài khoảng $\hbar$ chia cho độ rộng của dải. Với ánh sáng của một nguyên tử, thời gian này quá ngắn để nhìn thấy. Nhưng năm 1997, một nhóm ở Texas nhốt các nguyên tử natri trong một sóng ánh sáng rồi cho sóng ấy tăng tốc. Các nguyên tử rò ra khỏi các thung lũng của nó nhờ hiệu ứng đường hầm. Trong những micrô giây đầu tiên, số nguyên tử không giảm theo hàm mũ [@wilkinson1997].
 
 Đoạn nằm ngang này có một hệ quả lạ. Nếu ai đó nhìn đi nhìn lại trong khoảng thời gian này, trạng thái bắt đầu lại từ đầu sau mỗi lần nhìn, và nó hầu như không phân rã. Bạn đã tính ra điều này cho một phân tử trong @exr:brk-zeno.
 

@@ -12,7 +12,7 @@ How many digits of each mean are right? The formula of independent draws, $\sigm
 
 The two errors differ because the points of a chain are correlated. Each point lies near the one before, and the timid chain repeats nearly the same value for hundreds of steps. A million such points carry the information of about 2000 independent draws, and this chapter measures that loss and turns it into an error.
 
-@sec:mce-autocorrelation measures the correlation of the points with the autocorrelation function, and sums it into the integrated time $\tau_\mathrm{int}$. The error of a mean is then $\sigma \sqrt{2\tau_\mathrm{int}/N}$. The chain of the AR(1) process, whose $\tau_\mathrm{int}$ is known exactly, tests the method. @sec:mce-binning gets the same error from the means of blocks of the chain, without the autocorrelation function. The error grows with the length of the blocks and stops at a plateau. @sec:mce-bootstrap turns to errors that no formula gives, such as the error of a median or of a ratio. It finds them by resampling the data. The code is the Go package `examples/F6/mcerr`, and the simulation `bootstrap` writes the data of the figures.
+@sec:mce-autocorrelation measures the correlation of the points with the autocorrelation function, and sums it into the integrated time $\tau_\mathrm{int}$. The error of a mean is then $\sigma \sqrt{2\tau_\mathrm{int}/N}$. The chain of the AR(1) process, whose $\tau_\mathrm{int}$ is known exactly, tests the method. @sec:mce-binning gets the same error from the means of blocks of the chain, without the autocorrelation function. The error grows with the length of the blocks and stops at a plateau. @sec:mce-bootstrap turns to errors that no formula gives, such as the error of a median or of a ratio. It finds them by resampling the data. @sec:mce-jackknife finds errors and biases by leaving out one reading at a time. @sec:mce-failures breaks the methods on correlated readings, on statistics that jump and on small samples. The lab of @sec:mce-pendulum-lab times a phone that swings as a pendulum. There the periods pull against each other, and neither the bootstrap nor the blocks give the error of their mean. @sec:mce-misconceptions lists three wrong ideas. The code is the Go package `examples/F6/mcerr`, and the simulation `bootstrap` writes the data of the figures.
 
 ## Goals
 
@@ -23,7 +23,10 @@ After this chapter you can:
 - turn the integrated time into an error and an effective sample size;
 - find the error of a mean from blocks, and read the plateau of the error against the length of the blocks;
 - give the error of a median or a ratio by the bootstrap, and its percentile interval;
-- say how many bootstrap samples an error needs.
+- say how many bootstrap samples an error needs;
+- find the error and the bias of a statistic with the jackknife;
+- tell when the bootstrap and the jackknife fail, and what to use instead;
+- time a pendulum with the gyroscope of a phone, and give the error of its mean period.
 
 ## Are you ready?
 

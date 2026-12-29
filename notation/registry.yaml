@@ -1432,6 +1432,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the second moment of the cross-section of the beam'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the moment of inertia of a body about an axis, in kg m²'
@@ -2489,6 +2492,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the sideways motion of the beam'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the distance $r$ times the part of the wave function that depends on it'
@@ -5177,6 +5183,9 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the depth of the square well'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the speed of a stream as it leaves a tap, in m/s'
@@ -5209,7 +5218,7 @@ symbols:
     local:
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
-        meaning: 'the energy of a level'
+        meaning: 'the energy of a level; in @sec:bvp-beam, Young''s modulus'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the energy of a cloud of the size $b$ in units of $E_\mathrm{R}$; elsewhere the energy of a state'
@@ -5361,7 +5370,7 @@ symbols:
     local:
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
-        meaning: 'the inverse length over which the temperature of a long pin falls by $e$'
+        meaning: 'the inverse length over which the temperature of a long pin falls by $e$; in @sec:bvp-beam, the mass of the beam per length'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the reduced mass'
@@ -5576,6 +5585,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the clamp offset, the extra length the clamp adds'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the detuning, $\omega - \omega_0$'
@@ -5679,6 +5691,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: '$fL^2$ for the first tone, a constant of the ruler'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the exchange part of the repulsion'
@@ -6485,6 +6500,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: '$\beta L$, the root of @eq:bvp-beam-det that sets the frequency of a mode'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the semi-minor axis of an ellipse'
@@ -7199,6 +7217,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the wavenumber of a mode of the beam, @eq:bvp-beam'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the ecliptic latitude'
@@ -8328,6 +8349,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the frequency of a tone'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the frequency, the number of turns in each second, in Hz'
@@ -9465,6 +9489,10 @@ symbols:
     macro: '\sigma_t'
     meaning: the standard uncertainty of a time of flight
     volume: Q1
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the random error of a crossing time'
   - latex: '\sigma_\gamma'
     macro: '\sigma_\gamma'
     meaning: the standard uncertainty of the Lorentz factor
@@ -10848,6 +10876,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the determinant of the two shots, @eq:bvp-beam-det'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the depth of the water in a tank, in m'
@@ -12919,6 +12950,10 @@ symbols:
     macro: 'T_i'
     meaning: 'the temperature of the body number $i$'
     volume: T1
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the period $t_i - t_{i-1}$'
   # T1 Thermal Physics, chapter 5
   - latex: 'T_\mathrm{m}'
     macro: 'T_\mathrm{m}'
@@ -15003,6 +15038,10 @@ symbols:
     macro: 't_i'
     meaning: 'the decay time of event $i$'
     volume: F6
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the time of crossing $i$'
   - latex: '\chi^2(\theta)'
     macro: '\chi^2(\theta)'
     meaning: 'the chi-square, the sum of squared residuals in units of their uncertainties'
@@ -16363,6 +16402,11 @@ symbols:
     macro: 'y_\mathrm{C}'
     meaning: '$1/(n_\mathrm{C}^2 - 1)$ for a glass'
     volume: E3
+  # F5 chapter 9, Boundary-value and eigenvalue problems
+  - latex: '\varepsilon_n'
+    macro: '\varepsilon_n'
+    meaning: 'level $n$ of the harmonic or the quartic well, in its own units'
+    volume: F5
   # F6 chapter 6, Monte Carlo errors
   - latex: '\tau_\mathrm{int}'
     macro: '\tau_\mathrm{int}'
@@ -16383,6 +16427,26 @@ symbols:
   - latex: 's_m'
     macro: 's_m'
     meaning: 'the standard deviation of the block means'
+    volume: F6
+  - latex: '\theta_{(i)}'
+    macro: '\theta_{(i)}'
+    meaning: 'the statistic of the readings without reading $i$'
+    volume: F6
+  - latex: '\bar\theta_{(\cdot)}'
+    macro: '\bar\theta_{(\cdot)}'
+    meaning: 'the mean of the $N$ jackknife values'
+    volume: F6
+  - latex: '\sigma_\mathrm{J}'
+    macro: '\sigma_\mathrm{J}'
+    meaning: 'the jackknife error'
+    volume: F6
+  - latex: 'b_\mathrm{J}'
+    macro: 'b_\mathrm{J}'
+    meaning: 'the jackknife bias'
+    volume: F6
+  - latex: '\theta_\mathrm{J}'
+    macro: '\theta_\mathrm{J}'
+    meaning: 'the statistic corrected for the jackknife bias'
     volume: F6
   - latex: 'B_\mathrm{c}'
     macro: 'B_\mathrm{c}'
