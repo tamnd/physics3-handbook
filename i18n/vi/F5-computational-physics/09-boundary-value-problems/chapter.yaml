@@ -1,11 +1,11 @@
 source: content/F5-computational-physics/09-boundary-value-problems/chapter.yaml
-source_hash: "0f6e7df7"
+source_hash: "2d436a5e"
 translator: agent
 reviewed_by: ""
 title: Bài toán giá trị biên và bài toán giá trị riêng
-budget: 28
+budget: 48
 concepts: []
-figures: [f5-09-opening, f5-09-cable, f5-09-shoot, f5-09-fin, f5-09-box]
+figures: [f5-09-opening, f5-09-cable, f5-09-shoot, f5-09-fin, f5-09-box, f5-09-jump, f5-09-wells, f5-09-beam, f5-09-lab]
 sims: [bvp-shoot]
 data: []
-sources: [nakamura1995, takeuchi1998, vurgaftman2003, barth1967, hartree1928, sturm1836, sylvester1852, givens1954, thomas1949, lienhard2024, newman2013, press2007, golub2013]
+sources: [nakamura1995, takeuchi1998, vurgaftman2003, barth1967, hartree1928, sturm1836, sylvester1852, givens1954, thomas1949, lienhard2024, newman2013, press2007, golub2013, euler1744, oldfather1933, fletcher1998, staacks2018]

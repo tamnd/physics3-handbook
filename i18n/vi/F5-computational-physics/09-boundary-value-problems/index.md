@@ -1,7 +1,7 @@
 ---
 title: Bài toán giá trị biên và bài toán giá trị riêng
 source: content/F5-computational-physics/09-boundary-value-problems/index.md
-source_hash: "d7b3feaf"
+source_hash: "816c727d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ với $\psi$ giảm về không ở xa giếng. Ở đây $\psi$ là hàm sóng,
 
 Phương trình Schrödinger không phải là một bài toán giá trị ban đầu như các bài toán của Chương 6. Không ai cho trước $\psi$ và hệ số góc của nó tại một điểm. Thay vào đó, bài toán cho một điều kiện ở mỗi đầu, và một con số, năng lượng, phải được tìm cùng với nghiệm. Vậy chương này hỏi: các mức năng lượng của một electron trong một giếng không có công thức là bao nhiêu?
 
-@sec:bvp-shooting ngắm một nghiệm từ một đầu rồi chỉnh hướng ngắm cho đến khi nó trúng đầu kia, trước hết cho một sợi cáp treo giữa hai cột, sau đó cho năng lượng của một hộp và của một giếng điều hoà. @sec:bvp-differences viết phương trình trên một lưới thành một hệ tuyến tính ba đường chéo, cho một cánh tản nhiệt dạng thanh, và đo xem sai số giảm theo bước như thế nào. @sec:bvp-eigen biến phương trình Schrödinger thành bài toán giá trị riêng của một ma trận ba đường chéo, tìm các giá trị riêng của nó bằng cách đếm, và tính các mức của @fig:bvp-opening.
+@sec:bvp-shooting ngắm một nghiệm từ một đầu rồi chỉnh hướng ngắm cho đến khi nó trúng đầu kia, trước hết cho một sợi cáp treo giữa hai cột, sau đó cho năng lượng của một hộp và của một giếng điều hoà. @sec:bvp-differences viết phương trình trên một lưới thành một hệ tuyến tính ba đường chéo, cho một cánh tản nhiệt dạng thanh, và đo xem sai số giảm theo bước như thế nào. @sec:bvp-eigen biến phương trình Schrödinger thành bài toán giá trị riêng của một ma trận ba đường chéo, tìm các giá trị riêng của nó bằng cách đếm, và tính các mức của @fig:bvp-opening. @sec:bvp-wells thử chương trình trên ba giếng, một giếng vuông, một giếng điều hoà và một giếng bậc bốn, và rút ra từ chúng cách sai số phụ thuộc vào hàm sóng và vào một bước nhảy của thế. @sec:bvp-beam tìm các âm của một cây thước dao động, một bài toán giá trị riêng bậc bốn, bằng hai phát bắn và một định thức, và @sec:bvp-ruler-lab đo các âm ấy bằng một chiếc điện thoại.
 
 ## Mục tiêu
 
@@ -35,7 +35,11 @@ Học xong chương này, bạn có thể:
 - kiểm tra rằng sai số giảm như $h^2$, và giải thích vì sao một bước quá nhỏ lại làm nó tăng lên;
 - biến bài toán giá trị riêng của một phương trình vi phân thành bài toán giá trị riêng của một ma trận ba đường chéo đối xứng;
 - nói được những giá trị riêng nào của ma trận là đáng tin, dựa vào số điểm trên một bước sóng;
-- đếm số giá trị riêng nhỏ hơn một số cho trước từ dấu của các phần tử trụ, và tìm bất kì giá trị riêng nào trong số đó bằng phương pháp chia đôi.
+- đếm số giá trị riêng nhỏ hơn một số cho trước từ dấu của các phần tử trụ, và tìm bất kì giá trị riêng nào trong số đó bằng phương pháp chia đôi;
+- giải thích vì sao một bước nhảy của thế làm sai số của lưới chỉ giảm như $h$, và khôi phục bậc $h^2$;
+- ước lượng sai số của lưới đối với một mức từ hàm sóng của nó, và loại bỏ phần lớn sai số ấy bằng bước Richardson;
+- tìm các mode của một dầm, một bài toán bậc bốn, từ hai phát bắn và một định thức;
+- khớp một định luật có một độ lệch chưa biết với các âm đo được, và đọc ra một xu hướng trong các phần dư.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -50,4 +54,4 @@ Chương này dùng phương pháp dây cung của Chương 3 (@sec:rts-secant),
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. (1) Một hộp được đặt trên một lưới 10 điểm, và ma trận cho 10 giá trị riêng. Bao nhiêu giá trị trong số đó nằm trong phạm vi 10 phần trăm quanh các mức thật: cả 10, khoảng 5, hay khoảng 3? (2) Chia đôi bước của lưới. Sai số của mức thấp nhất giảm đi 2, 4 hay 16 lần? (3) Một phát bắn cho giếng điều hoà tăng tới một triệu ở đầu xa, trừ khi năng lượng đúng. Phương pháp bắn có còn tìm được mức năng lượng đến chín chữ số không? @sec:bvp-shooting và @sec:bvp-eigen sẽ cho câu trả lời, và @exr:bvp-predict-check đề nghị bạn kiểm tra lại dự đoán của mình.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. (1) Một hộp được đặt trên một lưới 10 điểm, và ma trận cho 10 giá trị riêng. Bao nhiêu giá trị trong số đó nằm trong phạm vi 10 phần trăm quanh các mức thật: cả 10, khoảng 5, hay khoảng 3? (2) Chia đôi bước của lưới. Sai số của mức thấp nhất bị chia cho 2, 4 hay 16? (3) Một phát bắn cho giếng điều hoà tăng tới một triệu ở đầu xa, trừ khi năng lượng đúng. Phương pháp bắn có còn tìm được mức năng lượng đến chín chữ số không? @sec:bvp-shooting và @sec:bvp-eigen sẽ cho câu trả lời, và @exr:bvp-predict-check đề nghị bạn kiểm tra lại dự đoán của mình.

@@ -18,7 +18,7 @@ with $\psi$ falling to zero far from the well. Here $\psi$ is the wave function,
 
 The Schrödinger equation is not an initial-value problem like those of Chapter 6. Nobody gives $\psi$ and its slope at one point. Instead the equation gives one condition at each end, and a number, the energy, that must be found with the solution. So the chapter asks: what are the energy levels of an electron in a well that has no formula?
 
-@sec:bvp-shooting aims a solution from one end and corrects the aim until it hits the other end, for a cable between two towers and then for the energy of a box and of a harmonic well. @sec:bvp-differences writes the equation on a grid as a tridiagonal linear system, for a cooling fin, and measures how its error falls with the step. @sec:bvp-eigen turns the Schrödinger equation into the eigenvalue problem of a tridiagonal matrix, finds its eigenvalues by counting, and computes the levels of @fig:bvp-opening.
+@sec:bvp-shooting aims a solution from one end and corrects the aim until it hits the other end, for a cable between two towers and then for the energy of a box and of a harmonic well. @sec:bvp-differences writes the equation on a grid as a tridiagonal linear system, for a cooling fin, and measures how its error falls with the step. @sec:bvp-eigen turns the Schrödinger equation into the eigenvalue problem of a tridiagonal matrix, finds its eigenvalues by counting, and computes the levels of @fig:bvp-opening. @sec:bvp-wells tries the program on three wells, a square, a harmonic and a quartic one, and learns from them how the error depends on the wave function and on a jump in the potential. @sec:bvp-beam finds the tones of a vibrating ruler, an eigenvalue problem of fourth order, with two shots and a determinant, and @sec:bvp-ruler-lab measures those tones with a phone.
 
 ## Goals
 
@@ -31,7 +31,11 @@ After this chapter you can:
 - check that the error falls as $h^2$, and say why a step that is too small makes it grow again;
 - turn the eigenvalue problem of a differential equation into one of a symmetric tridiagonal matrix;
 - say which eigenvalues of the matrix you can trust, from the number of points per wavelength;
-- count the eigenvalues below a number from the signs of the pivots, and find any one of them by bisection.
+- count the eigenvalues below a number from the signs of the pivots, and find any one of them by bisection;
+- explain why a jump in the potential makes the grid error fall only as $h$, and restore the order $h^2$;
+- estimate the grid error of a level from its wave function, and remove most of it with Richardson's step;
+- find the modes of a beam, a problem of fourth order, from two shots and a determinant;
+- fit a law with an unknown offset to measured tones, and read a trend in the misses.
 
 ## Are you ready?
 
