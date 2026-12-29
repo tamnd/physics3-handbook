@@ -1,7 +1,7 @@
 ---
 title: Tán sắc và hấp thụ gần cộng hưởng
 source: content/E3-optics/13-light-in-matter/02-lim-resonance.md
-source_hash: "e03be34a"
+source_hash: "aee84dd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,11 +74,11 @@ Một chất khí mẫu có $N_\mathrm{e} = \qty{1.0e20}{m^{-3}}$ electron tham 
 *Lời giải.* Các hằng số của chất khí là
 $$ \omega_\mathrm{p}^2 = \frac{N_\mathrm{e}e^2}{\varepsilon_0m_\mathrm{e}} = \qty{3.18e23}{s^{-2}} , \qquad \omega_0 = \frac{2\pi c}{\lambda_0} = \qty{3.198e15}{s^{-1}} . $$
 Tại vạch
-$$ \kappa_\mathrm{max} = \frac{\omega_\mathrm{p}^2}{2\omega_0\gamma} = 4{,}98 \times 10^{-3} . $$
+$$ \kappa_\mathrm{max} = \frac{\omega_\mathrm{p}^2}{2\omega_0\gamma} = 4.98 \times 10^{-3} . $$
 Theo @eq:lim-alpha, độ rọi năng lượng giảm còn $1/\mathrm{e}$ sau $1/\alpha_\mathrm{a} = \lambda_0/(4\pi\kappa_\mathrm{max}) = \qty{9.4}{\mu m}$. Giá trị lớn nhất của $n - 1$ là $\kappa_\mathrm{max}/2 = 2{,}49 \times 10^{-3}$.
 
 Tính theo bước sóng, độ rộng toàn phần $\gamma$ của vạch là $\lambda_0^2\gamma/(2\pi c) = \qty{0.0018}{nm}$. Ánh sáng ở $\lambda = \qty{590.0}{nm}$ có $\Delta = \omega_0 - 2\pi c/\lambda = \qty{5.42e12}{s^{-1}}$, gấp hơn năm trăm lần $\gamma$. Khi đó $4\Delta^2$ lớn hơn nhiều so với $\gamma^2$, và @eq:lim-line cho
-$$ n - 1 \approx \frac{\omega_\mathrm{p}^2}{4\omega_0\Delta} = 4{,}6 \times 10^{-6} , \qquad \kappa \approx \kappa_\mathrm{max}\,\frac{\gamma^2}{4\Delta^2} = 4{,}2 \times 10^{-9} . $$
+$$ n - 1 \approx \frac{\omega_\mathrm{p}^2}{4\omega_0\Delta} = 4.6 \times 10^{-6} , \qquad \kappa \approx \kappa_\mathrm{max}\,\frac{\gamma^2}{4\Delta^2} = 4.2 \times 10^{-9} . $$
 Với ánh sáng này, độ rọi năng lượng chỉ giảm còn $1/\mathrm{e}$ sau $\lambda/(4\pi\kappa) = \qty{11}{m}$.
 
 *Kiểm tra.* Ở xa vạch, $n - 1$ giảm theo $1/\Delta$, còn $\kappa$ giảm theo $1/\Delta^2$. Vì vậy ở cách vạch \qty{1}{nm}, chất khí trong suốt trên quãng dài hàng mét, trong khi $n - 1$ vẫn bằng khoảng hai phần nghìn giá trị lớn nhất của nó.
@@ -109,11 +109,11 @@ Bước thứ hai dùng $N_\mathrm{e}e^2/m_\mathrm{e} = \varepsilon_0\omega_\mat
 
 Cả hai phần đều đến từ một hàm duy nhất $\chi(\omega)$, nên chúng ràng buộc với nhau. F4 chỉ ra rằng ràng buộc này đúng với mọi vật, không chỉ với electron gắn với lò xo. Các hệ thức Kramers-Kronig cho $\chi'$ ở mỗi tần số từ $\chi''$ ở mọi tần số (@sec:ctr-kramers-kronig). Một vật làm lệch ánh sáng ở một tần số nào đó thì phải hấp thụ ở một tần số khác. Thủy tinh trong suốt trong vùng nhìn thấy, nhưng chiết suất của nó ở đó bằng 1,5 vì nó hấp thụ trong vùng tử ngoại và vùng hồng ngoại.
 
+@fig:lim-window ghép các phần lại cho một loại thủy tinh thật. Trong cửa sổ giữa các cộng hưởng tử ngoại và hồng ngoại, chiết suất giảm chậm theo bước sóng. Đó là tán sắc thường, và nó tạo ra các màu của lăng kính. Ở mỗi mép cửa sổ có một dải hấp thụ, với tán sắc dị thường bên trong. Mép ở phía tử ngoại góp phần giúp kính cửa sổ chặn phần lớn tia tử ngoại gây bỏng da. Các mục sau đo cửa sổ này bằng lăng kính và bằng định luật Beer-Lambert.
+
 ::: figure fig:lim-window {fig=e3-13-window width=1}
 Thủy tinh nằm giữa các cộng hưởng của nó. Chiết suất của N-BK7 (nét liền) và hệ số tắt của nó (nét đứt) theo bước sóng trên trục logarit, từ ba số hạng của công thức SCHOTT. Mỗi số hạng được thêm tắt dần để vẽ các cộng hưởng, ở \qty{77}{nm}, \qty{141}{nm} và \qty{10.2}{\mu m}. Độ lớn của tắt dần được chọn cho hình vẽ, và gần các cộng hưởng các đường cong chỉ là mô hình. Giữa các cộng hưởng, trong khoảng mà SCHOTT đã đo (có đánh dấu), chiết suất khớp với công thức đo được trong phạm vi 0,003. Vùng nhìn thấy (tô màu) nằm trong một cửa sổ rộng của tán sắc thường.
 :::
-
-@fig:lim-window ghép các phần lại cho một loại thủy tinh thật. Trong cửa sổ giữa các cộng hưởng tử ngoại và hồng ngoại, chiết suất giảm chậm theo bước sóng. Đó là tán sắc thường, và nó tạo ra các màu của lăng kính. Ở mỗi mép cửa sổ có một dải hấp thụ, với tán sắc dị thường bên trong. Mép ở phía tử ngoại góp phần giúp kính cửa sổ chặn phần lớn tia tử ngoại gây bỏng da. Các mục sau đo cửa sổ này bằng lăng kính và bằng định luật Beer-Lambert.
 
 ::: check chk:lim-resonance
 1. Một vật có $\kappa = 1{,}0 \times 10^{-3}$ ở \qty{500}{nm}. Sau độ sâu bao nhiêu thì độ rọi năng lượng giảm còn $1/\mathrm{e}$?

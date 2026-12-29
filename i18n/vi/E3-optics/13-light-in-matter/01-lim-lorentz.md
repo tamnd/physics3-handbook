@@ -1,7 +1,7 @@
 ---
 title: Electron gắn với lò xo
 source: content/E3-optics/13-light-in-matter/01-lim-lorentz.md
-source_hash: "12c2ae4e"
+source_hash: "b928b021"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một vật chứa $N_\mathrm{e}$ electron trên một đơn vị thể tích m�
 - hạt nhân quá nặng để theo kịp trường, và lực từ lên electron chuyển động chậm được bỏ qua.
 :::
 
-Đây là mô hình dao động tử Lorentz, mang tên H. A. Lorentz, người đã xây dựng quang học của vật chất trên mô hình này [@lorentz1909]. Khi không có trường, electron sẽ dao động với tần số góc riêng
+Đây là **mô hình dao động tử Lorentz**, mang tên H. A. Lorentz, người đã xây dựng quang học của vật chất trên mô hình này [@lorentz1909]. Khi không có trường, electron sẽ dao động với tần số góc riêng
 $$ \omega_0 = \sqrt{\frac{k_\mathrm{s}}{m_\mathrm{e}}} . $$ {#eq:lim-omega0}
 Sự tắt dần lấy năng lượng ra khỏi dao động. Trong nguyên tử thật, electron dao động thì bức xạ, và trong vật đặc nó còn truyền năng lượng cho dao động của các nguyên tử.
 
@@ -136,11 +136,11 @@ SCHOTT cho chiết suất của thủy tinh crown N-BK7 tại hai vạch của h
 *Ước lượng.* Chiết suất vào khoảng 1,5 gần \qty{600}{nm}, nên $n^2 - 1 \approx 1{,}3$, và $B$ nhỏ hơn 1,3 một chút.
 
 *Lời giải.* Tính theo micrômét. Với vạch F, $y_\mathrm{F} = 1/(n_\mathrm{F}^2 - 1) = 0{,}758932$ và $1/\lambda_\mathrm{F}^2 = 4{,}23146$. Với vạch C, $y_\mathrm{C} = 1/(n_\mathrm{C}^2 - 1) = 0{,}773296$ và $1/\lambda_\mathrm{C}^2 = 2{,}32184$. Hệ số góc của đường thẳng là
-$$ s = \frac{0{,}758932 - 0{,}773296}{4{,}23146 - 2{,}32184}\ \mu\mathrm{m}^2 = -0{,}0075219\ \mu\mathrm{m}^2 . $$
+$$ s = \frac{0.758932 - 0.773296}{4.23146 - 2.32184}\ \mu\mathrm{m}^2 = -0.0075219\ \mu\mathrm{m}^2 . $$
 Đường thẳng cắt trục tung tại $1/B = 0{,}773296 + 0{,}0075219 \times 2{,}32184 = 0{,}790761$, nên $B = 1{,}26460$. Hệ số góc bằng $-\lambda_0^2/B$, nên $\lambda_0^2 = 0{,}0075219 \times 1{,}26460\ \mu\mathrm{m}^2 = 0{,}0095122\ \mu\mathrm{m}^2$, và $\lambda_0 = \qty{97.5}{nm}$.
 
 Ở $\lambda = 0{,}58756\ \mu\mathrm{m}$, $\lambda^2 = 0{,}345227\ \mu\mathrm{m}^2$, và @eq:lim-one-term cho
-$$ n_\mathrm{d}^2 = 1 + \frac{1{,}26460 \times 0{,}345227}{0{,}345227 - 0{,}009512} = 2{,}30043 , $$
+$$ n_\mathrm{d}^2 = 1 + \frac{1.26460 \times 0.345227}{0.345227 - 0.009512} = 2.30043 , $$
 nên $n_\mathrm{d} = 1{,}51672$.
 
 *Kiểm tra.* SCHOTT cho $n_\mathrm{d} = 1{,}51680$. Mô hình lệch $8 \times 10^{-5}$, bằng độ thay đổi của chiết suất trên khoảng \qty{2}{nm} bước sóng. SCHOTT cho bước sóng trong không khí. Nếu dùng bước sóng trong chân không, $\lambda_0$ thay đổi chưa tới \qty{0.04}{nm}.

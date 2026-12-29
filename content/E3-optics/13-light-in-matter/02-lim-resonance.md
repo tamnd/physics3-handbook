@@ -105,11 +105,11 @@ The second step uses $N_\mathrm{e}e^2/m_\mathrm{e} = \varepsilon_0\omega_\mathrm
 
 Both parts come from the one function $\chi(\omega)$, so they are tied together. F4 shows that this tie holds for every material, not only for electrons on springs. The relations of Kramers and Kronig give $\chi'$ at each frequency from $\chi''$ at all frequencies (@sec:ctr-kramers-kronig). A material that bends light at some frequency must absorb at some other frequency. Glass is clear in the visible, but its index is 1.5 there because it absorbs in the ultraviolet and the infrared.
 
+@fig:lim-window puts the pieces together for a real glass. In the window between the ultraviolet and the infrared resonances, the index falls slowly with the wavelength. That is normal dispersion, and it gives the colours of a prism. At each edge of the window lies a band of absorption, with anomalous dispersion inside it. The edge on the ultraviolet side helps window glass to stop most of the ultraviolet light that burns the skin. Later sections measure the window with a prism and with the law of Beer and Lambert.
+
 ::: figure fig:lim-window {fig=e3-13-window width=1}
 Glass between its resonances. The index of N-BK7 (solid) and its extinction index (dashed) against the wavelength on a logarithmic axis, from the three terms of the SCHOTT formula. Damping is added to each term to draw the resonances, at \qty{77}{nm}, \qty{141}{nm} and \qty{10.2}{\mu m}; its size is chosen for the drawing, and near the resonances the curves are a model. Between the resonances, in the range where SCHOTT measured (marked), the index follows the measured fit to within 0.003. The visible band (shaded) lies in a wide window of normal dispersion.
 :::
-
-@fig:lim-window puts the pieces together for a real glass. In the window between the ultraviolet and the infrared resonances, the index falls slowly with the wavelength. That is normal dispersion, and it gives the colours of a prism. At each edge of the window lies a band of absorption, with anomalous dispersion inside it. The edge on the ultraviolet side helps window glass to stop most of the ultraviolet light that burns the skin. Later sections measure the window with a prism and with the law of Beer and Lambert.
 
 ::: check chk:lim-resonance
 1. A material has $\kappa = 1.0 \times 10^{-3}$ at \qty{500}{nm}. Over what depth does the irradiance fall to $1/\mathrm{e}$?

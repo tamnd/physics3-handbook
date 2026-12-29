@@ -46,7 +46,7 @@ title: Solutions
 :::
 
 ::: solution exr:lim-water-resonance
-(a) In micrometres, $1/(n^2 - 1)$ is $1.243825$ at $1/\lambda^2 = 6.10567$, and $1.293797$ at $1/\lambda^2 = 2.32164$. The slope is $-0.049972/3.78403 = -0.0132059$, in $\mu\mathrm{m}^2$. The line meets the axis at $1/B = 1.293797 + 0.0132059 \times 2.32164 = 1.324456$, so $B = 0.75503$. Then $\lambda_0^2 = 0.0132059 \times 0.75503 = \qty{0.0099708}{\mu m^2}$, and $\lambda_0 = \qty{99.9}{nm}$.
+(a) In micrometres, $1/(n^2 - 1)$ is $1.243825$ at $1/\lambda^2 = 6.10567$, and $1.293797$ at $1/\lambda^2 = 2.32164$. The slope is $-0.049972/3.78403 = -0.0132060$, in $\mu\mathrm{m}^2$. The line meets the axis at $1/B = 1.293797 + 0.0132060 \times 2.32164 = 1.324456$, so $B = 0.75503$. Then $\lambda_0^2 = 0.0132060 \times 0.75503 = \qty{0.0099709}{\mu m^2}$, and $\lambda_0 = \qty{99.9}{nm}$.
 
 (b) At \qty{0.532}{\mu m}, $\lambda^2 = 0.283024$, and $n^2 = 1 + 0.75503 \times 0.283024/(0.283024 - 0.009971) = 1.78260$, so $n = 1.33514$. The measured value is $1.33538$. The model misses by three times as much as for N-BK7. Water has strong resonances in the infrared, near \qty{3}{\mu m}, which the model leaves out.
 
@@ -72,7 +72,7 @@ title: Solutions
 :::
 
 ::: solution exr:lim-x-ray
-(a) A unit of $\mathrm{SiO_2}$ has the mass $\qty{60.08}{g/mol}$. A cubic metre of glass holds $(2510/0.06008) \times 6.022 \times 10^{23} = 2.52 \times 10^{28}$ units, and so $N_\mathrm{e} = 30 \times 2.52 \times 10^{28} = \qty{7.55e29}{m^{-3}}$. Then $\omega_\mathrm{p} = \sqrt{N_\mathrm{e}e^2/(\varepsilon_0m_\mathrm{e})} = \qty{4.90e16}{rad/s}$.
+(a) A unit of $\mathrm{SiO_2}$ has the mass $\qty{60.08}{g/mol}$. A cubic metre of glass holds $(2510/0.06008) \times 6.022 \times 10^{23} = 2.516 \times 10^{28}$ units, and so $N_\mathrm{e} = 30 \times 2.516 \times 10^{28} = \qty{7.55e29}{m^{-3}}$. Then $\omega_\mathrm{p} = \sqrt{N_\mathrm{e}e^2/(\varepsilon_0m_\mathrm{e})} = \qty{4.90e16}{rad/s}$.
 
 (b) Far above every resonance, $\omega_0^2$ is negligible next to $\omega^2$, and the damping too. Then $\chi = -\omega_\mathrm{p}^2/\omega^2$, and $n = \sqrt{1 - \omega_\mathrm{p}^2/\omega^2} \approx 1 - \omega_\mathrm{p}^2/(2\omega^2)$. The X-rays have $\omega = 2\pi c/\lambda = \qty{1.223e19}{rad/s}$, so $\delta = 8.0 \times 10^{-6}$.
 

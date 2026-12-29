@@ -113,7 +113,7 @@ $$ n - 1 = \frac{\chi}{2} . $$ {#eq:lim-dilute-index}
 For small $\chi$, @eq:lim-index gives $n = \sqrt{1 + \chi} \approx 1 + \chi/2$, the same result. The sheet explains it. Every field in the sheet moves at $c$. The wave from the sheet lags the wave that drives it by a quarter period, and the sum of the two has a phase a little behind that of the driving wave (@fig:lim-sheet (b)). A thick piece of glass is many sheets, each adding a little delay to the wave that reaches it. The wave is slower because its phase is the sum of the old wave and the new ones.
 
 ::: figure fig:lim-sheet {fig=e3-13-sheet width=1}
-Why a sheet delays light. (a) A wave falls on a thin sheet of material. Its field shakes the electrons, and the moving charges send waves both ways, drawn thin. (b) The phasors just beyond the sheet. The incoming field $\tilde{E}_0$ is drawn along the real axis. The field of the sheet $\tilde{E}_\mathrm{s}$ lags it by a quarter turn, and is drawn at ten times its length. Their sum lags $\tilde{E}_0$ by the small angle $\omega\chi\Delta z/(2c)$.
+Why a sheet delays light. (a) A wave falls on a thin sheet of material. Its field shakes the electrons, and the moving charges send waves both ways, drawn thin. (b) The phasors close behind the sheet. The incoming field $\tilde{E}_0$ is drawn along the real axis. The field of the sheet $\tilde{E}_\mathrm{s}$ lags it by a quarter turn, and is drawn at ten times its length. Their sum lags $\tilde{E}_0$ by the small angle $\omega\chi\Delta z/(2c)$.
 :::
 
 Above the resonance the electrons move against the push, and $\chi$ is negative. Then the wave of the sheet leads, and the sum is ahead of the driving wave. So $n < 1$ above the resonance, as in @fig:lim-n-squared.

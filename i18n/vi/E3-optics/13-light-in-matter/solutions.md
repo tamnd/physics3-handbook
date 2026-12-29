@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/13-light-in-matter/solutions.md
-source_hash: "b2c9b5f3"
+source_hash: "a4a99f10"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lim-water-resonance
-(a) Tính theo micrômét, $1/(n^2 - 1)$ bằng $1{,}243825$ tại $1/\lambda^2 = 6{,}10567$, và bằng $1{,}293797$ tại $1/\lambda^2 = 2{,}32164$. Hệ số góc là $-0{,}049972/3{,}78403 = -0{,}0132059$, tính theo $\mu\mathrm{m}^2$. Đường thẳng cắt trục tại $1/B = 1{,}293797 + 0{,}0132059 \times 2{,}32164 = 1{,}324456$, nên $B = 0{,}75503$. Khi đó $\lambda_0^2 = 0{,}0132059 \times 0{,}75503 = \qty{0.0099708}{\mu m^2}$, và $\lambda_0 = \qty{99.9}{nm}$.
+(a) Tính theo micrômét, $1/(n^2 - 1)$ bằng $1{,}243825$ tại $1/\lambda^2 = 6{,}10567$, và bằng $1{,}293797$ tại $1/\lambda^2 = 2{,}32164$. Hệ số góc là $-0{,}049972/3{,}78403 = -0{,}0132060$, tính theo $\mu\mathrm{m}^2$. Đường thẳng cắt trục tại $1/B = 1{,}293797 + 0{,}0132060 \times 2{,}32164 = 1{,}324456$, nên $B = 0{,}75503$. Khi đó $\lambda_0^2 = 0{,}0132060 \times 0{,}75503 = \qty{0.0099709}{\mu m^2}$, và $\lambda_0 = \qty{99.9}{nm}$.
 
 (b) Tại \qty{0.532}{\mu m}, $\lambda^2 = 0{,}283024$, và $n^2 = 1 + 0{,}75503 \times 0{,}283024/(0{,}283024 - 0{,}009971) = 1{,}78260$, nên $n = 1{,}33514$. Giá trị đo được là $1{,}33538$. Mô hình lệch gấp ba lần so với N-BK7. Nước có những cộng hưởng mạnh trong vùng hồng ngoại, gần \qty{3}{\mu m}, mà mô hình bỏ qua.
 
@@ -76,7 +76,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lim-x-ray
-(a) Một đơn vị $\mathrm{SiO_2}$ có khối lượng mol $\qty{60.08}{g/mol}$. Một mét khối thủy tinh chứa $(2510/0{,}06008) \times 6{,}022 \times 10^{23} = 2{,}52 \times 10^{28}$ đơn vị, do đó $N_\mathrm{e} = 30 \times 2{,}52 \times 10^{28} = \qty{7.55e29}{m^{-3}}$. Khi đó $\omega_\mathrm{p} = \sqrt{N_\mathrm{e}e^2/(\varepsilon_0m_\mathrm{e})} = \qty{4.90e16}{rad/s}$.
+(a) Một đơn vị $\mathrm{SiO_2}$ có khối lượng mol $\qty{60.08}{g/mol}$. Một mét khối thủy tinh chứa $(2510/0{,}06008) \times 6{,}022 \times 10^{23} = 2{,}516 \times 10^{28}$ đơn vị, do đó $N_\mathrm{e} = 30 \times 2{,}516 \times 10^{28} = \qty{7.55e29}{m^{-3}}$. Khi đó $\omega_\mathrm{p} = \sqrt{N_\mathrm{e}e^2/(\varepsilon_0m_\mathrm{e})} = \qty{4.90e16}{rad/s}$.
 
 (b) Ở xa phía trên mọi cộng hưởng, $\omega_0^2$ không đáng kể so với $\omega^2$, và sự tắt dần cũng vậy. Khi đó $\chi = -\omega_\mathrm{p}^2/\omega^2$, và $n = \sqrt{1 - \omega_\mathrm{p}^2/\omega^2} \approx 1 - \omega_\mathrm{p}^2/(2\omega^2)$. Tia X có $\omega = 2\pi c/\lambda = \qty{1.223e19}{rad/s}$, nên $\delta = 8{,}0 \times 10^{-6}$.
 
