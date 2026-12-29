@@ -1,7 +1,7 @@
 ---
 title: Các bộ lấy mẫu tập hợp
 source: content/F6-data-analysis-for-physicists/05-markov-chain-monte-carlo/03-mcm-ensemble.md
-source_hash: "34f04740"
+source_hash: "dea1fb42"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Phép kiểm thử `TestJerk` cho 32 người đi xuất phát trong một đám
 | $q_0$ | $-0.149$ | 0,129 |
 | $j_0$ | $-1.08$ | 0,78 |
 
-Độ dời đã chuyển từ 0,0317 sang 0,0507, vì nó tương quan với $q_0$, và giờ đây $q_0$ được tự do đi dọc thung lũng. Khai triển tới $z^3$ còn thô ở $z = 0.5$, nên các con số này mô tả mô hình của khai triển chứ không phải vũ trụ. Một mục sau của chương này sẽ khớp mô hình đầy đủ của vũ trụ học chuẩn thay vào đó.
+Độ dời đã chuyển từ 0,0317 sang 0,0507, vì nó tương quan với $q_0$, và giờ đây $q_0$ được tự do đi dọc thung lũng. Khai triển tới $z^3$ còn thô ở $z = 0.5$, nên các con số này mô tả mô hình của khai triển chứ không phải vũ trụ. Bài thực hành của @sec:mcm-supernova-lab khớp mô hình đầy đủ của vũ trụ học chuẩn thay vào đó.
 
 ::: figure fig:mcm-valley {fig=f6-05-valley width=1}
 Một thung lũng dài: tập hợp đối đầu thuật toán Metropolis. Hậu nghiệm của $\Delta$, $q_0$ và $j_0$ từ 955 siêu tân tinh có dịch chuyển đỏ dưới $z = 0.5$, với các tiên nghiệm phẳng, trong đó $q_0$ và $j_0$ có hệ số tương quan $-0.960$. (a) Các chấm xám là 5600 điểm của tập hợp 32 người đi, trên mặt phẳng của $q_0$ và $j_0$. Đường màu nhấn là 2000 bước đầu tiên của một chuỗi Metropolis xuất phát từ trung bình, với các bước dọc theo trục bằng 0,4 lần $2.38/\sqrt{3}$ lần mỗi độ lệch chuẩn. (b) Bước nhảy bình phương trung bình của $j_0$ cho mỗi lần tính hậu nghiệm. Các chấm là các chuỗi Metropolis với năm cỡ bước, ghi kèm tỉ lệ chấp nhận bên cạnh mỗi chấm. Đường nét đứt là tập hợp, 0,0675.
