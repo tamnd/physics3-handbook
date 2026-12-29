@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-04-brayton-eta.py in Vietnamese.
+'ideal': 'lí tưởng'
+'each machine loses 10\,\%': 'mỗi máy mất 10\,\%'
+'OGT5-4000F': 'OGT5-4000F'
+? 'A graph of efficiency, from 0 to 0.8, against the pressure ratio, from 0 to 40. The solid curve, ideal, rises steeply from 0 at a ratio of 1 and bends over to about 0.65 at 40. The dashed curve, with losses, lies below it and rises more slowly, to about 0.45 at a ratio of 20 and 0.48 at 40. A dot at 20.1 and 0.41, the OGT5-4000F, lies a little below the dashed curve.'
+: 'Đồ thị hiệu suất, từ 0 đến 0,8, theo tỉ số áp suất, từ 0 đến 40. Đường liền, lí tưởng, tăng nhanh từ 0 ở tỉ số 1 rồi cong dần tới khoảng 0,65 ở 40. Đường nét đứt, có tổn hao, nằm bên dưới và tăng chậm hơn, tới khoảng 0,45 ở tỉ số 20 và 0,48 ở 40. Một chấm ở 20,1 và 0,41, ứng với OGT5-4000F, nằm hơi thấp hơn đường nét đứt.'

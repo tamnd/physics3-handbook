@@ -1,0 +1,7 @@
+# The labels of figs/B2/b2-04-improve.py in Vietnamese.
+'Carnot': 'Carnot'
+'10 MPa': '10 MPa'
+'25 MPa': '25 MPa'
+'designs of 2019': 'thiết kế năm 2019'
+? 'A graph of efficiency, from 0.3 to 0.7, against the temperature of the steam in degrees Celsius, from 350 to 700. A dashed curve, Carnot, rises from about 0.49 to about 0.66. Below it two solid curves rise gently: the curve for 10 megapascals from about 0.38 at 350 °C to about 0.43 at 675 °C, and the curve for 25 megapascals 0.02 to 0.03 higher, from 450 °C. Two dots at 566 °C and 593 °C, near 0.39 and 0.40, lie just below the 10 megapascal curve.'
+: 'Đồ thị hiệu suất, từ 0,3 đến 0,7, theo nhiệt độ của hơi nước tính bằng độ C, từ 350 đến 700. Một đường nét đứt, Carnot, tăng từ khoảng 0,49 lên khoảng 0,66. Bên dưới có hai đường liền tăng chậm: đường ứng với 10 megapascal tăng từ khoảng 0,38 ở 350 °C lên khoảng 0,43 ở 675 °C, còn đường ứng với 25 megapascal cao hơn từ 0,02 đến 0,03, bắt đầu từ 450 °C. Hai chấm ở 566 °C và 593 °C, gần 0,39 và 0,40, nằm ngay dưới đường 10 megapascal.'

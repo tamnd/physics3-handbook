@@ -1,0 +1,7 @@
+# The labels of figs/B2/b2-04-heat-split.py in Vietnamese.
+'warming': 'làm ấm'
+'the liquid': 'nước lỏng'
+'boiling': 'sôi'
+'superheat': 'quá nhiệt'
+? 'A graph of the temperature of the water in degrees Celsius, from 0 to 550, against the heat taken in, in kilojoules per kilogram, from 0 to 3200. The curve starts at 46 °C and climbs, bending over, to 311 °C at about 1200. It stays flat at 311 °C until about 2500, then climbs again to 500 °C at about 3200. The areas under the three parts are shaded in three tints and marked warming the liquid, 38 percent, boiling, 42 percent, and superheating, 20 percent.'
+: 'Đồ thị nhiệt độ của nước tính bằng độ C, từ 0 đến 550, theo nhiệt lượng đã nhận, tính bằng kilôjun trên kilôgam, từ 0 đến 3200. Đường cong bắt đầu ở 46 °C và đi lên, cong dần, tới 311 °C ở khoảng 1200. Nó nằm ngang ở 311 °C tới khoảng 2500, rồi lại đi lên tới 500 °C ở khoảng 3200. Các vùng dưới ba đoạn được tô bằng ba sắc màu và ghi làm ấm nước lỏng, 38 phần trăm, sôi, 42 phần trăm, và quá nhiệt, 20 phần trăm.'

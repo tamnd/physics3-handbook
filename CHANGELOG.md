@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- B2 chapter 4, "Heat engines and power plants", part 1 (en, vi) (Part of #192): the opening with the flows of heat in the coal plant of 650 MW of the NETL study (39 units of 100 to the grid, 48 to the cooling water, 13 up the stack), a prediction, and three sections. The Carnot limit: the three temperatures of a plant, the limit of the flame gas as it cools and the limit of the metal, the endoreversible efficiency, and real subcritical, supercritical and ultra-supercritical plants against these limits. The Rankine cycle: four machines in a loop, the work of the pump, the cycle on a temperature-entropy diagram from steam tables of the NIST WebBook (new data set `steam-tables`), the mean temperature of the heat (38, 42 and 20 percent of it to warm the liquid, boil it and superheat it), real machines, superheat, reheat and supercritical steam, and the step from the cycle to the plant. The Brayton cycle: compressor, burner and turbine, the efficiency $1 - r_p^{(1-\gamma)/\gamma}$ of the ideal cycle, a compressor that takes 41 percent of the work of the turbine, why the gas turbine runs hot, the OGT5-4000F at 41 percent, and the hot exhaust. 12 figures, 14 exercises with solutions, the moving figures `pwp-rankine` and `pwp-brayton`, the concepts `endoreversible-efficiency`, `rankine-cycle`, `pressure-ratio` and `brayton-cycle`, and the refs netl2019, iea2012hele and omterra2026ogt5.
+
 ## [0.1.32] - 2026-12-29
 
 ### Added

@@ -1,0 +1,7 @@
+# The labels of figs/B2/b2-04-ts.py in Vietnamese.
+'$q_\mathrm{out}$': '$q_\mathrm{out}$'
+'net work': 'công có ích'
+'Carnot': 'Carnot'
+'10 MPa': '10 MPa'
+? 'A temperature-entropy diagram. Temperature in kelvin runs up from 0 to 900, and entropy in kilojoules per kilogram per kelvin runs across from 0 to 9. A grey dome rises from the bottom left to a peak near 650 K and falls to the right. The cycle starts at point 1 on the left edge of the dome near 320 K. It goes up the left edge of the dome to about 584 K, straight across the dome, then curves up to point 3 at 773 K. From 3 it drops straight down to point 4 inside the dome and runs back left to 1. A dark band under the line from 4 to 1 marks the heat out; a lighter area inside the cycle sits on top of it. A dashed rectangle over the same entropy reaches from 319 K up to 773 K.'
+: 'Giản đồ nhiệt độ - entropy. Nhiệt độ tính bằng kelvin chạy lên từ 0 đến 900, entropy tính bằng kilôjun trên kilôgam trên kelvin chạy ngang từ 0 đến 9. Một vòm xám dâng lên từ góc dưới bên trái tới đỉnh gần 650 K rồi hạ xuống bên phải. Chu trình bắt đầu ở điểm 1 trên mép trái của vòm, gần 320 K. Nó đi lên theo mép trái của vòm tới khoảng 584 K, đi thẳng ngang qua vòm, rồi cong lên tới điểm 3 ở 773 K. Từ 3 nó rơi thẳng xuống điểm 4 bên trong vòm và chạy ngược sang trái về 1. Một dải sẫm dưới đường từ 4 về 1 đánh dấu nhiệt nhả ra; một vùng nhạt hơn bên trong chu trình nằm phía trên nó. Một hình chữ nhật nét đứt trên cùng khoảng entropy trải từ 319 K lên tới 773 K.'
