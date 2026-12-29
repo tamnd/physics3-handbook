@@ -3556,6 +3556,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the pitch of the screw axis'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the rate of precession in longitude; $\bar p$ its mean over a span of years'
@@ -10298,6 +10301,9 @@ symbols:
     meaning: the identity matrix
     volume: F3
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the inertia tensor'
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the dimension of electric current'
@@ -11296,6 +11302,9 @@ symbols:
     meaning: 'the image made by the first lens'
     volume: E3
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the irradiance of the first beam by itself'
@@ -12434,6 +12443,10 @@ symbols:
     macro: 'I_2'
     meaning: 'the irradiance of the second beam by itself'
     volume: E3
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
   - latex: '\Delta L_\mathrm{opt}'
     macro: '\Delta L_\mathrm{opt}'
     meaning: 'the difference of two optical path lengths'
@@ -14635,6 +14648,22 @@ symbols:
     macro: '\mathsf{R}'
     meaning: 'the matrix that turns the axes, $R_{ij} = \hat{\mathbf{e}}''_i\cdot\hat{\mathbf{e}}_j$'
     volume: F4
+    local:
+      - scope: M3
+        meaning: the rotation matrix from body axes to room axes
+  # M3 Analytical Mechanics, chapter 7
+  - latex: '\mathbf{s}'
+    macro: '\mathbf{s}'
+    meaning: 'the fixed coordinates of a point of the body in body axes'
+    volume: M3
+  - latex: '\mathsf{W}'
+    macro: '\mathsf{W}'
+    meaning: 'the antisymmetric matrix $\dot{\mathsf{R}}\mathsf{R}^\mathsf{T}$'
+    volume: M3
+  - latex: '\boldsymbol\omega_\mathrm{rel}'
+    macro: '\boldsymbol\omega_\mathrm{rel}'
+    meaning: 'the angular velocity of a body relative to a turning frame'
+    volume: M3
   - latex: 'T_{ij}'
     macro: 'T_{ij}'
     meaning: 'the components of a tensor $\mathsf{T}$ of rank 2'
@@ -14647,6 +14676,28 @@ symbols:
     macro: 'I_{ij}'
     meaning: 'the inertia tensor $\mathsf{I}$'
     volume: F4
+    local:
+      - scope: M3
+        meaning: the entry of $\mathsf{I}$ in row $i$ and column $j$
+  - latex: '\mathsf{I}_\mathrm{b}'
+    macro: '\mathsf{I}_\mathrm{b}'
+    meaning: 'the inertia tensor in body axes'
+    concept: inertia-tensor
+    volume: M3
+  - latex: 'I_3'
+    macro: 'I_3'
+    meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
+    concept: principal-moments-of-inertia
+    volume: M3
+  - latex: '\mathbf{d}'
+    macro: '\mathbf{d}'
+    meaning: 'the place of the centre of mass seen from the point $O$'
+    volume: M3
+  - latex: 'I^O_{ij}'
+    macro: 'I^O_{ij}'
+    meaning: 'the entries of the inertia tensor about the point $O$'
+    concept: inertia-tensor
+    volume: M3
   - latex: 'I_{\hat{n}}'
     macro: 'I_{\hat{n}}'
     meaning: 'the moment of inertia about the line $\hat{\mathbf{n}}$'
