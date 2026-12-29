@@ -42,7 +42,7 @@ reviewed_by: ""
 
 (b) $\hbar\omega_0 = \qty{4.36e-18}{J}$, tức là \qty{27.2}{eV}. Giá trị này gấp đôi năng lượng cần để giải phóng electron, \qty{13.6}{eV}.
 
-(c) Vạch Lyman $\alpha$ có năng lượng phôtôn $hc/\lambda = \qty{10.2}{eV}$. Mô hình đặt cộng hưởng cao hơn 2,67 lần về tần số. Quả cầu Thomson là bức tranh sai về nguyên tử hiđrô, vì electron của nó không nằm trong một đám mây điện tích dương. Dù vậy, mô hình vẫn cho đúng bậc độ lớn và đúng vùng tử ngoại xa.
+(c) Vạch Lyman $\alpha$ có năng lượng photon $hc/\lambda = \qty{10.2}{eV}$. Mô hình đặt cộng hưởng ở tần số gấp 2,67 lần. Quả cầu Thomson là bức tranh sai về nguyên tử hiđrô, vì electron của nó không nằm trong một đám mây điện tích dương. Dù vậy, mô hình vẫn cho đúng bậc độ lớn và đúng vùng tử ngoại xa.
 :::
 
 ::: answer exr:lim-water-resonance

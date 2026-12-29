@@ -154,7 +154,7 @@ Over the visible range the line of @eq:lim-straight fits N-BK7 well. Between \qt
 One resonance against the glass N-BK7. (a) $1/(n^2 - 1)$ against $1/\lambda^2$, from the SCHOTT formula for \qty{0.3}{\mu m} to \qty{2.5}{\mu m}. The straight line of @eq:lim-straight goes through the F and C lines. At small $1/\lambda^2$, in the infrared, the measured curve rises above the line. (b) The index of the one-resonance model, $n_\mathrm{one}$, minus the SCHOTT index $n$. It stays within $\pm 4 \times 10^{-4}$ in the visible band, and grows to $0.006$ at \qty{1550}{nm}.
 :::
 
-The model fails for four reasons, and each of them points to physics beyond this chapter.
+The model fails for four reasons, and most of them point to physics beyond this chapter.
 
 - A glass has several resonances. SCHOTT fits N-BK7 with three: two in the ultraviolet, near \qty{77}{nm} and \qty{141}{nm}, and one in the infrared near \qty{10}{\mu m} [@schott2014nbk7]. The infrared one comes from the vibrations of the atoms themselves. They are heavy, so they swing slowly. Below its frequency this resonance pulls the index up, and above it, in the near infrared, it pulls the index down. The one-term model has no such term, so it is too high at \qty{1550}{nm}.
 - One resonance stands for many. The ultraviolet absorption of glass is a broad band, made of many transitions. The fitted $\lambda_0$ is a kind of average over them.

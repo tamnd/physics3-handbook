@@ -11,9 +11,10 @@
    over w +- 0.0005 (one sided at the ends of the range).
    The sentence says band where 1 + chi' < 0 (the band of reflection), anomalous where dn/dw < 0 (n falls as the
    frequency rises), normal below the resonance (w < 1), above elsewhere (n below 1 and rising).
-   (a) n (solid) and kappa (dashed) against w from 0 to 2, from 0 to 3 on the page: a curve above 3 is cut at the top
-   line. (b) R from 0 to 1. Both are sampled at 801 points, 0.0025 in w. A thin line marks n = 1, and the marker is
-   an upright line through both plots with a dot on each curve.
+   (a) n (solid) and kappa (dashed) against w from 0 to 2, from 0 to 3 on the page: a curve breaks where it crosses 3
+   and comes back where it falls below 3, and the readouts give the values above. (b) R from 0 to 1. Both are
+   sampled at 801 points, 0.0025 in w. A thin line marks n = 1, and the marker is an upright line through both
+   plots with a dot on each curve (none for a value above 3).
    At the start values, p = 0.6, g = 0.1, the plots are the still figure e3-13-complex-index. */
 phbFigure("lim-oscillator", (function () {
   "use strict";
@@ -23,7 +24,7 @@ phbFigure("lim-oscillator", (function () {
   var BB = 280, BT = 190, BY = BB - BT;                     // (b): 0 to 1
   var WORDS = {
     en: { a: "(a) index and extinction index", b: "(b) reflectance" },
-    vi: { a: "(a) chiết suất và chỉ số tắt", b: "(b) hệ số phản xạ" },
+    vi: { a: "(a) chiết suất và hệ số tắt", b: "(b) độ phản xạ" },
   };
 
   function f(x) { return Number(x).toFixed(2); }
@@ -94,16 +95,36 @@ phbFigure("lim-oscillator", (function () {
     // the legend of (a)
     out.push(ln("path", 300, 42, 318, 42, ' style="stroke-width:1.2"'), tx("num", 322, 45.5, it("n")));
     out.push(ln("alt", 340, 42, 358, 42), tx("num", 362, 45.5, it("κ")));
-    // the curves
-    var pn = [], pk = [], pr = [];
+    // the curves; n and kappa break where they leave the top of plot (a), at 3
+    var us = [], ns = [], ks = [], pr = [];
     for (j = 0; j <= 800; j++) {
-      var u = j / 400, s = index(m.p, m.g, u), x = f(X(u));
-      pn.push(x + "," + f(YA(s.n)));
-      pk.push(x + "," + f(YA(s.k)));
-      pr.push(x + "," + f(YB(refl(s.n, s.k))));
+      var u = j / 400, s = index(m.p, m.g, u);
+      us.push(u); ns.push(s.n); ks.push(s.k);
+      pr.push(f(X(u)) + "," + f(YB(refl(s.n, s.k))));
     }
-    out.push('<polyline class="alt" points="' + pk.join(" ") + '"/>');
-    out.push('<polyline class="path" style="stroke-width:1.2" points="' + pn.join(" ") + '"/>');
+    function pieces(ys, cls) {
+      var run = [], i, q;
+      function flush() {
+        if (run.length > 1) out.push('<polyline class="' + cls + '" points="' + run.join(" ") + '"/>');
+        run = [];
+      }
+      for (i = 0; i < ys.length; i++) {
+        if (ys[i] <= 3) {
+          if (i > 0 && ys[i - 1] > 3) {
+            q = (ys[i - 1] - 3) / (ys[i - 1] - ys[i]);
+            run.push(f(X(us[i - 1] + q * (us[i] - us[i - 1]))) + "," + f(YA(3)));
+          }
+          run.push(f(X(us[i])) + "," + f(YA(ys[i])));
+        } else if (i > 0 && ys[i - 1] <= 3) {
+          q = (3 - ys[i - 1]) / (ys[i] - ys[i - 1]);
+          run.push(f(X(us[i - 1] + q * (us[i] - us[i - 1]))) + "," + f(YA(3)));
+          flush();
+        }
+      }
+      flush();
+    }
+    pieces(ks, "alt");
+    pieces(ns, 'path" style="stroke-width:1.2');
     out.push('<polyline class="path" style="stroke-width:1.2" points="' + pr.join(" ") + '"/>');
     // the marker
     var xm = X(m.w);

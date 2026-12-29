@@ -77,7 +77,7 @@ The full width $\gamma$ of the line is, in wavelength, $\lambda_0^2\gamma/(2\pi 
 $$ n - 1 \approx \frac{\omega_\mathrm{p}^2}{4\omega_0\Delta} = 4.6 \times 10^{-6} , \qquad \kappa \approx \kappa_\mathrm{max}\,\frac{\gamma^2}{4\Delta^2} = 4.2 \times 10^{-9} . $$
 For this light the irradiance falls to $1/\mathrm{e}$ only over $\lambda/(4\pi\kappa) = \qty{11}{m}$.
 
-*Check.* Away from the line $n - 1$ falls as $1/\Delta$, but $\kappa$ falls as $1/\Delta^2$. So \qty{1}{nm} from the line the gas is clear over metres, and its value of $n - 1$ is still about two thousandths of that at the line.
+*Check.* Away from the line $n - 1$ falls as $1/\Delta$, but $\kappa$ falls as $1/\Delta^2$. So \qty{1}{nm} from the line the gas is clear over metres, and its value of $n - 1$ is still about two thousandths of its largest value.
 :::
 
 The example shows why a clear material can still bend light. Away from a resonance the absorption dies out much faster than the change of the index. Glass in the visible lies far from all its resonances, so it is clear, yet $n - 1 \approx 0.5$.

@@ -20,7 +20,7 @@ title: Summary
 - In a material with the extinction index $\kappa$ the amplitude falls as $\mathrm{e}^{-\kappa k_0z}$. The irradiance falls as $\mathrm{e}^{-\alpha_\mathrm{a}z}$, with the absorption coefficient $\alpha_\mathrm{a} = 4\pi\kappa/\lambda$.
 - Near a line of a dilute gas, $\kappa$ is a Lorentzian of full width $\gamma$ and top $\kappa_\mathrm{max} = \omega_\mathrm{p}^2/(2\omega_0\gamma)$. The index has its extremes $1 \pm \kappa_\mathrm{max}/2$ at the half-height points.
 - Where $n$ rises with the frequency, the dispersion is normal. Inside the full width of the line $n$ falls as the frequency rises, and the dispersion is anomalous. Anomalous dispersion happens only where the absorption is strong.
-- Away from a line $n - 1$ falls as $1/\Delta$, and $\kappa$ as $1/\Delta^2$. A model gas \qty{1}{nm} from its line is clear over \qty{11}{m}, but its value of $n - 1$ is still two thousandths of that at the line.
+- Away from a line $n - 1$ falls as $1/\Delta$, and $\kappa$ as $1/\Delta^2$. A model gas \qty{1}{nm} from its line is clear over \qty{11}{m}, but its value of $n - 1$ is still two thousandths of its largest value.
 - In a dense material, $n^2 = [\sqrt{(1 + \chi')^2 + \chi''^2} + 1 + \chi']/2$ and $\kappa^2 = [\sqrt{(1 + \chi')^2 + \chi''^2} - 1 - \chi']/2$. Above a strong resonance lies a band that reflects much of the light.
 - The absorbed power per unit volume is $\tfrac12\varepsilon_0\omega\chi''E_0^2$. The relations of Kramers and Kronig tie $\chi'$ to $\chi''$, so a material that bends light must absorb somewhere. Glass bends visible light because it absorbs in the ultraviolet and the infrared.
 

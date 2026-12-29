@@ -1,7 +1,7 @@
 ---
 title: Tán sắc và hấp thụ gần cộng hưởng
 source: content/E3-optics/13-light-in-matter/02-lim-resonance.md
-source_hash: "1fe0673e"
+source_hash: "e03be34a"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,11 +77,11 @@ Tại vạch
 $$ \kappa_\mathrm{max} = \frac{\omega_\mathrm{p}^2}{2\omega_0\gamma} = 4{,}98 \times 10^{-3} . $$
 Theo @eq:lim-alpha, độ rọi năng lượng giảm còn $1/\mathrm{e}$ sau $1/\alpha_\mathrm{a} = \lambda_0/(4\pi\kappa_\mathrm{max}) = \qty{9.4}{\mu m}$. Giá trị lớn nhất của $n - 1$ là $\kappa_\mathrm{max}/2 = 2{,}49 \times 10^{-3}$.
 
-Tính theo bước sóng, độ rộng toàn phần $\gamma$ của vạch là $\lambda_0^2\gamma/(2\pi c) = \qty{0.0018}{nm}$. Ánh sáng ở $\lambda = \qty{590.0}{nm}$ có $\Delta = \omega_0 - 2\pi c/\lambda = \qty{5.42e12}{s^{-1}}$, lớn hơn năm trăm lần $\gamma$. Khi đó $4\Delta^2$ lớn hơn nhiều so với $\gamma^2$, và @eq:lim-line cho
+Tính theo bước sóng, độ rộng toàn phần $\gamma$ của vạch là $\lambda_0^2\gamma/(2\pi c) = \qty{0.0018}{nm}$. Ánh sáng ở $\lambda = \qty{590.0}{nm}$ có $\Delta = \omega_0 - 2\pi c/\lambda = \qty{5.42e12}{s^{-1}}$, gấp hơn năm trăm lần $\gamma$. Khi đó $4\Delta^2$ lớn hơn nhiều so với $\gamma^2$, và @eq:lim-line cho
 $$ n - 1 \approx \frac{\omega_\mathrm{p}^2}{4\omega_0\Delta} = 4{,}6 \times 10^{-6} , \qquad \kappa \approx \kappa_\mathrm{max}\,\frac{\gamma^2}{4\Delta^2} = 4{,}2 \times 10^{-9} . $$
 Với ánh sáng này, độ rọi năng lượng chỉ giảm còn $1/\mathrm{e}$ sau $\lambda/(4\pi\kappa) = \qty{11}{m}$.
 
-*Kiểm tra.* Ở xa vạch, $n - 1$ giảm theo $1/\Delta$, còn $\kappa$ giảm theo $1/\Delta^2$. Vì vậy ở cách vạch \qty{1}{nm}, chất khí trong suốt trên quãng dài hàng mét, trong khi $n - 1$ vẫn bằng khoảng hai phần nghìn giá trị tại vạch.
+*Kiểm tra.* Ở xa vạch, $n - 1$ giảm theo $1/\Delta$, còn $\kappa$ giảm theo $1/\Delta^2$. Vì vậy ở cách vạch \qty{1}{nm}, chất khí trong suốt trên quãng dài hàng mét, trong khi $n - 1$ vẫn bằng khoảng hai phần nghìn giá trị lớn nhất của nó.
 :::
 
 Ví dụ cho thấy vì sao một vật trong suốt vẫn có thể làm lệch ánh sáng. Ở xa cộng hưởng, sự hấp thụ mất đi nhanh hơn nhiều so với độ thay đổi của chiết suất. Trong vùng nhìn thấy, thủy tinh ở xa mọi cộng hưởng của nó, nên nó trong suốt, nhưng vẫn có $n - 1 \approx 0{,}5$.
@@ -96,7 +96,7 @@ $$ n^2 = \frac{\sqrt{\left(1 + \chi'\right)^2 + \chi''^2} + 1 + \chi'}{2} , \qqu
 @fig:lim-complex-index vẽ $n$ và $\kappa$ cho một cộng hưởng mạnh và rộng. Dạng đồ thị giống dạng của vạch trong chất khí loãng, nhưng bị lệch về một phía. Chiết suất lên cao hơn hẳn 1 dưới cộng hưởng và xuống thấp hơn hẳn 1 trên cộng hưởng. Hệ số tắt đạt đỉnh hơi cao hơn $\omega_0$ một chút. Trên cộng hưởng có một dải trong đó $1 + \chi' < 0$. Ở đó $n$ nhỏ và $\kappa$ lớn, nên vật phản xạ phần lớn ánh sáng, như @eq:frs-normal-rt đã làm với chiết suất thực. Với chiết suất phức, độ phản xạ khi ánh sáng từ không khí tới vuông góc trở thành $R = |(\tilde{n} - 1)/(\tilde{n} + 1)|^2$.
 
 ::: figure fig:lim-complex-index {fig=e3-13-complex-index width=1 interactive=lim-oscillator}
-Một vật đặc có một cộng hưởng, $\omega_\mathrm{p} = 0{,}6\,\omega_0$ và $\gamma = 0{,}1\,\omega_0$, theo @eq:lim-dense. (a) Chiết suất $n$ (nét liền) và hệ số tắt $\kappa$ (nét đứt). Ở rất thấp dưới cộng hưởng, $n = \sqrt{1{,}36} = 1{,}17$. Chiết suất tăng tới 1,80 ở $0{,}96\,\omega_0$ và giảm còn 0,42 ở $1{,}14\,\omega_0$, còn $\kappa$ đạt đỉnh 1,28 gần $1{,}02\,\omega_0$. (b) Độ phản xạ khi ánh sáng từ không khí tới vuông góc. Nó tăng từ 0,01 lên 0,32 trong dải nằm trên cộng hưởng. Trong hình động, hãy thay đổi $\omega_\mathrm{p}$ và $\gamma$ để thấy dải phản xạ rộng ra và các đỉnh nhọn lên.
+Một vật đặc có một cộng hưởng, $\omega_\mathrm{p} = 0{,}6\,\omega_0$ và $\gamma = 0{,}1\,\omega_0$, theo @eq:lim-dense. (a) Chiết suất $n$ (nét liền) và hệ số tắt $\kappa$ (nét đứt). Ở xa phía dưới cộng hưởng, $n = \sqrt{1{,}36} = 1{,}17$. Chiết suất tăng tới 1,80 ở $0{,}96\,\omega_0$ và giảm còn 0,42 ở $1{,}14\,\omega_0$, còn $\kappa$ đạt đỉnh 1,28 gần $1{,}02\,\omega_0$. (b) Độ phản xạ khi ánh sáng từ không khí tới vuông góc. Nó tăng từ 0,01 lên 0,32 trong dải nằm trên cộng hưởng. Trong hình động, hãy thay đổi $\omega_\mathrm{p}$ và $\gamma$ để thấy dải phản xạ rộng ra và các đỉnh nhọn lên.
 :::
 
 Khi $\gamma$ tiến tới không, dải này trải từ $\omega_0$ đến $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, tức dải xám của @fig:lim-n-squared. Ở đó $\tilde{n}$ là số thuần ảo, và một bài tập sẽ chỉ ra rằng toàn bộ ánh sáng bị phản xạ. Khi có tắt dần, dải này chỉ phản xạ một phần ánh sáng, phần còn lại bị hấp thụ ở gần bề mặt.

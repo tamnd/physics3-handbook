@@ -33,7 +33,7 @@ Chương này dùng dao động cưỡng bức của M2, điện môi của E1, 
 
 ::: check chk:lim-ready
 1. Một dao động tử tắt dần có tần số riêng $\omega_0$ và hệ số tắt dần $\gamma$ được cưỡng bức ở tần số $\omega$. Viết biên độ phức của nó khi lực là $F_0\cos\omega t$. (M2, @eq:rsn-complex-amplitude)
-2. Với dao động tử ở câu 1, chuyển động trễ pha bao nhiêu so với lực khi tần số rất thấp hơn tần số cộng hưởng, khi đúng bằng tần số cộng hưởng, và khi rất cao hơn nó? (M2, @eq:rsn-lag)
+2. Với dao động tử ở câu 1, chuyển động trễ pha bao nhiêu so với lực khi tần số thấp hơn nhiều so với tần số cộng hưởng, khi đúng bằng tần số cộng hưởng, và khi tần số cao hơn nhiều so với tần số cộng hưởng? (M2, @eq:rsn-lag)
 3. Đường cong công suất trung bình của một dao động tử cưỡng bức rộng bao nhiêu, tính từ điểm nửa công suất này đến điểm nửa công suất kia? (M2, @eq:rsn-width)
 4. Một điện trường \qty{1.0e4}{V/m} tác dụng lên một điện môi có độ cảm điện $\chi = 1{,}25$. Tìm vectơ phân cực của điện môi. (E1, @eq:cap-chi)
 5. Tìm môđun và acgumen của số phức $1/(3 + 4\mathrm{i})$. (M2, @sec:rsn-driven)

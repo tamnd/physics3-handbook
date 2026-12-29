@@ -1,7 +1,7 @@
 ---
 title: Electron gắn với lò xo
 source: content/E3-optics/13-light-in-matter/01-lim-lorentz.md
-source_hash: "2d777217"
+source_hash: "12c2ae4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,11 +49,11 @@ $$ \tilde{x} = -\frac{e}{m_\mathrm{e}}\,\frac{\tilde{E}}{\omega_0^2 - \omega^2 +
 
 Đây là @eq:rsn-complex-amplitude với $F_0 = -e\tilde{E}$. @fig:lim-response vẽ độ lớn và pha của nó. Có ba khoảng tần số cần xét.
 
-Khi tần số rất thấp hơn tần số cộng hưởng, $\omega \ll \omega_0$, biểu thức trong ngoặc gần bằng $\omega_0^2$. Khi đó $\tilde{x} \approx -e\tilde{E}/k_\mathrm{s}$, đúng bằng độ giãn của lò xo dưới một lực không đổi. Electron theo kịp trường ngay tức thì, và chuyển động theo chiều lực đẩy nó.
+Khi tần số thấp hơn nhiều so với tần số cộng hưởng, $\omega \ll \omega_0$, biểu thức trong ngoặc gần bằng $\omega_0^2$. Khi đó $\tilde{x} \approx -e\tilde{E}/k_\mathrm{s}$, đúng bằng độ giãn của lò xo dưới một lực không đổi. Electron theo kịp trường ngay tức thì, và chuyển động theo chiều lực đẩy nó.
 
 Gần cộng hưởng, $\omega \approx \omega_0$, biểu thức trong ngoặc chỉ còn $\mathrm{i}\gamma\omega$. Dao động có biên độ lớn và trễ một phần tư chu kì so với lực. M2 đã chỉ ra rằng khi đó dao động tử nhận công suất lớn nhất từ lực cưỡng bức (@sec:rsn-power).
 
-Khi tần số rất cao hơn tần số cộng hưởng, $\omega \gg \omega_0$, biểu thức trong ngoặc gần bằng $-\omega^2$. Khi đó $\tilde{x} \approx e\tilde{E}/(m_\mathrm{e}\omega^2)$. Lò xo không còn tác dụng, và electron chuyển động như một điện tích tự do. Nó trễ nửa chu kì so với lực, nên chuyển động ngược chiều lực đẩy.
+Khi tần số cao hơn nhiều so với tần số cộng hưởng, $\omega \gg \omega_0$, biểu thức trong ngoặc gần bằng $-\omega^2$. Khi đó $\tilde{x} \approx e\tilde{E}/(m_\mathrm{e}\omega^2)$. Lò xo không còn tác dụng, và electron chuyển động như một điện tích tự do. Nó trễ nửa chu kì so với lực, nên chuyển động ngược chiều lực đẩy.
 
 ::: figure fig:lim-response {fig=e3-13-response width=1}
 Dao động ổn định theo @eq:lim-steady với $\gamma = 0{,}1\,\omega_0$. (a) Biên độ, tính theo đơn vị độ giãn tĩnh $eE_0/k_\mathrm{s}$. (b) Độ trễ pha của chuyển động so với lực $-eE$. Dải màu đánh dấu ánh sáng nhìn thấy từ \qty{700}{nm} đến \qty{400}{nm} khi cộng hưởng ở \qty{97.5}{nm}, như đã tìm cho thủy tinh N-BK7 trong @ex:lim-bk7-resonance. Ở đó biên độ chỉ lớn hơn độ giãn tĩnh từ 2 đến 6 phần trăm, và dao động đồng bộ với lực.
@@ -126,7 +126,7 @@ Trên tần số cộng hưởng, các electron chuyển động ngược chiề
 
 Phổ của thủy tinh được cho theo bước sóng. Viết $\omega = 2\pi c/\lambda$ và $\omega_0 = 2\pi c/\lambda_0$, với $\lambda$ và $\lambda_0$ là bước sóng trong chân không. Chia cả tử và mẫu của phân thức trong @eq:lim-index cho $\omega_0^2$. Vì $\omega/\omega_0 = \lambda_0/\lambda$, ta có
 $$ n^2 - 1 = \frac{B}{1 - \lambda_0^2/\lambda^2} = \frac{B\lambda^2}{\lambda^2 - \lambda_0^2} , \qquad B = \frac{\omega_\mathrm{p}^2}{\omega_0^2} . $$ {#eq:lim-one-term}
-Số $B$ là cường độ của cộng hưởng. Lật ngược @eq:lim-one-term:
+Số $B$ là độ mạnh của cộng hưởng. Lật ngược @eq:lim-one-term:
 $$ \frac{1}{n^2 - 1} = \frac{1}{B} - \frac{\lambda_0^2}{B}\,\frac{1}{\lambda^2} . $$ {#eq:lim-straight}
 Vẽ $1/(n^2 - 1)$ theo $1/\lambda^2$, mô hình cho một đường thẳng. Đường thẳng cắt trục tung tại $1/B$, và có hệ số góc $-\lambda_0^2/B$. Hai chiết suất đo được xác định đường thẳng, và do đó xác định $B$ và $\lambda_0$.
 
@@ -146,7 +146,7 @@ nên $n_\mathrm{d} = 1{,}51672$.
 *Kiểm tra.* SCHOTT cho $n_\mathrm{d} = 1{,}51680$. Mô hình lệch $8 \times 10^{-5}$, bằng độ thay đổi của chiết suất trên khoảng \qty{2}{nm} bước sóng. SCHOTT cho bước sóng trong không khí. Nếu dùng bước sóng trong chân không, $\lambda_0$ thay đổi chưa tới \qty{0.04}{nm}.
 :::
 
-Cộng hưởng của N-BK7 nằm ở $\omega_0 = 2\pi c/\lambda_0 = \qty{1.93e16}{rad/s}$, ứng với năng lượng phôtôn $\hbar\omega_0$ bằng \qty{12.7}{eV}. Từ cường độ cộng hưởng ta có $\omega_\mathrm{p} = \sqrt{B}\,\omega_0 = \qty{2.17e16}{rad/s}$. Theo @eq:lim-chi, $N_\mathrm{e} = \varepsilon_0m_\mathrm{e}\omega_\mathrm{p}^2/e^2 = \qty{1.48e29}{m^{-3}}$.
+Cộng hưởng của N-BK7 nằm ở $\omega_0 = 2\pi c/\lambda_0 = \qty{1.93e16}{rad/s}$, ứng với năng lượng photon $\hbar\omega_0$ bằng \qty{12.7}{eV}. Từ độ mạnh của cộng hưởng ta có $\omega_\mathrm{p} = \sqrt{B}\,\omega_0 = \qty{2.17e16}{rad/s}$. Theo @eq:lim-chi, $N_\mathrm{e} = \varepsilon_0m_\mathrm{e}\omega_\mathrm{p}^2/e^2 = \qty{1.48e29}{m^{-3}}$.
 
 Số electron đó có hợp lí không? Coi N-BK7 như silica, $\mathrm{SiO_2}$, có khối lượng riêng \qty{2510}{kg/m^3}. Khi đó một mét khối chứa $2{,}52 \times 10^{28}$ đơn vị $\mathrm{SiO_2}$. Mỗi đơn vị có 16 electron lớp ngoài, 4 từ silic và 6 từ mỗi nguyên tử ôxi, nên có $4{,}0 \times 10^{29}$ electron trong một mét khối. Mô hình cần 0,37 số electron đó. Bậc độ lớn đúng, một dấu hiệu tốt cho một mô hình đơn sơ như vậy.
 
@@ -158,7 +158,7 @@ Trong vùng nhìn thấy, đường thẳng của @eq:lim-straight khớp tốt 
 Một cộng hưởng so với thủy tinh N-BK7. (a) $1/(n^2 - 1)$ theo $1/\lambda^2$, từ công thức của SCHOTT cho khoảng \qty{0.3}{\mu m} đến \qty{2.5}{\mu m}. Đường thẳng của @eq:lim-straight đi qua vạch F và vạch C. Ở $1/\lambda^2$ nhỏ, trong vùng hồng ngoại, đường cong đo được nằm cao hơn đường thẳng. (b) Chiết suất của mô hình một cộng hưởng, $n_\mathrm{one}$, trừ chiết suất $n$ của SCHOTT. Hiệu này nằm trong khoảng $\pm 4 \times 10^{-4}$ ở vùng nhìn thấy, và tăng tới $0{,}006$ ở \qty{1550}{nm}.
 :::
 
-Mô hình sai vì bốn lí do, và mỗi lí do dẫn tới phần vật lí nằm ngoài chương này.
+Mô hình sai vì bốn lí do, và phần lớn trong số đó dẫn tới phần vật lí nằm ngoài chương này.
 
 - Thủy tinh có nhiều cộng hưởng. SCHOTT khớp N-BK7 bằng ba cộng hưởng: hai trong vùng tử ngoại, gần \qty{77}{nm} và \qty{141}{nm}, và một trong vùng hồng ngoại gần \qty{10}{\mu m} [@schott2014nbk7]. Cộng hưởng hồng ngoại sinh ra từ dao động của chính các nguyên tử. Nguyên tử nặng, nên dao động chậm. Dưới tần số của nó, cộng hưởng này kéo chiết suất lên, còn trên tần số đó, ở vùng hồng ngoại gần, nó kéo chiết suất xuống. Mô hình một số hạng không có số hạng này, nên cho giá trị quá cao ở \qty{1550}{nm}.
 - Một cộng hưởng đại diện cho nhiều cộng hưởng. Sự hấp thụ tử ngoại của thủy tinh là một dải rộng, gồm nhiều chuyển dời. Giá trị $\lambda_0$ khớp được là một kiểu trung bình của chúng.
@@ -181,6 +181,6 @@ $$ x_0 = \frac{eE_0}{m_\mathrm{e}\left(\omega_0^2 - \omega^2\right)} = \qty{4.2e
 ::: check chk:lim-lorentz
 1. Một vật có một cộng hưởng duy nhất, ở \qty{100}{nm}. Chiết suất của nó ở \qty{500}{nm} lớn hơn hay nhỏ hơn 1? Chiết suất ở \qty{400}{nm} hay ở \qty{600}{nm} lớn hơn?
 2. Một chất khí bị nén tới khối lượng riêng gấp đôi ở nhiệt độ không đổi. $n - 1$ thay đổi theo hệ số nào?
-3. Ánh sáng có tần số rất cao hơn mọi tần số cộng hưởng chiếu vào thủy tinh. Electron chuyển động theo chiều lực đẩy của trường hay ngược lại? $n$ lớn hơn hay nhỏ hơn 1?
+3. Ánh sáng có tần số cao hơn nhiều so với mọi tần số cộng hưởng chiếu vào thủy tinh. Electron chuyển động theo chiều lực đẩy của trường hay ngược lại? $n$ lớn hơn hay nhỏ hơn 1?
 4. Dùng các giá trị của @ex:lim-bk7-resonance để tìm chiết suất của N-BK7 ở \qty{1550}{nm} theo @eq:lim-one-term.
 :::

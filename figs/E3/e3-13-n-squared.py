@@ -3,7 +3,8 @@
 n^2 = 1 + 1/(1 - w^2) against w = omega/omega_0 from 0 to 3, drawn from -4 to 5 (each branch cut where it leaves that
 range). A thin line marks n^2 = 0, a dashed line n^2 = 1 (the vacuum) and another w = 1 (the resonance,
 where n^2 has a pole). A grey band from w = 1 to sqrt(2) = sqrt(1 + omega_p^2/omega_0^2) marks n^2 < 0, with the word
-"reflected". Asserted: n^2 = 2 at w = 0, n^2 = 0 at w = sqrt(2), 0 < n^2 < 1 above it, and n^2 -> 1 (0.875 at w = 3).
+"reflected" on a leader line to the right of the band. Asserted: n^2 = 2 at w = 0, n^2 = 0 at w = sqrt(2),
+0 < n^2 < 1 above it, and n^2 -> 1 (0.875 at w = 3).
 The texts n^2 > 1 and n < 1 stand by the two branches.
 """
 
@@ -51,6 +52,7 @@ def n_squared(c):
     c.segment(f(1, Y0), f(1, Y1), color="muted", width=style.CTRL, dash="dashed")
     f.curve((LOW, n2(LOW)), color="accent", width=style.CURVE)
     f.curve((HIGH, n2(HIGH)), color="accent", width=style.CURVE)
-    c.label(f((1 + EDGE) / 2, 3.0), "reflected", pos="center", size="small", math=False)
+    c.segment(f(1.25, 3.0), f(1.72, 3.6), color="ink", width=style.CTRL)          # a leader line out of the band
+    c.text(f(1.72, 3.6), "reflected", pos="right", gap=2)
     c.label(f(0.3, 2.9), r"n^2 > 1", pos="center")
     c.label(f(2.4, 0.45), r"n < 1", pos="center")

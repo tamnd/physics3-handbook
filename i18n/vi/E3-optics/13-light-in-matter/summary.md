@@ -1,17 +1,17 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/13-light-in-matter/summary.md
-source_hash: "47b297c6"
+source_hash: "4ec9f2ea"
 translator: agent
 reviewed_by: ""
 ---
 
-- Một lăng kính N-BK7 có góc chiết quang $60^\circ$ làm lệch ánh sáng xanh lam \qty{486}{nm} một góc $39{,}14^\circ$ và ánh sáng đỏ \qty{656}{nm} một góc $38{,}43^\circ$. Một tấm dày \qty{10}{mm} cho qua hơn \qty{99}{\%} ánh sáng ở \qty{400}{nm}, nhưng chỉ \qty{30}{\%} ở \qty{300}{nm}.
+- Một lăng kính N-BK7 có góc chiết quang $60^\circ$ làm lệch ánh sáng lam \qty{486}{nm} một góc $39{,}14^\circ$ và ánh sáng đỏ \qty{656}{nm} một góc $38{,}43^\circ$. Một tấm dày \qty{10}{mm} cho qua hơn \qty{99}{\%} ánh sáng ở \qty{400}{nm}, nhưng chỉ \qty{30}{\%} ở \qty{300}{nm}.
 - Mô hình dao động tử Lorentz coi mỗi electron mà ánh sáng làm dịch chuyển được là một điện tích $-e$ có khối lượng $m_\mathrm{e}$ gắn với một lò xo có độ cứng $k_\mathrm{s}$, với hệ số tắt dần $\gamma$. Trường của ánh sáng cưỡng bức nó, và $\ddot{x} + \gamma\dot{x} + \omega_0^2x = -(e/m_\mathrm{e})E$, với $\omega_0 = \sqrt{k_\mathrm{s}/m_\mathrm{e}}$.
 - Dao động ổn định là $\tilde{x} = -(e/m_\mathrm{e})\tilde{E}/(\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega)$. Ở xa phía dưới $\omega_0$, electron đi theo lực đẩy. Ở xa phía trên, electron chuyển động như một điện tích tự do, ngược chiều lực đẩy.
 - Trong nguyên tử Thomson, một quả cầu điện tích $+e$ bán kính $a$, độ cứng của lò xo là $k_\mathrm{s} = e^2/(4\pi\varepsilon_0a^3)$. Với $a = \qty{0.1}{nm}$, độ cứng bằng \qty{230}{N/m}, và cộng hưởng nằm ở khoảng \qty{120}{nm}, trong vùng tử ngoại.
 - $N_\mathrm{e}$ electron trong một đơn vị thể tích cho độ cảm điện $\chi = \omega_\mathrm{p}^2/(\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega)$, với $\omega_\mathrm{p}^2 = N_\mathrm{e}e^2/(\varepsilon_0m_\mathrm{e})$.
-- Ở xa cộng hưởng, $n^2 = 1 + \omega_\mathrm{p}^2/(\omega_0^2 - \omega^2)$. Dưới $\omega_0$, chiết suất lớn hơn 1 và tăng theo tần số, nên lăng kính làm lệch ánh sáng xanh lam nhiều hơn ánh sáng đỏ.
+- Ở xa cộng hưởng, $n^2 = 1 + \omega_\mathrm{p}^2/(\omega_0^2 - \omega^2)$. Dưới $\omega_0$, chiết suất lớn hơn 1 và tăng theo tần số, nên lăng kính làm lệch ánh sáng lam nhiều hơn ánh sáng đỏ.
 - Giữa $\omega_0$ và $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$, không có sóng nào truyền vào được một vật không tắt dần, và ánh sáng bị phản xạ. Phía trên dải đó, chiết suất nhỏ hơn 1, như với tia X trong thủy tinh.
 - Một lớp mỏng chất loãng thêm vào một sóng trễ một phần tư chu kì so với sóng cưỡng bức. Tổng của chúng bị trễ, điều đó cho $n - 1 = \chi/2$. Mọi trường đều truyền với tốc độ $c$, và sự trễ đến từ phép cộng các sóng.
 - Theo bước sóng, một cộng hưởng cho $n^2 - 1 = B\lambda^2/(\lambda^2 - \lambda_0^2)$ với $B = \omega_\mathrm{p}^2/\omega_0^2$. Đồ thị của $1/(n^2 - 1)$ theo $1/\lambda^2$ là một đường thẳng.
@@ -24,7 +24,7 @@ reviewed_by: ""
 - Trong một vật có hệ số tắt $\kappa$, biên độ giảm theo $\mathrm{e}^{-\kappa k_0z}$. Độ rọi năng lượng giảm theo $\mathrm{e}^{-\alpha_\mathrm{a}z}$, với hệ số hấp thụ $\alpha_\mathrm{a} = 4\pi\kappa/\lambda$.
 - Gần một vạch của chất khí loãng, $\kappa$ là một đường Lorentz có độ rộng toàn phần $\gamma$ và đỉnh $\kappa_\mathrm{max} = \omega_\mathrm{p}^2/(2\omega_0\gamma)$. Chiết suất đạt cực trị $1 \pm \kappa_\mathrm{max}/2$ tại các điểm nửa chiều cao.
 - Ở nơi $n$ tăng theo tần số, tán sắc là tán sắc thường. Bên trong độ rộng toàn phần của vạch, $n$ giảm khi tần số tăng, và tán sắc là tán sắc dị thường. Tán sắc dị thường chỉ xảy ra ở nơi hấp thụ mạnh.
-- Ở xa một vạch, $n - 1$ giảm theo $1/\Delta$, và $\kappa$ giảm theo $1/\Delta^2$. Một chất khí mô hình cách vạch của nó \qty{1}{nm} vẫn trong suốt qua \qty{11}{m}, nhưng $n - 1$ của nó vẫn bằng hai phần nghìn giá trị tại vạch.
+- Ở xa một vạch, $n - 1$ giảm theo $1/\Delta$, và $\kappa$ giảm theo $1/\Delta^2$. Một chất khí mô hình cách vạch của nó \qty{1}{nm} vẫn trong suốt qua \qty{11}{m}, nhưng $n - 1$ của nó vẫn bằng hai phần nghìn giá trị lớn nhất của nó.
 - Trong một vật đặc, $n^2 = [\sqrt{(1 + \chi')^2 + \chi''^2} + 1 + \chi']/2$ và $\kappa^2 = [\sqrt{(1 + \chi')^2 + \chi''^2} - 1 - \chi']/2$. Phía trên một cộng hưởng mạnh có một dải phản xạ phần lớn ánh sáng.
 - Công suất hấp thụ trên một đơn vị thể tích là $\tfrac12\varepsilon_0\omega\chi''E_0^2$. Các hệ thức Kramers-Kronig nối $\chi'$ với $\chi''$, nên một vật làm lệch ánh sáng phải hấp thụ ở đâu đó. Thủy tinh làm lệch ánh sáng nhìn thấy vì nó hấp thụ trong vùng tử ngoại và hồng ngoại.
 

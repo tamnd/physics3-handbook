@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Electron gắn với lò xo
 
 ::: exercise exr:lim-hydrogen-spring {level=1 kind=computation}
-Đặt electron của nguyên tử hiđrô vào quả cầu Thomson của @est:lim-spring, với bán kính bằng bán kính quỹ đạo Bohr, $a = \qty{5.29e-11}{m}$. (a) Tìm độ cứng $k_\mathrm{s}$, tần số riêng $\omega_0$ và bước sóng $\lambda_0 = 2\pi c/\omega_0$. (b) Tìm năng lượng phôtôn $\hbar\omega_0$ theo êlectron-vôn. (c) Vạch hấp thụ mạnh nhất của nguyên tử hiđrô ở trạng thái cơ bản, vạch Lyman $\alpha$, nằm ở \qty{121.6}{nm} [@kramida2026]. Mô hình lệch bao xa?
+Đặt electron của nguyên tử hiđrô vào quả cầu Thomson của @est:lim-spring, với bán kính bằng bán kính quỹ đạo Bohr, $a = \qty{5.29e-11}{m}$. (a) Tìm độ cứng $k_\mathrm{s}$, tần số riêng $\omega_0$ và bước sóng $\lambda_0 = 2\pi c/\omega_0$. (b) Tìm năng lượng photon $\hbar\omega_0$ theo electronvôn. (c) Vạch hấp thụ mạnh nhất của nguyên tử hiđrô ở trạng thái cơ bản, vạch Lyman $\alpha$, nằm ở \qty{121.6}{nm} [@kramida2026]. Mô hình lệch bao xa?
 :::
 
 ::: exercise exr:lim-water-resonance {level=2 kind=data}
