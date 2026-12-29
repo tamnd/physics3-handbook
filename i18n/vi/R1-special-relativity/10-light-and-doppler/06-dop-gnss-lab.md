@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: độ dịch Doppler của các vệ tinh dẫn đường đo bằng điện thoại"
 source: content/R1-special-relativity/10-light-and-doppler/06-dop-gnss-lab.md
-source_hash: "8c7f4b81"
+source_hash: "70508d42"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Số đọc mô phỏng, không phải số đo. Các tốc độ thay đổi kh
 
 ## Bài thực hành thấy được gì và không thấy được gì
 
-Bài thực hành đo độ dịch bậc nhất, ứng với phần chuyển động dọc theo đường nhìn. Độ dịch bậc hai, \qty{0.13}{Hz}, ứng với tốc độ $0{,}025$ m/s. Giá trị đó thường nhỏ hơn độ bất định mà điện thoại cho với mỗi tốc độ, trong cột PseudorangeRateUncertaintyMetersPerSecond. Nó cũng đã được bỏ đi ngay tại nguồn. Đồng hồ của các vệ tinh chạy ở một tần số được đặt thấp hơn trước khi phóng, để giãn thời gian và hấp dẫn của Trái Đất cùng nhau giữ cho tín hiệu đúng giờ (@ex:twn-gps).
+Bài thực hành đo độ dịch bậc nhất, ứng với phần chuyển động dọc theo đường nhìn. Độ dịch bậc hai, \qty{0.13}{Hz}, ứng với tốc độ \qty{0.025}{m/s}. Giá trị đó thường nhỏ hơn độ bất định mà điện thoại cho với mỗi tốc độ, trong cột PseudorangeRateUncertaintyMetersPerSecond. Nó cũng đã được bỏ đi ngay tại nguồn. Đồng hồ của các vệ tinh chạy ở một tần số được đặt thấp hơn trước khi phóng, để giãn thời gian và hấp dẫn của Trái Đất cùng nhau giữ cho tín hiệu đúng giờ (@ex:twn-gps).
 
 ::: check chk:dop-gnss-lab
 1. Một tốc độ trong bản ghi của bạn là $-\qty{500}{m/s}$. Vệ tinh đang tiến lại gần hay đi ra xa, và độ dịch Doppler của nó ở \qty{1575.42}{MHz} là bao nhiêu?

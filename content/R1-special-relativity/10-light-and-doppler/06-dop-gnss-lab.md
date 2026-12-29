@@ -57,7 +57,7 @@ Simulated readings, not a measurement. The corrected rates of change of the dist
 
 ## What the lab can and cannot see
 
-The lab measures the shift of first order, the part of the motion along the line of sight. The shift of second order, \qty{0.13}{Hz}, is $0.025$ m/s as a rate. That is usually below the uncertainty that the phone gives for each rate, in the column PseudorangeRateUncertaintyMetersPerSecond. It is also taken off at the source. The clocks of the satellites run at a frequency set lower before launch, so that time dilation and the gravity of the Earth together leave the signal on time (@ex:twn-gps).
+The lab measures the shift of first order, the part of the motion along the line of sight. The shift of second order, \qty{0.13}{Hz}, is \qty{0.025}{m/s} as a rate. That is usually below the uncertainty that the phone gives for each rate, in the column PseudorangeRateUncertaintyMetersPerSecond. It is also taken off at the source. The clocks of the satellites run at a frequency set lower before launch, so that time dilation and the gravity of the Earth together leave the signal on time (@ex:twn-gps).
 
 ::: check chk:dop-gnss-lab
 1. A rate in your log is $-\qty{500}{m/s}$. Does the satellite come closer or move away, and what is its Doppler shift at \qty{1575.42}{MHz}?

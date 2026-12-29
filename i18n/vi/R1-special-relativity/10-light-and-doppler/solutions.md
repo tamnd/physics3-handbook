@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/10-light-and-doppler/solutions.md
-source_hash: "ea97a5cf"
+source_hash: "e42366c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -156,7 +156,7 @@ nên $\theta = 25{,}2°$. Đây là góc không có dịch chuyển của @eq:do
 :::
 
 ::: solution exr:dop-is-h3
-(a) Ở cùng một động năng, $\frac{1}{2}Mv^2$ như nhau với cả hai loại ion, nên $v^2$ tỉ lệ với $1/M$. Ion $\mathrm{H_3^+}$ có khối lượng bằng $3/2$ khối lượng của $\mathrm{H_2^+}$, nên các nguyên tử của nó chuyển động chậm hơn $\sqrt{3/2} = 1{,}2247$ lần. Vậy $\beta = 3{,}806 \times 10^{-3}/1{,}2247 = 3{,}108 \times 10^{-3}$, và $v = 3{,}108 \times 10^{-3} \times \qty{2.998e5}{km/s} = \qty{932}{km/s}$. (b) Độ dịch bậc nhất là $\beta\lambda_0 = 3{,}108 \times 10^{-3} \times \qty{486.1}{nm} = \qty{1.511}{nm}$. Theo @eq:dop-mean-shift, trung bình của hai vạch dịch đi $\frac{1}{2}\beta^2\lambda_0 = 4{,}829 \times 10^{-6} \times \qty{486.1}{nm} = \qty{2.35}{pm}$. (c) $2{,}15/2{,}35 = 0{,}915$. Trên @fig:dop-ives, đó là chấm tròn đặc gần \qty{1.5}{nm}. Tính theo tỉ lệ, nó nằm dưới đường cong xa hơn mọi điểm khác, trừ vòng tròn rỗng gần \qty{1.4}{nm}.
+(a) Ở cùng một động năng, $\frac{1}{2}Mv^2$ như nhau với cả hai loại ion, nên $v^2$ tỉ lệ với $1/M$. Ion $\mathrm{H_3^+}$ có khối lượng bằng $3/2$ khối lượng của $\mathrm{H_2^+}$, nên các nguyên tử của nó có tốc độ bằng $1/\sqrt{3/2} = 1/1{,}2247$ tốc độ của các nguyên tử từ $\mathrm{H_2^+}$. Vậy $\beta = 3{,}806 \times 10^{-3}/1{,}2247 = 3{,}108 \times 10^{-3}$, và $v = 3{,}108 \times 10^{-3} \times \qty{2.998e5}{km/s} = \qty{932}{km/s}$. (b) Độ dịch bậc nhất là $\beta\lambda_0 = 3{,}108 \times 10^{-3} \times \qty{486.1}{nm} = \qty{1.511}{nm}$. Theo @eq:dop-mean-shift, trung bình của hai vạch dịch đi $\frac{1}{2}\beta^2\lambda_0 = 4{,}829 \times 10^{-6} \times \qty{486.1}{nm} = \qty{2.35}{pm}$. (c) $2{,}15/2{,}35 = 0{,}915$. Trên @fig:dop-ives, đó là chấm tròn đặc gần \qty{1.5}{nm}. Tính theo tỉ lệ, nó nằm dưới đường cong xa hơn mọi điểm khác, trừ vòng tròn rỗng gần \qty{1.4}{nm}.
 :::
 
 ::: answer exr:dop-ring-lasers

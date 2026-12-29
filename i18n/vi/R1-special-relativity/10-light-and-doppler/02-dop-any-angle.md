@@ -44,7 +44,7 @@ $$ {#eq:dop-transverse}
 
 Tần số thấp hơn, và ánh sáng bị dịch về phía đỏ, dù nguồn không tiến lại gần mà cũng không lùi xa. Sự dịch chuyển như vậy của ánh sáng đi cắt ngang chuyển động của nguồn là **hiệu ứng Doppler ngang**.
 
-Đó chỉ là sự giãn thời gian. Hãy đếm các đỉnh sóng trong $S$. Đồng hồ của nguồn chạy chậm đi $\gamma$ lần (@eq:tdl-dilation), nên nguồn gửi các đỉnh cách nhau $\gamma T_0$. Trong khi ánh sáng rời đi theo phương vuông góc, khoảng cách từ nguồn tới máy thu không thay đổi ở bậc nhất. Vì vậy các đỉnh tới nơi cách nhau đúng như lúc rời đi, và tần số là $f_0/\gamma$. Ánh sáng là một chiếc đồng hồ mà máy thu đọc từ xa, và chiếc đồng hồ đó chạy chậm.
+Đó chỉ là sự giãn thời gian. Hãy đếm các đỉnh sóng trong $S$. Đồng hồ của nguồn chạy chậm theo hệ số $\gamma$ (@eq:tdl-dilation), nên nguồn gửi các đỉnh cách nhau $\gamma T_0$. Trong khi ánh sáng rời đi theo phương vuông góc, khoảng cách từ nguồn tới máy thu không thay đổi ở bậc nhất. Vì vậy các đỉnh tới nơi cách nhau đúng như lúc rời đi, và tần số là $f_0/\gamma$. Ánh sáng là một chiếc đồng hồ mà máy thu đọc từ xa, và chiếc đồng hồ đó chạy chậm.
 
 Ở tốc độ thấp, hiệu ứng này nhỏ. Hãy khai triển @eq:dop-angle với $1/\gamma = 1 - \beta^2/2 + \dots$ và $1/(1 - x) = 1 + x + x^2 + \dots$, trong đó $x = \beta\cos\theta$:
 
