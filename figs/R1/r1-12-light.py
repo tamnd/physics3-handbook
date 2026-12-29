@@ -75,9 +75,10 @@ def light(a, b):
     pts = [(x, ray_a(x)) for x, _ in pts]
     a.path(pts[:-4], color="accent", width=style.CURVE)
     a.arrow(pts[-5], pts[-1], color="accent", width=style.CURVE)
-    a.angle((L, ray_a(L)), (L - 1.0, ray_a(L)), (L - 1.0, ray_a(L) - SLOPE_EXIT * 1.0), label=r"\alpha", r=26)
+    # the arc runs anticlockwise from the second point to the third: from the ray to the level line
+    a.angle((L, ray_a(L)), (L - 1.0, ray_a(L) - SLOPE_EXIT * 1.0), (L - 1.0, ray_a(L)), label=r"\alpha", r=26)
     a.path([(L - 0.75, ray_a(L)), (L, ray_a(L))], color="muted", width=style.GRID, dash="dotted")
-    ph.dimension(a, (L + 0.14, ray_a(L)), (L + 0.14, Y0), r"gL^2/(2c^2)", offset=0.0)
+    ph.dimension(a, (L + 0.14, Y0), (L + 0.14, ray_a(L)), r"gL^2/(2c^2)", offset=0.0)
     ph.dimension(a, (0.0, HR + 0.16), (L, HR + 0.16), "L", offset=0.0)
     a.arrow((-0.3, 0.3), (-0.3, 0.9), color="ink", width=style.VECTOR, label="g", pos="left")
     a.text((0.08, Y0 + 0.06), "lamp", pos="above right", gap=2)
@@ -99,6 +100,6 @@ def light(a, b):
     b.text((-XE, Y_SEEN), "seen here", pos="above right", gap=4)
     b.point((XE, YE), r=2.6, color="ink")
     b.text((XE, YE), "Earth", pos="below", gap=5)
-    b.angle((XE, YE), (XE - 1.0, YE), (XE - 1.0, Y_SEEN - (Y_SEEN - YE) * (2 * XE - 1.0) / (2 * XE)),
+    b.angle((XE, YE), (XE - 1.0, Y_SEEN - (Y_SEEN - YE) * (2 * XE - 1.0) / (2 * XE)), (XE - 1.0, YE),
             label=r"\theta", r=34)
     b.caption = "past the Sun"

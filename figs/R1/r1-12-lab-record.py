@@ -105,7 +105,9 @@ def lab_record(a, b):
             f.point(t, r, color="accent", r=0.8)
     a.label(f(1.4, LEVEL), r"g/2", pos="above left", gap=2)
     ph.dimension(a, f(SHOW[I1][0], 14.0), f(SHOW[I2][0], 14.0), "T", offset=0.0)
-    a.label(f(SHOW[I2][0] + 0.03, 19.0), r"\text{to } 16g", pos="right", gap=2)
+    # the landing runs off the top of the graph, up to the limit of the sensor
+    a.arrow(f(SHOW[I2][0] + 0.015, 15.5), f(SHOW[I2][0] + 0.015, 19.8), color="ink", width=style.CONSTR)
+    a.label(f(SHOW[I2][0], 18.2), r"\text{to } 16g", pos="left", gap=3)
     a.caption = "a drop from 1.00 m"
     g = ph.Frame(b, (0, 0.22), (0, 1.1), box=(0, 0, 2.2, 1.8))
     g.axes(r"T^2", "h", r"s^2", "m", xticks=[0, 0.05, 0.10, 0.15, 0.20], yticks=[0, 0.25, 0.50, 0.75, 1.00],

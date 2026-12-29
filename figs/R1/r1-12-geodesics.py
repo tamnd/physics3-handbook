@@ -16,7 +16,7 @@ from phb.figlib import FULL, figure, style
 R_E, GAP_START, Y_START = 6.371e6, 1.0, 20.0
 assert round(GAP_START * Y_START / R_E, 7) == 3.1e-6
 
-RB, YS, XS, DROP = 0.75, 2.35, 0.42, 0.12     # (a): the Earth, the start of the balls and the first drop
+RB, YS, XS, DROP = 0.75, 2.5, 0.42, 0.16     # (a): the Earth, the start of the balls and the first drop
 STEPS = [DROP * k * k for k in range(4)]
 assert YS - STEPS[-1] > RB + 0.25
 
@@ -48,7 +48,7 @@ ALT = ("Two drawings side by side, not to scale. The first shows the Earth as a 
 
 @figure("r1-12-geodesics", size=(FULL, 2.6), panels=2, share=False, alt=ALT)
 def geodesics(a, b):
-    a.view(-1.35, 1.35, -0.95, 2.6)
+    a.view(-1.35, 1.35, -0.95, 2.75)
     a.circle((0.0, 0.0), RB, color="ink", width=style.VECTOR, fill="muted!20")
     a.text((0.0, -0.3), "Earth", pos="center", gap=0)
     for side in (-1, 1):
@@ -71,5 +71,5 @@ def geodesics(a, b):
         b.point(pts[0], r=2.4, color="accent")
     b.point(pole, r=1.8, color="ink")
     b.text(pole, "pole", pos="above", gap=4)
-    b.text(sphere(math.radians(60), 0.0), "equator", pos="below right", gap=3)
+    b.text(sphere(math.radians(-40), 0.0), "equator", pos="below", gap=3)
     b.caption = "two travellers go north"
