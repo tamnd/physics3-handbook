@@ -153,6 +153,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the number of unknowns'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the number of equal steps in a row of filters'
@@ -10736,6 +10739,9 @@ symbols:
     meaning: 'the dimension of length'
     volume: F1
     local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the lower triangular factor, with 1 on its diagonal'
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the matrix of a thin lens'
@@ -13087,6 +13093,10 @@ symbols:
     macro: '\epsilon_\mathrm{m}'
     meaning: 'the machine epsilon, the gap above 1'
     volume: F5
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the machine epsilon of float64, $2^{-52}$'
   - latex: '\operatorname{gap}(x)'
     macro: '\operatorname{gap}(x)'
     meaning: 'the gap from $\lvert x \rvert$ to the next float above it'
@@ -13562,6 +13572,55 @@ symbols:
     macro: '\tilde H'
     meaning: 'the shadow Hamiltonian'
     volume: F5
+  # F5 chapter 8, Linear algebra
+  - latex: '\theta_i'
+    macro: '\theta_i'
+    meaning: 'the phase angle of the voltage at bus $i$, in radians'
+    volume: F5
+  - latex: 'x_{ij}'
+    macro: 'x_{ij}'
+    meaning: 'the reactance of the line from bus $i$ to bus $j$, in per-unit'
+    volume: F5
+  - latex: 'P_{ij}'
+    macro: 'P_{ij}'
+    meaning: 'the real power from bus $i$ to bus $j$, in per-unit'
+    volume: F5
+  - latex: 'P_i'
+    macro: 'P_i'
+    meaning: 'the net power into bus $i$, generation minus load'
+    volume: F5
+  - latex: '\mathsf{B}'
+    macro: '\mathsf{B}'
+    meaning: 'the matrix of the DC model, with $\sum_j 1/x_{ij}$ on the diagonal'
+    volume: F5
+  - latex: 'l_{ik}'
+    macro: 'l_{ik}'
+    meaning: 'the multiplier that clears entry $(i, k)$'
+    volume: F5
+  - latex: '\mathsf{U}'
+    macro: '\mathsf{U}'
+    meaning: 'the upper triangular factor'
+    volume: F5
+  - latex: '\mathsf{P}'
+    macro: '\mathsf{P}'
+    meaning: 'the permutation matrix of the row swaps'
+    volume: F5
+  - latex: 'v_i'
+    macro: 'v_i'
+    meaning: 'the voltage of node $i$ of the ladder, for a source of 1 V'
+    volume: F5
+  - latex: '\lVert\mathbf{x}\rVert_\infty'
+    macro: '\lVert\mathbf{x}\rVert_\infty'
+    meaning: 'the largest size of a part of $\mathbf{x}$'
+    volume: F5
+  - latex: '\lVert\mathsf{A}\rVert_\infty'
+    macro: '\lVert\mathsf{A}\rVert_\infty'
+    meaning: 'the largest row sum of sizes of $\mathsf{A}$'
+    volume: F5
+  - latex: '\kappa_\infty'
+    macro: '\kappa_\infty'
+    meaning: 'the condition number $\lVert\mathsf{A}\rVert_\infty\lVert\mathsf{A}^{-1}\rVert_\infty$'
+    volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'
     macro: '\Psi'
@@ -13939,6 +13998,10 @@ symbols:
     meaning: 'the input resistance of a meter or a stage'
     concept: input-resistance
     volume: E2
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the input resistance of the ladder'
   # Q2 chapter 3, Scattering and tunnelling in one dimension
   - latex: '\psi_a'
     macro: '\psi_a'
@@ -14096,6 +14159,10 @@ symbols:
     meaning: 'the matrix of second derivatives of $-\ln L$ at its minimum'
     concept: curvature-covariance
     volume: F6
+    local:
+      # F5 chapter 8, Linear algebra
+      - scope: F5/08-linear-algebra
+        meaning: 'the Hilbert matrix, with the entries $1/(i + j - 1)$'
   - latex: 'V_\mathrm{Z}'
     macro: 'V_\mathrm{Z}'
     meaning: 'the Zener voltage, the voltage of a Zener diode in breakdown'

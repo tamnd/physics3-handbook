@@ -1,0 +1,9 @@
+key: christie1993
+type: web
+authors: [Rich Christie]
+title: Power Systems Test Case Archive, IEEE 14 Bus Test Case
+url: https://labs.ece.uw.edu/pstca/pf14/pg_tca14bus.htm
+year: 1993
+accessed: 2026-12-29
+open: true
+note: The IEEE 14-bus test case, a part of the American Electric Power system in the Midwestern US as of February 1962, entered in the IEEE Common Data Format by Rich Christie at the University of Washington in August 1993. data/F5/ieee14-grid holds it through the MATPOWER file case14.m.

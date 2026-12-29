@@ -6491,6 +6491,21 @@ entries:
     home: F5
     source: translation of the English term
     note: the nearby energy that a symplectic method keeps; bóng renders the English shadow
+  - en: partial pivoting
+    vi: chọn phần tử trội theo cột
+    home: F5
+    source: university textbooks
+    note: the row swap that brings the largest entry of a column to the pivot place; phần tử trội as in phương pháp Gauss chọn phần tử trội
+  - en: LU factorization
+    vi: phân tích LU
+    home: F5
+    source: university textbooks
+    note: A = LU, or PA = LU with row swaps; phân tích as in phân tích thừa số
+  - en: condition number
+    vi: số điều kiện
+    home: F5
+    source: university textbooks
+    note: kappa = ||A|| ||A^-1||, the factor by which a relative change of the data can grow in the answer
   # E2, chapter 1
   - en: ideal voltage source
     vi: nguồn áp lí tưởng
