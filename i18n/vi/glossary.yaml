@@ -6685,6 +6685,18 @@ entries:
     vi: bộ lấy mẫu tập hợp
     home: F6
     source: translation of the English term
+  - en: Hamiltonian Monte Carlo
+    vi: Monte Carlo Hamilton
+    home: F6
+    source: translation of the English term
+  - en: potential scale reduction
+    vi: hệ số giảm thang đo tiềm năng
+    home: F6
+    source: translation of the English term
+  - en: leapfrog
+    vi: bước nhảy cóc
+    home: F6
+    source: translation of the English term
   - en: detailed balance
     vi: cân bằng chi tiết
     home: F6

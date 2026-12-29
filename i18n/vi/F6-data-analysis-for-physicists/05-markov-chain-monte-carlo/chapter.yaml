@@ -4,10 +4,11 @@ translator: agent:m1ch08
 reviewed_by: ""
 title: Monte Carlo chuỗi Markov
 budget: 28  # the planned 28 pages; part 2 sets it from the draft count of the whole chapter
-concepts: [markov-chain-monte-carlo, metropolis-hastings-algorithm, burn-in, ensemble-sampler]
+concepts: [markov-chain-monte-carlo, metropolis-hastings-algorithm, burn-in, ensemble-sampler,
+  hamiltonian-monte-carlo, gelman-rubin-statistic]
 figures: [f6-05-opening, f6-05-poisson, f6-05-balance, f6-05-hastings, f6-05-path, f6-05-traces, f6-05-accept,
-  f6-05-chain, f6-05-burnin, f6-05-stretch, f6-05-valley]
+  f6-05-chain, f6-05-burnin, f6-05-stretch, f6-05-valley, f6-05-hamilton, f6-05-modes, f6-05-lab]
 sims: [mcm-chain]
 data: [des-sn5yr]
 sources: [sanchez2024, des2024, metropolis1953, hastings1970, roberts1997, goodman2010, foremanmackey2013, gelman2013,
-  mackay2003]
+  mackay2003, duane1987, neal2011, gelman1992, vehtari2021, betoule2014, planck2020, riess2022]

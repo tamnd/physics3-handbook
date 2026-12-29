@@ -257,7 +257,7 @@ For (a), the factor $z$ fixes the distance $\rho = zr$, so $\mathrm{d}\rho = r\,
 :::
 
 ::: solution exr:mcm-rhat-ring
-(a) The mean of the four means is 2.9171. The deviations are $-0.9098$, $-0.9097$, 0.5542 and 1.2654, their squares add to 3.564, and divided by 3 they give 1.188. (b) $\hat R^2 - 1 = 33.05^2 - 1 = 1091$, so $W = 1.188/1091 = 0.00109$ and $\sqrt W = 0.033$ Hz. (c) The two chains at the true peak contribute $0.005^2 = 0.000025$ each to the sum of four variances, $4W = 0.0044$. The rest, 0.0043, comes from the chains in the false minima, whose standard deviations are near 0.05 and 0.04 Hz. The false minima are wider than the true one, since the fit there is poor in every direction.
+(a) The mean of the four means is 2.9171. The deviations are $-0.9098$, $-0.9097$, 0.5542 and 1.2654, their squares add to 3.564, and divided by 3 they give 1.188. (b) $\hat R^2 - 1 = 33.05^2 - 1 = 1091$, so $W = 1.188/1091 = 0.00109$ and $\sqrt W = 0.033$ Hz. (c) The two chains at the true peak contribute $0.005^2 = 0.000025$ each to the sum of four variances, $4W = 0.0044$. The rest, 0.0043, comes from the chains in the false minima, whose standard deviations are near 0.05 and 0.04 Hz. The false minima are wider than the true one because the best amplitude there is only 0.13 or 0.15. A change of $f$ then changes the model little. The width goes like $1/A$, and $0.005 \times 1.04/0.13 = 0.04$ Hz.
 :::
 
 ## Lab: the Hubble constant and the density of matter

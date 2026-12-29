@@ -1,0 +1,8 @@
+# The labels of figs/F6/f6-05-modes.py in Vietnamese.
+'(a)~$\chi^2$ at the best $A$': '(a)~$\chi^2$ với $A$ tốt nhất'
+'$\text{step}$': '$\text{bước}$'
+'3.5': '3,5'
+'4.5': '4,5'
+'1.5, 2.5': '1,5 và 2,5'
+'(b)~the traces of $f$': '(b)~các vết của $f$'
+'Two graphs. (a) The chi-square on a logarithmic axis from 30 to 4000 against the frequency from 0.5 to 6.5 hertz: a curve near 2400 with a deep, narrow dip to 64 at 2 hertz and shallow dips near 3.5 and 4.2 hertz; four triangles on the curve at 1.5, 2.5, 3.5 and 4.5 hertz. (b) Four traces of the frequency against the step from 0 to 20000: two start at 1.5 and 2.5 and join at once along a line at 2, one stays flat near 3.5, one falls from 4.5 to 4.2 and stays there.': 'Hai đồ thị. (a) Chi bình phương trên một trục lôgarit từ 30 đến 4000 theo tần số từ 0,5 đến 6,5 hertz: một đường cong ở gần 2400, với một chỗ trũng sâu và hẹp xuống 64 ở 2 hertz và hai chỗ trũng nông gần 3,5 và 4,2 hertz; bốn tam giác trên đường cong ở 1,5; 2,5; 3,5 và 4,5 hertz. (b) Bốn vết của tần số theo bước từ 0 đến 20000: hai vết bắt đầu ở 1,5 và 2,5 rồi nhập ngay vào một đường ở 2, một vết nằm ngang gần 3,5, một vết giảm từ 4,5 xuống 4,2 rồi ở yên đó.'

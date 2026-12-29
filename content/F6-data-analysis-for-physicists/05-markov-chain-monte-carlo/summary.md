@@ -17,9 +17,9 @@ title: Summary
 - With the jerk free, $q_0$ and $j_0$ are correlated by $-0.960$, and the posterior is a long, thin valley. Steps along the axes stop gaining near the mean squared jump 0.02 in $j_0$.
 - The stretch move of Goodman and Weare proposes $y = x_j + z(x_k - x_j)$, with $g(z) \propto 1/\sqrt{z}$ on $[1/a, a]$. It accepts with the probability $\min(1, z^{d-1} p(y)/p(x_k))$. It has no step size and does not change under any linear map of the parameters.
 - In the valley, 32 walkers jump 3.3 times as far per evaluation as the best Metropolis chain. The walkers must span the space, and the move suits posteriors of few parameters with one peak.
-- Hamiltonian Monte Carlo draws a momentum $\phi$, follows $H = U + \tfrac12 \sum \phi_i^2$ with $L$ leapfrog steps of $\epsilon$, and accepts with the probability $\min(1, e^{-\Delta H})$. The leapfrog keeps volume and runs backwards, so the accept step is exact.
+- Hamiltonian Monte Carlo draws a momentum $\phi$, follows $H = U + \tfrac12 \sum \phi_i^2$ with $L$ leapfrog steps of $\epsilon$, and accepts with the probability $\min(1, e^{-\Delta H})$. The leapfrog keeps volume and is reversible, so the accept step is exact.
 - The leapfrog is stable only for $\epsilon < 2\sigma_\text{min}$. On a Gaussian with the correlation 0.9 the limit is 0.632, and at 0.65 the chain accepts 5.4 percent.
-- On a normal target in 100 dimensions the Hamiltonian chain jumps 29 times as far per gradient as the Metropolis chain per evaluation. A trajectory that lasts a whole period returns to its start.
+- On a normal target in 100 dimensions the mean squared jump of the Hamiltonian chain per gradient is 28.5 times that of the Metropolis chain per evaluation. A trajectory that lasts a whole period returns to its start.
 - On the damped sine of Chapter 3, chains from 3.5 and 4.5 Hz stay in false minima for 20 000 steps. There $\ln p$ is about 1170 below the truth, yet their traces look steady.
 - $\hat R$ compares the variance between chains with the variance within them. The four chains of the damped sine give 33 for $f$. Near the true peak it falls below 1.03 by 1000 steps and to 1.001 by 5000.
 - Four chains that start in the same false minimum give $\hat R = 1.0035$. No statistic of the chains can see a region that none of them visited.

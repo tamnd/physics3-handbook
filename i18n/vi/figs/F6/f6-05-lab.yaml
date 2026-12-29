@@ -1,0 +1,8 @@
+# The labels of figs/F6/f6-05-lab.py in Vietnamese.
+'Planck': 'Planck'
+'(a)~the posterior': '(a)~hậu nghiệm'
+'1829 SNe': '1829 sao siêu mới'
+'this lab': 'bài thực hành này'
+'DES': 'DES'
+'(b)~four values of $\Omega_m$': '(b)~bốn giá trị của $\Omega_m$'
+'Two graphs. (a) A map of the Hubble constant, from 66 to 76 km/s/Mpc, against the density of matter, from 0.27 to 0.43: a grey cloud of points centred near 0.35 and 71.6, tilted slightly down to the right, and a small cross at 0.315 and 67.4 below and left of the cloud. (b) Four horizontal error bars of the density of matter on an axis from 0.29 to 0.39: Planck at 0.315, short; the 1829 supernovae at 0.364; this lab at 0.353 and DES at 0.352, both wider and almost the same.': 'Hai đồ thị. (a) Một bản đồ của hằng số Hubble, từ 66 đến 76 km/s/Mpc, theo mật độ vật chất, từ 0,27 đến 0,43: một đám điểm xám có tâm gần 0,35 và 71,6, hơi nghiêng xuống về bên phải, và một dấu chữ thập nhỏ ở 0,315 và 67,4, phía dưới bên trái đám điểm. (b) Bốn thanh sai số nằm ngang của mật độ vật chất trên một trục từ 0,29 đến 0,39: Planck ở 0,315, ngắn; 1829 sao siêu mới ở 0,364; bài thực hành này ở 0,353 và DES ở 0,352, cả hai rộng hơn và gần như trùng nhau.'

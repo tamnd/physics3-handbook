@@ -25,7 +25,7 @@ Andrew Gelman and Donald Rubin proposed in 1992 to run several chains from scatt
 :::
 
 ::: note {for=history}
-Marc Betoule and colleagues introduced the compression of a Hubble diagram into nodes in 2014 [@betoule2014]. Their joint analysis of light curves held 740 supernovae from SDSS-II, SNLS and other surveys. They showed that the moduli at a few dozen nodes in $\ln z$, with their covariance, keep the cosmology of the full diagram for smooth models.
+Marc Betoule and colleagues introduced the compression of a Hubble diagram into nodes in 2014 [@betoule2014]. Their joint analysis of light curves held 740 supernovae from SDSS-II, SNLS and other surveys. They showed that the moduli at 31 nodes in $\ln z$, with their covariance, keep the cosmology of the full diagram for smooth models.
 :::
 
 ## Where it goes
