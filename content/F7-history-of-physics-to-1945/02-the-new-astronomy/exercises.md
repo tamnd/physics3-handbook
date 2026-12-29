@@ -18,7 +18,7 @@ An equant with $e = 0.1$. The line from $Q$ has turned $90°$ and meets the circ
 Take the orbits of the Earth and of Mars about the Sun as circles of radius 1 au and 1.52 au in one plane. (a) Write the position of Mars seen from the Earth in the frame of Copernicus and in Tycho's frame. Show that they are the same vector. (b) Find the least and the greatest distance of Mars from the Earth. (c) In Tycho's frame the Sun goes round the Earth on a circle of radius 1 au. Mars goes round the Sun on a circle of radius 1.52 au, as in @fig:exr-nas-frames. Show that the circle of Mars, drawn about the Sun at one moment, must cross the circle of the Sun.
 :::
 
-::: figure fig:exr-nas-frames {fig=f7-02-exr-frames width=0.6 alt="A point marked Earth at the centre. A circle of radius 1 around it is labelled the Sun's circle, with a point marked Sun on it. A larger circle of radius 1.52 centred on the Sun is labelled the circle of Mars, with a point marked Mars on it. The circle of Mars crosses the Sun's circle at two points and encloses the Earth. An arrow from the Earth to Mars is labelled r_P minus r_E."}
+::: figure fig:exr-nas-frames {fig=f7-02-exr-frames width=0.63 alt="A point marked Earth at the centre. A circle of radius 1 around it is labelled the Sun's circle, with a point marked Sun on it. A larger circle of radius 1.52 centred on the Sun is labelled the circle of Mars, with a point marked Mars on it. The circle of Mars crosses the Sun's circle at two points and encloses the Earth. An arrow from the Earth to Mars is labelled r_P minus r_E."}
 Tycho's frame: the Sun on a circle of 1 au about the Earth, and Mars on a circle of 1.52 au about the Sun. Not to scale with any date.
 :::
 
@@ -30,7 +30,7 @@ Tycho put the inner surface of the sphere of the Moon at 52 radii of the Earth [
 The Peripatetics put comets in the upper region of the air [@brahe1922, p. 95]. Suppose, generously, that the comet of 1577 was 10 radii of the Earth from the centre. (a) Use the rule of @ex:nas-comet-distance to estimate how much parallax would have held it back in Tycho's three hours. (b) Compare it with his observed 3′12″. (c) The rule $\pi \propto 1/d$ needs $d \gg R$. In @fig:exr-nas-parallax, find $\pi$ for $z = 90°$ with $d = 10\,R$ from @eq:nas-daily-parallax and from the small-angle form, and say whether the condition matters here.
 :::
 
-::: figure fig:exr-nas-parallax {fig=f7-02-exr-parallax width=0.6 alt="A circle for the Earth with its centre O and an observer at a point on its surface. A dashed line from O and a solid line from the observer both go to a body B outside the circle and continue to the right towards distant stars. The angle at B between the two lines is marked pi. The angle at the observer between the vertical through the observer and the line to B is marked z. The distance from O to B is marked d and the radius R."}
+::: figure fig:exr-nas-parallax {fig=f7-02-exr-parallax width=0.63 alt="A circle for the Earth with its centre O and an observer at a point on its surface. A dashed line from O and a solid line from the observer both go to a body B outside the circle and continue to the right towards distant stars. The angle at B between the two lines is marked pi. The angle at the observer between the vertical through the observer and the line to B is marked z. The distance from O to B is marked d and the radius R."}
 The daily parallax. Seen from the observer, the body $B$ is displaced against the distant stars by the angle $\pi$, compared with its direction from the centre $O$.
 :::
 
@@ -48,7 +48,7 @@ Oppositions I and XII of @tbl:nas-oppositions are 8 531 days apart, counting fro
 @fig:exr-nas-inequality plots the true minus the mean longitude of the twelve oppositions of @tbl:nas-oppositions against the mean longitude. For a small eccentricity $e$, the difference is close to $2e \sin(L - L_\mathrm{p})$ in radians. Here $L$ is the mean longitude and $L_\mathrm{p}$ the longitude of the perihelion. (a) Read the amplitude from the figure and estimate $e$. (b) Where does the curve cross zero going up? That is the perihelion, the point of the orbit nearest to the Sun. Find the aphelion and compare it with Kepler's 148°44′ for 1582 [@kepler1860, p. 253]. (c) Compare your $e$ with Kepler's 0.09264 [@kepler1860, p. 328].
 :::
 
-::: figure fig:exr-nas-inequality {fig=f7-02-exr-inequality width=0.8 alt="A graph of true minus mean longitude in degrees, from minus 12 to plus 12, against the mean longitude from 0 to 360 degrees. Twelve hollow marks lie between minus 10 and plus 10.7 degrees. An accent sine curve of amplitude about 10.4 degrees passes near them. It crosses zero going up near 329 degrees and going down near 149 degrees."}
+::: figure fig:exr-nas-inequality {fig=f7-02-exr-inequality width=0.84 alt="A graph of true minus mean longitude in degrees, from minus 12 to plus 12, against the mean longitude from 0 to 360 degrees. Twelve hollow marks lie between minus 10 and plus 10.7 degrees. An accent sine curve of amplitude about 10.4 degrees passes near them. It crosses zero going up near 329 degrees and going down near 149 degrees."}
 True minus mean longitude for the twelve oppositions of Mars [@kepler1860, p. 241]. Hollow marks: Kepler's numbers. Accent curve: a sine fitted by least squares, with an amplitude of 10.40°.
 :::
 
