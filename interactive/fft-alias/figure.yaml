@@ -1,0 +1,63 @@
+# Chapter 10, fig:fft-alias. A sine sin(2 pi f t) sampled at the rate fs, as Example_alias (sec:fft-sampling). The
+# sliders set f from 0.1 to 20 Hz in steps of 0.1 and fs from 2 to 20 Hz in steps of 0.5. The readout gives the
+# frequency shown, f_alias = |f - m fs| with m the whole number nearest f/fs (eq:fft-alias), and the Nyquist
+# frequency fs/2. The say is zero where 2f/fs is a whole number, so that every sample of the sine is 0; true where
+# f < fs/2, so that m = 0; and folded otherwise. The check values follow from eq:fft-alias by hand.
+inputs:
+  - key: f
+    label:
+      en: "Frequency of the sine (Hz)"
+      vi: "Tần số của sóng sin (Hz)"
+    min: 0.1
+    max: 20
+    step: 0.1
+    start: 7
+  - key: fs
+    label:
+      en: "Sampling rate (Hz)"
+      vi: "Tốc độ lấy mẫu (Hz)"
+    min: 2
+    max: 20
+    step: 0.5
+    start: 8
+readout:
+  - key: alias
+    label:
+      en: "frequency shown (Hz)"
+      vi: "tần số hiện ra (Hz)"
+    digits: 2
+  - key: nyquist
+    label:
+      en: "Nyquist frequency (Hz)"
+      vi: "tần số Nyquist (Hz)"
+    digits: 2
+say:
+  "true":
+    en: "The sine is below the Nyquist frequency, so the samples show it at its own frequency. The accent curve through the samples is the sine itself."
+    vi: "Sóng sin nằm dưới tần số Nyquist, nên các mẫu cho thấy nó đúng ở tần số của nó. Đường màu nhấn đi qua các mẫu chính là sóng sin đó."
+  folded:
+    en: "The sine is above the Nyquist frequency. A slower sine passes through the same samples, and a transform cannot tell the two apart: it shows the slower one."
+    vi: "Sóng sin nằm trên tần số Nyquist. Một sóng sin chậm hơn đi qua đúng các mẫu đó, và phép biến đổi không phân biệt được hai sóng: nó cho thấy sóng chậm hơn."
+  zero:
+    en: "Every sample falls on a zero of the sine, so the samples are all 0 and the sine is not seen at all. Shift the frequency a little and it comes back."
+    vi: "Mẫu nào cũng rơi đúng vào một điểm không của sóng sin, nên mọi mẫu đều bằng 0 và sóng sin hoàn toàn không hiện ra. Dịch tần số đi một chút là nó xuất hiện lại."
+checks:
+  # the start, f = 7 Hz and fs = 8 Hz
+  - in: {}
+    out: {alias: 1, nyquist: 4, say: folded}
+  - in: {f: 3}
+    out: {alias: 3, nyquist: 4, say: "true"}
+  - in: {f: 4}
+    out: {alias: 4, nyquist: 4, say: zero}
+  - in: {f: 8}
+    out: {alias: 0, nyquist: 4, say: zero}
+  - in: {f: 9}
+    out: {alias: 1, nyquist: 4, say: folded}
+  - in: {f: 13}
+    out: {alias: 3, nyquist: 4, say: folded}
+  - in: {fs: 20}
+    out: {alias: 7, nyquist: 10, say: "true"}
+  - in: {f: 19.9, fs: 2}
+    out: {alias: 0.1, nyquist: 1, say: folded}
+  - in: {f: 20, fs: 2}
+    out: {alias: 0, nyquist: 1, say: zero}

@@ -165,6 +165,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the number of samples'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the number of inner points of the grid'
@@ -643,6 +646,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: '$e^{-2\pi i/N}$, the base of the twiddle factors $W^k$'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the entry of a push $W\cos\omega t$ between two states'
@@ -1074,6 +1080,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the length of the recording, $N/f_\mathrm{s}$'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the elongation period of a moon'
@@ -1763,6 +1772,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'a whole number of turns in @eq:fft-alias; in @sec:fft-fast, the index of a pair of samples'
       # S15 Energy, Momentum and Rotation, chapter 13
       - scope: S15/13-fluids-in-motion
         meaning: 'the mass of a body, in kg'
@@ -5470,6 +5482,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the place of a tone between the bins, in units of $\Delta f$'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the extinction index, minus the imaginary part of the complex index'
@@ -5759,6 +5774,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the amplitude of a sine'
       # F7 chapter 2, The new astronomy
       - scope: F7/02-the-new-astronomy
         meaning: 'the semi-major axis of an ellipse'
@@ -8645,6 +8663,9 @@ symbols:
     meaning: the step frequency
     volume: B1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the rate of sampling'
       - scope: F2
         meaning: a sampling rate
   - latex: 'q_k'
@@ -8687,6 +8708,9 @@ symbols:
     meaning: 'the probability of $k$ events in one interval'
     volume: F2
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the number of complex products of an FFT of $N$ samples, $P(N)$'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the share of the electrons that go the distance $x$ without a hit'
@@ -9856,11 +9880,18 @@ symbols:
     macro: 'O_k'
     meaning: 'the observed number of intervals in the class $k$'
     volume: Q1
+    local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the transform of the odd samples'
   - latex: 'E_k'
     macro: 'E_k'
     meaning: 'the expected number of intervals in the class $k$'
     volume: Q1
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the transform of the even samples'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the energy of the final state number $k$'
@@ -12250,6 +12281,9 @@ symbols:
     meaning: 'the distance between the blue and the red focus'
     volume: E3
     local:
+      # F5 chapter 10, The fast Fourier transform
+      - scope: F5/10-fast-fourier-transform
+        meaning: 'the spacing of the bins, $f_\mathrm{s}/N$'
       # Q2 chapter 13, Time-dependent perturbation theory
       - scope: Q2/13-transitions
         meaning: 'the full width of a resonance at half height; the distance of two fringes'
@@ -16394,3 +16428,24 @@ symbols:
     macro: '\sigma_\mathrm{T}'
     meaning: 'the Thomson cross-section'
     volume: E3
+  # F5 chapter 10, The fast Fourier transform
+  - latex: 'x_j'
+    macro: 'x_j'
+    meaning: 'sample $j$ of a signal, taken at the time $j/f_\mathrm{s}$'
+    volume: F5
+  - latex: 'X_k'
+    macro: 'X_k'
+    meaning: 'bin $k$ of the discrete Fourier transform'
+    volume: F5
+  - latex: 'f_k'
+    macro: 'f_k'
+    meaning: 'the frequency of bin $k$ of a discrete Fourier transform'
+    volume: F5
+  - latex: 'f_\mathrm{alias}'
+    macro: 'f_\mathrm{alias}'
+    meaning: 'the frequency at which a sampled sine shows'
+    volume: F5
+  - latex: 'f_\mathrm{max}'
+    macro: 'f_\mathrm{max}'
+    meaning: 'the highest frequency in a signal'
+    volume: F5
