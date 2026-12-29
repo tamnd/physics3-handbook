@@ -1,0 +1,10 @@
+# The labels of figs/B2/b2-04-gas-turbine.py in Vietnamese.
+'compressor': 'máy nén'
+'turbine': 'tuabin'
+'generator': 'máy phát'
+'burner': 'buồng đốt'
+'air': 'không khí'
+'natural gas': 'khí thiên nhiên'
+'exhaust, about 600\,°C': 'khí thải, khoảng 600\,°C'
+? 'A sketch of a gas turbine. On the left a compressor, drawn as a trapezoid that narrows to the right, takes in air at point 1. Its outlet, point 2, leads up into a burner box at the top, where natural gas comes in. The hot gas leaves the burner at point 3 and goes down into the turbine, a trapezoid that widens to the right. The exhaust leaves the turbine at point 4, at about 600 °C. A shaft runs through the compressor and the turbine to a generator box at the right.'
+: 'Hình vẽ phác một tuabin khí. Bên trái là máy nén, vẽ thành hình thang hẹp dần sang phải, hút không khí vào ở điểm 1. Cửa ra của nó, điểm 2, dẫn lên buồng đốt hình hộp ở trên cùng, nơi khí thiên nhiên đi vào. Khí nóng rời buồng đốt ở điểm 3 và đi xuống tuabin, một hình thang loe rộng dần sang phải. Khí thải rời tuabin ở điểm 4, ở khoảng 600 °C. Một trục chạy qua máy nén và tuabin tới máy phát hình hộp ở bên phải.'

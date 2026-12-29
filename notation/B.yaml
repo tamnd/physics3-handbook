@@ -521,3 +521,27 @@ symbols:
     concept: layer-model
     volume: B2/03-the-greenhouse-effect
     local: true
+  - latex: 'x'
+    macro: ""
+    meaning: share of vapour in wet steam, by mass
+    concept: rankine-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: 'w_\mathrm{p}'
+    macro: ""
+    meaning: work of the pump per kilogram of water, in J/kg
+    concept: rankine-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: '\bar T_\mathrm{h}'
+    macro: ""
+    meaning: mean temperature of the heat input of a cycle, in K
+    concept: rankine-cycle
+    volume: B2/04-heat-engines-and-power-plants
+    local: true
+  - latex: 'r_p'
+    macro: ""
+    meaning: pressure ratio of a compressor, p_2/p_1
+    concept: pressure-ratio
+    volume: B2/04-heat-engines-and-power-plants
+    local: false

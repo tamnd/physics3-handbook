@@ -3,5 +3,5 @@ budget: 38
 concepts: [endoreversible-efficiency, rankine-cycle, pressure-ratio, brayton-cycle]
 figures: [b2-04-opening, b2-04-plant, b2-04-limits, b2-04-rankine-loop, b2-04-ts, b2-04-heat-split, b2-04-improve, b2-04-gas-turbine, b2-04-brayton, b2-04-brayton-eta, b2-04-ex-reheat, b2-04-ex-best-ratio]
 sims: []
-data: [steam-tables]
+data: [steam-tables, nist-webbook-fluids]
 sources: [netl2019, carnot1824, curzon1975, chase1998, iea2012hele, lemmon2026, wagner2002, unsd2025balances, owid2026energy, omterra2026ogt5, schroeder2000, andrews2017]

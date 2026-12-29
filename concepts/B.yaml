@@ -405,6 +405,30 @@
     en: [infrared-active gases]
   home: B2/03-the-greenhouse-effect/03-ghg-absorbing-gases
   prerequisites: [electric-dipole, dipole-moment, normal-mode, thermal-radiation]
+- id: endoreversible-efficiency
+  term:
+    en: endoreversible efficiency
+    vi: hiệu suất thuận nghịch trong
+  home: B2/04-heat-engines-and-power-plants/01-pwp-carnot-limit
+  prerequisites: [carnot-efficiency, heat-engine]
+- id: rankine-cycle
+  term:
+    en: Rankine cycle
+    vi: chu trình Rankine
+  home: B2/04-heat-engines-and-power-plants/02-pwp-rankine
+  prerequisites: [heat-engine, enthalpy, entropy, latent-heat]
+- id: pressure-ratio
+  term:
+    en: pressure ratio
+    vi: tỉ số nén
+  home: B2/04-heat-engines-and-power-plants/03-pwp-brayton
+  prerequisites: [pressure]
+- id: brayton-cycle
+  term:
+    en: Brayton cycle
+    vi: chu trình Brayton
+  home: B2/04-heat-engines-and-power-plants/03-pwp-brayton
+  prerequisites: [adiabatic-process, ideal-gas, pressure-ratio]
 - id: betz-limit
   term:
     en: Betz limit

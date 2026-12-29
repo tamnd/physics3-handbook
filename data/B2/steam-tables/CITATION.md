@@ -1,0 +1,9 @@
+# How to cite the data
+
+E. W. Lemmon, I. H. Bell, M. L. Huber and M. O. McLinden, "Thermophysical Properties of Fluid Systems", in NIST Chemistry WebBook, NIST Standard Reference Database Number 69, edited by P. J. Linstrom and W. G. Mallard, National Institute of Standards and Technology, Gaithersburg, MD, https://webbook.nist.gov/chemistry/fluid/. Read on 29 December 2026, with eight digits: the saturated liquid and vapour of water at 18 pressures from 0.005 MPa to 22 MPa, with the temperature, the specific volume of the liquid and the enthalpy and the entropy of each phase; isobars of water and steam at 13 pressures from 2 MPa to 30 MPa, from 398.15 K to 948.15 K in steps of 5 K, with the density, the enthalpy, the entropy and the phase; and an isobar of liquid water at 10 MPa from 315 K to 325 K in steps of 0.5 K.
+
+The WebBook computes water from the IAPWS-95 formulation of W. Wagner and A. Pruß, Journal of Physical and Chemical Reference Data 31, 387-535 (2002). The enthalpy and the entropy count from the reference state of IAPWS-95, zero for the liquid at the triple point.
+
+The uncertainty. The WebBook states it below the table of results, and the extract has no column for it. For water it is 0.001 % in the density of the liquid up to 10 MPa and 0.05 % or less in the density of the vapour. On the line of saturation it is 0.025 % in the pressure, 0.0025 % in the density of the liquid and 0.1 % in the density of the vapour. It is larger near the critical point.
+
+In the book: `refs/lemmon2026.yaml` and `refs/wagner2002.yaml`. Used in B2, Chapter 4 (the states of the Rankine cycle, the temperature-entropy diagram, the efficiency of ideal steam cycles and the problems on them). The dome of the diagram comes from the line of saturation of T1, `data/T1/nist-webbook-fluids`.

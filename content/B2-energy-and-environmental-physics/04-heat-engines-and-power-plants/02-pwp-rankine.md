@@ -42,7 +42,7 @@ Take water at $\qty{10}{kPa}$, where $v = \qty{0.00101}{m^3/kg}$. A pump to $\qt
 ## The cycle on a temperature-entropy diagram
 
 ::: figure fig:pwp-ts {fig=b2-04-ts width=0.85 interactive=pwp-rankine}
-The ideal Rankine cycle of @ex:pwp-rankine on a temperature-entropy diagram, from the steam tables [@lemmon2026]. The dome bounds the states where liquid and vapour live together; its top is the critical point. The cycle runs 1 to 2 up the pump, a step too small to see. It runs 2 to 3 along the line of $\qty{10}{MPa}$ through the boiler, 3 to 4 down the turbine and 4 to 1 across the condenser. The shaded area under 2 to 3 is the heat in; the area under 4 to 1 is the heat out. The dashed rectangle is a Carnot cycle between the same highest and lowest temperatures. In the moving figure the reader sets the pressure of the boiler, the temperature of the steam and the temperature of the condenser.
+The ideal Rankine cycle of @ex:pwp-rankine on a temperature-entropy diagram, from the steam tables [@lemmon2026]. The dome bounds the states where liquid and vapour live together; its top is the critical point. The cycle runs 1 to 2 up the pump, a step too small to see. It runs 2 to 3 along the line of $\qty{10}{MPa}$ through the boiler, 3 to 4 down the turbine and 4 to 1 across the condenser. The whole area under 2 to 3, light and dark, is the heat in. The dark area under 4 to 1 is the heat out, and the light area inside the cycle is the net work. The dashed rectangle is a Carnot cycle between the same highest and lowest temperatures. In the moving figure the reader sets the pressure of the boiler, the temperature of the steam and the temperature of the condenser.
 :::
 
 T1 drew the Carnot cycle as a rectangle on a temperature-entropy diagram (T1, @fig:ent-ts-carnot). The area under a reversible path is the heat taken in, since $q = \int T\,\mathrm{d}s$. @fig:pwp-ts draws the Rankine cycle in the same way, with the dome of water behind it.
@@ -54,7 +54,7 @@ The pump moves the state up by a tiny step at constant entropy. In the boiler th
 | 1 | leaves the condenser, liquid | $\qty{10}{kPa}$ | $\qty{45.81}{°C}$ | 191.81 | 0.6492 |
 | 2 | leaves the pump, liquid | $\qty{10}{MPa}$ | $\qty{46.14}{°C}$ | 201.90 | 0.6492 |
 | 3 | leaves the boiler, steam | $\qty{10}{MPa}$ | $\qty{500}{°C}$ | 3375.13 | 6.5995 |
-| 4 | leaves the turbine, wet | $\qty{10}{kPa}$ | $\qty{45.81}{°C}$ | 2089.69 | 6.5995 |
+| 4 | leaves the turbine, wet | $\qty{10}{kPa}$ | $\qty{45.81}{°C}$ | 2089.68 | 6.5995 |
 | | boiling at $\qty{10}{kPa}$, liquid and vapour | | | 191.81, 2583.86 | 0.6492, 8.1488 |
 | | boiling at $\qty{10}{MPa}$, liquid and vapour | | $\qty{311.00}{°C}$ | 1408.06, 2725.49 | 3.3606, 5.6160 |
 
@@ -68,9 +68,9 @@ An ideal Rankine cycle runs between $\qty{10}{MPa}$ and $\qty{10}{kPa}$, with st
 *Solution.* State 1 is liquid at its boiling point, so $h_1 = \qty{191.81}{kJ/kg}$ and $v_1 = \qty{0.00101027}{m^3/kg}$. By @eq:pwp-pump the pump needs $w_\mathrm{p} = 0.00101027 \times 9990 = \qty{10.09}{kJ/kg}$, so $h_2 = \qty{201.90}{kJ/kg}$. State 3 is read from the table, $h_3 = \qty{3375.13}{kJ/kg}$ and $s_3 = \qty{6.5995}{kJ/(kg K)}$. State 4 has the same entropy and lies inside the dome. By T1, @eq:frg-mix, the share of vapour is
 $$ x_4 = \frac{s_4 - s_\mathrm{l}}{s_\mathrm{v} - s_\mathrm{l}} = \frac{6.5995 - 0.6492}{8.1488 - 0.6492} = 0.7934 , $$
 and its enthalpy is
-$$ h_4 = h_\mathrm{l} + x_4\,(h_\mathrm{v} - h_\mathrm{l}) = 191.81 + 0.7934 \times 2392.05 = \qty{2089.69}{kJ/kg} . $$ {#eq:pwp-mix-state}
-The turbine gives $w_\mathrm{t} = 3375.13 - 2089.69 = \qty{1285.44}{kJ/kg}$, and the boiler takes in $q_\mathrm{in} = 3375.13 - 201.90 = \qty{3173.23}{kJ/kg}$. By @eq:pwp-rankine,
-$$ \eta = \frac{1285.44 - 10.09}{3173.23} = 0.402 . $$
+$$ h_4 = h_\mathrm{l} + x_4\,(h_\mathrm{v} - h_\mathrm{l}) = 191.81 + 0.7934 \times 2392.05 = \qty{2089.7}{kJ/kg} . $$ {#eq:pwp-mix-state}
+The turbine gives $w_\mathrm{t} = 3375.13 - 2089.68 = \qty{1285.45}{kJ/kg}$, and the boiler takes in $q_\mathrm{in} = 3375.13 - 201.90 = \qty{3173.23}{kJ/kg}$. By @eq:pwp-rankine,
+$$ \eta = \frac{1285.45 - 10.09}{3173.23} = 0.402 . $$
 
 *Check.* The tables give the liquid at $\qty{10}{MPa}$ with the entropy of state 1 at $\qty{46.14}{°C}$, with $h_2 - h_1 = \qty{10.07}{kJ/kg}$. The simple formula is off by 0.2 percent. The pump takes less than 1 percent of the work of the turbine.
 :::
@@ -95,7 +95,7 @@ Where the heat of the boiler goes in @ex:pwp-rankine, per kilogram of water, fro
 
 ## Real machines
 
-A real turbine is not reversible. Friction in the steam and leaks past the blades make entropy, and the turbine gives less work than the ideal $h_3 - h_4$. Suppose that it gives 85 percent of the ideal work, an assumed value. Then $w_\mathrm{t} = 0.85 \times \qty{1285.44}{kJ/kg} = \qty{1092.6}{kJ/kg}$. The lost work stays in the steam as heat, and the steam leaves drier, with $x = 0.874$. With the ideal pump the efficiency falls from 0.402 to $(1092.6 - 10.1)/3173.2 = 0.341$. A pump at 85 percent hardly changes this, to 0.341.
+A real turbine is not reversible. Friction in the steam and leaks past the blades make entropy, and the turbine gives less work than the ideal $h_3 - h_4$. Suppose that it gives 85 percent of the ideal work, an assumed value. Then $w_\mathrm{t} = 0.85 \times \qty{1285.45}{kJ/kg} = \qty{1092.6}{kJ/kg}$. The lost work stays in the steam as heat, and the steam leaves drier, with $x = 0.874$. With the ideal pump the efficiency falls from 0.402 to $(1092.6 - 10.1)/3173.2 = 0.341$. A pump at 85 percent hardly changes this, to 0.341.
 
 So the loss in the turbine costs more than six points. The rest of the gap to the Carnot limit comes from the low mean temperature of the heat input.
 

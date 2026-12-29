@@ -27,7 +27,7 @@ The **Brayton cycle** is the ideal cycle of a gas turbine. An ideal gas is squee
 ## The efficiency of the ideal cycle
 
 ::: figure fig:pwp-brayton {fig=b2-04-brayton width=1}
-The ideal Brayton cycle of @ex:pwp-brayton, with $r_p = 20$, air at $\qty{288}{K}$ and gas at $\qty{1644}{K}$ out of the burner. (a) On a pressure-volume diagram: two adiabats joined by two lines of constant pressure. (b) On a temperature-entropy diagram: the adiabats are vertical, and the lines of constant pressure curve upward. The area under 2 to 3 is the heat in, and the area under 4 to 1 the heat out.
+The ideal Brayton cycle of @ex:pwp-brayton, with $r_p = 20$, air at $\qty{288}{K}$ and gas at $\qty{1644}{K}$ out of the burner. (a) On a pressure-volume diagram: two adiabats joined by two lines of constant pressure. (b) On a temperature-entropy diagram: the adiabats are vertical, and the lines of constant pressure curve upward. The whole area under 2 to 3, light and dark, is the heat in. The dark area under 4 to 1 is the heat out, and the light area inside the cycle is the net work.
 :::
 
 ::: derivation der:pwp-brayton (The efficiency of the ideal Brayton cycle)
