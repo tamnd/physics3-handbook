@@ -38,7 +38,7 @@ since $\mu_0\sigma = \sigma/(\varepsilon_0 c^2) = E_y/c^2$. Two pairs of plates,
 
 Turn the plates by a right angle about the $x$ axis, so that they lie parallel to the $xy$ plane. Then the same steps relate $E_z$ and $B_y$, with the signs that the turn brings: $E'_z = \gamma(E_z + vB_y)$ and $B'_y = \gamma(B_y + vE_z/c^2)$.
 
-The parts along the boost do not change. For $E_x$ this is the second case of @der:emr-plates: plates at right angles to $x$ keep their charge on each area at any speed, and their motion face first makes no magnetic field. For $B_x$ take a long solenoid along $x$, with $B_x = \mu_0 nI$ (@eq:bsv-solenoid). In a frame in which the solenoid moves along its axis, its turns are closer by $\gamma$, so $n$ grows by $\gamma$. The charge that goes round a turn in a second of the solenoid's clock takes $\gamma$ seconds in that frame (@eq:tdl-dilation), so the current falls by $\gamma$. The product $nI$ is unchanged, and so is $B_x$.
+The parts along the boost do not change. For $E_x$ this is the second case of @der:emr-plates: plates at right angles to $x$ keep their charge on each area at any speed, and their motion face first makes no magnetic field. For $B_x$ take a long solenoid along $x$, with $B_x = \mu_0 nI$ (@eq:bsv-solenoid). In a frame in which the solenoid moves along its axis, the spacing of its turns is divided by $\gamma$, so $n$ grows by $\gamma$. The charge that goes round a turn in a second of the solenoid's clock takes $\gamma$ seconds in that frame (@eq:tdl-dilation), so the current is divided by $\gamma$. The product $nI$ is unchanged, and so is $B_x$.
 
 ## The rule
 

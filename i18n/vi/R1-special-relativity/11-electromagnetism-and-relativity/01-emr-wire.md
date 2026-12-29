@@ -1,7 +1,7 @@
 ---
 title: Điện tích cạnh một dòng điện, trong hai hệ quy chiếu
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/01-emr-wire.md
-source_hash: "a8a68e1f"
+source_hash: "6f8a83db"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ và quy tắc bàn tay phải cho thấy lực hướng về phía dây. Một �
 
 Bây giờ hãy lấy hệ $S'$ chuyển động cùng điện tích, với tốc độ $u$ theo chiều $+x$. Trong $S'$ điện tích đứng yên, nên không lực từ nào tác dụng lên nó, dù ở đó có từ trường nào đi nữa. Thế nhưng trong $S$ điện tích tăng tốc về phía dây. Một phép chuyển hệ dọc theo $x$ không làm thay đổi tọa độ $y$, nên trong $S'$ điện tích cũng tăng tốc về phía dây. Lực duy nhất tác dụng lên một điện tích đứng yên là lực điện. Vậy trong $S'$ dây phải mang một điện tích tổng.
 
-Điện tích của một hạt như nhau trong mọi hệ quy chiếu. Thực nghiệm cho thấy điều đó: trong một nguyên tử, các electron chuyển động nhanh còn hạt nhân chuyển động chậm, vậy mà các nguyên tử đều trung hòa [@purcell2013]. Vì thế điện tích trên mỗi đơn vị dài của một hàng chỉ thay đổi do độ dài của hàng thay đổi. Giả sử một hàng mang điện tích $\lambda_0$ trên mỗi đơn vị dài trong hệ mà ở đó hàng đứng yên. Trong một hệ mà ở đó hàng chuyển động dọc theo chiều dài của nó với tốc độ $w$, khoảng cách giữa các hạt ngắn đi $\gamma_w$ lần (@eq:tdl-contraction). Khi đó hàng mang điện tích $\gamma_w\lambda_0$ trên mỗi đơn vị dài.
+Điện tích của một hạt như nhau trong mọi hệ quy chiếu. Thực nghiệm cho thấy điều đó: trong một nguyên tử, các electron chuyển động nhanh còn hạt nhân chuyển động chậm, vậy mà các nguyên tử đều trung hòa [@purcell2013]. Vì thế điện tích trên mỗi đơn vị dài của một hàng chỉ thay đổi do độ dài của hàng thay đổi. Giả sử một hàng mang điện tích $\lambda_0$ trên mỗi đơn vị dài trong hệ mà ở đó hàng đứng yên. Trong một hệ mà ở đó hàng chuyển động dọc theo chiều dài của nó với tốc độ $w$, khoảng cách giữa các hạt bị chia cho $\gamma_w$ (@eq:tdl-contraction). Khi đó hàng mang điện tích $\gamma_w\lambda_0$ trên mỗi đơn vị dài.
 
 ::: derivation der:emr-wire-charge (Điện tích của dây trong hệ của điện tích)
 Các ion đứng yên trong $S$, với điện tích $\lambda$ trên mỗi đơn vị dài. Trong $S'$ chúng chuyển động với tốc độ $u$ theo chiều $-x$, nên điện tích trên mỗi đơn vị dài của chúng là
@@ -68,7 +68,7 @@ Bước ở giữa dùng $\varepsilon_0 c^2 = 1/\mu_0$, suy ra từ $c = 1/\sqrt
 
 ## Hai hệ có đồng ý với nhau không?
 
-Trong $S$ lực bằng $quB$, còn trong $S'$ lực bằng $\gamma_u quB$. Hai lực khác nhau một hệ số $\gamma_u$, và chúng phải khác nhau như vậy. Lực vuông góc với phép chuyển hệ. Giả sử điện tích nhận thêm một động lượng nhỏ $\Delta p_y$ hướng về phía dây. Một phép chuyển hệ dọc theo $x$ không làm đổi thành phần $y$ của động lượng (@eq:fvc-boost), nên cả hai hệ đều đếm được cùng một $\Delta p_y$. Trong $S'$ điện tích đứng yên, và nó nhận $\Delta p_y$ trong khoảng thời gian $\Delta t'$ theo đồng hồ của chính nó. Trong $S$ cũng hai sự kiện ấy cách nhau $\Delta t = \gamma_u \Delta t'$ (@eq:tdl-dilation). Vậy lực trong $S$, bằng $\Delta p_y/\Delta t$, nhỏ hơn $\gamma_u$ lần:
+Trong $S$ lực bằng $quB$, còn trong $S'$ lực bằng $\gamma_u quB$. Hai lực khác nhau một hệ số $\gamma_u$, và chúng phải khác nhau như vậy. Lực vuông góc với phép chuyển hệ. Giả sử điện tích nhận thêm một động lượng nhỏ $\Delta p_y$ hướng về phía dây. Một phép chuyển hệ dọc theo $x$ không làm đổi thành phần $y$ của động lượng (@eq:fvc-boost), nên cả hai hệ đều đếm được cùng một $\Delta p_y$. Trong $S'$ điện tích đứng yên, và nó nhận $\Delta p_y$ trong khoảng thời gian $\Delta t'$ theo đồng hồ của chính nó. Trong $S$ cũng hai sự kiện ấy cách nhau $\Delta t = \gamma_u \Delta t'$ (@eq:tdl-dilation). Vậy lực trong $S$, bằng $\Delta p_y/\Delta t$, bằng lực trong $S'$ chia cho $\gamma_u$:
 
 $$
 F = \frac{F'}{\gamma_u} .

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/solutions.md
-source_hash: "1c29d517"
+source_hash: "fd52aebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ reviewed_by: ""
 ::: answer chk:emr-invariants
 1. Ở đây $E/c = 3{,}0 \times 10^8/2{,}998 \times 10^8 = \qty{1.0}{T}$, nhỏ hơn $B$, nên có một hệ như vậy. Theo @eq:emr-drift-frame, hệ ấy chuyển động với tốc độ $E/B = \qty{1.5e8}{m/s}$, tức là $0{,}50c$, dọc theo $\mathbf{E} \times \mathbf{B}$, tức là theo chiều $+x$. Từ trường của nó bằng $B/\gamma = 2{,}0 \times \sqrt{1 - 0{,}50^2} = \qty{1.73}{T}$.
 2. Không. Tích $\mathbf{E}\cdot\mathbf{B} = EB\cos 30°$ khác không, và nó như nhau trong mọi hệ. Hai trường vuông góc với nhau sẽ cho tích bằng không.
-3. Nhỏ đi $1/D = \sqrt{1{,}6/0{,}4} = 2$ lần: điện trường chỉ còn một nửa.
+3. Hệ số là $D = \sqrt{0{,}4/1{,}6} = 1/2$: điện trường chỉ còn một nửa.
 :::
 
 ## Bài tập
