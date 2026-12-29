@@ -24,7 +24,7 @@ Hình lập phương cạnh $a$ với mặt $z = a$ ở thế $V_0$ và các m�
 
 Giờ xét một khe dài rộng $w$ khoét vào một tấm dày nối đất, hai thành khe tại $x = 0$ và $x = w$, độ sâu theo trục $z$. Một điện trường bên ngoài chạm tới miệng khe, $z = 0$. Bên trong, phương trình Laplace với $V = 0$ trên cả hai thành cho các số hạng $\sin(n\pi x/w)\,e^{\pm n\pi z/w}$. Một điện trường lớn dần theo độ sâu thì không có nguồn, nên chỉ các số hạng tắt dần được phép:
 $$ V = \sum_{n=1}^{\infty} A_n\,\sin\frac{n\pi x}{w}\,e^{-n\pi z/w} . $$ {#eq:bnd-slot}
-Các hệ số phụ thuộc vào điện trường ở miệng khe, nhưng tốc độ tắt thì không. Vào sâu một chút, chỉ còn lại số hạng đầu, và điện trường tắt như $e^{-\pi z/w}$, cứ vào sâu thêm một bề rộng thì nhân với $e^{-\pi} = 0{,}043$. Để giảm một nghìn lần cần độ sâu $\ln 1000/\pi = 2{,}2$ bề rộng. Khe hẹp che chắn tốt hơn khe rộng, vì hai thành ở gần nhau hơn và tốc độ tắt tăng như $1/w$.
+Các hệ số phụ thuộc vào điện trường ở miệng khe, nhưng tốc độ tắt thì không. Vào sâu một chút, chỉ còn lại số hạng đầu, và điện trường tắt như $e^{-\pi z/w}$, cứ vào sâu thêm một bề rộng thì nhân với $e^{-\pi} = 0{,}043$. Để điện trường còn một phần nghìn cần độ sâu $\ln 1000/\pi = 2{,}2$ bề rộng. Khe hẹp che chắn tốt hơn khe rộng, vì hai thành ở gần nhau hơn và tốc độ tắt tăng như $1/w$.
 
 Nếu miệng khe được giữ ở cùng một thế $V_0$, như khi khe hướng về một điện cực lớn, thì tổng có dạng đóng
 $$ V = \frac{2V_0}{\pi}\arctan\frac{\sin(\pi x/w)}{\sinh(\pi z/w)} , $$
@@ -41,7 +41,7 @@ Một ống đường kính $2a$ dập tắt điện trường nhanh hơn một 
 :::
 
 ::: example ex:bnd-vent (Lỗ thông gió trên hộp kim loại)
-Một hộp kim loại có một lỗ tròn đường kính \qty{1.0}{cm} để thông gió. Nếu thành hộp là một tấm dày \qty{1}{mm}, ở độ sâu \qty{1}{mm} trong lỗ còn lại bao nhiêu phần điện trường tĩnh ở miệng lỗ? Lỗ phải dài bao nhiêu, dưới dạng một ống, để giảm điện trường một nghìn lần?
+Một hộp kim loại có một lỗ tròn đường kính \qty{1.0}{cm} để thông gió. Nếu thành hộp là một tấm dày \qty{1}{mm}, ở độ sâu \qty{1}{mm} trong lỗ còn lại bao nhiêu phần điện trường tĩnh ở miệng lỗ? Lỗ phải dài bao nhiêu, dưới dạng một ống, để điện trường giảm còn một phần nghìn?
 
 *Ước lượng.* Điện trường tắt trên một độ dài cỡ bán kính, \qty{5}{mm}. Một milimét chỉ là một phần nhỏ của độ dài đó, nên phần lớn điện trường lọt qua.
 

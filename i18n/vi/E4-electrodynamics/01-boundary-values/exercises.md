@@ -81,3 +81,51 @@ Một người cao $h = \qty{1.75}{m}$ đứng trên mặt đất trong một đ
 ::: exercise exr:bnd-oven-door {level=2 kind=computation}
 Cửa của một lò vi sóng chạy ở \qty{2.45}{GHz} có các lỗ tròn đường kính \qty{3.0}{mm} trên một tấm kim loại. Với sóng trong ống tròn, số hạng tắt chậm nhất dùng nghiệm đầu tiên của $J_1'$, $j'_{11} = 1{,}841$, thay cho $j_{01}$. (a) Tìm tốc độ tắt $\sqrt{(j'_{11}/a)^2 - k^2}$ trong các lỗ, và nó khác tốc độ tắt ở tần số không bao nhiêu. (b) Phần nào của điện trường ở một đầu lỗ còn lại sau \qty{1}{mm} và sau \qty{3}{mm} dọc theo lỗ? (c) Tìm bước sóng ngưỡng cắt của một ống đường kính \qty{1.0}{cm}, và tần số mà dưới đó ống còn che chắn được. (d) Một lỗ tròn được phép lớn đến đâu trước khi sóng của lò truyền qua được?
 :::
+
+## Quả cầu trong điện trường đều
+
+::: exercise exr:bnd-charged-ball-force {level=2 kind=derivation}
+Điện trường kéo mỗi mét vuông mặt một vật dẫn với lực $\sigma^2/(2\varepsilon_0)$, theo pháp tuyến hướng ra ngoài; Chương 5 suy ra điều này từ ứng suất của trường. (a) Với quả cầu tích điện của @eq:bnd-charged-ball, viết thành phần $z$ của lực kéo lên một vành nằm giữa $\theta$ và $\theta + \mathrm{d}\theta$, rồi lấy tích phân trên cả quả cầu. Chứng minh rằng hợp lực bằng $QE_0$. (b) Với quả cầu trung hoà, tìm lực kéo lên nửa trên, $0 < \theta < 90°$. Vì sao cả quả cầu không chịu lực nào? (c) Một giọt nước bán kính \qty{1}{mm} lơ lửng trong điện trường \qty{100}{kV/m} dưới một đám mây dông. So sánh lực kéo ở (b) với lực $2\pi a\gamma$ mà sức căng mặt ngoài $\gamma = \qty{0.072}{N/m}$ dùng để giữ hai nửa giọt nước dính vào nhau.
+:::
+
+::: exercise exr:bnd-carnegie-current {level=2 kind=data}
+Bộ dữ liệu `carnegie-curve` (@fig:bnd-carnegie) cho điện trường khi trời quang của chuyến đi VII theo từng giờ. Lúc 19,5; 20,5; 21,5 và 22,5 giờ UT, các giá trị là 156,1; 152,2; 144,3 và \qty{134.4}{V/m} [@harrison2020]. (a) Tìm điện tích của Trái Đất ở mỗi giờ, biết $4\pi\varepsilon_0R^2 = \qty{4516}{C}$ cho mỗi vôn trên mét. (b) Tìm tốc độ biến thiên lớn nhất của điện tích từ giờ này sang giờ sau, tính bằng ampe. (c) Điện tích rò qua không khí với thời gian $\tau = \qty{580}{s}$ của @sec:bnd-spheres, nên dòng rò bằng $Q/\tau$. Tìm dòng rò lúc 19,5 và lúc 22,5 giờ UT. Dùng tốc độ ở (b) gần mỗi giờ đó, tìm dòng điện $I_\mathrm{s} = Q/\tau + \mathrm{d}Q/\mathrm{d}t$ mà các cơn dông phải mang. (d) $I_\mathrm{s}$ khác dòng rò bao nhiêu? Điều đó cho biết gì về mức độ điện trường bám theo các cơn dông? (e) Làm như vậy cho cả 24 giờ trong tệp, với tốc độ lấy từ giờ trước đến giờ sau, rồi tìm dòng điện dông nhỏ nhất và lớn nhất trong ngày.
+:::
+
+::: exercise exr:bnd-lightning-rod {level=3 kind=estimation}
+Một cột thu lôi cao \qty{10}{m}, bán kính \qty{1}{cm}, đứng trên mặt đất phẳng trong một điện trường thẳng đứng $E_0$. (a) Mô hình hoá cột cùng với ảnh của nó như một khối phỏng cầu thuôn bằng kim loại có các bán trục $c = \qty{10}{m}$ và $b = \qty{1}{cm}$. Với một khối phỏng cầu dài, $n_z \approx (b/c)^2[\ln(2c/b) - 1]$. Tìm thừa số ở đỉnh. (b) Tìm bán kính cong $b^2/c$ ở đỉnh khối phỏng cầu này, và giải thích vì sao một cột thật có đầu tròn bán kính $b$ có thừa số nhỏ hơn nhiều. (c) Với điện tích trên mỗi đơn vị dài của @exr:bnd-person-under-line, một cột có đầu tròn có thừa số vào cỡ $(h/b)/\ln(2h/b)$. Tìm thừa số đó. (d) Phóng điện vầng quang bắt đầu ở gần \qty{3}{MV/m}. Với mỗi mô hình, tìm điện trường $E_0$ tại đó nó bắt đầu, rồi so sánh với điện trường khi trời quang và với điện trường \qty{10}{kV/m} dưới một cơn dông.
+:::
+
+## Hình trụ trong điện trường đều
+
+::: exercise exr:bnd-ellipse {level=3 kind=derivation}
+Ánh xạ $z = \zeta + k/\zeta$, với $k$ thực, biến đường tròn $|\zeta| = R$ trong mặt phẳng $\zeta$ thành một elip trong mặt phẳng $z$ (@fig:bnd-exr-ellipse). (a) Chứng minh rằng elip có các bán trục $a_x = R + k/R$ và $a_y = R - k/R$, nên $R = (a_x + a_y)/2$. (b) Chứng minh rằng thế phức $F = -E_0(\zeta - R^2/\zeta)$ có $\operatorname{Re}F = 0$ trên elip, và $\operatorname{Re}F \to -E_0x$ ở xa. Vậy đó là thế của một hình trụ elip dẫn điện trong điện trường $E_0$ dọc theo $x$. (c) Điện trường bằng $|\mathrm{d}F/\mathrm{d}z| = |\mathrm{d}F/\mathrm{d}\zeta|/|\mathrm{d}z/\mathrm{d}\zeta|$. Tìm nó tại đỉnh $\zeta = R$, và chứng minh rằng nó bằng $(1 + a_x/a_y)E_0$, @eq:bnd-ellipse. (d) Làm như vậy với $F = -E_0(\zeta + R^2/\zeta)$, một hình trụ không cho dòng điện đi qua, và tìm điện trường ở hai bên sườn của nó.
+:::
+
+::: figure fig:bnd-exr-ellipse {fig=e4-01-exr-ellipse width=1}
+Ánh xạ của @exr:bnd-ellipse. (a) Mặt phẳng $\zeta$: đường tròn $|\zeta| = R$ (màu mực) và các đường đẳng thế của $-E_0(\zeta - R^2/\zeta)$ quanh nó (màu xám). (b) Mặt phẳng $z$ sau ánh xạ $z = \zeta + k/\zeta$ với $k = R^2/2$: đường tròn đã thành một elip với $a_x/a_y = 3$, và cũng những đường cong ấy là các đường đẳng thế quanh elip. Các điểm $\zeta = \pm R$ đi tới hai đỉnh $z = \pm a_x$ (các chấm).
+:::
+
+::: exercise exr:bnd-tin-frequency {level=2 kind=computation}
+Coi lớp kép của một lon để trần là một điện dung thuần $C$ trên mỗi mét vuông, sao cho $\ell = -\mathrm{i}\ell_0$ trong @eq:bnd-surface-layer với $\ell_0 = \sigma/(\omega C)$. (a) Chứng minh rằng điện trường ở mặt trước bằng $|1 + K|E_0 = 2E_0/\sqrt{1 + (\ell_0/a)^2}$, và tìm điện trường ở bên sườn. (b) Với $\sigma = \qty{0.05}{S/m}$ và $C = \qty{0.1}{F/m^2}$, tìm tần số tại đó thừa số ở mặt trước của lon \qty{10}{mm} đã giảm còn 1,9, và tần số tại đó nó bằng 1. (c) Một đồng hồ đo chỉ được nhà sản xuất cam kết từ 40 đến \qty{400}{Hz}. Tần số \qty{300}{Hz} có đủ tốt cho bài thực hành với lon \qty{73}{mm} không? (d) Đồng hồ chỉ bao nhiêu ở mặt trước lon \qty{10}{mm} ở \qty{10}{Hz}, và một card âm thanh thấy được điều gì mà đồng hồ không thấy?
+:::
+
+## Khay thật trên lưới
+
+::: exercise exr:bnd-tray-length {level=2 kind=computation}
+@fig:bnd-exr-length cho độ thay đổi của điện trường ở mặt trước lon để trần \qty{73}{mm}, tính từ chuỗi của @sec:bnd-relaxation, trong các khay rộng \qty{30}{cm} và dài $L$ từ 36 đến \qty{90}{cm}. Tại $L$ bằng 0,36; 0,45; 0,54; 0,72 và \qty{0.90}{m}, độ thay đổi lần lượt là $+3{,}20$; $+1{,}50$; $+0{,}44$; $-0{,}85$ và $-1{,}60$ %. (a) Vẽ độ thay đổi theo $1/L$, khớp một đường thẳng, và tìm chỗ nó cắt $1/L = 0$. So sánh với $-4{,}5$ % khi chỉ có các thành khay. (b) Trong một lớp mỏng, một đĩa nhỏ dẫn điện có diện tích $A$ làm điện dẫn của một dải dài $L$, rộng $W$ tăng thêm một phần $2A/(LW)$. Giải thích vì sao điện trường gần lon tăng thêm cùng phần đó khi hiệu điện thế giữa hai lá nhôm được giữ cố định. (c) So sánh hệ số góc của đường thẳng với $2\pi a^2/W$. (d) Khay phải dài bao nhiêu để điện trường ở mặt trước sai khác giá trị khi chỉ có các thành không quá 1 %?
+:::
+
+::: figure fig:bnd-exr-length {fig=e4-01-exr-length width=0.8}
+Độ thay đổi của điện trường ở mặt trước một lon để trần \qty{73}{mm}, tính bằng phần trăm so với giá trị $2E_0$ khi nước trải rộng. Khay rộng \qty{30}{cm}, và độ thay đổi được vẽ theo chiều dài $L$ của khay (các chấm, tính từ chuỗi). Đường nét đứt ứng với trường hợp chỉ có các thành, $-4{,}5$ %, giá trị mà một khay dài vô hạn đạt tới.
+:::
+
+## Bài thực hành
+
+::: exercise exr:bnd-probe-length {level=2 kind=derivation}
+Đầu dò của @lab:bnd-can-in-tray có hai ghim cách nhau $2\delta$, và nó đọc hiệu thế giữa hai ghim chia cho $2\delta$ (@fig:bnd-exr-probe). (a) Dùng @eq:bnd-cyl-conductor để chứng minh rằng trên trục, phía trước một lon để trần trong nước trải rộng, khi tâm đầu dò cách trục lon một khoảng $s$, đầu dò đọc được $E_0[1 + a^2/(s^2 - \delta^2)]$. (b) Dùng @eq:bnd-cyl-insulator để chứng minh rằng ở ngay bên sườn một lon quấn băng dính, với hai ghim nằm dọc theo điện trường, đầu dò đọc được $E_0[1 + a^2/(s^2 + \delta^2)]$. (c) Với $a = \qty{36.5}{mm}$, $\delta = \qty{2.5}{mm}$ và tâm đầu dò cách mặt lon \qty{5}{mm}, tìm xem mỗi số đọc sai khác điện trường tại tâm đầu dò bao nhiêu. (d) Tâm đầu dò phải cách mặt lon bao xa để sai khác dưới 0,1 %?
+:::
+
+::: figure fig:bnd-exr-probe {fig=e4-01-exr-probe width=0.8}
+Đầu dò gồm hai ghim cách nhau $2\delta$ đặt gần một lon bán kính $a$, nhìn từ trên xuống, trong điện trường $E_0$ hướng từ trái sang phải. Trên trục, phía trước lon để trần, hai ghim nằm dọc theo đường sức (các chấm màu mực). Ở bên sườn lon quấn băng dính, chúng cũng nằm dọc theo điện trường, vắt ngang qua đường thẳng kẻ từ tâm lon (các chấm màu nhấn). Khoảng cách $s$ tính từ trục lon đến tâm đầu dò.
+:::
