@@ -1,7 +1,7 @@
 ---
 title: Đọc một bảng số cũ
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/02-rdp-old-table.md
-source_hash: "7435336f"
+source_hash: "87f93cc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Ptolemy đo một hoàng kinh như thế nào? Không thể thấy sao cùng lú
 
 Ông thuật lại đầy đủ một lần quan sát, @fig:rdp-regulus-chain. Hôm ấy là ngày 9 tháng Pharmouthi của lịch Ai Cập, năm thứ hai triều Antoninus, tại Alexandria. Ông đo khoảng cách từ Mặt Trời đến Mặt Trăng lúc $5\tfrac{1}{2}$ giờ phân sau giữa trưa, khi Mặt Trời đang lặn. Nửa giờ sau, khi Mặt Trời đã lặn, ông đo khoảng cách từ Mặt Trăng đến Regulus [@ptolemy1816, p. 12]. Ngày ấy là 23 tháng 2 năm 139 theo lịch của chúng ta, như một bài tập ở cuối chương cho thấy.
 
-::: figure fig:rdp-regulus-chain {fig=f7-01-regulus-chain width=1}
+::: figure fig:rdp-regulus-chain {fig=f7-01-regulus-chain width=1 interactive=rdp-chain}
 Chuỗi đo của Ptolemy từ Mặt Trời đến Regulus vào ngày 9 Pharmouthi năm thứ hai triều Antoninus [@ptolemy1816, p. 12]. Mỗi cung là một hiệu hoàng kinh đo được hoặc tính được. Bước nhảy tại Mặt Trăng là chuyển động của nó trong nửa giờ và sự thay đổi thị sai của nó.
 :::
 
@@ -94,7 +94,7 @@ p_\mathrm{P} = \frac{2\tfrac{2}{3}° \times 3600''/°}{265\ \text{years}} = \qty
 $$ {#eq:rdp-ptolemy-rate}
 so với tốc độ trung bình thực $\qty{49.85}{″}$ mỗi năm trong cùng những năm đó. Tốc độ của ông bằng 0,73 lần tốc độ thực. @fig:rdp-regulus-time vẽ hai tốc độ này trên hoàng kinh của Regulus. Từ các vị trí hiện đại, hoàng kinh thực của Regulus là $\qty{120.37}{°}$ vào năm 128 TCN và $\qty{124.04}{°}$ tại kỉ nguyên của Ptolemy, năm 137,5. Giá trị của Hipparchus nhỏ hơn $0{,}54°$, và của Ptolemy nhỏ hơn $1{,}5°$. Hiệu giữa hai giá trị, $2{,}67°$, nhỏ hơn độ thay đổi thực, $3{,}67°$.
 
-::: figure fig:rdp-regulus-time {fig=f7-01-regulus-time width=0.86}
+::: figure fig:rdp-regulus-time {fig=f7-01-regulus-time width=0.86 interactive=rdp-precession}
 Hoàng kinh của Regulus theo thời gian. Đường liền là hoàng kinh thực, tính từ Bright Star Catalogue [@hoffleit1991] và tuế sai của Capitaine và cộng sự [@capitaine2003]. Các dấu rỗng là giá trị của Hipparchus và Ptolemy [@ptolemy1816, p. 12]. Đường nét đứt qua chúng là tốc độ của Ptolemy, một độ trong một trăm năm.
 :::
 

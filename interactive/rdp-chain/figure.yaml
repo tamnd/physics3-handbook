@@ -1,0 +1,64 @@
+# F7, chapter 1, fig:rdp-regulus-chain. Ptolemy's chain from the Sun to Regulus on 23 February 139, in the model of
+# the still program figs/F7/f7-01-regulus-chain.py, with an error d added to the place of his Sun. The measured arcs
+# stay as they are, so the Moon and Regulus move by d with the Sun. The true longitude of Regulus that evening is the
+# line of figs/F7/f7-01-regulus-time.py in AD 139. The true Sun, 333.769 degrees, is that of Section 3 (Meeus 1998,
+# ch. 25). The start value d = 0 is Ptolemy's own chain, the still picture.
+inputs:
+  - key: d
+    label:
+      en: "Error added to Ptolemy's Sun, <var>d</var> (°)"
+      vi: "Sai số cộng vào Mặt Trời của Ptolemy, <var>d</var> (°)"
+    min: -1.5
+    max: 1.5
+    step: 0.01
+    start: 0
+readout:
+  - key: sun
+    label:
+      en: "Sun"
+      vi: "Mặt Trời"
+    unit: "°"
+    digits: 2
+  - key: moon
+    label:
+      en: "Moon"
+      vi: "Mặt Trăng"
+    unit: "°"
+    digits: 2
+  - key: reg
+    label:
+      en: "Regulus"
+      vi: "Regulus"
+    unit: "°"
+    digits: 2
+  - key: err
+    label:
+      en: "Regulus less its true place"
+      vi: "Regulus trừ vị trí thật"
+    unit: "°"
+    digits: 2
+say:
+  ptolemy:
+    en: "Ptolemy's own chain puts Regulus {behind}° behind its true place that evening."
+    vi: "Chuỗi của chính Ptolemy đặt Regulus chậm {behind}° so với vị trí thật của nó tối hôm đó."
+  truesun:
+    en: "With the true Sun of that evening, Regulus moves east by {dd}°, and it is still {behind}° behind."
+    vi: "Với Mặt Trời thật của tối hôm đó, Regulus dời về phía đông {dd}° và vẫn chậm {behind}°."
+  east:
+    en: "The Sun moves east by {dd}°, and the Moon and Regulus move east by the same {dd}°."
+    vi: "Mặt Trời dời về phía đông {dd}°, và Mặt Trăng cùng Regulus cũng dời về phía đông đúng {dd}°."
+  west:
+    en: "The Sun moves west by {dd}°, and the Moon and Regulus move west by the same {dd}°."
+    vi: "Mặt Trời dời về phía tây {dd}°, và Mặt Trăng cùng Regulus cũng dời về phía tây đúng {dd}°."
+checks:
+  # the start value, the still picture: Ptolemy's own chain, Regulus at 122.5 degrees
+  - in: {d: 0}
+    out: {sun: 333.04999999999995, moon: 65.16666666666669, reg: 122.5, err: -1.5587622641509427, say: ptolemy}
+  # Section 3: the true Sun of that evening, 333.77 degrees, 0.72 degrees east of Ptolemy's
+  - in: {d: 0.72}
+    out: {sun: 333.77, reg: 123.22000000000003, err: -0.8387622641509438, say: truesun}
+  # an error of half a degree west moves Regulus half a degree west
+  - in: {d: -0.5}
+    out: {reg: 122, err: -2.0587622641509427, say: west}
+  - in: {d: 1}
+    out: {reg: 123.5, say: east}

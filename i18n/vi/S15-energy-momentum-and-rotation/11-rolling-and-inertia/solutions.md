@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/11-rolling-and-inertia/solutions.md
-source_hash: "1a5be486"
+source_hash: "33e059c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,14 @@ reviewed_by: ""
 3. Quả cầu rỗng thành mỏng có $I/(m r^2) = 2/3$. Theo @eq:moi-rolling-speed, $v = \sqrt{2 \times \qty{9.81}{m/s^2} \times \qty{0.50}{m}/(1 + 2/3)} = \qty{2.43}{m/s}$.
 4. Quả cầu thắng, vì tỉ số $I/(m r^2)$ của nó là 0,4, nhỏ hơn tỉ số 0,5 của trụ. Khối lượng gấp đôi không thay đổi gì, vì khối lượng triệt tiêu trong @eq:moi-slope-a. Chỉ cách khối lượng phân bố là có ảnh hưởng.
 5. Với $I/(m r^2) = 1$, phần quay bằng phần của chuyển động của tâm. Vì vậy một nửa động năng là động năng quay.
+:::
+
+::: answer chk:moi-race-lab
+1. Nhấc thước lên thì cả hai vật xuất phát cùng một lúc. Khi đó cuộc đua cho thứ tự mà không cần đồng hồ, và sai lệch lúc xuất phát như nhau với cả hai vật.
+2. Theo @eq:moi-lab-ratio, $I/(m r^2) = \qty{9.81}{m/s^2} \times 0{,}100 \times (\qty{1.95}{s})^2/(2 \times \qty{1.20}{m}) - 1 = 1{,}55 - 1 = 0{,}55$. Giá trị này hơi lớn hơn 0,5 của trụ đặc.
+3. Một khung hình kéo dài $1/30$ giây, tức \qty{0.033}{s}. Lúc xuất phát và lúc về đích đều có thể lệch một khung hình, nên một thời gian có thể lệch tới \qty{0.07}{s}.
+4. Như với vòng dày, $I/(m r^2) = \frac{1}{2}(1 + (38/60)^2) = \frac{1}{2}(1 + 0{,}401) = 0{,}70$. Giá trị này nhỏ hơn 0,9 của lon rỗng, nên cuộn băng dính thắng lon rỗng.
+5. Vật và tấm ván hơi bị ép lại ở chỗ chúng chạm nhau, và không khí cản vật, mạnh nhất với lon rỗng nhẹ. Cả hai mất mát này đều làm mỗi thời gian dài hơn một chút. Trong lon đầy, đồ uống cũng quay một chút.
 :::
 
 ## Bài tập
@@ -158,4 +166,84 @@ Với câu (c) và (d), cả hai vật cùng bắt đầu từ trạng thái ngh
 (c) Trụ tới chân ván ở thời điểm $t^2 = 2L/a_\text{cyl}$. Khi đó ống đã lăn được $d = \frac{1}{2} a_\text{pipe} t^2 = L\,a_\text{pipe}/a_\text{cyl} = \qty{2.0}{m} \times 0{,}75 = \qty{1.50}{m}$. Nó vẫn còn cách chân ván \qty{0.50}{m}.
 
 (d) Từ câu (c), $d/L = a_\text{pipe}/a_\text{cyl}$. Theo @eq:moi-slope-a, $g\sin\theta$ triệt tiêu trong tỉ số này, và $d/L = (1 + 0{,}5)/(1 + 1) = 0{,}75$. Vậy tỉ lệ này chỉ phụ thuộc vào $I/(m r^2)$ của hai vật, không phụ thuộc vào chiều dài hay góc nghiêng của tấm ván.
+:::
+
+::: answer exr:moi-lab-frames
+(a) \qty{0.0083}{s}; (b) 240 khung hình; (c) \qty{0.017}{s}, tức khoảng 0,8 phần trăm của \qty{2.0}{s}.
+:::
+
+::: solution exr:moi-lab-frames
+(a) Một khung hình kéo dài $1/120$ giây, tức \qty{0.0083}{s}. Đây là một phần tư của \qty{0.033}{s}, thời gian của một khung hình ở 30 khung hình mỗi giây.
+
+(b) Video có $120 \times 2{,}0 = 240$ khung hình trong lần chạy \qty{2.0}{s}.
+
+(c) Lúc xuất phát và lúc về đích đều có thể lệch một khung hình, nên một thời gian có thể lệch $2 \times \qty{0.0083}{s} = \qty{0.017}{s}$. So với lần chạy, mức lệch này là $0{,}017/2{,}0 = 0{,}008$, tức khoảng 0,8 phần trăm.
+:::
+
+::: answer exr:moi-lab-hollow-ball
+(a) \qty{2.17}{s}; (b) \qty{2.20}{s} và 0,71, hơi lớn hơn 0,67 của bảng; (c) khoảng \qty{0.19}{m}.
+:::
+
+::: solution exr:moi-lab-hollow-ball
+(a) Theo @tbl:moi-shapes, quả cầu rỗng thành mỏng có $I/(m r^2) = 2/3$. Với $g\sin\theta = \qty{9.81}{m/s^2} \times 0{,}0867 = \qty{0.850}{m/s^2}$, @eq:moi-slope-a cho $a = 0{,}850/(1 + 2/3) = \qty{0.510}{m/s^2}$. Xuất phát từ trạng thái nghỉ, $d = \frac{1}{2} a t^2$, nên $t = \sqrt{2 \times \qty{1.20}{m}/\qty{0.510}{m/s^2}} = \qty{2.17}{s}$.
+
+(b) Thời gian trung bình là $(2{,}20 + 2{,}23 + 2{,}17)/3 = \qty{2.20}{s}$. Khi đó @eq:moi-lab-ratio cho $I/(m r^2) = 0{,}850 \times 2{,}20^2/(2 \times 1{,}20) - 1 = 0{,}71$. Giá trị này lớn hơn 0,67 của bảng khoảng 7 phần trăm. Quả bóng chỉ có khối lượng \qty{20}{g}, nên lực cản của không khí làm nó chậm lại, như với lon rỗng ở @sec:moi-race-lab. Lực cản lăn nhỏ cũng làm mỗi thời gian dài hơn một chút.
+
+(c) Quả cầu đặc có $a = 0{,}850/1{,}4 = \qty{0.607}{m/s^2}$. Hai quả lăn trong cùng một thời gian, nên quãng đường của chúng tỉ lệ với gia tốc. Khi quả cầu đặc lăn được \qty{1.20}{m}, quả bóng rỗng lăn được $\qty{1.20}{m} \times 0{,}510/0{,}607 = \qty{1.01}{m}$. Vậy nó ở sau khoảng \qty{0.19}{m}.
+:::
+
+::: answer exr:moi-lab-tape
+(a) 0,74 với cuộn mới và 0,93 với cuộn cũ; (b) \qty{2.22}{s} và \qty{2.33}{s}; (c) \qty{2.32}{s}. Hai thời gian chênh nhau chưa tới một khung hình, nên video không phân biệt được chúng.
+:::
+
+::: solution exr:moi-lab-tape
+(a) Với vòng dày, $I/(m r^2) = \frac{1}{2}(1 + r_\text{in}^2/r^2)$, với bán kính ngoài $r$, như ở @sec:moi-race-lab. Cuộn mới cho $\frac{1}{2}(1 + (38/55)^2) = \frac{1}{2}(1 + 0{,}477) = 0{,}74$. Cuộn cũ cho $\frac{1}{2}(1 + (38/41)^2) = \frac{1}{2}(1 + 0{,}859) = 0{,}93$. Phần lớn băng dính của cuộn cũ ở gần bán kính ngoài, nên cuộn cũ gần giống một vòng mỏng.
+
+(b) Theo @eq:moi-slope-a, cuộn mới có $a = 0{,}850/1{,}74 = \qty{0.489}{m/s^2}$. Khi đó $t = \sqrt{2 \times 1{,}20/0{,}489}\ \mathrm{s} = \qty{2.22}{s}$. Cuộn cũ có $a = 0{,}850/1{,}93 = \qty{0.441}{m/s^2}$ và $t = \qty{2.33}{s}$.
+
+(c) Lon rỗng có $a = 0{,}850/1{,}9 = \qty{0.447}{m/s^2}$ và $t = \qty{2.32}{s}$. Nó đi trước cuộn cũ khoảng \qty{0.02}{s}. Mức này nhỏ hơn một khung hình \qty{0.033}{s}, và một thời gian có thể lệch tới \qty{0.07}{s}. Vậy video không phân biệt được cuộn cũ với lon rỗng.
+:::
+
+::: answer exr:moi-lab-errors
+(a) Xem lời giải; (b) $k = 1{,}06$, và nó tăng khoảng 0,05; (c) $k$ tăng 0,032. (d) Sai số của thời gian ảnh hưởng gấp đôi.
+:::
+
+::: hint exr:moi-lab-errors
+Viết @eq:moi-lab-ratio dưới dạng $1 + k = g\sin\theta\, t^2/(2 d)$. Khi $t$ thay đổi một chút theo tỉ lệ $\Delta t/t$, $t^2$ thay đổi khoảng gấp đôi tỉ lệ đó.
+:::
+
+::: solution exr:moi-lab-errors
+(a) Từ @eq:moi-lab-ratio, $1 + k = g\sin\theta\, t^2/(2 d)$, nên $1 + k$ tăng tỉ lệ với $t^2$. Khi $t$ tăng tới $t + \Delta t$, bình phương tăng tới $t^2 + 2t\Delta t + (\Delta t)^2$. Với $\Delta t$ nhỏ, số hạng cuối rất nhỏ, nên $t^2$ tăng theo tỉ lệ $2\Delta t/t$. Khi đó $1 + k$ tăng theo cùng tỉ lệ, và $k$ tăng khoảng $(1 + k) \times 2\Delta t/t$.
+
+(b) Với \qty{2.41}{s}, $k = 0{,}850 \times 2{,}41^2/(2 \times 1{,}20) - 1 = 2{,}057 - 1 = 1{,}06$. Với \qty{2.44}{s}, $k = 0{,}850 \times 2{,}44^2/2{,}40 - 1 = 1{,}11$. Vậy $k$ tăng khoảng 0,05. Quy tắc ở câu (a) cho $2{,}06 \times 2 \times 0{,}03/2{,}41 = 0{,}05$, như nhau.
+
+(c) Vì $\sin\theta = h/L$, giá trị $g\sin\theta$ tăng tỉ lệ với $h$. Độ cao \qty{132}{mm} lớn hơn \qty{130}{mm} 1,5 phần trăm. Vậy $1 + k$ tăng từ 2,057 lên $2{,}057 \times 132/130 = 2{,}089$, và $k$ tăng 0,032, lên 1,09.
+
+(d) Theo câu (a), sai lệch 1 phần trăm ở thời gian làm $1 + k$ thay đổi 2 phần trăm. Theo câu (c), sai lệch 1 phần trăm ở độ cao chỉ làm $1 + k$ thay đổi 1 phần trăm. Vậy sai số của thời gian ảnh hưởng gấp đôi, vì thời gian có mặt dưới dạng bình phương.
+:::
+
+::: answer exr:moi-mis-tyre
+(a) \qty{66.7}{rad/s}; (b) \qty{40}{m/s} ở đỉnh và bằng không ở đáy; (c) \qty{28.3}{m/s}; (d) đáy, phía trước, đỉnh. Hành khách đã sai.
+:::
+
+::: solution exr:moi-mis-tyre
+(a) Theo @eq:moi-rolling, $\omega = v/r = \qty{20}{m/s}/\qty{0.30}{m} = \qty{66.7}{rad/s}$.
+
+(b) Ở @fig:moi-rolling-wheel, chuyển động quay cho mỗi điểm trên vành tốc độ $\omega r = v$, còn tâm thêm vào $v$ hướng về phía trước. Ở đỉnh, cả hai đều hướng về phía trước, nên đỉnh chuyển động với tốc độ $2v = \qty{40}{m/s}$. Ở đáy, chúng ngược hướng nhau và triệt tiêu, nên điểm ở đáy đứng yên tức thời.
+
+(c) Hai vận tốc của điểm ở phía trước vuông góc với nhau. Vì vậy tốc độ của nó là $\sqrt{(\qty{20}{m/s})^2 + (\qty{20}{m/s})^2} = \qty{28.3}{m/s}$, hướng về phía trước và xuống dưới, nghiêng 45°.
+
+(d) Thứ tự là đáy với tốc độ bằng không, phía trước với \qty{28.3}{m/s} và đỉnh với \qty{40}{m/s}. Hành khách đã nghĩ ngược lại. Điểm ở đáy không cọ xát dọc mặt đường, vì nó đứng yên đúng lúc chạm đường.
+:::
+
+::: answer exr:moi-mis-energy
+(a) \qty{0.90}{J} và \qty{1.26}{J}; (b) \qty{0.459}{m} và \qty{0.642}{m}; (c) \qty{0.642}{m}; phần thêm \qty{0.36}{J} là động năng quay.
+:::
+
+::: solution exr:moi-mis-energy
+(a) Học sinh dùng $\frac{1}{2} m v^2 = \frac{1}{2} \times \qty{0.20}{kg} \times (\qty{3.0}{m/s})^2 = \qty{0.90}{J}$. Quả cầu đặc có $I/(m r^2) = 0{,}4$, nên chuyển động quay của nó thêm $0{,}4 \times \qty{0.90}{J} = \qty{0.36}{J}$. Động năng thật là $K = \qty{1.26}{J}$, như ở @sec:moi-rolling.
+
+(b) Ở điểm cao nhất, toàn bộ động năng đã chuyển thành thế năng, $m g h$. Năng lượng của học sinh cho $h = \qty{0.90}{J}/(\qty{0.20}{kg} \times \qty{9.81}{m/s^2}) = \qty{0.459}{m}$. Năng lượng thật cho $h = \qty{1.26}{J}/\qty{1.962}{N} = \qty{0.642}{m}$.
+
+(c) Quả cầu lên tới \qty{0.642}{m}. Khi lên dốc, nó chậm lại và cũng quay chậm dần. Vì vậy động năng quay \qty{0.36}{J} của nó cũng chuyển thành độ cao.
 :::

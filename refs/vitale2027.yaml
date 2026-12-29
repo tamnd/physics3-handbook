@@ -1,0 +1,12 @@
+key: vitale2027
+type: article
+authors: [Steven A. Vitale, Kevin T. Filip]
+title: "Engaging with the ionosphere: A smartphone-based active learning tool for space plasma science"
+journal: American Journal of Physics
+volume: 95
+number: 1
+year: 2027
+pages: "11-17"
+doi: 10.1119/5.0350133
+open: false
+note: Students measure the electron content of the ionosphere from the raw satellite measurements of a phone. Section III says that Android phones give apps the raw measurements of their satellite receiver and that Apple iOS does not currently allow access, so the method works only with Android phones. R1 Chapter 10 cites it in the kit of lab:dop-gnss.

@@ -71,3 +71,61 @@ A lamp straight above a CD on a desk, and an eye that looks at the disc at the a
 ::: exercise exr:grt-green-pitch {level=3 kind=context}
 Repeat the measurement of @ex:grt-dvd-pitch with a green pointer of \qty{532}{nm}, good to \qty{1}{nm}, and the result $d = \qty{741}{nm}$. Read $L$ and $X$ to \qty{1}{mm}. (a) Find the spots and the uncertainty of $d$ with the card at \qty{75}{mm}. (b) The spots must stay at least \qty{3}{mm} inside the ends of the A4 card, \qty{297}{mm} long, with the hole in the middle. Find the largest distance $L$ that keeps them on it. (c) Find the uncertainty of $d$ at that distance. Which source of error is now the largest?
 :::
+
+## The spectrometer
+
+::: exercise exr:grt-slit-choice {level=1 kind=computation}
+A spectrometer has a collimator of \qty{100}{mm}, a grating of 600 lines per millimetre lit square on, and a camera lens of \qty{100}{mm} with pixels \qty{5.0}{\micro m} wide. It works in the first order near \qty{589}{nm}. (a) How wide may the slit be, if its image should cover \qty{0.20}{nm}? (b) How many nanometres does one pixel cover? (c) How many pixels wide is the image of the slit, and is that enough by the rule of sampling?
+:::
+
+::: exercise exr:grt-pupil-limit {level=2 kind=computation}
+A phone camera with $f = \qty{4.25}{mm}$ at f/1.8 and pixels \qty{1.41}{\micro m} apart looks at a transmission grating of 1000 lines per millimetre. The grating is lit square on, and the camera takes the first order near the D lines. (a) Find the angle of the order, and the resolving power that the pupil allows. (b) Find the step in wavelength from one pixel to the next, and the distance of the D lines in pixels. (c) Which limit is the worst here: the pupil, the pixels or a slit \qty{0.1}{mm} wide behind a collimator of \qty{333}{mm}? (d) Is this grating or a DVD the better choice for a phone?
+:::
+
+::: exercise exr:grt-two-lines {level=2 kind=computation}
+Calibrate the sample record of @sec:grt-dvd-lab on two lines only. The blue line of mercury, at \qty{435.8335}{nm}, lies at pixel 1290.2, and the green line, at \qty{546.0750}{nm}, at pixel 1913.0. Take $f = 3014$ and $x_0 = 2016$. (a) Solve @eq:grt-calibration for its two coefficients, and find $d$ and $\theta_\mathrm{c}$. (b) Read the D lines at pixels 2190.0 and 2194.2. (c) Read the violet line at pixel 1123.7 and the yellow line at pixel 2122.8, and compare them with NIST. What do five lines give that two lines cannot?
+:::
+
+::: exercise exr:grt-step-pixel {level=3 kind=derivation}
+A camera looks at the angle $\theta_\mathrm{c}$ from the normal of a grating lit square on, in the first order. (a) From @eq:grt-calibration show that the step in wavelength from one pixel to the next is $(d/f)\cos(\theta_\mathrm{c} + \psi)\cos^2\psi$. (b) For the sample record of @sec:grt-dvd-lab, with $d = \qty{740}{nm}$, $\theta_\mathrm{c} = 50^\circ$ and $f = 3014$, find the step at $\psi = -16.5^\circ$, $0$, $3.3^\circ$ and $13.3^\circ$. (c) Explain why a straight line through the lines of mercury fails for this camera, though it served A1.
+:::
+
+## Reading lines
+
+::: exercise exr:grt-doppler-hg {level=1 kind=computation}
+The mercury in a fluorescent lamp is near \qty{310}{K}. A mercury atom has the mass \qty{200.59}{u}. (a) Find the typical speed $\sqrt{k_\mathrm{B}T/m}$ of its atoms along the line of sight. (b) Find the Doppler shift that this speed gives to the green line at \qty{546.075}{nm}. (c) How many times narrower is the line than the lines of the phone spectrometer, about \qty{0.24}{nm} wide?
+:::
+
+::: exercise exr:grt-unknown-lamp {level=2 kind=computation}
+The spectrometer of the sample record of @sec:grt-dvd-lab looks at an unknown lamp. @fig:grt-exr-lamp shows its row of pixels. Use the coefficients of the fit, \qty{562.60}{nm} and \qty{474.77}{nm}, with $f = 3014$ and $x_0 = 2016$. (a) Find the wavelengths of the four lines. (b) Which gas is in the lamp? (c) One of the lines lies \qty{0.19}{nm} from its NIST value, more than the others. Which one, and why?
+
+::: figure fig:grt-exr-lamp {fig=e3-12-exr-lamp width=0.9}
+A simulated row of the photo of an unknown lamp, through the spectrometer of the sample record. Four lines stand at the pixels 1351.1, 1651.9, 2180.0 and 2841.2.
+:::
+:::
+
+::: exercise exr:grt-equivalent-width {level=2 kind=derivation}
+Model a dark line as a rectangle: the flux drops to 0.05 of the continuum over a width of \qty{0.08}{nm}. A spectrometer turns each wavelength into a rectangle \qty{0.30}{nm} wide, with the area 1. (a) Find the equivalent width of the line. (b) Sketch the line as the spectrometer records it, and find how deep it is in the middle. (c) Show that the area of the recorded dip equals the equivalent width.
+:::
+
+::: exercise exr:grt-d-vacuum {level=1 kind=computation}
+(a) Turn the D lines, at \qty{588.9950}{nm} and \qty{589.5924}{nm} in air, into wavelengths in vacuum with @eq:bhr-edlen. (b) Find the difference of their values of $1/\lambda$ in $\mathrm{cm^{-1}}$, and the difference of the energies of their photons in electronvolts. (c) How large an error would you make in (b) with the wavelengths in air?
+:::
+
+## A DVD spectrometer
+
+::: exercise exr:grt-wedge {level=2 kind=context}
+The two razor blades of a slit are not exactly parallel. Along the slit its width grows from \qty{0.08}{mm} at the top to \qty{0.14}{mm} at the bottom (@fig:grt-exr-wedge). The slit stands in the focal plane of a collimator of \qty{333}{mm}, in front of a DVD lit square on. One pixel covers \qty{0.146}{nm} near the D lines. (a) Find the width of the image of the slit at the top and the bottom, in nanometres and in pixels. (b) At which width of the slit would its image be as wide as the distance of the D lines? (c) On which row of the photo are the D lines split best, and why must all the lines be read on one row?
+
+::: figure fig:grt-exr-wedge {fig=e3-12-exr-wedge width=0.8}
+A slit whose edges are not parallel, \qty{0.08}{mm} wide at the top and \qty{0.14}{mm} at the bottom. The D lines in the photo are narrow at the top and wide at the bottom. Not to scale.
+:::
+:::
+
+::: exercise exr:grt-dvd-littrow {level=3 kind=context}
+A piece of a DVD with its metal left on is a reflection grating. Light from the slit falls on it near the Littrow arrangement, and the phone looks back along the light (@fig:grt-exr-littrow). (a) Show that a DVD lit square on gives no second order of the D lines. (b) At which angle does the second order of \qty{589.29}{nm} go back along the light? (c) Find the angular dispersion there. With $f = 3014$ pixels, find the step in wavelength from one pixel to the next, and the distance of the D lines in pixels. (d) A slit \qty{0.1}{mm} wide stands \qty{297}{mm} from the DVD, with no collimator. Show that the D lines still come to a sharp focus, and find the width of the image of the slit in nanometres by @eq:grt-slit-width. (e) Which wavelength of the first order comes back at the same angle, and does it spoil the photo?
+
+::: figure fig:grt-exr-littrow {fig=e3-12-exr-littrow width=0.8}
+A DVD used as a reflection grating near the Littrow arrangement, seen from above. The tube with the slit and the phone lie side by side, and both point at the DVD at the angle $\theta_\mathrm{L}$ from its normal. The second order goes back along the light.
+:::
+:::

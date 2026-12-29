@@ -1,0 +1,68 @@
+{
+  "seed": 2026,
+  "supernovae": 955,
+  "poisson": {
+    "acceptance": 0.6671,
+    "mean": 12.926,
+    "mean_hastings": 13.0046,
+    "mean_no_hastings": 12.0305,
+    "median": 12.6354,
+    "q16": 9.429,
+    "q84": 16.3726,
+    "sd": 3.5573
+  },
+  "sn": {
+    "delta": 0.03174,
+    "q0": -0.4488,
+    "r": 0.8366,
+    "scale_0.05_acceptance": 0.927,
+    "scale_0.05_jump_delta": 4.2866936181437813e-7,
+    "scale_1_acceptance": 0.2136,
+    "scale_1_jump_delta": 0.00001554099381077232,
+    "scale_20_acceptance": 0.0008,
+    "scale_20_jump_delta": 1.2586559024979864e-7,
+    "sd_delta": 0.00824,
+    "sd_q0": 0.0269
+  },
+  "burn_in": {
+    "start_a": 94,
+    "start_b": 66
+  },
+  "bins": {
+    "acceptance": 0.2479,
+    "worst": 0.0554
+  },
+  "jerk": {
+    "acceptance": 0.6383,
+    "delta": 0.0507,
+    "j0": -1.0757,
+    "jump_ensemble": 0.0675,
+    "q0": -0.1487,
+    "r_q0_j0": -0.9601,
+    "sd_delta": 0.0114,
+    "sd_j0": 0.7783,
+    "sd_q0": 0.1286
+  },
+  "gauss": {
+    "ensemble_x": 0.0151,
+    "ensemble_x_err": 0.0189,
+    "ensemble_xx": 1.0182,
+    "ensemble_xx_err": 0.0145,
+    "ensemble_xy": 0.9143,
+    "ensemble_xy_err": 0.0163,
+    "ensemble_y": 0.0114,
+    "ensemble_y_err": 0.0183,
+    "ensemble_yy": 1.0071,
+    "ensemble_yy_err": 0.019,
+    "metropolis_x": 0.0031,
+    "metropolis_x_err": 0.0102,
+    "metropolis_xx": 1.0006,
+    "metropolis_xx_err": 0.0094,
+    "metropolis_xy": 0.9014,
+    "metropolis_xy_err": 0.0088,
+    "metropolis_y": 0.0087,
+    "metropolis_y_err": 0.0102,
+    "metropolis_yy": 1.0024,
+    "metropolis_yy_err": 0.0099
+  }
+}

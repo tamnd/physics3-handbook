@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-05-poisson.py in Vietnamese.
+'$\text{step}$': '$\text{bước}$'
+'(a)~the first 200 steps': '(a)~200 bước đầu tiên'
+'$\text{density}$': '$\text{mật độ}$'
+'(b)~100 000 steps': '(b)~100 000 bước'
+'Two graphs. (a) The mean mu, from 0 to 30, against the step from 0 to 200: a jagged line that wanders between about 6 and 22, with short flat stretches. (b) A histogram of mu from 0 to 30 whose bars follow a smooth skewed curve that peaks at 12 with a height near 0.11 and has a longer tail to the right.': 'Hai đồ thị. (a) Trung bình mu, từ 0 đến 30, theo số bước từ 0 đến 200: một đường răng cưa lang thang giữa khoảng 6 và 22, có những đoạn nằm ngang ngắn. (b) Một biểu đồ tần số của mu từ 0 đến 30, có các cột bám theo một đường cong trơn, lệch, đạt đỉnh ở 12 với chiều cao gần 0,11 và có đuôi dài hơn về bên phải.'

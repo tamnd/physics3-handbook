@@ -1,0 +1,9 @@
+# The labels of figs/M3/m3-07-chandler.py in Vietnamese.
+'$x\;(\mathrm{mas})$': '$x\;(\mathrm{mas})$'
+'$y\;(\mathrm{mas})$': '$y\;(\mathrm{mas})$'
+'(a)~the path of the pole, 2008 to 2014': '(a)~đường đi của cực, 2008 đến 2014'
+'$\text{size (mas)}$': '$\text{độ lớn (mas)}$'
+'$\text{Euler, rigid}$': '$\text{Euler, cứng}$'
+'$\text{the other way}$': '$\text{chiều ngược lại}$'
+'(b)~the size of each period, 1962 to 2026': '(b)~độ lớn của từng chu kì, 1962 đến 2026'
+'(a) The path of the pole on the ground from 2008 to 2014, a curve of nested loops about 400 milliseconds of arc across at the start, shrinking to about 150 in 2013 and growing again, with x across and y up. (b) A graph of the size of each circle in the motion of the pole, in milliseconds of arc, against its period from 250 to 500 days. A tall peak of about 120 stands at 433 days and a peak of about 90 at 365 days. A dashed line at 304 days, Euler''s period for a rigid Earth, meets no peak. A thin second line, the circles that go the other way round, stays near zero.': '(a) Đường đi của cực trên mặt đất từ 2008 đến 2014, một đường cong gồm các vòng lồng nhau, lúc đầu rộng khoảng 400 mili giây cung, thu nhỏ còn khoảng 150 vào năm 2013 rồi lớn trở lại, với x theo chiều ngang và y hướng lên. (b) Đồ thị độ lớn của từng vòng tròn trong chuyển động của cực, tính bằng mili giây cung, theo chu kì của nó từ 250 đến 500 ngày. Một đỉnh cao khoảng 120 nằm ở 433 ngày và một đỉnh khoảng 90 ở 365 ngày. Một đường nét đứt ở 304 ngày, chu kì Euler cho một Trái Đất cứng, không gặp đỉnh nào. Một đường mảnh thứ hai, cho các vòng tròn đi theo chiều ngược lại, ở gần không.'

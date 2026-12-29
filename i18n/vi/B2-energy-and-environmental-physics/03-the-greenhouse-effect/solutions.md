@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B2-energy-and-environmental-physics/03-the-greenhouse-effect/solutions.md
-source_hash: "5f889258"
+source_hash: "efa135c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,20 @@ reviewed_by: ""
 2. $\lambda = 1/(\qty{667}{cm^-1}) = \qty{1.50e-3}{cm} = \qty{15.0}{µm}$.
 3. $e^{-3} = 0{,}050$, tức 5 phần trăm.
 4. Trong dải này, khí quyển hấp thụ hồng ngoại của mặt biển trước khi nó ra tới vũ trụ. Hồng ngoại thoát ra đến từ lớp không khí cao và lạnh, gần $\qty{217}{K}$ trong khí quyển chuẩn.
+:::
+
+::: answer chk:ghg-forcing
+1. Theo @eq:ghg-emission-height, $z_\mathrm{e} = (\qty{290}{K} - \qty{255.4}{K})/\qty{6.5}{K/km} = \qty{5.32}{km}$.
+2. $\Delta F = \qty{5.35}{W/m^2} \times \ln 4 = \qty{5.35}{W/m^2} \times 1{,}386 = \qty{7.42}{W/m^2}$, gấp đôi cưỡng bức của một lần nhân đôi.
+3. Hai cánh. Phần giữa đã đen cả trước lẫn sau, và phần đen lớn thêm ở hai mép của nó.
+4. Trước. Cưỡng bức là cú đẩy khi bề mặt vẫn còn ở nhiệt độ cũ.
+:::
+
+::: answer chk:ghg-warming
+1. Theo @eq:ghg-equilibrium, $\Delta T_\infty = \qty{2.0}{W/m^2}/\qty{1.0}{W/(m^2 K)} = \qty{2.0}{K}$.
+2. Nhỏ hơn. Đó là một phản hồi dương, nên $\qty{1.30}{W/(m^2 K)}$ của nó bị trừ khỏi phản ứng Planck trong @eq:ghg-feedback-sum.
+3. Đại dương vẫn đang nhận nhiệt, nên hành tinh chưa cân bằng. Khoảng $\qty{1}{W/m^2}$ vẫn đang chảy vào.
+4. ECS tăng từ $\qty{3.39}{K}$ lên $\qty{3.93}{W/m^2}/\qty{1.00}{W/(m^2 K)} = \qty{3.93}{K}$. Vì nó tăng theo $1/\lambda_\mathrm{c}$, tỉ số là $1{,}16/1{,}00 = 1{,}16$, tức tăng 16 phần trăm.
 :::
 
 ## Bài tập
@@ -106,4 +120,86 @@ Hành tinh vẫn gửi $\sigma T_\mathrm{a}^4 = F$ ra vũ trụ. Lớp nhận $A
 
 ::: solution exr:ghg-bt
 (a) Cửa sổ gần $\qty{900}{cm^-1}$ cho khoảng $\qty{298}{K}$, gần với nhiệt độ của mặt biển ấm. Gần $\qty{680}{cm^-1}$, đường cong nhảy từ vạch này sang vạch khác giữa $\qty{213}{K}$ và $\qty{220}{K}$, khoảng $\qty{217}{K}$. (b) $(\qty{288.15}{K} - \qty{216.65}{K})/\qty{6.5}{K/km} = \qty{11.0}{km}$. Vậy hồng ngoại gần $\qty{680}{cm^-1}$ đến từ độ cao khoảng $\qty{11}{km}$ hoặc cao hơn. (c) Ở $\qty{667}{cm^-1}$, $hc\tilde\nu/(k_\mathrm{B}T)$ bằng $1{,}4388 \times 667/298 = 3{,}220$ và $1{,}4388 \times 667/216 = 4{,}443$. Tỉ số là $(e^{4{,}443} - 1)/(e^{3{,}220} - 1) = 84{,}0/24{,}0 = 3{,}5$. Trong dải này, Trái Đất phát ra ít hơn một phần ba lượng mà mặt biển sẽ gửi qua một khí quyển trong suốt.
+:::
+
+::: answer exr:ghg-dry-lapse
+(a) $\qty{304.4}{K}$. (b) $\qty{255.4}{K}$, bằng nhiệt độ phát xạ. (c) $\qty{3.34}{km}$.
+:::
+
+::: solution exr:ghg-dry-lapse
+(a) $T_\mathrm{s} = \qty{255.4}{K} + \qty{9.76}{K/km} \times \qty{5.02}{km} = \qty{255.4}{K} + \qty{49.0}{K} = \qty{304.4}{K}$. (b) Với $\Gamma = 0$, @eq:ghg-emission-height cho $T_\mathrm{s} = T_\mathrm{e} = \qty{255.4}{K}$. Các chất khí vẫn hấp thụ, nhưng hồng ngoại thoát ra ấm bằng mặt đất, nên không có hiệu ứng nhà kính. (c) $z_\mathrm{e} = (\qty{288}{K} - \qty{255.4}{K})/\qty{9.76}{K/km} = \qty{3.34}{km}$. Nhiệt độ giảm càng dốc thì độ cao phát xạ cần càng thấp để có cùng một bề mặt ấm.
+:::
+
+::: answer exr:ghg-doublings
+(a) $\qty{-2.33}{W/m^2}$. (b) $\qty{335.1}{µmol/mol}$. (c) $\qty{0.0238}{W/m^2}$ và $\qty{0.0155}{W/m^2}$ cho mỗi µmol/mol, tỉ số là 1,54.
+:::
+
+::: solution exr:ghg-doublings
+(a) $\Delta F = \qty{5.35}{W/m^2} \times \ln(180/278) = \qty{5.35}{W/m^2} \times (-0{,}4347) = \qty{-2.33}{W/m^2}$. Ít khí hơn năm 1750 cho một cưỡng bức âm. (b) Giải $\ln(C/C_0) = 1{,}00/5{,}35 = 0{,}1869$. Khi đó $C = \qty{278}{µmol/mol} \times e^{0{,}1869} = \qty{278}{µmol/mol} \times 1{,}2055 = \qty{335.1}{µmol/mol}$. (c) Mức tăng thứ nhất là $\qty{98}{µmol/mol}$ và cho $\qty{2.33}{W/m^2}$, tức $\qty{0.0238}{W/m^2}$ cho mỗi µmol/mol. Mức tăng thứ hai là $\qty{146.61}{µmol/mol}$ và cho $\qty{2.27}{W/m^2}$ của @ex:ghg-forcing-2024, tức $\qty{0.0155}{W/m^2}$ cho mỗi đơn vị. Tỉ số là $0{,}0238/0{,}0155 = 1{,}54$. Độ dốc của @eq:ghg-forcing-log là $\qty{5.35}{W/m^2}/C$, nên khi đã có nhiều khí thì mỗi phân tử có tác dụng ít hơn.
+:::
+
+::: answer exr:ghg-keeling-future
+(a) Năm 2067. (b) $\qty{3.68}{µmol/mol}$ mỗi năm. (c) $\qty{0.0354}{W/m^2}$ mỗi năm, nhiều hơn năm 2025 là 10 phần trăm.
+:::
+
+::: solution exr:ghg-keeling-future
+(a) Giải $0{,}01345\,\tau^2 + 1{,}873\,\tau + 369{,}52 = 556$. Khi đó
+$$ \tau = \frac{-1.873 + \sqrt{1.873^2 + 4 \times 0.01345 \times 186.48}}{2 \times 0.01345} = \frac{-1.873 + 3.680}{0.0269} = 67.2 , $$
+nên xu hướng đạt tới $\qty{556}{µmol/mol}$ vào năm 2067. (b) $\mathrm{d}C/\mathrm{d}t = b + 2c\tau = 1{,}873 + 0{,}0269 \times 67{,}2 = \qty{3.68}{µmol/mol}$ mỗi năm. (c) $\qty{5.35}{W/m^2} \times 3{,}68/556 = \qty{0.0354}{W/m^2}$ mỗi năm. Con số này bằng $0{,}0354/0{,}0321 = 1{,}10$ lần tốc độ năm 2025. Hàm lôgarit làm cưỡng bức tăng chậm lại, nhưng $C$ tăng nhanh hơn nên vẫn thắng. (d) Đa thức bậc hai được khớp với quá khứ và không chứa chút vật lí nào. Lượng khí trong tương lai phụ thuộc vào lượng cacbon điôxit con người thải ra, điều mà không phép khớp nào với quá khứ có thể cho biết.
+:::
+
+::: answer exr:ghg-square-root
+(b) Gấp $\sqrt 2 = 1{,}414$ lần. (c) $\qty{3.39}{W/m^2}$ và $\qty{4.80}{W/m^2}$. (d) Dải hàm mũ cho $\qty{3.78}{W/m^2}$ cho mỗi lần nhân đôi.
+:::
+
+::: hint exr:ghg-square-root
+Với (a), hai mép của phần đen nằm ở nơi $\kappa\Sigma = 1$. Với (c), một lần nhân đôi làm phần đen rộng gấp $\sqrt 2$ lần; nhân phần rộng thêm của phần đen với $\qty{0.273}{W/m^2}$ cho mỗi $\mathrm{cm^{-1}}$. Với (d), dải của @der:ghg-wings rộng thêm $2\ell\ln 2$ sau mỗi lần nhân đôi.
+:::
+
+::: answer exr:ghg-methane
+(a) $\qty{0.623}{W/m^2}$, khoảng một phần sáu của $\qty{3.71}{W/m^2}$ của cacbon điôxit. (b) $\qty{4.309e-4}{W/m^2}$ và $\qty{1.466e-5}{W/m^2}$, tỉ số là 29.
+:::
+
+::: solution exr:ghg-methane
+(a) $\Delta F = \qty{0.036}{W/m^2} \times (\sqrt{3490} - \sqrt{1745}) = \qty{0.036}{W/m^2} \times (59{,}076 - 41{,}773) = \qty{0.623}{W/m^2}$. Con số này bằng $0{,}623/3{,}71 = 0{,}17$ của một lần nhân đôi cacbon điôxit. (b) Với mêtan, $\mathrm{d}\Delta F/\mathrm{d}M = \qty{0.036}{W/m^2}/(2\sqrt M) = \qty{0.036}{W/m^2}/(2 \times 41{,}773) = \qty{4.309e-4}{W/m^2}$ cho mỗi $\mathrm{nmol/mol}$. Với cacbon điôxit, $\mathrm{d}\Delta F/\mathrm{d}C = \qty{5.35}{W/m^2}/C = \qty{5.35}{W/m^2}/365 = \qty{0.01466}{W/m^2}$ cho mỗi µmol/mol. Tức là $\qty{1.466e-5}{W/m^2}$ cho mỗi $\mathrm{nmol/mol}$. Tỉ số là $4{,}309/0{,}1466 = 29{,}4$, khoảng 29. (c) Lượng mêtan ít hơn rất nhiều. Từ 1750 đến 1998, cacbon điôxit tăng $\qty{87}{µmol/mol}$, tức $87\,000$ $\mathrm{nmol/mol}$. Mêtan tăng $\qty{1045}{nmol/mol}$, chỉ bằng một phần 83 của con số đó.
+:::
+
+::: answer exr:ghg-clouds
+(a) Ở $-0{,}10$: $\lambda_\mathrm{c} = \qty{1.68}{W/(m^2 K)}$ và ECS bằng $\qty{2.34}{K}$. Ở 0,94: $\qty{0.64}{W/(m^2 K)}$ và $\qty{6.14}{K}$. (b) Không: $\qty{1.05}{K}$ ở phía dưới và $\qty{2.75}{K}$ ở phía trên. (c) $\qty{0.79}{W/(m^2 K)}$.
+:::
+
+::: solution exr:ghg-clouds
+(a) Hai đầu của khoảng nằm cách 0,42 một lượng $\qty{0.52}{W/(m^2 K)}$ về mỗi phía. Phản hồi mây $-0{,}10$ cho $\lambda_\mathrm{c} = 1{,}16 + 0{,}52 = \qty{1.68}{W/(m^2 K)}$ và ECS bằng $3{,}93/1{,}68 = \qty{2.34}{K}$. Phản hồi mây 0,94 cho $\lambda_\mathrm{c} = 1{,}16 - 0{,}52 = \qty{0.64}{W/(m^2 K)}$ và $3{,}93/0{,}64 = \qty{6.14}{K}$. (b) ECS nằm dưới giá trị giữa $3{,}39 - 2{,}34 = \qty{1.05}{K}$ và trên nó $6{,}14 - 3{,}39 = \qty{2.75}{K}$. ECS tăng theo $1/\lambda_\mathrm{c}$, hàm này tăng vọt khi $\lambda_\mathrm{c}$ nhỏ dần. Vì vậy một khoảng phản hồi đều hai phía cho một khoảng nóng lên có đuôi dài về phía ấm. (c) ECS bằng $\qty{5}{K}$ cần $\lambda_\mathrm{c} = 3{,}93/5 = \qty{0.786}{W/(m^2 K)}$, nhỏ hơn tổng $1{,}16$ một lượng $1{,}16 - 0{,}786 = 0{,}374$. Phản hồi mây phải là $0{,}42 + 0{,}374 = \qty{0.79}{W/(m^2 K)}$, vẫn nằm trong khoảng 90 phần trăm của nó.
+:::
+
+::: answer exr:ghg-ramp
+(c) $\qty{0.277}{K}$ mỗi thập kỉ, và độ trễ $\qty{0.221}{K}$. (d) $\qty{0.161}{K}$ mỗi thập kỉ.
+:::
+
+::: hint exr:ghg-ramp
+Với (a), thay nghiệm thử $\Delta T$ và độ dốc của nó vào hai vế của @eq:ghg-response, với $c_\mathrm{a} = \lambda_\mathrm{c}\tau$, rồi kiểm tra tại $t = 0$. Với (b), cho $e^{-t/\tau}$ tiến tới 0. Với (d), $\lambda_\mathrm{c} + \kappa_\mathrm{o}$ thay chỗ cho $\lambda_\mathrm{c}$ trong tốc độ.
+:::
+
+::: answer exr:ghg-imbalance
+(a) $\lambda_\mathrm{c} = \qty{1.33}{W/(m^2 K)}$, ECS bằng $\qty{2.95}{K}$. (b) $\lambda_\mathrm{c} = \qty{1.06}{W/(m^2 K)}$, ECS bằng $\qty{3.71}{K}$.
+:::
+
+::: solution exr:ghg-imbalance
+(a) $\lambda_\mathrm{c} = (\Delta F - N)/\Delta T = (2{,}42 - 1{,}05)/1{,}03 = \qty{1.33}{W/(m^2 K)}$. ECS là $3{,}93/1{,}33 = \qty{2.95}{K}$. (b) $\lambda_\mathrm{c} = (2{,}42 - 1{,}33)/1{,}03 = \qty{1.06}{W/(m^2 K)}$, và ECS là $3{,}93/1{,}06 = \qty{3.71}{K}$. (c) Mức mất cân bằng là trung bình trên những năm khác với các năm của cưỡng bức và độ nóng lên. Đáp số thay đổi nhiều theo các năm được chọn, như (a) và (b) cho thấy. Cưỡng bức của sol khí còn chưa chắc chắn, và một sai số trong $\Delta F$ đi thẳng vào $\lambda_\mathrm{c}$. Các phản hồi của sự nóng lên cho tới nay không nhất thiết giống các phản hồi của hành tinh khi nó gần trạng thái cân bằng mới. Các bản ghi ngắn còn chứa những dao động tự nhiên của đại dương, không phải là sự đáp lại cưỡng bức.
+:::
+
+::: answer exr:ghg-setting
+(a) $t_\text{z} = 0{,}657$, $t_\text{F} = 0{,}501$, $F_\text{down} = \qty{327.7}{W/m^2}$. (b) $\qty{330.8}{W/m^2}$. (c) Thấp hơn khoảng $\qty{8}{W/m^2}$ và $\qty{5}{W/m^2}$, cả hai đều lớn hơn $\qty{4}{W/m^2}$ của số đọc.
+:::
+
+::: solution exr:ghg-setting
+(a) $L_\text{z} = 0{,}95 \times \qty{53.50}{W/m^2} = \qty{50.83}{W/m^2}$, nên $\varepsilon_\text{z} = 50{,}83/148{,}05 = 0{,}343$ và $t_\text{z} = 0{,}657$. Từ @tbl:ghg-lab-flux, $t_\text{F} = 0{,}436 + 0{,}57 \times (0{,}550 - 0{,}436) = 0{,}501$. Khi đó $F_\text{down} = \qty{401.9}{W/m^2} - 0{,}501 \times \qty{148.05}{W/m^2} = \qty{327.7}{W/m^2}$. (b) $L_\text{z} = \qty{53.50}{W/m^2}$ cho $\varepsilon_\text{z} = 0{,}361$ và $t_\text{z} = 0{,}639$. Khi đó $t_\text{F} = 0{,}436 + 0{,}39 \times 0{,}114 = 0{,}480$ và $F_\text{down} = \qty{401.9}{W/m^2} - 0{,}480 \times \qty{148.05}{W/m^2} = \qty{330.8}{W/m^2}$. (c) Học sinh thứ nhất thấp hơn $336 - 327{,}7 = \qty{8.3}{W/m^2}$, học sinh thứ hai thấp hơn $\qty{5.2}{W/m^2}$. Cả hai sai số đều lớn hơn $\qty{4}{W/m^2}$ của một số đọc lệch $\qty{3}{K}$. Số hạng bị bỏ ở câu (a) là $0{,}05 \times \qty{148.05}{W/m^2} = \qty{7.40}{W/m^2}$, bằng 13 phần trăm của toàn bộ $L_\text{z}$. Một bầu trời lạnh gửi xuống ít tới mức một phần nhỏ của mặt đất ấm cũng đáng kể.
+:::
+
+::: answer exr:ghg-hemisphere
+(c) 0,334, so với 0,335 trong bảng. (d) $n = 1{,}58$.
+:::
+
+::: hint exr:ghg-hemisphere
+Với (a), dùng $\int_0^1 \mu\,\mathrm{d}\mu = 1/2$. Với (b), xét cả hai thừa số của hàm dưới dấu tích phân khi $\mu \to 0$. Với (c), hàm dưới dấu tích phân là $f = 2\mu\,(0{,}5)^{1/\mu}$, với $f = 0$ tại $\mu = 0$. Với (d), lấy lôgarit hai vế.
 :::

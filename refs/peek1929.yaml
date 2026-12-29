@@ -1,0 +1,10 @@
+key: peek1929
+type: book
+authors: [F. W. Peek]
+title: Dielectric Phenomena in High-Voltage Engineering
+edition: 3
+publisher: McGraw-Hill
+address: New York
+year: 1929
+open: true
+note: "Peek's measurements of the breakdown of air, with his rule for the onset of corona at the surface of a wire, about 3 MV/m times (1 + 0.301/sqrt(r/cm)), and the sparkover of short gaps. E4 Chapter 1 cites it for the field at which the air at a thin wire breaks down. In the public domain in the United States."

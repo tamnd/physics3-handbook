@@ -826,3 +826,45 @@ symbols:
     concept: operational-amplifier
     volume: E2/05-operational-amplifiers
     local: true
+  - latex: 'L'
+    macro: ""
+    meaning: loop gain, the gain once round a loop
+    concept: loop-gain
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: '\varphi_\mathrm{m}'
+    macro: ""
+    meaning: phase margin of a loop
+    concept: phase-margin
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'f_\mathrm{x}'
+    macro: ""
+    meaning: crossing frequency of a loop gain
+    concept: phase-margin
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'C_\mathrm{d}'
+    macro: ""
+    meaning: capacitance of a photodiode
+    concept: phase-margin
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'f_0'
+    macro: ""
+    meaning: frequency of an oscillator
+    concept: barkhausen-criterion
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'K'
+    macro: ""
+    meaning: gain of the amplifier of an oscillator
+    concept: barkhausen-criterion
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: delay once round a loop
+    concept: barkhausen-criterion
+    volume: E2/06-feedback-and-stability
+    local: true

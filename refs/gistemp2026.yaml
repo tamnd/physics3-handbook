@@ -1,0 +1,10 @@
+key: gistemp2026
+type: web
+authors: [GISTEMP Team]
+title: "GISS Surface Temperature Analysis (GISTEMP), version 4"
+publisher: NASA Goddard Institute for Space Studies
+year: 2026
+url: https://data.giss.nasa.gov/gistemp/
+accessed: 2026-12-29
+open: true
+note: "The monthly and yearly mean temperature of the surface of the globe from 1880, from the stations of NOAA GHCN v4 and the sea surface of ERSST v5, combined as Hansen and others (2010) and Lenssen and others (2024) describe. The page asks that both the page, with the date of access, and the latest paper be cited. B2 Chapter 3 uses the yearly means (table GLB.Ts+dSST, column J-D) as of the update of 28 December 2026, from the data set gistemp."

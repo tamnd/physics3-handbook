@@ -1,0 +1,12 @@
+# The labels of figs/E2/e2-06-crossover.py in Vietnamese.
+'Two drawings. The first is a circuit. An input v in goes to the plus input of an op-amp. Its output feeds the bases of two transistors, a 2N3904 above and a 2N3906 below. The collector of the upper one goes to plus 5.0 volts and that of the lower one to the ground. Their emitters are joined; from there a capacitor of 470 microfarads leads to a speaker of 8 ohms to the ground, and a feedback wire runs down, back to the left and up into the minus input. The second drawing is a graph of voltage about V ref against time from 0 to 1 millisecond. A dashed sine of plus and minus 1.0 volt is the input. A solid ink line, the pair outside the loop, is flat at zero near each crossing of the middle and reaches only 0.4 volt. A coloured line, the pair inside the loop, lies on the dashed sine.': 'Hai hình vẽ. Hình thứ nhất là một mạch điện. Đầu vào v in đi tới đầu vào không đảo của một bộ khuếch đại thuật toán. Đầu ra của nó cấp cho gốc của hai tranzito, một chiếc 2N3904 ở trên và một chiếc 2N3906 ở dưới. Cực góp của chiếc trên nối với cộng 5,0 vôn, cực góp của chiếc dưới nối đất. Hai cực phát nối với nhau; từ đó một tụ điện 470 micrôfara dẫn tới một loa 8 ôm xuống đất, và một dây hồi tiếp chạy xuống, quay về bên trái rồi đi lên vào đầu vào đảo. Hình thứ hai là đồ thị của hiệu điện thế so với V ref theo thời gian từ 0 tới 1 mili giây. Một hàm sin nét đứt, cộng trừ 1,0 vôn, là đầu vào. Một đường liền màu mực, cặp tranzito ngoài vòng, nằm phẳng ở không gần mỗi lần đi qua giữa và chỉ đạt 0,4 vôn. Một đường có màu, cặp tranzito trong vòng, nằm trùng lên hàm sin nét đứt.'
+'$v_\mathrm{in}$': '$v_\mathrm{in}$'
+'speaker': 'loa'
+'feedback': 'hồi tiếp'
+'MCP6002': 'MCP6002'
+'(a)~the circuit': '(a)~mạch điện'
+'input': 'đầu vào'
+'outside the loop': 'ngoài vòng'
+'inside the loop': 'trong vòng'
+'(b)~the output': '(b)~đầu ra'
+'$v - V_\mathrm{ref}\;(\mathrm{V})$': '$v - V_\mathrm{ref}\;(\mathrm{V})$'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.3pt" height="167.55pt" viewBox="0 0 268.3 167.55">
 <!-- figure e3-12-exr-disc from figs/E3/e3-12-exr-disc.py, function exr_disc; fig:grt-exr-disc -->
-<metadata id="m3-figure">{"name": "e3-12-exr-disc", "source": "figs/E3/e3-12-exr-disc.py", "function": "exr_disc", "labels": ["fig:grt-exr-disc"], "sha256": "b47e4cc96997daa9cc7abb387f633650b4b90127ee683ee1c116f5f7b1ff629b", "alt": "A side view, not to scale. A CD lies flat on a desk, drawn edge on as a thin bar on a long grey bar. A lamp hangs straight above the disc, and a ray comes straight down from it onto the disc. A dashed normal stands on the disc beside that ray. From a point of the disc a second ray rises up and to the right to an eye, which looks back down along it; the arc between the normal and this ray is labelled theta. A note under the desk reads: the tracks run into the page."}</metadata>
+<metadata id="m3-figure">{"name": "e3-12-exr-disc", "source": "figs/E3/e3-12-exr-disc.py", "function": "exr_disc", "labels": ["fig:grt-exr-disc"], "sha256": "6daaac450b20d5a6b36e746acdf74fb82c64cd68a72f3b43d3066220fb805a16", "alt": "A side view, not to scale. A CD lies flat on a desk, drawn edge on as a thin bar on a long grey bar. A lamp hangs straight above the disc, and a ray comes straight down from it onto the disc. A dashed normal stands on the disc beside that ray. From a point of the disc a second ray rises up and to the right to an eye, which looks back down along it; the arc between the normal and this ray is labelled theta. A note under the desk reads: the tracks run into the page."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

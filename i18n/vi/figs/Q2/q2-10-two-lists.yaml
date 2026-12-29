@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-10-two-lists.py in Vietnamese.
+'(a)~two that differ': '(a)~hai hạt khác loại'
+'(b)~two bosons': '(b)~hai boson'
+'(c)~two fermions': '(c)~hai fermion'
+'Each state of the pair is a box with two lines, a below and b above. Picture a: four boxes with the particles 1 and 2 as numbered circles. Both are in a, both in b, 1 in a and 2 in b, and the other way round. Picture b: three boxes with red dots without numbers: both in a, both in b, one in each. Picture c: one box with one black dot in a and one in b.': 'Mỗi trạng thái của cặp là một ô có hai vạch, a ở dưới và b ở trên. Hình a: bốn ô, các hạt 1 và 2 là những vòng tròn có ghi số. Cả hai ở a, cả hai ở b, 1 ở a và 2 ở b, rồi ngược lại. Hình b: ba ô có các chấm đỏ không ghi số: cả hai ở a, cả hai ở b, mỗi trạng thái một hạt. Hình c: một ô có một chấm đen ở a và một chấm đen ở b.'

@@ -1,0 +1,9 @@
+title: Markov chain Monte Carlo
+budget: 28  # the planned 28 pages; part 2 sets it from the draft count of the whole chapter
+concepts: [markov-chain-monte-carlo, metropolis-hastings-algorithm, burn-in, ensemble-sampler]
+figures: [f6-05-opening, f6-05-poisson, f6-05-balance, f6-05-hastings, f6-05-path, f6-05-traces, f6-05-accept,
+  f6-05-chain, f6-05-burnin, f6-05-stretch, f6-05-valley]
+sims: [mcm-chain]
+data: [des-sn5yr]
+sources: [sanchez2024, des2024, metropolis1953, hastings1970, roberts1997, goodman2010, foremanmackey2013, gelman2013,
+  mackay2003]

@@ -1,0 +1,108 @@
+# E3, chapter 12, fig:grt-resolve. Two close lines through a grating, computed, not simulated, in the form of the
+# still figure e3-12-resolve: each line is w_k sinc^2(pi m N (lambda - lambda_k) / lambda_k) (eq:grt-pattern near one
+# order), the sum solid, each line dashed. The reader sets the number N of lit lines (on a slider of log10 N, from
+# 100 to 5000 lines), the order m, the step delta lambda between the lines (the mean kept at 589.29 nm) and the
+# weights, 2 : 1 as D2 against D1 or equal. The readout gives the resolving power mN, the ratio lambda / delta
+# lambda it must reach, and the half width lambda / (mN) of each line, from its top to its first zero. The dip
+# between the two tops, as a fraction of the lower top, is in the picture and in the sentence, since with one peak
+# there is no dip. At the start values, N = 987, m = 1, the D lines (0.597 nm) and 2 : 1, the plot is panel (b) of
+# the still figure: D1 shows as a shoulder, after a dip to 0.984 of its top.
+inputs:
+  - key: lg
+    label:
+      en: "log<sub>10</sub> of the number of lit lines, <var>N</var> from 100 to 5000"
+      vi: "log<sub>10</sub> của số vạch được chiếu sáng, <var>N</var> từ 100 đến 5000"
+    min: 2
+    max: 3.699
+    step: 0.0001
+    start: 2.9943
+  - key: m
+    label:
+      en: "Order, <var>m</var>"
+      vi: "Bậc, <var>m</var>"
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: dl
+    label:
+      en: "Distance of the two lines, <var>δλ</var> (nm)"
+      vi: "Khoảng cách hai vạch, <var>δλ</var> (nm)"
+    min: 0.05
+    max: 2
+    step: 0.001
+    start: 0.597
+  - key: eq
+    label:
+      en: "Brightness: 2 : 1 (0) or equal lines (1)"
+      vi: "Độ sáng: tỉ lệ 2 : 1 (0) hoặc hai vạch bằng nhau (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: R
+    label:
+      en: "resolving power ℛ = <var>mN</var>"
+      vi: "năng suất phân giải ℛ = <var>mN</var>"
+    unit: ""
+    digits: 0
+  - key: rl
+    label:
+      en: "needed to split the pair, <var>λ</var>/<var>δλ</var>"
+      vi: "cần có để tách hai vạch, <var>λ</var>/<var>δλ</var>"
+    unit: ""
+    digits: 1
+  - key: hw
+    label:
+      en: "half width of each line, <var>λ</var>/(<var>mN</var>)"
+      vi: "nửa độ rộng của mỗi vạch, <var>λ</var>/(<var>mN</var>)"
+    unit: "nm"
+    digits: 4
+say:
+  one:
+    en: "The two lines make one peak. They split when mN reaches about λ/δλ = {rl}, and here mN = {R}. In the second order, half as many lines do."
+    vi: "Hai vạch tạo thành một đỉnh. Chúng tách ra khi mN đạt khoảng λ/δλ = {rl}, còn ở đây mN = {R}. Ở bậc hai, chỉ cần một nửa số vạch."
+  shoulder:
+    en: "The dip between the two tops is only {dp} percent deep, so the pair is barely split. A 2 : 1 pair looks like this at the limit mN = λ/δλ, with the weaker line as a shoulder."
+    vi: "Chỗ lõm giữa hai đỉnh chỉ sâu {dp} phần trăm, nên hai vạch vừa đủ tách. Một cặp tỉ lệ 2 : 1 trông như vậy ở giới hạn mN = λ/δλ, vạch yếu hơn chỉ là một vai."
+  rayleigh:
+    en: "Between two equal lines the sum dips to {dip} of the tops. At the limit mN = λ/δλ = {rl} the dip is about 0.81, and this is Rayleigh's criterion."
+    vi: "Giữa hai vạch bằng nhau, tổng lõm xuống còn {dip} của các đỉnh. Ở giới hạn mN = λ/δλ = {rl}, chỗ lõm khoảng 0,81, và đó là tiêu chuẩn Rayleigh."
+  split:
+    en: "The two lines stand apart, with a dip to {dip} of the lower top. More lines, or a higher order, make each line narrower."
+    vi: "Hai vạch tách rời nhau, với chỗ lõm còn {dip} của đỉnh thấp hơn. Thêm vạch, hoặc lên bậc cao hơn, làm mỗi vạch hẹp lại."
+  gap:
+    en: "Each line is narrower than the step between them, so the sum falls nearly to zero between the tops. Here mN = {R} is well above λ/δλ = {rl}."
+    vi: "Mỗi vạch hẹp hơn khoảng cách giữa hai vạch, nên tổng giảm gần về không giữa hai đỉnh. Ở đây mN = {R} lớn hơn nhiều so với λ/δλ = {rl}."
+# The values come from the formula above, computed with Python and numpy apart from the JS
+# (~/.cache/physics3/e3/work/mov12/ref12b.py: a grid of 400001 points and golden sections). The still asserts a dip
+# near 0.984 at N = 987 and nearly zero at N = 2000. With 2 : 1 lines: one peak at N = 500; the dip 0.98405 at
+# N = 987 (1.6 percent); 0.98289 at N = 494 in the second order (mN = 988); 0.204 at N = 1500; 0.00044 at N = 2000.
+# With equal lines: 0.8107 at mN = 987 (Rayleigh, 8/pi^2 = 0.8106 for mN = lambda / delta lambda exactly), the same at
+# N = 329 in the third order; one peak at N = 800.
+checks:
+  - in: {}
+    out: {n: 987, m: 1, R: 987, rl: 987.0854271356784, hw: 0.5970516717325227, nt: 2, dip: 0.9840475198611244, say: shoulder}
+  - in: {lg: 2.69897}
+    out: {n: 500, R: 500, hw: 1.17858, nt: 1, dip: null, say: one}
+  - in: {lg: 3.30103}
+    out: {n: 2000, R: 2000, hw: 0.294645, dip: 0.00044276622060482844, say: gap}
+  - in: {eq: 1}
+    out: {R: 987, dip: 0.8107091773525574, say: rayleigh}
+  - in: {lg: 2.69373, m: 2}
+    out: {n: 494, R: 988, hw: 0.5964473684210526, dip: 0.9828932721936308, say: shoulder}
+  - in: {m: 2}
+    out: {R: 1974, hw: 0.29852583586626136, say: gap}
+  - in: {lg: 3.17609}
+    out: {n: 1500, dip: 0.20391628926733296, say: split}
+  - in: {lg: 2.90309, eq: 1}
+    out: {n: 800, nt: 1, dip: null, say: one}
+  - in: {lg: 3.69897, m: 3, dl: 0.05}
+    out: {n: 5000, R: 15000, rl: 11785.8, hw: 0.039285999999999995, dip: 0.5100891784447711, say: split}
+  - in: {lg: 2, dl: 2}
+    out: {n: 100, R: 100, rl: 294.645, hw: 5.8929, dip: null, say: one}
+  - in: {dl: 2, eq: 1}
+    out: {dip: 0.014013465942616762, say: gap}
+  - in: {lg: 2.5172, m: 3, eq: 1}
+    out: {n: 329, R: 987, dip: 0.8107091773525574, say: rayleigh}

@@ -1,0 +1,50 @@
+# F7, chapter 1, fig:rdp-regulus-time. The longitude of Regulus in the year t, true and by Ptolemy's rule, in the
+# model of the still program figs/F7/f7-01-regulus-time.py. The true longitude is the line through 120.37 degrees at
+# the year -127.5 and 124.038 degrees at AD 137.5 (data/F7/almagest-stars). Ptolemy's rule is the line through the
+# value of Hipparchus, 119.83 degrees in the year -127, and Ptolemy's 122.5 degrees in AD 139. The years are in the
+# astronomical count, where 0 is 1 BCE. The start value 139 is the year of Ptolemy's Regulus.
+inputs:
+  - key: t
+    label:
+      en: "Year, <var>t</var> (0 is 1 BCE, −127 is 128 BCE)"
+      vi: "Năm, <var>t</var> (0 là năm 1 TCN, −127 là năm 128 TCN)"
+    min: -200
+    max: 200
+    step: 1
+    start: 139
+readout:
+  - key: lt
+    label:
+      en: "True longitude"
+      vi: "Hoàng kinh thực"
+    unit: "°"
+    digits: 2
+  - key: lp
+    label:
+      en: "By Ptolemy's rule"
+      vi: "Theo quy tắc của Ptolemy"
+    unit: "°"
+    digits: 2
+  - key: gap
+    label:
+      en: "Rule less true"
+      vi: "Quy tắc trừ thực"
+    unit: "°"
+    digits: 2
+say:
+  bce:
+    en: "In {y} BCE Ptolemy's rule puts Regulus {behind}° behind its true place."
+    vi: "Năm {y} TCN, quy tắc của Ptolemy đặt Regulus chậm {behind}° so với vị trí thật."
+  ce:
+    en: "In AD {y} Ptolemy's rule puts Regulus {behind}° behind its true place."
+    vi: "Năm {y}, quy tắc của Ptolemy đặt Regulus chậm {behind}° so với vị trí thật."
+checks:
+  # the start value, the still picture: Ptolemy's Regulus of AD 139, 1.56 degrees behind the true line
+  - in: {t: 139}
+    out: {lt: 124.05876226415094, lp: 122.5, gap: -1.5587622641509427, say: ce}
+  # Section 2: the Regulus of Hipparchus, 0.54 degrees too small (the year -127 is 128 BCE)
+  - in: {t: -127}
+    out: {lt: 120.37692075471699, lp: 119.83333333333333, gap: -0.5435874213836627, say: bce}
+  # the year 0 is 1 BCE
+  - in: {t: 0}
+    out: {gap: -1.0282761621033671, say: bce}

@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-05-traces.py in Vietnamese.
+'step $\times\,1/20$: 92.7\% accepted': 'bước $\times\,1/20$: chấp nhận 92,7\%'
+'tuned step: 21.4\% accepted': 'bước đã chỉnh: chấp nhận 21,4\%'
+'$\text{step}$': '$\text{bước}$'
+'step $\times\,20$: 0.08\% accepted': 'bước $\times\,20$: chấp nhận 0,08\%'
+'Three traces of q0, each from -0.56 to -0.34, against the step from 0 to 2000, stacked. Top, step times 1/20: a smooth line that wanders slowly from -0.45 up to -0.37 and back. Middle, the tuned step: a dense jagged band that fills the space between the dashed lines at -0.50 and -0.40. Bottom, step times 20: a flat line at -0.45 with one jump to -0.42.': 'Ba vết của q0, mỗi vết từ -0,56 đến -0,34, theo số bước từ 0 đến 2000, xếp chồng lên nhau. Trên cùng, bước nhân 1/20: một đường trơn lang thang chậm từ -0,45 lên -0,37 rồi quay lại. Ở giữa, bước đã chỉnh: một dải răng cưa dày đặc lấp đầy khoảng giữa hai đường nét đứt ở -0,50 và -0,40. Dưới cùng, bước nhân 20: một đường nằm ngang ở -0,45 với một lần nhảy lên -0,42.'

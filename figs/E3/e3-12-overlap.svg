@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.42pt" height="167.95pt" viewBox="0 0 307.42 167.95">
 <!-- figure e3-12-overlap from figs/E3/e3-12-overlap.py, function overlap; fig:grt-overlap -->
-<metadata id="m3-figure">{"name": "e3-12-overlap", "source": "figs/E3/e3-12-overlap.py", "function": "overlap", "labels": ["fig:grt-overlap"], "sha256": "8ed361eccc128c789e5df51b589d22c28de582072fc0e36977dd1607d31edaec", "alt": "A graph of the wavelength, from 200 to 1000 nanometres, against the angle from the normal, from 0 to 90 degrees, for a grating of 600 lines per millimetre. Three rising lines, one for each order: the first order reaches 1000 nanometres at 37 degrees, the second rises half as fast and the third a third as fast. A grey band from 400 to 700 nanometres marks what a phone camera records. A dashed vertical line at 28.7 degrees crosses the three lines at 800, 400 and 267 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-12-overlap", "source": "figs/E3/e3-12-overlap.py", "function": "overlap", "labels": ["fig:grt-overlap"], "sha256": "6c614dd2b3024e4df49dad690f150a7cf60dc32f44bf907bb8612ad2a69114c5", "alt": "A graph of the wavelength, from 200 to 1000 nanometres, against the angle from the normal, from 0 to 90 degrees, for a grating of 600 lines per millimetre. Three rising lines, one for each order: the first order reaches 1000 nanometres at 37 degrees, the second rises half as fast and the third a third as fast. A grey band from 400 to 700 nanometres marks what a phone camera records. A dashed vertical line at 28.7 degrees crosses the three lines at 800, 400 and 267 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

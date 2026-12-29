@@ -18,7 +18,7 @@ Old records are still used in physics. Stephenson, Morrison and Hohenkerk measur
 
 ## Other books
 
-Toomer's translation is the English text of the whole Almagest [@ptolemy1998]. The edition of Peters and Knobel, with its collations of the manuscripts, is in the public domain and can be read online [@peters1915]. So is Halma's Greek and French edition [@ptolemy1816].
+Toomer's translation is the English text of the whole Almagest [@ptolemy1998]. The edition of Peters and Knobel, with its collations of the manuscripts, is in the public domain and can be read online [@peters1915]. So is Halma's Greek and French edition [@ptolemy1816]. The third volume of Delambre's *Base du système métrique décimal* is in the public domain as well [@delambre1810]. It holds the reports of the commission of the metre that @sec:rdp-old-numbers reads.
 
 ## Talk about it
 
@@ -26,6 +26,9 @@ Toomer's translation is the English text of the whole Almagest [@ptolemy1998]. T
 - A historian finds that every longitude of a catalogue is off by about the same amount. Name three different causes that could do this, and say what evidence would tell them apart.
 - Is it fair to call a catalogue "copied" if its author moved old positions by a rate that he believed was right? What would you need to know to decide?
 - Which sources would you trust more for the date of a past event: a letter written that week, or a careful history written fifty years later? Does the answer depend on the event?
+- Ptolemy's case against a turning Earth was reasonable with the premises of his time. Name a view of today that rests on a premise that a later age might change. What evidence would change it?
+- The commission printed the weight of a cubic foot of water to one grain, though it computed the weight. When is it fair to print a computed number with more digits than any measurement could give?
+- Think of a measurement whose story you know. Who made the instruments, copied the numbers or did the sums? Where would you look for their names?
 
 ## Where it goes
 

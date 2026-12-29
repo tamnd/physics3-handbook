@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-06-block.py in Vietnamese.
+'A loop drawn as two boxes and a circle. An arrow x in enters a circle from the left with a plus sign. What leaves the circle on the right is marked e, the error, and goes into a box A, the forward block, whose output is x out on the right. From x out a path goes down and back to the left through a box beta f, the feedback block, and returns up into the circle with a minus sign, carrying beta f times x out. Inside the loop is written L equals A times beta f.': 'Một vòng vẽ bằng hai hộp và một vòng tròn. Một mũi tên x in đi vào vòng tròn từ bên trái với dấu cộng. Cái rời vòng tròn ở bên phải được ghi là e, sai lệch, và đi vào hộp A, khối thuận, có đầu ra x out ở bên phải. Từ x out một đường đi xuống rồi quay về bên trái qua hộp beta f, khối hồi tiếp, rồi đi lên vào vòng tròn với dấu trừ, mang beta f nhân x out. Bên trong vòng có ghi L bằng A nhân beta f.'
+'$x_\mathrm{in}$': '$x_\mathrm{in}$'
+'forward block': 'khối thuận'
+'$x_\mathrm{out}$': '$x_\mathrm{out}$'
+'feedback block': 'khối hồi tiếp'
+'$\beta_\mathrm{f}x_\mathrm{out}$': '$\beta_\mathrm{f}x_\mathrm{out}$'

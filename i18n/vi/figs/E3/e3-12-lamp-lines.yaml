@@ -1,0 +1,12 @@
+# The labels of figs/E3/e3-12-lamp-lines.py in Vietnamese.
+'hydrogen': 'hiđrô'
+'helium': 'heli'
+'sodium': 'natri'
+'mercury': 'thủy ngân'
+'$\lambda\;(\mathrm{nm})$': '$\lambda\;(\mathrm{nm})$'
+'Hg': 'Hg'
+'Na D': 'Na D'
+'He + D2': 'He + D2'
+'1 nm': '1 nm'
+'0.25 nm': '0,25 nm'
+'Four rows of coloured vertical sticks along one wavelength axis from 380 to 700 nanometres, one row for each lamp. Hydrogen: a tall red stick at 656, a blue green one at 486, and shorter violet ones further left. Helium: a tall yellow stick at 588 and a tall violet one at 389, with shorter ones in the blue, the green and the red. Sodium: the two D lines at 589, a tall one and one half as tall, side by side and nearly one at this scale. Mercury: tall violet sticks at 405 and 436, a green one at 546, and short yellow, orange and red ones. Below, three small graphs, each 4 nanometres wide, show a close pair recorded with lines 1 nanometre wide (dashed) and 0.25 nanometres wide (solid). The yellow pair of mercury shows two peaks with both. The D lines of sodium show one peak with the wide lines and two with the narrow ones. The helium line beside D2 shows two peaks with both, the wide lines dipping to about half between them.': 'Bốn hàng vạch màu thẳng đứng dọc theo một trục bước sóng chung từ 380 đến 700 nanômét, mỗi hàng cho một đèn. Hiđrô: một vạch đỏ cao ở 656, một vạch lục lam ở 486, và các vạch tím thấp hơn ở phía trái. Heli: một vạch vàng cao ở 588 và một vạch tím cao ở 389, cùng các vạch thấp hơn ở vùng lam, lục và đỏ. Natri: hai vạch D ở 589, một vạch cao và một vạch cao bằng một nửa, nằm sát nhau và ở thang này gần như là một. Thủy ngân: các vạch tím cao ở 405 và 436, một vạch lục ở 546, và các vạch vàng, cam và đỏ thấp. Bên dưới, ba đồ thị nhỏ, mỗi đồ thị rộng 4 nanômét, cho thấy một cặp vạch gần nhau được ghi với vạch rộng 1 nanômét (nét đứt) và rộng 0,25 nanômét (nét liền). Cặp vạch vàng của thủy ngân cho hai đỉnh với cả hai độ rộng. Hai vạch D của natri cho một đỉnh với vạch rộng và hai đỉnh với vạch hẹp. Vạch heli bên cạnh D2 cho hai đỉnh với cả hai độ rộng, với vạch rộng thì giữa hai đỉnh tụt xuống còn khoảng một nửa.'

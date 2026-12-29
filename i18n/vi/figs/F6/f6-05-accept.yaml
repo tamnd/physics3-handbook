@@ -1,0 +1,8 @@
+# The labels of figs/F6/f6-05-accept.py in Vietnamese.
+'acceptance': 'tỉ lệ'
+'rate': 'chấp nhận'
+'mean squared jump': 'bước nhảy bình phương'
+'(a)~one dimension': '(a)~một chiều'
+'$\text{acceptance}$': '$\text{tỉ lệ chấp nhận}$'
+'(b)~$d$ dimensions, step $2.38/\sqrt{d}$': '(b)~$d$ chiều, bước $2.38/\sqrt{d}$'
+'Two graphs. (a) Against the step width s from 0.1 to 30 on a logarithmic axis, from 0 to 1: a falling curve of the acceptance rate, from near 1 at small s to near 0.04 at s = 30, with coloured dots on it, and black dots of the mean squared jump that rise to a peak of 0.74 near s = 2.4 and fall on both sides. (b) The acceptance rate, from 0.2 to 0.4, against the dimension from 2 to 100 on a logarithmic axis: dots fall from 0.355 toward a dashed line at 0.234.': 'Hai đồ thị. (a) Theo độ rộng bước s từ 0,1 đến 30 trên một trục lôgarit, từ 0 đến 1: một đường cong đi xuống của tỉ lệ chấp nhận, từ gần 1 ở s nhỏ đến gần 0,04 ở s = 30, với các chấm màu trên đó, và các chấm đen của bước nhảy bình phương trung bình, tăng tới đỉnh 0,74 ở gần s = 2,4 rồi giảm ở cả hai phía. (b) Tỉ lệ chấp nhận, từ 0,2 đến 0,4, theo số chiều từ 2 đến 100 trên một trục lôgarit: các chấm giảm từ 0,355 về phía một đường nét đứt ở 0,234.'

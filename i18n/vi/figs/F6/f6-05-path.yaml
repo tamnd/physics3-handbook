@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-05-path.py in Vietnamese.
+'(a)~the first 40 steps': '(a)~40 bước đầu tiên'
+'(b)~every twentieth of 100 000 steps': '(b)~một trong mỗi hai mươi của 100 000 bước'
+'Two maps of q0, from -0.56 to -0.34, against delta, from 0 to 0.064, each with two nested tilted ovals around delta = 0.032, q0 = -0.45. (a) A path of short straight steps joins eight dots that wander inside the ovals from the centre. (b) A dense cloud of 5000 small dots fills the ovals and thins out beyond them.': 'Hai bản đồ của q0, từ -0,56 đến -0,34, theo delta, từ 0 đến 0,064, mỗi bản đồ có hai hình bầu dục nghiêng lồng nhau quanh delta = 0,032, q0 = -0,45. (a) Một đường đi gồm những bước thẳng ngắn nối tám chấm lang thang bên trong các hình bầu dục, xuất phát từ tâm. (b) Một đám dày đặc 5000 chấm nhỏ lấp đầy các hình bầu dục và thưa dần ra bên ngoài.'

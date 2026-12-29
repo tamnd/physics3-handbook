@@ -1,0 +1,8 @@
+key: hewlett1939
+type: thesis
+authors: [William R. Hewlett]
+title: "A new type resistance-capacity oscillator"
+school: Stanford University
+year: 1939
+open: false
+note: "Hewlett's Engineer thesis at Stanford, of June 1939. It builds an oscillator from the RC network of Max Wien's bridge and a two-tube amplifier, and holds the amplitude steady with a small tungsten lamp in the feedback path, whose resistance rises as the output grows. It became the HP 200A, the first product of Hewlett-Packard. E2 Chapter 6 cites it for the Wien bridge oscillator and its lamp."

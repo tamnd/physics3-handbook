@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/solutions.md
-source_hash: "436415b7"
+source_hash: "f49c8adc"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,24 @@ reviewed_by: ""
 1. Đó sẽ là tuế sai thực từ năm 137,5 đến năm 2000, tức $\qty{25.91}{°}$.
 2. Sai số chuẩn sinh ra từ độ tản mát của các ngôi sao quanh giá trị trung bình. Một sai số của Mặt Trời làm mọi ngôi sao dịch cùng một lượng, nên nó không làm tăng độ tản mát, và lấy trung bình trên nhiều sao hơn cũng không làm nó giảm.
 3. Cách hiểu (a) dự đoán $-1{,}00°$, cách dữ liệu $0{,}16°$. Cách hiểu (b) dự đoán $-1{,}10°$, cách dữ liệu $0{,}06°$: đây là sai số của Mặt Trời trung bình của Ptolemy vào năm 137,5, sinh ra từ năm của Hipparchus trong các bảng của ông. Mặt Trời của ông ngày 23 tháng 2 năm 139 lùi sau $0{,}72°$, vì điểm viễn địa và tâm sai của ông cũng hơi lệch.
+:::
+
+::: answer chk:rdp-old-numbers
+1. Một toise là 6 pied, mỗi pied 144 ligne, nên là 864 ligne. Tức là $864 × \qty{2.255829}{mm} = \qty{1949.036}{mm}$.
+2. $20 × 5/4 = 25$ độ bách phân.
+3. Uỷ ban không cân một pied khối nước. Họ tính khối lượng từ kilôgam và pied, nên khối lượng khớp với chúng do chính cách nó được lập ra.
+:::
+
+::: answer chk:rdp-people
+1. Quan sát: mây, vật bị ném và các loài vật bay không có vẻ tụt lại về phía tây. Tiền đề: các vật nặng chỉ khó khăn mới tuân theo những xung lực truyền cho chúng. Vậy một vật trong không khí sẽ không theo kịp mặt đất. Vật lí về sau đã thay đổi tiền đề: một vật giữ nguyên chuyển động của nó khi không có gì đẩy nó.
+2. Các ngôi sao giữ nguyên khoảng cách và cấu hình giữa chúng với nhau. Cả thiên cầu của chúng chuyển động dọc theo các cung, và về mặt ấy cái tên không hợp với chúng.
+3. Halma dịch tiếng Hy Lạp của Ptolemy sang tiếng Pháp. Một bản tiếng Anh từ Halma là bản dịch của bản dịch ấy.
+:::
+
+::: answer chk:rdp-misconceptions
+1. Mặt Trời của ông ngày 23 tháng 2 năm 139 ở Song Ngư $3\tfrac{1}{20}$°. Ông lấy nó từ lí thuyết Mặt Trời của mình, "theo chuyển động thật của nó", chứ không ngắm nó.
+2. Một sai số đều đặn có một dạng. Nó dời nhiều con số đi gần như cùng một lượng, hoặc theo một nguyên nhân quy định, như độ tụt của Mặt Trời của Ptolemy. Những lỗi viết nhầm chạm đến từng con số riêng lẻ, không theo dạng nào, như các lần nhầm anpha với đenta.
+3. Hipparchus.
 :::
 
 ## Bài tập
@@ -102,4 +120,80 @@ Viết mỗi hoàng kinh của Ptolemy thành hoàng kinh của Hipparchus cộn
 
 ::: solution exr:rdp-hipparchus-test
 (a) Theo gợi ý, sai số tại năm 137,5 là $\varepsilon + 2{,}667° - 3{,}669° = \varepsilon - 1{,}003°$. Với $\varepsilon = 0$, dự đoán là $-1{,}003°$. (b) Đặt $\varepsilon - 1{,}003° = -1{,}164°$ được $\varepsilon = -0{,}161°$, với sai số chuẩn của dữ liệu là $0{,}044°$. Trung bình, các hoàng kinh của Hipparchus phải lùi sau vị trí thực của chúng $0{,}16°$. (c) $119{,}83° + 2{,}67° = 122{,}50°$, nên Regulus của Ptolemy bằng Regulus của Hipparchus cộng $2°40'$, đúng như giả thiết. Sai số của Hipparchus cho sao này là $119{,}83° - 120{,}37° = -0{,}54°$. Con số này lớn hơn giá trị trung bình ở (b) $0{,}38°$. Với độ tản mát cỡ $0{,}18°$ giữa các sao, một ngôi sao cách giá trị trung bình $0{,}38°$ là có thể xảy ra, nên Regulus không ủng hộ mà cũng không bác bỏ (b). (d) Với $\varepsilon = 0$, tuế sai thực từ năm của Hipparchus đến năm 137,5 phải là $2{,}667° + 1{,}164° = 3{,}831°$. Điều đó cần $3{,}831 × 3600/49{,}85 = 277$ năm, nên năm ấy là $137{,}5 - 277 = -139$ theo cách đếm thiên văn, tức năm 140 TCN. Ptolemy định niên đại Regulus của Hipparchus vào năm thứ năm mươi của chu kì Callippus thứ ba. Một quan sát trong năm đó mà không có sai số thì không khớp, nên giả thiết cần một sai số của Hipparchus hoặc một nguyên nhân thứ hai.
+:::
+
+::: answer exr:rdp-old-measures
+(a) 4713,5 ligne, $\qty{10.63285}{m}$. (b) 5 toise 0 pied 112,96 ligne. (c) 14 224 grain, $\qty{755.505}{g}$.
+:::
+
+::: solution exr:rdp-old-measures
+(a) $5 × 864 + 2 × 144 + 105{,}5 = 4320 + 288 + 105{,}5 = 4713{,}5$ ligne. Với @eq:rdp-line, đó là $4713{,}5 × \qty{2.255829}{mm} = \qty{10632.85}{mm}$, tức $\qty{10.63285}{m}$. (b) Mét là 443,296 ligne, nên $\qty{10}{m}$ là $4432{,}96$ ligne. Năm toise là 4320 ligne, và còn lại $4432{,}96 - 4320 = 112{,}96$ ligne, chưa đến một pied 144 ligne. Vậy $\qty{10}{m}$ là 5 toise 0 pied 112,96 ligne. (c) $3 × 4608 + 5 × 72 + 40 = 13\,824 + 360 + 40 = 14\,224$ grain. Với @eq:rdp-grain, đó là $14\,224 × 10^6\ \text{mg}/18\,827{,}15 = \qty{755504.7}{mg}$, tức $\qty{755.505}{g}$.
+:::
+
+::: answer exr:rdp-growing-metre
+(a) 0,008421 ligne, tức $\qty{0.0190}{mm}$. (b) $1{,}90 × 10^{-5}$ chiều dài của nó. (c) Từ $-0{,}0442$ đến $+0{,}0611$ ligne cho mỗi độ bách phân.
+:::
+
+::: solution exr:rdp-growing-metre
+(a) Theo độ bách phân, hai nhiệt độ là 12,5 và 17,25, nên chúng chênh nhau 4,75 độ. Mét dài thêm $11{,}5 - 11{,}46 = 0{,}04$ ligne, nên thêm $0{,}04/4{,}75 = 0{,}008421$ ligne cho mỗi độ. Với @eq:rdp-line, đó là $0{,}008421 × \qty{2.255829}{mm} = \qty{0.018996}{mm}$, tức $\qty{0.0190}{mm}$. (b) Mét dài $3 × 144 + 11{,}46 = 443{,}46$ ligne, nên tỉ lệ là $0{,}008421/443{,}46 = 1{,}899 × 10^{-5}$ cho mỗi độ, khoảng 19 phần triệu. (c) Nếu được làm tròn đến nửa ligne gần nhất, "11 ligne ½" có thể ứng với bất kì giá trị nào từ 11,25 đến 11,75 ligne. Độ dài thêm cho mỗi độ khi đó nằm giữa $(11{,}25 - 11{,}46)/4{,}75 = -0{,}0442$ ligne và $(11{,}75 - 11{,}46)/4{,}75 = +0{,}0611$ ligne. Khoảng này chứa số không và cả hai dấu, nên tự hai số đọc không thể cho thấy mét dài ra. Giá trị của (a) cần "½" là chính xác. Cách viết con số không thể cho biết nó là trường hợp nào. Độ bất định của nó phải đến từ bằng chứng khác, như @sec:rdp-old-numbers nói về mọi chữ số cuối.
+:::
+
+::: answer exr:rdp-cubic-foot
+(a) $(1 + \varepsilon)^3 = 1 + 3\varepsilon + 3\varepsilon^2 + \varepsilon^3 \approx 1 + 3\varepsilon$. (b) Khoảng 60 grain. (c) Đến $\qty{0.00017}{mm}$.
+:::
+
+::: solution exr:rdp-cubic-foot
+(a) Một pied $L(1 + \varepsilon)$ cho một khối lập phương có thể tích $L^3(1 + \varepsilon)^3 = L^3(1 + 3\varepsilon + 3\varepsilon^2 + \varepsilon^3)$. Khi $\varepsilon$ nhỏ, $3\varepsilon^2$ và $\varepsilon^3$ chỉ bằng cỡ $\varepsilon$ lần $3\varepsilon$. Vậy độ thay đổi tương đối của thể tích gần bằng $3\varepsilon$. Khối lượng nước tăng theo cùng tỉ lệ. (b) $\varepsilon = 0{,}01/324{,}839 = 3{,}0785 × 10^{-5}$, nên $3\varepsilon = 9{,}2355 × 10^{-5}$. Khối lượng đổi $9{,}2355 × 10^{-5} × 645\,343 = 59{,}60$ grain, khoảng 60. (c) Một grain là $1/645\,343 = 1{,}5496 × 10^{-6}$ khối lượng. Theo (a), đó là độ đổi khối lượng ứng với $\varepsilon = 1{,}5496 × 10^{-6}/3 = 5{,}165 × 10^{-7}$, tức $5{,}165 × 10^{-7} × \qty{324.839}{mm} = \qty{0.000168}{mm}$ trên pied. Chữ số cuối của mét, một phần nghìn ligne hay $\qty{0.0023}{mm}$, thô hơn khoảng 13 lần. Khối lượng được tìm bằng tính toán, không phải bằng cân một khối lập phương chính xác đến thế, như chữ "do đó" của uỷ ban cho thấy.
+:::
+
+::: answer exr:rdp-floreal
+(a) 53 ngày. (b) Ngày 30 tháng 4 năm 1799. (c) Không: trang ấy không thể cũ hơn ngày 30 tháng 4 năm 1799.
+:::
+
+::: solution exr:rdp-floreal
+(a) Từ ngày 11 tháng floréal đến hết tháng floréal là $30 - 11 = 19$ ngày. Tháng prairial thêm 30 ngày, và thêm 4 ngày nữa là đến ngày 4 tháng messidor. Vậy hai ngày cách nhau $19 + 30 + 4 = 53$ ngày. (b) Lùi 22 ngày từ ngày 22 tháng 6 năm 1799 là đến ngày 31 tháng 5. Tháng 5 có 31 ngày, nên lùi thêm 31 ngày còn lại là đến ngày 30 tháng 4 năm 1799. (c) Giá trị 443,296 ligne đến từ báo cáo ngày 11 tháng floréal năm 7 [@delambre1810, p. 433]. Vậy một trang dùng nó được viết vào ngày 30 tháng 4 năm 1799 hoặc muộn hơn. Đây là một mốc "không sớm hơn" chắc chắn (@sec:rdp-old-numbers). Vậy niên đại của nét chữ về sau là sai.
+:::
+
+::: answer exr:rdp-thrown-stone
+(a) $\qty{397.4}{m/s}$. (b) $\qty{2.039}{s}$. (c) Khoảng $\qty{810}{m}$. (d) Tiền đề về chuyển động: một vật trong không khí không giữ chuyển động của mặt đất.
+:::
+
+::: solution exr:rdp-thrown-stone
+(a) Một điểm ở vĩ độ $\varphi$ chuyển động trên một đường tròn bán kính $R\cos\varphi$, mỗi vòng quay một lần. Đường tròn dài $2\pi × \qty{6371000}{m} × \cos 31{,}2° = 40\,030\,174\ \text{m} × 0{,}855364 = \qty{34240380}{m}$, nên tốc độ là $34\,240\,380\ \text{m}/86\,164\ \text{s} = \qty{397.39}{m/s}$. (b) Hòn đá đi lên trong thời gian $v_0/g$ và rơi xuống trong cùng thời gian ấy, nên nó ở trong không khí $2 × 10/9{,}81 = \qty{2.0387}{s}$. (c) Trong thời gian đó mặt đất đi $397{,}39 × 2{,}0387 = \qty{810.2}{m}$ về phía đông. Một hòn đá không giữ chút nào chuyển động này sẽ rơi cách bàn tay khoảng 810 m về phía tây. (d) Hiệu ứng sẽ lớn, và không ai thấy nó. Với tiền đề của Ptolemy rằng một vật nặng không giữ chuyển động nó đã có, quan sát cho thấy Trái Đất không quay. Không có tiền đề ấy, hòn đá giữ tốc độ của mặt đất đã ném nó. Khi đó nó cũng rơi đúng bàn tay trên một Trái Đất quay (M1, @sec:first-law). Vậy hòn đá kiểm tra cùng lúc tiền đề và sự quay của Trái Đất, và tự nó không thể chọn giữa hai điều.
+:::
+
+::: answer exr:rdp-two-translations
+(a) "Có lẽ". (b) Không bao giờ bỏ một từ làm đổi nghĩa. (c) Điều kiện "về chính các ngôi sao, và chỉ xét các hiện tượng nhìn thấy".
+:::
+
+::: solution exr:rdp-two-translations
+(a) Chữ "thừa nhận" của sinh viên bỏ mất chữ "có lẽ" của Halma, nên một câu thận trọng "có lẽ không gì ngăn cản" thành một khẳng định trơn. (b) Quy tắc cuối của @sec:rdp-people: nếu bạn bỏ bớt từ, không bao giờ bỏ một từ làm đổi nghĩa, như chữ "có lẽ" của Halma. Câu ấy cũng vi phạm quy tắc dịch sát lời văn đến mức nghĩa cho phép. (c) Ptolemy chỉ chấp nhận điểm ấy cho các ngôi sao, và chỉ cho các hiện tượng nhìn thấy. Ở trang sau, ông lập luận chống một Trái Đất quay từ những gì xảy ra trong không khí [@ptolemy1813, p. 20]. Bỏ điều kiện đi, sinh viên khiến ông đồng ý với một quan điểm mà lập luận của ông bác bỏ.
+:::
+
+::: answer exr:rdp-whig
+(a) Một lỗi lệch thời đại. (b) Lối viết sử kiểu Whig. (c) Công bằng. (d) Công bằng.
+:::
+
+::: solution exr:rdp-whig
+(a) Câu này đọc nghĩa hiện đại của "cố định" vào từ của Ptolemy. Ptolemy gọi các ngôi sao là cố định vì chúng giữ nguyên khoảng cách và cấu hình giữa chúng với nhau. Ông nói rằng cái tên không hợp với chuyển động của thiên cầu của chúng [@ptolemy1816, pp. 1 to 2]. (b) Câu này phán xét Ptolemy theo khoảng cách từ ông đến quan điểm hiện nay, và không đưa ra bằng chứng nào về việc điều gì đã kìm hãm ai. Nó cũng bỏ lỡ tiền đề về chuyển động đã làm quan điểm của ông hợp lí (@sec:rdp-people). (c) Câu này gọi tên thước đo của nó, mét của năm 7, mà chính uỷ ban ấy định ra sau mét tạm thời. Nó so hai giá trị của cùng thời của chúng. (d) Một độ trong một trăm năm là $\qty{36}{″}$ mỗi năm, và $49{,}85 - 36 = 13{,}85$, khoảng $\qty{14}{″}$. Câu này nói rằng nó so với một giá trị hiện đại, và nó cho độ lớn của sai số mà không đổ lỗi cho ai. So các con số cũ với các con số hiện đại là cách chương này định niên đại danh mục; cái sai nằm ở việc dùng phép so sánh để phán xét con người.
+:::
+
+::: answer exr:rdp-card-tilt
+(a) Xem lời giải. (b) $6{,}09 × 10^{-4}$. (c) Xem lời giải. (d) $1{,}22 × 10^{-3}$.
+:::
+
+::: solution exr:rdp-card-tilt
+(a) Đặt lỗ ở gốc toạ độ và gậy dọc theo trục $x$. Hai mép của tấm bìa bị xoay ở $(d - \tfrac{w}{2}\sin\alpha, -\tfrac{w}{2}\cos\alpha)$ và $(d + \tfrac{w}{2}\sin\alpha, \tfrac{w}{2}\cos\alpha)$. Với góc nhỏ, hướng của chúng so với gậy là $\tfrac{w}{2}\cos\alpha/(d \mp \tfrac{w}{2}\sin\alpha)$. Đến bậc nhất theo $w/d$, đó là $\tfrac{w\cos\alpha}{2d}(1 \pm \tfrac{w}{2d}\sin\alpha)$, và các số hạng chứa $\sin\alpha$ triệt tiêu trong tổng, tổng ấy là $w\cos\alpha/d$. (b) Độ thay đổi tương đối là $1 - \cos 2° = 6{,}09 × 10^{-4}$, chưa đến một phần nghìn. Với Castor và Pollux, nó là $\qty{0.0027}{°}$. (c) Đường đến giữa khoảng hở gặp tấm bìa, tại $x = d$, ở độ cao $d\tan\gamma$. Vậy hai mép ở các độ cao $d\tan\gamma \pm w/2$. Hướng của chúng là $\arctan(\tan\gamma \pm w/2d)$. Với $w/d$ nhỏ, hiệu của chúng bằng $w/d$ nhân với độ dốc của $\arctan$ tại $\tan\gamma$, tức $1/(1 + \tan^2\gamma) = \cos^2\gamma$. (d) Độ thay đổi tương đối là $1 - \cos^2 2° = \sin^2 2° = 1{,}22 × 10^{-3}$, gấp đôi của (b). Một cây gậy chĩa lệch $2°$ khỏi giữa khoảng hở gây hại nhiều hơn một tấm bìa xoay $2°$.
+:::
+
+::: answer exr:rdp-longer-staff
+Một tấm bìa rộng khoảng 81 mm ở đầu gậy, $x + x_0 \approx \qty{1000}{mm}$, cho khoảng $\qty{0.046}{°}$.
+:::
+
+::: hint exr:rdp-longer-staff
+Với góc nhỏ, $\theta \approx w/(x + x_0)$. Các khoảng vượt quá của mép, và do đó độ bất định của bề rộng hiệu dụng, không tăng theo tấm bìa. Khoảng cách nào làm $\delta w/(x + x_0)$ nhỏ nhất, và khi đó tấm bìa nào che được hai ngôi sao?
+:::
+
+::: solution exr:rdp-longer-staff
+Theo gợi ý, một sai số $\delta w$ của bề rộng hiệu dụng dời góc khoảng $\delta w/(x + x_0)$. Vậy tấm bìa nên đứng xa nhất mà gậy cho phép, ở $x + x_0 \approx \qty{1000}{mm}$. Ở đó bề rộng hiệu dụng che được $\qty{4.505}{°}$ là $2 × \qty{1000}{mm} × \tan 2{,}2525° = \qty{78.68}{mm}$. Tấm bìa phải rộng hơn thêm hai khoảng vượt quá của mép, $78{,}68 + 1{,}18 + 1{,}26 = \qty{81.12}{mm}$, khoảng 81 mm. Khi đó bề rộng góp $0{,}7/1000 = 7{,}0 × 10^{-4}$ rad, tức $\qty{0.0400}{°}$. Độ lệch của lỗ góp $\theta × \qty{1}{mm}/\qty{1000}{mm} = 0{,}0786\ \text{rad} × 10^{-3} = \qty{0.0045}{°}$. Mười lần chỉnh góp $0{,}067°/\sqrt{10} = \qty{0.0212}{°}$. Ba phần độc lập với nhau, nên chúng cộng theo bình phương: $\sqrt{0{,}0400^2 + 0{,}0045^2 + 0{,}0212^2} = \qty{0.0455}{°}$. Giá trị này chỉ bằng khoảng hai phần năm của $\qty{0.116}{°}$, và bằng khoảng một phần tư bước $\qty{0.167}{°}$ của Ptolemy. Ước lượng này giả định rằng một lần chỉnh vẫn tản mát $\qty{0.067}{°}$ trong góc. Nó cũng giả định rằng một tấm bìa 81 mm ở đầu gậy có thể giữ vuông góc. Sai số chung của bề rộng vẫn còn, nhưng giờ nhỏ hơn.
 :::

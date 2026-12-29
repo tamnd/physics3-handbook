@@ -1,12 +1,13 @@
 key: hartree1928
 type: article
 authors: [D. R. Hartree]
-title: "The wave mechanics of an atom with a non-Coulomb central field. Part I. Theory and methods"
+title: "The Wave Mechanics of an Atom with a Non-Coulomb Central Field. Part I. Theory and Methods"
 journal: Mathematical Proceedings of the Cambridge Philosophical Society
 volume: 24
 number: 1
-pages: 89-110
 year: 1928
+pages: "89-110"
 doi: 10.1017/S0305004100011919
+accessed: 2026-12-29
 open: false
-note: Finds the levels of an electron in the field of an atom by integrating the radial equation numerically, outward from the nucleus and inward from far away, and adjusting the energy until the two pieces join. F5 Chapter 9 cites it in its history note.
+note: "Each electron moves in the field of the nucleus and of the average cloud of the others, and the calculation is repeated until field and clouds agree."

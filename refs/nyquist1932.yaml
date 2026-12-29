@@ -1,0 +1,12 @@
+key: nyquist1932
+type: article
+authors: [H. Nyquist]
+title: "Regeneration theory"
+journal: Bell System Technical Journal
+volume: 11
+number: "1"
+year: 1932
+pages: "126-147"
+doi: 10.1002/j.1538-7305.1932.tb02344.x
+open: false
+note: "Nyquist's test for the stability of a feedback amplifier: draw the loop gain in the complex plane as the frequency runs over all values, and the amplifier is stable if the curve does not enclose the point -1. E2 Chapter 6 cites it for the condition that a loop oscillates and for the history of the phase margin."

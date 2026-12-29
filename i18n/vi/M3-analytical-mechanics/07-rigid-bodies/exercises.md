@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/07-rigid-bodies/exercises.md
-source_hash: "6b2b9bbe"
+source_hash: "3f7c3881"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -58,4 +58,36 @@ Cho $I_1 < I_2 < I_3$. (a) Dùng @eq:rgd-separatrix để chứng tỏ rằng m�
 
 ::: exercise exr:rgd-flat-spin {level=2 kind=context}
 Một vệ tinh hình thanh dài \qty{2.0}{m}, đường kính \qty{0.15}{m}, khối lượng \qty{14}{kg}. Nó được quay 750 vòng mỗi phút quanh trục dài. Bốn ăng-ten dây mảnh nhô ra từ thân, uốn nhẹ ở mỗi vòng quay và biến một ít năng lượng thành nhiệt. (a) Coi nó là một hình trụ đặc đồng chất và tìm các mômen của nó. (b) Không có mômen lực nào, nên $L$ giữ nguyên. Nếu các ăng-ten tiếp tục lấy năng lượng cho tới khi không thể mất thêm nữa, cuối cùng nó quay quanh trục nào, và với tốc độ bao nhiêu? (c) Phần năng lượng bị mất là bao nhiêu? (d) Quy tắc "quay quanh trục có mômen nhỏ nhất là ổn định" có đúng với một vật hơi uốn được không?
+:::
+
+## Các phương trình Euler và trục giữa
+
+::: exercise exr:rgd-euler-conserved {level=1 kind=derivation}
+(a) Nhân mỗi phương trình của @eq:rgd-euler với $\boldsymbol\tau = \mathbf{0}$ với $\omega_i$ rồi cộng lại. Chứng tỏ rằng $K$ giữ nguyên. (b) Bây giờ nhân mỗi phương trình với $I_i\omega_i$ rồi cộng lại. Chứng tỏ rằng $L^2$ giữ nguyên. (c) Một khối lập phương có ba mômen bằng nhau. Chứng tỏ rằng một khối lập phương tự do giữ nguyên $\boldsymbol\omega$ trong hệ trục của chính nó, và do đó cả trong phòng.
+:::
+
+::: exercise exr:rgd-wobble-ellipse {level=2 kind=derivation}
+Một vật quay với $\Omega$ quanh trục 1, với các thành phần nhỏ $\eta_2$ và $\eta_3$. (a) Tuyến tính hóa @eq:rgd-euler theo $\eta_2$ và $\eta_3$, rồi rút ra @eq:rgd-wobble cho chúng. (b) Chứng tỏ rằng đầu mút của $(\eta_2, \eta_3)$ chạy quanh một elip, với tỉ số $\eta_3/\eta_2$ tại các điểm rộng nhất bằng $\sqrt{I_2(I_2 - I_1)/\bigl(I_3(I_3 - I_1)\bigr)}$. (c) Chiếc điện thoại bắt đầu với $\eta_2 = \eta_3 = \qty{0.10}{rad/s}$ ở $\Omega = \qty{10}{rad/s}$. Tìm giá trị lớn nhất của $\lvert\eta_2\rvert$ và $\lvert\eta_3\rvert$, rồi so với @fig:rgd-wobbles (a).
+:::
+
+::: exercise exr:rgd-flat-body {level=2 kind=derivation}
+Một vật phẳng có $I_3 = I_1 + I_2$. (a) Chứng tỏ rằng tốc độ tăng của nó quanh trục giữa là $\lambda = \Omega\sqrt{(I_2 - I_1)/(I_2 + I_1)}$. (b) Một cây vợt tennis có $I_1 = \qty{1.5e-3}{kg m^2}$ quanh cán và $I_2 = \qty{1.5e-2}{kg m^2}$ quanh trục ngang mặt vợt. Nó được ném lộn đầu đuôi với 2 vòng mỗi giây, với một phần trăm dao động lắc quanh trục 3. Tìm $\lambda$ và thời gian giữa hai lần lật. (c) Nó quay bao nhiêu vòng giữa hai lần lật? Chứng tỏ rằng với một phần trăm dao động lắc quanh trục 3, không vật phẳng nào quay ít hơn 1,9 vòng giữa hai lần lật.
+:::
+
+::: exercise exr:rgd-wing-nut {level=2 kind=context}
+Mô hình hóa một chiếc ốc tai hồng bằng một ống và hai tai mỏng. Ống có khối lượng \qty{4.0}{g}, các bán kính \qty{3.0}{mm} và \qty{6.0}{mm}, và chiều dài \qty{8.0}{mm} dọc trục ren. Mỗi tai có khối lượng \qty{2.5}{g}. Nó là một tấm mỏng nằm trong mặt phẳng chứa trục ren, trải từ 6,0 đến \qty{20}{mm} tính từ trục ren, và cao \qty{12}{mm} dọc trục ấy. Hai tai chĩa ngược chiều nhau dọc trục $x$. (a) Tìm các mômen quanh $x$, quanh trục ren và quanh trục thứ ba. Chứng tỏ rằng trục ren là trục giữa. (b) Chiếc ốc quay ra khỏi bu lông với 2 vòng mỗi giây, với một phần trăm dao động lắc quanh trục có mômen lớn nhất. Tìm $\lambda$ và thời gian giữa hai lần lật. (c) Nó quay bao nhiêu vòng giữa hai lần lật? Quay nhanh hơn có làm thay đổi con số ấy không?
+:::
+
+## Con quay đối xứng và bài thực hành
+
+::: exercise exr:rgd-spiral-pass {level=1 kind=computation}
+Một quả bóng bầu dục được ném xoáy là một con quay đối xứng dài với $I_3 = 0{,}60\,I$. Nó quay với $\omega_3 = \qty{50}{rad/s}$, với trục lệch $4{,}0^\circ$ so với $\mathbf{L}$. (a) Tìm $\Omega_\mathrm{b}$ và $\Omega_\mathrm{s}$. (b) Tìm góc của $\boldsymbol\omega$ so với trục, và nửa góc ở đỉnh của nón vật và nón không gian. (c) Nhìn từ khán đài, cái nào quay nhanh hơn, quả bóng quanh trục của nó hay mũi quả bóng quanh $\mathbf{L}$?
+:::
+
+::: exercise exr:rgd-earth-beat {level=2 kind=data}
+Dùng bộ dữ liệu `iers-eop` của @fig:rgd-chandler. (a) Vòng tự do của cực có chu kì 433 ngày, còn vòng hằng năm có chu kì 365,25 ngày. Chứng tỏ rằng chúng trở lại cùng pha sau mỗi 6,4 năm. (b) Một phép khớp cho các năm 2000 đến 2014 cho bán kính 102,5 mas của vòng tự do và 102,3 mas của vòng hằng năm. Cực dao động giữa những khoảng cách nào tính từ vị trí trung bình của nó? Cho kết quả bằng mét trên mặt đất. (c) Một phép khớp cho 2015 đến 2026 cho 34,3 mas và 99,8 mas. Tìm hai khoảng cách ấy. Vì sao đường đi không còn co lại thành một điểm?
+:::
+
+::: exercise exr:rgd-lab-plan {level=2 kind=estimation}
+Điện thoại của bạn có hình dạng như của ta, nhưng con quay hồi chuyển của nó chỉ đọc được đến $1000^\circ$ mỗi giây. (a) Lần tung quanh $x$ nhanh nhất mà nó ghi được mà không có đỉnh phẳng là bao nhiêu? (b) Ở tốc độ ấy, với dao động lắc năm phần trăm, lần lật đầu tiên đến khi nào? Dùng đường cong của @fig:rgd-window và quy tắc thời gian tỉ lệ với $1/\Omega$. (c) Điện thoại phải bay cao bao nhiêu để chuyến bay bao trọn lần lật, còn dư \qty{0.1}{s}? Bài thực hành có còn an toàn không?
 :::

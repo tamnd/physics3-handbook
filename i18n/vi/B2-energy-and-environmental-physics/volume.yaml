@@ -1,5 +1,5 @@
 source: content/B2-energy-and-environmental-physics/volume.yaml
-source_hash: "b750e779"
+source_hash: "1bec90f0"
 translator: agent
 reviewed_by: ""
 code: B2
@@ -9,12 +9,13 @@ description: >-
 slug: energy-and-environmental-physics
 level: undergraduate
 year: 2
-budget: 582
-# The budget of the plan, docs/plan/volumes/B2.md: chapters of 482 pages and an apparatus of 100 pages, against the 380 pages of the roadmap. B1 measured 636 pages against a roadmap of 300, so the plan starts from the measured density of the shelf. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 2 is set to 38 pages from its draft build (#1035), 2 more than planned.
+budget: 592
+# The budget of the plan, docs/plan/volumes/B2.md: chapters of 492 pages and an apparatus of 100 pages, against the 380 pages of the roadmap. B1 measured 636 pages against a roadmap of 300, so the plan starts from the measured density of the shelf. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 2 is set to 38 pages from its draft build (#1035), 2 more than planned. Chapter 3 is set to 50 pages from its draft build, 10 more than planned, for the figures and data of forcing and warming.
 prerequisites: [T1, E1]
 math3: []
 units: SI
 status: draft
+# lean_lib: B2 has no Lean library yet; the Lean targets of each chapter are in the plan.
 chapters:
   - 01-energy-in-numbers
   - 02-the-earths-energy-balance

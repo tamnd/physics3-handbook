@@ -44,6 +44,14 @@ title: Solutions
 5. With $I/(m r^2) = 1$, the rotational part equals the part of the motion of the centre. So half of the kinetic energy is rotational.
 :::
 
+::: answer chk:moi-race-lab
+1. Lift the ruler, and both bodies start at the same instant. The race then gives the order with no clock, and an error at the start is the same for both.
+2. By @eq:moi-lab-ratio, $I/(m r^2) = \qty{9.81}{m/s^2} \times 0.100 \times (\qty{1.95}{s})^2/(2 \times \qty{1.20}{m}) - 1 = 1.55 - 1 = 0.55$. This is a little above the 0.5 of a solid cylinder.
+3. One frame lasts $1/30$ of a second, or \qty{0.033}{s}. The start and the finish can each be off by one frame, so a time can be off by up to \qty{0.07}{s}.
+4. As for a thick ring, $I/(m r^2) = \frac{1}{2}(1 + (38/60)^2) = \frac{1}{2}(1 + 0.401) = 0.70$. This is less than the 0.9 of the empty can, so the roll of tape beats it.
+5. The body and the board squash a little where they touch, and the air drags on the body, most on the light empty can. Both losses make each time a little longer. In the full can, the drink also turns a little.
+:::
+
 ## Problems
 
 ::: answer exr:moi-three-masses
@@ -154,4 +162,84 @@ For (c) and (d), both bodies start together from rest. So at any moment they hav
 (c) The cylinder arrives at the time $t^2 = 2L/a_\text{cyl}$. The pipe has then rolled $d = \frac{1}{2} a_\text{pipe} t^2 = L\,a_\text{pipe}/a_\text{cyl} = \qty{2.0}{m} \times 0.75 = \qty{1.50}{m}$. It is still \qty{0.50}{m} from the bottom.
 
 (d) From (c), $d/L = a_\text{pipe}/a_\text{cyl}$. By @eq:moi-slope-a, $g\sin\theta$ cancels in this ratio, and $d/L = (1 + 0.5)/(1 + 1) = 0.75$. So the share depends only on $I/(m r^2)$ of the two bodies, not on the length or the angle of the board.
+:::
+
+::: answer exr:moi-lab-frames
+(a) \qty{0.0083}{s}; (b) 240 frames; (c) \qty{0.017}{s}, or about 0.8 % of \qty{2.0}{s}.
+:::
+
+::: solution exr:moi-lab-frames
+(a) One frame lasts $1/120$ of a second, so it lasts \qty{0.0083}{s}. This is a quarter of the \qty{0.033}{s} of a frame at 30 frames per second.
+
+(b) The video holds $120 \times 2.0 = 240$ frames for a run of \qty{2.0}{s}.
+
+(c) The start and the finish can each be off by one frame, so a time can be off by $2 \times \qty{0.0083}{s} = \qty{0.017}{s}$. As a share of the run, this is $0.017/2.0 = 0.008$, or about 0.8 %.
+:::
+
+::: answer exr:moi-lab-hollow-ball
+(a) \qty{2.17}{s}; (b) \qty{2.20}{s} and 0.71, a little above the 0.67 of the table; (c) about \qty{0.19}{m}.
+:::
+
+::: solution exr:moi-lab-hollow-ball
+(a) A thin hollow sphere has $I/(m r^2) = 2/3$ in @tbl:moi-shapes. With $g\sin\theta = \qty{9.81}{m/s^2} \times 0.0867 = \qty{0.850}{m/s^2}$, @eq:moi-slope-a gives $a = 0.850/(1 + 2/3) = \qty{0.510}{m/s^2}$. From rest, $d = \frac{1}{2} a t^2$, so $t = \sqrt{2 \times \qty{1.20}{m}/\qty{0.510}{m/s^2}} = \qty{2.17}{s}$.
+
+(b) The mean time is $(2.20 + 2.23 + 2.17)/3 = \qty{2.20}{s}$. Then @eq:moi-lab-ratio gives $I/(m r^2) = 0.850 \times 2.20^2/(2 \times 1.20) - 1 = 0.71$. This is about 7 % above the 0.67 of the table. The ball has a mass of only \qty{20}{g}, so the drag of the air slows it, as it slows the empty can in @sec:moi-race-lab. The small rolling loss makes each time a little longer too.
+
+(c) The solid ball has $a = 0.850/1.4 = \qty{0.607}{m/s^2}$. Both balls roll for the same time, so their distances are in the ratio of their accelerations. When the solid ball has rolled \qty{1.20}{m}, the hollow ball has rolled $\qty{1.20}{m} \times 0.510/0.607 = \qty{1.01}{m}$. So it is about \qty{0.19}{m} behind.
+:::
+
+::: answer exr:moi-lab-tape
+(a) 0.74 for the new roll and 0.93 for the old roll; (b) \qty{2.22}{s} and \qty{2.33}{s}; (c) \qty{2.32}{s}. The two times differ by less than one frame, so the video cannot tell them apart.
+:::
+
+::: solution exr:moi-lab-tape
+(a) For a thick ring, $I/(m r^2) = \frac{1}{2}(1 + r_\text{in}^2/r^2)$, with the outer radius $r$, as in @sec:moi-race-lab. The new roll gives $\frac{1}{2}(1 + (38/55)^2) = \frac{1}{2}(1 + 0.477) = 0.74$. The old roll gives $\frac{1}{2}(1 + (38/41)^2) = \frac{1}{2}(1 + 0.859) = 0.93$. Most of the tape of the old roll is near its outer radius, so it is close to a thin ring.
+
+(b) By @eq:moi-slope-a, the new roll has $a = 0.850/1.74 = \qty{0.489}{m/s^2}$. Then $t = \sqrt{2 \times 1.20/0.489}\ \mathrm{s} = \qty{2.22}{s}$. The old roll has $a = 0.850/1.93 = \qty{0.441}{m/s^2}$ and $t = \qty{2.33}{s}$.
+
+(c) The empty can has $a = 0.850/1.9 = \qty{0.447}{m/s^2}$ and $t = \qty{2.32}{s}$. It is ahead of the old roll by about \qty{0.02}{s}. This is less than one frame of \qty{0.033}{s}, and a time can be off by up to \qty{0.07}{s}. So the video cannot tell the old roll from the empty can.
+:::
+
+::: answer exr:moi-lab-errors
+(a) See the solution; (b) $k = 1.06$, and it grows by about 0.05; (c) $k$ grows by 0.032. (d) The error of the time counts twice as much.
+:::
+
+::: hint exr:moi-lab-errors
+Write @eq:moi-lab-ratio as $1 + k = g\sin\theta\, t^2/(2 d)$. A small change of $t$ by a share $\Delta t/t$ changes $t^2$ by about twice that share.
+:::
+
+::: solution exr:moi-lab-errors
+(a) From @eq:moi-lab-ratio, $1 + k = g\sin\theta\, t^2/(2 d)$, so $1 + k$ grows in proportion to $t^2$. When $t$ grows to $t + \Delta t$, the square grows to $t^2 + 2t\Delta t + (\Delta t)^2$. For a small $\Delta t$, the last term is tiny, so $t^2$ grows by the share $2\Delta t/t$. Then $1 + k$ grows by the same share, and $k$ grows by about $(1 + k) \times 2\Delta t/t$.
+
+(b) With \qty{2.41}{s}, $k = 0.850 \times 2.41^2/(2 \times 1.20) - 1 = 2.057 - 1 = 1.06$. With \qty{2.44}{s}, $k = 0.850 \times 2.44^2/2.40 - 1 = 1.11$. So $k$ grows by about 0.05. The rule of (a) gives $2.06 \times 2 \times 0.03/2.41 = 0.05$, the same.
+
+(c) By $\sin\theta = h/L$, the value of $g\sin\theta$ grows in proportion to $h$. The height of \qty{132}{mm} is 1.5 % more than \qty{130}{mm}. So $1 + k$ grows from 2.057 to $2.057 \times 132/130 = 2.089$, and $k$ grows by 0.032, to 1.09.
+
+(d) By (a), a share of 1 % in the time changes $1 + k$ by 2 %. By (c), a share of 1 % in the height changes $1 + k$ by only 1 %. So the error of the time counts twice as much, because the time enters as its square.
+:::
+
+::: answer exr:moi-mis-tyre
+(a) \qty{66.7}{rad/s}; (b) \qty{40}{m/s} at the top and zero at the bottom; (c) \qty{28.3}{m/s}; (d) the bottom, the front, the top. The passenger is wrong.
+:::
+
+::: solution exr:moi-mis-tyre
+(a) By @eq:moi-rolling, $\omega = v/r = \qty{20}{m/s}/\qty{0.30}{m} = \qty{66.7}{rad/s}$.
+
+(b) In @fig:moi-rolling-wheel, the turn gives each point of the rim the speed $\omega r = v$, and the centre adds $v$ forward. At the top, both point forward, so the top moves at $2v = \qty{40}{m/s}$. At the bottom, they point in opposite directions and cancel, so the bottom point is at rest for an instant.
+
+(c) The two velocities of the front point are at right angles. So its speed is $\sqrt{(\qty{20}{m/s})^2 + (\qty{20}{m/s})^2} = \qty{28.3}{m/s}$, pointing forward and down at 45°.
+
+(d) The order is the bottom at zero, the front at \qty{28.3}{m/s} and the top at \qty{40}{m/s}. The passenger has it the wrong way round. The bottom point does not rub along the road, because it is at rest at the instant it touches.
+:::
+
+::: answer exr:moi-mis-energy
+(a) \qty{0.90}{J} and \qty{1.26}{J}; (b) \qty{0.459}{m} and \qty{0.642}{m}; (c) \qty{0.642}{m}; the extra \qty{0.36}{J} is the rotational kinetic energy.
+:::
+
+::: solution exr:moi-mis-energy
+(a) The student uses $\frac{1}{2} m v^2 = \frac{1}{2} \times \qty{0.20}{kg} \times (\qty{3.0}{m/s})^2 = \qty{0.90}{J}$. A solid ball has $I/(m r^2) = 0.4$, so its turn adds $0.4 \times \qty{0.90}{J} = \qty{0.36}{J}$. The true kinetic energy is $K = \qty{1.26}{J}$, as in @sec:moi-rolling.
+
+(b) At the highest point, all the kinetic energy has become potential energy, $m g h$. The energy of the student gives $h = \qty{0.90}{J}/(\qty{0.20}{kg} \times \qty{9.81}{m/s^2}) = \qty{0.459}{m}$. The true energy gives $h = \qty{1.26}{J}/\qty{1.962}{N} = \qty{0.642}{m}$.
+
+(c) The ball reaches \qty{0.642}{m}. As it climbs, it slows down and also turns more slowly. So its rotational kinetic energy of \qty{0.36}{J} also turns into height.
 :::

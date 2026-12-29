@@ -1,0 +1,58 @@
+# B2, chapter 3, fig:ghg-forcing-log. The forcing of carbon dioxide against its amount C, as in
+# figs/B2/b2-03-forcing-log.py, by dF = 5.35 W/m^2 ln(C/C_0), C_0 = 278 umol/mol (eq:ghg-forcing-log). The reader sets
+# C and the climate feedback parameter lambda_c of Section 5; the second curve is the equilibrium warming
+# dF/lambda_c (eq:ghg-equilibrium). The readout gives the forcing, the number of doublings ln(C/C_0)/ln 2 and the
+# warming.
+inputs:
+  - key: c
+    label:
+      en: "Carbon dioxide in dry air, <var>C</var> (µmol/mol)"
+      vi: "Lượng cacbon điôxit trong không khí khô, <var>C</var> (µmol/mol)"
+    min: 180
+    max: 1120
+    step: 10
+    start: 420
+  - key: lam
+    label:
+      en: "Climate feedback parameter, <var>λ</var><sub>c</sub> (W/(m² K))"
+      vi: "Tham số phản hồi khí hậu, <var>λ</var><sub>c</sub> (W/(m² K))"
+    min: 0.8
+    max: 3.78
+    step: 0.02
+    start: 1.16
+readout:
+  - key: df
+    label:
+      en: "forcing since 1750, Δ<var>F</var>"
+      vi: "cưỡng bức kể từ năm 1750, Δ<var>F</var>"
+    unit: "W/m²"
+    digits: 2
+  - key: doublings
+    label:
+      en: "number of doublings, ln(<var>C</var>/<var>C</var><sub>0</sub>)/ln 2"
+      vi: "số lần nhân đôi, ln(<var>C</var>/<var>C</var><sub>0</sub>)/ln 2"
+    unit: ""
+    digits: 2
+  - key: dt
+    label:
+      en: "equilibrium warming, Δ<var>T</var><sub>∞</sub>"
+      vi: "độ nóng lên cân bằng, Δ<var>T</var><sub>∞</sub>"
+    unit: "K"
+    digits: 2
+say:
+  cool:
+    en: "Less carbon dioxide than in 1750: the forcing is negative, and the planet would cool."
+    vi: "Ít cacbon điôxit hơn năm 1750: cưỡng bức âm, và hành tinh sẽ lạnh đi."
+  warm:
+    en: "Each doubling adds the same 3.71 W/m². The warming is the forcing divided by λc, so a smaller λc gives a larger warming."
+    vi: "Mỗi lần nhân đôi thêm cùng 3,71 W/m². Độ nóng lên bằng cưỡng bức chia cho λc, nên λc nhỏ hơn cho độ nóng lên lớn hơn."
+# Section 4 and 5: 420 umol/mol gives 2.21 W/m^2, 0.595 doublings, and with lambda_c = 1.16 W/(m^2 K) a warming of
+# 1.90 K. With the Planck response of a black body, 3.78 W/(m^2 K), 1120 umol/mol, a little over two doublings, warms
+# the planet by 1.97 K.
+checks:
+  - in: {c: 420, lam: 1.16}
+    out: {df: 2.2075897470892563, doublings: 0.5953044449426151, dt: 1.9030946095597039, say: warm}
+  - in: {c: 1120, lam: 3.78}
+    out: {df: 7.455026250701992, doublings: 2.010341944221459, dt: 1.9722291668523788, say: warm}
+  - in: {c: 180, lam: 1.16}
+    out: {df: -2.325453805982283, dt: -2.0047015568812787, say: cool}

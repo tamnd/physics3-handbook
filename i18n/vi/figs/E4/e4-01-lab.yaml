@@ -1,0 +1,9 @@
+# The labels of figs/E4/e4-01-lab.py in Vietnamese.
+'(a) The set-up from above. A rectangular tray with accent foils at its two short ends; two leads run from the foils to a box marked headphone output below the tray. A dark disc, the tin, stands at the centre. A row of ink dots runs along the axis to the left of the tin, and a row of accent dots runs up from its top edge; a small probe of two pins sits on the axis, with leads to a box marked meter above the tray. (b) The field in units of E0 against a squared over s squared from 0 to 1. Ink dots for the bare tin and accent dots for the taped tin each lie close to a straight line; the ink line reaches 2.07 at 1 and the accent line 1.93. The dashed line of open water runs from 1 to 2 between them, and two thin lines of the computed tray lie close to the fitted lines.': '(a) Bố trí nhìn từ trên xuống. Một khay hình chữ nhật với hai lá nhôm màu nhấn ở hai đầu ngắn; hai dây nối từ hai lá nhôm tới một hộp ghi đầu ra tai nghe ở dưới khay. Một đĩa màu đậm, tức là lon, đứng ở tâm. Một hàng chấm màu mực chạy dọc theo trục bên trái lon, và một hàng chấm màu nhấn chạy lên từ mép trên của lon; một đầu dò nhỏ gồm hai ghim nằm trên trục, có dây nối tới một hộp ghi đồng hồ ở trên khay. (b) Điện trường theo đơn vị E0, theo a bình phương chia s bình phương từ 0 đến 1. Các chấm màu mực của lon để trần và các chấm màu nhấn của lon quấn băng dính đều nằm gần một đường thẳng; đường màu mực đạt 2,07 ở 1, còn đường màu nhấn đạt 1,93. Đường nét đứt của nước trải rộng đi từ 1 đến 2 ở giữa chúng, và hai đường mảnh của khay tính được nằm gần các đường khớp.'
+'(a)~the set-up': '(a)~bố trí'
+'(b)~the readings': '(b)~các số đọc'
+'headphone output': 'đầu ra tai nghe'
+'meter': 'đồng hồ'
+'probe': 'đầu dò'
+'$\text{bare}$': '$\text{để trần}$'
+'$\text{taped}$': '$\text{quấn băng dính}$'

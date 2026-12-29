@@ -1,0 +1,7 @@
+# The labels of figs/R1/r1-10-angle.py in Vietnamese.
+'$0.6c$': '$0{,}6c$'
+'$0.2c$': '$0{,}2c$'
+'0.5': '0,5'
+'1.5': '1,5'
+? 'A graph with the angle theta across, from 0 to 180 degrees, and the factor f over f zero up, from 0.4 to 2.1. A horizontal line marks the factor 1, and a dotted vertical line marks 90 degrees. Two falling curves start high at 0 degrees and end low at 180 degrees. The solid curve for 0.2 c falls gently from 1.22 to 0.82 and crosses the factor 1 at a dot near 84 degrees. The dashed curve for 0.6 c falls steeply from 2 to 0.5 and crosses the factor 1 at a dot near 70 degrees. At 90 degrees both curves lie below 1.'
+: 'Một đồ thị với góc theta nằm ngang, từ 0 tới 180 độ, và hệ số f chia f không hướng lên, từ 0,4 tới 2,1. Một đường nằm ngang đánh dấu hệ số 1, và một đường chấm thẳng đứng đánh dấu 90 độ. Hai đường cong đi xuống, bắt đầu cao ở 0 độ và kết thúc thấp ở 180 độ. Đường liền của 0,2 c giảm chậm từ 1,22 xuống 0,82, và cắt hệ số 1 tại một chấm gần 84 độ. Đường gạch của 0,6 c giảm nhanh từ 2 xuống 0,5, và cắt hệ số 1 tại một chấm gần 70 độ. Ở 90 độ, cả hai đường cong đều nằm dưới 1.'

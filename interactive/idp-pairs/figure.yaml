@@ -1,0 +1,81 @@
+# Q2, chapter 10, fig:idp-two-ways. Pairs of falling atoms on a detector, with the time of the fall 0.358 s. l is the width in mm,
+# c the number of pairs in the first of 20 bars (0 to 0.15 mm), e the number that chance gives there.
+inputs:
+  - key: k
+    label:
+      en: "Kind: 1 bosons, −1 fermions, 0 atoms that differ"
+      vi: "Loại: 1 là boson, −1 là fermion, 0 là hai nguyên tử khác loại"
+    min: -1
+    max: 1
+    step: 1
+    start: 1
+  - key: m
+    label:
+      en: "Mass of an atom, in atomic mass units"
+      vi: "Khối lượng của một nguyên tử, tính bằng đơn vị khối lượng nguyên tử"
+    min: 3
+    max: 12
+    step: 1
+    start: 4
+  - key: s
+    label:
+      en: "Size of the cloud, in µm"
+      vi: "Kích thước của đám mây, tính bằng µm"
+    min: 4
+    max: 20
+    step: 1
+    start: 12
+  - key: g
+    label:
+      en: "Number of pairs, step 1 (200) to 8 (25600)"
+      vi: "Số cặp, từ nấc 1 (200) đến nấc 8 (25600)"
+    min: 1
+    max: 8
+    step: 1
+    start: 6
+readout:
+  - key: l
+    label:
+      en: "Width ℓ, in mm"
+      vi: "Bề rộng ℓ, tính bằng mm"
+    digits: 2
+  - key: c
+    label:
+      en: "Pairs closer than 0.15 mm"
+      vi: "Số cặp gần hơn 0,15 mm"
+    digits: 0
+  - key: e
+    label:
+      en: "The same by chance"
+      vi: "Con số ấy khi chỉ do ngẫu nhiên"
+    digits: 0
+say:
+  none:
+    en: "Atoms that differ land independently. All bars stay near 1."
+    vi: "Hai nguyên tử khác loại rơi độc lập với nhau. Mọi cột đều ở gần 1."
+  few:
+    en: "There are too few pairs. The scatter of the bars hides the effect."
+    vi: "Còn quá ít cặp. Độ tản mát của các cột che mất hiệu ứng."
+  bump:
+    en: "Bosons bunch. Near zero there are twice as many pairs as by chance."
+    vi: "Boson tụ lại. Ở gần khoảng cách không, số cặp gấp đôi số cặp do ngẫu nhiên."
+  dip:
+    en: "Fermions avoid each other. Near zero there are almost no pairs."
+    vi: "Fermion tránh nhau. Ở gần khoảng cách không hầu như chẳng có cặp nào."
+checks:
+  - in: {}
+    out: {l: 0.4736624373170399, c: 640, e: 320, say: bump}
+  - in: {k: -1, m: 3}
+    out: {l: 0.6315499164227198, c: 6, e: 320, say: dip}
+  - in: {k: 0}
+    out: {l: 0.4736624373170399, c: 325, e: 320, say: none}
+  - in: {g: 1}
+    out: {l: 0.4736624373170399, c: 17, e: 10, say: bump}
+  - in: {k: -1, m: 12, s: 20, g: 1}
+    out: {l: 0.09473248746340797, c: 4, e: 10, say: few}
+  - in: {m: 3, s: 4, g: 8}
+    out: {l: 1.8946497492681595, c: 2525, e: 1280, say: bump}
+  - in: {m: 12, s: 20, g: 8}
+    out: {l: 0.09473248746340797, c: 1965, e: 1280, say: bump}
+  - in: {k: -1, m: 3, g: 7}
+    out: {l: 0.6315499164227198, c: 11, e: 640, say: dip}
