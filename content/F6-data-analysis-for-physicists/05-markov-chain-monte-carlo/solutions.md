@@ -9,6 +9,7 @@ title: Solutions
 2. $100^6 = 10^{12}$ cells take $10^6$ s, about 12 days.
 3. $\sqrt{1 - 0.9^2} = 0.436$, by @eq:bay-slice.
 4. $u = \sqrt{z}$ and $\mathrm{d}u/\mathrm{d}z = 1/(2\sqrt{z})$, so the density is $1/(2\sqrt{z})$ for $1 \le z \le 4$.
+5. For $h < 2/\omega$; for larger steps the error grows at each step.
 :::
 
 ::: answer chk:mcm-metropolis-hastings
@@ -29,14 +30,32 @@ title: Solutions
 3. Every proposal lies on a line through two walkers. Walkers on one line stay on it for good, and the rest of the space is never sampled.
 :::
 
+::: answer chk:mcm-hamiltonian
+1. $\epsilon < 2 \times 0.1 = 0.2$. The narrow axis sets the limit.
+2. $e^{-0.5} = 0.61$. With $\Delta H = -0.5$ it is always accepted.
+3. With the old momentum the particle would keep its energy $H$ and follow one orbit for good. The fresh momentum changes $H$, so that the chain can reach every level of $U$.
+:::
+
+::: answer chk:mcm-convergence
+1. $W = 0.0004$. The mean of the means is 2.00, so $B = (1000/3)(0 + 0.0001 + 0.0001 + 0) = 0.0667$. Then $\hat R = \sqrt{(0.999 \times 0.0004 + 0.0000667)/0.0004} = 1.080$.
+2. The split $\hat R$ compares the first half of each chain with its second half. A drift makes the halves differ, even when all the chains drift alike and their second halves agree.
+3. The chains agree with each other, so each has mixed in the region it explored. Nothing says that the region holds the whole posterior: chains from nearby starts can share one false peak.
+:::
+
+::: answer chk:mcm-supernovae
+1. $q_0 = 1.5 \times 0.3529 - 1 = -0.471$, 0.022 below the $-0.449$ of Chapter 4, within its 0.027.
+2. $\delta H_0 = H_0 (\ln 10/5)\, \delta M = 71.6 \times 0.4605 \times 0.027 = 0.89$ km/s/Mpc.
+3. The moduli depend on $M$ and $H_0$ only through the bracket $M - M_{70} - 5 \log_{10}(H_0/70)$. A change of $M$ can always be undone by a change of $H_0$.
+:::
+
 ## The Metropolis-Hastings algorithm
 
 ::: answer exr:mcm-predict-check
-(a) The chain that accepts 21.4 percent, by a factor of 36. (b) No. (c) It stops growing, near 0.02. A step long along the valley and short across it.
+(a) The chain that accepts 21.4 percent, by a factor of 36. (b) No. (c) It stops growing, near 0.02. A step long along the valley and short across it. (d) 1.0035; no, all four are in the wrong place.
 :::
 
 ::: solution exr:mcm-predict-check
-(a) The table of @sec:mcm-tuning gives the mean squared jumps $1.55 \times 10^{-5}$ and $4.3 \times 10^{-7}$ for $\Delta$, a factor of 36. A high acceptance rate means short steps, not fast progress. (b) No. At step 50 the log of the posterior lies 160 and 79 below its value at the mean of the grid. The points of the burn-in record the path from the start. (c) The jump is 0.0199 at 0.4 and 0.0205 at 1. A longer step along the axes leaves the valley and is refused. The valley needs steps that are long along its length and short across it. The lines between the walkers of the ensemble give such steps.
+(a) The table of @sec:mcm-tuning gives the mean squared jumps $1.55 \times 10^{-5}$ and $4.3 \times 10^{-7}$ for $\Delta$, a factor of 36. A high acceptance rate means short steps, not fast progress. (b) No. At step 50 the log of the posterior lies 160 and 79 below its value at the mean of the grid. The points of the burn-in record the path from the start. (c) The jump is 0.0199 at 0.4 and 0.0205 at 1. A longer step along the axes leaves the valley and is refused. The valley needs steps that are long along its length and short across it. The lines between the walkers of the ensemble give such steps. (d) For $f$ the four chains give $\hat R = 1.0035$, below even the old threshold 1.1. All four sit in the false minimum near 3.47 Hz, with $\chi^2 = 2419$ against 64 at the true peak. $\hat R$ compares the chains with each other and cannot see the peak that none of them has visited.
 :::
 
 ::: answer exr:mcm-first-steps
@@ -195,4 +214,74 @@ For (a), the factor $z$ fixes the distance $\rho = zr$, so $\mathrm{d}\rho = r\,
 
 ::: solution exr:mcm-per-eval
 (a) The variance is $0.78^2 = 0.61$. The best Metropolis chain jumps 0.0205 in the mean square per evaluation, so it needs $0.61/0.0205 = 30$ evaluations. A walker of the ensemble jumps 0.0675 in each sweep, so it needs $0.61/0.0675 = 9$ sweeps, or $9 \times 32 = 288$ evaluations. In those sweeps every one of the 32 walkers moves as far, so the cost is $288/32 = 9$ evaluations for each walker. (b) After the burn-in 1750 sweeps remain, $1750 \times 32 = 56\,000$ points. Every tenth sweep from 250 on gives 175 sweeps, $175 \times 32 = 5600$ points.
+:::
+
+## Hamiltonian Monte Carlo
+
+::: answer exr:mcm-leapfrog-exact
+(a) Each map is a shear with a triangular Jacobian matrix and ones on the diagonal, so its determinant is 1. (b) Each step reversed undoes the step before it. (c) The proposal maps $(\theta, \phi)$ to $(\theta', -\phi')$ and back, with Jacobian 1; the factor of Hastings is 1 and the ratio of targets is $e^{-\Delta H}$.
+:::
+
+::: solution exr:mcm-leapfrog-exact
+(a) A half kick maps $(\theta, \phi)$ to $(\theta, \phi + \tfrac{\epsilon}{2} \nabla \ln p(\theta))$. The Jacobian matrix has the identity in the blocks of $\theta$ and $\phi$, zero above, and the second derivatives of $\ln p$ below. A triangular matrix with ones on its diagonal has the determinant 1. A drift maps $(\theta, \phi)$ to $(\theta + \epsilon \phi, \phi)$, with the same structure. A product of maps of determinant 1 has determinant 1. (b) After the last half kick, reverse $\phi$. The next half kick adds the same force at the same $\theta$, which undoes the last half kick with its sign reversed. The drift then moves $\theta$ back by $\epsilon\phi$, and so on down the trajectory. After $L$ steps the particle stands at $\theta$ with the momentum $-\phi$. (c) Let $F$ be the leapfrog followed by the reversal. By (b), $F(F(\theta, \phi)) = (\theta, \phi)$, so the proposal from $(\theta', -\phi')$ is $(\theta, \phi)$, and it is chosen with certainty. A deterministic proposal that is its own inverse and keeps volume acts like a symmetric $q$, so the factor of Hastings is 1. The target in phase space is $e^{-H}$, and $H$ does not change under the reversal, since it holds $\phi^2$. @eq:mcm-hastings gives $\min(1, e^{-H(\theta', \phi')}/e^{-H(\theta, \phi)}) = \min(1, e^{-\Delta H})$. The momentum is then thrown away and drawn afresh, which also keeps $e^{-H}$.
+:::
+
+::: answer exr:mcm-hmc-period
+(b) $\vartheta = 0.3011$. The mean squared jump is 3.98 per trajectory for $L = 10$ and 0.069 for $L = 20$. (c) 0.362 and 0.0033 per evaluation, against 0.329 and 0.379, and 0.0031 and 0.0032.
+:::
+
+::: solution exr:mcm-hmc-period
+(a) One step: $\phi_{1/2} = \phi_0 - \tfrac{\epsilon}{2}\theta_0$, then $\theta_1 = \theta_0 + \epsilon\phi_{1/2} = (1 - \epsilon^2/2)\theta_0 + \epsilon\phi_0$. The formula gives $\theta_0 \cos\vartheta + \epsilon\phi_0 = (1 - \epsilon^2/2)\theta_0 + \epsilon\phi_0$. (b) $\cos\vartheta = 0.955$, so $\vartheta = 0.3011$, and $\epsilon/\sin\vartheta = 1.0114$. For independent $\theta_0$ and $\phi_0$ of variance 1, the mean of $(\theta_L - \theta_0)^2$ is $(\cos L\vartheta - 1)^2 + 1.0114^2 \sin^2 L\vartheta$. For $L = 10$, $L\vartheta = 3.011$, near $\pi$, and the mean is 3.98: the particle crosses to the far side. For $L = 20$, $L\vartheta = 6.023$, near $2\pi$, and the mean is 0.069: it comes back. (c) Divided by 11 and by 21, these give 0.362 and 0.0033. The table gives 0.329 and 0.379 for $L = 10$. Near $L\vartheta = \pi$ the chain nearly flips the sign of $\theta_0$ at each trajectory. So the jump is close to $4\theta_0^2$, and $\theta_0^2$ changes slowly from one trajectory to the next. The average over some 16 000 trajectories then holds few independent values, and its error is several percent. The rejected trajectories, 0.3 and 1.2 percent, also lower it a little.
+:::
+
+::: answer exr:mcm-hmc-ridge
+(a) 5.7. (b) $e^{-5.7} = 0.003$. (c) It could: about 30 of 10 000 momenta have the energy. The bound says nothing of the direction of the momentum, and the path need not follow the profile. (d) 16.0, and $e^{-16} = 10^{-7}$.
+:::
+
+::: solution exr:mcm-hmc-ridge
+(a) $U = \chi^2/2 + \text{const}$, so the ridge lies $(2430.7 - 2419.2)/2 = 5.7$ units above the minimum. (b) $\int_{5.7}^{\infty} e^{-K}\, \mathrm{d}K = e^{-5.7} = 0.0033$. (c) Of 10 000 fresh momenta, about 33 carry enough energy. A trajectory crosses only if it also heads toward the ridge and keeps most of its energy for the climb. Fewer will cross, but the chain may well escape. The energy bound tells which ridges are surely closed, not which are open. The Metropolis chain must climb in 35 small steps, each of them tested. A trajectory climbs in one move and is tested once, at its end. (d) $(2436.0 - 2403.9)/2 = 16.0$ units, and $e^{-16.0} = 1.1 \times 10^{-7}$. That ridge is closed in practice.
+:::
+
+## Has the chain converged?
+
+::: answer exr:mcm-rhat-two
+(c) $\hat R = 1.22$ for $\delta = \sigma/2$ and 1.0025 for $\delta = 0.05\sigma$. Only the first is caught.
+:::
+
+::: solution exr:mcm-rhat-two
+(a) Each $s_j^2$ has the expected value $\sigma^2$, so $W$ does too. Each chain mean has the variance $\sigma^2/n$. With $m = 2$, $B = n \sum_j (\bar\theta_j - \bar\theta)^2$, the sample variance of the two means times $n$, whose expected value is $n \cdot \sigma^2/n = \sigma^2$. Then $\hat R^2 = [(n-1)W/n + B/n]/W$ is close to $(n - 1)/n + 1/n = 1$. (b) The means are $\mu \pm \delta$ plus noise of order $\sigma/\sqrt{n}$, so $\sum_j (\bar\theta_j - \bar\theta)^2$ is close to $2\delta^2$ and $B$ to $2n\delta^2$. Within each chain the variance is still $\sigma^2$. Then $\hat R^2$ is close to $(n-1)/n + 2\delta^2/\sigma^2$, which tends to $1 + 2\delta^2/\sigma^2$. (c) For $\delta = \sigma/2$, $\hat R = \sqrt{1.5} = 1.22$. For $\delta = 0.05\sigma$, $\hat R = \sqrt{1.005} = 1.0025$. The threshold 1.01 catches the first and misses the second. Chains whose means differ by a tenth of the width of the posterior pass, and that is usually harmless.
+:::
+
+::: answer exr:mcm-rhat-ring
+(a) 1.188. (b) $W = 0.00109$, and $\sqrt W = 0.033$ Hz. (c) The two chains in the false minima.
+:::
+
+::: solution exr:mcm-rhat-ring
+(a) The mean of the four means is 2.9171. The deviations are $-0.9098$, $-0.9097$, 0.5542 and 1.2654, their squares add to 3.564, and divided by 3 they give 1.188. (b) $\hat R^2 - 1 = 33.05^2 - 1 = 1091$, so $W = 1.188/1091 = 0.00109$ and $\sqrt W = 0.033$ Hz. (c) The two chains at the true peak contribute $0.005^2 = 0.000025$ each to the sum of four variances, $4W = 0.0044$. The rest, 0.0043, comes from the chains in the false minima, whose standard deviations are near 0.05 and 0.04 Hz. The false minima are wider than the true one, since the fit there is poor in every direction.
+:::
+
+## Lab: the Hubble constant and the density of matter
+
+::: answer exr:mcm-lab-low-z
+(c) The coefficient of $z$ in @eq:bay-dl is $(1 - q_0)/2$. Setting it equal to $1 - \tfrac34\Omega_m$ gives $q_0 = \tfrac32\Omega_m - 1$.
+:::
+
+::: solution exr:mcm-lab-low-z
+(a) $E^2 = 1 + \Omega_m[(1 + z)^3 - 1] = 1 + 3\Omega_m z + O(z^2)$, so $E = 1 + \tfrac32 \Omega_m z + O(z^2)$ and $1/E = 1 - \tfrac32 \Omega_m z + O(z^2)$. (b) The integral is $z - \tfrac34 \Omega_m z^2 + O(z^3)$. Multiply by $1 + z$: $z + (1 - \tfrac34 \Omega_m) z^2 + O(z^3)$. So $d_L = (cz/H_0)[1 + (1 - \tfrac34\Omega_m) z + O(z^2)]$. (c) @eq:bay-dl has $(1 - q_0)/2$ as the coefficient of $z$ in the bracket. Then $1 - q_0 = 2 - \tfrac32\Omega_m$, and $q_0 = \tfrac32\Omega_m - 1$. For $\Omega_m = 0.3529$ this is $-0.471$.
+:::
+
+::: answer exr:mcm-lab-cost
+(a) 860 s with the supernovae, 0.1 s with the nodes. (b) $256\,000 \times 20 \times 9 = 4.6 \times 10^7$. (c) It does not depend on the parameters.
+:::
+
+::: solution exr:mcm-lab-cost
+(a) $1829^2 = 3.35 \times 10^6$ products, times 256 000, is $8.6 \times 10^{11}$ ns, or 860 s. With the nodes, $400 \times 256\,000 = 1.0 \times 10^8$ ns, or 0.10 s. (b) $9 \times 20 \times 256\,000 = 4.6 \times 10^7$. Each value needs a square root, so this is now the larger cost. The end of one interval is the start of the next, so one value per node could be saved. With all 1829 supernovae the moduli would need $1829 \times 9$ values per evaluation as well. (c) The covariance holds the uncertainties of the data and not the parameters. Inverting a matrix of 20 rows takes some 8000 operations, and doing it once saves $2 \times 10^9$ of them over the run.
+:::
+
+::: answer exr:mcm-lab-tension
+(a) 2.1. (b) 3.6. (c) A tension of more than three standard deviations with Planck, which the systematic errors reduce to two.
+:::
+
+::: solution exr:mcm-lab-tension
+(a) $(0.3529 - 0.315)/\sqrt{0.0168^2 + 0.007^2} = 0.0379/0.0182 = 2.1$. (b) $(0.3635 - 0.315)/\sqrt{0.0114^2 + 0.007^2} = 0.0485/0.0134 = 3.6$. (c) It would have claimed a tension of 3.6 standard deviations, which by the usual rule is evidence of new physics or of an error. With the systematic errors the centre moves toward Planck and the width grows, and the tension is 2.1. Chapter 13 asks what such numbers mean.
 :::

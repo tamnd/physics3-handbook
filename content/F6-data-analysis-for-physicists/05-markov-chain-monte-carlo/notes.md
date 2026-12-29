@@ -16,9 +16,21 @@ W. Keith Hastings, a statistician at the University of Toronto, generalised the 
 Jonathan Goodman and Jonathan Weare, at the Courant Institute in New York, proposed ensemble samplers that do not change under linear maps in 2010 [@goodman2010]. Daniel Foreman-Mackey and colleagues released `emcee`, a short Python package of the stretch move, in 2013 [@foremanmackey2013]. It spread through astronomy within a few years.
 :::
 
+::: note {for=history}
+Hamiltonian Monte Carlo came from lattice field theory. In 1987 Simon Duane, Anthony Kennedy, Brian Pendleton and Duncan Roweth needed to sample the fields of quantum chromodynamics on a lattice [@duane1987]. They joined the molecular dynamics of the fields to an accept step of Metropolis, and called the result hybrid Monte Carlo. Radford Neal brought it to statistics in the 1990s, and his review of 2011 is still the standard account [@neal2011]. The program Stan, released in 2012, made it the default sampler for many statisticians.
+:::
+
+::: note {for=history}
+Andrew Gelman and Donald Rubin proposed in 1992 to run several chains from scattered starts and to compare them [@gelman1992]. Their potential scale reduction became a standard test of convergence. In 2021 Aki Vehtari and colleagues refined it with split chains and ranks, and asked for the stricter threshold 1.01 [@vehtari2021].
+:::
+
+::: note {for=history}
+Marc Betoule and colleagues introduced the compression of a Hubble diagram into nodes in 2014 [@betoule2014]. Their joint analysis of light curves held 740 supernovae from SDSS-II, SNLS and other surveys. They showed that the moduli at a few dozen nodes in $\ln z$, with their covariance, keep the cosmology of the full diagram for smooth models.
+:::
+
 ## Where it goes
 
-A later section of this chapter gives each parameter a momentum and moves the chain with the leapfrog steps of F5 Chapter 7. This is Hamiltonian Monte Carlo. Later sections also test whether several chains agree. The lab of the chapter fits $H_0$ and the density of matter from DES-SN5YR with the full covariance of the supernovae. Chapter 6 gives the error of a mean from a chain whose points are correlated. F5 Chapter 13 uses the Metropolis algorithm to sample the states of a spin model at a temperature. Chapter 10 needs the evidence, which a chain does not give, and computes it in other ways.
+@sec:mcm-hamiltonian borrowed the leapfrog of F5 Chapter 7, and its stability limit (@sec:ham-energy). Chapter 6 gives the error of a mean from a chain whose points are correlated. It also gives the number of independent points that a chain is worth. F5 Chapter 13 uses the Metropolis algorithm to sample the states of a spin model at a temperature. Chapter 10 needs the evidence, which a chain does not give, and computes it in other ways. Chapter 13 combines values of $H_0$ that disagree, such as those of the labs of Chapters 4 and 5 and of Planck.
 
 Markov chains and their convergence are treated as mathematics in math3:C13.
 

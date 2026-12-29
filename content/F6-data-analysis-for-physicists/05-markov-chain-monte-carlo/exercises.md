@@ -5,7 +5,7 @@ title: Exercises
 ## The Metropolis-Hastings algorithm
 
 ::: exercise exr:mcm-predict-check {level=1 kind=context}
-Return to your predictions at the start of the chapter. (a) Of the chains of @fig:mcm-traces, one accepts 92.7 percent and another 21.4 percent. Which jumps farther in the mean square, and by what factor? (b) Look at panel (b) of @fig:mcm-burnin. Are the first 50 points of either chain a sample of the posterior? (c) In the table of @sec:mcm-ensemble, what happens to the jump of $j_0$ once the step grows past 0.4 of the full step? What kind of step would suit the valley?
+Return to your predictions at the start of the chapter. (a) Of the chains of @fig:mcm-traces, one accepts 92.7 percent and another 21.4 percent. Which jumps farther in the mean square, and by what factor? (b) Look at panel (b) of @fig:mcm-burnin. Are the first 50 points of either chain a sample of the posterior? (c) In the table of @sec:mcm-ensemble, what happens to the jump of $j_0$ once the step grows past 0.4 of the full step? What kind of step would suit the valley? (d) Four chains of @sec:mcm-convergence start in the same false minimum. What is their $\hat R$ for $f$, and have they found the posterior?
 :::
 
 ::: exercise exr:mcm-first-steps {level=1 kind=computation}
@@ -62,4 +62,42 @@ Show that the stretch move has detailed balance with the factor $z^{d-1}$. Let $
 
 ::: exercise exr:mcm-per-eval {level=1 kind=computation}
 Use the numbers of @sec:mcm-ensemble. (a) The variance of $j_0$ is $0.78^2$. How many evaluations does the best Metropolis chain need, on average, to move this far in the mean square? How many sweeps does a walker of the ensemble need, how many evaluations is that, and what does it cost for each walker? (b) The ensemble ran 2000 sweeps of 32 walkers, and discarded 250 sweeps. How many points remain, and how many are drawn in panel (a) of @fig:mcm-valley, which keeps every tenth sweep?
+:::
+
+## Hamiltonian Monte Carlo
+
+::: exercise exr:mcm-leapfrog-exact {level=2 kind=derivation}
+Show that the accept step of @eq:mcm-hmc-accept makes Hamiltonian Monte Carlo exact. (a) A half kick changes $\phi$ by an amount that depends only on $\theta$. A drift changes $\theta$ by an amount that depends only on $\phi$. Show that the Jacobian of each is 1, so that $L$ leapfrog steps keep the volume of phase space. (b) Run $L$ steps from $(\theta, \phi)$ to $(\theta', \phi')$, reverse the momentum, and run $L$ more. Show that you return to $(\theta, -\phi)$. (c) Combine the map with the reversal of the momentum at its end. Show that this proposal is its own inverse and keeps volume, and conclude from @eq:mcm-hastings that the accept probability is $\min(1, e^{-\Delta H})$.
+:::
+
+::: exercise exr:mcm-hmc-period {level=2 kind=computation}
+On the standard normal target the leapfrog of step $\epsilon$ gives $\theta_n = \theta_0 \cos n\vartheta + (\epsilon \phi_0/\sin\vartheta) \sin n\vartheta$, with $\cos\vartheta = 1 - \epsilon^2/2$. (a) Check the formula for $n = 1$. (b) For $\epsilon = 0.3$, find $\vartheta$. With $\theta_0$ and $\phi_0$ drawn from $N(0, 1)$, find the mean of $(\theta_L - \theta_0)^2$ for $L = 10$ and $L = 20$. (c) Each trajectory costs $L + 1$ evaluations. Compare the jump per evaluation with the table of @sec:mcm-hamiltonian. Why do the two values for $L = 10$ in that table differ by 15 percent?
+:::
+
+::: exercise exr:mcm-hmc-ridge {level=2 kind=computation}
+On the damped sine of @sec:mcm-convergence, the false minimum at 3.47 Hz has $\chi^2 = 2419.2$, and the ridge at 3.18 Hz has $\chi^2 = 2430.7$. (a) How many units of $U$ must a chain climb to cross the ridge? (b) In two dimensions the kinetic energy $\tfrac12(\phi_1^2 + \phi_2^2)$ of a fresh momentum has the density $e^{-K}$. With what probability does it exceed the height of (a)? (c) Could a Hamiltonian chain leave the false minimum in 10 000 trajectories? What does (b) leave out? (d) From the minimum at 4.18 Hz, with $\chi^2 = 2403.9$, the ridge at 3.80 Hz has $\chi^2 = 2436.0$. Repeat (a) and (b).
+:::
+
+## Has the chain converged?
+
+::: exercise exr:mcm-rhat-two {level=2 kind=derivation}
+Two chains of $n$ independent points each sample normal distributions of the same variance $\sigma^2$. (a) Both have the mean $\mu$. Show that $W$ and $B$ both have expected values close to $\sigma^2$, so that $\hat R$ is close to 1. (b) If their means are $\mu \pm \delta$, show that $B$ is close to $2 n \delta^2$ and $\hat R^2$ close to $1 + 2\delta^2/\sigma^2$ for large $n$. (c) Find $\hat R$ for $\delta = \sigma/2$ and for $\delta = 0.05\sigma$. Which one does the threshold 1.01 catch?
+:::
+
+::: exercise exr:mcm-rhat-ring {level=1 kind=computation}
+The four chains of @sec:mcm-convergence have the mean frequencies 2.0073, 2.0074, 3.4713 and 4.1825 Hz, and $\hat R = 33.05$. (a) Compute the variance of the four means. (b) For large $n$, $\hat R^2 - 1$ is close to that variance divided by $W$. Estimate $W$ and its square root. (c) The two chains at the true peak have the standard deviation 0.005 Hz. Which chains set $W$?
+:::
+
+## Lab: the Hubble constant and the density of matter
+
+::: exercise exr:mcm-lab-low-z {level=2 kind=derivation}
+Expand @eq:mcm-lcdm for small $z$. (a) Show that $1/E(z) = 1 - \tfrac32 \Omega_m z + O(z^2)$. (b) Show that $d_L = (cz/H_0)[1 + (1 - \tfrac34 \Omega_m) z + O(z^2)]$. (c) Compare with @eq:bay-dl and show that $q_0 = \tfrac32 \Omega_m - 1$.
+:::
+
+::: exercise exr:mcm-lab-cost {level=1 kind=computation}
+The lab spends 256 000 evaluations of the posterior. (a) Each takes $n^2$ products for $n$ moduli. At one nanosecond per product, how long do the products take with the 1829 supernovae and with the 20 nodes? (b) `MuFlat` computes 9 values of $1/E$ for each node: Simpson's rule on 8 slices. How many values of $1/E$ does the lab compute in all? (c) Why is the inverse of the covariance computed once, outside the posterior?
+:::
+
+::: exercise exr:mcm-lab-tension {level=1 kind=computation}
+Planck gives $\Omega_m = 0.315 \pm 0.007$. (a) Find the difference between the lab's $0.3529 \pm 0.0168$ and Planck, in units of the combined standard deviation. (b) Repeat with the fit that ignores the systematic errors, $0.3635 \pm 0.0114$. (c) What would a report that left out the covariance of DES have claimed?
 :::

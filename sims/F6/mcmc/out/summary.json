@@ -64,5 +64,44 @@
     "metropolis_y_err": 0.0102,
     "metropolis_yy": 1.0024,
     "metropolis_yy_err": 0.0099
+  },
+  "hmc": {
+    "mean_abs_dH_0.3": 0.0734,
+    "rate_0.3": 0.9649
+  },
+  "ring": {
+    "rhat_A": 24.11,
+    "rhat_f": 33.05,
+    "start_1.5_A": 1.0395,
+    "start_1.5_acceptance": 0.3567,
+    "start_1.5_f": 2.0073,
+    "start_2.5_A": 1.04,
+    "start_2.5_acceptance": 0.3494,
+    "start_2.5_f": 2.0074,
+    "start_3.5_A": 0.126,
+    "start_3.5_acceptance": 0.5552,
+    "start_3.5_f": 3.4713,
+    "start_4.5_A": 0.1511,
+    "start_4.5_acceptance": 0.546,
+    "start_4.5_f": 4.1825
+  },
+  "lab": {
+    "H0": 71.6335,
+    "M": -19.2518,
+    "chi2": 24.86,
+    "diag_H0": 71.357,
+    "diag_om": 0.3635,
+    "diag_sd_H0": 0.928,
+    "diag_sd_om": 0.0114,
+    "diag_supernovae": 1829,
+    "nodes": 20,
+    "om": 0.3529,
+    "r_om_H0": -0.346,
+    "rhat_H0": 1.0004,
+    "rhat_M": 1.0002,
+    "rhat_om": 1.0002,
+    "sd_H0": 0.9618,
+    "sd_M": 0.0271,
+    "sd_om": 0.0168
   }
 }
