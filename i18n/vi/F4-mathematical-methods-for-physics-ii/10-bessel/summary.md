@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/summary.md
-source_hash: "37526f89"
+source_hash: "d5790c0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,3 +27,38 @@ reviewed_by: ""
 - Theo quy tắc Rayleigh, hai điểm được thấy tách nhau ở góc $\theta_1$; khi đó tổng của chúng võng xuống \qty{73.5}{\%} giữa hai đỉnh. Đồng tử rộng \qty{3}{mm} cho \qty{0.77}{′}, và một gương \qty{20}{cm} cho \qty{0.69}{″}. Trên mặt đất, không khí làm nhòe một ngôi sao tới khoảng \qty{1}{″}, nên phóng đại thêm không cho thêm chi tiết.
 - Trong bài thực hành, một điện thoại ghi tiếng ngân của một trống khung. Gõ ở tâm chỉ nuôi các mode có $n = 0$, gõ ở nửa bán kính nuôi tất cả, còn một đầu ngón tay đặt ở tâm làm tắt các mode có $n = 0$. Nhờ vậy các đỉnh tách thành hai họ.
 - Không khí chuyển động cùng một mặt trống thật, trong một lớp dày chừng $1/q$ ở mỗi phía, với $q = j_{n,k}/a$. Nó cộng chừng $2\rho_\mathrm{air}a/j_{n,k}$ vào khối lượng trên mỗi đơn vị diện tích và hạ các mode sóng dài nhiều nhất. Tỉ số lí tưởng từ $(1, 1)$ tới $(4, 1)$ là $1 : 1{,}340 : 1{,}665 : 1{,}980$. Một trống khung rộng \qty{40}{cm} với lớp da \qty{0.50}{kg/m^2} sẽ cho chừng $1 : 1{,}38 : 1{,}74 : 2{,}09$, cao hơn vài phần trăm. Một trống định âm, chịu tải của chiếc nồi, đo được $1 : 1{,}50 : 1{,}98 : 2{,}44$, gần một dãy điều hòa.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $a$ | bán kính của mặt trống, của lon hoặc của quả bóng | @sec:bsl-cylinder |
+| $r$ | khoảng cách từ tâm | @sec:bsl-cylinder |
+| $\varphi$ | góc tính từ một đường cố định quanh tâm | @sec:bsl-cylinder |
+| $S$ | lực căng của màng, lực trên một đơn vị chiều dài | @sec:bsl-cylinder |
+| $\sigma$ | khối lượng trên một đơn vị diện tích của màng | @sec:bsl-cylinder |
+| $u$ | độ dịch chuyển của màng khỏi mặt phẳng của nó | @sec:bsl-cylinder |
+| $c$ | tốc độ của sóng trên màng, hoặc của âm thanh | @sec:bsl-cylinder |
+| $\omega$ | tần số góc của một mode | @sec:bsl-cylinder |
+| $k$ | số sóng $\omega/c$ của một mode, hoặc số thứ tự của một không điểm | @sec:bsl-cylinder |
+| $\lambda$ | giá trị riêng $k^2$ của phương trình theo bán kính, hoặc bước sóng | @sec:bsl-cylinder |
+| $D$ | hệ số khuếch tán, hoặc đường kính của lỗ tròn | @sec:bsl-cylinder |
+| $R(r)$ | phần theo bán kính của một mode | @sec:bsl-cylinder |
+| $\Phi(\varphi)$ | phần theo góc của một mode | @sec:bsl-cylinder |
+| $n$ | cấp của hàm Bessel, số đường kính nút | @sec:bsl-cylinder |
+| $J_n$ | hàm Bessel cấp $n$ | @sec:bsl-functions |
+| $\Gamma(s)$ | hàm gamma | @sec:bsl-functions |
+| $Y_n$ | hàm Bessel loại hai | @sec:bsl-functions |
+| $j_{n,k}$ | không điểm dương thứ $k$ của $J_n$ | @sec:bsl-functions |
+| $f_{n,k}$ | tần số $j_{n,k}c/2\pi a$ của mode $(n, k)$ của mặt trống | @sec:bsl-drum |
+| $\theta$ | mức thấp hơn nhiệt độ bề mặt, hoặc một góc | @sec:bsl-chain-cylinder |
+| $\theta_0$ | độ chênh nhiệt độ ban đầu, như nhau ở mọi chỗ | @sec:bsl-chain-cylinder |
+| $p$ | áp suất của âm thanh trong không khí | @sec:bsl-spherical |
+| $\ell$ | bậc của hàm điều hòa cầu, cấp của $j_\ell$ | @sec:bsl-spherical |
+| $j_\ell$ | hàm Bessel cầu cấp $\ell$ | @sec:bsl-spherical |
+| $z_{\ell,k}$ | không điểm thứ $k$ của $j_\ell'$ | @sec:bsl-spherical |
+| $R$ | bán kính của lỗ tròn | @sec:bsl-airy |
+| $I(\theta)$ | độ sáng của hình nhiễu xạ Airy tại góc $\theta$ | @sec:bsl-airy |
+| $v$ | góc đã đổi thang $kR\sin\theta$ của hình nhiễu xạ Airy | @sec:bsl-airy |
+| $\theta_1$ | góc của vân tối đầu tiên, giới hạn phân giải Airy | @sec:bsl-airy |
+| $\sigma_\mathrm{air}$ | khối lượng trên một đơn vị diện tích mà không khí chuyển động thêm vào mặt trống | @sec:bsl-drum-lab |

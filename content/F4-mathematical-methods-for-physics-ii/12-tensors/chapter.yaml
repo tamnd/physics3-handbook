@@ -1,5 +1,5 @@
 title: Cartesian tensors
-budget: 42
+budget: 44
 concepts: [tensor-transformation-rule, principal-axes-method, traction-on-a-plane]
 figures: [f4-12-opening, f4-12-predict, f4-12-levi, f4-12-axes, f4-12-table, f4-12-dumbbell, f4-12-spin, f4-12-ellipse, f4-12-cut, f4-12-wedge, f4-12-can, f4-12-mohr, f4-12-wax, f4-12-walkoff, f4-12-mirror, f4-12-bifilar, f4-12-lab-setup, f4-12-lab-expect, f4-12-exr-runway, f4-12-exr-coin, f4-12-exr-scarf, f4-12-exr-chalk, f4-12-exr-salt, f4-12-exr-corners]
 sims: []
