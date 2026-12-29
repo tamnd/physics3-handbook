@@ -14,7 +14,7 @@ Các chương của cuốn sách, chia thành bốn phần. Màu của ô cho bi
 
 ## Vì sao nên đọc
 
-Hai nguyên tử hiđrô giữ được nhau, và vật chất chiếm chỗ trong không gian. Trong bảng tuần hoàn, hết hàng này đến hàng khác, các nguyên tố lặp lại tính nết của mình. Một hạt alpha rời hạt nhân sau một micrôgiây, hoặc sau mười tỉ năm. Những đồng hồ giữ giờ cho cả thế giới đếm các dao động của nguyên tử xesi. Đứng sau mỗi điều ấy là cùng một phương trình, và cuốn sách này giải nó cho những trường hợp quan trọng nhất.
+Hai nguyên tử hiđrô giữ được nhau, và vật chất chiếm chỗ trong không gian. Trong bảng tuần hoàn, hết hàng này đến hàng khác, các nguyên tố lặp lại tính nết của mình. Một hạt alpha rời hạt nhân sau một micrô giây, hoặc sau mười tỉ năm. Những đồng hồ giữ giờ cho cả thế giới đếm các dao động của nguyên tử xesi. Đứng sau mỗi điều ấy là cùng một phương trình, và cuốn sách này giải nó cho những trường hợp quan trọng nhất.
 
 Khi học xong cuốn sách, bạn có thể:
 
