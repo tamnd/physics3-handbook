@@ -5,4 +5,4 @@ figures: [m3-08-opening, m3-08-predict, m3-08-turns, m3-08-angles, m3-08-gimbal,
 interactive: []
 sims: []
 data: []
-sources: [goldstein2002classical, taylor2005, landau1976, euler1765, lagrange1788]
+sources: [goldstein2002classical, taylor2005, landau1976, euler1765, euler1767, lagrange1788]

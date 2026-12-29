@@ -1,0 +1,5 @@
+# The labels of figs/M3/m3-08-turns.py in Vietnamese.
+'(a)~turn by $\phi$ about $z$': '(a)~quay góc $\phi$ quanh $z$'
+'(b)~turn by $\theta$ about $n$': '(b)~quay góc $\theta$ quanh $n$'
+'(c)~turn by $\psi$ about $\mathbf{e}_3$': '(c)~quay góc $\psi$ quanh $\mathbf{e}_3$'
+'Three drawings of axes in space. (a) The grey axes x, y and z. A turn by the angle phi about z, marked by an arc in the floor plane, takes x to a black axis n, the line of nodes, and y to y prime. (b) A turn by theta about n, marked by an arc, tips z over to the black axis e 3, and y prime to y double prime. (c) A turn by psi about e 3, marked by an arc at right angles to e 3, takes n to the black axis e 1 and y double prime to e 2.': 'Ba hình vẽ các trục trong không gian. (a) Các trục x, y và z màu xám. Phép quay góc phi quanh z, đánh dấu bằng một cung trên mặt sàn, đưa x tới trục màu đen n, đường nút, và y tới y phẩy. (b) Phép quay góc theta quanh n, đánh dấu bằng một cung, làm z nghiêng tới trục màu đen e 3, và y phẩy tới y hai phẩy. (c) Phép quay góc psi quanh e 3, đánh dấu bằng một cung vuông góc với e 3, đưa n tới trục màu đen e 1 và y hai phẩy tới e 2.'

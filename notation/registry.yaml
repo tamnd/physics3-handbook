@@ -751,6 +751,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'tilt'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the angle of a slope, in degrees'
@@ -1828,6 +1831,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the line of nodes'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the principal quantum number'
@@ -2180,6 +2186,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: '$p_\psi^2/(4I_1\,mgl)$, for a top let go at rest'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the growth rate of a wobble about the middle axis'
@@ -3937,6 +3946,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'spin'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the wave function of a pair'
@@ -6331,11 +6343,19 @@ symbols:
     meaning: the angular frequency of the first normal mode
     concept: normal-mode
     volume: M2
+    local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the components of $\boldsymbol\omega$ in body axes'
   - latex: '\omega_2'
     macro: '\omega_2'
     meaning: the angular frequency of the second normal mode
     concept: normal-mode
     volume: M2
+    local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the components of $\boldsymbol\omega$ in body axes'
   - latex: 'E_{q_1}'
     macro: 'E_{q_1}'
     meaning: the energy of the first normal mode
@@ -7089,6 +7109,9 @@ symbols:
     meaning: the distribution of molecular speeds
     volume: F3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the cubic $\dot u^2$'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the density of one value $x$ when the parameter is $\theta$'
@@ -7782,6 +7805,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the Euler angles: precession'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle between the two hands; the angle of a direction around $z$'
@@ -11231,6 +11257,9 @@ symbols:
     meaning: 'the luminous efficiency function of the eye'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the effective potential of the tilt'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the potential energy'
@@ -11322,6 +11351,9 @@ symbols:
     meaning: 'the angle of the incident ray from the normal'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the turning points of the tilt'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the angle of the first dark ring'
@@ -11342,6 +11374,9 @@ symbols:
     meaning: 'the angle of the refracted ray from the normal'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the turning points of the tilt'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the angles of incidence and of refraction'
@@ -11602,6 +11637,9 @@ symbols:
     meaning: 'the image made by the first lens'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the moments of the top about the tip, across and along the axis'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the principal moments of inertia, $I_1 \le I_2 \le I_3$'
@@ -11973,6 +12011,9 @@ symbols:
     meaning: 'the length of a limb or of a tube'
     volume: F1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the distance from the tip to the centre of mass'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the orbital quantum number'
@@ -12221,6 +12262,9 @@ symbols:
     meaning: 'the speed of the gas right behind the front'
     volume: F1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the roots of $f$, with $u_2 \le u_1 \le 1 < u_3$'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the standard uncertainty of $x_2$'
@@ -12397,6 +12441,9 @@ symbols:
     meaning: 'the standard uncertainty of $x_1$'
     volume: F2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the roots of $f$, with $u_2 \le u_1 \le 1 < u_3$'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the starting velocity of a string'
@@ -13179,6 +13226,10 @@ symbols:
     macro: 'p_\phi'
     meaning: 'the momentum of the angle round the axis, the angular momentum $L_z$'
     volume: M3
+    local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the conserved momenta, $L_z$ and $\mathbf{L}\cdot\mathbf{e}_3$'
   - latex: 'v_\phi'
     macro: 'v_\phi'
     meaning: 'the speed round the axis'
@@ -15258,4 +15309,47 @@ symbols:
   - latex: 'm_\mathrm{nut}'
     macro: 'm_\mathrm{nut}'
     meaning: 'the mass of one locked pair of nuts'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 8
+  - latex: '\mathsf{R}_z'
+    macro: '\mathsf{R}_z'
+    meaning: 'the turn about the axis $z$'
+    volume: M3
+  - latex: '\mathsf{R}_x'
+    macro: '\mathsf{R}_x'
+    meaning: 'the turn about the axis $x$'
+    volume: M3
+  - latex: '\mathbf{e}_1'
+    macro: '\mathbf{e}_1'
+    meaning: 'the first body axis of a top'
+    volume: M3
+  - latex: '\mathbf{e}_2'
+    macro: '\mathbf{e}_2'
+    meaning: 'the second body axis of a top'
+    volume: M3
+  - latex: '\omega_3'
+    macro: '\omega_3'
+    meaning: 'the component of $\boldsymbol\omega$ along the axis of a top'
+    volume: M3
+  - latex: 'p_\psi'
+    macro: 'p_\psi'
+    meaning: 'the conserved momentum of the spin, $\mathbf{L}\cdot\mathbf{e}_3$'
+    volume: M3
+  - latex: 'u_3'
+    macro: 'u_3'
+    meaning: 'the root of the cubic of a top above 1'
+    volume: M3
+  - latex: 'T_\theta'
+    macro: 'T_\theta'
+    meaning: 'the period of the nod of a top'
+    volume: M3
+  - latex: '\dot\phi_\pm'
+    macro: '\dot\phi_\pm'
+    meaning: 'the fast and slow rates of steady precession'
+    concept: steady-precession
+    volume: M3
+  - latex: '\omega_\mathrm{min}'
+    macro: '\omega_\mathrm{min}'
+    meaning: 'the least spin for steady precession at a tilt'
+    concept: steady-precession
     volume: M3

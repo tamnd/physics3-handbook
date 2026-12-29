@@ -5,11 +5,11 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Euler needed a way to fix the place of a turning body by a few numbers. In his *Theoria motus corporum solidorum seu rigidorum* [@euler1765] he used three angles for this. They are the angles of @sec:gyr-euler-angles. He also wrote the angular velocity through their rates, much as in @eq:gyr-omega. His order of the turns is not the one every book uses today, and authors still choose different orders.
+Euler needed a way to fix the place of a turning body by a few numbers. In his *Theoria motus corporum solidorum seu rigidorum* of 1765 he gave it by the arcs from a fixed direction to the three principal axes of the body and by the azimuths of those axes [@euler1765, Chapter 15, §809]. The three angles of @sec:gyr-euler-angles came in a memoir for the Berlin Academy, printed in 1767 [@euler1767, §1]. One angle is the azimuth of the axis of the body, one its distance from the zenith, and one the turn of the body about that axis. He also wrote the size of the angular velocity through their rates [@euler1767, §11], which @eq:gyr-omega gives as well. His signs and his order of the turns are not the ones every book uses today, and authors still choose different orders.
 :::
 
 ::: note {for=history}
-Lagrange took up the heavy top with a fixed point in his *Mécanique analytique* [@lagrange1788]. He chose a top with two equal moments, its centre of mass on the axis. He found the two conserved momenta and the energy of @sec:gyr-lagrangian. With them the motion comes down to one equation for the tilt, as in @sec:gyr-effective. The case still carries his name, the Lagrange top. Only two other cases of a heavy rigid body with a fixed point have been solved in the same complete way.
+Lagrange took up the heavy top with a fixed point in his *Méchanique analitique* [@lagrange1788, Part 2, Section VI, arts. 50 to 52]. He chose a top with two equal moments, its centre of mass on the axis, as in every solid of revolution. He found the two conserved momenta and the energy of @sec:gyr-lagrangian. With them the motion comes down to one equation for the tilt, as in @sec:gyr-effective. The case still carries his name, the Lagrange top. Only two other cases of a heavy rigid body with a fixed point have been solved in the same complete way.
 :::
 
 ## Where it goes

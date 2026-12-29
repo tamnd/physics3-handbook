@@ -33,11 +33,11 @@ def heavy(c):
     c.label(7.0 * E3, r"\mathbf{e}_3", pos="right", gap=2)
     cm = 3.0 * E3
     c.path(c.P([cm, cm + (0, 0, -2.0)]), color="accent", width=style.VECTOR, arrow="->")
-    c.label(cm + (0, 0, -1.9), "mg", pos="right", color="accent", gap=3)
+    c.label(cm + (0, 0, -1.2), "mg", pos="right", color="accent", gap=3)
     c.point(cm, r=1.8)
     c.label(cm, "C", pos="above left", gap=3)
-    c.path(c.P([(0, 0, 0), 1.5 * TAU]), color="ink", width=style.VECTOR, arrow="->")
-    c.label(1.5 * TAU, r"\boldsymbol\tau", pos="right", gap=2)
+    c.path(c.P([(0, 0, 0), 2.2 * TAU]), color="ink", width=style.VECTOR, arrow="->")
+    c.label(2.2 * TAU, r"\boldsymbol\tau", pos="below right", gap=2)
     end = 5.6 * E3
     c.segment3(end, end + (0, 0, 1.7), color="muted", width=style.CONSTR, dash="dashed")
     m = k.arc3(c, end, (0, 0, 1), E3, 1.1)

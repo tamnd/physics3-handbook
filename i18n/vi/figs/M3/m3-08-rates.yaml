@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-08-rates.py in Vietnamese.
+'$\omega_3\;(\mathrm{rad/s})$': '$\omega_3\;(\mathrm{rad/s})$'
+'$\dot\phi\;(\mathrm{rad/s})$': '$\dot\phi\;(\mathrm{rad/s})$'
+'slow': 'chậm'
+'fast': 'nhanh'
+'A graph on logarithmic scales of the precession rate in radians per second, from 0.3 to 3000, against the spin omega 3 in radians per second, from 50 to 3000. Two curves start together at a dot at a spin of 75 and a rate of 17. The upper one, dashed, rises along a dotted straight line, the fast rate, and the lower one falls along a dotted straight line, the slow rate: a spin ten times larger gives a slow rate ten times smaller. Two dots at a spin of 628 mark the rates 1.04 and 289.': 'Đồ thị trên thang logarit của tốc độ tuế sai tính bằng radian trên giây, từ 0,3 đến 3000, theo tốc độ tự quay omega 3 tính bằng radian trên giây, từ 50 đến 3000. Hai đường cong cùng xuất phát từ một chấm ở tốc độ tự quay 75 và tốc độ tuế sai 17. Đường trên, đứt nét, đi lên dọc theo một đường thẳng chấm chấm, đó là tốc độ nhanh, còn đường dưới đi xuống dọc theo một đường thẳng chấm chấm, đó là tốc độ chậm: tự quay nhanh gấp mười lần thì tốc độ chậm nhỏ đi mười lần. Hai chấm ở tốc độ tự quay 628 đánh dấu các tốc độ 1,04 và 289.'
