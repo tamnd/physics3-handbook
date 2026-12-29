@@ -1,7 +1,7 @@
 ---
 title: Tuabin khí
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/03-pwp-brayton.md
-source_hash: "0aee97c1"
+source_hash: "881e2f0d"
 translator: agent
 reviewed_by: ""
 ---

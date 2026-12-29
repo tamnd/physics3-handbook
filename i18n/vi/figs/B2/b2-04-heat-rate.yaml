@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-04-heat-rate.py in Vietnamese.
+'coal plant': 'nhà máy than'
+'combined cycle': 'chu trình hỗn hợp'
+? 'A falling curve: the heat rate in kilojoules per kilowatt hour, from 4000 to 16000, against the efficiency, from 0.2 to 0.7. At 0.25 the heat rate is 14400, at 0.4 it is 9000 and at 0.7 about 5100. Four dots lie on the curve: the coal plant at 0.386 and about 9300, the OGT5-4000F at 0.410 and 8780, a combined cycle at 0.610 and 5900, and Keadby 2 at 0.642 and 5610.'
+: 'Một đường cong đi xuống: suất tiêu hao nhiệt tính bằng kilôjun trên kilôoát giờ, từ 4000 đến 16000, theo hiệu suất, từ 0,2 đến 0,7. Ở 0,25 suất tiêu hao nhiệt là 14400, ở 0,4 là 9000 và ở 0,7 khoảng 5100. Bốn chấm nằm trên đường cong: nhà máy than ở 0,386 và khoảng 9300, OGT5-4000F ở 0,410 và 8780, một chu trình hỗn hợp ở 0,610 và 5900, và Keadby 2 ở 0,642 và 5610.'
