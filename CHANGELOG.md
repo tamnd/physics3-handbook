@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- R1 chapter 12, "Towards gravity", part 2 (en, vi) (Part of #127), which completes the chapter. Light that bends: the ray across the rocket on the parabola $y = gx^2/(2c^2)$, a bend of $g/c^2$ for each metre, the bend $2GM/(c^2b)$ past a star, 0.875″ from the principle of equivalence against 1.75″ at the edge of the Sun, and the eclipse of 1919 with 1.98″ ± 0.12″ at Sobral and 1.61″ ± 0.30″ at Principe, 9 and 2.4 probable errors above the half value, and radio waves that find the bend to 2 parts in $10^4$. Curved spacetime: two balls 1 m apart that fall 20 m come 3.1 µm closer, paths on a sphere, flat patches, and the free fall whose proper time is longer than on any nearby path. The home lab "the falling phone" (phyphox, falls from 0.50, 0.75 and 1.00 m, the drag $kv^2$ with $k = 0.0375$ m⁻¹, simulated readings that give $g = 9.76 \pm 0.06$ m/s²). Six misconceptions with section links, six more exercises with solutions (18 in all), the answers to two checks, summary bullets and the symbols $L$, $\alpha$, $b$, $\theta$ and $T$, three figures with vi labels, and the ref dyson1920. In part 1 of the chapter, the label "chớp sáng" of `eqv-rocket` no longer cut, "22,5 m" in `eqv-tower`, one term "chất hấp thụ", and two unused ticks out of the sidecar of `r1-12-rocket-clocks`. The budget of the chapter goes from 22 to 32 pages from its draft build of 31 (the volume 410).
+
 ## [0.1.33] - 2026-12-29
 
 ### Added
