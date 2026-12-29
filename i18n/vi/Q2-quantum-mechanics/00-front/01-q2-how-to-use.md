@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/Q2-quantum-mechanics/00-front/01-q2-how-to-use.md
-source_hash: "00000000"
+source_hash: "cfa54acb"
 translator: agent
 reviewed_by: ""
 ---

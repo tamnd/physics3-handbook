@@ -1,7 +1,7 @@
 ---
 title: Các đại lượng
 source: content/Q2-quantum-mechanics/99-back/03-q2-table-of-quantities.md
-source_hash: "00000000"
+source_hash: "37aa29ba"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/Q2-quantum-mechanics/00-front/02-q2-are-you-ready.md
-source_hash: "00000000"
+source_hash: "66bb2a75"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Với electron, hãy dùng $\hbar^2/(2m_\mathrm{e}) = \qty{0.0381}{eV.nm^2}$, v�
 ## Số phức
 
 1. Cho $z = \sqrt3 + i$. Tìm môđun và pha của nó, rồi viết nó thành $re^{i\phi}$. Sau đó tìm $z^2$, $z^*$ và $z^*z$.
-2. Chứng minh rằng $|1 + e^{i\delta}|^2 = 4\cos^2(\delta/2)$ với $\delta$ thực. Với $\delta$ nào thì nó lớn nhất, và với $\delta$ nào thì nó bằng không?
+2. Chứng minh rằng $|1 + e^{i\delta}|^2 = 4\cos^2(\delta/2)$ với $\delta$ thực. Nó lớn nhất tại những $\delta$ nào, và bằng không tại những giá trị nào?
 
 ## Ma trận
 

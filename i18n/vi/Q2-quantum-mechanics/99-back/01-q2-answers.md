@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/Q2-quantum-mechanics/99-back/01-q2-answers.md
-source_hash: "00000000"
+source_hash: "00234c92"
 translator: agent
 reviewed_by: ""
 ---

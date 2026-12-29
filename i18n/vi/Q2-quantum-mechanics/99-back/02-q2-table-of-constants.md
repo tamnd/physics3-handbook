@@ -1,7 +1,7 @@
 ---
 title: Các hằng số
 source: content/Q2-quantum-mechanics/99-back/02-q2-table-of-constants.md
-source_hash: "00000000"
+source_hash: "17c99d38"
 translator: agent
 reviewed_by: ""
 ---
