@@ -1,0 +1,11 @@
+source: content/Q3-advanced-quantum-mechanics/01-symmetry/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
+title: Tính đối xứng trong cơ học lượng tử
+budget: 44
+concepts: [symmetry-transformation, wigner-theorem, symmetry-generator, axial-vector]
+figures: [q3-01-opening, q3-01-devices, q3-01-ring, q3-01-table, q3-01-conjugate, q3-01-ball, q3-01-steps, q3-01-push, q3-01-levels, q3-01-vectors, q3-01-integrals, q3-01-blocks, q3-01-ex-square, q3-01-ex-map, q3-01-ex-hexagon, q3-01-ex-flux, q3-01-ex-coil, q3-01-ex-wells]
+sims: []
+data: []
+sources: [lee1956, wu1957, oka1980, geballe1996, wigner1931, bargmann1964, noether1918, sakurai2020, weinberg2015, shankar1994, feynman1965]

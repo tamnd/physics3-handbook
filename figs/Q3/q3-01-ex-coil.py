@@ -22,8 +22,9 @@ def put(t, z=0.0):
 def coil(c):
     c.segment((0, -1.15), (0, 1.55), color="muted", width=style.CTRL, dash="dashed")
     c.path([put(t) for t in range(0, 361, 4)], color="ink", width=1.5 * style.CURVE)
-    c.arrow(put(-22), put(14), color="accent", width=1.5 * style.CURVE)
-    c.label((0, put(0)[1]), "I", pos="below", color="accent", gap=6)
+    c.path([put(t) for t in range(-24, 11, 2)], color="accent", width=1.5 * style.CURVE)
+    c.arrow(put(8), put(16), color="accent", width=1.5 * style.CURVE)
+    c.label(put(16), "I", pos="below", color="accent", gap=6)
     c.region([(-0.13, 0), (0.13, 0), (0, 0.8)], color="accent", k=0.4, edge="ink")
     c.region([(-0.13, 0), (0.13, 0), (0, -0.4)], color="muted", k=0.7, edge="ink")
     for x in (3.0, 3.1):

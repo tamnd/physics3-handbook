@@ -1,0 +1,29 @@
+source: content/Q3-advanced-quantum-mechanics/volume.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
+code: Q3
+title: Cơ học lượng tử nâng cao
+description: >-
+  Cơ học lượng tử đã cho bạn các trạng thái, các toán tử và nguyên tử hiđrô. Tập này đặt cho cùng lí thuyết ấy những câu hỏi sâu hơn. Tính đối xứng cho bạn biết điều gì trước khi bạn giải phương trình? Mô tả thế nào một hệ mà bạn chỉ biết một phần? Vì sao electron nhận ra được một từ trường mà nó không bao giờ gặp? Bạn học cách cộng các mômen động lượng, lấy tổng theo mọi đường đi của một hạt, tính sóng bị tán xạ ra sao, và mô tả nhiều hạt đồng nhất mà không đặt tên cho chúng. Rồi chính ánh sáng trở thành một hệ lượng tử, và bạn hiểu vì sao một nguyên tử kích thích nhả ánh sáng ra trong bóng tối. Ở phần cuối, cơ học lượng tử gặp thuyết tương đối, và một phương trình cho electron cả spin, cả nam châm của nó lẫn người bạn ngược dấu là positron. Bạn thử các kết quả trên số liệu thật, từ khối coban lạnh năm 1957 đến các mức của hiđrô, và thử ở nhà với phim phân cực, nước đường, một giọt sữa, một đĩa CD cũ và một quả bóng. Đến cuối sách, bạn tính được một nguyên tử hiđrô ở trạng thái kích thích bao lâu, bắt đầu từ một tờ giấy trắng.
+slug: advanced-quantum-mechanics
+level: undergraduate
+year: 3
+budget: 612
+prerequisites: [Q2, F4]
+math3: []
+units: SI
+status: draft
+chapters:
+  - 01-symmetry
+  - 02-rotations
+  - 03-tensor-operators
+  - 04-mixed-states
+  - 05-the-path-integral
+  - 06-geometric-phases
+  - 07-scattering-theory
+  - 08-second-quantization
+  - 09-the-quantized-field
+  - 10-light-and-matter
+  - 11-the-dirac-equation
+  - 12-hydrogen-and-dirac
