@@ -75,7 +75,7 @@ Chapter 5 met the third gift already. By itself the MCP6002 has its corner at $\
 
 ## What feedback costs
 
-Feedback has three costs. The first is gain: the loop throws away the factor $1 + L$, so the forward block must have far more gain than is used. The second is that the loop cannot correct what it measures with. An error of the feedback block, or noise that arrives with the input, passes through as if there were no loop. The third cost is time. A signal needs time to go round the loop, and the forward block shifts its phase, more at high frequencies. If the signal comes back late enough, it adds to the input in place of opposing it. The negative feedback has then turned positive, and the next section asks when that happens.
+What does a loop pay for all this? Feedback has three costs. The first is gain: the loop throws away the factor $1 + L$, so the forward block must have far more gain than is used. The second is that the loop cannot correct what it measures with. An error of the feedback block, or noise that arrives with the input, passes through as if there were no loop. The third cost is time. A signal needs time to go round the loop, and the forward block shifts its phase, more at high frequencies. If the signal comes back late enough, it adds to the input in place of opposing it. The negative feedback has then turned positive, and the next section asks when that happens.
 
 ::: check chk:fbk-loop
 1. A loop has $A = 2 \times 10^4$ and $\beta_\mathrm{f} = 0.02$. Find $L$, $G$ and the error as a fraction of the input.

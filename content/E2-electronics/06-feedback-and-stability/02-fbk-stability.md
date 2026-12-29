@@ -12,7 +12,7 @@ A sine that comes back half a period late has turned upside down. Its phase is $
 A loop has **positive feedback** at a frequency when the signal that comes back adds to the change that caused it. In @fig:fbk-block this happens where the phase of the loop gain $L$ is $\pm 180^\circ$.
 :::
 
-Follow a small signal round such a loop. If $\lvert L\rvert < 1$, each trip makes it smaller, and it dies away. If $\lvert L\rvert = 1$ exactly, $1 + L = 0$, and the signal comes back the same after every trip. The loop then gives an output with no input at all. If $\lvert L\rvert > 1$, the signal grows on every trip until something in the loop clips. That is an oscillator, and @sec:fbk-oscillators builds some on purpose. In an amplifier it is a fault.
+What happens to a small signal that goes round such a loop? If $\lvert L\rvert < 1$, each trip makes it smaller, and it dies away. If $\lvert L\rvert = 1$ exactly, $1 + L = 0$, and the signal comes back the same after every trip. The loop then gives an output with no input at all. If $\lvert L\rvert > 1$, the signal grows on every trip until something in the loop clips. That is an oscillator, and @sec:fbk-oscillators builds some on purpose. In an amplifier it is a fault.
 
 Positive feedback is not always a fault. A loop with $\lvert L\rvert > 1$ at zero frequency jumps to one end of its range and stays there. A circuit that remembers one bit works in this way. This chapter needs the other case: a loop meant to be negative that turns positive at high frequencies.
 
@@ -59,7 +59,7 @@ With $60^\circ$ the gain at $f_\mathrm{x}$ is still the ideal $1/\beta_\mathrm{f
 
 ## The photodiode amplifier that rings
 
-Chapter 5 built a photodiode amplifier with $R_\mathrm{f} = \qty{1}{MΩ}$ and put $\qty{10}{pF}$ across the resistor. It left the reason for later. The BPW34 has a capacitance $C_\mathrm{d} = \qty{70}{pF}$ at $\qty{0}{V}$ [@vishay2011bpw34], and that capacitance is the second pole.
+Chapter 5 built a photodiode amplifier with $R_\mathrm{f} = \qty{1}{MΩ}$ and put $\qty{10}{pF}$ across the resistor. Why was that capacitor needed? Chapter 5 left the reason for later. The BPW34 has a capacitance $C_\mathrm{d} = \qty{70}{pF}$ at $\qty{0}{V}$ [@vishay2011bpw34], and that capacitance is the second pole.
 
 ::: example ex:fbk-tia (The photodiode amplifier without its capacitor)
 *Problem.* An MCP6002 has $R_\mathrm{f} = \qty{1}{MΩ}$ from its output to its inverting input, and a BPW34 with $C_\mathrm{d} = \qty{70}{pF}$ from that input to the reference. Find the loop gain, its crossing frequency and its phase margin. How does the output answer a step of light?

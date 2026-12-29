@@ -52,7 +52,7 @@ Hewlett's answer was a small lamp in place of $R_\mathrm{g}$. The current of the
 A phase-shift oscillator. Three sections of a capacitor $C = \qty{10}{nF}$ in series and a resistor $R = \qty{10}{kΩ}$ to the reference turn the phase of the output by $180^\circ$ at $\qty{650}{Hz}$. The third resistor runs into the inverting input, where the voltage stays at the reference, and the op-amp with $R_\mathrm{f} = 29R = \qty{290}{kΩ}$ inverts and amplifies by 29.
 :::
 
-An inverting amplifier turns a sine upside down, a phase of $180^\circ$. A network that turns it another $180^\circ$ closes a loop with a whole turn. One section of a capacitor in series and a resistor across gives at most $90^\circ$, and only where its output is nearly zero. Three sections reach $180^\circ$ at a frequency where they still pass a usable fraction.
+An inverting amplifier turns a sine upside down, a phase of $180^\circ$. A network that turns it another $180^\circ$ closes a loop with a whole turn. One section of a capacitor in series and a resistor across gives at most $90^\circ$, and only where its output is nearly zero. How many sections does the loop need, then? Three reach $180^\circ$ at a frequency where they still pass a usable fraction.
 
 ::: example ex:fbk-phase-shift (A phase-shift oscillator)
 *Problem.* The ladder of @fig:fbk-phase-shift has three sections of $C = \qty{10}{nF}$ and $R = \qty{10}{kΩ}$. With $x = 1/(\omega RC)$, the voltage on the third resistor over the voltage at the output of the op-amp is
