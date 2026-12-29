@@ -85,7 +85,7 @@ def lab_setup(a, b):
     for y, name in ((Y_A, "run A"), (Y_B, "run B")):
         a.text((0.0, y), name, pos="right", gap=0)
         run(a, y, labels=(y == Y_A))
-    tape(a, 4.7, Y_A, R_TUBE + 0.05)
+    tape(a, 4.8, Y_A, R_TUBE + 0.05)
     a.arrow((1.3, Y_A + 0.22), (1.9, Y_A + 0.22), color="ink", width=style.VECTOR)
     a.text((1.6, Y_A + 0.22), "push", pos="above", gap=4)
     tape(a, 1.35, Y_B, R_DOWEL + 0.05)
