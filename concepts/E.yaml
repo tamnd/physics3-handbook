@@ -1446,6 +1446,48 @@
     vi: mạch định thời 555
   home: E2/06-feedback-and-stability/05-fbk-555
   prerequisites: [relaxation-oscillator, schmitt-trigger]
+- id: logic-level
+  term:
+    en: logic level
+    vi: mức logic
+  home: E2/08-digital-logic/01-dig-levels
+  prerequisites: [mosfet]
+- id: noise-margin
+  term:
+    en: noise margin
+    vi: lề nhiễu
+  home: E2/08-digital-logic/01-dig-levels
+  prerequisites: [logic-level]
+- id: logic-gate
+  term:
+    en: logic gate
+    vi: cổng logic
+  home: E2/08-digital-logic/02-dig-gates
+  prerequisites: [logic-level]
+- id: truth-table
+  term:
+    en: truth table
+    vi: bảng chân lý
+  home: E2/08-digital-logic/02-dig-gates
+  prerequisites: [logic-gate]
+- id: latch
+  term:
+    en: latch
+    vi: mạch chốt
+  home: E2/08-digital-logic/03-dig-memory
+  prerequisites: [logic-gate, positive-feedback]
+- id: flip-flop
+  term:
+    en: flip-flop
+    vi: flip-flop
+  home: E2/08-digital-logic/03-dig-memory
+  prerequisites: [latch]
+- id: counter-circuit
+  term:
+    en: counter
+    vi: bộ đếm
+  home: E2/08-digital-logic/04-dig-counters
+  prerequisites: [flip-flop]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).

@@ -15440,6 +15440,31 @@ symbols:
     meaning: 'the time for which the output of a 555 is high in each period'
     concept: timer-555
     volume: E2
+  - latex: 'V_\mathrm{CC}'
+    macro: 'V_\mathrm{CC}'
+    meaning: 'the supply voltage of a logic chip'
+    concept: logic-level
+    volume: E2
+  - latex: 'V_\mathrm{IH}'
+    macro: 'V_\mathrm{IH}'
+    meaning: 'the lowest input voltage that a gate reads as 1'
+    concept: logic-level
+    volume: E2
+  - latex: 'V_\mathrm{IL}'
+    macro: 'V_\mathrm{IL}'
+    meaning: 'the highest input voltage that a gate reads as 0'
+    concept: logic-level
+    volume: E2
+  - latex: '\mathit{NM}_\mathrm{H}'
+    macro: '\mathit{NM}_\mathrm{H}'
+    meaning: 'the noise margin of the high level of a logic family'
+    concept: noise-margin
+    volume: E2
+  - latex: '\mathit{NM}_\mathrm{L}'
+    macro: '\mathit{NM}_\mathrm{L}'
+    meaning: 'the noise margin of the low level of a logic family'
+    concept: noise-margin
+    volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'
     macro: '\lvert\psi\rangle'

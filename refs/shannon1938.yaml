@@ -1,0 +1,12 @@
+key: shannon1938
+type: article
+authors: [Claude E. Shannon]
+title: "A symbolic analysis of relay and switching circuits"
+journal: Transactions of the American Institute of Electrical Engineers
+volume: 57
+number: "12"
+year: 1938
+pages: "713-723"
+doi: 10.1109/T-AIEE.1938.5057767
+open: false
+note: "Shows that circuits of relays and switches in series and in parallel obey the algebra of logic of Boole, so that a circuit can be written as an expression, simplified by the rules of the algebra and built again with fewer contacts. E2 Chapter 8 cites it for the link between gates and Boolean algebra."

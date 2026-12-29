@@ -1,0 +1,12 @@
+key: ti2021sn74hc74
+type: report
+authors: [Texas Instruments]
+last_names: [Texas Instruments]
+title: "SNx4HC74 dual D-type positive-edge-triggered flip-flops with clear and preset, data sheet"
+publisher: Texas Instruments
+year: 2021
+number: SCLS094F
+url: "https://www.ti.com/lit/ds/symlink/sn74hc74.pdf"
+accessed: 2026-12-29
+open: true
+note: "The data sheet of the 74HC74, two D flip-flops that act on the rising edge, each with a preset and a clear that act when low, first issued in December 1982 and revised in June 2021. At 4.5 V and 25 °C: a set-up time of 20 ns and a hold time of 0; a clock high and low for at least 16 ns; a clock of at least 31 MHz (50 MHz typical); a delay from the clock to the output of 20 ns (35 ns at most). E2 Chapter 8 uses its timing."

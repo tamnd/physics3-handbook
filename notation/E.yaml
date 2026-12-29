@@ -964,3 +964,45 @@ symbols:
     concept: timer-555
     volume: E2/06-feedback-and-stability
     local: true
+  - latex: 'V_\mathrm{CC}'
+    macro: ""
+    meaning: supply voltage of a logic chip
+    concept: logic-level
+    volume: E2/08-digital-logic
+    local: true
+  - latex: 'V_\mathrm{IH}'
+    macro: ""
+    meaning: lowest input voltage that a gate reads as 1
+    concept: logic-level
+    volume: E2/08-digital-logic
+    local: true
+  - latex: 'V_\mathrm{IL}'
+    macro: ""
+    meaning: highest input voltage that a gate reads as 0
+    concept: logic-level
+    volume: E2/08-digital-logic
+    local: true
+  - latex: 'V_\mathrm{OH}'
+    macro: ""
+    meaning: lowest output voltage of a gate that gives 1
+    concept: logic-level
+    volume: E2/08-digital-logic
+    local: true
+  - latex: 'V_\mathrm{OL}'
+    macro: ""
+    meaning: highest output voltage of a gate that gives 0
+    concept: logic-level
+    volume: E2/08-digital-logic
+    local: true
+  - latex: '\mathit{NM}_\mathrm{H}'
+    macro: ""
+    meaning: noise margin of the high level
+    concept: noise-margin
+    volume: E2/08-digital-logic
+    local: true
+  - latex: '\mathit{NM}_\mathrm{L}'
+    macro: ""
+    meaning: noise margin of the low level
+    concept: noise-margin
+    volume: E2/08-digital-logic
+    local: true

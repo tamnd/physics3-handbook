@@ -1,0 +1,12 @@
+key: ti2021sn74hc00
+type: report
+authors: [Texas Instruments]
+last_names: [Texas Instruments]
+title: "SNx4HC00 quadruple 2-input positive-NAND gates, data sheet"
+publisher: Texas Instruments
+year: 2021
+number: SCLS181H
+url: "https://www.ti.com/lit/ds/symlink/sn74hc00.pdf"
+accessed: 2026-12-29
+open: true
+note: "The data sheet of the 74HC00, four NAND gates of two inputs in one case of 14 pins, with the ground on pin 7 and the supply on pin 14, first issued in December 1982 and revised in August 2021. It has the levels of the 74HC04 and, at 4.5 V and 25 °C, a propagation delay of 9 ns (18 ns at most). E2 Chapter 8 uses its pins and its delay."

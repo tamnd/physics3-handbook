@@ -1,0 +1,7 @@
+title: Digital logic
+budget: 30
+concepts: [logic-level, noise-margin, logic-gate, truth-table, latch, flip-flop, counter-circuit]
+figures: [e2-08-opening, e2-08-predict, e2-08-levels, e2-08-inverters, e2-08-transfer, e2-08-gates, e2-08-nand-all, e2-08-xor-nand, e2-08-adder, e2-08-bistable, e2-08-latch, e2-08-flipflop, e2-08-dff-timing, e2-08-toggle, e2-08-ripple, e2-08-ripple-delay, e2-08-sync]
+sims: []
+data: []
+sources: [horowitz2015, hayes2016, shannon1938, ti2021sn74hc04, ti2021sn74hc00, ti2021sn74hc74]
