@@ -365,7 +365,7 @@ Use the steps of @der:idp-pairs. The place of the start is now a direction in th
 
 (c) The noble gas has $\qty{14.0}{eV}$, and this is krypton. Back from it: bromine, selenium, arsenic, germanium, gallium. After it comes rubidium. The small step from 5 to 6 is the second break, from arsenic to selenium.
 
-(d) They come just before gallium, so they are zinc (2) and copper (1), with $Z = 30$ and 29. In zinc 3d and 4s are full. Copper has $3\mathrm{d}^{10}\,4\mathrm{s}$, and its single s electron is held more loosely.
+(d) They come right before gallium, so they are zinc (2) and copper (1), with $Z = 30$ and 29. In zinc 3d and 4s are full. Copper has $3\mathrm{d}^{10}\,4\mathrm{s}$, and its single s electron is held more loosely.
 :::
 
 ::: answer exr:idp-other-world
@@ -379,7 +379,7 @@ Use the steps of @der:idp-pairs. The place of the start is now a direction in th
 
 (c) In A the noble gas is $Z = 5$. Carbon has one electron outside a full shell and behaves like our sodium. In B the noble gas is $Z = 4$. Carbon has two electrons in 2s, which has four places. It gives them away easily. In both worlds there are no long chains of carbon, and so none of the life that we know.
 
-(d) The Pauli principle comes from the minus sign, and nature gives the minus sign only to particles with a spin of $\frac12$, $\frac32$ and so on. A particle with the spin 0 has the plus sign.
+(d) The Pauli principle comes from the minus sign, and nature keeps the minus sign for particles with a spin of $\frac12$, $\frac32$ and so on. A particle with the spin 0 has the plus sign.
 :::
 
 ::: answer exr:idp-sea-pressure

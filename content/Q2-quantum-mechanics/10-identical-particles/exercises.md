@@ -123,7 +123,7 @@ $$ Q(r)/e = 3 - 2\left[1 - e^{-x}\left(1 + x + \tfrac12x^2\right)\right] , \qqua
 :::
 
 ::: exercise exr:idp-mystery (Ten neighbours) {level=2 kind=data}
-@fig:idp-ex-mystery shows the ionization energies of ten elements that follow each other. Their atomic numbers are not given. (a) Which one is a noble gas, and which one is an alkali metal? (b) One element begins a p level. Which one? How do you know that a d level has been filled just before? (c) Use @tbl:idp-ionization to name all elements from the first p electron to the alkali metal. (d) What do you say about the elements 1 and 2?
+@fig:idp-ex-mystery shows the ionization energies of ten elements that follow each other. Their atomic numbers are not given. (a) Which one is a noble gas, and which one is an alkali metal? (b) One element begins a p level. Which one? How do you know that a d level has been filled right before it? (c) Use @tbl:idp-ionization to name all elements from the first p electron to the alkali metal. (d) What do you say about the elements 1 and 2?
 :::
 
 ::: figure fig:idp-ex-mystery {fig=q2-10-ex-mystery width=0.9}

@@ -24,7 +24,7 @@ Compare the two states of the last electron of lithium. The core has two electro
 
 The rule holds in every atom with more than one electron: for the same $n$ the level is lower if $l$ is smaller. The order is s, p, d, f.
 
-How much of the nucleus does the last electron get to see on the whole? One number tells it. Pretend that the electron is in the state $n$ of an atom with one electron and the charge $Z_\mathrm{eff}$, and choose $Z_\mathrm{eff}$ so that the energy is right:
+How much of the nucleus does the last electron get to see on the whole? One number tells it. Pretend that the electron is in the state $n$ of an atom with one electron and the charge $Z_\mathrm{eff}$. Choose $Z_\mathrm{eff}$ so that the energy is right:
 $$ E = -\frac{Z_\mathrm{eff}^2\,E_\mathrm{R}}{n^2} . $$ {#eq:idp-zeff}
 This is the **effective nuclear charge**. If the core covered the nucleus perfectly, it would be 1 for the last electron of a neutral atom.
 
@@ -38,7 +38,7 @@ The ionization energy of lithium is $\qty{5.392}{eV}$. Find $Z_\mathrm{eff}$ for
 *Read it.* The nucleus has the charge 3, and the electron in 2p sees almost exactly 1. For it the core is like a point. The electron in 2s sees a quarter of a charge more, because of its visits inside.
 :::
 
-The number is a summary. No place in the atom has the charge 1.26. It is an average over all places where the electron can be, and these reach from nearly 3 down to 1. The quantum defect of @eq:hyd-defect says the same in another language. There $n$ is made smaller, here $Z$ is made larger.
+The number is a summary. It does not say that the electron feels the charge 1.26 all the time. It is a kind of average over all places where the electron can be, and there it feels anything from nearly 3 down to 1. The quantum defect of @eq:hyd-defect says the same in another language. There $n$ is made smaller, here $Z$ is made larger.
 
 ## The order of filling
 
@@ -78,7 +78,7 @@ Iron has 26 electrons. (a) Write down its configuration. (b) How many electrons 
 How good is a mean field? For the last electron of sodium the calculation behind @fig:idp-screened gives $\qty{5.14}{eV}$, and the measured value is $\qty{5.14}{eV}$ too. For 3p and 3d it gives 3.05 and 1.52, against measured 3.04 and 1.52. For argon it gives 14.5 in place of $\qty{15.8}{eV}$. So it is a good picture, and not a perfect one. It leaves out that electrons avoid each other from moment to moment. For exact work this is added step by step, and volume C1 shows how.
 
 ::: check chk:idp-screening
-1. One electron of an argon atom ($Z = 18$) happens to be far outside. Which charge does it feel? And which one very close to the nucleus?
+1. One electron of an argon atom ($Z = 18$) happens to be far outside. Which charge does it feel? And which one close to the nucleus?
 2. The last electron of potassium is in 4s and bound with $\qty{4.34}{eV}$. Find $Z_\mathrm{eff}$.
 3. Write down the configuration of phosphorus, $Z = 15$. How many of its electrons have no partner?
 :::

@@ -3565,6 +3565,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the pressure of the electrons'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the rate of precession in longitude; $\bar p$ its mean over a span of years'
@@ -5272,6 +5275,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the exchange part of the repulsion'
       # R1 Special Relativity, chapter 8
       - scope: R1/08-energy-and-momentum
         meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
@@ -7207,6 +7213,9 @@ symbols:
     meaning: the Jacobian determinant of a change of coordinates
     volume: F3
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the repulsion of two clouds of charge'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the matrix of the derivatives of a map of the phase plane'
@@ -9502,6 +9511,10 @@ symbols:
     macro: 'Z_\mathrm{eff}'
     meaning: 'the effective charge number that the outer electron feels'
     volume: Q1
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the effective nuclear charge'
   - latex: 'E_\mathrm{ph}'
     macro: 'E_\mathrm{ph}'
     meaning: 'the energy of a photon'
@@ -9804,6 +9817,9 @@ symbols:
     meaning: 'the number of electrons in each cubic metre'
     volume: A1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the number of free electrons per volume'
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the extraordinary index of a crystal'
@@ -10619,6 +10635,14 @@ symbols:
   - latex: 'g(d)'
     macro: 'g(d)'
     meaning: 'the number of pairs at the distance $d$, divided by the number from chance'
+    volume: Q2
+  - latex: 'Z(r)'
+    macro: 'Z(r)'
+    meaning: 'the charge that an electron feels at the distance $r$'
+    volume: Q2
+  - latex: 'E_\mathrm{F}'
+    macro: 'E_\mathrm{F}'
+    meaning: 'the highest filled level, the Fermi energy'
     volume: Q2
   - latex: '\hat{P}_{\mathbf{n}}'
     macro: '\hat{P}_{\mathbf{n}}'

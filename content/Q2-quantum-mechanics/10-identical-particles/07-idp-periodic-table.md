@@ -6,7 +6,7 @@ In 1869 Dmitri Mendeleev put the elements in order, because their chemistry come
 
 ## Where a row ends
 
-Go along @eq:idp-filling and look for the large steps. From 1s to 2s is a large step, because the electron must go to the next shell. From 2s to 2p is a small one. From 2p to 3s is a large one again. After that the pattern stays the same: the large step always comes after a p level, just before the next s level. The states between two large steps make one row.
+Go along @eq:idp-filling and look for the large steps. From 1s to 2s is a large step, because the electron must go to the next shell. From 2s to 2p is a small one. From 2p to 3s is a large one again. After that the pattern stays the same: the large step always comes after a p level, right before the next s level. The states between two large steps make one row.
 
 | Row | Levels | Places | Last element |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ The table of the elements in its long form. Each block has the width of its leve
 
 Now look at the opening picture again (@fig:idp-opening). Along a row the electrons go into the same shell. They are all at about the same distance, so they screen each other badly. With each step the nucleus gets one more proton, and most of it is felt. So the ionization energy climbs along a row. At the end the shell is full. The next electron must start a new shell, far outside, and a complete core covers all the nucleus but about one charge. So the energy falls to a third or less in one step.
 
-This is the answer to the question of this chapter. Neon has the charge 10, and for each of its outer electrons the two in 1s cover most of two charges, and the others cover a part of the rest. Sodium has the charge 11, but its last electron sits outside ten others. By @eq:idp-zeff it sees 1.84. Lithium, sodium, potassium, rubidium and caesium all have one such electron. They give it away easily, and so they all react with water. An element one place before a noble gas has a hole in the shell, and the hole is deep. Fluorine and chlorine take an electron from nearly anybody. Put sodium and chlorine together, and you get salt.
+This is the answer to the question of this chapter. Neon has the charge 10. For each of its outer electrons, the two in 1s cover most of two charges, and the others cover a part of the rest. Sodium has the charge 11, but its last electron sits outside ten others. By @eq:idp-zeff it sees 1.84. Lithium, sodium, potassium, rubidium and caesium all have one such electron. They give it away easily, and so they all react with water. An element one place before a noble gas has a hole in the shell, and the hole is deep. Fluorine and chlorine take an electron from nearly anybody. Put sodium and chlorine together, and you get salt.
 
 The climb is not smooth. In the second row there are two small steps down.
 
