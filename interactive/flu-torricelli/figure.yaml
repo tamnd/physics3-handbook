@@ -1,0 +1,130 @@
+# S15, chapter 13, fig:flu-torricelli (04-flu-bernoulli.md, der:flu-torricelli, eq:flu-torricelli, ex:flu-hole,
+# ex:flu-jet). A round bottle 0.10 m across stands on a box. Water leaves a small hole 5.0 mm across (a choice; the
+# still gives no size) in its side, H = 0.45 m above the floor. The reader sets the starting depth h0 of the hole below
+# the surface (0.05 to 0.25 m, the top of the bottle) and the time t (0 to 100 s). At each moment the jet leaves level
+# at v = sqrt(2 g h) (eq:flu-torricelli), falls to the floor in sqrt(2 H / g) and lands R = 2 sqrt(h H) from the hole
+# (ex:flu-jet), with g = 9.81 m/s^2. The level falls at (a / A) v by continuity, with a / A = (5.0 mm / 0.10 m)^2 =
+# 1/400. The program uses the exact result of stepping this rule in small time steps:
+# sqrt(h) = sqrt(h0) - (a / A) sqrt(g / 2) t, until the level reaches the hole at t_e = (A / a) sqrt(2 h0 / g); a time
+# within 0.05 s of t_e counts as t_e, and the level stays at the hole after it. The model leaves out friction and the
+# narrowing of the jet, as the text does. The play button runs t 10 times as fast as the real bottle. The start is
+# ex:flu-jet and the still figs/S15/s15-13-torricelli.py (TOR_* of _s15_13b.py): h = 0.20 m, v = 1.98 m/s, R = 0.60 m.
+inputs:
+  - key: h0
+    label:
+      en: "Depth of the hole below the surface at the start, <var>h</var><sub>0</sub> (m)"
+      vi: "Độ sâu của lỗ dưới mặt nước lúc đầu, <var>h</var><sub>0</sub> (m)"
+    min: 0.05
+    max: 0.25
+    step: 0.01
+    start: 0.2
+  - key: t
+    label:
+      en: "Time from the start, <var>t</var> (s)"
+      vi: "Thời gian kể từ lúc đầu, <var>t</var> (s)"
+    min: 0
+    max: 100
+    step: 0.1
+    start: 0
+readout:
+  - key: t
+    label:
+      en: "Time from the start, <var>t</var>"
+      vi: "Thời gian kể từ lúc đầu, <var>t</var>"
+    unit: "s"
+    digits: 1
+  - key: h
+    label:
+      en: "Depth of the hole below the surface, <var>h</var>"
+      vi: "Độ sâu của lỗ dưới mặt nước, <var>h</var>"
+    unit: "m"
+    digits: 3
+  - key: v
+    label:
+      en: "Speed of the jet, <var>v</var> = √(2<var>g</var><var>h</var>)"
+      vi: "Tốc độ của tia nước, <var>v</var> = √(2<var>g</var><var>h</var>)"
+    unit: "m/s"
+    digits: 2
+  - key: R
+    label:
+      en: "Range on the floor, <var>R</var> = 2√(<var>h</var><var>H</var>)"
+      vi: "Tầm xa trên sàn, <var>R</var> = 2√(<var>h</var><var>H</var>)"
+    unit: "m"
+    digits: 2
+  - key: k
+    label:
+      en: "The same at every moment: <var>v</var><sup>2</sup>/<var>h</var> = 2<var>g</var>"
+      vi: "Như nhau ở mọi thời điểm: <var>v</var><sup>2</sup>/<var>h</var> = 2<var>g</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: tf
+    label:
+      en: "Time for the water to fall to the floor, √(2<var>H</var>/<var>g</var>)"
+      vi: "Thời gian nước rơi xuống sàn, √(2<var>H</var>/<var>g</var>)"
+    unit: "s"
+    digits: 3
+  - key: u
+    label:
+      en: "Speed at which the level falls, (<var>a</var>/<var>A</var>)<var>v</var>"
+      vi: "Tốc độ hạ của mực nước, (<var>a</var>/<var>A</var>)<var>v</var>"
+    unit: "mm/s"
+    digits: 2
+  - key: te
+    label:
+      en: "Time when the level reaches the hole"
+      vi: "Thời điểm mực nước hạ tới lỗ"
+    unit: "s"
+    digits: 1
+# The say tells four cases apart: the start (t = 0); the level falling, while h is at least 0.001 m; the last
+# millimetre, where h and v round to zero at the shown digits; and the level at the hole. Every number in a say is a
+# value of the model.
+say:
+  start:
+    en: "The water stands {h} m above the hole. The jet leaves at v = {v} m/s and lands R = {R} m away. Press play: the level falls, the speed falls, and the jet lands closer."
+    vi: "Mặt nước cao hơn lỗ {h} m. Tia nước ra khỏi lỗ với v = {v} m/s và chạm sàn cách {R} m. Hãy bấm chạy: mực nước hạ, tốc độ giảm, và tia nước chạm sàn gần hơn."
+  fall:
+    en: "The level fell to h = {h} m, so the speed fell to {v} m/s, and the jet lands closer, {R} m away. v²/h stays {k} m/s², which is 2g. So half the depth gives the speed divided by √2."
+    vi: "Mực nước hạ còn h = {h} m, nên tốc độ giảm còn {v} m/s, và tia nước chạm sàn gần hơn, cách {R} m. Tỉ số v²/h vẫn là {k} m/s², tức 2g. Vì thế độ sâu chỉ còn một nửa thì tốc độ chỉ còn 1/√2."
+  low:
+    en: "The level is less than 1 mm above the hole, so the jet is almost gone. At {te} s the level reaches the hole, and the jet stops."
+    vi: "Mặt nước chỉ còn cao hơn lỗ chưa tới 1 mm, nên tia nước gần như không còn. Lúc {te} s, mực nước hạ tới lỗ, và tia nước ngừng chảy."
+  empty:
+    en: "After {te} s the level reached the hole. Then h = 0, so v = 0, and the jet stops. As the level fell, the jet landed closer and closer."
+    vi: "Sau {te} s, mực nước hạ tới lỗ. Khi đó h = 0, nên v = 0, và tia nước ngừng chảy. Mực nước càng hạ, tia nước chạm sàn càng gần."
+checks:
+  # the start, ex:flu-hole and ex:flu-jet: h = 0.20 m, v = 1.98 m/s, R = 0.60 m; the fall takes 0.303 s
+  - in: {}
+    out: {t: 0.0, h: 0.19999999999999998, v: 1.9809088823063012, R: 0.6, k: 19.619999999999997, tf: 0.3028912664076913, u: 4.952272205765753, te: 80.77100437538436, say: start}
+  # half the depth gives the speed divided by sqrt 2: 1.9809 / 1.4007 = 1.4142
+  - in: {h0: 0.1}
+    out: {h: 0.1, v: 1.4007141035914503, R: 0.42426406871192857, k: 19.62, te: 57.113724917082585, say: start}
+  # the ends of the starting depth
+  - in: {h0: 0.25}
+    out: {h: 0.25, v: 2.2147234590350102, R: 0.6708203932499369, u: 5.536808647587525, te: 90.30472819714619, say: start}
+  - in: {h0: 0.05}
+    out: {h: 0.049999999999999996, v: 0.9904544411531506, R: 0.3, te: 40.38550218769218, say: start}
+  # the level falls, the speed falls, the jet lands closer; v^2 / h stays 2 g = 19.62 m/s^2 at every moment
+  - in: {t: 20}
+    out: {t: 20, h: 0.11321705588468495, v: 1.4904088823063015, R: 0.4514318338270274, k: 19.62, u: 3.7260222057657533, say: fall}
+  - in: {t: 40}
+    out: {h: 0.05095911176936986, v: 0.9999088823063013, R: 0.30286366765405476, k: 19.619999999999997, say: fall}
+  - in: {t: 60}
+    out: {h: 0.013226167654054802, v: 0.5094088823063014, R: 0.1542955014810822, k: 19.620000000000005, say: fall}
+  - in: {t: 75}
+    out: {h: 0.0010209908175685006, v: 0.14153388230630143, k: 19.620000000000005, say: fall}
+  - in: {h0: 0.05, t: 30}
+    out: {h: 0.0033065419135137005, v: 0.2547044411531507, R: 0.0771477507405411, k: 19.620000000000005, say: fall}
+  # the last millimetre
+  - in: {t: 76}
+    out: {h: 0.0006978123618027461, v: 0.11700888230630134, k: 19.62, say: low}
+  - in: {t: 80.7}
+    out: {t: 80.7, h: 1.545572037053733e-07, v: 0.0017413823063013544, say: low}
+  # the jet stops when h = 0, at t_e = (A / a) sqrt(2 h0 / g)
+  - in: {t: 80.8}
+    out: {t: 80.77100437538436, h: 0.0, v: 0.0, R: 0.0, k: 19.62, u: 0.0, say: empty}
+  - in: {t: 100}
+    out: {t: 80.77100437538436, h: 0.0, v: 0.0, R: 0.0, say: empty}
+  - in: {h0: 0.25, t: 100}
+    out: {t: 90.30472819714619, h: 0.0, v: 0.0, R: 0.0, say: empty}
+  - in: {h0: 0.05, t: 100}
+    out: {t: 40.38550218769218, h: 0.0, v: 0.0, R: 0.0, say: empty}
