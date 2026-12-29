@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/07-noise/solutions.md
-source_hash: "373298e2"
+source_hash: "d2d6d940"
 translator: agent
 reviewed_by: ""
 ---
@@ -203,4 +203,114 @@ Một phép lấy trung bình trong $\qty{1}{ms}$ có băng thông nhiễu $\qty
 (b) Suất điện động tỉ lệ với diện tích: $\qty{1}{cm^2}$ là một phần trăm, nên giá trị đỉnh còn $\qty{0.016}{\mu V}$.
 
 (c) Dòng điện là $2\pi fCV = 2\pi \times \qty{50}{Hz} \times \qty{0.1}{pF} \times \qty{230}{V} = \qty{7.2}{nA}$, và vào $\qty{1}{MΩ}$ nó cho $\qty{7.2}{mV}$. Xoắn dây không giúp gì, vì đường này không cần vòng nào. Một màn chắn hoặc một tổng trở thấp hơn thì giúp được.
+:::
+
+::: answer exr:nse-feedback-noise
+(a), (b) và (c) Xem lời giải. (d) $\qty{8.0}{nV/Hz^{1/2}}$ từ vi mạch, $\qty{4.0}{nV/Hz^{1/2}}$ từ các điện trở, $\qty{3.0}{pV/Hz^{1/2}}$ từ nhiễu dòng điện; tổng cộng $\qty{8.9}{nV/Hz^{1/2}}$.
+:::
+
+::: solution exr:nse-feedback-noise
+(a) Khi đầu vào nối đất, hồi tiếp giữ đầu vào đảo ở 0 V. Khi đó cả hai đầu của $R_\mathrm{g}$ đều ở 0 V, nên không có dòng điện nào chạy trong nó. Cũng không có dòng điện nào chạy trong $R_\mathrm{f}$, vì đầu vào không nhận dòng nào. Khi đó một nguồn nối tiếp với $R_\mathrm{f}$ hiện ra nguyên vẹn ở đầu ra: hệ số khuếch đại bằng 1.
+
+(b) Nguồn $e_\mathrm{g}$ nối tiếp với $R_\mathrm{g}$ đẩy một dòng điện $e_\mathrm{g}/R_\mathrm{g}$ qua nó. Dòng điện ấy chạy tiếp qua $R_\mathrm{f}$, và đầu ra dịch đi $e_\mathrm{g}R_\mathrm{f}/R_\mathrm{g}$.
+
+(c) Quy về đầu vào, hai nguồn trở thành $e_\mathrm{f}/G = e_\mathrm{f}R_\mathrm{g}/(R_\mathrm{f} + R_\mathrm{g})$ và $e_\mathrm{g}R_\mathrm{f}/(R_\mathrm{g}G) = e_\mathrm{g}R_\mathrm{f}/(R_\mathrm{f} + R_\mathrm{g})$. Với $e_\mathrm{f}^2 = 4k_\mathrm{B}TR_\mathrm{f}$ và $e_\mathrm{g}^2 = 4k_\mathrm{B}TR_\mathrm{g}$ trong mỗi héc, các bình phương trung bình cộng lại thành
+$$ 4k_\mathrm{B}T\,\frac{R_\mathrm{f}R_\mathrm{g}^2 + R_\mathrm{g}R_\mathrm{f}^2}{(R_\mathrm{f} + R_\mathrm{g})^2} = 4k_\mathrm{B}T\,\frac{R_\mathrm{f}R_\mathrm{g}}{R_\mathrm{f} + R_\mathrm{g}} , $$
+nhiễu Johnson của hai điện trở mắc song song.
+
+(d) Dòng điện $i_\mathrm{n}$ không thể chạy trong $R_\mathrm{g}$, vốn có 0 V giữa hai đầu, nên nó chạy trong $R_\mathrm{f}$. Đầu ra dịch đi $i_\mathrm{n}R_\mathrm{f}$, và quy về đầu vào thì đó là $i_\mathrm{n}R_\mathrm{f}/G = i_\mathrm{n}R_\mathrm{f}R_\mathrm{g}/(R_\mathrm{f} + R_\mathrm{g})$. Với tầng này, $R_\mathrm{f}R_\mathrm{g}/(R_\mathrm{f} + R_\mathrm{g}) = \qty{990}{Ω}$. Các điện trở cho $\sqrt{\qty{1.62e-20}{J} \times \qty{990}{Ω}} = \qty{4.0}{nV/Hz^{1/2}}$, còn nhiễu dòng điện cho $\qty{3}{fA/Hz^{1/2}} \times \qty{990}{Ω} = \qty{3.0}{pV/Hz^{1/2}}$, quá nhỏ để tính đến. Cùng với $\qty{8.0}{nV/Hz^{1/2}}$ của vi mạch, $\sqrt{64 + 16} = \qty{8.9}{nV/Hz^{1/2}}$.
+:::
+
+::: answer exr:nse-ropt-chip
+(a) $\qty{667}{Ω}$; $F_\mathrm{min} = 1{,}19$, tức 0,75 dB. (b) 1,27 dB ở $\qty{200}{Ω}$, 2,34 dB ở $\qty{5}{kΩ}$. (c) Tốt hơn 5,5 dB.
+:::
+
+::: solution exr:nse-ropt-chip
+(a) Theo @eq:nse-ropt, $R_\mathrm{opt} = \qty{1.0}{nV/Hz^{1/2}}/\qty{1.5}{pA/Hz^{1/2}} = \qty{667}{Ω}$. Với $2k_\mathrm{B}T_0 = \qty{8.01e-21}{J}$, $F_\mathrm{min} = 1 + \qty{1.5e-21}{W/Hz}/\qty{8.01e-21}{J} = 1{,}19$, và $10\log_{10}1{,}19 = 0{,}75$ dB.
+
+(b) Ở $\qty{200}{Ω}$, $4k_\mathrm{B}T_0R_\mathrm{s} = \qty{3.20}{nV^2/Hz}$. Vi mạch cho $1{,}0^2 + 0{,}30^2 = 1{,}09$ theo cùng đơn vị, nên $F = 1 + 1{,}09/3{,}20 = 1{,}34$, tức 1,27 dB. Ở $\qty{5}{kΩ}$, nguồn cho $\qty{80.1}{nV^2/Hz}$, còn vi mạch cho $1{,}0 + 7{,}5^2 = 57{,}3$. Vậy $F = 1{,}72$, tức 2,34 dB.
+
+(c) NE5534A có nhiễu hiệu điện thế $\qty{3.5}{nV/Hz^{1/2}}$, cao hơn nhiều so với $\qty{1.8}{nV/Hz^{1/2}}$ của nguồn. Vi mạch mới, với $\qty{1.0}{nV/Hz^{1/2}}$, tốt hơn 5,5 dB ở đó. Nó trả giá cho điều ấy bằng nhiễu dòng điện, và ở $\qty{5}{kΩ}$ nó là vi mạch kém hơn trong hai vi mạch: NE5534A có 0,80 dB ở đó.
+:::
+
+::: answer exr:nse-microphone
+(a) $\qty{8.20}{nV/Hz^{1/2}}$ và $\qty{1.16}{\mu V}$ với OPA2134; $\qty{3.94}{nV/Hz^{1/2}}$ và $\qty{0.56}{\mu V}$ với NE5534A. (b) 13,2 dB và 6,8 dB. (c) $n = 6{,}6$; 0,70 dB.
+:::
+
+::: solution exr:nse-microphone
+(a) Nguồn cho $\qty{1.62e-20}{J} \times \qty{200}{Ω} = \qty{3.24}{nV^2/Hz}$, tức $\qty{1.80}{nV/Hz^{1/2}}$. Với OPA2134, $64 + 3{,}24 = 67{,}2$, có căn là $\qty{8.20}{nV/Hz^{1/2}}$; nhiễu dòng điện của nó cho ít hơn một picôvôn. Trong $\qty{20}{kHz}$, đó là $\qty{8.20}{nV/Hz^{1/2}} \times 141 = \qty{1.16}{\mu V}$. Với NE5534A, $i_\mathrm{n}R_\mathrm{s} = \qty{0.08}{nV/Hz^{1/2}}$, và $12{,}25 + 0{,}01 + 3{,}24 = 15{,}5$ cho $\qty{3.94}{nV/Hz^{1/2}}$ và $\qty{0.56}{\mu V}$.
+
+(b) Ở $T_0$, nguồn cho $\qty{3.20}{nV^2/Hz}$. Vậy $F = 1 + 64/3{,}20 = 21{,}0$ với OPA2134, tức 13,2 dB. Với NE5534A, $F = 1 + 12{,}26/3{,}20 = 4{,}83$, tức 6,8 dB.
+
+(c) Nguồn tốt nhất là $R_\mathrm{opt} = \qty{8.75}{kΩ}$, nên $n^2 = 8750/200 = 43{,}75$ và $n = 6{,}6$. Biến áp nâng tín hiệu và nhiễu Johnson của nguồn lên cùng một hệ số, nên tỉ số tín hiệu trên nhiễu của nguồn giữ nguyên. Nhưng giờ bộ khuếch đại thấy nguồn tốt nhất của nó, và @eq:nse-ropt cho $F_\mathrm{min} = 1{,}175$, tức 0,70 dB. Một biến áp thật thêm một ít tổn hao và một ít nhiễu của riêng nó.
+:::
+
+::: answer exr:nse-friis
+(a) 1,18 dB. (b) 8,0 dB. (c) 2,53 dB.
+:::
+
+::: solution exr:nse-friis
+(a) Theo tỉ số, $F_1 = 10^{0{,}1} = 1{,}259$, $G_1 = 100$ và $F_2 = 10^{0{,}8} = 6{,}31$. Vậy $F = 1{,}259 + 5{,}31/100 = 1{,}312$, tức 1,18 dB.
+
+(b) Giờ $F = 6{,}31 + 0{,}259/100 = 6{,}31$, tức 8,0 dB. Tầng ít nhiễu đến quá muộn để giúp được.
+
+(c) $F = 1{,}259 + 5{,}31/10 = 1{,}79$, tức 2,53 dB. Tầng thứ nhất chỉ quyết định nhiễu của chuỗi nếu nó ít nhiễu và hệ số khuếch đại của nó lớn. Với 20 dB, máy thu thêm 0,18 dB; với 10 dB, nó thêm 1,5 dB.
+:::
+
+::: answer exr:nse-record-length
+(a) $\qty{242}{s}$, khoảng 4 phút. (b) 0,70 %; $\qty{180}{s}$. (c) Xem lời giải.
+:::
+
+::: solution exr:nse-record-length
+(a) Một bản ghi dài $T$ có $T/\qty{1}{s}$ đoạn. Giá trị trung bình theo dải tản mát cỡ $1/\sqrt{(T/\qty{1}{s}) \times 1032}$. Đặt giá trị ấy bằng 0,0020 thì được $T/\qty{1}{s} = 1/(0{,}0020^2 \times 1032) = 242$.
+
+(b) $12{,}9\,\%/\sqrt{344} = 0{,}70$ %. Dải có một phần ba số khoảng tần số, nên bản ghi phải dài gấp ba lần, $\qty{180}{s}$.
+
+(c) Dưới khoảng $\qty{100}{Hz}$, nhiễu $1/f$ của vi mạch nâng mức nền lên, và các vạch tiếng ù đứng sát nhau. Trên vài kilôhéc, điện dung ở đầu vào cắt nhiễu của các điện trở lớn: với $\qty{1}{MΩ}$, nhiễu giảm còn một nửa ở gần $\qty{9.4}{kHz}$. Một dải rộng hơn sẽ cần hiệu chỉnh cho từng điều ấy, và độ tản mát giảm đi chẳng bao nhiêu: dải của bài thực hành đã chứa 1032 khoảng tần số.
+:::
+
+::: answer exr:nse-capacitance
+(a) $f_\mathrm{c} = \qty{10.6}{kHz}$; giá trị trung bình là 0,990. (b) $f_\mathrm{c} = \qty{1.06}{kHz}$; giá trị trung bình là 0,552. (c) Khoảng 0,4 % với $\qty{1}{MΩ}$; từ thấp 15 % tới cao 17 % với $\qty{10}{MΩ}$.
+:::
+
+::: solution exr:nse-capacitance
+(a) Giá trị trung bình là $\int_{f_1}^{f_2}\mathrm{d}f/(1 + f^2/f_\mathrm{c}^2)$ chia cho $f_2 - f_1$. Với $x = f/f_\mathrm{c}$, tích phân là $f_\mathrm{c}\int\mathrm{d}x/(1 + x^2) = f_\mathrm{c}\arctan x$ giữa hai cận của nó. Với $\qty{1}{MΩ}$ và $\qty{15}{pF}$, $f_\mathrm{c} = 1/(2\pi RC) = \qty{10.6}{kHz}$. Khi đó $\arctan 0{,}1508 - \arctan 0{,}0377 = 0{,}1120$, và giá trị trung bình là $0{,}1120 \times 10\,610/1200 = 0{,}990$.
+
+(b) Giờ $f_\mathrm{c} = \qty{1.06}{kHz}$, và dải nằm vắt qua tần số gãy. Giá trị trung bình là $(\arctan 1{,}508 - \arctan 0{,}377) \times 1061/1200 = 0{,}552$.
+
+(c) Mỗi giá trị của $k_\mathrm{B}$ là phần dư chia cho giá trị trung bình. Với $\qty{1}{MΩ}$, $\qty{12}{pF}$ cho 0,994 và $\qty{18}{pF}$ cho 0,986, nên $k_\mathrm{B}$ dịch đi khoảng 0,4 % theo mỗi chiều. Với $\qty{10}{MΩ}$, các giá trị trung bình là 0,647 và 0,472. Vậy $k_\mathrm{B}$ sẽ thấp 15 % hoặc cao 17 %. Một điện trở $\qty{10}{MΩ}$ sẽ cần biết điện dung chính xác hơn nhiều so với mức bài thực hành có thể biết.
+:::
+
+::: answer exr:nse-hidden-errors
+(a) $\qty{1.374e-23}{J/K}$, rồi 1,373 và 1,377 theo cùng đơn vị. (b) Thấp hơn giá trị chính xác 0,25 %; có.
+:::
+
+::: solution exr:nse-hidden-errors
+(a) Một đồng hồ đọc cao 0,6 % làm $K$ lớn quá 0,6 %. Mỗi mật độ tỉ lệ với $K^2$, nên nó ra cao 1,2 %, và $k_\mathrm{B}$ cũng vậy: $1{,}391/1{,}012 = 1{,}374$. Nhiệt độ thật là $\qty{294.45}{K}$, và $k_\mathrm{B}$ là độ dốc chia cho $4T$. Điều đó bớt đi 0,1 %, còn 1,373. Điện dung $\qty{17}{pF}$ nâng độ dốc lên 0,3 %, thành 1,377, tất cả tính bằng đơn vị $\qty{e-23}{J/K}$.
+
+(b) Giá trị chính xác là $\qty{1.3806e-23}{J/K}$, nên còn lại 0,25 %. Mức ấy nằm trong độ tản mát của độ dốc. Sai số lớn nhất trong ba sai số là của đồng hồ, như danh sách sai số của bài thực hành đã dự đoán.
+:::
+
+::: answer exr:nse-shot-load
+(a) Xem lời giải. (b) $\qty{500}{\mu A}$, gấp 1,8 lần, $\qty{4.0}{MHz}$; $\qty{50}{\mu A}$, gấp 18 lần, $\qty{400}{kHz}$; $\qty{0.50}{\mu A}$, gấp 1800 lần, $\qty{4.0}{kHz}$. (c) Xem lời giải.
+:::
+
+::: solution exr:nse-shot-load
+(a) Nhiễu bắn thêm $2eIR_\mathrm{L}^2 = 2eVR_\mathrm{L}$ vào mật độ ở đầu vào, còn nhiễu Johnson là $4k_\mathrm{B}TR_\mathrm{L}$. Tỉ số của chúng là $eV/(2k_\mathrm{B}T)$, trong đó không có $R_\mathrm{L}$. Ở $\qty{0.50}{V}$, tỉ số ấy bằng 9,9.
+
+(b) Nhiễu bắn là $2eVR_\mathrm{L}$, với $2eV = \qty{1.60e-19}{J}$. Với $\qty{1}{kΩ}$, đó là $\qty{160}{nV^2/Hz}$, gấp 1,8 lần mức nền, ở dòng điện $\qty{500}{\mu A}$. Với $\qty{10}{kΩ}$, đó là $\qty{1600}{nV^2/Hz}$, gấp 18 lần mức nền, ở $\qty{50}{\mu A}$. Với $\qty{1}{MΩ}$, nó gấp 1800 lần mức nền, ở $\qty{0.50}{\mu A}$. Tần số gãy $1/(2\pi R_\mathrm{L} \times \qty{40}{pF})$ là $\qty{4.0}{MHz}$, $\qty{400}{kHz}$ và $\qty{4.0}{kHz}$.
+
+(c) Với $\qty{1}{kΩ}$, nhiễu bắn đứng trên mức nền chưa tới gấp đôi, nên độ tản mát của mức nền đi vào độ dốc. Đèn LED cũng sẽ cần cho ánh sáng gấp mười lần. Với $\qty{1}{MΩ}$, tần số gãy $\qty{4.0}{kHz}$ nằm sát dải: giá trị trung bình của $|H|^2$ là 0,94, và một điện dung biết tới $\pm\qty{5}{pF}$ làm độ dốc dịch đi khoảng 1,6 %. Với $\qty{10}{kΩ}$, nhiễu bắn nằm cao hẳn trên mức nền, và tần số gãy nằm xa phía trên dải.
+:::
+
+::: answer exr:nse-ek-ratio
+(a) Xem lời giải. (b) $\qty{1.168e4}{K/V}$. (c) Cả hai đều làm nó thấp: 0,5 % do đồng hồ, 0,34 % do nhiệt kế.
+:::
+
+::: solution exr:nse-ek-ratio
+(a) Card ghi $\bar{S}/K^2$, với $\bar{S} = S_0 + 4k_\mathrm{B}TR_\mathrm{L} + 2eR_\mathrm{L}V$. Độ dốc theo $V$ là $2eR_\mathrm{L}/K^2$, và lần đo tối trừ đi mức nền là $4k_\mathrm{B}TR_\mathrm{L}/K^2$. Trong tỉ số của chúng, $e/(2k_\mathrm{B}T)$, cả $K^2$ lẫn $R_\mathrm{L}$ đều triệt tiêu. Mức nền $S_0$ lấy từ một bản ghi với cùng một chế độ đặt của card.
+
+(b) $e/k_\mathrm{B} = 2T \times (\mathrm{d}\bar{S}/\mathrm{d}V)/S_\mathrm{J} = 2 \times \qty{294.15}{K} \times \qty{3.247e-15}{V/Hz}/\qty{1.636e-16}{V^2/Hz} = \qty{1.168e4}{K/V}$.
+
+(c) Một đồng hồ đọc cao 0,5 % kéo giãn mỗi $V$, nên độ dốc theo $V$ ra thấp 0,5 %, và $e/k_\mathrm{B}$ cũng vậy. Một nhiệt kế đọc thấp $\qty{1}{K}$ làm $T$ thấp quá $1/294$, nên $e/k_\mathrm{B}$ ra thấp 0,34 %.
 :::
