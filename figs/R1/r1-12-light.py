@@ -5,10 +5,11 @@ inertial frame it runs straight while the rocket speeds up under it, so in the r
 y = Y0 - g x^2 / (2 c^2) (eq:eqv-light-drop) and meets the right wall lower by g L^2 / (2 c^2), tilted down by
 gL/c^2 (eq:eqv-light-tilt). The drawing puts the drop at DROP = 0.32 of the room; at g over L = 3 m it is
 4.9e-16 m, and the tilt 3.3e-16 rad.
-(b) A ray from a star passes the Sun at the distance b from its centre and bends toward it. The path is drawn as
-y = Y0 - (sqrt(w^2 + s^2 x^2) - w), with the slopes +-s far away. The Earth sees the star along the tangent of the
-path at the Earth, higher than the star is. The angle at the Earth is drawn about 14 degrees; past the edge of the
-Sun it is 1.75 arcseconds, of which the equivalence principle gives 0.88 (eq:eqv-sun-half).
+(b) A ray from a distant star comes in at the left edge, passes the Sun at the distance b from its centre and bends
+toward it. The path is drawn as y = Y0 - (sqrt(w^2 + s^2 x^2) - w). A dotted line carries on the first direction of
+the ray, the tangent at the left edge, and the dashed line carries the arriving ray back from the Earth. The two meet
+above the Sun at the bend theta, drawn about 33 degrees; past the edge of the Sun it is 1.75 arcseconds, of which the
+equivalence principle gives 0.88 (eq:eqv-sun-half). The star is far away, so it is seen shifted by theta too.
 """
 
 import math
@@ -43,21 +44,24 @@ def slope_b(x: float) -> float:
     return -S * S * x / math.sqrt(W * W + S * S * x * x)
 
 
-YE = ray_b(XE)
+YE, Y_IN = ray_b(XE), ray_b(-XE)
 Y_SEEN = YE - slope_b(XE) * 2 * XE      # the tangent at the Earth, carried back to x = -XE
-ANGLE = math.degrees(math.atan(-slope_b(XE)))
-assert 13 < ANGLE < 18 and Y_SEEN > ray_b(-XE) + 0.8
+Y_ON = Y_IN + slope_b(-XE) * 2 * XE     # the first direction, carried on to x = XE
+Y_MEET = Y_IN + slope_b(-XE) * XE       # the two tangents meet at x = 0, by symmetry
+THETA = 2 * math.degrees(math.atan(slope_b(-XE)))
+assert 30 < THETA < 36 and abs(Y_SEEN - Y_ON) < 1e-12 and Y_MEET > YB + 0.15
 
 ALT = ("Two drawings side by side, not to scale. The first is a rocket drawn as a wide rectangle with a flame "
        "below it and an arrow g pointing up beside it. A lamp on the left wall sends a ray to the right. A dashed "
        "level line shows the straight path, and the accent ray curves down below it and meets the right wall "
        "lower. A dimension above the rocket gives its width L, a dimension at the right wall gives the drop g L "
        "squared over 2 c squared, and an angle alpha at the right wall marks the tilt of the ray. The second shows "
-       "the Sun as a circle in the middle, a star at the left and the Earth at the right. The accent ray from the "
-       "star rises a little, passes just above the Sun at the distance b from its centre, bends down and reaches "
-       "the Earth. A dashed line from the Earth along the arriving ray, carried back, ends at an open star higher "
-       "up, where the star is seen. A dotted line from the Earth to the true star and the dashed line make an "
-       "angle theta at the Earth.")
+       "the Sun as a circle in the middle and the Earth at the right. The accent ray comes in at the left edge from "
+       "a distant star, rises a little, passes just above the Sun at the distance b from its centre, bends down "
+       "and reaches the Earth. A dotted line carries the first direction of the ray on past the Sun. A dashed "
+       "line from the Earth along the arriving ray, carried back, ends at an open star at the upper left, the "
+       "direction in which the star is seen. The dotted and the dashed line cross above the Sun, and the angle "
+       "theta between them is the bend. The star is far away, so it is seen shifted by theta too.")
 
 
 def star(c, p, hollow=False):
@@ -93,13 +97,12 @@ def light(a, b):
     b.path(pts[:-4], color="accent", width=style.CURVE)
     b.arrow(pts[-5], pts[-1], color="accent", width=style.CURVE)
     b.path([(XE, YE), (-XE, Y_SEEN)], color="ink", width=style.CONSTR, dash="dashed")
-    b.path([(XE, YE), (-XE, YE)], color="muted", width=style.GRID, dash="dotted")
-    star(b, (-XE, ray_b(-XE)))
+    b.path([(-XE, Y_IN), (XE, Y_ON)], color="muted", width=style.CONSTR, dash="dotted")
     star(b, (-XE, Y_SEEN), hollow=True)
-    b.text((-XE, ray_b(-XE)), "star", pos="below", gap=5)
-    b.text((-XE, Y_SEEN), "seen here", pos="above right", gap=4)
+    b.text((-XE, Y_IN), "from a distant star", pos="below right", gap=4)
+    b.text((-XE, Y_SEEN), "seen in this direction", pos="above right", gap=4)
     b.point((XE, YE), r=2.6, color="ink")
     b.text((XE, YE), "Earth", pos="below", gap=5)
-    b.angle((XE, YE), (XE - 1.0, Y_SEEN - (Y_SEEN - YE) * (2 * XE - 1.0) / (2 * XE)), (XE - 1.0, YE),
-            label=r"\theta", r=34)
+    # the arc runs anticlockwise from the second point to the third: from the arriving ray to the first direction
+    b.angle((0.0, Y_MEET), (XE, YE), (XE, Y_ON), label=r"\theta", r=34)
     b.caption = "past the Sun"

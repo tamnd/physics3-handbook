@@ -17,7 +17,7 @@ The first caesium clock of the GPS program flew on the satellite NTS-2 in 1977. 
 :::
 
 ::: note {for=history}
-The expeditions of 1919 took three sets of plates [@dyson1920]. The lens of 4 inches at Sobral gave 1.98 arcseconds, and the plates of Principe, taken through cloud, gave 1.61. The large astrographic lens at Sobral gave 0.93. The Sun had warmed its mirror, and the images of its stars were blurred and changed in scale. Dyson, Eddington and Davidson gave those plates little weight. Without them, the two other sets lie near 1.75 arcseconds and far from the half value.
+The expeditions of 1919 took three sets of plates [@dyson1920]. The lens of 4 inches at Sobral gave 1.98 arcseconds, and the plates of Principe, taken through cloud, gave 1.61. The large astrographic lens at Sobral gave 0.93. Its star images were blurred, and the authors put this down to the heat of the Sun on its mirror. They could not say whether the heat had also changed the scale of the plates, and they gave those plates little weight. The other two sets lie 9 and 2.4 probable errors above the half value, and 2 and 0.5 from 1.75 arcseconds. Eddington's conclusions have been examined again since [@will2014].
 :::
 
 ## Where it goes

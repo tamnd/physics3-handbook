@@ -268,7 +268,7 @@ Put $x = b\tan u$, so that $dx = b\,du/\cos^2 u$ and $b^2 + x^2 = b^2/\cos^2 u$.
 
 (b) The mass cancels, as for every body that falls by Newton's law. Light of any colour, or a particle of any mass, gets the same bend.
 
-(c) By energy, $\tfrac{1}{2}v^2 - GM/b = \tfrac{1}{2}c^2$ at the point nearest the Sun. So $v^2 = c^2(1 + 2GM/(c^2 b))$, and $v$ exceeds $c$ by the fraction $GM/(c^2 b) = 1476/(6.957 \times 10^8) = 2.1 \times 10^{-6}$. The change of speed alters the bend only by a part of this order, so the approximation is good. By Newton's mechanics the particle would move faster than light near the Sun, which relativity forbids. Johann von Soldner found the half value in this way in 1803 [@will2014].
+(c) By energy, $\tfrac{1}{2}v^2 - GM/b = \tfrac{1}{2}c^2$ at the point nearest the Sun. So $v^2 = c^2(1 + 2GM/(c^2 b))$, and $v$ exceeds $c$ by the fraction $GM/(c^2 b) = 1476/(6.957 \times 10^8) = 2.1 \times 10^{-6}$. The change of speed alters the bend only by a part of this order, so the approximation is good. By Newton's mechanics the particle would move faster than light near the Sun, which relativity forbids. Johann von Soldner found the half value in this way, in a paper published in the first years of the nineteenth century [@will2014].
 :::
 
 ::: answer exr:eqv-fall-time

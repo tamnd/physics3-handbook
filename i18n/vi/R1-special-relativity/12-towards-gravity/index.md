@@ -1,7 +1,7 @@
 ---
 title: Hướng tới hấp dẫn
 source: content/R1-special-relativity/12-towards-gravity/index.md
-source_hash: "948db564"
+source_hash: "9e5899ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm 1907, hai năm sau bài báo về thuyết tương đối, Einstein đặt 
 
 Câu trả lời là một đồng hồ ở trên cao chạy nhanh hơn. Trên một tháp cao \qty{22.5}{m}, độ chênh lệch vào khoảng 2,5 phần $10^{15}$. Năm 1960, Pound và Rebka đo được nó bằng tia gamma. Với các đồng hồ của GPS, ở độ cao \qty{20000}{km}, nó bằng \qty{46}{\micro s} mỗi ngày. Tốc độ của chúng lấy lại \qty{7}{\micro s} mỗi ngày, và hệ thống hiệu chỉnh phần còn lại; nếu không, mỗi vị trí sẽ lệch tới vài kilômét chỉ sau một ngày.
 
-Một vật chuyển động thế nào nếu gia tốc kế của nó luôn chỉ cùng một giá trị? Hấp dẫn có làm thay đổi nhịp của một đồng hồ không, và thay đổi bao nhiêu? Ảnh hưởng của tốc độ và của độ cao cộng lại thế nào với một đồng hồ trên quỹ đạo? Chương này trả lời các câu hỏi đó. Chương theo dõi một tên lửa có gia tốc riêng không đổi, và phát biểu nguyên lí tương đương cho ánh sáng và đồng hồ. Chương tìm độ dịch tần số của ánh sáng khi leo lên một tháp, và nhịp của một đồng hồ trên một quỹ đạo bất kì.
+Một vật chuyển động thế nào nếu gia tốc kế của nó luôn chỉ cùng một giá trị? Hấp dẫn có làm thay đổi nhịp của một đồng hồ không, và thay đổi bao nhiêu? Ảnh hưởng của tốc độ và của độ cao cộng lại thế nào với một đồng hồ trên quỹ đạo? Chương này trả lời các câu hỏi đó. Chương theo dõi một tên lửa có gia tốc riêng không đổi, và phát biểu nguyên lí tương đương cho ánh sáng và đồng hồ. Chương tìm độ dịch tần số của ánh sáng khi leo lên một tháp, và nhịp của một đồng hồ trên một quỹ đạo bất kì. Sau đó chương uốn cong ánh sáng, bước sang không thời gian cong, và thả một chiếc điện thoại rơi.
 
 Chương này dùng tên lửa của @sec:lrt-rapidity, phép cộng vận tốc (@eq:lrt-add-across), hệ số Doppler ở tốc độ thấp (@eq:dop-series) và nhịp của một đồng hồ chuyển động chậm (@eq:pst-gamma-small). Từ M1, chương dùng gia tốc riêng (@sec:accelerometer), nguyên lí tương đương (@sec:einstein-box) và hấp dẫn của Trái Đất.
 
@@ -28,7 +28,10 @@ Sau chương này bạn có thể:
 - mô tả một vật có gia tốc riêng không đổi, đường hypebol và chân trời của nó, và tìm các thời gian và khoảng cách của nó;
 - phát biểu nguyên lí tương đương cho ánh sáng và đồng hồ, và cho biết nó đúng ở đâu;
 - tính độ dịch tần số của ánh sáng giữa hai độ cao, và nhịp của các đồng hồ ở hai độ cao;
-- cộng ảnh hưởng của tốc độ và của độ cao lên một đồng hồ trên quỹ đạo, và tìm ra \qty{38}{\micro s} mỗi ngày của GPS.
+- cộng ảnh hưởng của tốc độ và của độ cao lên một đồng hồ trên quỹ đạo, và tìm ra \qty{38}{\micro s} mỗi ngày của GPS;
+- tìm độ uốn của ánh sáng trong một tên lửa và khi đi qua một ngôi sao, và cho biết vì sao nguyên lí tương đương chỉ cho một nửa độ uốn đo được;
+- giải thích vì sao lực thủy triều dẫn tới một không thời gian cong;
+- đo $g$ từ các lần rơi của một chiếc điện thoại, và đọc gia tốc kế của nó khi rơi tự do.
 
 ## Bạn đã sẵn sàng chưa?
 

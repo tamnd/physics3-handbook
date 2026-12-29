@@ -13,7 +13,7 @@ title: Summary
 - In a rocket of proper acceleration $g$, a ray sent level falls along the parabola $y = gx^2/(2c^2)$ and turns by $g/c^2$ for each metre. On the Earth light bends in the same way.
 - Added along the path, the equivalence principle bends a ray that passes a star at the distance $b$ by $2GM/(c^2b)$, 0.875 arcsecond at the edge of the Sun. General relativity gives twice as much, 1.75 arcseconds. The eclipse of 1919 gave 1.98 and 1.61, with probable errors of 0.12 and 0.30. Radio telescopes confirm the full value to 2 parts in $10^4$.
 - The other half comes from the curvature of space, which a slow body hardly feels. A particle at $c$ that obeys Newton's mechanics gives the half value too.
-- Tides cannot be removed by any frame. Balls side by side fall toward each other as paths that start parallel meet on a sphere. Small freely falling frames are flat patches of a curved spacetime, the subject of R2. A free body moves on the straightest world line, which has the longest proper time.
+- Tides cannot be removed by any frame. Balls side by side fall toward each other as paths that start parallel meet on a sphere. Small freely falling frames are flat patches of a curved spacetime, the subject of R2. A free body moves on the straightest world line, whose proper time is longer than on any nearby path.
 - A phone reads $g$ at rest and nearly zero while it falls, on the way up too. The times of its falls give $g$; the simulated drops give \qty{9.76}{m/s^2} with the uncertainty \qty{0.06}{m/s^2}, about 1 per cent low from the air.
 
 ## Symbols

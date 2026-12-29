@@ -13,7 +13,7 @@ A clock higher in a field of gravity runs fast against a lower clock, by $gh/c^2
 :::
 
 ::: misconception mis:eqv-light-mass (Gravity bends light only because light has mass)
-Light has no mass. In a rocket a ray bends because the floor speeds up under a straight ray, and no mass enters (@sec:eqv-r2). A particle with any mass that moves at $c$ by Newton's mechanics bends by the same angle, since the mass cancels. That angle is half of the measured bend, and the other half comes from the curvature of space (@sec:eqv-half).
+The idea comes from Newton's law of gravity, whose force has the mass in it. But light has no mass. In a rocket a ray bends because the floor speeds up under a straight ray, and no mass enters (@sec:eqv-r2). A particle with any mass that moves at $c$ by Newton's mechanics bends by the same angle, since the mass cancels. That angle is half of the measured bend, and the other half comes from the curvature of space (@sec:eqv-half).
 :::
 
 ::: misconception mis:eqv-gps-speed (The relativity correction of GPS is only for the speed of the satellites)

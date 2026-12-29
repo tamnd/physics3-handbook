@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/12-towards-gravity/exercises.md
-source_hash: "9ea15da9"
+source_hash: "ce884ae2"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,4 +58,32 @@ Một vệ tinh địa tĩnh bay vòng ở khoảng cách \qty{42164}{km} tới 
 
 ::: exercise exr:eqv-thrown-clock {level=3 kind=derivation}
 Một đồng hồ được ném thẳng lên với tốc độ \qty{10}{m/s} và được bắt lại ở cùng độ cao khi nó rơi xuống. Bỏ qua không khí. (a) Dùng @eq:eqv-clock-rate và @eq:pst-gamma-small để chứng tỏ rằng, so với một đồng hồ ở lại độ cao của cú ném, đồng hồ được ném nhanh hơn $\frac{1}{c^2}\int_0^T \left( gh - \tfrac{1}{2}v^2 \right) dt$ trong thời gian bay $T$. (b) Chứng tỏ rằng tích phân cho phần nhanh hơn $u^3/(3gc^2)$ đối với cú ném với tốc độ $u$, và tính nó. (c) Đồng hồ được ném rơi tự do. Theo nguyên lí tương đương, đồng hồ nào là đồng hồ quán tính? Hãy so sánh với cặp sinh đôi của Chương 6.
+:::
+
+## Ánh sáng và không thời gian cong
+
+::: exercise exr:eqv-earth-light {level=1 kind=computation}
+Một tia sáng đi sát mặt đất. Lấy $GM_E = \qty{3.986e14}{m^3/s^2}$ và $R = \qty{6371}{km}$. (a) Tìm độ uốn của nó theo @eq:eqv-sun-half. (b) Thuyết tương đối rộng cho độ uốn bao nhiêu?
+:::
+
+::: exercise exr:eqv-jupiter {level=2 kind=computation}
+Lấy $GM = \qty{1.26687e17}{m^3/s^2}$ cho Sao Mộc và bán kính của nó là \qty{71492}{km}. (a) Theo @eq:eqv-sun-half, tìm độ uốn của một tia sáng đi sát Sao Mộc. (b) Tìm độ uốn theo thuyết tương đối rộng, tính bằng mili giây cung. (c) Ở khoảng cách nào tới tâm Mặt Trời thì độ uốn do Mặt Trời theo thuyết tương đối rộng cũng bằng như vậy? Hãy tính theo bán kính Mặt Trời, với số liệu của @ex:eqv-sun-light.
+:::
+
+::: exercise exr:eqv-ball-pair {level=2 kind=computation}
+Hai quả bóng nhỏ treo cạnh nhau, cách nhau \qty{1.00}{m}, và được thả cùng lúc. Chúng rơi \qty{20.0}{m}. Lấy $g = \qty{9.81}{m/s^2}$ và lấy $R = \qty{6371}{km}$ làm khoảng cách tới tâm Trái Đất, và bỏ qua không khí. (a) Mỗi quả bóng rơi thẳng về phía tâm Trái Đất. Dùng tam giác đồng dạng, tìm xem ở cuối lần rơi hai quả bóng gần nhau hơn bao nhiêu. (b) Lực hút lên mỗi quả bóng có một phần nhỏ hướng về quả kia. Tìm gia tốc của một quả bóng hướng về quả kia. Từ gia tốc ấy và thời gian rơi, tìm lại độ thay đổi của khoảng cách. (c) Chứng tỏ rằng hai cách cho cùng kết quả với mọi độ cao rơi nhỏ so với $R$.
+:::
+
+::: exercise exr:eqv-corpuscle {level=3 kind=derivation}
+Một hạt có khối lượng $m$ đi ngang qua Mặt Trời theo cơ học Newton. Ở xa Mặt Trời, nó chuyển động với tốc độ $c$, dọc theo một đường thẳng cách tâm Mặt Trời một khoảng $b$. (a) Đường đi của nó gần như thẳng, với tốc độ $c$. Tìm động lượng theo phương ngang mà lực hút của Mặt Trời truyền cho nó, dưới dạng một tích phân theo thời gian. Tính tích phân, và chứng tỏ rằng độ uốn là $2GM/(c^2 b)$, giống @eq:eqv-sun-half. (b) Độ uốn có phụ thuộc vào $m$ không? (c) Dùng năng lượng, tìm tốc độ của hạt tại điểm gần Mặt Trời nhất, với một tia đi sát Mặt Trời. Coi tốc độ dọc đường đi bằng $c$ có phải là một gần đúng tốt không?
+:::
+
+## Bài thực hành
+
+::: exercise exr:eqv-fall-time {level=1 kind=computation}
+Trong @lab:eqv-fall, điện thoại rơi từ độ cao \qty{0.80}{m}. (a) Tìm thời gian rơi, bỏ qua không khí. (b) Với 200 lần đọc mỗi giây, có bao nhiêu số đọc nằm trong khoảng thời gian ấy? (c) Với $k = \qty{0.0375}{/m}$ như ở @sec:eqv-free-fall-lab, điện thoại chỉ bao nhiêu ở cuối lần rơi?
+:::
+
+::: exercise exr:eqv-toss {level=2 kind=computation}
+Ở bước cuối của @lab:eqv-fall, điện thoại được tung lên \qty{20}{cm} và được bắt lại ở độ cao nơi nó rời tay. (a) Nó ở trên không bao lâu? (b) Nó rời tay với tốc độ bao nhiêu? Khi đó nó chỉ bao nhiêu, với $k = \qty{0.0375}{/m}$? (c) Lúc đi lên, điện thoại chuyển động lên trên và chậm dần, vậy mà nó chỉ gần bằng không. Hãy giải thích vì sao, và cho biết số chỉ nhỏ ấy hướng về phía nào lúc đi lên và lúc đi xuống.
 :::
