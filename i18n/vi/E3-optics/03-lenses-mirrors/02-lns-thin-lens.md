@@ -41,7 +41,7 @@ Một thấu kính bằng thủy tinh crown, có $n = 1{,}52$, có một mặt p
 
 Vì sao người làm kính nói tới điôp chứ không nói tới tiêu cự? Thấu kính bẻ tia càng mạnh thì tiêu cự càng ngắn, nên họ dùng nghịch đảo của tiêu cự. **Độ tụ** của thấu kính là
 $$ P = \frac{1}{f} , $$ {#eq:lns-power}
-đo bằng điôp, $\mathrm{D} = \mathrm{m}^{-1}$. Thấu kính có $f = \qty{0.25}{m}$ có $P = +4{,}0\ \mathrm{D}$, và thấu kính phẳng lồi của @ex:lns-plano-convex có $+10{,}4\ \mathrm{D}$. Thấu kính phân kì có độ tụ âm. Đơn kính thuốc được ghi theo điôp. Kính đọc sách $+2{,}5\ \mathrm{D}$ có $f = \qty{0.40}{m}$, còn kính của người cận thị có độ tụ âm.
+đo bằng điôp, $\mathrm{D} = \mathrm{m}^{-1}$. Thấu kính có $f = \qty{0.25}{m}$ có $P = +4{,}0\ \mathrm{D}$, và thấu kính phẳng lồi của @ex:lns-plano-convex có $+10{,}4\ \mathrm{D}$. Thấu kính phân kì có độ tụ âm. Đơn kính thuốc được ghi theo điôp. Kính lão $+2{,}5\ \mathrm{D}$ có $f = \qty{0.40}{m}$, còn kính của người cận thị có độ tụ âm.
 
 Độ tụ còn có một ưu điểm nữa: độ tụ của các thấu kính mỏng ghép sát nhau thì cộng lại. Thấu kính thứ nhất tạo ảnh tại $s_1$, với $1/s_\mathrm{o} + 1/s_1 = P_1$. Ảnh đó là vật ảo của thấu kính thứ hai, với $s_\mathrm{o} = -s_1$, nên $-1/s_1 + 1/s_\mathrm{i} = P_2$. Tổng là
 $$ \frac{1}{s_\mathrm{o}} + \frac{1}{s_\mathrm{i}} = P_1 + P_2 . $$ {#eq:lns-contact}

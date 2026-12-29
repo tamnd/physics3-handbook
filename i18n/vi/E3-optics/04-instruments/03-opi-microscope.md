@@ -1,7 +1,7 @@
 ---
 title: Kính hiển vi
 source: content/E3-optics/04-instruments/03-opi-microscope.md
-source_hash: "ba32f829"
+source_hash: "7729d9ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Riêng số bội giác lớn có cho thấy nhiều chi tiết hơn không? Kh�
 $$ \mathrm{NA} = n \sin\alpha , $$ {#eq:opi-na}
 cùng đại lượng như với sợi quang ở @sec:rfr-fibres. Vật kính khô ghi $40\times$ thường có $\mathrm{NA} = 0{,}65$. Nó nhận hình nón có nửa góc ở đỉnh $40{,}5^\circ$ trong không khí.
 
-Trong không khí $n = 1$, nên khẩu độ số nhỏ hơn 1. Phản xạ toàn phần làm giới hạn này tệ hơn, vì có một lá kính mỏng với $n = 1{,}52$ đậy trên vật. Tia gặp mặt trên của lá kính dưới góc lớn hơn $41{,}1^\circ$ so với pháp tuyến không ló ra không khí được (@sec:rfr-tir). Một giọt dầu có chiết suất gần bằng chiết suất thủy tinh xóa đi mặt phân cách này. Các tia khi đó đi thẳng vào vật kính. Vật kính nhúng dầu đạt $\mathrm{NA} = 1{,}25$ hoặc hơn. Trong dầu chiết suất 1,515, đó là hình nón có nửa góc ở đỉnh $55{,}6^\circ$. Ở phần sau của chương, khẩu độ số cũng quyết định chi tiết nhỏ nhất mà kính hiển vi cho thấy.
+Trong không khí $n = 1$, nên khẩu độ số nhỏ hơn 1. Phản xạ toàn phần làm giới hạn này tệ hơn, vì có một lá kính mỏng với $n = 1{,}52$ đậy trên vật. Tia gặp mặt trên của lá kính dưới góc lớn hơn $41{,}1^\circ$ so với pháp tuyến không ló ra không khí được (@sec:rfr-tir). Một giọt dầu có chiết suất gần bằng chiết suất thủy tinh xóa đi mặt phân cách này. Các tia khi đó đi thẳng vào vật kính. Vật kính nhúng dầu đạt $\mathrm{NA} = 1{,}25$ hoặc hơn. Trong dầu chiết suất 1,515, đó là hình nón có nửa góc ở đỉnh $55{,}6^\circ$. Khẩu độ số cũng quyết định chi tiết nhỏ nhất mà kính hiển vi cho thấy (@sec:opi-resolution).
 
 ::: check chk:opi-microscope
 1. Vật kính ghi $10\times$ được dùng với thị kính ghi $15\times$. Tìm số bội giác.

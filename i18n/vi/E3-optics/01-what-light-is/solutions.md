@@ -243,7 +243,7 @@ $$ \frac{1}{T}\int_0^T E_0^2\cos^2(\omega t)\,\mathrm{d}t = \frac{E_0^2}{2T}\lef
 
 (b) $v = c/n = \qty{2.25e8}{m/s}$, và $\lambda_n = 589/1{,}333 = \qty{442}{nm}$.
 
-(c) Thợ lặn thấy màu vàng. Màu phụ thuộc vào tần số, hay vào năng lượng của mỗi photon, và tần số không thay đổi trong nước. Sau đó ánh sáng đi vào mắt của thợ lặn, và võng mạc đáp ứng với tần số của nó (@mis:lit-colour-water).
+(c) Thợ lặn thấy màu vàng. Màu phụ thuộc vào tần số, hay vào năng lượng của mỗi photon, và tần số không thay đổi trong nước. Sau đó ánh sáng đi vào mắt của thợ lặn, và màng lưới đáp ứng với tần số của nó (@mis:lit-colour-water).
 :::
 
 ::: answer exr:lit-fibre-index

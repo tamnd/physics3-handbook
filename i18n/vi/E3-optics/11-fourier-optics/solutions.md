@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/11-fourier-optics/solutions.md
-source_hash: "3bd98807"
+source_hash: "1bb4540c"
 translator: agent
 reviewed_by: ""
 ---

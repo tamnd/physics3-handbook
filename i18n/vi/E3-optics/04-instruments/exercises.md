@@ -13,7 +13,7 @@ Dùng mắt rút gọn ở @sec:opi-eye, một mặt cầu có $R = \qty{5.56}{m
 :::
 
 ::: exercise exr:opi-near-point-age {level=1 kind=context}
-Biên độ điều tiết vào khoảng $10\ \mathrm{D}$ ở tuổi 20, $4\ \mathrm{D}$ ở tuổi 45 và $1\ \mathrm{D}$ ở tuổi 60. (a) Tìm điểm cực cận ở mỗi tuổi, với mắt có điểm cực viễn ở vô cực. (b) Người 60 tuổi muốn đọc sách ở \qty{0.40}{m}. Tìm độ tụ nhỏ nhất của kính đọc sách để mắt làm được việc này khi điều tiết tối đa. (c) Người đo kính cho độ tụ lớn hơn giá trị này một chút. Hãy đề xuất lí do.
+Biên độ điều tiết vào khoảng $10\ \mathrm{D}$ ở tuổi 20, $4\ \mathrm{D}$ ở tuổi 45 và $1\ \mathrm{D}$ ở tuổi 60. (a) Tìm điểm cực cận ở mỗi tuổi, với mắt có điểm cực viễn ở vô cực. (b) Người 60 tuổi muốn đọc sách ở \qty{0.40}{m}. Tìm độ tụ nhỏ nhất của kính lão để mắt làm được việc này khi điều tiết tối đa. (c) Người đo kính cho độ tụ lớn hơn giá trị này một chút. Hãy đề xuất lí do.
 :::
 
 ::: exercise exr:opi-myope-near {level=2 kind=computation}

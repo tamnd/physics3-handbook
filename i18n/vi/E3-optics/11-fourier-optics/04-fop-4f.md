@@ -1,7 +1,7 @@
 ---
 title: Hệ 4f
 source: content/E3-optics/11-fourier-optics/04-fop-4f.md
-source_hash: "bf8649bd"
+source_hash: "5c998578"
 translator: agent
 reviewed_by: ""
 ---
