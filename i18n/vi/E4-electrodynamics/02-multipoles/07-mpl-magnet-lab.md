@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một nam châm và hai nam châm"
 source: content/E4-electrodynamics/02-multipoles/07-mpl-magnet-lab.md
-source_hash: "1e913ef2"
+source_hash: "8c0df900"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Phần mở đầu đã hỏi từ trường của hai đĩa hướng ngược c
 *Các bước.*
 
 1. Dọn chìa khoá, dụng cụ và các nam châm khác ra khỏi bàn. Mở ứng dụng và đặt điện thoại nằm phẳng. Cầm một đĩa cách một cạnh của điện thoại \qty{3}{cm} và trượt nó chậm dọc theo cạnh ấy. Thành phần thẳng đứng $B_z$ đạt cực đại khi đĩa ở ngang vị trí cảm biến. Làm tương tự dọc theo cạnh thứ hai, rồi đánh dấu vị trí cảm biến trên màn hình bằng một mẩu băng dính. Ở hầu hết điện thoại, cảm biến nằm gần đầu trên.
-2. Dán băng dính cố định điện thoại xuống bàn để nó không xê dịch được. Dán cây thước xuống bàn theo một đường thẳng đi ra từ cảm biến, với vạch số không ngang với dấu. Dán tờ giấy dưới thước và vạch các dấu tại $r = 3$, 4, 5, 6, 7, 8, 10, 12 và \qty{15}{cm}.
+2. Dán băng dính cố định điện thoại xuống bàn để nó không xê dịch được. Các nam châm sẽ nằm trên đường thẳng đi qua cảm biến, song song với mép trên và ra ngoài cạnh bên của điện thoại. Dán cây thước xuống bàn ngay bên ngoài mép trên, song song với đường đó, với vạch số không ngang với dấu. Dán tờ giấy bên cạnh thước và vạch các dấu trên đường đó tại $r = 3$, 4, 5, 6, 7, 8, 10, 12 và \qty{15}{cm}.
 3. Mang cả hai nam châm ra xa hơn một mét, và ghi số đọc $B_{z0}$ trong mười giây. Đây là từ trường của Trái Đất cộng với độ lệch cảm biến, và nó được trừ đi khỏi mọi số đọc.
 4. Đặt một đĩa nằm phẳng trên đường thẳng, cực bắc hướng lên, tâm của nó trùng với dấu ở \qty{15}{cm}. Ghi $B_z$ trong năm giây và ghi lại giá trị trung bình. Lần lượt dời đĩa tới từng dấu, từ ngoài vào trong. Sau đó mang nó ra xa và ghi lại $B_{z0}$. Nếu giá trị này đã thay đổi hơn \qty{0.5}{\micro T}, hãy đo lại cả loạt.
 5. Để hai đĩa tự hút sập vào nhau, nằm cạnh nhau, một cái cực bắc hướng lên và một cái cực nam hướng lên. Chúng chạm nhau, và hai tâm cách nhau \qty{1}{cm}. Giữ chúng trong cái kẹp để chúng không lật được, rồi đặt chúng lên đường thẳng sao cho đường thẳng đi qua cả hai tâm. Lấy $r$ là khoảng cách từ trung điểm của cặp tới cảm biến, và lặp lại bước 4.
@@ -29,7 +29,7 @@ Hai đĩa neodymi hút nhau sập lại từ cách vài xentimét với lực t�
 :::
 
 ::: figure fig:mpl-lab {fig=e4-02-lab width=1}
-(a) Bố trí nhìn từ trên xuống. Điện thoại được dán nằm phẳng, có dấu ở vị trí cảm biến và cây thước đi ra từ đó, còn cặp đĩa nằm trên đường thẳng với trung điểm ở khoảng cách $r$. Một đĩa có cực bắc hướng lên (màu nhấn), đĩa kia có cực nam hướng lên (màu mực). (b) Các số đọc mô phỏng $|B_z|$ theo $r$ trên các trục log-log cho một đĩa (chấm màu mực) và cho cặp (chấm màu nhấn), với các đường khớp có độ dốc $-3{,}00$ và $-4{,}03$. Đường màu xám là từ trường của Trái Đất, \qty{45.8}{\micro T}, để so sánh.
+(a) Bố trí nhìn từ trên xuống. Điện thoại được dán nằm phẳng, có dấu ở vị trí cảm biến gần mép trên. Cây thước nằm ngay bên ngoài mép ấy với vạch số không ngang với dấu, còn cặp đĩa nằm trên đường thẳng đi qua cảm biến, bên cạnh thước, với trung điểm ở khoảng cách $r$. Một đĩa có cực bắc hướng lên (màu nhấn), đĩa kia có cực nam hướng lên (màu mực). (b) Các số đọc mô phỏng $|B_z|$ theo $r$ trên các trục log-log cho một đĩa (chấm màu mực) và cho cặp (chấm màu nhấn), với các đường khớp có độ dốc $-3{,}00$ và $-4{,}03$. Đường màu xám là từ trường của Trái Đất, \qty{45.8}{\micro T}, để so sánh.
 :::
 
 ## Phân tích

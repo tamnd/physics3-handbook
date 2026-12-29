@@ -1,7 +1,7 @@
 ---
 title: Khai triển theo 1/r
 source: content/E4-electrodynamics/02-multipoles/01-mpl-expansion.md
-source_hash: "5d650c26"
+source_hash: "2d253909"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Với các điện tích nằm trên trục $z$, tenxơ là ma trận chéo, v�
 
 ## Số hạng nào dẫn đầu
 
-Mỗi số hạng của @eq:mpl-expansion nhỏ hơn số hạng trước nó cỡ $R/r$ lần. Ở xa, mômen khác không đầu tiên thắng thế, và trường giảm nhanh hơn thế của nó một bậc: theo $1/r^2$ với một điện tích, $1/r^3$ với một lưỡng cực và $1/r^4$ với một tứ cực. Một phân tử trung hoà có lưỡng cực, như nước, có trường của lưỡng cực. Một phân tử không có lưỡng cực do tính đối xứng, như cacbon đioxit, có trường của tứ cực. Nam châm hoàn toàn không có đơn cực, nên trường ở xa của nó là trường lưỡng cực, và hai nam châm ngược chiều ở phần mở đầu để lại một tứ cực.
+Mỗi số hạng của @eq:mpl-expansion chỉ bằng cỡ $R/r$ số hạng trước nó. Ở xa, mômen khác không đầu tiên thắng thế, và trường giảm nhanh hơn thế của nó một bậc: theo $1/r^2$ với một điện tích, $1/r^3$ với một lưỡng cực và $1/r^4$ với một tứ cực. Một phân tử trung hoà có lưỡng cực, như nước, có trường của lưỡng cực. Một phân tử không có lưỡng cực do tính đối xứng, như cacbon điôxit, có trường của tứ cực. Nam châm hoàn toàn không có đơn cực, nên trường ở xa của nó là trường lưỡng cực, và hai nam châm ngược chiều ở phần mở đầu để lại một tứ cực.
 
 @fig:mpl-terms cho thấy các số hạng của ba điện tích trên một đường thẳng: $q$ ở $z = d$, $q$ ở $z = 0$ và $-2q$ ở $z = -d$. Điện tích toàn phần bằng không. Mômen lưỡng cực là $p_z = qd + 0 + 2qd = 3qd$, và $Q_{zz} = 2(qd^2 - 2qd^2) = -2qd^2$. Ở xa, lưỡng cực dẫn đầu, còn tứ cực là một hiệu chỉnh có độ lớn tương đối $\lvert Q_{zz}\rvert/(2pr) = d/(3r)$.
 
@@ -51,7 +51,7 @@ Các điện tích $q$, $q$ và $-2q$ ở $z = d$, $0$ và $-d$, với $q = \qty
 Các mômen phụ thuộc vào chỗ ta đặt gốc toạ độ. Dời gốc tới điểm $\mathbf{a}$, để mỗi điện tích nằm ở $\mathbf{r}'_n - \mathbf{a}$ trong hệ toạ độ mới. Thay vào @eq:mpl-moments:
 $$ q' = q , \qquad \mathbf{p}' = \mathbf{p} - q\,\mathbf{a} , $$ {#eq:mpl-shift-p}
 $$ Q'_{ij} = Q_{ij} - 3\,(p_ia_j + a_ip_j) + 2\,(\mathbf{p}\cdot\mathbf{a})\,\delta_{ij} + q\left(3a_ia_j - a^2\delta_{ij}\right) . $$ {#eq:mpl-shift-q}
-Hãy đọc hai dòng này từ trên xuống. Điện tích không bao giờ thay đổi. Mômen lưỡng cực thay đổi một lượng $q\mathbf{a}$, nên nó không đổi nếu điện tích toàn phần bằng không. Tứ cực thay đổi qua $\mathbf{p}$ và $q$, nên nó không đổi nếu cả hai bằng không. Quy luật này đúng ở mọi bậc.
+Hãy đọc hai dòng này từ trên xuống. Điện tích không bao giờ thay đổi. Mômen lưỡng cực thay đổi một lượng $-q\mathbf{a}$, nên nó không đổi nếu điện tích toàn phần bằng không. Tứ cực thay đổi qua $\mathbf{p}$ và $q$, nên nó không đổi nếu cả hai bằng không. Quy luật này đúng ở mọi bậc.
 
 ::: theorem thm:mpl-first-moment (Mômen đầu tiên không phụ thuộc vào gốc toạ độ) {lean="none: the shift of the moments of finite sums of point charges is not in physics3-lean yet; it is asked for"}
 Giả sử mọi mômen bậc dưới $\ell$ của một hệ điện tích đều bằng không đối với một gốc toạ độ. Khi đó chúng bằng không đối với mọi gốc toạ độ, và mômen bậc $\ell$ như nhau với mọi gốc toạ độ.
@@ -70,7 +70,7 @@ Với một vật trung hoà có lưỡng cực, tứ cực phụ thuộc vào g
 ::: example ex:mpl-line (Tâm của một lưỡng cực)
 Lấy ba điện tích thẳng hàng của @fig:mpl-terms với $q = \qty{1}{nC}$ và $d = \qty{1}{cm}$. Tìm tâm lưỡng cực của chúng. Lấy ba điểm cách điện tích ở giữa \qty{5}{cm}: phía trên nó trên trục, phía dưới nó, và ở bên cạnh. So sánh thế tại đó với số hạng lưỡng cực tính đối với điện tích ở giữa và đối với tâm.
 
-*Ước lượng.* Các điện tích $+q$ ở trên còn $-2q$ ở dưới, nên lưỡng cực hướng lên, $p = 3qd = \qty{3e-11}{C.m}$. Số hạng tứ cực nhỏ hơn số hạng lưỡng cực cỡ $d/3r = 0{,}07$ lần, và số hạng tiếp theo cỡ $(d/r)^2 = 0{,}04$ lần.
+*Ước lượng.* Các điện tích $+q$ ở trên còn $-2q$ ở dưới, nên lưỡng cực hướng lên, $p = 3qd = \qty{3e-11}{C.m}$. Số hạng tứ cực bằng cỡ $d/3r = 0{,}07$ số hạng lưỡng cực, và số hạng tiếp theo bằng cỡ $(d/r)^2 = 0{,}04$ số hạng ấy.
 
 *Lời giải.* Với $Q_{zz} = -2qd^2$, tâm nằm ở $a = Q_{zz}/4p = -2qd^2/12qd = -d/6$, cách điện tích ở giữa một phần sáu khoảng $d$, về phía $-2q$. Kiểm lại: đối với $z = -d/6$, các điện tích nằm ở $7d/6$, $d/6$ và $-5d/6$, và $q\,(49 + 1)/36 - 2q \cdot 25/36 = 0$. Thế chính xác, tức tổng của ba thế điểm, là \qty{104.85}{V} ở trên, \qty{-119.83}{V} ở dưới và \qty{3.49}{V} ở bên cạnh. Đối với điện tích ở giữa, số hạng lưỡng cực cho \qty{107.85}{V}, \qty{-107.85}{V} và $0$: sai lệch $+2{,}9$ %, $-10$ % và toàn bộ giá trị. Thêm số hạng tứ cực đưa ba sai lệch về $-4{,}0$ %, $-4{,}0$ % và $+3{,}0$ %. Đối với tâm, riêng số hạng lưỡng cực đã cho \qty{101.00}{V}, \qty{-115.42}{V} và \qty{3.59}{V}, sai lệch $-3{,}7$ %, $-3{,}7$ % và $+2{,}8$ %.
 

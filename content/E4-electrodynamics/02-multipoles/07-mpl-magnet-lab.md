@@ -12,7 +12,7 @@ The opening asked how the field of two discs, pointing opposite ways, falls with
 *Steps.*
 
 1. Clear the table of keys, tools and other magnets. Start the app and lay the phone flat. Hold one disc \qty{3}{cm} from an edge of the phone and slide it slowly along that edge. The vertical component $B_z$ peaks across from the sensor. Do the same along a second edge, and mark the place of the sensor on the screen with a strip of tape. In most phones it sits near the top.
-2. Tape the phone to the table so that it cannot move. Tape the ruler to the table on a line out from the sensor, with its zero across from the mark. Tape the paper under the ruler and draw marks at $r = 3$, 4, 5, 6, 7, 8, 10, 12 and \qty{15}{cm}.
+2. Tape the phone to the table so that it cannot move. The magnets will lie on the line through the sensor, parallel to the top edge and out past the side of the phone. Tape the ruler to the table just outside the top edge, parallel to that line, with its zero level with the mark. Tape the paper beside the ruler and draw marks on the line at $r = 3$, 4, 5, 6, 7, 8, 10, 12 and \qty{15}{cm}.
 3. Take both magnets more than a metre away, and record the reading $B_{z0}$ for ten seconds. This is the field of the Earth and the offset of the sensor, and it is subtracted from every reading.
 4. Lay one disc flat on the line, north pole up, with its centre on the mark at \qty{15}{cm}. Record $B_z$ for five seconds and note the mean. Move it to each mark in turn, out to in. Then take it away and record $B_{z0}$ again. If it has moved by more than \qty{0.5}{\micro T}, repeat the row.
 5. Let the two discs snap together side by side, one north pole up and one south pole up. They touch, and their centres are \qty{1}{cm} apart. Hold them in the peg so that they cannot flip, and lay them on the line with the line through both centres. Take $r$ from the midpoint of the pair to the sensor, and repeat step 4.
@@ -25,7 +25,7 @@ Two neodymium discs snap together from a few centimetres with a force of a newto
 :::
 
 ::: figure fig:mpl-lab {fig=e4-02-lab width=1}
-(a) The set-up seen from above. The phone is taped flat, with a mark at its sensor and the ruler out from it, and the pair of discs on the line with their midpoint at the distance $r$. One disc has its north pole up (accent), the other its south pole up (ink). (b) The simulated readings $|B_z|$ against $r$ on log-log axes for one disc (ink dots) and the pair (accent dots), with the fitted lines of slopes $-3.00$ and $-4.03$. The grey line is the field of the Earth, \qty{45.8}{\micro T}, for scale.
+(a) The set-up seen from above. The phone is taped flat, with a mark at its sensor near the top edge. The ruler lies just outside that edge with its zero level with the mark, and the pair of discs lies on the line through the sensor, beside the ruler, with its midpoint at the distance $r$. One disc has its north pole up (accent), the other its south pole up (ink). (b) The simulated readings $|B_z|$ against $r$ on log-log axes for one disc (ink dots) and the pair (accent dots), with the fitted lines of slopes $-3.00$ and $-4.03$. The grey line is the field of the Earth, \qty{45.8}{\micro T}, for scale.
 :::
 
 ## The analysis

@@ -47,7 +47,7 @@ Charges $q$, $q$ and $-2q$ at $z = d$, $0$ and $-d$, with $q = \qty{1}{nC}$ and 
 The moments depend on where we put the origin. Move it to the point $\mathbf{a}$, so that each charge sits at $\mathbf{r}'_n - \mathbf{a}$ in the new frame. Put this into @eq:mpl-moments:
 $$ q' = q , \qquad \mathbf{p}' = \mathbf{p} - q\,\mathbf{a} , $$ {#eq:mpl-shift-p}
 $$ Q'_{ij} = Q_{ij} - 3\,(p_ia_j + a_ip_j) + 2\,(\mathbf{p}\cdot\mathbf{a})\,\delta_{ij} + q\left(3a_ia_j - a^2\delta_{ij}\right) . $$ {#eq:mpl-shift-q}
-Read the two lines from the top. The charge never changes. The dipole moment changes by $q\mathbf{a}$, so it does not change if the total charge is zero. The quadrupole changes through $\mathbf{p}$ and $q$, so it does not change if both are zero. The same pattern holds at every order.
+Read the two lines from the top. The charge never changes. The dipole moment changes by $-q\mathbf{a}$, so it does not change if the total charge is zero. The quadrupole changes through $\mathbf{p}$ and $q$, so it does not change if both are zero. The same pattern holds at every order.
 
 ::: theorem thm:mpl-first-moment (The first moment does not depend on the origin) {lean="none: the shift of the moments of finite sums of point charges is not in physics3-lean yet; it is asked for"}
 Let all the moments of a set of charges below order $\ell$ be zero for one origin. Then they are zero for every origin, and the moment of order $\ell$ is the same for every origin.

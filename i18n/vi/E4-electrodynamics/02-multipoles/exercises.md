@@ -37,23 +37,23 @@ Một đĩa bán kính $R$ mang lớp lưỡng cực, mặt dương hướng lê
 ## Tứ cực
 
 ::: exercise exr:mpl-ion-co2 {level=2 kind=computation}
-Một ion dương mang điện tích $e$ nằm cách tâm một phân tử cacbon đioxit \qty{0.5}{nm}, với $\Theta = \qty{-14.31e-40}{C.m^2}$ (@fig:mpl-exr-ion). (a) Chứng tỏ rằng với một tứ cực trục nằm trong trường của một điện tích điểm $Q'$ đặt trên trục của nó, cách nó $R$, năng lượng là $Q'\Theta/(4\pi\varepsilon_0R^3)$. (b) Chứng tỏ rằng nếu điện tích nằm trên mặt phẳng xích đạo, cũng cách $R$, thì năng lượng là $-Q'\Theta/(8\pi\varepsilon_0R^3)$. (c) Tìm cả hai năng lượng theo electronvôn, và hiệu của chúng theo đơn vị $k_\mathrm{B}T$ ở \qty{300}{K}. Phân tử nằm theo cách nào? (d) So sánh với các năng lượng chính xác của mô hình điện tích điểm ở @ex:mpl-co2, và với năng lượng của một phân tử nước hướng vào cùng ion ấy từ cùng khoảng cách.
+Một ion dương mang điện tích $e$ nằm cách tâm một phân tử cacbon điôxit \qty{0.5}{nm}, với $\Theta = \qty{-14.31e-40}{C.m^2}$ (@fig:mpl-exr-ion). (a) Chứng tỏ rằng với một tứ cực trục nằm trong trường của một điện tích điểm $Q'$ đặt trên trục của nó, cách nó $R$, năng lượng là $Q'\Theta/(4\pi\varepsilon_0R^3)$. (b) Chứng tỏ rằng nếu điện tích nằm trên mặt phẳng xích đạo, cũng cách $R$, thì năng lượng là $-Q'\Theta/(8\pi\varepsilon_0R^3)$. (c) Tìm cả hai năng lượng theo electronvôn, và hiệu của chúng theo đơn vị $k_\mathrm{B}T$ ở \qty{300}{K}. Phân tử nằm theo cách nào? (d) So sánh với các năng lượng chính xác của mô hình điện tích điểm ở @ex:mpl-co2, và với năng lượng của một phân tử nước hướng vào cùng ion ấy từ cùng khoảng cách.
 :::
 
 ::: figure fig:mpl-exr-ion {fig=e4-02-exr-ion width=0.8}
-Một ion dương và một phân tử cacbon đioxit, khoảng cách giữa ion và nguyên tử cacbon là $R$. (a) Đầu hướng vào: ion nằm trên trục của phân tử. (b) Cạnh hướng vào: ion nằm trên đường thẳng qua nguyên tử cacbon, vuông góc với trục.
+Một ion dương và một phân tử cacbon điôxit, khoảng cách giữa ion và nguyên tử cacbon là $R$. (a) Đầu hướng vào: ion nằm trên trục của phân tử. (b) Cạnh hướng vào: ion nằm trên đường thẳng qua nguyên tử cacbon, vuông góc với trục.
 :::
 
 ::: exercise exr:mpl-spheroid {level=2 kind=derivation}
-Một elipxôit tròn xoay tích điện đều $Ze$ có bán trục $a$ dọc theo $z$ và $b$ theo phương vuông góc (@fig:mpl-exr-spheroid). (a) Dùng phép giãn $z = (a/b)z''$, biến nó thành một hình cầu bán kính $b$, để chứng tỏ rằng các giá trị trung bình trên thể tích của nó là $\langle z^2\rangle = a^2/5$ và $\langle x^2\rangle = \langle y^2\rangle = b^2/5$. (b) Chứng tỏ rằng $Q_0 = \tfrac{2}{5}Z(a^2 - b^2)$, theo đơn vị của @eq:mpl-nuclear-q. (c) Với $^{175}\mathrm{Lu}$, có $Q_0 = \qty{7.48}{b}$ và $(a + b)/2 = \qty{6.71}{fm}$, tìm $a$, $b$ và $a/b$. (d) Vì sao cũng công thức ấy lại nói được rất ít về đơtêron?
+Một elipxoit tròn xoay tích điện đều $Ze$ có bán trục $a$ dọc theo $z$ và $b$ theo phương vuông góc (@fig:mpl-exr-spheroid). (a) Dùng phép giãn $z = (a/b)z''$, biến nó thành một hình cầu bán kính $b$, để chứng tỏ rằng các giá trị trung bình trên thể tích của nó là $\langle z^2\rangle = a^2/5$ và $\langle x^2\rangle = \langle y^2\rangle = b^2/5$. (b) Chứng tỏ rằng $Q_0 = \tfrac{2}{5}Z(a^2 - b^2)$, theo đơn vị của @eq:mpl-nuclear-q. (c) Với $^{175}\mathrm{Lu}$, có $Q_0 = \qty{7.48}{b}$ và $(a + b)/2 = \qty{6.71}{fm}$, tìm $a$, $b$ và $a/b$. (d) Vì sao cũng công thức ấy lại nói được rất ít về deuteron?
 :::
 
 ::: figure fig:mpl-exr-spheroid {fig=e4-02-exr-spheroid width=0.7}
-Một elipxôit tròn xoay dạng thuôn với các bán trục $a$ dọc theo $z$ và $b$ theo phương vuông góc, và hình cầu bán kính $b$ mà phép giãn $z = (a/b)z''$ biến thành elipxôit ấy.
+Một elipxoit tròn xoay dạng thuôn với các bán trục $a$ dọc theo $z$ và $b$ theo phương vuông góc, và hình cầu bán kính $b$ mà phép giãn $z = (a/b)z''$ biến thành elipxoit ấy.
 :::
 
 ::: exercise exr:mpl-gradient-turn {level=2 kind=derivation}
-Một tứ cực trục có trục dọc theo vectơ đơn vị $\hat{\mathbf{n}}$, nên $Q_{ij} = \tfrac{1}{2}Q_{zz}(3n_in_j - \delta_{ij})$, trong đó $Q_{zz}$ là giá trị dọc theo trục riêng của nó. Nó nằm trong một gradien điện trường trục với $V_{zz}$ dọc theo $z$. (a) Từ @eq:mpl-energy-series, chứng tỏ rằng $U = \tfrac{1}{4}Q_{zz}V_{zz}P_2(\cos\beta)$, trong đó $\beta$ là góc giữa $\hat{\mathbf{n}}$ và $z$. (b) Tìm mômen lực, và các góc tại đó nó bằng không. Góc nào trong số đó là bền khi $Q_{zz}V_{zz} > 0$? (c) Với đơtêron của @ex:mpl-gradient, tìm năng lượng ở $\beta = 90°$ và hiệu so với $\beta = 0$, viết dưới dạng tần số.
+Một tứ cực trục có trục dọc theo vectơ đơn vị $\hat{\mathbf{n}}$, nên $Q_{ij} = \tfrac{1}{2}Q_{zz}(3n_in_j - \delta_{ij})$, trong đó $Q_{zz}$ là giá trị dọc theo trục riêng của nó. Nó nằm trong một gradien điện trường trục với $V_{zz}$ dọc theo $z$. (a) Từ @eq:mpl-energy-series, chứng tỏ rằng $U = \tfrac{1}{4}Q_{zz}V_{zz}P_2(\cos\beta)$, trong đó $\beta$ là góc giữa $\hat{\mathbf{n}}$ và $z$. (b) Tìm mômen lực, và các góc tại đó nó bằng không. Góc nào trong số đó là bền khi $Q_{zz}V_{zz} > 0$? (c) Với deuteron của @ex:mpl-gradient, tìm năng lượng ở $\beta = 90°$ và hiệu so với $\beta = 0$, viết dưới dạng tần số.
 :::
 
 ## Mômen cầu
@@ -69,7 +69,7 @@ Hai lưỡng cực từ $+m\hat{\mathbf{z}}$ và $-m\hat{\mathbf{z}}$ đặt ở
 ## Mômen từ
 
 ::: exercise exr:mpl-earth-current {level=1 kind=estimation}
-@ex:lgd-earth-dipole đã tìm mômen lưỡng cực của Trái Đất, $m = \qty{7.69e22}{A.m^2}$. (a) Giả sử mômen ấy do một vòng dòng điện duy nhất ở rìa nhân Trái Đất, bán kính \qty{3480}{km}, tạo ra. Tìm cường độ dòng điện. (b) Sắt có thể được từ hoá tới khoảng $M = \qty{1.7e6}{A/m}$. Cần bao nhiêu thể tích sắt được từ hoá hoàn toàn để có mômen của Trái Đất? Cho bán kính của một quả cầu có thể tích đó. (c) Nhân Trái Đất chủ yếu là sắt. Vì sao nó không phải là một nam châm kiểu ấy?
+@ex:lgd-earth-dipole đã tìm mômen lưỡng cực của Trái Đất, $m = \qty{7.69e22}{A.m^2}$. (a) Giả sử mômen ấy do một vòng dòng điện duy nhất ở rìa lõi Trái Đất, bán kính \qty{3480}{km}, tạo ra. Tìm cường độ dòng điện. (b) Sắt có thể được từ hoá tới khoảng $M = \qty{1.7e6}{A/m}$. Cần bao nhiêu thể tích sắt được từ hoá hoàn toàn để có mômen của Trái Đất? Cho bán kính của một quả cầu có thể tích đó. (c) Lõi Trái Đất chủ yếu là sắt. Vì sao nó không phải là một nam châm kiểu ấy?
 :::
 
 ::: exercise exr:mpl-cube-loop {level=2 kind=derivation}
@@ -81,7 +81,7 @@ Một vòng dòng điện chạy qua sáu cạnh của một hình lập phươn
 :::
 
 ::: exercise exr:mpl-muonium {level=2 kind=computation}
-Muonium là một nguyên tử gồm một electron quay quanh một muon dương. Muon có mômen $\mu_\mu = \qty{4.4904e-26}{J/T}$ và khối lượng $m_\mu = 206{,}768\,m_\mathrm{e}$, và chưa phép đo nào cho thấy nó có kích thước. (a) Tìm tần số siêu tinh tế của muonium từ @eq:mpl-hyperfine, với $\mu_\mathrm{e} = \qty{9.2848e-24}{J/T}$ và thừa số $(1 + m_\mathrm{e}/m_\mu)^{-3}$ cho mật độ của đám mây electron tại muon. (b) Tần số đo được là \qty{4463.302765}{MHz} [@liu1999]. Công thức lệch đi bao nhiêu phần? (c) Với hiđro, công thức lệch $6 \times 10^{-5}$ (@ex:mpl-hydrogen). Vì sao muonium là phép thử sạch hơn cho số hạng tiếp xúc?
+Muonium là một nguyên tử gồm một electron quay quanh một muon dương. Muon có mômen $\mu_\mu = \qty{4.4904e-26}{J/T}$ và khối lượng $m_\mu = 206{,}768\,m_\mathrm{e}$, và chưa phép đo nào cho thấy nó có kích thước. (a) Tìm tần số siêu tinh tế của muonium từ @eq:mpl-hyperfine, với $\mu_\mathrm{e} = \qty{9.2848e-24}{J/T}$ và thừa số $(1 + m_\mathrm{e}/m_\mu)^{-3}$ cho mật độ của đám mây electron tại muon. (b) Tần số đo được là \qty{4463.302765}{MHz} [@liu1999]. Công thức lệch đi bao nhiêu phần? (c) Với hydro, công thức lệch $6 \times 10^{-5}$ (@ex:mpl-hydrogen). Vì sao muonium là phép thử sạch hơn cho số hạng tiếp xúc?
 :::
 
 ## Mômen trong trường ngoài
@@ -91,7 +91,7 @@ Hai lưỡng cực bằng nhau $p$ nằm trên trục $x$, cách nhau một kho�
 :::
 
 ::: exercise exr:mpl-tide-height {level=2 kind=derivation}
-(a) Chứng tỏ rằng phần thủy triều của thế do một khối lượng $M'$ ở khoảng cách $d$ gây ra là $\Phi_\mathrm{t} = -(GM'r^2/d^3)P_2(\cos\theta)$ ở gần tâm Trái Đất, với $\theta$ là góc tính từ đường nối tới thiên thể. (b) Mặt của một đại dương phủ kín Trái Đất là một mặt có thế toàn phần không đổi. Chứng tỏ rằng thủy triều nâng mặt ấy lên một độ cao $h = (M'/M)(R^4/d^3)P_2(\cos\theta)$, trong đó $M$ và $R$ là khối lượng và bán kính của Trái Đất, và $g = GM/R^2$. (c) Tìm hiệu độ cao giữa nước lớn và nước ròng do Mặt Trăng, với $M'/M = 0{,}0123$ và $d = \qty{3.844e8}{m}$, và do Mặt Trời, với $GM_\odot = \const{GM_sun}$, $GM = \const{GM_E}$ và $d = \const{au}$. Lấy $R = \const{R_E_mean}$. (d) Thủy triều ở một số vịnh lên tới mười mét. Mô hình ở (b) đã bỏ qua những gì?
+(a) Chứng tỏ rằng phần thuỷ triều của thế do một khối lượng $M'$ ở khoảng cách $d$ gây ra là $\Phi_\mathrm{t} = -(GM'r^2/d^3)P_2(\cos\theta)$ ở gần tâm Trái Đất, với $\theta$ là góc tính từ đường nối tới thiên thể. (b) Mặt của một đại dương phủ kín Trái Đất là một mặt có thế toàn phần không đổi. Chứng tỏ rằng thuỷ triều nâng mặt ấy lên một độ cao $h = (M'/M)(R^4/d^3)P_2(\cos\theta)$, trong đó $M$ và $R$ là khối lượng và bán kính của Trái Đất, và $g = GM/R^2$. (c) Tìm hiệu độ cao giữa nước lớn và nước ròng do Mặt Trăng, với $M'/M = 0{,}0123$ và $d = \qty{3.844e8}{m}$, và do Mặt Trời, với $GM_\odot = \const{GM_sun}$, $GM = \const{GM_E}$ và $d = \const{au}$. Lấy $R = \const{R_E_mean}$. (d) Thuỷ triều ở một số vịnh lên tới mười mét. Mô hình ở (b) đã bỏ qua những gì?
 :::
 
 ::: exercise exr:mpl-mars {level=2 kind=computation}

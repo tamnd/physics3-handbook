@@ -1,10 +1,11 @@
 """E4, Chapter 2, fig:mpl-lab. The lab of one magnet and two: the set-up, and the readings on log-log axes.
 
 (a) The set-up from above, to scale in centimetres, with the pair at r = 8 cm. The phone (7 cm wide, cut off below)
-lies flat with tape across its two edges and a mark at its sensor, 1.2 cm in from its edge. The ruler is taped along the
-line out from the sensor; its numbers count from the sensor, so they are the distances r. The two discs, 1 cm across,
-touch on the line, the north pole up (accent) and the south pole up (ink), and r runs from the sensor to their
-midpoint.
+lies flat with tape across its two edges and a mark at its sensor, 1.2 cm in from its side edge and 1 cm below its top
+edge. The magnets lie on the line through the sensor, parallel to the top edge and out past the side of the phone. The
+ruler lies on the table just outside the top edge, parallel to that line, with its zero level with the mark, so its
+numbers are the distances r. The two discs, 1 cm across, touch on the line, the north pole up (accent) and the south
+pole up (ink), and r runs from the sensor to their midpoint.
 (b) The simulated readings of the table of the lab, |B_z| in microtesla against r in centimetres, on log-log axes:
 one disc (ink dots) and the pair (accent dots). The lines are the weighted least-squares fits of ln|B_z| against
 ln r from 5 to 15 cm, with the uncertainty of ln|B_z| the sum in quadrature of 0.3 uT / |B_z| and k 0.03 / r (k = 3
@@ -66,7 +67,8 @@ assert round(MS * 1e3, 2) == 2.49
 
 # (a) the set-up, in cm: the sensor at the origin, the line out from it along +x
 EDGE = 1.2                                        # the sensor is 1.2 cm in from the edge of the phone
-PHONE = (-EDGE - 5.8, EDGE, -12.0, 1.4)            # x0, x1, y0, y1; 7 cm wide, the top 1.4 cm above the sensor
+PHONE = (-EDGE - 5.8, EDGE, -12.0, 1.0)            # x0, x1, y0, y1; 7 cm wide, the top 1 cm above the sensor
+RY = (1.25, 2.55)                                 # the ruler, on the table just outside the top edge
 R0 = 8.0
 # (b) the plot, in decades
 XR = (math.log10(2.5), math.log10(18.0))
@@ -74,8 +76,9 @@ YR = (math.log10(0.7), math.log10(1500.0))
 BOX = (0.0, 0.0, 2.7, 2.3)
 
 ALT = ("Two drawings. (a) A view from above: a phone lies flat at the left, held by two strips of tape, with a small "
-       "cross for its sensor near the top right. A ruler runs out to the right from the sensor, numbered 5, 10 and "
-       "15 centimetres. On the line of the ruler lie two touching discs, one accent with its north pole up and one "
+       "cross for its sensor near the top right. A ruler lies on the table just above the top edge of the phone, its "
+       "zero level with the sensor, numbered 0, 5, 10 and 15 centimetres to the right. On the line through the sensor, "
+       "beside the ruler and past the side of the phone, lie two touching discs, one accent with its north pole up and one "
        "dark with its south pole up, and a dimension r runs from the sensor to the point where they touch. (b) A "
        "log-log graph of the vertical field, from 1 to 1000 microtesla, against r from 3 to 15 centimetres. Dark dots "
        "for one disc lie on a dark line of slope -3.00; accent dots for the pair lie on a steeper accent line of "
@@ -99,14 +102,15 @@ def lab(a, b):
     a.segment((-d, -d), (d, d), color="ink", width=style.CTRL)
     a.segment((-d, d), (d, -d), color="ink", width=style.CTRL)
     a.text((-0.4, 0.0), "sensor", pos="left", size="footnotesize")
-    # the ruler: a strip above the line, numbered from the sensor
-    a.rounded_rect(EDGE + 0.3, 0.25, 16.4, 1.65, 0.1, color="ink", width=style.CTRL, fill="white")
-    for k in range(2, 17):
+    # the ruler: on the table just outside the top edge, its zero level with the sensor
+    a.rounded_rect(-0.6, RY[0], 16.4, RY[1], 0.1, color="ink", width=style.CTRL, fill="white")
+    for k in range(0, 17):
         h = 0.4 if k % 5 == 0 else 0.22
-        a.segment((k, 0.25), (k, 0.25 + h), color="ink", width=style.CONSTR)
+        a.segment((k, RY[0]), (k, RY[0] + h), color="ink", width=style.CONSTR)
         if k % 5 == 0:
-            a.label((k, 0.25 + h), str(k), pos="above", size="footnotesize", gap=0.8, tick=True)
-    a.text((12.5, 1.65), "ruler", pos="above", size="footnotesize")
+            a.label((k, RY[0] + h), str(k), pos="above", size="footnotesize", gap=0.8, tick=True)
+    a.segment((0, 0.4), (0, RY[0]), color="muted", width=style.CONSTR, dash="dashed")
+    a.text((12.5, RY[1]), "ruler", pos="above", size="footnotesize")
     # the paper marks at the nine distances
     for r in RS:
         a.segment((r, -0.35), (r, 0.0), color="muted", width=style.CONSTR)

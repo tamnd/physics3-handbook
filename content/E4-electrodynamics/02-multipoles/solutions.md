@@ -83,7 +83,7 @@ Multiply by $q_n$ and add: the first bracket gives $Q_{ij}$, the next two give $
 ## The electric dipole
 
 ::: answer exr:mpl-dipole-lines
-(c) $\theta = 54.7°$ and $125.3°$, where $3\cos^2\theta = 1$. (d) It grows by $8\sqrt{5/2} = 12.6$ times.
+(c) $\theta = 54.7°$ and $125.3°$, where $3\cos^2\theta = 1$. (d) It is $8\sqrt{5/2} = 12.6$ times its value on the equator.
 :::
 
 ::: solution exr:mpl-dipole-lines
@@ -94,7 +94,7 @@ $$ \nabla^2(zr^{-3}) = z\,\nabla^2r^{-3} + 2\,\partial_zr^{-3} = 6zr^{-5} - 6zr^
 
 (c) $\mathbf{E}\cdot\mathbf{p}$ is proportional to $3(\mathbf{p}\cdot\hat{\mathbf{r}})^2 - p^2 = p^2(3\cos^2\theta - 1)$. It is zero at $\cos\theta = \pm 1/\sqrt{3}$, at $54.7°$ and $125.3°$. On these two cones the field is at right angles to $\mathbf{p}$, and $E_z = 0$.
 
-(d) The size of the field is $p\sqrt{1 + 3\cos^2\theta}/(4\pi\varepsilon_0r^3)$. At the equator $r = C$ and the size is $p/(4\pi\varepsilon_0C^3)$. At $r = C/2$, $\sin^2\theta = 1/2$, so $\theta = 45°$ and the size is $\sqrt{5/2}\times 8\,p/(4\pi\varepsilon_0C^3)$. The field grows by 12.6 times, mostly because the line comes in closer.
+(d) The size of the field is $p\sqrt{1 + 3\cos^2\theta}/(4\pi\varepsilon_0r^3)$. At the equator $r = C$ and the size is $p/(4\pi\varepsilon_0C^3)$. At $r = C/2$, $\sin^2\theta = 1/2$, so $\theta = 45°$ and the size is $\sqrt{5/2}\times 8\,p/(4\pi\varepsilon_0C^3)$. The field is 12.6 times its value on the equator, mostly because the line comes in closer.
 :::
 
 ::: answer exr:mpl-steam

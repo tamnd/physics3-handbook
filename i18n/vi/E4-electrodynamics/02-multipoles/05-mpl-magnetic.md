@@ -1,12 +1,12 @@
 ---
 title: Lưỡng cực từ
 source: content/E4-electrodynamics/02-multipoles/05-mpl-magnetic.md
-source_hash: "36fd0e32"
+source_hash: "3c3d81de"
 translator: agent
 reviewed_by: ""
 ---
 
-Nam châm đĩa ở phần mở đầu không có từ tích, vậy mà trường của nó giảm theo $1/r^3$, giống trường của một lưỡng cực điện. E1 đã lấy tổng theo định luật Biot-Savart quanh một vòng dòng điện và tìm được cùng trường ở xa ấy (@eq:bsv-dipole), với mômen $\mathbf{m} = IA\,\hat{\mathbf{n}}$ (@sec:mag-torque). Mục này tìm lại trường đó theo một cách song song với lớp lưỡng cực của @sec:mpl-dipole. Sau đó mục này so sánh lưỡng cực từ với lưỡng cực điện, và tìm ra chỗ duy nhất mà chúng khác nhau: tại nguồn. Vạch \qty{21}{cm} của hiđro đo được sự khác nhau ấy.
+Nam châm đĩa ở phần mở đầu không có từ tích, vậy mà trường của nó giảm theo $1/r^3$, giống trường của một lưỡng cực điện. E1 đã lấy tổng theo định luật Biot-Savart quanh một vòng dòng điện và tìm được cùng trường ở xa ấy (@eq:bsv-dipole), với mômen $\mathbf{m} = IA\,\hat{\mathbf{n}}$ (@sec:mag-torque). Mục này tìm lại trường đó theo một cách song song với lớp lưỡng cực của @sec:mpl-dipole. Sau đó mục này so sánh lưỡng cực từ với lưỡng cực điện, và tìm ra chỗ duy nhất mà chúng khác nhau: tại nguồn. Vạch \qty{21}{cm} của hydro đo được sự khác nhau ấy.
 
 ## Vòng dây là một lớp lưỡng cực
 
@@ -15,13 +15,13 @@ Một vòng dây mang dòng điện $I$. Nhìn vòng dây từ một điểm P k
 ::: derivation der:mpl-loop-angle (Trường của vòng dây tính từ góc khối)
 Định luật Biot-Savart cho trường tại $\mathbf{r}$ là
 $$ \mathbf{B} = \frac{\mu_0I}{4\pi}\oint\frac{\mathrm{d}\mathbf{l}'\times\mathbf{R}}{R^3} , \qquad \mathbf{R} = \mathbf{r} - \mathbf{r}' . $$
-Dời P một bước nhỏ $\delta\mathbf{r}$. Nhìn từ P, việc đó giống như dời vòng dây một đoạn $-\delta\mathbf{r}$. Góc khối là thông lượng của $\mathbf{R}/R^3$ qua một mặt bất kì có biên là vòng dây, và ở ngoài P thì $\mathbf{R}/R^3$ có divergence bằng không. Vậy thông lượng qua mặt cũ, mặt mới và dải nằm giữa chúng cộng lại bằng không, và độ thay đổi của $\Omega$ bằng trừ thông lượng đi ra qua dải. Phần tử $\mathrm{d}\mathbf{l}'$ quét nên mảnh $\mathrm{d}\mathbf{l}'\times(-\delta\mathbf{r})$ của dải, với pháp tuyến hướng ra ngoài. Do đó
+Dời P một bước nhỏ $\delta\mathbf{r}$. Nhìn từ P, việc đó giống như dời vòng dây một đoạn $-\delta\mathbf{r}$. Góc khối là thông lượng của $\mathbf{R}/R^3$ qua một mặt bất kì có biên là vòng dây, và ở ngoài P thì $\mathbf{R}/R^3$ có divergence bằng không. Vậy thông lượng qua mặt cũ, mặt mới và dải nằm giữa chúng cộng lại bằng không, và độ thay đổi của $\Omega$ bằng trừ thông lượng đi ra qua dải. Xét một bước dời vòng dây dọc theo $\hat{\mathbf{n}}$; dấu của kết quả vẫn đúng với mọi bước. Phần tử $\mathrm{d}\mathbf{l}'$ quét nên mảnh $\mathrm{d}\mathbf{l}'\times(-\delta\mathbf{r})$ của dải, với pháp tuyến hướng ra ngoài. Do đó
 $$ \delta\Omega = \oint(\mathrm{d}\mathbf{l}'\times\delta\mathbf{r})\cdot\frac{\mathbf{R}}{R^3} = -\,\delta\mathbf{r}\cdot\oint\frac{\mathrm{d}\mathbf{l}'\times\mathbf{R}}{R^3} = -\frac{4\pi}{\mu_0I}\,\mathbf{B}\cdot\delta\mathbf{r} , $$
 trong đó bước ở giữa hoán vị vòng tích hỗn tạp. Vì $\delta\Omega = \delta\mathbf{r}\cdot\nabla\Omega$ với mọi bước dời,
 $$ \mathbf{B} = -\mu_0\nabla\psi , \qquad \psi = \frac{I\,\Omega}{4\pi} . $$ {#eq:mpl-loop-potential}
 :::
 
-So sánh với @eq:mpl-layer: một lớp lưỡng cực có cường độ $\mathcal{D}$ có thế $\mathcal{D}\,\Omega/4\pi\varepsilon_0$. Vậy một vòng dòng điện tạo ra trường của một lớp lưỡng cực từ có cường độ $I$, trải trên một mặt bất kì có biên là vòng dây. Trên trục của một vòng dây tròn bán kính $b$, ở độ cao $z$, góc khối bằng $2\pi(1 - z/\sqrt{z^2 + b^2})$, và @eq:mpl-loop-potential cho $B_z = \mu_0Ib^2/2(z^2 + b^2)^{3/2}$, như ở E1 (@eq:bsv-loop-axis). Có một điểm khác với lớp lưỡng cực điện. Một đường đi xuyên qua vòng dây một lần thì quay về điểm xuất phát với $\Omega$ đã tăng thêm $4\pi$, nên $\psi$ đã tăng thêm $I$. Đó là định luật Ampère, $\oint\mathbf{B}\cdot\mathrm{d}\mathbf{l} = \mu_0I$. Vì thế $\psi$ chỉ là một thế trên những đường không xuyên qua vòng dây.
+So sánh với @eq:mpl-layer: một lớp lưỡng cực có cường độ $\mathcal{D}$ có thế $\mathcal{D}\,\Omega/4\pi\varepsilon_0$. Vậy một vòng dòng điện tạo ra trường của một lớp lưỡng cực từ có cường độ $I$, trải trên một mặt bất kì có biên là vòng dây. Trên trục của một vòng dây tròn bán kính $b$, ở độ cao $z$, góc khối bằng $2\pi(1 - z/\sqrt{z^2 + b^2})$, và @eq:mpl-loop-potential cho $B_z = \mu_0Ib^2/2(z^2 + b^2)^{3/2}$, như ở E1 (@eq:bsv-loop-axis). Có một điểm khác với lớp lưỡng cực điện. Một đường đi xuyên qua vòng dây một lần, theo chiều của trường qua vòng, thì quay về điểm xuất phát với $\Omega$ đã giảm đi $4\pi$, nên $\psi$ đã giảm đi $I$. Với $\mathbf{B} = -\mu_0\nabla\psi$, đó là định luật Ampère, $\oint\mathbf{B}\cdot\mathrm{d}\mathbf{l} = \mu_0I$. Vì thế $\psi$ chỉ là một thế trên những đường không xuyên qua vòng dây.
 
 ::: figure fig:mpl-loop {fig=e4-02-loop width=1}
 Một vòng dây và một cặp điện tích có cùng trường ở xa. (a) Một vòng dòng điện $I$, cắt qua trục của nó, và góc khối $\Omega$ mà nó chiếm khi nhìn từ P. Các đường sức của $\mathbf{B}$ đi lên qua vòng dây và quay xuống ở bên ngoài vòng. (b) Một điện tích $+q$ ở phía trên một điện tích $-q$, với $\mathbf{p}$ hướng lên. Ở xa, các đường sức ở (a) và (b) giống nhau. Giữa hai điện tích, các đường sức của $\mathbf{E}$ hướng xuống, ngược chiều $\mathbf{p}$; bên trong vòng dây, các đường sức của $\mathbf{B}$ hướng lên, cùng chiều $\mathbf{m}$.
@@ -57,20 +57,20 @@ $$ \mathbf{E} = \frac{1}{4\pi\varepsilon_0}\,\frac{3(\mathbf{p}\cdot\hat{\mathbf
 Tích phân của mỗi số hạng delta trên quả cầu, chia cho $V$, cho @eq:mpl-mean-fields. Các số hạng tiếp xúc này không làm thay đổi trường tại bất kì điểm nào ở ngoài nguồn. Chúng chỉ có vai trò khi trường được lấy trung bình trên một vùng chứa nguồn, và một electron trong nguyên tử làm đúng như vậy.
 
 ::: figure fig:mpl-contact {fig=e4-02-contact width=1}
-Trường tại nguồn. (a) Mặt phẳng của một vòng dây nhỏ, cắt qua trục của nó. Thông lượng đi xuống qua phần mặt phẳng ngoài đĩa bán kính $R$ (mũi tên màu xám) quay lên qua đĩa (mũi tên màu nhấn), nên trường trung bình trên đĩa bằng $\mu_0\mathbf{m}/2\pi R^3$, cùng chiều $\mathbf{m}$. (b) Cũng lát cắt ấy qua một cặp điện tích. Các đường sức cắt mặt phẳng ở giữa hai điện tích hướng xuống, ngược chiều $\mathbf{p}$. (c) Đám mây electron của nguyên tử hiđro ở trạng thái thấp nhất, vẽ thành một mật độ lớn nhất tại proton. Lấy trung bình trên đám mây, trường lưỡng cực của proton triệt tiêu và chỉ còn lại số hạng tiếp xúc.
+Trường tại nguồn. (a) Mặt phẳng của một vòng dây nhỏ, cắt qua trục của nó. Thông lượng đi xuống qua phần mặt phẳng ngoài đĩa bán kính $R$ (mũi tên màu xám) quay lên qua đĩa (mũi tên màu nhấn), nên trường trung bình trên đĩa bằng $\mu_0\mathbf{m}/2\pi R^3$, cùng chiều $\mathbf{m}$. (b) Cũng lát cắt ấy qua một cặp điện tích. Các đường sức cắt mặt phẳng ở giữa hai điện tích hướng xuống, ngược chiều $\mathbf{p}$. (c) Đám mây electron của nguyên tử hydro ở trạng thái thấp nhất, vẽ thành một mật độ lớn nhất tại proton. Lấy trung bình trên đám mây, trường lưỡng cực của proton triệt tiêu và chỉ còn lại số hạng tiếp xúc.
 :::
 
 ## Vạch 21 xentimét
 
-Ở trạng thái thấp nhất, electron của hiđro là một đám mây tròn có mật độ lớn nhất tại proton, bằng $1/\pi a_0^3$ trên mỗi mét khối, trong đó $a_0$ là bán kính Bohr. Proton là một nam châm nhỏ có mômen $\mu_\mathrm{p}$, còn electron là một nam châm có mômen $\mu_\mathrm{e}$ nằm trong trường của proton. Lấy trung bình trên một đám mây tròn, phần lưỡng cực của @eq:mpl-contact cho kết quả bằng không. Chỉ còn lại số hạng tiếp xúc, và trường trung bình tại electron bằng $\tfrac{2}{3}\mu_0\mathbf{m}_\mathrm{p}/\pi a_0^3$. Năng lượng $-\mathbf{m}_\mathrm{e}\cdot\overline{\mathbf{B}}$ thấp nhất khi hai mômen cùng chiều. Electron mang điện âm, nên mômen của nó ngược chiều spin, và ở trạng thái thấp hơn hai spin ngược chiều nhau. Theo cơ học lượng tử của hai spin 1/2, hai trạng thái cách nhau $4\mu_\mathrm{e}\mu_\mathrm{p}$ nhân với $\tfrac{2}{3}\mu_0/\pi a_0^3$. Hai nam châm cổ điển quay từ chiều này sang chiều kia thì chỉ chênh nhau $2\mu_\mathrm{e}\mu_\mathrm{p}$ nhân với cùng thừa số đó. Hiệu năng lượng là
+Ở trạng thái thấp nhất, electron của hydro là một đám mây tròn có mật độ lớn nhất tại proton, bằng $1/\pi a_0^3$ trên mỗi mét khối, trong đó $a_0$ là bán kính Bohr. Proton là một nam châm nhỏ có mômen $\mu_\mathrm{p}$, còn electron là một nam châm có mômen $\mu_\mathrm{e}$ nằm trong trường của proton. Lấy trung bình trên một đám mây tròn, phần lưỡng cực của @eq:mpl-contact cho kết quả bằng không. Chỉ còn lại số hạng tiếp xúc, và trường trung bình tại electron bằng $\tfrac{2}{3}\mu_0\mathbf{m}_\mathrm{p}/\pi a_0^3$. Năng lượng $-\mathbf{m}_\mathrm{e}\cdot\overline{\mathbf{B}}$ thấp nhất khi hai mômen cùng chiều. Electron mang điện âm, nên mômen của nó ngược chiều spin, và ở trạng thái thấp hơn hai spin ngược chiều nhau. Theo cơ học lượng tử của hai spin 1/2, hai trạng thái cách nhau $4\mu_\mathrm{e}\mu_\mathrm{p}$ nhân với $\tfrac{2}{3}\mu_0/\pi a_0^3$. Hai nam châm cổ điển quay từ chiều này sang chiều kia thì chỉ chênh nhau $2\mu_\mathrm{e}\mu_\mathrm{p}$ nhân với cùng thừa số đó. Hiệu năng lượng là
 $$ \Delta E = \frac{8\mu_0}{3}\,\frac{\mu_\mathrm{e}\,\mu_\mathrm{p}}{\pi a_0^3} . $$ {#eq:mpl-hyperfine}
 Khi spin của electron lật, nguyên tử phát ra hoặc hấp thụ một photon có năng lượng này (@fig:mpl-hydrogen).
 
 ::: figure fig:mpl-hydrogen {fig=e4-02-hydrogen width=0.9}
-Hai trạng thái thấp nhất của hiđro. (a) Với số hạng tiếp xúc của một vòng dòng điện (trường hợp đo được), trạng thái có spin của electron và của proton cùng chiều nằm cao hơn trạng thái có hai spin ngược chiều một lượng $h \times \qty{1420}{MHz}$. (b) Nếu proton là một cặp từ tích, số hạng tiếp xúc của nó sẽ có dấu và độ lớn như số hạng của trường điện, $-\tfrac{1}{3}$ thay cho $\tfrac{2}{3}$. Thứ tự của hai trạng thái sẽ đảo lại, và khoảng cách giữa chúng chỉ còn một nửa.
+Hai trạng thái thấp nhất của hydro. (a) Với số hạng tiếp xúc của một vòng dòng điện (trường hợp đo được), trạng thái có spin của electron và của proton cùng chiều nằm cao hơn trạng thái có hai spin ngược chiều một lượng $h \times \qty{1420}{MHz}$. (b) Nếu proton là một cặp từ tích, số hạng tiếp xúc của nó sẽ có dấu và độ lớn như số hạng của trường điện, $-\tfrac{1}{3}$ thay cho $\tfrac{2}{3}$. Thứ tự của hai trạng thái sẽ đảo lại, và khoảng cách giữa chúng chỉ còn một nửa.
 :::
 
-::: example ex:mpl-hydrogen (Vạch của hiđro từ số hạng tiếp xúc)
+::: example ex:mpl-hydrogen (Vạch của hydro từ số hạng tiếp xúc)
 Tìm tần số và bước sóng của photon từ @eq:mpl-hyperfine. Các mômen là $\mu_\mathrm{e} = \qty{9.2848e-24}{J/T}$ và $\mu_\mathrm{p} = \qty{1.4106e-26}{J/T}$.
 
 *Ước lượng.* Trường của proton ở khoảng cách $a_0$ cỡ $\mu_0\mu_\mathrm{p}/4\pi a_0^3 = \qty{1e-7}{T.m/A} \times \qty{1.4e-26}{J/T}/\qty{1.5e-31}{m^3} \approx \qty{0.01}{T}$. Electron nằm trong trường đó có năng lượng $\mu_\mathrm{e}B \approx \qty{1e-25}{J}$. Vài lần giá trị ấy, chia cho $h$, được khoảng một gigahéc.
@@ -79,10 +79,10 @@ Tìm tần số và bước sóng của photon từ @eq:mpl-hyperfine. Các môm
 $$ \Delta E = \frac{8\mu_0\mu_\mathrm{e}\mu_\mathrm{p}}{3\pi a_0^3} = \qty{9.43e-25}{J} , $$
 tức 5,88 micrôelectronvôn. Tần số là $\nu = \Delta E/h = \qty{1.4228e9}{Hz}$, và bước sóng là $\lambda = c/\nu = \qty{0.2107}{m}$. Proton không đứng yên. Electron và proton cùng quay quanh khối tâm của chúng, nên đám mây co lại theo thừa số $1 + m_\mathrm{e}/m_\mathrm{p}$ và mật độ của nó tại proton giảm theo lập phương của thừa số ấy. Nhờ đó tần số giảm xuống còn \qty{1420.49}{MHz}.
 
-*Kiểm tra.* Tần số đo được là \qty{1420.405751766}{MHz} [@gould1994], nên phép tính lệch 6 phần $10^5$. Phần còn lại đến từ các hiệu ứng nhỏ của điện động lực học lượng tử. Nếu proton là một cặp từ tích, số hạng tiếp xúc $-\tfrac{1}{3}$ sẽ cho khoảng cách chỉ bằng một nửa, \qty{711}{MHz}, với hai trạng thái theo thứ tự ngược lại. Vạch đo được cho biết trường bên trong proton hướng cùng chiều mômen của nó. Mômen của proton sinh ra từ các điện tích chuyển động, chứ không phải từ các từ tích.
+*Kiểm tra.* Tần số đo được là \qty{1420.405751766}{MHz} [@gould1994], nên phép tính lệch 6 phần $10^5$. Phần còn lại đến từ các hiệu ứng nhỏ của điện động lực học lượng tử và từ kích thước của proton. Nếu proton là một cặp từ tích, số hạng tiếp xúc $-\tfrac{1}{3}$ sẽ cho khoảng cách chỉ bằng một nửa, \qty{711}{MHz}, với hai trạng thái theo thứ tự ngược lại. Vạch đo được cho biết trường bên trong proton hướng cùng chiều mômen của nó. Mômen của proton sinh ra từ các điện tích chuyển động, chứ không phải từ các từ tích.
 :::
 
-Ewen và Purcell tìm thấy vạch này trên bầu trời vô tuyến năm 1951, phát ra từ khí hiđro giữa các vì sao [@ewen1951]. Với bước sóng \qty{21}{cm}, nó đi xuyên qua lớp bụi che khuất ánh sáng của các ngôi sao, và các nhà thiên văn vô tuyến dùng nó để vẽ bản đồ các nhánh của Ngân Hà.
+Ewen và Purcell tìm thấy vạch này trên bầu trời vô tuyến năm 1951, phát ra từ khí hydro giữa các vì sao [@ewen1951]. Với bước sóng \qty{21}{cm}, nó đi xuyên qua lớp bụi che khuất ánh sáng của các ngôi sao, và các nhà thiên văn vô tuyến dùng nó để vẽ bản đồ các nhánh của Ngân Hà.
 
 ## Nam châm bên trong Trái Đất
 

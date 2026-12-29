@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E4-electrodynamics/02-multipoles/08-mpl-misconceptions.md
-source_hash: "660ea422"
+source_hash: "b23f92c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có sáu ý nghĩ sai hay gặp về đa cực. Mỗi ý dưới đây đi kèm bằng chứng cho thấy nó sai.
 
 ::: misconception mis:mpl-neutral-no-field (Một vật trung hoà không có trường ở bên ngoài)
-Điện tích toàn phần bằng không chỉ loại bỏ số hạng đầu tiên của @eq:mpl-expansion (@sec:mpl-expansion). Phần nào trong các mômen mà các điện tích không triệt tiêu nhau thì vẫn tạo ra trường. Một phân tử nước trung hoà về điện, nhưng mômen lưỡng cực \qty{6.2e-30}{C.m} của nó tạo ra một trường giảm theo $1/r^3$ và giữ các phân tử nước lỏng lại với nhau (@ex:mpl-water). Phân tử cacbon đioxit còn không có cả mômen lưỡng cực, nhưng mômen tứ cực của nó, \qty{-14.3e-40}{C.m^2}, đã được đo (@ex:mpl-co2). Chỉ một vật có mọi mômen bằng không, như một quả cầu tích điện được bao quanh bởi một vỏ cầu mang điện tích trái dấu, mới không có trường ở bên ngoài, và điều đó đòi hỏi đối xứng chính xác.
+Điện tích toàn phần bằng không chỉ loại bỏ số hạng đầu tiên của @eq:mpl-expansion (@sec:mpl-expansion). Phần nào trong các mômen mà các điện tích không triệt tiêu nhau thì vẫn tạo ra trường. Một phân tử nước trung hoà về điện, nhưng mômen lưỡng cực \qty{6.2e-30}{C.m} của nó tạo ra một trường giảm theo $1/r^3$ và góp phần giữ các phân tử nước lỏng lại với nhau (@ex:mpl-water). Phân tử cacbon điôxit còn không có cả mômen lưỡng cực, nhưng mômen tứ cực của nó, \qty{-14.3e-40}{C.m^2}, đã được đo (@ex:mpl-co2). Chỉ một vật có mọi mômen bằng không, như một quả cầu tích điện được bao quanh bởi một vỏ cầu mang điện tích trái dấu, mới không có trường ở bên ngoài, và điều đó đòi hỏi đối xứng chính xác.
 :::
 
 ::: misconception mis:mpl-origin (Mômen lưỡng cực của mọi vật đều phụ thuộc vào gốc toạ độ)
@@ -29,5 +29,5 @@ Hai lưỡng cực ngược chiều là một cách tạo ra tứ cực, nhưng 
 :::
 
 ::: misconception mis:mpl-down-to-source (Công thức lưỡng cực đúng tới tận nguồn)
-@eq:mpl-dipole-field là số hạng đầu tiên của một chuỗi theo $d/r$, với $d$ là kích thước của nguồn, và nó chỉ đúng khi $r \gg d$. Gần nguồn, các mômen bậc cao cộng thêm vào: ở cách tâm \qty{1.5}{cm}, từ trường của một nam châm đĩa cao hơn từ trường lưỡng cực 11 % (@lab:mpl-magnet-quadrupole). Bên trong nguồn, công thức hoàn toàn sai. Trường trung bình của một vòng dòng điện trên một quả cầu bao quanh nó hướng theo mômen, còn trường trung bình của một cặp điện tích thì hướng ngược mômen. Cả hai đều không có mặt trong trường xa (@eq:mpl-mean-fields). Vạch siêu tinh tế của hiđro ở \qty{21}{cm} đến từ phần ấy của trường: một mô hình coi proton là hai cực từ cho độ tách chỉ bằng một nửa, với thứ tự các mức bị đảo ngược (@ex:mpl-hydrogen).
+@eq:mpl-dipole-field là số hạng đầu tiên của một chuỗi theo $d/r$, với $d$ là kích thước của nguồn, và nó chỉ đúng khi $r \gg d$. Gần nguồn, các mômen bậc cao cộng thêm vào: ở cách tâm \qty{1.5}{cm}, từ trường của một nam châm đĩa cao hơn từ trường lưỡng cực 11 % (@lab:mpl-magnet-quadrupole). Bên trong nguồn, công thức hoàn toàn sai. Trường trung bình của một vòng dòng điện trên một quả cầu bao quanh nó hướng theo mômen, còn trường trung bình của một cặp điện tích thì hướng ngược mômen. Cả hai đều không có mặt trong trường xa (@eq:mpl-mean-fields). Vạch siêu tinh tế của hydro ở \qty{21}{cm} đến từ phần ấy của trường: một mô hình coi proton là hai cực từ cho độ tách chỉ bằng một nửa, với thứ tự các mức bị đảo ngược (@ex:mpl-hydrogen).
 :::

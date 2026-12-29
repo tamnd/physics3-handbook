@@ -1,12 +1,12 @@
 ---
 title: Các mômen trong trường
 source: content/E4-electrodynamics/02-multipoles/06-mpl-interaction.md
-source_hash: "a5bf5dba"
+source_hash: "0957b8ad"
 translator: agent
 reviewed_by: ""
 ---
 
-@eq:mpl-energy-series đã cho năng lượng của một hệ điện tích trong một trường biến thiên chậm trên phạm vi của hệ. Điện tích cảm nhận thế, lưỡng cực cảm nhận trường, còn tứ cực cảm nhận gradien của trường. Mục này dùng chuỗi ấy hai lần. Trước hết, mục này đặt một lưỡng cực trong trường của một lưỡng cực khác, và đó là lí do hai đĩa ở phần mở đầu sập vào nhau. Sau đó mục này chuyển sang hấp dẫn, nơi cùng chuỗi ấy cho ra thủy triều và sự quay chậm của trục Trái Đất.
+@eq:mpl-energy-series đã cho năng lượng của một hệ điện tích trong một trường biến thiên chậm trên phạm vi của hệ. Điện tích cảm nhận thế, lưỡng cực cảm nhận trường, còn tứ cực cảm nhận gradien của trường. Mục này dùng chuỗi ấy hai lần. Trước hết, mục này đặt một lưỡng cực trong trường của một lưỡng cực khác, và đó là lí do hai đĩa ở phần mở đầu sập vào nhau. Sau đó mục này chuyển sang hấp dẫn, nơi cùng chuỗi ấy cho ra thuỷ triều và sự quay chậm của trục Trái Đất.
 
 ## Hai lưỡng cực
 
@@ -29,7 +29,7 @@ Hai đĩa ở phần mở đầu nằm cạnh nhau, một đĩa cực bắc hư�
 $$ F = \frac{3\mu_0m^2}{4\pi r^4} = \qty{0.112}{N} . $$
 Trọng lượng của một đĩa là $W = \rho Vg = \qty{0.0174}{N}$, nên lực hút bằng 6,4 lần trọng lượng. Lực hút bằng trọng lượng khi $r^4 = 3\mu_0m^2/4\pi W$, tức ở $r = \qty{0.032}{m}$.
 
-*Kiểm tra.* Lực giảm theo $1/r^4$, nên ở \qty{1}{cm} nó lớn gấp 16 lần, tức \qty{1.8}{N}, bằng trọng lượng của một túi đường \qty{180}{g}. Khi hai đĩa gần nhau hơn khoảng hai lần đường kính, công thức lưỡng cực chỉ còn là một chỉ dẫn, và lực hút thật lúc hai đĩa chạm nhau còn lớn hơn nữa. Vì thế hai đĩa nhảy vào nhau từ cách vài xentimét và kẹp vào ngón tay nào chắn giữa đường.
+*Kiểm tra.* Lực giảm theo $1/r^4$, nên ở \qty{1}{cm} nó lớn gấp 16 lần, tức \qty{1.8}{N}, bằng trọng lượng của \qty{180}{g} đường. Khi hai đĩa gần nhau hơn khoảng hai lần đường kính, công thức lưỡng cực chỉ còn là một chỉ dẫn, và lực hút thật lúc hai đĩa chạm nhau còn lớn hơn nữa. Vì thế hai đĩa nhảy vào nhau từ cách vài xentimét và kẹp vào ngón tay nào chắn giữa đường.
 :::
 
 ## Hấp dẫn cũng có các mômen
@@ -40,15 +40,15 @@ Trái Đất quay quanh $z$ và bị dẹt ở hai cực. Các mômen quán tín
 $$ Q_{zz} = \int\rho\left(2z^2 - x^2 - y^2\right)\mathrm{d}V = -2(C - A) . $$
 Trái Đất dẹt có $C > A$ và $Q_{zz} < 0$, giống các hạt nhân dạng dẹt ở @sec:mpl-quadrupole. F4 đã viết cùng số hạng này với $J_2 = (C - A)/MR^2$ và dùng nó để làm quay quỹ đạo của các vệ tinh (@eq:lgd-j2).
 
-## Thủy triều
+## Thuỷ triều
 
-Mặt Trăng, có khối lượng $M'$ và ở khoảng cách $d$, kéo từng phần của Trái Đất. Khai triển thế của nó quanh tâm Trái Đất. Số hạng biến thiên đầu tiên là một trường đều $GM'/d^2$ hướng về Mặt Trăng, bằng \qty{3.32e-5}{m/s^2}. Trường này kéo mọi phần của Trái Đất như nhau, nên Trái Đất rơi quanh khối tâm chung, và một vật trên Trái Đất không cảm nhận được nó. Phần còn lại là gradien của trường, tức trường thủy triều. Ở khoảng cách $R$ tính từ tâm Trái Đất, trên đường thẳng tới Mặt Trăng, trường này bằng $2GM'R/d^3$, hướng ra xa tâm ở cả hai phía. Theo phương vuông góc với đường thẳng đó, nó bằng $GM'R/d^3$, hướng vào trong (@fig:mpl-tide). Dạng này là trường của một tứ cực, tức các đạo hàm bậc hai của thế của Mặt Trăng. Ở mặt đất, nó bằng \qty{1.10e-6}{m/s^2} dọc theo đường thẳng, bằng một phần ba mươi trường kéo đều.
+Mặt Trăng, có khối lượng $M'$ và ở khoảng cách $d$, kéo từng phần của Trái Đất. Khai triển thế của nó quanh tâm Trái Đất. Số hạng biến thiên đầu tiên là một trường đều $GM'/d^2$ hướng về Mặt Trăng, bằng \qty{3.32e-5}{m/s^2}. Trường này kéo mọi phần của Trái Đất như nhau, nên Trái Đất rơi quanh khối tâm chung, và một vật trên Trái Đất không cảm nhận được nó. Phần còn lại là gradien của trường, tức trường thuỷ triều. Ở khoảng cách $R$ tính từ tâm Trái Đất, trên đường thẳng tới Mặt Trăng, trường này bằng $2GM'R/d^3$, hướng ra xa tâm ở cả hai phía. Theo phương vuông góc với đường thẳng đó, nó bằng $GM'R/d^3$, hướng vào trong (@fig:mpl-tide). Dạng này là trường của một tứ cực, tức các đạo hàm bậc hai của thế của Mặt Trăng. Ở mặt đất, nó bằng \qty{1.10e-6}{m/s^2} dọc theo đường thẳng, bằng một phần ba mươi trường kéo đều.
 
 ::: figure fig:mpl-tide {fig=e4-02-tide width=1}
-Trường thủy triều của Mặt Trăng trên Trái Đất, nhìn từ phía trên cực. (a) Lực kéo của Mặt Trăng tại các điểm của Trái Đất (mũi tên màu xám), mạnh hơn ở phía gần, với Mặt Trăng được vẽ gần hơn thực tế rất nhiều. (b) Như (a), nhưng đã trừ đi lực kéo tại tâm: đó là trường thủy triều, hướng ra ngoài dọc theo đường thẳng tới Mặt Trăng ở cả hai phía và hướng vào trong theo phương vuông góc. Đại dương bị kéo dài được vẽ phóng đại rất nhiều (màu nhấn). Trái Đất quay bên dưới hai chỗ phình, và một bờ biển gặp hai lần nước lớn trong mỗi vòng quay.
+Trường thuỷ triều của Mặt Trăng trên Trái Đất, nhìn từ phía trên cực. (a) Lực kéo của Mặt Trăng tại các điểm của Trái Đất (mũi tên màu xám), mạnh hơn ở phía gần, với Mặt Trăng được vẽ gần hơn thực tế rất nhiều. (b) Như (a), nhưng đã trừ đi lực kéo tại tâm: đó là trường thuỷ triều, hướng ra ngoài dọc theo đường thẳng tới Mặt Trăng ở cả hai phía và hướng vào trong theo phương vuông góc. Đại dương bị kéo dài được vẽ phóng đại rất nhiều (màu nhấn). Trái Đất quay bên dưới hai chỗ phình, và một bờ biển gặp hai lần nước lớn trong mỗi vòng quay.
 :::
 
-Trường thủy triều kéo dài các đại dương dọc theo đường thẳng tới Mặt Trăng thành hai chỗ phình. Trái Đất quay bên dưới chúng mỗi ngày một vòng trong khi Mặt Trăng tiếp tục di chuyển, nên phần lớn các bờ biển có hai lần nước lớn trong khoảng 24 giờ 50 phút. Mặt Trời cũng tạo ra một trường thủy triều, \qty{5.05e-7}{m/s^2}, bằng 0,46 lần trường của Mặt Trăng. Khối lượng của Mặt Trời lớn hơn nhiều, nhưng nó ở xa hơn nhiều, và trường thủy triều giảm theo $1/d^3$. Vào lúc trăng non và trăng tròn, hai trường cùng phương và thủy triều lớn; vào lúc trăng thượng huyền và hạ huyền, chúng vuông góc với nhau và thủy triều nhỏ.
+Trường thuỷ triều kéo dài các đại dương dọc theo đường thẳng tới Mặt Trăng thành hai chỗ phình. Trái Đất quay bên dưới chúng mỗi ngày một vòng trong khi Mặt Trăng tiếp tục di chuyển, nên phần lớn các bờ biển có hai lần nước lớn trong khoảng 24 giờ 50 phút. Mặt Trời cũng tạo ra một trường thuỷ triều, \qty{5.05e-7}{m/s^2}, bằng 0,46 lần trường của Mặt Trăng. Khối lượng của Mặt Trời lớn hơn nhiều, nhưng nó ở xa hơn nhiều, và trường thuỷ triều giảm theo $1/d^3$. Vào lúc trăng non và trăng tròn, hai trường cùng phương và thuỷ triều lớn; vào lúc trăng thượng huyền và hạ huyền, chúng vuông góc với nhau và thuỷ triều nhỏ.
 
 ## Trục quay của Trái Đất
 

@@ -5,7 +5,7 @@ title: Misconceptions
 Six wrong ideas about multipoles are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:mpl-neutral-no-field (A neutral body has no field outside)
-A total charge of zero removes only the first term of @eq:mpl-expansion (@sec:mpl-expansion). Whatever the charges do not cancel in their moments still makes a field. A molecule of water has no net charge, but its dipole moment of \qty{6.2e-30}{C.m} makes a field that falls as $1/r^3$ and holds the molecules of liquid water together (@ex:mpl-water). A molecule of carbon dioxide has no dipole moment either, but its quadrupole moment, \qty{-14.3e-40}{C.m^2}, has been measured (@ex:mpl-co2). Only a body with every moment zero, such as a ball of charge with a spherical shell of the opposite charge around it, has no field outside, and that needs exact symmetry.
+A total charge of zero removes only the first term of @eq:mpl-expansion (@sec:mpl-expansion). Whatever the charges do not cancel in their moments still makes a field. A molecule of water has no net charge, but its dipole moment of \qty{6.2e-30}{C.m} makes a field that falls as $1/r^3$ and helps to hold the molecules of liquid water together (@ex:mpl-water). A molecule of carbon dioxide has no dipole moment either, but its quadrupole moment, \qty{-14.3e-40}{C.m^2}, has been measured (@ex:mpl-co2). Only a body with every moment zero, such as a ball of charge with a spherical shell of the opposite charge around it, has no field outside, and that needs exact symmetry.
 :::
 
 ::: misconception mis:mpl-origin (The dipole moment of any body depends on the origin)

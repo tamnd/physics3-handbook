@@ -25,7 +25,7 @@ The two discs of the opening lie side by side, one north up and one south up, wi
 $$ F = \frac{3\mu_0m^2}{4\pi r^4} = \qty{0.112}{N} . $$
 The weight of one disc is $W = \rho Vg = \qty{0.0174}{N}$, so the pull is 6.4 times the weight. The pull equals the weight where $r^4 = 3\mu_0m^2/4\pi W$, at $r = \qty{0.032}{m}$.
 
-*Check.* The force falls as $1/r^4$, so at \qty{1}{cm} it is 16 times larger, \qty{1.8}{N}, the weight of a bag of sugar of \qty{180}{g}. Closer than about two diameters the dipole formula is only a guide, and the real pull at contact is larger still. That is why the two discs jump together from a few centimetres and pinch a finger that is in the way.
+*Check.* The force falls as $1/r^4$, so at \qty{1}{cm} it is 16 times larger, \qty{1.8}{N}, the weight of \qty{180}{g} of sugar. Closer than about two diameters the dipole formula is only a guide, and the real pull at contact is larger still. That is why the two discs jump together from a few centimetres and pinch a finger that is in the way.
 :::
 
 ## Gravity has moments too
