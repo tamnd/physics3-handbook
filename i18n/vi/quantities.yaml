@@ -1542,6 +1542,13 @@ feedback fraction of a loop: hệ số hồi tiếp của một vòng
 closed-loop gain of an amplifier: hệ số khuếch đại vòng kín của một bộ khuếch đại
 feedback resistor of an op-amp circuit: điện trở hồi tiếp của mạch khuếch đại thuật toán
 input offset voltage of an op-amp: điện áp lệch đầu vào của bộ khuếch đại thuật toán
+loop gain, the gain once round a loop: hệ số khuếch đại vòng, hệ số khuếch đại đi hết một vòng
+phase margin of a loop: độ dự trữ pha của một vòng
+crossing frequency of a loop gain: tần số cắt của hệ số khuếch đại vòng
+capacitance of a photodiode: điện dung của một điôt quang
+frequency of an oscillator: tần số của một mạch dao động
+gain of the amplifier of an oscillator: hệ số khuếch đại của bộ khuếch đại trong một mạch dao động
+delay once round a loop: thời gian trễ đi hết một vòng
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

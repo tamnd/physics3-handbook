@@ -63,6 +63,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the quality factor of a closed loop that rings'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'a large momentum in units of $\hbar/a$'
@@ -2607,6 +2610,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the loop gain, $A\beta_\mathrm{f}$, the gain once round a loop'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the length of the pendulum, from the hook to the centre of the phone'
@@ -2962,6 +2968,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the delay once round a loop'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the lifetime of a level'
@@ -4465,6 +4474,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the gain of the forward part of a loop, which may change with the frequency'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: '$1 - h^2/2$, the diagonal of $M$'
@@ -5251,6 +5263,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the gain of the amplifier of an oscillator; for the howl, the loop gain at the peak of the speaker with the microphone at 1 m'
       # R1 Special Relativity, chapter 8
       - scope: R1/08-energy-and-momentum
         meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
@@ -9611,6 +9626,9 @@ symbols:
     meaning: 'the frequency at the middle of a line or a spectrum'
     volume: Q1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the frequency of an oscillator'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the centre of a resonance'
@@ -14077,6 +14095,21 @@ symbols:
     macro: 'f_\mathrm{GBW}'
     meaning: 'the gain-bandwidth product of an op-amp'
     concept: gain-bandwidth-product
+    volume: E2
+  - latex: '\varphi_\mathrm{m}'
+    macro: '\varphi_\mathrm{m}'
+    meaning: 'the phase margin of a loop, 180° plus the phase of the loop gain where its size is 1'
+    concept: phase-margin
+    volume: E2
+  - latex: 'f_\mathrm{x}'
+    macro: 'f_\mathrm{x}'
+    meaning: 'the crossing frequency, where the size of the loop gain is 1'
+    concept: phase-margin
+    volume: E2
+  - latex: 'C_\mathrm{d}'
+    macro: 'C_\mathrm{d}'
+    meaning: 'the capacitance of a photodiode'
+    concept: phase-margin
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'

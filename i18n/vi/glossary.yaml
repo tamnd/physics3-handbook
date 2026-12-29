@@ -7234,3 +7234,48 @@ entries:
     vi: định niên đại bằng tuế sai
     home: F7
     source: common use
+  - en: negative feedback
+    vi: hồi tiếp âm
+    home: E2
+    source: university textbooks
+  - en: loop gain
+    vi: hệ số khuếch đại vòng
+    home: E2
+    source: university textbooks
+    note: the gain once round a loop, A beta_f
+  - en: positive feedback
+    vi: hồi tiếp dương
+    home: E2
+    source: university textbooks
+  - en: phase margin
+    vi: độ dự trữ pha
+    home: E2
+    source: university textbooks
+    note: 180 degrees plus the phase of the loop gain where its size is 1
+  - en: Barkhausen criterion
+    vi: điều kiện Barkhausen
+    home: E2
+    source: university textbooks
+  - en: Wien bridge oscillator
+    vi: mạch dao động cầu Wien
+    home: E2
+    source: university textbooks
+  - en: crossover distortion
+    vi: méo giao điểm
+    home: E2
+    source: university textbooks
+    note: the dead zone of a push-pull pair
+  - en: phase-shift oscillator
+    vi: mạch dao động dịch pha
+    home: E2
+    source: university textbooks
+  - en: crossing frequency
+    vi: tần số cắt của vòng
+    home: E2
+    source: university textbooks
+    note: where the loop gain has the size 1
+  - en: acoustic feedback
+    vi: hồi tiếp âm thanh
+    home: E2
+    source: university textbooks
+    note: the howl of a microphone near its speaker
