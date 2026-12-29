@@ -85,7 +85,8 @@ def wien(a, b):
     for lg in (-math.log10(2), math.log10(2)):
         d = math.degrees(cmath.phase(beta(lg)))
         g.point(lg, d, r=1.5, color="ink")
-        b.label(g(lg, d), rf"{d:+.1f}^\circ", pos="right" if d > 0 else "left", size="footnotesize", gap=3)
+        # above right of the upper point and below left of the lower one, the sides away from the falling curve
+        b.label(g(lg, d), rf"{d:+.1f}^\circ", pos="above right" if d > 0 else "below left", size="footnotesize", gap=4)
     g.point(0, 0, r=1.5, color="accent")
     b.label(g(1, 55), r"f/f_0", pos="left", size="footnotesize", gap=3)
     b.caption = "the fraction fed back"

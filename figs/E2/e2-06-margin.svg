@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.51pt" height="147.05pt" viewBox="0 0 363.51 147.05">
 <!-- figure e2-06-margin from figs/E2/e2-06-margin.py, function margin_fig; fig:fbk-margin -->
-<metadata id="m3-figure">{"name": "e2-06-margin", "source": "figs/E2/e2-06-margin.py", "function": "margin_fig", "labels": ["fig:fbk-margin"], "sha256": "77d43b0667d5450bbfd306f51dfebf3441f496522aa97e8aac10e9153fadaa9b", "alt": "Two graphs against the frequency in units of f u, on a logarithmic scale from 0.01 to 10. The first gives the size of the loop gain, also on a logarithmic scale from 0.01 to 100. It falls as a straight line, ten times for each decade, and above the second pole f 2 it bends to fall a hundred times for each decade; a dashed line continues the first slope. It crosses the level 1 at f x, 0.71. The second graph gives the phase of the loop gain, from minus 90 degrees at low frequencies down towards minus 180 degrees. A vertical line at f x meets the curve at minus 135 degrees, and an arrow from there down to minus 180 degrees is marked phi m equals 45 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-margin", "source": "figs/E2/e2-06-margin.py", "function": "margin_fig", "labels": ["fig:fbk-margin"], "sha256": "9c405aa647af79d1e8dddfc20c3f1b2baa95f5beab45030ba3db106ef7dbd12e", "alt": "Two graphs against the frequency in units of f u, on a logarithmic scale from 0.01 to 10. The first gives the size of the loop gain, also on a logarithmic scale from 0.01 to 100. It falls as a straight line, ten times for each decade, and above the second pole f 2 it bends to fall a hundred times for each decade; a dashed line continues the first slope. It crosses the level 1 at f x, 0.71. The second graph gives the phase of the loop gain, from minus 90 degrees at low frequencies down towards minus 180 degrees. A vertical line at f x meets the curve at minus 135 degrees, and an arrow from there down to minus 180 degrees is marked phi m equals 45 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -288,8 +288,8 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 231.73 -103.15 L 357.91 -103.15 " transform="matrix(0.994, 0, 0, -0.994, -10.657, 1.384)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 231.73 -30.07 L 232.16 -30.11 L 232.59 -30.13 L 233.01 -30.13 L 233.44 -30.16 L 233.83 -30.16 L 234.68 -30.22 L 235.11 -30.22 L 235.53 -30.25 L 235.96 -30.25 L 236.39 -30.27 L 236.78 -30.3 L 237.21 -30.33 L 237.63 -30.33 L 238.06 -30.36 L 238.91 -30.42 L 239.3 -30.42 L 239.73 -30.44 L 240.16 -30.47 L 240.58 -30.5 L 241.43 -30.56 L 241.83 -30.59 L 242.25 -30.61 L 242.68 -30.64 L 243.1 -30.67 L 243.95 -30.73 L 244.35 -30.75 L 244.77 -30.79 L 246.05 -30.87 L 246.48 -30.9 L 246.87 -30.96 L 247.3 -30.98 L 247.72 -31.01 L 248.15 -31.04 L 248.57 -31.1 L 249 -31.12 L 249.39 -31.18 L 249.82 -31.21 L 250.25 -31.24 L 250.67 -31.29 L 251.1 -31.35 L 251.52 -31.38 L 251.92 -31.43 L 252.34 -31.47 L 252.77 -31.52 L 253.19 -31.58 L 253.62 -31.61 L 254.05 -31.66 L 254.44 -31.72 L 255.29 -31.83 L 255.72 -31.89 L 256.14 -31.95 L 256.57 -32 L 256.96 -32.06 L 257.39 -32.12 L 257.82 -32.2 L 258.24 -32.26 L 259.09 -32.37 L 259.49 -32.46 L 259.91 -32.52 L 260.34 -32.6 L 260.76 -32.68 L 261.19 -32.74 L 261.61 -32.83 L 262.01 -32.91 L 262.44 -33 L 262.86 -33.05 L 263.71 -33.22 L 264.13 -33.34 L 264.53 -33.42 L 264.96 -33.51 L 265.38 -33.59 L 265.81 -33.7 L 266.23 -33.79 L 266.66 -33.9 L 267.05 -33.99 L 267.9 -34.21 L 268.33 -34.33 L 269.18 -34.56 L 269.58 -34.67 L 270 -34.81 L 270.85 -35.04 L 271.28 -35.18 L 271.71 -35.32 L 272.1 -35.43 L 273.38 -35.86 L 273.8 -36.03 L 274.23 -36.17 L 274.62 -36.31 L 275.05 -36.48 L 275.48 -36.65 L 275.9 -36.82 L 276.33 -36.99 L 277.17 -37.33 L 277.57 -37.5 L 278 -37.7 L 278.42 -37.87 L 278.85 -38.07 L 279.27 -38.27 L 279.7 -38.47 L 280.1 -38.66 L 280.52 -38.89 L 280.94 -39.09 L 281.79 -39.55 L 282.22 -39.77 L 282.62 -40 L 283.04 -40.25 L 283.47 -40.48 L 283.89 -40.73 L 284.74 -41.24 L 285.14 -41.5 L 285.56 -41.78 L 285.99 -42.07 L 286.42 -42.32 L 286.84 -42.6 L 287.27 -42.92 L 287.66 -43.2 L 288.51 -43.82 L 288.94 -44.14 L 289.37 -44.45 L 289.79 -44.79 L 290.19 -45.1 L 290.61 -45.44 L 291.04 -45.78 L 291.46 -46.15 L 291.89 -46.49 L 292.31 -46.86 L 292.71 -47.23 L 293.14 -47.59 L 293.56 -47.99 L 293.99 -48.36 L 294.83 -49.15 L 295.23 -49.58 L 295.66 -49.98 L 296.08 -50.4 L 296.51 -50.82 L 296.93 -51.25 L 297.36 -51.68 L 297.76 -52.13 L 298.18 -52.58 L 298.6 -53.04 L 299.45 -53.94 L 299.88 -54.43 L 300.28 -54.91 L 300.7 -55.39 L 301.13 -55.87 L 301.55 -56.35 L 301.98 -56.86 L 302.4 -57.35 L 302.8 -57.85 L 303.22 -58.37 L 303.65 -58.88 L 304.08 -59.39 L 304.5 -59.93 L 304.93 -60.44 L 305.32 -60.94 L 306.6 -62.56 L 307.02 -63.07 L 307.45 -63.61 L 307.85 -64.15 L 309.55 -66.3 L 309.97 -66.87 L 310.37 -67.41 L 310.8 -67.95 L 311.65 -69.02 L 312.07 -69.53 L 312.49 -70.07 L 312.89 -70.61 L 313.32 -71.15 L 313.74 -71.66 L 314.17 -72.2 L 314.59 -72.71 L 315.02 -73.25 L 315.44 -73.76 L 315.84 -74.27 L 316.27 -74.78 L 316.69 -75.26 L 317.54 -76.28 L 317.97 -76.76 L 318.36 -77.24 L 318.79 -77.73 L 319.21 -78.21 L 319.64 -78.66 L 320.06 -79.14 L 320.49 -79.6 L 320.88 -80.05 L 321.31 -80.5 L 321.74 -80.93 L 322.16 -81.36 L 322.59 -81.81 L 323.83 -83.06 L 324.68 -83.85 L 325.11 -84.25 L 325.54 -84.64 L 325.93 -85.01 L 326.36 -85.38 L 327.63 -86.49 L 328.06 -86.83 L 328.45 -87.17 L 328.88 -87.51 L 329.31 -87.85 L 330.15 -88.47 L 330.58 -88.78 L 330.98 -89.09 L 331.4 -89.4 L 331.83 -89.69 L 332.25 -90 L 332.68 -90.29 L 333.1 -90.54 L 333.5 -90.82 L 333.93 -91.11 L 335.2 -91.87 L 335.63 -92.13 L 336.02 -92.35 L 336.45 -92.58 L 336.87 -92.84 L 337.3 -93.06 L 337.72 -93.29 L 338.15 -93.49 L 338.54 -93.71 L 338.97 -93.91 L 339.4 -94.11 L 339.82 -94.34 L 340.25 -94.51 L 340.67 -94.71 L 341.07 -94.9 L 341.49 -95.07 L 341.92 -95.27 L 342.34 -95.44 L 342.77 -95.61 L 343.2 -95.79 L 343.59 -95.95 L 344.02 -96.12 L 344.44 -96.26 L 344.87 -96.43 L 345.29 -96.58 L 345.72 -96.72 L 346.11 -96.86 L 346.54 -97 L 347.82 -97.43 L 348.24 -97.54 L 348.64 -97.68 L 349.06 -97.8 L 349.49 -97.91 L 349.91 -98.02 L 350.76 -98.25 L 351.16 -98.36 L 351.59 -98.48 L 352.01 -98.59 L 352.43 -98.67 L 352.86 -98.79 L 353.29 -98.9 L 353.68 -98.99 L 354.11 -99.07 L 354.53 -99.19 L 354.96 -99.27 L 355.38 -99.35 L 355.81 -99.44 L 356.23 -99.52 L 356.63 -99.61 L 357.05 -99.7 L 357.48 -99.75 L 357.91 -99.84 " transform="matrix(0.994, 0, 0, -0.994, -10.657, 1.384)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 309.52 -111.35 L 309.52 -21.23 " transform="matrix(0.994, 0, 0, -0.994, -10.657, 1.384)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 320.04 -66.28 L 320.04 -100.31 " transform="matrix(0.994, 0, 0, -0.994, -10.657, 1.384)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0, 0.994, 0.994, 0, 307.324, 99.204)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 306.99 -66.28 L 306.99 -100.31 " transform="matrix(0.994, 0, 0, -0.994, -10.657, 1.384)"/>
+<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0, 0.994, 0.994, 0, 294.369, 99.204)"/>
 <path fill="#a1381b" d="M 298.36 67.23 C 298.36 66.41 297.7 65.75 296.88 65.75 C 296.05 65.75 295.39 66.41 295.39 67.23 C 295.39 68.05 296.05 68.72 296.88 68.72 C 297.7 68.72 298.36 68.05 298.36 67.23 Z M 298.36 67.23 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="196.593" y="106.465"/>
@@ -344,20 +344,20 @@
 <use xlink:href="#glyph-0-0" x="344.953" y="121.092"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="313.26" y="87.73"/>
+<use xlink:href="#glyph-1-4" x="257.719" y="90.181"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="317.598" y="89.601"/>
+<use xlink:href="#glyph-2-2" x="262.058" y="92.052"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="325.26" y="87.73"/>
+<use xlink:href="#glyph-1-5" x="269.72" y="90.181"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="333.501" y="87.73"/>
-<use xlink:href="#glyph-1-7" x="337.644" y="87.73"/>
+<use xlink:href="#glyph-1-6" x="277.96" y="90.181"/>
+<use xlink:href="#glyph-1-7" x="282.103" y="90.181"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="341.793" y="84.389"/>
+<use xlink:href="#glyph-3-1" x="286.253" y="86.84"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="285.079" y="28.613"/>
