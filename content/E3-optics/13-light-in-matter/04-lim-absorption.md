@@ -21,7 +21,7 @@ Chemists often use the absorbance $A_{10} = \log_{10}(I_0/I)$. By @eq:lim-beer, 
 
 The derivation shows when the law holds.
 
-- The absorbers must act alone. A strong beam can lift so many absorbers into their upper level that fewer are left to absorb, and then $\alpha_\mathrm{a}$ falls as $I$ grows.
+- The absorbers must act each on its own. A strong beam can lift so many absorbers into their upper level that fewer are left to absorb, and then $\alpha_\mathrm{a}$ falls as $I$ grows.
 - Light that is scattered out of the beam is lost from it too. In a cloudy material, such as milk, the same law holds with an extinction coefficient for absorption and scattering together, as in B1 (@eq:col-extinction).
 - The law describes the light inside the material. Each face of a slab also reflects a few per cent (@eq:frs-normal-rt). Data sheets give the internal transmittance, without the reflections.
 
@@ -48,10 +48,10 @@ For blue light $z_{1/2} = 0.693/\qty{0.0092}{m^{-1}} = \qty{75}{m}$. The light t
 A cross-section shows how weak this absorption is. A cubic metre of water holds $N = 3.34 \times 10^{28}$ molecules. At \qty{700}{nm}, @eq:lim-beer gives $\sigma = \alpha_\mathrm{a}/N = \qty{1.9e-29}{m^2}$. A molecule of water is about \qty{0.3}{nm} across, so it presents about $10^{-19}\ \mathrm{m^2}$. It catches a red photon that falls on only a ten-billionth of that area.
 
 ::: figure fig:lim-water {fig=e3-13-water width=1}
-The absorption of pure water. (a) The absorption coefficient against the wavelength, on a logarithmic scale. The dots are the measurements of Pope and Fry, from \qty{380}{nm} to \qty{700}{nm} [@pope1997]. The line is the older table of Segelstein, from the data set `refractive-index`, which reaches further into the infrared. Below about \qty{500}{nm} it lies well above the dots, up to nine times at \qty{417.5}{nm}. (b) The share of white light of equal power at each wavelength that is left after 1, 4, 10 and 30 metres of water, from the values of Pope and Fry. The squares show its colour, brightness included.
+The absorption of pure water. (a) The absorption coefficient against the wavelength, on a logarithmic scale. The dots are the measurements of Pope and Fry, from \qty{380}{nm} to \qty{700}{nm} [@pope1997]. The line is the older table of Segelstein, from the data set `refractive-index`, which reaches further into the infrared. Below about \qty{500}{nm} it lies well above the dots, almost nine times at \qty{417.5}{nm}. (b) The share of white light of equal power at each wavelength that is left after 1, 4, 10 and 30 metres of water, from the values of Pope and Fry, and of Segelstein above \qty{700}{nm}. The squares show its colour, brightness included.
 :::
 
-The figure shows that the older table, of Segelstein [@segelstein1981], agrees with Pope and Fry in the red, but lies far above them in the blue. Where the absorption is this weak, light scattered out of a beam is hard to tell from light absorbed. The integrating cavity keeps the scattered light, so it measures the absorption alone.
+The figure shows that the older table, of Segelstein [@segelstein1981], agrees with Pope and Fry in the red, but lies far above them in the blue. Where the absorption is this weak, light scattered out of a beam is hard to tell from light absorbed. The integrating cavity keeps the scattered light, so it measures only the absorption.
 
 Why does water absorb in the red at all? Its electrons absorb only in the ultraviolet, and its molecules vibrate in the infrared. The stretch of the bond between oxygen and hydrogen absorbs near \qty{3}{\mu m}, the last term of the Sellmeier fit of water (@tbl:lim-resonances). Braun and Smirnov showed that the red absorption comes from overtones of this vibration [@braun1993]. A photon of red light starts four or more quanta of vibration at once. These overtones are weak, with bands at \qty{760}{nm}, \qty{660}{nm} and \qty{605}{nm}. They saw the blue colour by looking at white light through a tube of water \qty{3}{m} long. Heavy water, $\mathrm{D_2O}$, has heavier atoms, so all its vibrations lie lower in frequency. Its overtones move out of the visible, and heavy water is colourless. Braun and Smirnov call water "the only example from nature in which color originates from vibrational transitions".
 
@@ -59,5 +59,5 @@ Why does water absorb in the red at all? Its electrons absorb only in the ultrav
 1. A layer \qty{5}{mm} thick passes \qty{80}{\%} of the light inside it. What share does a layer \qty{20}{mm} thick pass?
 2. A dye solution has the absorbance 0.30 in a cell \qty{10}{mm} long. What absorbance does it have at twice the concentration in a cell \qty{5}{mm} long?
 3. Use the values of Pope and Fry at \qty{650}{nm} to find the depth of water that halves the light of that colour.
-4. Why does a cloudy material not obey @eq:lim-beer with the absorption coefficient alone?
+4. Why does a cloudy material not obey @eq:lim-beer with only the absorption coefficient?
 :::

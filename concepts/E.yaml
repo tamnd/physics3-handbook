@@ -2148,7 +2148,7 @@
   term:
     en: Sellmeier equation
     vi: công thức Sellmeier
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/03-lim-dispersion
   prerequisites: [normal-dispersion]
 - id: abbe-number
   term:
@@ -2156,25 +2156,25 @@
     vi: số Abbe
   forms:
     en: [Abbe numbers]
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/03-lim-dispersion
   prerequisites: [normal-dispersion]
 - id: beer-lambert-law
   term:
     en: Beer-Lambert law
     vi: định luật Beer-Lambert
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/04-lim-absorption
   prerequisites: [complex-refractive-index, irradiance]
 - id: group-index
   term:
     en: group index
     vi: chiết suất nhóm
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/05-lim-group
   prerequisites: [group-velocity, refractive-index]
 - id: plasma-frequency
   term:
     en: plasma frequency
     vi: tần số plasma
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/06-lim-metals
   prerequisites: [lorentz-oscillator-model]
 # E4 Electrodynamics
 # The ideas of E4 (docs/plan/volumes/E4.md). Each home is a chapter folder until the chapter is written. E1 keeps the

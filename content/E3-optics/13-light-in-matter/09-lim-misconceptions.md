@@ -13,7 +13,7 @@ The spread of the colours is set by $n_\mathrm{F} - n_\mathrm{C}$, not by $n$. N
 :::
 
 ::: misconception mis:lim-water-sky (Water is blue because it reflects the sky)
-A pool with a white floor looks blue under a grey sky, and so does a long tube of pure water lit with white light [@braun1993]. Water absorbs red light weakly but measurably. A path of \qty{4}{m} passes \qty{96}{\%} of blue light at \qty{450}{nm} and only \qty{8}{\%} of red light at \qty{700}{nm} (@ex:lim-water-red). Heavy water, whose absorption bands lie further in the infrared, is almost colourless. The reflected sky adds to the colour of a lake, but the blue of deep clear water is its own.
+A pool with a white floor looks blue under a grey sky, and so does a long tube of pure water lit with white light [@braun1993]. Water absorbs red light weakly but measurably. A path of \qty{4}{m} passes \qty{96}{\%} of blue light at \qty{450}{nm} and only \qty{8}{\%} of red light at \qty{700}{nm} (@ex:lim-water-red of @sec:lim-absorption). Heavy water, whose absorption bands lie further in the infrared, is almost colourless. The reflected sky adds to the colour of a lake, but the blue of deep clear water is its own.
 :::
 
 ::: misconception mis:lim-index-below-one (An index below 1 means a signal faster than light)
@@ -21,7 +21,7 @@ X-rays in glass, radio waves in the ionosphere and ultraviolet light in sodium a
 :::
 
 ::: misconception mis:lim-shine (A metal shines because its surface is smooth)
-Glass and water can be smoother than any metal, yet they reflect only about \qty{4}{\%} and \qty{2}{\%} at normal incidence (@eq:frs-normal-rt). A metal reflects almost all visible light because its free electrons follow the field and screen it out below the plasma frequency (@eq:lim-free). Above that frequency the same metal turns clear. A film of sodium is a mirror in the visible and a window at \qty{200}{nm} (@tbl:lim-alkali). Smoothness decides only whether the reflection forms an image or a sheen.
+Glass and water can be smoother than any metal, yet they reflect only about \qty{4}{\%} and \qty{2}{\%} at normal incidence (@eq:frs-normal-rt). Silver and aluminium reflect almost all visible light because their free electrons follow the field and screen it out below the plasma frequency (@eq:lim-free), as @sec:lim-metals shows. Above that frequency a metal turns clear. A film of sodium is a mirror in the visible and a window at \qty{200}{nm} (@tbl:lim-alkali). Smoothness decides only whether the reflection forms an image or a sheen.
 :::
 
 ::: misconception mis:lim-dense-scatter (More molecules always scatter more light)

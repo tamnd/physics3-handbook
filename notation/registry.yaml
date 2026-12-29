@@ -1658,6 +1658,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the air mass'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the number of the lower level of a line'
@@ -2573,6 +2576,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the absorption cross-section'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the width of a peak in the data, the standard deviation of a bell curve'
@@ -3049,7 +3055,7 @@ symbols:
     local:
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
-        meaning: 'the time by which a wave is delayed'
+        meaning: 'the time by which a wave is delayed, and the optical depth'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the delay once round a loop'
@@ -4595,6 +4601,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the constant term of Cauchy''s formula, and the apex angle of a prism'
       # E2 chapter 6, Feedback and stability
       - scope: E2/06-feedback-and-stability
         meaning: 'the gain of the forward part of a loop, which may change with the frequency'
@@ -8371,6 +8380,9 @@ symbols:
     meaning: the hidden volume of the bottle and the tube of a syringe
     volume: T1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the Abbe number'
       - scope: E3/03-lenses-mirrors
         meaning: the Abbe number of a glass
   - latex: 'h_\mathrm{e}'
@@ -9832,6 +9844,10 @@ symbols:
     macro: 'v_\mathrm{g}'
     meaning: 'the group velocity of a matter wave'
     volume: Q1
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the group velocity'
   - latex: '\mathrm{d}P'
     macro: '\mathrm{d}P'
     meaning: 'the probability of finding the particle in the small volume $\mathrm{d}V$'
@@ -10332,6 +10348,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the denominator $(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2$, and the dispersion parameter of a fibre'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the shift from Ptolemy''s longitude to the longitude for J2000'
@@ -12855,6 +12874,10 @@ symbols:
     macro: 'n_\mathrm{g}'
     meaning: 'the index of the glass under a coating'
     volume: E3
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the group index'
   # S15 Energy, Momentum and Rotation, chapter 1
   - latex: '\sin\theta'
     macro: '\sin\theta'
@@ -14375,6 +14398,10 @@ symbols:
     meaning: 'the bond length of a molecule'
     concept: quantum-harmonic-oscillator
     volume: Q2
+    local:
+      # E3 chapter 13, Light in matter
+      - scope: E3/13-light-in-matter
+        meaning: 'the classical radius of the electron'
   - latex: 'a_j'
     macro: 'a_j'
     meaning: 'the coefficient of $\xi^j$ in the polynomial of a state'
@@ -15387,4 +15414,48 @@ symbols:
   - latex: 'y_\mathrm{C}'
     macro: 'y_\mathrm{C}'
     meaning: '$1/(n_\mathrm{C}^2 - 1)$ for a glass'
+    volume: E3
+  - latex: 'B_\mathrm{c}'
+    macro: 'B_\mathrm{c}'
+    meaning: 'the constant of the $1/\lambda^2$ term of Cauchy''s formula'
+    volume: E3
+  - latex: 'B_i'
+    macro: 'B_i'
+    meaning: 'the strength of a term of the Sellmeier equation'
+    volume: E3
+  - latex: 'C_i'
+    macro: 'C_i'
+    meaning: 'the constant $\lambda_i^2$ of a term of the Sellmeier equation'
+    volume: E3
+  - latex: '\Delta_\mathrm{FC}'
+    macro: '\Delta_\mathrm{FC}'
+    meaning: '$1/\lambda_\mathrm{F}^2 - 1/\lambda_\mathrm{C}^2$'
+    volume: E3
+  - latex: 'A_{10}'
+    macro: 'A_{10}'
+    meaning: 'the absorbance, $\log_{10}(I_0/I)$'
+    volume: E3
+  - latex: '\varepsilon_\mathrm{m}'
+    macro: '\varepsilon_\mathrm{m}'
+    meaning: 'the molar absorption coefficient'
+    volume: E3
+  - latex: 'f_\mathrm{p}'
+    macro: 'f_\mathrm{p}'
+    meaning: 'the plasma frequency in hertz, $\omega_\mathrm{p}/(2\pi)$'
+    volume: E3
+  - latex: '\lambda_\mathrm{p}'
+    macro: '\lambda_\mathrm{p}'
+    meaning: 'the vacuum wavelength of the plasma frequency'
+    volume: E3
+  - latex: '\mathrm{TEC}'
+    macro: '\mathrm{TEC}'
+    meaning: 'the total electron content of a column of $\qty{1}{m^2}$'
+    volume: E3
+  - latex: '\sigma_\mathrm{s}'
+    macro: '\sigma_\mathrm{s}'
+    meaning: 'the scattering cross-section'
+    volume: E3
+  - latex: '\sigma_\mathrm{T}'
+    macro: '\sigma_\mathrm{T}'
+    meaning: 'the Thomson cross-section'
     volume: E3

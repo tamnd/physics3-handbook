@@ -13,7 +13,7 @@ The steady swing of @eq:lim-steady has the amplitude $|\tilde{x}| = (e/m_\mathrm
 $$ \bar{P} = \frac{e^2\omega^4|\tilde{x}|^2}{12\pi\varepsilon_0c^3} = \frac{e^4E_0^2}{12\pi\varepsilon_0c^3m_\mathrm{e}^2}\,\frac{\omega^4}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2} . $$
 The wave has the irradiance $I = c\varepsilon_0E_0^2/2$. Divide $\bar{P}$ by $I$:
 $$ \sigma_\mathrm{s} = \sigma_\mathrm{T}\,\frac{\omega^4}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2} , \qquad \sigma_\mathrm{T} = \frac{e^4}{6\pi\varepsilon_0^2m_\mathrm{e}^2c^4} = \frac{8\pi}{3}\,r_\mathrm{e}^2 . $$ {#eq:lim-scatter}
-Here $r_\mathrm{e} = e^2/(4\pi\varepsilon_0m_\mathrm{e}c^2) = \const{r_e}$ is the classical radius of the electron.
+Here $r_\mathrm{e} = e^2/(4\pi\varepsilon_0m_\mathrm{e}c^2) = \qty{2.818e-15}{m}$ is the classical radius of the electron.
 :::
 
 The area $\sigma_\mathrm{T} = \qty{6.65e-29}{m^2}$ is the Thomson cross-section. @eq:lim-scatter has three ranges, as the index had (@fig:lim-scatter).
@@ -43,9 +43,9 @@ $$ \sigma_\mathrm{s} = \frac{32\pi^3}{3}\,\frac{(n - 1)^2}{N^2\lambda^4} . $$ {#
 
 @eq:lim-rayleigh-air holds for any small molecule, with many electrons or one. It needs only the measured index of the gas. Air at \qty{15}{°C} and one atmosphere holds $N = \qty{2.547e25}{m^{-3}}$ molecules. Edlén's formula gives $n - 1 = 2.778 \times 10^{-4}$ at \qty{550}{nm} [@edlen1966]. So $\sigma_\mathrm{s} = \qty{4.30e-31}{m^2}$ per molecule, and the scattering coefficient is $\beta = N\sigma_\mathrm{s} = \qty{1.10e-5}{m^{-1}}$. Green light crosses \qty{91}{km} of air at sea level, on average, before a molecule turns it aside.
 
-The air above a square metre of ground weighs as much as the pressure, $\qty{101325}{N}$. A mean molecule of air has the mass \qty{4.81e-26}{kg}, so the column holds $2.15 \times 10^{29}$ molecules. The optical depth straight up is the number in the column times $\sigma_\mathrm{s}$:
+The pressure at the ground is the weight of the air above each square metre, $\qty{101325}{N}$. A mean molecule of air has the mass \qty{4.81e-26}{kg}, so the column holds $2.15 \times 10^{29}$ molecules. The optical depth straight up is the number in the column times $\sigma_\mathrm{s}$:
 $$ \tau = 2.15 \times 10^{29}\ \mathrm{m^{-2}} \times \qty{4.30e-31}{m^2} = 0.092 . $$
-The molecules of air are not round, and the swing of their electrons does not quite follow the field. Bodhaine and his co-workers include this with a factor of about 1.05 and find 0.097 at \qty{550}{nm} [@bodhaine1999]. B1 rounded this to 0.1 (@eq:col-tau). So the brightness of the sky follows from the index of air, measured in a laboratory.
+The molecules of air are not round, and the swing of their electrons does not exactly follow the field. Bodhaine and his co-workers include this with a factor of about 1.05 and find 0.097 at \qty{550}{nm} [@bodhaine1999]. B1 rounded this to 0.1 (@eq:col-tau). So the brightness of the sky follows from the index of air, measured in a laboratory.
 
 ::: example ex:lim-blue-red (Blue against red, with the index of air)
 Edlén's formula gives $n - 1 = 2.805 \times 10^{-4}$ at \qty{450}{nm} and $2.758 \times 10^{-4}$ at \qty{700}{nm} [@edlen1966]. By what factor does a molecule of air scatter blue light at \qty{450}{nm} more strongly than red light at \qty{700}{nm}?
@@ -66,7 +66,7 @@ In a perfectly uniform material, every small volume holds the same number of mol
 
 Scattering comes from the lack of uniformity. In a gas the molecules sit at random. A volume that holds $\bar{N}$ molecules on the mean holds a number that varies by about $\sqrt{\bar{N}}$. The waves from these random excesses have random phases, so their powers add. The sum is the same as if each molecule scattered on its own, which is the case that Rayleigh worked out. In a liquid or a glass the molecules are packed close, and their number varies far less. So these materials scatter much less than a gas of the same molecules would.
 
-Glass still scatters a little. When glass sets, it keeps the small variations of density that the liquid had at that temperature. They scatter as $1/\lambda^4$, and they set the lowest loss of an optical fibre. Kao and Hockham argued in 1966 that glass could carry light over long links once its impurities were removed [@kao1966]. Today the best fibres lose only \qty{0.14}{dB} per kilometre at \qty{1550}{nm} [@tamura2018]. The scattering is less at long wavelengths. Above about \qty{1.6}{\mu m} the infrared resonance of silica of @tbl:lim-resonances takes over and the glass begins to absorb.
+Glass still scatters a little. When glass sets, it keeps the small variations of density that the liquid had at that temperature. They scatter as $1/\lambda^4$, and they set the lowest loss of an optical fibre. Kao and Hockham argued in 1966 that glass could carry light over long links once its impurities were removed [@kao1966]. Today the best fibres lose only 0.14 dB per kilometre at \qty{1550}{nm} [@tamura2018]. The scattering is less at long wavelengths. Above about \qty{1.6}{\mu m} the infrared resonance of silica of @tbl:lim-resonances takes over and the glass begins to absorb.
 
 ## The blue sky and the red Sun
 
@@ -76,10 +76,10 @@ Take a uniform atmosphere whose density falls with height as $\mathrm{e}^{-z/H}$
 $$ L(\lambda) \propto S(\lambda)\left(1 + \sin^2h\right)\tau\,\mathrm{e}^{-\tau}\,\frac{1 - \mathrm{e}^{-(m - 1)\tau}}{(m - 1)\tau} , $$ {#eq:lim-zenith}
 where $S$ is the spectrum of the Sun above the air and $\tau(\lambda)$ is the optical depth. The factor $1 + \sin^2h$ is $1 + \cos^2\theta$ for the angle $\theta = 90° - h$ between the sunlight and the line of sight, the pattern of a dipole for light with no polarization. The last factor counts the sunlight that the air above has taken out. With the Sun high, $m$ is close to 1 and the factor is close to 1.
 
-@fig:lim-sky follows @eq:lim-zenith and $\mathrm{e}^{-\tau m}$ from noon to sunset. The sky overhead stays blue, while the disc of the Sun turns yellow, then orange, then red. As the Sun sinks, the blue sunlight is used up on its long way before it can be scattered. So the sky overhead pales as well, and it darkens. In real air, ozone absorbs some of the orange light on the long path at sunset, which keeps the twilight sky overhead blue [@hulburt1953]. The model leaves out ozone, dust and light that is scattered twice.
+@fig:lim-sky follows @eq:lim-zenith and $\mathrm{e}^{-\tau m}$ from noon to sunset. The sky overhead stays blue until the Sun is almost down, while the disc of the Sun turns yellow, then orange, then red. As the Sun sinks, the blue sunlight is scattered out of the beam on its long way, before it reaches the air overhead. So the sky overhead pales as well, and it darkens. In real air, ozone absorbs some of the orange light on the long path at sunset, which keeps the twilight sky overhead blue [@hulburt1953]. The model leaves out ozone, dust and light that is scattered twice.
 
 ::: figure fig:lim-sky {fig=e3-13-sky width=1 interactive=lim-sky}
-The colours of the sky overhead and of the disc of the Sun in a model of clean air: one scattering, the optical depth of @der:lim-air with the factor 1.05, the air mass of Kasten and Young [@kasten1989], and the Sun as a black body at \qty{5772}{K}. (a) The spectrum of the sky overhead from @eq:lim-zenith, for the Sun \qty{60}{°} and \qty{5}{°} above the horizon, each scaled to 1 at its top. (b) The colour of the sky overhead (upper row) and of the Sun (lower row) for heights of the Sun from \qty{90}{°} to \qty{0}{°}. Each square has the same brightness, so only the colour changes. Ozone, dust and multiple scattering are left out.
+The colours of the sky overhead and of the disc of the Sun in a model of clean air: one scattering, the optical depth of @der:lim-air with the factor 1.05, the air mass of Kasten and Young [@kasten1989], and the Sun as a black body at \qty{5772}{K}. (a) The spectrum of the sky overhead from @eq:lim-zenith, for the Sun \qty{60}{°} and \qty{5}{°} above the horizon, each scaled to 1 at its top. (b) The colour of the sky overhead (upper row) and of the Sun (lower row) for heights of the Sun from \qty{90}{°} to \qty{0}{°}. Each square is scaled so that its brightest channel is the same, so only the colour changes. Ozone, dust and multiple scattering are left out.
 :::
 
 ## Clouds and milk

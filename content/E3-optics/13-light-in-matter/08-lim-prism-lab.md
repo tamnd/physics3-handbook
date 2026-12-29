@@ -6,7 +6,7 @@ How well can a kitchen measure the index of water at four colours? This lab fill
 
 ## The design
 
-A hollow prism with an apex angle $A = 60°$ needs three walls. Three microscope slides of $75 \times \qty{25}{mm}$ stand on their long edges and form an equilateral triangle. Water at \qty{20}{°C} then has $\delta_\mathrm{m} = 23.71°$ at \qty{546.07}{nm} and $24.35°$ at \qty{404.66}{nm}. Filled \qty{20}{mm} deep, the prism holds \qty{49}{mL}. Each wall is a flat plate with parallel faces, so it shifts a ray sideways but does not turn it. Only the water bends the light. A wall whose faces meet at an angle of one minute of arc would turn the ray by half a minute, $0.009°$, which is small next to the other errors.
+A hollow prism with an apex angle $A = 60°$ needs three walls. Three microscope slides of $75 \times \qty{25}{mm}$ stand on their long edges and form an equilateral triangle (@fig:lim-lab-setup). Water at \qty{20}{°C} then has $\delta_\mathrm{m} = 23.71°$ at \qty{546.07}{nm} and $24.35°$ at \qty{404.66}{nm}. Filled \qty{20}{mm} deep, the prism holds \qty{49}{mL}. Each wall is a flat plate with parallel faces, so it shifts a ray sideways but does not turn it. Only the water bends the light. A wall whose faces meet at an angle of one minute of arc would turn the ray by half a minute, $0.009°$, which is small next to the other errors.
 
 The collimator is the outer tube of the lab of Chapter 12, with its lens of reading glasses and the slit in its focal plane (@lab:grt-dvd-spectrometer). Here it has no DVD. A card with a round hole \qty{12}{mm} across closes the lens end, so that the beam fits into the water below its curved surface. Each line of the lamp leaves the lens as a parallel beam. The phone, focused at infinity, photographs the slit as a thin line, and its pixel gives the direction of the beam by $\tan\psi = (x - x_0)/f$.
 
@@ -23,7 +23,7 @@ Where does the uncertainty come from? A change of $\delta_\mathrm{m}$ by $1°$ c
 Together these give about $\pm 0.0017$ for the index at one colour. The difference of two colours is far better, because the first two errors cancel in it.
 
 ::: figure fig:lim-lab-setup {fig=e3-13-lab-setup width=1}
-The water prism lab seen from above, not to scale. The slit at the far end of the tube lies in the focal plane of the lens, \qty{333}{mm} away, and a card with a hole \qty{12}{mm} across closes the lens end. The hollow prism of three slides stands on books, with the beam in the middle of the water. The phone stands at position 1 for the photo of the slit without the prism. For the photo through the prism it slides along the ruler to position 2, without turning. The deviation $\delta_\mathrm{m}$ is the angle between the two beams. The phone points about $12°$ off the axis of the tube, so that both beams fall inside its field.
+The water prism lab seen from above, not to scale. The slit at the far end of the tube lies in the focal plane of the lens, \qty{333}{mm} away, and a card with a hole \qty{12}{mm} across closes the lens end. The hollow prism of three slides stands on a thin book, with the beam in the middle of the water. The phone stands at position 1 for the photo of the slit without the prism. For the photo through the prism it slides along the ruler to position 2, without turning. The deviation $\delta_\mathrm{m}$ is the angle between the two beams. The phone points about $12°$ off the axis of the tube, so that both beams fall inside its field.
 :::
 
 ## The lab
@@ -31,21 +31,22 @@ The water prism lab seen from above, not to scale. The slit at the far end of th
 ::: lab lab:lim-prism-dispersion (The dispersion of a water prism) {kind=home kit=phone}
 *Goal.* Measure the index of water at four lines of mercury with a hollow prism and a phone, and find the strength and the resonance of the one-term model.
 
-*Kit.* The outer tube of Chapter 12 with its lens and slit, or a new one made the same way. Three new microscope slides, $75 \times \qty{25}{mm}$, and a flat piece of clear plastic about $10 \times \qty{10}{cm}$ from a food box. Clear aquarium silicone or a hot glue gun. A card, a ruler of \qty{30}{cm}, a metre rule and a tape measure. A compact fluorescent lamp in its fitting. A kitchen thermometer, a measuring jug and tap water that has stood for an hour. A stack of books. A phone whose camera app can lock the focus, a photo editor that shows the pointer in pixels, and a spreadsheet.
+*Kit.* The outer tube of Chapter 12 with its lens and slit, or a new one made the same way. Three new microscope slides, $75 \times \qty{25}{mm}$, and a flat piece of clear plastic about $10 \times \qty{10}{cm}$ from a food box. Clear aquarium silicone or a hot glue gun. A card, a ruler of \qty{30}{cm}, a metre rule and a tape measure. A compact fluorescent lamp in its fitting. A kitchen thermometer, a measuring jug and tap water that has stood for an hour. A thin book or a stack of cards, and some card to fold. A phone whose camera app can lock the focus, a photo editor that shows the pointer in pixels, and a spreadsheet.
 
 *Set-up.*
 
 1. Clean the slides. Stand them on their long edges on the plastic, as an equilateral triangle, with their ends touching. Seal the three corners and the bottom edges on the outside with silicone or hot glue. Let silicone set for a day.
 2. Photograph the empty prism from straight above, with the ruler beside it. In the photo, read the corners of the inner faces of the two walls that the light will cross, and find the angle $A$ between them. Do it three times, and take the mean.
 3. Close the lens end of the tube with a card with a hole \qty{12}{mm} across. Lay the tube on the table and tape it down. Aim the slit at the lamp, about \qty{0.3}{m} away.
-4. Tape the ruler to the table across the end of the tube, \qty{15}{cm} from the lens. Turn it so that it lies square to a line $12°$ off the axis of the tube, towards the side to which the prism bends the light. Stand the phone on its edge with its back against a small box, so that its camera looks along that line. The box slides along the ruler and keeps the phone at the same angle.
-5. Lock the focus at infinity, as in Chapter 12. Turn off the flash and HDR, and set the zoom to 1×.
-6. Calibrate $f$ in pixels. Stand the metre rule \qty{3.000}{m} in front of the phone, square to its axis, and take a photo. Divide 3.000 by 1.000, and multiply by the number of pixels between the ends of the rule. The pixel of the axis $x_0$ is the middle of the row.
+4. Tape the ruler to the table across the end of the tube, \qty{15}{cm} from the lens. Turn it so that it lies square to a line $12°$ off the axis of the tube, towards the side to which the prism bends the light. Stand the phone on its edge with its screen against a small box, so that its camera looks along that line. The box slides along the ruler and keeps the phone at the same angle.
+5. Bring the beam, the water and the camera to one height. Measure the height of the middle of the lens above the table: for a tube that fits a lens \qty{5}{cm} wide it is about \qty{2.5}{cm}. The middle of the beam must lie \qty{10}{mm} above the floor of the prism, so that \qty{4}{mm} of water lie above and below the beam of \qty{12}{mm}. So the prism needs a thin book or a stack of cards that lifts its floor to about \qty{1.4}{cm}. Stand the phone on the long edge nearer its camera, which puts the camera about \qty{1}{cm} up, and raise it on a pad of folded card that slides with the box, until the camera is as high as the middle of the lens.
+6. Lock the focus at infinity, as in Chapter 12. Turn off the flash and HDR, and set the zoom to 1×.
+7. Calibrate $f$ in pixels. Stand the metre rule \qty{3.000}{m} in front of the phone, square to its axis, and take a photo. Divide 3.000 by 1.000, and multiply by the number of pixels between the ends of the rule. The pixel of the axis $x_0$ is the middle of the row.
 
 *Steps.*
 
 1. Slide the phone to position 1, where the beam from the lens enters its camera. Take three photos of the slit. Read the pixel $x_\mathrm{s}$ of the slit with @eq:grt-lab-top.
-2. Pour \qty{49}{mL} of water into the prism. Set it on books between the tube and the ruler, so that the beam passes through the middle of the water. Read the temperature of the water.
+2. Pour \qty{49}{mL} of water into the prism. Set it on its thin book between the tube and the ruler, so that the beam passes through the middle of the water. Read the temperature of the water.
 3. Slide the phone to position 2, where the bent beam enters its camera. The lamp shows more lines than the five of mercury, among them the red line of its phosphor near \qty{611}{nm}. Measure only the lines of mercury, whose wavelengths are known to a few thousandths of a nanometre [@kramida2026]. Find the green line at \qty{546.07}{nm} on the screen.
 4. Turn the prism slowly by hand while you watch the green line. It moves, stops, and turns back. Leave the prism where it stops. That is minimum deviation.
 5. Take three photos. Read the pixels of the violet line at \qty{404.66}{nm}, the blue line at \qty{435.83}{nm}, the green line, and the merged yellow line at \qty{578.0}{nm}.
@@ -58,7 +59,7 @@ The water prism lab seen from above, not to scale. The slit at the far end of th
 3. For a reference, divide the index of water at \qty{20}{°C} [@daimon2007] by 1.00027, the index of air. Subtract $1.0 \times 10^{-4}$ for each kelvin above \qty{20}{°C}.
 4. Plot $1/(n^2 - 1)$ against $1/\lambda^2$, with $\lambda$ in vacuum, which is $1.00028$ times the wavelength in air. Fit a straight line, and find $B$ and $\lambda_0$ as in @ex:lim-bk7-resonance.
 
-*A sample record.* The readings below are simulated, not measured. They come from a prism with $A = 60.20°$ and water at \qty{22}{°C}, set $0.3°$ from minimum deviation for the green line. The phone of Chapter 4 has $f = 3014$ and $x_0 = 2016$. Its axis points $12.10°$ off the axis of the tube. Noise of 0.2 pixels was added to each line. The photo from above gave $A = 60.3°$, and the metre rule spanned 1004.6 pixels, so $f = 3014$. The slit stood at $x_\mathrm{s} = 1370.2$, so $\psi_\mathrm{s} = -12.094°$.
+*A sample record.* The readings below are simulated, not measured. They come from a prism with $A = 60.20°$ and water at \qty{22}{°C}, set $0.3°$ from minimum deviation for the green line. The phone of Chapter 4 has $f = 3014$ and $x_0 = 2016$. Its axis points $12.10°$ off the axis of the tube. Noise of 0.2 pixels was added to each line. The photo from above gave $A = 60.3°$, and the metre rule spanned 1004.6 pixels, so $f = 3013.8$. The slit stood at $x_\mathrm{s} = 1370.2$, so $\psi_\mathrm{s} = -12.094°$.
 
 | line of mercury, in air (nm) | 404.66 | 435.83 | 546.07 | 578.0 |
 | --- | --- | --- | --- | --- |

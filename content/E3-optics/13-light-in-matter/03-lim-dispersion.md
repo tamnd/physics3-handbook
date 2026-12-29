@@ -13,7 +13,7 @@ with two constants $A$ and $B_\mathrm{c}$ for each material. The model of electr
 ::: derivation der:lim-cauchy (Cauchy's formula from one resonance)
 Start from @eq:lim-one-term and take $\lambda$ much longer than $\lambda_0$. Then $\lambda_0^2/\lambda^2$ is small, and $1/(1 - \lambda_0^2/\lambda^2) \approx 1 + \lambda_0^2/\lambda^2$. So
 $$ n^2 \approx 1 + B + \frac{B\lambda_0^2}{\lambda^2} . $$
-Write $n_\infty = \sqrt{1 + B}$, the index for very long waves in this model. The last term is small next to $n_\infty^2$, and $\sqrt{a^2 + \epsilon} \approx a + \epsilon/(2a)$. This gives
+Write $n_\infty = \sqrt{1 + B}$, the index for long waves in this model. The last term is small next to $n_\infty^2$, and $\sqrt{a^2 + \epsilon} \approx a + \epsilon/(2a)$. This gives
 $$ n \approx n_\infty + \frac{B\lambda_0^2}{2n_\infty}\,\frac{1}{\lambda^2} , $$
 which is @eq:lim-cauchy with $A = n_\infty$ and $B_\mathrm{c} = B\lambda_0^2/(2n_\infty)$.
 :::
@@ -39,14 +39,14 @@ Two terms of each glass lie in the ultraviolet. They stand for the absorption ba
 The infrared term is what one resonance lacked. Below its own wavelength, $\lambda^2 - C_3$ is negative, so the term is negative. At \qty{1550}{nm} the third term of N-BK7 adds $-0.0240$ to $n^2$, which lowers $n$ by $0.0080$ (@fig:lim-sellmeier). That is about the size of the miss of one resonance in @sec:lim-resonance-glass.
 
 ::: figure fig:lim-sellmeier {fig=e3-13-sellmeier width=1}
-The Sellmeier equation for real materials. (a) The index of N-BK7, fused silica and water from \qty{0.3}{\mu m} to \qty{1.6}{\mu m}, from @eq:lim-sellmeier with the coefficients of the data set `refractive-index`. The dots are the indices at the 14 wavelengths of its table, from \qty{404.7}{nm} to \qty{1550}{nm}. (b) The three terms of N-BK7, $B_i\lambda^2/(\lambda^2 - C_i)$, against the wavelength. The two ultraviolet terms fall slowly towards their values at long wavelengths, $B_1$ and $B_2$. The infrared term is negative and grows in size with the wavelength.
+The Sellmeier equation for real materials. (a) The index of N-BK7 and fused silica from \qty{0.3}{\mu m} to \qty{1.6}{\mu m}, and of water to \qty{1.13}{\mu m}, where its fit ends, from @eq:lim-sellmeier with the coefficients of the data set `refractive-index`. The dots are the indices of its table, at 14 wavelengths from \qty{404.7}{nm} to \qty{1550}{nm} for the glasses and at 12 for water. (b) The three terms of N-BK7, $B_i\lambda^2/(\lambda^2 - C_i)$, against the wavelength. The two ultraviolet terms fall slowly towards their values at long wavelengths, $B_1$ and $B_2$. The infrared term is negative and grows in size with the wavelength.
 :::
 
 The fitted terms are not measured resonances. They stand for many absorption bands, as one resonance did, and the formula holds only inside the range where it was fitted. SCHOTT fits N-BK7 between \qty{0.3}{\mu m} and \qty{2.5}{\mu m} [@schott2014nbk7]. Near a resonance the formula diverges, while a real material absorbs. Inside the window, though, the indices of the data sheet follow from the three terms to the last of their five decimals.
 
 ## The Abbe number
 
-Chapter 3 met the Abbe number, which measures how much the index changes from blue to red (@eq:lns-abbe). A large $V_\mathrm{d}$ means a small spread of the colours.
+Chapter 3 met the **Abbe number**, which measures how much the index changes from blue to red (@eq:lns-abbe). A large $V_\mathrm{d}$ means a small spread of the colours.
 
 ::: example ex:lim-bk7-abbe (The Abbe number of N-BK7)
 The data sheet of N-BK7 gives $n_\mathrm{F} = 1.52238$, $n_\mathrm{d} = 1.51680$ and $n_\mathrm{C} = 1.51432$ [@schott2014nbk7]. Find $V_\mathrm{d}$, and find how much the rounding of the indices can change it.
@@ -71,7 +71,7 @@ The first factor changes little, from 1.20 to 1.32 for the glasses of @fig:lim-a
 The catalogue bears this out. Fit one resonance through the F and C indices of each of the 26 glasses in the data set. The fitted $\lambda_0$ runs from \qty{85}{nm} for N-FK51A to \qty{172}{nm} for N-SF66. Yet $V_\mathrm{d}\lambda_0^2$ stays between $0.606$ and $0.640\ \mu\mathrm{m}^2$ for all of them. @eq:lim-abbe-resonance gives values from \qty{3}{\%} to \qty{12}{\%} higher, because it drops the higher powers of $\lambda_0^2/\lambda^2$. So a flint glass disperses strongly because its resonance lies closer to the visible. Its strength $B$ sets the index. The lanthanum glasses show that the two are separate: N-LAK33B has $n_\mathrm{d} = 1.755$, as high as a flint, but $V_\mathrm{d} = 52.3$, as high as a crown.
 
 ::: figure fig:lim-abbe {fig=e3-13-abbe width=1}
-The Abbe diagram of 26 glasses of SCHOTT [@schott2017catalogue]. (a) $n_\mathrm{d}$ against $V_\mathrm{d}$, with $V_\mathrm{d}$ growing to the left, as glass makers draw it. Crown glasses lie to the left of the line $V_\mathrm{d} = 50$, and flint glasses to the right. (b) The resonance $\lambda_0$ of one term, fitted through the F and C lines of each glass, against $V_\mathrm{d}$. The curve is $V_\mathrm{d}\lambda_0^2 = 0.617\ \mu\mathrm{m}^2$, the mean of the 26 glasses. A glass with its resonance closer to the visible spreads the colours more.
+The Abbe diagram of 26 glasses of SCHOTT [@schott2017catalogue]. (a) $n_\mathrm{d}$ against $V_\mathrm{d}$, with $V_\mathrm{d}$ growing to the left, as glass makers draw it. Crown glasses lie mostly to the left of the line $V_\mathrm{d} = 50$, and flint glasses to the right. (b) The resonance $\lambda_0$ of one term, fitted through the F and C lines of each glass, against $V_\mathrm{d}$. The curve is $V_\mathrm{d}\lambda_0^2 = 0.617\ \mu\mathrm{m}^2$, the mean of the 26 glasses. A glass with its resonance closer to the visible spreads the colours more.
 :::
 
 ## The spread of a prism
@@ -82,10 +82,10 @@ A thin prism of N-BK7 with $A = 10^\circ$ turns yellow light by $5.17^\circ$ and
 
 A prism of $60^\circ$ is not thin. At minimum deviation the ray crosses it symmetrically, and $n\sin(A/2) = \sin\theta_1$ (@eq:rfr-min-deviation). Change $n$ by $\mathrm{d}n$ at a fixed $A$. Then $\sin(A/2)\,\mathrm{d}n = \cos\theta_1\,\mathrm{d}\theta_1$. The deviation is $\delta_\mathrm{m} = 2\theta_1 - A$, so $\mathrm{d}\delta_\mathrm{m} = 2\,\mathrm{d}\theta_1$, and
 $$ \frac{\mathrm{d}\delta_\mathrm{m}}{\mathrm{d}n} = \frac{2\sin(A/2)}{\cos\theta_1} . $$ {#eq:lim-prism-dn}
-For N-BK7 at $60^\circ$, $\theta_1 = 49.3^\circ$, and $\mathrm{d}\delta_\mathrm{m}/\mathrm{d}n = 1.54$ radians, or $88^\circ$, per unit of index. The spread from C to F is $0.709^\circ$, and for N-SF11 it is $3.94^\circ$ (@fig:lim-prism-spread). So the prism of a spectroscope is best made of a flint glass with a small Abbe number, and a simple lens of a crown glass with a large one.
+For N-BK7 at $60^\circ$, $\theta_1 = 49.3^\circ$, and $\mathrm{d}\delta_\mathrm{m}/\mathrm{d}n = 1.53$ radians, or $88^\circ$, per unit of index. The spread from C to F is $0.709^\circ$, and for N-SF11 it is $3.94^\circ$ (@fig:lim-prism-spread). So the prism of a spectroscope is best made of a flint glass with a small Abbe number, and a simple lens of a crown glass with a large one.
 
 ::: figure fig:lim-prism-spread {fig=e3-13-prism-spread width=1 interactive=lim-prism}
-The spread of a prism of $60^\circ$ at minimum deviation for yellow light, from the Sellmeier coefficients of SCHOTT. (a) A prism of N-BK7 with the rays of the C, d and F lines. The fan is drawn ten times wider than it is. (b) The spread $\delta_\mathrm{F} - \delta_\mathrm{C}$ against $V_\mathrm{d}$ for the 26 glasses of @fig:lim-abbe. It runs from $0.49^\circ$ for N-FK51A to almost $10^\circ$ for N-SF66, whose rays leave the prism nearly along its face. In the moving figure, choose a glass and watch the fan and the deviation change.
+The spread of a prism of $60^\circ$, with each colour at its own minimum deviation, from the Sellmeier coefficients of SCHOTT. (a) A prism of N-BK7 with the rays of the C, d and F lines. The fan is drawn ten times wider than it is. (b) The spread $\delta_\mathrm{F} - \delta_\mathrm{C}$ against $V_\mathrm{d}$ for the 26 glasses of @fig:lim-abbe. It runs from $0.49^\circ$ for N-FK51A to almost $10^\circ$ for N-SF66, whose rays leave the prism nearly along its face. In the moving figure, choose a glass and watch the fan and the deviation change.
 :::
 
 ::: check chk:lim-dispersion

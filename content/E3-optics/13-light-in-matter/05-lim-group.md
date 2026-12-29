@@ -48,7 +48,7 @@ The dispersion parameter $D$ is given in picoseconds per nanometre of band and p
 
 This is the smaller spread that Chapter 2 left for this chapter (@sec:rfr-fibres). The step-index fibre of @ex:rfr-fibre-1km spread a pulse by \qty{67.6}{ns} in one kilometre, through its rays of different length. A fibre with one mode has no such rays. Over \qty{100}{km}, with a band of \qty{0.1}{nm}, it spreads a pulse about 300 times less. What remains comes from $n(\lambda)$, so it is called the dispersion of the material.
 
-At \qty{1.273}{\mu m}, where $n_\mathrm{g}$ is least, $D = 0$ for silica. A link near that wavelength spreads its pulses very little. The guide itself adds a small dispersion of its own, which E4, Chapter 6, "Waves in media", treats. It moves the zero of a real fibre a little. Long links still work near \qty{1550}{nm}, where the best fibres lose only \qty{0.14}{dB} per kilometre [@tamura2018]. They undo the spread in other ways.
+At \qty{1.273}{\mu m}, where $n_\mathrm{g}$ is least, $D = 0$ for silica. A link near that wavelength spreads its pulses little. The guide itself adds a small dispersion of its own, which E4, Chapter 6, "Waves in media", treats. It moves the zero of a real fibre a little. Long links still work near \qty{1550}{nm}, where the best fibres lose only 0.14 dB per kilometre [@tamura2018]. They undo the spread in other ways.
 
 ::: figure fig:lim-pulse {fig=e3-13-pulse width=1}
 A pulse in a fibre of fused silica at \qty{1550}{nm}. (a) The dispersion parameter $D$ of the material against the wavelength, from @eq:lim-fibre-spread and the Sellmeier fit. It crosses zero at \qty{1.273}{\mu m} and is \qty{21.9}{ps/(nm.km)} at \qty{1550}{nm}. (b) A pulse \qty{100}{ps} long from a laser with a band of \qty{0.1}{nm}, at the start and after 50 and \qty{100}{km}. Its peak falls as it spreads, since its energy stays the same; losses are left out.
@@ -60,7 +60,7 @@ Near an absorption line the dispersion is anomalous, and $\mathrm{d}n/\mathrm{d}
 
 The peak of a pulse can come out sooner than it would through vacuum. But the line absorbs most of the pulse, and the material reshapes what is left. The material passes the front of the pulse better than its back, so the peak moves forward. No new peak is made that was not already in the front of the pulse. The group velocity then no longer gives the speed of the energy or of a signal.
 
-The front of a signal always moves at $c$. Think of a wave that is switched on at one instant. Before its front arrives, no electron ahead of it has moved. The field at each point is the field of the source plus the fields of the electrons upstream, and each of these moves at $c$, as in @der:lim-sheet. So nothing reaches a point before the time that light needs through vacuum. A sudden front holds very high frequencies, for which $n \to 1$, which tells the same story.
+The front of a signal always moves at $c$. Think of a wave that is switched on at one instant. Before its front arrives, no electron ahead of it has moved. The field at each point is the field of the source plus the fields of the electrons upstream, and each of these moves at $c$, as in @der:lim-sheet. So nothing reaches a point before the time that light needs through vacuum. A sudden front holds frequencies without limit, for which $n \to 1$, which tells the same story.
 
 ::: check chk:lim-group
 1. A glass has $n = 1.600$ and $\mathrm{d}n/\mathrm{d}\lambda = -1.0 \times 10^{-4}\ \mathrm{nm^{-1}}$ at \qty{500}{nm}. Find $n_\mathrm{g}$ and $v_\mathrm{g}$.
