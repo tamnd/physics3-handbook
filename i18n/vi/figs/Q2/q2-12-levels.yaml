@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-12-levels.py in Vietnamese.
+'wedge': 'cái nêm'
+'spring': 'lò xo'
+'The error of the levels in percent against the number of humps from 1 to 8. Grey dots for the spring lie on zero. Black dots for the wedge start at plus 9 and are close to zero from 2 on. Red dots for the fourth power start at minus 18, are at minus 1.3 for 2, and come closer and closer to zero.': 'Sai số của các mức, tính bằng phần trăm, theo số bướu từ 1 đến 8. Các chấm xám của lò xo nằm ở không. Các chấm đen của cái nêm bắt đầu ở cộng 9 và gần không từ 2 trở đi. Các chấm đỏ của luỹ thừa bốn bắt đầu ở trừ 18, bằng trừ 1,3 tại 2, và càng ngày càng gần không.'

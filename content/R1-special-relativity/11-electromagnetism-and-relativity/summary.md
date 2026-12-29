@@ -10,6 +10,7 @@ title: Summary
 - For a boost at $v$ along $x$: $E'_\parallel = E_\parallel$, $\mathbf{E}'_\perp = \gamma(\mathbf{E} + \mathbf{v} \times \mathbf{B})_\perp$, $B'_\parallel = B_\parallel$, $\mathbf{B}'_\perp = \gamma(\mathbf{B} - \mathbf{v} \times \mathbf{E}/c^2)_\perp$. The rule gives the field of the wire, and $\mathbf{B} = \mathbf{v} \times \mathbf{E}/c^2$ for a moving charge, which becomes the Biot-Savart law at low speed.
 - At ordinary speeds $\mathbf{E}' = \mathbf{E} + \mathbf{v} \times \mathbf{B}$, the Lorentz force read in the frame of the charge. A magnet that moves at \qty{1}{m/s} with \qty{0.50}{T} has the electric field \qty{0.50}{V/m} in the laboratory.
 - All frames agree on $\mathbf{E}\cdot\mathbf{B}$ and on $E^2 - c^2B^2$. A purely magnetic field is never purely electric in another frame. Crossed fields with $E < cB$ have a frame, moving at $E/B$ along $\mathbf{E} \times \mathbf{B}$, with no electric field. Light has both invariants zero in every frame.
+- In the lab a magnet on a dowel passes through a coil of 300 turns, pushed through it in one kind of run and held still under a moving coil in the other. Each lobe of the pulse has the area $N\Phi_0$ at every speed, and $V_\mathrm{p}$ against $1/\Delta t_\mathrm{pp}$ gives one line for both kinds. At about $10^{-9}c$ the lab tests $\mathbf{E}' = \mathbf{E} + \mathbf{v} \times \mathbf{B}$ and the role of the relative motion, not the factor $\gamma$.
 
 ## Symbols
 
@@ -20,3 +21,7 @@ title: Summary
 | $\lambda'$ | the net charge on each length of the wire in the frame of the charge | @sec:emr-wire |
 | $\gamma_u$ | the factor $\gamma$ of the speed $u$ | @sec:emr-wire |
 | $\mathbf{E}'$, $\mathbf{B}'$ | the electric and magnetic fields in the frame $S'$ | @sec:emr-wire |
+| $N$ | the number of turns of the coil | @sec:emr-magnet-coil-lab |
+| $\Phi_0$ | the flux through one turn with the magnet at the middle of the coil | @sec:emr-magnet-coil-lab |
+| $V_\mathrm{p}$ | the peak voltage of a pulse, half the difference between its highest and lowest values | @sec:emr-magnet-coil-lab |
+| $\Delta t_\mathrm{pp}$ | the time between the lowest and the highest value of a pulse | @sec:emr-magnet-coil-lab |

@@ -8,6 +8,7 @@
  "source_bytes": 1534568826,
  "hd_member": "DES-SN5YR-1.2/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv",
  "metadata_member": "DES-SN5YR-1.2/4_DISTANCES_COVMAT/DES-SN5YR_HD+MetaData.csv",
+ "covariance_member": "DES-SN5YR-1.2/4_DISTANCES_COVMAT/STAT+SYS.txt.gz",
  "supernovae": 1829,
  "by_survey": {
   "DES": 1635,
@@ -30,8 +31,44 @@
   "MU": "the distance modulus, computed for H0 = 70 km/s/Mpc (MU = mB_corr - M70)",
   "MUERR_FINAL": "the statistical uncertainty of MU, with the intrinsic scatter, enlarged for the chance that the supernova is not of type Ia"
  },
+ "nodes": {
+  "count": 20,
+  "spacing": "even in ln z from the smallest zHD to the largest; the modulus is linear in ln z between nodes",
+  "covariance": "STAT+SYS.txt.gz of the zip with MUERR_FINAL squared added to its diagonal",
+  "moved_by": "-5 log10((1 + zHEL)/(1 + zHD)) before the fit, so that D_L = (1 + z) D_C(z) at zHD",
+  "nodes.csv": "z, the redshift of the node, and mu, its fitted modulus for H0 = 70 km/s/Mpc",
+  "nodes-cov.csv": "the covariance of the 20 moduli of the nodes, in the order of nodes.csv"
+ },
+ "flat_lcdm_fits": {
+  "full_covariance": {
+   "om_mean": 0.3526,
+   "om_sd": 0.0169,
+   "om_best": 0.352,
+   "chi2_min": 1640.1,
+   "offset_at_best": 0.0214,
+   "offset_sd": 0.0041
+  },
+  "uncertainties_alone": {
+   "om_mean": 0.3631,
+   "om_sd": 0.0115,
+   "om_best": 0.363,
+   "chi2_min": 1688.2,
+   "offset_at_best": 0.0285,
+   "offset_sd": 0.0036
+  },
+  "nodes": {
+   "om_mean": 0.3528,
+   "om_sd": 0.0169,
+   "om_best": 0.352,
+   "chi2_min": 24.9,
+   "offset_at_best": 0.021,
+   "offset_sd": 0.0041
+  },
+  "chi2_of_the_curve_through_the_nodes": 1615.5
+ },
+ "flat_lcdm_fits_method": "flat Lambda-CDM without radiation, flat prior on Omega_m on 451 cells from 0.15 to 0.6, the offset of the moduli integrated out with a flat prior; the release gives Omega_m = 0.352 +- 0.017 for the supernovae alone (DES Collaboration 2024)",
  "notes": [
   "MU fixes only the difference M - 5 log10 H0; H0 needs an absolute magnitude calibrated elsewhere.",
-  "The covariance with the systematic uncertainties is in the zip and is not kept here."
+  "The full covariance with the systematic uncertainties is in the zip; only its compression onto the nodes is kept here."
  ]
 }

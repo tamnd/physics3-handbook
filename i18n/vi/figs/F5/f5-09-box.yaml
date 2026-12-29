@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-09-box.py in Vietnamese.
+'grid': 'lưới'
+'(a)~the levels for N = 10': '(a)~các mức với N = 10'
+'$\log_{10}\lvert\text{error}\rvert$': '$\log_{10}\lvert\text{sai số}\rvert$'
+'shooting': 'phương pháp bắn'
+'(b)~the error of the lowest level': '(b)~sai số của mức thấp nhất'
+'Two plots side by side. Left, lambda from 0 to 1000 against k from 1 to 10. Open circles rise along a parabola from about 10 at k = 1 to about 987 at k = 10. Black dots start on the circles and bend away below them, to about 474 at k = 10, under a dashed horizontal line at 484. Right, log10 of the absolute error of the lowest level, from -8 to 0, against h from 0.003 to 0.3 on a logarithmic scale. Accent dots lie on a dashed straight line of slope 2, from about -1.2 at h = 0.09 to about -4.1 at h = 0.003. Black squares lie on a steeper line of slope 4, from about -1.7 at h = 0.2 to about -7.6 at h = 0.006.': 'Hai đồ thị đặt cạnh nhau. Bên trái, lambda từ 0 đến 1000 theo k từ 1 đến 10. Các vòng tròn rỗng đi lên theo một parabol từ khoảng 10 ở k = 1 tới khoảng 987 ở k = 10. Các chấm đen bắt đầu trên các vòng tròn rồi cong ra phía dưới chúng, tới khoảng 474 ở k = 10, dưới một đường ngang nét đứt ở 484. Bên phải, log10 của sai số tuyệt đối của mức thấp nhất, từ -8 đến 0, theo h từ 0,003 đến 0,3 trên thang logarit. Các chấm màu nhấn nằm trên một đường thẳng nét đứt có hệ số góc 2, từ khoảng -1,2 ở h = 0,09 tới khoảng -4,1 ở h = 0,003. Các hình vuông đen nằm trên một đường dốc hơn có hệ số góc 4, từ khoảng -1,7 ở h = 0,2 tới khoảng -7,6 ở h = 0,006.'

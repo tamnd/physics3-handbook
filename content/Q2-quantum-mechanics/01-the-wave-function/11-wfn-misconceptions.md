@@ -4,7 +4,7 @@ title: Misconceptions
 
 These wrong ideas sound reasonable, and each has a grain of truth. For each one, say what is wrong before you read on.
 
-::: misconception mis:wfn-other-slit (The electron takes one slit, and the other slit makes no difference to it)
+::: misconception mis:wfn-other-slit (The electron takes one slit, and the other slit does not matter)
 Then the counts of the two slits would add, like sand from two funnels. At the first dark place they would give 1.92 where the experiment finds almost nothing (@tbl:wfn-three-places). The other slit does make a difference to each electron. This does not prove that an electron goes through both. In the pilot-wave reading it goes through one, and the open or closed state of the other shapes the wave that steers it (@sec:wfn-meaning). What fails is the second half of the sentence.
 :::
 

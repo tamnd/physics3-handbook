@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.44pt" height="184.85pt" viewBox="0 0 383.44 184.85">
 <!-- figure f6-05-traces from figs/F6/f6-05-traces.py, function traces; fig:mcm-traces -->
-<metadata id="m3-figure">{"name": "f6-05-traces", "source": "figs/F6/f6-05-traces.py", "function": "traces", "labels": ["fig:mcm-traces"], "sha256": "7e82d4c7220e7c4e0c97cc2d3e8fe743d72f220595f10c302d713e917df5347f", "sidecar": "2e7d5b4d58d16c6b58d00749bc917b9da2505df7a19d883120b1eea30e8db87d", "alt": "Three traces of q0, each from -0.56 to -0.34, against the step from 0 to 2000, stacked. Top, step times 1/20: a smooth line that wanders slowly from -0.45 up to -0.37 and back. Middle, the tuned step: a dense jagged band that fills the space between the dashed lines at -0.50 and -0.40. Bottom, step times 20: a flat line at -0.45 with one jump to -0.42."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-traces", "source": "figs/F6/f6-05-traces.py", "function": "traces", "labels": ["fig:mcm-traces"], "sha256": "4167d396d001c93281d3bde0c258d26a9a3ffb7a36440fae4739199ed942ce19", "sidecar": "2e7d5b4d58d16c6b58d00749bc917b9da2505df7a19d883120b1eea30e8db87d", "alt": "Three traces of q0, each from -0.56 to -0.34, against the step from 0 to 2000, stacked. Top, step times 1/20: a smooth line that wanders slowly from -0.45 up to -0.37 and back. Middle, the tuned step: a dense jagged band that fills the space between the dashed lines at -0.50 and -0.40. Bottom, step times 20: a flat line at -0.45 with one jump to -0.42."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
