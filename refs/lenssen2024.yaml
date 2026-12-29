@@ -1,0 +1,12 @@
+key: lenssen2024
+type: article
+authors: [Nathan Lenssen, Gavin A. Schmidt, Michael Hendrickson, Peter Jacobs, Matthew J. Menne, Reto Ruedy]
+title: "A NASA GISTEMPv4 Observational Uncertainty Ensemble"
+journal: "Journal of Geophysical Research: Atmospheres"
+volume: 129
+number: 17
+pages: e2023JD040179
+year: 2024
+doi: 10.1029/2023JD040179
+open: true
+note: "An ensemble of reconstructions of the monthly temperature of GISTEMP v4 from 1880 to 2020, and the yearly 95 percent range of the global mean that comes from it. B2 Chapter 3 draws that range (the file GISTEMP_annual_CI95.csv of the uncertainty page) from the data set gistemp."

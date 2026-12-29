@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-03-keeling-fit.py in Vietnamese.
+'monthly means and fit': 'trung bình tháng và đường khớp'
+'trend': 'xu hướng'
+'$C - C_\text{fit}\;(\mu\mathrm{mol/mol})$': '$C - C_\text{khớp}\;(\mu\mathrm{mol/mol})$'
+? 'Two graphs against the year, from 1958 to 2026. The upper one shows carbon dioxide in micromoles per mole, from 300 to 440. A thin line of the monthly means climbs from about 316 to about 427 and swings up and down each year. The fit follows it so closely that the two can hardly be told apart, and a dashed smooth trend runs through the middle of the swings. The lower graph shows the misfit, from -3 to 3. It wanders above and below a zero line in waves several years long and stays within about 2.4 of it.'
+: 'Hai đồ thị theo năm, từ 1958 đến 2026. Đồ thị trên cho lượng cacbon điôxit theo micromol trên mol, từ 300 đến 440. Một đường mảnh của các trung bình tháng leo từ khoảng 316 lên khoảng 427 và lên xuống mỗi năm. Đường khớp bám sát nó đến mức khó phân biệt hai đường, và một đường xu hướng trơn đứt nét chạy qua giữa các dao động. Đồ thị dưới cho độ lệch, từ trừ 3 đến 3. Nó lượn trên và dưới một đường 0 thành những sóng dài vài năm và luôn cách đường đó không quá khoảng 2,4.'
