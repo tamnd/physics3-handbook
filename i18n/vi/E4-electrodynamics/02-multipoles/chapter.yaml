@@ -1,0 +1,10 @@
+source: content/E4-electrodynamics/02-multipoles/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
+title: Đa cực
+budget: 32
+concepts: [electric-quadrupole-moment]
+figures: [e4-02-opening, e4-02-predict, e4-02-far, e4-02-terms, e4-02-origin, e4-02-dipole, e4-02-torque, e4-02-layer, e4-02-water, e4-02-quads, e4-02-nuclei, e4-02-harmonics, e4-02-exr-layer, e4-02-exr-ion, e4-02-exr-spheroid]
+sims: []
+sources: [jackson1999, griffiths2017, purcell2013, clough1973, hoy1979, jorgensen1983, buckingham1963, chetty2011, stone2021, krane1988, schuler1935, schuler1935b, debye1912b]

@@ -21,7 +21,7 @@ After this chapter you can:
 - expand the potential of a distribution of charge in powers of $1/r$, and name the monopole, the dipole and the quadrupole term;
 - compute the dipole moment and the quadrupole tensor of a set of charges, show that the first moment that is not zero does not depend on the origin, and read the leading term;
 - find the field, the torque and the energy of a dipole and of a quadrupole in an external field, and the force of a field gradient;
-- write the spherical moments $q_{\ell m}$ and connect them to the Cartesian ones;
+- write the spherical moments $q_{\ell m}$ and connect them to the Cartesian ones.
 
 ## Are you ready?
 
