@@ -32,7 +32,7 @@ Trên đường tròn, vận tốc vuông góc với bán kính, nên $r_\perp =
 Một vật nhỏ khối lượng $m$, nhìn từ trên xuống. (a) Trên đường tròn quanh một trục, vận tốc $v$ vuông góc với bán kính $r$. (b) Trên đường thẳng đi ngang qua điểm $O$, cánh tay đòn $r_\perp$ đi từ $O$ và vuông góc với đường thẳng. Hãy nhìn bản sao mờ của vật: $r$ của nó đã thay đổi, nhưng $r_\perp$ thì không.
 :::
 
-Nhìn từ trên xuống, đĩa đi vòng qua $O$ ngược chiều kim đồng hồ, nên $L$ của đĩa đối với $O$ dương. Khi đĩa đi tiếp, khoảng cách $r$ từ đĩa tới $O$ thay đổi, nhưng $r_\perp$ giữ nguyên. Không có hợp lực nào tác dụng lên đĩa, nên $m v$ cũng giữ nguyên. Vậy mômen động lượng của đĩa đối với $O$ như nhau tại mọi điểm trên đường thẳng. Đĩa chuyển động thẳng về phía $O$ có $r_\perp = 0$ và không có mômen động lượng đối với $O$. Ở trình độ đại học, Tập M1 Cơ học, Chương 9, viết mômen động lượng dưới dạng một vectơ, từ vị trí và động lượng của vật. Dạng đó cho các kết quả của mục này với vật chuyển động theo bất kì hướng nào.
+Nhìn từ trên xuống, đĩa đi vòng qua $O$ ngược chiều kim đồng hồ, nên $L$ của đĩa đối với $O$ dương. Khi đĩa đi tiếp, khoảng cách $r$ từ đĩa tới $O$ thay đổi, nhưng $r_\perp$ giữ nguyên. Không có hợp lực nào tác dụng lên đĩa, nên $m v$ cũng giữ nguyên. Vậy mômen động lượng của đĩa đối với $O$ như nhau tại mọi điểm trên đường thẳng. Đĩa chuyển động thẳng về phía $O$ có $r_\perp = 0$ và không có mômen động lượng đối với $O$. Ở trình độ đại học, Chương 9 của Tập M1 viết mômen động lượng thành vectơ, từ vị trí và động lượng của vật. Dạng đó cho các kết quả của mục này với vật chuyển động theo bất kì hướng nào.
 
 ## Mômen lực làm thay đổi mômen động lượng
 

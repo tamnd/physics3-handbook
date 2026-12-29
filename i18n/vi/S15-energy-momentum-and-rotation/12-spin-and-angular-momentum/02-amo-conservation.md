@@ -12,18 +12,18 @@ Vận động viên nhảy cầu rời ván nhún, thân thẳng và quay chậm
 
 Xét một hệ vật, như Chương 7 đã làm với động lượng. Các phần của hệ đẩy và kéo nhau bằng nội lực, @sec:trd-systems. Theo định luật 3 Newton, hai phần tác dụng lên nhau hai lực bằng nhau, ngược chiều và cùng nằm trên một đường thẳng. Hai lực này có cùng cánh tay đòn đối với mọi trục, nên mômen của chúng bằng nhau và ngược chiều. Mọi mômen lực giữa các phần của hệ cộng lại bằng không. Vậy theo @eq:amo-torque, chỉ mômen lực từ bên ngoài mới làm thay đổi được mômen động lượng tổng của hệ.
 
-Khi không có mômen lực tổng hợp từ bên ngoài đối với một trục, $\Delta L = 0$. Đó là sự **bảo toàn mômen động lượng** [@urone2022, Section 10.5; @ling2016, Section 11.3]. Khi không có mômen lực tổng hợp từ bên ngoài tác dụng lên hệ đối với một trục, mômen động lượng của hệ đối với trục đó giữ không đổi. Vật thay đổi mômen quán tính từ $I_1$ thành $I_2$ thì thay đổi vận tốc góc từ $\omega_1$ thành $\omega_2$, với
+Khi không có mômen lực tổng hợp từ bên ngoài đối với một trục, $\Delta L = 0$. Đó là sự **bảo toàn mômen động lượng** [@urone2022, Section 10.5; @ling2016, Section 11.3]. Nếu mômen lực tổng hợp từ bên ngoài đối với một trục bằng không, mômen động lượng của hệ đối với trục đó không đổi. Vật thay đổi mômen quán tính từ $I_1$ thành $I_2$ thì thay đổi vận tốc góc từ $\omega_1$ thành $\omega_2$, với
 $$ I_1\omega_1 = I_2\omega_2 \qquad \text{(không có mômen lực tổng hợp từ bên ngoài)} . $$ {#eq:amo-conservation}
 Định luật này đứng cạnh định luật bảo toàn động lượng ở Chương 7, @eq:mom-conservation. Hệ kín giữ nguyên động lượng, còn hệ không chịu mômen lực tổng hợp từ bên ngoài giữ nguyên mômen động lượng.
 
-Định luật vẫn đúng khi vật thay đổi hình dạng. Lực kéo hai tay của vận động viên trượt băng vào trong và lực co gối của vận động viên nhảy cầu đều là nội lực. Chúng có thể làm thay đổi $I$, nhưng không thể làm thay đổi $L$. Khi $I$ giảm, $\omega$ tăng lên gấp đúng $I_1/I_2$ lần, nên tích giữ nguyên. Điều này trả lời câu hỏi của chương. Khi khép tay, khối lượng của hai tay ở gần trục hơn, nên mômen quán tính của vận động viên nhỏ hơn. Mômen động lượng giữ nguyên, nên vận tốc góc lớn hơn.
+Định luật vẫn đúng khi vật thay đổi hình dạng. Lực kéo tay của vận động viên trượt băng và lực co gối của vận động viên nhảy cầu đều là nội lực. Chúng có thể làm thay đổi $I$, nhưng không thể làm thay đổi $L$. Khi $I$ giảm, $\omega$ tăng lên gấp đúng $I_1/I_2$ lần, nên tích giữ nguyên. Điều này trả lời câu hỏi của chương. Khi khép tay, khối lượng của hai tay ở gần trục hơn, nên mômen quán tính của vận động viên nhỏ hơn. Mômen động lượng giữ nguyên, nên vận tốc góc lớn hơn.
 
-Vòng xoay cũng không cần lực đẩy để duy trì. Khi không có mômen lực từ bên ngoài, vòng xoay giữ nguyên mômen động lượng, như đĩa khúc côn cầu không chịu ngoại lực giữ nguyên động lượng. Chỉ mômen lực từ bên ngoài, như ma sát của mặt băng, mới làm vòng xoay chậm lại được.
+Vòng xoay cũng không cần lực đẩy để duy trì. Khi không có mômen lực từ bên ngoài, vòng xoay giữ nguyên mômen động lượng. Tương tự, đĩa khúc côn cầu không chịu ngoại lực thì giữ nguyên động lượng. Chỉ mômen lực từ bên ngoài, như ma sát của mặt băng, mới làm vòng xoay chậm lại được.
 
 ## Vận động viên trượt băng
 
 ::: example ex:amo-skater (Vận động viên trượt băng khép tay)
-Vận động viên trượt băng xoay trên một lưỡi giày với hai tay dang ra, rồi khép tay vào ngực. Nhìn từ trên xuống, vận động viên quay ngược chiều kim đồng hồ, và không có mômen lực tổng hợp từ bên ngoài đối với trục của vòng xoay. Tìm vận tốc góc khi khép tay. Các số là giá trị làm tròn cho một vận động viên, chỉ là ước lượng.
+Vận động viên trượt băng xoay trên một lưỡi giày với hai tay dang ra, rồi khép tay vào ngực. Nhìn từ trên xuống, vận động viên quay ngược chiều kim đồng hồ. Không có mômen lực tổng hợp từ bên ngoài đối với trục của vòng xoay. Tìm vận tốc góc khi khép tay. Các số là giá trị làm tròn cho một vận động viên, chỉ là ước lượng.
 
 Dữ kiện: mômen quán tính \qty{3.5}{kg m^2} khi dang tay và \qty{1.0}{kg m^2} khi khép tay; lúc đầu quay 1,00 vòng mỗi giây.
 
