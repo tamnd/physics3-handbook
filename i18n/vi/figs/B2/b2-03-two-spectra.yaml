@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-03-two-spectra.py in Vietnamese.
+'Sun, 5772 K': 'Mặt Trời, 5772 K'
+'Earth, 255.4 K': 'Trái Đất, 255,4 K'
+? 'A graph of the spectrum of a black body, scaled to a peak of 1, against the wavelength in micrometres on a logarithmic axis from 0.1 to 100. A curve labelled Sun, 5772 K, rises from near 0.2, peaks at 0.502 and falls to near zero by 4. A curve labelled Earth, 255.4 K, rises from near 4, peaks at 11.35 and falls slowly towards 100. A dashed vertical line at 4 micrometres separates them, with 99.0 percent written to its left and 99.96 percent to its right.'
+: 'Một đồ thị phổ của vật đen, chia cho đỉnh để đỉnh bằng 1, theo bước sóng tính bằng micrômét trên một trục lôgarit từ 0,1 đến 100. Một đường cong ghi Mặt Trời, 5772 K, đi lên từ gần 0,2, đạt đỉnh ở 0,502 và giảm gần về 0 trước 4. Một đường cong ghi Trái Đất, 255,4 K, đi lên từ gần 4, đạt đỉnh ở 11,35 và giảm chậm về phía 100. Một đường đứt nét thẳng đứng ở 4 micrômét tách hai đường, với 99,0 phần trăm ghi bên trái và 99,96 phần trăm ghi bên phải.'

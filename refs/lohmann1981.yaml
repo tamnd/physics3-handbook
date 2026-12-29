@@ -1,0 +1,12 @@
+key: lohmann1981
+type: article
+authors: [B. Lohmann, E. Weigold]
+title: "Direct measurement of the electron momentum probability distribution in atomic hydrogen"
+journal: Physics Letters A
+volume: 86
+number: 3
+year: 1981
+pages: "139-141"
+doi: 10.1016/0375-9601(81)90851-3
+open: false
+note: "A beam of 400 to 1200 eV knocks the electron out of hydrogen atoms, and both electrons are caught. The spread of the momentum has the form of the exact ground state (data/Q2/lohmann1981)."

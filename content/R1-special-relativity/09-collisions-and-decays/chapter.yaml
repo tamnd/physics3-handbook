@@ -1,0 +1,7 @@
+title: Collisions and decays
+budget: 26
+concepts: [invariant-mass, two-body-decay, threshold-energy]
+figures: [r1-09-opening, r1-09-decay, r1-09-threshold, r1-09-compton, r1-09-peaks]
+sims: [invmass]
+sources: [mccauley2017, navas2024, chamberlain1955, french1968, taylor1992, morin2017, compton1923, aubert1974, augustin1974, herb1977, arnison1983]
+data: [cms-dimuons, pdg-masses]

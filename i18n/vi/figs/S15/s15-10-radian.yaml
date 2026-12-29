@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-10-radian.py in Vietnamese.
+'$O$': '$O$'
+'$r$': '$r$'
+'$s = r$': '$s = r$'
+'$1\ \mathrm{rad}$': '$1\ \mathrm{rad}$'
+'A circle with its centre O marked by a dot. One radius runs from O to the right, marked r, and a second radius runs from O up and to the right, also marked r, at an angle of about 57 degrees to the first. The arc of the circle between the ends of the two radii is drawn thick in colour and marked s equals r. The angle at O between the radii is marked 1 rad.': 'Một đường tròn có tâm O được đánh dấu bằng một chấm. Một bán kính đi từ O sang phải, ghi r, và một bán kính thứ hai đi từ O lên phía trên bên phải, cũng ghi r, hợp với bán kính thứ nhất một góc khoảng 57 độ. Cung tròn giữa hai đầu mút của hai bán kính được vẽ đậm bằng màu và ghi s bằng r. Góc tại O giữa hai bán kính được ghi 1 rad.'

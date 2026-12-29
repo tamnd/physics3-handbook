@@ -1,0 +1,12 @@
+# The labels of figs/F7/f7-01-regulus-time.py in Vietnamese.
+'$\text{200 BCE}$': '$\text{200 TCN}$'
+'$\text{100 BCE}$': '$\text{100 TCN}$'
+'$\text{AD 1}$': '$\text{năm 1}$'
+'$\text{AD 100}$': '$\text{năm 100}$'
+'$\text{AD 200}$': '$\text{năm 200}$'
+'true': 'thực'
+'1° in 100 years': '1° trong 100 năm'
+'Hipparchus': 'Hipparchus'
+'Ptolemy': 'Ptolemy'
+? 'A graph of the longitude of Regulus in degrees, from 118 to 126, against the year from 200 BCE to AD 200. A solid straight line rises from about 119.4 to about 124.9, labelled true. A hollow mark at 128 BCE and 119.83 degrees is labelled Hipparchus, and a hollow mark at AD 139 and 122.5 degrees is labelled Ptolemy. A dashed line through the two hollow marks rises less steeply and is labelled 1 degree in 100 years.'
+: 'Đồ thị hoàng kinh của Regulus tính bằng độ, từ 118 đến 126, theo năm từ 200 TCN đến năm 200. Một đường thẳng liền tăng từ khoảng 119,4 đến khoảng 124,9, ghi thực. Một dấu rỗng tại năm 128 TCN và 119,83 độ ghi Hipparchus, và một dấu rỗng tại năm 139 và 122,5 độ ghi Ptolemy. Một đường nét đứt qua hai dấu rỗng tăng chậm hơn và ghi 1 độ trong 100 năm.'

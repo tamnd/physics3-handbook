@@ -1,0 +1,74 @@
+# Q2, chapter 8, fig:hyd-three-pictures. The electron is found n times in a state with m_l = 0. last is the distance of the newest
+# find, mean the mean distance of all finds so far, in units of a. The six states have the numbers 1 to 6 on the slider.
+inputs:
+  - key: s
+    label:
+      en: "State (1: 1s, 2: 2s, 3: 2p, 4: 3s, 5: 3p, 6: 3d)"
+      vi: "Trạng thái (1: 1s, 2: 2s, 3: 2p, 4: 3s, 5: 3p, 6: 3d)"
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+  - key: n
+    label:
+      en: "Number of measurements"
+      vi: "Số phép đo"
+    min: 1
+    max: 1200
+    step: 1
+    start: 60
+  - key: up
+    label:
+      en: "Your eye above the horizontal, in degrees"
+      vi: "Mắt bạn ở cao hơn phương ngang, tính bằng độ"
+    min: 0
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: last
+    label:
+      en: "Distance of the newest find, in units of a"
+      vi: "Khoảng cách ở lần đo mới nhất, theo đơn vị a"
+    digits: 2
+  - key: mean
+    label:
+      en: "Mean distance of all finds so far, in units of a"
+      vi: "Khoảng cách trung bình của mọi lần đo đến lúc này, theo đơn vị a"
+    digits: 2
+say:
+  state1:
+    en: "A round cloud, densest at the proton. The mean distance settles at 1.5."
+    vi: "Một đám mây tròn, dày nhất tại proton. Khoảng cách trung bình tiến về 1,5."
+  state2:
+    en: "The sphere at r = 2a stays empty, but other dots in front of it hide it. The bars show the gap. The mean settles at 6."
+    vi: "Mặt cầu r = 2a luôn trống, nhưng các chấm ở phía trước che nó đi. Các cột cho thấy khe trống. Trung bình tiến về 6."
+  state3:
+    en: "Two clouds with an empty plane between them. Seen from above they lie one over the other. The mean settles at 5."
+    vi: "Hai đám mây với một mặt phẳng trống ở giữa. Nhìn từ trên xuống, chúng chồng lên nhau. Trung bình tiến về 5."
+  state4:
+    en: "A round cloud with three layers. The bars show the two gaps. The mean settles at 13.5."
+    vi: "Một đám mây tròn có ba lớp. Các cột cho thấy hai khe trống. Trung bình tiến về 13,5."
+  state5:
+    en: "An empty plane and an empty sphere. The bars show the sphere at 6a. The mean settles at 12.5."
+    vi: "Một mặt phẳng trống và một mặt cầu trống. Các cột cho thấy mặt cầu tại 6a. Trung bình tiến về 12,5."
+  state6:
+    en: "One cloud above, one below, and a ring around the middle. The empty places are two cones. The mean settles at 10.5."
+    vi: "Một đám mây ở trên, một ở dưới, và một vành quanh phần giữa. Chỗ trống là hai mặt nón. Trung bình tiến về 10,5."
+checks:
+  - in: {}
+    out: {last: 4.144687841903737, mean: 4.960312774426867, say: state3}
+  - in: {n: 1}
+    out: {last: 5.335136921846771, mean: 5.335136921846771, say: state3}
+  - in: {n: 1200}
+    out: {last: 8.622373598765805, mean: 5.054107263404691, say: state3}
+  - in: {s: 1, n: 1200}
+    out: {last: 0.3798077308778555, mean: 1.5096890733824173, say: state1}
+  - in: {s: 2, n: 500}
+    out: {last: 5.173573542271777, mean: 6.071918736878684, say: state2}
+  - in: {s: 4, n: 1200}
+    out: {last: 14.58602406767783, mean: 13.548703043285613, say: state4}
+  - in: {s: 5, n: 1200, up: 90}
+    out: {last: 8.546479214278438, mean: 12.505899471780795, say: state5}
+  - in: {s: 6, n: 800, up: 45}
+    out: {last: 16.093603001955096, mean: 10.719117520535177, say: state6}

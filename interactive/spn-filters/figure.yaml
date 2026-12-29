@@ -1,0 +1,89 @@
+# Q2, chapter 9, fig:spn-rows. Atoms behind a first filter along z meet one, two or three more filters. share is the calculated share
+# that passes all of them, in percent, and count the number that has passed so far.
+inputs:
+  - key: k
+    label:
+      en: "Filters behind the first one"
+      vi: "Số bộ lọc đặt sau bộ lọc đầu tiên"
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: a
+    label:
+      en: "Angle of the second filter, in degrees"
+      vi: "Góc của bộ lọc thứ hai, tính bằng độ"
+    min: 0
+    max: 360
+    step: 5
+    start: 45
+  - key: b
+    label:
+      en: "Angle of the third filter, in degrees"
+      vi: "Góc của bộ lọc thứ ba, tính bằng độ"
+    min: 0
+    max: 360
+    step: 5
+    start: 90
+  - key: c
+    label:
+      en: "Angle of the fourth filter, in degrees"
+      vi: "Góc của bộ lọc thứ tư, tính bằng độ"
+    min: 0
+    max: 360
+    step: 5
+    start: 180
+  - key: n
+    label:
+      en: "Atoms sent so far"
+      vi: "Số nguyên tử đã gửi"
+    min: 1
+    max: 200
+    step: 1
+    start: 100
+readout:
+  - key: share
+    label:
+      en: "Calculated share that passes all filters, in percent"
+      vi: "Tỉ lệ qua được mọi bộ lọc theo tính toán, tính bằng phần trăm"
+    digits: 1
+  - key: count
+    label:
+      en: "Atoms that have passed all filters"
+      vi: "Số nguyên tử đã qua mọi bộ lọc"
+    digits: 0
+say:
+  one:
+    en: "Only the angle to the first filter counts. Now add a filter in between."
+    vi: "Chỉ góc so với bộ lọc đầu tiên là quan trọng. Bây giờ hãy thêm một bộ lọc ở giữa."
+  none:
+    en: "Two neighbours point in opposite directions. Nothing passes the second one of them."
+    vi: "Có hai bộ lọc kề nhau hướng ngược nhau. Không nguyên tử nào qua được bộ lọc sau."
+  more:
+    en: "On average more atoms arrive than without the filters in between."
+    vi: "Tính trung bình, số nguyên tử đến nơi nhiều hơn so với khi không có các bộ lọc ở giữa."
+  less:
+    en: "On average fewer atoms arrive than without the filters in between."
+    vi: "Tính trung bình, số nguyên tử đến nơi ít hơn so với khi không có các bộ lọc ở giữa."
+  same:
+    en: "On average as many atoms arrive as without the filters in between."
+    vi: "Tính trung bình, số nguyên tử đến nơi vẫn bằng khi không có các bộ lọc ở giữa."
+checks:
+  - in: {}
+    out: {share: 72.85533905932738, count: 70, say: more}
+  - in: {n: 1}
+    out: {share: 72.85533905932738, count: 1, say: more}
+  - in: {k: 1, a: 180}
+    out: {share: 0, count: 0, say: none}
+  - in: {k: 1, a: 90, n: 200}
+    out: {share: 50, count: 94, say: one}
+  - in: {k: 3, a: 60, b: 120, n: 200}
+    out: {share: 42.1875, count: 89, say: more}
+  - in: {a: 180, b: 90, n: 40}
+    out: {share: 0, count: 0, say: none}
+  - in: {a: 0, b: 60}
+    out: {share: 75, count: 78, say: same}
+  - in: {k: 3, a: 90, b: 180, c: 360, n: 150}
+    out: {share: 0, count: 0, say: none}
+  - in: {k: 3, a: 120, b: 240, c: 360, n: 200}
+    out: {share: 1.5625, count: 2, say: less}

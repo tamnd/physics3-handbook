@@ -1,0 +1,71 @@
+# R1, chapter 9, fig:cld-threshold. The energy E_cm in the centre-of-momentum frame against the kinetic energy K of
+# each proton beam, both on logarithmic axes, as the still figure, with m_p c^2 = 0.938272 GeV [navas2024]. A
+# collider of two equal beams has E_cm = 2 (K + m_p c^2); a beam on protons at rest has
+# E_cm = sqrt(2 m_p c^2 (K + 2 m_p c^2)) (eq:cld-ecm). The dashed line is 4 m_p c^2 = 3.753 GeV, the threshold of the
+# antiproton, which the collider reaches at K = 0.938 GeV and the fixed target at K = 5.630 GeV. The reader sets K on
+# a log scale from 0.1 to 10 000 GeV. Below, E_cm of both machines and the part E_cm - 2 m_p c^2 that is free for new
+# particles. The start value is K = 10 GeV, the question of chk:cld-thresholds: 4.721 GeV on the fixed target.
+inputs:
+  - key: lk
+    label:
+      en: "Kinetic energy of each beam, log<sub>10</sub>(<var>K</var>/GeV)"
+      vi: "Động năng của mỗi chùm, log<sub>10</sub>(<var>K</var>/GeV)"
+    min: -1
+    max: 4
+    step: 0.01
+    start: 1
+readout:
+  - key: K
+    label:
+      en: "Kinetic energy of each beam, <var>K</var>"
+      vi: "Động năng của mỗi chùm, <var>K</var>"
+    unit: "GeV"
+    digits: 2
+  - key: Ecol
+    label:
+      en: "Collider, <var>E</var><sub>cm</sub>"
+      vi: "Máy va chạm, <var>E</var><sub>cm</sub>"
+    unit: "GeV"
+    digits: 2
+  - key: Efix
+    label:
+      en: "Fixed target, <var>E</var><sub>cm</sub>"
+      vi: "Bia cố định, <var>E</var><sub>cm</sub>"
+    unit: "GeV"
+    digits: 2
+  - key: freeFix
+    label:
+      en: "Free for new particles on the fixed target, <var>E</var><sub>cm</sub> − 2<var>m</var><sub>p</sub><var>c</var><sup>2</sup>"
+      vi: "Phần dành cho hạt mới ở bia cố định, <var>E</var><sub>cm</sub> − 2<var>m</var><sub>p</sub><var>c</var><sup>2</sup>"
+    unit: "GeV"
+    digits: 2
+say:
+  none:
+    en: "Neither machine can make an antiproton: the collider has {Ecol} GeV and the fixed target {Efix} GeV, both below 3.753 GeV."
+    vi: "Chưa máy nào tạo được phản proton: máy va chạm có {Ecol} GeV, bia cố định có {Efix} GeV, cả hai đều dưới 3,753 GeV."
+  collider:
+    en: "The collider, with {Ecol} GeV, can make an antiproton. The fixed target, with {Efix} GeV, cannot yet."
+    vi: "Máy va chạm, với {Ecol} GeV, đã tạo được phản proton. Bia cố định, với {Efix} GeV, thì chưa."
+  both:
+    en: "Both machines pass 3.753 GeV. On the fixed target only {freeFix} GeV of the {K} GeV is free for new particles."
+    vi: "Cả hai máy đều vượt 3,753 GeV. Ở bia cố định, trong {K} GeV chỉ có {freeFix} GeV dành cho hạt mới."
+checks:
+  # the start, K = 10 GeV, computed in Python with m_p c^2 = 0.938272 GeV
+  - in: {}
+    out: {K: 10, Ecol: 21.876544, Efix: 4.720895824304535, freeCol: 20.0, freeFix: 2.8443518243045354, share: 0.2844351824304535, say: both}
+  # the low end, K = 0.1 GeV
+  - in: {lk: -1}
+    out: {K: 0.1, Ecol: 2.076544, Efix: 1.925895060468249, freeFix: 0.049351060468249, say: none}
+  # the last step below the threshold of the collider, K = m_p c^2 at log10 = -0.0277, and the first above it
+  - in: {lk: -0.03}
+    out: {Ecol: 3.7430526015939822, say: none}
+  - in: {lk: -0.02}
+    out: {Ecol: 3.786529172042872, Efix: 2.3051036834118785, say: collider}
+  # the last step below the threshold of the fixed target, K = 6 m_p c^2 at log10 = 0.7505, and the first above it
+  - in: {lk: 0.75}
+    out: {Efix: 3.751532990834012, say: collider}
+  - in: {lk: 0.76}
+    out: {Efix: 3.7841512921182443, freeFix: 1.9076072921182443, say: both}
+  # the high end, K = 10 000 GeV
+  - in: {lk: 4}
+    out: {K: 10000, Ecol: 20001.876544, Efix: 136.99985918746026, freeFix: 135.12331518746026, share: 0.013512331518746026, say: both}

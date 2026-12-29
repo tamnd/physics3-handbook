@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-03-layers.py in Vietnamese.
+'surface': 'bề mặt'
+'space': 'vũ trụ'
+'layers': 'các lớp'
+? 'Two parts. Left: a diagram of a surface at the bottom and two tinted layers above it, labelled 1 at the top and 2 below, with space above. In each of the three gaps, between the surface and layer 2, between the layers, and above layer 1, an arrow points up labelled F. Right: a graph of temperature in kelvin, from 240 to 400, against the number of layers n from 1 to 4. Full dots for the surface rise from 304 at n equals 1 to 382 at n equals 4. Hollow dots mark the layers below each, the lowest always at 255 K.'
+: 'Hai phần. Bên trái: một sơ đồ gồm bề mặt ở dưới cùng và hai lớp tô màu phía trên, ghi 1 ở trên và 2 ở dưới, với vũ trụ ở trên cùng. Trong mỗi khoảng trong ba khoảng, giữa bề mặt và lớp 2, giữa hai lớp, và phía trên lớp 1, có một mũi tên chỉ lên ghi F. Bên phải: một đồ thị nhiệt độ theo kelvin, từ 240 đến 400, theo số lớp n từ 1 đến 4. Các chấm đặc của bề mặt tăng từ 304 khi n bằng 1 lên 382 khi n bằng 4. Các chấm rỗng đánh dấu các lớp ở bên dưới mỗi chấm đặc, chấm thấp nhất luôn ở 255 K.'
