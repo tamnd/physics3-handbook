@@ -3894,6 +3894,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the wave function of a pair'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the wave function of the arrow from the proton to the electron'
@@ -8702,6 +8705,9 @@ symbols:
     meaning: the density of modes, per unit volume and unit frequency
     volume: Q1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the number of pairs at the distance $d$, divided by the number from chance'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the model, with the parameters $\theta$'
@@ -10752,11 +10758,6 @@ symbols:
     meaning: 'the g-factor of a level'
     volume: Q2
   # Q2 Quantum Mechanics, chapter 10
-  - latex: '\psi(x_1, x_2)'
-    macro: '\psi(x_1, x_2)'
-    meaning: 'the wave function of a pair'
-    concept: identical-particles
-    volume: Q2
   - latex: '\langle x\rangle_a'
     macro: '\langle x\rangle_a'
     meaning: 'the mean place in the state $a$'
@@ -10764,14 +10765,6 @@ symbols:
   - latex: 'x_{ab}'
     macro: 'x_{ab}'
     meaning: 'the integral of $a^*(x)\,x\,b(x)$'
-    volume: Q2
-  - latex: 'g(d)'
-    macro: 'g(d)'
-    meaning: 'the number of pairs at the distance $d$, divided by the number from chance'
-    volume: Q2
-  - latex: 'Z(r)'
-    macro: 'Z(r)'
-    meaning: 'the charge that an electron feels at the distance $r$'
     volume: Q2
   - latex: 'E_\mathrm{F}'
     macro: 'E_\mathrm{F}'
@@ -11836,6 +11829,10 @@ symbols:
     macro: 'Z(s)'
     meaning: 'the impedance'
     volume: F4
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the charge that an electron feels at the distance $r$'
   - latex: 'I(s)'
     macro: 'I(s)'
     meaning: 'the transform of a current'
