@@ -1,7 +1,7 @@
 ---
 title: Chậm hơn trong vật chất
 source: content/E3-optics/01-what-light-is/05-lit-matter.md
-source_hash: "57739f35"
+source_hash: "d07cd23b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Năm 1850, Foucault thấy rằng ánh sáng đi chậm hơn trong nước so v�
 $$ n = \frac{c}{v} . $$ {#eq:lit-index}
 :::
 
-Chiết suất không có đơn vị. Nó bằng 1 với chân không, và lớn hơn 1 với mọi vật liệu trong suốt thông thường. Bảng dưới đây cho một số giá trị với ánh sáng vàng. Chiết suất của không khí gần 1 đến mức, trong phần lớn công việc, ánh sáng trong không khí chuyển động với tốc độ $c$. Chương 2 cho thấy chiết suất cũng quy định một tia sáng bị bẻ cong bao nhiêu tại một mặt phân cách, và Chương 13 cho thấy nó thay đổi một chút theo bước sóng.
+Chiết suất không có đơn vị. Nó bằng 1 với chân không, và lớn hơn 1 với mọi vật liệu trong suốt thông thường. Bảng dưới đây cho một số giá trị với ánh sáng vàng. Chiết suất của không khí gần 1 đến mức, trong phần lớn công việc, ánh sáng trong không khí chuyển động với tốc độ $c$. Chương 2 cho thấy chiết suất cũng quy định một tia sáng bị bẻ cong bao nhiêu tại một mặt phân cách, và Chương 13 cho thấy nó thay đổi một chút theo bước sóng (@sec:lim-dispersion).
 
 Bảng cho chiết suất với ánh sáng vàng \qty{589}{nm}, ở khoảng \qty{20}{°C}, và tốc độ ánh sáng trong mỗi vật liệu [@haynes2016; @hecht2017].
 
@@ -77,7 +77,7 @@ Với không khí, @eq:lit-maxwell-index đúng rất tốt. Hằng số điện
 Chiết suất $n$ với ánh sáng vàng ở \qty{20}{°C} [@haynes2016] theo căn bậc hai của hằng số điện môi $\kappa$ ở tần số thấp và \qty{25}{°C} [@maryott1951], cho mười một chất lỏng. Đường thẳng là $n = \sqrt{\kappa}$. Ba chất lỏng không có lưỡng cực nằm gần đường thẳng. Các chất lỏng phân cực nằm xa về bên phải của nó, và nước nằm xa nhất.
 :::
 
-Nguyên nhân là tần số. E1 đo $\kappa$ trong một tụ điện, nơi trường thay đổi chậm hoặc không thay đổi. Trong một trường chậm, các lưỡng cực của phân tử nước quay theo trường, và chúng cho giá trị $\kappa$ lớn. Ánh sáng đổi trường của nó $10^{15}$ lần trong mỗi giây, và các phân tử quá nặng để quay nhanh như vậy. Chỉ các electron theo kịp, và chúng cho chiết suất. Vì vậy chiết suất phụ thuộc vào tần số của ánh sáng. Chương 13 xây dựng sự phụ thuộc này từ một mô hình các electron gắn trên lò xo, và cho thấy nó tạo ra các màu của một lăng kính như thế nào.
+Nguyên nhân là tần số. E1 đo $\kappa$ trong một tụ điện, nơi trường thay đổi chậm hoặc không thay đổi. Trong một trường chậm, các lưỡng cực của phân tử nước quay theo trường, và chúng cho giá trị $\kappa$ lớn. Ánh sáng đổi trường của nó $10^{15}$ lần trong mỗi giây, và các phân tử quá nặng để quay nhanh như vậy. Chỉ các electron theo kịp, và chúng cho chiết suất. Vì vậy chiết suất phụ thuộc vào tần số của ánh sáng. Chương 13 xây dựng sự phụ thuộc này từ một mô hình các electron gắn trên lò xo (@sec:lim-lorentz), và cho thấy nó tạo ra các màu của một lăng kính như thế nào (@sec:lim-dispersion).
 
 ::: check chk:lit-matter
 1. Tìm tốc độ ánh sáng trong kim cương, với $n = 2{,}417$.
