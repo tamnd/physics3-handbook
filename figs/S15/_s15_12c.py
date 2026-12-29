@@ -122,6 +122,9 @@ assert (s(MG_ID, ".0f"), s(MG_MC * MG_R**2, ".1f"), s(MG_I1, ".1f")) == ("192", 
 assert (s(MG_MC * MG_RIN**2, ".1f"), s(MG_I2, ".1f"), s(MG_L, ".1f")) == ("4.8", "196.8", "322.6")
 assert (s(MG_W2, ".2f"), s(MG_W2 / MG_W1, ".2f")) == ("1.64", "1.37")
 assert (s(MG_K1, ".0f"), s(MG_K2, ".0f"), s(MG_K2 - MG_K1, ".0f")) == ("194", "264", "71")
+assert (s(MG_K1, ".1f"), s(MG_K2, ".1f"), s(MG_K2 - MG_K1, ".1f")) == ("193.5", "264.3", "70.8")  # as printed
+assert s(268.8 * 1.2, ".2f") == "322.56" and s(322.56 / 196.8, ".2f") == "1.64"
+assert (s(1000 / 1.8 * 100, ".2g"), s(1000 / 2.3 * 100, ".2g")) == ("5.6e+04", "4.3e+04")  # 56 000 and 43 000 years
 assert abs(MG_K2 / MG_K1 - MG_I1 / MG_I2) < 1e-12
 # from the printed inputs: 322.6/196.8, then 1/2 I omega^2 with the printed omega_2
 assert s(322.6 / 196.8, ".2f") == "1.64" and s(0.5 * 196.8 * 1.64**2, ".0f") == "265"

@@ -33,10 +33,10 @@ The two torques are equal and opposite, and they are internal to the system of t
 The International Earth Rotation and Reference Systems Service (IERS) measures the turn of the Earth with radio telescopes and atomic clocks [@iers-eop20c04]. Its excess length of the day is the mean time of one turn relative to the Sun, minus \qty{86400}{s}. @fig:amo-lod shows the monthly means from 1962 to 2026.
 
 ::: figure fig:amo-lod {fig=s15-12-lod width=1}
-The excess length of the day, the length of the day minus \qty{86400}{s}, in milliseconds, from the IERS record [@iers-eop20c04]. The thin grey line shows the monthly means, and the coloured line the means over 12 months. The dashed line has the slope of the slow growth from the tides, \qty{1.8}{ms} per century [@stephenson2016]. Only its slope counts, not its height.
+The excess length of the day, the length of the day minus \qty{86400}{s}, in milliseconds, from the IERS record [@iers-eop20c04]. The thin grey line shows the monthly means, and the coloured line the means over 12 months. The dashed line has the slope of the slow growth found from records of eclipses, \qty{1.8}{ms} per century [@stephenson2016]. Only its slope counts, not its height.
 :::
 
-The record does not show the growth from the tides. The day was longest about 1972, \qty{3.1}{ms} more than \qty{86400}{s}, and shortest about 2022, \qty{0.3}{ms} less. A straight line through the whole record falls by about \qty{4}{ms} per century (math3:S14, Chapter 9). So over these 64 years, the day grew shorter on the whole.
+The record does not show this slow growth. The day was longest about 1972, \qty{3.1}{ms} more than \qty{86400}{s}, and shortest about 2022, \qty{0.3}{ms} less. A straight line through the whole record falls by about \qty{4}{ms} per century (math3:S14, Chapter 9). So over these 64 years, the day grew shorter on the whole.
 
 Other causes make these swings. Over decades, the liquid iron core trades angular momentum with the rocky mantle, and the oceans and the air trade it too. The winds also bring a season of about $\pm\qty{0.4}{ms}$ each year. When they blow more strongly toward the east, the air gains angular momentum, and the solid Earth loses it and turns more slowly.
 
@@ -51,13 +51,13 @@ Estimate: 2000 years are 20 centuries, and 20 times about \qty{2}{ms} is about \
 
 *After 100 and 2000 years.* One century adds \qty{1.8}{ms}, and twenty centuries add $20 \times \qty{1.8}{ms} = \qty{36}{ms}$.
 
-*Over the record.* The 64 years are 0.64 of a century, so the tides add $0.64 \times \qty{1.8}{ms} = \qty{1.15}{ms}$.
+*Over the record.* The 64 years are 0.64 of a century, so the slow growth adds $0.64 \times \qty{1.8}{ms} = \qty{1.15}{ms}$.
 
-*The swing.* The means range from \qty{-0.29}{ms} to \qty{3.14}{ms}, a swing of \qty{3.43}{ms}, which is $3.43/1.15 = 3.0$ times the growth from the tides.
+*The swing.* The means range from \qty{-0.29}{ms} to \qty{3.14}{ms}, a swing of \qty{3.43}{ms}, which is $3.43/1.15 = 3.0$ times this growth.
 
 Units: ms per century times centuries gives ms.
 
-Check: zero years give no change, and the change grows in proportion to the time. Over 64 years the swings hide the tidal growth, and only records of many centuries show it.
+Check: zero years give no change, and the change grows in proportion to the time. Over 64 years the swings hide the slow growth, and only records of many centuries show it.
 :::
 
 ## Equal areas in equal times

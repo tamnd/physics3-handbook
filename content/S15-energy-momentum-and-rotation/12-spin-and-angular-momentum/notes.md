@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Kepler published his second law in 1609, in his book on the motion of Mars [@kepler1609]. He found it from the places of Mars that Tycho Brahe had measured over many years. Kepler gave no cause for the law. Today it follows from the conservation of angular momentum, as in @sec:amo-earth [@ling2016, Section 13.5]. Old records of eclipses now give the slow growth of the day, back to 720 BC [@stephenson2016].
+Kepler published his second law in 1609, in his book on the motion of Mars [@kepler1609]. He found it from the places of Mars that Tycho Brahe had measured over many years. Kepler also proposed a cause for it: a force from the Sun that pushes the planets along their paths and grows weaker with distance [@kepler1609]. Today the law follows from the conservation of angular momentum, as in @sec:amo-earth [@ling2016, Section 13.5]. Old records of eclipses now give the slow growth of the day, back to 720 BC [@stephenson2016].
 
 ## Uses today
 

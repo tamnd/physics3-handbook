@@ -28,7 +28,7 @@ ALT = ("A graph of the length of the day minus 86 400 seconds, in milliseconds, 
        " 1960 to 2030. A thin grey line of monthly means wiggles up and down each year. A coloured line, the mean over"
        " 12 months, rises from about 1.3 ms in 1962 to a top of 3.1 ms about 1972, falls to about 0.7 ms near 2000, "
        "and falls again to -0.3 ms about 2022. A dashed straight line rises gently from left to right, by a little "
-       "over 1 ms across the whole graph, and is marked tides, 1.8 ms per century.")
+       "over 1 ms across the whole graph, and is marked eclipses, 1.8 ms per century.")
 
 
 @figure("s15-12-lod", size=(5.0, 2.2), alt=ALT)
@@ -47,4 +47,4 @@ def lod(c):
     p = f(2016, tide_line(2016))
     q = f(2008, 3.55)
     c.path([tuple(p), tuple(q)], color="ink", width=style.CONSTR)
-    c.text(tuple(q), "tides, 1.8 ms per century", pos="above", gap=2)
+    c.text(tuple(q), "eclipses, 1.8 ms per century", pos="above", gap=2)

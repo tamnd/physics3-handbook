@@ -75,18 +75,18 @@ Check: by @eq:moi-second-law, $\alpha = \qty{0.60}{N m}/\qty{0.010}{kg m^2} = \q
 :::
 
 ::: answer exr:amo-merry-go-round
-(a) \qty{269}{kg m^2} before, \qty{197}{kg m^2} after; (b) \qty{1.64}{rad/s}, with no outside net torque about the axle; (c) \qty{194}{J} and \qty{264}{J}; the gain of \qty{71}{J} comes from the muscles of the child; (d) \qty{1.2}{rad/s}; $-\qty{71}{J}$.
+(a) \qty{269}{kg m^2} before, \qty{197}{kg m^2} after; (b) \qty{1.64}{rad/s}, with no outside net torque about the axle; (c) \qty{193.5}{J} and \qty{264.3}{J}; the gain of about \qty{71}{J} comes from the muscles of the child; (d) \qty{1.2}{rad/s}; $-\qty{71}{J}$.
 :::
 
 ::: solution exr:amo-merry-go-round
 (a) The disc has $I = \frac{1}{2} \times \qty{150}{kg} \times (\qty{1.6}{m})^2 = \qty{192}{kg m^2}$, by @tbl:moi-shapes. At the rim, the child adds $m r^2 = \qty{30}{kg} \times (\qty{1.6}{m})^2 = \qty{76.8}{kg m^2}$, @eq:moi-point. So $I_1 = \qty{268.8}{kg m^2}$, or about \qty{269}{kg m^2}. At \qty{0.40}{m}, the child adds only \qty{4.8}{kg m^2}, so $I_2 = \qty{196.8}{kg m^2}$, or about \qty{197}{kg m^2}.
 
-(b) The axle turns freely, and the forces between the child and the disc are internal. So no outside net torque acts about the axle, and $L$ stays the same. $L = \qty{268.8}{kg m^2} \times \qty{1.2}{rad/s} = \qty{322.6}{kg m^2/s}$. By @eq:amo-conservation,
-$$ \omega_2 = \frac{\qty{322.6}{kg m^2/s}}{\qty{196.8}{kg m^2}} = \qty{1.64}{rad/s} . $$
+(b) The axle turns freely, and the forces between the child and the disc are internal. So no outside net torque acts about the axle, and $L$ stays the same. $L = \qty{268.8}{kg m^2} \times \qty{1.2}{rad/s} = \qty{322.56}{kg m^2/s}$. By @eq:amo-conservation,
+$$ \omega_2 = \frac{\qty{322.56}{kg m^2/s}}{\qty{196.8}{kg m^2}} = \qty{1.64}{rad/s} . $$
 
-(c) By @eq:amo-krot, $K_1 = (\qty{322.6}{kg m^2/s})^2/(2 \times \qty{268.8}{kg m^2}) = \qty{194}{J}$. In the same way, $K_2 = (\qty{322.6}{kg m^2/s})^2/(2 \times \qty{196.8}{kg m^2}) = \qty{264}{J}$, so the energy grows by \qty{71}{J}. The child must pull on the merry-go-round to move inward, and this pull does positive work. The muscles of the child supply the energy, as the arms of a skater do in @sec:amo-spin-energy.
+(c) By @eq:amo-krot, $K_1 = (\qty{322.56}{kg m^2/s})^2/(2 \times \qty{268.8}{kg m^2}) = \qty{193.5}{J}$. In the same way, $K_2 = (\qty{322.56}{kg m^2/s})^2/(2 \times \qty{196.8}{kg m^2}) = \qty{264.3}{J}$, so the energy grows by $\qty{264.3}{J} - \qty{193.5}{J} = \qty{70.8}{J}$, about \qty{71}{J}. The child must pull on the merry-go-round to move inward, and this pull does positive work. The muscles of the child supply the energy, as the arms of a skater do in @sec:amo-spin-energy.
 
-(d) The child returns to the rim, so $I$ is again \qty{268.8}{kg m^2}. $L$ is still the same, so $\omega$ is again \qty{1.2}{rad/s}, and $K_\text{rot}$ is again \qty{194}{J}. The work of the child is $\qty{194}{J} - \qty{264}{J} = -\qty{71}{J}$. On the way out, the child holds back against the turn.
+(d) The child returns to the rim, so $I$ is again \qty{268.8}{kg m^2}. $L$ is still the same, so $\omega$ is again \qty{1.2}{rad/s}, and $K_\text{rot}$ is again \qty{193.5}{J}. The work of the child is $\qty{193.5}{J} - \qty{264.3}{J} = -\qty{70.8}{J}$, about $-\qty{71}{J}$. On the way out, friction from the merry-go-round pulls the child inward, toward the axle, while the child moves outward. So this work is negative.
 :::
 
 ::: answer exr:amo-clay-ring
@@ -105,15 +105,15 @@ $$ \omega_2 = \frac{\qty{0.24}{kg m^2/s}}{\qty{0.100}{kg m^2}} = \qty{2.4}{rad/s
 :::
 
 ::: answer exr:amo-one-second
-(a) About 556 centuries, or \qty{5.6e4}{years}; (b) about \qty{4.3e4}{years}; (c) about \qty{1.1}{s}; about one leap second each year.
+(a) About 556 centuries, or about 56 000 years; (b) about 435 centuries, or about 43 000 years; (c) about \qty{1.1}{s}; about one leap second each year.
 :::
 
 ::: solution exr:amo-one-second
-(a) One second is \qty{1000}{ms}, so at \qty{1.8}{ms} per century it takes $1000/1.8 = 556$ centuries. This is about 55 600 years, or \qty{5.6e4}{years}.
+(a) One second is \qty{1000}{ms}, so at \qty{1.8}{ms} per century it takes $1000/1.8 = 556$ centuries. This is about 56 000 years, or $5.6 \times 10^{4}$ years.
 
-(b) At \qty{2.3}{ms} per century, it takes $1000/2.3 = 435$ centuries, about \qty{4.3e4}{years}.
+(b) At \qty{2.3}{ms} per century, it takes $1000/2.3 = 435$ centuries, about 43 000 years, or $4.3 \times 10^{4}$ years.
 
-(c) Each day adds \qty{3.1}{ms} to the lag. In 365 days the lag becomes $365 \times \qty{3.1}{ms} = \qty{1.13}{s}$, or about \qty{1.1}{s}. So the clocks needed about one leap second each year. The slow growth of the day from the tides is far smaller than these \qty{3.1}{ms}. The lag adds up because the same small excess comes back every day.
+(c) Each day adds \qty{3.1}{ms} to the lag. In 365 days the lag becomes $365 \times \qty{3.1}{ms} = \qty{1.13}{s}$, or about \qty{1.1}{s}. So the clocks needed about one leap second each year. The day does not have to grow for this: the lag adds up because the same small excess comes back every day.
 :::
 
 ::: answer exr:amo-powers
@@ -125,9 +125,9 @@ $$ \omega_2 = \frac{\qty{0.24}{kg m^2/s}}{\qty{0.100}{kg m^2}} = \qty{2.4}{rad/s
 
 (b) The wheel has $I = \frac{1}{2} \times \qty{20}{kg} \times (\qty{0.30}{m})^2 = \qty{0.90}{kg m^2}$, by @tbl:moi-shapes. It rolls, so $\omega = v/r = \qty{25}{m/s}/\qty{0.30}{m} = \qty{83}{rad/s}$ by @eq:moi-rolling, and $L = I\omega = \qty{0.90}{kg m^2} \times \qty{83}{rad/s} = \qty{75}{kg m^2/s}$, about $10^2$ kg m²/s.
 
-(c) The ratio is $\qty{5.85e33}{}/75 = \num{7.8e31}$, about $10^{32}$. A real wheel has much of its mass in the tyre, far from the axle, so its $I$ may be somewhat larger. That does not change the power of ten.
+(c) The ratio is $5.85 \times 10^{33}/75 = 7.8 \times 10^{31}$, about $10^{32}$. A real wheel has much of its mass in the tyre, far from the axle, so its $I$ may be somewhat larger. That does not change the power of ten.
 
-(d) The day grows by the share $\qty{2.3e-3}{s}/\qty{86400}{s} = \num{2.7e-8}$ in a century. So $\omega$ and $L$ fall by the same share: $\Delta L \approx \num{2.7e-8} \times \qty{5.85e33}{kg m^2/s} = \qty{1.6e26}{kg m^2/s}$. A century is $100 \times 365.25 \times \qty{86400}{s} = \qty{3.16e9}{s}$, so by @eq:amo-torque the torque is about $\qty{1.6e26}{kg m^2/s}/\qty{3.16e9}{s} = \qty{5e16}{N m}$, against the spin. It is a huge torque, but the Earth has an even larger angular momentum to lose.
+(d) The day grows by the share $\qty{2.3e-3}{s}/\qty{86400}{s} = 2.7 \times 10^{-8}$ in a century. So $\omega$ and $L$ fall by the same share: $\Delta L \approx 2.7 \times 10^{-8} \times \qty{5.85e33}{kg m^2/s} = \qty{1.6e26}{kg m^2/s}$. A century is $100 \times 365.25 \times \qty{86400}{s} = \qty{3.16e9}{s}$, so by @eq:amo-torque the torque is about $\qty{1.6e26}{kg m^2/s}/\qty{3.16e9}{s} = \qty{5e16}{N m}$, against the spin. It is a huge torque, but the Earth has an even larger angular momentum to lose.
 :::
 
 ::: answer exr:amo-lod-years
