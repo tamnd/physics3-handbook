@@ -87,13 +87,13 @@ $$
 
 By @eq:emr-moving-charge the field beside the proton is $\gamma$ times this, $7247 \times 1.44 \times 10^{-5} = \qty{0.104}{V/m}$. Ahead of it the field is $1/\gamma^2$ times the field at rest, $1.44 \times 10^{-5}/7247^2 = \qty{2.7e-13}{V/m}$.
 
-(b) Let the detector be at the distance $b$ from the path, and let the proton be at $x$ along the path. The part of the field toward the detector is $E_y = kq\gamma b/(\gamma^2x^2 + b^2)^{3/2}$, from @der:emr-moving-charge. It is largest at $x = 0$, and it falls to half when $(1 + \gamma^2x^2/b^2)^{3/2} = 2$, or $\gamma x/b = \sqrt{2^{2/3} - 1} = 0.766$. So the field is above half while the proton covers $2 \times 0.766\,b/\gamma$, at nearly $c$:
+(b) Let the detector be at the distance $b$ from the path, and let the proton be at $x$ along the path. The part of the field toward the detector is $E_y = kq\gamma b/(\gamma^2x^2 + b^2)^{3/2}$, from @der:emr-moving-charge. It is largest at $x = 0$, and it falls to half when $(1 + \gamma^2x^2/b^2)^{3/2} = 2$, or $\gamma x/b = \sqrt{2^{2/3} - 1} = 0.7664$. So the field is above half while the proton covers $2 \times 0.7664\,b/\gamma$, at nearly $c$:
 
 $$
-\Delta t = \frac{1.53\,b}{\gamma c} = \frac{1.53 \times 0.010}{7247 \times 2.998 \times 10^8} = \qty{7.1e-15}{s} .
+\Delta t = \frac{1.533\,b}{\gamma c} = \frac{1.533 \times 0.010}{7247 \times 2.998 \times 10^8} = \qty{7.1e-15}{s} .
 $$
 
-*Check.* The time is that which light takes to cross $1.53\,b/\gamma = \qty{2.1}{µm}$, the thickness of the pancake at the detector. A slow charge would give a pulse that lasts a time of the order of $b/v$, and the factor $\gamma$ makes the pulse shorter.
+*Check.* The time is that which light takes to cross $1.533\,b/\gamma = \qty{2.1}{\micro m}$, the thickness of the pancake at the detector. A slow charge would give a pulse that lasts a time of the order of $b/v$, and the factor $\gamma$ makes the pulse shorter.
 :::
 
 ::: check chk:emr-moving-charge

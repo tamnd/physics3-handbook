@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - A charge that moves at $u$ beside a neutral wire with the current $I$ feels the magnetic force $quB$. In its own frame the rows of ions and electrons contract by different amounts, and the wire holds $\lambda' = -\gamma_u uI/c^2$ on each length. Its electric field $\gamma_u uB$ gives the force $\gamma_u quB$.
-- A force at right angles to a boost is smaller by $\gamma$ in the frame in which the body moves, so the two frames predict the same motion. Magnetism is the small difference of two huge electric forces: in a copper wire of \qty{10}{A} the net charge is $8 \times 10^{-16}$ of the charge of either row.
+- A force at right angles to a boost is smaller by $\gamma$ in the frame in which the body moves, so the two frames predict the same motion. Magnetism is the small difference of two huge electric forces: beside a copper wire of \qty{1}{mm^2} with \qty{10}{A}, a charge at \qty{1e5}{m/s} sees a net charge of $8 \times 10^{-16}$ of the charge of either row.
 - For sources at rest in $S'$, the electric field keeps its part along the motion and has its part across the motion multiplied by $\gamma$.
 - A charge that moves at $\beta c$ has the field $E = (kq/r^2)(1 - \beta^2)/(1 - \beta^2\sin^2\theta)^{3/2}$. It points from the present place of the charge, and it is $\gamma$ times the field of Coulomb's law across the motion and $1/\gamma^2$ times it along the motion.
 - At \qty{6.8}{TeV} a proton has $\gamma = 7247$, and \qty{1}{cm} from its path its field lasts about \qty{7e-15}{s}. Gauss's law still holds for the flattened field.

@@ -5,7 +5,7 @@ title: Notes
 ## History notes
 
 ::: note {for=history}
-Einstein transformed the field equations of Maxwell and Hertz in Section 6 of his paper of 1905, and found the rule of @sec:emr-transform [@einstein1905d]. He drew the lesson for the magnet and the coil. The force on a charge that moves through a magnetic field is the electric force in the frame of the charge. So the electromotive force of the old theory becomes, in his words, "merely the part of an auxiliary concept", needed because the electric and magnetic forces depend on the frame. The questions about the "seat" of the electromotive forces of unipolar machines, he wrote, "now have no point".
+Einstein transformed the field equations of Maxwell and Hertz in Section 6 of his paper of 1905, and found the rule of @sec:emr-transform [@einstein1905d]. He drew the lesson for the magnet and the coil. The force on a charge that moves through a magnetic field is the electric force in the frame of the charge. So the electromotive force of the old theory becomes, in his words, "merely the part of an auxiliary concept", needed because the electric and magnetic forces depend on the frame. The questions about the "seat" of the electromotive forces of unipolar machines, he wrote, "now have no point". The quotations follow the English translation of the paper by Perrett and Jeffery, printed in 1923 in the book *The Principle of Relativity*.
 :::
 
 ::: note {for=history}
