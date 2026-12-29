@@ -31,7 +31,7 @@ Two changes of the states of a spin are tested. The spins are prepared along $x$
 :::
 
 ::: figure fig:sym-ex-map {fig=q3-01-ex-map width=1}
-The three components of the mean spin after two changes, in units of $\frac12\hbar$. Each group belongs to one direction before the change. For @exr:sym-map.
+The three components of the mean spin after two changes, in units of $\frac12\hbar$. Each group belongs to one direction before the change. The data are simulated, with 400 spins for each bar. For @exr:sym-map.
 :::
 
 ## Small steps
@@ -75,7 +75,7 @@ A ring with a current and a compass needle in front of a mirror. The image is no
 :::
 
 ::: exercise exr:sym-zero (Which ones are zero?) {level=1 kind=computation}
-The states $\lvert n\rangle$ are the states of a particle on a spring, and $\lvert n\rangle$ has the parity $(-1)^n$. (a) Which of these brackets are zero by parity: $\langle0\rvert\,\hat{x}^3\,\lvert0\rangle$, $\langle1\rvert\,\hat{x}\hat{p}\,\lvert2\rangle$, $\langle1\rvert\,\hat{p}\,\lvert2\rangle$, $\langle3\rvert\,\hat{x}^4\,\lvert1\rangle$, $\langle0\rvert\,\hat{x}^2\,\lvert4\rangle$? (b) One of the others is zero for a different reason. Which one, and why? (Think of the steps of the ladder.) (c) The spring is replaced by a softer one with $U = c\,x^4$. For which of your answers do you need no new calculation?
+The states $\lvert n\rangle$ are the states of a particle on a spring, and $\lvert n\rangle$ has the parity $(-1)^n$. (a) Which of these brackets are zero by parity: $\langle0\rvert\,\hat{x}^3\,\lvert0\rangle$, $\langle1\rvert\,\hat{x}\hat{p}\,\lvert2\rangle$, $\langle1\rvert\,\hat{p}\,\lvert2\rangle$, $\langle3\rvert\,\hat{x}^4\,\lvert1\rangle$, $\langle0\rvert\,\hat{x}^2\,\lvert4\rangle$? (b) One of the others is zero for a different reason. Which one, and why? (Think of the steps of the ladder.) (c) The spring is replaced by a force with $U = c\,x^4$. For which of your answers do you need no new calculation?
 :::
 
 ::: exercise exr:sym-four-wells (Four wells in a row) {level=2 kind=computation}

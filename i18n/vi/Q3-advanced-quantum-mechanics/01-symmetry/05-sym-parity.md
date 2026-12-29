@@ -1,7 +1,7 @@
 ---
 title: Tính chẵn lẻ
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/05-sym-parity.md
-source_hash: "51e3512f"
+source_hash: "261b365a"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $$ \langle a\rvert\,\hat{O}\,\lvert b\rangle = 0 \qquad \text{trừ khi} \qquad 
 Hãy đếm những thứ lẻ có trong tích trong. Nếu số của chúng là lẻ, tích trong bằng không. Trong @fig:sym-integrals, bạn thấy điều gì xảy ra với tích phân. Ứng với mỗi mảnh ở bên phải, có một mảnh bằng nó nhưng trái dấu ở bên trái.
 
 ::: figure fig:sym-integrals {fig=q3-01-integrals width=1}
-Các hàm dưới ba dấu tích phân, với hai trạng thái thấp nhất $\psi_0$ và $\psi_1$ của một hạt trên lò xo. Phần diện tích dương màu đỏ, phần âm màu xám. (a) $\psi_0\,x\,\psi_0$, có một thừa số lẻ. (b) $\psi_0\,x\,\psi_1$, có hai thừa số lẻ. (c) $\psi_0\,x^2\,\psi_1$, có một thừa số lẻ. Chỉ tích phân (b) khác không.
+Các hàm dưới ba dấu tích phân, với hai trạng thái thấp nhất $\psi_0$ và $\psi_1$ của một hạt trên lò xo. Phần diện tích dương màu đỏ, phần âm màu xám. (a) $\psi_0\,x\,\psi_0$, có một thừa số lẻ. (b) $\psi_0\,x\,\psi_1$, có hai thừa số lẻ. (c) $\psi_0\,x^2\,\psi_1$, có ba thừa số lẻ. Chỉ tích phân (b) khác không.
 :::
 
 [[selection-rule|Quy tắc lọc lựa]] cho ánh sáng là một trường hợp của điều này. Lưỡng cực của một chuyển mức chứa vị trí $\mathbf{r}$, mà vị trí là lẻ. Vậy hai trạng thái phải có tính chẵn lẻ khác nhau. Ánh sáng đưa nguyên tử từ s sang p, nhưng không bao giờ từ s sang s hay từ s sang d (@eq:tdp-rule).

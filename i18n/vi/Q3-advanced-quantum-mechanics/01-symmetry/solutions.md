@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/solutions.md
-source_hash: "07bd271d"
+source_hash: "dcf6ef4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:sym-parity
 1. Mômen lực là vectơ trục, vì hai dấu triệt tiêu nhau. Trong $\mathbf{p}\times\mathbf{B}$, chỉ $\mathbf{p}$ đổi dấu, nên tích là vectơ cực. Nó phải như vậy, vì nó cho một lực.
-2. Tích trong thứ nhất ($x^3$ và $\lvert1\rangle$, tổng số thừa số lẻ là chẵn) và tích trong thứ ba. Tích trong thứ hai có ba thừa số lẻ và bằng không.
+2. Tích trong thứ nhất và tích trong thứ ba. Tích trong thứ nhất có bốn thừa số lẻ, ba từ $\hat{x}^3$ và một từ $\lvert1\rangle$, còn tích trong thứ ba có hai. Tích trong thứ hai có ba thừa số lẻ và bằng không.
 3. $2 \times 10 \times 6 = 120$.
 :::
 

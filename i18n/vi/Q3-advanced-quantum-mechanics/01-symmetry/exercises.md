@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/exercises.md
-source_hash: "ae24326c"
+source_hash: "d084bd70"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Người ta thử hai phép biến đổi trạng thái của một spin. Các s
 :::
 
 ::: figure fig:sym-ex-map {fig=q3-01-ex-map width=1}
-Ba thành phần của spin trung bình sau hai phép biến đổi, theo đơn vị $\frac12\hbar$. Mỗi nhóm ứng với một hướng trước phép biến đổi. Dùng cho @exr:sym-map.
+Ba thành phần của spin trung bình sau hai phép biến đổi, theo đơn vị $\frac12\hbar$. Mỗi nhóm ứng với một hướng trước phép biến đổi. Đây là số liệu mô phỏng, với 400 spin cho mỗi cột. Dùng cho @exr:sym-map.
 :::
 
 ## Những bước nhỏ
@@ -79,7 +79,7 @@ Một vòng dây có dòng điện và một kim la bàn ở trước gương. �
 :::
 
 ::: exercise exr:sym-zero (Cái nào bằng không?) {level=1 kind=computation}
-Các trạng thái $\lvert n\rangle$ là những trạng thái của một hạt trên lò xo, và $\lvert n\rangle$ có tính chẵn lẻ $(-1)^n$. (a) Tích trong nào sau đây bằng không vì tính chẵn lẻ: $\langle0\rvert\,\hat{x}^3\,\lvert0\rangle$, $\langle1\rvert\,\hat{x}\hat{p}\,\lvert2\rangle$, $\langle1\rvert\,\hat{p}\,\lvert2\rangle$, $\langle3\rvert\,\hat{x}^4\,\lvert1\rangle$, $\langle0\rvert\,\hat{x}^2\,\lvert4\rangle$? (b) Trong những cái còn lại, có một cái bằng không vì một lí do khác. Cái nào, và vì sao? (Hãy nghĩ đến các bậc của chiếc thang.) (c) Thay lò xo bằng một lò xo khác, mềm hơn, có $U = c\,x^4$. Với những câu trả lời nào, bạn không cần tính lại?
+Các trạng thái $\lvert n\rangle$ là những trạng thái của một hạt trên lò xo, và $\lvert n\rangle$ có tính chẵn lẻ $(-1)^n$. (a) Tích trong nào sau đây bằng không vì tính chẵn lẻ: $\langle0\rvert\,\hat{x}^3\,\lvert0\rangle$, $\langle1\rvert\,\hat{x}\hat{p}\,\lvert2\rangle$, $\langle1\rvert\,\hat{p}\,\lvert2\rangle$, $\langle3\rvert\,\hat{x}^4\,\lvert1\rangle$, $\langle0\rvert\,\hat{x}^2\,\lvert4\rangle$? (b) Trong những cái còn lại, có một cái bằng không vì một lí do khác. Cái nào, và vì sao? (Hãy nghĩ đến các bậc của chiếc thang.) (c) Thay lò xo bằng một lực có $U = c\,x^4$. Với những câu trả lời nào, bạn không cần tính lại?
 :::
 
 ::: exercise exr:sym-four-wells (Bốn giếng thành một hàng) {level=2 kind=computation}

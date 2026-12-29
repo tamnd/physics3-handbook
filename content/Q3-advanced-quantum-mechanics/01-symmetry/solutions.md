@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:sym-parity
 1. The torque is axial, for two signs cancel. In $\mathbf{p}\times\mathbf{B}$ only $\mathbf{p}$ changes its sign, so the product is polar. It must be, since it gives a force.
-2. The first one ($x^3$ and $\lvert1\rangle$ are two odd factors in total) and the third one. The second one has three odd factors and is zero.
+2. The first one and the third one. The first has four odd factors, three from $\hat{x}^3$ and one from $\lvert1\rangle$, and the third has two. The second one has three odd factors and is zero.
 3. $2 \times 10 \times 6 = 120$.
 :::
 

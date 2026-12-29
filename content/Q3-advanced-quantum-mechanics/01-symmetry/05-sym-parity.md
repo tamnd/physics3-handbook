@@ -60,7 +60,7 @@ $$ \langle a\rvert\,\hat{O}\,\lvert b\rangle = 0 \qquad \text{unless} \qquad \pi
 Count the odd things in the bracket. If their number is odd, the bracket is zero. In @fig:sym-integrals you see what happens in the integral. To every piece on the right there is an equal piece with the other sign on the left.
 
 ::: figure fig:sym-integrals {fig=q3-01-integrals width=1}
-The functions under three integrals, for the lowest states $\psi_0$ and $\psi_1$ of a particle on a spring. Positive areas are red and negative ones grey. (a) $\psi_0\,x\,\psi_0$, with one odd factor. (b) $\psi_0\,x\,\psi_1$, with two odd factors. (c) $\psi_0\,x^2\,\psi_1$, with one odd factor. Only the integral (b) is not zero.
+The functions under three integrals, for the lowest states $\psi_0$ and $\psi_1$ of a particle on a spring. Positive areas are red and negative ones grey. (a) $\psi_0\,x\,\psi_0$, with one odd factor. (b) $\psi_0\,x\,\psi_1$, with two odd factors. (c) $\psi_0\,x^2\,\psi_1$, with three odd factors. Only the integral (b) is not zero.
 :::
 
 The [[selection-rule]] for light is a case of this. The dipole of a transition contains the place $\mathbf{r}$, and this is odd. So the two states must have different parities. Light takes an atom from s to p, but never from s to s or from s to d (@eq:tdp-rule).

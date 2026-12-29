@@ -15,8 +15,8 @@ PATHS = {n: [(1 - 1j * T / n) ** k for k in range(n + 1)] for n in (1, 3, 10)}
 for n, r in ((1, 1.86), (3, 1.44), (10, 1.13)):
     assert near(abs(PATHS[n][-1]), r, 2) and near(abs(PATHS[n][-1]), (1 + T * T / n / n) ** (n / 2), 9)
 ALT = ("An arrow of length 1 points to the right from the centre. From its tip three paths lead downwards. One long straight step ends far below, at a "
-       "distance of 1.86 from the centre. Three steps bend and end at 1.44. Ten small steps follow a thin quarter circle closely and end at 1.13, a "
-       "little left of straight below. Thin lines join the centre with the three ends, marked N = 1, N = 3 and N = 10.")
+       "distance of 1.86 from the centre. Three steps bend and end at 1.44. Ten small steps follow a thin quarter circle closely and end at 1.13, "
+       "almost straight below. Thin lines join the centre with the three ends, marked N = 1, N = 3 and N = 10.")
 
 
 @figure("q3-01-steps", size=(0.8 * FULL, 3.0), alt=ALT)
@@ -31,5 +31,5 @@ def steps(c):
         c.path(pts, color=color, width=style.CURVE)
         for p in pts[1:]:
             c.point(p, color=color)
-        c.label(pts[-1], f"N = {n}", pos="right" if n == 1 else "below", size="footnotesize", color=color, gap=5)
+        c.label(pts[-1], f"N = {n}", pos={1: "right", 3: "below", 10: "left"}[n], size="footnotesize", color=color, gap=5)
     c.view(-0.9, 2.2, -1.75, 0.25)

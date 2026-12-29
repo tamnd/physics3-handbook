@@ -1,5 +1,5 @@
 """Q3, Chapter 1, fig:sym-ex-map. The mean spin along x, y and z after two changes, for spins prepared along x, y and z. Simulated:
-the exact components with a random scatter of 0.03 and a mean of 0.96 times the full length.
+each mean comes from 400 spins that give +1 or -1, with an expected mean of 0.96 times the exact component.
 """
 
 import os
@@ -14,7 +14,9 @@ from _q3_01 import bar  # noqa: E402
 
 IMAGES = [((0, 0, 1), (0, 1, 0), (-1, 0, 0)), ((0, 0, 1), (0, 1, 0), (1, 0, 0))]
 rng = random.Random(31)
-DATA = [[[0.96 * v + rng.gauss(0, 0.03) for v in row] for row in m] for m in IMAGES]
+N = 400
+DATA = [[[sum(1 if rng.random() < (1 + 0.96 * v) / 2 else -1 for _ in range(N)) / N for v in row] for row in m] for m in IMAGES]
+assert all(abs(d) <= 1 for m in DATA for r in m for d in r)
 assert all(abs(d - v) < 0.13 for m, s in zip(DATA, IMAGES, strict=True) for r, w in zip(m, s, strict=True) for d, v in zip(r, w, strict=True))
 KIND = (("ink", 0.75, "x"), ("ink", 0.2, "y"), ("accent", 0.55, "z"))
 ALT = ("Two bar charts, A and B, with three groups of three bars, for the start along x, y and z. The bars are light grey for x, dark grey for y and red for z. A: in the first "

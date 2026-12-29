@@ -1,7 +1,7 @@
 ---
 title: Tính đối xứng trong cơ học lượng tử
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/index.md
-source_hash: "ba676659"
+source_hash: "33668c96"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Một phân rã và ảnh gương của nó. (a) Những hạt nhân coban quay theo cùng một chiều, vẽ gộp thành một quả cầu nhìn từ bên cạnh. Độ dài của mỗi mũi tên mảnh cho biết có bao nhiêu electron bay ra theo hướng ấy. Phần lớn bay ra ngược chiều spin $\mathbf{I}$. (b) Ảnh trong gương (đường kép) quay theo chiều kia, nên spin của nó chỉ về phía ngược lại. Trong ảnh, phần lớn electron bay ra theo chiều spin. Chưa ai từng thấy coban phân rã như (b). Các độ dài được tính cho electron có tốc độ bằng 0,6 lần tốc độ ánh sáng.
 :::
 
-Một người bạn cho bạn xem đoạn phim quay một con lắc đang đung đưa. "Có thể mình đã giở trò," bạn ấy nói. "Biết đâu mình quay nó trong gương, hoặc biết đâu phim đang chạy ngược. Cậu có nhận ra không?" Bạn xem kĩ từng chi tiết mà vẫn không nói được. Con lắc trong gương chuyển động như một con lắc thật có thể chuyển động, và con lắc trong đoạn phim chạy ngược cũng thế.
+Một người bạn cho bạn xem một đoạn phim ngắn quay một con lắc nặng. Nó chỉ đung đưa vài lần. "Có thể mình đã giở trò," bạn ấy nói. "Biết đâu mình quay nó trong gương, hoặc biết đâu phim đang chạy ngược. Cậu có nhận ra không?" Bạn xem kĩ từng chi tiết mà vẫn không nói được. Con lắc trong gương chuyển động như một con lắc thật có thể chuyển động, và con lắc trong đoạn phim chạy ngược cũng thế.
 
 Cho đến năm 1956, hầu như nhà vật lí nào cũng tin rằng điều này đúng với cả tự nhiên. Bất cứ cảnh gì bạn thấy trong gương cũng có thể xảy ra ở ngoài gương. Rồi Tsung-Dao Lee và Chen-Ning Yang đi tìm bằng chứng. Họ thấy rằng chưa ai từng kiểm tra điều đó với lực làm các hạt nhân phân rã [@lee1956]. Chien-Shiung Wu và các cộng sự làm phép thử với coban, được làm lạnh đến một phần trăm độ trên độ không tuyệt đối [@wu1957]. Đoạn phim của phân rã này nhìn trong gương thì sai, @fig:sym-opening.
 
