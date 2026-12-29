@@ -35,7 +35,7 @@ Look at @fig:idp-helium-levels. Two things are easy to see. Each triplet level l
 
 ## Why the triplet lies lower
 
-What makes the difference of $\qty{0.80}{eV}$ between the two levels 1s2s? The first idea is magnetism. The spins are small magnets, and parallel magnets have another energy than opposite ones. But at a distance of $\qty{0.1}{nm}$ this energy is of the order of $\qty{e-4}{eV}$. It is thousands of times too small.
+What makes the difference of $\qty{0.80}{eV}$ between the two levels 1s2s? The first idea is magnetism. The spins are small magnets, and parallel magnets have another energy than opposite ones. But at a distance of $\qty{0.1}{nm}$ this energy is of the order of $10^{-4}\,\mathrm{eV}$. It is thousands of times too small.
 
 The right idea is the electric repulsion. In the triplet state the space part is antisymmetric, so the two electrons are never found at the same place, and seldom close together. In the singlet state they are close together more often than chance would have it. The repulsion depends on the distance, so its mean value differs.
 
