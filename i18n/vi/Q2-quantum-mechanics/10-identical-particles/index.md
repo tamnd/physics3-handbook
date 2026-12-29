@@ -1,7 +1,7 @@
 ---
 title: Các hạt đồng nhất
 source: content/Q2-quantum-mechanics/10-identical-particles/index.md
-source_hash: "00000000"
+source_hash: "63ddacca"
 translator: agent
 reviewed_by: ""
 ---

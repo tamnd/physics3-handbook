@@ -1,7 +1,7 @@
 ---
 title: Không có hai hạt trong một trạng thái
 source: content/Q2-quantum-mechanics/10-identical-particles/03-idp-pauli.md
-source_hash: "00000000"
+source_hash: "db545a06"
 translator: agent
 reviewed_by: ""
 ---

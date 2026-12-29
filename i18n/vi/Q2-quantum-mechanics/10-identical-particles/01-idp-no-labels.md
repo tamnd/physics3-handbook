@@ -1,7 +1,7 @@
 ---
 title: Không có nhãn
 source: content/Q2-quantum-mechanics/10-identical-particles/01-idp-no-labels.md
-source_hash: "00000000"
+source_hash: "44f7b989"
 translator: agent
 reviewed_by: ""
 ---
