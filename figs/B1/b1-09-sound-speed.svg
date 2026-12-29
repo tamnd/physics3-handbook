@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.24pt" height="178.81pt" viewBox="0 0 310.24 178.81">
 <!-- figure b1-09-sound-speed from figs/B1/b1-09-sound-speed.py, function sound_speed; fig:mus-sound-speed -->
-<metadata id="m3-figure">{"name": "b1-09-sound-speed", "source": "figs/B1/b1-09-sound-speed.py", "function": "sound_speed", "labels": ["fig:mus-sound-speed"], "sha256": "f69a9a2e4c8e4a185ac516fb2db98df9d2257964aa9f9a42305d4511aa440f55", "alt": "A graph of the speed of sound in metres per second, from 330 to 352, against the temperature in degrees Celsius, from 0 to 30. A straight line rises from 331.45 at 0 °C to about 349 at 30 °C, and filled dots for dry air sit on it. Open circles for humid air lie above the dots, close to them at 0 °C and about 2 m/s higher at 30 °C. The line is labelled model, the dots dry air and the circles humid air."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-sound-speed", "source": "figs/B1/b1-09-sound-speed.py", "function": "sound_speed", "labels": ["fig:mus-sound-speed"], "sha256": "3d1782ce28137e2ee608c1e30a3b17b68aba8fec2333702a8326e3594e525462", "alt": "A graph of the speed of sound in metres per second, from 330 to 352, against the temperature in degrees Celsius, from 0 to 30. A straight line rises from 331.45 at 0 °C to about 349 at 30 °C, and filled dots for dry air sit on it. Open circles for humid air lie above the dots, close to them at 0 °C and about 2 m/s higher at 30 °C. The line is labelled model, the dots dry air and the circles humid air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
