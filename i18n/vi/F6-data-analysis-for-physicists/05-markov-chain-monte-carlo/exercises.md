@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-data-analysis-for-physicists/05-markov-chain-monte-carlo/exercises.md
-source_hash: "88dbc5e8"
+source_hash: "913b6f40"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Thuật toán Metropolis-Hastings
 
 ::: exercise exr:mcm-predict-check {level=1 kind=context}
-Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trong các chuỗi của @fig:mcm-traces, một chuỗi chấp nhận 92,7 phần trăm và một chuỗi khác chấp nhận 21,4 phần trăm. Chuỗi nào nhảy xa hơn tính theo bình phương trung bình, và xa gấp bao nhiêu lần? (b) Xem ô (b) của @fig:mcm-burnin. Năm mươi điểm đầu tiên của mỗi chuỗi có phải là một mẫu của hậu nghiệm không? (c) Trong bảng của @sec:mcm-ensemble, bước nhảy của $j_0$ thay đổi thế nào khi bước vượt quá 0,4 lần bước đầy đủ? Loại bước nào sẽ hợp với thung lũng?
+Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trong các chuỗi của @fig:mcm-traces, một chuỗi chấp nhận 92,7 phần trăm và một chuỗi khác chấp nhận 21,4 phần trăm. Chuỗi nào nhảy xa hơn tính theo bình phương trung bình, và xa gấp bao nhiêu lần? (b) Xem ô (b) của @fig:mcm-burnin. Năm mươi điểm đầu tiên của mỗi chuỗi có phải là một mẫu của hậu nghiệm không? (c) Trong bảng của @sec:mcm-ensemble, bước nhảy của $j_0$ thay đổi thế nào khi bước vượt quá 0,4 lần bước đầy đủ? Loại bước nào sẽ hợp với thung lũng? (d) Bốn chuỗi của @sec:mcm-convergence xuất phát trong cùng một cực tiểu giả. $\hat R$ của chúng cho $f$ là bao nhiêu, và chúng đã tìm ra hậu nghiệm chưa?
 :::
 
 ::: exercise exr:mcm-first-steps {level=1 kind=computation}
@@ -66,4 +66,42 @@ Hãy chứng tỏ rằng bước kéo giãn có cân bằng chi tiết với th�
 
 ::: exercise exr:mcm-per-eval {level=1 kind=computation}
 Dùng các con số của @sec:mcm-ensemble. (a) Phương sai của $j_0$ là $0.78^2$. Trung bình, chuỗi Metropolis tốt nhất cần bao nhiêu lần tính để đi xa chừng ấy tính theo bình phương trung bình? Một người đi của tập hợp cần bao nhiêu lượt, đó là bao nhiêu lần tính, và cái giá cho mỗi người đi là bao nhiêu? (b) Tập hợp đã chạy 2000 lượt của 32 người đi, và bỏ đi 250 lượt. Còn lại bao nhiêu điểm, và bao nhiêu điểm được vẽ trong ô (a) của @fig:mcm-valley, nơi giữ lại một lượt trong mỗi mười lượt?
+:::
+
+## Monte Carlo Hamilton
+
+::: exercise exr:mcm-leapfrog-exact {level=2 kind=derivation}
+Hãy chứng tỏ rằng bước chấp nhận của @eq:mcm-hmc-accept làm cho Monte Carlo Hamilton chính xác. (a) Một nửa cú hích làm $\phi$ thay đổi một lượng chỉ phụ thuộc vào $\theta$. Một bước trôi làm $\theta$ thay đổi một lượng chỉ phụ thuộc vào $\phi$. Hãy chứng tỏ rằng định thức Jacobi của mỗi ánh xạ bằng 1, để $L$ bước nhảy cóc giữ nguyên thể tích của không gian pha. (b) Chạy $L$ bước từ $(\theta, \phi)$ tới $(\theta', \phi')$, đảo dấu động lượng, rồi chạy thêm $L$ bước. Hãy chứng tỏ rằng bạn quay về $(\theta, -\phi)$. (c) Ghép ánh xạ với phép đảo dấu động lượng ở cuối nó. Hãy chứng tỏ rằng đề xuất này là nghịch đảo của chính nó và giữ nguyên thể tích, rồi từ @eq:mcm-hastings suy ra rằng xác suất chấp nhận là $\min(1, e^{-\Delta H})$.
+:::
+
+::: exercise exr:mcm-hmc-period {level=2 kind=computation}
+Trên phân bố đích chuẩn tắc, bước nhảy cóc cỡ $\epsilon$ cho $\theta_n = \theta_0 \cos n\vartheta + (\epsilon \phi_0/\sin\vartheta) \sin n\vartheta$, với $\cos\vartheta = 1 - \epsilon^2/2$. (a) Kiểm tra công thức với $n = 1$. (b) Với $\epsilon = 0.3$, hãy tìm $\vartheta$. Với $\theta_0$ và $\phi_0$ rút từ $N(0, 1)$, hãy tìm trung bình của $(\theta_L - \theta_0)^2$ khi $L = 10$ và $L = 20$. (c) Mỗi quỹ đạo tốn $L + 1$ lần tính. Hãy so bước nhảy cho mỗi lần tính với bảng của @sec:mcm-hamiltonian. Vì sao hai giá trị ứng với $L = 10$ trong bảng ấy chênh nhau 15 phần trăm?
+:::
+
+::: exercise exr:mcm-hmc-ridge {level=2 kind=computation}
+Trên hình sin tắt dần của @sec:mcm-convergence, cực tiểu giả ở 3,47 Hz có $\chi^2 = 2419.2$, còn sống núi ở 3,18 Hz có $\chi^2 = 2430.7$. (a) Một chuỗi phải leo bao nhiêu đơn vị của $U$ để vượt sống núi? (b) Trong hai chiều, động năng $\tfrac12(\phi_1^2 + \phi_2^2)$ của một động lượng mới rút có mật độ $e^{-K}$. Xác suất để nó vượt độ cao ở (a) là bao nhiêu? (c) Một chuỗi Hamilton có thể rời cực tiểu giả trong 10 000 quỹ đạo không? Câu (b) đã bỏ qua điều gì? (d) Từ cực tiểu ở 4,18 Hz, với $\chi^2 = 2403.9$, sống núi ở 3,83 Hz có $\chi^2 = 2436.0$. Hãy làm lại (a) và (b).
+:::
+
+## Chuỗi đã hội tụ chưa?
+
+::: exercise exr:mcm-rhat-two {level=2 kind=derivation}
+Hai chuỗi, mỗi chuỗi gồm $n$ điểm độc lập, lấy mẫu các phân bố chuẩn có cùng phương sai $\sigma^2$. (a) Cả hai có trung bình $\mu$. Hãy chứng tỏ rằng $W$ và $B$ đều có kì vọng gần bằng $\sigma^2$, nên $\hat R$ gần bằng 1. (b) Nếu các trung bình của chúng là $\mu \pm \delta$, hãy chứng tỏ rằng khi $n$ lớn, $B$ gần bằng $2 n \delta^2$ và $\hat R^2$ gần bằng $1 + 2\delta^2/\sigma^2$. (c) Hãy tìm $\hat R$ khi $\delta = \sigma/2$ và khi $\delta = 0.05\sigma$. Ngưỡng 1,01 bắt được trường hợp nào?
+:::
+
+::: exercise exr:mcm-rhat-ring {level=1 kind=computation}
+Bốn chuỗi của @sec:mcm-convergence có các tần số trung bình 2,0073; 2,0074; 3,4713 và 4,1825 Hz, và $\hat R = 33.05$. (a) Hãy tính phương sai của bốn trung bình. (b) Khi $n$ lớn, $\hat R^2 - 1$ gần bằng phương sai ấy chia cho $W$. Hãy ước lượng $W$ và căn bậc hai của nó. (c) Hai chuỗi ở đỉnh thật có độ lệch chuẩn 0,005 Hz. Những chuỗi nào quyết định $W$?
+:::
+
+## Thực hành: hằng số Hubble và mật độ vật chất
+
+::: exercise exr:mcm-lab-low-z {level=2 kind=derivation}
+Hãy khai triển @eq:mcm-lcdm khi $z$ nhỏ. (a) Chứng tỏ rằng $1/E(z) = 1 - \tfrac32 \Omega_m z + O(z^2)$. (b) Chứng tỏ rằng $d_L = (cz/H_0)[1 + (1 - \tfrac34 \Omega_m) z + O(z^2)]$. (c) So sánh với @eq:bay-dl và chứng tỏ rằng $q_0 = \tfrac32 \Omega_m - 1$.
+:::
+
+::: exercise exr:mcm-lab-cost {level=1 kind=computation}
+Bài thực hành tốn 256 000 lần tính hậu nghiệm. (a) Mỗi lần tính cần $n^2$ phép nhân cho $n$ môđun. Với một nanô giây cho mỗi phép nhân, các phép nhân mất bao lâu với 1829 siêu tân tinh và với 20 nút? (b) `MuFlat` tính 9 giá trị của $1/E$ cho mỗi nút: quy tắc Simpson trên 8 khoảng chia. Bài thực hành tính tất cả bao nhiêu giá trị của $1/E$? (c) Vì sao nghịch đảo của ma trận hiệp phương sai được tính một lần, bên ngoài hậu nghiệm?
+:::
+
+::: exercise exr:mcm-lab-tension {level=1 kind=computation}
+Planck cho $\Omega_m = 0.315 \pm 0.007$. (a) Hãy tìm hiệu giữa giá trị $0.3529 \pm 0.0168$ của bài thực hành và Planck, tính theo độ lệch chuẩn kết hợp. (b) Làm lại với phép khớp bỏ qua các sai số hệ thống, $0.3635 \pm 0.0114$. (c) Một báo cáo bỏ qua ma trận hiệp phương sai của DES sẽ khẳng định điều gì?
 :::

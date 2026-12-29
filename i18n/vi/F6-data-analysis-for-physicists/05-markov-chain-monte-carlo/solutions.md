@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/05-markov-chain-monte-carlo/solutions.md
-source_hash: "0ed4339a"
+source_hash: "79ebaa3c"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,6 +13,7 @@ reviewed_by: ""
 2. Lưới $100^6 = 10^{12}$ ô mất $10^6$ s, khoảng 12 ngày.
 3. Theo @eq:bay-slice, bề rộng là $\sqrt{1 - 0.9^2} = 0.436$.
 4. Với $u = \sqrt{z}$ và $\mathrm{d}u/\mathrm{d}z = 1/(2\sqrt{z})$, mật độ là $1/(2\sqrt{z})$ khi $1 \le z \le 4$.
+5. Khi $h < 2/\omega$; với bước lớn hơn, sai số tăng lên sau mỗi bước.
 :::
 
 ::: answer chk:mcm-metropolis-hastings
@@ -33,14 +34,32 @@ reviewed_by: ""
 3. Mọi đề xuất đều nằm trên một đường thẳng qua hai người đi. Những người đi trên một đường thẳng sẽ ở mãi trên đó, và phần còn lại của không gian không bao giờ được lấy mẫu.
 :::
 
+::: answer chk:mcm-hamiltonian
+1. $\epsilon < 2 \times 0.1 = 0.2$. Trục hẹp quyết định giới hạn.
+2. $e^{-0.5} = 0.61$. Với $\Delta H = -0.5$, quỹ đạo luôn được chấp nhận.
+3. Với động lượng cũ, hạt sẽ giữ nguyên năng lượng $H$ và đi mãi trên một quỹ đạo. Động lượng mới làm $H$ thay đổi, nhờ đó chuỗi có thể tới mọi mức của $U$.
+:::
+
+::: answer chk:mcm-convergence
+1. $W = 0.0004$. Trung bình của các trung bình là 2,00, nên $B = (1000/3)(0 + 0.0001 + 0.0001 + 0) = 0.0667$. Khi đó $\hat R = \sqrt{(0.999 \times 0.0004 + 0.0000667)/0.0004} = 1.080$.
+2. $\hat R$ tách đôi so nửa đầu của mỗi chuỗi với nửa sau của nó. Một sự trôi làm hai nửa khác nhau, kể cả khi mọi chuỗi trôi giống nhau và các nửa sau của chúng khớp nhau.
+3. Các chuỗi khớp với nhau, nên mỗi chuỗi đã trộn đều trong vùng mà nó khám phá. Không có gì cho biết vùng ấy chứa toàn bộ hậu nghiệm: các chuỗi từ những điểm xuất phát gần nhau có thể cùng nằm trong một đỉnh giả.
+:::
+
+::: answer chk:mcm-supernovae
+1. $q_0 = 1.5 \times 0.3529 - 1 = -0.471$, thấp hơn giá trị $-0.449$ của Chương 4 là 0,022, nằm trong độ lệch chuẩn 0,027 của nó.
+2. $\delta H_0 = H_0 (\ln 10/5)\, \delta M = 71.6 \times 0.4605 \times 0.027 = 0.89$ km/s/Mpc.
+3. Các môđun chỉ phụ thuộc vào $M$ và $H_0$ qua biểu thức trong ngoặc $M - M_{70} - 5 \log_{10}(H_0/70)$. Một thay đổi của $M$ luôn có thể được bù lại bằng một thay đổi của $H_0$.
+:::
+
 ## Thuật toán Metropolis-Hastings
 
 ::: answer exr:mcm-predict-check
-(a) Chuỗi chấp nhận 21,4 phần trăm, xa gấp 36 lần. (b) Không. (c) Nó thôi tăng, ở gần 0,02. Một bước dài dọc theo thung lũng và ngắn theo chiều ngang.
+(a) Chuỗi chấp nhận 21,4 phần trăm, xa gấp 36 lần. (b) Không. (c) Nó thôi tăng, ở gần 0,02. Một bước dài dọc theo thung lũng và ngắn theo chiều ngang. (d) Bằng 1,0035; chưa, cả bốn chuỗi đều ở sai chỗ.
 :::
 
 ::: solution exr:mcm-predict-check
-(a) Bảng của @sec:mcm-tuning cho các bước nhảy bình phương trung bình $1.55 \times 10^{-5}$ và $4.3 \times 10^{-7}$ theo $\Delta$, chênh nhau 36 lần. Một tỉ lệ chấp nhận cao nghĩa là các bước ngắn, chứ không phải tiến nhanh. (b) Không. Ở bước 50, log của hậu nghiệm nằm thấp hơn giá trị của nó tại trung bình của lưới 160 và 79. Các điểm của giai đoạn khởi động ghi lại đường đi từ điểm xuất phát. (c) Bước nhảy bằng 0,0199 ở bội 0,4 và 0,0205 ở bội 1. Một bước dài hơn dọc theo trục sẽ rời khỏi thung lũng và bị từ chối. Thung lũng cần những bước dài theo chiều dọc và ngắn theo chiều ngang của nó. Các đường thẳng nối những người đi của tập hợp cho đúng những bước như thế.
+(a) Bảng của @sec:mcm-tuning cho các bước nhảy bình phương trung bình $1.55 \times 10^{-5}$ và $4.3 \times 10^{-7}$ theo $\Delta$, chênh nhau 36 lần. Một tỉ lệ chấp nhận cao nghĩa là các bước ngắn, chứ không phải tiến nhanh. (b) Không. Ở bước 50, log của hậu nghiệm nằm thấp hơn giá trị của nó tại trung bình của lưới 160 và 79. Các điểm của giai đoạn khởi động ghi lại đường đi từ điểm xuất phát. (c) Bước nhảy bằng 0,0199 ở bội 0,4 và 0,0205 ở bội 1. Một bước dài hơn dọc theo trục sẽ rời khỏi thung lũng và bị từ chối. Thung lũng cần những bước dài theo chiều dọc và ngắn theo chiều ngang của nó. Các đường thẳng nối những người đi của tập hợp cho đúng những bước như thế. (d) Với $f$, bốn chuỗi cho $\hat R = 1.0035$, thấp hơn cả ngưỡng cũ 1,1. Cả bốn đều nằm trong cực tiểu giả gần 3,47 Hz, với $\chi^2 = 2419$, so với 64 ở đỉnh thật. $\hat R$ so các chuỗi với nhau và không thể thấy đỉnh mà chưa chuỗi nào ghé qua.
 :::
 
 ::: answer exr:mcm-first-steps
@@ -199,4 +218,74 @@ Với (a), thừa số $z$ cố định khoảng cách $\rho = zr$, nên $\mathr
 
 ::: solution exr:mcm-per-eval
 (a) Phương sai là $0.78^2 = 0.61$. Chuỗi Metropolis tốt nhất nhảy 0,0205 theo bình phương trung bình cho mỗi lần tính, nên nó cần $0.61/0.0205 = 30$ lần tính. Một người đi của tập hợp nhảy 0,0675 mỗi lượt, nên nó cần $0.61/0.0675 = 9$ lượt, tức $9 \times 32 = 288$ lần tính. Trong những lượt ấy, mỗi người đi trong 32 người đi đều đi xa chừng ấy, nên cái giá là $288/32 = 9$ lần tính cho mỗi người đi. (b) Sau giai đoạn khởi động còn 1750 lượt, tức $1750 \times 32 = 56\,000$ điểm. Cứ mười lượt lấy một, từ lượt 250 trở đi, cho 175 lượt, tức $175 \times 32 = 5600$ điểm.
+:::
+
+## Monte Carlo Hamilton
+
+::: answer exr:mcm-leapfrog-exact
+(a) Mỗi ánh xạ là một phép trượt có ma trận Jacobi tam giác với các số 1 trên đường chéo, nên định thức của nó bằng 1. (b) Mỗi bước đi ngược lại xoá bước trước nó. (c) Đề xuất đưa $(\theta, \phi)$ tới $(\theta', -\phi')$ và đưa trở lại, với định thức Jacobi bằng 1; hệ số Hastings bằng 1 và tỉ số của các mật độ đích là $e^{-\Delta H}$.
+:::
+
+::: solution exr:mcm-leapfrog-exact
+(a) Một nửa cú hích đưa $(\theta, \phi)$ tới $(\theta, \phi + \tfrac{\epsilon}{2} \nabla \ln p(\theta))$. Ma trận Jacobi có ma trận đơn vị ở các khối của $\theta$ và $\phi$, các số không ở phía trên, và các đạo hàm bậc hai của $\ln p$ ở phía dưới. Một ma trận tam giác có các số 1 trên đường chéo thì có định thức bằng 1. Một bước trôi đưa $(\theta, \phi)$ tới $(\theta + \epsilon \phi, \phi)$, với cùng cấu trúc ấy. Tích của các ánh xạ có định thức 1 cũng có định thức 1. (b) Sau nửa cú hích cuối cùng, hãy đảo dấu $\phi$. Nửa cú hích tiếp theo cộng thêm cùng một lực tại cùng $\theta$, và nó xoá nửa cú hích cuối, vì dấu đã bị đảo. Bước trôi sau đó đưa $\theta$ lùi lại $\epsilon\phi$, và cứ thế ngược dọc quỹ đạo. Sau $L$ bước, hạt đứng ở $\theta$ với động lượng $-\phi$. (c) Gọi $F$ là bước nhảy cóc rồi đến phép đảo dấu. Theo (b), $F(F(\theta, \phi)) = (\theta, \phi)$, nên đề xuất từ $(\theta', -\phi')$ là $(\theta, \phi)$, và nó được chọn một cách chắc chắn. Một đề xuất tất định, là nghịch đảo của chính nó và giữ nguyên thể tích, tác động như một $q$ đối xứng, nên hệ số Hastings bằng 1. Mật độ đích trong không gian pha là $e^{-H}$, và $H$ không đổi dưới phép đảo dấu, vì nó chứa $\phi^2$. @eq:mcm-hastings cho $\min(1, e^{-H(\theta', \phi')}/e^{-H(\theta, \phi)}) = \min(1, e^{-\Delta H})$. Sau đó động lượng bị bỏ đi và được rút lại từ đầu, việc này cũng giữ nguyên $e^{-H}$.
+:::
+
+::: answer exr:mcm-hmc-period
+(b) $\vartheta = 0.3011$. Bước nhảy bình phương trung bình bằng 3,98 cho mỗi quỹ đạo khi $L = 10$ và 0,069 khi $L = 20$. (c) Cho mỗi lần tính là 0,362 và 0,0033, so với 0,329 và 0,379, và với 0,0031 và 0,0032.
+:::
+
+::: solution exr:mcm-hmc-period
+(a) Một bước: $\phi_{1/2} = \phi_0 - \tfrac{\epsilon}{2}\theta_0$, rồi $\theta_1 = \theta_0 + \epsilon\phi_{1/2} = (1 - \epsilon^2/2)\theta_0 + \epsilon\phi_0$. Công thức cho $\theta_0 \cos\vartheta + \epsilon\phi_0 = (1 - \epsilon^2/2)\theta_0 + \epsilon\phi_0$. (b) $\cos\vartheta = 0.955$, nên $\vartheta = 0.3011$, và $\epsilon/\sin\vartheta = 1.0114$. Với $\theta_0$ và $\phi_0$ độc lập có phương sai 1, trung bình của $(\theta_L - \theta_0)^2$ là $(\cos L\vartheta - 1)^2 + 1.0114^2 \sin^2 L\vartheta$. Khi $L = 10$, $L\vartheta = 3.011$, gần $\pi$, và trung bình bằng 3,98: hạt sang tới phía bên kia. Khi $L = 20$, $L\vartheta = 6.023$, gần $2\pi$, và trung bình bằng 0,069: hạt quay về. (c) Chia cho 11 và cho 21, ta được 0,362 và 0,0033. Bảng cho 0,329 và 0,379 khi $L = 10$. Gần $L\vartheta = \pi$, sau mỗi quỹ đạo chuỗi gần như đảo dấu $\theta_0$. Vậy bước nhảy gần bằng $4\theta_0^2$, và $\theta_0^2$ thay đổi chậm từ quỹ đạo này sang quỹ đạo sau. Khi đó trung bình trên chừng 16 000 quỹ đạo chứa ít giá trị độc lập, và sai số của nó lên tới vài phần trăm. Các quỹ đạo bị từ chối, 0,3 và 1,2 phần trăm, cũng làm nó giảm đi một chút.
+:::
+
+::: answer exr:mcm-hmc-ridge
+(a) 5,7. (b) $e^{-5.7} = 0.003$. (c) Có thể: chừng 30 trong 10 000 động lượng có đủ năng lượng. Cận năng lượng không nói gì về hướng của động lượng, và đường đi không nhất thiết theo đúng đường cong của ô (b). (d) 16,0, và $e^{-16} = 10^{-7}$.
+:::
+
+::: solution exr:mcm-hmc-ridge
+(a) $U = \chi^2/2 + \text{const}$, nên sống núi cao hơn cực tiểu $(2430.7 - 2419.2)/2 = 5.7$ đơn vị. (b) $\int_{5.7}^{\infty} e^{-K}\, \mathrm{d}K = e^{-5.7} = 0.0033$. (c) Trong 10 000 động lượng mới, chừng 33 động lượng mang đủ năng lượng. Một quỹ đạo chỉ vượt qua nếu nó cũng hướng về sống núi và giữ được phần lớn năng lượng cho chặng leo. Số quỹ đạo vượt qua sẽ ít hơn, nhưng chuỗi vẫn có thể thoát ra. Cận năng lượng cho biết những sống núi nào chắc chắn đóng, chứ không cho biết những sống núi nào mở. Chuỗi Metropolis phải leo bằng 35 bước nhỏ, và bước nào cũng bị kiểm tra. Một quỹ đạo leo trong một lần đi và chỉ bị kiểm tra một lần, ở cuối. (d) $(2436.0 - 2403.9)/2 = 16.0$ đơn vị, và $e^{-16.0} = 1.1 \times 10^{-7}$. Trên thực tế, sống núi ấy đã đóng.
+:::
+
+## Chuỗi đã hội tụ chưa?
+
+::: answer exr:mcm-rhat-two
+(c) $\hat R = 1.22$ khi $\delta = \sigma/2$ và 1,0025 khi $\delta = 0.05\sigma$. Ngưỡng chỉ bắt được trường hợp đầu.
+:::
+
+::: solution exr:mcm-rhat-two
+(a) Mỗi $s_j^2$ có kì vọng $\sigma^2$, nên $W$ cũng vậy. Mỗi trung bình của một chuỗi có phương sai $\sigma^2/n$. Với $m = 2$, $B = n \sum_j (\bar\theta_j - \bar\theta)^2$ là phương sai mẫu của hai trung bình nhân với $n$, và kì vọng của nó là $n \cdot \sigma^2/n = \sigma^2$. Khi đó $\hat R^2 = [(n-1)W/n + B/n]/W$ gần bằng $(n - 1)/n + 1/n = 1$. (b) Các trung bình là $\mu \pm \delta$ cộng với nhiễu cỡ $\sigma/\sqrt{n}$, nên $\sum_j (\bar\theta_j - \bar\theta)^2$ gần bằng $2\delta^2$ và $B$ gần bằng $2n\delta^2$. Bên trong mỗi chuỗi, phương sai vẫn là $\sigma^2$. Khi đó $\hat R^2$ gần bằng $(n-1)/n + 2\delta^2/\sigma^2$, và tiến tới $1 + 2\delta^2/\sigma^2$. (c) Khi $\delta = \sigma/2$, $\hat R = \sqrt{1.5} = 1.22$. Khi $\delta = 0.05\sigma$, $\hat R = \sqrt{1.005} = 1.0025$. Ngưỡng 1,01 bắt được trường hợp đầu và bỏ sót trường hợp sau. Các chuỗi có trung bình chênh nhau một phần mười bề rộng của hậu nghiệm sẽ vượt qua, và điều đó thường vô hại.
+:::
+
+::: answer exr:mcm-rhat-ring
+(a) 1,188. (b) $W = 0.00109$, và $\sqrt W = 0.033$ Hz. (c) Hai chuỗi trong các cực tiểu giả.
+:::
+
+::: solution exr:mcm-rhat-ring
+(a) Trung bình của bốn trung bình là 2,9171. Các độ lệch là $-0.9098$; $-0.9097$; 0,5542 và 1,2654, tổng bình phương của chúng là 3,564, và chia cho 3 thì được 1,188. (b) $\hat R^2 - 1 = 33.05^2 - 1 = 1091$, nên $W = 1.188/1091 = 0.00109$ và $\sqrt W = 0.033$ Hz. (c) Mỗi chuỗi ở đỉnh thật góp $0.005^2 = 0.000025$ vào tổng của bốn phương sai, $4W = 0.0044$. Phần còn lại, 0,0043, đến từ các chuỗi trong các cực tiểu giả, với độ lệch chuẩn gần 0,05 và 0,04 Hz. Các cực tiểu giả rộng hơn cực tiểu thật vì biên độ tốt nhất ở đó chỉ là 0,13 hay 0,15. Khi đó một thay đổi của $f$ ít làm thay đổi mô hình. Bề rộng tỉ lệ với $1/A$, và $0.005 \times 1.04/0.13 = 0.04$ Hz.
+:::
+
+## Thực hành: hằng số Hubble và mật độ vật chất
+
+::: answer exr:mcm-lab-low-z
+(c) Hệ số của $z$ trong @eq:bay-dl là $(1 - q_0)/2$. Cho nó bằng $1 - \tfrac34\Omega_m$ thì được $q_0 = \tfrac32\Omega_m - 1$.
+:::
+
+::: solution exr:mcm-lab-low-z
+(a) $E^2 = 1 + \Omega_m[(1 + z)^3 - 1] = 1 + 3\Omega_m z + O(z^2)$, nên $E = 1 + \tfrac32 \Omega_m z + O(z^2)$ và $1/E = 1 - \tfrac32 \Omega_m z + O(z^2)$. (b) Tích phân bằng $z - \tfrac34 \Omega_m z^2 + O(z^3)$. Nhân với $1 + z$: $z + (1 - \tfrac34 \Omega_m) z^2 + O(z^3)$. Vậy $d_L = (cz/H_0)[1 + (1 - \tfrac34\Omega_m) z + O(z^2)]$. (c) Trong @eq:bay-dl, hệ số của $z$ trong ngoặc là $(1 - q_0)/2$. Khi đó $1 - q_0 = 2 - \tfrac32\Omega_m$, và $q_0 = \tfrac32\Omega_m - 1$. Với $\Omega_m = 0.3529$, giá trị này là $-0.471$.
+:::
+
+::: answer exr:mcm-lab-cost
+(a) Mất 860 s với các siêu tân tinh và 0,1 s với các nút. (b) $256\,000 \times 20 \times 9 = 4.6 \times 10^7$. (c) Nó không phụ thuộc vào các tham số.
+:::
+
+::: solution exr:mcm-lab-cost
+(a) $1829^2 = 3.35 \times 10^6$ phép nhân, nhân với 256 000, là $8.6 \times 10^{11}$ ns, tức 860 s. Với các nút, $400 \times 256\,000 = 1.0 \times 10^8$ ns, tức 0,10 s. (b) $9 \times 20 \times 256\,000 = 4.6 \times 10^7$. Mỗi giá trị cần một phép khai căn, nên giờ đây phần này tốn kém hơn cả. Điểm cuối của một khoảng là điểm đầu của khoảng sau, nên có thể tiết kiệm một giá trị cho mỗi nút. Với cả 1829 siêu tân tinh, các môđun còn cần thêm $1829 \times 9$ giá trị cho mỗi lần tính. (c) Ma trận hiệp phương sai chứa các độ bất định của dữ liệu chứ không chứa các tham số. Nghịch đảo một ma trận 20 hàng tốn chừng 8000 phép tính, và làm việc đó một lần tiết kiệm được $2 \times 10^9$ phép tính trong cả lần chạy.
+:::
+
+::: answer exr:mcm-lab-tension
+(a) 2,1. (b) 3,6. (c) Một độ căng hơn ba độ lệch chuẩn với Planck, mà các sai số hệ thống giảm xuống còn hai.
+:::
+
+::: solution exr:mcm-lab-tension
+(a) $(0.3529 - 0.315)/\sqrt{0.0168^2 + 0.007^2} = 0.0379/0.0182 = 2.1$. (b) $(0.3635 - 0.315)/\sqrt{0.0114^2 + 0.007^2} = 0.0485/0.0134 = 3.6$. (c) Nó sẽ khẳng định một độ căng 3,6 độ lệch chuẩn, mà theo quy ước thông thường là bằng chứng của vật lí mới hay của một sai sót. Với các sai số hệ thống, tâm dời về phía Planck và bề rộng tăng lên, và độ căng còn 2,1. Chương 13 hỏi những con số như thế có ý nghĩa gì.
 :::

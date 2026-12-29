@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-data-analysis-for-physicists/05-markov-chain-monte-carlo/summary.md
-source_hash: "be5aea8f"
+source_hash: "43440550"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -21,6 +21,13 @@ reviewed_by: ""
 - Khi độ giật được tự do, $q_0$ và $j_0$ có hệ số tương quan $-0.960$, và hậu nghiệm là một thung lũng dài, hẹp. Các bước dọc theo trục thôi tiến thêm ở gần bước nhảy bình phương trung bình 0,02 theo $j_0$.
 - Bước kéo giãn của Goodman và Weare đề xuất $y = x_j + z(x_k - x_j)$, với $g(z) \propto 1/\sqrt{z}$ trên $[1/a, a]$. Nó chấp nhận với xác suất $\min(1, z^{d-1} p(y)/p(x_k))$. Nó không có cỡ bước và không thay đổi dưới bất kì ánh xạ tuyến tính nào của các tham số.
 - Trong thung lũng, 32 người đi nhảy xa gấp 3,3 lần cho mỗi lần tính so với chuỗi Metropolis tốt nhất. Những người đi phải trải ra khắp không gian, và bước di chuyển hợp với những hậu nghiệm có ít tham số và một đỉnh.
+- Monte Carlo Hamilton rút một động lượng $\phi$, đi theo $H = U + \tfrac12 \sum \phi_i^2$ bằng $L$ bước nhảy cóc cỡ $\epsilon$, và chấp nhận với xác suất $\min(1, e^{-\Delta H})$. Bước nhảy cóc giữ nguyên thể tích và khả nghịch, nên bước chấp nhận là chính xác.
+- Bước nhảy cóc chỉ ổn định khi $\epsilon < 2\sigma_\text{min}$. Trên một phân bố Gauss có hệ số tương quan 0,9, giới hạn là 0,632, và ở 0,65 chuỗi chấp nhận 5,4 phần trăm.
+- Trên một phân bố đích chuẩn tắc 100 chiều, bước nhảy bình phương trung bình của chuỗi Hamilton cho mỗi lần tính gradient lớn gấp 28,5 lần của chuỗi Metropolis cho mỗi lần tính. Một quỹ đạo kéo dài trọn một chu kì sẽ quay về điểm xuất phát.
+- Trên hình sin tắt dần của Chương 3, các chuỗi xuất phát từ 3,5 và 4,5 Hz ở lại trong các cực tiểu giả suốt 20 000 bước. Ở đó $\ln p$ thấp hơn giá trị thật chừng 1170, vậy mà vết của chúng trông ổn định.
+- $\hat R$ so phương sai giữa các chuỗi với phương sai bên trong chúng. Bốn chuỗi trên hình sin tắt dần cho 33 với $f$. Gần đỉnh thật, nó xuống dưới 1,03 sau 1000 bước và tới 1,001 sau 5000 bước.
+- Bốn chuỗi xuất phát trong cùng một cực tiểu giả cho $\hat R = 1.0035$. Không thống kê nào của các chuỗi thấy được một vùng mà không chuỗi nào đã ghé qua.
+- Với các sai số hệ thống của DES-SN5YR trong ma trận hiệp phương sai của 20 nút, $\Lambda$CDM phẳng cho $\Omega_m = 0.353 \pm 0.017$ và $H_0 = 71.6 \pm 1.0$ km/s/Mpc, với $\hat R$ dưới 1,001. Bỏ qua các sai số hệ thống thì $\Omega_m = 0.364 \pm 0.011$.
 
 ## Kí hiệu
 
@@ -41,3 +48,12 @@ reviewed_by: ""
 | $K$ | số người đi | @sec:mcm-ensemble |
 | $a$ | độ kéo giãn lớn nhất, thường bằng 2 | @sec:mcm-ensemble |
 | $g(z)$ | mật độ của thừa số của bước kéo giãn | @sec:mcm-ensemble |
+| $\phi$ | các động lượng của Monte Carlo Hamilton | @sec:mcm-hamiltonian |
+| $U(\theta)$ | thế năng, $-\ln p(\theta)$ | @sec:mcm-hamiltonian |
+| $H$ | năng lượng, $U + \tfrac12 \sum \phi_i^2$ | @sec:mcm-hamiltonian |
+| $\epsilon$ | cỡ bước nhảy cóc | @sec:mcm-hamiltonian |
+| $L$ | số bước nhảy cóc trong một quỹ đạo | @sec:mcm-hamiltonian |
+| $\hat R$ | hệ số giảm thang đo tiềm năng của Gelman và Rubin | @sec:mcm-convergence |
+| $W$, $B$ | phương sai bên trong các chuỗi, và $n$ lần phương sai của các trung bình của chúng | @sec:mcm-convergence |
+| $\Omega_m$ | mật độ vật chất, tính theo phần của mật độ tới hạn | @sec:mcm-supernova-lab |
+| $M$ | cấp sao tuyệt đối của một siêu tân tinh loại Ia | @sec:mcm-supernova-lab |

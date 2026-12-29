@@ -1,7 +1,7 @@
 ---
 title: Điều chỉnh một chuỗi
 source: content/F6-data-analysis-for-physicists/05-markov-chain-monte-carlo/02-mcm-tuning.md
-source_hash: "5a57fa80"
+source_hash: "3cf72661"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Tại điểm xuất phát thứ nhất, logarit của hậu nghiệm thấp hơ
 
 Ô (b) của @fig:mcm-burnin cho một phép kiểm tra đầu tiên xem khi nào chuỗi đã tới nơi. Vẽ $\ln p$ theo bước: trong giai đoạn khởi động, nó leo lên. Khi chuỗi đã ở trong hậu nghiệm, nó dao động quanh một mức và thôi không tăng. Với một hậu nghiệm Gauss của $d$ tham số, $\ln p$ trung bình nằm dưới đỉnh của nó $d/2$ đơn vị. Từ bước 150 đến bước 300, hai chuỗi có trung bình $-0.87$ và $-0.83$, gần với $-1$ ứng với $d = 2$.
 
-Cách làm thông thường là bỏ đi giai đoạn khởi động, tức là các điểm trước khi chuỗi tới nơi. Bỏ quá nhiều chỉ tốn thời gian: 1000 bước đầu tiên trong 100 000 bước chỉ là 1 phần trăm. Bỏ quá ít làm lệch mọi trung bình và mọi phân vị. Hai chuỗi từ hai điểm xuất phát khác nhau mà kết thúc với cùng một biểu đồ tần số là một phép kiểm tra tốt hơn từng chuỗi riêng lẻ. Một mục sau của chương này biến phép kiểm tra ấy thành một con số.
+Cách làm thông thường là bỏ đi giai đoạn khởi động, tức là các điểm trước khi chuỗi tới nơi. Bỏ quá nhiều chỉ tốn thời gian: 1000 bước đầu tiên trong 100 000 bước chỉ là 1 phần trăm. Bỏ quá ít làm lệch mọi trung bình và mọi phân vị. Hai chuỗi từ hai điểm xuất phát khác nhau mà kết thúc với cùng một biểu đồ tần số là một phép kiểm tra tốt hơn từng chuỗi riêng lẻ. @sec:mcm-convergence biến phép kiểm tra ấy thành một con số.
 
 ## Hai mươi độ dời
 
