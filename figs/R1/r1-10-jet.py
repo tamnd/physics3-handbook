@@ -61,5 +61,5 @@ def jet(a, b):
         f.curve((ds, [apparent(beta, d) for d in ds]), color=col, width=style.VECTOR, dash=dash)
     b.text(f(20, apparent(0.99, 20)), "0.99", pos="above right", gap=3)
     b.text(f(45, apparent(0.95, 45)), "0.95", pos="above right", gap=3, color="accent")
-    b.text(f(82, apparent(0.7, 82)), "0.7", pos="below", gap=4)
+    b.text(f(45, apparent(0.7, 45)), "0.7", pos="below", gap=6)
     b.caption = "the apparent speed"
