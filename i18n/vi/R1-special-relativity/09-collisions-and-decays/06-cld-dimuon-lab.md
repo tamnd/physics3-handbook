@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: khối lượng từ các muon của CMS"
 source: content/R1-special-relativity/09-collisions-and-decays/06-cld-dimuon-lab.md
-source_hash: "0041e090"
+source_hash: "4cb67ab5"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Các sự kiện này không phải là một mẫu công bằng của những g
 
 *Phương pháp.* (1) Với mỗi muon trong `events.csv`, tính $E^2 - |\mathbf{p}c|^2$ theo $\unit{GeV^2}$. (2) Với mỗi sự kiện, tính khối lượng bằng @eq:cld-invariant-mass,
 $$ Mc^2 = \sqrt{(E_1 + E_2)^2 - |\mathbf{p}_1 c + \mathbf{p}_2 c|^2} , $$
-rồi so với cột `M`. (3) Vẽ biểu đồ tần số của `masses.csv` với các khoảng có độ rộng bằng nhau theo $\log M$, như ở @fig:cld-opening, và tìm các đỉnh. (4) Với hạt J/ψ, đếm $N$ sự kiện trong cửa sổ từ \qty{3.0}{GeV} đến \qty{3.2}{GeV}, và đếm các sự kiện trong hai dải bên, từ \qty{2.8}{GeV} đến \qty{2.9}{GeV} và từ \qty{3.3}{GeV} đến \qty{3.4}{GeV}. (5) Trừ phông và tìm tâm của đỉnh cùng độ bất định của nó, như trình bày dưới đây. (6) Làm tương tự với hạt Z, với cửa sổ từ \qty{86}{GeV} đến \qty{96}{GeV} và các dải bên từ \qty{76}{GeV} đến \qty{81}{GeV} và từ \qty{101}{GeV} đến \qty{106}{GeV}. Dùng `events.csv` trước, rồi `masses.csv`, và so mỗi tâm với `pdg-masses`.
+rồi so với cột `M`. (3) Vẽ biểu đồ tần số của `masses.csv` với các khoảng có độ rộng bằng nhau theo $\log M$, như ở @fig:cld-opening, và tìm các đỉnh. (4) Với hạt J/ψ, đếm $N$ sự kiện trong cửa sổ từ \qty{3.0}{GeV} đến \qty{3.2}{GeV}. Đếm thêm các sự kiện trong hai dải bên, từ \qty{2.8}{GeV} đến \qty{2.9}{GeV} và từ \qty{3.3}{GeV} đến \qty{3.4}{GeV}. (5) Trừ phông và tìm tâm của đỉnh cùng độ bất định của nó, như trình bày dưới đây. (6) Làm tương tự với hạt Z, với cửa sổ từ \qty{86}{GeV} đến \qty{96}{GeV} và các dải bên từ \qty{76}{GeV} đến \qty{81}{GeV} và từ \qty{101}{GeV} đến \qty{106}{GeV}. Dùng `events.csv` trước, rồi `masses.csv`, và so mỗi tâm với `pdg-masses`.
 
 *Phông.* Không phải mọi cặp trong cửa sổ đều đến từ hạt cần tìm. Các cặp từ những nguồn khác trải đều trên mọi khối lượng, và một số cũng rơi vào cửa sổ. Các dải bên nằm cách xa đỉnh, nên chủ yếu chúng chỉ cho thấy phông này. Gộp lại, chúng rộng bằng cửa sổ, nên nếu phông phẳng thì số đếm $N_\mathrm{b}$ của chúng là ước lượng của phông trong cửa sổ. Khi đó đỉnh chứa $N_\mathrm{s} = N - N_\mathrm{b}$ sự kiện. Một phông phẳng có giá trị trung bình ở giữa cửa sổ, tại $M_\mathrm{c}$, nên tổng các khối lượng trong cửa sổ có một phần $N_\mathrm{b} M_\mathrm{c}$ đến từ phông. Trừ phần đó đi rồi chia cho $N_\mathrm{s}$:
 
