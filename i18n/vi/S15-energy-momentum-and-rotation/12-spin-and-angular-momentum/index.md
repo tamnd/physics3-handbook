@@ -12,7 +12,7 @@ Vận động viên trượt băng xoay tròn trên một lưỡi giày, khi dan
 
 Một vận động viên trượt băng nghệ thuật bắt đầu vòng xoay trên mũi một lưỡi giày, hai tay dang thẳng sang hai bên, @fig:amo-opening. Vận động viên quay chậm cho tới khi khép hai tay vào ngực, và lúc đó vòng xoay nhanh lên hẳn. Khi hai tay dang ra lại, vòng xoay chậm đi. Không ai đẩy vận động viên, và mặt băng gần như không tạo lực bám. Nhiều người nghĩ rằng vòng xoay cần lực đẩy để duy trì, và cần lực đẩy để nhanh hơn. Vận động viên nhảy cầu trên không và con mèo rơi ngửa cũng dùng cùng một mẹo, dù không có gì để đẩy vào. Vì sao vận động viên trượt băng quay nhanh hơn khi khép tay?
 
-Chương 6 và Chương 7 dùng động lượng, một đại lượng mà hệ kín giữ không đổi. Các chương 9 đến 11 mô tả chuyển động quay, nguyên nhân gây ra nó và mức độ khó quay của vật. Chương này nối các ý đó với nhau. @sec:amo-angular-momentum định nghĩa mômen động lượng của vật đang quay và của vật nhỏ, rồi cho thấy mômen lực làm nó thay đổi ra sao. @sec:amo-conservation cho thấy mômen động lượng giữ không đổi khi không có mômen lực từ bên ngoài, kể cả khi vật thay đổi hình dạng. @sec:amo-spin-energy tìm động năng của vòng xoay. @sec:amo-earth dùng cùng định luật đó cho độ dài ngày và cho quỹ đạo của Trái Đất.
+Chương 6 và Chương 7 dùng động lượng, một đại lượng mà hệ kín giữ không đổi. Các chương 9 đến 11 mô tả chuyển động quay, nguyên nhân gây ra nó và mức độ khó quay của vật. Chương này nối các ý đó với nhau. @sec:amo-angular-momentum định nghĩa mômen động lượng của vật đang quay và của vật nhỏ, rồi cho thấy mômen lực làm nó thay đổi ra sao. @sec:amo-conservation cho thấy mômen động lượng giữ không đổi khi không có mômen lực từ bên ngoài, kể cả khi vật thay đổi hình dạng. @sec:amo-spin-energy tìm động năng của vòng xoay. @sec:amo-earth dùng cùng định luật đó cho độ dài ngày và cho quỹ đạo của Trái Đất. @sec:amo-chair-lab đo hiệu ứng này tại nhà bằng một chiếc ghế xoay, hai chai nước và một điện thoại, và @sec:amo-misconceptions bàn về bốn quan niệm sai.
 
 ::: note {for=teachers}
 Mục tiêu: mômen động lượng được bảo toàn khi không có mômen lực từ bên ngoài, kể cả khi vật thay đổi hình dạng. Nhiều học sinh nghĩ rằng vòng xoay cần lực đẩy để duy trì, và vòng xoay nhanh hơn cần lực đẩy từ đâu đó. Cách giúp: cho học sinh thấy hiệu ứng trước mọi phương trình. Một học sinh tình nguyện ngồi trên ghế xoay quay tự do, mỗi tay cầm một chai nước đầy, hai tay dang ra. Cho ghế quay chậm, rồi bảo học sinh đó kéo hai chai vào sát ngực. Ghế quay nhanh lên mà không cần ai đẩy, và chậm lại khi hai tay dang ra. Giữ cho ghế quay chậm, và để học sinh đó tự dừng ghế bằng chân. Để học sinh giải thích kết quả bằng lời của mình, rồi mới đưa ra các phương trình. Tiến hành phần Dự đoán dưới đây như một thí nghiệm biểu diễn tương tác [@sokoloff1997].
@@ -23,7 +23,7 @@ Mục tiêu: mômen động lượng được bảo toàn khi không có mômen 
 Sau chương này bạn có thể:
 
 - tìm mômen động lượng của vật quay quanh một trục cố định, và của một vật nhỏ đối với một trục;
-- nêu định luật bảo toàn mômen động lượng kèm điều kiện, và dùng cho vận động viên trượt băng, nhảy cầu và con mèo rơi;
+- nêu định luật bảo toàn mômen động lượng kèm điều kiện, và dùng cho vận động viên trượt băng, nhảy cầu, con mèo rơi và ghế xoay;
 - giải thích vì sao động năng của vận động viên trượt băng tăng lên khi khép tay;
 - dùng mômen động lượng để giải thích vì sao ngày dài ra rất chậm, và giải thích định luật thứ hai của Kepler.
 

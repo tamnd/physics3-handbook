@@ -8,7 +8,7 @@ A skater in a spin on one skate, with the arms out and with the arms in. Look at
 
 A figure skater starts a spin on the point of one skate, with the arms stretched out to the sides, @fig:amo-opening. The turn is slow until the skater pulls the arms in to the chest, and then the spin becomes much faster. When the arms go out again, the spin slows down. Nobody pushes the skater, and the ice gives almost no grip. Many people expect a spin to need a push to keep going, and a push to go faster. A diver in the air and a cat that falls upside down use the same trick, with nothing to push on. Why does a skater spin faster with the arms in?
 
-Chapters 6 and 7 used momentum, a quantity that a closed system keeps. Chapters 9 to 11 described a turn, its cause and the resistance of a body to it. This chapter joins these ideas. @sec:amo-angular-momentum defines the angular momentum of a turning body and of a small body, and shows how a torque changes it. @sec:amo-conservation shows that the angular momentum stays the same when no outside torque acts, even when the body changes its shape. @sec:amo-spin-energy finds the kinetic energy of a spin. @sec:amo-earth uses the same law for the length of the day and for the orbit of the Earth.
+Chapters 6 and 7 used momentum, a quantity that a closed system keeps. Chapters 9 to 11 described a turn, its cause and the resistance of a body to it. This chapter joins these ideas. @sec:amo-angular-momentum defines the angular momentum of a turning body and of a small body, and shows how a torque changes it. @sec:amo-conservation shows that the angular momentum stays the same when no outside torque acts, even when the body changes its shape. @sec:amo-spin-energy finds the kinetic energy of a spin. @sec:amo-earth uses the same law for the length of the day and for the orbit of the Earth. @sec:amo-chair-lab measures the effect at home with a swivel chair, two bottles and a phone, and @sec:amo-misconceptions takes up four wrong ideas.
 
 ::: note {for=teachers}
 Goal: angular momentum is conserved when no outside torque acts, even when the body changes its shape. Many learners think that a spin needs a push to keep going, and that a faster spin needs a push from somewhere. How to help: show the effect before any equation. A volunteer sits on a swivel chair that turns freely, with a full bottle of water in each hand and the arms out. Start a slow turn, then ask the volunteer to pull the bottles in to the chest. The chair speeds up with no push, and it slows again when the arms go out. Keep the turn slow and let the volunteer stop the chair with the feet. Let learners explain the result in their own words, and then give the equations. Run the Predict below as an interactive lecture demonstration [@sokoloff1997].
@@ -19,7 +19,7 @@ Goal: angular momentum is conserved when no outside torque acts, even when the b
 After this chapter you can:
 
 - find the angular momentum of a body that turns about a fixed axis, and of a small body about an axis;
-- state the conservation of angular momentum with its condition, and use it for a skater, a diver and a falling cat;
+- state the conservation of angular momentum with its condition, and use it for a skater, a diver, a falling cat and a swivel chair;
 - explain why the kinetic energy of a skater grows when the arms are pulled in;
 - use angular momentum to explain the slow lengthening of the day and the second law of Kepler.
 
