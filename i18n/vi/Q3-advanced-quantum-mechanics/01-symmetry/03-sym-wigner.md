@@ -1,7 +1,7 @@
 ---
 title: Định lí Wigner
 source: content/Q3-advanced-quantum-mechanics/01-symmetry/03-sym-wigner.md
-source_hash: "74855e38"
+source_hash: "db4e118b"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Vậy câu hỏi duy nhất là mọi quả cầu ấy có đồng ý với nhau
 
 ## Loại nào trong hai loại?
 
-Muốn tìm loại của một phép biến đổi, bạn không cần liệt kê các trạng thái. Với phép dời và phép quay thì có câu trả lời nhanh. Bạn có thể làm nửa phép dời, rồi làm nửa còn lại. Vậy toán tử ấy là một việc được làm hai lần. Hai toán tử unita làm liên tiếp là unita, và hai toán tử phản unita làm liên tiếp cũng là unita. Vậy toán tử của một phép dời hay một phép quay luôn là unita. Điều đó đúng với mọi phép biến đổi mà bạn cắt được thành hai nửa bằng nhau.
+Giả sử bạn muốn biết một phép biến đổi cho trước thuộc loại nào. Với phép dời và phép quay thì có câu trả lời nhanh. Bạn có thể làm nửa phép dời, rồi làm nửa còn lại. Vậy toán tử ấy là một việc được làm hai lần. Hai toán tử unita làm liên tiếp là unita, và hai toán tử phản unita làm liên tiếp cũng là unita. Vậy toán tử của một phép dời hay một phép quay luôn là unita. Điều đó đúng với mọi phép biến đổi mà bạn cắt được thành hai nửa bằng nhau.
 
 Câu trả lời nhanh này không dùng được cho những phép biến đổi không có một nửa. Không có nửa cái gương nào cả. Khi ấy bạn phải nhìn vào một hệ thức có chứa số $i$. Một toán tử phản unita biến $i$ này thành $-i$, và hệ thức cho bạn biết tự nhiên có cho phép điều đó không. Bạn sẽ làm như thế với cái gương của không gian ở Mục 5.
 

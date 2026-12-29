@@ -60,7 +60,7 @@ This is the idea, not the full proof. The step "chosen in the best way" needs so
 
 ## Which of the two?
 
-To find the kind of a given change you need no list of states. For shifts and turns there is a quick answer. You can do half of the shift, and then the other half. So the operator is something done twice. Two unitary operators in a row are unitary, and two antiunitary ones in a row are unitary too. So the operator of a shift or a turn is unitary in any case. The same holds for every change that you can cut into two equal halves.
+Suppose you want to know of which kind a given change is. For shifts and turns there is a quick answer. You can do half of the shift, and then the other half. So the operator is something done twice. Two unitary operators in a row are unitary, and two antiunitary ones in a row are unitary too. So the operator of a shift or a turn is unitary in any case. The same holds for every change that you can cut into two equal halves.
 
 This quick answer does not work for changes without halves. There is no half of a mirror. Then you must look at one relation that contains the number $i$. An antiunitary operator turns this $i$ into $-i$, and the relation tells you whether nature allows it. You will do this for the mirror of space in Section 5.
 
