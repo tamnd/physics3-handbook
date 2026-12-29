@@ -48,9 +48,9 @@ def bistable(a, b):
     b.point(f(5, 0), color="accent", r=2.4)
     b.point(f(0, 5), color="accent", r=2.4)
     b.point(f(2.5, 2.5), color="accent", hollow=True, r=2.4)
-    b.text(f(0.25, 5.0), "stable", pos="right", size="footnotesize")
-    b.text(f(5.0, 0.35), "stable", pos="above", size="footnotesize")
+    b.text(f(0.7, 5.1), "stable", pos="above", size="footnotesize")
+    b.text(f(4.1, 0.1), "stable", pos="above", size="footnotesize")
     b.text(f(2.8, 2.8), "unstable", pos="right", size="footnotesize")
     b.label(f(1.2, 4.6), r"v_2 = F(v_1)", pos="below", size="footnotesize", color="accent")
-    b.label(f(4.2, 1.0), r"v_1 = F(v_2)", pos="right", size="footnotesize")
+    b.label(f(4.55, 1.6), r"v_1 = F(v_2)", pos="left", size="footnotesize")
     b.caption = "two curves"

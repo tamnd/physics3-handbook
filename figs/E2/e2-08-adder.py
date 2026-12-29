@@ -15,7 +15,7 @@ for A in (0, 1):
 
 # (gate, its input A pin, input B pin, output pin)
 PINS = ((1, 1, 2, 3), (2, 4, 5, 6), (3, 9, 10, 8), (4, 12, 13, 11))
-NAMES = {1: "1A", 2: "1B", 3: "1Y", 4: "2A", 5: "2B", 6: "2Y", 7: "GND", 8: "3Y", 9: "3A", 10: "3B", 11: "4Y",
+NAMES = {1: "1A", 2: "1B", 3: "1Y", 4: "2A", 5: "2B", 6: "2Y", 7: r"\mathrm{GND}", 8: "3Y", 9: "3A", 10: "3B", 11: "4Y",
          12: "4A", 13: "4B", 14: r"V_\mathrm{CC}"}
 
 ALT = ("Two drawings. The first is a half adder: the inputs A and B each split at a dot and go to two gates, an XOR "
@@ -59,11 +59,11 @@ def adder(a, b):
         x = pin_x(n)
         if n <= 7:
             b.path([(x, 0), (x, -0.12)], color="ink", width=1.6)
-            b.label((x, 0.02), str(n), pos="above", size="footnotesize", color="muted")
+            b.label((x + 0.01, 0.1), str(n), pos="right", size="footnotesize", color="muted")
             b.label((x, -0.12), NAMES[n], pos="below", size="footnotesize")
         else:
             b.path([(x, H), (x, H + 0.12)], color="ink", width=1.6)
-            b.label((x, H - 0.02), str(n), pos="below", size="footnotesize", color="muted")
+            b.label((x + 0.01, H - 0.1), str(n), pos="right", size="footnotesize", color="muted")
             b.label((x, H + 0.12), NAMES[n], pos="above", size="footnotesize")
     gs = 0.3
     for k, pa, pb, py in PINS:

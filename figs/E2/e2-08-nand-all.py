@@ -46,7 +46,7 @@ def nand_all(a, b, d):
     b.label(p["B"], "B", pos="left", size="footnotesize")
     i, y = as_not(b, (1.15, 0.6), s)
     ph.wire(b, [p["Y"], i])
-    b.label(((p["Y"][0] + i[0]) / 2, 0.6), r"\overline{AB}", pos="above", size="footnotesize", color="muted")
+    b.label(((p["Y"][0] + i[0]) / 2, 0.83), r"\overline{AB}", pos="above", size="footnotesize", color="muted")
     b.label(y, r"AB", pos="right", size="footnotesize")
     b.caption = "AND, two gates"
     ia, ya = as_not(d, (0.3, 0.98), s)

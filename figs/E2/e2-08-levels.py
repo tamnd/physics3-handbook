@@ -55,8 +55,8 @@ def levels(c):
     c.label((xi1, K * V_IL45), r"V_\mathrm{IL} = 1.35\ \mathrm{V}", pos="right", size="footnotesize")
     # the margins
     for v0, v1, name in ((V_OH45, V_IH45, r"\mathit{NM}_\mathrm{H}"), (V_OL45, V_IL45, r"\mathit{NM}_\mathrm{L}")):
-        c.line((xo1, K * v0), (xi0, K * v0), color="muted", dash="dotted")
-        c.line((2.0, K * v1), (xi0, K * v1), color="muted", dash="dotted")
+        c.segment((xo1, K * v0), (xi0, K * v0), color="muted", dash="dotted", width=0.5)
+        c.segment((2.0, K * v1), (xi0, K * v1), color="muted", dash="dotted", width=0.5)
         c.arrow((2.35, K * v0), (2.35, K * v1), color="accent")
         c.label((2.35, K * (v0 + v1) / 2), name + r" = 1.25\ \mathrm{V}", pos="left", size="footnotesize",
                 color="accent")

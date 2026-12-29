@@ -42,12 +42,12 @@ def xor_nand(c):
     c.label((xa, ya), "A", pos="left", size="footnotesize")
     c.label((xb, yb), "B", pos="left", size="footnotesize")
     # N_1 to the lower input of gate 2 and the upper input of gate 3
-    xn = 1.35
+    xn = 1.5
     ph.wire(c, [g1["Y"], (xn, 0.9)])
     ph.junction(c, (xn, 0.9))
     ph.wire(c, [(xn, 0.9), (xn, g2["B"][1]), g2["B"]])
     ph.wire(c, [(xn, 0.9), (xn, g3["A"][1]), g3["A"]])
-    c.label((1.22, 0.9), r"N_1", pos="above", size="footnotesize", color="muted")
+    c.label((xn, 0.9), r"N_1", pos="right", size="footnotesize", color="muted")
     ph.wire(c, [g2["Y"], (2.4, g2["Y"][1]), (2.4, g4["A"][1]), g4["A"]])
     ph.wire(c, [g3["Y"], (2.4, g3["Y"][1]), (2.4, g4["B"][1]), g4["B"]])
     c.label(g2["Y"], r"\overline{A\overline{B}}", pos="above", size="footnotesize", color="muted")

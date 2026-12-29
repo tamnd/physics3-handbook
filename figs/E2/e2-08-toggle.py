@@ -30,7 +30,7 @@ def toggle(a, b):
     p = divider(a, (0.5, 0.3))
     ph.wire(a, [(0.05, p["C"][1]), p["C"]])
     terminal(a, (0.05, p["C"][1]), r"\mathrm{clock}", pos="below")
-    terminal(a, p["Q"], "Q", pos="right")
+    terminal(a, p["Q"], "Q", pos="above")
     a.caption = "a divider by two"
 
     def tx(t):

@@ -36,12 +36,12 @@ W, H, L = 0.42, 0.62, 0.12          # the box of a flip-flop and its leads
 Y0 = 0.3                            # the bottom of the boxes
 YCLK = 0.1                          # the clock line
 YFB = 1.08                          # the feedback of Q over the top
-YT_OUT = 1.3                        # the output end of the AND gates
-YQ_IN, YT_IN = 1.82, 1.95           # the lines of Q and of T into the AND gates
+YT_OUT = 1.45                       # the output end of the AND gates
+YQ_IN, YT_IN = 1.98, 2.12           # the lines of Q and of T into the AND gates
 SG = 0.26                           # the size of the gates
 
 
-@figure("e2-08-sync", size=(FULL, 2.2), alt=ALT)
+@figure("e2-08-sync", size=(FULL, 2.45), alt=ALT)
 def sync(c):
     x0s = [0.42, 1.94, 3.3, 4.66]
     boxes = [dff(c, (x, Y0), w=W, h=H, lead=L, size=SZ) for x in x0s]
@@ -84,18 +84,18 @@ def sync(c):
                 src = [(xq[0], YT_OUT), (xq[0], YT_IN)]
             else:
                 xs = t_drop[k - 1] + 0.22
-                ph.junction(c, (t_drop[k - 1], 1.22))
-                src = [(t_drop[k - 1], 1.22), (xs, 1.22), (xs, YT_IN)]
+                ph.junction(c, (t_drop[k - 1], 1.24))
+                src = [(t_drop[k - 1], 1.24), (xs, 1.24), (xs, YT_IN)]
             ph.wire(c, src + [(right[0], YT_IN), right])
     # T_1 = Q_0
     ph.wire(c, [(xq[0], yd), (xq[0], YT_OUT), (t_drop[1], YT_OUT)])
     ph.junction(c, (xq[0], YT_OUT))
     for k in (1, 2):
         ph.junction(c, (xq[k], YFB))
-    ph.wire(c, [(xq[3], YFB), (xq[3], 1.5)])
+    ph.wire(c, [(xq[3], YFB), (xq[3], 1.6)])
     ph.junction(c, (xq[3], YFB))
-    terminal(c, (xq[3], 1.5))
+    terminal(c, (xq[3], 1.6))
     for k in range(4):
-        c.label((xq[k] - 0.03, 1.45), f"Q_{k}", pos="left", size=SZ)
+        c.label((xq[k] - 0.03, 1.55), f"Q_{k}", pos="left", size=SZ)
     for k in range(1, 4):
-        c.label((t_drop[k] - 0.02, 1.15 if k == 1 else 1.42), f"T_{k}", pos="left", size=SZ)
+        c.label((t_drop[k] + 0.02, 1.35), f"T_{k}", pos="right", size=SZ)

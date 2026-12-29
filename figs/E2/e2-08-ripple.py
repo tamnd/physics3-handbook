@@ -23,7 +23,7 @@ ALT = ("Two drawings, one above the other. The upper one is a row of four D flip
        "and then 0 are written above the pulses.")
 
 
-@figure("e2-08-ripple", size=(FULL, 3.2), panels=2, cols=1, share=False, alt=ALT)
+@figure("e2-08-ripple", size=(FULL, 3.5), panels=2, cols=1, share=False, alt=ALT)
 def ripple_fig(a, b):
     pitch = 1.35
     ps = [divider(a, (0.5 + pitch * k, 0.3)) for k in range(4)]
@@ -39,11 +39,11 @@ def ripple_fig(a, b):
     def tx(t):
         return 0.6 + 0.27 * (t - T0)
 
-    h, step = 0.18, 0.3
+    h, step = 0.18, 0.27
     rows = [(PULSES, r"\mathrm{pulses}", "ink")] + [(QS[k], f"Q_{k}", "accent") for k in range(4)]
     for i, (ch, name, color) in enumerate(rows):
-        wave(b, ch, tx, 1.45 - step * i, h, T0, T1, color=color, name=name)
+        wave(b, ch, tx, 1.3 - step * i, h, T0, T1, color=color, name=name)
     for t in TIMES:
-        b.label((tx(t + 0.5), 1.68), str(count_at(QS, t + 0.25)), pos="above", size="footnotesize", color="accent")
+        b.label((tx(t + 0.5), 1.52), str(count_at(QS, t + 0.25)), pos="above", size="footnotesize", color="accent")
     time_axis(b, tx, 0.1, T0, T1, [], r"t", names=[])
     b.caption = "the count"

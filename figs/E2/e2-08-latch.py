@@ -87,10 +87,10 @@ def latch(a, b, d):
     xs, xr = 1.15, 1.35
     ph.junction(b, (xs, cs[1]))
     ph.junction(b, (xr, cr[1]))
-    ph.resistor(b, (xs, cs[1]), (xs, 1.65), r"10\ \mathrm{k\Omega}", size=0.38, side=1)
+    ph.resistor(b, (xs, cs[1]), (xs, 1.65), r"10\ \mathrm{k}\Omega", size=0.38, side=1)
     terminal(b, (xs, 1.72), r"5\ \mathrm{V}", pos="above")
     ph.wire(b, [(xs, 1.65), (xs, 1.72)])
-    ph.resistor(b, (xr, cr[1]), (xr, -0.05), r"10\ \mathrm{k\Omega}", size=0.38, side=-1)
+    ph.resistor(b, (xr, cr[1]), (xr, -0.05), r"10\ \mathrm{k}\Omega", size=0.38, side=-1)
     terminal(b, (xr, -0.12), r"5\ \mathrm{V}", pos="below")
     ph.wire(b, [(xr, -0.05), (xr, -0.12)])
     block(b, xb, 0.35, xb + 0.55, 1.25)

@@ -28,7 +28,7 @@ def inverters(a, b):
     terminal(a, (0.4, q["G"][1]), r"v_\mathrm{in}", pos="left")
     ph.wire(a, [q["D"], (xd, 1.25)])
     ph.junction(a, (xd, 1.25))
-    ph.resistor(a, (xd, 1.25), (xd, 1.95), r"10\ \mathrm{k\Omega}", size=0.45, side=-1)
+    ph.resistor(a, (xd, 1.25), (xd, 1.95), r"10\ \mathrm{k}\Omega", size=0.45, side=-1)
     terminal(a, (xd, 2.05), r"5\ \mathrm{V}", pos="above")
     ph.wire(a, [(xd, 1.95), (xd, 2.05)])
     ph.wire(a, [(xd, 1.25), (1.75, 1.25)])
