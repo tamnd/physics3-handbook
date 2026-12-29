@@ -103,7 +103,7 @@ title: Solutions
 :::
 
 ::: answer exr:idp-cube
-(a) $60\,\varepsilon_0$. (b) $30\,\varepsilon_0$. (c) 2, 8, 14, 20, 22, 34. (d) For 2 and for 8, with $3\,\varepsilon_0$.
+(a) $60\,\varepsilon_0$. (b) $30\,\varepsilon_0$. (c) 2, 8, 14, 20, 22, 34. (d) For 2, 8 and 34, with $3\,\varepsilon_0$.
 :::
 
 ::: solution exr:idp-cube
@@ -111,9 +111,9 @@ title: Solutions
 
 (b) All ten bosons sit on the level 3, which makes 30.
 
-(c) The levels have room for 2, 6, 6, 6, 2 and 12 electrons. Add them up: 2, 8, 14, 20, 22 and 34.
+(c) The first six levels have room for 2, 6, 6, 6, 2 and 12 electrons. Add them up: 2, 8, 14, 20, 22 and 34.
 
-(d) The steps between the levels are 3, 3, 2, 1 and 2. So the electrons number 3 and number 9 have the largest step. Atoms have their own numbers, 2, 10, 18 and 36, because their well has another form.
+(d) The steps between the levels are 3, 3, 2, 1, 2 and 3. So the electrons number 3, 9 and 35 have the largest step. Atoms have their own numbers, 2, 10, 18 and 36, because their well has another form.
 :::
 
 ::: answer exr:idp-added

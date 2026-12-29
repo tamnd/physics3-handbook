@@ -43,7 +43,7 @@ Before you read on, write down your answers. You check them in the chapter.
 2. How would @fig:idp-opening look if all electrons of an atom could sit in 1s? Draw the curve as far as sodium.
 3. You swap two electrons in an atom. What changes in the state?
 4. A helium atom has two electrons, two protons and usually two neutrons. A rare kind has only one neutron. Does this make any difference to a gas or a liquid of such atoms?
-5. A box has room for two particles in its left half and in its right half. Two particles that differ are both in the same half in 50 of 100 cases. Can this number be another one for two electrons?
+5. Two particles that differ share a box, one in the lowest state and one in the next. In 50 of 100 cases both are in the same half. Can this number be another one for two electrons with the same spin?
 6. You put five electrons into a small box. Is the lowest energy five times the lowest energy of one electron?
-7. Electrons avoid each other. Would they still do it if they had no charge?
+7. Electrons avoid each other. Would two electrons with the same spin still do it if they had no charge?
 8. One electron is in your finger and another one on the Moon. Does the first one know that the second one exists?
