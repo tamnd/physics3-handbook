@@ -243,11 +243,11 @@ $$ \begin{pmatrix} 0 & -W & -W \\ -W & 0 & -W \\ -W & -W & 0 \end{pmatrix}\begin
 :::
 
 ::: solution exr:ptb-fan
-(a) A level splits into $2n - 1$ lines. The figure shows seven, so $n = 4$. Test it with the slope: neighbouring lines are $\frac32n\,ea_0\mathcal{E} = 6\,ea_0\mathcal{E}$ apart. At $\qty{e7}{V/m}$ this is $\qty{3.2}{meV}$, and the figure shows the same.
+(a) A level splits into $2n - 1$ lines. The figure shows seven, so $n = 4$. Test it with the slope: neighbouring lines are $\frac32n\,ea_0\mathcal{E} = 6\,ea_0\mathcal{E}$ apart. At $\qty{1.0e7}{V/m}$ this is $\qty{3.2}{meV}$, and the figure shows the same.
 
 (b) The pattern is 1, 2, 3, 4, 3, 2, 1. The sum is $16 = n^2$.
 
-(c) At $\qty{e7}{V/m}$ the outer lines are at $\pm\qty{9.5}{meV}$. The next level is more than 30 times farther away. So its states come in with small amplitudes, and they matter only in second order.
+(c) At $\qty{1.0e7}{V/m}$ the outer lines are at $\pm\qty{9.5}{meV}$. The next level is more than 30 times farther away. So its states come in with small amplitudes, and they matter only in second order.
 :::
 
 ::: answer exr:ptb-large-atoms

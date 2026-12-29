@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/11-perturbation-theory/solutions.md
-source_hash: "62c1adab"
+source_hash: "9b77acd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -247,11 +247,11 @@ $$ \begin{pmatrix} 0 & -W & -W \\ -W & 0 & -W \\ -W & -W & 0 \end{pmatrix}\begin
 :::
 
 ::: solution exr:ptb-fan
-(a) Một mức tách thành $2n - 1$ đường. Hình có bảy đường, nên $n = 4$. Thử lại bằng độ dốc: các đường kề nhau cách nhau $\frac32n\,ea_0\mathcal{E} = 6\,ea_0\mathcal{E}$. Ở $\qty{e7}{V/m}$, đó là $\qty{3.2}{meV}$, và hình cũng cho như vậy.
+(a) Một mức tách thành $2n - 1$ đường. Hình có bảy đường, nên $n = 4$. Thử lại bằng độ dốc: các đường kề nhau cách nhau $\frac32n\,ea_0\mathcal{E} = 6\,ea_0\mathcal{E}$. Ở $\qty{1.0e7}{V/m}$, đó là $\qty{3.2}{meV}$, và hình cũng cho như vậy.
 
 (b) Dãy số là 1, 2, 3, 4, 3, 2, 1. Tổng là $16 = n^2$.
 
-(c) Ở $\qty{e7}{V/m}$, hai đường ngoài cùng nằm ở $\pm\qty{9.5}{meV}$. Mức kế tiếp ở xa gấp hơn 30 lần. Vậy các trạng thái của nó đi vào với những biên độ nhỏ, và chúng chỉ có vai trò ở bậc hai.
+(c) Ở $\qty{1.0e7}{V/m}$, hai đường ngoài cùng nằm ở $\pm\qty{9.5}{meV}$. Mức kế tiếp ở xa gấp hơn 30 lần. Vậy các trạng thái của nó đi vào với những biên độ nhỏ, và chúng chỉ có vai trò ở bậc hai.
 :::
 
 ::: answer exr:ptb-large-atoms

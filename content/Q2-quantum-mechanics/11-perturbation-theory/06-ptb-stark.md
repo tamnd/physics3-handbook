@@ -45,9 +45,9 @@ Such a cloud is a dipole of the size $3ea_0$, and it is there at full strength e
 Does this mean that a hydrogen atom has a dipole moment? In the ground state it does not. For $n = 2$ you could build a state with one. But if you make an atom with $n = 2$ without a field, no direction is preferred, and there is no dipole in the mean.
 
 ::: example ex:ptb-stark (Two shifts in one field)
-A hydrogen atom is in a field of $\qty{e7}{V/m}$, as in Stark's experiment. Compare the shifts of $n = 2$ and $n = 1$.
+A hydrogen atom is in a field of $\qty{1.0e7}{V/m}$, as in Stark's experiment. Compare the shifts of $n = 2$ and $n = 1$.
 
-*$n = 2$.* $3ea_0\mathcal{E} = 3 \times \qty{5.29e-11}{m} \times \qty{e7}{V/m} \times e = \qty{1.59}{meV}$.
+*$n = 2$.* $3ea_0\mathcal{E} = 3 \times \qty{5.29e-11}{m} \times \qty{1.0e7}{V/m} \times e = \qty{1.59}{meV}$.
 
 *$n = 1$.* From Section 3 the ground state goes down by $\qty{23}{neV}$.
 
