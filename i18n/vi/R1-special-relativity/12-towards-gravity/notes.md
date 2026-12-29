@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/12-towards-gravity/notes.md
-source_hash: "5c4968c4"
+source_hash: "857d1738"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,13 @@ Cho tới năm 1958, một độ dịch $2{,}5 \times 10^{-15}$ dường như qu
 Đồng hồ xêsi đầu tiên của chương trình GPS bay trên vệ tinh NTS-2 năm 1977. Trong 20 ngày đầu, đồng hồ chạy mà không có phần chỉnh của @sec:eqv-gps, và nhịp của nó được đo từ mặt đất. Phần nhanh hơn đo được là 442,5 phần $10^{12}$, trong khi dự đoán cho quỹ đạo đó là 446,5 phần. Sau đó phần chỉnh được bật lên [@ashby2003].
 :::
 
+::: note {for=history}
+Các đoàn thám hiểm năm 1919 chụp ba bộ tấm ảnh [@dyson1920]. Ống kính 4 inch ở Sobral cho 1,98 giây cung. Các tấm ảnh ở Principe, chụp qua mây, cho 1,61. Ống kính thiên văn chụp ảnh lớn ở Sobral cho 0,93. Ảnh các ngôi sao trên đó bị nhòe, và các tác giả cho rằng nguyên nhân là sức nóng của Mặt Trời trên gương của nó. Họ không thể nói sức nóng ấy có làm thay đổi cả tỉ lệ của các tấm ảnh hay không, và họ chỉ coi trọng rất ít các tấm ảnh ấy. Hai bộ còn lại lớn hơn giá trị một nửa lần lượt chín lần và 2,4 lần sai số xác suất, và cách 1,75 giây cung lần lượt hai lần và nửa lần sai số xác suất. Từ đó tới nay, các kết luận của Eddington đã được xem xét lại [@will2014].
+:::
+
 ## Đi tiếp về đâu
 
-Nguyên lí tương đương cũng làm ánh sáng bị uốn cong, vì một tia sáng đi qua một tên lửa đang tăng tốc cong về phía sàn của nó. Thuyết tương đối rộng, trong R2, ghép các hệ quy chiếu rơi tự do nhỏ của @sec:eqv-principle thành một không thời gian cong duy nhất. Ở đó, nhịp của một đồng hồ suy ra từ hình dạng của không thời gian, với mọi trường và mọi tốc độ. GPS dùng quy tắc đó cùng với hình dạng và sự quay của Trái Đất.
+Thuyết tương đối rộng, trong R2, ghép các hệ quy chiếu rơi tự do nhỏ của @sec:eqv-principle thành một không thời gian cong duy nhất, như @sec:eqv-r2 đã bắt đầu làm. Nó cho độ uốn đầy đủ của ánh sáng, mà nhật thực năm 1919 đã đo được. Ở đó, nhịp của một đồng hồ suy ra từ hình dạng của không thời gian, với mọi trường và mọi tốc độ. GPS dùng quy tắc đó cùng với hình dạng và sự quay của Trái Đất.
 
 ## Các sách khác
 

@@ -1,11 +1,11 @@
 source: content/R1-special-relativity/12-towards-gravity/chapter.yaml
-source_hash: "931ea47b"
+source_hash: "7288eb66"
 translator: agent
 reviewed_by: ""
 title: Hướng tới hấp dẫn
-budget: 22
+budget: 32
 concepts: [gravitational-redshift, gravitational-time-dilation]
-figures: [r1-12-opening, r1-12-hyperbola, r1-12-rocket-clocks, r1-12-tower, r1-12-orbit]
+figures: [r1-12-opening, r1-12-hyperbola, r1-12-rocket-clocks, r1-12-tower, r1-12-orbit, r1-12-light, r1-12-geodesics, r1-12-lab-record]
 sims: []
 data: []
-sources: [einstein1907b, pound1960, pound1964, chou2010, ashby2003, taylor1992, rindler1991]
+sources: [einstein1907b, pound1960, pound1964, chou2010, ashby2003, dyson1920, will2014, staacks2018, phyphox-acceleration-g, taylor1992, rindler1991]

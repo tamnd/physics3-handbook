@@ -929,6 +929,9 @@ symbols:
       # R1 Special Relativity, chapter 10
       - scope: R1/10-light-and-doppler
         meaning: 'the angle between the motion of a source and the path of its light, in the frame of the receiver'
+      # R1 Special Relativity, chapter 12
+      - scope: R1/12-towards-gravity
+        meaning: 'the angle by which a ray is bent past a star'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -1216,6 +1219,9 @@ symbols:
       # F4 chapter 12, Cartesian tensors
       - scope: F4/12-tensors
         meaning: 'the period of a twist on two threads, or the temperature'
+      # R1 Special Relativity, chapter 12
+      - scope: R1/12-towards-gravity
+        meaning: 'the time of the fall of the phone'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -3084,6 +3090,9 @@ symbols:
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
         meaning: 'the distance from the disc to the card, or from the slit to the grating'
+      # R1 Special Relativity, chapter 12
+      - scope: R1/12-towards-gravity
+        meaning: 'the width of the rocket that the ray crosses'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -6695,6 +6704,9 @@ symbols:
       # F6 chapter 4, Bayesian inference
       - scope: F6/04-bayesian-inference
         meaning: 'the known mean of a background'
+      # R1 Special Relativity, chapter 12
+      - scope: R1/12-towards-gravity
+        meaning: 'the least distance of the straight path of a ray from the centre of the star'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -8239,6 +8251,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the angle of a ray above or below the horizontal'
+      # R1 Special Relativity, chapter 12
+      - scope: R1/12-towards-gravity
+        meaning: 'the angle by which the ray is tilted at the far wall'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body

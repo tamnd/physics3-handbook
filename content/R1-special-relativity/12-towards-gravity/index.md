@@ -12,7 +12,7 @@ Einstein asked the question again in 1907, two years after his paper on relativi
 
 The answer is that a clock high up runs fast. On a tower \qty{22.5}{m} tall the difference is about 2.5 parts in $10^{15}$. Pound and Rebka measured it in 1960 with gamma rays. For the clocks of GPS, \qty{20000}{km} up, it is \qty{46}{\micro s} a day. Their speed takes \qty{7}{\micro s} a day back, and the system corrects the rest, or each position would be off by kilometres within a day.
 
-How does a body move if its accelerometer reads the same value all the time? Does gravity change the rate of a clock, and by how much? How do the effects of speed and of height add up for a clock in orbit? This chapter answers these questions. It follows a rocket with a constant proper acceleration, and states the equivalence principle for light and clocks. It finds the shift of frequency of light that climbs a tower, and the rate of a clock in any orbit.
+How does a body move if its accelerometer reads the same value all the time? Does gravity change the rate of a clock, and by how much? How do the effects of speed and of height add up for a clock in orbit? This chapter answers these questions. It follows a rocket with a constant proper acceleration, and states the equivalence principle for light and clocks. It finds the shift of frequency of light that climbs a tower, and the rate of a clock in any orbit. It then bends light, takes the step to curved spacetime, and lets a phone fall.
 
 The chapter uses the rocket of @sec:lrt-rapidity, the addition of velocities (@eq:lrt-add-across), the Doppler factor at low speeds (@eq:dop-series) and the rate of a slow clock (@eq:pst-gamma-small). From M1 it uses the proper acceleration (@sec:accelerometer), the equivalence principle (@sec:einstein-box) and the gravity of the Earth.
 
@@ -24,7 +24,10 @@ After this chapter you can:
 - describe a body of constant proper acceleration, its hyperbola and its horizon, and find its times and distances;
 - state the equivalence principle for light and clocks, and tell where it holds;
 - compute the shift of frequency of light between two heights, and the rates of clocks at two heights;
-- add the effects of speed and of height on a clock in orbit, and find the \qty{38}{\micro s} a day of GPS.
+- add the effects of speed and of height on a clock in orbit, and find the \qty{38}{\micro s} a day of GPS;
+- find the bend of light in a rocket and past a star, and tell why the equivalence principle gives only half of the measured bend;
+- explain how tides lead to a curved spacetime;
+- measure $g$ from the falls of a phone, and read its accelerometer in free fall.
 
 ## Are you ready?
 

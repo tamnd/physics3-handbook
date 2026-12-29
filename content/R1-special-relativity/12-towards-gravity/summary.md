@@ -10,6 +10,11 @@ title: Summary
 - On the Earth the same holds: light that climbs $h$ is shifted by $\Delta f/f = -gh/c^2$, and a clock higher by $h$ runs fast by $gh/c^2$. This is the gravitational redshift and the gravitational time dilation. Pound and Rebka measured $2.5 \times 10^{-15}$ over \qty{22.5}{m} in 1960, to about 10 per cent. Optical clocks see it over \qty{33}{cm}.
 - For larger heights $g$ changes, and a clock at $r$ runs fast against a clock at $R$ by $(GM_E/c^2)(1/R - 1/r)$. A clock in a circular orbit gains $(GM_E/c^2)(1/R - 3/(2r))$ against the ground, zero at a height of \qty{3186}{km}.
 - A GPS clock gains \qty{45.7}{\micro s} a day from its height and loses \qty{7.2}{\micro s} from its speed, \qty{38.5}{\micro s} a day in all. Without the correction, the error would reach \qty{11.5}{km} a day. The rule $gh/c^2$ would give \qty{191}{\micro s}. The clocks are set to \qty{10.22999999543}{MHz} before launch, and the receivers correct the effect of the eccentric orbit.
+- In a rocket of proper acceleration $g$, a ray sent level falls along the parabola $y = gx^2/(2c^2)$ and turns by $g/c^2$ for each metre. On the Earth light bends in the same way.
+- Added along the path, the equivalence principle bends a ray that passes a star at the distance $b$ by $2GM/(c^2b)$, 0.875 arcsecond at the edge of the Sun. General relativity gives twice as much, 1.75 arcseconds. The eclipse of 1919 gave 1.98 and 1.61, with probable errors of 0.12 and 0.30. Radio telescopes confirm the full value to 2 parts in $10^4$.
+- The other half comes from the curvature of space, which a slow body hardly feels. A particle at $c$ that obeys Newton's mechanics gives the half value too.
+- Tides cannot be removed by any frame. Balls side by side fall toward each other as paths that start parallel meet on a sphere. Small freely falling frames are flat patches of a curved spacetime, the subject of R2. A free body moves on the straightest world line, whose proper time is longer than on any nearby path.
+- A phone reads $g$ at rest and nearly zero while it falls, on the way up too. The times of its falls give $g$; the simulated drops give \qty{9.76}{m/s^2} with the uncertainty \qty{0.06}{m/s^2}, about 1 per cent low from the air.
 
 ## Symbols
 
@@ -24,3 +29,8 @@ title: Summary
 | $\tau_h$ | the time counted by the clock at the height $h$ | @sec:eqv-clocks |
 | $R$ | the distance of a clock on the ground from the centre of the Earth | @sec:eqv-gps |
 | $r$ | the distance of a clock from the centre of the Earth | @sec:eqv-gps |
+| $L$ | the width of the rocket that the ray crosses | @sec:eqv-r2 |
+| $\alpha$ | the angle by which the ray is tilted at the far wall | @sec:eqv-r2 |
+| $b$ | the least distance of the straight path of a ray from the centre of the star | @sec:eqv-r2 |
+| $\theta$ | the angle by which a ray is bent past a star | @sec:eqv-r2 |
+| $T$ | the time of the fall of the phone | @sec:eqv-free-fall-lab |

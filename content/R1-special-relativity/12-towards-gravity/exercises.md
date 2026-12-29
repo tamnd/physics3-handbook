@@ -55,3 +55,31 @@ A geostationary satellite circles at \qty{42164}{km} from the centre of the Eart
 ::: exercise exr:eqv-thrown-clock {level=3 kind=derivation}
 A clock is thrown straight up at \qty{10}{m/s} and caught at the same height when it comes back. Leave out the air. (a) Use @eq:eqv-clock-rate and @eq:pst-gamma-small to show that, against a clock that stays at the height of the throw, the thrown clock gains $\frac{1}{c^2}\int_0^T \left( gh - \tfrac{1}{2}v^2 \right) dt$ over the flight time $T$. (b) Show that the integral gives the gain $u^3/(3gc^2)$ for the throw at the speed $u$, and find it. (c) The thrown clock falls freely. Which clock is the inertial one, by the equivalence principle? Compare with the twins of Chapter 6.
 :::
+
+## Light and curved spacetime
+
+::: exercise exr:eqv-earth-light {level=1 kind=computation}
+A ray of light grazes the surface of the Earth. Take $GM_E = \qty{3.986e14}{m^3/s^2}$ and $R = \qty{6371}{km}$. (a) Find its bend by @eq:eqv-sun-half. (b) What bend does general relativity give?
+:::
+
+::: exercise exr:eqv-jupiter {level=2 kind=computation}
+Take $GM = \qty{1.26687e17}{m^3/s^2}$ for Jupiter and its radius \qty{71492}{km}. (a) Find the bend of a ray that grazes Jupiter, by @eq:eqv-sun-half. (b) Find the bend of general relativity, in milliarcseconds. (c) At what distance from the centre of the Sun is the bend of general relativity by the Sun the same? Give it in solar radii, with the data of @ex:eqv-sun-light.
+:::
+
+::: exercise exr:eqv-ball-pair {level=2 kind=computation}
+Two small balls hang side by side, \qty{1.00}{m} apart, and are let go together. They fall \qty{20.0}{m}. Take $g = \qty{9.81}{m/s^2}$ and $R = \qty{6371}{km}$ for the distance from the centre of the Earth, and leave out the air. (a) Each ball falls straight toward the centre of the Earth. By similar triangles, find how much closer the balls are at the end. (b) The pull on each ball has a small part toward the other ball. Find the acceleration of one ball toward the other, and from it and the time of the fall find the same change of the gap. (c) Show that the two ways agree for any height of fall that is small against $R$.
+:::
+
+::: exercise exr:eqv-corpuscle {level=3 kind=derivation}
+A particle of mass $m$ moves past the Sun by Newton's mechanics. Far from the Sun it moves at $c$, along a line that passes the centre of the Sun at the distance $b$. (a) Its path stays nearly straight, at the speed $c$. Find the sideways momentum that the pull of the Sun gives it, as an integral over the time. Do the integral, and show that the bend is $2GM/(c^2 b)$, the same as @eq:eqv-sun-half. (b) Does the bend depend on $m$? (c) By energy, find the speed of the particle at the point nearest the Sun, for a ray that grazes it. Is the speed $c$ along the path a good approximation?
+:::
+
+## The lab
+
+::: exercise exr:eqv-fall-time {level=1 kind=computation}
+In @lab:eqv-fall the phone falls from \qty{0.80}{m}. (a) Find the time of the fall, leaving out the air. (b) How many readings at 200 a second fall within it? (c) With $k = \qty{0.0375}{m^{-1}}$ as in @sec:eqv-free-fall-lab, what does the phone read at the end of the fall?
+:::
+
+::: exercise exr:eqv-toss {level=2 kind=computation}
+In the last step of @lab:eqv-fall the phone is tossed up by \qty{20}{cm} and caught at the height where it left the hand. (a) How long is it in the air? (b) At what speed does it leave the hand? What does it read then, with $k = \qty{0.0375}{m^{-1}}$? (c) On the way up the phone moves up and slows down, yet it reads nearly zero. Explain why, and tell which way the small reading points on the way up and on the way down.
+:::

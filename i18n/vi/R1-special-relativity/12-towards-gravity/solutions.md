@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/12-towards-gravity/solutions.md
-source_hash: "a3b9980f"
+source_hash: "3bd83561"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,20 @@ reviewed_by: ""
 2. Độ cao cho \qty{47.2}{\micro s} và tốc độ lấy đi \qty{6.5}{\micro s}, nên phần nhanh hơn tổng cộng là \qty{40.7}{\micro s} mỗi ngày.
 3. Ở $r = R$, biểu thức trong ngoặc của @eq:eqv-orbit là $1/R - 3/(2R) = -1/(2R)$. Vậy nhịp là $-GM_E/(2Rc^2) = -4{,}435 \times 10^{-3}/(2 \times 6{,}371 \times 10^6) = -3{,}48 \times 10^{-10}$. Trong một ngày, con số ấy là \qty{-30}{\micro s}.
 4. Quy tắc $gh/c^2$ giả thiết $g$ như nhau ở mọi độ cao. Qua \qty{22.5}{m} của tòa tháp, $g$ thay đổi bảy phần triệu. Qua \qty{20200}{km} lên tới GPS, $g$ giảm xuống còn 0,06 lần giá trị trên mặt đất. Vì thế quy tắc cho phần nhanh hơn lớn gấp bốn lần giá trị đúng.
+:::
+
+::: answer chk:eqv-r2
+1. Theo @eq:eqv-light-tilt, $\alpha = 9{,}81 \times 30/(8{,}988 \times 10^{16}) = 3{,}27 \times 10^{-15}$ radian.
+2. Độ uốn tỉ lệ với $1/b$, nên nó bằng một nửa độ uốn ở mép Mặt Trời, $0{,}875/2 = 0{,}438$ giây cung. Thuyết tương đối rộng cho gấp đôi, tức 0,875 giây cung.
+3. $\theta = 2 \times 1{,}327 \times 10^{20}/((8{,}988 \times 10^{16}) \times (6{,}371 \times 10^6)) = 4{,}635 \times 10^{-4}$ radian, tức 95,6 giây cung. Thuyết tương đối rộng cho 191 giây cung.
+4. Mỗi quả bóng rơi về phía tâm Trái Đất, theo đường riêng của nó. Một hệ quy chiếu rơi cùng một quả bóng giữ quả ấy đứng yên. Nhưng quả kia rơi theo một đường khác và tiến lại gần nó. Không có hệ quy chiếu nào đi theo được cả hai đường.
+:::
+
+::: answer chk:eqv-fall-lab
+1. $T = \sqrt{2 \times 0{,}60/9{,}81} = \qty{0.350}{s}$. Với 200 lần đọc mỗi giây, khoảng 70 số đọc nằm dưới $g/2$.
+2. Bằng không. Điện thoại đứng yên trong một khoảnh khắc, nên không khí không đẩy nó, và chỉ có trọng lực tác dụng lên nó.
+3. $g = 2 \times 1{,}00/0{,}445^2 = \qty{10.1}{m/s^2}$, cao hơn giá trị đúng 3 phần trăm. Một lần vượt qua $g/2$ đã bị ghi muộn ở đầu lần rơi hoặc sớm ở cuối lần rơi.
+4. Không khí đẩy với lực $\tfrac{1}{2}\rho C_\mathrm{d} A v^2$, và lực này tăng khi điện thoại rơi nhanh dần. Số chỉ là lực đẩy ấy tính cho mỗi kilôgam, tức $kv^2$.
 :::
 
 ## Bài tập
@@ -193,4 +207,94 @@ Với $h = ut - \frac{1}{2}gt^2$ và $v = u - gt$, hãy tính $\int_0^T h\,dt$ v
 (b) Chuyến bay kéo dài $T = 2u/g$. Số hạng độ cao là $g\int_0^T (ut - \frac{1}{2}gt^2)\,dt = g(uT^2/2 - gT^3/6) = 2u^3/(3g)$. Số hạng tốc độ là $\frac{1}{2}\int_0^T (u - gt)^2\,dt = u^3/(3g)$. Phần nhanh hơn là $u^3/(3gc^2)$. Với $u = \qty{10}{m/s}$, nó bằng $1000/(3 \times 9{,}81 \times 8{,}988 \times 10^{16}) = \qty{3.8e-16}{s}$, trong một chuyến bay dài \qty{2.04}{s} lên cao \qty{5.10}{m}.
 
 (c) Đồng hồ được ném rơi tự do, nên theo nguyên lí tương đương nó là đồng hồ quán tính. Đồng hồ giữ ở độ cao của cú ném luôn bị một bàn tay đẩy lên. Cũng như với cặp sinh đôi của Chương 6, giữa hai sự kiện, đồng hồ quán tính đếm được nhiều thời gian nhất.
+:::
+
+::: answer exr:eqv-earth-light
+(a) $1{,}392 \times 10^{-9}$ radian. (b) $2{,}78 \times 10^{-9}$ radian.
+:::
+
+::: solution exr:eqv-earth-light
+(a) Theo @eq:eqv-sun-half với $M = M_E$ và $b = R$,
+
+$$
+\theta = \frac{2 \times 3.986 \times 10^{14}}{(8.988 \times 10^{16}) \times (6.371 \times 10^6)} = 1.392 \times 10^{-9} .
+$$
+
+Độ uốn là $1{,}392 \times 10^{-9}$ radian, tức $2{,}87 \times 10^{-4}$ giây cung.
+
+(b) Thuyết tương đối rộng cho gấp đôi, tức $2{,}78 \times 10^{-9}$ radian.
+:::
+
+::: answer exr:eqv-jupiter
+(a) $3{,}943 \times 10^{-8}$ radian. (b) 16,3 mili giây cung. (c) \qty{7.49e10}{m}, tức 108 lần bán kính Mặt Trời.
+:::
+
+::: solution exr:eqv-jupiter
+(a) Theo @eq:eqv-sun-half, với $b$ là bán kính của Sao Mộc,
+
+$$
+\theta = \frac{2 \times 1.26687 \times 10^{17}}{(8.988 \times 10^{16}) \times (7.1492 \times 10^7)} = 3.943 \times 10^{-8} .
+$$
+
+(b) Thuyết tương đối rộng cho gấp đôi, tức $7{,}886 \times 10^{-8}$ radian. Nhân với \num{206265}, ta được 0,0163 giây cung, hay 16,3 mili giây cung.
+
+(c) Theo thuyết tương đối rộng, độ uốn do Mặt Trời là $4GM_\odot/(c^2 b)$. Với $GM_\odot/c^2 = \qty{1476}{m}$, độ uốn bằng $7{,}886 \times 10^{-8}$ khi $b = 4 \times 1476/(7{,}886 \times 10^{-8}) = \qty{7.49e10}{m}$. Chia cho \qty{6.957e8}{m}, ta được 108 lần bán kính Mặt Trời. Độ uốn tỉ lệ với $M/b$, và khối lượng Mặt Trời gấp 1048 lần khối lượng Sao Mộc.
+:::
+
+::: answer exr:eqv-ball-pair
+(a) \qty{3.14}{\micro m}. (b) \qty{1.54e-6}{m/s^2}, và lại được \qty{3.14}{\micro m}.
+:::
+
+::: solution exr:eqv-ball-pair
+(a) Đường rơi của hai quả bóng gặp nhau ở tâm Trái Đất. Vì thế khoảng cách giữa chúng tỉ lệ với khoảng cách tới tâm. Sau khi rơi một đoạn $h$, khoảng cách là $d(R - h)/R$. Nó đã giảm đi $dh/R = 1{,}00 \times 20{,}0/(6{,}371 \times 10^6) = \qty{3.14e-6}{m}$.
+
+(b) Mỗi quả bóng cách điểm giữa một khoảng $d/2$, và lực hút $g$ của nó hướng về tâm Trái Đất. Phần lực hút hướng về điểm giữa là $g(d/2)/R$. Vậy mỗi quả bóng tiến về phía quả kia với gia tốc $gd/R = 9{,}81 \times 1{,}00/(6{,}371 \times 10^6) = \qty{1.54e-6}{m/s^2}$. Lần rơi kéo dài $t = \sqrt{2h/g} = \qty{2.02}{s}$. Trong thời gian ấy, khoảng cách giảm đi $\tfrac{1}{2}(gd/R)t^2 = 0{,}5 \times 1{,}54 \times 10^{-6} \times 4{,}08 = \qty{3.14e-6}{m}$.
+
+(c) Với $t^2 = 2h/g$, kết quả của câu (b) là $\tfrac{1}{2}(gd/R)(2h/g) = dh/R$, đúng bằng kết quả của câu (a).
+:::
+
+::: answer exr:eqv-corpuscle
+(a) $p_\perp = 2GMm/(bc)$, và độ uốn là $p_\perp/(mc) = 2GM/(c^2 b)$. (b) Không. (c) Tốc độ vượt quá $c$ một phần bằng 2,1 phần triệu, nên câu trả lời là có.
+:::
+
+::: hint exr:eqv-corpuscle
+Phần lực hút theo phương ngang là $GMmb/r^3$, với $r^2 = b^2 + x^2$ và $x = ct$. Trong tích phân theo $x$, hãy đặt $x = b\tan u$.
+:::
+
+::: solution exr:eqv-corpuscle
+(a) Chọn gốc thời gian ở điểm gần Mặt Trời nhất, để hạt ở vị trí $x = ct$. Phần lực hút theo phương ngang là $GMmb/(b^2 + x^2)^{3/2}$. Động lượng theo phương ngang là tích phân của lực này theo thời gian. Với $dt = dx/c$,
+
+$$
+p_\perp = \frac{GMmb}{c} \int_{-\infty}^{\infty} \frac{dx}{(b^2 + x^2)^{3/2}} .
+$$
+
+Đặt $x = b\tan u$, khi đó $dx = b\,du/\cos^2 u$ và $b^2 + x^2 = b^2/\cos^2 u$. Biểu thức dưới dấu tích phân trở thành $\cos u\,du/b^2$, và $u$ chạy từ $-\pi/2$ tới $\pi/2$. Tích phân bằng $2/b^2$, nên $p_\perp = 2GMm/(bc)$. Động lượng dọc đường đi là $mc$. Vậy độ uốn là $p_\perp/(mc) = 2GM/(c^2 b)$.
+
+(b) Khối lượng bị triệt tiêu, như với mọi vật rơi theo định luật của Newton. Ánh sáng màu nào, hay hạt có khối lượng bao nhiêu, cũng bị uốn như nhau.
+
+(c) Theo định luật bảo toàn năng lượng, $\tfrac{1}{2}v^2 - GM/b = \tfrac{1}{2}c^2$ tại điểm gần Mặt Trời nhất. Vậy $v^2 = c^2(1 + 2GM/(c^2 b))$, và $v$ vượt quá $c$ một phần $GM/(c^2 b) = 1476/(6{,}957 \times 10^8) = 2{,}1 \times 10^{-6}$. Sự thay đổi tốc độ chỉ làm độ uốn đổi đi một phần cỡ đó, nên gần đúng này tốt. Theo cơ học Newton, hạt sẽ chạy nhanh hơn ánh sáng khi ở gần Mặt Trời, điều mà thuyết tương đối không cho phép. Johann von Soldner đã tìm ra giá trị một nửa theo cách này, trong một bài báo công bố vào những năm đầu thế kỉ XIX [@will2014].
+:::
+
+::: answer exr:eqv-fall-time
+(a) \qty{0.404}{s}. (b) Khoảng 81. (c) \qty{0.59}{m/s^2}.
+:::
+
+::: solution exr:eqv-fall-time
+(a) $T = \sqrt{2h/g} = \sqrt{2 \times 0{,}80/9{,}81} = \qty{0.404}{s}$.
+
+(b) Với 200 lần đọc mỗi giây, có $0{,}404 \times 200 = 80{,}8$ số đọc, tức 80 hoặc 81, khoảng 81.
+
+(c) Ở cuối lần rơi, $v^2 = 2gh = \qty{15.7}{m^2/s^2}$. Số chỉ là $kv^2 = 0{,}0375 \times 15{,}7 = \qty{0.59}{m/s^2}$, bằng 6 phần trăm của $g$.
+:::
+
+::: answer exr:eqv-toss
+(a) \qty{0.40}{s}. (b) \qty{1.98}{m/s}, số chỉ \qty{0.15}{m/s^2}. (c) Khi ở trên không, chỉ có không khí đẩy điện thoại. Lực đẩy nhỏ ấy hướng xuống lúc đi lên và hướng lên lúc đi xuống.
+:::
+
+::: solution exr:eqv-toss
+(a) Điện thoại lên cao \qty{0.20}{m} trong $\sqrt{2 \times 0{,}20/9{,}81} = \qty{0.202}{s}$, và rơi trở lại trong cùng thời gian ấy. Nó ở trên không \qty{0.404}{s}.
+
+(b) Nó rời tay với tốc độ $v = \sqrt{2gh} = \sqrt{2 \times 9{,}81 \times 0{,}20} = \qty{1.98}{m/s}$. Khi đó nó chỉ $kv^2 = 0{,}0375 \times 1{,}98^2 = \qty{0.147}{m/s^2}$.
+
+(c) Gia tốc kế đo lực đẩy của mọi thứ trừ trọng lực, tính cho mỗi kilôgam. Khi điện thoại đã rời tay, chỉ có không khí đẩy nó. Điện thoại chậm dần lúc đi lên vì trọng lực kéo nó, và trọng lực không hiện ra trong số chỉ. Không khí đẩy ngược chiều chuyển động, nên hướng xuống lúc đi lên và hướng lên lúc đi xuống. Ở cùng một tốc độ, độ lớn của nó gần như nhau theo cả hai chiều.
 :::
