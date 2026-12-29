@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/summary.md
-source_hash: "606df183"
+source_hash: "64a76bdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,8 @@ reviewed_by: ""
 | $\zeta$ | điện tích trong lời đoán cho một nguyên tử | @sec:vwk-helium |
 | $r_{12}$ | khoảng cách giữa hai electron | @sec:vwk-helium |
 | $R$ | khoảng cách giữa hai proton | @sec:vwk-bond |
-| $\psi_+$, $\psi_-$ | hai orbital phân tử của hai nguyên tử giống nhau | @sec:vwk-bond |
+| $\psi_+$ | tổng của hai trạng thái nguyên tử trong một phân tử | @sec:vwk-bond |
+| $\psi_-$ | hiệu của hai trạng thái nguyên tử trong một phân tử | @sec:vwk-bond |
 | $S$ | độ chồng phủ của hai trạng thái nguyên tử | @sec:vwk-bond |
 | $p(x)$ | động lượng ở vị trí $x$ | @sec:vwk-wkb |
 | $x_1$, $x_2$ | các điểm quay lui | @sec:vwk-levels |

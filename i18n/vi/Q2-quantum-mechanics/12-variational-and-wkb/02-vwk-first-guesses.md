@@ -1,7 +1,7 @@
 ---
 title: Những lời đoán đầu tiên
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/02-vwk-first-guesses.md
-source_hash: "125a9a0e"
+source_hash: "15b6e40f"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Một số tự do là điều tốt, nhưng nó chỉ chọn được thành vi
 
 ## Lời đoán sai ở đâu?
 
-Hàm Gauss tốt nhất sai ở chỗ nào? @fig:vwk-gauss (b) cho thấy hai lỗi. Trạng thái thật có một mũi nhọn ở proton, gọi là **đỉnh nhọn**. Hàm Gauss thì tròn ở đó, và mật độ của nó ở proton chỉ bằng 0,24 mật độ thật. Còn ở xa bên ngoài, hàm Gauss tắt đi quá nhanh. Người ta gặp electron thật ở ngoài $5a_0$ trong 28 trên 10 000 trường hợp, còn hàm Gauss cho 3 phần triệu.
+Hàm Gauss tốt nhất sai ở chỗ nào? @fig:vwk-gauss (b) cho thấy hai lỗi. Trạng thái thật có một mũi nhọn ở proton, gọi là *đỉnh nhọn*. Hàm Gauss thì tròn ở đó, và mật độ của nó ở proton chỉ bằng 0,24 mật độ thật. Còn ở xa bên ngoài, hàm Gauss tắt đi quá nhanh. Người ta gặp electron thật ở ngoài $5a_0$ trong 28 trên 10 000 trường hợp, còn hàm Gauss cho 3 phần triệu.
 
 Ở đây bạn đã biết sự thật. Bạn có tìm được lỗi của một lời đoán khi không ai biết trạng thái thật không? Có. Một trạng thái thật thoả mãn $\hat{H}\psi = E\psi$. Vậy phân số
 $$ E_\mathrm{loc}(\mathbf{r}) = \frac{\hat{H}\phi}{\phi} $$ {#eq:vwk-local}
