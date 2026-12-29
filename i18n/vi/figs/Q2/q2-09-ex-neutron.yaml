@@ -1,0 +1,3 @@
+# The labels of figs/Q2/q2-09-ex-neutron.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'Simulated dots of a wave against the product of field and length, from 0 to 6 in units of 0.0001 tesla metre. The dots start at 1, fall to 0 at 1.2, are back at 1 at 2.4, and repeat this. They are at 0 at 3.6 and 6.0 and at 1 at 4.8.': 'Các chấm mô phỏng của một sóng theo tích của từ trường và độ dài, từ 0 đến 6 theo đơn vị 0,0001 tesla mét. Các chấm bắt đầu ở 1, giảm xuống 0 tại 1,2, trở lại 1 tại 2,4, rồi lặp lại như thế. Chúng ở 0 tại 3,6 và 6,0, và ở 1 tại 4,8.'

@@ -1799,3 +1799,48 @@
     vi: số mode dao động
   home: M3/06-small-oscillations/04-sml-molecule
   prerequisites: [zero-mode, normal-mode]
+- id: chasles-theorem
+  term:
+    en: Chasles's theorem
+    vi: định lí Chasles
+  home: M3/07-rigid-bodies/01-rgd-angular-velocity
+  prerequisites: [rigid-body, angular-velocity]
+- id: inertia-tensor
+  term:
+    en: inertia tensor
+    vi: tenxơ quán tính
+  home: M3/07-rigid-bodies/02-rgd-inertia-tensor
+  prerequisites: [moment-of-inertia, kinetic-energy, tensor-transformation-rule]
+- id: principal-moments-of-inertia
+  term:
+    en: principal moment of inertia
+    vi: mômen quán tính chính
+  forms:
+    en: [principal moments of inertia]
+    vi: [các mômen quán tính chính]
+  home: M3/07-rigid-bodies/03-rgd-principal-axes
+  prerequisites: [inertia-tensor, principal-axes-method]
+- id: inertia-ellipsoid
+  term:
+    en: ellipsoid of inertia
+    vi: elipxoit quán tính
+  home: M3/07-rigid-bodies/04-rgd-kinetic-energy
+  prerequisites: [principal-moments-of-inertia]
+- id: eulers-equations-of-motion
+  term:
+    en: Euler's equations
+    vi: các phương trình Euler
+  home: M3/07-rigid-bodies/05-rgd-euler-equations
+  prerequisites: [principal-moments-of-inertia, torque-angular-momentum-theorem]
+- id: intermediate-axis-theorem
+  term:
+    en: intermediate axis theorem
+    vi: định lí trục trung gian
+  home: M3/07-rigid-bodies/06-rgd-intermediate-axis
+  prerequisites: [eulers-equations-of-motion]
+- id: free-nutation
+  term:
+    en: free nutation
+    vi: chương động tự do
+  home: M3/07-rigid-bodies/07-rgd-free-top
+  prerequisites: [eulers-equations-of-motion, nutation]

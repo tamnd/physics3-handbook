@@ -18,7 +18,7 @@ Between the peaks the counts change slowly, bin by bin. These pairs did not come
 
 Not every pair of muons was kept. CERN chose events with two muons of opposite charge whose mass lay between \qty{0.3}{GeV} and \qty{300}{GeV}, from a stream that triggers for two muons had filled. The triggers favour some masses over others. So the heights of the peaks tell how often the triggers kept such pairs, not how often the collisions make the particles.
 
-How can the mass of a particle that leaves no track be read from its daughters? Why does a particle of a given mass decay into daughters of fixed energies? And what energy must a machine give its beams to make a particle of a given mass? This chapter answers these questions with the energy and the momentum of Chapter 8.
+How can the mass of a particle that leaves no track be read from its daughters? Why does a particle of a given mass decay into daughters of fixed energies? And what energy must a machine give its beams to make a particle of a given mass? This chapter answers these questions with the energy and the momentum of Chapter 8. It also derives the Compton shift in a few lines, and it ends with a lab that reads the masses of the J/ψ and the Z from the CMS events.
 
 The chapter uses the norm of the four-momentum (@eq:fvc-p-norm), its conservation (@der:fvc-conservation), the norm of a sum (@eq:fvc-pair-norm) and the relation of energy and momentum (@eq:emc-relation).
 
@@ -30,7 +30,10 @@ After this chapter you can:
 - show that the invariant mass of a system is at least the sum of the masses of its parts, and find the frame in which the system has no momentum;
 - find the energies and the momenta of the products of a two-body decay at rest;
 - carry a decay into a frame in which the parent moves, and find the range of the energies of the products;
-- compute the threshold energy of a reaction on a fixed target and in a collider, and explain why colliders reach higher masses.
+- compute the threshold energy of a reaction on a fixed target and in a collider, and explain why colliders reach higher masses;
+- derive the Compton formula from four-momenta and apply it to any target at rest;
+- relate the width of a peak to the lifetime of the particle, and tell it from the width that the detector adds;
+- find a peak in the CMS data, take off the background under it, and give its centre with an uncertainty from the counts.
 
 ## Are you ready?
 

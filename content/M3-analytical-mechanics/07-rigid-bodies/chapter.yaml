@@ -1,0 +1,8 @@
+title: Rigid bodies
+budget: 38
+concepts: [chasles-theorem, inertia-tensor, principal-moments-of-inertia, inertia-ellipsoid, eulers-equations-of-motion, intermediate-axis-theorem, free-nutation]
+figures: [m3-07-opening, m3-07-predict, m3-07-velocity, m3-07-disc, m3-07-axes, m3-07-ellipsoid, m3-07-exr-cube, m3-07-exr-square, m3-07-euler, m3-07-wobbles, m3-07-flip, m3-07-cones, m3-07-chandler, m3-07-window, m3-07-record]
+interactive: [rgd-tennis-racket, rgd-ellipsoid, rgd-free-top]
+sims: []
+data: [iers-eop]
+sources: [euler1765, chasles1830, poinsot1834, goldstein2002classical, landau1976, taylor2005, curtis2020, chandler1891, newcomb1892, mardesic2020, iers-eop20c04, petit2010, gross2015, staacks2018, phyphox-gyroscope, phyphox-sensors]

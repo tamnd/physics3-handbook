@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-09-two-filters.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'source': 'nguồn'
+'(a)~one filter on each side': '(a)~mỗi bên một bộ lọc'
+'(b)~two probabilities': '(b)~hai xác suất'
+'Picture a: a source in the middle sends one arrow to the left and one to the right. On each side stands a box with an arrow in it. The arrow n in the left box points up, and the arrow m in the right box is tilted by an angle. Picture b: two curves against the angle from 0 to 180 degrees. The red one rises from 0 to 0.5, the black one falls from 0.5 to 0. They meet at 0.25 at 90 degrees.': 'Hình a: một nguồn ở giữa gửi một mũi tên sang trái và một mũi tên sang phải. Mỗi bên có một hộp, trong hộp có một mũi tên. Mũi tên n trong hộp bên trái chỉ lên, còn mũi tên m trong hộp bên phải nghiêng đi một góc. Hình b: hai đường cong theo góc từ 0 đến 180 độ. Đường đỏ đi lên từ 0 đến 0,5, đường đen đi xuống từ 0,5 đến 0. Chúng gặp nhau ở 0,25 tại 90 độ.'

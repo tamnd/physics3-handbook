@@ -1193,3 +1193,91 @@
     en: [Pauli matrix]
   home: Q2/09-spin-one-half/02-spn-pauli
   prerequisites: [spinor, commutator-of-operators]
+- id: larmor-precession
+  term:
+    en: Larmor precession
+    vi: chuyển động tuế sai Larmor
+  forms:
+    en: [Larmor precessions]
+  home: Q2/09-spin-one-half/05-spn-field
+  prerequisites: [spinor, gyromagnetic-ratio]
+- id: triplet-state
+  term:
+    en: triplet state
+    vi: trạng thái triplet
+  forms:
+    en: [triplet states]
+  home: Q2/09-spin-one-half/07-spn-two-spins
+  prerequisites: [spinor, pauli-matrices]
+- id: singlet-state
+  term:
+    en: singlet state
+    vi: trạng thái singlet
+  forms:
+    en: [singlet states]
+  home: Q2/09-spin-one-half/07-spn-two-spins
+  prerequisites: [triplet-state]
+- id: identical-particles
+  term:
+    en: identical particles
+    vi: các hạt đồng nhất
+  forms:
+    en: [identical particle]
+  home: Q2/10-identical-particles/01-idp-no-labels
+  prerequisites: [wave-function]
+- id: boson
+  term:
+    en: boson
+    vi: boson
+  forms:
+    en: [bosons]
+  home: Q2/10-identical-particles/02-idp-two-signs
+  prerequisites: [identical-particles]
+- id: fermion
+  term:
+    en: fermion
+    vi: fermion
+  forms:
+    en: [fermions]
+  home: Q2/10-identical-particles/02-idp-two-signs
+  prerequisites: [identical-particles]
+- id: pauli-exclusion-principle
+  term:
+    en: Pauli exclusion principle
+    vi: nguyên lí loại trừ Pauli
+  forms:
+    en: [exclusion principle, Pauli principle]
+  home: Q2/10-identical-particles/03-idp-pauli
+  prerequisites: [fermion]
+- id: slater-determinant
+  term:
+    en: Slater determinant
+    vi: định thức Slater
+  forms:
+    en: [Slater determinants]
+  home: Q2/10-identical-particles/03-idp-pauli
+  prerequisites: [pauli-exclusion-principle]
+- id: exchange-interaction
+  term:
+    en: exchange interaction
+    vi: tương tác trao đổi
+  forms:
+    en: [exchange interactions]
+  home: Q2/10-identical-particles/05-idp-helium
+  prerequisites: [pauli-exclusion-principle]
+- id: effective-nuclear-charge
+  term:
+    en: effective nuclear charge
+    vi: điện tích hạt nhân hiệu dụng
+  forms:
+    en: [effective nuclear charges]
+  home: Q2/10-identical-particles/06-idp-screening
+  prerequisites: [pauli-exclusion-principle]
+- id: electron-configuration
+  term:
+    en: electron configuration
+    vi: cấu hình electron
+  forms:
+    en: [electron configurations]
+  home: Q2/10-identical-particles/06-idp-screening
+  prerequisites: [effective-nuclear-charge]
