@@ -10,7 +10,7 @@ Look at water that flows through a pipe with no leaks. A cross section is a flat
 $$ Q = A v . $$
 Its unit is m³/s, but taps and pumps often give $Q$ in litres per minute, where a litre is $10^{-3}\,\mathrm{m^3}$.
 
-Water hardly compresses. So the water that enters a length of pipe each second must leave it in that second, since it can neither pile up nor leak. So $Q$ is the same at every cross section. For two cross sections 1 and 2 of one pipe, this gives the **continuity equation** [@urone2022, Section 12.1]:
+Water hardly compresses. So the water that enters a length of pipe each second must leave it in that second, since it can neither pile up nor leak. Then $Q$ is the same at every cross section. For two cross sections 1 and 2 of one pipe, this gives the **continuity equation** [@urone2022, Section 12.1]:
 $$ A_1 v_1 = A_2 v_2 . $$ {#eq:flu-continuity}
 
 It holds for a steady flow of a liquid of one density, in a pipe with no leaks. The speed $v$ is the mean speed across the section, since water near the wall moves more slowly. Where the pipe is narrow, the water moves fast, and where it is wide, the water moves slowly. A gas is easy to squeeze, so the equation holds for a gas only while its density stays nearly the same.
