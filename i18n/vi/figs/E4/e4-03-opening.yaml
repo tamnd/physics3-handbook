@@ -1,0 +1,8 @@
+# The labels of figs/E4/e4-03-opening.py in Vietnamese.
+'(a) Three capacitors seen from the side, one above the other, each two horizontal sheets of the same length with a gap between them: in air at the top, in oil in the middle and in water at the bottom, the oil and the water shaded. Plus signs on the upper sheet count the charge, one for each 0.3 nanocoulomb: three spread along the sheet in air and nine in oil. In water three rows of nine are piled on the sheet and cut off by a zigzag break mark, with the note that 233 signs would be needed. Each capacitor is marked 9 volts. (b) A log scale of the charge from 0.1 to 100 nanocoulombs, with one dot for each capacitor at the height of its row: 0.90 nanocoulomb for air, 2.7 for oil and 70 for water, with the factors 1, 3 and 78 at the right.': '(a) Ba tụ điện nhìn từ bên cạnh, xếp chồng lên nhau, mỗi tụ là hai tấm nằm ngang dài bằng nhau với một khe giữa chúng: trong không khí ở trên cùng, trong dầu ở giữa và trong nước ở dưới cùng, dầu và nước được tô bóng. Các dấu cộng trên tấm phía trên đếm điện tích, mỗi dấu ứng với 0,3 nanôculông: ba dấu rải dọc tấm trong không khí và chín dấu trong dầu. Trong nước, ba hàng chín dấu chồng lên tấm và bị cắt bởi một dấu ngắt hình răng cưa, kèm ghi chú rằng cần tới 233 dấu. Mỗi tụ được ghi 9 vôn. (b) Một thang logarit của điện tích từ 0,1 đến 100 nanôculông, với một chấm cho mỗi tụ ở ngang hàng của nó: 0,90 nanôculông cho không khí, 2,7 cho dầu và 70 cho nước, với các thừa số 1, 3 và 78 ở bên phải.'
+'(a)~one plus sign for each 0.3 nC': '(a)~mỗi dấu cộng ứng với 0,3 nC'
+'(b)~the charge on a log scale': '(b)~điện tích trên thang logarit'
+'air': 'không khí'
+'oil': 'dầu'
+'water': 'nước'
+'233 signs': '233 dấu'

@@ -22,7 +22,7 @@ Ampère pictured the magnetism of iron in the 1820s as small currents that circl
 
 ## Where it goes
 
-Chapter 4 finds $\mathbf{B}$ from the vector potential, which gives the field of the bound currents of any magnet as a sum over its volume and its surface. Chapter 6 lets the field change with time, and the polarizability becomes a response that depends on frequency, so that the static 78 of water falls to the optical 1.78. The permeability of a metal falls in the same way, and a shield of iron becomes a shield of copper at high frequency. Chapter 11 uses the polarizability of a small sphere for the scattering of light, and gives the blue of the sky. The origin of the magnetization of iron, the exchange between the spins of its electrons, needs quantum mechanics and belongs to the volume on solids.
+Chapter 4 finds $\mathbf{B}$ from the vector potential, which gives the field of the bound currents of any magnet as a sum over its volume and its surface. Chapter 6 lets the field change with time, and the polarizability becomes a response that depends on frequency, so that the static 78 of water falls to the optical 1.78. The permeability of a metal falls in the same way, and a shield of iron becomes a shield of copper at high frequency. Chapter 11 uses the polarizability of a small sphere for the scattering of light, and gives the blue of the sky. The origin of the magnetization of iron, the exchange between the spins of its electrons, needs quantum mechanics and belongs to C1, the volume on solid state physics.
 
 ## Data
 

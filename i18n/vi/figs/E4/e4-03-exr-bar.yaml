@@ -1,0 +1,7 @@
+# The labels of figs/E4/e4-03-exr-bar.py in Vietnamese.
+'(a) A cylinder seen from the side, its axis vertical, with an accent arrow P pointing up inside it. Plus signs on the top face are marked plus P, minus signs on the bottom face are marked minus P, and the curved side carries none; the length L and the radius R are marked. (b) A graph of the factor 1 minus L over the square root of L squared plus 4 R squared against L over 2R on a log scale from 0.01 to 100. The curve starts near 1 for a thin disc on the left and falls to near 0 for a long bar on the right. A dashed level line at one third is marked for the sphere, and a dot on the curve at L equal to 2R is marked 0.293, a little below the line.': '(a) Một hình trụ nhìn từ bên cạnh, trục thẳng đứng, với một mũi tên màu nhấn P hướng lên bên trong. Các dấu cộng trên mặt đáy trên được ghi cộng P, các dấu trừ trên mặt đáy dưới được ghi trừ P, và mặt bên cong không có điện tích; chiều dài L và bán kính R được đánh dấu. (b) Đồ thị của thừa số 1 trừ L chia căn bậc hai của L bình phương cộng 4 R bình phương theo L chia 2R trên thang logarit từ 0,01 đến 100. Đường cong bắt đầu gần 1 với một đĩa mỏng ở bên trái và giảm tới gần 0 với một thanh dài ở bên phải. Một đường mức nét đứt ở một phần ba được ghi cho quả cầu, và một chấm trên đường cong tại L bằng 2R được ghi 0,293, hơi thấp hơn đường mức ấy.'
+'sphere': 'quả cầu'
+'thin disc': 'đĩa mỏng'
+'long bar': 'thanh dài'
+'(a)~the bound charge': '(a)~điện tích liên kết'
+'(b)~the factor of the field at the centre': '(b)~thừa số của điện trường ở tâm'

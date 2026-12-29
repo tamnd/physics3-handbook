@@ -1,0 +1,9 @@
+# The labels of figs/E4/e4-03-dielectric-sphere.py in Vietnamese.
+'(a) A shaded circle, the sphere, in a field that points up. Far from it the field lines are straight, upright and evenly spaced. The lines near the axis bend in toward the sphere and end on its lower half, crowded toward the bottom pole, and start again from its upper half, crowded toward the top pole; the outer lines bend round it. Inside, three straight upright lines, farther apart than the lines far away, carry the field 3/8 of E0. (b) The field inside in units of E0 against the relative permittivity from 1 to 100 on a log scale. All three curves start at 1. The accent curve for the sphere falls the slowest, the dashed curve for the cylinder lies below it, and the ink curve for the slab falls the fastest. Dotted lines mark glass at 6, where the sphere keeps 0.375, and water at 78, where it keeps less than 0.04.': '(a) Một hình tròn tô màu, quả cầu, đặt trong một trường hướng lên. Ở xa quả cầu, các đường sức điện thẳng, thẳng đứng và cách đều nhau. Các đường gần trục uốn vào phía quả cầu và kết thúc trên nửa dưới của nó, dày lên về phía cực dưới, rồi lại bắt đầu từ nửa trên, dày lên về phía cực trên; các đường ở ngoài uốn vòng quanh nó. Bên trong có ba đường thẳng đứng, thưa hơn các đường ở xa, mang trường bằng 3/8 của E0. (b) Trường bên trong, theo đơn vị E0, theo độ điện thẩm tương đối từ 1 đến 100 trên thang loga. Cả ba đường cong đều bắt đầu từ 1. Đường màu nhấn của quả cầu giảm chậm nhất, đường nét đứt của hình trụ nằm dưới nó, và đường màu mực của tấm phẳng giảm nhanh nhất. Các đường chấm đánh dấu thuỷ tinh ở 6, nơi quả cầu giữ lại 0,375, và nước ở 78, nơi nó giữ lại chưa đến 0,04.'
+'(a)~lines of $\mathbf{E}$': '(a)~đường sức của $\mathbf{E}$'
+'(b)~the field inside': '(b)~trường bên trong'
+'glass': 'thuỷ tinh'
+'water': 'nước'
+'sphere': 'quả cầu'
+'cylinder': 'hình trụ'
+'slab': 'tấm phẳng'

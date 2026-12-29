@@ -1,0 +1,6 @@
+# The labels of figs/E4/e4-03-clausius-mossotti.py in Vietnamese.
+'A plot on log scales of epsilon r minus 1, from 10 to the minus 5 to 100, against x, from 10 to the minus 5 to 10. A dashed straight line, 3x, rises across the plot. The solid accent curve, 3x over 1 minus x, lies on the dashed line for small x, bends up away from it above x of about 0.1, and shoots up along a dotted vertical line at x = 1. The region beyond x = 1 is shaded and marked no answer. Dots on the curve near its bottom left mark helium and argon gas, and a dot on the curve at x = 0.29 marks liquid CCl4, above the dashed line. A hollow point for liquid water sits in the shaded region at x = 4.1.': 'Đồ thị theo thang loga của epsilon r trừ 1, từ 10 mũ trừ 5 đến 100, theo x, từ 10 mũ trừ 5 đến 10. Một đường thẳng nét đứt, 3x, đi lên băng qua đồ thị. Đường cong liền màu nhấn, 3x chia 1 trừ x, nằm trùng đường nét đứt khi x nhỏ, uốn lên tách khỏi nó khi x lớn hơn khoảng 0,1, và vọt lên dọc một đường chấm thẳng đứng ở x = 1. Vùng bên phải x = 1 được tô màu và ghi là vô nghiệm. Các chấm trên đường cong gần góc dưới bên trái đánh dấu khí heli và argon, và một chấm trên đường cong ở x = 0,29 đánh dấu CCl4 lỏng, nằm trên đường nét đứt. Một điểm rỗng cho nước lỏng nằm trong vùng tô màu ở x = 4,1.'
+'helium': 'heli'
+'argon': 'argon'
+'water': 'nước'
+'no answer': 'vô nghiệm'

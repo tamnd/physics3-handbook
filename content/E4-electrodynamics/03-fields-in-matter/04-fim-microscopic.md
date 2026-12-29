@@ -63,7 +63,7 @@ Apply @eq:fim-clausius-mossotti with @eq:fim-debye to liquid water at \qty{25}{�
 
 *Estimate.* The turning part at \qty{100}{째C} was \qty{56}{cm^3/mol}, and it grows as $1/T$, so at \qty{25}{째C} it is near \qty{70}{cm^3/mol}. That is four times the molar volume.
 
-*Solution.* The turning part is $N_\mathrm{A}p^2/(9\varepsilon_0k_\mathrm{B}T) = \qty{69.9}{cm^3/mol}$, and the total is \qty{73.8}{cm^3/mol}. So $n\alpha_\text{eff}/3\varepsilon_0 = 73.8/18.07 = 4.09$. The left side of @eq:fim-clausius-mossotti cannot exceed 1 for any positive $\varepsilon_\mathrm{r}$, so the relation has no answer.
+*Solution.* The turning part is $N_\mathrm{A}p^2/(9\varepsilon_0k_\mathrm{B}T) = \qty{69.9}{cm^3/mol}$, and the total is \qty{73.8}{cm^3/mol}. So $n\alpha_\text{eff}/3\varepsilon_0 = 73.81/18.07 = 4.085$. The left side of @eq:fim-clausius-mossotti cannot exceed 1 for any positive $\varepsilon_\mathrm{r}$, so the relation has no answer.
 
 *Check.* As $x$ grows toward 1, $\varepsilon_\mathrm{r}$ grows without bound. The relation says that water should polarize itself with no field at all, like a ferroelectric. Water does not, so the local field of Lorentz must be wrong for water.
 :::
@@ -77,7 +77,7 @@ The data set `malmberg-water` gives the permittivity of water from 0 to \qty{100
 The product $\varepsilon_\mathrm{r}T$ shows it. A pure $1/T$ law would hold it constant, and it falls by 13 % from 0 to \qty{99}{째C}. The density falls by 4 % over the same range [@haynes2016]. The rest is the net of hydrogen bonds, which loosens as the water warms, so that the factor $g$ falls. @exr:fim-water-fit asks you to fit the data yourself.
 
 ::: figure fig:fim-water {fig=e4-03-water width=1}
-The static permittivity of water from 0 to \qty{100}{째C} [@malmberg1956]. (a) The measured points every \qty{5}{째C} and the fit $a + b/T$ with $a = -31.6$ and $b = \qty{32700}{K}$; the misfit, at most 0.47, is drawn ten times larger below. (b) The product $\varepsilon_\mathrm{r}T$, which a turning part in $1/T$ with a positive constant would hold almost level: it falls from \qty{23960}{K} to \qty{20840}{K}.
+The static permittivity of water from 0 to \qty{100}{째C} [@malmberg1956]. (a) The measured points every \qty{5}{째C} and the fit $a + b/T$ with $a = -31.6$ and $b = \qty{32700}{K}$; the misfit, at most 0.47, is drawn ten times larger below. (b) The product $\varepsilon_\mathrm{r}T$, which a turning part in $1/T$ with a positive constant would hold almost level: it falls from \qty{23960}{K} to \qty{20830}{K}.
 :::
 
 Turning takes time. A water molecule needs about ten picoseconds to follow a field, so above a few tens of gigahertz the turning part fades and only the electrons and the nuclei follow. At the frequency of light, the permittivity of water is $1.333^2 = 1.78$, the square of its refractive index. Chapter 6 follows the permittivity from the static value to the optical one, and a microwave oven works in between.
