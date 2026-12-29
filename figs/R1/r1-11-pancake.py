@@ -3,7 +3,7 @@
 (a) A charge at rest: 16 field lines at equal angles, 22.5 degrees apart. (b) The same charge moving to the right at
 0.9c, gamma = 2.29, at the moment it passes the centre. Each line keeps its place across the motion and comes closer
 to the charge along it by 1/gamma, so a line at the angle a in (a) points at atan(gamma tan a) in (b): the line at
-22.5 degrees turns to 43.5 and the one at 67.5 to 79.7. On the dashed circle, the arrows give the size of the field
+22.5 degrees turns to 43.5 and the one at 67.5 to 79.8. On the dashed circle, the arrows give the size of the field
 by eq:emr-moving-charge: across the motion gamma = 2.29 times the field at rest E_0, along it 1/gamma^2 = 0.19 times.
 """
 
@@ -29,7 +29,7 @@ def size(theta: float, beta: float) -> float:
 
 assert abs(G - 2.294) < 0.001
 assert abs(math.degrees(turned(math.radians(22.5), G)) - 43.5) < 0.05
-assert abs(math.degrees(turned(math.radians(67.5), G)) - 79.7) < 0.05
+assert abs(math.degrees(turned(math.radians(67.5), G)) - 79.8) < 0.05
 assert abs(size(math.pi / 2, BETA) - G) < 1e-12 and abs(size(0.0, BETA) - 1 / G ** 2) < 1e-12
 assert abs(1 / G ** 2 - 0.19) < 0.001
 
