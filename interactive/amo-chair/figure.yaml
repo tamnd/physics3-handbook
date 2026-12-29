@@ -1,0 +1,129 @@
+# S15, chapter 12, fig:amo-chair (05-amo-chair-lab.md, lab:amo-chair; eq:amo-conservation of 02, eq:amo-krot of 03).
+# A person sits on a swivel chair with a bottle in each hand, and pulls the bottles in or pushes them out. No outside
+# net torque acts about the axis of the chair, so L stays the same. The reader sets r, the distance of each hand (and
+# bottle) from the axis, from CH_R_IN = 0.20 m (arms in) to CH_R_OUT = 0.70 m (arms out), the range of the arm model,
+# and a switch: no bottles (0) or one in each hand (1). The model is chair_i of figs/S15/_s15_12d.py:
+#   I = CH_I0 + CH_DI_ARMS (r^2 - r_in^2) / (r_out^2 - r_in^2) + 2 CH_M r^2,
+# with CH_I0 = 3.0 kg m^2 (person and chair, arms in, no bottles), CH_DI_ARMS = 1.2 kg m^2 (more with the arms out),
+# CH_M = 0.52 kg (one bottle). The arm term is a simple interpolation in step with r^2, 0 at r_in and 1.2 kg m^2 at
+# r_out; the bottle term is left out with no bottles. Each setting of the switch is its own run, which starts at
+# CH_W0 = 1.50 rad/s with the arms out, so L = I(r_out) x 1.50 rad/s: 7.0644 kg m^2/s with bottles, 6.30 without.
+# Then omega = L / I (eq:amo-conservation) and K_rot = L^2 / (2 I) (eq:amo-krot), so K_rot I = L^2 / 2 at every r.
+# Friction in the bearing of the chair is left out (the simulated readings of the lab have it; here L is exact).
+# The play button turns the top view at the current omega, at the true rate. The start is the still
+# figs/S15/s15-12-chair.py, panel (a); the two states of the lab with bottles: I 4.71 -> 3.04 kg m^2,
+# omega 1.50 -> 2.32 rad/s, L 7.06 kg m^2/s, K_rot 5.30 -> 8.20 J (the text rounds all to 2 decimals).
+inputs:
+  - key: r
+    label:
+      en: "Distance of each hand and bottle from the axis, <var>r</var> (m): 0.70 with the arms out, 0.20 with the arms in"
+      vi: "Khoảng cách từ mỗi bàn tay và chai tới trục quay, <var>r</var> (m): 0,70 khi dang tay, 0,20 khi khép tay"
+    min: 0.2
+    max: 0.7
+    step: 0.01
+    start: 0.7
+  - key: b
+    label:
+      en: "Bottles: none (0) or one in each hand (1)"
+      vi: "Chai: không có (0) hay mỗi tay một chai (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: r
+    label:
+      en: "Distance of each hand from the axis, <var>r</var>"
+      vi: "Khoảng cách từ mỗi bàn tay tới trục quay, <var>r</var>"
+    unit: "m"
+    digits: 2
+  - key: Ia
+    label:
+      en: "Moment of inertia added by the arms (0 with the arms in)"
+      vi: "Phần mômen quán tính do hai tay (bằng 0 khi khép tay)"
+    unit: "kg m²"
+    digits: 2
+  - key: Ib
+    label:
+      en: "Moment of inertia of the two bottles, 2<var>m</var><var>r</var><sup>2</sup>"
+      vi: "Mômen quán tính của hai chai, 2<var>m</var><var>r</var><sup>2</sup>"
+    unit: "kg m²"
+    digits: 2
+  - key: I
+    label:
+      en: "Moment of inertia of person, chair and bottles, <var>I</var>"
+      vi: "Mômen quán tính của người, ghế và chai, <var>I</var>"
+    unit: "kg m²"
+    digits: 2
+  - key: w
+    label:
+      en: "Angular velocity, <var>ω</var> = <var>L</var>/<var>I</var>"
+      vi: "Vận tốc góc, <var>ω</var> = <var>L</var>/<var>I</var>"
+    unit: "rad/s"
+    digits: 2
+  - key: f
+    label:
+      en: "Factor by which <var>ω</var> grew from the arms out, <var>ω</var>/(1.50 rad/s)"
+      vi: "Số lần <var>ω</var> tăng so với khi dang tay, <var>ω</var>/(1,50 rad/s)"
+    unit: ""
+    digits: 2
+  - key: L
+    label:
+      en: "Angular momentum, the same at every <var>r</var>: <var>L</var> = <var>I</var><var>ω</var>"
+      vi: "Mômen động lượng, như nhau ở mọi <var>r</var>: <var>L</var> = <var>I</var><var>ω</var>"
+    unit: "kg m²/s"
+    digits: 2
+  - key: K
+    label:
+      en: "Rotational kinetic energy, <var>K</var><sub>rot</sub> = <var>L</var><sup>2</sup>/(2<var>I</var>)"
+      vi: "Động năng quay, <var>K</var><sub>rot</sub> = <var>L</var><sup>2</sup>/(2<var>I</var>)"
+    unit: "J"
+    digits: 2
+  - key: KI
+    label:
+      en: "The same at every <var>r</var>: <var>K</var><sub>rot</sub> × <var>I</var> = <var>L</var><sup>2</sup>/2"
+      vi: "Như nhau ở mọi <var>r</var>: <var>K</var><sub>rot</sub> × <var>I</var> = <var>L</var><sup>2</sup>/2"
+    unit: "J kg m²"
+    digits: 2
+# The say tells three places of the hands apart (all the way out at 0.70 m, all the way in at 0.20 m, between), with
+# bottles and without. Every number in a say is a value of the model.
+say:
+  out:
+    en: "Arms out, the bottles {r} m from the axis: I = {I} kg m² and ω = {w} rad/s. Pull the bottles in: I falls, ω grows, and L stays {L} kg m²/s."
+    vi: "Khi dang tay, hai chai cách trục quay {r} m: I = {I} kg m² và ω = {w} rad/s. Hãy kéo hai chai vào: I giảm, ω tăng, còn L vẫn là {L} kg m²/s."
+  mid:
+    en: "The bottles came in to {r} m. I fell to {I} kg m², so ω grew {f} times, to {w} rad/s. L stays {L} kg m²/s. K_rot grew to {K} J, because the arms did work. Push the bottles out, and the chair slows."
+    vi: "Hai chai đã vào tới {r} m. I giảm còn {I} kg m², nên ω tăng gấp {f} lần, lên {w} rad/s. L vẫn là {L} kg m²/s. K_rot tăng lên {K} J, vì hai tay đã thực hiện công. Hãy đẩy hai chai ra, và ghế quay chậm lại."
+  in:
+    en: "Arms in, the bottles {r} m from the axis. I fell to {I} kg m², so ω grew {f} times, to {w} rad/s. L stays {L} kg m²/s. K_rot grew to {K} J, because the arms did work. Push the bottles out, and the chair slows."
+    vi: "Khi khép tay, hai chai cách trục quay {r} m. I giảm còn {I} kg m², nên ω tăng gấp {f} lần, lên {w} rad/s. L vẫn là {L} kg m²/s. K_rot tăng lên {K} J, vì hai tay đã thực hiện công. Hãy đẩy hai chai ra, và ghế quay chậm lại."
+  out0:
+    en: "No bottles, arms out, the hands {r} m from the axis: I = {I} kg m² and ω = {w} rad/s. Pull the arms in: I falls, ω grows, and L stays {L} kg m²/s."
+    vi: "Không cầm chai, khi dang tay, hai bàn tay cách trục quay {r} m: I = {I} kg m² và ω = {w} rad/s. Hãy khép tay lại: I giảm, ω tăng, còn L vẫn là {L} kg m²/s."
+  mid0:
+    en: "No bottles: the hands came in to {r} m. The arms alone made I fall to {I} kg m², so ω grew {f} times, to {w} rad/s. L stays {L} kg m²/s. K_rot grew to {K} J, because the arms did work."
+    vi: "Không cầm chai: hai bàn tay đã vào tới {r} m. Riêng hai tay đã làm I giảm còn {I} kg m², nên ω tăng gấp {f} lần, lên {w} rad/s. L vẫn là {L} kg m²/s. K_rot tăng lên {K} J, vì hai tay đã thực hiện công."
+  in0:
+    en: "No bottles, arms in: the arms alone made I fall to {I} kg m², so ω grew {f} times, to {w} rad/s. L stays {L} kg m²/s. K_rot grew to {K} J, because the arms did work. Push the arms out, and the chair slows."
+    vi: "Không cầm chai, khi khép tay: riêng hai tay đã làm I giảm còn {I} kg m², nên ω tăng gấp {f} lần, lên {w} rad/s. L vẫn là {L} kg m²/s. K_rot tăng lên {K} J, vì hai tay đã thực hiện công. Hãy dang tay ra, và ghế quay chậm lại."
+checks:
+  # the start, arms and bottles out, the still (a): I 4.71 kg m^2, omega 1.50 rad/s, L 7.06 kg m^2/s, K_rot 5.30 J
+  - in: {}
+    out: {r: 0.7, Ia: 1.2, Ib: 0.5096, I: 4.7096, w: 1.5, f: 1.0, L: 7.0644, K: 5.2983, KI: 24.95287368, say: out}
+  # arms and bottles in, the still (b): I 3.04 kg m^2, omega 2.32 rad/s, L 7.06 kg m^2/s, K_rot 8.20 J
+  - in: {r: 0.2}
+    out: {r: 0.2, Ia: 0.0, Ib: 0.0416, I: 3.0416, w: 2.3225933719095213, f: 1.5483955812730141, L: 7.0644, K: 8.203864308258812, KI: 24.95287368, say: in}
+  # between: L and K_rot I stay the same at every r
+  - in: {r: 0.6}
+    out: {I: 4.227733333333333, w: 1.670966317648543, L: 7.0644, K: 5.9021872271981835, KI: 24.95287368, say: mid}
+  - in: {r: 0.45}
+    out: {Ia: 0.4333333333333334, Ib: 0.2106, I: 3.6439333333333335, w: 1.9386743262774657, L: 7.0644, K: 6.847785455277264, KI: 24.95287368, say: mid}
+  - in: {r: 0.21}
+    out: {I: 3.0567973333333334, w: 2.311046245351344, L: 7.0644, K: 8.163077547830015, KI: 24.95287368, say: mid}
+  # no bottles, a run of its own from 1.50 rad/s: I 4.20 -> 3.00 kg m^2, omega 1.50 -> 2.10 rad/s, the ratio 1.40
+  - in: {b: 0}
+    out: {Ib: 0.0, I: 4.2, w: 1.5, L: 6.3, K: 4.725, KI: 19.845, say: out0}
+  - in: {b: 0, r: 0.45}
+    out: {I: 3.4333333333333336, w: 1.8349514563106797, L: 6.3, K: 5.780097087378642, KI: 19.845, say: mid0}
+  - in: {b: 0, r: 0.2}
+    out: {I: 3.0, w: 2.1, f: 1.4, L: 6.3, K: 6.615, KI: 19.845, say: in0}

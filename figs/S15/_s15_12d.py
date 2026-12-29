@@ -162,6 +162,62 @@ LAB_WMAX = max(LAB_TRACE)
 LAB_FRIC = CH_TAU_F * (CH_PULL + 0.2) / CH_L
 
 
+# ------------------------------------------------------------------------------------------- the printed numbers
+# sec:amo-chair-lab, "The phone on your lap": a tilt of 10 degrees reads omega cos 10 deg; friction in 0.8 s
+assert s(100 * (1 - math.cos(math.radians(10))), ".1f") == "1.5"
+assert s(100 * LAB_FRIC, ".0f") == "1"
+# "The arms move too"
+assert (s(CH_B_OUT, ".2f"), s(CH_B_IN, ".3f"), s(CH_B_OUT - CH_B_IN, ".2f")) == ("0.51", "0.042", "0.47")
+assert s(ARM_M / CH_M, ".1f") == "6.7" and s(_arm_out - _arm_in, ".1f") == "1.2" and CH_DI_ARMS > 2 * 0.47
+assert s(CH_K1, ".2f") == "1.55" and s(MTH_NAIVE, ".2f") == "0.81"
+assert s((0.51 - 1.55 * 0.042) / (1.55 - 1), ".2f") == "0.81"          # from the printed numbers
+assert s(CH_K1 - CH_K0, ".2f") == "0.15"
+assert (s(MTH_ERR1, ".2f"), s(MTH_ERR0, ".2f"), s(MTH_ERR3, ".2f"), s(MTH_ERRD, ".2f")) == ("0.06", "0.06", "0.04",
+                                                                                              "0.05")
+assert abs(MTH_SHARE - 1 / 3) < 0.02 and abs(MTH_SHARE10 - 1 / 5) < 0.025
+# the lab: a turn in 4 s is near the start rates; a turn in 2 s is the most the safety box allows
+assert 1.4 < 2 * math.pi / 4 < 1.6 + 0.01 and LAB_WMAX < 2 * math.pi / 2 and CH_W_IN < 2 * math.pi / 2
+# "Results", tbl:amo-lab-readings
+LAB_TABLE = (("1.56", "2.26", "1.45"), ("1.53", "2.26", "1.48"), ("1.38", "2.17", "1.57"),
+             ("1.32", "1.83", "1.39"), ("1.39", "1.91", "1.37"), ("1.40", "2.03", "1.45"))
+assert tuple((s(a, ".2f"), s(b, ".2f"), ratio_txt(a, b)) for a, b in LAB_WITH + LAB_WITHOUT) == LAB_TABLE
+assert (s(LAB_K1, ".2f"), s(LAB_K0, ".2f"), s(LAB_K1 - LAB_K0, ".2f")) == ("1.50", "1.40", "0.10")
+assert s(LAB_I, ".1f") == "4.5" and s((0.51 - 1.50 * 0.042) / 0.10, ".1f") == "4.5"
+assert s(LAB_NAIVE, ".2f") == "0.89" and s((0.51 - 1.50 * 0.042) / 0.50, ".2f") == "0.89"
+assert min(LAB_W0S) >= 1.4 and max(LAB_W0S) <= 1.6
+# "What the lab shows": the difference 0.10 good to 0.05, I good to about a half: 4.5 +- 2.2, about 2 to 7
+LAB_SHARE = MTH_ERRD / (LAB_K1 - LAB_K0)
+assert abs(LAB_SHARE - 0.5) < 0.03 and round(LAB_I * (1 - LAB_SHARE)) == 2 and round(LAB_I * (1 + LAB_SHARE)) == 7
+assert LAB_I * (1 - LAB_SHARE) < CH_I0 < LAB_I * (1 + LAB_SHARE) and LAB_NAIVE < LAB_I * (1 - LAB_SHARE)
+# friction lowers each ratio by about LAB_FRIC, and the difference by far less
+_f1 = CH_TAU_F * (CH_PULL + 0.2)
+_bias1 = CH_K1 * _f1 / (CH_I_OUT * CH_W0)
+_bias0 = CH_K0 * _f1 / (chair_i(CH_R_OUT, False) * CH_W0)
+assert 0.01 < _bias1 < 0.02 and abs(_bias1 - _bias0) < 0.002
+# the energy, from the printed numbers: L = 4.71 x 1.50 = 7.06; K = L^2/(2 I)
+assert (s(CH_I_OUT, ".2f"), s(CH_I_IN, ".2f"), s(CH_L, ".2f"), s(CH_W_IN, ".2f")) == ("4.71", "3.04", "7.06", "2.32")
+assert s(7.06 ** 2 / (2 * 4.71), ".1f") == "5.3" and s(7.06 ** 2 / (2 * 3.04), ".1f") == "8.2"
+assert s(CH_K_OUT, ".1f") == "5.3" and s(CH_K_IN, ".1f") == "8.2" and s(CH_WORK, ".1f") == "2.9"
+
+# chk:amo-chair-lab
+CHK_LAB = {
+    2: (s(2.20 / 1.48, ".2f"), s(1.48 / 2.20, ".3f")),     # the ratio; I_after / I_before = w_before / w_after
+    3: s(2 * 0.52 * (0.70 ** 2 - 0.20 ** 2), ".2f"),        # kg m^2
+    5: s(2.3 / 1.5, ".2f"),                                  # K = L w / 2 with L the same
+}
+assert CHK_LAB == {2: ("1.49", "0.673"), 3: "0.47", 5: "1.53"}
+
+
+# the quick tests of sec:amo-misconceptions
+MIS = {
+    "torque": (s(0.40 * 5.0, ".1f"), 0.0),                   # L in kg m^2/s; no torque is needed
+    "star": s(30 * 86400 / 100 ** 2, ".0f"),                 # s: I falls to 1/10 000, so T does too
+    "wheels": (s(6.0 ** 2 / (2 * 0.50), ".0f"), s(6.0 ** 2 / (2 * 2.0), ".1f")),   # J
+    "pellet": s(2.0e-3 * 150 * 0.80, ".2f"),                 # kg m^2/s
+}
+assert MIS == {"torque": ("2.0", 0.0), "star": "259", "wheels": ("36", "9.0"), "pellet": "0.24"}
+
+
 if __name__ == "__main__":
     print(f"model: B_out {CH_B_OUT:.4f}, B_in {CH_B_IN:.4f}, I_out {CH_I_OUT:.4f}, I_in {CH_I_IN:.4f}, "
           f"L {CH_L:.4f}, w_in {CH_W_IN:.4f}, K {CH_K_OUT:.3f} -> {CH_K_IN:.3f} J, work {CH_WORK:.3f} J")

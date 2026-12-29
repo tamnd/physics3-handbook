@@ -55,7 +55,7 @@ def chair_and_person(c, arms):
     c.path([(0.03, 0.60), (0.17, 0.60), (0.17, 0.625), (0.03, 0.625)], color="ink", width=style.CTRL,
            closed=True, fill="ink")                                            # the phone, flat on a knee
     c.path([(0.10, 0.625), (0.10, 0.88)], color="accent", width=style.AXIS, arrow="->")
-    c.label((0.10, 0.88), "z", pos="right", gap=2)
+    c.label((0.10, 0.80), "z", pos="left", gap=2)
     c.text((0.19, 0.58), "phone", pos="right")
     r = CH_R_OUT if arms == "out" else CH_R_IN
     for sx in (-1, 1):

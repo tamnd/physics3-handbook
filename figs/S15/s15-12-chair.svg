@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.32pt" height="162.35pt" viewBox="0 0 322.32 162.35">
 <!-- figure s15-12-chair from figs/S15/s15-12-chair.py, function chair_still; fig:amo-chair -->
-<metadata id="m3-figure">{"name": "s15-12-chair", "source": "figs/S15/s15-12-chair.py", "function": "chair_still", "labels": ["fig:amo-chair"], "sha256": "6ddd5ffb7fda30c374c8c4dc87f76094062666cd25add715013988664f676a45", "alt": "Two drawings of a person on a swivel chair, seen from the front. The chair has a base on small wheels, a column, a seat and a back. The person sits upright with the feet off the floor. A phone lies flat on one knee, and an arrow from it points straight up, marked z. A dashed upright line through the column and the head is the axis of the chair, and a curved arrow round its top shows a counterclockwise turn seen from above. (a) Arms out: the arms reach straight out to the sides, with a bottle in each hand. A line from the axis to one bottle is marked r = 0.70 m. (b) Arms in: the elbows are bent, and the bottles are at the chest. The line from the axis to one bottle is marked r = 0.20 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-12-chair", "source": "figs/S15/s15-12-chair.py", "function": "chair_still", "labels": ["fig:amo-chair"], "sha256": "e3c514c3d64fa184ff88dcd66528132b7cc2681446dedbc9d60ec9d4f492869c", "alt": "Two drawings of a person on a swivel chair, seen from the front. The chair has a base on small wheels, a column, a seat and a back. The person sits upright with the feet off the floor. A phone lies flat on one knee, and an arrow from it points straight up, marked z. A dashed upright line through the column and the head is the axis of the chair, and a curved arrow round its top shows a counterclockwise turn seen from above. (a) Arms out: the arms reach straight out to the sides, with a bottle in each hand. A line from the axis to one bottle is marked r = 0.70 m. (b) Arms in: the elbows are bent, and the bottles are at the chest. The line from the axis to one bottle is marked r = 0.20 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -277,7 +277,7 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(-0.996, 0, 0, 0.996, 78.883, 30.701)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.996, 0, 0, -0.996, 125.363, 30.701)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="86.249" y="68.572"/>
+<use xlink:href="#glyph-0-0" x="74.877" y="74.839"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="93.477" y="92.177"/>
@@ -406,7 +406,7 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(-0.996, 0, 0, 0.996, 250.996, 30.701)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.996, 0, 0, -0.996, 258.401, 30.701)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="258.362" y="68.572"/>
+<use xlink:href="#glyph-0-0" x="246.99" y="74.839"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="265.589" y="92.177"/>
