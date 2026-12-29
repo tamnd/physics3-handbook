@@ -1,0 +1,13 @@
+key: harrison2020
+type: article
+authors: [R. Giles Harrison]
+title: "Behind the curve: a comparison of historical sources for the Carnegie curve of the global atmospheric electric circuit"
+journal: History of Geo- and Space Sciences
+volume: 11
+number: 2
+year: 2020
+pages: "207-213"
+doi: 10.5194/hgss-11-207-2020
+url: https://hgss.copernicus.org/articles/11/207/2020/
+open: true
+note: Compares the published harmonic fits of the daily curve of the fair-weather field measured over the oceans by the Carnegie, for cruises IV to VI (1915 to 1921) and cruise VII (1928 to 1929), and fits the original hourly values again. Table 2 gives the coefficients in V/m; open access under CC BY 4.0. Data set data/E4/carnegie-curve.
