@@ -1,7 +1,7 @@
 ---
 title: Cùng nhau hay tránh nhau
 source: content/Q2-quantum-mechanics/10-identical-particles/04-idp-bunching.md
-source_hash: "58e27192"
+source_hash: "8c38fe41"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Khi nào bạn được quên cái dấu? Hãy nhìn $x_{ab}$. Nếu hai sóng $
 Có thể thấy hiệu ứng này với các hạt tự do, không có hộp không? Năm 2007, một nhóm ở Amsterdam và Orsay đã làm được điều đó với hai loại heli [@jeltes2007]. Hai khối khí có gần như cùng nhiệt độ và cùng kích thước. Chỉ có họ hạt là khác nhau.
 
 ::: experiment xp:idp-falling (Những cặp nguyên tử rơi)
-Một cái bẫy từ giữ một đám mây khoảng 70 000 nguyên tử heli ở nửa phần triệu kelvin. Đám mây dài và mảnh, và từ trên xuống dưới, độ lớn rms của nó chỉ là $s = \qty{12}{\micro m}$. Người ta tắt bẫy, và các nguyên tử rơi xuống. Trên một máy đếm ở phía dưới $\qty{63}{cm}$, mỗi nguyên tử đếm được cho biết vị trí và thời điểm của nó. Khi đến nơi, đám mây là một quả cầu mềm, to vài xentimét. Các nhà vật lí lấy mọi cặp nguyên tử và đo xem hai nguyên tử của cặp đến cách nhau bao xa. Rồi họ so số cặp ấy với số cặp mà sự ngẫu nhiên sẽ cho. Họ làm như thế với khoảng 1000 đám mây heli 4 và 1000 đám mây heli 3.
+Một cái bẫy từ giữ một đám mây khoảng 70 000 nguyên tử heli ở nửa phần triệu kelvin. Đám mây dài và mảnh, và từ trên xuống dưới, độ lớn rms của nó chỉ là $s = \qty{12}{\micro m}$. Người ta tắt bẫy, và các nguyên tử rơi xuống. Trên một máy đếm ở phía dưới $\qty{63}{cm}$, mỗi nguyên tử đếm được cho biết vị trí và thời điểm của nó. Khi đến nơi, đám mây là một quả cầu mềm, to vài xentimét. Các nhà vật lí lấy mọi cặp nguyên tử và đo xem hai nguyên tử của cặp đến cách nhau bao xa. Rồi họ so số cặp ấy với số cặp mà sự ngẫu nhiên sẽ cho. Họ làm như thế với khoảng 1000 đám mây heli 4 và 1000 đám mây heli 3 [@jeltes2007].
 :::
 
 ::: figure fig:idp-falling {fig=q2-10-falling width=1}

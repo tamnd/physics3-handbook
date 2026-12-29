@@ -53,7 +53,7 @@ When may you forget the sign? Look at $x_{ab}$. If the waves $a$ and $b$ do not 
 Can you see the effect with free particles, without a box? A group in Amsterdam and Orsay did it in 2007 with the two kinds of helium [@jeltes2007]. The two gases had almost the same temperature and the same size. Only the family was different.
 
 ::: experiment xp:idp-falling (Pairs of falling atoms)
-A magnetic trap holds a cloud of about 70 000 helium atoms at half a millionth of a kelvin. The cloud is long and thin, and from top to bottom its rms size is only $s = \qty{12}{\micro m}$. The trap is switched off, and the atoms fall. On a detector $\qty{63}{cm}$ below, each atom that is counted gives its place and its time. The cloud arrives as a big soft ball of a few centimetres. The physicists took all pairs of atoms and measured how far apart the two landed. Then they compared the number of pairs with the number that chance would give. They did this with about 1000 clouds of helium 4 and 1000 clouds of helium 3.
+A magnetic trap holds a cloud of about 70 000 helium atoms at half a millionth of a kelvin. The cloud is long and thin, and from top to bottom its rms size is only $s = \qty{12}{\micro m}$. The trap is switched off, and the atoms fall. On a detector $\qty{63}{cm}$ below, each atom that is counted gives its place and its time. The cloud arrives as a big soft ball of a few centimetres. The physicists took all pairs of atoms and measured how far apart the two landed. Then they compared the number of pairs with the number that chance would give. They did this with about 1000 clouds of helium 4 and 1000 clouds of helium 3 [@jeltes2007].
 :::
 
 ::: figure fig:idp-falling {fig=q2-10-falling width=1}
