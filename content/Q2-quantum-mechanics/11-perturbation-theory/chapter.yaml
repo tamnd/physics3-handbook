@@ -1,5 +1,5 @@
 title: Time-independent perturbation theory
-budget: 42
+budget: 44
 concepts: [perturbation-theory, stark-effect, spin-orbit-coupling, fine-structure]
 figures: [q2-11-opening, q2-11-step, q2-11-step-error, q2-11-orders, q2-11-bump, q2-11-neighbours, q2-11-push, q2-11-cloud, q2-11-quartic, q2-11-divergence, q2-11-drum, q2-11-block, q2-11-stark-levels, q2-11-stark-clouds, q2-11-inner-field, q2-11-fine-tree, q2-11-red-line, q2-11-zeeman, q2-11-lab-rests, q2-11-ex-bump, q2-11-ex-cross, q2-11-ex-terms, q2-11-ex-map, q2-11-ex-fan, q2-11-ex-lines, q2-11-ex-sodium]
 sims: []

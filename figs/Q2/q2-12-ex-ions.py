@@ -24,7 +24,7 @@ ALT = ("The error in electronvolts against the nuclear charge from 2 to 8. The d
 @figure("q2-12-ex-ions", size=(0.85 * FULL, 2.4), alt=ALT)
 def ions(c):
     f = ph.Frame(c, (1.5, 8.5), (0, 3), box=(0, 0, 7.6, 3.6))
-    f.axes("Z", "", "", "eV", xticks=range(2, 9), yticks=(0, 0.5, 1, 1.5, 2, 2.5, 3), over=(0.25, 0.2))
+    f.axes("Z", "", r"\Delta E", "eV", xticks=range(2, 9), yticks=(0, 0.5, 1, 1.5, 2, 2.5, 3), over=(0.25, 0.2))
     for (z, g), name in zip(GAP.items(), NAMES, strict=True):
         c.point(f(z, g), color="accent")
         c.label(f(z, g), name, pos="above", gap=4)
