@@ -38,7 +38,9 @@ def chain(a, b):
         a.path(f.pts(clip(k * np.cos(th)), clip(k * (0.9 * np.cos(th) + c * np.sin(th)))), color="muted",
                width=style.CTRL, dash="dashed")
     for x, y in PTS:
-        f.point(float(clip(x)), float(clip(y)), r=0.5, color="ink")
+        if abs(x) > 3.5 or abs(y) > 3.5:
+            continue
+        f.point(float(x), float(y), r=0.5, color="ink")
     a.path(f.pts(np.r_[0, PTS[:100, 0]], np.r_[0, PTS[:100, 1]]), color="accent", width=style.CTRL)
     f.point(0, 0, r=1.8, color="accent")
     a.caption = "the chain on the target"

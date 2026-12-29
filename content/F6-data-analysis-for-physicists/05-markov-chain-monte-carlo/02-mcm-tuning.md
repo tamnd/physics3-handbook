@@ -14,7 +14,7 @@ Three step sizes on the posterior of $\Delta$ and $q_0$ from the supernovae. Eac
 
 The timid chain accepts nearly every step, because a short step barely changes the posterior. It still crawls, and in 2000 steps it drifts across the posterior only once. The bold chain proposes points far out in the tails, where the posterior is tiny, and refuses almost all of them. In 2000 steps it moves once. Both chains give poor samples, for opposite reasons.
 
-A useful measure of the progress is the *mean squared jump*, the average of $(\theta_{t+1} - \theta_t)^2$ over the chain. A refused step adds zero, and a short accepted step adds little, and the function `Jump` computes it for one parameter. For the offset $\Delta$ the three chains of 100 000 steps give:
+A useful measure of the progress is the *mean squared jump*, the average of $(\theta_{t+1} - \theta_t)^2$ over the chain. A refused step adds zero, and a short accepted step adds little. The function `Jump` computes it for one parameter. For the offset $\Delta$ the three chains of 100 000 steps give:
 
 | Step | Accepted | Mean squared jump of $\Delta$ |
 |---|---|---|
@@ -22,7 +22,7 @@ A useful measure of the progress is the *mean squared jump*, the average of $(\t
 | Tuned | 21.4 percent | $1.55 \times 10^{-5}$ |
 | Twenty times | 0.08 percent | $1.3 \times 10^{-7}$ |
 
-In the mean square, the tuned chain jumps 36 times as far as the timid one, and 120 times as far as the bold one. A high acceptance rate is not the aim, and the aim is to move far while still being accepted often enough.
+In the mean square, the tuned chain jumps 36 times as far as the timid one, and 120 times as far as the bold one. A high acceptance rate is not the aim: the aim is to move far while still being accepted often enough.
 
 ## The acceptance rate of a Gaussian
 
