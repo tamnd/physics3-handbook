@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/exercises.md
-source_hash: "ceed5e11"
+source_hash: "85b2ee81"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ $$
 ## Bài thực hành
 
 ::: exercise exr:emr-lab-run {level=1 kind=computation}
-Một lần đo của @lab:emr-coil có mức nghỉ $N_0 = 511{,}5$. Số đọc thấp nhất là 369, và số đọc cao nhất là 654, xuất hiện sau đó \qty{23}{ms}. Trong mô hình của @fig:emr-lab-runs, hai đỉnh xuất hiện khi nam châm ở trước và ở sau điểm giữa của cuộn dây \qty{5.7}{mm}. (a) Tìm $V_\mathrm{p}$. (b) Tìm tốc độ của nam châm. (c) Các số đọc của thùy tụt xuống cộng lại thấp hơn mức nghỉ 3160 bậc. Tìm diện tích của thùy ấy, và so sánh nó với mô hình. (d) Tìm $V_\mathrm{p}\,\Delta t_\mathrm{pp}$, và so sánh nó với độ dốc của đường thẳng trong @fig:emr-lab-runs(b).
+Một lần đo của @lab:emr-coil có mức nghỉ $n_0 = 511{,}5$. Số đọc thấp nhất là 369, và số đọc cao nhất là 654, xuất hiện sau đó \qty{23}{ms}. Trong mô hình của @fig:emr-lab-runs, hai đỉnh xuất hiện khi nam châm ở trước và ở sau điểm giữa của cuộn dây \qty{5.8}{mm}. (a) Tìm $V_\mathrm{p}$. (b) Tìm tốc độ của nam châm. (c) Các số đọc của thùy tụt xuống cộng lại thấp hơn mức nghỉ 3160 bậc. Tìm diện tích của thùy ấy, và so sánh nó với mô hình. (d) Tìm $V_\mathrm{p}\,\Delta t_\mathrm{pp}$, và so sánh nó với độ dốc của đường thẳng trong @fig:emr-lab-runs(b).
 :::
 
 ::: exercise exr:emr-lab-frames {level=2 kind=derivation}

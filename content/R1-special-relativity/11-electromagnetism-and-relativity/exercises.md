@@ -59,7 +59,7 @@ $$
 ## The lab
 
 ::: exercise exr:emr-lab-run {level=1 kind=computation}
-One run of @lab:emr-coil has the rest level $N_0 = 511.5$. The lowest reading is 369 and the highest is 654, \qty{23}{ms} later. In the model of @fig:emr-lab-runs the two peaks come when the magnet is \qty{5.7}{mm} before and after the middle of the coil. (a) Find $V_\mathrm{p}$. (b) Find the speed of the magnet. (c) The readings of the dip add up to 3160 steps below the rest level. Find the area of the dip, and compare it with the model. (d) Find $V_\mathrm{p}\,\Delta t_\mathrm{pp}$, and compare it with the slope of the line in @fig:emr-lab-runs(b).
+One run of @lab:emr-coil has the rest level $n_0 = 511.5$. The lowest reading is 369 and the highest is 654, \qty{23}{ms} later. In the model of @fig:emr-lab-runs the two peaks come when the magnet is \qty{5.8}{mm} before and after the middle of the coil. (a) Find $V_\mathrm{p}$. (b) Find the speed of the magnet. (c) The readings of the dip add up to 3160 steps below the rest level. Find the area of the dip, and compare it with the model. (d) Find $V_\mathrm{p}\,\Delta t_\mathrm{pp}$, and compare it with the slope of the line in @fig:emr-lab-runs(b).
 :::
 
 ::: exercise exr:emr-lab-frames {level=2 kind=derivation}

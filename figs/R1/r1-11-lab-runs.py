@@ -144,10 +144,10 @@ if __name__ == "__main__":
 ALT = ("Simulated readings, two graphs side by side. The first shows the voltage of the coil in volts, from minus 0.8 "
        "to 0.8, against the time in milliseconds from minus 40 to 40, for one run with the magnet moving, as filled "
        "dots, and one with the coil moving, as open dots, both near 0.5 metres per second. Both dip to about minus "
-       "0.7 volts 12 milliseconds before zero and rise to about 0.7 volts 12 milliseconds after, and the two sets of "
-       "dots lie on one curve. The second shows the peak voltage in volts, from 0 to 1.4, against one over the time "
-       "between the peaks, in units of one per second from 0 to 80. Ten filled and ten open dots lie on one straight "
-       "line through the origin.")
+       "0.7 volts and rise to about 0.7 volts, with the peaks 11 to 12 milliseconds before and after zero, and the "
+       "two sets of dots lie on one curve. The second shows the peak voltage in volts, from 0 to 1.4, against one "
+       "over the time between the peaks, in units of one per second from 0 to 80. Ten filled and ten open dots lie "
+       "on one straight line through the origin.")
 
 
 @figure("r1-11-lab-runs", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)

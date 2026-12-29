@@ -170,7 +170,7 @@ $$
 :::
 
 ::: solution exr:emr-lab-run
-(a) One step is $\qty{5.00}{V}/1023 = \qty{4.888}{mV}$. Half the difference of the extreme readings is $(654 - 369)/2 = 142.5$ steps, so $V_\mathrm{p} = 142.5 \times \qty{4.888}{mV} = \qty{0.697}{V}$. (b) Between the peaks the magnet moves $2 \times \qty{5.7}{mm} = \qty{11.4}{mm}$, so $v = \qty{11.4}{mm}/\qty{23}{ms} = \qty{0.50}{m/s}$. (c) Each reading lasts \qty{1}{ms}, so the area is $3160 \times \qty{4.888}{mV} \times \qty{1}{ms} = \qty{15.4}{mV s}$. The model gives \qty{15.5}{mV s} for each lobe, and its simulated runs give \qty{15.44}{mV s} and \qty{15.45}{mV s}. (d) $V_\mathrm{p}\,\Delta t_\mathrm{pp} = 0.697 \times 0.023 = \qty{16.0}{mV s}$. The point of this run lies within about 1 percent of the line, at $1/\Delta t_\mathrm{pp} = \qty{43.5}{1/s}$.
+(a) One step is $\qty{5.00}{V}/1023 = \qty{4.888}{mV}$. Half the difference of the extreme readings is $(654 - 369)/2 = 142.5$ steps, so $V_\mathrm{p} = 142.5 \times \qty{4.888}{mV} = \qty{0.697}{V}$. (b) Between the peaks the magnet moves $2 \times \qty{5.8}{mm} = \qty{11.6}{mm}$, so $v = \qty{11.6}{mm}/\qty{23}{ms} = \qty{0.50}{m/s}$. (c) Each reading lasts \qty{1}{ms}, so the area is $3160 \times \qty{4.888}{mV} \times \qty{1}{ms} = \qty{15.4}{mV s}$. The model gives \qty{15.5}{mV s} for each lobe, and its simulated runs give \qty{15.44}{mV s} and \qty{15.45}{mV s}. (d) $V_\mathrm{p}\,\Delta t_\mathrm{pp} = 0.697 \times 0.023 = \qty{16.0}{mV s}$. The point of this run lies within about 1 percent of the line, at $1/\Delta t_\mathrm{pp} = \qty{43.5}{1/s}$.
 :::
 
 ::: answer exr:emr-lab-frames

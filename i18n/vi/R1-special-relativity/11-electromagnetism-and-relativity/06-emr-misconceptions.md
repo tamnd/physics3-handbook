@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/06-emr-misconceptions.md
-source_hash: "49568380"
+source_hash: "cb5210f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Không trường nào như nhau trong mọi hệ (@sec:emr-transform). Một nam
 :::
 
 ::: misconception mis:emr-only-electric (Từ trường chỉ là một điện trường nhìn từ một hệ khác)
-Có những từ trường trở thành điện trường thuần túy khi đổi hệ, và có những từ trường thì không. Một trường thuần từ trong một hệ có $E^2 - c^2B^2 < 0$, và mọi hệ đều đồng ý về con số ấy (@sec:emr-invariants). Vậy không hệ nào thấy nó là thuần điện. Trường giữa hai cực của một nam châm đứng yên thuộc loại này. Hai trường là hai phần của một trường điện từ duy nhất, và không trường nào cơ bản hơn trường kia.
+Khi cả hai trường cùng có mặt, với $\mathbf{E}\cdot\mathbf{B} = 0$ và $E > cB$, có một hệ chỉ thấy điện trường. Một trường thuần từ trong một hệ có $E^2 - c^2B^2 < 0$, và mọi hệ đều đồng ý về con số ấy (@sec:emr-invariants). Vậy không hệ nào thấy nó là thuần điện. Trường giữa hai cực của một nam châm đứng yên thuộc loại này. Bên cạnh một dây dẫn, trong hệ của một điện tích chuyển động, lực tác dụng lên điện tích là thuần điện, vì điện tích đứng yên trong hệ ấy (@sec:emr-wire). Từ trường của dây vẫn có mặt trong hệ ấy, nhưng nó không tác dụng lực lên một điện tích đứng yên. Hai trường là hai phần của một trường điện từ duy nhất, và không trường nào cơ bản hơn trường kia.
 :::
 
 ::: misconception mis:emr-only-em (Thuyết tương đối được dựng lên để sửa điện từ học, nên nó chỉ đúng ở đó)

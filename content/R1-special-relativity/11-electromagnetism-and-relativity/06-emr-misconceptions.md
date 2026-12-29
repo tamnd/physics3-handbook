@@ -21,7 +21,7 @@ Neither field is the same in all frames (@sec:emr-transform). A magnet with \qty
 :::
 
 ::: misconception mis:emr-only-electric (The magnetic field is only an electric field seen from another frame)
-Some magnetic fields can be made purely electric by a change of frame, and some cannot. A field that is purely magnetic in one frame has $E^2 - c^2B^2 < 0$, and every frame agrees on that number (@sec:emr-invariants). So no frame sees it as purely electric. The field between the poles of a magnet at rest is of this kind. The two fields are parts of one electromagnetic field, and neither one is more basic than the other.
+Where both fields are present, with $\mathbf{E}\cdot\mathbf{B} = 0$ and $E > cB$, some frame sees only an electric field. A field that is purely magnetic in one frame has $E^2 - c^2B^2 < 0$, and every frame agrees on that number (@sec:emr-invariants). So no frame sees it as purely electric. The field between the poles of a magnet at rest is of this kind. Beside a wire, in the frame of a moving charge, the force on the charge is purely electric, because the charge is at rest there (@sec:emr-wire). The magnetic field of the wire is still there in that frame, but it exerts no force on a charge at rest. The two fields are parts of one electromagnetic field, and neither one is more basic than the other.
 :::
 
 ::: misconception mis:emr-only-em (Relativity was built to fix electromagnetism, so it holds only there)

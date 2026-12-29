@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/11-electromagnetism-and-relativity/solutions.md
-source_hash: "c9bfb08b"
+source_hash: "48a70380"
 translator: agent
 reviewed_by: ""
 ---
@@ -174,7 +174,7 @@ $$
 :::
 
 ::: solution exr:emr-lab-run
-(a) Một bậc bằng $\qty{5.00}{V}/1023 = \qty{4.888}{mV}$. Một nửa hiệu của hai số đọc cực trị là $(654 - 369)/2 = 142{,}5$ bậc, nên $V_\mathrm{p} = 142{,}5 \times \qty{4.888}{mV} = \qty{0.697}{V}$. (b) Giữa hai đỉnh, nam châm đi được $2 \times \qty{5.7}{mm} = \qty{11.4}{mm}$, nên $v = \qty{11.4}{mm}/\qty{23}{ms} = \qty{0.50}{m/s}$. (c) Mỗi số đọc kéo dài \qty{1}{ms}, nên diện tích là $3160 \times \qty{4.888}{mV} \times \qty{1}{ms} = \qty{15.4}{mV s}$. Mô hình cho \qty{15.5}{mV s} với mỗi thùy, và các lần đo mô phỏng của nó cho \qty{15.44}{mV s} và \qty{15.45}{mV s}. (d) $V_\mathrm{p}\,\Delta t_\mathrm{pp} = 0{,}697 \times 0{,}023 = \qty{16.0}{mV s}$. Điểm của lần đo này nằm cách đường thẳng chưa tới khoảng 1 phần trăm, ở $1/\Delta t_\mathrm{pp} = \qty{43.5}{1/s}$.
+(a) Một bậc bằng $\qty{5.00}{V}/1023 = \qty{4.888}{mV}$. Một nửa hiệu của hai số đọc cực trị là $(654 - 369)/2 = 142{,}5$ bậc, nên $V_\mathrm{p} = 142{,}5 \times \qty{4.888}{mV} = \qty{0.697}{V}$. (b) Giữa hai đỉnh, nam châm đi được $2 \times \qty{5.8}{mm} = \qty{11.6}{mm}$, nên $v = \qty{11.6}{mm}/\qty{23}{ms} = \qty{0.50}{m/s}$. (c) Mỗi số đọc kéo dài \qty{1}{ms}, nên diện tích là $3160 \times \qty{4.888}{mV} \times \qty{1}{ms} = \qty{15.4}{mV s}$. Mô hình cho \qty{15.5}{mV s} với mỗi thùy, và các lần đo mô phỏng của nó cho \qty{15.44}{mV s} và \qty{15.45}{mV s}. (d) $V_\mathrm{p}\,\Delta t_\mathrm{pp} = 0{,}697 \times 0{,}023 = \qty{16.0}{mV s}$. Điểm của lần đo này nằm cách đường thẳng chưa tới khoảng 1 phần trăm, ở $1/\Delta t_\mathrm{pp} = \qty{43.5}{1/s}$.
 :::
 
 ::: answer exr:emr-lab-frames
