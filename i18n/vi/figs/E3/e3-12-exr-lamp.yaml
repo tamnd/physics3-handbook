@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-12-exr-lamp.py in Vietnamese.
+'$\text{pixel } x$': '$\text{điểm ảnh } x$'
+'brightness': 'độ sáng'
+'simulated': 'mô phỏng'
+'1351.1': '1351,1'
+'1651.9': '1651,9'
+'2180.0': '2180,0'
+'2841.2': '2841,2'
+'A simulated graph of the brightness of the pixels, from 0 to 255, along one row of the photo of an unknown lamp, against the pixel x from 1000 to 3200, with the row as a strip of colour above it. Four sharp lines stand on a faint, even, slightly noisy glow near 65, at the pixels 1351.1, 1651.9, 2180.0 and 2841.2; they reach about 210, 200, 180 and 160. In the strip they show as thin blue, green, yellow and red marks on a dim band of all colours.': 'Đồ thị mô phỏng độ sáng của các điểm ảnh, từ 0 tới 255, dọc theo một hàng của ảnh chụp một đèn chưa biết, theo điểm ảnh x từ 1000 tới 3200, với hàng đó vẽ thành một dải màu ở phía trên. Bốn vạch hẹp nằm trên một nền sáng mờ, đều, hơi nhiễu, gần 65, tại các điểm ảnh 1351,1, 1651,9, 2180,0 và 2841,2; chúng cao tới khoảng 210, 200, 180 và 160. Trên dải màu, chúng hiện thành những nét mảnh lam, lục, vàng và đỏ trên một dải mờ đủ mọi màu.'
