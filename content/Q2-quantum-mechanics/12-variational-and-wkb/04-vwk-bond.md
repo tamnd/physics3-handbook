@@ -85,7 +85,11 @@ So both answers have their place. Sharing the electron gives it more room, and t
 
 The neutral molecule $\mathrm{H_2}$ has a second electron. It can go into the same orbital $\psi_+$, if its spin is opposite. Two electrons bind better than one, although they repel each other. The bond is shorter, with $\qty{0.074}{nm}$, and it takes $\qty{4.48}{eV}$ to break it [@huber1979].
 
-A third and a fourth electron find $\psi_+$ full. They have to go into $\psi_-$, and this state pushes the atoms apart. Two helium atoms have four electrons, so what the first pair gains the second pair loses again. This is why helium does not form molecules as hydrogen does. The same count, with more orbitals, explains why nitrogen has a strong bond and neon has none. It is the starting point of the chemistry of molecules.
+::: figure fig:vwk-filling {fig=q2-12-filling width=0.9}
+The two orbitals of a molecule with two equal atoms, filled with one to four electrons. The arrows show the spins. An electron in the lower orbital binds, and one in the upper orbital drives the atoms apart.
+:::
+
+A third and a fourth electron find $\psi_+$ full. They have to go into $\psi_-$, and this state pushes the atoms apart, @fig:vwk-filling. Two helium atoms have four electrons, so what the first pair gains the second pair loses again. This is why helium does not form molecules as hydrogen does. The same count, with more orbitals, explains why nitrogen has a strong bond and neon has none. It is the starting point of the chemistry of molecules.
 
 ::: check chk:vwk-bond
 1. Why does $\psi_-$ lie higher than $\psi_+$? Give one reason with the kinetic energy and one with the density.
