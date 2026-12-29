@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một phương pháp có công thức đơn giản dễ sinh ra những câu nói đơn giản về nó. Mỗi câu dưới đây nghe có vẻ đúng, và đều sai. Hãy tự tìm chỗ sai trước khi đọc lời đáp.
 
-::: misconception mis:ptb-need-state (Muốn biết độ dịch của một mức, phải biết trạng thái của nó thay đổi thế nào)
+::: misconception mis:ptb-need-state (Phải biết trạng thái thay đổi thế nào mới tính được độ dịch)
 Ở bậc một thì không cần. Sự thay đổi của trạng thái biến mất khỏi phương trình, và giá trị trung bình ở trạng thái cũ là đủ (@sec:ptb-first). Chỉ bậc hai mới cần trạng thái mới. Vì thế một tích phân trên mật độ cũ cho bạn biết được nhiều đến vậy.
 :::
 
@@ -24,11 +24,11 @@ Với cái lò xo có số hạng $x^4$ và $b = 0{,}1$, bậc sáu cho kết qu
 Nó hạ thấp trạng thái cơ bản, vì mọi mức khác đều nằm trên mức ấy. Một mức ở giữa thì bị đẩy từ cả hai phía. Trong cái hộp có một cái bậc, mức thứ hai đi lên ở bậc hai (@sec:ptb-second). Khi hai mức đẩy nhau, một mức đi xuống bao nhiêu thì mức kia đi lên bấy nhiêu.
 :::
 
-::: misconception mis:ptb-any-state (Nếu các trạng thái chung một mức, có thể lấy trạng thái nào tuỳ ý để tính trung bình)
+::: misconception mis:ptb-any-state (Khi chung một mức, lấy trung bình ở trạng thái nào cũng được)
 Khi ấy kết quả sẽ phụ thuộc vào lựa chọn của bạn, mà một mức thì không thể như thế. Trong một điện trường, trung bình của $e\mathcal{E}z$ bằng không cả ở 2s lẫn ở 2p. Vậy mà mức ấy có tách (@sec:ptb-stark). Hãy lập bảng số nhỏ trước, hoặc tìm một phép đối xứng làm cho nó thành đường chéo.
 :::
 
-::: misconception mis:ptb-atom-dipole (Nguyên tử hiđrô là một lưỡng cực, vì nó có một điện tích dương và một điện tích âm)
+::: misconception mis:ptb-atom-dipole (Nguyên tử hiđrô là lưỡng cực, vì nó có điện tích dương và âm)
 Ở trạng thái cơ bản, tâm của đám mây nằm đúng ở proton, nên không có lưỡng cực nào. Điện trường phải tạo ra nó trước đã. Vì thế độ dịch tỉ lệ với bình phương của trường, và vì thế nó nhỏ đến vậy (@sec:ptb-second). Chỉ ở một mức chung như $n = 2$, một trường yếu mới chọn được một đám mây lệch.
 :::
 

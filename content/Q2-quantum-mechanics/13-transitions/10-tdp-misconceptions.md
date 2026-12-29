@@ -8,7 +8,7 @@ The words "quantum jump" have done much harm. Here are seven sentences that soun
 The state changes smoothly. Under a push it passes through all the sums of the two levels, along a line on the ball (@sec:tdp-rabi). A half pulse stops it in the middle, and the clock of @sec:tdp-pulses uses this middle state. What comes suddenly is the answer of a detector, not the motion of the state.
 :::
 
-::: misconception mis:tdp-stronger (A push off resonance turns the state over in full if you wait long enough)
+::: misconception mis:tdp-stronger (If you wait long enough, any push turns the state over in full)
 Waiting does not help. The largest probability is $\Omega^2/(\Omega^2 + \delta^2)$, and the time does not appear in it (@thm:tdp-rabi). A stronger push helps, and so does a better rhythm. You can see it with two pendulums of different lengths (@lab:tdp-pendulums).
 :::
 

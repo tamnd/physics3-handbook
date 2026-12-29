@@ -1,14 +1,14 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/13-transitions/10-tdp-misconceptions.md
-source_hash: "1aae6fbe"
+source_hash: "fb744afd"
 translator: agent
 reviewed_by: ""
 ---
 
 Mấy chữ "bước nhảy lượng tử" đã gây ra nhiều tai hại. Dưới đây là bảy câu nghe có vẻ đúng. Hãy tìm chỗ sai trong mỗi câu trước khi đọc lời giải đáp.
 
-::: misconception mis:tdp-jump (Nguyên tử nhảy từ mức này sang mức kia mà không mất chút thời gian nào)
+::: misconception mis:tdp-jump (Nguyên tử nhảy từ mức này sang mức kia mà không mất thời gian)
 Trạng thái thay đổi liên tục. Khi bị đẩy, nó đi qua mọi tổng của hai mức, dọc theo một đường trên quả cầu (@sec:tdp-rabi). Một nửa xung dừng nó lại ở giữa, và đồng hồ của @sec:tdp-pulses dùng chính trạng thái ở giữa này. Cái đến đột ngột là câu trả lời của máy thu, không phải chuyển động của trạng thái.
 :::
 
