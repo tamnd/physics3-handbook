@@ -1,0 +1,8 @@
+# The labels of figs/F6/f6-04-hubble.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+'$\text{Planck}$': '$\text{Planck}$'
+'$\text{SH0ES}$': '$\text{SH0ES}$'
+'$\text{marginal}$': '$\text{biên}$'
+'(a)~DES-SN5YR': '(a)~DES-SN5YR'
+'(b)~five values': '(b)~năm giá trị'
+'Two graphs of the Hubble constant from 66 to 76 km/s/Mpc. (a) A bell-shaped density that peaks at 71.3 with a height of 0.43; a shaded band under it runs from 70.3 to 72.2. Above the curve, a short bar at 67.4 marks Planck and a longer bar from 72.0 to 74.1 marks SH0ES. (b) Five dots with horizontal error bars, one per row: Planck at 67.4 with a short bar, then three values from DES at 72.1, 71.0 and 71.3 with bars of about 0.9, and SH0ES at 73.0 with a bar of 1.0.': 'Hai đồ thị của hằng số Hubble từ 66 đến 76 km/s/Mpc. (a) Một mật độ hình chuông có đỉnh ở 71,3 với chiều cao 0,43; một dải tô đậm bên dưới chạy từ 70,3 đến 72,2. Phía trên đường cong, một thanh ngắn ở 67,4 đánh dấu Planck và một thanh dài hơn từ 72,0 đến 74,1 đánh dấu SH0ES. (b) Năm chấm với thanh sai số nằm ngang, mỗi chấm một hàng: Planck ở 67,4 với một thanh ngắn, rồi ba giá trị từ DES ở 72,1, 71,0 và 71,3 với các thanh khoảng 0,9, và SH0ES ở 73,0 với một thanh 1,0.'

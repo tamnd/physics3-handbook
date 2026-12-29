@@ -1,0 +1,71 @@
+# R1, chapter 9, fig:cld-decay. A neutral pion, of rest energy 134.9768 MeV [navas2024], decays into two photons.
+# In its rest frame each photon has p* c = 67.4884 MeV, at theta* and theta* + 180 degrees. In the laboratory the
+# pion moves at beta c along x, and by eq:cld-flight the photons have E1 = gamma p* c (1 + beta cos theta*) and
+# E2 = gamma p* c (1 - beta cos theta*); their sum is gamma m c^2 at every theta*. The momenta end on the ellipse of
+# eq:cld-ellipse, with the origin at a focus. The start value is the figure: beta = 0.8, theta* = 45 degrees,
+# E1 = 176.11 MeV, E2 = 48.85 MeV, an angle of 93.4 degrees between the photons.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the pion, <var>β</var> = <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của pion, <var>β</var> = <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.95
+    step: 0.01
+    start: 0.8
+  - key: theta
+    label:
+      en: "Angle in the rest frame, <var>θ</var>* (degrees)"
+      vi: "Góc trong hệ quy chiếu nghỉ, <var>θ</var>* (độ)"
+    min: 0
+    max: 180
+    step: 1
+    start: 45
+readout:
+  - key: E1
+    label:
+      en: "Energy of photon 1, <var>E</var><sub>1</sub>"
+      vi: "Năng lượng của photon 1, <var>E</var><sub>1</sub>"
+    unit: "MeV"
+    digits: 2
+  - key: E2
+    label:
+      en: "Energy of photon 2, <var>E</var><sub>2</sub>"
+      vi: "Năng lượng của photon 2, <var>E</var><sub>2</sub>"
+    unit: "MeV"
+    digits: 2
+  - key: open
+    label:
+      en: "Angle between the photons"
+      vi: "Góc giữa hai photon"
+    unit: "°"
+    digits: 1
+say:
+  rest:
+    en: "The pion is at rest: the two photons fly apart with 67.49 MeV each, and the ellipse is the circle."
+    vi: "Pion đứng yên: hai photon bay ngược chiều nhau, mỗi photon mang 67,49 MeV, và elip trùng với đường tròn."
+  move:
+    en: "Photon 1 has {E1} MeV and photon 2 has {E2} MeV. Their sum, {Etot} MeV, does not depend on θ*."
+    vi: "Photon 1 có {E1} MeV và photon 2 có {E2} MeV. Tổng của chúng, {Etot} MeV, không phụ thuộc vào θ*."
+  fast:
+    en: "The ellipse is long, and most photons go forward. The angle between these two is {open}°."
+    vi: "Elip đã rất dài, và phần lớn photon bay về phía trước. Góc giữa hai photon này là {open}°."
+checks:
+  # the figure, beta = 0.8 and theta* = 45 degrees, computed in Python with p* c = 134.9768/2 MeV
+  - in: {}
+    out: {E1: 176.10934038857363, E2: 48.851992944759736, Etot: 224.96133333333336, open: 93.37228668343388, say: move}
+  # the pion at rest: the photons fly apart with p* c each
+  - in: {beta: 0}
+    out: {E1: 67.4884, E2: 67.4884, Etot: 134.9768, open: 180, say: rest}
+  # the high end of the speed
+  - in: {beta: 0.95}
+    out: {E1: 361.3254321483966, E2: 70.94628366197297, Etot: 432.2717158103696, open: 49.8607917332623, say: fast}
+  # theta* = 0: photon 1 forward with gamma (1 + beta) p* c, photon 2 backward
+  - in: {theta: 0}
+    out: {E1: 202.46520000000004, E2: 22.49613333333333, open: 180, say: move}
+  # theta* = 180: the two photons trade places
+  - in: {theta: 180}
+    out: {E1: 22.49613333333333, E2: 202.46520000000004, open: 180, say: move}
+  # beta = 0.9, the first step of fast, at theta* = 90: equal energies and the smallest angle
+  - in: {beta: 0.9, theta: 90}
+    out: {E1: 154.82900813750024, E2: 154.82900813750024, open: 51.68386552633425, say: fast}

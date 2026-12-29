@@ -1,0 +1,12 @@
+key: sallen1955
+type: article
+authors: [R. P. Sallen, E. L. Key]
+title: "A practical method of designing RC active filters"
+journal: IRE Transactions on Circuit Theory
+volume: 2
+number: "1"
+year: 1955
+pages: "74-85"
+doi: 10.1109/TCT.1955.6500159
+open: false
+note: "The paper of the Sallen-Key filters: active filters of resistors, capacitors and an amplifier of low gain, as a way to make sharp cut-off filters at very low frequencies without coils. E2 Chapter 5 cites it for the Sallen-Key low-pass."

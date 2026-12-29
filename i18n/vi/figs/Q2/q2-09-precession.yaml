@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-09-precession.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$-0.5$': '$-0{,}5$'
+'(a)~around the field': '(a)~quanh từ trường'
+'(b)~two means': '(b)~hai giá trị trung bình'
+'Picture a: the field is an arrow that points up. A red arrow starts at its foot and leans away from it by 50 degrees. Its tip lies on a circle around the field, with twelve dots at equal distances. A small arrow shows the sense. Picture b: two curves against the number of turns, from 0 to 2. The mean along x swings between 0.77 and minus 0.77 and starts at its highest value. The mean along z stays at 0.64.': 'Hình a: từ trường là một mũi tên chỉ lên. Một mũi tên đỏ bắt đầu ở chân nó và ngả ra 50 độ. Đầu mũi tên đỏ nằm trên một vòng tròn quanh từ trường, có mười hai chấm cách đều nhau. Một mũi tên nhỏ cho biết chiều quay. Hình b: hai đường cong theo số vòng quay, từ 0 đến 2. Giá trị trung bình dọc theo x dao động giữa 0,77 và trừ 0,77, bắt đầu ở giá trị cao nhất. Giá trị trung bình dọc theo z giữ nguyên ở 0,64.'

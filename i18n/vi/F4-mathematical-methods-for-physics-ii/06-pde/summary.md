@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/summary.md
-source_hash: "06345ebf"
+source_hash: "d9ee20ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,3 +31,38 @@ reviewed_by: ""
 - Sai phân bậc hai $(u_{i+1} - 2u_i + u_{i-1})/h^2$ bằng $u''$ với sai số $h^2u''''/12$. Trên lưới vuông, phương trình Laplace làm mỗi giá trị bằng trung bình của bốn điểm lân cận, và các lượt quét Jacobi tìm ra nó. Với $n$ khoảng, sai số giảm $\cos(\pi/n)$ lần ở mỗi lượt. Một tấm có một cạnh ở \qty{60}{°C} và ba cạnh ở \qty{20}{°C} có tâm ở \qty{30}{°C}.
 - Phương pháp hiện cho phương trình nhiệt chỉ ổn định khi $r = D\,\Delta t/h^2 \le 1/2$, do hình răng cưa với thừa số $1 - 4r$ quyết định. Một gai chạy 50 bước với $r = 0{,}45$ cho đỉnh \qty{2.3677}{K}, so với \qty{2.3788}{K} của hàm Gauss thật; với $r = 0{,}55$ nó đạt \qty{21351}{K}. Nước trên lưới \qty{1}{mm} cho phép \qty{3.4965}{s}. Phương trình sóng đòi hỏi $c\,\Delta t \le h$.
 - Bài thực hành mô phỏng với màu thực phẩm trong gelatin cho $2D = \qty{2.860}{mm^2/h}$ từ bảy độ rộng. Vậy $D = \qty{3.972e-10}{m^2/s}$ với độ bất định \qty{0.063e-10}{m^2/s}, và $\chi^2 = 8{,}76$ cho 5 bậc tự do. Mép đọc bằng mắt không theo định luật căn bậc hai: nó lớn nhanh, rồi ngừng và co lại sau khoảng năm ngày.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $A$ | tiết diện của ống, biên độ ở một độ sâu, độ hấp thụ | @sec:pde-diffusion |
+| $u$ | nồng độ của thuốc nhuộm, hay độ dịch chuyển của dây | @sec:pde-diffusion |
+| $J$ | thông lượng, lượng đi qua mỗi mét vuông trong mỗi giây | @sec:pde-diffusion |
+| $D$ | hệ số khuếch tán của chất tan, hay hệ số khuếch tán nhiệt | @sec:pde-diffusion |
+| $\nabla^2$ | toán tử Laplace, tổng các đạo hàm bậc hai theo không gian | @sec:pde-diffusion |
+| $\rho$ | khối lượng riêng | @sec:pde-diffusion |
+| $c_p$ | nhiệt dung riêng | @sec:pde-diffusion |
+| $T$ | nhiệt độ | @sec:pde-diffusion |
+| $q$ | mật độ dòng nhiệt $-k\,\partial T/\partial x$ của định luật Fourier | @sec:pde-diffusion |
+| $k$ | độ dẫn nhiệt | @sec:pde-diffusion |
+| $L$ | độ rộng ước lượng của phân bố, hay chiều dài của thanh hoặc ống | @sec:pde-diffusion |
+| $\sigma$ | độ rộng của phân bố, đo qua bình phương khoảng cách trung bình tới tâm | @sec:pde-diffusion |
+| $\mu$ | mật độ khối lượng dài của dây | @sec:pde-wave |
+| $F_\mathrm{T}$ | lực căng của dây | @sec:pde-wave |
+| $c$ | tốc độ truyền sóng | @sec:pde-wave |
+| $u_0$ | dạng ban đầu của dây, hay phân bố lúc đầu | @sec:pde-wave |
+| $u_1$ | vận tốc ban đầu của dây | @sec:pde-wave |
+| $p$ | độ thay đổi nhỏ của áp suất, hay nhiệt tỏa ra trong mỗi mét khối mỗi giây | @sec:pde-wave |
+| $f$ | nguồn của phương trình Poisson | @sec:pde-laplace |
+| $\varphi$ | góc mà dải đốt chiếm khi nhìn từ một điểm | @sec:pde-laplace |
+| $h$ | hệ số truyền nhiệt, hay khoảng cách giữa các điểm lưới | @sec:pde-conditions |
+| $T_\mathrm{a}$ | nhiệt độ của không khí | @sec:pde-conditions |
+| $G(x, t)$ | nhân nhiệt, phân bố của một lượng đơn vị thả tại một điểm | @sec:pde-spreading |
+| $\bar{T}$ | nhiệt độ trung bình của đất | @sec:pde-spreading |
+| $A_0$ | biên độ của nhiệt độ bề mặt | @sec:pde-spreading |
+| $\omega$ | tần số góc của sóng nhiệt theo năm | @sec:pde-spreading |
+| $d$ | độ sâu thấm nhiệt $\sqrt{2D/\omega}$ | @sec:pde-spreading |
+| $\Delta t$ | bước thời gian trên lưới | @sec:pde-grids |
+| $r$ | tỉ số $D\,\Delta t/h^2$ của phương pháp hiện | @sec:pde-grids |
+| $g$ | thừa số $1 - 4r$ của hình răng cưa sau mỗi bước | @sec:pde-grids |

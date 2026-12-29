@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/summary.md
-source_hash: "6f186754"
+source_hash: "a33a9d49"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,3 +23,43 @@ reviewed_by: ""
 - Vết, $J_2$ và định thức của một tenxơ như nhau trong mọi hệ trục; chúng là các hệ số của $\det(\mathsf{T} - \lambda\,1)$. Con bu lông có vết \qty{400}{MPa} và định thức \qty{-22500}{MPa^2}, nên các ứng suất chính của nó, \qty{450}{MPa} và \qty{-50}{MPa}, suy ra ngay mà không cần tìm góc trước.
 - Các tenxơ đẳng hướng hạng 2 và hạng 3 là $\delta_{ij}$ và $\varepsilon_{ijk}$. Một tinh thể lập phương như muối ăn có $k_{ij} = k\,\delta_{ij}$, nên nó dẫn nhiệt và cho ánh sáng đi qua như nhau theo mọi hướng. Một tích có hướng là một giả vectơ: qua gương nó nhận thêm thừa số $\det\mathsf{R} = -1$, như ảnh của một bánh xe đang quay cho thấy.
 - Trên hai sợi chỉ, $T = (4\pi/d)\sqrt{I\ell/(mg)}$. Với cùng hai sợi chỉ, $T_{\hat{n}}^2 = T_1^2\cos^2\theta + T_2^2\sin^2\theta$ chỉ cần các chu kì và một góc. Con quay hồi chuyển của điện thoại cho cả hai: các chu kì từ các đỉnh, và $\tan\theta$ từ tỉ số giữa tốc độ quay quanh $x$ và quanh $y$, bằng $0{,}485$ với hộp đồng chất.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\boldsymbol{\Omega}$ | vận tốc góc của Trái Đất quay | @sec:tns-index |
+| $\lambda$ | vĩ độ, hoặc một giá trị chính của tenxơ | @sec:tns-index |
+| $\delta_{ij}$ | delta Kronecker, bằng $1$ khi hai chỉ số bằng nhau và bằng $0$ khi chúng khác nhau | @sec:tns-index |
+| $\partial_i$ | đạo hàm $\partial/\partial x_i$ | @sec:tns-index |
+| $\varepsilon_{ijk}$ | kí hiệu Levi-Civita | @sec:tns-index |
+| $\mathsf{R}$ | ma trận quay các trục, $R_{ij} = \hat{\mathbf{e}}'_i\cdot\hat{\mathbf{e}}_j$ | @sec:tns-rotations |
+| $\phi$ | góc quay của hệ trục, hoặc góc vặn trong bài thí nghiệm | @sec:tns-rotations |
+| $T_{ij}$ | các thành phần của một tenxơ hạng 2 $\mathsf{T}$ | @sec:tns-rotations |
+| $\Pi_{ij}$ | thông lượng động lượng $\rho v_iv_j$ của một cơn gió | @sec:tns-rotations |
+| $\boldsymbol{\omega}$ | vận tốc góc của một vật rắn | @sec:tns-inertia |
+| $\mathbf{L}$ | mômen động lượng của một vật rắn | @sec:tns-inertia |
+| $I_{ij}$ | tenxơ quán tính $\mathsf{I}$ | @sec:tns-inertia |
+| $I_1$ | mômen quán tính chính đối với trục $x_1$ | @sec:tns-inertia |
+| $\hat{\mathbf{n}}$ | vectơ đơn vị dọc theo một trục hoặc pháp tuyến của một mặt cắt | @sec:tns-inertia |
+| $I_{\hat{n}}$ | mômen quán tính đối với đường thẳng $\hat{\mathbf{n}}$ | @sec:tns-inertia |
+| $T$ | chu kì dao động xoắn trên hai sợi chỉ, hoặc nhiệt độ | @sec:tns-inertia |
+| $d$ | khoảng cách giữa hai sợi chỉ | @sec:tns-inertia |
+| $\ell$ | chiều dài của các sợi chỉ | @sec:tns-inertia |
+| $\mathbf{t}$ | vectơ ứng suất trên một mặt, lực trên mỗi mét vuông của mặt cắt | @sec:tns-stress |
+| $\sigma_\mathrm{n}$ | ứng suất pháp trên một mặt cắt | @sec:tns-stress |
+| $\tau$ | ứng suất tiếp trên một mặt cắt, hoặc mômen lực trong bài thí nghiệm | @sec:tns-stress |
+| $\sigma_0$ | ứng suất $F/A$ của một thanh bị kéo dọc theo trục | @sec:tns-stress |
+| $\theta$ | góc của pháp tuyến so với trục, hoặc góc của một đường chéo | @sec:tns-stress |
+| $\sigma_{ij}$ | tenxơ ứng suất, hoặc tenxơ độ dẫn điện | @sec:tns-stress |
+| $p$ | áp suất | @sec:tns-stress |
+| $\sigma_\pm$ | các ứng suất chính trong một mặt phẳng | @sec:tns-stress |
+| $\mathbf{q}$ | mật độ dòng nhiệt | @sec:tns-media |
+| $k_{ij}$ | tenxơ độ dẫn nhiệt của một tinh thể | @sec:tns-media |
+| $k_\parallel$ | độ dẫn nhiệt dọc theo trục tinh thể | @sec:tns-media |
+| $k_\perp$ | độ dẫn nhiệt theo phương vuông góc với trục tinh thể | @sec:tns-media |
+| $\varepsilon_{ij}$ | tenxơ độ điện thẩm tương đối | @sec:tns-media |
+| $\alpha_{ij}$ | độ phân cực của một phân tử, $p_i = \alpha_{ij}E_j$ | @sec:tns-media |
+| $J_1$ | vết $T_{ii}$, bất biến thứ nhất | @sec:tns-invariants |
+| $J_2$ | bất biến thứ hai của một tenxơ | @sec:tns-invariants |
+| $J_3$ | định thức $\det\mathsf{T}$, bất biến thứ ba | @sec:tns-invariants |

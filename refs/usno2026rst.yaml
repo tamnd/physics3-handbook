@@ -1,0 +1,10 @@
+key: usno2026rst
+type: web
+authors: [Astronomical Applications Department, US Naval Observatory]
+title: "Rise, Set, and Twilight Definitions"
+publisher: US Naval Observatory
+year: 2026
+url: https://aa.usno.navy.mil/faq/RST_defs
+accessed: 2026-12-29
+open: true
+note: The definitions of rising, setting and twilight, with the average refraction at the horizon of 34 arcminutes. F7 Chapter 1 uses this value for the Sun setting at Alexandria on 23 February 139.
