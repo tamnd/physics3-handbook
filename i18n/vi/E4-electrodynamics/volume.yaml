@@ -1,5 +1,5 @@
 source: content/E4-electrodynamics/volume.yaml
-source_hash: "6a06ce63"
+source_hash: "ad558ed0"
 translator: agent
 reviewed_by: ""
 code: E4
@@ -9,7 +9,7 @@ description: >-
 slug: electrodynamics
 level: undergraduate
 year: 3
-budget: 480
+budget: 488
 prerequisites: [E3, F4, R1]
 math3: [N9, N23]
 units: SI

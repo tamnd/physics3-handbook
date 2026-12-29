@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.8pt" height="188.53pt" viewBox="0 0 151.8 188.53">
 <!-- figure m3-07-ellipsoid from figs/M3/m3-07-ellipsoid.py, function ellipsoid; fig:rgd-ellipsoid -->
-<metadata id="m3-figure">{"name": "m3-07-ellipsoid", "source": "figs/M3/m3-07-ellipsoid.py", "function": "ellipsoid", "labels": ["fig:rgd-ellipsoid"], "sha256": "17ff51b630a688ea4f0600c7fcc1084205fb387c7ca72390b6243dd1f222df8a", "alt": "An egg-shaped surface in space with three axes, L 1, L 2 and L 3 (L 3 the longest, upright). Small closed loops ring the ends of axis 1 and of axis 3, smaller the nearer they are to the axis. Two highlighted curves cross each other at the end of axis 2; they divide the loops round axis 1 from the loops round axis 3. On the far side the two highlighted curves go on, dashed."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-ellipsoid", "source": "figs/M3/m3-07-ellipsoid.py", "function": "ellipsoid", "labels": ["fig:rgd-ellipsoid"], "sha256": "2130e54483b170972903f140d1e5b6029a5932f2247420f138eaa61e4c265c20", "alt": "An egg-shaped surface in space with three axes, L 1, L 2 and L 3 (L 3 the longest, upright). Small closed loops ring the ends of axis 1 and of axis 3, smaller the nearer they are to the axis. Two highlighted curves cross each other at the end of axis 2; they divide the loops round axis 1 from the loops round axis 3. On the far side the two highlighted curves go on, dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

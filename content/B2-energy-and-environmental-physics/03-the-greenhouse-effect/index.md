@@ -12,7 +12,7 @@ The curve rises in two ways. Each year it swings by about $\qty{7}{µmol/mol}$. 
 
 Four molecules in ten thousand seem far too few to matter. Yet Chapter 2 found that the surface of the Earth, at $\qty{288}{K}$, is $\qty{33}{K}$ warmer than its emission temperature of $\qty{255}{K}$. It also found that what counts is not the air as a whole, but the few gases in it that take in infrared. This chapter explains how they do it.
 
-We start with two spectra, that of the sunlight and that of the infrared of the Earth, and see that they hardly overlap. Then we build a model of the air from layers that let sunlight through and take in infrared. One such layer turns the $\qty{255}{K}$ of Chapter 2 into a warm surface. A layer that takes in three quarters of the infrared gives back the $\qty{288}{K}$ of the real Earth. Last we ask why carbon dioxide and water vapour take in infrared while nitrogen and oxygen do not. We then read their bands in a spectrum of the Earth measured from space.
+We start with two spectra, that of the sunlight and that of the infrared of the Earth, and see that they hardly overlap. Then we build a model of the air from layers that let sunlight through and take in infrared. One such layer turns the $\qty{255}{K}$ of Chapter 2 into a warm surface. A layer that takes in three quarters of the infrared gives back the $\qty{288}{K}$ of the real Earth. Then we ask why carbon dioxide and water vapour take in infrared while nitrogen and oxygen do not. We read their bands in a spectrum of the Earth measured from space. Next we find why more carbon dioxide still counts when the centre of its band is black, and why its push grows as a logarithm. Then the planet replies: its air, ice and clouds change as it warms, and the ocean slows the warming. We compare the result with the measured warming. A lab with an infrared thermometer measures how much of the window the clear sky closes.
 
 ## Goals
 
@@ -25,7 +25,13 @@ After this chapter you can:
 - extend the model to $n$ layers, and say what it leaves out;
 - say why molecules that change their dipole as they vibrate take in infrared, and why nitrogen and oxygen do not;
 - find how a beam of infrared falls off in a gas;
-- read the bands of carbon dioxide, ozone and water vapour in a spectrum measured from space.
+- read the bands of carbon dioxide, ozone and water vapour in a spectrum measured from space;
+- find the emission height, and explain why a band that is black at its centre still gives a forcing;
+- find the forcing of carbon dioxide from its amount, and say why each doubling adds the same;
+- fit the Keeling curve with a trend and a yearly cycle, and find how fast the forcing grows;
+- add the Planck response and the feedbacks into the climate feedback parameter, and find the equilibrium warming;
+- tell the equilibrium warming from the present warming, and model how fast the planet warms;
+- measure the infrared of the clear sky with an infrared thermometer, and find how much of the window the sky closes.
 
 ## Are you ready?
 
@@ -40,4 +46,4 @@ This chapter uses the law of Stefan and Boltzmann and the emission temperature o
 
 ## Predict
 
-Computations of the air find that a doubling of carbon dioxide cuts the infrared that leaves the Earth by about $\qty{3.7}{W/m^2}$ [@ramaswamy2001]. This is the cut at first, before the Earth warms in reply. Before you read on, guess what a second doubling, to four times the first value, would do. Would it cut the infrared by $\qty{3.7}{W/m^2}$ more, by more than that, or by less? Write down your guess and a reason. Section 3 gives a first clue, and the later part of the chapter answers it.
+Computations of the air find that a doubling of carbon dioxide cuts the infrared that leaves the Earth by about $\qty{3.7}{W/m^2}$ [@ramaswamy2001]. This is the cut at first, before the Earth warms in reply. Before you read on, guess what a second doubling, to four times the first value, would do. Would it cut the infrared by $\qty{3.7}{W/m^2}$ more, by more than that, or by less? Write down your guess and a reason. Section 3 gives a first clue, and Section 4 answers it.
