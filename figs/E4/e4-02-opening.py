@@ -8,7 +8,8 @@ along the line through the centres its field is the exact sum of the two dipole 
 The two are equal at r = 3.25 cm; closer in the pair is larger.
 
 Log scales: x = log10(r / 1 cm) from 1.5 cm to 25 cm, y = log10(B / 1 uT) from 0.25 uT to 28 mT. The curves are the
-formulas; the dots are the values at 2, 3, 4, 5, 7, 10, 15 and 20 cm rounded to 0.01 uT as a phone shows them. Thetriangles are guides of slope -3 and -4 in these log units. The inset draws the pair and the phone from the side to
+formulas; the dots are the values at 2, 3, 4, 5, 7, 10, 15 and 20 cm rounded to 0.01 uT as a phone shows them.
+The triangles are guides of slope -3 and -4 in these log units. The inset draws the pair and the phone from the side to
 scale (1 cm = 0.62 units of the drawing): discs 10 mm by 3 mm with their centres 1 cm apart, the phone 8 mm thick.
 """
 
@@ -89,7 +90,7 @@ def opening(c):
         f.point(lx(r), math.log10(phone(one(r))), color="ink", r=1.9)
         f.point(lx(r), math.log10(phone(pair(r))), color="accent", r=1.9)
     c.text(f(lx(hi), ly(one(hi))), "one disc", pos="right", size="footnotesize")
-    c.text(f(lx(hi), ly(pair(hi))), "pair", pos="right", color="accent", size="footnotesize")
+    c.text(f(lx(hi), ly(pair(hi))), "pair", pos="above right", color="accent", size="footnotesize")
     # slope guides, in decades
     guide(c, f, 0.86, ly(one(0.0724)) + 0.45, 0.28, -3, "ink", "\\text{slope}\\ {-3}", False)
     guide(c, f, 0.86, ly(pair(0.0724)) - 0.45, 0.28, -4, "accent", "\\text{slope}\\ {-4}", True)
