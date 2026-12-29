@@ -44,7 +44,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:dop-relay
-(a) Mỗi hệ số bằng $\sqrt{0{,}5/1{,}5} = 0{,}5774$, và tích của chúng là $1/3$. (b) $0{,}8c$, và $D = 1/3$. (c) Lôgarit của $D$ là độ nhanh, và các độ nhanh cộng được với nhau.
+(a) Mỗi hệ số bằng $\sqrt{0{,}5/1{,}5} = 0{,}5774$, và tích của chúng là $1/3$. (b) $0{,}8c$, và $D = 1/3$. (c) Logarit của $D$ là độ nhanh, và các độ nhanh cộng được với nhau.
 :::
 
 ::: solution exr:dop-relay
