@@ -55,8 +55,8 @@ SHOW = range(N // 2 - 10, N // 2 + 11)
 ALT = ("Two plots side by side. Left, log10 of the error, from -16 to 0, against the step on a logarithmic scale "
        "from 1 to 10 to the 4. An accent curve, labelled carbon, falls steeply and ends near -13.6 at about 47 steps. "
        "A solid black curve, labelled pure chain, falls slowly and ends near -10.5 at about 14 000 steps. A dashed "
-       "black curve, labelled change per step, lies below it and ends on a dotted horizontal line near -13.4, "
-       "labelled tolerance. Right, u_n over u_0, from -0.4 to 1, against n from -10 to 10. An accent dot at 1 over "
+       "black curve, labelled change/step, lies below it and ends on a dotted horizontal line near -13.4, "
+       "labelled tolerance. Right, u_n over u_0, from -1 to 1, against n from -10 to 10. An accent dot at 1 over "
        "n = 0 is labelled carbon. Black dots, labelled silicon, lie at about -0.27 at n = plus and minus 1, about "
        "0.07 at plus and minus 2, and close to 0 further out, joined by thin lines. Two dashed grey curves, plus "
        "and minus 0.27 to the power of the distance from 0, enclose them.")
@@ -72,14 +72,14 @@ def power_fig(a, b):
     g.curve(([p[0] for p in STEP], [p[1] for p in STEP]), color="ink", width=style.CTRL, dash="dashed")
     g.curve(([p[0] for p in ERRP], [p[1] for p in ERRP]), color="ink", width=style.CTRL)
     g.curve(([p[0] for p in ERRC], [p[1] for p in ERRC]), color="accent", width=style.CTRL)
-    a.text(g(1.75, -11.0), "carbon", pos="right", color="accent")
-    a.text(g(2.1, -2.2), "pure chain", pos="right")
-    a.text(g(3.25, -6.8), "change per step", pos="left")
+    a.text(g(1.45, -12.0), "carbon", pos="left", color="accent")
+    a.text(g(2.9, -0.7), "pure chain", pos="right")
+    a.text(g(1.75, -10.6), "change/step", pos="right")
     a.text(g(3.9, TOL), "tolerance", pos="below left", color="mutedtext")
     a.caption = "the convergence"
-    h = ph.Frame(b, (-10.5, 10.5), (-0.45, 1.1), box=(0, 0, 2.3, 1.8))
-    h.axes("n", "u_n / u_0", "", "", xticks=[-10, -5, 0, 5, 10], yticks=[-0.4, 0, 0.4, 0.8], grid=False,
-           xat=-0.45, yat=-10.5)
+    h = ph.Frame(b, (-10.5, 10.5), (-1.05, 1.1), box=(0, 0, 2.3, 1.8))
+    h.axes("n", "u_n / u_0", "", "", xticks=[-10, -5, 0, 5, 10], yticks=[-1, -0.5, 0, 0.5, 1], grid=False,
+           xat=-1.05, yat=-10.5)
     b.segment(h(-10.5, 0), h(10.5, 0), color="muted", width=style.CTRL)
     for sign in (1, -1):
         xs = [t / 10 for t in range(-105, 106)]

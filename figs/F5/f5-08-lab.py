@@ -73,7 +73,7 @@ def lab_fig(a, b):
     ph.resistor(a, (4.3, 1.0), (4.3, 0.0), "1.0", size=0.6)
     ph.meter(a, (4.3, 0.0), (4.3, low), "A", side=-1)
     ph.wire(a, [(4.3, low), (0, low)])
-    for p, name, pos in ((pa, "a", "left"), (pb, "b", "above"), (pc, "c", "below"), (pd, "d", "above"),
+    for p, name, pos in ((pa, "a", "above"), (pb, "b", "above"), (pc, "c", "below"), (pd, "d", "above"),
                          ((2.2, low), "g", "below")):
         ph.junction(a, p, name, pos=pos)
     a.caption = "the network (kΩ)"
@@ -87,7 +87,7 @@ def lab_fig(a, b):
                   fill=tint("muted", 0.3), color=None)
         h.point(k + 0.88, NOM[k], hollow=True, r=1.9)
         h.point(x, GOT[k], r=1.7, color="accent")
-    b.text(h(1.75, -3.2), "nominal R", pos="left")
-    b.text(h(2.25, 1.8), "measured R", pos="right", color="accent")
+    b.text(h(2.0, -3.2), "nominal R", pos="right")
+    b.text(h(1.5, 2.4), "measured R", pos="right", color="accent")
     b.text(h(0.6, -6.6), "5 percent: ±53 to ±76 mV", pos="right", color="mutedtext")
     b.caption = "simulated readings"

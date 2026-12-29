@@ -9,4 +9,4 @@ year: 1965
 pages: 206-216
 doi: 10.1007/BF01436075
 open: false
-note: Solves least squares problems with Householder reflections instead of the normal equations, with column pivoting and an error analysis. F5 Chapter 8 follows this method in its QR fit.
+note: Solves least squares problems with Householder reflections instead of the normal equations, with column pivoting. The analysis of its rounding errors came later. F5 Chapter 8 follows this method in its QR fit.

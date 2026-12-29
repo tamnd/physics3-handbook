@@ -1,7 +1,7 @@
 ---
 title: Đại số tuyến tính
 source: content/F5-computational-physics/08-linear-algebra/index.md
-source_hash: "be74a3a2"
+source_hash: "415e1198"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Những chênh lệch lớn nhất nằm cạnh các máy phát. Mô hình DC kh
 
 Mười bốn nút chỉ là một món đồ chơi. MATPOWER còn có một lưới 13 659 nút, với kích thước và độ phức tạp như lưới cao áp châu Âu, dù các số liệu của nó là số liệu giả định [@josz2016]. Vậy chương này hỏi: máy tính giải $\mathsf{A}\mathbf{x} = \mathbf{b}$ với rất nhiều ẩn như thế nào, tốn bao nhiêu công, và khi nào ta tin được đáp số?
 
-Tập F3 đã giải các hệ nhỏ bằng phép khử (@sec:mtx-elimination) và đã gặp những hệ mong manh (@sec:mtx-ill-conditioned). Chương này xem điều gì xảy ra khi máy tính làm việc ấy, với 16 chữ số và rất nhiều ẩn. @sec:lin-elimination cho thấy vì sao một phần tử trụ quá nhỏ làm hỏng các chữ số, và việc đổi chỗ hai hàng cứu chúng ra sao. Mục ấy đếm công, $2N^3/3$ phép tính cho $N$ ẩn, và đo thời gian. @sec:lin-lu giữ lại công của phép khử để dùng cho nhiều vế phải, và giải một chuỗi $N$ ẩn với $O(N)$ phép tính. @sec:lin-condition hỏi đáp số có bao nhiêu chữ số đúng. Mục ấy gặp một ma trận làm mất cả mười sáu chữ số, rồi quay lại với ma trận suy biến của lưới điện. Các mục sau sẽ khớp dữ liệu bằng bình phương tối thiểu và tìm các mode của những vật nặng ghép nối từ trị riêng. Chúng cũng thử các phương pháp trên một mạng điện trở lắp trên bảng mạch cắm.
+Tập F3 đã giải các hệ nhỏ bằng phép khử (@sec:mtx-elimination) và đã gặp những hệ mong manh (@sec:mtx-ill-conditioned). Chương này xem điều gì xảy ra khi máy tính làm việc ấy, với 16 chữ số và rất nhiều ẩn. @sec:lin-elimination cho thấy vì sao một phần tử trụ quá nhỏ làm hỏng các chữ số, và việc đổi chỗ hai hàng cứu chúng ra sao. Mục ấy đếm công, $2N^3/3$ phép tính cho $N$ ẩn, và đo thời gian. @sec:lin-lu giữ lại công của phép khử để dùng cho nhiều vế phải, và giải một chuỗi $N$ ẩn với $O(N)$ phép tính. @sec:lin-condition hỏi đáp số có bao nhiêu chữ số đúng. Mục ấy gặp một ma trận làm mất cả mười sáu chữ số, rồi quay lại với ma trận suy biến của lưới điện. @sec:lin-least-squares khớp một đa thức với phổ của bức xạ nền vi sóng vũ trụ. Mục ấy cho thấy vì sao hệ phương trình chuẩn có thể làm mất số chữ số nhiều gấp đôi QR. @sec:lin-eigen tìm dao động của một nguyên tử cacbon trong silic từ các giá trị riêng của một chuỗi vật nặng. @sec:lin-network-lab thử lại toàn bộ chuỗi lập luận trên một mạng điện trở lắp trên bảng mạch cắm.
 
 ## Mục tiêu
 
@@ -52,7 +52,13 @@ Học xong chương này, bạn có thể:
 - phân tích một ma trận thành $\mathsf{L}$ và $\mathsf{U}$ một lần rồi dùng các thừa số ấy cho nhiều vế phải;
 - giải một hệ ba đường chéo với $O(N)$ phép tính;
 - tính chuẩn của một vectơ và của một ma trận, và số điều kiện $\kappa(\mathsf{A})$;
-- phân biệt phần dư của một đáp số với sai số của nó, và ước lượng số chữ số bị mất từ $\kappa$.
+- phân biệt phần dư của một đáp số với sai số của nó, và ước lượng số chữ số bị mất từ $\kappa$;
+- khớp một mô hình có nhiều phương trình hơn số ẩn bằng QR, và giải thích vì sao hệ phương trình chuẩn bình phương số điều kiện;
+- chọn biến của một phép khớp đa thức sao cho ma trận của nó có điều kiện tốt;
+- tìm giá trị riêng lớn nhất bằng phương pháp lũy thừa, và một giá trị riêng gần một độ dịch cho trước bằng phép lặp nghịch đảo;
+- dừng một phép lặp dựa trên phần dư, chứ không dựa trên độ thay đổi giữa hai bước liên tiếp;
+- tìm mọi giá trị riêng của một ma trận đối xứng nhỏ bằng các phép quay Jacobi, và đếm chi phí;
+- tính trước khi đo xem mỗi nguyên nhân có thể làm kết quả dịch đi bao xa, rồi đối chiếu dự đoán với số đọc.
 
 ## Bạn đã sẵn sàng chưa?
 

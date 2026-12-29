@@ -83,7 +83,7 @@ Here $\mathsf{Q}^\mathsf{T}$ is the product of the reflections, and $\mathsf{R}$
 $$ \lVert\mathsf{A}\mathbf{c} - \mathbf{y}\rVert^2 = \lVert\mathsf{R}\mathbf{c} - \mathbf{y}_1\rVert^2 + \lVert\mathbf{y}_2\rVert^2 . $$ {#eq:lin-qr-split}
 The second term does not depend on $\mathbf{c}$. The first is zero when $\mathsf{R}\mathbf{c} = \mathbf{y}_1$, a back substitution. So that $\mathbf{c}$ is the least-squares fit, and $\lVert\mathbf{y}_2\rVert^2$ is its chi-square.
 
-Reflections also keep the stretch factors, so $\kappa(\mathsf{R}) = \kappa(\mathsf{A})$. Nothing is squared. Golub showed in 1965 that this way of fitting is stable in floating point [@golub1965]. It costs about $2mn^2 - 2n^3/3$ operations for $m$ rows and $n$ columns, against about $mn^2$ to form $\mathsf{A}^\mathsf{T}\mathsf{A}$. For a tall matrix that is twice the work, a small price. The sign of $\alpha$ is chosen opposite to the first entry of the column, so that the subtraction in $\mathbf{v}$ never cancels:
+Reflections also keep the stretch factors, so $\kappa(\mathsf{R}) = \kappa(\mathsf{A})$. Nothing is squared. Golub worked out this way of fitting in detail in 1965 [@golub1965]. It costs about $2mn^2 - 2n^3/3$ operations for $m$ rows and $n$ columns, against about $mn^2$ to form $\mathsf{A}^\mathsf{T}\mathsf{A}$. For a tall matrix that is twice the work, a small price. The sign of $\alpha$ is chosen opposite to the first entry of the column, so that the subtraction in $\mathbf{v}$ never cancels:
 
 ```go file=examples/F5/linsolve/lsqeig.go region=qr
 // QRSolve returns the c that makes |A c - y| smallest, for A with more rows than columns, by Householder

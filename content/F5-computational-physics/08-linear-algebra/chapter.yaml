@@ -1,5 +1,5 @@
 title: Linear algebra
-budget: 30
+budget: 58
 concepts: [partial-pivoting, lu-factorization, condition-number]
 figures: [f5-08-opening, f5-08-elim, f5-08-time, f5-08-lines, f5-08-hilbert, f5-08-lsq, f5-08-power, f5-08-lab]
 sims: [lin-condition]

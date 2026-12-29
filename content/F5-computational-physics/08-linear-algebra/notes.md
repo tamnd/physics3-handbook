@@ -21,7 +21,7 @@ Hilbert met his matrix in 1894, when he fitted polynomials on an interval by lea
 :::
 
 ::: note {for=history}
-Fits by least squares were made with the normal equations for a century and a half after Gauss and Legendre. Läuchli showed in 1961 how they can fail on a matrix that is not ill-conditioned at all [@lauchli1961]. Householder had given the reflections in 1958, to bring a matrix to triangular form without ever squaring it [@householder1958]. Golub put the two together in 1965 [@golub1965]. He fitted by Householder's QR and showed that the result is stable in floating point. Library routines for least squares have worked that way ever since.
+Fits by least squares were made with the normal equations for a century and a half after Gauss and Legendre. Läuchli showed in 1961 how they can fail on a matrix that is not ill-conditioned at all [@lauchli1961]. Householder had given the reflections in 1958, to bring a matrix to triangular form without ever squaring it [@householder1958]. Golub put the two together in 1965 [@golub1965]. He worked out in detail how to fit by Householder's QR. The analysis of its rounding errors followed in the next few years. Library routines for least squares have worked that way ever since.
 :::
 
 ::: note {for=history}

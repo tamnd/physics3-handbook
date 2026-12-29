@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.15pt" height="149.16pt" viewBox="0 0 379.15 149.16">
 <!-- figure f5-08-lab from figs/F5/f5-08-lab.py, function lab_fig; fig:lin-lab -->
-<metadata id="m3-figure">{"name": "f5-08-lab", "source": "figs/F5/f5-08-lab.py", "function": "lab_fig", "labels": ["fig:lin-lab"], "sha256": "00559b55d9cff9994c30ad4a552b3610a66856b885cd62ec962c2391ff30aa07", "alt": "Two panels. Left, a circuit. A battery stands on the left between the bottom wire, the node g, and the node a. From a, a resistor of 1.0 goes up to the node b and one of 2.2 goes down to the node c. A resistor of 4.7 joins b and c. From b a resistor of 3.3 and from c one of 1.5 go to the node d on the right. From d a resistor of 1.0 and an ammeter, a circle with the letter A, go down to the bottom wire. Right, the predicted minus the measured voltage in mV at the nodes b, c and d, on a scale from -10 to 3. Hollow circles, labelled nominal R, lie at -0.5, -3.2 and -8.6. Dots, labelled measured R, lie at 0.0, 0.5 and 0.9, each inside a grey bar that reaches from about minus to plus 1.0, 1.5 and 1.4. A note says that the bands for 5 percent resistors, 53 to 76 mV, are off the scale."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-lab", "source": "figs/F5/f5-08-lab.py", "function": "lab_fig", "labels": ["fig:lin-lab"], "sha256": "059a1b588170eee5b7a44319f51500c0c1324c38ab417e6e077f328ebff4b775", "alt": "Two panels. Left, a circuit. A battery stands on the left between the bottom wire, the node g, and the node a. From a, a resistor of 1.0 goes up to the node b and one of 2.2 goes down to the node c. A resistor of 4.7 joins b and c. From b a resistor of 3.3 and from c one of 1.5 go to the node d on the right. From d a resistor of 1.0 and an ammeter, a circle with the letter A, go down to the bottom wire. Right, the predicted minus the measured voltage in mV at the nodes b, c and d, on a scale from -10 to 3. Hollow circles, labelled nominal R, lie at -0.5, -3.2 and -8.6. Dots, labelled measured R, lie at 0.0, 0.5 and 0.9, each inside a grey bar that reaches from about minus to plus 1.0, 1.5 and 1.4. A note says that the bands for 5 percent resistors, 53 to 76 mV, are off the scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -281,7 +281,7 @@
 <use xlink:href="#glyph-2-0" x="152.638" y="100.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="40.803" y="54.577"/>
+<use xlink:href="#glyph-0-9" x="47.894" y="47.508"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="88.433" y="13.288"/>
@@ -430,33 +430,33 @@
 <use xlink:href="#glyph-0-17" x="287.361" y="9.975"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="228.166" y="68.613"/>
-<use xlink:href="#glyph-2-9" x="232.998" y="68.613"/>
-<use xlink:href="#glyph-2-14" x="237.492" y="68.613"/>
-<use xlink:href="#glyph-2-16" x="244.536" y="68.613"/>
-<use xlink:href="#glyph-2-7" x="246.952" y="68.613"/>
-<use xlink:href="#glyph-2-2" x="251.785" y="68.613"/>
-<use xlink:href="#glyph-2-17" x="255.86" y="68.613"/>
+<use xlink:href="#glyph-2-7" x="283.28" y="68.613"/>
+<use xlink:href="#glyph-2-9" x="288.113" y="68.613"/>
+<use xlink:href="#glyph-2-14" x="292.606" y="68.613"/>
+<use xlink:href="#glyph-2-16" x="299.65" y="68.613"/>
+<use xlink:href="#glyph-2-7" x="302.067" y="68.613"/>
+<use xlink:href="#glyph-2-2" x="306.899" y="68.613"/>
+<use xlink:href="#glyph-2-17" x="310.974" y="68.613"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-18" x="260.442" y="68.613"/>
+<use xlink:href="#glyph-2-18" x="315.557" y="68.613"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-14" x="293.174" y="32.886"/>
-<use xlink:href="#glyph-2-6" x="300.218" y="32.886"/>
-<use xlink:href="#glyph-2-2" x="304.203" y="32.886"/>
-<use xlink:href="#glyph-2-19" x="308.278" y="32.886"/>
-<use xlink:href="#glyph-2-20" x="311.755" y="32.886"/>
-<use xlink:href="#glyph-2-10" x="316.49" y="32.886"/>
+<use xlink:href="#glyph-2-14" x="263.52" y="28.601"/>
+<use xlink:href="#glyph-2-6" x="270.564" y="28.601"/>
+<use xlink:href="#glyph-2-2" x="274.55" y="28.601"/>
+<use xlink:href="#glyph-2-19" x="278.624" y="28.601"/>
+<use xlink:href="#glyph-2-20" x="282.102" y="28.601"/>
+<use xlink:href="#glyph-2-10" x="286.836" y="28.601"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-6" x="319.744" y="32.886"/>
+<use xlink:href="#glyph-2-6" x="290.09" y="28.601"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-13" x="323.783" y="32.886"/>
+<use xlink:href="#glyph-2-13" x="294.129" y="28.601"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-18" x="330.524" y="32.886"/>
+<use xlink:href="#glyph-2-18" x="300.87" y="28.601"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-21" x="227.919" y="91.685"/>
