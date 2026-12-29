@@ -509,3 +509,15 @@ symbols:
     concept: earth-energy-imbalance
     volume: B2/02-the-earths-energy-balance
     local: true
+  - latex: 'T_\mathrm{s}'
+    macro: ""
+    meaning: mean temperature of the surface of a planet, in K
+    concept: greenhouse-effect
+    volume: B2/03-the-greenhouse-effect
+    local: true
+  - latex: 'T_\mathrm{a}'
+    macro: ""
+    meaning: temperature of a layer of air in the layer model, in K
+    concept: layer-model
+    volume: B2/03-the-greenhouse-effect
+    local: true

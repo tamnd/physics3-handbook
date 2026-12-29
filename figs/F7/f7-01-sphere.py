@@ -28,9 +28,13 @@ def ecl(lam, bet):
 
 
 def equ(alpha):
-    """A point of the celestial equator, tilted by EPS about the x axis (the line to the equinox)."""
-    v = np.array([math.cos(alpha), math.sin(alpha), 0.0])
-    return np.array([v[0], v[1] * math.cos(EPS) - v[2] * math.sin(EPS), v[1] * math.sin(EPS) + v[2] * math.cos(EPS)])
+    """A point of the celestial equator at right ascension alpha, in the ecliptic frame. The equator is tilted by EPS
+    about the x axis (the line to the spring equinox); for alpha from 0 to 180 degrees it lies south of the ecliptic,
+    since the Sun crosses the equator going north at the spring equinox."""
+    return np.array([math.cos(alpha), math.sin(alpha) * math.cos(EPS), -math.sin(alpha) * math.sin(EPS)])
+
+
+assert abs(math.degrees(math.asin(equ(math.pi / 2)[2])) + 23.44) < 1e-9   # the equator at RA 90 deg: beta = -23.44 deg
 
 
 def view(v):
@@ -71,7 +75,7 @@ def sphere(c):
     draw(c, [ecl(LAM, b) for b in np.linspace(0, BET, 40)], color="accent", width=1.6)
     c.point(onscreen(pole), color="ink", r=1.8, label="P", pos="above")
     c.point(onscreen(eq), color="ink", r=1.8)
-    lab = (onscreen(eq)[0] + 0.40, onscreen(eq)[1] - 0.36)   # below and right of the equinox, clear of the outline
+    lab = (onscreen(eq)[0] + 0.40, onscreen(eq)[1] - 0.36)   # below the ecliptic and the equator, with a leader
     c.segment(onscreen(eq), (lab[0], lab[1] + 0.05), color="ink", width=0.4)
     c.text(lab, "spring equinox", pos="below", gap=1)
     c.point(onscreen(star), color="accent", r=2.4)
@@ -81,5 +85,7 @@ def sphere(c):
     c.label(onscreen(ecl(LAM, BET / 2)), r"\beta", pos="right", color="accent", gap=3)
     east = max((ecl(a, 0) for a in t), key=lambda v: view(v)[0])
     c.text(onscreen(east), "ecliptic", pos="right", gap=3)   # outside the sphere
-    right = max((equ(a) for a in t), key=lambda v: view(v)[0])
-    c.text(onscreen(right), "celestial equator", pos="above right", gap=2, color="muted", halo=True)
+    # the equator leaves the front of the sphere where its depth changes sign on the right of the screen
+    limb = [equ(a) for a, b in zip(t[:-1], t[1:]) if (view(equ(a))[2] >= 0) != (view(equ(b))[2] >= 0)]
+    right = max(limb, key=lambda v: view(v)[0])
+    c.text(onscreen(right), "celestial equator", pos="right", gap=3, color="muted")

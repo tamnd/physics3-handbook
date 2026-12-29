@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-09-many.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'Dots against the number of steps from 1 to 40. The first is at 0, the second at 0.25, the third at 0.42. The sixth is at 0.66 and the eighteenth at 0.87. The last ones come close to a dashed line at 1.': 'Các chấm theo số bước từ 1 đến 40. Chấm thứ nhất ở 0, chấm thứ hai ở 0,25, chấm thứ ba ở 0,42. Chấm thứ sáu ở 0,66 và chấm thứ mười tám ở 0,87. Các chấm cuối đến gần một đường đứt nét tại 1.'
