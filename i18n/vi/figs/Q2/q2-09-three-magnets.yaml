@@ -1,0 +1,12 @@
+# The labels of figs/Q2/q2-09-three-magnets.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$0.8$': '$0{,}8$'
+'$0.64$': '$0{,}64$'
+'$0.36$': '$0{,}36$'
+'$0.50$': '$0{,}50$'
+'$0.98$': '$0{,}98$'
+'$0.02$': '$0{,}02$'
+'$0.6\,i$': '$0{,}6\,i$'
+'(a)~the list': '(a)~danh sách'
+'(b)~the three magnets': '(b)~ba nam châm'
+'Picture a: two clocks, the first with a hand of length 0.8 to the right, the second with a hand of length 0.6 straight up. Picture b: three pairs of bars. Along z they are 0.64 and 0.36, along x 0.50 and 0.50, along y 0.98 and 0.02.': 'Hình a: hai đồng hồ, đồng hồ thứ nhất có kim dài 0,8 chỉ sang phải, đồng hồ thứ hai có kim dài 0,6 chỉ thẳng lên. Hình b: ba cặp cột. Dọc theo z chúng là 0,64 và 0,36, dọc theo x là 0,50 và 0,50, dọc theo y là 0,98 và 0,02.'

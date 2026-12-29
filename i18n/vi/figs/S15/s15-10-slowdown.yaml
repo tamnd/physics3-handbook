@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-10-slowdown.py in Vietnamese.
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$\omega\;(\mathrm{rad/s})$': '$\omega\;(\mathrm{rad/s})$'
+'$\Delta t = 4.0\,\mathrm{s}$': '$\Delta t = 4{,}0\,\mathrm{s}$'
+'$\Delta\omega = -62.8\,\mathrm{rad/s}$': '$\Delta\omega = -62{,}8\,\mathrm{rad/s}$'
+'$\Delta\theta = 503\,\mathrm{rad}$': '$\Delta\theta = 503\,\mathrm{rad}$'
+'A graph of the angular velocity omega in radians per second, from 0 to 140, against the time t in seconds, from 0 to 9. A straight line falls from about 126 at time 0 to 0 at 8 seconds. The triangle under the line is shaded and marked delta theta equals 503 rad. Dashed lines make a slope triangle on the line between 2 and 6 seconds: the level side is marked delta t equals 4.0 s, and the upright side is marked delta omega equals minus 62.8 rad/s.': 'Một đồ thị của vận tốc góc omega, tính bằng radian trên giây, từ 0 tới 140, theo thời gian t, tính bằng giây, từ 0 tới 9. Một đường thẳng đi xuống từ khoảng 126 ở thời điểm 0 tới 0 ở 8 giây. Tam giác dưới đường thẳng được tô màu và ghi delta theta bằng 503 rad. Các đường nét đứt tạo một tam giác độ dốc trên đường thẳng giữa 2 và 6 giây: cạnh nằm ngang ghi delta t bằng 4,0 s, còn cạnh thẳng đứng ghi delta omega bằng trừ 62,8 rad/s.'

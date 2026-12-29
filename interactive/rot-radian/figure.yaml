@@ -1,0 +1,129 @@
+# S15, chapter 10, fig:rot-radian (01-rot-angle.md, eq:rot-radian, eq:rot-arc, eq:rot-turn). A circle of radius r with
+# one radius along the line to the right; the reader turns a second radius counterclockwise through the angle theta,
+# from 0 to a full turn (0 to 6.28 rad), and sets the radius r (0.50 m to 1.50 m). The arc between the ends of the
+# radii is s = r theta, so theta = s / r in radians, and theta in degrees is 360 theta / (2 pi). An angle within
+# 0.005 rad of a multiple of pi/4 counts as that multiple: the slider values 0.79, 3.14 and 6.28 give 45, 180 and
+# 360 degrees exactly (pi/4, pi and 2 pi rad). The start is the still figs/S15/s15-10-radian.py (RAD_THETA and RAD_R
+# of _s15_10a.py): one radian on a circle of radius 1.00 m, so the arc is as long as the radius.
+inputs:
+  - key: th
+    label:
+      en: "Angle of the turned radius, <var>θ</var> (rad)"
+      vi: "Góc quay của bán kính, <var>θ</var> (rad)"
+    min: 0
+    max: 6.28
+    step: 0.01
+    start: 1
+  - key: r
+    label:
+      en: "Radius of the circle, <var>r</var> (m)"
+      vi: "Bán kính của đường tròn, <var>r</var> (m)"
+    min: 0.5
+    max: 1.5
+    step: 0.05
+    start: 1
+readout:
+  - key: th
+    label:
+      en: "Angle in radians, <var>θ</var>"
+      vi: "Góc tính bằng radian, <var>θ</var>"
+    unit: "rad"
+    digits: 3
+  - key: deg
+    label:
+      en: "Angle in degrees"
+      vi: "Góc tính bằng độ"
+    unit: "°"
+    digits: 1
+  - key: turns
+    label:
+      en: "Turns, <var>θ</var> / 2π"
+      vi: "Số vòng, <var>θ</var> / 2π"
+    unit: ""
+    digits: 3
+  - key: s
+    label:
+      en: "Arc, <var>s</var>"
+      vi: "Độ dài cung, <var>s</var>"
+    unit: "m"
+    digits: 2
+  - key: r
+    label:
+      en: "Radius, <var>r</var>"
+      vi: "Bán kính, <var>r</var>"
+    unit: "m"
+    digits: 2
+  - key: q
+    label:
+      en: "Arc over radius, <var>s</var> / <var>r</var>"
+      vi: "Tỉ số giữa cung và bán kính, <var>s</var> / <var>r</var>"
+    unit: ""
+    digits: 3
+# The say tells five cases apart: no turn, one radian (the arc as long as the radius), half a turn (pi rad), a full
+# turn (2 pi rad) and any other angle. Each case states the rule theta = s / r; the case of one radian and the other
+# angles also say that a larger circle with the same angle has a longer arc but the same theta. Every number in a
+# say is a readout of the model.
+say:
+  zero:
+    en: "The two radii lie on top of each other, so there is no arc. With s = 0, the angle θ = s/r is {th} rad."
+    vi: "Hai bán kính trùng nhau, nên không có cung nào. Khi s = 0, góc θ = s/r bằng {th} rad."
+  one:
+    en: "At one radian the arc is as long as the radius, s = r = {r} m, and θ = {deg}°. On a larger circle the arc and the radius grow together, so θ stays {th} rad."
+    vi: "Ở một radian, cung dài đúng bằng bán kính, s = r = {r} m, và θ = {deg}°. Trên một đường tròn lớn hơn, cung và bán kính cùng tăng, nên θ vẫn là {th} rad."
+  half:
+    en: "Half a turn: the arc is half the circumference, πr = {s} m. So θ = s/r = π rad = {th} rad, the same as {deg}°."
+    vi: "Nửa vòng: cung bằng nửa chu vi, πr = {s} m. Vậy θ = s/r = π rad = {th} rad, bằng {deg}°."
+  full:
+    en: "A full turn: the arc is the whole circumference, 2πr = {s} m. So θ = s/r = 2π rad = {th} rad, the same as {deg}°."
+    vi: "Một vòng trọn: cung là cả chu vi, 2πr = {s} m. Vậy θ = s/r = 2π rad = {th} rad, bằng {deg}°."
+  other:
+    en: "The arc is {s} m and the radius {r} m, so θ = s/r = {th} rad, or {deg}°. A larger circle with this angle has a longer arc, but the same θ."
+    vi: "Cung dài {s} m và bán kính {r} m, nên θ = s/r = {th} rad, tức {deg}°. Một đường tròn lớn hơn với cùng góc này có cung dài hơn, nhưng θ không đổi."
+# The values, from python3 with the same steps as the model (mb18 radian_vals.py), from the unrounded inputs.
+checks:
+  # the start, the still: one radian on a circle of radius 1.00 m, the arc as long as the radius, 57.3 degrees
+  - in: {}
+    out: {th: 1.0, deg: 57.29577951308232, s: 1.0, r: 1.0, q: 1.0, turns: 0.15915494309189535, say: one}
+  # one radian on the largest and the smallest circle: the arc grows with the radius, theta stays 1 rad
+  - in: {r: 1.5}
+    out: {th: 1.0, deg: 57.29577951308232, s: 1.5, r: 1.5, q: 1.0, say: one}
+  - in: {r: 0.5}
+    out: {th: 1.0, deg: 57.29577951308232, s: 0.5, r: 0.5, q: 1.0, say: one}
+  # eq:rot-turn: half a turn is pi rad, 180 degrees; a full turn is 2 pi rad, 360 degrees
+  - in: {th: 3.14}
+    out: {th: 3.141592653589793, deg: 180.0, s: 3.141592653589793, q: 3.141592653589793, turns: 0.5, say: half}
+  - in: {th: 3.14, r: 0.5}
+    out: {th: 3.141592653589793, deg: 180.0, s: 1.5707963267948966, q: 3.141592653589793, say: half}
+  - in: {th: 6.28}
+    out: {th: 6.283185307179586, deg: 360.0, s: 6.283185307179586, q: 6.283185307179586, turns: 1.0, say: full}
+  - in: {th: 6.28, r: 1.5}
+    out: {th: 6.283185307179586, deg: 360.0, s: 9.42477796076938, q: 6.283185307179586, say: full}
+  # ex:rot-convert: 45 degrees is pi/4 rad, 0.785 rad
+  - in: {th: 0.79}
+    out: {th: 0.7853981633974483, deg: 45.0, s: 0.7853981633974483, turns: 0.125, say: other}
+  - in: {th: 0.79, r: 1.5}
+    out: {th: 0.7853981633974483, deg: 45.0, s: 1.1780972450961724, q: 0.7853981633974483, say: other}
+  # the quarter turn of the door of the text, pi/2 rad
+  - in: {th: 1.57}
+    out: {th: 1.5707963267948966, deg: 90.0, s: 1.5707963267948966, turns: 0.25, say: other}
+  # no turn, at both ends of the radius
+  - in: {th: 0}
+    out: {th: 0.0, deg: 0.0, s: 0.0, q: 0.0, turns: 0.0, say: zero}
+  - in: {th: 0, r: 0.5}
+    out: {th: 0.0, s: 0.0, r: 0.5, say: zero}
+  # the switches of the says next to 0, 1 rad, pi and 2 pi
+  - in: {th: 0.01}
+    out: {th: 0.01, deg: 0.5729577951308232, s: 0.01, say: other}
+  - in: {th: 0.99}
+    out: {th: 0.99, deg: 56.7228217179515, s: 0.99, say: other}
+  - in: {th: 1.01}
+    out: {th: 1.01, deg: 57.86873730821315, s: 1.01, say: other}
+  - in: {th: 3.13}
+    out: {th: 3.13, deg: 179.33578987594765, say: other}
+  - in: {th: 3.15}
+    out: {th: 3.15, deg: 180.48170546620932, say: other}
+  - in: {th: 6.27}
+    out: {th: 6.27, deg: 359.24453754702614, say: other}
+  # 2 rad on a circle of radius 0.75 m: an arc of 1.50 m
+  - in: {th: 2, r: 0.75}
+    out: {th: 2.0, deg: 114.59155902616465, s: 1.5, q: 2.0, say: other}

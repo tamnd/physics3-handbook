@@ -19,3 +19,43 @@ title: Summary
 - The trace, $J_2$ and the determinant of a tensor are the same in all axes; they are the coefficients of $\det(\mathsf{T} - \lambda\,1)$. The bolt has the trace \qty{400}{MPa} and the determinant \qty{-22500}{MPa^2}, so its principal stresses, \qty{450}{MPa} and \qty{-50}{MPa}, follow with no angle found first.
 - The isotropic tensors of rank 2 and 3 are $\delta_{ij}$ and $\varepsilon_{ijk}$. A cubic crystal such as salt has $k_{ij} = k\,\delta_{ij}$, so it conducts heat and passes light the same in every direction. A cross product is a pseudovector: in a mirror it takes the extra factor $\det\mathsf{R} = -1$, as the image of a spinning wheel shows.
 - On two threads $T = (4\pi/d)\sqrt{I\ell/(mg)}$. With the same threads, $T_{\hat{n}}^2 = T_1^2\cos^2\theta + T_2^2\sin^2\theta$ needs only periods and an angle. The phone's gyroscope gives both: the periods from the peaks, and $\tan\theta$ from the ratio of the spins about $x$ and $y$, $0.485$ for the box.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\boldsymbol{\Omega}$ | the angular velocity of the turning Earth | @sec:tns-index |
+| $\lambda$ | the latitude, or a principal value of a tensor | @sec:tns-index |
+| $\delta_{ij}$ | the Kronecker delta, 1 for equal indices and 0 otherwise | @sec:tns-index |
+| $\partial_i$ | the derivative $\partial/\partial x_i$ | @sec:tns-index |
+| $\varepsilon_{ijk}$ | the Levi-Civita symbol | @sec:tns-index |
+| $\mathsf{R}$ | the matrix that turns the axes, $R_{ij} = \hat{\mathbf{e}}'_i\cdot\hat{\mathbf{e}}_j$ | @sec:tns-rotations |
+| $\phi$ | the angle the axes turn through, or the twist angle in the lab | @sec:tns-rotations |
+| $T_{ij}$ | the components of a tensor $\mathsf{T}$ of rank 2 | @sec:tns-rotations |
+| $\Pi_{ij}$ | the momentum flux $\rho v_iv_j$ of a wind | @sec:tns-rotations |
+| $\boldsymbol{\omega}$ | the angular velocity of a rigid body | @sec:tns-inertia |
+| $\mathbf{L}$ | the angular momentum of a rigid body | @sec:tns-inertia |
+| $I_{ij}$ | the inertia tensor $\mathsf{I}$ | @sec:tns-inertia |
+| $I_1$ | the principal moment of inertia about the axis $x_1$ | @sec:tns-inertia |
+| $\hat{\mathbf{n}}$ | the unit vector along an axis or normal to a cut | @sec:tns-inertia |
+| $I_{\hat{n}}$ | the moment of inertia about the line $\hat{\mathbf{n}}$ | @sec:tns-inertia |
+| $T$ | the period of a twist on two threads, or the temperature | @sec:tns-inertia |
+| $d$ | the distance between the two threads | @sec:tns-inertia |
+| $\ell$ | the length of the threads | @sec:tns-inertia |
+| $\mathbf{t}$ | the traction, the force per square metre on a cut | @sec:tns-stress |
+| $\sigma_\mathrm{n}$ | the normal stress on a cut | @sec:tns-stress |
+| $\tau$ | the shear stress on a cut, or a torque in the lab | @sec:tns-stress |
+| $\sigma_0$ | the stress $F/A$ of a bar pulled along its axis | @sec:tns-stress |
+| $\theta$ | the angle of a normal from the axis, or of a diagonal | @sec:tns-stress |
+| $\sigma_{ij}$ | the stress tensor, or the electrical conductivity tensor | @sec:tns-stress |
+| $p$ | the pressure | @sec:tns-stress |
+| $\sigma_\pm$ | the principal stresses in a plane | @sec:tns-stress |
+| $\mathbf{q}$ | the heat flux density | @sec:tns-media |
+| $k_{ij}$ | the thermal conductivity tensor of a crystal | @sec:tns-media |
+| $k_\parallel$ | the thermal conductivity along the crystal axis | @sec:tns-media |
+| $k_\perp$ | the thermal conductivity across the crystal axis | @sec:tns-media |
+| $\varepsilon_{ij}$ | the relative permittivity tensor | @sec:tns-media |
+| $\alpha_{ij}$ | the polarizability of a molecule, $p_i = \alpha_{ij}E_j$ | @sec:tns-media |
+| $J_1$ | the trace $T_{ii}$, the first invariant | @sec:tns-invariants |
+| $J_2$ | the second invariant of a tensor | @sec:tns-invariants |
+| $J_3$ | the determinant $\det\mathsf{T}$, the third invariant | @sec:tns-invariants |

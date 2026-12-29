@@ -1,9 +1,10 @@
 source: content/R1-special-relativity/08-energy-and-momentum/chapter.yaml
-source_hash: "42ee259c"
+source_hash: "aa352f44"
 translator: agent
 reviewed_by: ""
 title: Năng lượng và động lượng
 budget: 28
 concepts: [invariant-mass-of-a-particle, mass-energy-equivalence]
-figures: [r1-08-opening, r1-08-collision, r1-08-curves, r1-08-triangle]
-sources: [lewis1909, einstein1905e, einstein1906, okun1989, rainville2005, prsa2016, kopp2011, tsuda2011, hirata1987, bionta1987, aker2022, taylor1992, french1968, morin2017, rindler1991]
+figures: [r1-08-opening, r1-08-collision, r1-08-curves, r1-08-triangle, r1-08-bertozzi, r1-08-binding, r1-08-fractions]
+sources: [lewis1909, einstein1905e, einstein1906, okun1989, rainville2005, prsa2016, kopp2011, tsuda2011, hirata1987, bionta1987, aker2022, bertozzi1964, wang2021, huang2021, cox1989, navas2024, aston1920, meitner1939, bethe1939, taylor1992, french1968, morin2017, rindler1991, krane1988]
+data: [bertozzi1964, ame2020]

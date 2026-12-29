@@ -1,0 +1,12 @@
+key: podolsky1929
+type: article
+authors: [Boris Podolsky, Linus Pauling]
+title: "The Momentum Distribution in Hydrogen-Like Atoms"
+journal: Physical Review
+volume: 34
+number: 1
+year: 1929
+pages: "109-116"
+doi: 10.1103/PhysRev.34.109
+open: false
+note: "Calculates the wave function of the momentum for all states of an atom with one electron."

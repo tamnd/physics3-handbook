@@ -32,6 +32,26 @@ title: Solutions
 4. For particles of zero mass, such as the photon.
 :::
 
+::: answer chk:emc-bertozzi
+1. Newton's $\tfrac{1}{2}mu^2$ equals $K$ at $u = c$ when $K = \tfrac{1}{2}mc^2 = \qty{0.255}{MeV}$. A proton has $u = 0.5c$ when $\gamma_u = 1/\sqrt{0.75} = 1.15470$, so $K = 0.15470 \times 938.272 = \qty{145.15}{MeV}$.
+2. $u/c = \sqrt{0.5 \times 1.522}/1.011 = 0.86286$, and $t = \qty{8.4}{m}/(0.86286c) = \qty{3.247e-8}{s}$.
+3. To check that the electrons had the energy that the accelerator gave. The heat for each electron matched it, so the slow speeds were not due to lost energy.
+4. At \qty{15}{MeV} the electron moves at $c$ to within $5.4 \times 10^{-4}$. Any rest energy far below \qty{15}{MeV} gives almost the same time, so the run shows only that $u$ does not pass $c$ by more than the error of the timing.
+:::
+
+::: answer chk:emc-nuclear
+1. Barium and krypton have $56 + 36 = 92$ protons, as many as uranium, so the neutral atoms on both sides hold 92 electrons.
+2. $B/A = 28.296/4 = \qty{7.074}{MeV}$. The mass defect is $28.296/931.494 = \qty{0.030377}{u}$, which is $7.53 \times 10^{-3}$ of the $\qty{4.032980}{u}$ of two atoms of hydrogen 1 and two neutrons.
+3. From the kinetic energy of the particles that go in. The products have more mass than the reactants.
+4. Iron 56 lies near the top of the curve, with $B/A = \qty{8.790}{MeV}$. Two of them would make tellurium 112, with only \qty{8.401}{MeV}. Every nucleus lighter than iron 56 has a smaller $B/A$, so every split lowers it too. In both cases @eq:emc-q-binding gives $Q < 0$. A light partner can still join iron with a gain, as in $^{56}\mathrm{Fe} + {}^{4}\mathrm{He} \to {}^{60}\mathrm{Ni}$ with $Q = \qty{6.3}{MeV}$, since the light nucleus climbs.
+:::
+
+::: answer chk:emc-masses-lab
+1. A single proton has nothing to bind. @eq:emc-binding gives $B = (m(^1\mathrm{H}) - m(^1\mathrm{H}))\,c^2 = 0$.
+2. Towards larger $B/A$, that is, towards the top of the curve near iron and nickel: light nuclei by fusion, heavy nuclei by fission.
+3. $10^{-6} \times \qty{931.494}{MeV} = \qty{0.93}{keV}$, about \qty{1}{keV}.
+:::
+
 ## Exercises
 
 ::: answer exr:emc-newton-fails
@@ -128,4 +148,62 @@ Use @eq:emc-gap, $1 - \beta_u \approx \tfrac{1}{2}(mc^2/E)^2$. Light takes $t = 
 
 ::: solution exr:emc-sn1987a
 (a) With $mc^2 = \qty{1e-6}{MeV}$ and $E = \qty{10}{MeV}$, $1 - \beta_u = \tfrac{1}{2}(10^{-7})^2 = 5 \times 10^{-15}$. The delay is $\qty{5.30e12}{s} \times 5 \times 10^{-15} = \qty{0.0265}{s}$. (b) The neutrino of energy $E$ is late by $t\,(mc^2)^2/(2E^2)$. With $E$ in MeV, the two delays differ by $\tfrac{1}{2}\,t\,(mc^2)^2\,(1/100 - 1/400) = \tfrac{1}{2}\,t\,(mc^2)^2 \times 0.0075$. Setting this to \qty{13}{s} gives $(mc^2)^2 = 2 \times 13/(5.30 \times 10^{12} \times 0.0075) = 6.54 \times 10^{-10}$, so $mc^2 = \qty{2.56e-5}{MeV}$, about \qty{26}{eV}. (c) The burst itself lasts a few seconds, so the spread of 13 s is not all due to the mass. A mass much above 30 eV would spread the arrivals over more than 13 s, with the slow neutrinos last, and this was not seen. Today, measurements of the decay of tritium put the mass below one electronvolt [@aker2022].
+:::
+
+::: answer exr:emc-proton-race
+$u = 0.17670c$ and $t = \qty{1.586e-7}{s}$, more than five times the \qty{2.803e-8}{s} of the electron. Newton gives $0.17881c$, 1.2 percent faster.
+:::
+
+::: solution exr:emc-proton-race
+By @eq:emc-beta-k, $u/c = \sqrt{15 \times (15 + 2 \times 938.272)}/(15 + 938.272) = \sqrt{28373.16}/953.272 = 168.443/953.272 = 0.17670$. The time is $\qty{8.4}{m}/(0.17670 \times \qty{2.99792e8}{m/s}) = \qty{1.586e-7}{s}$. The electron of \qty{15}{MeV} moves at $0.99946c$ and takes \qty{2.803e-8}{s}. Newton gives the proton $u/c = \sqrt{2 \times 15/938.272} = 0.17881$, which is 1.2 percent above $0.17670$. A proton of \qty{15}{MeV} is slow: its kinetic energy is $1.6$ percent of its rest energy.
+:::
+
+::: answer exr:emc-weigh-electron
+(a) $u/c = 0.86747$, $\gamma_u = 2.0101$, $mc^2 = \qty{0.495}{MeV}$. (b) \qty{0.877}{MeV}; \qty{0.735}{MeV} and \qty{1.007}{MeV}. (c) Near $c$, a tiny change of the time changes $\gamma_u$ a lot.
+:::
+
+::: solution exr:emc-weigh-electron
+(a) $u/c = \qty{8.4}{m}/(\qty{2.99792e8}{m/s} \times \qty{3.23e-8}{s}) = 8.4/9.6833 = 0.86747$. Then $1 - \beta_u^2 = 0.24749$ and $\gamma_u = 2.0101$, so $mc^2 = 0.5/1.0101 = \qty{0.495}{MeV}$, three percent below \qty{0.511}{MeV}. (b) At \qty{4.5}{MeV}, $u/c = 0.98660$ and $\gamma_u = 6.1286$, so $mc^2 = 4.5/5.1286 = \qty{0.877}{MeV}$. With $t = \qty{2.83e-8}{s}$, $\gamma_u = 7.1187$ and $mc^2 = \qty{0.735}{MeV}$. With $t = \qty{2.85e-8}{s}$, $\gamma_u = 5.4682$ and $mc^2 = \qty{1.007}{MeV}$. (c) Near $c$ the factor $1 - \beta_u^2$ is a small difference of two numbers close to 1. A change of 0.35 percent in the time changes it by about a quarter, and $mc^2$ follows. At \qty{15}{MeV} the measured speed, $1.0007c$, gives no $\gamma_u$ at all. The slow runs weigh the electron, and the fast ones test the limit.
+:::
+
+::: answer exr:emc-field-track
+(a) \qty{15}{m}. (b) \qty{51.71}{ns}. (c) $0.9676c$.
+:::
+
+::: solution exr:emc-field-track
+(a) The field raises the energy by \qty{1}{MeV} for each metre, so the electron needs \qty{15}{m}. (b) At \qty{15}{MeV}, $E = \qty{15.511}{MeV}$ and $pc = \sqrt{15.511^2 - 0.511^2} = \qty{15.5026}{MeV}$. The product $pc$ grows by \qty{0.29979}{MeV} each nanosecond, so the time is $15.5026/0.29979 = \qty{51.71}{ns}$. (c) The mean speed is $\qty{15}{m}/\qty{51.71}{ns} = \qty{0.29007}{m/ns}$, which is $0.9676c$. The electron spends most of the way near $c$.
+:::
+
+::: answer exr:emc-dd
+$Q = \qty{3.269}{MeV}$ for helium 3 and a neutron, and $Q = \qty{4.033}{MeV}$ for hydrogen 3 and hydrogen 1. The neutron takes \qty{2.450}{MeV}, and the helium 3 \qty{0.819}{MeV}.
+:::
+
+::: solution exr:emc-dd
+Each way has two protons on both sides, so the electrons cancel. Before, the mass is $2 \times 2.014101778 = \qty{4.028203556}{u}$. In the first way the products have $3.016029322 + 1.008664916 = \qty{4.024694238}{u}$, so $Q = 0.003509318 \times 931.494 = \qty{3.269}{MeV}$. In the second they have $3.016049281 + 1.007825032 = \qty{4.023874313}{u}$, so $Q = 0.004329243 \times 931.494 = \qty{4.033}{MeV}$. As in @ex:emc-dt, the products of the first share $Q$ in the inverse ratio of their masses. The neutron gets $3.269 \times 3.0160/4.0247 = \qty{2.450}{MeV}$, and the helium 3 the other \qty{0.819}{MeV}.
+:::
+
+::: answer exr:emc-deuteron-split
+(a) $B = \qty{2.22457}{MeV}$. (c) $E_\gamma = \qty{2.22589}{MeV}$, \qty{1.32}{keV} more than $B$. The extra energy becomes the kinetic energy of the proton and the neutron.
+:::
+
+::: hint exr:emc-deuteron-split
+At the least energy the proton and the neutron move off together, at rest relative to each other. Use the invariant $E^2 - (pc)^2$ of the whole system, before and after.
+:::
+
+::: solution exr:emc-deuteron-split
+(a) The atom of hydrogen 1 and the neutron have $1.007825032 + 1.008664916 = \qty{2.016489948}{u}$. The atom of hydrogen 2 has $\qty{2.014101778}{u}$, so the defect is $\qty{0.002388170}{u}$ and $B = 0.002388170 \times 931.494 = \qty{2.22457}{MeV}$. (b) Before the split the gamma ray has the energy $E_\gamma$ and the momentum $E_\gamma/c$, and the deuteron at rest has the energy $Mc^2$. The total has $E = E_\gamma + Mc^2$ and $pc = E_\gamma$. After the split at the least energy, the proton and the neutron move together, so the invariant of the system is $(M_\mathrm{f}c^2)^2$. The invariant is the same before and after:
+
+$$
+(E_\gamma + Mc^2)^2 - E_\gamma^2 = (M_\mathrm{f}c^2)^2 .
+$$
+
+The terms $E_\gamma^2$ cancel, and $2E_\gamma Mc^2 = (M_\mathrm{f}^2 - M^2)\,c^4$, which gives the formula. (c) Write $M_\mathrm{f}^2 - M^2 = (M_\mathrm{f} - M)(M_\mathrm{f} + M)$, with $(M_\mathrm{f} - M)\,c^2 = B$ and $M_\mathrm{f} + M = 2M + B/c^2$. Then $E_\gamma = B\,(2Mc^2 + B)/(2Mc^2) = B + B^2/(2Mc^2)$. With $Mc^2 = 2.014101778 \times 931.494 = \qty{1876.12}{MeV}$, the extra term is $2.22457^2/(2 \times 1876.12) = \qty{0.00132}{MeV}$, and $E_\gamma = \qty{2.22589}{MeV}$. The gamma ray brings momentum, and the pair must carry it away. Their motion takes the extra \qty{1.32}{keV} as kinetic energy.
+:::
+
+::: answer exr:emc-sun-life
+(a) $\qty{2.33e17}{s}$, about 7 billion years in all. (b) $\qty{9.92e26}{kg}$, five parts in ten thousand.
+:::
+
+::: solution exr:emc-sun-life
+(a) The hydrogen that can burn is $0.1 \times 0.7 \times \qty{1.99e30}{kg} = \qty{1.393e29}{kg}$. At $\qty{5.98e11}{kg}$ each second it lasts $\qty{1.393e29}{kg}/\qty{5.98e11}{kg/s} = \qty{2.33e17}{s}$. A year has $\qty{3.156e7}{s}$, so this is $7.4 \times 10^{9}$ years. About 4.57 billion years of it are already over. Detailed models of the Sun give about 10 billion years, since in the end more than a tenth of the hydrogen burns. (b) The hydrogen loses $7.12 \times 10^{-3}$ of its mass when it burns. The Sun then loses $\qty{1.393e29}{kg} \times 7.12 \times 10^{-3} = \qty{9.92e26}{kg}$, which is $4.98 \times 10^{-4}$ of its mass.
 :::

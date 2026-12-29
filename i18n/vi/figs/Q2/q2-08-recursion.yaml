@@ -1,0 +1,11 @@
+# The labels of figs/Q2/q2-08-recursion.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$-0.4$': '$-0{,}4$'
+'$-0.027$': '$-0{,}027$'
+'$-0.0036$': '$-0{,}0036$'
+'$-0.0005$': '$-0{,}0005$'
+'$0.067$': '$0{,}067$'
+'$0.13$': '$0{,}13$'
+'$0.14$': '$0{,}14$'
+'$\kappa = 0.6$': '$\kappa = 0{,}6$'
+'Three rows of five boxes for the coefficients c0 to c4, with arrows from box to box. First row, kappa equal to 1: the first box holds 1, the arrow holds 0, and all others are 0. Second row, kappa one half: 1, then minus 0.5, then zeros. Third row, kappa 0.6: 1, minus 0.4, minus 0.027, minus 0.0036, minus 0.0005, and an arrow leads on.': 'Ba hàng, mỗi hàng năm ô cho các hệ số từ c0 đến c4, với các mũi tên từ ô này sang ô kia. Hàng thứ nhất, kappa bằng 1: ô đầu tiên có số 1, mũi tên ghi 0, và mọi ô khác bằng 0. Hàng thứ hai, kappa bằng một phần hai: 1, rồi trừ 0,5, rồi toàn số không. Hàng thứ ba, kappa bằng 0,6: 1, trừ 0,4, trừ 0,027, trừ 0,0036, trừ 0,0005, và một mũi tên dẫn đi tiếp.'

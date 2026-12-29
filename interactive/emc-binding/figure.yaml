@@ -1,0 +1,103 @@
+# R1, chapter 8, fig:emc-binding. The binding energy for each nucleon, B/A, against the mass number A, for the most
+# tightly bound nuclide of each A among the measured masses of AME2020 [wang2021], as figs/R1/r1-08-binding.py, with
+# B = (Z m(1H) + N m_n - m) c^2 (eq:emc-binding) and m_u c^2 = 931.4941037 MeV. The reader sets A from 2 to 250. A dot
+# marks the nuclide on the curve; the readouts give Z, N, B, B/A and the mass defect B/c^2, in u and as a percentage of
+# the mass of the parts, Z atoms of hydrogen 1 and N neutrons. The top is nickel 62, B/A = 8.795 MeV. The start value
+# is iron 56.
+inputs:
+  - key: A
+    label:
+      en: "Mass number, <var>A</var>"
+      vi: "Số khối, <var>A</var>"
+    min: 2
+    max: 250
+    step: 1
+    start: 56
+readout:
+  - key: Z
+    label:
+      en: "Protons, <var>Z</var>"
+      vi: "Số proton, <var>Z</var>"
+    unit: ""
+    digits: 0
+  - key: N
+    label:
+      en: "Neutrons, <var>N</var>"
+      vi: "Số neutron, <var>N</var>"
+    unit: ""
+    digits: 0
+  - key: B
+    label:
+      en: "Binding energy, <var>B</var>"
+      vi: "Năng lượng liên kết, <var>B</var>"
+    unit: "MeV"
+    digits: 2
+  - key: BA
+    label:
+      en: "Binding energy for each nucleon, <var>B</var>/<var>A</var>"
+      vi: "Năng lượng liên kết riêng, <var>B</var>/<var>A</var>"
+    unit: "MeV"
+    digits: 3
+  - key: defect
+    label:
+      en: "Mass defect, <var>B</var>/<var>c</var><sup>2</sup>"
+      vi: "Độ hụt khối, <var>B</var>/<var>c</var><sup>2</sup>"
+    unit: "u"
+    digits: 4
+  - key: frac
+    label:
+      en: "Mass defect as a part of the mass of the parts"
+      vi: "Độ hụt khối so với khối lượng các thành phần"
+    unit: "%"
+    digits: 2
+say:
+  light:
+    en: "A light nucleus: B/A = {BA} MeV, and the curve climbs steeply here. Fusion of light nuclei gives the most energy for each nucleon."
+    vi: "Một hạt nhân nhẹ: B/A = {BA} MeV, và đường cong ở đây đi lên rất dốc. Nhiệt hạch các hạt nhân nhẹ cho nhiều năng lượng nhất trên mỗi nucleon."
+  rise:
+    en: "B/A = {BA} MeV still rises with A, {drop} MeV below the top."
+    vi: "B/A = {BA} MeV vẫn còn tăng theo A, thấp hơn đỉnh {drop} MeV."
+  top:
+    en: "Near the top of the curve: B/A = {BA} MeV, within {drop} MeV of nickel 62. Here neither fusion nor fission gives out energy."
+    vi: "Gần đỉnh đường cong: B/A = {BA} MeV, chỉ kém niken 62 {drop} MeV. Ở đây cả nhiệt hạch lẫn phân hạch đều không toả năng lượng."
+  peak:
+    en: "Nickel 62 is the top of the curve, B/A = {BA} MeV. Its nucleons are the most tightly bound of all nuclei."
+    vi: "Niken 62 là đỉnh của đường cong, B/A = {BA} MeV. Các nucleon của nó liên kết chặt nhất trong mọi hạt nhân."
+  fall:
+    en: "Beyond the top B/A falls slowly: {BA} MeV, {drop} MeV below nickel 62."
+    vi: "Qua khỏi đỉnh, B/A giảm chậm: {BA} MeV, thấp hơn niken 62 {drop} MeV."
+checks:
+  # computed in Python from data/Q1/ame2020 with B rounded to 0.1 keV, as in figure.js
+  # iron 56, the start value
+  - in: {}
+    out: {Z: 26, N: 30, B: 492.26, BA: 8.790357142857143, defect: 0.5284628190824693, frac: 0.9359387407311897, drop: 0.004197695852536043, sym: "Fe", say: top}
+  # the low end, hydrogen 2
+  - in: {A: 2}
+    out: {Z: 1, N: 1, B: 2.2245999999999997, BA: 1.1122999999999998, defect: 0.0023882062067420895, frac: 0.11843382652861732, drop: 7.68225483870968, sym: "H", say: light}
+  # helium 4
+  - in: {A: 4}
+    out: {Z: 2, BA: 7.073925, drop: 1.7206298387096792, sym: "He", say: light}
+  # the last step of light
+  - in: {A: 20}
+    out: {Z: 10, BA: 8.032239999999998, drop: 0.7623148387096812, sym: "Ne", say: light}
+  # the first step of rise
+  - in: {A: 21}
+    out: {Z: 10, BA: 7.971714285714286, drop: 0.8228405529953928, sym: "Ne", say: rise}
+  # the last step of rise
+  - in: {A: 55}
+    out: {Z: 25, BA: 8.765025454545455, drop: 0.029529384164224126, sym: "Mn", say: rise}
+  # nickel 62, the top
+  - in: {A: 62}
+    out: {Z: 28, BA: 8.79455483870968, drop: 0.0, sym: "Ni", say: peak}
+  # the first step of fall
+  - in: {A: 63}
+    out: {Z: 28, BA: 8.763495238095238, drop: 0.031059600614440797, sym: "Ni", say: fall}
+  # A = 141: the most tightly bound is cerium 141, not the barium 141 of the fission
+  - in: {A: 141}
+    out: {Z: 58, BA: 8.355395744680852, drop: 0.43915909402882747, sym: "Ce", say: fall}
+  # uranium 235
+  - in: {A: 235}
+    out: {Z: 92, BA: 7.590914893617021, drop: 1.2036399450926583, sym: "U", say: fall}
+  # the high end, californium 250
+  - in: {A: 250}
+    out: {Z: 98, N: 152, B: 1869.9892, BA: 7.4799568, defect: 2.007515874305797, frac: 0.7963680791602318, drop: 1.3145980387096792, sym: "Cf", say: fall}

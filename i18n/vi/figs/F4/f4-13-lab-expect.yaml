@@ -1,0 +1,9 @@
+# The labels of figs/F4/f4-13-lab-expect.py in Vietnamese.
+'(a) A graph of the distance along the table against the time for the two rolling marbles. The ramp marble moves ahead at first while the cycloid marble drops; the cycloid marble passes it at 0.225 seconds, 7 centimetres from the start, and reaches the end, 80 centimetres along, at 0.603 seconds, against 0.756 for the ramp. (b) Five dots for each track: those of the cycloid lie near 0.62 seconds and those of the ramp near 0.78. A solid line under each group marks the rolling time and a dashed line lower down the sliding time.': '(a) Đồ thị quãng đường dọc theo bàn theo thời gian của hai viên bi lăn. Lúc đầu viên bi trên máng thẳng dẫn trước trong khi viên bi trên đường cycloid lao xuống; viên bi trên đường cycloid vượt lên lúc 0,225 giây, cách điểm xuất phát 7 xentimét, và tới điểm cuối, cách 80 xentimét, lúc 0,603 giây, so với 0,756 giây trên máng thẳng. (b) Mỗi máng năm chấm: các chấm của đường cycloid nằm gần 0,62 giây, các chấm của máng thẳng gần 0,78 giây. Dưới mỗi nhóm, một đường liền đánh dấu thời gian lăn và một đường nét đứt thấp hơn đánh dấu thời gian trượt.'
+'(a)~the race, computed': '(a)~cuộc đua, tính toán'
+'(b)~five runs on each track': '(b)~năm lần chạy trên mỗi máng'
+'ramp': 'máng thẳng'
+'cycloid': 'cycloid'
+'passes': 'vượt lên'
+'rolling': 'lăn'
+'sliding': 'trượt'
