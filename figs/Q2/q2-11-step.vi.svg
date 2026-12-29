@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.27pt" height="143.99pt" viewBox="0 0 379.27 143.99">
 <!-- figure q2-11-step from figs/Q2/q2-11-step.py, function step; fig:ptb-step -->
-<metadata id="m3-figure">{"name": "q2-11-step", "source": "figs/Q2/q2-11-step.py", "function": "step", "labels": ["fig:ptb-step"], "sha256": "e8b52d5a00ee6a4068371fbcb4b2668eb411c649dbc7247a7e4337ac40199cad", "sidecar": "f390d7f70d8a139d713ce723dcfc92e7d306f699b6ef3ad69a7d7a89c8c4fed9", "alt": "Picture a: a box from 0 to 1 nanometre whose floor is at 0 in the left half and at 1 electronvolt in the right half. Black lines for the levels at 0.71, 2.05 and 3.88 electronvolts, each a little above a grey dashed line at 0.38, 1.50 and 3.38. Picture b: two densities against the place. The grey one is a symmetric hill in the middle with the height 2. The red one is higher and its top lies left of the middle, at 0.38 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-step", "source": "figs/Q2/q2-11-step.py", "function": "step", "labels": ["fig:ptb-step"], "sha256": "7ae9ee8c341931dd0cadb38fff119e7d90f10e7c5d65a427d3562c7c07032149", "sidecar": "f390d7f70d8a139d713ce723dcfc92e7d306f699b6ef3ad69a7d7a89c8c4fed9", "alt": "Picture a: a box from 0 to 1 nanometre whose floor is at 0 in the left half and at 1 electronvolt in the right half. Black lines for the levels at 0.71, 2.05 and 3.88 electronvolts, each a little above a grey dashed line at 0.38, 1.50 and 3.38. Picture b: two densities against the place. The grey one is a symmetric hill in the middle with the height 2. The red one is higher and its top lies left of the middle, at 0.38 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,13 +296,13 @@
 <use xlink:href="#glyph-1-2" x="254.046" y="10.613"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-7" x="207.326" y="37.01"/>
-<use xlink:href="#glyph-2-10" x="211.156" y="37.01"/>
+<use xlink:href="#glyph-2-7" x="278.092" y="33.814"/>
+<use xlink:href="#glyph-2-10" x="281.923" y="33.814"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-11" x="217.904" y="37.01"/>
-<use xlink:href="#glyph-2-12" x="222.316" y="37.01"/>
-<use xlink:href="#glyph-2-7" x="226.405" y="37.01"/>
+<use xlink:href="#glyph-2-11" x="288.67" y="33.814"/>
+<use xlink:href="#glyph-2-12" x="293.082" y="33.814"/>
+<use xlink:href="#glyph-2-7" x="297.172" y="33.814"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-13" x="308.139" y="68.677"/>
