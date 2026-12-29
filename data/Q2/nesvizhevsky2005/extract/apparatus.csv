@@ -1,0 +1,11 @@
+# Nesvizhevsky et al. (2005), Eur. Phys. J. C 40, 479: numbers as printed
+quantity,value,unit,place
+mirror_length,12,cm,section 2.2
+scatterer_length,10,cm,section 2.2
+horizontal_speed,4.9,m/s,figure 12
+scatterer_roughness,0.7,um,section 2.2
+background,0.0006,1/s,figure 12 between the lines at 0.0005 and 0.0007
+height_1_measured,12.2,um,conclusion; errors 1.8 systematic and 0.7 statistical
+height_2_measured,21.6,um,conclusion; errors 2.2 systematic and 0.7 statistical
+height_1_theory,13.7,um,equation 7
+height_2_theory,24.0,um,equation 7
