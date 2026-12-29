@@ -10,7 +10,7 @@ Một nhà máy hơi nước đốt nhiên liệu bên ngoài môi chất. Ngọ
 
 ## Máy nén, buồng đốt, tuabin
 
-::: figure fig:pwp-gas-turbine {fig=b2-04-gas-turbine width=0.91}
+::: figure fig:pwp-gas-turbine {fig=b2-04-gas-turbine width=0.9}
 Một tuabin khí cho nhà máy điện. Máy nén nén không khí bên ngoài lên khoảng 20 lần áp suất ban đầu. Khí thiên nhiên cháy trong không khí ấy ở buồng đốt, với áp suất không đổi. Khí nóng giãn nở qua tuabin, và tuabin quay cả máy nén lẫn máy phát trên cùng một trục. Khí thải ra ở khoảng $\qty{600}{°C}$. Các số từ 1 đến 4 đánh dấu các trạng thái giữa các bộ phận.
 :::
 

@@ -492,7 +492,7 @@
 - id: heat-rate
   term:
     en: heat rate
-    vi: suất hao nhiệt
+    vi: suất tiêu hao nhiệt
   forms:
     en: [heat rates]
   home: B2/04-heat-engines-and-power-plants/05-pwp-cooling

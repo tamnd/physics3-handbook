@@ -23,7 +23,7 @@ Mỗi dòng cho thời điểm bắt đầu của giờ theo giờ địa phươ
 *Phân tích.*
 
 1. Trong một giờ, công suất $\qty{1}{MW}$ phát ra $\qty{1}{MW} \times \qty{3600}{s} = \qty{3.6}{GJ}$. Vậy hiệu suất của mỗi giờ là
-$$ \eta = \frac{3{,}6\,P}{H} , $$ {#eq:pwp-lab-eta}
+$$ \eta = \frac{3.6\,P}{H} , $$ {#eq:pwp-lab-eta}
 với $P$ tính bằng MW và $H$ tính bằng GJ. Tính nó cho mỗi giờ của cả hai tổ máy.
 2. Vẽ công suất của mỗi tổ máy theo thời gian. Rồi vẽ $\eta$ theo $P$ cho cả hai tổ máy trên cùng một đồ thị.
 3. Vẽ $H$ theo $P$ cho mỗi tổ máy. Khớp một đường thẳng,
@@ -54,13 +54,13 @@ Nhiệt của nhiên liệu đốt trong mỗi giờ theo công suất thô, cho
 :::
 
 Đường thẳng không đi qua gốc. Ngay cả khi không tải, một tổ máy vẫn phải giữ lò hơi nóng, quay các cỗ máy thắng ma sát và chạy các máy bơm và quạt. Việc đó tốn lượng nhiên liệu $H_0$ mỗi giờ, $\qty{212}{GJ}$ hay $\qty{59}{MW}$ nhiên liệu với tổ máy than. Mỗi megaoát giờ thêm vào tốn thêm $b$. Vậy hiệu suất là
-$$ \eta = \frac{3{,}6\,P}{H_0 + b\,P} , $$
+$$ \eta = \frac{3.6\,P}{H_0 + b\,P} , $$
 tăng theo tải và tiến về $3{,}6/b$. Ở nửa tải, phần cố định chiếm một phần lớn hơn của nhiên liệu, và hiệu suất thấp hơn. Với tổ máy than, đường thẳng cho $3{,}6 \times 397/(212 + 8{,}90 \times 397) = 0{,}382$ ở tải đầy đủ. Ở nửa tải nó cho $3{,}6 \times 198{,}5/(212 + 8{,}90 \times 198{,}5) = 0{,}361$. Phần cố định của chu trình hỗn hợp chiếm một phần lớn hơn trong nhiên liệu của nó, 8 phần trăm ở tải đầy đủ so với 6 phần trăm của tổ máy than, nên nó mất nhiều hơn: đường thẳng của nó giảm từ 0,465 ở tải đầy đủ xuống 0,430 ở nửa tải. Nửa tải của nó, $\qty{130}{MW}$, nằm dưới giờ ổn định thấp nhất, $\qty{161}{MW}$, nên 0,430 là giá trị mà đường thẳng cho ở đó, chứ không phải giá trị đã quan sát được.
 
 Năm giờ bị bỏ ra nằm trên đường thẳng của các giờ khác từ $\qty{130}{GJ}$ đến $\qty{480}{GJ}$. Nếu đưa chúng vào, đường thẳng của chu trình hỗn hợp trở thành $H_0 = \qty{277}{GJ}$ và $b = \qty{6.64}{GJ/(MW h)}$. Khi đó năm giờ trong 329 giờ nâng $H_0$ lên thêm hai phần ba, và hiệu suất mà đường thẳng cho ở nửa tải giảm xuống 0,410. Một vài giờ nằm xa đường thẳng có thể kéo một đường khớp bình phương tối thiểu đi rất xa.
 
 @fig:pwp-lab-temp cho 131 giờ của West Phoenix ở $\qty{250}{MW}$ trở lên. Các đường khớp cho
-$$ P = \qty{259.2}{MW} - \qty{0.200}{MW/K} \times T , \qquad \eta = 0{,}4672 - \qty{1.6e-4}{K^{-1}} \times T , $$
+$$ P = \qty{259.2}{MW} - \qty{0.200}{MW/K} \times T , \qquad \eta = 0.4672 - \qty{1.6e-4}{K^{-1}} \times T , $$
 với $T$ là nhiệt độ không khí tính bằng °C. Trong các giờ được giữ, công suất giảm $\qty{0.200}{MW}$ cho mỗi kelvin của không khí, tức là $\qty{7}{MW}$ hay 3 phần trăm từ $\qty{5}{°C}$ đến $\qty{40}{°C}$. Hiệu suất chỉ giảm từ 0,466 xuống 0,461. Giờ cao nhất của mỗi ngày trung bình là $\qty{259}{MW}$ vào tháng 1 và $\qty{255}{MW}$ vào tháng 6.
 
 ::: figure fig:pwp-lab-temp {fig=b2-04-lab-temp width=0.9}

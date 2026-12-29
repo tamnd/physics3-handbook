@@ -1,7 +1,7 @@
 ---
 title: Những hiểu lầm về nhà máy điện
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/07-pwp-misconceptions.md
-source_hash: "175a4644"
+source_hash: "f00a4f56"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Nhà máy điện thì lớn, nóng và ở xa, còn những con số đến đ�
 :::
 
 ::: misconception mis:pwp-world-waste (Một nhà máy 40 phần trăm phí 60 phần trăm năng lượng của thế giới)
-"Các nhà máy điện vứt bỏ phần lớn năng lượng của chúng ta." Chúng vứt bỏ 60 phần trăm nhiên liệu mà chúng đốt, chứ không phải của toàn bộ năng lượng. Phần lớn nhiên liệu của thế giới được đốt ngoài các nhà máy điện, trong nhà ở, nhà máy sản xuất và động cơ. Năm 2024, các nhà máy của thế giới làm ra $\qty{18276}{TW h}$ điện từ than, khí và dầu [@owid2026energy]. Với hiệu suất trung bình 0,40, một giá trị mô hình, chúng đã đốt $\qty{45700}{TW h}$ nhiên liệu và nhả ra $\qty{27400}{TW h}$ dưới dạng nhiệt. Đó là 16 phần trăm của $\qty{176737}{TW h}$ năng lượng sơ cấp của thế giới, theo cách tính thay thế của Chương 1 [@owid2026energy]. Phần mất là lớn, nhưng nó là một phần sáu, không phải ba phần năm.
+"Các nhà máy điện vứt bỏ phần lớn năng lượng của chúng ta." Chúng vứt bỏ 60 phần trăm nhiên liệu mà chúng đốt, chứ không phải của toàn bộ năng lượng. Phần lớn nhiên liệu của thế giới được đốt ngoài các nhà máy điện, trong nhà ở, nhà máy sản xuất và động cơ. Năm 2024, các nhà máy của thế giới làm ra $\qty{18276}{TW h}$ điện từ than, khí và dầu [@owid2026energy]. Với hiệu suất trung bình 0,40, một giá trị mô hình, chúng đã đốt $\qty{45700}{TW h}$ nhiên liệu và nhả ra $\qty{27400}{TW h}$ dưới dạng nhiệt (@sec:pwp-cooling). Đó là 16 phần trăm của $\qty{176737}{TW h}$ năng lượng sơ cấp của thế giới, theo cách tính thay thế của Chương 1 [@owid2026energy]. Phần mất là lớn, nhưng nó là một phần sáu, không phải ba phần năm.
 :::
 
 ::: misconception mis:pwp-water-used-up (Nước làm mát bị dùng hết)

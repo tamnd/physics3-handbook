@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/solutions.md
-source_hash: "7fc2557c"
+source_hash: "ea72a7ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -192,7 +192,7 @@ Với câu (a), viết $T_2 = kT_1$ và $T_4 = T_3/k$, nên $w/c_p = T_3 - T_3/k
 (a) $\bar T_\mathrm{c} = (T_4 - T_1)/\ln(T_4/T_1)$. (b) $\bar T_\mathrm{c}/\bar T_\mathrm{h} = T_1/T_2$. (c) $\bar T_\mathrm{h} = \qty{1091}{K}$, $\bar T_\mathrm{c} = \qty{463}{K}$, $\eta = 0{,}575$. (d) Cặp máy nhả nhiệt ở $\qty{306}{K}$ thay vì ở nhiệt độ trung bình $\qty{463}{K}$.
 :::
 
-::: solution exr:pwp-brayton-means
+::: hint exr:pwp-brayton-means
 (a) Ở áp suất không đổi, mỗi kilôgam nhận $\mathrm{d}q = c_p\,\mathrm{d}T$, và entropy của nó tăng $\mathrm{d}s = c_p\,\mathrm{d}T/T$. Vậy $q_\mathrm{in} = c_p(T_3 - T_2)$ và $\Delta s = c_p \ln(T_3/T_2)$. Nhiệt độ trung bình là $\bar T_\mathrm{h} = q_\mathrm{in}/\Delta s = (T_3 - T_2)/\ln(T_3/T_2)$. Tương tự, nhiệt nhả ra từ 4 tới 1 có $\bar T_\mathrm{c} = (T_4 - T_1)/\ln(T_4/T_1)$. (b) Cả hai bước đoạn nhiệt đều đổi nhiệt độ theo cùng thừa số $r_p^{(\gamma-1)/\gamma}$, nên $T_3/T_2 = T_4/T_1$, và hai lôgarit bằng nhau. Khi đó $\bar T_\mathrm{c}/\bar T_\mathrm{h} = (T_4 - T_1)/(T_3 - T_2)$. Với $T_4 = T_3 T_1/T_2$, tử số là $T_1(T_3 - T_2)/T_2$, nên $\bar T_\mathrm{c}/\bar T_\mathrm{h} = T_1/T_2 = r_p^{(1-\gamma)/\gamma}$, và $1 - \bar T_\mathrm{c}/\bar T_\mathrm{h}$ chính là @eq:pwp-brayton. (c) $T_2 = \qty{288.15}{K} \times 20^{0{,}2857} = \qty{678.2}{K}$ và $T_4 = \qty{1644}{K}/2{,}354 = \qty{698.5}{K}$. Khi đó $\bar T_\mathrm{h} = 965{,}8/\ln 2{,}424 = \qty{1091}{K}$ và $\bar T_\mathrm{c} = 410{,}4/\ln 2{,}424 = \qty{463}{K}$, nên $\eta = 1 - 463/1091 = 0{,}575$. (d) Tuabin khí nhả nhiệt ở nhiệt độ trung bình $\qty{463}{K}$, cao hơn hẳn không khí. Một chu trình hơi nước đặt trên đường khí thải nhận nhiệt đó và nhả nó ở $\qty{306}{K}$. Một cặp máy lí tưởng giữ nguyên $\bar T_\mathrm{h}$ sẽ đạt $1 - 306/1091 = 0{,}72$ (Mục 4).
 :::
 

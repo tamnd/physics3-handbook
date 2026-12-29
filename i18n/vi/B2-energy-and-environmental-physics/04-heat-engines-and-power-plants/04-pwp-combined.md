@@ -28,7 +28,7 @@ Nhà chế tạo OGT5-4000F bán nó dưới dạng một nhà máy chu trình h
 *Kế hoạch.* Riêng tuabin khí cho $\qty{329}{MW}$ với hiệu suất 41 phần trăm. Tuabin hơi cho phần còn lại của $\qty{485}{MW}$ mà không cần thêm nhiên liệu. Nhiệt mà lò hơi nhận được suy ra từ entanpi của nitơ.
 
 *Lời giải.* Tuabin khí đốt nhiên liệu với công suất $\qty{329}{MW}/0{,}41 = \qty{802}{MW}$, và $\qty{473}{MW}$ không biến thành công. Tuabin hơi cho $\qty{485}{MW} - \qty{329}{MW} = \qty{156}{MW}$. Vậy cặp máy có
-$$ \eta = \frac{\qty{485}{MW}}{\qty{802}{MW}} = 0{,}604 . $$
+$$ \eta = \frac{\qty{485}{MW}}{\qty{802}{MW}} = 0.604 . $$
 Làm nguội nitơ từ $\qty{599}{°C}$ xuống $\qty{90}{°C}$ nhả ra $\qty{551}{kJ/kg}$ theo các bảng JANAF [@chase1998]. Với $\qty{724}{kg/s}$, con số đó là $\qty{399}{MW}$. Vậy $r = 399/473 = 0{,}84$, và chu trình hơi nước biến $\eta_2 = 156/399 = 0{,}39$ nhiệt của nó thành công. Để kiểm tra, @eq:pwp-combined cho $0{,}41 + 0{,}84 \times 0{,}39 \times 0{,}59 = 0{,}60$.
 
 *Kiểm tra.* Nhà chế tạo cho nhà máy hiệu suất 61,0 phần trăm [@omterra2026ogt5], gần với 0,604 của ta. Chu trình hơi nước đạt gần 0,40, bằng chu trình đơn giản trong @ex:pwp-rankine. Cặp máy tốt hơn hẳn từng phần. Một tuabin khí 41 phần trăm và một nhà máy hơi nước 39 phần trăm cùng nhau đạt 60 phần trăm.
@@ -65,7 +65,7 @@ Các nhà máy thật lấy cả hai cái lợi. Chúng đun sôi nước ở ba
 ## Giới hạn của cặp máy
 
 Cặp máy nhận nhiệt trong buồng đốt của tuabin khí và nhả nhiệt trong bình ngưng của chu trình hơi nước. Giới hạn Carnot của nó do hai nhiệt độ ấy đặt ra. Với khí ở $\qty{1644}{K}$ và bình ngưng ở $\qty{306}{K}$, ứng với $\qty{5}{kPa}$, giới hạn đó là
-$$ \eta_\mathrm{C} = 1 - \frac{\qty{306}{K}}{\qty{1644}{K}} = 0{,}814 . $$
+$$ \eta_\mathrm{C} = 1 - \frac{\qty{306}{K}}{\qty{1644}{K}} = 0.814 . $$
 Con số này cao hơn hẳn 0,638 của nhà máy than ở Mục 1. Tuabin khí có thể chạy nóng đến thế vì các cánh của nó được làm mát và khí nóng chỉ chạm vào chúng trong một khoảnh khắc. Các ống thép của lò hơi thì giữ hơi áp suất cao suốt hàng chục năm.
 
 Mục 2 đã cho một thước đo tốt hơn. Một chu trình lí tưởng đạt $1 - T_\mathrm{c}/\bar T_\mathrm{h}$, với $\bar T_\mathrm{h}$ là nhiệt độ trung bình mà nó nhận nhiệt (@eq:pwp-mean-temp). Buồng đốt đun nóng không khí từ $\qty{678}{K}$ lên $\qty{1644}{K}$ ở áp suất không đổi. Với một chất khí có $c_p$ không đổi, nhiệt độ trung bình của phần nhiệt đó là
@@ -79,7 +79,7 @@ Hiệu suất thuận nghịch trong của Mục 1 cho $1 - \sqrt{306/1644} = 0{
 Hiệu suất cao nhất của một chu trình hỗn hợp từng được ghi nhận mà chúng tôi tìm thấy, tính đến năm 2026, là của Keadby 2, ở miền bắc nước Anh. Nhà máy có một tuabin khí OGT5-9000HL, tuabin nén không khí lên 24 lần áp suất của không khí bên ngoài và thải khí ra ở $\qty{670}{°C}$ [@omterra2026hl]. Nhà máy cho $\qty{849.45}{MW}$ với hiệu suất 64,18 phần trăm, một kỉ lục được xác nhận vào tháng 5 năm 2024 [@omterra2024keadby]. Nhà chế tạo không nói công suất ấy là công suất thô hay công suất tịnh. Các nhà chế tạo tuabin khí tính hiệu suất theo nhiệt trị thấp của khí, nên con số này nhiều khả năng cũng tính như vậy. Nhà máy đốt khí với công suất $\qty{849.45}{MW}/0{,}6418 = \qty{1324}{MW}$. Một tuabin khí chạy nóng hơn biến nhiều nhiệt hơn thành công ngay ở động cơ thứ nhất, và để lại khí thải nóng hơn cho hơi tốt hơn.
 
 Các nhà máy điện khí của Việt Nam nằm gần bờ biển ở miền Nam, nơi các đường ống từ các mỏ khí ngoài khơi vào bờ. Cụm lớn nhất ở Phú Mỹ, về phía đông nam trung tâm Thành phố Hồ Chí Minh. Phú Mỹ là một phần của thành phố từ tháng 7 năm 2025, khi thành phố sáp nhập tỉnh Bà Rịa-Vũng Tàu. Năm 2023 các nhà máy điện của Việt Nam đốt $\qty{190374}{TJ}$ khí thiên nhiên [@unsd2025balances, p. 349] và làm ra $\qty{26.36}{TW h}$ điện từ khí [@owid2026energy]. Đó là $\qty{94896}{TJ}$, nên
-$$ \frac{\qty{94896}{TJ}}{\qty{190374}{TJ}} = 0{,}50 . $$
+$$ \frac{\qty{94896}{TJ}}{\qty{190374}{TJ}} = 0.50 . $$
 Đây là một con số thô, tính theo nhiệt trị thấp, và nó thấp hơn kỉ lục rất nhiều. Phần lớn các nhà máy đã cũ, nhiều nhà máy chạy dưới tải đầy đủ, và không khí ở miền Nam nóng. Mục 6 đo hai trong các ảnh hưởng này, tải và cái nóng của không khí, trong dữ liệu của các nhà máy thật.
 
 ::: check chk:pwp-combined

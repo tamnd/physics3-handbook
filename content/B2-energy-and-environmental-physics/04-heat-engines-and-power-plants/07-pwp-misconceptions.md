@@ -21,7 +21,7 @@ Power plants are large, hot and far away, and the numbers that reach the news ar
 :::
 
 ::: misconception mis:pwp-world-waste (A plant of 40 percent wastes 60 percent of the energy of the world)
-"Power plants throw away most of our energy." They throw away 60 percent of the fuel that they burn, not of all energy. Most of the fuel of the world is burnt outside power plants, in homes, factories and engines. In 2024 the plants of the world made $\qty{18276}{TW h}$ of electricity from coal, gas and oil [@owid2026energy]. At a mean efficiency of 0.40, a model value, they burnt $\qty{45700}{TW h}$ of fuel and gave out $\qty{27400}{TW h}$ as heat. That is 16 percent of the $\qty{176737}{TW h}$ of primary energy of the world, by the substitution count of Chapter 1 [@owid2026energy]. The loss is large, but it is a sixth, not three fifths.
+"Power plants throw away most of our energy." They throw away 60 percent of the fuel that they burn, not of all energy. Most of the fuel of the world is burnt outside power plants, in homes, factories and engines. In 2024 the plants of the world made $\qty{18276}{TW h}$ of electricity from coal, gas and oil [@owid2026energy]. At a mean efficiency of 0.40, a model value, they burnt $\qty{45700}{TW h}$ of fuel and gave out $\qty{27400}{TW h}$ as heat (@sec:pwp-cooling). That is 16 percent of the $\qty{176737}{TW h}$ of primary energy of the world, by the substitution count of Chapter 1 [@owid2026energy]. The loss is large, but it is a sixth, not three fifths.
 :::
 
 ::: misconception mis:pwp-water-used-up (Cooling water is used up)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.79pt" height="179.81pt" viewBox="0 0 316.79 179.81">
 <!-- figure b2-04-heat-rate from figs/B2/b2-04-heat-rate.py, function heat_rate; fig:pwp-heat-rate -->
-<metadata id="m3-figure">{"name": "b2-04-heat-rate", "source": "figs/B2/b2-04-heat-rate.py", "function": "heat_rate", "labels": ["fig:pwp-heat-rate"], "sha256": "90a79b507613a419f7078b0d31f53188dd733f21f91d39831672b0bf4aff5538", "sidecar": "aa6063fcb70ba6d5ffed15fedee3851c5930948f6000422b8841b9932f3e452e", "alt": "A falling curve: the heat rate in kilojoules per kilowatt hour, from 4000 to 16000, against the efficiency, from 0.2 to 0.7. At 0.25 the heat rate is 14400, at 0.4 it is 9000 and at 0.7 about 5100. Four dots lie on the curve: the coal plant at 0.386 and about 9300, the OGT5-4000F at 0.410 and 8780, a combined cycle at 0.610 and 5900, and Keadby 2 at 0.642 and 5610."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-heat-rate", "source": "figs/B2/b2-04-heat-rate.py", "function": "heat_rate", "labels": ["fig:pwp-heat-rate"], "sha256": "90a79b507613a419f7078b0d31f53188dd733f21f91d39831672b0bf4aff5538", "sidecar": "67258c8279266b54c3fa543d77cc10292f597f16e15ca8f44b460d43ac70e4bc", "alt": "A falling curve: the heat rate in kilojoules per kilowatt hour, from 4000 to 16000, against the efficiency, from 0.2 to 0.7. At 0.25 the heat rate is 14400, at 0.4 it is 9000 and at 0.7 about 5100. Four dots lie on the curve: the coal plant at 0.386 and about 9300, the OGT5-4000F at 0.410 and 8780, a combined cycle at 0.610 and 5900, and Keadby 2 at 0.642 and 5610."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
