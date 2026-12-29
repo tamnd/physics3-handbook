@@ -1,5 +1,5 @@
 title: Small oscillations
-budget: 36
+budget: 38
 concepts: [mass-matrix, small-oscillation-approximation, vibrational-mode-count]
 figures: [m3-06-opening, m3-06-predict, m3-06-parabola, m3-06-couplings, m3-06-pendulums, m3-06-start, m3-06-count, m3-06-bend, m3-06-dipole, m3-06-cart, m3-06-runaway, m3-06-fork, m3-06-wilberforce, m3-06-exchange, m3-06-exr-ring, m3-06-exr-balances]
 interactive: [sml-modes, sml-co2, sml-wilberforce]

@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-09-paths.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'(a)~two parts and their sum': '(a)~hai phần và tổng của chúng'
+'(b)~two detectors': '(b)~hai máy đếm'
+'Picture a: four sums of two hands, drawn tip to tail. At 0 degrees both hands point to the right, and the sum is two hands long. At 180 degrees the red hand points down, and the sum is a slanted arrow. At 360 degrees the red hand points back to the left, and nothing is left. At 720 degrees it is as at 0. Picture b: the share of detector 1 falls from 1 at 0 degrees to 0 at 360 and is back at 1 at 720. The share of detector 2 does the opposite.': 'Hình a: bốn tổng của hai kim, vẽ kim này nối tiếp kim kia. Ở 0 độ, cả hai kim chỉ sang phải và tổng dài bằng hai kim. Ở 180 độ, kim đỏ chỉ xuống và tổng là một mũi tên chéo. Ở 360 độ, kim đỏ chỉ ngược lại sang trái và không còn lại gì. Ở 720 độ, mọi thứ như ở 0 độ. Hình b: phần của máy đếm 1 giảm từ 1 tại 0 độ xuống 0 tại 360 và trở lại 1 tại 720. Phần của máy đếm 2 thay đổi ngược lại.'

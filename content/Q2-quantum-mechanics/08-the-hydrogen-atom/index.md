@@ -16,6 +16,8 @@ That is the riddle of this chapter. The picture of 1913 is wrong, and its number
 
 You can now do what he did. Chapter 7 gave you the angles, so only the distance is left. Section 1 turns two particles into one and takes all units out of the equation (@sec:hyd-one-particle). Section 2 looks at the wave close to the proton and far away from it. Join the two ends, and you have the ground state (@sec:hyd-ends). Section 3 finds all other states with a series, and there the whole number $n$ appears (@sec:hyd-series). Section 4 counts the states of each level. It asks why the levels of hydrogen are shared by so many, and those of sodium are not (@sec:hyd-counting). Section 5 asks how far from the proton the electron is, and gives four answers to this one question (@sec:hyd-radial).
 
+Then you put the atom to use. Section 6 draws the states in three ways and says what each picture hides (@sec:hyd-orbitals). Section 7 shows how the energy is divided between attraction and motion (@sec:hyd-means). Section 8 meets the relatives of hydrogen, from an atom with a muon to an atom as large as a bacterium (@sec:hyd-relatives). Section 9 asks for the momentum of the electron and compares the answer with an experiment (@sec:hyd-momentum). In Section 10 you test the levels on measured lines, and you find a small rest that this chapter cannot explain (@sec:hyd-levels-lab).
+
 ## Goals
 
 After this chapter you can:
@@ -28,7 +30,12 @@ After this chapter you can:
 - count the states of a level, and find $n^2$;
 - say what is special about a force that goes as $1/r^2$, and why sodium differs from hydrogen;
 - sketch the first six functions of the distance, and count their nodes;
-- tell the density at a point from the probability in a shell, and find the share inside a sphere.
+- tell the density at a point from the probability in a shell, and find the share inside a sphere;
+- read $n$ and $l$ from a picture of an orbital, and say what the picture hides;
+- use the balance of kinetic and potential energy;
+- find the size and the energies of any atom with two particles;
+- calculate the momenta in the ground state, and say how they are measured;
+- find levels from measured lines, and judge a small rest.
 
 ## Prerequisites
 
@@ -45,4 +52,5 @@ Before you read on, write down your answers. You check them in the chapter.
 5. In the level $n = 3$ the angular momentum number $l$ can be 0, 1 or 2. Which of these states has the lowest energy?
 6. How many different states have the energy of the level $n = 3$, if you do not count the spin?
 7. In a sodium atom one electron moves outside a small core of ten. Does the state 3s lie higher than 3p, lower, or at the same energy?
-8. A state with $n = 2$ and $l = 0$ has a distance at which the electron is never found. How does the electron get from one side to the other?
+8. You measure the momentum of the electron in many hydrogen atoms, all in the ground state. Which result comes most often for each of the three components: zero, or the momentum on Bohr's circle?
+9. A state with $n = 2$ and $l = 0$ has a distance at which the electron is never found. How does the electron get from one side to the other?

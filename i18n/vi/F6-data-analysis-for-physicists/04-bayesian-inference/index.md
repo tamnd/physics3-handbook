@@ -1,7 +1,7 @@
 ---
 title: Suy luận Bayes
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/index.md
-source_hash: "cd06e048"
+source_hash: "9aab466e"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ với $H_0$ tính bằng km/s/Mpc và $cz$ tính bằng km/s. Các điểm đi l
 
 Vậy sau khi đã thấy các siêu tân tinh, bạn nên tin gì về $H_0$? Hàm hợp lí của Chương 2 không trả lời được câu hỏi đó. Nó cho xác suất của dữ liệu ứng với mỗi giá trị của tham số, chứ không cho xác suất của một giá trị (@sec:lik-function). Muốn có điều đó, bạn cần định lí Bayes của @sec:prb-rules, cùng một phát biểu về điều bạn đã tin trước khi có dữ liệu.
 
-@sec:bay-theorem biến một hàm hợp lí và một phân bố tiên nghiệm thành một phân bố hậu nghiệm, trước hết cho giá trị trung bình Poisson với 12 số đếm. @sec:bay-priors hỏi tiên nghiệm từ đâu ra, và chúng quan trọng đến đâu với 3 số đếm, với 300 và khi không có số đếm nào. @sec:bay-grid tính hậu nghiệm trên một lưới bằng Go, cho một tham số và cho hai. Ví dụ của nó tìm độ dời của các môđun và độ giảm tốc của sự giãn nở từ 955 siêu tân tinh. Các mục sau lấy tích phân bỏ đi một tham số mà câu hỏi không quan tâm. Chúng cũng đưa ra khoảng khả tín và đặt chúng cạnh khoảng tin cậy của Chương 2. Phần thực hành sau đó tìm $H_0$. Mã nguồn là gói Go `examples/F6/posterior`. Nó được kiểm thử trên những hậu nghiệm đã biết công thức, rồi trên siêu tân tinh mô phỏng, và sau cùng trên chính các con số của DES-SN5YR mà bài viết in ra.
+@sec:bay-theorem biến một hàm hợp lí và một phân bố tiên nghiệm thành một phân bố hậu nghiệm, trước hết cho giá trị trung bình Poisson với 12 số đếm. @sec:bay-priors hỏi tiên nghiệm từ đâu ra, và chúng quan trọng đến đâu với 3 số đếm, với 300 và khi không có số đếm nào. @sec:bay-grid tính hậu nghiệm trên một lưới bằng Go, cho một tham số và cho hai. Ví dụ của nó tìm độ dời của các môđun và độ giảm tốc của sự giãn nở từ 955 siêu tân tinh. @sec:bay-marginal lấy tích phân bỏ đi một tham số mà câu hỏi không quan tâm, và hỏi giá trị trung tâm nào nên đại diện cho một hậu nghiệm. @sec:bay-intervals đưa ra khoảng khả tín và đặt chúng cạnh khoảng tin cậy của Chương 2. Phần thực hành ở @sec:bay-hubble-lab sau đó tìm $H_0$. Mã nguồn là gói Go `examples/F6/posterior`. Nó được kiểm thử trên những hậu nghiệm đã biết công thức, rồi trên siêu tân tinh mô phỏng, và sau cùng trên chính các con số của DES-SN5YR mà bài viết in ra.
 
 ## Mục tiêu
 

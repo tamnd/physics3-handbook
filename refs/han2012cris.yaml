@@ -1,0 +1,11 @@
+key: han2012cris
+type: web
+authors: [Yong Han, Shuang Qiu, NOAA JPSS Program Office]
+title: "NOAA JPSS Cross-track Infrared Sounder (CrIS) Science Sensor Data Record (SDR) from IDPS"
+publisher: NOAA National Centers for Environmental Information
+year: 2012
+doi: 10.7289/V59C6VGK
+url: https://noaa-nesdis-n20-pds.s3.amazonaws.com/index.html
+accessed: 2026-12-28
+open: true
+note: "The calibrated spectra of CrIS on the JPSS satellites, in three bands from 648.75 to 2551.25 per centimetre at a step of 0.625 per centimetre, with their geolocation files; NOAA serves them in its open archive on Amazon Web Services. B2 Chapter 3 uses the granule of NOAA-20 of 15 April 2025, 05:28:50 to 05:29:20 UTC, over the South China Sea, as the data set data/B2/olr-spectrum. The data are in the public domain (CC0-1.0)."

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/11-green/summary.md
-source_hash: "3ca35cae"
+source_hash: "ddb065b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,3 +23,38 @@ reviewed_by: ""
 - Một hàm Green là một tổng theo các mode, $\sum_n X_n(x)X_n(x')/(N_n\lambda_n)$, và nhìn qua là thấy nó đối xứng. Ở giữa sợi dây, mode đầu tiên đã cho \qty{81}{\%} của hình lều; một túi ở gần cột cần nhiều mode hơn hẳn.
 - Khi rung với $\omega = ck$, mỗi số hạng có mẫu số $(n\pi/L)^2 - k^2$, với một cực điểm ở tần số của mode ấy. Một lực \qty{0.10}{N} ở giữa sợi dây làm nó dao động với biên độ \qty{5.0}{mm} khi rung chậm, \qty{6.37}{mm} ở một nửa của $f_1 = \qty{13.2}{Hz}$, lớn không giới hạn ở $f_1$, và hoàn toàn không dao động ở $2f_1$.
 - Một độ võng của túi treo ở giữa dây cho ra lực căng, $F_\mathrm{T} = FL/(4d)$, và từ đó mọi độ võng khác đều là một dự đoán. Một sợi dây đàn hồi giữ nguyên lực căng dưới các túi và vẫn tuyến tính; một sợi dây thép thì không.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $L$ | chiều dài của sợi dây hoặc của dây đồng | @sec:grn-string |
+| $F_\mathrm{T}$ | lực căng của sợi dây | @sec:grn-string |
+| $u$ | khoảng dây võng xuống dưới đường thẳng nối hai cột | @sec:grn-string |
+| $x'$ | vị trí của tải điểm | @sec:grn-string |
+| $F$ | trọng lượng của túi, hoặc lực của điện tích ảnh | @sec:grn-string |
+| $d$ | độ sâu của dây ngay dưới túi | @sec:grn-string |
+| $w$ | tải trên một đơn vị chiều dài của dây | @sec:grn-string |
+| $G(x, x')$ | hàm Green, đáp ứng với tải điểm đơn vị | @sec:grn-string |
+| $x_<$ | số nhỏ hơn trong hai số $x$ và $x'$ | @sec:grn-string |
+| $x_>$ | số lớn hơn trong hai số $x$ và $x'$ | @sec:grn-string |
+| $f(x)$ | tải của phương trình tổng quát | @sec:grn-construction |
+| $p(x)$ | hệ số của số hạng đạo hàm trong dạng của Chương 8 | @sec:grn-construction |
+| $q(x)$ | hệ số của số hạng không lấy đạo hàm | @sec:grn-construction |
+| $u_1$ | nghiệm không tải thỏa điều kiện ở đầu trái | @sec:grn-construction |
+| $u_2$ | nghiệm không tải thỏa điều kiện ở đầu phải | @sec:grn-construction |
+| $C$ | hằng số $p(u_1'u_2 - u_1u_2')$ của công thức | @sec:grn-construction |
+| $\theta$ | độ chênh nhiệt độ của dây so với phòng | @sec:grn-construction |
+| $k$ | độ dẫn nhiệt, độ cứng của lò xo, hoặc số sóng $\omega/c$ | @sec:grn-construction |
+| $m$ | nghịch đảo độ dài nhiệt $\sqrt{hP/kA}$ của dây, hoặc khối lượng | @sec:grn-construction |
+| $\mathcal{L}$ | toán tử $-(pu')' + qu$ | @sec:grn-construction |
+| $\rho$ | khối lượng riêng của đồng, hoặc mật độ điện tích | @sec:grn-construction |
+| $G(t, t')$ | hàm Green nhân quả, đáp ứng xung | @sec:grn-oscillator |
+| $\phi$ | điện thế | @sec:grn-poisson |
+| $q$ | điện tích điểm phía trên tấm kim loại | @sec:grn-poisson |
+| $z_0$ | độ cao của điện tích phía trên tấm kim loại | @sec:grn-poisson |
+| $\sigma$ | điện tích trên mỗi mét vuông của tấm kim loại | @sec:grn-poisson |
+| $D$ | hệ số khuếch tán $k/\rho c_p$ | @sec:grn-heat-wave |
+| $\mu$ | khối lượng trên một đơn vị chiều dài của sợi dây | @sec:grn-heat-wave |
+| $c$ | tốc độ của sóng trên sợi dây hoặc của âm thanh | @sec:grn-heat-wave |
+| $G_\omega(x, x')$ | hàm Green của sợi dây bị rung ở tần số góc $\omega$ | @sec:grn-modes |

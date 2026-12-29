@@ -75,7 +75,7 @@ The labs use the phone and the kit of F3, a few new items and things from the ki
 | A frame drum, a tom, or a balloon stretched over a tin can | 10 | 10 |
 | A hat elastic or a long rubber band, small bags of coins, two nails or clamps | 11 | 2 |
 | Thread, tape and a book | 12 | 1 |
-| Foam pipe insulation cut in half along its length, or stiff card, and two equal marbles | 13 | 4 |
+| A tube of foam pipe insulation for 22 mm pipes, two sheets of stiff cardboard, a craft knife and two equal marbles | 13 | 4 |
 
 : The kit of the book. The new items cost about 46 US dollars in 2026; the items of F3 cost about 30. {#tbl:f4-kit}
 

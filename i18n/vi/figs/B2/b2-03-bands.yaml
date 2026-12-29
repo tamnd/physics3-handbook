@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-03-bands.py in Vietnamese.
+'window': 'cửa sổ'
+'water, turning': 'hơi nước, quay'
+? 'A graph of the spectrum of a black body at 288 K, scaled to a peak of 1, against the wavelength from 0 to 30 micrometres. The curve rises from zero near 3, peaks near 10 and falls slowly. A shaded strip from 8 to 13 is labelled window. Vertical marks show band centres: water near 2.7 and at 6.3, methane at 3.3 and 7.7, carbon dioxide at 4.3 and 15, and ozone at 9.6. An arrow from 18 to 30 is labelled water, turning.'
+: 'Một đồ thị phổ của vật đen ở 288 K, chia cho đỉnh để đỉnh bằng 1, theo bước sóng từ 0 đến 30 micrômét. Đường cong đi lên từ 0 gần 3, đạt đỉnh gần 10 rồi giảm chậm. Một dải tô xám từ 8 đến 13 ghi cửa sổ. Các vạch đứng chỉ tâm các dải hấp thụ: hơi nước gần 2,7 và ở 6,3, mêtan ở 3,3 và 7,7, cacbon điôxit ở 4,3 và 15, ôzôn ở 9,6. Một mũi tên từ 18 đến 30 ghi hơi nước, quay.'

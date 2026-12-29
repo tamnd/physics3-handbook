@@ -110,7 +110,7 @@ Each plate at $V_0$ by itself gives the centre $V_0/6$, by @ex:bnd-cube, and the
 ::: solution exr:bnd-sphere-work
 (a) The force pulls toward the sphere, so the agent holds the charge back and does the work $W = \int_\infty^d(-F_\mathrm{pull})\,\mathrm{d}s$. With @eq:bnd-sphere-force, $W = -\frac{q^2a}{4\pi\varepsilon_0}\int_d^\infty\frac{s\,\mathrm{d}s}{(s^2 - a^2)^2} = -\frac{q^2a}{8\pi\varepsilon_0(d^2 - a^2)}$.
 
-(b) The image $-qa/d$ at $a^2/d$ gives at $q$ the potential $V_\mathrm{i} = -qa/(4\pi\varepsilon_0d(d - a^2/d)) = -qa/(4\pi\varepsilon_0(d^2 - a^2))$, so $W = \tfrac12qV_\mathrm{i}$. The image is not a fixed charge. It grows and moves as $q$ comes in, and the force at each step is that of the image of that step. Its work is half of what a fixed charge of the final size would give. Put another way, the energy sits in the field outside the sphere only, which is half of the space of the charge and its image.
+(b) The image $-qa/d$ at $a^2/d$ gives at $q$ the potential $V_\mathrm{i} = -qa/(4\pi\varepsilon_0d(d - a^2/d)) = -qa/(4\pi\varepsilon_0(d^2 - a^2))$, so $W = \tfrac12qV_\mathrm{i}$. The image is not a fixed charge. It grows and moves as $q$ comes in, and the force at each step is that of the image of that step. Its work is half of what a fixed charge of the final size would give.
 
 (c) $V_\mathrm{i} = 8.99\times 10^9 \times (-0.40\times 10^{-9})/0.042\ \unit{V} = \qty{-85.6}{V}$, and $W = \tfrac12 \times \qty{1.0e-9}{C} \times (\qty{-85.6}{V}) = \qty{-42.8}{nJ}$. It is negative: the field does work on the charge as it comes in.
 :::

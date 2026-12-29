@@ -1,0 +1,82 @@
+# R1, chapter 9, fig:cld-compton. Compton scattering of a photon of energy E on a free electron at rest, with
+# m c^2 = 510.999 keV [navas2024] and h c = 1239.842 keV pm. The scattered photon has
+# E' = E / (1 + (E / m c^2) (1 - cos theta)) (eq:cld-compton-energy), and its wavelength grows by
+# (h / m c) (1 - cos theta) = 2.42631 pm (1 - cos theta) (eq:cld-compton), whatever E is. The reader sets the angle
+# theta from 0 to 180 degrees and log10(E/keV) from 1 to 4, that is E from 10 keV to 10 MeV. Left, E'/E against
+# theta; right, the momenta of the photon in, the photon out and the electron. The start value is theta = 90 degrees
+# and E = 662.2 keV, near the gamma ray of caesium 137 of ex:cld-compton-90.
+inputs:
+  - key: th
+    label:
+      en: "Scattering angle, <var>θ</var> (°)"
+      vi: "Góc tán xạ, <var>θ</var> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 90
+  - key: le
+    label:
+      en: "Energy of the photon, log<sub>10</sub>(<var>E</var>/keV)"
+      vi: "Năng lượng của photon, log<sub>10</sub>(<var>E</var>/keV)"
+    min: 1
+    max: 4
+    step: 0.001
+    start: 2.821
+readout:
+  - key: E
+    label:
+      en: "Photon in, <var>E</var>"
+      vi: "Photon tới, <var>E</var>"
+    unit: "keV"
+    digits: 1
+  - key: Ep
+    label:
+      en: "Photon out, <var>E</var>′"
+      vi: "Photon tán xạ, <var>E</var>′"
+    unit: "keV"
+    digits: 1
+  - key: K
+    label:
+      en: "Kinetic energy of the electron, <var>K</var>"
+      vi: "Động năng của electron, <var>K</var>"
+    unit: "keV"
+    digits: 1
+  - key: dlam
+    label:
+      en: "Shift of the wavelength, <var>λ</var>′ − <var>λ</var>"
+      vi: "Độ dịch bước sóng, <var>λ</var>′ − <var>λ</var>"
+    unit: "pm"
+    digits: 3
+say:
+  zero:
+    en: "At θ = 0 the photon goes on with all its {E} keV, and the electron stays at rest."
+    vi: "Ở θ = 0, photon đi tiếp với toàn bộ {E} keV, còn electron vẫn đứng yên."
+  shift:
+    en: "The wavelength grows by {dlam} pm, a shift that does not depend on E. The electron takes {K} keV."
+    vi: "Bước sóng tăng thêm {dlam} pm, một độ dịch không phụ thuộc vào E. Electron nhận {K} keV."
+  most:
+    en: "The electron takes {K} keV, more than the {Ep} keV that the photon keeps."
+    vi: "Electron nhận {K} keV, nhiều hơn {Ep} keV mà photon giữ lại."
+checks:
+  # the start, theta = 90 degrees and E = 10^2.821 keV, computed in Python
+  - in: {}
+    out: {E: 662.2165037017622, Ep: 288.43119735302486, K: 373.7853063487374, s: 0.4355542269646055, lam: 1.872260768297582, lamp: 4.298570998484943, dlam: 2.4263102301873616, say: most}
+  # straight on: nothing changes
+  - in: {th: 0}
+    out: {Ep: 662.2165037017622, K: 0, dlam: 0, say: zero}
+  # the last angle at which the photon keeps more than half, and the first at which it keeps less
+  - in: {th: 76}
+    out: {Ep: 334.04574179689666, K: 328.17076190486557, say: shift}
+  - in: {th: 77}
+    out: {Ep: 330.38049099321853, K: 331.8360127085437, say: most}
+  # straight back: twice the shift at 90 degrees
+  - in: {th: 180}
+    out: {Ep: 184.36637582739618, K: 477.8501278743661, dlam: 4.852620460374723, say: most}
+  # the low end, 10 keV, at 90 and 180 degrees: the same shift, a small loss of energy
+  - in: {le: 1}
+    out: {E: 10, Ep: 9.808061033520318, K: 0.19193896647968245, dlam: 2.4263102301873545, say: shift}
+  - in: {le: 1, th: 180}
+    out: {Ep: 9.62335142093972, lamp: 128.83681846037473, say: shift}
+  # the high end, 10 MeV straight back: the photon keeps 249.1 keV, near m c^2 / 2
+  - in: {le: 4, th: 180}
+    out: {E: 10000, Ep: 249.13411152995062, K: 9750.865888470049, s: 0.02491341115299506, say: most}

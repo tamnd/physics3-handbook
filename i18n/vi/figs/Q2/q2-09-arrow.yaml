@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-09-arrow.py in Vietnamese.
+'$0.05$': '$0{,}05$'
+'$0.1$': '$0{,}1$'
+'$-0.08$': '$-0{,}08$'
+'$-0.04$': '$-0{,}04$'
+'$-0.1$': '$-0{,}1$'
+'(a)~four arrows': '(a)~bốn mũi tên'
+'(b)~the two levels': '(b)~hai mức'
+'Picture a: four arrows from one point in a plane with the axes c x and c z, in millielectronvolts. All of them reach the same distance to the left, 0.049. Their heights are 0, 0.031, 0.061 and 0.092, for the fields 0, 1, 2 and 3 megavolts per metre. Picture b: two curves against the field from 0 to 4 megavolts per metre, one above and one below zero. They start at plus and minus 0.049 and move apart. Four pairs of dots mark the four fields.': 'Hình a: bốn mũi tên từ cùng một điểm trong mặt phẳng có các trục c x và c z, tính theo mili electronvôn. Tất cả vươn sang trái cùng một khoảng, 0,049. Độ cao của chúng là 0; 0,031; 0,061 và 0,092, ứng với các điện trường 0, 1, 2 và 3 megavôn trên mét. Hình b: hai đường cong theo điện trường từ 0 đến 4 megavôn trên mét, một đường ở trên và một đường ở dưới số không. Chúng bắt đầu ở cộng và trừ 0,049 rồi rời xa nhau. Bốn cặp chấm đánh dấu bốn điện trường.'
