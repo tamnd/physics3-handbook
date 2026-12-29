@@ -38,7 +38,7 @@ $$ n^2 - 1 = \sum_i \frac{B_i\lambda^2}{\lambda^2 - C_i} . $$ {#eq:lim-sellmeier
 
 : Các cộng hưởng của ba phép khớp Sellmeier, $\lambda_i = \sqrt{C_i}$. Daimon và Masumura khớp nước ở \qty{20}{°C} bằng bốn số hạng, ở \qty{71.4}{nm}, \qty{135.0}{nm}, \qty{161.9}{nm} và \qty{3.27}{\mu m} [@daimon2007]. {#tbl:lim-resonances}
 
-Hai số hạng của mỗi loại thủy tinh nằm trong vùng tử ngoại. Chúng đại diện cho các dải hấp thụ của electron. Số hạng thứ ba nằm gần \qty{10}{\mu m}, trong vùng hồng ngoại. Nó đại diện cho dao động của các nguyên tử nặng, vốn hấp thụ mạnh ở đó. Với nước, số hạng cuối nằm gần \qty{3}{\mu m}, nơi liên kết giữa oxy và hydro dao động.
+Hai số hạng của mỗi loại thủy tinh nằm trong vùng tử ngoại. Chúng đại diện cho các dải hấp thụ của electron. Số hạng thứ ba nằm gần \qty{10}{\mu m}, trong vùng hồng ngoại. Nó đại diện cho dao động của các nguyên tử nặng, vốn hấp thụ mạnh ở đó. Với nước, số hạng cuối nằm gần \qty{3}{\mu m}, nơi liên kết giữa ôxi và hiđrô dao động.
 
 Số hạng hồng ngoại chính là thứ mà một cộng hưởng còn thiếu. Dưới bước sóng của chính nó, $\lambda^2 - C_3$ âm, nên số hạng này âm. Ở \qty{1550}{nm}, số hạng thứ ba của N-BK7 cộng thêm $-0{,}0240$ vào $n^2$, làm $n$ giảm $0{,}0080$ (@fig:lim-sellmeier). Con số này cỡ độ lệch của một cộng hưởng trong @sec:lim-resonance-glass.
 

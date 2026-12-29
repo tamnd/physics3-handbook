@@ -18,7 +18,7 @@ Năm 1879, Lord Rayleigh đặt câu hỏi kính quang phổ có thể cho thấ
 
 ## Đi tiếp đến đâu
 
-Cách tử là trái tim của phần lớn máy quang phổ. Từ chiếc điện thoại đặt trong hộp tới máy chụp phổ của các kính thiên văn lớn, đâu cũng có cách tử. Các tập sách về nguyên tử và sao đọc những quang phổ như thế. Từ đó biết nguồn sáng làm bằng gì và chuyển động nhanh tới đâu. Chương 13 giải thích vì sao lăng kính trải các màu theo một cách khác, thông qua chiết suất của thủy tinh (@sec:lim-dispersion). Quy tắc $\mathcal{R} = mN$ có một bản sao trong mọi dụng cụ cộng nhiều bản sao bị trễ của một sóng. Quy tắc này xuất hiện lại trong etalon của Chương 9, và trong các tinh thể làm nhiễu xạ tia X.
+Cách tử là trái tim của phần lớn máy quang phổ. Từ chiếc điện thoại đặt trong hộp tới máy quang phổ của các kính thiên văn lớn, đâu cũng có cách tử. Các tập sách về nguyên tử và sao đọc những quang phổ như thế. Từ đó biết nguồn sáng làm bằng gì và chuyển động nhanh tới đâu. Chương 13 giải thích vì sao lăng kính trải các màu theo một cách khác, thông qua chiết suất của thủy tinh (@sec:lim-dispersion). Quy tắc $\mathcal{R} = mN$ có một bản sao trong mọi dụng cụ cộng nhiều bản sao bị trễ của một sóng. Quy tắc này xuất hiện lại trong etalon của Chương 9, và trong các tinh thể làm nhiễu xạ tia X.
 
 ## Dữ liệu
 

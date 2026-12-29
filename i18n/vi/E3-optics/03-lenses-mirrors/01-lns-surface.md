@@ -1,7 +1,7 @@
 ---
 title: Một mặt cầu
 source: content/E3-optics/03-lenses-mirrors/01-lns-surface.md
-source_hash: "b21c4494"
+source_hash: "3792b7c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ n_1\left(\frac{h}{s_\mathrm{o}} + \frac{h}{R}\right) = n_2\left(\frac{h}{R} -
 $$ \frac{n_1}{s_\mathrm{o}} + \frac{n_2}{s_\mathrm{i}} = \frac{n_2 - n_1}{R} . $$ {#eq:lns-surface}
 Khoảng cách ảnh $s_\mathrm{i}$ không phụ thuộc $h$. Mọi tia cận trục từ $O$ đều cắt trục tại cùng điểm $I$, và $I$ là ảnh của $O$.
 
-Các góc phải nhỏ tới mức nào? Sai số của $\sin\theta \approx \theta$ vào khoảng $\theta^2/6$. Nó bằng 0,5 phần trăm ở $10^\circ$ và 2 phần trăm ở $20^\circ$. @fig:lns-paraxial cho thấy sai số này ảnh hưởng tới các tia ra sao. Mặt thủy tinh có $R = \qty{10}{mm}$ gom các tia song song cận trục về một điểm ở sau nó \qty{29.2}{mm}. Tia song song ở độ cao \qty{3}{mm} gặp mặt cầu dưới góc $17{,}5^\circ$ so với pháp tuyến, và cắt trục ở trước điểm đó \qty{0.58}{mm}. Sai số tăng theo $h^2$, nên các tia ở ngoài làm ảnh nhòe. Đó là quang sai cầu, và phần sau của chương tìm cách làm nó nhỏ đi.
+Các góc phải nhỏ tới mức nào? Sai số của $\sin\theta \approx \theta$ vào khoảng $\theta^2/6$. Nó bằng 0,5 phần trăm ở $10^\circ$ và 2 phần trăm ở $20^\circ$. @fig:lns-paraxial cho thấy sai số này ảnh hưởng tới các tia ra sao. Mặt thủy tinh có $R = \qty{10}{mm}$ gom các tia song song cận trục về một điểm ở sau nó \qty{29.2}{mm}. Tia song song ở độ cao \qty{3}{mm} gặp mặt cầu dưới góc $17{,}5^\circ$ so với pháp tuyến, và cắt trục ở trước điểm đó \qty{0.58}{mm}. Sai số tăng theo $h^2$, nên các tia ở ngoài làm ảnh nhòe. Đó là quang sai cầu, và @sec:lns-aberrations tìm cách làm nó nhỏ đi.
 
 ::: figure fig:lns-paraxial {fig=e3-03-paraxial width=0.7}
 Mặt thủy tinh có $n = 1{,}52$ và $R = \qty{10}{mm}$. Đường cong cho khoảng cách từ đỉnh tới điểm mà tia song song với trục cắt trục, theo độ cao $h$ của tia. Gần đúng cận trục cho \qty{29.2}{mm} với mọi độ cao (nét đứt). Các tia chính xác theo định luật Snell cắt trục gần hơn: gần hơn \qty{0.58}{mm} ở $h = \qty{3}{mm}$ và \qty{1.67}{mm} ở $h = \qty{5}{mm}$.

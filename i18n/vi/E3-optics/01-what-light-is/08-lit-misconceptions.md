@@ -21,7 +21,7 @@ Bóng không phải là một vật tối mà vật mang theo bên mình. Nó l�
 :::
 
 ::: misconception mis:lit-colour-water (Màu của ánh sáng thay đổi khi nó đi vào nước)
-Ánh sáng đỏ trong nước có bước sóng \qty{488}{nm}, bước sóng của ánh sáng lam trong không khí (@ex:lit-red-in-water). Nhưng một vật màu đỏ dưới nước vẫn trông màu đỏ. Tần số của ánh sáng không thay đổi tại một mặt phân cách (@eq:lit-lambda-n), và mắt đáp ứng với tần số, hay với năng lượng $h\nu$ của mỗi photon. Dù sao ánh sáng cũng tới võng mạc qua chất lỏng trong mắt, nên bước sóng của nó trong bể bơi không quan trọng. Tên các màu của dải nhìn thấy trong @sec:lit-waves ứng với các bước sóng trong chân không, tức là các tần số viết dưới một dạng khác.
+Ánh sáng đỏ trong nước có bước sóng \qty{488}{nm}, bước sóng của ánh sáng lam trong không khí (@ex:lit-red-in-water). Nhưng một vật màu đỏ dưới nước vẫn trông màu đỏ. Tần số của ánh sáng không thay đổi tại một mặt phân cách (@eq:lit-lambda-n), và mắt đáp ứng với tần số, hay với năng lượng $h\nu$ của mỗi photon. Dù sao ánh sáng cũng tới màng lưới qua chất lỏng trong mắt, nên bước sóng của nó trong bể bơi không quan trọng. Tên các màu của dải nhìn thấy trong @sec:lit-waves ứng với các bước sóng trong chân không, tức là các tần số viết dưới một dạng khác.
 :::
 
 ::: misconception mis:lit-wave-or-particle (Ánh sáng hoặc là sóng hoặc là hạt, và một thí nghiệm quyết định là cái nào)

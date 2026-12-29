@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/11-fourier-optics/exercises.md
-source_hash: "2f735ab5"
+source_hash: "51e9c332"
 translator: agent
 reviewed_by: ""
 ---

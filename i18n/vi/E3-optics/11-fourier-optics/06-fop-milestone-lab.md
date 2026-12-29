@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ảnh nhiễu xạ và biến đổi Fourier"
 source: content/E3-optics/11-fourier-optics/06-fop-milestone-lab.md
-source_hash: "7eac15a3"
+source_hash: "394f90ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Chương này khẳng định rằng ảnh nhiễu xạ là bình phương của một biến đổi Fourier, $|T|^2$. Chương 10 đã kiểm tra vị trí các khoảng tối của khe (@sec:dif-hair-lab). Vậy giữa các khoảng tối, hình dạng ảnh nhiễu xạ có theo $|T|^2$ không? Bài thực hành này đo độ cao các vân của khe từ một ảnh chụp bằng điện thoại. Sau đó bài kiểm tra các chấm sáng của cách tử. Bài cũng kiểm tra các chấm sáng của lưới trong mặt phẳng tiêu của kính lão. Các bảng của mục này là số đọc mô phỏng, không phải phép đo, và @fig:fop-lab-setup cho thấy cách bố trí.
 
 ::: figure fig:fop-lab-setup {fig=e3-11-lab-setup width=1}
-Cách bố trí, không theo tỉ lệ. (a) Nhìn từ trên xuống: bút laser, khe làm từ hai lưỡi dao cạo, và tờ giấy trên tường cách một khoảng $L$. Thước kẻ được dán dưới ảnh nhiễu xạ. Điện thoại đặt trên chồng sách chụp tờ giấy từ bên cạnh chùm tia. (b) Lưới: lưới dây của cái rây lọc trà áp vào một mắt kính lão. Tờ giấy đặt trong mặt phẳng tiêu của mắt kính, cách mắt kính một khoảng $f$.
+Cách bố trí, không theo tỉ lệ. (a) Nhìn từ trên xuống: bút laser, khe làm từ hai lưỡi dao cạo, và tờ giấy trên tường cách một khoảng $L$. Thước kẻ được dán dưới ảnh nhiễu xạ. Điện thoại đặt trên chồng sách chụp tờ giấy từ bên cạnh chùm tia. (b) Lưới dây của cái rây lọc trà áp vào một mắt kính lão. Tờ giấy đặt trong mặt phẳng tiêu của mắt kính, cách mắt kính một khoảng $f$.
 :::
 
 ## Mô hình

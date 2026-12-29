@@ -77,7 +77,7 @@ The constant $\omega_\mathrm{p}$ has the unit of an angular frequency, as you ca
 
 The susceptibility is now a function of the frequency, and in general a complex number. Its phase tells how far the polarization lags the field. @sec:lim-resonance follows the complex case near the resonance. Here take frequencies well away from it, where $\gamma\omega$ is small next to $|\omega_0^2 - \omega^2|$. Then $\chi$ is real.
 
-Chapter 1 found that $n = \sqrt{\kappa}$, where $\kappa = 1 + \chi$ is the dielectric constant (@eq:lit-maxwell-index). This chapter writes $1 + \chi$ in full, because the next section needs the letter $\kappa$ for another quantity. The index of the electrons on springs is then given by
+Chapter 1 found that $n = \sqrt{\kappa}$, where $\kappa = 1 + \chi$ is the dielectric constant (@eq:lit-maxwell-index). This chapter writes $1 + \chi$ in full, because @sec:lim-resonance needs the letter $\kappa$ for another quantity. The index of the electrons on springs is then given by
 $$ n^2 = 1 + \frac{\omega_\mathrm{p}^2}{\omega_0^2 - \omega^2} . $$ {#eq:lim-index}
 This answers the question of Chapter 1. The index depends on the frequency, because the swing of the electrons does.
 
@@ -89,7 +89,7 @@ For $\omega > 0$ the right side is positive. So $n^2$, and with it $n$, grows wi
 
 Blue light has a higher frequency than red light. So below the resonance the index is larger for blue, and a prism bends blue light more. This is the order of the colours in @fig:lim-opening (a). The growth is faster close to the resonance, because the denominator of the derivative goes to zero there. That is why the curve of @fig:lim-opening (b) rises faster towards the ultraviolet.
 
-@fig:lim-n-squared draws @eq:lim-index over a wide range of frequency. It has three parts. Below $\omega_0$ the index is above 1 and grows. Between $\omega_0$ and $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the value of $n^2$ is negative. No real index exists there, and no wave can travel into the material. The light is reflected, as @sec:lim-resonance shows. Above $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the index is real again, but less than 1. This is the case of X-rays in glass. There the phase of the wave moves faster than $c$. No signal does, as the later section on the group index shows.
+@fig:lim-n-squared draws @eq:lim-index over a wide range of frequency. It has three parts. Below $\omega_0$ the index is above 1 and grows. Between $\omega_0$ and $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the value of $n^2$ is negative. No real index exists there, and no wave can travel into the material. The light is reflected, as @sec:lim-resonance shows. Above $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the index is real again, but less than 1. This is the case of X-rays in glass. There the phase of the wave moves faster than $c$. No signal does, as @sec:lim-group shows.
 
 ::: figure fig:lim-n-squared {fig=e3-13-n-squared width=1}
 The square of the index from @eq:lim-index, with no damping and with $\omega_\mathrm{p} = \omega_0$. Below $\omega_0$, $n^2 > 1$ and it rises towards the resonance. From $\omega_0$ to $\sqrt{2}\,\omega_0$, $n^2 < 0$: no wave travels into the material, and the light is reflected (grey band). Above $\sqrt{2}\,\omega_0$, $0 < n^2 < 1$, so $n < 1$. At high frequency $n^2$ goes to 1, and the material is like vacuum.
