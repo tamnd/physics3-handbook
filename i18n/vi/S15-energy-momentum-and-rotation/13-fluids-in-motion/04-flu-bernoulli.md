@@ -1,7 +1,7 @@
 ---
 title: Phương trình Bernoulli
 source: content/S15-energy-momentum-and-rotation/13-fluids-in-motion/04-flu-bernoulli.md
-source_hash: "00000000"
+source_hash: "81c5acc8"
 translator: agent
 reviewed_by: ""
 ---

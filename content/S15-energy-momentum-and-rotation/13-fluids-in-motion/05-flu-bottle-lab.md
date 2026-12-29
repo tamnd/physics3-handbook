@@ -20,7 +20,7 @@ In \qty{5}{s} the level falls by \qty{1.5}{cm}, and $h$ falls from 19 to \qty{17
 
 ## Why the jets fall short
 
-Real water loses a little energy at a hole, and more at a rough hole. So its speed is a little below $\sqrt{2gh}$, and the jet lands a few per cent short. A slanted hole moves $R$ either way. A jet that leaves a little above the level stays in the air longer and lands further out. For the bottom hole, a slant of \qty{1}{°} up adds about 2 per cent to $R$, and \qty{1}{°} down takes away as much. So make each hole at right angles to the wall, on a straight part of the side.
+Real water loses a little energy at a hole, and more at a rough hole. So its speed is a little below $\sqrt{2gh}$, and the jet lands a few per cent short. A slanted hole moves $R$ either way. A jet that leaves the hole aimed a little upwards stays in the air longer and lands further out. For the bottom hole, a slant of \qty{1}{°} up adds about 2 per cent to $R$, and \qty{1}{°} down takes away as much. So make each hole at right angles to the wall, on a straight part of the side.
 
 A hole that is too small gives a thin jet that soon breaks into drops. After the jet breaks up, surface tension slows the drops a little [@lienhard1984, p. 17]. A slow jet from the top hole can also cling to the wall. Both faults shorten $R$.
 
