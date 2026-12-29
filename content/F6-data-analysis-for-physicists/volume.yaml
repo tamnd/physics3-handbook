@@ -5,7 +5,7 @@ description: >-
 slug: data-analysis-for-physicists
 level: undergraduate
 year: 2
-budget: 436  # docs/plan/volumes/F6.md, section 2.4: 398 pages of chapters and 38 of apparatus; chapters 1 to 4 set to their draft counts, 36, 38, 40 and 36 (#390)
+budget: 448  # docs/plan/volumes/F6.md, section 2.4: 410 pages of chapters and 38 of apparatus; chapters 1 to 5 set to their draft counts, 36, 38, 40, 36 and 40 (#390)
 prerequisites: [F2, F5]
 math3: [P2]
 units: SI
