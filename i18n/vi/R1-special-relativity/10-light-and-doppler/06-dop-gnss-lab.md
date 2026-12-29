@@ -17,7 +17,7 @@ Các vệ tinh GPS phát tín hiệu vô tuyến ở những tần số cố đ�
 2. Trong GnssLogger, bật chế độ ghi số đo thô và bắt đầu một bản ghi. Ghi trong 30 đến 60 phút.
 3. Chép tệp ghi sang máy tính. Giữ lại các dòng bắt đầu bằng "Raw". Mỗi dòng cho thời điểm, số hiệu của vệ tinh (Svid), hệ thống của nó (ConstellationType, bằng 1 với GPS), tần số (CarrierFrequencyHz), tốc độ thay đổi khoảng cách tới nó (PseudorangeRateMetersPerSecond) và cường độ tín hiệu (Cn0DbHz).
 4. Giữ lại các dòng của GPS có tần số gần \qty{1575.42}{MHz}. Tốc độ $\dot r$ dương khi vệ tinh đi ra xa. Đổi nó thành độ dịch Doppler bằng $f_\mathrm{D} = -\dot r f/c$, nên \qty{1}{m/s} ứng với \qty{5.25}{Hz}.
-5. Bỏ đi sai số của chính đồng hồ trong điện thoại. Cột DriftNanosPerSecond cho tốc độ trôi của đồng hồ, tính bằng nano giây trên giây; lấy mỗi tốc độ ở cùng thời điểm trừ đi $0{,}2998$ lần giá trị đó, tính bằng mét trên giây. Nếu cột này trống, hãy dùng hiệu các tốc độ của hai vệ tinh ở từng thời điểm.
+5. Bỏ đi sai số của chính đồng hồ trong điện thoại. Cột DriftNanosPerSecond cho tốc độ trôi của đồng hồ, tính bằng nanô giây trên giây; lấy mỗi tốc độ ở cùng thời điểm trừ đi $0{,}2998$ lần giá trị đó, tính bằng mét trên giây. Nếu cột này trống, hãy dùng hiệu các tốc độ của hai vệ tinh ở từng thời điểm.
 6. Vẽ tốc độ đã hiệu chỉnh của từng vệ tinh theo thời gian. Ghi lại độ lớn lớn nhất của một tốc độ, và các thời điểm một tốc độ đi qua số không.
 
 ::: safety
