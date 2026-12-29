@@ -39,7 +39,7 @@ Nature uses both signs. Particles with the plus sign are called **bosons**, afte
 - Particles with the spin $\frac12$, $\frac32$, $\frac52$ and so on are fermions. Electrons, protons and neutrons have the spin $\frac12$.
 - Particles with the spin 0, 1, 2 and so on are bosons. The photon has the spin 1.
 
-No exception has ever been found. In this book the rule is a fact that we take from nature. Wolfgang Pauli derived it in 1940 from relativity and the theory of fields [@pauli1940]. The proof is long, and nobody has found a short one. Richard Feynman said to his students that this probably means that we do not understand the principle completely [@feynman1965]. At least you know a hint. A spin $\frac12$ gets a minus sign when it is turned by $360°$ (@sec:spn-full-turn). Take a belt and exchange its two ends without turning them. The belt then has one full twist. So a swap and a full turn have something to do with each other.
+No exception has ever been found. In this book the rule is a fact that we take from nature. Wolfgang Pauli derived it in 1940 from relativity and the theory of fields [@pauli1940]. The proof is long, and nobody has found a short one. Richard Feynman said to his students that this probably means that we do not understand the principle completely [@feynman1965]. At least you have seen a hint. A spin $\frac12$ gets a minus sign when it is turned by $360°$ (@sec:spn-full-turn). Take a belt and exchange its two ends without turning them. The belt then has one full twist. So a swap and a full turn have something to do with each other.
 
 ## Atoms count their parts
 
