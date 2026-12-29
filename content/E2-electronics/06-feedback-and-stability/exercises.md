@@ -71,7 +71,7 @@ A 555 on $\qty{9}{V}$ should blink an LED, on for about $\qty{0.3}{s}$ and off f
 :::
 
 ::: exercise exr:fbk-555-diode {level=2 kind=derivation}
-A diode, as a 1N4148, is put across $R_\mathrm{B}$ of @fig:fbk-555-blocks, with its anode at pin 7 and its cathode at pins 2 and 6. (a) Explain why the capacitor now charges through $R_\mathrm{A}$ and the diode, and discharges through $R_\mathrm{B}$ alone. Neglect the drop of the diode, and show that $R_\mathrm{A} = R_\mathrm{B}$ makes the output high for half of each period. (b) The diode drops $\qty{0.6}{V}$, and the supply is $\qty{9}{V}$. Find $t_\mathrm{H}$ as a multiple of $R_\mathrm{A}C$. (c) With $R_\mathrm{B} = \qty{6.8}{kΩ}$, which $R_\mathrm{A}$ makes the two times equal? Neglect the discharge switch.
+A diode, as a 1N4148, is put across $R_\mathrm{B}$ of @fig:fbk-555-blocks, with its anode at pin 7 and its cathode at pins 2 and 6. (a) Explain why the capacitor now charges through $R_\mathrm{A}$ and the diode, and discharges through $R_\mathrm{B}$ only. Neglect the drop of the diode, and show that $R_\mathrm{A} = R_\mathrm{B}$ makes the output high for half of each period. (b) The diode drops $\qty{0.6}{V}$, and the supply is $\qty{9}{V}$. Find $t_\mathrm{H}$ as a multiple of $R_\mathrm{A}C$. (c) With $R_\mathrm{B} = \qty{6.8}{kΩ}$, which $R_\mathrm{A}$ makes the two times equal? Neglect the discharge switch.
 :::
 
 ::: exercise exr:fbk-555-control {level=3 kind=derivation}

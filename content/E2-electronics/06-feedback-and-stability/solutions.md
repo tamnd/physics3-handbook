@@ -40,7 +40,7 @@ title: Solutions
 
 ::: answer chk:fbk-555
 1. $f = 1.44/(\qty{104}{kΩ} \times \qty{1}{\mu F}) = \qty{13.8}{Hz}$, and the output is high for $57/104 = 55$ % of each period.
-2. The output is high while $C$ charges through $R_\mathrm{A} + R_\mathrm{B}$, and low while it discharges through $R_\mathrm{B}$ alone, over the same step of voltage. Since $R_\mathrm{A} + R_\mathrm{B} > R_\mathrm{B}$, the high time is always the longer.
+2. The output is high while $C$ charges through $R_\mathrm{A} + R_\mathrm{B}$, and low while it discharges through $R_\mathrm{B}$ only, over the same step of voltage. Since $R_\mathrm{A} + R_\mathrm{B} > R_\mathrm{B}$, the high time is always the longer.
 3. Only $t_\mathrm{L}$, which grows: the switch makes it 3.7 % longer than $R_\mathrm{B}C\ln 2$ on $\qty{9}{V}$, and 7.0 % longer on $\qty{5}{V}$. The time $t_\mathrm{H}$ does not involve the switch.
 :::
 
@@ -239,7 +239,7 @@ The fraction $\beta_\mathrm{f} = v_3/v_\mathrm{out}$ is the inverse, as in @ex:f
 :::
 
 ::: solution exr:fbk-555-diode
-(a) While the switch is off, pin 7 is pulled up by $R_\mathrm{A}$ and the diode conducts from pin 7 into $C$. It carries nearly all of the charging current, and $R_\mathrm{B}$ next to it adds little. While the switch is on, pin 7 sits near the ground, below the capacitor, so the diode is turned off and $C$ discharges through $R_\mathrm{B}$ alone. With no drop, $t_\mathrm{H} = R_\mathrm{A}C\ln 2$ and $t_\mathrm{L} = R_\mathrm{B}C\ln 2$, equal for $R_\mathrm{A} = R_\mathrm{B}$.
+(a) While the switch is off, pin 7 is pulled up by $R_\mathrm{A}$ and the diode conducts from pin 7 into $C$. It carries nearly all of the charging current, and $R_\mathrm{B}$ next to it adds little. While the switch is on, pin 7 sits near the ground, below the capacitor, so the diode is turned off and $C$ discharges through $R_\mathrm{B}$ only. With no drop, $t_\mathrm{H} = R_\mathrm{A}C\ln 2$ and $t_\mathrm{L} = R_\mathrm{B}C\ln 2$, equal for $R_\mathrm{A} = R_\mathrm{B}$.
 
 (b) With the drop, $C$ charges towards $V_\mathrm{CC} - \qty{0.6}{V} = \qty{8.4}{V}$, from $\qty{3}{V}$ to $\qty{6}{V}$. So $t_\mathrm{H} = R_\mathrm{A}C\ln(5.4/2.4) = R_\mathrm{A}C\ln 2.25 = 0.811R_\mathrm{A}C$, which is 17 % more than $R_\mathrm{A}C\ln 2$.
 
@@ -273,5 +273,5 @@ Repeat @der:fbk-555 with the thresholds $V_\mathrm{c}$ and $V_\mathrm{c}/2$. For
 $$ C = \frac{1}{f\,(R_\mathrm{A} + R_\mathrm{B})\ln 2\,(1 + t_\mathrm{L}/t_\mathrm{H})} = \frac{1}{\qty{81.5}{Hz} \times \qty{7.786}{kΩ} \times 0.693 \times 1.904} = \qty{1.19}{\mu F} . $$
 The meter read $\qty{1.21}{\mu F}$, good to about $\pm\qty{0.04}{\mu F}$, so the two agree.
 
-(c) The coupling capacitor of the sound card lets the flat parts decay towards zero, but it passes a fast jump in full. Each edge is still a jump of $\qty{0.66}{V}$, taken in a fraction of a microsecond by the 555, at the same moment as before. The middle between the levels just before and just after the edge falls at that moment, whatever the tilt has done to the levels.
+(c) The coupling capacitor of the sound card lets the flat parts decay towards zero, but it passes a fast jump in full. Each edge is still a jump of $\qty{0.66}{V}$, taken in a fraction of a microsecond by the 555, at the same moment as before. The middle between the levels right before and right after the edge falls at that moment, whatever the tilt has done to the levels.
 :::

@@ -13,7 +13,7 @@ Positive feedback makes the howl, and it makes an amplifier ring when its phase 
 :::
 
 ::: misconception mis:fbk-loudest (A howl is at the loudest pitch of the speaker)
-The howl needs two things at once: a loop gain above 1, and a phase that is a whole number of turns. The phase allows only some pitches, spaced by the inverse of the delay of the sound. The howl takes the allowed pitch with the largest loop gain (@sec:fbk-oscillators). With the band of the chain peaking at $\qty{2.5}{kHz}$, the howl was at $\qty{2407}{Hz}$ at $\qty{1.0}{m}$ and at $\qty{2717}{Hz}$ at $\qty{0.50}{m}$ (@ex:fbk-howl-pitch). It also depends on the microphone, the amplifier and the room, not on the speaker alone.
+The howl needs two things at once: a loop gain above 1, and a phase that is a whole number of turns. The phase allows only some pitches, spaced by the inverse of the delay of the sound. The howl takes the allowed pitch with the largest loop gain (@sec:fbk-oscillators). With the band of the chain peaking at $\qty{2.5}{kHz}$, the howl was at $\qty{2407}{Hz}$ at $\qty{1.0}{m}$ and at $\qty{2717}{Hz}$ at $\qty{0.50}{m}$ (@ex:fbk-howl-pitch). It also depends on the microphone, the amplifier and the room, not only on the speaker.
 :::
 
 ::: misconception mis:fbk-stable-quiet (A stable loop never rings)
