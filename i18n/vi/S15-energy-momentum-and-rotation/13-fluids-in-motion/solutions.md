@@ -52,8 +52,8 @@ reviewed_by: ""
 1. Khi chai đậy nắp, không khí phía trên nước giãn ra khi mực nước hạ, và áp suất của nó giảm xuống dưới $p_0$. Khi đó các tia nước chậm lại và có thể ngừng chảy. Khi mở nắp, mặt nước luôn ở áp suất $p_0$, đúng như kết quả $v = \sqrt{2gh}$ đòi hỏi.
 2. Theo @eq:flu-torricelli, $v = \sqrt{2 \times \const{g} \times \qty{0.10}{m}} = \qty{1.40}{m/s}$. Tầm xa theo lí thuyết là $R = 2\sqrt{\qty{0.10}{m} \times \qty{0.25}{m}} = \qty{0.316}{m}$, tức \qty{31.6}{cm}.
 3. Tỉ số là $30{,}4/31{,}6 = 0{,}96$, nên tia nước hụt khoảng 4 phần trăm.
-4. Lúc đầu $h = \qty{13}{cm}$, và $R = 2\sqrt{\qty{13}{cm} \times \qty{22}{cm}} = \qty{33.8}{cm}$. Lúc cuối $h = \qty{11}{cm}$, và $R = \qty{31.1}{cm}$. Tầm xa thay đổi \qty{2.7}{cm}, tức 8 phần trăm. Vì vậy hãy đọc $R$ ở khung hình mà mực nước đi qua vạch.
-5. Với lỗ trên, \qty{3}{mm} là 6 phần trăm của độ sâu \qty{5}{cm}. Với lỗ dưới, đó chỉ là 1,6 phần trăm của \qty{19}{cm}. Tầm xa theo lí thuyết thay đổi một nửa mỗi tỉ lệ đó, tức 3 phần trăm so với 0,8 phần trăm.
+4. Lúc đầu $h = \qty{12}{cm}$, và $R = 2\sqrt{\qty{12}{cm} \times \qty{19}{cm}} = \qty{30.2}{cm}$. Lúc cuối $h = \qty{10}{cm}$, và $R = \qty{27.6}{cm}$. Tầm xa thay đổi \qty{2.6}{cm}, tức khoảng 9 phần trăm. Vì vậy hãy đọc $R$ ở khung hình mà mực nước đi qua vạch.
+5. Với lỗ trên, \qty{3}{mm} là 6 phần trăm của độ sâu \qty{5}{cm}. Với lỗ dưới, đó chỉ là 1,8 phần trăm của \qty{17}{cm}. Tầm xa theo lí thuyết thay đổi một nửa mỗi tỉ lệ đó, tức 3 phần trăm so với 0,9 phần trăm.
 :::
 
 ## Bài tập
@@ -198,21 +198,21 @@ Với $h + H = D$, ta được $4hH = D^2 - (h - H)^2$. Bình phương $(h - H)^
 :::
 
 ::: answer exr:flu-lab-tall
-(a) Các lỗ có $h = \qty{23}{cm}$, \qty{15}{cm} và \qty{7}{cm}, và $H = \qty{13}{cm}$, \qty{21}{cm} và \qty{29}{cm}. (b) Tầm xa theo lí thuyết là \qty{34.6}{cm}, \qty{35.5}{cm} và \qty{28.5}{cm}, còn tầm xa trung bình là \qty{33.2}{cm}, \qty{34.1}{cm} và \qty{27.0}{cm}. (c) Các tỉ số là 0,96; 0,96; 0,95. (d) Sai số khoảng 3, 3 và 5 phần trăm. Các tia nước đạt 95 đến 96 phần trăm tầm xa theo lí thuyết, với sai số 3 đến 5 phần trăm.
+(a) Các lỗ có $h = \qty{23}{cm}$, \qty{15}{cm} và \qty{7}{cm}, và $H = \qty{13}{cm}$, \qty{21}{cm} và \qty{29}{cm}. (b) Tầm xa theo lí thuyết là \qty{34.6}{cm}, \qty{35.5}{cm} và \qty{28.5}{cm}, còn tầm xa trung bình là \qty{33.5}{cm}, \qty{34.1}{cm} và \qty{26.8}{cm}. (c) Các tỉ số là 0,97; 0,96; 0,94. (d) Sai số khoảng 3, 3 và 5 phần trăm. Các tia nước đạt 94 đến 97 phần trăm tầm xa theo lí thuyết, với sai số 3 đến 5 phần trăm.
 :::
 
 ::: solution exr:flu-lab-tall
-(a) Độ sâu dưới vạch là $h = \qty{28}{cm}$ trừ đi độ cao của lỗ trên chai. Độ cao trên khay là $H = \qty{8}{cm}$ cộng với độ cao đó. Vậy lỗ dưới có $h = \qty{23}{cm}$ và $H = \qty{13}{cm}$. Lỗ giữa có \qty{15}{cm} và \qty{21}{cm}, còn lỗ trên có \qty{7}{cm} và \qty{29}{cm}.
+(a) Độ sâu dưới vạch là $h = \qty{28}{cm}$ trừ đi độ cao của lỗ trên lọ. Độ cao trên khay là $H = \qty{8}{cm}$ cộng với độ cao đó. Vậy lỗ dưới có $h = \qty{23}{cm}$ và $H = \qty{13}{cm}$. Lỗ giữa có \qty{15}{cm} và \qty{21}{cm}, còn lỗ trên có \qty{7}{cm} và \qty{29}{cm}.
 
-(b) Với lỗ dưới, $2\sqrt{hH} = 2\sqrt{\qty{23}{cm} \times \qty{13}{cm}} = \qty{34.6}{cm}$. Lỗ giữa và lỗ trên cho \qty{35.5}{cm} và \qty{28.5}{cm}. Tầm xa trung bình của các lần đo là \qty{33.2}{cm}, \qty{34.1}{cm} và \qty{27.0}{cm}.
+(b) Với lỗ dưới, $2\sqrt{hH} = 2\sqrt{\qty{23}{cm} \times \qty{13}{cm}} = \qty{34.6}{cm}$. Lỗ giữa và lỗ trên cho \qty{35.5}{cm} và \qty{28.5}{cm}. Tầm xa trung bình của các lần đo là \qty{33.5}{cm}, \qty{34.1}{cm} và \qty{26.8}{cm}.
 
-(c) Các tỉ số là $33{,}2/34{,}6 = 0{,}96$, $34{,}1/35{,}5 = 0{,}96$ và $27{,}0/28{,}5 = 0{,}95$.
+(c) Các tỉ số là $33{,}5/34{,}6 = 0{,}97$, $34{,}1/35{,}5 = 0{,}96$ và $26{,}8/28{,}5 = 0{,}94$.
 
-(d) Như ở @sec:flu-bottle-lab, hãy cộng các tỉ lệ sai số. Với lỗ dưới, \qty{0.5}{cm} là 1,5 phần trăm của \qty{33.2}{cm}. Sai số \qty{0.3}{cm} của $h$ là 1,3 phần trăm của \qty{23}{cm}, và $2\sqrt{hH}$ thay đổi một nửa chừng đó, tức 0,7 phần trăm. Tương tự, $H$ góp thêm 1,2 phần trăm, nên tổng cộng khoảng 3 phần trăm. Lỗ giữa cũng cho khoảng 3 phần trăm. Lỗ trên cho khoảng 5 phần trăm, vì \qty{0.3}{cm} là một phần lớn của độ sâu \qty{7}{cm}. Vậy nhóm có thể khẳng định rằng các tia nước đạt 95 đến 96 phần trăm tầm xa theo lí thuyết. Sai số là 3 đến 5 phần trăm. Cả ba lỗ đều hụt, như ở @sec:flu-bottle-lab.
+(d) Như ở @sec:flu-bottle-lab, hãy cộng các tỉ lệ sai số. Với lỗ dưới, \qty{0.5}{cm} là 1,5 phần trăm của \qty{33.5}{cm}. Sai số \qty{0.3}{cm} của $h$ là 1,3 phần trăm của \qty{23}{cm}, và $2\sqrt{hH}$ thay đổi một nửa chừng đó, tức 0,7 phần trăm. Tương tự, $H$ góp thêm 1,2 phần trăm, nên tổng cộng khoảng 3 phần trăm. Lỗ giữa cũng cho khoảng 3 phần trăm. Lỗ trên cho khoảng 5 phần trăm, vì \qty{0.3}{cm} là một phần lớn của độ sâu \qty{7}{cm}. Vậy nhóm có thể khẳng định rằng các tia nước đạt 94 đến 97 phần trăm tầm xa theo lí thuyết. Sai số là 3 đến 5 phần trăm. Cả ba lỗ đều hụt, và lỗ trên hụt nhiều nhất, như ở @sec:flu-bottle-lab.
 :::
 
 ::: answer exr:flu-lab-tilt
-(a) và (b) Xem lời giải. (c) Độ nghiêng \qty{2}{°} chếch lên làm các tia nước dài thêm lần lượt khoảng 3,9; 2,6; 1,4 phần trăm. Khi đó tia nước của lỗ dưới đi được \qty{35.1}{cm}, đúng như tầm xa chính xác. (d) Lỗ dưới cần dùi cẩn thận nhất.
+(a) và (b) Xem lời giải. (c) Độ nghiêng \qty{2}{°} chếch lên làm các tia nước dài thêm lần lượt khoảng 4,0; 2,7; 1,6 phần trăm. Khi đó tia nước của lỗ dưới đi được \qty{30.9}{cm}, đúng như tầm xa chính xác. (d) Lỗ dưới cần dùi cẩn thận nhất.
 :::
 
 ::: hint exr:flu-lab-tilt
@@ -227,7 +227,7 @@ Với tia nước nằm ngang, $H = \frac{1}{2} g t_0^2$, nên hai số hạng n
 (b) Theo phương ngang, tia nước chuyển động với tốc độ $v\cos\theta \approx v$, nên $R \approx v t_0 + v^2\theta/g$. Ở đây $v t_0 = \sqrt{2gh}\sqrt{2H/g} = 2\sqrt{hH}$, và $v^2/g = 2h$. Vậy
 $$ R \approx 2\sqrt{hH} + 2h\theta = 2\sqrt{hH}\left(1 + \theta\sqrt{h/H}\right) . $$
 
-(c) Đổi ra radian, \qty{2}{°} là $2 \times \pi/180 = 0{,}0349$. Các thừa số $\sqrt{h/H}$ của lỗ dưới, lỗ giữa và lỗ trên là 1,125; 0,739; 0,415. Vậy các tia nước dài thêm một phần bằng $0{,}0349 \times 1{,}125 = 0{,}039$, rồi 0,026 và 0,014. Đó là 3,9; 2,6; 1,4 phần trăm. Với lỗ dưới, $\qty{33.8}{cm} \times 1{,}039 = \qty{35.1}{cm}$, đúng bằng tầm xa chính xác.
+(c) Đổi ra radian, \qty{2}{°} là $2 \times \pi/180 = 0{,}0349$. Các thừa số $\sqrt{h/H}$ của lỗ dưới, lỗ giữa và lỗ trên là 1,144; 0,761; 0,447. Vậy các tia nước dài thêm một phần bằng $0{,}0349 \times 1{,}144 = 0{,}040$, rồi 0,027 và 0,016. Đó là 4,0; 2,7; 1,6 phần trăm. Với lỗ dưới, $\qty{29.7}{cm} \times 1{,}040 = \qty{30.9}{cm}$, đúng bằng tầm xa chính xác.
 
 (d) Lỗ dưới có cột nước phía trên sâu nhất và nằm thấp nhất, nên thừa số $\sqrt{h/H}$ của nó lớn nhất. Chỉ nghiêng chếch lên \qty{1}{°} đã làm tia nước của nó dài thêm 2 phần trăm. Mức đó cỡ bằng sai số của một số đọc $R$. Vì vậy hãy dùi lỗ dưới cẩn thận nhất.
 :::

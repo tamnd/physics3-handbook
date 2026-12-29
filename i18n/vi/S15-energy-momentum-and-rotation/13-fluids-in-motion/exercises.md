@@ -66,20 +66,20 @@ Trong một chai giống chai ở @sec:flu-bottle-lab, một lỗ nằm \qty{15}
 Một chai rộng \qty{10.0}{cm} có một lỗ tròn rộng \qty{4.0}{mm} ở thành bên, và chai đã mở nắp. Lỗ ở \qty{20}{cm} dưới mực nước và \qty{12}{cm} trên khay. (a) Tìm tốc độ của tia nước và lưu lượng, theo mét khối mỗi giây và theo lít mỗi phút. (b) Tìm tốc độ hạ của mực nước lúc đầu. Với tốc độ đó, tìm thời gian để mực nước hạ \qty{2.0}{cm}. (c) Tìm tầm xa theo lí thuyết lúc đầu và sau khi mực nước hạ \qty{2.0}{cm}. (d) Một học sinh lấy $h$ ở đầu một lần đo nhưng đọc $R$ ở cuối lần đo. Với một tia nước không mất năng lượng, tìm tỉ số của $R$ với $2\sqrt{hH}$ mà học sinh đó nhận được. Cho biết học sinh kết luận sai điều gì.
 :::
 
-::: exercise exr:flu-lab-tall (Chai cao hơn) {level=2 kind=data}
-Một nhóm thứ hai làm lại bài thực hành ở @sec:flu-bottle-lab với một chai \qty{2}{L} đặt trên một cái hộp cao \qty{8}{cm}. Ba lỗ của chai ở \qty{5}{cm}, \qty{13}{cm} và \qty{21}{cm} trên đáy chai, còn vạch ở \qty{28}{cm}. @tbl:flu-exr-tall cho các tầm xa. Đó là số đọc mô phỏng, do máy tính tạo ra bằng cùng loại mô hình như ở @tbl:flu-lab-readings. (a) Tìm $h$ và $H$ cho mỗi lỗ. (b) Tìm tầm xa theo lí thuyết và tầm xa trung bình cho mỗi lỗ. (c) Tìm tỉ số của hai giá trị đó cho mỗi lỗ. (d) Mỗi số đọc $R$ có thể sai \qty{0.5}{cm}, còn mỗi số đọc $h$ và $H$ có thể sai \qty{0.3}{cm}. Ước lượng sai số của mỗi tỉ số, và nêu điều nhóm có thể khẳng định.
+::: exercise exr:flu-lab-tall (Lọ cao) {level=2 kind=data}
+Một nhóm thứ hai làm lại bài thực hành ở @sec:flu-bottle-lab với một lọ nhựa cao, thành thẳng, đặt trên một cái hộp cao \qty{8}{cm}. Ba lỗ của lọ ở \qty{5}{cm}, \qty{13}{cm} và \qty{21}{cm} trên đáy lọ, còn vạch ở \qty{28}{cm}. @tbl:flu-exr-tall cho các tầm xa. Đó là số đọc mô phỏng, do máy tính tạo ra bằng cùng loại mô hình như ở @tbl:flu-lab-readings. (a) Tìm $h$ và $H$ cho mỗi lỗ. (b) Tìm tầm xa theo lí thuyết và tầm xa trung bình cho mỗi lỗ. (c) Tìm tỉ số của hai giá trị đó cho mỗi lỗ. (d) Mỗi số đọc $R$ có thể sai \qty{0.5}{cm}, còn mỗi số đọc $h$ và $H$ có thể sai \qty{0.3}{cm}. Ước lượng sai số của mỗi tỉ số, và nêu điều nhóm có thể khẳng định.
 
 | Lỗ | $R$ trong ba lần đo (cm) |
 | --- | --- |
-| dưới | 33,6; 33,2; 32,9 |
-| giữa | 34,0; 33,8; 34,6 |
-| trên | 27,1; 26,8; 27,1 |
+| dưới | 33,7; 33,3; 33,4 |
+| giữa | 34,2; 34,2; 33,8 |
+| trên | 26,8; 26,6; 26,9 |
 
-: Tầm xa của ba tia nước từ chai cao hơn. Số đọc mô phỏng. {#tbl:flu-exr-tall}
+: Tầm xa của ba tia nước từ lọ cao. Số đọc mô phỏng. {#tbl:flu-exr-tall}
 :::
 
 ::: exercise exr:flu-lab-tilt (Lỗ dùi nghiêng) {level=3 kind=derivation}
-Một lỗ dùi nghiêng cho tia nước ra khỏi lỗ theo một góc nhỏ $\theta$ phía trên phương ngang, với tốc độ $v = \sqrt{2gh}$. Lỗ ở độ cao $H$ trên khay. Lấy $\theta$ theo radian, nhỏ tới mức $\cos\theta \approx 1$ và $\sin\theta \approx \theta$. (a) Chứng tỏ rằng tia nước rơi xuống khay trong thời gian $t \approx t_0 + v\theta/g$, trong đó $t_0 = \sqrt{2H/g}$ là thời gian rơi của tia nước nằm ngang. (b) Chứng tỏ rằng tầm xa là $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Lỗ nghiêng chếch lên \qty{2}{°}. Tìm xem khi đó mỗi tia nước ở @sec:flu-bottle-lab dài thêm bao nhiêu phần. Với lỗ dưới, so sánh kết quả với tầm xa chính xác \qty{35.1}{cm}. (d) Cho biết lỗ nào cần dùi cẩn thận nhất.
+Một lỗ dùi nghiêng cho tia nước ra khỏi lỗ theo một góc nhỏ $\theta$ phía trên phương ngang, với tốc độ $v = \sqrt{2gh}$. Lỗ ở độ cao $H$ trên khay. Lấy $\theta$ theo radian, nhỏ tới mức $\cos\theta \approx 1$ và $\sin\theta \approx \theta$. (a) Chứng tỏ rằng tia nước rơi xuống khay trong thời gian $t \approx t_0 + v\theta/g$, trong đó $t_0 = \sqrt{2H/g}$ là thời gian rơi của tia nước nằm ngang. (b) Chứng tỏ rằng tầm xa là $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Lỗ nghiêng chếch lên \qty{2}{°}. Tìm xem khi đó mỗi tia nước ở @sec:flu-bottle-lab dài thêm bao nhiêu phần. Với lỗ dưới, so sánh kết quả với tầm xa chính xác \qty{30.9}{cm}. (d) Cho biết lỗ nào cần dùi cẩn thận nhất.
 :::
 
 ## Các quan niệm sai
