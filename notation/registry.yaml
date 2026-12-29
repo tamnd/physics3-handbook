@@ -9266,6 +9266,10 @@ symbols:
     macro: '\sigma_t'
     meaning: the standard uncertainty of a time of flight
     volume: Q1
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the random error of a crossing time'
   - latex: '\sigma_\gamma'
     macro: '\sigma_\gamma'
     meaning: the standard uncertainty of the Lorentz factor
@@ -12623,6 +12627,10 @@ symbols:
     macro: 'T_i'
     meaning: 'the temperature of the body number $i$'
     volume: T1
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the period $t_i - t_{i-1}$'
   # T1 Thermal Physics, chapter 5
   - latex: 'T_\mathrm{m}'
     macro: 'T_\mathrm{m}'
@@ -14679,6 +14687,10 @@ symbols:
     macro: 't_i'
     meaning: 'the decay time of event $i$'
     volume: F6
+    local:
+      # F6 chapter 6, Monte Carlo errors
+      - scope: F6/06-monte-carlo-errors
+        meaning: 'the time of crossing $i$'
   - latex: '\chi^2(\theta)'
     macro: '\chi^2(\theta)'
     meaning: 'the chi-square, the sum of squared residuals in units of their uncertainties'
@@ -16026,6 +16038,26 @@ symbols:
   - latex: 's_m'
     macro: 's_m'
     meaning: 'the standard deviation of the block means'
+    volume: F6
+  - latex: '\theta_{(i)}'
+    macro: '\theta_{(i)}'
+    meaning: 'the statistic of the readings without reading $i$'
+    volume: F6
+  - latex: '\bar\theta_{(\cdot)}'
+    macro: '\bar\theta_{(\cdot)}'
+    meaning: 'the mean of the $N$ jackknife values'
+    volume: F6
+  - latex: '\sigma_\mathrm{J}'
+    macro: '\sigma_\mathrm{J}'
+    meaning: 'the jackknife error'
+    volume: F6
+  - latex: 'b_\mathrm{J}'
+    macro: 'b_\mathrm{J}'
+    meaning: 'the jackknife bias'
+    volume: F6
+  - latex: '\theta_\mathrm{J}'
+    macro: '\theta_\mathrm{J}'
+    meaning: 'the statistic corrected for the jackknife bias'
     volume: F6
   - latex: 'B_\mathrm{c}'
     macro: 'B_\mathrm{c}'

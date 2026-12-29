@@ -1,7 +1,7 @@
 ---
 title: "Những quan niệm sai"
 source: content/F6-data-analysis-for-physicists/06-monte-carlo-errors/07-mce-misconceptions.md
-source_hash: "95c62a7a"
+source_hash: "eb81e291"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -17,5 +17,5 @@ Một mẫu bootstrap chỉ chứa các số đo, khoảng 64 phần trăm trong
 :::
 
 ::: misconception mis:mce-thinning (Cứ mười điểm của một chuỗi giữ lại một thì trung bình chính xác hơn)
-Tỉa chuỗi làm cho các điểm của chuỗi ít tương quan hơn, nhưng nó vứt bỏ các điểm. Với chuỗi AR(1) gồm $2^{20}$ bước với $\phi = 0.9$, cứ mười điểm lấy một thì mỗi điểm có hệ số tương quan $0.9^{10} = 0.35$ với điểm kế tiếp. Giữa các điểm này, $\tau_\mathrm{int}$ bằng 1,02 thay vì 9,3. Nhưng chỉ còn lại 104 858 điểm, và sai số của trung bình tăng từ 0,00420 lên 0,00440. Cứ một trăm điểm lấy một thì mỗi điểm gần như độc lập với điểm kế tiếp, với $\tau_\mathrm{int} = 0.51$, và sai số tăng lên 0,0099. Các sai số chính xác là 0,00426, 0,00444 và 0,00977 (@exr:mce-thin). Tỉa chuỗi không bao giờ làm giảm sai số của một trung bình. Nó tiết kiệm bộ nhớ và ổ đĩa, điều có thể quan trọng với một chuỗi nhiều tham số.
+Tỉa chuỗi làm cho các điểm của chuỗi ít tương quan hơn, nhưng nó vứt bỏ các điểm. Với chuỗi AR(1) gồm $2^{20}$ bước với $\phi = 0.9$, cứ mười điểm lấy một thì mỗi điểm có hệ số tương quan $0.9^{10} = 0.35$ với điểm kế tiếp. Giữa các điểm này, $\tau_\mathrm{int}$ bằng 1,02 thay vì 9,3. Nhưng chỉ còn lại 104 858 điểm, và sai số của trung bình tăng từ 0,00420 lên 0,00440. Cứ một trăm điểm lấy một thì mỗi điểm gần như độc lập với điểm kế tiếp, với $\tau_\mathrm{int} = 0.51$, và sai số tăng lên 0,0099. Các sai số chính xác là 0,00426, 0,00444 và 0,00977 (@sec:mce-autocorrelation và @exr:mce-thin). Tỉa chuỗi không bao giờ làm giảm sai số của một trung bình. Nó tiết kiệm bộ nhớ và ổ đĩa, điều có thể quan trọng với một chuỗi nhiều tham số.
 :::
