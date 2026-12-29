@@ -91,9 +91,9 @@ def light(a, b):
     a.caption = "in the rocket"
     b.view(-2.45, 2.45, -0.75, 1.75)
     b.circle((0.0, 0.0), RSUN, color="ink", width=style.VECTOR, fill="muted!20")
-    b.text((0.0, -0.24), "Sun", pos="center", gap=0)
+    b.text((0.0, -RSUN), "Sun", pos="below", gap=3)
     b.segment((0.0, 0.0), (0.0, YB), color="muted", width=style.CONSTR)
-    b.label((0.0, YB * 0.55), "b", pos="right", gap=2)
+    b.label((0.0, YB * 0.4), "b", pos="right", gap=2)
     pts = [(-XL + (XE + XL) * k / 88, 0.0) for k in range(89)]
     pts = [(x, ray_b(x)) for x, _ in pts]
     b.path(pts[:-4], color="accent", width=style.CURVE)
@@ -101,7 +101,7 @@ def light(a, b):
     b.path([(XE, YE), (-XL, Y_SEEN)], color="ink", width=style.CONSTR, dash="dashed")
     b.path([(-XL, Y_IN), (XE, Y_ON)], color="muted", width=style.CONSTR, dash="dotted")
     star(b, (-XL, Y_SEEN), hollow=True)
-    b.text((-XL, Y_IN), "from a distant star", pos="below right", gap=4)
+    b.text((-XL, Y_IN), "from a distant star", pos="below right", gap=13)
     b.text((-XL, Y_SEEN), "seen in this direction", pos="above right", gap=4)
     b.point((XE, YE), r=2.6, color="ink")
     b.text((XE, YE), "Earth", pos="below", gap=5)
