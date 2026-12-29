@@ -85,10 +85,10 @@ def shade(c, rho, f, steps, top, n=100):
             c.region([f(x, y) for x, y in pts], color="ink", k=1 - 0.88 * (k + 1) / steps, edge=None)
 
 
-def plane(c, rho, line=None, steps=9, top=4.7, size=2.0, x=0.0):
+def plane(c, rho, line=None, steps=9, top=4.7, size=2.0, x=0.0, names=(True, True)):
     f = ph.Frame(c, (0, 1), (0, 1), box=(x, 0, x + size, size))
     shade(c, rho, f, steps, top)
-    f.axes("x_1/L", "x_2/L", "", "", xticks=(0, 0.5, 1), yticks=(0, 0.5, 1), over=(0.1, 0.1), grid=False)
+    f.axes("x_1/L" if names[0] else "", "x_2/L" if names[1] else "", "", "", xticks=(0, 0.5, 1), yticks=(0, 0.5, 1), over=(0.1, 0.3), grid=False)
     c.path([f(0, 0), f(1, 0), f(1, 1), f(0, 1)], color="ink", width=style.CTRL, closed=True)
     if line:
         c.segment(f(0, 0), f(1, 1), color="accent", width=style.AXIS, dash=line)

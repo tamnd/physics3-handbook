@@ -22,7 +22,7 @@ ALT = ("The energy of the last particle against the number of particles from 1 t
 @figure("q2-10-ex-added", size=(0.9 * FULL, 2.8), alt=ALT)
 def added(c):
     g = ph.Frame(c, (0, 13), (0, 36), box=(0, 0, 7.0, 3.9))
-    g.axes("N", "E", "", "E_1", xticks=range(0, 13, 2), yticks=(0, 1, 4, 9, 16, 25, 36), yticklabels=["", "1", "4", "9", "16", "25", "36"],
+    g.axes("N", "E/E_1", "", "", xticks=range(0, 13, 2), yticks=(0, 1, 4, 9, 16, 25, 36), yticklabels=["", "1", "4", "9", "16", "25", "36"],
            over=(0.15, 0.4))
     for room, color, r in ((0, "ink", 2.4), (4, "ink", 3.0), (2, "accent", 1.7)):
         pts = [(n, last(n, room)) for n in range(1, 13)]
