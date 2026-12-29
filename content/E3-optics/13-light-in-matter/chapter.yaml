@@ -1,0 +1,7 @@
+title: Light in matter
+budget: 30
+concepts: [lorentz-oscillator-model, complex-refractive-index, normal-dispersion, anomalous-dispersion]
+figures: [e3-13-opening, e3-13-predict, e3-13-spring, e3-13-response, e3-13-n-squared, e3-13-sheet, e3-13-one-term, e3-13-decay, e3-13-line, e3-13-complex-index, e3-13-window, e3-13-exr-xray]
+sims: []
+data: [refractive-index]
+sources: [lorentz1909, thomson1904, feynman1963, schott2014nbk7, polyanskiy2024, daimon2007, kramida2026, jackson1999, saleh2019, hecht2017, pedrotti2017]
