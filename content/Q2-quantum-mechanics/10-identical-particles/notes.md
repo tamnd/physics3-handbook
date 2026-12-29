@@ -14,6 +14,8 @@ Pauli never gave up the question where the signs come from. In 1940 he showed th
 
 The pairs of photons have a story of their own. When Robert Hanbury Brown and Richard Twiss proposed to measure stars with two detectors, many physicists did not believe them. How can two photons from two ends of a star know of each other? The measurement on Sirius worked [@hanburybrown1956]. The dispute helped to start the modern theory of light. The helium atoms of Section 4 are the same experiment with atoms in place of photons.
 
+Helium brought the first test for atoms with more than one electron. In 1895 Carl Runge and Friedrich Paschen had sorted its lines into two sets, and they took the gas for a mixture. Bohr's model failed for helium in every version. In 1926 Heisenberg wrote down the two signs, and the two sets followed at once [@heisenberg1926]. Douglas Hartree went on to the heavier atoms two years later [@hartree1928]. His father William, a retired teacher, later spent years on the calculations. The missing sign was put into the method by Vladimir Fock and by John Slater in 1930. With computers it became the daily bread of chemistry.
+
 ## Uses today
 
 Cold atoms are cooled by collisions. The hottest atoms leave, and the others share what is left. With fermions in one spin state this stops working at low temperatures, because they no longer come close enough to collide. The way out is a second kind of atom, or a second state of the spin, as a partner.
@@ -26,7 +28,7 @@ In a thin layer between two semiconductors electrons can move in a plane only. T
 
 ## Other books
 
-Griffiths and Schroeter have a chapter on identical particles that is close to this one [@griffiths2018]. It has the mean distance in a box and the periodic table. Feynman begins with two ways that cannot be told apart, and he gets far with it before he writes down any wave function [@feynman1965]. Shankar has a careful treatment of the swap as an operator [@shankar1994].
+Griffiths and Schroeter have a chapter on identical particles that is close to this one [@griffiths2018]. It has the mean distance in a box, helium, the periodic table and the free electrons of a metal. For the electrons in metals the book of Ashcroft and Mermin begins where @sec:idp-sea ends [@ashcroft1976]. Feynman begins with two ways that cannot be told apart, and he gets far with it before he writes down any wave function [@feynman1965]. Shankar has a careful treatment of the swap as an operator [@shankar1994].
 
 ## Talk about it
 
@@ -38,3 +40,6 @@ Griffiths and Schroeter have a chapter on identical particles that is close to t
 - Nothing pushes fermions apart, and still you find them apart. Do you know other cases in which counting looks like a force?
 - Could there be a particle that is a boson on Monday and a fermion on Tuesday?
 - A test looked for ten days and found nothing. What did it teach us?
+- The two electrons of helium hardly feel each other's spin, and yet the spin decides about the energy. How would you explain this to somebody who has read only @sec:idp-helium?
+- "Elements in one column behave alike because they have the same number of outer electrons." How much of this sentence do you now understand better than before?
+- Which part of the periodic table would you change first, if you could change one number in nature?
