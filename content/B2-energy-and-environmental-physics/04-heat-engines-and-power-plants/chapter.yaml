@@ -1,5 +1,5 @@
 title: Heat engines and power plants
-budget: 47
+budget: 48
 concepts: [endoreversible-efficiency, rankine-cycle, pressure-ratio, brayton-cycle, combined-cycle, heat-rate, combined-heat-and-power]
 figures: [b2-04-opening, b2-04-plant, b2-04-limits, b2-04-rankine-loop, b2-04-ts, b2-04-heat-split, b2-04-improve, b2-04-gas-turbine, b2-04-brayton, b2-04-brayton-eta, b2-04-ex-reheat, b2-04-ex-best-ratio, b2-04-combined, b2-04-pinch, b2-04-heat-rate, b2-04-cooling, b2-04-lab-load, b2-04-lab-fuel, b2-04-lab-temp]
 sims: []
