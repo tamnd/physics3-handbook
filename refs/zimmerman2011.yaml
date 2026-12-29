@@ -1,0 +1,12 @@
+key: zimmerman2011
+type: article
+authors: [Ray D. Zimmerman, Carlos E. Murillo-Sánchez, Robert J. Thomas]
+title: "MATPOWER: Steady-State Operations, Planning, and Analysis Tools for Power Systems Research and Education"
+journal: IEEE Transactions on Power Systems
+volume: 26
+number: 1
+pages: 12-19
+year: 2011
+doi: 10.1109/TPWRS.2010.2051168
+open: false
+note: The paper of MATPOWER, the open package for power flows whose case file case14.m is the source of data/F5/ieee14-grid. F5 Chapter 8 also follows its DC model and its model of lines and transformers.

@@ -1,0 +1,71 @@
+# Q2, chapter 9, fig:spn-precession. The spin of an electron in a field in the plane of x and z. The grey ball shows the directions,
+# the two circles show the amplitudes for +z and -z. t counts the turns around the field.
+inputs:
+  - key: s
+    label:
+      en: "Angle of the spin from z towards x at the start, in degrees"
+      vi: "Góc của spin lúc đầu, tính từ trục z về phía trục x, theo độ"
+    min: 0
+    max: 180
+    step: 5
+    start: 50
+  - key: g
+    label:
+      en: "Angle of the field from z towards x, in degrees"
+      vi: "Góc của từ trường, tính từ trục z về phía trục x, theo độ"
+    min: 0
+    max: 180
+    step: 5
+    start: 0
+  - key: t
+    label:
+      en: "Time, in turns around the field"
+      vi: "Thời gian, tính bằng số vòng quanh từ trường"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 0.2
+readout:
+  - key: turn
+    label:
+      en: "Angle turned, in degrees"
+      vi: "Góc đã quay, tính bằng độ"
+    digits: 0
+  - key: up
+    label:
+      en: "Chance for the spin up along z, in percent"
+      vi: "Xác suất gặp spin lên dọc trục z, tính bằng phần trăm"
+    digits: 1
+say:
+  still:
+    en: "The spin lies along the field. The direction stays at rest, and only a common phase turns."
+    vi: "Spin nằm dọc theo từ trường. Hướng của nó đứng yên, chỉ có một pha chung quay."
+  start:
+    en: "The start. Both hands are real, so they lie on one line."
+    vi: "Lúc bắt đầu. Cả hai kim đều là số thực nên cùng nằm trên một đường thẳng."
+  once:
+    en: "One full turn. The direction is back, and both hands are opposite to the start."
+    vi: "Đúng một vòng. Hướng đã trở về, còn cả hai kim đều ngược với lúc đầu."
+  twice:
+    en: "Two full turns. The direction is back, and both hands are back too."
+    vi: "Đúng hai vòng. Hướng đã trở về, và cả hai kim cũng đã trở về."
+  run:
+    en: "The direction runs around the field and keeps its angle to it."
+    vi: "Hướng của spin quay quanh từ trường và giữ nguyên góc với từ trường."
+checks:
+  - in: {}
+    out: {turn: 72, up: 82.13938048432696, say: run}
+  - in: {t: 1}
+    out: {turn: 360, up: 82.13938048432696, say: once}
+  - in: {t: 2}
+    out: {turn: 720, up: 82.13938048432696, say: twice}
+  - in: {t: 0}
+    out: {turn: 0, up: 82.13938048432696, say: start}
+  - in: {s: 90, g: 90}
+    out: {turn: 72, up: 50, say: still}
+  - in: {s: 0, g: 90, t: 0.25}
+    out: {turn: 90, up: 50, say: run}
+  - in: {s: 0, g: 90, t: 0.5}
+    out: {turn: 180, up: 0, say: run}
+  - in: {s: 60, g: 30, t: 0.75}
+    out: {turn: 270, up: 87.5, say: run}

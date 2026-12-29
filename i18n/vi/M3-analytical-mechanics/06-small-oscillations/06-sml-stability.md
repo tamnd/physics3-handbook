@@ -1,7 +1,7 @@
 ---
 title: Vị trí cân bằng bền và không bền
 source: content/M3-analytical-mechanics/06-small-oscillations/06-sml-stability.md
-source_hash: "6298f1f9"
+source_hash: "ff34029b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Với vòng bán kính \qty{0.12}{m} và $A = \qty{0.20}{rad}$, công thức nà
 
 ## Vị trí cân bằng giữ được nhờ rung lắc
 
-Đỉnh của một con lắc có điểm treo cố định có $\omega^2 = -g/l$. Tuy vậy, nếu rung điểm treo lên xuống đủ nhanh, quả nặng có thể đứng thẳng. Cho điểm treo chuyển động theo $a\cos\omega_\mathrm{d}t$, với biên độ $a$ nhỏ và tần số góc $\omega_\mathrm{d}$ cao. Lấy trung bình theo sự rung nhanh, quả nặng chịu thêm một thế năng tăng theo bình phương của $a\omega_\mathrm{d}$, tức tốc độ lớn nhất của điểm treo. Với quả nặng trên một thanh nhẹ dài $l$, đỉnh trở thành bền nếu [@landau1976, §30]
+Đỉnh của một con lắc có điểm treo cố định có $\omega^2 = -g/l$. Tuy vậy, nếu rung điểm treo lên xuống đủ nhanh, quả nặng có thể đứng thẳng. Cho điểm treo chuyển động theo $a\cos\omega_\mathrm{d}t$, với biên độ $a$ nhỏ và tần số góc $\omega_\mathrm{d}$ cao. Lấy trung bình theo sự rung nhanh, quả nặng chịu thêm một thế năng tăng theo bình phương của $a\omega_\mathrm{d}$, tức tốc độ lớn nhất của điểm treo. Với quả nặng trên một thanh nhẹ dài $l$, đỉnh trở thành bền nếu [@landau1976]
 
 $$ a^2\omega_\mathrm{d}^2 > 2gl . $$
 

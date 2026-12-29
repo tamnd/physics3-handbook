@@ -1,0 +1,12 @@
+key: stott2009
+type: article
+authors: [Brian Stott, Jorge Jardim, Ongun Alsaç]
+title: DC power flow revisited
+journal: IEEE Transactions on Power Systems
+volume: 24
+number: 3
+pages: 1290-1300
+year: 2009
+doi: 10.1109/TPWRS.2009.2021235
+open: false
+note: What the DC model of a power grid leaves out (losses, the sizes of the voltages, reactive power), how large the errors of its flows are, and how practice corrects them. F5 Chapter 8 compares the DC and AC flows of the IEEE 14-bus case.

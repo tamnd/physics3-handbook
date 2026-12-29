@@ -223,6 +223,11 @@ entries:
     home: S15
     source: university textbooks
     note: the part of the acceleration of a point of a turning body along its path, the radius times the angular acceleration
+  - en: "Newton's second law for rotation"
+    vi: định luật 2 Newton cho chuyển động quay
+    home: S15
+    source: university textbooks
+    note: the net torque on a body about a fixed axis equals its moment of inertia times its angular acceleration
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -6387,6 +6392,38 @@ entries:
     home: M3
     source: university textbooks
     note: the vibration of a molecule that changes the angle between two bonds
+  # M3, chapter 7
+  - en: Chasles's theorem
+    vi: định lí Chasles
+    home: M3
+    source: university textbooks
+  - en: inertia tensor
+    vi: tenxơ quán tính
+    home: M3
+    source: university textbooks
+  - en: product of inertia
+    vi: tích quán tính
+    home: M3
+    source: university textbooks
+    note: an entry of the inertia tensor off the diagonal, minus the sum of m x_i x_j
+  - en: principal moment of inertia
+    vi: mômen quán tính chính
+    home: M3
+    source: university textbooks
+  - en: inertia ellipsoid
+    vi: elipxoit quán tính
+    home: M3
+    source: university textbooks
+  - en: symmetric top
+    vi: con quay đối xứng
+    home: M3
+    source: university textbooks
+    note: a body with two equal principal moments
+  - en: energy ellipsoid
+    vi: elipxoit năng lượng
+    home: M3
+    source: translation of the English term
+    note: the surface of fixed kinetic energy in the space of the angular momentum
   # F5, chapter 1
   - en: time step
     vi: bước thời gian
@@ -6454,6 +6491,21 @@ entries:
     home: F5
     source: translation of the English term
     note: the nearby energy that a symplectic method keeps; bóng renders the English shadow
+  - en: partial pivoting
+    vi: chọn phần tử trội theo cột
+    home: F5
+    source: university textbooks
+    note: the row swap that brings the largest entry of a column to the pivot place; phần tử trội as in phương pháp Gauss chọn phần tử trội
+  - en: LU factorization
+    vi: phân tích LU
+    home: F5
+    source: university textbooks
+    note: A = LU, or PA = LU with row swaps; phân tích as in phân tích thừa số
+  - en: condition number
+    vi: số điều kiện
+    home: F5
+    source: university textbooks
+    note: kappa = ||A|| ||A^-1||, the factor by which a relative change of the data can grow in the answer
   # E2, chapter 1
   - en: ideal voltage source
     vi: nguồn áp lí tưởng
@@ -7200,6 +7252,187 @@ entries:
   - en: difference amplifier
     vi: bộ khuếch đại hiệu
     home: E2
+    source: university textbooks
+  # E4, the terms of the volume plan
+  - en: uniqueness theorem
+    vi: định lí duy nhất
+    home: E4
+    source: university textbooks
+  - en: "Earnshaw's theorem"
+    vi: định lí Earnshaw
+    home: E4
+    source: university textbooks
+  - en: electric quadrupole moment
+    vi: mômen tứ cực điện
+    home: E4
+    source: university textbooks
+  - en: polarizability
+    vi: độ phân cực hoá
+    home: E4
+    source: university textbooks
+    note: the dipole moment of a molecule per unit of field; also hệ số phân cực. Độ phân cực is the degree of polarization of E3
+  - en: linear medium
+    vi: môi trường tuyến tính
+    home: E4
+    source: university textbooks
+  - en: Clausius-Mossotti relation
+    vi: hệ thức Clausius-Mossotti
+    home: E4
+    source: university textbooks
+  - en: demagnetizing factor
+    vi: hệ số khử từ
+    home: E4
+    source: university textbooks
+  - en: vector potential
+    vi: thế vectơ
+    home: E4
+    source: university textbooks
+  - en: gauge transformation
+    vi: phép biến đổi chuẩn
+    home: E4
+    source: university textbooks
+  - en: Coulomb gauge
+    vi: chuẩn Coulomb
+    home: E4
+    source: university textbooks
+  - en: magnetic scalar potential
+    vi: thế vô hướng từ
+    home: E4
+    source: university textbooks
+  - en: surface current
+    vi: dòng điện mặt
+    home: E4
+    source: university textbooks
+    note: the current per unit width of a sheet, K
+  - en: Maxwell stress tensor
+    vi: tenxơ ứng suất Maxwell
+    home: E4
+    source: university textbooks
+  - en: momentum of the field
+    vi: động lượng của trường
+    home: E4
+    source: university textbooks
+  - en: angular momentum of the field
+    vi: mômen động lượng của trường
+    home: E4
+    source: university textbooks
+  - en: hidden momentum
+    vi: động lượng ẩn
+    home: E4
+    source: university textbooks
+  - en: skin depth
+    vi: độ sâu thấm
+    home: E4
+    source: university textbooks
+    note: the depth at which a field in a metal falls to 1/e; độ sâu thấm nhiệt is its thermal twin in F4
+  - en: waveguide mode
+    vi: mode của ống dẫn sóng
+    home: E4
+    source: university textbooks
+  - en: transverse electric mode
+    vi: mode điện ngang
+    home: E4
+    source: university textbooks
+    note: also mode TE or sóng TE
+  - en: transverse magnetic mode
+    vi: mode từ ngang
+    home: E4
+    source: university textbooks
+    note: also mode TM or sóng TM
+  - en: cavity resonance
+    vi: cộng hưởng hốc
+    home: E4
+    source: university textbooks
+    note: the standing modes of a closed metal box
+  - en: transmission line
+    vi: đường truyền
+    home: E4
+    source: university textbooks
+  - en: characteristic impedance
+    vi: tổng trở đặc trưng
+    home: E4
+    source: university textbooks
+  - en: Lorenz gauge
+    vi: chuẩn Lorenz
+    home: E4
+    source: university textbooks
+    note: Ludvig Lorenz, not Hendrik Lorentz
+  - en: retarded time
+    vi: thời điểm trễ
+    home: E4
+    source: university textbooks
+    note: the earlier time at which the source sent the field that arrives now
+  - en: retarded potential
+    vi: thế trễ
+    home: E4
+    source: university textbooks
+  - en: "Jefimenko's equations"
+    vi: phương trình Jefimenko
+    home: E4
+    source: university textbooks
+  - en: Liénard-Wiechert potential
+    vi: thế Liénard-Wiechert
+    home: E4
+    source: university textbooks
+  - en: electric dipole radiation
+    vi: bức xạ lưỡng cực điện
+    home: E4
+    source: university textbooks
+  - en: magnetic dipole radiation
+    vi: bức xạ lưỡng cực từ
+    home: E4
+    source: university textbooks
+  - en: radiation resistance
+    vi: điện trở bức xạ
+    home: E4
+    source: university textbooks
+  - en: directivity
+    vi: độ định hướng
+    home: E4
+    source: university textbooks
+    note: of an antenna
+  - en: antenna gain
+    vi: độ lợi anten
+    home: E4
+    source: university textbooks
+    note: also hệ số khuếch đại của anten; độ lợi is the word of Vietnamese radio engineering
+  - en: half-wave dipole
+    vi: anten lưỡng cực nửa sóng
+    home: E4
+    source: university textbooks
+  - en: array factor
+    vi: hệ số mảng
+    home: E4
+    source: university textbooks
+  - en: Thomson scattering
+    vi: tán xạ Thomson
+    home: E4
+    source: university textbooks
+  - en: Rayleigh scattering
+    vi: tán xạ Rayleigh
+    home: E4
+    source: university textbooks
+  - en: electromagnetic field tensor
+    vi: tenxơ trường điện từ
+    home: E4
+    source: university textbooks
+  - en: four-current
+    vi: dòng bốn chiều
+    home: E4
+    source: university textbooks
+    note: like vectơ bốn chiều of R1
+  - en: four-potential
+    vi: thế bốn chiều
+    home: E4
+    source: university textbooks
+    note: like vectơ bốn chiều of R1
+  - en: dual field tensor
+    vi: tenxơ trường đối ngẫu
+    home: E4
+    source: university textbooks
+  - en: relativistic beaming
+    vi: hiệu ứng chùm tia tương đối tính
+    home: E4
     source: university textbooks
   - en: primary source
     vi: tư liệu gốc
