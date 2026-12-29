@@ -405,6 +405,58 @@
     en: [infrared-active gases]
   home: B2/03-the-greenhouse-effect/03-ghg-absorbing-gases
   prerequisites: [electric-dipole, dipole-moment, normal-mode, thermal-radiation]
+- id: emission-height
+  term:
+    en: emission height
+    vi: độ cao phát xạ
+  forms:
+    en: [emission heights]
+  home: B2/03-the-greenhouse-effect/04-ghg-forcing
+  prerequisites: [emission-temperature, adiabatic-process, infrared-active-gas]
+- id: radiative-forcing
+  term:
+    en: radiative forcing
+    vi: cưỡng bức bức xạ
+  home: B2/03-the-greenhouse-effect/04-ghg-forcing
+  prerequisites: [earth-energy-imbalance, irradiance, infrared-active-gas]
+- id: keeling-curve
+  term:
+    en: Keeling curve
+    vi: đường cong Keeling
+  home: B2/03-the-greenhouse-effect/04-ghg-forcing
+  prerequisites: [partial-pressure, weighted-least-squares-fit]
+- id: planck-response
+  term:
+    en: Planck response
+    vi: phản ứng Planck
+  home: B2/03-the-greenhouse-effect/05-ghg-warming
+  prerequisites: [stefan-boltzmann-law, emission-temperature]
+- id: climate-feedback
+  term:
+    en: feedback
+    vi: phản hồi
+  forms:
+    en: [feedbacks]
+  home: B2/03-the-greenhouse-effect/05-ghg-warming
+  prerequisites: [planck-response, radiative-forcing]
+- id: climate-feedback-parameter
+  term:
+    en: climate feedback parameter
+    vi: tham số phản hồi khí hậu
+  home: B2/03-the-greenhouse-effect/05-ghg-warming
+  prerequisites: [planck-response, climate-feedback]
+- id: equilibrium-climate-sensitivity
+  term:
+    en: equilibrium climate sensitivity
+    vi: độ nhạy khí hậu cân bằng
+  home: B2/03-the-greenhouse-effect/05-ghg-warming
+  prerequisites: [radiative-forcing, climate-feedback-parameter, equilibrium]
+- id: transient-climate-response
+  term:
+    en: transient climate response
+    vi: phản ứng khí hậu nhất thời
+  home: B2/03-the-greenhouse-effect/05-ghg-warming
+  prerequisites: [equilibrium-climate-sensitivity, climate-heat-capacity, exponential-relaxation]
 - id: betz-limit
   term:
     en: Betz limit
