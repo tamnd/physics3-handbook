@@ -3850,6 +3850,16 @@ entries:
     vi: tính tương đối của sự đồng thời
     home: R1
     source: university textbooks
+  - en: gravitational redshift
+    vi: dịch chuyển đỏ do hấp dẫn
+    home: R1
+    source: university textbooks
+    note: the lower frequency of light that climbs in a field of gravity, gh/c^2 over a small height
+  - en: gravitational time dilation
+    vi: sự giãn thời gian do hấp dẫn
+    home: R1
+    source: university textbooks
+    note: the slower rate of a clock lower in a field of gravity, against a clock higher up
   - en: fine-structure constant
     vi: hằng số cấu trúc tinh tế
     home: Q4

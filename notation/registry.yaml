@@ -3534,6 +3534,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # R1 chapter 12, Towards gravity
+      - scope: R1/12-towards-gravity
+        meaning: 'the distance from the event round which the world line of the rocket is a hyperbola'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the place of the centre of mass'
@@ -5999,6 +6002,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # R1 chapter 12, Towards gravity
+      - scope: R1/12-towards-gravity
+        meaning: 'the height of the upper clock above the lower one'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the height a rolling body loses, in m'
@@ -11136,6 +11142,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # R1 chapter 12, Towards gravity
+      - scope: R1/12-towards-gravity
+        meaning: 'the proper acceleration of the rocket, or the acceleration of free fall at the ground'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the acceleration of gravity'
@@ -13226,6 +13235,10 @@ symbols:
     macro: '\tau_0'
     meaning: 'the mean time between the phase jumps of the model'
     volume: E3
+    local:
+      # R1 chapter 12, Towards gravity
+      - scope: R1/12-towards-gravity
+        meaning: 'the time counted by the lower clock'
   - latex: '\Delta\nu'
     macro: '\Delta\nu'
     meaning: 'the width of a spectrum at half height, in frequency'
@@ -14012,6 +14025,21 @@ symbols:
   - latex: '\Delta t_\mathrm{pp}'
     macro: '\Delta t_\mathrm{pp}'
     meaning: 'the time between the lowest and the highest value of a pulse'
+    volume: R1
+  # R1 Special Relativity, chapter 12
+  - latex: 'a_{0\parallel}'
+    macro: 'a_{0\parallel}'
+    meaning: 'the proper acceleration along the motion'
+    concept: proper-acceleration
+    volume: R1
+  - latex: 'a_{0\perp}'
+    macro: 'a_{0\perp}'
+    meaning: 'the proper acceleration across the motion'
+    concept: proper-acceleration
+    volume: R1
+  - latex: '\tau_h'
+    macro: '\tau_h'
+    meaning: 'the time counted by a clock at the height $h$'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
