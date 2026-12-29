@@ -1,7 +1,7 @@
 ---
 title: Gia tốc riêng không đổi và đường hypebol
 source: content/R1-special-relativity/12-towards-gravity/01-eqv-acceleration.md
-source_hash: "1805de44"
+source_hash: "1243d785"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Cùng quy tắc ấy đưa một phi hành đoàn đi rất xa. Cho một tên l
 
 ## Chân trời
 
-@fig:eqv-hyperbola vẽ đường vũ trụ của tên lửa. Ở thời gian lớn, nó tiến gần tới đường $X = ct$, đường đi của một chớp sáng xuất phát tại sự kiện $X = 0$, $t = 0$. Tên lửa không bao giờ chạm tới đường ấy, nhưng nó luôn đi trước mọi chớp sáng xuất phát trên đường ấy hoặc phía sau nó. Một chớp sáng như thế chạy song song với đường ấy và cũng không bao giờ đuổi kịp tên lửa. Vậy không sự kiện nào trên đường $X = ct$ hoặc ở bên trái nó gửi được tín hiệu tới tên lửa. Đường ấy là chân trời của tên lửa.
+@fig:eqv-hyperbola vẽ đường vũ trụ của tên lửa. Ở thời gian lớn, nó tiến gần tới đường $X = ct$, đường đi của một chớp sáng xuất phát tại sự kiện $X = 0$, $t = 0$. Tên lửa không bao giờ chạm tới đường ấy, nhưng nó luôn đi trước mọi chớp sáng xuất phát trên đường ấy hoặc phía sau nó. Một chớp sáng như thế luôn tiến gần thêm tới tên lửa, vì tên lửa chậm hơn ánh sáng, nhưng không bao giờ bắt kịp nó. Vậy không sự kiện nào trên đường $X = ct$ hoặc ở bên trái nó gửi được tín hiệu tới tên lửa. Đường ấy là chân trời của tên lửa.
 
 ::: figure fig:eqv-hyperbola {fig=r1-12-hyperbola width=1 interactive=eqv-rocket}
 Đường vũ trụ của một tên lửa có gia tốc riêng không đổi $g$, trong hệ quy chiếu của Trái Đất, với $x$ và $ct$ tính bằng năm ánh sáng. Tên lửa xuất phát từ trạng thái đứng yên tại Trái Đất, ở thời điểm không. Đường vũ trụ của nó (màu nhấn) là một đường hypebol tiến gần tới đường nét đứt $x = ct - c^2/g$, chân trời của nó. Đường vũ trụ của Trái Đất là trục thẳng đứng. Một chớp sáng gửi từ Trái Đất lúc $0{,}5$ năm tới được tên lửa. Một chớp sáng gửi lúc $c/g = 0{,}968$ năm chạy dọc theo chân trời và không bao giờ tới được tên lửa. Các chấm trên đường vũ trụ của tên lửa đánh dấu mỗi nửa năm theo đồng hồ của chính nó.

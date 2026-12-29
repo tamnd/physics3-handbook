@@ -21,7 +21,7 @@ title: Solutions
 ::: answer chk:eqv-principle
 1. Both read $g$, about \qty{9.8}{m/s^2}, toward the ceiling. No: by the equivalence principle no measurement in a small room tells the two cases apart.
 2. Light takes $30/(2.998 \times 10^8) = \qty{1.0e-7}{s}$ to cross. In that time it falls $\frac{1}{2}gt^2 = 0.5 \times 9.81 \times (1.0 \times 10^{-7})^2 = \qty{4.9e-14}{m}$.
-3. No. At \qty{50}{m} from the centre the tidal pull is about \qty{1.3e-4}{m/s^2}, and over an hour it would move the pen $\frac{1}{2} \times 1.3 \times 10^{-4} \times 3600^2$, about \qty{840}{m}. Long before that the pen drifts off and hits a wall: it moves \qty{0.23}{m} in the first minute.
+3. No. Take a frame that falls with the station and does not turn, and let the pen go at rest in it. At \qty{50}{m} from the centre the tidal pull is about \qty{1.3e-4}{m/s^2}, so the pen moves \qty{0.23}{m} in the first minute. It drifts off and hits a wall long before an hour has passed. A constant pull would give $\frac{1}{2} \times 1.3 \times 10^{-4} \times 3600^2$, about \qty{840}{m}, in an hour. Over so long a time that is only a rough figure, since the pull changes as the pen moves. The station also turns once in each orbit, and relative to its walls the pull outward is $3GM_E d/r^3$, about \qty{1.9e-4}{m/s^2}.
 4. Small effects grow with time. A drift of $\frac{1}{2}at^2$, from a small tidal pull $a$, becomes large if one waits long enough, as in question 3.
 :::
 

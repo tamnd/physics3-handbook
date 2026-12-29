@@ -82,7 +82,7 @@ The same rule takes a crew far. Let a rocket keep $g$ for the first half of a tr
 
 ## The horizon
 
-@fig:eqv-hyperbola draws the world line of the rocket. At large times it nears the line $X = ct$, the path of a flash of light that starts at the event $X = 0$, $t = 0$. The rocket never reaches that line, but it keeps ahead of every flash that starts on or behind it. Such a flash runs parallel to the line and never gains on the rocket either. So no event on the line $X = ct$ or to the left of it can send a signal that reaches the rocket. The line is the horizon of the rocket.
+@fig:eqv-hyperbola draws the world line of the rocket. At large times it nears the line $X = ct$, the path of a flash of light that starts at the event $X = 0$, $t = 0$. The rocket never reaches that line, but it keeps ahead of every flash that starts on or behind it. Such a flash gains on the rocket all the time, since the rocket is slower than light, but the gap never closes. So no event on the line $X = ct$ or to the left of it can send a signal that reaches the rocket. The line is the horizon of the rocket.
 
 ::: figure fig:eqv-hyperbola {fig=r1-12-hyperbola width=1 interactive=eqv-rocket}
 The world line of a rocket with the constant proper acceleration $g$, in the frame of the Earth, with $x$ and $ct$ in light years. The rocket starts from rest at the Earth, at the time zero. Its world line (accent) is a hyperbola that nears the dashed line $x = ct - c^2/g$, its horizon. The world line of the Earth is the vertical axis. A flash sent from the Earth at the time $0.5$ year reaches the rocket. A flash sent at the time $c/g = 0.968$ year runs along the horizon and never reaches it. Dots on the world line of the rocket mark each half year of its own clock.

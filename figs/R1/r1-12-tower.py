@@ -42,7 +42,7 @@ def tower(a, b):
     a.arrow((0.0, 0.28), (0.0, 1.68), color="accent", width=style.VECTOR, dash="dashed")
     a.segment((-0.14, 1.74), (0.14, 1.74), color="ink", width=style.CURVE)
     a.rounded_rect(-0.12, 1.82, 0.12, 1.96, 0.02, color="ink", width=style.VECTOR)
-    a.text((0.22, 0.08), "loudspeaker", pos="right", gap=4)
+    a.text((0.22, 0.13), "loudspeaker", pos="right", gap=4)
     a.text((0.22, 0.32), "source", pos="right", gap=4)
     a.text((0.14, 1.74), "absorber", pos="right", gap=6)
     a.text((0.12, 1.89), "counter", pos="right", gap=6)

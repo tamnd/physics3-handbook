@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại nguyên lí tương đương
 source: content/R1-special-relativity/12-towards-gravity/02-eqv-principle.md
-source_hash: "7f95caec"
+source_hash: "42c5187d"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,11 +31,11 @@ Các sai số này nằm xa dưới mức mà các thí nghiệm của các chư
 Nguyên lí chỉ nghiệm đúng gần một nơi. Hấp dẫn của Trái Đất hướng về tâm của nó và yếu dần theo độ cao. Vì thế một căn phòng lớn trên Trái Đất không phải là một căn phòng trong trường hấp dẫn đều. Hai quả bóng được thả cạnh nhau tiến lại gần nhau khi rơi, còn hai quả bóng đặt chồng lên nhau thì tách xa nhau. M1 gọi sự chênh lệch đó là lực thủy triều (M1, @sec:tidal-acceleration). Không cách chọn hệ quy chiếu nào khử được nó. Một hệ quy chiếu rơi tự do chỉ là hệ quán tính trong một vùng mà lực thủy triều ở dưới mức ta đo được.
 
 ::: example ex:eqv-station (Trạm vũ trụ là hệ quy chiếu quán tính đến mức nào)
-*Bài toán.* Trạm Vũ trụ Quốc tế bay quanh Trái Đất ở độ cao \qty{400}{km}, cách tâm Trái Đất $r = \qty{6771}{km}$, và rơi tự do. Một quả bóng lơ lửng đứng yên ở dưới khối tâm của trạm \qty{50}{m}, trên đường nối tới tâm Trái Đất. Lấy $GM_E = \qty{3.986e14}{m^3/s^2}$. (a) Tìm gia tốc rơi tự do tại trạm. (b) Tìm gia tốc của quả bóng so với trạm. (c) Trong \qty{60}{s}, quả bóng trôi khỏi chỗ của nó bao xa?
+*Bài toán.* Trạm Vũ trụ Quốc tế bay quanh Trái Đất ở độ cao \qty{400}{km}, cách tâm Trái Đất $r = \qty{6771}{km}$, và rơi tự do. Xét một hệ quy chiếu rơi cùng trạm và không quay. Một quả bóng được thả đứng yên trong hệ ấy, ở dưới khối tâm của trạm \qty{50}{m}, trên đường nối tới tâm Trái Đất. Lấy $GM_E = \qty{3.986e14}{m^3/s^2}$. (a) Tìm gia tốc rơi tự do tại trạm. (b) Tìm gia tốc của quả bóng trong hệ ấy. (c) Trong \qty{60}{s}, quả bóng trôi khỏi chỗ của nó bao xa?
 
 *Lời giải.* (a) Gia tốc rơi tự do là $GM_E/r^2 = 3{,}986 \times 10^{14}/(6{,}771 \times 10^6)^2 = \qty{8.69}{m/s^2}$. Giá trị này bằng 89 phần trăm giá trị của nó trên mặt đất.
 
-(b) Quả bóng ở khoảng cách $r - d$, với $d = \qty{50}{m}$. Hấp dẫn tại đó lớn hơn hấp dẫn tại khối tâm một lượng $GM_E/(r - d)^2 - GM_E/r^2 \approx 2GM_E d/r^3$. Ở bậc nhất theo $d/r$, lượng ấy bằng $2 \times 8{,}69 \times 50/(6{,}771 \times 10^6) = \qty{1.3e-4}{m/s^2}$, hướng về Trái Đất. Trong hệ quy chiếu của trạm, quả bóng trôi xuống với gia tốc này. Gia tốc ấy bằng $1{,}3 \times 10^{-5}$ lần $g$.
+(b) Quả bóng ở khoảng cách $r - d$, với $d = \qty{50}{m}$. Hấp dẫn tại đó lớn hơn hấp dẫn tại khối tâm một lượng $GM_E/(r - d)^2 - GM_E/r^2 \approx 2GM_E d/r^3$. Ở bậc nhất theo $d/r$, lượng ấy bằng $2 \times 8{,}69 \times 50/(6{,}771 \times 10^6) = \qty{1.3e-4}{m/s^2}$, hướng về Trái Đất. Trong hệ quy chiếu rơi cùng trạm, quả bóng trôi xuống với gia tốc này. Gia tốc ấy bằng $1{,}3 \times 10^{-5}$ lần $g$. Trạm thật còn quay một vòng trong mỗi vòng quỹ đạo. Với một vật đứng yên so với vách trạm, sự quay góp thêm $GM_E d/r^3$, nên gia tốc kéo vật ra xa khối tâm ở đó là $3GM_E d/r^3$.
 
 (c) Trong \qty{60}{s}, quả bóng trôi được $\tfrac{1}{2} \times 1{,}3 \times 10^{-4} \times 60^2 = \qty{0.23}{m}$.
 

@@ -1,7 +1,7 @@
 ---
 title: Hướng tới hấp dẫn
 source: content/R1-special-relativity/12-towards-gravity/index.md
-source_hash: "aa497351"
+source_hash: "948db564"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm 1907, hai năm sau bài báo về thuyết tương đối, Einstein đặt 
 
 Câu trả lời là một đồng hồ ở trên cao chạy nhanh hơn. Trên một tháp cao \qty{22.5}{m}, độ chênh lệch vào khoảng 2,5 phần $10^{15}$. Năm 1960, Pound và Rebka đo được nó bằng tia gamma. Với các đồng hồ của GPS, ở độ cao \qty{20000}{km}, nó bằng \qty{46}{\micro s} mỗi ngày. Tốc độ của chúng lấy lại \qty{7}{\micro s} mỗi ngày, và hệ thống hiệu chỉnh phần còn lại; nếu không, mỗi vị trí sẽ lệch tới vài kilômét chỉ sau một ngày.
 
-Một vật chuyển động thế nào nếu gia tốc kế của nó luôn chỉ cùng một giá trị? Hấp dẫn có làm thay đổi nhịp của một đồng hồ không, và thay đổi bao nhiêu? Ảnh hưởng của tốc độ và của độ cao cộng lại thế nào với một đồng hồ trên quỹ đạo? Chương này trả lời các câu hỏi đó. Chương theo dõi một tên lửa có gia tốc riêng không đổi, và phát biểu nguyên lí tương đương cho ánh sáng và đồng hồ. Chương tìm độ dịch tần số của ánh sáng khi leo lên một tháp, và nhịp của một đồng hồ trên một quỹ đạo bất kì. Sau đó chương bẻ cong ánh sáng, bước sang không thời gian cong, và thả rơi một chiếc điện thoại.
+Một vật chuyển động thế nào nếu gia tốc kế của nó luôn chỉ cùng một giá trị? Hấp dẫn có làm thay đổi nhịp của một đồng hồ không, và thay đổi bao nhiêu? Ảnh hưởng của tốc độ và của độ cao cộng lại thế nào với một đồng hồ trên quỹ đạo? Chương này trả lời các câu hỏi đó. Chương theo dõi một tên lửa có gia tốc riêng không đổi, và phát biểu nguyên lí tương đương cho ánh sáng và đồng hồ. Chương tìm độ dịch tần số của ánh sáng khi leo lên một tháp, và nhịp của một đồng hồ trên một quỹ đạo bất kì.
 
 Chương này dùng tên lửa của @sec:lrt-rapidity, phép cộng vận tốc (@eq:lrt-add-across), hệ số Doppler ở tốc độ thấp (@eq:dop-series) và nhịp của một đồng hồ chuyển động chậm (@eq:pst-gamma-small). Từ M1, chương dùng gia tốc riêng (@sec:accelerometer), nguyên lí tương đương (@sec:einstein-box) và hấp dẫn của Trái Đất.
 

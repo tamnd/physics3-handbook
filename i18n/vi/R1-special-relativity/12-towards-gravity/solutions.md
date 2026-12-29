@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/12-towards-gravity/solutions.md
-source_hash: "5adbcc34"
+source_hash: "a3b9980f"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:eqv-principle
 1. Cả hai đều chỉ $g$, khoảng \qty{9.8}{m/s^2}, hướng về phía trần. Không: theo nguyên lí tương đương, không phép đo nào trong một căn phòng nhỏ phân biệt được hai trường hợp.
 2. Ánh sáng cần $30/(2{,}998 \times 10^8) = \qty{1.0e-7}{s}$ để đi qua phòng. Trong thời gian đó, nó rơi $\frac{1}{2}gt^2 = 0{,}5 \times 9{,}81 \times (1{,}0 \times 10^{-7})^2 = \qty{4.9e-14}{m}$.
-3. Không. Cách khối tâm \qty{50}{m}, lực thủy triều gây gia tốc khoảng \qty{1.3e-4}{m/s^2}. Trong một giờ, nó sẽ đẩy cây bút đi $\frac{1}{2} \times 1{,}3 \times 10^{-4} \times 3600^2$, khoảng \qty{840}{m}. Từ rất lâu trước đó, cây bút đã trôi đi và va vào vách: nó di chuyển \qty{0.23}{m} ngay trong phút đầu tiên.
+3. Không. Xét một hệ quy chiếu rơi cùng trạm và không quay, rồi thả cây bút đứng yên trong hệ ấy. Cách khối tâm \qty{50}{m}, lực thủy triều gây gia tốc khoảng \qty{1.3e-4}{m/s^2}, nên cây bút di chuyển \qty{0.23}{m} ngay trong phút đầu tiên. Nó trôi đi và va vào vách từ rất lâu trước khi hết một giờ. Nếu gia tốc không đổi, trong một giờ cây bút sẽ đi $\frac{1}{2} \times 1{,}3 \times 10^{-4} \times 3600^2$, khoảng \qty{840}{m}. Với thời gian dài như vậy, con số ấy chỉ là ước lượng thô, vì gia tốc thay đổi khi cây bút di chuyển. Trạm còn quay một vòng trong mỗi vòng quỹ đạo, và so với vách trạm, gia tốc kéo vật ra xa khối tâm là $3GM_E d/r^3$, khoảng \qty{1.9e-4}{m/s^2}.
 4. Các hiệu ứng nhỏ lớn dần theo thời gian. Một độ trôi $\frac{1}{2}at^2$, do một gia tốc thủy triều nhỏ $a$, trở nên lớn nếu ta chờ đủ lâu, như ở câu 3.
 :::
 
