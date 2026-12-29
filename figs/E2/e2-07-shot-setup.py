@@ -8,7 +8,8 @@ that DC voltage.
 """
 
 from _e2_01 import diode, ground, terminal
-from _e2_07 import RL_READ, amplifier
+from _e2_07 import amplifier
+from _e2_07lab import RL_READ
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
@@ -65,4 +66,4 @@ def shot_setup(c):
     ph.wire(c, [out, (out[0] + 0.25, yt)])
     terminal(c, (out[0] + 0.25, yt))
     c.text((out[0] + 0.25, yt), "card", pos="below", size=SS)
-    c.text((xa + 0.25, yt - 0.35), "gain 1111", pos="below", size=SS)
+    c.text((xa, yt - 0.35), "gain 1111", pos="below right", size=SS)

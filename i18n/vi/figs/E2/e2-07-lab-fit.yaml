@@ -1,0 +1,11 @@
+# The labels of figs/E2/e2-07-lab-fit.py in Vietnamese.
+'Two graphs. (a) The excess noise over the floor, in thousands of nanovolts squared per hertz from 0 to 18, against the resistance from 0 to 1000 kilohms. Six dots at room temperature lie on a straight line through the origin that reaches about 16.3 at 1 megohm. Two open circles for ice water, at 470 kilohms and 1 megohm, lie on a second line through the origin, 7.5 percent lower. (b) Eight rows, one for each resistor, the last two in ice, against Boltzmann''s constant from 1.36 to 1.42 in units of ten to the minus 23 joules per kelvin. Each row has a dot with a horizontal error bar of about 0.006 to 0.009. The dots lie between 1.383 and 1.407. A solid line at 1.391 marks the fit, and a dashed line at 1.381 the exact value.': 'Hai đồ thị. (a) Phần nhiễu dư trên mức nền, tính bằng nghìn nanôvôn bình phương trên héc từ 0 đến 18, theo điện trở từ 0 đến 1000 kilôôm. Sáu chấm ở nhiệt độ phòng nằm trên một đường thẳng qua gốc tọa độ, đạt khoảng 16,3 tại 1 megaôm. Hai vòng tròn rỗng cho nước đá, tại 470 kilôôm và 1 megaôm, nằm trên một đường thẳng thứ hai qua gốc tọa độ, thấp hơn 7,5 phần trăm. (b) Tám hàng, mỗi hàng cho một điện trở, hai hàng cuối trong nước đá, theo hằng số Boltzmann từ 1,36 đến 1,42 tính bằng đơn vị mười mũ trừ 23 jun trên kelvin. Mỗi hàng có một chấm với một thanh sai số nằm ngang cỡ 0,006 đến 0,009. Các chấm nằm giữa 1,383 và 1,407. Một đường liền ở 1,391 đánh dấu giá trị khớp, và một đường nét đứt ở 1,381 đánh dấu giá trị chính xác.'
+'room': 'phòng'
+'ice': 'nước đá'
+'(a)~excess against $R$': '(a)~phần dư theo $R$'
+'$470\ \mathrm{k}\Omega\ \mathrm{ice}$': '$470\ \mathrm{k}\Omega\ \text{nước đá}$'
+'$1\ \mathrm{M}\Omega\ \mathrm{ice}$': '$1\ \mathrm{M}\Omega\ \text{nước đá}$'
+'exact': 'chính xác'
+'fit': 'khớp'
+'(b)~$k_\mathrm{B}$ from each resistor': '(b)~$k_\mathrm{B}$ từ mỗi điện trở'
+'$\mathrm{excess}\;(\mathrm{10^3\ nV^2/Hz})$': '$\text{phần dư}\;(\mathrm{10^3\ nV^2/Hz})$'

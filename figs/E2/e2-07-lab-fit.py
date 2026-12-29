@@ -9,7 +9,7 @@ exact value 1.380649e-23 J/K, the solid line the fit at room temperature, 1.391e
 
 import math
 
-from _e2_07 import BAND_LAB, JOHNSON_RUNS, M_LAB, hmean, johnson_record
+from _e2_07lab import BAND_LAB, JOHNSON_RUNS, M_LAB, hmean, johnson_record
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
@@ -49,7 +49,7 @@ ALT = ("Two graphs. (a) The excess noise over the floor, in thousands of nanovol
 @figure("e2-07-lab-fit", size=(FULL, 2.7), panels=2, share=False, alt=ALT)
 def lab_fit(a, b):
     f = ph.Frame(a, (0, 1000), (0, 18), box=(0, 0, 2.2, 2.1))
-    f.axes("R", "excess", r"k\text{Ω}", r"10^3\ nV^2/Hz", xticks=[0, 500, 1000], yticks=[0, 6, 12, 18], grid=False)
+    f.axes("R", r"\mathrm{excess}", r"k\text{Ω}", r"10^3\ nV^2/Hz", xticks=[0, 500, 1000], yticks=[0, 6, 12, 18], grid=False)
     f.curve(lambda r: REC["slope"] * r * 1e3 / NV2 / 1e3, 0, 1000, n=2, color="accent", width=style.CURVE)
     f.curve(lambda r: REC["slope_ice"] * r * 1e3 / NV2 / 1e3, 0, 1000, n=2, color="ink", width=style.CTRL,
             dash="dashed")
@@ -68,6 +68,6 @@ def lab_fit(a, b):
         y = 8 - i
         g.errorbars([k], [y], xerr=[e], color="ink", r=1.8)
         b.label(g(1.36, y), tex + (r"\ \mathrm{ice}" if "ice" in name else ""), pos="left", size="footnotesize")
-    b.text(g(K_SI, 8.7), "exact", pos="above", size="footnotesize")
+    b.text(g(K_SI, 8.7), "exact", pos="above left", size="footnotesize")
     b.text(g(K_FIT, 8.7), "fit", pos="above right", size="footnotesize", color="accent")
     b.caption = r"$k_\mathrm{B}$ from each resistor"

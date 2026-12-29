@@ -7,7 +7,7 @@ for the OPA2134, both marked. The dot at 10 kohm, 1.46 dB, is the OPA2134 of ex:
 import math
 
 from _e2_02 import log_ticks
-from _e2_07 import NE, OPA, db, noise_factor, r_opt
+from _e2_07lab import NE, OPA, db, noise_factor, r_opt
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph

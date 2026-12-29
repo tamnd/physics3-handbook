@@ -7,7 +7,7 @@ line 8 sqrt(1 + 90 Hz / f) nV/sqrt Hz of eq:nse-flicker with the corner EN_CORNE
 import math
 
 from _e2_02 import log_ticks
-from _e2_07 import EN_CORNER, OPA, OPA_DOTS
+from _e2_07lab import EN_CORNER, OPA, OPA_DOTS
 
 from phb.figlib import FILL, FULL, figure, style, tint
 from phb.figlib import physics as ph

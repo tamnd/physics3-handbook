@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.62pt" height="118.98pt" viewBox="0 0 378.62 118.98">
 <!-- figure e2-07-shot-setup from figs/E2/e2-07-shot-setup.py, function shot_setup; no label -->
-<metadata id="m3-figure">{"name": "e2-07-shot-setup", "source": "figs/E2/e2-07-shot-setup.py", "function": "shot_setup", "labels": [], "sha256": "6a8d19114280ca7d647bc208cb6263d8ef9f7b70531c0a6b8c683a233fe4c323", "alt": "A circuit. On the left, a battery of 6 volts drives a resistor of 1 kilohm, a variable resistor of 100 kilohms and a red LED in a loop. Two arrows of light go from the LED to a photodiode beside it; a dashed box around the two is marked black tube. The anode of the photodiode goes down to a terminal marked minus 4.5 volts. Its cathode goes up to a wire that runs right to a load resistor R L to the ground, a voltmeter to the ground beside it, and on to the input of an amplifier marked gain 1111, whose output goes to a terminal marked card."}</metadata>
+<metadata id="m3-figure">{"name": "e2-07-shot-setup", "source": "figs/E2/e2-07-shot-setup.py", "function": "shot_setup", "labels": [], "sha256": "73e525d29e0beb7fb11fb5a17e62ddcf684842f9a9cafa1553da330328fd4da3", "alt": "A circuit. On the left, a battery of 6 volts drives a resistor of 1 kilohm, a variable resistor of 100 kilohms and a red LED in a loop. Two arrows of light go from the LED to a photodiode beside it; a dashed box around the two is marked black tube. The anode of the photodiode goes down to a terminal marked minus 4.5 volts. Its cathode goes up to a wire that runs right to a load resistor R L to the ground, a voltmeter to the ground beside it, and on to the input of an amplifier marked gain 1111, whose output goes to a terminal marked card."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -249,15 +249,15 @@
 <use xlink:href="#glyph-1-18" x="370.234" y="31.134"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-19" x="316.217" y="52.256"/>
-<use xlink:href="#glyph-1-12" x="320.696" y="52.256"/>
-<use xlink:href="#glyph-1-20" x="324.79" y="52.256"/>
-<use xlink:href="#glyph-1-21" x="327.217" y="52.256"/>
+<use xlink:href="#glyph-1-19" x="321.411" y="51.605"/>
+<use xlink:href="#glyph-1-12" x="325.889" y="51.605"/>
+<use xlink:href="#glyph-1-20" x="329.983" y="51.605"/>
+<use xlink:href="#glyph-1-21" x="332.41" y="51.605"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-22" x="334.311" y="52.256"/>
-<use xlink:href="#glyph-1-22" x="338.476" y="52.256"/>
-<use xlink:href="#glyph-1-22" x="342.642" y="52.256"/>
-<use xlink:href="#glyph-1-22" x="346.807" y="52.256"/>
+<use xlink:href="#glyph-1-22" x="339.505" y="51.605"/>
+<use xlink:href="#glyph-1-22" x="343.67" y="51.605"/>
+<use xlink:href="#glyph-1-22" x="347.835" y="51.605"/>
+<use xlink:href="#glyph-1-22" x="352" y="51.605"/>
 </g>
 </svg>

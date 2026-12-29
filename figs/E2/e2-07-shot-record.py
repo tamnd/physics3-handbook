@@ -7,7 +7,8 @@ run, the amplifier and the Johnson noise of R_L. (b) The residuals from the line
 
 import math
 
-from _e2_07 import BAND_LAB, M_LAB, QE, RL_READ, shot_record
+from _e2_07 import QE
+from _e2_07lab import BAND_LAB, M_LAB, RL_READ, shot_record
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
@@ -47,7 +48,7 @@ def shot_record_fig(a, b):
     a.caption = "the band means"
 
     g = ph.Frame(b, (0, 50), (-10, 10), box=(0, 0, 2.2, 1.7))
-    g.axes("I", "residual", r"\text{µA}", r"nV^2/Hz", xticks=[0, 25, 50], yticks=[-10, 0, 10], grid=False)
+    g.axes("I", r"\mathrm{residual}", r"\text{µA}", r"nV^2/Hz", xticks=[0, 25, 50], yticks=[-10, 0, 10], grid=False)
     g.curve(lambda x: 0.0, 0, 50, n=2, color="accent", width=style.CTRL)
     g.errorbars([x for x, _, _ in RES], [r for _, r, _ in RES], yerr=[e for _, _, e in RES], color="ink", r=1.8)
     b.caption = "the residuals from the line"

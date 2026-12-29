@@ -8,7 +8,8 @@ from 3.95 kohm to 1.80 Gohm. (b) The NE5534A, 3.5 nV/sqrt Hz and 0.4 pA/sqrt Hz:
 import math
 
 from _e2_02 import log_ticks
-from _e2_07 import NE, OPA, T_ROOM, amp_total, johnson
+from _e2_07 import T_ROOM, johnson
+from _e2_07lab import NE, OPA, amp_total
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph

@@ -10,7 +10,7 @@ below about 100 Hz with the 1/f noise of the chip; 1 Mohm falls to half its exce
 import math
 
 from _e2_02 import log_ticks
-from _e2_07 import C_TRUE, HI_LAB, LO_LAB, T_ROOM_TRUE, lab_spectrum
+from _e2_07lab import C_TRUE, HI_LAB, LO_LAB, T_ROOM_TRUE, lab_spectrum
 
 from phb.figlib import FILL, FULL, figure, style, tint
 from phb.figlib import physics as ph
