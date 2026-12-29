@@ -25,7 +25,7 @@ X_FRONT = 2.4                     # the front end of the tube
 X_TIP = X_FRONT + 3 * K           # the tip of the magnet, 3 cm inside
 X_COIL = X_FRONT + 10 * K         # the middle of the coil, halfway along the tube
 X_END = X_FRONT + 20 * K
-X_DOWEL = 0.75                    # the plain end of the dowel (the dowel is drawn shorter than 30 cm)
+X_DOWEL = 1.15                    # the plain end of the dowel (the dowel is drawn shorter than 30 cm)
 R_TUBE, R_DOWEL = 0.8 * K, 0.5 * K
 Y_A, Y_B = 1.3, 0.4
 assert abs(X_END - 5.0) < 1e-9
@@ -55,10 +55,10 @@ def run(c, y, labels):
         c.segment((x, y - 0.2), (x, y + 0.2), color="accent", width=style.CONSTR)
     if labels:
         c.text((X_FRONT + 0.05, y + R_TUBE + 0.02), "front", pos="above", gap=3)
-        c.text((X_COIL, y + 0.2), "coil, 300 turns", pos="above", gap=3)
+        c.text((X_COIL, y + 0.2), "coil", pos="above", gap=3)
         c.text((X_TIP - K / 2, y - R_TUBE), "magnet", pos="below", gap=3)
-        c.text((4.25, y - R_TUBE), "tube", pos="below", gap=3)
-        c.text((1.5, y - R_DOWEL), "dowel", pos="below", gap=3)
+        c.text((4.1, y - R_TUBE), "tube", pos="below", gap=3)
+        c.text((1.75, y - R_DOWEL), "dowel", pos="below", gap=3)
 
 
 def tape(c, x, y, h):
@@ -86,11 +86,11 @@ def lab_setup(a, b):
         a.text((0.0, y), name, pos="right", gap=0)
         run(a, y, labels=(y == Y_A))
     tape(a, 4.7, Y_A, R_TUBE + 0.05)
-    a.arrow((1.1, Y_A + 0.22), (1.8, Y_A + 0.22), color="ink", width=style.VECTOR)
-    a.text((1.45, Y_A + 0.22), "push", pos="above", gap=4)
-    tape(a, 0.95, Y_B, R_DOWEL + 0.05)
+    a.arrow((1.3, Y_A + 0.22), (1.9, Y_A + 0.22), color="ink", width=style.VECTOR)
+    a.text((1.6, Y_A + 0.22), "push", pos="above", gap=4)
+    tape(a, 1.35, Y_B, R_DOWEL + 0.05)
     a.arrow((4.9, Y_B + 0.3), (4.2, Y_B + 0.3), color="ink", width=style.VECTOR)
-    a.text((4.55, Y_B + 0.3), "push", pos="above", gap=4)
+    a.text((4.7, Y_B + 0.3), "push", pos="above", gap=4)
     a.caption = "the two runs"
     # (b) the circuit; the coil as four loops between S (top) and E (bottom)
     xc, ys, ye = 0.8, 1.5, 0.6
@@ -119,7 +119,7 @@ def lab_setup(a, b):
     b.label((1.85, ys + 0.06), r"1\ \mathrm{k}\Omega", pos="above", gap=3)
     b.segment((2.1, ys), (bx, ys), color="ink", width=style.VECTOR)
     # the divider from 5V to GND, with the capacitor
-    xd, xm, ym = 2.9, 3.5, 0.6
+    xd, xm, ym = 2.75, 3.3, 0.6
     b.path([(bx, 1.1), (xd, 1.1), (xd, 1.0)], color="ink", width=style.VECTOR)
     resistor(b, (xd, 1.0), (xd, 0.75))
     b.segment((xd, 0.75), (xd, 0.45), color="ink", width=style.VECTOR)
@@ -136,5 +136,5 @@ def lab_setup(a, b):
         b.point(p, r=1.6)
     # E to the middle of the divider
     b.segment((xc, ye), (xd, ym), color="ink", width=style.VECTOR)
-    b.label(((xd + xm) / 2 + 0.02, ym), r"2.5\ \mathrm{V}", pos="above", gap=3)
+    b.label(((xd + xm) / 2 + 0.05, ym), r"2.5\ \mathrm{V}", pos="above", gap=3)
     b.caption = "the circuit"
