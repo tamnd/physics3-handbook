@@ -6,7 +6,7 @@ Let a ball roll down a board, and let a block slide down a smooth board of the s
 
 ## Rolling without slipping
 
-A wheel that rolls along the ground has two motions at once. Its centre moves forward with the speed $v$, and the wheel turns about its centre with the angular velocity $\omega$. A wheel **rolls without slipping** when the point that touches the ground is at rest for an instant [@ling2016, Section 11.1]. A tyre that grips the road rolls in this way.
+A wheel that rolls along the ground has two motions at once. Its centre moves forward with the speed $v$, and the wheel turns about its centre with the angular velocity $\omega$. A wheel is **rolling without slipping** when the point that touches the ground is at rest for an instant [@ling2016, Section 11.1]. A tyre that grips the road rolls in this way.
 
 Seen from the centre, the turn moves each point of the rim at the speed $\omega r$, along the rim, by @eq:rot-speed. At the bottom point, the turn moves the rim backward while the centre moves forward. This point is at rest only when the two speeds are equal:
 $$ v = \omega r . $$ {#eq:moi-rolling}

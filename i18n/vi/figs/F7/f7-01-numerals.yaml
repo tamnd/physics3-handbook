@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-01-numerals.py in Vietnamese.
+'alpha': 'anpha'
+'delta': 'đenta'
+'epsilon': 'epxilon'
+'theta': 'têta'
+'kappa': 'kappa'
+'lambda': 'lamđa'
+? 'Six Greek capital letters in a row with their values below them: alpha 1, delta 4, epsilon 5, theta 9, kappa 20 and lambda 30. Curved lines join alpha with delta, labelled 3 degrees, alpha with lambda, labelled 29 degrees, and epsilon with theta, labelled 4 degrees.'
+: 'Sáu chữ cái Hy Lạp viết hoa xếp thành một hàng, giá trị của chúng ở bên dưới: anpha 1, đenta 4, epxilon 5, têta 9, kappa 20 và lamđa 30. Các đường cong nối anpha với đenta, ghi 3 độ, anpha với lamđa, ghi 29 độ, và epxilon với têta, ghi 4 độ.'

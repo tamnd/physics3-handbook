@@ -1,0 +1,9 @@
+# D I lines of the Lyman and Balmer series, whole lines with an observed wavelength, from the NIST Atomic Spectra Database, by data/Q2/nist-d-lines/fetch.py; nm, vacuum below 200 nm, air above
+series,n_lower,n_upper,obs_wl_nm,unc_nm,ritz_wl_nm,medium
+Lyman,1,2,121.53379,0.00003,121.53401,vacuum
+Balmer,2,4,486.00013,0.00009,486.00001,air
+Balmer,2,5,433.92833,0.00008,433.92811,air
+Balmer,2,6,410.06186,0.00008,410.06179,air
+Balmer,2,7,396.89923,0.00006,396.89914,air
+Balmer,2,8,388.79902,0.00009,388.79905,air
+Balmer,2,9,383.43415,0.00012,383.43404,air

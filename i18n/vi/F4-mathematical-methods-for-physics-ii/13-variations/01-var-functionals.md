@@ -41,7 +41,7 @@ Máng được mô tả bằng độ sâu $y(x)$ dưới điểm xuất phát, t
 ::: example ex:var-straight (Thời gian trên máng thẳng)
 *Bài toán.* Một máng thẳng hạ \qty{1.0}{m} trên \qty{2.0}{m} theo phương ngang. Dùng @eq:var-time để tìm thời gian của hạt thả không vận tốc đầu.
 
-*Ước lượng.* Cuối máng, hạt có tốc độ $\sqrt{2gy} = \qty{4.43}{m/s}$. Trên dốc thẳng, tốc độ tăng đều, nên tốc độ trung bình bằng một nửa giá trị ấy. Vậy hạt đi hết \qty{2.24}{m} máng trong khoảng $2{,}24/2{,}21 = \qty{1.0}{s}$.
+*Ước lượng.* Cuối máng, hạt có tốc độ $\sqrt{2gy} = \qty{4.43}{m/s}$. Trên máng thẳng, tốc độ tăng đều, nên tốc độ trung bình bằng một nửa giá trị ấy. Vậy hạt đi hết \qty{2.24}{m} máng trong khoảng $2{,}24/2{,}21 = \qty{1.0}{s}$.
 
 *Lời giải.* Máng là $y = x/2$, với $y' = 0{,}5$ ở mọi nơi, nên $1 + y'^2 = 1{,}25$. Khi đó
 

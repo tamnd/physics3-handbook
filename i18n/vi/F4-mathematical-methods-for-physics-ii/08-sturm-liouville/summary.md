@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/summary.md
-source_hash: "c2aaf2fe"
+source_hash: "cca4a7cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,3 +24,36 @@ reviewed_by: ""
 - Phép bắn tìm được các mode của mọi sợi xích: đi từng bước $X' = Z/p$, $Z' = (q - \lambda w)X$ từ một đầu bằng Runge-Kutta, và đổi $\lambda$ tới khi điều kiện ở đầu xa được thoả. Chia đôi theo độ lệch cho $\lambda_1 L = 1{,}4458$ với sợi xích trơn và $1{,}1160$ khi có một hạt nặng bằng sợi xích.
 - Số không điểm của một phát bắn cho biết khoảng kẹp chứa mode nào. Runge-Kutta bậc bốn với $20$ bước chính xác tới $4 \times 10^{-6}$, còn Euler với $160$ bước vẫn lệch $0{,}012$.
 - Bài thực hành quay video một sợi xích bi ở năm chiều dài. Chu kì theo đúng $T = \qty{1.6684}{s/m^{1/2}} \times \sqrt{L}$, cho $g$ chính xác tới chừng \qty{0.05}{\%}, và nút của mode 2 nằm ở $\lambda_1/\lambda_2 = 0{,}1898$ chiều dài.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $\mu$ | khối lượng trên đơn vị chiều dài của dây hay xích | @sec:stl-form |
+| $u$ | độ lệch ngang của dây, về sau là độ cao $x/L$ | @sec:stl-form |
+| $F_\mathrm{T}$ | lực căng của dây hay xích | @sec:stl-form |
+| $X(x)$ | hình dạng của một mode, hàm riêng | @sec:stl-form |
+| $\omega$ | tần số góc của mode | @sec:stl-form |
+| $k$ | số sóng $\omega\sqrt{\mu/F_\mathrm{T}}$ của dây | @sec:stl-form |
+| $L$ | chiều dài của dây hay xích | @sec:stl-form |
+| $\lambda$ | giá trị riêng, bằng $\omega^2/g$ với sợi xích | @sec:stl-form |
+| $S(z)$ | chuỗi luỹ thừa cho các mode của sợi xích | @sec:stl-form |
+| $z_n$ | không điểm thứ $n$ của $S$ | @sec:stl-form |
+| $A$ | diện tích tiết diện của thanh | @sec:stl-form |
+| $p(x)$ | hàm lực căng hay độ dẫn trong dạng Sturm-Liouville | @sec:stl-form |
+| $q(x)$ | số hạng lò xo trong dạng Sturm-Liouville | @sec:stl-form |
+| $w(x)$ | hàm trọng, chứa quán tính của bài toán | @sec:stl-form |
+| $s$ | độ cứng trên mỗi đơn vị chiều dài của lớp lò xo | @sec:stl-form |
+| $\mathcal{L}$ | toán tử Sturm-Liouville $-(pX')' + qX$ | @sec:stl-eigen |
+| $f(x)$ | hình dạng khai triển theo các mode | @sec:stl-expansion |
+| $c_n$ | hệ số của mode $n$ trong khai triển | @sec:stl-expansion |
+| $N_n$ | chuẩn của mode $n$ | @sec:stl-expansion |
+| $E_N$ | sai số bình phương trung bình sau $N$ mode | @sec:stl-expansion |
+| $R[Y]$ | thương Rayleigh của dạng thử $Y$ | @sec:stl-rayleigh |
+| $P_n$ | đa thức Legendre bậc $n$ | @sec:stl-polynomials |
+| $H_n$ | đa thức Hermite bậc $n$ | @sec:stl-polynomials |
+| $L_n$ | đa thức Laguerre bậc $n$ | @sec:stl-polynomials |
+| $Z$ | tích $pX'$, lực kéo ngang chia cho $\mu g$ | @sec:stl-shooting |
+| $\Lambda$ | giá trị riêng của sợi xích nhân với chiều dài, $\lambda L$ | @sec:stl-shooting |
+| $T_1$ | chu kì của mode thứ nhất của sợi xích | @sec:stl-chain-lab |
+| $C$ | hệ số $2\pi/\sqrt{g\lambda_1 L}$ trong $T_1 = C\sqrt{L}$ | @sec:stl-chain-lab |
