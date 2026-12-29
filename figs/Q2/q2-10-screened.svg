@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.39pt" height="139.57pt" viewBox="0 0 372.39 139.57">
 <!-- figure q2-10-screened from figs/Q2/q2-10-screened.py, function screened; fig:idp-screened -->
-<metadata id="m3-figure">{"name": "q2-10-screened", "source": "figs/Q2/q2-10-screened.py", "function": "screened", "labels": ["fig:idp-screened"], "sha256": "6c8393455dde979b8d9e5ee770d2c2610770540ecd28e771a7574475d0c0e5b2", "alt": "Picture a: the charge against the distance from 0 to 8 Bohr radii. It starts at 11, falls to 2.2 at 1 and is 1 from about 3 on. Picture b: the density of the distance. The red curve for 3s has its largest bump at 3.3 and two small ones inside, both within the strip from 0 to 1. The black curve for 3p has its largest bump at about 4.5 and one small one inside."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-screened", "source": "figs/Q2/q2-10-screened.py", "function": "screened", "labels": ["fig:idp-screened"], "sha256": "cd4a4036f9242feff69ceb0ccb5776908d6f24a5f1755fc840da264a098878d9", "alt": "Picture a: the charge against the distance from 0 to 8 Bohr radii. It starts at 11, falls to 2.2 at 1 and is 1 from about 2 on. Picture b: the density of the distance. The red curve for 3s has its largest bump at 3.3 and two small ones inside, both within the strip from 0 to 1. The black curve for 3p has its largest bump at about 4.5 and one small one inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

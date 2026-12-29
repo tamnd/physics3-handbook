@@ -63,6 +63,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the quality factor of a closed loop that rings'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'a large momentum in units of $\hbar/a$'
@@ -452,6 +455,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the wavenumber, $2\pi/\lambda$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the step in wavelength across one pixel near a line'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the thermal conductivity'
@@ -848,6 +854,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the temperature of the wire above the room'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle between the motion of a source and the path of its light, in the frame of the receiver'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -1138,6 +1147,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the cut-off spatial frequency of a filter or of a lens'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the focal length of the collimator'
       # E2 chapter 5, Operational amplifiers
       - scope: E2/05-operational-amplifiers
         meaning: 'the corner of a closed loop'
@@ -1478,6 +1490,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the radius of a Gaussian beam, where its irradiance falls to $1/e^2$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the width of the slit'
       # F4 chapter 7, Separation of variables
       - scope: F4/07-separation
         meaning: 'the transient $T - T_\mathrm{s}$'
@@ -2649,6 +2664,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the loop gain, $A\beta_\mathrm{f}$, the gain once round a loop'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the length of a rod or of a board, in m'
@@ -2845,7 +2863,7 @@ symbols:
         meaning: 'the Lagrangian $T - V$'
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
-        meaning: 'the distance from the disc to the card'
+        meaning: 'the distance from the disc to the card, or from the slit to the grating'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -3013,6 +3031,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the delay once round a loop'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the mean lifetime of a particle'
@@ -3389,6 +3410,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the factor by which a mask is made wider'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the standard deviation of the residuals of a fit'
       # F4 chapter 8, Sturm-Liouville problems
       - scope: F4/08-sturm-liouville
         meaning: 'the stiffness per length of a bed of springs'
@@ -3716,6 +3740,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the value of a pixel of a photo, from 0 to 255'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the size of a pixel'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the small change of pressure, or the heat released per volume and time'
@@ -3927,6 +3954,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 1
       - scope: M3/01-constraints
         meaning: 'the heading of a rolling coin or of a car'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of a pixel from the axis of the camera'
   - latex: 'T_\mathrm{syn}'
     macro: 'T_\mathrm{syn}'
     meaning: the synodic month
@@ -4534,6 +4564,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the gain of the forward part of a loop, which may change with the frequency'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: '$1 - h^2/2$, the diagonal of $M$'
@@ -4846,6 +4879,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance by which a mask moves sideways'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the pixel of the axis of the camera'
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -5013,6 +5049,9 @@ symbols:
       # F4 chapter 10, Bessel functions
       - scope: F4/10-bessel
         meaning: 'the starting temperature gap, the same everywhere'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle at which the light of a moving source has no Doppler shift'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -5326,6 +5365,9 @@ symbols:
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the exchange part of the repulsion'
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the gain of the amplifier of an oscillator; for the howl, the loop gain at the peak of the speaker with the microphone at 1 m'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the whole kinetic energy of a rolling body, in J'
@@ -7523,6 +7565,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the place on the screen of a 4f system, or in an image'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the position of a pixel along a row of the photo'
       # F4 chapter 9, Legendre polynomials and spherical harmonics
       - scope: F4/09-legendre
         meaning: 'the variable $\cos\theta$'
@@ -7878,9 +7923,15 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the focal length of a lens'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the focal length of the camera, in length or in pixels'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the source of Poisson''s equation'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the frequency of light that a receiver measures'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -9051,6 +9102,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'the wavelength in vacuum'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the wavelength of light in the frame of its source'
   # A1 chapter 5, index and sections 05 and 07 (part C)
   - latex: 'v_\mathrm{E}'
     macro: 'v_\mathrm{E}'
@@ -9757,9 +9811,15 @@ symbols:
     meaning: 'the frequency at the middle of a line or a spectrum'
     volume: Q1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the frequency of an oscillator'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the centre of a resonance'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the frequency of light in the frame of its source'
   - latex: '\Delta\theta'
     macro: '\Delta\theta'
     meaning: 'the full width of the pattern of a slit at half height'
@@ -10275,6 +10335,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the diameter of a round hole, an iris or a pupil'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the diameter of the pupil of the camera'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the diffusivity, thermal or of a solute'
@@ -10290,6 +10353,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the diffusivity $k/\rho c_p$'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the Doppler factor, the ratio $f/f_0$ of the frequency received to the frequency sent'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -11363,6 +11429,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the critical angle
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of the axis of the camera from the normal of the grating'
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
@@ -11385,6 +11454,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the angle of a beam that leaves a telescope'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle between the motion of a source and the path of its light, in the frame of the source'
   - latex: '\theta_\mathrm{a}'
     macro: '\theta_\mathrm{a}'
     meaning: 'the acceptance angle of a fibre'
@@ -12888,6 +12960,18 @@ symbols:
     macro: '\Delta\lambda_\mathrm{FSR}'
     meaning: 'the free spectral range in wavelength'
     volume: E3
+  - latex: '\Delta\lambda_\mathrm{s}'
+    macro: '\Delta\lambda_\mathrm{s}'
+    meaning: 'the range of wavelengths that the image of the slit covers'
+    volume: E3
+  - latex: '\delta\lambda_\mathrm{px}'
+    macro: '\delta\lambda_\mathrm{px}'
+    meaning: 'the step in wavelength from one pixel to the next'
+    volume: E3
+  - latex: 'L_\mathrm{a}'
+    macro: 'L_\mathrm{a}'
+    meaning: 'the distance from which a diffracted beam seems to come'
+    volume: E3
   - latex: '\delta\nu'
     macro: '\delta\nu'
     meaning: 'the full width of a peak in frequency'
@@ -13586,6 +13670,11 @@ symbols:
   - latex: 'M_\mathrm{c}'
     macro: 'M_\mathrm{c}'
     meaning: 'the middle of a window of masses'
+    volume: R1
+  # R1 Special Relativity, chapter 10
+  - latex: '\theta_\mathrm{h}'
+    macro: '\theta_\mathrm{h}'
+    meaning: 'the half angle of the cone into which a fast source sends half of its photons'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
@@ -14439,6 +14528,21 @@ symbols:
     macro: 'f_\mathrm{GBW}'
     meaning: 'the gain-bandwidth product of an op-amp'
     concept: gain-bandwidth-product
+    volume: E2
+  - latex: '\varphi_\mathrm{m}'
+    macro: '\varphi_\mathrm{m}'
+    meaning: 'the phase margin of a loop, 180° plus the phase of the loop gain where its size is 1'
+    concept: phase-margin
+    volume: E2
+  - latex: 'f_\mathrm{x}'
+    macro: 'f_\mathrm{x}'
+    meaning: 'the crossing frequency, where the size of the loop gain is 1'
+    concept: phase-margin
+    volume: E2
+  - latex: 'C_\mathrm{d}'
+    macro: 'C_\mathrm{d}'
+    meaning: 'the capacitance of a photodiode'
+    concept: phase-margin
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'

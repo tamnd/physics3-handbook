@@ -225,3 +225,21 @@
     vi: năng lượng ngưỡng
   home: R1/09-collisions-and-decays/03-cld-thresholds
   prerequisites: [invariant-mass]
+- id: relativistic-doppler-effect
+  term:
+    en: relativistic Doppler effect
+    vi: hiệu ứng Doppler tương đối tính
+  home: R1/10-light-and-doppler/01-dop-doppler
+  prerequisites: [doppler-effect, time-dilation, four-momentum]
+- id: transverse-doppler-effect
+  term:
+    en: transverse Doppler effect
+    vi: hiệu ứng Doppler ngang
+  home: R1/10-light-and-doppler/02-dop-any-angle
+  prerequisites: [relativistic-doppler-effect, time-dilation]
+- id: relativistic-aberration
+  term:
+    en: relativistic aberration
+    vi: quang sai tương đối tính
+  home: R1/10-light-and-doppler/03-dop-aberration
+  prerequisites: [aberration-of-starlight, four-momentum, velocity-addition]
