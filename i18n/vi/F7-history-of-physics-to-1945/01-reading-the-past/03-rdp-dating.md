@@ -1,7 +1,7 @@
 ---
 title: Định niên đại một bảng số từ các con số của nó
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/03-rdp-dating.md
-source_hash: "f74f7e91"
+source_hash: "a6dde2d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Hãy tìm độ dịch trung bình $\bar D$ của 15 sao trong @tbl:rdp-stars, s
 
 *Lời giải.* Tổng của 15 độ dịch là $\qty{406.12}{°}$, nên $\bar D = 406{,}12°/15 = \qty{27.075}{°}$. Độ lệch chuẩn của các độ dịch là $s = \qty{0.179}{°}$ (@sec:rep-standard-deviation), và sai số chuẩn của giá trị trung bình là $s/\sqrt{15} = \qty{0.046}{°}$ (@sec:rep-standard-error). Với @eq:rdp-years,
 $$
-t = 2000 - \frac{27.075° × 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
+t = 2000 - \frac{27.075° \times 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
 $$
 và sai số chuẩn tính theo năm là $0{,}046 × 3600/50{,}08 = 3{,}3$ năm. Trung bình, các con số của danh mục đúng cho năm $54 ± 3$.
 
@@ -104,7 +104,7 @@ Ptolemy chia $360°$ cho năm này để được chuyển động trung bình c
 
 Năm thực của thời ấy suy ra từ hoàng kinh trung bình của Mặt Trời trong Meeus [@meeus1998, ch. 25]. Vào năm 139, Mặt Trời trung bình đi được $\qty{36000.759}{°}$ trong một thế kỉ 36 525 ngày, nên năm chí tuyến dài
 $$
-\frac{360° × 36\,525\ \text{d}}{36\,000.759°} = \qty{365.24230}{d}.
+\frac{360° \times 36\,525\ \text{d}}{36\,000.759°} = \qty{365.24230}{d}.
 $$ {#eq:rdp-true-year}
 Năm của Hipparchus dài hơn $\qty{0.00436}{d}$. Trong khoảng thời gian ấy Mặt Trời đi được $0{,}00436 × 0{,}98565° = 0{,}00430°$, tức $\qty{15.5}{″}$. Một Mặt Trời tính theo năm này tụt lại sau Mặt Trời thực $\qty{15.5}{″}$ mỗi năm.
 

@@ -71,7 +71,7 @@ def sphere(c):
     draw(c, [ecl(LAM, b) for b in np.linspace(0, BET, 40)], color="accent", width=1.6)
     c.point(onscreen(pole), color="ink", r=1.8, label="P", pos="above")
     c.point(onscreen(eq), color="ink", r=1.8)
-    lab = (onscreen(eq)[0] + 0.12, onscreen(eq)[1] - 0.36)   # below the ecliptic and the equator, with a leader
+    lab = (onscreen(eq)[0] + 0.40, onscreen(eq)[1] - 0.36)   # below and right of the equinox, clear of the outline
     c.segment(onscreen(eq), (lab[0], lab[1] + 0.05), color="ink", width=0.4)
     c.text(lab, "spring equinox", pos="below", gap=1)
     c.point(onscreen(star), color="accent", r=2.4)

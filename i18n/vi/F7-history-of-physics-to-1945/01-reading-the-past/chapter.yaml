@@ -6,6 +6,6 @@ sims: []
 data: [almagest-stars]
 sources: [ptolemy1998, ptolemy1816, peters1915, hoffleit1991, capitaine2003, meeus1998]
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/chapter.yaml
-source_hash: "512a08eb"
+source_hash: "053064bc"
 translator: agent
 reviewed_by: ""

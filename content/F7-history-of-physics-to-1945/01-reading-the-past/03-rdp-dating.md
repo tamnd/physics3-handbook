@@ -49,7 +49,7 @@ Find the mean shift $\bar D$ of the 15 stars of @tbl:rdp-stars, its standard err
 
 *Solution.* The sum of the 15 shifts is $\qty{406.12}{°}$, so $\bar D = 406.12°/15 = \qty{27.075}{°}$. The standard deviation of the shifts is $s = \qty{0.179}{°}$ (@sec:rep-standard-deviation), and the standard error of the mean is $s/\sqrt{15} = \qty{0.046}{°}$ (@sec:rep-standard-error). With @eq:rdp-years,
 $$
-t = 2000 - \frac{27.075° × 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
+t = 2000 - \frac{27.075° \times 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
 $$
 and the standard error in years is $0.046 × 3600/50.08 = 3.3$ years. The numbers of the catalogue are right, on average, for AD $54 ± 3$.
 
@@ -100,7 +100,7 @@ Ptolemy divides $360°$ by this year to get the mean motion of his Sun, $0;59,8,
 
 The true year of that time follows from the mean longitude of the Sun in Meeus [@meeus1998, ch. 25]. In AD 139 the mean Sun gained $\qty{36000.759}{°}$ in a century of 36 525 days, so the tropical year was
 $$
-\frac{360° × 36\,525\ \text{d}}{36\,000.759°} = \qty{365.24230}{d}.
+\frac{360° \times 36\,525\ \text{d}}{36\,000.759°} = \qty{365.24230}{d}.
 $$ {#eq:rdp-true-year}
 The year of Hipparchus is too long by $\qty{0.00436}{d}$. In that time the Sun moves $0.00436 × 0.98565° = 0.00430°$, or $\qty{15.5}{″}$. A Sun computed with this year falls behind the true Sun by $\qty{15.5}{″}$ every year.
 

@@ -24,7 +24,7 @@ In the year 3 of the Republic, Borda and Brisson reported on a provisional stand
 
 The sentence gives two pairs of readings, and two pairs fix a straight line. Its slope is $(17.25 - 12.5)/(13.8 - 10) = 4.75/3.8 = 1.25$, and $1.25 × 10 = 12.5$, so the line passes through zero. Both scales then start at the same point, and
 $$
-\text{degrees centigrade} = \tfrac{5}{4} × \text{degrees Réaumur}.
+\text{degrees centigrade} = \tfrac{5}{4} \times \text{degrees Réaumur}.
 $$ {#eq:rdp-reaumur}
 The factor $5/4$ is $100/80$, which fits the thermometer divided into 80 parts of page 433. With it, the 13 degrees of the toise are $13 × 1.25 = 16.25$ degrees centigrade, the temperature of page 140. The rule holds for the mercury thermometers of these reports. A thermometer of another liquid, or one with other fixed points, needs its own source.
 
@@ -46,7 +46,7 @@ These factors take the metre and the kilogram of 1799 for those of the SI. In 18
 | foot (pied) | 144 lines | $\qty{324.839}{mm}$ |
 | toise | 6 feet, 864 lines | $\qty{1.949036}{m}$ |
 | grain | $1/18\,827.15$ of the kilogram | $\qty{53.1148}{mg}$ |
-| gros | 72 grains | $\qty{3.82427}{g}$ |
+| gros | 72 grains | $\qty{3.82426}{g}$ |
 | marc | 4608 grains | $\qty{244.753}{g}$ |
 | livre | 9216 grains, 2 marcs | $\qty{489.506}{g}$ |
 | degree of Réaumur | $5/4$ of a degree centigrade | $\qty{1.25}{K}$ in a difference |
@@ -72,7 +72,7 @@ The report of the commission gives the provisional metre as 443.442 lines and th
 
 *Solution.* The difference is $443.442 - 443.296 = 0.146$ line. With @eq:rdp-line it is
 $$
-0.146 × \qty{2.255829}{mm} = \qty{0.329}{mm}.
+0.146 \times \qty{2.255829}{mm} = \qty{0.329}{mm}.
 $$
 In the two-decimal form the last digit has a step of 0.01 line. The difference is $0.146/0.01 = 14.6$ steps of that digit. With both metres written with two decimals, as 443.44 and 443.30 lines, it is $0.14$ line, or 14 steps.
 
