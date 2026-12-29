@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/12-spin-and-angular-momentum/summary.md
-source_hash: "84b5626f"
+source_hash: "94333d95"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,11 +30,13 @@ reviewed_by: ""
 | $\tau_\text{net}$ | mômen lực tổng của các ngoại lực đối với trục, tính bằng N m | @sec:amo-angular-momentum |
 | $\Delta L$, $\Delta t$ | độ biến thiên của mômen động lượng, tính bằng kg m²/s, và thời gian biến thiên, tính bằng s | @sec:amo-angular-momentum |
 | $\alpha$ | gia tốc góc, tính bằng rad/s² | @sec:amo-angular-momentum |
-| $I_1$, $\omega_1$; $I_2$, $\omega_2$ | mômen quán tính và vận tốc góc trước và sau khi vật thay đổi hình dạng | @sec:amo-conservation |
+| $I_1$, $\omega_1$ | mômen quán tính và vận tốc góc trước khi vật thay đổi hình dạng | @sec:amo-conservation |
+| $I_2$, $\omega_2$ | mômen quán tính và vận tốc góc sau khi vật thay đổi hình dạng | @sec:amo-conservation |
 | $\ell$ | chiều dài của thanh mỏng, tính bằng m | @sec:amo-conservation |
 | $K_\text{rot}$ | động năng quay, tính bằng J | @sec:amo-spin-energy |
 | $M$, $R$ | khối lượng của Trái Đất, tính bằng kg, và bán kính trung bình của Trái Đất, tính bằng m | @sec:amo-earth |
-| $r_1$, $v_1$; $r_2$, $v_2$ | khoảng cách tới Mặt Trời và tốc độ ở điểm gần nhất và ở điểm xa nhất của quỹ đạo | @sec:amo-earth |
+| $r_1$, $v_1$ | khoảng cách tới Mặt Trời và tốc độ ở điểm gần nhất của quỹ đạo | @sec:amo-earth |
+| $r_2$, $v_2$ | khoảng cách tới Mặt Trời và tốc độ ở điểm xa nhất của quỹ đạo | @sec:amo-earth |
 | $\omega_z$ | số đọc của con quay hồi chuyển trong điện thoại quanh trục z của nó, tính bằng rad/s | @sec:amo-chair-lab |
 | $\omega_\text{out}$, $\omega_\text{in}$ | các số đọc ngay trước và ngay sau khi khép tay, tính bằng rad/s | @sec:amo-chair-lab |
 | $k_\text{b}$, $k_0$ | tỉ số trung bình $\omega_\text{in}/\omega_\text{out}$ của các lần đo có chai và của các lần đo không có chai | @sec:amo-chair-lab |

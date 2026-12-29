@@ -26,11 +26,13 @@ title: Summary
 | $\tau_\text{net}$ | the net torque of the outside forces about the axis, in N m | @sec:amo-angular-momentum |
 | $\Delta L$, $\Delta t$ | the change of the angular momentum, in kg m²/s, and the time of the change, in s | @sec:amo-angular-momentum |
 | $\alpha$ | the angular acceleration, in rad/s² | @sec:amo-angular-momentum |
-| $I_1$, $\omega_1$; $I_2$, $\omega_2$ | the moment of inertia and the angular velocity before and after a change of shape | @sec:amo-conservation |
+| $I_1$, $\omega_1$ | the moment of inertia and the angular velocity before a change of shape | @sec:amo-conservation |
+| $I_2$, $\omega_2$ | the moment of inertia and the angular velocity after a change of shape | @sec:amo-conservation |
 | $\ell$ | the length of a thin rod, in m | @sec:amo-conservation |
 | $K_\text{rot}$ | the rotational kinetic energy, in J | @sec:amo-spin-energy |
 | $M$, $R$ | the mass of the Earth, in kg, and its mean radius, in m | @sec:amo-earth |
-| $r_1$, $v_1$; $r_2$, $v_2$ | the distance from the Sun and the speed at the nearest and at the furthest point of an orbit | @sec:amo-earth |
+| $r_1$, $v_1$ | the distance from the Sun and the speed at the nearest point of an orbit | @sec:amo-earth |
+| $r_2$, $v_2$ | the distance from the Sun and the speed at the furthest point of an orbit | @sec:amo-earth |
 | $\omega_z$ | the reading of the phone gyroscope about its z axis, in rad/s | @sec:amo-chair-lab |
 | $\omega_\text{out}$, $\omega_\text{in}$ | the readings immediately before and after a pull of the arms, in rad/s | @sec:amo-chair-lab |
 | $k_\text{b}$, $k_0$ | the mean ratio $\omega_\text{in}/\omega_\text{out}$ of the runs with bottles and without | @sec:amo-chair-lab |
