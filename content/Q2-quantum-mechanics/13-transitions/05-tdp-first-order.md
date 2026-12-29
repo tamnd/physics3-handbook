@@ -29,9 +29,9 @@ Read the integral. It takes the push apart into rhythms, as you take a sound apa
 Take a particle in the lowest state of a spring, with the angular frequency $\omega$. A force $F(t)$ pushes it for a short time and is gone again. The energy of the push is $-F(t)\,x$. For the step from $\psi_0$ to $\psi_1$ you need the entry of $x$, and @eq:qho-neighbours gives $x_0/\sqrt2$. So
 $$ P_1 = \frac{x_0^2}{2\hbar^2}\,\Bigl|\int F(t)\,e^{i\omega t}\,\mathrm{d}t\Bigr|^2 . $$ {#eq:tdp-kick}
 
-*A sudden tap.* The force is over before the hand $e^{i\omega t}$ has moved. Then the integral is the total push $p = \int F\,\mathrm{d}t$. This is the momentum that a ball would get. With $x_0^2 = \hbar/(m\omega)$ you find
+*A sudden tap.* The force is over before the hand $e^{i\omega t}$ has moved. Then the integral is the total push $p = \int F\,\mathrm{d}t$. This is the momentum that a marble would get. With $x_0^2 = \hbar/(m\omega)$ you find
 $$ P_1 = \frac{p^2}{2m} \cdot \frac{1}{\hbar\omega} . $$
-The probability is the energy that the tap would give to a ball at rest, counted in steps of $\hbar\omega$.
+The probability is the energy that the tap would give to a marble at rest, counted in steps of $\hbar\omega$.
 
 *A slow push.* The force grows and fades with the shape $e^{-t^2/\tau^2}$. The total push is the same as before. But during this time the hand turns many times, and the integral cancels. The result is the old one times $e^{-\omega^2\tau^2/2}$.
 

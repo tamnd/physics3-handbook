@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/13-transitions/solutions.md
-source_hash: "d951f3a0"
+source_hash: "2588dc20"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:tdp-two-states
 1. Phần sang bên kia vẫn là 1, vì hai mức bằng nhau. Việc chuyển sang mất thời gian gấp đôi.
-2. $1/(1 + 4) = 0.20$. Cực đại đầu tiên đến sau $\pi/(\sqrt5\,\Omega)$. Như thế là sớm hơn, bằng 0,45 lần thời gian của hai mức bằng nhau.
+2. $1/(1 + 4) = 0{,}20$. Cực đại đầu tiên đến sau $\pi/(\sqrt5\,\Omega)$. Như thế là sớm hơn, bằng 0,45 lần thời gian của hai mức bằng nhau.
 3. Cũng như theo chiều kia, $\Omega^2/(\Omega^2 + \omega_0^2)$. Bảng số của $\hat{H}$ không ưu tiên trạng thái nào trong hai trạng thái.
 :::
 
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tdp-resonance
-1. $0.80/\qty{20}{\micro s} = \qty{40}{kHz}$.
+1. $0{,}80/\qty{20}{\micro s} = \qty{40}{kHz}$.
 2. Bằng không. Tại cộng hưởng, mũi tên quay trọn một vòng và kết thúc ở chỗ nó bắt đầu.
 3. Công thức Rabi chỉ chứa hiệu $\delta = \omega - |\gamma|B_0$. Bạn thay đổi số nào trong hai số cũng như nhau.
 :::
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tdp-decay
-1. $0.20^2 = 0.04$. Trong mười nanogiây thứ hai, phần còn lại cũng bằng như trong mười nanogiây đầu.
+1. $0{,}20^2 = 0{,}04$. Trong mười nanogiây thứ hai, phần còn lại cũng bằng như trong mười nanogiây đầu.
 2. $1/(2\pi \times \qty{16}{ns}) = \qty{9.9}{MHz}$.
 3. Các tốc độ cộng lại. Thời gian sống là $1/(\Gamma_1 + \Gamma_2)$, ngắn hơn từng thời gian sống riêng.
 :::
@@ -73,9 +73,9 @@ reviewed_by: ""
 
 (b) Theo công thức Rabi, giá trị lớn nhất là $\Omega^2/\Omega_\mathrm{eff}^2$, và cực đại đầu tiên đến vào lúc $t = \pi/\Omega_\mathrm{eff}$. Vậy $\Omega = \sqrt{P_\mathrm{max}}\;\pi/t$.
 
-- A: $1.00$ sau $\qty{4.0}{\micro s}$ cho $\Omega = \qty{0.785}{\micro s^{-1}}$.
-- B: $0.50$ sau $\qty{2.83}{\micro s}$ cho $0.707 \times 1.11 = 0.785$.
-- C: $0.20$ sau $\qty{1.79}{\micro s}$ cho $0.447 \times 1.76 = 0.785$.
+- A: $1{,}00$ sau $\qty{4.0}{\micro s}$ cho $\Omega = \qty{0.785}{\micro s^{-1}}$.
+- B: $0{,}50$ sau $\qty{2.83}{\micro s}$ cho $0{,}707 \times 1{,}11 = 0{,}785$.
+- C: $0{,}20$ sau $\qty{1.79}{\micro s}$ cho $0{,}447 \times 1{,}76 = 0{,}785$.
 
 Tất cả khớp nhau, và phải thế, vì cú đẩy là như nhau.
 
@@ -94,7 +94,7 @@ $$ \mathcal{E} = \frac{\qty{4.74e-23}{J}}{2 \times \qty{4.92e-30}{C.m}} = \qty{4
 
 (b) $\Omega_\mathrm{eff} = \sqrt{10}\,\Omega = \qty{4.74e11}{s^{-1}}$. Cực đại đến sau $\pi/\Omega_\mathrm{eff} = \qty{6.6}{ps}$.
 
-(c) Ở $\qty{3}{MV/m}$, tỉ số $\omega_0/\Omega$ là $3 \times 3/4.82 = 1.87$. Phần sang bên kia là $1/(1 + 1.87^2) = 0.22$. Vậy trong không khí ở áp suất thường, bạn không giữ được nguyên tử tốt hơn thế bao nhiêu.
+(c) Ở $\qty{3}{MV/m}$, tỉ số $\omega_0/\Omega$ là $3 \times 3/4{,}82 = 1{,}87$. Phần sang bên kia là $1/(1 + 1{,}87^2) = 0{,}22$. Vậy trong không khí ở áp suất thường, bạn không giữ được nguyên tử tốt hơn thế bao nhiêu.
 
 (d) Không. Trạng thái chạy nhanh hơn trên đường tròn của nó, nhưng đường tròn ấy nhỏ.
 :::
@@ -128,7 +128,7 @@ Vậy số hạng thứ ba là $-P_2\hbar\omega_0$. Với $\omega_0 = \Omega$, $
 
 (c) $\qty{9.8}{GHz} \times \qty{0.179}{\micro s} = 1750$.
 
-(d) $\Delta f = 0.80/\qty{0.179}{\micro s} = \qty{4.5}{MHz}$. Tính theo từ trường, đó là $\qty{4.5}{MHz}/(\qty{28.0}{GHz/T}) = \qty{0.16}{mT}$, hay một phần 2000.
+(d) $\Delta f = 0{,}80/\qty{0.179}{\micro s} = \qty{4.5}{MHz}$. Tính theo từ trường, đó là $\qty{4.5}{MHz}/(\qty{28.0}{GHz/T}) = \qty{0.16}{mT}$, hay một phần 2000.
 :::
 
 ::: answer exr:tdp-earth
@@ -140,9 +140,9 @@ Vậy số hạng thứ ba là $-P_2\hbar\omega_0$. Với $\omega_0 = \Omega$, $
 
 (b) Từ trường dọc theo một đường thẳng là tổng của hai từ trường quay, mỗi cái $\qty{10}{\micro T}$. Vậy $\Omega/2\pi = \qty{426}{Hz}$, và quay $180°$ mất $\qty{1.17}{ms}$. Trong thời gian này, cú đẩy chỉ có 2,5 chu kì.
 
-(c) @eq:tdp-wrong cho $(\Omega/2\omega_0)^2 = (426/4258)^2 = 0.010$. Đường cong ở gần công thức Rabi, kèm một chút rung trên nó, như trong @fig:tdp-wrong-way.
+(c) @eq:tdp-wrong cho $(\Omega/2\omega_0)^2 = (426/4258)^2 = 0{,}010$. Đường cong ở gần công thức Rabi, kèm một chút rung trên nó, như trong @fig:tdp-wrong-way.
 
-(d) Với $\qty{10}{\micro T}$ và $\qty{1.5}{T}$, tỉ số $\Omega/\omega_0$ là $6.7 \times 10^{-6}$. Một phần tư bình phương của nó là $1.1 \times 10^{-11}$.
+(d) Với $\qty{10}{\micro T}$ và $\qty{1.5}{T}$, tỉ số $\Omega/\omega_0$ là $6{,}7 \times 10^{-6}$. Một phần tư bình phương của nó là $1{,}1 \times 10^{-11}$.
 :::
 
 ::: answer exr:tdp-nuclei
@@ -158,7 +158,7 @@ Vậy số hạng thứ ba là $-P_2\hbar\omega_0$. Với $\omega_0 = \Omega$, $
 $$ \mu = \tfrac32 \times \qty{6.626e-34}{J.s} \times \qty{16.5e6}{Hz/T} = \qty{1.64e-26}{J/T} , $$
 tức là 3,25 manheton hạt nhân. Với liti 6 spin là 1, và bạn được 0,820. Với flo spin là $\frac12$, và bạn được 2,62.
 
-(d) Liti 7 đáp lại ở $16.5 \times 0.250 = \qty{4.13}{MHz}$, còn flo ở $\qty{10.0}{MHz}$. Nếu nhìn kĩ, còn chỗ thứ ba ở $\qty{1.56}{MHz}$. Trong tất cả các nguyên tử liti, cứ 100 thì có 7 hoặc 8 là liti 6.
+(d) Liti 7 đáp lại ở $16{,}5 \times 0{,}250 = \qty{4.13}{MHz}$, còn flo ở $\qty{10.0}{MHz}$. Nếu nhìn kĩ, còn chỗ thứ ba ở $\qty{1.56}{MHz}$. Trong tất cả các nguyên tử liti, cứ 100 thì có 7 hoặc 8 là liti 6.
 
 (e) Các electron trong một phân tử tạo ra những từ trường nhỏ của riêng chúng, và những từ trường ấy mỗi phân tử một khác. Nếu hai phân tử cho cùng một số, thì từ trường tại hạt nhân chính là từ trường của nam châm. Vậy con số thuộc về hạt nhân.
 :::
@@ -172,7 +172,7 @@ tức là 3,25 manheton hạt nhân. Với liti 6 spin là 1, và bạn được
 
 (b) Chỉ một nửa từ trường xoay chiều quay đúng chiều, $B_1 = \qty{0.50}{mT}$. Vậy $\Omega/2\pi = \qty{7.6}{kHz}$, và nửa chu kì mất $\qty{66}{\micro s}$. Trong thời gian này một phân tử bay được $\qty{6.6}{cm}$.
 
-(c) $\Delta f = 0.80/\qty{66}{\micro s} = \qty{12}{kHz}$. Tính theo từ trường, đó là $12/15.2 = \qty{0.80}{mT}$.
+(c) $\Delta f = 0{,}80/\qty{66}{\micro s} = \qty{12}{kHz}$. Tính theo từ trường, đó là $12/15{,}2 = \qty{0.80}{mT}$.
 
 (d) Tăng gấp đôi dòng điện. Khi ấy các hạt nhân lật trong một nửa thời gian. Cái giá là một đỉnh rộng gấp đôi. Bạn cũng có thể lấy các phân tử chậm hơn. Cách đó giữ cho đỉnh hẹp như trước.
 :::
@@ -180,7 +180,7 @@ tức là 3,25 manheton hạt nhân. Với liti 6 spin là 1, và bạn được
 ## Xung
 
 ::: answer exr:tdp-fringes
-(a) $\qty{125}{Hz}$, $\qty{8.0}{ms}$. (b) $\qty{2.0}{m}$. (c) $6.8 \times 10^{-9}$. (d) Vân giữa. Từ khoảng vân thứ năm trở đi.
+(a) $\qty{125}{Hz}$, $\qty{8.0}{ms}$. (b) $\qty{2.0}{m}$. (c) $6{,}8 \times 10^{-9}$. (d) Vân giữa. Từ khoảng vân thứ năm trở đi.
 :::
 
 ::: solution exr:tdp-fringes
@@ -188,9 +188,9 @@ tức là 3,25 manheton hạt nhân. Với liti 6 spin là 1, và bạn được
 
 (b) $\qty{250}{m/s} \times \qty{8.0}{ms} = \qty{2.0}{m}$.
 
-(c) Một đường $\cos^2$ rộng bằng nửa khoảng cách giữa các đỉnh của nó, $\qty{62.5}{Hz}$. Chia cho $\qty{9.19}{GHz}$, được $6.8 \times 10^{-9}$.
+(c) Một đường $\cos^2$ rộng bằng nửa khoảng cách giữa các đỉnh của nó, $\qty{62.5}{Hz}$. Chia cho $\qty{9.19}{GHz}$, được $6{,}8 \times 10^{-9}$.
 
-(d) Đỉnh ở giữa nằm tại $\delta = 0$ với mọi tốc độ, nên nó ở yên. Đỉnh thứ $n$ nằm tại $n/T$. Nếu $T$ sai khác 10 phần trăm, nó dời đi $0.1n$ vân. Với $n = 5$, đó là nửa vân về mỗi phía, và đỉnh rơi vào thung lũng. Vậy một hệ vân thật có vài vân rõ ở giữa và một giá trị trung bình phẳng ở bên ngoài. Điều này có ích: nó cho biết vân nào là vân đúng.
+(d) Đỉnh ở giữa nằm tại $\delta = 0$ với mọi tốc độ, nên nó ở yên. Đỉnh thứ $n$ nằm tại $n/T$. Nếu $T$ sai khác 10 phần trăm, nó dời đi $0{,}1n$ vân. Với $n = 5$, đó là nửa vân về mỗi phía, và đỉnh rơi vào thung lũng. Vậy một hệ vân thật có vài vân rõ ở giữa và một giá trị trung bình phẳng ở bên ngoài. Điều này có ích: nó cho biết vân nào là vân đúng.
 :::
 
 ::: hint exr:tdp-echo
@@ -220,7 +220,7 @@ Hãy theo một mũi tên có độ lệch tần số $\delta$. Nó có góc nà
 ::: solution exr:tdp-shapes
 (a) và (b) Theo @eq:tdp-kick, bạn cần độ lớn của $\int F\,e^{i\omega t}\,\mathrm{d}t$. Với cái gõ A, nó là $p$. Với một cú đẩy đều có độ dài $\tau$, nó là
 $$ \frac{p}{\tau}\left|\frac{e^{i\omega\tau} - 1}{i\omega}\right| = p\,\left|\frac{\sin(\omega\tau/2)}{\omega\tau/2}\right| . $$
-Cú đẩy C có $\omega\tau = \pi$. Thừa số là $2/\pi = 0.64$, và bình phương của nó là 0,41. Cú đẩy B có $\omega\tau = 2\pi$, và sin bằng không. Trong D, cái gõ thứ hai có thừa số $e^{i\pi} = -1$, nên hai nửa triệt tiêu nhau.
+Cú đẩy C có $\omega\tau = \pi$. Thừa số là $2/\pi = 0{,}64$, và bình phương của nó là 0,41. Cú đẩy B có $\omega\tau = 2\pi$, và sin bằng không. Trong D, cái gõ thứ hai có thừa số $e^{i\pi} = -1$, nên hai nửa triệt tiêu nhau.
 
 (c) Cái gõ đầu làm hạt chuyển động. Nửa chu kì sau, nó trở lại qua điểm giữa với cùng tốc độ theo hướng ngược lại. Cái gõ thứ hai chỉ theo hướng cũ và làm nó dừng lại.
 
@@ -230,13 +230,13 @@ Cú đẩy C có $\omega\tau = \pi$. Thừa số là $2/\pi = 0.64$, và bình p
 :::
 
 ::: answer exr:tdp-limit
-(b) $P \le 0.03$ và $\Omega t \le 0.35$. (c) Sau $126/\Omega$.
+(b) $P \le 0{,}03$ và $\Omega t \le 0{,}35$. (c) Sau $126/\Omega$.
 :::
 
 ::: solution exr:tdp-limit
 (a) Đặt $x = \Omega t/2$, nên $P = x^2$. Khi ấy $\sin^2x \approx (x - x^3/6)^2 \approx x^2(1 - x^2/3)$. Giá trị chính xác nhỏ hơn một phần là $x^2/3 = P/3$.
 
-(b) $P/3 = 0.01$ cho $P = 0.03$. Khi ấy $\Omega t = 2\sqrt{0.03} = 0.35$.
+(b) $P/3 = 0{,}01$ cho $P = 0{,}03$. Khi ấy $\Omega t = 2\sqrt{0{,}03} = 0{,}35$.
 
 (c) Dao động chính xác có $\sqrt{\delta^2 + \Omega^2} \approx \delta + \Omega^2/(2\delta)$ ở chỗ của $\delta$. Hai hàm sin dao động ngược nhau khi đối số của chúng chênh nhau $\pi/2$:
 $$ \frac{\Omega^2t}{4\delta} = \frac{\pi}{2} , \qquad t = \frac{2\pi\delta}{\Omega^2} = \frac{126}{\Omega} . $$
@@ -254,7 +254,7 @@ Trong thời gian này trạng thái đã đi đi về về 400 lần. Các đ�
 $$ \frac{\sqrt8}{\pi a_0^3}\int_0^\infty e^{-3r/a_0}\,4\pi r^2\,\mathrm{d}r = 4\sqrt8 \cdot \frac{2}{27} = \frac{16\sqrt2}{27} = 0.838 . $$
 Bình phương của nó là 0,70.
 
-(c) $(-\frac12)^2 = 0.25$ vào 2s. Phần còn lại là $1 - 0.70 - 0.25 = 0.05$. Nó vào các trạng thái cao hơn, và đôi khi electron rời khỏi ion.
+(c) $(-\frac12)^2 = 0{,}25$ vào 2s. Phần còn lại là $1 - 0{,}70 - 0{,}25 = 0{,}05$. Nó vào các trạng thái cao hơn, và đôi khi electron rời khỏi ion.
 
 (d) Trạng thái cũ có dạng tròn, với $l = 0$. Sự thay đổi điện tích ở tâm cũng có dạng tròn. Một trạng thái với $l = 1$ thì dương ở một phía và âm ở phía kia, nên độ chồng phủ của nó với một trạng thái tròn bằng không.
 :::
@@ -281,14 +281,14 @@ $$ \Gamma = \frac{2\pi}{\hbar}\,w^2\,\frac{L}{\pi\hbar v} = \frac{2w^2L}{\hbar^2
 :::
 
 ::: solution exr:tdp-read-band
-(a) Đường cong giảm xuống $1/e = 0.37$ sau $\tau = \qty{2.1}{ns}$.
+(a) Đường cong giảm xuống $1/e = 0{,}37$ sau $\tau = \qty{2.1}{ns}$.
 
 (b) Nó lại rời số không ở khoảng $\qty{21}{ns}$. Theo @eq:tdp-return, khoảng cách là $h/t_\mathrm{r} = \qty{4.14e-15}{eV.s}/\qty{21}{ns} = \qty{0.20}{\micro eV}$.
 
 (c) $\Gamma = 1/\tau = \qty{4.8e8}{s^{-1}}$. Giải quy tắc vàng để tìm liên kết:
 $$ w = \sqrt{\frac{\hbar\Gamma\varepsilon}{2\pi}} = \sqrt{\frac{\qty{0.316}{\micro eV} \times \qty{0.20}{\micro eV}}{2\pi}} = \qty{0.10}{\micro eV} . $$
 
-(d) Tốc độ tỉ lệ với $w^2$, nên thời gian sống dài gấp bốn lần, $\qty{8.4}{ns}$. Thời gian trở về chỉ phụ thuộc vào $\varepsilon$ và giữ nguyên. Lúc $\qty{21}{ns}$, trạng thái vẫn còn xác suất $e^{-2.5} = 0.08$. Vậy sự phân rã gần xong khi sự trở về bắt đầu, nhưng không còn rõ ràng nữa.
+(d) Tốc độ tỉ lệ với $w^2$, nên thời gian sống dài gấp bốn lần, $\qty{8.4}{ns}$. Thời gian trở về chỉ phụ thuộc vào $\varepsilon$ và giữ nguyên. Lúc $\qty{21}{ns}$, trạng thái vẫn còn xác suất $e^{-2{,}5} = 0{,}08$. Vậy sự phân rã gần xong khi sự trở về bắt đầu, nhưng không còn rõ ràng nữa.
 :::
 
 ## Ánh sáng
@@ -312,15 +312,15 @@ $$ w = \sqrt{\frac{\hbar\Gamma\varepsilon}{2\pi}} = \sqrt{\frac{\qty{0.316}{\mic
 :::
 
 ::: solution exr:tdp-two-ways
-(a) So sánh với 2p → 1s, trong đó $\hbar\omega_0 = \qty{10.20}{eV}$, $z_{21}^2 = 0.555\,a_0^2$ và $A = \qty{6.27e8}{s^{-1}}$. Các năng lượng là $\frac89 \times 13.60 = \qty{12.09}{eV}$ và $\frac{5}{36} \times 13.60 = \qty{1.89}{eV}$. Vậy
+(a) So sánh với 2p → 1s, trong đó $\hbar\omega_0 = \qty{10.20}{eV}$, $z_{21}^2 = 0{,}555\,a_0^2$ và $A = \qty{6.27e8}{s^{-1}}$. Các năng lượng là $\frac89 \times 13{,}60 = \qty{12.09}{eV}$ và $\frac{5}{36} \times 13{,}60 = \qty{1.89}{eV}$. Vậy
 $$ A_1 = \qty{6.27e8}{s^{-1}} \times \Bigl(\frac{12.09}{10.20}\Bigr)^3 \times \frac{0.0890}{0.555} = \qty{1.67e8}{s^{-1}} , $$
 $$ A_2 = \qty{6.27e8}{s^{-1}} \times \Bigl(\frac{1.89}{10.20}\Bigr)^3 \times \frac{3.131}{0.555} = \qty{2.24e7}{s^{-1}} . $$
 
-(b) Thừa số $\omega_0^3$ thắng. Năng lượng của bước thứ nhất lớn gấp 6,4 lần, và $6.4^3 = 262$.
+(b) Thừa số $\omega_0^3$ thắng. Năng lượng của bước thứ nhất lớn gấp 6,4 lần, và $6{,}4^3 = 262$.
 
 (c) $1/(A_1 + A_2) = \qty{5.3}{ns}$.
 
-(d) $A_2/(A_1 + A_2) = 0.12$. Các nguyên tử này phát ra vạch đỏ ở $\qty{656}{nm}$ và đáp xuống 2s. Từ đó, ánh sáng không thể đưa chúng xuống theo cách đơn giản (@sec:tdp-light).
+(d) $A_2/(A_1 + A_2) = 0{,}12$. Các nguyên tử này phát ra vạch đỏ ở $\qty{656}{nm}$ và đáp xuống 2s. Từ đó, ánh sáng không thể đưa chúng xuống theo cách đơn giản (@sec:tdp-light).
 :::
 
 ::: answer exr:tdp-ion-light
@@ -334,7 +334,7 @@ $$ A_2 = \qty{6.27e8}{s^{-1}} \times \Bigl(\frac{1.89}{10.20}\Bigr)^3 \times \fr
 
 (c) Năng lượng lớn gấp bốn lần, nên bước sóng bằng một phần tư của $\qty{121.6}{nm}$.
 
-(d) Độ rộng tỉ lệ với $Z^4$ và tần số với $Z^2$. Tỉ số của chúng tỉ lệ với $Z^2$. Với He⁺, nó là $1.6 \times 10^{-7}$.
+(d) Độ rộng tỉ lệ với $Z^4$ và tần số với $Z^2$. Tỉ số của chúng tỉ lệ với $Z^2$. Với He⁺, nó là $1{,}6 \times 10^{-7}$.
 :::
 
 ::: hint exr:tdp-half
@@ -351,7 +351,7 @@ $$ \frac{\mathrm{d}P}{\mathrm{d}t} = R(1 - P) - (R + A)P . $$
 
 (b) Cho vế phải bằng không: $R = (2R + A)P$.
 
-(c) $R/(2R + A)$ nhỏ hơn $\frac12$ với mọi $R$. Ánh sáng mạnh đến gần một nửa, nhưng không bao giờ vượt lên trên. Lí do là hấp thụ và phát xạ kích thích mạnh bằng nhau. Ngay khi hai số nguyên tử bằng nhau, ánh sáng không làm được gì thêm.
+(c) $R/(2R + A)$ nhỏ hơn $\frac12$ với mọi $R$. Ánh sáng mạnh đưa $P$ tới gần một nửa, nhưng không bao giờ vượt quá. Lí do là hấp thụ và phát xạ kích thích mạnh bằng nhau. Ngay khi hai số nguyên tử bằng nhau, ánh sáng không làm được gì thêm.
 
 (d) Mức 3 trống ngay lập tức, nên ở đó ánh sáng không tìm được ai để đẩy xuống. Bây giờ phần $P$ ở mức 2, và $1 - P$ ở mức 1. Cân bằng là $R(1 - P) = AP$, nên $P = R/(R + A)$. Nó lớn hơn một nửa khi $R > A$. Một bước cuối chậm thì có ích: nó làm $A$ nhỏ.
 
@@ -359,7 +359,7 @@ $$ \frac{\mathrm{d}P}{\mathrm{d}t} = R(1 - P) - (R + A)P . $$
 :::
 
 ::: answer exr:tdp-lamp
-(a) $\qty{1.1e4}{V/m}$. (b) $\qty{1.5e5}{W/m^2}$. (c) $\qty{3e-5}{W/m^2}$. (d) Khoảng 70 000 lần.
+(a) $\qty{1.05e4}{V/m}$. (b) $\qty{1.5e5}{W/m^2}$. (c) $\qty{3e-5}{W/m^2}$. (d) Khoảng 70 000 lần.
 :::
 
 ::: solution exr:tdp-lamp
@@ -369,5 +369,5 @@ $$ \frac{\mathrm{d}P}{\mathrm{d}t} = R(1 - P) - (R + A)P . $$
 
 (c) Vạch chiếm $10^8/(3 \times 10^{15}) = 3 \times 10^{-8}$ của tất cả các tần số. Vậy $\qty{3e-5}{W/m^2}$ của ánh sáng hợp với nguyên tử.
 
-(d) $\Omega$ tỉ lệ với căn bậc hai của cường độ: $\sqrt{(3.3 \times 10^{-5})/(1.5 \times 10^5)} = 1.5 \times 10^{-5}$. Nguyên tử rơi xuống nhanh gấp 70 000 lần so với tốc độ mà ngọn đèn lật được nó. Vậy dưới ánh đèn, nguyên tử không dao động. Thỉnh thoảng chúng được nâng lên, với một tốc độ không đổi. Muốn thấy dao động, bạn cần một laser, hoặc một mức sống lâu.
+(d) $\Omega$ tỉ lệ với căn bậc hai của cường độ: $\sqrt{(3{,}3 \times 10^{-5})/(1{,}5 \times 10^5)} = 1{,}5 \times 10^{-5}$. Nguyên tử rơi xuống nhanh gấp 70 000 lần so với tốc độ mà ngọn đèn lật được nó. Vậy dưới ánh đèn, nguyên tử không dao động. Thỉnh thoảng chúng được nâng lên, với một tốc độ không đổi. Muốn thấy dao động, bạn cần một laser, hoặc một mức sống lâu.
 :::

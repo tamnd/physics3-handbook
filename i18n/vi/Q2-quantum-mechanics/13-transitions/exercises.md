@@ -81,7 +81,7 @@ Bốn mũi tên trên xích đạo, nhìn từ trên xuống trong hệ quy chi�
 ## Cú đẩy yếu
 
 ::: exercise exr:tdp-shapes (Bốn cách đẩy) {level=2 kind=context}
-Một hạt ở trạng thái thấp nhất của một lò xo có chu kì $T_0$. @fig:tdp-ex-shapes vẽ bốn cú đẩy. Tất cả đều có cùng xung lượng tổng cộng $p$ và đều yếu. (a) Sắp xếp chúng theo xác suất tìm thấy hạt ở trạng thái kế tiếp sau đó. (b) Tính xác suất này cho cú đẩy C, so với cú đẩy A. (c) Giải thích cú đẩy D mà không dùng công thức. (d) Phải đổi khoảng cách giữa hai cái gõ trong D ra sao để được nhiều như trong A? (e) Một viên bi gắn vào lò xo có cho cùng thứ tự không?
+Một hạt ở trạng thái thấp nhất của một lò xo có chu kì $T_0$. @fig:tdp-ex-shapes vẽ bốn cú đẩy. Tất cả đều có cùng xung lượng toàn phần $p$ và đều yếu. (a) Sắp xếp chúng theo xác suất tìm thấy hạt ở trạng thái kế tiếp sau đó. (b) Tính xác suất này cho cú đẩy C, so với cú đẩy A. (c) Giải thích cú đẩy D mà không dùng công thức. (d) Phải đổi khoảng cách giữa hai cái gõ trong D ra sao để được nhiều như trong A? (e) Một viên bi gắn vào lò xo có cho cùng thứ tự không?
 :::
 
 ::: figure fig:tdp-ex-shapes {fig=q2-13-ex-shapes width=1}
@@ -93,7 +93,7 @@ So sánh $(\Omega t/2)^2$ với $\sin^2(\Omega t/2)$. (a) Dùng $\sin x \approx 
 :::
 
 ::: exercise exr:tdp-tritium (Một hạt nhân thay đổi đột ngột) {level=2 kind=computation}
-Trong nguyên tử triti, hạt nhân có điện tích 1. Nó phân rã và phóng ra một electron nhanh. Một khoảnh khắc sau, hạt nhân có điện tích 2, và nguyên tử là một ion heli 3. Electron còn lại, ở 1s, không kịp chuyển động. (a) Electron nhanh có tốc độ vào cỡ $\qty{4.4e7}{m/s}$. So sánh thời gian nó đi hết một $a_0$ với $\hbar/\qty{40.8}{eV}$, trong đó $\qty{40.8}{eV}$ là bước đầu tiên của ion. (b) Trạng thái cũ là một tổng của các trạng thái mới. Chứng minh rằng electron ở trạng thái 1s mới với xác suất $(16\sqrt2/27)^2 = 0.70$. (c) Độ chồng phủ với trạng thái 2s mới, tính theo cùng cách, là $-\frac12$. Còn lại phần nào cho tất cả các trạng thái khác? (d) Vì sao không thể tìm thấy electron ở 2p?
+Trong nguyên tử triti, hạt nhân có điện tích 1. Nó phân rã và phóng ra một electron nhanh. Một khoảnh khắc sau, hạt nhân có điện tích 2, và nguyên tử là một ion heli 3. Electron còn lại, ở 1s, không kịp chuyển động. (a) Electron nhanh có tốc độ vào cỡ $\qty{4.4e7}{m/s}$. So sánh thời gian nó đi hết một $a_0$ với $\hbar/\qty{40.8}{eV}$, trong đó $\qty{40.8}{eV}$ là bước đầu tiên của ion. (b) Trạng thái cũ là một tổng của các trạng thái mới. Chứng minh rằng electron ở trạng thái 1s mới với xác suất $(16\sqrt2/27)^2 = 0{,}70$. (c) Độ chồng phủ với trạng thái 2s mới, tính theo cùng cách, là $-\frac12$. Còn lại phần nào cho tất cả các trạng thái khác? (d) Vì sao không thể tìm thấy electron ở 2p?
 :::
 
 ## Nhiều trạng thái cuối
@@ -117,7 +117,7 @@ Xác suất để trạng thái đầu vẫn còn đó, với một dải 200 m�
 :::
 
 ::: exercise exr:tdp-two-ways (Hai đường xuống từ 3p) {level=2 kind=computation}
-Một nguyên tử hiđrô ở 3p với $m_l = 0$ có thể rơi xuống 1s hoặc 2s. Các độ dài là $z_{21}^2 = 0.0890\,a_0^2$ và $3.131\,a_0^2$. (a) Tính hai tốc độ từ @eq:tdp-spontaneous. (b) Độ dài thứ hai lớn hơn nhiều, nhưng tốc độ thứ hai lại nhỏ hơn. Vì sao? (c) Tìm thời gian sống của 3p. (d) Phần nguyên tử nào phát ra ánh sáng đỏ? Sau đó điều gì xảy ra với các nguyên tử này?
+Một nguyên tử hiđrô ở 3p với $m_l = 0$ có thể rơi xuống 1s hoặc 2s. Các độ dài là $z_{21}^2 = 0{,}0890\,a_0^2$ và $3{,}131\,a_0^2$. (a) Tính hai tốc độ từ @eq:tdp-spontaneous. (b) Độ dài thứ hai lớn hơn nhiều, nhưng tốc độ thứ hai lại nhỏ hơn. Vì sao? (c) Tìm thời gian sống của 3p. (d) Phần nguyên tử nào phát ra ánh sáng đỏ? Sau đó điều gì xảy ra với các nguyên tử này?
 :::
 
 ::: exercise exr:tdp-ion-light (Cũng trạng thái ấy trong một ion heli) {level=2 kind=derivation}

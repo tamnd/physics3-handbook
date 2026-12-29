@@ -355,7 +355,7 @@ $$ \frac{\mathrm{d}P}{\mathrm{d}t} = R(1 - P) - (R + A)P . $$
 :::
 
 ::: answer exr:tdp-lamp
-(a) $\qty{1.1e4}{V/m}$. (b) $\qty{1.5e5}{W/m^2}$. (c) $\qty{3e-5}{W/m^2}$. (d) By a factor of about 70 000.
+(a) $\qty{1.05e4}{V/m}$. (b) $\qty{1.5e5}{W/m^2}$. (c) $\qty{3e-5}{W/m^2}$. (d) By a factor of about 70 000.
 :::
 
 ::: solution exr:tdp-lamp
