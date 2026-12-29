@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.52pt" height="179.21pt" viewBox="0 0 354.52 179.21">
 <!-- figure b2-03-two-spectra from figs/B2/b2-03-two-spectra.py, function two_spectra; fig:ghg-two-spectra -->
-<metadata id="m3-figure">{"name": "b2-03-two-spectra", "source": "figs/B2/b2-03-two-spectra.py", "function": "two_spectra", "labels": ["fig:ghg-two-spectra"], "sha256": "9a05b1d959cc8aeeb80efea573968e663aa62b662abaea090746e969bc25377a", "alt": "A graph of the spectrum of a black body, scaled to a peak of 1, against the wavelength in micrometres on a logarithmic axis from 0.1 to 100. A curve labelled Sun, 5772 K, rises from near 0.2, peaks at 0.502 and falls to near zero by 4. A curve labelled Earth, 255.4 K, rises from near 4, peaks at 11.35 and falls slowly towards 100. A dashed vertical line at 4 micrometres separates them, with 99.0 percent written to its left and 99.96 percent to its right."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-two-spectra", "source": "figs/B2/b2-03-two-spectra.py", "function": "two_spectra", "labels": ["fig:ghg-two-spectra"], "sha256": "354c8d324adcd1282a113b832a183aabcb9ed9c362c09b0f85b9180a1cd456d2", "alt": "A graph of the spectrum of a black body, scaled to a peak of 1, against the wavelength in micrometres on a logarithmic axis from 0.1 to 100. A curve labelled Sun, 5772 K, rises from near 0.2, peaks at 0.502 and falls to near zero by 4. A curve labelled Earth, 255.4 K, rises from near 4, peaks at 11.35 and falls slowly towards 100. A dashed vertical line at 4 micrometres separates them, with 99.0 percent written to its left and 99.96 percent to its right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -243,19 +243,19 @@
 <use xlink:href="#glyph-4-2" x="53.169" y="11.853"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="92.117" y="34.874"/>
-<use xlink:href="#glyph-2-2" x="96.446" y="34.874"/>
-<use xlink:href="#glyph-2-3" x="101.186" y="34.874"/>
-<use xlink:href="#glyph-2-4" x="106.025" y="34.874"/>
+<use xlink:href="#glyph-2-1" x="62.823" y="34.225"/>
+<use xlink:href="#glyph-2-2" x="67.153" y="34.225"/>
+<use xlink:href="#glyph-2-3" x="71.893" y="34.225"/>
+<use xlink:href="#glyph-2-4" x="76.731" y="34.225"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-5" x="110.221" y="34.874"/>
-<use xlink:href="#glyph-2-6" x="114.372" y="34.874"/>
-<use xlink:href="#glyph-2-6" x="118.523" y="34.874"/>
-<use xlink:href="#glyph-2-7" x="122.674" y="34.874"/>
+<use xlink:href="#glyph-2-5" x="80.927" y="34.225"/>
+<use xlink:href="#glyph-2-6" x="85.078" y="34.225"/>
+<use xlink:href="#glyph-2-6" x="89.229" y="34.225"/>
+<use xlink:href="#glyph-2-7" x="93.38" y="34.225"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-8" x="129.057" y="34.874"/>
+<use xlink:href="#glyph-2-8" x="99.763" y="34.225"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-9" x="221.008" y="34.874"/>

@@ -31,7 +31,8 @@ def layers(c):
         c.region([(0, y), (3.0, y), (3.0, y + 0.2), (0, y + 0.2)], color="series1", k=0.7)
         c.label((3.1, y + 0.1), str(k), pos="right")
     for y0, y1 in ((0.05, 1.25), (1.55, 2.55), (2.85, 3.85)):
-        c.arrow((1.5, y0), (1.5, y1), color="series1", width=1.6, label="F", pos="right")
+        c.arrow((1.5, y0), (1.5, y1), color="series1", width=1.6)
+        c.label((1.58, (y0 + y1) / 2), "F", pos="right", color="series1")
     c.text((0.5, 3.6), "space", pos="center")
     # the plot on the right
     f = ph.Frame(c, (0.5, 4.5), (230, 400), box=(4.6, 0, 8.6, 3.8))

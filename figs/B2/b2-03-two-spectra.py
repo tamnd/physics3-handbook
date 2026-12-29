@@ -42,7 +42,7 @@ def two_spectra(c):
     c.curve(norm(T_E, P_EARTH), color="series1", width=1.5)
     x4 = math.log10(4)
     c.segment((x4, 0), (x4, 1.15), color="ink", dash="dashed", width=0.6)
-    c.text((math.log10(P_SUN * 1e6) + 0.05, 1.02), "Sun, 5772 K", pos="above right", color="series2")
+    c.text((math.log10(P_SUN * 1e6), 1.02), "Sun, 5772 K", pos="above", color="series2")
     c.text((math.log10(P_EARTH * 1e6) + 0.05, 1.02), "Earth, 255.4 K", pos="above right", color="series1")
     for p in (P_SUN, P_EARTH):
         u = math.log10(p * 1e6)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.73pt" height="188.56pt" viewBox="0 0 376.73 188.56">
 <!-- figure b2-03-layers from figs/B2/b2-03-layers.py, function layers; fig:ghg-layers -->
-<metadata id="m3-figure">{"name": "b2-03-layers", "source": "figs/B2/b2-03-layers.py", "function": "layers", "labels": ["fig:ghg-layers"], "sha256": "8794e9d619eb4e16229f8b9cb14d808a27233f26fd67d7b70d2f990c40b399d3", "sidecar": "4c263afb3389427759605b48a5a9540d5c55680063cf6ab91b3a3c6cbb8af2b8", "alt": "Two parts. Left: a diagram of a surface at the bottom and two tinted layers above it, labelled 1 at the top and 2 below, with space above. In each of the three gaps, between the surface and layer 2, between the layers, and above layer 1, an arrow points up labelled F. Right: a graph of temperature in kelvin, from 240 to 400, against the number of layers n from 1 to 4. Full dots for the surface rise from 304 at n equals 1 to 382 at n equals 4. Hollow dots mark the layers below each, the lowest always at 255 K."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-layers", "source": "figs/B2/b2-03-layers.py", "function": "layers", "labels": ["fig:ghg-layers"], "sha256": "f23a909a4e524d88e89bc3926f40b2003ae212a563f760b6d0b53d38a4563895", "sidecar": "4c263afb3389427759605b48a5a9540d5c55680063cf6ab91b3a3c6cbb8af2b8", "alt": "Two parts. Left: a diagram of a surface at the bottom and two tinted layers above it, labelled 1 at the top and 2 below, with space above. In each of the three gaps, between the surface and layer 2, between the layers, and above layer 1, an arrow points up labelled F. Right: a graph of temperature in kelvin, from 240 to 400, against the number of layers n from 1 to 4. Full dots for the surface rise from 304 at n equals 1 to 382 at n equals 4. Hollow dots mark the layers below each, the lowest always at 255 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,13 +145,13 @@
 <use xlink:href="#glyph-1-1" x="132.801" y="108.857"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="67.444" y="114.603"/>
+<use xlink:href="#glyph-1-2" x="70.724" y="136.916"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="67.444" y="66.243"/>
+<use xlink:href="#glyph-1-2" x="70.724" y="84.851"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="67.444" y="17.911"/>
+<use xlink:href="#glyph-1-2" x="70.724" y="36.491"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="11.57" y="26.163"/>

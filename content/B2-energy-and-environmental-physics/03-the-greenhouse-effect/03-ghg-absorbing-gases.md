@@ -56,7 +56,7 @@ Send a beam of infrared of one wavelength up through a gas that absorbs it. Each
 $$ P = P_0\,e^{-\kappa\Sigma} . $$ {#eq:ghg-beam}
 The mass attenuation coefficient $\kappa$, in $\mathrm{m^2/kg}$, depends strongly on the wavelength. It is large at the centre of a band and small between bands. E3 calls this the law of Beer and Lambert.
 
-The exponential has a sharp edge. Each time $\kappa\Sigma$ grows by 1, the beam falls by a factor $e \approx 2.7$. If a gas has $\kappa\Sigma = 10$ on the way up, only $e^{-10} = 4.5 \times 10^{-5}$ of the beam gets through. So even a rare gas can be black at the centre of its band, if the column holds enough of it.
+The exponential has a sharp edge. Each time $\kappa\Sigma$ grows by 1, the power of the beam drops to $1/e \approx 0.37$ of what it was. If a gas has $\kappa\Sigma = 10$ on the way up, only $e^{-10} = 4.5 \times 10^{-5}$ of the beam gets through. So even a rare gas can be black at the centre of its band, if the column holds enough of it.
 
 ::: example ex:ghg-column (All the carbon dioxide above a square metre)
 In 2024 the carbon dioxide in dry air was $\qty{424.61}{µmol/mol}$ [@noaagml2026]. Find the moles and the mass of carbon dioxide above each square metre of the ground. How thick a layer would it make as a pure gas at $\qty{101325}{Pa}$ and $\qty{288}{K}$? Take the mean molar mass of air as $\qty{28.97}{g/mol}$ and of carbon dioxide as $\qty{44.01}{g/mol}$.

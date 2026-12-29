@@ -1,7 +1,7 @@
 ---
 title: Vì sao một số chất khí hấp thụ
 source: content/B2-energy-and-environmental-physics/03-the-greenhouse-effect/03-ghg-absorbing-gases.md
-source_hash: "c051b496"
+source_hash: "c5c5a757"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Chiếu một chùm hồng ngoại có một bước sóng đi lên qua một ch
 $$ P = P_0\,e^{-\kappa\Sigma} . $$ {#eq:ghg-beam}
 Hệ số suy giảm khối $\kappa$, tính bằng $\mathrm{m^2/kg}$, phụ thuộc mạnh vào bước sóng. Nó lớn ở tâm một dải và nhỏ ở giữa các dải. E3 gọi đây là định luật Beer-Lambert.
 
-Hàm mũ có một mép rất sắc. Mỗi khi $\kappa\Sigma$ tăng thêm 1, chùm tia giảm đi $e \approx 2{,}7$ lần. Nếu trên đường đi lên một chất khí có $\kappa\Sigma = 10$, chỉ có $e^{-10} = 4{,}5 \times 10^{-5}$ chùm tia đi qua được. Vì thế ngay cả một chất khí hiếm cũng có thể đen ở tâm dải của nó, nếu cột khí chứa đủ nhiều chất khí đó.
+Hàm mũ có một mép rất sắc. Mỗi khi $\kappa\Sigma$ tăng thêm 1, công suất của chùm tia chỉ còn $1/e \approx 0{,}37$ so với trước. Nếu trên đường đi lên một chất khí có $\kappa\Sigma = 10$, chỉ có $e^{-10} = 4{,}5 \times 10^{-5}$ chùm tia đi qua được. Vì thế ngay cả một chất khí hiếm cũng có thể đen ở tâm dải của nó, nếu cột khí chứa đủ nhiều chất khí đó.
 
 ::: example ex:ghg-column (Toàn bộ cacbon điôxit phía trên một mét vuông)
 Năm 2024, lượng cacbon điôxit trong không khí khô là $\qty{424.61}{µmol/mol}$ [@noaagml2026]. Tìm số mol và khối lượng cacbon điôxit phía trên mỗi mét vuông mặt đất. Nếu là khí tinh khiết ở $\qty{101325}{Pa}$ và $\qty{288}{K}$, nó tạo thành một lớp dày bao nhiêu? Lấy khối lượng mol trung bình của không khí là $\qty{28.97}{g/mol}$ và của cacbon điôxit là $\qty{44.01}{g/mol}$.

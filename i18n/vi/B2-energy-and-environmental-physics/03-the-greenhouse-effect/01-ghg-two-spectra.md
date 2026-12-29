@@ -19,7 +19,7 @@ Bề mặt Mặt Trời bức xạ gần giống một vật đen ở $\qty{5772
 ::: example ex:ghg-peaks (Đỉnh phổ của Mặt Trời và của Trái Đất)
 Tìm bước sóng ở đỉnh phổ của một vật đen ở $\qty{5772}{K}$, ở $\qty{255.4}{K}$ và ở $\qty{288}{K}$. Tìm cả tỉ số công suất mà mỗi mét vuông của hai vật đầu phát ra.
 
-*Ước lượng.* Mặt Trời nóng hơn Trái Đất khoảng 20 lần, nên đỉnh phổ của nó ngắn hơn khoảng 20 lần. Công suất tỉ lệ với $T^4$, nên tỉ số vào khoảng $20^4 = 160\,000$.
+*Ước lượng.* Mặt Trời nóng hơn Trái Đất khoảng 20 lần, nên bước sóng ở đỉnh phổ của nó bằng khoảng 1/20. Công suất tỉ lệ với $T^4$, nên tỉ số vào khoảng $20^4 = 160\,000$.
 
 *Lời giải.* Theo @eq:ghg-wien,
 $$ \lambda_\text{max} = \frac{\qty{2.898e-3}{m.K}}{\qty{5772}{K}} = \qty{0.502}{µm} , \qquad \lambda_\text{max} = \frac{\qty{2.898e-3}{m.K}}{\qty{255.4}{K}} = \qty{11.35}{µm} . $$
