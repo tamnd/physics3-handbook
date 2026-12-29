@@ -397,7 +397,7 @@ The first part is the bell curve again, and its integral is 1. The second part i
 
 (b) Now $\psi_+^*\psi_- = \frac12\,g^2\,e^{i\kappa z}$. The real part of its integral is half of the mean of $\cos\kappa z$ over the bell curve. This gives $\frac12\hbar\,e^{-\kappa^2\sigma^2/2}$.
 
-(c) $|\gamma|$ is $2\pi \times \qty{28.0}{GHz/T} = \qty{1.76e11}{s^-1.T^-1}$. So $t = 1/(|\gamma|G\sigma) = \qty{0.57}{ns}$. By then $d = \qty{5.2e4}{m/s^2} \times (\qty{5.7e-10}{s})^2 = \qty{1.7e-14}{m}$, and $d/\sigma = 1.7 \times 10^{-9}$. The exponent of (a) is still zero for all practical purposes. The turning takes the answer away.
+(c) $|\gamma|$ is $2\pi \times \qty{28.0}{GHz/T}$. So $t = 1/(|\gamma|G\sigma) = \qty{0.57}{ns}$. By then $d = \qty{5.2e4}{m/s^2} \times (\qty{5.7e-10}{s})^2 = \qty{1.7e-14}{m}$, and $d/\sigma = 1.7 \times 10^{-9}$. The exponent of (a) is still zero for all practical purposes. The turning takes the answer away.
 
 (d) The probability of $+\frac12\hbar$ is $\frac12(1 + e^{-d^2/8\sigma^2})$. It is 0.99 if the exponential is 0.98. Then $d^2/8\sigma^2 = 0.0202$ and $d = 0.40\,\sigma = \qty{4.0}{\micro m}$. So the packets need not lie exactly on top of each other. The turning must be taken back much better.
 :::

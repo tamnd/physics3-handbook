@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/09-spin-one-half/solutions.md
-source_hash: "d95a0119"
+source_hash: "2c036377"
 translator: agent
 reviewed_by: ""
 ---
@@ -401,7 +401,7 @@ Phần đầu lại là đường cong hình chuông, và tích phân của nó 
 
 (b) Bây giờ $\psi_+^*\psi_- = \frac12\,g^2\,e^{i\kappa z}$. Phần thực của tích phân bằng một nửa trung bình của $\cos\kappa z$ trên đường cong hình chuông. Vậy bạn được $\frac12\hbar\,e^{-\kappa^2\sigma^2/2}$.
 
-(c) $|\gamma|$ là $2\pi \times \qty{28.0}{GHz/T} = \qty{1.76e11}{s^-1.T^-1}$. Vậy $t = 1/(|\gamma|G\sigma) = \qty{0.57}{ns}$. Đến lúc đó, $d = \qty{5.2e4}{m/s^2} \times (\qty{5.7e-10}{s})^2 = \qty{1.7e-14}{m}$, và $d/\sigma = 1{,}7 \times 10^{-9}$. Trên thực tế, số mũ ở câu (a) vẫn bằng không. Chuyển động quay làm mất câu trả lời.
+(c) $|\gamma|$ là $2\pi \times \qty{28.0}{GHz/T}$. Vậy $t = 1/(|\gamma|G\sigma) = \qty{0.57}{ns}$. Đến lúc đó, $d = \qty{5.2e4}{m/s^2} \times (\qty{5.7e-10}{s})^2 = \qty{1.7e-14}{m}$, và $d/\sigma = 1{,}7 \times 10^{-9}$. Trên thực tế, số mũ ở câu (a) vẫn bằng không. Chuyển động quay làm mất câu trả lời.
 
 (d) Xác suất của $+\frac12\hbar$ là $\frac12(1 + e^{-d^2/8\sigma^2})$. Nó bằng 0,99 khi hàm mũ bằng 0,98. Khi đó $d^2/8\sigma^2 = 0{,}0202$ và $d = 0{,}40\,\sigma = \qty{4.0}{\micro m}$. Vậy hai bó sóng không cần nằm chồng khít lên nhau. Còn chuyển động quay thì phải được xoá đi chính xác hơn nhiều.
 :::
