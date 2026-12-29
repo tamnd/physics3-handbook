@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.69pt" height="147.3pt" viewBox="0 0 370.69 147.3">
 <!-- figure f6-06-acf from figs/F6/f6-06-acf.py, function acf; fig:mce-acf -->
-<metadata id="m3-figure">{"name": "f6-06-acf", "source": "figs/F6/f6-06-acf.py", "function": "acf", "labels": ["fig:mce-acf"], "sha256": "abf9b9c5555d9923f7c1c7e2455cdd28f1c2d06f8648243e089ddb7fd7cd276f", "alt": "Two graphs of the autocorrelation against the lag from 0 to 60. (a) Dots that fall from 1 at lag 0 along a smooth decaying curve, 0.9 to the power k, to near zero by lag 40. (b) The same on a log scale from 0.001 to 1: the curve is a straight falling line. The dots lie on it down to about 0.05 near lag 28, then fall further and further below it, and the last dot, at 0.001, is near lag 55, where the line is at 0.003."}</metadata>
+<metadata id="m3-figure">{"name": "f6-06-acf", "source": "figs/F6/f6-06-acf.py", "function": "acf", "labels": ["fig:mce-acf"], "sha256": "7ff8cebf1cca0f66a3ec89d3700174094c6b219476d57c3863fa9ae5d1aa2897", "alt": "Two graphs of the autocorrelation against the lag from 0 to 60. (a) Dots that fall from 1 at lag 0 along a smooth decaying curve, 0.9 to the power k, to near zero by lag 40. (b) The same on a log scale from 0.001 to 1: the curve is a straight falling line. The dots lie on it down to about 0.05 near lag 28, then fall further and further below it, and the last dot, at 0.001, is near lag 55, where the line is at 0.003."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

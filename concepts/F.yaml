@@ -1614,3 +1614,11 @@
     en: [bootstrap]
   home: F6/06-monte-carlo-errors/03-mce-bootstrap
   prerequisites: [standard-error, monte-carlo-propagation]
+- id: jackknife-method
+  term:
+    en: jackknife method
+    vi: phương pháp jackknife
+  forms:
+    en: [jackknife]
+  home: F6/06-monte-carlo-errors/04-mce-jackknife
+  prerequisites: [bootstrap-method]

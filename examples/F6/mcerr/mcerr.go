@@ -1,7 +1,8 @@
 // Package mcerr gives the errors of Monte Carlo averages, for F6, Chapter 6. It measures the autocorrelation of a
 // chain and its integrated time with the automatic window of Sokal, gives the error of a mean from blocks of growing
-// length, and the error of any statistic from bootstrap samples. The AR(1) chain, whose autocorrelation is known
-// exactly, tests each method.
+// length, and the error of any statistic from bootstrap samples or from the jackknife, with the block bootstrap
+// for a chain. It also finds the upward crossings of a signal, which time the swings of a pendulum. The AR(1)
+// chain, whose autocorrelation is known exactly, tests each method.
 package mcerr
 
 import (

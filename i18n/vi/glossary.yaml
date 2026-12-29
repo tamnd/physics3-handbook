@@ -6763,6 +6763,10 @@ entries:
     vi: phương pháp bootstrap
     home: F6
     source: translation of the English term
+  - en: jackknife method
+    vi: phương pháp jackknife
+    home: F6
+    source: translation of the English term
     kept: true
     note: the English word is kept, as in Vietnamese statistics texts
   - en: leapfrog

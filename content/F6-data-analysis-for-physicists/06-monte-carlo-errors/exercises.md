@@ -67,3 +67,51 @@ The long pendulum gives $2.0240 \pm 0.0137$ s and the short one $0.9967 \pm 0.01
 ::: exercise exr:mce-block-bootstrap {level=2 kind=derivation}
 A chain of $N$ steps with $\tau_\mathrm{int} \gg 1$ is resampled point by point. (a) Use @exr:mce-boot-factor to show that the bootstrap error of its mean is close to $s/\sqrt{N}$. (b) For the timid chain of the opening, compare that with the error from $\hat\tau$. (c) Now cut the chain into $n$ blocks of $b \gg \tau_\mathrm{int}$ steps and resample whole blocks. Show that the bootstrap error of the mean is then close to the error from blocks, $\epsilon(b)$.
 :::
+
+## The jackknife
+
+::: exercise exr:mce-jack-mean {level=1 kind=derivation}
+Let $\theta$ be the mean of $N$ readings. (a) Show that $\bar x_{(i)} - \bar x = -(x_i - \bar x)/(N - 1)$. (b) Show that the jackknife means have the mean $\bar x$, so that $b_\mathrm{J} = 0$. (c) Put the jackknife means into @eq:mce-jack-error, and show that $\sigma_\mathrm{J} = s/\sqrt N$.
+:::
+
+::: exercise exr:mce-jack-var {level=2 kind=derivation}
+Let $d_i = x_i - \bar x$, $S = \sum_i d_i^2$ and $v = S/N$. (a) Leave out $x_i$. Show that the other $N - 1$ readings have the sum of squares $S - N d_i^2/(N - 1)$ about their own mean. (b) Find the mean of the $N$ jackknife values of $v$, and show that $b_\mathrm{J} = -S/(N(N - 1))$. (c) Show that $\theta_\mathrm{J} = s^2$. For the 15 periods $v = 0.0026107$ s$^2$. Check $b_\mathrm{J} = -0.0001865$ s$^2$.
+:::
+
+::: exercise exr:mce-g-bias {level=2 kind=derivation}
+The mean period $\bar T$ scatters about the true period $\mu$ with the error $\sigma_{\bar T}$. (a) Expand $g(T) = 4\pi^2 L/T^2$ to second order about $\mu$. Show that the mean of $g(\bar T)$ exceeds $g(\mu)$ by $3g\,\sigma_{\bar T}^2/\mu^2$. (b) Show that the bias divided by the error $2g\,\sigma_{\bar T}/\mu$ is $1.5\,\sigma_{\bar T}/\mu$. Compute the bias, the error and their ratio for $\bar T = 2.0240$ s, $\sigma_{\bar T} = 0.013656$ s and $L = 1.00$ m. (c) How large must the relative error of $\bar T$ be for the bias to reach a tenth of the error?
+:::
+
+## When resampling fails
+
+::: exercise exr:mce-block-jack {level=2 kind=derivation}
+A chain of $N$ steps is cut into $n = N/b$ blocks with the means $m_j$. The blocked jackknife leaves out one block at a time. (a) Show that the mean of the chain without block $j$ is $(n\bar x - m_j)/(n - 1)$. (b) Apply @exr:mce-jack-mean to the block means. Show that the blocked jackknife error of the mean is $\epsilon(b)$ of @eq:mce-blocks. (c) The AR(1) chain of 16 384 steps gives $\epsilon(1) = 0.0078$ and $\epsilon(256) = 0.0335$. What errors do the jackknife of single points and the jackknife of blocks of 256 steps give?
+:::
+
+::: exercise exr:mce-boot-max {level=2 kind=derivation}
+Draw $N$ readings evenly between 0 and 1. Call the largest $x_{[1]}$ and the second largest $x_{[2]}$. (a) Show that the largest value of a bootstrap sample is $x_{[1]}$ with the probability $1 - (1 - 1/N)^N$. Compute it for $N = 50$, and compare it with 6321 samples of 10 000. (b) Show that it is $x_{[2]}$ with the probability $(1 - 1/N)^N - (1 - 2/N)^N$. Compute it for $N = 50$, and compare it with the bar of 2348 samples at 0.9795. (c) Show that the largest of $N$ readings has the density $N x^{N-1}$, the mean $N/(N + 1)$ and the variance $N/((N + 1)^2 (N + 2))$.
+:::
+
+::: exercise exr:mce-coverage {level=1 kind=computation}
+For large $B$ the 95 percent percentile interval of a mean is close to $\bar x \pm 1.96\sqrt{(N - 1)/N}\; s/\sqrt N$. (a) For $N = 3$, compare its half width with that of Student's interval, $4.303\, s/\sqrt N$. (b) Do the same for $N = 30$, with Student's factor 2.045. (c) For 2 degrees of freedom, Student's variable $(\bar x - \mu)\sqrt N/s$ lies within $\pm 1.600$ with the probability 0.749. It lies within $\pm 1.96$ with the probability 0.811. Compare these with the table of @sec:mce-failures.
+:::
+
+## Lab: a period from a phone
+
+::: exercise exr:mce-lab-ends {level=2 kind=derivation}
+The crossings come at the times $t_i = t_i^0 + e_i$. The $t_i^0$ are the times without noise, and the $e_i$ are independent, with the mean zero and the variance $\sigma_t^2$. (a) Show that the periods $T_i = t_i - t_{i-1}$ have the variance $2\sigma_t^2$, and that neighbours have the covariance $-\sigma_t^2$. (b) Put $\rho(1) = -1/2$ and $\rho(k) = 0$ for $k > 1$ into @eq:mce-var-mean. Show that $\operatorname{Var}(\bar T) = 2\sigma_t^2/N^2$, and check it against $\bar T = (t_N - t_0)/N$. (c) The lab gives $s = 1.85$ ms from 110 periods. Find $\sigma_t$ and the error of the mean period. How many independent periods would give the same error?
+:::
+
+::: exercise exr:mce-lab-amplitude {level=1 kind=computation}
+The simulated pendulum has the period of small swings 1.79428 s. (a) A swing of amplitude $A$ lasts $1 + A^2/16$ times as long. Compute the periods of swings of 0.150 rad and 0.093 rad, and their difference. (b) The mean period is 1.00090 times the period of small swings. By how many percent does $4\pi^2 L/\bar T^2$ fall below $g$? (c) The amplitude falls as $\mathrm{e}^{-t/\tau_\mathrm{d}}$, from 0.150 rad to 0.093 rad in 196 s. Estimate $\tau_\mathrm{d}$, and compare it with the 400 s of the simulation.
+:::
+
+::: exercise exr:mce-lab-data {level=2 kind=data}
+Read the crossings and the 110 periods from the file `lab-periods.csv` of the simulation `bootstrap`. (a) Compute the mean period in two ways, as the mean of the periods and as $(t_{110} - t_0)/110$. Compute $\hat\rho(1)$. (b) Compute the means of the first 55 periods and of the last 55. Find the error of each from its two ends, $s/55$, and the naive error $s/\sqrt{55}$, with $s = 1.85$ ms. (c) How many errors apart are the two halves, by each error? Is the drift of the period real?
+:::
+
+## Misconceptions
+
+::: exercise exr:mce-thin {level=2 kind=derivation}
+A chain of $N$ steps is thinned by $k$: only every $k$th step is kept. (a) The chain holds $k$ thinned chains, which start at the steps $1, 2, \dots, k$. Their means have the same variance. Show that the mean of the whole chain is the average of their means. Show that its variance is at most that of one of them. (b) Thinning the AR(1) chain with $\phi = 0.9$ by $k$ gives the AR(1) chain with $\phi^k$. Compute $\tau_\mathrm{int}$ of the thinned chain for $k = 10$ and $k = 100$. (c) Take $N = 2^{20}$ and $\sigma = 1$. Compute the exact errors of the means for $k = 1$, 10 and 100 from @eq:mce-tauint. Which $k$ gives the smallest error?
+:::
