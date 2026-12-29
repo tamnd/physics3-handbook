@@ -1,7 +1,7 @@
 /* Chapter 8, fig:lin-lines. Two lines through (1, 1): line 1 is y = 1, the row (0, 1) with the right side 1, and
    line 2 makes the angle phi with it, the row (-sin phi, cos phi) with the right side cos phi - sin phi. Both rows
    have length 1, so a change of 0.15 in a right side moves its line by 0.15. The grey bands are the lines moved
-   by up to 0.15 each way, and the accent patch, where they overlap, holds every solution with right sides off by up
+   by up to 0.15 each way, and the accent patch, where they overlap, holds every possible solution with right sides off by up
    to 0.15.
    The plot shows x and y from -2 to 4. The slider stops at 6 degrees, where the long half diagonal of the patch,
    0.15/sin(phi/2), is 2.87, so the patch never leaves the plot and no readout is infinite. */
@@ -88,7 +88,8 @@ phbFigure("lin-condition", (function () {
       out.push(tx("num", x, 148, vi ? "Mỗi dải: vế phải" : "Each band: right", "start"));
       out.push(tx("num", x, 166, vi ? "lệch tới 0,15" : "side off by 0.15", "start"));
       out.push(tx("num", x, 196, vi ? "Mảng tô màu:" : "Coloured patch:", "start"));
-      out.push(tx("num", x, 214, vi ? "mọi nghiệm có thể" : "every solution", "start"));
+      out.push(tx("num", x, 214, vi ? "mọi nghiệm" : "every possible", "start"));
+      out.push(tx("num", x, 232, vi ? "có thể có" : "solution", "start"));
       return out.join("");
     },
   };

@@ -3,7 +3,7 @@ title: Linear algebra
 ---
 
 ::: figure fig:lin-opening {fig=f5-08-opening width=1}
-The IEEE 14-bus test case, a part of the American Electric Power system in the Midwestern US as it was in February 1962. (a) The 14 buses and their 20 connections, 17 lines and 3 transformers, drawn dashed. The width of each connection grows with the power it carries in the DC model, and the arrow gives the direction. Squares mark the two buses whose generators make real power, 232.4 MW at bus 1 and 40 MW at bus 2. (b) The DC flow of each connection against the AC flow stored in the case file. The dashed line is DC = AC. The largest gap is on line 1-2, 147.8 MW against 156.8 MW.
+The IEEE 14-bus test case, a part of the American Electric Power system in the Midwestern US as it was in February 1962. (a) The 14 buses and their 20 connections, 17 lines, and 3 transformers drawn dashed. The width of each connection grows with the power it carries in the DC model, and the arrow gives the direction. Squares mark the two buses whose generators make real power, 232.4 MW at bus 1 and 40 MW at bus 2. (b) The DC flow of each connection against the AC flow stored in the case file. The dashed line is DC = AC. The largest gap is on line 1-2, 147.8 MW against 156.8 MW.
 :::
 
 A power grid cannot send its power where it likes. A generator pushes power into the grid, and the power splits among all the lines by the laws of circuits. An operator who wants to know whether a line will overheat has to compute that split.

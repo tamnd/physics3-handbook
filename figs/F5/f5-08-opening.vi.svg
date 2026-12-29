@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.9pt" height="179.78pt" viewBox="0 0 368.9 179.78">
 <!-- figure f5-08-opening from figs/F5/f5-08-opening.py, function opening_fig; fig:lin-opening -->
-<metadata id="m3-figure">{"name": "f5-08-opening", "source": "figs/F5/f5-08-opening.py", "function": "opening_fig", "labels": ["fig:lin-opening"], "sha256": "56e208b1690dbcb1c5883f28d02b8779b0705e46a81acf807a2f8c1796c45e7d", "sidecar": "83fe574f14884dd227754b8afa18b8059d6d68de5239357d15895d1262ce647e", "alt": "Two panels. Left: a sketch of a power grid with 14 numbered dots joined by 20 straight connections, 17 solid and 3 dashed. Accent squares sit at dots 1 and 2. The connections are drawn in widths that differ: the one from 1 to 2 is the widest, those from 1 to 5, 2 to 3, 4 to 5 and 2 to 4 are wide, and those among dots 10 to 14 at the top are thin. A small accent arrow on each connection, except the one from 7 to 8, points along it. Right: dots for the 20 connections, with the AC flow across and the DC flow up, both from minus 75 to 160 megawatts, and a dashed diagonal line. All dots lie close to the line. The dot at the top right, labelled 1-2, lies a little below it, at about 157 across and 148 up."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-opening", "source": "figs/F5/f5-08-opening.py", "function": "opening_fig", "labels": ["fig:lin-opening"], "sha256": "6bbd0d690d5268f92094d8c7d639f3c4298a46f00289a01efc23086b76e942d4", "sidecar": "f60bb1e8e8284cb85b4e1a32f82051332ee5ad472c298b4d125b00cbc8da8787", "alt": "Two panels. Left: a sketch of a power grid with 14 numbered dots joined by 20 straight connections, 17 solid and 3 dashed. Accent squares sit at dots 1 and 2. The connections are drawn in widths that differ: the one from 1 to 2 is the widest, those from 1 to 5, 2 to 3, 4 to 5 and 2 to 4 are wide, and those among dots 10 to 14 at the top are thin. A small accent arrow on each connection, except the one from 7 to 8, points along it. Right: dots for the 20 connections, with the AC flow across and the DC flow up, both from minus 75 to 160 megawatts, and a dashed diagonal line. All dots lie close to the line. The dot at the top right, labelled 1-2, lies a little below it, at about 157 across and 148 up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,7 +210,7 @@
 <path fill="#1f2328" d="M 50.39 12.94 C 50.39 11.73 49.41 10.75 48.2 10.75 C 46.99 10.75 46.02 11.73 46.02 12.94 C 46.02 14.15 46.99 15.13 48.2 15.13 C 49.41 15.13 50.39 14.15 50.39 12.94 Z M 50.39 12.94 "/>
 <path fill="#1f2328" d="M 90 12.94 C 90 11.73 89.02 10.75 87.81 10.75 C 86.6 10.75 85.62 11.73 85.62 12.94 C 85.62 14.15 86.6 15.13 87.81 15.13 C 89.02 15.13 90 14.15 90 12.94 Z M 90 12.94 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="3.908" y="88.211"/>
+<use xlink:href="#glyph-0-0" x="3.908" y="85.549"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="19.734" y="154.208"/>
@@ -219,10 +219,10 @@
 <use xlink:href="#glyph-0-2" x="106.822" y="154.208"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="91.032" y="116.638"/>
+<use xlink:href="#glyph-0-3" x="91.683" y="110.649"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="35.524" y="100.82"/>
+<use xlink:href="#glyph-0-4" x="35.524" y="88.753"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="34.901" y="57.839"/>
@@ -398,9 +398,9 @@
 <use xlink:href="#glyph-2-2" x="243.391" y="17.531"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="293.674" y="35.735"/>
-<use xlink:href="#glyph-0-24" x="297.838" y="35.735"/>
-<use xlink:href="#glyph-0-1" x="300.865" y="35.735"/>
+<use xlink:href="#glyph-0-0" x="303.224" y="42.347"/>
+<use xlink:href="#glyph-0-24" x="307.388" y="42.347"/>
+<use xlink:href="#glyph-0-1" x="310.415" y="42.347"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="241.402" y="172.393"/>

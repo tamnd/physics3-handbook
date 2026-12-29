@@ -26,7 +26,7 @@ assert sum(1 for d, a in zip(DC, AC) if abs(d - a) < 1) == 15
 XY = [(0.3, 2.6), (0.9, 0.6), (4.2, 0.6), (3.4, 2.0), (1.7, 2.6), (1.7, 4.0), (4.4, 3.0), (5.5, 3.0), (3.6, 4.0),
       (2.9, 4.6), (2.3, 4.6), (0.8, 5.4), (1.9, 5.6), (3.4, 5.6)]
 # the side of each bus number, clear of its connections
-POS = ["above", "below", "below", "below right", "below left", "left", "below", "below", "right", "above",
+POS = ["above", "below", "below", "right", "above left", "left", "below", "below", "right", "above",
        "above", "left", "above", "above"]
 
 ALT = ("Two panels. Left: a sketch of a power grid with 14 numbered dots joined by 20 straight connections, 17 solid "
@@ -59,7 +59,8 @@ def opening_fig(a, b):
                       color="accent", width=style.VECTOR)
         else:
             a.point((x, y), r=2.2)
-        a.text((x, y), str(i + 1), pos=POS[i])
+        # the squares of buses 1 and 2 are larger than the dots, so their numbers sit a little further out
+        a.text((x, y + (0.1 if i == 0 else 0)), str(i + 1), pos=POS[i])
     a.caption = "the 14-bus grid"
     g = ph.Frame(b, (-75, 160), (-75, 160), box=(0, 0, 2.2, 2.2))
     g.axes("P_\\mathrm{AC}", "P_\\mathrm{DC}", "MW", "MW", xticks=[-50, 0, 50, 100, 150],
@@ -67,5 +68,5 @@ def opening_fig(a, b):
     b.segment(g(-75, -75), g(160, 160), color="muted", width=style.CTRL, dash="dashed")
     for d, ac in zip(DC, AC):
         g.point(ac, d, r=1.8)
-    b.text(g(AC[0], DC[0]), "1-2", pos="left")
+    b.text(g(AC[0], DC[0]), "1-2", pos="below")
     b.caption = "DC against AC"

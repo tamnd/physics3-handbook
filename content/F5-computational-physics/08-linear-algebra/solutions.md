@@ -52,7 +52,7 @@ title: Solutions
 
 (b) The true $y$ is close to 1, so $1 - y$ is small, about $\epsilon$. The subtraction loses the leading digits, and the absolute error $\epsilon_\mathrm{m}$ of $y$ stays. Dividing by $\epsilon$ makes it $\epsilon_\mathrm{m}/\epsilon$ in $x$, which is about 1.
 
-(c) The estimate $\epsilon_\mathrm{m}/\epsilon$ gives $2.2 \times 10^{-12}$, $2.2 \times 10^{-8}$ and $2.2 \times 10^{-4}$. The float64 run gives errors 4 to 10 times smaller, since the estimate takes the worst rounding. For $\epsilon = 10^{-16}$ the run returns $x = 2.22$, and for $\epsilon = 10^{-20}$ it returns $x = 0$: no digit is right.
+(c) The estimate $\epsilon_\mathrm{m}/\epsilon$ gives $2.2 \times 10^{-12}$, $2.2 \times 10^{-8}$ and $2.2 \times 10^{-4}$. The float64 run gives errors between 1/10 and 1/4 of that, since the estimate takes the worst rounding. For $\epsilon = 10^{-16}$ the run returns $x = 2.22$, and for $\epsilon = 10^{-20}$ it returns $x = 0$: no digit is right.
 
 (d) Replace $10^{-20}$ in `Example_smallPivot` by each $\epsilon$, call `SolveNoPivot`, and print $x - 1/(1 - \epsilon)$.
 :::
@@ -106,7 +106,7 @@ The answers depend on the computer. On the server of @fig:lin-time the slopes ar
 :::
 
 ::: solution exr:lin-arrow
-(a) Row 1 has nonzeros in every column. Subtracting a multiple of it from row $i$ puts nonzeros at every place of row $i$. So every entry below row 1 becomes nonzero.
+(a) Row 1 has nonzeros in every column. Subtracting a multiple of it from row $i$ puts nonzeros at every place of row $i$ right of column 1. So every entry below row 1 and right of column 1 becomes nonzero.
 
 (b) $\mathsf{U}$ is then a full upper triangle, with $N(N + 1)/2$ nonzeros.
 

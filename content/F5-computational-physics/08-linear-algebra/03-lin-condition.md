@@ -166,7 +166,7 @@ Digits lost in solving $\mathsf{H}\mathbf{x} = \mathsf{H}\mathbf{1}$ in float64,
 
 The reduced matrix of the grid has $\kappa_\infty = 180$, so $\log_{10}\kappa_\infty = 2.3$. The rounding of the solve may cost up to 2.3 of the 16 digits. In fact it costs a little less than 1. The angles of `Example_grid` differ by $7.4 \times 10^{-16}$ in relative size from the exact solution for the same stored numbers, computed with fractions.
 
-The data matter more. The case file prints each reactance to 4 or 5 decimals. So each may be off by up to half a unit in its last decimal. For line 9-10, printed as 0.0845, that is a relative change of $5.9 \times 10^{-4}$. By @eq:lin-cond the flows could then move by up to $180 \times 5.9 \times 10^{-4} \approx 11$ percent, about 16 MW on line 1-2. `Example_gridRounding` moves every reactance at random within its rounding, 2000 times, and solves again each time:
+The data matter more. The case file prints each reactance to 4 or 5 decimals. So each may be off by up to half a unit in its last decimal. For line 9-10, printed as 0.0845, that is a relative change of $5.9 \times 10^{-4}$. A change of the reactances is a change of $\mathsf{A}$, and the rule of @eq:lin-cond holds for it too, as the section above said. The bound is for the largest angle, not for each flow. So the angles could move by up to $180 \times 5.9 \times 10^{-4} \approx 11$ percent of the largest angle. A flow that moved as much would change by 16 MW on line 1-2, which carries 148 MW. `Example_gridRounding` moves every reactance at random within its rounding, 2000 times, and solves again each time:
 
 ```go file=examples/F5/linsolve/grid_test.go region=rounding
 // The case file prints each reactance to 4 or 5 decimals. Move each one at random by up to half a unit in its last
@@ -267,7 +267,7 @@ func Example_gridSingular() {
 }
 ```
 
-The last pivot comes out as $9.8 \times 10^{-15}$, a few times $\epsilon_\mathrm{m}$ times the size of the entries, instead of 0. The program raises no error, since the pivot is not exactly 0. A solve would divide by it and return huge angles that mean nothing. The computed $\kappa$ of $10^{17}$ is the warning: it exceeds $1/\epsilon_\mathrm{m} = 4.5 \times 10^{15}$, so no digit of an answer can be trusted. A library routine reports such a $\kappa$ next to the answer. A careful program checks it, and does not test only for a zero pivot.
+The last pivot comes out as $9.8 \times 10^{-15}$, a few times $\epsilon_\mathrm{m}$ times the size of the entries, instead of 0. The program raises no error, since the pivot is not exactly 0. A solve would divide by it and return huge angles that mean nothing. The computed $\kappa$ of $10^{17}$ is the warning: it exceeds $1/\epsilon_\mathrm{m} = 4.5 \times 10^{15}$, so no digit of an answer can be trusted. Some library routines report such a $\kappa$ next to the answer. A careful program checks it, and does not test only for a zero pivot.
 
 ## The picture of an ill-conditioned system
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Phép khử đã có từ khoảng hai nghìn năm trước. Sách *Cửu chương toán thuật* của Trung Hoa giải các hệ nhiều ẩn bằng que tính xếp trên một bàn tính. Sách dùng chính những phép biến đổi theo cột mà ngày nay ta vẫn dùng. Ở châu Âu, quy tắc này đi vào sách giáo khoa từ các ghi chép về đại số của Newton. Gauss dùng nó khi khớp quỹ đạo theo phương pháp bình phương tối thiểu, nhưng phải đến thế kỉ hai mươi, phương pháp mới gắn liền với tên ông. Grcar kể lại toàn bộ câu chuyện [@grcar2011].
+Phép khử đã có từ khoảng hai nghìn năm trước. Sách *Cửu chương toán thuật* của Trung Hoa giải các hệ nhiều ẩn bằng que tính xếp trên một tấm bảng. Sách dùng chính những phép biến đổi theo cột mà ngày nay ta vẫn dùng. Ở châu Âu, quy tắc này đi vào sách giáo khoa từ các ghi chép về đại số của Newton. Gauss dùng nó khi khớp quỹ đạo theo phương pháp bình phương tối thiểu, nhưng phải đến thế kỉ hai mươi, phương pháp mới gắn liền với tên ông. Grcar kể lại toàn bộ câu chuyện [@grcar2011].
 :::
 
 ::: note {for=history}

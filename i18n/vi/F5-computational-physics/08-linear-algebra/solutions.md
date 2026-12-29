@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/08-linear-algebra/solutions.md
-source_hash: "d852e659"
+source_hash: "28a5ec3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ reviewed_by: ""
 
 ::: answer chk:lin-lu
 1. Một lần thế xuôi và một lần thế ngược, $2N^2 = 8 \times 10^6$ phép tính.
-2. Các đường dây 1-2 và 1-5, hai đường dây duy nhất rời nút 1. Chúng tải lần lượt 0,652 và 0,348 phần megawatt ấy.
+2. Các đường dây 1-2 và 1-5, hai đường dây duy nhất rời nút 1. Chúng tải lần lượt 0,652 và 0,348 phần megaoát ấy.
 3. $3v_1 - v_2 = 1$ và $-v_1 + 2v_2 = 0$. Phương trình thứ hai cho $v_1 = 2v_2$, rồi phương trình thứ nhất cho $5v_2 = 1$. Vậy $v_2 = 0{,}2$, $v_1 = 0{,}4$ và $R_\mathrm{in} = R/0{,}6 = 5R/3$.
 :::
 
@@ -56,7 +56,7 @@ reviewed_by: ""
 
 (b) Giá trị thật của $y$ gần 1, nên $1 - y$ nhỏ, cỡ $\epsilon$. Phép trừ làm mất các chữ số đầu, còn sai số tuyệt đối $\epsilon_\mathrm{m}$ của $y$ vẫn ở lại. Chia cho $\epsilon$ biến nó thành sai số $\epsilon_\mathrm{m}/\epsilon$ của $x$, mà $x$ thì cỡ 1.
 
-(c) Ước lượng $\epsilon_\mathrm{m}/\epsilon$ cho $2{,}2 \times 10^{-12}$, $2{,}2 \times 10^{-8}$ và $2{,}2 \times 10^{-4}$. Lần chạy bằng float64 cho sai số nhỏ hơn từ 4 đến 10 lần, vì ước lượng lấy trường hợp làm tròn bất lợi nhất. Với $\epsilon = 10^{-16}$, chương trình trả về $x = 2{,}22$, còn với $\epsilon = 10^{-20}$ thì trả về $x = 0$: không chữ số nào đúng.
+(c) Ước lượng $\epsilon_\mathrm{m}/\epsilon$ cho $2{,}2 \times 10^{-12}$, $2{,}2 \times 10^{-8}$ và $2{,}2 \times 10^{-4}$. Lần chạy bằng float64 cho sai số chỉ bằng từ 1/10 đến 1/4 con số ấy, vì ước lượng lấy trường hợp làm tròn bất lợi nhất. Với $\epsilon = 10^{-16}$, chương trình trả về $x = 2{,}22$, còn với $\epsilon = 10^{-20}$ thì trả về $x = 0$: không chữ số nào đúng.
 
 (d) Trong `Example_smallPivot`, thay $10^{-20}$ bằng từng giá trị $\epsilon$, gọi `SolveNoPivot`, và in ra $x - 1/(1 - \epsilon)$.
 :::
@@ -110,7 +110,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lin-arrow
-(a) Hàng 1 có phần tử khác 0 ở mọi cột. Trừ một bội của nó khỏi hàng $i$ sẽ đặt phần tử khác 0 vào mọi vị trí của hàng $i$. Vậy mọi phần tử bên dưới hàng 1 đều trở thành khác 0.
+(a) Hàng 1 có phần tử khác 0 ở mọi cột. Trừ một bội của nó khỏi hàng $i$ sẽ đặt phần tử khác 0 vào mọi vị trí của hàng $i$ ở bên phải cột 1. Vậy mọi phần tử nằm dưới hàng 1 và bên phải cột 1 đều trở thành khác 0.
 
 (b) Khi đó $\mathsf{U}$ là một tam giác trên đầy, với $N(N + 1)/2$ phần tử khác 0.
 
@@ -216,7 +216,7 @@ reviewed_by: ""
 ::: solution exr:lin-hilbert-two
 (a) $\mathsf{H}$ có các hàng $(1, 1/2)$ và $(1/2, 1/3)$. Định thức của nó là $1/3 - 1/4 = 1/12$. Vậy $\mathsf{H}^{-1}$ có các hàng $(4, -6)$ và $(-6, 12)$.
 
-(b) $\lVert\mathsf{H}\rVert_\infty = 3/2$ và $\lVert\mathsf{H}^{-1}\rVert_\infty = 18$, nên $\kappa_\infty = 27$. Lôgarit của nó là 1,43, mà `Example_hilbert` in ra là 1,4.
+(b) $\lVert\mathsf{H}\rVert_\infty = 3/2$ và $\lVert\mathsf{H}^{-1}\rVert_\infty = 18$, nên $\kappa_\infty = 27$. Logarit của nó là 1,43, mà `Example_hilbert` in ra là 1,4.
 
 (c) Những phần tử như $1/3$ không có biểu diễn float64 chính xác. Vì thế ma trận đã lưu vốn khác $\mathsf{H}$ khoảng $\epsilon_\mathrm{m}$ theo độ lớn tương đối. Với $\kappa_\infty \approx 10^{16{,}6}$, riêng thay đổi đó đã có thể làm đáp số dịch đi nhiều hơn chính độ lớn của nó, dù dùng phương pháp nào.
 :::

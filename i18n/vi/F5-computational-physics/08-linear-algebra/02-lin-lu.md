@@ -1,7 +1,7 @@
 ---
 title: Phân tích LU và nhiều vế phải
 source: content/F5-computational-physics/08-linear-algebra/02-lin-lu.md
-source_hash: "95390b97"
+source_hash: "6018cd2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,11 +92,11 @@ func (f *LU) Solve(b []float64) []float64 {
 }
 ```
 
-Các thừa số tốn $2N^3/3$ phép tính một lần, sau đó mỗi vế phải chỉ tốn $2N^2$. Với $N = 1000$, đó là $6{,}7 \times 10^8$ phép tính cho các thừa số và $2 \times 10^6$ cho mỗi lần giải, ít hơn trên 300 lần. Ma trận nghịch đảo $\mathsf{A}^{-1}$ cũng cho mọi nghiệm, dưới dạng $\mathsf{A}^{-1}\mathbf{b}$. Nhưng tính nó tốn khoảng gấp ba lần các thừa số, mà đáp số cũng không tốt hơn [@higham2002]. Một chương trình cần nhiều nghiệm thì giữ các thừa số, chứ không giữ ma trận nghịch đảo.
+Các thừa số tốn $2N^3/3$ phép tính một lần, sau đó mỗi vế phải chỉ tốn $2N^2$. Với $N = 1000$, đó là $6{,}7 \times 10^8$ phép tính cho các thừa số và $2 \times 10^6$ cho mỗi lần giải, chưa bằng 1/300 con số kia. Ma trận nghịch đảo $\mathsf{A}^{-1}$ cũng cho mọi nghiệm, dưới dạng $\mathsf{A}^{-1}\mathbf{b}$. Nhưng tính nó tốn khoảng gấp ba lần các thừa số, mà đáp số cũng không tốt hơn [@higham2002]. Một chương trình cần nhiều nghiệm thì giữ các thừa số, chứ không giữ ma trận nghịch đảo.
 
 ## Phần chia của các đường dây trong lưới
 
-Trở lại câu hỏi của người vận hành. Phụ tải ở nút $k$ tăng thêm làm công suất ròng $P_k$ giảm 1 MW, tức 0,01 đơn vị tương đối. Ta giải để tìm độ thay đổi của các góc pha, rồi đưa nó vào @eq:lin-dc-flow để được độ thay đổi của từng dòng công suất. `ExampleLU_sensitivity` phân tích $\mathsf{B}$ một lần và giải 13 lần. Nó in ra phần công suất tăng thêm trên hai đường dây rời nút 1, tính cho mỗi megawatt phụ tải tăng thêm. Chương trình cộng thêm 1 đơn vị tương đối phụ tải chứ không phải 0,01. Vì mô hình tuyến tính nên phần chia vẫn như nhau:
+Trở lại câu hỏi của người vận hành. Phụ tải ở nút $k$ tăng thêm làm công suất ròng $P_k$ giảm 1 MW, tức 0,01 đơn vị tương đối. Ta giải để tìm độ thay đổi của các góc pha, rồi đưa nó vào @eq:lin-dc-flow để được độ thay đổi của từng dòng công suất. `ExampleLU_sensitivity` phân tích $\mathsf{B}$ một lần và giải 13 lần. Nó in ra phần công suất tăng thêm trên hai đường dây rời nút 1, tính cho mỗi megaoát phụ tải tăng thêm. Chương trình cộng thêm 1 đơn vị tương đối phụ tải chứ không phải 0,01. Vì mô hình tuyến tính nên phần chia vẫn như nhau:
 
 ```go file=examples/F5/linsolve/grid_test.go region=sensitivity
 // Factor once, then solve once for each bus: the share of 1 MW of extra load at that bus that the lines 1-2 and
@@ -138,7 +138,7 @@ func ExampleLU_sensitivity() {
 }
 ```
 
-Hai phần chia luôn có tổng bằng 1. Nút 1 là nút gốc, nên nó cấp mọi megawatt tăng thêm, và chỉ có hai đường dây rời nó là 1-2 và 1-5. Vì mô hình tuyến tính, phụ tải ở một nút tăng 10 MW thì các dòng công suất cũng thay đổi gấp 10 lần. Một megawatt ở nút 2 đi 84 phần trăm theo đường dây 1-2, đúng như ta chờ đợi. Đáng ngạc nhiên hơn là nút 5. Đường dây 1-5 chạy thẳng đến nó, vậy mà 61 phần trăm megawatt của nó lại đi vòng qua nút 2. Đường dây 1-2 có điện kháng 0,059, khoảng một phần tư điện kháng 0,223 của đường dây 1-5. Từ nút 2 có ba đường dây dẫn tiếp về nút 5: đường dây 2-5 đi thẳng, còn các đường dây 2-4 và 2-3 đi qua nút 4. Vì thế đường vòng qua nút 2 gồm nhiều lối đi song song, và gộp lại chúng dễ đi hơn đường dây thẳng duy nhất kia. Công suất chia ra như dòng điện qua các điện trở mắc song song, và phần nhiều hơn đi theo lối dễ hơn. Người vận hành lưới gọi những phần chia như thế là *hệ số phân bố*, và lập bảng các hệ số này để kiểm tra nhanh xem một thay đổi có làm quá tải đường dây nào không.
+Hai phần chia luôn có tổng bằng 1. Nút 1 là nút gốc, nên nó cấp mọi megaoát tăng thêm, và chỉ có hai đường dây rời nó là 1-2 và 1-5. Vì mô hình tuyến tính, phụ tải ở một nút tăng 10 MW thì các dòng công suất cũng thay đổi gấp 10 lần. Một megaoát ở nút 2 đi 84 phần trăm theo đường dây 1-2, đúng như ta chờ đợi. Đáng ngạc nhiên hơn là nút 5. Đường dây 1-5 chạy thẳng đến nó, vậy mà 61 phần trăm megaoát của nó lại đi vòng qua nút 2. Đường dây 1-2 có điện kháng 0,059, khoảng một phần tư điện kháng 0,223 của đường dây 1-5. Từ nút 2 có ba đường dây dẫn tiếp về nút 5: đường dây 2-5 đi thẳng, còn các đường dây 2-4 và 2-3 đi qua nút 4. Vì thế đường vòng qua nút 2 gồm nhiều lối đi song song, và gộp lại chúng dễ đi hơn đường dây thẳng duy nhất kia. Công suất chia ra như dòng điện qua các điện trở mắc song song, và phần nhiều hơn đi theo lối dễ hơn. Người vận hành lưới gọi những phần chia như thế là *hệ số phân bố*, và lập bảng các hệ số này để kiểm tra nhanh xem một thay đổi có làm quá tải đường dây nào không.
 
 ## Mạch thang điện trở
 
@@ -206,7 +206,7 @@ func Example_ladder() {
 }
 ```
 
-Với một bậc, $R_\mathrm{in} = 2R$: điện trở thứ nhất và bậc nối đất mắc nối tiếp. Mỗi bậc thêm vào lại mắc thêm một điện trở song song ở cuối, và làm $R_\mathrm{in}$ giảm xuống. Các giá trị $2$, $5/3$, $13/8$, $34/21$ là tỉ số của các số Fibonacci. Chúng tiến tới tỉ lệ vàng $(1 + \sqrt 5)/2 \approx 1{,}618$. Với một mạch thang dài vô tận, điều này suy ra chỉ trong một dòng. Thêm một bậc nữa ở đầu không làm thay đổi một mạch thang vô tận. Vậy $R_\mathrm{in}$ bằng $R$ nối tiếp với tổ hợp song song của $R$ và $R_\mathrm{in}$:
+Với một bậc, $R_\mathrm{in} = 2R$: điện trở thứ nhất và bậc nối đất mắc nối tiếp. Mỗi bậc thêm vào ở cuối mang theo hai điện trở mắc nối tiếp: điện trở kế tiếp và bậc nối đất của nó. Cặp điện trở này mắc song song với bậc nối đất cuối cùng trước đó, nên làm $R_\mathrm{in}$ giảm xuống. Các giá trị $2$, $5/3$, $13/8$, $34/21$ là tỉ số của các số Fibonacci. Chúng tiến tới tỉ lệ vàng $(1 + \sqrt 5)/2 \approx 1{,}618$. Với một mạch thang dài vô tận, điều này suy ra chỉ trong một dòng. Thêm một bậc nữa ở đầu không làm thay đổi một mạch thang vô tận. Vậy $R_\mathrm{in}$ bằng $R$ nối tiếp với tổ hợp song song của $R$ và $R_\mathrm{in}$:
 $$ R_\mathrm{in} = R + \frac{R\,R_\mathrm{in}}{R + R_\mathrm{in}} , \qquad\text{so}\qquad R_\mathrm{in}^2 - R\,R_\mathrm{in} - R^2 = 0 . $$ {#eq:lin-ladder-limit}
 Nghiệm dương của nó là $R_\mathrm{in} = R(1 + \sqrt 5)/2$. Mười bậc đã cho giá trị này đúng đến 8 chữ số.
 
@@ -214,6 +214,6 @@ Một triệu bậc chỉ mất 0,02 s trên máy chủ của @fig:lin-time. Gi�
 
 ::: check chk:lin-lu
 1. Đã biết các thừa số của một ma trận cỡ $N = 2000$. Thêm một vế phải nữa thì tốn bao nhiêu phép tính?
-2. Hai đường dây nào tải megawatt tăng thêm khi phụ tải ở nút 9 tăng, và theo phần chia nào?
+2. Hai đường dây nào tải megaoát tăng thêm khi phụ tải ở nút 9 tăng, và theo phần chia nào?
 3. Viết @eq:lin-ladder với $N = 2$ và giải nó. $R_\mathrm{in}$ bằng bao nhiêu?
 :::

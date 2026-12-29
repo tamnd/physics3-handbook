@@ -1,7 +1,7 @@
 ---
 title: Còn lại bao nhiêu chữ số đúng
 source: content/F5-computational-physics/08-linear-algebra/03-lin-condition.md
-source_hash: "7e3ef950"
+source_hash: "0ff22e94"
 translator: agent
 reviewed_by: ""
 ---
@@ -170,7 +170,7 @@ Số chữ số bị mất khi giải $\mathsf{H}\mathbf{x} = \mathsf{H}\mathbf{
 
 Ma trận rút gọn của lưới điện có $\kappa_\infty = 180$, nên $\log_{10}\kappa_\infty = 2{,}3$. Sai số làm tròn của phép giải có thể làm mất tới 2,3 trong 16 chữ số. Thực tế nó làm mất chưa tới 1 chữ số. Các góc pha của `Example_grid` lệch $7{,}4 \times 10^{-16}$ theo độ lớn tương đối so với nghiệm chính xác của cùng các số đã lưu, tính bằng phân số.
 
-Dữ liệu quan trọng hơn. Tệp dữ liệu của bài toán in mỗi điện kháng với 4 hoặc 5 chữ số thập phân. Vậy mỗi giá trị có thể lệch tới nửa đơn vị ở chữ số thập phân cuối. Với đường dây 9-10, in là 0,0845, đó là một thay đổi tương đối $5{,}9 \times 10^{-4}$. Theo @eq:lin-cond, các dòng công suất khi đó có thể dịch đi tới $180 \times 5{,}9 \times 10^{-4} \approx 11$ phần trăm, khoảng 16 MW trên đường dây 1-2. `Example_gridRounding` dịch ngẫu nhiên mọi điện kháng trong phạm vi làm tròn của nó, 2000 lần, và mỗi lần lại giải lại:
+Dữ liệu quan trọng hơn. Tệp dữ liệu của bài toán in mỗi điện kháng với 4 hoặc 5 chữ số thập phân. Vậy mỗi giá trị có thể lệch tới nửa đơn vị ở chữ số thập phân cuối. Với đường dây 9-10, in là 0,0845, đó là một thay đổi tương đối $5{,}9 \times 10^{-4}$. Thay đổi các điện kháng là thay đổi $\mathsf{A}$, và quy tắc của @eq:lin-cond cũng đúng cho thay đổi ấy, như mục ở trên đã nói. Cận trên này áp cho góc pha lớn nhất, chứ không cho từng dòng công suất. Vậy các góc pha có thể dịch đi tới $180 \times 5{,}9 \times 10^{-4} \approx 11$ phần trăm của góc pha lớn nhất. Nếu một dòng công suất cũng dịch đi chừng ấy thì trên đường dây 1-2, vốn tải 148 MW, nó sẽ thay đổi 16 MW. `Example_gridRounding` dịch ngẫu nhiên mọi điện kháng trong phạm vi làm tròn của nó, 2000 lần, và mỗi lần lại giải lại:
 
 ```go file=examples/F5/linsolve/grid_test.go region=rounding
 // The case file prints each reactance to 4 or 5 decimals. Move each one at random by up to half a unit in its last
@@ -271,7 +271,7 @@ func Example_gridSingular() {
 }
 ```
 
-Phần tử trụ cuối cùng ra $9{,}8 \times 10^{-15}$, cỡ vài lần $\epsilon_\mathrm{m}$ nhân với độ lớn các phần tử, chứ không phải 0. Chương trình không báo lỗi, vì phần tử trụ không đúng bằng 0. Một lần giải sẽ chia cho nó và trả về những góc pha khổng lồ, chẳng có ý nghĩa gì. Giá trị $\kappa$ tính được, $10^{17}$, chính là lời cảnh báo: nó vượt quá $1/\epsilon_\mathrm{m} = 4{,}5 \times 10^{15}$, nên không chữ số nào của đáp số đáng tin. Hàm thư viện báo một giá trị $\kappa$ như thế cùng với đáp số. Một chương trình cẩn thận sẽ kiểm tra nó, chứ không chỉ kiểm tra xem phần tử trụ có bằng 0 hay không.
+Phần tử trụ cuối cùng ra $9{,}8 \times 10^{-15}$, cỡ vài lần $\epsilon_\mathrm{m}$ nhân với độ lớn các phần tử, chứ không phải 0. Chương trình không báo lỗi, vì phần tử trụ không đúng bằng 0. Một lần giải sẽ chia cho nó và trả về những góc pha khổng lồ, chẳng có ý nghĩa gì. Giá trị $\kappa$ tính được, $10^{17}$, chính là lời cảnh báo: nó vượt quá $1/\epsilon_\mathrm{m} = 4{,}5 \times 10^{15}$, nên không chữ số nào của đáp số đáng tin. Một số hàm thư viện báo một giá trị $\kappa$ như thế cùng với đáp số. Một chương trình cẩn thận sẽ kiểm tra nó, chứ không chỉ kiểm tra xem phần tử trụ có bằng 0 hay không.
 
 ## Hình ảnh của một hệ điều kiện xấu
 

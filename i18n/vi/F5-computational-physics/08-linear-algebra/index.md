@@ -1,7 +1,7 @@
 ---
 title: Đại số tuyến tính
 source: content/F5-computational-physics/08-linear-algebra/index.md
-source_hash: "0ee97177"
+source_hash: "be74a3a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,13 +30,13 @@ $$ P_i = \sum_j \frac{\theta_i - \theta_j}{x_{ij}} . $$ {#eq:lin-balance}
 
 Mỗi nút cho một phương trình như vậy, tất cả là 14 phương trình, và mỗi phương trình đều tuyến tính theo 14 góc pha. Gộp lại, chúng tạo thành một hệ tuyến tính $\mathsf{B}\boldsymbol{\theta} = \mathbf{P}$. Phần tử trên đường chéo $B_{ii}$ là tổng các $1/x_{ij}$ của những đường dây nối vào nút $i$. Phần tử $B_{ij}$ bằng $-1/x_{ij}$ nếu có đường dây nối $i$ với $j$, và bằng 0 nếu không có. Máy biến áp cũng vào hệ theo cách ấy, với điện kháng chia cho tỉ số biến áp, như MATPOWER vẫn làm [@zimmerman2011]. Năm 1847, Kirchhoff đã viết đúng loại hệ phương trình này cho một mạng dây dẫn [@kirchhoff1847].
 
-Không thể giải 14 phương trình này như chúng đang có. Mỗi hàng của $\mathsf{B}$ có tổng bằng 0. Vì thế, cộng cùng một góc vào mọi nút thì không hiệu nào thay đổi, và không dòng công suất nào thay đổi. Nếu $\boldsymbol{\theta}$ là một nghiệm thì $\boldsymbol{\theta}$ cộng một hằng số bất kì cũng là nghiệm. Ma trận có tính chất này gọi là *suy biến*: nó không có ma trận nghịch đảo. Chỉ hiệu các góc pha là có nghĩa, cũng như trong mạch điện chỉ hiệu điện thế là có nghĩa. Cách chữa cũng giống như chọn điểm nối đất. Ta cố định $\theta_1 = 0$ ở nút 1 và bỏ phương trình của nút ấy. Khi đó nút 1 cấp bao nhiêu công suất cũng được, miễn đủ cho các nút khác. 13 phương trình còn lại có đúng một nghiệm. Đây là ma trận suy biến đầu tiên của chương, và @sec:lin-condition sẽ trở lại với nó.
+Không thể giải 14 phương trình này như chúng đang có. Mỗi hàng của $\mathsf{B}$ có tổng bằng 0. Vì thế, cộng cùng một góc vào mọi nút thì không hiệu nào thay đổi, và không dòng công suất nào thay đổi. Nếu $\boldsymbol{\theta}$ là một nghiệm thì $\boldsymbol{\theta}$ cộng một hằng số bất kì cũng là nghiệm. Ma trận có tính chất này gọi là *suy biến*: nó không có ma trận nghịch đảo. Chỉ hiệu các góc pha là có nghĩa, cũng như trong mạch điện chỉ hiệu điện thế là có nghĩa. Cách chữa cũng giống như chọn điểm nối đất. Ta cố định $\theta_1 = 0$ ở nút 1 và bỏ phương trình của nút ấy. Khi đó nút 1 cấp đúng phần công suất mà các nút khác cần. 13 phương trình còn lại có đúng một nghiệm. Đây là ma trận suy biến đầu tiên của chương, và @sec:lin-condition sẽ trở lại với nó.
 
 Nghiệm cho ta các dòng công suất của hình (a). Hình (b) so chúng với lời giải AC lưu trong tệp dữ liệu, lời giải giữ đủ mọi thứ mà mô hình DC bỏ đi. Mười lăm trong 20 dòng công suất khớp nhau trong phạm vi 1 MW, và mọi dòng đều khớp trong phạm vi 9 MW. Căn quân phương của các chênh lệch là 2,4 MW. Các góc pha khớp nhau trong phạm vi 1,2 độ.
 
 Những chênh lệch lớn nhất nằm cạnh các máy phát. Mô hình DC không có tổn hao, nên nút 1 chỉ phát 219,0 MW thay vì 232,4 MW. Trong lời giải AC, các đường dây 1-2, 1-5 và 2-3 tổn hao 9,4 trong số 13,4 MW. Vì thế các dòng công suất DC trên những đường dây này bị thiếu, thiếu 9,0 MW trên đường dây 1-2. Mô hình sai vài phần trăm trên các đường dây tải nặng, nhưng nó tuyến tính, và nhờ vậy nó tính nhanh.
 
-Mười bốn nút chỉ là một món đồ chơi. MATPOWER còn có một lưới 13 659 nút, với kích thước và độ phức tạp như lưới cao áp châu Âu, dù các số liệu của nó là bịa [@josz2016]. Vậy chương này hỏi: máy tính giải $\mathsf{A}\mathbf{x} = \mathbf{b}$ với rất nhiều ẩn như thế nào, tốn bao nhiêu công, và khi nào ta tin được đáp số?
+Mười bốn nút chỉ là một món đồ chơi. MATPOWER còn có một lưới 13 659 nút, với kích thước và độ phức tạp như lưới cao áp châu Âu, dù các số liệu của nó là số liệu giả định [@josz2016]. Vậy chương này hỏi: máy tính giải $\mathsf{A}\mathbf{x} = \mathbf{b}$ với rất nhiều ẩn như thế nào, tốn bao nhiêu công, và khi nào ta tin được đáp số?
 
 Tập F3 đã giải các hệ nhỏ bằng phép khử (@sec:mtx-elimination) và đã gặp những hệ mong manh (@sec:mtx-ill-conditioned). Chương này xem điều gì xảy ra khi máy tính làm việc ấy, với 16 chữ số và rất nhiều ẩn. @sec:lin-elimination cho thấy vì sao một phần tử trụ quá nhỏ làm hỏng các chữ số, và việc đổi chỗ hai hàng cứu chúng ra sao. Mục ấy đếm công, $2N^3/3$ phép tính cho $N$ ẩn, và đo thời gian. @sec:lin-lu giữ lại công của phép khử để dùng cho nhiều vế phải, và giải một chuỗi $N$ ẩn với $O(N)$ phép tính. @sec:lin-condition hỏi đáp số có bao nhiêu chữ số đúng. Mục ấy gặp một ma trận làm mất cả mười sáu chữ số, rồi quay lại với ma trận suy biến của lưới điện. Các mục sau sẽ khớp dữ liệu bằng bình phương tối thiểu và tìm các mode của những vật nặng ghép nối từ trị riêng. Chúng cũng thử các phương pháp trên một mạng điện trở lắp trên bảng mạch cắm.
 

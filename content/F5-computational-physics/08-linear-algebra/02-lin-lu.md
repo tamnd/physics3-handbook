@@ -88,7 +88,7 @@ func (f *LU) Solve(b []float64) []float64 {
 }
 ```
 
-The factors cost $2N^3/3$ operations once, and each right side then costs $2N^2$. For $N = 1000$ that is $6.7 \times 10^8$ operations for the factors and $2 \times 10^6$ for each solve, over 300 times fewer. The inverse $\mathsf{A}^{-1}$ also gives every solution, as $\mathsf{A}^{-1}\mathbf{b}$. But to compute it costs about three times as much as the factors, and it gives no better answer [@higham2002]. A program that needs many solutions keeps the factors, not the inverse.
+The factors cost $2N^3/3$ operations once, and each right side then costs $2N^2$. For $N = 1000$ that is $6.7 \times 10^8$ operations for the factors and $2 \times 10^6$ for each solve, less than 1/300 of that. The inverse $\mathsf{A}^{-1}$ also gives every solution, as $\mathsf{A}^{-1}\mathbf{b}$. But to compute it costs about three times as much as the factors, and it gives no better answer [@higham2002]. A program that needs many solutions keeps the factors, not the inverse.
 
 ## The shares of the grid's lines
 
@@ -202,7 +202,7 @@ func Example_ladder() {
 }
 ```
 
-With one rung, $R_\mathrm{in} = 2R$: the first resistor and the rung to the ground are in series. Each rung added puts a resistor in parallel with the end, and lowers $R_\mathrm{in}$. The values $2$, $5/3$, $13/8$, $34/21$ are ratios of Fibonacci numbers. They tend to the golden ratio $(1 + \sqrt 5)/2 \approx 1.618$. For an endless ladder this follows in one line. Adding one more rung at the front does not change an endless ladder. So $R_\mathrm{in}$ is $R$ in series with $R$ and $R_\mathrm{in}$ in parallel:
+With one rung, $R_\mathrm{in} = 2R$: the first resistor and the rung to the ground are in series. Each rung added at the end brings two resistors in series: the next resistor and its rung to the ground. This pair lies in parallel with the old last rung, and so lowers $R_\mathrm{in}$. The values $2$, $5/3$, $13/8$, $34/21$ are ratios of Fibonacci numbers. They tend to the golden ratio $(1 + \sqrt 5)/2 \approx 1.618$. For an endless ladder this follows in one line. Adding one more rung at the front does not change an endless ladder. So $R_\mathrm{in}$ is $R$ in series with $R$ and $R_\mathrm{in}$ in parallel:
 $$ R_\mathrm{in} = R + \frac{R\,R_\mathrm{in}}{R + R_\mathrm{in}} , \qquad\text{so}\qquad R_\mathrm{in}^2 - R\,R_\mathrm{in} - R^2 = 0 . $$ {#eq:lin-ladder-limit}
 Its positive root is $R_\mathrm{in} = R(1 + \sqrt 5)/2$. Ten rungs already give it to 8 digits.
 
