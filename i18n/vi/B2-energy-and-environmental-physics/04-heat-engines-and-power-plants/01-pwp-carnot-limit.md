@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của một nhà máy điện
 source: content/B2-energy-and-environmental-physics/04-heat-engines-and-power-plants/01-pwp-carnot-limit.md
-source_hash: "69ef4add"
+source_hash: "0267f7d3"
 translator: agent
 reviewed_by: ""
 ---

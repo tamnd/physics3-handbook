@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-13-abbe.py in Vietnamese.
+'crown': 'thủy tinh crown'
+'flint': 'thủy tinh flint'
+'N-BK7': 'N-BK7'
+'N-LAK33B': 'N-LAK33B'
+'N-SF11': 'N-SF11'
+'N-SF66': 'N-SF66'
+'N-FK51A': 'N-FK51A'
+'Two graphs of 26 optical glasses, with the Abbe number on the horizontal axis growing to the left, from 90 at the left to 20 at the right. (a) The index n d against the Abbe number. A dashed vertical line at 50 parts the crown glasses on the left from the flint glasses on the right. The points rise to the right, from N-FK51A with index 1.49 and Abbe number 84 to N-SF66 with index 1.92 and Abbe number 21; N-BK7 lies at 1.517 and 64, and the lanthanum glass N-LAK33B lies high, at 1.755, but on the crown side, at 52. (b) The wavelength of one fitted resonance against the Abbe number. The points rise from 85 nanometres at the left to 172 nanometres at the right and lie on the curve V d times lambda 0 squared equals 0.617 square micrometres.': 'Hai đồ thị của 26 loại thủy tinh quang học, với số Abbe trên trục ngang tăng dần sang trái, từ 90 ở bên trái tới 20 ở bên phải. (a) Chiết suất n d theo số Abbe. Một đường thẳng đứng nét đứt ở 50 chia thủy tinh crown ở bên trái với thủy tinh flint ở bên phải. Các điểm đi lên về bên phải, từ N-FK51A với chiết suất 1,49 và số Abbe 84 tới N-SF66 với chiết suất 1,92 và số Abbe 21; N-BK7 nằm ở 1,517 và 64, còn thủy tinh lantan N-LAK33B nằm cao, ở 1,755, nhưng ở phía crown, ở 52. (b) Bước sóng của một cộng hưởng được khớp theo số Abbe. Các điểm đi lên từ 85 nanômét ở bên trái tới 172 nanômét ở bên phải và nằm trên đường V d nhân lambda 0 bình phương bằng 0,617 micrômét vuông.'
