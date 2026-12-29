@@ -88,6 +88,10 @@ title: Solutions
 (d) $(b^*, a^*)$ becomes $(a, b)$ again. This is no surprise for a mirror. But do not rely on it. The change of @eq:sym-opposite, done twice, makes $(-a, -b)$, and this minus sign has consequences later in this volume.
 :::
 
+::: hint exr:sym-map
+For (b), hold up three fingers for the three images, or take the cross product of the first two. For (c), ask first which direction stays.
+:::
+
 ::: answer exr:sym-map
 (a) A sends $x$ to $z$, $y$ to $y$ and $z$ to $-x$. B sends $x$ to $z$, $y$ to $y$ and $z$ to $x$. (b) B. (c) A turn by $-90°$ around $y$. Its table has the rows $(1, 1)/\sqrt2$ and $(-1, 1)/\sqrt2$. (d) Both send it to $(0, 1, 1)/\sqrt2$. (e) The field did A.
 :::
@@ -122,6 +126,10 @@ Test it with $(1, 1)/\sqrt2$. It gives $(1, 0)$, as it must.
 (d) The upper number has the angle $-\arctan(\theta/2N)$, and the lower one has the opposite angle. So one step turns the hand by $2\arctan(\theta/2N)$. For $N = 10$ and $\theta = 1.5708$ this is $2\arctan0.07854 = 0.15676$. Ten steps give 1.5676, or $89.8°$. The length is exact, and the angle is wrong by only $0.2°$.
 :::
 
+::: hint exr:sym-kick
+For (a), let the operator act on the wave $e^{ipx/\hbar}$. For (c), write down what each order makes of $\psi(x)$, one step at a time. For (e), ask which number the shift by $b$ gives for a wave with the momentum $p$.
+:::
+
 ::: answer exr:sym-kick
 (a) $p$ becomes $p + q$, and the generator is $-\hat{x}$. (b) It passes the first test and fails the second one. (c) See the solution. (d) For $qb = nh$ with a whole number $n$. The smallest kick is $q = \qty{1.33e-24}{kg.m/s}$, for an electron $\qty{1.45e6}{m/s}$. (e) The crystal can change the momentum of an electron along the row only in steps of $h/b$.
 :::
@@ -150,6 +158,10 @@ Test it with $(1, 1)/\sqrt2$. It gives $(1, 0)$, as it must.
 (c) The mirror exchanges $k$ and $-k$, an electron that runs to the left and one that runs to the right. For $k = 0$ and $k = 3$ this is the same state, so these two levels stand alone.
 
 (d) Two electrons go into $-2A$ and four into $-A$. Together this makes $-8A$. A pair of atoms has the table with $-A$ beside the diagonal, and its lower level is $-A$. Two electrons in it have $-2A$, and three pairs have $-6A$. So the ring lies lower by $2A$. This is why chemists do not draw benzene with three double bonds that stay where they are.
+:::
+
+::: hint exr:sym-flux
+For (b), use that $\lvert k\rangle$ is a state of $\hat{R}$ with a known number. For (c), look at the slopes of the two curves at $\varphi = 0$.
 :::
 
 ::: answer exr:sym-flux
@@ -204,6 +216,10 @@ Test it with $(1, 1)/\sqrt2$. It gives $(1, 0)$, as it must.
 (b) $\hat{x}$ is a sum of one step up and one step down the ladder. $\hat{x}^2$ makes at most two steps. From 4 it reaches 2, 4 and 6, and never 0.
 
 (c) The new force is also the same on both sides, so its states are even or odd in turn. The zeros by parity stay zeros. But there is no ladder of equal steps any more, and the bracket in (b) need not be zero now.
+:::
+
+::: hint exr:sym-four-wells
+The mirror exchanges the wells 1 and 4, and the wells 2 and 3. For (b), let $\hat{H}$ act on each of your four basis states.
 :::
 
 ::: answer exr:sym-four-wells
