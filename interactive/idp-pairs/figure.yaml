@@ -1,4 +1,4 @@
-# Q2, chapter 10, fig:idp-two-ways. Pairs of falling atoms on a detector, with the time of the fall 0.308 s. l is the width in mm,
+# Q2, chapter 10, fig:idp-two-ways. Pairs of falling atoms on a detector, with the time of the fall 0.358 s. l is the width in mm,
 # c the number of pairs in the first of 20 bars (0 to 0.15 mm), e the number that chance gives there.
 inputs:
   - key: k
@@ -22,9 +22,9 @@ inputs:
       en: "Size of the cloud, in µm"
       vi: "Kích thước của đám khí, tính bằng µm"
     min: 4
-    max: 16
+    max: 20
     step: 1
-    start: 8
+    start: 12
   - key: g
     label:
       en: "Number of pairs, step 1 (200) to 8 (25600)"
@@ -32,7 +32,7 @@ inputs:
     min: 1
     max: 8
     step: 1
-    start: 5
+    start: 6
 readout:
   - key: l
     label:
@@ -64,18 +64,18 @@ say:
     vi: "Fermion tránh nhau. Ở gần khoảng cách không hầu như chẳng có cặp nào."
 checks:
   - in: {}
-    out: {l: 0.6112626984370737, c: 333, e: 160, say: bump}
-  - in: {k: -1}
-    out: {l: 0.6112626984370737, c: 3, e: 160, say: dip}
+    out: {l: 0.4736624373170399, c: 640, e: 320, say: bump}
+  - in: {k: -1, m: 3}
+    out: {l: 0.6315499164227198, c: 6, e: 320, say: dip}
   - in: {k: 0}
-    out: {l: 0.6112626984370737, c: 171, e: 160, say: none}
+    out: {l: 0.4736624373170399, c: 325, e: 320, say: none}
   - in: {g: 1}
-    out: {l: 0.6112626984370737, c: 17, e: 10, say: bump}
-  - in: {k: -1, m: 12, s: 16, g: 1}
-    out: {l: 0.10187711640617896, c: 3, e: 10, say: few}
+    out: {l: 0.4736624373170399, c: 17, e: 10, say: bump}
+  - in: {k: -1, m: 12, s: 20, g: 1}
+    out: {l: 0.09473248746340797, c: 4, e: 10, say: few}
   - in: {m: 3, s: 4, g: 8}
-    out: {l: 1.6300338624988633, c: 2525, e: 1280, say: bump}
-  - in: {m: 12, s: 16, g: 8}
-    out: {l: 0.10187711640617896, c: 1999, e: 1280, say: bump}
-  - in: {k: -1, m: 3, g: 6}
-    out: {l: 0.8150169312494316, c: 4, e: 320, say: dip}
+    out: {l: 1.8946497492681595, c: 2525, e: 1280, say: bump}
+  - in: {m: 12, s: 20, g: 8}
+    out: {l: 0.09473248746340797, c: 1965, e: 1280, say: bump}
+  - in: {k: -1, m: 3, g: 7}
+    out: {l: 0.6315499164227198, c: 11, e: 640, say: dip}

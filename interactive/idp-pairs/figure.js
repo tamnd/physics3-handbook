@@ -1,8 +1,8 @@
-/* Q2, chapter 10, fig:idp-two-ways. Pairs of atoms fall for 0.308 s from a cloud with the rms size s and land with the
+/* Q2, chapter 10, fig:idp-two-ways. Pairs of atoms fall for 0.358 s from a cloud with the rms size s and land with the
    vertical distance d. There are 1 + k exp(-(d/l)^2) times as many as by chance, l = hbar t / (m s), k = 1 for bosons,
    -1 for fermions, 0 for atoms that differ. The number of pairs by chance is 100 times 2^g on 0 to 3 mm. */
 phbFigure("idp-pairs", (function () {
-  var W = 440, HT = 214, NB = 20, DM = 3, C = 1.054572e-34 * 0.308 / 1.660539e-27 * 1e9;
+  var W = 440, HT = 214, NB = 20, DM = 3, C = 1.054572e-34 * 0.358 / 1.660539e-27 * 1e9;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';

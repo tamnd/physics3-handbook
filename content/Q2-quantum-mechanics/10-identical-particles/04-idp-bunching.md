@@ -25,13 +25,13 @@ Without the last term this is the result for two particles that differ. The last
 ::: example ex:idp-box-distance (How far apart in a box?)
 Two particles are in a box of the length $L$, one in $\psi_1$ and one in $\psi_2$. Find the root of the mean squared distance for two particles that differ, for bosons, and for fermions with the same spin.
 
-*Numbers for the box.* The mean place is $\frac12L$ in both states. The mean of the square is $\langle x^2\rangle_n = L^2\,\bigl(\frac13 - \frac{1}{2n^2\pi^2}\bigr)$. This gives $0.2827\,L^2$ and $0.3207\,L^2$. The integral of $\psi_1\,x\,\psi_2$ is $-16L/9\pi^2 = -0.1801\,L$, so $|x_{12}|^2 = 0.0324\,L^2$.
+*Numbers for the box.* The mean place is $\frac12L$ in both states. The mean of the square is $\langle x^2\rangle_n = L^2\,\bigl(\frac13 - \frac{1}{2n^2\pi^2}\bigr)$. This gives $0.28267\,L^2$ and $0.32067\,L^2$. The integral of $\psi_1\,x\,\psi_2$ is $-16L/9\pi^2 = -0.1801\,L$, so $2\,|x_{12}|^2 = 0.06489\,L^2$.
 
-*Particles that differ.* $0.2827 + 0.3207 - 2 \times 0.25 = 0.1033$. The root is $0.321\,L$.
+*Particles that differ.* $0.28267 + 0.32067 - 2 \times 0.25 = 0.10334$. The root is $0.321\,L$.
 
-*Bosons.* $0.1033 - 0.0649 = 0.0385$. The root is $0.196\,L$.
+*Bosons.* $0.10334 - 0.06489 = 0.03845$. The root is $0.196\,L$.
 
-*Fermions.* $0.1033 + 0.0649 = 0.1682$. The root is $0.410\,L$.
+*Fermions.* $0.10334 + 0.06489 = 0.16823$. The root is $0.410\,L$.
 
 *Read it.* Fermions are about twice as far apart as bosons. The three pairs have the same energy, $E_1 + E_2$, and the density of a single particle is the same too.
 :::
