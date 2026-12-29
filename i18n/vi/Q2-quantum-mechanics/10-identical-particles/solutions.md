@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/10-identical-particles/solutions.md
-source_hash: "79d2bb39"
+source_hash: "953d6ee4"
 translator: agent
 reviewed_by: ""
 ---
@@ -288,6 +288,10 @@ Dùng các bước của @der:idp-pairs. Vị trí xuất phát bây giờ là m
 (d) Electron ở 2s phần lớn ở phía ngoài electron kia, nên nó thấy một điện tích gần 1 chứ không phải 2. Hàm đúng rộng gần gấp đôi. Trong hàm hẹp, electron ấy đến quá gần electron bên trong. Điều này làm cho cả $J$ và $K$ quá lớn.
 :::
 
+::: hint exr:idp-hydrogen-gas
+Trạng thái toàn phần của hai proton phải đổi dấu. Với mỗi $l$, trước hết hãy xem phần không gian, rồi hỏi phần spin phải làm gì. Với câu (d), hãy nghĩ xem một va chạm phải lật được cái gì.
+:::
+
 ::: answer exr:idp-hydrogen-gas
 (a) Singlet đi với $l$ chẵn và triplet đi với $l$ lẻ. (b) 3 trên 1, nghiêng về triplet. (c) Singlet với $l = 0$. (d) Một spin phải xoay; bình chứa ấm lên từ bên trong. (e) $l$ chẵn đi với sáu trạng thái spin và $l$ lẻ đi với ba.
 :::
@@ -399,6 +403,10 @@ $$ \frac{3}{2E_\mathrm{F}^{3/2}}\int_0^{E_\mathrm{F}}E^{3/2}\,\mathrm{d}E = \fra
 (c) Áp suất thay đổi như $V^{-5/3}$, nên $-V\,\mathrm{d}p/\mathrm{d}V = \frac53p$. Với đồng, đó là $\frac53 \times \qty{3.83e10}{Pa} = \qty{6.4e10}{Pa}$.
 
 (d) Biển electron giải thích được cỡ của con số: gần một nửa, mà không phải chỉnh tham số nào. Phần còn lại đến từ các ion, khi những lớp đầy của chúng lấn vào nhau. Chúng đẩy nhau vì cùng một lí do, đó là dấu trừ.
+:::
+
+::: hint exr:idp-dwarf
+$n_\mathrm{e}$ là $N$ chia cho thể tích quả cầu. Năng lượng thấp nhất ở chỗ độ dốc của $A/R^2 - B/R$ bằng không. Với câu (d), hãy đi lại các câu (a) và (b), và ở mỗi bước hãy hỏi: khối lượng nào chuyển động, và khối lượng nào có trọng lượng?
 :::
 
 ::: answer exr:idp-dwarf
