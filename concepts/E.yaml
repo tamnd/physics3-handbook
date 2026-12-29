@@ -1350,6 +1350,42 @@
     vi: tốc độ biến thiên
   home: E2/05-operational-amplifiers/06-opa-real
   prerequisites: [operational-amplifier]
+- id: negative-feedback
+  term:
+    en: negative feedback
+    vi: hồi tiếp âm
+  home: E2/06-feedback-and-stability/01-fbk-loop
+  prerequisites: [golden-rules-of-op-amps]
+- id: loop-gain
+  term:
+    en: loop gain
+    vi: hệ số khuếch đại vòng
+  home: E2/06-feedback-and-stability/01-fbk-loop
+  prerequisites: [negative-feedback]
+- id: positive-feedback
+  term:
+    en: positive feedback
+    vi: hồi tiếp dương
+  home: E2/06-feedback-and-stability/02-fbk-stability
+  prerequisites: [loop-gain]
+- id: phase-margin
+  term:
+    en: phase margin
+    vi: độ dự trữ pha
+  home: E2/06-feedback-and-stability/02-fbk-stability
+  prerequisites: [loop-gain, bode-plot]
+- id: barkhausen-criterion
+  term:
+    en: Barkhausen criterion
+    vi: điều kiện Barkhausen
+  home: E2/06-feedback-and-stability/03-fbk-oscillators
+  prerequisites: [positive-feedback]
+- id: wien-bridge-oscillator
+  term:
+    en: Wien bridge oscillator
+    vi: mạch dao động cầu Wien
+  home: E2/06-feedback-and-stability/03-fbk-oscillators
+  prerequisites: [barkhausen-criterion, band-pass-filter]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).

@@ -1,0 +1,81 @@
+# E2, chapter 6, fig:fbk-howl. The loop gain of eq:fbk-howl, (k/d) B(f) exp(-2 pi i f d/c), with the band of the
+# chain (peak 2.5 kHz, Q = 1.5) and c = 343 m/s, as figs/E2/e2-06-howl.py and _e2_06.howl_loop. The reader sets the
+# distance d of the microphone from the speaker and the gain k at 1 m and the peak of the band. The delay, the winning
+# pitch (the allowed pitch with the largest loop gain), the size of the loop gain there and the spacing to the next
+# allowed pitch are read out. The start is the case of the text: 1.0 m, k = 1.05, 2407 Hz with 1.043.
+inputs:
+  - key: d
+    label:
+      en: "Distance from the microphone to the speaker, <var>d</var> (m)"
+      vi: "Khoảng cách từ micrô tới loa, <var>d</var> (m)"
+    min: 0.25
+    max: 2.5
+    step: 0.05
+    start: 1.0
+  - key: k
+    label:
+      en: "Gain of the loop at 1 m and at the peak of the band, <var>K</var>"
+      vi: "Hệ số khuếch đại của vòng ở 1 m và ở đỉnh của dải, <var>K</var>"
+    min: 0.5
+    max: 1.5
+    step: 0.05
+    start: 1.05
+readout:
+  - key: tau
+    label:
+      en: "Delay of the sound, <var>τ</var>"
+      vi: "Thời gian trễ của âm, <var>τ</var>"
+    unit: "ms"
+    digits: 2
+  - key: fw
+    label:
+      en: "Pitch with the largest loop gain"
+      vi: "Cao độ có hệ số khuếch đại vòng lớn nhất"
+    unit: "Hz"
+    digits: 0
+  - key: lw
+    label:
+      en: "Loop gain there, |<var>L</var>|"
+      vi: "Hệ số khuếch đại vòng ở đó, |<var>L</var>|"
+    digits: 3
+  - key: sp
+    label:
+      en: "Spacing to the next allowed pitch"
+      vi: "Khoảng cách tới cao độ được phép kế tiếp"
+    unit: "Hz"
+    digits: 0
+say:
+  howl:
+    en: "At {fw} Hz the loop gain is {lw}, more than 1: each trip of {tau} ms makes the sound louder, and the hall howls."
+    vi: "Ở {fw} Hz hệ số khuếch đại vòng là {lw}, lớn hơn 1: mỗi lượt {tau} ms làm âm to thêm, và cả hội trường rú lên."
+  quiet:
+    en: "Even at {fw} Hz the loop gain is only {lw}, less than 1: every sound dies away after a few trips, and the hall stays quiet."
+    vi: "Ngay ở {fw} Hz hệ số khuếch đại vòng cũng chỉ là {lw}, nhỏ hơn 1: mọi âm tắt dần sau vài lượt, và hội trường vẫn yên."
+checks:
+  # the start, the case of the text: 2407 Hz with 1.043
+  - in: {}
+    out: {tau: 2.9154518950437316, fw: 2407.171824504966, lw: 1.0432965975795903, sp: 322.7246158457083, say: howl}
+  # ex:fbk-howl-pitch: 2717 Hz with 2.04
+  - in: {d: 0.5}
+    out: {tau: 1.4577259475218658, fw: 2717.2271681445936, lw: 2.0371779488947572, sp: 633.3035423642632, say: howl}
+  # 0.40 m: 2562 Hz
+  - in: {d: 0.4}
+    out: {tau: 1.1661807580174928, fw: 2562.4202819525954, lw: 2.617843673765561, sp: 769.57422463473, say: howl}
+  # the nearest: 2696 Hz with 4.10
+  - in: {d: 0.25}
+    out: {tau: 0.7288629737609329, fw: 2695.456694340867, lw: 4.096642935610829, sp: 1213.9873201135606, say: howl}
+  # 2.0 m: quiet, 0.52
+  - in: {d: 2}
+    out: {tau: 5.830903790087463, fw: 2570.236118443414, lw: 0.5231952409965123, sp: 166.51962093552447, say: quiet}
+  # k = 0.5 at 1.0 m: quiet
+  - in: {k: 0.5}
+    out: {tau: 2.9154518950437316, fw: 2407.171824504966, lw: 0.49680790360932864, sp: 322.7246158457083, say: quiet}
+  # the check: 4.37 ms
+  - in: {d: 1.5}
+    out: {tau: 4.373177842565598, fw: 2514.6935744984457, lw: 0.6998918457825252, sp: 219.7343327301396, say: quiet}
+  # the far end with the most gain
+  - in: {d: 2.5, k: 1.5}
+    out: {tau: 7.288629737609329, fw: 2470.3804494248598, lw: 0.5996168083244868, sp: 133.75857992874717, say: quiet}
+  # the nearest with the least gain
+  - in: {d: 0.25, k: 0.5}
+    out: {tau: 0.7288629737609329, fw: 2695.456694340867, lw: 1.9507823502908708, sp: 1213.9873201135606, say: howl}

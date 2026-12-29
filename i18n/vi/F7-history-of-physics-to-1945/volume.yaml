@@ -1,5 +1,5 @@
 source: content/F7-history-of-physics-to-1945/volume.yaml
-source_hash: "63d92372"
+source_hash: "50d46883"
 translator: agent
 reviewed_by: ""
 code: F7
@@ -9,8 +9,9 @@ description: >-
 slug: history-of-physics-to-1945
 level: undergraduate
 year: 2
-budget: 588
+budget: 594
 # The budget of the plan, docs/plan/volumes/F7.md: chapters of 494 pages and an apparatus of 94 pages, against the 400 pages of the roadmap. Q1 measured 679 pages against a roadmap of 450, so the plan starts from 32 to 38 pages a chapter. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+# Chapter 1 has 42 pages: its draft build after part 2 counted 42 pages, 6 more than the plan, for the nine more exercises with six figures and the lab of Section 6 (#390). The volume goes from 588 to 594.
 prerequisites: [S22]
 math3: []
 units: SI

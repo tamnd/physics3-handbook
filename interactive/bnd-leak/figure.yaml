@@ -1,0 +1,45 @@
+# E4, chapter 1, fig:bnd-leak. A field leaks into a slot of width w in a grounded plate and into a round hole of
+# the same diameter, a pipe of radius a = w/2. The reader sets w. On the centre line the field dies as e^(-pi z/w) in
+# the slot (eq:bnd-slot) and at least as e^(-2.405 z/a) in the pipe (eq:bnd-pipe), so it falls to 1/1000 at the depth
+# w ln 1000/pi in the slot and a ln 1000/2.405 in the pipe. At the start, w = 10 mm, it is the still picture
+# figs/E4/e4-01-leak.py: 22.0 mm and 14.4 mm.
+inputs:
+  - key: w
+    label:
+      en: "Width of the slot and diameter of the hole <var>w</var> (mm)"
+      vi: "Bề rộng khe và đường kính lỗ <var>w</var> (mm)"
+    min: 2
+    max: 20
+    step: 0.5
+    start: 10
+readout:
+  - key: slot
+    label:
+      en: "depth where the field falls to 1/1000, slot"
+      vi: "độ sâu để điện trường còn 1/1000, khe"
+    unit: "mm"
+    digits: 1
+  - key: pipe
+    label:
+      en: "the same, round hole"
+      vi: "cũng thế, lỗ tròn"
+    unit: "mm"
+    digits: 1
+say:
+  narrow:
+    en: "Computed from the first term of each sum. A narrow opening shields well: the field falls to 1/1000 at {slot} mm into the slot and {pipe} mm into the hole."
+    vi: "Tính từ số hạng đầu của mỗi chuỗi. Một khe hẹp che chắn tốt: vào sâu {slot} mm trong khe và {pipe} mm trong lỗ, điện trường đã giảm còn một phần nghìn."
+  mid:
+    en: "Computed from the first term of each sum. The depth where the field falls to 1/1000 grows in step with the width: {slot} mm in the slot, {pipe} mm in the round hole, where the wall closes round the field on all sides."
+    vi: "Tính từ số hạng đầu của mỗi chuỗi. Độ sâu để điện trường giảm còn một phần nghìn tăng tỉ lệ với bề rộng: {slot} mm trong khe, {pipe} mm trong lỗ tròn, nơi thành lỗ bao quanh điện trường từ mọi phía."
+  wide:
+    en: "Computed from the first term of each sum. A wide opening lets the field in far: it needs {slot} mm of slot or {pipe} mm of hole to fall to 1/1000, so a vent of this size in a thin wall shields little."
+    vi: "Tính từ số hạng đầu của mỗi chuỗi. Một khe rộng để điện trường lọt vào sâu: phải có {slot} mm chiều sâu khe hay {pipe} mm chiều sâu lỗ thì điện trường mới giảm còn một phần nghìn, nên một lỗ thông gió cỡ này trên một vách mỏng che chắn được rất ít."
+# w ln 1000/pi and (w/2) ln 1000/2.405 at 10, 2 and 20 mm (calc/movnums.py).
+checks:
+  - in: {w: 10}
+    out: {slot: 21.988067966382832, pipe: 14.36123758624145, say: mid}
+  - in: {w: 2}
+    out: {slot: 4.397613593276566, pipe: 2.8722475172482897, say: narrow}
+  - in: {w: 20}
+    out: {slot: 43.976135932765665, pipe: 28.7224751724829, say: wide}
