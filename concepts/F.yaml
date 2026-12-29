@@ -1580,3 +1580,15 @@
     en: [ensemble samplers]
   home: F6/05-markov-chain-monte-carlo/03-mcm-ensemble
   prerequisites: [metropolis-hastings-algorithm]
+- id: hamiltonian-monte-carlo
+  term:
+    en: Hamiltonian Monte Carlo
+    vi: Monte Carlo Hamilton
+  home: F6/05-markov-chain-monte-carlo/04-mcm-hamiltonian
+  prerequisites: [metropolis-hastings-algorithm]
+- id: gelman-rubin-statistic
+  term:
+    en: potential scale reduction
+    vi: hệ số giảm thang đo tiềm năng
+  home: F6/05-markov-chain-monte-carlo/05-mcm-convergence
+  prerequisites: [markov-chain-monte-carlo]

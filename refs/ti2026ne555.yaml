@@ -1,0 +1,12 @@
+key: ti2026ne555
+type: report
+authors: [Texas Instruments]
+last_names: [Texas Instruments]
+title: "xx555 precision timers, data sheet"
+publisher: Texas Instruments
+year: 2026
+number: SLFS022K
+url: "https://www.ti.com/lit/ds/symlink/ne555.pdf"
+accessed: 2026-12-29
+open: true
+note: "The data sheet of the NE555 and its relatives, first issued in September 1973 and revised in March 2026. For the NE555: a supply from 4.5 V to 16 V (18 V at most) and an output current of ±200 mA at most. At 5 V and 25 °C: a threshold level of 3.3 V (2.4 V to 4.2 V), a trigger level of 1.67 V (1.1 V to 2.2 V), a threshold current of 30 nA (250 nA at most), a discharge switch that holds 0.15 V (0.4 V at most) at 8 mA, a low output of 0.1 V at 5 mA (0.35 V at most), a high output of 3.3 V at 100 mA (2.75 V at least) and a supply current of 3 mA with the output low and 2 mA with it high. In the astable mode: a drift of 150 ppm/°C and 0.3 %/V of the supply, edges of 100 ns, the times t_H = 0.693 (R_A + R_B) C and t_L = 0.693 R_B C, the frequency 1.44/((R_A + 2 R_B) C), a largest R_A + R_B of about 3.4 MΩ at 5 V and 10 MΩ at 15 V, and frequencies up to about 100 kHz. It asks for 0.01 µF from the control pin to the ground and a bypass capacitor at the supply pin. E2 Chapter 6 uses its numbers."

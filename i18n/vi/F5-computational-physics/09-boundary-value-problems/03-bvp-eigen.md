@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Phương trình của thanh có một nguồn, là chân nóng, và lưới đã biến nó thành một hệ tuyến tính có một nghiệm. Phương trình Schrödinger @eq:bvp-schrodinger không có nguồn. Các nghiệm của nó bằng không, trừ ở các mức. Trên một lưới, nó trở thành bài toán giá trị riêng của một ma trận, bài toán của @sec:lin-eigen.
 
-## Ma trận của trừ đạo hàm bậc hai
+## Ma trận của đạo hàm bậc hai đổi dấu
 
 Bắt đầu với hộp @eq:bvp-box, viết dưới dạng $-\psi'' = \lambda\psi$ với $\psi(0) = \psi(1) = 0$. Các giá trị riêng của nó là $\lambda_k = (k\pi)^2$ và các hàm riêng là $\sin k\pi x$, với $k = 1, 2, 3$, v.v. Đặt $N$ điểm ở bên trong, $x_j = jh$ với $h = 1/(N + 1)$, để hai bức tường là các điểm 0 và $N + 1$, nơi $\psi = 0$. Sai phân bậc hai ở mỗi điểm trong cho
 $$ \frac{-\psi_{j-1} + 2\psi_j - \psi_{j+1}}{h^2} = \lambda\,\psi_j , \qquad 1 \le j \le N . $$ {#eq:bvp-box-grid}
