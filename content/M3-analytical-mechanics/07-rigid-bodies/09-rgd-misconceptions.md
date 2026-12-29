@@ -21,5 +21,5 @@ Every rigid body has three principal axes at right angles through any point. The
 :::
 
 ::: misconception mis:rgd-moon (The axis of the Earth wanders because of the Moon)
-The Moon and the Sun pull on the bulge of the Earth. Their torque turns the axis slowly in space, which is the precession and the nutation of the next chapter. The wandering of the pole across the ground is another motion. Its main part, with a period of about \qty{433}{days}, is the free wobble of @sec:rgd-free-top, which needs no torque. A second part, with a period of one year, comes from air and water that move with the seasons [@gross2015]. Neither of the two follows the month of the Moon.
+The Moon and the Sun pull on the bulge of the Earth. Their torque turns the axis slowly in space, which is the precession and the nutation of the next chapter. The wandering of the pole across the ground is another motion. Its main part, with a period of about 433 days, is the free wobble of @sec:rgd-free-top, which needs no torque. A second part, with a period of one year, comes from air and water that move with the seasons [@gross2015]. Neither of the two follows the month of the Moon.
 :::

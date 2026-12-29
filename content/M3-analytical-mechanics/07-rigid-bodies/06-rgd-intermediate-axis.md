@@ -50,7 +50,7 @@ The exact time follows from the elliptic functions of Jacobi [@landau1976, §37]
 
 $$ T \approx \frac{2}{\lambda}\ln\frac{4}{k'} , \qquad k' = \varepsilon\sqrt{\frac{I_3(I_3 - I_1)}{I_2(I_2 - I_1)}} , $$ {#eq:rgd-flip-time}
 
-where the start has a wobble $\varepsilon\Omega$ about axis 3 only. For the phone $k' = 1.267\,\varepsilon$. A wobble $\varepsilon\Omega$ about axis 1 alone gives $k' = \varepsilon\sqrt{I_1(I_3 - I_1)/\bigl(I_2(I_3 - I_2)\bigr)}$, which is $1.009\,\varepsilon$. A mix of the two can give a smaller $k'$, since their effects partly cancel. The opening toss, with one percent about each axis, has $k' = 0.00767$. Then @eq:rgd-flip-time gives $T = \qty{1.610}{s}$, the \qty{1.61}{s} of @fig:rgd-opening.
+where the start has a wobble $\varepsilon\Omega$ about axis 3 only. For the phone $k' = 1.267\,\varepsilon$. A wobble $\varepsilon\Omega$ about axis 1 only gives $k' = \varepsilon\sqrt{I_1(I_3 - I_1)/\bigl(I_2(I_3 - I_2)\bigr)}$, which is $1.009\,\varepsilon$. A mix of the two can give a smaller $k'$, since their effects partly cancel. The opening toss, with one percent about each axis, has $k' = 0.00767$. Then @eq:rgd-flip-time gives $T = \qty{1.610}{s}$, the \qty{1.61}{s} of @fig:rgd-opening.
 
 ::: figure fig:rgd-flip {fig=m3-07-flip width=0.8}
 The time between two flips of the phone spun at \qty{10}{rad/s} about axis 2, against the start wobble $\varepsilon$. The solid lines are exact, for a wobble about axis 3 and about axis 1. The dashed line is @eq:rgd-flip-time. Each tenfold drop in $\varepsilon$ adds the same \qty{0.59}{s}.

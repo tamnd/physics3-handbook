@@ -21,7 +21,7 @@ title: Summary
 - The time between two flips is $T \approx (2/\lambda)\ln(4/k')$. The opening toss has $k' = 0.00767$ and $T = \qty{1.610}{s}$. Each tenfold drop of the start wobble adds only \qty{0.59}{s}. A wing nut in space flips in the same way.
 - A free symmetric top with the moments $I$, $I$, $I_3$ wobbles in the body at $\Omega_\mathrm{b} = (I_3 - I)\,\omega_3/I$. In the room its axis goes round $\mathbf{L}$ at $\Omega_\mathrm{s} = L/I$, and $\mathbf{e}_3$, $\boldsymbol\omega$ and $\mathbf{L}$ stay in one plane.
 - The body cone rolls on the space cone along the line of $\boldsymbol\omega$, with $\tan\theta_\omega = (I_3/I)\tan\theta$. A plate spinning at \qty{12}{rad/s} with its axis $5.0^\circ$ from $\mathbf{L}$ wobbles at \qty{24.09}{rad/s} in the room.
-- A rigid Earth with $H = \num{3.273795e-3}$ would wobble every 304.5 sidereal days. The real wobble, found by Chandler in 1891, has a period of 433 days, because the Earth yields and its oceans move. It beats with a yearly circle every 6.4 years.
+- A rigid Earth with $H = 3.273795\times10^{-3}$ would wobble every 304.5 sidereal days. The real wobble, found by Chandler in 1891, has a period of 433 days, because the Earth yields and its oceans move. It beats with a yearly circle every 6.4 years.
 - A phone records a flip only if the flip comes within the flight and the gyroscope does not clip. That needs a spin of 20 to \qty{30}{rad/s} and a rise of about half a metre. The sums $g_\pm = \omega_z \pm c\,\omega_y$ grow and shrink as $\mathrm{e}^{\pm\lambda t}$, and their product stays the same.
 
 ## Symbols

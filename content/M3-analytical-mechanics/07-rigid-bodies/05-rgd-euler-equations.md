@@ -24,7 +24,7 @@ Use the principal axes as the body axes. Then $L_i = I_i\omega_i$, and the momen
 
 $$ I_1\dot\omega_1 = (I_2 - I_3)\,\omega_2\omega_3 + \tau_1 , \qquad I_2\dot\omega_2 = (I_3 - I_1)\,\omega_3\omega_1 + \tau_2 , \qquad I_3\dot\omega_3 = (I_1 - I_2)\,\omega_1\omega_2 + \tau_3 . $$ {#eq:rgd-euler}
 
-These are **Euler's equations** of a rigid body [@euler1765]. Each one ties the change of one part of the spin to the product of the other two. The products are what make a body tumble. For a ball or a cube all three moments are equal, and the products drop out. Then $I\dot{\boldsymbol\omega} = \boldsymbol\tau$, just as for a wheel on a fixed axle. A body with three different moments behaves quite differently, even with no torque at all.
+These are **Euler's equations** of a rigid body [@euler1765]. Each one ties the change of one part of the spin to the product of the other two. The products are what make a body tumble. For a ball or a cube all three moments are equal, and the products drop out. Then $I\dot{\boldsymbol\omega} = \boldsymbol\tau$, just as for a wheel on a fixed axle. A body with three different moments behaves differently, even with no torque at all.
 
 The torque in @eq:rgd-euler is written in body axes too. Gravity on a thrown body gives no torque about the centre of mass, so the equations hold with $\boldsymbol\tau = \mathbf{0}$ for the whole flight. In other body axes, not the principal ones, the products of inertia add more terms. That is why the principal axes are worth the work of @sec:rgd-principal-axes. Chapter 8 gets the same equations from the Lagrangian, with three angles as coordinates.
 

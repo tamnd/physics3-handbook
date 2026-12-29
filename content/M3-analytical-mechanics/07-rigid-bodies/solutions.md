@@ -272,9 +272,9 @@ $$ \Omega_\mathrm{s} = \frac{L}{I} = \frac{0.60\,\omega_3}{\cos 4.0^\circ} = \qt
 (a) The two circles come back into step when one has made one turn more than the other:
 $$ \frac{1}{1/365.25 - 1/433}\ \text{days} = 2334\ \text{days} = 6.39\ \text{years} . $$
 
-(b) In step the radii add, to \qty{204.8}{mas}. Out of step they almost cancel, to \qty{0.2}{mas}. On the ground $1''$ is \qty{30.9}{m}, so \qty{1}{mas} is \qty{30.9}{mm}. The pole swings between about \qty{6}{mm} and \qty{6.3}{m} from its mean place.
+(b) In step the radii add, to 204.8 mas. Out of step they almost cancel, to 0.2 mas. On the ground $1''$ is \qty{30.9}{m}, so 1 mas is \qty{30.9}{mm}. The pole swings between about \qty{6}{mm} and \qty{6.3}{m} from its mean place.
 
-(c) Now the distances are $99.8 - 34.3 = \qty{65.5}{mas}$ and $99.8 + 34.3 = \qty{134.1}{mas}$, or 2.0 and \qty{4.1}{m}. The yearly circle is now three times the free one, so the two can never cancel.
+(c) Now the distances are $99.8 - 34.3 = 65.5 mas$ and $99.8 + 34.3 = 134.1 mas$, or 2.0 and \qty{4.1}{m}. The yearly circle is now three times the free one, so the two can never cancel.
 :::
 
 ::: answer exr:rgd-lab-plan

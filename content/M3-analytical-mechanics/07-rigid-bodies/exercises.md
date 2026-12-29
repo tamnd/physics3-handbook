@@ -81,7 +81,7 @@ A rugby ball thrown in a spiral is a long symmetric top with $I_3 = 0.60\,I$. It
 :::
 
 ::: exercise exr:rgd-earth-beat {level=2 kind=data}
-Use the data set `iers-eop` of @fig:rgd-chandler. (a) The free circle of the pole has the period 433 days, and the yearly circle 365.25 days. Show that they come back into step every 6.4 years. (b) A fit to the years 2000 to 2014 gives the radii \qty{102.5}{mas} for the free circle and \qty{102.3}{mas} for the yearly one. Between which distances from its mean place does the pole swing? Give them in metres on the ground. (c) A fit to 2015 to 2026 gives \qty{34.3}{mas} and \qty{99.8}{mas}. Find the same two distances. Why does the path no longer shrink to a point?
+Use the data set `iers-eop` of @fig:rgd-chandler. (a) The free circle of the pole has the period 433 days, and the yearly circle 365.25 days. Show that they come back into step every 6.4 years. (b) A fit to the years 2000 to 2014 gives the radii 102.5 mas for the free circle and 102.3 mas for the yearly one. Between which distances from its mean place does the pole swing? Give them in metres on the ground. (c) A fit to 2015 to 2026 gives 34.3 mas and 99.8 mas. Find the same two distances. Why does the path no longer shrink to a point?
 :::
 
 ::: exercise exr:rgd-lab-plan {level=2 kind=estimation}

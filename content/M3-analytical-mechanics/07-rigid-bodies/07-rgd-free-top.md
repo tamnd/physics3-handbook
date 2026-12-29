@@ -2,7 +2,7 @@
 title: The free symmetric top
 ---
 
-A coin, a plate, a thrown frisbee and the Earth have two equal moments. Such a body is a symmetric top. With $I_1 = I_2$, Euler's equations can be solved by hand, and the solution is a steady wobble. This section finds its rate, in the body and in the room. It then compares the rate for the Earth with the wobble that the pole really makes.
+A coin, a plate, a thrown frisbee and the Earth have two equal moments. Such a body is a symmetric top. With $I_1 = I_2$, Euler's equations can be solved by hand, and the solution is a steady wobble. This section finds its rate, in the body and in the room. It then compares the rate for the Earth with the wobble that the pole makes.
 
 ## Two equal moments
 
@@ -44,11 +44,11 @@ Seen from the room, the rim of the plate goes up and down about twice for each t
 
 ## The free wobble of the Earth
 
-The Earth is a flat symmetric top. Its moment about the axis exceeds the others by a small share, $H = (I_3 - I)/I_3 = \num{3.273795e-3}$ [@petit2010]. If its axis of figure is a little off from its axis of turning, the axis of turning wanders round the axis of figure, as @eq:rgd-body-wobble says. We live on the body, so we see this wobble in the body. Its period is
+The Earth is a flat symmetric top. Its moment about the axis exceeds the others by a small share, $H = (I_3 - I)/I_3 = 3.273795\times10^{-3}$ [@petit2010]. If its axis of figure is a little off from its axis of turning, the axis of turning wanders round the axis of figure, as @eq:rgd-body-wobble says. We live on the body, so we see this wobble in the body. Its period is
 
 $$ \frac{2\pi}{\Omega_\mathrm{b}} = \frac{I}{I_3 - I}\,\frac{2\pi}{\omega_3} = \frac{1 - H}{H}\ \text{sidereal days} = 304.5\ \text{sidereal days} , $$ {#eq:rgd-euler-period}
 
-which is \qty{303.6}{days}. Euler's theory of 1765 predicts such a wobble [@euler1765]. The pole of the turning would then move round the pole of the figure once in about ten months. The stars over an observatory would shift with it, and its latitude would change.
+which is 303.6 days. Euler's theory of 1765 predicts such a wobble [@euler1765]. The pole of the turning would then move round the pole of the figure once in about ten months. The stars over an observatory would shift with it, and its latitude would change.
 
 Through the nineteenth century astronomers looked for a period of ten months and found nothing. In 1891 Chandler looked at old records of latitude without a guess for the period. He found a wobble with a period of 427 days and a range of a few tenths of a second of arc [@chandler1891]. Newcomb explained the longer period a year later [@newcomb1892]. The Earth is not rigid. Its body yields a little to the turning, and the oceans move as well, and both slow the wobble.
 
