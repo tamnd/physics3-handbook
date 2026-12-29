@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/10-identical-particles/solutions.md
-source_hash: "276edade"
+source_hash: "79d2bb39"
 translator: agent
 reviewed_by: ""
 ---
@@ -257,7 +257,7 @@ Dùng các bước của @der:idp-pairs. Vị trí xuất phát bây giờ là m
 
 (b) Hai mức cách nhau $\qty{0.80}{eV}$. Đó là $0{,}80/(1{,}1 \times 10^{-4})$, tức là gấp khoảng 7000 lần.
 
-(c) Năng lượng thay đổi như $1/r^3$. Muốn được thêm thừa số 7000, khoảng cách phải co lại theo thừa số $\sqrt[3]{7000} = 19$, xuống còn $\qty{0.005}{nm}$. Đó là một phần mười bán kính Bohr. Phần lớn thời gian, hai electron ở xa nhau hơn thế nhiều. Vậy các nam châm nhỏ không giải thích được hai mức.
+(c) Năng lượng thay đổi như $1/r^3$. Muốn được thêm thừa số 7000, khoảng cách phải được chia cho $\sqrt[3]{7000} = 19$, chỉ còn $\qty{0.005}{nm}$. Đó là một phần mười bán kính Bohr. Phần lớn thời gian, hai electron ở xa nhau hơn thế nhiều. Vậy các nam châm nhỏ không giải thích được hai mức.
 :::
 
 ::: answer exr:idp-exchange-data
@@ -335,7 +335,7 @@ Dùng các bước của @der:idp-pairs. Vị trí xuất phát bây giờ là m
 :::
 
 ::: solution exr:idp-inner-charge
-(a) Với điện tích 1, phần nằm trong $\rho = r/a_0$ là $1 - (1 + 2\rho + 2\rho^2)e^{-2\rho}$, theo @eq:hyd-share. Trạng thái với $\zeta$ hẹp hơn theo thừa số $\zeta$. Vậy hãy đặt $\zeta\rho$ vào chỗ của $\rho$ và viết $x = 2\zeta\rho$. Khi đó $2(\zeta\rho)^2 = \frac12x^2$. Hai electron che hai lần phần này, và lúc đầu có ba điện tích.
+(a) Với điện tích 1, phần nằm trong $\rho = r/a_0$ là $1 - (1 + 2\rho + 2\rho^2)e^{-2\rho}$, theo @eq:hyd-share. Trạng thái với $\zeta$ chỉ rộng bằng $1/\zeta$. Vậy hãy đặt $\zeta\rho$ vào chỗ của $\rho$ và viết $x = 2\zeta\rho$. Khi đó $2(\zeta\rho)^2 = \frac12x^2$. Hai electron che hai lần phần này, và lúc đầu có ba điện tích.
 
 (b) Với $r = 0{,}2\,a_0$: $x = 1{,}08$, $e^{-x} = 0{,}341$, và dấu ngoặc là $1 - 0{,}341 \times 2{,}66 = 0{,}095$. Vậy $Q = 2{,}81\,e$. Với $r = 0{,}5\,a_0$: $x = 2{,}69$, dấu ngoặc là 0,504, và $Q = 1{,}99\,e$. Với $r = 1{,}0\,a_0$: $x = 5{,}38$, dấu ngoặc là 0,904, và $Q = 1{,}19\,e$.
 
