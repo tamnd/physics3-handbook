@@ -1,0 +1,13 @@
+# The labels of figs/B2/b2-04-cooling.py in Vietnamese.
+'river': 'sông'
+'condenser': 'bình ngưng'
+'1.24 GW': '1,24 GW'
+'8 K warmer': 'ấm hơn 8 K'
+'once through': 'một lượt'
+'0.5 t/s evaporates': '0,5 t/s bay hơi'
+'warm': 'ấm'
+'cool': 'mát'
+'make-up': 'nước bù'
+'cooling tower': 'tháp giải nhiệt'
+? 'Two sketches. Left, once through: a river runs along the bottom from left to right. A pipe takes river water up into a box, the condenser, labelled 1.24 GW, and a second pipe returns it to the river further on. The intake is labelled 37 t/s and the outlet 8 K warmer. Right, a cooling tower: a condenser on the left sends warm water into a tall tower with curved sides; cool water runs from the pond at its foot back to the condenser. A grey arrow rises out of the top of the tower, labelled 0.5 t/s evaporates, and an arrow into the pond is labelled make-up water.'
+: 'Hai hình phác. Bên trái, làm mát một lượt: một dòng sông chạy dọc phía dưới từ trái sang phải. Một ống đưa nước sông lên một hộp, bình ngưng, ghi 1,24 GW, và một ống thứ hai trả nước về sông ở xa hơn. Chỗ lấy nước ghi 37 t/s và chỗ xả ghi ấm hơn 8 K. Bên phải, một tháp giải nhiệt: một bình ngưng ở bên trái đưa nước ấm vào một tháp cao có thành cong; nước mát chảy từ bể ở chân tháp về bình ngưng. Một mũi tên xám đi lên khỏi đỉnh tháp, ghi 0,5 t/s bay hơi, và một mũi tên vào bể ghi nước bù.'

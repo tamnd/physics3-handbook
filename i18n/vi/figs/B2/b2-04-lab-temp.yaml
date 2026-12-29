@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-04-lab-temp.py in Vietnamese.
+'January': 'tháng Một'
+'June': 'tháng Sáu'
+? 'Two scatter plots, one above the other, against the temperature of the air from 0 to 45 degrees Celsius. Top: the gross load, from 248 to 268 megawatts. The January dots lie between 3 and 22 degrees, most near 256 to 259 megawatts, with one at 266; the June dots lie between 26 and 39 degrees, most near 250 to 255. A straight line falls gently from 259 at 0 degrees to 250 at 45. Bottom: the efficiency, from 0.45 to 0.48, with a line that falls from 0.467 to 0.460.'
+: 'Hai đồ thị chấm, cái này trên cái kia, theo nhiệt độ không khí từ 0 đến 45 độ C. Trên: tải thô, từ 248 đến 268 megaoát. Các chấm tháng Một nằm giữa 3 và 22 độ, phần lớn gần 256 đến 259 megaoát, với một chấm ở 266; các chấm tháng Sáu nằm giữa 26 và 39 độ, phần lớn gần 250 đến 255. Một đường thẳng đi xuống thoai thoải từ 259 ở 0 độ tới 250 ở 45. Dưới: hiệu suất, từ 0,45 đến 0,48, với một đường thẳng đi xuống từ 0,467 tới 0,460.'

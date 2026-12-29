@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-13-ex-band.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'The probability that the start state is still there against the time from 0 to 28 nanoseconds. The curve falls from 1 to 0.37 at 2.1 and is close to zero from 10 to 20.7. Then it rises to about 0.55 at 25.': 'Xác suất để trạng thái đầu vẫn còn đó, theo thời gian từ 0 đến 28 nanogiây. Đường cong giảm từ 1 xuống 0,37 tại 2,1 và ở gần không từ 10 đến 20,7. Rồi nó lên khoảng 0,55 tại 25.'

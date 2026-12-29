@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-04-lab-load.py in Vietnamese.
+'coal unit': 'tổ máy than'
+'combined cycle': 'chu trình hỗn hợp'
+? 'Two scatter plots of the efficiency of each hour, from 0.25 to 0.50, against the gross load in megawatts. Left, the coal unit: 336 dots from about 150 to 420 megawatts, rising from about 0.345 at the left to about 0.38 at the right, along a gently rising curve; a few dots lie apart, from 0.31 to 0.44. Right, the combined cycle: dots from about 160 to 265 megawatts, rising from about 0.44 to 0.465 along a rising curve, and five open dots between 105 and 145 megawatts, low, from 0.27 to 0.38.'
+: 'Hai đồ thị chấm của hiệu suất từng giờ, từ 0,25 đến 0,50, theo tải thô tính bằng megaoát. Bên trái, tổ máy than: 336 chấm từ khoảng 150 đến 420 megaoát, tăng từ khoảng 0,345 ở bên trái tới khoảng 0,38 ở bên phải, theo một đường cong đi lên thoai thoải; vài chấm nằm tách ra, từ 0,31 đến 0,44. Bên phải, chu trình hỗn hợp: các chấm từ khoảng 160 đến 265 megaoát, tăng từ khoảng 0,44 tới 0,465 theo một đường cong đi lên, và năm chấm rỗng giữa 105 và 145 megaoát, thấp, từ 0,27 đến 0,38.'

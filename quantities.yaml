@@ -9056,6 +9056,36 @@
   dim: T
   unit: s
   home: E2/06-feedback-and-stability
+- symbol: 'S_V'
+  name: one-sided spectral density of a noise voltage
+  dim: M^2 L^4 T^-5 I^-2
+  unit: V^2/Hz
+  home: E2/07-noise
+- symbol: 'S_I'
+  name: one-sided spectral density of a noise current
+  dim: T I^2
+  unit: A^2/Hz
+  home: E2/07-noise
+- symbol: '\Delta f'
+  name: bandwidth of a measurement of noise
+  dim: T^-1
+  unit: Hz
+  home: E2/07-noise
+- symbol: 'B_\mathrm{n}'
+  name: noise bandwidth of a filter
+  dim: T^-1
+  unit: Hz
+  home: E2/07-noise
+- symbol: 'S_\mathrm{w}'
+  name: white part of a spectral density with 1/f noise
+  dim: M^2 L^4 T^-5 I^-2
+  unit: V^2/Hz
+  home: E2/07-noise
+- symbol: 'f_\mathrm{c}'
+  name: corner frequency of 1/f noise
+  dim: T^-1
+  unit: Hz
+  home: E2/07-noise
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T

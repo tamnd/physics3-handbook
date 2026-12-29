@@ -1,0 +1,12 @@
+# The labels of figs/E3/e3-13-lab-setup.py in Vietnamese.
+'lamp': 'đèn'
+'slit': 'khe'
+'tube': 'ống'
+'lens': 'mắt kính'
+'card, hole 12 mm': 'bìa, lỗ 12 mm'
+'prism': 'lăng kính'
+'thin book': 'sách mỏng'
+'ruler': 'thước kẻ'
+'position 1': 'vị trí 1'
+'position 2': 'vị trí 2'
+'A view from above of the water prism lab, not to scale. At the left a lamp shines into a slit at the far end of a tube; the light spreads in a pale fan to a lens at the near end, 333 millimetres from the slit, and a card with a hole 12 millimetres across closes that end. A thin parallel beam leaves the hole along the axis. It enters a triangular prism of water standing on a thin book, crosses it parallel to the base and leaves bent towards the base. A dashed line shows the straight path the beam takes without the prism. Further on, a ruler lies across both paths, square to a line 12 degrees off the axis of the tube. A phone stands against it at position 1, where the straight beam enters its camera, and again at position 2, where the bent beam does. An arc marks the deviation delta m between the two beams, about 24 degrees, and a small arc at position 1 marks the 12 degrees between the axis and the line of sight of the phone.': 'Hình nhìn từ trên xuống của bài thí nghiệm lăng kính nước, không theo tỉ lệ. Bên trái, một ngọn đèn chiếu vào một khe ở đầu xa của một ống; ánh sáng tỏa thành một hình quạt nhạt đến mắt kính ở đầu gần, cách khe 333 milimét, và một tấm bìa có lỗ rộng 12 milimét đậy đầu đó. Một chùm sáng song song mảnh ra khỏi lỗ dọc theo trục. Nó đi vào một lăng kính nước tam giác đặt trên một cuốn sách mỏng, đi qua lăng kính song song với đáy và ló ra, lệch về phía đáy. Một đường nét đứt chỉ đường thẳng mà chùm sáng đi khi không có lăng kính. Xa hơn, một thước kẻ nằm ngang qua cả hai đường, vuông góc với một đường lệch 12 độ so với trục của ống. Một điện thoại dựng sát thước ở vị trí 1, nơi chùm sáng thẳng đi vào camera của nó, và một lần nữa ở vị trí 2, nơi chùm sáng bị lệch đi vào. Một cung đánh dấu góc lệch delta m giữa hai chùm sáng, khoảng 24 độ, và một cung nhỏ ở vị trí 1 đánh dấu góc 12 độ giữa trục và hướng nhìn của điện thoại.'
