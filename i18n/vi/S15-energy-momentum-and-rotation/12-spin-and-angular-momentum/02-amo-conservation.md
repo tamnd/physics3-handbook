@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Vận động viên nhảy cầu rời ván nhún, thân thẳng và quay chậm. Trên không, vận động viên kéo hai đầu gối lên sát ngực và quay hai, ba vòng trong chớp mắt. Rồi vận động viên duỗi người ra và lao xuống nước thẳng người, gần như không còn quay. Trên không, nếu bỏ qua không khí, ngoại lực duy nhất là trọng lượng. Trọng lượng đặt tại trọng tâm, cũng là khối tâm, @sec:cmo-balance. Vậy nó không gây ra mômen lực nào đối với trục đi qua điểm đó. Làm sao một vật đang ở trên không lại thay đổi được tốc độ quay của mình?
+Vận động viên nhảy cầu rời ván nhún, thân thẳng và quay chậm. Trên không, vận động viên kéo hai đầu gối lên sát ngực và quay nhanh. Rồi vận động viên duỗi người ra và lao xuống nước thẳng người, gần như không còn quay. Trên không, nếu bỏ qua không khí, ngoại lực duy nhất là trọng lượng. Trọng lượng đặt tại trọng tâm, cũng là khối tâm, @sec:cmo-balance. Vậy nó không gây ra mômen lực nào đối với trục đi qua điểm đó. Làm sao một vật đang ở trên không lại thay đổi được tốc độ quay của mình?
 
 ## Khi không có mômen lực từ bên ngoài
 

@@ -2,7 +2,7 @@
 title: Conservation
 ---
 
-A diver leaves the board with a slow turn and the body straight. In the air, the diver pulls the knees to the chest and turns two or three times in a moment. Then the diver opens out again and enters the water straight, with almost no turn. In the air, the only outside force is the weight, if we leave out the air. The weight acts at the centre of gravity, which is the centre of mass, @sec:cmo-balance. So it gives no torque about an axis through that point. How can a body in the air change the rate of its turn?
+A diver leaves the board with a slow turn and the body straight. In the air, the diver pulls the knees to the chest and turns fast. Then the diver opens out again and enters the water straight, with almost no turn. In the air, the only outside force is the weight, if we leave out the air. The weight acts at the centre of gravity, which is the centre of mass, @sec:cmo-balance. So it gives no torque about an axis through that point. How can a body in the air change the rate of its turn?
 
 ## When no outside torque acts
 

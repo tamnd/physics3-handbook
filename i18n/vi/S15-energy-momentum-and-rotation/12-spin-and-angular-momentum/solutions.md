@@ -125,7 +125,7 @@ $$ \omega_2 = \frac{\qty{0.24}{kg m^2/s}}{\qty{0.100}{kg m^2}} = \qty{2.4}{rad/s
 :::
 
 ::: solution exr:amo-powers
-(a) \qty{5.85e33}{kg m^2/s} nằm giữa $10^{33}$ và $10^{34}$. Chữ số đầu tiên của nó lớn hơn 3, nên trên thang lũy thừa của mười, nó gần $10^{34}$ hơn.
+(a) \qty{5.85e33}{kg m^2/s} nằm giữa $10^{33}$ và $10^{34}$. Trên thang lũy thừa của mười, điểm chính giữa hai số này là $\sqrt{10} \times 10^{33} = 3{,}16 \times 10^{33}$. Số đã cho lớn hơn điểm đó, nên nó gần $10^{34}$ hơn.
 
 (b) Bánh xe có $I = \frac{1}{2} \times \qty{20}{kg} \times (\qty{0.30}{m})^2 = \qty{0.90}{kg m^2}$, theo @tbl:moi-shapes. Bánh xe lăn, nên $\omega = v/r = \qty{25}{m/s}/\qty{0.30}{m} = \qty{83}{rad/s}$ theo @eq:moi-rolling, và $L = I\omega = \qty{0.90}{kg m^2} \times \qty{83}{rad/s} = \qty{75}{kg m^2/s}$, khoảng $10^2$ kg m²/s.
 

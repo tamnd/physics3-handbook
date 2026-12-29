@@ -59,7 +59,7 @@ readout:
   - key: f
     label:
       en: "Factor by which <var>I</var> fell from the arms out, 3.5 kg m²/<var>I</var>"
-      vi: "Số lần <var>I</var> giảm so với khi dang tay, 3,5 kg m²/<var>I</var>"
+      vi: "Tỉ số giữa <var>I</var> khi dang tay và <var>I</var> lúc này, 3,5 kg m²/<var>I</var>"
     unit: ""
     digits: 2
   - key: r
@@ -73,13 +73,13 @@ readout:
 say:
   out:
     en: "With the arms out, I = {I} kg m² and ω = {w} rad/s, {n} turn each second. Pull the arms in: I falls, ω grows by the same factor, and L stays {L} kg m²/s."
-    vi: "Khi dang tay, I = {I} kg m² và ω = {w} rad/s, tức {n} vòng mỗi giây. Hãy khép tay lại: I giảm, ω tăng lên đúng bấy nhiêu lần, còn L vẫn là {L} kg m²/s."
+    vi: "Khi dang tay, I = {I} kg m² và ω = {w} rad/s, tức {n} vòng mỗi giây. Hãy khép tay lại: I giảm, ω tăng lên gấp đúng bấy nhiêu lần, còn L vẫn là {L} kg m²/s."
   mid:
     en: "The arms came in part of the way: I fell by a factor of {f}, and ω grew by the same factor, to {w} rad/s. L stays {L} kg m²/s. K_rot is {K} J, more than with the arms out, because the arms did work. Let the arms out, and the spin slows."
-    vi: "Hai tay đã khép vào một phần: I giảm {f} lần, và ω tăng đúng {f} lần, lên {w} rad/s. L vẫn là {L} kg m²/s. K_rot bằng {K} J, lớn hơn khi dang tay, vì hai tay đã thực hiện công. Hãy dang tay ra, và vận động viên quay chậm lại."
+    vi: "Hai tay đã khép vào một phần: I chỉ còn 1/{f} so với lúc đầu, và ω tăng gấp {f} lần, lên {w} rad/s. L vẫn là {L} kg m²/s. K_rot bằng {K} J, lớn hơn khi dang tay, vì hai tay đã thực hiện công. Hãy dang tay ra, và vận động viên quay chậm lại."
   in:
     en: "With the arms in, I fell by a factor of {f}, so ω grew by the same factor, to {w} rad/s, {n} turns each second. L stays {L} kg m²/s. K_rot grew to {K} J, because the arms did work. Let the arms out, and the spin slows."
-    vi: "Khi khép tay, I giảm {f} lần, nên ω tăng đúng {f} lần, lên {w} rad/s, tức {n} vòng mỗi giây. L vẫn là {L} kg m²/s. K_rot tăng lên {K} J, vì hai tay đã thực hiện công. Hãy dang tay ra, và vận động viên quay chậm lại."
+    vi: "Khi khép tay, I chỉ còn 1/{f} so với lúc đầu, nên ω tăng gấp {f} lần, lên {w} rad/s, tức {n} vòng mỗi giây. L vẫn là {L} kg m²/s. K_rot tăng lên {K} J, vì hai tay đã thực hiện công. Hãy dang tay ra, và vận động viên quay chậm lại."
 checks:
   # the start, arms out, the still (a) and ex:amo-skater: 6.28 rad/s, 1.00 turn each second, L = 22.0, K = 69.1 J
   - in: {}

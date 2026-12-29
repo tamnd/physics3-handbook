@@ -72,7 +72,7 @@ Hành tinh chuyển động quanh Mặt Trời trên một đường elip. Keple
 Một hành tinh trên quỹ đạo elip quanh Mặt Trời, vẽ dẹt hơn nhiều so với quỹ đạo của Trái Đất. Hai phần diện tích tô bóng được quét trong những khoảng thời gian bằng nhau, và chúng bằng nhau. Hãy nhìn các mũi tên vận tốc ở điểm gần nhất và ở điểm xa nhất.
 :::
 
-Định luật này suy ra từ sự bảo toàn mômen động lượng. Lực hút của Mặt Trời hướng về Mặt Trời. Vì vậy đối với Mặt Trời, lực này không có cánh tay đòn và không có mômen lực, theo @eq:trq-torque. Lực hút của các hành tinh khác nhỏ. Vì vậy mômen động lượng của hành tinh đối với Mặt Trời, $L = m v r_\perp$ theo @eq:amo-point, không đổi.
+Định luật này suy ra từ sự bảo toàn mômen động lượng. Lực hút của Mặt Trời hướng về Mặt Trời. Vì vậy đối với Mặt Trời, lực này không có cánh tay đòn và không có mômen lực, theo @eq:trq-torque. Lực hút của các hành tinh khác nhỏ. Do đó mômen động lượng của hành tinh đối với Mặt Trời, $L = m v r_\perp$ theo @eq:amo-point, không đổi.
 
 Trong một khoảng thời gian ngắn $\Delta t$, đường nối từ Mặt Trời quét một tam giác mảnh có đáy $v\,\Delta t$ và chiều cao $r_\perp$. Diện tích của tam giác là $\frac{1}{2} r_\perp v\,\Delta t = L\,\Delta t/(2m)$, nên những khoảng thời gian bằng nhau cho những diện tích bằng nhau.
 

@@ -121,7 +121,7 @@ $$ \omega_2 = \frac{\qty{0.24}{kg m^2/s}}{\qty{0.100}{kg m^2}} = \qty{2.4}{rad/s
 :::
 
 ::: solution exr:amo-powers
-(a) \qty{5.85e33}{kg m^2/s} lies between $10^{33}$ and $10^{34}$. Its first figure is more than 3, so it is nearer to $10^{34}$ on a scale of powers of ten.
+(a) \qty{5.85e33}{kg m^2/s} lies between $10^{33}$ and $10^{34}$. On a scale of powers of ten, the point halfway between them is $\sqrt{10} \times 10^{33} = 3.16 \times 10^{33}$. The number lies above it, so it is nearer to $10^{34}$.
 
 (b) The wheel has $I = \frac{1}{2} \times \qty{20}{kg} \times (\qty{0.30}{m})^2 = \qty{0.90}{kg m^2}$, by @tbl:moi-shapes. It rolls, so $\omega = v/r = \qty{25}{m/s}/\qty{0.30}{m} = \qty{83}{rad/s}$ by @eq:moi-rolling, and $L = I\omega = \qty{0.90}{kg m^2} \times \qty{83}{rad/s} = \qty{75}{kg m^2/s}$, about $10^2$ kg m²/s.
 
