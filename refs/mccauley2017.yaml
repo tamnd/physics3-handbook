@@ -1,0 +1,10 @@
+key: mccauley2017
+type: web
+authors: [Thomas McCauley]
+title: Datasets derived from the Run2011A SingleElectron, SingleMu, DoubleElectron, and DoubleMu primary datasets
+publisher: CERN Open Data Portal
+year: 2017
+url: https://opendata.cern.ch/record/545
+accessed: 2026-12-29
+open: true
+note: Record 545 of the CERN Open Data Portal, released by the CMS Collaboration under CC0 1.0. Its file Dimuon_DoubleMu.csv holds 100 000 events of 2011 with two muons of opposite charge and an invariant mass between 0.3 and 300 GeV. The data set cms-dimuons of R1, used in Chapter 9 and its lab.

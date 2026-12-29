@@ -1,0 +1,7 @@
+# The labels of figs/F6/f6-04-intervals.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+'$\text{central}$': '$\text{trung tâm}$'
+'$\text{HPD}$': '$\text{HPD}$'
+'(a)~$k = 12$': '(a)~$k = 12$'
+'(b)~$k = 2,\ b = 4.2$': '(b)~$k = 2,\ b = 4.2$'
+'Two graphs. (a) A skewed density of mu from 0 to 30 with its peak near 12. Above it two horizontal bars: the upper from 6.9 to 21.0, the lower from 6.4 to 20.2. A dotted horizontal line joins the two points of the curve at 6.4 and 20.2, which stand at the same low height. (b) A density of the signal s from 0 to 10 that is highest at s = 0, at 0.63, and falls away to the right. The area under it from 0 to 4.14 is shaded, and a dashed vertical line stands at 2.10.': 'Hai đồ thị. (a) Một mật độ lệch của mu từ 0 đến 30 với đỉnh gần 12. Phía trên là hai thanh nằm ngang: thanh trên từ 6,9 đến 21,0, thanh dưới từ 6,4 đến 20,2. Một đường nằm ngang chấm chấm nối hai điểm của đường cong tại 6,4 và 20,2, hai điểm này ở cùng một độ cao thấp. (b) Một mật độ của tín hiệu s từ 0 đến 10, cao nhất tại s = 0, ở mức 0,63, rồi giảm dần về bên phải. Vùng dưới đường cong từ 0 đến 4,14 được tô đậm, và một đường thẳng đứng nét đứt đặt ở 2,10.'

@@ -1,0 +1,20 @@
+particle,mc_id,mass_GeV,mass_err_GeV,width_GeV,width_err_GeV,listing
+photon,22,0.E+00,0.0E+00,,,Gauge and Higgs bosons
+Z,23,9.11880E+01,2.0E-03,2.4955E+00,2.3E-03,Gauge and Higgs bosons
+W+,24,8.0369E+01,1.3E-02,2.08E+00,4.0E-02,Gauge and Higgs bosons
+electron,11,5.1099895000E-04,1.5E-13,,,Leptons
+muon,13,1.056583755E-01,2.3E-09,2.9959836E-19,3.0E-25,Leptons
+pi+,211,1.3957039E-01,1.8E-07,2.5284E-17,5.0E-21,Light unflavored mesons
+pi0,111,1.349768E-01,5.0E-07,7.81E-09,1.2E-10,Light unflavored mesons
+eta,221,5.47862E-01,1.7E-05,1.31E-06,5.0E-08,Light unflavored mesons
+rho(770),113,7.7526E-01,2.3E-04,1.474E-01,8.0E-04,Light unflavored mesons
+omega(782),223,7.8266E-01,1.3E-04,8.68E-03,1.3E-04,Light unflavored mesons
+phi(1020),333,1.019461E+00,1.6E-05,4.249E-03,1.3E-05,Light unflavored mesons
+K+,321,4.93677E-01,1.5E-05,5.317E-17,9.0E-20,Strange mesons
+J/psi(1S),443,3.096900E+00,6.0E-06,9.26E-05,1.7E-06,c c-bar mesons
+psi(2S),100443,3.686097E+00,1.1E-05,2.93E-04,9.0E-06,c c-bar mesons
+Upsilon(1S),553,9.46040E+00,1.0E-04,5.40E-05,1.3E-06,b b-bar mesons
+Upsilon(2S),100553,1.00234E+01,5.0E-04,3.20E-05,2.6E-06,b b-bar mesons
+Upsilon(3S),200553,1.03551E+01,5.0E-04,2.03E-05,1.9E-06,b b-bar mesons
+proton,2212,9.3827208816E-01,2.9E-10,,,N baryons
+neutron,2112,9.395654205E-01,5.0E-10,7.493E-28,4.0E-31,N baryons

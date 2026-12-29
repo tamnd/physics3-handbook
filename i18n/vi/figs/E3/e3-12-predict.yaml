@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-12-predict.py in Vietnamese.
+'sodium lamp': 'đèn natri'
+'slit': 'khe'
+'lens': 'thấu kính'
+'grating': 'cách tử'
+'card': 'tấm bìa'
+'camera': 'máy ảnh'
+'not to scale': 'không theo tỉ lệ'
+'A sketch from above, not to scale. A sodium lamp at the left lights a narrow slit. A lens makes the light a parallel beam that falls square on a grating. The first order leaves the grating at an angle, downwards to the right, into a camera, whose lens brings the beam to a point on the sensor. An inset shows what the camera records: two yellow peaks, the D2 line higher than the D1 line, with a dip between them. At the upper end of the grating, outside the beam, stands a grey card with a double arrow along the grating: it can slide across the grating and cover part of its lines.': 'Hình phác nhìn từ trên xuống, không theo tỉ lệ. Đèn natri ở bên trái chiếu sáng một khe hẹp. Thấu kính biến ánh sáng thành chùm song song chiếu vuông góc lên cách tử. Bậc 1 rời cách tử theo một góc, chếch xuống bên phải, vào máy ảnh; thấu kính của máy ảnh hội tụ chùm tia thành một điểm trên cảm biến. Hình lồng cho thấy ảnh máy ảnh ghi được: hai đỉnh vàng, vạch D2 cao hơn vạch D1, với chỗ trũng giữa chúng. Ở đầu trên của cách tử, ngoài chùm tia, có tấm bìa xám với mũi tên hai chiều dọc theo cách tử: tấm bìa có thể trượt ngang qua cách tử và che một phần các vạch.'

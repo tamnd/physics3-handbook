@@ -51,3 +51,31 @@ A proton of \qty{6.8}{TeV} goes round the ring of the Large Hadron Collider, \qt
 ::: exercise exr:emc-sn1987a {level=3 kind=estimation}
 The supernova SN 1987A, 168 000 light years away, sent out a burst of neutrinos. The detectors Kamiokande II and IMB caught 19 of them within 13 seconds, with energies between 7.5 and 40 MeV [@hirata1987; @bionta1987]. (a) A neutrino of mass $m$ and energy $E \gg mc^2$ arrives later than light by the time $t\,(1 - \beta_u)$, where $t$ is the time light takes. Find the delay for $mc^2 = \qty{1}{eV}$ and $E = \qty{10}{MeV}$. (b) If the neutrinos left at one moment, what mass would spread the arrivals of neutrinos of 10 and 20 MeV over 13 seconds? (c) What does this say about the mass of the neutrino?
 :::
+
+## Bertozzi's electrons
+
+::: exercise exr:emc-proton-race {level=1 kind=computation}
+A proton, of rest energy \qty{938.272}{MeV}, gets the kinetic energy \qty{15}{MeV} and flies over Bertozzi's track of \qty{8.4}{m}. Find its speed by @eq:emc-beta-k and the time of flight. Compare them with the electron of the same energy, and with Newton's speed of the proton.
+:::
+
+::: exercise exr:emc-weigh-electron {level=2 kind=computation}
+The runs of @sec:emc-bertozzi can be read the other way, to weigh the electron. (a) From the run at \qty{0.5}{MeV}, with $t = \qty{3.23e-8}{s}$, find $u/c$, then $\gamma_u$, then $mc^2 = K/(\gamma_u - 1)$. (b) Repeat for the run at \qty{4.5}{MeV}, with $t = \qty{2.84e-8}{s}$, and again with $t$ shorter and longer by $\qty{0.01e-8}{s}$. (c) Why do the fast runs weigh the electron so badly?
+:::
+
+::: exercise exr:emc-field-track {level=2 kind=computation}
+An electron starts from rest in the field of \qty{1}{MV/m} of @ex:emc-push. (a) How far must it go to reach the kinetic energy \qty{15}{MeV} of Bertozzi's fastest run? (b) How long does that take? Use @eq:emc-constant-force. (c) Find its mean speed on the way.
+:::
+
+## Nuclear masses
+
+::: exercise exr:emc-dd {level=1 kind=computation}
+Two nuclei of deuterium can fuse in two ways: $^2\mathrm{H} + {}^2\mathrm{H} \to {}^3\mathrm{He} + \mathrm{n}$ and $^2\mathrm{H} + {}^2\mathrm{H} \to {}^3\mathrm{H} + {}^1\mathrm{H}$. The atomic masses are \qty{2.014101778}{u} for hydrogen 2, \qty{3.016029322}{u} for helium 3, \qty{3.016049281}{u} for hydrogen 3 and \qty{1.007825032}{u} for hydrogen 1, and the neutron has \qty{1.008664916}{u} [@wang2021]. Find $Q$ for each way. How do the helium 3 and the neutron share the energy of the first?
+:::
+
+::: exercise exr:emc-deuteron-split {level=3 kind=derivation}
+A gamma ray can split a nucleus of deuterium at rest into a proton and a neutron: $\gamma + {}^2\mathrm{H} \to \mathrm{p} + \mathrm{n}$. Use the masses of @exr:emc-dd. (a) Find the binding energy $B$ of the deuteron by @eq:emc-binding. (b) Show that the gamma ray needs the energy $E_\gamma = (M_\mathrm{f}^2 - M^2)\,c^2/(2M)$ at least, where $M$ is the mass of the deuteron and $M_\mathrm{f}$ the sum of the masses of the proton and the neutron. (c) Evaluate it, and show that it exceeds $B$ by $B^2/(2Mc^2)$. Where does the extra energy go?
+:::
+
+::: exercise exr:emc-sun-life {level=2 kind=estimation}
+The Sun burns $\qty{5.98e11}{kg}$ of hydrogen each second (@sec:emc-nuclear). About 70 percent of its mass of $\qty{1.99e30}{kg}$ was hydrogen, and about a tenth of the hydrogen lies in the core, hot enough to burn. (a) How long is the whole life of the Sun at the power of today, from its start until the hydrogen of the core is gone? (b) What share of its mass will it have lost by the end?
+:::

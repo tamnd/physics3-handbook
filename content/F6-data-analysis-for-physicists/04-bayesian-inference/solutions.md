@@ -29,6 +29,24 @@ title: Solutions
 3. The likelihood of many readings can be smaller than the smallest double, and its exponential would be zero in every cell. After the subtraction the top cell is $e^0 = 1$.
 :::
 
+::: answer chk:bay-marginal
+1. $0.3 \sqrt{1 - 0.6^2} = 0.3 \times 0.8 = 0.24$.
+2. The slice holds $q_0$ at one value. The marginal lets $q_0$ range over its posterior, and the correlation of 0.835 turns that range into a spread of $\Delta$. They are the same when the correlation is zero.
+3. At $\ln 4 = 1.386$, since the logarithm keeps the order of the values.
+:::
+
+::: answer chk:bay-intervals
+1. The central interval runs from $-\ln 0.95 = 0.051$ to $\ln 20 = 3.00$. The interval of highest density runs from 0 to $\ln 10 = 2.30$, since the density is largest at 0.
+2. With a flat prior the posterior is the likelihood scaled to the area 1. Ends at the same height of the density are ends at the same likelihood. The likelihood interval is the one whose ends lie $\tfrac{1}{2}$ below the top in $\ln L$, and it holds 68.0 percent.
+3. The classical limit needs $e^{-(s + 4.2)} = 0.05$, so $s = -1.20$, and no signal $s \ge 0$ is left. The flat prior gives 3.00, the same as with no background.
+:::
+
+::: answer chk:bay-hubble
+1. $70 \times 10^{(-19.253 + 19.3232 - 0.0317)/5} = 70 \times 10^{0.0077} = 71.25$ km/s/Mpc.
+2. About 0.52: the part from $M$ falls from 0.89 to 0.44, and $\sqrt{0.44^2 + 0.27^2} = 0.52$.
+3. SH0ES uses the same $M$. A change of $M$ moves both values of $H_0$ by the same factor, and leaves the gap between them as it was.
+:::
+
 ## From likelihood to posterior
 
 ::: answer exr:bay-predict-check
@@ -148,4 +166,94 @@ For (a), $I(\mu)$ is minus the mean of $\mathrm{d}^2 \ln L/\mathrm{d}\mu^2$, so 
 
 ::: solution exr:bay-offset
 (a) By @eq:bay-modulus, $m_i = M + 5 \log_{10} d_L + 25$. The distance of @eq:bay-dl is inversely proportional to $H_0$, so $d_L(z;\, H_0,\, q_0) = d_L(z;\, 70,\, q_0) \cdot 70/H_0$. Then $y_i = m_i - M_{70} = 5 \log_{10} d_L(z_i;\, 70,\, q_0) + 25 + M - M_{70} - 5 \log_{10}(H_0/70)$, which is @eq:bay-offset. (b) $M = M_{70} + \Delta + 5 \log_{10}(H_0/70)$. For $H_0 = 73$ that is $-19.3232 + 0.0317 + 0.0911 = -19.200$. For $H_0 = 67.4$ it is $-19.3232 + 0.0317 - 0.0822 = -19.374$. (c) By 0.17 magnitude, more than the scatter of one supernova. The diagram fixes only $\Delta$, and every pair of $M$ and $H_0$ with the same $\Delta$ fits it equally well. Only a distance measured another way, such as the Cepheids of a galaxy with a supernova, can fix $M$.
+:::
+
+## Marginalisation
+
+::: answer exr:bay-gauss-slice
+(c) By $r \sigma_\Delta \times 0.101/\sigma_{q_0} = 0.0259$, to 0.0058. The grid gives 0.0052.
+:::
+
+::: solution exr:bay-gauss-slice
+(a) The terms in $x$ are $x^2/\sigma_x^2 - 2rxy_0/(\sigma_x \sigma_y) = (x - r\sigma_x y_0/\sigma_y)^2/\sigma_x^2 - r^2 y_0^2/\sigma_y^2$. The last term does not depend on $x$. So the slice is proportional to $\exp[-(x - r\sigma_x y_0/\sigma_y)^2/(2\sigma_x^2(1 - r^2))]$, a Gaussian of mean $r\sigma_x y_0/\sigma_y$ and standard deviation $\sigma_x\sqrt{1 - r^2}$.
+
+(b) In the same way the bracket is $(y - r\sigma_y x/\sigma_x)^2/\sigma_y^2 + (1 - r^2)x^2/\sigma_x^2$. The integral of $\exp[-(y - r\sigma_y x/\sigma_x)^2/(2\sigma_y^2(1 - r^2))]$ over $y$ is $\sigma_y\sqrt{2\pi(1 - r^2)}$, the same for every $x$. What is left is $\exp(-x^2/2\sigma_x^2)$, a Gaussian of standard deviation $\sigma_x$.
+
+(c) The slope is $r\sigma_\Delta/\sigma_{q_0} = 0.835 \times 0.0082/0.0267 = 0.256$. A step of $-0.101$ in $q_0$ moves the mean by $-0.0259$, from 0.0317 to 0.0058. The grid gives 0.0052. The two agree to 0.0006, less than a seventh of the width of the slice, because the posterior is close to a Gaussian.
+:::
+
+::: answer exr:bay-log-centres
+(b) $\lambda = \ln 13$, so $\mu = 13$. (c) The logarithm keeps the order of the values. (d) $e^{2.5260} = 12.50$. In $\lambda$ the order is 12.50, 12.668 and 13 for the mean, the median and the mode. In $\mu$ it is 12, 12.668 and 13 for the mode, the median and the mean.
+:::
+
+::: solution exr:bay-log-centres
+(a) With $\mu = e^\lambda$, $|\mathrm{d}\mu/\mathrm{d}\lambda| = e^\lambda$. The density $\mu^{12} e^{-\mu}/12!$ becomes $e^{12\lambda} \exp(-e^\lambda)\, e^\lambda/12! = e^{13\lambda}\exp(-e^\lambda)/12!$. (b) Its logarithm $13\lambda - e^\lambda$ has the derivative $13 - e^\lambda$, zero at $\lambda = \ln 13$. That is $\mu = 13$, the mean in $\mu$ and not its mode. (c) The posterior holds one half below $\mu = 12.668$. The values of $\lambda$ below $\ln 12.668$ are exactly those values of $\mu$, so they hold the same half. (d) The mean of $\lambda$ gives $\mu = e^{2.5260} = 12.50$. The mode and the mean change places, and the median stays in the middle. The mean of $\ln \mu$ is not the logarithm of the mean of $\mu$.
+:::
+
+::: answer exr:bay-slices
+(a) $\Delta = 0.0442$ and $H_0 = 70.84$ at $q_0 = -0.40$; $\Delta = 0.0185$ and $H_0 = 71.69$ at $q_0 = -0.50$. (b) 0.257, against 0.256. (c) $0.257 \times 0.0267 = 0.0069$, and $\sqrt{0.0069^2 + 0.0045^2} = 0.0082$, the width of the marginal.
+:::
+
+::: solution exr:bay-slices
+(a) The slices are `Posterior(func(x float64) float64 { return LogLikeSN(sn)(x, q0) }, -0.1, 0.2, 3000)` for the two values of $q_0$. Their means are 0.0442 and 0.0185, and @eq:bay-h0 turns them into 70.84 and 71.69. The test `TestExercises` checks the four numbers. (b) $(0.0442 - 0.0185)/0.10 = 0.257$, and $r\sigma_\Delta/\sigma_{q_0} = 0.835 \times 0.0082/0.0267 = 0.256$. (c) $q_0$ ranges over its posterior with the width 0.0267, and the mean of the slice follows it with the slope 0.257. That adds a spread of 0.0069 to the width 0.0045 of each slice. In quadrature the two make 0.0082. For a Gaussian this is exact: $\sigma_\Delta^2 (1 - r^2) + r^2 \sigma_\Delta^2 = \sigma_\Delta^2$.
+:::
+
+## Credible intervals
+
+::: answer exr:bay-three-intervals
+(a) The central interval runs from 1.09 to 8.77, and the interval of highest density from 0.71 to 7.95. (b) 7.68 and 7.24. (c) Only the interval of highest density.
+:::
+
+::: solution exr:bay-three-intervals
+(a) On a grid from 0 to 40, `Quantile(0.025)` and `Quantile(0.975)` give 1.090 and 8.767, and `HPD(0.95)` gives 0.712 to 7.948. (b) The interval of highest density is 0.44 shorter, since the skewed posterior has more probability near its peak at 3. (c) $\mu = 1$ lies inside the interval of highest density and outside the central one. Both hold 95 percent, yet one keeps the theory and the other rejects it. An interval is not a test, and a report that uses one to judge a theory must say which interval it is. Chapter 10 compares models directly.
+:::
+
+::: answer exr:bay-signal-prior
+(b) 2.53 for $b = 1$, and 2.78 for $b = 4.2$. (c) For $b = 0$ the posterior is the one of Jeffreys. (d) Toward 3.00, the limit of the flat prior.
+:::
+
+::: hint exr:bay-signal-prior
+For 0 counts the likelihood is $e^{-(s + b)}$, and $e^{-b}$ is a constant. On a grid the logarithm of the posterior is `-s - 0.5*math.Log(s+b)`. For (d), compare $1/\sqrt{s + b}$ at $s = 0$ and at $s = 3$ when $b = 100$.
+:::
+
+::: solution exr:bay-signal-prior
+(a) The posterior is proportional to $e^{-s}/\sqrt{s + b}$ for $s \ge 0$. The prior holds $b$, so the posterior does too, unlike the flat prior of @sec:bay-intervals. (b) On a grid of 400 000 cells from 0 to 40, the 95 percent point is 2.532 for $b = 1$ and 2.776 for $b = 4.2$. The test `TestExercises` checks both. (c) For $b = 0$ the posterior is $s^{-1/2} e^{-s}$, the posterior of Jeffreys of @ex:bay-zero, with the limit $1.960^2/2 = 1.92$. (d) For a large $b$ the prior hardly changes where $e^{-s}$ is not small. At $b = 100$ it falls by only 1.5 percent from $s = 0$ to $s = 3$. The posterior then tends to $e^{-s}$, and the limit to $\ln 20 = 3.00$. The limit grows from 1.92 toward 3.00 as the background grows: the result depends on the background through the prior, though 0 counts carry no news about it.
+:::
+
+::: answer exr:bay-one-count
+(a) 3.51. (b) $\mu = 4.744$, so $s < 0.54$. (c) Credible 3.00, 3.51 and 4.14 for 0, 1 and 2 counts; classical none, 0.54 and 2.10.
+:::
+
+::: solution exr:bay-one-count
+(a) For $n = 1$ the probability above $s$ is $(1 + s + 4.2)e^{-(s + 4.2)}/[(1 + 4.2)e^{-4.2}] = (5.2 + s)e^{-s}/5.2$. It is 0.05 at $s = 3.51$. A grid of 60 000 cells from 0 to 60 gives 3.512. (b) $P(k \le 1 \mid \mu) = (1 + \mu)e^{-\mu} = 0.05$ at $\mu = 4.744$. Less the background, $s < 0.544$. (c) Both limits grow with the count, but the classical one grows from below zero. For 1 count it is less than a sixth of the credible one, and it would exclude a signal of 1 that the counter could easily have missed.
+:::
+
+## The lab
+
+::: answer exr:bay-hubble-prior
+(c) By $-0.93^2/71.27 = -0.012$, to 71.258.
+:::
+
+::: solution exr:bay-hubble-prior
+(a) A density flat in $\ln H_0$ is proportional to $1/H_0$ in $H_0$, by @eq:prb-density-change. The posterior is the likelihood times the prior, so it is the old posterior times $1/H_0$, normalised again. (b) The new mean is the old mean of $H_0 \times (1/H_0)$ over the old mean of $1/H_0$, so it is $1/\langle 1/H_0 \rangle$. Expand $1/H_0$ about $\bar H$ to second order: $\langle 1/H_0 \rangle \approx (1 + \sigma^2/\bar H^2)/\bar H$. Then the new mean is about $\bar H(1 - \sigma^2/\bar H^2) = \bar H - \sigma^2/\bar H$. (c) $0.93^2/71.27 = 0.012$, so the mean moves from 71.270 to 71.258. The test finds 71.258 on the grid. The prior moves the result by less than a seventieth of its uncertainty, so here the data decide.
+:::
+
+::: answer exr:bay-hubble-fifty
+(a) $\Delta = 0.0281 \pm 0.0174$. (b) $H_0 = 71.39 \pm 1.06$. (c) 0.57 from the supernovae and 0.89 from $M$. (d) $\Delta = 0.0251$, which moves $H_0$ up by 0.10; this matters little.
+:::
+
+::: hint exr:bay-hubble-fifty
+Read all the supernovae with `ReadSN(extract, 2)`, sort them by redshift, and keep the first 50. Two supernovae share the redshift 0.03117, so a cut at a fixed redshift keeps 51. The part of the uncertainty from the supernovae is $H_0 \ln 10/5$ times the width of $\Delta$.
+:::
+
+::: solution exr:bay-hubble-fifty
+(a) The 50 supernovae with the lowest redshifts reach $z = 0.0312$. On a grid from $-0.3$ to 0.4 with $q_0 = -0.449$, $\Delta = 0.0281 \pm 0.0174$. The width is 3.9 times that of the slice from 955 supernovae. (b) `PostH0` on 2000 cells from 50 to 95 gives $71.39 \pm 1.06$. (c) The factor $H_0 \ln 10/5$ is 32.9 km/s/Mpc per magnitude. The supernovae give $32.9 \times 0.0174 = 0.57$ and $M$ gives $32.9 \times 0.027 = 0.89$. In quadrature they make 1.06. In the lab the supernovae gave only 0.27, so with 50 supernovae they matter, but $M$ still sets most of the uncertainty. (d) With $q_0 = -0.55$, $\Delta = 0.0251$ and $H_0$ moves up by 0.10, less than a fifth of the part from the supernovae. Below $z = 0.031$ the term $(1 - q_0)z/2$ of @eq:bay-dl changes the distance by at most $0.101 \times 0.0312/2 = 0.16$ percent, which is 0.0034 magnitude. So the nearby supernovae give $H_0$ almost without the model of the expansion. The test `TestExercises` checks these numbers.
+:::
+
+::: answer exr:bay-update
+(a) The gamma density of shape 45 and rate 9: $5.00 \pm 0.745$, with $w = 4/9$. (b) Shape 138 and rate 24: $5.75 \pm 0.49$, with $w = 1/6$. (c) Shape 123 and rate 20: $6.15 \pm 0.555$. (d) 16 counts in 4 intervals, started from the prior flat in $\ln \mu$.
+:::
+
+::: solution exr:bay-update
+(a) The 5 counts add up to 29. `GammaUpdate(16, 4, UpdateCounts[:5])` gives the shape $16 + 29 = 45$ and the rate $4 + 5 = 9$. The mean is $45/9 = 5.00$ and the standard deviation $\sqrt{45}/9 = 0.745$. By @eq:bay-gamma-update, $w = 4/9$, and $\tfrac{4}{9} \times 4 + \tfrac{5}{9} \times 5.8 = 5.00$. (b) The 20 counts add up to 122: shape 138, rate 24, mean 5.75 and standard deviation $\sqrt{138}/24 = 0.49$. Now $w = 4/24 = 1/6$. (c) $1 + 122 = 123$ and $0 + 20 = 20$, so $6.15 \pm 0.555$. The flat prior gives the mean count plus $1/20$, and the gamma prior pulls it 0.40 lower, toward 4. (d) The prior flat in $\ln \mu$ is the gamma density of shape 0 and rate 0. Adding 16 counts in 4 intervals gives the shape 16 and the rate 4. So the prior acts like 4 earlier intervals with a mean count of 4. After 20 new intervals the data outweigh it five to one.
 :::

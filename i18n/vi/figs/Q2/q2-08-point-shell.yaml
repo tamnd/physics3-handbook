@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-08-point-shell.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'(a)~at a point': '(a)~tại một điểm'
+'(b)~in a shell': '(b)~trong một lớp vỏ'
+'(c)~inside a ball': '(c)~trong một quả cầu'
+'Three graphs against the distance from 0 to 5 a, each with a dotted line at 1. a: the density starts at its largest value 1 at the proton and falls fast. b: the chance in a shell starts at zero, has its top 0.54 at 1 and falls to almost nothing at 5. c: the share inside a ball starts at zero, is 0.32 at 1, passes one half at 1.34 and comes close to 1 at 4.': 'Ba đồ thị theo khoảng cách từ 0 đến 5 a, mỗi đồ thị có một đường chấm chấm tại 1. Hình a: mật độ bắt đầu ở giá trị lớn nhất là 1 tại proton rồi giảm nhanh. Hình b: khả năng trong một lớp vỏ bắt đầu ở không, có đỉnh 0,54 tại 1 rồi giảm gần hết tại 5. Hình c: phần nằm trong một quả cầu bắt đầu ở không, bằng 0,32 tại 1, qua một phần hai tại 1,34 và đến gần 1 tại 4.'

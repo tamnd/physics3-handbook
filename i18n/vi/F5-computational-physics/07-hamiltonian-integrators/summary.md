@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/07-hamiltonian-integrators/summary.md
-source_hash: "e47dd8ad"
+source_hash: "683962bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,14 @@ reviewed_by: ""
 - Với $H$ giải tích, một bước nhỏ cố định và một quỹ đạo bị chặn, một phương pháp symplectic bậc $r$ có hàm Hamilton bóng $H + O(h^r)$. Nó giữ hàm bóng ấy trong những khoảng thời gian dài theo hàm mũ của $1/h$. Hàm Hamilton bóng của phương pháp nhảy cóc bắt đầu bằng @eq:ham-shadow.
 - Với con lắc thả từ 90 độ, mỗi lần giảm bước đi một nửa thì sai số của $H$ giảm 4,00 lần, còn sai số của năng lượng đã hiệu chỉnh giảm 16 lần. Sai số của RK4 nhỏ hơn tại $t = 1000$ nhưng tăng tỉ lệ với thời gian, và vượt sai số lớn nhất của phương pháp nhảy cóc khi tới $t = 4000$.
 - Phương pháp nhảy cóc giữ năng lượng chứ không giữ pha: với 64 bước mỗi chu kì, sau một triệu chu kì nó đi trước 402 chu kì. Một bước thay đổi từ bước này sang bước khác, hoặc một lực có điểm gãy, sẽ phá vỡ hàm Hamilton bóng.
+- Vectơ Laplace-Runge-Lenz @eq:ham-lrl hướng từ Mặt Trời tới điểm cận nhật và có độ dài $GMe$. Dưới một lực đúng bằng $1/r^2$, nó không đổi. Góc của nó, đọc mỗi vòng một lần, cho hướng của điểm cận nhật.
+- Phương pháp nhảy cóc đi theo một hàm Hamilton bóng có lực không đúng bằng $1/r^2$, nên các quỹ đạo của nó quay lùi. Với 32 bước mỗi năm, điểm cận nhật của Trái Đất quay 3,35 độ mỗi vòng, trong khi kích thước quỹ đạo vẫn nằm trong khoảng 0,1 phần trăm. Độ quay giảm theo $h^2$.
+- Với Sao Thuỷ, độ quay là $71{,}32/n^2$ rad mỗi vòng khi dùng $n$ bước mỗi vòng. Để độ quay nhỏ hơn 1 giây cung mỗi thế kỉ cần $n \ge 78\,200$. Với 11 900 bước, độ quay tính được bằng đúng 43 giây cung của thuyết tương đối, trong khi năng lượng vẫn sai lệch không quá $7{,}6 \times 10^{-8}$.
+- Một bước lấy bằng $\eta r^{3/2}$ theo trạng thái ở đầu bước làm phương pháp nhảy cóc không còn khả nghịch, cũng không còn symplectic. Xét một quỹ đạo có $e = 0{,}9$ với 1000 bước mỗi vòng. Sau một vòng, sai số của bước này nhỏ hơn sai số của bước cố định hơn 12 000 lần. Nhưng nó tăng tỉ lệ với số vòng, và vượt bước cố định sau khoảng 14 000 vòng. Một bước chọn theo cả hai đầu làm phương pháp khả nghịch trở lại, và điều đó chặn được sự trôi trên những quỹ đạo như vậy. Một phép đổi thời gian thì giữ được hàm Hamilton bóng.
+- Một bước với $-h$ hoàn tác một bước nhảy cóc theo từng giai đoạn, nên phương pháp nhảy cóc khả nghịch theo thời gian. Một bước Euler tới rồi lui nhân khoảng cách tới gốc toạ độ với $1 + h^2$. Trên dao động tử, một cặp bước RK4 nhân biên độ với $1 - h^6/72 + h^8/576$.
+- Khi chạy tới rồi lui, phương pháp nhảy cóc đưa con lắc về điểm đầu với sai lệch không quá $6{,}2 \times 10^{-12}$, ở mức sai số làm tròn. RK4 trượt khỏi điểm đầu một khoảng lúc đầu tỉ lệ với $Th^5$ rồi về sau tăng nhanh hơn, khi năng lượng của nó trôi và pha của nó tụt lại. Levesque và Verlet đã làm phương pháp nhảy cóc khả nghịch tuyệt đối bằng phép tính trên số nguyên.
+- Bài thực hành thả một chiếc điện thoại từ góc 90 độ và đo từng chu kì nhờ con quay hồi chuyển; các số đọc trình bày ở đây là số liệu mô phỏng. Chu kì giảm từ 2,048 xuống 1,976 s khi biên độ giảm từ 89,55 xuống 79,85 độ. Các chu kì này dài hơn chu kì của dao động nhỏ 1,7373 s lần lượt 18 và 14 phần trăm. Phương pháp nhảy cóc ở từng biên độ đo được khớp với phép đo trong phạm vi của nhiễu: qua 29 chu kì, các hiệu có trung bình 0,04 ms và độ phân tán 0,82 ms. Hai chu kì kề nhau chung một điểm quay đầu, nên sai số chuẩn của trung bình là 0,04 ms, chứ không phải $0{,}82/\sqrt{29}$.
+- Bậc cao hơn không có nghĩa là lần chạy dài tốt hơn. Giữ được năng lượng không có nghĩa là chương trình đúng. Phương pháp nhảy cóc không giữ $H$ một cách chính xác, mà chỉ giữ hàm Hamilton bóng. Một bước thay đổi trong lần chạy có thể phá huỷ hàm Hamilton bóng.
 
 ## Kí hiệu
 
@@ -45,3 +53,13 @@ reviewed_by: ""
 | $A$ | $1 - h^2/2$, phần tử trên đường chéo của $M$ | @sec:ham-energy |
 | $c$ | $1 - h^2/4$, hệ số của $q^2$ trong hàm Hamilton bóng của dao động tử | @sec:ham-energy |
 | $r$ | bậc của một phương pháp symplectic | @sec:ham-energy |
+| $\mathbf{q}$ | vị trí của một hành tinh | @sec:ham-orbits |
+| $\mathbf{p}$ | động lượng của một hành tinh tính trên một đơn vị khối lượng | @sec:ham-orbits |
+| $\ell$ | mômen động lượng của một hành tinh tính trên một đơn vị khối lượng | @sec:ham-orbits |
+| $\mathbf{A}$ | vectơ Laplace-Runge-Lenz, hướng tới điểm cận nhật | @sec:ham-orbits |
+| $e$ | tâm sai của một quỹ đạo | @sec:ham-orbits |
+| $C$ | hằng số trong độ quay $C/n^2$ của điểm cận nhật mỗi vòng | @sec:ham-orbits |
+| $\eta$ | hệ số trong bước $\eta r^{3/2}$ thay đổi dọc theo quỹ đạo | @sec:ham-orbits |
+| $L$ | chiều dài con lắc, từ đường nối hai móc tới tâm điện thoại | @sec:ham-pendulum-lab |
+| $g$ | gia tốc trọng trường | @sec:ham-pendulum-lab |
+| $\omega_0$ | $\sqrt{g/L}$, tần số góc của dao động nhỏ | @sec:ham-pendulum-lab |
