@@ -1,7 +1,7 @@
 ---
 title: Những lời đoán đầu tiên
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/02-vwk-first-guesses.md
-source_hash: "da560a2b"
+source_hash: "125a9a0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,5 +88,5 @@ $$ E_\mathrm{loc} = E_\mathrm{R}\left(6\alpha - \frac{4\alpha^2r^2}{a_0^2} - \fr
 ::: check chk:vwk-first-guesses
 1. Vì sao bạn không được lấy $\phi = 1$, một hằng số, làm lời đoán cho cái hộp? @eq:vwk-kinetic nói gì về năng lượng của nó, và vì sao định lí không hỏng?
 2. Giá trị tốt nhất của một số tự do làm cho năng lượng trung bình thấp nhất. Nó có làm cho độ chồng phủ với trạng thái thật lớn nhất không?
-3. Năng lượng cục bộ của $\phi = x(L - x)$ trong một cái hộp là $\hbar^2/m\,x(L - x)$. Ở đâu lời đoán có năng lượng quá thấp, và ở đâu quá cao?
+3. Năng lượng cục bộ của $\phi = x(L - x)$ trong một cái hộp là $\dfrac{\hbar^2}{m\,x(L - x)}$. Ở đâu lời đoán có năng lượng quá thấp, và ở đâu quá cao?
 :::

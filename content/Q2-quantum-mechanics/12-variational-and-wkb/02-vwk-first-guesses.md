@@ -84,5 +84,5 @@ $$ E_\mathrm{loc} = E_\mathrm{R}\left(6\alpha - \frac{4\alpha^2r^2}{a_0^2} - \fr
 ::: check chk:vwk-first-guesses
 1. Why can you not take $\phi = 1$, a constant, as a guess for the box? What does @eq:vwk-kinetic say about its energy, and why does the theorem not fail?
 2. The best value of a free number makes the mean energy lowest. Does it also make the overlap with the true state largest?
-3. The local energy of $\phi = x(L - x)$ in a box is $\hbar^2/m\,x(L - x)$. Where is the guess too low in energy, and where too high?
+3. The local energy of $\phi = x(L - x)$ in a box is $\dfrac{\hbar^2}{m\,x(L - x)}$. Where is the guess too low in energy, and where too high?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Những neutron biết nảy
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/07-vwk-neutrons.md
-source_hash: "08a7b3c1"
+source_hash: "9859e619"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Năng lượng là $mgh_n$. Từ trạng thái 1 lên trạng thái 3, nó là
 $$ \Delta E = mg\,(h_3 - h_1) = \qty{0.1025}{peV/\micro m} \times \qty{18.76}{\micro m} = \qty{1.92}{peV} , $$
 và $\Delta E/h$ là $\qty{465}{Hz}$. Với trạng thái 4, cũng phép tính ấy cho $\qty{649}{Hz}$. Các mức chính xác cho 463 và $\qty{647}{Hz}$. Phép đo có sai số từ 1 đến 2 Hz, nên tất cả các con số này khớp nhau.
 
-Hãy nghĩ xem điều này có nghĩa gì. Người ta thả một neutron, và nó phát ra một âm mà tai bạn nghe được. Âm ấy phụ thuộc đồng thời vào hằng số Planck và vào trọng lượng. Ít thí nghiệm nào nối được hai thứ đó. Bạn còn có thể lật ngược lại, và tìm $g$ từ hai âm. Nhóm nghiên cứu đã làm thế và được $\qty{9.87 \pm 0.04}{m/s^2}$. Tại nơi ấy ở Grenoble, nó là $\qty{9.81}{m/s^2}$.
+Hãy nghĩ xem điều này có nghĩa gì. Bậc giữa hai mức của một neutron đang nảy ứng với một tần số mà tai bạn nghe được. Tần số ấy phụ thuộc đồng thời vào hằng số Planck và vào trọng lượng. Ít thí nghiệm nào nối được hai thứ đó. Bạn còn có thể lật ngược lại, và tìm $g$ từ hai tần số. Nhóm nghiên cứu đã làm thế và được $\qty{9.87 \pm 0.04}{m/s^2}$. Tại nơi ấy ở Grenoble, nó là $\qty{9.81}{m/s^2}$.
 
 ::: check chk:vwk-neutrons
 1. Trên Mặt Trăng, nơi $g$ chỉ bằng khoảng một phần sáu, lần nảy thấp nhất phải nhân với bao nhiêu?
