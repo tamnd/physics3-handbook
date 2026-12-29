@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/12-towards-gravity/exercises.md
-source_hash: "ce884ae2"
+source_hash: "88b6d532"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,9 +81,9 @@ Một hạt có khối lượng $m$ đi ngang qua Mặt Trời theo cơ học Ne
 ## Bài thực hành
 
 ::: exercise exr:eqv-fall-time {level=1 kind=computation}
-Trong @lab:eqv-fall, điện thoại rơi từ độ cao \qty{0.80}{m}. (a) Tìm thời gian rơi, bỏ qua không khí. (b) Với 200 lần đọc mỗi giây, có bao nhiêu số đọc nằm trong khoảng thời gian ấy? (c) Với $k = \qty{0.0375}{/m}$ như ở @sec:eqv-free-fall-lab, điện thoại chỉ bao nhiêu ở cuối lần rơi?
+Trong @lab:eqv-fall, điện thoại rơi từ độ cao \qty{0.80}{m}. (a) Tìm thời gian rơi, bỏ qua không khí. (b) Với 200 lần đọc mỗi giây, có bao nhiêu số đọc nằm trong khoảng thời gian ấy? (c) Với $k = \qty{0.0375}{m^{-1}}$ như ở @sec:eqv-free-fall-lab, điện thoại chỉ bao nhiêu ở cuối lần rơi?
 :::
 
 ::: exercise exr:eqv-toss {level=2 kind=computation}
-Ở bước cuối của @lab:eqv-fall, điện thoại được tung lên \qty{20}{cm} và được bắt lại ở độ cao nơi nó rời tay. (a) Nó ở trên không bao lâu? (b) Nó rời tay với tốc độ bao nhiêu? Khi đó nó chỉ bao nhiêu, với $k = \qty{0.0375}{/m}$? (c) Lúc đi lên, điện thoại chuyển động lên trên và chậm dần, vậy mà nó chỉ gần bằng không. Hãy giải thích vì sao, và cho biết số chỉ nhỏ ấy hướng về phía nào lúc đi lên và lúc đi xuống.
+Ở bước cuối của @lab:eqv-fall, điện thoại được tung lên \qty{20}{cm} và được bắt lại ở độ cao nơi nó rời tay. (a) Nó ở trên không bao lâu? (b) Nó rời tay với tốc độ bao nhiêu? Khi đó nó chỉ bao nhiêu, với $k = \qty{0.0375}{m^{-1}}$? (c) Lúc đi lên, điện thoại chuyển động lên trên và chậm dần, vậy mà nó chỉ gần bằng không. Hãy giải thích vì sao, và cho biết số chỉ nhỏ ấy hướng về phía nào lúc đi lên và lúc đi xuống.
 :::

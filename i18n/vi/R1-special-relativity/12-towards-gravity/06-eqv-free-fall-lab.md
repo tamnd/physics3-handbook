@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một chiếc điện thoại rơi tự do"
 source: content/R1-special-relativity/12-towards-gravity/06-eqv-free-fall-lab.md
-source_hash: "67c641d4"
+source_hash: "8ed253b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Theo nguyên lí tương đương, một hệ quy chiếu rơi tự do là hệ 
 
 Ứng dụng miễn phí phyphox đọc các cảm biến của điện thoại [@staacks2018]. Thí nghiệm "Acceleration with g" của nó cho các số đọc thô của gia tốc kế, theo ba trục và dưới dạng độ lớn [@phyphox-acceleration-g]. Bên trong cảm biến, một khối lượng nhỏ xíu treo trên một lò xo, và cảm biến đo xem vỏ phải đẩy nó mạnh đến đâu. Vậy số chỉ là lực đẩy của mọi thứ trừ hấp dẫn lên điện thoại, tính cho mỗi kilôgam. Đó là gia tốc riêng của @sec:eqv-acceleration. Hãy dùng độ lớn, để điện thoại có nghiêng một chút cũng không sao. Một chiếc điện thoại xoay trong lúc rơi còn chỉ thêm $\omega^2 r$, với $r$ là khoảng cách từ cảm biến tới tâm điện thoại. Với một vòng mỗi giây và \qty{5}{cm}, phần thêm ấy là \qty{2.0}{m/s^2}, lớn hơn phần do không khí. Vì thế hãy buông điện thoại nằm ngang, và làm lại lần thả nào mà bạn thấy nó xoay.
 
-Khi điện thoại rơi, hấp dẫn kéo vỏ và khối lượng nhỏ xíu như nhau, và chỉ có không khí đẩy. Không khí đẩy với lực $\tfrac{1}{2}\rho C_\mathrm{d} A v^2$. Ở đây $\rho = \qty{1.2}{kg/m^3}$ là khối lượng riêng của không khí, $A$ là diện tích của điện thoại, còn $C_\mathrm{d}$ vào khoảng 1 với một tấm phẳng. Xét một chiếc điện thoại có khối lượng $m = \qty{0.18}{kg}$, dài \qty{15}{cm} và rộng \qty{7.5}{cm}, rơi nằm phẳng. Số chỉ của nó là $kv^2$, với $k = \rho C_\mathrm{d} A/(2m) = \qty{0.0375}{/m}$. Ở cuối một lần rơi \qty{1}{m}, $v^2 = 2gh = \qty{19.6}{m^2/s^2}$. Vậy số chỉ ở đó là \qty{0.74}{m/s^2}, chưa tới một phần mười của $g$.
+Khi điện thoại rơi, hấp dẫn kéo vỏ và khối lượng nhỏ xíu như nhau, và chỉ có không khí đẩy. Không khí đẩy với lực $\tfrac{1}{2}\rho C_\mathrm{d} A v^2$. Ở đây $\rho = \qty{1.2}{kg/m^3}$ là khối lượng riêng của không khí, $A$ là diện tích của điện thoại, còn $C_\mathrm{d}$ vào khoảng 1 với một tấm phẳng. Xét một chiếc điện thoại có khối lượng $m = \qty{0.18}{kg}$, dài \qty{15}{cm} và rộng \qty{7.5}{cm}, rơi nằm phẳng. Số chỉ của nó là $kv^2$, với $k = \rho C_\mathrm{d} A/(2m) = \qty{0.0375}{m^{-1}}$. Ở cuối một lần rơi \qty{1}{m}, $v^2 = 2gh = \qty{19.6}{m^2/s^2}$. Vậy số chỉ ở đó là \qty{0.74}{m/s^2}, chưa tới một phần mười của $g$.
 
 ::: lab lab:eqv-fall (Một chiếc điện thoại rơi tự do) {kind=home kit=phone}
 *Mục tiêu.* Quan sát số chỉ của một chiếc điện thoại rơi tự do, và tìm $g$ từ thời gian rơi.

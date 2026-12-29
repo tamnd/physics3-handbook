@@ -77,9 +77,9 @@ A particle of mass $m$ moves past the Sun by Newton's mechanics. Far from the Su
 ## The lab
 
 ::: exercise exr:eqv-fall-time {level=1 kind=computation}
-In @lab:eqv-fall the phone falls from \qty{0.80}{m}. (a) Find the time of the fall, leaving out the air. (b) How many readings at 200 a second fall within it? (c) With $k = \qty{0.0375}{/m}$ as in @sec:eqv-free-fall-lab, what does the phone read at the end of the fall?
+In @lab:eqv-fall the phone falls from \qty{0.80}{m}. (a) Find the time of the fall, leaving out the air. (b) How many readings at 200 a second fall within it? (c) With $k = \qty{0.0375}{m^{-1}}$ as in @sec:eqv-free-fall-lab, what does the phone read at the end of the fall?
 :::
 
 ::: exercise exr:eqv-toss {level=2 kind=computation}
-In the last step of @lab:eqv-fall the phone is tossed up by \qty{20}{cm} and caught at the height where it left the hand. (a) How long is it in the air? (b) At what speed does it leave the hand? What does it read then, with $k = \qty{0.0375}{/m}$? (c) On the way up the phone moves up and slows down, yet it reads nearly zero. Explain why, and tell which way the small reading points on the way up and on the way down.
+In the last step of @lab:eqv-fall the phone is tossed up by \qty{20}{cm} and caught at the height where it left the hand. (a) How long is it in the air? (b) At what speed does it leave the hand? What does it read then, with $k = \qty{0.0375}{m^{-1}}$? (c) On the way up the phone moves up and slows down, yet it reads nearly zero. Explain why, and tell which way the small reading points on the way up and on the way down.
 :::
