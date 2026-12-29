@@ -52,7 +52,7 @@ title: Solutions
 
 (b) The secant through two points of a straight line is the line itself, so its zero is the zero of $m$: $s = -kL/2$. For $k = 1/1500$ per m and $L = 300$ m that is $-0.1$, the slope of the parabola with the sag 7.5000 m.
 
-(c) The catenary needs $-\sinh(kL/2) = -0.100167$, steeper by 0.17 percent, since $\sinh u = u + u^3/6 + \cdots$. The full miss is not quite a straight line, because $\sqrt{1 + y'^2}$ depends on the slope. The first secant step, $-0.10066$, lands $4.9 \times 10^{-4}$ too steep, with a miss of $-0.148$ m. The later steps work on a much shorter piece of the curve, where it is straighter still, and they converge fast.
+(c) The catenary needs $-\sinh(kL/2) = -0.100167$, steeper by 0.17 percent, since $\sinh u = u + u^3/6 + \cdots$. The full miss bends a little away from a straight line, because $\sqrt{1 + y'^2}$ depends on the slope. The first secant step, $-0.10066$, lands $4.9 \times 10^{-4}$ too steep, with a miss of $-0.148$ m. The later steps work on a much shorter piece of the curve, where it is straighter still, and they converge fast.
 :::
 
 ::: answer exr:bvp-harmonic-steps
@@ -64,7 +64,7 @@ title: Solutions
 
 (b) From $-7$ to 7 with 1400 steps the levels are 1.0000000001, 3.0000000016, 5.0000000068 and 7.0000000182, the same as with 1200 steps from $-6$ to nine decimals. Starting further out does not change them.
 
-(c) So the errors come from the steps, not from the start at a finite distance. The tail that the start leaves out is near $e^{-18}$ of the peak, far below these errors. Inside the well the shot oscillates with the wave number $\sqrt{\varepsilon - x^2}$. A higher level has a larger wave number and more turns of the oscillation per step, and the error of each step grows as a high power of the wave number times $h$.
+(c) So the errors come from the steps, not from the start at a finite distance. The tail that the start leaves out is near $e^{-18}$ of the peak, and it moves the level by about its square, $e^{-36} \approx 2 \times 10^{-16}$, far below these errors. Inside the well the shot oscillates with the wave number $\sqrt{\varepsilon - x^2}$. A higher level has a larger wave number and more turns of the oscillation per step, and the error of each step grows as a high power of the wave number times $h$.
 :::
 
 ::: answer exr:bvp-half-well
@@ -119,6 +119,10 @@ title: Solutions
 (d) The solutions of @eq:bvp-fin are $\cosh\mu x$ and $\sinh\mu x$. Over the pin they grow by at most $e^{\mu L} = 1.37$, so no solution can swamp another, in either direction. In the harmonic well the growing solution gained a factor near $e^{18}$ from the turning point to $x = 6$.
 :::
 
+::: hint exr:bvp-fin-march
+Write the row as the difference of two neighbouring differences. For (d), compare how much $\cosh\mu x$ and $\sinh\mu x$ can grow over the pin with what the growing solution of the harmonic well gained beyond its turning point.
+:::
+
 ## Eigenvalues
 
 ::: answer exr:bvp-count-hand
@@ -168,5 +172,5 @@ title: Solutions
 
 (b) $2.7552 - 0.0168 = 2.7384$ eV, and $\lambda = 1239.84/2.7384 = 452.8$ nm, 2.8 nm longer. The rule for a small change, $\Delta\lambda = \lambda^2\,\Delta E/hc$, gives 2.7 nm.
 
-(c) The field pushes the electron to the low side of the well and the hole to the other side. Each level moves toward the edge of its own band, so both shifts lower the energy of the photon, and the red shift of the light is larger than that of the electron alone. This is the shift by which Takeuchi's group measured the field [@takeuchi1998].
+(c) The field pushes the electron to the low side of the well and the hole to the other side. Each level moves toward the edge of its own band, so both shifts lower the energy of the photon, and the red shift of the light is larger than that of the electron by itself. A reverse voltage across the diode works against the field of the layer and moves the light back toward the blue, and from that shift Takeuchi's group found the field [@takeuchi1998].
 :::

@@ -79,5 +79,5 @@ def fin_fig(a, b):
         h.point(x, y, r=1.3, color="accent")
     b.label(h(2.5, -7.4), "h^2", pos="below left", color="mutedtext")
     b.text(h(2.2, -1.2), "first order", pos="above right")
-    b.text(h(2.0, -3.6), "ghost point", pos="above right", color="accent")
+    b.text(h(0.75, -8.6), "ghost point", pos="below right", color="accent")
     b.caption = "the error of the tip"

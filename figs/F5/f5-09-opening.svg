@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.86pt" height="141.24pt" viewBox="0 0 380.86 141.24">
 <!-- figure f5-09-opening from figs/F5/f5-09-opening.py, function opening_fig; fig:bvp-opening -->
-<metadata id="m3-figure">{"name": "f5-09-opening", "source": "figs/F5/f5-09-opening.py", "function": "opening_fig", "labels": ["fig:bvp-opening"], "sha256": "3a1ec873a7ac93216e84d81c726efa679dc2df4a8ccfd3c896ae5ffeab9e23f0", "alt": "Two plots side by side. Left, the energy from -0.7 to 0.1 eV against z from -6 to 6 nm. A black line runs at 0 outside the well, drops at z = -1.5 to about -0.68, rises straight across the well to about -0.32 at z = 1.5, and steps back to 0. Two dashed horizontal lines mark the levels, at about -0.41 and -0.10. On the lower one an accent bump peaks to the left of the middle. On the upper one an accent curve rises on the left, crosses its level near the middle, dips on the right, and spreads past the edges of the well. Right, the energy of the two levels, from -0.45 to -0.05 eV, against F from 0 to 2 MV/cm. The lower curve falls from about -0.39 to about -0.43, more steeply at larger F. The upper curve rises from about -0.105 to about -0.08."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-opening", "source": "figs/F5/f5-09-opening.py", "function": "opening_fig", "labels": ["fig:bvp-opening"], "sha256": "08177d37c876a40f2bfb50b5f90174dcd3a7718cac58beda6d1483f8aa158447", "alt": "Two plots side by side. Left, the energy from -0.7 to 0.1 eV against z from -6 to 6 nm. A black line runs at 0 outside the well, drops at z = -1.5 to about -0.68, rises straight across the well to about -0.32 at z = 1.5, and steps back to 0. Two dashed horizontal lines mark the levels, at about -0.41 and -0.10. On the lower one an accent bump peaks to the left of the middle. On the upper one an accent curve rises on the left, crosses its level near the middle, dips on the right, and spreads past the edges of the well. Right, the energy of the two levels, from -0.45 to -0.05 eV, against F from 0 to 2 MV/cm. The lower curve falls from about -0.39 to about -0.43, more steeply at larger F. The upper curve rises from about -0.105 to about -0.08."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,18 +262,18 @@
 <use xlink:href="#glyph-2-3" x="129.227" y="67.933"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="109.699" y="36.213"/>
-<use xlink:href="#glyph-1-5" x="115.478" y="36.213"/>
-<use xlink:href="#glyph-1-6" x="119.625" y="36.213"/>
-<use xlink:href="#glyph-1-5" x="121.587" y="36.213"/>
-<use xlink:href="#glyph-1-9" x="125.735" y="36.213"/>
-<use xlink:href="#glyph-1-10" x="129.882" y="36.213"/>
+<use xlink:href="#glyph-1-4" x="134.962" y="42.359"/>
+<use xlink:href="#glyph-1-5" x="140.742" y="42.359"/>
+<use xlink:href="#glyph-1-6" x="144.889" y="42.359"/>
+<use xlink:href="#glyph-1-5" x="146.851" y="42.359"/>
+<use xlink:href="#glyph-1-9" x="150.998" y="42.359"/>
+<use xlink:href="#glyph-1-10" x="155.145" y="42.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="136.258" y="36.213"/>
+<use xlink:href="#glyph-2-2" x="161.521" y="42.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="139.772" y="36.213"/>
+<use xlink:href="#glyph-2-3" x="165.035" y="42.359"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-4" x="28.779" y="52.155"/>

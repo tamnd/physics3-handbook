@@ -273,7 +273,7 @@ func Example_tiltedWell() {
 }
 ```
 
-Without the field the grid gives $-0.3896$ and $-0.1048$ eV, and the matching condition $-0.3898$ and $-0.1055$ eV. The grid is 0.2 and 0.7 meV high, more than @eq:bvp-box-error would suggest for $h = 0.005$ nm. The reason is the walls of the well, where $V$ jumps. At a jump the second derivative of the wave function jumps too, the error term of @eq:drv-second is no longer small, and the error falls only as $h$, as Volume Q2 finds for its wells. A later section of this chapter shows how to treat a jump. For the levels of an LED, a model good to a tenth of an electronvolt, the grid is already accurate enough.
+Without the field the grid gives $-0.3896$ and $-0.1048$ eV, and the matching condition $-0.3898$ and $-0.1055$ eV. The grid is 0.2 and 0.7 meV high, more than @eq:bvp-box-error would suggest for $h = 0.005$ nm. The reason is the walls of the well, where $V$ jumps. At a jump the second derivative of the wave function jumps too, the error term of @eq:drv-second is no longer small, and the error falls only as $h$, as Volume Q2 finds for its wells. For the levels of an LED, a model good to a tenth of an electronvolt, the grid is already accurate enough.
 
 In the field the lower level falls to $-0.4063$ eV, 16.8 meV down, and the upper rises to $-0.0954$ eV. The third eigenvalue, 0.0250 eV, lies above the top of the well. It is not a bound state of the electron. It is a standing wave between the walls of the grid at $\pm 10$ nm, which the program put there to end the line. Move those walls, and it moves too, while the two bound levels do not. The bound states die off outside the well over $\sqrt{c/\lvert E \rvert}$, 1.5 nm for the upper level in the field, so walls 8.5 nm from the well hardly touch them.
 

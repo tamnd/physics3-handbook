@@ -56,7 +56,7 @@ def opening_fig(a, b):
         a.segment(g(-6, lam), g(6, lam), color="muted", width=style.CTRL, dash="dashed")
         g.curve(([Z[i] for i in SHOW], w), color="accent", width=style.CTRL)
     a.label(g(2.0, E0), "-0.406\\ \\text{eV}", pos="above right")
-    a.label(g(3.2, E1), "-0.095\\ \\text{eV}", pos="above right")
+    a.label(g(6.0, E1), "-0.095\\ \\text{eV}", pos="right")
     a.text(g(-6.0, -0.13), "GaN", pos="below right", color="mutedtext")
     a.text(g(-0.3, -0.62), "InGaN", pos="below right", color="mutedtext")
     a.caption = "the well at 1.2 MV/cm"

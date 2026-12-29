@@ -1,0 +1,10 @@
+# The labels of figs/F5/f5-09-opening.py in Vietnamese.
+'$-0.406\ \text{eV}$': '$-0{,}406\ \text{eV}$'
+'$-0.095\ \text{eV}$': '$-0{,}095\ \text{eV}$'
+'GaN': 'GaN'
+'InGaN': 'InGaN'
+'(a)~the well at 1.2 MV/cm': '(a)~giếng ở 1,2 MV/cm'
+'lower level': 'mức dưới'
+'upper level': 'mức trên'
+'(b)~the levels against the field': '(b)~các mức theo điện trường'
+'Two plots side by side. Left, the energy from -0.7 to 0.1 eV against z from -6 to 6 nm. A black line runs at 0 outside the well, drops at z = -1.5 to about -0.68, rises straight across the well to about -0.32 at z = 1.5, and steps back to 0. Two dashed horizontal lines mark the levels, at about -0.41 and -0.10. On the lower one an accent bump peaks to the left of the middle. On the upper one an accent curve rises on the left, crosses its level near the middle, dips on the right, and spreads past the edges of the well. Right, the energy of the two levels, from -0.45 to -0.05 eV, against F from 0 to 2 MV/cm. The lower curve falls from about -0.39 to about -0.43, more steeply at larger F. The upper curve rises from about -0.105 to about -0.08.': 'Hai đồ thị đặt cạnh nhau. Bên trái, năng lượng từ -0,7 đến 0,1 eV theo z từ -6 đến 6 nm. Một đường đen nằm ở 0 bên ngoài giếng, tụt xuống ở z = -1,5 tới khoảng -0,68, đi lên thẳng qua giếng tới khoảng -0,32 ở z = 1,5, rồi bước trở lại 0. Hai đường ngang nét đứt đánh dấu các mức, ở khoảng -0,41 và -0,10. Trên đường dưới, một chỗ nhô màu nhấn có đỉnh ở bên trái chính giữa. Trên đường trên, một đường cong màu nhấn đi lên ở bên trái, cắt mức của nó gần chính giữa, trũng xuống ở bên phải, và lan ra quá hai mép giếng. Bên phải, năng lượng của hai mức, từ -0,45 đến -0,05 eV, theo F từ 0 đến 2 MV/cm. Đường dưới giảm từ khoảng -0,39 xuống khoảng -0,43, dốc hơn khi F lớn hơn. Đường trên tăng từ khoảng -0,105 lên khoảng -0,08.'

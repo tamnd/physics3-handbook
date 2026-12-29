@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="159.92pt" viewBox="0 0 376.04 159.92">
 <!-- figure f5-09-fin from figs/F5/f5-09-fin.py, function fin_fig; fig:bvp-fin -->
-<metadata id="m3-figure">{"name": "f5-09-fin", "source": "figs/F5/f5-09-fin.py", "function": "fin_fig", "labels": ["fig:bvp-fin"], "sha256": "b49b90d2dc8c45a80ca1f87c6549d4048048caee59a062487d6593e9e3ff89ee", "alt": "Two plots side by side. Left, theta from 37.5 to 40.5 K against x from 0 to 50 mm. An accent curve falls gently from 40 at x = 0 to about 38.1 at x = 50 and flattens at the end. Six black dots lie on it at x = 0, 10, 20, 30, 40 and 50. Right, log10 of the absolute error of the tip, from -10 to 0, against n from 10 to 10 to the 6 on a logarithmic scale. Accent dots joined by a line fall from about -3.2 at n = 5 along a dotted straight line of slope -2, labelled h squared, to about -8.8 near n = 3000, scatter there, rise to about -6.8 at n = 10 to the 4 and climb to about -2.8 at n = 10 to the 6. A dashed line, labelled first order, falls from about -0.4 at n = 5 to about -4.7 at n = 10 to the 5 and meets the accent dots at n = 10 to the 6."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-fin", "source": "figs/F5/f5-09-fin.py", "function": "fin_fig", "labels": ["fig:bvp-fin"], "sha256": "1700e8ce3f2a0756f939681d2cb74f07b5d5249b7cac34dee9957dd1268660a2", "alt": "Two plots side by side. Left, theta from 37.5 to 40.5 K against x from 0 to 50 mm. An accent curve falls gently from 40 at x = 0 to about 38.1 at x = 50 and flattens at the end. Six black dots lie on it at x = 0, 10, 20, 30, 40 and 50. Right, log10 of the absolute error of the tip, from -10 to 0, against n from 10 to 10 to the 6 on a logarithmic scale. Accent dots joined by a line fall from about -3.2 at n = 5 along a dotted straight line of slope -2, labelled h squared, to about -8.8 near n = 3000, scatter there, rise to about -6.8 at n = 10 to the 4 and climb to about -2.8 at n = 10 to the 6. A dashed line, labelled first order, falls from about -0.4 at n = 5 to about -4.7 at n = 10 to the 5 and meets the accent dots at n = 10 to the 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -476,20 +476,20 @@
 <use xlink:href="#glyph-2-11" x="291.78" y="35.007"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-15" x="254.047" y="55.473"/>
-<use xlink:href="#glyph-2-9" x="258.519" y="55.473"/>
-<use xlink:href="#glyph-2-14" x="263.331" y="55.473"/>
-<use xlink:href="#glyph-2-17" x="267.838" y="55.473"/>
-<use xlink:href="#glyph-2-6" x="271.326" y="55.473"/>
+<use xlink:href="#glyph-2-15" x="225.688" y="117.128"/>
+<use xlink:href="#glyph-2-9" x="230.16" y="117.128"/>
+<use xlink:href="#glyph-2-14" x="234.971" y="117.128"/>
+<use xlink:href="#glyph-2-17" x="239.479" y="117.128"/>
+<use xlink:href="#glyph-2-6" x="242.967" y="117.128"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-10" x="276.388" y="55.473"/>
+<use xlink:href="#glyph-2-10" x="248.029" y="117.128"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-14" x="281.093" y="55.473"/>
-<use xlink:href="#glyph-2-19" x="285.6" y="55.473"/>
-<use xlink:href="#glyph-2-20" x="288.024" y="55.473"/>
-<use xlink:href="#glyph-2-6" x="292.871" y="55.473"/>
+<use xlink:href="#glyph-2-14" x="252.733" y="117.128"/>
+<use xlink:href="#glyph-2-19" x="257.241" y="117.128"/>
+<use xlink:href="#glyph-2-20" x="259.664" y="117.128"/>
+<use xlink:href="#glyph-2-6" x="264.512" y="117.128"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-7" x="246.147" y="152.286"/>

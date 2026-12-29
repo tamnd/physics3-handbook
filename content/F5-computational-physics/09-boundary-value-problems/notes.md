@@ -9,7 +9,7 @@ Douglas Hartree computed the levels of atoms in 1928, two years after Schröding
 :::
 
 ::: note {for=history}
-Charles Sturm studied equations of the form $(p y')' + (\lambda w - q)y = 0$ in a memoir of 1836 [@sturm1836]. He showed that the zeros of a solution move toward the start as $\lambda$ grows, so that the $k$-th mode has $k$ zeros inside. The count of sign changes of the eigenvectors in @sec:bvp-eigen is the same fact on a grid. A few years earlier he had counted the real roots of a polynomial with a sequence of polynomials, and Sturm sequences still carry his name in the bisection of tridiagonal matrices.
+Charles Sturm studied equations of the form $(p y')' + (\lambda w - q)y = 0$ in a memoir of 1836 [@sturm1836]. He showed that the zeros of a solution move toward the start as $\lambda$ grows, so that mode $k$, counted from 0, has $k$ zeros inside. The count of sign changes of the eigenvectors in @sec:bvp-eigen is the same fact on a grid. A few years earlier he had counted the real roots of a polynomial with a sequence of polynomials, and Sturm sequences still carry his name in the bisection of tridiagonal matrices.
 :::
 
 ::: note {for=history}
@@ -30,7 +30,7 @@ The rise of the error of the pin beyond $n = 5000$ surprises students who have l
 
 ## Where it goes
 
-The second part of this chapter checks the grid on the finite square well and the harmonic well, with the jumps of the potential at the walls, and goes on to a quartic well. It then finds the modes of a vibrating beam and measures the tones of a ruler. Chapter 11 on partial differential equations puts the second difference of @sec:bvp-differences in two dimensions, where the tridiagonal matrix becomes a sparse one. Volume F4 treats Sturm-Liouville problems and the count of zeros of their modes, and Volume Q2 the levels of wells in quantum mechanics.
+Chapter 11 on partial differential equations puts the second difference of @sec:bvp-differences in two dimensions, where the tridiagonal matrix becomes a sparse one. Volume F4 treats Sturm-Liouville problems and the count of zeros of their modes, and Volume Q2 the levels of wells in quantum mechanics.
 
 ## Other books
 
