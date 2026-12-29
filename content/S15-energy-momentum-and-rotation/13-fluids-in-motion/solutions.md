@@ -225,7 +225,7 @@ $$ R \approx 2\sqrt{hH} + 2h\theta = 2\sqrt{hH}\left(1 + \theta\sqrt{h/H}\right)
 
 (c) In radians, \qty{2}{°} is $2 \times \pi/180 = 0.0349$. The factors $\sqrt{h/H}$ are 1.144, 0.761 and 0.447 for the bottom, middle and top holes. So the jets grow by $0.0349 \times 1.144 = 0.040$, by 0.027 and by 0.016. These are 4.0, 2.7 and 1.6 per cent. For the bottom hole, $\qty{29.7}{cm} \times 1.040 = \qty{30.9}{cm}$, the same as the exact range.
 
-(d) The bottom hole has the deepest water above it and the lowest place, so its factor $\sqrt{h/H}$ is largest. A slant of \qty{1}{°} up already lengthens its jet by 2 per cent. That is about as large as the error of a reading of $R$. So drill the bottom hole with the most care.
+(d) The bottom hole has the deepest water above it and the lowest place, so its factor $\sqrt{h/H}$ is largest. A slant of \qty{1}{°} up already lengthens its jet by 2 per cent. That is about as large as the error of a reading of $R$. So make the bottom hole with the most care.
 :::
 
 ::: answer exr:flu-mis-hose

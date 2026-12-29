@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/13-fluids-in-motion/exercises.md
-source_hash: "cee47977"
+source_hash: "8390d699"
 translator: agent
 reviewed_by: ""
 ---
