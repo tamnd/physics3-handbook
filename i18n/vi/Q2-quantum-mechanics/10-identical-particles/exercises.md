@@ -97,7 +97,7 @@ Hãy tính các mức 1s2s của heli với các hàm 1s và 2s của ion He⁺ 
 :::
 
 ::: exercise exr:idp-hydrogen-gas (Hai loại khí hiđrô) {level=3 kind=derivation}
-Phân tử H₂ có hai proton, và đó là những fermion có spin $\frac12$. Phân tử quay với mômen động lượng $l$. Hoán đổi hai proton cũng như quay đoạn thẳng nối chúng đi nửa vòng. Việc này cho phần không gian thừa số $(-1)^l$. (a) Những trạng thái spin nào của hai proton đi với $l$ chẵn, và những trạng thái nào đi với $l$ lẻ? (b) Trong khí ấm, mọi trạng thái có xác suất như nhau, và $l$ chẵn với $l$ lẻ có phần bằng nhau. Tỉ số của hai loại phân tử là bao nhiêu? (c) Bạn làm lạnh khí đến $\qty{20}{K}$, nơi nó hoá lỏng. Bậc từ $l = 0$ lên $l = 1$ tốn $\qty{0.015}{eV}$. Cuối cùng phải còn lại loại nào? (d) Nếu không có gì giúp, sự thay đổi mất nhiều ngày. Vì sao? Điều này có ý nghĩa gì với một bình chứa hiđrô lỏng? (e) Với D₂ thì điều gì thay đổi? Hạt nhân của đơteri có spin 1.
+Phân tử H₂ có hai proton, và đó là những fermion có spin $\frac12$. Phân tử quay với mômen động lượng $l$. Hoán đổi hai proton cũng như quay đoạn thẳng nối chúng đi nửa vòng. Việc này cho phần không gian thừa số $(-1)^l$. (a) Những trạng thái spin nào của hai proton đi với $l$ chẵn, và những trạng thái nào đi với $l$ lẻ? (b) Trong khí ấm, mọi trạng thái có xác suất như nhau, và các giá trị $l$ chẵn và lẻ có phần bằng nhau. Tỉ số của hai loại phân tử là bao nhiêu? (c) Bạn làm lạnh khí đến $\qty{20}{K}$, nơi nó hoá lỏng. Bậc từ $l = 0$ lên $l = 1$ tốn $\qty{0.015}{eV}$. Cuối cùng phải còn lại loại nào? (d) Nếu không có gì giúp, sự thay đổi mất nhiều ngày. Vì sao? Điều này có ý nghĩa gì với một bình chứa hiđrô lỏng? (e) Với D₂ thì điều gì thay đổi? Hạt nhân của đơteri có spin 1.
 :::
 
 ## Nhiều electron
