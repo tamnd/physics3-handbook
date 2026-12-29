@@ -1,0 +1,57 @@
+# Q2, chapter 13, fig:tdp-pulses. Two pulses at resonance with a wait between them, in the turning frame. a and b are the angles of the
+# pulses, r is the angle by which the arrow runs along during the wait. p is the probability of the state 2 at the end.
+inputs:
+  - key: a
+    label:
+      en: "Angle of the first pulse, in degrees"
+      vi: "Góc của xung thứ nhất, tính bằng độ"
+    min: 0
+    max: 360
+    step: 15
+    start: 90
+  - key: r
+    label:
+      en: "Angle during the wait, in degrees"
+      vi: "Góc quay trong lúc chờ, tính bằng độ"
+    min: 0
+    max: 360
+    step: 15
+    start: 60
+  - key: b
+    label:
+      en: "Angle of the second pulse, in degrees"
+      vi: "Góc của xung thứ hai, tính bằng độ"
+    min: 0
+    max: 360
+    step: 15
+    start: 90
+readout:
+  - key: p
+    label:
+      en: "Probability of state 2 at the end"
+      vi: "Xác suất của trạng thái 2 lúc cuối"
+    digits: 3
+say:
+  over:
+    en: "The state is turned over. The arrow points to the lower pole."
+    vi: "Trạng thái đã bị lật. Mũi tên chỉ xuống cực dưới."
+  back:
+    en: "The arrow is back at the upper pole. The probabilities show nothing of the pulses."
+    vi: "Mũi tên đã về lại cực trên. Nhìn vào xác suất thì không thấy dấu vết nào của các xung."
+  half:
+    en: "The arrow lies on the equator. Both states are equally probable."
+    vi: "Mũi tên nằm trên xích đạo. Hai trạng thái có xác suất bằng nhau."
+  some:
+    en: "The arrow ends between the poles. Both states are possible."
+    vi: "Mũi tên dừng ở giữa hai cực. Cả hai trạng thái đều có thể xảy ra."
+checks:
+  - in: {}
+    out: {p: 0.75, say: some}
+  - in: {r: 0}
+    out: {p: 1, say: over}
+  - in: {r: 180}
+    out: {p: 0, say: back}
+  - in: {b: 0}
+    out: {p: 0.5, say: half}
+  - in: {a: 180, r: 75, b: 180}
+    out: {p: 0, say: back}
