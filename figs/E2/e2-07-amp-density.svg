@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.27pt" height="151.44pt" viewBox="0 0 301.27 151.44">
-<!-- figure e2-07-amp-density from figs/E2/e2-07-amp-density.py, function density; no label -->
-<metadata id="m3-figure">{"name": "e2-07-amp-density", "source": "figs/E2/e2-07-amp-density.py", "function": "density", "labels": [], "sha256": "9583c4d410a59b15705a5af5eba95ebc9a9f00eed837ab13122ff853d7a01a38", "alt": "A graph of the voltage noise of the OPA2134, in nanovolts per root hertz on a logarithmic scale from 1 to 100, against the frequency from 1 hertz to 100 kilohertz, also logarithmic. Five dots read from the data sheet lie at about 80 at 1 hertz, 25 at 10 hertz, 12 at 100 hertz and 8 at 1 and 10 kilohertz. A curve passes close to them: flat at 8 above 1 kilohertz and rising towards low frequencies, with its corner at 90 hertz. A shaded strip from 400 hertz to 1.6 kilohertz marks the band of the labs."}</metadata>
+<!-- figure e2-07-amp-density from figs/E2/e2-07-amp-density.py, function density; fig:nse-amp-density -->
+<metadata id="m3-figure">{"name": "e2-07-amp-density", "source": "figs/E2/e2-07-amp-density.py", "function": "density", "labels": ["fig:nse-amp-density"], "sha256": "9583c4d410a59b15705a5af5eba95ebc9a9f00eed837ab13122ff853d7a01a38", "alt": "A graph of the voltage noise of the OPA2134, in nanovolts per root hertz on a logarithmic scale from 1 to 100, against the frequency from 1 hertz to 100 kilohertz, also logarithmic. Five dots read from the data sheet lie at about 80 at 1 hertz, 25 at 10 hertz, 12 at 100 hertz and 8 at 1 and 10 kilohertz. A curve passes close to them: flat at 8 above 1 kilohertz and rising towards low frequencies, with its corner at 90 hertz. A shaded strip from 400 hertz to 1.6 kilohertz marks the band of the labs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
