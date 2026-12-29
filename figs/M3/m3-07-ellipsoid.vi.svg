@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151.8pt" height="188.53pt" viewBox="0 0 151.8 188.53">
 <!-- figure m3-07-ellipsoid from figs/M3/m3-07-ellipsoid.py, function ellipsoid; fig:rgd-ellipsoid -->
-<metadata id="m3-figure">{"name": "m3-07-ellipsoid", "source": "figs/M3/m3-07-ellipsoid.py", "function": "ellipsoid", "labels": ["fig:rgd-ellipsoid"], "sha256": "92f0051b8d76db183a0a688ace20bd5a1e99ab90e5d441acdfc795dc0d484e72", "sidecar": "0c2ea3a7459a4e680033e25c4eab4685dfa0a483226dac8bff4719fcb196dc44", "alt": "An egg-shaped surface in space with three axes, L 1, L 2 and L 3 (L 3 the longest, upright). Small closed loops ring the ends of axis 1 and of axis 3, smaller the nearer they are to the axis. Two highlighted curves cross each other at the end of axis 2; they divide the loops round axis 1 from the loops round axis 3. On the far side the two highlighted curves go on, dashed."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-ellipsoid", "source": "figs/M3/m3-07-ellipsoid.py", "function": "ellipsoid", "labels": ["fig:rgd-ellipsoid"], "sha256": "17ff51b630a688ea4f0600c7fcc1084205fb387c7ca72390b6243dd1f222df8a", "sidecar": "0c2ea3a7459a4e680033e25c4eab4685dfa0a483226dac8bff4719fcb196dc44", "alt": "An egg-shaped surface in space with three axes, L 1, L 2 and L 3 (L 3 the longest, upright). Small closed loops ring the ends of axis 1 and of axis 3, smaller the nearer they are to the axis. Two highlighted curves cross each other at the end of axis 2; they divide the loops round axis 1 from the loops round axis 3. On the far side the two highlighted curves go on, dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -101,10 +101,10 @@
 <path fill="#1f2328" d="M 118.2 121.75 C 118.2 121.04 117.62 120.46 116.9 120.46 C 116.19 120.46 115.61 121.04 115.61 121.75 C 115.61 122.46 116.19 123.05 116.9 123.05 C 117.62 123.05 118.2 122.46 118.2 121.75 Z M 118.2 121.75 "/>
 <path fill="#1f2328" d="M 63.51 36.36 C 63.51 35.64 62.93 35.07 62.21 35.07 C 61.5 35.07 60.92 35.64 60.92 36.36 C 60.92 37.07 61.5 37.65 62.21 37.65 C 62.93 37.65 63.51 37.07 63.51 36.36 Z M 63.51 36.36 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="14.535" y="138.928"/>
+<use xlink:href="#glyph-0-0" x="41.623" y="117.721"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="19.338" y="140.807"/>
+<use xlink:href="#glyph-1-0" x="46.426" y="119.6"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="139.968" y="127.83"/>

@@ -93,9 +93,10 @@ def ellipsoid(c):
             draw(c, p, "ink", style.VECTOR, back=False)
     for p in crossing():
         draw(c, p, "accent", style.CURVE)
-    for i, name, pos in ((0, "L_1", "below left"), (1, "L_2", "right"), (2, "L_3", "above")):
+    # L_1 goes beside the dot of axis 1, inside the smallest loop, since its arrow points at the eye
+    for i, name, pos, at in ((0, "L_1", "above right", 0.0), (1, "L_2", "right", 0.7), (2, "L_3", "above", 0.7)):
         e = np.zeros(3)
         e[i] = 1.0
         c.path(c.P(np.array([AX[i] * e, (AX[i] + 0.7) * e])), color="ink", width=style.AXIS, arrow="->")
-        c.label(c.P((AX[i] + 0.7) * e), name, pos=pos, gap=2)
+        c.label(c.P((AX[i] + at) * e), name, pos=pos, gap=3 if at == 0 else 2)
         c.point(c.P(AX[i] * e), r=1.3)
