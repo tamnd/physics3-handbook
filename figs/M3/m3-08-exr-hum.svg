@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.21pt" height="148.71pt" viewBox="0 0 264.21 148.71">
-<!-- figure m3-08-exr-hum from figs/M3/m3-08-exr-hum.py, function hum; no label -->
-<metadata id="m3-figure">{"name": "m3-08-exr-hum", "source": "figs/M3/m3-08-exr-hum.py", "function": "hum", "labels": [], "sha256": "db9f9d2125d5bcf6531053447c237dc87a25b2e40fd82aef9c23bfce5d4dd9c4", "alt": "A computed model of a spectrum, not a recording: sound level in decibels against frequency from 0 to 400 hertz. A ragged noise floor runs near minus 72 decibels. Four narrow peaks rise from it at 47, 94, 141 and 188 hertz. The peak at 94 is the tallest, near minus 31; the one at 47 is lower, near minus 37, and those at 141 and 188 fall to near minus 40 and minus 47. Nothing stands above the floor beyond 200 hertz."}</metadata>
+<!-- figure m3-08-exr-hum from figs/M3/m3-08-exr-hum.py, function hum; fig:gyr-exr-hum -->
+<metadata id="m3-figure">{"name": "m3-08-exr-hum", "source": "figs/M3/m3-08-exr-hum.py", "function": "hum", "labels": ["fig:gyr-exr-hum"], "sha256": "db9f9d2125d5bcf6531053447c237dc87a25b2e40fd82aef9c23bfce5d4dd9c4", "alt": "A computed model of a spectrum, not a recording: sound level in decibels against frequency from 0 to 400 hertz. A ragged noise floor runs near minus 72 decibels. Four narrow peaks rise from it at 47, 94, 141 and 188 hertz. The peak at 94 is the tallest, near minus 31; the one at 47 is lower, near minus 37, and those at 141 and 188 fall to near minus 40 and minus 47. Nothing stands above the floor beyond 200 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

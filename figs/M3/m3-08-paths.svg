@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.51pt" height="107.58pt" viewBox="0 0 372.51 107.58">
-<!-- figure m3-08-paths from figs/M3/m3-08-paths.py, function paths; no label -->
-<metadata id="m3-figure">{"name": "m3-08-paths", "source": "figs/M3/m3-08-paths.py", "function": "paths", "labels": [], "sha256": "a8774a7095065b5d81086bb5e83ca5636950fe9633937013ed9d97aa71e0ef54", "alt": "Three views from above of the path of the tip of the axis of a top, each between two dashed circles, the inner one at 30 degrees. (a) Loops: the path runs between 30 and 43.5 degrees and makes a small backward loop at each visit to the inner circle. (b) Cusps: between 30 and 38.1 degrees, the path comes to a sharp point on the inner circle each time. (c) Waves: between 30 and 33.9 degrees, the path is a gentle wave that never stops going forward. In each, the path goes once round counterclockwise in about 1.1 seconds."}</metadata>
+<!-- figure m3-08-paths from figs/M3/m3-08-paths.py, function paths; fig:gyr-paths -->
+<metadata id="m3-figure">{"name": "m3-08-paths", "source": "figs/M3/m3-08-paths.py", "function": "paths", "labels": ["fig:gyr-paths"], "sha256": "a8774a7095065b5d81086bb5e83ca5636950fe9633937013ed9d97aa71e0ef54", "alt": "Three views from above of the path of the tip of the axis of a top, each between two dashed circles, the inner one at 30 degrees. (a) Loops: the path runs between 30 and 43.5 degrees and makes a small backward loop at each visit to the inner circle. (b) Cusps: between 30 and 38.1 degrees, the path comes to a sharp point on the inner circle each time. (c) Waves: between 30 and 33.9 degrees, the path is a gentle wave that never stops going forward. In each, the path goes once round counterclockwise in about 1.1 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
