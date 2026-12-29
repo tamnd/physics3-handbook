@@ -1,7 +1,7 @@
 ---
 title: Động năng của vật rắn
 source: content/M3-analytical-mechanics/07-rigid-bodies/04-rgd-kinetic-energy.md
-source_hash: "2783391d"
+source_hash: "96c013bc"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Vậy cách quay có nhiều năng lượng nhất cũng là cách quay nhanh nh
 
 Bây giờ cho vật bay tự do. Mômen động lượng $\mathbf{L}$ của nó giữ nguyên trong phòng. Năng lượng cũng giữ nguyên, vì không lực nào sinh công lên sự quay. Nhìn từ vật, $\mathbf{L}$ trông ra sao? Nó chuyển động, vì vật quay bên dưới nó. Hai quy tắc ràng buộc các thành phần của nó trong hệ trục gắn với vật. Độ dài của $\mathbf{L}$ như nhau trong mọi hệ trục, nên $L_1^2 + L_2^2 + L_3^2 = L^2$, một mặt cầu. Theo @eq:rgd-energy-l, $\mathbf{L}$ cũng nằm trên một elipxoit với các bán trục $\sqrt{2KI_1}$, $\sqrt{2KI_2}$ và $\sqrt{2KI_3}$. Vậy đầu mút của $\mathbf{L}$ chạy dọc một đường cong nơi mặt cầu và elipxoit cắt nhau (@fig:rgd-ellipsoid).
 
-::: figure fig:rgd-ellipsoid {fig=m3-07-ellipsoid width=0.8}
+::: figure fig:rgd-ellipsoid {fig=m3-07-ellipsoid interactive=rgd-ellipsoid width=0.8}
 Elipxoit năng lượng của cuốn sách trong không gian của $\mathbf{L}$. Trên đó là các đường cong mà đầu mút của $\mathbf{L}$ có thể chạy theo, mỗi đường ứng với một độ lớn của $L$. Gần trục có mômen nhỏ nhất (1) và gần trục có mômen lớn nhất (3), các đường cong là những vòng nhỏ. Qua trục giữa (2) có hai đường cong cắt nhau tại đó, nằm trong hai mặt phẳng lệch $59{,}9^\circ$ so với trục 1. Chúng tách các vòng quanh trục 1 khỏi các vòng quanh trục 3. Các phần nét đứt của hai đường cong cắt nhau nằm ở mặt sau của elipxoit.
 :::
 
@@ -62,7 +62,7 @@ $$ L_1^2\Bigl(\frac{1}{I_1} - \frac{1}{I_2}\Bigr) - L_3^2\Bigl(\frac{1}{I_2} - \
 
 Khi vế phải bằng không, vế trái tách thành hai thừa số bậc nhất. Giao tuyến khi đó là hai mặt phẳng qua trục 2, cắt mặt cầu theo hai đường tròn lớn. Với cuốn sách, chúng lệch $\arctan 1{,}72 = 59{,}9^\circ$ so với trục 1.
 
-Các đường này kể một câu chuyện trước cả khi có phương trình chuyển động nào. Một sự quay gần trục 1 hoặc trục 3 giữ $\mathbf{L}$ trên một vòng nhỏ, nên vật chỉ lắc nhẹ. Một sự quay gần trục 2 đặt $\mathbf{L}$ trên một đường gần các đường cong cắt nhau. Các đường cong ấy dẫn từ đầu này của trục 2 sang đầu kia, nên vật lật ngược. Đó là chiếc điện thoại của @fig:rgd-opening. Quay với \qty{10}{rad/s} chỉ quanh trục 2, nó có $L = \qty{3.113e-3}{kg m^2/s}$ và $2K = L^2/I_2 = \qty{0.0311}{J}$. Với $L$ này, các cận chạy từ $L^2/I_3 = \qty{0.0253}{J}$ đến $L^2/I_1 = \qty{0.131}{J}$, và lần tung nằm trên các đường cong cắt nhau. Nó rời trục 2 nhanh đến đâu thì cần đến các phương trình chuyển động, sẽ có ở phần sau của chương.
+Các đường này kể một câu chuyện trước cả khi có phương trình chuyển động nào. Một sự quay gần trục 1 hoặc trục 3 giữ $\mathbf{L}$ trên một vòng nhỏ, nên vật chỉ lắc nhẹ. Một sự quay gần trục 2 đặt $\mathbf{L}$ trên một đường gần các đường cong cắt nhau. Các đường cong ấy dẫn từ đầu này của trục 2 sang đầu kia, nên vật lật ngược. Đó là chiếc điện thoại của @fig:rgd-opening. Quay với \qty{10}{rad/s} chỉ quanh trục 2, nó có $L = \qty{3.113e-3}{kg m^2/s}$ và $2K = L^2/I_2 = \qty{0.0311}{J}$. Với $L$ này, các cận chạy từ $L^2/I_3 = \qty{0.0253}{J}$ đến $L^2/I_1 = \qty{0.131}{J}$, và lần tung nằm trên các đường cong cắt nhau. Nó rời trục 2 nhanh đến đâu thì cần đến các phương trình chuyển động của @sec:rgd-euler-equations, và @sec:rgd-intermediate-axis sẽ tính điều đó.
 
 ## Bức tranh của Poinsot
 
