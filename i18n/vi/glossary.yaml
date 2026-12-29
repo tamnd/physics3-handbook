@@ -7597,6 +7597,46 @@ entries:
     home: E2
     source: university textbooks
     note: the howl of a microphone near its speaker
+  - en: noise
+    vi: nhiễu
+    home: E2
+    source: university textbooks
+    note: a random voltage or current that no signal drives
+  - en: noise spectral density
+    vi: mật độ phổ nhiễu
+    home: E2
+    source: university textbooks
+  - en: white noise
+    vi: nhiễu trắng
+    home: E2
+    source: university textbooks
+  - en: noise bandwidth
+    vi: băng thông nhiễu
+    home: E2
+    source: university textbooks
+  - en: signal-to-noise ratio
+    vi: tỉ số tín hiệu trên nhiễu
+    home: E2
+    source: university textbooks
+  - en: Johnson noise
+    vi: nhiễu Johnson
+    home: E2
+    source: university textbooks
+    note: also thermal noise, nhiễu nhiệt
+  - en: shot noise
+    vi: nhiễu bắn
+    home: E2
+    source: university textbooks
+  - en: flicker noise
+    vi: nhiễu nhấp nháy
+    home: E2
+    source: university textbooks
+    note: also 1/f noise, nhiễu 1/f
+  - en: hum
+    vi: tiếng ù
+    home: E2
+    source: university textbooks
+    note: lines of the mains frequency and its multiples in a spectrum
   - en: old unit
     vi: đơn vị đo cổ
     home: F7

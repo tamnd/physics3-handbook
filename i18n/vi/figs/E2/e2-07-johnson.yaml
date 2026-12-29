@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-07-johnson.py in Vietnamese.
+'Two graphs. The first shows a ragged noise voltage against time from 0 to 5 milliseconds, on a scale from minus 20 to 20 microvolts, marked 5.7 microvolts rms. The second shows the root of its spectral density against the frequency from 0 to 24 kilohertz: a jagged line that scatters about a flat dashed level at 40 nanovolts per root hertz up to 20 kilohertz, the edge of the band, and drops to zero above it.': 'Hai đồ thị. Đồ thị thứ nhất cho một hiệu điện thế nhiễu lởm chởm theo thời gian từ 0 đến 5 mili giây, trên thang từ trừ 20 đến 20 micrôvôn, ghi 5,7 micrôvôn hiệu dụng. Đồ thị thứ hai cho căn bậc hai của mật độ phổ của nó theo tần số từ 0 đến 24 kilôhéc: một đường răng cưa tản mát quanh một mức nét đứt nằm ngang ở 40 nanôvôn trên căn héc cho tới 20 kilôhéc, mép của dải, và rơi xuống không ở phía trên.'
+'(a)~the trace': '(a)~đường ghi'
+'(b)~its spectral density': '(b)~mật độ phổ của nó'
