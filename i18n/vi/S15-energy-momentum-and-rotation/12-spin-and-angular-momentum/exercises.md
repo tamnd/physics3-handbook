@@ -11,7 +11,7 @@ Hãy cho mỗi đáp số kèm đơn vị, với số chữ số có nghĩa mà 
 ## Mômen động lượng và mômen lực
 
 ::: exercise exr:amo-car-post (Ô tô đi qua cột đèn) {level=1 kind=computation}
-Một ô tô \qty{1200}{kg} chạy đều với tốc độ \qty{15}{m/s} trên một con đường thẳng. Một cột đèn đứng bên đường, cách đường đi của ô tô \qty{8.0}{m}. Nhìn từ trên xuống, ô tô đi qua cột đèn theo chiều ngược chiều kim đồng hồ. Lấy trục thẳng đứng đi qua cột đèn. (a) Tìm động lượng của ô tô, và mômen động lượng của nó đối với trục, kèm dấu. (b) Sau đó ô tô đã đi quá điểm gần cột đèn nhất \qty{60}{m}. Tìm khoảng cách từ ô tô tới cột đèn, và mômen động lượng của ô tô đối với trục lúc đó. (c) Một ô tô thứ hai cùng khối lượng chạy với cùng tốc độ, thẳng về phía cột đèn. Cho biết mômen động lượng của ô tô này đối với trục.
+Một ô tô \qty{1200}{kg} chạy đều với tốc độ \qty{15}{m/s} trên một con đường thẳng. Một cột đèn đứng bên đường, cách đường đi của ô tô \qty{8.0}{m}. Nhìn từ trên xuống, ô tô đi qua cột đèn ngược chiều kim đồng hồ. Lấy trục thẳng đứng đi qua cột đèn. (a) Tìm động lượng của ô tô, và mômen động lượng của nó đối với trục, kèm dấu. (b) Sau đó ô tô đã đi quá điểm gần cột đèn nhất \qty{60}{m}. Tìm khoảng cách từ ô tô tới cột đèn, và mômen động lượng của ô tô đối với trục lúc đó. (c) Một ô tô thứ hai cùng khối lượng chạy với cùng tốc độ, thẳng về phía cột đèn. Cho biết mômen động lượng của ô tô này đối với trục.
 :::
 
 ::: exercise exr:amo-grinder (Bánh mài) {level=2 kind=computation}
