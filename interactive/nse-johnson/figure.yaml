@@ -1,0 +1,84 @@
+# E2, chapter 7, fig:nse-johnson. The Johnson noise of a resistor R at the temperature T in a band from 0 to B: the
+# trace of its first 5 ms and its spectral density by Welch's method, made as figs/E2/e2-07-johnson.py, from the
+# generator of figs/E2/_e2_07.lcg_gauss. The density is 4 k_B T R and the rms value sqrt(4 k_B T R B). The reader
+# sets R (on a log scale, by its power of ten lg), T in degrees Celsius and B. The start, 100 kohm, 20 degrees and
+# 20 kHz, is the still: 40.2 nV/sqrt Hz and 5.69 uV.
+inputs:
+  - key: lg
+    label:
+      en: "Resistance, <var>R</var>, as a power of ten in ohms (2 is 100 Ω, 7 is 10 MΩ)"
+      vi: "Điện trở, <var>R</var>, theo lũy thừa của mười tính bằng ôm (2 là 100 Ω, 7 là 10 MΩ)"
+    min: 2
+    max: 7
+    step: 0.1
+    start: 5
+  - key: tc
+    label:
+      en: "Temperature of the resistor (°C)"
+      vi: "Nhiệt độ của điện trở (°C)"
+    min: -269
+    max: 300
+    step: 1
+    start: 20
+  - key: band
+    label:
+      en: "Band, from 0 to <var>B</var> (kHz)"
+      vi: "Dải tần, từ 0 đến <var>B</var> (kHz)"
+    min: 1
+    max: 24
+    step: 1
+    start: 20
+readout:
+  - key: R
+    label:
+      en: "Resistance, <var>R</var>"
+      vi: "Điện trở, <var>R</var>"
+    unit: "kΩ"
+    digits: 2
+  - key: e
+    label:
+      en: "Noise density, √(4<var>k</var><sub>B</sub><var>TR</var>)"
+      vi: "Mật độ nhiễu, √(4<var>k</var><sub>B</sub><var>TR</var>)"
+    unit: "nV/√Hz"
+    digits: 2
+  - key: u
+    label:
+      en: "Noise in the band, rms value"
+      vi: "Nhiễu trong dải tần, giá trị hiệu dụng"
+    unit: "µV"
+    digits: 3
+say:
+  base:
+    en: "The flat line of the spectrum is at {e} nV/√Hz and moves with R and T. The band of {band} kHz lets {u} µV rms reach the trace."
+    vi: "Đường nằm ngang của phổ ở mức {e} nV/√Hz và thay đổi theo R và T. Dải tần {band} kHz cho {u} µV hiệu dụng đi tới đường ghi."
+  narrow:
+    en: "A narrow band: the flat line stays at {e} nV/√Hz, but less of it reaches the trace, {u} µV rms. The trace grows as the square root of the band."
+    vi: "Dải tần hẹp: đường nằm ngang vẫn ở mức {e} nV/√Hz, nhưng phần tới được đường ghi ít hơn, {u} µV hiệu dụng. Đường ghi lớn lên theo căn bậc hai của dải tần."
+  cold:
+    en: "A cold resistor: the noise falls only as the square root of the absolute temperature. The density is now {e} nV/√Hz."
+    vi: "Điện trở lạnh: nhiễu chỉ giảm theo căn bậc hai của nhiệt độ tuyệt đối. Lúc này mật độ nhiễu là {e} nV/√Hz."
+checks:
+  # the start, the still: 100 kohm at 20 degrees in 20 kHz
+  - in: {}
+    out: {R: 100, e: 40.23616554046869, u: 5.690253100521979, say: base}
+  # Example ex:nse-ten-kilohm: 10 kohm in 10 kHz
+  - in: {lg: 4, band: 10}
+    out: {R: 10, e: 12.72379274194609, u: 1.272379274194609, say: base}
+  # the same in melting ice
+  - in: {lg: 4, tc: 0, band: 10}
+    out: {R: 10, e: 12.28208898111392, u: 1.228208898111392, say: base}
+  # the same in liquid nitrogen, 77 K
+  - in: {lg: 4, tc: -196, band: 10}
+    out: {R: 10, e: 6.52739060727945, u: 0.6527390607279451, say: cold}
+  # 1 Mohm in 20 kHz, as the opening
+  - in: {lg: 6}
+    out: {R: 1000, e: 127.2379274194609, u: 17.99416026048451, say: base}
+  # a narrow band of 3 kHz
+  - in: {band: 3}
+    out: {R: 100, e: 40.23616554046869, u: 2.203825549402675, say: narrow}
+  # the low corner: 100 ohm in liquid helium in 1 kHz
+  - in: {lg: 2, tc: -269, band: 1}
+    out: {R: 0.1, e: 0.1513894758561502, u: 0.004787355574845039, say: cold}
+  # the high corner: 10 Mohm at 300 degrees in the full band
+  - in: {lg: 7, tc: 300, band: 24}
+    out: {R: 10000, e: 562.6078472079821, u: 87.15883290728485, say: base}
