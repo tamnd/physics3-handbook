@@ -31,5 +31,5 @@ ALT = ("Three curves of energy against the phase from 0 to 180 degrees. At 0 one
 def flux(c):
     f = ph.Frame(c, (0, 180), (-2.5, 2.5), box=(0, 0, 6.6, 3.8))
     f.axes(r"\varphi", "E/A", "°", "", xticks=range(0, 181, 30), yticks=range(-2, 3))
-    for k, color in ((0, "accent"), (1, "ink"), (-1, "series2")):
+    for k, color in ((0, "accent"), (1, "ink"), (-1, "muted")):
         f.curve(lambda d, k=k: level(k, d), n=180, color=color)
