@@ -4,6 +4,7 @@
 package mcmc
 
 import (
+	"fmt"
 	"math"
 	"testing"
 
@@ -54,6 +55,13 @@ func TestHMCEdge(t *testing.T) {
 		near(t, "mean |dH|", absMean(dh), w[1], 0.005*w[1])
 	}
 	near(t, "limit", 2*math.Sqrt(1-0.9), 0.632, 0.0005)
+	// at eps = 0.6 each step turns the phase of the narrow oscillation by acos(1 - 0.36/0.2) = 2.498, and five
+	// steps by 12.49, close to 4 pi: the energy error nearly cancels. Four or six steps miss it.
+	near(t, "turn", math.Acos(1-0.36/0.2), 2.498, 0.0005)
+	for l, w := range map[int]float64{4: 0.58135, 5: 0.93245, 6: 0.51665} {
+		_, acc, _ := HMC(Gauss(0.9), GaussGrad(0.9), []float64{0, 0}, []float64{1, 1}, 0.6, l, 20000, seed(60))
+		near(t, fmt.Sprintf("acceptance at L = %d", l), float64(acc)/20000, w, 0.00005)
+	}
 	// Trajectory draws the path of the first step of HMC with the same momentum
 	rng := seed(66)
 	p := []float64{rng.NormFloat64(), rng.NormFloat64()}

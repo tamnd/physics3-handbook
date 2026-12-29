@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="150.17pt" viewBox="0 0 375.7 150.17">
 <!-- figure f6-05-path from figs/F6/f6-05-path.py, function path; fig:mcm-path -->
-<metadata id="m3-figure">{"name": "f6-05-path", "source": "figs/F6/f6-05-path.py", "function": "path", "labels": ["fig:mcm-path"], "sha256": "99e1efb91de333e3c346488011a7d2690ec2cf2ebde1f3db6fe7f89129f812f7", "alt": "Two maps of q0, from -0.56 to -0.34, against delta, from 0 to 0.064, each with two nested tilted ovals around delta = 0.032, q0 = -0.45. (a) A path of short straight steps joins eight dots that wander inside the ovals from the centre. (b) A dense cloud of 5000 small dots fills the ovals and thins out beyond them."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-path", "source": "figs/F6/f6-05-path.py", "function": "path", "labels": ["fig:mcm-path"], "sha256": "0b29bcb7e7e0f610479daa5c0a3782b43293d6d7992ca7478956867ed5e9f2a3", "alt": "Two maps of q0, from -0.56 to -0.34, against delta, from 0 to 0.064, each with two nested tilted ovals around delta = 0.032, q0 = -0.45. (a) A path of short straight steps joins eight dots that wander inside the ovals from the centre. (b) A dense cloud of 5000 small dots fills the ovals and thins out beyond them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

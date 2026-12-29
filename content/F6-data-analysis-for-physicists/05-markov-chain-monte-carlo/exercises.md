@@ -75,7 +75,7 @@ On the standard normal target the leapfrog of step $\epsilon$ gives $\theta_n = 
 :::
 
 ::: exercise exr:mcm-hmc-ridge {level=2 kind=computation}
-On the damped sine of @sec:mcm-convergence, the false minimum at 3.47 Hz has $\chi^2 = 2419.2$, and the ridge at 3.18 Hz has $\chi^2 = 2430.7$. (a) How many units of $U$ must a chain climb to cross the ridge? (b) In two dimensions the kinetic energy $\tfrac12(\phi_1^2 + \phi_2^2)$ of a fresh momentum has the density $e^{-K}$. With what probability does it exceed the height of (a)? (c) Could a Hamiltonian chain leave the false minimum in 10 000 trajectories? What does (b) leave out? (d) From the minimum at 4.18 Hz, with $\chi^2 = 2403.9$, the ridge at 3.80 Hz has $\chi^2 = 2436.0$. Repeat (a) and (b).
+On the damped sine of @sec:mcm-convergence, the false minimum at 3.47 Hz has $\chi^2 = 2419.2$, and the ridge at 3.18 Hz has $\chi^2 = 2430.7$. (a) How many units of $U$ must a chain climb to cross the ridge? (b) In two dimensions the kinetic energy $\tfrac12(\phi_1^2 + \phi_2^2)$ of a fresh momentum has the density $e^{-K}$. With what probability does it exceed the height of (a)? (c) Could a Hamiltonian chain leave the false minimum in 10 000 trajectories? What does (b) leave out? (d) From the minimum at 4.18 Hz, with $\chi^2 = 2403.9$, the ridge at 3.83 Hz has $\chi^2 = 2436.0$. Repeat (a) and (b).
 :::
 
 ## Has the chain converged?

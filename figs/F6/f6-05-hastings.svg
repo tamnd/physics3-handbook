@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.11pt" height="135.56pt" viewBox="0 0 298.11 135.56">
 <!-- figure f6-05-hastings from figs/F6/f6-05-hastings.py, function hastings; fig:mcm-hastings -->
-<metadata id="m3-figure">{"name": "f6-05-hastings", "source": "figs/F6/f6-05-hastings.py", "function": "hastings", "labels": ["fig:mcm-hastings"], "sha256": "174aaee8cae3a0b1735f61093de82e83d954f0446031e575c37ae43991dbc70b", "alt": "A graph of density from 0 to 0.13 against mu from 0 to 30. Two step outlines of histograms, each with a smooth curve on it. The coloured one, with the Hastings factor, peaks at 12; the black one, without it, peaks at 11 and sits a little to the left of the coloured one."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-hastings", "source": "figs/F6/f6-05-hastings.py", "function": "hastings", "labels": ["fig:mcm-hastings"], "sha256": "9f7f99d5c7eacd587dd2b1a3c2a85301e276d1d721e8637df2da97ff5c41e251", "alt": "A graph of density from 0 to 0.13 against mu from 0 to 30. Two step outlines of histograms, each with a smooth curve on it. The coloured one, with the Hastings factor, peaks at 12; the black one, without it, peaks at 11 and sits a little to the left of the coloured one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

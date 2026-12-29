@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.06pt" height="150.31pt" viewBox="0 0 374.06 150.31">
 <!-- figure f6-05-opening from figs/F6/f6-05-opening.py, function opening; fig:mcm-opening -->
-<metadata id="m3-figure">{"name": "f6-05-opening", "source": "figs/F6/f6-05-opening.py", "function": "opening", "labels": ["fig:mcm-opening"], "sha256": "149a09f311c46cbbf8f6fb5ae3a5f44dbafcd2f2a838323d816a5eabe277b23e", "alt": "Two graphs. (a) A map of q0, from -0.6 to -0.3, against delta, from 0 to 0.064, covered by a regular grid of 240 grey dots. Two nested tilted ovals around delta = 0.032, q0 = -0.45 hold only 29 of them, drawn in colour. (b) Twenty offsets, from -0.08 to 0.08, against the redshift from 0 to 0.5. Each has a black bar of about plus or minus 0.02, and a coloured dot for the mean of the chain sits on the centre of each bar. The offsets scatter about zero."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-opening", "source": "figs/F6/f6-05-opening.py", "function": "opening", "labels": ["fig:mcm-opening"], "sha256": "7014bc16b5be529030df6a5c407615376f9504c77e174a37d7ca69e7c7c49b11", "alt": "Two graphs. (a) A map of q0, from -0.6 to -0.3, against delta, from 0 to 0.064, covered by a regular grid of 240 grey dots. Two nested tilted ovals around delta = 0.032, q0 = -0.45 hold only 29 of them, drawn in colour. (b) Twenty offsets, from -0.08 to 0.08, against the redshift from 0 to 0.5. Each has a black bar of about plus or minus 0.02, and a coloured dot for the mean of the chain sits on the centre of each bar. The offsets scatter about zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
