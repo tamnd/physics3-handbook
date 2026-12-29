@@ -2392,6 +2392,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the dip of the cord below the line of its posts'
+      # R1 Special Relativity, chapter 11
+      - scope: R1/11-electromagnetism-and-relativity
+        meaning: 'the speed of the charge beside the wire, in the frame of the wire'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -5766,6 +5769,9 @@ symbols:
       # F4 chapter 10, Bessel functions
       - scope: F4/10-bessel
         meaning: 'the scaled angle $kR\sin\theta$ of the Airy pattern'
+      # R1 Special Relativity, chapter 11
+      - scope: R1/11-electromagnetism-and-relativity
+        meaning: 'the drift speed of the electrons of the wire'
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -10173,6 +10179,10 @@ symbols:
     macro: '\lambda'''
     meaning: 'the wavelength of the scattered photon'
     volume: Q1
+    local:
+      # R1 Special Relativity, chapter 11
+      - scope: R1/11-electromagnetism-and-relativity
+        meaning: 'the net charge on each length of the wire in the frame of the charge'
   - latex: '\lambda_\mathrm{C}'
     macro: '\lambda_\mathrm{C}'
     meaning: 'the Compton wavelength of the electron, $h/(m_\mathrm{e}c)$'
@@ -13609,6 +13619,15 @@ symbols:
   - latex: '\theta_\mathrm{h}'
     macro: '\theta_\mathrm{h}'
     meaning: 'the half angle of the cone into which a fast source sends half of its photons'
+    volume: R1
+  # R1 Special Relativity, chapter 11
+  - latex: '\mathbf{E}'''
+    macro: '\mathbf{E}'''
+    meaning: 'the electric field in the frame $S''$'
+    volume: R1
+  - latex: '\mathbf{B}'''
+    macro: '\mathbf{B}'''
+    meaning: 'the magnetic field in the frame $S''$'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
