@@ -557,6 +557,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the strength of a coupling between two states, $2/\hbar$ times its entry; the Rabi frequency'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the rate of the steady spin about one principal axis'
@@ -634,6 +637,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the entry of a push $W\cos\omega t$ between two states'
       # F6 chapter 6, Monte Carlo errors
       - scope: F6/06-monte-carlo-errors
         meaning: 'the window: the last lag summed into $\hat\tau$'
@@ -784,6 +790,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the angle of a pulse'
       # F6 chapter 6, Monte Carlo errors
       - scope: F6/06-monte-carlo-errors
         meaning: 'a statistic of the data'
@@ -1053,6 +1062,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the wait between two pulses'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the time between two flips'
@@ -1213,6 +1225,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the dipole of a transition'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the distance of two places on the detector'
@@ -1489,6 +1504,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the size of the coupling to one final state'
       # F5 chapter 9, Boundary-value and eigenvalue problems
       - scope: F5/09-boundary-value-problems
         meaning: 'the weight of the cable per metre'
@@ -1865,6 +1883,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the rate of a decay'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the natural width of a peak in energy, $\hbar/\tau$'
@@ -2079,6 +2100,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the angular frequency of the push'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the angular velocity of a body about an axis, in rad/s'
@@ -2245,6 +2269,9 @@ symbols:
     meaning: the amplitude of the magnetic field of a sine wave
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the steady field'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the field at the height of the middle of the beam'
@@ -3158,6 +3185,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the length of a push; the lifetime of a state'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the time by which a wave is delayed, and the optical depth'
@@ -3266,6 +3296,9 @@ symbols:
     concept: lc-circuit
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the distance of the two levels, divided by $\hbar$'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the natural angular frequency of a bound electron'
@@ -3782,6 +3815,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the total push of a force, a momentum'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the pressure of the electrons'
@@ -3911,6 +3947,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the probability of the upper level'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the probability to find the electron inside a ball'
@@ -4727,6 +4766,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the rate of spontaneous emission'
       # E3 chapter 13, Light in matter
       - scope: E3/13-light-in-matter
         meaning: 'the constant term of Cauchy''s formula, and the apex angle of a prism'
@@ -4943,6 +4985,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the share of the energy that goes over'
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the overlap of the two atomic states'
@@ -5172,6 +5217,9 @@ symbols:
     meaning: the period of a pendulum at small amplitude
     volume: M2
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the period of a spring'
       # R1 Special Relativity, chapter 2
       - scope: R1/02-the-two-postulates
         meaning: 'the tick of a light clock in its own frame'
@@ -5449,6 +5497,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the detuning, $\omega - \omega_0$'
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the amplitude of the error of a guess'
@@ -6221,6 +6272,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the length of a simple pendulum with the same angular frequency'
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the length of a soft wall'
@@ -6625,6 +6679,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the distance of the levels of a band'
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the energy divided by the height of a sharp edge'
@@ -7626,6 +7683,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the rate at which light pushes atoms up or down'
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the distance of the two protons'
@@ -8813,6 +8873,9 @@ symbols:
     meaning: the largest shortening of the leg
     volume: B1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the extra length of the second thread'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the change of the angular momentum, in kg m²/s'
@@ -9333,6 +9396,9 @@ symbols:
     meaning: 'the first constant of Wien''s law'
     volume: Q1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the amplitude of state 1'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'complex numbers that multiply two solutions'
@@ -9344,6 +9410,9 @@ symbols:
     meaning: 'the second constant of Wien''s law, $hc/k_\mathrm{B}$'
     volume: Q1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the amplitude of state 2'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'complex numbers that multiply two solutions'
@@ -9550,6 +9619,9 @@ symbols:
     meaning: 'the semi-major axis of the orbit of the second star of a binary around the centre of mass'
     volume: A1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the amplitude of state 2 without its hand'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the quadratic coefficient of the parabola through the dips'
@@ -9676,6 +9748,10 @@ symbols:
     macro: 'E_k'
     meaning: 'the expected number of intervals in the class $k$'
     volume: Q1
+    local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the energy of the final state number $k$'
   - latex: '\lambda_1'
     macro: '\lambda_1'
     meaning: 'the decay constant of the parent'
@@ -9814,6 +9890,9 @@ symbols:
     meaning: 'the energy of the first state of a jump'
     volume: Q1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the energy of the start state'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the energy of lepton $i$'
@@ -10761,10 +10840,18 @@ symbols:
     macro: 'b_1'
     meaning: a coefficient of a calibration
     volume: Q1
+    local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the amplitude of state 1 in the turning frame'
   - latex: 'b_2'
     macro: 'b_2'
     meaning: a coefficient of a calibration
     volume: Q1
+    local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the amplitude of state 2 in the turning frame'
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 2
   - latex: 'a_0'
     macro: 'a_0'
@@ -10951,6 +11038,9 @@ symbols:
     meaning: 'the Fourier coefficient of $\cos n\omega t$'
     volume: F3
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the amplitude of state $n$ without its hand'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the value number $n$ of an observable'
@@ -11169,6 +11259,31 @@ symbols:
     macro: '\vartheta'
     meaning: 'the angle between two directions'
     volume: Q2
+  # Q2 Quantum Mechanics, chapter 13
+  - latex: '\Omega_\mathrm{eff}'
+    macro: '\Omega_\mathrm{eff}'
+    meaning: 'the angular frequency of the exchange, $\sqrt{\Omega^2 + \delta^2}$'
+    volume: Q2
+  - latex: 'B_1'
+    macro: 'B_1'
+    meaning: 'the field that turns'
+    volume: Q2
+  - latex: '\varrho'
+    macro: '\varrho'
+    meaning: 'the density of states, the number of states per unit of energy'
+    volume: Q2
+  - latex: '\mathcal{E}_0'
+    macro: '\mathcal{E}_0'
+    meaning: 'the amplitude of the electric field of a light wave'
+    volume: Q2
+  - latex: 'z_{21}'
+    macro: 'z_{21}'
+    meaning: 'the entry of the place $z$ between the states 1 and 2'
+    volume: Q2
+  - latex: 'H''_{21}'
+    macro: 'H''_{21}'
+    meaning: 'the entry of the push between the states 1 and 2'
+    volume: Q2
   # Q2 Quantum Mechanics, chapter 12
   - latex: 'E_\mathrm{loc}'
     macro: 'E_\mathrm{loc}'
@@ -11193,6 +11308,10 @@ symbols:
     meaning: 'the small term'
     concept: perturbation-theory
     volume: Q2
+    local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the energy operator of the push'
   - latex: 'E_n^{(0)}'
     macro: 'E_n^{(0)}'
     meaning: 'the level $n$ without the small term'
@@ -12000,6 +12119,9 @@ symbols:
     meaning: 'the distance between the blue and the red focus'
     volume: E3
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the full width of a resonance at half height; the distance of two fringes'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the full width of a line or a spectrum at half height'
@@ -12014,6 +12136,9 @@ symbols:
     meaning: 'the power of the crown lens of an achromat'
     volume: E3
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the probability of the first excited state of a spring after a push'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the share of the first detector behind two paths'
@@ -12025,6 +12150,9 @@ symbols:
     meaning: 'the power of the flint lens of an achromat'
     volume: E3
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the probability of state 2'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the share of the second detector behind two paths'
@@ -12220,6 +12348,9 @@ symbols:
     meaning: 'a delay'
     volume: F4
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the time after which the first pendulum rests, for equal threads'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the initial time'
@@ -14007,6 +14138,9 @@ symbols:
     meaning: 'the time at which light reaches the rear door'
     volume: R1
     local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the return time of a band of levels with equal distances'
       # E2 chapter 2, Signals in time and frequency
       - scope: E2/02-signals-in-time-and-frequency
         meaning: 'the rise time of a step response, from 10 to 90 percent'
