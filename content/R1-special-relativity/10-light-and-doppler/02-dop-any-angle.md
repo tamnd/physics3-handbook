@@ -55,9 +55,7 @@ The term of first order, $\beta\cos\theta$, is the shift of sound and of Newton'
 The same photon can be described from $S'$. Let it leave the source at the angle $\theta'$ to the $+x$ axis in $S'$. Its four-momentum in $S'$ is $(E'/c)(1, \cos\theta', \sin\theta', 0)$, with $E' = hf_0$. The boost from $S'$ back to $S$ has $-\beta$ in place of $\beta$ (@eq:lrt-inverse), so its first row gives
 
 $$
-\frac{E}{c} = \gamma \left( \frac{E'}{c} + \beta\,\frac{E'}{c}\cos\theta' \right) ,
-\qquad
-\frac{f}{f_0} = \gamma\,(1 + \beta\cos\theta') .
+\frac{E}{c} = \gamma \left( \frac{E'}{c} + \beta\,\frac{E'}{c}\cos\theta' \right) , \qquad \frac{f}{f_0} = \gamma\,(1 + \beta\cos\theta') .
 $$ {#eq:dop-angle-source}
 
 Light that the source sends at right angles in its own frame, $\theta' = 90°$, arrives with $f = \gamma f_0$, shifted toward the blue.

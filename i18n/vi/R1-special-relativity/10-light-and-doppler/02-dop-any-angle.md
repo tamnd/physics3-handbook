@@ -1,7 +1,7 @@
 ---
 title: Ở mọi góc, hiệu ứng ngang
 source: content/R1-special-relativity/10-light-and-doppler/02-dop-any-angle.md
-source_hash: "c4c643dc"
+source_hash: "4a20148b"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,9 +59,7 @@ Số hạng bậc nhất, $\beta\cos\theta$, là sự dịch chuyển của âm 
 Cũng photon đó có thể được mô tả từ $S'$. Cho nó rời nguồn theo góc $\theta'$ so với trục $+x$ trong $S'$. Động lượng bốn chiều của nó trong $S'$ là $(E'/c)(1, \cos\theta', \sin\theta', 0)$, với $E' = hf_0$. Phép chuyển hệ từ $S'$ về $S$ có $-\beta$ thay cho $\beta$ (@eq:lrt-inverse), nên dòng thứ nhất của nó cho
 
 $$
-\frac{E}{c} = \gamma \left( \frac{E'}{c} + \beta\,\frac{E'}{c}\cos\theta' \right) ,
-\qquad
-\frac{f}{f_0} = \gamma\,(1 + \beta\cos\theta') .
+\frac{E}{c} = \gamma \left( \frac{E'}{c} + \beta\,\frac{E'}{c}\cos\theta' \right) , \qquad \frac{f}{f_0} = \gamma\,(1 + \beta\cos\theta') .
 $$ {#eq:dop-angle-source}
 
 Ánh sáng mà nguồn phát theo phương vuông góc trong hệ quy chiếu của chính nó, $\theta' = 90°$, tới nơi với $f = \gamma f_0$, tức là bị dịch về phía xanh.
