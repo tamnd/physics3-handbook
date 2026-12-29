@@ -287,6 +287,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # Q2 chapter 11, Perturbation theory
+      - scope: Q2/11-perturbation-theory
+        meaning: 'the knob that turns the small term on'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the factor in the step $\eta r^{3/2}$ that changes along an orbit'
@@ -619,6 +622,9 @@ symbols:
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the variance within the chains'
+      # Q2 chapter 11, Perturbation theory
+      - scope: Q2/11-perturbation-theory
+        meaning: 'the number that connects two states'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the width of the beam in the lab; elsewhere half of a window of energy'
@@ -757,6 +763,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'tilt'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the angle of a slope, in degrees'
@@ -1846,6 +1855,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the line of nodes'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the principal quantum number'
@@ -2201,6 +2213,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: '$p_\psi^2/(4I_1\,mgl)$, for a top let go at rest'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'an eigenvalue, the square of a frequency in units of $k/M$'
@@ -3067,6 +3082,9 @@ symbols:
     concept: electromotive-force
     volume: E1
     local:
+      # Q2 chapter 11, Perturbation theory
+      - scope: Q2/11-perturbation-theory
+        meaning: 'the strength of the electric field'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the electric field'
@@ -3991,6 +4009,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'spin'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the wave function of a pair'
@@ -5926,6 +5947,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # Q2 chapter 11, Perturbation theory
+      - scope: Q2/11-perturbation-theory
+        meaning: 'the strength of the spin-orbit coupling'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the distance in units of $x_0$'
@@ -6223,6 +6247,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q2 chapter 11, Perturbation theory
+      - scope: Q2/11-perturbation-theory
+        meaning: 'the strength of the term with $x^4$'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'a second state of one particle, as a function of the place'
@@ -6419,6 +6446,9 @@ symbols:
     concept: normal-mode
     volume: M2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the components of $\boldsymbol\omega$ in body axes'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the angular velocity before a change of shape, in rad/s'
@@ -6428,6 +6458,9 @@ symbols:
     concept: normal-mode
     volume: M2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the components of $\boldsymbol\omega$ in body axes'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the angular velocity after a change of shape, in rad/s'
@@ -7196,6 +7229,9 @@ symbols:
     meaning: the distribution of molecular speeds
     volume: F3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the cubic $\dot u^2$'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the density of one value $x$ when the parameter is $\theta$'
@@ -7907,6 +7943,9 @@ symbols:
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the momenta of Hamiltonian Monte Carlo'
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the Euler angles: precession'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the angle between the two hands; the angle of a direction around $z$'
@@ -8454,6 +8493,9 @@ symbols:
     meaning: the hidden volume of the bottle and the tube of a syringe
     volume: T1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the voltage across the closed discharge switch of a 555'
       - scope: E3/03-lenses-mirrors
         meaning: the Abbe number of a glass
   - latex: 'h_\mathrm{e}'
@@ -8499,6 +8541,10 @@ symbols:
     meaning: 'the Birge ratio, $\sqrt{\chi^2/(n - 1)}$'
     concept: birge-ratio
     volume: F2
+    local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the lower timing resistor of a 555 oscillator, from pin 7 to the capacitor'
   - latex: 'u_{12}'
     meaning: 'the covariance of two results, $u(x_1, x_2)$'
     volume: F2
@@ -10435,6 +10481,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # Q2 chapter 11, Perturbation theory
+      - scope: Q2/11-perturbation-theory
+        meaning: 'the distance of two levels'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the shift from Ptolemy''s longitude to the longitude for J2000'
@@ -10969,6 +11018,57 @@ symbols:
     macro: '\vartheta'
     meaning: 'the angle between two directions'
     volume: Q2
+  # Q2 Quantum Mechanics, chapter 11
+  - latex: '\hat{H}_0'
+    macro: '\hat{H}_0'
+    meaning: 'the energy operator of the solved problem'
+    concept: perturbation-theory
+    volume: Q2
+  - latex: '\hat{H}'''
+    macro: '\hat{H}'''
+    meaning: 'the small term'
+    concept: perturbation-theory
+    volume: Q2
+  - latex: 'E_n^{(0)}'
+    macro: 'E_n^{(0)}'
+    meaning: 'the level $n$ without the small term'
+    volume: Q2
+  - latex: 'E_n^{(1)}'
+    macro: 'E_n^{(1)}'
+    meaning: 'the shift of the level $n$ in first order'
+    volume: Q2
+  - latex: 'E_n^{(2)}'
+    macro: 'E_n^{(2)}'
+    meaning: 'the shift of the level $n$ in second order'
+    volume: Q2
+  - latex: '\lvert n^{(1)}\rangle'
+    macro: '\lvert n^{(1)}\rangle'
+    meaning: 'the change of the state $n$ in first order'
+    volume: Q2
+  - latex: '\alpha_\mathrm{pol}'
+    macro: '\alpha_\mathrm{pol}'
+    meaning: 'the polarizability'
+    volume: Q2
+  - latex: 'H''_{jk}'
+    macro: 'H''_{jk}'
+    meaning: 'the entry of the table of the small term'
+    volume: Q2
+  - latex: '\hat{\mathbf{J}}'
+    macro: '\hat{\mathbf{J}}'
+    meaning: 'the total angular momentum, orbit and spin'
+    volume: Q2
+  - latex: 'j'
+    macro: 'j'
+    meaning: 'the number of the total angular momentum'
+    volume: Q2
+  - latex: 'm_j'
+    macro: 'm_j'
+    meaning: 'the number of its component along the field'
+    volume: Q2
+  - latex: 'g_j'
+    macro: 'g_j'
+    meaning: 'the g-factor of a level'
+    volume: Q2
   # Q2 Quantum Mechanics, chapter 10
   - latex: '\langle x\rangle_a'
     macro: '\langle x\rangle_a'
@@ -11412,6 +11512,9 @@ symbols:
     meaning: 'the luminous efficiency function of the eye'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the effective potential of the tilt'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the potential energy'
@@ -11503,6 +11606,9 @@ symbols:
     meaning: 'the angle of the incident ray from the normal'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the turning points of the tilt'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the angle of the first dark ring'
@@ -11523,6 +11629,9 @@ symbols:
     meaning: 'the angle of the refracted ray from the normal'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the turning points of the tilt'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the angles of incidence and of refraction'
@@ -11789,6 +11898,9 @@ symbols:
     meaning: 'the image made by the first lens'
     volume: E3
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the moments of the top about the tip, across and along the axis'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the moment of inertia before a change of shape, in kg m²'
@@ -12167,6 +12279,9 @@ symbols:
     meaning: 'the length of a limb or of a tube'
     volume: F1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the distance from the tip to the centre of mass'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the orbital quantum number'
@@ -12415,6 +12530,9 @@ symbols:
     meaning: 'the speed of the gas right behind the front'
     volume: F1
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the roots of $f$, with $u_2 \le u_1 \le 1 < u_3$'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the standard uncertainty of $x_2$'
@@ -12591,6 +12709,9 @@ symbols:
     meaning: 'the standard uncertainty of $x_1$'
     volume: F2
     local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the roots of $f$, with $u_2 \le u_1 \le 1 < u_3$'
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the starting velocity of a string'
@@ -13397,6 +13518,10 @@ symbols:
     macro: 'p_\phi'
     meaning: 'the momentum of the angle round the axis, the angular momentum $L_z$'
     volume: M3
+    local:
+      # M3 chapter 8, Tops and gyroscopes
+      - scope: M3/08-tops-and-gyroscopes
+        meaning: 'the conserved momenta, $L_z$ and $\mathbf{L}\cdot\mathbf{e}_3$'
   - latex: 'v_\phi'
     macro: 'v_\phi'
     meaning: 'the speed round the axis'
@@ -13499,6 +13624,9 @@ symbols:
     meaning: 'the time at which the steps meet the ground'
     volume: F5
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the time for which the output of a 555 is low in each period'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the transmission of a thin lens'
@@ -14768,6 +14896,36 @@ symbols:
     meaning: 'the capacitance of a photodiode'
     concept: phase-margin
     volume: E2
+  - latex: 'V_\mathrm{T+}'
+    macro: 'V_\mathrm{T+}'
+    meaning: 'the upper threshold of a Schmitt trigger'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'V_\mathrm{T-}'
+    macro: 'V_\mathrm{T-}'
+    meaning: 'the lower threshold of a Schmitt trigger'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'V_\mathrm{OH}'
+    macro: 'V_\mathrm{OH}'
+    meaning: 'the high level of an output'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'V_\mathrm{OL}'
+    macro: 'V_\mathrm{OL}'
+    meaning: 'the low level of an output'
+    concept: schmitt-trigger
+    volume: E2
+  - latex: 'R_\mathrm{A}'
+    macro: 'R_\mathrm{A}'
+    meaning: 'the upper timing resistor of a 555 oscillator, from the supply to pin 7'
+    concept: timer-555
+    volume: E2
+  - latex: 't_\mathrm{H}'
+    macro: 't_\mathrm{H}'
+    meaning: 'the time for which the output of a 555 is high in each period'
+    concept: timer-555
+    volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'
     macro: '\lvert\psi\rangle'
@@ -15544,6 +15702,49 @@ symbols:
   - latex: 'm_\mathrm{nut}'
     macro: 'm_\mathrm{nut}'
     meaning: 'the mass of one locked pair of nuts'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 8
+  - latex: '\mathsf{R}_z'
+    macro: '\mathsf{R}_z'
+    meaning: 'the turn about the axis $z$'
+    volume: M3
+  - latex: '\mathsf{R}_x'
+    macro: '\mathsf{R}_x'
+    meaning: 'the turn about the axis $x$'
+    volume: M3
+  - latex: '\mathbf{e}_1'
+    macro: '\mathbf{e}_1'
+    meaning: 'the first body axis of a top'
+    volume: M3
+  - latex: '\mathbf{e}_2'
+    macro: '\mathbf{e}_2'
+    meaning: 'the second body axis of a top'
+    volume: M3
+  - latex: '\omega_3'
+    macro: '\omega_3'
+    meaning: 'the component of $\boldsymbol\omega$ along the axis of a top'
+    volume: M3
+  - latex: 'p_\psi'
+    macro: 'p_\psi'
+    meaning: 'the conserved momentum of the spin, $\mathbf{L}\cdot\mathbf{e}_3$'
+    volume: M3
+  - latex: 'u_3'
+    macro: 'u_3'
+    meaning: 'the root of the cubic of a top above 1'
+    volume: M3
+  - latex: 'T_\theta'
+    macro: 'T_\theta'
+    meaning: 'the period of the nod of a top'
+    volume: M3
+  - latex: '\dot\phi_\pm'
+    macro: '\dot\phi_\pm'
+    meaning: 'the fast and slow rates of steady precession'
+    concept: steady-precession
+    volume: M3
+  - latex: '\omega_\mathrm{min}'
+    macro: '\omega_\mathrm{min}'
+    meaning: 'the least spin for steady precession at a tilt'
+    concept: steady-precession
     volume: M3
   - latex: '\kappa_\mathrm{max}'
     macro: '\kappa_\mathrm{max}'

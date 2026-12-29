@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-11-push.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'(a)~before and after': '(a)~trước và sau'
+'(b)~against the connection': '(b)~theo độ nối'
+'Picture a: on the left two grey levels at the distance D, on the right two black ones. The lower one has moved down and the upper one up, each by about W squared over D. Picture b: the levels against W, both in units of D, from 0 to 1. The upper black curve rises from 1 to 1.62, the lower one falls from 0 to minus 0.62. Red dashed parabolas stay close to them up to W equal to 0.4 and end at 2 and at minus 1.': 'Hình a: bên trái là hai mức màu xám cách nhau D, bên phải là hai mức màu đen. Mức dưới đã dời xuống và mức trên đã dời lên, mỗi mức khoảng W bình phương chia cho D. Hình b: các mức theo W, cả hai tính bằng đơn vị D, từ 0 đến 1. Đường đen ở trên tăng từ 1 lên 1,62, đường ở dưới giảm từ 0 xuống trừ 0,62. Hai parabol đứt nét màu đỏ đi sát chúng cho đến khi W bằng 0,4 và kết thúc ở 2 và ở trừ 1.'
