@@ -1,0 +1,19 @@
+{
+  "beta": 0.6,
+  "gamma": 1.25,
+  "frame_of_the_angle": "receiver",
+  "angle_deg": 90,
+  "angle_in_the_frame_of_the_receiver_deg": 90,
+  "angle_in_the_frame_of_the_source_deg": 126.86989764584402,
+  "doppler_factor": 0.8,
+  "factor_forward": 2,
+  "factor_backward": 0.5,
+  "factor_at_90_deg_in_the_frame_of_the_receiver": 0.8,
+  "factor_at_90_deg_in_the_frame_of_the_source": 1.25,
+  "angle_with_no_shift_deg": 70.52877936550931,
+  "headlight_half_angle_deg": 53.13010235415598,
+  "mean_of_forward_and_backward_wavelengths_over_lambda0": 1.25,
+  "apparent_speed_of_a_jet_at_the_angle": 0.6,
+  "largest_apparent_speed": 0.75,
+  "angle_of_the_largest_apparent_speed_deg": 53.13010235415598
+}

@@ -17,6 +17,14 @@ title: Summary
 - Bosons are closer together on average than particles that differ, and fermions are farther apart (@eq:idp-distance). There is no force behind it, and the energy does not change.
 - If two waves do not overlap, you can forget the sign.
 - Two atoms from a cloud can land at two points in two ways. The amplitudes of the ways add for bosons and subtract for fermions. So helium 4 lands in pairs, and helium 3 avoids pairs (@eq:idp-pairs, @fig:idp-falling).
+- The state of two electrons has a space part and a spin part. A singlet goes with a symmetric space part, and a triplet with an antisymmetric one (@fig:idp-space-spin).
+- In helium the triplet lies below the singlet by $2K$. The electrons are seldom close together in it, so they repel each other less (@eq:idp-exchange). There is no new force.
+- With many electrons each one moves in the mean field of the others. The inner electrons cover a part of the nucleus. An s electron dives under the cover, so s lies below p and p below d.
+- The effective nuclear charge tells how much of the nucleus an electron sees on the whole (@eq:idp-zeff). For the last electron of an alkali metal it lies between 1.3 and 3.2.
+- The levels are filled in the order of $n + l$, and for equal sums the smaller $n$ comes first (@eq:idp-filling). Among 108 elements 20 are exceptions.
+- 4s is filled before 3d, but in iron 3d lies deeper, and 4s is lost first.
+- A row of the table ends after a p level. This gives 2, 8, 8, 18, 18 and 32 elements (@tbl:idp-rows).
+- The free electrons of a metal fill the levels up to $E_\mathrm{F}$ (@eq:idp-sea). For copper this is $\qty{7.0}{eV}$. The sea has a pressure even without heat, and it holds up white dwarfs.
 
 ## Symbols
 
@@ -36,3 +44,10 @@ title: Summary
 | $\delta$ | difference of the phases of two ways | @sec:idp-bunching |
 | $g(d)$ | number of pairs at the distance $d$, divided by the number from chance | @sec:idp-bunching |
 | $\ell$ | width of the dip or of the bump | @sec:idp-bunching |
+| $J$ | repulsion of two clouds of charge | @sec:idp-helium |
+| $K$ | exchange part of the repulsion | @sec:idp-helium |
+| $Z(r)$ | charge that an electron feels at the distance $r$ | @sec:idp-screening |
+| $Z_\mathrm{eff}$ | effective nuclear charge | @sec:idp-screening |
+| $n_\mathrm{e}$ | number of free electrons per volume | @sec:idp-sea |
+| $E_\mathrm{F}$ | highest filled level, the Fermi energy | @sec:idp-sea |
+| $p$ | pressure of the electrons | @sec:idp-sea |
