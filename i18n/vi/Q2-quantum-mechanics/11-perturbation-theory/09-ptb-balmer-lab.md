@@ -1,5 +1,5 @@
 ---
-title: Bài thực hành: các vạch Balmer sau khi hiệu chỉnh
+title: "Thực hành: các vạch Balmer sau khi hiệu chỉnh"
 source: content/Q2-quantum-mechanics/11-perturbation-theory/09-ptb-balmer-lab.md
 source_hash: "6d84393c"
 translator: agent
@@ -58,7 +58,7 @@ Hãy bắt đầu với độ lớn. Vạch đỏ có tần số $\qty{457000}{G
 
 Bước thứ hai không khép độ lệch lại. Nó làm vài vạch tốt lên và vài vạch xấu đi, còn với các vạch E và F thì nó vượt xa mục tiêu. Electron 2s đến gần proton, nên tốc độ làm mức của nó đổi nhiều nhất. Nếu dừng ở đây, bạn sẽ nói rằng thuyết tương đối không phải là lời giải. Đó là một bài học hay về một hiệu chỉnh mới làm được một nửa.
 
-Với bước thứ ba, các vạch từ A đến D rơi đúng vào chỗ của mình. Phần dư là $\qty{0.01}{GHz}$ trên $\qty{457000}{GHz}$, tức là hai đến ba phần trăm triệu. Hai hằng số của tự nhiên, không chỉnh một con số nào, cho đúng hơn bảy chữ số, @fig:ptb-lab-rests.
+Với bước thứ ba, các vạch từ A đến D rơi đúng vào chỗ của mình. Phần dư là $\qty{0.01}{GHz}$ trên $\qty{457000}{GHz}$, tức là hai đến ba phần trong một trăm triệu. Hai hằng số của tự nhiên, không chỉnh một con số nào, cho đúng hơn bảy chữ số, @fig:ptb-lab-rests.
 
 ::: figure fig:ptb-lab-rests {fig=q2-11-lab-rests width=1}
 Phần dư của sáu vạch sau mỗi bước tính. (a) Cả ba bước. (b) Chỉ bước thứ ba, trên một thang mịn hơn mười lần. Các chấm đỏ là những vạch xuất phát từ 2s.
