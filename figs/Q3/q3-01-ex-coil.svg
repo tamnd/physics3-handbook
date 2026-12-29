@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="133.27pt" viewBox="0 0 320.84 133.27">
 <!-- figure q3-01-ex-coil from figs/Q3/q3-01-ex-coil.py, function coil; fig:sym-ex-coil -->
-<metadata id="m3-figure">{"name": "q3-01-ex-coil", "source": "figs/Q3/q3-01-ex-coil.py", "function": "coil", "labels": ["fig:sym-ex-coil"], "sha256": "9c9fc45929a166b9ad08bbacafdc0824dce9fd31cedc44fe40a4ec16a4c3cf7d", "alt": "On the left a ring of wire lies flat and is seen a little from above. An arrow marked I on its front side points to the right. In its middle stands a needle that points up along the dashed axis of the ring. On the right a double vertical line is the mirror. The space behind the mirror is empty."}</metadata>
+<metadata id="m3-figure">{"name": "q3-01-ex-coil", "source": "figs/Q3/q3-01-ex-coil.py", "function": "coil", "labels": ["fig:sym-ex-coil"], "sha256": "651a8da76158b70c63cc6cb88f5204704f660d2e577a0561e8ba0a0fae9c278f", "alt": "On the left a ring of wire lies flat and is seen a little from above. An arrow marked I on its front side points to the right. In its middle stands a needle that points up along the dashed axis of the ring. On the right a double vertical line is the mirror. The space behind the mirror is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,12 +30,13 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 82.32 -85.8 L 86.2 -85.75 L 90.08 -85.61 L 93.91 -85.32 L 97.68 -84.93 L 101.37 -84.45 L 105 -83.85 L 108.48 -83.17 L 111.86 -82.38 L 115.06 -81.5 L 118.15 -80.51 L 121.01 -79.46 L 123.73 -78.32 L 126.23 -77.1 L 128.52 -75.83 L 130.57 -74.5 L 132.41 -73.08 L 134 -71.63 L 135.3 -70.16 L 136.38 -68.63 L 137.2 -67.1 L 137.74 -65.51 L 137.99 -63.95 L 137.99 -62.36 L 137.74 -60.78 L 137.2 -59.22 L 136.38 -57.66 L 135.3 -56.15 L 134 -54.65 L 132.41 -53.21 L 130.57 -51.82 L 128.52 -50.49 L 126.23 -49.21 L 123.73 -47.99 L 121.01 -46.86 L 118.15 -45.78 L 115.06 -44.82 L 111.86 -43.94 L 108.48 -43.15 L 105 -42.46 L 101.37 -41.87 L 97.68 -41.36 L 93.91 -40.99 L 90.08 -40.71 L 86.2 -40.53 L 82.32 -40.48 L 78.44 -40.53 L 74.58 -40.71 L 70.73 -40.99 L 66.95 -41.36 L 63.27 -41.87 L 59.67 -42.46 L 56.15 -43.15 L 52.81 -43.94 L 49.58 -44.82 L 46.52 -45.78 L 43.62 -46.86 L 40.9 -47.99 L 38.41 -49.21 L 36.14 -50.49 L 34.07 -51.82 L 32.26 -53.21 L 30.67 -54.65 L 29.34 -56.15 L 28.26 -57.66 L 27.44 -59.22 L 26.9 -60.78 L 26.65 -62.36 L 26.65 -63.95 L 26.9 -65.51 L 27.44 -67.1 L 28.26 -68.63 L 29.34 -70.16 L 30.67 -71.63 L 32.26 -73.08 L 34.07 -74.5 L 36.14 -75.83 L 38.41 -77.1 L 40.9 -78.32 L 43.62 -79.46 L 46.52 -80.51 L 49.58 -81.5 L 52.81 -82.38 L 56.15 -83.17 L 59.67 -83.85 L 63.27 -84.45 L 66.95 -84.93 L 70.73 -85.32 L 74.58 -85.61 L 78.44 -85.75 L 82.32 -85.8 " transform="matrix(0.995, 0, 0, -0.995, -0.945, 2.542)"/>
 </g>
-<path fill="none" stroke-width="1.793" stroke="#a1381b" stroke-miterlimit="10" d="M 61.46 -84.16 L 91.83 -85.04 " transform="matrix(0.995, 0, 0, -0.995, -0.945, 2.542)"/>
-<path fill="#a1381b" stroke-width="1.113" stroke="#a1381b" stroke-miterlimit="10" d="M 4.96 0 L 1.85 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.96 0 " transform="matrix(0.994, 0.029, 0.029, -0.994, 87.789, 87.043)"/>
+<path fill="none" stroke-width="1.793" stroke="#a1381b" stroke-miterlimit="10" d="M 59.67 -83.85 L 61.46 -84.16 L 63.27 -84.45 L 65.11 -84.7 L 66.95 -84.93 L 68.86 -85.15 L 70.73 -85.32 L 74.58 -85.61 L 76.51 -85.69 L 78.44 -85.75 L 80.39 -85.8 L 84.28 -85.8 L 86.2 -85.75 L 88.16 -85.69 L 90.08 -85.61 L 91.99 -85.47 " transform="matrix(0.995, 0, 0, -0.995, -0.945, 2.542)"/>
+<path fill="none" stroke-width="1.793" stroke="#a1381b" stroke-miterlimit="10" d="M 90.08 -85.61 L 93.72 -85.28 " transform="matrix(0.995, 0, 0, -0.995, -0.945, 2.542)"/>
+<path fill="#a1381b" stroke-width="1.113" stroke="#a1381b" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.85 -1.14 Z M 4.95 0 " transform="matrix(0.991, -0.089, -0.089, -0.991, 89.673, 87.591)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 193.75 -111.43 L 193.75 -3.71 " transform="matrix(0.995, 0, 0, -0.995, -0.945, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 197.46 -111.43 L 197.46 -3.71 " transform="matrix(0.995, 0, 0, -0.995, -0.945, 2.542)"/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="79.106" y="101.283"/>
+<use xlink:href="#glyph-0-0" x="94.386" y="100.409"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="181.692" y="123.02"/>
