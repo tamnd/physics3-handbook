@@ -1386,6 +1386,24 @@
     vi: mạch dao động cầu Wien
   home: E2/06-feedback-and-stability/03-fbk-oscillators
   prerequisites: [barkhausen-criterion, band-pass-filter]
+- id: schmitt-trigger
+  term:
+    en: Schmitt trigger
+    vi: trigơ Schmitt
+  home: E2/06-feedback-and-stability/04-fbk-schmitt
+  prerequisites: [positive-feedback, operational-amplifier, hysteresis]
+- id: relaxation-oscillator
+  term:
+    en: relaxation oscillator
+    vi: mạch dao động tích thoát
+  home: E2/06-feedback-and-stability/04-fbk-schmitt
+  prerequisites: [schmitt-trigger, time-constant]
+- id: timer-555
+  term:
+    en: 555 timer
+    vi: mạch định thời 555
+  home: E2/06-feedback-and-stability/05-fbk-555
+  prerequisites: [relaxation-oscillator, schmitt-trigger]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -2123,26 +2141,26 @@
 - id: lorentz-oscillator-model
   term:
     en: Lorentz oscillator model
-    vi: mẫu dao động tử Lorentz
-  home: E3/13-light-in-matter
+    vi: mô hình dao động tử Lorentz
+  home: E3/13-light-in-matter/01-lim-lorentz
   prerequisites: [driven-oscillator, refractive-index]
 - id: complex-refractive-index
   term:
     en: complex refractive index
     vi: chiết suất phức
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model]
 - id: normal-dispersion
   term:
     en: normal dispersion
     vi: tán sắc thường
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model, dispersion]
 - id: anomalous-dispersion
   term:
     en: anomalous dispersion
     vi: tán sắc dị thường
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model, dispersion]
 - id: sellmeier-equation
   term:

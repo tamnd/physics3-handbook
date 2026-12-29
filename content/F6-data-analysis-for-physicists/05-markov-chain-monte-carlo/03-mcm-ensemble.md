@@ -113,7 +113,7 @@ The test `TestJerk` starts 32 walkers in a small cloud near $(\Delta, q_0, j_0) 
 | $q_0$ | $-0.149$ | 0.129 |
 | $j_0$ | $-1.08$ | 0.78 |
 
-The offset has moved from 0.0317 to 0.0507, since it is correlated with $q_0$, and $q_0$ is now free to move along the valley. The expansion to $z^3$ is rough at $z = 0.5$, so these numbers describe the model of the expansion and not the universe. A later section of this chapter fits the full model of the standard cosmology instead.
+The offset has moved from 0.0317 to 0.0507, since it is correlated with $q_0$, and $q_0$ is now free to move along the valley. The expansion to $z^3$ is rough at $z = 0.5$, so these numbers describe the model of the expansion and not the universe. The lab of @sec:mcm-supernova-lab fits the full model of the standard cosmology instead.
 
 ::: figure fig:mcm-valley {fig=f6-05-valley width=1}
 A long valley: the ensemble against the Metropolis algorithm. The posterior of $\Delta$, $q_0$ and $j_0$ from the 955 supernovae below $z = 0.5$, with flat priors, in which $q_0$ and $j_0$ have the correlation $-0.960$. (a) The grey dots are 5600 points of the ensemble of 32 walkers, in the plane of $q_0$ and $j_0$. The accent line is the first 2000 steps of a Metropolis chain from the mean, with steps along the axes of 0.4 times $2.38/\sqrt{3}$ of each standard deviation. (b) The mean squared jump of $j_0$ for each evaluation of the posterior. The dots are the Metropolis chains with five step sizes, with the acceptance rate beside each. The dashed line is the ensemble, 0.0675.

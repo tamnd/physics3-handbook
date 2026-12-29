@@ -1,0 +1,61 @@
+# Q2, chapter 11, fig:ptb-push. Two levels at the distance D, connected by the number W. p is the exact push of each level and
+# s the share of the old state 2 in the new lower state.
+inputs:
+  - key: d
+    label:
+      en: "Distance D of the levels, in electronvolts"
+      vi: "Khoảng cách D giữa hai mức, tính bằng electronvôn"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+  - key: w
+    label:
+      en: "Connection W, in electronvolts"
+      vi: "Số nối W, tính bằng electronvôn"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.3
+readout:
+  - key: p
+    label:
+      en: "Push of each level, in electronvolts"
+      vi: "Độ đẩy của mỗi mức, tính bằng electronvôn"
+    digits: 3
+  - key: s
+    label:
+      en: "Share of the old state 2 in the lower state, in percent"
+      vi: "Phần của trạng thái cũ 2 trong trạng thái dưới, tính bằng phần trăm"
+    digits: 1
+say:
+  none:
+    en: "Nothing connects the two states. The levels stay where they are."
+    vi: "Không có gì nối hai trạng thái. Các mức đứng yên tại chỗ."
+  same:
+    en: "The two states share a level. Each new state is half and half, and the push is W itself. The second order gives no number."
+    vi: "Hai trạng thái có chung một mức. Mỗi trạng thái mới là một nửa và một nửa, và độ đẩy bằng đúng W. Bậc hai không cho con số nào."
+  small:
+    en: "The connection is small compared with the distance. The second order is right to within four percent."
+    vi: "Số nối nhỏ so với khoảng cách. Bậc hai đúng tới bốn phần trăm."
+  mid:
+    en: "The second order pushes too far now. The two states begin to mix."
+    vi: "Bậc hai lúc này đẩy quá xa. Hai trạng thái bắt đầu trộn vào nhau."
+  far:
+    en: "The connection is larger than the distance. The second order is useless, and the states are mixed nearly half and half."
+    vi: "Số nối lớn hơn khoảng cách. Bậc hai trở nên vô dụng, và các trạng thái trộn gần như nửa này nửa kia."
+checks:
+  - in: {}
+    out: {p: 0.08309518948453005, s: 7.125353714372791, say: mid}
+  - in: {w: 0.2}
+    out: {p: 0.03851648071345042, s: 3.576165455737034, say: small}
+  - in: {w: 0}
+    out: {p: 0, s: 0.0, say: none}
+  - in: {d: 0, w: 0.5}
+    out: {p: 0.5, s: 49.999999999999986, say: same}
+  - in: {d: 0.6, w: 0.4}
+    out: {p: 0.20000000000000004, s: 20.000000000000004, say: mid}
+  - in: {d: 0.6, w: 0.8}
+    out: {p: 0.5544003745317532, s: 32.44382792058042, say: far}
+  - in: {d: 2, w: 1}
+    out: {p: 0.4142135623730951, s: 14.644660940672624, say: mid}

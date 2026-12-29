@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.56pt" height="147.11pt" viewBox="0 0 375.56 147.11">
 <!-- figure f6-05-poisson from figs/F6/f6-05-poisson.py, function poisson; fig:mcm-poisson -->
-<metadata id="m3-figure">{"name": "f6-05-poisson", "source": "figs/F6/f6-05-poisson.py", "function": "poisson", "labels": ["fig:mcm-poisson"], "sha256": "46b5688083ddc8564a7949e133574a6896fa992e1a1cbd1debace77aa26c662d", "alt": "Two graphs. (a) The mean mu, from 0 to 30, against the step from 0 to 200: a jagged line that wanders between about 6 and 22, with short flat stretches. (b) A histogram of mu from 0 to 30 whose bars follow a smooth skewed curve that peaks at 12 with a height near 0.11 and has a longer tail to the right."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-poisson", "source": "figs/F6/f6-05-poisson.py", "function": "poisson", "labels": ["fig:mcm-poisson"], "sha256": "b6a0eddd056ca5f649c791759561b1301e6600a2430bf19cb021c520a8533ba1", "alt": "Two graphs. (a) The mean mu, from 0 to 30, against the step from 0 to 200: a jagged line that wanders between about 6 and 22, with short flat stretches. (b) A histogram of mu from 0 to 30 whose bars follow a smooth skewed curve that peaks at 12 with a height near 0.11 and has a longer tail to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

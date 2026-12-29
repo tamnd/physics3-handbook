@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/08-linear-algebra/summary.md
-source_hash: "8ca973c0"
+source_hash: "15e9d555"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,22 @@ reviewed_by: ""
 - Khi có cả 14 nút, phép khử $\mathsf{B}$ bằng float64 kết thúc ở phần tử trụ $9{,}8 \times 10^{-15}$ thay vì 0, không báo lỗi, và cho $\kappa \approx 10^{17}$, lớn hơn $1/\epsilon_\mathrm{m}$. Một chương trình phải kiểm tra $\kappa$, chứ không chỉ tìm phần tử trụ bằng 0.
 - Hai đường thẳng, mỗi đường có một dải sai số, cắt nhau thành một mảng giao. Mảng giao nhỏ khi hai đường cắt nhau dưới góc rộng, và dài, hẹp khi chúng gần song song, tức khi $\kappa$ lớn.
 
+- Phổ FIRAS của bức xạ phông vi sóng vũ trụ có 43 điểm, từ 2,27 đến 21,33 sóng trên mỗi cm. Một vật đen khớp với nó chỉ bằng một con số, $T = 2{,}725$ K, với $\chi^2 = 45{,}1$ cho 42 bậc tự do.
+- Một phép khớp có nhiều phương trình hơn số ẩn tìm $\mathbf{c}$ làm $\lVert\mathsf{A}\mathbf{c} - \mathbf{y}\rVert$ nhỏ nhất. Khi mỗi hàng được chia cho $\sigma_i$ của nó, bình phương độ dài chính là chi bình phương @eq:lin-chi2.
+- Hệ phương trình chuẩn @eq:lin-normal bình phương số điều kiện, @eq:lin-kappa-square. Trong ma trận Läuchli với $\delta = 10^{-8}$, $1 + \delta^2$ được làm tròn thành 1, và $\mathsf{A}^\mathsf{T}\mathsf{A}$ đã suy biến trước khi bắt đầu giải.
+- Các phép phản xạ Householder @eq:lin-householder giữ nguyên mọi độ dài và biến $\mathsf{A}$ thành $\mathsf{R}$ với $\kappa(\mathsf{R}) = \kappa(\mathsf{A})$. Chi bình phương nhỏ nhất là $\lVert\mathbf{y}_2\rVert^2$, @eq:lin-qr-split. Với một ma trận nhiều hàng, QR tốn gấp khoảng hai lần hệ phương trình chuẩn.
+- Với cơ sở là các lũy thừa của $\nu$, $\kappa(\mathsf{R})$ tăng khoảng 40 lần sau mỗi bậc, đến $2{,}6 \times 10^{18}$ ở bậc 12. Ở đó hệ phương trình chuẩn cho $\chi^2 = 44{,}05$ thay vì 39,87. Khoảng cách 4,2 lớn hơn mức 3,84 đánh dấu một số hạng thật sự cần.
+- Chi bình phương phẳng gần điểm thấp nhất: một sai số $\boldsymbol{\delta}$ của các hệ số chỉ làm nó tăng $\lVert\mathsf{A}\boldsymbol{\delta}\rVert^2$. Vì vậy đến bậc 10 cả hai phương pháp đều cho đúng chi bình phương, dù hệ phương trình chuẩn đã mất 13 chữ số của các hệ số. QR cho đúng chi bình phương ở mọi bậc.
+- Với các lũy thừa của $x = (\nu - 11{,}80)/9{,}53$, $\kappa(\mathsf{R})$ ở bậc 12 là $4{,}2 \times 10^4$. QR mất khoảng $\log_{10}\kappa$ chữ số của các hệ số, còn hệ phương trình chuẩn mất gấp khoảng hai lần: 6,1 và 11,3 ở bậc 16. Với các lũy thừa của $\nu$, số chữ số bị mất đi theo $\kappa$ của ma trận có các cột cùng độ dài.
+- Một nguyên tử cacbon trong silic cho một vạch ở 607 sóng trên mỗi cm, cao hơn dao động nhanh nhất của tinh thể, 520,2 sóng trên mỗi cm. Đó là một mode định xứ. Trong một chuỗi có một nguyên tử nhẹ với tỉ số khối lượng $\mu$, độ dịch chuyển được nhân với $z = \mu/(2 - \mu)$ từ nguyên tử này sang nguyên tử kế tiếp. Khi đó $\lambda_\mathrm{L} = 4/(\mu(2 - \mu))$, @eq:lin-local. Với cacbon-12, con số ấy là 635 sóng trên mỗi cm, cao hơn 5 phần trăm, và các đồng vị được xếp đúng thứ tự.
+- Phương pháp lũy thừa nhân với $\mathsf{A}$ hết lần này đến lần khác. Thương Rayleigh sai một lượng bằng $\varepsilon^2$ nhân với khoảng cách giữa hai giá trị riêng @eq:lin-rayleigh. Vì vậy sau mỗi bước, sai số của nó được nhân với $(\lambda_2/\lambda_1)^2$. Hệ số ấy là 0,45 khi có cacbon, và phương pháp chạy 47 bước. Trong chuỗi tinh khiết, nó là 0,9986, và phương pháp chạy 13 839 bước.
+- Một phép kiểm tra độ thay đổi sau mỗi bước dừng lại với sai số bằng $1/(1 - r)$ lần độ thay đổi. Trong chuỗi tinh khiết, đó là 700 lần: $3{,}0 \times 10^{-11}$, so với dung sai $4 \times 10^{-14}$. Với ma trận đối xứng, phần dư $\lVert\mathsf{A}\mathbf{x} - \rho\mathbf{x}\rVert$ là cận của sai số, dù phương pháp nhanh hay chậm.
+- Phép lặp nghịch đảo phân tích $\mathsf{A} - s\mathsf{I}$ một lần và tìm giá trị riêng gần độ dịch $s$ nhất. Độ dịch 0 tìm ra mode chậm nhất, $\lambda = 0{,}000959$, sau 9 bước, và độ dịch 6 tìm ra mode định xứ sau 7 bước, với tỉ số 0,024.
+- Các phép quay Jacobi tìm mọi mode: các mode của chuỗi tinh khiết đúng đến $10^{-13}$ sau 11 lượt quét. Khi có cacbon, giá trị riêng thứ hai là $\lambda_{100}$ của chuỗi tinh khiết, vì các mode chẵn có một nút ở nguyên tử cacbon. Một lượt quét tốn khoảng $9N^3$ phép tính, nên phương pháp Jacobi chậm hơn cách của thư viện, qua dạng ba đường chéo và QR.
+- Trong bài thực hành, các phương trình cân bằng dòng điện ở ba nút cho @eq:lin-network, một ma trận đối xứng, có đường chéo trội, với $\kappa_\infty = 4{,}5$. Phép giải mất chưa đến một chữ số, nên mọi chênh lệch đều đến từ số liệu đầu vào hoặc từ mô hình.
+- Các chênh lệch được tính trước khi lắp mạng. Điện trở 5 % có thể làm các điện thế dịch tới 53 đến 76 mV. Điện trở đọc đến 0,1 % làm chúng dịch 1,0 đến 1,5 mV. Một đồng hồ 10 MΩ làm các nút giảm chưa đến 0,2 mV do tải. Sai số hệ số co giãn của đồng hồ triệt tiêu trong các điện thế. Một ampe kế 10 Ω làm dòng điện giảm 0,3 %.
+- Với số liệu mô phỏng, dự đoán từ các điện trở danh định lệch tới 8,6 mV. Dự đoán từ các điện trở đo được lệch nhiều nhất 0,9 mV. Dòng điện đọc được 1,078 mA, so với 1,080 mA dự đoán khi tính điện trở gánh. Phần 0,2 % còn lại là sai số hệ số co giãn của ba thang đo.
+
 ## Kí hiệu
 
 | Kí hiệu | Ý nghĩa | Mục |
@@ -46,4 +62,20 @@ reviewed_by: ""
 | $\lVert\mathsf{A}\rVert_\infty$ | tổng độ lớn theo hàng lớn nhất của $\mathsf{A}$ | @sec:lin-condition |
 | $\kappa_\infty$ | số điều kiện $\lVert\mathsf{A}\rVert_\infty\lVert\mathsf{A}^{-1}\rVert_\infty$ | @sec:lin-condition |
 | $\epsilon_\mathrm{m}$ | epsilon máy của float64, $2^{-52}$ | @sec:lin-condition |
-| $\mathsf{H}$ | ma trận Hilbert, với các phần tử $1/(i + j - 1)$ | @sec:lin-condition |
+| $\mathsf{H}$ | ma trận Hilbert, với các phần tử $1/(i + j - 1)$; ở @sec:lin-least-squares, một phép phản xạ Householder | @sec:lin-condition |
+| $\nu$ | số sóng của một điểm trong phổ, trên mỗi cm | @sec:lin-least-squares |
+| $\sigma_i$ | độ bất định chuẩn của điểm $i$ | @sec:lin-least-squares |
+| $\mathbf{c}$ | các hệ số của đa thức khớp | @sec:lin-least-squares |
+| $\chi^2$ | tổng có trọng số của bình phương các phần dư của một phép khớp | @sec:lin-least-squares |
+| $\mathsf{Q}$ | thừa số trực giao của QR, tích của các phép phản xạ | @sec:lin-least-squares |
+| $\mathsf{R}$ | thừa số tam giác trên của QR | @sec:lin-least-squares |
+| $x$ | biến đã dịch và co giãn $(\nu - 11{,}80)/9{,}53$ | @sec:lin-least-squares |
+| $\mu$ | khối lượng của nguyên tử nhẹ chia cho khối lượng của silic | @sec:lin-eigen |
+| $\lambda$ | một giá trị riêng, bình phương của một tần số theo đơn vị $k/M$ | @sec:lin-eigen |
+| $u_n$ | độ dịch chuyển của nguyên tử $n$ trong một mode | @sec:lin-eigen |
+| $z$ | hệ số nhân độ dịch chuyển của mode định xứ từ nguyên tử này sang nguyên tử kế tiếp | @sec:lin-eigen |
+| $\rho$ | thương Rayleigh, ước lượng của một giá trị riêng | @sec:lin-eigen |
+| $s$ | độ dịch của phép lặp nghịch đảo | @sec:lin-eigen |
+| $G$ | độ dẫn điện $1/R$ của một điện trở | @sec:lin-network-lab |
+| $V_k$ | điện thế của nút $k$ trong bài thực hành so với g, với $k$ = a, b, c, d | @sec:lin-network-lab |
+| $R_\mathrm{m}$ | điện trở vào của một vôn kế | @sec:lin-network-lab |

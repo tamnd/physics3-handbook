@@ -1,0 +1,11 @@
+source: content/R1-special-relativity/11-electromagnetism-and-relativity/chapter.yaml
+source_hash: "e1ef2ac3"
+translator: agent
+reviewed_by: ""
+title: Điện từ học và thuyết tương đối
+budget: 24
+concepts: [field-of-a-moving-charge, field-transformation]
+figures: [r1-11-opening, r1-11-densities, r1-11-pancake, r1-11-boost]
+sims: []
+data: []
+sources: [einstein1905d, purcell2013, griffiths2017]

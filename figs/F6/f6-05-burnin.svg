@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.31pt" height="153.24pt" viewBox="0 0 371.31 153.24">
 <!-- figure f6-05-burnin from figs/F6/f6-05-burnin.py, function burnin; fig:mcm-burnin -->
-<metadata id="m3-figure">{"name": "f6-05-burnin", "source": "figs/F6/f6-05-burnin.py", "function": "burnin", "labels": ["fig:mcm-burnin"], "sha256": "cdf938f5fb8e3e07944c12b47433199ae1c177cf98fe81252742853b749fd252", "alt": "Two graphs. (a) A map of q0, from -1.6 to 0.8, against delta, from -0.25 to 0.35, with a small oval near delta = 0.03, q0 = -0.45. Two paths of short steps, one from the upper right at (0.3, 0.5) and one from the lower left at (-0.2, -1.5), both end inside the oval. (b) The log of the posterior, from -1400 to 0, against the step from 0 to 150: two curves climb from -461 and -1302 to near 0, reaching it near steps 94 and 66."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-burnin", "source": "figs/F6/f6-05-burnin.py", "function": "burnin", "labels": ["fig:mcm-burnin"], "sha256": "9ee6a82b0ff6b5d66b5a53e1211b33a266a58a245b9192ff3d312cd07273bb98", "alt": "Two graphs. (a) A map of q0, from -1.6 to 0.8, against delta, from -0.25 to 0.35, with a small oval near delta = 0.03, q0 = -0.45. Two paths of short steps, one from the upper right at (0.3, 0.5) and one from the lower left at (-0.2, -1.5), both end inside the oval. (b) The log of the posterior, from -1400 to 0, against the step from 0 to 150: two curves climb from -461 and -1302 to near 0, reaching it near steps 94 and 66."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
