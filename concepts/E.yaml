@@ -2082,7 +2082,7 @@
   term:
     en: spectrometer calibration
     vi: hiệu chuẩn máy quang phổ
-  home: E3/12-gratings
+  home: E3/12-gratings/04-grt-spectrometer
   prerequisites: [grating-equation]
 - id: lorentz-oscillator-model
   term:
