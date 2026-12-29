@@ -8,7 +8,10 @@
 // away. It measures the acceptance rate on a normal target against (2/pi) arctan(2/s) and in up to 100
 // dimensions, samples the offsets of 20 bins of supernovae at once, and compares the stretch move of an ensemble
 // of walkers with the Metropolis algorithm in the long valley of q0 and the jerk j0. A normal target with the
-// correlation 0.9 tests both samplers. Each run has its own seed, rand.NewPCG(seed, k).
+// correlation 0.9 tests both samplers. It also runs Hamiltonian Monte Carlo on that target with leapfrog
+// steps up to the limit of stability, four Metropolis chains on the damped sine of Chapter 3 from four
+// frequencies, with R-hat, and four ensembles on flat Lambda-CDM from the Hubble diagram compressed with its
+// full covariance, beside the fit to the uncertainties alone. Each run has its own seed, rand.NewPCG(seed, k).
 package main
 
 import (
@@ -33,6 +36,9 @@ type Summary struct {
 	Bins       map[string]float64 `json:"bins"`
 	Jerk       map[string]float64 `json:"jerk"`
 	Gauss      map[string]float64 `json:"gauss"`
+	HMC        map[string]float64 `json:"hmc"`
+	Ring       map[string]float64 `json:"ring"`
+	Lab        map[string]float64 `json:"lab"`
 }
 
 // Origin is the mean of the posterior of Chapter 4, and SNSd its standard deviations.
@@ -86,6 +92,8 @@ func run(args []string, stderr io.Writer) error {
 	fs.SetOutput(stderr)
 	out := fs.String("out", "F6/mcmc/out", "the output folder")
 	data := fs.String("data", "../data/F6/des-sn5yr/extract/hd.csv", "the Hubble diagram of DES-SN5YR")
+	nodes := fs.String("nodes", "../data/F6/des-sn5yr/extract/nodes.csv", "the nodes of the Hubble diagram")
+	nodesCov := fs.String("nodescov", "../data/F6/des-sn5yr/extract/nodes-cov.csv", "the covariance of the nodes")
 	steps := fs.Int("steps", 100000, "the steps of the main chains")
 	seed := fs.Uint64("seed", 2026, "the first word of every seed")
 	if err := fs.Parse(args); err != nil {
@@ -320,6 +328,10 @@ func run(args []string, stderr io.Writer) error {
 		}
 	}
 	moments(sum.Gauss, "ensemble_", gp)
+
+	if err := part2(&sum, *out, head, rng, *data, *nodes, *nodesCov); err != nil {
+		return err
+	}
 
 	js, err := json.MarshalIndent(sum, "", "  ")
 	if err != nil {

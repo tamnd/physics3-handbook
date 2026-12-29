@@ -76,7 +76,7 @@ At the first start the log of the posterior lies 461 below its value at the mean
 
 Panel (b) of @fig:mcm-burnin gives a first test of when a chain has arrived. Plot $\ln p$ against the step: during the burn-in it climbs. Once the chain is in the posterior it fluctuates about a level and stops rising. For a Gaussian posterior of $d$ parameters, $\ln p$ lies on average $d/2$ below its peak. From step 150 to step 300 the two chains average $-0.87$ and $-0.83$, near $-1$ for $d = 2$.
 
-The usual practice is to discard the burn-in, the points before the chain arrives. Discarding too much costs only time: the first 1000 steps of 100 000 are 1 percent. Discarding too little biases every mean and every quantile. Two chains from different starts that end with the same histogram are a better test than either chain by itself. A later section of this chapter makes that test a number.
+The usual practice is to discard the burn-in, the points before the chain arrives. Discarding too much costs only time: the first 1000 steps of 100 000 are 1 percent. Discarding too little biases every mean and every quantile. Two chains from different starts that end with the same histogram are a better test than either chain by itself. @sec:mcm-convergence makes that test a number.
 
 ## Twenty offsets
 
