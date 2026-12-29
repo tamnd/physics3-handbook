@@ -35,6 +35,12 @@ title: Solutions
 3. By the factor $1/D = \sqrt{1.6/0.4} = 2$: the field is half as large.
 :::
 
+::: answer chk:emr-coil-lab
+1. By @eq:far-pulse the area of a lobe is $N$ times the change of the flux through a turn, from its value with the magnet far away to its value with the magnet at the middle. It depends on where the magnet starts and stops, not on the time it takes.
+2. At \qty{2}{m/s} the peak would be about \qty{2.8}{V}, more than the \qty{2.5}{V} between the rest level and either end of the range, so the readings would stop at 0 and at 1023. The peaks would also be only about \qty{6}{ms} apart, so few readings would fall near each peak.
+3. In the frame of the magnet, the magnetic force $q\mathbf{v} \times \mathbf{B}$ on the charges, which move with the coil. In the frame of the coil, the electric field of the moving magnet, $\mathbf{E}' = \mathbf{v} \times \mathbf{B}$ by @eq:emr-transform-slow, with $\mathbf{v}$ the velocity of the coil relative to the magnet.
+:::
+
 ## Exercises
 
 ::: answer exr:emr-electron-wire
@@ -157,4 +163,32 @@ $$
 $$
 
 (b) For $\mathbf{E}$ at right angles to $\mathbf{B}$, $|\mathbf{E} \times \mathbf{B}| = EB$. Try $v = E/B$: the left side is $(E/B)/(1 + E^2/(c^2B^2)) = EB/(B^2 + E^2/c^2)$, the right side. This is the frame of @eq:emr-drift-frame, in which $\mathbf{E}' = 0$, parallel to anything. (c) Work with $E/c$ in teslas: $E_y/c = \qty{1.0}{T}$. Then $|\mathbf{E} \times \mathbf{B}|/c = (E_y/c)B_z = \qty{0.866}{T^2}$ and $B^2 + E^2/c^2 = 1.0 + 1.0 = \qty{2.0}{T^2}$. With $\beta = v/c$, the condition is $\beta/(1 + \beta^2) = 0.433$, or $\beta^2 - 2.309\beta + 1 = 0$. The root below 1 is $\beta = (2.309 - \sqrt{2.309^2 - 4})/2 = 0.577$, so $v = c/\sqrt{3}$ and $\gamma = 1.225$. Then $E'_y/c = \gamma(1.0 - 0.577 \times 0.866) = \qty{0.612}{T}$, $E'_z/c = \gamma \times 0.577 \times 0.50 = \qty{0.354}{T}$, $B'_y = \gamma \times 0.50 = \qty{0.612}{T}$ and $B'_z = \gamma(0.866 - 0.577 \times 1.0) = \qty{0.354}{T}$. The two fields are parallel, and here even equal, since in $S$ the invariant $E^2 - c^2B^2$ is zero.
+:::
+
+::: answer exr:emr-lab-run
+(a) \qty{0.697}{V}. (b) \qty{0.50}{m/s}. (c) \qty{15.4}{mV s}, as in the model. (d) \qty{16.0}{mV s}, close to the slope \qty{16.2}{mV s}.
+:::
+
+::: solution exr:emr-lab-run
+(a) One step is $\qty{5.00}{V}/1023 = \qty{4.888}{mV}$. Half the difference of the extreme readings is $(654 - 369)/2 = 142.5$ steps, so $V_\mathrm{p} = 142.5 \times \qty{4.888}{mV} = \qty{0.697}{V}$. (b) Between the peaks the magnet moves $2 \times \qty{5.7}{mm} = \qty{11.4}{mm}$, so $v = \qty{11.4}{mm}/\qty{23}{ms} = \qty{0.50}{m/s}$. (c) Each reading lasts \qty{1}{ms}, so the area is $3160 \times \qty{4.888}{mV} \times \qty{1}{ms} = \qty{15.4}{mV s}$. The model gives \qty{15.5}{mV s} for each lobe, and its simulated runs give \qty{15.44}{mV s} and \qty{15.45}{mV s}. (d) $V_\mathrm{p}\,\Delta t_\mathrm{pp} = 0.697 \times 0.023 = \qty{16.0}{mV s}$. The point of this run lies within about 1 percent of the line, at $1/\Delta t_\mathrm{pp} = \qty{43.5}{1/s}$.
+:::
+
+::: answer exr:emr-lab-frames
+(a) $2\pi auB_\rho$. (b) See the solution. (c) The same, $2\pi auB_\rho$.
+:::
+
+::: solution exr:emr-lab-frames
+(a) Take the turn moving along $+z$, with the velocity $u\hat{\mathbf{z}}$, and take the direction round the turn as $\hat{\boldsymbol{\varphi}}$, right-handed about $+z$. A charge $q$ of the wire moves with the turn and feels $qu\hat{\mathbf{z}} \times \mathbf{B}$. The part $B_z$ gives nothing, and $\hat{\mathbf{z}} \times \hat{\boldsymbol{\rho}} = \hat{\boldsymbol{\varphi}}$, so the force on each charge is $quB_\rho$ along the wire. The symmetry of the field about the axis makes it the same at every point of the turn. The work on a unit charge round the turn is
+
+$$
+\mathcal{E} = 2\pi auB_\rho .
+$$
+
+(b) Let $\Phi$ be the flux through the turn along $+z$. In the time $\mathrm{d}t$ the turn moves $u\,\mathrm{d}t$. The disc of the turn at $t$, the disc at $t + \mathrm{d}t$, and the band of the cylinder between them close a surface. Out through the new disc goes $\Phi(t + \mathrm{d}t)$, and out through the old disc goes $-\Phi(t)$. Out through the band goes $B_\rho \times 2\pi a \times u\,\mathrm{d}t$. The sum is zero:
+
+$$
+\Phi(t + \mathrm{d}t) - \Phi(t) + 2\pi auB_\rho\,\mathrm{d}t = 0 , \qquad \frac{\mathrm{d}\Phi}{\mathrm{d}t} = -2\pi auB_\rho .
+$$
+
+So $\mathcal{E} = -\mathrm{d}\Phi/\mathrm{d}t$, which is @eq:far-faraday for the moving turn. (c) The frame of the turn moves at $u\hat{\mathbf{z}}$ relative to the magnet. By @eq:emr-transform-slow it has $\mathbf{E}' = u\hat{\mathbf{z}} \times \mathbf{B}$, the field $uB_\rho$ along $\hat{\boldsymbol{\varphi}}$. Round the turn it gives $2\pi auB_\rho$ again. One frame calls the cause a magnetic force, and the other an electric field.
 :::

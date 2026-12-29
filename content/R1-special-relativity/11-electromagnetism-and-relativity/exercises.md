@@ -55,3 +55,13 @@ $$
 
 (b) Check the result for $\mathbf{E}$ at right angles to $\mathbf{B}$ with $E < cB$. (c) Let $E_y = \qty{2.998e8}{V/m}$, $B_y = \qty{0.50}{T}$ and $B_z = \qty{0.866}{T}$. Find $v$, and the fields in $S'$.
 :::
+
+## The lab
+
+::: exercise exr:emr-lab-run {level=1 kind=computation}
+One run of @lab:emr-coil has the rest level $N_0 = 511.5$. The lowest reading is 369 and the highest is 654, \qty{23}{ms} later. In the model of @fig:emr-lab-runs the two peaks come when the magnet is \qty{5.7}{mm} before and after the middle of the coil. (a) Find $V_\mathrm{p}$. (b) Find the speed of the magnet. (c) The readings of the dip add up to 3160 steps below the rest level. Find the area of the dip, and compare it with the model. (d) Find $V_\mathrm{p}\,\Delta t_\mathrm{pp}$, and compare it with the slope of the line in @fig:emr-lab-runs(b).
+:::
+
+::: exercise exr:emr-lab-frames {level=2 kind=derivation}
+A turn of radius $a$ moves at the speed $u$ along its axis, the $z$ axis, through the field of a magnet at rest. At the wire the field has the part $B_\rho$ along the radius of the turn. (a) Find the emf round the turn from the magnetic force on its charges. (b) The turn sweeps a band of a cylinder. Use the fact that no net flux leaves a closed surface to show that the flux through the turn changes at the rate $-2\pi auB_\rho$, so that (a) agrees with @eq:far-faraday. (c) Find the emf again in the frame of the turn, in which the magnet moves, with @eq:emr-transform-slow.
+:::

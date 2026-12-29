@@ -1,7 +1,7 @@
 title: Electromagnetism and relativity
 budget: 24
 concepts: [field-of-a-moving-charge, field-transformation]
-figures: [r1-11-opening, r1-11-densities, r1-11-pancake, r1-11-boost]
+figures: [r1-11-opening, r1-11-densities, r1-11-pancake, r1-11-boost, r1-11-lab-setup, r1-11-lab-runs]
 sims: []
 data: []
 sources: [einstein1905d, purcell2013, griffiths2017]
