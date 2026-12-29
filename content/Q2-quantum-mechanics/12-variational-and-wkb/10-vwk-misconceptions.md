@@ -24,10 +24,10 @@ Turn the knobs of a guess for the second level, and its energy sinks towards the
 It is the other way round. The method wants a wavelength that changes little from one wave to the next. A high state has many short waves, so this is true for it. In the wedge the lowest level is off by 9 percent, and the fourth by 0.2 percent (@sec:vwk-levels). For the ground state take a guess, and for the high states take WKB.
 :::
 
-::: misconception mis:vwk-turning-point (The WKB wave is wrong at the turning point, so its levels are wrong too)
+::: misconception mis:vwk-turning-point (The WKB wave fails at the turning point, so its levels are wrong)
 At the turning point the formula grows beyond all limits, and that is wrong. But the levels do not use this place. They use the phase between the walls, and one angle for each wall. This angle comes from the correct wave close to the wall (@sec:vwk-levels). A formula can fail at a point and still count well on both sides of it.
 :::
 
-::: misconception mis:vwk-glue (The bond holds because the electron pulls the protons to the middle, and that is all)
+::: misconception mis:vwk-glue (The bond holds only because the electron pulls the protons in)
 This is one half of the story. In the simple guess the potential energy *rises* when the ion forms, and the whole gain is kinetic. The electron has more room, so its wave is flatter (@sec:vwk-bond). Only then does it move closer to both protons, and in the final balance the attraction wins. A full story needs both steps.
 :::
