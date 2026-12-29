@@ -1,0 +1,105 @@
+---
+title: "Lab: a rolling race"
+---
+
+@sec:moi-rolling put the four bodies of the opening in order by $I/(m r^2)$, and gave the time of each body on a board. This lab tests both: it races the bodies down a board two at a time, and films each race with a phone. Tracker then times each body, as in S14 (@sec:vel-tracker-lab). The ring of the race is a roll of tape.
+
+## The roll of tape and the cans
+
+A roll of tape is not a thin ring. Its mass lies between an inner radius of about \qty{38}{mm} and an outer radius of about \qty{50}{mm}. For such a thick ring, $I$ is half the mass times the sum of the squares of the two radii [@ling2016, Figure 10.20]. The roll touches the board with its outer edge, so $r$ is the outer radius. Then
+$$ \frac{I}{m r^2} = \frac{1}{2}\left(1 + \frac{(\qty{38}{mm})^2}{(\qty{50}{mm})^2}\right) = \frac{1}{2}\,(1 + 0.58) = 0.79 . $$
+This value lies between the 0.5 of a solid disc and the 1 of a thin ring. The cardboard core at the inner radius changes it a little. It is a little less than the 0.9 of the empty can, so the tape should beat the empty can by a small margin. A can of drink touches the board with its wall, because its two ends are a little narrower than the wall. So its $r$ is the radius of the wall, as in @sec:moi-rolling.
+
+## Times from a video
+
+The two bodies of a race start together when the ruler lifts. So the order needs no clock: the body that crosses the finish first has the smaller $I/(m r^2)$. For the times, step through the video frame by frame. At 30 frames per second, one frame lasts \qty{0.033}{s}. The start and the finish can each be off by one frame, so a time can be off by up to \qty{0.07}{s}. Most gaps between the four bodies are 0.2 to \qty{0.3}{s}, well above this. The roll of tape and the empty can differ by only about \qty{0.07}{s}, so the race between these two settles their order.
+
+From rest, @eq:acc-x gives $d = \frac{1}{2} a t^2$ for a run of length $d$ down the board. Put in $a$ from @eq:moi-slope-a, and solve for the ratio:
+$$ \frac{I}{m r^2} = \frac{g\sin\theta\; t^2}{2 d} - 1 . $$ {#eq:moi-lab-ratio}
+Each mean time then gives one measured value of $I/(m r^2)$.
+
+## The lab
+
+::: lab lab:moi-race (A rolling race) {kind=home kit=phone}
+*Goal.* Race four bodies down a board, two at a time. Find their order, the time of each body, and its $I/(m r^2)$.
+
+*Kit.* A board about \qty{1.5}{m} long, such as a shelf, and a few books. A full can of a thin drink and an empty can of the same size, both closed. A solid rubber ball and a roll of tape. A ruler, a tape measure, masking tape and a cushion. A phone that films at 30 frames per second or more, on a stack of books. A computer with Tracker.
+
+*Set-up.* Lay the board on the floor, and raise its top end on books by about \qty{13}{cm}, @fig:moi-lab-setup. Mark two lanes along the board with masking tape. Hold the ruler on its edge across the board, near the top. Stick a strip of tape across the board \qty{1.20}{m} below the ruler, as the finish line. Put the cushion on the floor past the bottom end. Set the phone on books about \qty{1}{m} to the side, so that it sees the ruler and the finish line.
+
+::: figure fig:moi-lab-setup {fig=s15-11-lab-setup width=0.9}
+The set-up of the lab (not to scale). (a) The side view. The top end of the board is at the height $h$, and a ruler holds the bodies at the top. A short mark shows the finish tape at the distance $d$ down the board, and a cushion stops the bodies. (b) The view from above: the board of length $L$, two cans in their lanes against the ruler, and the phone beside the board. Look at the view of the phone: it takes in the ruler and the finish tape.
+:::
+
+*Steps.*
+
+1. Write down your prediction. Put the four bodies in order, and say whether the tape beats the empty can.
+2. Measure the length $L$ of the board and the height $h$ of its top end. Find $\sin\theta = h/L$.
+3. Start the video. Put the full can and the empty can against the ruler, one in each lane.
+4. Lift the ruler straight up, fast. Note which body crosses the finish tape first.
+5. Race this pair three times, and swap the lanes each time. This shows a board that tilts to one side.
+6. Race the ball against the roll of tape three times in the same way.
+7. Race the two winners against each other, and then the two losers. Write down the order of all four.
+8. Open the video in Tracker, and check that Tracker uses the true frame rate.
+9. For each race, step to the first frame in which the ruler rises. Then step to the frame in which each body reaches the finish tape.
+10. Find each time from the start to the finish. Then find the mean of the three times of each body.
+11. Find $I/(m r^2)$ of each body from its mean time, with @eq:moi-lab-ratio.
+
+::: safety
+Keep the board low, with its bottom end on the floor. Put a cushion or a heavy book past the bottom as a stop, so that nothing rolls away. Use only closed cans. Do not open a can that has rolled, since the drink may spray out. Clear the floor after the lab, so that nobody steps on the ball.
+:::
+:::
+
+## Results
+
+The readings in this section are simulated: a computer made them to show what a lab of this kind gives. It took a board \qty{1.50}{m} long with its top end \qty{0.130}{m} high, so $\sin\theta = 0.0867$, the sine of 5.0°. The run from the ruler to the finish tape is \qty{1.20}{m}. The computer used $g = \const{g}$ and the closed form of @eq:moi-slope-a. It made each time 2 % longer for the small losses of rolling, and added a scatter of about \qty{0.02}{s}. Then it rounded each time to whole frames at 30 frames per second. Your own readings will differ.
+
+| Body | Run 1 (s) | Run 2 (s) | Run 3 (s) | Mean (s) |
+| --- | --- | --- | --- | --- |
+| full can | 1.77 | 1.70 | 1.77 | 1.75 |
+| solid ball | 2.03 | 2.03 | 2.00 | 2.02 |
+| roll of tape | 2.30 | 2.30 | 2.27 | 2.29 |
+| empty can | 2.33 | 2.40 | 2.37 | 2.37 |
+
+: The simulated times of the four bodies over the run of \qty{1.20}{m}, three runs each, with their mean. {#tbl:moi-lab-times}
+
+In the races for the order, the full can beat the ball by about \qty{30}{cm}. The roll of tape beat the empty can by about \qty{7}{cm}. So the order is the full can, the ball, the tape and the empty can.
+
+For the ball, $g\sin\theta = \qty{9.81}{m/s^2} \times 0.0867 = \qty{0.850}{m/s^2}$, and @eq:moi-lab-ratio gives
+$$ \frac{I}{m r^2} = \frac{\qty{0.850}{m/s^2} \times (\qty{2.02}{s})^2}{2 \times \qty{1.20}{m}} - 1 = 0.45 . $$
+@tbl:moi-lab-ratio gives this value for every body, next to the closed form, and @fig:moi-lab-plot draws the times.
+
+| Body | $I/(m r^2)$, predicted | $t$, closed form (s) | $t$, mean (s) | $I/(m r^2)$, from the mean |
+| --- | --- | --- | --- | --- |
+| full can | 0.04 | 1.71 | 1.75 | 0.08 |
+| solid ball | 0.4 | 1.99 | 2.02 | 0.45 |
+| roll of tape | 0.79 | 2.25 | 2.29 | 0.86 |
+| empty can | 0.9 | 2.32 | 2.37 | 0.99 |
+
+: The mean times of @tbl:moi-lab-times against the closed form, and the value of $I/(m r^2)$ that each mean time gives by @eq:moi-lab-ratio. {#tbl:moi-lab-ratio}
+
+::: figure fig:moi-lab-plot {fig=s15-11-lab-plot width=0.9}
+The mean time of each body over the run of \qty{1.20}{m} against its predicted $I/(m r^2)$ (simulated readings), with error bars of \qty{0.03}{s}. The curve is the closed form. Look at the points: all four sit a little above the curve. The vertical axis starts at \qty{1.6}{s}.
+:::
+
+## What the lab shows
+
+The order of the race is the order of $I/(m r^2)$, as @sec:moi-rolling predicted. The full can holds 23 times the mass of the empty can, but the ball and the roll of tape finish between them. So the way the mass is spread sets the order, not the mass.
+
+The mean times lie 1.6 to 2.3 % above the closed form. In @eq:moi-lab-ratio the time comes in as its square, so 2 % on $t$ is about 4 % on $1 + I/(m r^2)$. As a result, every measured value comes out high, by 0.04 to 0.09.
+
+How large is the error of the timing? A mean time that is \qty{0.03}{s} late raises the value of the ball by 0.04, and that of the empty can by 0.05. An error of \qty{1}{mm} in $h$ changes $\sin\theta$ by 0.8 %, and the value of the empty can by about 0.02. So the timing gives the main random error.
+
+A random error, though, pushes some values up and some down, and here all four are high. So the cause is a systematic error. The board and the bodies squash a little where they touch, and the air drags on them, so every time grows a little. Over a longer run, the drink in the full can starts to turn with the can, so the full can falls further behind. A ball that swerves rolls a longer path, and its time grows too.
+
+The values still tell the bodies apart. The roll of tape and the empty can differ by 0.13 in the lab, close to the 0.11 of the prediction. At 60 or 240 frames per second, one frame is shorter, and the error of the timing shrinks in proportion. A steeper board gives shorter times, so the same frame is then a larger share of each time.
+
+To test that the mass does not decide, race a rubber ball against a steel ball of the same size. They should tie, as @ex:moi-two-cans predicts for two cans of soup. A full can against a half-full can is no such test, since the drink is then spread in another way.
+
+::: check chk:moi-race-lab
+1. Why does the lab release two bodies together from one ruler, and not time each body on its own?
+2. On a board with $\sin\theta = 0.100$, a solid cylinder rolls \qty{1.20}{m} from rest in \qty{1.95}{s}. Find $I/(m r^2)$ from this time.
+3. A phone films at 30 frames per second. How long is one frame, and by how much can a time from two frames be off?
+4. A roll of tape has an inner radius of \qty{38}{mm} and an outer radius of \qty{60}{mm}. Find its $I/(m r^2)$, and say whether it beats the empty can.
+5. Every value of $I/(m r^2)$ from the lab came out a little above the prediction. Give one reason.
+:::

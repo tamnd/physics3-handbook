@@ -12,12 +12,13 @@ A flywheel stores energy as $K_\text{rot} = \frac{1}{2} I\omega^2$. Nearly all f
 
 ## What learners think
 
-Rimoldini and Singh tested students of introductory and intermediate mechanics [@rimoldini2005]. Many did not know that $I$ depends on how the mass is spread about an axis. Some recalled that the spread of the mass matters, but not how. Many also linked the rotational kinetic energy of a wheel to its mass, not to $I$. The race of the four bodies tests these ideas. The full can wins because almost none of its energy goes into turning, not because it is heavy. The opening asks the class to vote before any theory, in the way of the interactive lecture demonstrations of Sokoloff and Thornton [@sokoloff1997].
+Rimoldini and Singh tested students of introductory and intermediate mechanics [@rimoldini2005]. Many did not know that $I$ depends on how the mass is spread about an axis. Some recalled that the spread of the mass matters, but not how. Many also linked the rotational kinetic energy of a wheel to its mass, not to $I$. In the interviews of the same study, no student could explain the speeds of the top and the bottom points of a rolling wheel. One student thought that the top moves at the speed of the centre. @sec:moi-misconceptions takes up both ideas. The race of the four bodies tests these ideas. The full can wins because almost none of its energy goes into turning, not because it is heavy. The opening asks the class to vote before any theory, in the way of the interactive lecture demonstrations of Sokoloff and Thornton [@sokoloff1997].
 
 ## Other books
 
 - The free OpenStax College Physics brings in the moment of inertia and $\tau_\text{net} = I\alpha$ in its Section 10.3, "Dynamics of Rotational Motion: Rotational Inertia" [@urone2022]. Its Section 10.4 treats the rotational kinetic energy, with a solid cylinder that rolls down a slope.
 - The free OpenStax University Physics brings in both in its Section 10.4, "Moment of Inertia and Rotational Kinetic Energy" [@ling2016]. Its Section 10.7 treats the second law for rotation, and its Section 11.1 treats rolling motion.
+- OpenStax University Physics also gives the moment of inertia of a thick ring, or annular cylinder, about its axis in its Figure 10.20. It is half the mass times the sum of the squares of the inner and the outer radius [@ling2016]. The lab of @sec:moi-race-lab uses this result for a roll of tape.
 
 ## Where it goes
 
