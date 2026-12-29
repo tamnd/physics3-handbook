@@ -29,7 +29,7 @@ def model(t: float) -> float:
 XT = [(-12, "20 Jan"), (-1, "31 Jan"), (9, "10 Feb"), (19, "20 Feb"), (28, "1 Mar")]
 
 ALT = ("A graph of the distance east of Jupiter in diameters of Jupiter, from minus 15 to plus 15, against the date, "
-       "with ticks from 20 January to 1 March 2027. Two dotted horizontal lines at plus and minus 8 are labelled 8 "
+       "with ticks from 20 January to 1 March. Two dotted horizontal lines lie at plus and minus 8, the lower one labelled 8 "
        "diameters. Twenty-eight marks stand for the farthest point on each clear night. Sixteen of them, filled in the"
        " accent colour, lie beyond the dotted lines, at 8.9 to 12.1 diameters, alternately east and west. Twelve "
        "hollow marks lie between the dotted lines. A solid accent sine curve with a period of about 16.6 days passes "
