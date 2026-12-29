@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E2-electronics/07-noise/08-nse-misconceptions.md
-source_hash: "6998ff5e"
+source_hash: "7841bf57"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Có những nhiễu là lỗi: tiếng ù từ một vòng đất, hay can nhi�
 :::
 
 ::: misconception mis:nse-larger-noisier (Một điện trở lớn hơn luôn tạo ra nhiều nhiễu hơn)
-Nhiễu hiệu điện thế của một điện trở tăng theo $\sqrt{R}$, nhưng nhiễu dòng điện của nó, $\sqrt{4k_\mathrm{B}T/R}$, lại giảm. Cái nào đáng kể tùy vào mạch. Một điốt quang cấp một dòng điện, nên một tải lớn hơn cho một tín hiệu tăng theo $R$ và một nhiễu Johnson chỉ tăng theo $\sqrt{R}$. Tỉ số tín hiệu trên nhiễu của nó tốt lên, như trong @exr:nse-shot-tia. Điện dung mắc song song với một điện trở cũng chặn trên nhiễu của nó. Tổng bình phương trung bình trên $C$ là $k_\mathrm{B}T/C$ dù $R$ bằng bao nhiêu (@eq:nse-ktc). Trên @fig:nse-lab-spectra, nhiễu của $\qty{1}{MΩ}$ đã giảm trên $\qty{9}{kHz}$, và một điện trở lớn hơn sẽ mất nhiều dải hơn.
+Nhiễu hiệu điện thế của một điện trở tăng theo $\sqrt{R}$, nhưng nhiễu dòng điện của nó, $\sqrt{4k_\mathrm{B}T/R}$, lại giảm (@sec:nse-johnson). Cái nào đáng kể tùy vào mạch. Một điốt quang cấp một dòng điện, nên một tải lớn hơn cho một tín hiệu tăng theo $R$ và một nhiễu Johnson chỉ tăng theo $\sqrt{R}$. Tỉ số tín hiệu trên nhiễu của nó tốt lên, như trong @exr:nse-shot-tia. Điện dung mắc song song với một điện trở cũng chặn trên nhiễu của nó. Tổng bình phương trung bình trên $C$ là $k_\mathrm{B}T/C$ dù $R$ bằng bao nhiêu (@eq:nse-ktc). Trên @fig:nse-lab-spectra, nhiễu của $\qty{1}{MΩ}$ đã giảm trên $\qty{9}{kHz}$, và một điện trở lớn hơn sẽ mất nhiều dải hơn.
 :::
 
 ::: misconception mis:nse-shield (Một màn chắn loại bỏ nhiễu Johnson)

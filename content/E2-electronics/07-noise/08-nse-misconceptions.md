@@ -9,7 +9,7 @@ Some noise is a fault: hum from a loop of ground, or pick-up from a mains cable 
 :::
 
 ::: misconception mis:nse-larger-noisier (A larger resistor always makes more noise)
-The voltage noise of a resistor grows as $\sqrt{R}$, but its current noise, $\sqrt{4k_\mathrm{B}T/R}$, falls. Which one counts depends on the circuit. A photodiode feeds a current, so a larger load gives a signal that grows as $R$ and a Johnson noise that grows only as $\sqrt{R}$. Its signal-to-noise ratio improves, as in @exr:nse-shot-tia. The capacitance across a resistor also caps its noise. The total mean square on $C$ is $k_\mathrm{B}T/C$ whatever $R$ is (@eq:nse-ktc). In @fig:nse-lab-spectra the noise of $\qty{1}{MΩ}$ already falls above $\qty{9}{kHz}$, and a larger resistor would lose more of its band.
+The voltage noise of a resistor grows as $\sqrt{R}$, but its current noise, $\sqrt{4k_\mathrm{B}T/R}$, falls (@sec:nse-johnson). Which one counts depends on the circuit. A photodiode feeds a current, so a larger load gives a signal that grows as $R$ and a Johnson noise that grows only as $\sqrt{R}$. Its signal-to-noise ratio improves, as in @exr:nse-shot-tia. The capacitance across a resistor also caps its noise. The total mean square on $C$ is $k_\mathrm{B}T/C$ whatever $R$ is (@eq:nse-ktc). In @fig:nse-lab-spectra the noise of $\qty{1}{MΩ}$ already falls above $\qty{9}{kHz}$, and a larger resistor would lose more of its band.
 :::
 
 ::: misconception mis:nse-shield (A shield removes Johnson noise)

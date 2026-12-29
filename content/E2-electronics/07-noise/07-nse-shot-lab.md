@@ -18,7 +18,7 @@ A photocurrent is a stream of single electrons, and @eq:nse-shot says its noise 
 5. *The capacitance.* The BPW34 has about $\qty{25}{pF}$ in reverse, and the input adds some $\qty{15}{pF}$. With $\qty{10}{kΩ}$ that puts the corner near $\qty{400}{kHz}$, far above the band. No correction is needed.
 6. *The dark current.* The data sheet gives $\qty{2}{nA}$ at $\qty{10}{V}$. That is $\qty{20}{\mu V}$ on $R_\mathrm{L}$, and its shot noise adds 0.03 % to the floor.
 7. *The scatter.* The band, the segments and the scatter are those of @lab:nse-johnson-kb: 0.40 % for each record. Seven records spread from 250 to $\qty{1900}{nV^2/Hz}$ fix the slope to about 0.2 %.
-8. *The room light.* A lamp on the mains flickers at $\qty{100}{Hz}$ and its multiples, and its light adds a current with noise of its own. The tube of black tape and the closed tin keep it out.
+8. *The room light.* A lamp on the power grid flickers at $\qty{100}{Hz}$ and its multiples, and its light adds a current with noise of its own. The tube of black tape and the closed tin keep it out.
 9. *The calibration.* The amplifier and the setting of the card are those of the last lab, so its factor $K$ holds. Three readings set the uncertainty: the calibration, which gave 3.5 % on $k_\mathrm{B}$, the meter on $R_\mathrm{L}$, about 1 %, and the meter on DC volts, about 0.5 %.
 
 *Set-up.*

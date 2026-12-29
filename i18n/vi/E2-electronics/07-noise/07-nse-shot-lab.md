@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện tích electron từ ánh sáng"
 source: content/E2-electronics/07-noise/07-nse-shot-lab.md
-source_hash: a59d9126
+source_hash: 589debf7
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một dòng quang điện là một dòng các electron riêng lẻ, và @eq:nse
 5. *Điện dung.* BPW34 có khoảng $\qty{25}{pF}$ khi phân cực ngược, và lối vào thêm chừng $\qty{15}{pF}$. Với $\qty{10}{kΩ}$, điều đó đặt tần số gãy gần $\qty{400}{kHz}$, cao hơn nhiều so với dải đo. Không cần hiệu chỉnh gì.
 6. *Dòng tối.* Bảng dữ liệu cho $\qty{2}{nA}$ ở $\qty{10}{V}$. Đó là $\qty{20}{\mu V}$ trên $R_\mathrm{L}$, và nhiễu bắn của nó thêm 0,03 % vào mức sàn.
 7. *Độ tản mát.* Dải đo, các đoạn và độ tản mát là của @lab:nse-johnson-kb: 0,40 % cho mỗi bản ghi. Bảy bản ghi trải từ 250 tới $\qty{1900}{nV^2/Hz}$ xác định độ dốc tới khoảng 0,2 %.
-8. *Ánh sáng trong phòng.* Một bóng đèn chạy bằng điện lưới nhấp nháy ở $\qty{100}{Hz}$ và các bội số của nó, và ánh sáng của nó thêm một dòng điện có nhiễu riêng. Ống băng dính đen và hộp thiếc đóng kín giữ nó ở ngoài.
+8. *Ánh sáng trong phòng.* Một bóng đèn nối vào lưới điện nhấp nháy ở $\qty{100}{Hz}$ và các bội số của nó, và ánh sáng của nó thêm một dòng điện có nhiễu riêng. Ống băng dính đen và hộp thiếc đóng kín giữ nó ở ngoài.
 9. *Phép hiệu chuẩn.* Bộ khuếch đại và mức chỉnh của card là của bài thực hành trước, nên hệ số $K$ của nó vẫn đúng. Ba số đọc quyết định độ bất định: phép hiệu chuẩn, đã cho 3,5 % trên $k_\mathrm{B}$, đồng hồ đo $R_\mathrm{L}$, khoảng 1 %, và đồng hồ đo vôn một chiều, khoảng 0,5 %.
 
 *Lắp đặt.*
