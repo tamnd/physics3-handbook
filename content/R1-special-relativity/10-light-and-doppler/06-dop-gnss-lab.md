@@ -5,7 +5,7 @@ title: "Lab: the Doppler shifts of navigation satellites from a phone"
 The satellites of GPS send radio signals at fixed frequencies, and the one that every phone receives has \qty{1575.42}{MHz}. Each satellite moves at \qty{3874}{m/s} (@ex:twn-gps in @sec:twn-clocks-flown), and its motion shifts the frequency that reaches you by a few kilohertz. The chip in the phone measures this shift for each satellite in view, because it must tune to each signal. Android lets an app record the measurements. In this lab you record them for an hour and read the motion of the satellites from them.
 
 ::: lab lab:dop-gnss (The Doppler shifts of navigation satellites) {kind=home kit=phone}
-*Kit.* An Android phone that records the raw measurements of its satellite receiver, with the free app GnssLogger of Google. Not every phone gives raw measurements, and the app tells you whether yours does. A park or a yard with a wide view of the sky. A computer with Python or a spreadsheet.
+*Kit.* An Android phone that records the raw measurements of its satellite receiver, with the free app GnssLogger of Google. Not every Android phone gives raw measurements, and the app tells you whether yours does. An iPhone does not give them to apps at all [@vitale2027]. Without such a phone, use the simulated log of @fig:dop-gnss, the data set `gnss-phone-log`, for steps 3 to 6. A park or a yard with a wide view of the sky. A computer with Python or a spreadsheet.
 
 *Steps.*
 
@@ -17,7 +17,7 @@ The satellites of GPS send radio signals at fixed frequencies, and the one that 
 6. Plot the corrected rate of each satellite against the time. Note the largest size of a rate, and the times at which a rate passes through zero.
 
 ::: safety
-Do the lab in a park or a yard, never on a road or at its edge: traffic does not see a person who looks at a phone. Stay near the phone while it records, and keep out of the sun if the hour is hot.
+Do the lab in a park or a yard, never on a road or at its edge: a person who looks at a phone does not see the traffic. Stay near the phone while it records, and keep out of the sun if the hour is hot.
 :::
 :::
 
@@ -57,7 +57,7 @@ Simulated readings, not a measurement. The corrected rates of change of the dist
 
 ## What the lab can and cannot see
 
-The lab measures the shift of first order, the part of the motion along the line of sight. The shift of second order, \qty{0.13}{Hz}, is $0.025$ m/s as a rate. That is below the uncertainty that the phone gives for each rate, in the column PseudorangeRateUncertaintyMetersPerSecond. It is also taken off at the source. The clocks of the satellites run at a frequency set lower before launch, so that time dilation and the gravity of the Earth together leave the signal on time (@ex:twn-gps).
+The lab measures the shift of first order, the part of the motion along the line of sight. The shift of second order, \qty{0.13}{Hz}, is $0.025$ m/s as a rate. That is usually below the uncertainty that the phone gives for each rate, in the column PseudorangeRateUncertaintyMetersPerSecond. It is also taken off at the source. The clocks of the satellites run at a frequency set lower before launch, so that time dilation and the gravity of the Earth together leave the signal on time (@ex:twn-gps).
 
 ::: check chk:dop-gnss-lab
 1. A rate in your log is $-\qty{500}{m/s}$. Does the satellite come closer or move away, and what is its Doppler shift at \qty{1575.42}{MHz}?

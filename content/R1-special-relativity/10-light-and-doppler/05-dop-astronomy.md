@@ -38,7 +38,7 @@ Many quasars throw out two narrow jets in opposite directions. Radio telescopes 
 Let a blob move at $\beta c$ in a direction that makes the angle $\theta$ with the line from the source to us. The source is far away, so all lines from it to us are parallel.
 
 ::: derivation der:dop-apparent (The apparent speed of a blob)
-Let the blob send a flash at $t = 0$ from the point $A$, and a second flash at the time $t$ from the point $B$. Both times belong to the frame of the quasar, which we take as at rest relative to us. In the time $t$ the blob covers $\beta ct$. Of that, $\beta ct\cos\theta$ is along the line to us, and $\beta ct\sin\theta$ is across it.
+Let the blob send a flash at $t = 0$ from the point $A$, and a second flash at the time $t$ from the point $B$. Both times belong to the frame of the quasar, which we take as at rest relative to us. For a quasar at redshift $z$ all times also arrive stretched by the factor $1 + z$, and astronomers take this factor out. In the time $t$ the blob covers $\beta ct$. Of that, $\beta ct\cos\theta$ is along the line to us, and $\beta ct\sin\theta$ is across it.
 
 The second flash starts closer to us by $\beta ct\cos\theta$, so it travels less far by that much. It leaves $t$ later than the first, but it gains the time $\beta t\cos\theta$ on the way. The two flashes arrive the time
 
@@ -53,14 +53,12 @@ $$
 $$ {#eq:dop-apparent}
 :::
 
-The denominator is the delay factor of @sec:dop-doppler. A blob that comes toward us almost catches up with its own light, so its flashes arrive crowded together, and its motion across the sky seems fast. Nothing moves faster than light. The blob moves at $\beta c$, and the speed $\beta_\mathrm{app}c$ is an apparent one, read from times of arrival. The motion of a blob across the sky at more than $c$, which is apparent in this way, is **superluminal motion**.
+The denominator is the delay factor of @sec:dop-doppler. A blob that comes toward us almost catches up with its own light, so its flashes arrive crowded together, and its motion across the sky seems fast. Nothing moves faster than light. The blob moves at $\beta c$, and the speed $\beta_\mathrm{app}c$ is an apparent one, read from times of arrival. Such an apparent motion across the sky at more than $c$ is called **superluminal motion**.
 
 For a given $\beta$, the apparent speed is largest at one angle. Set the derivative of @eq:dop-apparent with respect to $\theta$ to zero. With $s = \sin\theta$ and $k = \cos\theta$ it is proportional to $k(1 - \beta k) - \beta s^2 = k - \beta$, and it vanishes at
 
 $$
-\cos\theta = \beta ,
-\qquad
-\beta_\mathrm{app,max} = \frac{\beta\sqrt{1 - \beta^2}}{1 - \beta^2} = \gamma\beta .
+\cos\theta = \beta , \qquad \beta_\mathrm{app,max} = \frac{\beta\sqrt{1 - \beta^2}}{1 - \beta^2} = \gamma\beta .
 $$ {#eq:dop-apparent-max}
 
 The largest apparent speed exceeds $c$ when $\gamma\beta > 1$, that is when $\beta > 1/\sqrt{2} = 0.707$. It has no upper bound: a blob with $\gamma = 10$ can seem to move at nearly $10c$. @fig:dop-jet shows the geometry and the apparent speed against the angle.
@@ -78,7 +76,7 @@ $$
 \beta_\mathrm{app} = \frac{0.95 \times 0.3090}{0.0965} = \frac{0.2936}{0.0965} = 3.04 .
 $$
 
-The blob seems to move at three times the speed of light. Light sent a year apart arrives \qty{0.0965}{yr}, or 35 days, apart.
+The blob seems to move at three times the speed of light. Light sent a year apart, in the frame of the quasar, arrives \qty{0.0965}{yr}, or 35 days, apart.
 
 (b) At $0.95c$, $\gamma = 1/\sqrt{1 - 0.9025} = 3.203$. By @eq:dop-angle the light that reaches us has the factor
 
@@ -89,9 +87,7 @@ $$
 (c) At $162°$ the cosine is $-0.9511$, so $1 - \beta\cos\theta = 1.9035$, and the sine is again $0.3090$:
 
 $$
-\beta_\mathrm{app} = \frac{0.2936}{1.9035} = 0.154 ,
-\qquad
-D = \frac{1}{3.203 \times 1.9035} = 0.164 .
+\beta_\mathrm{app} = \frac{0.2936}{1.9035} = 0.154 , \qquad D = \frac{1}{3.203 \times 1.9035} = 0.164 .
 $$
 
 *Check.* By @eq:dop-apparent-max the largest apparent speed at $0.95c$ is $\gamma\beta = 3.04$, at $\cos\theta = 0.95$, or $18.2°$. The angle of $18°$ lies close to it. The light of the blob that comes toward us has $3.24/0.164 \approx 20$ times the frequency of the light of the blob that recedes.

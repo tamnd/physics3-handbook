@@ -148,11 +148,11 @@ so $\theta = 25.2°$. This is the angle of no shift of @eq:dop-no-shift, since $
 :::
 
 ::: answer exr:dop-is-h3
-(a) $\beta = 3.108 \times 10^{-3}$, \qty{932}{km/s}. (b) \qty{1.511}{nm} and \qty{2.35}{pm}. (c) 0.92.
+(a) $\beta = 3.108 \times 10^{-3}$, \qty{932}{km/s}. (b) \qty{1.511}{nm} and \qty{2.35}{pm}. (c) 0.915.
 :::
 
 ::: solution exr:dop-is-h3
-(a) At the same kinetic energy, $\frac{1}{2}Mv^2$ is the same for both ions, so $v^2$ goes as $1/M$. The ion $\mathrm{H_3^+}$ has $3/2$ of the mass of $\mathrm{H_2^+}$, and its atoms move slower by $\sqrt{3/2} = 1.2247$. So $\beta = 3.806 \times 10^{-3}/1.2247 = 3.108 \times 10^{-3}$, and $v = 3.108 \times 10^{-3} \times \qty{2.998e5}{km/s} = \qty{932}{km/s}$. (b) The first-order shift is $\beta\lambda_0 = 3.108 \times 10^{-3} \times \qty{486.1}{nm} = \qty{1.511}{nm}$. By @eq:dop-mean-shift the mean moves by $\frac{1}{2}\beta^2\lambda_0 = 4.829 \times 10^{-6} \times \qty{486.1}{nm} = \qty{2.35}{pm}$. (c) $2.15/2.35 = 0.92$, the lowest point but one of @fig:dop-ives.
+(a) At the same kinetic energy, $\frac{1}{2}Mv^2$ is the same for both ions, so $v^2$ goes as $1/M$. The ion $\mathrm{H_3^+}$ has $3/2$ of the mass of $\mathrm{H_2^+}$, and its atoms move slower by $\sqrt{3/2} = 1.2247$. So $\beta = 3.806 \times 10^{-3}/1.2247 = 3.108 \times 10^{-3}$, and $v = 3.108 \times 10^{-3} \times \qty{2.998e5}{km/s} = \qty{932}{km/s}$. (b) The first-order shift is $\beta\lambda_0 = 3.108 \times 10^{-3} \times \qty{486.1}{nm} = \qty{1.511}{nm}$. By @eq:dop-mean-shift the mean moves by $\frac{1}{2}\beta^2\lambda_0 = 4.829 \times 10^{-6} \times \qty{486.1}{nm} = \qty{2.35}{pm}$. (c) $2.15/2.35 = 0.915$. In @fig:dop-ives it is the filled circle near \qty{1.5}{nm}, which lies further below the curve, as a fraction, than every other point except the open circle near \qty{1.4}{nm}.
 :::
 
 ::: answer exr:dop-ring-lasers
@@ -163,9 +163,7 @@ so $\theta = 25.2°$. This is the angle of no shift of @eq:dop-no-shift, since $
 (a) The two conditions of @sec:dop-ives-stilwell give $\nu_\mathrm{p}/\nu_1 = \sqrt{(1 + \beta)/(1 - \beta)}$ and $\nu_2/\nu_\mathrm{a} = \sqrt{(1 + \beta)/(1 - \beta)}$. Their product is $\nu_\mathrm{p}\nu_2/(\nu_\mathrm{a}\nu_1) = (1 + \beta)/(1 - \beta)$. With the numbers,
 
 $$
-\frac{\nu_\mathrm{p}\nu_2}{\nu_\mathrm{a}\nu_1} = 2.022797 \times 1.0000363 = 2.022870 ,
-\qquad
-\beta = \frac{2.022870 - 1}{2.022870 + 1} = 0.33838 .
+\frac{\nu_\mathrm{p}\nu_2}{\nu_\mathrm{a}\nu_1} = 2.022797 \times 1.0000363 = 2.022870 , \qquad \beta = \frac{2.022870 - 1}{2.022870 + 1} = 0.33838 .
 $$
 
 (b) $\lambda = c/\nu$, so $\lambda_\mathrm{p} = 2.99792458 \times 10^{8}/7.7721033 \times 10^{14} = \qty{385.73}{nm}$ and $\lambda_\mathrm{a} = 2.99792458 \times 10^{8}/3.8422553 \times 10^{14} = \qty{780.25}{nm}$. (c) The products are $\nu_\mathrm{a}\nu_\mathrm{p} = 2.9862405 \times 10^{17}\ \mathrm{MHz^2}$ and $\nu_1\nu_2$ smaller by $2.95 \times 10^{-9}$ of it. The square root halves this, $1.5 \times 10^{-9}$, the value that the experiment gives. It is smaller than its error of $2.3 \times 10^{-9}$, so the clocks of the ions agree with the factor $\gamma$. This part needs twelve significant digits, and ordinary double precision keeps about sixteen.

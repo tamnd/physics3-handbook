@@ -9,11 +9,11 @@ Sound has two factors at one speed of approach: $1/(1 - \beta_\mathrm{s})$ when 
 :::
 
 ::: misconception mis:dop-no-transverse (A source that moves across the line of sight gives no shift)
-Light sent at $90°$ to the motion, in the frame of the receiver, arrives with $f_0/\gamma$ (@sec:dop-any-angle). The source comes no closer, but its clock runs slow. Ives and Stilwell saw this shift in 1938, and stored ions confirm it today to a few parts in $10^8$ of its size (@sec:dop-ives-stilwell).
+Light sent at $90°$ to the motion, in the frame of the receiver, arrives with $f_0/\gamma$ (@sec:dop-any-angle). The source comes no closer, but its clock runs slow. Ives and Stilwell saw the slowing of the clocks behind this shift in 1938, in light along the beam. Stored ions confirm it today to about 4 parts in $10^8$ of its size (@sec:dop-ives-stilwell).
 :::
 
 ::: misconception mis:dop-aberration-ether (Aberration needs an ether)
-In the wave picture of Chapter 1, the tilt of starlight needed an ether at rest (@sec:gal-ways-out). The Lorentz transformation turns the direction of a ray from frame to frame with no ether (@sec:dop-aberration). It gives $\sin\alpha = \beta$, the 20.5 seconds of arc that Bradley measured, and it depends only on the velocity of the telescope relative to the frame of the light.
+In the wave picture of Chapter 1, the tilt of starlight needed an ether at rest (@sec:gal-ways-out). The Lorentz transformation turns the direction of a ray from frame to frame with no ether (@sec:dop-aberration). For a star at right angles to the motion it gives $\sin\alpha = \beta$, the 20.5 seconds of arc that Bradley measured. The tilt depends only on the velocity between the two frames in which the direction is measured, here those of the Sun and the Earth.
 :::
 
 ::: misconception mis:dop-redshift-away (A redshift always means motion away)

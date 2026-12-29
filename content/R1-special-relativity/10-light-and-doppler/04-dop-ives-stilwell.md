@@ -10,7 +10,7 @@ Hydrogen atoms that move at \qty{1000}{km/s} have $\beta = 0.0033$. Seen at $90�
 
 By @eq:dop-angle-series the first-order shift is $\beta\cos\theta$. Let the line of sight miss $90°$ by the small angle $\delta$. Then $\cos\theta = \pm\sin\delta \approx \pm\delta$, and the error in the shift is $\beta\delta$. It equals the whole transverse effect when $\beta\delta = \beta^2/2$, that is when $\delta = \beta/2$. At $\beta = 0.004$ this is \qty{0.002}{rad}, or $0.11°$. The atoms in a beam do not all move in one direction to that accuracy. So a view from the side measures the spread of the beam, not the clocks of the atoms.
 
-Herbert Ives and G. R. Stilwell looked along the beam instead. Light that the atoms send forward and light that they send backward has large shifts of first order, of opposite sign. The mean of the two lines keeps only the shift of second order [@ives1938].
+Herbert Ives and G. R. Stilwell looked along the beam instead. Light that the atoms send forward and light that they send backward have large shifts of first order, of opposite sign. The mean of the two lines keeps only the shift of second order [@ives1938].
 
 ## The mean of the forward and backward lines
 
@@ -26,9 +26,7 @@ $$
 At $180° - \theta$ the cosine changes its sign. So the forward line and the backward line have
 
 $$
-\lambda_\mathrm{f} = \gamma\,(1 - \beta\cos\theta)\,\lambda_0 ,
-\qquad
-\lambda_\mathrm{b} = \gamma\,(1 + \beta\cos\theta)\,\lambda_0 .
+\lambda_\mathrm{f} = \gamma\,(1 - \beta\cos\theta)\,\lambda_0 , \qquad \lambda_\mathrm{b} = \gamma\,(1 + \beta\cos\theta)\,\lambda_0 .
 $$
 
 Add the two, and the terms with $\beta\cos\theta$ cancel. The mean of the two lines is
@@ -68,7 +66,7 @@ The voltage is \qty{13.6}{kV}.
 (b) For the factor $\gamma$ the series of @eq:pst-gamma-small is enough: $\gamma - 1 = \beta^2/2 = 7.24 \times 10^{-6}$. Along the beam $\cos\theta = 1$, so by @der:dop-mean
 
 $$
-\lambda_\mathrm{f} = \gamma\,(1 - \beta)\,\lambda_0 = 1.00000724 \times 0.996194 \times \qty{486.1}{nm} = \qty{484.254}{nm} ,
+\lambda_\mathrm{f} = \gamma\,(1 - \beta)\,\lambda_0 = 1.00000724 \times 0.996194 \times \qty{486.1}{nm} = \qty{484.253}{nm} ,
 $$
 
 $$
@@ -85,10 +83,10 @@ $$
 
 The measured \qty{3.45}{pm} is 98 percent of it.
 
-*Check.* The mean of \qty{484.254}{nm} and \qty{487.954}{nm} is \qty{486.104}{nm}, which is \qty{4}{pm} above \qty{486.1}{nm} to the three decimals kept. The shift is 500 times smaller than the distance of each line from the middle, which is why the plates had to be read to a fraction of a picometre.
+*Check.* The mean of \qty{484.253}{nm} and \qty{487.954}{nm} is \qty{486.1035}{nm}, which is \qty{3.5}{pm} above \qty{486.1}{nm}, the same as (c) within the rounding. The shift is about 1/500 of the distance of each line from the middle, which is why the plates had to be read to a fraction of a picometre.
 :::
 
-@fig:dop-ives shows the eight lines that Ives and Stilwell measured, four plates with lines from both kinds of ion. Every point lies close to the curve of the slow clock and far from the line of no shift.
+@fig:dop-ives shows the eight lines that Ives and Stilwell measured, five from atoms of $\mathrm{H_2^+}$ and three from atoms of $\mathrm{H_3^+}$. Every point lies close to the curve of the slow clock and far from the line of no shift.
 
 ::: figure fig:dop-ives {fig=r1-10-ives width=1 interactive=dop-ives}
 The shift of the mean of the forward and backward lines of H-beta, in picometres, against the first-order shift $\beta\lambda_0$ in nanometres, for the eight lines of Ives and Stilwell in 1938. The open circles come from atoms of $\mathrm{H_2^+}$ and the filled ones from atoms of $\mathrm{H_3^+}$. The accent curve is the shift of a slow clock, $\beta^2\lambda_0/2$, from @eq:dop-mean-shift. The horizontal line at zero is the shift without time dilation. The measured shifts lie between 0.91 and 1.04 times the curve.
@@ -103,9 +101,7 @@ The modern versions use ions that circle in a storage ring and lasers in place o
 The ions run away from the light of the first laser. By @eq:dop-factor with $-\beta$, its frequency $\nu_\mathrm{p}$ in the laboratory reaches the ions as $\nu_\mathrm{p}\sqrt{(1 - \beta)/(1 + \beta)}$. The ions run into the light of the second laser, which reaches them as $\nu_\mathrm{a}\sqrt{(1 + \beta)/(1 - \beta)}$. Each laser is tuned until the ions absorb it, the first on one line and the second on the other:
 
 $$
-\nu_\mathrm{p}\sqrt{\frac{1 - \beta}{1 + \beta}} = \nu_1 ,
-\qquad
-\nu_\mathrm{a}\sqrt{\frac{1 + \beta}{1 - \beta}} = \nu_2 .
+\nu_\mathrm{p}\sqrt{\frac{1 - \beta}{1 + \beta}} = \nu_1 , \qquad \nu_\mathrm{a}\sqrt{\frac{1 + \beta}{1 - \beta}} = \nu_2 .
 $$
 
 Multiply the two, and the factors cancel, because the factors for receding and approaching at one speed multiply to 1 (@sec:dop-doppler):
@@ -116,7 +112,7 @@ $$ {#eq:dop-ring-product}
 
 The speed of the ions has dropped out. The rule holds only if the clocks of the ions run slow by $\gamma$. Without time dilation the ions would receive $\nu_\mathrm{p}(1 - \beta)$ and $\nu_\mathrm{a}(1 + \beta)$, as a listener who moves through still air does (@sec:dop-doppler). The product would then carry the factor $1 - \beta^2$. At $\beta = 0.338$ the lasers had wavelengths of \qty{386}{nm} and \qty{780}{nm}, far on either side of the line at rest. Their frequencies were measured to a few parts in $10^9$. The two sides of @eq:dop-ring-product agreed, and the square root of their ratio differed from 1 by $(1.5 \pm 2.3) \times 10^{-9}$.
 
-The test is far sharper than that of 1938. At $\beta = 0.338$ the term of time dilation is of the size $\beta^2 = 0.114$, so the error of $2.3 \times 10^{-9}$ limits a change in that term to $2.0 \times 10^{-8}$ of its size. Clocks that move at a third of the speed of light run slow by the factor $\gamma$, to a few parts in $10^8$ of the effect.
+The test is far sharper than that of 1938. Without time dilation the square root would differ from 1 by $\gamma - 1 = 0.063$ at $\beta = 0.338$, about $\beta^2/2$. The authors divide the measured difference by $\beta^2 = 0.114$, and the error of $2.3 \times 10^{-9}$ becomes the bound $2.0 \times 10^{-8}$ on that ratio. Clocks that move at a third of the speed of light run slow by the factor $\gamma$, to about 4 parts in $10^8$ of the effect.
 
 ::: check chk:dop-ives-stilwell
 1. At $\beta = 0.003$, by what fraction of $\lambda_0$ does the mean of the forward and backward lines move?
