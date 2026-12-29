@@ -407,7 +407,10 @@ phbFigure("pwp-rankine", (function () {
       out.push(poly("path", up), poly("path", [[m.s3, m.t3K], [m.s3, m.tcK], [m.s1, m.tcK]]));
       var x1 = PX(m.s1), x3 = PX(m.s3), yc = PY(m.tcK), y3 = PY(m.t3K);
       out.push(dot(x1, yc), dot(x3, y3), dot(x3, yc));
-      out.push(tx("lab", x1 - 4, yc + 13, "1", "end"), tx("lab", x1 - 4, yc - 5, "2", "end"));
+      /* Left of the dots 1 and 2 when there is room; with a cold condenser s1 is small and the labels would sit on
+         the T axis, so they go below and above the dot instead (the class lab has a halo). */
+      if (x1 - X0 >= 16) out.push(tx("lab", x1 - 4, yc + 13, "1", "end"), tx("lab", x1 - 4, yc - 5, "2", "end"));
+      else out.push(tx("lab", x1, yc + 14, "1"), tx("lab", x1, yc - 7, "2"));
       out.push(tx("lab", x3 + 5, y3 - 3, "3", "start"), tx("lab", x3 + 5, yc + 13, "4", "start"));
       /* The net work sits halfway up the band between the condenser and the boiling, or 600 K above the critical
          pressure, midway between the edge of the liquid and the line 3 to 4; the heat out sits under 4 to 1. */

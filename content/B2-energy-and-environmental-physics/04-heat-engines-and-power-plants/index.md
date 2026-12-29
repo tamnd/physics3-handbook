@@ -12,7 +12,7 @@ A coal power plant burns its fuel in a furnace, where the flame is well over $\q
 
 The cooling water takes more heat than the grid gets. Even a perfect engine at these temperatures would have to give away about a third of the heat. Chapter 6 of T1 showed that every heat engine must give heat to a cold body (T1, @eq:eng-limit). This chapter asks how close real plants come to that limit, and what stops them.
 
-We start with the limit itself, for the temperatures of a real plant. The flame, the steel of the tubes and the cooling water each set a temperature. Then we follow water and steam round the Rankine cycle of a steam plant, with numbers from steam tables. Last, we turn to the gas turbine, which burns gas in compressed air and runs on the hot gas. Its exhaust is still hot enough to boil water, and the second part of this chapter puts that heat to use.
+We start with the limit itself, for the temperatures of a real plant. The flame, the steel of the tubes and the cooling water each set a temperature. Then we follow water and steam round the Rankine cycle of a steam plant, with numbers from steam tables. Last, we turn to the gas turbine, which burns gas in compressed air and runs on the hot gas. Its exhaust is still hot enough to boil water, and the later sections put that heat to use.
 
 ## Goals
 

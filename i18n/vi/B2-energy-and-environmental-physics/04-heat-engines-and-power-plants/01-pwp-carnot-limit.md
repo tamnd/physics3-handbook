@@ -16,7 +16,7 @@ Một nhà máy nhiệt điện hơi nước vẽ thành các khối, với các
 
 @fig:pwp-plant vẽ nhà máy thành các khối. Nhiên liệu cháy trong lò. Khí nóng đun sôi nước trong các ống của lò hơi và nung hơi nước nóng thêm. Hơi nước làm quay tuabin và rời tuabin ở áp suất thấp. Trong bình ngưng, hơi trở lại thành nước trên các ống dẫn nước làm mát. Một máy bơm đẩy nước trở lại lò hơi, và vòng tuần hoàn bắt đầu lại.
 
-Có ba nhiệt độ quan trọng. Ngọn lửa nóng nhất. Hơi nước là thứ nóng nhất sinh công, và nhiệt độ của nó do thép của các ống và các cánh tuabin quyết định. Nước làm mát là vật lạnh. Ở một nước nóng, nước sông mùa hè có thể gần $\qty{30}{°C}$.
+Có ba nhiệt độ quan trọng. Ngọn lửa nóng nhất. Hơi nước là thứ nóng nhất sinh công, và nhiệt độ của nó do thép của các ống và các cánh tuabin quyết định. Nước làm mát là vật lạnh. Ở xứ nóng, nước sông mùa hè có thể gần $\qty{30}{°C}$.
 
 ::: example ex:pwp-carnot (Giới hạn cho hơi nước và một dòng sông)
 Một nhà máy tạo hơi nước ở $\qty{565}{°C}$ và làm mát nó bằng nước sông ở $\qty{30}{°C}$. Tìm phần lớn nhất của nhiệt trong hơi nước mà một động cơ bất kì chạy giữa hai nhiệt độ này có thể biến thành công.

@@ -16,7 +16,7 @@ Một nhà máy nhiệt điện than đốt nhiên liệu trong lò, nơi ngọn
 
 Nước làm mát nhận nhiều nhiệt hơn lưới điện. Ngay cả một động cơ hoàn hảo ở các nhiệt độ này cũng phải nhả đi khoảng một phần ba lượng nhiệt. Chương 6 của T1 đã chỉ ra rằng mọi động cơ nhiệt đều phải nhả nhiệt cho một vật lạnh (T1, @eq:eng-limit). Chương này hỏi các nhà máy thật tiến gần giới hạn ấy tới đâu, và điều gì cản chúng lại.
 
-Ta bắt đầu với chính giới hạn đó, cho các nhiệt độ của một nhà máy thật. Ngọn lửa, thép của các ống và nước làm mát, mỗi thứ đặt ra một nhiệt độ. Sau đó ta theo nước và hơi nước đi một vòng chu trình Rankine của nhà máy nhiệt điện hơi nước, với các số liệu từ bảng hơi nước. Cuối cùng, ta chuyển sang tuabin khí, loại máy đốt khí trong không khí nén và chạy bằng khí nóng. Khí thải của nó vẫn đủ nóng để đun sôi nước, và phần hai của chương này đem nhiệt đó ra dùng.
+Ta bắt đầu với chính giới hạn đó, cho các nhiệt độ của một nhà máy thật. Ngọn lửa, thép của các ống và nước làm mát, mỗi thứ đặt ra một nhiệt độ. Sau đó ta theo nước và hơi nước đi một vòng chu trình Rankine của nhà máy nhiệt điện hơi nước, với các số liệu từ bảng hơi nước. Cuối cùng, ta chuyển sang tuabin khí, loại máy đốt khí trong không khí nén và chạy bằng khí nóng. Khí thải của nó vẫn đủ nóng để đun sôi nước, và các mục sau đem nhiệt đó ra dùng.
 
 ## Mục tiêu
 
@@ -27,8 +27,8 @@ Sau chương này bạn có thể:
 - so sánh các nhà máy thật với hiệu suất của một động cơ thuận nghịch ở bên trong;
 - theo dõi chu trình Rankine trên giản đồ nhiệt độ - entropy, đọc entanpi từ bảng hơi nước, và tính hiệu suất của chu trình;
 - tìm nhiệt độ trung bình mà một chu trình nhận nhiệt, và dùng nó để giải thích khoảng cách tới giới hạn Carnot;
-- nói hơi quá nhiệt, quá nhiệt lại và hơi siêu tới hạn đem lại lợi ích gì;
-- suy ra hiệu suất của chu trình Brayton lí tưởng từ tỉ số nén, và nói vì sao tuabin khí chạy nóng;
+- nói hơi quá nhiệt, quá nhiệt trung gian và hơi siêu tới hạn đem lại lợi ích gì;
+- suy ra hiệu suất của chu trình Brayton lí tưởng từ tỉ số áp suất, và nói vì sao tuabin khí chạy nóng;
 - ghép một tuabin khí với một chu trình hơi nước, và tính hiệu suất của cặp máy (T1, @eq:eng-combined);
 - dùng suất tiêu hao nhiệt, nước làm mát và nhiệt thải ra sông, và nói đồng phát nhiệt điện đem lại lợi ích gì;
 - tìm hiệu suất của các nhà máy thật theo từng giờ từ dữ liệu công khai, và giải thích nó thay đổi thế nào theo tải và thời tiết.
