@@ -6,7 +6,7 @@ A power station is a heat engine on a large scale. It takes heat from a hot body
 
 ## Three temperatures
 
-::: figure fig:pwp-plant {fig=b2-04-plant width=0.9}
+::: figure fig:pwp-plant {fig=b2-04-plant width=0.92}
 A steam power station drawn as blocks, with the temperatures of a coal unit of the design study [@netl2019, pp. 25, 376]. With no loss of heat, the flame in the furnace would reach about $\qty{1890}{°C}$. The steam leaves the boiler at $\qty{566}{°C}$ and $\qty{16.5}{MPa}$. It condenses at about $\qty{38}{°C}$, and the cooling water enters at $\qty{15.6}{°C}$. The arrows show the heat in, the work out and the heat to the cooling water.
 :::
 
@@ -84,7 +84,7 @@ $$ T_\mathrm{h}' = \frac{\qty{838.15}{K} + \qty{504.07}{K}}{2} = \qty{671}{K} , 
 
 : Three coal plants against the limits of T1, @eq:eng-carnot and @eq:eng-ca. West Thurrock is from T1, @tbl:eng-ca [@curzon1975]. The two designs are the cases B11A and B12A of the US National Energy Technology Laboratory, with cooling water at $\qty{15.6}{°C}$ [@netl2019, pp. 25, 369, 376, 419, 426]. Their net efficiency counts the heat of the coal with the water in the smoke condensed; in brackets, without it. {#tbl:pwp-plants}
 
-::: figure fig:pwp-limits {fig=b2-04-limits width=0.8}
+::: figure fig:pwp-limits {fig=b2-04-limits width=0.81}
 The Carnot efficiency and the endoreversible efficiency against the temperature of the steam, for a cold side at $\qty{15.6}{°C}$. The dots are the three plants of @tbl:pwp-plants; the cold side of West Thurrock was at $\qty{25}{°C}$. The square marks the ultra-supercritical plants of the International Energy Agency, up to 45 percent with steam up to $\qty{620}{°C}$. The bar marks its aim of over 50 percent with steam at 700 to $\qty{760}{°C}$. Both count the heat of the coal without the heat of the water in the smoke [@iea2012hele, p. 14].
 :::
 

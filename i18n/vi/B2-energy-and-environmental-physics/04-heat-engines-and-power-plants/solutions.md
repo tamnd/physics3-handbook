@@ -115,7 +115,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pwp-vietnam-coal
-(a) $\qty{129.8}{TWh} = 129{,}8 \times \qty{3600}{TJ} = \qty{467280}{TJ}$, và $467280/1430323 = 0{,}327$. (b) $0{,}327/0{,}40 = 0{,}817$, nên cùng lượng điện ấy chỉ cần 82 phần trăm lượng than. (c) Nhiệt trong bảng cân bằng không tính ẩn nhiệt của nước trong khói, điều này làm tỉ số có vẻ lớn hơn. Lượng điện gồm cả phần tự dùng của các nhà máy, điều này cũng làm nó có vẻ lớn hơn. Hơn nữa, đội nhà máy gồm cả tổ máy cũ lẫn mới, chạy đầy tải lẫn non tải.
+(a) $\qty{129.8}{TW h} = 129{,}8 \times \qty{3600}{TJ} = \qty{467280}{TJ}$, và $467280/1430323 = 0{,}327$. (b) $0{,}327/0{,}40 = 0{,}817$, nên cùng lượng điện ấy chỉ cần 82 phần trăm lượng than. (c) Nhiệt trong bảng cân bằng không tính ẩn nhiệt của nước trong khói, điều này làm tỉ số có vẻ lớn hơn. Lượng điện gồm cả phần tự dùng của các nhà máy, điều này cũng làm nó có vẻ lớn hơn. Hơn nữa, đội nhà máy gồm cả tổ máy cũ lẫn mới, chạy đầy tải lẫn non tải.
 :::
 
 ::: answer exr:pwp-ratio-10

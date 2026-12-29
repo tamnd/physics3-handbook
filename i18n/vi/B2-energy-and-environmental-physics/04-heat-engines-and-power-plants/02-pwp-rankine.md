@@ -91,7 +91,7 @@ Một chu trình lí tưởng hoạt động như một động cơ Carnot nhậ
 
 Với @ex:pwp-rankine, $\bar T_\mathrm{h} = \qty{3173.23}{kJ/kg} / \qty{5.9503}{kJ/(kg K)} = \qty{533.3}{K}$, vào khoảng $\qty{260}{°C}$. Với $T_\mathrm{c} = \qty{318.96}{K}$, @eq:pwp-mean-temp cho $1 - 318{,}96/533{,}3 = 0{,}402$, đúng như trước. Hơi rời lò hơi ở $\qty{500}{°C}$, nhưng tính trung bình thì nhiệt đi vào ở $\qty{260}{°C}$.
 
-::: figure fig:pwp-heat-split {fig=b2-04-heat-split width=0.8}
+::: figure fig:pwp-heat-split {fig=b2-04-heat-split width=0.82}
 Nhiệt của lò hơi đi vào đâu trong @ex:pwp-rankine, cho mỗi kilôgam nước, lấy từ @tbl:pwp-states. Làm nóng nước lỏng từ $\qty{46}{°C}$ lên $\qty{311}{°C}$ cần $\qty{1206}{kJ}$. Đun sôi ở $\qty{311}{°C}$ cần $\qty{1317}{kJ}$. Quá nhiệt hơi từ $\qty{311}{°C}$ lên $\qty{500}{°C}$ cần $\qty{650}{kJ}$.
 :::
 
@@ -138,7 +138,7 @@ Một nhà máy mất nhiều hơn chu trình của nó. Nghiên cứu thiết k
 $$ 0.881 \times 0.463 \times \frac{\qty{650}{MW}}{\qty{687}{MW}} = 0.386 , $$
 tức 38,6 phần trăm của @fig:pwp-opening.
 
-Các nhà máy của cả một nước đạt kém hơn một thiết kế mới. Năm 2023, các nhà máy nhiệt điện than của Việt Nam đốt lượng than chứa $\qty{1430323}{TJ}$ nhiệt, theo cân bằng năng lượng của Liên Hợp Quốc [@unsd2025balances, p. 349]. Con số đó là $\qty{397.3}{TWh}$. Chúng phát ra $\qty{129.8}{TWh}$ điện [@owid2026energy]. Tỉ số là 0,327. Hai nguồn tính theo những cách khác nhau. Lượng nhiệt không tính phần hơi nước trong khói, còn lượng điện có tính phần nhà máy tự dùng. Vì thế con số chỉ là gần đúng, nhưng nó thấp hơn hẳn mức 0,401 của thiết kế. Một đội nhà máy có những tổ máy cũ hơn và nhỏ hơn, và những tổ máy chạy non tải hay làm mát bằng nước ấm.
+Các nhà máy của cả một nước đạt kém hơn một thiết kế mới. Năm 2023, các nhà máy nhiệt điện than của Việt Nam đốt lượng than chứa $\qty{1430323}{TJ}$ nhiệt, theo cân bằng năng lượng của Liên Hợp Quốc [@unsd2025balances, p. 349]. Con số đó là $\qty{397.3}{TW h}$. Chúng phát ra $\qty{129.8}{TW h}$ điện [@owid2026energy]. Tỉ số là 0,327. Hai nguồn tính theo những cách khác nhau. Lượng nhiệt không tính phần hơi nước trong khói, còn lượng điện có tính phần nhà máy tự dùng. Vì thế con số chỉ là gần đúng, nhưng nó thấp hơn hẳn mức 0,401 của thiết kế. Một đội nhà máy có những tổ máy cũ hơn và nhỏ hơn, và những tổ máy chạy non tải hay làm mát bằng nước ấm.
 
 ::: check chk:pwp-rankine
 1. Trong chu trình Rankine, nước nhận công ở cỗ máy nào, và sinh công ở cỗ máy nào?

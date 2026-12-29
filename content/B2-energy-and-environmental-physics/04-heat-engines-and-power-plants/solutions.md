@@ -111,7 +111,7 @@ title: Solutions
 :::
 
 ::: solution exr:pwp-vietnam-coal
-(a) $\qty{129.8}{TWh} = 129.8 \times \qty{3600}{TJ} = \qty{467280}{TJ}$, and $467280/1430323 = 0.327$. (b) $0.327/0.40 = 0.817$, so the same electricity would need 82 percent of the coal. (c) The heat of the balance leaves out the latent heat of the water in the smoke, which makes the ratio look larger. The electricity includes the plants' own use, which also makes it look larger. And the fleet mixes old and new units, run at full and part load.
+(a) $\qty{129.8}{TW h} = 129.8 \times \qty{3600}{TJ} = \qty{467280}{TJ}$, and $467280/1430323 = 0.327$. (b) $0.327/0.40 = 0.817$, so the same electricity would need 82 percent of the coal. (c) The heat of the balance leaves out the latent heat of the water in the smoke, which makes the ratio look larger. The electricity includes the plants' own use, which also makes it look larger. And the fleet mixes old and new units, run at full and part load.
 :::
 
 ::: answer exr:pwp-ratio-10

@@ -49,16 +49,16 @@ The boiler of @ex:pwp-rankine is changed to make steam at $\qty{600}{°C}$, stil
 @fig:pwp-ex-reheat draws the cycle of @ex:pwp-rankine with reheat. The steam leaves the boiler at state 3 and expands to $\qty{2}{MPa}$ at state 4. It goes back to the boiler and is heated to $\qty{500}{°C}$ at state 5. Then it expands to the condenser at state 6. The tables give $h_4 = \qty{2930.74}{kJ/kg}$, $h_5 = \qty{3468.24}{kJ/kg}$ and $s_5 = \qty{7.4337}{kJ/(kg K)}$ [@lemmon2026]. Take the other states from @tbl:pwp-states. (a) Read the temperature of state 4 from the figure. (b) Find the share of vapour and the enthalpy at state 6. (c) Find the work of the two turbines, the heat in and the efficiency. (d) What does reheat gain, and what does it not gain?
 :::
 
-::: figure fig:pwp-ex-reheat {fig=b2-04-ex-reheat width=0.8}
+::: figure fig:pwp-ex-reheat {fig=b2-04-ex-reheat width=0.81}
 The ideal Rankine cycle of @ex:pwp-rankine with reheat at $\qty{2}{MPa}$ to $\qty{500}{°C}$, on a temperature-entropy diagram, from the NIST tables of water [@lemmon2026]. The numbers mark the states of @exr:pwp-reheat.
 :::
 
 ::: exercise exr:pwp-netl-chain (From the coal to the grid) {level=1 kind=computation}
-The design study gives a heat rate of $\qty{7770}{kJ/kWh}$ for the steam cycle of its subcritical unit [@netl2019, p. 376]. That is the heat of the steam for each kilowatt-hour made. (a) Find the efficiency of the steam cycle. (b) With the boiler at 0.881 and $\qty{37}{MW}$ of the $\qty{687}{MW}$ for the plant's own use, find the net efficiency. (c) Find the net efficiency if better fans and pumps cut the own use to $\qty{20}{MW}$, a model value.
+The design study gives a heat rate of $\qty{7770}{kJ/(kW h)}$ for the steam cycle of its subcritical unit [@netl2019, p. 376]. That is the heat of the steam for each kilowatt-hour made. (a) Find the efficiency of the steam cycle. (b) With the boiler at 0.881 and $\qty{37}{MW}$ of the $\qty{687}{MW}$ for the plant's own use, find the net efficiency. (c) Find the net efficiency if better fans and pumps cut the own use to $\qty{20}{MW}$, a model value.
 :::
 
 ::: exercise exr:pwp-vietnam-coal (The coal of a country) {level=2 kind=data}
-In 2023 the coal plants of Vietnam took in $\qty{1430323}{TJ}$ of heat in their coal [@unsd2025balances, p. 349]. They made $\qty{129.8}{TWh}$ of electricity [@owid2026energy]. (a) Find the ratio of the electricity to the heat. (b) What share of the coal would the same electricity need if every plant reached 0.40? (c) Give two reasons why the ratio of (a) is rough.
+In 2023 the coal plants of Vietnam took in $\qty{1430323}{TJ}$ of heat in their coal [@unsd2025balances, p. 349]. They made $\qty{129.8}{TW h}$ of electricity [@owid2026energy]. (a) Find the ratio of the electricity to the heat. (b) What share of the coal would the same electricity need if every plant reached 0.40? (c) Give two reasons why the ratio of (a) is rough.
 :::
 
 ## Gas turbines
@@ -75,7 +75,7 @@ Each machine of a gas turbine loses 10 percent, a model value. The compressor ne
 The net work of each kilogram of the ideal Brayton cycle is $w = c_p[(T_3 - T_4) - (T_2 - T_1)]$. Let $T_1$ and $T_3$ be fixed. (a) Write $w$ in terms of $k = T_2/T_1 = T_3/T_4$, and show that it is largest when $k = \sqrt{T_3/T_1}$. (b) Show that then $T_2 = T_4 = \sqrt{T_1 T_3}$, and derive @eq:pwp-best-ratio. (c) Show that the largest work is $w = c_p T_1(\sqrt{T_3/T_1} - 1)^2$. (d) For $T_1 = \qty{288.15}{K}$, find the best ratio, the efficiency and $w/(c_p T_1)$ at $\qty{1200}{K}$ and at $\qty{1644}{K}$. Check them on @fig:pwp-ex-best-ratio.
 :::
 
-::: figure fig:pwp-ex-best-ratio {fig=b2-04-ex-best-ratio width=0.8}
+::: figure fig:pwp-ex-best-ratio {fig=b2-04-ex-best-ratio width=0.82}
 The net work of each kilogram of the ideal Brayton cycle, in units of $c_p T_1$, against the pressure ratio. The air enters at $\qty{288.15}{K}$, and the gas leaves the burner at $\qty{1200}{K}$, $\qty{1373}{K}$ or $\qty{1644}{K}$.
 :::
 

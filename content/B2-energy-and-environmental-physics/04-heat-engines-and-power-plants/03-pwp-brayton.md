@@ -71,7 +71,7 @@ For $T_1 = \qty{288}{K}$ the best ratio is 12.1 when the gas reaches $\qty{1200}
 
 At the best ratio, the efficiency of @eq:pwp-brayton is $1 - T_1/T_2 = 1 - \sqrt{T_1/T_3}$. That is the same square root as the endoreversible efficiency of Section 1, with the air and the hottest gas as the two bodies.
 
-::: figure fig:pwp-brayton-eta {fig=b2-04-brayton-eta width=0.8 interactive=pwp-brayton}
+::: figure fig:pwp-brayton-eta {fig=b2-04-brayton-eta width=0.82 interactive=pwp-brayton}
 The efficiency of a gas turbine against its pressure ratio, with air at $\qty{288}{K}$ and $\gamma = 1.4$. The solid curve is the ideal cycle, @eq:pwp-brayton. The dashed curve has a compressor and a turbine that each lose 10 percent, an assumed value, with gas at $\qty{1644}{K}$. The dot is the OGT5-4000F, with a pressure ratio of 20.1 and an efficiency of 41 percent [@omterra2026ogt5]. In the moving figure the reader sets the pressure ratio, the hottest temperature and the losses of the machines.
 :::
 

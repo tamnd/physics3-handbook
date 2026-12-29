@@ -63,7 +63,7 @@ The pump moves the state up by a tiny step at constant entropy. In the boiler th
 ::: example ex:pwp-rankine (A simple steam cycle)
 An ideal Rankine cycle runs between $\qty{10}{MPa}$ and $\qty{10}{kPa}$, with steam at $\qty{500}{°C}$. Find its efficiency from @tbl:pwp-states.
 
-*Estimate.* The Carnot limit between $\qty{773}{K}$ and $\qty{319}{K}$ is about 0.59. The cycle takes in much of its heat well below $\qty{500}{°C}$, so expect clearly less, perhaps 0.4.
+*Estimate.* The Carnot limit between $\qty{773}{K}$ and $\qty{319}{K}$ is about 0.59. The cycle takes in much of its heat well below $\qty{500}{°C}$, so expect much less, perhaps 0.4.
 
 *Solution.* State 1 is liquid at its boiling point, so $h_1 = \qty{191.81}{kJ/kg}$ and $v_1 = \qty{0.00101027}{m^3/kg}$. By @eq:pwp-pump the pump needs $w_\mathrm{p} = 0.00101027 \times 9990 = \qty{10.09}{kJ/kg}$, so $h_2 = \qty{201.90}{kJ/kg}$. State 3 is read from the table, $h_3 = \qty{3375.13}{kJ/kg}$ and $s_3 = \qty{6.5995}{kJ/(kg K)}$. State 4 has the same entropy and lies inside the dome. By T1, @eq:frg-mix, the share of vapour is
 $$ x_4 = \frac{s_4 - s_\mathrm{l}}{s_\mathrm{v} - s_\mathrm{l}} = \frac{6.5995 - 0.6492}{8.1488 - 0.6492} = 0.7934 , $$
@@ -87,7 +87,7 @@ An ideal cycle acts like a Carnot engine that takes in its heat at the mean temp
 
 For @ex:pwp-rankine, $\bar T_\mathrm{h} = \qty{3173.23}{kJ/kg} / \qty{5.9503}{kJ/(kg K)} = \qty{533.3}{K}$, about $\qty{260}{°C}$. With $T_\mathrm{c} = \qty{318.96}{K}$, @eq:pwp-mean-temp gives $1 - 318.96/533.3 = 0.402$, the same as before. The steam leaves the boiler at $\qty{500}{°C}$, but on average the heat goes in at $\qty{260}{°C}$.
 
-::: figure fig:pwp-heat-split {fig=b2-04-heat-split width=0.8}
+::: figure fig:pwp-heat-split {fig=b2-04-heat-split width=0.82}
 Where the heat of the boiler goes in @ex:pwp-rankine, per kilogram of water, from @tbl:pwp-states. Warming the liquid from $\qty{46}{°C}$ to $\qty{311}{°C}$ takes $\qty{1206}{kJ}$. Boiling at $\qty{311}{°C}$ takes $\qty{1317}{kJ}$. Superheating the steam from $\qty{311}{°C}$ to $\qty{500}{°C}$ takes $\qty{650}{kJ}$.
 :::
 
@@ -134,7 +134,7 @@ A plant loses more than its cycle. The design study of @tbl:pwp-plants follows t
 $$ 0.881 \times 0.463 \times \frac{\qty{650}{MW}}{\qty{687}{MW}} = 0.386 , $$
 the 38.6 percent of @fig:pwp-opening.
 
-The plants of a whole country do less well than a new design. In 2023 the coal plants of Vietnam burned coal with $\qty{1430323}{TJ}$ of heat, by the energy balance of the United Nations [@unsd2025balances, p. 349]. That is $\qty{397.3}{TWh}$. They made $\qty{129.8}{TWh}$ of electricity [@owid2026energy]. The ratio is 0.327. The two sources count in different ways. The heat leaves out the water in the smoke, and the electricity includes the plants' own use. So the figure is rough, but it is far below the 0.401 of the design. A fleet has older and smaller units, and units that run at part load or cool with warm water.
+The plants of a whole country do less well than a new design. In 2023 the coal plants of Vietnam burned coal with $\qty{1430323}{TJ}$ of heat, by the energy balance of the United Nations [@unsd2025balances, p. 349]. That is $\qty{397.3}{TW h}$. They made $\qty{129.8}{TW h}$ of electricity [@owid2026energy]. The ratio is 0.327. The two sources count in different ways. The heat leaves out the water in the smoke, and the electricity includes the plants' own use. So the figure is rough, but it is far below the 0.401 of the design. A fleet has older and smaller units, and units that run at part load or cool with warm water.
 
 ::: check chk:pwp-rankine
 1. In which machine of the Rankine cycle does the water take in work, and in which does it give out work?

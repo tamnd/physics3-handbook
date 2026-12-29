@@ -10,7 +10,7 @@ Một nhà máy điện là một động cơ nhiệt cỡ lớn. Nó lấy nhi�
 
 ## Ba nhiệt độ
 
-::: figure fig:pwp-plant {fig=b2-04-plant width=0.9}
+::: figure fig:pwp-plant {fig=b2-04-plant width=0.92}
 Một nhà máy nhiệt điện hơi nước vẽ thành các khối, với các nhiệt độ của một tổ máy than trong nghiên cứu thiết kế [@netl2019, pp. 25, 376]. Nếu không mất nhiệt, ngọn lửa trong lò sẽ đạt khoảng $\qty{1890}{°C}$. Hơi nước rời lò hơi ở $\qty{566}{°C}$ và $\qty{16.5}{MPa}$. Nó ngưng tụ ở khoảng $\qty{38}{°C}$, và nước làm mát đi vào ở $\qty{15.6}{°C}$. Các mũi tên chỉ nhiệt vào, công ra và nhiệt cho nước làm mát.
 :::
 
@@ -88,7 +88,7 @@ $$ T_\mathrm{h}' = \frac{\qty{838.15}{K} + \qty{504.07}{K}}{2} = \qty{671}{K} , 
 
 : Ba nhà máy than so với các giới hạn của T1, @eq:eng-carnot và @eq:eng-ca. Số liệu của West Thurrock lấy từ T1, @tbl:eng-ca [@curzon1975]. Hai thiết kế là các trường hợp B11A và B12A của Phòng thí nghiệm Công nghệ Năng lượng Quốc gia Hoa Kỳ, với nước làm mát ở $\qty{15.6}{°C}$ [@netl2019, pp. 25, 369, 376, 419, 426]. Hiệu suất tịnh của chúng tính nhiệt của than kể cả khi nước trong khói đã ngưng tụ; trong ngoặc là giá trị không kể phần đó. {#tbl:pwp-plants}
 
-::: figure fig:pwp-limits {fig=b2-04-limits width=0.8}
+::: figure fig:pwp-limits {fig=b2-04-limits width=0.81}
 Hiệu suất Carnot và hiệu suất thuận nghịch trong theo nhiệt độ của hơi nước, với phía lạnh ở $\qty{15.6}{°C}$. Các chấm là ba nhà máy của @tbl:pwp-plants; phía lạnh của West Thurrock ở $\qty{25}{°C}$. Hình vuông đánh dấu các nhà máy siêu siêu tới hạn của Cơ quan Năng lượng Quốc tế, tới 45 phần trăm với hơi nước tới $\qty{620}{°C}$. Vạch đánh dấu mục tiêu của cơ quan này, trên 50 phần trăm với hơi nước từ 700 đến $\qty{760}{°C}$. Cả hai tính nhiệt của than không kể nhiệt của nước trong khói [@iea2012hele, p. 14].
 :::
 

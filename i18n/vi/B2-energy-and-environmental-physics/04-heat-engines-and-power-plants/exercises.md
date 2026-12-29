@@ -53,16 +53,16 @@ Lò hơi của @ex:pwp-rankine được đổi để tạo hơi ở $\qty{600}{�
 @fig:pwp-ex-reheat vẽ chu trình của @ex:pwp-rankine có quá nhiệt trung gian. Hơi rời lò hơi ở trạng thái 3 và giãn nở xuống $\qty{2}{MPa}$ ở trạng thái 4. Nó trở lại lò hơi và được nung tới $\qty{500}{°C}$ ở trạng thái 5. Sau đó nó giãn nở xuống bình ngưng ở trạng thái 6. Các bảng cho $h_4 = \qty{2930.74}{kJ/kg}$, $h_5 = \qty{3468.24}{kJ/kg}$ và $s_5 = \qty{7.4337}{kJ/(kg K)}$ [@lemmon2026]. Lấy các trạng thái khác từ @tbl:pwp-states. (a) Đọc nhiệt độ của trạng thái 4 trên hình. (b) Tìm phần hơi và entanpi ở trạng thái 6. (c) Tìm công của hai tuabin, nhiệt cấp vào và hiệu suất. (d) Quá nhiệt trung gian được lợi gì, và không được lợi gì?
 :::
 
-::: figure fig:pwp-ex-reheat {fig=b2-04-ex-reheat width=0.8}
+::: figure fig:pwp-ex-reheat {fig=b2-04-ex-reheat width=0.81}
 Chu trình Rankine lí tưởng của @ex:pwp-rankine có quá nhiệt trung gian ở $\qty{2}{MPa}$ lên $\qty{500}{°C}$, trên giản đồ nhiệt độ và entropy, lấy từ các bảng nước của NIST [@lemmon2026]. Các số đánh dấu các trạng thái của @exr:pwp-reheat.
 :::
 
 ::: exercise exr:pwp-netl-chain (Từ than đến lưới điện) {level=1 kind=computation}
-Nghiên cứu thiết kế cho suất tiêu hao nhiệt $\qty{7770}{kJ/kWh}$ của chu trình hơi trong tổ máy cận tới hạn [@netl2019, p. 376]. Đó là nhiệt của hơi cho mỗi kilôoát giờ điện phát ra. (a) Tìm hiệu suất của chu trình hơi. (b) Với lò hơi đạt 0,881 và $\qty{37}{MW}$ trong $\qty{687}{MW}$ dành cho nhà máy tự dùng, tìm hiệu suất tịnh. (c) Tìm hiệu suất tịnh nếu các quạt và máy bơm tốt hơn giảm phần tự dùng xuống $\qty{20}{MW}$, một giá trị mô hình.
+Nghiên cứu thiết kế cho suất tiêu hao nhiệt $\qty{7770}{kJ/(kW h)}$ của chu trình hơi trong tổ máy cận tới hạn [@netl2019, p. 376]. Đó là nhiệt của hơi cho mỗi kilôoát giờ điện phát ra. (a) Tìm hiệu suất của chu trình hơi. (b) Với lò hơi đạt 0,881 và $\qty{37}{MW}$ trong $\qty{687}{MW}$ dành cho nhà máy tự dùng, tìm hiệu suất tịnh. (c) Tìm hiệu suất tịnh nếu các quạt và máy bơm tốt hơn giảm phần tự dùng xuống $\qty{20}{MW}$, một giá trị mô hình.
 :::
 
 ::: exercise exr:pwp-vietnam-coal (Than của một quốc gia) {level=2 kind=data}
-Năm 2023, các nhà máy nhiệt điện than của Việt Nam nhận $\qty{1430323}{TJ}$ nhiệt chứa trong than [@unsd2025balances, p. 349]. Chúng phát ra $\qty{129.8}{TWh}$ điện [@owid2026energy]. (a) Tìm tỉ số giữa lượng điện và lượng nhiệt. (b) Cùng lượng điện ấy sẽ cần bao nhiêu phần lượng than nếu mọi nhà máy đều đạt 0,40? (c) Nêu hai lí do khiến tỉ số của câu (a) chỉ là gần đúng.
+Năm 2023, các nhà máy nhiệt điện than của Việt Nam nhận $\qty{1430323}{TJ}$ nhiệt chứa trong than [@unsd2025balances, p. 349]. Chúng phát ra $\qty{129.8}{TW h}$ điện [@owid2026energy]. (a) Tìm tỉ số giữa lượng điện và lượng nhiệt. (b) Cùng lượng điện ấy sẽ cần bao nhiêu phần lượng than nếu mọi nhà máy đều đạt 0,40? (c) Nêu hai lí do khiến tỉ số của câu (a) chỉ là gần đúng.
 :::
 
 ## Tuabin khí
@@ -79,7 +79,7 @@ Mỗi cỗ máy của một tuabin khí mất 10 phần trăm, một giá trị 
 Công có ích của mỗi kilôgam trong chu trình Brayton lí tưởng là $w = c_p[(T_3 - T_4) - (T_2 - T_1)]$. Cho $T_1$ và $T_3$ cố định. (a) Viết $w$ theo $k = T_2/T_1 = T_3/T_4$, và chứng minh rằng nó lớn nhất khi $k = \sqrt{T_3/T_1}$. (b) Chứng minh rằng khi đó $T_2 = T_4 = \sqrt{T_1 T_3}$, và suy ra @eq:pwp-best-ratio. (c) Chứng minh rằng công lớn nhất là $w = c_p T_1(\sqrt{T_3/T_1} - 1)^2$. (d) Với $T_1 = \qty{288.15}{K}$, tìm tỉ số tốt nhất, hiệu suất và $w/(c_p T_1)$ ở $\qty{1200}{K}$ và ở $\qty{1644}{K}$. Kiểm tra chúng trên @fig:pwp-ex-best-ratio.
 :::
 
-::: figure fig:pwp-ex-best-ratio {fig=b2-04-ex-best-ratio width=0.8}
+::: figure fig:pwp-ex-best-ratio {fig=b2-04-ex-best-ratio width=0.82}
 Công có ích của mỗi kilôgam trong chu trình Brayton lí tưởng, tính theo đơn vị $c_p T_1$, theo tỉ số áp suất. Không khí vào ở $\qty{288.15}{K}$, và khí rời buồng đốt ở $\qty{1200}{K}$, $\qty{1373}{K}$ hoặc $\qty{1644}{K}$.
 :::
 

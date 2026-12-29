@@ -10,7 +10,7 @@ Một nhà máy hơi nước đốt nhiên liệu bên ngoài môi chất. Ngọ
 
 ## Máy nén, buồng đốt, tuabin
 
-::: figure fig:pwp-gas-turbine {fig=b2-04-gas-turbine width=0.9}
+::: figure fig:pwp-gas-turbine {fig=b2-04-gas-turbine width=0.91}
 Một tuabin khí cho nhà máy điện. Máy nén nén không khí bên ngoài lên khoảng 20 lần áp suất ban đầu. Khí thiên nhiên cháy trong không khí ấy ở buồng đốt, với áp suất không đổi. Khí nóng giãn nở qua tuabin, và tuabin quay cả máy nén lẫn máy phát trên cùng một trục. Khí thải ra ở khoảng $\qty{600}{°C}$. Các số từ 1 đến 4 đánh dấu các trạng thái giữa các bộ phận.
 :::
 
@@ -75,7 +75,7 @@ Với $T_1 = \qty{288}{K}$, tỉ số tốt nhất là 12,1 khi khí đạt $\qt
 
 Ở tỉ số tốt nhất, hiệu suất của @eq:pwp-brayton là $1 - T_1/T_2 = 1 - \sqrt{T_1/T_3}$. Đó chính là căn bậc hai trong hiệu suất thuận nghịch trong của Mục 1, với không khí và khí nóng nhất là hai vật.
 
-::: figure fig:pwp-brayton-eta {fig=b2-04-brayton-eta width=0.8 interactive=pwp-brayton}
+::: figure fig:pwp-brayton-eta {fig=b2-04-brayton-eta width=0.82 interactive=pwp-brayton}
 Hiệu suất của một tuabin khí theo tỉ số áp suất, với không khí ở $\qty{288}{K}$ và $\gamma = 1{,}4$. Đường liền là chu trình lí tưởng, @eq:pwp-brayton. Đường nét đứt ứng với máy nén và tuabin mỗi cái mất 10 phần trăm, một giá trị giả định, với khí ở $\qty{1644}{K}$. Chấm là tuabin OGT5-4000F, với tỉ số áp suất 20,1 và hiệu suất 41 phần trăm [@omterra2026ogt5]. Trong hình động, người đọc chọn tỉ số áp suất, nhiệt độ cao nhất và tổn thất của các cỗ máy.
 :::
 
