@@ -1337,3 +1337,53 @@
     en: [WKB approximations]
   home: Q2/12-variational-and-wkb/05-vwk-wkb
   prerequisites: [stationary-state]
+- id: rabi-oscillation
+  term:
+    en: Rabi oscillation
+    vi: dao động Rabi
+  forms:
+    en: [Rabi oscillations]
+  home: Q2/13-transitions/02-tdp-rabi
+  prerequisites: [stationary-state]
+- id: magnetic-resonance
+  term:
+    en: magnetic resonance
+    vi: cộng hưởng từ
+  home: Q2/13-transitions/03-tdp-resonance
+  prerequisites: [rabi-oscillation]
+- id: atomic-clock
+  term:
+    en: atomic clock
+    vi: đồng hồ nguyên tử
+  forms:
+    en: [atomic clocks]
+  home: Q2/13-transitions/04-tdp-pulses
+  prerequisites: [rabi-oscillation]
+- id: fermis-golden-rule
+  term:
+    en: Fermi's golden rule
+    vi: quy tắc vàng Fermi
+  home: Q2/13-transitions/06-tdp-golden-rule
+  prerequisites: [density-of-states]
+- id: density-of-states
+  term:
+    en: density of states
+    vi: mật độ trạng thái
+  forms:
+    en: [densities of states]
+  home: Q2/13-transitions/06-tdp-golden-rule
+  prerequisites: [energy-level]
+- id: selection-rule
+  term:
+    en: selection rule
+    vi: quy tắc lọc lựa
+  forms:
+    en: [selection rules]
+  home: Q2/13-transitions/07-tdp-light
+  prerequisites: [energy-level]
+- id: stimulated-emission
+  term:
+    en: stimulated emission
+    vi: phát xạ kích thích
+  home: Q2/13-transitions/07-tdp-light
+  prerequisites: [photon]

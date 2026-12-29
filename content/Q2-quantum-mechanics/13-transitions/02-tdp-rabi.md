@@ -33,7 +33,7 @@ $$ i\hbar\,\frac{\mathrm{d}}{\mathrm{d}t}\begin{pmatrix} b_1 \\ b_2 \end{pmatrix
 *Read it.* No clock is left. This is the steady coupling of @sec:tdp-two-states, with $\delta$ in the place of the distance of the levels. So the solution is already there.
 :::
 
-The number $\delta = \omega - \omega_0$ is the **detuning**. It tells how far the rhythm of the push is from the right one. The result is the *Rabi formula*.
+The number $\delta = \omega - \omega_0$ is the [detuning]{.idx}. It tells how far the rhythm of the push is from the right one. The result is the *Rabi formula*.
 
 ::: theorem thm:tdp-rabi (The Rabi formula) {lean="none: a target of the Lean list of Q2, not written yet"}
 A system starts in state 1. A push turns with the angular frequency $\omega$ and has the strength $\Omega$. After the time $t$ the probability of state 2 is
