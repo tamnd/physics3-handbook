@@ -1,0 +1,72 @@
+# R1, chapter 11, fig:emr-pancake. The field of a charge that moves to the right at beta c, at the moment it passes
+# the centre. The 16 field lines leave the charge at 22.5 degrees apart when it is at rest; at the speed beta c each
+# line keeps its place across the motion and comes closer to the charge along it by 1/gamma, so the line at the
+# angle a turns to atan(gamma tan a). On the dashed circle, the arrows give the size of the field by
+# eq:emr-moving-charge: across the motion gamma times the field at rest E_0, along it 1/gamma^2 times. Below, the
+# angle psi from the plane across the motion at which the field falls to half its value across the motion,
+# 1 - beta^2 cos^2 psi = 2^(2/3) (1 - beta^2), or 90 degrees when the field is above half everywhere (gamma^3 <= 2).
+# The reader sets beta from 0 to 0.99. The start is 0.9c: gamma = 2.29, 0.19, a ratio of 12.1 and psi = 21.8 degrees,
+# as in exr:emr-pancake-angle.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the charge, <var>β</var> = <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của điện tích, <var>β</var> = <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.99
+    step: 0.01
+    start: 0.9
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 4
+  - key: across
+    label:
+      en: "Field across the motion over the field at rest, <var>γ</var>"
+      vi: "Trường theo phương vuông góc với chuyển động chia cho trường lúc đứng yên, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: along
+    label:
+      en: "Field along the motion over the field at rest, 1/<var>γ</var><sup>2</sup>"
+      vi: "Trường dọc theo chuyển động chia cho trường lúc đứng yên, 1/<var>γ</var><sup>2</sup>"
+    unit: ""
+    digits: 3
+  - key: ratio
+    label:
+      en: "Field across over field along, <var>γ</var><sup>3</sup>"
+      vi: "Trường vuông góc chia cho trường dọc, <var>γ</var><sup>3</sup>"
+    unit: ""
+    digits: 3
+  - key: half
+    label:
+      en: "Angle from the plane across the motion where the field falls to half, <var>ψ</var>"
+      vi: "Góc tính từ mặt phẳng vuông góc với chuyển động, tại đó trường giảm còn một nửa, <var>ψ</var>"
+    unit: "°"
+    digits: 1
+say:
+  rest:
+    en: "At rest the field is the same in every direction: Coulomb's law."
+    vi: "Khi điện tích đứng yên, trường như nhau theo mọi hướng: đó là định luật Coulomb."
+  wide:
+    en: "Across the motion the field is {ratio} times as strong as along it, and it stays above half its largest value in every direction."
+    vi: "Theo phương vuông góc với chuyển động, trường mạnh gấp {ratio} lần trường dọc theo chuyển động, và trường vẫn lớn hơn một nửa giá trị lớn nhất theo mọi hướng."
+  flat:
+    en: "Across the motion the field is {ratio} times as strong as along it, and it falls to half within {half}° of the plane across the motion."
+    vi: "Theo phương vuông góc với chuyển động, trường mạnh gấp {ratio} lần trường dọc theo chuyển động, và trường giảm còn một nửa khi lệch {half}° khỏi mặt phẳng vuông góc với chuyển động."
+checks:
+  # the start, computed in Python: gamma 2.29, along 0.19, ratio 12.1, psi 21.8 degrees (exr:emr-pancake-angle)
+  - in: {}
+    out: {gamma: 2.294157338705618, across: 2.294157338705618, along: 0.18999999999999995, ratio: 12.07451230897694, half: 21.78931030729486, say: flat}
+  # at rest: Coulomb's law
+  - in: {beta: 0}
+    out: {gamma: 1.0, across: 1.0, along: 1.0, ratio: 1.0, half: 90, say: rest}
+  # 0.6c: gamma^3 = 1.95 < 2, so the field is above half in every direction
+  - in: {beta: 0.6}
+    out: {gamma: 1.25, along: 0.64, ratio: 1.953125, half: 90, say: wide}
+  # the end of the slider: a thin disc, psi = 6.27 degrees, near 0.766/gamma rad = 6.19 degrees
+  - in: {beta: 0.99}
+    out: {gamma: 7.088812050083354, along: 0.01990000000000003, ratio: 356.2217110594645, half: 6.269723865101196, say: flat}

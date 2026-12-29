@@ -28,6 +28,6 @@ They share the function of the place, but their spins are opposite, so the two s
 They may, and they need not. In a warm gas the atoms of helium 4 are spread over a huge number of states, as those of helium 3 are. Bosons are found in the same state more often than chance says (@sec:idp-two-signs). They all gather in the lowest one only when it is cold enough.
 :::
 
-::: misconception mis:idp-here-there (In the antisymmetric state one electron is here and the other one is there)
+::: misconception mis:idp-here-there (In the antisymmetric state one electron is here, the other there)
 The state $\psi_-$ does not say which electron is in $a$ and which one is in $b$. It does not even fix the two states: you can build the same function from two others (@exr:idp-other-states). Nor does it keep the two in different halves of the box. In the states 1 and 2 they share a half in 14 of 100 cases (@sec:idp-two-signs).
 :::

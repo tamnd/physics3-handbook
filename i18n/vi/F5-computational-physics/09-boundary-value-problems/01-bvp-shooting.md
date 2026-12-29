@@ -167,7 +167,7 @@ func Example_boxShoot() {
 }
 ```
 
-Phát bắn ở $\varepsilon = 9$ kết thúc trên trục, còn phát bắn ở 10 kết thúc dưới trục, nên mức thấp nhất nằm ở giữa. `Levels` tìm ra $\pi^2$, $4\pi^2$ và $9\pi^2$ đến sáu chữ số thập phân. Sai số của mức thấp nhất giảm từ $1{,}55 \times 10^{-3}$ với 10 bước xuống $9{,}93 \times 10^{-5}$ với 20 bước và $6{,}25 \times 10^{-6}$ với 40 bước. Mỗi lần chia đôi bước, sai số chia cho khoảng 16, đúng với bậc bốn của Runge-Kutta. Tập F4, trong chương về các bài toán Sturm-Liouville, tìm các mode của một sợi xích treo theo cùng cách ấy, bằng phương pháp chia đôi và bằng cách đếm số lần mỗi phát bắn cắt trục.
+Phát bắn ở $\varepsilon = 9$ kết thúc trên trục, còn phát bắn ở 10 kết thúc dưới trục, nên mức thấp nhất nằm ở giữa. `Levels` tìm ra $\pi^2$, $4\pi^2$ và $9\pi^2$ đến sáu chữ số thập phân. Sai số của mức thấp nhất giảm từ $1{,}55 \times 10^{-3}$ với 10 bước xuống $9{,}93 \times 10^{-5}$ với 20 bước và $6{,}25 \times 10^{-6}$ với 40 bước. Mỗi lần chia đôi bước, sai số được chia cho khoảng 16, đúng với bậc bốn của Runge-Kutta. Tập F4, trong chương về các bài toán Sturm-Liouville, tìm các mode của một sợi xích treo theo cùng cách ấy, bằng phương pháp chia đôi và bằng cách đếm số lần mỗi phát bắn cắt trục.
 
 ## Đi vào vùng cấm
 
@@ -200,7 +200,7 @@ func Example_harmonicShoot() {
 ```
 
 ::: figure fig:bvp-shoot {fig=f5-09-shoot width=1 interactive=bvp-shoot}
-Bắn theo năng lượng của giếng điều hoà @eq:bvp-harmonic, từ $x = -6$ với $\psi = 0$ và hệ số góc $10^{-6}$, trong 1200 bước Runge-Kutta. (a) Các phát bắn với $\varepsilon = 0{,}9$ (nét đứt), $1{,}0$ (màu nhấn) và $1{,}1$ (nét chấm). Ở $x = 0$ chúng đạt 6,4; 5,6 và 4,8. Sau $x = 2$, lần thứ nhất ngoặt lên và lần thứ ba ngoặt xuống, và cả hai đều ra khỏi khung hình. Phát bắn ở đúng mức rơi trở về không. (b) Độ lớn của độ lệch, $\log_{10}\lvert\psi(6)\rvert$, theo $\varepsilon$ từ 0,5 đến 7,5, nét liền khi $\psi(6) > 0$ và nét đứt khi nó âm. Ở giữa các mức, độ lệch giảm từ $4 \times 10^6$ ở $\varepsilon = 2$ xuống $3 \times 10^3$ ở $\varepsilon = 6$. Nó tụt xuống ở $\varepsilon = 1, 3, 5, 7$, nơi dấu của nó đổi.
+Bắn theo năng lượng của giếng điều hoà @eq:bvp-harmonic, từ $x = -6$ với $\psi = 0$ và hệ số góc $10^{-6}$, trong 1200 bước Runge-Kutta. (a) Các phát bắn với $\varepsilon = 0{,}9$ (nét đứt), $1{,}0$ (màu nhấn) và $1{,}1$ (nét chấm). Ở $x = 0$ chúng đạt 6,4; 5,6 và 4,8. Sau $x = 2$, phát thứ nhất ngoặt lên và phát thứ ba ngoặt xuống, và cả hai đều ra khỏi khung hình. Phát bắn ở đúng mức rơi trở về không. (b) Độ lớn của độ lệch, $\log_{10}\lvert\psi(6)\rvert$, theo $\varepsilon$ từ 0,5 đến 7,5, nét liền khi $\psi(6) > 0$ và nét đứt khi nó âm. Ở giữa các mức, độ lệch giảm từ $4 \times 10^6$ ở $\varepsilon = 2$ xuống $3 \times 10^3$ ở $\varepsilon = 6$. Nó tụt xuống ở $\varepsilon = 1, 3, 5, 7$, nơi dấu của nó đổi.
 :::
 
 Ở $\varepsilon = 0{,}9$ phát bắn kết thúc ở $+6{,}9 \times 10^6$, còn ở 1,1 thì kết thúc ở $-4{,}3 \times 10^6$. Trông như thất bại, nhưng đó là một tín hiệu mạnh. Dấu của độ lệch đổi ở mỗi mức, nên mỗi mức nằm trong một khoảng chứa nghiệm, và `Levels` tìm ra 1,000000000; 3,000000002; 5,000000007 và 7,000000018. Phát bắn ở $\varepsilon = 1$ kết thúc ở $5{,}7 \times 10^{-3}$, sau một đỉnh cao 5,6 ở $x = 0$. Phương pháp bắn không thất bại vì nghiệm tăng. Nó sẽ thất bại nếu độ lệch lớn đến mức không lưu được hai độ lệch của một khoảng chứa nghiệm, gần $10^{308}$. @fig:bvp-shoot cho bạn thay đổi năng lượng và xem phát bắn vung từ phía này sang phía kia.

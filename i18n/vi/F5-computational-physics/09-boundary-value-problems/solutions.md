@@ -102,7 +102,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bvp-fin-tip
-(a) Thử $\theta = \theta_\mathrm{b}\,[\cosh\mu(L - x) + \beta\sinh\mu(L - x)]/[\cosh\mu L + \beta\sinh\mu L]$. Nó là nghiệm của @eq:bvp-fin và có $\theta(0) = \theta_\mathrm{b}$. Ở đầu mút $\theta(L) = \theta_\mathrm{b}/[\cosh\mu L + \beta\sinh\mu L]$ và $\theta'(L) = -\mu\beta\,\theta(L)$. Điều kiện $-k\theta'(L) = \alpha\theta(L)$ được thoả mãn với $\beta = \alpha/k\mu = 0{,}0079$. Với $\cosh 0{,}3162 = 1{,}0504$ và $\sinh 0{,}3162 = 0{,}3215$, đầu mút ở 37,988150 K.
+(a) Thử $\theta = \theta_\mathrm{b}\,[\cosh\mu(L - x) + \beta\sinh\mu(L - x)]/[\cosh\mu L + \beta\sinh\mu L]$. Nó là nghiệm của @eq:bvp-fin và có $\theta(0) = \theta_\mathrm{b}$. Ở đầu mút $\theta(L) = \theta_\mathrm{b}/[\cosh\mu L + \beta\sinh\mu L]$ và $\theta'(L) = -\mu\beta\,\theta(L)$. Điều kiện $-k\theta'(L) = \alpha\theta(L)$ được thỏa mãn với $\beta = \alpha/k\mu = 0{,}0079$. Với $\cosh 0{,}3162 = 1{,}0504$ và $\sinh 0{,}3162 = 0{,}3215$, đầu mút ở 37,988150 K.
 
 (b) Sai phân trung tâm biến điều kiện thành $-k(\theta_{n+1} - \theta_{n-1})/2h = \alpha\theta_n$, nên $\theta_{n+1} = \theta_{n-1} - 2h(\alpha/k)\,\theta_n$. Đưa nó vào @eq:bvp-fin-row tại $i = n$: $2\theta_{n-1} - (2 + \mu^2h^2 + 2h\alpha/k)\,\theta_n = 0$.
 
@@ -162,7 +162,7 @@ Viết hàng dưới dạng hiệu của hai hiệu kề nhau. Với (d), so sá
 ::: solution exr:bvp-well-walls
 (a) Với hai đầu ở $\pm 15$ nm và 5999 điểm, $h$ vẫn là 0,005 nm, và ba giá trị riêng thấp nhất là $-0{,}4063$, $-0{,}0954$ và 0,0105 eV.
 
-(b) Các mức liên kết giống nhau đến bốn chữ số thập phân. Hàm sóng của chúng đã tắt hẳn từ lâu trước khi tới hai đầu. Với độ dài tắt dần nhiều nhất 1,5 nm, chúng giảm một thừa số gần $e^{-8{,}5/1{,}5} = 0{,}003$ trên 8,5 nm từ giếng đến hai đầu cũ, và dời hai đầu ra xa hơn không làm thay đổi điều gì thấy được. Giá trị riêng thứ ba giảm từ 0,0250 xuống 0,0105 eV.
+(b) Các mức liên kết giống nhau đến bốn chữ số thập phân. Hàm sóng của chúng đã tắt hẳn từ lâu trước khi tới hai đầu. Với độ dài tắt dần nhiều nhất 1,5 nm, chúng được nhân với một thừa số gần $e^{-8{,}5/1{,}5} = 0{,}003$ trên 8,5 nm từ giếng đến hai đầu cũ, và dời hai đầu ra xa hơn không làm thay đổi điều gì thấy được. Giá trị riêng thứ ba giảm từ 0,0250 xuống 0,0105 eV.
 
 (c) Một mức của hộp tỉ lệ nghịch với bình phương độ rộng. Độ rộng tăng từ 20 lên 30 nm, nên ước lượng là $0{,}0250 \times (20/30)^2 = 0{,}0111$ eV, gần với 0,0105 eV tìm được. Ước lượng bỏ qua giếng và điện trường, là những thứ chiếm phần còn lại. Một giá trị riêng dịch chuyển theo hai đầu lưới thuộc về lưới, không thuộc về vật lí.
 :::

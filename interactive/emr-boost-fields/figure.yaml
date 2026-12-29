@@ -1,0 +1,59 @@
+# R1, chapter 11, fig:emr-boost. A frame S' moves at beta c along x across a uniform magnetic field B along z, in a
+# region where S has no electric field. By eq:emr-transform it sees the magnetic field B' = gamma B and the electric
+# field E' = gamma beta c B, along y. On the left, the right triangle with the legs B and E'/c and the hypotenuse B':
+# since B'^2 - E'^2/c^2 = B^2 (eq:emr-invariants), the base stays the same at every speed. On the right, B'/B and
+# E'/(cB) against beta, as fig:emr-boost, with dots at the value of the slider and a dotted line at 1. The reader
+# sets beta from 0 to 0.99. The start is 0.6c: 1.25 and 0.75.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the frame across the field, <var>β</var> = <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của hệ theo phương vuông góc với trường, <var>β</var> = <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.99
+    step: 0.01
+    start: 0.6
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 4
+  - key: B
+    label:
+      en: "Magnetic field in the moving frame, <var>B</var>′/<var>B</var>"
+      vi: "Từ trường trong hệ chuyển động, <var>B</var>′/<var>B</var>"
+    unit: ""
+    digits: 3
+  - key: E
+    label:
+      en: "Electric field in the moving frame, <var>E</var>′/(<var>cB</var>)"
+      vi: "Điện trường trong hệ chuyển động, <var>E</var>′/(<var>cB</var>)"
+    unit: ""
+    digits: 3
+  - key: inv
+    label:
+      en: "The invariant, (<var>B</var>′<sup>2</sup> − <var>E</var>′<sup>2</sup>/<var>c</var><sup>2</sup>)/<var>B</var><sup>2</sup>"
+      vi: "Bất biến, (<var>B</var>′<sup>2</sup> − <var>E</var>′<sup>2</sup>/<var>c</var><sup>2</sup>)/<var>B</var><sup>2</sup>"
+    unit: ""
+    digits: 3
+say:
+  rest:
+    en: "The frame at rest sees the magnetic field B and no electric field."
+    vi: "Hệ đứng yên thấy từ trường B và không thấy điện trường."
+  move:
+    en: "The moving frame sees a magnetic field {B} times B and an electric field {E} times cB, and the difference of their squares is still B squared."
+    vi: "Hệ chuyển động thấy từ trường bằng {B} lần B và điện trường bằng {E} lần cB, và hiệu các bình phương của chúng vẫn bằng B bình phương."
+checks:
+  # the start, computed in Python: 1.25 and 0.75, and 1.25^2 - 0.75^2 = 1
+  - in: {}
+    out: {gamma: 1.25, B: 1.25, E: 0.75, inv: 1.0, say: move}
+  # at rest
+  - in: {beta: 0}
+    out: {gamma: 1.0, B: 1.0, E: 0.0, inv: 1.0, say: rest}
+  # 0.9c and the end of the slider: both fields grow, the invariant stays 1
+  - in: {beta: 0.9}
+    out: {B: 2.294157338705618, E: 2.0647416048350564, inv: 0.9999999999999991, say: move}
+  - in: {beta: 0.99}
+    out: {B: 7.088812050083354, E: 7.017923929582521, inv: 0.9999999999999929, say: move}
