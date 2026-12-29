@@ -1,0 +1,12 @@
+key: schmitt1938
+type: article
+authors: [Otto H. Schmitt]
+title: A thermionic trigger
+journal: Journal of Scientific Instruments
+volume: 15
+number: 1
+year: 1938
+pages: 24-26
+doi: 10.1088/0950-7671/15/1/305
+open: false
+note: "Schmitt's note, written while he was a graduate student, on a circuit of two tubes with positive feedback that switches its output at one level of a rising input and back at a lower level of a falling one. He built it to model the firing of a nerve. E2 Chapter 6 cites it for the circuit that now bears his name."

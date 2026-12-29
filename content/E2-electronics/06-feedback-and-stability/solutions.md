@@ -32,6 +32,18 @@ title: Solutions
 4. $\tau = \qty{1.5}{m}/(\qty{343}{m/s}) = \qty{4.37}{ms}$, and the allowed pitches lie $1/\tau = \qty{229}{Hz}$ apart.
 :::
 
+::: answer chk:fbk-schmitt
+1. $\beta_\mathrm{f} = 10/57 = 0.175$. The thresholds are $\qty{2.5}{V} \pm 0.175 \times \qty{2.475}{V}$, so $\qty{2.93}{V}$ and $\qty{2.07}{V}$, and the gap is $\qty{0.87}{V}$.
+2. $(1 + \beta_\mathrm{f})/(1 - \beta_\mathrm{f}) = \mathrm{e}$ gives $\beta_\mathrm{f} = (\mathrm{e} - 1)/(\mathrm{e} + 1) = 0.462$.
+3. The noise reaches about three times its rms on either side, so it spans some $\qty{0.6}{V}$ from peak to peak. A gap of $\qty{0.20}{V}$ is smaller, and the noise can still carry the input back across the other threshold. The gap should exceed the span of the noise: $\qty{0.45}{V}$ switches once in this record, and $\qty{0.6}{V}$ or more is safer.
+:::
+
+::: answer chk:fbk-555
+1. $f = 1.44/(\qty{104}{kΩ} \times \qty{1}{\mu F}) = \qty{13.8}{Hz}$, and the output is high for $57/104 = 55$ % of each period.
+2. The output is high while $C$ charges through $R_\mathrm{A} + R_\mathrm{B}$, and low while it discharges through $R_\mathrm{B}$ alone, over the same step of voltage. Since $R_\mathrm{A} + R_\mathrm{B} > R_\mathrm{B}$, the high time is always the longer.
+3. Only $t_\mathrm{L}$, which grows: the switch makes it 3.7 % longer than $R_\mathrm{B}C\ln 2$ on $\qty{9}{V}$, and 7.0 % longer on $\qty{5}{V}$. The time $t_\mathrm{H}$ does not involve the switch.
+:::
+
 ## Exercises
 
 ::: answer exr:fbk-spread
@@ -172,4 +184,94 @@ The fraction $\beta_\mathrm{f} = v_3/v_\mathrm{out}$ is the inverse, as in @ex:f
 (c) The next largest is $\qty{2171}{Hz}$, with 1.208. It needs $1/\ln 1.208 = 5.3$ trips, $\qty{12}{ms}$, to grow by $\mathrm{e}$, 1.4 times as long. The hall still howls, a little lower. A notch moves the howl; less gain stops it.
 
 (d) No pitch may have $\lvert L\rvert \ge 1$. The largest is the one at $\qty{2567}{Hz}$, so $K$ must fall below $1.05/1.308 = 0.80$. Since the band never passes more than its peak, $K < d = 0.80$ is a safe rule for this distance.
+:::
+
+::: answer exr:fbk-schmitt-design
+(a) $\beta_\mathrm{f} = 0.0606$. (b) $\qty{155}{kΩ}$; $\qty{150}{kΩ}$. (c) $\qty{2.655}{V}$ and $\qty{2.345}{V}$, a gap of $\qty{0.309}{V}$.
+:::
+
+::: solution exr:fbk-schmitt-design
+(a) The output swings by $\qty{4.95}{V}$, so @eq:fbk-schmitt asks for $\beta_\mathrm{f} = \qty{0.30}{V}/\qty{4.95}{V} = 0.0606$.
+
+(b) $\beta_\mathrm{f} = R_1/(R_1 + R_2)$ gives $R_2 = R_1(1/\beta_\mathrm{f} - 1) = \qty{10}{kΩ} \times 15.5 = \qty{155}{kΩ}$. The nearest value of the E12 series is $\qty{150}{kΩ}$.
+
+(c) Now $\beta_\mathrm{f} = 10/160 = 0.0625$. The thresholds are $\qty{2.5}{V} \pm 0.0625 \times \qty{2.475}{V}$, so $\qty{2.655}{V}$ and $\qty{2.345}{V}$, and the gap is $\qty{0.309}{V}$, 3 % wider than asked.
+:::
+
+::: answer exr:fbk-relaxation-duty
+(a) $\qty{3.49}{V}$ and $\qty{1.01}{V}$. (b) $0.980RC$ high and $1.255RC$ low. (c) $\qty{448}{Hz}$, high for 44 % of each period.
+:::
+
+::: solution exr:fbk-relaxation-duty
+(a) The output is $\qty{2.975}{V}$ above the reference when high and $\qty{1.975}{V}$ below it when low. Half of each gives $V_\mathrm{T+} = \qty{3.4875}{V}$ and $V_\mathrm{T-} = \qty{1.0125}{V}$.
+
+(b) While the output is high, $C$ charges towards $\qty{4.975}{V}$ from $V_\mathrm{T-}$ to $V_\mathrm{T+}$: $t_1 = RC\ln(3.9625/1.4875) = 0.980RC$. While it is low, $C$ discharges towards $\qty{0.025}{V}$ from $V_\mathrm{T+}$ to $V_\mathrm{T-}$: $t_2 = RC\ln(3.4625/0.9875) = 1.255RC$.
+
+(c) $T = 2.234RC = \qty{2.234}{ms}$, so $f = \qty{448}{Hz}$, and the output is high for $0.980/2.234 = 44$ % of each period. @eq:fbk-relaxation assumed that the output swings equally about the reference. Here it swings $\qty{2.975}{V}$ up and $\qty{1.975}{V}$ down, so the capacitor has less far to go towards the high output, and charges faster. The frequency moved by only 1.7 %, but the square wave is no longer even.
+:::
+
+::: answer exr:fbk-hc14-spread
+(a) $\qty{12.2}{kHz}$. (b) $\qty{28.0}{kHz}$ and $\qty{4.90}{kHz}$. (c) Only chip by chip; a 555 has thresholds fixed at thirds of its supply.
+:::
+
+::: solution exr:fbk-hc14-spread
+(a) $RC = \qty{0.1}{ms}$ and $T = 0.818RC = \qty{81.8}{\mu s}$, so $f = \qty{12.2}{kHz}$.
+
+(b) The narrowest gap about the middle, $\qty{2.5}{V}$ and $\qty{2.1}{V}$, gives $T = 0.357RC$ and $\qty{28.0}{kHz}$. The widest, $\qty{3.13}{V}$ and $\qty{1.03}{V}$, gives $T = 2.04RC$ and $\qty{4.90}{kHz}$.
+
+(c) A trimming resistor can set each chip to $\qty{12}{kHz}$ by hand, but its range must span a factor of nearly six, and the setting holds only for that chip. A 555 takes its thresholds from a divider of three equal resistors, so the same $R_\mathrm{A}$, $R_\mathrm{B}$ and $C$ give the same frequency, within the tolerance of the parts, from every chip.
+:::
+
+::: answer exr:fbk-555-blink
+(a) $R_\mathrm{B} = \qty{28.9}{kΩ}$ and $R_\mathrm{A} = \qty{14.4}{kΩ}$; $\qty{27}{kΩ}$ and $\qty{15}{kΩ}$. (b) $t_\mathrm{H} = \qty{0.291}{s}$, $t_\mathrm{L} = \qty{0.187}{s}$, $f = \qty{2.09}{Hz}$. (c) From $\qty{1.74}{Hz}$ to $\qty{2.61}{Hz}$.
+:::
+
+::: solution exr:fbk-555-blink
+(a) $t_\mathrm{L} = R_\mathrm{B}C\ln 2$ gives $R_\mathrm{B} = \qty{0.2}{s}/(\qty{10}{\mu F} \times 0.693) = \qty{28.9}{kΩ}$. $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln 2$ gives $R_\mathrm{A} + R_\mathrm{B} = \qty{43.3}{kΩ}$, so $R_\mathrm{A} = \qty{14.4}{kΩ}$. The nearest values of the series are $\qty{27}{kΩ}$ and $\qty{15}{kΩ}$.
+
+(b) $t_\mathrm{H} = \qty{42}{kΩ} \times \qty{10}{\mu F} \times 0.693 = \qty{0.291}{s}$ and $t_\mathrm{L} = \qty{27}{kΩ} \times \qty{10}{\mu F} \times 0.693 = \qty{0.187}{s}$. The period is $\qty{0.478}{s}$, and $f = \qty{2.09}{Hz}$.
+
+(c) The frequency goes as $1/C$. With $C$ 20 % high it is $\qty{2.09}{Hz}/1.2 = \qty{1.74}{Hz}$, and with $C$ 20 % low it is $\qty{2.09}{Hz}/0.8 = \qty{2.61}{Hz}$. For a blinker that does not matter.
+:::
+
+::: answer exr:fbk-555-diode
+(a) See the solution. (b) $t_\mathrm{H} = 0.811R_\mathrm{A}C$, 17 % more than $R_\mathrm{A}C\ln 2$. (c) $R_\mathrm{A} = \qty{5.81}{kΩ}$.
+:::
+
+::: solution exr:fbk-555-diode
+(a) While the switch is off, pin 7 is pulled up by $R_\mathrm{A}$ and the diode conducts from pin 7 into $C$. It carries nearly all of the charging current, and $R_\mathrm{B}$ next to it adds little. While the switch is on, pin 7 sits near the ground, below the capacitor, so the diode is turned off and $C$ discharges through $R_\mathrm{B}$ alone. With no drop, $t_\mathrm{H} = R_\mathrm{A}C\ln 2$ and $t_\mathrm{L} = R_\mathrm{B}C\ln 2$, equal for $R_\mathrm{A} = R_\mathrm{B}$.
+
+(b) With the drop, $C$ charges towards $V_\mathrm{CC} - \qty{0.6}{V} = \qty{8.4}{V}$, from $\qty{3}{V}$ to $\qty{6}{V}$. So $t_\mathrm{H} = R_\mathrm{A}C\ln(5.4/2.4) = R_\mathrm{A}C\ln 2.25 = 0.811R_\mathrm{A}C$, which is 17 % more than $R_\mathrm{A}C\ln 2$.
+
+(c) Equal times need $0.811R_\mathrm{A} = 0.693R_\mathrm{B}$, so $R_\mathrm{A} = \qty{6.8}{kΩ} \times 0.855 = \qty{5.81}{kΩ}$. In practice a resistor of $\qty{5.6}{kΩ}$ with a small trimmer does it.
+:::
+
+::: answer exr:fbk-555-control
+(a) See the solution. (b) $\qty{1363}{Hz}$, $\qty{988}{Hz}$ and $\qty{793}{Hz}$. (c) In sirens and alarms; the thresholds are no longer fractions of the supply.
+:::
+
+::: hint exr:fbk-555-control
+Repeat @der:fbk-555 with the thresholds $V_\mathrm{c}$ and $V_\mathrm{c}/2$. For the discharge, the voltage still halves.
+:::
+
+::: solution exr:fbk-555-control
+(a) While the output is high, $C$ charges towards $V_\mathrm{CC}$ from $V_\mathrm{c}/2$ to $V_\mathrm{c}$. The distance still to go shrinks from $V_\mathrm{CC} - V_\mathrm{c}/2$ to $V_\mathrm{CC} - V_\mathrm{c}$, which gives the $t_\mathrm{H}$ of the problem. While it is low, $C$ discharges towards the ground from $V_\mathrm{c}$ to $V_\mathrm{c}/2$. The voltage halves, whatever $V_\mathrm{c}$ is, so $t_\mathrm{L} = R_\mathrm{B}C\ln 2$ as before.
+
+(b) $t_\mathrm{L} = \qty{0.471}{ms}$. With $V_\mathrm{c} = \qty{4}{V}$, $t_\mathrm{H} = \qty{0.78}{ms} \times \ln(7/5) = \qty{0.262}{ms}$ and $f = \qty{1363}{Hz}$. With $\qty{6}{V}$, $\ln 2$ comes back, $t_\mathrm{H} = \qty{0.541}{ms}$ and $f = \qty{988}{Hz}$. With $\qty{7}{V}$, $t_\mathrm{H} = \qty{0.78}{ms} \times \ln(5.5/2) = \qty{0.789}{ms}$ and $f = \qty{793}{Hz}$.
+
+(c) A pitch that sweeps up and down is the sound of a siren, of an alarm or of a toy. Two 555 make one: a slow one drives the control pin of a fast one. The supply dropped out of @eq:fbk-555 because both thresholds were fractions of it. A fixed $V_\mathrm{c}$ breaks that, and $t_\mathrm{H}$ now depends on $V_\mathrm{CC}$ through the ratio of (a).
+:::
+
+::: answer exr:fbk-lab-electrolytic
+(a) Yes: the range is $\qty{82}{Hz}$ to $\qty{123}{Hz}$ for the marked parts, and the switch lowers it by 1.7 %, to about $\qty{81}{Hz}$. (b) $\qty{1.19}{\mu F}$; yes. (c) The tilt moves the levels, not the moment of the jump.
+:::
+
+::: solution exr:fbk-lab-electrolytic
+(a) With $\pm 20$ %, @eq:fbk-555 gives $\qty{98.6}{Hz}/1.2 = \qty{82.2}{Hz}$ to $\qty{98.6}{Hz}/0.8 = \qty{123}{Hz}$. The switch lowers every frequency by 1.7 %, so the low end is about $\qty{80.8}{Hz}$, and $\qty{81.5}{Hz}$ lies inside. The capacitor is about 19 % high, within its tolerance.
+
+(b) $T = t_\mathrm{H}(1 + t_\mathrm{L}/t_\mathrm{H})$ and $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln 2$, so
+$$ C = \frac{1}{f\,(R_\mathrm{A} + R_\mathrm{B})\ln 2\,(1 + t_\mathrm{L}/t_\mathrm{H})} = \frac{1}{\qty{81.5}{Hz} \times \qty{7.786}{kΩ} \times 0.693 \times 1.904} = \qty{1.19}{\mu F} . $$
+The meter read $\qty{1.21}{\mu F}$, good to about $\pm\qty{0.04}{\mu F}$, so the two agree.
+
+(c) The coupling capacitor of the sound card lets the flat parts decay towards zero, but it passes a fast jump in full. Each edge is still a jump of $\qty{0.66}{V}$, taken in a fraction of a microsecond by the 555, at the same moment as before. The middle between the levels just before and just after the edge falls at that moment, whatever the tilt has done to the levels.
 :::

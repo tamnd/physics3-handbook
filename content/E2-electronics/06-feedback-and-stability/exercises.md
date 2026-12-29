@@ -49,3 +49,37 @@ Derive the fraction of @ex:fbk-phase-shift. Number the nodes of the ladder 1, 2 
 ::: exercise exr:fbk-howl-closer {level=2 kind=context}
 The microphone of the opening stands $\qty{0.80}{m}$ from its speaker. Near the peak of the band the phase of @eq:fbk-howl is a whole number of turns at 2171, 2567 and $\qty{2969}{Hz}$. (a) Find the delay of the loop, and compare the spacing of these pitches with $1/\tau$. (b) Find $\lvert L\rvert$ at each pitch. Which one howls, and how many trips does it need to grow by the factor $\mathrm{e}$? (c) A sound engineer puts a narrow notch on that pitch. Which pitch takes over, and how many times as long does it need to grow by $\mathrm{e}$? (d) To what value must $K$ fall to stop every howl at this distance?
 :::
+
+## Two thresholds
+
+::: exercise exr:fbk-schmitt-design {level=1 kind=computation}
+A light sensor gives a slow voltage near $\qty{2.5}{V}$ with a noise of $\qty{30}{mV}$ rms. It feeds a Schmitt trigger like that of @fig:fbk-schmitt, an MCP6002 on $\qty{5.0}{V}$ with $V_\mathrm{ref} = \qty{2.5}{V}$. The gap should be $\qty{0.30}{V}$, ten times the noise. (a) Find $\beta_\mathrm{f}$. (b) With $R_1 = \qty{10}{kΩ}$, find $R_2$, and choose the nearest value of the E12 series. (c) Find the thresholds and the gap with that value.
+:::
+
+::: exercise exr:fbk-relaxation-duty {level=2 kind=computation}
+The relaxation oscillator of @ex:fbk-relaxation is built with its reference at $\qty{2.0}{V}$ in place of $\qty{2.5}{V}$, by mistake. (a) Find the two thresholds. (b) Find the time for which the output is high and the time for which it is low, as multiples of $RC$. (c) Find the frequency, and the fraction of each period for which the output is high. Why does @eq:fbk-relaxation no longer hold?
+:::
+
+::: exercise exr:fbk-hc14-spread {level=2 kind=computation}
+One gate of a 74HC14 on $\qty{4.5}{V}$ makes an oscillator with $R = \qty{10}{kΩ}$ and $C = \qty{10}{nF}$. (a) Find its frequency with the typical thresholds. (b) Find the highest and the lowest frequency that the limits of @sec:fbk-schmitt allow. (c) A designer wants $\qty{12}{kHz}$ to within 5 % from every chip. Can a trimming resistor do it? What does a 555 offer instead?
+:::
+
+## The 555 timer
+
+::: exercise exr:fbk-555-blink {level=1 kind=computation}
+A 555 on $\qty{9}{V}$ should blink an LED, on for about $\qty{0.3}{s}$ and off for about $\qty{0.2}{s}$, with an electrolytic capacitor of $\qty{10}{\mu F}$. (a) Find $R_\mathrm{B}$ and $R_\mathrm{A}$, and choose the nearest values of the E12 series. (b) Find the times and the frequency with those values. (c) The capacitor is good to $\pm 20$ %. Between what limits can the frequency lie?
+:::
+
+::: exercise exr:fbk-555-diode {level=2 kind=derivation}
+A diode, as a 1N4148, is put across $R_\mathrm{B}$ of @fig:fbk-555-blocks, with its anode at pin 7 and its cathode at pins 2 and 6. (a) Explain why the capacitor now charges through $R_\mathrm{A}$ and the diode, and discharges through $R_\mathrm{B}$ alone. Neglect the drop of the diode, and show that $R_\mathrm{A} = R_\mathrm{B}$ makes the output high for half of each period. (b) The diode drops $\qty{0.6}{V}$, and the supply is $\qty{9}{V}$. Find $t_\mathrm{H}$ as a multiple of $R_\mathrm{A}C$. (c) With $R_\mathrm{B} = \qty{6.8}{kΩ}$, which $R_\mathrm{A}$ makes the two times equal? Neglect the discharge switch.
+:::
+
+::: exercise exr:fbk-555-control {level=3 kind=derivation}
+A voltage $V_\mathrm{c}$ on the control pin of a 555 replaces the upper threshold, and the lower one becomes $V_\mathrm{c}/2$. (a) Show that $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln[(V_\mathrm{CC} - V_\mathrm{c}/2)/(V_\mathrm{CC} - V_\mathrm{c})]$, and that $t_\mathrm{L}$ does not change. (b) Find $f$ for the oscillator of @ex:fbk-555 on $\qty{9}{V}$ with $V_\mathrm{c} = \qty{4}{V}$, $\qty{6}{V}$ and $\qty{7}{V}$. (c) A slow triangle on the control pin makes the pitch rise and fall. Where is this used? Why does the frequency no longer stay put when the supply changes?
+:::
+
+## The lab
+
+::: exercise exr:fbk-lab-electrolytic {level=2 kind=context}
+In @lab:fbk-555 a reader gets $\qty{81.5}{Hz}$ with the electrolytic capacitor, and the meter read it as $\qty{1.21}{\mu F}$. Take $R_\mathrm{A} + R_\mathrm{B} = \qty{7.786}{kΩ}$ and $t_\mathrm{L}/t_\mathrm{H} = 0.904$ from the sample record. (a) Is $\qty{81.5}{Hz}$ inside the range that the tolerance of the capacitor allows? (b) Find $C$ from the frequency. Does it agree with the meter? (c) The flat parts of the record tilt by 26 % over $t_\mathrm{H}$. Why does that not change the times found at the edges?
+:::

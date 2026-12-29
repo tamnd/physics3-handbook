@@ -15,6 +15,14 @@ title: Summary
 - The phase-shift oscillator turns the phase by $180^\circ$ with three sections of $C$ and $R$ at $f_0 = 1/(2\pi\sqrt{6}\,RC)$, where the ladder passes $1/29$; an inverting amplifier of gain 29 closes the loop.
 - A microphone and a speaker make a loop with the delay $\tau = d/c$. The allowed pitches lie near the multiples of $1/\tau$, and the howl takes the one with the largest loop gain above 1, near the peak of the band. Less gain or more distance stops it; turning the sign only moves it.
 
+- A comparator fed with a slow, noisy signal switches many times near its threshold. A Schmitt trigger feeds the fraction $\beta_\mathrm{f} = R_1/(R_1 + R_2)$ of its output back to the non-inverting input. A rising input switches it at $V_\mathrm{T+}$ and a falling one at $V_\mathrm{T-}$, with the gap $\beta_\mathrm{f}(V_\mathrm{OH} - V_\mathrm{OL})$ between them. In between, the output keeps its last state: a hysteresis of a circuit.
+- Positive feedback with a loop gain above 1 and no delay does not oscillate: it takes the output to a supply and holds it there.
+- A relaxation oscillator charges a capacitor through $R$ from its own output, between the two thresholds of a Schmitt trigger. For outputs that swing equally about the reference, $T = 2RC\ln[(1 + \beta_\mathrm{f})/(1 - \beta_\mathrm{f})]$. Its output is a square wave, set by $RC$ and the thresholds, not by a resonance.
+- The thresholds of a 74HC14 may lie anywhere in wide windows, so an oscillator of one gate can vary between chips by a factor of nearly six.
+- The 555 timer holds a divider of three equal resistors, two comparators at $\tfrac{2}{3}V_\mathrm{CC}$ and $\tfrac{1}{3}V_\mathrm{CC}$, a flip-flop, an output stage and a discharge switch. As an oscillator, $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln 2$, $t_\mathrm{L} = R_\mathrm{B}C\ln 2$ and $f \approx 1.44/[(R_\mathrm{A} + 2R_\mathrm{B})C]$, with no dependence on the supply. The output is always high for more than half of each period.
+- The formula stops at the discharge switch, whose $\qty{0.15}{V}$ makes $t_\mathrm{L}$ 3.7 % longer on $\qty{9}{V}$, and at resistors above about $\qty{3.4}{MΩ}$ or frequencies above about $\qty{100}{kHz}$. The frequency drifts by $\qty{150}{ppm}$ for each degree and 0.3 % for each volt. On $\qty{5}{V}$ the high output is only $\qty{3.3}{V}$ at $\qty{100}{mA}$.
+- In the lab, the meter reads the supply, the resistors, the capacitors out of the circuit and the frequency; the sound card reads the output through a divider. The time $t_\mathrm{H}$ gives the capacitor in the circuit, and $t_\mathrm{L}/t_\mathrm{H}$ the voltage of the switch. An electrolytic capacitor of $\pm 20$ % can move the frequency by 10 % with no fault.
+
 ## Symbols
 
 | Symbol | Meaning | Section |
@@ -28,3 +36,8 @@ title: Summary
 | $f_0$ | the frequency of an oscillator | @sec:fbk-oscillators |
 | $K$ | the gain of the amplifier of an oscillator; for the howl, the loop gain at the peak of the speaker with the microphone at 1 m | @sec:fbk-oscillators |
 | $\tau$ | the delay once round a loop | @sec:fbk-oscillators |
+| $V_\mathrm{T+}$, $V_\mathrm{T-}$ | the upper and the lower threshold of a Schmitt trigger | @sec:fbk-schmitt |
+| $V_\mathrm{OH}$, $V_\mathrm{OL}$ | the high and the low level of an output | @sec:fbk-schmitt |
+| $R_\mathrm{A}$, $R_\mathrm{B}$ | the two timing resistors of a 555 oscillator | @sec:fbk-555 |
+| $t_\mathrm{H}$, $t_\mathrm{L}$ | the times for which the output of a 555 is high and low in each period | @sec:fbk-555 |
+| $V_\mathrm{d}$ | the voltage across the closed discharge switch of a 555 | @sec:fbk-555 |

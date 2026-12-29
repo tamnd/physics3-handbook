@@ -868,3 +868,63 @@ symbols:
     concept: barkhausen-criterion
     volume: E2/06-feedback-and-stability
     local: true
+  - latex: 'V_\mathrm{T+}'
+    macro: ""
+    meaning: upper threshold of a Schmitt trigger
+    concept: schmitt-trigger
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'V_\mathrm{T-}'
+    macro: ""
+    meaning: lower threshold of a Schmitt trigger
+    concept: schmitt-trigger
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'V_\mathrm{OH}'
+    macro: ""
+    meaning: high level of an output
+    concept: schmitt-trigger
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'V_\mathrm{OL}'
+    macro: ""
+    meaning: low level of an output
+    concept: schmitt-trigger
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'R_\mathrm{A}'
+    macro: ""
+    meaning: upper timing resistor of a 555 oscillator
+    concept: timer-555
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'R_\mathrm{B}'
+    macro: ""
+    meaning: lower timing resistor of a 555 oscillator
+    concept: timer-555
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 't_\mathrm{H}'
+    macro: ""
+    meaning: time for which the output of a 555 is high
+    concept: timer-555
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 't_\mathrm{L}'
+    macro: ""
+    meaning: time for which the output of a 555 is low
+    concept: timer-555
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'V_\mathrm{d}'
+    macro: ""
+    meaning: voltage across the closed discharge switch of a 555
+    concept: timer-555
+    volume: E2/06-feedback-and-stability
+    local: true
+  - latex: 'V_\mathrm{c}'
+    macro: ""
+    meaning: voltage on the control pin of a 555
+    concept: timer-555
+    volume: E2/06-feedback-and-stability
+    local: true

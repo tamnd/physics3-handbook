@@ -1,0 +1,12 @@
+key: ti2025sn74hc14
+type: report
+authors: [Texas Instruments]
+last_names: [Texas Instruments]
+title: "SNx4HC14 hex inverters with Schmitt-trigger inputs, data sheet"
+publisher: Texas Instruments
+year: 2025
+number: SCLS085L
+url: "https://www.ti.com/lit/ds/symlink/sn74hc14.pdf"
+accessed: 2026-12-29
+open: true
+note: "The data sheet of the 74HC14, six inverters with Schmitt-trigger inputs in one case, first issued in December 1982 and revised in February 2025. At a supply of 4.5 V and 25 °C: an upper threshold of 2.5 V (1.55 V to 3.13 V), a lower threshold of 1.6 V (0.9 V to 2.45 V) and a gap between them of 0.9 V (0.4 V to 2.1 V); a high output of at least 4.4 V at 20 µA. E2 Chapter 6 uses its thresholds."
