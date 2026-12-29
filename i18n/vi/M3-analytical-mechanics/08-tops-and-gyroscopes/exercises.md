@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/exercises.md
-source_hash: "ee77e7dd"
+source_hash: "d50c5017"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Gần phương thẳng đứng, hãy mô tả trục bằng số phức $\zeta =
 :::
 
 ::: exercise exr:gyr-earth-moment {level=2 kind=computation}
-(a) Dùng $J_2 = \num{1.0826359e-3}$ và $H = \num{3.273795e-3}$ để tìm $C/(M_\oplus R_\mathrm{e}^2)$ của Trái Đất. (b) Mô hình hóa Trái Đất như một lõi bán kính $0{,}546R_\mathrm{e}$, khối lượng riêng $\rho_\mathrm{c}$, nằm trong một lớp manti khối lượng riêng $\rho_\mathrm{m}$, với khối lượng riêng trung bình \qty{5513}{kg/m^3}. Tìm hai khối lượng riêng cho $C/(M_\oplus R_\mathrm{e}^2)$ mà bạn đã tìm. (c) Với $M_\oplus = \qty{5.972e24}{kg}$ và $R_\mathrm{e} = \qty{6378.137}{km}$, tìm $C$, mômen động lượng $C\omega$, và mômen lực trung bình làm nó quay với \qty{50.385}{″/yr} ở độ nghiêng $23{,}44^\circ$. So sánh với M1.
+(a) Dùng $J_2 = 1{,}0826359\times10^{-3}$ và $H = 3{,}273795\times10^{-3}$ để tìm $C/(M_\oplus R_\mathrm{e}^2)$ của Trái Đất. (b) Mô hình hóa Trái Đất như một lõi bán kính $0{,}546R_\mathrm{e}$, khối lượng riêng $\rho_\mathrm{c}$, nằm trong một lớp manti khối lượng riêng $\rho_\mathrm{m}$, với khối lượng riêng trung bình \qty{5513}{kg/m^3}. Tìm hai khối lượng riêng cho $C/(M_\oplus R_\mathrm{e}^2)$ mà bạn đã tìm. (c) Với $M_\oplus = \qty{5.972e24}{kg}$ và $R_\mathrm{e} = \qty{6378.137}{km}$, tìm $C$, mômen động lượng $C\omega$, và mômen lực trung bình làm nó quay với \qty{50.385}{″/yr} ở độ nghiêng $23{,}44^\circ$. So sánh với M1.
 :::
 
 ::: exercise exr:gyr-moon-nod {level=3 kind=derivation}

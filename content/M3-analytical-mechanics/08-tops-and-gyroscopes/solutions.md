@@ -201,7 +201,7 @@ For (a), the substitution turns the square root into $(u_0 - u_2)\sin s\cos s$. 
 
 (b) $s = l\sin\theta_0\,\phi = (l\beta\sin\theta_0/2a^2)(at - \sin at)$. By @eq:gyr-fast-nod, $x = (\Delta/2)(1 - \cos at)$ with $\Delta = \beta\sin^2\theta_0/a^2$, so $y = l\,x/\sin\theta_0 = (l\beta\sin\theta_0/2a^2)(1 - \cos at)$. Both have the same $r$, and $(s, y) = r(at - \sin at, 1 - \cos at)$ is the path of a point on the rim of a wheel of radius $r$ that rolls along the circle. The cusps lie on the upper circle, where $y = 0$.
 
-(c) $\beta = 2mgl/I_1 = \qty{523.0}{s^-2}$ and $l = \qty{3.0}{cm}$. At 100 turns a second $a = \qty{251.3}{rad/s}$, so $r/l = 523.0 \times 0.5/(2 \times 251.3^2) = \num{2.07e-3}$ and $r = \qty{0.062}{mm}$. The height $2r$ over $l$ is the dip $0.237^\circ$. At 20 turns a second $a$ is a fifth of that and $r$ 25 times as large. There the dip of $5.9^\circ$ is not small, the exact dip is $8.1^\circ$, and the cycloid is only a rough guide to the arches of @fig:gyr-paths (b).
+(c) $\beta = 2mgl/I_1 = \qty{523.0}{s^-2}$ and $l = \qty{3.0}{cm}$. At 100 turns a second $a = \qty{251.3}{rad/s}$, so $r/l = 523.0 \times 0.5/(2 \times 251.3^2) = 2.07\times10^{-3}$ and $r = \qty{0.062}{mm}$. The height $2r$ over $l$ is the dip $0.237^\circ$. At 20 turns a second $a$ is a fifth of that and $r$ 25 times as large. There the dip of $5.9^\circ$ is not small, the exact dip is $8.1^\circ$, and the cycloid is only a rough guide to the arches of @fig:gyr-paths (b).
 :::
 
 ::: answer exr:gyr-sleeping-cone
@@ -239,7 +239,7 @@ With $p_\psi = I_3(\dot\psi + \dot\phi\cos\theta)$, the function $R$ is $\tfrac1
 ::: solution exr:gyr-sun-moon
 (a) By @eq:gyr-earth-rate each share is proportional to $GM/r^3$. For the Sun this is $n_\odot^2$, and for the Moon $n_\mathrm{m}^2\mu/(1 + \mu)$. Their ratio is $(n_\mathrm{m}/n_\odot)^2\mu/(1 + \mu) = (365.256/27.3217)^2 \times 0.0123000/1.0123000 = 178.72 \times 0.012151 = 2.172$.
 
-(b) With the Sun alone, $\Omega = \qty{15.95}{″/yr}$, and a turn takes $1296000/15.95 = 81\,300$ years.
+(b) With only the Sun, $\Omega = \qty{15.95}{″/yr}$, and a turn takes $1296000/15.95 = 81\,300$ years.
 
 (c) The share of the Moon goes as $1/r^3$, so $\Delta\Omega_\mathrm{m}/\Omega_\mathrm{m} = -3\Delta r/r = -3 \times \qty{38.3}{km}/\qty{384400}{km} = -2.99\times10^{-4}$ in a million years. Of \qty{34.36}{″/yr} that is \qty{0.0103}{″/yr}. The slowing of the spin of the Earth works the other way, and over long times the two must be taken together.
 :::

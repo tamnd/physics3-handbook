@@ -10,7 +10,7 @@ with no correction for the nod or for a slow spin. Friction slows the rotor duri
 
 ## The spin from its hum
 
-The rotor of a toy is never quite balanced. Its centre of mass lies a little off the axle, so it shakes the cage once in each turn, and the bearings click. The rotor hums at its turning rate $f$ and at the multiples $2f$, $3f$ and so on. A spectrum of the sound shows a row of narrow peaks, spaced by $f$ (@exr:gyr-hum). A spin of 25 to 80 turns a second gives a hum of 25 to \qty{80}{Hz}, a low note. The small microphone of a phone hears low notes poorly, so the lowest peak may be weaker than the second, or missing. Read $f$ from the spacing of the peaks, not from the lowest one.
+The rotor of a toy is never balanced exactly. Its centre of mass lies a little off the axle, so it shakes the cage once in each turn, and the bearings click. The rotor hums at its turning rate $f$ and at the multiples $2f$, $3f$ and so on. A spectrum of the sound shows a row of narrow peaks, spaced by $f$ (@exr:gyr-hum). A spin of 25 to 80 turns a second gives a hum of 25 to \qty{80}{Hz}, a low note. The small microphone of a phone hears low notes poorly, so the lowest peak may be weaker than the second, or missing. Read $f$ from the spacing of the peaks, not from the lowest one.
 
 Check the hum once with a film. Many phones film at 240 frames a second in slow motion. Put a dot of paint on the rotor and film it near the end of a run, at 20 to 30 turns a second, where a turn spans 8 to 12 frames. Count the frames for ten turns. At higher spins the dot moves too far between frames to be followed.
 
@@ -42,10 +42,10 @@ The set-up, seen from the side. A toy gyroscope rests by one end of its level ax
 1. Weigh the gyroscope to find $m$. Balance it, rotor at rest, across a knife edge with the axle level, and mark the balance point, its centre of mass. Measure $l$ from it to the tip of the axle that rests on the tower.
 2. Set the tower on a hard table. Put the first phone on the stand, \qty{30}{cm} or more above the tower, looking down, and start a film. Lay a ruler on the table under the tower as a mark for the turns.
 3. Put the second phone on the table \qty{20}{cm} from the tower, with its microphone toward it. Start Audio Spectrum in phyphox, or record the sound with any recorder app, so that you can find its spectrum later.
-4. Spin the rotor with the string as hard as you can. Set the tip of the axle on the tower, hold the axle level, and let go gently. Keep quiet, and let it run until the axle sags clearly. Stop both records.
+4. Spin the rotor with the string as hard as you can. Set the tip of the axle on the tower, hold the axle level, and let go gently. Keep quiet, and let it run until you can see the axle sag. Stop both records.
 5. From the film, read the times $t_k$ at which the axle passes over the ruler, always in the same direction. The period of turn $k$ is $T_k = t_{k} - t_{k-1}$, and $\Omega_k = 2\pi/T_k$ at the middle time.
 6. From the sound, find the spin $f$ at the middle time of each turn. In Audacity, select half a second of sound round that time and plot its spectrum. Take $f$ as the mean spacing of the peaks, and $\omega_3 = 2\pi f$. In phyphox, read the peaks live every few seconds and note the time.
-7. Plot $\Omega_k$ against $1/\omega_3$. Fit a line through zero, $\Omega = s/\omega_3$, and find $I_3 = mgl/s$. Compare it with $\tfrac12 m_\mathrm{r}R^2$ for the rotor alone, if you know its mass and radius.
+7. Plot $\Omega_k$ against $1/\omega_3$. Fit a line through zero, $\Omega = s/\omega_3$, and find $I_3 = mgl/s$. Compare it with $\tfrac12 m_\mathrm{r}R^2$ for the rotor without its cage, if you know its mass and radius.
 8. Near the end of a second run, film the rotor from the side at 240 frames a second, and count the frames of ten turns. Compare with the spin from the hum at that time.
 
 ::: safety

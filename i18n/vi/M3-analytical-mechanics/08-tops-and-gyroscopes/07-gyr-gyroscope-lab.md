@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: con quay hồi chuyển đồ chơi"
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/07-gyr-gyroscope-lab.md
-source_hash: "f747a95f"
+source_hash: "f08c0ccc"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

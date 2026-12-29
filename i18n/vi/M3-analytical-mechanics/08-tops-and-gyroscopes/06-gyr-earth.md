@@ -1,7 +1,7 @@
 ---
 title: Trái Đất như một con quay
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/06-gyr-earth.md
-source_hash: "0521faf9"
+source_hash: "49b791bd"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Lực hút lên chỗ phình của Trái Đất, không theo tỉ lệ. (a) Mặ
 Với một vật trên quỹ đạo tròn, $GM/r^3$ là bình phương tốc độ của nó quanh Trái Đất. Với Mặt Trời, đó là $n_\odot^2$, với $n_\odot$ là tốc độ của Mặt Trời. Với Mặt Trăng, $GM/r^3$ chứa khối lượng của nó, với $n_\mathrm{m}^2 = G(M_\oplus + M_\mathrm{m})/r^3$, nên $GM_\mathrm{m}/r^3 = n_\mathrm{m}^2\,\mu/(1 + \mu)$ với $\mu = M_\mathrm{m}/M_\oplus$. Như vậy chỉ có các chu kì và các tỉ số tham gia, và tất cả đều được biết chính xác.
 
 ::: example ex:gyr-earth-rate (Tuế sai của Trái Đất từ hình dạng của nó)
-*Bài toán.* Tìm tuế sai của Trái Đất theo giây cung mỗi năm. Dùng $H = \num{3.273795e-3}$, $\omega = \qty{7.292115e-5}{rad/s}$ [@petit2010], $\varepsilon = 23{,}4393^\circ$, năm \qty{365.256}{d} và tháng \qty{27.3217}{d} so với các vì sao, và $\mu = 0{,}0123000$. Tìm phần đóng góp của Mặt Trời và của Mặt Trăng, và chu kì của một vòng.
+*Bài toán.* Tìm tuế sai của Trái Đất theo giây cung mỗi năm. Dùng $H = 3{,}273795\times10^{-3}$, $\omega = \qty{7.292115e-5}{rad/s}$ [@petit2010], $\varepsilon = 23{,}4393^\circ$, năm \qty{365.256}{d} và tháng \qty{27.3217}{d} so với các vì sao, và $\mu = 0{,}0123000$. Tìm phần đóng góp của Mặt Trời và của Mặt Trăng, và chu kì của một vòng.
 
 *Ước lượng.* @eq:gyr-earth-rate cho xấp xỉ $n_\odot^2H/\omega$. Với Mặt Trời, $n_\odot = 2\pi/\mathrm{yr} = \qty{2.0e-7}{rad/s}$, và $n_\odot^2H/\omega \approx \qty{1.8e-12}{rad/s}$, tức khoảng \qty{6e-5}{rad/yr}, cỡ mười giây cung mỗi năm. Mặt Trăng đi vòng nhanh gấp 13,4 lần, nên bình phương tốc độ của nó gấp 178 lần của Mặt Trời, nhưng $\mu$ chỉ khoảng $1/81$. Phần của nó hẳn vào khoảng gấp đôi phần của Mặt Trời.
 
@@ -46,7 +46,7 @@ tức một vòng trong 25 760 năm. Mặt Trăng đóng góp $68\%$ trong đó.
 *Kiểm tra.* Mô hình của IAU cho xích đạo quay trên mặt phẳng hoàng đạo cố định của năm 2000 với tốc độ $\qty{5038.48}{″}$ mỗi thế kỉ, tức \qty{50.385}{″/yr} [@capitaine2003]. Kết quả của ta thấp hơn $0{,}15\%$. Tốc độ của A1, \qty{50.288}{″/yr}, còn thấp hơn nữa, vì chính mặt phẳng hoàng đạo cũng chuyển động dưới lực hút của các hành tinh. Điều đó làm các điểm phân dịch đi $\qty{0.10}{″/yr}$ theo chiều ngược lại, và @eq:gyr-earth-rate bỏ qua nó.
 :::
 
-Phép thử này tốt đến đâu? Không tốt như vẻ ngoài. Độ dẹt động lực $H$ không thể tìm chỉ từ hình dạng của Trái Đất, vì nó cần $C$ chứ không chỉ $C - A$. Giá trị của IERS được khớp với tuế sai đo được, nên ví dụ cho thấy lí thuyết và các con số của nó phù hợp với nhau, chứ không cho thấy nó tiên đoán được tốc độ. Điều nó thật sự cho biết là bên trong Trái Đất. Quỹ đạo của các vệ tinh cho $J_2 = (C - A)/(M_\oplus R_\mathrm{e}^2) = \num{1.0826e-3}$, với $R_\mathrm{e}$ là bán kính ở xích đạo [@petit2010], và $J_2/H = C/(M_\oplus R_\mathrm{e}^2) = 0{,}3307$. Một quả cầu có mật độ đều cho $0{,}4$, nên Trái Đất đặc hơn về phía tâm. Từ rất lâu trước khi có vệ tinh, trọng lực đo bằng con lắc đã cho $J_2$ gần như vậy, nên tuế sai đã cho biết điều này trước khi sóng địa chấn cho thấy lõi.
+Phép thử này tốt đến đâu? Không tốt như vẻ ngoài. Độ dẹt động lực $H$ không thể tìm chỉ từ hình dạng của Trái Đất, vì nó cần $C$ chứ không chỉ $C - A$. Giá trị của IERS được khớp với tuế sai đo được, nên ví dụ cho thấy lí thuyết và các con số của nó phù hợp với nhau, chứ không cho thấy nó tiên đoán được tốc độ. Điều nó thật sự cho biết là bên trong Trái Đất. Quỹ đạo của các vệ tinh cho $J_2 = (C - A)/(M_\oplus R_\mathrm{e}^2) = 1{,}0826\times10^{-3}$, với $R_\mathrm{e}$ là bán kính ở xích đạo [@petit2010], và $J_2/H = C/(M_\oplus R_\mathrm{e}^2) = 0{,}3307$. Một quả cầu có mật độ đều cho $0{,}4$, nên Trái Đất đặc hơn về phía tâm. Từ rất lâu trước khi có vệ tinh, trọng lực đo bằng con lắc đã cho $J_2$ gần như vậy, nên tuế sai đã cho biết điều này trước khi sóng địa chấn cho thấy lõi.
 
 ## Sự gật 18,6 năm
 

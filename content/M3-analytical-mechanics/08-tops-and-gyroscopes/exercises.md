@@ -79,7 +79,7 @@ Near the vertical, describe the axis by the complex number $\zeta = \theta\,\mat
 :::
 
 ::: exercise exr:gyr-earth-moment {level=2 kind=computation}
-(a) Use $J_2 = \num{1.0826359e-3}$ and $H = \num{3.273795e-3}$ to find $C/(M_\oplus R_\mathrm{e}^2)$ for the Earth. (b) Model the Earth as a core of radius $0.546R_\mathrm{e}$ and the density $\rho_\mathrm{c}$ inside a mantle of the density $\rho_\mathrm{m}$, with the mean density \qty{5513}{kg/m^3}. Find the two densities that give your $C/(M_\oplus R_\mathrm{e}^2)$. (c) With $M_\oplus = \qty{5.972e24}{kg}$ and $R_\mathrm{e} = \qty{6378.137}{km}$, find $C$, the angular momentum $C\omega$, and the mean torque that turns it at \qty{50.385}{″/yr} at the tilt $23.44^\circ$. Compare M1.
+(a) Use $J_2 = 1.0826359\times10^{-3}$ and $H = 3.273795\times10^{-3}$ to find $C/(M_\oplus R_\mathrm{e}^2)$ for the Earth. (b) Model the Earth as a core of radius $0.546R_\mathrm{e}$ and the density $\rho_\mathrm{c}$ inside a mantle of the density $\rho_\mathrm{m}$, with the mean density \qty{5513}{kg/m^3}. Find the two densities that give your $C/(M_\oplus R_\mathrm{e}^2)$. (c) With $M_\oplus = \qty{5.972e24}{kg}$ and $R_\mathrm{e} = \qty{6378.137}{km}$, find $C$, the angular momentum $C\omega$, and the mean torque that turns it at \qty{50.385}{″/yr} at the tilt $23.44^\circ$. Compare M1.
 :::
 
 ::: exercise exr:gyr-moon-nod {level=3 kind=derivation}

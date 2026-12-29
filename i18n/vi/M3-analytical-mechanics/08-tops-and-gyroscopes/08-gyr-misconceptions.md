@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/08-gyr-misconceptions.md
-source_hash: "f6e40c41"
+source_hash: "3fa7ecbf"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Sự tự quay không đẩy gì lên cả. Mặt bàn giữ con quay, bằng m�
 :::
 
 ::: misconception mis:gyr-same-rate (Con quay tuế sai với cùng một tốc độ ở mọi tốc độ tự quay)
-Tốc độ chậm $mgl/(I_3\omega_3)$ giảm khi sự tự quay tăng, nên con quay chậm dần sẽ đi vòng ngày càng nhanh. Con quay hồi chuyển đồ chơi của @fig:gyr-lab-run đi một vòng trong \qty{3.55}{s} ở đầu lần chạy và trong \qty{1.19}{s} ở cuối, khi tốc độ tự quay giảm từ 80 xuống 25 vòng mỗi giây. Tốc độ không phụ thuộc vào độ nghiêng, ở bậc nhất, nhưng có phụ thuộc vào sự tự quay (@eq:gyr-fast-top). Con quay cũng có thể tuế sai đều với một tốc độ thứ hai, nhanh, tăng theo sự tự quay (@fig:gyr-rates).
+Tốc độ chậm $mgl/(I_3\omega_3)$ giảm khi sự tự quay tăng, nên con quay chậm dần sẽ đi vòng ngày càng nhanh. Con quay hồi chuyển đồ chơi của @fig:gyr-lab-run đi một vòng trong \qty{3.55}{s} ở đầu lần chạy và trong \qty{1.19}{s} ở cuối, khi tốc độ tự quay giảm từ 80 xuống 25 vòng mỗi giây. Tốc độ không phụ thuộc vào độ nghiêng, ở bậc nhất, nhưng có phụ thuộc vào sự tự quay (@eq:gyr-fast-top, @sec:gyr-precession). Con quay cũng có thể tuế sai đều với một tốc độ thứ hai, nhanh, tăng theo sự tự quay (@fig:gyr-rates).
 :::
 
 ::: misconception mis:gyr-cancels-gravity (Con quay hồi chuyển triệt tiêu trọng lực)

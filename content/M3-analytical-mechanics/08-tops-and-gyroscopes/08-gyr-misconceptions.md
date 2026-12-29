@@ -9,7 +9,7 @@ The spin pushes nothing up. The table holds the top up, with a force at its tip 
 :::
 
 ::: misconception mis:gyr-same-rate (A top precesses at the same rate at every spin)
-The slow rate $mgl/(I_3\omega_3)$ falls as the spin grows, so a top that slows down goes round faster and faster. The toy gyroscope of @fig:gyr-lab-run goes round in \qty{3.55}{s} at the start of its run and in \qty{1.19}{s} at the end, as its spin falls from 80 to 25 turns a second. The rate does not depend on the tilt, to the first order, but it does depend on the spin (@eq:gyr-fast-top). A top can also precess steadily at a second, fast rate, which grows with the spin (@fig:gyr-rates).
+The slow rate $mgl/(I_3\omega_3)$ falls as the spin grows, so a top that slows down goes round faster and faster. The toy gyroscope of @fig:gyr-lab-run goes round in \qty{3.55}{s} at the start of its run and in \qty{1.19}{s} at the end, as its spin falls from 80 to 25 turns a second. The rate does not depend on the tilt, to the first order, but it does depend on the spin (@eq:gyr-fast-top, @sec:gyr-precession). A top can also precess steadily at a second, fast rate, which grows with the spin (@fig:gyr-rates).
 :::
 
 ::: misconception mis:gyr-cancels-gravity (A gyroscope cancels gravity)

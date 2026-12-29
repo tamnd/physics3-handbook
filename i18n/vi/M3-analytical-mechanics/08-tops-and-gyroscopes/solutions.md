@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/solutions.md
-source_hash: "61ca8405"
+source_hash: "0db30400"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -205,7 +205,7 @@ reviewed_by: ""
 
 (b) $s = l\sin\theta_0\,\phi = (l\beta\sin\theta_0/2a^2)(at - \sin at)$. Theo @eq:gyr-fast-nod, $x = (\Delta/2)(1 - \cos at)$ với $\Delta = \beta\sin^2\theta_0/a^2$, nên $y = l\,x/\sin\theta_0 = (l\beta\sin\theta_0/2a^2)(1 - \cos at)$. Cả hai có cùng $r$, và $(s, y) = r(at - \sin at, 1 - \cos at)$ là đường đi của một điểm trên vành một bánh xe bán kính $r$ lăn dọc theo đường tròn. Các điểm lùi nằm trên đường tròn phía trên, nơi $y = 0$.
 
-(c) $\beta = 2mgl/I_1 = \qty{523.0}{s^-2}$ và $l = \qty{3.0}{cm}$. Ở 100 vòng mỗi giây $a = \qty{251.3}{rad/s}$, nên $r/l = 523{,}0 \times 0{,}5/(2 \times 251{,}3^2) = \num{2.07e-3}$ và $r = \qty{0.062}{mm}$. Chiều cao $2r$ chia cho $l$ là độ chúc $0{,}237^\circ$. Ở 20 vòng mỗi giây $a$ bằng một phần năm giá trị ấy và $r$ lớn gấp 25 lần. Khi đó độ chúc $5{,}9^\circ$ không còn nhỏ, độ chúc chính xác là $8{,}1^\circ$, và đường cycloid chỉ là một chỉ dẫn thô cho các vòm của @fig:gyr-paths (b).
+(c) $\beta = 2mgl/I_1 = \qty{523.0}{s^-2}$ và $l = \qty{3.0}{cm}$. Ở 100 vòng mỗi giây $a = \qty{251.3}{rad/s}$, nên $r/l = 523{,}0 \times 0{,}5/(2 \times 251{,}3^2) = 2{,}07\times10^{-3}$ và $r = \qty{0.062}{mm}$. Chiều cao $2r$ chia cho $l$ là độ chúc $0{,}237^\circ$. Ở 20 vòng mỗi giây $a$ bằng một phần năm giá trị ấy và $r$ lớn gấp 25 lần. Khi đó độ chúc $5{,}9^\circ$ không còn nhỏ, độ chúc chính xác là $8{,}1^\circ$, và đường cycloid chỉ là một chỉ dẫn thô cho các vòm của @fig:gyr-paths (b).
 :::
 
 ::: answer exr:gyr-sleeping-cone
