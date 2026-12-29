@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- E4 chapter 2, "Multipoles" (en, vi) (Part of #90), the whole chapter. The opening with a disc magnet beside a phone, whose field falls as $1/r^3$, and two opposite discs, whose field falls as $1/r^4$. The expansion in $1/r$, the traceless quadrupole tensor and the shift of the origin; the electric dipole, the dipole layer and the charges of a water molecule; the quadrupole, carbon dioxide with $\Theta = -14.31 \times 10^{-40}$ C m² and the moments of nuclei; spherical moments and the rule $\ell \le 2I$; the magnetic dipole, the mean fields inside a source and the hyperfine line of hydrogen from the contact term, 1420.5 MHz against 1420.41 MHz measured; moments in fields, two disc magnets that snap together, the bulge of the Earth, the tides and the precession of the equinoxes, 50.4 arcseconds a year against 50.29 measured; a home lab with a phone magnetometer and two neodymium discs, with $m = 0.2431(15)$ A m² and the distance of the dipoles of the pair, 1.00(1) cm; misconceptions; 17 exercises with answers and full solutions, 23 figures with their Vietnamese labels, and the new refs buckingham1963, chetty2011, debye1912b, jorgensen1983, liu1999, schuler1935, schuler1935b and stone2021. The draft build counts 44 pages, so the budget of the chapter is 44 and the volume goes from 488 to 500 pages.
+
 ## [0.1.33] - 2026-12-29
 
 ### Added
