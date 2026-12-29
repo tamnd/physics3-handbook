@@ -1,0 +1,10 @@
+key: weinberg2015
+type: book
+authors: [Steven Weinberg]
+title: Lectures on Quantum Mechanics
+edition: 2
+publisher: Cambridge University Press
+year: 2015
+doi: 10.1017/CBO9781316276105
+open: false
+note: A graduate course that derives the operators of momentum, angular momentum and energy from the symmetries of space and time.
