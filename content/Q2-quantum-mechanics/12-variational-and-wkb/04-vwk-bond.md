@@ -83,7 +83,7 @@ So both answers have their place. Sharing the electron gives it more room, and t
 
 The neutral molecule $\mathrm{H_2}$ has a second electron. It can go into the same orbital $\psi_+$, if its spin is opposite. Two electrons bind better than one, although they repel each other. The bond is shorter, with $\qty{0.074}{nm}$, and it takes $\qty{4.48}{eV}$ to break it [@huber1979].
 
-::: figure fig:vwk-filling {fig=q2-12-filling width=0.9}
+::: figure fig:vwk-filling {fig=q2-12-filling width=1}
 The two orbitals of a molecule with two equal atoms, filled with one to four electrons. The arrows show the spins. An electron in the lower orbital binds, and one in the upper orbital drives the atoms apart.
 :::
 

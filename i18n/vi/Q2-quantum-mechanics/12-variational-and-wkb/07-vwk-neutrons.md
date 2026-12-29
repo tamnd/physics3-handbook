@@ -1,7 +1,7 @@
 ---
 title: Những neutron biết nảy
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/07-vwk-neutrons.md
-source_hash: "de0840c6"
+source_hash: "98e71e88"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một neutron trên một tấm gương. Đường đen là trọng lượng c�
 
 Các năng lượng này tí hon. Với mỗi micrômét, một neutron có $mg = \qty{0.103}{peV}$, nên mức thấp nhất ở $\qty{1.4}{peV}$. Đó là một phần triệu của một phần triệu electronvôn. Neutron chạm gương với tốc độ $\qty{1.6}{cm/s}$, khoảng 300 lần mỗi giây.
 
-::: note {for=why}
+::: note {for=history}
 Vì sao lại là neutron? Một electron nhẹ hơn, và lần nảy thấp nhất của nó sẽ cao $\qty{2}{mm}$. Nhưng electron có điện tích. Một điện trường $\qty{6e-11}{V/m}$ kéo nó mạnh ngang với trọng lượng của nó, và không cái hộp nào sạch điện trường đến thế. Một nguyên tử không có điện tích, nhưng nó dính vào bề mặt. Neutron không có điện tích, và hầu như không cảm thấy bề mặt trước khi chạm vào. Một vật nặng cũng không được. Các độ cao đi theo $m^{-2/3}$. Với một quả bóng 1 gam, lần nảy thấp nhất cao $\qty{2e-21}{m}$.
 :::
 

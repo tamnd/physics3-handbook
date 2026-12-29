@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/10-vwk-misconceptions.md
-source_hash: "6f87a7be"
+source_hash: "93e47452"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Năng lượng thì dễ tính. Một sai số $\delta$ trong trạng thái ch�
 :::
 
 ::: misconception mis:vwk-lucky (Nếu may mắn, lời đoán có thể nằm dưới năng lượng thật)
-Không thể. Năng lượng trung bình là trung bình của các mức thật, và không trung bình nào nằm dưới số nhỏ nhất của nó (@thm:vwk-bound). Nếu kết quả của bạn thấp hơn giá trị đo được, hãy đi tìm lỗi. Có thể một tích phân bị sai, hoặc lời đoán có một chỗ nhảy. Hoặc toán tử năng lượng còn bỏ sót điều gì đó. Khi ấy, mức thấp nhất của chính nó không phải là mức đo được.
+Không thể. Năng lượng trung bình là trung bình của các mức thật, và không trung bình nào nằm dưới số nhỏ nhất của nó (@thm:vwk-bound ở @sec:vwk-bound). Nếu kết quả của bạn thấp hơn giá trị đo được, hãy đi tìm lỗi. Có thể một tích phân bị sai, hoặc lời đoán có một chỗ nhảy. Hoặc toán tử năng lượng còn bỏ sót điều gì đó. Khi ấy, mức thấp nhất của chính nó không phải là mức đo được.
 :::
 
 ::: misconception mis:vwk-real-charge (Đối với các electron của mình, hạt nhân heli có điện tích 1,69)
