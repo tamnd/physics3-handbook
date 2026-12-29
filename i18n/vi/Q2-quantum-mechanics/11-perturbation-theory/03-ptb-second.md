@@ -1,7 +1,7 @@
 ---
 title: Bậc hai
 source: content/Q2-quantum-mechanics/11-perturbation-theory/03-ptb-second.md
-source_hash: "461ce6d3"
+source_hash: "cb1e8cc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Sự đẩy là qua lại. Mức 2 làm mức 1 dời đi bao nhiêu thì mức 
 Với mức thấp nhất, $E_1^{(2)} \le 0$, dù số hạng nhỏ là gì.
 :::
 
-Với các mức khác, cả hai chiều đều có thể xảy ra. Trong hộp có bậc, mức 2 có tổng $+\frac{3}{64}V^2/E_1$. Mức 1 đẩy nó từ dưới lên mạnh hơn các mức trên đẩy nó xuống. Vì vậy lời đoán trong @ex:ptb-step quá cao với mức này và quá thấp với mức kia.
+Với các mức khác, cả hai chiều đều có thể xảy ra. Trong hộp có bậc, mức 2 có tổng $+\frac{3}{64}V^2/E_1$. Mức 1 đẩy nó từ dưới lên mạnh hơn các mức trên đẩy nó xuống. Vì vậy lời đoán trong @ex:ptb-step quá cao với mức 1 và quá thấp với mức 2.
 
 Bạn thử được quy tắc này trên một bài toán chỉ có hai trạng thái, nơi ta biết đáp số chính xác. Cho hai mức là 0 và $D$, và cho số hạng nhỏ nối hai trạng thái bằng số thực $W$. Bảng số là
 $$ \begin{pmatrix} 0 & W \\ W & D \end{pmatrix} , \qquad E_\pm = \frac D2 \pm \sqrt{\frac{D^2}{4} + W^2} . $$ {#eq:ptb-two-levels}

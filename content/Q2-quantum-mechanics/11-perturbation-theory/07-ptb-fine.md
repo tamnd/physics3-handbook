@@ -83,7 +83,7 @@ Find the shifts of 2s and 2p. Here $\alpha^2E_\mathrm{R}/n^3 = \qty{90.5}{\micro
 :::
 
 ::: figure fig:ptb-fine-tree {fig=q2-11-fine-tree width=1 interactive=ptb-fine}
-The levels $n = 1$, 2 and 3 of hydrogen after each step of the theory. From left to right: Chapter 8, with the speed, with the coupling and the blur. Each level has its own scale. The number of states is written at each line. On the web page you switch the steps on and off, and the lines move onto the measured ones.
+The levels $n = 1$, 2 and 3 of hydrogen after each step of the theory. From left to right: Chapter 8, with the speed, with the coupling and the blur. Each level has its own scale. The number of states is written at each level. On the web page you switch the steps on and off, and the levels move onto the measured ones.
 :::
 
 So the energy depends on $n$ and $j$ only. The states 2s and 2p that shared a level in Chapter 8 still do, if they have the same $j$. This is why the red line looks double. Its two strong parts end on $2\mathrm{p}_{3/2}$ and on $2\mathrm{p}_{1/2}$.
@@ -92,7 +92,7 @@ So the energy depends on $n$ and $j$ only. The states 2s and 2p that shared a le
 The seven parts of the red line of hydrogen. (a) The steps between the levels, drawn as arrows. A step changes $l$ by 1 and $j$ by 0 or 1. (b) The parts at their wavelengths. The height shows the strength. The curve is the sum when each part is as broad as in a lamp at room temperature.
 :::
 
-Look back at the size. The fine structure is smaller than the levels by the factor $\alpha^2 = 5 \times 10^{-5}$. This is where $\alpha$ got its name. Sommerfeld found the same formula in 1916 from ellipses and relativity, without any spin [@sommerfeld1916]. He knew neither the waves nor the spin, and it was a lucky hit. And it is not the end. In 1947 Willis Lamb and Robert Retherford found that $2\mathrm{s}_{1/2}$ lies about $\qty{1}{GHz}$ above $2\mathrm{p}_{1/2}$ [@lamb1947]. Today's value is $\qty{1.058}{GHz}$. You will see this in the lab. It needs a theory in which the electric field itself obeys quantum mechanics, and that is Volume Q4.
+Look back at the size. The fine structure is only about $\alpha^2 = 5 \times 10^{-5}$ times the energy of the levels. This is where $\alpha$ got its name. Sommerfeld found the same formula in 1916 from ellipses and relativity, without any spin [@sommerfeld1916]. He knew neither the waves nor the spin, and it was a lucky hit. And it is not the end. In 1947 Willis Lamb and Robert Retherford found that $2\mathrm{s}_{1/2}$ lies about $\qty{1}{GHz}$ above $2\mathrm{p}_{1/2}$ [@lamb1947]. Today's value is $\qty{1.058}{GHz}$. You will see this in the lab. It needs a theory in which the electric field itself obeys quantum mechanics, and that is Volume Q4.
 
 ::: check chk:ptb-fine
 1. Which values of $j$ does an electron with $l = 3$ have? How many states belong to each value? Test the sum.
