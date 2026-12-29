@@ -58,7 +58,7 @@ A simple rule describes nearly the whole order: the level with the smaller sum $
 $$ 1\mathrm{s},\ 2\mathrm{s},\ 2\mathrm{p},\ 3\mathrm{s},\ 3\mathrm{p},\ 4\mathrm{s},\ 3\mathrm{d},\ 4\mathrm{p},\ 5\mathrm{s},\ 4\mathrm{d},\ 5\mathrm{p},\ 6\mathrm{s},\ 4\mathrm{f},\ 5\mathrm{d},\ 6\mathrm{p},\ 7\mathrm{s},\ 5\mathrm{f},\ 6\mathrm{d} . $$ {#eq:idp-filling}
 
 ::: figure fig:idp-filling {fig=q2-10-filling width=0.8 interactive=idp-fill}
-The rule for the order of filling. Each cell is a level with its number of places for electrons. Follow the arrows from the top, one after the other. In the moving figure you add the electrons one at a time.
+The rule for the order of filling. Each cell is a level with its number of places for electrons. Follow the arrows from the top, one after the other. In the moving figure you add the electrons one at a time, and you can give them another spin.
 :::
 
 The rule is not a law. Among the first 108 elements 20 have another ground state. Chromium has $3\mathrm{d}^5\,4\mathrm{s}$ in place of $3\mathrm{d}^4\,4\mathrm{s}^2$, and copper has $3\mathrm{d}^{10}\,4\mathrm{s}$ in place of $3\mathrm{d}^9\,4\mathrm{s}^2$. Two levels that lie so close can change places for a small gain in the repulsion. Then only a measurement or a precise calculation can tell the order.
