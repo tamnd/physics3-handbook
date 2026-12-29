@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Thuật toán Metropolis-Hastings
 
 ::: exercise exr:mcm-predict-check {level=1 kind=context}
-Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trong các chuỗi của @fig:mcm-traces, một chuỗi chấp nhận 92,7 phần trăm và một chuỗi khác chấp nhận 21,4 phần trăm. Chuỗi nào nhảy xa hơn tính theo bình phương trung bình, và xa hơn bao nhiêu lần? (b) Xem ô (b) của @fig:mcm-burnin. Năm mươi điểm đầu tiên của mỗi chuỗi có phải là một mẫu của hậu nghiệm không? (c) Trong bảng của @sec:mcm-ensemble, bước nhảy của $j_0$ thay đổi thế nào khi bước vượt quá 0,4 lần bước đầy đủ? Loại bước nào sẽ hợp với thung lũng?
+Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trong các chuỗi của @fig:mcm-traces, một chuỗi chấp nhận 92,7 phần trăm và một chuỗi khác chấp nhận 21,4 phần trăm. Chuỗi nào nhảy xa hơn tính theo bình phương trung bình, và xa gấp bao nhiêu lần? (b) Xem ô (b) của @fig:mcm-burnin. Năm mươi điểm đầu tiên của mỗi chuỗi có phải là một mẫu của hậu nghiệm không? (c) Trong bảng của @sec:mcm-ensemble, bước nhảy của $j_0$ thay đổi thế nào khi bước vượt quá 0,4 lần bước đầy đủ? Loại bước nào sẽ hợp với thung lũng?
 :::
 
 ::: exercise exr:mcm-first-steps {level=1 kind=computation}
@@ -29,7 +29,7 @@ Một chuỗi có hai trạng thái với phân bố đích $(\pi_1, \pi_2)$, v�
 :::
 
 ::: exercise exr:mcm-cost {level=1 kind=computation}
-Một lưới 100 ô mỗi trục cần $100^d$ lần tính cho $d$ tham số. Giả sử một chuỗi Metropolis cần $50\,000\, d$ bước cho cùng hậu nghiệm ấy, mỗi bước một lần tính. (a) Với $d = 2$, cách nào rẻ hơn, và rẻ hơn bao nhiêu lần? (b) Từ $d$ bằng bao nhiêu thì chuỗi rẻ hơn? (c) Với $d = 20$, ở mức một micrô giây cho mỗi lần tính, mỗi cách mất bao lâu?
+Một lưới 100 ô mỗi trục cần $100^d$ lần tính cho $d$ tham số. Giả sử một chuỗi Metropolis cần $50\,000\, d$ bước cho cùng hậu nghiệm ấy, mỗi bước một lần tính. (a) Với $d = 2$, cách nào rẻ hơn, và chi phí của nó bằng mấy phần của cách kia? (b) Từ $d$ bằng bao nhiêu thì chuỗi rẻ hơn? (c) Với $d = 20$, ở mức một micrô giây cho mỗi lần tính, mỗi cách mất bao lâu?
 :::
 
 ## Điều chỉnh một chuỗi
