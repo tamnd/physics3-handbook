@@ -1,7 +1,7 @@
 ---
 title: Các hạt đồng nhất
 source: content/Q2-quantum-mechanics/10-identical-particles/index.md
-source_hash: "63ddacca"
+source_hash: "4a8f7085"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Vậy có điều gì đó không cho electron cuối cùng của natri vào cá
 
 Mục 1 hỏi: hai hạt không có nhãn nghĩa là gì? Khi hoán đổi hai hạt như thế, trạng thái của chúng chỉ có thể đổi dấu, không thể đổi gì khác (@sec:idp-no-labels). Mục 2 cho thấy cả hai dấu đều có trong tự nhiên, và chúng chia mọi hạt thành hai họ (@sec:idp-two-signs). Ở Mục 3, dấu trừ không cho hai electron ở cùng một trạng thái, và một cái hộp được lấp đầy từ dưới lên (@sec:idp-pauli). Mục 4 xét các cặp hạt. Có những hạt ở gần nhau thường xuyên hơn mức ngẫu nhiên, có những hạt lại ít hơn, mà không lực nào gây ra điều đó. Các nguyên tử heli đang rơi cho thấy cả hai trường hợp (@sec:idp-bunching).
 
-Những mục sau đó chuyển sang nguyên tử thật. Nguyên tử heli có hai electron, và các mức của nó gồm hai loại dường như không biết gì về nhau. Khi có nhiều electron hơn, mỗi electron chuyển động trong trường trung bình của tất cả các electron khác, và trường này làm thay đổi thứ tự các mức. Khi ấy bạn đọc được bảng các nguyên tố theo từng hàng, với các hàng dài 2, 8, 8 và 18. Một mẩu kim loại là một cái hộp chứa một biển electron, và một ngôi sao đã cháy hết đứng vững được nhờ một biển như thế. Trong bài thực hành, bạn tự tìm ra các lớp electron trong một bảng số đo.
+Phần còn lại của chương chuyển sang nguyên tử thật. Nguyên tử heli có hai electron, và các mức của nó gồm hai loại dường như không biết gì về nhau (@sec:idp-helium). Khi có nhiều electron hơn, mỗi electron chuyển động trong trường trung bình của tất cả các electron khác, và trường này làm thay đổi thứ tự các mức (@sec:idp-screening). Khi ấy bạn đọc được bảng các nguyên tố theo từng hàng, với các hàng dài 2, 8, 8 và 18 (@sec:idp-periodic-table). Một mẩu kim loại là một cái hộp chứa một biển electron, và một ngôi sao đã cháy hết đứng vững được nhờ một biển như thế (@sec:idp-sea). Trong bài thực hành, bạn tự tìm ra các lớp electron trong một bảng số đo (@lab:idp-ionization).
 
 ## Mục tiêu
 

@@ -1,0 +1,12 @@
+key: mandelberg1962
+type: article
+authors: [Hirsch I. Mandelberg, Louis Witten]
+title: "Experimental Verification of the Relativistic Doppler Effect"
+journal: Journal of the Optical Society of America
+volume: 52
+number: 5
+year: 1962
+pages: "529"
+doi: 10.1364/JOSA.52.000529
+open: false
+note: A beam of radiating hydrogen atoms up to 2.8e8 cm/s is seen from the incoming and the outgoing directions at once, and the mean of the two wavelengths gives the quadratic shift. Written as a power of the factor (1 - v^2/c^2), the shift gives the exponent 0.498 +- 0.025, against 1/2. R1 Chapter 10.

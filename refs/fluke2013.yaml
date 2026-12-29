@@ -1,0 +1,12 @@
+key: fluke2013
+type: report
+authors: [Fluke Corporation]
+last_names: [Fluke]
+title: "59 MAX/59 MAX+ Infrared Thermometer: Users Manual"
+publisher: Fluke Corporation
+year: 2013
+number: PN 4311999
+url: https://assets.testequity.com/te1/Documents/pdf/59Max-um.pdf
+accessed: 2026-12-29
+open: true
+note: "The manual of a common infrared thermometer: a range of -30 to 350 °C (500 °C for the 59 MAX+); an accuracy of 3 °C below -10 °C, given for an instrument at 23 ± 2 °C; a spectral response of 8 to 14 µm; an emissivity setting from 0.10 to 1.00, 0.95 by default; a distance to spot of 8:1 at 90 percent of the energy; use between 0 and 50 °C and 10 to 90 percent humidity without condensation; a laser of Class II. B2 Chapter 3 takes the thermometer of its sky lab to be of this kind."

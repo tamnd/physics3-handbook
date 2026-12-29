@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/10-light-and-doppler/exercises.md
-source_hash: "0342d0d5"
+source_hash: "28f4820c"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,4 +46,38 @@ Một con tàu chuyển động với tốc độ $0{,}5c$ qua một trường s
 
 ::: exercise exr:dop-cone-energy {level=3 kind=computation}
 Một nguồn chuyển động với $\gamma = 10$ và phát ánh sáng đều theo mọi hướng trong hệ quy chiếu của nó. (a) Tìm $\beta$ và nửa góc của hình nón đèn pha. (b) Tìm năng lượng của một photon trong phòng thí nghiệm, tính theo đơn vị năng lượng của nó trong hệ quy chiếu của nguồn, với $\theta' = 0$, $90°$ và $180°$. (c) Có một tia giữ nguyên năng lượng. Tìm góc của nó trong hệ quy chiếu của nguồn và trong phòng thí nghiệm, rồi so sánh góc thứ hai với @eq:dop-no-shift.
+:::
+
+## Ives và Stilwell
+
+::: exercise exr:dop-is-h3 {level=1 kind=computation}
+Trên tấm phim của @ex:dop-hbeta, các ion $\mathrm{H_3^+}$ có cùng năng lượng với các ion $\mathrm{H_2^+}$, những ion mà các nguyên tử của chúng chuyển động với $\beta = 3{,}806 \times 10^{-3}$. (a) Tìm tốc độ của các nguyên tử sinh ra từ $\mathrm{H_3^+}$. (b) Tìm độ dịch bậc nhất $\beta\lambda_0$ của H-bêta, \qty{486.1}{nm}, và độ dịch của trung bình hai vạch. (c) Ives và Stilwell đo được \qty{2.15}{pm} với các nguyên tử này. Giá trị đó bằng bao nhiêu phần của dự đoán?
+:::
+
+::: exercise exr:dop-ring-lasers {level=2 kind=computation}
+Trong vòng lưu trữ của @sec:dop-ives-stilwell, khi đứng yên hai vạch của các ion $^7\mathrm{Li}^+$ có $\nu_1 = \qty{546455143.0}{MHz}$ và $\nu_2 = \qty{546474960.7}{MHz}$. Các ion hấp thụ laser chiếu cùng chiều ở $\nu_\mathrm{p} = \qty{777210326.98}{MHz}$ và laser chiếu ngược chiều ở $\nu_\mathrm{a} = \qty{384225534.98}{MHz}$ [@botermann2014]. (a) Chứng minh rằng $\nu_\mathrm{p}\nu_2/(\nu_\mathrm{a}\nu_1) = (1 + \beta)/(1 - \beta)$, và tìm $\beta$. (b) Tìm bước sóng của hai laser. (c) Tính $\sqrt{\nu_\mathrm{a}\nu_\mathrm{p}/(\nu_1\nu_2)} - 1$, và so sánh với sai số $2{,}3 \times 10^{-9}$.
+:::
+
+## Dịch chuyển đỏ và các tia vật chất
+
+::: exercise exr:dop-z-large {level=1 kind=computation}
+Hai quasar có $z = 2$ và $z = 6$. (a) Tìm các tốc độ mà @eq:dop-z-beta cho. (b) Vì sao đó không phải là các tốc độ mà các quasar lùi xa chúng ta?
+:::
+
+::: exercise exr:dop-jet-five {level=2 kind=computation}
+Một khối khí trong một tia vật chất trông như đi ngang bầu trời với tốc độ $5c$. (a) Tìm giá trị nhỏ nhất mà $\gamma$ của nó có thể có, và góc lớn nhất giữa chuyển động của nó và đường thẳng hướng về chúng ta. (b) Cho khối khí có $\beta = 0{,}99$. Tìm hai góc mà ở đó nó trông như chuyển động với tốc độ $5c$, và góc mà ở đó tốc độ biểu kiến của nó lớn nhất.
+:::
+
+::: exercise exr:dop-jet-clock {level=3 kind=derivation}
+Một khối khí trong một tia vật chất mang theo một đồng hồ, đồng hồ này kêu một tiếng tích tắc sau mỗi thời gian riêng $\tau$. (a) Chứng minh rằng các tiếng tích tắc tới chúng ta cách nhau $\tau/D$, với $D$ là hệ số Doppler của @eq:dop-angle. (b) Khối khí của @ex:dop-jet già đi một năm. Chúng ta nhìn nó già đi trong bao lâu? (c) Trả lời cùng câu hỏi đó cho khối khí của tia lùi xa.
+:::
+
+## Bài thực hành
+
+::: exercise exr:dop-gnss-drift {level=1 kind=computation}
+Đồng hồ của một điện thoại chạy nhanh 0,8 phần triệu. (a) Điều đó làm mỗi tốc độ trong bản ghi thay đổi bao nhiêu, tính bằng mét trên giây? (b) Nó làm mỗi độ dịch Doppler ở \qty{1575.42}{MHz} thay đổi bao nhiêu? (c) So sánh cả hai với @ex:dop-gps-shift.
+:::
+
+::: exercise exr:dop-gnss-elevation {level=2 kind=computation}
+Một vệ tinh GPS đi qua ngay trên đầu, trên một Trái Đất không quay, với các số liệu của @ex:dop-gps-shift. (a) Chứng minh rằng góc $\varphi$ ở tâm giữa bạn và vệ tinh, khi vệ tinh ở độ cao $e$ so với chân trời, thỏa mãn $\varphi = 90° - e - \arcsin(R\cos e/a)$. (b) Tìm tốc độ thay đổi khoảng cách và độ dịch Doppler ở $e = 45°$, với $\dot\rho = vR\sin\varphi/\rho$. (c) Tìm chúng ở $e = 90°$.
 :::
