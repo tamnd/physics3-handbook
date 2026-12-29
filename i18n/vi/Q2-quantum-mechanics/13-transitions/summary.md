@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/13-transitions/summary.md
-source_hash: "e45c74c6"
+source_hash: "65cb7dbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ reviewed_by: ""
 | $W$ | số hạng của cú đẩy $W\cos\omega t$ trong bảng số | @sec:tdp-rabi |
 | $\theta$ | góc của một xung | @sec:tdp-pulses |
 | $T$ | khoảng chờ giữa hai xung | @sec:tdp-pulses |
-| $\hat{H}'(t)$ | toán tử năng lượng của cú đẩy | @sec:tdp-first-order |
+| $\hat{H}'$ | toán tử năng lượng của cú đẩy | @sec:tdp-first-order |
 | $\tau$ | độ dài của một cú đẩy; thời gian sống | @sec:tdp-first-order, @sec:tdp-decay |
 | $w$ | liên kết với một trạng thái cuối | @sec:tdp-golden-rule |
 | $\varepsilon$ | khoảng cách giữa các mức cuối | @sec:tdp-golden-rule |

@@ -33,7 +33,7 @@ title: Summary
 | $W$ | entry of a push $W\cos\omega t$ | @sec:tdp-rabi |
 | $\theta$ | angle of a pulse | @sec:tdp-pulses |
 | $T$ | wait between two pulses | @sec:tdp-pulses |
-| $\hat{H}'(t)$ | energy operator of the push | @sec:tdp-first-order |
+| $\hat{H}'$ | energy operator of the push | @sec:tdp-first-order |
 | $\tau$ | length of a push; lifetime | @sec:tdp-first-order, @sec:tdp-decay |
 | $w$ | coupling to one final state | @sec:tdp-golden-rule |
 | $\varepsilon$ | distance of the final levels | @sec:tdp-golden-rule |

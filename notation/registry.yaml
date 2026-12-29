@@ -11259,6 +11259,10 @@ symbols:
     meaning: 'the small term'
     concept: perturbation-theory
     volume: Q2
+    local:
+      # Q2 chapter 13, Time-dependent perturbation theory
+      - scope: Q2/13-transitions
+        meaning: 'the energy operator of the push'
   - latex: 'E_n^{(0)}'
     macro: 'E_n^{(0)}'
     meaning: 'the level $n$ without the small term'
