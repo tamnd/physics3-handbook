@@ -1,0 +1,128 @@
+# S15, chapter 12, fig:amo-kepler (04-amo-earth.md, Kepler's second law, eq:amo-kepler v1 r1 = v2 r2). A planet goes
+# counterclockwise round the Sun on an ellipse, with the Sun at a focus. The reader sets the eccentricity e (0 to 0.80;
+# the still figs/S15/s15-12-kepler.py has 0.5, the Earth 0.0167) and the time t as a fraction of the period T.
+# The place of the planet comes from Kepler's equation, E - e sin E = 2 pi t/T, by Newton's method (as kepler_pos()
+# of _s15_12b.py). The areas are computed, not drawn by eye: each is the sum of 240 thin triangles from the Sun to
+# places of the planet at equal steps of time across a twelfth of the period, given as a share of the area pi a b of
+# the ellipse. A is the twelfth with the planet at its middle, A1 the twelfth round the nearest point, A2 the twelfth
+# round the furthest point; all three are 100/12 = 8.33 % at every setting, which the checks assert. Distances and
+# speeds are in units of r1 and v1, those at the nearest point. q = r2/r1 = (1 + e)/(1 - e), p = v1/v2 = q, and
+# v2 r2 = v1 r1 (eq:amo-kepler); v r_perp, with r_perp the lever arm of the velocity about the Sun, is v1 r1 at every
+# place, because L stays the same. At the start (e = 0.5, t = 0) the drawing is the still: the furthest point is
+# three times as far from the Sun as the nearest, and the planet moves three times as fast at the nearest point.
+inputs:
+  - key: e
+    label:
+      en: "Eccentricity of the orbit, <var>e</var> (0 for a circle; 0.0167 for the Earth)"
+      vi: "Tâm sai của quỹ đạo, <var>e</var> (0 là đường tròn; Trái Đất có 0,0167)"
+    min: 0
+    max: 0.8
+    step: 0.01
+    start: 0.5
+  - key: t
+    label:
+      en: "Time, as a fraction of the period, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, tính theo phần của chu kì, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.005
+    start: 0
+readout:
+  - key: rr
+    label:
+      en: "Distance from the Sun, <var>r</var>/<var>r</var><sub>1</sub>"
+      vi: "Khoảng cách tới Mặt Trời, <var>r</var>/<var>r</var><sub>1</sub>"
+    unit: ""
+    digits: 2
+  - key: vv
+    label:
+      en: "Speed, <var>v</var>/<var>v</var><sub>1</sub>"
+      vi: "Tốc độ, <var>v</var>/<var>v</var><sub>1</sub>"
+    unit: ""
+    digits: 2
+  - key: q
+    label:
+      en: "Furthest distance over nearest distance, <var>r</var><sub>2</sub>/<var>r</var><sub>1</sub>"
+      vi: "Tỉ số khoảng cách xa nhất và gần nhất, <var>r</var><sub>2</sub>/<var>r</var><sub>1</sub>"
+    unit: ""
+    digits: 2
+  - key: p
+    label:
+      en: "Speed at the nearest point over speed at the furthest point, <var>v</var><sub>1</sub>/<var>v</var><sub>2</sub>"
+      vi: "Tỉ số tốc độ ở điểm gần nhất và ở điểm xa nhất, <var>v</var><sub>1</sub>/<var>v</var><sub>2</sub>"
+    unit: ""
+    digits: 2
+  - key: P2
+    label:
+      en: "<var>v</var><sub>2</sub><var>r</var><sub>2</sub>/(<var>v</var><sub>1</sub><var>r</var><sub>1</sub>)"
+      vi: "<var>v</var><sub>2</sub><var>r</var><sub>2</sub>/(<var>v</var><sub>1</sub><var>r</var><sub>1</sub>)"
+    unit: ""
+    digits: 3
+  - key: h
+    label:
+      en: "<var>v</var><var>r</var><sub>⊥</sub>/(<var>v</var><sub>1</sub><var>r</var><sub>1</sub>), with <var>r</var><sub>⊥</sub> the lever arm of the velocity about the Sun"
+      vi: "<var>v</var><var>r</var><sub>⊥</sub>/(<var>v</var><sub>1</sub><var>r</var><sub>1</sub>), với <var>r</var><sub>⊥</sub> là cánh tay đòn của vận tốc đối với Mặt Trời"
+    unit: ""
+    digits: 3
+  - key: A
+    label:
+      en: "Area swept in the twelfth of the period round the planet, share of the ellipse"
+      vi: "Diện tích quét trong phần mười hai chu kì quanh vị trí hành tinh, so với diện tích elip"
+    unit: "%"
+    digits: 2
+  - key: A1
+    label:
+      en: "Area swept in the twelfth of the period round the nearest point, share of the ellipse"
+      vi: "Diện tích quét trong phần mười hai chu kì quanh điểm gần nhất, so với diện tích elip"
+    unit: "%"
+    digits: 2
+  - key: A2
+    label:
+      en: "Area swept in the twelfth of the period round the furthest point, share of the ellipse"
+      vi: "Diện tích quét trong phần mười hai chu kì quanh điểm xa nhất, so với diện tích elip"
+    unit: "%"
+    digits: 2
+# The say tells three cases apart: a circle (e = 0), the planet on the half of the orbit nearer the Sun (r less than
+# half the long axis), and on the half further from the Sun. Every number in a say is a value of the model.
+say:
+  circle:
+    en: "The orbit is a circle, so r stays {rr} r₁ and v stays {vv} v₁: the planet moves at the same speed all the way round. The pull of the Sun has no torque about the Sun, so L stays the same. In each twelfth of the period, the line from the Sun sweeps {A} % of the circle."
+    vi: "Quỹ đạo là đường tròn, nên r luôn bằng {rr} r₁ và v luôn bằng {vv} v₁: hành tinh chuyển động với tốc độ như nhau trên cả vòng. Lực hút của Mặt Trời không có mômen lực đối với Mặt Trời, nên L không đổi. Trong mỗi phần mười hai chu kì, đường nối Mặt Trời với hành tinh quét {A} % diện tích hình tròn."
+  near:
+    en: "The planet is on the half of the orbit nearer the Sun, at r = {rr} r₁, with the speed v = {vv} v₁. The furthest point is {q} times as far from the Sun as the nearest. So the planet moves {p} times as fast at the nearest point. The pull of the Sun has no torque about the Sun, so L stays the same. The line from the Sun therefore sweeps equal areas in equal times, {A} % of the ellipse in each twelfth of the period."
+    vi: "Hành tinh đang ở nửa quỹ đạo gần Mặt Trời hơn, tại r = {rr} r₁, với tốc độ v = {vv} v₁. Điểm xa nhất cách Mặt Trời gấp {q} lần điểm gần nhất. Vì thế ở điểm gần nhất, hành tinh chuyển động nhanh gấp {p} lần ở điểm xa nhất. Lực hút của Mặt Trời không có mômen lực đối với Mặt Trời, nên L không đổi. Do đó đường nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau, {A} % diện tích elip trong mỗi phần mười hai chu kì."
+  far:
+    en: "The planet is on the half of the orbit further from the Sun, at r = {rr} r₁. It moves more slowly than at the nearest point, v = {vv} v₁. The furthest point is {q} times as far from the Sun as the nearest. So the planet moves {p} times as fast at the nearest point. The pull of the Sun has no torque about the Sun, so L stays the same. The line from the Sun therefore sweeps equal areas in equal times, {A} % of the ellipse in each twelfth of the period."
+    vi: "Hành tinh đang ở nửa quỹ đạo xa Mặt Trời hơn, tại r = {rr} r₁. Hành tinh chuyển động chậm hơn ở điểm gần nhất, v = {vv} v₁. Điểm xa nhất cách Mặt Trời gấp {q} lần điểm gần nhất. Vì thế ở điểm gần nhất, hành tinh chuyển động nhanh gấp {p} lần ở điểm xa nhất. Lực hút của Mặt Trời không có mômen lực đối với Mặt Trời, nên L không đổi. Do đó đường nối Mặt Trời với hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau, {A} % diện tích elip trong mỗi phần mười hai chu kì."
+checks:
+  # the start, the still: the planet at the nearest point; r2 = 3 r1 and v1 = 3 v2 (04: a third as far, three times as
+  # fast); the three swept areas agree, 8.33 % of the ellipse each
+  - in: {}
+    out: {rr: 1.0, vv: 1.0, q: 3.0, p: 3.0, P2: 1.0, h: 1.0, A: 8.333286360885015, A1: 8.333286360885015, A2: 8.333331364620665, say: near}
+  # the furthest point: a third of the speed at three times the distance, the same area
+  - in: {t: 0.5}
+    out: {rr: 3.0, vv: 0.3333333333333333, h: 1.0, A: 8.333331364620665, A1: 8.333286360885015, A2: 8.333331364620665, say: far}
+  # in between: v r_perp stays v1 r1, the area round the planet stays 8.33 %
+  - in: {t: 0.25}
+    out: {rr: 2.435130859036709, vv: 0.462825451734968, h: 1.0, A: 8.333329596187838, say: far}
+  - in: {t: 0.2}
+    out: {rr: 2.1770078456935678, vv: 0.5283257464743523, h: 1.0, A: 8.333328038656788, say: far}
+  - in: {t: 1}
+    out: {rr: 1.0, vv: 1.0, A: 8.333286360885015, say: near}
+  # a circle: the same distance and speed everywhere, the same areas
+  - in: {e: 0}
+    out: {rr: 1.0, vv: 1.0, q: 1.0, p: 1.0, P2: 1.0, h: 1.0, A: 8.333326722713823, A1: 8.333326722713823, A2: 8.333326722713819, say: circle}
+  - in: {e: 0, t: 0.75}
+    out: {rr: 1.0, vv: 1.0, h: 1.0, A1: 8.333326722713823, A2: 8.333326722713819, say: circle}
+  # the most eccentric orbit: r2 = 9 r1, v1 = 9 v2, and still equal areas
+  - in: {e: 0.8}
+    out: {rr: 1.0, vv: 1.0, q: 9.000000000000002, p: 9.000000000000002, P2: 1.0, A: 8.333022264690417, A1: 8.333022264690417, A2: 8.333332194461834, say: near}
+  - in: {e: 0.8, t: 0.5}
+    out: {rr: 9.000000000000002, vv: 0.11111111111111109, h: 1.0, A2: 8.333332194461834, say: far}
+  - in: {e: 0.8, t: 0.1}
+    out: {rr: 4.395680709818818, vv: 0.37638049649997657, h: 1.0, A: 8.333321541820805, say: near}
+  - in: {e: 0.8, t: 0.9}
+    out: {rr: 4.39568070981882, vv: 0.37638049649997635, h: 1.0, A: 8.333321541820796, say: near}
+  # just off a circle, the switch point of the say
+  - in: {e: 0.01, t: 0.5}
+    out: {rr: 1.02020202020202, vv: 0.9801980198019803, A: 8.333326915003038, A1: 8.333326522758266, say: far}

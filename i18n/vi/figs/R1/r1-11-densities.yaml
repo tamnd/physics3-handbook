@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-11-densities.py in Vietnamese.
+'ions': 'ion'
+'electrons': 'electron'
+'sum': 'tổng'
+? 'A graph of the charge on each length of the wire, in units of lambda, against the speed u of the charge divided by c, from -0.9 to 0.9 across and from -3 to 3 up. The upper curve, for the ions, is 1 at the middle and rises to 2.3 at both ends. The lower curve, for the electrons, is -1 at the middle and falls to -2.7 at the right end and to -1.9 at the left end. The accent curve, their sum, passes through 0 at the middle, rises to 0.4 at the left end and falls to -0.4 at the right end.'
+: 'Một đồ thị của điện tích trên mỗi đơn vị dài của dây, theo đơn vị lambda, theo tốc độ u của điện tích chia cho c, từ âm 0,9 tới 0,9 theo chiều ngang và từ âm 3 tới 3 theo chiều đứng. Đường cong phía trên, của các ion, bằng 1 ở giữa và tăng tới 2,3 ở cả hai đầu. Đường cong phía dưới, của các electron, bằng âm 1 ở giữa, giảm tới âm 2,7 ở đầu bên phải và tới âm 1,9 ở đầu bên trái. Đường cong màu nhấn, tổng của chúng, đi qua 0 ở giữa, tăng tới 0,4 ở đầu bên trái và giảm tới âm 0,4 ở đầu bên phải.'
