@@ -1,7 +1,7 @@
 ---
 title: Đọc quá khứ
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/index.md
-source_hash: "5b4ad428"
+source_hash: "98f20438"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các góc ấy không đứng yên. Hoàng kinh của mọi ngôi sao tăng kho�
 
 Làm sao một nhà thiên văn cẩn thận lại cho vị trí ứng với một thời điểm mà các con số không mang? Câu hỏi này đã cũ: năm 1915, Peters và Knobel đã dẫn các câu trả lời của Bode và của Delambre [@peters1915, p. 15]. Những câu trả lời ấy dạy ta nhiều điều về cách đọc mọi tư liệu cũ. Một con số trong một cuốn sách cũ đã qua tay nhiều người trước khi đến với ta. Nó được đo bằng một dụng cụ, ghi theo một cách viết số, được người chép sách chép lại, được dịch, được in và được biên tập. Mỗi bước đều có thể làm nó thay đổi. Và tác giả có những lí do riêng, là những lí do hợp lí vào thời của họ.
 
-Mục 1 theo cuốn Almagest từ tay Ptolemy đến trang sách trước mắt bạn, và chỉ ra các sai sót đã len vào dọc đường ra sao (@sec:rdp-sources). Mục 2 đọc một dòng của danh mục và làm lại phép đo của chính Ptolemy cho ngôi sao Regulus (@sec:rdp-old-table). Mục 3 định niên đại danh mục từ các con số của nó và kiểm tra hai cách hiểu kết quả (@sec:rdp-dating). Mục 4 đọc các đơn vị cũ và hỏi chữ số cuối của một bảng số chính xác đến đâu. Mục 5 hỏi làm sao hiểu người xưa qua chính những lí do của họ. Trong bài thực hành ở Mục 6, bạn đo góc giữa hai ngôi sao bằng một cây thước và một tấm bìa, và Mục 7 liệt kê sáu quan niệm sai.
+Mục 1 theo cuốn Almagest từ tay Ptolemy đến trang sách trước mắt bạn, và chỉ ra các sai sót đã len vào dọc đường ra sao (@sec:rdp-sources). Mục 2 đọc một dòng của danh mục và làm lại phép đo của chính Ptolemy cho ngôi sao Regulus (@sec:rdp-old-table). Mục 3 định niên đại danh mục từ các con số của nó và kiểm tra hai cách hiểu kết quả (@sec:rdp-dating). Mục 4 đọc các đơn vị cũ và hỏi chữ số cuối của một bảng số chính xác đến đâu (@sec:rdp-old-numbers). Mục 5 hỏi làm sao hiểu người xưa qua chính những lí do của họ (@sec:rdp-people). Trong bài thực hành ở Mục 6, bạn đo góc giữa hai ngôi sao bằng một cây gậy, một thước dây và hai tấm bìa (@sec:rdp-cross-staff-lab), và Mục 7 liệt kê sáu quan niệm sai (@sec:rdp-misconceptions).
 
 ## Mục tiêu
 

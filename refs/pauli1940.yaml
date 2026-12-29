@@ -1,0 +1,13 @@
+key: pauli1940
+type: article
+authors: [Wolfgang Pauli]
+title: "The Connection Between Spin and Statistics"
+journal: Physical Review
+volume: 58
+number: 8
+year: 1940
+pages: "716-722"
+doi: 10.1103/PhysRev.58.716
+accessed: 2026-12-29
+open: false
+note: "Derives from relativity and quantum fields that particles with a half-whole spin are fermions and particles with a whole spin are bosons."

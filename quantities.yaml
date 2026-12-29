@@ -9021,6 +9021,41 @@
   dim: M L^2 T^-3 I^-1
   unit: V
   home: E2/05-operational-amplifiers
+- symbol: 'L'
+  name: loop gain, the gain once round a loop
+  dim: 1
+  unit: 1
+  home: E2/06-feedback-and-stability
+- symbol: '\varphi_\mathrm{m}'
+  name: phase margin of a loop
+  dim: 1
+  unit: rad
+  home: E2/06-feedback-and-stability
+- symbol: 'f_\mathrm{x}'
+  name: crossing frequency of a loop gain
+  dim: T^-1
+  unit: Hz
+  home: E2/06-feedback-and-stability
+- symbol: 'C_\mathrm{d}'
+  name: capacitance of a photodiode
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: E2/06-feedback-and-stability
+- symbol: 'f_0'
+  name: frequency of an oscillator
+  dim: T^-1
+  unit: Hz
+  home: E2/06-feedback-and-stability
+- symbol: 'K'
+  name: gain of the amplifier of an oscillator
+  dim: 1
+  unit: 1
+  home: E2/06-feedback-and-stability
+- symbol: '\tau'
+  name: delay once round a loop
+  dim: T
+  unit: s
+  home: E2/06-feedback-and-stability
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T

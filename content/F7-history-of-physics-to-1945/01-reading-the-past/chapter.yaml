@@ -1,7 +1,7 @@
 title: Reading the past
-budget: 36
-concepts: [primary-source, secondary-source, critical-edition, ecliptic-longitude, star-catalogue, catalogue-epoch, dating-by-precession]
-figures: [f7-01-opening, f7-01-chain, f7-01-numerals, f7-01-signs, f7-01-sphere, f7-01-regulus-chain, f7-01-regulus-time, f7-01-stars, f7-01-readings]
+budget: 42  # the draft build of part 2 counted 42 pages (#390)
+concepts: [primary-source, secondary-source, critical-edition, ecliptic-longitude, star-catalogue, catalogue-epoch, dating-by-precession, old-unit, whig-history, anachronism]
+figures: [f7-01-opening, f7-01-chain, f7-01-numerals, f7-01-signs, f7-01-sphere, f7-01-regulus-chain, f7-01-regulus-time, f7-01-stars, f7-01-readings, f7-01-units, f7-01-rotation, f7-01-cross-staff, f7-01-lab-results, f7-01-exr-toise, f7-01-exr-thermometers, f7-01-exr-cube, f7-01-exr-calendar, f7-01-exr-stone, f7-01-exr-tilt]
 sims: []
 data: [almagest-stars]
-sources: [ptolemy1998, ptolemy1816, peters1915, hoffleit1991, capitaine2003, meeus1998]
+sources: [ptolemy1998, ptolemy1816, peters1915, hoffleit1991, capitaine2003, meeus1998, delambre1810, butterfield1931]
