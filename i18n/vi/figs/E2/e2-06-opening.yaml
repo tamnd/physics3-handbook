@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-06-opening.py in Vietnamese.
+'A drawing of a loop. On the left a microphone faces right; on the right a loudspeaker faces left, towards it. Under them a wire runs from the microphone to an amplifier, a triangle marked gain, in the middle, and on to the speaker. Between the speaker and the microphone, at their height, curved sound fronts travel to the left, with an arrow over them marked sound, 1.0 metre in 2.9 milliseconds. An arrow under the wires is marked signal, at once. Together the wire and the air make a closed loop.': 'Hình vẽ một vòng. Bên trái là một micrô quay sang phải; bên phải là một loa quay sang trái, về phía micrô. Phía dưới, một dây đi từ micrô tới một bộ khuếch đại ở giữa, một hình tam giác ghi hệ số khuếch đại, rồi tới loa. Giữa loa và micrô, ngang tầm chúng, các mặt sóng âm cong truyền sang trái, phía trên có một mũi tên ghi âm thanh, 1,0 mét trong 2,9 mili giây. Một mũi tên dưới dây ghi tín hiệu, tức thì. Dây và không khí cùng nhau tạo thành một vòng kín.'
+'gain': 'hệ số khuếch đại'
+'$\mathrm{signal,\ at\ once}$': '$\text{tín hiệu, tức thì}$'
+'$\mathrm{sound},\ 1.0\ \mathrm{m\ in}\ 2.9\ \mathrm{ms}$': '$\text{âm thanh: }1.0\ \mathrm{m}\ \text{trong}\ 2.9\ \mathrm{ms}$'
+'microphone': 'micrô'
+'speaker': 'loa'

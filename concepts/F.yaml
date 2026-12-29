@@ -1514,6 +1514,28 @@
     vi: định niên đại bằng tuế sai
   home: F7/01-reading-the-past/03-rdp-dating
   prerequisites: [catalogue-epoch, ecliptic-longitude]
+- id: old-unit
+  term:
+    en: old unit
+    vi: đơn vị đo cổ
+  forms:
+    en: [old units]
+  home: F7/01-reading-the-past/04-rdp-old-numbers
+  prerequisites: [primary-source]
+- id: whig-history
+  term:
+    en: Whig history
+    vi: lối viết sử kiểu Whig
+  home: F7/01-reading-the-past/05-rdp-people
+  prerequisites: [primary-source]
+- id: anachronism
+  term:
+    en: anachronism
+    vi: lỗi lệch thời đại
+  forms:
+    en: [anachronisms]
+  home: F7/01-reading-the-past/05-rdp-people
+  prerequisites: []
 - id: marginalisation
   term:
     en: marginalisation
@@ -1528,3 +1550,33 @@
     en: [credible intervals]
   home: F6/04-bayesian-inference/05-bay-intervals
   prerequisites: [posterior-distribution, likelihood-interval]
+- id: markov-chain-monte-carlo
+  term:
+    en: Markov chain Monte Carlo
+    vi: Monte Carlo chuỗi Markov
+  forms:
+    en: [MCMC]
+  home: F6/05-markov-chain-monte-carlo/01-mcm-metropolis-hastings
+  prerequisites: [posterior-distribution]
+- id: metropolis-hastings-algorithm
+  term:
+    en: Metropolis-Hastings algorithm
+    vi: thuật toán Metropolis-Hastings
+  forms:
+    en: [Metropolis algorithm]
+  home: F6/05-markov-chain-monte-carlo/01-mcm-metropolis-hastings
+  prerequisites: [markov-chain-monte-carlo]
+- id: burn-in
+  term:
+    en: burn-in
+    vi: giai đoạn khởi động
+  home: F6/05-markov-chain-monte-carlo/02-mcm-tuning
+  prerequisites: [markov-chain-monte-carlo]
+- id: ensemble-sampler
+  term:
+    en: ensemble sampler
+    vi: bộ lấy mẫu tập hợp
+  forms:
+    en: [ensemble samplers]
+  home: F6/05-markov-chain-monte-carlo/03-mcm-ensemble
+  prerequisites: [metropolis-hastings-algorithm]

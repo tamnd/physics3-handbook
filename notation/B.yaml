@@ -488,7 +488,7 @@ symbols:
   - latex: '\lambda_\mathrm{c}'
     macro: ""
     meaning: climate feedback parameter, the change of the outgoing flux per kelvin, in W/(m^2 K)
-    concept: ""
+    concept: climate-feedback-parameter
     volume: B2/02-the-earths-energy-balance
     local: false
   - latex: '\tau'
@@ -519,6 +519,60 @@ symbols:
     macro: ""
     meaning: temperature of a layer of air in the layer model, in K
     concept: layer-model
+    volume: B2/03-the-greenhouse-effect
+    local: true
+  - latex: 'z_\mathrm{e}'
+    macro: ""
+    meaning: emission height, the mean height from which the infrared leaves to space, in km
+    concept: emission-height
+    volume: B2/03-the-greenhouse-effect
+    local: false
+  - latex: '\Delta F'
+    macro: ""
+    meaning: radiative forcing, the change of the net flow of energy in at the top of the air, in W/m^2
+    concept: radiative-forcing
+    volume: B2/03-the-greenhouse-effect
+    local: false
+  - latex: 'C'
+    macro: ""
+    meaning: amount of carbon dioxide in dry air, in micromol/mol
+    concept: ""
+    volume: B2/03-the-greenhouse-effect
+    local: true
+  - latex: 'C_0'
+    macro: ""
+    meaning: amount of carbon dioxide in dry air before 1750, in micromol/mol
+    concept: ""
+    volume: B2/03-the-greenhouse-effect
+    local: true
+  - latex: '\lambda_\mathrm{P}'
+    macro: ""
+    meaning: Planck response, the rise of the infrared to space per kelvin, in W/(m^2 K)
+    concept: planck-response
+    volume: B2/03-the-greenhouse-effect
+    local: false
+  - latex: '\Delta T_\infty'
+    macro: ""
+    meaning: warming of the mean surface once the planet is back in balance, in K
+    concept: equilibrium-climate-sensitivity
+    volume: B2/03-the-greenhouse-effect
+    local: false
+  - latex: '\kappa_\mathrm{o}'
+    macro: ""
+    meaning: heat taken up by the deep ocean per kelvin of warming of the surface, in W/(m^2 K)
+    concept: ""
+    volume: B2/03-the-greenhouse-effect
+    local: true
+  - latex: 't_\text{F}'
+    macro: ""
+    meaning: share of the flux in the window from 8 to 14 micrometres that a clear sky lets through
+    concept: ""
+    volume: B2/03-the-greenhouse-effect
+    local: true
+  - latex: 'F_\text{down}'
+    macro: ""
+    meaning: infrared that a clear sky sends down onto the ground, in W/m^2
+    concept: ""
     volume: B2/03-the-greenhouse-effect
     local: true
   - latex: 'x'

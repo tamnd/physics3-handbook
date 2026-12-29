@@ -1,0 +1,11 @@
+key: etheridge2001
+type: report
+authors: [David M. Etheridge, L. Paul Steele, Ray L. Langenfelds, Roger J. Francey, Jean-Marc Barnola, Vin I. Morgan]
+title: Law Dome Atmospheric CO2 Data
+publisher: "IGBP PAGES/World Data Center for Paleoclimatology, NOAA/NGDC Paleoclimatology Program, Boulder"
+year: 2001
+number: Data Contribution Series 2001-083
+url: https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/law/law_co2.txt
+accessed: 2026-12-29
+open: true
+note: "The data of Etheridge and others (1996) as kept by the NOAA paleoclimate archive: 84 samples of the air of the Law Dome cores, with the age of the air from 1006 to 1978 and the carbon dioxide in micromol/mol, with an uncertainty of 1.2 micromol/mol. B2 Chapter 3 draws them in the figure of the ice cores, from the extract of the data set keeling-curve."
