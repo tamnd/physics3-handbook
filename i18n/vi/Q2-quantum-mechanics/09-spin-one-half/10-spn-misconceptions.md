@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/09-spin-one-half/10-spn-misconceptions.md
-source_hash: "c3b03ce2"
+source_hash: "8dee33d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,11 +13,11 @@ Một quả bóng có thể quay nhanh hơn, chậm hơn hoặc không quay. Spi
 :::
 
 ::: misconception mis:spn-no-side (Spin dọc theo $z$ không có phần nào dọc theo $x$)
-Giá trị trung bình dọc theo $x$ bằng không, như với một mũi tên. Nhưng một mũi tên dọc theo $z$ sẽ cho giá trị không ở mỗi lần đo dọc theo $x$. Spin thì mỗi lần cho $+\frac12\hbar$ hoặc $-\frac12\hbar$, và không bao giờ cho số không (@ex:spn-spread).
+Giá trị trung bình dọc theo $x$ bằng không, như với một mũi tên. Nhưng một mũi tên dọc theo $z$ sẽ cho giá trị không ở mỗi lần đo dọc theo $x$. Spin thì mỗi lần cho $+\frac12\hbar$ hoặc $-\frac12\hbar$, và không bao giờ cho số không (@sec:spn-pauli, @ex:spn-spread).
 :::
 
 ::: misconception mis:spn-already-there (Một spin dọc theo $x$ thật ra lúc nào cũng đã hướng lên hoặc xuống dọc theo $z$)
-Nếu thế, một chùm ở trạng thái $\lvert{+x}\rangle$ sẽ là một hỗn hợp gồm những nguyên tử ở $\lvert{+z}\rangle$ và những nguyên tử ở $\lvert{-z}\rangle$. Trong nam châm dọc theo $x$, hỗn hợp như vậy cho một nửa và một nửa. Còn chùm này thì lần nào cũng cho $+\frac12\hbar$ ở đó. Hai chùm nhập lại cũng nói lên điều ấy (@tbl:spn-joined).
+Nếu thế, một chùm ở trạng thái $\lvert{+x}\rangle$ sẽ là một hỗn hợp gồm những nguyên tử ở $\lvert{+z}\rangle$ và những nguyên tử ở $\lvert{-z}\rangle$. Trong nam châm dọc theo $x$, hỗn hợp như vậy cho một nửa và một nửa. Còn chùm này thì lần nào cũng cho $+\frac12\hbar$ ở đó. Hai chùm nhập lại cũng nói lên điều ấy (@sec:spn-filters, @tbl:spn-joined).
 :::
 
 ::: misconception mis:spn-sign-hidden (Dấu trừ sau một vòng quay không bao giờ thấy được)
