@@ -27,7 +27,7 @@ ALT = ("The power two thirds of the rate against the height of the slit from 0 t
 @figure("q2-12-counts-read", size=(FULL, 3.0), alt=ALT)
 def read(c):
     f = ph.Frame(c, (0, 31), (-2, 18), box=(0, 0, 9.4, 4.8))
-    f.axes(r"h\;(\mu\mathrm{m})", "N^{2/3}", "", "", xticks=range(0, 31, 5), yticks=(0, 5, 10, 15), over=(0.25, 0.2), xat=0)
+    f.axes(r"h\;(\mu\mathrm{m})", "N^{2/3}", "", "", xticks=range(0, 31, 5), yticks=(0, 5, 10, 15), over=(0.25, 0.2))
     c.segment(f(0, 0), f(31, GREY * 31), color="muted", width=style.CURVE)
     c.segment(f(X, 0), f(31, B * (31 - X)), color="accent", width=style.CURVE)
     for h, y, e in PTS:

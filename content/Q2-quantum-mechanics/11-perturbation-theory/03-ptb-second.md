@@ -81,7 +81,7 @@ $$ \alpha_\mathrm{pol} = 2e^2\sum_m\frac{|\langle m\rvert z\lvert1\mathrm{s}\ran
 
 *The truth.* The exact sum gives $4.5 \times 4\pi\varepsilon_0a_0^3 = \qty{7.42e-41}{C.m^2/V}$. You find it in @exr:ptb-exact-cloud.
 
-*Numbers.* A strong field in the laboratory is $\qty{e7}{V/m}$. It lowers the ground state by $\qty{23}{neV}$. The cloud moves by $\alpha_\mathrm{pol}\mathcal{E}/e = \qty{4.6e-15}{m}$. This is the size of a nucleus, and one part in 11 000 of the size of the atom.
+*Numbers.* A strong field in the laboratory is $\qty{1.0e7}{V/m}$. It lowers the ground state by $\qty{23}{neV}$. The cloud moves by $\alpha_\mathrm{pol}\mathcal{E}/e = \qty{4.6e-15}{m}$. This is the size of a nucleus, and one part in 11 000 of the size of the atom.
 :::
 
 The polarizability has the size of a volume, apart from the factor $4\pi\varepsilon_0$. A large atom is soft, a small one is hard. This little number decides why light travels more slowly in glass, and why two neutral atoms attract each other.

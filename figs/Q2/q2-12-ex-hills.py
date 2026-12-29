@@ -22,7 +22,7 @@ ALT = ("Three hills, all 3 electronvolts high, with a red line at 1 electronvolt
 @figure("q2-12-ex-hills", size=(FULL, 1.9), alt=ALT)
 def hills(c):
     for i, (name, pts) in enumerate(HILLS):
-        f = ph.Frame(c, (-0.4, 1.6), (0, 3.3), box=(4.3 * i, 0, 4.3 * i + 2.9, 2.5))
+        f = ph.Frame(c, (-0.4, 1.6), (0, 3.3), box=(4.4 * i, 0, 4.4 * i + 2.7, 2.5))
         f.axes("x", "U", "nm", "eV", xticks=(0, 0.4, 0.8, 1.2), yticks=range(4), over=(0.15, 0.1))
         c.region([f(*p) for p in pts], color="ink", k=0.85)
         c.path([f(-0.4, 0), *(f(*p) for p in pts), f(1.6, 0)], color="ink", width=style.CURVE)

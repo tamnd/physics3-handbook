@@ -1,7 +1,7 @@
 ---
 title: Một cú đẩy có nhịp
 source: content/Q2-quantum-mechanics/13-transitions/02-tdp-rabi.md
-source_hash: "d437260c"
+source_hash: "c9060117"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Trạng thái qua lại giữa hai mức với tần số góc $\Omega$, chừng
 ::: example ex:tdp-proton (Lật một proton)
 Một proton ở trong từ trường $\qty{1.00}{T}$. Một từ trường $\qty{10}{\micro T}$ quay với tần số đúng. (a) Lật proton mất bao lâu? (b) Điều gì xảy ra nếu tần số sai $\qty{426}{Hz}$? (c) Nếu nó sai $\qty{4}{kHz}$ thì sao?
 
-*(a)* Proton có $\gamma/2\pi = \qty{42.58}{MHz/T}$ (@tbl:spn-gamma). Vậy $\Omega/2\pi = \qty{42.58}{MHz/T} \times \qty{e-5}{T} = \qty{426}{Hz}$. Nửa chu kì của nó là $1/(2 \times \qty{426}{Hz}) = \qty{1.17}{ms}$. Trong thời gian ấy, mũi tên chạy 50 000 vòng quanh từ trường mạnh.
+*(a)* Proton có $\gamma/2\pi = \qty{42.58}{MHz/T}$ (@tbl:spn-gamma). Vậy $\Omega/2\pi = \qty{42.58}{MHz/T} \times \qty{1.0e-5}{T} = \qty{426}{Hz}$. Nửa chu kì của nó là $1/(2 \times \qty{426}{Hz}) = \qty{1.17}{ms}$. Trong thời gian ấy, mũi tên chạy 50 000 vòng quanh từ trường mạnh.
 
 *(b)* Bây giờ $\delta = \Omega$. Phân số đứng trước là $\frac12$. Proton không bao giờ đi quá nửa đường.
 

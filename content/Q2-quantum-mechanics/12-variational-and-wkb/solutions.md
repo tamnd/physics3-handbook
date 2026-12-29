@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:vwk-wkb
 1. The momentum is twice as large. So the wavelength is half as long, and the density is half as high.
-2. Away from the turning points the wavelength stays near $\qty{e-32}{m}$ along a path of centimetres. So the left side of @eq:vwk-slow is tiny there. The marble moves as the old mechanics says.
+2. Away from the turning points the wavelength stays near $10^{-32}\ \unit{m}$ along a path of centimetres. So the left side of @eq:vwk-slow is tiny there. The marble moves as the old mechanics says.
 3. The derivation left out $A''$, and with it every reflection. A slow change sends a little wave back from each place, but these waves have all possible phases and cancel each other.
 :::
 

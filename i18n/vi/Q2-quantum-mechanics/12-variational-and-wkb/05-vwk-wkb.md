@@ -1,7 +1,7 @@
 ---
 title: Một sóng có bước sóng thay đổi chậm
 source: content/Q2-quantum-mechanics/12-variational-and-wkb/05-vwk-wkb.md
-source_hash: "b622bba0"
+source_hash: "25b6e1de"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,6 @@ Một sóng chạy lên một sườn dốc đều và quay lại ở $x_2$. Đe
 
 ::: check chk:vwk-wkb
 1. Một electron chạy qua một thung lũng nông. Trong thung lũng, động năng của nó lớn gấp bốn lần ở bên ngoài. Bước sóng và mật độ ở đó thay đổi thế nào?
-2. Một viên bi lăn trong một cái bát rộng. Bước sóng của nó khoảng $\qty{e-32}{m}$. @eq:vwk-slow nói gì về cái bát?
+2. Một viên bi lăn trong một cái bát rộng. Bước sóng của nó khoảng $10^{-32}\ \unit{m}$. @eq:vwk-slow nói gì về cái bát?
 3. Vì sao trong @eq:vwk-wkb không có sóng phản xạ, dù thế năng thay đổi?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Nhiều trạng thái cuối
 source: content/Q2-quantum-mechanics/13-transitions/06-tdp-golden-rule.md
-source_hash: "c60c2041"
+source_hash: "6084b460"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Phép suy ra đã dùng bậc một, và một tổng đã được thay bằng 
 ::: example ex:tdp-band (Một dải 200 mức)
 Một trạng thái nằm ở giữa một dải 200 mức cách nhau $\varepsilon = \qty{0.10}{\micro eV}$. Liên kết với mỗi mức là $w = \qty{0.050}{\micro eV}$. (a) Tìm tốc độ và thời gian sống. (b) Sau $\qty{4.0}{ns}$, có bao nhiêu mức nằm dưới cái đỉnh?
 
-*(a)* $\varrho = 1/\varepsilon = \qty{e7}{eV^{-1}}$. Vậy $\Gamma = 2\pi \times (\qty{5.0e-8}{eV})^2 \times \qty{e7}{eV^{-1}}/(\qty{6.58e-16}{eV.s}) = \qty{2.39e8}{s^{-1}}$. Thời gian sống là $1/\Gamma = \qty{4.19}{ns}$.
+*(a)* $\varrho = 1/\varepsilon = \qty{1.0e7}{eV^{-1}}$. Vậy $\Gamma = 2\pi \times (\qty{5.0e-8}{eV})^2 \times \qty{1.0e7}{eV^{-1}}/(\qty{6.58e-16}{eV.s}) = \qty{2.39e8}{s^{-1}}$. Thời gian sống là $1/\Gamma = \qty{4.19}{ns}$.
 
 *(b)* Độ rộng toàn phần của đỉnh ở nửa chiều cao vào khoảng $h/t$. Với $\qty{4.0}{ns}$, đó là $\qty{1.0}{\micro eV}$, tức là 10 mức. Một tổng theo 10 mức đã gần với một tích phân.
 :::
