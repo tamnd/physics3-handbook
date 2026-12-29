@@ -1,0 +1,14 @@
+key: babinsky2003
+type: article
+authors: [Holger Babinsky]
+title: "How do wings work?"
+journal: Physics Education
+volume: 38
+number: 6
+year: 2003
+pages: 497-503
+doi: 10.1088/0031-9120/38/6/001
+url: https://iopscience.iop.org/article/10.1088/0031-9120/38/6/001
+accessed: 2026-12-29
+open: false
+note: "A short paper for teachers from the Department of Engineering, University of Cambridge, on how a wing makes lift. It describes the popular explanation, in which the air over the longer upper surface must meet the air below at the back edge, and shows it to be false: in a smoke tunnel, the air that travels along the upper surface reaches the back edge before the air along the lower surface, and air that did arrive together would give no lift. A sail, with the same length on both sides, makes lift too. Bernoulli's equation holds only along a streamline. The flow follows the curved surface of the wing, curved streamlines need a pressure that rises away from the centre of their curve, and so the pressure above the wing is below the pressure of the air around it and the pressure below is above it. S15 Chapter 13 cites it in sec:flu-bernoulli for the false story of equal times and for the lower pressure above the wing and the higher pressure below."

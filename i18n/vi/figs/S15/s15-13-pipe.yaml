@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-13-pipe.py in Vietnamese.
+'$d_1 = 2.0\,\mathrm{cm}$': '$d_1 = 2{,}0\,\mathrm{cm}$'
+'$v_1 = 0.50\,\mathrm{m/s}$': '$v_1 = 0{,}50\,\mathrm{m/s}$'
+'$d_2 = 1.0\,\mathrm{cm}$': '$d_2 = 1{,}0\,\mathrm{cm}$'
+'$v_2 = 2.0\,\mathrm{m/s}$': '$v_2 = 2{,}0\,\mathrm{m/s}$'
+'$19\,\mathrm{cm}$': '$19\,\mathrm{cm}$'
+'A level pipe, filled with water, is wide on the left and narrows to half the width on the right. Under the wide part: d 1 equals 2.0 cm and v 1 equals 0.50 m/s. Under the narrow part: d 2 equals 1.0 cm and v 2 equals 2.0 m/s. A short arrow points right in the wide part and an arrow four times as long points right in the narrow part. An open vertical tube stands on each part. The water stands high in the tube over the wide part and lower in the tube over the narrow part; a dashed line and a double arrow mark the difference, 19 cm.': 'Một ống nằm ngang, chứa đầy nước, rộng ở bên trái và thu hẹp còn một nửa bề rộng ở bên phải. Dưới phần rộng: d 1 bằng 2,0 cm và v 1 bằng 0,50 m/s. Dưới phần hẹp: d 2 bằng 1,0 cm và v 2 bằng 2,0 m/s. Một mũi tên ngắn chỉ sang phải trong phần rộng và một mũi tên dài gấp bốn lần chỉ sang phải trong phần hẹp. Trên mỗi phần có một ống thẳng đứng hở miệng. Nước dâng cao trong ống trên phần rộng và thấp hơn trong ống trên phần hẹp; một đường nét đứt và một mũi tên hai đầu đánh dấu độ chênh, 19 cm.'
