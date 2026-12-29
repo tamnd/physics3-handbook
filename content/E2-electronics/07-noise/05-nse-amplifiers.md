@@ -41,7 +41,7 @@ The ratio $R_\mathrm{opt} = e_\mathrm{n}/i_\mathrm{n}$ is the source resistance 
 How much worse does the amplifier make the signal-to-noise ratio of its source? The source brings its own Johnson noise, and an ideal amplifier would add nothing to it. The noise figure compares the noise that comes out with the noise that went in.
 
 ::: definition def:nse-noise-figure (Noise figure)
-The *noise factor* $F$ of an amplifier driven by a source $R_\mathrm{s}$ is the ratio of the total noise at its input to the Johnson noise of the source alone, both as mean squares, with the source at the standard temperature $T_0 = \qty{290}{K}$:
+The *noise factor* $F$ of an amplifier driven by a source $R_\mathrm{s}$ is the ratio of the total noise at its input to the Johnson noise of the source by itself, both as mean squares, with the source at the standard temperature $T_0 = \qty{290}{K}$:
 $$ F = 1 + \frac{e_\mathrm{n}^2 + i_\mathrm{n}^2R_\mathrm{s}^2}{4k_\mathrm{B}T_0R_\mathrm{s}} . $$ {#eq:nse-noise-figure}
 The **noise figure** is the noise factor in decibels, $\mathrm{NF} = 10\log_{10}F$.
 :::

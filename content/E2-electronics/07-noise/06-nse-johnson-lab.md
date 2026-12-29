@@ -45,7 +45,7 @@ The amplifier of @lab:nse-johnson-kb. (a) The resistor $R$ under test, in its ba
 
 *Analysis.*
 
-1. Find the rms value of the calibration sine in the record, in units of the full scale, from the bin at $\qty{200}{Hz}$. The voltage at the input is the reading of the meter times $100/(100 + 100\,000)$, with your measured values. Their ratio $K$ turns a number of the card into a voltage at the input.
+1. Find the rms value of the calibration sine in the record, in units of the full scale, from the bin at $\qty{200}{Hz}$. The voltage at the input is the reading of the meter times $100/(100 + 100\,000)$, with your measured values. Their ratio $K$ turns a reading of the card into a voltage at the input.
 2. Let the program find the spectral density of each record, with segments of $\qty{1}{s}$ and no overlap. Multiply it by $K^2$, so that it is the density at the input, in $\mathrm{V^2/Hz}$.
 3. For each record, take the mean $\bar{S}$ over the bins of the band. Take $S_0$ as the mean of the two records of the wire.
 4. For each resistor, the excess $\bar{S} - S_0$ is its Johnson noise, times the mean of $|H|^2$ of step 5. Divide by that mean, using $C = \qty{15}{pF}$.
