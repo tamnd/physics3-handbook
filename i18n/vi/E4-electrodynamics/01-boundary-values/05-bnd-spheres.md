@@ -8,7 +8,7 @@ reviewed_by: ""
 
 F4 đã đặt một quả cầu kim loại vào điện trường đều và tìm thế của nó chỉ với một số hạng Legendre (@sec:lgd-spheres). Mục này coi kết quả đó là đã biết và hỏi xem nó cho ta biết điều gì. Quả cầu có một mômen lưỡng cực, do đó có một độ phân cực hoá, nên quả cầu là một mô hình của nguyên tử. Một nửa quả cầu đứng trên mặt phẳng nối đất là một chỗ lồi làm điện trường tăng gấp ba. Điện tích đặt thêm lên quả cầu làm dịch chuyển đường mà trên đó điện tích mặt đổi dấu. Trái Đất, cùng với lớp không khí dẫn điện ở trên cao, là một quả cầu tích điện khi trời quang.
 
-## Quả cầu trong một đoạn văn
+## Nhắc lại quả cầu trong điện trường
 
 Một quả cầu bán kính $a$, cô lập và trung hoà, nằm trong điện trường $E_0$ dọc theo trục $z$. Bên ngoài quả cầu, thế bằng
 $$ V = -E_0\left(r - \frac{a^3}{r^2}\right)\cos\theta $$
@@ -20,7 +20,7 @@ Số hạng thứ hai của thế là trường của một lưỡng cực đặ
 $$ p = 4\pi\varepsilon_0a^3E_0 = \alpha E_0 , \qquad \alpha = 4\pi\varepsilon_0a^3 = 3\varepsilon_0\,\frac{4\pi a^3}{3} . $$ {#eq:bnd-polarizability}
 Hệ số $\alpha$ biến một điện trường thành một lưỡng cực gọi là [độ phân cực hoá]{.idx}. Với quả cầu kim loại, nó bằng $3\varepsilon_0$ nhân với thể tích. Điện tích cảm ứng nằm trên mặt, nhưng nhìn từ bên ngoài, ở mọi khoảng cách, nó giống hệt một lưỡng cực có mômen như trên đặt ở tâm.
 
-[Độ phân cực hoá của nguyên tử]{.idx key="polarizability" sub="of an atom"} cũng được viết theo cách ấy, bằng $4\pi\varepsilon_0$ nhân với một thể tích. Với hiđrô, thể tích đó là $4{,}5\,a_0^3 = \qty{0.667e-30}{m^3}$, trong đó $a_0$ là bán kính Bohr [@griffiths2017, Table 4.1]. Một quả cầu kim loại có cùng độ phân cực hoá sẽ có bán kính $4{,}5^{1/3}a_0 = \qty{0.087}{nm}$, cỡ 1,65 lần bán kính Bohr. Mô hình này thô, vì êlectron của nguyên tử là một đám mây chứ không phải điện tích tự do nằm trên một mặt. Dù vậy nó cho đúng cỡ độ lớn, và nó giải thích vì sao các nguyên tử lớn dễ bị phân cực: độ phân cực hoá của xesi gần gấp 90 lần của hiđrô. Chương 3 xây dựng sự phân cực của vật chất từ những lưỡng cực cảm ứng này.
+[Độ phân cực hoá của nguyên tử]{.idx key="polarizability" sub="of an atom"} cũng được viết theo cách ấy, bằng $4\pi\varepsilon_0$ nhân với một thể tích. Với hiđrô, thể tích đó là $4{,}5\,a_0^3 = \qty{0.667e-30}{m^3}$, trong đó $a_0$ là bán kính Bohr [@griffiths2017, Table 4.1]. Một quả cầu kim loại có cùng độ phân cực hoá sẽ có bán kính $4{,}5^{1/3}a_0 = \qty{0.087}{nm}$, cỡ 1,65 lần bán kính Bohr. Mô hình này thô, vì electron của nguyên tử là một đám mây chứ không phải điện tích tự do nằm trên một mặt. Dù vậy nó cho đúng cỡ độ lớn, và nó giải thích vì sao các nguyên tử lớn dễ bị phân cực: độ phân cực hoá của xesi gần gấp 90 lần của hiđrô. Chương 3 xây dựng sự phân cực của vật chất từ những lưỡng cực cảm ứng này.
 
 ## Một chỗ lồi trên mặt phẳng nối đất
 
@@ -61,7 +61,7 @@ $$ H = \frac{\qty{250}{kV}}{\qty{130}{V/m}} = \qty{1.9}{km} . $$
 
 Một điện trường giảm theo độ cao cần có điện tích trong không khí. Trong phương trình Poisson cho điện trường thẳng đứng, $\mathrm{d}E_z/\mathrm{d}z = \rho/\varepsilon_0$, với $E_z = -E_0e^{-z/H}$ là điện trường hướng xuống, mật độ điện tích bằng
 $$ \rho(z) = \frac{\varepsilon_0E_0}{H}\,e^{-z/H} . $$ {#eq:bnd-air-charge}
-Nó dương và nhỏ, \qty{6.0e-13}{C/m^3} ở mặt đất: trong mỗi xentimét khối, số iôn dương chỉ nhiều hơn số iôn âm cỡ bốn hạt. Cả cột không khí phía trên một mét vuông chứa $\varepsilon_0E_0$, bằng độ lớn điện tích trên mặt đất bên dưới nó. Nhìn từ rất cao, Trái Đất cùng lớp không khí của nó là trung hoà. Lớp không khí trên cao, ở \qty{250}{kV}, hầu như không mang phần điện tích cân bằng nào.
+Nó dương và nhỏ, \qty{6.0e-13}{C/m^3} ở mặt đất: trong mỗi xentimét khối, số ion dương chỉ nhiều hơn số ion âm cỡ bốn hạt. Cả cột không khí phía trên một mét vuông chứa $\varepsilon_0E_0$, bằng độ lớn điện tích trên mặt đất bên dưới nó. Nhìn từ rất cao, Trái Đất cùng lớp không khí của nó là trung hoà. Lớp không khí trên cao, ở \qty{250}{kV}, hầu như không mang phần điện tích cân bằng nào.
 
 Vì sao điện trường giảm như vậy? Không khí khi trời quang mang một dòng điện nhỏ đi xuống mặt đất, cỡ \qty{2}{pA/m^2} [@rycroft2000]. Dòng này không đổi theo thời gian, nên ở mọi độ cao nó như nhau, $J = \sigma(z)E(z)$. Nơi không khí dẫn điện tốt hơn, điện trường yếu hơn. Điện trường hàm mũ là điện trường ứng với độ dẫn điện tăng theo $e^{z/H}$, một mô hình thô cho vài kilômét thấp nhất. Ở mặt đất,
 $$ \sigma_\mathrm{air} = \frac{J}{E_0} = \frac{\qty{2e-12}{A/m^2}}{\qty{130}{V/m}} = \qty{1.5e-14}{S/m} , \qquad \tau = \frac{\varepsilon_0}{\sigma_\mathrm{air}} = \qty{580}{s} . $$

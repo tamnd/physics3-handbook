@@ -279,7 +279,7 @@ The field of the induced charge pushes the ball neither way. The ball feels the 
 $$ F_z = \frac92\varepsilon_0E_0^2 \cdot 2\pi a^2\int_0^{\pi/2}\cos^3\theta\sin\theta\,\mathrm{d}\theta = \frac94\pi\varepsilon_0a^2E_0^2 . $$
 The pressure always pulls outward. On the lower half it pulls down by the same amount, so the two halves are pulled apart and the ball as a whole feels nothing.
 
-(c) $\tfrac94\pi \times 8.854\times 10^{-12} \times (10^{-3})^2 \times (10^5)^2\ \unit{N} = \qty{6.3e-7}{N}$. The surface tension holds the halves together along the equator with $2\pi a\gamma = 2\pi \times 10^{-3} \times 0.072\ \unit{N} = \qty{4.5e-4}{N}$, about 700 times more. The field pulls on the drop with about a thousandth of the force that holds it round. The two forces would become equal near $E_0 = \qty{2.7}{MV/m}$. A real drop gives way at a lower field, since it stretches and the field at its ends then grows, and it sprays from its points.
+(c) $\tfrac94\pi \times 8.854\times 10^{-12} \times (10^{-3})^2 \times (10^5)^2\ \unit{N} = \qty{6.3e-7}{N}$. The surface tension holds the halves together along the equator with $2\pi a\gamma = 2\pi \times 10^{-3} \times 0.072\ \unit{N} = \qty{4.5e-4}{N}$, about 700 times as large. The field pulls on the drop with about a thousandth of the force that holds it round. The two forces would become equal near $E_0 = \qty{2.7}{MV/m}$. A real drop gives way at a lower field, since it stretches and the field at its ends then grows, and it sprays from its points.
 :::
 
 ::: answer exr:bnd-carnegie-current

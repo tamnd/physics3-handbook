@@ -277,13 +277,13 @@ Vành có diện tích $2\pi a^2\sin\theta\,\mathrm{d}\theta$, và thành phần
 $$ \mathrm{d}F_z = \frac{\sigma^2}{2\varepsilon_0}\cos\theta\,2\pi a^2\sin\theta\,\mathrm{d}\theta . $$
 Trong $\sigma^2$, bình phương của số hạng thứ nhất và bình phương của số hạng thứ hai đi kèm với $\cos\theta$ và $\cos^3\theta$, nên tích phân của chúng trên quả cầu bằng không. Số hạng chéo là $2 \times Q/(4\pi a^2) \times 3\varepsilon_0E_0\cos\theta$, và với $\int_0^\pi\cos^2\theta\sin\theta\,\mathrm{d}\theta = 2/3$,
 $$ F_z = \frac{1}{2\varepsilon_0} \cdot \frac{6\varepsilon_0E_0Q}{4\pi a^2} \cdot 2\pi a^2 \cdot \frac23 = QE_0 . $$
-Điện trường của điện tích hưởng ứng không đẩy quả cầu về phía nào cả. Quả cầu chịu lực của điện trường mà nó được đặt vào, tác dụng lên điện tích của chính nó.
+Điện trường của điện tích cảm ứng không đẩy quả cầu về phía nào cả. Quả cầu chịu lực của điện trường mà nó được đặt vào, tác dụng lên điện tích của chính nó.
 
 (b) Với $Q = 0$, áp suất bằng $\tfrac92\varepsilon_0E_0^2\cos^2\theta$, và trên nửa trên
 $$ F_z = \frac92\varepsilon_0E_0^2 \cdot 2\pi a^2\int_0^{\pi/2}\cos^3\theta\sin\theta\,\mathrm{d}\theta = \frac94\pi\varepsilon_0a^2E_0^2 . $$
 Áp suất luôn kéo ra ngoài. Ở nửa dưới nó kéo xuống một lượng bằng thế, nên hai nửa bị kéo tách khỏi nhau, còn cả quả cầu không chịu lực nào.
 
-(c) $\tfrac94\pi \times 8{,}854\times 10^{-12} \times (10^{-3})^2 \times (10^5)^2\ \unit{N} = \qty{6.3e-7}{N}$. Sức căng mặt ngoài giữ hai nửa dính nhau dọc theo đường xích đạo với lực $2\pi a\gamma = 2\pi \times 10^{-3} \times 0{,}072\ \unit{N} = \qty{4.5e-4}{N}$, lớn hơn khoảng 700 lần. Điện trường kéo giọt nước với lực chỉ bằng khoảng một phần nghìn lực giữ cho nó tròn. Hai lực sẽ bằng nhau ở gần $E_0 = \qty{2.7}{MV/m}$. Một giọt nước thật vỡ ra ở điện trường thấp hơn, vì nó bị kéo dài, điện trường ở hai đầu nó khi đó tăng lên, và nó phun thành tia từ các đầu nhọn.
+(c) $\tfrac94\pi \times 8{,}854\times 10^{-12} \times (10^{-3})^2 \times (10^5)^2\ \unit{N} = \qty{6.3e-7}{N}$. Sức căng mặt ngoài giữ hai nửa dính nhau dọc theo đường xích đạo với lực $2\pi a\gamma = 2\pi \times 10^{-3} \times 0{,}072\ \unit{N} = \qty{4.5e-4}{N}$, gấp khoảng 700 lần. Điện trường kéo giọt nước với lực chỉ bằng khoảng một phần nghìn lực giữ cho nó tròn. Hai lực sẽ bằng nhau ở gần $E_0 = \qty{2.7}{MV/m}$. Một giọt nước thật vỡ ra ở điện trường thấp hơn, vì nó bị kéo dài, điện trường ở hai đầu nó khi đó tăng lên, và nó phun thành tia từ các đầu nhọn.
 :::
 
 ::: answer exr:bnd-carnegie-current
@@ -358,7 +358,7 @@ $$ |E| = \frac{2E_0R}{a_y} = \frac{(a_x + a_y)E_0}{a_y} = \Bigl(1 + \frac{a_x}{a
 :::
 
 ::: solution exr:bnd-tray-length
-(a) Các giá trị của $1/L$ là 2,78; 2,22; 1,85; 1,39 và \qty{1.11}{m^{-1}}. Một đường thẳng qua năm điểm là $-4{,}84 + 2{,}87/L$, và nó đi qua mỗi điểm với sai lệch không quá 0,05 %. Tại $1/L = 0$ nó cho $-4{,}8$ %, gần với $-4{,}5$ % khi chỉ có các thành. Hai điểm cuối cho hệ số góc 2,72 và tung độ gốc $-4{,}6$ %: các điểm hơi cong, và một khay dài vô hạn đạt tới $-4{,}5$ %.
+(a) Các giá trị của $1/L$ là 2,78; 2,22; 1,85; 1,39 và \qty{1.11}{m^{-1}}. Một đường thẳng qua năm điểm là $-4{,}84 + 2{,}87/L$, và nó đi qua mỗi điểm với sai lệch không quá 0,05 %. Tại $1/L = 0$ nó cho $-4{,}8$ %, gần với $-4{,}5$ % khi chỉ có các thành. Hai điểm cuối cho độ dốc 2,72 và tung độ gốc $-4{,}6$ %: các điểm hơi cong, và một khay dài vô hạn đạt tới $-4{,}5$ %.
 
 (b) Lon là một vật dẫn, và dòng điện dồn qua nó, nên dải có lon cho nhiều dòng điện đi qua hơn dải không có lon. Một lớp mỏng trong đó các đĩa dẫn điện chiếm một phần nhỏ $f$ của diện tích có độ dẫn điện $\sigma(1 + 2f)$; đó là quy tắc của Maxwell cho một hỗn hợp hai chiều. Một đĩa trong dải chiếm $f = A/(LW)$, nên điện dẫn tăng thêm phần $2A/(LW)$. Khi hiệu điện thế giữa hai lá nhôm được giữ cố định, dòng điện tăng thêm cùng phần đó. Mật độ dòng điện ở xa lon đặt ra điện trường $E_0$ mà lon chịu, và điện trường ở mặt lon bằng $2E_0$, nên nó cũng tăng thêm phần đó.
 
@@ -378,7 +378,7 @@ $$ |E| = \frac{2E_0R}{a_y} = \frac{(a_x + a_y)E_0}{a_y} = \Bigl(1 + \frac{a_x}{a
 $$ V(s + \delta) - V(s - \delta) = -E_0\Bigl[2\delta + a^2\Bigl(\frac{1}{s - \delta} - \frac{1}{s + \delta}\Bigr)\Bigr] = -2\delta E_0\Bigl[1 + \frac{a^2}{s^2 - \delta^2}\Bigr] . $$
 Chia cho $-2\delta$ ta được số đọc đã nêu. Điện trường tại tâm đầu dò là $E_0(1 + a^2/s^2)$, nên đầu dò đọc hơi cao.
 
-(b) Ở bên sườn lon quấn băng dính, @eq:bnd-cyl-insulator cho $V = -E_0x(1 + a^2/(x^2 + y^2))$. Với hai ghim tại $(\pm\delta, s)$, ở cả hai kim $x^2 + y^2 = s^2 + \delta^2$, và hiệu thế chia cho $-2\delta$ bằng $E_0[1 + a^2/(s^2 + \delta^2)]$. Điện trường tại tâm vẫn là $E_0(1 + a^2/s^2)$, nên đầu dò đọc hơi thấp.
+(b) Ở bên sườn lon quấn băng dính, @eq:bnd-cyl-insulator cho $V = -E_0x(1 + a^2/(x^2 + y^2))$. Với hai ghim tại $(\pm\delta, s)$, ở cả hai ghim $x^2 + y^2 = s^2 + \delta^2$, và hiệu thế chia cho $-2\delta$ bằng $E_0[1 + a^2/(s^2 + \delta^2)]$. Điện trường tại tâm vẫn là $E_0(1 + a^2/s^2)$, nên đầu dò đọc hơi thấp.
 
 (c) Với $s = \qty{41.5}{mm}$, điện trường tại tâm đầu dò là $1{,}7736E_0$. Cặp ghim trên trục đọc $1 + 1332/1716 = 1{,}7764$, cao hơn 0,16 %; ở bên sườn nó đọc $1 + 1332/1729 = 1{,}7708$, thấp hơn 0,16 %. Các sai khác này nhỏ hơn độ tản mát của các số đọc trong @sec:bnd-can-lab, khoảng 0,5 %.
 
