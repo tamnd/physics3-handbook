@@ -1,7 +1,7 @@
 // Package eigen solves boundary-value and eigenvalue problems of second-order differential equations on an
 // interval: shooting with RK4 and the secant method, finite differences with a tridiagonal solver, and the
 // eigenvalues of a symmetric tridiagonal matrix by Sturm counts and bisection, with inverse iteration for the
-// vectors. It is the code of F5 Chapter 9.
+// vectors, and the fourth-order equation of a clamped beam by shooting. It is the code of F5 Chapter 9.
 package eigen
 
 import (

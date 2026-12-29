@@ -1,0 +1,5 @@
+# The labels of figs/E4/e4-02-nuclei.py in Vietnamese.
+'Three shapes drawn to the same scale, each round a dashed vertical axis with an arrow at the top for the spin. (a) An upright egg shape, taller than wide, with its half axes marked 7.69 fm up and 5.73 fm across. (b) A circle of radius 6.32 fm. (c) A flattened shape, wider than tall, with half axes 5.20 fm up and 6.97 fm across. A thin ellipse across the middle of each marks its equator.': 'Ba hình vẽ cùng một tỉ lệ, mỗi hình bao quanh một trục thẳng đứng nét đứt có mũi tên ở đầu trên chỉ spin. (a) Một hình quả trứng dựng đứng, cao hơn rộng, các bán trục ghi 7,69 fm theo phương đứng và 5,73 fm theo phương ngang. (b) Một hình tròn bán kính 6,32 fm. (c) Một hình dẹt, rộng hơn cao, các bán trục 5,20 fm theo phương đứng và 6,97 fm theo phương ngang. Một elip mảnh vắt ngang giữa mỗi hình chỉ đường xích đạo của nó.'
+'(a)~prolate, $Q > 0$': '(a)~dạng thuôn, $Q > 0$'
+'(b)~sphere, $Q = 0$': '(b)~dạng cầu, $Q = 0$'
+'(c)~oblate, $Q < 0$': '(c)~dạng dẹt, $Q < 0$'

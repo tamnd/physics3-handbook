@@ -14,7 +14,7 @@ title: Summary
 - For the mean of 15 periods the bootstrap gives 0.0134 s, against $s/\sqrt{N} = 0.0137$ s. For their median, 2.03 s, it gives 0.0238 s, and the bootstrap medians fall only on the readings. The large-sample formula gives 0.0171 s.
 - The ratio of the periods of two pendulums is $2.031 \pm 0.025$, against 2 for lengths in the ratio 4. The bootstrap error 0.0247 and the propagated 0.0253 agree to 2 percent. The percentile interval runs from 1.984 to 2.080.
 - A bootstrap error from $B$ samples has the random error $1/\sqrt{2B}$ of its value. A few hundred samples suffice for an error, and an interval needs more. No $B$ removes the uncertainty of a small sample. Resampling single points of a chain gives the naive error, and blocks of the chain must be resampled instead.
-- The jackknife leaves out one reading at a time and scales the spread of the $N$ values by $N - 1$. For the mean it gives $s/\sqrt{N}$ exactly, with no random error.
+- The jackknife leaves out one reading at a time and multiplies the variance of the $N$ values by $N - 1$. For the mean it gives $s/\sqrt{N}$ exactly, with no random error.
 - Quenouille's bias $b_\mathrm{J} = (N - 1)(\bar\theta_{(\cdot)} - \theta)$ removes the term in $1/N$. For the variance with $1/N$ it gives $s^2$ exactly. For $g = 4\pi^2 L/\bar T^2$ it gives 0.00132 m/s$^2$, the value of the second order of propagation and 1 percent of the error: $g = 9.64 \pm 0.13$ m/s$^2$.
 - For the ratio of the two periods the jackknife gives $2.0308 \pm 0.0253$, against 0.02532 from propagation.
 - The block bootstrap and the blocked jackknife resample blocks of a chain. On the AR(1) chain of 16 384 steps, blocks of 256 steps give 0.0346 and 0.0335, against the exact 0.0340.

@@ -10,7 +10,7 @@ Bootstrap rút hàng nghìn mẫu ngẫu nhiên. Một phương pháp cũ hơn c
 
 ## Bỏ ra từng số đo một
 
-Lấy $N$ số đo và một thống kê $\theta$ của chúng. Bỏ số đo $i$ ra, tính thống kê của $N - 1$ số đo còn lại, và gọi nó là $\theta_{(i)}$. Trung bình của $N$ giá trị jackknife này là $\bar\theta_{(\cdot)}$. Hai giá trị bất kì trong số đó chung nhau $N - 2$ số đo, nên chúng nằm sát nhau, sát hơn nhiều so với sai số của $\theta$. Phương pháp jackknife nhân phương sai của các giá trị ấy lên $N - 1$ lần:
+Lấy $N$ số đo và một thống kê $\theta$ của chúng. Bỏ số đo $i$ ra, tính thống kê của $N - 1$ số đo còn lại, và gọi nó là $\theta_{(i)}$. Trung bình của $N$ giá trị jackknife này là $\bar\theta_{(\cdot)}$. Hai giá trị bất kì trong số đó chung nhau $N - 2$ số đo, nên chúng nằm sát nhau, sát hơn nhiều so với sai số của $\theta$. Phương pháp jackknife nhân phương sai của các giá trị ấy với $N - 1$:
 $$ \sigma_\mathrm{J}^2 = \frac{N - 1}{N} \sum_{i=1}^{N} \left( \theta_{(i)} - \bar\theta_{(\cdot)} \right)^2 . $$ {#eq:mce-jack-error}
 Hàm này trả về các giá trị jackknife, ước lượng đã hiệu chỉnh độ chệch của phần tiếp theo, và sai số:
 

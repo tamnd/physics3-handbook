@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-02-exr-sunset.py in Vietnamese.
+'UT (h)': 'UT (h)'
+'local mean time at Padua (h)': 'giờ trung bình địa phương ở Padua (h)'
+'sunset': 'Mặt Trời lặn'
+'first hour of the night': 'giờ đầu tiên của đêm'
+'1 hour': '1 giờ'
+? 'Two horizontal time scales one above the other. The lower one is labelled UT and runs from 15 to 19 hours. The upper one is labelled local mean time at Padua and runs from 15.8 to 19.8 hours, shifted by 0.79 hour. A hollow mark on the UT scale at 15.876 hours is labelled sunset. An accent mark at 16.876 hours UT is labelled first hour of the night, with a vertical line up to the upper scale. A bracket between the two marks is labelled 1 hour.'
+: 'Hai thang thời gian nằm ngang, thang này trên thang kia. Thang dưới ghi UT và chạy từ 15 đến 19 giờ. Thang trên ghi giờ trung bình địa phương ở Padua và chạy từ 15,8 đến 19,8 giờ, dịch đi 0,79 giờ. Một dấu rỗng trên thang UT tại 15,876 giờ ghi Mặt Trời lặn. Một dấu màu nhấn tại 16,876 giờ UT ghi giờ đầu tiên của đêm, với một đường thẳng đứng lên đến thang trên. Một ngoặc giữa hai dấu ghi 1 giờ.'

@@ -1,0 +1,13 @@
+# The labels of figs/R1/r1-12-tower.py in Vietnamese.
+'(a)~the tower': '(a)~tháp'
+'(b)~the rays that pass': '(b)~các tia đi qua'
+'counter': 'máy đếm'
+'absorber': 'bộ hấp thụ'
+'loudspeaker': 'loa'
+'source': 'nguồn'
+'no gravity': 'không có hấp dẫn'
+'gravity': 'có hấp dẫn'
+'$\text{passing}$': '$\text{tia đi qua}$'
+'$22.5\ \mathrm{m}$': '$22{,}5\ \mathrm{m}$'
+? 'Two drawings side by side. The first shows a tall narrow tower. At its foot a small source sits on the cone of a loudspeaker; a dashed arrow, the gamma rays, runs up the tower to a thin absorber at the top, with a box for the counter above it. A dimension beside the tower gives 22.5 metres. The second is a graph of the fraction of rays that pass against the speed v of the source. A dashed curve dips to a minimum at v equal to 0. An accent curve of the same shape dips to its minimum a little to the right, at v equal to g h over c.'
+: 'Hai hình vẽ đặt cạnh nhau. Hình thứ nhất là một tháp cao và hẹp. Ở chân tháp, một nguồn nhỏ đặt trên màng của một chiếc loa; một mũi tên nét đứt, các tia gamma, đi lên dọc tháp tới một bộ hấp thụ mỏng ở đỉnh, phía trên có một hộp là máy đếm. Một đường ghi kích thước bên cạnh tháp cho 22,5 mét. Hình thứ hai là đồ thị của tỉ lệ tia đi qua theo tốc độ v của nguồn. Một đường cong nét đứt lõm xuống tới cực tiểu tại v bằng 0. Một đường cong màu nhấn có cùng hình dạng lõm xuống tới cực tiểu của nó lệch sang phải một chút, tại v bằng g h chia cho c.'
