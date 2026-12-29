@@ -63,3 +63,43 @@ An op-amp has a white noise of $\qty{5.0}{nV/Hz^{1/2}}$ and a $1/f$ corner at $\
 ::: exercise exr:nse-hum-loop {level=2 kind=context}
 A pair of signal wires runs apart, round a loop of $\qty{20}{cm}$ by $\qty{5}{cm}$, near a mains cable. Its field at $\qty{50}{Hz}$ has a peak of $\qty{0.5}{\mu T}$ across the loop. (a) Find the peak and the rms emf picked up. Compare it with the Johnson noise of $\qty{10}{kΩ}$ in $\qty{20}{kHz}$. (b) Twisted, the pair leaves a loop of $\qty{1}{cm^2}$ in all. Find the emf now. (c) An input of $\qty{1}{MΩ}$ has $\qty{0.1}{pF}$ of capacitance to a wire at $\qty{230}{V}$. Find the hum voltage. Does twisting help against it?
 :::
+
+## The noise of an amplifier
+
+::: exercise exr:nse-feedback-noise {level=2 kind=derivation}
+A non-inverting stage has the gain $G = 1 + R_\mathrm{f}/R_\mathrm{g}$, as in @fig:nse-amp-model (b). Ground its input, and treat the op-amp as ideal. (a) Put the Johnson noise $e_\mathrm{f}$ of $R_\mathrm{f}$ in series with it. Show that it reaches the output with a gain of 1. (b) Do the same for the noise $e_\mathrm{g}$ of $R_\mathrm{g}$, which reaches the output with the gain $R_\mathrm{f}/R_\mathrm{g}$. (c) Divide both by $G$ and add them in quadrature. Show that the sum is the Johnson noise of $R_\mathrm{f}$ and $R_\mathrm{g}$ in parallel. (d) Show that the current noise of the inverting input also meets that parallel value. Find the three densities at the input for $R_\mathrm{f} = \qty{100}{kΩ}$, $R_\mathrm{g} = \qty{1}{kΩ}$ and the OPA2134.
+:::
+
+::: exercise exr:nse-ropt-chip {level=1 kind=computation}
+A bipolar op-amp made for quiet sources has $e_\mathrm{n} = \qty{1.0}{nV/Hz^{1/2}}$ and $i_\mathrm{n} = \qty{1.5}{pA/Hz^{1/2}}$. (a) Find its best source resistance and its least noise figure. (b) Find its noise figure with sources of $\qty{200}{Ω}$ and $\qty{5}{kΩ}$. (c) Compare it with the NE5534A at $\qty{200}{Ω}$, whose noise figure is 6.8 dB there.
+:::
+
+::: exercise exr:nse-microphone {level=2 kind=context}
+A dynamic microphone has a resistance of $\qty{200}{Ω}$. (a) Find the total noise density at the input of an OPA2134 and of an NE5534A at $\qty{20}{°C}$, and the rms noise of each in $\qty{20}{kHz}$. (b) Find the two noise figures. (c) A transformer with $n$ turns on its output for each turn on its input raises the voltage of the source by $n$, and its resistance by $n^2$. Which $n$ brings the microphone to the best source of the NE5534A? What noise figure does an ideal transformer give then?
+:::
+
+::: exercise exr:nse-friis {level=2 kind=computation}
+A small amplifier at an antenna has a noise figure of 1.0 dB and a power gain of 20 dB. It drives a receiver with a noise figure of 8.0 dB. (a) Find the noise figure of the pair, using the rule of Friis. (b) Swap the two, and give the receiver a gain of 20 dB as well. Find the noise figure now. (c) Go back to the first order, with only 10 dB of gain in the first stage. What is the noise figure? What do the three numbers say about the first stage?
+:::
+
+## The two labs
+
+::: exercise exr:nse-record-length {level=1 kind=computation}
+In @lab:nse-johnson-kb each record has 60 segments of $\qty{1}{s}$, cut without a window, and the band holds 1032 bins of $\qty{1}{Hz}$. (a) How long must a record be for a band mean that scatters by 0.20 %? (b) Narrow the band to $\qty{400}{Hz}$ to $\qty{800}{Hz}$. Leaving out the bins near the hum, 344 remain. Find the scatter of a record of $\qty{60}{s}$, and the length that brings it back to 0.40 %. (c) Why does the lab not use the whole band from $\qty{20}{Hz}$ to $\qty{20}{kHz}$?
+:::
+
+::: exercise exr:nse-capacitance {level=2 kind=computation}
+A resistor $R$ at the input with a capacitance $C$ to ground makes a low-pass with $|H|^2 = 1/(1 + f^2/f_\mathrm{c}^2)$. (a) Show that the mean of $|H|^2$ from $f_1$ to $f_2$ is $f_\mathrm{c}[\arctan(f_2/f_\mathrm{c}) - \arctan(f_1/f_\mathrm{c})]/(f_2 - f_1)$. Find it for $\qty{1}{MΩ}$ and $\qty{15}{pF}$ over the band of the lab, $\qty{400}{Hz}$ to $\qty{1.6}{kHz}$. (b) Find it for $\qty{10}{MΩ}$. (c) The capacitance is known only to $\pm\qty{3}{pF}$. By how much does that move the value of $k_\mathrm{B}$ from each resistor?
+:::
+
+::: exercise exr:nse-hidden-errors {level=2 kind=context}
+The simulation behind the sample record of @lab:nse-johnson-kb holds three errors that the reader would not know. The meter reads the calibration sine 0.6 % high. The water is $\qty{0.3}{K}$ warmer than the thermometer reads. The capacitance is $\qty{17}{pF}$, which raises the slope by 0.3 % when it is put in place of 15. (a) Correct the result of $\qty{1.391e-23}{J/K}$ for each of the three in turn. (b) Compare the corrected value with the exact one. Is what remains consistent with the scatter of the slope, 0.3 %?
+:::
+
+::: exercise exr:nse-shot-load {level=2 kind=derivation}
+In @lab:nse-shot-e the photocurrent $I$ flows through the load $R_\mathrm{L}$, at a DC voltage $V = IR_\mathrm{L}$ of up to $\qty{0.50}{V}$. Take $T = \qty{294}{K}$, a floor of $\qty{88}{nV^2/Hz}$ and $\qty{40}{pF}$ at the input. (a) Show that the ratio of the shot noise to the Johnson noise of $R_\mathrm{L}$, in mean squares, is $eV/(2k_\mathrm{B}T)$, whatever $R_\mathrm{L}$ is. (b) For $R_\mathrm{L} = \qty{1}{kΩ}$, $\qty{10}{kΩ}$ and $\qty{1}{MΩ}$ at $\qty{0.50}{V}$, find the current, the shot noise as a multiple of the floor, and the corner of the low-pass. (c) Why is $\qty{10}{kΩ}$ a good choice?
+:::
+
+::: exercise exr:nse-ek-ratio {level=2 kind=computation}
+The ratio $e/k_\mathrm{B}$ of @lab:nse-shot-e needs no calibration. (a) Show that the slope of $\bar{S}$ against $V$, divided by the Johnson noise $S_\mathrm{J}$ of $R_\mathrm{L}$, is $e/(2k_\mathrm{B}T)$. Why do the factor $K$ of the card and the value of $R_\mathrm{L}$ drop out? (b) The sample record gives a slope of $\qty{3.247e-15}{V/Hz}$ and $S_\mathrm{J} = \qty{163.6}{nV^2/Hz}$ at $\qty{294.15}{K}$. Find $e/k_\mathrm{B}$. (c) The meter on DC volts reads 0.5 % high, and the thermometer $\qty{1}{K}$ low. Which way does each move the result, and by how much?
+:::

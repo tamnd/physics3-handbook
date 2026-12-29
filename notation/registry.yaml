@@ -5323,6 +5323,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the temperature at the start of the integration'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the standard temperature of a noise figure, $\qty{290}{K}$'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -9456,6 +9459,9 @@ symbols:
       # F4 chapter 9, Legendre polynomials and spherical harmonics
       - scope: F4/09-legendre
         meaning: 'the strength of the field of the Earth'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the noise factor of an amplifier'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -9605,6 +9611,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the count rate of the salt with the background'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the resistance of the source at the input of an amplifier'
   - latex: 'V_\mathrm{b}'
     macro: 'V_\mathrm{b}'
     meaning: the voltage across a lamp
@@ -9784,6 +9793,9 @@ symbols:
       # E2 Electronics, chapter 1
       - scope: E2/01-circuits-as-models
         meaning: 'the resistance of a load'
+      # E2 chapter 7, Noise
+      - scope: E2/07-noise
+        meaning: 'the load resistor of a photodiode'
   - latex: '\sigma_{M_G}'
     macro: '\sigma_{M_G}'
     meaning: 'the error of $M_G$ from the error of the parallax'
@@ -15448,6 +15460,21 @@ symbols:
     macro: 'S_\mathrm{w}'
     meaning: 'the white part of a spectral density with $1/f$ noise'
     concept: flicker-noise
+    volume: E2
+  - latex: 'e_\mathrm{n}'
+    macro: 'e_\mathrm{n}'
+    meaning: 'the voltage noise density of an amplifier, referred to its input'
+    concept: noise-figure
+    volume: E2
+  - latex: 'i_\mathrm{n}'
+    macro: 'i_\mathrm{n}'
+    meaning: 'the current noise density of an amplifier, referred to its input'
+    concept: noise-figure
+    volume: E2
+  - latex: 'R_\mathrm{opt}'
+    macro: 'R_\mathrm{opt}'
+    meaning: 'the source resistance that gives an amplifier its least noise figure, $e_\mathrm{n}/i_\mathrm{n}$'
+    concept: noise-figure
     volume: E2
   - latex: 'V_\mathrm{T+}'
     macro: 'V_\mathrm{T+}'
