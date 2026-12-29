@@ -106,18 +106,18 @@ def lab_setup(a, b):
     # (b) the calibration divider
     yt, yb = 1.1, 0.2
     ac_source(b, (0.0, yb), (0.0, yt), None)
-    b.text((0.0, yt), "card out", pos="above", size="scriptsize")
+    b.text((0.0, yt), "card out", pos="above left", size="scriptsize")
     ph.wire(b, [(0.0, yt), (0.35, yt)])
     ph.resistor(b, (0.35, yt), (1.15, yt), r"100\ \mathrm{k}\Omega", size=0.45, side=1)
     xn = 1.4
-    ph.wire(b, [(1.15, yt), (1.9, yt)])
+    ph.wire(b, [(1.15, yt), (2.15, yt)])
     ph.junction(b, (xn, yt))
     ph.resistor(b, (xn, yt), (xn, yb), r"100\ \Omega", size=0.35, side=1)
     ph.wire(b, [(-0.6, yb), (xn, yb)])
     ground(b, (0.7, yb))
-    terminal(b, (1.9, yt))
-    b.text((1.9, yt), "to input", pos="below", size="scriptsize")
-    b.label((1.9, yt), r"\approx 0.3\ \mathrm{mV}", pos="above", size="scriptsize")
+    terminal(b, (2.15, yt))
+    b.text((2.15, yt), "to input", pos="above", size="scriptsize")
+    b.label((2.15, yt), r"\approx 0.3\ \mathrm{mV}", pos="below", size="scriptsize")
     ph.wire(b, [(0.0, yt), (-0.6, yt)])
     ph.meter(b, (-0.6, yt), (-0.6, yb), "V", r=0.18)
     ph.junction(b, (0.0, yt))
