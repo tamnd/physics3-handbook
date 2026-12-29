@@ -20,7 +20,7 @@ The surface holds 90 of 100 measurements because somebody has chosen the number 
 For an s state the density is largest at the nucleus. The electron of hydrogen is inside the proton in 5 of $10^{15}$ measurements. That is little, but it shifts the levels, and with a muon the shift has measured the size of the proton. Only for $l \ge 1$ is the density at the centre zero (@sec:hyd-relatives).
 :::
 
-::: misconception mis:hyd-cross-node (In a p state the electron must cross the plane without density to get to the other half)
+::: misconception mis:hyd-cross-node (A p electron must cross the empty plane to reach the other half)
 The sentence thinks of a small ball that is always at one place. The state has both halves at once. A measurement finds the electron in one of them, and before it there was no place that the electron had to leave. The same holds for the empty sphere of 2s (@sec:hyd-radial).
 :::
 

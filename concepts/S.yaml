@@ -940,3 +940,21 @@
     vi: lăn không trượt
   home: S15/11-rolling-and-inertia/04-moi-rolling
   prerequisites: [angular-velocity-s15]
+- id: angular-momentum-s15
+  term:
+    en: angular momentum
+    vi: mômen động lượng
+  home: S15/12-spin-and-angular-momentum/01-amo-angular-momentum
+  prerequisites: [moment-of-inertia-s15, angular-velocity-s15, momentum-s15]
+- id: conservation-of-angular-momentum-s15
+  term:
+    en: conservation of angular momentum
+    vi: bảo toàn mômen động lượng
+  home: S15/12-spin-and-angular-momentum/02-amo-conservation
+  prerequisites: [angular-momentum-s15, torque-s15]
+- id: keplers-second-law-s15
+  term:
+    en: "Kepler's second law"
+    vi: định luật thứ hai của Kepler
+  home: S15/12-spin-and-angular-momentum/04-amo-earth
+  prerequisites: [conservation-of-angular-momentum-s15]
