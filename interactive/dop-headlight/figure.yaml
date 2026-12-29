@@ -1,0 +1,62 @@
+# R1, chapter 10, fig:dop-headlight. Twelve rays that a source sends 30 degrees apart in its own frame, drawn in the
+# frame in which the source moves to the right at beta c, as panel (b) of the still figure. Each ray turns by
+# eq:dop-aberration toward the motion. The two rays from 90 degrees lie at the half angle theta_h of
+# eq:dop-headlight, sin theta_h = 1/gamma, and the shaded cone between them holds the front half of the light. The
+# reader sets beta from 0 to 0.99. Below, gamma, theta_h and the factors gamma (1 + beta) and gamma (1 - beta) of the
+# energy of a photon sent straight ahead and straight back (eq:dop-angle-source). The start value is the figure: 0.8c,
+# theta_h = 36.87 degrees, the factors 3 and 1/3.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the source, <var>β</var> = <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của nguồn, <var>β</var> = <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.99
+    step: 0.01
+    start: 0.8
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 4
+  - key: thetaH
+    label:
+      en: "Half angle of the cone, <var>θ</var><sub>h</sub>"
+      vi: "Nửa góc của nón, <var>θ</var><sub>h</sub>"
+    unit: "°"
+    digits: 2
+  - key: ahead
+    label:
+      en: "Energy factor of a photon sent straight ahead, <var>γ</var>(1 + <var>β</var>)"
+      vi: "Hệ số năng lượng của photon phát thẳng về phía trước, <var>γ</var>(1 + <var>β</var>)"
+    unit: ""
+    digits: 3
+  - key: back
+    label:
+      en: "Energy factor of a photon sent straight back, <var>γ</var>(1 − <var>β</var>)"
+      vi: "Hệ số năng lượng của photon phát thẳng về phía sau, <var>γ</var>(1 − <var>β</var>)"
+    unit: ""
+    digits: 3
+say:
+  rest:
+    en: "At rest the source sends its front half of the light into the front half of space, up to 90°."
+    vi: "Khi nguồn đứng yên, nửa trước của ánh sáng đi vào nửa không gian phía trước, tới góc 90°."
+  moving:
+    en: "Half of the light now leaves within {thetaH}° of the motion, and a photon sent straight ahead has {ahead} times its energy."
+    vi: "Lúc này một nửa ánh sáng đi trong góc {thetaH}° quanh hướng chuyển động, và photon phát thẳng về phía trước có năng lượng gấp {ahead} lần."
+checks:
+  # the start, 0.8c, computed in Python: gamma = 5/3, sin theta_h = 0.6, the factors 3 and 1/3
+  - in: {}
+    out: {gamma: 1.666666666666667, thetaH: 36.86989764584401, ahead: 3.0000000000000004, back: 0.3333333333333333, say: moving}
+  # the speeds of the text: 0.6c, 0.9c and 0.99c give 53.1, 25.8 and 8.1 degrees
+  - in: {beta: 0.6}
+    out: {gamma: 1.25, thetaH: 53.13010235415599, ahead: 2.0, back: 0.5}
+  - in: {beta: 0.9}
+    out: {gamma: 2.294157338705618, thetaH: 25.841932763167126, ahead: 4.358898943540674, back: 0.22941573387056174}
+  - in: {beta: 0.99}
+    out: {gamma: 7.088812050083354, thetaH: 8.109614455994185, ahead: 14.106735979665874, back: 0.07088812050083361, say: moving}
+  # the low end: at rest, the cone is the front half of space
+  - in: {beta: 0}
+    out: {gamma: 1.0, thetaH: 90.0, ahead: 1.0, back: 1.0, say: rest}

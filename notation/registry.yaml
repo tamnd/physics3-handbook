@@ -824,6 +824,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the temperature of the wire above the room'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle between the motion of a source and the path of its light, in the frame of the receiver'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -4911,6 +4914,9 @@ symbols:
       # F4 chapter 10, Bessel functions
       - scope: F4/10-bessel
         meaning: 'the starting temperature gap, the same everywhere'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle at which the light of a moving source has no Doppler shift'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -7707,6 +7713,9 @@ symbols:
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the source of Poisson''s equation'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the frequency of light that a receiver measures'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -8860,6 +8869,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'the wavelength in vacuum'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the wavelength of light in the frame of its source'
   # A1 chapter 5, index and sections 05 and 07 (part C)
   - latex: 'v_\mathrm{E}'
     macro: 'v_\mathrm{E}'
@@ -9559,6 +9571,9 @@ symbols:
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the centre of a resonance'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the frequency of light in the frame of its source'
   - latex: '\Delta\theta'
     macro: '\Delta\theta'
     meaning: 'the full width of the pattern of a slit at half height'
@@ -10080,6 +10095,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the diffusivity $k/\rho c_p$'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the Doppler factor, the ratio $f/f_0$ of the frequency received to the frequency sent'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -11002,6 +11020,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the angle of a beam that leaves a telescope'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle between the motion of a source and the path of its light, in the frame of the source'
   - latex: '\theta_\mathrm{a}'
     macro: '\theta_\mathrm{a}'
     meaning: 'the acceptance angle of a fibre'
@@ -13163,6 +13184,11 @@ symbols:
   - latex: '\mathbf{v}_\mathrm{cm}'
     macro: '\mathbf{v}_\mathrm{cm}'
     meaning: 'the velocity of the centre-of-momentum frame of a group of particles'
+    volume: R1
+  # R1 Special Relativity, chapter 10
+  - latex: '\theta_\mathrm{h}'
+    macro: '\theta_\mathrm{h}'
+    meaning: 'the half angle of the cone into which a fast source sends the front half of its light'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
