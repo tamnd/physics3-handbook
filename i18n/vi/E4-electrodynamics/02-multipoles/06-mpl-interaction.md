@@ -1,7 +1,7 @@
 ---
 title: Các mômen trong trường
 source: content/E4-electrodynamics/02-multipoles/06-mpl-interaction.md
-source_hash: "dadaf666"
+source_hash: "a5bf5dba"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Tìm tốc độ theo @eq:mpl-precession do Mặt Trời gây ra, rồi do Mặt
 
 *Lời giải.* Với Mặt Trời,
 $$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{2.449e-12}{rad/s} . $$
-Trong một năm dài \qty{3.156e7}{s}, con số đó là \qty{7.73e-5}{rad}, tức 15,9 giây cung. Với Mặt Trăng, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, bằng 2,18 lần $n^2$. Mặt Trăng nhỏ, nhưng nó ở gần. Tốc độ do nó gây ra bằng 2,18 lần tốc độ do Mặt Trời gây ra, tức 34,7 giây cung mỗi năm. Quỹ đạo của Mặt Trăng nghiêng \qty{5.1}{°} so với quỹ đạo của Trái Đất, làm phần của nó giảm 1,2 %, và quỹ đạo ấy không hẳn là một đường tròn, làm phần ấy tăng 0,5 %, còn 34,5 giây cung. Cộng lại, hai thiên thể cho 50,4 giây cung mỗi năm.
+Trong một năm dài \qty{3.156e7}{s}, con số đó là \qty{7.73e-5}{rad}, tức 15,9 giây cung. Với Mặt Trăng, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, bằng 2,18 lần $n^2$. Mặt Trăng nhỏ, nhưng nó ở gần. Tốc độ do nó gây ra bằng 2,18 lần tốc độ do Mặt Trời gây ra, tức 34,7 giây cung mỗi năm. Quỹ đạo của Mặt Trăng nghiêng \qty{5.1}{°} so với quỹ đạo của Trái Đất, làm phần của nó giảm 1,2 %. Quỹ đạo ấy cũng hơi lệch khỏi đường tròn, làm phần ấy tăng 0,5 %, còn 34,5 giây cung. Cộng lại, hai thiên thể cho 50,4 giây cung mỗi năm.
 
 *Kiểm tra.* Tuế sai đo được là 50,29 giây cung mỗi năm [@capitaine2003], và lực kéo của các hành tinh giải thích một phần mười giây cung trong độ chênh lệch. Một vòng trọn 1 296 000 giây cung mất khoảng 25 800 năm. Hipparchus đã phát hiện sự dịch chuyển của các ngôi sao so với các điểm phân cách đây khoảng 2100 năm, một độ dịch khoảng hai độ. Ông tìm ra nó bằng cách so các vị trí ông đo với vị trí do các nhà thiên văn 150 năm trước ông ghi lại.
 :::

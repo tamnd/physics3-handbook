@@ -67,7 +67,7 @@ Find the rate of @eq:mpl-precession caused by the Sun, and then by the Moon, in 
 
 *Solution.* For the Sun,
 $$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{2.449e-12}{rad/s} . $$
-In a year of \qty{3.156e7}{s} that is \qty{7.73e-5}{rad}, or 15.9 arcseconds. For the Moon, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, which is 2.18 times $n^2$. The Moon is small, but it is close. Its rate is 2.18 times that of the Sun, 34.7 arcseconds a year. The orbit of the Moon is tilted by \qty{5.1}{°} from that of the Earth, which lowers its part by 1.2 %, and it is not quite a circle, which raises it by 0.5 %, to 34.5 arcseconds. Together they give 50.4 arcseconds a year.
+In a year of \qty{3.156e7}{s} that is \qty{7.73e-5}{rad}, or 15.9 arcseconds. For the Moon, $GM'/d^3 = \qty{8.632e-14}{s^{-2}}$, which is 2.18 times $n^2$. The Moon is small, but it is close. Its rate is 2.18 times that of the Sun, 34.7 arcseconds a year. The orbit of the Moon is tilted by \qty{5.1}{°} from that of the Earth, which lowers its part by 1.2 %. The orbit is also a little out of round, which raises it by 0.5 %, to 34.5 arcseconds. Together they give 50.4 arcseconds a year.
 
 *Check.* The measured precession is 50.29 arcseconds a year [@capitaine2003], and the pulls of the planets account for a tenth of an arcsecond of the difference. A full turn of 1 296 000 arcseconds takes about 25 800 years. Hipparchus found the shift of the stars against the equinoxes some 2100 years ago, by comparing his positions with those of astronomers 150 years before him, a shift of about two degrees.
 :::

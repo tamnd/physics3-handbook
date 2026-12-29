@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-electrodynamics/02-multipoles/solutions.md
-source_hash: "942b3bfb"
+source_hash: "426b8c50"
 translator: agent
 reviewed_by: ""
 ---
@@ -304,7 +304,7 @@ $$ \Phi = \frac{m}{4\pi}\left(\frac{z}{\lvert\mathbf{r} - \tfrac{s}{2}\hat{\math
 :::
 
 ::: solution exr:mpl-mars
-(a) $\omega = 2\pi/\qty{88643}{s} = \qty{7.088e-5}{rad/s}$, và $n = 2\pi/\qty{5.935e7}{s} = \qty{1.0586e-7}{rad/s}$. Khi đó
+(a) $\omega = 2\pi/\qty{88643}{s} = \qty{7.088e-5}{rad/s}$, và $n = 2\pi/\qty{5.935e7}{s} = \qty{1.0587e-7}{rad/s}$. Khi đó
 $$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{1.152e-12}{rad/s} , $$
 tức \qty{3.64e-5}{rad}, hay 7,5 giây cung, mỗi năm. Một vòng đầy đủ mất $1\,296\,000/7{,}5 = 173\,000$ năm. Sao Hoả không có vệ tinh lớn, nên tuế sai của nó chậm hơn của Trái Đất, dù chỗ phình của nó lớn hơn.
 

@@ -300,7 +300,7 @@ $$ \Phi = \frac{m}{4\pi}\left(\frac{z}{\lvert\mathbf{r} - \tfrac{s}{2}\hat{\math
 :::
 
 ::: solution exr:mpl-mars
-(a) $\omega = 2\pi/\qty{88643}{s} = \qty{7.088e-5}{rad/s}$, and $n = 2\pi/\qty{5.935e7}{s} = \qty{1.0586e-7}{rad/s}$. Then
+(a) $\omega = 2\pi/\qty{88643}{s} = \qty{7.088e-5}{rad/s}$, and $n = 2\pi/\qty{5.935e7}{s} = \qty{1.0587e-7}{rad/s}$. Then
 $$ \Omega_\mathrm{p} = \frac{3n^2H\cos\varepsilon}{2\omega} = \qty{1.152e-12}{rad/s} , $$
 which is \qty{3.64e-5}{rad}, or 7.5 arcseconds, a year. A full turn takes $1\,296\,000/7.5 = 173\,000$ years. Mars has no large moon, so its precession is slower than that of the Earth, though its bulge is larger.
 
