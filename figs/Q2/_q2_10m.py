@@ -5,7 +5,8 @@ field makes the cloud, so atom(Z) goes round until both agree. Units are the Boh
 given in eV. An electron must not repel itself. The exchange term of Slater with ALPHA = 1 corrects this inside the
 atom, and far outside the field is that of one charge (R. Latter, Phys. Rev. 99, 510, 1955). The radii are on a grid of
 equal steps in ln r. level(Z, n, l, charge) finds a level by counting nodes, and wave(l, e, charge) gives u with norm 1.
-charge[i] is the charge that an electron feels at R[i]. TABLE has the results for Z = 1 to 54, made by running this file.
+charge[i] is the charge that an electron feels at R[i]. SIZES has the radius where the outermost level is
+found most often and its name for Z = 1 to 54, and LEVELS has three levels, both made by running this file.
 """
 
 import csv
@@ -19,6 +20,19 @@ ALPHA = 1.0
 N, X0, X1 = 420, -8.6, math.log(120)
 H = (X1 - X0) / N
 R = [math.exp(X0 + i * H) for i in range(N + 1)]
+
+SIZES = """
+1.01:1s 0.55:1s 2.97:2s 1.97:2s 1.48:2s 1.18:2s 0.97:2s 0.86:2s 0.76:2s 0.66:2s 3.27:3s 2.46:3s 2.46:3p 2.03:3p
+1.73:3p 1.52:3p 1.38:3p 1.26:3p 4.09:4s 3.17:4s 2.97:4s 2.79:4s 2.7:4s 2.79:4s 2.46:4s 2.38:4s 2.23:4s 2.16:4s
+2.3:4s 2.03:4s 2.38:4p 2.09:4p 1.9:4p 1.73:4p 1.62:4p 1.52:4p 4.36:5s 3.49:5s 3.27:5s 3.07:5s 3.07:5s 2.97:5s 2.7:5s
+2.79:5s 2.7:5s 1.07:4d 2.54:5s 2.3:5s 2.7:5p 2.46:5p 2.23:5p 2.09:5p 1.97:5p 1.84:5p
+""".split()
+# The levels in eV from sodium (11) to vanadium (23).
+LEVELS = {
+    "3p": [-3.05, -3.55, -4.88, -6.54, -8.35, -10.29, -12.34, -14.5, -23.59, -33.78, -39.24, -44.59, -49.96],
+    "3d": [-1.52, -1.53, -1.55, -1.56, -1.56, -1.56, -1.55, -1.55, -1.8, -5.74, -7.23, -8.56, -9.79],
+    "4s": [-1.96, -2.28, -2.63, -2.9, -3.13, -3.33, -3.52, -3.7, -4.2, -5.43, -5.87, -6.23, -6.56],
+}
 
 
 def shells():
