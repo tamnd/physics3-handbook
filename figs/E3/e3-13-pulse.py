@@ -37,12 +37,12 @@ def pulse(t, w):
 
 BOX = (0.0, 0.0, 2.2, 1.6)
 
-ALT = ("Two graphs. (a) The dispersion parameter of fused silica against the wavelength from 1.0 to 1.8 micrometres."
-       " It rises from about minus 40 picoseconds per nanometre and kilometre, crosses zero at 1.273 micrometres, "
-       "reaches 21.9 at 1.55 micrometres, both marked, and 37 at 1.8. (b) A pulse 100 picoseconds long against the "
-       "time from its centre, from minus 400 to 400 picoseconds, at the start, after 50 kilometres and after 100 "
-       "kilometres. It widens to about 150 and 240 picoseconds, and its peak falls to about two thirds and to less "
-       "than half.")
+ALT = ("Two graphs. (a) The dispersion parameter of fused silica against the wavelength from 1.0 to 1.8 micrometres. "
+       "It rises from about minus 40 picoseconds per nanometre and kilometre, crosses zero at 1.273 micrometres, "
+       "reaches 21.9 at 1.55 micrometres, both marked, and 37 at 1.8. (b) The intensity of a pulse 100 picoseconds "
+       "long, relative to its peak at the start, against the time from its centre, from minus 400 to 400 picoseconds, "
+       "at the start, after 50 kilometres and after 100 kilometres. It widens to about 150 and 240 picoseconds, and "
+       "its peak falls to about two thirds and to less than half.")
 
 
 @figure("e3-13-pulse", size=(W(1.0), 2.2), panels=2, share=False, alt=ALT)
@@ -57,7 +57,7 @@ def pulse_fig(a, b):
     f.point(1.55, D1550)
     a.label(f(1.55, D1550), r"21.9", pos="below right", gap=2)
     g = ph.Frame(b, (-400, 400), (0, 1.1), box=BOX)
-    g.axes(r"t\;(\mathrm{ps})", "", xticks=[-400, -200, 0, 200, 400], yticks=[0, 0.5, 1], grid=False,
+    g.axes(r"t\;(\mathrm{ps})", r"I/I_0", xticks=[-400, -200, 0, 200, 400], yticks=[0, 0.5, 1], grid=False,
            over=(0.15, 0.1))
     styles = [("accent", style.CURVE, "solid"), ("ink", style.VECTOR, "dashed"), ("ink", style.VECTOR, "dotted")]
     names = [r"L = 0", r"50\ \mathrm{km}", r"100\ \mathrm{km}"]

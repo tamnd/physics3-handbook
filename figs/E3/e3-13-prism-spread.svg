@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.96pt" height="139.71pt" viewBox="0 0 364.96 139.71">
 <!-- figure e3-13-prism-spread from figs/E3/e3-13-prism-spread.py, function prism_spread; fig:lim-prism-spread -->
-<metadata id="m3-figure">{"name": "e3-13-prism-spread", "source": "figs/E3/e3-13-prism-spread.py", "function": "prism_spread", "labels": ["fig:lim-prism-spread"], "sha256": "89545186127af2ef8b3763f3700c05adfb55095cd6366d8538b8c8d730d8593b", "alt": "Two panels. (a) A triangular glass prism of N-BK7, apex up. A ray comes from the left, crosses the glass parallel to the base and leaves the right face as a fan of colours from red to blue, blue bent the most, with the rays of the C, d and F lines drawn and labelled; the fan is drawn ten times wider than it is. Dotted lines carry the incoming ray on and the yellow ray back until they meet inside the prism, where an arc marks the deviation of the yellow ray. (b) A graph of the spread of the blue and red rays in a prism of 60 degrees against the Abbe number, which grows to the left, for 26 glasses. It rises slowly from 0.49 degrees for N-FK51A at Abbe number 84 and 0.71 degrees for N-BK7, then steeply among the flint glasses, to 3.94 degrees for N-SF11 and almost 10 degrees for N-SF66 at Abbe number 21."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-prism-spread", "source": "figs/E3/e3-13-prism-spread.py", "function": "prism_spread", "labels": ["fig:lim-prism-spread"], "sha256": "0c1f4e7f416cc27b5cc302d4182c9c0caae434a56a5e3f72f09f4a8795727570", "alt": "Two panels. (a) A triangular glass prism of N-BK7, apex up. A ray comes from the left, crosses the glass parallel to the base and leaves the right face as a fan of colours from red to blue, blue bent the most, with the rays of the C, d and F lines drawn and labelled; the fan is drawn ten times wider than it is. Dotted lines carry the incoming ray on and the yellow ray back until they meet inside the prism, where an arc marks the deviation of the yellow ray. (b) A graph of the spread of the blue and red rays in a prism of 60 degrees against the Abbe number, which grows to the left, for 26 glasses. It rises slowly from 0.49 degrees for N-FK51A at Abbe number 84 and 0.71 degrees for N-BK7, then steeply among the flint glasses, to 3.94 degrees for N-SF11 and almost 10 degrees for N-SF66 at Abbe number 21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -342,20 +342,20 @@
 <use xlink:href="#glyph-0-4" x="251.839" y="10.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="207.679" y="96.843"/>
-<use xlink:href="#glyph-2-7" x="213.933" y="96.843"/>
-<use xlink:href="#glyph-2-2" x="216.958" y="96.843"/>
-<use xlink:href="#glyph-2-8" x="221.298" y="96.843"/>
-<use xlink:href="#glyph-2-9" x="226.997" y="96.843"/>
-<use xlink:href="#glyph-2-10" x="231.158" y="96.843"/>
-<use xlink:href="#glyph-2-11" x="235.319" y="96.843"/>
+<use xlink:href="#glyph-2-6" x="217.467" y="94.354"/>
+<use xlink:href="#glyph-2-7" x="223.721" y="94.354"/>
+<use xlink:href="#glyph-2-2" x="226.746" y="94.354"/>
+<use xlink:href="#glyph-2-8" x="231.085" y="94.354"/>
+<use xlink:href="#glyph-2-9" x="236.785" y="94.354"/>
+<use xlink:href="#glyph-2-10" x="240.946" y="94.354"/>
+<use xlink:href="#glyph-2-11" x="245.107" y="94.354"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="242.959" y="89.471"/>
-<use xlink:href="#glyph-2-7" x="249.214" y="89.471"/>
-<use xlink:href="#glyph-2-12" x="252.238" y="89.471"/>
-<use xlink:href="#glyph-2-8" x="257.499" y="89.471"/>
-<use xlink:href="#glyph-2-13" x="263.199" y="89.471"/>
+<use xlink:href="#glyph-2-6" x="242.959" y="83.502"/>
+<use xlink:href="#glyph-2-7" x="249.214" y="83.502"/>
+<use xlink:href="#glyph-2-12" x="252.238" y="83.502"/>
+<use xlink:href="#glyph-2-8" x="257.499" y="83.502"/>
+<use xlink:href="#glyph-2-13" x="263.199" y="83.502"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-6" x="317.302" y="73.837"/>

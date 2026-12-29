@@ -51,7 +51,7 @@ This is the smaller spread that Chapter 2 left for this chapter (@sec:rfr-fibres
 At \qty{1.273}{\mu m}, where $n_\mathrm{g}$ is least, $D = 0$ for silica. A link near that wavelength spreads its pulses little. The guide itself adds a small dispersion of its own, which E4, Chapter 6, "Waves in media", treats. It moves the zero of a real fibre a little. Long links still work near \qty{1550}{nm}, where the best fibres lose only 0.14 dB per kilometre [@tamura2018]. They undo the spread in other ways.
 
 ::: figure fig:lim-pulse {fig=e3-13-pulse width=1}
-A pulse in a fibre of fused silica at \qty{1550}{nm}. (a) The dispersion parameter $D$ of the material against the wavelength, from @eq:lim-fibre-spread and the Sellmeier fit. It crosses zero at \qty{1.273}{\mu m} and is \qty{21.9}{ps/(nm.km)} at \qty{1550}{nm}. (b) A pulse \qty{100}{ps} long from a laser with a band of \qty{0.1}{nm}, at the start and after 50 and \qty{100}{km}. Its peak falls as it spreads, since its energy stays the same; losses are left out.
+A pulse in a fibre of fused silica at \qty{1550}{nm}. (a) The dispersion parameter $D$ of the material against the wavelength, from @eq:lim-fibre-spread and the Sellmeier fit. It crosses zero at \qty{1.273}{\mu m} and is \qty{21.9}{ps/(nm.km)} at \qty{1550}{nm}. (b) A pulse \qty{100}{ps} long from a laser with a band of \qty{0.1}{nm}, at the start and after 50 and \qty{100}{km}, with its intensity $I$ drawn relative to the peak $I_0$ at the start. Its peak falls as it spreads, since its energy stays the same; losses are left out.
 :::
 
 ## Faster than light?

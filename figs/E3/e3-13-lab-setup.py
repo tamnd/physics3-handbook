@@ -178,7 +178,7 @@ def lab_setup(c):
     c.text((XS - 34, 0.0), "lamp", pos="below", gap=10)
     c.text((XS, RT), "slit", pos="above", gap=2)
     c.text((XS + 6, RT), "tube", pos="below right", gap=3)
-    c.text((0.0, -RT), "lens", pos="below", gap=2)
+    c.text((0.0, -RT), "lens", pos="below left", gap=2)
     c.text((5.2, RT + 4), "card, hole 12 mm", pos="above left", gap=2)
     c.text(G, "prism", pos="center")
     c.text((BOOKS[0], BOOKS[1]), "thin book", pos="above right", gap=2)

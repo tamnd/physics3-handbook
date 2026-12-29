@@ -64,12 +64,12 @@ def metal(a, b):
     f.curve((WS[keep], KS[keep]), color="ink", width=style.VECTOR, dash="dashed")
     keep = NS <= 3
     f.curve((WS[keep], NS[keep]), color="accent", width=style.CURVE)
-    a.label(f(0.75, 1.15), r"\kappa", pos="center")
+    a.label(f(0.8, 1.4), r"\kappa", pos="center")
     a.label(f(1.6, 0.55), "n", pos="center")
     g = ph.Frame(b, (0, 2), (0, 1), box=BOX)
     band(b, g, 0, 1)
-    g.axes(r"\omega/\omega_\mathrm{p}", "", xticks=[0, 0.5, 1, 1.5, 2], yticks=[0, 0.5, 1], grid=False,
-           over=(0.15, 0.1))
+    g.axes(r"\omega/\omega_\mathrm{p}", "", xticks=[0, 0.5, 1, 1.5, 2], yticks=[0, 0.5, 1], yticklabels=["0", "", "1"],
+           grid=False, over=(0.15, 0.1))
     g.curve((WS, RS), color="accent", width=style.CURVE)
     b.label(g(0.75, 0.8), "R", pos="center")
     b.text(g(VIS[0], 0.25), "Na, visible", pos="right", gap=1)

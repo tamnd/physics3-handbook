@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.06pt" height="121.05pt" viewBox="0 0 351.06 121.05">
 <!-- figure e3-13-lab-setup from figs/E3/e3-13-lab-setup.py, function lab_setup; fig:lim-lab-setup -->
-<metadata id="m3-figure">{"name": "e3-13-lab-setup", "source": "figs/E3/e3-13-lab-setup.py", "function": "lab_setup", "labels": ["fig:lim-lab-setup"], "sha256": "41c623b42318542ddc1f61fe4ae85a309ceb80e8172d725d122b9884f8a86a04", "sidecar": "28d54acd568728dfb8dffa6f584fd8c81ae062cecbec2114abf8274533c66e33", "alt": "A view from above of the water prism lab, not to scale. At the left a lamp shines into a slit at the far end of a tube; the light spreads in a pale fan to a lens at the near end, 333 millimetres from the slit, and a card with a hole 12 millimetres across closes that end. A thin parallel beam leaves the hole along the axis. It enters a triangular prism of water standing on a thin book, crosses it parallel to the base and leaves bent towards the base. A dashed line shows the straight path the beam takes without the prism. Further on, a ruler lies across both paths, square to a line 12 degrees off the axis of the tube. A phone stands against it at position 1, where the straight beam enters its camera, and again at position 2, where the bent beam does. An arc marks the deviation delta m between the two beams, about 24 degrees, and a small arc at position 1 marks the 12 degrees between the axis and the line of sight of the phone."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-lab-setup", "source": "figs/E3/e3-13-lab-setup.py", "function": "lab_setup", "labels": ["fig:lim-lab-setup"], "sha256": "aa65d98ed5728186ec14f4f395b4195dc8bb0b9221fe0e08cee2e61c9244f52e", "sidecar": "28d54acd568728dfb8dffa6f584fd8c81ae062cecbec2114abf8274533c66e33", "alt": "A view from above of the water prism lab, not to scale. At the left a lamp shines into a slit at the far end of a tube; the light spreads in a pale fan to a lens at the near end, 333 millimetres from the slit, and a card with a hole 12 millimetres across closes that end. A thin parallel beam leaves the hole along the axis. It enters a triangular prism of water standing on a thin book, crosses it parallel to the base and leaves bent towards the base. A dashed line shows the straight path the beam takes without the prism. Further on, a ruler lies across both paths, square to a line 12 degrees off the axis of the tube. A phone stands against it at position 1, where the straight beam enters its camera, and again at position 2, where the bent beam does. An arc marks the deviation delta m between the two beams, about 24 degrees, and a small arc at position 1 marks the 12 degrees between the axis and the line of sight of the phone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,15 +196,15 @@
 <use xlink:href="#glyph-3-8" x="54.679" y="68.527"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="150.561" y="102.265"/>
-<use xlink:href="#glyph-3-9" x="157.59" y="102.265"/>
-<use xlink:href="#glyph-3-10" x="161.655" y="102.265"/>
+<use xlink:href="#glyph-3-0" x="131.122" y="101.675"/>
+<use xlink:href="#glyph-3-9" x="138.151" y="101.675"/>
+<use xlink:href="#glyph-3-10" x="142.216" y="101.675"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="166.691" y="102.265"/>
-<use xlink:href="#glyph-3-11" x="171.246" y="102.265"/>
-<use xlink:href="#glyph-3-3" x="173.657" y="102.265"/>
-<use xlink:href="#glyph-3-5" x="178.479" y="102.265"/>
+<use xlink:href="#glyph-3-4" x="147.252" y="101.675"/>
+<use xlink:href="#glyph-3-11" x="151.807" y="101.675"/>
+<use xlink:href="#glyph-3-3" x="154.218" y="101.675"/>
+<use xlink:href="#glyph-3-5" x="159.04" y="101.675"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-12" x="119.137" y="51.068"/>

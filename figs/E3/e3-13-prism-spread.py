@@ -120,4 +120,7 @@ def prism_spread(a, b):
     for g, d in GLASSES.items():
         f.point(-d["Vd"], SP[g], r=1.6, color="accent" if g == "N-BK7" else "ink")
     for g, pos in NAMED.items():
-        b.text(f(-GLASSES[g]["Vd"], SP[g]), g, pos=pos, gap=8.0 if g == "N-BK7" else 2.5)
+        if g == "N-FK51A":      # above its dot, right of the axis and clear of the dot at V_d = 70
+            b.text(f(-GLASSES[g]["Vd"] + 6.5, 0.95), g, pos="above", gap=1.0)
+        else:
+            b.text(f(-GLASSES[g]["Vd"], SP[g]), g, pos=pos, gap=14.0 if g == "N-BK7" else 2.5)

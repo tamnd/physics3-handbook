@@ -199,7 +199,7 @@ Write $\mathrm{d}\omega = -\mathrm{d}\Delta$, and change to the variable $u = 2\
 
 (b) Now the deviations cancel: $0.78472\,A_2 = 5.168^\circ$, so $A_2 = 6.59^\circ$. The second prism then spreads the colours by $0.03055 \times 6.59^\circ = 0.201^\circ$, and the first by $0.081^\circ$ the other way. The F and C rays leave $0.121^\circ$ apart.
 
-(c) A spectroscope that looks straight through needs no deviation but a spread, the pair of (b). A prism that turns a beam without colours needs a deviation but no spread, the pair of (a). The pair of (a) works as the achromatic doublet of Chapter 3 works for lenses: the flint glass has the larger spread for its deviation, so a weaker prism of it cancels the spread of the crown.
+(c) A spectroscope that looks straight through needs no deviation but a spread, the pair of (b). A prism that turns a beam without colours needs a deviation but no spread, the pair of (a). The pair of (a) works as the achromatic doublet of Chapter 3 works for lenses. The flint glass has the larger spread for its deviation, so a weaker prism of it cancels the spread of the crown.
 :::
 
 ## Absorption

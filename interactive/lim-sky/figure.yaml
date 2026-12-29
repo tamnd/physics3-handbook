@@ -51,14 +51,14 @@ readout:
     digits: 2
 say:
   high:
-    en: "The Sun is high, and its light crosses little air. The sky overhead is deep blue, and the disc of the Sun is nearly white."
-    vi: "Mặt Trời ở cao, và ánh sáng của nó đi qua ít không khí. Bầu trời trên đỉnh đầu có màu xanh lam đậm, và đĩa Mặt Trời gần như trắng."
+    en: "The Sun is high, and its light crosses little air. The sky overhead is blue, and the disc of the Sun is nearly white."
+    vi: "Mặt Trời ở cao, và ánh sáng của nó đi qua ít không khí. Bầu trời trên đỉnh đầu có màu xanh lam, và đĩa Mặt Trời gần như trắng."
   low:
     en: "The sunlight now crosses several air masses and loses much of its blue on the way. The Sun turns yellow and then orange, and the sky overhead grows paler and darker."
     vi: "Ánh sáng Mặt Trời giờ đi qua vài khối lượng không khí và mất nhiều ánh sáng xanh lam trên đường đi. Mặt Trời ngả sang vàng rồi cam, và bầu trời trên đỉnh đầu nhạt dần và tối dần."
   horizon:
     en: "Near the horizon the sunlight crosses more than ten air masses and keeps little of its blue. The Sun is orange red. In this model the sky overhead fades nearly to white; in real air ozone keeps it blue."
-    vi: "Gần đường chân trời, ánh sáng Mặt Trời đi qua hơn mười khối lượng không khí và còn lại rất ít ánh sáng xanh lam. Mặt Trời có màu đỏ cam. Trong mô hình này bầu trời trên đỉnh đầu nhạt gần thành trắng; trong không khí thật, ozon giữ cho nó vẫn xanh."
+    vi: "Gần đường chân trời, ánh sáng Mặt Trời đi qua hơn mười khối lượng không khí và còn lại rất ít ánh sáng xanh lam. Mặt Trời có màu đỏ cam. Trong mô hình này bầu trời trên đỉnh đầu nhạt gần thành trắng; trong không khí thật, ôzôn giữ cho nó vẫn xanh."
 # The values come from the formulas above, computed with Python apart from the JS (limsky_ref.py, plain math, in
 # ~/physics3/m1ch13/f3 on server3), and checked there against figs/E3/_e3_13d.py: the colours equal its hexcol at the
 # nine heights of the still figure, m its airmass, the top its argmax.
