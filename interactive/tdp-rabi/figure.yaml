@@ -4,7 +4,7 @@ inputs:
   - key: d
     label:
       en: "Detuning, as a multiple of the strength of the push"
-      vi: "Độ lệch tần số, tính theo độ mạnh của tác động"
+      vi: "Độ lệch tần số, tính theo độ mạnh của cú đẩy"
     min: -4
     max: 4
     step: 0.25
@@ -31,16 +31,16 @@ readout:
 say:
   none:
     en: "The push has not begun. The arrow points to state 1."
-    vi: "Tác động chưa bắt đầu. Mũi tên chỉ về trạng thái 1."
+    vi: "Cú đẩy chưa bắt đầu. Mũi tên chỉ về trạng thái 1."
   right:
     en: "The push has the right rhythm. The arrow turns around the red one from pole to pole."
-    vi: "Tác động đúng nhịp. Mũi tên quay quanh mũi tên đỏ, từ cực này sang cực kia."
+    vi: "Cú đẩy đúng nhịp. Mũi tên quay quanh mũi tên đỏ, từ cực này sang cực kia."
   near:
     en: "The push is slightly out of rhythm. The red arrow is tilted, and the black one misses the lower pole."
-    vi: "Tác động lệch nhịp một chút. Mũi tên đỏ bị nghiêng, và mũi tên đen không tới được cực dưới."
+    vi: "Cú đẩy lệch nhịp một chút. Mũi tên đỏ bị nghiêng, và mũi tên đen không tới được cực dưới."
   far:
     en: "The push is out of rhythm. The black arrow stays near the upper pole and runs around in small circles."
-    vi: "Tác động lệch nhịp. Mũi tên đen ở lại gần cực trên và chạy theo những vòng tròn nhỏ."
+    vi: "Cú đẩy lệch nhịp. Mũi tên đen ở lại gần cực trên và chạy theo những vòng tròn nhỏ."
 checks:
   - in: {}
     out: {p: 0.6545084971874737, top: 1, say: right}

@@ -4,7 +4,7 @@ inputs:
   - key: w
     label:
       en: "Coupling w to each level, in micro-electronvolts"
-      vi: "Số nối w với mỗi mức, tính bằng micrô electronvôn"
+      vi: "Liên kết w với mỗi mức, tính bằng micrôelectronvôn"
     min: 0.02
     max: 0.1
     step: 0.01
@@ -12,7 +12,7 @@ inputs:
   - key: e
     label:
       en: "Distance of the levels, in micro-electronvolts"
-      vi: "Khoảng cách giữa các mức, tính bằng micrô electronvôn"
+      vi: "Khoảng cách giữa các mức, tính bằng micrôelectronvôn"
     min: 0.05
     max: 0.4
     step: 0.05
@@ -21,23 +21,23 @@ readout:
   - key: tau
     label:
       en: "Lifetime by the golden rule, in nanoseconds"
-      vi: "Thời gian sống theo quy tắc vàng, tính bằng nanô giây"
+      vi: "Thời gian sống theo quy tắc vàng, tính bằng nanogiây"
     digits: 2
   - key: r
     label:
       en: "Time of the return, in nanoseconds"
-      vi: "Thời điểm trở lại, tính bằng nanô giây"
+      vi: "Thời gian trở về, tính bằng nanogiây"
     digits: 1
 say:
   rate:
     en: "The levels lie close together. The state decays with a rate, and the return comes much later."
-    vi: "Các mức nằm sát nhau. Trạng thái phân rã với một tốc độ, và mãi sau mới có sự trở lại."
+    vi: "Các mức nằm sát nhau. Trạng thái phân rã với một tốc độ, và mãi sau trạng thái mới trở về."
   early:
     en: "The return comes before the decay is over. The rate is right only until then."
-    vi: "Sự trở lại đến khi phân rã chưa xong. Tốc độ chỉ đúng cho tới lúc đó."
+    vi: "Trạng thái trở về khi phân rã chưa xong. Tốc độ chỉ đúng cho tới lúc đó."
   none:
     en: "The levels lie far apart, and the return comes before one lifetime is over. The state never empties, and a rate is of little use."
-    vi: "Các mức nằm xa nhau, và sự trở lại đến khi chưa hết một thời gian sống. Trạng thái không bao giờ cạn, và tốc độ gần như vô dụng."
+    vi: "Các mức nằm xa nhau, và trạng thái trở về khi chưa hết một thời gian sống. Trạng thái không bao giờ cạn, và tốc độ gần như vô dụng."
 checks:
   - in: {}
     out: {tau: 4.190307461712982, r: 41.35667696604003, say: rate}

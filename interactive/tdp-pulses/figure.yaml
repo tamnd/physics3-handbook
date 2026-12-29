@@ -12,7 +12,7 @@ inputs:
   - key: r
     label:
       en: "Angle during the wait, in degrees"
-      vi: "Góc quay trong lúc chờ, tính bằng độ"
+      vi: "Góc quay trong khoảng chờ, tính bằng độ"
     min: 0
     max: 360
     step: 15

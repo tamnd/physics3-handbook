@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-13-early.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$0.9$': '$0{,}9$'
+'The probability that the start state is still there against the time from 0 to 1 nanosecond, on a scale from 0.75 to 1. The red exponential falls at once with a steady slope. The black curve starts level, bends down within 0.1 nanoseconds and then runs a little above the red one, with small ripples.': 'Xác suất để trạng thái đầu vẫn còn đó, theo thời gian từ 0 đến 1 nanogiây, với thang đo từ 0,75 đến 1. Hàm mũ màu đỏ giảm ngay lập tức với một độ dốc đều. Đường đen bắt đầu nằm ngang, uốn xuống trong vòng 0,1 nanogiây, rồi chạy cao hơn đường đỏ một chút, với những gợn nhỏ.'

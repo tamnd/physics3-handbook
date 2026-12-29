@@ -1,0 +1,12 @@
+# The labels of figs/Q2/q2-13-opening.py in Vietnamese.
+'$0.33$': '$0{,}33$'
+'$0.34$': '$0{,}34$'
+'$0.35$': '$0{,}35$'
+'steady field': 'từ trường tĩnh'
+'loop': 'vòng dây'
+'source': 'nguồn'
+'detector': 'máy thu'
+'beam (%)': 'chùm (%)'
+'(a)~the way of the molecules': '(a)~đường đi của các phân tử'
+'(b)~the beam at the detector': '(b)~chùm tại máy thu'
+'Picture a: the way of a beam from left to right through a magnet A, a long middle magnet with a red wire loop in its middle, and a magnet B. The beam rises from the source, is bent down in A, runs straight on through the loop, is bent back up in B and hits the detector. A dashed red way leaves it in B, is bent further down and misses the detector. Picture b: the beam in percent against the field from 0.330 to 0.348 tesla. It stays near 100, falls to 61 at 0.338 and is back near 100 at 0.344.': 'Hình a: đường đi của một chùm từ trái sang phải, qua một nam châm A, một nam châm giữa dài có một vòng dây đỏ ở chính giữa, và một nam châm B. Chùm đi lên từ nguồn, bị bẻ xuống trong A, chạy thẳng qua vòng dây, bị bẻ ngược lên trong B và trúng máy thu. Một đường đỏ đứt nét tách khỏi nó trong B, bị bẻ xuống thêm và trượt khỏi máy thu. Hình b: chùm, tính bằng phần trăm, theo từ trường từ 0,330 đến 0,348 tesla. Nó ở gần 100, xuống 61 tại 0,338 và trở lại gần 100 tại 0,344.'

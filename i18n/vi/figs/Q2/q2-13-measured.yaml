@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-13-measured.py in Vietnamese.
+'$0.33$': '$0{,}33$'
+'$0.335$': '$0{,}335$'
+'$0.34$': '$0{,}34$'
+'$0.345$': '$0{,}345$'
+'beam (%)': 'chùm (%)'
+'$3.1\,\mathrm{mT}$': '$3{,}1\,\mathrm{mT}$'
+'Eighteen red points of the beam in percent against the field from 0.331 to 0.348 tesla, joined by a thin line. They stay near 100 up to 0.334, fall to 61 at 0.338 and rise to 97 at 0.342 and to 100. A double arrow at 81 percent shows the full width, 3.1 millitesla.': 'Mười tám điểm đỏ của chùm, tính bằng phần trăm, theo từ trường từ 0,331 đến 0,348 tesla, nối với nhau bằng một đường mảnh. Chúng ở gần 100 cho đến 0,334, xuống 61 tại 0,338, rồi lên 97 tại 0,342 và lên 100. Một mũi tên hai đầu ở mức 81 phần trăm cho biết độ rộng toàn phần, 3,1 militesla.'

@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-13-ex-curves.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'Three curves of the probability of state 2 against the time from 0 to 10 microseconds. The black curve A rises to 1 at 4 and falls to 0 at 8. The dashed curve B swings between 0 and 0.5 and has its first maximum at 2.8. The red curve C swings between 0 and 0.2, with the first maximum at 1.8.': 'Ba đường cong của xác suất của trạng thái 2 theo thời gian từ 0 đến 10 micrôgiây. Đường đen A lên tới 1 tại 4 và xuống 0 tại 8. Đường đứt nét B dao động giữa 0 và 0,5, có cực đại đầu tiên tại 2,8. Đường đỏ C dao động giữa 0 và 0,2, có cực đại đầu tiên tại 1,8.'

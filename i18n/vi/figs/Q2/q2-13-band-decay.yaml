@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-13-band-decay.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'(a)~the first 16 nanoseconds': '(a)~16 nanogiây đầu'
+'(b)~a longer time': '(b)~một thời gian dài hơn'
+'Two graphs of the probability that the start state is still there. Picture a, 0 to 16 nanoseconds: the black curve falls from 1 to 0.38 at 4 and 0.02 at 16. A red curve lies on it. A dashed straight line falls to zero at 4.2. Picture b, 0 to 60 nanoseconds: the curve falls to zero and stays there from 20 to 41. Then it rises to 0.55 at 50 and falls again.': 'Hai đồ thị của xác suất để trạng thái đầu vẫn còn đó. Hình a, từ 0 đến 16 nanogiây: đường đen giảm từ 1 xuống 0,38 tại 4 và 0,02 tại 16. Một đường đỏ nằm trùng lên nó. Một đường thẳng đứt nét xuống tới không tại 4,2. Hình b, từ 0 đến 60 nanogiây: đường cong xuống tới không và ở đó từ 20 đến 41. Rồi nó lên 0,55 tại 50 và lại giảm.'

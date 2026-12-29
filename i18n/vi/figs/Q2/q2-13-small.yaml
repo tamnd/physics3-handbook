@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-13-small.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'first order': 'bậc một'
+'exact': 'chính xác'
+'The probability against the strength times the length of the push, from 0 to pi. The black curve rises to 1 at pi. The dashed red curve lies on it at first, then rises faster and leaves the picture above 1 a little after 2. A grey strip reaches from 0 to 0.6.': 'Xác suất theo độ mạnh nhân với độ dài của cú đẩy, từ 0 đến pi. Đường đen lên tới 1 tại pi. Đường đỏ đứt nét lúc đầu nằm trùng lên nó, rồi tăng nhanh hơn và ra khỏi hình ở phía trên 1, quá 2 một chút. Một dải xám trải từ 0 đến 0,6.'
