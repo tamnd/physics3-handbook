@@ -14,7 +14,7 @@ Einstein derived both effects of this chapter in Section 7 of his paper of 1905,
 
 ## Where it goes
 
-Chapter 11 transforms the electric and magnetic fields from frame to frame, and the plane wave of Einstein is one case of that rule. Chapter 12 finds the shift of light that climbs in a field of gravity, as Pound and Rebka measured it on a tower. It adds the shifts of speed and of height for the clocks of GPS. A1 reads the shifts of the lines of stars, at speeds so low that only the first order of @eq:dop-series matters.
+Chapter 11 transforms the electric and magnetic fields from frame to frame, and the plane wave of Einstein is one case of that rule. Chapter 12 finds the shift of light that climbs in a field of gravity, as Pound and Rebka measured it on a tower. It adds the shifts of speed and of height for the clocks of GPS. A1 reads the shifts of the lines of stars, at speeds so low that only the first order of @eq:dop-series matters. A1 Chapter 12 finds the redshift of the expanding universe, which shifts the light of the quasars of @sec:dop-astronomy.
 
 ## Other books
 

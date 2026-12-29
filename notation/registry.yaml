@@ -6786,6 +6786,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
         meaning: 'the height of the bob from rest'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the redshift, $\lambda/\lambda_0 - 1$'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -13642,6 +13645,10 @@ symbols:
   - latex: '\theta_\mathrm{h}'
     macro: '\theta_\mathrm{h}'
     meaning: 'the half angle of the cone into which a fast source sends half of its photons'
+    volume: R1
+  - latex: '\beta_\mathrm{app}'
+    macro: '\beta_\mathrm{app}'
+    meaning: 'the apparent speed of a blob across the sky, in units of $c$'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'

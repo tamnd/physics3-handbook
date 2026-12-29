@@ -1,0 +1,102 @@
+# R1, chapter 10, fig:dop-jet. A blob of a jet moves at beta c at the angle theta to the line toward the observer, who
+# is far to the right. On the left, its motion from A to B, split into the part toward the observer and the part
+# across; on the right, the apparent speed beta_app = beta sin(theta) / (1 - beta cos(theta)) of eq:dop-apparent
+# against theta, with the dotted line beta_app = 1. Below, the Doppler factor D of its light, the largest apparent
+# speed gamma beta at cos(theta) = beta (eq:dop-apparent-max), and the apparent speed and factor of a blob of the
+# counter-jet, at 180 degrees - theta. The reader sets beta from 0 to 0.99 and theta from 0 to 180 degrees. The start
+# is ex:dop-jet: 0.95c at 18 degrees, beta_app = 3.04 and D = 3.24; the counter-jet has 0.154 and 0.164.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the blob, <var>β</var> = <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của khối khí, <var>β</var> = <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.99
+    step: 0.01
+    start: 0.95
+  - key: theta
+    label:
+      en: "Angle to the line toward the observer, <var>θ</var> (degrees)"
+      vi: "Góc với đường hướng tới người quan sát, <var>θ</var> (độ)"
+    min: 0
+    max: 180
+    step: 1
+    start: 18
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 4
+  - key: app
+    label:
+      en: "Apparent speed, <var>β</var><sub>app</sub>"
+      vi: "Tốc độ biểu kiến, <var>β</var><sub>app</sub>"
+    unit: ""
+    digits: 3
+  - key: D
+    label:
+      en: "Doppler factor, <var>D</var>"
+      vi: "Hệ số Doppler, <var>D</var>"
+    unit: ""
+    digits: 3
+  - key: appmax
+    label:
+      en: "Largest apparent speed, <var>γβ</var>"
+      vi: "Tốc độ biểu kiến lớn nhất, <var>γβ</var>"
+    unit: ""
+    digits: 3
+  - key: thmax
+    label:
+      en: "Angle of the largest apparent speed"
+      vi: "Góc của tốc độ biểu kiến lớn nhất"
+    unit: "°"
+    digits: 1
+  - key: appc
+    label:
+      en: "Apparent speed of the counter-jet"
+      vi: "Tốc độ biểu kiến của tia đối diện"
+    unit: ""
+    digits: 3
+  - key: Dc
+    label:
+      en: "Doppler factor of the counter-jet"
+      vi: "Hệ số Doppler của tia đối diện"
+    unit: ""
+    digits: 3
+say:
+  fast:
+    en: "The blob seems to cross the sky at {app} times the speed of light, and its light arrives at {D} times its frequency."
+    vi: "Khối khí có vẻ đi ngang bầu trời với tốc độ gấp {app} lần tốc độ ánh sáng, và ánh sáng của nó đến với tần số bằng {D} lần tần số lúc phát."
+  slow:
+    en: "The blob seems to cross the sky at {app} times the speed of light, no faster than light."
+    vi: "Khối khí có vẻ đi ngang bầu trời với tốc độ bằng {app} lần tốc độ ánh sáng, không nhanh hơn ánh sáng."
+  line:
+    en: "The blob moves along the line of sight: it does not move across the sky."
+    vi: "Khối khí chuyển động dọc theo đường nhìn: nó không đi ngang bầu trời."
+  none:
+    en: "A blob at rest does not move across the sky."
+    vi: "Một khối khí đứng yên thì không đi ngang bầu trời."
+checks:
+  # the start, ex:dop-jet, computed in Python: 3.04 and 3.24, the counter-jet 0.154 and 0.164, the largest 3.04 at 18.2
+  - in: {}
+    out: {gamma: 3.202563076101742, app: 3.042252559892553, D: 3.2358740088032416, appc: 0.15422410060161817, Dc: 0.16403955583669821, thmax: 18.194872338766785, appmax: 3.0424349222966547, say: fast}
+  # across the line of sight: beta_app = beta, and both blobs have D = 1/gamma
+  - in: {theta: 90}
+    out: {app: 0.9500000000000001, D: 0.31224989991992, appc: 0.95, Dc: 0.31224989991991997, say: slow}
+  # 0.99c near its best angle, 8.1 degrees: 7.02c
+  - in: {beta: 0.99, theta: 8}
+    out: {gamma: 7.088812050083354, app: 7.017269825881073, D: 7.184626830707922, thmax: 8.109614455994183, appmax: 7.017923929582521, say: fast}
+  # 0.7c at its best angle: 0.98c, slower than light, since 0.7 < 1/sqrt(2)
+  - in: {beta: 0.7, theta: 46}
+    out: {app: 0.980143073334515, thmax: 45.5729959991943, appmax: 0.9801960588196068, say: slow}
+  # the ends of the speed and of the angle
+  - in: {beta: 0}
+    out: {gamma: 1.0, app: 0.0, D: 1.0, appc: 0.0, Dc: 1.0, thmax: 90.0, appmax: 0.0, say: none}
+  - in: {beta: 0.99}
+    out: {app: 5.233629326911023, D: 2.4133034841727112, appc: 0.15756867575181432, Dc: 0.07265723467136911, say: fast}
+  - in: {theta: 0}
+    out: {app: 0.0, D: 6.244997998398394, appc: 0.0, Dc: 0.1601281538050872, say: line}
+  - in: {theta: 180}
+    out: {D: 0.1601281538050872, Dc: 6.244997998398394, say: line}
