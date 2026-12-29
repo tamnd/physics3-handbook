@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.05pt" height="178.84pt" viewBox="0 0 322.05 178.84">
 <!-- figure q2-12-bowl from figs/Q2/q2-12-bowl.py, function bowl; fig:vwk-bowl -->
-<metadata id="m3-figure">{"name": "q2-12-bowl", "source": "figs/Q2/q2-12-bowl.py", "function": "bowl", "labels": ["fig:vwk-bowl"], "sha256": "9ab58c46a7af20a0f65f78c8380cf91ae89bb8840a8e8e7fd135926da84df604", "alt": "The mean energy in units of E one against delta from minus 0.4 to 0.4. Two bowls touch the red line at 1 in the middle. The black one, with a part of the state 2, rises to 1.41 at the sides. The grey one, with a part of the state 3, is steeper and leaves the picture at 1.8. Both are flat near the middle."}</metadata>
+<metadata id="m3-figure">{"name": "q2-12-bowl", "source": "figs/Q2/q2-12-bowl.py", "function": "bowl", "labels": ["fig:vwk-bowl"], "sha256": "04f7a4b6dfe1d0eeff4d79264ab98c457e9a5d361210ee1332e54871d254e3e6", "alt": "The mean energy in units of E one against delta from minus 0.4 to 0.4. Two bowls touch the red line at 1 in the middle. The black one, with a part of the state 2, rises to 1.41 at the sides. The grey one, with a part of the state 3, is steeper and leaves the picture at 1.8. Both are flat near the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,22 +184,22 @@
 <use xlink:href="#glyph-2-0" x="43.649" y="12.122"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="269.205" y="110.708"/>
+<use xlink:href="#glyph-1-5" x="251.569" y="121.307"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="273.559" y="112.586"/>
+<use xlink:href="#glyph-2-0" x="255.923" y="123.185"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="278.814" y="110.708"/>
+<use xlink:href="#glyph-1-6" x="261.178" y="121.307"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="286.592" y="110.708"/>
+<use xlink:href="#glyph-1-0" x="268.956" y="121.307"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="292.412" y="110.708"/>
+<use xlink:href="#glyph-1-5" x="274.776" y="121.307"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="296.774" y="112.586"/>
+<use xlink:href="#glyph-2-1" x="279.138" y="123.185"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-5" x="59.491" y="28.501"/>
