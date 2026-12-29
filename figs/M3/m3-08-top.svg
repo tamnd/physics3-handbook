@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.84pt" height="177.63pt" viewBox="0 0 227.84 177.63">
 <!-- figure m3-08-top from figs/M3/m3-08-top.py, function heavy; fig:gyr-heavy -->
-<metadata id="m3-figure">{"name": "m3-08-top", "source": "figs/M3/m3-08-top.py", "function": "heavy", "labels": ["fig:gyr-heavy"], "sha256": "304028155e4a5dcb0f0d9133e91de293ecb17b8c6595f77132b3022245da8fc2", "alt": "A top with its tip O fixed on a table and its axis e 3 leaning 30 degrees from the vertical z. A dot C on the axis, at the centre of the disc, is at the distance l from O. At the top of the spindle a dashed vertical and the axis make the angle theta. A red arrow m g points straight down from C. From O a black arrow tau, the torque, lies level in the table along the dashed line n, at right angles to the axis and to the vertical."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-top", "source": "figs/M3/m3-08-top.py", "function": "heavy", "labels": ["fig:gyr-heavy"], "sha256": "0e8496522ab849f8898feb71bf1c47223af0712f2cc0243b1effabedbcc2e838", "alt": "A top with its tip O fixed on a table and its axis e 3 leaning 30 degrees from the vertical z. A dot C on the axis, at the centre of the disc, is at the distance l from O. At the top of the spindle a dashed vertical and the axis make the angle theta. A red arrow m g points straight down from C. From O a black arrow tau, the torque, lies level in the table along the dashed line n, at right angles to the axis and to the vertical."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -286,7 +286,7 @@
 <use xlink:href="#glyph-0-0" x="111.801" y="7.455"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-1" x="44.671" y="159.598"/>
+<use xlink:href="#glyph-0-1" x="58.115" y="164.145"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="165.785" y="39.378"/>

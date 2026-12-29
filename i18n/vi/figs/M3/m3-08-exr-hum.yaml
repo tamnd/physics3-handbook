@@ -1,0 +1,4 @@
+# The labels of figs/M3/m3-08-exr-hum.py in Vietnamese.
+'$\text{level (dB)}$': '$\text{mức (dB)}$'
+'$\text{a model, not a recording}$': '$\text{một mô hình, không phải bản ghi}$'
+'A computed model of a spectrum, not a recording: sound level in decibels against frequency from 0 to 400 hertz. A ragged noise floor runs near minus 72 decibels. Four narrow peaks rise from it at 47, 94, 141 and 188 hertz. The peak at 94 is the tallest, near minus 31; the one at 47 is lower, near minus 37, and those at 141 and 188 fall to near minus 40 and minus 47. Nothing stands above the floor beyond 200 hertz.': 'Một phổ tính từ mô hình, không phải bản ghi: mức âm tính bằng đêxiben theo tần số từ 0 đến 400 héc. Một nền nhiễu lởm chởm nằm gần âm 72 đêxiben. Bốn đỉnh hẹp nhô lên từ nền ở 47, 94, 141 và 188 héc. Đỉnh ở 94 cao nhất, gần âm 31; đỉnh ở 47 thấp hơn, gần âm 37, còn các đỉnh ở 141 và 188 hạ xuống gần âm 40 và âm 47. Quá 200 héc không có gì nhô lên khỏi nền.'

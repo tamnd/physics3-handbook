@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/08-tops-and-gyroscopes/summary.md
-source_hash: "16b4b260"
+source_hash: "1403e2c4"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -17,6 +17,14 @@ reviewed_by: ""
 - Tuế sai đều cần $I_1\cos\theta\,\dot\phi^2 - I_3\omega_3\dot\phi + mgl = 0$. Với $\theta < 90^\circ$, có hai tốc độ khi $\omega_3 \ge 2\sqrt{I_1\,mgl\cos\theta}/I_3$. Tích của chúng là $mgl/(I_1\cos\theta)$.
 - Với con quay nhanh, tốc độ chậm là $mgl/(I_3\omega_3)$, tốc độ của M1, còn tốc độ nhanh là $L/I_1$, dao động lắc tự do với $\mathbf{L}$ thẳng đứng. Con quay mẫu ở 100 vòng mỗi giây và $30^\circ$ đi một vòng trong \qty{6.017}{s}, và quy tắc của M1 thấp hơn $0{,}36\%$. Khi trục nằm ngang, quy tắc của M1 là chính xác.
 - Tự quay nhanh gấp đôi thì tốc độ chậm giảm còn khoảng một nửa và tốc độ nhanh tăng gấp đôi. Con quay được thả không vận tốc đầu đi vòng với tốc độ trung bình gần với tốc độ chậm.
+- Trục đi vòng với $\dot\phi = (b - au)/(1 - u^2)$, chỉ đổi dấu tại $u = b/a$. Nếu $b/a$ nằm giữa hai điểm quay lui, trục vẽ vòng xoắn; tại điểm quay lui phía trên, điểm lùi; bên ngoài, đường lượn sóng. Con quay thả không vận tốc đầu vẽ các điểm lùi. Tốc độ trung bình hầu như không phụ thuộc vào cách khởi động: 5,64; 5,72 và \qty{5.76}{rad/s} với con quay mẫu ở 20 vòng mỗi giây, so với tốc độ đều \qty{5.78}{rad/s}.
+- Con quay nhanh thả không vận tốc đầu gật với tốc độ $a = I_3\omega_3/I_1$, tốc độ của dao động lắc tự do. Tốc độ $\dot\phi = (mgl/I_3\omega_3)(1 - \cos at)$ của nó dao động giữa không và hai lần tốc độ chậm, và đầu trục vẽ một đường cycloid. Ma sát làm tắt sự gật, và còn lại tuế sai đều.
+- Con quay đứng thẳng, gọi là con quay ngủ, khi $I_3^2\omega_3^2 > 4I_1\,mgl$, tức \qty{80.86}{rad/s} hay 12,87 vòng mỗi giây với con quay mẫu. Dưới tốc độ tự quay ấy, một độ nghiêng nhỏ tăng với tốc độ $\gamma = \sqrt{4I_1\,mgl - I_3^2\omega_3^2}/2I_1$, và con quay thức dậy.
+- Mặt Trời và Mặt Trăng kéo chỗ phình của Trái Đất với thế năng trung bình $-(3GM/4r^3)(C - A)\cos^2\varepsilon$. Trục đi vòng theo chiều ngược với tốc độ $\Omega = (3GM/2r^3\omega)H\cos\varepsilon$: \qty{15.95}{″/yr} từ Mặt Trời và \qty{34.36}{″/yr} từ Mặt Trăng, tổng cộng \qty{50.31}{″/yr}, so với \qty{50.385}{″/yr} của mô hình IAU.
+- Giá trị của $H$ được khớp theo tuế sai. Cùng với $J_2$, nó cho $C/(M_\oplus R_\mathrm{e}^2) = 0{,}3307$, thấp hơn giá trị $0{,}4$ của quả cầu đồng chất, nên Trái Đất đặc hơn về phía tâm.
+- Cực của quỹ đạo Mặt Trăng đi vòng quanh cực hoàng đạo ở $i = 5{,}145^\circ$ trong 18,6 năm, và trục gật với chu kì ấy: $\Delta\varepsilon = \Omega_\mathrm{m}\sin i/\nu = \qty{9.13}{″}$ và $\Delta\phi = 2\Delta\varepsilon\cot2\varepsilon = \qty{17.09}{″}$, so với \qty{9.205}{″} và \qty{17.206}{″} của IAU.
+- IERS đo thiên cực bằng các kính thiên văn vô tuyến. Từ năm 2000, thiên cực luôn nằm trong phạm vi 1,3 mili giây cung so với mô hình IAU, với căn quân phương gần 0,2 mili giây cung. Phần còn lại gồm cả chương động tự do của lõi, một đường tròn theo chiều ngược cỡ 0,14 mili giây cung với chu kì 437 ngày.
+- Con quay hồi chuyển có trục nằm ngang tuế sai với tốc độ đúng bằng $mgl/(I_3\omega_3)$. Một đồ chơi có tốc độ tự quay đọc từ tiếng ù và các vòng được bấm giờ trên phim cho $\Omega$ nằm trên một đường thẳng qua gốc theo $1/\omega_3$, với hệ số góc $mgl/I_3$.
 
 ## Kí hiệu
 
@@ -43,3 +51,31 @@ reviewed_by: ""
 | $T_\theta$ | chu kì của sự gật | @sec:gyr-effective |
 | $\dot\phi_\pm$ | tốc độ nhanh và tốc độ chậm của tuế sai đều | @sec:gyr-precession |
 | $\omega_\mathrm{min}$ | sự tự quay nhỏ nhất để có tuế sai đều ở một độ nghiêng | @sec:gyr-precession |
+| $x$ | $u_0 - u$, độ giảm của $\cos\theta$ so với giá trị ban đầu | @sec:gyr-nutation |
+| $\Delta$ | độ sâu của sự gật của con quay nhanh theo $u$ | @sec:gyr-nutation |
+| $\gamma$ | tốc độ tăng của độ nghiêng của con quay quá chậm để ngủ | @sec:gyr-nutation |
+| $C$ | mômen quán tính của Trái Đất quanh trục của nó | @sec:gyr-earth |
+| $A$ | mômen quán tính của Trái Đất quanh một đường thẳng nằm trong mặt phẳng xích đạo | @sec:gyr-earth |
+| $H$ | độ dẹt động lực $(C - A)/C$ | @sec:gyr-earth |
+| $\chi$ | góc từ trục Trái Đất đến Mặt Trời hoặc Mặt Trăng | @sec:gyr-earth |
+| $\varepsilon$ | độ nghiêng của trục Trái Đất so với cực hoàng đạo | @sec:gyr-earth |
+| $\Omega$ | tốc độ tuế sai của trục Trái Đất | @sec:gyr-earth |
+| $\Omega_\odot$ | phần của Mặt Trời trong $\Omega$ | @sec:gyr-earth |
+| $\Omega_\mathrm{m}$ | phần của Mặt Trăng trong $\Omega$ | @sec:gyr-earth |
+| $n_\odot$ | tốc độ của Mặt Trời quanh Trái Đất | @sec:gyr-earth |
+| $n_\mathrm{m}$ | tốc độ của Mặt Trăng quanh Trái Đất | @sec:gyr-earth |
+| $\mu$ | khối lượng Mặt Trăng chia cho khối lượng Trái Đất | @sec:gyr-earth |
+| $J_2$ | $(C - A)/(M_\oplus R_\mathrm{e}^2)$, suy từ trường hấp dẫn | @sec:gyr-earth |
+| $i$ | độ nghiêng của quỹ đạo Mặt Trăng so với mặt phẳng hoàng đạo | @sec:gyr-earth |
+| $N$ | hướng của cực quỹ đạo Mặt Trăng quanh cực hoàng đạo | @sec:gyr-earth |
+| $\nu$ | tốc độ của cực ấy, một vòng trong 18,6 năm | @sec:gyr-earth |
+| $\Delta\varepsilon$ | biên độ dao động của độ nghiêng của Trái Đất trong sự gật 18,6 năm | @sec:gyr-earth |
+| $\Delta\phi$ | biên độ dao động của góc quay quanh cực hoàng đạo trong sự gật ấy | @sec:gyr-earth |
+| $X$, $Y$ | các độ lệch của thiên cực | @sec:gyr-earth |
+| $\mathrm{d}X$, $\mathrm{d}Y$ | các độ lệch của cực đo được so với mô hình IAU | @sec:gyr-earth |
+| $\Omega_\mathrm{n}$ | hoàng kinh của nút quỹ đạo Mặt Trăng | @sec:gyr-earth |
+| $f$ | tốc độ tự quay tính bằng vòng mỗi giây | @sec:gyr-gyroscope-lab |
+| $T$ | chu kì của một vòng quanh tháp | @sec:gyr-gyroscope-lab |
+| $T_k$ | chu kì của vòng $k$ trên phim | @sec:gyr-gyroscope-lab |
+| $s$ | hệ số góc của $\Omega$ theo $1/\omega_3$ | @sec:gyr-gyroscope-lab |
+| $\delta$ | độ võng của trục dưới phương nằm ngang | @sec:gyr-gyroscope-lab |
