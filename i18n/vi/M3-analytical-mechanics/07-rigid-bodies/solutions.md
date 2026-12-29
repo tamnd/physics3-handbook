@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/07-rigid-bodies/solutions.md
-source_hash: "2f5d1e71"
+source_hash: "00000000"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ reviewed_by: ""
 1. Theo đơn vị $M/12$ nhân \unit{m^2}, cuốn sách có $I_1 = 0{,}0298$, $I_2 = 0{,}0585$ và $I_3 = 0{,}0865$. Khi đó $\lambda = \qty{5.0}{rad/s}\times\sqrt{(0{,}0287)(0{,}0280)/\bigl((0{,}0298)(0{,}0865)\bigr)} = \qty{2.79}{s^-1}$. Dao động lắc tăng gấp mười sau $\ln 10/\lambda = \qty{0.825}{s}$.
 2. Sự quay quanh trục 3, với \qty{9.85}{rad/s} so với \qty{7.85}{rad/s} khi $\Omega = \qty{10}{rad/s}$.
 3. Các phương trình Euler giữ nguyên dạng nếu mọi $\omega_i$ tăng gấp đôi và thời gian giảm một nửa. Vậy các lần lật cách nhau $\qty{1.61}{s}/2 = \qty{0.80}{s}$.
-4. Với $\lambda = \qty{7.77}{s^-1}$, mỗi lần giảm mười lần thêm $2\ln 10/\lambda = \qty{0.59}{s}$ vào thời gian giữa hai lần lật, nên giảm trăm lần thêm \qty{1.18}{s}. Lần lật đầu tiên chỉ cần một lần tăng từ điều kiện đầu, nên nó đến muộn hơn $\ln 100/\lambda = \qty{0.59}{s}$.
+4. Với $\lambda = \qty{7.77}{s^-1}$, mỗi lần dao động lắc ban đầu chỉ còn một phần mười, thời gian giữa hai lần lật thêm $2\ln 10/\lambda = \qty{0.59}{s}$. Vậy khi nó chỉ còn một phần trăm, thời gian thêm \qty{1.18}{s}. Lần lật đầu tiên chỉ cần một lần tăng từ điều kiện đầu, nên nó đến muộn hơn $\ln 100/\lambda = \qty{0.59}{s}$.
 :::
 
 ::: answer chk:rgd-free-top

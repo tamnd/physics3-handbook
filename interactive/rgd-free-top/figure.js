@@ -87,10 +87,16 @@ phbFigure("rgd-free-top", (function () {
       out.push(arrow(g.L, "line", "fill-ink"), arrow(g.e3, "line", "fill-ink"), arrow(g.w, "path", "fill-a"));
       p = tip(g.L, 2);
       out.push(tx("lab", p[0], p[1], '<tspan font-weight="700">L</tspan>'));
-      // the labels of e3 and omega go to the side of L that their arrows are on
-      [[g.e3, "lab", '<tspan font-weight="700">e</tspan><tspan class="sub" dy="2">3</tspan>'],
-       [g.w, "lab a", '<tspan class="it" font-weight="700">ω</tspan>']].forEach(function (n) {
-        var q = tip(n[0], 4), s = q[0] < CX ? -1 : 1;
+      // the labels of e3 and omega go to the side of L that their arrows are on; when the two tips lie close (a long
+      // body with a small theta_omega), omega lies between e3 and L, and its label goes to the L side of its arrow;
+      // when that side is too close to L as well, the label of omega stands one line above the label of e3
+      var qe = tip(g.e3, 4), qw = tip(g.w, 4), near = Math.hypot(qe[0] - qw[0], qe[1] - qw[1]) < 18 && v.r < 1;
+      var crowd = near && Math.abs(qw[0] - CX) < 16;
+      if (crowd) qw = [qe[0], Math.min(qe[1], qw[1]) - 11];
+      [[qe, "lab", '<tspan font-weight="700">e</tspan><tspan class="sub" dy="2">3</tspan>', false],
+       [qw, "lab a", '<tspan class="it" font-weight="700">ω</tspan>', near && !crowd]].forEach(function (n) {
+        var q = n[0], s = q[0] < CX ? -1 : 1;
+        if (n[3]) s = -s;
         if (Math.abs(q[0] - CX) > 1) out.push(tx(n[1], q[0] + 3 * s, q[1], n[2], s < 0 ? "end" : "start"));
       });
       return out.join("");

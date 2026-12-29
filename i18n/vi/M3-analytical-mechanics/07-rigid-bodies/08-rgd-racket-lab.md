@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: chiếc điện thoại bị tung"
 source: content/M3-analytical-mechanics/07-rigid-bodies/08-rgd-racket-lab.md
-source_hash: "1df50ea6"
+source_hash: "00000000"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Ba giới hạn quyết định bạn thấy được gì. Giới hạn thứ nh
 
 Cách khắc phục là quay nhanh hơn. Theo @eq:rgd-flip-time, thời gian đến lần lật tỉ lệ với $1/\Omega$. Ở \qty{25}{rad/s}, tức bốn vòng mỗi giây, $\lambda = \qty{19.4}{s^-1}$. Với dao động lắc năm phần trăm quanh mỗi trục kia, lần lật đầu tiên đến \qty{0.29}{s} sau khi buông tay. Lần tiếp theo sẽ đến sau đó \qty{0.48}{s}.
 
-Giới hạn thứ ba là cảm biến. Nhiều con quay hồi chuyển trong điện thoại chỉ đọc được đến $2000^\circ$ mỗi giây, tức \qty{34.9}{rad/s}, và cắt mọi giá trị lớn hơn thành một đỉnh phẳng. Trong một lần lật, sự quay chuyển từ trục 2 sang mặt phẳng của trục 1 và trục 3, với $0{,}99\,\Omega$ quanh trục 1 và $0{,}79\,\Omega$ quanh trục 3. Vậy $\lvert\omega_y\rvert$ tiến gần đến $\Omega$. Vậy hãy giữ $\Omega$ dưới khoảng \qty{30}{rad/s}. Vùng làm việc của bài thực hành là quay từ 20 đến \qty{30}{rad/s}, bay lên khoảng nửa mét (@fig:rgd-window). Như thế mỗi chuyến bay có một lần lật, đôi khi hai.
+Giới hạn thứ ba là cảm biến. Nhiều con quay hồi chuyển trong điện thoại chỉ đọc được đến $2000^\circ$ mỗi giây, tức \qty{34.9}{rad/s}, và cắt mọi giá trị lớn hơn thành một đỉnh phẳng. Trong một lần lật, sự quay chuyển từ trục 2 sang mặt phẳng của trục 1 và trục 3, với $0{,}99\,\Omega$ quanh trục 1 và $0{,}79\,\Omega$ quanh trục 3. Vậy $\lvert\omega_y\rvert$ tiến gần đến $\Omega$. Vì thế hãy giữ $\Omega$ dưới khoảng \qty{30}{rad/s}. Vùng làm việc của bài thực hành là quay từ 20 đến \qty{30}{rad/s}, bay lên khoảng nửa mét (@fig:rgd-window). Như thế mỗi chuyến bay có một lần lật, đôi khi hai.
 
 ::: figure fig:rgd-window {fig=m3-07-window width=0.8}
 Một chiếc điện thoại bị tung cho thấy được gì. Các đường cong cho thời gian từ lúc buông tay đến lần lật đầu tiên theo tốc độ quay $\Omega$ quanh trục 2, với dao động lắc 2, 5 và 10 phần trăm quanh trục 1 và trục 3. Các đường nằm ngang là thời gian bay của một chiếc điện thoại bay lên 0,3; 0,5 và \qty{0.8}{m}. Trên \qty{34.9}{rad/s}, một con quay hồi chuyển có thang đo $2000^\circ$ mỗi giây sẽ cắt bản ghi.

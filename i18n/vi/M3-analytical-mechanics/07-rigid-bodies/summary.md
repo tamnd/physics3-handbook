@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/07-rigid-bodies/summary.md
-source_hash: "b4471cac"
+source_hash: "00000000"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 - Poinsot: elipxoit quán tính $\boldsymbol\omega\cdot\mathsf{I}\boldsymbol\omega = 2K$ lăn không trượt trên một mặt phẳng cố định vuông góc với $\mathbf{L}$, cách tâm một khoảng $2K/L$.
 - Trong hệ trục gắn với vật, $(\mathrm{d}\mathbf{L}/\mathrm{d}t)_\mathrm{body} + \boldsymbol\omega\times\mathbf{L} = \boldsymbol\tau$. Trong hệ trục chính, điều này cho các phương trình Euler, $I_1\dot\omega_1 = (I_2 - I_3)\,\omega_2\omega_3 + \tau_1$ và hai phương trình hoán vị vòng của nó. Khi không có mômen lực, chúng giữ nguyên $K$ và $L^2$.
 - Một dao động lắc nhỏ quanh trục 1 hoặc trục 3 thì dao động qua lại, còn quanh trục 2 thì tăng như $\mathrm{e}^{\lambda t}$ với $\lambda = \Omega\sqrt{(I_2 - I_1)(I_3 - I_2)/(I_1I_3)}$. Chiếc điện thoại ở \qty{10}{rad/s} có $\lambda = \qty{7.77}{s^-1}$, và dao động lắc của nó tăng gấp mười sau \qty{0.30}{s}.
-- Thời gian giữa hai lần lật là $T \approx (2/\lambda)\ln(4/k')$. Lần tung mở đầu có $k' = 0{,}00767$ và $T = \qty{1.610}{s}$. Mỗi lần dao động lắc ban đầu giảm mười lần chỉ thêm \qty{0.59}{s}. Một chiếc ốc tai hồng trong vũ trụ lật theo cùng cách.
+- Thời gian giữa hai lần lật là $T \approx (2/\lambda)\ln(4/k')$. Lần tung mở đầu có $k' = 0{,}00767$ và $T = \qty{1.610}{s}$. Mỗi lần dao động lắc ban đầu chỉ còn một phần mười, thời gian chỉ thêm \qty{0.59}{s}. Một chiếc ốc tai hồng trong vũ trụ lật theo cùng cách.
 - Một con quay đối xứng tự do với các mômen $I$, $I$, $I_3$ lắc trong vật với $\Omega_\mathrm{b} = (I_3 - I)\,\omega_3/I$. Trong phòng, trục của nó quay quanh $\mathbf{L}$ với $\Omega_\mathrm{s} = L/I$, và $\mathbf{e}_3$, $\boldsymbol\omega$, $\mathbf{L}$ luôn nằm trong một mặt phẳng.
 - Nón vật lăn trên nón không gian dọc đường thẳng của $\boldsymbol\omega$, với $\tan\theta_\omega = (I_3/I)\tan\theta$. Một cái đĩa quay \qty{12}{rad/s} với trục lệch $5{,}0^\circ$ so với $\mathbf{L}$ lắc với \qty{24.09}{rad/s} trong phòng.
 - Một Trái Đất rắn với $H = 3{,}273795\times10^{-3}$ sẽ lắc với chu kì 304,5 ngày sao. Dao động lắc thật, do Chandler tìm ra năm 1891, có chu kì 433 ngày, vì Trái Đất biến dạng và các đại dương chuyển động. Nó tạo phách với một vòng hằng năm sau mỗi 6,4 năm.

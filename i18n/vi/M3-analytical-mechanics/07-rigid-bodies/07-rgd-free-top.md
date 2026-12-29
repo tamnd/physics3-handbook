@@ -1,7 +1,7 @@
 ---
 title: Con quay đối xứng tự do
 source: content/M3-analytical-mechanics/07-rigid-bodies/07-rgd-free-top.md
-source_hash: "0afccfcb"
+source_hash: "00000000"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -50,9 +50,9 @@ Nhìn từ phòng, hướng nghiêng của đĩa đi vòng khoảng hai lần sa
 
 Trái Đất là một con quay đối xứng dẹt. Mômen của nó quanh trục lớn hơn các mômen kia một phần nhỏ, $H = (I_3 - I)/I_3 = 3{,}273795\times10^{-3}$ [@petit2010]. Nếu trục hình dạng lệch một chút so với trục quay, trục quay sẽ đi vòng quanh trục hình dạng, như @eq:rgd-body-wobble nói. Ta sống trên vật, nên ta thấy dao động lắc này trong vật. Chu kì của nó là
 
-$$ \frac{2\pi}{\Omega_\mathrm{b}} = \frac{I}{I_3 - I}\,\frac{2\pi}{\omega_3} = \frac{1 - H}{H}\ \text{sidereal days} = 304.5\ \text{sidereal days} , $$ {#eq:rgd-euler-period}
+$$ \frac{2\pi}{\Omega_\mathrm{b}} = \frac{I}{I_3 - I}\,\frac{2\pi}{\omega_3} = \frac{1 - H}{H}\ \text{ngày sao} = 304.5\ \text{ngày sao} , $$ {#eq:rgd-euler-period}
 
-với sidereal days là ngày sao, tức là 303,6 ngày. Lí thuyết năm 1765 của Euler tiên đoán một dao động lắc như vậy [@euler1765]. Khi đó cực quay sẽ đi vòng quanh cực hình dạng mỗi vòng trong khoảng mười tháng. Các vì sao trên một đài thiên văn sẽ dịch chuyển theo, và vĩ độ của đài sẽ thay đổi.
+tức là 303,6 ngày. Lí thuyết năm 1765 của Euler tiên đoán một dao động lắc như vậy [@euler1765]. Khi đó cực quay sẽ đi vòng quanh cực hình dạng mỗi vòng trong khoảng mười tháng. Các vì sao trên một đài thiên văn sẽ dịch chuyển theo, và vĩ độ của đài sẽ thay đổi.
 
 Suốt thế kỉ mười chín, các nhà thiên văn tìm một chu kì mười tháng mà không thấy gì. Năm 1891, Chandler xem lại các ghi chép cũ về vĩ độ mà không đoán trước chu kì. Ông tìm thấy một dao động lắc với chu kì 427 ngày và biên độ vài phần mười giây cung [@chandler1891]. Một năm sau, Newcomb giải thích vì sao chu kì dài hơn [@newcomb1892]. Trái Đất không rắn tuyệt đối. Thân của nó hơi biến dạng theo sự quay, và các đại dương cũng chuyển động, và cả hai làm dao động lắc chậm lại.
 

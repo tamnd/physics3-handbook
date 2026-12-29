@@ -1,7 +1,7 @@
 ---
 title: Trục giữa
 source: content/M3-analytical-mechanics/07-rigid-bodies/06-rgd-intermediate-axis.md
-source_hash: "8c3f72a1"
+source_hash: "00000000"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $$ T \approx \frac{2}{\lambda}\ln\frac{4}{k'} , \qquad k' = \varepsilon\sqrt{\fr
 trong đó điều kiện đầu chỉ có một dao động lắc $\varepsilon\Omega$ quanh trục 3. Với chiếc điện thoại, $k' = 1{,}267\,\varepsilon$. Một dao động lắc $\varepsilon\Omega$ chỉ quanh trục 1 cho $k' = \varepsilon\sqrt{I_1(I_3 - I_1)/\bigl(I_2(I_3 - I_2)\bigr)}$, tức là $1{,}009\,\varepsilon$. Trộn cả hai có thể cho $k'$ nhỏ hơn, vì tác dụng của chúng triệt tiêu nhau một phần. Lần tung mở đầu, với một phần trăm quanh mỗi trục, có $k' = 0{,}00767$. Khi đó @eq:rgd-flip-time cho $T = \qty{1.610}{s}$, đúng \qty{1.61}{s} của @fig:rgd-opening.
 
 ::: figure fig:rgd-flip {fig=m3-07-flip width=0.8}
-Thời gian giữa hai lần lật của chiếc điện thoại quay \qty{10}{rad/s} quanh trục 2, theo dao động lắc ban đầu $\varepsilon$. Các đường liền là kết quả chính xác, cho dao động lắc quanh trục 3 và quanh trục 1. Đường nét đứt là @eq:rgd-flip-time. Mỗi lần $\varepsilon$ giảm mười lần lại thêm đúng \qty{0.59}{s}.
+Thời gian giữa hai lần lật của chiếc điện thoại quay \qty{10}{rad/s} quanh trục 2, theo dao động lắc ban đầu $\varepsilon$. Các đường liền là kết quả chính xác, cho dao động lắc quanh trục 3 và quanh trục 1. Đường nét đứt là @eq:rgd-flip-time. Mỗi lần $\varepsilon$ chỉ còn một phần mười, thời gian lại thêm đúng \qty{0.59}{s}.
 :::
 
 Hàm lôgarit là điều bất ngờ của @fig:rgd-flip. Một dao động lắc mười phần trăm quanh trục 3 cho một lần lật sau mỗi \qty{0.89}{s}, còn một phần mười phần trăm cho \qty{2.07}{s}. Một cú tung cẩn thận gấp trăm lần chỉ làm lần lật đến muộn hơn hai lần một chút. Vì thế lần lật có vẻ chắc chắn xảy ra, dù bạn tung khéo đến đâu. Cả $T$ lẫn $1/\lambda$ đều tỉ lệ với $1/\Omega$. Vậy số vòng giữa hai lần lật chỉ phụ thuộc vào hình dạng của vật và vào $\varepsilon$. Lần tung mở đầu quay $\Omega T/2\pi = 2{,}56$ vòng giữa hai lần lật, với mọi tốc độ quay.
@@ -72,7 +72,7 @@ Trục ren là trục giữa của một chiếc ốc tai hồng. Hai tai của 
 
 Giờ đây các đường đi của @fig:rgd-ellipsoid có thêm tốc độ. Các vòng nhỏ quanh trục 1 và trục 3 là các dao động lắc của @eq:rgd-wobble, mỗi chu kì chạy hết một vòng. Gần trục 2, đường đi bám theo một đường cong cắt nhau, và ở đó chuyển động chậm, vì dao động lắc tăng từ một giá trị nhỏ. Sau đó nó chạy dọc đường cong đến đầu kia của trục 2 trong thời gian ngắn. Vì thế @fig:rgd-opening cho thấy những đoạn dài quay đều, xen giữa là những đợt ngắn.
 
-Trong phiên bản động của @fig:rgd-ellipsoid, bạn giữ $2K$ cố định và chọn $L$. Dưới $L^2 = 2KI_2$, đường đi là một vòng quanh trục 1, còn trên giá trị ấy là một vòng quanh trục 3. Gần các đường cong cắt nhau, chấm trên đường đi nán lại gần hai đầu trục 2 rồi chạy vội dọc đường cong.
+Trong bản động của @fig:rgd-ellipsoid, bạn giữ $2K$ cố định và chọn $L$. Dưới $L^2 = 2KI_2$, đường đi là một vòng quanh trục 1, còn trên giá trị ấy là một vòng quanh trục 3. Gần các đường cong cắt nhau, chấm trên đường đi nán lại gần hai đầu trục 2 rồi chạy vội dọc đường cong.
 
 Một vật thật cũng có thể mất năng lượng, qua một bộ phận biến dạng hay chất lỏng bên trong. Với $L$ cho trước, nó khi đó trượt từ vòng này sang vòng khác về phía trục 3, như @sec:rgd-kinetic-energy đã tìm ra. Vậy với một vật biến dạng được, chỉ trục 3 là bền. Sự quay quanh trục 1 dần chuyển thành sự quay quanh trục 3. Trục giữa không bền với mọi vật, rắn hay không.
 
@@ -80,5 +80,5 @@ Một vật thật cũng có thể mất năng lượng, qua một bộ phận b
 1. Cuốn sách của @ex:rgd-book được tung với \qty{5.0}{rad/s} quanh trục ngang bìa. Tìm $\lambda$, và thời gian để một dao động lắc nhỏ tăng gấp mười.
 2. Với cùng $\Omega$, sự quay nào của chiếc điện thoại lắc nhanh hơn, quanh trục 1 hay quanh trục 3?
 3. Chiếc điện thoại được tung với \qty{20}{rad/s}, với cùng các tỉ lệ dao động lắc như lần tung mở đầu. Thời gian giữa hai lần lật là bao lâu?
-4. Bạn làm dao động lắc ban đầu nhỏ đi trăm lần. Ở \qty{10}{rad/s}, lần lật đến muộn hơn bao nhiêu?
+4. Bạn làm dao động lắc ban đầu chỉ còn một phần trăm. Ở \qty{10}{rad/s}, lần lật đến muộn hơn bao nhiêu?
 :::
