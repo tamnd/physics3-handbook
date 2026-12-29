@@ -11,3 +11,5 @@ The file `extract/indices.csv` is computed by `fetch.py` from the three files. T
 `fetch.py` and `SHA256SUMS` are under the code licence of this repository (LICENSE-CODE).
 
 `extract/glasses.csv` is a table that `fetch.py` writes from 26 more files of the same release, `database/data/specs/schott/optical/<glass>.yml`, under the same CC0 waiver. It keeps numbers only: for each glass the values of $n_d$ and $V_d$ and the coefficients of the dispersion formula, as the files give them.
+
+`extract/water-absorption.csv` is a table that `fetch.py` writes from one more file of the same release, `database/data/main/H2O/nk/Segelstein.yml`, under the same CC0 waiver. It keeps numbers only: the wavelength, $n$ and $\kappa$ as the file gives them, and the absorption coefficient computed from them.

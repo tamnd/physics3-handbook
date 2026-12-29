@@ -37,6 +37,14 @@ checks the SHA-256 of each download, and checks that the formula gives the n_d a
 
 Run: python fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/refractive-index.
 python fetch.py --write writes extract/ again instead of checking it.
+
+The extract also has water-absorption.csv, from database/data/main/H2O/nk/Segelstein.yml of the same commit:
+D. J. Segelstein, The complex refractive index of water, master's thesis, University of Missouri-Kansas City
+(1981), which the database gives for liquid water at 25 C and which continues the table of Hale and Querry (1973).
+The file is a table of n and kappa against the wavelength in um. The script keeps the rows from 0.30 to 1.20 um,
+with the columns wavelength_nm,n,kappa,alpha_per_m, where alpha = 4 pi kappa / lambda is the absorption
+coefficient of the irradiance. The file itself is not copied. Chapter 13 draws alpha against the measurements of
+Pope and Fry (1997).
 """
 import hashlib
 import os
@@ -53,6 +61,7 @@ FILES = {  # name in extract/: (path in the database, SHA-256)
     "silica-malitson.yml": ("main/SiO2/nk/Malitson.yml",
                             "c587670f397241ecb93a1af3279d6fe7ed67888e587e399074b0eab729c92b52"),
 }
+SEGELSTEIN = ("main/H2O/nk/Segelstein.yml", "27005e9b485366a02dde84e467a972595e0a4a98db36951ddcfeaf38dd9011b2")
 COLUMNS = ["water_20C", "n_bk7", "fused_silica"]
 WAVELENGTHS = ["404.7", "435.8", "486.1", "532", "546.1", "587.6", "589.3", "632.8", "650", "656.3", "700",
                "1064", "1310", "1550"]
@@ -167,6 +176,26 @@ def glass_table() -> bytes:
     return ("\n".join(rows) + "\n").encode("ascii")
 
 
+def absorption_table(data: bytes) -> bytes:
+    """Rows of the Segelstein table from 0.30 to 1.20 um: wavelength_nm,n,kappa,alpha_per_m."""
+    text = data.decode("utf-8")
+    assert "type: tabulated nk" in text and "temperature: 298" in text
+    rows = ["wavelength_nm,n,kappa,alpha_per_m"]
+    lam_prev = 0.0
+    for ln in text.split("data: |", 1)[1].splitlines()[1:]:
+        parts = ln.split()
+        if len(parts) != 3:
+            break
+        lam, n, k = (float(x) for x in parts)
+        assert lam > lam_prev
+        lam_prev = lam
+        if 0.30 <= lam <= 1.20:
+            alpha = 4e6 * 3.141592653589793 * k / lam
+            rows.append(f"{lam * 1000:.2f},{n:.6f},{k:.4e},{alpha:.4e}")
+    assert len(rows) > 100
+    return ("\n".join(rows) + "\n").encode("ascii")
+
+
 def main():
     os.makedirs(RAW, exist_ok=True)
     data = {}
@@ -195,6 +224,9 @@ def main():
     made = {name: clean(b) for name, b in data.items()}
     made["indices.csv"] = table(fs)
     made["glasses.csv"] = glass_table()
+    seg = get(BASE + SEGELSTEIN[0], "segelstein.yml")
+    assert hashlib.sha256(seg).hexdigest() == SEGELSTEIN[1], "Segelstein.yml has another SHA-256"
+    made["water-absorption.csv"] = absorption_table(seg)
     if sys.argv[1:] == ["--write"]:
         os.makedirs(OUT, exist_ok=True)
         for name, b in made.items():
@@ -204,7 +236,8 @@ def main():
     for name, b in made.items():
         with open(os.path.join(OUT, name), "rb") as f:
             assert f.read() == b, "extract/" + name + " differs"
-    print("ok: 3 files at commit", COMMIT[:12] + ",", len(WAVELENGTHS), "rows in indices.csv,", len(GLASSES), "glasses")
+    print("ok: 3 files at commit", COMMIT[:12] + ",", len(WAVELENGTHS), "rows in indices.csv,", len(GLASSES), "glasses,",
+          made["water-absorption.csv"].count(b"\n") - 1, "rows in water-absorption.csv")
 
 
 if __name__ == "__main__":
