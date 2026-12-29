@@ -1,0 +1,74 @@
+# F6, chapter 5, fig:mcm-chain (sec:mcm-tuning). A Metropolis chain of 1000 steps on a normal target in two
+# dimensions, from the origin. You set the correlation r of the target and the width s of the Gaussian step. The
+# numbers of the chain come from a fixed seed, so the same sliders give the same chain. The start, r = 0.9 and
+# s = 1, is the still figs/F6/f6-05-chain.py: the acceptance rate 30.9 percent and the standard deviation 0.85 of
+# x along the chain, against 1 for the target.
+inputs:
+  - key: r
+    label:
+      en: "Correlation of the target, <var>r</var>"
+      vi: "Hệ số tương quan của phân bố đích, <var>r</var>"
+    min: 0
+    max: 0.99
+    step: 0.01
+    start: 0.9
+  - key: s
+    label:
+      en: "Width of the step, <var>s</var>"
+      vi: "Độ rộng bước, <var>s</var>"
+    min: 0.05
+    max: 5
+    step: 0.05
+    start: 1
+readout:
+  - key: acc
+    label:
+      en: "Steps accepted"
+      vi: "Số bước được nhận"
+    unit: "%"
+    digits: 1
+  - key: sd
+    label:
+      en: "Standard deviation of x along the chain (target 1)"
+      vi: "Độ lệch chuẩn của x dọc theo chuỗi (đích là 1)"
+    digits: 2
+  - key: jump
+    label:
+      en: "Mean squared jump in x"
+      vi: "Bước nhảy bình phương trung bình theo x"
+    digits: 3
+say:
+  timid:
+    en: "Timid: most steps are accepted, but each is short, and the chain crawls through the target."
+    vi: "Rụt rè: hầu hết các bước được nhận, nhưng bước nào cũng ngắn, nên chuỗi bò rất chậm qua phân bố đích."
+  fair:
+    en: "The chain crosses the target in a few dozen steps: long steps, and enough of them accepted."
+    vi: "Chuỗi đi qua phân bố đích trong vài chục bước: bước dài, và đủ nhiều bước được nhận."
+  bold:
+    en: "Bold: the steps land far outside the target, so almost all are refused and the chain sits still."
+    vi: "Liều lĩnh: các bước rơi xa ngoài phân bố đích, nên gần như bước nào cũng bị từ chối và chuỗi đứng yên."
+# The values, from node on server3 with the model of figure.js.
+checks:
+  # the start: the still
+  - in: {}
+    out: {acc: 30.9, sd: 0.8513217650396679, jump: 0.13521228188287995, say: fair}
+  # a timid chain: short steps, most accepted, and the chain has not yet spread over the target
+  - in: {s: 0.1}
+    out: {acc: 88.7, sd: 0.7211616385719734, jump: 0.008014686207878053, say: timid}
+  - in: {s: 0.3}
+    out: {acc: 70.7, sd: 0.8742102026881912, jump: 0.05045358304728426, say: timid}
+  # a bold chain: few steps accepted
+  - in: {s: 2.4}
+    out: {acc: 10.5, sd: 0.7956797782378765, jump: 0.1827928968128564, say: fair}
+  - in: {s: 5}
+    out: {acc: 2.6, sd: 0.8131739286740695, jump: 0.06397093119287098, say: bold}
+  # no correlation: the same step moves the chain much farther
+  - in: {r: 0}
+    out: {acc: 55.3, sd: 1.0215688326816001, jump: 0.3629826897600718, say: fair}
+  - in: {r: 0, s: 2.4}
+    out: {acc: 22.9, sd: 1.0252084895832412, jump: 0.34866909282082986, say: fair}
+  # a narrow valley: the step must shrink to the narrow width
+  - in: {r: 0.99}
+    out: {acc: 11.8, sd: 1.001403840528242, jump: 0.05419985935188501, say: fair}
+  - in: {r: 0.99, s: 0.3}
+    out: {acc: 35.8, sd: 0.7118932477596406, jump: 0.018210868416987856, say: fair}

@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-05-opening.py in Vietnamese.
+'(a)~two parameters: a grid': '(a)~hai tham số: một lưới'
+'$\text{offset}$': '$\text{độ dời}$'
+'(b)~twenty parameters: a chain': '(b)~hai mươi tham số: một chuỗi'
+'Two graphs. (a) A map of q0, from -0.6 to -0.3, against delta, from 0 to 0.064, covered by a regular grid of 240 grey dots. Two nested tilted ovals around delta = 0.032, q0 = -0.45 hold only 29 of them, drawn in colour. (b) Twenty offsets, from -0.08 to 0.08, against the redshift from 0 to 0.5. Each has a black bar of about plus or minus 0.02, and a coloured dot for the mean of the chain sits on the centre of each bar. The offsets scatter about zero.': 'Hai đồ thị. (a) Một bản đồ của q0, từ -0,6 đến -0,3, theo delta, từ 0 đến 0,064, phủ bởi một lưới đều gồm 240 chấm xám. Hai hình bầu dục nghiêng lồng nhau quanh delta = 0,032, q0 = -0,45 chỉ chứa 29 chấm trong số đó, vẽ bằng màu. (b) Hai mươi độ dời, từ -0,08 đến 0,08, theo dịch chuyển đỏ từ 0 đến 0,5. Mỗi độ dời có một thanh đen khoảng cộng trừ 0,02, và một chấm màu của trung bình của chuỗi nằm ở tâm mỗi thanh. Các độ dời phân tán quanh không.'

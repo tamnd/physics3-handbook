@@ -5,8 +5,8 @@ description: >-
 slug: quantum-mechanics
 level: undergraduate
 year: 2
-budget: 672
-# The budget of the plan, docs/plan/volumes/Q2.md: chapters of 612 pages and an apparatus of 60 pages, against the 500 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 went from 40 to 54 pages: 30 figures and 27 problems take the room. Chapter 2 went from 42 to 54 pages: 39 figures and 28 problems. Chapter 3 went from 42 to 46 pages: 29 figures and 25 problems. Chapter 4 went from 42 to 48 pages: 26 figures and 24 problems. Chapter 5 went from 44 to 50 pages: 32 figures and 26 problems. Chapter 6 went from 36 to 46 pages: 31 figures and 26 problems. Chapter 7 went from 44 to 54 pages: 38 figures and 28 problems. Chapter 8 went from 46 to 50 pages: 30 figures and 25 problems. Chapter 9 keeps its 44 pages: 27 figures and 23 problems.
+budget: 678
+# The budget of the plan, docs/plan/volumes/Q2.md: chapters of 618 pages and an apparatus of 60 pages, against the 500 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 went from 40 to 54 pages: 30 figures and 27 problems take the room. Chapter 2 went from 42 to 54 pages: 39 figures and 28 problems. Chapter 3 went from 42 to 46 pages: 29 figures and 25 problems. Chapter 4 went from 42 to 48 pages: 26 figures and 24 problems. Chapter 5 went from 44 to 50 pages: 32 figures and 26 problems. Chapter 6 went from 36 to 46 pages: 31 figures and 26 problems. Chapter 7 went from 44 to 54 pages: 38 figures and 28 problems. Chapter 8 went from 46 to 50 pages: 30 figures and 25 problems. Chapter 9 keeps its 44 pages: 27 figures and 23 problems. Chapter 10 went from 40 to 46 pages: 28 figures and 24 problems.
 prerequisites: [Q1]
 math3: [A2]
 units: SI
