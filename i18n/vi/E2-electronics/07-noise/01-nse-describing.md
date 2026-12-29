@@ -1,7 +1,7 @@
 ---
 title: Mô tả nhiễu
 source: content/E2-electronics/07-noise/01-nse-describing.md
-source_hash: "d5408b6a"
+source_hash: "33f9df78"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,13 +53,13 @@ $$ S_V = \frac{\overline{v^2}}{\Delta f} . $$ {#eq:nse-density}
 **Mật độ phổ nhiễu** $S_V(f)$ của một hiệu điện thế là bình phương trung bình của nó trên mỗi héc của một dải hẹp quanh tần số $f$, tính bằng $\mathrm{V^2/Hz}$. Căn bậc hai của nó, $\sqrt{S_V}$, tính bằng $\mathrm{V}/\sqrt{\mathrm{Hz}}$, là giá trị hiệu dụng trong một dải $\qty{1}{Hz}$. Với một dòng điện, đó là $S_I$, tính bằng $\mathrm{A^2/Hz}$.
 :::
 
-Bảng dữ liệu và sách này ghi căn bậc hai $\sqrt{S_V}$, và đơn vị lạ của nó đến từ phép khai căn. Bình phương trung bình của các dải riêng biệt cộng lại theo @eq:nse-quadrature, vì các hình sin trong chúng độc lập với nhau. Vì vậy bình phương trung bình tăng tỉ lệ với dải, và giá trị hiệu dụng tăng theo căn bậc hai của dải. Một bảng dữ liệu ghi $\qty{8}{nV/\sqrt{Hz}}$ có nghĩa là $\qty{8}{nV}$ hiệu dụng trong một dải $\qty{1}{Hz}$, và $\qty{800}{nV}$ trong $\qty{10}{kHz}$.
+Bảng dữ liệu và sách này ghi căn bậc hai $\sqrt{S_V}$, và đơn vị lạ của nó đến từ phép khai căn. Bình phương trung bình của các dải riêng biệt cộng lại theo @eq:nse-quadrature, vì các hình sin trong chúng độc lập với nhau. Vì vậy bình phương trung bình tăng tỉ lệ với dải, và giá trị hiệu dụng tăng theo căn bậc hai của dải. Một bảng dữ liệu ghi $\qty{8}{nV/Hz^{1/2}}$ có nghĩa là $\qty{8}{nV}$ hiệu dụng trong một dải $\qty{1}{Hz}$, và $\qty{800}{nV}$ trong $\qty{10}{kHz}$.
 
 ::: definition def:nse-white (Nhiễu trắng)
 Một **nhiễu trắng** có cùng một mật độ phổ ở mọi tần số đáng quan tâm. Trong một dải $\Delta f$, giá trị hiệu dụng của nó là $\sqrt{S_V\,\Delta f}$.
 :::
 
-Cái tên đến từ ánh sáng, nơi mọi màu gộp lại cho màu trắng. Nhiễu của một điện trở là trắng từ những tần số thấp nhất cho tới xa hơn mọi mạch trong sách này. Lấy một mật độ $\qty{12.7}{nV/\sqrt{Hz}}$. Trong một dải $\qty{1}{Hz}$, giá trị hiệu dụng là $\qty{12.7}{nV}$. Trong dải nghe được, rộng $\qty{20}{kHz}$, nó là $\qty{1.80}{\mu V}$. Một dải rộng gấp mười nghìn lần làm nhiễu tăng một trăm lần.
+Cái tên đến từ ánh sáng, nơi mọi màu gộp lại cho màu trắng. Nhiễu của một điện trở là trắng từ những tần số thấp nhất cho tới xa hơn mọi mạch trong sách này. Lấy một mật độ $\qty{12.7}{nV/Hz^{1/2}}$. Trong một dải $\qty{1}{Hz}$, giá trị hiệu dụng là $\qty{12.7}{nV}$. Trong dải nghe được, rộng $\qty{20}{kHz}$, nó là $\qty{1.80}{\mu V}$. Một dải rộng gấp mười nghìn lần làm nhiễu tăng một trăm lần.
 
 ## Băng thông nhiễu
 
@@ -86,12 +86,12 @@ Một phép đo tốt khi tín hiệu của nó nổi cao hẳn trên nhiễu. T
 **Tỉ số tín hiệu trên nhiễu** là bình phương trung bình của một tín hiệu chia cho bình phương trung bình của nhiễu trong cùng một dải, $\mathrm{SNR} = v_\mathrm{s,rms}^2/v_\mathrm{n,rms}^2$. Tính bằng đêxiben, nó là $10\log_{10}\mathrm{SNR}$.
 :::
 
-Một tỉ số bằng 1, hay $\qty{0}{dB}$, là khoảng mức mà một tín hiệu vẫn còn tìm thấy được. Vì vậy tín hiệu nhỏ nhất bạn đo được cỡ nhiễu trong dải của bạn. Dải tần là đòn bẩy, vì nhiễu giảm theo $\sqrt{\Delta f}$ còn một hình sin giữ nguyên độ lớn trong mọi dải chứa tần số của nó.
+Một tỉ số bằng 1, hay 0 dB, là khoảng mức mà một tín hiệu vẫn còn tìm thấy được. Vì vậy tín hiệu nhỏ nhất bạn đo được cỡ nhiễu trong dải của bạn. Dải tần là đòn bẩy, vì nhiễu giảm theo $\sqrt{\Delta f}$ còn một hình sin giữ nguyên độ lớn trong mọi dải chứa tần số của nó.
 
 ::: example ex:nse-snr (Một hình sin nhỏ trong nhiễu của một điện trở)
-*Bài toán.* Một cảm biến có điện trở $\qty{10}{kΩ}$ cho một hình sin biên độ $\qty{1.0}{\mu V}$ ở $\qty{1}{kHz}$. Điện trở của nó có nhiễu trắng $\qty{12.7}{nV/\sqrt{Hz}}$. Tìm tỉ số tín hiệu trên nhiễu trong một dải $\qty{20}{kHz}$ và trong một dải $\qty{10}{Hz}$ quanh $\qty{1}{kHz}$.
+*Bài toán.* Một cảm biến có điện trở $\qty{10}{kΩ}$ cho một hình sin biên độ $\qty{1.0}{\mu V}$ ở $\qty{1}{kHz}$. Điện trở của nó có nhiễu trắng $\qty{12.7}{nV/Hz^{1/2}}$. Tìm tỉ số tín hiệu trên nhiễu trong một dải $\qty{20}{kHz}$ và trong một dải $\qty{10}{Hz}$ quanh $\qty{1}{kHz}$.
 
-*Lời giải.* Hình sin có giá trị hiệu dụng $\qty{1.0}{\mu V}/\sqrt{2} = \qty{0.707}{\mu V}$. Trong $\qty{20}{kHz}$, nhiễu là $\qty{12.7}{nV/\sqrt{Hz}} \times \sqrt{\qty{20000}{Hz}} = \qty{1.80}{\mu V}$, nên
+*Lời giải.* Hình sin có giá trị hiệu dụng $\qty{1.0}{\mu V}/\sqrt{2} = \qty{0.707}{\mu V}$. Trong $\qty{20}{kHz}$, nhiễu là $\qty{12.7}{nV/Hz^{1/2}} \times \sqrt{\qty{20000}{Hz}} = \qty{1.80}{\mu V}$, nên
 $$ \mathrm{SNR} = \left(\frac{0.707}{1.80}\right)^2 = 0.154 , $$
 tức $-8{,}1$ dB. Hình sin chìm trong nhiễu. Trong $\qty{10}{Hz}$, nhiễu là $\qty{40.2}{nV}$, và tỉ số là $(0{,}707/0{,}0402)^2 = 309$, tức $+24{,}9$ dB.
 
@@ -103,7 +103,7 @@ tức $-8{,}1$ dB. Hình sin chìm trong nhiễu. Trong $\qty{10}{Hz}$, nhiễu 
 Một card âm thanh có thể ghi nhiễu trong vài giây, và một chương trình biến bản ghi thành một mật độ phổ. Nó cắt bản ghi thành các đoạn, tìm phổ của mỗi đoạn bằng phép biến đổi Fourier nhanh ở math3:C6, và bình phương các độ lớn. Một đoạn $\qty{0.1}{s}$ chứa 4800 mẫu và cho các khoảng tần số rộng $\qty{10}{Hz}$.
 
 ::: figure fig:nse-welch {fig=e2-07-welch width=1 interactive=nse-averaging}
-Mật độ phổ của một nhiễu trắng $\qty{12.7}{nV/\sqrt{Hz}}$, tìm từ một bản ghi mô phỏng theo các đoạn $\qty{0.1}{s}$, với các khoảng tần số $\qty{10}{Hz}$. (a) Một đoạn: các giá trị tản mát cỡ chính độ lớn của chúng. (b) Trung bình của 20 đoạn, một bản ghi $\qty{2}{s}$: độ tản mát giảm còn khoảng 22 %. (c) Trung bình của 400 đoạn: khoảng 5 %. Đường nét đứt là mật độ thật. Trong hình động, bạn đặt số đoạn và độ dài của chúng.
+Mật độ phổ của một nhiễu trắng $\qty{12.7}{nV/Hz^{1/2}}$, tìm từ một bản ghi mô phỏng theo các đoạn $\qty{0.1}{s}$, với các khoảng tần số $\qty{10}{Hz}$. (a) Một đoạn: các giá trị tản mát cỡ chính độ lớn của chúng. (b) Trung bình của 20 đoạn, một bản ghi $\qty{2}{s}$: độ tản mát giảm còn khoảng 22 %. (c) Trung bình của 400 đoạn: khoảng 5 %. Đường nét đứt là mật độ thật. Trong hình động, bạn đặt số đoạn và độ dài của chúng.
 :::
 
 Phổ của một đoạn tốt đến đâu? @fig:nse-welch (a) cho thấy nó kém: mỗi khoảng tần số của một nhiễu tản mát cỡ chính độ lớn của nó, dù đoạn dài bao nhiêu. Một đoạn dài hơn cho các khoảng tần số hẹp hơn, chứ không ổn định hơn. Điều giúp ích là lấy trung bình phổ của nhiều đoạn. Độ tản mát của trung bình $M$ đoạn giảm theo $1/\sqrt{M}$: 22 % với 20 đoạn và 5 % với 400 đoạn. Đó là phương pháp Welch, và mọi chương trình hiển thị phổ nhiễu đều dùng nó. Bài thực hành của chương này tìm hằng số Boltzmann từ một trung bình như thế.
@@ -111,5 +111,5 @@ Phổ của một đoạn tốt đến đâu? @fig:nse-welch (a) cho thấy nó 
 ::: check chk:nse-describing
 1. Một nhiễu trông cao khoảng $\qty{30}{mV}$ trên một máy hiện sóng. Ước lượng giá trị hiệu dụng của nó.
 2. Ba nhiễu độc lập $\qty{2}{\mu V}$, $\qty{3}{\mu V}$ và $\qty{6}{\mu V}$ hiệu dụng cộng lại. Tìm tổng. Nếu bỏ nguồn $\qty{6}{\mu V}$ thì tổng là bao nhiêu?
-3. Một nhiễu trắng $\qty{20}{nV/\sqrt{Hz}}$ đi qua một bộ lọc thông thấp RC có tần số gãy ở $\qty{1}{kHz}$. Tìm nhiễu hiệu dụng ở đầu ra.
+3. Một nhiễu trắng $\qty{20}{nV/Hz^{1/2}}$ đi qua một bộ lọc thông thấp RC có tần số gãy ở $\qty{1}{kHz}$. Tìm nhiễu hiệu dụng ở đầu ra.
 :::

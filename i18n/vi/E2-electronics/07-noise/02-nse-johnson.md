@@ -1,7 +1,7 @@
 ---
 title: Nhiễu Johnson
 source: content/E2-electronics/07-noise/02-nse-johnson.md
-source_hash: "ead3223a"
+source_hash: "ede5bea8"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,31 +28,31 @@ $$ S_V = 4k_\mathrm{B}TR , \qquad v_\mathrm{rms} = \sqrt{4k_\mathrm{B}TR\,\Delta
 trong một dải $\Delta f$. Nó cũng được gọi là nhiễu nhiệt, hay nhiễu Johnson-Nyquist.
 :::
 
-Các con số rất nhỏ. Ở $\qty{20}{°C}$, $4k_\mathrm{B}T = \qty{1.62e-20}{J}$. Một điện trở $\qty{1}{kΩ}$ cho $\qty{4.0}{nV/\sqrt{Hz}}$, và căn bậc hai tăng theo $\sqrt{R}$: $\qty{12.7}{nV/\sqrt{Hz}}$ với $\qty{10}{kΩ}$ và $\qty{127}{nV/\sqrt{Hz}}$ với $\qty{1}{MΩ}$. Trong dải của @fig:nse-opening, từ $\qty{20}{Hz}$ đến $\qty{20}{kHz}$, điện trở một mêgaôm cho $\qty{127}{nV/\sqrt{Hz}} \times \sqrt{\qty{19980}{Hz}} = \qty{18.0}{\mu V}$ hiệu dụng.
+Các con số rất nhỏ. Ở $\qty{20}{°C}$, $4k_\mathrm{B}T = \qty{1.62e-20}{J}$. Một điện trở $\qty{1}{kΩ}$ cho $\qty{4.0}{nV/Hz^{1/2}}$, và căn bậc hai tăng theo $\sqrt{R}$: $\qty{12.7}{nV/Hz^{1/2}}$ với $\qty{10}{kΩ}$ và $\qty{127}{nV/Hz^{1/2}}$ với $\qty{1}{MΩ}$. Trong dải của @fig:nse-opening, từ $\qty{20}{Hz}$ đến $\qty{20}{kHz}$, điện trở một mêgaôm cho $\qty{127}{nV/Hz^{1/2}} \times \sqrt{\qty{19980}{Hz}} = \qty{18.0}{\mu V}$ hiệu dụng.
 
 ::: example ex:nse-ten-kilohm (Nhiễu của một điện trở trên bàn)
 *Bài toán.* Tìm hiệu điện thế nhiễu hiệu dụng của một điện trở $\qty{10}{kΩ}$ ở $\qty{20}{°C}$ trong một dải $\qty{1}{Hz}$ và trong một dải $\qty{10}{kHz}$. Đây là câu trả lời cho @fig:nse-predict.
 
 *Lời giải.* Với $T = \qty{293.15}{K}$,
 $$ S_V = 4 \times \qty{1.380649e-23}{J/K} \times \qty{293.15}{K} \times \qty{10000}{Ω} = \qty{1.62e-16}{V^2/Hz} . $$
-Căn bậc hai của nó là $\qty{12.7}{nV/\sqrt{Hz}}$, nên một dải $\qty{1}{Hz}$ chứa $\qty{12.7}{nV}$ hiệu dụng, lựa chọn thứ hai của @fig:nse-predict. Một dải $\qty{10}{kHz}$ chứa nhiều hơn $\sqrt{10\,000} = 100$ lần, tức $\qty{1.27}{\mu V}$.
+Căn bậc hai của nó là $\qty{12.7}{nV/Hz^{1/2}}$, nên một dải $\qty{1}{Hz}$ chứa $\qty{12.7}{nV}$ hiệu dụng, lựa chọn thứ hai của @fig:nse-predict. Một dải $\qty{10}{kHz}$ chứa nhiều hơn $\sqrt{10\,000} = 100$ lần, tức $\qty{1.27}{\mu V}$.
 
 *Kiểm tra.* Đơn vị: $\mathrm{J} = \mathrm{V\,A\,s}$ và $\mathrm{Ω} = \mathrm{V/A}$, nên $\mathrm{J\,Ω} = \mathrm{V^2\,s} = \mathrm{V^2/Hz}$. Dải tăng mười nghìn lần, nhưng giá trị hiệu dụng chỉ tăng một trăm lần, như với mọi nhiễu trắng.
 :::
 
-Làm lạnh có giúp nhiều không? Ít hơn bạn mong. Trong nước đá đang tan, ở $\qty{273}{K}$, cùng điện trở ấy cho $\qty{12.3}{nV/\sqrt{Hz}}$, chỉ nhỏ hơn 3,5 % về giá trị hiệu dụng. Trong nitơ lỏng, ở $\qty{77}{K}$, nó cho $\qty{6.5}{nV/\sqrt{Hz}}$, bằng một nửa giá trị ở nhiệt độ phòng. Bài thực hành của chương này dùng nước đá: một thay đổi 7 % của bình phương trung bình là nhỏ, nhưng đủ để cho thấy nhiễu đi theo nhiệt độ.
+Làm lạnh có giúp nhiều không? Ít hơn bạn mong. Trong nước đá đang tan, ở $\qty{273}{K}$, cùng điện trở ấy cho $\qty{12.3}{nV/Hz^{1/2}}$, chỉ nhỏ hơn 3,5 % về giá trị hiệu dụng. Trong nitơ lỏng, ở $\qty{77}{K}$, nó cho $\qty{6.5}{nV/Hz^{1/2}}$, bằng một nửa giá trị ở nhiệt độ phòng. Bài thực hành của chương này dùng nước đá: một thay đổi 7 % của bình phương trung bình là nhỏ, nhưng đủ để cho thấy nhiễu đi theo nhiệt độ.
 
 ## Mô hình của một điện trở có nhiễu
 
 Với một mạch, một điện trở có nhiễu là một điện trở không nhiễu có một nguồn nhiễu bên trong. Dạng Thévenin đặt một nguồn hiệu điện thế $\sqrt{4k_\mathrm{B}TR}$ mắc nối tiếp (@sec:ckt-thevenin). Dạng Norton đặt một nguồn dòng $\sqrt{4k_\mathrm{B}T/R}$ mắc song song (@sec:ckt-norton). Hai dạng cho cùng một nhiễu ở hai cực, vì nguồn dòng nhân với $R$ bằng nguồn hiệu điện thế.
 
 ::: figure fig:nse-johnson-model {fig=e2-07-johnson-model width=1}
-(a) Một điện trở thật, có nhiễu. (b) Mô hình Thévenin: một điện trở $R$ không nhiễu mắc nối tiếp với một hiệu điện thế nhiễu có mật độ phổ $4k_\mathrm{B}TR$. (c) Mô hình Norton: một điện trở $R$ không nhiễu mắc song song với một dòng nhiễu có mật độ phổ $4k_\mathrm{B}T/R$. Với $\qty{10}{kΩ}$ ở $\qty{20}{°C}$, các nguồn là $\qty{12.7}{nV/\sqrt{Hz}}$ và $\qty{1.27}{pA/\sqrt{Hz}}$.
+(a) Một điện trở thật, có nhiễu. (b) Mô hình Thévenin: một điện trở $R$ không nhiễu mắc nối tiếp với một hiệu điện thế nhiễu có mật độ phổ $4k_\mathrm{B}TR$. (c) Mô hình Norton: một điện trở $R$ không nhiễu mắc song song với một dòng nhiễu có mật độ phổ $4k_\mathrm{B}T/R$. Với $\qty{10}{kΩ}$ ở $\qty{20}{°C}$, các nguồn là $\qty{12.7}{nV/Hz^{1/2}}$ và $\qty{1.27}{pA/Hz^{1/2}}$.
 :::
 
 Nên dùng dạng nào? Dạng dòng điện cho thấy một điều mà dạng hiệu điện thế che đi. Một điện trở lớn hơn có hiệu điện thế nhiễu lớn hơn nhưng dòng nhiễu nhỏ hơn. Một mạch đọc dòng điện, như bộ khuếch đại điốt quang ở @sec:opa-transimpedance, muốn điện trở của nó lớn, không phải nhỏ.
 
-Hai điện trở mắc nối tiếp có các nguồn độc lập, nên bình phương trung bình của chúng cộng lại theo @eq:nse-quadrature: $4k_\mathrm{B}T(R_1 + R_2)$. Đó là nhiễu của một điện trở $R_1 + R_2$, đúng như phải thế. Hai điện trở mắc song song cho nhiễu của điện trở tương đương song song: hai điện trở $\qty{10}{kΩ}$ cho $\qty{9.0}{nV/\sqrt{Hz}}$, nhiễu của $\qty{5}{kΩ}$. Chỉ điện trở ở hai cực là đáng kể, không phải các phần tạo nên nó.
+Hai điện trở mắc nối tiếp có các nguồn độc lập, nên bình phương trung bình của chúng cộng lại theo @eq:nse-quadrature: $4k_\mathrm{B}T(R_1 + R_2)$. Đó là nhiễu của một điện trở $R_1 + R_2$, đúng như phải thế. Hai điện trở mắc song song cho nhiễu của điện trở tương đương song song: hai điện trở $\qty{10}{kΩ}$ cho $\qty{9.0}{nV/Hz^{1/2}}$, nhiễu của $\qty{5}{kΩ}$. Chỉ điện trở ở hai cực là đáng kể, không phải các phần tạo nên nó.
 
 ## Công thức đến từ đâu
 
@@ -70,7 +70,7 @@ Lập luận của Nyquist. (a) Hai điện trở cùng $R$ và cùng $T$ nối 
 
 Bước cuối là lí thuyết mạch. Trên @fig:nse-nyquist (b), hiệu điện thế nhiễu $v$ của điện trở bên trái đẩy một dòng điện $v/(2R)$ qua hai điện trở mắc nối tiếp. Công suất trên điện trở bên phải là $\overline{v^2}/(4R)$. Cho nó bằng $k_\mathrm{B}T\,\Delta f$ ta được $\overline{v^2} = 4k_\mathrm{B}TR\,\Delta f$, tức là @eq:nse-johnson.
 
-Công suất $k_\mathrm{B}T\,\Delta f$ là công suất nhiễu lớn nhất mà một điện trở có thể cấp cho một tải. Nó không phụ thuộc vào $R$. Ở $\qty{290}{K}$, nó là $\qty{4.0e-21}{W}$ trên mỗi héc, hay $\qty{-174}{dBm}$ trên mỗi héc, mức sàn của mọi máy thu vô tuyến.
+Công suất $k_\mathrm{B}T\,\Delta f$ là công suất nhiễu lớn nhất mà một điện trở có thể cấp cho một tải. Nó không phụ thuộc vào $R$. Ở $\qty{290}{K}$, nó là $\qty{4.0e-21}{W}$ trên mỗi héc, hay $-174$ dBm trên mỗi héc, mức sàn của mọi máy thu vô tuyến.
 
 ## Kiểm tra bằng một tụ điện
 
@@ -99,7 +99,7 @@ Một tụ điện hay một cuộn cảm lí tưởng không tạo ra nhiễu J
 Một dòng điện chạy qua điện trở có thể thêm một nhiễu nữa, ngoài nhiễu Johnson. Điện trở than là tệ nhất; điện trở màng kim loại gần lí tưởng. Nhiễu thêm ấy thuộc loại $1/f$ ở @sec:nse-flicker. Bản thân nhiễu Johnson không cần dòng điện, và nó như nhau dù có hay không có dòng.
 
 ::: figure fig:nse-johnson {fig=e2-07-johnson width=1 interactive=nse-johnson}
-Nhiễu Johnson của một điện trở $\qty{100}{kΩ}$ ở $\qty{20}{°C}$, mô phỏng. (a) Vết nhiễu trong một dải $\qty{20}{kHz}$: $\qty{5.7}{\mu V}$ hiệu dụng. (b) Mật độ phổ của nó: phẳng ở $\qty{40}{nV/\sqrt{Hz}}$ cho tới bờ của dải. Trong hình động, bạn đặt $R$, $T$ và dải tần, rồi xem vết nhiễu và phổ.
+Nhiễu Johnson của một điện trở $\qty{100}{kΩ}$ ở $\qty{20}{°C}$, mô phỏng. (a) Vết nhiễu trong một dải $\qty{20}{kHz}$: $\qty{5.7}{\mu V}$ hiệu dụng. (b) Mật độ phổ của nó: phẳng ở $\qty{40}{nV/Hz^{1/2}}$ cho tới bờ của dải. Trong hình động, bạn đặt $R$, $T$ và dải tần, rồi xem vết nhiễu và phổ.
 :::
 
 @fig:nse-johnson ghép các phần lại với nhau. Một $R$ lớn hơn hay một điện trở nóng hơn nâng đường phẳng của phổ lên. Một dải rộng hơn cho nhiều nhiễu hơn đi qua, và vết nhiễu tăng theo căn bậc hai của dải.

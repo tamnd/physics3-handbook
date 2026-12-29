@@ -14,12 +14,12 @@ title: Solutions
 ::: answer chk:nse-describing
 1. The trace is about $6\sigma$ tall, so $\sigma \approx \qty{30}{mV}/6 = \qty{5}{mV}$.
 2. The mean squares add to $4 + 9 + 36 = 49$ in squared microvolts, so the sum is $\qty{7.0}{\mu V}$. Without the $\qty{6}{\mu V}$ source, $\sqrt{13} = 3.6$ gives $\qty{3.6}{\mu V}$.
-3. The noise bandwidth is $(\pi/2) \times \qty{1}{kHz} = \qty{1.57}{kHz}$, so the noise is $\qty{20}{nV/\sqrt{Hz}} \times \sqrt{\qty{1571}{Hz}} = \qty{0.79}{\mu V}$.
+3. The noise bandwidth is $(\pi/2) \times \qty{1}{kHz} = \qty{1.57}{kHz}$, so the noise is $\qty{20}{nV/Hz^{1/2}} \times \sqrt{\qty{1571}{Hz}} = \qty{0.79}{\mu V}$.
 :::
 
 ::: answer chk:nse-johnson
-1. $\sqrt{\qty{1.62e-20}{J} \times \qty{4700}{Ω}} = \qty{8.7}{nV/\sqrt{Hz}}$, and in $\qty{20}{kHz}$ it gives $\qty{1.23}{\mu V}$.
-2. The pair is $\qty{50}{kΩ}$, and $\sqrt{4k_\mathrm{B}T/R} = \qty{0.57}{pA/\sqrt{Hz}}$.
+1. $\sqrt{\qty{1.62e-20}{J} \times \qty{4700}{Ω}} = \qty{8.7}{nV/Hz^{1/2}}$, and in $\qty{20}{kHz}$ it gives $\qty{1.23}{\mu V}$.
+2. The pair is $\qty{50}{kΩ}$, and $\sqrt{4k_\mathrm{B}T/R} = \qty{0.57}{pA/Hz^{1/2}}$.
 3. $\sqrt{k_\mathrm{B}T/C} = \sqrt{\qty{4.05e-21}{J}/\qty{1}{pF}} = \qty{64}{\mu V}$.
 :::
 
@@ -30,7 +30,7 @@ title: Solutions
 :::
 
 ::: answer chk:nse-flicker
-1. By @eq:nse-flicker, $\qty{10}{nV/\sqrt{Hz}} \times \sqrt{11} = \qty{33}{nV/\sqrt{Hz}}$ at $\qty{1}{Hz}$, and $\qty{10}{nV/\sqrt{Hz}} \times \sqrt{1.01} = \qty{10.05}{nV/\sqrt{Hz}}$ at $\qty{1}{kHz}$.
+1. By @eq:nse-flicker, $\qty{10}{nV/Hz^{1/2}} \times \sqrt{11} = \qty{33}{nV/Hz^{1/2}}$ at $\qty{1}{Hz}$, and $\qty{10}{nV/Hz^{1/2}} \times \sqrt{1.01} = \qty{10.05}{nV/Hz^{1/2}}$ at $\qty{1}{kHz}$.
 2. It stays the same. A mean over a time $T$ cuts what changes faster than about $1/T$, and the comparison of neighbouring means cuts what changes far more slowly. That band has a fixed ratio of edges, so it holds the same share of $1/f$ noise for $\qty{10}{s}$ and for $\qty{100}{s}$. What grows is the spread of the values within the longer record.
 3. Hum. A noise in each bin would fall to half its mean square, and its root by $\sqrt{2}$.
 :::
@@ -39,15 +39,15 @@ title: Solutions
 ## Exercises
 
 ::: answer exr:nse-budget
-(a) 12.7, 8.0 and $\qty{10.0}{nV/\sqrt{Hz}}$; the sum is $\qty{18.1}{nV/\sqrt{Hz}}$. (b) $\qty{2.55}{\mu V}$. (c) The resistor: $\qty{14.3}{nV/\sqrt{Hz}}$.
+(a) 12.7, 8.0 and $\qty{10.0}{nV/Hz^{1/2}}$; the sum is $\qty{18.1}{nV/Hz^{1/2}}$. (b) $\qty{2.55}{\mu V}$. (c) The resistor: $\qty{14.3}{nV/Hz^{1/2}}$.
 :::
 
 ::: solution exr:nse-budget
-(a) The resistor gives $\sqrt{\qty{1.62e-20}{J} \times \qty{10}{kΩ}} = \qty{12.7}{nV/\sqrt{Hz}}$. The current noise gives $\qty{1.0}{pA/\sqrt{Hz}} \times \qty{10}{kΩ} = \qty{10.0}{nV/\sqrt{Hz}}$. The three are independent, so their densities add: $12.7^2 + 8.0^2 + 10.0^2 = 326$, and the root is $\qty{18.1}{nV/\sqrt{Hz}}$.
+(a) The resistor gives $\sqrt{\qty{1.62e-20}{J} \times \qty{10}{kΩ}} = \qty{12.7}{nV/Hz^{1/2}}$. The current noise gives $\qty{1.0}{pA/Hz^{1/2}} \times \qty{10}{kΩ} = \qty{10.0}{nV/Hz^{1/2}}$. The three are independent, so their densities add: $12.7^2 + 8.0^2 + 10.0^2 = 326$, and the root is $\qty{18.1}{nV/Hz^{1/2}}$.
 
-(b) $\qty{18.1}{nV/\sqrt{Hz}} \times \sqrt{\qty{20000}{Hz}} = \qty{2.55}{\mu V}$.
+(b) $\qty{18.1}{nV/Hz^{1/2}} \times \sqrt{\qty{20000}{Hz}} = \qty{2.55}{\mu V}$.
 
-(c) Halving the largest source helps most. With the resistor noise halved, the sum is $\qty{14.3}{nV/\sqrt{Hz}}$. Halving the current noise gives 15.8, and halving the voltage noise 16.7. Halving the resistor noise needs a source of a quarter of the resistance, which also quarters the share of the current noise.
+(c) Halving the largest source helps most. With the resistor noise halved, the sum is $\qty{14.3}{nV/Hz^{1/2}}$. Halving the current noise gives 15.8, and halving the voltage noise 16.7. Halving the resistor noise needs a source of a quarter of the resistance, which also quarters the share of the current noise.
 :::
 
 ::: answer exr:nse-two-rc
@@ -75,21 +75,21 @@ title: Solutions
 :::
 
 ::: answer exr:nse-snr-band
-(a) 1, or $\qty{0}{dB}$. (b) $\qty{200}{Hz}$.
+(a) 1, or 0 dB. (b) $\qty{200}{Hz}$.
 :::
 
 ::: solution exr:nse-snr-band
-(a) The sine has $\qty{10}{\mu V}/\sqrt{2} = \qty{7.07}{\mu V}$ rms. The noise in $\qty{20}{kHz}$ is $\qty{50}{nV/\sqrt{Hz}} \times 141 = \qty{7.07}{\mu V}$. The ratio of the mean squares is 1, or $\qty{0}{dB}$.
+(a) The sine has $\qty{10}{\mu V}/\sqrt{2} = \qty{7.07}{\mu V}$ rms. The noise in $\qty{20}{kHz}$ is $\qty{50}{nV/Hz^{1/2}} \times 141 = \qty{7.07}{\mu V}$. The ratio of the mean squares is 1, or 0 dB.
 
-(b) A ratio of 100 needs a noise ten times smaller, $\qty{0.707}{\mu V}$. That is $\qty{50}{nV/\sqrt{Hz}} \times \sqrt{\Delta f}$ for $\Delta f = (0.707/0.050)^2 = \qty{200}{Hz}$, a band a hundred times narrower.
+(b) A ratio of 100 needs a noise ten times smaller, $\qty{0.707}{\mu V}$. That is $\qty{50}{nV/Hz^{1/2}} \times \sqrt{\Delta f}$ for $\Delta f = (0.707/0.050)^2 = \qty{200}{Hz}$, a band a hundred times narrower.
 :::
 
 ::: answer exr:nse-ice
-(a) $\qty{40.2}{nV/\sqrt{Hz}}$ and $\qty{5.69}{\mu V}$; $\qty{38.8}{nV/\sqrt{Hz}}$ and $\qty{5.49}{\mu V}$. (b) 6.8 %. (c) 0.7 %; yes.
+(a) $\qty{40.2}{nV/Hz^{1/2}}$ and $\qty{5.69}{\mu V}$; $\qty{38.8}{nV/Hz^{1/2}}$ and $\qty{5.49}{\mu V}$. (b) 6.8 %. (c) 0.7 %; yes.
 :::
 
 ::: solution exr:nse-ice
-(a) At $\qty{293.15}{K}$, $S_V = 4k_\mathrm{B}TR = \qty{1.62e-15}{V^2/Hz}$, with the root $\qty{40.2}{nV/\sqrt{Hz}}$. In $\qty{20}{kHz}$ it gives $\qty{5.69}{\mu V}$. At $\qty{273.15}{K}$ the root is $\qty{38.8}{nV/\sqrt{Hz}}$, and the noise $\qty{5.49}{\mu V}$.
+(a) At $\qty{293.15}{K}$, $S_V = 4k_\mathrm{B}TR = \qty{1.62e-15}{V^2/Hz}$, with the root $\qty{40.2}{nV/Hz^{1/2}}$. In $\qty{20}{kHz}$ it gives $\qty{5.69}{\mu V}$. At $\qty{273.15}{K}$ the root is $\qty{38.8}{nV/Hz^{1/2}}$, and the noise $\qty{5.49}{\mu V}$.
 
 (b) The mean square goes with $T$, so it falls by the ratio $273.15/293.15 = 0.932$, a fall of 6.8 %.
 
@@ -97,24 +97,24 @@ title: Solutions
 :::
 
 ::: answer exr:nse-divider
-(a) $\qty{1.16}{nV/\sqrt{Hz}}$ from $R_1$ and $\qty{3.66}{nV/\sqrt{Hz}}$ from $R_2$. (b) See the solution. (c) $\qty{3.84}{nV/\sqrt{Hz}}$, mostly from $R_2$.
+(a) $\qty{1.16}{nV/Hz^{1/2}}$ from $R_1$ and $\qty{3.66}{nV/Hz^{1/2}}$ from $R_2$. (b) See the solution. (c) $\qty{3.84}{nV/Hz^{1/2}}$, mostly from $R_2$.
 :::
 
 ::: solution exr:nse-divider
-(a) The source of $R_1$, $\qty{12.7}{nV/\sqrt{Hz}}$, reaches the output through the divider with the factor $R_2/(R_1 + R_2) = 1/11$, which gives $\qty{1.16}{nV/\sqrt{Hz}}$. The source of $R_2$, $\qty{4.02}{nV/\sqrt{Hz}}$, comes with the factor $R_1/(R_1 + R_2) = 10/11$, which gives $\qty{3.66}{nV/\sqrt{Hz}}$.
+(a) The source of $R_1$, $\qty{12.7}{nV/Hz^{1/2}}$, reaches the output through the divider with the factor $R_2/(R_1 + R_2) = 1/11$, which gives $\qty{1.16}{nV/Hz^{1/2}}$. The source of $R_2$, $\qty{4.02}{nV/Hz^{1/2}}$, comes with the factor $R_1/(R_1 + R_2) = 10/11$, which gives $\qty{3.66}{nV/Hz^{1/2}}$.
 
 (b) The mean squares add:
 $$ \frac{4k_\mathrm{B}T\,R_1R_2^2 + 4k_\mathrm{B}T\,R_2R_1^2}{(R_1 + R_2)^2} = \frac{4k_\mathrm{B}T\,R_1R_2(R_2 + R_1)}{(R_1 + R_2)^2} = 4k_\mathrm{B}T\,\frac{R_1R_2}{R_1 + R_2} . $$
 
-(c) $\sqrt{1.16^2 + 3.66^2} = \qty{3.84}{nV/\sqrt{Hz}}$, the noise of $\qty{909}{Ω}$. Most comes from $R_2$, since the divider shrinks the noise of $R_1$ eleven times. Only the resistance seen from the output counts.
+(c) $\sqrt{1.16^2 + 3.66^2} = \qty{3.84}{nV/Hz^{1/2}}$, the noise of $\qty{909}{Ω}$. Most comes from $R_2$, since the divider shrinks the noise of $R_1$ eleven times. Only the resistance seen from the output counts.
 :::
 
 ::: answer exr:nse-receiver
-(a) $\qty{4.0e-17}{W}$ or $\qty{-134}{dBm}$; $\qty{8.0e-14}{W}$ or $\qty{-101}{dBm}$. (b) $\qty{89}{nV}$. (c) $\qty{45}{nV}$ and $\qty{4.0e-17}{W}$, the power of (a).
+(a) $\qty{4.0e-17}{W}$ or $-134$ dBm; $\qty{8.0e-14}{W}$ or $-101$ dBm. (b) $\qty{89}{nV}$. (c) $\qty{45}{nV}$ and $\qty{4.0e-17}{W}$, the power of (a).
 :::
 
 ::: solution exr:nse-receiver
-(a) $k_\mathrm{B}T = \qty{4.0e-21}{J}$ at $\qty{290}{K}$. In $\qty{10}{kHz}$ the power is $\qty{4.0e-17}{W}$, which is $10\log_{10}(\qty{4.0e-17}{W}/\qty{1}{mW}) = \qty{-134}{dBm}$. In $\qty{20}{MHz}$ it is $\qty{8.0e-14}{W}$, or $\qty{-101}{dBm}$. A signal must exceed this floor to be received.
+(a) $k_\mathrm{B}T = \qty{4.0e-21}{J}$ at $\qty{290}{K}$. In $\qty{10}{kHz}$ the power is $\qty{4.0e-17}{W}$, which is $10\log_{10}(\qty{4.0e-17}{W}/\qty{1}{mW}) = -134$ dBm. In $\qty{20}{MHz}$ it is $\qty{8.0e-14}{W}$, or $-101$ dBm. A signal must exceed this floor to be received.
 
 (b) $\sqrt{4k_\mathrm{B}TR\,\Delta f} = \sqrt{4 \times \qty{4.0e-21}{J} \times \qty{50}{Ω} \times \qty{10}{kHz}} = \qty{89}{nV}$.
 
@@ -182,7 +182,7 @@ An average over $\qty{1}{ms}$ has a noise bandwidth of $\qty{500}{Hz}$.
 :::
 
 ::: solution exr:nse-flicker-band
-(a) The white part is $\qty{5.0}{nV/\sqrt{Hz}} \times \sqrt{\qty{9.9}{Hz}} = \qty{16}{nV}$. The $1/f$ part is $\sqrt{S_\mathrm{w}f_\mathrm{c}\ln(f_2/f_1)} = \qty{5.0}{nV/\sqrt{Hz}} \times \sqrt{\qty{200}{Hz} \times \ln 100} = \qty{152}{nV}$. In quadrature the sum is $\qty{153}{nV}$, almost all of it $1/f$ noise.
+(a) The white part is $\qty{5.0}{nV/Hz^{1/2}} \times \sqrt{\qty{9.9}{Hz}} = \qty{16}{nV}$. The $1/f$ part is $\sqrt{S_\mathrm{w}f_\mathrm{c}\ln(f_2/f_1)} = \qty{5.0}{nV/Hz^{1/2}} \times \sqrt{\qty{200}{Hz} \times \ln 100} = \qty{152}{nV}$. In quadrature the sum is $\qty{153}{nV}$, almost all of it $1/f$ noise.
 
 (b) A trace is about $6\sigma$ tall, so $6 \times \qty{153}{nV} = \qty{0.9}{\mu V}$ from top to bottom.
 

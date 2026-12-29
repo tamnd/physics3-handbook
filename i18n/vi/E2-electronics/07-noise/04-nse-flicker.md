@@ -1,7 +1,7 @@
 ---
 title: Nhiễu $1/f$ và can nhiễu
 source: content/E2-electronics/07-noise/04-nse-flicker.md
-source_hash: "46f44017"
+source_hash: "120e7b54"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Nhiễu Johnson và nhiễu bắn là nhiễu trắng, và mỗi loại suy ra t
 ## Nhiễu tăng dần về phía tần số thấp
 
 ::: figure fig:nse-flicker {fig=e2-07-flicker width=1}
-Mật độ phổ của một bộ khuếch đại có nhiễu trắng $\qty{8}{nV/\sqrt{Hz}}$ và tần số gãy $1/f$ ở $\qty{100}{Hz}$, trên thang logarit. Dưới tần số gãy, căn của mật độ đi theo $1/\sqrt{f}$, một độ dốc $-1/2$ trên các thang này. Mỗi đêcac tần số dưới tần số gãy chứa cùng một bình phương trung bình của nhiễu $1/f$, $(\qty{121}{nV})^2$.
+Mật độ phổ của một bộ khuếch đại có nhiễu trắng $\qty{8}{nV/Hz^{1/2}}$ và tần số gãy $1/f$ ở $\qty{100}{Hz}$, trên thang logarit. Dưới tần số gãy, căn của mật độ đi theo $1/\sqrt{f}$, một độ dốc $-1/2$ trên các thang này. Mỗi đêcac tần số dưới tần số gãy chứa cùng một bình phương trung bình của nhiễu $1/f$, $(\qty{121}{nV})^2$.
 :::
 
 Hãy đo nhiễu của một tranzito, một bộ khuếch đại thuật toán hay một điện trở than có dòng điện chạy qua, và phổ của nó đi lên ở phía trái, như trên @fig:nse-flicker. Mật độ đi theo $1/f$:
@@ -19,7 +19,7 @@ $$ S_V(f) = S_\mathrm{w}\left(1 + \frac{f_\mathrm{c}}{f}\right) , $$ {#eq:nse-fl
 trong đó $S_\mathrm{w}$ là nền trắng và $f_\mathrm{c}$ là *tần số gãy*, tần số mà ở đó hai phần bằng nhau.
 
 ::: definition def:nse-flicker (Nhiễu nhấp nháy)
-Một **nhiễu nhấp nháy**, hay **nhiễu $1/f$**, có mật độ phổ giảm tỉ lệ với $1/f$. **Tần số gãy** của một linh kiện là tần số mà ở đó nhiễu $1/f$ của nó bằng nhiễu trắng của nó.
+Một **nhiễu nhấp nháy**, hay *nhiễu $1/f$*, có mật độ phổ giảm tỉ lệ với $1/f$. *Tần số gãy* của một linh kiện là tần số mà ở đó nhiễu $1/f$ của nó bằng nhiễu trắng của nó.
 :::
 
 Cùng một quy luật xuất hiện ở những nơi chẳng liên quan gì tới nhau: điện trở của màng than, dòng điện của tranzito, cao độ của âm nhạc, nhịp của một đồng hồ thạch anh. Không có một nguyên nhân chung nào giải thích tất cả. Với một linh kiện, bảng dữ liệu cho tần số gãy, và người thiết kế mạch làm việc với con số ấy.
@@ -41,7 +41,7 @@ Cách chữa là dời tín hiệu đi. Hãy bật tắt nó, hoặc cho nó đi
 ## Tiếng ù
 
 ::: figure fig:nse-hum {fig=e2-07-hum width=1}
-Một phổ của nhiễu ở đầu vào của một card âm thanh, mô phỏng, với các vạch tiếng ù ở $\qty{50}{Hz}$ và các bội số của nó trên một nền trắng $\qty{20}{nV/\sqrt{Hz}}$. Nó được vẽ dưới dạng mật độ với các khoảng tần số rộng $\qty{10}{Hz}$ và $\qty{2.5}{Hz}$. Nền vẫn ở nguyên chỗ. Một vạch nằm trọn trong một khoảng tần số, nên căn của nó cao gấp đôi khi khoảng tần số hẹp còn một phần tư. Các hài bậc lẻ ở 150 và 250 Hz sinh ra từ các xung dòng điện mà mạch chỉnh lưu kéo.
+Một phổ của nhiễu ở đầu vào của một card âm thanh, mô phỏng, với các vạch tiếng ù ở $\qty{50}{Hz}$ và các bội số của nó trên một nền trắng $\qty{20}{nV/Hz^{1/2}}$. Nó được vẽ dưới dạng mật độ với các khoảng tần số rộng $\qty{10}{Hz}$ và $\qty{2.5}{Hz}$. Nền vẫn ở nguyên chỗ. Một vạch nằm trọn trong một khoảng tần số, nên căn của nó cao gấp đôi khi khoảng tần số hẹp còn một phần tư. Các hài bậc lẻ ở 150 và 250 Hz sinh ra từ các xung dòng điện mà mạch chỉnh lưu kéo.
 :::
 
 Điều thứ hai trong một phổ thật là một tập các vạch hẹp ở $\qty{50}{Hz}$ và các bội số của nó, như trên @fig:nse-hum. Đó là *tiếng ù*, bắt được từ dây điện lưới quanh mạch. Theo nghĩa chặt, nó không phải nhiễu: nó là một tín hiệu từ bên ngoài, ở những tần số bạn biết trước. Hai vạch tiếng ù từ cùng một nguồn không độc lập, và chúng không cộng theo căn bậc hai của tổng bình phương.
@@ -59,7 +59,7 @@ Tiếng ù lọt vào theo ba đường.
 Một màn chắn chặn được ghép điện, nhưng nó không làm gì được nhiễu Johnson của các điện trở bên trong. Nhiễu ấy do nhiệt của chính điện trở tạo ra, không phải bắt được từ bên ngoài.
 
 ::: check chk:nse-flicker
-1. Một bộ khuếch đại thuật toán có nhiễu trắng $\qty{10}{nV/\sqrt{Hz}}$ và tần số gãy ở $\qty{10}{Hz}$. Tìm mật độ nhiễu ở $\qty{1}{Hz}$ và ở $\qty{1}{kHz}$.
+1. Một bộ khuếch đại thuật toán có nhiễu trắng $\qty{10}{nV/Hz^{1/2}}$ và tần số gãy ở $\qty{10}{Hz}$. Tìm mật độ nhiễu ở $\qty{1}{Hz}$ và ở $\qty{1}{kHz}$.
 2. Bạn lấy trung bình một hiệu điện thế không đổi trên các bản ghi dài $\qty{10}{s}$, rồi trên các bản ghi dài $\qty{100}{s}$. Nhiễu của nó hoàn toàn là nhiễu $1/f$. Độ tản mát của giá trị trung bình từ bản ghi này sang bản ghi khác nhỏ đi, lớn lên hay giữ nguyên?
 3. Trong một phổ của giá trị hiệu dụng trong mỗi khoảng tần số, một vạch giữ nguyên độ cao khi bạn giảm độ rộng của các khoảng tần số đi một nửa. Nó là nhiễu hay tiếng ù?
 :::

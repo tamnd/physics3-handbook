@@ -24,31 +24,31 @@ $$ S_V = 4k_\mathrm{B}TR , \qquad v_\mathrm{rms} = \sqrt{4k_\mathrm{B}TR\,\Delta
 in a band $\Delta f$. It is also called thermal noise, or Johnson-Nyquist noise.
 :::
 
-The numbers are small. At $\qty{20}{°C}$, $4k_\mathrm{B}T = \qty{1.62e-20}{J}$. A resistor of $\qty{1}{kΩ}$ gives $\qty{4.0}{nV/\sqrt{Hz}}$, and the root grows as $\sqrt{R}$: $\qty{12.7}{nV/\sqrt{Hz}}$ for $\qty{10}{kΩ}$ and $\qty{127}{nV/\sqrt{Hz}}$ for $\qty{1}{MΩ}$. In the band of @fig:nse-opening, from $\qty{20}{Hz}$ to $\qty{20}{kHz}$, the megohm gives $\qty{127}{nV/\sqrt{Hz}} \times \sqrt{\qty{19980}{Hz}} = \qty{18.0}{\mu V}$ rms.
+The numbers are small. At $\qty{20}{°C}$, $4k_\mathrm{B}T = \qty{1.62e-20}{J}$. A resistor of $\qty{1}{kΩ}$ gives $\qty{4.0}{nV/Hz^{1/2}}$, and the root grows as $\sqrt{R}$: $\qty{12.7}{nV/Hz^{1/2}}$ for $\qty{10}{kΩ}$ and $\qty{127}{nV/Hz^{1/2}}$ for $\qty{1}{MΩ}$. In the band of @fig:nse-opening, from $\qty{20}{Hz}$ to $\qty{20}{kHz}$, the megohm gives $\qty{127}{nV/Hz^{1/2}} \times \sqrt{\qty{19980}{Hz}} = \qty{18.0}{\mu V}$ rms.
 
 ::: example ex:nse-ten-kilohm (The noise of a resistor on a table)
 *Problem.* Find the rms noise voltage of a resistor of $\qty{10}{kΩ}$ at $\qty{20}{°C}$ in a band of $\qty{1}{Hz}$ and in a band of $\qty{10}{kHz}$. This answers @fig:nse-predict.
 
 *Solution.* With $T = \qty{293.15}{K}$,
 $$ S_V = 4 \times \qty{1.380649e-23}{J/K} \times \qty{293.15}{K} \times \qty{10000}{Ω} = \qty{1.62e-16}{V^2/Hz} . $$
-Its root is $\qty{12.7}{nV/\sqrt{Hz}}$, so a band of $\qty{1}{Hz}$ holds $\qty{12.7}{nV}$ rms, the second choice of @fig:nse-predict. A band of $\qty{10}{kHz}$ holds $\sqrt{10\,000} = 100$ times more, $\qty{1.27}{\mu V}$.
+Its root is $\qty{12.7}{nV/Hz^{1/2}}$, so a band of $\qty{1}{Hz}$ holds $\qty{12.7}{nV}$ rms, the second choice of @fig:nse-predict. A band of $\qty{10}{kHz}$ holds $\sqrt{10\,000} = 100$ times more, $\qty{1.27}{\mu V}$.
 
 *Check.* The units: $\mathrm{J} = \mathrm{V\,A\,s}$ and $\mathrm{Ω} = \mathrm{V/A}$, so $\mathrm{J\,Ω} = \mathrm{V^2\,s} = \mathrm{V^2/Hz}$. The band grew ten thousand times, but the rms value only a hundred times, as for any white noise.
 :::
 
-Does cooling help much? It helps less than you might hope. In melting ice, at $\qty{273}{K}$, the same resistor gives $\qty{12.3}{nV/\sqrt{Hz}}$, only 3.5 % less in rms. In liquid nitrogen, at $\qty{77}{K}$, it gives $\qty{6.5}{nV/\sqrt{Hz}}$, half the value at room temperature. The lab of this chapter uses the ice: a change of 7 % in the mean square is small, but it is enough to show that the noise follows the temperature.
+Does cooling help much? It helps less than you might hope. In melting ice, at $\qty{273}{K}$, the same resistor gives $\qty{12.3}{nV/Hz^{1/2}}$, only 3.5 % less in rms. In liquid nitrogen, at $\qty{77}{K}$, it gives $\qty{6.5}{nV/Hz^{1/2}}$, half the value at room temperature. The lab of this chapter uses the ice: a change of 7 % in the mean square is small, but it is enough to show that the noise follows the temperature.
 
 ## A model of a noisy resistor
 
 For a circuit, a noisy resistor is a noiseless resistor with a source of noise inside it. Thévenin's form puts a voltage source of $\sqrt{4k_\mathrm{B}TR}$ in series (@sec:ckt-thevenin). Norton's form puts a current source of $\sqrt{4k_\mathrm{B}T/R}$ in parallel (@sec:ckt-norton). The two give the same noise at the terminals, since the current source times $R$ is the voltage source.
 
 ::: figure fig:nse-johnson-model {fig=e2-07-johnson-model width=1}
-(a) A real resistor, noisy. (b) Thévenin's model: a noiseless $R$ in series with a noise voltage of spectral density $4k_\mathrm{B}TR$. (c) Norton's model: a noiseless $R$ in parallel with a noise current of spectral density $4k_\mathrm{B}T/R$. For $\qty{10}{kΩ}$ at $\qty{20}{°C}$ the sources are $\qty{12.7}{nV/\sqrt{Hz}}$ and $\qty{1.27}{pA/\sqrt{Hz}}$.
+(a) A real resistor, noisy. (b) Thévenin's model: a noiseless $R$ in series with a noise voltage of spectral density $4k_\mathrm{B}TR$. (c) Norton's model: a noiseless $R$ in parallel with a noise current of spectral density $4k_\mathrm{B}T/R$. For $\qty{10}{kΩ}$ at $\qty{20}{°C}$ the sources are $\qty{12.7}{nV/Hz^{1/2}}$ and $\qty{1.27}{pA/Hz^{1/2}}$.
 :::
 
 Which form should you use? The current form shows something the voltage form hides. A larger resistor has a larger noise voltage but a smaller noise current. A circuit that reads a current, like the photodiode amplifier of @sec:opa-transimpedance, wants its resistor large, not small.
 
-Two resistors in series have independent sources, so their mean squares add by @eq:nse-quadrature: $4k_\mathrm{B}T(R_1 + R_2)$. That is the noise of one resistor of $R_1 + R_2$, as it must be. Two resistors in parallel give the noise of their parallel value: two of $\qty{10}{kΩ}$ make $\qty{9.0}{nV/\sqrt{Hz}}$, the noise of $\qty{5}{kΩ}$. Only the resistance at the terminals counts, not the parts it is made of.
+Two resistors in series have independent sources, so their mean squares add by @eq:nse-quadrature: $4k_\mathrm{B}T(R_1 + R_2)$. That is the noise of one resistor of $R_1 + R_2$, as it must be. Two resistors in parallel give the noise of their parallel value: two of $\qty{10}{kΩ}$ make $\qty{9.0}{nV/Hz^{1/2}}$, the noise of $\qty{5}{kΩ}$. Only the resistance at the terminals counts, not the parts it is made of.
 
 ## Where the formula comes from
 
@@ -66,7 +66,7 @@ Nyquist's argument. (a) Two resistors of the same $R$ and the same $T$ joined: e
 
 The last step is circuit theory. In @fig:nse-nyquist (b), the noise voltage $v$ of the left resistor drives a current $v/(2R)$ through the two in series. The power in the right one is $\overline{v^2}/(4R)$. Setting it equal to $k_\mathrm{B}T\,\Delta f$ gives $\overline{v^2} = 4k_\mathrm{B}TR\,\Delta f$, which is @eq:nse-johnson.
 
-The power $k_\mathrm{B}T\,\Delta f$ is the most noise power a resistor can give to a load. It does not depend on $R$. At $\qty{290}{K}$ it is $\qty{4.0e-21}{W}$ in each hertz, or $\qty{-174}{dBm}$ in each hertz, the floor of every radio receiver.
+The power $k_\mathrm{B}T\,\Delta f$ is the most noise power a resistor can give to a load. It does not depend on $R$. At $\qty{290}{K}$ it is $\qty{4.0e-21}{W}$ in each hertz, or $-174$ dBm in each hertz, the floor of every radio receiver.
 
 ## A check with a capacitor
 
@@ -92,10 +92,10 @@ The noise is white only up to about $k_\mathrm{B}T/h$, where quantum effects cut
 
 An ideal capacitor or inductor makes no Johnson noise, since it turns no energy into heat. Only the resistive part of an impedance is noisy.
 
-A current through a resistor can add a further noise, above the Johnson noise. Carbon resistors are the worst; metal films are close to ideal. That extra noise is of the $1/f$ kind of @sec:nse-flicker. Johnson noise itself needs no current, and it is the same with or without one.
+A current through a resistor can add a further noise, above the Johnson noise. Carbon resistors are the worst; metal films are close to ideal. That extra noise is the $1/f$ noise of @sec:nse-flicker. Johnson noise itself needs no current, and it is the same with or without one.
 
 ::: figure fig:nse-johnson {fig=e2-07-johnson width=1 interactive=nse-johnson}
-The Johnson noise of a resistor of $\qty{100}{kΩ}$ at $\qty{20}{°C}$, simulated. (a) The trace in a band of $\qty{20}{kHz}$: $\qty{5.7}{\mu V}$ rms. (b) Its spectral density: flat at $\qty{40}{nV/\sqrt{Hz}}$ up to the edge of the band. In the moving figure you set $R$, $T$ and the band, and watch the trace and the spectrum.
+The Johnson noise of a resistor of $\qty{100}{kΩ}$ at $\qty{20}{°C}$, simulated. (a) The trace in a band of $\qty{20}{kHz}$: $\qty{5.7}{\mu V}$ rms. (b) Its spectral density: flat at $\qty{40}{nV/Hz^{1/2}}$ up to the edge of the band. In the moving figure you set $R$, $T$ and the band, and watch the trace and the spectrum.
 :::
 
 @fig:nse-johnson puts the pieces together. A larger $R$ or a hotter resistor raises the flat line of the spectrum. A wider band lets more of it through, and the trace grows as the square root of the band.

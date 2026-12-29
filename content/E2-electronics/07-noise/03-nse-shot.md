@@ -29,8 +29,8 @@ How large is it beside the current itself? The noise grows as the square root of
 *Problem.* A photodiode in light gives a current of $\qty{1.0}{\mu A}$. A transimpedance amplifier turns it into a voltage with a resistor of $R = \qty{1.0}{MΩ}$ (@sec:opa-transimpedance). Find the shot noise of the current in a band of $\qty{20}{kHz}$, and compare it with the Johnson noise of the resistor at $\qty{20}{°C}$.
 
 *Solution.* By @eq:nse-shot,
-$$ \sqrt{S_I} = \sqrt{2 \times \qty{1.602e-19}{C} \times \qty{1.0e-6}{A}} = \qty{0.566}{pA/\sqrt{Hz}} , $$
-and in $\qty{20}{kHz}$ it gives $\qty{0.566}{pA/\sqrt{Hz}} \times 141 = \qty{80}{pA}$ rms. The resistor sends it out as $\qty{80}{\mu V}$. The noise current of the resistor is $\sqrt{4k_\mathrm{B}T/R} = \qty{0.127}{pA/\sqrt{Hz}}$, which gives $\qty{18}{\mu V}$ out. The shot noise is 4.4 times larger in rms.
+$$ \sqrt{S_I} = \sqrt{2 \times \qty{1.602e-19}{C} \times \qty{1.0e-6}{A}} = \qty{0.566}{pA/Hz^{1/2}} , $$
+and in $\qty{20}{kHz}$ it gives $\qty{0.566}{pA/Hz^{1/2}} \times 141 = \qty{80}{pA}$ rms. The resistor sends it out as $\qty{80}{\mu V}$. The noise current of the resistor is $\sqrt{4k_\mathrm{B}T/R} = \qty{0.127}{pA/Hz^{1/2}}$, which gives $\qty{18}{\mu V}$ out. The shot noise is 4.4 times larger in rms.
 
 *Check.* The ratio of the mean squares is $2eIR/(4k_\mathrm{B}T) = 19.8$, and $\sqrt{19.8} = 4.4$. The output is $\qty{1.0}{V}$ of signal with $\qty{82}{\mu V}$ of noise in all, a signal-to-noise ratio of $82$ dB.
 :::
@@ -38,7 +38,7 @@ and in $\qty{20}{kHz}$ it gives $\qty{0.566}{pA/\sqrt{Hz}} \times 141 = \qty{80}
 ## Shot noise against Johnson noise
 
 ::: figure fig:nse-shot {fig=e2-07-shot width=1}
-The noise current spectral density against the current, on logarithmic scales. The shot noise $\sqrt{2eI}$ rises with a slope of one half. The Johnson noise of a resistor of $\qty{1}{MΩ}$ at $\qty{20}{°C}$ is a flat floor at $\qty{0.127}{pA/\sqrt{Hz}}$. They cross at $I = 2k_\mathrm{B}T/(eR) = \qty{50.5}{nA}$, where the voltage across the resistor is $2k_\mathrm{B}T/e = \qty{50.5}{mV}$.
+The noise current spectral density against the current, on logarithmic scales. The shot noise $\sqrt{2eI}$ rises with a slope of one half. The Johnson noise of a resistor of $\qty{1}{MΩ}$ at $\qty{20}{°C}$ is a flat floor at $\qty{0.127}{pA/Hz^{1/2}}$. They cross at $I = 2k_\mathrm{B}T/(eR) = \qty{50.5}{nA}$, where the voltage across the resistor is $2k_\mathrm{B}T/e = \qty{50.5}{mV}$.
 :::
 
 @fig:nse-shot plots the two noises of the example against the current. Below $\qty{50}{nA}$ the resistor sets the noise. Above it the current does. The crossing has a neat form. The two mean squares are equal when $2eI = 4k_\mathrm{B}T/R$, that is, when the voltage $IR$ across the resistor is $2k_\mathrm{B}T/e$, about $\qty{50}{mV}$ at room temperature. A larger resistor reaches the shot noise at a smaller current.

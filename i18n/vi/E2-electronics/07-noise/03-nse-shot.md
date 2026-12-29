@@ -1,7 +1,7 @@
 ---
 title: Nhiễu bắn
 source: content/E2-electronics/07-noise/03-nse-shot.md
-source_hash: "f04f305e"
+source_hash: "76edc247"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,8 +33,8 @@ Bên cạnh chính dòng điện, nó lớn cỡ nào? Nhiễu tăng theo căn b
 *Bài toán.* Một điốt quang được chiếu sáng cho dòng điện $\qty{1.0}{\mu A}$. Một bộ khuếch đại xuyên trở biến nó thành hiệu điện thế bằng một điện trở $R = \qty{1.0}{MΩ}$ (@sec:opa-transimpedance). Tìm nhiễu bắn của dòng điện trong một dải $\qty{20}{kHz}$, và so sánh nó với nhiễu Johnson của điện trở ở $\qty{20}{°C}$.
 
 *Lời giải.* Theo @eq:nse-shot,
-$$ \sqrt{S_I} = \sqrt{2 \times \qty{1.602e-19}{C} \times \qty{1.0e-6}{A}} = \qty{0.566}{pA/\sqrt{Hz}} , $$
-và trong $\qty{20}{kHz}$ nó cho $\qty{0.566}{pA/\sqrt{Hz}} \times 141 = \qty{80}{pA}$ hiệu dụng. Điện trở đưa nó ra thành $\qty{80}{\mu V}$. Dòng nhiễu của điện trở là $\sqrt{4k_\mathrm{B}T/R} = \qty{0.127}{pA/\sqrt{Hz}}$, cho $\qty{18}{\mu V}$ ở đầu ra. Nhiễu bắn lớn hơn 4,4 lần về giá trị hiệu dụng.
+$$ \sqrt{S_I} = \sqrt{2 \times \qty{1.602e-19}{C} \times \qty{1.0e-6}{A}} = \qty{0.566}{pA/Hz^{1/2}} , $$
+và trong $\qty{20}{kHz}$ nó cho $\qty{0.566}{pA/Hz^{1/2}} \times 141 = \qty{80}{pA}$ hiệu dụng. Điện trở đưa nó ra thành $\qty{80}{\mu V}$. Dòng nhiễu của điện trở là $\sqrt{4k_\mathrm{B}T/R} = \qty{0.127}{pA/Hz^{1/2}}$, cho $\qty{18}{\mu V}$ ở đầu ra. Nhiễu bắn lớn hơn 4,4 lần về giá trị hiệu dụng.
 
 *Kiểm tra.* Tỉ số của các bình phương trung bình là $2eIR/(4k_\mathrm{B}T) = 19{,}8$, và $\sqrt{19{,}8} = 4{,}4$. Đầu ra có $\qty{1.0}{V}$ tín hiệu với tổng cộng $\qty{82}{\mu V}$ nhiễu, một tỉ số tín hiệu trên nhiễu $82$ dB.
 :::
@@ -42,7 +42,7 @@ và trong $\qty{20}{kHz}$ nó cho $\qty{0.566}{pA/\sqrt{Hz}} \times 141 = \qty{8
 ## Nhiễu bắn so với nhiễu Johnson
 
 ::: figure fig:nse-shot {fig=e2-07-shot width=1}
-Mật độ phổ của dòng nhiễu theo dòng điện, trên thang logarit. Nhiễu bắn $\sqrt{2eI}$ đi lên với độ dốc một nửa. Nhiễu Johnson của một điện trở $\qty{1}{MΩ}$ ở $\qty{20}{°C}$ là một nền phẳng ở $\qty{0.127}{pA/\sqrt{Hz}}$. Chúng cắt nhau tại $I = 2k_\mathrm{B}T/(eR) = \qty{50.5}{nA}$, nơi hiệu điện thế trên điện trở là $2k_\mathrm{B}T/e = \qty{50.5}{mV}$.
+Mật độ phổ của dòng nhiễu theo dòng điện, trên thang logarit. Nhiễu bắn $\sqrt{2eI}$ đi lên với độ dốc một nửa. Nhiễu Johnson của một điện trở $\qty{1}{MΩ}$ ở $\qty{20}{°C}$ là một nền phẳng ở $\qty{0.127}{pA/Hz^{1/2}}$. Chúng cắt nhau tại $I = 2k_\mathrm{B}T/(eR) = \qty{50.5}{nA}$, nơi hiệu điện thế trên điện trở là $2k_\mathrm{B}T/e = \qty{50.5}{mV}$.
 :::
 
 @fig:nse-shot vẽ hai nhiễu của ví dụ theo dòng điện. Dưới $\qty{50}{nA}$, điện trở quyết định nhiễu. Trên mức đó, dòng điện quyết định. Chỗ cắt nhau có một dạng gọn. Hai bình phương trung bình bằng nhau khi $2eI = 4k_\mathrm{B}T/R$, tức là khi hiệu điện thế $IR$ trên điện trở bằng $2k_\mathrm{B}T/e$, khoảng $\qty{50}{mV}$ ở nhiệt độ phòng. Một điện trở lớn hơn đạt tới nhiễu bắn ở một dòng điện nhỏ hơn.

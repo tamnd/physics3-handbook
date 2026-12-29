@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/07-noise/solutions.md
-source_hash: "c5e3bac8"
+source_hash: "5d735ed4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,12 @@ reviewed_by: ""
 ::: answer chk:nse-describing
 1. Vệt đồ thị cao cỡ $6\sigma$, nên $\sigma \approx \qty{30}{mV}/6 = \qty{5}{mV}$.
 2. Các bình phương trung bình cộng lại thành $4 + 9 + 36 = 49$ tính bằng micrôvôn bình phương, nên tổng là $\qty{7.0}{\mu V}$. Không có nguồn $\qty{6}{\mu V}$, $\sqrt{13} = 3{,}6$ cho $\qty{3.6}{\mu V}$.
-3. Băng thông nhiễu là $(\pi/2) \times \qty{1}{kHz} = \qty{1.57}{kHz}$, nên nhiễu là $\qty{20}{nV/\sqrt{Hz}} \times \sqrt{\qty{1571}{Hz}} = \qty{0.79}{\mu V}$.
+3. Băng thông nhiễu là $(\pi/2) \times \qty{1}{kHz} = \qty{1.57}{kHz}$, nên nhiễu là $\qty{20}{nV/Hz^{1/2}} \times \sqrt{\qty{1571}{Hz}} = \qty{0.79}{\mu V}$.
 :::
 
 ::: answer chk:nse-johnson
-1. $\sqrt{\qty{1.62e-20}{J} \times \qty{4700}{Ω}} = \qty{8.7}{nV/\sqrt{Hz}}$, và trong $\qty{20}{kHz}$ nó cho $\qty{1.23}{\mu V}$.
-2. Cặp điện trở là $\qty{50}{kΩ}$, và $\sqrt{4k_\mathrm{B}T/R} = \qty{0.57}{pA/\sqrt{Hz}}$.
+1. $\sqrt{\qty{1.62e-20}{J} \times \qty{4700}{Ω}} = \qty{8.7}{nV/Hz^{1/2}}$, và trong $\qty{20}{kHz}$ nó cho $\qty{1.23}{\mu V}$.
+2. Cặp điện trở là $\qty{50}{kΩ}$, và $\sqrt{4k_\mathrm{B}T/R} = \qty{0.57}{pA/Hz^{1/2}}$.
 3. $\sqrt{k_\mathrm{B}T/C} = \sqrt{\qty{4.05e-21}{J}/\qty{1}{pF}} = \qty{64}{\mu V}$.
 :::
 
@@ -34,7 +34,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:nse-flicker
-1. Theo @eq:nse-flicker, $\qty{10}{nV/\sqrt{Hz}} \times \sqrt{11} = \qty{33}{nV/\sqrt{Hz}}$ ở $\qty{1}{Hz}$, và $\qty{10}{nV/\sqrt{Hz}} \times \sqrt{1{,}01} = \qty{10.05}{nV/\sqrt{Hz}}$ ở $\qty{1}{kHz}$.
+1. Theo @eq:nse-flicker, $\qty{10}{nV/Hz^{1/2}} \times \sqrt{11} = \qty{33}{nV/Hz^{1/2}}$ ở $\qty{1}{Hz}$, và $\qty{10}{nV/Hz^{1/2}} \times \sqrt{1{,}01} = \qty{10.05}{nV/Hz^{1/2}}$ ở $\qty{1}{kHz}$.
 2. Nó giữ nguyên. Trung bình trong thời gian $T$ cắt bỏ những gì thay đổi nhanh hơn cỡ $1/T$, và phép so sánh các trung bình kề nhau cắt bỏ những gì thay đổi chậm hơn nhiều. Dải ấy có tỉ số hai mép cố định, nên nó chứa cùng một phần nhiễu $1/f$ với $\qty{10}{s}$ và với $\qty{100}{s}$. Cái tăng lên là độ trải của các giá trị bên trong bản ghi dài hơn.
 3. Tiếng ù. Nhiễu trong mỗi khoảng tần số sẽ giảm còn một nửa bình phương trung bình, và căn của nó giảm $\sqrt{2}$ lần.
 :::
@@ -43,15 +43,15 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:nse-budget
-(a) 12,7; 8,0 và $\qty{10.0}{nV/\sqrt{Hz}}$; tổng là $\qty{18.1}{nV/\sqrt{Hz}}$. (b) $\qty{2.55}{\mu V}$. (c) Điện trở: $\qty{14.3}{nV/\sqrt{Hz}}$.
+(a) 12,7; 8,0 và $\qty{10.0}{nV/Hz^{1/2}}$; tổng là $\qty{18.1}{nV/Hz^{1/2}}$. (b) $\qty{2.55}{\mu V}$. (c) Điện trở: $\qty{14.3}{nV/Hz^{1/2}}$.
 :::
 
 ::: solution exr:nse-budget
-(a) Điện trở cho $\sqrt{\qty{1.62e-20}{J} \times \qty{10}{kΩ}} = \qty{12.7}{nV/\sqrt{Hz}}$. Nhiễu dòng điện cho $\qty{1.0}{pA/\sqrt{Hz}} \times \qty{10}{kΩ} = \qty{10.0}{nV/\sqrt{Hz}}$. Ba nguồn độc lập, nên các mật độ của chúng cộng lại: $12{,}7^2 + 8{,}0^2 + 10{,}0^2 = 326$, và căn là $\qty{18.1}{nV/\sqrt{Hz}}$.
+(a) Điện trở cho $\sqrt{\qty{1.62e-20}{J} \times \qty{10}{kΩ}} = \qty{12.7}{nV/Hz^{1/2}}$. Nhiễu dòng điện cho $\qty{1.0}{pA/Hz^{1/2}} \times \qty{10}{kΩ} = \qty{10.0}{nV/Hz^{1/2}}$. Ba nguồn độc lập, nên các mật độ của chúng cộng lại: $12{,}7^2 + 8{,}0^2 + 10{,}0^2 = 326$, và căn là $\qty{18.1}{nV/Hz^{1/2}}$.
 
-(b) $\qty{18.1}{nV/\sqrt{Hz}} \times \sqrt{\qty{20000}{Hz}} = \qty{2.55}{\mu V}$.
+(b) $\qty{18.1}{nV/Hz^{1/2}} \times \sqrt{\qty{20000}{Hz}} = \qty{2.55}{\mu V}$.
 
-(c) Giảm một nửa nguồn lớn nhất giúp ích nhiều nhất. Khi nhiễu của điện trở giảm một nửa, tổng là $\qty{14.3}{nV/\sqrt{Hz}}$. Giảm một nửa nhiễu dòng điện cho 15,8, và giảm một nửa nhiễu hiệu điện thế cho 16,7. Muốn giảm một nửa nhiễu của điện trở, nguồn phải có điện trở bằng một phần tư. Điều đó cũng giảm phần của nhiễu dòng điện còn một phần tư.
+(c) Giảm một nửa nguồn lớn nhất giúp ích nhiều nhất. Khi nhiễu của điện trở giảm một nửa, tổng là $\qty{14.3}{nV/Hz^{1/2}}$. Giảm một nửa nhiễu dòng điện cho 15,8, và giảm một nửa nhiễu hiệu điện thế cho 16,7. Muốn giảm một nửa nhiễu của điện trở, nguồn phải có điện trở bằng một phần tư. Điều đó cũng giảm phần của nhiễu dòng điện còn một phần tư.
 :::
 
 ::: answer exr:nse-two-rc
@@ -79,21 +79,21 @@ reviewed_by: ""
 :::
 
 ::: answer exr:nse-snr-band
-(a) 1, tức $\qty{0}{dB}$. (b) $\qty{200}{Hz}$.
+(a) 1, tức 0 dB. (b) $\qty{200}{Hz}$.
 :::
 
 ::: solution exr:nse-snr-band
-(a) Hàm sin có giá trị hiệu dụng $\qty{10}{\mu V}/\sqrt{2} = \qty{7.07}{\mu V}$. Nhiễu trong $\qty{20}{kHz}$ là $\qty{50}{nV/\sqrt{Hz}} \times 141 = \qty{7.07}{\mu V}$. Tỉ số các bình phương trung bình là 1, tức $\qty{0}{dB}$.
+(a) Hàm sin có giá trị hiệu dụng $\qty{10}{\mu V}/\sqrt{2} = \qty{7.07}{\mu V}$. Nhiễu trong $\qty{20}{kHz}$ là $\qty{50}{nV/Hz^{1/2}} \times 141 = \qty{7.07}{\mu V}$. Tỉ số các bình phương trung bình là 1, tức 0 dB.
 
-(b) Tỉ số 100 cần nhiễu nhỏ hơn mười lần, $\qty{0.707}{\mu V}$. Đó là $\qty{50}{nV/\sqrt{Hz}} \times \sqrt{\Delta f}$ với $\Delta f = (0{,}707/0{,}050)^2 = \qty{200}{Hz}$, một dải hẹp hơn một trăm lần.
+(b) Tỉ số 100 cần nhiễu nhỏ hơn mười lần, $\qty{0.707}{\mu V}$. Đó là $\qty{50}{nV/Hz^{1/2}} \times \sqrt{\Delta f}$ với $\Delta f = (0{,}707/0{,}050)^2 = \qty{200}{Hz}$, một dải hẹp hơn một trăm lần.
 :::
 
 ::: answer exr:nse-ice
-(a) $\qty{40.2}{nV/\sqrt{Hz}}$ và $\qty{5.69}{\mu V}$; $\qty{38.8}{nV/\sqrt{Hz}}$ và $\qty{5.49}{\mu V}$. (b) 6,8 %. (c) 0,7 %; có.
+(a) $\qty{40.2}{nV/Hz^{1/2}}$ và $\qty{5.69}{\mu V}$; $\qty{38.8}{nV/Hz^{1/2}}$ và $\qty{5.49}{\mu V}$. (b) 6,8 %. (c) 0,7 %; có.
 :::
 
 ::: solution exr:nse-ice
-(a) Ở $\qty{293.15}{K}$, $S_V = 4k_\mathrm{B}TR = \qty{1.62e-15}{V^2/Hz}$, với căn là $\qty{40.2}{nV/\sqrt{Hz}}$. Trong $\qty{20}{kHz}$ nó cho $\qty{5.69}{\mu V}$. Ở $\qty{273.15}{K}$, căn là $\qty{38.8}{nV/\sqrt{Hz}}$, và nhiễu là $\qty{5.49}{\mu V}$.
+(a) Ở $\qty{293.15}{K}$, $S_V = 4k_\mathrm{B}TR = \qty{1.62e-15}{V^2/Hz}$, với căn là $\qty{40.2}{nV/Hz^{1/2}}$. Trong $\qty{20}{kHz}$ nó cho $\qty{5.69}{\mu V}$. Ở $\qty{273.15}{K}$, căn là $\qty{38.8}{nV/Hz^{1/2}}$, và nhiễu là $\qty{5.49}{\mu V}$.
 
 (b) Bình phương trung bình tỉ lệ với $T$, nên nó giảm theo tỉ số $273{,}15/293{,}15 = 0{,}932$, tức giảm 6,8 %.
 
@@ -101,24 +101,24 @@ reviewed_by: ""
 :::
 
 ::: answer exr:nse-divider
-(a) $\qty{1.16}{nV/\sqrt{Hz}}$ từ $R_1$ và $\qty{3.66}{nV/\sqrt{Hz}}$ từ $R_2$. (b) Xem lời giải. (c) $\qty{3.84}{nV/\sqrt{Hz}}$, phần lớn từ $R_2$.
+(a) $\qty{1.16}{nV/Hz^{1/2}}$ từ $R_1$ và $\qty{3.66}{nV/Hz^{1/2}}$ từ $R_2$. (b) Xem lời giải. (c) $\qty{3.84}{nV/Hz^{1/2}}$, phần lớn từ $R_2$.
 :::
 
 ::: solution exr:nse-divider
-(a) Nguồn của $R_1$, $\qty{12.7}{nV/\sqrt{Hz}}$, tới đầu ra qua mạch chia với hệ số $R_2/(R_1 + R_2) = 1/11$, cho $\qty{1.16}{nV/\sqrt{Hz}}$. Nguồn của $R_2$, $\qty{4.02}{nV/\sqrt{Hz}}$, tới với hệ số $R_1/(R_1 + R_2) = 10/11$, cho $\qty{3.66}{nV/\sqrt{Hz}}$.
+(a) Nguồn của $R_1$, $\qty{12.7}{nV/Hz^{1/2}}$, tới đầu ra qua mạch chia với hệ số $R_2/(R_1 + R_2) = 1/11$, cho $\qty{1.16}{nV/Hz^{1/2}}$. Nguồn của $R_2$, $\qty{4.02}{nV/Hz^{1/2}}$, tới với hệ số $R_1/(R_1 + R_2) = 10/11$, cho $\qty{3.66}{nV/Hz^{1/2}}$.
 
 (b) Các bình phương trung bình cộng lại:
 $$ \frac{4k_\mathrm{B}T\,R_1R_2^2 + 4k_\mathrm{B}T\,R_2R_1^2}{(R_1 + R_2)^2} = \frac{4k_\mathrm{B}T\,R_1R_2(R_2 + R_1)}{(R_1 + R_2)^2} = 4k_\mathrm{B}T\,\frac{R_1R_2}{R_1 + R_2} . $$
 
-(c) $\sqrt{1{,}16^2 + 3{,}66^2} = \qty{3.84}{nV/\sqrt{Hz}}$, bằng nhiễu của $\qty{909}{Ω}$. Phần lớn đến từ $R_2$, vì mạch chia làm nhiễu của $R_1$ nhỏ đi mười một lần. Chỉ điện trở nhìn từ đầu ra là đáng kể.
+(c) $\sqrt{1{,}16^2 + 3{,}66^2} = \qty{3.84}{nV/Hz^{1/2}}$, bằng nhiễu của $\qty{909}{Ω}$. Phần lớn đến từ $R_2$, vì mạch chia làm nhiễu của $R_1$ nhỏ đi mười một lần. Chỉ điện trở nhìn từ đầu ra là đáng kể.
 :::
 
 ::: answer exr:nse-receiver
-(a) $\qty{4.0e-17}{W}$ tức $\qty{-134}{dBm}$; $\qty{8.0e-14}{W}$ tức $\qty{-101}{dBm}$. (b) $\qty{89}{nV}$. (c) $\qty{45}{nV}$ và $\qty{4.0e-17}{W}$, bằng công suất ở câu (a).
+(a) $\qty{4.0e-17}{W}$ tức $-134$ dBm; $\qty{8.0e-14}{W}$ tức $-101$ dBm. (b) $\qty{89}{nV}$. (c) $\qty{45}{nV}$ và $\qty{4.0e-17}{W}$, bằng công suất ở câu (a).
 :::
 
 ::: solution exr:nse-receiver
-(a) $k_\mathrm{B}T = \qty{4.0e-21}{J}$ ở $\qty{290}{K}$. Trong $\qty{10}{kHz}$ công suất là $\qty{4.0e-17}{W}$, tức $10\log_{10}(\qty{4.0e-17}{W}/\qty{1}{mW}) = \qty{-134}{dBm}$. Trong $\qty{20}{MHz}$ nó là $\qty{8.0e-14}{W}$, tức $\qty{-101}{dBm}$. Một tín hiệu phải vượt mức nền này thì mới thu được.
+(a) $k_\mathrm{B}T = \qty{4.0e-21}{J}$ ở $\qty{290}{K}$. Trong $\qty{10}{kHz}$ công suất là $\qty{4.0e-17}{W}$, tức $10\log_{10}(\qty{4.0e-17}{W}/\qty{1}{mW}) = -134$ dBm. Trong $\qty{20}{MHz}$ nó là $\qty{8.0e-14}{W}$, tức $-101$ dBm. Một tín hiệu phải vượt mức nền này thì mới thu được.
 
 (b) $\sqrt{4k_\mathrm{B}TR\,\Delta f} = \sqrt{4 \times \qty{4.0e-21}{J} \times \qty{50}{Ω} \times \qty{10}{kHz}} = \qty{89}{nV}$.
 
@@ -186,7 +186,7 @@ Một phép lấy trung bình trong $\qty{1}{ms}$ có băng thông nhiễu $\qty
 :::
 
 ::: solution exr:nse-flicker-band
-(a) Phần trắng là $\qty{5.0}{nV/\sqrt{Hz}} \times \sqrt{\qty{9.9}{Hz}} = \qty{16}{nV}$. Phần $1/f$ là $\sqrt{S_\mathrm{w}f_\mathrm{c}\ln(f_2/f_1)} = \qty{5.0}{nV/\sqrt{Hz}} \times \sqrt{\qty{200}{Hz} \times \ln 100} = \qty{152}{nV}$. Cộng theo căn bậc hai của tổng bình phương, tổng là $\qty{153}{nV}$, gần như toàn bộ là nhiễu $1/f$.
+(a) Phần trắng là $\qty{5.0}{nV/Hz^{1/2}} \times \sqrt{\qty{9.9}{Hz}} = \qty{16}{nV}$. Phần $1/f$ là $\sqrt{S_\mathrm{w}f_\mathrm{c}\ln(f_2/f_1)} = \qty{5.0}{nV/Hz^{1/2}} \times \sqrt{\qty{200}{Hz} \times \ln 100} = \qty{152}{nV}$. Cộng theo căn bậc hai của tổng bình phương, tổng là $\qty{153}{nV}$, gần như toàn bộ là nhiễu $1/f$.
 
 (b) Một vết nhiễu cao cỡ $6\sigma$, nên từ đỉnh xuống đáy là $6 \times \qty{153}{nV} = \qty{0.9}{\mu V}$.
 

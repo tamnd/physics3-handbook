@@ -49,13 +49,13 @@ $$ S_V = \frac{\overline{v^2}}{\Delta f} . $$ {#eq:nse-density}
 The **noise spectral density** $S_V(f)$ of a voltage is its mean square for each hertz of a narrow band about the frequency $f$, in $\mathrm{V^2/Hz}$. Its square root $\sqrt{S_V}$, in $\mathrm{V}/\sqrt{\mathrm{Hz}}$, is the rms value in a band of $\qty{1}{Hz}$. For a current it is $S_I$, in $\mathrm{A^2/Hz}$.
 :::
 
-Data sheets and this book quote the root $\sqrt{S_V}$, and its odd unit comes from the square root. The mean squares of separate bands add, by @eq:nse-quadrature, since the sines in them are independent. So the mean square grows in proportion to the band, and the rms value grows as its square root. A data sheet that gives $\qty{8}{nV/\sqrt{Hz}}$ means $\qty{8}{nV}$ rms in a band of $\qty{1}{Hz}$, and $\qty{800}{nV}$ in $\qty{10}{kHz}$.
+Data sheets and this book quote the root $\sqrt{S_V}$, and its odd unit comes from the square root. The mean squares of separate bands add, by @eq:nse-quadrature, since the sines in them are independent. So the mean square grows in proportion to the band, and the rms value grows as its square root. A data sheet that gives $\qty{8}{nV/Hz^{1/2}}$ means $\qty{8}{nV}$ rms in a band of $\qty{1}{Hz}$, and $\qty{800}{nV}$ in $\qty{10}{kHz}$.
 
 ::: definition def:nse-white (White noise)
 A **white noise** has the same spectral density at all frequencies of interest. In a band $\Delta f$ its rms value is $\sqrt{S_V\,\Delta f}$.
 :::
 
-The name comes from light, where all colours together make white. The noise of a resistor is white from the lowest frequencies up to far beyond any circuit of this book. Take a density of $\qty{12.7}{nV/\sqrt{Hz}}$. In a band of $\qty{1}{Hz}$ the rms value is $\qty{12.7}{nV}$. In the band of hearing, $\qty{20}{kHz}$ wide, it is $\qty{1.80}{\mu V}$. A band ten thousand times wider raises the noise a hundred times.
+The name comes from light, where all colours together make white. The noise of a resistor is white from the lowest frequencies up to far beyond any circuit of this book. Take a density of $\qty{12.7}{nV/Hz^{1/2}}$. In a band of $\qty{1}{Hz}$ the rms value is $\qty{12.7}{nV}$. In the band of hearing, $\qty{20}{kHz}$ wide, it is $\qty{1.80}{\mu V}$. A band ten thousand times wider raises the noise a hundred times.
 
 ## Noise bandwidth
 
@@ -82,12 +82,12 @@ A measurement is good when its signal stands well above its noise. The ratio of 
 The **signal-to-noise ratio** is the mean square of a signal divided by the mean square of the noise in the same band, $\mathrm{SNR} = v_\mathrm{s,rms}^2/v_\mathrm{n,rms}^2$. In decibels it is $10\log_{10}\mathrm{SNR}$.
 :::
 
-A ratio of 1, or $\qty{0}{dB}$, is roughly where a signal can still be found. So the smallest signal you can measure is about the noise in your band. The band is the lever, since the noise falls as $\sqrt{\Delta f}$ and a sine keeps its full size in any band that holds its frequency.
+A ratio of 1, or 0 dB, is roughly where a signal can still be found. So the smallest signal you can measure is about the noise in your band. The band is the lever, since the noise falls as $\sqrt{\Delta f}$ and a sine keeps its full size in any band that holds its frequency.
 
 ::: example ex:nse-snr (A small sine in the noise of a resistor)
-*Problem.* A sensor with a resistance of $\qty{10}{kΩ}$ gives a sine of $\qty{1.0}{\mu V}$ in amplitude at $\qty{1}{kHz}$. Its resistance has a white noise of $\qty{12.7}{nV/\sqrt{Hz}}$. Find the signal-to-noise ratio in a band of $\qty{20}{kHz}$ and in a band of $\qty{10}{Hz}$ about $\qty{1}{kHz}$.
+*Problem.* A sensor with a resistance of $\qty{10}{kΩ}$ gives a sine of $\qty{1.0}{\mu V}$ in amplitude at $\qty{1}{kHz}$. Its resistance has a white noise of $\qty{12.7}{nV/Hz^{1/2}}$. Find the signal-to-noise ratio in a band of $\qty{20}{kHz}$ and in a band of $\qty{10}{Hz}$ about $\qty{1}{kHz}$.
 
-*Solution.* The sine has the rms value $\qty{1.0}{\mu V}/\sqrt{2} = \qty{0.707}{\mu V}$. In $\qty{20}{kHz}$ the noise is $\qty{12.7}{nV/\sqrt{Hz}} \times \sqrt{\qty{20000}{Hz}} = \qty{1.80}{\mu V}$, so
+*Solution.* The sine has the rms value $\qty{1.0}{\mu V}/\sqrt{2} = \qty{0.707}{\mu V}$. In $\qty{20}{kHz}$ the noise is $\qty{12.7}{nV/Hz^{1/2}} \times \sqrt{\qty{20000}{Hz}} = \qty{1.80}{\mu V}$, so
 $$ \mathrm{SNR} = \left(\frac{0.707}{1.80}\right)^2 = 0.154 , $$
 or $-8.1$ dB. The sine is lost in the noise. In $\qty{10}{Hz}$ the noise is $\qty{40.2}{nV}$, and the ratio is $(0.707/0.0402)^2 = 309$, or $+24.9$ dB.
 
@@ -99,7 +99,7 @@ or $-8.1$ dB. The sine is lost in the noise. In $\qty{10}{Hz}$ the noise is $\qt
 A sound card can record noise for a few seconds, and a program turns the record into a spectral density. It cuts the record into segments, finds the spectrum of each with the fast Fourier transform of math3:C6, and squares the sizes. A segment of $\qty{0.1}{s}$ holds 4800 samples and gives bins $\qty{10}{Hz}$ wide.
 
 ::: figure fig:nse-welch {fig=e2-07-welch width=1 interactive=nse-averaging}
-The spectral density of a white noise of $\qty{12.7}{nV/\sqrt{Hz}}$, found from a simulated record in segments of $\qty{0.1}{s}$, with bins of $\qty{10}{Hz}$. (a) One segment: the values scatter by about their own size. (b) The mean of 20 segments, a record of $\qty{2}{s}$: the scatter falls to about 22 %. (c) The mean of 400 segments: about 5 %. The dashed line is the true density. In the moving figure you set the number of segments and their length.
+The spectral density of a white noise of $\qty{12.7}{nV/Hz^{1/2}}$, found from a simulated record in segments of $\qty{0.1}{s}$, with bins of $\qty{10}{Hz}$. (a) One segment: the values scatter by about their own size. (b) The mean of 20 segments, a record of $\qty{2}{s}$: the scatter falls to about 22 %. (c) The mean of 400 segments: about 5 %. The dashed line is the true density. In the moving figure you set the number of segments and their length.
 :::
 
 How good is the spectrum of one segment? @fig:nse-welch (a) shows that it is poor: each bin of a noise scatters by about its own size, however long the segment. A longer segment gives narrower bins, not steadier ones. What helps is to average the spectra of many segments. The scatter of the mean of $M$ segments falls as $1/\sqrt{M}$: 22 % for 20 segments and 5 % for 400. This is Welch's method, and every program that shows a noise spectrum uses it. The lab of this chapter finds Boltzmann's constant from such a mean.
@@ -107,5 +107,5 @@ How good is the spectrum of one segment? @fig:nse-welch (a) shows that it is poo
 ::: check chk:nse-describing
 1. A noise looks about $\qty{30}{mV}$ high on an oscilloscope. Estimate its rms value.
 2. Three independent noises of $\qty{2}{\mu V}$, $\qty{3}{\mu V}$ and $\qty{6}{\mu V}$ rms add. Find the sum. What is it if the $\qty{6}{\mu V}$ source is removed?
-3. A white noise of $\qty{20}{nV/\sqrt{Hz}}$ passes an RC low-pass with its corner at $\qty{1}{kHz}$. Find the rms noise at the output.
+3. A white noise of $\qty{20}{nV/Hz^{1/2}}$ passes an RC low-pass with its corner at $\qty{1}{kHz}$. Find the rms noise at the output.
 :::

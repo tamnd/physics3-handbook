@@ -7,7 +7,7 @@ The exercises follow the sections of the chapter. Take room temperature as $\qty
 ## Describing noise
 
 ::: exercise exr:nse-budget {level=1 kind=computation}
-The input of an amplifier has three independent sources of white noise. The source resistance of $\qty{10}{kΩ}$ gives its Johnson noise. The op-amp adds a voltage noise of $\qty{8.0}{nV/\sqrt{Hz}}$, and a current noise of $\qty{1.0}{pA/\sqrt{Hz}}$ that flows through the $\qty{10}{kΩ}$. (a) Find the three densities in $\mathrm{nV/\sqrt{Hz}}$ and their sum. (b) Find the rms noise in a band of $\qty{20}{kHz}$. (c) You can halve one of the three. Which one helps most, and what is the sum then?
+The input of an amplifier has three independent sources of white noise. The source resistance of $\qty{10}{kΩ}$ gives its Johnson noise. The op-amp adds a voltage noise of $\qty{8.0}{nV/Hz^{1/2}}$, and a current noise of $\qty{1.0}{pA/Hz^{1/2}}$ that flows through the $\qty{10}{kΩ}$. (a) Find the three densities in $\mathrm{nV/Hz^{1/2}}$ and their sum. (b) Find the rms noise in a band of $\qty{20}{kHz}$. (c) You can halve one of the three. Which one helps most, and what is the sum then?
 :::
 
 ::: exercise exr:nse-two-rc {level=2 kind=derivation}
@@ -19,7 +19,7 @@ The spectrum of a white noise is found by Welch's method. Each bin of one segmen
 :::
 
 ::: exercise exr:nse-snr-band {level=1 kind=computation}
-A sine of $\qty{10}{\mu V}$ in amplitude sits in a white noise of $\qty{50}{nV/\sqrt{Hz}}$. (a) Find the signal-to-noise ratio in a band of $\qty{20}{kHz}$, as a ratio and in decibels. (b) What band about the frequency of the sine gives a ratio of 100, or $\qty{20}{dB}$?
+A sine of $\qty{10}{\mu V}$ in amplitude sits in a white noise of $\qty{50}{nV/Hz^{1/2}}$. (a) Find the signal-to-noise ratio in a band of $\qty{20}{kHz}$, as a ratio and in decibels. (b) What band about the frequency of the sine gives a ratio of 100, or 20 dB?
 :::
 
 ## Johnson noise
@@ -57,7 +57,7 @@ A transimpedance amplifier with $R = \qty{1.0}{MΩ}$ gives $\qty{2.0}{V}$ for th
 ## $1/f$ noise and interference
 
 ::: exercise exr:nse-flicker-band {level=2 kind=computation}
-An op-amp has a white noise of $\qty{5.0}{nV/\sqrt{Hz}}$ and a $1/f$ corner at $\qty{200}{Hz}$. (a) Find the white part and the $1/f$ part of its noise from $\qty{0.1}{Hz}$ to $\qty{10}{Hz}$, and their sum. (b) About how tall does that noise look on a slow recorder? (c) A record of $\qty{1000}{s}$ reaches down to $\qty{0.001}{Hz}$. Find the noise up to $\qty{10}{Hz}$ again. How much has the longer record cost?
+An op-amp has a white noise of $\qty{5.0}{nV/Hz^{1/2}}$ and a $1/f$ corner at $\qty{200}{Hz}$. (a) Find the white part and the $1/f$ part of its noise from $\qty{0.1}{Hz}$ to $\qty{10}{Hz}$, and their sum. (b) About how tall does that noise look on a slow recorder? (c) A record of $\qty{1000}{s}$ reaches down to $\qty{0.001}{Hz}$. Find the noise up to $\qty{10}{Hz}$ again. How much has the longer record cost?
 :::
 
 ::: exercise exr:nse-hum-loop {level=2 kind=context}

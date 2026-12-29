@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/07-noise/exercises.md
-source_hash: "ee37338e"
+source_hash: "ef1ce8ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Các bài tập đi theo thứ tự các mục của chương. Hãy lấy nhiệ
 ## Mô tả nhiễu
 
 ::: exercise exr:nse-budget {level=1 kind=computation}
-Đầu vào của một bộ khuếch đại có ba nguồn nhiễu trắng độc lập. Điện trở nguồn $\qty{10}{kΩ}$ cho nhiễu Johnson của nó. Bộ khuếch đại thuật toán thêm một nhiễu hiệu điện thế $\qty{8.0}{nV/\sqrt{Hz}}$, và một nhiễu dòng điện $\qty{1.0}{pA/\sqrt{Hz}}$ chạy qua điện trở $\qty{10}{kΩ}$. (a) Tìm ba mật độ tính bằng $\mathrm{nV/\sqrt{Hz}}$ và tổng của chúng. (b) Tìm nhiễu hiệu dụng trong một dải $\qty{20}{kHz}$. (c) Bạn có thể giảm một trong ba nguồn đi một nửa. Nguồn nào giúp ích nhiều nhất, và khi đó tổng bằng bao nhiêu?
+Đầu vào của một bộ khuếch đại có ba nguồn nhiễu trắng độc lập. Điện trở nguồn $\qty{10}{kΩ}$ cho nhiễu Johnson của nó. Bộ khuếch đại thuật toán thêm một nhiễu hiệu điện thế $\qty{8.0}{nV/Hz^{1/2}}$, và một nhiễu dòng điện $\qty{1.0}{pA/Hz^{1/2}}$ chạy qua điện trở $\qty{10}{kΩ}$. (a) Tìm ba mật độ tính bằng $\mathrm{nV/Hz^{1/2}}$ và tổng của chúng. (b) Tìm nhiễu hiệu dụng trong một dải $\qty{20}{kHz}$. (c) Bạn có thể giảm một trong ba nguồn đi một nửa. Nguồn nào giúp ích nhiều nhất, và khi đó tổng bằng bao nhiêu?
 :::
 
 ::: exercise exr:nse-two-rc {level=2 kind=derivation}
@@ -23,7 +23,7 @@ Phổ của một nhiễu trắng được tìm bằng phương pháp Welch. M�
 :::
 
 ::: exercise exr:nse-snr-band {level=1 kind=computation}
-Một hàm sin biên độ $\qty{10}{\mu V}$ nằm trong một nhiễu trắng $\qty{50}{nV/\sqrt{Hz}}$. (a) Tìm tỉ số tín hiệu trên nhiễu trong một dải $\qty{20}{kHz}$, dưới dạng một tỉ số và tính bằng đêxiben. (b) Dải nào quanh tần số của hàm sin cho tỉ số 100, tức $\qty{20}{dB}$?
+Một hàm sin biên độ $\qty{10}{\mu V}$ nằm trong một nhiễu trắng $\qty{50}{nV/Hz^{1/2}}$. (a) Tìm tỉ số tín hiệu trên nhiễu trong một dải $\qty{20}{kHz}$, dưới dạng một tỉ số và tính bằng đêxiben. (b) Dải nào quanh tần số của hàm sin cho tỉ số 100, tức 20 dB?
 :::
 
 ## Nhiễu Johnson
@@ -61,7 +61,7 @@ Một bộ khuếch đại xuyên trở với $R = \qty{1.0}{MΩ}$ cho $\qty{2.0
 ## Nhiễu $1/f$ và can nhiễu
 
 ::: exercise exr:nse-flicker-band {level=2 kind=computation}
-Một bộ khuếch đại thuật toán có nhiễu trắng $\qty{5.0}{nV/\sqrt{Hz}}$ và tần số gãy của nhiễu $1/f$ ở $\qty{200}{Hz}$. (a) Tìm phần trắng và phần $1/f$ của nhiễu từ $\qty{0.1}{Hz}$ đến $\qty{10}{Hz}$, và tổng của chúng. (b) Trên một máy ghi chậm, nhiễu ấy trông cao cỡ bao nhiêu? (c) Một bản ghi dài $\qty{1000}{s}$ xuống tới $\qty{0.001}{Hz}$. Tìm lại nhiễu cho tới $\qty{10}{Hz}$. Bản ghi dài hơn đã phải trả giá bao nhiêu?
+Một bộ khuếch đại thuật toán có nhiễu trắng $\qty{5.0}{nV/Hz^{1/2}}$ và tần số gãy của nhiễu $1/f$ ở $\qty{200}{Hz}$. (a) Tìm phần trắng và phần $1/f$ của nhiễu từ $\qty{0.1}{Hz}$ đến $\qty{10}{Hz}$, và tổng của chúng. (b) Trên một máy ghi chậm, nhiễu ấy trông cao cỡ bao nhiêu? (c) Một bản ghi dài $\qty{1000}{s}$ xuống tới $\qty{0.001}{Hz}$. Tìm lại nhiễu cho tới $\qty{10}{Hz}$. Bản ghi dài hơn đã phải trả giá bao nhiêu?
 :::
 
 ::: exercise exr:nse-hum-loop {level=2 kind=context}

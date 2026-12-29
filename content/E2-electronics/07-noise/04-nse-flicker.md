@@ -7,7 +7,7 @@ Johnson noise and shot noise are white, and they follow from physics in one line
 ## Noise that grows towards low frequencies
 
 ::: figure fig:nse-flicker {fig=e2-07-flicker width=1}
-The spectral density of an amplifier with a white noise of $\qty{8}{nV/\sqrt{Hz}}$ and a $1/f$ corner at $\qty{100}{Hz}$, on logarithmic scales. Below the corner the root of the density goes as $1/\sqrt{f}$, a slope of $-1/2$ on these scales. Each decade of frequency below the corner holds the same mean square of $1/f$ noise, $(\qty{121}{nV})^2$.
+The spectral density of an amplifier with a white noise of $\qty{8}{nV/Hz^{1/2}}$ and a $1/f$ corner at $\qty{100}{Hz}$, on logarithmic scales. Below the corner the root of the density goes as $1/\sqrt{f}$, a slope of $-1/2$ on these scales. Each decade of frequency below the corner holds the same mean square of $1/f$ noise, $(\qty{121}{nV})^2$.
 :::
 
 Measure the noise of a transistor, an op-amp or a carbon resistor that carries a current, and its spectrum rises at the left, as in @fig:nse-flicker. The density goes as $1/f$:
@@ -15,7 +15,7 @@ $$ S_V(f) = S_\mathrm{w}\left(1 + \frac{f_\mathrm{c}}{f}\right) , $$ {#eq:nse-fl
 where $S_\mathrm{w}$ is the white floor and $f_\mathrm{c}$ the *corner*, the frequency where the two parts are equal.
 
 ::: definition def:nse-flicker (Flicker noise)
-A **flicker noise**, or **$1/f$ noise**, has a spectral density that falls in proportion to $1/f$. The **corner** of a device is the frequency where its $1/f$ noise equals its white noise.
+A **flicker noise**, or *$1/f$ noise*, has a spectral density that falls in proportion to $1/f$. The *corner* of a device is the frequency where its $1/f$ noise equals its white noise.
 :::
 
 The same law turns up in places that have nothing to do with each other: the resistance of carbon films, the currents of transistors, the pitch of music, the rate of a quartz clock. No single cause explains all of them. For a device the data sheet gives the corner, and the circuit designer works with that.
@@ -37,7 +37,7 @@ The cure is to move the signal. Switch it on and off, or let it drive a sine, at
 ## Hum
 
 ::: figure fig:nse-hum {fig=e2-07-hum width=1}
-A spectrum of the noise at the input of a sound card, simulated, with lines of hum at $\qty{50}{Hz}$ and its multiples on a white floor of $\qty{20}{nV/\sqrt{Hz}}$. It is drawn as a density for bins of $\qty{10}{Hz}$ and of $\qty{2.5}{Hz}$. The floor stays where it is. A line sits whole in one bin, so its root stands twice as high for bins a quarter as wide. The odd harmonics at 150 and 250 Hz come from the pulses of current drawn by rectifiers.
+A spectrum of the noise at the input of a sound card, simulated, with lines of hum at $\qty{50}{Hz}$ and its multiples on a white floor of $\qty{20}{nV/Hz^{1/2}}$. It is drawn as a density for bins of $\qty{10}{Hz}$ and of $\qty{2.5}{Hz}$. The floor stays where it is. A line sits whole in one bin, so its root stands twice as high for bins a quarter as wide. The odd harmonics at 150 and 250 Hz come from the pulses of current drawn by rectifiers.
 :::
 
 The second thing in a real spectrum is a set of narrow lines at $\qty{50}{Hz}$ and its multiples, as in @fig:nse-hum. This is *hum*, picked up from the mains wiring around the circuit. It is not noise in the strict sense: it is a signal from outside, at frequencies you know in advance. Two lines of hum from the same source are not independent, and they do not add in quadrature.
@@ -55,7 +55,7 @@ Hum gets in by three paths.
 A shield stops electric pick-up, but it does nothing to the Johnson noise of the resistors inside. That noise is made by the heat of the resistor itself, not picked up from outside.
 
 ::: check chk:nse-flicker
-1. An op-amp has a white noise of $\qty{10}{nV/\sqrt{Hz}}$ and a corner at $\qty{10}{Hz}$. Find the noise density at $\qty{1}{Hz}$ and at $\qty{1}{kHz}$.
+1. An op-amp has a white noise of $\qty{10}{nV/Hz^{1/2}}$ and a corner at $\qty{10}{Hz}$. Find the noise density at $\qty{1}{Hz}$ and at $\qty{1}{kHz}$.
 2. You take the mean of a steady voltage over records of $\qty{10}{s}$, and then over records of $\qty{100}{s}$. Its noise is all $1/f$. Does the scatter of the mean from one record to the next become smaller, larger or stay the same?
 3. In a spectrum of the rms value in each bin, a line stays at the same height when you halve the width of the bins. Is it noise or hum?
 :::
