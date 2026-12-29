@@ -24,3 +24,38 @@ title: Summary
 - The power of degree $n$ is $R_n = (n + 1)\sum\left[(g_n^m)^2 + (h_n^m)^2\right]$. At the ground the dipole holds \qty{92.9}{\%} of it; at the top of the core the degrees 2 to 13 carry about the same power.
 - The bulge of the Earth is the zonal term $J_2 = \qty{1.0826e-3}{}$. It turns the plane of an orbit by $\dot\Omega = -\tfrac{3}{2}nJ_2(R/a)^2\cos i$, and an orbit \qty{800}{km} up keeps the Sun at $i = \qty{98.60}{°}$.
 - In Hanoi the model gives $F = \qty{45.70}{\mu T}$ and $I = \qty{31.93}{°}$ late in 2026, while the dipole by itself gives \qty{31.4}{\mu T}. Three positions of a phone remove the offset of its chip, and a tilt of the board moves $H$ and $Z$ but not $F$.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $a$ | the radius of a sphere, of the Earth or of an orbit | @sec:lgd-spherical |
+| $r$ | the distance from the centre | @sec:lgd-spherical |
+| $\theta$ | the angle from the axis, the colatitude | @sec:lgd-spherical |
+| $\varphi$ | the angle round the axis, the longitude east | @sec:lgd-spherical |
+| $V$ | the potential, electric or magnetic | @sec:lgd-spherical |
+| $x$ | the variable $\cos\theta$ | @sec:lgd-spherical |
+| $\ell$ | the degree of a Legendre polynomial or harmonic | @sec:lgd-spherical |
+| $P_\ell$ | the Legendre polynomial of degree $\ell$ | @sec:lgd-spherical |
+| $p$ | the electric dipole moment | @sec:lgd-spherical |
+| $\sigma$ | the surface charge density | @sec:lgd-spherical |
+| $f(\theta)$ | the pattern on a sphere | @sec:lgd-polynomials |
+| $c_\ell$ | the weight of $P_\ell$ in a pattern | @sec:lgd-polynomials |
+| $Q_\ell$ | the axial moment $\sum_i q_i z_i^\ell$ | @sec:lgd-multipoles |
+| $E_0$ | the uniform field in which a ball sits | @sec:lgd-spheres |
+| $m$ | the order of a harmonic, its turns round the axis | @sec:lgd-harmonics |
+| $P_\ell^m$ | the associated Legendre function | @sec:lgd-harmonics |
+| $S_\ell^m$ | the Schmidt semi-normalized function | @sec:lgd-harmonics |
+| $Y_\ell^m$ | the complex spherical harmonic of quantum mechanics | @sec:lgd-harmonics |
+| $n$ | the degree in the IGRF tables, or the angular speed of a satellite | @sec:lgd-earth |
+| $g_n^m$ | the Gauss coefficient of a cosine term | @sec:lgd-earth |
+| $h_n^m$ | the Gauss coefficient of a sine term | @sec:lgd-earth |
+| $X$ | the northward part of the field of the Earth | @sec:lgd-earth |
+| $Y$ | the eastward part of the field of the Earth | @sec:lgd-earth |
+| $Z$ | the downward part of the field of the Earth | @sec:lgd-earth |
+| $F$ | the strength of the field of the Earth | @sec:lgd-earth |
+| $H$ | the horizontal part of the field of the Earth | @sec:lgd-earth |
+| $D$ | the declination, the angle of $H$ east of true north | @sec:lgd-earth |
+| $I$ | the inclination of the field below the horizontal | @sec:lgd-earth |
+| $J_2$ | the number that measures the flattening of the Earth | @sec:lgd-earth |
+| $\dot\Omega$ | the rate at which the node of an orbit turns | @sec:lgd-earth |

@@ -20,9 +20,17 @@ Joseph Liouville proved in 1838 that the solutions of certain systems of equatio
 Why a symplectic method keeps its energy over long times was settled in the 1990s. Giancarlo Benettin and Antonio Giorgilli proved that such a step follows the exact motion of a shadow Hamiltonian [@benettin1994]. The error is exponentially small in $1/h$. Hairer, Lubich and Wanner give the theory of these modified equations, with its conditions [@hairer2006].
 :::
 
+::: note {for=history}
+The perihelion of Mercury turns a little faster than the pulls of the other planets explain. By the end of the nineteenth century, astronomers had put the excess at about 43 arcseconds a century. In 1915 Albert Einstein derived this turn from general relativity [@einstein1915]. A code that tests the effect must keep its own turn far below it, as @ex:ham-mercury-step shows.
+:::
+
+::: note {for=history}
+Rounding stops a run of many atoms from coming back to its start. In 1993 Dominique Levesque and Loup Verlet removed the rounding [@levesque1993]. They held the positions as integers and rounded the forces to integers too, so that each step can be undone exactly. Their chaotic gas then returned to its start bit for bit.
+:::
+
 ## Where it goes
 
-The later sections of this chapter return to the orbit of the Earth, with the step that the planet needs and a step that adapts. They run the leapfrog backwards, and test it on a pendulum swung from 90 degrees. Chapter 14 uses velocity Verlet for the motion of many atoms. There the forces are the costly part, so one force a step decides the method. Volume M3 derives Hamilton's equations from the Lagrangian, and gives the canonical transformations behind symplectic maps. Symplectic methods and their order conditions are treated in math3:C10.
+Chapter 14 uses velocity Verlet for the motion of many atoms. There the forces are the costly part, so one force a step decides the method. Volume M3 derives Hamilton's equations from the Lagrangian, and gives the canonical transformations behind symplectic maps. Symplectic methods and their order conditions are treated in math3:C10.
 
 ## Other books
 

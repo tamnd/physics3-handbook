@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-05-model.py in Vietnamese.
+'Two drawings. The first is the symbol of an op-amp: a triangle that points right. Two inputs come in on the left, v minus at the top, marked with a minus sign, and v plus below, marked with a plus sign. The output, v out, leaves at the tip. A pin at the top of the triangle goes to plus 5.0 volts, and a pin at the bottom goes to the ground. The second drawing is the model, inside a dashed box. The two inputs end inside the box without touching anything, and the words no current stand beside them. A diamond, a source marked A zero times v plus minus v minus, stands between the ground and the output terminal.': 'Hai hình. Hình thứ nhất là kí hiệu của bộ khuếch đại thuật toán: một tam giác chỉ sang phải. Hai đầu vào đi vào từ bên trái, v trừ ở trên, có dấu trừ, và v cộng ở dưới, có dấu cộng. Đầu ra, v ra, rời khỏi đỉnh tam giác. Một chân ở phía trên tam giác nối với cộng 5,0 vôn, và một chân ở phía dưới nối đất. Hình thứ hai là mô hình, nằm trong một khung nét đứt. Hai đầu vào dừng lại trong khung mà không chạm vào gì, và dòng chữ không có dòng điện đứng cạnh chúng. Một hình thoi, là nguồn ghi A không nhân v cộng trừ v trừ, nằm giữa đất và cực ra.'
+'(a)~the symbol': '(a)~kí hiệu'
+'(b)~the model': '(b)~mô hình'
+'no current': 'không có dòng điện'
+'$+5.0\ \mathrm{V}$': '$+5{,}0\ \mathrm{V}$'

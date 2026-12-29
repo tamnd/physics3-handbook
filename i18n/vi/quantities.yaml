@@ -1337,6 +1337,71 @@ factor by which one time step multiplies a pattern on a grid: thừa số mà m�
 temperature of the air beyond a face: nhiệt độ của không khí bên ngoài một mặt
 angle that a heater strip subtends: góc mà dải đốt chắn
 "time in units of the diffusion time, D t/L^2": thời gian theo đơn vị thời gian khuếch tán, D t/L^2
+# F4 chapter 7, Separation of variables
+decay rate of a mode: tốc độ tắt dần của mode
+decay rate of the mode n: tốc độ tắt dần của mode n
+time constant of the mode n: hằng số thời gian của mode n
+weight of the sine mode n of a rod: trọng số của mode sin n của thanh
+excess temperature of a hot edge or a hot peak: độ chênh nhiệt độ của cạnh nóng hay của đỉnh nóng
+steady temperature of a rod: nhiệt độ dừng của thanh
+transient part of a temperature: phần quá độ của nhiệt độ
+weight of the cosine mode n of a rod: trọng số của mode cosin n của thanh
+temperature above a reference, or the displacement of a string: nhiệt độ tính từ một mức chuẩn, hay độ dịch chuyển của dây
+length of a plate: chiều dài của tấm
+weight of the mode n of a plate: trọng số của mode n của tấm
+rate of heat loss through the side of a rod: tốc độ mất nhiệt qua mặt bên của thanh
+inverse length of the steady profile of a rod with a side loss: nghịch đảo độ dài của phân bố dừng của thanh có mất nhiệt ở mặt bên
+# F4 chapter 8, Sturm-Liouville problems
+stiffness per length of a bed of springs: độ cứng trên mỗi đơn vị chiều dài của lớp lò xo
+eigenvalue of a hanging chain times its length: giá trị riêng của sợi xích treo nhân với chiều dài của nó
+ratio of the period of a hanging chain to the root of its length: tỉ số giữa chu kì của sợi xích treo và căn bậc hai chiều dài của nó
+# F4 chapter 9, Legendre polynomials and spherical harmonics
+strength of a uniform electric field: cường độ của điện trường đều
+Gauss coefficient of a cosine term of the field of the Earth: hệ số Gauss của số hạng cosin của từ trường Trái Đất
+Gauss coefficient of a sine term of the field of the Earth: hệ số Gauss của số hạng sin của từ trường Trái Đất
+northward part of the magnetic field of the Earth: phần hướng bắc của từ trường Trái Đất
+eastward part of the magnetic field of the Earth: phần hướng đông của từ trường Trái Đất
+strength of the magnetic field of the Earth: độ lớn của từ trường Trái Đất
+declination of the magnetic field of the Earth: góc từ thiên của từ trường Trái Đất
+rate at which the node of an orbit turns: tốc độ quay của nút quỹ đạo
+# F4 chapter 10, Bessel functions
+radius of a drum head, a can or a ball: bán kính của mặt trống, của lon hoặc của quả bóng
+displacement of a membrane: độ dịch chuyển của màng
+frequency of a mode of a drum head: tần số của một mode của mặt trống
+temperature below that of the surface: mức thấp hơn nhiệt độ bề mặt
+temperature below that of the surface at the start: mức thấp hơn nhiệt độ bề mặt lúc ban đầu
+radius of a round opening: bán kính của lỗ tròn
+intensity of the Airy pattern: cường độ của ảnh nhiễu xạ Airy
+mass per area of the air that moves with a membrane: khối lượng trên một đơn vị diện tích của lớp không khí chuyển động theo màng
+# F4 chapter 11, Green's functions
+sag of a cord below the line of its ends: độ võng của dây dưới đường thẳng nối hai đầu
+position of a point load: vị trí của tải điểm
+depth of a cord under a load: độ sâu của dây dưới tải
+load per length of a cord: tải trên một đơn vị chiều dài của dây
+temperature of a wire above the room: độ chênh nhiệt độ của dây so với phòng
+inverse of the length that heat travels along a wire: nghịch đảo của độ dài mà nhiệt đi được dọc dây
+height of a charge above a grounded sheet: độ cao của điện tích phía trên tấm kim loại nối đất
+# F4 chapter 12, Cartesian tensors
+momentum flux: thông lượng động lượng
+inertia tensor: tenxơ quán tính
+principal moment of inertia: mômen quán tính chính
+traction on a cut: vectơ ứng suất trên một mặt cắt
+normal stress: ứng suất pháp
+shear stress: ứng suất tiếp
+stress of a bar pulled along its axis: ứng suất của một thanh bị kéo dọc theo trục
+stress tensor: tenxơ ứng suất
+principal stress: ứng suất chính
+thermal conductivity along the axis of a crystal: độ dẫn nhiệt dọc theo trục của tinh thể
+thermal conductivity across the axis of a crystal: độ dẫn nhiệt vuông góc với trục của tinh thể
+relative permittivity tensor: tenxơ độ điện thẩm tương đối
+polarizability of a molecule: độ phân cực của một phân tử
+# F4 chapter 13, The calculus of variations
+depth of a track below the start: độ sâu của máng dưới điểm xuất phát
+sag of a trial track or constant of a catenary: độ võng của máng thử hoặc hằng số của đường dây xích
+height of a chain above a shifted level: độ cao của sợi xích đo từ mức đã dời
+angle of a ray from the normal in the first medium: góc của tia sáng so với pháp tuyến trong môi trường thứ nhất
+angle of a ray from the normal in the second medium: góc của tia sáng so với pháp tuyến trong môi trường thứ hai
+angle of a ray from the horizontal: góc của tia sáng so với phương ngang
 entropy: entropy
 change of the entropy: độ biến thiên entropy
 
@@ -1472,6 +1537,11 @@ small-signal resistance of the base of a bipolar transistor: điện trở tín 
 small-signal output resistance of a transistor: điện trở ra tín hiệu nhỏ của tranzito
 voltage gain of a stage: hệ số khuếch đại điện áp của một tầng
 second-harmonic distortion: độ méo hoạ âm bậc hai
+open-loop gain of an op-amp: hệ số khuếch đại vòng hở của bộ khuếch đại thuật toán
+feedback fraction of a loop: hệ số hồi tiếp của một vòng
+closed-loop gain of an amplifier: hệ số khuếch đại vòng kín của một bộ khuếch đại
+feedback resistor of an op-amp circuit: điện trở hồi tiếp của mạch khuếch đại thuật toán
+input offset voltage of an op-amp: điện áp lệch đầu vào của bộ khuếch đại thuật toán
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

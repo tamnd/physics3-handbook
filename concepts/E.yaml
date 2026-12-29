@@ -1278,6 +1278,78 @@
     vi: méo hài
   home: E2/04-transistors/06-trn-limits
   prerequisites: [harmonic, transconductance]
+- id: operational-amplifier
+  term:
+    en: operational amplifier
+    vi: bộ khuếch đại thuật toán
+  home: E2/05-operational-amplifiers/01-opa-ideal
+  prerequisites: [bipolar-junction-transistor, voltage-divider]
+- id: golden-rules-of-op-amps
+  term:
+    en: golden rules of op-amps
+    vi: hai quy tắc vàng của bộ khuếch đại thuật toán
+  home: E2/05-operational-amplifiers/01-opa-ideal
+  prerequisites: [operational-amplifier]
+- id: virtual-ground
+  term:
+    en: virtual ground
+    vi: đất ảo
+  home: E2/05-operational-amplifiers/01-opa-ideal
+  prerequisites: [golden-rules-of-op-amps, reference-node]
+- id: inverting-amplifier
+  term:
+    en: inverting amplifier
+    vi: bộ khuếch đại đảo
+  home: E2/05-operational-amplifiers/02-opa-amplifiers
+  prerequisites: [virtual-ground, input-resistance]
+- id: non-inverting-amplifier
+  term:
+    en: non-inverting amplifier
+    vi: bộ khuếch đại không đảo
+  home: E2/05-operational-amplifiers/02-opa-amplifiers
+  prerequisites: [golden-rules-of-op-amps, voltage-divider]
+- id: voltage-follower
+  term:
+    en: voltage follower
+    vi: bộ lặp điện áp
+  home: E2/05-operational-amplifiers/02-opa-amplifiers
+  prerequisites: [non-inverting-amplifier, loading-error]
+- id: transimpedance-amplifier
+  term:
+    en: transimpedance amplifier
+    vi: bộ khuếch đại xuyên trở
+  home: E2/05-operational-amplifiers/03-opa-transimpedance
+  prerequisites: [virtual-ground, photodiode]
+- id: op-amp-integrator
+  term:
+    en: integrator
+    vi: mạch tích phân
+  home: E2/05-operational-amplifiers/04-opa-integrator
+  prerequisites: [inverting-amplifier, capacitor]
+- id: op-amp-differentiator
+  term:
+    en: differentiator
+    vi: mạch vi phân
+  home: E2/05-operational-amplifiers/04-opa-integrator
+  prerequisites: [op-amp-integrator]
+- id: active-filter
+  term:
+    en: active filter
+    vi: bộ lọc tích cực
+  home: E2/05-operational-amplifiers/05-opa-filters
+  prerequisites: [inverting-amplifier, voltage-follower, low-pass-filter, band-pass-filter]
+- id: gain-bandwidth-product
+  term:
+    en: gain-bandwidth product
+    vi: tích hệ số khuếch đại và dải thông
+  home: E2/05-operational-amplifiers/06-opa-real
+  prerequisites: [golden-rules-of-op-amps, bode-plot]
+- id: slew-rate
+  term:
+    en: slew rate
+    vi: tốc độ biến thiên
+  home: E2/05-operational-amplifiers/06-opa-real
+  prerequisites: [operational-amplifier]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -1970,13 +2042,13 @@
     vi: cách tử nhiễu xạ
   forms:
     en: [diffraction gratings]
-  home: E3/12-gratings
+  home: E3/12-gratings/01-grt-equation
   prerequisites: [interference, diffraction]
 - id: grating-equation
   term:
     en: grating equation
     vi: phương trình cách tử
-  home: E3/12-gratings
+  home: E3/12-gratings/01-grt-equation
   prerequisites: [diffraction-grating]
 - id: diffraction-order
   term:
@@ -1984,26 +2056,27 @@
     vi: bậc nhiễu xạ
   forms:
     en: [diffraction orders]
-  home: E3/12-gratings
+  home: E3/12-gratings/01-grt-equation
   prerequisites: [grating-equation]
 - id: angular-dispersion
   term:
     en: angular dispersion
     vi: độ tán sắc góc
-  home: E3/12-gratings
+  home: E3/12-gratings/02-grt-resolving
   prerequisites: [grating-equation]
 - id: chromatic-resolving-power
   term:
     en: chromatic resolving power
     vi: năng suất phân giải của cách tử
-  home: E3/12-gratings
+  home: E3/12-gratings/02-grt-resolving
   prerequisites: [diffraction-grating]
 - id: blazed-grating
   term:
     en: blazed grating
+    vi: cách tử blaze
   forms:
     en: [blazed gratings]
-  home: E3/12-gratings
+  home: E3/12-gratings/02-grt-resolving
   prerequisites: [diffraction-grating]
 - id: spectrometer-calibration
   term:

@@ -29,6 +29,18 @@ title: Solutions
 3. It keeps $\tilde H = p^2/2 + (1 - h^2/4)\,q^2/2$ of @eq:ham-shadow-osc. It does not keep $H$, which moves within its band. It does not keep the phase either: the computed oscillator runs fast.
 :::
 
+::: answer chk:ham-orbits
+1. The turn goes as $h^2$, and the step is 4 times shorter. So the turn is $-0.0150/16 = -9.4 \times 10^{-4}$ rad an orbit.
+2. The size $a$ of an orbit is fixed by its energy, $a = -GM/(2E)$. The leapfrog keeps the energy in a narrow band, so $a$ stays right. No quantity that it keeps fixes the direction. The force of the shadow is not exactly $1/r^2$, so $\mathbf{A}$ is not constant. The error of the direction adds up from orbit to orbit, like the phase of the oscillator.
+3. Choose each step from both of its ends, so that the rule reads the same backwards. The method is then reversible, which stops the drift on such orbits, but in general it has no shadow Hamiltonian. Or change the time, so that a fixed step in the new time is short near perihelion. Only this second way keeps a shadow, because the step in the new time is fixed.
+:::
+
+::: answer chk:ham-reversal
+1. The half kick with $-1$ gives $p = -0.75 + 0.5 \times 0.5 = -0.5$. The drift gives $q = 0.5 + 0.5 = 1$. The second half kick gives $p = -0.5 + 0.5 \times 1 = 0$. The step is back at $(1, 0)$.
+2. Each pair multiplies the amplitude by $|R(0.5i)|^2 = 0.999790$. After 1000 pairs the factor is $0.999790^{1000} = 0.810$.
+3. Each operation rounds its result, so a little of each number is lost. The step back works on the rounded numbers, and cannot recover what was lost.
+:::
+
 ## Phase space
 
 ::: answer exr:ham-predict-check
@@ -201,4 +213,110 @@ Write $H$ through $\tilde H$ of @eq:ham-shadow-osc, as $H = \tilde H + h^2q^2/8$
 (c) $h < 2/\omega = 2.87$ fs. A step of 1 fs is about a third of that.
 
 (d) $\omega^2h^2/4 = 0.01$ needs $\omega h = 0.2$, so $h = 0.2/0.6970 = 0.287$ fs. Simulations of water often hold the length of this bond fixed, so that a slower motion sets the step.
+:::
+
+## Orbits
+
+::: answer exr:ham-lrl
+(c) $\mathbf{A} = (GMe, 0)$. (d) $r = (\ell^2/GM)/(1 + e\cos\phi)$, an ellipse with the Sun at a focus.
+:::
+
+::: hint exr:ham-lrl
+For (b), write $\dot r = (q_xp_x + q_yp_y)/r$, put everything over $r^3$, and use $q_x^2 + q_y^2 = r^2$.
+:::
+
+::: solution exr:ham-lrl
+(a) By the product rule, $\dot \ell = \dot q_xp_y + q_x\dot p_y - \dot q_yp_x - q_y\dot p_x$. Put in the equations of motion. The terms $p_xp_y$ cancel, and so do the terms $GMq_xq_y/r^3$. So $\dot \ell = 0$.
+
+(b) Since $\ell$ is constant, the first term of $A_x$ has the derivative $\dot p_y\ell = -GMq_y(q_xp_y - q_yp_x)/r^3$. The second term $GMq_x/r$ has the derivative $GM(p_x/r - q_x\dot r/r^2)$. With $\dot r = (q_xp_x + q_yp_y)/r$, this is $GM\bigl(p_xr^2 - q_x^2p_x - q_xq_yp_y\bigr)/r^3$.
+
+Subtract the second from the first. The terms $q_xq_yp_y$ cancel, and what is left is $-GMp_x(r^2 - q_x^2 - q_y^2)/r^3$. The bracket is 0, so $dA_x/dt = 0$.
+
+(c) Here $\ell = a(1 - e)v$. So $A_x = v\ell - GM = a(1 - e)v^2 - GM$. The given $v^2$ makes $a(1 - e)v^2 = GM(1 + e)$, so $A_x = GMe$. Both terms of $A_y$ contain $p_x = 0$ or $q_y = 0$, so $A_y = 0$. The vector points along $\mathbf{q}$, to the perihelion, and has the length $GMe$.
+
+(d) $\mathbf{A} \cdot \mathbf{q} = \ell(q_xp_y - q_yp_x) - GM(q_x^2 + q_y^2)/r = \ell^2 - GMr$. The left side is also $GMe\,r\cos\phi$. So $r(GM + GMe\cos\phi) = \ell^2$, which gives the orbit. Its smallest $r$ is at $\phi = 0$, so $\mathbf{A}$ points to the perihelion.
+:::
+
+::: answer exr:ham-earth-step
+(a) $C = 61.33$ rad. (b) $-6.13 \times 10^{-5}$ rad an orbit. (c) About 35 600 steps a year. (d) On the shape only.
+:::
+
+::: solution exr:ham-earth-step
+(a) $C = 3.7432 \times 10^{-3} \times 128^2 = 61.33$ rad. The rows with 32 and 64 steps give 59.80 and 61.62, so the law $C/n^2$ holds well only from about 64 steps on.
+
+(b) $61.33/1000^2 = 6.13 \times 10^{-5}$ rad an orbit, backward. That is 0.0035 degrees.
+
+(c) A century holds 100 orbits of the Earth. One arcsecond a century is $4.848 \times 10^{-6}/100 = 4.848 \times 10^{-8}$ rad an orbit. So $n^2 \ge 61.33/(4.848 \times 10^{-8}) = 1.265 \times 10^9$, and $n \ge 35\,567$. About 35 600 steps a year are needed.
+
+(d) Measure lengths in units of $a$ and times in units of the period. Then every orbit with the same $e$ obeys the same equations, and the same number of steps an orbit makes the same error. So $C$ depends on $e$ only. It is 61.33 for the Earth, with $e = 0.0167$, and 71.32 for Mercury, with $e = 0.2056$.
+:::
+
+::: answer exr:ham-adaptive-cost
+(a) $1.0 \times 10^{-7}$ an orbit, so after about 58 000 orbits. (b) 16.2, order 2. (c) 65. (d) The fixed step, or a step that changes in a reversible way or through a change of time.
+:::
+
+::: solution exr:ham-adaptive-cost
+(a) The error of the step from $r$ is $9.99 \times 10^{-5}$ after 1000 orbits. It grows by about $1.0 \times 10^{-7}$ an orbit. It reaches the $5.76 \times 10^{-3}$ of the fixed step after $5.76 \times 10^{-3}/(9.99 \times 10^{-8}) \approx 58\,000$ orbits. That is four times as many orbits as with 1000 steps. A shorter step puts the crossing off, but does not remove it.
+
+(b) $9.33 \times 10^{-2}/5.76 \times 10^{-3} = 16.2$. The step is 4 times shorter and the error 16 times smaller, as for a method of order 2.
+
+(c) The growth per orbit falls from $6.52 \times 10^{-6}$ to $9.99 \times 10^{-8}$, by the factor 65. That is close to $4^3 = 64$.
+
+(d) With 4000 steps an orbit, the step from $r$ drifts by about $1.0 \times 10^{-7} \times 10^6 = 0.1$ in a million orbits. The fixed step stays at $5.76 \times 10^{-3}$, 17 times smaller. The fixed step wins. Better still is a step that is short at perihelion and does not drift, as at the end of @sec:ham-orbits. A step chosen from both ends keeps the method reversible, which stops the drift on such orbits, though it gives no shadow Hamiltonian in general. A change of time, with a fixed step in the new time, does keep a shadow.
+:::
+
+## Time reversal
+
+::: answer exr:ham-reverse-euler
+(a) $(1 + h^2)$ times the unit matrix. (b) The product is $\begin{pmatrix} 1 - h^2 + h^4 & -h^3 \\ -h^3 & 1 + h^2 \end{pmatrix}$, not the unit matrix.
+:::
+
+::: solution exr:ham-reverse-euler
+(a) $E(-h)E(h) = \begin{pmatrix} 1 & -h \\ h & 1 \end{pmatrix}\begin{pmatrix} 1 & h \\ -h & 1 \end{pmatrix} = \begin{pmatrix} 1 + h^2 & 0 \\ 0 & 1 + h^2 \end{pmatrix}$. A step forward and a step back multiply both $q$ and $p$ by $1 + h^2$. So the state ends $1 + h^2$ times as far from the origin.
+
+(b) On the oscillator, symplectic Euler has the matrix $S(h) = \begin{pmatrix} 1 - h^2 & h \\ -h & 1 \end{pmatrix}$. Multiply $S(-h)S(h)$. The result has $1 - h^2 + h^4$ and $1 + h^2$ on its diagonal and $-h^3$ off it. With $h = 0.5$ from $(1, 0)$, the run ends at $(0.8125, -0.125)$.
+
+(c) The kick and drift give $p' = p + h\,a(q)$ and $q' = q + h\,p'$. The drift with $-h$ gives $q' - h\,p' = q$. The kick with $-h$ then gives $p' - h\,a(q) = p$. Each stage undoes the last stage before it, in the opposite order. No property of $a$ was used, so this holds for any system.
+
+(d) The kick and drift with $h/2$ give $p_1 = p + \tfrac{h}{2}a(q)$ and $q_1 = q + \tfrac{h}{2}p_1$. The drift with $h/2$ gives $q + h\,p_1$. The kick with $h/2$ gives $p_1 + \tfrac{h}{2}a(q + h\,p_1)$. These are the three lines of @eq:ham-leapfrog: a half kick, a whole drift and a half kick. So the leapfrog is symplectic Euler for half a step, followed by its reverse for half a step.
+:::
+
+::: answer exr:ham-rk4-return
+(a) $4.4 \times 10^{-5}$ for $T = 10$ and $4.4 \times 10^{-3}$ for $T = 1000$. (b) The run to $T = 10$ agrees in size; the run to $T = 1000$ misses 130 times as far.
+:::
+
+::: solution exr:ham-rk4-return
+(a) With $h = 0.2$, $|R(0.2i)|^2 = 1 - 8.889 \times 10^{-7} + 4.4 \times 10^{-9} = 1 - 8.844 \times 10^{-7}$. A run to $T = 10$ and back takes 50 pairs of steps. It multiplies the state by $(1 - 8.844 \times 10^{-7})^{50} = 0.999956$, so the end is $4.4 \times 10^{-5}$ from the start. A run to $T = 1000$ takes 5000 pairs. The factor is 0.995588, and the end is $4.4 \times 10^{-3}$ from the start.
+
+(b) For $T = 10$ the pendulum misses by $8.7 \times 10^{-5}$, of the same size. For $T = 1000$ it misses by 0.59, about 130 times as far as the oscillator.
+
+(c) $R(-ih)R(ih) = |R(ih)|^2$ is a positive real number. So a run forward and back multiplies the state of the oscillator by a number, and does not turn it. The period of the oscillator does not depend on its amplitude. The period of the pendulum does depend on its energy. RK4 changes that energy on the way out, so the run back goes at a different pace. The phase lost on the way out is not won back, and the end lies along the curve from the start.
+:::
+
+## The lab
+
+::: answer exr:ham-lab-series
+(a) 2.0025 s and 2.0397 s, short by 2.2 and 0.36 percent. (b) 0.40 rad, or 22.9 degrees.
+:::
+
+::: solution exr:ham-lab-series
+(a) $T_0 = 2\pi\sqrt{0.75/9.81} = 1.7373$ s, and $\theta_0 = 1.5629$ rad. The second term is $\theta_0^2/16 = 0.1527$, so two terms give $1.1527 \times 1.7373 = 2.0025$ s. The third term is $11\theta_0^4/3072 = 0.0214$, and three terms give 2.0397 s. The leapfrog gives 2.0470 s. The two sums are short by 2.2 percent and 0.36 percent.
+
+(b) The formula for small swings is 1 percent short when $\theta_0^2/16 = 0.01$. Then $\theta_0 = 0.40$ rad, or 22.9 degrees. The exact period gives 22.8 degrees.
+
+(c) At 90 degrees the series needs many terms. Even with three terms, it is 7 ms short, nine times the spread of 0.82 ms between the measured and the leapfrog periods. Near 180 degrees the period grows without bound, and the series fails. The leapfrog with $h = 0.001$ gives the period at any amplitude to about $4 \times 10^{-8}$ of itself.
+:::
+
+::: answer exr:ham-lab-size
+(a) 2.5 mm. (b) 0.17 percent, or 3.4 ms. (c) It is about 85 standard errors, so it would show.
+:::
+
+::: solution exr:ham-lab-size
+(a) $I/(mL) = b^2/(12L) = 0.15^2/(12 \times 0.75) = 0.0025$ m, or 2.5 mm.
+
+(b) The period goes as $\sqrt L$. So a small extra length $\Delta L$ lengthens it by the fraction $\Delta L/(2L) = 0.0025/1.5 = 0.0017$. A period of 2.047 s grows by 3.4 ms.
+
+(c) $3.4/0.04 \approx 85$. Every measured period would be about 3.4 ms longer than the leapfrog. The mean difference would then lie about 85 standard errors from 0, so it would show.
+
+(d) Use the length $L + I/(mL)$ in $\omega_0 = \sqrt{g/L}$. Or find the effective length from the record itself, by choosing the length that makes the mean difference 0.
 :::

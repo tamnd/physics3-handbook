@@ -1153,3 +1153,43 @@
     en: [rigid rotors]
   home: Q2/07-three-dimensions-and-angular-momentum/07-agm-molecule
   prerequisites: [orbital-quantum-number, moment-of-inertia, reduced-mass]
+- id: principal-quantum-number
+  term:
+    en: principal quantum number
+    vi: số lượng tử chính
+  forms:
+    en: [principal quantum numbers]
+  home: Q2/08-the-hydrogen-atom/03-hyd-series
+  prerequisites: [orbital-quantum-number, bohr-model]
+- id: radial-probability-density
+  term:
+    en: radial probability density
+    vi: mật độ xác suất theo bán kính
+  forms:
+    en: [radial probability densities]
+  home: Q2/08-the-hydrogen-atom/05-hyd-radial
+  prerequisites: [probability-density, principal-quantum-number]
+- id: atomic-orbital
+  term:
+    en: atomic orbital
+    vi: obitan nguyên tử
+  forms:
+    en: [atomic orbitals]
+  home: Q2/08-the-hydrogen-atom/06-hyd-orbitals
+  prerequisites: [principal-quantum-number, orbital-quantum-number]
+- id: spinor
+  term:
+    en: spinor
+    vi: spinơ
+  forms:
+    en: [spinors]
+  home: Q2/09-spin-one-half/01-spn-two-numbers
+  prerequisites: [state-vector, spin]
+- id: pauli-matrices
+  term:
+    en: Pauli matrices
+    vi: ma trận Pauli
+  forms:
+    en: [Pauli matrix]
+  home: Q2/09-spin-one-half/02-spn-pauli
+  prerequisites: [spinor, commutator-of-operators]

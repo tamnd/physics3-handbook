@@ -1,7 +1,7 @@
 ---
 title: Tọa độ chuẩn
 source: content/M3-analytical-mechanics/06-small-oscillations/03-sml-normal-coordinates.md
-source_hash: "7f07b94f"
+source_hash: "d976550f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -57,9 +57,11 @@ $$ x_1 = \qty{1.6}{cm}\,\cos\omega_1 t + \qty{2.4}{cm}\,\cos\omega_2 t , \qquad 
 *Kiểm tra.* Lúc đầu chỉ quả lắc nhẹ bị kéo lệch và chưa có gì chuyển động. Năng lượng là $\tfrac12(m_1g/l + k)(\qty{0.040}{m})^2 = \qty{4.739}{mJ}$, bằng tổng hai phần. Các vị trí tại $t = 0$ là $x_1 = \qty{4.0}{cm}$ và $x_2 = 0$.
 :::
 
-::: figure fig:sml-start {fig=m3-06-start width=1}
+::: figure fig:sml-start {fig=m3-06-start interactive=sml-modes width=1}
 Chuyển động bắt đầu như trong @ex:sml-start, trong \qty{8}{s}. (a) Độ lệch của quả lắc nhẹ: nó tạo phách giữa \qty{0.8}{cm} và \qty{4.0}{cm}, và không bao giờ dừng. (b) Độ lệch của quả lắc nặng: nó tạo phách giữa không và \qty{3.2}{cm}. Chu kì phách là \qty{3.94}{s}.
 :::
+
+Trong bản động của @fig:sml-start, bạn chọn cách bắt đầu và lò xo. Bắt đầu theo một mode, và các quả lắc giữ nguyên dạng của chúng, không có phách nào. Chỉ kéo quả lắc nhẹ ra, và quả lắc nặng dừng lại ở mỗi phách với lò xo bất kì.
 
 Mỗi quả lắc là tổng của hai hàm cosin, nên nó tạo phách, như trong @sec:cpl-beats, với chu kì $2\pi/(\omega_2 - \omega_1) = \qty{3.94}{s}$. @fig:sml-start cho thấy điểm mới. Trong M2 hai quả lắc bằng nhau, và dao động truyền trọn vẹn từ quả này sang quả kia. Ở đây quả lắc nặng bắt đầu từ không, nên hai hàm cosin của nó triệt tiêu nhau tại $t = 0$. Chúng có biên độ bằng nhau, và quả lắc nặng dừng lại ở mỗi phách. Hai hàm cosin của quả lắc nhẹ có biên độ 1,6 và \qty{2.4}{cm}, nên dao động của nó không bao giờ nhỏ hơn \qty{0.8}{cm}. Năng lượng của các mode giữ nguyên, còn chuyển động của các quả lắc trao qua trao lại, và chỉ trao một phần.
 

@@ -23,3 +23,38 @@ title: Summary
 - By Rayleigh's rule two points are seen apart at the angle $\theta_1$; their sum then dips to \qty{73.5}{\%} between the peaks. The pupil of the eye, \qty{3}{mm} across, gives \qty{0.77}{′}, and a mirror of \qty{20}{cm} gives \qty{0.69}{″}. On the ground the air blurs a star to about \qty{1}{″}, and more magnification adds no detail.
 - In the lab a phone records the ring of a frame drum. A strike at the centre feeds only the modes with $n = 0$, a strike halfway out feeds all of them, and a fingertip on the centre damps those with $n = 0$. So the peaks sort into the two families.
 - The air moves with a real head, in a layer about $1/q$ thick on each side, with $q = j_{n,k}/a$. It adds about $2\rho_\mathrm{air}a/j_{n,k}$ to the mass per area and lowers the long-wave modes most. The ideal ratios of $(1, 1)$ to $(4, 1)$ are $1 : 1.340 : 1.665 : 1.980$. A frame drum \qty{40}{cm} across with a skin of \qty{0.50}{kg/m^2} should give about $1 : 1.38 : 1.74 : 2.09$, a few per cent higher. A kettle drum, loaded by its bowl, measures $1 : 1.50 : 1.98 : 2.44$, close to a harmonic series.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $a$ | the radius of a drum head, a can or a ball | @sec:bsl-cylinder |
+| $r$ | the distance from the centre | @sec:bsl-cylinder |
+| $\varphi$ | the polar angle about the centre | @sec:bsl-cylinder |
+| $S$ | the tension of a membrane, a force per length | @sec:bsl-cylinder |
+| $\sigma$ | the mass per area of a membrane | @sec:bsl-cylinder |
+| $u$ | the displacement of a membrane from its plane | @sec:bsl-cylinder |
+| $c$ | the speed of waves on a membrane, or of sound | @sec:bsl-cylinder |
+| $\omega$ | the angular frequency of a mode | @sec:bsl-cylinder |
+| $k$ | the wavenumber $\omega/c$ of a mode, or the number of a zero | @sec:bsl-cylinder |
+| $\lambda$ | the eigenvalue $k^2$ of the radial equation, or a wavelength | @sec:bsl-cylinder |
+| $D$ | the diffusivity, or the diameter of a round opening | @sec:bsl-cylinder |
+| $R(r)$ | the radial part of a mode | @sec:bsl-cylinder |
+| $\Phi(\varphi)$ | the angle part of a mode | @sec:bsl-cylinder |
+| $n$ | the order of a Bessel function, the number of nodal diameters | @sec:bsl-cylinder |
+| $J_n$ | the Bessel function of order $n$ | @sec:bsl-functions |
+| $\Gamma(s)$ | the gamma function | @sec:bsl-functions |
+| $Y_n$ | the Bessel function of the second kind | @sec:bsl-functions |
+| $j_{n,k}$ | the $k$th positive zero of $J_n$ | @sec:bsl-functions |
+| $f_{n,k}$ | the frequency $j_{n,k}c/2\pi a$ of the drum mode $(n, k)$ | @sec:bsl-drum |
+| $\theta$ | the temperature below that of the surface, or an angle | @sec:bsl-chain-cylinder |
+| $\theta_0$ | the starting temperature gap, the same everywhere | @sec:bsl-chain-cylinder |
+| $p$ | the pressure of sound in air | @sec:bsl-spherical |
+| $\ell$ | the degree of a spherical harmonic, the order of $j_\ell$ | @sec:bsl-spherical |
+| $j_\ell$ | the spherical Bessel function of order $\ell$ | @sec:bsl-spherical |
+| $z_{\ell,k}$ | the $k$th zero of $j_\ell'$ | @sec:bsl-spherical |
+| $R$ | the radius of a round opening | @sec:bsl-airy |
+| $I(\theta)$ | the brightness of the Airy pattern at the angle $\theta$ | @sec:bsl-airy |
+| $v$ | the scaled angle $kR\sin\theta$ of the Airy pattern | @sec:bsl-airy |
+| $\theta_1$ | the angle of the first dark ring, the Airy resolution limit | @sec:bsl-airy |
+| $\sigma_\mathrm{air}$ | the mass per area that the moving air adds to a head | @sec:bsl-drum-lab |
