@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-05-stretch.py in Vietnamese.
+'(a)~the move': '(a)~bước di chuyển'
+'(b)~the density of $z$, $a = 2$': '(b)~mật độ của $z$, $a = 2$'
+'Two parts. (a) About twenty dots scattered along a long tilted dashed oval. Two of them are labelled x_j and x_k. A line runs from x_j through x_k and beyond; the part of it from halfway between them to twice as far as x_k is drawn thick, and a hollow dot y sits on it past x_k. (b) A curve of the density g(z) against z from 0 to 2.5, falling from 0.85 at z = 0.5 to 0.43 at z = 2 and zero outside.': 'Hai phần. (a) Khoảng hai mươi chấm rải dọc một hình bầu dục nét đứt dài, nằm nghiêng. Hai chấm được ghi x_j và x_k. Một đường thẳng chạy từ x_j qua x_k và vượt ra xa hơn; đoạn từ trung điểm giữa chúng tới điểm xa gấp đôi x_k được vẽ đậm, và một chấm rỗng y nằm trên đó, phía sau x_k. (b) Một đường cong của mật độ g(z) theo z từ 0 đến 2,5, giảm từ 0,85 ở z = 0,5 xuống 0,43 ở z = 2, và bằng không ở ngoài khoảng ấy.'

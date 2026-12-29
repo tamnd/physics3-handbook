@@ -1165,6 +1165,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the distance along a board, in m'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the number of parameters'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
@@ -3254,6 +3257,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the length of an arc, in m'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the width of a Gaussian step of a chain'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the power of the distance in another law of attraction; elsewhere a small stretch'
@@ -5356,6 +5362,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the whole kinetic energy of a rolling body, in J'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the number of walkers of an ensemble'
       # R1 Special Relativity, chapter 8
       - scope: R1/08-energy-and-momentum
         meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
@@ -5448,6 +5457,9 @@ symbols:
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the amplitude for the result $+\frac12\hbar$ along $z$'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the largest stretch of the stretch move'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the unit of length of the hydrogen atom'
@@ -6673,6 +6685,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'a draw from $N(0, 1)$, or the factor of the stretch move'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the complex number $\langle f\vert g\rangle$ in the proof of the uncertainty relation'
@@ -7561,6 +7576,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the angular acceleration, in rad/s²'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the probability that a proposal is accepted'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the fine-structure constant; in an exercise the constant of a bell'
@@ -8732,6 +8750,9 @@ symbols:
     meaning: the density of modes, per unit volume and unit frequency
     volume: Q1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the density of the factor of the stretch move'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the number of pairs at the distance $d$, divided by the number from chance'
@@ -11362,6 +11383,9 @@ symbols:
     meaning: 'the angle of the ray in the core, from the axis'
     volume: E3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'a point proposed by the chain'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the angle of a beam that leaves a telescope'
@@ -11706,6 +11730,9 @@ symbols:
     meaning: 'the amplitude that a screen lets through at the height $x$'
     volume: F4
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the acceptance rate on a Gaussian target'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the acceleration, $-V''(q)$'
@@ -13730,6 +13757,10 @@ symbols:
     macro: 'P_{ij}'
     meaning: 'the real power from bus $i$ to bus $j$, in per-unit'
     volume: F5
+    local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the kernel: the probability of a step from state $i$ to state $j$'
   - latex: 'P_i'
     macro: 'P_i'
     meaning: 'the net power into bus $i$, generation minus load'
@@ -14350,6 +14381,16 @@ symbols:
   - latex: '\sigma_{\Delta \mid q_0}'
     meaning: 'the standard deviation of $\Delta$ on a slice at fixed $q_0$'
     volume: F6
+  # F6 Data Analysis for Physicists, chapter 5
+  - latex: '\theta_t'
+    meaning: 'the point of a chain after $t$ steps'
+    volume: F6
+  - latex: '\pi_i'
+    meaning: 'the target probability of state $i$'
+    volume: F6
+  - latex: 'x_k'
+    meaning: 'a walker of an ensemble'
+    volume: F6
   # E2 Electronics, chapter 4
   - latex: 'I_\mathrm{B}'
     macro: 'I_\mathrm{B}'
@@ -14881,6 +14922,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the coefficient of the undifferentiated term'
+      # F6 chapter 5: q(\theta' \mid \theta)
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the density of a proposal from $\theta$'
   - latex: 'N_n'
     macro: 'N_n'
     meaning: 'the norm of mode $n$'

@@ -1,0 +1,8 @@
+# The labels of figs/F6/f6-05-balance.py in Vietnamese.
+'(a)~the flows $\pi_i P_{ij}$': '(a)~các dòng chảy $\pi_i P_{ij}$'
+'$\text{probability}$': '$\text{xác suất}$'
+'state 1': 'trạng thái 1'
+'state 2': 'trạng thái 2'
+'state 3': 'trạng thái 3'
+'(b)~from state 3': '(b)~từ trạng thái 3'
+'Two parts. (a) Three circles in a triangle, labelled 1 with 0.5, 2 with 0.3 and 3 with 0.2. Each pair is joined by two arrows, one each way, with the same number on both: 0.15 between 1 and 2, 0.1 between 1 and 3, 0.1 between 2 and 3. (b) The probability of each state, from 0 to 1, against the number of steps from 0 to 10. Three lines start at 0, 0 and 1, swing for a few steps and settle on dashed lines at 0.5, 0.3 and 0.2.': 'Hai phần. (a) Ba hình tròn xếp thành tam giác, ghi 1 với 0,5, 2 với 0,3 và 3 với 0,2. Mỗi cặp được nối bằng hai mũi tên, mỗi chiều một mũi tên, cùng một con số trên cả hai: 0,15 giữa 1 và 2, 0,1 giữa 1 và 3, 0,1 giữa 2 và 3. (b) Xác suất của mỗi trạng thái, từ 0 đến 1, theo số bước từ 0 đến 10. Ba đường bắt đầu ở 0, 0 và 1, dao động trong vài bước rồi lắng xuống trên các đường nét đứt ở 0,5, 0,3 và 0,2.'
