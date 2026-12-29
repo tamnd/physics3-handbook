@@ -25,7 +25,7 @@ def steps(c):
     c.arrow((0, 0), (0, -1), color="muted", width=style.CTRL)
     c.arrow((0, 0), (1, 0), color="ink", width=style.CURVE)
     c.label((0.5, 0), "1", pos="above", size="footnotesize")
-    for n, color in ((1, "series2"), (3, "ink"), (10, "accent")):
+    for n, color in ((1, "muted"), (3, "ink"), (10, "accent")):
         pts = [(z.real, z.imag) for z in PATHS[n]]
         c.segment((0, 0), pts[-1], color=color, width=style.AXIS, dash="dashed")
         c.path(pts, color=color, width=style.CURVE)
