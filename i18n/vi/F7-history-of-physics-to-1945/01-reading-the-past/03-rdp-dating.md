@@ -1,7 +1,7 @@
 ---
 title: Định niên đại một bảng số từ các con số của nó
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/03-rdp-dating.md
-source_hash: "a6dde2d5"
+source_hash: "9b956ae9"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ $$
 $$ {#eq:rdp-mean-error}
 với sai số chuẩn $0{,}04°$. Cả 15 sao đều lùi sau vị trí thực của chúng: các sai số chạy từ $-0{,}94°$ với Pollux đến $-1{,}54°$ với Regulus. @fig:rdp-stars vẽ sai số của mỗi sao theo hoàng kinh của nó.
 
-::: figure fig:rdp-stars {fig=f7-01-stars width=1}
+::: figure fig:rdp-stars {fig=f7-01-stars width=1 interactive=rdp-dating}
 Sai số của mỗi hoàng kinh trong danh mục tại kỉ nguyên của nó, năm 137,5, theo hoàng kinh. Chấm đặc: 15 sao của @tbl:rdp-stars. Chấm rỗng: sáu sao sáng cách hoàng đạo hơn $\qty{15}{°}$, không dùng. Các đường: giá trị trung bình của 15 sao, sai số mà cách hiểu (a) dự đoán, và số không. Dữ liệu: [@peters1915] và [@hoffleit1991].
 :::
 

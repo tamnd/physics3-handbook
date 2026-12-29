@@ -25,7 +25,7 @@ Old sources look simple: a book, a table, a date. Each of the ideas below seems 
 :::
 
 ::: misconception mis:rdp-dates (Historians only collect dates)
-"History of science is a list of names and dates." In this chapter you read a table in its own notation, redid a measurement of AD 139, dated a catalogue from its numbers with a standard error, and found the size of a line and a grain from the arithmetic of a report of the year 7 of the French Republic. You asked why a wrong view was reasonable, and who did work that the usual story leaves out. A date is often the result of such work, as AD 54 is the result of 15 stars, and not its start.
+"History of science is a list of names and dates." In this chapter you read a table in its own notation and redid a measurement of AD 139. You dated a catalogue from its numbers with a standard error. You found the size of a line and a grain from the arithmetic of a report of the year 7 of the French Republic. You asked why a wrong view was reasonable, and who did work that the usual story leaves out. A date is often the result of such work, as AD 54 is the result of 15 stars (@sec:rdp-dating), and not its start.
 :::
 
 ::: check chk:rdp-misconceptions

@@ -76,7 +76,7 @@ $$
 $$ {#eq:rdp-mean-error}
 with a standard error of $0.04°$. All 15 stars are behind their true places: the errors run from $-0.94°$ for Pollux to $-1.54°$ for Regulus. @fig:rdp-stars shows the error of each star against its longitude.
 
-::: figure fig:rdp-stars {fig=f7-01-stars width=1 alt="A graph of the error of longitude in degrees, from minus 2.2 to 0, against Ptolemy's longitude from 0 to 360 degrees. Fifteen filled dots lie between minus 0.9 and minus 1.6. Six hollow dots for stars more than 15 degrees from the ecliptic lie between minus 0.6 and minus 2.0, with Vega lowest and Deneb highest. A solid horizontal line at minus 1.16 is labelled mean of 15. A dashed line at minus 1.00 is labelled Hipparchus plus 2 degrees 40 minutes. A line at 0 is labelled true at AD 137.5."}
+::: figure fig:rdp-stars {fig=f7-01-stars width=1 interactive=rdp-dating alt="A graph of the error of longitude in degrees, from minus 2.2 to 0, against Ptolemy's longitude from 0 to 360 degrees. Fifteen filled dots lie between minus 0.9 and minus 1.6. Six hollow dots for stars more than 15 degrees from the ecliptic lie between minus 0.6 and minus 2.0, with Vega lowest and Deneb highest. A solid horizontal line at minus 1.16 is labelled mean of 15. A dashed line at minus 1.00 is labelled Hipparchus plus 2 degrees 40 minutes. A line at 0 is labelled true at AD 137.5."}
 The error of each longitude of the catalogue at its epoch, AD 137.5, against the longitude. Filled dots: the 15 stars of @tbl:rdp-stars. Hollow dots: six bright stars more than $\qty{15}{°}$ from the ecliptic, not used. Lines: the mean of the 15, the error that reading (a) predicts, and zero. Data: [@peters1915] and [@hoffleit1991].
 :::
 
