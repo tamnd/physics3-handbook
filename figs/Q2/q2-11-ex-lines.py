@@ -24,5 +24,5 @@ def lines(a, b):
         g = ph.Frame(p, (-5, 2), (0, 1.1), box=(0, 0, 4.2, 2.6))
         g.axes("f", "", "GHz", "", xticks=range(-5, 3), yticks=(), over=(0.15, 0.15))
         g.curve(lambda x: math.exp(-0.5 * (x / 0.2) ** 2) + 0.5 * math.exp(-0.5 * ((x + gap) / 0.2) ** 2), n=350)  # noqa: B023
-        p.text(g(-5, 1.1), "light", pos="right", gap=6)
+        p.text(g(-4.7, 1.12), "light", pos="right", gap=6)
         p.caption = ""

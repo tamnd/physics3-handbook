@@ -24,7 +24,7 @@ ALT = ("Two curves against the magnetic field from 0 to 0.6 tesla, in gigahertz.
 def cross(c):
     g = ph.Frame(c, (0, 0.6), (-3.2, 3.2), box=(0, 0, 7.4, 4.8))
     marks = [i * 0.4 for i in range(-8, 9)]
-    g.axes("B", "E/h", "T", "GHz", xticks=[i / 10 for i in range(7)], yticks=marks, yticklabels=[f"{m:.1f}" if i % 2 == 0 else "" for i, m in enumerate(marks)],
+    g.axes("B", "E/h", "T", "GHz", xticks=[i / 10 for i in range(7)], yticks=marks, yticklabels=["0" if i == 8 else f"{m:.1f}" if i % 2 == 0 else "" for i, m in enumerate(marks)],
            over=(0.25, 0.25))
     for s in (1, -1):
         c.segment(g(0, 3 * s), g(0.6, -3 * s), color="muted", width=style.CTRL, dash="dashed")

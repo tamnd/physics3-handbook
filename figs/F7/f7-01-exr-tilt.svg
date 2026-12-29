@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="124.85pt" viewBox="0 0 284.5 124.85">
 <!-- figure f7-01-exr-tilt from figs/F7/f7-01-exr-tilt.py, function tilt; fig:exr-rdp-tilt -->
-<metadata id="m3-figure">{"name": "f7-01-exr-tilt", "source": "figs/F7/f7-01-exr-tilt.py", "function": "tilt", "labels": ["fig:exr-rdp-tilt"], "sha256": "aa97da9aab4782c5ba2184ed8b09b00dbf526f5ac1b48b408e9988a558fb1b71", "alt": "A view from above. A hole at the left. A straight line from the hole runs to the right along the stick, to a point at distance d. There a short accent segment for the card crosses the line, turned from the upright by an angle alpha. Two thin lines join the hole to the ends of the card. A dashed upright segment shows the card square to the stick. Its full width is marked w, and the upright width that the turned card fills is marked w cos alpha."}</metadata>
+<metadata id="m3-figure">{"name": "f7-01-exr-tilt", "source": "figs/F7/f7-01-exr-tilt.py", "function": "tilt", "labels": ["fig:exr-rdp-tilt"], "sha256": "051bf2e4b33bc18690c591699bc9418636f92b9e6f46f4a66add063c97d69819", "alt": "A view from above. A hole at the left. A straight line from the hole runs to the right along the stick, to a point at distance d. There a short accent segment for the card crosses the line, turned from the upright by an angle alpha. Two thin lines join the hole to the ends of the card. A dashed upright segment shows the card square to the stick. Its full width is marked w, and the upright width that the turned card fills is marked w cos alpha."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -32,7 +32,7 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.993" stroke="#a1381b" stroke-miterlimit="10" d="M 181.31 -87.48 L 215.04 -15.16 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.585)"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 210.79 -24.23 L 210.28 -24.01 L 209.77 -23.78 L 209.23 -23.56 L 208.72 -23.36 L 208.18 -23.16 L 207.64 -22.96 L 207.1 -22.79 L 206.56 -22.65 L 205.99 -22.48 L 205.46 -22.34 L 204.92 -22.2 L 204.35 -22.08 L 203.81 -21.97 L 203.25 -21.86 L 202.68 -21.77 L 202.11 -21.69 L 201.55 -21.63 L 201.01 -21.57 L 200.44 -21.52 L 199.31 -21.46 L 198.74 -21.43 L 198.17 -21.43 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.585)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 187.23 -74.81 L 187.66 -75.01 L 188.11 -75.2 L 188.56 -75.38 L 189.02 -75.57 L 189.5 -75.74 L 189.95 -75.88 L 190.44 -76.06 L 190.89 -76.2 L 191.37 -76.31 L 191.85 -76.45 L 192.31 -76.56 L 192.79 -76.65 L 193.27 -76.76 L 193.75 -76.85 L 194.26 -76.93 L 194.74 -76.99 L 195.23 -77.05 L 195.71 -77.1 L 196.19 -77.16 L 196.7 -77.19 L 197.18 -77.22 L 198.17 -77.22 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.585)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 15.73 -51.31 L 181.31 -87.48 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.585)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 15.73 -51.31 L 215.04 -15.16 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.585)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 18.23 -105.48 L 195.68 -105.48 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.585)"/>
@@ -47,7 +47,7 @@
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0, 0.998, 0.998, 0, 153.633, 89.707)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0, -0.998, -0.998, 0, 153.633, 17.927)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="200.411" y="21.63"/>
+<use xlink:href="#glyph-0-0" x="187.565" y="85.948"/>
 </g>
 <path fill="#1f2328" d="M 16.14 53.8 C 16.14 52.59 15.17 51.61 13.96 51.61 C 12.75 51.61 11.77 52.59 11.77 53.8 C 11.77 55.01 12.75 55.99 13.96 55.99 C 15.17 55.99 16.14 55.01 16.14 53.8 Z M 16.14 53.8 "/>
 <g fill="#1f2328">
@@ -65,6 +65,6 @@
 <use xlink:href="#glyph-0-0" x="252.273" y="55.727"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="143.523" y="35.821"/>
+<use xlink:href="#glyph-0-2" x="143.523" y="44.339"/>
 </g>
 </svg>
