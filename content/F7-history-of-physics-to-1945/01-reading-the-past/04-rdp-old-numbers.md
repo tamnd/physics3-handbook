@@ -30,13 +30,15 @@ The factor $5/4$ is $100/80$, which fits the thermometer divided into 80 parts o
 
 ## The grain and the pound
 
-The weights came from the same commission. Lefèvre-Gineau compared the new unit with the "pile of Charlemagne", the set of standard weights of 50 marcs then used in France. The book gives the result, in our translation: "the true kilogram, or the cubic decimetre of distilled water at its greatest density, weighs 18827.15 grains in a vacuum", and a cubic foot of the same water weighs "645343 grains, or 70 livres 223 grains" [@delambre1810, p. 579]. Another page writes the kilogram as "18827 grains or 2 livres 5 gros 35 grains", and the whole pile of 50 marcs as 12.2279475 units of 18842.088 grains each [@delambre1810, p. 638].
+The weights came from the same commission. Lefèvre-Gineau compared the new unit with the "pile of Charlemagne", the set of standard weights of 50 marcs then used in France. The book gives the result, in our translation: "the true kilogram, or the cubic decimetre of distilled water at its greatest density, weighs 18827.15 grains in a vacuum", and a cubic foot of the same water weighs "645343 grains, or 70 livres 223 grains" [@delambre1810, p. 579]. Another page writes the kilogram as "18827 grains or 2 livres 5 gros 35 grains", and the whole pile of 50 marcs as 12.2279475 units of 18842.088 grains each [@delambre1810, p. 638]. This "unit" is the working weight of the experiments, an arbitrary weight that the commission named so. The kilogram came out as 0.9992072 of it [@delambre1810, pp. 579 and 638].
 
 These numbers give the old weights in grains. The pile is $12.2279475 × 18842.088 = 230\,400$ grains, so a marc is 4608 grains. The cubic foot gives the livre: $(645\,343 - 223)/70 = 9216$ grains, two marcs. Then $18\,827 - 2 × 9216 - 35 = 360$ grains are 5 gros, so a gros is 72 grains. Finally,
 $$
 1\ \text{grain} = \frac{10^6\ \text{mg}}{18\,827.15} = \qty{53.1148}{mg},
 $$ {#eq:rdp-grain}
 and a livre is $9216 × 53.1148\ \text{mg} = \qty{489.506}{g}$. @tbl:rdp-units collects the factors.
+
+These factors take the metre and the kilogram of 1799 for those of the SI. In 1889 the first General Conference on Weights and Measures met. It accepted that the international metre and kilogram are equal to those kept in the Archives [@cgpm1889, p. 38]. The international kilogram stayed the unit of mass until 2019 [@bipm2019]. The conference of 1983 wrote that its new definition of the metre "introduces no appreciable discontinuity into the unit of length" [@cgpm1983]. So the factors give the old units as the commission fixed them from its own metre and kilogram. An old toise that survives today, measured again, could differ from them.
 
 | Unit | In the source | In SI |
 | --- | --- | --- |
@@ -61,10 +63,10 @@ Can the cubic foot of water test these factors? A foot of $\qty{0.324839}{m}$ gi
 
 The metre of 443.296 lines has its last digit in thousandths of a line, $\qty{0.0023}{mm}$. The commission itself wrote that in practice, "using only two decimals, as was done for the provisional metre", the value is 443.3 lines [@delambre1810, p. 445]. The provisional metre had been 443.442 lines, set "by probable combinations of the same degrees of the Earth, made before" [@delambre1810, p. 433]. Borda wrote it as 443.44 lines [@delambre1810, p. 688].
 
-The step of the last digit of a number is its resolution. Its uncertainty is how far it may be from the true value. The way a number is written shows its resolution, but its uncertainty has to be argued from other evidence. The provisional metre had a resolution of a hundredth of a line, $\qty{0.023}{mm}$, and it was $\qty{0.33}{mm}$ too long (@ex:rdp-metre).
+The step of the last digit of a number is its resolution. Its uncertainty is how far it may be from the true value. The way a number is written shows its resolution, but its uncertainty has to be argued from other evidence. Written with two decimals, the provisional metre had a resolution of a hundredth of a line, $\qty{0.023}{mm}$, and it was $\qty{0.33}{mm}$ too long (@ex:rdp-metre).
 
 ::: example ex:rdp-metre (The provisional metre)
-The provisional metre was 443.442 lines and the definitive metre 443.296 lines [@delambre1810, p. 433]. How much longer was the provisional metre, in lines and in millimetres? How many steps of its last digit is that?
+The report of the commission gives the provisional metre as 443.442 lines and the definitive metre as 443.296 lines [@delambre1810, p. 433]. In use the provisional metre was written with two decimals, as 443.44 lines [@delambre1810, p. 688]. How much longer was the provisional metre, in lines and in millimetres? How many steps of the last digit of the two-decimal form is that?
 
 *Estimate.* The difference is about 0.15 line. A line is a little more than 2 mm, so this is about 0.3 mm.
 
@@ -72,7 +74,7 @@ The provisional metre was 443.442 lines and the definitive metre 443.296 lines [
 $$
 0.146 × \qty{2.255829}{mm} = \qty{0.329}{mm}.
 $$
-The provisional metre was written to hundredths of a line, so its last digit has a step of 0.01 line. The difference is $0.146/0.01 = 14.6$ steps of that digit.
+In the two-decimal form the last digit has a step of 0.01 line. The difference is $0.146/0.01 = 14.6$ steps of that digit. With both metres written with two decimals, as 443.44 and 443.30 lines, it is $0.14$ line, or 14 steps.
 
 *Check.* The commission wrote that the definitive measure is shorter than the provisional one by "about a third of a millimetre" [@delambre1810, p. 433], our translation. A third of a millimetre is 0.333 mm.
 :::
