@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-06-growth.py in Vietnamese.
+'Two graphs against time. The first gives the size of the output on a logarithmic scale from 1 microvolt to 10 volts over 20 milliseconds. It rises as a straight line, reaches 1 volt at 13.6 milliseconds and then stops at 2.5 volts. The second gives the output itself from 12 to 16 milliseconds: a sine that grows from about a tenth of a volt to 2.5 volts and then has flat tops and bottoms.': 'Hai đồ thị theo thời gian. Đồ thị thứ nhất cho độ lớn của đầu ra trên thang logarit từ 1 micrôvôn tới 10 vôn, trong 20 mili giây. Nó tăng theo một đường thẳng, đạt 1 vôn ở 13,6 mili giây rồi dừng ở 2,5 vôn. Đồ thị thứ hai cho chính đầu ra từ 12 tới 16 mili giây: một hàm sin lớn dần từ khoảng một phần mười vôn tới 2,5 vôn, rồi có đỉnh và đáy phẳng.'
+'(a)~size': '(a)~độ lớn'
+'(b)~output': '(b)~đầu ra'
+'$|v_\mathrm{out} - V_\mathrm{ref}|\;(\mathrm{V})$': '$|v_\mathrm{out} - V_\mathrm{ref}|\;(\mathrm{V})$'
+'$v_\mathrm{out} - V_\mathrm{ref}\;(\mathrm{V})$': '$v_\mathrm{out} - V_\mathrm{ref}\;(\mathrm{V})$'

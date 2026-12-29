@@ -16,6 +16,13 @@ title: Summary
 - The book tossed with $L = \qty{0.020}{kg m^2/s}$ has \qty{0.101}{J} at \qty{10.1}{rad/s} about its spine and \qty{0.035}{J} at \qty{3.5}{rad/s} through its pages.
 - In a free body the tip of $\mathbf{L}$ runs where the sphere of radius $L$ crosses the energy ellipsoid. The paths are loops round axes 1 and 3, split by two curves that cross at axis 2 when $L^2 = 2KI_2$.
 - Poinsot: the ellipsoid of inertia $\boldsymbol\omega\cdot\mathsf{I}\boldsymbol\omega = 2K$ rolls without slipping on a fixed plane at right angles to $\mathbf{L}$, at the distance $2K/L$ from the centre.
+- Seen in body axes, $(\mathrm{d}\mathbf{L}/\mathrm{d}t)_\mathrm{body} + \boldsymbol\omega\times\mathbf{L} = \boldsymbol\tau$. In the principal axes this gives Euler's equations, $I_1\dot\omega_1 = (I_2 - I_3)\,\omega_2\omega_3 + \tau_1$ and its two cyclic partners. With no torque they keep $K$ and $L^2$ the same.
+- A small wobble about axis 1 or axis 3 swings, and one about axis 2 grows as $\mathrm{e}^{\lambda t}$ with $\lambda = \Omega\sqrt{(I_2 - I_1)(I_3 - I_2)/(I_1I_3)}$. The phone at \qty{10}{rad/s} has $\lambda = \qty{7.77}{s^-1}$, and its wobble grows tenfold in \qty{0.30}{s}.
+- The time between two flips is $T \approx (2/\lambda)\ln(4/k')$. The opening toss has $k' = 0.00767$ and $T = \qty{1.610}{s}$. Each tenfold drop of the start wobble adds only \qty{0.59}{s}. A wing nut in space flips in the same way.
+- A free symmetric top with the moments $I$, $I$, $I_3$ wobbles in the body at $\Omega_\mathrm{b} = (I_3 - I)\,\omega_3/I$. In the room its axis goes round $\mathbf{L}$ at $\Omega_\mathrm{s} = L/I$, and $\mathbf{e}_3$, $\boldsymbol\omega$ and $\mathbf{L}$ stay in one plane.
+- The body cone rolls on the space cone along the line of $\boldsymbol\omega$, with $\tan\theta_\omega = (I_3/I)\tan\theta$. A plate spinning at \qty{12}{rad/s} with its axis $5.0^\circ$ from $\mathbf{L}$ wobbles at \qty{24.09}{rad/s} in the room.
+- A rigid Earth with $H = 3.273795\times10^{-3}$ would wobble every 304.5 sidereal days. The real wobble, found by Chandler in 1891, has a period of 433 days, because the Earth yields and its oceans move. It beats with a yearly circle every 6.4 years.
+- A phone records a flip only if the flip comes within the flight and the gyroscope does not clip. That needs a spin of 20 to \qty{30}{rad/s} and a rise of about half a metre. The sums $g_\pm = \omega_z \pm c\,\omega_y$ grow and shrink as $\mathrm{e}^{\pm\lambda t}$, and their product stays the same.
 
 ## Symbols
 
@@ -32,3 +39,19 @@ title: Summary
 | $I_1$, $I_2$, $I_3$ | the principal moments of inertia, $I_1 \le I_2 \le I_3$ | @sec:rgd-principal-axes |
 | $\mathbf{d}$ | the place of the centre of mass seen from the point $O$ | @sec:rgd-principal-axes |
 | $I^O_{ij}$ | the entries of the inertia tensor about the point $O$ | @sec:rgd-principal-axes |
+| $\boldsymbol{\tau}$ | the torque about the centre of mass or the fixed point | @sec:rgd-euler-equations |
+| $\Omega$ | the rate of the steady spin about one principal axis | @sec:rgd-intermediate-axis |
+| $\eta_i$ | a small part of $\boldsymbol\omega$ across the axis of the spin | @sec:rgd-intermediate-axis |
+| $\lambda$ | the growth rate of a wobble about the middle axis | @sec:rgd-intermediate-axis |
+| $\varepsilon$ | the start wobble as a share of $\Omega$ | @sec:rgd-intermediate-axis |
+| $k'$ | the constant of the start wobble in the time between flips | @sec:rgd-intermediate-axis |
+| $T$ | the time between two flips | @sec:rgd-intermediate-axis |
+| $I$ | the equal moment across the axis of a symmetric top | @sec:rgd-free-top |
+| $\mathbf{e}_3$ | the unit vector along the axis of a symmetric top | @sec:rgd-free-top |
+| $\Omega_\mathrm{b}$ | the rate of the wobble seen in the body | @sec:rgd-free-top |
+| $\Omega_\mathrm{s}$ | the rate at which the axis goes round $\mathbf{L}$ in the room | @sec:rgd-free-top |
+| $\theta$ | the angle between the axis and $\mathbf{L}$ | @sec:rgd-free-top |
+| $\theta_\omega$ | the angle between the axis and $\boldsymbol\omega$ | @sec:rgd-free-top |
+| $H$ | the dynamical flattening $(I_3 - I)/I_3$ of the Earth | @sec:rgd-free-top |
+| $g_\pm$ | the two sums $\omega_z \pm c\,\omega_y$ of a record | @sec:rgd-racket-lab |
+| $c$ | the weight of $\omega_y$ in $g_\pm$ | @sec:rgd-racket-lab |

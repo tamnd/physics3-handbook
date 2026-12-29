@@ -68,3 +68,49 @@ The share of a beam that gets through a cell of carbon dioxide against the mass 
 ::: figure fig:ghg-ex-bt {fig=b2-03-ex-bt width=0.9}
 The brightness temperature of the infrared that leaves the Earth, from $\qty{650}{cm^-1}$ to $\qty{1100}{cm^-1}$, from the spectrum of @fig:ghg-cris [@han2012cris].
 :::
+
+## Forcing
+
+::: exercise exr:ghg-dry-lapse (Dry air and still air) {level=1 kind=computation}
+Take $T_\mathrm{e} = \qty{255.4}{K}$ and the emission height $z_\mathrm{e} = \qty{5.02}{km}$ of @sec:ghg-forcing. (a) Find the surface temperature by @eq:ghg-emission-height if the air cooled with height at the dry rate of $\qty{9.76}{K/km}$. (b) Find it if the air had the same temperature at every height. (c) With the dry rate, at what emission height would the surface be at $\qty{288}{K}$?
+:::
+
+::: exercise exr:ghg-doublings (Low air and high air) {level=1 kind=computation}
+Use @eq:ghg-forcing-log with $C_0 = \qty{278}{µmol/mol}$. (a) Find the forcing for $C = \qty{180}{µmol/mol}$, a model value. (b) What amount of carbon dioxide gives a forcing of $\qty{1.00}{W/m^2}$? (c) The rise from 180 to $\qty{278}{µmol/mol}$ and the rise from 278 to $\qty{424.61}{µmol/mol}$ give nearly the same forcing. Find the forcing for each µmol/mol of each rise, and their ratio.
+:::
+
+::: exercise exr:ghg-keeling-future (When the trend reaches a doubling) {level=2 kind=data}
+Use the fitted trend $a + b\tau + c\tau^2$ of @eq:ghg-keeling-fit with the printed values of $a$, $b$ and $c$. (a) In what year would the trend reach $2C_0 = \qty{556}{µmol/mol}$? (b) How fast would $C$ rise then? (c) How fast would the forcing grow then, by @eq:ghg-forcing-log? Compare with the $\qty{0.0321}{W/m^2}$ a year of 2025. (d) Give one reason not to trust the year of (a).
+:::
+
+::: exercise exr:ghg-square-root (Wings that fall off slowly) {level=3 kind=derivation}
+Far from its centre, a single line of gas has wings that fall off as an inverse square, $\kappa = \kappa_0\gamma^2/(\tilde\nu - \tilde\nu_0)^2$, with $\gamma$ a constant width. Use the rule of @der:ghg-wings, black where $\kappa\Sigma > 1$, and take $\kappa_0\Sigma \gg 1$. (a) Show that the black part has the width $w = 2\gamma\sqrt{\kappa_0\Sigma}$. (b) By what factor does a doubling of the gas widen it? (c) Take $w = \qty{30}{cm^-1}$ today, a model value. Each $\mathrm{cm^{-1}}$ that turns black cuts the output by $\qty{0.273}{W/m^2}$. Find the forcing of the first and of the second doubling. (d) Compare with the band of @der:ghg-wings with $\ell = \qty{10}{cm^-1}$.
+:::
+
+::: exercise exr:ghg-methane (Methane against carbon dioxide) {level=2 kind=computation}
+Use the root term of @eq:ghg-methane and leave out the overlap. (a) Find the forcing of a doubling of methane from $\qty{1745}{nmol/mol}$, its amount in 1998. Compare it with a doubling of carbon dioxide. (b) Differentiate both formulas. Find the forcing of one more $\mathrm{nmol/mol}$ of methane at $\qty{1745}{nmol/mol}$, and of one more $\mathrm{nmol/mol}$ of carbon dioxide at $\qty{365}{µmol/mol}$. Find their ratio. (c) Each molecule of methane counts for more, yet the forcing of methane since 1750 is smaller than that of carbon dioxide. Explain why.
+:::
+
+## Warming
+
+::: exercise exr:ghg-clouds (The range of the clouds) {level=2 kind=computation}
+The report of 2021 gives the cloud feedback as $\qty{0.42}{W/(m^2 K)}$, with a 90 percent range of $-0.10$ to 0.94 (@sec:ghg-warming). Keep the other feedbacks of @eq:ghg-feedback-sum and the ERF of $\qty{3.93}{W/m^2}$. (a) Find $\lambda_\mathrm{c}$ and the ECS at each end of the range of the clouds. (b) The range of $\lambda_\mathrm{c}$ is the same on each side of 1.16. Is the range of the ECS the same on each side of $\qty{3.39}{K}$? Explain. (c) What cloud feedback would give an ECS of $\qty{5}{K}$?
+:::
+
+::: exercise exr:ghg-ramp (A forcing that grows steadily) {level=3 kind=derivation}
+Let the forcing grow in a straight line, $\Delta F = rt$, from $\Delta T = 0$ at $t = 0$. (a) Show that $\Delta T = (r/\lambda_\mathrm{c})\left[t - \tau\left(1 - e^{-t/\tau}\right)\right]$ solves @eq:ghg-response, with $\tau = c_\mathrm{a}/\lambda_\mathrm{c}$. (b) For $t \gg \tau$, show that $\Delta T$ falls behind the equilibrium warming of the forcing of the moment by $r\tau/\lambda_\mathrm{c}$. (c) Take the rate of 2025 for carbon dioxide only, $r = \qty{0.0321}{W/m^2}$ a year (@sec:ghg-forcing), with $\lambda_\mathrm{c} = \qty{1.16}{W/(m^2 K)}$ and $\tau = \qty{8.0}{yr}$. Find the rate of warming per decade at long times and the lag of (b). (d) Find the rate per decade with the deep ocean of @eq:ghg-deep-ocean, $\lambda_\mathrm{c} + \kappa_\mathrm{o} = \qty{2.00}{W/(m^2 K)}$.
+:::
+
+::: exercise exr:ghg-imbalance (The feedback from the imbalance) {level=2 kind=data}
+At any time, the heat that still flows in is $N = \Delta F - \lambda_\mathrm{c}\Delta T$. Over 2010 to 2019 the forcing was $\qty{2.42}{W/m^2}$ and the warming $\qty{1.03}{K}$, both counted from 1880 to 1900 (@sec:ghg-warming). (a) Take $N = \qty{1.05}{W/m^2}$, the mean of CERES over 2001 to 2022. Find $\lambda_\mathrm{c}$ and the ECS for the ERF of $\qty{3.93}{W/m^2}$. (b) Do the same with $N = \qty{1.33}{W/m^2}$, the mean over 2012 to 2022. (c) Give two reasons why these values may differ from the $\qty{1.16}{W/(m^2 K)}$ of @eq:ghg-feedback-sum.
+:::
+
+## The sky lab
+
+::: exercise exr:ghg-setting (The emissivity setting) {level=2 kind=data}
+Redo the night of 12 December in @sec:ghg-sky-lab, with $M_\text{b}(\qty{-35.4}{°C}) = \qty{53.50}{W/m^2}$, $M_\text{b}(\qty{17}{°C}) = \qty{148.05}{W/m^2}$ and $\sigma T_\text{air}^4 = \qty{401.9}{W/m^2}$. (a) One student leaves out the last term of @eq:ghg-sky-signal and takes $L_\text{z} = 0.95\,M_\text{b}(T_\text{r})$. Find $t_\text{z}$, $t_\text{F}$ and $F_\text{down}$. (b) A second student forgets the setting and takes $L_\text{z} = M_\text{b}(T_\text{r})$. Find $F_\text{down}$. (c) Compare both errors with the $\qty{336}{W/m^2}$ of the lab and with the $\qty{4}{W/m^2}$ that a reading $\qty{3}{K}$ off gives.
+:::
+
+::: exercise exr:ghg-hemisphere (From the zenith to the whole sky) {level=3 kind=computation}
+@eq:ghg-flux-share gives the share $t_\text{F}$ of the window that the whole sky lets through. (a) Show that $t_\text{F} = 1$ for $t_\text{z} = 1$. (b) Why is the integrand zero at $\mu = 0$ when $t_\text{z} < 1$? (c) For $t_\text{z} = 0.5$, evaluate the integral by Simpson's rule with four strips of width $h = 0.25$: $(h/3)[f_0 + 4f_1 + 2f_2 + 4f_3 + f_4]$. Compare with @tbl:ghg-lab-flux. (d) Find the power $n$ for which $t_\text{z}^n = t_\text{F}$ at $t_\text{z} = 0.5$, and say what it means for the slant paths.
+:::

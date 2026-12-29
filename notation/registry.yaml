@@ -63,6 +63,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the quality factor of a closed loop that rings'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'a large momentum in units of $\hbar/a$'
@@ -153,6 +156,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the number of identical particles'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'the number of unknowns'
@@ -530,6 +536,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the rate of the steady spin about one principal axis'
       # R1 Special Relativity, chapter 6
       - scope: R1/06-the-twin-paradox
         meaning: 'the rate at which the Earth turns'
@@ -842,6 +851,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the temperature of the wire above the room'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle between the motion of a source and the path of its light, in the frame of the receiver'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -999,6 +1011,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the time between two flips'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the kinetic energy'
@@ -1153,9 +1168,15 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the distance of two places on the detector'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the distance along a board, in m'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the number of parameters'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
@@ -1324,6 +1345,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the moment of inertia of a body about an axis, in kg m²'
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the equal moment across the axis of a symmetric top'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the moment of inertia of a body about an axis, in kg m²'
@@ -1399,6 +1423,10 @@ symbols:
     macro: '\boldsymbol{\tau}'
     meaning: the torque on a loop in a magnetic field
     volume: E1
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the torque about the centre of mass or the fixed point'
   - latex: 'k_\mathrm{t}'
     macro: 'k_\mathrm{t}'
     meaning: the torsion constant of a spring
@@ -1494,6 +1522,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the time of the fall'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'a year of the common era; $t_\mathrm{e}$ the epoch of a catalogue'
@@ -1542,6 +1573,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the dynamical flattening $(I_3 - I)/I_3$ of the Earth'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the Hamiltonian, the energy as a function of $q$ and $p$'
@@ -2027,6 +2061,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the weight of $\omega_y$ in $g_\pm$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the speed of light; in an exercise a coefficient of a series'
@@ -2155,6 +2192,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the growth rate of a wobble about the middle axis'
       # F7 chapter 1, Reading the past
       - scope: F7/01-reading-the-past
         meaning: 'the ecliptic longitude'
@@ -2658,6 +2698,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the angular momentum of a body about an axis, in kg m²/s'
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the loop gain, $A\beta_\mathrm{f}$, the gain once round a loop'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the length of a rod or of a board, in m'
@@ -3022,6 +3065,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the delay once round a loop'
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
         meaning: 'the mean lifetime of a particle'
@@ -3245,9 +3291,15 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the rms size of a cloud'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the length of an arc, in m'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the width of a Gaussian step of a chain'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the power of the distance in another law of attraction; elsewhere a small stretch'
@@ -3616,6 +3668,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the pressure of the electrons'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the pitch of the screw axis'
@@ -3903,6 +3958,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the wave function of a pair'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the wave function of the arrow from the proton to the electron'
@@ -4543,6 +4601,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the gain of the forward part of a loop, which may change with the frequency'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: '$1 - h^2/2$, the diagonal of $M$'
@@ -5025,6 +5086,9 @@ symbols:
       # F4 chapter 10, Bessel functions
       - scope: F4/10-bessel
         meaning: 'the starting temperature gap, the same everywhere'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle at which the light of a moving source has no Doppler shift'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -5241,6 +5305,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the difference of the phases of two ways'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the quantum defect'
@@ -5332,9 +5399,18 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the exchange part of the repulsion'
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the gain of the amplifier of an oscillator; for the howl, the loop gain at the peak of the speaker with the microphone at 1 m'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the whole kinetic energy of a rolling body, in J'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the number of walkers of an ensemble'
       # R1 Special Relativity, chapter 8
       - scope: R1/08-energy-and-momentum
         meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
@@ -5418,12 +5494,18 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'a state of one particle, as a function of the place'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the acceleration of a hanging mass or of the centre of a rolling body, in m/s²'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the amplitude for the result $+\frac12\hbar$ along $z$'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the largest stretch of the stretch move'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the unit of length of the hydrogen atom'
@@ -5974,6 +6056,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the length of a thin rod, in m'
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the width of the dip or of the bump'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the length of a piece of field on the path of a beam'
@@ -6081,6 +6166,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'a second state of one particle, as a function of the place'
       # Q2 chapter 9, Spin one half
       - scope: Q2/09-spin-one-half
         meaning: 'the amplitude for the result $-\frac12\hbar$ along $z$'
@@ -6217,6 +6305,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the place of the first particle'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the positions of body 1 and body 2 along a line, in m'
@@ -6235,6 +6326,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the place of the second particle'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the positions of body 1 and body 2 along a line, in m'
@@ -6342,6 +6436,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the start wobble as a share of $\Omega$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the energy in units of $E_\mathrm{R}$'
@@ -6422,6 +6519,9 @@ symbols:
     concept: beats
     volume: M2
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the lowest energy in a box'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the field behind a screen, such as a slit'
@@ -6444,6 +6544,10 @@ symbols:
     meaning: the angular frequency of the second oscillator with the other held at rest
     concept: avoided-crossing
     volume: M2
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the rate of the wobble seen in the body'
   - latex: '\Omega_\mathrm{c}'
     macro: '\Omega_\mathrm{c}'
     meaning: the coupling frequency
@@ -6648,6 +6752,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'a draw from $N(0, 1)$, or the factor of the stretch move'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the complex number $\langle f\vert g\rangle$ in the proof of the uncertainty relation'
@@ -6717,6 +6824,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
         meaning: 'the height of the bob from rest'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the redshift, $\lambda/\lambda_0 - 1$'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -7275,6 +7385,9 @@ symbols:
     meaning: the Jacobian determinant of a change of coordinates
     volume: F3
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the repulsion of two clouds of charge'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the matrix of the derivatives of a map of the phase plane'
@@ -7542,6 +7655,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the angular acceleration, in rad/s²'
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the probability that a proposal is accepted'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the fine-structure constant; in an exercise the constant of a bell'
@@ -7886,6 +8002,9 @@ symbols:
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the source of Poisson''s equation'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the frequency of light that a receiver measures'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -8713,6 +8832,12 @@ symbols:
     meaning: the density of modes, per unit volume and unit frequency
     volume: Q1
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the density of the factor of the stretch move'
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the number of pairs at the distance $d$, divided by the number from chance'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the model, with the parameters $\theta$'
@@ -9059,6 +9184,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'the wavelength in vacuum'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the wavelength of light in the frame of its source'
   # A1 chapter 5, index and sections 05 and 07 (part C)
   - latex: 'v_\mathrm{E}'
     macro: 'v_\mathrm{E}'
@@ -9601,6 +9729,10 @@ symbols:
     macro: 'Z_\mathrm{eff}'
     meaning: 'the effective charge number that the outer electron feels'
     volume: Q1
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the effective nuclear charge'
   - latex: 'E_\mathrm{ph}'
     macro: 'E_\mathrm{ph}'
     meaning: 'the energy of a photon'
@@ -9761,9 +9893,15 @@ symbols:
     meaning: 'the frequency at the middle of a line or a spectrum'
     volume: Q1
     local:
+      # E2 chapter 6, Feedback and stability
+      - scope: E2/06-feedback-and-stability
+        meaning: 'the frequency of an oscillator'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the centre of a resonance'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the frequency of light in the frame of its source'
   - latex: '\Delta\theta'
     macro: '\Delta\theta'
     meaning: 'the full width of the pattern of a slit at half height'
@@ -9903,6 +10041,9 @@ symbols:
     meaning: 'the number of electrons in each cubic metre'
     volume: A1
     local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the number of free electrons per volume'
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the extraordinary index of a crystal'
@@ -10291,6 +10432,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the diffusivity $k/\rho c_p$'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the Doppler factor, the ratio $f/f_0$ of the frequency received to the frequency sent'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -10485,6 +10629,10 @@ symbols:
     macro: 'k'''
     meaning: 'the spring between the oxygen atoms of CO$_2$'
     volume: F3
+    local:
+      # M3 chapter 7, Rigid bodies
+      - scope: M3/07-rigid-bodies
+        meaning: 'the constant of the start wobble in the time between flips'
   - latex: '\tilde\nu'
     macro: '\tilde\nu'
     meaning: a wave number
@@ -10683,10 +10831,18 @@ symbols:
     macro: '\psi_+'
     meaning: 'the wave function for the spin up along $z$'
     volume: Q2
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the symmetric state of a pair'
   - latex: '\psi_-'
     macro: '\psi_-'
     meaning: 'the wave function for the spin down along $z$'
     volume: Q2
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the antisymmetric state of a pair'
   - latex: '\lvert D_+\rangle'
     macro: '\lvert D_+\rangle'
     meaning: 'the state of a detector that has noted the upper path'
@@ -10698,6 +10854,19 @@ symbols:
   - latex: '\vartheta'
     macro: '\vartheta'
     meaning: 'the angle between two directions'
+    volume: Q2
+  # Q2 Quantum Mechanics, chapter 10
+  - latex: '\langle x\rangle_a'
+    macro: '\langle x\rangle_a'
+    meaning: 'the mean place in the state $a$'
+    volume: Q2
+  - latex: 'x_{ab}'
+    macro: 'x_{ab}'
+    meaning: 'the integral of $a^*(x)\,x\,b(x)$'
+    volume: Q2
+  - latex: 'E_\mathrm{F}'
+    macro: 'E_\mathrm{F}'
+    meaning: 'the highest filled level, the Fermi energy'
     volume: Q2
   - latex: '\hat{P}_{\mathbf{n}}'
     macro: '\hat{P}_{\mathbf{n}}'
@@ -11320,9 +11489,15 @@ symbols:
     meaning: 'the angle of the ray in the core, from the axis'
     volume: E3
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'a point proposed by the chain'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the angle of a beam that leaves a telescope'
+      # R1 Special Relativity, chapter 10
+      - scope: R1/10-light-and-doppler
+        meaning: 'the angle between the motion of a source and the path of its light, in the frame of the source'
   - latex: '\theta_\mathrm{a}'
     macro: '\theta_\mathrm{a}'
     meaning: 'the acceptance angle of a fibre'
@@ -11664,6 +11839,9 @@ symbols:
     meaning: 'the amplitude that a screen lets through at the height $x$'
     volume: F4
     local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the acceptance rate on a Gaussian target'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the acceleration, $-V''(q)$'
@@ -11770,6 +11948,10 @@ symbols:
     macro: 'Z(s)'
     meaning: 'the impedance'
     volume: F4
+    local:
+      # Q2 chapter 10, Identical particles
+      - scope: Q2/10-identical-particles
+        meaning: 'the charge that an electron feels at the distance $r$'
   - latex: 'I(s)'
     macro: 'I(s)'
     meaning: 'the transform of a current'
@@ -13545,6 +13727,15 @@ symbols:
     macro: 'M_\mathrm{c}'
     meaning: 'the middle of a window of masses'
     volume: R1
+  # R1 Special Relativity, chapter 10
+  - latex: '\theta_\mathrm{h}'
+    macro: '\theta_\mathrm{h}'
+    meaning: 'the half angle of the cone into which a fast source sends half of its photons'
+    volume: R1
+  - latex: '\beta_\mathrm{app}'
+    macro: '\beta_\mathrm{app}'
+    meaning: 'the apparent speed of a blob across the sky, in units of $c$'
+    volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
     macro: 'E_\text{th}'
@@ -13692,6 +13883,10 @@ symbols:
     macro: 'P_{ij}'
     meaning: 'the real power from bus $i$ to bus $j$, in per-unit'
     volume: F5
+    local:
+      # F6 chapter 5, Markov chain Monte Carlo
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the kernel: the probability of a step from state $i$ to state $j$'
   - latex: 'P_i'
     macro: 'P_i'
     meaning: 'the net power into bus $i$, generation minus load'
@@ -14315,6 +14510,16 @@ symbols:
   - latex: '\sigma_{\Delta \mid q_0}'
     meaning: 'the standard deviation of $\Delta$ on a slice at fixed $q_0$'
     volume: F6
+  # F6 Data Analysis for Physicists, chapter 5
+  - latex: '\theta_t'
+    meaning: 'the point of a chain after $t$ steps'
+    volume: F6
+  - latex: '\pi_i'
+    meaning: 'the target probability of state $i$'
+    volume: F6
+  - latex: 'x_k'
+    meaning: 'a walker of an ensemble'
+    volume: F6
   # E2 Electronics, chapter 4
   - latex: 'I_\mathrm{B}'
     macro: 'I_\mathrm{B}'
@@ -14400,6 +14605,21 @@ symbols:
     macro: 'f_\mathrm{GBW}'
     meaning: 'the gain-bandwidth product of an op-amp'
     concept: gain-bandwidth-product
+    volume: E2
+  - latex: '\varphi_\mathrm{m}'
+    macro: '\varphi_\mathrm{m}'
+    meaning: 'the phase margin of a loop, 180° plus the phase of the loop gain where its size is 1'
+    concept: phase-margin
+    volume: E2
+  - latex: 'f_\mathrm{x}'
+    macro: 'f_\mathrm{x}'
+    meaning: 'the crossing frequency, where the size of the loop gain is 1'
+    concept: phase-margin
+    volume: E2
+  - latex: 'C_\mathrm{d}'
+    macro: 'C_\mathrm{d}'
+    meaning: 'the capacitance of a photodiode'
+    concept: phase-margin
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'
@@ -14860,6 +15080,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the coefficient of the undifferentiated term'
+      # F6 chapter 5: q(\theta' \mid \theta)
+      - scope: F6/05-markov-chain-monte-carlo
+        meaning: 'the density of a proposal from $\theta$'
   - latex: 'N_n'
     macro: 'N_n'
     meaning: 'the norm of mode $n$'
@@ -14987,6 +15210,26 @@ symbols:
   - latex: '\boldsymbol\omega_\mathrm{rel}'
     macro: '\boldsymbol\omega_\mathrm{rel}'
     meaning: 'the angular velocity of a body relative to a turning frame'
+    volume: M3
+  - latex: '\eta_i'
+    macro: '\eta_i'
+    meaning: 'a small part of $\boldsymbol\omega$ across the axis of the spin'
+    volume: M3
+  - latex: '\mathbf{e}_3'
+    macro: '\mathbf{e}_3'
+    meaning: 'the unit vector along the axis of a symmetric top'
+    volume: M3
+  - latex: '\Omega_\mathrm{s}'
+    macro: '\Omega_\mathrm{s}'
+    meaning: 'the rate at which the axis goes round $\mathbf{L}$ in the room'
+    volume: M3
+  - latex: '\theta_\omega'
+    macro: '\theta_\omega'
+    meaning: 'the angle between the axis and $\boldsymbol\omega$'
+    volume: M3
+  - latex: 'g_\pm'
+    macro: 'g_\pm'
+    meaning: 'the two sums $\omega_z \pm c\,\omega_y$ of a record'
     volume: M3
   - latex: 'T_{ij}'
     macro: 'T_{ij}'

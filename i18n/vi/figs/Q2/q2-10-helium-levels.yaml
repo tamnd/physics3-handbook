@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-10-helium-levels.py in Vietnamese.
+'0.80 eV': '0,80 eV'
+'limit': 'giới hạn'
+'hydrogen': 'hiđrô'
+'Levels between 19.8 and 24.6 electronvolts in three groups. Singlet: 2s at 20.6, 2p at 21.2, and the levels of n equal to 3 and 4 near 23.0 and 23.7. Triplet, in red: 2s at 19.8, 2p at 21.0, 3s at 22.7, and the others almost as in the singlet group. An arrow marks the 0.80 electronvolts between the two levels 2s. Grey lines for hydrogen lie at 21.2, 23.1 and 23.7. A dashed line at the top marks the limit.': 'Các mức từ 19,8 đến 24,6 electronvôn, xếp thành ba nhóm. Singlet: 2s ở 20,6, 2p ở 21,2, và các mức có n bằng 3 và 4 ở gần 23,0 và 23,7. Triplet, màu đỏ: 2s ở 19,8, 2p ở 21,0, 3s ở 22,7, và các mức khác gần như giống nhóm singlet. Một mũi tên đánh dấu 0,80 electronvôn giữa hai mức 2s. Các vạch xám của hiđrô nằm ở 21,2, 23,1 và 23,7. Một đường đứt nét ở trên cùng đánh dấu giới hạn.'

@@ -1,0 +1,83 @@
+# E2, chapter 6, fig:fbk-margin. The loop of two poles of der:fbk-two-pole, L = 1/(i x (1 + i x/x2)) with x = f/f_u,
+# as figs/E2/e2-06-margin.py. The reader sets the second pole x2 = f_2/f_u by its power of ten lg2. The crossing x_x,
+# the phase margin 90 - arctan(x_x/x2) degrees, the quality factor Q = 1/sqrt(x2) of the closed loop
+# (eq:fbk-two-pole) and the overshoot of its step are read out. The start, x2 = 10^-0.15 = 0.708, is near the still
+# figure, whose x2 = 0.707 gives 45 degrees and 23 %.
+inputs:
+  - key: lg2
+    label:
+      en: "Second pole, <var>f</var><sub>2</sub>/<var>f</var><sub>u</sub>, as a power of ten (0 is <var>f</var><sub>2</sub> = <var>f</var><sub>u</sub>)"
+      vi: "Cực thứ hai, <var>f</var><sub>2</sub>/<var>f</var><sub>u</sub>, theo luỹ thừa của mười (0 là <var>f</var><sub>2</sub> = <var>f</var><sub>u</sub>)"
+    min: -1
+    max: 1
+    step: 0.05
+    start: -0.15
+readout:
+  - key: f2
+    label:
+      en: "Second pole, <var>f</var><sub>2</sub>/<var>f</var><sub>u</sub>"
+      vi: "Cực thứ hai, <var>f</var><sub>2</sub>/<var>f</var><sub>u</sub>"
+    digits: 3
+  - key: fx
+    label:
+      en: "Crossing frequency, <var>f</var><sub>x</sub>/<var>f</var><sub>u</sub>"
+      vi: "Tần số cắt của vòng, <var>f</var><sub>x</sub>/<var>f</var><sub>u</sub>"
+    digits: 3
+  - key: pm
+    label:
+      en: "Phase margin, <var>φ</var><sub>m</sub>"
+      vi: "Độ dự trữ pha, <var>φ</var><sub>m</sub>"
+    unit: "°"
+    digits: 1
+  - key: q
+    label:
+      en: "Quality factor of the closed loop, <var>Q</var>"
+      vi: "Hệ số phẩm chất của vòng kín, <var>Q</var>"
+    digits: 2
+  - key: os
+    label:
+      en: "Overshoot of a step"
+      vi: "Độ vọt lố của một bước nhảy"
+    unit: "%"
+    digits: 1
+say:
+  ring:
+    en: "The margin is only {pm}°. The closed loop has Q = {q} and overshoots by {os} %: it rings for several periods after each step."
+    vi: "Độ dự trữ pha chỉ còn {pm}°. Vòng kín có Q = {q} và vọt lố {os} %: sau mỗi bước nhảy nó còn dao động qua vài chu kì."
+  over:
+    en: "The margin is {pm}°. The closed loop has Q = {q} and overshoots by {os} %: a step comes out with a clear bump."
+    vi: "Độ dự trữ pha là {pm}°. Vòng kín có Q = {q} và vọt lố {os} %: một bước nhảy đi ra với một chỗ nhô rõ rệt."
+  calm:
+    en: "The margin is {pm}°, enough for a clean step: Q = {q}, and the overshoot is {os} %."
+    vi: "Độ dự trữ pha là {pm}°, đủ cho một bước nhảy gọn: Q = {q}, và độ vọt lố là {os} %."
+checks:
+  # the start, near the still figure: 45 degrees, Q = 1.19, 23 %
+  - in: {}
+    out: {f2: 0.7079457843841379, fx: 0.7073862646785415, pm: 45.02265059710635, q: 1.1885022274370183, os: 23.2967764990205, say: over}
+  # the second pole at f_u: 51.8 degrees and Q = 1
+  - in: {lg2: 0}
+    out: {f2: 1, fx: 0.7861513777574233, pm: 51.82729237298775, q: 1, os: 16.303353482158045, say: over}
+  # f_2 = 2 f_u: 65.5 degrees, Q = 0.71, 4.4 %
+  - in: {lg2: 0.3}
+    out: {f2: 1.9952623149688795, fx: 0.9098631994213568, pm: 65.48645354508047, q: 0.7079457843841379, os: 4.353633035454967, say: calm}
+  # f_2 = 0.126 f_u: 20 degrees, 57 %
+  - in: {lg2: -0.9}
+    out: {f2: 0.12589254117941673, fx: 0.3438273352160529, pm: 20.110228381637867, q: 2.8183829312644537, os: 56.76088209174861, say: ring}
+  # just below 60 degrees
+  - in: {lg2: 0.15}
+    out: {f2: 1.4125375446227544, fx: 0.8553851796375632, pm: 58.8023138517638, q: 0.841395141645195, os: 9.815557987891783, say: over}
+  # just above 60 degrees
+  - in: {lg2: 0.2}
+    out: {f2: 1.5848931924611136, fx: 0.8753591024424804, pm: 61.08750380841765, q: 0.7943282347242815, os: 7.847585025843369, say: calm}
+  # just above 30 degrees
+  - in: {lg2: -0.5}
+    out: {f2: 0.31622776601683794, fx: 0.5197655354788757, pm: 31.31652539596427, q: 1.7782794100389228, os: 39.83369740214605, say: over}
+  # just below 30 degrees
+  - in: {lg2: -0.6}
+    out: {f2: 0.251188643150958, fx: 0.47075911136548243, pm: 28.083583383737576, q: 1.9952623149688797, os: 44.34320551432421, say: ring}
+  # the left end
+  - in: {lg2: -1}
+    out: {f2: 0.1, fx: 0.30842328377167627, pm: 17.96423591637138, q: 3.162277660168379, os: 60.467906569433836, say: ring}
+  # the right end: no overshoot
+  - in: {lg2: 1}
+    out: {f2: 10, fx: 0.9950854917683463, pm: 84.31728748228102, q: 0.31622776601683794, os: 0, say: calm}
