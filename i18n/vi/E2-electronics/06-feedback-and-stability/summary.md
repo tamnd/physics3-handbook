@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E2-electronics/06-feedback-and-stability/summary.md
-source_hash: "9ae45a62"
+source_hash: "1f96ded8"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 - Một mạch dao động tích thoát nạp một tụ điện qua $R$ từ chính đầu ra của nó, giữa hai ngưỡng của một trigơ Schmitt. Khi đầu ra dao động đều hai bên mức tham chiếu, $T = 2RC\ln[(1 + \beta_\mathrm{f})/(1 - \beta_\mathrm{f})]$. Đầu ra của nó là một sóng vuông, do $RC$ và các ngưỡng quyết định, chứ không do một cộng hưởng.
 - Các ngưỡng của 74HC14 có thể nằm bất cứ đâu trong những khoảng rộng, nên một mạch dao động dùng một cổng có thể khác nhau tới gần sáu lần giữa các vi mạch.
 - Mạch định thời 555 chứa một bộ chia gồm ba điện trở bằng nhau, hai bộ so sánh ở $\tfrac{2}{3}V_\mathrm{CC}$ và $\tfrac{1}{3}V_\mathrm{CC}$, một mạch lật, một tầng ra và một khóa xả. Khi làm mạch dao động, $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln 2$, $t_\mathrm{L} = R_\mathrm{B}C\ln 2$ và $f \approx 1{,}44/[(R_\mathrm{A} + 2R_\mathrm{B})C]$. Nguồn bị triệt tiêu khỏi công thức, nên tần số hầu như không phụ thuộc vào nó. Đầu ra luôn ở mức cao trong hơn một nửa mỗi chu kì.
-- Công thức dừng lại ở khóa xả, với $\qty{0.15}{V}$ làm $t_\mathrm{L}$ dài thêm 3,7 % ở $\qty{9}{V}$, và ở các điện trở trên khoảng $\qty{3.4}{MΩ}$ hay các tần số trên khoảng $\qty{100}{kHz}$. Tần số trôi $\qty{150}{ppm}$ cho mỗi độ và 0,3 % cho mỗi vôn. Ở $\qty{5}{V}$, mức cao của đầu ra chỉ còn $\qty{3.3}{V}$ khi dòng là $\qty{100}{mA}$.
+- Công thức dừng lại ở khóa xả, với $\qty{0.15}{V}$ làm $t_\mathrm{L}$ dài thêm 3,7 % ở $\qty{9}{V}$, và ở các điện trở trên khoảng $\qty{3.4}{MΩ}$ hay các tần số trên khoảng $\qty{100}{kHz}$. Tần số trôi 0,015 % cho mỗi độ và 0,3 % cho mỗi vôn. Ở $\qty{5}{V}$, mức cao của đầu ra chỉ còn $\qty{3.3}{V}$ khi dòng là $\qty{100}{mA}$.
 - Trong bài thực hành, đồng hồ đo nguồn, các điện trở, các tụ điện khi đã tháo khỏi mạch và tần số; card âm thanh đọc đầu ra qua một bộ chia. Thời gian $t_\mathrm{H}$ cho biết tụ điện khi nằm trong mạch, còn $t_\mathrm{L}/t_\mathrm{H}$ cho biết hiệu điện thế của khóa xả. Một tụ hóa sai số $\pm 20$ % có thể làm tần số lệch 10 % mà không có lỗi nào.
 
 ## Kí hiệu
