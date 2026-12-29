@@ -1,5 +1,5 @@
 source: content/E2-electronics/volume.yaml
-source_hash: "e04fd37d"
+source_hash: "06dff842"
 translator: agent
 reviewed_by: ""
 code: E2
@@ -9,8 +9,8 @@ description: >-
 slug: electronics
 level: undergraduate
 year: 2
-budget: 484
-# The budget of the plan, docs/plan/volumes/E2.md: chapters of 432 pages and an apparatus of 52 pages, against the 360 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 is set to 38 pages, the count of the draft build of 2026-12-27, chapter 2 to 42 pages, the count of the build of 2026-12-28, chapter 3 to 38 pages and chapter 4 to 40 pages, the counts of builds of the same day, and chapter 5 to 46 pages, the larger count of the build of 2026-12-29 (44 pages in English, 46 in Vietnamese); the budget is the same in both languages.
+budget: 490
+# The budget of the plan, docs/plan/volumes/E2.md: chapters of 438 pages and an apparatus of 52 pages, against the 360 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 is set to 38 pages, the count of the draft build of 2026-12-27, chapter 2 to 42 pages, the count of the build of 2026-12-28, chapter 3 to 38 pages and chapter 4 to 40 pages, the counts of builds of the same day, chapter 5 to 46 pages, the larger count of the build of 2026-12-29 (44 pages in English, 46 in Vietnamese), and chapter 6 to 38 pages, the count of the build of the same day in both languages; the budget is the same in both languages.
 prerequisites: [E1]
 math3: []
 units: SI
