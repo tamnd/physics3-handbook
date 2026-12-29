@@ -138,7 +138,7 @@ A cone of half angle $\alpha$ holds the solid angle $2\pi(1 - \cos\alpha)$.
 $$ Q_{ij}V_{ij} = \frac{Q'\Theta}{4\pi\varepsilon_0R^3}\,(-2 + 1 - 2) = -\frac{3Q'\Theta}{4\pi\varepsilon_0R^3} , $$
 and with the factor $1/6$ of @eq:mpl-energy-series, $U = -Q'\Theta/(8\pi\varepsilon_0R^3)$.
 
-(c) $e/(4\pi\varepsilon_0R^3) = \qty{1.15e19}{V/m^3}$ at \qty{0.5}{nm}, so end on $U = \qty{-1.65e-20}{J} = \qty{-0.103}{eV}$, and side on half of it with the other sign, \qty{+0.051}{eV}. The difference, \qty{0.154}{eV}, is 6.0 times $k_\mathrm{B}T = \qty{0.0259}{eV}$. The ion is near the negative oxygen end in the first case and near the positive carbon atom in the second, so the molecule turns an end toward a positive ion, and most of the time it is held there.
+(c) $e/(4\pi\varepsilon_0R^3) = \qty{1.15e19}{V/m^2}$ at \qty{0.5}{nm}, so end on $U = \qty{-1.65e-20}{J} = \qty{-0.103}{eV}$, and side on half of it with the other sign, \qty{+0.051}{eV}. The difference, \qty{0.154}{eV}, is 6.0 times $k_\mathrm{B}T = \qty{0.0259}{eV}$. The ion is near the negative oxygen end in the first case and near the positive carbon atom in the second. So the molecule turns an end toward a positive ion, and the ion holds it there most of the time.
 
 (d) With $\delta = 0.332\,e$ at $b = \qty{116.0}{pm}$ the exact sums of three Coulomb energies are \qty{-0.109}{eV} end on and \qty{+0.049}{eV} side on, \qty{6}{\%} and \qty{4}{\%} from the quadrupole terms, since $b/R = 0.23$ is not small. A water molecule that points its oxygen at the ion has $U = -pe/(4\pi\varepsilon_0R^2) = \qty{-0.223}{eV}$, twice as much. Its energy also falls as $1/R^2$, not $1/R^3$.
 :::

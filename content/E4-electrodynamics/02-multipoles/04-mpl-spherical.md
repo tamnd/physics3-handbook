@@ -41,7 +41,7 @@ The table sorts the five numbers of $Q_{ij}$ by how they turn about the $z$ axis
 @fig:mpl-harmonics puts a simple set of charges beside each pattern. The linear quadrupole has only $q_{20}$. The square quadrupole has only $q_{2,\pm 2}$. The pair of opposite magnets of the opening, two dipoles along $z$ side by side along $x$, has a magnetic potential proportional to $xz/r^5$, so it has only $m = \pm 1$.
 
 ::: figure fig:mpl-harmonics {fig=e4-02-harmonics width=1}
-The patterns $\mathrm{Re}\,Y_\ell^m$ on a sphere for $\ell = 0$, $1$, $2$ and $m \ge 0$, positive in accent and negative in grey, seen from \qty{20}{°} above the equator. Under each pattern, a set of point charges whose first moment has that pattern and no other: one charge; a pair along $z$; a pair along $x$; the line $q$, $-2q$, $q$ along $z$; two opposite pairs in the plane $xz$; and the square in the plane $xy$.
+The patterns $\mathrm{Re}\,Y_\ell^m$ on a sphere for $\ell = 0$, $1$, $2$ and $m \ge 0$, positive in accent and negative in grey, seen from \qty{20}{°} above the equator. Under each pattern is a set of point charges whose first moment has that pattern and no other. They are one charge; a pair along $z$; a pair along $x$; the line $q$, $-2q$, $q$ along $z$; two opposite pairs in the plane $xz$; and the square in the plane $xy$.
 :::
 
 ::: example ex:mpl-square (The square quadrupole in both forms)

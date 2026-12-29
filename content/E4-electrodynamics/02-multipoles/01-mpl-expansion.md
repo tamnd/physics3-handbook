@@ -64,7 +64,7 @@ The same charges seen from two origins. (a) A neutral molecule, $+\delta$ and $-
 For a neutral body with a dipole, the quadrupole depends on the origin. For charges on the $z$ axis, @eq:mpl-shift-q with $\mathbf{a} = a\hat{\mathbf{z}}$ gives $Q'_{zz} = Q_{zz} - 6pa + 2pa = Q_{zz} - 4pa$. The axial quadrupole is zero about the point $a = Q_{zz}/4p$. This point is the **centre of the dipole**, and about it the dipole term by itself is about as good as the dipole and the quadrupole together about any other origin. F4 met the same idea for the Earth, whose best dipole sits a few hundred kilometres from the centre of the Earth (@sec:lgd-earth).
 
 ::: example ex:mpl-line (The centre of a dipole)
-Take the line of @fig:mpl-terms with $q = \qty{1}{nC}$ and $d = \qty{1}{cm}$. Find the centre of its dipole, and compare the potential at three points \qty{5}{cm} from the middle charge, above it on the axis, below it, and to the side, with the dipole term about the middle charge and about the centre.
+Take the line of @fig:mpl-terms with $q = \qty{1}{nC}$ and $d = \qty{1}{cm}$. Find the centre of its dipole. Take three points \qty{5}{cm} from the middle charge: above it on the axis, below it, and to the side. Compare the potential there with the dipole term about the middle charge and about the centre.
 
 *Estimate.* The charges $+q$ are above and $-2q$ below, so the dipole points up, $p = 3qd = \qty{3e-11}{C.m}$. The quadrupole term is smaller than the dipole term by about $d/3r = 0.07$, and the next term by about $(d/r)^2 = 0.04$.
 

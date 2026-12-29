@@ -15,7 +15,7 @@ The likeness to the inertia tensor is closer than a shared method. For a set of 
 @fig:mpl-quads shows two simple quadrupoles. The linear one has $q$ at $z = \pm d$ and $-2q$ at the origin, so $Q_{zz} = 2(qd^2 + qd^2) = 4qd^2$ and $Q_{xx} = Q_{yy} = -2qd^2$. The square one has $q$ at $(\pm a, 0, 0)$ and $-q$ at $(0, \pm a, 0)$. Then $Q_{xx} = 2q(3a^2 - a^2) - 2q(-a^2) = 6qa^2$, $Q_{yy} = -6qa^2$ and $Q_{zz} = 0$. It has no axis of symmetry, and its principal values are $6qa^2$, $-6qa^2$ and $0$. Turn the same square by $45°$ about $z$, and the tensor in the old axes has only $Q_{xy} = Q_{yx} = 6qa^2$. A tensor with only off-diagonal parts is a square quadrupole seen at an angle.
 
 ::: figure fig:mpl-quads {fig=e4-02-quads width=1}
-Field lines (ink) and equipotentials (grey) in a plane through the charges. (a) The linear quadrupole, $q$, $-2q$, $q$ on the $z$ axis: the field leaves the two ends and returns along the equator. (b) The square quadrupole, $+q$ on the $x$ axis and $-q$ on the $y$ axis: the lines run from each positive charge to the two negative ones beside it, and the equipotential $V = 0$ is the pair of diagonals.
+Field lines (ink) and equipotentials (grey) in a plane through the charges. (a) The linear quadrupole, $q$, $-2q$, $q$ on the $z$ axis: the field leaves the two ends and returns along the equator. (b) The square quadrupole, $+q$ on the $x$ axis and $-q$ on the $y$ axis: the lines run from each positive charge to the two negative ones beside it. The equipotential $V = 0$ is the pair of diagonals.
 :::
 
 ## The field of a quadrupole

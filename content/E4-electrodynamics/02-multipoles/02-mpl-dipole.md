@@ -2,7 +2,7 @@
 title: The electric dipole
 ---
 
-E1 found the field of a dipole on its axis and on its bisector, and quoted the field in other directions without proof (@eq:efl-dipole-far). It also found the torque and the energy of a dipole in a uniform field. This section derives the field in every direction from the second term of @eq:mpl-expansion, finds the energy and the force in a field that varies, spreads dipoles over a surface, and finds the charges of a water molecule from its measured moment.
+E1 found the field of a dipole on its axis and on its bisector, and quoted the field in other directions without proof (@eq:efl-dipole-far). It also found the torque and the energy of a dipole in a uniform field. This section derives the field in every direction from the second term of @eq:mpl-expansion, and finds the energy and the force in a field that varies. It then spreads dipoles over a surface, and finds the charges of a water molecule from its measured moment.
 
 ## The field of a dipole
 
@@ -15,7 +15,7 @@ $$ E_r = \frac{2p\cos\theta}{4\pi\varepsilon_0r^3} , \qquad E_\theta = \frac{p\s
 A field line obeys $\mathrm{d}r/(r\,\mathrm{d}\theta) = E_r/E_\theta = 2\cot\theta$, which gives $r = C\sin^2\theta$. Each line leaves the dipole along its axis and returns from the other side, and the line through the point at the distance $C$ on the equator reaches no farther (@fig:mpl-dipole).
 
 ::: figure fig:mpl-dipole {fig=e4-02-dipole width=1}
-Field lines in a plane through the axis of a dipole. (a) A point dipole, $\mathbf{p}$ up: the lines $r = C\sin^2\theta$ (ink) for six values of $C$, and the equipotentials (grey). (b) A charge $+q$ and a charge $-q$ at the distance $d$, drawn to the same scale with $C$ from $1.5d$ up: beyond a few times $d$ the lines are those of (a), and between the charges they run from $+q$ to $-q$, against $\mathbf{p}$.
+Field lines in a plane through the axis of a dipole. (a) A point dipole, $\mathbf{p}$ up: the lines $r = C\sin^2\theta$ (ink) for six values of $C$, and the equipotentials (grey). (b) A charge $+q$ and a charge $-q$ at the distance $d$, drawn to the same scale with $C$ from $1.5d$ up. Beyond a few times $d$ the lines are those of (a), and between the charges they run from $+q$ to $-q$, against $\mathbf{p}$.
 :::
 
 Between the two charges of a real dipole the field points from $+q$ to $-q$, against $\mathbf{p}$, and it is strong there. The point dipole hides this region in a point. @sec:mpl-magnetic finds what is left of it, a term at the origin with a sign that tells an electric dipole from a loop of current.

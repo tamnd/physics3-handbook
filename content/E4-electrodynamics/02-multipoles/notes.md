@@ -13,7 +13,7 @@ In 1935 Hermann Schüler and Theodor Schmidt measured the fine splitting of the 
 :::
 
 ::: note {for=history}
-The quadrupole of the deuteron was found in 1939 in the laboratory of Isidor Rabi, in the radio spectra of beams of molecules of deuterium. The lines of the spin of the deuteron were shifted by the gradient of the field of the electrons of the molecule. The moment was small, but not zero. A force that depends only on the distance between the proton and the neutron would give a round deuteron, so the result showed that the nuclear force also depends on the directions of the spins [@krane1988].
+The quadrupole of the deuteron was found in 1939 in the laboratory of Isidor Rabi, in the radio spectra of beams of molecules of deuterium. The lines of the spin of the deuteron were shifted by the gradient of the field of the electrons of the molecule. The moment was small, but not zero. A force that depends only on the distance between the proton and the neutron would give a round deuteron. So the result showed that the nuclear force also depends on the directions of the spins [@krane1988].
 :::
 
 ::: note {for=history}
