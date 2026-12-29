@@ -30,9 +30,9 @@ ALT = ("Two drawings of a person on a swivel chair, seen from the front. The cha
 def bottle(c, x, y):
     """A small bottle held upright, its middle at (x, y)."""
     c.rounded_rect(x - 0.035, y - 0.10, x + 0.035, y + 0.08, 0.015, color="ink", width=style.CTRL,
-                   fill="series1!35")
+                   fill="accent!25")
     c.path([(x - 0.018, y + 0.08), (x + 0.018, y + 0.08), (x + 0.018, y + 0.11), (x - 0.018, y + 0.11)],
-           color="ink", width=style.CTRL, closed=True, fill="series1")
+           color="ink", width=style.CTRL, closed=True, fill="accent")
 
 
 def chair_and_person(c, arms):
@@ -62,12 +62,14 @@ def chair_and_person(c, arms):
         sh = (sx * SH_X, SH_Y)
         if arms == "out":
             hand = (sx * r, SH_Y - 0.01)
+            bottle(c, hand[0], hand[1])
             c.segment(sh, hand, color="ink", width=1.6)
         else:
-            elbow = (sx * 0.30, 0.80)
-            hand = (sx * r, 0.94)
+            elbow = (sx * 0.33, 0.80)
+            hand = (sx * r, 0.93)
+            bottle(c, hand[0], hand[1])
             c.path([sh, elbow, hand], color="ink", width=1.6)
-        bottle(c, hand[0], hand[1])
+        c.circle(hand, 0.028, color="ink", width=style.CTRL, fill="white")
     axis_line(c, 0.0, 0.0, 1.66)
     spin_arrow(c, (0.0, 1.58), 0.13, 0.04)
     top = SH_Y + 0.11 if arms == "out" else 1.05
