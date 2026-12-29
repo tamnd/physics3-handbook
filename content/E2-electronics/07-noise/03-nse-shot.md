@@ -58,5 +58,5 @@ A current in a metal wire or a resistor is different. The electrons there push o
 ::: check chk:nse-shot
 1. Find the shot noise of a current of $\qty{10}{nA}$ in a band of $\qty{1}{kHz}$, and its share of the current.
 2. A photodiode current flows through $\qty{100}{kΩ}$ at room temperature. Above which current does its shot noise exceed the Johnson noise of the resistor?
-3. A current is made of charges of $2e$, as in a superconductor. By what factor does its shot noise change, for the same current?
+3. A current is made of charges of $2e$ that cross a barrier independently, like the electron pairs that enter a superconductor from a metal. By what factor does its shot noise change, for the same current?
 :::

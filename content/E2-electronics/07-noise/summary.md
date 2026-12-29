@@ -12,8 +12,8 @@ title: Summary
 - Nyquist derived it from the second law and equipartition: a resistor can give at most $k_\mathrm{B}T\,\Delta f$ to a load, $\qty{-174}{dBm}$ in each hertz. A resistor and a capacitor give $\overline{v^2} = k_\mathrm{B}T/C$ on the capacitor, whatever $R$ is.
 - A current of independent charges carries the shot noise $S_I = 2eI$. Its share of the current falls as $1/\sqrt{I}$. It exceeds the Johnson noise of a resistor $R$ that carries it when $IR > 2k_\mathrm{B}T/e = \qty{50.5}{mV}$. Its size counts the charge of the carriers.
 - Shot noise belongs to junctions, tubes and photodiodes. In a metal the electrons push on each other, and a resistor with a current shows almost none.
-- Many devices add a $1/f$ noise, $S_V = S_\mathrm{w}(1 + f_\mathrm{c}/f)$, with a corner $f_\mathrm{c}$. Each decade holds the same mean square, so a longer record does not average it away. The cure is to measure at a frequency above the corner.
-- Hum is a signal from the mains at $\qty{50}{Hz}$ and its multiples. Its lines keep their height when the bins narrow, while noise falls. It gets in by magnetic and electric pick-up and by ground loops, and a small loop, a shield and one path to ground keep it out.
+- Many devices add a $1/f$ noise, $S_V = S_\mathrm{w}(1 + f_\mathrm{c}/f)$, with a corner $f_\mathrm{c}$. Each decade holds the same mean square, so a longer average leaves the scatter of the mean as it was, and a longer record spreads more. The cure is to measure at a frequency above the corner.
+- Hum is a signal from the mains at $\qty{50}{Hz}$ and its multiples. In a spectrum of the rms value in each bin, narrower bins leave its lines as they are and lower the floor. In a density the floor stays and the lines rise. It gets in by magnetic and electric pick-up and by ground loops, and a small loop, a shield and one path to ground keep it out.
 
 ## Symbols
 

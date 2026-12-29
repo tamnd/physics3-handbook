@@ -31,7 +31,7 @@ title: Solutions
 
 ::: answer chk:nse-flicker
 1. By @eq:nse-flicker, $\qty{10}{nV/\sqrt{Hz}} \times \sqrt{11} = \qty{33}{nV/\sqrt{Hz}}$ at $\qty{1}{Hz}$, and $\qty{10}{nV/\sqrt{Hz}} \times \sqrt{1.01} = \qty{10.05}{nV/\sqrt{Hz}}$ at $\qty{1}{kHz}$.
-2. It grows. The longer record reaches one decade lower and takes in its share of $1/f$ noise.
+2. It stays the same. A mean over a time $T$ cuts what changes faster than about $1/T$, and the comparison of neighbouring means cuts what changes far more slowly. That band has a fixed ratio of edges, so it holds the same share of $1/f$ noise for $\qty{10}{s}$ and for $\qty{100}{s}$. What grows is the spread of the values within the longer record.
 3. Hum. A noise in each bin would fall to half its mean square, and its root by $\sqrt{2}$.
 :::
 
@@ -132,7 +132,7 @@ $$ \frac{4k_\mathrm{B}T\,R_1R_2^2 + 4k_\mathrm{B}T\,R_2R_1^2}{(R_1 + R_2)^2} = \
 
 (c) A quarter step is $\qty{7.6}{\mu V}$, so $C = k_\mathrm{B}T/(\qty{7.6}{\mu V})^2 = \qty{70}{pF}$.
 
-(d) A step of 24 bits is $\qty{2}{V}/2^{24} = \qty{0.12}{\mu V}$, and $C = k_\mathrm{B}T/(\qty{0.12}{\mu V})^2 = \qty{0.28}{\mu F}$. A capacitor on a chip holds some picofarads, thousands of times less. The last bits of such a converter hold noise, whatever their number.
+(d) A step of 24 bits is $\qty{2}{V}/2^{24} = \qty{0.12}{\mu V}$, and $C = k_\mathrm{B}T/(\qty{0.12}{\mu V})^2 = \qty{0.28}{\mu F}$. A capacitor on a chip holds some picofarads, thousands of times less. The last bits of such a converter hold noise, whatever their number. A converter of 24 bits averages many samples for each number instead.
 :::
 
 ::: answer exr:nse-average-band

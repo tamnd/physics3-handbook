@@ -37,7 +37,7 @@ The most noise power a resistor can give is $k_\mathrm{B}T\,\Delta f$. Take $T =
 :::
 
 ::: exercise exr:nse-ktc-adc {level=2 kind=computation}
-The converter of a sound card samples its input onto a capacitor of $\qty{4}{pF}$, and then opens the switch. (a) Find the rms noise $\sqrt{k_\mathrm{B}T/C}$ at room temperature. (b) A converter of 16 bits over a range of $\qty{2}{V}$ has steps of $2/2^{16}$ volts. Compare. (c) Which capacitor keeps the noise at a quarter of that step? (d) Which capacitor keeps it at one step of a converter of 24 bits? Why can a chip not hold it?
+A converter that takes one sample for each number charges a capacitor of $\qty{4}{pF}$ to its input, and then opens the switch. (a) Find the rms noise $\sqrt{k_\mathrm{B}T/C}$ at room temperature. (b) A converter of 16 bits over a range of $\qty{2}{V}$ has steps of $2/2^{16}$ volts. Compare. (c) Which capacitor keeps the noise at a quarter of that step? (d) Which capacitor keeps it at one step of a converter of 24 bits? Why can a chip not hold it?
 :::
 
 ## Shot noise

@@ -25,7 +25,7 @@ $$ \overline{(v_1 + v_2)^2} = \overline{v_1^2} + \overline{v_2^2} + 2\,\overline
 Everything turns on the last term.
 
 ::: derivation der:nse-quadrature (Independent noises add in quadrature) {lean="none: physics3-lean does not state the variance of a sum of independent noises yet; it is asked for"}
-Let $v_1$ and $v_2$ come from separate sources, so that neither depends on the other, and let each have a mean of zero. At any moment the product $v_1 v_2$ is positive as often as it is negative, with the same sizes. So its mean $\overline{v_1 v_2}$ is zero, and the mean squares add:
+Let $v_1$ and $v_2$ come from separate sources, so that neither depends on the other, and let each have a mean of zero. For independent quantities the mean of a product is the product of the means, here zero times zero. So $\overline{v_1 v_2} = 0$, and the mean squares add:
 $$ \overline{v^2} = \overline{v_1^2} + \overline{v_2^2} , \qquad v_\mathrm{rms} = \sqrt{v_{1,\mathrm{rms}}^2 + v_{2,\mathrm{rms}}^2} . $$ {#eq:nse-quadrature}
 For more sources, the mean squares of all of them add. The rms values add like the sides of a right triangle, *in quadrature*.
 :::

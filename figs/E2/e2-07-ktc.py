@@ -28,6 +28,20 @@ def root(lg: float, r: float) -> float:
     return math.log10(math.sqrt(johnson(r) / (1 + (f / fc) ** 2)) / 1e-9)
 
 
+def end(r: float) -> float:
+    """The log frequency where the curve of r meets the bottom of the axes, 0.1 nV/sqrt(Hz), or 6."""
+    if root(6, r) >= -1:
+        return 6.0
+    lo, hi = 1.0, 6.0
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if root(mid, r) >= -1 else (lo, mid)
+    return lo
+
+
+assert all(abs(end(r) - e) < 0.01 for r, e in zip(RS, (5.806, 5.306, 4.806)))
+
+
 ALT = ("Two drawings. The first is a circuit of a resistor R and a capacitor C of 10 nanofarads side by side, joined "
        "at the top and the bottom, with a terminal marked v at the top. The second is a graph of the noise density "
        "on the capacitor, in nanovolts per root hertz on a logarithmic scale from 0.1 to 100, against the frequency "
@@ -53,7 +67,7 @@ def ktc(a, b):
            yticklabels=["0.1", "1", "10", "100"], grid=False)
     log_ticks(b, f, 1, 6, -1, NAMES)
     for r, name in zip(RS, (r"1\ \mathrm{k}\Omega", r"10\ \mathrm{k}\Omega", r"100\ \mathrm{k}\Omega")):
-        f.curve(lambda lg, r=r: root(lg, r), 1, 6, n=200, color="accent", width=style.CURVE)
+        f.curve(lambda lg, r=r: root(lg, r), 1, end(r), n=200, color="accent", width=style.CURVE)
         b.label(f(1.15, root(1, r)), name, pos="above right", size="scriptsize", gap=1)
     b.label(f(6, 1.75), r"\mathrm{each}\ 0.64\ \mu\mathrm{V\ rms}", pos="left", size="footnotesize")
     b.caption = "the noise on C"

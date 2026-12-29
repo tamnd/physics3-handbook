@@ -37,7 +37,7 @@ ALT = ("Three graphs, one above the other, of the spectral density of the same w
 
 @figure("e2-07-welch", size=(FULL, 2.9), alt=ALT)
 def welch_fig(c):
-    names = {1: "1 segment", 20: "20 segments", 400: "400 segments"}
+    names = {1: "(a) 1 segment", 20: "(b) 20 segments", 400: "(c) 400 segments"}
     tops = {1: TOP1, 20: TOP20, 400: TOP20}
     for k, m in enumerate((1, 20, 400)):
         y0 = 2 * 1.05 - k * 1.05

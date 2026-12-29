@@ -82,7 +82,7 @@ $$ \overline{v^2} = \frac{k_\mathrm{B}T}{C} . $$ {#eq:nse-ktc}
 From the circuit side, the white noise $4k_\mathrm{B}TR$ passes a low-pass with the noise bandwidth $1/(4RC)$ of @eq:nse-rc-bandwidth. The mean square is the product, $4k_\mathrm{B}TR/(4RC) = k_\mathrm{B}T/C$. The two routes agree, and $R$ drops out.
 :::
 
-So the mean square on a capacitor depends only on $C$ and $T$. For $\qty{10}{nF}$ at room temperature the rms value is $\qty{0.64}{\mu V}$, and for $\qty{10}{pF}$ it is $\qty{20}{\mu V}$. This *kT/C noise* matters in every circuit that samples a voltage onto a small capacitor and then opens the switch. The converter of a sound card does that 48 000 times a second, and a larger capacitor is the only cure.
+So the mean square on a capacitor depends only on $C$ and $T$. For $\qty{10}{nF}$ at room temperature the rms value is $\qty{0.64}{\mu V}$, and for $\qty{10}{pF}$ it is $\qty{20}{\mu V}$. This *kT/C noise* matters in every circuit that samples a voltage onto a small capacitor and then opens the switch. A converter does that at every sample. The cures are a larger capacitor, or many samples averaged.
 
 ## Where the formula stops
 
