@@ -6481,6 +6481,11 @@ entries:
     home: M3
     source: university textbooks
     note: precession at a fixed tilt and a constant rate
+  - en: sleeping top
+    vi: con quay ngủ
+    home: M3
+    source: university textbooks
+    note: a top that spins upright and stays so, its spin above the bound of the sleeping top
   # F5, chapter 1
   - en: time step
     vi: bước thời gian
