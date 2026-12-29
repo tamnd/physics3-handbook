@@ -1,0 +1,138 @@
+# S15, chapter 13, fig:flu-scale (02-flu-buoyancy.md, ex:flu-buoyancy, eq:flu-buoyancy). A body of the volume of the
+# stone, V = 0.50 L (ST_V of _s15_13a.py), hangs on a string from a spring scale over a wide beaker of fresh water,
+# rho = 1000 kg/m^3, g = 9.81 m/s^2. The body is a block with straight sides, 7.0 cm tall (a choice for the drawing),
+# so the volume under the water grows in proportion to the depth of its bottom while it goes in. The reader sets the
+# depth h of the bottom of the body below the surface (from 3.0 cm above it, h = -3.0 cm, to 12.0 cm below it, clear
+# of the floor of the beaker at 16 cm) and the density of the body (500 to 8000 kg/m^3). Then F_g = rho_body V g,
+# V_under = V min(1, max(0, h / 7.0 cm)), F_B = rho V_under g (eq:flu-buoyancy), and the scale reads F_g - F_B, never
+# below zero. A body less dense than water floats at the depth h_f = 7.0 cm x rho_body / rho, where F_B = F_g:
+# lowered further, it stays there, the string goes slack, and the scale reads zero; the readout then gives the depth
+# h_f of the floating body. A body as dense as water reads zero once it is fully under. The rise of the water level
+# in the wide beaker is left out. The start is the still figs/S15/s15-13-scale.py (b) and ex:flu-buoyancy: the stone
+# of 1.5 kg (3000 kg/m^3) fully under, F_g = 14.7 N, F_B = 4.9 N, the reading 9.8 N, and F_g/F_B = 3.00 gives
+# rho_body = 3000 kg/m^3.
+inputs:
+  - key: h
+    label:
+      en: "Depth of the bottom of the body below the surface, <var>h</var> (cm): below 0 above the water, fully under from 7.0"
+      vi: "Độ sâu của đáy vật dưới mặt nước, <var>h</var> (cm): âm khi vật ở trên mặt nước, ngập hoàn toàn từ 7,0"
+    min: -3
+    max: 12
+    step: 0.5
+    start: 10
+  - key: rb
+    label:
+      en: "Density of the body, <var>ρ</var><sub>body</sub> (kg/m³): the stone 3000, water 1000"
+      vi: "Khối lượng riêng của vật, <var>ρ</var><sub>body</sub> (kg/m³): hòn đá 3000, nước 1000"
+    min: 500
+    max: 8000
+    step: 100
+    start: 3000
+readout:
+  - key: dep
+    label:
+      en: "Depth of the bottom of the body, <var>h</var>"
+      vi: "Độ sâu của đáy vật, <var>h</var>"
+    unit: "cm"
+    digits: 1
+  - key: pu
+    label:
+      en: "Part of the volume under the water, <var>V</var><sub>under</sub>/<var>V</var>"
+      vi: "Phần thể tích ở dưới nước, <var>V</var><sub>under</sub>/<var>V</var>"
+    unit: "%"
+    digits: 0
+  - key: Vu
+    label:
+      en: "Volume under the water, <var>V</var><sub>under</sub>"
+      vi: "Thể tích phần chìm trong nước, <var>V</var><sub>under</sub>"
+    unit: "L"
+    digits: 2
+  - key: m
+    label:
+      en: "Mass of the body, <var>m</var> = <var>ρ</var><sub>body</sub><var>V</var>"
+      vi: "Khối lượng của vật, <var>m</var> = <var>ρ</var><sub>body</sub><var>V</var>"
+    unit: "kg"
+    digits: 2
+  - key: Fg
+    label:
+      en: "Weight, the reading in air, <var>F</var><sub>g</sub> = <var>m</var><var>g</var>"
+      vi: "Trọng lượng, số chỉ trong không khí, <var>F</var><sub>g</sub> = <var>m</var><var>g</var>"
+    unit: "N"
+    digits: 1
+  - key: FB
+    label:
+      en: "Buoyant force, <var>F</var><sub>B</sub> = <var>ρ</var><var>V</var><sub>under</sub><var>g</var>"
+      vi: "Lực đẩy Archimedes, <var>F</var><sub>B</sub> = <var>ρ</var><var>V</var><sub>under</sub><var>g</var>"
+    unit: "N"
+    digits: 1
+  - key: R
+    label:
+      en: "Reading of the scale (never below zero), <var>F</var><sub>g</sub> − <var>F</var><sub>B</sub>"
+      vi: "Số chỉ của lực kế (không bao giờ âm), <var>F</var><sub>g</sub> − <var>F</var><sub>B</sub>"
+    unit: "N"
+    digits: 1
+  - key: q
+    label:
+      en: "Weight over the buoyant force when fully under, <var>F</var><sub>g</sub>/<var>F</var><sub>B</sub> = <var>ρ</var><sub>body</sub>/<var>ρ</var>"
+      vi: "Tỉ số giữa trọng lượng và lực đẩy Archimedes khi vật ngập hoàn toàn, <var>F</var><sub>g</sub>/<var>F</var><sub>B</sub> = <var>ρ</var><sub>body</sub>/<var>ρ</var>"
+    unit: ""
+    digits: 2
+# The say tells five cases apart: above the water, going in, fully under (a body denser than water), fully under (a
+# body as dense as water), and floating (a body less dense than water, lowered to its floating depth or further).
+# Every number in a say is a value of the model.
+say:
+  above:
+    en: "The body hangs above the water, so F_B = 0 and the scale reads its whole weight, {Fg} N. Lower it: as it goes in, F_B grows and the reading falls."
+    vi: "Vật treo phía trên mặt nước, nên F_B = 0 và lực kế chỉ toàn bộ trọng lượng của vật, {Fg} N. Hãy hạ vật xuống: khi vật đi vào nước, F_B tăng và số chỉ của lực kế giảm."
+  going:
+    en: "{pu} % of the volume is under the water, so F_B = {FB} N and the scale reads {R} N. Lower it further: F_B grows and the reading falls, as long as more of the body goes under."
+    vi: "{pu} % thể tích của vật ở dưới nước, nên F_B = {FB} N và lực kế chỉ {R} N. Hạ vật xuống nữa: F_B tăng và số chỉ giảm, chừng nào phần chìm của vật còn tăng."
+  under:
+    en: "Fully under, F_B = {FB} N and the scale reads F_g − F_B = {R} N. Lower it deeper: the reading stays the same, because the volume under the water no longer changes. F_g/F_B = {q} = ρ_body/ρ."
+    vi: "Khi vật ngập hoàn toàn, F_B = {FB} N và lực kế chỉ F_g − F_B = {R} N. Hạ vật sâu hơn: số chỉ không đổi, vì thể tích phần chìm trong nước không thay đổi nữa. F_g/F_B = {q} = ρ_body/ρ."
+  zero:
+    en: "This body is as dense as water. Fully under, F_B = F_g = {Fg} N, so the scale reads {R} N: the body hangs in the water with no help, at any depth."
+    vi: "Vật này có khối lượng riêng bằng của nước. Khi ngập hoàn toàn, F_B = F_g = {Fg} N, nên lực kế chỉ {R} N: vật lơ lửng trong nước mà không cần đỡ, ở mọi độ sâu."
+  float:
+    en: "This body is less dense than water, so it floats with only {pu} % of its volume under the water. There F_B = F_g = {Fg} N, the string is slack, and the scale reads {R} N."
+    vi: "Vật này có khối lượng riêng nhỏ hơn của nước, nên vật nổi, chỉ {pu} % thể tích ở dưới nước. Khi đó F_B = F_g = {Fg} N, dây chùng, và lực kế chỉ {R} N."
+checks:
+  # the start, the still (b) and ex:flu-buoyancy: 14.7 N in air, F_B = 4.9 N, 9.8 N fully under; 3000 kg/m^3
+  - in: {}
+    out: {dep: 10.0, pu: 100, Vu: 0.5, m: 1.5, Fg: 14.715, FB: 4.905, R: 9.809999999999999, q: 3.0, rf: 3000.0, say: under}
+  # fully under, the reading does not change with the depth (chk:flu-buoyancy 5)
+  - in: {h: 7}
+    out: {pu: 100, FB: 4.905, R: 9.809999999999999, say: under}
+  - in: {h: 12}
+    out: {dep: 12.0, pu: 100, FB: 4.905, R: 9.809999999999999, say: under}
+  # going in: half the body under, half the buoyant force
+  - in: {h: 3.5}
+    out: {pu: 50.0, Vu: 0.25, FB: 2.4525, R: 12.2625, say: going}
+  # above the water, and with the bottom at the surface: the reading is the weight in air, 14.7 N
+  - in: {h: 0}
+    out: {pu: 0, FB: 0.0, R: 14.715, say: above}
+  - in: {h: -3}
+    out: {dep: -3.0, FB: 0.0, R: 14.715, say: above}
+  # a body of this volume with the density of water, 0.50 kg, reads zero fully under (the check of ex:flu-buoyancy)
+  - in: {rb: 1000}
+    out: {m: 0.5, Fg: 4.905, FB: 4.905, R: 0, q: 1.0, say: zero}
+  - in: {rb: 1000, h: 3.5}
+    out: {FB: 2.4525, R: 2.4525, say: going}
+  # a light body floats with the string slack, where F_B = F_g; the wood of chk:flu-buoyancy 2 floats 0.60 under
+  - in: {rb: 500, h: 12}
+    out: {dep: 3.5000000000000004, pu: 50.0, Fg: 2.4525, FB: 2.4525, R: 0, say: float}
+  - in: {rb: 600, h: 4.2}
+    out: {dep: 4.200000000000001, pu: 60.00000000000001, FB: 2.943, R: 0, say: float}
+  - in: {rb: 500, h: 2}
+    out: {pu: 28.57142857142857, FB: 1.4014285714285715, R: 1.0510714285714287, say: going}
+  - in: {rb: 500, h: -3}
+    out: {FB: 0.0, R: 2.4525, say: above}
+  - in: {rb: 900, h: 6.2}
+    out: {R: 0.07007142857142856, say: going}
+  - in: {rb: 900, h: 6.3}
+    out: {pu: 89.99999999999999, R: 0, say: float}
+  # steel, about eight times as dense as water: F_g/F_B = 8.00
+  - in: {rb: 8000, h: 12}
+    out: {Fg: 39.24, FB: 4.905, R: 34.335, q: 8.0, say: under}
+  - in: {rb: 8000, h: -3}
+    out: {R: 39.24, say: above}

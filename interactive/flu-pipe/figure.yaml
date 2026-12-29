@@ -1,0 +1,95 @@
+# S15, chapter 13, fig:flu-pipe (03-flu-continuity.md, ex:flu-pipe, eq:flu-continuity; the pressure drop of
+# 04-flu-bernoulli.md, eq:flu-bernoulli). A level pipe narrows from d_1 = 2.0 cm across to d_2, with water
+# (1000 kg/m^3) at v_1 = 0.50 m/s in the wide part (PIPE_* of _s15_13b.py), g = 9.81 m/s^2 and no friction. The reader
+# sets d_2 from 2.0 cm (no narrowing) down to 1.0 cm, the range of the text: with the first tube at 0.30 m, a pipe
+# much narrower than 0.9 cm would bring the pressure in the narrow part below that of the air, and its open tube
+# would draw air in. Then A = pi d^2 / 4, Q = A_1 v_1 is the same at every setting, v_2 = Q / A_2
+# (eq:flu-continuity), p_1 - p_2 = rho (v_2^2 - v_1^2) / 2 (eq:flu-bernoulli at one height), and the water in the
+# second tube stands (p_1 - p_2) / (rho g) lower than the PIPE_TUBE1 = 0.30 m of the first. The play button moves dots
+# with the water, not to scale. The start is the still figs/S15/s15-13-pipe.py and ex:flu-pipe: A_1 = 3.14 cm^2,
+# A_2 = 0.785 cm^2, v_2 = 2.00 m/s, Q = 1.57e-4 m^3/s = 9.42 L/min, p_1 - p_2 = 1875 Pa, and a drop of 0.191 m (19 cm)
+# in the tubes.
+inputs:
+  - key: d2
+    label:
+      en: "Diameter of the narrow part, <var>d</var><sub>2</sub> (cm): 2.0 for no narrowing, 1.0 in the example"
+      vi: "Đường kính của phần hẹp, <var>d</var><sub>2</sub> (cm): 2,0 khi ống không hẹp lại, 1,0 trong ví dụ"
+    min: 1
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: d2
+    label:
+      en: "Diameter of the narrow part, <var>d</var><sub>2</sub>"
+      vi: "Đường kính của phần hẹp, <var>d</var><sub>2</sub>"
+    unit: "cm"
+    digits: 1
+  - key: A2
+    label:
+      en: "Area of the narrow part, <var>A</var><sub>2</sub> = π<var>d</var><sub>2</sub><sup>2</sup>/4"
+      vi: "Tiết diện của phần hẹp, <var>A</var><sub>2</sub> = π<var>d</var><sub>2</sub><sup>2</sup>/4"
+    unit: "cm²"
+    digits: 3
+  - key: fa
+    label:
+      en: "Area of the wide part over the area of the narrow part, <var>A</var><sub>1</sub>/<var>A</var><sub>2</sub> = <var>v</var><sub>2</sub>/<var>v</var><sub>1</sub>"
+      vi: "Tỉ số tiết diện của phần rộng và phần hẹp, <var>A</var><sub>1</sub>/<var>A</var><sub>2</sub> = <var>v</var><sub>2</sub>/<var>v</var><sub>1</sub>"
+    unit: ""
+    digits: 2
+  - key: v2
+    label:
+      en: "Speed in the narrow part, <var>v</var><sub>2</sub> = <var>A</var><sub>1</sub><var>v</var><sub>1</sub>/<var>A</var><sub>2</sub>"
+      vi: "Tốc độ ở phần hẹp, <var>v</var><sub>2</sub> = <var>A</var><sub>1</sub><var>v</var><sub>1</sub>/<var>A</var><sub>2</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: QL
+    label:
+      en: "Volume flow rate, the same at every setting, <var>Q</var> = <var>A</var><sub>1</sub><var>v</var><sub>1</sub> = <var>A</var><sub>2</sub><var>v</var><sub>2</sub>"
+      vi: "Lưu lượng, như nhau ở mọi vị trí, <var>Q</var> = <var>A</var><sub>1</sub><var>v</var><sub>1</sub> = <var>A</var><sub>2</sub><var>v</var><sub>2</sub>"
+    unit: "L/min"
+    digits: 2
+  - key: dp
+    label:
+      en: "Pressure drop, <var>p</var><sub>1</sub> − <var>p</var><sub>2</sub> = ½<var>ρ</var>(<var>v</var><sub>2</sub><sup>2</sup> − <var>v</var><sub>1</sub><sup>2</sup>)"
+      vi: "Độ giảm áp suất, <var>p</var><sub>1</sub> − <var>p</var><sub>2</sub> = ½<var>ρ</var>(<var>v</var><sub>2</sub><sup>2</sup> − <var>v</var><sub>1</sub><sup>2</sup>)"
+    unit: "Pa"
+    digits: 0
+  - key: col
+    label:
+      en: "Drop of the water in the second tube, (<var>p</var><sub>1</sub> − <var>p</var><sub>2</sub>)/(<var>ρ</var><var>g</var>)"
+      vi: "Độ hạ của mực nước ở ống thứ hai, (<var>p</var><sub>1</sub> − <var>p</var><sub>2</sub>)/(<var>ρ</var><var>g</var>)"
+    unit: "m"
+    digits: 3
+  - key: h2
+    label:
+      en: "Water above the axis in the second tube (0.300 m in the first)"
+      vi: "Mực nước ở ống thứ hai, tính từ trục ống (0,300 m ở ống thứ nhất)"
+    unit: "m"
+    digits: 3
+# The say tells three cases apart: no narrowing (d_2 = 2.0 cm), half the diameter (d_2 = 1.0 cm, the start), and
+# between. Every number in a say is a value of the model; at half the diameter the model gives A_1/A_2 = 4.
+say:
+  same:
+    en: "The pipe keeps its width, so v₂ = v₁ = {v2} m/s, and the water stands at the same height in both tubes: there is no pressure drop. Narrow the pipe: the water there moves faster, and the pressure there falls."
+    vi: "Ống giữ nguyên đường kính, nên v₂ = v₁ = {v2} m/s, và nước dâng cao như nhau ở hai ống: áp suất không giảm. Hãy thu hẹp ống: nước ở phần hẹp chảy nhanh hơn, và áp suất ở đó giảm."
+  mid:
+    en: "The narrow part has 1/{fa} of the area of the wide part, so the water there moves {fa} times as fast, at {v2} m/s, and Q stays {QL} L/min. The pressure there is {dp} Pa lower, and its tube stands {col} m lower. A narrower pipe gives faster water and a lower pressure."
+    vi: "Tiết diện của phần hẹp chỉ còn 1/{fa} so với phần rộng, nên nước ở đó chảy nhanh gấp {fa} lần, với tốc độ {v2} m/s, còn lưu lượng Q vẫn là {QL} L/min. Áp suất ở đó thấp hơn {dp} Pa, và nước ở ống phía trên thấp hơn {col} m. Ống càng hẹp, nước chảy càng nhanh và áp suất càng thấp."
+  half:
+    en: "Half the diameter gives a quarter of the area, so the water moves four times as fast, at {v2} m/s, and Q stays {QL} L/min. The pressure in the narrow part is {dp} Pa lower, and the water in its tube stands {col} m lower."
+    vi: "Đường kính còn một nửa thì tiết diện chỉ còn 1/4, nên nước chảy nhanh gấp bốn lần, với tốc độ {v2} m/s, còn lưu lượng Q vẫn là {QL} L/min. Áp suất ở phần hẹp thấp hơn {dp} Pa, và nước ở ống phía trên phần hẹp thấp hơn {col} m."
+checks:
+  # the start, the still and ex:flu-pipe: 3.14 and 0.785 cm^2, 2.00 m/s, 1.57e-4 m^3/s = 9.42 L/min, 1875 Pa, 0.191 m
+  - in: {}
+    out: {A1: 3.141592653589793, A2: 0.7853981633974483, fa: 4.0, v2: 2.0, Q: 1.5707963267948966, Q2: 1.5707963267948966, QL: 9.42477796076938, dp: 1875.0, col: 0.191131498470948, h2: 0.10886850152905198, say: half}
+  # no narrowing: equal speeds, no drop, the same height in both tubes
+  - in: {d2: 2}
+    out: {fa: 1.0, v2: 0.5, Q2: 1.5707963267948966, dp: 0.0, col: 0.0, h2: 0.3, say: same}
+  # between: Q the same at every setting, v_2 / v_1 = A_1 / A_2
+  - in: {d2: 1.5}
+    out: {fa: 1.777777777777778, v2: 0.888888888888889, Q2: 1.5707963267948966, QL: 9.42477796076938, dp: 270.0617283950618, col: 0.02752922817482791, say: mid}
+  - in: {d2: 1.9}
+    out: {v2: 0.554016620498615, Q2: 1.5707963267948966, dp: 28.467207894353198, col: 0.0029018560544702547, say: mid}
+  - in: {d2: 1.1}
+    out: {v2: 1.6528925619834707, Q2: 1.5707963267948966, dp: 1241.0269107301408, col: 0.12650631098166573, say: mid}
