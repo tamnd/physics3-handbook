@@ -1,0 +1,11 @@
+key: schott2017catalogue
+type: report
+authors: [SCHOTT AG]
+title: "SCHOTT optical glass: Zemax catalogue 2017-01-20b and optical glass data sheets"
+publisher: SCHOTT AG, Mainz
+year: 2017
+number: Zemax catalogue of 2017-01-20b
+url: https://refractiveindex.info/download/data/2017/schott_2017-01-20.pdf
+accessed: 2026-12-29
+open: true
+note: The catalogue of the optical glasses of SCHOTT, with n_d, the Abbe number V_d and the Sellmeier coefficients of each glass, wavelengths in air. The data set refractive-index of E3 takes 26 glasses of it, from N-FK51A (V_d = 84.47) to N-SF66 (V_d = 20.88), through the refractiveindex.info database, for the Abbe diagram of Chapter 13.

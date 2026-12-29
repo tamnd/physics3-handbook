@@ -28,6 +28,13 @@ outside the range of a formula. The script downloads the files, checks their SHA
 checks known values (the SCHOTT table of N-BK7, n_d of silica from Malitson, n_D of water) and checks that every
 file in extract/ is the same as the one it makes.
 
+The extract also has glasses.csv, a table of 26 optical glasses of the SCHOTT catalogue, taken from the files
+database/data/specs/schott/optical/<glass>.yml of the same commit (SCHOTT Zemax catalogue 2017-01-20b). Those
+files are not copied: the table keeps, for each glass, n_d and V_d as the file gives them, the six Sellmeier
+coefficients B1 C1 B2 C2 B3 C3 (formula 2, wavelength in air, in um) and the range of the formula. The script
+checks the SHA-256 of each download, and checks that the formula gives the n_d and V_d of the file, to 6e-4 in n_d
+(some files round n_d to three decimals) and 0.2 in V_d. Chapter 13 draws the Abbe diagram from it.
+
 Run: python fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/refractive-index.
 python fetch.py --write writes extract/ again instead of checking it.
 """
@@ -49,6 +56,34 @@ FILES = {  # name in extract/: (path in the database, SHA-256)
 COLUMNS = ["water_20C", "n_bk7", "fused_silica"]
 WAVELENGTHS = ["404.7", "435.8", "486.1", "532", "546.1", "587.6", "589.3", "632.8", "650", "656.3", "700",
                "1064", "1310", "1550"]
+GLASSES = {  # SCHOTT glass: SHA-256 of database/data/specs/schott/optical/<glass>.yml
+    "N-BAF10": "276fdcdb039e68a5d1c81a7386e69f0165022453040e3bfecc143342ec62a9d4",
+    "N-BAK4": "adf40f1b4ac4eefeea588a9f9cdb6c7bae3e1b286e369bb0f6d74fe202070d9f",
+    "N-BALF4": "ac96f39980b457efccb6cab68deead5c9153578e3b787b34df24c43fde875a30",
+    "N-BASF64": "541269e938e7f6bc188718f636491ae7d190044f647ecb9588d9fa5ed44a5a9c",
+    "N-BK7": "87da400af68251beaeb605a85fb949483fa082c609a5b1d78b4823cb9f4f65b8",
+    "N-F2": "85c50ba2f37383a07a3e7dd85cea8c25ef9c7e090500e73ac8398315fe6ddd0a",
+    "N-FK5": "bc17efa7c6df47355adaa96cbb44b9d64830d74b70895efababcdaad239e697e",
+    "N-FK51A": "28c827abfac451eda58b1653a68eebe6dd4761dbc1df54e2ae08360e047c9059",
+    "N-K5": "a1c1542e633447a3cd273321cd3cca673c4d8bec7c06e7848951032584eb0656",
+    "N-KF9": "215d2bd2fbee03911e7071c40bcced20284bab8ffb5d342eeb2a714a8311942c",
+    "N-KZFS4": "76b33a99938afb24fdca12289c91a9fc6b01b24f0878207d78458b5f7bb57d13",
+    "N-LAF21": "b125314d037380fac97259f5d418b663a368658e486b1b3aa00aa0120508731c",
+    "N-LAK33B": "cd1b1ec7af8bd834f0edaf23cd551da4bb6c6159efdcac968611acc8bff89afa",
+    "N-LAK9": "acf61521bdb993b84813d193e93b1927615ead7e737d009a499256591204e615",
+    "N-LASF9": "62f81be46c57d0e48eaa55d8bce3158231dd757e422c8f7800e9c251c21ce497",
+    "N-PK52A": "01b694b2f5f23fb7cd5a5b06fc9c751409be631302af34e37d166bcc8271c793",
+    "N-SF10": "903b0d75860715c557b451d9ec47221fe0c336e8cf42b6dc8ca991b5fb531a5e",
+    "N-SF11": "367d46bc83845957fcd9e0585ad3f34e960b33d935c7b799d888e831cd52abbc",
+    "N-SF2": "04e2539c1a90c11d2eb5e55915f532cdcb508e119ef75de042f9755ffb7caad9",
+    "N-SF5": "92bc99e37f6b53bdd22d4de226b91e5e1712f5517b44a8a2a43d910c807b4cc2",
+    "N-SF57": "8fb01b990b55f347997b8c8f89fe8681f0e1d25e35a63774c0cf8824472cb9df",
+    "N-SF6": "ac1d8ab1f1621dd6e8fde81744157b9efe5496d9587decc6a39d9bef018b47f1",
+    "N-SF66": "5d67aa5cb966bd12b658dede7ed744067c3b3e6124a96525f086aebcdb37ae4b",
+    "N-SK16": "82055b448e31f6a53deed2e4f6281d5230cb6d8d93fb40755b5b523b5197348b",
+    "N-SSK8": "708d9eaae8b600f830a643a420b3540e84fa13c5b72ed00be809ddae8b974957",
+    "N-ZK7": "60d2ff26905eb7fa2731db8bc53424586561498e1bccfa071776e4344dda3903",
+}
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "refractive-index")
 OUT = os.path.join(HERE, "extract")
@@ -109,6 +144,29 @@ def table(fs) -> bytes:
     return ("\n".join(rows) + "\n").encode("ascii")
 
 
+def spec(data: bytes, key: str) -> float:
+    """The value of nd or Vd in the SPECS of a glass file."""
+    for ln in data.decode("utf-8").splitlines():
+        s = ln.strip()
+        if s.startswith(key + ":"):
+            return float(s.split(":")[1])
+    raise KeyError(key)
+
+
+def glass_table() -> bytes:
+    rows = ["glass,nd,Vd,B1,C1,B2,C2,B3,C3,lo_um,hi_um"]
+    for g, sha in GLASSES.items():
+        data = get(BASE + "specs/schott/optical/" + g + ".yml", "schott-" + g + ".yml")
+        assert hashlib.sha256(data).hexdigest() == sha, g + " has another SHA-256"
+        kind, (lo, hi), c = f = formula(data)
+        assert kind == 2 and len(c) == 7 and c[0] == 0, g
+        nd, vd = spec(data, "nd"), spec(data, "Vd")
+        n_d, n_f, n_c = (index(f, lam) for lam in (587.5618, 486.1327, 656.2725))
+        assert abs(n_d - nd) < 6e-4 and abs((n_d - 1) / (n_f - n_c) - vd) < 0.2, g
+        rows.append(",".join([g, f"{nd:g}", f"{vd:g}"] + [f"{x:.10g}" for x in c[1:]] + [f"{lo:g}", f"{hi:g}"]))
+    return ("\n".join(rows) + "\n").encode("ascii")
+
+
 def main():
     os.makedirs(RAW, exist_ok=True)
     data = {}
@@ -136,6 +194,7 @@ def main():
         assert all(a > b for a, b in zip(ns, ns[1:]))
     made = {name: clean(b) for name, b in data.items()}
     made["indices.csv"] = table(fs)
+    made["glasses.csv"] = glass_table()
     if sys.argv[1:] == ["--write"]:
         os.makedirs(OUT, exist_ok=True)
         for name, b in made.items():
@@ -145,7 +204,7 @@ def main():
     for name, b in made.items():
         with open(os.path.join(OUT, name), "rb") as f:
             assert f.read() == b, "extract/" + name + " differs"
-    print("ok: 3 files at commit", COMMIT[:12] + ",", len(WAVELENGTHS), "rows in indices.csv")
+    print("ok: 3 files at commit", COMMIT[:12] + ",", len(WAVELENGTHS), "rows in indices.csv,", len(GLASSES), "glasses")
 
 
 if __name__ == "__main__":

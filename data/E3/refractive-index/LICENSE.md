@@ -9,3 +9,5 @@ CC0 asks for no credit. The book still credits the database and the original mea
 The file `extract/indices.csv` is computed by `fetch.py` from the three files. The CC0 waiver puts no condition on it.
 
 `fetch.py` and `SHA256SUMS` are under the code licence of this repository (LICENSE-CODE).
+
+`extract/glasses.csv` is a table that `fetch.py` writes from 26 more files of the same release, `database/data/specs/schott/optical/<glass>.yml`, under the same CC0 waiver. It keeps numbers only: for each glass the values of $n_d$ and $V_d$ and the coefficients of the dispersion formula, as the files give them.

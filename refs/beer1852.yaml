@@ -1,0 +1,12 @@
+key: beer1852
+type: article
+authors: [August Beer]
+title: "Bestimmung der Absorption des rothen Lichts in farbigen Flüssigkeiten"
+journal: Annalen der Physik
+volume: 162
+number: 5
+year: 1852
+pages: "78-88"
+doi: 10.1002/andp.18521620505
+open: false
+note: Beer measures how much red light coloured solutions pass and finds that the absorption depends on the product of the concentration and the length of the path. E3 Chapter 13 cites it for the Beer-Lambert law.

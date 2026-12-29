@@ -1,0 +1,9 @@
+key: itu2019p531
+type: standard
+title: "Recommendation ITU-R P.531-14: Ionospheric propagation data and prediction methods required for the design of satellite networks and systems"
+publisher: International Telecommunication Union
+year: 2019
+url: https://www.itu.int/rec/R-REC-P.531-14-201908-I/en
+accessed: 2026-12-28
+open: true
+note: The ITU method for the effects of the ionosphere on links to satellites. It gives the group delay 1.345 TEC/f^2 x 10^-7 s, with TEC from 10^16 to 10^18 electrons per square metre, and names the largest plasma frequency of the layer F2. E3 Chapter 13 uses it for the delay of navigation signals.

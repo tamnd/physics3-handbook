@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng trong vật chất
 source: content/E3-optics/13-light-in-matter/index.md
-source_hash: "ae7d9645"
+source_hash: "d3b9e3fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ba mặt của ánh sáng trong thủy tinh, tính từ số liệu của SCHOTT
 
 Chương 1 đã tìm ra rằng chiết suất của một vật phụ thuộc vào tần số của ánh sáng, vì chỉ các electron nhẹ mới theo kịp một trường biến đổi nhanh như vậy (@sec:lit-matter). Chương 2 đã đo chiết suất bằng lăng kính ở góc lệch cực tiểu, và thấy thủy tinh làm lệch ánh sáng lam nhiều hơn ánh sáng đỏ (@sec:rfr-plates-prisms). Cả hai chương đều chưa nói vì sao. Vì sao chiết suất của thủy tinh phụ thuộc vào màu sắc, và các electron trong thủy tinh làm gì khi ánh sáng đi qua?
 
-Chương này trả lời bằng một mô hình duy nhất: một electron được một lò xo giữ gần nguyên tử của nó và bị trường của ánh sáng làm rung. Trước hết chương dựng mô hình, tìm vectơ phân cực mà các electron dao động tạo ra, rồi từ đó tìm chiết suất $n(\omega)$. Sau đó hai chiết suất đo được của một loại thủy tinh thật cho biết tần số của lò xo (@sec:lim-resonance-glass). Tiếp theo chương xét vùng sát cộng hưởng của lò xo. Ở đó chiết suất trở thành một số phức, với phần thực quyết định tốc độ của sóng và phần ảo quyết định sự hấp thụ. Hai phần này luôn đi cùng nhau (@sec:lim-resonance). Các mục sau khớp **công thức Sellmeier** với chiết suất đo được của thủy tinh và nước, và tìm **số Abbe** của thủy tinh. Chúng theo dõi xung ánh sáng bằng **chiết suất nhóm**, và sự hấp thụ bằng **định luật Beer-Lambert**. Sau đó là kim loại, với các electron tự do đáp ứng được tới **tần số plasma**, rồi đến bầu trời xanh và những đám mây trắng. Một bài thí nghiệm đo sự tán sắc của lăng kính nước bằng máy quang phổ dùng điện thoại của Chương 12, và sáu quan niệm sai khép lại chương.
+Chương này trả lời bằng một mô hình duy nhất: một electron được một lò xo giữ gần nguyên tử của nó và bị trường của ánh sáng làm rung. Trước hết chương dựng mô hình, tìm vectơ phân cực mà các electron dao động tạo ra, rồi từ đó tìm chiết suất $n(\omega)$. Sau đó hai chiết suất đo được của một loại thủy tinh thật cho biết tần số của lò xo (@sec:lim-resonance-glass). Tiếp theo chương xét vùng sát cộng hưởng của lò xo. Ở đó chiết suất trở thành một số phức, với phần thực quyết định tốc độ của sóng và phần ảo quyết định sự hấp thụ. Hai phần này luôn đi cùng nhau (@sec:lim-resonance). Các mục sau khớp **công thức Sellmeier** với chiết suất đo được của thủy tinh và nước, và tìm **số Abbe** của thủy tinh. Chúng theo dõi xung ánh sáng bằng **chiết suất nhóm**, và sự hấp thụ bằng **định luật Beer-Lambert**. Sau đó là kim loại, với các electron tự do đáp ứng được tới **tần số plasma**, rồi đến bầu trời xanh và những đám mây trắng. Một bài thí nghiệm đo sự tán sắc của lăng kính nước bằng ống chuẩn trực của Chương 12 và một chiếc điện thoại, và sáu quan niệm sai khép lại chương.
 
 ## Mục tiêu
 
