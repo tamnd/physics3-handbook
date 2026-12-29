@@ -32,6 +32,20 @@ title: Solutions
 4. $r_p = 4^{1.4/0.8} = 4^{1.75} = 11.3$.
 :::
 
+::: answer chk:pwp-combined
+1. $\eta = 0.38 + 0.35 \times 0.62 = 0.597$.
+2. $\eta = 0.38 + 0.85 \times 0.35 \times 0.62 = 0.564$.
+3. Heat flows only from hot to cold, so the gas must stay hotter than the water at each point of the boiler. Where the water starts to boil, the gas must still be hotter than the boiling point. Below that point the gas only warms the liquid that will become this steam, and that liquid takes too little heat to cool the gas to the air.
+4. $\eta_\mathrm{C} = 1 - \qty{300}{K}/\qty{1800}{K} = 0.833$.
+:::
+
+::: answer chk:pwp-cooling
+1. $\eta = 3600/7200 = 0.50$.
+2. $\dot m = \qty{6.0e8}{W}/(\qty{4180}{J/(kg K)} \times \qty{10}{K}) = \qty{1.44e4}{kg/s}$.
+3. The coal plant. For each unit of electricity it gives out $1/0.38 - 1 = 1.6$ units of heat, and the combined cycle only $1/0.60 - 1 = 0.67$. Part of that goes up the stack of the combined cycle, and only its steam cycle has a condenser.
+4. Its turbine stops at a higher pressure, so the steam gives out its heat at about $\qty{100}{°C}$ instead of $\qty{46}{°C}$. A cycle that gives out its heat at a higher temperature turns a smaller share of its heat into work, by @eq:pwp-mean-temp.
+:::
+
 ## Problems
 
 ::: answer exr:pwp-older-plant
@@ -144,4 +158,92 @@ For (a), write $T_2 = kT_1$ and $T_4 = T_3/k$, so $w/c_p = T_3 - T_3/k - kT_1 + 
 
 ::: solution exr:pwp-exhaust-boiler
 (a) Each mole gives $\qty{17.34}{kJ} - \qty{2.19}{kJ} = \qty{15.15}{kJ}$, or $\qty{15.15}{kJ}/\qty{0.0280}{kg} = \qty{541}{kJ/kg}$. For $\qty{724}{kg/s}$ that is $\qty{392}{MW}$. (b) One third is $\qty{131}{MW}$. The pair makes $\qty{329}{MW} + \qty{131}{MW} = \qty{460}{MW}$ from $\qty{802}{MW}$ of fuel, so $\eta = 460/802 = 0.57$. The gas turbine by itself reaches 0.41. Section 4 follows this idea.
+:::
+
+::: answer exr:pwp-older-pair
+(a) 0.579. (b) About a third, 0.326.
+:::
+
+::: solution exr:pwp-older-pair
+(a) By @eq:pwp-combined, $\eta = 0.39 + 0.86 \times 0.36 \times 0.61 = 0.39 + 0.189 = 0.579$. (b) For the same electricity, the fuel falls in the ratio $0.39/0.579 = 0.674$. The pair saves $1 - 0.674 = 0.326$ of the fuel, about a third.
+:::
+
+::: answer exr:pwp-hl-pair
+(a) Fuel $\qty{1379}{MW}$, exhaust $\qty{786}{MW}$. (b) $\qty{287}{MW}$ and 0.638. (c) $r\,\eta_2 = 0.365$, against 0.330 for the OGT5-4000F; $\eta_2 = 0.41$. (d) A hotter exhaust makes hotter steam.
+:::
+
+::: solution exr:pwp-hl-pair
+(a) The gas turbine burns fuel at $\qty{593}{MW}/0.43 = \qty{1379}{MW}$. Its exhaust carries $\qty{1379}{MW} - \qty{593}{MW} = \qty{786}{MW}$. (b) The steam turbine gives $\qty{880}{MW} - \qty{593}{MW} = \qty{287}{MW}$, and the pair reaches $880/1379 = 0.638$, close to the 64 percent of the maker. (c) The steam turbine turns $287/786 = 0.365$ of the heat of the exhaust into work. In @ex:pwp-combined it turned $156/473 = 0.330$. With $r = 0.88$, $\eta_2 = 0.365/0.88 = 0.41$. (d) The exhaust leaves at $\qty{670}{°C}$ instead of $\qty{599}{°C}$. The steam can then be hotter, and it takes in its heat at a higher mean temperature, so by @eq:pwp-mean-temp the steam cycle is more efficient. The gas turbine itself is also better, 43 percent against 41.
+:::
+
+::: answer exr:pwp-boiler-pressure
+(a) 0.587 at $\qty{2}{MPa}$ and 0.600 at $\qty{10}{MPa}$. (b) 0.81 and 0.75. (c) Its steam takes in heat at a lower mean temperature.
+:::
+
+::: solution exr:pwp-boiler-pressure
+(a) At $\qty{2}{MPa}$ the pair gives $\qty{329}{MW} + \qty{142}{MW} = \qty{471}{MW}$, and $471/802 = 0.587$. At $\qty{10}{MPa}$ it gives $\qty{481}{MW}$, and $481/802 = 0.600$. (b) $r = 384/473 = 0.81$ and $355/473 = 0.75$. (c) At $\qty{2}{MPa}$ the water boils at $\qty{212}{°C}$, and most of its heat goes in near that temperature. Its cycle turns only 0.371 of that heat into work, against 0.429 at $\qty{10}{MPa}$ (@eq:pwp-mean-temp). The extra heat of 8 percent does not make up for an efficiency lower by 14 percent. Real plants boil at three pressures to get both gains.
+:::
+
+::: answer exr:pwp-brayton-means
+(a) $\bar T_\mathrm{c} = (T_4 - T_1)/\ln(T_4/T_1)$. (b) $\bar T_\mathrm{c}/\bar T_\mathrm{h} = T_1/T_2$. (c) $\bar T_\mathrm{h} = \qty{1091}{K}$, $\bar T_\mathrm{c} = \qty{463}{K}$, $\eta = 0.575$. (d) The pair gives out its heat at $\qty{306}{K}$ instead of a mean of $\qty{463}{K}$.
+:::
+
+::: hint exr:pwp-brayton-means
+(a) At constant pressure each kilogram takes in $\mathrm{d}q = c_p\,\mathrm{d}T$, and its entropy grows by $\mathrm{d}s = c_p\,\mathrm{d}T/T$. So $q_\mathrm{in} = c_p(T_3 - T_2)$ and $\Delta s = c_p \ln(T_3/T_2)$. The mean temperature is $\bar T_\mathrm{h} = q_\mathrm{in}/\Delta s = (T_3 - T_2)/\ln(T_3/T_2)$. In the same way, the heat given out from 4 to 1 has $\bar T_\mathrm{c} = (T_4 - T_1)/\ln(T_4/T_1)$. (b) Both adiabatic steps change the temperature by the same factor $r_p^{(\gamma-1)/\gamma}$, so $T_3/T_2 = T_4/T_1$, and the two logarithms are equal. Then $\bar T_\mathrm{c}/\bar T_\mathrm{h} = (T_4 - T_1)/(T_3 - T_2)$. With $T_4 = T_3 T_1/T_2$ the top is $T_1(T_3 - T_2)/T_2$, so $\bar T_\mathrm{c}/\bar T_\mathrm{h} = T_1/T_2 = r_p^{(1-\gamma)/\gamma}$, and $1 - \bar T_\mathrm{c}/\bar T_\mathrm{h}$ is @eq:pwp-brayton. (c) $T_2 = \qty{288.15}{K} \times 20^{0.2857} = \qty{678.2}{K}$ and $T_4 = \qty{1644}{K}/2.354 = \qty{698.5}{K}$. Then $\bar T_\mathrm{h} = 965.8/\ln 2.424 = \qty{1091}{K}$ and $\bar T_\mathrm{c} = 410.4/\ln 2.424 = \qty{463}{K}$, so $\eta = 1 - 463/1091 = 0.575$. (d) The gas turbine gives out its heat at a mean of $\qty{463}{K}$, far above the air. A steam cycle on the exhaust takes that heat and gives it out at $\qty{306}{K}$. An ideal pair that kept $\bar T_\mathrm{h}$ would reach $1 - 306/1091 = 0.72$ (Section 4).
+:::
+
+::: answer exr:pwp-heat-rates
+(a) $\qty{10900}{kJ/(kW h)}$, $\qty{7200}{kJ/(kW h)}$ and $\qty{5610}{kJ/(kW h)}$. (b) $\qty{39.3}{PJ}$ and $\qty{25.9}{PJ}$; the better plant saves $\qty{13.4}{PJ}$ a year.
+:::
+
+::: solution exr:pwp-heat-rates
+(a) By @eq:pwp-heat-rate, $3600/0.33 = 10900$, $3600/0.50 = 7200$ and $3600/0.6418 = 5610$, all in kJ/(kW h). (b) The plant makes $\qty{600}{MW} \times \qty{6000}{h} = \qty{3.6e9}{kW h}$ a year. At 0.33 that costs $\qty{3.6e9}{kW h} \times \qty{10909}{kJ/(kW h)} = \qty{3.93e13}{kJ} = \qty{39.3}{PJ}$ of fuel, and at 0.50 it costs $\qty{25.9}{PJ}$. The better plant saves $\qty{13.4}{PJ}$, a third of the fuel.
+:::
+
+::: answer exr:pwp-river-summer
+(a) $\qty{2.0}{K}$. (b) About $\qty{0.76}{GW}$. (c) For example a cooling tower, or heat sold to a town or a factory.
+:::
+
+::: solution exr:pwp-river-summer
+(a) The river carries $\qty{1.5e5}{kg/s}$, so by @eq:pwp-cooling-flow it warms by $\qty{1.24e9}{W}/(\qty{4180}{J/(kg K)} \times \qty{1.5e5}{kg/s}) = \qty{1.98}{K}$. (b) For $\qty{1.5}{K}$ the condenser may send at most $\qty{4180}{J/(kg K)} \times \qty{1.5e5}{kg/s} \times \qty{1.5}{K} = \qty{0.94}{GW}$. That is $0.94/1.24 = 0.76$ of its heat at full output, so the plant may send out about $\qty{0.76}{GW}$. (c) The plant can send part of its heat to a cooling tower, which gives it to the air. It can also sell heat to a town or a factory, if one is near. A better plant gives less heat for each unit of electricity, but that cannot be done in one summer.
+:::
+
+::: answer exr:pwp-tower-water
+(a) $\qty{100}{kg/s}$. (b) $\qty{0.74}{kg}$ for each kilowatt hour, against about $\qty{1.8}{kg}$ for the coal plant.
+:::
+
+::: solution exr:pwp-tower-water
+(a) $\qty{2.43e8}{W}/\qty{2.43e6}{J/kg} = \qty{100}{kg/s}$. (b) In one hour the tower loses $\qty{3.6e5}{kg}$ and the plant sends out $\qty{4.85e5}{kW h}$, so it loses $\qty{0.74}{kg/(kW h)}$. The coal plant of Section 5 loses $\qty{512}{kg/s}$ for $\qty{1.0}{GW}$, or $\qty{1.8}{kg/(kW h)}$. The combined cycle loses about 40 percent as much, since it is more efficient and only its steam cycle has a condenser.
+:::
+
+::: answer exr:pwp-chp-town
+(a) $\qty{165}{MW}$ of electricity, $\qty{335}{MW}$ of heat, $\qty{568}{MW}$ of fuel. (b) $\qty{839}{MW}$; it saves 0.32. (c) $\qty{461}{MW}$, less than either.
+:::
+
+::: solution exr:pwp-chp-town
+(a) The electricity is $0.330 \times \qty{500}{MW} = \qty{165}{MW}$ and the heat $0.670 \times \qty{500}{MW} = \qty{335}{MW}$. The fuel is $\qty{500}{MW}/0.88 = \qty{568}{MW}$. (b) The condensing plant needs $\qty{165}{MW}/0.402 = \qty{410}{MW}$ of heat in its steam, or $\qty{466}{MW}$ of fuel. The boiler in the town needs $\qty{335}{MW}/0.90 = \qty{372}{MW}$. Together that is $\qty{839}{MW}$, and the plant of combined heat and power saves $1 - 568/839 = 0.32$ of it. (c) The heat pump needs $\qty{335}{MW}/3 = \qty{112}{MW}$ of electricity. The combined cycle makes $\qty{165}{MW} + \qty{112}{MW} = \qty{277}{MW}$ from $\qty{277}{MW}/0.60 = \qty{461}{MW}$ of fuel. That beats the plant of combined heat and power, because the combined cycle takes in its heat far hotter and the heat pump takes most of the heat from outside. It needs a heat pump that keeps a COP of 3 in winter.
+:::
+
+::: answer exr:pwp-two-units
+(a) 0.356. (b) 0.379. (c) $\qty{5088}{GJ}$. (d) The sum of the fuel is $2H_0 + b(P_1 + P_2)$.
+:::
+
+::: solution exr:pwp-two-units
+(a) Both units burn $2 \times \qty{212}{GJ} + \qty{8.90}{GJ/(MW h)} \times \qty{350}{MW} = \qty{3539}{GJ}$ in each hour, so $\eta = 3.6 \times 350/3539 = 0.356$. Each unit runs at 44 percent of its full load, inside the range of the data. (b) One unit burns $\qty{212}{GJ} + \qty{3115}{GJ} = \qty{3327}{GJ}$, so $\eta = 1260/3327 = 0.379$. (c) Each hour saves $H_0 = \qty{212}{GJ}$, and a day $24 \times \qty{212}{GJ} = \qty{5088}{GJ}$. A unit that stands still cools down, and a start costs fuel too, so the saving is smaller if the unit must start again soon. (d) Two running units burn $(H_0 + bP_1) + (H_0 + bP_2) = 2H_0 + b(P_1 + P_2)$, which depends only on the total load. Only stopping a unit saves its $H_0$. Real fuel lines bend a little, and operators share the load by the slope of each line.
+:::
+
+::: answer exr:pwp-hot-air
+(a) $\qty{258.2}{MW}$ and 0.466 at $\qty{5}{°C}$; $\qty{250.0}{MW}$ and 0.460 at $\qty{46}{°C}$. (b) 13 percent. (c) See the solution.
+:::
+
+::: solution exr:pwp-hot-air
+(a) At $\qty{5}{°C}$, $P = 259.2 - 1.0 = \qty{258.2}{MW}$ and $\eta = 0.4672 - 0.0008 = 0.466$. At $\qty{46}{°C}$, $P = 259.2 - 9.2 = \qty{250.0}{MW}$ and $\eta = 0.4672 - 0.0074 = 0.460$. (b) At fixed pressure the density goes as $1/T$, so the mass falls in the ratio $278.15/319.15 = 0.872$, by 13 percent. (c) A bare gas turbine loses more than its mass of air, since each kilogram also gives less net work. So the unit cannot be at the limit of its machine on cool days. Its output may be held at a cap, set by the generator, the steam turbine or the operator, and the cap is near $\qty{259}{MW}$. Many gas turbines in hot places also cool the air at their inlet by spraying water into it, which brings back part of the mass. Last, the fit keeps only the hours at $\qty{250}{MW}$ or more, so it drops the hot hours in which the unit could not reach that. For these reasons the fit may show far less loss than the bare machine has.
+:::
+
+::: answer exr:pwp-lab-heat-rate
+(a) $\qty{9420}{kJ/(kW h)}$ for the coal unit and $\qty{7740}{kJ/(kW h)}$ for the combined cycle. (b) 8930 and 7340 British thermal units for each kilowatt hour. (c) $\qty{6920}{kJ/(kW h)}$.
+:::
+
+::: solution exr:pwp-lab-heat-rate
+(a) $3600/0.382 = 9420$ and $3600/0.465 = 7740$, in kJ/(kW h). (b) $3412/0.382 = 8930$ and $3412/0.465 = 7340$. (c) $3600/0.52 = 6920$. The same plant thus has two heat rates, $\qty{7740}{kJ/(kW h)}$ and $\qty{6920}{kJ/(kW h)}$, by the heating value. Both are gross.
 :::

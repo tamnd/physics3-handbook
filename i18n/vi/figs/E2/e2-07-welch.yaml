@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-07-welch.py in Vietnamese.
+'Three graphs, one above the other, of the spectral density of the same white noise against the frequency from 0 to 5 kilohertz, in units of 10 to the minus 16 volts squared per hertz. A dashed line marks the true value, 1.62. In the first, from one segment, the points scatter wildly, from near zero to several times the true value. In the second, the mean of 20 segments, they scatter by about a fifth. In the third, the mean of 400 segments, they lie close to the dashed line.': 'Ba đồ thị, đồ thị này trên đồ thị kia, của mật độ phổ của cùng một nhiễu trắng theo tần số từ 0 đến 5 kilôhéc, tính bằng đơn vị 10 mũ trừ 16 vôn bình phương trên héc. Một đường nét đứt đánh dấu giá trị đúng, 1,62. Ở đồ thị thứ nhất, từ một đoạn, các điểm tản mát rất mạnh, từ gần không đến vài lần giá trị đúng. Ở đồ thị thứ hai, trung bình của 20 đoạn, chúng tản mát cỡ một phần năm. Ở đồ thị thứ ba, trung bình của 400 đoạn, chúng nằm sát đường nét đứt.'
+'(a) 1 segment': '(a) 1 đoạn'
+'(b) 20 segments': '(b) 20 đoạn'
+'(c) 400 segments': '(c) 400 đoạn'
