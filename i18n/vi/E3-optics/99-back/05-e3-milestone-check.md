@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra cột mốc
 source: content/E3-optics/99-back/05-e3-milestone-check.md
-source_hash: "b4f86094"
+source_hash: "728a0abd"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cột mốc của cuốn sách có hai phần. Ở phần thứ nhất bạn ch�
 
 : Các bề rộng trong bản ghi mô phỏng của @sec:dif-hair-lab, từ các khoảng tối của @tbl:dif-lab-gaps, với tường ở $L = \qty{2.00}{m}$ và ánh sáng \qty{650}{nm}. {#tbl:e3-ms-widths}
 
-Phép khớp cho hệ số góc tới 0,3 phần trăm, và nhãn của bút laser thêm 0,8 phần trăm, nên bề rộng đúng tới khoảng 1 phần trăm. Một panme đọc tới \qty{0.01}{mm} cho 0,07 hoặc \qty{0.08}{mm}, thô gấp khoảng mười lần. Sợi tóc và khe cho cùng một quy luật, vì theo nguyên lí Babinet một dải chắn và một khe cùng bề rộng có cùng ảnh nhiễu xạ bên ngoài phần trung tâm (@sec:dif-babinet).
+Phép khớp cho hệ số góc tới 0,3 phần trăm, và nhãn của bút laser thêm 0,8 phần trăm, nên bề rộng đúng tới khoảng 1 phần trăm. Một panme đọc tới \qty{0.01}{mm} cho 0,07 hoặc \qty{0.08}{mm}, thô hơn, chia vạch gấp khoảng mười lần độ bất định này. Sợi tóc và khe cho cùng một quy luật, vì theo nguyên lí Babinet một dải chắn và một khe cùng bề rộng có cùng ảnh nhiễu xạ bên ngoài phần trung tâm (@sec:dif-babinet).
 
 ## Ảnh nhiễu xạ so với biến đổi Fourier
 
@@ -27,11 +27,11 @@ Phép khớp cho hệ số góc tới 0,3 phần trăm, và nhãn của bút las
 | $I/I_0$ của các dải sáng bên | 0,044; 0,018; 0,008 | 0,047; 0,016; 0,008 | trong phạm vi một giá trị điểm ảnh |
 | bề rộng của khe, từ các khoảng tối | \qty{102}{\micro m} | | |
 | chu kì của cách tử, bậc 1, 2, 3 | 10,02; 9,97; \qty{10.02}{\micro m} | \qty{10.00}{\micro m}, 100 vạch trên milimét | 0,3 phần trăm |
-| chu kì của màng lưới, từ các chấm sáng ở $f = \qty{0.50}{m}$ | \qty{0.246}{mm} | \qty{0.25}{mm} khi đếm được 40 lỗ trong \qty{10}{mm} | 2 phần trăm |
+| chu kì của lưới, từ các chấm sáng ở $f = \qty{0.50}{m}$ | \qty{0.246}{mm} | \qty{0.25}{mm} khi đếm được 40 lỗ trong \qty{10}{mm} | 2 phần trăm |
 
 : Bản ghi mô phỏng của @sec:fop-milestone-lab so với các biến đổi Fourier của các vật cản, với khe và cách tử cách tường \qty{2.00}{m} và \qty{1.00}{m}. {#tbl:e3-ms-transforms}
 
-Các dải sáng của khe chỉ khớp với $\lvert T\rvert^2$ sau khi các giá trị điểm ảnh được đổi ngược về độ rọi năng lượng với số mũ 2,2. Các giá trị thô sẽ đặt vào dải sáng thứ nhất một phần tư ánh sáng của phần trung tâm, nhiều gấp năm lần. Khe là một khe mới, chỉnh bằng một dải giấy, nên bề rộng của nó hơi khác khe của Chương 10. Màng lưới cho thấy mặt kia của biến đổi Fourier: thấu kính của kính lão đưa ảnh nhiễu xạ ở xa về mặt phẳng tiêu của nó, cách \qty{0.50}{m} (@sec:fop-lens).
+Các dải sáng của khe chỉ khớp với $\lvert T\rvert^2$ sau khi các giá trị điểm ảnh được đổi ngược về độ rọi năng lượng với số mũ 2,2. Các giá trị thô sẽ đặt vào dải sáng thứ nhất một phần tư ánh sáng của phần trung tâm, nhiều gấp năm lần. Khe là một khe mới, chỉnh bằng một dải giấy, nên bề rộng của nó hơi khác khe của Chương 10. Lưới cho thấy mặt kia của biến đổi Fourier: thấu kính của kính lão đưa ảnh nhiễu xạ ở xa về mặt phẳng tiêu của nó, cách \qty{0.50}{m} (@sec:fop-lens).
 
 ## Vạch kép của natri
 
@@ -58,7 +58,7 @@ Hãy giải mỗi bài trên giấy trước khi đọc đáp số. Đáp số c
 
 ### Đáp số
 
-1. Ảnh có đường kính $f_\mathrm{o}\alpha_\odot = \qty{101.8}{mm} \times 9{,}30 \times 10^{-3} = \qty{0.947}{mm}$. Thấu kính thu ánh sáng của một diện tích lớn gấp $(D/d)^2 = (40{,}0/0{,}947)^2 = 1785$ lần diện tích của ảnh, và cho qua $0{,}96^2 = 0{,}92$ phần của nó. Vậy tấm bìa nhận độ rọi năng lượng khoảng 1650 lần ánh nắng, khoảng \qty{1.6}{MW/m^2}. Đó là lí do một thấu kính để dưới nắng có thể gây cháy. Thấu kính có $N = 101{,}8/40{,}0 = 2{,}55$, nên $r_\mathrm{A} = 1{,}22 \times \qty{550}{nm} \times 2{,}55 = \qty{1.7}{\micro m}$. Ảnh có bán kính \qty{473}{\micro m}, lớn gấp 280 lần, nên kích thước của Mặt Trời quyết định nó. Ảnh là một bức hình của đĩa Mặt Trời.
+1. Ảnh có đường kính $f_\mathrm{o}\alpha_\odot = \qty{101.8}{mm} \times 9{,}30 \times 10^{-3} = \qty{0.947}{mm}$. Thấu kính thu ánh sáng của một diện tích lớn gấp $(D/d)^2 = (40{,}0/0{,}947)^2 = 1785$ lần diện tích của ảnh, và cho qua $0{,}96^2 = 0{,}92$ phần của nó. Vậy tấm bìa nhận độ rọi năng lượng khoảng 1650 lần ánh nắng, khoảng \qty{1.6}{MW/m^2}. Đó là lí do một thấu kính để dưới nắng có thể gây cháy. Thấu kính có $N = 101{,}8/40{,}0 = 2{,}55$, nên $r_\mathrm{A} = 1{,}22 \times \qty{550}{nm} \times 2{,}55 = \qty{1.7}{\micro m}$. Ảnh có bán kính \qty{473}{\micro m}, gấp 280 lần đĩa Airy, nên kích thước của Mặt Trời quyết định nó. Ảnh là một bức hình của đĩa Mặt Trời.
 2. Vật kính phân giải $\theta_\mathrm{R} = 1{,}22 \times \qty{550}{nm}/\qty{40.0}{mm} = 1{,}68 \times 10^{-5}$ rad. Số bội giác là $f_\mathrm{o}/f_\mathrm{e} = 3{,}93$. Mắt phân giải $1' = 2{,}91 \times 10^{-4}$ rad, và qua kính thiên văn là $2{,}91 \times 10^{-4}/3{,}93 = 7{,}40 \times 10^{-5}$ rad, lớn gấp 4,4 lần của vật kính. Vậy mắt là giới hạn. Trên bức tường, kính cho thấy các chi tiết $\qty{25}{m} \times 7{,}40 \times 10^{-5} = \qty{1.85}{mm}$, trong khi giới hạn của vật kính là \qty{0.42}{mm}. Hai giới hạn bằng nhau ở số bội giác $2{,}91 \times 10^{-4}/1{,}68 \times 10^{-5} = 17{,}3$, với $f_\mathrm{e} = \qty{101.8}{mm}/17{,}3 = \qty{5.9}{mm}$. Một thị kính mạnh hơn làm ảnh lớn hơn nhưng không cho thấy chi tiết mới.
 
 ## Phần II: ánh sáng là sóng vectơ

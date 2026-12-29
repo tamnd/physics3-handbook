@@ -23,11 +23,11 @@ The fit gives the slope to 0.3 percent, and the label of the pointer adds 0.8 pe
 | $I/I_0$ of the side bands | 0.044, 0.018, 0.008 | 0.047, 0.016, 0.008 | within one pixel value |
 | width of the slit, from the gaps | \qty{102}{\micro m} | | |
 | period of the grating, orders 1, 2, 3 | 10.02, 9.97, \qty{10.02}{\micro m} | \qty{10.00}{\micro m}, 100 lines per millimetre | 0.3 percent |
-| period of the gauze, from its dots at $f = \qty{0.50}{m}$ | \qty{0.246}{mm} | \qty{0.25}{mm} from a count of 40 openings in \qty{10}{mm} | 2 percent |
+| period of the mesh, from its dots at $f = \qty{0.50}{m}$ | \qty{0.246}{mm} | \qty{0.25}{mm} from a count of 40 openings in \qty{10}{mm} | 2 percent |
 
 : The simulated record of @sec:fop-milestone-lab against the transforms of the apertures, with the slit and the grating at \qty{2.00}{m} and \qty{1.00}{m} from the wall. {#tbl:e3-ms-transforms}
 
-The bands of the slit agree with $\lvert T\rvert^2$ only after the pixel values are turned back into irradiance with the power 2.2. The raw values would put a quarter of the light of the centre into the first band, five times too much. The slit is a new one, set with a strip of paper, so its width differs a little from the slit of Chapter 10. The gauze shows the other side of the transform: the lens of the glasses brings the far pattern to its focal plane, \qty{0.50}{m} away (@sec:fop-lens).
+The bands of the slit agree with $\lvert T\rvert^2$ only after the pixel values are turned back into irradiance with the power 2.2. The raw values would put a quarter of the light of the centre into the first band, five times too much. The slit is a new one, set with a strip of paper, so its width differs a little from the slit of Chapter 10. The mesh shows the other side of the transform: the lens of the glasses brings the far pattern to its focal plane, \qty{0.50}{m} away (@sec:fop-lens).
 
 ## The sodium doublet
 
@@ -54,7 +54,7 @@ Solve each problem on paper before you read its answer. The answers of each part
 
 ### Answers
 
-1. The image has the diameter $f_\mathrm{o}\alpha_\odot = \qty{101.8}{mm} \times 9.30 \times 10^{-3} = \qty{0.947}{mm}$. The lens collects the light of an area $(D/d)^2 = (40.0/0.947)^2 = 1785$ times that of the image, and passes $0.96^2 = 0.92$ of it. So the card gets about 1650 times the irradiance of sunlight, about \qty{1.6}{MW/m^2}. This is why a lens left in the sun can start a fire. The lens has $N = 101.8/40.0 = 2.55$, so $r_\mathrm{A} = 1.22 \times \qty{550}{nm} \times 2.55 = \qty{1.7}{\micro m}$. The image has a radius of \qty{473}{\micro m}, 280 times as large, so the size of the Sun sets it. The image is a picture of the disc of the Sun.
+1. The image has the diameter $f_\mathrm{o}\alpha_\odot = \qty{101.8}{mm} \times 9.30 \times 10^{-3} = \qty{0.947}{mm}$. The lens collects the light of an area $(D/d)^2 = (40.0/0.947)^2 = 1785$ times that of the image, and passes $0.96^2 = 0.92$ of it. So the card gets about 1650 times the irradiance of sunlight, about \qty{1.6}{MW/m^2}. This is why a lens left in the sun can start a fire. The lens has $N = 101.8/40.0 = 2.55$, so $r_\mathrm{A} = 1.22 \times \qty{550}{nm} \times 2.55 = \qty{1.7}{\micro m}$. The image has a radius of \qty{473}{\micro m}, 280 times that of the Airy disc, so the size of the Sun sets it. The image is a picture of the disc of the Sun.
 2. The objective resolves $\theta_\mathrm{R} = 1.22 \times \qty{550}{nm}/\qty{40.0}{mm} = 1.68 \times 10^{-5}$ rad. The magnification is $f_\mathrm{o}/f_\mathrm{e} = 3.93$. The eye resolves $1' = 2.91 \times 10^{-4}$ rad, and through the telescope $2.91 \times 10^{-4}/3.93 = 7.40 \times 10^{-5}$ rad, 4.4 times the limit of the objective. So the eye limits. On the wall the telescope shows details of $\qty{25}{m} \times 7.40 \times 10^{-5} = \qty{1.85}{mm}$, while the limit of the objective is \qty{0.42}{mm}. The two limits are equal at the magnification $2.91 \times 10^{-4}/1.68 \times 10^{-5} = 17.3$, with $f_\mathrm{e} = \qty{101.8}{mm}/17.3 = \qty{5.9}{mm}$. A stronger eyepiece makes the image larger but shows no new detail.
 
 ## Part II: light as a vector wave

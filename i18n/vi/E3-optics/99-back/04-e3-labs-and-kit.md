@@ -1,7 +1,7 @@
 ---
 title: Các bài thực hành và dụng cụ của chúng
 source: content/E3-optics/99-back/04-e3-labs-and-kit.md
-source_hash: "a00c725f"
+source_hash: "00a03322"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Mỗi chương có một bài thực hành tại nhà. @tbl:e3-labs liệt kê m
 | @lab:coh-led-coherence | chiều dài kết hợp của một LED đỏ và của laser, và độ rộng phổ của chúng | giao thoa kế Michelson của Chương 7; LED đỏ và LED trắng \qty{5}{mm}; một đế cho ba pin AA và một điện trở \qty{150}{\ohm}; bút laser; giấy bạc nhà bếp và một cái ghim; một thấu kính ngắn; một điện thoại có phyphox |
 | @lab:fpi-glass-plate | chiết suất của kính cửa sổ từ bán kính các vân tròn của nó | bút laser; thấu kính 10 đến \qty{15}{mm}; kính cửa sổ dày \qty{4}{mm}, các cạnh dán băng dính; một tấm bìa có lỗ; một thước kẹp đọc tới \qty{0.01}{mm}; một phòng tối |
 | @lab:dif-hair-width | bề rộng của một sợi tóc và của một khe, từ các khoảng tối trong ảnh nhiễu xạ của chúng | bút laser; một sợi tóc; hai lưỡi dao cạo và giấy in; một tấm bìa có lỗ; một tấm kính có băng dính đen để chặn chùm tia; một phòng tối có tường trống |
-| @lab:fop-patterns | các dải sáng của một khe so với $\lvert T\rvert^2$, chu kì của một cách tử và của một màng lưới | bút laser; khe của Chương 10; một tấm cách tử 100 vạch trên milimét; kính lão $+2{,}0$ điôp; một cái lọc trà; một điện thoại khóa được độ phơi sáng; một chương trình xử lí ảnh |
+| @lab:fop-patterns | các dải sáng của một khe so với $\lvert T\rvert^2$, chu kì của một cách tử và của một lưới | bút laser; khe của Chương 10; một tấm cách tử 100 vạch trên milimét; kính lão $+2{,}0$ điôp; một cái lọc trà; một điện thoại khóa được độ phơi sáng; một chương trình xử lí ảnh |
 | @lab:grt-dvd-spectrometer | bước rãnh của một đĩa DVD, và hai vạch D của natri trong ánh nắng | một đĩa DVD ghi được; kính lão $+3$ điôp; bìa đen và băng dính đen; hai lưỡi dao cạo; một thước đo góc; một đèn huỳnh quang compact; một điện thoại; một chương trình sửa ảnh và một bảng tính |
 | @lab:lim-prism-dispersion | chiết suất của nước ở bốn vạch thủy ngân, và cộng hưởng của mô hình một số hạng | ống của Chương 12 cùng thấu kính và khe của nó; ba lam kính hiển vi và nhựa trong; keo silicon dùng cho bể cá hoặc súng bắn keo nến; đèn huỳnh quang; một nhiệt kế nhà bếp và một ca đong; một điện thoại khóa được tiêu điểm |
 
