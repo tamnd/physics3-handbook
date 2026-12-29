@@ -2141,26 +2141,26 @@
 - id: lorentz-oscillator-model
   term:
     en: Lorentz oscillator model
-    vi: mẫu dao động tử Lorentz
-  home: E3/13-light-in-matter
+    vi: mô hình dao động tử Lorentz
+  home: E3/13-light-in-matter/01-lim-lorentz
   prerequisites: [driven-oscillator, refractive-index]
 - id: complex-refractive-index
   term:
     en: complex refractive index
     vi: chiết suất phức
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model]
 - id: normal-dispersion
   term:
     en: normal dispersion
     vi: tán sắc thường
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model, dispersion]
 - id: anomalous-dispersion
   term:
     en: anomalous dispersion
     vi: tán sắc dị thường
-  home: E3/13-light-in-matter
+  home: E3/13-light-in-matter/02-lim-resonance
   prerequisites: [lorentz-oscillator-model, dispersion]
 - id: sellmeier-equation
   term:

@@ -6424,6 +6424,37 @@ entries:
     home: M3
     source: translation of the English term
     note: the surface of fixed kinetic energy in the space of the angular momentum
+  - en: Euler's equations
+    vi: các phương trình Euler
+    home: M3
+    source: university textbooks
+    note: the equations of motion of a rigid body in its principal axes
+  - en: intermediate axis theorem
+    vi: định lí trục trung gian
+    home: M3
+    source: university textbooks
+  - en: tennis racket theorem
+    vi: định lí vợt tennis
+    home: M3
+    source: translation of the English term
+    note: another name of the intermediate axis theorem
+  - en: free nutation
+    vi: chương động tự do
+    home: M3
+    source: university textbooks
+  - en: space cone
+    vi: nón không gian
+    home: M3
+    source: university textbooks
+  - en: body cone
+    vi: nón vật
+    home: M3
+    source: university textbooks
+  - en: dynamical flattening
+    vi: độ dẹt động lực
+    home: M3
+    source: translation of the English term
+    note: H = (C − A)/C of the Earth, from its moments of inertia
   # F5, chapter 1
   - en: time step
     vi: bước thời gian
@@ -6667,6 +6698,34 @@ entries:
     source: translation of the English term
   - en: credible interval
     vi: khoảng khả tín
+    home: F6
+    source: translation of the English term
+  - en: Markov chain Monte Carlo
+    vi: Monte Carlo chuỗi Markov
+    home: F6
+    source: translation of the English term
+  - en: Metropolis-Hastings algorithm
+    vi: thuật toán Metropolis-Hastings
+    home: F6
+    source: translation of the English term
+  - en: burn-in
+    vi: giai đoạn khởi động
+    home: F6
+    source: translation of the English term
+  - en: ensemble sampler
+    vi: bộ lấy mẫu tập hợp
+    home: F6
+    source: translation of the English term
+  - en: detailed balance
+    vi: cân bằng chi tiết
+    home: F6
+    source: translation of the English term
+  - en: stationary distribution
+    vi: phân bố dừng
+    home: F6
+    source: translation of the English term
+  - en: affine invariance
+    vi: tính bất biến afin
     home: F6
     source: translation of the English term
   - en: superposition of states

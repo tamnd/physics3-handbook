@@ -1,7 +1,7 @@
 title: Identical particles
-budget: 40
-concepts: [identical-particles, boson, fermion, pauli-exclusion-principle, slater-determinant]
-figures: [q2-10-opening, q2-10-balls, q2-10-plane-points, q2-10-densities, q2-10-two-lists, q2-10-copper, q2-10-determinant, q2-10-five, q2-10-no-rule, q2-10-distance, q2-10-falling, q2-10-two-ways, q2-10-ex-planes, q2-10-ex-added, q2-10-ex-dips]
+budget: 46
+concepts: [identical-particles, boson, fermion, pauli-exclusion-principle, slater-determinant, exchange-interaction, effective-nuclear-charge, electron-configuration]
+figures: [q2-10-opening, q2-10-balls, q2-10-plane-points, q2-10-densities, q2-10-two-lists, q2-10-copper, q2-10-determinant, q2-10-five, q2-10-no-rule, q2-10-distance, q2-10-falling, q2-10-two-ways, q2-10-ex-planes, q2-10-ex-added, q2-10-ex-dips, q2-10-space-spin, q2-10-helium-levels, q2-10-screened, q2-10-order, q2-10-filling, q2-10-table, q2-10-sizes, q2-10-sea, q2-10-dwarf, q2-10-lab-gaps, q2-10-ex-exchange, q2-10-ex-charge, q2-10-ex-mystery]
 sims: []
-data: [nist-ionization, jeltes2007]
-sources: [kramida2026, jeltes2007, pauli1925, pauli1940, ramberg1990, bartalucci2006, hanburybrown1956, feynman1965, griffiths2018, shankar1994]
+data: [nist-ionization, jeltes2007, nist-he-levels]
+sources: [kramida2026, jeltes2007, pauli1925, pauli1940, ramberg1990, bartalucci2006, hanburybrown1956, feynman1965, griffiths2018, shankar1994, heisenberg1926, boyd1984, hodgman2009, hartree1928, latter1955, fowler1926, bond2017, chandrasekhar1931, chandrasekhar1935, ashcroft1976]

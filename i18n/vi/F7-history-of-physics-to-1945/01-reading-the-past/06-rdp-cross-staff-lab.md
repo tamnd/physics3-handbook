@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đo bầu trời bằng một cây thước"
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/06-rdp-cross-staff-lab.md
-source_hash: "4322f274"
+source_hash: "22b01e59"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,7 +124,7 @@ Các số đọc mô phỏng của gậy chữ thập, không phải số đo. C
 
 ## Những sai số mà mười lần đọc không làm nhỏ đi
 
-Mười lần đọc làm dòng thứ nhất của @tbl:rdp-lab-budget nhỏ đi $\sqrt{10}$ lần. Chúng không làm gì với hai dòng kia. Độ lệch của lỗ và bề rộng hiệu dụng của tấm bìa như nhau trong mọi lần đọc. Sai số của chúng là sai số chung: theo cách nói của F2, các số đọc tương quan với nhau (@sec:cov-shared-error). Nếu mỗi số đọc có một sai số ngẫu nhiên $\sigma_\mathrm{r}$ và tất cả cùng chịu một sai số $\sigma_\mathrm{c}$, thì trung bình của $n$ số đọc có phương sai
+Mười lần đọc làm dòng thứ nhất của @tbl:rdp-lab-budget chỉ còn $1/\sqrt{10}$. Chúng không làm gì với hai dòng kia. Độ lệch của lỗ và bề rộng hiệu dụng của tấm bìa như nhau trong mọi lần đọc. Sai số của chúng là sai số chung: theo cách nói của F2, các số đọc tương quan với nhau (@sec:cov-shared-error). Nếu mỗi số đọc có một sai số ngẫu nhiên $\sigma_\mathrm{r}$ và tất cả cùng chịu một sai số $\sigma_\mathrm{c}$, thì trung bình của $n$ số đọc có phương sai
 $$
 \sigma_{\bar x}^2 = \frac{\sigma_\mathrm{r}^2}{n} + \sigma_\mathrm{c}^2,
 $$ {#eq:rdp-shared}
@@ -132,7 +132,7 @@ vì sai số chung có hiệp phương sai $\sigma_\mathrm{c}^2$ giữa hai số
 
 Sai số chung cũng có thể có ích. Cả hai góc dùng cùng một tấm bìa với cùng một quy tắc "tắt". Với góc nhỏ, $\theta \approx w/(x + x_0)$, nên một thay đổi chung cho cả hai bề rộng gần như triệt tiêu trong tỉ số hai góc (@sec:cov-ratio). Nhưng tỉ số không hoàn toàn thoát khỏi $w$. Castor và Pollux sáng hơn, nên bề rộng của chúng nhỏ hơn $\qty{0.35}{mm}$, làm tỉ số đổi 1,3 %. Hiệu ấy dựa trên cùng mô hình, nên hãy lấy độ bất định của nó là $\qty{0.15}{mm}$.
 
-Tỉ số mô phỏng là $4{,}462/2{,}748 = 1{,}624$. Độ bất định của nó là $0{,}018$. Các số đọc góp $0{,}016$, hiệu giữa hai bề rộng góp $0{,}009$, và phần chung của bề rộng góp $0{,}0005$. Nếu coi là hai sai số độc lập, riêng bề rộng sẽ góp $0{,}058$. Danh mục cho $4{,}505/2{,}736 = 1{,}647$, trong vòng $1{,}2$ lần độ bất định của tỉ số mô phỏng. Tỉ số tốt đến khoảng 1 %, còn mỗi góc chỉ tốt đến khoảng 2,6 đến 2,7 %.
+Tỉ số mô phỏng là $4{,}462/2{,}748 = 1{,}624$. Độ bất định của nó là $0{,}018$. Các số đọc góp $0{,}016$, hiệu giữa hai bề rộng góp $0{,}009$, và phần chung của bề rộng góp $0{,}0005$. Nếu coi là hai sai số độc lập, riêng bề rộng sẽ góp $0{,}058$. Danh mục cho $4{,}505/2{,}736 = 1{,}647$, trong vòng $1{,}3$ lần độ bất định của tỉ số mô phỏng. Tỉ số tốt đến khoảng 1 %, còn mỗi góc chỉ tốt đến khoảng 2,6 đến 2,7 %.
 
 ## Bạn và Ptolemy
 
