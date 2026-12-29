@@ -2228,7 +2228,7 @@
     vi: độ phân cực hoá
   forms:
     en: [polarizabilities]
-  home: E4/03-fields-in-matter
+  home: E4/03-fields-in-matter/04-fim-microscopic
   prerequisites: [electric-dipole, polarization-density]
 - id: linear-medium
   term:
@@ -2236,13 +2236,13 @@
     vi: môi trường tuyến tính
   forms:
     en: [linear media, linear dielectric]
-  home: E4/03-fields-in-matter
+  home: E4/03-fields-in-matter/03-fim-linear
   prerequisites: [electric-susceptibility, polarization-density]
 - id: clausius-mossotti-relation
   term:
     en: Clausius-Mossotti relation
     vi: hệ thức Clausius-Mossotti
-  home: E4/03-fields-in-matter
+  home: E4/03-fields-in-matter/04-fim-microscopic
   prerequisites: [polarizability, dielectric-constant]
 - id: demagnetizing-factor
   term:
@@ -2250,7 +2250,7 @@
     vi: hệ số khử từ
   forms:
     en: [demagnetizing factors]
-  home: E4/03-fields-in-matter
+  home: E4/03-fields-in-matter/06-fim-demagnetization
   prerequisites: [magnetization, magnetic-field-strength]
 - id: vector-potential
   term:

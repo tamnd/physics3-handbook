@@ -1,0 +1,12 @@
+key: onsager1936
+type: article
+authors: [Lars Onsager]
+title: Electric Moments of Molecules in Liquids
+journal: Journal of the American Chemical Society
+volume: 58
+number: 8
+year: 1936
+pages: 1486-1493
+doi: 10.1021/ja01299a050
+open: false
+note: Treats a polar molecule as a dipole in a spherical hole in a continuous dielectric, and separates the reaction field, which turns with the molecule, from the field that turns it. The result removes the catastrophe of the Clausius-Mossotti relation for polar liquids. E4 Chapter 3 uses his formula for water at 25 C.

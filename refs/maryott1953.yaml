@@ -1,0 +1,10 @@
+key: maryott1953
+type: report
+authors: [Arthur A. Maryott, Floyd Buckley]
+title: Table of Dielectric Constants and Electric Dipole Moments of Substances in the Gaseous State
+publisher: National Bureau of Standards
+year: 1953
+number: Circular 537
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular537.pdf
+open: true
+note: Recommended dielectric constants of seven reference gases at 20 C and one atmosphere, and the dipole moments and molar polarizations of about 350 vapours, all recalculated on one basis; a work of the United States government in the public domain. E4 Chapter 3 takes the permittivities of helium, argon and nitrogen, the molar polarization of carbon tetrachloride vapour, 28.14 cm3/mol, and the dipole moment of water vapour, 1.85 D, with its intercept of 3.9 cm3/mol.

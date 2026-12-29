@@ -1,0 +1,7 @@
+equation,quantity,power_of_t,coefficient
+5,eps,0,87.740
+5,eps,1,-0.40008
+5,eps,2,9.398e-4
+5,eps,3,-1.410e-6
+6,log10_eps,0,1.94315
+6,log10_eps,1,-0.0019720

@@ -1,0 +1,6 @@
+title: Fields in matter
+budget: 34
+concepts: [linear-medium, polarizability, clausius-mossotti-relation]
+figures: [e4-03-opening, e4-03-predict, e4-03-bound, e4-03-sphere, e4-03-pillbox, e4-03-refraction, e4-03-dielectric-sphere, e4-03-cavity, e4-03-pull, e4-03-rise, e4-03-local, e4-03-clausius-mossotti, e4-03-water, e4-03-exr-bar, e4-03-exr-cable, e4-03-exr-cubic]
+sims: []
+sources: [kittel2005, maryott1953, haynes2016, maryott1951, schwerdtfeger2019, debye1912b, onsager1936, kirkwood1939, malmberg1956, faraday1838, lorentz1909, griffiths2017, purcell2013, jackson1999, landau1984]
