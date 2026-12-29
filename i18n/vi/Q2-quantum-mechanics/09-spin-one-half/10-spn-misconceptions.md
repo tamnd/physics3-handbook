@@ -16,7 +16,7 @@ Một quả bóng có thể quay nhanh hơn, chậm hơn hoặc không quay. Spi
 Giá trị trung bình dọc theo $x$ bằng không, như với một mũi tên. Nhưng một mũi tên dọc theo $z$ sẽ cho giá trị không ở mỗi lần đo dọc theo $x$. Spin thì mỗi lần cho $+\frac12\hbar$ hoặc $-\frac12\hbar$, và không bao giờ cho số không (@sec:spn-pauli, @ex:spn-spread).
 :::
 
-::: misconception mis:spn-already-there (Một spin dọc theo $x$ thật ra lúc nào cũng đã hướng lên hoặc xuống dọc theo $z$)
+::: misconception mis:spn-already-there (Spin dọc theo $x$ thật ra vốn đã hướng lên hoặc xuống theo $z$)
 Nếu thế, một chùm ở trạng thái $\lvert{+x}\rangle$ sẽ là một hỗn hợp gồm những nguyên tử ở $\lvert{+z}\rangle$ và những nguyên tử ở $\lvert{-z}\rangle$. Trong nam châm dọc theo $x$, hỗn hợp như vậy cho một nửa và một nửa. Còn chùm này thì lần nào cũng cho $+\frac12\hbar$ ở đó. Hai chùm nhập lại cũng nói lên điều ấy (@sec:spn-filters, @tbl:spn-joined).
 :::
 
