@@ -1,12 +1,12 @@
 ---
 title: Mô tả nhiễu
 source: content/E2-electronics/07-noise/01-nse-describing.md
-source_hash: "33f9df78"
+source_hash: "22954a80"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hình sin có thể viết ra một lần cho mãi mãi: biên độ, tần số và pha của nó cho biết mọi giá trị về sau. Nhiễu thì không. Giá trị tiếp theo của hiệu điện thế trong @fig:nse-opening không do các giá trị trước nó quyết định. Cái giữ nguyên từ giây này sang giây khác là các giá trị trung bình của nó: nó lớn cỡ nào, và công suất của nó trải ra trên các tần số ra sao. Mục này cho các từ và các con số để nói về cả hai.
+Một hàm sin có thể viết ra một lần cho mãi mãi: biên độ, tần số và pha của nó cho biết mọi giá trị về sau. Nhiễu thì không. Giá trị tiếp theo của hiệu điện thế trong @fig:nse-opening không do các giá trị trước nó quyết định. Cái giữ nguyên từ giây này sang giây khác là các giá trị trung bình của nó: nó lớn cỡ nào, và công suất của nó trải ra trên các tần số ra sao. Mục này cho các từ và các con số để nói về cả hai.
 
 ## Một vết nhiễu
 
@@ -44,7 +44,7 @@ Quy tắc này sai với các nguồn không độc lập. Tiếng ù mà hai d�
 
 ## Mật độ phổ
 
-Một nhiễu chứa đồng thời các hình sin ở mọi tần số, với pha thay đổi ngẫu nhiên. Một bộ lọc cho qua một dải tần thì cho qua một phần của nhiễu. Dải rộng hơn cho qua nhiều hơn. Vì vậy độ lớn của một nhiễu phụ thuộc vào dải mà bạn đo nó, và một giá trị hiệu dụng không kèm dải tần thì ít ý nghĩa.
+Một nhiễu chứa đồng thời các hàm sin ở mọi tần số, với pha thay đổi ngẫu nhiên. Một bộ lọc cho qua một dải tần thì cho qua một phần của nhiễu. Dải rộng hơn cho qua nhiều hơn. Vì vậy độ lớn của một nhiễu phụ thuộc vào dải mà bạn đo nó, và một giá trị hiệu dụng không kèm dải tần thì ít ý nghĩa.
 
 Lối ra là cho bình phương trung bình trên mỗi héc của dải. Lấy một dải hẹp $\Delta f$ quanh tần số $f$. Nếu nhiễu trong dải ấy có bình phương trung bình $\overline{v^2}$, thì
 $$ S_V = \frac{\overline{v^2}}{\Delta f} . $$ {#eq:nse-density}
@@ -53,7 +53,7 @@ $$ S_V = \frac{\overline{v^2}}{\Delta f} . $$ {#eq:nse-density}
 **Mật độ phổ nhiễu** $S_V(f)$ của một hiệu điện thế là bình phương trung bình của nó trên mỗi héc của một dải hẹp quanh tần số $f$, tính bằng $\mathrm{V^2/Hz}$. Căn bậc hai của nó, $\sqrt{S_V}$, tính bằng $\mathrm{V}/\sqrt{\mathrm{Hz}}$, là giá trị hiệu dụng trong một dải $\qty{1}{Hz}$. Với một dòng điện, đó là $S_I$, tính bằng $\mathrm{A^2/Hz}$.
 :::
 
-Bảng dữ liệu và sách này ghi căn bậc hai $\sqrt{S_V}$, và đơn vị lạ của nó đến từ phép khai căn. Bình phương trung bình của các dải riêng biệt cộng lại theo @eq:nse-quadrature, vì các hình sin trong chúng độc lập với nhau. Vì vậy bình phương trung bình tăng tỉ lệ với dải, và giá trị hiệu dụng tăng theo căn bậc hai của dải. Một bảng dữ liệu ghi $\qty{8}{nV/Hz^{1/2}}$ có nghĩa là $\qty{8}{nV}$ hiệu dụng trong một dải $\qty{1}{Hz}$, và $\qty{800}{nV}$ trong $\qty{10}{kHz}$.
+Bảng dữ liệu và sách này ghi căn bậc hai $\sqrt{S_V}$, và đơn vị lạ của nó đến từ phép khai căn. Bình phương trung bình của các dải riêng biệt cộng lại theo @eq:nse-quadrature, vì các hàm sin trong chúng độc lập với nhau. Vì vậy bình phương trung bình tăng tỉ lệ với dải, và giá trị hiệu dụng tăng theo căn bậc hai của dải. Một bảng dữ liệu ghi $\qty{8}{nV/Hz^{1/2}}$ có nghĩa là $\qty{8}{nV}$ hiệu dụng trong một dải $\qty{1}{Hz}$, và $\qty{800}{nV}$ trong $\qty{10}{kHz}$.
 
 ::: definition def:nse-white (Nhiễu trắng)
 Một **nhiễu trắng** có cùng một mật độ phổ ở mọi tần số đáng quan tâm. Trong một dải $\Delta f$, giá trị hiệu dụng của nó là $\sqrt{S_V\,\Delta f}$.
@@ -76,7 +76,7 @@ $$ B_\mathrm{n} = \frac{1}{|H_\mathrm{max}|^2}\int_0^\infty |H(f)|^2\,\mathrm{d}
 
 Với bộ lọc thông thấp RC, $|H|^2 = 1/(1 + f^2/f_\mathrm{c}^2)$ và đỉnh bằng 1. Tích phân là $f_\mathrm{c}\arctan(f/f_\mathrm{c})$ lấy tới vô cùng, tức là $f_\mathrm{c}\,\pi/2$. Vậy
 $$ B_\mathrm{n} = \frac{\pi}{2}\,f_\mathrm{c} = \frac{1}{4RC} . $$ {#eq:nse-rc-bandwidth}
-@fig:nse-bandwidth cho thấy điều đó với $\qty{10}{kΩ}$ và $\qty{10}{nF}$: tần số gãy là $\qty{1.59}{kHz}$, và băng thông nhiễu là $\qty{2.50}{kHz}$. Phần đuôi phía trên tần số gãy cho qua lượng nhiễu bằng phần dải bị thiếu phía dưới nó. Một bộ lọc có sườn dốc hơn có băng thông nhiễu gần tần số gãy của nó hơn.
+@fig:nse-bandwidth cho thấy điều đó với $\qty{10}{kΩ}$ và $\qty{10}{nF}$: tần số gãy là $\qty{1.59}{kHz}$, và băng thông nhiễu là $\qty{2.50}{kHz}$. Phần đuôi phía trên $\qty{2.50}{kHz}$ cho qua lượng nhiễu đúng bằng phần mà bộ lọc làm mất ở phía dưới nó. Một bộ lọc có sườn dốc hơn có băng thông nhiễu gần tần số gãy của nó hơn.
 
 ## Tín hiệu và nhiễu
 
@@ -86,16 +86,16 @@ Một phép đo tốt khi tín hiệu của nó nổi cao hẳn trên nhiễu. T
 **Tỉ số tín hiệu trên nhiễu** là bình phương trung bình của một tín hiệu chia cho bình phương trung bình của nhiễu trong cùng một dải, $\mathrm{SNR} = v_\mathrm{s,rms}^2/v_\mathrm{n,rms}^2$. Tính bằng đêxiben, nó là $10\log_{10}\mathrm{SNR}$.
 :::
 
-Một tỉ số bằng 1, hay 0 dB, là khoảng mức mà một tín hiệu vẫn còn tìm thấy được. Vì vậy tín hiệu nhỏ nhất bạn đo được cỡ nhiễu trong dải của bạn. Dải tần là đòn bẩy, vì nhiễu giảm theo $\sqrt{\Delta f}$ còn một hình sin giữ nguyên độ lớn trong mọi dải chứa tần số của nó.
+Khi tỉ số cỡ 1, hay 0 dB, một tín hiệu chỉ vừa đủ để tìm thấy. Vì vậy tín hiệu nhỏ nhất bạn đo được cỡ nhiễu trong dải của bạn. Dải tần là đòn bẩy, vì nhiễu giảm theo $\sqrt{\Delta f}$ còn một hàm sin giữ nguyên độ lớn trong mọi dải chứa tần số của nó.
 
-::: example ex:nse-snr (Một hình sin nhỏ trong nhiễu của một điện trở)
-*Bài toán.* Một cảm biến có điện trở $\qty{10}{kΩ}$ cho một hình sin biên độ $\qty{1.0}{\mu V}$ ở $\qty{1}{kHz}$. Điện trở của nó có nhiễu trắng $\qty{12.7}{nV/Hz^{1/2}}$. Tìm tỉ số tín hiệu trên nhiễu trong một dải $\qty{20}{kHz}$ và trong một dải $\qty{10}{Hz}$ quanh $\qty{1}{kHz}$.
+::: example ex:nse-snr (Một hàm sin nhỏ trong nhiễu của một điện trở)
+*Bài toán.* Một cảm biến có điện trở $\qty{10}{kΩ}$ cho một hàm sin biên độ $\qty{1.0}{\mu V}$ ở $\qty{1}{kHz}$. Điện trở của nó có nhiễu trắng $\qty{12.7}{nV/Hz^{1/2}}$. Tìm tỉ số tín hiệu trên nhiễu trong một dải $\qty{20}{kHz}$ và trong một dải $\qty{10}{Hz}$ quanh $\qty{1}{kHz}$.
 
 *Lời giải.* Hình sin có giá trị hiệu dụng $\qty{1.0}{\mu V}/\sqrt{2} = \qty{0.707}{\mu V}$. Trong $\qty{20}{kHz}$, nhiễu là $\qty{12.7}{nV/Hz^{1/2}} \times \sqrt{\qty{20000}{Hz}} = \qty{1.80}{\mu V}$, nên
 $$ \mathrm{SNR} = \left(\frac{0.707}{1.80}\right)^2 = 0.154 , $$
 tức $-8{,}1$ dB. Hình sin chìm trong nhiễu. Trong $\qty{10}{Hz}$, nhiễu là $\qty{40.2}{nV}$, và tỉ số là $(0{,}707/0{,}0402)^2 = 309$, tức $+24{,}9$ dB.
 
-*Kiểm tra.* Dải hẹp đi 2000 lần, nên tỉ số các công suất tăng 2000 lần: $0{,}154 \times 2000 = 309$. Tuy vậy, một dải hẹp tốn thời gian. Một bộ lọc $\qty{10}{Hz}$ cần khoảng một phần mười giây để ổn định, và đầu ra của nó phải được lấy trung bình trong vài giây.
+*Kiểm tra.* Dải chỉ còn 1/2000, nên tỉ số các công suất gấp 2000 lần: $0{,}154 \times 2000 = 309$. Tuy vậy, một dải hẹp tốn thời gian. Một bộ lọc $\qty{10}{Hz}$ cần khoảng một phần mười giây để ổn định, và đầu ra của nó phải được lấy trung bình trong vài giây.
 :::
 
 ## Phổ trên máy tính

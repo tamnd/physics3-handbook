@@ -19,7 +19,7 @@ Hai bộ lọc thông thấp RC có cùng tần số gãy $f_\mathrm{c}$ mắc n
 :::
 
 ::: exercise exr:nse-welch-time {level=2 kind=computation}
-Phổ của một nhiễu trắng được tìm bằng phương pháp Welch. Mỗi khoảng tần số của một đoạn tản mát bằng chính độ lớn của nó, và trung bình của $M$ đoạn tản mát $1/\sqrt{M}$ lần. (a) Bao nhiêu đoạn cho độ tản mát 2 %? Bản ghi dài bao lâu với các đoạn $\qty{0.1}{s}$? (b) Câu hỏi như trên với các khoảng tần số $\qty{1}{Hz}$. (c) Chứng minh rằng độ tản mát là $1/\sqrt{T\,\delta f}$, với một bản ghi dài $T$ và các khoảng tần số rộng $\delta f$. Một khoảng tần số hẹp phải trả giá gì?
+Phổ của một nhiễu trắng được tìm bằng phương pháp Welch. Mỗi khoảng tần số của một đoạn tản mát bằng chính độ lớn của nó, và trung bình của $M$ đoạn tản mát bằng $1/\sqrt{M}$ độ lớn của nó. (a) Bao nhiêu đoạn cho độ tản mát 2 %? Bản ghi dài bao lâu với các đoạn $\qty{0.1}{s}$? (b) Câu hỏi như trên với các khoảng tần số $\qty{1}{Hz}$. (c) Chứng minh rằng độ tản mát là $1/\sqrt{T\,\delta f}$, với một bản ghi dài $T$ và các khoảng tần số rộng $\delta f$. Một khoảng tần số hẹp phải trả giá gì?
 :::
 
 ::: exercise exr:nse-snr-band {level=1 kind=computation}

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E2-electronics/07-noise/summary.md
-source_hash: "69c6fb9d"
+source_hash: "1180f2ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,8 @@ reviewed_by: ""
 - Băng thông nhiễu $B_\mathrm{n}$ của một bộ lọc là độ rộng của một dải lí tưởng cho qua cùng một nhiễu trắng. Với một bộ lọc thông thấp RC, nó bằng $(\pi/2)f_\mathrm{c} = 1/(4RC)$.
 - Tỉ số tín hiệu trên nhiễu so sánh các bình phương trung bình của tín hiệu và của nhiễu trong cùng một dải. Một dải hẹp hơn quanh một hàm sin hạ nhiễu xuống và giữ nguyên tín hiệu.
 - Phương pháp Welch tìm một phổ từ giá trị trung bình của các phổ của $M$ đoạn. Mỗi khoảng tần số của một đoạn tản mát cỡ chính độ lớn của nó, và giá trị trung bình của $M$ đoạn tản mát cỡ $1/\sqrt{M}$.
-- Mọi điện trở đều tạo ra nhiễu Johnson $S_V = 4k_\mathrm{B}TR$, trắng và như nhau với mọi vật liệu: $\qty{12.7}{nV/Hz^{1/2}}$ cho $\qty{10}{kΩ}$ ở $\qty{20}{°C}$. Có thể vẽ nó thành một nguồn hiệu điện thế $4k_\mathrm{B}TR$ mắc nối tiếp hay một nguồn dòng $4k_\mathrm{B}T/R$ mắc song song. Số liệu năm 1928 của Johnson cho $k_\mathrm{B}$ sai lệch dưới 8 %.
-- Nyquist suy ra nó từ định luật thứ hai và định lí phân bố đều năng lượng: một điện trở cho một tải nhiều nhất $k_\mathrm{B}T\,\Delta f$, tức $-174$ dBm trong mỗi héc. Một điện trở và một tụ điện cho $\overline{v^2} = k_\mathrm{B}T/C$ trên tụ điện, dù $R$ bằng bao nhiêu.
+- Mọi điện trở đều tạo ra nhiễu Johnson $S_V = 4k_\mathrm{B}TR$, trắng và như nhau với mọi vật liệu: $\qty{12.7}{nV/Hz^{1/2}}$ cho $\qty{10}{kΩ}$ ở $\qty{20}{°C}$. Có thể vẽ nó thành một nguồn hiệu điện thế $4k_\mathrm{B}TR$ mắc nối tiếp hay một nguồn dòng $4k_\mathrm{B}T/R$ mắc song song. Số liệu năm 1928 của Johnson cho $k_\mathrm{B}$ thấp hơn giá trị chính xác 8 %.
+- Nyquist suy ra nó từ định luật II của nhiệt động lực học và định lí phân bố đều năng lượng: một điện trở cho một tải nhiều nhất $k_\mathrm{B}T\,\Delta f$, tức $-174$ dBm trong mỗi héc. Một điện trở và một tụ điện cho $\overline{v^2} = k_\mathrm{B}T/C$ trên tụ điện, dù $R$ bằng bao nhiêu.
 - Một dòng điện gồm các điện tích độc lập mang nhiễu bắn $S_I = 2eI$. Phần của nó trong dòng điện giảm theo $1/\sqrt{I}$. Nó vượt quá nhiễu Johnson của một điện trở $R$ mà nó chạy qua khi $IR > 2k_\mathrm{B}T/e = \qty{50.5}{mV}$. Độ lớn của nó đếm điện tích của các hạt tải điện.
 - Nhiễu bắn thuộc về các lớp chuyển tiếp, đèn điện tử và điốt quang. Trong một kim loại, các electron đẩy nhau, và một điện trở có dòng điện chạy qua hầu như không có nhiễu bắn.
 - Nhiều linh kiện thêm một nhiễu $1/f$, $S_V = S_\mathrm{w}(1 + f_\mathrm{c}/f)$, với tần số gãy $f_\mathrm{c}$. Mỗi đêcac chứa cùng một bình phương trung bình, nên lấy trung bình lâu hơn không làm giảm độ tản mát của giá trị trung bình, còn một bản ghi dài hơn thì trải rộng hơn. Cách chữa là đo ở một tần số cao hơn tần số gãy.

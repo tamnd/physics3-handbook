@@ -50,10 +50,10 @@ readout:
 say:
   base:
     en: "The flat line of the spectrum is at {e} nV/√Hz and moves with R and T. The band of {band} kHz lets {u} µV rms reach the trace."
-    vi: "Đường nằm ngang của phổ ở mức {e} nV/√Hz và thay đổi theo R và T. Dải tần {band} kHz cho {u} µV hiệu dụng đi tới đường ghi."
+    vi: "Đường nằm ngang của phổ ở mức {e} nV/√Hz và thay đổi theo R và T. Dải tần {band} kHz cho {u} µV hiệu dụng đi tới vết nhiễu."
   narrow:
     en: "A narrow band: the flat line stays at {e} nV/√Hz, but less of it reaches the trace, {u} µV rms. The trace grows as the square root of the band."
-    vi: "Dải tần hẹp: đường nằm ngang vẫn ở mức {e} nV/√Hz, nhưng phần tới được đường ghi ít hơn, {u} µV hiệu dụng. Đường ghi lớn lên theo căn bậc hai của dải tần."
+    vi: "Dải tần hẹp: đường nằm ngang vẫn ở mức {e} nV/√Hz, nhưng phần tới được vết nhiễu ít hơn, {u} µV hiệu dụng. Vết nhiễu lớn lên theo căn bậc hai của dải tần."
   cold:
     en: "A cold resistor: the noise falls only as the square root of the absolute temperature. The density is now {e} nV/√Hz."
     vi: "Điện trở lạnh: nhiễu chỉ giảm theo căn bậc hai của nhiệt độ tuyệt đối. Lúc này mật độ nhiễu là {e} nV/√Hz."

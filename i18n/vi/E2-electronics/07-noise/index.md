@@ -39,9 +39,9 @@ Sau chương này, bạn có thể:
 Chương này dùng giá trị hiệu dụng, tần số gãy của một bộ lọc RC và card âm thanh làm dụng cụ đo. Hãy thử trả lời các câu hỏi. Nếu sai câu nào, hãy đọc lại @sec:sig-signals, @sec:sig-frequency-response và @sec:sig-sound-card.
 
 ::: check chk:nse-ready
-1. Một hình sin biên độ $\qty{1.0}{V}$ đặt trên $\qty{10}{kΩ}$. Tìm giá trị hiệu dụng của nó và công suất trung bình trên điện trở.
-2. Tìm tần số gãy của một bộ lọc thông thấp gồm $\qty{10}{kΩ}$ và $\qty{10}{nF}$. Ở tần số gấp mười lần tần số gãy, nó làm độ lớn của một hình sin giảm đi bao nhiêu lần?
-3. Một card âm thanh lấy 48 000 mẫu mỗi giây. Nó ghi được một hình sin tới tần số nào? Một bản ghi $\qty{2}{s}$ có bao nhiêu mẫu?
+1. Một hàm sin biên độ $\qty{1.0}{V}$ đặt trên $\qty{10}{kΩ}$. Tìm giá trị hiệu dụng của nó và công suất trung bình trên điện trở.
+2. Tìm tần số gãy của một bộ lọc thông thấp gồm $\qty{10}{kΩ}$ và $\qty{10}{nF}$. Ở tần số gấp mười lần tần số gãy, nó làm độ lớn của một hàm sin chỉ còn bao nhiêu phần?
+3. Một card âm thanh lấy 48 000 mẫu mỗi giây. Nó ghi được một hàm sin tới tần số nào? Một bản ghi $\qty{2}{s}$ có bao nhiêu mẫu?
 4. Một bộ khuếch đại không đảo có $R_2 = \qty{100}{kΩ}$ và $R_1 = \qty{1.0}{kΩ}$. Tìm hệ số khuếch đại của nó. Với $\qty{18}{\mu V}$ ở đầu vào, đầu ra là bao nhiêu?
 :::
 

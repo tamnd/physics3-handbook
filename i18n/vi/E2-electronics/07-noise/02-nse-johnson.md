@@ -35,7 +35,7 @@ Các con số rất nhỏ. Ở $\qty{20}{°C}$, $4k_\mathrm{B}T = \qty{1.62e-20}
 
 *Lời giải.* Với $T = \qty{293.15}{K}$,
 $$ S_V = 4 \times \qty{1.380649e-23}{J/K} \times \qty{293.15}{K} \times \qty{10000}{Ω} = \qty{1.62e-16}{V^2/Hz} . $$
-Căn bậc hai của nó là $\qty{12.7}{nV/Hz^{1/2}}$, nên một dải $\qty{1}{Hz}$ chứa $\qty{12.7}{nV}$ hiệu dụng, lựa chọn thứ hai của @fig:nse-predict. Một dải $\qty{10}{kHz}$ chứa nhiều hơn $\sqrt{10\,000} = 100$ lần, tức $\qty{1.27}{\mu V}$.
+Căn bậc hai của nó là $\qty{12.7}{nV/Hz^{1/2}}$, nên một dải $\qty{1}{Hz}$ chứa $\qty{12.7}{nV}$ hiệu dụng, lựa chọn thứ hai của @fig:nse-predict. Một dải $\qty{10}{kHz}$ chứa gấp $\sqrt{10\,000} = 100$ lần, tức $\qty{1.27}{\mu V}$.
 
 *Kiểm tra.* Đơn vị: $\mathrm{J} = \mathrm{V\,A\,s}$ và $\mathrm{Ω} = \mathrm{V/A}$, nên $\mathrm{J\,Ω} = \mathrm{V^2\,s} = \mathrm{V^2/Hz}$. Dải tăng mười nghìn lần, nhưng giá trị hiệu dụng chỉ tăng một trăm lần, như với mọi nhiễu trắng.
 :::
@@ -94,7 +94,7 @@ Công thức đúng cho một điện trở ở trạng thái cân bằng. Có b
 
 Nhiễu chỉ trắng tới khoảng $k_\mathrm{B}T/h$, nơi các hiệu ứng lượng tử cắt nó đi. Ở nhiệt độ phòng, đó là $\qty{6}{THz}$, xa hơn mọi mạch ở đây.
 
-Một tụ điện hay một cuộn cảm lí tưởng không tạo ra nhiễu Johnson, vì nó không biến năng lượng nào thành nhiệt. Chỉ phần điện trở của một trở kháng mới có nhiễu.
+Một tụ điện hay một cuộn cảm lí tưởng không tạo ra nhiễu Johnson, vì nó không biến năng lượng nào thành nhiệt. Chỉ phần điện trở của một tổng trở mới có nhiễu.
 
 Một dòng điện chạy qua điện trở có thể thêm một nhiễu nữa, ngoài nhiễu Johnson. Điện trở than là tệ nhất; điện trở màng kim loại gần lí tưởng. Nhiễu thêm ấy thuộc loại $1/f$ ở @sec:nse-flicker. Bản thân nhiễu Johnson không cần dòng điện, và nó như nhau dù có hay không có dòng.
 

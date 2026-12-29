@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/07-noise/solutions.md
-source_hash: "5d735ed4"
+source_hash: "373298e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:nse-describing
-1. Vệt đồ thị cao cỡ $6\sigma$, nên $\sigma \approx \qty{30}{mV}/6 = \qty{5}{mV}$.
+1. Vết nhiễu cao cỡ $6\sigma$, nên $\sigma \approx \qty{30}{mV}/6 = \qty{5}{mV}$.
 2. Các bình phương trung bình cộng lại thành $4 + 9 + 36 = 49$ tính bằng micrôvôn bình phương, nên tổng là $\qty{7.0}{\mu V}$. Không có nguồn $\qty{6}{\mu V}$, $\sqrt{13} = 3{,}6$ cho $\qty{3.6}{\mu V}$.
 3. Băng thông nhiễu là $(\pi/2) \times \qty{1}{kHz} = \qty{1.57}{kHz}$, nên nhiễu là $\qty{20}{nV/Hz^{1/2}} \times \sqrt{\qty{1571}{Hz}} = \qty{0.79}{\mu V}$.
 :::
@@ -36,7 +36,7 @@ reviewed_by: ""
 ::: answer chk:nse-flicker
 1. Theo @eq:nse-flicker, $\qty{10}{nV/Hz^{1/2}} \times \sqrt{11} = \qty{33}{nV/Hz^{1/2}}$ ở $\qty{1}{Hz}$, và $\qty{10}{nV/Hz^{1/2}} \times \sqrt{1{,}01} = \qty{10.05}{nV/Hz^{1/2}}$ ở $\qty{1}{kHz}$.
 2. Nó giữ nguyên. Trung bình trong thời gian $T$ cắt bỏ những gì thay đổi nhanh hơn cỡ $1/T$, và phép so sánh các trung bình kề nhau cắt bỏ những gì thay đổi chậm hơn nhiều. Dải ấy có tỉ số hai mép cố định, nên nó chứa cùng một phần nhiễu $1/f$ với $\qty{10}{s}$ và với $\qty{100}{s}$. Cái tăng lên là độ trải của các giá trị bên trong bản ghi dài hơn.
-3. Tiếng ù. Nhiễu trong mỗi khoảng tần số sẽ giảm còn một nửa bình phương trung bình, và căn của nó giảm $\sqrt{2}$ lần.
+3. Tiếng ù. Nhiễu trong mỗi khoảng tần số sẽ giảm còn một nửa bình phương trung bình, và căn của nó chỉ còn $1/\sqrt{2}$.
 :::
 
 
@@ -75,7 +75,7 @@ reviewed_by: ""
 
 (b) Các khoảng tần số $\qty{1}{Hz}$ cần các đoạn $\qty{1}{s}$. Khi đó cùng 2500 đoạn kéo dài $\qty{2500}{s}$, cỡ 42 phút.
 
-(c) Một đoạn dài $1/\delta f$ cho các khoảng tần số rộng $\delta f$. Một bản ghi dài $T$ chứa $M = T\,\delta f$ đoạn như thế, và độ tản mát là $1/\sqrt{M} = 1/\sqrt{T\,\delta f}$. Một khoảng tần số hẹp hơn mười lần cần một bản ghi dài hơn mười lần để có cùng độ tản mát.
+(c) Một đoạn dài $1/\delta f$ cho các khoảng tần số rộng $\delta f$. Một bản ghi dài $T$ chứa $M = T\,\delta f$ đoạn như thế, và độ tản mát là $1/\sqrt{M} = 1/\sqrt{T\,\delta f}$. Một khoảng tần số hẹp bằng một phần mười cần một bản ghi dài gấp mười lần để có cùng độ tản mát.
 :::
 
 ::: answer exr:nse-snr-band
@@ -85,7 +85,7 @@ reviewed_by: ""
 ::: solution exr:nse-snr-band
 (a) Hàm sin có giá trị hiệu dụng $\qty{10}{\mu V}/\sqrt{2} = \qty{7.07}{\mu V}$. Nhiễu trong $\qty{20}{kHz}$ là $\qty{50}{nV/Hz^{1/2}} \times 141 = \qty{7.07}{\mu V}$. Tỉ số các bình phương trung bình là 1, tức 0 dB.
 
-(b) Tỉ số 100 cần nhiễu nhỏ hơn mười lần, $\qty{0.707}{\mu V}$. Đó là $\qty{50}{nV/Hz^{1/2}} \times \sqrt{\Delta f}$ với $\Delta f = (0{,}707/0{,}050)^2 = \qty{200}{Hz}$, một dải hẹp hơn một trăm lần.
+(b) Tỉ số 100 cần nhiễu bằng một phần mười, $\qty{0.707}{\mu V}$. Đó là $\qty{50}{nV/Hz^{1/2}} \times \sqrt{\Delta f}$ với $\Delta f = (0{,}707/0{,}050)^2 = \qty{200}{Hz}$, một dải chỉ bằng một phần trăm.
 :::
 
 ::: answer exr:nse-ice
@@ -97,7 +97,7 @@ reviewed_by: ""
 
 (b) Bình phương trung bình tỉ lệ với $T$, nên nó giảm theo tỉ số $273{,}15/293{,}15 = 0{,}932$, tức giảm 6,8 %.
 
-(c) Các khoảng tần số của một phổ tản mát độc lập với nhau, nên trung bình của 1000 khoảng tản mát $22\,\%/\sqrt{1000} = 0{,}7\,\%$. Độ giảm 6,8 % lớn hơn mười lần, và hai phổ như thế cho thấy nó.
+(c) Các khoảng tần số của một phổ tản mát độc lập với nhau, nên trung bình của 1000 khoảng tản mát $22\,\%/\sqrt{1000} = 0{,}7\,\%$. Độ giảm 6,8 % gấp mười lần con số đó, và hai phổ như thế cho thấy nó.
 :::
 
 ::: answer exr:nse-divider
@@ -110,7 +110,7 @@ reviewed_by: ""
 (b) Các bình phương trung bình cộng lại:
 $$ \frac{4k_\mathrm{B}T\,R_1R_2^2 + 4k_\mathrm{B}T\,R_2R_1^2}{(R_1 + R_2)^2} = \frac{4k_\mathrm{B}T\,R_1R_2(R_2 + R_1)}{(R_1 + R_2)^2} = 4k_\mathrm{B}T\,\frac{R_1R_2}{R_1 + R_2} . $$
 
-(c) $\sqrt{1{,}16^2 + 3{,}66^2} = \qty{3.84}{nV/Hz^{1/2}}$, bằng nhiễu của $\qty{909}{Ω}$. Phần lớn đến từ $R_2$, vì mạch chia làm nhiễu của $R_1$ nhỏ đi mười một lần. Chỉ điện trở nhìn từ đầu ra là đáng kể.
+(c) $\sqrt{1{,}16^2 + 3{,}66^2} = \qty{3.84}{nV/Hz^{1/2}}$, bằng nhiễu của $\qty{909}{Ω}$. Phần lớn đến từ $R_2$, vì mạch chia làm nhiễu của $R_1$ chỉ còn 1/11. Chỉ điện trở nhìn từ đầu ra là đáng kể.
 :::
 
 ::: answer exr:nse-receiver
@@ -136,7 +136,7 @@ $$ \frac{4k_\mathrm{B}T\,R_1R_2^2 + 4k_\mathrm{B}T\,R_2R_1^2}{(R_1 + R_2)^2} = \
 
 (c) Một phần tư bước là $\qty{7.6}{\mu V}$, nên $C = k_\mathrm{B}T/(\qty{7.6}{\mu V})^2 = \qty{70}{pF}$.
 
-(d) Một bước của 24 bit là $\qty{2}{V}/2^{24} = \qty{0.12}{\mu V}$, và $C = k_\mathrm{B}T/(\qty{0.12}{\mu V})^2 = \qty{0.28}{\mu F}$. Một tụ điện trên vi mạch chỉ cỡ vài picôfara, nhỏ hơn hàng nghìn lần. Các bit cuối của một bộ chuyển đổi như thế chứa nhiễu, dù số bit là bao nhiêu. Thay vào đó, một bộ chuyển đổi 24 bit lấy trung bình nhiều mẫu cho mỗi con số.
+(d) Một bước của 24 bit là $\qty{2}{V}/2^{24} = \qty{0.12}{\mu V}$, và $C = k_\mathrm{B}T/(\qty{0.12}{\mu V})^2 = \qty{0.28}{\mu F}$. Một tụ điện trên vi mạch chỉ cỡ vài picôfara, chỉ bằng khoảng một phần một trăm nghìn. Các bit cuối của một bộ chuyển đổi như thế chứa nhiễu, dù số bit là bao nhiêu. Thay vào đó, một bộ chuyển đổi 24 bit lấy trung bình nhiều mẫu cho mỗi con số.
 :::
 
 ::: answer exr:nse-average-band
@@ -190,7 +190,7 @@ Một phép lấy trung bình trong $\qty{1}{ms}$ có băng thông nhiễu $\qty
 
 (b) Một vết nhiễu cao cỡ $6\sigma$, nên từ đỉnh xuống đáy là $6 \times \qty{153}{nV} = \qty{0.9}{\mu V}$.
 
-(c) Phần $1/f$ giờ có $\ln 10^4$ thay cho $\ln 100$, gấp đôi bình phương trung bình, và cho $\qty{215}{nV}$. Phần trắng hầu như không đổi. Tổng là $\qty{215}{nV}$: một bản ghi dài hơn một trăm lần thì nhiễu hơn 41 %.
+(c) Phần $1/f$ giờ có $\ln 10^4$ thay cho $\ln 100$, gấp đôi bình phương trung bình, và cho $\qty{215}{nV}$. Phần trắng hầu như không đổi. Tổng là $\qty{215}{nV}$: một bản ghi dài gấp một trăm lần thì nhiễu hơn 41 %.
 :::
 
 ::: answer exr:nse-hum-loop
@@ -202,5 +202,5 @@ Một phép lấy trung bình trong $\qty{1}{ms}$ có băng thông nhiễu $\qty
 
 (b) Suất điện động tỉ lệ với diện tích: $\qty{1}{cm^2}$ là một phần trăm, nên giá trị đỉnh còn $\qty{0.016}{\mu V}$.
 
-(c) Dòng điện là $2\pi fCV = 2\pi \times \qty{50}{Hz} \times \qty{0.1}{pF} \times \qty{230}{V} = \qty{7.2}{nA}$, và vào $\qty{1}{MΩ}$ nó cho $\qty{7.2}{mV}$. Xoắn dây không giúp gì, vì đường này không cần vòng nào. Một màn chắn hoặc một trở kháng thấp hơn thì giúp được.
+(c) Dòng điện là $2\pi fCV = 2\pi \times \qty{50}{Hz} \times \qty{0.1}{pF} \times \qty{230}{V} = \qty{7.2}{nA}$, và vào $\qty{1}{MΩ}$ nó cho $\qty{7.2}{mV}$. Xoắn dây không giúp gì, vì đường này không cần vòng nào. Một màn chắn hoặc một tổng trở thấp hơn thì giúp được.
 :::

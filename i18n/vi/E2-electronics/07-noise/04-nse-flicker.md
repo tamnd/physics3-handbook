@@ -1,7 +1,7 @@
 ---
 title: Nhiễu $1/f$ và can nhiễu
 source: content/E2-electronics/07-noise/04-nse-flicker.md
-source_hash: "120e7b54"
+source_hash: "0cebfa9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,13 +46,13 @@ Một phổ của nhiễu ở đầu vào của một card âm thanh, mô phỏn
 
 Điều thứ hai trong một phổ thật là một tập các vạch hẹp ở $\qty{50}{Hz}$ và các bội số của nó, như trên @fig:nse-hum. Đó là *tiếng ù*, bắt được từ dây điện lưới quanh mạch. Theo nghĩa chặt, nó không phải nhiễu: nó là một tín hiệu từ bên ngoài, ở những tần số bạn biết trước. Hai vạch tiếng ù từ cùng một nguồn không độc lập, và chúng không cộng theo căn bậc hai của tổng bình phương.
 
-Làm sao phân biệt một vạch với nhiễu trong một phổ? Hãy đổi độ rộng của các khoảng tần số. Nhiễu trải ra trên mọi khoảng tần số, nên một khoảng rộng bằng một nửa chứa một nửa bình phương trung bình của nó. Một hàm sin $\qty{50}{Hz}$ nằm trong một khoảng tần số với trọn công suất của nó, dù độ rộng thế nào. Bạn thấy gì thì tùy loại phổ. Trong một phổ của giá trị hiệu dụng trong mỗi khoảng tần số, nền hạ xuống $\sqrt{2}$ lần còn các vạch ở nguyên chỗ. Một mật độ chia bình phương trung bình của mỗi khoảng tần số cho độ rộng của nó, như trên @fig:nse-hum. Ở đó nền đứng yên, và mỗi vạch nhô cao lên $\sqrt{2}$ lần. Đằng nào thì các vạch và nền cũng tách xa nhau, và điều đó cho bạn biết ngay cái nào là cái nào.
+Làm sao phân biệt một vạch với nhiễu trong một phổ? Hãy đổi độ rộng của các khoảng tần số. Nhiễu trải ra trên mọi khoảng tần số, nên một khoảng rộng bằng một nửa chứa một nửa bình phương trung bình của nó. Một hàm sin $\qty{50}{Hz}$ nằm trong một khoảng tần số với trọn công suất của nó, dù độ rộng thế nào. Bạn thấy gì thì tùy loại phổ. Trong một phổ của giá trị hiệu dụng trong mỗi khoảng tần số, nền chỉ còn $1/\sqrt{2}$ còn các vạch ở nguyên chỗ. Một mật độ chia bình phương trung bình của mỗi khoảng tần số cho độ rộng của nó, như trên @fig:nse-hum. Ở đó nền đứng yên, và mỗi vạch cao gấp $\sqrt{2}$ lần. Đằng nào thì các vạch và nền cũng tách xa nhau, và điều đó cho bạn biết ngay cái nào là cái nào.
 
 Tiếng ù lọt vào theo ba đường.
 
-*Ghép từ.* Dòng điện trong một dây điện lưới tạo ra một từ trường đổi chiều 50 lần mỗi giây. Một vòng dây diện tích $A$ nằm trong từ trường ấy nhận một suất điện động có giá trị đỉnh $2\pi f B A$, theo định luật Faraday. Một vòng $\qty{10}{cm^2}$ trong từ trường $\qty{1}{\mu T}$ nhận $\qty{0.31}{\mu V}$ giá trị đỉnh, tức $\qty{0.22}{\mu V}$ hiệu dụng. Con số ấy lớn khoảng 17 lần nhiễu của $\qty{10}{kΩ}$ trong một khoảng tần số $\qty{1}{Hz}$, $\qty{12.7}{nV}$ hiệu dụng. Cách chữa là một vòng nhỏ: giữ các dây của một tín hiệu sát nhau, hoặc xoắn chúng lại.
+*Ghép từ.* Dòng điện trong một dây điện lưới tạo ra một từ trường đổi chiều 50 lần mỗi giây. Một vòng dây diện tích $A$ nằm trong từ trường ấy nhận một suất điện động có giá trị đỉnh $2\pi f B A$, theo định luật Faraday. Một vòng $\qty{10}{cm^2}$ trong từ trường $\qty{1}{\mu T}$ nhận $\qty{0.31}{\mu V}$ giá trị đỉnh, tức $\qty{0.22}{\mu V}$ hiệu dụng. Con số ấy gấp khoảng 17 lần nhiễu của $\qty{10}{kΩ}$ trong một khoảng tần số $\qty{1}{Hz}$, $\qty{12.7}{nV}$ hiệu dụng. Cách chữa là một vòng nhỏ: giữ các dây của một tín hiệu sát nhau, hoặc xoắn chúng lại.
 
-*Ghép điện.* Một dây nằm gần một dây điện lưới tạo với nó một tụ điện nhỏ. Một điện dung $\qty{1}{pF}$ nối với $\qty{230}{V}$ ở $\qty{50}{Hz}$ cho qua một dòng điện $\qty{72}{nA}$. Vào một đầu vào $\qty{1}{MΩ}$, đó là $\qty{72}{mV}$, gấp hàng nghìn lần nhiễu Johnson của nó. Vào $\qty{10}{kΩ}$, nó nhỏ hơn một trăm lần. Cách chữa là một màn chắn, một tấm kim loại nối đất, hoặc một trở kháng thấp.
+*Ghép điện.* Một dây nằm gần một dây điện lưới tạo với nó một tụ điện nhỏ. Một điện dung $\qty{1}{pF}$ nối với $\qty{230}{V}$ ở $\qty{50}{Hz}$ cho qua một dòng điện $\qty{72}{nA}$. Vào một đầu vào $\qty{1}{MΩ}$, đó là $\qty{72}{mV}$, gấp hàng nghìn lần nhiễu Johnson của nó. Vào $\qty{10}{kΩ}$, nó chỉ bằng một phần trăm. Cách chữa là một màn chắn, một tấm kim loại nối đất, hoặc một tổng trở thấp.
 
 *Vòng đất.* Hai thiết bị cùng nối với dây đất của điện lưới, và cũng nối với nhau bằng một sợi cáp, khép thành một vòng. Dòng điện chạy quanh vòng, và độ sụt áp của nó dọc dây đất của cáp cộng vào tín hiệu. Cách chữa là một đường duy nhất xuống đất, hoặc một cục pin. Máy tính xách tay trong các bài thực hành của chương này chạy bằng pin vì lí do ấy.
 

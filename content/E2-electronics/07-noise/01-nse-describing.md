@@ -72,7 +72,7 @@ $$ B_\mathrm{n} = \frac{1}{|H_\mathrm{max}|^2}\int_0^\infty |H(f)|^2\,\mathrm{d}
 
 For the RC low-pass, $|H|^2 = 1/(1 + f^2/f_\mathrm{c}^2)$ and the top is 1. The integral is $f_\mathrm{c}\arctan(f/f_\mathrm{c})$ taken to infinity, which is $f_\mathrm{c}\,\pi/2$. So
 $$ B_\mathrm{n} = \frac{\pi}{2}\,f_\mathrm{c} = \frac{1}{4RC} . $$ {#eq:nse-rc-bandwidth}
-@fig:nse-bandwidth shows it for $\qty{10}{kΩ}$ and $\qty{10}{nF}$: the corner is $\qty{1.59}{kHz}$, and the noise bandwidth is $\qty{2.50}{kHz}$. The tail above the corner passes as much noise as the missing part of the band below it. A filter with steeper sides has a noise bandwidth closer to its corner.
+@fig:nse-bandwidth shows it for $\qty{10}{kΩ}$ and $\qty{10}{nF}$: the corner is $\qty{1.59}{kHz}$, and the noise bandwidth is $\qty{2.50}{kHz}$. The tail above $\qty{2.50}{kHz}$ passes as much noise as the filter loses below it. A filter with steeper sides has a noise bandwidth closer to its corner.
 
 ## Signal and noise
 
@@ -91,7 +91,7 @@ A ratio of 1, or 0 dB, is roughly where a signal can still be found. So the smal
 $$ \mathrm{SNR} = \left(\frac{0.707}{1.80}\right)^2 = 0.154 , $$
 or $-8.1$ dB. The sine is lost in the noise. In $\qty{10}{Hz}$ the noise is $\qty{40.2}{nV}$, and the ratio is $(0.707/0.0402)^2 = 309$, or $+24.9$ dB.
 
-*Check.* The band shrank 2000 times, so the ratio of the powers grew 2000 times: $0.154 \times 2000 = 309$. A narrow band costs time, though. A filter of $\qty{10}{Hz}$ needs about a tenth of a second to settle, and its output must be averaged for some seconds.
+*Check.* The band shrank to 1/2000, so the ratio of the powers grew 2000 times: $0.154 \times 2000 = 309$. A narrow band costs time, though. A filter of $\qty{10}{Hz}$ needs about a tenth of a second to settle, and its output must be averaged for some seconds.
 :::
 
 ## The spectrum on a computer

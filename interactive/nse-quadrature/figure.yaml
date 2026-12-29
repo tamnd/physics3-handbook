@@ -49,7 +49,7 @@ readout:
 say:
   indep:
     en: "The two noises are independent, so they add in quadrature: {s} µV, less than the {l} µV of the two rms values added. The larger noise sets most of the sum."
-    vi: "Hai nhiễu độc lập nên chúng cộng theo bình phương: {s} µV, nhỏ hơn {l} µV khi cộng thẳng hai giá trị hiệu dụng. Nhiễu lớn hơn quyết định phần lớn tổng."
+    vi: "Hai nhiễu độc lập nên chúng cộng bình phương: {s} µV, nhỏ hơn {l} µV khi cộng thẳng hai giá trị hiệu dụng. Nhiễu lớn hơn quyết định phần lớn tổng."
   part:
     en: "Part of the second noise copies the first, so the sum, {s} µV, lies between the {q} µV of independent noises and the {l} µV of added voltages."
     vi: "Một phần của nhiễu thứ hai chép lại nhiễu thứ nhất, nên tổng {s} µV nằm giữa {q} µV của hai nhiễu độc lập và {l} µV khi cộng như hiệu điện thế."

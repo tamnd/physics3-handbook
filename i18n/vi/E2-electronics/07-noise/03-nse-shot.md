@@ -34,7 +34,7 @@ Bên cạnh chính dòng điện, nó lớn cỡ nào? Nhiễu tăng theo căn b
 
 *Lời giải.* Theo @eq:nse-shot,
 $$ \sqrt{S_I} = \sqrt{2 \times \qty{1.602e-19}{C} \times \qty{1.0e-6}{A}} = \qty{0.566}{pA/Hz^{1/2}} , $$
-và trong $\qty{20}{kHz}$ nó cho $\qty{0.566}{pA/Hz^{1/2}} \times 141 = \qty{80}{pA}$ hiệu dụng. Điện trở đưa nó ra thành $\qty{80}{\mu V}$. Dòng nhiễu của điện trở là $\sqrt{4k_\mathrm{B}T/R} = \qty{0.127}{pA/Hz^{1/2}}$, cho $\qty{18}{\mu V}$ ở đầu ra. Nhiễu bắn lớn hơn 4,4 lần về giá trị hiệu dụng.
+và trong $\qty{20}{kHz}$ nó cho $\qty{0.566}{pA/Hz^{1/2}} \times 141 = \qty{80}{pA}$ hiệu dụng. Điện trở đưa nó ra thành $\qty{80}{\mu V}$. Dòng nhiễu của điện trở là $\sqrt{4k_\mathrm{B}T/R} = \qty{0.127}{pA/Hz^{1/2}}$, cho $\qty{18}{\mu V}$ ở đầu ra. Nhiễu bắn gấp 4,4 lần nhiễu của điện trở, tính theo giá trị hiệu dụng.
 
 *Kiểm tra.* Tỉ số của các bình phương trung bình là $2eIR/(4k_\mathrm{B}T) = 19{,}8$, và $\sqrt{19{,}8} = 4{,}4$. Đầu ra có $\qty{1.0}{V}$ tín hiệu với tổng cộng $\qty{82}{\mu V}$ nhiễu, một tỉ số tín hiệu trên nhiễu $82$ dB.
 :::

@@ -71,7 +71,7 @@ phbFigure("nse-quadrature", (function () {
         var y0 = ROWS[i];
         out.push(ln("ref", X0, y0, X1, y0), trace(row[3], row[0], y0, full));
         out.push(tx(i === 2 ? "lab a" : "lab", X0, y0 - HALF - 4, row[1], "start"));
-        out.push(tx(i === 2 ? "lab a" : "lab", X1, y0 - HALF - 4, t.num(row[2], 2) + " µV rms", "end"));
+        out.push(tx(i === 2 ? "lab a" : "lab", X1, y0 - HALF - 4, t.num(row[2], 2) + (vi ? " µV hiệu dụng" : " µV rms"), "end"));
       });
       out.push(ln("axis", X0, H - 22, X1 + 6, H - 22));
       for (k = 0; k <= 2; k++) {

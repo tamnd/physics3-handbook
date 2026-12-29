@@ -113,7 +113,7 @@ phbFigure("nse-averaging", (function () {
       out.push(ln("alt", X0, YB(S0 / 1e-16), X1, YB(S0 / 1e-16)));
       var seg = v.m === 1 ? (vi ? "1 đoạn" : "1 segment") : t.num(v.m, 0) + (vi ? " đoạn" : " segments");
       out.push(tx("lab", X1, YB1 - 36, seg + (vi ? " × " : " of ") + t.num(n, 0) + (vi ? " mẫu" : " samples"), "end"));
-      out.push(tx("lab a", X1, YB1 - 20, (vi ? "độ tản " : "scatter ") + t.num(scat, 0) + " %", "end"));
+      out.push(tx("lab a", X1, YB1 - 20, (vi ? "độ tản mát " : "scatter ") + t.num(scat, 0) + " %", "end"));
       return out.join("");
     },
   };

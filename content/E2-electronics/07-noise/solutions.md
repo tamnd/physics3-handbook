@@ -32,7 +32,7 @@ title: Solutions
 ::: answer chk:nse-flicker
 1. By @eq:nse-flicker, $\qty{10}{nV/Hz^{1/2}} \times \sqrt{11} = \qty{33}{nV/Hz^{1/2}}$ at $\qty{1}{Hz}$, and $\qty{10}{nV/Hz^{1/2}} \times \sqrt{1.01} = \qty{10.05}{nV/Hz^{1/2}}$ at $\qty{1}{kHz}$.
 2. It stays the same. A mean over a time $T$ cuts what changes faster than about $1/T$, and the comparison of neighbouring means cuts what changes far more slowly. That band has a fixed ratio of edges, so it holds the same share of $1/f$ noise for $\qty{10}{s}$ and for $\qty{100}{s}$. What grows is the spread of the values within the longer record.
-3. Hum. A noise in each bin would fall to half its mean square, and its root by $\sqrt{2}$.
+3. Hum. A noise in each bin would fall to half its mean square, and its root to $1/\sqrt{2}$.
 :::
 
 
@@ -71,7 +71,7 @@ title: Solutions
 
 (b) Bins of $\qty{1}{Hz}$ need segments of $\qty{1}{s}$. The same 2500 segments then last $\qty{2500}{s}$, about 42 minutes.
 
-(c) A segment of length $1/\delta f$ gives bins of width $\delta f$. A record of length $T$ holds $M = T\,\delta f$ of them, and the scatter is $1/\sqrt{M} = 1/\sqrt{T\,\delta f}$. A bin ten times narrower needs a record ten times longer for the same scatter.
+(c) A segment of length $1/\delta f$ gives bins of width $\delta f$. A record of length $T$ holds $M = T\,\delta f$ of them, and the scatter is $1/\sqrt{M} = 1/\sqrt{T\,\delta f}$. A bin a tenth as wide needs a record ten times longer for the same scatter.
 :::
 
 ::: answer exr:nse-snr-band
@@ -81,7 +81,7 @@ title: Solutions
 ::: solution exr:nse-snr-band
 (a) The sine has $\qty{10}{\mu V}/\sqrt{2} = \qty{7.07}{\mu V}$ rms. The noise in $\qty{20}{kHz}$ is $\qty{50}{nV/Hz^{1/2}} \times 141 = \qty{7.07}{\mu V}$. The ratio of the mean squares is 1, or 0 dB.
 
-(b) A ratio of 100 needs a noise ten times smaller, $\qty{0.707}{\mu V}$. That is $\qty{50}{nV/Hz^{1/2}} \times \sqrt{\Delta f}$ for $\Delta f = (0.707/0.050)^2 = \qty{200}{Hz}$, a band a hundred times narrower.
+(b) A ratio of 100 needs a noise a tenth as large, $\qty{0.707}{\mu V}$. That is $\qty{50}{nV/Hz^{1/2}} \times \sqrt{\Delta f}$ for $\Delta f = (0.707/0.050)^2 = \qty{200}{Hz}$, a band a hundredth as wide.
 :::
 
 ::: answer exr:nse-ice
@@ -106,7 +106,7 @@ title: Solutions
 (b) The mean squares add:
 $$ \frac{4k_\mathrm{B}T\,R_1R_2^2 + 4k_\mathrm{B}T\,R_2R_1^2}{(R_1 + R_2)^2} = \frac{4k_\mathrm{B}T\,R_1R_2(R_2 + R_1)}{(R_1 + R_2)^2} = 4k_\mathrm{B}T\,\frac{R_1R_2}{R_1 + R_2} . $$
 
-(c) $\sqrt{1.16^2 + 3.66^2} = \qty{3.84}{nV/Hz^{1/2}}$, the noise of $\qty{909}{Ω}$. Most comes from $R_2$, since the divider shrinks the noise of $R_1$ eleven times. Only the resistance seen from the output counts.
+(c) $\sqrt{1.16^2 + 3.66^2} = \qty{3.84}{nV/Hz^{1/2}}$, the noise of $\qty{909}{Ω}$. Most comes from $R_2$, since the divider shrinks the noise of $R_1$ to 1/11. Only the resistance seen from the output counts.
 :::
 
 ::: answer exr:nse-receiver
@@ -132,7 +132,7 @@ $$ \frac{4k_\mathrm{B}T\,R_1R_2^2 + 4k_\mathrm{B}T\,R_2R_1^2}{(R_1 + R_2)^2} = \
 
 (c) A quarter step is $\qty{7.6}{\mu V}$, so $C = k_\mathrm{B}T/(\qty{7.6}{\mu V})^2 = \qty{70}{pF}$.
 
-(d) A step of 24 bits is $\qty{2}{V}/2^{24} = \qty{0.12}{\mu V}$, and $C = k_\mathrm{B}T/(\qty{0.12}{\mu V})^2 = \qty{0.28}{\mu F}$. A capacitor on a chip holds some picofarads, thousands of times less. The last bits of such a converter hold noise, whatever their number. A converter of 24 bits averages many samples for each number instead.
+(d) A step of 24 bits is $\qty{2}{V}/2^{24} = \qty{0.12}{\mu V}$, and $C = k_\mathrm{B}T/(\qty{0.12}{\mu V})^2 = \qty{0.28}{\mu F}$. A capacitor on a chip holds some picofarads, about a hundred-thousandth of that. The last bits of such a converter hold noise, whatever their number. A converter of 24 bits averages many samples for each number instead.
 :::
 
 ::: answer exr:nse-average-band

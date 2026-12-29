@@ -26,7 +26,7 @@ readout:
   - key: bin
     label:
       en: "Width of each bin"
-      vi: "Độ rộng mỗi khoảng tần"
+      vi: "Độ rộng mỗi khoảng tần số"
     unit: "Hz"
     digits: 2
   - key: rec
@@ -44,10 +44,10 @@ readout:
 say:
   one:
     en: "One segment: each bin scatters by about its own size. A longer segment gives narrower bins, {bin} Hz wide, but not steadier ones."
-    vi: "Một đoạn: mỗi khoảng tần tản ra cỡ chính độ lớn của nó. Đoạn dài hơn cho khoảng tần hẹp hơn, rộng {bin} Hz, nhưng không ổn định hơn."
+    vi: "Một đoạn: mỗi khoảng tần số tản mát cỡ chính độ lớn của nó. Đoạn dài hơn cho khoảng tần số hẹp hơn, rộng {bin} Hz, nhưng không ổn định hơn."
   some:
     en: "The mean of {m} segments, a record of {rec} s: the bins scatter by about {sc} %. Four times as many segments halve the scatter."
-    vi: "Trung bình của {m} đoạn, một bản ghi dài {rec} s: các khoảng tần tản ra cỡ {sc} %. Gấp bốn lần số đoạn thì độ tản giảm một nửa."
+    vi: "Trung bình của {m} đoạn, một bản ghi dài {rec} s: các khoảng tần số tản mát cỡ {sc} %. Gấp bốn lần số đoạn thì độ tản mát giảm một nửa."
   many:
     en: "The mean of {m} segments lies close to the true density, within about {sc} %. A longer record buys a steadier spectrum."
     vi: "Trung bình của {m} đoạn nằm sát mật độ thật, lệch cỡ {sc} %. Bản ghi dài hơn cho phổ ổn định hơn."

@@ -120,7 +120,7 @@ phbFigure("nse-johnson", (function () {
       }
       out.push('<polyline class="path" fill="none" points="' + pts.join(" ") + '"/>');
       out.push(tx("lab", X0 + 4, YA - HA - 10, it("v") + " (µV), " + (vi ? "5 ms đầu" : "the first 5 ms"), "start"));
-      out.push(tx("lab a", X1, YA - HA - 10, t.num(m.u, sig(m.u)) + " µV rms", "end"));
+      out.push(tx("lab a", X1, YA - HA - 10, t.num(m.u, sig(m.u)) + (vi ? " µV hiệu dụng" : " µV rms"), "end"));
       // (b) the root of the spectral density in nV/sqrt Hz against f from 0 to 24 kHz
       var fb = nice(1.6 * m.e), db = dg(fb / 2);
       function XB(fr) { return X0 + (X1 - X0) * fr / 24000; }
