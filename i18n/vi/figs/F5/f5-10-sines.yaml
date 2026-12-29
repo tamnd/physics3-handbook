@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-10-sines.py in Vietnamese.
+'(a)~the function and its 8 samples': '(a)~hàm và 8 mẫu của nó'
+'real part': 'phần thực'
+'imaginary part': 'phần ảo'
+'(b)~the transform': '(b)~phép biến đổi'
+'Two plots side by side. Left, x from -2 to 4 against t from 0 to 1 s. A smooth curve starts at 3, rises a little, falls to about -1.5 near t = 0.4, rises to about 1.4 near t = 0.85 and returns toward 3. Eight dots on the curve mark the samples at t = 0, 1/8, ..., 7/8. Right, stems for the eight bins, labelled by frequency 0, 1, 2, 3, 4, -3, -2, -1 Hz. Accent stems of height 8 stand at 0, 1 and -1 Hz. Black stems reach -4 at 2 Hz and +4 at -2 Hz. All other stems are zero.': 'Hai đồ thị đặt cạnh nhau. Bên trái, x từ -2 đến 4 theo t từ 0 đến 1 s. Một đường cong trơn bắt đầu ở 3, tăng lên một chút, giảm xuống khoảng -1,5 gần t = 0,4, tăng lên khoảng 1,4 gần t = 0,85 và quay về phía 3. Tám chấm trên đường cong đánh dấu các mẫu ở t = 0, 1/8, ..., 7/8. Bên phải, các thanh đứng cho tám ô, ghi theo tần số 0, 1, 2, 3, 4, -3, -2, -1 Hz. Các thanh màu nhấn cao 8 đứng ở 0, 1 và -1 Hz. Các thanh màu đen tới -4 ở 2 Hz và +4 ở -2 Hz. Mọi thanh khác bằng không.'
