@@ -268,3 +268,17 @@ assert all(u == n for _, u, n in LAB if abs(u) >= LAB_CUT)
 assert round(FIT_RULE["T"], 3) == 16.594 and round(FIT_RULE["sT"], 3) == 0.046 and round(FIT_RULE["R"], 2) == 12.03
 assert round(FIT_NAMED["T"], 3) == 16.626 and round(FIT_NAMED["sT"], 3) == 0.024
 assert round(FIT_HZ27["T"], 3) == 16.598 and round(FIT_HZ27["R"], 2) == 13.18 and round(D27, 2) == 44.95
+
+
+# ---------------------------------------------------------------------------------------------- Marius
+# data/F7/marius-1614/extract: Marius's periods (E1v) and largest distances in minutes (B4v), the modern periods and
+# mean distances from JPL Horizons, the fit of the third law, and the latitudes of 1610 to 1614 (Section 4).
+M14 = _read(os.path.join(DATA, "F7", "marius-1614", "extract", "marius-1614.csv"))
+M14_FIT = {r["quantity"]: float(r["value"]) for r in _read(os.path.join(DATA, "F7", "marius-1614", "extract",
+                                                                         "third-law-fit.csv"))}
+M14_PTS = [(float(r["marius_largest_distance_arcmin"]), float(r["marius_period_day"])) for r in M14]
+M14_MODERN = [(float(r["horizons_mean_distance_diameters"]), float(r["horizons_sidereal_period_day"])) for r in M14]
+M14_LAT = _read(os.path.join(DATA, "F7", "marius-1614", "extract", "latitudes-1610-1614.csv"))
+
+assert [a for a, _ in M14_PTS] == [3, 5, 8, 13] and round(M14_FIT["marius_k"], 3) == 1.615
+assert round(M14_FIT["horizons_k"], 4) == 1.5001 and len(M14_LAT) == 186

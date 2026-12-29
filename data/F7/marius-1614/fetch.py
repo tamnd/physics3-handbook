@@ -1,5 +1,5 @@
 """The periods and the largest distances of the four moons of Jupiter by Simon Marius (1614), with those of Galileo
-(1612) and of Kepler (1621) and the modern periods from JPL Horizons: the data of F7 Chapter 2, Section 4.
+(1612) and of Kepler (1620) and the modern periods from JPL Horizons: the data of F7 Chapter 2, Section 4.
 
 Source. Simon Marius, Mundus Iovialis anno M.DC.IX detectus ope perspicilli Belgici (Nuremberg: Lauer, 1614). The
 book is in the public domain; the scan of the Biblioteca Nazionale Centrale di Firenze is
@@ -19,7 +19,7 @@ images, not from the OCR.
 
 Galileo, Discorso intorno alle cose che stanno in su l'acqua (Florence, 1612), in Le Opere di Galileo Galilei,
 Edizione Nazionale, edited by A. Favaro, volume IV (Florence: Barbera, 1894), pages 63 to 64: the periods found in
-April 1611. Kepler, Epitome astronomiae Copernicanae, Book IV (1621), in Joannis Kepleri astronomi opera omnia,
+April 1611. Kepler, Epitome astronomiae Copernicanae, Book IV (1620), in Joannis Kepleri astronomi opera omnia,
 edited by C. Frisch, volume VI (Frankfurt and Erlangen: Heyder and Zimmer, 1866), page 361: Marius's distances and
 periods as Kepler quotes them.
 
@@ -43,6 +43,12 @@ ecliptic, and the latitude of the Earth seen from Jupiter, above the plane of th
 The plane of an orbit is fitted over 33 days about each date. Io and Europa go more than half a turn in a day, so
 daily positions do not give their planes.
 
+Witnesses. Martin Horky looked at Jupiter with Galileo's telescope at Bologna on the evening of 25 April 1610
+(Favaro III pp. 140 to 141), and Kepler saw the moons at Prague before dawn on 1 September 1610 (Frisch II p. 511).
+For each night the program takes the observer table of Horizons, one row an hour, seen from the centre of the Earth:
+the offsets of the four moons from Jupiter (quantity 6) and the diameter, distance and elongation of Jupiter
+(quantities 13, 20 and 23).
+
 Run: python fetch.py  (standard library only). The answers of Horizons are kept in $XDG_CACHE_HOME/physics3/marius-1614.
 """
 import csv
@@ -56,6 +62,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "extract", "marius-1614.csv")
 OUT_FIT = os.path.join(HERE, "extract", "third-law-fit.csv")
 OUT_LAT = os.path.join(HERE, "extract", "latitudes-1610-1614.csv")
+OUT_WIT = os.path.join(HERE, "extract", "witnesses-1610.csv")
+NIGHTS = [("bologna", "1610-04-25 18:00", "1610-04-25 21:00"), ("prague", "1610-09-01 01:00", "1610-09-01 04:00")]
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "marius-1614")
 API = "https://ssd.jpl.nasa.gov/api/horizons.api"
 T_JUPITER = 4332.589          # days, sidereal period of Jupiter, Horizons body data of 599
@@ -104,6 +112,25 @@ def query(code: str) -> str:
         with urllib.request.urlopen(req, timeout=600) as r, open(path, "w", encoding="utf-8") as f:
             f.write(r.read().decode())
     return open(path, encoding="utf-8").read()
+
+
+def observer(night: tuple[str, str, str], code: str, quantities: str) -> list[list[str]]:
+    """One row an hour of the observer table of Horizons, seen from the centre of the Earth, for one of the NIGHTS
+    (Gregorian dates, UT), from the cache when it is there."""
+    place, start, stop = night
+    path = os.path.join(RAW, f"{place}-{code}.txt")
+    if not os.path.exists(path):
+        params = {"format": "text", "COMMAND": f"'{code}'", "CENTER": "'500@399'", "EPHEM_TYPE": "'OBSERVER'",
+                  "START_TIME": f"'{start}'", "STOP_TIME": f"'{stop}'", "STEP_SIZE": "'1 h'",
+                  "QUANTITIES": f"'{quantities}'", "CAL_TYPE": "'GREGORIAN'", "CSV_FORMAT": "'YES'",
+                  "OBJ_DATA": "'NO'"}
+        url = API + "?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
+        with urllib.request.urlopen(req, timeout=600) as r, open(path, "w", encoding="utf-8") as f:
+            f.write(r.read().decode())
+    text = open(path, encoding="utf-8").read()
+    return [[c.strip() for c in ln.split(",")] for ln in
+            text.split("$$SOE")[1].split("$$EOE")[0].strip().splitlines()]
 
 
 def vectors(code: str) -> list[tuple[float, float, float, float]]:
@@ -237,10 +264,10 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", newline="") as f:
         f.write("# Marius, Mundus Iovialis (1614), E1v and B4v; Galileo, Discorso (1612), Favaro IV pp. 63-64; Kepler, "
-                "Epitome IV (1621), Frisch VI p. 361; JPL Horizons JUP365, 1609-1618; by data/F7/marius-1614/fetch.py\n")
+                "Epitome IV (1620), Frisch VI p. 361; JPL Horizons JUP365, 1609-1618; by data/F7/marius-1614/fetch.py\n")
         wr = csv.writer(f, lineterminator="\n")
         wr.writerow(["moon", "name", "marius_period", "marius_period_day", "marius_daily_motion_deg",
-                     "marius_largest_distance_arcmin", "galileo_1612_period_day", "kepler_1621_period_day",
+                     "marius_largest_distance_arcmin", "galileo_1612_period_day", "kepler_1620_period_day",
                      "horizons_sidereal_period_day", "horizons_synodic_period_day", "marius_minus_synodic_min",
                      "horizons_mean_distance_km", "horizons_mean_distance_diameters"])
         wr.writerows(rows)
@@ -262,8 +289,28 @@ def main():
             wr.writerow([calendar(jd), f"{bj:.3f}", f"{bg:.3f}", f"{bc:.3f}"])
     for jd, bj, bg, bc in lat[::9]:
         print(f"{calendar(jd)}  Jupiter {bj:+.3f}  Earth above Ganymede {bg:+.3f}, Callisto {bc:+.3f}")
+    with open(OUT_WIT, "w", newline="") as f:
+        f.write("# JPL Horizons, geocentric: the moons east of Jupiter (x) and north (y) in seconds of arc, and the "
+                "diameter, distance and elongation of Jupiter, on the nights of Horky at Bologna (25 April 1610) and "
+                "of Kepler at Prague (1 September 1610); by data/F7/marius-1614/fetch.py\n")
+        wr = csv.writer(f, lineterminator="\n")
+        wr.writerow(["night", "date_ut", "body", "x_arcsec", "y_arcsec", "diam_arcsec", "delta_au", "elongation_deg"])
+        for night in NIGHTS:
+            jup = observer(night, "599", "13,20,23")
+            moons = {name: observer(night, code, "6") for name, code, _ in MOONS}
+            for k, row in enumerate(jup):
+                date = row[0]
+                vals = [v for v in row[1:] if v not in ("", "*", "m", "N", "C", "A")]
+                wr.writerow([night[0], date, "Jupiter", "", "", vals[0], vals[1], vals[3]])
+                print(f"{date}: Jupiter {vals[0]} arcsec, {vals[1]} au, {vals[3]} {vals[4]} from the Sun", end=";")
+                for name, _, _ in MOONS:
+                    r = [v for v in moons[name][k][1:] if v not in ("", "*", "m", "N", "C", "A")]
+                    assert moons[name][k][0] == date
+                    wr.writerow([night[0], date, name, r[0], r[1], "", "", ""])
+                    print(f" {name} {float(r[0]) / 60:+.2f}'", end="")
+                print()
     with open(os.path.join(HERE, "SHA256SUMS"), "w") as f:
-        for p in (OUT, OUT_FIT, OUT_LAT):
+        for p in (OUT, OUT_FIT, OUT_LAT, OUT_WIT):
             f.write(f"{hashlib.sha256(open(p, 'rb').read()).hexdigest()}  extract/{os.path.basename(p)}\n")
 
 

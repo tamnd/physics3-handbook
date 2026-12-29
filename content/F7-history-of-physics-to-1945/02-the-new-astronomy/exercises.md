@@ -85,3 +85,45 @@ Write the sum of squares of the fit of @eq:nas-elongation as $S(A, B, T) = \sum_
 ::: exercise exr:nas-callisto-radius (Callisto's swing in minutes) {level=2 kind=computation}
 Callisto's orbit has a radius of 1 882 700 km [@jplsatelem2026]. On 31 January 1610 Jupiter was 4.5641 au from the Earth, with a diameter of 43.195″ [@horizons2026]. Take 1 au as 149 597 870.7 km. (a) Find Callisto's largest distance from Jupiter that night in minutes of arc. (b) Write it in diameters of Jupiter. (c) What orbit radius would Galileo's amplitude of 11.97′ give, with the same distance of Jupiter? (d) From 7 January to 2 March the distance of Jupiter grew from 4.275 au to 5.030 au [@horizons2026]. By what fraction did Callisto's swing shrink?
 :::
+
+## Marius, the dispute and the names
+
+::: exercise exr:nas-calendars (Two calendars) {level=1 kind=computation}
+In 1610 the Gregorian calendar ran ten days ahead of the Julian one (@sec:nas-marius). (a) Marius's first night was 29 December 1609 in the Julian calendar. Give the Gregorian date. (b) Galileo's first night was 7 January 1610 in the Gregorian calendar. Give the Julian date. (c) Kepler dates his first sight of a moon to the morning of 30 August 1610 "new style" [@kepler1859, p. 510]. Give the date in the old style that many of his Protestant readers still used.
+:::
+
+::: exercise exr:nas-synodic-io (The synodic period of Io) {level=1 kind=computation}
+The sidereal periods of Io and Callisto are $\qty{1.769138}{d}$ and $\qty{16.689003}{d}$, and Jupiter's period is $\qty{4332.589}{d}$ [@horizons2026]. (a) Use @eq:nas-synodic-moon to find the synodic period of each moon. (b) By how many minutes does each synodic period exceed the sidereal one? (c) Marius's period of Io is within 0.1 minute of the synodic period (@tbl:nas-marius). Could he have told the two periods of Io apart? Could he for Callisto?
+:::
+
+::: exercise exr:nas-modern-law (The third law from two modern moons) {level=2 kind=data}
+The mean distances of Io and Callisto from Jupiter are 421 769 km and 1 882 799 km, and their sidereal periods are $\qty{1.769138}{d}$ and $\qty{16.689003}{d}$ [@horizons2026]. (a) Find $k$ in @eq:nas-third-law from these two moons. (b) Predict the period of Callisto from that of Io with $k = 3/2$, and give the difference in minutes. (c) Compare the spread of your $k$ about $3/2$ with that of @ex:nas-two-moons. What made the difference?
+:::
+
+::: exercise exr:nas-lean (How far the moons lean) {level=2 kind=estimation}
+In January 1610 the Earth stood $1.99°$ north of the plane of Callisto's orbit and $2.69°$ north of that of Ganymede. In February 1614 it stood $2.67°$ south of Callisto's plane [@horizons2026]. Take Callisto's orbit as 13.17 diameters of Jupiter and Ganymede's as 7.49. (a) When a moon passes in front of or behind Jupiter, how far does it stand north or south of the line through Jupiter, in diameters of Jupiter, for each case? (b) Turn the first answer into seconds of arc with a diameter of $\qty{43.2}{″}$. (c) Why does the lean change sign between 1610 and 1614, and why did that undo Galileo's argument of @sec:nas-marius?
+:::
+
+## The first readers
+
+::: exercise exr:nas-thirty-times (Nearer and larger) {level=1 kind=computation}
+Galileo's first telescope made things "three times nearer and nine times larger", his second "more than sixty times larger", and his best "nearly a thousand times larger, and more than thirty times nearer" [@galilei1892, p. 61], our translation. (a) Show that each pair of numbers for the first and the last instrument is one claim. (b) How many times nearer did the second make things? (c) In January 1610 Jupiter was $\qty{43.2}{″}$ across. How large did it look in the best telescope? Compare it with the Moon, about 31′ across to the naked eye.
+:::
+
+::: exercise exr:nas-horky-night (Horky's spots) {level=2 kind=data}
+At 19 h UT on 25 April 1610 Jupiter was $\qty{33.9}{″}$ across. Io was 84″ east of it, and Callisto 332″ west. From 18 h to 21 h Io's distance east fell from 91″ to 65″ [@horizons2026] (data set `marius-1614`). (a) Write the distances of Io and Callisto at 19 h in diameters of Jupiter. (b) How fast did Io move, in seconds of arc an hour, and towards which side? (c) Io's largest distance that night was 100″, and it gains $203.4°$ of its circle a day, Marius's daily motion (data set `marius-1614`). Take its distance east as $100'' \cos\varphi$. Find $\varphi$ at 19 h and Io's place 24 h later. What would Horky have seen the next evening if the spots were moons, and what if they were reflections?
+:::
+
+::: exercise exr:nas-chalk (Drawings out of sight) {level=1 kind=context}
+Kepler and Ursinus each drew what they saw in chalk on the wall, out of sight of the other, and then compared the drawings [@kepler1859, p. 511]. (a) Which kind of error does the rule guard against? (b) Name one error that it cannot catch, using what Kepler says about the Elector's telescope [@kepler1859, p. 510]. (c) Which later step in Kepler's report guards against that second kind?
+:::
+
+## Lab: the outer moon in binoculars
+
+::: exercise exr:nas-lab-cut (Where to put the cut) {level=2 kind=estimation}
+Ganymede swings out to 7.4 diameters of Jupiter and Callisto to 13.2 (@sec:nas-moons-lab). (a) In the simulated record every reading is the true distance times 0.913. How far out do Ganymede and Callisto then reach? Is the cut at 8 diameters safe? (b) Suppose instead that your readings came out 1.342 times too large, as Galileo's minutes did. Is the cut at 8 still safe? Give the range of cuts that would be. (c) Galileo put his cut at 9′ with a largest distance of 14′, and the lab puts it at 8 with an amplitude of 12.03. Compare the two cuts as fractions of the swing.
+:::
+
+::: exercise exr:nas-lab-line (The turning line in your record) {level=3 kind=data}
+The fit to the simulated record of @sec:nas-moons-lab gave an elongation period of $\qty{16.594}{d} \pm \qty{0.046}{d}$, and Galileo's numbers gave $\qty{16.613}{d} \pm \qty{0.159}{d}$. The period of Callisto's orbit is $\qty{16.690}{d}$ [@jplsatelem2026]. Near opposition the line from the Earth to Jupiter turns westward at a rate $\omega$, in degrees a day, so the elongation period $T$ obeys $1/T = 1/T_\mathrm{orb} + \omega/360°$. (a) Find $\omega$ from the simulated record, with its uncertainty, and say how many standard errors it lies from zero. (b) Do the same for Galileo's numbers. (c) Horizons gives $\qty{16.598}{d}$ for the weeks of the lab. What $\omega$ does that imply? (d) Does your own record, worked as in the lab, show the turning of the line?
+:::
