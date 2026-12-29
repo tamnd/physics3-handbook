@@ -22,6 +22,22 @@ title: Summary
 - With all 14 buses, elimination of $\mathsf{B}$ in float64 ends on the pivot $9.8 \times 10^{-15}$ instead of 0, raises no error, and gives $\kappa \approx 10^{17}$, above $1/\epsilon_\mathrm{m}$. A program must check $\kappa$, not only look for a zero pivot.
 - Two lines with an error band each cross in a patch. It is small when they cross at a wide angle, and long and thin when they are nearly parallel, where $\kappa$ is large.
 
+- The FIRAS spectrum of the cosmic microwave background has 43 points from 2.27 to 21.33 per cm. A black body fits it with one number, $T = 2.725$ K, and $\chi^2 = 45.1$ for 42 degrees of freedom.
+- A fit with more equations than unknowns asks for the $\mathbf{c}$ that makes $\lVert\mathsf{A}\mathbf{c} - \mathbf{y}\rVert$ smallest. With each row divided by its $\sigma_i$, the squared length is the chi-square @eq:lin-chi2.
+- The normal equations @eq:lin-normal square the condition number, @eq:lin-kappa-square. In Läuchli's matrix with $\delta = 10^{-8}$, $1 + \delta^2$ rounds to 1, and $\mathsf{A}^\mathsf{T}\mathsf{A}$ is singular before the solve begins.
+- Householder reflections @eq:lin-householder keep every length and turn $\mathsf{A}$ into $\mathsf{R}$ with $\kappa(\mathsf{R}) = \kappa(\mathsf{A})$. The smallest chi-square is $\lVert\mathbf{y}_2\rVert^2$, @eq:lin-qr-split. QR costs about twice as much as the normal equations for a tall matrix.
+- In the powers of $\nu$, $\kappa(\mathsf{R})$ grows about 40 times with each degree, to $2.6 \times 10^{18}$ at degree 12. There the normal equations give $\chi^2 = 44.05$ instead of 39.87. The gap of 4.2 is larger than the 3.84 that marks a real term.
+- The chi-square is flat near its lowest point: an error $\boldsymbol{\delta}$ of the coefficients raises it by $\lVert\mathsf{A}\boldsymbol{\delta}\rVert^2$. So up to degree 10 both methods give the exact chi-square, though the normal equations have lost 13 digits of the coefficients. QR gives the exact chi-square at every degree.
+- In the powers of $x = (\nu - 11.80)/9.53$, $\kappa(\mathsf{R})$ at degree 12 is $4.2 \times 10^4$. QR loses about $\log_{10}\kappa$ digits of the coefficients, and the normal equations about twice as many: 6.1 and 11.3 at degree 16. In the powers of $\nu$ the losses follow the $\kappa$ of the matrix with columns of equal length.
+- A carbon atom in silicon gives a line at 607 per cm, above the highest vibration of the crystal, 520.2 per cm. It is a local mode. In a chain with one light atom of mass ratio $\mu$, the shifts fall by $z = \mu/(2 - \mu)$ from atom to atom, and $\lambda_\mathrm{L} = 4/(\mu(2 - \mu))$, @eq:lin-local. For carbon-12 that is 635 per cm, 5 percent high, with the isotopes in the right order.
+- The power method multiplies by $\mathsf{A}$ again and again. The Rayleigh quotient errs by $\varepsilon^2$ times the gap @eq:lin-rayleigh. So its error shrinks by $(\lambda_2/\lambda_1)^2$ a step. That factor is 0.45 with carbon, where the method takes 47 steps. In the pure chain it is 0.9986, and the method takes 13 839 steps.
+- A test of the change per step stops with an error $1/(1 - r)$ times the change. In the pure chain that is 700 times, $3.0 \times 10^{-11}$ against a tolerance of $4 \times 10^{-14}$. The residual $\lVert\mathsf{A}\mathbf{x} - \rho\mathbf{x}\rVert$ bounds the error of a symmetric matrix at any speed.
+- Inverse iteration factors $\mathsf{A} - s\mathsf{I}$ once and finds the eigenvalue nearest the shift $s$. The shift 0 finds the slowest mode, $\lambda = 0.000959$, in 9 steps, and the shift 6 the local mode in 7, with the ratio 0.024.
+- Jacobi's rotations find every mode: those of the pure chain to $10^{-13}$ in 11 sweeps. With carbon the second eigenvalue is $\lambda_{100}$ of the pure chain, since the even modes have a node at the carbon atom. A sweep costs about $9N^3$, so Jacobi is slower than the library method by tridiagonal form and QR.
+- In the lab, the balances of current at three nodes give @eq:lin-network, a symmetric and diagonally dominant matrix with $\kappa_\infty = 4.5$. The solve loses less than one digit, so every difference comes from the inputs or the model.
+- The differences are worked out before the network is built. Resistors of 5 % may move the voltages by up to 53 to 76 mV. Resistances read to 0.1 % move them by 1.0 to 1.5 mV. A meter of 10 MΩ loads the nodes by less than 0.2 mV. Scale errors of the meter cancel in the voltages. An ammeter of 10 Ω lowers the current by 0.3 %.
+- With the simulated readings, the predictions from the nominal resistances miss by up to 8.6 mV. Those from the measured resistances miss by at most 0.9 mV. The current reads 1.078 mA against 1.080 mA predicted with the burden. The 0.2 % left is the scale errors of three ranges of the meter.
+
 ## Symbols
 
 | Symbol | Meaning | Section |
@@ -42,4 +58,20 @@ title: Summary
 | $\lVert\mathsf{A}\rVert_\infty$ | the largest row sum of sizes of $\mathsf{A}$ | @sec:lin-condition |
 | $\kappa_\infty$ | the condition number $\lVert\mathsf{A}\rVert_\infty\lVert\mathsf{A}^{-1}\rVert_\infty$ | @sec:lin-condition |
 | $\epsilon_\mathrm{m}$ | the machine epsilon of float64, $2^{-52}$ | @sec:lin-condition |
-| $\mathsf{H}$ | the Hilbert matrix, with the entries $1/(i + j - 1)$ | @sec:lin-condition |
+| $\mathsf{H}$ | the Hilbert matrix, with the entries $1/(i + j - 1)$; in @sec:lin-least-squares, a Householder reflection | @sec:lin-condition |
+| $\nu$ | the wavenumber of a point of the spectrum, per cm | @sec:lin-least-squares |
+| $\sigma_i$ | the standard uncertainty of point $i$ | @sec:lin-least-squares |
+| $\mathbf{c}$ | the coefficients of the fitted polynomial | @sec:lin-least-squares |
+| $\chi^2$ | the weighted sum of the squared residuals of a fit | @sec:lin-least-squares |
+| $\mathsf{Q}$ | the orthogonal factor of QR, the product of the reflections | @sec:lin-least-squares |
+| $\mathsf{R}$ | the upper triangular factor of QR | @sec:lin-least-squares |
+| $x$ | the shifted and scaled variable $(\nu - 11.80)/9.53$ | @sec:lin-least-squares |
+| $\mu$ | the mass of the light atom over the mass of silicon | @sec:lin-eigen |
+| $\lambda$ | an eigenvalue, the square of a frequency in units of $k/M$ | @sec:lin-eigen |
+| $u_n$ | the shift of atom $n$ in a mode | @sec:lin-eigen |
+| $z$ | the factor by which the shifts of the local mode fall from atom to atom | @sec:lin-eigen |
+| $\rho$ | the Rayleigh quotient, the estimate of an eigenvalue | @sec:lin-eigen |
+| $s$ | the shift of inverse iteration | @sec:lin-eigen |
+| $G$ | the conductance $1/R$ of a resistor | @sec:lin-network-lab |
+| $V_k$ | the voltage of node $k$ of the lab against g, for $k$ = a, b, c, d | @sec:lin-network-lab |
+| $R_\mathrm{m}$ | the input resistance of a voltmeter | @sec:lin-network-lab |

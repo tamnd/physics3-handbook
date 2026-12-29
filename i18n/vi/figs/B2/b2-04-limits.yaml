@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-04-limits.py in Vietnamese.
+'Carnot': 'Carnot'
+'endoreversible': 'thuận nghịch trong'
+'West Thurrock': 'West Thurrock'
+'designs of 2019': 'thiết kế năm 2019'
+'ultra-supercritical': 'siêu siêu tới hạn'
+'aim': 'mục tiêu'
+? 'A graph of efficiency, from 0.3 to 0.8, against the temperature of the steam in degrees Celsius, from 400 to 800. The upper curve, Carnot, rises from about 0.57 to about 0.73. The lower curve, endoreversible, rises from about 0.35 to about 0.48. Three dots between 565 and 593 °C lie between 0.36 and 0.40, just below the lower curve. A square at 620 °C and 0.45 marks ultra-supercritical plants. A short bar from 700 to 760 °C at 0.50, with an arrow up, marks the aim of over 50 percent.'
+: 'Đồ thị hiệu suất, từ 0,3 đến 0,8, theo nhiệt độ của hơi nước tính bằng độ C, từ 400 đến 800. Đường trên, Carnot, tăng từ khoảng 0,57 lên khoảng 0,73. Đường dưới, thuận nghịch trong, tăng từ khoảng 0,35 lên khoảng 0,48. Ba chấm ở khoảng 565 đến 593 °C nằm giữa 0,36 và 0,40, ngay dưới đường dưới. Một hình vuông ở 620 °C và 0,45 đánh dấu các nhà máy siêu siêu tới hạn. Một vạch ngắn từ 700 đến 760 °C ở mức 0,50, kèm mũi tên hướng lên, đánh dấu mục tiêu trên 50 phần trăm.'
