@@ -384,7 +384,7 @@ Chia cho $-2\delta$ ta được số đọc đã nêu. Điện trường tại t
 
 (b) Ở bên sườn lon quấn băng dính, @eq:bnd-cyl-insulator cho $V = -E_0x(1 + a^2/(x^2 + y^2))$. Với hai ghim tại $(\pm\delta, s)$, ở cả hai ghim $x^2 + y^2 = s^2 + \delta^2$, và hiệu thế chia cho $-2\delta$ bằng $E_0[1 + a^2/(s^2 + \delta^2)]$. Điện trường tại tâm vẫn là $E_0(1 + a^2/s^2)$, nên đầu dò đọc hơi thấp.
 
-(c) Với $s = \qty{41.5}{mm}$, điện trường tại tâm đầu dò là $1{,}7736E_0$. Cặp ghim trên trục đọc $1 + 1332/1716 = 1{,}7764$, cao hơn 0,16 %; ở bên sườn nó đọc $1 + 1332/1729 = 1{,}7708$, thấp hơn 0,16 %. Các sai khác này nhỏ hơn độ tản mát của các số đọc trong @sec:bnd-can-lab, khoảng 0,5 %.
+(c) Với $s = \qty{41.5}{mm}$, điện trường tại tâm đầu dò là $1{,}7736E_0$. Cặp ghim trên trục đọc $1 + 1332{,}25/1716 = 1{,}7764$, cao hơn 0,16 %; ở bên sườn nó đọc $1 + 1332{,}25/1728{,}5 = 1{,}7708$, thấp hơn 0,16 %. Các sai khác này nhỏ hơn độ tản mát của các số đọc trong @sec:bnd-can-lab, khoảng 0,5 %.
 
 (d) Phần sai khác vào cỡ $(a^2/s^2)(\delta^2/s^2)/(1 + a^2/s^2)$. Nó giảm còn 0,1 % tại $s = \qty{48}{mm}$, khoảng \qty{11}{mm} tính từ mặt lon. Ở gần hơn thế, cần một đầu dò có ghim ngắn hơn, hoặc một phép khớp có tính đến chiều dài của đầu dò.
 :::

@@ -380,7 +380,7 @@ Divided by $-2\delta$ it is the stated reading. The field at the centre is $E_0(
 
 (b) At the side of the taped tin, @eq:bnd-cyl-insulator gives $V = -E_0x(1 + a^2/(x^2 + y^2))$. With the pins at $(\pm\delta, s)$, $x^2 + y^2 = s^2 + \delta^2$ at both, and the difference divided by $-2\delta$ is $E_0[1 + a^2/(s^2 + \delta^2)]$. The field at the centre is again $E_0(1 + a^2/s^2)$, and the probe reads a little low.
 
-(c) With $s = \qty{41.5}{mm}$ the field at the centre is $1.7736E_0$. The pair on the axis reads $1 + 1332/1716 = 1.7764$, 0.16 % high; at the side it reads $1 + 1332/1729 = 1.7708$, 0.16 % low. These are smaller than the scatter of the readings of @sec:bnd-can-lab, about 0.5 %.
+(c) With $s = \qty{41.5}{mm}$ the field at the centre is $1.7736E_0$. The pair on the axis reads $1 + 1332.25/1716 = 1.7764$, 0.16 % high; at the side it reads $1 + 1332.25/1728.5 = 1.7708$, 0.16 % low. These are smaller than the scatter of the readings of @sec:bnd-can-lab, about 0.5 %.
 
 (d) The part is near $(a^2/s^2)(\delta^2/s^2)/(1 + a^2/s^2)$. It falls to 0.1 % at $s = \qty{48}{mm}$, about \qty{11}{mm} from the surface. Closer than that a probe with shorter pins, or a fit that takes the length of the probe into account, is needed.
 :::

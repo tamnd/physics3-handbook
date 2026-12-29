@@ -49,7 +49,7 @@ Mặt đất là một vật dẫn, và lớp không khí ở trên cao cũng v�
 ::: example ex:bnd-earth (Điện tích của Trái Đất từ 130 V/m)
 Điện trường khi trời quang ở mặt đất là $E_0 = \qty{130}{V/m}$, hướng xuống, và lớp không khí trên cao ở \qty{60}{km} có thế cỡ \qty{+250}{kV} [@rycroft2000]. Tìm điện tích của Trái Đất và điện tích trên mỗi mét vuông mặt đất. Nếu lớp không khí ở giữa không chứa điện tích thì lớp trên cao sẽ có thế bao nhiêu? Điện trường phải giảm theo độ cao thế nào để cho \qty{250}{kV}?
 
-*Ước lượng.* Điện tích trên mặt đất là $\varepsilon_0E_0$, cỡ \qty{1}{nC} trên mỗi mét vuông, trải trên diện tích $5 \times 10^{14}$ mét vuông. Một điện trường đều kéo dài tới \qty{60}{km} sẽ cho vài mêgavôn.
+*Ước lượng.* Điện tích trên mặt đất là $\varepsilon_0E_0$, cỡ \qty{1}{nC} trên mỗi mét vuông, trải trên diện tích $5 \times 10^{14}$ mét vuông. Một điện trường đều kéo dài tới \qty{60}{km} sẽ cho vài megavôn.
 
 *Lời giải.* Theo định luật Gauss, điện tích của Trái Đất là
 $$ Q = -4\pi\varepsilon_0R^2E_0 = -(\qty{4516}{C} \text{ cho mỗi V/m}) \times \qty{130}{V/m} = \qty{-5.87e5}{C} , $$
@@ -59,7 +59,7 @@ $$ H = \frac{\qty{250}{kV}}{\qty{130}{V/m}} = \qty{1.9}{km} . $$
 *Kiểm tra.* Cứ lên cao \qty{1.9}{km} thì điện trường giảm còn $1/e$ giá trị của nó, nên gần như toàn bộ \qty{250}{kV} đạt được trong \qty{6}{km} thấp nhất. Mô hình này thô, vì lên cao hơn độ dẫn điện tăng chậm hơn, nhưng nó cho đúng cỡ. Độ cao đặc trưng nhỏ so với bán kính Trái Đất, nên hình ảnh mặt phẳng của E1 dùng được.
 :::
 
-Một điện trường giảm theo độ cao cần có điện tích trong không khí. Trong phương trình Poisson cho điện trường thẳng đứng, $\mathrm{d}E_z/\mathrm{d}z = \rho/\varepsilon_0$, với $E_z = -E_0e^{-z/H}$ là điện trường hướng xuống, mật độ điện tích bằng
+Một điện trường giảm theo độ cao (@fig:bnd-earth) cần có điện tích trong không khí. Trong phương trình Poisson cho điện trường thẳng đứng, $\mathrm{d}E_z/\mathrm{d}z = \rho/\varepsilon_0$, với $E_z = -E_0e^{-z/H}$ là điện trường hướng xuống, mật độ điện tích bằng
 $$ \rho(z) = \frac{\varepsilon_0E_0}{H}\,e^{-z/H} . $$ {#eq:bnd-air-charge}
 Nó dương và nhỏ, \qty{6.0e-13}{C/m^3} ở mặt đất: trong mỗi xentimét khối, số ion dương chỉ nhiều hơn số ion âm cỡ bốn hạt. Cả cột không khí phía trên một mét vuông chứa $\varepsilon_0E_0$, bằng độ lớn điện tích trên mặt đất bên dưới nó. Nhìn từ rất cao, Trái Đất cùng lớp không khí của nó là trung hoà. Lớp không khí trên cao, ở \qty{250}{kV}, hầu như không mang phần điện tích cân bằng nào.
 

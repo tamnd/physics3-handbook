@@ -55,7 +55,7 @@ $$ H = \frac{\qty{250}{kV}}{\qty{130}{V/m}} = \qty{1.9}{km} . $$
 *Check.* The field falls to $1/e$ of its value every \qty{1.9}{km}, so nearly all of the \qty{250}{kV} is reached in the lowest \qty{6}{km}. The model is rough, since higher up the conductivity grows more slowly, but it has the right scale. The scale height is small next to the radius of the Earth, which is why the plane picture of E1 works.
 :::
 
-A field that falls with height needs charge in the air. In Poisson's equation for the vertical field, $\mathrm{d}E_z/\mathrm{d}z = \rho/\varepsilon_0$, with $E_z = -E_0e^{-z/H}$ the field pointing down, the charge density is
+A field that falls with height (@fig:bnd-earth) needs charge in the air. In Poisson's equation for the vertical field, $\mathrm{d}E_z/\mathrm{d}z = \rho/\varepsilon_0$, with $E_z = -E_0e^{-z/H}$ the field pointing down, the charge density is
 $$ \rho(z) = \frac{\varepsilon_0E_0}{H}\,e^{-z/H} . $$ {#eq:bnd-air-charge}
 It is positive and small, \qty{6.0e-13}{C/m^3} at the ground: about four more positive ions than negative ones in each cubic centimetre. The whole column above a square metre holds $\varepsilon_0E_0$, the same size as the charge on the ground under it. Seen from far above, the Earth and its air are neutral. The upper air, at \qty{250}{kV}, carries almost none of the balancing charge.
 
