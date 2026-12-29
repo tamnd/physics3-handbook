@@ -60,7 +60,7 @@ phbFigure("fbk-margin", (function () {
         out.push(ln("tick", X0 - 4, TY(k), X0, TY(k)), tx("num", X0 - 6, TY(k) + 3.5, TN[k + 2], "end"));
       }
       [-180, -135, -90].forEach(function (d) {
-        out.push(ln("tick", X0 - 4, BY(d), X0, BY(d)), tx("num", X0 - 6, BY(d) + 3.5, String(d) + "°", "end"));
+        out.push(ln("tick", X0 - 4, BY(d), X0, BY(d)), tx("num", X0 - 6, BY(d) + 3.5, t.num(d, 0) + "°", "end"));
       });
       out.push(tx("lab", X0 - 6, TY1 - 10, "|" + it("L") + "|", "start"));
       out.push(tx("lab", X0 - 6, BY1 - 10, "arg " + it("L"), "start"));
@@ -79,7 +79,10 @@ phbFigure("fbk-margin", (function () {
       out.push('<polyline class="path" points="' + pp.join(" ") + '"/>');
       // the second pole, the crossing, and the margin between the phase there and -180 degrees
       if (l2 >= -2 && l2 <= 1) {
-        out.push(ln("tick", X(l2), TY0, X(l2), TY0 - 6), tx("lab", X(l2), TY0 - 9, it("f") + sub("2", ""), "middle"));
+        // the name of f_2 beside its tick, on the side away from the line of f_x, and inside the frame at its right end
+        var right = l2 > lx && l2 < 0.8;
+        out.push(ln("tick", X(l2), TY0, X(l2), TY0 - 6),
+                 tx("lab", X(l2) + (right ? 4 : -4), TY0 - 4, it("f") + sub("2", ""), right ? "start" : "end"));
       }
       out.push(ln("line", X(lx), TY0, X(lx), TY1), ln("line", X(lx), BY0, X(lx), BY1));
       out.push(circ("dot-a", X(lx), TY(0), 3.2), circ("dot-a", X(lx), BY(m.pm - 180), 3.2));
