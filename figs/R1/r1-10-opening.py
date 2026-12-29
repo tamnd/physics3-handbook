@@ -21,6 +21,7 @@ G = 1 / math.sqrt(1 - B * B)
 L0 = 532.0
 H = 1.5
 XE = 4.5
+RD = 0.085  # the radius of a dot, in the units of the drawing
 
 
 def received(x):
@@ -67,8 +68,10 @@ def opening(c):
     for x, nm in zip(THREE, (448.9, 543.0, 637.0), strict=True):
         c.path([(x, H), (0.0, 0.0)], color="muted", width=style.CONSTR)
         c.text((x, H), f"{nm:.0f} nm", pos="above", gap=5)
+    # the coloured dots as small filled discs: a path takes a hex fill, a dot does not
     for x in XS:
-        c.point((x, H), color=colour(received(x)), r=3.0)
+        disc = [(x + RD * math.cos(2 * math.pi * k / 24), H + RD * math.sin(2 * math.pi * k / 24)) for k in range(24)]
+        c.path(disc, color=None, fill=colour(received(x)), closed=True)
     c.path([(XE + 0.45, H), (XE + 1.25, H)], color="ink", width=style.VECTOR, arrow="->")
     c.label((XE + 0.85, H), "0.2c", pos="above", gap=4)
     c.point((0.0, 0.0), color="ink", r=2.4)
