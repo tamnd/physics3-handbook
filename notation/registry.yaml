@@ -1040,6 +1040,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
         meaning: 'the distance of a pair of nuts from the axis'
+      # R1 Special Relativity, chapter 12
+      - scope: R1/12-towards-gravity
+        meaning: 'the distance of a clock from the centre of the Earth'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -7682,6 +7685,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the radius of a curved face of a lens'
+      # R1 Special Relativity, chapter 12
+      - scope: R1/12-towards-gravity
+        meaning: 'the distance of a clock on the ground from the centre of the Earth'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate

@@ -1,7 +1,7 @@
 ---
 title: Gia tốc riêng không đổi và đường hypebol
 source: content/R1-special-relativity/12-towards-gravity/01-eqv-acceleration.md
-source_hash: "03c7de9c"
+source_hash: "1805de44"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ {#eq:eqv-hyperbola}
 *Kiểm tra.* Theo quy tắc $v = gt$ của Newton, tên lửa sẽ đạt tới $0{,}9c$ sau $0{,}9 \times 0{,}9684 = 0{,}872$ năm. Theo đồng hồ của Trái Đất, tên lửa tương đối tính cần thời gian dài hơn gấp đôi. Phi hành đoàn của nó già thêm 1,43 năm, ít hơn 2,00 năm của Trái Đất.
 :::
 
-Cùng quy tắc ấy đưa một phi hành đoàn đi rất xa. Cho một tên lửa giữ $g$ trong nửa đầu của một chuyến đi dài \num{26000} năm ánh sáng tới tâm thiên hà, rồi giảm tốc với $g$ trong nửa sau. Mỗi nửa dài \num{13000} năm ánh sáng, nên $\gamma - 1 = 13\,000/0{,}9684$ và $\gamma = \num{13425}$ ở điểm giữa. Theo @der:lrt-rocket, với mỗi nửa ta có $g\tau/c = \operatorname{arcosh}\gamma = \ln(2\gamma) = 10{,}198$. Phi hành đoàn già thêm $2 \times 0{,}9684 \times 10{,}198 = 19{,}8$ năm. Trên Trái Đất, mỗi nửa kéo dài $(c/g)\gamma\beta = \num{13001}$ năm, nên ở đó chuyến đi mất \num{26002} năm.
+Cùng quy tắc ấy đưa một phi hành đoàn đi rất xa. Cho một tên lửa giữ $g$ trong nửa đầu của một chuyến đi dài \num{26000} năm ánh sáng tới tâm thiên hà, rồi giảm tốc với $g$ trong nửa sau. Mỗi nửa dài \num{13000} năm ánh sáng, nên $\gamma - 1 = 13\,000/0{,}9684$ và $\gamma = 13\,425$ ở điểm giữa. Theo @der:lrt-rocket, với mỗi nửa ta có $g\tau/c = \operatorname{arcosh}\gamma = \ln(2\gamma) = 10{,}198$. Phi hành đoàn già thêm $2 \times 0{,}9684 \times 10{,}198 = 19{,}8$ năm. Trên Trái Đất, mỗi nửa kéo dài $(c/g)\gamma\beta = 13\,001$ năm, nên ở đó chuyến đi mất \num{26002} năm.
 
 ## Chân trời
 

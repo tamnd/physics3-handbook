@@ -78,7 +78,7 @@ The world line is a hyperbola in the plane of $X$ and $ct$, the path that Chapte
 *Check.* By Newton's rule $v = gt$, the rocket would reach $0.9c$ after $0.9 \times 0.9684 = 0.872$ year. The relativistic rocket takes more than twice as long by the clock of the Earth. Its crew ages 1.43 years, less than the 2.00 years of the Earth.
 :::
 
-The same rule takes a crew far. Let a rocket keep $g$ for the first half of a trip of \num{26000} light years, to the centre of the galaxy, and slow down at $g$ for the second half. Each half takes \num{13000} light years, so $\gamma - 1 = 13\,000/0.9684$ and $\gamma = \num{13425}$ at the middle. By @der:lrt-rocket $g\tau/c = \operatorname{arcosh}\gamma = \ln(2\gamma) = 10.198$ for each half. The crew ages $2 \times 0.9684 \times 10.198 = 19.8$ years. On the Earth each half lasts $(c/g)\gamma\beta = \num{13001}$ years, so the trip takes \num{26002} years there.
+The same rule takes a crew far. Let a rocket keep $g$ for the first half of a trip of \num{26000} light years, to the centre of the galaxy, and slow down at $g$ for the second half. Each half takes \num{13000} light years, so $\gamma - 1 = 13\,000/0.9684$ and $\gamma = 13\,425$ at the middle. By @der:lrt-rocket $g\tau/c = \operatorname{arcosh}\gamma = \ln(2\gamma) = 10.198$ for each half. The crew ages $2 \times 0.9684 \times 10.198 = 19.8$ years. On the Earth each half lasts $(c/g)\gamma\beta = 13\,001$ years, so the trip takes \num{26002} years there.
 
 ## The horizon
 
