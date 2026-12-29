@@ -28,7 +28,7 @@ $$ S_V = 4k_\mathrm{B}TR , \qquad v_\mathrm{rms} = \sqrt{4k_\mathrm{B}TR\,\Delta
 trong một dải $\Delta f$. Nó cũng được gọi là nhiễu nhiệt, hay nhiễu Johnson-Nyquist.
 :::
 
-Các con số rất nhỏ. Ở $\qty{20}{°C}$, $4k_\mathrm{B}T = \qty{1.62e-20}{J}$. Một điện trở $\qty{1}{kΩ}$ cho $\qty{4.0}{nV/Hz^{1/2}}$, và căn bậc hai tăng theo $\sqrt{R}$: $\qty{12.7}{nV/Hz^{1/2}}$ với $\qty{10}{kΩ}$ và $\qty{127}{nV/Hz^{1/2}}$ với $\qty{1}{MΩ}$. Trong dải của @fig:nse-opening, từ $\qty{20}{Hz}$ đến $\qty{20}{kHz}$, điện trở một mêgaôm cho $\qty{127}{nV/Hz^{1/2}} \times \sqrt{\qty{19980}{Hz}} = \qty{18.0}{\mu V}$ hiệu dụng.
+Các con số rất nhỏ. Ở $\qty{20}{°C}$, $4k_\mathrm{B}T = \qty{1.62e-20}{J}$. Một điện trở $\qty{1}{kΩ}$ cho $\qty{4.0}{nV/Hz^{1/2}}$, và căn bậc hai tăng theo $\sqrt{R}$: $\qty{12.7}{nV/Hz^{1/2}}$ với $\qty{10}{kΩ}$ và $\qty{127}{nV/Hz^{1/2}}$ với $\qty{1}{MΩ}$. Trong dải của @fig:nse-opening, từ $\qty{20}{Hz}$ đến $\qty{20}{kHz}$, điện trở một megaôm cho $\qty{127}{nV/Hz^{1/2}} \times \sqrt{\qty{19980}{Hz}} = \qty{18.0}{\mu V}$ hiệu dụng.
 
 ::: example ex:nse-ten-kilohm (Nhiễu của một điện trở trên bàn)
 *Bài toán.* Tìm hiệu điện thế nhiễu hiệu dụng của một điện trở $\qty{10}{kΩ}$ ở $\qty{20}{°C}$ trong một dải $\qty{1}{Hz}$ và trong một dải $\qty{10}{kHz}$. Đây là câu trả lời cho @fig:nse-predict.
