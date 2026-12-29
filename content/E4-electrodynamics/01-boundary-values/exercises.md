@@ -49,7 +49,7 @@ A charge $q$ inside a grounded hollow sphere of radius $a$, at $d = a/2$. The eq
 :::
 
 ::: exercise exr:bnd-twin-spark {level=2 kind=computation}
-Two parallel wires of radius $a$ with their axes $D = 2h$ apart carry $\pm\lambda$, and the voltage between them is $U$. (a) Use the two line charges to find the field on the surface of the right wire, at its point nearest the left wire and at its farthest point. (b) For $a = \qty{1.0}{mm}$ and $D = \qty{10}{cm}$, find the largest field for each volt of $U$, and compare it with the thin-wire estimate $U/(2a\ln(D/a))$. (c) Air breaks down near \qty{3}{MV/m}. Estimate the voltage at which these wires begin to spark. (d) Repeat (b) and (c) for $D = \qty{2.5}{mm}$, and explain from @fig:bnd-exr-spark why the estimate fails there.
+Two parallel wires of radius $a$ with their axes $D = 2h$ apart carry $\pm\lambda$, and the voltage between them is $U$. (a) Use the two line charges to find the field on the surface of the right wire, at its point nearest the left wire and at its farthest point. (b) For $a = \qty{1.0}{mm}$ and $D = \qty{10}{cm}$, find the largest field for each volt of $U$, and compare it with the thin-wire estimate $U/(2a\ln(D/a))$. (c) Between flat electrodes air breaks down near $E_\mathrm{b} = \qty{3}{MV/m}$. At the surface of a thin wire it holds more, and Peek's rule for the onset is $E_\mathrm{c} = E_\mathrm{b}(1 + 0.301\sqrt{\qty{1}{cm}/a})$ [@peek1929]. Estimate the voltage at which the air at the wires begins to break down. What begins there? (d) Repeat (b) and (c) for $D = \qty{2.5}{mm}$, where the gap is \qty{0.5}{mm} and air needs near \qty{5}{MV/m}. Explain from @fig:bnd-exr-spark why the estimate fails there.
 :::
 
 ::: figure fig:bnd-exr-spark {fig=e4-01-exr-spark width=1}
@@ -75,5 +75,5 @@ A person of height $h = \qty{1.75}{m}$ stands on the ground in a vertical field 
 :::
 
 ::: exercise exr:bnd-oven-door {level=2 kind=computation}
-The door of a microwave oven at \qty{2.45}{GHz} has round holes of \qty{3.0}{mm} diameter in a metal sheet. For waves in a round pipe the slowest term has the first zero of $J_1'$, $j'_{11} = 1.841$, in place of $j_{01}$. (a) Find the decay rate $\sqrt{(j'_{11}/a)^2 - k^2}$ in the holes, and how much it differs from the static rate. (b) What part of the field at one end of a hole is left \qty{1}{mm} and \qty{3}{mm} along it? (c) Find the wavelength and the frequency below which a pipe of \qty{1.0}{cm} diameter shields. (d) How large may a round hole be before the waves of the oven run through it?
+The door of a microwave oven at \qty{2.45}{GHz} has round holes of \qty{3.0}{mm} diameter in a metal sheet. For waves in a round pipe the slowest term has the first zero of $J_1'$, $j'_{11} = 1.841$, in place of $j_{01}$. (a) Find the decay rate $\sqrt{(j'_{11}/a)^2 - k^2}$ in the holes, and how much it differs from the rate at zero frequency. (b) What part of the field at one end of a hole is left \qty{1}{mm} and \qty{3}{mm} along it? (c) Find the wavelength and the frequency below which a pipe of \qty{1.0}{cm} diameter shields. (d) How large may a round hole be before the waves of the oven run through it?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Hai định lí duy nhất
 source: content/E4-electrodynamics/01-boundary-values/01-bnd-uniqueness.md
-source_hash: "6e792edf"
+source_hash: "bcd2e8b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Một bẫy bốn thanh với $r_0 = \qty{1.00}{mm}$ mang điện áp $V_0 = \qt
 $$ q_\mathrm{M} = \frac{2 \times \qty{1.602e-19}{C} \times \qty{300}{V}}{\qty{6.64e-26}{kg} \times (\qty{1.00e-3}{m})^2 \times (2\pi \times \qty{1.00e7}{s^{-1}})^2} = 0.367 , $$
 và $\omega/2\pi = 0{,}367 \times \qty{10.0}{MHz}/(2\sqrt{2}) = \qty{1.30}{MHz}$. Tại các thanh, $r = r_0$, @eq:bnd-pseudo cho $U_\mathrm{eff} = e^2V_0^2/(4m\Omega^2r_0^2) = q_\mathrm{M}\,eV_0/8 = \qty{13.8}{eV}$.
 
-*Kiểm tra.* Rung động bằng $q_\mathrm{M}/2 = 0{,}18$ lần khoảng cách tới trục, đủ nhỏ để lấy trung bình, và @fig:bnd-paul (b) khớp với chuyển động chính xác. Một ion ở nhiệt độ phòng có năng lượng nhiệt gần \qty{0.025}{eV}, nhỏ hơn độ sâu năm trăm lần, nên trong chân không tốt nó ở lại được nhiều ngày. Các bẫy thật làm lạnh ion bằng laser cho tới khi ion nằm cách trục không quá một micrômét.
+*Kiểm tra.* Rung động bằng $q_\mathrm{M}/2 = 0{,}18$ lần khoảng cách tới trục, đủ nhỏ để lấy trung bình, và @fig:bnd-paul (b) khớp với chuyển động chính xác. Một ion ở nhiệt độ phòng có năng lượng nhiệt gần \qty{0.025}{eV}, chỉ bằng khoảng một phần năm trăm độ sâu, nên trong chân không tốt nó ở lại được nhiều ngày. Các bẫy thật làm lạnh ion bằng laser cho tới khi ion nằm cách trục không quá một micrômét.
 :::
 
 Bẫy Penning giữ điện tích bằng một yên ngựa tĩnh cùng một từ trường đều mạnh dọc theo trục. Lực từ uốn chuyển động trôi ra ngoài thành một vòng tròn, nên một lần nữa đây không chỉ là tĩnh điện. Bẫy của cả hai loại đều giữ được từng ion riêng lẻ và từng electron riêng lẻ, và các phép đo chính xác nhất mômen từ của electron đã được thực hiện trong bẫy Penning.

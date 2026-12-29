@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.88pt" height="137.28pt" viewBox="0 0 338.88 137.28">
 <!-- figure e4-01-exr-ring from figs/E4/e4-01-exr-ring.py, function ringfig; fig:bnd-exr-ring -->
-<metadata id="m3-figure">{"name": "e4-01-exr-ring", "source": "figs/E4/e4-01-exr-ring.py", "function": "ringfig", "labels": ["fig:bnd-exr-ring"], "sha256": "bc00792e4e0c55e623e9cd58c2a9f6a8280945754b3411d83a62a7419a731891", "sidecar": "f03e3ae7a4383447023ba9d98ef2e3b523d620b1b4e172a8127a058d4256bcf2", "alt": "(a) A ring seen edge on, as a horizontal line with a dot at each end. Near its centre the equipotentials form a saddle: the curve through the centre is a cross, other curves open to the left and right, and closed curves ring the two dots. Arrows on the horizontal line point in toward the centre; arrows on the vertical axis point out from it. (b) Two curves of the potential against the distance from the centre: along the axis an arch with its top at the centre, along a diameter a bowl with its bottom at the centre."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-exr-ring", "source": "figs/E4/e4-01-exr-ring.py", "function": "ringfig", "labels": ["fig:bnd-exr-ring"], "sha256": "e4594a1cfbd100b2313621325acc2bb22081551e679587fe84032a9370989600", "sidecar": "cad510db58b12ef9afb216b26be02ef79887f37737b5feb4f92a4c34ac8b2557", "alt": "(a) A ring seen edge on, as a horizontal line with a dot at each end. Near its centre the equipotentials form a saddle: the curve through the centre is a cross, other curves open to the left and right, and closed curves ring the two dots. A dashed vertical axis, marked z, runs through the centre. Arrows on the horizontal line point in toward the centre; arrows on the axis point out from it. (b) Two curves of the potential against the distance from the centre: along the axis an arch with its top at the centre, along a diameter a bowl with its bottom at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,6 +145,7 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 29.82 -59.81 L 29.74 -59.76 L 29.11 -59.5 L 28.8 -59.25 L 28.4 -58.85 L 28.32 -58.74 L 28.01 -58.2 L 27.87 -57.69 L 27.81 -57.18 L 27.87 -56.64 L 28.01 -56.13 L 28.32 -55.62 L 28.4 -55.48 L 28.8 -55.08 L 29.11 -54.82 L 29.74 -54.57 L 29.82 -54.54 L 30.53 -54.43 L 31.24 -54.48 L 31.44 -54.57 L 31.95 -54.77 L 32.4 -55.08 L 32.66 -55.33 L 32.88 -55.62 L 33.19 -56.13 L 33.34 -56.64 L 33.36 -57.12 L 33.36 -57.2 L 33.34 -57.69 L 33.19 -58.2 L 32.88 -58.74 L 32.66 -58.99 L 32.4 -59.25 L 31.95 -59.56 L 31.44 -59.76 L 31.24 -59.84 L 30.53 -59.92 L 29.82 -59.81 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 133.29 -59.84 L 133.09 -59.76 L 132.58 -59.56 L 132.12 -59.25 L 131.87 -58.99 L 131.64 -58.74 L 131.33 -58.2 L 131.19 -57.69 L 131.16 -57.2 L 131.16 -57.12 L 131.19 -56.64 L 131.33 -56.13 L 131.64 -55.62 L 131.87 -55.33 L 132.12 -55.08 L 132.58 -54.77 L 133.09 -54.57 L 133.29 -54.48 L 133.99 -54.43 L 134.7 -54.54 L 134.79 -54.57 L 135.41 -54.82 L 135.73 -55.08 L 136.12 -55.48 L 136.2 -55.62 L 136.52 -56.13 L 136.66 -56.64 L 136.72 -57.18 L 136.66 -57.69 L 136.52 -58.2 L 136.2 -58.74 L 136.12 -58.85 L 135.73 -59.25 L 135.41 -59.5 L 134.79 -59.76 L 134.7 -59.81 L 133.99 -59.92 L 133.29 -59.84 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
 <path fill="none" stroke-width="0.399" stroke="#a1381b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 30.3 -57.18 L 134.22 -57.18 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
+<path fill="none" stroke-width="0.399" stroke="#a1381b" stroke-miterlimit="10" d="M 136.83 -53.52 L 149.81 -16.64 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 110.84 -57.18 L 101.15 -57.18 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
 <path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(-0.995, 0, 0, 0.995, 101.858, 59.421)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 53.69 -57.18 L 63.38 -57.18 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
@@ -153,13 +154,14 @@
 <path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, -0.995, -0.995, 0, 80.917, 33.834)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 82.26 -72.77 L 82.26 -85.03 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
 <path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.995, 0.995, 0, 80.917, 84.981)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 82.26 -109.13 L 82.26 -6.23 " transform="matrix(0.995, 0, 0, -0.995, -0.916, 2.544)"/>
 <path fill="#a1381b" d="M 29.29 59.42 C 29.29 59.39 29.26 59.36 29.23 59.36 C 29.2 59.36 29.17 59.39 29.17 59.42 C 29.17 59.45 29.2 59.48 29.23 59.48 C 29.26 59.48 29.29 59.45 29.29 59.42 Z M 29.29 59.42 "/>
 <path fill="#a1381b" d="M 132.66 59.42 C 132.66 59.39 132.64 59.36 132.61 59.36 C 132.57 59.36 132.55 59.39 132.55 59.42 C 132.55 59.45 132.57 59.48 132.61 59.48 C 132.64 59.48 132.66 59.45 132.66 59.42 Z M 132.66 59.42 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="135.842" y="54.321"/>
+<use xlink:href="#glyph-0-0" x="145.176" y="13.377"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="87.368" y="12.226"/>
+<use xlink:href="#glyph-0-1" x="84.774" y="10.674"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="36.751" y="129.157"/>

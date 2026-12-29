@@ -43,9 +43,10 @@ BOX = (-1.5, 1.5, -1.1, 1.1)
 
 ALT = ("(a) A ring seen edge on, as a horizontal line with a dot at each end. Near its centre the equipotentials "
        "form a saddle: the curve through the centre is a cross, other curves open to the left and right, and "
-       "closed curves ring the two dots. Arrows on the horizontal line point in toward the centre; arrows on the "
-       "vertical axis point out from it. (b) Two curves of the potential against the distance from the centre: "
-       "along the axis an arch with its top at the centre, along a diameter a bowl with its bottom at the centre.")
+       "closed curves ring the two dots. A dashed vertical axis, marked z, runs through the centre. Arrows on the "
+       "horizontal line point in toward the centre; arrows on the axis point out from it. (b) Two curves of the "
+       "potential against the distance from the centre: along the axis an arch with its top at the centre, along a "
+       "diameter a bowl with its bottom at the centre.")
 
 
 @figure("e4-01-exr-ring", size=(FULL * 0.9, 2.0), panels=2, share=False, alt=ALT)
@@ -57,10 +58,12 @@ def ringfig(a, b):
     a.segment((-1, 0), (1, 0), color="accent", width=style.GRID, dash="dashed")
     for x in (-1, 1):
         a.point((x, 0), color="accent", r=0.06)
-    a.label((1, 0), "Q", pos="above right", color="accent")
+    a.segment((1.05, 0.07), (1.3, 0.78), color="accent", width=style.GRID)
+    a.label((1.3, 0.78), "Q", pos="above", color="accent")
     for p, q in (((0.55, 0), (0.3, 0)), ((-0.55, 0), (-0.3, 0)), ((0, 0.3), (0, 0.6)), ((0, -0.3), (0, -0.6))):
         a.arrow(p, q, color="accent", width=style.CURVE)
-    a.label((0.05, 0.95), "z", pos="right", color="ink")
+    a.segment((0, -1.0), (0, 0.98), color="muted", width=style.GRID, dash="dashed")
+    a.label((0, 0.98), "z", pos="right", color="ink")
     a.caption = "the saddle at the centre"
 
     f = ph.Frame(b, (-0.7, 0.7), (0.6, 1.6), box=(0, 0, 2.4, 1.7))

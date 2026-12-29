@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.35pt" height="139.99pt" viewBox="0 0 371.35 139.99">
 <!-- figure e4-01-exr-spark from figs/E4/e4-01-exr-spark.py, function spark; fig:bnd-exr-spark -->
-<metadata id="m3-figure">{"name": "e4-01-exr-spark", "source": "figs/E4/e4-01-exr-spark.py", "function": "spark", "labels": ["fig:bnd-exr-spark"], "sha256": "e0a048dc544c29adb93cbebb16f8210bc9bbd4bc5b12e39783951f9ebb44baf1", "sidecar": "d33c875ff392d9f99f4f4df80ff4038c3293a6cb804465fa9e9e47cb0104bd70", "alt": "(a) Two round wires side by side, close together, the right one marked plus lambda and the left one minus lambda. Round each wire a band shows the charge: it is thick on the sides that face each other, about three times its mean width, and thin on the far sides, a third of it. (b) The charge against the angle round the wire from 0, the side that faces the other wire, to 180 degrees. For wires far apart the curve stays near 1; for closer wires it starts higher and ends lower; for the closest pair it falls from 3 to a third."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-exr-spark", "source": "figs/E4/e4-01-exr-spark.py", "function": "spark", "labels": ["fig:bnd-exr-spark"], "sha256": "d5a531a887d58fe98eca5f127c85b376d5d1875a824e2964f831383fabc45d2d", "sidecar": "d33c875ff392d9f99f4f4df80ff4038c3293a6cb804465fa9e9e47cb0104bd70", "alt": "(a) Two round wires side by side, close together, the right one marked plus lambda and the left one minus lambda. Round each wire a band shows the charge: it is thick on the sides that face each other, about three times its mean width, and thin on the far sides, a third of it. (b) The charge against the angle round the wire from 0, the side that faces the other wire, to 180 degrees. For wires far apart the curve stays near 1; for closer wires it starts higher and ends lower; for the closest pair it falls from 3 to a third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -285,7 +285,7 @@
 <use xlink:href="#glyph-0-10" x="326.592" y="76.141"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="230.284" y="58.818"/>
+<use xlink:href="#glyph-0-11" x="226.266" y="56.372"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-12" x="225.587" y="34.227"/>

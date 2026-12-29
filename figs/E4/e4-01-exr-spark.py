@@ -64,6 +64,6 @@ def spark(a, b):
     f.curve(lambda p: spread(2.0, math.radians(p)), color="ink", width=style.CURVE)
     f.curve(lambda p: spread(HA, math.radians(p)), color="accent")
     b.label(f(180, spread(50.0, math.pi)), "50", pos="above left", size="footnotesize")
-    b.label(f(20, spread(2.0, math.radians(20))), "2", pos="above right", size="footnotesize")
+    b.label(f(13, 1.95), "2", pos="right", size="footnotesize")
     b.label(f(12, spread(HA, math.radians(12))), "1.25", pos="right", size="footnotesize", color="accent")
     b.caption = "against the angle"

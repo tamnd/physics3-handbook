@@ -43,5 +43,6 @@ def shell(c):
     c.point((0, 0), color="ink", r=0.03)
     ph.charge(c, (D, 0.0), 1, r=0.09)
     c.label((D - 0.06, 0.06), "q", pos="above left", color="accent")
-    c.arrow((D + 0.1, 0.0), (D + 0.42, 0.0), color="accent", width=style.CURVE, label="F", pos="below", at=0.6)
+    c.arrow((D + 0.1, 0.0), (D + 0.42, 0.0), color="accent", width=style.CURVE)
+    c.label((1.04, -0.04), "F", pos="below right", color="accent")
     c.point((1 / D, 0.0), "-2q", pos="above", hollow=True, color="muted")

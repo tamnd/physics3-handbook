@@ -74,13 +74,13 @@ Each plate at $V_0$ by itself gives the centre $V_0/6$, by @ex:bnd-cube, and the
 :::
 
 ::: answer exr:bnd-paul-masses
-(a) \qty{16.1}{u}. (b) $q_\mathrm{M} = 0.0858$, \qty{0.303}{MHz}, \qty{3.2}{eV}. (c) \qty{2.70}{GHz}. (d) The drive sets a lightest mass that stays.
+(a) \qty{16.1}{u}. (b) $q_\mathrm{M} = 0.0857$, \qty{0.303}{MHz}, \qty{3.2}{eV}. (c) \qty{2.70}{GHz}. (d) The drive sets a lightest mass that stays.
 :::
 
 ::: solution exr:bnd-paul-masses
-(a) In @eq:bnd-secular, $q_\mathrm{M} = 2eV_0/(mr_0^2\Omega^2)$ holds $m$ only in the denominator. The ion of @ex:bnd-paul has $m = \qty{39.99}{u}$ and $q_\mathrm{M} = 0.3667$. The lightest ion that stays has $q_\mathrm{M} = 0.908$, so $m = 39.99 \times 0.3667/0.908\ \unit{u} = \qty{16.1}{u}$. An ion of oxygen, \qty{16.0}{u}, is lost by a narrow margin.
+(a) In @eq:bnd-secular, $q_\mathrm{M} = 2eV_0/(mr_0^2\Omega^2)$ holds $m$ only in the denominator. The ion of @ex:bnd-paul has $m = \qty{39.96}{u}$ and $q_\mathrm{M} = 0.3667$. The lightest ion that stays has $q_\mathrm{M} = 0.908$, so $m = 39.96 \times 0.3667/0.908\ \unit{u} = \qty{16.1}{u}$. An ion of oxygen, \qty{16.0}{u}, is lost by a narrow margin.
 
-(b) $q_\mathrm{M} = 0.3667 \times 39.99/170.94 = 0.0858$. The secular frequency is $0.0858 \times \qty{10.0}{MHz}/(2\sqrt2) = \qty{0.303}{MHz}$, and the depth is $q_\mathrm{M}eV_0/8 = \qty{3.2}{eV}$. The heavy ion is held more weakly.
+(b) $q_\mathrm{M} = 0.3667 \times 39.96/170.94 = 0.0857$. The secular frequency is $0.0857 \times \qty{10.0}{MHz}/(2\sqrt2) = \qty{0.303}{MHz}$, and the depth is $q_\mathrm{M}eV_0/8 = \qty{3.2}{eV}$. The heavy ion is held more weakly.
 
 (c) The electron is lighter by the factor $\qty{6.64e-26}{kg}/\qty{9.11e-31}{kg} = 72\,900$. To keep $q_\mathrm{M}$, the drive frequency must grow by the square root of this, 270, to \qty{2.70}{GHz}, a microwave drive.
 
@@ -144,7 +144,7 @@ Each plate at $V_0$ by itself gives the centre $V_0/6$, by @ex:bnd-cube, and the
 :::
 
 ::: answer exr:bnd-twin-spark
-(b) \qty{110.8}{V/m} for each volt, 2 percent above the estimate \qty{108.6}{V/m}. (c) About \qty{27}{kV}. (d) \qty{2164}{V/m} for each volt and \qty{1.4}{kV}; the estimate gives \qty{546}{V/m}, four times too little.
+(b) \qty{110.8}{V/m} for each volt, 2 percent above the estimate \qty{108.6}{V/m}. (c) $E_\mathrm{c} = \qty{5.9}{MV/m}$ and about \qty{53}{kV}, twice the \qty{27}{kV} that \qty{3}{MV/m} gives. What begins is a glow round each wire, the corona, not a spark across the gap. (d) \qty{2164}{V/m} for each volt. With \qty{3}{MV/m} the spark comes at \qty{1.4}{kV}, a low estimate; with \qty{5}{MV/m} it comes near \qty{2.3}{kV}. The thin-wire estimate gives \qty{546}{V/m}, four times too little.
 :::
 
 ::: hint exr:bnd-twin-spark
@@ -158,13 +158,13 @@ with $U = (\lambda/\pi\varepsilon_0)\operatorname{arccosh}(h/a)$.
 
 (b) With $h = \qty{50}{mm}$, $c = \qty{49.990}{mm}$, the distances are \qty{0.990}{mm} and \qty{98.99}{mm}, and $E_\mathrm{near}/U = (1010.1 + 10.1)\ \unit{m^{-1}}/(2 \times 4.605) = \qty{110.8}{m^{-1}}$. The far point has \qty{106.4}{m^{-1}}. The thin-wire estimate is $1/(2 \times \qty{1}{mm} \times \ln 100) = \qty{108.6}{m^{-1}}$, 2 percent low at the near point.
 
-(c) $U = \qty{3e6}{V/m}/\qty{110.8}{m^{-1}} = \qty{27}{kV}$. The field falls to half within a millimetre of the wire. Air needs a larger field to break down over so short a path, so the wires hold somewhat more.
+(c) With \qty{3}{MV/m}, $U = \qty{3e6}{V/m}/\qty{110.8}{m^{-1}} = \qty{27}{kV}$. But the field falls to half within a millimetre of the wire, and a breakdown needs a strong field over a longer path. Peek's rule gives $E_\mathrm{c} = \qty{3}{MV/m} \times (1 + 0.301\sqrt{10}) = \qty{5.9}{MV/m}$ for $a = \qty{1}{mm}$. So the wires hold about twice as much, near \qty{53}{kV}. Even then the air breaks down only in a thin layer round each wire, which glows: the corona. In the middle of the gap the field is $U/(c\operatorname{arccosh}(h/a)) = \qty{0.23}{MV/m}$, far too weak for a spark across the \qty{10}{cm}.
 
-(d) With $h = \qty{1.25}{mm}$, $c = \qty{0.75}{mm}$. The near point is \qty{0.5}{mm} from $+\lambda$ and \qty{1.0}{mm} from $-\lambda$, so $E_\mathrm{near}/U = (2000 + 1000)\ \unit{m^{-1}}/(2 \times 0.693) = \qty{2164}{m^{-1}}$, and the spark comes near \qty{1.4}{kV}. The estimate gives $1/(2 \times \qty{1}{mm} \times \ln 2.5) = \qty{546}{m^{-1}}$. It treats the charge as spread evenly. @fig:bnd-exr-spark shows that it crowds on the facing sides, where the field is three times the mean and nine times the field on the far side.
+(d) With $h = \qty{1.25}{mm}$, $c = \qty{0.75}{mm}$. The near point is \qty{0.5}{mm} from $+\lambda$ and \qty{1.0}{mm} from $-\lambda$, so $E_\mathrm{near}/U = (2000 + 1000)\ \unit{m^{-1}}/(2 \times 0.693) = \qty{2164}{m^{-1}}$. With \qty{3}{MV/m} the spark comes at \qty{1.4}{kV}, a low estimate. Over a gap of \qty{0.5}{mm} air needs near \qty{5}{MV/m}, so the spark comes near \qty{2.3}{kV}. The field is strong across the whole gap, so the breakdown is a spark from wire to wire and not a corona. The estimate gives $1/(2 \times \qty{1}{mm} \times \ln 2.5) = \qty{546}{m^{-1}}$. It treats the charge as spread evenly. @fig:bnd-exr-spark shows that it crowds on the facing sides, where the field is three times the mean and nine times the field on the far side.
 :::
 
 ::: answer exr:bnd-ground-conductor
-(a) $\tau \approx \qty{90}{ns}$ for dry soil, $4\times 10^{-6}$ of the period. (b) \qty{7.2e-8}{C/m^2} and \qty{2.3e-5}{A/m^2}. (c) About \qty{0.05}{V/m}, a millionth of the field in the air.
+(a) $\tau \approx \qty{90}{ns}$ for dry soil, $4\times 10^{-6}$ of the period. (b) \qty{7.2e-8}{C/m^2} and \qty{2.3e-5}{A/m^2}. (c) About \qty{0.05}{V/m}, a few millionths of the field in the air.
 :::
 
 ::: solution exr:bnd-ground-conductor
@@ -172,7 +172,7 @@ with $U = (\lambda/\pi\varepsilon_0)\operatorname{arccosh}(h/a)$.
 
 (b) $\sigma = \varepsilon_0E = 8.85\times 10^{-12} \times 8100\ \unit{C/m^2} = \qty{7.2e-8}{C/m^2}$. It swings at $\omega = \qty{314}{s^{-1}}$, so the current into each square metre is $\omega\sigma = \qty{2.3e-5}{A/m^2}$.
 
-(c) A strip \qty{20}{m} wide takes in $\qty{2.3e-5}{A/m^2} \times \qty{20}{m} = \qty{4.5e-4}{A}$ for each metre along the line. Through a cross-section \qty{10}{m} deep that is \qty{4.5e-5}{A/m^2}, and in dry soil the field that drives it is $J/\sigma_\mathrm{s} = \qty{0.045}{V/m}$. That is $5\times 10^{-6}$ of the \qty{8.1}{kV/m} in the air, and ten times less in moist soil. The surface of the ground is one equipotential to this accuracy, which is what a grounded plane means.
+(c) A strip \qty{20}{m} wide takes in $\qty{2.3e-5}{A/m^2} \times \qty{20}{m} = \qty{4.5e-4}{A}$ for each metre along the line. Through a cross-section \qty{10}{m} deep that is \qty{4.5e-5}{A/m^2}, and in dry soil the field that drives it is $J/\sigma_\mathrm{s} = \qty{0.045}{V/m}$. That is $6\times 10^{-6}$ of the \qty{8.1}{kV/m} in the air, and ten times less in moist soil. The surface of the ground is one equipotential to this accuracy, which is what a grounded plane means.
 :::
 
 ::: answer exr:bnd-person-under-line
@@ -224,11 +224,11 @@ The rod is grounded, so at each height its own charge and that of its image must
 :::
 
 ::: answer exr:bnd-oven-door
-(a) \qty{1226}{m^{-1}}, 0.09 percent below the static rate. (b) 0.29 and 0.025. (c) \qty{17.1}{mm}, \qty{17.6}{GHz}. (d) About \qty{7}{cm} across.
+(a) \qty{1226}{m^{-1}}, 0.09 percent below the rate at zero frequency. (b) 0.29 and 0.025. (c) \qty{17.1}{mm}, \qty{17.6}{GHz}. (d) About \qty{7}{cm} across.
 :::
 
 ::: solution exr:bnd-oven-door
-(a) The wavelength is $c/f = \qty{12.24}{cm}$, so $k = \qty{51.3}{m^{-1}}$. With $a = \qty{1.5}{mm}$, $j'_{11}/a = \qty{1227}{m^{-1}}$, and $\sqrt{1227^2 - 51.3^2}\ \unit{m^{-1}} = \qty{1226}{m^{-1}}$. The wave changes the rate by 0.09 percent: the holes act as static openings.
+(a) The wavelength is $c/f = \qty{12.24}{cm}$, so $k = \qty{51.3}{m^{-1}}$. With $a = \qty{1.5}{mm}$, $j'_{11}/a = \qty{1227}{m^{-1}}$, and $\sqrt{1227^2 - 51.3^2}\ \unit{m^{-1}} = \qty{1226}{m^{-1}}$. The wave changes the rate by 0.09 percent: the holes act as they would at zero frequency.
 
 (b) $e^{-1.226} = 0.29$ at \qty{1}{mm} and $e^{-3.68} = 0.025$ at \qty{3}{mm}. The sheet is thin, so a door shields because the holes are small. The field that leaks through each hole fades within a few hole widths outside, as the field of a small dipole.
 
