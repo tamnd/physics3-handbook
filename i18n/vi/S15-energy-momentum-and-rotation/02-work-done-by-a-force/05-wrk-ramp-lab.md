@@ -6,19 +6,19 @@ translator: agent
 reviewed_by: ""
 ---
 
-@ex:wrk-ramps cho thấy mặt phẳng nghiêng nhẵn cần cùng công như nâng thẳng lên. Không mặt phẳng nghiêng thật nào nhẵn hoàn toàn. Trong bài thực hành này, bạn kéo túi sách lên tấm ván bằng cân treo hành lý. Rồi bạn so sánh công này với công nâng túi thẳng lên. Phần chênh lệch là công chống lại lực ma sát.
+@ex:wrk-ramps cho thấy mặt phẳng nghiêng nhẵn cần cùng công như nâng thẳng lên. Không mặt phẳng nghiêng thật nào nhẵn hoàn toàn. Trong bài thực hành này, bạn kéo túi sách lên tấm ván bằng cân treo hành lí. Rồi bạn so sánh công này với công nâng túi thẳng lên. Phần chênh lệch là công chống lại lực ma sát.
 
 ## Bài thực hành
 
 ::: lab lab:wrk-ramp (Mặt phẳng nghiêng so với nâng thẳng) {kind=home kit=kitchen}
 *Mục tiêu.* Đo công kéo túi lên tấm ván ở bốn độ nghiêng, và công nâng túi lên cùng các độ cao đó. Tìm xem tấm ván cần thêm bao nhiêu công, khi có và khi không có tấm nhựa nhẵn dưới túi. Rồi từ đó tìm $\mu_k$.
 
-*Dụng cụ.* Cân treo hành lý hoặc lực kế lò xo đo được ít nhất \qty{20}{N}. Túi vải đựng vài quyển sách, khối lượng từ \qty{1.5}{kg} tới \qty{2}{kg}. Tấm ván cứng dài khoảng \qty{1.5}{m}, chẳng hạn tấm kệ. Một chồng sách. Thước dây. Tấm nhựa nhẵn, chẳng hạn túi đựng rác được cắt mở ra, và băng dính giấy. Sổ và bút.
+*Dụng cụ.* Cân treo hành lí hoặc lực kế lò xo đo được ít nhất \qty{20}{N}. Túi vải đựng vài quyển sách, khối lượng từ \qty{1.5}{kg} tới \qty{2}{kg}. Tấm ván cứng dài khoảng \qty{1.5}{m}, chẳng hạn tấm kệ. Một chồng sách. Thước dây. Tấm nhựa nhẵn, chẳng hạn túi đựng rác được cắt mở ra, và băng dính giấy. Sổ và bút.
 
-*Lắp đặt.* @fig:wrk-lab-setup vẽ cách lắp đặt. Kẻ vạch ngang tấm ván, cách đầu dưới $L = \qty{1.200}{m}$. Đặt đầu dưới tựa trên sàn, còn chỗ vạch tựa trên chồng sách. Nhiều cân treo hành lý cho số đọc bằng kilôgam. Khi đó hãy nhân mỗi số chỉ với $g = \qty{9.81}{m/s^2}$ để được niutơn.
+*Lắp đặt.* @fig:wrk-lab-setup vẽ cách lắp đặt. Kẻ vạch ngang tấm ván, cách đầu dưới $L = \qty{1.200}{m}$. Đặt đầu dưới tựa trên sàn, còn chỗ vạch tựa trên chồng sách. Nhiều cân treo hành lí cho số đọc bằng kilôgam. Khi đó hãy nhân mỗi số chỉ với $g = \qty{9.81}{m/s^2}$ để được niutơn.
 
 ::: figure fig:wrk-lab-setup {fig=s15-02-lab-setup width=0.9}
-Cách lắp đặt bài thực hành (không theo tỉ lệ). Đầu dưới của tấm ván tựa trên sàn, còn chỗ vạch tựa trên chồng sách, ở độ cao $h$. Bàn tay kéo túi lên tấm ván bằng cân treo hành lý giữ dọc theo tấm ván.
+Cách lắp đặt bài thực hành (không theo tỉ lệ). Đầu dưới của tấm ván tựa trên sàn, còn chỗ vạch tựa trên chồng sách, ở độ cao $h$. Bàn tay kéo túi lên tấm ván bằng cân treo hành lí giữ dọc theo tấm ván.
 :::
 
 *Các bước.*
@@ -94,7 +94,7 @@ Ba hiệu ứng có thể làm mọi số đọc thay đổi theo cùng một ki
 
 ::: check chk:wrk-ramp-lab
 1. Vì sao túi phải chuyển động với tốc độ không đổi khi bạn đọc số chỉ của cân?
-2. Cân treo hành lý chỉ \qty{1.25}{kg}. Tìm lực kéo tính bằng niutơn.
+2. Cân treo hành lí chỉ \qty{1.25}{kg}. Tìm lực kéo tính bằng niutơn.
 3. Trong các số đọc mô phỏng, tấm ván trần ở $h = \qty{0.502}{m}$ cho $F = \qty{12.1}{N}$. Tìm công kéo túi lên tấm ván và công thêm.
 4. Vì sao các điểm của tấm nhựa nằm gần đường nét đứt hơn các điểm của tấm ván trần?
 5. Với tấm ván nhẵn hoàn toàn, các điểm ở @fig:wrk-lab-plot sẽ nằm ở đâu?

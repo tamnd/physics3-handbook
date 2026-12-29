@@ -91,7 +91,7 @@ Nhiều người nghĩ rằng ô tô càng cứng càng an toàn, vì ô tô c�
 
 ## Dây an toàn, túi khí và mũ bảo hiểm
 
-Vùng biến dạng chỉ giúp được những người giảm tốc cùng với khoang xe. Người không thắt dây an toàn vẫn lao về phía trước với tốc độ va chạm, đúng như định luật 1 Newton (@sec:inr-inertia). Trong khi đó, khoang xe dừng lại quanh họ. Rồi vô lăng, bảng đồng hồ hay kính chắn gió chặn họ lại trong khoảng một phần trăm giây, như ở @ex:imp-person. Dây an toàn giữ người vào ghế, nhờ vậy người dừng lại cùng khoang xe, trong thời gian dài như khoang xe. Dây có bản rộng, vắt qua hông và ngực, nên trải lực lên những phần chắc khỏe của cơ thể.
+Vùng biến dạng chỉ giúp được những người giảm tốc cùng với khoang xe. Người không thắt dây an toàn vẫn lao về phía trước với tốc độ va chạm, đúng như định luật 1 Newton (@sec:inr-inertia). Trong khi đó, khoang xe dừng lại quanh họ. Rồi vô lăng, bảng đồng hồ hay kính chắn gió chặn họ lại trong khoảng một phần trăm giây, như ở @ex:imp-person. Dây an toàn giữ người vào ghế, nhờ vậy người dừng lại cùng khoang xe, trong thời gian dài như khoang xe. Dây có bản rộng, vắt qua hông và ngực, nên trải lực lên những phần chắc khoẻ của cơ thể.
 
 Túi khí cho đầu và ngực thêm thời gian và thêm diện tích, @fig:imp-airbag-helmet (a). Khi va chạm, khí bơm đầy túi phía trước người chỉ trong khoảnh khắc. Khi đầu ép vào túi, khí thoát ra qua các lỗ thoát khí ở hai bên túi. Vì vậy túi xẹp dần và không hất đầu ngược lại. Túi không có lỗ thoát khí sẽ giống như lò xo và làm đầu nảy lại. Mà nảy lại thì cần xung lượng lớn hơn dừng lại. Túi có lỗ thoát khí cho đầu dừng lại trên quãng đường dài hơn, trong thời gian dài hơn, và trải lực ra khắp mặt.
 

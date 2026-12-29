@@ -93,7 +93,7 @@ Thùng hàng đồng chất rộng \qty{0.60}{m}, cao \qty{0.90}{m}, khối lư�
 :::
 
 ::: exercise exr:trq-coach-tilt (Xe khách trên bệ nghiêng) {level=2 kind=context}
-Ở Anh, xe buýt hay xe khách một tầng chở đầy tải không được lật trên bệ nghiêng \qty{35}{°} về cả hai phía [@ukpsv1981]. Một xe khách có bánh xe bên trái và bên phải cách nhau \qty{2.1}{m}. Khi chở đầy tải, trọng tâm của xe nằm chính giữa hai bên bánh xe, cao \qty{1.25}{m} so với bệ. Vật được xét là xe khách cùng tải, nhìn từ phía sau, và trục quay dọc theo các bánh xe ở phía thấp. Coi xe khách là vật rắn. (a) Tìm góc nghiêng mà tại đó xe sẽ lật, và cho biết xe có qua phép thử không. (b) Tìm độ cao lớn nhất của trọng tâm để xe vẫn qua phép thử. (c) Các thùng hành lý đầy trên nóc xe nâng trọng tâm lên \qty{1.55}{m}. Xe còn qua phép thử không? (d) Hãy nói vì sao lò xo và lốp xe làm xe khách thật bị lật ở góc nghiêng nhỏ hơn mô hình vật rắn.
+Ở Anh, xe buýt hay xe khách một tầng chở đầy tải không được lật trên bệ nghiêng \qty{35}{°} về cả hai phía [@ukpsv1981]. Một xe khách có bánh xe bên trái và bên phải cách nhau \qty{2.1}{m}. Khi chở đầy tải, trọng tâm của xe nằm chính giữa hai bên bánh xe, cao \qty{1.25}{m} so với bệ. Vật được xét là xe khách cùng tải, nhìn từ phía sau, và trục quay dọc theo các bánh xe ở phía thấp. Coi xe khách là vật rắn. (a) Tìm góc nghiêng mà tại đó xe sẽ lật, và cho biết xe có qua phép thử không. (b) Tìm độ cao lớn nhất của trọng tâm để xe vẫn qua phép thử. (c) Các thùng hành lí đầy trên nóc xe nâng trọng tâm lên \qty{1.55}{m}. Xe còn qua phép thử không? (d) Hãy nói vì sao lò xo và lốp xe làm xe khách thật bị lật ở góc nghiêng nhỏ hơn mô hình vật rắn.
 :::
 
 ## Bài thực hành

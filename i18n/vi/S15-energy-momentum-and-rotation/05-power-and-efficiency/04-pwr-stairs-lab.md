@@ -16,7 +16,7 @@ $$ P = \frac{m g \Delta h}{t} . $$ {#eq:pwr-stairs}
 ::: lab lab:pwr-stairs (Công suất của bạn trên cầu thang) {kind=home kit=phone}
 *Mục tiêu.* Tìm công suất khi bạn tự nâng mình lên một tầng cầu thang với nhịp đều, kèm độ bất định.
 
-*Dụng cụ.* Một tầng cầu thang có ít nhất 12 bậc và có tay vịn. Thước dây, cân sức khỏe, và đồng hồ bấm giây hoặc điện thoại có phyphox. Một người bạn bấm giờ cho bạn.
+*Dụng cụ.* Một tầng cầu thang có ít nhất 12 bậc và có tay vịn. Thước dây, cân sức khoẻ, và đồng hồ bấm giây hoặc điện thoại có phyphox. Một người bạn bấm giờ cho bạn.
 
 *Lắp đặt.* @fig:pwr-lab-setup vẽ cách lắp đặt. Thống nhất với bạn bấm giờ về lúc bắt đầu và lúc dừng. Đồng hồ bắt đầu chạy khi bàn chân thứ nhất của bạn rời sàn. Đồng hồ dừng khi bàn chân thứ hai đặt lên bậc trên cùng.
 
@@ -27,7 +27,7 @@ Cách lắp đặt bài thực hành (không theo tỉ lệ). Bạn leo cầu th
 *Các bước.*
 
 1. Trước khi bắt đầu, hãy ghi dự đoán công suất của bạn, tính bằng oát.
-2. Đứng lên cân sức khỏe trong quần áo và giày mà bạn sẽ mang khi leo. Ghi khối lượng $m$ của bạn, tính bằng kilôgam.
+2. Đứng lên cân sức khoẻ trong quần áo và giày mà bạn sẽ mang khi leo. Ghi khối lượng $m$ của bạn, tính bằng kilôgam.
 3. Đếm số bậc của tầng cầu thang, từ sàn tới bậc trên cùng.
 4. Đo chiều cao của một bậc bằng thước dây, chính xác tới milimét. Đo thêm hai bậc nữa để kiểm tra rằng chúng khớp nhau.
 5. Tìm chiều cao của tầng cầu thang, $\Delta h$: số bậc nhân với chiều cao của một bậc.
