@@ -1,7 +1,7 @@
 ---
 title: Những xác suất nhỏ
 source: content/Q2-quantum-mechanics/13-transitions/05-tdp-first-order.md
-source_hash: "5482d751"
+source_hash: "3801786e"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,9 +33,9 @@ Hãy đọc tích phân ấy. Nó tháo cú đẩy ra thành các nhịp, như k
 Hãy lấy một hạt ở trạng thái thấp nhất của một lò xo, với tần số góc $\omega$. Một lực $F(t)$ đẩy nó trong một thời gian ngắn rồi mất đi. Năng lượng của cú đẩy là $-F(t)\,x$. Cho bước từ $\psi_0$ lên $\psi_1$, bạn cần số hạng của $x$ trong bảng số, và @eq:qho-neighbours cho $x_0/\sqrt2$. Vậy
 $$ P_1 = \frac{x_0^2}{2\hbar^2}\,\Bigl|\int F(t)\,e^{i\omega t}\,\mathrm{d}t\Bigr|^2 . $$ {#eq:tdp-kick}
 
-*Một cái gõ đột ngột.* Lực đã hết trước khi chiếc kim $e^{i\omega t}$ kịp nhúc nhích. Khi ấy tích phân là xung lượng toàn phần $p = \int F\,\mathrm{d}t$. Đó là động lượng mà một quả bóng sẽ nhận được. Với $x_0^2 = \hbar/(m\omega)$, bạn tìm được
+*Một cái gõ đột ngột.* Lực đã hết trước khi chiếc kim $e^{i\omega t}$ kịp nhúc nhích. Khi ấy tích phân là xung lượng toàn phần $p = \int F\,\mathrm{d}t$. Đó là động lượng mà một viên bi sẽ nhận được. Với $x_0^2 = \hbar/(m\omega)$, bạn tìm được
 $$ P_1 = \frac{p^2}{2m} \cdot \frac{1}{\hbar\omega} . $$
-Xác suất chính là năng lượng mà cái gõ sẽ truyền cho một quả bóng đứng yên, đếm theo bước $\hbar\omega$.
+Xác suất chính là năng lượng mà cái gõ sẽ truyền cho một viên bi đứng yên, đếm theo bước $\hbar\omega$.
 
 *Một cú đẩy chậm.* Lực tăng rồi giảm theo dạng $e^{-t^2/\tau^2}$. Xung lượng toàn phần vẫn như trước. Nhưng trong thời gian này chiếc kim quay nhiều vòng, và tích phân triệt tiêu dần. Kết quả là kết quả cũ nhân với $e^{-\omega^2\tau^2/2}$.
 
