@@ -29,7 +29,7 @@ Split the kick into two halves, one before the drift and one after:
 
 $$ p_{n+1/2} = p_n + \tfrac{h}{2}\,a(q_n), \qquad q_{n+1} = q_n + h\,p_{n+1/2}, \qquad p_{n+1} = p_{n+1/2} + \tfrac{h}{2}\,a(q_{n+1}). $$ {#eq:ham-leapfrog}
 
-This is the *leapfrog*. Its step is symmetric: it reads the same from the end as from the start. Run it with the step $-h$ from $(q_{n+1}, p_{n+1})$, and it returns to $(q_n, p_n)$. A later section of the chapter uses that to run the leapfrog backwards.
+This is the *leapfrog*. Its step is symmetric: it reads the same from the end as from the start. Run it with the step $-h$ from $(q_{n+1}, p_{n+1})$, and it returns to $(q_n, p_n)$. @sec:ham-reversal uses that to run the leapfrog backwards.
 
 The half step can be removed. Put $p_{n+1/2}$ into the drift, and add the two half kicks. The result is
 

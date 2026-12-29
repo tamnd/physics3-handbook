@@ -1169,3 +1169,11 @@
     en: [radial probability densities]
   home: Q2/08-the-hydrogen-atom/05-hyd-radial
   prerequisites: [probability-density, principal-quantum-number]
+- id: atomic-orbital
+  term:
+    en: atomic orbital
+    vi: obitan nguyên tử
+  forms:
+    en: [atomic orbitals]
+  home: Q2/08-the-hydrogen-atom/06-hyd-orbitals
+  prerequisites: [principal-quantum-number, orbital-quantum-number]

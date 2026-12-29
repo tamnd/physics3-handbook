@@ -620,6 +620,1244 @@ symbols:
     concept: ""
     volume: F4/04-delta
     local: true
+  # Chapter 6, The equations of physics. A letter marked local has its meaning only in this chapter.
+  - latex: 'A'
+    macro: ""
+    meaning: 'cross-section of a tube, the swing at a depth, an absorbance'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'u'
+    macro: ""
+    meaning: 'concentration of a dye, or the displacement of a string'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'J'
+    macro: ""
+    meaning: 'flux, the amount that crosses each square metre per second'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: 'diffusivity, thermal or of a solute'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: 'temperature'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: 'heat flux $-k\,\partial T/\partial x$ of Fourier''s law'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: 'thermal conductivity'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: 'size of a spread, or the length of a rod or a pipe'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: 'width of a profile, from its mean square distance'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: 'mass per length of a string'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: 'speed of a wave'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'u_0'
+    macro: ""
+    meaning: 'starting shape of a string, or a starting profile'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'u_1'
+    macro: ""
+    meaning: 'starting velocity of a string'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: 'small change of pressure, or the heat released per volume and time'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: 'source of Poisson''s equation'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: 'angle that the heater strip fills, seen from a point'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'h'
+    macro: ""
+    meaning: 'heat transfer coefficient, or the spacing of a grid'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'G(x, t)'
+    macro: ""
+    meaning: 'heat kernel, the profile of a unit point release'
+    concept: ""
+    volume: F4/06-pde
+    local: false
+  - latex: '\bar{T}'
+    macro: ""
+    meaning: 'mean temperature of the ground'
+    concept: ""
+    volume: F4/06-pde
+    local: false
+  - latex: 'A_0'
+    macro: ""
+    meaning: 'swing of the surface temperature'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'd'
+    macro: ""
+    meaning: 'thermal skin depth $\sqrt{2D/\omega}$'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: 'ratio $D\,\Delta t/h^2$ of the explicit method'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  - latex: 'g'
+    macro: ""
+    meaning: 'factor $1 - 4r$ of the zigzag in each step'
+    concept: ""
+    volume: F4/06-pde
+    local: true
+  # Chapter 7, Separation of variables. A letter marked local has its meaning only in this chapter.
+  - latex: 'L'
+    macro: ""
+    meaning: 'length of the rod or the string'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: 'temperature'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: 'thermal diffusivity'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'X(x)'
+    macro: ""
+    meaning: 'shape of a mode, the factor in space'
+    concept: ""
+    volume: F4/07-separation
+    local: false
+  - latex: 'G(t)'
+    macro: ""
+    meaning: 'factor in time of a product solution'
+    concept: ""
+    volume: F4/07-separation
+    local: false
+  - latex: 'k'
+    macro: ""
+    meaning: 'wave number $n\pi/L$ of a mode, also a thermal conductivity'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'decay rate $Dk^2$ of a mode, plus $\beta$ in the lab'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: '\lambda_n'
+    macro: ""
+    meaning: 'decay rate $D(n\pi/L)^2$ of mode $n$'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: '\tau_n'
+    macro: ""
+    meaning: 'time in which mode $n$ falls by the factor $e$'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'f(x)'
+    macro: ""
+    meaning: 'starting profile of the rod'
+    concept: ""
+    volume: F4/07-separation
+    local: false
+  - latex: '\delta_{mn}'
+    macro: ""
+    meaning: 'Kronecker delta, $1$ for $m = n$ and $0$ otherwise'
+    concept: ""
+    volume: F4/07-separation
+    local: false
+  - latex: 'u_0'
+    macro: ""
+    meaning: 'peak of the tent, or the excess of the hot edge'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'T_\mathrm{s}'
+    macro: ""
+    meaning: 'steady profile of a rod'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'w'
+    macro: ""
+    meaning: 'transient $T - T_\mathrm{s}$'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'a_n'
+    macro: ""
+    meaning: 'weight of the cosine mode $n$'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: '\kappa_n'
+    macro: ""
+    meaning: 'wave number $(2n - 1)\pi/2L$ of a mode with one end insulated'
+    concept: ""
+    volume: F4/07-separation
+    local: false
+  - latex: 'u'
+    macro: ""
+    meaning: 'displacement of a string, or a temperature above a reference'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: 'speed of a wave on the string'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'A_n'
+    macro: ""
+    meaning: 'amplitude of mode $n$ of a string'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'f_n'
+    macro: ""
+    meaning: 'frequency $nc/2L$ of mode $n$'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'd'
+    macro: ""
+    meaning: 'place of the pluck, its distance from an end'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: 'width of the plate, along the hot edge'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: 'length of the plate, away from the hot edge'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'c_n'
+    macro: ""
+    meaning: 'weight of mode $n$ of the plate'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: 'rate of heat loss through the foam'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  - latex: 'm'
+    macro: ""
+    meaning: 'inverse length $\sqrt{\beta/D}$ of the steady profile'
+    concept: ""
+    volume: F4/07-separation
+    local: true
+  # Chapter 8, Sturm-Liouville problems. A letter marked local has its meaning only in this chapter.
+  - latex: '\mu'
+    macro: ""
+    meaning: 'mass per length of a string or chain'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'u'
+    macro: ""
+    meaning: 'sideways swing of a string, later the height $x/L$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'X(x)'
+    macro: ""
+    meaning: 'shape of a mode, an eigenfunction'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'k'
+    macro: ""
+    meaning: 'wave number $\omega\sqrt{\mu/F_\mathrm{T}}$ of a string'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: 'length of the string or chain'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'eigenvalue, $\omega^2/g$ for the chain'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'S(z)'
+    macro: ""
+    meaning: 'power series that gives the modes of the chain'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'z_n'
+    macro: ""
+    meaning: '$n$th zero of $S$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: 'area of the section of a rod'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'p(x)'
+    macro: ""
+    meaning: 'tension or conductance function of the Sturm-Liouville form'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'q(x)'
+    macro: ""
+    meaning: 'spring term of the Sturm-Liouville form'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'w(x)'
+    macro: ""
+    meaning: 'weight function, which holds the inertia'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 's'
+    macro: ""
+    meaning: 'stiffness per length of a bed of springs'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: '\mathcal{L}'
+    macro: ""
+    meaning: 'Sturm-Liouville operator $-(pX'')'' + qX$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'f(x)'
+    macro: ""
+    meaning: 'shape expanded in modes'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'c_n'
+    macro: ""
+    meaning: 'coefficient of mode $n$ in an expansion'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'N_n'
+    macro: ""
+    meaning: 'norm of mode $n$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'E_N'
+    macro: ""
+    meaning: 'mean-square error after $N$ modes'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'R[Y]'
+    macro: ""
+    meaning: 'Rayleigh quotient of a trial shape $Y$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: false
+  - latex: 'P_n'
+    macro: ""
+    meaning: 'Legendre polynomial of degree $n$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'L_n'
+    macro: ""
+    meaning: 'Laguerre polynomial of degree $n$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'Z'
+    macro: ""
+    meaning: 'product $pX''$, a sideways pull'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: '\Lambda'
+    macro: ""
+    meaning: 'eigenvalue of the chain times its length, $\lambda L$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'T_1'
+    macro: ""
+    meaning: 'period of the first mode of the chain'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  - latex: 'C'
+    macro: ""
+    meaning: 'factor $2\pi/\sqrt{g\lambda_1 L}$ in $T_1 = C\sqrt{L}$'
+    concept: ""
+    volume: F4/08-sturm-liouville
+    local: true
+  # Chapter 9, Legendre polynomials and spherical harmonics. A letter marked local has its meaning only in this chapter.
+  - latex: 'a'
+    macro: ""
+    meaning: 'radius of a sphere, of the Earth or of an orbit'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: 'angle round the axis, the longitude east'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'x'
+    macro: ""
+    meaning: 'variable $\cos\theta$'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: 'degree of a Legendre polynomial or harmonic'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'P_\ell'
+    macro: ""
+    meaning: 'Legendre polynomial of degree $\ell$'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'p'
+    macro: ""
+    meaning: 'electric dipole moment'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: 'surface charge density'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'f(\theta)'
+    macro: ""
+    meaning: 'pattern on a sphere'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'c_\ell'
+    macro: ""
+    meaning: 'weight of $P_\ell$ in a pattern'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'Q_\ell'
+    macro: ""
+    meaning: 'axial moment $\sum_i q_i z_i^\ell$'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'E_0'
+    macro: ""
+    meaning: 'uniform field in which a ball sits'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'm'
+    macro: ""
+    meaning: 'order of a harmonic, its turns round the axis'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'P_\ell^m'
+    macro: ""
+    meaning: 'associated Legendre function'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'S_\ell^m'
+    macro: ""
+    meaning: 'Schmidt semi-normalized function'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'Y_\ell^m'
+    macro: ""
+    meaning: 'complex spherical harmonic of quantum mechanics'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: 'degree in the IGRF tables, or the angular speed of a satellite'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'g_n^m'
+    macro: ""
+    meaning: 'Gauss coefficient of a cosine term'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'h_n^m'
+    macro: ""
+    meaning: 'Gauss coefficient of a sine term'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  - latex: 'X'
+    macro: ""
+    meaning: 'northward part of the field of the Earth'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'Y'
+    macro: ""
+    meaning: 'eastward part of the field of the Earth'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'Z'
+    macro: ""
+    meaning: 'downward part of the field of the Earth'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'F'
+    macro: ""
+    meaning: 'strength of the field of the Earth'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: 'declination, the angle of $H$ east of true north'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: 'I'
+    macro: ""
+    meaning: 'inclination of the field below the horizontal'
+    concept: ""
+    volume: F4/09-legendre
+    local: true
+  - latex: '\dot\Omega'
+    macro: ""
+    meaning: 'rate at which the node of an orbit turns'
+    concept: ""
+    volume: F4/09-legendre
+    local: false
+  # Chapter 10, Bessel functions. A letter marked local has its meaning only in this chapter.
+  - latex: 'a'
+    macro: ""
+    meaning: 'radius of a drum head, a can or a ball'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: 'polar angle about the centre'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'S'
+    macro: ""
+    meaning: 'tension of a membrane, a force per length'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: 'mass per area of a membrane'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'u'
+    macro: ""
+    meaning: 'displacement of a membrane from its plane'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: 'speed of waves on a membrane, or of sound'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: 'wavenumber $\omega/c$ of a mode, or the number of a zero'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'eigenvalue $k^2$ of the radial equation, or a wavelength'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: 'diffusivity, or the diameter of a round opening'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'R(r)'
+    macro: ""
+    meaning: 'radial part of a mode'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: '\Phi(\varphi)'
+    macro: ""
+    meaning: 'angle part of a mode'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: 'order of a Bessel function, the number of nodal diameters'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'J_n'
+    macro: ""
+    meaning: 'Bessel function of order $n$'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: '\Gamma(s)'
+    macro: ""
+    meaning: 'gamma function'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: 'Y_n'
+    macro: ""
+    meaning: 'Bessel function of the second kind'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: 'j_{n,k}'
+    macro: ""
+    meaning: '$k$th positive zero of $J_n$'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: 'f_{n,k}'
+    macro: ""
+    meaning: 'frequency $j_{n,k}c/2\pi a$ of the drum mode $(n, k)$'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: '\theta'
+    macro: ""
+    meaning: 'temperature below that of the surface, or an angle'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: '\theta_0'
+    macro: ""
+    meaning: 'starting temperature gap, the same everywhere'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: 'pressure of sound in air'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: 'degree of a spherical harmonic, the order of $j_\ell$'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: 'j_\ell'
+    macro: ""
+    meaning: 'spherical Bessel function of order $\ell$'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: 'z_{\ell,k}'
+    macro: ""
+    meaning: '$k$th zero of $j_\ell''$'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: 'I(\theta)'
+    macro: ""
+    meaning: 'brightness of the Airy pattern at the angle $\theta$'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  - latex: 'v'
+    macro: ""
+    meaning: 'scaled angle $kR\sin\theta$ of the Airy pattern'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: '\theta_1'
+    macro: ""
+    meaning: 'angle of the first dark ring, the Airy resolution limit'
+    concept: ""
+    volume: F4/10-bessel
+    local: true
+  - latex: '\sigma_\mathrm{air}'
+    macro: ""
+    meaning: 'mass per area that the moving air adds to a head'
+    concept: ""
+    volume: F4/10-bessel
+    local: false
+  # Chapter 11, Green's functions. A letter marked local has its meaning only in this chapter.
+  - latex: 'L'
+    macro: ""
+    meaning: 'length of the cord or of a wire'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'u'
+    macro: ""
+    meaning: 'dip of the cord below the line of its posts'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'x'''
+    macro: ""
+    meaning: 'place of the point load'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'w'
+    macro: ""
+    meaning: 'load per length of the cord'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'G(x, x'')'
+    macro: ""
+    meaning: 'Green''s function, the response to a unit point load'
+    concept: ""
+    volume: F4/11-green
+    local: false
+  - latex: 'x_<'
+    macro: ""
+    meaning: 'smaller of $x$ and $x''$'
+    concept: ""
+    volume: F4/11-green
+    local: false
+  - latex: 'x_>'
+    macro: ""
+    meaning: 'larger of $x$ and $x''$'
+    concept: ""
+    volume: F4/11-green
+    local: false
+  - latex: 'f(x)'
+    macro: ""
+    meaning: 'load of the general equation'
+    concept: ""
+    volume: F4/11-green
+    local: false
+  - latex: 'p(x)'
+    macro: ""
+    meaning: 'coefficient of the derivative term in the form of Chapter 8'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'q(x)'
+    macro: ""
+    meaning: 'coefficient of the undifferentiated term'
+    concept: ""
+    volume: F4/11-green
+    local: false
+  - latex: 'u_1'
+    macro: ""
+    meaning: 'free solution that meets the left condition'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'u_2'
+    macro: ""
+    meaning: 'free solution that meets the right condition'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'C'
+    macro: ""
+    meaning: 'constant $p(u_1''u_2 - u_1u_2'')$ of the recipe'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: '\theta'
+    macro: ""
+    meaning: 'temperature of the wire above the room'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: 'thermal conductivity, a spring stiffness, or the wavenumber $\omega/c$'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'm'
+    macro: ""
+    meaning: 'inverse heat length $\sqrt{hP/kA}$ of a wire, or a mass'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: '\mathcal{L}'
+    macro: ""
+    meaning: 'operator $-(pu'')'' + qu$'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'G(t, t'')'
+    macro: ""
+    meaning: 'causal Green''s function, the impulse response'
+    concept: ""
+    volume: F4/11-green
+    local: false
+  - latex: '\phi'
+    macro: ""
+    meaning: 'electric potential'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'z_0'
+    macro: ""
+    meaning: 'height of the charge above the sheet'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: 'charge on each square metre of the sheet'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: 'diffusivity $k/\rho c_p$'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: 'mass per length of the cord'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: 'speed of waves on the cord or of sound'
+    concept: ""
+    volume: F4/11-green
+    local: true
+  - latex: 'G_\omega(x, x'')'
+    macro: ""
+    meaning: 'Green''s function of the cord shaken at $\omega$'
+    concept: ""
+    volume: F4/11-green
+    local: false
+  # Chapter 12, Cartesian tensors. A letter marked local has its meaning only in this chapter.
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'latitude, or a principal value of a tensor'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: '\delta_{ij}'
+    macro: ""
+    meaning: 'Kronecker delta, 1 for equal indices and 0 otherwise'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\partial_i'
+    macro: ""
+    meaning: 'derivative $\partial/\partial x_i$'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\varepsilon_{ijk}'
+    macro: ""
+    meaning: 'Levi-Civita symbol'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\mathsf{R}'
+    macro: ""
+    meaning: 'matrix that turns the axes, $R_{ij} = \hat{\mathbf{e}}''_i\cdot\hat{\mathbf{e}}_j$'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\phi'
+    macro: ""
+    meaning: 'angle the axes turn through, or the twist angle in the lab'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: 'T_{ij}'
+    macro: ""
+    meaning: 'components of a tensor $\mathsf{T}$ of rank 2'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\Pi_{ij}'
+    macro: ""
+    meaning: 'momentum flux $\rho v_iv_j$ of a wind'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\mathbf{L}'
+    macro: ""
+    meaning: 'angular momentum of a rigid body'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: 'I_{ij}'
+    macro: ""
+    meaning: 'inertia tensor $\mathsf{I}$'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: 'I_1'
+    macro: ""
+    meaning: 'principal moment of inertia about the axis $x_1$'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: '\hat{\mathbf{n}}'
+    macro: ""
+    meaning: 'unit vector along an axis or normal to a cut'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: 'I_{\hat{n}}'
+    macro: ""
+    meaning: 'moment of inertia about the line $\hat{\mathbf{n}}$'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: 'period of a twist on two threads, or the temperature'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: 'length of the threads'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: '\mathbf{t}'
+    macro: ""
+    meaning: 'traction, the force per square metre on a cut'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\sigma_\mathrm{n}'
+    macro: ""
+    meaning: 'normal stress on a cut'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: 'shear stress on a cut, or a torque in the lab'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: '\sigma_0'
+    macro: ""
+    meaning: 'stress $F/A$ of a bar pulled along its axis'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: '\sigma_{ij}'
+    macro: ""
+    meaning: 'stress tensor, or the electrical conductivity tensor'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: 'p'
+    macro: ""
+    meaning: 'pressure'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: '\sigma_\pm'
+    macro: ""
+    meaning: 'principal stresses in a plane'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: 'k_{ij}'
+    macro: ""
+    meaning: 'thermal conductivity tensor of a crystal'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: 'k_\parallel'
+    macro: ""
+    meaning: 'thermal conductivity along the crystal axis'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: 'k_\perp'
+    macro: ""
+    meaning: 'thermal conductivity across the crystal axis'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\varepsilon_{ij}'
+    macro: ""
+    meaning: 'relative permittivity tensor'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: '\alpha_{ij}'
+    macro: ""
+    meaning: 'polarizability of a molecule, $p_i = \alpha_{ij}E_j$'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  - latex: 'J_1'
+    macro: ""
+    meaning: 'trace $T_{ii}$, the first invariant'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: 'J_2'
+    macro: ""
+    meaning: 'second invariant of a tensor'
+    concept: ""
+    volume: F4/12-tensors
+    local: true
+  - latex: 'J_3'
+    macro: ""
+    meaning: 'determinant $\det\mathsf{T}$, the third invariant'
+    concept: ""
+    volume: F4/12-tensors
+    local: false
+  # Chapter 13, The calculus of variations. A letter marked local has its meaning only in this chapter.
+  - latex: 'y(x)'
+    macro: ""
+    meaning: 'path, as the depth of a track below the start'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'J[y]'
+    macro: ""
+    meaning: 'functional, one number for each whole path'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'F(x, y, y'')'
+    macro: ""
+    meaning: 'integrand of the functional $J[y]$'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'y'''
+    macro: ""
+    meaning: 'slope of the path'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: 'L[y]'
+    macro: ""
+    meaning: 'length of a curve'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'z(x)'
+    macro: ""
+    meaning: 'height of a hanging chain'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: '\mu'
+    macro: ""
+    meaning: 'mass per unit length of a chain'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: 'U[z]'
+    macro: ""
+    meaning: 'potential energy of a hanging chain'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'T[y]'
+    macro: ""
+    meaning: 'travel time along a path, of a bead or of light'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'a'
+    macro: ""
+    meaning: 'sag of a trial track, or the catenary constant'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: '\eta(x)'
+    macro: ""
+    meaning: 'change of the path, zero at both ends'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: 'size of the change $\varepsilon\eta$'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: '\delta J'
+    macro: ""
+    meaning: 'first variation of $J$'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'C'
+    macro: ""
+    meaning: 'constant of a first integral'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: 'angle through which the wheel has turned'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'Lagrange multiplier'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: 'K[y]'
+    macro: ""
+    meaning: 'constraint functional, held at a fixed value $K_0$'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'G(x, y, y'')'
+    macro: ""
+    meaning: 'integrand of the constraint functional $K[y]$'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'Z'
+    macro: ""
+    meaning: 'height of a chain above a shifted level, $z - \lambda/(\mu g)$'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: 'length of a chain, a loop or a pendulum'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: 'surface tension of a soap film'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: 'refractive index'
+    concept: ""
+    volume: F4/13-variations
+    local: true
+  - latex: 'S[\theta]'
+    macro: ""
+    meaning: 'action $\int (T - V)\,\mathrm{d}t$ of a motion'
+    concept: ""
+    volume: F4/13-variations
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: 'Lagrangian $T - V$'
+    concept: ""
+    volume: F4/13-variations
+    local: true
   # F2 Measurement and Uncertainty
   # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
   # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck

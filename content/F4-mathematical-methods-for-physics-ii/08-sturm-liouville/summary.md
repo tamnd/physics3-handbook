@@ -20,3 +20,36 @@ title: Summary
 - Shooting finds the modes of any chain: step $X' = Z/p$, $Z' = (q - \lambda w)X$ from one end with Runge-Kutta, and change $\lambda$ until the far condition holds. Bisection on the miss gives $\lambda_1 L = 1.4458$ for the plain chain and $1.1160$ with a bead of the mass of the chain.
 - The count of zeros of a shot tells which mode a bracket holds. Runge-Kutta of order four with $20$ steps is good to $4 \times 10^{-6}$, and Euler with $160$ steps is still off by $0.012$.
 - The lab films a ball chain at five lengths. The period follows $T = \qty{1.6684}{s/m^{1/2}} \times \sqrt{L}$, which gives $g$ to about \qty{0.05}{\%}, and the node of mode 2 sits at $\lambda_1/\lambda_2 = 0.1898$ of the length.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\mu$ | the mass per length of a string or chain | @sec:stl-form |
+| $u$ | the sideways swing of a string, later the height $x/L$ | @sec:stl-form |
+| $F_\mathrm{T}$ | the tension of a string or chain | @sec:stl-form |
+| $X(x)$ | the shape of a mode, an eigenfunction | @sec:stl-form |
+| $\omega$ | the angular frequency of a mode | @sec:stl-form |
+| $k$ | the wave number $\omega\sqrt{\mu/F_\mathrm{T}}$ of a string | @sec:stl-form |
+| $L$ | the length of the string or chain | @sec:stl-form |
+| $\lambda$ | the eigenvalue, $\omega^2/g$ for the chain | @sec:stl-form |
+| $S(z)$ | the power series that gives the modes of the chain | @sec:stl-form |
+| $z_n$ | the $n$th zero of $S$ | @sec:stl-form |
+| $A$ | the area of the section of a rod | @sec:stl-form |
+| $p(x)$ | the tension or conductance function of the Sturm-Liouville form | @sec:stl-form |
+| $q(x)$ | the spring term of the Sturm-Liouville form | @sec:stl-form |
+| $w(x)$ | the weight function, which holds the inertia | @sec:stl-form |
+| $s$ | the stiffness per length of a bed of springs | @sec:stl-form |
+| $\mathcal{L}$ | the Sturm-Liouville operator $-(pX')' + qX$ | @sec:stl-eigen |
+| $f(x)$ | the shape expanded in modes | @sec:stl-expansion |
+| $c_n$ | the coefficient of mode $n$ in an expansion | @sec:stl-expansion |
+| $N_n$ | the norm of mode $n$ | @sec:stl-expansion |
+| $E_N$ | the mean-square error after $N$ modes | @sec:stl-expansion |
+| $R[Y]$ | the Rayleigh quotient of a trial shape $Y$ | @sec:stl-rayleigh |
+| $P_n$ | the Legendre polynomial of degree $n$ | @sec:stl-polynomials |
+| $H_n$ | the Hermite polynomial of degree $n$ | @sec:stl-polynomials |
+| $L_n$ | the Laguerre polynomial of degree $n$ | @sec:stl-polynomials |
+| $Z$ | the product $pX'$, a sideways pull divided by $\mu g$ | @sec:stl-shooting |
+| $\Lambda$ | the eigenvalue of the chain times its length, $\lambda L$ | @sec:stl-shooting |
+| $T_1$ | the period of the first mode of the chain | @sec:stl-chain-lab |
+| $C$ | the factor $2\pi/\sqrt{g\lambda_1 L}$ in $T_1 = C\sqrt{L}$ | @sec:stl-chain-lab |

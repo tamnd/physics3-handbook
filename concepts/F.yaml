@@ -1516,3 +1516,17 @@
     en: [anachronisms]
   home: F7/01-reading-the-past/05-rdp-people
   prerequisites: []
+- id: marginalisation
+  term:
+    en: marginalisation
+    vi: biên hoá
+  home: F6/04-bayesian-inference/04-bay-marginal
+  prerequisites: [posterior-distribution]
+- id: credible-interval
+  term:
+    en: credible interval
+    vi: khoảng khả tín
+  forms:
+    en: [credible intervals]
+  home: F6/04-bayesian-inference/05-bay-intervals
+  prerequisites: [posterior-distribution, likelihood-interval]

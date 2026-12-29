@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/01-forces-at-an-angle/notes.md
-source_hash: "6bcc8a74"
+source_hash: "f8e03097"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,4 +42,4 @@ Huấn luyện viên cũng dùng góc ném. Với vận động viên đẩy t�
 
 ## Tiếp theo
 
-Chương 2 của tập này dùng thành phần của lực theo phương chuyển động để tìm công của lực. Lực vuông góc với phương chuyển động không sinh công. Tập S17 đưa vào radian, cùng với chuyển động tròn, trong đó hướng của vận tốc luôn thay đổi. Tập M1 Cơ học, Chương 2, trình bày chuyển động trong hai và ba chiều. Tập đó giải bài toán vật bị ném bằng vectơ, và cả khi có không khí. Tập M1 Cơ học, Chương 4, trở lại với mặt dốc và lực ma sát, dùng vectơ. Ở đó Tập M1 chứng tỏ rằng góc tốt nhất cho dây kéo xe trượt tuyết có $\tan\theta = \mu_k$. Chương này đã tìm ra quy tắc đó bằng cách thử từng góc.
+Chương 2 của tập này dùng thành phần của lực theo phương chuyển động để tìm công của lực. Lực vuông góc với phương chuyển động không sinh công. Chương 10 đưa vào radian, cùng với chuyển động quay, và Tập S17 dùng radian cho chuyển động tròn, trong đó hướng của vận tốc luôn thay đổi. Tập M1 Cơ học, Chương 2, trình bày chuyển động trong hai và ba chiều. Tập đó giải bài toán vật bị ném bằng vectơ, và cả khi có không khí. Tập M1 Cơ học, Chương 4, trở lại với mặt dốc và lực ma sát, dùng vectơ. Ở đó Tập M1 chứng tỏ rằng góc tốt nhất cho dây kéo xe trượt tuyết có $\tan\theta = \mu_k$. Chương này đã tìm ra quy tắc đó bằng cách thử từng góc.
