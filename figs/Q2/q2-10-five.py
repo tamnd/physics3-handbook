@@ -15,7 +15,7 @@ ALT = ("Two pictures with levels at 1, 4 and 9 on a scale of the energy. Picture
 def five(a, b):
     for c in (a, b):
         g = ph.Frame(c, (0, 1), (0, 10), box=(0, 0, 2.6, 2.6))
-        g.axes("", "E", "", "E_1", xticks=(), yticks=(0, 1, 4, 9), over=(0, 0.15), grid=False)
+        g.axes("", "E/E_1", "", "", xticks=(), yticks=(0, 1, 4, 9), over=(0, 0.15), grid=False)
         for n in (1, 2, 3):
             c.segment(g(0.12, n * n), g(1, n * n), color="ink", width=style.VECTOR)
         if c is a:

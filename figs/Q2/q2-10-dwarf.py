@@ -34,7 +34,7 @@ def dwarf(a, b):
         a.circle((x, 1.5), k * r, color=color, width=style.CURVE)
         a.text((x, 0.2), name, color=color, pos="below")
     g = ph.Frame(b, (0, 1.5), (0, 14), box=(0, 0, 4.4, 3.0))
-    g.axes(r"M/M_\odot", "R", "", "1000 km", xticks=(0, 0.5, 1, 1.5), yticks=(0, 4, 8, 12), over=(0.12, 0.3))
+    g.axes(r"M/M_\odot", "R", "", r"1000\,km", xticks=(0, 0.5, 1, 1.5), yticks=(0, 4, 8, 12), over=(0.12, 0.3))
     g.curve(radius, 0.18, 1.45, color="ink")
     g.point(MASS, RADIUS, color="accent", r=2.8)
     b.text(g(MASS, RADIUS), "Sirius B", pos="below", color="accent", gap=5)

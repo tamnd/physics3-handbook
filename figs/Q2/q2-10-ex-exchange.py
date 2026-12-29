@@ -24,10 +24,10 @@ ALT = ("Two logarithmic scales, n from 2 to 5 and the energy from 0.0001 to 1 el
        "at 0.00042 and 0.00024 for n equal to 3 and 4.")
 
 
-@figure("q2-10-ex-exchange", size=(0.85 * FULL, 3.2), alt=ALT)
+@figure("q2-10-ex-exchange", size=(0.85 * FULL, 2.8), alt=ALT)
 def exchange(c):
     lg = math.log10
-    g = ph.Frame(c, (lg(1.8), lg(5.4)), (-4, 0), box=(0, 0, 6.0, 4.8))
+    g = ph.Frame(c, (lg(1.8), lg(5.4)), (-4, 0), box=(0, 0, 7.0, 4.2))
     g.axes("n", "2K", "", "eV", xticks=[lg(n) for n in (2, 3, 4, 5)], xticklabels=["2", "3", "4", "5"], yticks=range(-4, 1),
            yticklabels=["0.0001", "0.001", "0.01", "0.1", "1"], over=(0.15, 0.35))
     for k in range(-4, 0):
