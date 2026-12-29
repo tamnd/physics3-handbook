@@ -36,7 +36,7 @@ Does a large magnification show more detail on its own? It does not, because a m
 $$ \mathrm{NA} = n \sin\alpha , $$ {#eq:opi-na}
 the same quantity as for a fibre in @sec:rfr-fibres. A dry objective marked $40\times$ often has $\mathrm{NA} = 0.65$, which takes in a cone of half-angle $40.5^\circ$ in air.
 
-In air $n = 1$, so the numerical aperture is less than 1. Total internal reflection makes the limit worse, because a thin cover glass, with $n = 1.52$, lies on the object. A ray that meets its top surface at more than $41.1^\circ$ from the normal cannot leave into the air (@sec:rfr-tir). A drop of oil with nearly the index of the glass removes this surface, so the rays go straight on into the objective. An oil immersion objective reaches $\mathrm{NA} = 1.25$ or more. In oil of index 1.515 this is a cone of half-angle $55.6^\circ$. Later in this chapter the numerical aperture also sets the finest detail that a microscope shows.
+In air $n = 1$, so the numerical aperture is less than 1. Total internal reflection makes the limit worse, because a thin cover glass, with $n = 1.52$, lies on the object. A ray that meets its top surface at more than $41.1^\circ$ from the normal cannot leave into the air (@sec:rfr-tir). A drop of oil with nearly the index of the glass removes this surface, so the rays go straight on into the objective. An oil immersion objective reaches $\mathrm{NA} = 1.25$ or more. In oil of index 1.515 this is a cone of half-angle $55.6^\circ$. The numerical aperture also sets the finest detail that a microscope shows (@sec:opi-resolution).
 
 ::: check chk:opi-microscope
 1. An objective marked $10\times$ is used with an eyepiece marked $15\times$. Find the angular magnification.

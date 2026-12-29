@@ -1,0 +1,7 @@
+title: The fast Fourier transform
+budget: 28
+concepts: []
+figures: [f5-10-opening, f5-10-sines, f5-10-butterfly, f5-10-cost, f5-10-alias, f5-10-leakage]
+sims: [fft-alias]
+data: []
+sources: [young1800, cooley1965, heideman1984, shannon1949, harris1978, newman2013, press2007]

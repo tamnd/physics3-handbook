@@ -1862,3 +1862,9 @@
     vi: tuế sai đều
   home: M3/08-tops-and-gyroscopes/04-gyr-precession
   prerequisites: [heavy-symmetric-top, precession]
+- id: sleeping-top
+  term:
+    en: sleeping top
+    vi: con quay ngủ
+  home: M3/08-tops-and-gyroscopes/05-gyr-nutation
+  prerequisites: [heavy-symmetric-top, steady-precession]

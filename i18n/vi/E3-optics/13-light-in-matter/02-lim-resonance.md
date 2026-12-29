@@ -1,7 +1,7 @@
 ---
 title: Tán sắc và hấp thụ gần cộng hưởng
 source: content/E3-optics/13-light-in-matter/02-lim-resonance.md
-source_hash: "aee84dd9"
+source_hash: "89343e78"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Bước thứ hai dùng $N_\mathrm{e}e^2/m_\mathrm{e} = \varepsilon_0\omega_\mat
 
 Cả hai phần đều đến từ một hàm duy nhất $\chi(\omega)$, nên chúng ràng buộc với nhau. F4 chỉ ra rằng ràng buộc này đúng với mọi vật, không chỉ với electron gắn với lò xo. Các hệ thức Kramers-Kronig cho $\chi'$ ở mỗi tần số từ $\chi''$ ở mọi tần số (@sec:ctr-kramers-kronig). Một vật làm lệch ánh sáng ở một tần số nào đó thì phải hấp thụ ở một tần số khác. Thủy tinh trong suốt trong vùng nhìn thấy, nhưng chiết suất của nó ở đó bằng 1,5 vì nó hấp thụ trong vùng tử ngoại và vùng hồng ngoại.
 
-@fig:lim-window ghép các phần lại cho một loại thủy tinh thật. Trong cửa sổ giữa các cộng hưởng tử ngoại và hồng ngoại, chiết suất giảm chậm theo bước sóng. Đó là tán sắc thường, và nó tạo ra các màu của lăng kính. Ở mỗi mép cửa sổ có một dải hấp thụ, với tán sắc dị thường bên trong. Mép ở phía tử ngoại góp phần giúp kính cửa sổ chặn phần lớn tia tử ngoại gây bỏng da. Các mục sau đo cửa sổ này bằng lăng kính và bằng định luật Beer-Lambert.
+@fig:lim-window ghép các phần lại cho một loại thủy tinh thật. Trong cửa sổ giữa các cộng hưởng tử ngoại và hồng ngoại, chiết suất giảm chậm theo bước sóng. Đó là tán sắc thường, và nó tạo ra các màu của lăng kính. Ở mỗi mép cửa sổ có một dải hấp thụ, với tán sắc dị thường bên trong. Mép ở phía tử ngoại góp phần giúp kính cửa sổ chặn phần lớn tia tử ngoại gây bỏng da. @sec:lim-prism-lab đo cửa sổ này bằng lăng kính, và @sec:lim-absorption bằng định luật Beer-Lambert.
 
 ::: figure fig:lim-window {fig=e3-13-window width=1}
 Thủy tinh nằm giữa các cộng hưởng của nó. Chiết suất của N-BK7 (nét liền) và hệ số tắt của nó (nét đứt) theo bước sóng trên trục logarit, từ ba số hạng của công thức SCHOTT. Mỗi số hạng được thêm tắt dần để vẽ các cộng hưởng, ở \qty{77}{nm}, \qty{141}{nm} và \qty{10.2}{\mu m}. Độ lớn của tắt dần được chọn cho hình vẽ, và gần các cộng hưởng các đường cong chỉ là mô hình. Giữa các cộng hưởng, trong khoảng mà SCHOTT đã đo (có đánh dấu), chiết suất khớp với công thức đo được trong phạm vi 0,003. Vùng nhìn thấy (tô màu) nằm trong một cửa sổ rộng của tán sắc thường.

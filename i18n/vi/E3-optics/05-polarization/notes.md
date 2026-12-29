@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/05-polarization/notes.md
-source_hash: "2eb6e2bb"
+source_hash: "f01b4cbe"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Năm 1809, François Arago phát hiện rằng ánh sáng của bầu trời xan
 
 ## Đi tiếp đến đâu
 
-Chương 6 dẫn ra các công thức Fresnel và chỉ ra vì sao ánh chói từ mặt hồ nằm ngang. Ở góc Brewster, phản xạ của một trạng thái phân cực biến mất. Chương 13 giải thích vì sao bầu trời ở @sec:pol-nature có màu xanh. E4 dẫn ra sự phân cực của bầu trời từ trường của lưỡng cực. E4 dẫn ra $n_\mathrm{o}$ và $n_\mathrm{e}$ từ tenxơ điện môi của tinh thể. Q6 xem sự phân cực của một photon như trạng thái hai mức, viết bằng chính các vectơ ở @tbl:pol-jones-vectors.
+Chương 6 dẫn ra các công thức Fresnel và chỉ ra vì sao ánh chói từ mặt hồ nằm ngang. Ở góc Brewster, phản xạ của một trạng thái phân cực biến mất. Chương 13 giải thích vì sao bầu trời ở @sec:pol-nature có màu xanh (@sec:lim-scattering). E4 dẫn ra sự phân cực của bầu trời từ trường của lưỡng cực. E4 dẫn ra $n_\mathrm{o}$ và $n_\mathrm{e}$ từ tenxơ điện môi của tinh thể. Q6 xem sự phân cực của một photon như trạng thái hai mức, viết bằng chính các vectơ ở @tbl:pol-jones-vectors.
 
 ## Dữ liệu
 

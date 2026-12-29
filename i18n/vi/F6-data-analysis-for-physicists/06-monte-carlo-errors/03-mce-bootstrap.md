@@ -1,7 +1,7 @@
 ---
 title: Phương pháp bootstrap
 source: content/F6-data-analysis-for-physicists/06-monte-carlo-errors/03-mce-bootstrap.md
-source_hash: "08249e11"
+source_hash: "35dd5c3b"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Sai số bootstrap đến từ $B$ mẫu ngẫu nhiên, nên chính nó cũng c�
 
 Thêm mẫu không bù được cho một mẫu dữ liệu nhỏ. Sai số bootstrap của trung bình của 15 chu kì tự nó đã bất định khoảng $1/\sqrt{2 \times 14} = 19$ phần trăm, vì $s$ cũng bất định như thế. Độ bất định ấy thuộc về dữ liệu, và không giá trị nào của $B$ xóa được nó. Efron và Tibshirani nhận thấy 200 mẫu hiếm khi là quá ít cho một sai số, và họ khuyên dùng khoảng 1000 mẫu cho một khoảng [@efron1993].
 
-Bootstrap giả định các số đo độc lập. Lấy mẫu lại từng điểm của một chuỗi Markov phá vỡ tương quan từ bước này sang bước sau. Khi đó bootstrap trả về sai số ngây thơ $\sigma/\sqrt{N}$ của trường hợp không tương quan. Cách sửa nối mục này với mục trước. Hãy lấy mẫu lại nguyên các khối của chuỗi, với các khối dài hơn nhiều so với $\tau_\mathrm{int}$, để mỗi khối mang theo tương quan của riêng nó. Bootstrap theo khối này làm cho một thống kê bất kì của chuỗi điều mà phương pháp khối làm cho trung bình của nó.
+Bootstrap giả định các số đo độc lập. Lấy mẫu lại từng điểm của một chuỗi Markov phá vỡ tương quan từ bước này sang bước sau. Khi đó bootstrap trả về sai số ngây thơ $\sigma/\sqrt{N}$ của trường hợp không tương quan. Cách sửa nối mục này với mục trước. Hãy lấy mẫu lại nguyên các khối của chuỗi, với các khối dài hơn nhiều so với $\tau_\mathrm{int}$, để mỗi khối mang theo tương quan của riêng nó. Bootstrap theo khối này làm cho một thống kê bất kì của chuỗi điều mà phương pháp khối làm cho trung bình của nó. @sec:mce-failures thử nó trên chuỗi AR(1).
 
 ::: check chk:mce-bootstrap
 1. Rút một mẫu bootstrap gồm 15 số đo. Xác suất để một số đo cho trước bị bỏ sót là bao nhiêu?

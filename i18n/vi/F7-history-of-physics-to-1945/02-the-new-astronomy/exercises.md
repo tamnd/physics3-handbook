@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-history-of-physics-to-1945/02-the-new-astronomy/exercises.md
-source_hash: "f66693fd"
+source_hash: "8cdcb0df"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,4 +88,46 @@ Viết tổng bình phương của phép khớp @eq:nas-elongation là $S(A, B, 
 
 ::: exercise exr:nas-callisto-radius (Dao động của Callisto tính bằng phút) {level=2 kind=computation}
 Quỹ đạo của Callisto có bán kính 1 882 700 km [@jplsatelem2026]. Ngày 31 tháng 1 năm 1610, Sao Mộc cách Trái Đất 4,5641 au, với đường kính 43,195″ [@horizons2026]. Lấy 1 au là 149 597 870,7 km. (a) Tìm khoảng cách lớn nhất từ Callisto đến Sao Mộc đêm ấy, tính bằng phút cung. (b) Viết nó theo đường kính Sao Mộc. (c) Biên độ 11,97′ của Galileo sẽ cho bán kính quỹ đạo bao nhiêu, với cùng khoảng cách đến Sao Mộc? (d) Từ ngày 7 tháng 1 đến ngày 2 tháng 3, khoảng cách đến Sao Mộc tăng từ 4,275 au lên 5,030 au [@horizons2026]. Dao động của Callisto co lại bao nhiêu phần?
+:::
+
+## Marius, cuộc tranh chấp và tên gọi
+
+::: exercise exr:nas-calendars (Hai bộ lịch) {level=1 kind=computation}
+Năm 1610, lịch Gregorius đi trước lịch Julius mười ngày (@sec:nas-marius). (a) Đêm đầu tiên của Marius là ngày 29 tháng 12 năm 1609 theo lịch Julius. Hãy cho ngày theo lịch Gregorius. (b) Đêm đầu tiên của Galileo là ngày 7 tháng 1 năm 1610 theo lịch Gregorius. Hãy cho ngày theo lịch Julius. (c) Kepler ghi lần đầu ông thấy một mặt trăng vào sáng ngày 30 tháng 8 năm 1610 "theo lịch mới" [@kepler1859, p. 510]. Hãy cho ngày ấy theo lịch cũ mà nhiều người đọc theo đạo Tin Lành của ông vẫn dùng.
+:::
+
+::: exercise exr:nas-synodic-io (Chu kì giao hội của Io) {level=1 kind=computation}
+Chu kì thiên văn của Io và của Callisto là $\qty{1.769138}{d}$ và $\qty{16.689003}{d}$, và chu kì của Sao Mộc là $\qty{4332.589}{d}$ [@horizons2026]. (a) Dùng @eq:nas-synodic-moon để tìm chu kì giao hội của mỗi mặt trăng. (b) Mỗi chu kì giao hội dài hơn chu kì thiên văn bao nhiêu phút? (c) Chu kì của Io theo Marius sai khác chu kì giao hội không quá 0,1 phút (@tbl:nas-marius). Ông có thể phân biệt hai chu kì của Io không? Với Callisto thì sao?
+:::
+
+::: exercise exr:nas-modern-law (Định luật thứ ba từ hai mặt trăng theo số liệu hiện đại) {level=2 kind=data}
+Khoảng cách trung bình của Io và của Callisto đến Sao Mộc là 421 769 km và 1 882 799 km, và chu kì thiên văn của chúng là $\qty{1.769138}{d}$ và $\qty{16.689003}{d}$ [@horizons2026]. (a) Tìm $k$ trong @eq:nas-third-law từ hai mặt trăng này. (b) Dự đoán chu kì của Callisto từ chu kì của Io với $k = 3/2$, và cho hiệu số tính bằng phút. (c) So độ lệch của $k$ của bạn quanh $3/2$ với độ lệch trong @ex:nas-two-moons. Điều gì tạo nên sự khác biệt?
+:::
+
+::: exercise exr:nas-lean (Các mặt trăng nghiêng bao nhiêu) {level=2 kind=estimation}
+Tháng 1 năm 1610, Trái Đất ở cách mặt phẳng quỹ đạo của Callisto $1{,}99°$ về phía bắc và cách mặt phẳng quỹ đạo của Ganymede $2{,}69°$ về phía bắc. Tháng 2 năm 1614, nó ở cách mặt phẳng của Callisto $2{,}67°$ về phía nam [@horizons2026]. Lấy quỹ đạo của Callisto là 13,17 đường kính Sao Mộc và quỹ đạo của Ganymede là 7,49. (a) Khi một mặt trăng đi qua phía trước hay phía sau Sao Mộc, nó ở cách đường thẳng qua Sao Mộc bao xa về phía bắc hay phía nam, tính bằng đường kính Sao Mộc, trong mỗi trường hợp? (b) Đổi câu trả lời thứ nhất ra giây cung với đường kính $\qty{43.2}{″}$. (c) Vì sao độ nghiêng đổi dấu giữa năm 1610 và năm 1614, và vì sao điều đó làm đổ lập luận của Galileo ở @sec:nas-marius?
+:::
+
+## Những người đọc đầu tiên
+
+::: exercise exr:nas-thirty-times (Gần hơn và lớn hơn) {level=1 kind=computation}
+Kính thiên văn đầu tiên của Galileo làm vật trông "gần hơn ba lần và lớn hơn chín lần", chiếc thứ hai "lớn hơn trên sáu mươi lần", và chiếc tốt nhất "lớn hơn gần một nghìn lần, và gần hơn trên ba mươi lần" [@galilei1892, p. 61], bản dịch của chúng tôi. (a) Chứng tỏ rằng mỗi cặp số cho dụng cụ đầu tiên và dụng cụ cuối cùng là một khẳng định. (b) Chiếc thứ hai làm vật trông gần hơn bao nhiêu lần? (c) Tháng 1 năm 1610, Sao Mộc rộng $\qty{43.2}{″}$. Qua kính tốt nhất, nó trông lớn đến đâu? So nó với Mặt Trăng, rộng khoảng 31′ khi nhìn bằng mắt thường.
+:::
+
+::: exercise exr:nas-horky-night (Các đốm của Horky) {level=2 kind=data}
+Lúc 19 h UT ngày 25 tháng 4 năm 1610, Sao Mộc rộng $\qty{33.9}{″}$. Io ở cách nó 84″ về phía đông, và Callisto cách 332″ về phía tây. Từ 18 h đến 21 h, khoảng cách về phía đông của Io giảm từ 91″ xuống 65″ [@horizons2026] (bộ dữ liệu `marius-1614`). (a) Viết khoảng cách của Io và của Callisto lúc 19 h theo đường kính Sao Mộc. (b) Io chuyển động nhanh đến đâu, tính bằng giây cung mỗi giờ, và về phía nào? (c) Khoảng cách lớn nhất của Io đêm ấy là 100″, và mỗi ngày nó đi thêm $203{,}4°$ trên vòng tròn của nó, theo chuyển động ngày của Marius (bộ dữ liệu `marius-1614`). Lấy khoảng cách về phía đông của nó là $100'' \cos\varphi$. Tìm $\varphi$ lúc 19 h và vị trí của Io 24 h sau đó. Horky sẽ thấy gì vào tối hôm sau nếu các đốm là các mặt trăng, và nếu chúng là các ảnh phản xạ?
+:::
+
+::: exercise exr:nas-chalk (Hình vẽ ngoài tầm mắt) {level=1 kind=context}
+Kepler và Ursinus mỗi người vẽ bằng phấn lên tường điều mình thấy, ngoài tầm mắt của người kia, rồi so các hình vẽ [@kepler1859, p. 511]. (a) Quy tắc này chống lại loại sai số nào? (b) Hãy kể một sai số mà nó không bắt được, dựa vào điều Kepler nói về kính thiên văn của Tuyển hầu [@kepler1859, p. 510]. (c) Bước nào về sau trong báo cáo của Kepler chống lại loại sai số thứ hai ấy?
+:::
+
+## Thực hành: mặt trăng ngoài cùng qua ống nhòm
+
+::: exercise exr:nas-lab-cut (Đặt ngưỡng ở đâu) {level=2 kind=estimation}
+Ganymede lắc ra xa đến 7,4 đường kính Sao Mộc và Callisto đến 13,2 (@sec:nas-moons-lab). (a) Trong bản ghi mô phỏng, mỗi số đọc bằng khoảng cách thật nhân với 0,913. Khi đó Ganymede và Callisto ra xa đến đâu? Ngưỡng 8 đường kính có an toàn không? (b) Giả sử thay vào đó các số đọc của bạn lớn gấp 1,342 lần, như các phút của Galileo. Ngưỡng 8 còn an toàn không? Hãy cho khoảng các ngưỡng an toàn. (c) Galileo đặt ngưỡng ở 9′ với khoảng cách lớn nhất 14′, còn bài thực hành đặt nó ở 8 với biên độ 12,03. So hai ngưỡng theo phần của dao động.
+:::
+
+::: exercise exr:nas-lab-line (Đường thẳng quay trong bản ghi của bạn) {level=3 kind=data}
+Phép khớp với bản ghi mô phỏng của @sec:nas-moons-lab cho chu kì ly giác $\qty{16.594}{d} \pm \qty{0.046}{d}$, và các con số của Galileo cho $\qty{16.613}{d} \pm \qty{0.159}{d}$. Chu kì quỹ đạo của Callisto là $\qty{16.690}{d}$ [@jplsatelem2026]. Gần lúc xung đối, đường nối từ Trái Đất đến Sao Mộc quay về phía tây với tốc độ $\omega$, tính bằng độ mỗi ngày, nên chu kì ly giác $T$ thỏa mãn $1/T = 1/T_\mathrm{orb} + \omega/360°$. (a) Tìm $\omega$ từ bản ghi mô phỏng, kèm độ bất định, và nói nó cách số không bao nhiêu sai số chuẩn. (b) Làm như thế với các con số của Galileo. (c) Horizons cho $\qty{16.598}{d}$ cho các tuần của bài thực hành. Điều đó ứng với $\omega$ nào? (d) Bản ghi của chính bạn, xử lí như trong bài thực hành, có cho thấy đường thẳng quay không?
 :::

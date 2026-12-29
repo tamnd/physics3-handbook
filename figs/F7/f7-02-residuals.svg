@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.66pt" height="164.53pt" viewBox="0 0 299.66 164.53">
 <!-- figure f7-02-residuals from figs/F7/f7-02-residuals.py, function residuals; fig:nas-residuals -->
-<metadata id="m3-figure">{"name": "f7-02-residuals", "source": "figs/F7/f7-02-residuals.py", "function": "residuals", "labels": ["fig:nas-residuals"], "sha256": "22833647e10a42f6ca6d30adad3a9b10872c81b19f1159bd1d50a51099596fa2", "alt": "A graph of computed minus observed longitude in minutes of arc, from minus 3 to plus 3, against the year from 1578 to 1606. Twelve hollow marks lie between minus 2 and plus 2.2 minutes; the highest, at 1589, is labelled 2 minutes 12 seconds. A shaded band runs from minus 2 to plus 2 minutes and is labelled Tycho's sextants, about 2 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-residuals", "source": "figs/F7/f7-02-residuals.py", "function": "residuals", "labels": ["fig:nas-residuals"], "sha256": "abe9bf1f0a20a325b6f42af810b0a03a24da13c8c5323e416d1a016bce1cc372", "alt": "A graph of computed minus observed longitude in minutes of arc, from minus 3 to plus 3, against the year from 1578 to 1606. Twelve hollow marks lie between minus 2 and plus 2.2 minutes; the highest, at 1589, is labelled 2 minutes 12 seconds. A shaded band runs from minus 2 to plus 2 minutes and is labelled Tycho's sextants, about 2 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

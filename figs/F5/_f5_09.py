@@ -3,7 +3,9 @@
 shoot, secant, levels, tridiag, fin, count, eigenvalue, vector and hamiltonian repeat Shoot, Secant, Levels, Tridiag,
 Fin, Count, Eigenvalue, Vector and Hamiltonian of eigen.go, operation for operation, so the numbers agree with the
 Go output to the digits it prints. shoot_path is shoot that also keeps x, y after every step, for drawing. well_c
-is the constant c = hbar^2/(2 m) of Example_tiltedWell in eV nm^2, and well_v its potential energy.
+is the constant c = hbar^2/(2 m) of Example_tiltedWell in eV nm^2, and well_v its potential energy. beam_end repeats
+BeamEnd of beam.go, and square_levels and ruler_fit the helpers squareLevels of wells_test.go and rulerFit of
+lab_test.go.
 """
 
 import math
@@ -184,3 +186,63 @@ def well_v(f, v0=0.5, w=3.0):
             return -v0 + 0.1 * f * z
         return 0.0
     return v
+
+
+def beam_end(b, n):
+    """The determinant of the two shots of a clamped beam over cosh b, as BeamEnd."""
+    b4 = b * b * b * b
+
+    def f(y):
+        return [y[1], y[2], y[3], b4 * y[0]]
+
+    def end(u2, u3):
+        h = 1 / n
+        y = [0.0, 0.0, u2, u3]
+        for _ in range(n):
+            k1 = f(y)
+            k2 = f([y[j] + h / 2 * k1[j] for j in range(4)])
+            k3 = f([y[j] + h / 2 * k2[j] for j in range(4)])
+            k4 = f([y[j] + h * k3[j] for j in range(4)])
+            y = [y[j] + h / 6 * (k1[j] + 2 * k2[j] + 2 * k3[j] + k4[j]) for j in range(4)]
+        return y[2], y[3]
+
+    p2, p3 = end(1, 0)
+    q2, q3 = end(0, 1)
+    return (p2 * q3 - p3 * q2) / math.cosh(b)
+
+
+def square_levels(v0, w, c):
+    """The two lowest levels of a square well from the matching conditions without poles, as squareLevels."""
+    a = w / 2
+    z0 = a * math.sqrt(v0 / c)
+
+    def eta(x):
+        return math.sqrt(z0 * z0 - x * x)
+
+    even = levels(lambda x: x * math.sin(x) - eta(x) * math.cos(x), 1e-9, z0, 0.01, 1e-14)
+    odd = levels(lambda x: x * math.cos(x) + eta(x) * math.sin(x), 1e-9, z0, 0.01, 1e-14)
+    return -v0 + c * (even[0] / a) ** 2, -v0 + c * (odd[0] / a) ** 2
+
+
+def ruler_fit(l, f):
+    """K, delta and their standard errors from the line 1/sqrt(f) = (L + delta)/sqrt(K), as rulerFit."""
+    n = float(len(l))
+    sx = sy = sxx = sxy = 0.0
+    for i in range(len(l)):
+        y = 1 / math.sqrt(f[i])
+        sx, sy, sxx, sxy = sx + l[i], sy + y, sxx + l[i] * l[i], sxy + l[i] * y
+    dd = n * sxx - sx * sx
+    s = (n * sxy - sx * sy) / dd
+    c = (sy - s * sx) / n
+    r2 = 0.0
+    for i in range(len(l)):
+        r = 1 / math.sqrt(f[i]) - s * l[i] - c
+        r2 += r * r
+    sig = math.sqrt(r2 / (n - 2))
+    k, delta = 1 / (s * s), c / s
+    sl = 0.0
+    for i in range(len(l)):
+        sl += (l[i] + delta) * (l[i] + delta)
+    dk = 2 * k * sig * math.sqrt(n / dd) / s
+    ddelta = sig / s * math.sqrt(sl / dd)
+    return k, delta, dk, ddelta

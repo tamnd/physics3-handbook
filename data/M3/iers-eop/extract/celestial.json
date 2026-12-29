@@ -1,0 +1,31 @@
+{
+ "first_mjd": 45700,
+ "last_mjd": 61372,
+ "zero_before_1984": true,
+ "model": "IAU 2000 (header of the file)",
+ "1984-1999": {
+  "days": 5844,
+  "rms_dX_mas": 0.304,
+  "rms_dY_mas": 0.315,
+  "max_dX_mas": 2.718,
+  "max_dY_mas": 3.287,
+  "median_sig_dX_mas": 0.196,
+  "median_sig_dY_mas": 0.22
+ },
+ "2000-2026": {
+  "days": 9829,
+  "rms_dX_mas": 0.228,
+  "rms_dY_mas": 0.193,
+  "max_dX_mas": 1.286,
+  "max_dY_mas": 1.227,
+  "median_sig_dX_mas": 0.073,
+  "median_sig_dY_mas": 0.078
+ },
+ "circle_2000_2026": {
+  "period_d": 437.5,
+  "retrograde_mas": 0.136,
+  "prograde_mas": 0.005,
+  "rms_rest_mas": 0.21,
+  "rms_before_mas": 0.299
+ }
+}

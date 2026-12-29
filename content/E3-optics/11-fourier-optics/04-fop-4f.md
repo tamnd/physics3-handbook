@@ -76,7 +76,7 @@ from the axis. That is ten times the radius of the pinhole, so the card stops it
 A pinhole that cleans a beam, for the numbers of @ex:fop-pinhole. (a) The set-up, not to scale: a lens of \qty{50}{mm}, a pinhole \qty{60}{\micro m} across in its focal plane, and a lens of \qty{200}{mm}. (b) The irradiance across the focal plane, on a logarithmic scale. The spot of the beam fits inside the pinhole, whose edges are dashed. The light of the ripple lands \qty{325}{\micro m} out on each side. (c) The beam before and after, across its width: the ripple is gone, and the beam is four times as wide.
 :::
 
-Experiments of this kind are old. Porter described them in 1906, with an arc lamp, a lens and a wire gauze [@porter1906]. Abbe had used the same idea about thirty years before to explain the microscope, as @sec:fop-imaging shows.
+Experiments of this kind are old. Porter described them in 1906, with an arc lamp, a lens and a wire mesh [@porter1906]. Abbe had used the same idea about thirty years before to explain the microscope, as @sec:fop-imaging shows.
 
 ::: check chk:fop-4f
 1. A 4f system has two lenses of \qty{200}{mm}. Where is the image of a point of the mask \qty{2.0}{mm} above the axis? Where is it when the second lens is replaced by one of \qty{100}{mm}, with the lens and the screen moved to its focal planes?

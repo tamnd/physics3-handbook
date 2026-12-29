@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/11-fourier-optics/notes.md
-source_hash: "a20eac54"
+source_hash: "b1add411"
 translator: agent
 reviewed_by: ""
 ---

@@ -73,11 +73,11 @@ Each displaced electron and its nucleus form a dipole. The nucleus stays at its 
 $$ \tilde{P} = -N_\mathrm{e}e\tilde{x} = \frac{N_\mathrm{e}e^2}{m_\mathrm{e}}\,\frac{\tilde{E}}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} . $$
 E1 wrote the polarization of a dielectric as $P = \varepsilon_0\chi E$ (@eq:cap-chi). Compare the two, and the susceptibility of the electrons is
 $$ \chi(\omega) = \frac{\omega_\mathrm{p}^2}{\omega_0^2 - \omega^2 + \mathrm{i}\gamma\omega} , \qquad \omega_\mathrm{p}^2 = \frac{N_\mathrm{e}e^2}{\varepsilon_0m_\mathrm{e}} . $$ {#eq:lim-chi}
-The constant $\omega_\mathrm{p}$ has the unit of an angular frequency, as you can check from the units of $N_\mathrm{e}$, $e$, $\varepsilon_0$ and $m_\mathrm{e}$. It grows with the number of electrons, and it sets how strongly the material answers the field. A later section, on metals, gives it its name, the plasma frequency.
+The constant $\omega_\mathrm{p}$ has the unit of an angular frequency, as you can check from the units of $N_\mathrm{e}$, $e$, $\varepsilon_0$ and $m_\mathrm{e}$. It grows with the number of electrons, and it sets how strongly the material answers the field. The section on metals, @sec:lim-metals, gives it its name, the plasma frequency.
 
 The susceptibility is now a function of the frequency, and in general a complex number. Its phase tells how far the polarization lags the field. @sec:lim-resonance follows the complex case near the resonance. Here take frequencies well away from it, where $\gamma\omega$ is small next to $|\omega_0^2 - \omega^2|$. Then $\chi$ is real.
 
-Chapter 1 found that $n = \sqrt{\kappa}$, where $\kappa = 1 + \chi$ is the dielectric constant (@eq:lit-maxwell-index). This chapter writes $1 + \chi$ in full, because the next section needs the letter $\kappa$ for another quantity. The index of the electrons on springs is then given by
+Chapter 1 found that $n = \sqrt{\kappa}$, where $\kappa = 1 + \chi$ is the dielectric constant (@eq:lit-maxwell-index). This chapter writes $1 + \chi$ in full, because @sec:lim-resonance needs the letter $\kappa$ for another quantity. The index of the electrons on springs is then given by
 $$ n^2 = 1 + \frac{\omega_\mathrm{p}^2}{\omega_0^2 - \omega^2} . $$ {#eq:lim-index}
 This answers the question of Chapter 1. The index depends on the frequency, because the swing of the electrons does.
 
@@ -89,7 +89,7 @@ For $\omega > 0$ the right side is positive. So $n^2$, and with it $n$, grows wi
 
 Blue light has a higher frequency than red light. So below the resonance the index is larger for blue, and a prism bends blue light more. This is the order of the colours in @fig:lim-opening (a). The growth is faster close to the resonance, because the denominator of the derivative goes to zero there. That is why the curve of @fig:lim-opening (b) rises faster towards the ultraviolet.
 
-@fig:lim-n-squared draws @eq:lim-index over a wide range of frequency. It has three parts. Below $\omega_0$ the index is above 1 and grows. Between $\omega_0$ and $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the value of $n^2$ is negative. No real index exists there, and no wave can travel into the material. The light is reflected, as @sec:lim-resonance shows. Above $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the index is real again, but less than 1. This is the case of X-rays in glass. There the phase of the wave moves faster than $c$. No signal does, as the later section on the group index shows.
+@fig:lim-n-squared draws @eq:lim-index over a wide range of frequency. It has three parts. Below $\omega_0$ the index is above 1 and grows. Between $\omega_0$ and $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the value of $n^2$ is negative. No real index exists there, and no wave can travel into the material. The light is reflected, as @sec:lim-resonance shows. Above $\sqrt{\omega_0^2 + \omega_\mathrm{p}^2}$ the index is real again, but less than 1. This is the case of X-rays in glass. There the phase of the wave moves faster than $c$. No signal does, as @sec:lim-group shows.
 
 ::: figure fig:lim-n-squared {fig=e3-13-n-squared width=1}
 The square of the index from @eq:lim-index, with no damping and with $\omega_\mathrm{p} = \omega_0$. Below $\omega_0$, $n^2 > 1$ and it rises towards the resonance. From $\omega_0$ to $\sqrt{2}\,\omega_0$, $n^2 < 0$: no wave travels into the material, and the light is reflected (grey band). Above $\sqrt{2}\,\omega_0$, $0 < n^2 < 1$, so $n < 1$. At high frequency $n^2$ goes to 1, and the material is like vacuum.
@@ -161,7 +161,7 @@ The model fails for four reasons, and most of them point to physics beyond this 
 - The field at an atom is not the field of the wave. In a dense material the dipoles of the neighbours add a field of their own. This local field changes the relation between $N_\mathrm{e}$ and $n$, and E4, Chapter 3, "Fields in matter", derives it.
 - Electrons in atoms obey quantum mechanics. An atom absorbs at the frequencies of the jumps between its levels, and quantum theory gives each jump a weight. These weights explain why the fit needs only 0.37 of the outer electrons. The model still gives the right form of $n(\omega)$, for a reason that the volumes on quantum physics give.
 
-So the model is a good guide, and a poor table of numbers. A later section fits the formula of Sellmeier, a sum of such terms, to measured indices.
+So the model is a good guide, and a poor table of numbers. @sec:lim-dispersion fits the formula of Sellmeier, a sum of such terms, to measured indices.
 
 ::: example ex:lim-sunlight (How far sunlight moves an electron)
 Sunlight with the irradiance $I = \qty{1000}{W/m^2}$ falls on N-BK7. Take the whole irradiance at one frequency of yellow light, $\omega = \qty{3.20e15}{rad/s}$. Find the field amplitude and the swing of an electron for the resonance $\omega_0 = \qty{1.93e16}{rad/s}$ of @ex:lim-bk7-resonance.
