@@ -18,7 +18,7 @@ Hubble's diagram of 1929 used 24 galaxies and distances from Cepheids and bright
 
 ## Where it goes
 
-Later in this chapter, a posterior of two parameters is reduced to one by integrating out the other. The mean, the median and the mode are compared as summaries. Credible intervals are set beside the confidence intervals of Chapter 2. The lab finds $H_0$ from the supernovae with the absolute magnitude of the Cepheids. Chapter 5 samples posteriors in many dimensions with Markov chains, and fits $H_0$ and the matter density from DES-SN5YR with its covariance. Chapter 10 compares models by their evidence.
+Chapter 5 samples posteriors in many dimensions with Markov chains, and fits $H_0$ and the matter density from DES-SN5YR with its covariance. Chapter 8 sets the profile likelihood beside the marginal, and builds classical upper limits with their coverage. Chapter 10 compares models by their evidence. Chapter 13 measures the tension between $H_0$ from the Cepheid ladder and from the microwave background.
 
 Bayesian statistics, the gamma densities of this chapter and priors that do not change with the variable are treated as mathematics in math3:P2 and math3:P7.
 

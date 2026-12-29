@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-electrodynamics/01-boundary-values/solutions.md
-source_hash: "1f82f192"
+source_hash: "d3b031fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -114,7 +114,7 @@ Theo @ex:bnd-cube, riêng mỗi tấm ở thế $V_0$ cho tâm thế $V_0/6$, v�
 ::: solution exr:bnd-sphere-work
 (a) Lực hút về phía quả cầu, nên người đưa điện tích phải giữ nó lại và thực hiện công $W = \int_\infty^d(-F_\mathrm{pull})\,\mathrm{d}s$. Với @eq:bnd-sphere-force, $W = -\frac{q^2a}{4\pi\varepsilon_0}\int_d^\infty\frac{s\,\mathrm{d}s}{(s^2 - a^2)^2} = -\frac{q^2a}{8\pi\varepsilon_0(d^2 - a^2)}$.
 
-(b) Ảnh $-qa/d$ tại $a^2/d$ cho tại $q$ thế $V_\mathrm{i} = -qa/(4\pi\varepsilon_0d(d - a^2/d)) = -qa/(4\pi\varepsilon_0(d^2 - a^2))$, nên $W = \tfrac12qV_\mathrm{i}$. Ảnh không phải là một điện tích cố định. Nó lớn lên và di chuyển khi $q$ tiến vào, và lực ở mỗi bước là lực của ảnh ở bước đó. Công của nó bằng một nửa công mà một điện tích cố định có độ lớn cuối cùng sẽ cho. Nói cách khác, năng lượng chỉ nằm trong trường bên ngoài quả cầu, tức là một nửa không gian của điện tích và ảnh của nó.
+(b) Ảnh $-qa/d$ tại $a^2/d$ cho tại $q$ thế $V_\mathrm{i} = -qa/(4\pi\varepsilon_0d(d - a^2/d)) = -qa/(4\pi\varepsilon_0(d^2 - a^2))$, nên $W = \tfrac12qV_\mathrm{i}$. Ảnh không phải là một điện tích cố định. Nó lớn lên và di chuyển khi $q$ tiến vào, và lực ở mỗi bước là lực của ảnh ở bước đó. Công của nó bằng một nửa công mà một điện tích cố định có độ lớn cuối cùng sẽ cho.
 
 (c) $V_\mathrm{i} = 8{,}99\times 10^9 \times (-0{,}40\times 10^{-9})/0{,}042\ \unit{V} = \qty{-85.6}{V}$, và $W = \tfrac12 \times \qty{1.0e-9}{C} \times (\qty{-85.6}{V}) = \qty{-42.8}{nJ}$. Công này âm: điện trường thực hiện công lên điện tích khi nó tiến vào.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/notes.md
-source_hash: "11121824"
+source_hash: "ceb690ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,10 @@ Trước đó, trong nguyên tử đã từng có những đường elip. Năm 1
 
 Thí nghiệm ở phần mở đầu đến sau đó ít lâu. Năm 1927, Thomas Phipps và John Taylor cho một chùm nguyên tử hiđrô ở trạng thái cơ bản đi qua một từ trường không đều [@phipps1927]. Chùm tách làm hai. Nếu $l = 1$ và không có spin thì phải có ba phần, còn nếu $l = 0$ và không có spin thì chỉ có một. Vậy ở trạng thái cơ bản, chuyển động không góp mômen động lượng nào, và electron có một thứ khác.
 
+Chữ "obitan" trẻ hơn thứ mà nó gọi tên. Robert Mulliken đề nghị chữ này vào năm 1932, để nói gọn cụm từ tiếng Anh "one-electron orbital wave function" [@mulliken1932].
+
+Boris Podolsky và Linus Pauling tính động lượng của electron trong hiđrô vào năm 1929 [@podolsky1929]. Đến năm 1981 thì người ta đo được nó [@lohmann1981]. Những người đo gọi phương pháp của mình là một thí nghiệm tưởng tượng có thật, vì nó làm đúng điều mà sách giáo khoa chỉ hình dung: lấy một loạt nguyên tử giống nhau rồi hỏi từng nguyên tử về động lượng của nó [@mccarthy1983].
+
 ## Ứng dụng ngày nay
 
 Ánh sáng đỏ của nhiều tinh vân trên bầu trời là bước nhảy từ $n = 3$ xuống $n = 2$. Bước sóng của nó cho biết khí chạy lại gần ta hay ra xa ta nhanh đến đâu. Các nguyên tử ở gần một ngôi sao nóng mất electron rồi lại bắt được chúng. Trên đường đi xuống, mỗi electron phát ra vài vạch trong số các vạch ấy.
@@ -25,6 +29,8 @@ Một nguyên tử photpho trong tinh thể silic có thừa một electron. Ele
 Các chương trình tính toán phân tử dựng hàm sóng từ những mảnh đặt trên từng hạt nhân. Nhiều chương trình dùng hình chuông, như trong @exr:hyd-bell, vì tích phân với hình chuông thì dễ. Hình chuông không có chỗ gãy, nên chương trình phải dùng vài hình chuông để bắt chước một đỉnh nhọn. Bản thân chỗ gãy lại có ích để kiểm tra kết quả, vì độ dốc của nó phải khớp với điện tích của hạt nhân.
 
 Người ta dùng laser để tạo ra các nguyên tử có $n$ từ 50 đến 100 cho máy tính lượng tử. Một nguyên tử như thế rộng hàng trăm nanômét. Nó cảm nhận được nguyên tử bên cạnh cách nó vài micrômét, còn ở trạng thái cơ bản thì không.
+
+Phương pháp ở Mục 9 đã được dùng cho các phân tử và các lớp mỏng. Nó cho biết electron ở obitan nào trước khi bị đánh bật ra. Mỗi obitan có bức hình động lượng của riêng mình.
 
 ## Sách khác
 
@@ -41,6 +47,7 @@ Griffiths và Schroeter đi cùng một con đường với hai đầu và chu�
 - Các mức chen chúc nhau ngay dưới mức không, và chúng nhiều vô hạn. Vì sao chiếc hộp vách cứng không có cảnh chen chúc như thế?
 - "Electron s không có mômen động lượng, nên nó đung đưa xuyên thẳng qua hạt nhân." Trong câu này, điều gì đúng và điều gì sai?
 - Điều nào làm bạn ngạc nhiên hơn: một nguyên tử hiđrô to hơn các nguyên tử khác, hay một nguyên tử hơi nặng hơn?
+- Một tấm tranh vẽ năm obitan d, và một cái trông khác bốn cái còn lại. Thiên nhiên có ưa trục nào hơn không?
 - Một công thức cho các mức khớp đến một phần mười nghìn. Khi nào thì bạn dừng lại, và khi nào thì bạn đi tìm phần còn thiếu?
 
 ## Đi tiếp đến đâu

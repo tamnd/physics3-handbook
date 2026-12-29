@@ -27,3 +27,38 @@ title: Summary
 - The second difference $(u_{i+1} - 2u_i + u_{i-1})/h^2$ is $u''$ with the error $h^2u''''/12$. On a square grid Laplace's equation makes each value the mean of its four neighbours, and Jacobi sweeps find it. With $n$ intervals the error falls by $\cos(\pi/n)$ in each sweep. A plate with one edge at \qty{60}{°C} and three at \qty{20}{°C} has its centre at \qty{30}{°C}.
 - The explicit method for the heat equation is stable only for $r = D\,\Delta t/h^2 \le 1/2$, set by the zigzag with the factor $1 - 4r$. A spike run 50 steps at $r = 0.45$ gives a peak of \qty{2.3677}{K} against \qty{2.3788}{K} for the true Gaussian; at $r = 0.55$ it reaches \qty{21351}{K}. Water on a grid of \qty{1}{mm} allows \qty{3.4965}{s}. The wave equation asks for $c\,\Delta t \le h$.
 - The simulated lab with a food dye in gelatine gives $2D = \qty{2.860}{mm^2/h}$ from seven widths. So $D = \qty{3.972e-10}{m^2/s}$ with the uncertainty \qty{0.063e-10}{m^2/s}, and $\chi^2 = 8.76$ for 5 degrees of freedom. The edge read by eye follows no square-root law: it grows fast, then stops and shrinks after about five days.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $A$ | the cross-section of a tube, the swing at a depth, an absorbance | @sec:pde-diffusion |
+| $u$ | the concentration of a dye, or the displacement of a string | @sec:pde-diffusion |
+| $J$ | the flux, the amount that crosses each square metre per second | @sec:pde-diffusion |
+| $D$ | the diffusivity, thermal or of a solute | @sec:pde-diffusion |
+| $\nabla^2$ | the Laplacian, the sum of the second derivatives in space | @sec:pde-diffusion |
+| $\rho$ | the density | @sec:pde-diffusion |
+| $c_p$ | the specific heat | @sec:pde-diffusion |
+| $T$ | the temperature | @sec:pde-diffusion |
+| $q$ | the heat flux $-k\,\partial T/\partial x$ of Fourier's law | @sec:pde-diffusion |
+| $k$ | the thermal conductivity | @sec:pde-diffusion |
+| $L$ | the size of a spread, or the length of a rod or a pipe | @sec:pde-diffusion |
+| $\sigma$ | the width of a profile, from its mean square distance | @sec:pde-diffusion |
+| $\mu$ | the mass per length of a string | @sec:pde-wave |
+| $F_\mathrm{T}$ | the tension of a string | @sec:pde-wave |
+| $c$ | the speed of a wave | @sec:pde-wave |
+| $u_0$ | the starting shape of a string, or a starting profile | @sec:pde-wave |
+| $u_1$ | the starting velocity of a string | @sec:pde-wave |
+| $p$ | the small change of pressure, or the heat released per volume and time | @sec:pde-wave |
+| $f$ | the source of Poisson's equation | @sec:pde-laplace |
+| $\varphi$ | the angle that the heater strip fills, seen from a point | @sec:pde-laplace |
+| $h$ | the heat transfer coefficient, or the spacing of a grid | @sec:pde-conditions |
+| $T_\mathrm{a}$ | the temperature of the air | @sec:pde-conditions |
+| $G(x, t)$ | the heat kernel, the profile of a unit point release | @sec:pde-spreading |
+| $\bar{T}$ | the mean temperature of the ground | @sec:pde-spreading |
+| $A_0$ | the swing of the surface temperature | @sec:pde-spreading |
+| $\omega$ | the angular frequency of the yearly wave | @sec:pde-spreading |
+| $d$ | the thermal skin depth $\sqrt{2D/\omega}$ | @sec:pde-spreading |
+| $\Delta t$ | the time step of a grid | @sec:pde-grids |
+| $r$ | the ratio $D\,\Delta t/h^2$ of the explicit method | @sec:pde-grids |
+| $g$ | the factor $1 - 4r$ of the zigzag in each step | @sec:pde-grids |

@@ -1,0 +1,12 @@
+key: turing1948
+type: article
+authors: [A. M. Turing]
+title: Rounding-off errors in matrix processes
+journal: The Quarterly Journal of Mechanics and Applied Mathematics
+volume: 1
+number: 1
+pages: 287-308
+year: 1948
+doi: 10.1093/qjmam/1.1.287
+open: false
+note: Turing wrote elimination as the product of a lower and an upper triangular matrix, and named the condition number, the factor by which a matrix can magnify the errors of its data. F5 Chapter 8 uses both.

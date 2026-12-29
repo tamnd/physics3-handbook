@@ -1,0 +1,7 @@
+title: Linear algebra
+budget: 30
+concepts: [partial-pivoting, lu-factorization, condition-number]
+figures: [f5-08-opening, f5-08-elim, f5-08-time, f5-08-lines, f5-08-hilbert]
+sims: [lin-condition]
+data: [ieee14-grid]
+sources: [christie1993, zimmerman2011, stott2009, josz2016, kirchhoff1847, grcar2011, vonneumann1947, turing1948, wilkinson1961, trefethen1997, golub2013, higham2002, hilbert1894, newman2013]

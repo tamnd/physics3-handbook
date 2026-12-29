@@ -8,7 +8,7 @@ The MacTutor biography of Roger Cotes (1682 to 1716), a mathematician at Cambrid
 
 ## Uses today
 
-Makers give the rate of motors, drills and car engines in rpm. A bicycle computer counts the turns of the wheel and multiplies the count by the circumference, as in @sec:rot-angle. The IERS Conventions give the mean angular velocity of the Earth as \qty{7.292115e-5}{rad/s} [@petit2010]. The gyroscope in a phone measures its angular velocity about three axes in rad/s, with a counterclockwise turn as positive [@android-motion-sensors].
+Makers give the rate of motors, drills and car engines in rpm. A bicycle computer counts the turns of the wheel and multiplies the count by the circumference, as in @sec:rot-angle. The IERS Conventions give the mean angular velocity of the Earth as \qty{7.292115e-5}{rad/s} [@petit2010]. The gyroscope in a phone measures its angular velocity about three axes in rad/s, with a counterclockwise turn as positive [@android-motion-sensors]. Android builds a rotation vector sensor on the gyroscope, and names games, augmented reality, compasses and camera stabilisation among its uses. A raw gyroscope gives noise and a slow drift, so an app must estimate this drift and take it away [@android-motion-sensors]. The free app phyphox shows the raw readings in rad/s [@phyphox-gyroscope].
 
 ## What learners think
 
@@ -18,6 +18,7 @@ Many learners think that all points of a turning wheel move at the same speed. T
 
 - The free OpenStax College Physics brings in the radian and $v = r\omega$ in its Section 6.1, "Rotation Angle and Angular Velocity" [@urone2022]. Its Section 10.1 treats the angular acceleration, and Section 10.2 the four equations for a constant angular acceleration.
 - The free OpenStax University Physics gives the angular variables in its Section 10.1, "Rotational Variables" [@ling2016]. Its Section 10.2 treats rotation with a constant angular acceleration, and Section 10.3 links the angular and the linear quantities.
+- Monteiro and co-workers fixed a phone to a playground merry-go-round and recorded its angular velocity with the gyroscope [@monteiro2014]. They turned it both ways and put the phone at several distances from the centre. Their short paper also links $\omega$ to the acceleration toward the centre, the topic of S17.
 
 ## Where it goes
 

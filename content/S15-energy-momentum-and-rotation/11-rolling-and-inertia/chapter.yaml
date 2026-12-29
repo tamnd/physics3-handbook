@@ -1,0 +1,7 @@
+title: Moment of inertia
+budget: 24
+concepts: [moment-of-inertia-s15, newtons-second-law-for-rotation, rotational-kinetic-energy-s15, rolling-without-slipping-s15]
+figures: [s15-11-opening, s15-11-point, s15-11-dumbbell, s15-11-walker, s15-11-shapes, s15-11-cans, s15-11-pulley, s15-11-pulley-a, s15-11-rolling-wheel, s15-11-energy-bars, s15-11-race, s15-11-exr-three-masses, s15-11-exr-wheel-data]
+sims: []
+data: []
+sources: [urone2022, ling2016, rimoldini2005, sokoloff1997, euler1749, euler1765, bender2015]

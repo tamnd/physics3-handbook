@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/exercises.md
-source_hash: "3daaa69b"
+source_hash: "238dd119"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài tập mức 1 chỉ dùng một ý trong một mục, còn bài tập mức 2 kết hợp hai hoặc ba ý. Bài tập mức 3 đòi hỏi bạn tự lập kế hoạch giải. Lời giải nằm ở cuối chương. Các đường cong trong @fig:hyd-ex-curves là do tính ra, còn các số đếm trong @fig:hyd-ex-counts là do mô phỏng. Các năng lượng của natri trong @exr:hyd-next-levels là đo được.
+Bài tập mức 1 chỉ dùng một ý trong một mục, còn bài tập mức 2 kết hợp hai hoặc ba ý. Bài tập mức 3 đòi hỏi bạn tự lập kế hoạch giải. Lời giải nằm ở cuối chương. Các đường cong trong @fig:hyd-ex-curves và @fig:hyd-ex-momenta là do tính ra, còn các số đếm trong @fig:hyd-ex-counts là do mô phỏng. Các năng lượng của natri trong @exr:hyd-next-levels và các vạch trong @fig:hyd-ex-mistakes là đo được.
 
 ## Một hạt
 
@@ -92,4 +92,62 @@ Số đếm mô phỏng của khoảng cách của electron, 2000 lần cho mỗ
 
 ::: exercise exr:hyd-visits (Ai ghé thăm hạt nhân?) {level=2 kind=computation}
 Với $\rho$ nhỏ, các hàm $u$ của @tbl:hyd-radial gần bằng số hạng đầu tiên của chúng. (a) Tìm khả năng electron ở trong một quả cầu nhỏ bán kính $\rho_0$. Chứng minh rằng nó là $\frac43\rho_0^3$ cho 1s, $\frac16\rho_0^3$ cho 2s và $\frac{1}{120}\rho_0^5$ cho 2p. (b) Tính ba số ấy cho quả cầu có bán kính của proton, $\qty{0.84}{fm}$. (c) Proton không phải là một điểm. Ở bên trong nó, lực hút yếu hơn $-2/\rho$. Trong hai mức 2s và 2p, mức nào bị dời nhiều hơn vì chuyện này, và dời theo chiều nào? (d) Để đo bán kính của proton, bạn sẽ dùng hiđrô hay dùng nguyên tử có muon? Hãy nêu lí do bằng con số.
+:::
+
+## Các bức hình
+
+::: exercise exr:hyd-read-cuts (Đây là obitan nào?) {level=1 kind=data}
+@fig:hyd-ex-cuts cho thấy lát cắt của bốn obitan có $m_l = 0$. (a) Tìm $n$ và $l$ của từng obitan. (b) Xếp chúng theo thứ tự năng lượng. (c) Ở obitan nào có thể gặp electron ngay tại proton? (d) Có người xoay hình (b) đi $90°$. Bây giờ đó là trạng thái nào?
+:::
+
+::: figure fig:hyd-ex-cuts {fig=q2-08-ex-cuts width=1}
+Lát cắt của bốn obitan, dùng cho @exr:hyd-read-cuts. Đỏ và xám là hai dấu của $\psi$. Mỗi ô có thang riêng.
+:::
+
+::: exercise exr:hyd-home-dots (Tự mình làm nguyên tử) {level=2 kind=data}
+Bạn cần một máy tính cho được số ngẫu nhiên giữa 0 và 1, và một tờ giấy kẻ ô. Hãy vẽ một dấu thập làm proton và lấy $\qty{2}{cm}$ làm độ dài $a$. Tờ giấy nên rộng ít nhất $\qty{20}{cm}$, vì cứ khoảng một trăm khoảng cách thì có một lớn hơn $\qty{8.4}{cm}$. Với mỗi chấm, lấy năm số ngẫu nhiên từ $w_1$ đến $w_5$. (a) Tính $\rho = -\frac12\ln(w_1w_2w_3)$. Đó là một khoảng cách như thiên nhiên chọn ở trạng thái cơ bản. Sau đó tính $c = 2w_4 - 1$, $z = \rho c$ và $x = \rho\sqrt{1 - c^2}\,\cos(360° \times w_5)$. Đánh chấm tại vị trí $(x, z)$. (b) Làm 50 chấm, có thể cùng làm với bạn bè. Bao nhiêu khoảng cách $\rho$ của bạn nhỏ hơn 1? So với @eq:hyd-share. (c) Tìm trung bình của các khoảng cách rồi so sánh. (d) Vì sao mỗi chấm mới cần các số ngẫu nhiên mới? Trong thí nghiệm, điều này ứng với cái gì?
+:::
+
+## Giá trị trung bình
+
+::: exercise exr:hyd-mean-check (Thử sự cân bằng trên 2p) {level=1 kind=computation}
+Lấy $u = \frac{1}{2\sqrt6}\,\rho^2\,e^{-\rho/2}$ cho trạng thái 2p. (a) Tính trung bình của $1/\rho$, và so với $1/n^2$. (b) Tính trung bình của $1/\rho^2$, và so với @eq:hyd-one-over-square. (c) Bao nhiêu động năng nằm trong chuyển động quanh proton, và bao nhiêu nằm trong chuyển động ra vào, tính bằng electronvôn? (d) Khoảng cách trung bình là $5a$. Nếu đặt khoảng cách này vào $-2/\rho$ thì bạn được thế năng bằng bao nhiêu? Con số ấy sai đến đâu?
+:::
+
+::: exercise exr:hyd-other-balance (Sự cân bằng với các lực khác) {level=2 kind=derivation}
+Cho thế năng $U = C\,r^s$ với hằng số $C$. (a) Hãy kéo giãn một trạng thái như ở @der:hyd-balance, và chứng minh rằng $2\langle T\rangle = s\,\langle U\rangle$. (b) Với dao động tử, điều này nói gì, và có khớp với Chương 4 không? (c) Hai quark trong một hạt nặng hút nhau, và ở khoảng cách lớn thì lực ấy không phụ thuộc khoảng cách. Bao nhiêu phần của năng lượng $\langle T\rangle + \langle U\rangle$ là động năng? (d) Điều gì xảy ra khi $s = -2$? So với @exr:hyd-other-pulls.
+:::
+
+## Họ hàng
+
+::: exercise exr:hyd-exciton (Một nguyên tử trong tinh thể) {level=2 kind=estimation}
+Trong tinh thể đồng oxit, lực hút giữa hai điện tích chỉ bằng lực hút trong chân không chia cho khoảng 7,5. Một electron và chỗ trống mà nó để lại làm thành một cặp. Các mức của cặp này theo $-\qty{0.092}{eV}/n^2$ [@kazimierczuk2014]. (a) Tìm khối lượng rút gọn của cặp theo đơn vị $m_\mathrm{e}$. (b) Tìm độ dài $a$ của nó theo nanômét. (c) Với $n = 25$ thì $n^2a$ lớn chừng nào? (d) Tìm năng lượng liên kết với $n = 25$. Vì sao người ta làm thí nghiệm ở nhiệt độ gần $\qty{1}{K}$?
+:::
+
+::: exercise exr:hyd-tritium (Hạt nhân biến đổi) {level=3 kind=derivation}
+Triti là hiđrô có hạt nhân nặng với điện tích $e$. Hạt nhân này phân rã. Một electron nhanh bay đi ngay, và còn lại một hạt nhân heli có điện tích $2e$. Với electron của nguyên tử, việc này xảy ra nhanh đến mức hàm sóng của nó không kịp thay đổi. (a) Viết hàm sóng trước khi phân rã và trạng thái cơ bản của He⁺. Lấy $\mu = m_\mathrm{e}$ cho cả hai. (b) Tìm khả năng electron ở trạng thái cơ bản của He⁺ sau khi phân rã. (c) Trong các trường hợp khác thì đã xảy ra chuyện gì? (d) Chứng minh rằng năng lượng trung bình của electron sau khi phân rã là $-\qty{40.8}{eV}$. Vì sao nó cao hơn trạng thái cơ bản của He⁺?
+:::
+
+## Động lượng
+
+::: exercise exr:hyd-momentum-size (Kích thước nguyên tử từ các động lượng) {level=2 kind=data}
+Một thí nghiệm như ở Mục 9 cho mật độ $|\Phi|^2$ của động lượng với ba nguyên tử có một electron, tất cả ở trạng thái cơ bản, @fig:hyd-ex-momenta. Động lượng tính theo đơn vị $\hbar/a_0$. (a) Tại động lượng $\hbar/a_0$, $|\Phi|^2$ của hiđrô đã giảm bao nhiêu lần? (b) Hai đường cong kia giảm chừng ấy lần ở động lượng nào? (c) Tìm $a$ cho từng nguyên tử. (d) Một trong hai là positronium, còn cái kia là một ion. Đó là ion nào?
+:::
+
+::: figure fig:hyd-ex-momenta {fig=q2-08-ex-momenta width=0.8}
+Mật độ động lượng của ba nguyên tử có một electron, mỗi đường đã chia cho giá trị của nó tại số không. Dùng cho @exr:hyd-momentum-size.
+:::
+
+::: exercise exr:hyd-fast-electrons (Bao nhiêu lần nó chạy nhanh?) {level=1 kind=computation}
+Ở trạng thái cơ bản, khả năng gặp $q$ lớn hơn một giá trị lớn $Q$ vào khoảng $\frac{32}{5\pi Q^5}$. (a) Suy ra điều này từ @eq:hyd-momentum-shell với $q \gg 1$. (b) Bao nhiêu lần thì electron nhanh hơn $\qty{2.2e7}{m/s}$, tức là nhanh hơn mười lần tốc độ của Bohr? (c) Khi ấy động năng lớn hơn $\qty{1360}{eV}$, trong khi năng lượng liên kết của electron là 13,6. Năng lượng ấy từ đâu ra? (d) Electron phải ở gần nơi nào khi người ta gặp một động lượng như thế? Dùng @thm:cmt-robertson.
+:::
+
+## Các mức
+
+::: exercise exr:hyd-lab-mistakes (Tìm chỗ sai) {level=2 kind=data}
+Ba sinh viên làm @lab:hyd-levels với các vạch 2 đến $n$ của hiđrô. Mỗi người mắc một lỗi. @fig:hyd-ex-mistakes cho thấy các độ lệch của họ, tính theo phần triệu của mức $n = 2$. Một người lấy các bước sóng trong không khí. Một người khác lấy $R_\infty = \qty{109737.316}{cm^{-1}}$, giá trị cho hạt nhân có khối lượng vô hạn. Người thứ ba gán cho một vạch số $n$ sai. (a) Đồ thị nào ứng với lỗi nào? (b) Tính độ lệch của vạch 2 đến 5 cho hai lỗi đầu. Bước sóng của nó trong không khí là $\qty{434.0472}{nm}$. (c) Vì sao trong hai đồ thị ấy, độ lệch phụ thuộc $n$? (d) Ở trường hợp thứ ba, vạch có $\lambda = \qty{389.0166}{nm}$ trong chân không, và bạn sinh viên lấy $n = 9$. Số nào mới đúng?
+:::
+
+::: figure fig:hyd-ex-mistakes {fig=q2-08-ex-mistakes width=1}
+Độ lệch của ba sinh viên, tính theo phần triệu của độ sâu của mức $n = 2$. Dùng cho @exr:hyd-lab-mistakes.
 :::
