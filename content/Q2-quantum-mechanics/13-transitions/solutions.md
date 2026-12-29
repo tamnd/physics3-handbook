@@ -106,7 +106,7 @@ $$ \mathcal{E} = \frac{\qty{4.74e-23}{J}}{2 \times \qty{4.92e-30}{C.m}} = \qty{4
 
 (c) Take $E_1$ away from both sides. With $|c_1|^2 = 1 - P_2$ you get
 $$ 0 = P_2\,\hbar\omega_0 + \hbar\Omega\,\mathrm{Re}(c_1^*c_2) . $$
-So the third term is $-P_2\hbar\omega_0$. For $\omega_0 = \Omega$ the largest $P_2$ is $\frac12$, and the term is $-\frac12\hbar\Omega$. The coupling itself holds energy, and it pays for the upper level. When the coupling is switched off suddenly at this moment, this energy is given back by whoever switches it off.
+So the third term is $-P_2\hbar\omega_0$. For $\omega_0 = \Omega$ the largest $P_2$ is $\frac12$, and the term is $-\frac12\hbar\Omega$. The coupling itself holds energy, and it pays for the upper level. When the coupling is switched off suddenly at this moment, the third term is gone, and the mean energy is $E_1 + \frac12\hbar\Omega$. Whoever switches it off has to supply this energy.
 
 (d) Now $\hat{H}$ changes in time, and the mean energy need not stay the same. The energy comes out of the field of the coil: one photon is gone. If the nucleus turns back, the field gets it again.
 :::

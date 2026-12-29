@@ -43,7 +43,7 @@ Put the books on the chairs before you tie the string. Keep your eyes away from 
 
 The two pendulums are the two states. The share of the energy is the probability, and the string is the coupling. The detuning is the difference of the two angular frequencies.
 
-A pendulum with the angular frequency $\omega$ acts like one of the length $\ell = g/\omega^2$. For our set-up ten swings take $\qty{14.6}{s}$. This gives $\omega = \qty{4.32}{rad/s}$ and $\ell = \qty{52.6}{cm}$, a little more than the thread, because the string gives way. If the thread gets longer by $\Delta L$, the detuning is
+A pendulum with the angular frequency $\omega$ acts like one of the length $\ell = g/\omega^2$. For our set-up ten swings take $\qty{14.55}{s}$. This gives $\omega = \qty{4.32}{rad/s}$ and $\ell = \qty{52.6}{cm}$, a little more than the thread, because the string gives way. If the thread gets longer by $\Delta L$, the detuning is
 $$ \delta = \sqrt{\frac{g}{\ell}} - \sqrt{\frac{g}{\ell + \Delta L}} . $$ {#eq:tdp-lab}
 One centimetre makes $\qty{0.040}{rad/s}$. That is one part in a hundred.
 

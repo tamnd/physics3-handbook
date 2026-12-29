@@ -52,7 +52,7 @@ Look at the two factors of @eq:tdp-exchange, @fig:tdp-exchange. The fraction in 
 
 So a small coupling between unequal levels does almost nothing. This is good news. Each atom around you is coupled a little to everything else. It keeps its state because the levels do not fit.
 
-The pendulums do the same. @eq:cpl-beat-energy gives $\sin^2$ for two equal pendulums, and $\frac12(\omega_2 - \omega_1)$ plays the part of $\frac12\Omega$. In the lab you make them unequal and look for the fraction.
+The pendulums do the same. @eq:cpl-beat-energy gives $\sin^2$ for two equal pendulums, and $\frac12(\omega_2 - \omega_1)$ plays the part of $\frac12\Omega$. In the lab you make them unequal and measure the share that goes over.
 
 ::: example ex:tdp-ammonia (Ammonia in a field)
 In ammonia the nitrogen atom sits above or below the plane of the hydrogen atoms (@eq:brk-ammonia). The two places are coupled by tunnelling, with $\frac12\hbar\Omega = \qty{49.4}{\micro eV}$. The nitrogen atom starts above. (a) When is it below for the first time? (b) An electric field makes one place lower by $\qty{98.7}{\micro eV}$ than the other. What changes?
@@ -61,7 +61,7 @@ In ammonia the nitrogen atom sits above or below the plane of the hydrogen atoms
 
 *(b)* Now $\hbar\omega_0 = \hbar\Omega$. The fraction is $\frac12$, so the nitrogen atom is found below with the probability $\frac12$ at most. This happens after $\pi/(\sqrt2\,\Omega) = \qty{15}{ps}$. The nitrogen atom is held by the field, and it moves faster, not slower.
 
-*Read it.* In a field ten times as strong the fraction is $1/101$. The atom stays where it is.
+*Read it.* In a field ten times as strong the share is at most $1/101$. The atom stays where it is.
 :::
 
 ::: check chk:tdp-two-states

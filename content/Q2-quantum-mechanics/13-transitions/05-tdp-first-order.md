@@ -39,7 +39,7 @@ The probability is the energy that the tap would give to a ball at rest, counted
 A sudden push and a slow one with the same total push. (a) The two forces against the time, in periods of the spring. (b) The probability of the step from $\psi_0$ to $\psi_1$ against the length of the push. The probability of a sudden push is set to 1.
 :::
 
-@fig:tdp-kick shows how sharply this falls. If a push takes longer than about one period, the particle follows it and comes back. It ends where it began, in its lowest state. This was the fifth question at the start. It is also the reason why you can carry a full cup across a room, if you start and stop slowly enough.
+@fig:tdp-kick shows how sharply this falls. If a push grows and fades smoothly and takes longer than about one period, the particle follows it and comes back. It ends where it began, in its lowest state. This was the fifth question at the start. It is also the reason why you can carry a full cup across a room, if you start and stop slowly enough.
 
 ::: example ex:tdp-ion (One ion in a trap)
 A calcium ion, $m = \qty{40}{u}$, sits in the lowest state of a trap with $\qty{1.0}{MHz}$. An electric field gives it a push that would make a free ion fly with $\qty{1.0}{cm/s}$. (a) The push is sudden. Find $P_1$. (b) The push has $\tau = \qty{1.0}{\micro s}$. (c) The push has $\tau = \qty{0.10}{\micro s}$.

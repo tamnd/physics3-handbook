@@ -2,7 +2,7 @@
 title: Atoms and light
 ---
 
-A hydrogen atom in the state 2p sends out ultraviolet light and is in the ground state after one or two nanoseconds. An atom in the state 2s has the same energy, nearly, and it waits for a tenth of a second. That is nearly 100 million times as long. Why does light treat two neighbours so differently?
+A hydrogen atom in the state 2p sends out ultraviolet light and is in the ground state after one or two nanoseconds. An atom in the state 2s has the same energy, nearly, and it waits for a tenth of a second. That is some 75 million times as long. Why does light treat two neighbours so differently?
 
 ## How light pushes an atom
 

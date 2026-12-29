@@ -31,7 +31,7 @@ A state is coupled to a dense band of final states. The coupling to a final stat
 $$ \Gamma = \frac{2\pi}{\hbar}\,w^2\,\varrho . $$ {#eq:tdp-golden}
 :::
 
-This is **Fermi's golden rule**, and $\varrho$ is the **density of states**. Paul Dirac found the rule in 1927 [@dirac1927b]. Enrico Fermi later called it golden, and the name stayed.
+This is **Fermi's golden rule**, and $\varrho$ is the **density of states**. Paul Dirac found the rule in 1927 [@dirac1927b]. Enrico Fermi called it golden in his lectures at Chicago [@fermi1950], and the name stayed.
 
 If the coupling has a rhythm, only one thing changes. A push $W\cos\omega t$ leads to final states with $E_k = E_i + \hbar\omega$, and $w$ is $|W|/2$. The push delivers the energy.
 
@@ -77,7 +77,7 @@ A rate needs three things:
 
 1. *Enough time.* The peak must be narrower than the band. In the example this takes about $h/(\qty{20}{\micro eV}) = \qty{0.2}{ns}$.
 2. *Not too much time.* The return must still be far away, $t \ll t_\mathrm{r}$.
-3. *Enough levels.* During the lifetime $1/\Gamma$ both conditions must hold. So the levels must lie much closer than $\hbar\Gamma$.
+3. *Enough levels.* During the lifetime $1/\Gamma$ both conditions must hold. The first one asks for a wide band. The second one asks for $1/\Gamma \ll h/\varepsilon$. So the levels must lie much closer than $h\Gamma$. In the example this is $\qty{0.99}{\micro eV}$, ten times the distance of the levels.
 
 If the third one fails, there is no decay at all. Two levels are the extreme case, and you are back in @sec:tdp-two-states.
 

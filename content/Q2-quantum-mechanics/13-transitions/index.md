@@ -3,7 +3,7 @@ title: Time-dependent perturbation theory
 ---
 
 ::: figure fig:tdp-opening {fig=q2-13-opening width=1}
-A resonance of the nucleus of lithium 7. (a) The way of the molecules. The magnets A and B bend the beam in opposite directions. In the middle a wire loop pushes the nuclei with a field that changes direction 5.585 million times each second. (b) The beam that reaches the detector, against the steady field in the middle, in percent. The points are read from the paper of 1939 [@rabi1939].
+A resonance of the nucleus of lithium 7. (a) The way of the molecules. The magnets A and B bend the beam in opposite directions. In the middle a wire loop pushes the nuclei with a field that goes to and fro 5.585 million times each second. (b) The beam that reaches the detector, against the steady field in the middle, in percent. The points are read from the paper of 1939 [@rabi1939].
 :::
 
 In 1938 Isidor Rabi and his group in New York sent a thin beam of molecules through three magnets. The first magnet bent the beam to one side, and the last one bent it back onto a detector. In the middle they put a loop of wire. A current ran to and fro in it, some millions of times each second. It made a weak field that pushed the nuclei in the molecules.

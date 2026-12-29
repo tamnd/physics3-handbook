@@ -16,7 +16,7 @@ Three pulses at resonance, in the turning frame. The arrow starts at the upper p
 
 *A pulse of $180°$* turns the state over. Its time is $\pi/\Omega$.
 
-*A pulse of $90°$* leaves the arrow on the equator. Each of the two states has the probability $\frac12$. This is not a mixture of nuclei that are up and nuclei that are down. Each nucleus points sideways, in the same direction as all the others.
+*A pulse of $90°$* leaves the arrow on the equator. Each of the two states has the probability $\frac12$. Suppose that all nuclei started in state 1. Then this is not a mixture of nuclei that are up and nuclei that are down. Each nucleus points sideways, in the same direction as all the others. In ordinary matter only a small surplus of the nuclei starts in this way, and @ex:tdp-scanner counts it.
 
 *A pulse of $360°$* does nothing that you can see in $P_2$. So think back to the second question at the start. The field turned the nucleus over. Twice the field in the same time gives $360°$, and the nucleus is left as it was.
 
@@ -76,7 +76,7 @@ A clock with a fountain of caesium atoms. (a) A cloud of cold atoms is thrown up
 :::
 
 ::: example ex:tdp-clock (A fountain of atoms)
-Cold caesium atoms fly up through a box with microwaves. They rise $\qty{0.31}{m}$ above it and fall back through it, @fig:tdp-clock. (a) How long is the wait? (b) How wide is a fringe, compared with the frequency? (c) A clock shall be wrong by less than one second in 300 million years. How well must it find the middle of the fringe?
+Cold caesium atoms fly up through a box with microwaves. They rise $\qty{0.31}{m}$ above it and fall back through it, @fig:tdp-clock. (a) How long is the wait? (b) How wide is a fringe, compared with the frequency? (c) A clock should be wrong by less than one second in 300 million years. How well must it find the middle of the fringe?
 
 *(a)* Up and down takes $T = 2\sqrt{2h/g} = \qty{0.50}{s}$.
 

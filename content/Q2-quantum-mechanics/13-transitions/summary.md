@@ -11,7 +11,7 @@ title: Summary
 - A pulse turns the arrow by $\theta = \Omega t$ (@eq:tdp-angle). At $180°$ the state is turned over. At $90°$ it is halfway.
 - Two half pulses with a wait $T$ give fringes with the distance $1/T$ (@eq:tdp-ramsey, @eq:tdp-fringe). Caesium clocks work in this way.
 - The first order (@eq:tdp-first) finds the rhythm $\omega_0$ in a weak push. You may trust it as long as the answer is much smaller than 1.
-- A sudden push excites. A push that takes longer than about a period does not.
+- A sudden push excites. A push that grows and fades smoothly, over more than about a period, does not.
 - Fermi's golden rule: a state that is coupled to a dense band leaves at the rate $\Gamma = 2\pi w^2\varrho/\hbar$ (@eq:tdp-golden). It holds after the first moment and before the return time $h/\varepsilon$.
 - Light takes hold of the length $z_{21}$ (@eq:tdp-dipole). It allows steps with $\Delta l = \pm1$ and $\Delta m_l = 0, \pm1$ (@eq:tdp-rule).
 - Light pushes atoms up and down with equal probability. The downward step is stimulated emission.

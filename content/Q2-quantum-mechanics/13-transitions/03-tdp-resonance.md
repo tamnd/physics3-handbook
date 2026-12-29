@@ -20,7 +20,7 @@ Choose the push so that it turns the state over exactly once at resonance, $\Ome
 $$ \Delta f \cdot t = 0.80 , $$ {#eq:tdp-width}
 and $\Delta f$ is the full width at half height, in hertz. The number 0.80 comes from solving $P_2 = \frac12$ with a computer. The rule is simple: *twice the time, half the width*.
 
-This is no accident of spins. A push that lasts for a time $t$ is a piece of a wave, and a short piece of a wave has no sharp frequency. You met this in @sec:cmt-energy-time. Suppose that the push lasts for 1000 periods. Then nobody can tell its rhythm better than to about one part in a thousand, and the nucleus cannot either.
+This is no accident of spins. A push that lasts for a time $t$ is a piece of a wave, and a short piece of a wave has no sharp frequency. You met this in @sec:cmt-energy-time. Suppose that the push lasts for 1000 periods. Then the peak is about one part in a thousand wide, whatever the nucleus is. How well you can find the *middle* of the peak is another matter. The clocks of @sec:tdp-pulses find it much better than that.
 
 ::: figure fig:tdp-peaks {fig=q2-13-peaks width=1}
 The probability of state 2 against the detuning. (a) Three pushes that turn the state over once. Each one lasts twice as long as the one before and is half as strong. (b) Two pushes that last equally long. The red one is three times as strong and turns the state over three times.
@@ -50,7 +50,7 @@ The beam of lithium chloride near the resonance of lithium 7. Points: read from 
 $$ \frac{|\gamma|}{2\pi} = \frac{\qty{5.585}{MHz}}{\qty{0.3383}{T}} = \qty{16.5}{MHz/T} . $$
 A proton has $\qty{42.6}{MHz/T}$. Each nucleus has its own number, as each person has a fingerprint. The nucleus of lithium 7 has spin $\frac32$ and four levels in the field, not two. But their distances are all equal, so one frequency fits all three steps.
 
-*The width.* The dip is $\qty{3.1}{mT}$ wide, or $\qty{51}{kHz}$. The molecules fly at about $\qty{850}{m/s}$ through a loop of $\qty{4}{cm}$. This takes $\qty{47}{\micro s}$, and @eq:tdp-width promises $\qty{17}{kHz}$. The real dip is three times as wide. The formula holds for one speed, one field and a push that turns over once. In the real beam the molecules have many speeds, the steady field is not the same everywhere, and the push may be stronger than needed. Each of these makes a dip wider, and none makes it narrower.
+*The width.* The dip is $\qty{3.1}{mT}$ wide, or $\qty{51}{kHz}$. The loop is $\qty{4}{cm}$ long [@rabi1939]. The speed of the molecules is our estimate: in a beam from an oven near $\qty{1050}{K}$, lithium chloride has a mean speed of about $\qty{850}{m/s}$. The way through the loop takes $\qty{47}{\micro s}$, and @eq:tdp-width promises $\qty{17}{kHz}$. The real dip is three times as wide. The formula holds for one speed, one field and a push that turns over once. In the real beam the molecules have many speeds, the steady field is not the same everywhere, and the push may be stronger than needed. Each of these makes a dip wider, and none makes it narrower.
 
 *The rest.* Far from the dip all points lie near 100 percent. A push with the wrong rhythm does nothing to the nuclei, even though it lasts for hundreds of periods.
 
