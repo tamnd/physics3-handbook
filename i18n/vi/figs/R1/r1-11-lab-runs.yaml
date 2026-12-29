@@ -1,0 +1,12 @@
+# The labels of figs/R1/r1-11-lab-runs.py in Vietnamese.
+'magnet moves': 'nam châm chuyển động'
+'coil moves': 'cuộn dây chuyển động'
+'(a)~two runs near 0.5 m/s': '(a)~hai lần đo ở gần 0,5 m/s'
+'(b)~twenty runs': '(b)~hai mươi lần đo'
+'−0.8': '−0,8'
+'−0.4': '−0,4'
+'0.4': '0,4'
+'0.8': '0,8'
+'$16.2\ \mathrm{mV\,s}$': '$16{,}2\ \mathrm{mV\,s}$'
+? 'Simulated readings, two graphs side by side. The first shows the voltage of the coil in volts, from minus 0.8 to 0.8, against the time in milliseconds from minus 40 to 40, for one run with the magnet moving, as filled dots, and one with the coil moving, as open dots, both near 0.5 metres per second. Both dip to about minus 0.7 volts 12 milliseconds before zero and rise to about 0.7 volts 12 milliseconds after, and the two sets of dots lie on one curve. The second shows the peak voltage in volts, from 0 to 1.4, against one over the time between the peaks, in units of one per second from 0 to 80. Ten filled and ten open dots lie on one straight line through the origin.'
+: 'Các số đọc mô phỏng, hai đồ thị đặt cạnh nhau. Đồ thị thứ nhất cho điện áp của cuộn dây tính bằng vôn, từ âm 0,8 tới 0,8, theo thời gian tính bằng mili giây từ âm 40 tới 40. Nó có một lần đo với nam châm chuyển động, vẽ bằng chấm đặc, và một lần đo với cuộn dây chuyển động, vẽ bằng chấm rỗng, cả hai ở gần 0,5 mét trên giây. Cả hai tụt xuống khoảng âm 0,7 vôn vào 12 mili giây trước số không và vọt lên khoảng 0,7 vôn vào 12 mili giây sau đó, và hai nhóm chấm nằm trên cùng một đường cong. Đồ thị thứ hai cho điện áp đỉnh tính bằng vôn, từ 0 tới 1,4, theo nghịch đảo của khoảng thời gian giữa hai đỉnh, tính bằng một trên giây từ 0 tới 80. Mười chấm đặc và mười chấm rỗng nằm trên cùng một đường thẳng đi qua gốc tọa độ.'
