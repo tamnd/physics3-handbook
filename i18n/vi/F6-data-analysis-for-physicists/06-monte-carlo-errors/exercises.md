@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-data-analysis-for-physicists/06-monte-carlo-errors/exercises.md
-source_hash: "13f78501"
+source_hash: "0868e00e"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -70,4 +70,52 @@ Con lắc dài cho $2.0240 \pm 0.0137$ s và con lắc ngắn cho $0.9967 \pm 0.
 
 ::: exercise exr:mce-block-bootstrap {level=2 kind=derivation}
 Một chuỗi $N$ bước với $\tau_\mathrm{int} \gg 1$ được lấy mẫu lại từng điểm một. (a) Hãy dùng @exr:mce-boot-factor để chứng tỏ rằng sai số bootstrap của trung bình của nó gần bằng $s/\sqrt{N}$. (b) Với chuỗi rụt rè của phần mở đầu, hãy so sánh giá trị ấy với sai số tính từ $\hat\tau$. (c) Bây giờ hãy cắt chuỗi thành $n$ khối $b \gg \tau_\mathrm{int}$ bước và lấy mẫu lại nguyên các khối. Hãy chứng tỏ rằng khi đó sai số bootstrap của trung bình gần bằng sai số từ các khối, $\epsilon(b)$.
+:::
+
+## Phương pháp jackknife
+
+::: exercise exr:mce-jack-mean {level=1 kind=derivation}
+Gọi $\theta$ là trung bình của $N$ số đo. (a) Hãy chứng tỏ rằng $\bar x_{(i)} - \bar x = -(x_i - \bar x)/(N - 1)$. (b) Hãy chứng tỏ rằng các trung bình jackknife có trung bình $\bar x$, nên $b_\mathrm{J} = 0$. (c) Hãy đưa các trung bình jackknife vào @eq:mce-jack-error, và chứng tỏ rằng $\sigma_\mathrm{J} = s/\sqrt N$.
+:::
+
+::: exercise exr:mce-jack-var {level=2 kind=derivation}
+Đặt $d_i = x_i - \bar x$, $S = \sum_i d_i^2$ và $v = S/N$. (a) Hãy bỏ đi $x_i$. Hãy chứng tỏ rằng $N - 1$ số đo còn lại có tổng bình phương độ lệch so với trung bình riêng của chúng bằng $S - N d_i^2/(N - 1)$. (b) Hãy tìm trung bình của $N$ giá trị jackknife của $v$, và chứng tỏ rằng $b_\mathrm{J} = -S/(N(N - 1))$. (c) Hãy chứng tỏ rằng $\theta_\mathrm{J} = s^2$. Với 15 chu kì, $v = 0.0026107$ s$^2$. Hãy kiểm tra rằng $b_\mathrm{J} = -0.0001865$ s$^2$.
+:::
+
+::: exercise exr:mce-g-bias {level=2 kind=derivation}
+Chu kì trung bình $\bar T$ tản mát quanh chu kì thật $\mu$ với sai số $\sigma_{\bar T}$. (a) Hãy khai triển $g(T) = 4\pi^2 L/T^2$ tới bậc hai quanh $\mu$. Hãy chứng tỏ rằng trung bình của $g(\bar T)$ vượt $g(\mu)$ một lượng $3g\,\sigma_{\bar T}^2/\mu^2$. (b) Hãy chứng tỏ rằng độ chệch chia cho sai số $2g\,\sigma_{\bar T}/\mu$ bằng $1.5\,\sigma_{\bar T}/\mu$. Hãy tính độ chệch, sai số và tỉ số của chúng với $\bar T = 2.0240$ s, $\sigma_{\bar T} = 0.013656$ s và $L = 1.00$ m. (c) Sai số tương đối của $\bar T$ phải lớn bao nhiêu để độ chệch đạt một phần mười sai số?
+:::
+
+## Khi việc lấy mẫu lại thất bại
+
+::: exercise exr:mce-block-jack {level=2 kind=derivation}
+Một chuỗi $N$ bước được cắt thành $n = N/b$ khối với các trung bình $m_j$. Phương pháp jackknife theo khối bỏ đi lần lượt từng khối một. (a) Hãy chứng tỏ rằng trung bình của chuỗi khi bỏ khối $j$ là $(n\bar x - m_j)/(n - 1)$. (b) Hãy áp dụng @exr:mce-jack-mean cho các trung bình khối. Hãy chứng tỏ rằng sai số jackknife theo khối của trung bình bằng $\epsilon(b)$ của @eq:mce-blocks. (c) Chuỗi AR(1) gồm 16 384 bước cho $\epsilon(1) = 0.0078$ và $\epsilon(256) = 0.0335$. Phương pháp jackknife theo từng điểm và phương pháp jackknife theo khối 256 bước cho những sai số nào?
+:::
+
+::: exercise exr:mce-boot-max {level=2 kind=derivation}
+Hãy rút $N$ số đo phân bố đều giữa 0 và 1. Gọi số đo lớn nhất là $x_{[1]}$ và số đo lớn thứ hai là $x_{[2]}$. (a) Hãy chứng tỏ rằng giá trị lớn nhất của một mẫu bootstrap bằng $x_{[1]}$ với xác suất $1 - (1 - 1/N)^N$. Hãy tính xác suất ấy khi $N = 50$, và so sánh nó với 6321 mẫu trong 10 000. (b) Hãy chứng tỏ rằng giá trị ấy bằng $x_{[2]}$ với xác suất $(1 - 1/N)^N - (1 - 2/N)^N$. Hãy tính xác suất ấy khi $N = 50$, và so sánh nó với cột gồm 2348 mẫu tại 0,9795. (c) Hãy chứng tỏ rằng số đo lớn nhất trong $N$ số đo có mật độ $N x^{N-1}$, trung bình $N/(N + 1)$ và phương sai $N/((N + 1)^2 (N + 2))$.
+:::
+
+::: exercise exr:mce-coverage {level=1 kind=computation}
+Với $B$ lớn, khoảng phân vị 95 phần trăm của một trung bình gần với $\bar x \pm 1.96\sqrt{(N - 1)/N}\; s/\sqrt N$. (a) Với $N = 3$, hãy so sánh nửa độ rộng của nó với nửa độ rộng của khoảng Student, $4.303\, s/\sqrt N$. (b) Hãy làm như vậy với $N = 30$, với hệ số Student 2,045. (c) Với 2 bậc tự do, biến Student $(\bar x - \mu)\sqrt N/s$ nằm trong $\pm 1.600$ với xác suất 0,749. Nó nằm trong $\pm 1.96$ với xác suất 0,811. Hãy so sánh các giá trị này với bảng của @sec:mce-failures.
+:::
+
+## Thực hành: một chu kì đo bằng điện thoại
+
+::: exercise exr:mce-lab-ends {level=2 kind=derivation}
+Các lần cắt xảy ra tại các thời điểm $t_i = t_i^0 + e_i$. Các $t_i^0$ là các thời điểm khi không có nhiễu, còn các $e_i$ độc lập, có trung bình bằng không và phương sai $\sigma_t^2$. (a) Hãy chứng tỏ rằng các chu kì $T_i = t_i - t_{i-1}$ có phương sai $2\sigma_t^2$, và hai chu kì kề nhau có hiệp phương sai $-\sigma_t^2$. (b) Hãy đưa $\rho(1) = -1/2$ và $\rho(k) = 0$ với $k > 1$ vào @eq:mce-var-mean. Hãy chứng tỏ rằng $\operatorname{Var}(\bar T) = 2\sigma_t^2/N^2$, và kiểm tra kết quả ấy bằng $\bar T = (t_N - t_0)/N$. (c) Bài thực hành cho $s = 1.85$ ms từ 110 chu kì. Hãy tìm $\sigma_t$ và sai số của chu kì trung bình. Bao nhiêu chu kì độc lập sẽ cho cùng sai số ấy? Hãy coi $\sigma_t$ là không đổi ở đây, dù nó tăng dần khi dao động tắt.
+:::
+
+::: exercise exr:mce-lab-amplitude {level=1 kind=computation}
+Con lắc mô phỏng có chu kì dao động nhỏ 1,79428 s. (a) Một dao động có biên độ $A$ kéo dài gấp $1 + A^2/16$ lần. Hãy tính chu kì của các dao động có biên độ 0,150 rad và 0,093 rad, và hiệu của chúng. (b) Chu kì trung bình bằng 1,00090 lần chu kì dao động nhỏ. Đại lượng $4\pi^2 L/\bar T^2$ thấp hơn $g$ bao nhiêu phần trăm? (c) Biên độ giảm theo $\mathrm{e}^{-t/\tau_\mathrm{d}}$, từ 0,150 rad xuống 0,093 rad trong 196 s. Hãy ước lượng $\tau_\mathrm{d}$, và so sánh nó với 400 s của mô phỏng.
+:::
+
+::: exercise exr:mce-lab-data {level=2 kind=data}
+Hãy đọc các lần cắt và 110 chu kì từ tệp `lab-periods.csv` của mô phỏng `bootstrap`. (a) Hãy tính chu kì trung bình theo hai cách: là trung bình của các chu kì, và là $(t_{110} - t_0)/110$. Hãy tính $\hat\rho(1)$. (b) Hãy tính trung bình của 55 chu kì đầu và của 55 chu kì cuối. Hãy tìm sai số của mỗi trung bình từ hai đầu của nó, $s/55$, và sai số ngây thơ $s/\sqrt{55}$, với $s = 1.85$ ms. (c) Theo mỗi loại sai số, hai nửa cách nhau bao nhiêu sai số? Sự trôi của chu kì có thật không?
+:::
+
+## Những quan niệm sai
+
+::: exercise exr:mce-thin {level=2 kind=derivation}
+Một chuỗi $N$ bước được tỉa chuỗi với bước $k$: chỉ giữ lại mỗi bước thứ $k$. (a) Chuỗi chứa $k$ chuỗi đã tỉa, bắt đầu tại các bước $1, 2, \dots, k$. Trung bình của chúng có cùng phương sai. Hãy chứng tỏ rằng trung bình của cả chuỗi là trung bình cộng của các trung bình ấy. Hãy chứng tỏ rằng phương sai của nó không vượt quá phương sai của trung bình của một chuỗi đã tỉa. (b) Việc tỉa chuỗi AR(1) với $\phi = 0.9$ theo bước $k$ cho chuỗi AR(1) với $\phi^k$ và cùng $\sigma$. Hãy tính $\tau_\mathrm{int}$ của chuỗi đã tỉa khi $k = 10$ và $k = 100$. (c) Lấy $N = 2^{20}$ và $\sigma = 1$. Hãy tính sai số chính xác của các trung bình khi $k = 1$, 10 và 100 từ @eq:mce-tauint. Giá trị $k$ nào cho sai số nhỏ nhất?
 :::

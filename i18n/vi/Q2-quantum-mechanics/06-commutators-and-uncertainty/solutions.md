@@ -451,7 +451,7 @@ Theo @eq:cmt-rate, một toán tử biến đổi với nhịp $\frac{i}{\hbar}[
 
 (c) $\Gamma/h = 1/(2\pi\tau) = 1/(2\pi \times \qty{0.12}{s}) = \qty{1.3}{Hz}$.
 
-(d) Không đồng hồ nào theo kịp $\qty{5.6e-24}{s}$, nhưng độ rộng $\qty{117}{MeV}$ thì dễ thấy. Với muon thì ngược lại: đối với đồng hồ, vài micrôgiây là dài, còn không ai thấy nổi độ rộng $\qty{3.0e-10}{eV}$ trong $\qty{105.7}{MeV}$. Thời gian sống 0,12 s cũng dễ đo bằng đồng hồ. Độ rộng 1,3 Hz thì khó thấy, tuy những laser tốt nhất đủ sắc để làm việc ấy.
+(d) Không đồng hồ nào theo kịp $\qty{5.6e-24}{s}$, nhưng độ rộng $\qty{117}{MeV}$ thì dễ thấy. Với muon thì ngược lại: đối với đồng hồ, vài micrô giây là dài, còn không ai thấy nổi độ rộng $\qty{3.0e-10}{eV}$ trong $\qty{105.7}{MeV}$. Thời gian sống 0,12 s cũng dễ đo bằng đồng hồ. Độ rộng 1,3 Hz thì khó thấy, tuy những laser tốt nhất đủ sắc để làm việc ấy.
 :::
 
 ::: answer exr:cmt-line-shape

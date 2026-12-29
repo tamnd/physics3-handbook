@@ -7,7 +7,10 @@
 // of 1 to 65536 steps. It runs two Metropolis chains of a million steps on the posterior of a Poisson mean from 12
 // counts, one with the step 8 and one with the step 0.35, and gives the same numbers for each. It then draws
 // bootstrap samples of the 15 periods of a pendulum (simulated readings) for the error of their mean and of their
-// median, and of two pendulums for the error of the ratio of their mean periods. Each run has its own seed,
+// median, and of two pendulums for the error of the ratio of their mean periods. The second part takes the
+// jackknife of the same periods, shows three failures of resampling (the largest of 50 readings, an autocorrelated
+// chain, which needs the block bootstrap, and the intervals for a few readings), thins the AR(1) chain, and
+// simulates the gyroscope of a phone that swings as a pendulum for the lab. Each run has its own seed,
 // rand.NewPCG(seed, k), with the k of examples/F6/mcerr.
 package main
 
@@ -30,6 +33,9 @@ type Summary struct {
 	Tuned     map[string]float64 `json:"tuned"`
 	Timid     map[string]float64 `json:"timid"`
 	Bootstrap map[string]float64 `json:"bootstrap"`
+	Jackknife map[string]float64 `json:"jackknife"`
+	Failures  map[string]float64 `json:"failures"`
+	Lab       map[string]float64 `json:"lab"`
 }
 
 type table struct {
@@ -244,6 +250,9 @@ func run(args []string, stderr io.Writer) error {
 		return err
 	}
 
+	if err := part2(*out, head, rng, *nb, x, &sum); err != nil {
+		return err
+	}
 	js, err := json.MarshalIndent(sum, "", "  ")
 	if err != nil {
 		return err

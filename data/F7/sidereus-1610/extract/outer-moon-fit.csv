@@ -1,0 +1,11 @@
+# Sine fit with free period to Galileo's distances of 9 minutes or more, by data/F7/sidereus-1610/fetch.py; t_day from 1610-02-01 0h UT; minutes of arc east of Jupiter
+quantity,value,std_error
+period_day,16.613,0.159
+A_arcmin,-8.067,
+B_arcmin,-8.845,
+amplitude_arcmin,11.971,0.296
+residual_sd_arcmin,1.354,
+points,27,
+horizons_period_day,16.677,0.021
+horizons_amplitude_arcmin,9.309,
+scale_galileo_over_horizons,1.342,

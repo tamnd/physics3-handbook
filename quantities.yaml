@@ -9274,6 +9274,41 @@
   dim: T^-1
   unit: Hz
   home: E2/07-noise
+- symbol: 'e_\mathrm{n}'
+  name: voltage noise density of an amplifier, referred to its input
+  dim: M L^2 T^-5/2 I^-1
+  unit: V Hz^-1/2
+  home: E2/07-noise
+- symbol: 'i_\mathrm{n}'
+  name: current noise density of an amplifier, referred to its input
+  dim: T^1/2 I
+  unit: A Hz^-1/2
+  home: E2/07-noise
+- symbol: 'R_\mathrm{s}'
+  name: resistance of the source at the input of an amplifier
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/07-noise
+- symbol: 'R_\mathrm{opt}'
+  name: source resistance that gives an amplifier its least noise figure
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/07-noise
+- symbol: 'F'
+  name: noise factor of an amplifier
+  dim: 1
+  unit: 1
+  home: E2/07-noise
+- symbol: 'T_0'
+  name: standard temperature of a noise figure
+  dim: Θ
+  unit: K
+  home: E2/07-noise
+- symbol: 'R_\mathrm{L}'
+  name: load resistor of a photodiode
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/07-noise
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T
