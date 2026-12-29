@@ -1,0 +1,86 @@
+# M3, chapter 7, fig:rgd-cones. A free symmetric top with the moments I, I and I3. The reader sets the ratio I3/I,
+# the angle theta of the axis e3 from the fixed L, and the turn phi of the plane of e3 and L round L. The figure draws
+# L, e3 and omega, with the space cone round L and the body cone round e3, which touch along omega. The readout gives
+# the angle of omega from the axis, tan theta_omega = (I3/I) tan theta, the half angles of the two cones, and the rates
+# of the wobble in the room and in the body over the spin omega_3. The still picture, figs/M3/m3-07-cones.py, has
+# theta = 30 degrees with I3/I = 0.5 and 2.
+inputs:
+  - key: r
+    label:
+      en: "Ratio of the moments, <var>I</var><sub>3</sub>/<var>I</var>"
+      vi: "Tỉ số hai mômen, <var>I</var><sub>3</sub>/<var>I</var>"
+    min: 0.1
+    max: 2
+    step: 0.05
+    start: 0.5
+  - key: th
+    label:
+      en: "Angle of the axis from <b>L</b>, <var>θ</var> (°)"
+      vi: "Góc giữa trục và <b>L</b>, <var>θ</var> (°)"
+    min: 5
+    max: 60
+    step: 1
+    start: 30
+  - key: ph
+    label:
+      en: "Turn of the axis round <b>L</b> (°)"
+      vi: "Góc quay của trục quanh <b>L</b> (°)"
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+readout:
+  - key: thw
+    label:
+      en: "Angle of <var>ω</var> from the axis, <var>θ</var><sub>ω</sub>"
+      vi: "Góc giữa <var>ω</var> và trục, <var>θ</var><sub>ω</sub>"
+    unit: "°"
+    digits: 1
+  - key: sp
+    label:
+      en: "Half angle of the space cone"
+      vi: "Nửa góc ở đỉnh của nón không gian"
+    unit: "°"
+    digits: 1
+  - key: bd
+    label:
+      en: "Half angle of the body cone"
+      vi: "Nửa góc ở đỉnh của nón vật"
+    unit: "°"
+    digits: 1
+  - key: os
+    label:
+      en: "Wobble in the room, <var>Ω</var><sub>s</sub>/<var>ω</var><sub>3</sub>"
+      vi: "Độ lắc trong phòng, <var>Ω</var><sub>s</sub>/<var>ω</var><sub>3</sub>"
+    digits: 3
+  - key: ob
+    label:
+      en: "Wobble in the body, <var>Ω</var><sub>b</sub>/<var>ω</var><sub>3</sub>"
+      vi: "Độ lắc trong vật, <var>Ω</var><sub>b</sub>/<var>ω</var><sub>3</sub>"
+    digits: 3
+say:
+  long:
+    en: "A long body: ω lies between the axis and L. The body cone rolls round the outside of the space cone, and in the body the wobble runs against the spin."
+    vi: "Vật dài: ω nằm giữa trục và L. Nón vật lăn quanh mặt ngoài của nón không gian, và trong vật độ lắc chạy ngược chiều quay."
+  flat:
+    en: "A flat body: L lies between the axis and ω. The wide body cone rolls with the space cone inside it, and in the body the wobble runs with the spin."
+    vi: "Vật dẹt: L nằm giữa trục và ω. Nón vật rộng lăn với nón không gian nằm bên trong nó, và trong vật độ lắc chạy cùng chiều quay."
+  sphere:
+    en: "With three equal moments ω lies along L. The space cone shrinks to a line, and the body simply turns about L with nothing to wobble."
+    vi: "Khi ba mômen bằng nhau, ω nằm dọc theo L. Nón không gian co lại thành một đường thẳng, và vật chỉ quay quanh L, không có gì để lắc."
+# The checks at r = 0.5 and 2 with theta = 30 degrees are the two panels of the still picture: theta_omega = 16.1 and
+# 49.1 degrees, space cones of 13.9 and 19.1 degrees. A thin disc (r = 2) at 60 degrees wobbles in the room at four
+# times its spin, and r = 0.1 is close to a thin rod.
+checks:
+  - in: {r: 0.5, th: 30, ph: 0}
+    out: {thw: 16.102113751986014, sp: 13.897886248013982, bd: 16.102113751986014, os: 0.5773502691896257, ob: -0.5, say: long}
+  - in: {r: 2, th: 30, ph: 0}
+    out: {thw: 49.106605350869096, sp: 19.106605350869096, bd: 49.106605350869096, os: 2.309401076758503, ob: 1, say: flat}
+  - in: {r: 1, th: 20, ph: 90}
+    out: {thw: 20, sp: 0, bd: 20, os: 1.064177772475912, ob: 0, say: sphere}
+  - in: {r: 0.1, th: 60, ph: 200}
+    out: {thw: 9.826429815832277, sp: 50.173570184167716, os: 0.2, ob: -0.9, say: long}
+  - in: {r: 2, th: 60, ph: 360}
+    out: {thw: 73.89788624801398, sp: 13.89788624801398, os: 4, ob: 1, say: flat}
+  - in: {r: 1.95, th: 5, ph: 0}
+    out: {thw: 9.68161498272255, sp: 4.681614982722551, os: 1.9574486832095273, ob: 0.95, say: flat}
