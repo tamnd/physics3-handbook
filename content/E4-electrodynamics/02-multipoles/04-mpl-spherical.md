@@ -62,6 +62,6 @@ The spherical moments also say which moments a quantum system can have. A nucleu
 
 ::: check chk:mpl-spherical
 1. How many real numbers fix the moments of order $\ell = 4$? How many components does a symmetric tensor of rank 4 have?
-2. A set of charges has $q_{21} \ne 0$ and all its other moments of order 2 zero. Which components of $Q_{ij}$ are not zero?
+2. Of the moments of order 2 of a set of charges, only $q_{21}$ and $q_{2,-1}$ are not zero. Which components of $Q_{ij}$ are not zero?
 3. Why does the inner series @eq:mpl-inside have no term $\ell = 1$ at the centre of a cube with eight equal charges at its corners? Which is its first term after the constant?
 :::
