@@ -14,7 +14,7 @@ A loop has **positive feedback** at a frequency when the signal that comes back 
 
 Follow a small signal round such a loop. If $\lvert L\rvert < 1$, each trip makes it smaller, and it dies away. If $\lvert L\rvert = 1$ exactly, $1 + L = 0$, and the signal comes back the same after every trip. The loop then gives an output with no input at all. If $\lvert L\rvert > 1$, the signal grows on every trip until something in the loop clips. That is an oscillator, and @sec:fbk-oscillators builds some on purpose. In an amplifier it is a fault.
 
-Positive feedback is not always a fault. A loop with $\lvert L\rvert > 1$ at zero frequency jumps to one end of its range and stays there, which is how a circuit that remembers one bit works. This chapter needs the other case: a loop meant to be negative that turns positive at high frequencies.
+Positive feedback is not always a fault. A loop with $\lvert L\rvert > 1$ at zero frequency jumps to one end of its range and stays there. A circuit that remembers one bit works in this way. This chapter needs the other case: a loop meant to be negative that turns positive at high frequencies.
 
 ## The phase margin
 
@@ -26,7 +26,7 @@ The **phase margin** $\varphi_\mathrm{m}$ of a loop is $180^\circ$ plus the phas
 
 A factor $1/(1 + \mathrm{i}f/f_\mathrm{c})$, the low-pass of @eq:sig-lowpass, is called a *pole* at $f_\mathrm{c}$. Above $f_\mathrm{c}$ its size falls as $1/f$, and its phase tends to $-90^\circ$ but never goes further. The MCP6002 has one pole, at $\qty{2.5}{Hz}$, so above it $A = f_\mathrm{GBW}/(\mathrm{i}f)$, by @eq:opa-bandwidth. With resistors in the feedback block, $\beta_\mathrm{f}$ has no phase, so the margin is $90^\circ$. A loop with one pole can never oscillate. That is why makers of op-amps give them one slow pole on purpose. All the circuits of Chapter 5 were safe for this reason.
 
-A second pole is enough for trouble. Each pole adds up to $-90^\circ$, so two of them bring the phase close to $-180^\circ$ at high frequencies. Take the loop $L = (f_\mathrm{u}/\mathrm{i}f)/(1 + \mathrm{i}f/f_2)$. The first factor is the op-amp above its pole, and by itself its size would cross 1 at $f_\mathrm{u}$; the second is a pole at $f_2$. @fig:fbk-margin draws this loop.
+A second pole is enough for trouble. Each pole adds up to $-90^\circ$, so two of them bring the phase close to $-180^\circ$ at high frequencies. Take the loop $L = (f_\mathrm{u}/\mathrm{i}f)/(1 + \mathrm{i}f/f_2)$. The first factor is the op-amp above its pole, and by itself its size would cross 1 at $f_\mathrm{u}$. The second is a pole at $f_2$. @fig:fbk-margin draws this loop.
 
 ::: figure fig:fbk-margin {fig=e2-06-margin width=1 interactive=fbk-margin}
 A loop of two poles, $L = (f_\mathrm{u}/\mathrm{i}f)/(1 + \mathrm{i}f/f_2)$, with $f_2 = 0.71f_\mathrm{u}$; the frequency is in units of $f_\mathrm{u}$. (a) The size of $L$ falls as $1/f$, then as $1/f^2$ above $f_2$ (dashed), and crosses 1 at $f_\mathrm{x} = 0.71f_\mathrm{u}$. (b) The phase falls from $-90^\circ$ towards $-180^\circ$. At $f_\mathrm{x}$ it is $-135^\circ$, which leaves the phase margin $\varphi_\mathrm{m} = 45^\circ$. In the moving figure the reader moves the second pole and reads the margin, the quality factor of the closed loop and its overshoot.
@@ -40,7 +40,7 @@ $$ f_\mathrm{n} = \sqrt{f_\mathrm{u}f_2} , \qquad Q = \sqrt{\frac{f_\mathrm{u}}{
 The crossing solves $\lvert L\rvert = 1$, and there the phase is $-90^\circ - \arctan(f_\mathrm{x}/f_2)$, so $\varphi_\mathrm{m} = 90^\circ - \arctan(f_\mathrm{x}/f_2)$.
 :::
 
-A low second pole gives a large $Q$, and Chapter 2 showed what that means: a peak in the gain and a step that rings for about $Q$ periods. The table links the margin to the ringing, with the overshoot of a step from @eq:sig-step2.
+A low second pole gives a large $Q$. Chapter 2 showed what that means: a peak in the gain and a step that rings for about $Q$ periods. The table links the margin to the ringing, with the overshoot of a step from @eq:sig-step2.
 
 | $f_2/f_\mathrm{u}$ | $f_\mathrm{x}/f_\mathrm{u}$ | $\varphi_\mathrm{m}$ | $Q$ | Overshoot |
 | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ and a margin of $53^\circ$. A larger capacitor gives more margin, at the cost of
 
 The band of the signal is $1/(2\pi R_\mathrm{f}C_\mathrm{f})$, the corner of @eq:sig-corner. Chapter 5 chose $\qty{10}{pF}$, a safe value with a wide margin, and a band of $\qty{15.9}{kHz}$ that is more than enough for a lamp. A designer who needs speed would take $\qty{5}{pF}$, which settles in half the time.
 
-The same story repeats wherever a capacitance hangs on a loop. A long cable on the output of a follower adds a pole, and so does the input of the next stage or the slow part of a sensor. The test is always the same: find $f_\mathrm{x}$ and read the phase there.
+The same story repeats wherever a capacitance hangs on a loop. A long cable on the output of a follower adds a pole. So does the input of the next stage, or the slow part of a sensor. The test is always the same: find $f_\mathrm{x}$ and read the phase there.
 
 ::: check chk:fbk-stability
 1. A loop has a phase margin of $60^\circ$. How large is its closed-loop gain at $f_\mathrm{x}$, compared with $1/\beta_\mathrm{f}$?

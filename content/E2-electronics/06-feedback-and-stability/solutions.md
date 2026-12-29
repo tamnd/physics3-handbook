@@ -131,7 +131,7 @@ title: Solutions
 
 (b) $\sigma = \qty{50}{s^{-1}}$, and the start takes $\qty{0.28}{s}$, long enough to notice.
 
-(c) The largest gain is $1 + 2 \times 1.01/0.99 = 3.04$, and the smallest $1 + 2 \times 0.99/1.01 = 2.96$. Oscillators with $K$ below 3 never start; those above 3 grow until the supplies cut off the tops. A lamp or two diodes make the gain depend on the size of the output. The gain is set above 3 for a small sine, so every circuit starts, and it falls to exactly 3 as the output grows, so the size settles below the supplies.
+(c) The largest gain is $1 + 2 \times 1.01/0.99 = 3.04$, and the smallest $1 + 2 \times 0.99/1.01 = 2.96$. Oscillators with $K$ below 3 never start; those above 3 grow until the supplies cut off the tops. A lamp or two diodes make the gain depend on the size of the output. The gain is set above 3 for a small sine, so every circuit starts. It falls to exactly 3 as the output grows, so the size settles below the supplies.
 :::
 
 ::: answer exr:fbk-ladder

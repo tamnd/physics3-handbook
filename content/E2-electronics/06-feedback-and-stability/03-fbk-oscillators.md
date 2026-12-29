@@ -2,14 +2,14 @@
 title: Oscillators
 ---
 
-An amplifier that rings has failed. An oscillator is a loop built to fail on purpose, at one frequency and with a controlled size. It needs no input: a little noise is enough to start it, and the loop does the rest. This section states the condition for a loop to oscillate, builds two oscillators from an op-amp, resistors and capacitors, and then explains the howl of the opening.
+An amplifier that rings has failed. An oscillator is a loop built to fail on purpose, at one frequency and with a controlled size. It needs no input: a little noise is enough to start it, and the loop does the rest. This section states the condition for a loop to oscillate. It builds two oscillators from an op-amp, resistors and capacitors, and then explains the howl of the opening.
 
 ## The condition for oscillation
 
 Take away the input of @fig:fbk-block and follow a sine of frequency $f_0$ once round the loop. Every block multiplies it by its gain, and every connection by its sign. If the product is exactly 1, the sine comes back the same as it left, and it keeps itself going for ever.
 
 ::: definition def:fbk-barkhausen (Barkhausen criterion)
-The **Barkhausen criterion**: a loop with no input keeps a sine of frequency $f_0$ going when the gain once round it, with the sign of every connection, is exactly 1 at $f_0$. Its size must be 1, and its phase a whole number of turns.
+The **Barkhausen criterion**: a loop with no input keeps a sine of frequency $f_0$ going if the gain once round it is 1 at $f_0$. The gain includes the sign of every connection. Its size must be 1, and its phase a whole number of turns.
 :::
 
 In the loops of the last section, the node took the signal away, and the condition was $L = -1$. An oscillator usually feeds the signal straight back, with no minus sign, and the condition is $L = 1$. The two say the same thing.
@@ -19,7 +19,7 @@ The phase picks the frequency. In most loops it is a whole number of turns at on
 ## The Wien bridge oscillator
 
 ::: figure fig:fbk-wien {fig=e2-06-wien width=1}
-(a) A Wien bridge oscillator. The op-amp amplifies by $K = 1 + R_\mathrm{f}/R_\mathrm{g} = 3$. The Wien network, a resistor and a capacitor in series and then a resistor and a capacitor side by side, feeds the fraction $\beta_\mathrm{f}$ of the output back to the non-inverting input. All four parts are $R = \qty{10}{kΩ}$ and $C = \qty{10}{nF}$. (b) The size and the phase of $\beta_\mathrm{f}$ against the frequency in units of $f_0 = 1/(2\pi RC) = \qty{1.59}{kHz}$. The size peaks at $1/3$ at $f_0$, and the phase is zero there and nowhere else.
+(a) A Wien bridge oscillator. The op-amp amplifies by $K = 1 + R_\mathrm{f}/R_\mathrm{g} = 3$. The Wien network feeds the fraction $\beta_\mathrm{f}$ of the output back to the non-inverting input. It is a resistor and a capacitor in series, then a resistor and a capacitor side by side. All four parts are $R = \qty{10}{kΩ}$ and $C = \qty{10}{nF}$. (b) The size and the phase of $\beta_\mathrm{f}$ against the frequency in units of $f_0 = 1/(2\pi RC) = \qty{1.59}{kHz}$. The size peaks at $1/3$ at $f_0$, and the phase is zero there and nowhere else.
 :::
 
 @fig:fbk-wien (a) shows the oscillator that William Hewlett built for his thesis in 1939 [@hewlett1939]. It is a non-inverting amplifier of gain $K$ whose input comes from its own output through a network of two resistors and two capacitors.
@@ -39,7 +39,7 @@ A **Wien bridge oscillator** is a non-inverting amplifier of gain $K = 3$ whose 
 With $R = \qty{10}{kΩ}$ and $C = \qty{10}{nF}$, $f_0 = \qty{1.59}{kHz}$. The gain of 3 needs $R_\mathrm{f} = 2R_\mathrm{g}$, for example $\qty{20}{kΩ}$ and $\qty{10}{kΩ}$. At other frequencies the phase is not zero: at $f_0/2$ it is $+26.6^\circ$, at $2f_0$ it is $-26.6^\circ$. A sine at such a frequency comes back shifted, so it cannot keep itself going. Only $f_0$ survives.
 
 ::: figure fig:fbk-growth {fig=e2-06-growth width=1}
-The start of the oscillator of @fig:fbk-wien on $\qty{5.0}{V}$ with $K = 3.2$, from an output of $\qty{1}{\mu V}$, from a model of the circuit with an op-amp that stops at its supplies. (a) The size of the output on a log scale. It grows by the factor $\mathrm{e}$ each millisecond and reaches $\qty{1}{V}$ after $\qty{13.6}{ms}$; then the supplies stop it near $\qty{2.5}{V}$. (b) The output from $\qty{12}{ms}$ to $\qty{16}{ms}$: a growing sine that ends with flat tops.
+The start of the oscillator of @fig:fbk-wien on $\qty{5.0}{V}$ with $K = 3.2$, from an output of $\qty{1}{\mu V}$. A model of the circuit gives it, with an op-amp that stops at its supplies. (a) The size of the output on a log scale. It grows by the factor $\mathrm{e}$ each millisecond and reaches $\qty{1}{V}$ after $\qty{13.6}{ms}$; then the supplies stop it near $\qty{2.5}{V}$. (b) The output from $\qty{12}{ms}$ to $\qty{16}{ms}$: a growing sine that ends with flat tops.
 :::
 
 The gain must be exactly 3, but a real gain is never exact. With $K$ a little above 3, the sine grows as $\mathrm{e}^{\sigma t}$ with $\sigma = (K - 3)/(2RC)$. This is the damping of the second-order circuits of Chapter 2 with its sign turned round. With $K = 3.2$, $\sigma = \qty{1000}{s^{-1}}$, and @fig:fbk-growth shows the start. From $\qty{1}{\mu V}$ of noise the output reaches $\qty{1}{V}$ in $\ln(10^6)/\sigma = \qty{14}{ms}$. Then it hits the supplies and the tops of the wave are cut off. With $K = 2.9$ the sine dies away instead.
@@ -68,15 +68,15 @@ The third resistor feeds the inverting input, which stays at the reference, so t
 
 ## The howl
 
-The howl of the opening is an oscillator that nobody built. Its loop runs from the microphone through the amplifier to the speaker, and back through the air. Its gain has three parts. The first is the gain of the chain at the peak of its band. Call it $K$ with the microphone at $\qty{1}{m}$; the sound pressure falls as $1/d$ with the distance $d$, so the loop has $K/d$ at a distance $d$. The second part is the band of the chain. Microphone, amplifier and speaker pass a band like that of @eq:sig-bandpass, here with its peak at $f_\mathrm{s} = \qty{2.5}{kHz}$ and $Q = 1.5$. The third part is the delay of the sound, $\tau = d/c$, which turns the phase by $2\pi f\tau$:
+The howl of the opening is an oscillator that nobody built. Its loop runs from the microphone through the amplifier to the speaker, and back through the air. Its gain has three parts. The first is the gain of the chain at the peak of its band. Call it $K$ with the microphone at $\qty{1}{m}$. The sound pressure falls as $1/d$ with the distance $d$, so the loop has $K/d$ at a distance $d$. The second part is the band of the chain. Microphone, amplifier and speaker pass a band like that of @eq:sig-bandpass, here with its peak at $f_\mathrm{s} = \qty{2.5}{kHz}$ and $Q = 1.5$. The third part is the delay of the sound, $\tau = d/c$, which turns the phase by $2\pi f\tau$:
 $$ L(f) = \frac{K}{d}\,\frac{1}{1 + \mathrm{i}Q\,(f/f_\mathrm{s} - f_\mathrm{s}/f)}\,\mathrm{e}^{-2\pi\mathrm{i}f\tau} , \qquad \tau = \frac{d}{c} . $$ {#eq:fbk-howl}
 The numbers of this section take $K = 1.05$, a loud setting, and $c = \qty{343}{m/s}$.
 
 ::: figure fig:fbk-howl {fig=e2-06-howl width=1 interactive=fbk-howl}
-The size of the loop gain of @eq:fbk-howl at the pitches where its phase is a whole number of turns (dots), on the curve of the band (dashed). (a) The microphone at $\qty{1.0}{m}$: the delay is $\qty{2.9}{ms}$, and the pitches lie about $\qty{320}{Hz}$ apart. Two of them pass the line $\lvert L\rvert = 1$; the one at $\qty{2407}{Hz}$, with 1.043, wins. (b) At $\qty{0.50}{m}$ the band is twice as high and the pitches twice as far apart; $\qty{2717}{Hz}$ wins with 2.04. In the moving figure the reader moves the microphone and turns the gain.
+The size of the loop gain of @eq:fbk-howl on the curve of the band (dashed). The dots mark the pitches where its phase is a whole number of turns. (a) The microphone at $\qty{1.0}{m}$: the delay is $\qty{2.9}{ms}$, and the pitches lie about $\qty{320}{Hz}$ apart. Two of them pass the line $\lvert L\rvert = 1$; the one at $\qty{2407}{Hz}$, with 1.043, wins. (b) At $\qty{0.50}{m}$ the band is twice as high and the pitches twice as far apart; $\qty{2717}{Hz}$ wins with 2.04. In the moving figure the reader moves the microphone and turns the gain.
 :::
 
-The phase picks the allowed pitches. Without the band, the phase of $L$ is a whole number of turns where $f\tau$ is a whole number: at the multiples of $1/\tau = \qty{343}{Hz}$ for $d = \qty{1.0}{m}$. The band adds its own phase, which pulls the pitches a little towards its peak. They come out about $\qty{320}{Hz}$ apart: 1760, 2085, 2407, 2730 and $\qty{3057}{Hz}$ near the peak. Why does the howl choose one of these and not $\qty{1}{kHz}$? The size decides. At $\qty{1}{kHz}$ the band passes less than a third of its peak, and $\lvert L\rvert$ is far below 1. At $\qty{2407}{Hz}$, $\lvert L\rvert = 1.043$, the largest of all. The pitch $\qty{2730}{Hz}$ also has more than 1, but it grows more slowly, and the faster pitch fills the amplifier first.
+The phase picks the allowed pitches. Without the band, the phase of $L$ is a whole number of turns where $f\tau$ is a whole number. For $d = \qty{1.0}{m}$ these are the multiples of $1/\tau = \qty{343}{Hz}$. The band adds its own phase, which pulls the pitches a little towards its peak. They come out about $\qty{320}{Hz}$ apart: 1760, 2085, 2407, 2730 and $\qty{3057}{Hz}$ near the peak. Why does the howl choose one of these and not $\qty{1}{kHz}$? The size decides. At $\qty{1}{kHz}$ the band passes less than a third of its peak, and $\lvert L\rvert$ is far below 1. At $\qty{2407}{Hz}$, $\lvert L\rvert = 1.043$, the largest of all. The pitch $\qty{2730}{Hz}$ also has more than 1, but it grows more slowly, and the faster pitch fills the amplifier first.
 
 A factor of 1.043 a trip does not sound like much. Each trip takes $\qty{2.9}{ms}$, though, so in one second there are 343 of them. A whisper of noise grows ten thousand times in $\ln(10^4)/\ln 1.043 = 217$ trips, or $\qty{0.63}{s}$. That is the howl that swells in half a second after somebody turns the volume up.
 
@@ -85,7 +85,7 @@ A factor of 1.043 a trip does not sound like much. Each trip takes $\qty{2.9}{ms
 
 *Solution.* The delay halves to $\qty{1.46}{ms}$, so the allowed pitches are about twice as far apart: 1484, 2110, 2717 and $\qty{3351}{Hz}$. The loop gain doubles, to $2K$ at the peak. The pitch $\qty{2717}{Hz}$ lies nearest the peak of the band and wins, with $\lvert L\rvert = 2.04$. It grows ten thousand times in $\ln(10^4)/\ln 2.04 = 13$ trips, or $\qty{19}{ms}$: the howl starts at once.
 
-*Check.* The pitch did not double. The delay sets only the spacing of the allowed pitches, and the band decides which of them wins, so a howl always sits near the peak of the band. At $\qty{0.40}{m}$ the winner is $\qty{2562}{Hz}$, and at $\qty{0.25}{m}$ it is $\qty{2696}{Hz}$.
+*Check.* The pitch did not double. The delay sets only the spacing of the allowed pitches, and the band decides which of them wins. So a howl always sits near the peak of the band. At $\qty{0.40}{m}$ the winner is $\qty{2562}{Hz}$, and at $\qty{0.25}{m}$ it is $\qty{2696}{Hz}$.
 :::
 
 The same loop gives the cures. Halve the gain, and $\lvert L\rvert$ at $\qty{1}{m}$ falls to 0.52: the hall is quiet. Move the microphone to $\qty{2}{m}$, and the factor $1/d$ does the same. Point the microphone away from the speaker, which lowers $K$. A notch filter at the winning pitch removes it, though the next pitch may then take over. Turning the sign of the amplifier moves every allowed pitch by half a spacing, to $\qty{2568}{Hz}$ at $\qty{1}{m}$, but it does not stop the howl.

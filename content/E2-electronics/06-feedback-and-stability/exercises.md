@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-The exercises follow the sections of the chapter. Where a problem needs the MCP6002 or the BPW34, use the numbers of the text: a gain-bandwidth product of $\qty{1}{MHz}$, a slew rate of $\qty{0.6}{V/\mu s}$, and a photodiode capacitance of $\qty{70}{pF}$. For the howl, use @eq:fbk-howl with $f_\mathrm{s} = \qty{2.5}{kHz}$, $Q = 1.5$, $K = 1.05$ and $c = \qty{343}{m/s}$.
+The exercises follow the sections of the chapter. Where a problem needs the MCP6002 or the BPW34, use the numbers of the text. The op-amp has a gain-bandwidth product of $\qty{1}{MHz}$ and a slew rate of $\qty{0.6}{V/\mu s}$, and the photodiode a capacitance of $\qty{70}{pF}$. For the howl, use @eq:fbk-howl with $f_\mathrm{s} = \qty{2.5}{kHz}$, $Q = 1.5$, $K = 1.05$ and $c = \qty{343}{m/s}$.
 
 ## The loop
 
