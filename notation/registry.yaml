@@ -14646,6 +14646,10 @@ symbols:
     macro: '\omega_z'
     meaning: 'the angular frequency of the bounce with the turn held still'
     volume: M3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the reading of the gyroscope of a phone: its angular velocity about its own $z$ axis, out of the screen, in rad/s'
   - latex: '\omega_\theta'
     macro: '\omega_\theta'
     meaning: 'the angular frequency of the turn with the bounce held still'
