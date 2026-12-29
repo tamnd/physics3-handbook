@@ -1,0 +1,7 @@
+# The labels of figs/E4/e4-02-terms.py in Vietnamese.
+'(a) A vertical line of three charges, plus at the top and in the middle and a larger minus at the bottom, inside a grey circle five times their spacing in radius. Solid ink equipotentials close round the top two charges and dashed ones round the bottom charge. (b) A graph of the potential on the circle against the angle from 0 to 180 degrees: it falls from about 105 volts to about -120 volts. The exact curve in accent, the dipole term dashed, a cosine from 108 to -108, and the dipole and quadrupole terms in ink, close to the exact curve.': '(a) Ba điện tích nằm trên một đường thẳng đứng, điện tích dương ở trên cùng và ở giữa, một điện tích âm lớn hơn ở dưới cùng, bên trong một đường tròn màu xám có bán kính bằng năm lần khoảng cách giữa chúng. Các đường đẳng thế nét liền màu mực khép kín quanh hai điện tích phía trên, các đường nét đứt khép kín quanh điện tích phía dưới. (b) Đồ thị của thế trên đường tròn theo góc từ 0 đến 180 độ: thế giảm từ khoảng 105 vôn xuống khoảng -120 vôn. Đường chính xác màu nhấn; số hạng lưỡng cực nét đứt, là một đường côsin từ 108 xuống -108; tổng các số hạng lưỡng cực và tứ cực màu mực, nằm sát đường chính xác.'
+'(a)~equipotentials': '(a)~các đường đẳng thế'
+'(b)~on the circle $r = 5d$': '(b)~trên đường tròn $r = 5d$'
+'exact': 'chính xác'
+'dipole': 'lưỡng cực'
+'dipole and quadrupole': 'lưỡng cực và tứ cực'

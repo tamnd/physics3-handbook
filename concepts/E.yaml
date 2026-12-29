@@ -2268,7 +2268,7 @@
     vi: mômen tứ cực điện
   forms:
     en: [electric quadrupole moments, quadrupole moment, quadrupole moments]
-  home: E4/02-multipoles
+  home: E4/02-multipoles/01-mpl-expansion
   prerequisites: [electric-dipole, multipole-expansion-method]
 - id: polarizability
   term:
