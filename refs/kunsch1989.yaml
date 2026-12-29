@@ -1,0 +1,12 @@
+key: kunsch1989
+type: article
+authors: [Hans R. Künsch]
+title: "The Jackknife and the Bootstrap for General Stationary Observations"
+journal: The Annals of Statistics
+volume: 17
+number: 3
+year: 1989
+pages: 1217-1241
+doi: 10.1214/aos/1176347265
+open: false
+note: Carries the jackknife and the bootstrap over to stationary series by leaving out, or resampling, blocks of consecutive observations, and shows that both give the right variance when the length of the blocks grows with the series but more slowly. F6 Chapter 6 uses it for the block bootstrap and the blocked jackknife in sec:mce-failures.

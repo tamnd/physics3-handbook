@@ -16,7 +16,9 @@ func TestRun(t *testing.T) {
 		t.Fatal(err)
 	}
 	for _, name := range []string{"ar1-acf.csv", "ar1-window.csv", "ar1-traces.csv", "opening.csv", "running.csv",
-		"poisson-acf.csv", "blocks.csv", "boot-median.csv", "boot-hist.csv", "resample.csv"} {
+		"poisson-acf.csv", "blocks.csv", "boot-median.csv", "boot-hist.csv", "resample.csv", "jack-values.csv",
+		"uniform.csv", "boot-max.csv", "block-boot.csv", "coverage.csv", "thin.csv", "lab-trace.csv",
+		"lab-periods.csv", "lab-blocks.csv"} {
 		if _, err := os.Stat(filepath.Join(dir, name)); err != nil {
 			t.Error(err)
 		}
@@ -34,6 +36,10 @@ func TestRun(t *testing.T) {
 	}
 	if s.Bootstrap["median"] != 2.03 || s.Bootstrap["ratio"] != 2.0308 || s.Bootstrap["ratio_prop"] != 0.0253 {
 		t.Errorf("bootstrap: %v", s.Bootstrap)
+	}
+	if s.Jackknife["ratio_error"] != 0.02531 || s.Lab["mean"] != 1.795879 || s.Lab["ends"] != 0.0000168 ||
+		s.Lab["g"] != 9.8102 {
+		t.Errorf("jackknife %v, lab %v", s.Jackknife, s.Lab)
 	}
 	if err := run([]string{"-out", dir, "-steps", "100"}, os.Stderr); err == nil {
 		t.Error("100 steps accepted")

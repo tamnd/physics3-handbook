@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.77pt" height="150.11pt" viewBox="0 0 373.77 150.11">
 <!-- figure f6-06-poisson-acf from figs/F6/f6-06-poisson-acf.py, function poisson_acf; fig:mce-poisson-acf -->
-<metadata id="m3-figure">{"name": "f6-06-poisson-acf", "source": "figs/F6/f6-06-poisson-acf.py", "function": "poisson_acf", "labels": ["fig:mce-poisson-acf"], "sha256": "17245efd5c70e4437bca1a413b84e82c148d3e384518340f9f90fc082826113a", "sidecar": "7ae04a6863f767c7d50911285896fc5ceb9d8742efe8db7f1a9730eae6d5dd5e", "alt": "A graph of the autocorrelation, from -0.2 to 1, against the lag on a log scale from 1 to 5000. The coloured curve of the tuned chain starts at 0.65 at lag 1 and falls to zero by lag 10. The black curve of the timid chain falls slowly from 1, passes 0.5 near lag 160 and reaches zero near lag 1300, then stays within 0.03 of zero. Short marks on the axis show the windows at 12 and 1205."}</metadata>
+<metadata id="m3-figure">{"name": "f6-06-poisson-acf", "source": "figs/F6/f6-06-poisson-acf.py", "function": "poisson_acf", "labels": ["fig:mce-poisson-acf"], "sha256": "69fb16031983bda18c9f4b68e05cb53b5443b6af6c06d565e4a40cb8186b3ee6", "sidecar": "7ae04a6863f767c7d50911285896fc5ceb9d8742efe8db7f1a9730eae6d5dd5e", "alt": "A graph of the autocorrelation, from -0.2 to 1, against the lag on a log scale from 1 to 5000. The coloured curve of the tuned chain starts at 0.65 at lag 1 and falls to zero by lag 10. The black curve of the timid chain falls slowly from 1, passes 0.5 near lag 160 and reaches zero near lag 1300, then stays within 0.03 of zero. Short marks on the axis show the windows at 12 and 1205."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

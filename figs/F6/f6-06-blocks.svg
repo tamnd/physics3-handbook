@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.68pt" height="154.08pt" viewBox="0 0 370.68 154.08">
 <!-- figure f6-06-blocks from figs/F6/f6-06-blocks.py, function blocks; fig:mce-blocks -->
-<metadata id="m3-figure">{"name": "f6-06-blocks", "source": "figs/F6/f6-06-blocks.py", "function": "blocks", "labels": ["fig:mce-blocks"], "sha256": "a86411b0e7242316b95f58d4148cae031337f1e555fbb059e9b2a60b38eb31dd", "alt": "Two graphs. (a) A jagged trace of the chain over its first 256 steps, wandering between about -2.8 and 1.9 in slow swings, with sixteen short level lines, each the mean of a block of 16 steps. (b) The error from blocks, in units of the true error, against the block length from 1 to 512 on a log scale. A smooth curve rises from 0.23 towards 1. The dots follow it from 0.23 to 0.69 at 16 steps, marked with a large dot, reach 0.95 at 128 steps and fall back to 0.77 at 512 steps."}</metadata>
+<metadata id="m3-figure">{"name": "f6-06-blocks", "source": "figs/F6/f6-06-blocks.py", "function": "blocks", "labels": ["fig:mce-blocks"], "sha256": "0fba8500b19be54ccca3fb33293cd2c936d3128c16b7355d32c8c691415c0a93", "alt": "Two graphs. (a) A jagged trace of the chain over its first 256 steps, wandering between about -2.8 and 1.9 in slow swings, with sixteen short level lines, each the mean of a block of 16 steps. (b) The error from blocks, in units of the true error, against the block length from 1 to 512 on a log scale. A smooth curve rises from 0.23 towards 1. The dots follow it from 0.23 to 0.69 at 16 steps, marked with a large dot, reach 0.95 at 128 steps and fall back to 0.77 at 512 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

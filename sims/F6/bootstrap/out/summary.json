@@ -53,5 +53,48 @@
     "ratio_q975": 2.0796,
     "samples": 10000,
     "sd": 0.0529
+  },
+  "jackknife": {
+    "g": 9.6369,
+    "g_bias": 0.00132,
+    "g_bias_formula": 0.00132,
+    "g_error": 0.1299,
+    "g_prop": 0.13,
+    "mean_error": 0.013656,
+    "median_corrected": 2.142,
+    "median_error": 0.028,
+    "ratio_bias": 0.00022,
+    "ratio_corrected": 2.0305,
+    "ratio_error": 0.02531,
+    "s2": 0.0027971,
+    "var_n": 0.0026107,
+    "var_n_corrected": 0.0027971
+  },
+  "failures": {
+    "chain_exact": 0.034,
+    "max": 0.9996,
+    "max_boot_sd": 0.017,
+    "max_top": 6321,
+    "max_true_mean": 0.9804,
+    "max_true_sd": 0.0192
+  },
+  "lab": {
+    "amp2": 0.01442,
+    "amp_first": 0.15,
+    "amp_last": 0.093,
+    "boot": 0.000177,
+    "ends": 0.0000168,
+    "first20": 1.7966,
+    "g": 9.8102,
+    "g_simple": 9.7925,
+    "last20": 1.79541,
+    "mean": 1.795879,
+    "naive": 0.000176,
+    "periods": 110,
+    "rho1": -0.484,
+    "runs": 0.0000167,
+    "sd": 0.00185,
+    "t0": 1.794261,
+    "t0_exact": 1.794281
   }
 }
