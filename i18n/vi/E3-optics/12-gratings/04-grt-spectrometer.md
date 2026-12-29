@@ -1,7 +1,7 @@
 ---
 title: Máy quang phổ
 source: content/E3-optics/12-gratings/04-grt-spectrometer.md
-source_hash: "d8402849"
+source_hash: "c0b0c95e"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Khi đó mỗi vạch trên ảnh rộng chưa tới hai điểm ảnh ở nửa
 
 ## Hiệu chuẩn
 
-Ảnh cho ta điểm ảnh, nhưng ta cần bước sóng. Mối liên hệ giữa hai thứ cần bốn con số: $d$, góc của camera, tiêu cự tính bằng điểm ảnh và điểm ảnh của trục. Không con số nào được biết chính xác. Các rãnh ghi của đĩa DVD có thể lệch khỏi \qty{740}{nm} tới \qty{30}{nm} [@ecma267], và điện thoại được xoay bằng tay. Vì vậy ta xác định mối liên hệ bằng hiệu chuẩn máy quang phổ. Ta chụp các vạch đã biết bước sóng và khớp mối liên hệ với chúng. Đèn huỳnh quang cho năm vạch sắc nét của thủy ngân, từ \qty{404.66}{nm} tới \qty{579.07}{nm} trong không khí [@kramida2026].
+Ảnh cho ta điểm ảnh, nhưng ta cần bước sóng. Mối liên hệ giữa hai thứ cần bốn con số: $d$, góc của camera, tiêu cự tính bằng điểm ảnh và điểm ảnh của trục. Không con số nào được biết chính xác. Các rãnh ghi của đĩa DVD có thể lệch khỏi \qty{740}{nm} tới \qty{30}{nm} [@ecma267], và điện thoại được xoay bằng tay. Vì vậy ta xác định mối liên hệ bằng **hiệu chuẩn máy quang phổ**. Ta chụp các vạch đã biết bước sóng và khớp mối liên hệ với chúng. Đèn huỳnh quang cho năm vạch sắc nét của thủy ngân, từ \qty{404.66}{nm} tới \qty{579.07}{nm} trong không khí [@kramida2026].
 
 A1 khớp một đường thẳng, $\lambda = \bar{\lambda} + k(x - \bar{x})$, cho camera nhìn dọc theo pháp tuyến (@eq:spc-lab-line). Với camera xoay về một bậc ra dưới góc lớn, như thế chưa đủ tốt. Gọi $\theta_\mathrm{c}$ là góc giữa trục camera và pháp tuyến của cách tử. Khi đó một điểm ảnh ở vị trí $x$, đếm dọc theo một hàng, nhìn theo hướng $\theta = \theta_\mathrm{c} + \psi$. Ở đây $\tan\psi = (x - x_0)/f$, với $x_0$ là điểm ảnh của trục và $f$ là tiêu cự tính bằng điểm ảnh. Cả thừa số $\cos\theta$ của @eq:grt-pixel lẫn độ dốc của $\tan\psi$ đều thay đổi trên khắp ảnh. Với camera ở $50^\circ$, đường thẳng qua năm vạch thủy ngân lệch khỏi chúng tới \qty{2.3}{nm}.
 
