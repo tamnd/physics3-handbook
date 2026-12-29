@@ -33,7 +33,7 @@ def ray_a(x: float) -> float:
 
 SLOPE_EXIT = -2 * DROP / L              # dy/dx at the right wall
 
-RSUN, W, S, YB, XE = 0.45, 0.45, 0.35, 0.58, 2.0
+RSUN, W, S, YB, XE, XL = 0.45, 0.45, 0.35, 0.58, 2.0, 2.4
 
 
 def ray_b(x: float) -> float:
@@ -44,12 +44,14 @@ def slope_b(x: float) -> float:
     return -S * S * x / math.sqrt(W * W + S * S * x * x)
 
 
-YE, Y_IN = ray_b(XE), ray_b(-XE)
-Y_SEEN = YE - slope_b(XE) * 2 * XE      # the tangent at the Earth, carried back to x = -XE
-Y_ON = Y_IN + slope_b(-XE) * 2 * XE     # the first direction, carried on to x = XE
-Y_MEET = Y_IN + slope_b(-XE) * XE       # the two tangents meet at x = 0, by symmetry
-THETA = 2 * math.degrees(math.atan(slope_b(-XE)))
-assert 30 < THETA < 36 and abs(Y_SEEN - Y_ON) < 1e-12 and Y_MEET > YB + 0.15
+YE, Y_IN = ray_b(XE), ray_b(-XL)        # the ray comes in at the left edge, x = -XL
+M_IN, M_OUT = slope_b(-XL), slope_b(XE)
+Y_SEEN = YE - M_OUT * (XE + XL)         # the tangent at the Earth, carried back to x = -XL
+Y_ON = Y_IN + M_IN * (XE + XL)          # the first direction, carried on to x = XE
+X_MEET = (YE - M_OUT * XE - Y_IN - M_IN * XL) / (M_IN - M_OUT)
+Y_MEET = Y_IN + M_IN * (X_MEET + XL)    # where the two tangents cross
+THETA = math.degrees(math.atan(M_IN) - math.atan(M_OUT))
+assert 30 < THETA < 36 and abs(X_MEET) < 0.2 and Y_MEET > YB + 0.15 and Y_SEEN < 1.55
 
 ALT = ("Two drawings side by side, not to scale. The first is a rocket drawn as a wide rectangle with a flame "
        "below it and an arrow g pointing up beside it. A lamp on the left wall sends a ray to the right. A dashed "
@@ -89,20 +91,20 @@ def light(a, b):
     a.caption = "in the rocket"
     b.view(-2.45, 2.45, -0.75, 1.75)
     b.circle((0.0, 0.0), RSUN, color="ink", width=style.VECTOR, fill="muted!20")
-    b.text((0.0, -0.12), "Sun", pos="center", gap=0)
+    b.text((0.0, -0.24), "Sun", pos="center", gap=0)
     b.segment((0.0, 0.0), (0.0, YB), color="muted", width=style.CONSTR)
     b.label((0.0, YB * 0.55), "b", pos="right", gap=2)
-    pts = [(-XE + 2 * XE * k / 80, 0.0) for k in range(81)]
+    pts = [(-XL + (XE + XL) * k / 88, 0.0) for k in range(89)]
     pts = [(x, ray_b(x)) for x, _ in pts]
     b.path(pts[:-4], color="accent", width=style.CURVE)
     b.arrow(pts[-5], pts[-1], color="accent", width=style.CURVE)
-    b.path([(XE, YE), (-XE, Y_SEEN)], color="ink", width=style.CONSTR, dash="dashed")
-    b.path([(-XE, Y_IN), (XE, Y_ON)], color="muted", width=style.CONSTR, dash="dotted")
-    star(b, (-XE, Y_SEEN), hollow=True)
-    b.text((-XE, Y_IN), "from a distant star", pos="below right", gap=4)
-    b.text((-XE, Y_SEEN), "seen in this direction", pos="above right", gap=4)
+    b.path([(XE, YE), (-XL, Y_SEEN)], color="ink", width=style.CONSTR, dash="dashed")
+    b.path([(-XL, Y_IN), (XE, Y_ON)], color="muted", width=style.CONSTR, dash="dotted")
+    star(b, (-XL, Y_SEEN), hollow=True)
+    b.text((-XL, Y_IN), "from a distant star", pos="below right", gap=4)
+    b.text((-XL, Y_SEEN), "seen in this direction", pos="above right", gap=4)
     b.point((XE, YE), r=2.6, color="ink")
     b.text((XE, YE), "Earth", pos="below", gap=5)
     # the arc runs anticlockwise from the second point to the third: from the arriving ray to the first direction
-    b.angle((0.0, Y_MEET), (XE, YE), (XE, Y_ON), label=r"\theta", r=34)
+    b.angle((X_MEET, Y_MEET), (XE, YE), (XE, Y_ON), label=r"\theta", r=34)
     b.caption = "past the Sun"
