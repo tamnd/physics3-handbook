@@ -12,7 +12,7 @@ This value lies between the 0.5 of a solid disc and the 1 of a thin ring. The ca
 
 ## Times from a video
 
-The two bodies of a race start together when the ruler lifts. So the order needs no clock: the body that crosses the finish first has the smaller $I/(m r^2)$. For the times, step through the video frame by frame. At 30 frames per second, one frame lasts \qty{0.033}{s}. The start and the finish can each be off by one frame, so a time can be off by up to \qty{0.07}{s}. Most gaps between the four bodies are 0.2 to \qty{0.3}{s}, well above this. The roll of tape and the empty can differ by only about \qty{0.07}{s}, so the race between these two settles their order.
+The two bodies of a race start together when the ruler lifts. So the order needs no clock: the body that crosses the finish first has the smaller $I/(m r^2)$. At 30 frames per second, one frame lasts \qty{0.033}{s}. The start and the finish can each be off by one frame, so a time can be off by up to \qty{0.07}{s}. Most gaps between the four bodies are 0.2 to \qty{0.3}{s}, well above this. The roll of tape and the empty can differ by only about \qty{0.07}{s}, so the race between these two settles their order.
 
 From rest, @eq:acc-x gives $d = \frac{1}{2} a t^2$ for a run of length $d$ down the board. Put in $a$ from @eq:moi-slope-a, and solve for the ratio:
 $$ \frac{I}{m r^2} = \frac{g\sin\theta\; t^2}{2 d} - 1 . $$ {#eq:moi-lab-ratio}
@@ -84,17 +84,17 @@ The mean time of each body over the run of \qty{1.20}{m} against its predicted $
 
 ## What the lab shows
 
-The order of the race is the order of $I/(m r^2)$, as @sec:moi-rolling predicted. The full can holds 23 times the mass of the empty can, but the ball and the roll of tape finish between them. So the way the mass is spread sets the order, not the mass.
+The order of the race is the order of $I/(m r^2)$, as @sec:moi-rolling predicted. The full can holds about 20 times the mass of the empty can, but the ball and the roll of tape finish between them. So the way the mass is spread sets the order, not the mass.
 
 The mean times lie 1.6 to 2.3 % above the closed form. In @eq:moi-lab-ratio the time comes in as its square, so 2 % on $t$ is about 4 % on $1 + I/(m r^2)$. As a result, every measured value comes out high, by 0.04 to 0.09.
 
 How large is the error of the timing? A mean time that is \qty{0.03}{s} late raises the value of the ball by 0.04, and that of the empty can by 0.05. An error of \qty{1}{mm} in $h$ changes $\sin\theta$ by 0.8 %, and the value of the empty can by about 0.02. So the timing gives the main random error.
 
-A random error, though, pushes some values up and some down, and here all four are high. So the cause is a systematic error. The board and the bodies squash a little where they touch, and the air drags on them, so every time grows a little. Over a longer run, the drink in the full can starts to turn with the can, so the full can falls further behind. A ball that swerves rolls a longer path, and its time grows too.
+A random error, though, pushes some values up and some down, and here all four are high. So the cause is a systematic error. The board and the bodies squash a little where they touch, and the air drags on them, so every time grows a little. Over a longer run, the drink in the full can starts to turn with the can, so the full can falls further behind.
 
-The values still tell the bodies apart. The roll of tape and the empty can differ by 0.13 in the lab, close to the 0.11 of the prediction. At 60 or 240 frames per second, one frame is shorter, and the error of the timing shrinks in proportion. A steeper board gives shorter times, so the same frame is then a larger share of each time.
+The values still tell the bodies apart. The roll of tape and the empty can differ by 0.13 in the lab, close to the 0.11 of the prediction. At 60 or 240 frames per second, one frame is shorter, and the error of the timing shrinks in proportion.
 
-To test that the mass does not decide, race a rubber ball against a steel ball of the same size. They should tie, as @ex:moi-two-cans predicts for two cans of soup. A full can against a half-full can is no such test, since the drink is then spread in another way.
+To test that the mass does not decide, race a rubber ball against a steel ball of the same size. They should tie, as @ex:moi-two-cans predicts for two cans of soup.
 
 ::: check chk:moi-race-lab
 1. Why does the lab release two bodies together from one ruler, and not time each body on its own?
