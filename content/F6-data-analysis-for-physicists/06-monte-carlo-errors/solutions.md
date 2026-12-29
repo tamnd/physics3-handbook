@@ -123,6 +123,10 @@ title: Solutions
 (a) A draw takes each reading $x_i$ with the probability $1/N$. Its mean is $N^{-1}\sum_i x_i = \bar x$, and its variance is $N^{-1}\sum_i (x_i - \bar x)^2 = (N - 1)s^2/N$. (b) The $N$ draws of a sample are independent, so the variance of their mean is the variance of one draw divided by $N$: $\operatorname{Var}(\bar x^*) = (N - 1)s^2/N^2$. (c) $\sqrt{14/15} \times 0.0137 = 0.0132$ s. The 10 000 samples gave 0.0134 s, which differs by 0.0002 s. The random error of $B = 10\,000$ samples is $0.0132/\sqrt{20\,000} = 0.0001$ s.
 :::
 
+::: hint exr:mce-median-exact
+Each bootstrap draw is at most $v$ with the probability $n_v/15$, where $n_v$ is the number of readings at most $v$. Count how many of the 15 draws must lie at or below $v$ for the eighth smallest to lie there too.
+:::
+
 ::: answer exr:mce-median-exact
 (a) The eighth smallest is at most $v$ exactly when 8 or more values are. (b) $\sum_{j=8}^{15}\binom{15}{j}(7/15)^j(8/15)^{15-j}$. (c) 0.371, 0.391 and 0.188.
 :::
