@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/06-feedback-and-stability/exercises.md
-source_hash: "8a1bcbba"
+source_hash: "454ad8ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,4 +52,38 @@ Hãy dẫn ra tỉ số của @ex:fbk-phase-shift. Đánh số các nút của t
 
 ::: exercise exr:fbk-howl-closer {level=2 kind=context}
 Micrô ở phần mở đầu đứng cách loa $\qty{0.80}{m}$. Gần đỉnh của dải thông, pha của @eq:fbk-howl là một số nguyên vòng ở 2171, 2567 và $\qty{2969}{Hz}$. (a) Tìm thời gian trễ của vòng, và so khoảng cách giữa các cao độ này với $1/\tau$. (b) Tìm $\lvert L\rvert$ ở mỗi cao độ. Cao độ nào rú, và nó cần bao nhiêu lượt để lớn lên $\mathrm{e}$ lần? (c) Một kĩ sư âm thanh đặt một bộ lọc chặn hẹp ở cao độ đó. Cao độ nào thế chỗ, và nó cần thời gian gấp bao nhiêu lần để lớn lên $\mathrm{e}$ lần? (d) $K$ phải giảm tới giá trị nào để chặn mọi tiếng rú ở khoảng cách này?
+:::
+
+## Hai ngưỡng
+
+::: exercise exr:fbk-schmitt-design {level=1 kind=computation}
+Một cảm biến ánh sáng cho một hiệu điện thế biến đổi chậm quanh $\qty{2.5}{V}$, với nhiễu $\qty{30}{mV}$ hiệu dụng. Nó cấp cho một trigơ Schmitt như trên @fig:fbk-schmitt, dùng MCP6002 ở $\qty{5.0}{V}$ với $V_\mathrm{ref} = \qty{2.5}{V}$. Khoảng hở cần bằng $\qty{0.30}{V}$, gấp mười lần nhiễu. (a) Tìm $\beta_\mathrm{f}$. (b) Với $R_1 = \qty{10}{kΩ}$, tìm $R_2$, rồi chọn giá trị gần nhất của dãy E12. (c) Tìm hai ngưỡng và khoảng hở với giá trị đó.
+:::
+
+::: exercise exr:fbk-relaxation-duty {level=2 kind=computation}
+Mạch dao động tích thoát của @ex:fbk-relaxation bị lắp nhầm với mức tham chiếu ở $\qty{2.0}{V}$ thay vì $\qty{2.5}{V}$. (a) Tìm hai ngưỡng. (b) Tìm thời gian đầu ra ở mức cao và thời gian đầu ra ở mức thấp, tính theo bội số của $RC$. (c) Tìm tần số, và phần của mỗi chu kì mà đầu ra ở mức cao. Vì sao @eq:fbk-relaxation không còn đúng?
+:::
+
+::: exercise exr:fbk-hc14-spread {level=2 kind=computation}
+Một cổng của 74HC14 ở $\qty{4.5}{V}$ làm thành một mạch dao động với $R = \qty{10}{kΩ}$ và $C = \qty{10}{nF}$. (a) Tìm tần số của nó với các ngưỡng điển hình. (b) Tìm tần số cao nhất và thấp nhất mà các giới hạn trong @sec:fbk-schmitt cho phép. (c) Một người thiết kế muốn có $\qty{12}{kHz}$ với sai lệch dưới 5 % từ mọi vi mạch. Một biến trở tinh chỉnh có làm được không? Một mạch 555 cho gì thay vào đó?
+:::
+
+## Mạch định thời 555
+
+::: exercise exr:fbk-555-blink {level=1 kind=computation}
+Một mạch 555 ở $\qty{9}{V}$ cần làm một đèn LED nhấp nháy, sáng khoảng $\qty{0.3}{s}$ và tắt khoảng $\qty{0.2}{s}$, với một tụ hóa $\qty{10}{\mu F}$. (a) Tìm $R_\mathrm{B}$ và $R_\mathrm{A}$, rồi chọn các giá trị gần nhất của dãy E12. (b) Tìm các thời gian và tần số với những giá trị đó. (c) Tụ điện chính xác tới $\pm 20$ %. Tần số có thể nằm trong khoảng nào?
+:::
+
+::: exercise exr:fbk-555-diode {level=2 kind=derivation}
+Một điốt, chẳng hạn 1N4148, được mắc ngang $R_\mathrm{B}$ trên @fig:fbk-555-blocks, anôt ở chân 7 và catôt ở chân 2 và chân 6. (a) Giải thích vì sao giờ đây tụ điện nạp qua $R_\mathrm{A}$ và điốt, còn chỉ phóng qua $R_\mathrm{B}$. Bỏ qua sụt áp trên điốt, chứng minh rằng $R_\mathrm{A} = R_\mathrm{B}$ làm đầu ra cao trong một nửa mỗi chu kì. (b) Điốt sụt $\qty{0.6}{V}$, và nguồn là $\qty{9}{V}$. Tìm $t_\mathrm{H}$ theo bội số của $R_\mathrm{A}C$. (c) Với $R_\mathrm{B} = \qty{6.8}{kΩ}$, giá trị $R_\mathrm{A}$ nào làm hai thời gian bằng nhau? Bỏ qua khóa xả.
+:::
+
+::: exercise exr:fbk-555-control {level=3 kind=derivation}
+Một hiệu điện thế $V_\mathrm{c}$ đặt vào chân điều khiển của 555 thay cho ngưỡng trên, và ngưỡng dưới trở thành $V_\mathrm{c}/2$. (a) Chứng minh rằng $t_\mathrm{H} = (R_\mathrm{A} + R_\mathrm{B})C\ln[(V_\mathrm{CC} - V_\mathrm{c}/2)/(V_\mathrm{CC} - V_\mathrm{c})]$, và $t_\mathrm{L}$ không đổi. (b) Tìm $f$ cho mạch dao động của @ex:fbk-555 ở $\qty{9}{V}$ với $V_\mathrm{c} = \qty{4}{V}$, $\qty{6}{V}$ và $\qty{7}{V}$. (c) Một sóng tam giác chậm đặt vào chân điều khiển làm cao độ lên xuống. Cách này được dùng ở đâu? Vì sao tần số không còn giữ nguyên khi nguồn thay đổi?
+:::
+
+## Bài thực hành
+
+::: exercise exr:fbk-lab-electrolytic {level=2 kind=context}
+Trong @lab:fbk-555, một bạn đọc nhận được $\qty{81.5}{Hz}$ với tụ hóa, và đồng hồ đọc tụ đó là $\qty{1.21}{\mu F}$. Lấy $R_\mathrm{A} + R_\mathrm{B} = \qty{7.786}{kΩ}$ và $t_\mathrm{L}/t_\mathrm{H} = 0{,}904$ từ bản ghi mẫu. (a) $\qty{81.5}{Hz}$ có nằm trong khoảng mà dung sai của tụ cho phép không? (b) Tìm $C$ từ tần số. Nó có khớp với đồng hồ không? (c) Các đoạn phẳng của bản ghi nghiêng 26 % trong $t_\mathrm{H}$. Vì sao điều đó không làm thay đổi các thời gian đọc ở các sườn?
 :::

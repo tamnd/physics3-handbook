@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.56pt" height="161.11pt" viewBox="0 0 370.56 161.11">
 <!-- figure f6-05-valley from figs/F6/f6-05-valley.py, function valley; fig:mcm-valley -->
-<metadata id="m3-figure">{"name": "f6-05-valley", "source": "figs/F6/f6-05-valley.py", "function": "valley", "labels": ["fig:mcm-valley"], "sha256": "b3faed8beec5900ca30715dc3acd6ead4508ed07f140331dc7624b9b111e6894", "alt": "Two graphs. (a) A map of j0, from -4 to 2.5, against q0, from -0.7 to 0.4: a long, thin grey cloud runs from upper left to lower right, and a coloured path of steps covers only part of it. (b) The mean squared jump of j0, from 0 to 0.08, against the step scale from 0.05 to 1 on a logarithmic axis: dots rise from 0.002 to 0.02, labelled with acceptance rates from 79 to 5 percent, all far below a dashed line at 0.0675 for the ensemble."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-valley", "source": "figs/F6/f6-05-valley.py", "function": "valley", "labels": ["fig:mcm-valley"], "sha256": "59656021a28097cd9e5f6d7197222f51ebae43e785a6e2ac0993b3e2e6773483", "alt": "Two graphs. (a) A map of j0, from -4 to 2.5, against q0, from -0.7 to 0.4: a long, thin grey cloud runs from upper left to lower right, and a coloured path of steps covers only part of it. (b) The mean squared jump of j0, from 0 to 0.08, against the step scale from 0.05 to 1 on a logarithmic axis: dots rise from 0.002 to 0.02, labelled with acceptance rates from 79 to 5 percent, all far below a dashed line at 0.0675 for the ensemble."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

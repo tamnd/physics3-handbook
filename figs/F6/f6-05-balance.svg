@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.07pt" height="141.78pt" viewBox="0 0 353.07 141.78">
 <!-- figure f6-05-balance from figs/F6/f6-05-balance.py, function balance; fig:mcm-balance -->
-<metadata id="m3-figure">{"name": "f6-05-balance", "source": "figs/F6/f6-05-balance.py", "function": "balance", "labels": ["fig:mcm-balance"], "sha256": "d390878304dd362cef70304d9ae058c0e6c034d4867070354943383fbf541c06", "alt": "Two parts. (a) Three circles in a triangle, labelled 1 with 0.5, 2 with 0.3 and 3 with 0.2. Each pair is joined by two arrows, one each way, with the same number on both: 0.15 between 1 and 2, 0.1 between 1 and 3, 0.1 between 2 and 3. (b) The probability of each state, from 0 to 1, against the number of steps from 0 to 10. Three lines start at 0, 0 and 1, swing for a few steps and settle on dashed lines at 0.5, 0.3 and 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-balance", "source": "figs/F6/f6-05-balance.py", "function": "balance", "labels": ["fig:mcm-balance"], "sha256": "eb4040d9f99b735e876b23e5a28e8960678443b694dcfc60891312f92a26aa47", "alt": "Two parts. (a) Three circles in a triangle, labelled 1 with 0.5, 2 with 0.3 and 3 with 0.2. Each pair is joined by two arrows, one each way, with the same number on both: 0.15 between 1 and 2, 0.1 between 1 and 3, 0.1 between 2 and 3. (b) The probability of each state, from 0 to 1, against the number of steps from 0 to 10. Three lines start at 0, 0 and 1, swing for a few steps and settle on dashed lines at 0.5, 0.3 and 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
