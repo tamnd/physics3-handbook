@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the small part $\mu^2h^2$ of the diagonal; $q_i$ in @sec:bvp-eigen are pivots'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the momentum in units of $\hbar/a$'
@@ -156,6 +159,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the number of inner points of the grid'
       # Q2 chapter 10, Identical particles
       - scope: Q2/10-identical-particles
         meaning: 'the number of identical particles'
@@ -330,6 +336,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'for the cable, $w/T_\mathrm{H}$; for the pin, the conductivity; in @sec:bvp-eigen, the number of a level'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the number of a term of the series'
@@ -668,6 +677,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the potential energy of the electron'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the volume of a box'
@@ -766,6 +778,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the temperature of the pin above the air'
       # M3 chapter 8, Tops and gyroscopes
       - scope: M3/08-tops-and-gyroscopes
         meaning: 'tilt'
@@ -1462,6 +1477,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the weight of the cable per metre'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the root of $\alpha$; elsewhere a random number'
@@ -1685,6 +1703,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the miss, the value at the far end as a function of the guess'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the mass of a body, in kg'
@@ -2085,6 +2106,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: '$\hbar^2/2m$, in eV nm$^2$'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the weight of $\omega_y$ in $g_\pm$'
@@ -2216,6 +2240,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'an eigenvalue of $-\mathrm{d}^2/\mathrm{d}x^2$ or of its matrix'
       # M3 chapter 8, Tops and gyroscopes
       - scope: M3/08-tops-and-gyroscopes
         meaning: '$p_\psi^2/(4I_1\,mgl)$, for a top let go at rest'
@@ -2728,6 +2755,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the length of the span, of the box or of the pin'
       # F6 chapter 5, Markov chain Monte Carlo
       - scope: F6/05-markov-chain-monte-carlo
         meaning: 'the number of leapfrog steps in a trajectory'
@@ -3345,6 +3375,9 @@ symbols:
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the front factor of one edge; in the sections before, a length in a guess or a distance in units of $\ell$'
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the slope at the start of a shot'
       # F5 chapter 8, Linear algebra
       - scope: F5/08-linear-algebra
         meaning: 'the shift of inverse iteration'
@@ -4018,6 +4051,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the wave function'
       # M3 chapter 8, Tops and gyroscopes
       - scope: M3/08-tops-and-gyroscopes
         meaning: 'spin'
@@ -5026,6 +5062,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the energy of a level'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the energy of a cloud of the size $b$ in units of $E_\mathrm{R}$; elsewhere the energy of a state'
@@ -5172,6 +5211,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the inverse length over which the temperature of a long pin falls by $e$'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the reduced mass'
@@ -5772,6 +5814,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the height of the cable'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the distance from the middle of the spot'
@@ -6011,6 +6056,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the step of the grid'
       # S15 Energy, Momentum and Rotation, chapter 11
       - scope: S15/11-rolling-and-inertia
         meaning: 'the height a rolling body loses, in m'
@@ -6553,6 +6601,9 @@ symbols:
       # Q2 chapter 12, The variational method and the WKB approximation
       - scope: Q2/12-variational-and-wkb
         meaning: 'the energy divided by the height of a sharp edge'
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the energy in the units of the box or of the harmonic well'
       # M3 chapter 7, Rigid bodies
       - scope: M3/07-rigid-bodies
         meaning: 'the start wobble as a share of $\Omega$'
@@ -7787,6 +7838,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the heat transfer coefficient from the pin to the air'
       # S15 Energy, Momentum and Rotation, chapter 12
       - scope: S15/12-spin-and-angular-momentum
         meaning: 'the angular acceleration, in rad/s²'
@@ -12289,6 +12343,10 @@ symbols:
   - latex: 'd_i'
     meaning: 'the residual of the $i$th point, $y_i - A - Bx_i$'
     volume: F2
+    local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the diagonal entries of a tridiagonal matrix'
   - latex: '\bar{y}_\mathrm{w}'
     meaning: 'the weighted mean of the $y_i$, the centroid of a fit'
     volume: F2
@@ -13810,6 +13868,10 @@ symbols:
     macro: 'e_i'
     meaning: 'the random error of reading $i$'
     volume: F5
+    local:
+      # F5 chapter 9, Boundary-value and eigenvalue problems
+      - scope: F5/09-boundary-value-problems
+        meaning: 'the off-diagonal entries of a tridiagonal matrix, $e_i$ joining rows $i$ and $i + 1$'
   - latex: '\sigma_v'
     macro: '\sigma_v'
     meaning: 'the standard deviation of the velocity error'
@@ -14266,6 +14328,11 @@ symbols:
   - latex: '\kappa_\infty'
     macro: '\kappa_\infty'
     meaning: 'the condition number $\lVert\mathsf{A}\rVert_\infty\lVert\mathsf{A}^{-1}\rVert_\infty$'
+    volume: F5
+  # F5 chapter 9, Boundary-value and eigenvalue problems
+  - latex: 'T_\mathrm{H}'
+    macro: 'T_\mathrm{H}'
+    meaning: 'the horizontal part of the tension of the cable'
     volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'
