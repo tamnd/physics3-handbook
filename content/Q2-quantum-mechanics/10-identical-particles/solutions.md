@@ -331,7 +331,7 @@ Use the steps of @der:idp-pairs. The place of the start is now a direction in th
 :::
 
 ::: solution exr:idp-inner-charge
-(a) For the charge 1 the share inside $\rho = r/a_0$ is $1 - (1 + 2\rho + 2\rho^2)e^{-2\rho}$ by @eq:hyd-share. The state with $\zeta$ is narrower by the factor $\zeta$. So put $\zeta\rho$ in place of $\rho$ and write $x = 2\zeta\rho$. Then $2(\zeta\rho)^2 = \frac12x^2$. Two electrons cover twice this share, and three charges are there at the start.
+(a) For the charge 1 the share inside $\rho = r/a_0$ is $1 - (1 + 2\rho + 2\rho^2)e^{-2\rho}$ by @eq:hyd-share. The state with $\zeta$ is only $1/\zeta$ as wide. So put $\zeta\rho$ in place of $\rho$ and write $x = 2\zeta\rho$. Then $2(\zeta\rho)^2 = \frac12x^2$. Two electrons cover twice this share, and three charges are there at the start.
 
 (b) For $r = 0.2\,a_0$: $x = 1.08$, $e^{-x} = 0.341$, and the bracket is $1 - 0.341 \times 2.66 = 0.095$. So $Q = 2.81\,e$. For $r = 0.5\,a_0$: $x = 2.69$, the bracket is 0.504, and $Q = 1.99\,e$. For $r = 1.0\,a_0$: $x = 5.38$, the bracket is 0.904, and $Q = 1.19\,e$.
 

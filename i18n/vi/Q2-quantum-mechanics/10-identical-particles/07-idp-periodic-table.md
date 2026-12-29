@@ -37,7 +37,7 @@ Bây giờ hãy nhìn lại hình mở đầu (@fig:idp-opening). Dọc theo m�
 
 Đường đi lên không trơn. Trong hàng thứ hai có hai bậc nhỏ đi xuống.
 
-- *Từ beri đến bo*, từ 9,32 xuống $\qty{8.30}{eV}$. Electron mới là electron đầu tiên ở 2p, và mức này nằm cao hơn 2s.
+- *Từ berili đến bo*, từ 9,32 xuống $\qty{8.30}{eV}$. Electron mới là electron đầu tiên ở 2p, và mức này nằm cao hơn 2s.
 - *Từ nitơ đến oxi*, từ 14,53 xuống $\qty{13.62}{eV}$. Nitơ có ba electron ở 2p, mỗi hàm một electron, với các spin cùng hướng. Electron thứ tư phải dùng chung một hàm với một electron khác. Hai electron trong một hàm đẩy nhau mạnh hơn, nên electron thứ tư ngồi kém chắc hơn.
 
 Bậc thứ nhất đến từ sự chắn. Bậc thứ hai đến từ dấu của trạng thái. Trong bài thực hành, bạn sẽ tìm cả hai ở những hàng khác.
