@@ -5,7 +5,7 @@ import math
 import os
 import sys
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import FULL, figure
 from phb.figlib import physics as ph
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

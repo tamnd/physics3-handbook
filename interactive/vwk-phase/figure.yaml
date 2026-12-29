@@ -35,7 +35,7 @@ say:
   near:
     en: "The two waves nearly fit. Move the energy a little."
     vi: "Hai sóng gần khớp nhau. Hãy dịch năng lượng một chút."
-  off:
+  "off":
     en: "The two waves do not fit together. There is no level at this energy."
     vi: "Hai sóng không khớp nhau. Ở năng lượng này không có mức nào."
 checks:
