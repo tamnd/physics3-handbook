@@ -15,7 +15,7 @@ A stage gives 5 % of distortion at its full output. (a) A loop with $L = 99$ is 
 :::
 
 ::: exercise exr:fbk-crossover-treble {level=2 kind=computation}
-The push-pull pair of @fig:fbk-crossover gets a sine of $\qty{1.0}{V}$ in amplitude at $\qty{10}{kHz}$ in place of $\qty{1}{kHz}$. Each transistor needs $\qty{0.6}{V}$ between base and emitter. (a) Without the loop, how long is the output dead at each crossing of the middle? (b) What is the loop gain at $\qty{10}{kHz}$? (c) With the loop, the op-amp needs at least $\qty{2}{\mu s}$ to jump its output across the gap. How far does the input move in that time, at $\qty{1}{kHz}$ and at $\qty{10}{kHz}$? (d) Two diodes between the bases keep each transistor at the edge of conduction. Why does that help the loop?
+The push-pull pair of @fig:fbk-crossover gets a sine of $\qty{1.0}{V}$ in amplitude at $\qty{10}{kHz}$ in place of $\qty{1}{kHz}$. Each transistor needs $\qty{0.6}{V}$ between base and emitter. (a) Without the loop, how long is the output dead at each crossing of the middle? (b) What is the loop gain at $\qty{10}{kHz}$? (c) With the loop, the op-amp needs at least $\qty{2}{\mu s}$ to jump its output across the gap. How far does the input move in that time, at $\qty{1}{kHz}$ and at $\qty{10}{kHz}$? The model of @fig:fbk-crossover (b) finds that the jump takes $\qty{7.6}{\mu s}$ at $\qty{1}{kHz}$ and $\qty{2.6}{\mu s}$ at $\qty{10}{kHz}$. How large is the error at each, and why is it not ten times larger at $\qty{10}{kHz}$? (d) Two diodes between the bases keep each transistor at the edge of conduction. Why does that help the loop?
 :::
 
 ## Stability
@@ -47,5 +47,5 @@ Derive the fraction of @ex:fbk-phase-shift. Number the nodes of the ladder 1, 2 
 :::
 
 ::: exercise exr:fbk-howl-closer {level=2 kind=context}
-The microphone of the opening stands $\qty{0.80}{m}$ from its speaker. Near the peak of the band the phase of @eq:fbk-howl is a whole number of turns at 2171, 2567 and $\qty{2969}{Hz}$. (a) Find the delay of the loop, and compare the spacing of these pitches with $1/\tau$. (b) Find $\lvert L\rvert$ at each pitch. Which one howls, and how many trips does it need to grow by the factor $\mathrm{e}$? (c) A sound engineer puts a narrow notch on that pitch. Which pitch takes over, and how much more slowly does it grow? (d) To what value must $K$ fall to stop every howl at this distance?
+The microphone of the opening stands $\qty{0.80}{m}$ from its speaker. Near the peak of the band the phase of @eq:fbk-howl is a whole number of turns at 2171, 2567 and $\qty{2969}{Hz}$. (a) Find the delay of the loop, and compare the spacing of these pitches with $1/\tau$. (b) Find $\lvert L\rvert$ at each pitch. Which one howls, and how many trips does it need to grow by the factor $\mathrm{e}$? (c) A sound engineer puts a narrow notch on that pitch. Which pitch takes over, and how many times as long does it need to grow by $\mathrm{e}$? (d) To what value must $K$ fall to stop every howl at this distance?
 :::

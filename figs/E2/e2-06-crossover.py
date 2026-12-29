@@ -83,8 +83,8 @@ def crossover(a, b):
     f.curve(sine, 0, 1, n=400, color="ink", dash="dashed", width=style.CTRL)
     f.curve(lambda t: dead(sine(t)), 0, 1, n=1000, color="ink", width=style.CURVE)
     b.path([f(t, y) for t, y in DRAW], color="accent", width=style.CURVE)
-    rows = ((1.15, "input", "ink", "dashed", style.CTRL), (0.88, "outside the loop", "ink", "solid", style.CURVE),
-            (0.61, "inside the loop", "accent", "solid", style.CURVE))
+    rows = ((1.18, "input", "ink", "dashed", style.CTRL), (0.84, "outside the loop", "ink", "solid", style.CURVE),
+            (0.50, "inside the loop", "accent", "solid", style.CURVE))
     for y, words, color, dash, width in rows:
         b.path([f(0.56, y), f(0.63, y)], color=color, dash=dash, width=width)
         b.text(f(0.65, y), words, pos="right", size="footnotesize", color=color)

@@ -22,7 +22,7 @@ title: Solutions
 1. $2\sin 30^\circ = 1$, so by @eq:fbk-peak the size is exactly $1/\beta_\mathrm{f}$: no peak at all.
 2. The loop has $f_\mathrm{u} = \qty{1}{MHz}$ and $f_2 = \qty{500}{kHz}$, so $f_2/f_\mathrm{u} = 0.5$. By @exr:fbk-margin-table, $f_\mathrm{x} = \qty{625}{kHz}$, the margin is $90^\circ - \arctan(625/500) = 38.7^\circ$, $Q = \sqrt{2} = 1.41$, and a step overshoots by 30 %. The gain peaks at 1.51 near $f_\mathrm{x}$.
 3. Above $\qty{2.5}{Hz}$ the op-amp turns the phase by $-90^\circ$, and resistors add no phase. The phase of $L$ never reaches $-180^\circ$, so $L$ can never be $-1$, and the margin stays near $90^\circ$.
-4. The band is $1/(2\pi \times \qty{1}{MΩ} \times \qty{5}{pF}) = \qty{31.8}{kHz}$, twice that with $\qty{10}{pF}$. A twice wider band rises twice as fast, and a margin of $68^\circ$ still gives an overshoot of only 2.9 %. The output settles in $\qty{23}{\mu s}$ against $\qty{42}{\mu s}$.
+4. The band is $1/(2\pi \times \qty{1}{MΩ} \times \qty{5}{pF}) = \qty{31.8}{kHz}$, twice that with $\qty{10}{pF}$. A band twice as wide rises twice as fast, and a margin of $68^\circ$ still gives an overshoot of only 2.9 %. The output settles in $\qty{23}{\mu s}$ against $\qty{42}{\mu s}$.
 :::
 
 ::: answer chk:fbk-oscillators
@@ -59,7 +59,7 @@ title: Solutions
 :::
 
 ::: answer exr:fbk-crossover-treble
-(a) $\qty{20.5}{\mu s}$. (b) $L = 100$. (c) $\qty{13}{mV}$ at $\qty{1}{kHz}$, $\qty{126}{mV}$ at $\qty{10}{kHz}$. (d) See the solution.
+(a) $\qty{20.5}{\mu s}$. (b) $L = 100$. (c) At least $\qty{13}{mV}$ and $\qty{126}{mV}$. The model gives $\qty{0.05}{V}$ and $\qty{0.17}{V}$, about 3.5 times as much. (d) See the solution.
 :::
 
 ::: solution exr:fbk-crossover-treble
@@ -67,7 +67,9 @@ title: Solutions
 
 (b) The follower has $\beta_\mathrm{f} = 1$, and $A = \qty{1}{MHz}/\qty{10}{kHz} = 100$, so $L = 100$.
 
-(c) At the crossing the input changes at the rate $2\pi f \times \qty{1.0}{V}$. In $\qty{2}{\mu s}$ it moves $\qty{12.6}{mV}$ at $\qty{1}{kHz}$ and $\qty{126}{mV}$ at $\qty{10}{kHz}$. During the jump the output stays at the middle, so these are the least errors at each crossing. At $\qty{10}{kHz}$ the glitch is ten times larger, and it fills a tenth of the dead time that the loop has to remove.
+(c) At the crossing the input changes at the rate $2\pi f \times \qty{1.0}{V}$. In $\qty{2}{\mu s}$ it moves $\qty{12.6}{mV}$ at $\qty{1}{kHz}$ and $\qty{126}{mV}$ at $\qty{10}{kHz}$. During the jump the output stays at the middle, so these are the least errors at each crossing.
+
+The op-amp moves its output at the rate $2\pi f_\mathrm{GBW}$ times the error, so a small error gives a slow jump. At $\qty{1}{kHz}$ the error never grows large enough to reach the slew rate, and the jump takes $\qty{7.6}{\mu s}$. In that time the input moves $2\pi \times \qty{1}{kHz} \times \qty{7.6}{\mu s} \times \qty{1.0}{V} = \qty{48}{mV}$, and the model gives $\qty{0.05}{V}$. At $\qty{10}{kHz}$ the error grows ten times as fast. The op-amp soon reaches its slew rate, and the jump takes $\qty{2.6}{\mu s}$, near the least time. The input moves $\qty{163}{mV}$, and the model ends near $\qty{0.17}{V}$. The input runs ten times as fast, but the jump takes only a third of the time, so the glitch grows about 3.5 times.
 
 (d) With both transistors at the edge of conduction the gap is gone. The forward block then only bends a little near the middle, and the loop divides that bend by $1 + L$ as @eq:fbk-distortion says. The op-amp no longer has to slew across $\qty{1.2}{V}$.
 :::
@@ -159,7 +161,7 @@ The fraction $\beta_\mathrm{f} = v_3/v_\mathrm{out}$ is the inverse, as in @ex:f
 :::
 
 ::: answer exr:fbk-howl-closer
-(a) $\tau = \qty{2.33}{ms}$; the pitches lie about $\qty{400}{Hz}$ apart against $1/\tau = \qty{429}{Hz}$. (b) 1.21, 1.31 and 1.17; $\qty{2567}{Hz}$ howls, in 3.7 trips. (c) $\qty{2171}{Hz}$, 1.4 times more slowly. (d) $K < 0.80$.
+(a) $\tau = \qty{2.33}{ms}$; the pitches lie about $\qty{400}{Hz}$ apart against $1/\tau = \qty{429}{Hz}$. (b) 1.21, 1.31 and 1.17; $\qty{2567}{Hz}$ howls, in 3.7 trips. (c) $\qty{2171}{Hz}$, 1.4 times as long. (d) $K < 0.80$.
 :::
 
 ::: solution exr:fbk-howl-closer

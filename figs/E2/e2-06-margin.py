@@ -65,7 +65,7 @@ def margin_fig(a, b):
     g.curve(phase, -2, 1, n=300, color="accent", width=style.CURVE)
     b.path([g(LX, -190), g(LX, -80)], color="ink", width=style.CTRL)
     g.point(LX, PM - 180, r=1.5, color="accent")
-    b.arrow(g(LX + 0.25, PM - 180), g(LX + 0.25, -180), width=style.VECTOR)
-    b.label(g(LX + 0.3, -158), r"\varphi_\mathrm{m} = 45^\circ", pos="right", size="footnotesize")
+    b.arrow(g(LX - 0.06, PM - 180), g(LX - 0.06, -180), width=style.VECTOR)
+    b.label(g(LX - 0.1, -161), r"\varphi_\mathrm{m} = 45^\circ", pos="left", size="footnotesize")
     b.label(g(LX, -85), r"f_\mathrm{x}", pos="left", size="footnotesize", gap=3)
     b.caption = "phase"

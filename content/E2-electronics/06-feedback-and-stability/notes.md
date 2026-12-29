@@ -12,6 +12,8 @@ Harold Black's amplifiers with negative feedback held their gain, but some of th
 
 The loop gain and the phase margin come back whenever a circuit has feedback. The second half of the chapter turns positive feedback into a circuit of two thresholds, the Schmitt trigger. It makes square waves with it and with the 555 timer. Chapter 7 builds an amplifier of gain 1000 from two op-amps, and the margin of each stage decides whether it rings. The same ideas run a thermostat, the cruise control of a car and the regulator of a power supply. Control theory, a subject of its own, starts from the loop gain of this chapter.
 
+On the bench the loop of @ex:fbk-tia meets capacitances that the model leaves out. The MCP6002 has $\qty{6}{pF}$ from each input to the supply and $\qty{3}{pF}$ between its inputs [@microchip2020mcp6002]. With the other input at the reference, they add about $\qty{9}{pF}$ to $C_\mathrm{d}$, and a breadboard adds a few more. The second pole falls from $\qty{2274}{Hz}$ to about $\qty{2.0}{kHz}$, and the best $C_\mathrm{f}$ rises from 3.3 to about $\qty{3.6}{pF}$.
+
 ## Other books
 
 Horowitz and Hill [@horowitz2015, Chapter 2] introduce negative feedback with transistors, and treat the stability of op-amp circuits and their compensation in detail later [@horowitz2015, Chapter 4]. Sedra and Smith [@sedra2015, Chapter 11] give the general theory of feedback, with the four kinds of loop of an amplifier. They treat the margins of gain and phase and the frequency compensation of an op-amp. Horowitz and Hill build the Wien bridge and the phase-shift oscillator, with the diodes that hold their size [@horowitz2015, Chapter 7]. Sedra and Smith do the same [@sedra2015, Chapter 18].

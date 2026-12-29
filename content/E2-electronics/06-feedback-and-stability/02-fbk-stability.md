@@ -12,13 +12,13 @@ A sine that comes back half a period late has turned upside down. Its phase is $
 A loop has **positive feedback** at a frequency when the signal that comes back adds to the change that caused it. In @fig:fbk-block this happens where the phase of the loop gain $L$ is $\pm 180^\circ$.
 :::
 
-What happens to a small signal that goes round such a loop? If $\lvert L\rvert < 1$, each trip makes it smaller, and it dies away. If $\lvert L\rvert = 1$ exactly, $1 + L = 0$, and the signal comes back the same after every trip. The loop then gives an output with no input at all. If $\lvert L\rvert > 1$, the signal grows on every trip until something in the loop clips. That is an oscillator, and @sec:fbk-oscillators builds some on purpose. In an amplifier it is a fault.
+What happens to a small signal that goes round such a loop? If $\lvert L\rvert < 1$, each trip makes it smaller, and it dies away. If $\lvert L\rvert = 1$ exactly, $1 + L = 0$, and the signal comes back the same after every trip. The loop then gives an output with no input at all. In the loops of this book, if $\lvert L\rvert > 1$, the signal grows on every trip until something in the loop clips. That is an oscillator, and @sec:fbk-oscillators builds some on purpose. In an amplifier it is a fault.
 
 Positive feedback is not always a fault. A loop with $\lvert L\rvert > 1$ at zero frequency jumps to one end of its range and stays there. A circuit that remembers one bit works in this way. This chapter needs the other case: a loop meant to be negative that turns positive at high frequencies.
 
 ## The phase margin
 
-Harry Nyquist found the test for such a loop in 1932 [@nyquist1932]. For the loops of this book it takes a plain form in a Bode plot. Find the frequency where the size of the loop gain falls through 1. If the phase there is still above $-180^\circ$, the loop is stable. The distance from $-180^\circ$ says how calm it is.
+Harry Nyquist found the test for such a loop in 1932 [@nyquist1932]. For the loops of this book, whose size only falls as the frequency rises, it takes a plain form in a Bode plot. Some loops have a size that rises again at higher frequencies. They can be stable with $\lvert L\rvert > 1$ where the phase is $-180^\circ$, and they need the full test. Find the frequency where the size of the loop gain falls through 1. If the phase there is still above $-180^\circ$, the loop is stable. The distance from $-180^\circ$ says how calm it is.
 
 ::: definition def:fbk-phase-margin (Phase margin)
 The **phase margin** $\varphi_\mathrm{m}$ of a loop is $180^\circ$ plus the phase of the loop gain at the crossing frequency $f_\mathrm{x}$, where $\lvert L\rvert = 1$. A loop with $\varphi_\mathrm{m} > 0$ is stable; the smaller the margin, the more its closed loop rings.
@@ -29,7 +29,7 @@ A factor $1/(1 + \mathrm{i}f/f_\mathrm{c})$, the low-pass of @eq:sig-lowpass, is
 A second pole is enough for trouble. Each pole adds up to $-90^\circ$, so two of them bring the phase close to $-180^\circ$ at high frequencies. Take the loop $L = (f_\mathrm{u}/\mathrm{i}f)/(1 + \mathrm{i}f/f_2)$. The first factor is the op-amp above its pole, and by itself its size would cross 1 at $f_\mathrm{u}$. The second is a pole at $f_2$. @fig:fbk-margin draws this loop.
 
 ::: figure fig:fbk-margin {fig=e2-06-margin width=1 interactive=fbk-margin}
-A loop of two poles, $L = (f_\mathrm{u}/\mathrm{i}f)/(1 + \mathrm{i}f/f_2)$, with $f_2 = 0.71f_\mathrm{u}$; the frequency is in units of $f_\mathrm{u}$. (a) The size of $L$ falls as $1/f$, then as $1/f^2$ above $f_2$ (dashed), and crosses 1 at $f_\mathrm{x} = 0.71f_\mathrm{u}$. (b) The phase falls from $-90^\circ$ towards $-180^\circ$. At $f_\mathrm{x}$ it is $-135^\circ$, which leaves the phase margin $\varphi_\mathrm{m} = 45^\circ$. In the moving figure the reader moves the second pole and reads the margin, the quality factor of the closed loop and its overshoot.
+A loop of two poles, $L = (f_\mathrm{u}/\mathrm{i}f)/(1 + \mathrm{i}f/f_2)$, with $f_2 = 0.71f_\mathrm{u}$; the frequency is in units of $f_\mathrm{u}$. (a) The size of $L$ falls as $1/f$, then as $1/f^2$ above $f_2$ (dashed), and crosses 1 at $f_\mathrm{x} = 0.71f_\mathrm{u}$. (b) The phase falls from $-90^\circ$ towards $-180^\circ$. At $f_\mathrm{x}$ it is $-135^\circ$, which leaves the phase margin $\varphi_\mathrm{m} = 45^\circ$. In the moving figure you move the second pole and reads the margin, the quality factor of the closed loop and its overshoot.
 :::
 
 ::: derivation der:fbk-two-pole (The closed loop of a loop with two poles) {lean="none: physics3-lean does not state the closed loop of two poles yet; it is asked for, with its quality factor and the phase margin"}
