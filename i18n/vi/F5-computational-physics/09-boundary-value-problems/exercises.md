@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Phương pháp bắn
 
 ::: exercise exr:bvp-predict-check {level=1 kind=context}
-Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trong 10 giá trị riêng của hộp trên 10 điểm, có bao nhiêu giá trị nằm trong khoảng 10 phần trăm quanh các mức thật? Dùng các tỉ số mà `Example_box` in ra. (b) Khi bước giảm một nửa thì sai số của mức thấp nhất giảm đi bao nhiêu lần? Đọc nó từ `Example_boxError`. (c) Phương pháp bắn có tìm được các mức của giếng điều hoà đến chín chữ số không, dù các độ lệch lớn tới hàng triệu? `Example_harmonicShoot` tìm được gì?
+Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trong 10 giá trị riêng của hộp trên 10 điểm, có bao nhiêu giá trị nằm trong khoảng 10 phần trăm quanh các mức thật? Dùng các tỉ số mà `Example_box` in ra. (b) Khi bước giảm một nửa thì sai số của mức thấp nhất bị chia cho bao nhiêu? Đọc nó từ `Example_boxError`. (c) Phương pháp bắn có tìm được các mức của giếng điều hoà đến chín chữ số không, dù các độ lệch lớn tới hàng triệu? `Example_harmonicShoot` tìm được gì?
 :::
 
 ::: exercise exr:bvp-cable-parabola {level=1 kind=derivation}
@@ -59,7 +59,7 @@ Trong điện trường 1,2 MV/cm, mức thấp của electron hạ xuống 16,8
 ## Các giếng
 
 ::: exercise exr:bvp-jump-width {level=2 kind=computation}
-Trong `Example_tiltedWell` khi không có điện trường, các điểm lưới ở $\pm 1{,}5$ nm nằm trên các thành giếng, nơi chương trình lấy $V = 0$. (a) Giải thích vì sao khi đó lưới thấy một giếng hẹp hơn khoảng $h$. (b) Điều kiện khớp cho $\mathrm{d}E/\mathrm{d}w = -0{,}049$ eV/nm với mức dưới và $-0{,}135$ eV/nm với mức trên. Ước lượng sai số của cả hai mức với $h = 0{,}005$ nm, và so sánh chúng với 0,2 và 0,7 meV của @sec:bvp-eigen. (c) Thay vào đó, cho các điểm trên thành giếng giá trị trung bình $-0{,}25$ eV, và tìm hai mức. Các sai số giảm đi bao nhiêu lần? So sánh với các sai số mà `Example_jump` in ra, chia tỉ lệ theo $h^2$.
+Trong `Example_tiltedWell` khi không có điện trường, các điểm lưới ở $\pm 1{,}5$ nm nằm trên các thành giếng, nơi chương trình lấy $V = 0$. (a) Giải thích vì sao khi đó lưới thấy một giếng hẹp hơn khoảng $h$. (b) Điều kiện khớp cho $\mathrm{d}E/\mathrm{d}w = -0{,}049$ eV/nm với mức dưới và $-0{,}135$ eV/nm với mức trên. Ước lượng sai số của cả hai mức với $h = 0{,}005$ nm, và so sánh chúng với 0,2 và 0,7 meV của @sec:bvp-eigen. (c) Thay vào đó, cho các điểm trên thành giếng giá trị trung bình $-0{,}25$ eV, và tìm hai mức. Các sai số bị chia cho bao nhiêu? So sánh với các sai số mà `Example_jump` in ra, chia tỉ lệ theo $h^2$.
 :::
 
 ::: exercise exr:bvp-harmonic-p4 {level=2 kind=derivation}
@@ -85,5 +85,5 @@ Mỗi nhánh của một âm thoa dao động như một dầm bị kẹp ở ch
 :::
 
 ::: exercise exr:bvp-ruler-origin {level=2 kind=computation}
-Lấy các số đọc mô phỏng của `Example_rulerLab`. (a) Khớp $1/\sqrt f = L/\sqrt K$, một đường thẳng qua gốc tọa độ, bằng bình phương tối thiểu, và tìm $K$. In ra các phần dư của phép khớp này theo phần trăm với mỗi chiều dài. Chúng cho thấy dạng nào? (b) Dự đoán âm ở $L = 20$ cm từ phép khớp này và từ phép khớp có $\delta$. (c) Một độ lệch kẹp 0,44 cm làm âm ở 20 cm thấp đi bao nhiêu phần trăm? Vì sao ở đó nó ít quan trọng hơn ở 5 cm?
+Lấy các số đọc mô phỏng của `Example_rulerLab`. (a) Khớp $1/\sqrt f = L/\sqrt K$, một đường thẳng qua gốc toạ độ, bằng bình phương tối thiểu, và tìm $K$. In ra các phần dư của phép khớp này theo phần trăm với mỗi chiều dài. Chúng cho thấy dạng nào? (b) Dự đoán âm ở $L = 20$ cm từ phép khớp này và từ phép khớp có $\delta$. (c) Một độ lệch kẹp 0,44 cm làm âm ở 20 cm thấp đi bao nhiêu phần trăm? Vì sao ở đó nó ít quan trọng hơn ở 5 cm?
 :::

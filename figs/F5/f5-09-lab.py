@@ -2,9 +2,9 @@
 
 (a) A sketch: the table (tinted, edge at x = 0), the ruler lying on it with the free length L over the edge, pressed
 down by a book near the edge, its bent shape (dashed), and the offset delta inside the clamp, exaggerated. (b) As
-Example_rulerLab of lab_test.go (ruler_fit of _f5_09): 1/sqrt(f) against L for the simulated readings (dots), the
-fitted line (L + delta)/sqrt(K) with K = 7820 Hz cm^2 and delta = 0.44 cm (accent), which crosses the axis at
-L = -delta, and the fit through the origin, K = 7113 Hz cm^2 (dashed).
+Example_rulerLab of lab_test.go (ruler_fit of _f5_09): f L^2 against L for the simulated readings (dots), constant
+for an ideal clamp; the fit with the clamp offset, K L^2/(L + delta)^2 with K = 7820 Hz cm^2 and delta = 0.44 cm
+(accent), and the fit through the origin of 1/sqrt(f), the constant K = 7113 Hz cm^2 (dashed).
 """
 
 import math
@@ -25,10 +25,10 @@ assert f"{1 / S0 ** 2:.0f}" == "7113"
 ALT = ("Two panels side by side. Left, a sketch: a tinted table whose top ends at an edge, a thin ruler lying on it "
        "and sticking out to the right, a block labelled book pressing it down just left of the edge, a dashed copy "
        "of the free part bent downward, a dimension arrow L from the edge to the free end, and a short mark delta "
-       "just inside the edge. Right, 1 over the square root of f, from 0 to 0.15, against L from -1 to 13 cm. "
-       "Eight dots rise from about 0.061 at L = 5 to about 0.141 at L = 12. A solid accent line through them crosses "
-       "the L axis just left of zero, at -0.44. A dashed line from the origin runs slightly steeper and misses the "
-       "dots at the short lengths.")
+       "just inside the edge. Right, f times L squared, from 6300 to 7500 Hz cm squared, against L from 4 to 13 cm. "
+       "Eight dots rise from about 6650 at L = 5 to about 7290 at L = 12. A solid accent curve rises through them "
+       "from about 6600 to 7280. A dashed horizontal line at 7113 lies above the dots at the short lengths and "
+       "below them at the long ones.")
 
 
 @figure("f5-09-lab", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
@@ -47,16 +47,13 @@ def lab_fig(a, b):
     a.label((-0.15, -0.12), "\\delta", pos="below", color="accent")
     a.text((-1.0, -0.6), "table", color="mutedtext")
     a.caption = "the ruler on the table"
-    g = ph.Frame(b, (-1.2, 13.2), (0, 0.16), box=(0, 0, 2.3, 1.8))
-    g.axes("L", "1/\\sqrt{f}", "cm", "Hz^{-1/2}", xticks=[0, 4, 8, 12], yticks=[0, 0.05, 0.1, 0.15],
-           grid=False, yat=-1.2)
-    s = 1 / math.sqrt(K)
-    g.curve(([-DELTA, 13], [0, s * (13 + DELTA)]), color="accent", width=style.CURVE)
-    g.curve(([0, 13], [0, S0 * 13]), color="ink", width=style.CTRL, dash="dashed")
-    for x, y in zip(L, Y, strict=True):
-        g.point(x, y, r=1.9)
-    g.point(-DELTA, 0, r=1.9, hollow=True, color="accent")
-    b.label(g(-DELTA, 0), "-\\delta", pos="above", color="accent")
-    b.text(g(6.5, 0.12), "fit with \u03b4", pos="above left", color="accent")
-    b.text(g(3.0, 0.026), "\u03b4 = 0", pos="below right")
+    g = ph.Frame(b, (4.0, 13.2), (6300, 7500), box=(0, 0, 2.3, 1.8))
+    g.axes("L", "fL^2", "cm", "Hz\\,cm^2", xticks=[4, 6, 8, 10, 12], yticks=[6400, 6800, 7200], grid=False)
+    xs = [4.5 + i * 0.05 for i in range(161)]
+    g.curve((xs, [K * (x / (x + DELTA)) ** 2 for x in xs]), color="accent", width=style.CURVE)
+    g.curve(([4.0, 13.0], [1 / S0 ** 2, 1 / S0 ** 2]), color="ink", width=style.CTRL, dash="dashed")
+    for x, f in zip(L, F, strict=True):
+        g.point(x, f * x * x, r=1.9)
+    b.text(g(6.2, 6600), "fit with $\\delta$", pos="below right", color="accent")
+    b.label(g(4.4, 1 / S0 ** 2), "\\delta = 0", pos="above right")
     b.caption = "the fit"

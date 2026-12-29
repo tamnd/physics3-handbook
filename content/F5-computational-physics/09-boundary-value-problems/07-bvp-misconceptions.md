@@ -40,7 +40,7 @@ func Example_spurious() {
 }
 ```
 
-Move the end of the grid to $-15$ nm, and the two states at the end fall by 0.6 eV, while the state of the well moves by only 5 meV and stays in the well. In the LED the field outside the well is far weaker, partly screened by the charges of the doped GaN, so the states at the end are an artefact of the model. Check where each state sits, and whether it moves when the ends of the grid move.
+Move the end of the grid to $-15$ nm, and the two states at the end fall by 0.6 eV, while the state of the well moves by only 5 meV and stays in the well. In the LED the field outside the well is usually taken to be far weaker, partly screened by the charges of the doped GaN, so the states at the end are an artefact of the model. Check where each state sits, and whether it moves when the ends of the grid move.
 :::
 
 ::: misconception mis:bvp-more-levels (A finer grid finds more true levels)

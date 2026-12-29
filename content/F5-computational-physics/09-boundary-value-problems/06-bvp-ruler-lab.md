@@ -13,14 +13,15 @@ title: "Lab: the tones of a ruler"
 
 1. Measure the thickness $t$ of the ruler in three places, if you can, and take the mean.
 2. Mark the ruler at 5, 6, 7, 8, 9, 10, 11 and 12 cm from its end.
-3. Lay the ruler flat on the table with the 5 cm mark exactly on the edge. Press the part on the table down hard, with the clamp or with the book and your hand, close to the edge.
-4. In phyphox, open "Audio Autocorrelation", which shows the frequency of a steady tone. Hold the phone 10 to 20 cm from the free end, and start it.
-5. Press the free end down by about 1 cm and let it go. Read the frequency while the tone lasts. Do this three times, and take the mean. If the three readings differ by more than 2 percent, press the clamp harder and repeat.
-6. Repeat steps 3 to 5 for the other marks.
-7. Run `TestMyRuler` with your lengths and tones, as described below.
+3. Lay the ruler flat on the table with the 5 cm mark exactly on the edge. Press the part on the table down hard, close to the edge, with the clamp, or with the book and one hand. The other hand plucks, so start the phone (step 4) before you pluck.
+4. Work in a quiet room. In phyphox, open "Audio Autocorrelation", which shows the frequency of a steady tone, and start it. Hold or prop the phone with its microphone close to the free end, 2 to 5 cm to the side of it, not under it, where the ruler would hit it.
+5. Press the free end down and let it go: by at most 2 mm at 5 to 7 cm, and by up to 5 mm at 8 to 12 cm. The tone dies within about a second, and autocorrelation needs a few periods inside its window, so read the frequency at once, or pause the plot right after the pluck and read it then. "Audio Scope" records the sound itself, and you can count the periods on it. Do this three times, and take the mean. If the three readings differ by more than 2 percent, press the clamp harder and repeat.
+6. Check each reading. A thin strip sends out low tones weakly, and the microphone of a phone picks up little below about 100 Hz, so at the long lengths the phone may read the slap on the table or the second mode. A reading about 6 times too high is the second mode. A reading of 50 or 60 Hz that stays when the ruler is still is the hum of the mains. If you cannot get the tones at 11 and 12 cm, use 4 to 10 cm, and press the end down by at most 1 mm at 4 cm.
+7. Repeat steps 3 to 6 for the other marks.
+8. Run `TestMyRuler` with your lengths and tones, as described below.
 
 ::: safety
-Keep your face away from the free end of the ruler, and do not press it down by more than 2 cm: a steel ruler can snap back hard, and its corners are sharp. Fix the clamp so that it cannot slip off the table, and keep the phone out of the path of the ruler.
+Keep your face away from the free end of the ruler, and press it down no further than step 5 says, never more than 5 mm: pressed further, a short steel ruler stays bent, it can snap back hard, and its corners are sharp. Fix the clamp so that it cannot slip off the table, and keep the phone out of the path of the ruler.
 :::
 :::
 
@@ -67,7 +68,7 @@ The errors of the slope and of the intercept are correlated, since both come fro
 
 ## Simulated readings and the fit
 
-`Example_rulerSimulate` makes the readings. It takes a ruler with $K = 7800$ Hz cm$^2$ and a clamp that adds $\delta = 0.4$ cm. Each length is set with an error of 0.5 mm, and each tone is read with an error of 0.5 percent, both drawn from a normal distribution with a fixed seed:
+`Example_rulerSimulate` makes the readings. It takes a ruler with $K = 7800$ Hz cm$^2$, 2 percent below the 7969 Hz cm$^2$ that `Example_ruler` gives, as a slightly thinner ruler would have, and a clamp that adds $\delta = 0.4$ cm. Each length is set with an error of 0.5 mm, and each tone is read with an error of 0.5 percent, both drawn from a normal distribution with a fixed seed:
 
 ```go file=examples/F5/eigen/lab_test.go region=rulersimulate
 // Example_rulerSimulate makes the SIMULATED readings of the lab: a ruler with
@@ -121,7 +122,7 @@ func Example_rulerLab() {
 The fit gives $K = 7820 \pm 126$ Hz cm$^2$ and $\delta = 0.44 \pm 0.07$ cm, within one standard error of the values the simulation used. The points scatter about the line by about 1 percent in $f$. That is what the errors lead one to expect. An error of 0.5 mm in a length of 5 to 12 cm moves the tone by 1.9 to 0.8 percent, since $f$ goes as the inverse square of the length. A fit that forces $\delta = 0$ gives $K = 7113$ Hz cm$^2$, 9 percent low, and its line misses the tone at 5 cm by 7 percent, far outside the errors. So the clamp offset is needed, and the readings measure it.
 
 ::: figure fig:bvp-lab {fig=f5-09-lab width=1}
-The tones of a ruler. (a) The ruler on the edge of a table, pressed down near the edge, with the free length $L$. The clamp lets the ruler bend a little inside it, as if it were longer by $\delta$. (b) $1/\sqrt f$ against $L$ for the simulated readings (dots), with the fitted line @eq:bvp-ruler-line (accent), which crosses the axis at $L = -\delta = -0.44$ cm. The dashed line is the fit with $\delta = 0$, forced through the origin.
+The tones of a ruler. (a) The ruler on the edge of a table, pressed down near the edge, with the free length $L$. The clamp lets the ruler bend a little inside it, as if it were longer by $\delta$. Not to scale: $\delta$ is drawn far larger than it is. (b) $fL^2$ against $L$ for the simulated readings (dots). For an ideal clamp it would be the same at every length. The fit with $\delta = 0$ gives the constant 7113 Hz cm$^2$ (dashed), which lies above the readings at the short lengths and below them at the long ones. The fit @eq:bvp-ruler-line, with $\delta = 0.44$ cm, gives $fL^2 = KL^2/(L + \delta)^2$ (accent), which follows the trend.
 :::
 
 From $K$, @eq:bvp-beam-f gives the thickness of the ruler, if its steel has the $E$ and $\rho$ of the example: 0.98 mm. A caliper tests that. If the measured thickness is, say, 0.95 mm, the formula gives $K = 7571$ Hz cm$^2$, 3 percent below the fit. Then $E$ of this steel would be 7 percent higher than 193 GPa, or $b_1$, the ruler or the clamp are not exactly as the model assumes. The lab tests the law $1/L^2$ well, and the constant only as well as $E$, $\rho$ and $t$ are known.

@@ -50,14 +50,15 @@ ALT = ("Two plots side by side. Left, D over cosh b, from -0.6 to 1, against b f
 @figure("f5-09-beam", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
 def beam_fig(a, b):
     g = ph.Frame(a, (0, 12.4), (-0.65, 1.1), box=(0, 0, 2.3, 1.8))
-    g.axes("b", "D/\\cosh b", "", "", xticks=[0, 2, 4, 6, 8, 10, 12], yticks=[-0.5, 0, 0.5, 1], grid=False,
-           xat=0)
+    g.axes("b", "D/\\cosh b", "", "", xticks=[0, 2, 4, 6, 8, 10, 12], yticks=[-0.5, 0, 0.5, 1], grid=False)
+    g.curve(([0, 12.4], [0, 0]), color="grey", width=style.CONSTR)
     g.curve((BS, DS), color="accent", width=style.CURVE)
     for r in ROOTS:
         g.point(r, 0, r=2.0)
     a.caption = "the determinant of the two shots"
     h = ph.Frame(b, (0, 1.1), (-1.15, 1.15), box=(0, 0, 2.3, 1.8))
-    h.axes("x", "y", "", "", xticks=[0, 0.5, 1], yticks=[-1, 0, 1], grid=False, xat=0)
+    h.axes("x", "y", "", "", xticks=[0, 0.5, 1], yticks=[-1, 0, 1], grid=False)
+    h.curve(([0, 1.1], [0, 0]), color="grey", width=style.CONSTR)
     for (xs, ys), color, dash in zip(SHAPES, ("accent", "ink", "ink"), ("solid", "solid", "dashed"), strict=True):
         h.curve((xs, ys), color=color, width=style.CURVE, dash=dash)
     b.text(h(0.93, 0.98), "mode 1", pos="above left", color="accent")

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/09-boundary-value-problems/solutions.md
-source_hash: "f9f4ec30"
+source_hash: "81e263b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 
 ::: answer chk:bvp-beam
 1. Âm tỉ lệ với $1/L^2$: $80 \times (10/15)^2 = 35{,}6$ Hz.
-2. Hộp là bài toán bậc hai, với một điều kiện ở điểm đầu, nên chỉ còn một hệ số góc chưa biết, và nó chỉ làm phát bắn to hay nhỏ đi theo một tỉ lệ. Dầm là bài toán bậc bốn, với hai điều kiện ở chỗ kẹp, nên có hai giá trị đầu chưa biết. Tỉ số của chúng quyết định đầu tự do có thỏa mãn được cả hai điều kiện của nó hay không, và một phát bắn không thể thử mọi tỉ số. Hai phát bắn thì có thể, vì mọi phát bắn khác là một tổ hợp của chúng.
+2. Hộp là bài toán bậc hai, với một điều kiện ở điểm đầu, nên chỉ còn một hệ số góc chưa biết, và nó chỉ phóng to hay thu nhỏ phát bắn. Dầm là bài toán bậc bốn, với hai điều kiện ở chỗ kẹp, nên có hai giá trị đầu chưa biết. Tỉ số của chúng quyết định đầu tự do có thỏa mãn được cả hai điều kiện của nó hay không, và một phát bắn không thể thử mọi tỉ số. Hai phát bắn thì có thể, vì mọi phát bắn khác là một tổ hợp của chúng.
 3. Ở $b = 1{,}8$, $1 + \cos b\cosh b = 1 - 0{,}2272 \times 3{,}1075 = 0{,}294$. Ở $b = 1{,}9$, nó bằng $1 - 0{,}3233 \times 3{,}4177 = -0{,}105$. Vậy $D$ đi từ $0{,}147$ tới $-0{,}052$ và đi qua không ở giữa hai giá trị ấy, tại 1,8751.
 :::
 
@@ -54,7 +54,7 @@ reviewed_by: ""
 ::: solution exr:bvp-predict-check
 (a) Các tỉ số của `Example_box` là 0,993, 0,973 và 0,940 cho ba mức thấp nhất, và 0,896 cho mức thứ tư, thấp hơn 10,4 phần trăm. Vậy ba mức nằm trong khoảng 10 phần trăm, tức lựa chọn thứ ba. Các mức còn lại rơi xuống ngày càng thấp, tới dưới một nửa với $k = 10$.
 
-(b) `Example_boxError` in ra các sai số giảm từ $-6{,}69 \times 10^{-2}$ xuống $-1{,}84 \times 10^{-2}$ và $-4{,}83 \times 10^{-3}$ khi $N$ đi từ 10 lên 20 và 40. Mỗi lần bước gần như giảm một nửa, và sai số giảm gần 4 lần, đúng như @eq:bvp-box-error nói.
+(b) `Example_boxError` in ra các sai số giảm từ $-6{,}69 \times 10^{-2}$ xuống $-1{,}84 \times 10^{-2}$ và $-4{,}83 \times 10^{-3}$ khi $N$ đi từ 10 lên 20 và 40. Mỗi lần bước gần như giảm một nửa, và sai số chỉ còn gần 1/4, đúng như @eq:bvp-box-error nói.
 
 (c) Có. Các độ lệch lớn tới hàng triệu, nhưng dấu của chúng đổi ở mỗi mức, nên mỗi mức nằm trong một khoảng chứa và phương pháp chia đôi thu hẹp khoảng ấy lại. Sai số ở chín chữ số thập phân đến từ các bước Runge-Kutta, như @exr:bvp-harmonic-steps cho thấy.
 :::
@@ -72,11 +72,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:bvp-harmonic-steps
-(a) 1,0000000000, 3,0000000001, 5,0000000004 và 7,0000000013: các sai số giảm khoảng 16 lần. (b) Vẫn chín chữ số thập phân như trước. (c) Các bước Runge-Kutta.
+(a) 1,0000000000, 3,0000000001, 5,0000000004 và 7,0000000013: các sai số chỉ còn khoảng 1/16. (b) Vẫn chín chữ số thập phân như trước. (c) Các bước Runge-Kutta.
 :::
 
 ::: solution exr:bvp-harmonic-steps
-(a) Với 2400 bước, các mức là 1,0000000000, 3,0000000001, 5,0000000004 và 7,0000000013. Các sai số khoảng $2 \times 10^{-9}$, $7 \times 10^{-9}$ và $1{,}8 \times 10^{-8}$ của ba mức trên giảm xuống $1 \times 10^{-10}$, $4 \times 10^{-10}$ và $1{,}3 \times 10^{-9}$, mỗi sai số giảm khoảng 16 lần, đúng như bậc bốn của Runge-Kutta dự đoán khi bước giảm một nửa.
+(a) Với 2400 bước, các mức là 1,0000000000, 3,0000000001, 5,0000000004 và 7,0000000013. Các sai số khoảng $2 \times 10^{-9}$, $7 \times 10^{-9}$ và $1{,}8 \times 10^{-8}$ của ba mức trên giảm xuống $1 \times 10^{-10}$, $4 \times 10^{-10}$ và $1{,}3 \times 10^{-9}$, mỗi sai số chỉ còn khoảng 1/16, đúng như bậc bốn của Runge-Kutta dự đoán khi bước giảm một nửa.
 
 (b) Từ $-7$ đến 7 với 1400 bước, các mức là 1,0000000001, 3,0000000016, 5,0000000068 và 7,0000000182, trùng đến chín chữ số thập phân với kết quả của 1200 bước từ $-6$. Bắt đầu xa hơn không làm chúng thay đổi.
 
@@ -106,11 +106,11 @@ reviewed_by: ""
 
 (b) Với $n = 5$, 10 và 20, sai phân một phía cho 0,272778, 0,288408 và 0,296242 W. Tổng hình thang của $\alpha P\theta$, với $P = \pi D$, cho 0,304194, 0,304116 và 0,304096 W.
 
-(c) Các sai số của sai phân một phía là 0,0313, 0,0157 và 0,0078 W: mỗi lần gấp đôi $n$ chúng giảm một nửa, nên chúng cỡ $h$. Các sai số của tổng hình thang là $1{,}0 \times 10^{-4}$, $2{,}6 \times 10^{-5}$ và $6 \times 10^{-6}$ W, giảm 4 lần: cỡ $h^2$. Các giá trị trên lưới chính xác đến cỡ $h^2$, nhưng một sai phân một phía của chúng thì không. Một sai phân trung tâm với một điểm ảo ở chân thanh cho đúng các số của tổng hình thang.
+(c) Các sai số của sai phân một phía là 0,0313, 0,0157 và 0,0078 W: mỗi lần gấp đôi $n$ chúng giảm một nửa, nên chúng cỡ $h$. Các sai số của tổng hình thang là $1{,}0 \times 10^{-4}$, $2{,}6 \times 10^{-5}$ và $6 \times 10^{-6}$ W, mỗi lần chỉ còn 1/4: cỡ $h^2$. Các giá trị trên lưới chính xác đến cỡ $h^2$, nhưng một sai phân một phía của chúng thì không. Một sai phân trung tâm với một điểm ảo ở chân thanh cho đúng các số của tổng hình thang.
 :::
 
 ::: answer exr:bvp-fin-tip
-(a) 37,988150 K. (c) 37,988823 K với $n = 5$, với các sai số giảm 4 lần sau mỗi lần gấp đôi. Đầu mút lạnh hơn một đầu mút cách nhiệt 0,092 K.
+(a) 37,988150 K. (c) 37,988823 K với $n = 5$, với các sai số bị chia cho 4 sau mỗi lần gấp đôi. Đầu mút lạnh hơn một đầu mút cách nhiệt 0,092 K.
 :::
 
 ::: solution exr:bvp-fin-tip
@@ -118,7 +118,7 @@ reviewed_by: ""
 
 (b) Sai phân trung tâm biến điều kiện thành $-k(\theta_{n+1} - \theta_{n-1})/2h = \alpha\theta_n$, nên $\theta_{n+1} = \theta_{n-1} - 2h(\alpha/k)\,\theta_n$. Đưa nó vào @eq:bvp-fin-row tại $i = n$: $2\theta_{n-1} - (2 + \mu^2h^2 + 2h\alpha/k)\,\theta_n = 0$.
 
-(c) Chỉ phần tử đường chéo cuối cùng của `Fin` thay đổi. Đầu mút có nhiệt độ 37,988823, 37,988318, 37,988192 và 37,988161 K với $n = 5$, 10, 20 và 40. Các sai số $6{,}73 \times 10^{-4}$, $1{,}68 \times 10^{-4}$, $4{,}21 \times 10^{-5}$ và $1{,}05 \times 10^{-5}$ K giảm 4 lần: vẫn cỡ $h^2$, vì hàng mới cũng là một sai phân trung tâm. Đầu mút lạnh hơn đầu mút cách nhiệt 0,092 K, điều đó cho thấy đầu mút cách nhiệt là một mô hình khá tốt cho thanh này.
+(c) Chỉ phần tử đường chéo cuối cùng của `Fin` thay đổi. Đầu mút có nhiệt độ 37,988823, 37,988318, 37,988192 và 37,988161 K với $n = 5$, 10, 20 và 40. Các sai số $6{,}73 \times 10^{-4}$, $1{,}68 \times 10^{-4}$, $4{,}21 \times 10^{-5}$ và $1{,}05 \times 10^{-5}$ K, mỗi lần chỉ còn 1/4: vẫn cỡ $h^2$, vì hàng mới cũng là một sai phân trung tâm. Đầu mút lạnh hơn đầu mút cách nhiệt 0,092 K, điều đó cho thấy đầu mút cách nhiệt là một mô hình khá tốt cho thanh này.
 :::
 
 ::: answer exr:bvp-fin-march
@@ -194,7 +194,7 @@ Viết hàng dưới dạng hiệu của hai hiệu kề nhau. Với (d), so sá
 ## Các giếng
 
 ::: answer exr:bvp-jump-width
-(a) Giếng trên lưới rộng khoảng $w - h$. (b) 0,25 và 0,68 meV, so với 0,2 và 0,7 meV. (c) $-0{,}389829$ và $-0{,}105450$ eV; các sai số giảm 730 và 840 lần.
+(a) Giếng trên lưới rộng khoảng $w - h$. (b) 0,25 và 0,68 meV, so với 0,2 và 0,7 meV. (c) $-0{,}389829$ và $-0{,}105450$ eV; các sai số bằng 1/730 và 1/840 sai số khi $V = 0$.
 :::
 
 ::: solution exr:bvp-jump-width
@@ -202,7 +202,7 @@ Viết hàng dưới dạng hiệu của hai hiệu kề nhau. Với (d), so sá
 
 (b) Một giếng hẹp hơn $h$ nâng các mức lên $h\,\lvert \mathrm{d}E/\mathrm{d}w \rvert$. Với $h = 0{,}005$ nm, lượng này là $0{,}049 \times 0{,}005 = 0{,}25$ meV với mức dưới và $0{,}135 \times 0{,}005 = 0{,}68$ meV với mức trên. Lưới của @sec:bvp-eigen cho các mức cao hơn điều kiện khớp $2{,}5 \times 10^{-4}$ và $6{,}8 \times 10^{-4}$ eV, làm tròn đến bốn chữ số thập phân là 0,2 và 0,7 meV. Vậy giếng hẹp hơn giải thích toàn bộ sai số.
 
-(c) Với $-0{,}25$ eV tại các điểm trên thành giếng, lưới cho $-0{,}3898289$ và $-0{,}1054502$ eV, so với $-0{,}3898293$ và $-0{,}1054510$ eV từ điều kiện khớp. Các sai số là $3{,}4 \times 10^{-7}$ và $8{,}0 \times 10^{-7}$ eV, nhỏ hơn 730 và 840 lần so với khi $V = 0$. `Example_jump` in ra $2{,}110 \times 10^{-6}$ eV cho giá trị trung bình ở $h = 0{,}0125$ nm. Chia tỉ lệ theo $(0{,}005/0{,}0125)^2 = 0{,}16$, nó cho $3{,}38 \times 10^{-7}$ eV, đúng như tìm được: sai số với giá trị trung bình có cỡ $h^2$.
+(c) Với $-0{,}25$ eV tại các điểm trên thành giếng, lưới cho $-0{,}3898289$ và $-0{,}1054502$ eV, so với $-0{,}3898293$ và $-0{,}1054510$ eV từ điều kiện khớp. Các sai số là $3{,}4 \times 10^{-7}$ và $8{,}0 \times 10^{-7}$ eV, chỉ bằng 1/730 và 1/840 sai số khi $V = 0$. `Example_jump` in ra $2{,}110 \times 10^{-6}$ eV cho giá trị trung bình ở $h = 0{,}0125$ nm. Chia tỉ lệ theo $(0{,}005/0{,}0125)^2 = 0{,}16$, nó cho $3{,}38 \times 10^{-7}$ eV, đúng như tìm được: sai số với giá trị trung bình có cỡ $h^2$.
 :::
 
 ::: answer exr:bvp-harmonic-p4
@@ -223,7 +223,7 @@ và @eq:bvp-level-error cho $-(h^2/12)(15/4) = -5h^2/16$. Với một mức bấ
 | 2 | $-8{,}139 \times 10^{-3}$ | $-2{,}032 \times 10^{-3}$ | $-8{,}125 \times 10^{-3}$ |
 | 3 | $-1{,}566 \times 10^{-2}$ | $-3{,}909 \times 10^{-3}$ | $-1{,}5625 \times 10^{-2}$ |
 
-Công thức đúng trong phạm vi 0,3 phần trăm ở $h = 0{,}1$, và mỗi sai số giảm gần 4 lần khi bước giảm một nửa. Các mức cao hơn sai nhiều hơn, vì hàm sóng của chúng uốn gắt hơn.
+Công thức đúng trong phạm vi 0,3 phần trăm ở $h = 0{,}1$, và mỗi sai số chỉ còn gần 1/4 khi bước giảm một nửa. Các mức cao hơn sai nhiều hơn, vì hàm sóng của chúng uốn gắt hơn.
 
 (c) Một sai số dưới $5 \times 10^{-7}$ với mức 3 đòi $25h^2/16 \le 5 \times 10^{-7}$, nên $h \le 5{,}7 \times 10^{-4}$, khoảng 21000 điểm trên $[-6, 6]$.
 :::
@@ -273,7 +273,7 @@ vì $\cosh^2 b - \sinh^2 b = 1$ và $\cos^2 b + \sin^2 b = 1$. Đây là @eq:bvp
 :::
 
 ::: answer exr:bvp-tuning-fork
-(a) 9,6 cm. (b) Gần $6{,}27 \times 440 = 2760$ Hz. (c) Dài hơn $\sqrt 2$ lần, 13,6 cm.
+(a) 9,6 cm. (b) Gần $6{,}27 \times 440 = 2760$ Hz. (c) Gấp $\sqrt 2$ lần, 13,6 cm.
 :::
 
 ::: solution exr:bvp-tuning-fork
@@ -289,13 +289,13 @@ vì $\cosh^2 b - \sinh^2 b = 1$ và $\cos^2 b + \sin^2 b = 1$. Đây là @eq:bvp
 :::
 
 ::: solution exr:bvp-ruler-origin
-(a) Đường thẳng qua gốc tọa độ có hệ số góc $\sum L_i y_i/\sum L_i^2$, với $y_i = 1/\sqrt{f_i}$, và $K = 7113$ Hz cm$^2$. Các phần dư của nó, đo so với $K/L^2$, là
+(a) Đường thẳng qua gốc toạ độ có hệ số góc $\sum L_i y_i/\sum L_i^2$, với $y_i = 1/\sqrt{f_i}$, và $K = 7113$ Hz cm$^2$. Các phần dư của nó, đo so với $K/L^2$, là
 
 | $L$ (cm) | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | phần dư (phần trăm) | $-6{,}5$ | $-4{,}3$ | $-3{,}8$ | $-2{,}7$ | $+1{,}6$ | $+1{,}5$ | $+0{,}7$ | $+2{,}4$ |
 
-Các chiều dài ngắn phát âm thấp hơn phép khớp này nói, còn các chiều dài dài thì cao hơn, một xu hướng chạy từ đầu này sang đầu kia. Các phần dư do nhiễu sẽ đổi dấu một cách ngẫu nhiên. Một xu hướng cho biết mô hình sai, ở đây là nó bỏ qua độ lệch kẹp. Phép khớp có $\delta$ để lại các phần dư $+0{,}6$, $+0{,}3$, $-1{,}2$, $-1{,}5$, $+1{,}6$, $+0{,}6$, $-0{,}9$ và $+0{,}1$ phần trăm, không có xu hướng nào.
+Các đoạn ngắn phát âm thấp hơn phép khớp này nói, còn các đoạn dài thì cao hơn, một xu hướng chạy từ đầu này sang đầu kia. Các phần dư do nhiễu sẽ đổi dấu một cách ngẫu nhiên. Một xu hướng cho biết mô hình sai, ở đây là nó bỏ qua độ lệch kẹp. Phép khớp có $\delta$ để lại các phần dư $+0{,}6$, $+0{,}3$, $-1{,}2$, $-1{,}5$, $+1{,}6$, $+0{,}6$, $-0{,}9$ và $+0{,}1$ phần trăm, không có xu hướng nào.
 
 (b) Không có $\delta$, $7113/20^2 = 17{,}8$ Hz. Có $\delta$, $7820/20{,}44^2 = 18{,}7$ Hz.
 

@@ -190,7 +190,7 @@ Write the row as the difference of two neighbouring differences. For (d), compar
 ## Wells
 
 ::: answer exr:bvp-jump-width
-(a) The well on the grid is about $w - h$ wide. (b) 0.25 and 0.68 meV, against 0.2 and 0.7 meV. (c) $-0.389829$ and $-0.105450$ eV; the errors fall by 730 and 840.
+(a) The well on the grid is about $w - h$ wide. (b) 0.25 and 0.68 meV, against 0.2 and 0.7 meV. (c) $-0.389829$ and $-0.105450$ eV; the errors are 1/730 and 1/840 of those with $V = 0$.
 :::
 
 ::: solution exr:bvp-jump-width
@@ -198,7 +198,7 @@ Write the row as the difference of two neighbouring differences. For (d), compar
 
 (b) A well narrower by $h$ lifts the levels by $h\,\lvert \mathrm{d}E/\mathrm{d}w \rvert$. For $h = 0.005$ nm this is $0.049 \times 0.005 = 0.25$ meV for the lower level and $0.135 \times 0.005 = 0.68$ meV for the upper. The grid of @sec:bvp-eigen gave $2.5 \times 10^{-4}$ and $6.8 \times 10^{-4}$ eV above the matching condition, which rounded to four decimals is 0.2 and 0.7 meV. So the narrower well accounts for the whole error.
 
-(c) With $-0.25$ eV on the wall points the grid gives $-0.3898289$ and $-0.1054502$ eV, against $-0.3898293$ and $-0.1054510$ eV from the matching condition. The errors are $3.4 \times 10^{-7}$ and $8.0 \times 10^{-7}$ eV, 730 and 840 times smaller than with $V = 0$. `Example_jump` prints $2.110 \times 10^{-6}$ eV for the mean value at $h = 0.0125$ nm. Scaled by $(0.005/0.0125)^2 = 0.16$ it gives $3.38 \times 10^{-7}$ eV, as found: the error with the mean value is of order $h^2$.
+(c) With $-0.25$ eV on the wall points the grid gives $-0.3898289$ and $-0.1054502$ eV, against $-0.3898293$ and $-0.1054510$ eV from the matching condition. The errors are $3.4 \times 10^{-7}$ and $8.0 \times 10^{-7}$ eV, 1/730 and 1/840 of those with $V = 0$. `Example_jump` prints $2.110 \times 10^{-6}$ eV for the mean value at $h = 0.0125$ nm. Scaled by $(0.005/0.0125)^2 = 0.16$ it gives $3.38 \times 10^{-7}$ eV, as found: the error with the mean value is of order $h^2$.
 :::
 
 ::: answer exr:bvp-harmonic-p4

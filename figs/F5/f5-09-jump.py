@@ -71,10 +71,10 @@ def jump_fig(a, b):
         g.point(z, 0, r=1.9)
     g.point(1.5, 0, r=2.2, hollow=True)
     g.point(1.5, -0.25, r=2.2, color="accent")
-    a.text(g(1.52, 0.0), "V = 0", pos="above right")
+    a.label(g(1.52, 0.0), "V = 0", pos="above right")
     a.text(g(1.53, -0.25), "mean", pos="right", color="accent")
     a.label(g(1.45, 0.08), "w/2 - h/2", pos="left", color="mutedtext")
-    a.caption = "the wall point, h = 0.1 nm"
+    a.caption = "the wall point, $h = 0.1$ nm"
     h = ph.Frame(b, (-2.4, -0.75), (-6.7, -1.8), box=(0, 0, 2.3, 1.8))
     h.axes("h", "\\log_{10}\\lvert\\text{error}\\rvert", "nm", "", xticks=[-2, -1.5, -1],
            xticklabels=["0.01", "", "0.1"], yticks=[-6, -5, -4, -3, -2], grid=False, xat=-6.7, yat=-2.4)
@@ -82,6 +82,6 @@ def jump_fig(a, b):
     for hh, e, em in ROWS:
         h.point(math.log10(hh), lg(e), r=1.9, hollow=True)
         h.point(math.log10(hh), lg(em), r=1.9, color="accent")
-    b.text(h(-1.5, -2.6), "V = 0", pos="above left")
+    b.label(h(-1.5, -2.6), "V = 0", pos="above left")
     b.text(h(-1.4, -4.9), "mean", pos="below right", color="accent")
     b.caption = "the error of the ground level"

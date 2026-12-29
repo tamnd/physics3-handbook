@@ -1,20 +1,20 @@
 ---
 title: Một dầm dao động
 source: content/F5-computational-physics/09-boundary-value-problems/05-bvp-beam.md
-source_hash: "10eb2e54"
+source_hash: "c1eed8f9"
 translator: agent
 reviewed_by: ""
 ---
 
-Giữ một cây thước kẻ nằm phẳng trên bàn, để một phần thò ra ngoài mép bàn, rồi gảy đầu tự do. Nó rung kêu bần bật, và tiếng kêu trầm xuống khi thước thò ra nhiều hơn. Cây thước là một dầm bị kẹp chặt ở một đầu và tự do ở đầu kia. Các mode của nó là một bài toán giá trị riêng khác, lần này bậc bốn, với hai điều kiện ở mỗi đầu.
+Giữ một cây thước kẻ nằm phẳng trên bàn, để một phần thò ra ngoài mép bàn, rồi gảy đầu tự do. Nó rung lên thành tiếng vo vo, và tiếng kêu trầm xuống khi thước thò ra nhiều hơn. Cây thước là một dầm bị kẹp chặt ở một đầu và tự do ở đầu kia. Các mode của nó là một bài toán giá trị riêng khác, lần này bậc bốn, với hai điều kiện ở mỗi đầu.
 
 ## Phương trình của dầm
 
-Một dải mỏng chống lại sự uốn với độ cứng $EI$. Ở đây $E$ là suất Young của vật liệu, còn $I$ là mômen bậc hai của tiết diện, với một dải có bề dày $t$ thì bằng bề rộng của nó nhân với $t^3/12$. Chuyển động nhỏ theo phương ngang $u(x, t)$ của dải tuân theo phương trình Euler-Bernoulli,
+Một dải mỏng chống lại sự uốn với độ cứng $EI$. Ở đây $E$ là suất Young của vật liệu, còn $I$ là mômen bậc hai của tiết diện, với một dải có bề dày $t$ thì bằng bề rộng của nó nhân với $t^3/12$. Chuyển động nhỏ theo phương vuông góc với dải $u(x, t)$ của dải tuân theo phương trình Euler-Bernoulli,
 $$ EI\,\frac{\partial^4 u}{\partial x^4} + \mu\,\frac{\partial^2 u}{\partial t^2} = 0 , $$
 trong đó $\mu$, khối lượng trên một đơn vị chiều dài, bằng khối lượng riêng $\rho$ nhân với bề rộng nhân với $t$. Một mode chuyển động theo $u = y(x)\cos\omega t$, và khi đó
 $$ \frac{\mathrm{d}^4 y}{\mathrm{d}x^4} = \beta^4 y , \qquad \beta^4 = \frac{\mu\omega^2}{EI} . $$ {#eq:bvp-beam}
-Đo $x$ theo đơn vị của chiều dài tự do $L$, để dầm chạy từ 0 đến 1, và viết $b = \beta L$. Ở chỗ kẹp, dầm không dịch chuyển cũng không xoay, $y(0) = y'(0) = 0$. Ở đầu tự do, không có gì uốn nó và không có gì đẩy nó sang ngang, nên mômen uốn và lực cắt bằng không, $y''(1) = y'''(1) = 0$. Một nghiệm khác không chỉ tồn tại với những giá trị đặc biệt của $b$, và mỗi giá trị cho một tần số
+Đo $x$ theo đơn vị của chiều dài tự do $L$, để dầm chạy từ 0 đến 1, và viết $b = \beta L$. Ở chỗ kẹp, dầm không dịch chuyển cũng không xoay, $y(0) = y'(0) = 0$. Ở đầu tự do, không có gì uốn nó và không có lực nào đẩy nó theo phương vuông góc, nên mômen uốn và lực cắt bằng không, $y''(1) = y'''(1) = 0$. Một nghiệm khác không chỉ tồn tại với những giá trị đặc biệt của $b$, và mỗi giá trị cho một tần số
 $$ f = \frac{\omega}{2\pi} = \frac{b^2}{2\pi}\,\frac{1}{L^2}\sqrt{\frac{EI}{\mu}} = \frac{b^2}{2\pi}\,\frac{t}{L^2}\sqrt{\frac{E}{12\rho}} . $$ {#eq:bvp-beam-f}
 Bề rộng đã biến mất. Tần số tỉ lệ với bề dày và với $1/L^2$: dài gấp đôi thì thấp đi hai quãng tám.
 
@@ -95,10 +95,10 @@ func Example_beam() {
 }
 ```
 
-Với 200 bước, các phát bắn cho nghiệm thứ nhất đúng tới $10^{-10}$ và nghiệm thứ tư đúng tới $8 \times 10^{-7}$. Với 20 bước, các sai số lớn hơn $10^4$ lần, nên chúng giảm như $h^4$, đúng như Runge-Kutta phải thế. Các tần số tỉ lệ với $b^2$: mode thứ hai nằm cao hơn mode thứ nhất 6,267 lần, chứ không phải gấp đôi như họa âm của một dây đàn. Với $b$ lớn, $\cosh b$ rất lớn, nên $\cos b$ phải gần bằng 0, và các nghiệm tiến tới $(k - \tfrac12)\pi$: 7,8540 và 10,9956 so với 7,8548 và 10,9955.
+Với 200 bước, các phát bắn cho nghiệm thứ nhất đúng tới $10^{-10}$ và nghiệm thứ tư đúng tới $8 \times 10^{-7}$. Với 20 bước, các sai số gấp $10^4$ lần, nên chúng giảm như $h^4$, đúng như Runge-Kutta phải thế. Các tần số tỉ lệ với $b^2$: tần số của mode thứ hai gấp 6,267 lần tần số của mode thứ nhất, chứ không phải gấp đôi như họa âm của một dây đàn. Với $b$ lớn, $\cosh b$ rất lớn, nên $\cos b$ phải gần bằng 0, và các nghiệm tiến tới $(k - \tfrac12)\pi$: 7,8540 và 10,9956 so với 7,8548 và 10,9955.
 
 ::: figure fig:bvp-beam {fig=f5-09-beam width=1}
-Dầm bị kẹp chặt ở $x = 0$ và tự do ở $x = 1$. (a) Định thức $D(b)/\cosh b$ của hai phát bắn, @eq:bvp-beam-det, theo $b$ từ 0 đến 12. Các không điểm của nó, đánh dấu bằng chấm, là các mode, ở 1,8751, 4,6941, 7,8548 và 10,9955. (b) Hình dạng của ba mode đầu tiên, chia tỉ lệ để có cùng độ cao ở đầu tự do. Mode thứ $k$ cắt trục $k - 1$ lần.
+Dầm bị kẹp chặt ở $x = 0$ và tự do ở $x = 1$. (a) Định thức $D(b)/\cosh b$ của hai phát bắn, @eq:bvp-beam-det, theo $b$ từ 0 đến 12. Các không điểm của nó, đánh dấu bằng chấm, là các mode, ở 1,8751, 4,6941, 7,8548 và 10,9955. (b) Hình dạng của ba mode đầu tiên, mode 1 (màu nhấn), mode 2 (màu đen) và mode 3 (nét đứt), chia tỉ lệ để có cùng độ cao ở đầu tự do. Mode thứ $k$ cắt trục $k - 1$ lần.
 :::
 
 ## Âm thứ nhất của một cây thước
@@ -133,7 +133,7 @@ func Example_ruler() {
 *Kiểm tra.* $\sqrt{E/12\rho} = 1424$ m/s, và $1{,}8751^2/2\pi = 0{,}5596$, nên $K = 0{,}5596 \times 10^{-3} \times 1424 = 0{,}797$ Hz m$^2$, và ở 0,20 m, $f_1 = 0{,}797/0{,}04 = 19{,}9$ Hz. Âm thứ hai là $6{,}267 \times 19{,}9 = 125$ Hz.
 :::
 
-Ở 20 cm, cây thước dao động khoảng 20 lần mỗi giây. Bạn thấy vệt mờ nhiều hơn là nghe thấy âm, vốn nằm gần đáy ngưỡng nghe của con người. Phần lớn âm thanh bạn nghe được là do cây thước đập vào mép bàn, và do mode thứ hai ở 125 Hz. Ở 10 cm, âm thứ nhất là 80 Hz, ở 5 cm là 320 Hz, nằm hẳn trong vùng nghe được. Bài thí nghiệm của mục sau đo các âm này và kiểm tra định luật $f \propto 1/L^2$.
+Ở 20 cm, cây thước dao động khoảng 20 lần mỗi giây. Bạn thấy vệt mờ nhiều hơn là nghe thấy âm, vốn nằm gần giới hạn dưới của vùng nghe được. Phần lớn âm thanh bạn nghe được là do cây thước đập vào mép bàn, và do mode thứ hai ở 125 Hz. Ở 10 cm, âm thứ nhất là 80 Hz, ở 5 cm là 320 Hz, nằm hẳn trong vùng nghe được. Bài thí nghiệm của mục sau đo các âm này và kiểm tra định luật $f \propto 1/L^2$.
 
 ::: check chk:bvp-beam
 1. Một cây thước với 10 cm tự do phát âm ở 80 Hz. Âm thứ nhất của nó là bao nhiêu khi có 15 cm tự do?

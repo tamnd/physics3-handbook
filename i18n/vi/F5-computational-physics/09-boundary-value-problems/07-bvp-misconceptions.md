@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F5-computational-physics/09-boundary-value-problems/07-bvp-misconceptions.md
-source_hash: "4289f222"
+source_hash: "0bb7fafd"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ func Example_spurious() {
 }
 ```
 
-Dời đầu lưới tới $-15$ nm, hai trạng thái ở đầu lưới giảm 0,6 eV, trong khi trạng thái của giếng chỉ dịch 5 meV và vẫn nằm trong giếng. Trong LED, điện trường bên ngoài giếng yếu hơn nhiều, một phần bị các điện tích của GaN pha tạp chắn bớt, nên các trạng thái ở đầu lưới là một sản phẩm giả của mô hình. Hãy kiểm tra xem mỗi trạng thái nằm ở đâu, và nó có dịch chuyển khi hai đầu lưới dịch chuyển hay không.
+Dời đầu lưới tới $-15$ nm, hai trạng thái ở đầu lưới giảm 0,6 eV, trong khi trạng thái của giếng chỉ dịch 5 meV và vẫn nằm trong giếng. Trong LED, điện trường bên ngoài giếng thường được coi là yếu hơn nhiều, một phần bị các điện tích của GaN pha tạp chắn bớt, nên các trạng thái ở đầu lưới là do mô hình sinh ra, không có thật. Hãy kiểm tra xem mỗi trạng thái nằm ở đâu, và nó có dịch chuyển khi hai đầu lưới dịch chuyển hay không.
 :::
 
 ::: misconception mis:bvp-more-levels (Một lưới mịn hơn tìm được nhiều mức thật hơn)

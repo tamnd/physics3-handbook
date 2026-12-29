@@ -33,7 +33,7 @@ The rise of the error of the pin beyond $n = 5000$ surprises students who have l
 :::
 
 ::: note {for=teachers}
-The ruler lab needs nothing but a ruler, a table and a phone, and it shows a habit that matters in every lab: a model with one more parameter, here the clamp offset $\delta$, is tested by the pattern of the misses, not only by their size. Students who first fit $f = K/L^2$ see the misses run from negative at short lengths to positive at long ones, and @exr:bvp-ruler-origin asks them to read that trend. If a class has several rulers, compare a steel one 1 mm thick with an acrylic one 3 mm thick. The acrylic is three times thicker, but its $\sqrt{E/\rho}$ is three times smaller, so @eq:bvp-beam-f gives nearly the same $K$, about 0.79 Hz m$^2$, for both. The class can predict that and test it.
+The ruler lab needs nothing but a ruler, a table and a phone, and it shows a habit that matters in every lab: a model with one more parameter, here the clamp offset $\delta$, is tested by the pattern of the misses, not only by their size. Students who first fit $f = K/L^2$ see the misses run from negative at short lengths to positive at long ones, and @exr:bvp-ruler-origin asks them to read that trend. If a class has several rulers, compare a steel one 1 mm thick with an acrylic one 3 mm thick. The acrylic is three times thicker, but its $\sqrt{E/\rho}$ is only a third as large, so @eq:bvp-beam-f gives nearly the same $K$, about 0.79 Hz m$^2$, for both. The class can predict that and test it.
 :::
 
 ## Where it goes

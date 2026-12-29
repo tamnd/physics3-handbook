@@ -94,7 +94,7 @@ func Example_beam() {
 With 200 steps the shots give the first root to $10^{-10}$ and the fourth to $8 \times 10^{-7}$. With 20 steps the errors are $10^4$ times larger, so they fall as $h^4$, as Runge-Kutta should. The frequencies go as $b^2$: the second mode lies 6.267 times above the first, and not twice, as the overtone of a string would. For large $b$, $\cosh b$ is huge, so $\cos b$ must be nearly 0, and the roots approach $(k - \tfrac12)\pi$: 7.8540 and 10.9956 against 7.8548 and 10.9955.
 
 ::: figure fig:bvp-beam {fig=f5-09-beam width=1}
-The beam clamped at $x = 0$ and free at $x = 1$. (a) The determinant $D(b)/\cosh b$ of the two shots, @eq:bvp-beam-det, against $b$ from 0 to 12. Its zeros, marked by dots, are the modes, at 1.8751, 4.6941, 7.8548 and 10.9955. (b) The shapes of the first three modes, scaled to the same height at the free end. Mode $k$ crosses the axis $k - 1$ times.
+The beam clamped at $x = 0$ and free at $x = 1$. (a) The determinant $D(b)/\cosh b$ of the two shots, @eq:bvp-beam-det, against $b$ from 0 to 12. Its zeros, marked by dots, are the modes, at 1.8751, 4.6941, 7.8548 and 10.9955. (b) The shapes of the first three modes, mode 1 (accent), mode 2 (black) and mode 3 (dashed), scaled to the same height at the free end. Mode $k$ crosses the axis $k - 1$ times.
 :::
 
 ## The first tone of a ruler

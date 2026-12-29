@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: các âm của một cây thước"
 source: content/F5-computational-physics/09-boundary-value-problems/06-bvp-ruler-lab.md
-source_hash: "86530eba"
+source_hash: "907a1cd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,14 +17,15 @@ reviewed_by: ""
 
 1. Đo bề dày $t$ của thước ở ba chỗ, nếu có thể, và lấy trung bình.
 2. Đánh dấu trên thước ở 5, 6, 7, 8, 9, 10, 11 và 12 cm tính từ đầu thước.
-3. Đặt thước nằm phẳng trên bàn với vạch 5 cm nằm đúng trên mép bàn. Ấn mạnh phần nằm trên bàn xuống, bằng cái kẹp hoặc bằng cuốn sách và bàn tay, sát mép bàn.
-4. Trong phyphox, mở mục "Audio Autocorrelation", mục này cho tần số của một âm đều. Giữ điện thoại cách đầu tự do 10 đến 20 cm, và bắt đầu ghi.
-5. Ấn đầu tự do xuống khoảng 1 cm rồi thả ra. Đọc tần số trong lúc âm còn kéo dài. Làm như vậy ba lần, và lấy trung bình. Nếu ba số đọc chênh nhau hơn 2 phần trăm, hãy ấn chỗ kẹp mạnh hơn và làm lại.
-6. Lặp lại các bước 3 đến 5 cho các vạch khác.
-7. Chạy `TestMyRuler` với các chiều dài và các âm của bạn, như mô tả bên dưới.
+3. Đặt thước nằm phẳng trên bàn với vạch 5 cm nằm đúng trên mép bàn. Ấn mạnh phần nằm trên bàn xuống, sát mép bàn, bằng cái kẹp, hoặc bằng cuốn sách và một bàn tay. Tay kia gảy thước, nên hãy cho điện thoại chạy (bước 4) trước khi gảy.
+4. Làm trong một căn phòng yên tĩnh. Trong phyphox, mở mục "Audio Autocorrelation", mục này cho tần số của một âm đều, và bắt đầu ghi. Cầm hoặc dựng điện thoại sao cho micrô của nó ở gần đầu tự do, lệch sang một bên 2 đến 5 cm, chứ không ở bên dưới, nơi thước có thể đập vào.
+5. Ấn đầu tự do xuống rồi thả ra: nhiều nhất 2 mm với chiều dài từ 5 đến 7 cm, và tới 5 mm với chiều dài từ 8 đến 12 cm. Âm tắt trong khoảng một giây, và phép tự tương quan cần vài chu kì nằm trong cửa sổ của nó, nên hãy đọc tần số ngay, hoặc tạm dừng đồ thị ngay sau khi gảy rồi mới đọc. Mục "Audio Scope" ghi lại chính âm thanh, và bạn có thể đếm các chu kì trên đó. Làm như vậy ba lần, và lấy trung bình. Nếu ba số đọc chênh nhau hơn 2 phần trăm, hãy ấn chỗ kẹp mạnh hơn và làm lại.
+6. Kiểm tra từng số đọc. Một dải mỏng phát các âm trầm rất yếu, và micrô của điện thoại thu được rất ít dưới khoảng 100 Hz, nên ở các đoạn dài điện thoại có thể đọc tiếng thước đập vào bàn hoặc mode thứ hai. Một số đọc cao gấp khoảng 6 lần là mode thứ hai. Một số đọc 50 hay 60 Hz vẫn còn khi thước đứng yên là tiếng ù của điện lưới. Nếu bạn không thu được âm ở 11 và 12 cm, hãy dùng các chiều dài từ 4 đến 10 cm, và ở 4 cm chỉ ấn đầu thước xuống nhiều nhất 1 mm.
+7. Lặp lại các bước 3 đến 6 cho các vạch khác.
+8. Chạy `TestMyRuler` với các chiều dài và các âm của bạn, như mô tả bên dưới.
 
 ::: safety
-Giữ mặt bạn tránh xa đầu tự do của thước, và đừng ấn nó xuống quá 2 cm: một cây thước thép có thể bật lại rất mạnh, và các góc của nó sắc. Cố định cái kẹp để nó không thể trượt khỏi bàn, và để điện thoại ngoài đường đi của thước.
+Giữ mặt bạn tránh xa đầu tự do của thước, và đừng ấn nó xuống quá mức mà bước 5 cho, không bao giờ quá 5 mm: bị ấn quá mức đó, một cây thước thép ngắn sẽ cong luôn, nó có thể bật lại rất mạnh, và các góc của nó sắc. Cố định cái kẹp để nó không thể trượt khỏi bàn, và để điện thoại ngoài đường đi của thước.
 :::
 :::
 
@@ -71,7 +72,7 @@ Các sai số của hệ số góc và của tung độ gốc tương quan với
 
 ## Số đọc mô phỏng và phép khớp
 
-`Example_rulerSimulate` tạo ra các số đọc. Nó lấy một cây thước có $K = 7800$ Hz cm$^2$ và một chỗ kẹp thêm vào $\delta = 0{,}4$ cm. Mỗi chiều dài được đặt với sai số 0,5 mm, và mỗi âm được đọc với sai số 0,5 phần trăm, cả hai lấy từ một phân phối chuẩn với một hạt giống cố định:
+`Example_rulerSimulate` tạo ra các số đọc. Nó lấy một cây thước có $K = 7800$ Hz cm$^2$, thấp hơn 2 phần trăm so với 7969 Hz cm$^2$ mà `Example_ruler` cho, như một cây thước mỏng hơn một chút sẽ có, và một chỗ kẹp thêm vào $\delta = 0{,}4$ cm. Mỗi chiều dài được đặt với sai số 0,5 mm, và mỗi âm được đọc với sai số 0,5 phần trăm, cả hai lấy từ một phân bố chuẩn với một hạt giống cố định:
 
 ```go file=examples/F5/eigen/lab_test.go region=rulersimulate
 // Example_rulerSimulate makes the SIMULATED readings of the lab: a ruler with
@@ -122,10 +123,10 @@ func Example_rulerLab() {
 }
 ```
 
-Phép khớp cho $K = 7820 \pm 126$ Hz cm$^2$ và $\delta = 0{,}44 \pm 0{,}07$ cm, cách các giá trị mà phép mô phỏng đã dùng chưa tới một sai số chuẩn. Các điểm phân tán quanh đường thẳng khoảng 1 phần trăm theo $f$. Đó là điều các sai số cho phép ta chờ đợi. Một sai số 0,5 mm trên một chiều dài từ 5 đến 12 cm làm dịch âm từ 1,9 đến 0,8 phần trăm, vì $f$ tỉ lệ nghịch với bình phương chiều dài. Một phép khớp buộc $\delta = 0$ cho $K = 7113$ Hz cm$^2$, thấp hơn 9 phần trăm, và đường thẳng của nó lệch khỏi âm ở 5 cm tới 7 phần trăm, vượt xa các sai số. Vậy độ lệch kẹp là cần thiết, và các số đọc đo được nó.
+Phép khớp cho $K = 7820 \pm 126$ Hz cm$^2$ và $\delta = 0{,}44 \pm 0{,}07$ cm, cách các giá trị mà phép mô phỏng đã dùng chưa tới một sai số chuẩn. Các điểm phân tán quanh đường thẳng khoảng 1 phần trăm theo $f$. Đúng như ta chờ đợi từ các sai số ấy. Một sai số 0,5 mm trên một chiều dài từ 5 đến 12 cm làm dịch âm từ 1,9 đến 0,8 phần trăm, vì $f$ tỉ lệ nghịch với bình phương chiều dài. Một phép khớp buộc $\delta = 0$ cho $K = 7113$ Hz cm$^2$, thấp hơn 9 phần trăm, và đường thẳng của nó lệch khỏi âm ở 5 cm tới 7 phần trăm, vượt xa các sai số. Vậy độ lệch kẹp là cần thiết, và các số đọc đo được nó.
 
 ::: figure fig:bvp-lab {fig=f5-09-lab width=1}
-Các âm của một cây thước. (a) Cây thước trên mép bàn, được ấn xuống sát mép, với chiều dài tự do $L$. Chỗ kẹp để thước uốn một chút bên trong nó, như thể thước dài hơn $\delta$. (b) $1/\sqrt f$ theo $L$ với các số đọc mô phỏng (chấm), cùng đường thẳng khớp @eq:bvp-ruler-line (màu nhấn), cắt trục ở $L = -\delta = -0{,}44$ cm. Đường nét đứt là phép khớp với $\delta = 0$, bị buộc đi qua gốc tọa độ.
+Các âm của một cây thước. (a) Cây thước trên mép bàn, được ấn xuống sát mép, với chiều dài tự do $L$. Chỗ kẹp để thước uốn một chút bên trong nó, như thể thước dài hơn $\delta$. Hình không theo tỉ lệ: $\delta$ được vẽ lớn hơn thực tế rất nhiều. (b) $fL^2$ theo $L$ với các số đọc mô phỏng (chấm). Với một chỗ kẹp lí tưởng, nó sẽ như nhau ở mọi chiều dài. Phép khớp với $\delta = 0$ cho hằng số 7113 Hz cm$^2$ (nét đứt), nằm trên các số đọc ở các đoạn ngắn và dưới chúng ở các đoạn dài. Phép khớp @eq:bvp-ruler-line, với $\delta = 0{,}44$ cm, cho $fL^2 = KL^2/(L + \delta)^2$ (màu nhấn), bám theo xu hướng ấy.
 :::
 
 Từ $K$, @eq:bvp-beam-f cho bề dày của thước, nếu thép của nó có $E$ và $\rho$ như trong ví dụ: 0,98 mm. Một thước cặp kiểm tra được điều đó. Nếu bề dày đo được là, chẳng hạn, 0,95 mm, công thức cho $K = 7571$ Hz cm$^2$, thấp hơn phép khớp 3 phần trăm. Khi đó $E$ của loại thép này sẽ cao hơn 193 GPa 7 phần trăm, hoặc $b_1$, cây thước hay chỗ kẹp không đúng như mô hình giả định. Bài thí nghiệm kiểm tra tốt định luật $1/L^2$, còn hằng số thì chỉ tốt bằng mức $E$, $\rho$ và $t$ được biết.
@@ -185,4 +186,4 @@ func TestMyRuler(t *testing.T) {
 
 ## Bài thí nghiệm cho thấy gì
 
-Dầm của @sec:bvp-beam dự đoán dạng của định luật, $1/L^2$, còn chương trình bắn dự đoán hằng số của nó. Một chỗ kẹp thật thêm vào một chiều dài $\delta$ mà không công thức nào cho, và một phép khớp với các số đọc ở nhiều chiều dài tìm ra nó, ở đây là vài milimét. Âm thứ hai là một phép thử nữa: ở 12 cm nó phải nằm cao hơn âm thứ nhất 6,27 lần, gần 320 Hz. Mục "Audio Spectrum" trong phyphox cho thấy nó như một đỉnh thứ hai, yếu hơn, nếu cú gảy kích thích được nó.
+Dầm của @sec:bvp-beam dự đoán dạng của định luật, $1/L^2$, còn chương trình bắn dự đoán hằng số của nó. Một chỗ kẹp thật thêm vào một chiều dài $\delta$ mà không công thức nào cho, và một phép khớp với các số đọc ở nhiều chiều dài tìm ra nó, ở đây là vài milimét. Âm thứ hai là một phép thử nữa: ở 12 cm tần số của nó phải gấp 6,27 lần tần số của âm thứ nhất, gần 320 Hz. Mục "Audio Spectrum" trong phyphox cho thấy nó như một đỉnh thứ hai, yếu hơn, nếu cú gảy kích thích được nó.

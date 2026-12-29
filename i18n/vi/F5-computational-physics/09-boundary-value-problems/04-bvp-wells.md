@@ -1,7 +1,7 @@
 ---
 title: Các giếng
 source: content/F5-computational-physics/09-boundary-value-problems/04-bvp-wells.md
-source_hash: "415ad021"
+source_hash: "63356ae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,13 +50,13 @@ func Example_jump() {
 }
 ```
 
-Với $V = 0$ trên thành giếng, sai số giảm một nửa cùng với bước, và nó bám theo độ dịch của một giếng hẹp hơn $h$, sai khác trong phạm vi 5 phần trăm ở $h = 0{,}1$ nm và trong phạm vi 1 phần trăm từ $h = 0{,}025$ nm trở đi. Với giá trị trung bình, sai số giảm 4 lần sau mỗi lần chia đôi, từ $1{,}3 \times 10^{-4}$ xuống $2{,}1 \times 10^{-6}$ eV, và ở $h = 0{,}0125$ nm nó nhỏ hơn 290 lần so với khi $V = 0$. Bước nhảy không biến mất. Đạo hàm bậc hai của hàm sóng vẫn có một chỗ gãy tại thành giếng. Nhưng với giá trị trung bình, các sai số ở hai phía thành giếng triệt tiêu nhau ở bậc một, và phần còn lại giảm như $h^2$, giống sai số của một thế trơn.
+Với $V = 0$ trên thành giếng, sai số giảm một nửa cùng với bước, và nó bám theo độ dịch của một giếng hẹp hơn $h$, sai khác trong phạm vi 5 phần trăm ở $h = 0{,}1$ nm và trong phạm vi 1 phần trăm từ $h = 0{,}025$ nm trở đi. Với giá trị trung bình, sai số bị chia cho 4 sau mỗi lần chia đôi, từ $1{,}3 \times 10^{-4}$ xuống $2{,}1 \times 10^{-6}$ eV, và ở $h = 0{,}0125$ nm nó chỉ bằng 1/290 sai số khi $V = 0$. Bước nhảy không biến mất. Đạo hàm bậc hai của hàm sóng vẫn nhảy bậc tại thành giếng. Nhưng với giá trị trung bình, các sai số ở hai phía thành giếng triệt tiêu nhau ở bậc một, và phần còn lại giảm như $h^2$, giống sai số của một thế trơn.
 
 ::: figure fig:bvp-jump {fig=f5-09-jump width=1}
 Mức thấp nhất của giếng vuông của LED khi không có điện trường, rộng 3 nm và sâu 0,5 eV, trên các lưới có điểm nằm trên các thành giếng. (a) Thế gần thành giếng ở 1,5 nm trên một lưới có bước $h$: tại điểm trên thành giếng, $V$ lấy hoặc giá trị bên ngoài, 0 (vòng tròn rỗng), hoặc giá trị trung bình, $-0{,}25$ eV (chấm màu nhấn). Đường mảnh cho thấy nơi lưới với $V = 0$ trên thành giếng dường như kết thúc, ở giữa điểm cuối cùng bên trong và thành giếng. (b) Sai số của mức theo $h$, trên các thang logarit: với $V = 0$ trên thành giếng (vòng tròn rỗng), với giá trị trung bình (chấm màu nhấn), và độ dịch của một giếng hẹp hơn $h$ theo điều kiện khớp (nét đứt). Sai số thứ nhất giảm như $h$, sai số thứ hai giảm như $h^2$.
 :::
 
-Bài học này vượt ra ngoài các giếng. Một công thức sai phân hữu hạn giả định một hàm trơn, và số hạng sai số của nó chứa một đạo hàm bậc cao. Ở nơi các hệ số nhảy bậc, số hạng ấy lớn, và bậc của phương pháp có thể tụt xuống. Hãy đặt bước nhảy tại một điểm lưới và cho nó giá trị trung bình, hoặc đặt nó ở chính giữa hai điểm. Cách nào cũng giữ được bậc $h^2$, dù ở đây cách thứ hai có hằng số lớn hơn.
+Bài học này vượt ra ngoài các giếng. Một công thức sai phân hữu hạn giả định một hàm trơn, và số hạng sai số của nó chứa một đạo hàm bậc cao. Ở nơi các hệ số nhảy bậc, số hạng ấy lớn, và bậc của phương pháp có thể tụt xuống. Hãy đặt bước nhảy tại một điểm lưới và cho nó giá trị trung bình, hoặc đặt nó ở chính giữa hai điểm. Cách nào cũng giữ được bậc $h^2$, dù ở đây cách thứ hai có hằng số lớn hơn: khi cả hai thành giếng nằm chính giữa hai điểm, sai số của mức thấp nhất là $-3{,}1 \times 10^{-6}$ eV ở $h = 0{,}0125$ nm, so với $+2{,}1 \times 10^{-6}$ eV khi dùng giá trị trung bình.
 
 ## Giếng điều hoà
 
@@ -97,7 +97,7 @@ func Example_harmonicGrid() {
 }
 ```
 
-*Kiểm tra.* Các sai số khớp với $-h^2/16$ đến ba chữ số ở $h = 0{,}025$, và chúng giảm 4,00 lần sau mỗi lần chia đôi. Lưới 4799 điểm với $h = 0{,}0025$ cho 0,9999996, sai số $3{,}9 \times 10^{-7}$, vậy là sáu chữ số. Bước Richardson từ $h = 0{,}1$ và $0{,}05$, các lưới 119 và 239 điểm, cho 1,0000001, sai số $1{,}0 \times 10^{-7}$, từ số điểm ít hơn mười ba lần, tính cả hai lưới. Hai đầu ở $\pm 6$ không ảnh hưởng ở mức này: ở đó $\psi_0^2$ bằng $e^{-36} \approx 2 \times 10^{-16}$ lần giá trị đỉnh của nó.
+*Kiểm tra.* Các sai số khớp với $-h^2/16$ đến ba chữ số ở $h = 0{,}025$, và chúng bị chia cho 4,00 sau mỗi lần chia đôi. Lưới 4799 điểm với $h = 0{,}0025$ cho 0,9999996, sai số $3{,}9 \times 10^{-7}$, vậy là sáu chữ số. Bước Richardson từ $h = 0{,}1$ và $0{,}05$, các lưới 119 và 239 điểm, cho 1,0000001, sai số $1{,}0 \times 10^{-7}$, từ số điểm chỉ bằng một phần mười ba, tính cả hai lưới. Hai đầu ở $\pm 6$ không ảnh hưởng ở mức này: ở đó $\psi_0^2$ bằng $e^{-36} \approx 2 \times 10^{-16}$ lần giá trị đỉnh của nó.
 :::
 
 Với các trạng thái kích thích, tích phân tăng lên: nó bằng $\tfrac34(2n^2 + 2n + 1)$, nên mức 3 có sai số gấp 25 lần mức thấp nhất. @exr:bvp-harmonic-p4 yêu cầu bạn kiểm tra điều này. Đây lại là hộp dưới một dạng khác: mức càng cao, hàm sóng của nó dao động càng nhanh, và nó càng có ít điểm trên mỗi lần dao động.
@@ -128,7 +128,7 @@ func Example_quartic() {
 }
 ```
 
-Bốn mức đầu tiên là 1,0603621, 3,7996730, 7,4556979 và 11,644746. Mỗi giá trị Richardson khớp với một lần chạy ở $h = 0{,}001$, ngoại suy theo cùng cách, trong phạm vi $3 \times 10^{-9}$. Những con số như vậy cần được kiểm tra với một thứ khác, và ở đây có hai phép kiểm tra. Thứ nhất là khoảng cách giữa các mức: các mức của hộp tăng như $n^2$, các mức của giếng điều hoà tăng như $n$, còn các mức của giếng bậc bốn, mà thành giếng dốc hơn giếng điều hoà và thoải hơn hộp, tăng như $n^{4/3}$. Thứ hai là quy tắc cũ của Bohr và Sommerfeld, đòi diện tích dưới động lượng, $\int\sqrt{\varepsilon - x^4}\,\mathrm{d}x$ giữa hai điểm quay lui, bằng $(n + \tfrac12)\pi$. Với $x = \varepsilon^{1/4}u$, diện tích ấy là $1{,}748038\,\varepsilon^{3/4}$, nên
+Bốn mức đầu tiên là 1,0603621, 3,7996730, 7,4556979 và 11,644746. Mỗi giá trị Richardson khớp với một lần chạy ở $h = 0{,}001$, ngoại suy theo cùng cách, trong phạm vi $3 \times 10^{-9}$. Những con số như vậy cần được kiểm tra với một thứ khác, và ở đây có hai phép kiểm tra. Thứ nhất là khoảng cách giữa các mức: các mức của hộp tăng như $n^2$, các mức của giếng điều hoà tăng như $n$, còn các mức của giếng bậc bốn, mà thành giếng dốc hơn giếng điều hoà và thoải hơn hộp, tăng như $n^{4/3}$: $\varepsilon_3/\varepsilon_2 = 1{,}562$, so với $(3{,}5/2{,}5)^{4/3} = 1{,}566$, như @exr:bvp-quartic-scale (c) tính ra. Thứ hai là quy tắc cũ của Bohr và Sommerfeld, đòi diện tích dưới động lượng, $\int\sqrt{\varepsilon - x^4}\,\mathrm{d}x$ giữa hai điểm quay lui, bằng $(n + \tfrac12)\pi$. Với $x = \varepsilon^{1/4}u$, diện tích ấy là $1{,}748038\,\varepsilon^{3/4}$, nên
 $$ \varepsilon_n \approx \left[\frac{(n + \tfrac12)\pi}{1.748038}\right]^{4/3} . $$ {#eq:bvp-quartic-wkb}
 Nó cho 0,8671, 3,7519, 7,4140 và 11,6115, thấp hơn 18 phần trăm với mức thấp nhất và 0,3 phần trăm với mức 3. Quy tắc càng đúng khi hàm sóng dao động càng nhiều. Vậy nó kiểm tra các mức cao, nơi lưới yếu nhất, còn lưới kiểm tra các mức thấp, nơi quy tắc yếu nhất.
 

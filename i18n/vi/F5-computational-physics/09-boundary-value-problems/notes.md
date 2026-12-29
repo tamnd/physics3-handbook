@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-computational-physics/09-boundary-value-problems/notes.md
-source_hash: "3827c5c7"
+source_hash: "307c9c13"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Sai số của thanh tăng lên khi $n$ vượt quá 5000. Điều này làm ng�
 :::
 
 ::: note {for=teachers}
-Bài thí nghiệm với cây thước chỉ cần một cây thước, một cái bàn và một chiếc điện thoại, và nó cho thấy một thói quen quan trọng trong mọi bài thí nghiệm: một mô hình có thêm một tham số, ở đây là độ lệch kẹp $\delta$, được kiểm tra bằng dạng của các phần dư, chứ không chỉ bằng độ lớn của chúng. Những học sinh khớp $f = K/L^2$ trước sẽ thấy các phần dư chạy từ âm ở các chiều dài ngắn sang dương ở các chiều dài dài, và @exr:bvp-ruler-origin yêu cầu các em đọc xu hướng ấy. Nếu lớp có nhiều cây thước, hãy so sánh một cây thước thép dày 1 mm với một cây thước acrylic dày 3 mm. Thước acrylic dày gấp ba, nhưng $\sqrt{E/\rho}$ của nó nhỏ hơn ba lần, nên @eq:bvp-beam-f cho gần như cùng một $K$, khoảng 0,79 Hz m$^2$, cho cả hai. Cả lớp có thể dự đoán điều đó rồi kiểm tra.
+Bài thí nghiệm với cây thước chỉ cần một cây thước, một cái bàn và một chiếc điện thoại, và nó cho thấy một thói quen quan trọng trong mọi bài thí nghiệm: một mô hình có thêm một tham số, ở đây là độ lệch kẹp $\delta$, được kiểm tra bằng dạng của các phần dư, chứ không chỉ bằng độ lớn của chúng. Những học sinh khớp $f = K/L^2$ trước sẽ thấy các phần dư chạy từ âm ở các đoạn ngắn sang dương ở các đoạn dài, và @exr:bvp-ruler-origin yêu cầu các em đọc xu hướng ấy. Nếu lớp có nhiều cây thước, hãy so sánh một cây thước thép dày 1 mm với một cây thước acrylic dày 3 mm. Thước acrylic dày gấp ba, nhưng $\sqrt{E/\rho}$ của nó chỉ bằng một phần ba, nên @eq:bvp-beam-f cho gần như cùng một $K$, khoảng 0,79 Hz m$^2$, cho cả hai. Cả lớp có thể dự đoán điều đó rồi kiểm tra.
 :::
 
 ## Đi tiếp về đâu
