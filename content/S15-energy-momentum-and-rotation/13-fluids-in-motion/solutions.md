@@ -48,8 +48,8 @@ title: Solutions
 1. With the cap on, the air above the water spreads out as the level falls, and its pressure drops below $p_0$. The jets then slow down and may stop. With the cap off, the surface stays at $p_0$, as the result $v = \sqrt{2gh}$ needs.
 2. By @eq:flu-torricelli, $v = \sqrt{2 \times \const{g} \times \qty{0.10}{m}} = \qty{1.40}{m/s}$. The range from theory is $R = 2\sqrt{\qty{0.10}{m} \times \qty{0.25}{m}} = \qty{0.316}{m}$, or \qty{31.6}{cm}.
 3. The ratio is $30.4/31.6 = 0.96$, so the jet falls about 4 per cent short.
-4. At the start $h = \qty{13}{cm}$, and $R = 2\sqrt{\qty{13}{cm} \times \qty{22}{cm}} = \qty{33.8}{cm}$. At the end $h = \qty{11}{cm}$, and $R = \qty{31.1}{cm}$. The range changes by \qty{2.7}{cm}, or 8 per cent. So read $R$ in the frame where the level passes the mark.
-5. For the top hole, \qty{3}{mm} is 6 per cent of its depth of \qty{5}{cm}. For the bottom hole, it is 1.6 per cent of \qty{19}{cm}. The range from theory changes by half of each share, 3 per cent against 0.8 per cent.
+4. At the start $h = \qty{12}{cm}$, and $R = 2\sqrt{\qty{12}{cm} \times \qty{19}{cm}} = \qty{30.2}{cm}$. At the end $h = \qty{10}{cm}$, and $R = \qty{27.6}{cm}$. The range changes by \qty{2.6}{cm}, or about 9 per cent. So read $R$ in the frame where the level passes the mark.
+5. For the top hole, \qty{3}{mm} is 6 per cent of its depth of \qty{5}{cm}. For the bottom hole, it is 1.8 per cent of \qty{17}{cm}. The range from theory changes by half of each share, 3 per cent against 0.9 per cent.
 :::
 
 ## Problems
@@ -194,21 +194,21 @@ With $h + H = D$, this gives $4hH = D^2 - (h - H)^2$. The square $(h - H)^2$ is 
 :::
 
 ::: answer exr:flu-lab-tall
-(a) The holes have $h = \qty{23}{cm}$, \qty{15}{cm} and \qty{7}{cm}, and $H = \qty{13}{cm}$, \qty{21}{cm} and \qty{29}{cm}. (b) The ranges from theory are \qty{34.6}{cm}, \qty{35.5}{cm} and \qty{28.5}{cm}, and the means are \qty{33.2}{cm}, \qty{34.1}{cm} and \qty{27.0}{cm}. (c) The ratios are 0.96, 0.96 and 0.95. (d) The errors are about 3, 3 and 5 per cent. The jets reach 95 to 96 per cent of the range from theory, within 3 to 5 per cent.
+(a) The holes have $h = \qty{23}{cm}$, \qty{15}{cm} and \qty{7}{cm}, and $H = \qty{13}{cm}$, \qty{21}{cm} and \qty{29}{cm}. (b) The ranges from theory are \qty{34.6}{cm}, \qty{35.5}{cm} and \qty{28.5}{cm}, and the means are \qty{33.5}{cm}, \qty{34.1}{cm} and \qty{26.8}{cm}. (c) The ratios are 0.97, 0.96 and 0.94. (d) The errors are about 3, 3 and 5 per cent. The jets reach 94 to 97 per cent of the range from theory, within 3 to 5 per cent.
 :::
 
 ::: solution exr:flu-lab-tall
-(a) The depth below the mark is $h = \qty{28}{cm}$ less the height of the hole in the bottle. The height above the tray is $H = \qty{8}{cm}$ plus that height. So the bottom hole has $h = \qty{23}{cm}$ and $H = \qty{13}{cm}$. The middle hole has \qty{15}{cm} and \qty{21}{cm}, and the top hole \qty{7}{cm} and \qty{29}{cm}.
+(a) The depth below the mark is $h = \qty{28}{cm}$ less the height of the hole in the jar. The height above the tray is $H = \qty{8}{cm}$ plus that height. So the bottom hole has $h = \qty{23}{cm}$ and $H = \qty{13}{cm}$. The middle hole has \qty{15}{cm} and \qty{21}{cm}, and the top hole \qty{7}{cm} and \qty{29}{cm}.
 
-(b) For the bottom hole, $2\sqrt{hH} = 2\sqrt{\qty{23}{cm} \times \qty{13}{cm}} = \qty{34.6}{cm}$. The middle and top holes give \qty{35.5}{cm} and \qty{28.5}{cm}. The means of the runs are \qty{33.2}{cm}, \qty{34.1}{cm} and \qty{27.0}{cm}.
+(b) For the bottom hole, $2\sqrt{hH} = 2\sqrt{\qty{23}{cm} \times \qty{13}{cm}} = \qty{34.6}{cm}$. The middle and top holes give \qty{35.5}{cm} and \qty{28.5}{cm}. The means of the runs are \qty{33.5}{cm}, \qty{34.1}{cm} and \qty{26.8}{cm}.
 
-(c) The ratios are $33.2/34.6 = 0.96$, $34.1/35.5 = 0.96$ and $27.0/28.5 = 0.95$.
+(c) The ratios are $33.5/34.6 = 0.97$, $34.1/35.5 = 0.96$ and $26.8/28.5 = 0.94$.
 
-(d) As in @sec:flu-bottle-lab, add the shares. For the bottom hole, \qty{0.5}{cm} is 1.5 per cent of \qty{33.2}{cm}. An error of \qty{0.3}{cm} in $h$ is 1.3 per cent of \qty{23}{cm}, and $2\sqrt{hH}$ changes by half that, 0.7 per cent. In the same way, $H$ adds 1.2 per cent, so the total is about 3 per cent. The middle hole also gives about 3 per cent. The top hole gives about 5 per cent, because \qty{0.3}{cm} is a large share of its depth of \qty{7}{cm}. So the group can claim that the jets reach 95 to 96 per cent of the range from theory, within 3 to 5 per cent. All three holes fall short, as in @sec:flu-bottle-lab.
+(d) As in @sec:flu-bottle-lab, add the shares. For the bottom hole, \qty{0.5}{cm} is 1.5 per cent of \qty{33.5}{cm}. An error of \qty{0.3}{cm} in $h$ is 1.3 per cent of \qty{23}{cm}, and $2\sqrt{hH}$ changes by half that, 0.7 per cent. In the same way, $H$ adds 1.2 per cent, so the total is about 3 per cent. The middle hole also gives about 3 per cent. The top hole gives about 5 per cent, because \qty{0.3}{cm} is a large share of its depth of \qty{7}{cm}. So the group can claim that the jets reach 94 to 97 per cent of the range from theory, within 3 to 5 per cent. All three holes fall short, and the top hole falls shortest, as in @sec:flu-bottle-lab.
 :::
 
 ::: answer exr:flu-lab-tilt
-(a) and (b) See the solution. (c) A slant of \qty{2}{°} lengthens the jets by about 3.9, 2.6 and 1.4 per cent. The bottom jet then reaches \qty{35.1}{cm}, as the exact range gives. (d) The bottom hole needs the most care.
+(a) and (b) See the solution. (c) A slant of \qty{2}{°} lengthens the jets by about 4.0, 2.7 and 1.6 per cent. The bottom jet then reaches \qty{30.9}{cm}, as the exact range gives. (d) The bottom hole needs the most care.
 :::
 
 ::: hint exr:flu-lab-tilt
@@ -223,7 +223,7 @@ The level jet has $H = \frac{1}{2} g t_0^2$, so these two terms cancel. The term
 (b) Across, the jet moves at $v\cos\theta \approx v$, so $R \approx v t_0 + v^2\theta/g$. Here $v t_0 = \sqrt{2gh}\sqrt{2H/g} = 2\sqrt{hH}$, and $v^2/g = 2h$. So
 $$ R \approx 2\sqrt{hH} + 2h\theta = 2\sqrt{hH}\left(1 + \theta\sqrt{h/H}\right) . $$
 
-(c) In radians, \qty{2}{°} is $2 \times \pi/180 = 0.0349$. The factors $\sqrt{h/H}$ are 1.125, 0.739 and 0.415 for the bottom, middle and top holes. So the jets grow by $0.0349 \times 1.125 = 0.039$, by 0.026 and by 0.014. These are 3.9, 2.6 and 1.4 per cent. For the bottom hole, $\qty{33.8}{cm} \times 1.039 = \qty{35.1}{cm}$, the same as the exact range.
+(c) In radians, \qty{2}{°} is $2 \times \pi/180 = 0.0349$. The factors $\sqrt{h/H}$ are 1.144, 0.761 and 0.447 for the bottom, middle and top holes. So the jets grow by $0.0349 \times 1.144 = 0.040$, by 0.027 and by 0.016. These are 4.0, 2.7 and 1.6 per cent. For the bottom hole, $\qty{29.7}{cm} \times 1.040 = \qty{30.9}{cm}$, the same as the exact range.
 
 (d) The bottom hole has the deepest water above it and the lowest place, so its factor $\sqrt{h/H}$ is largest. A slant of \qty{1}{°} up already lengthens its jet by 2 per cent. That is about as large as the error of a reading of $R$. So drill the bottom hole with the most care.
 :::

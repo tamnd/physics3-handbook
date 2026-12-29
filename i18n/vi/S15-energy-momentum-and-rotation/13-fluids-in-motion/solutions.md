@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:flu-heel
-(a) Gót giày gây ra \qty{3.6e6}{Pa}, còn bàn chân voi gây ra \qty{1.02e5}{Pa}. (b) Gót giày gây ra áp suất gấp khoảng 35 lần của bàn chân voi. Bàn chân voi ép với áp suất cỡ áp suất không khí. Gót giày dễ làm lõm sàn hơn.
+(a) Gót giày gây ra \qty{3.6e6}{Pa}, còn bàn chân voi gây ra \qty{1.02e5}{Pa}. (b) Gót giày gây ra áp suất gấp khoảng 35 lần áp suất dưới bàn chân voi. Bàn chân voi ép với áp suất cỡ áp suất không khí. Gót giày dễ làm lõm sàn hơn.
 :::
 
 ::: solution exr:flu-heel
@@ -212,7 +212,7 @@ Với $h + H = D$, ta được $4hH = D^2 - (h - H)^2$. Bình phương $(h - H)^
 :::
 
 ::: answer exr:flu-lab-tilt
-(a) và (b) Xem lời giải. (c) Độ nghiêng \qty{2}{°} chếch lên làm các tia nước dài thêm lần lượt khoảng 3,9; 2,6; 1,4 phần trăm. Khi đó tia nước của lỗ dưới đi được \qty{35.1}{cm}, đúng như tầm xa chính xác. (d) Lỗ dưới cần khoan cẩn thận nhất.
+(a) và (b) Xem lời giải. (c) Độ nghiêng \qty{2}{°} chếch lên làm các tia nước dài thêm lần lượt khoảng 3,9; 2,6; 1,4 phần trăm. Khi đó tia nước của lỗ dưới đi được \qty{35.1}{cm}, đúng như tầm xa chính xác. (d) Lỗ dưới cần dùi cẩn thận nhất.
 :::
 
 ::: hint exr:flu-lab-tilt
@@ -229,7 +229,7 @@ $$ R \approx 2\sqrt{hH} + 2h\theta = 2\sqrt{hH}\left(1 + \theta\sqrt{h/H}\right)
 
 (c) Đổi ra radian, \qty{2}{°} là $2 \times \pi/180 = 0{,}0349$. Các thừa số $\sqrt{h/H}$ của lỗ dưới, lỗ giữa và lỗ trên là 1,125; 0,739; 0,415. Vậy các tia nước dài thêm một phần bằng $0{,}0349 \times 1{,}125 = 0{,}039$, rồi 0,026 và 0,014. Đó là 3,9; 2,6; 1,4 phần trăm. Với lỗ dưới, $\qty{33.8}{cm} \times 1{,}039 = \qty{35.1}{cm}$, đúng bằng tầm xa chính xác.
 
-(d) Lỗ dưới có cột nước phía trên sâu nhất và nằm thấp nhất, nên thừa số $\sqrt{h/H}$ của nó lớn nhất. Chỉ nghiêng chếch lên \qty{1}{°} đã làm tia nước của nó dài thêm 2 phần trăm. Mức đó cỡ bằng sai số của một số đọc $R$. Vì vậy hãy khoan lỗ dưới cẩn thận nhất.
+(d) Lỗ dưới có cột nước phía trên sâu nhất và nằm thấp nhất, nên thừa số $\sqrt{h/H}$ của nó lớn nhất. Chỉ nghiêng chếch lên \qty{1}{°} đã làm tia nước của nó dài thêm 2 phần trăm. Mức đó cỡ bằng sai số của một số đọc $R$. Vì vậy hãy dùi lỗ dưới cẩn thận nhất.
 :::
 
 ::: answer exr:flu-mis-hose

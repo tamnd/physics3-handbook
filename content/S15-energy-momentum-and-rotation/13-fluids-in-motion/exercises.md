@@ -62,20 +62,20 @@ In a bottle like that of @sec:flu-bottle-lab, a hole lies \qty{15}{cm} below the
 A bottle \qty{10.0}{cm} across has a round hole \qty{4.0}{mm} across in its side, and its cap is off. The hole is \qty{20}{cm} below the water level and \qty{12}{cm} above the tray. (a) Find the speed of the jet and the volume flow rate, in cubic metres each second and in litres each minute. (b) Find how fast the level falls at the start. At that rate, find the time for a fall of \qty{2.0}{cm}. (c) Find the range from theory at the start and after the fall of \qty{2.0}{cm}. (d) A learner takes $h$ at the start of a run but reads $R$ at its end. Find the ratio of $R$ to $2\sqrt{hH}$ that the learner gets for a jet with no loss. Say what the learner wrongly concludes.
 :::
 
-::: exercise exr:flu-lab-tall (A taller bottle) {level=2 kind=data}
-A second group repeats the lab of @sec:flu-bottle-lab with a bottle of \qty{2}{L} on a box \qty{8}{cm} high. Its three holes are \qty{5}{cm}, \qty{13}{cm} and \qty{21}{cm} above the bottom of the bottle, and the mark is at \qty{28}{cm}. @tbl:flu-exr-tall gives the ranges. They are simulated readings, made with the same kind of model as @tbl:flu-lab-readings. (a) Find $h$ and $H$ for each hole. (b) Find the range from theory and the mean range for each hole. (c) Find the ratio of the two for each hole. (d) Each reading of $R$ may be off by \qty{0.5}{cm}, and each reading of $h$ and $H$ by \qty{0.3}{cm}. Estimate the error of each ratio, and state what the group can claim.
+::: exercise exr:flu-lab-tall (A tall jar) {level=2 kind=data}
+A second group repeats the lab of @sec:flu-bottle-lab with a tall plastic jar with straight sides, on a box \qty{8}{cm} high. Its three holes are \qty{5}{cm}, \qty{13}{cm} and \qty{21}{cm} above the bottom of the jar, and the mark is at \qty{28}{cm}. @tbl:flu-exr-tall gives the ranges. They are simulated readings, made with the same kind of model as @tbl:flu-lab-readings. (a) Find $h$ and $H$ for each hole. (b) Find the range from theory and the mean range for each hole. (c) Find the ratio of the two for each hole. (d) Each reading of $R$ may be off by \qty{0.5}{cm}, and each reading of $h$ and $H$ by \qty{0.3}{cm}. Estimate the error of each ratio, and state what the group can claim.
 
 | Hole | $R$ in three runs (cm) |
 | --- | --- |
-| bottom | 33.6, 33.2, 32.9 |
-| middle | 34.0, 33.8, 34.6 |
-| top | 27.1, 26.8, 27.1 |
+| bottom | 33.7, 33.3, 33.4 |
+| middle | 34.2, 34.2, 33.8 |
+| top | 26.8, 26.6, 26.9 |
 
-: The ranges of the three jets of the taller bottle. Simulated readings. {#tbl:flu-exr-tall}
+: The ranges of the three jets of the tall jar. Simulated readings. {#tbl:flu-exr-tall}
 :::
 
 ::: exercise exr:flu-lab-tilt (A slanted hole) {level=3 kind=derivation}
-A hole made at a slant gives a jet that leaves at a small angle $\theta$ above the horizontal, at the speed $v = \sqrt{2gh}$. The hole is at the height $H$ above the tray. Take $\theta$ in radians, so small that $\cos\theta \approx 1$ and $\sin\theta \approx \theta$. (a) Show that the jet falls to the tray in the time $t \approx t_0 + v\theta/g$, where $t_0 = \sqrt{2H/g}$ is the time for a level jet. (b) Show that the range is $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Find the share by which a slant of \qty{2}{°} up lengthens each jet of @sec:flu-bottle-lab. For the bottom hole, compare the result with the exact range of \qty{35.1}{cm}. (d) Say which hole needs the most care when you make it.
+A hole made at a slant gives a jet that leaves at a small angle $\theta$ above the horizontal, at the speed $v = \sqrt{2gh}$. The hole is at the height $H$ above the tray. Take $\theta$ in radians, so small that $\cos\theta \approx 1$ and $\sin\theta \approx \theta$. (a) Show that the jet falls to the tray in the time $t \approx t_0 + v\theta/g$, where $t_0 = \sqrt{2H/g}$ is the time for a level jet. (b) Show that the range is $R \approx 2\sqrt{hH}\,(1 + \theta\sqrt{h/H})$. (c) Find the share by which a slant of \qty{2}{°} up lengthens each jet of @sec:flu-bottle-lab. For the bottom hole, compare the result with the exact range of \qty{30.9}{cm}. (d) Say which hole needs the most care when you make it.
 :::
 
 ## Misconceptions
