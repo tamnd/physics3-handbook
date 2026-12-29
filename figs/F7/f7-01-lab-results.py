@@ -39,9 +39,9 @@ def panel(c, key):
     ph.plot_frame(c, lo, hi, 0.0, 3.0, x=r"\theta", y="", xunit=r"^\circ", xticks=ticks,
                   xticklabels=[f"{t:.1f}" for t in ticks], yticks=[], grid=False)
     step = 10 / 60
-    c.region([(cat - step / 2, 0), (cat + step / 2, 0), (cat + step / 2, 3.0), (cat - step / 2, 3.0)],
+    c.region([(cat - step / 2, 0), (cat + step / 2, 0), (cat + step / 2, 2.5), (cat - step / 2, 2.5)],
              color="muted", k=0.8, edge=None)
-    c.text((cat, 2.95), "Ptolemy's step, 10′", pos="below", gap=1)
+    c.text((cat, 2.5), "Ptolemy's step, 10′", pos="above", gap=2)   # above the band, which is narrower than it
     seen = {}
     for x in readings:
         a = round(angle(x, key), 3)
