@@ -1,0 +1,63 @@
+# E2, chapter 8, fig:dig-ripple. A ripple counter of 1 to 6 stages, as figs/E2/e2-08-ripple.py, with the number of
+# pulses set by the reader: the pulses, one each step of time, and the outputs, with no delays; below them the state
+# as a row of lamps and as a number. The start, 4 stages and 10 pulses, shows 1010, ten.
+inputs:
+  - key: n
+    label:
+      en: "Pulses counted"
+      vi: "Số xung đã đếm"
+    min: 0
+    max: 40
+    step: 1
+    start: 10
+  - key: k
+    label:
+      en: "Stages (flip-flops)"
+      vi: "Số tầng (flip-flop)"
+    min: 1
+    max: 6
+    step: 1
+    start: 4
+readout:
+  - key: count
+    label:
+      en: "Count shown"
+      vi: "Số đếm hiển thị"
+    digits: 0
+  - key: states
+    label:
+      en: "States, 2<sup><var>n</var></sup> for <var>n</var> stages"
+      vi: "Số trạng thái, 2<sup><var>n</var></sup> với <var>n</var> tầng"
+    digits: 0
+  - key: laps
+    label:
+      en: "Times it has started again at 0"
+      vi: "Số lần đã quay lại 0"
+    digits: 0
+say:
+  zero:
+    en: "No pulse yet. Every output is 0."
+    vi: "Chưa có xung nào. Mọi đầu ra bằng 0."
+  count:
+    en: "The outputs, read as a binary number, give the number of pulses: {count}."
+    vi: "Đọc các đầu ra như một số nhị phân, ta được số xung: {count}."
+  wrap:
+    en: "The counter has {states} states. It has passed its last state and started again at 0, so it shows {count}, not the number of pulses."
+    vi: "Bộ đếm có {states} trạng thái. Nó đã đi qua trạng thái cuối và bắt đầu lại từ 0, nên nó hiển thị {count}, không phải số xung."
+checks:
+  # the start: ten pulses on four stages, 1010
+  - in: {}
+    out: {count: 10, states: 16, laps: 0, say: count}
+  # the still: sixteen pulses bring four stages back to 0
+  - in: {n: 16}
+    out: {count: 0, states: 16, laps: 1, say: wrap}
+  - in: {n: 0}
+    out: {count: 0, states: 16, laps: 0, say: zero}
+  # one stage divides by two
+  - in: {n: 7, k: 1}
+    out: {count: 1, states: 2, laps: 3, say: wrap}
+  # 40 pulses on six stages, below 64
+  - in: {n: 40, k: 6}
+    out: {count: 40, states: 64, laps: 0, say: count}
+  - in: {n: 40, k: 5}
+    out: {count: 8, states: 32, laps: 1, say: wrap}

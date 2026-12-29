@@ -1,0 +1,66 @@
+# E2, chapter 8, fig:dig-gates. The six gates of figs/E2/e2-08-gates.py with the inputs A and B set by the reader: a
+# wire at 1 is drawn in the colour of the accent, a wire at 0 in grey, and each output is written at its end. NOT
+# takes A only. The start, A = 0 and B = 0, gives the first row of the table of section 2.
+inputs:
+  - key: a
+    label:
+      en: "Input A"
+      vi: "Đầu vào A"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: b
+    label:
+      en: "Input B"
+      vi: "Đầu vào B"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: and
+    label:
+      en: "AND"
+      vi: "AND"
+    digits: 0
+  - key: or
+    label:
+      en: "OR"
+      vi: "OR"
+    digits: 0
+  - key: nand
+    label:
+      en: "NAND"
+      vi: "NAND"
+    digits: 0
+  - key: nor
+    label:
+      en: "NOR"
+      vi: "NOR"
+    digits: 0
+  - key: xor
+    label:
+      en: "XOR"
+      vi: "XOR"
+    digits: 0
+say:
+  none:
+    en: "Both inputs are 0. Only the gates with a bubble on the output give 1: NOT, NAND and NOR."
+    vi: "Cả hai đầu vào bằng 0. Chỉ các cổng có vòng tròn nhỏ ở đầu ra cho 1: NOT, NAND và NOR."
+  one:
+    en: "One input is 1 and the other 0. OR, NAND and XOR give 1; AND and NOR give 0."
+    vi: "Một đầu vào bằng 1, đầu vào kia bằng 0. OR, NAND và XOR cho 1; AND và NOR cho 0."
+  both:
+    en: "Both inputs are 1. AND and OR give 1. XOR gives 0, since the inputs are equal."
+    vi: "Cả hai đầu vào bằng 1. AND và OR cho 1. XOR cho 0 vì hai đầu vào bằng nhau."
+checks:
+  # the four rows of the table
+  - in: {}
+    out: {and: 0, or: 0, nand: 1, nor: 1, xor: 0, not: 1, say: none}
+  - in: {b: 1}
+    out: {and: 0, or: 1, nand: 1, nor: 0, xor: 1, not: 1, say: one}
+  - in: {a: 1}
+    out: {and: 0, or: 1, nand: 1, nor: 0, xor: 1, not: 0, say: one}
+  - in: {a: 1, b: 1}
+    out: {and: 1, or: 1, nand: 0, nor: 0, xor: 0, not: 0, say: both}
