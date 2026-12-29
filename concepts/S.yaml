@@ -940,3 +940,45 @@
     vi: lăn không trượt
   home: S15/11-rolling-and-inertia/04-moi-rolling
   prerequisites: [angular-velocity-s15]
+- id: pressure-s15
+  term:
+    en: pressure
+    vi: áp suất
+  home: S15/13-fluids-in-motion/01-flu-pressure
+  prerequisites: [force-s14]
+- id: pascal-s15
+  term:
+    en: pascal
+    vi: paxcan
+  home: S15/13-fluids-in-motion/01-flu-pressure
+  prerequisites: [pressure-s15]
+- id: pressure-in-a-liquid
+  term:
+    en: pressure in a liquid
+    vi: áp suất chất lỏng
+  home: S15/13-fluids-in-motion/01-flu-pressure
+  prerequisites: [pressure-s15, weight-s14]
+- id: buoyant-force-s15
+  term:
+    en: buoyant force
+    vi: lực đẩy Archimedes
+  home: S15/13-fluids-in-motion/02-flu-buoyancy
+  prerequisites: [pressure-in-a-liquid, weight-s14]
+- id: archimedes-principle-s15
+  term:
+    en: "Archimedes' principle"
+    vi: định luật Archimedes
+  home: S15/13-fluids-in-motion/02-flu-buoyancy
+  prerequisites: [buoyant-force-s15]
+- id: continuity-equation-s15
+  term:
+    en: continuity equation
+    vi: phương trình liên tục
+  home: S15/13-fluids-in-motion/03-flu-continuity
+  prerequisites: [speed-s14]
+- id: bernoulli-equation-s15
+  term:
+    en: "Bernoulli's equation"
+    vi: phương trình Bernoulli
+  home: S15/13-fluids-in-motion/04-flu-bernoulli
+  prerequisites: [pressure-in-a-liquid, continuity-equation-s15, conservation-of-mechanical-energy-s15]

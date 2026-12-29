@@ -228,6 +228,51 @@ entries:
     home: S15
     source: university textbooks
     note: the net torque on a body about a fixed axis equals its moment of inertia times its angular acceleration
+  - en: pressure
+    vi: áp suất
+    home: S15
+    source: GDPT 2018
+    note: the normal force on a surface divided by its area, p = F/A; T1 uses the same term for a gas
+  - en: pascal
+    vi: paxcan
+    home: S15
+    source: GDPT 2018
+    note: the unit of pressure, Pa; 1 Pa = 1 N/m^2
+  - en: pressure in a liquid
+    vi: áp suất chất lỏng
+    home: S15
+    source: GDPT 2018
+    note: p = p_0 + ρgh at the depth h below the surface
+  - en: atmospheric pressure
+    vi: áp suất khí quyển
+    home: S15
+    source: GDPT 2018
+    note: the pressure of the air, about 101 kPa at sea level
+  - en: buoyant force
+    vi: lực đẩy Archimedes
+    home: S15
+    source: GDPT 2018
+    note: the upward force of a fluid on a body in it, equal to the weight of the fluid it pushes aside; also lực đẩy của chất lỏng
+  - en: "Archimedes' principle"
+    vi: định luật Archimedes
+    home: S15
+    source: GDPT 2018
+    note: the buoyant force equals the weight of the fluid that the body pushes aside
+  - en: fluid
+    vi: chất lưu
+    home: S15
+    source: GDPT 2018
+    note: a liquid or a gas, a substance that flows
+  - en: volume flow rate
+    vi: lưu lượng
+    home: S15
+    source: university textbooks
+    note: the volume that passes a cross section each second, Q = Av, in m^3/s
+  - en: "Bernoulli's equation"
+    vi: phương trình Bernoulli
+    home: S15
+    source: university textbooks
+    note: p + ρv^2/2 + ρgh is the same along a streamline of a steady flow without friction
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên

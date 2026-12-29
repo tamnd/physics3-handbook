@@ -1,0 +1,11 @@
+title: Chất lưu chuyển động
+budget: 22
+concepts: [pressure-s15, pascal-s15, pressure-in-a-liquid, buoyant-force-s15, archimedes-principle-s15, continuity-equation-s15, bernoulli-equation-s15]
+figures: []
+sims: []
+data: []
+sources: [urone2022, ling2016, sokoloff1997]
+source: content/S15-energy-momentum-and-rotation/13-fluids-in-motion/chapter.yaml
+source_hash: "15491163"
+translator: agent
+reviewed_by: ""
