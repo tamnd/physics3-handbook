@@ -1,7 +1,7 @@
 ---
 title: Tứ cực
 source: content/E4-electrodynamics/02-multipoles/03-mpl-quadrupole.md
-source_hash: "00000000"
+source_hash: "be7630f7"
 translator: agent
 reviewed_by: ""
 ---

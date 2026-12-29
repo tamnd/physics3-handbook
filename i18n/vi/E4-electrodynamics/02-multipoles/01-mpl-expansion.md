@@ -1,7 +1,7 @@
 ---
 title: Khai triển theo 1/r
 source: content/E4-electrodynamics/02-multipoles/01-mpl-expansion.md
-source_hash: "00000000"
+source_hash: "5d650c26"
 translator: agent
 reviewed_by: ""
 ---

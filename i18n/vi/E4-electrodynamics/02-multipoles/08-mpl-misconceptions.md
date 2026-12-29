@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E4-electrodynamics/02-multipoles/08-mpl-misconceptions.md
-source_hash: "5c1236cb"
+source_hash: "ba5cf5dd"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Mômen cầu
 source: content/E4-electrodynamics/02-multipoles/04-mpl-spherical.md
-source_hash: "00000000"
+source_hash: "fd76e93d"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Đa cực
 source: content/E4-electrodynamics/02-multipoles/index.md
-source_hash: "00000000"
+source_hash: "db585cd2"
 translator: agent
 reviewed_by: ""
 ---

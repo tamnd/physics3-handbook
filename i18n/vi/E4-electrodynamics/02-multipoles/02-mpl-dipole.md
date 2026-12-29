@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực điện
 source: content/E4-electrodynamics/02-multipoles/02-mpl-dipole.md
-source_hash: "00000000"
+source_hash: "2e21279a"
 translator: agent
 reviewed_by: ""
 ---

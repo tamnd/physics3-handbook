@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E4-electrodynamics/02-multipoles/exercises.md
-source_hash: "fd8b14a9"
+source_hash: "9701df8c"
 translator: agent
 reviewed_by: ""
 ---

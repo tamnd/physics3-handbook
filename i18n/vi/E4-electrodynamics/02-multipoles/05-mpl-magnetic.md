@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực từ
 source: content/E4-electrodynamics/02-multipoles/05-mpl-magnetic.md
-source_hash: "14edbcf5"
+source_hash: "36fd0e32"
 translator: agent
 reviewed_by: ""
 ---
