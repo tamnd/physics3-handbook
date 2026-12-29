@@ -1741,6 +1741,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the natural width of a peak in energy, $\hbar/\tau$'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the full width of a line at half height'
@@ -2500,6 +2503,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the width of a peak in the data, the standard deviation of a bell curve'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the standard deviation of the random error'
@@ -2962,6 +2968,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the mean lifetime of a particle'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the lifetime of a level'
@@ -8040,6 +8049,10 @@ symbols:
   - latex: 'N_\mathrm{s}'
     meaning: 'the count with the source'
     volume: F2
+    local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the number of events in a peak above the background'
   - latex: 't_\mathrm{s}'
     meaning: 'the counting time with the source'
     volume: F2
@@ -8054,6 +8067,9 @@ symbols:
     meaning: 'the count of the background'
     volume: F2
     local:
+      # R1 chapter 9, Collisions and decays
+      - scope: R1/09-collisions-and-decays
+        meaning: 'the number of background events under a peak, from the side bands'
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the number of heartbeats in a life'
@@ -13281,6 +13297,14 @@ symbols:
   - latex: '\mathbf{v}_\mathrm{cm}'
     macro: '\mathbf{v}_\mathrm{cm}'
     meaning: 'the velocity of the centre-of-momentum frame of a group of particles'
+    volume: R1
+  - latex: '\bar{M}_\mathrm{s}'
+    macro: '\bar{M}_\mathrm{s}'
+    meaning: 'the centre of a peak, the mean mass of its events after the background is taken off'
+    volume: R1
+  - latex: 'M_\mathrm{c}'
+    macro: 'M_\mathrm{c}'
+    meaning: 'the middle of a window of masses'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
